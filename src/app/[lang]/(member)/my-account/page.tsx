@@ -293,7 +293,7 @@ async function Dashboard(props: Props) {
                   <PlanBadge label={currentPlan} premium={hasRealSubscription || summary.unusedPurchases.length > 0} />
                 </div>
               </div>
-              <div className="flex flex-wrap items-center gap-2 max-sm:[&>a]:flex-1 max-sm:[&>a]:justify-center">
+              <div className="flex flex-wrap items-center gap-2 max-sm:[&>a]:flex-1 max-sm:[&>a]:justify-center max-sm:[&>a]:whitespace-nowrap max-sm:[&>a]:px-3">
                 <MarkAllReadButton />
                 <ButtonLink href={href(locale, { key: 'myReadings' })} variant="secondary" className="h-11">
                   <Bookmark className="size-4 text-accent" aria-hidden />
