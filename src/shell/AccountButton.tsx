@@ -4,6 +4,7 @@ import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import { CircleUserRound } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
+import { onSessionChanged } from '@/features/session/client'
 import { NewContentBadge, NewContentLinks } from '@/features/member/dashboard/NotificationBadge.client'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
@@ -32,12 +33,17 @@ export function AccountButton({
 
   useEffect(() => {
     let alive = true
-    fetch('/api/auth/session')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data: SessionInfo | null) => alive && setSession(data))
-      .catch(() => {})
+    const load = () =>
+      fetch('/api/auth/session', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data: SessionInfo | null) => alive && setSession(data))
+        .catch(() => {})
+    load()
+    // The header survives client navigations: after a login without a page load, ask again.
+    const off = onSessionChanged(load)
     return () => {
       alive = false
+      off()
     }
   }, [])
 

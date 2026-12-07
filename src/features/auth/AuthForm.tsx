@@ -9,6 +9,7 @@ import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
 import { buttonClass } from '@/ui/primitives'
 import { safeNext } from '@/routes/safeNext'
+import { notifySessionChanged } from '@/features/session/client'
 import { IconTile, Notice, inputClass, labelClass } from '@/features/member/ui'
 
 type View = 'login' | 'register' | 'forgotPassword' | 'resetLinkSent' | 'verifyEmail'
@@ -102,6 +103,7 @@ export function AuthForm({
     const res = await post('/api/auth/login', { email, password })
     if (res.ok) {
       trackLogin('email') // v1 Auth.tsx GTM event
+      notifySessionChanged()
       router.replace(target)
       router.refresh()
       return
@@ -155,6 +157,7 @@ export function AuthForm({
       code: code.trim(),
     })
     if (res.ok) {
+      notifySessionChanged()
       router.replace(target)
       router.refresh()
       return

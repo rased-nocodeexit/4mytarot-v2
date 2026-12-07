@@ -18,7 +18,8 @@ module.exports = {
       args: 'start -H localhost -p 3000',
       exec_mode: 'cluster',
       instances: 1,
-      node_args: '--max-old-space-size=768',
+      // ipv4first: "localhost" then means 127.0.0.1 (where nginx connects), not ::1.
+      node_args: '--max-old-space-size=768 --dns-result-order=ipv4first',
       max_memory_restart: '1100M',
       wait_ready: false,
       listen_timeout: 60_000,

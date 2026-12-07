@@ -59,14 +59,34 @@ function fetchAccount(): Promise<AccountState> {
   return cache
 }
 
+const SESSION_EVENT = '4m:session-changed'
+
+/**
+ * Call after a login that does not reload the page: the header and every `useAccount()`
+ * stay mounted across client navigations and would keep showing the signed-out state.
+ */
+export function notifySessionChanged() {
+  cache = null
+  window.dispatchEvent(new Event(SESSION_EVENT))
+}
+
+/** Runs `listener` whenever the signed-in state changed without a page load. */
+export function onSessionChanged(listener: () => void) {
+  window.addEventListener(SESSION_EVENT, listener)
+  return () => window.removeEventListener(SESSION_EVENT, listener)
+}
+
 /** Signed-in user and entitlements; `refresh()` after login, checkout or consumption. */
 export function useAccount() {
   const [state, setState] = useState<AccountState>({ status: 'loading', user: null, entitlements: NONE })
   useEffect(() => {
     let alive = true
-    fetchAccount().then((s) => alive && setState(s))
+    const load = () => fetchAccount().then((s) => alive && setState(s))
+    load()
+    const off = onSessionChanged(load)
     return () => {
       alive = false
+      off()
     }
   }, [])
   const refresh = useCallback(async () => {
