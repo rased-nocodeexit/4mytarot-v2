@@ -17,8 +17,6 @@ import { runEmailBatch, sendPeriodicTest } from './actions'
 import { EmailChart } from './EmailChart'
 import { PreviewFrame, useEmailPreview } from './PreviewFrame'
 import { PREVIEW_LANGUAGES } from './previews'
-import type { SmtpState } from './smtp'
-import { SmtpSettingsCard } from './SmtpSettingsCard'
 import type { EmailStats } from './stats'
 import { TEST_PAGE_MONTHLY_SAMPLE, TEST_PAGE_WEEKLY_SAMPLE } from './templates'
 import type { Locale } from '@/routes/locales'
@@ -32,15 +30,16 @@ interface EmailResult {
   timestamp: Date
 }
 
-/** Port of v1 AdminEmailTest (+ SmtpSettingsCard, EmailTemplatePreview, useEmailStats). */
+/**
+ * Port of v1 AdminEmailTest (+ EmailTemplatePreview, useEmailStats). v1's SMTP settings card is
+ * not shown: mail goes out through the server's own mail system (deploy/setup-mail.sh).
+ */
 export function EmailTestManager({
   stats,
-  smtp,
   smtpMissing,
   adminEmail,
 }: {
   stats: EmailStats
-  smtp: SmtpState
   smtpMissing: boolean
   adminEmail: string
 }) {
@@ -267,8 +266,6 @@ export function EmailTestManager({
             <EmptyState icon={<Clock />} title={t('admin.emailTest.emptyLogTitle')} description={t('admin.emailTest.emptyLogDescription')} />
           )}
         </Panel>
-
-        <SmtpSettingsCard settings={smtp.settings} envOverride={smtp.envOverride} encryptionKey={smtp.encryptionKey} />
 
         <TemplatePreview />
       </div>

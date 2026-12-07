@@ -18,5 +18,5 @@ export default function AdminEmailTestPage() {
 async function Content() {
   const ctx = await requireAdminPage()
   const [stats, smtp] = await Promise.all([loadEmailStats(), loadSmtpState()])
-  return <EmailTestManager stats={stats} smtp={smtp} smtpMissing={smtpUnconfigured(smtp)} adminEmail={ctx.user.email} />
+  return <EmailTestManager stats={stats} smtpMissing={smtpUnconfigured(smtp)} adminEmail={ctx.user.email} />
 }
