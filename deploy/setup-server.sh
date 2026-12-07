@@ -145,7 +145,11 @@ EOF
 fi
 
 step "Deploy, job and backup commands"
-install -m 755 "$HERE/bin/4mytarot-deploy" "$HERE/bin/4mytarot-cron" "$HERE/bin/4mytarot-backup" /usr/local/bin/
+install -m 755 "$HERE/bin/4mytarot-deploy" "$HERE/bin/4mytarot-cron" "$HERE/bin/4mytarot-backup" "$HERE/bin/4mytarot-cache-clear" /usr/local/bin/
+# The deploy user may empty nginx's page cache, and nothing else, as root.
+echo 'tarot ALL=(root) NOPASSWD: /usr/local/bin/4mytarot-cache-clear' > /etc/sudoers.d/4mytarot
+chmod 440 /etc/sudoers.d/4mytarot
+visudo -cf /etc/sudoers.d/4mytarot >/dev/null
 install -m 644 "$HERE/cron.d-4mytarot" /etc/cron.d/4mytarot
 install -m 644 "$HERE/logrotate-4mytarot" /etc/logrotate.d/4mytarot
 install -d -m 700 /var/backups/4mytarot

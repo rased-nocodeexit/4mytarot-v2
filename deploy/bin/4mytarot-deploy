@@ -35,6 +35,8 @@ activate() { # $1 = release folder
   # (after the SMTP settings were changed, the site kept sending through the old server).
   env -i HOME="$HOME" PATH="$PATH" pm2 startOrReload "$APP/current/deploy/ecosystem.config.cjs" >/dev/null
   env -i HOME="$HOME" PATH="$PATH" pm2 save >/dev/null
+  # nginx keeps pages for 60 s: drop the ones of the previous build (allowed by sudoers.d/4mytarot).
+  sudo -n /usr/local/bin/4mytarot-cache-clear 2>/dev/null || true
 }
 
 [ "$(id -un)" = tarot ] || { echo "run as user tarot"; exit 1; }

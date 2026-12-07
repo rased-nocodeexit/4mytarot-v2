@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Empties nginx's 60-second page cache (conf.d/00-4mytarot-limits.conf). Run as root; the
+# deploy calls it through sudo (sudoers.d/4mytarot) so pages of the old build are not served
+# for another minute after the switch. Deletes cached responses only; nginx refills them.
+set -Eeuo pipefail
+CACHE=/var/cache/nginx/4mytarot
+[ -d "$CACHE" ] || exit 0
+find "$CACHE" -xdev -type f -delete

@@ -90,6 +90,20 @@ interface RawAnswer {
   detail: string | null
 }
 
+/** The "error.message" of a provider's JSON error body (object or one-element array), else the raw text. */
+function providerMessage(body: string): string {
+  try {
+    const parsed: unknown = JSON.parse(body)
+    const first = Array.isArray(parsed) ? parsed[0] : parsed
+    const error = (first as { error?: unknown } | null)?.error
+    const message = typeof error === 'string' ? error : (error as { message?: unknown } | null | undefined)?.message
+    if (typeof message === 'string' && message) return message
+  } catch {
+    /* not JSON */
+  }
+  return body
+}
+
 async function request(config: AiConfig, model: string, req: AiRequest): Promise<RawAnswer> {
   const res = await fetch(config.endpoint, {
     method: 'POST',
@@ -105,7 +119,7 @@ async function request(config: AiConfig, model: string, req: AiRequest): Promise
   })
   if (!res.ok) {
     const text = await res.text().catch(() => '')
-    return { status: res.status, content: '', detail: text.replace(/\s+/g, ' ').slice(0, 300) || null }
+    return { status: res.status, content: '', detail: providerMessage(text).replace(/\s+/g, ' ').trim().slice(0, 300) || null }
   }
   const data = (await res.json().catch(() => null)) as { choices?: { message?: { content?: string } }[] } | null
   return { status: res.status, content: data?.choices?.[0]?.message?.content ?? '', detail: null }
