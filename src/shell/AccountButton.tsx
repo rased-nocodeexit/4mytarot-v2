@@ -94,7 +94,15 @@ export function AccountButton({
             </DropdownMenu.Item>
           ) : null}
           <DropdownMenu.Separator className="my-1 h-px bg-line" />
-          <DropdownMenu.Item asChild>
+          <DropdownMenu.Item
+            asChild
+            onSelect={(event) => {
+              // Keep the menu (and with it this form) mounted: closing it first removed the form
+              // before the browser submitted it, so sign-out silently did nothing.
+              event.preventDefault()
+              ;(event.currentTarget as HTMLElement).closest('form')?.requestSubmit()
+            }}
+          >
             <form action="/api/auth/signout" method="post">
               <button type="submit" className="w-full rounded-2xl px-3 py-2.5 text-left text-sm font-medium text-ink outline-none data-[highlighted]:bg-accent-soft data-[highlighted]:text-accent">
                 {labels.logout}

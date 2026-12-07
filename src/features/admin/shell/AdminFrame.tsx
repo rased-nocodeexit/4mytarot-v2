@@ -382,7 +382,15 @@ function UserMenu({ email, compact, side = 'top' }: { email: string; compact?: b
           </DM.Item>
           <DM.Separator className="-mx-1 my-1 h-px bg-line" />
           <form action="/api/auth/signout" method="post">
-            <DM.Item asChild>
+            <DM.Item
+              asChild
+              onSelect={(event) => {
+                // Keep the menu (and with it this form) mounted: closing it first removed the form
+                // before the browser submitted it, so sign-out silently did nothing.
+                event.preventDefault()
+                ;(event.currentTarget as HTMLElement).closest('form')?.requestSubmit()
+              }}
+            >
               <button type="submit" className={MENU_ITEM}>
                 <LogOut className="size-4 text-ink-muted" strokeWidth={1.75} aria-hidden />
                 {t('admin.common.logout')}
