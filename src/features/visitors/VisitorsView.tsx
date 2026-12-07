@@ -1,8 +1,8 @@
 'use client'
 
-import { ChartColumn, Eye, Globe, Info, MousePointerClick, RefreshCw, UserPlus, Users } from 'lucide-react'
+import { ChartColumn, Eye, Globe, Info, Languages, MapPin, MousePointerClick, RefreshCw, UserPlus, Users } from 'lucide-react'
 import { usePathname, useRouter } from 'next/navigation'
-import { useTransition } from 'react'
+import { useTransition, type ReactNode } from 'react'
 import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
 import { InfoCallout, PanelTitle, SectionTitle } from '@/features/admin/site/blocks'
@@ -31,6 +31,40 @@ export function VisitorsView({ report }: { report: VisitorReport }) {
     new Intl.DateTimeFormat(locale, { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${day}T00:00:00Z`))
 
   const { period, current, previous } = report
+  const countryName = (code: string) => {
+    if (code === '??') return t('adminv2.visitors.unknown')
+    try {
+      return `${new Intl.DisplayNames([locale], { type: 'region' }).of(code) ?? code} (${code})`
+    } catch {
+      return code
+    }
+  }
+  const languageName = (code: string) => {
+    if (code === '??') return t('adminv2.visitors.unknown')
+    try {
+      return `${new Intl.DisplayNames([locale], { type: 'language' }).of(code) ?? code} (${code})`
+    } catch {
+      return code
+    }
+  }
+  const breakdown = (
+    icon: ReactNode,
+    title: string,
+    hint: string,
+    rows: { key: string; visits: number }[],
+    label: (key: string) => string,
+  ) => (
+    <Panel>
+      <PanelHeader title={<PanelTitle icon={icon}>{title}</PanelTitle>} description={hint} />
+      <PanelBody>
+        {rows.length ? (
+          <ShareBars data={rows.map((r) => ({ label: label(r.key), value: r.visits }))} format={fmt} />
+        ) : (
+          <p className="text-[0.8125rem] text-ink-muted">{t('adminv2.visitors.breakdownEmpty')}</p>
+        )}
+      </PanelBody>
+    </Panel>
+  )
   const granularity = granularityOf(period)
   const weekLabel = (week: number, from: string, to: string) => t('adminv2.visitors.weekLabel', { week, from, to })
   const rowLabel = (b: Bucket) => bucketLabel(granularity, b, locale, weekLabel)
@@ -230,6 +264,12 @@ export function VisitorsView({ report }: { report: VisitorReport }) {
               )}
             </PanelBody>
           </Panel>
+        </div>
+
+        <div className="grid gap-6 lg:grid-cols-3">
+          {breakdown(<MapPin />, t('adminv2.visitors.countries'), t('adminv2.visitors.countriesHint'), report.topCountries, countryName)}
+          {breakdown(<Languages />, t('adminv2.visitors.languages'), t('adminv2.visitors.languagesHint'), report.topLanguages, languageName)}
+          {breakdown(<Globe />, t('adminv2.visitors.siteLanguages'), t('adminv2.visitors.siteLanguagesHint'), report.topSiteLanguages, languageName)}
         </div>
 
         <InfoCallout icon={<Info />}>

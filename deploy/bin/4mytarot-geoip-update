@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Downloads the free DB-IP "IP to Country Lite" database (CC BY 4.0, no account, no key)
+# for nginx's GeoIP2 module (conf.d/01-4mytarot-geoip.conf), which hands the visitor's
+# country code to the app for the admin visitor statistics. Only this public file is
+# fetched; no visitor data leaves the server. Run as root, monthly from cron.
+set -Eeuo pipefail
+DIR=/var/lib/4mytarot/geoip
+DB="$DIR/dbip-country-lite.mmdb"
+install -d -m 755 "$DIR"
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+ok=
+# The file for a month appears at its start; fall back to last month's.
+for month in "$(date -u +%Y-%m)" "$(date -u -d "$(date -u +%Y-%m-01) -1 month" +%Y-%m)"; do
+  if curl -fsSL --max-time 300 -o "$tmp/db.mmdb.gz" "https://download.db-ip.com/free/dbip-country-lite-$month.mmdb.gz"; then
+    gunzip -f "$tmp/db.mmdb.gz"
+    ok=1
+    break
+  fi
+done
+[ -n "$ok" ] || { echo "geoip: download failed" >&2; exit 1; }
+
+# Sanity check before replacing the working file: a known address must resolve.
+if command -v mmdblookup >/dev/null; then
+  mmdblookup --file "$tmp/db.mmdb" --ip 8.8.8.8 country iso_code >/dev/null
+fi
+size=$(stat -c %s "$tmp/db.mmdb")
+[ "$size" -gt 1000000 ] || { echo "geoip: file too small ($size bytes)" >&2; exit 1; }
+
+install -m 644 "$tmp/db.mmdb" "$DB.new"
+mv -f "$DB.new" "$DB"
+# nginx re-reads the file itself (auto_reload); a reload makes it immediate.
+if nginx -t >/dev/null 2>&1; then systemctl reload nginx; fi
+echo "geoip: updated ($size bytes)"

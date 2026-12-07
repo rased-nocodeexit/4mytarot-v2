@@ -258,6 +258,17 @@ export interface VisitorReport {
   rowsTotal: VisitorTotals
   topPages: { path: string; views: number }[]
   topSources: { source: string; visits: number }[]
+  /** Visits by country (ISO code, '??' = unknown), browser language and page language; counted since 8 Dec 2026. */
+  topCountries: { key: string; visits: number }[]
+  topLanguages: { key: string; visits: number }[]
+  topSiteLanguages: { key: string; visits: number }[]
   /** First day with a recorded view; null before the first one. */
   firstDay: string | null
+}
+
+/** Primary language of an Accept-Language header ("de-CH,de;q=0.9,en;q=0.8" → "de"); null if none. */
+export function browserLanguage(header: string | null | undefined): string | null {
+  const first = header?.split(',')[0]?.split(';')[0]?.trim().toLowerCase() ?? ''
+  const primary = first.split('-')[0]
+  return /^[a-z]{2,3}$/.test(primary) ? primary : null
 }

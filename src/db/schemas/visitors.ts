@@ -26,7 +26,7 @@ export interface Visitor {
   lastDay: string
 }
 
-export const VISIT_COUNTER_KINDS = ['total', 'page', 'source'] as const
+export const VISIT_COUNTER_KINDS = ['total', 'page', 'source', 'country', 'language', 'siteLanguage'] as const
 export type VisitCounterKind = (typeof VISIT_COUNTER_KINDS)[number]
 
 /**
@@ -34,6 +34,9 @@ export type VisitCounterKind = (typeof VISIT_COUNTER_KINDS)[number]
  *   total   key ''          views, visits, visitors (unique that day), newVisitors
  *   page    key = path      views
  *   source  key = host      visits that started from that referrer
+ *   country       key = ISO code (nginx GeoIP, DB-IP Lite) or '??'   visits
+ *   language      key = browser language (Accept-Language, e.g. 'de')  visits
+ *   siteLanguage  key = locale of the page the visit started on        visits
  * Fields a kind does not count stay absent ($inc creates them).
  */
 export interface VisitCounter {

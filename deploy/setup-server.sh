@@ -26,7 +26,7 @@ case "$VERSION_CODENAME" in noble|resolute) ;; *) echo "warning: tested on Ubunt
 step "Base packages, time zone UTC (the job schedule is in UTC)"
 timedatectl set-timezone Etc/UTC
 apt-get update -qq
-apt-get install -y -qq ca-certificates curl gnupg ufw fail2ban unattended-upgrades logrotate nginx libnginx-mod-http-brotli-filter certbot openssl git >/dev/null
+apt-get install -y -qq ca-certificates curl gnupg ufw fail2ban unattended-upgrades logrotate nginx libnginx-mod-http-brotli-filter libnginx-mod-http-geoip2 mmdb-bin certbot openssl git >/dev/null
 systemctl enable --now fail2ban unattended-upgrades >/dev/null
 
 step "Swap (4 GB): the build needs more memory than the running site"
@@ -145,7 +145,7 @@ EOF
 fi
 
 step "Deploy, job and backup commands"
-install -m 755 "$HERE/bin/4mytarot-deploy" "$HERE/bin/4mytarot-cron" "$HERE/bin/4mytarot-backup" "$HERE/bin/4mytarot-cache-clear" /usr/local/bin/
+install -m 755 "$HERE/bin/4mytarot-deploy" "$HERE/bin/4mytarot-cron" "$HERE/bin/4mytarot-backup" "$HERE/bin/4mytarot-cache-clear" "$HERE/bin/4mytarot-geoip-update" /usr/local/bin/
 # The deploy user may empty nginx's page cache, and nothing else, as root.
 echo 'tarot ALL=(root) NOPASSWD: /usr/local/bin/4mytarot-cache-clear' > /etc/sudoers.d/4mytarot
 chmod 440 /etc/sudoers.d/4mytarot
@@ -166,6 +166,10 @@ rm -f /etc/nginx/sites-enabled/default
 install -m 644 "$HERE/nginx/4mytarot-common.conf" /etc/nginx/snippets/4mytarot-common.conf
 install -m 644 "$HERE/nginx/4mytarot-tls.conf" /etc/nginx/snippets/4mytarot-tls.conf
 install -m 644 "$HERE/nginx/00-4mytarot-limits.conf" /etc/nginx/conf.d/00-4mytarot-limits.conf
+install -m 644 "$HERE/nginx/01-4mytarot-geoip.conf" /etc/nginx/conf.d/01-4mytarot-geoip.conf
+# Country database for the visitor statistics (DB-IP Lite), then monthly on the 5th.
+[ -s /var/lib/4mytarot/geoip/dbip-country-lite.mmdb ] || /usr/local/bin/4mytarot-geoip-update
+echo '17 4 5 * * root /usr/local/bin/4mytarot-geoip-update >/dev/null 2>&1' > /etc/cron.d/4mytarot-geoip
 if [ -f "/etc/letsencrypt/live/$DOMAIN/fullchain.pem" ]; then
   sed "s/__DOMAIN__/$DOMAIN/g" "$HERE/nginx/4mytarot.conf" > /etc/nginx/sites-available/4mytarot
 else

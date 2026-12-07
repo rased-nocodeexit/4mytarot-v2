@@ -7,7 +7,7 @@
 import { after } from 'next/server'
 import { z } from 'zod'
 import { getDb } from '@/db/client'
-import { isBotUserAgent, normalizeVisitPath, referrerSource } from '@/features/visitors/logic'
+import { browserLanguage, isBotUserAgent, normalizeVisitPath, referrerSource } from '@/features/visitors/logic'
 import { recordVisit, visitorKey } from '@/features/visitors/server'
 import { resolvePath } from '@/routes/registry'
 import { assertSameOrigin, readJson } from '@/server/http'
@@ -42,9 +42,13 @@ export async function POST(request: Request) {
   const key = visitorKey(ip)
   const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host') ?? ''
   const source = referrerSource(parsed.referrer, host)
+  // Set by nginx from its GeoIP database (deploy/nginx); it overwrites any client value.
+  const country = /^[A-Z]{2}$/.test(request.headers.get('x-visitor-country') ?? '') ? request.headers.get('x-visitor-country') : null
+  const language = browserLanguage(request.headers.get('accept-language'))
+  const siteLanguage = path.split('/')[1] || null
   after(async () => {
     try {
-      await recordVisit(await getDb(), { key, path, source })
+      await recordVisit(await getDb(), { key, path, source, country, language, siteLanguage })
     } catch (error) {
       console.error('[visit] counting failed', error)
     }

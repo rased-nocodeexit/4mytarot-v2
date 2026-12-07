@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  browserLanguage,
   TABLE_DAYS,
   bucketKeyOf,
   bucketLabel,
@@ -140,5 +141,18 @@ describe('incoming views', () => {
     ]) {
       expect(isBotUserAgent(ua)).toBe(true)
     }
+  })
+})
+
+describe('browserLanguage', () => {
+  it('takes the primary subtag of the first entry', () => {
+    expect(browserLanguage('de-CH,de;q=0.9,en;q=0.8')).toBe('de')
+    expect(browserLanguage('EN-us')).toBe('en')
+    expect(browserLanguage('tr')).toBe('tr')
+  })
+  it('returns null for a missing or odd header', () => {
+    expect(browserLanguage(null)).toBeNull()
+    expect(browserLanguage('')).toBeNull()
+    expect(browserLanguage('*')).toBeNull()
   })
 })

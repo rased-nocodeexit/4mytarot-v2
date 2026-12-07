@@ -37,6 +37,12 @@ export interface PageView {
   path: string
   /** Referring host when the view came from another site (referrerSource). */
   source: string | null
+  /** ISO 3166 country code from nginx's GeoIP lookup, or null when unknown. */
+  country?: string | null
+  /** Primary browser language (Accept-Language), e.g. 'de'; null when absent. */
+  language?: string | null
+  /** Locale of the page (first path segment), e.g. 'de'. */
+  siteLanguage?: string | null
   now?: Date
 }
 
@@ -87,6 +93,9 @@ export async function recordVisit(db: Db, view: PageView): Promise<void> {
     bump('total', '', { views: 1, visits: newVisit ? 1 : 0, visitors: firstViewToday ? 1 : 0, newVisitors: newVisitor ? 1 : 0 }),
     bump('page', view.path, { views: 1 }),
     newVisit && view.source ? bump('source', view.source, { visits: 1 }) : null,
+    newVisit ? bump('country', view.country || '??', { visits: 1 }) : null,
+    newVisit ? bump('language', view.language || '??', { visits: 1 }) : null,
+    newVisit && view.siteLanguage ? bump('siteLanguage', view.siteLanguage, { visits: 1 }) : null,
   ])
 }
 
@@ -138,7 +147,7 @@ async function totalsFor(db: Db, range: DayRange | null): Promise<VisitorTotals>
   return sumCounters(rows, visitors)
 }
 
-async function topCounters(db: Db, kind: 'page' | 'source', field: 'views' | 'visits', range: DayRange | null) {
+async function topCounters(db: Db, kind: 'page' | 'source' | 'country' | 'language' | 'siteLanguage', field: 'views' | 'visits', range: DayRange | null) {
   return collection(db, 'visitCounters')
     .aggregate<{ _id: string; n: number }>([
       { $match: { kind, ...dayMatch(range) } },
@@ -164,7 +173,7 @@ export async function loadVisitorReport(db: Db, period: VisitorPeriod, now = new
   const buckets = tableBuckets(granularity, today, firstDay)
   const tableRange: DayRange = { from: buckets[buckets.length - 1].from, to: today }
 
-  const [current, previousTotals, uniqueByBucket, tableUnique, rowCounters, pages, sources] = await Promise.all([
+  const [current, previousTotals, uniqueByBucket, tableUnique, rowCounters, pages, sources, countries, languages, siteLanguages] = await Promise.all([
     totalsFor(db, range),
     previous ? totalsFor(db, previous) : null,
     uniqueVisitorsBy(db, granularity, tableRange),
@@ -172,6 +181,9 @@ export async function loadVisitorReport(db: Db, period: VisitorPeriod, now = new
     dailyTotals(db, tableRange),
     topCounters(db, 'page', 'views', range),
     topCounters(db, 'source', 'visits', range),
+    topCounters(db, 'country', 'visits', range),
+    topCounters(db, 'language', 'visits', range),
+    topCounters(db, 'siteLanguage', 'visits', range),
   ])
 
   const countersByBucket = new Map<string, VisitCounter[]>()
@@ -190,6 +202,9 @@ export async function loadVisitorReport(db: Db, period: VisitorPeriod, now = new
     rowsTotal: sumCounters(rowCounters, tableUnique),
     topPages: pages.map((p) => ({ path: p._id, views: p.n })),
     topSources: sources.map((s) => ({ source: s._id, visits: s.n })),
+    topCountries: countries.map((s) => ({ key: s._id, visits: s.n })),
+    topLanguages: languages.map((s) => ({ key: s._id, visits: s.n })),
+    topSiteLanguages: siteLanguages.map((s) => ({ key: s._id, visits: s.n })),
     firstDay,
   }
 }
