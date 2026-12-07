@@ -1,4 +1,5 @@
 import { destroySession } from '@/server/auth/session'
+import { seeOther } from '@/server/http'
 
 /** Form POST from the account menu; SameSite=Lax cookies are not sent cross-site, so no CSRF. */
 export async function POST(request: Request) {
@@ -13,5 +14,5 @@ export async function POST(request: Request) {
       // keep the default
     }
   }
-  return Response.redirect(new URL(target, request.url), 303)
+  return seeOther(target)
 }

@@ -1,7 +1,8 @@
-import { NextResponse, type NextRequest } from 'next/server'
+import type { NextRequest } from 'next/server'
 import { isLocale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { isLinkToken, storeLinkToken } from '@/server/auth/linkToken'
+import { seeOther } from '@/server/http'
 
 /**
  * GET /api/auth/link/?to=reset|partner&token=…&lang=… — the target of password mails.
@@ -16,7 +17,7 @@ export async function GET(request: NextRequest) {
   const token = sp.get('token')
   const path = to === 'partner' ? href(locale, { key: 'partnerArea', section: 'set-password' }) : href(locale, { key: 'resetPassword' })
   if (isLinkToken(token)) await storeLinkToken(token)
-  const res = NextResponse.redirect(new URL(`${path}?link=1`, request.url), 303)
+  const res = seeOther(`${path}?link=1`)
   res.headers.set('Cache-Control', 'private, no-store')
   res.headers.set('Referrer-Policy', 'no-referrer')
   return res

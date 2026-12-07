@@ -17,6 +17,16 @@ export function assertSameOrigin(request: Request): void {
   }
 }
 
+/**
+ * 303 redirect to a path on this site. The Location stays relative on purpose: behind the
+ * reverse proxy `request.url` is the internal address (https://localhost:3000/…), and a
+ * redirect built from it sends the browser there.
+ */
+export function seeOther(path: string): Response {
+  if (!path.startsWith('/') || path.startsWith('//')) throw new Error(`seeOther needs a site path, got "${path}"`)
+  return new Response(null, { status: 303, headers: { Location: path } })
+}
+
 /** Largest request body the JSON APIs accept (the biggest real one is a few KB). */
 export const MAX_JSON_BYTES = 128 * 1024
 

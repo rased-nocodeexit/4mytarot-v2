@@ -26,7 +26,7 @@ case "$VERSION_CODENAME" in noble|resolute) ;; *) echo "warning: tested on Ubunt
 step "Base packages, time zone UTC (the job schedule is in UTC)"
 timedatectl set-timezone Etc/UTC
 apt-get update -qq
-apt-get install -y -qq ca-certificates curl gnupg ufw fail2ban unattended-upgrades logrotate nginx certbot openssl git >/dev/null
+apt-get install -y -qq ca-certificates curl gnupg ufw fail2ban unattended-upgrades logrotate nginx libnginx-mod-http-brotli-filter certbot openssl git >/dev/null
 systemctl enable --now fail2ban unattended-upgrades >/dev/null
 
 step "Swap (4 GB): the build needs more memory than the running site"
@@ -155,6 +155,7 @@ systemctl enable pm2-tarot >/dev/null 2>&1 || true
 
 step "nginx"
 install -d -m 755 /var/www/letsencrypt
+install -d -o www-data -g www-data -m 700 /var/cache/nginx/4mytarot   # page cache (00-4mytarot-limits.conf)
 rm -f /etc/nginx/sites-enabled/default
 install -m 644 "$HERE/nginx/4mytarot-common.conf" /etc/nginx/snippets/4mytarot-common.conf
 install -m 644 "$HERE/nginx/4mytarot-tls.conf" /etc/nginx/snippets/4mytarot-tls.conf

@@ -1,9 +1,10 @@
-import { NextResponse, type NextRequest } from 'next/server'
+import type { NextRequest } from 'next/server'
 import { isLocale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { createSession } from '@/server/auth/session'
 import { completeVerification } from '@/server/auth/signup'
 import { consumeVerifyLink } from '@/server/auth/tokens'
+import { seeOther } from '@/server/http'
 
 /**
  * Link from the verification mail: verifies the address. It signs in only in the browser
@@ -16,9 +17,9 @@ export async function GET(request: NextRequest) {
   const locale = isLocale(lang) ? lang : 'de'
   const token = (request.nextUrl.searchParams.get('token') ?? '').slice(0, 200)
   const verified = token ? await consumeVerifyLink(token) : null
-  if (!verified) return NextResponse.redirect(new URL(`/${locale}/?verified=invalid`, request.url), 303)
+  if (!verified) return seeOther(`/${locale}/?verified=invalid`)
   const { sameBrowser } = await completeVerification(verified)
-  if (!sameBrowser) return NextResponse.redirect(new URL(`${href(locale, { key: 'login' })}?verified=1`, request.url), 303)
+  if (!sameBrowser) return seeOther(`${href(locale, { key: 'login' })}?verified=1`)
   await createSession(verified.userId)
-  return NextResponse.redirect(new URL(`/${locale}/?verified=1`, request.url), 303)
+  return seeOther(`/${locale}/?verified=1`)
 }

@@ -24,8 +24,12 @@ export interface SitemapCheck {
   responseTime: number
 }
 
-/** v1 minimum URL counts per file (a sudden drop means a broken data source). */
-const MIN_URLS: Record<string, number> = { 'sitemap.xml': 3, 'sitemap-main.xml': 150, 'sitemap-lexikon.xml': 450, 'sitemap-seo-articles.xml': 1200 }
+/**
+ * Minimum URL counts per file (a sudden drop means a broken data source). The article sitemap
+ * lists only the indexable sections (cardArticleIndexShared.ts: 78 German love articles now);
+ * v1's 1200 dated from before that policy and raised a false alarm every day.
+ */
+const MIN_URLS: Record<string, number> = { 'sitemap.xml': 3, 'sitemap-main.xml': 150, 'sitemap-lexikon.xml': 450, 'sitemap-seo-articles.xml': 70 }
 
 async function checkSitemap(url: string, isIndex: boolean): Promise<SitemapCheck> {
   const name = url.split('/').pop() || url
