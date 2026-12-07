@@ -50,11 +50,11 @@ export function BarChart({
                 x2={width}
                 y1={y}
                 y2={y}
-                className={tick === 0 ? 'stroke-line' : 'stroke-line opacity-70'}
+                className={tick === 0 ? 'stroke-[var(--line-strong)]' : 'stroke-line'}
                 strokeWidth={1}
-                strokeDasharray={tick === 0 ? undefined : '2 5'}
+                strokeDasharray={tick === 0 ? undefined : '3 4'}
               />
-              <text x={0} y={y - 4} className="fill-ink-muted text-[10px] font-medium">
+              <text x={0} y={y - 5} className="fill-ink-muted text-[10px] tabular-nums">
                 {format(tick)}
               </text>
             </g>
@@ -69,11 +69,11 @@ export function BarChart({
           return (
             <g key={d.label} className="group">
               <title>{`${d.label}: ${format(d.value)}`}</title>
-              <rect x={i * slot} y={top} width={slot} height={plotH} rx={6} className="fill-transparent transition group-hover:fill-accent/[0.06]" />
+              <rect x={i * slot} y={top} width={slot} height={plotH} rx={4} className="fill-transparent transition-colors group-hover:fill-ink/[0.05]" />
               {h > 0 ? (
                 <path
                   d={`M${x},${top + plotH} V${y + r} Q${x},${y} ${x + r},${y} H${x + barW - r} Q${x + barW},${y} ${x + barW},${y + r} V${top + plotH} Z`}
-                  className={cn('fill-accent transition-opacity', latest ? 'opacity-100' : 'opacity-55 group-hover:opacity-90')}
+                  className={cn('fill-accent transition-opacity', latest ? 'opacity-100' : 'opacity-45 group-hover:opacity-85')}
                 />
               ) : null}
               {i % labelEvery === 0 || latest ? (
@@ -81,7 +81,7 @@ export function BarChart({
                   x={i * slot + slot / 2}
                   y={height - 6}
                   textAnchor="middle"
-                  className={cn('text-[10px]', latest ? 'fill-ink font-semibold' : 'fill-ink-muted')}
+                  className={cn('text-[10px]', latest ? 'fill-ink font-medium' : 'fill-ink-muted')}
                 >
                   {d.label}
                 </text>
@@ -91,7 +91,7 @@ export function BarChart({
         })}
       </svg>
       <details className="group/table text-xs text-ink-muted">
-        <summary className="inline-flex min-h-8 cursor-pointer items-center rounded-md px-1 font-semibold select-none hover:text-ink">
+        <summary className="inline-flex min-h-8 cursor-pointer items-center rounded-md px-1 font-medium select-none hover:text-ink">
           {tableLabel}
         </summary>
         <table className="mt-2 w-full text-left">
@@ -113,7 +113,7 @@ export function BarChart({
 
 /**
  * Tiny trend line for KPI cards (decorative: the card states the number in text, so the
- * SVG is aria-hidden). 2 px accent line over a soft area, last point marked.
+ * SVG is aria-hidden). A thin accent line over a soft area.
  */
 export function Sparkline({ values, className }: { values: number[]; className?: string }) {
   if (values.length < 2) return null
@@ -126,12 +126,10 @@ export function Sparkline({ values, className }: { values: number[]; className?:
   const pts = values.map((v, i) => [pad + (i / (values.length - 1)) * (w - pad * 2), pad + (1 - (v - min) / span) * (h - pad * 2)] as const)
   const line = pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`).join(' ')
   const area = `${line} L${pts[pts.length - 1][0].toFixed(1)},${h} L${pts[0][0].toFixed(1)},${h} Z`
-  const [lx, ly] = pts[pts.length - 1]
   return (
     <svg viewBox={`0 0 ${w} ${h}`} aria-hidden className={cn('h-8 w-full overflow-visible', className)} preserveAspectRatio="none">
-      <path d={area} className="fill-accent/10" />
-      <path d={line} className="fill-none stroke-accent" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
-      <circle cx={lx} cy={ly} r={3} className="fill-accent stroke-surface-raised" strokeWidth={2} vectorEffect="non-scaling-stroke" />
+      <path d={area} className="fill-accent/[0.12]" />
+      <path d={line} className="fill-none stroke-accent" strokeWidth={1.75} strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
     </svg>
   )
 }
@@ -141,19 +139,19 @@ export function ShareBars({ data, format = (n) => n.toLocaleString('de-CH') }: {
   const max = Math.max(1, ...data.map((d) => d.value))
   const total = data.reduce((sum, d) => sum + d.value, 0)
   return (
-    <ul className="flex flex-col gap-4">
+    <ul className="flex flex-col gap-3.5">
       {data.map((d) => (
         <li key={d.label} className="text-[0.8125rem]">
           <div className="flex items-baseline justify-between gap-3">
-            <span className="truncate font-semibold text-ink">{d.label}</span>
+            <span className="truncate font-medium text-ink">{d.label}</span>
             <span className="text-ink-muted tabular-nums">
-              <span className="font-semibold text-ink">{format(d.value)}</span>
-              {total > 0 ? <span className="ml-1.5 text-xs">{Math.round((d.value / total) * 100)}%</span> : null}
+              <span className="font-medium text-ink">{format(d.value)}</span>
+              {total > 0 ? <span className="ml-1.5 inline-block min-w-8 text-right text-xs">{Math.round((d.value / total) * 100)}%</span> : null}
             </span>
           </div>
-          <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-surface-sunken ring-1 ring-line ring-inset" aria-hidden>
+          <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-ink/[0.08]" aria-hidden>
             <div
-              className="h-full rounded-full bg-[linear-gradient(90deg,var(--color-uv-400),var(--color-uv-600))] dark:bg-[linear-gradient(90deg,var(--color-uv-400),var(--color-uv-300))]"
+              className="h-full rounded-full bg-accent"
               style={{ width: `${(d.value / max) * 100}%` }}
             />
           </div>

@@ -321,17 +321,17 @@ export function PricingWhy({ t, locale }: SectionProps) {
           <h2 id="trust-heading" className="scroll-mt-28 text-[2rem] leading-tight text-ink sm:text-[2.6rem]">
             {t('trust.title')}
           </h2>
-          <dl className="mt-8 divide-y divide-line border-y border-line">
+          <ul className="mt-8 divide-y divide-line border-y border-line">
             {trust.map((item) => (
-              <div key={item.title} className="flex items-start gap-3 py-4">
+              <li key={item.title} className="flex items-start gap-3 py-4">
                 <Tick />
                 <div>
-                  <dt className="text-[0.97rem] font-semibold leading-snug text-ink">{item.title}</dt>
-                  <dd className="mt-1 text-[0.92rem] leading-relaxed text-ink-muted">{item.description}</dd>
+                  <p className="text-[0.97rem] font-semibold leading-snug text-ink">{item.title}</p>
+                  <p className="mt-1 text-[0.92rem] leading-relaxed text-ink-muted">{item.description}</p>
                 </div>
-              </div>
+              </li>
             ))}
-          </dl>
+          </ul>
           <h3 className={cn(meta, 'mb-4 mt-10 font-sans text-accent')}>{t('expectations.title')}</h3>
           <ul className="space-y-3">
             {expectations.map((text) => (

@@ -49,7 +49,7 @@ export function LanguageSwitcher({ locale, label, className }: { locale: Locale;
     <Popover.Root onOpenChange={(open) => open && load()}>
       <Popover.Trigger
         className={cn('flex h-10 items-center gap-1.5 rounded-full px-3 text-sm font-bold uppercase text-ink/80 transition hover:bg-ink/[0.05] hover:text-ink', className)}
-        aria-label={label}
+        aria-label={label + ": " + locale.toUpperCase()}
       >
         <Globe className="size-4" aria-hidden />
         {locale}

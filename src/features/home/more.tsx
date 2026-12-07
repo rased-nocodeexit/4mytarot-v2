@@ -566,17 +566,17 @@ export function DecisionMirror({ t, locale }: SectionProps) {
             title={t('dashboard.decisionMirror.title')}
             intro={t('dashboard.decisionMirror.description')}
           />
-          <dl className="scene-in mt-8 divide-y divide-line border-y border-line">
+          <ul className="scene-in mt-8 divide-y divide-line border-y border-line">
             {positions.map((pos) => (
-              <div key={pos.key} className="flex items-start gap-4 py-4">
+              <li key={pos.key} className="flex items-start gap-4 py-4">
                 <IconBox icon={pos.icon} className="size-10" />
                 <div>
-                  <dt className="font-serif text-[1.35rem] leading-tight text-ink">{t(`dashboard.decisionMirror.${pos.key}`)}</dt>
-                  <dd className="mt-0.5 text-[0.95rem] text-ink-muted">{t(`dashboard.decisionMirror.${pos.key}Desc`)}</dd>
+                  <p className="font-serif text-[1.35rem] leading-tight text-ink">{t(`dashboard.decisionMirror.${pos.key}`)}</p>
+                  <p className="mt-0.5 text-[0.95rem] text-ink-muted">{t(`dashboard.decisionMirror.${pos.key}Desc`)}</p>
                 </div>
-              </div>
+              </li>
             ))}
-          </dl>
+          </ul>
           <p className="scene-in mt-6 max-w-xl leading-relaxed text-ink-muted">{t('dashboard.decisionMirror.subtitle')}</p>
           <Cta href={`${href(locale, { key: 'reading' })}?layout=decisionMirror`} className="scene-in mt-7">
             {t('dashboard.decisionMirror.startNow')}

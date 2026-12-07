@@ -17,7 +17,7 @@ function Star({ className }: { className?: string }) {
  */
 export function AuthShell({ children }: { children: ReactNode }) {
   return (
-    <main className="relative isolate grid min-h-dvh lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
+    <main className="relative isolate grid min-h-dvh bg-surface lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
       <div aria-hidden className="lumen-aurora pointer-events-none absolute inset-x-0 top-0 -z-10 h-96 opacity-60 blur-2xl lg:hidden" />
 
       <div className="relative m-3 hidden overflow-hidden rounded-3xl bg-ink-950 p-10 text-white lg:flex lg:flex-col lg:justify-between xl:p-12">
@@ -67,7 +67,11 @@ export function AuthShell({ children }: { children: ReactNode }) {
         </div>
       </div>
 
-      <div className="flex flex-col items-center justify-center px-4 py-10 sm:px-8">
+      <div className="relative isolate flex flex-col items-center justify-center px-4 py-10 sm:px-8">
+        <div
+          aria-hidden
+          className="admin-grid pointer-events-none absolute inset-0 -z-10 opacity-70 [mask-image:radial-gradient(ellipse_55%_50%_at_50%_50%,#000_5%,transparent_80%)]"
+        />
         <div className="mb-8 lg:hidden">
           <Logo eager className="h-9 w-auto" />
         </div>

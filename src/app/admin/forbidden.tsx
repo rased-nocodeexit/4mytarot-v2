@@ -8,16 +8,16 @@ export default function AdminForbidden() {
   return (
     <main className="relative isolate grid min-h-dvh place-items-center px-4 py-12">
       <div aria-hidden className="lumen-aurora pointer-events-none absolute inset-x-0 top-0 -z-10 h-96 opacity-60 blur-2xl" />
-      <div className="w-full max-w-md rounded-3xl bg-surface-raised p-7 text-center shadow-[var(--shadow-float)] ring-1 ring-line sm:p-9">
-        <span className={`mx-auto grid size-14 place-items-center rounded-2xl ring-1 ring-inset ${TONE_SOFT.danger}`} aria-hidden>
-          <ShieldX className="size-6" />
+      <div className="w-full max-w-[25rem] rounded-4xl bg-surface-raised p-6 text-center shadow-[var(--shadow-float)] ring-1 ring-line sm:p-8">
+        <span className={`mx-auto grid size-11 place-items-center rounded-xl ring-1 ring-inset ${TONE_SOFT.danger}`} aria-hidden>
+          <ShieldX className="size-5" />
         </span>
-        <h1 className="mt-5 text-[2rem] leading-tight font-[450] tracking-[-0.02em] text-ink">Kein Zugriff</h1>
-        <p className="mt-2 text-ink-muted">Du hast keine Berechtigung für den Admin-Bereich.</p>
+        <h1 className="mt-4 text-[1.5rem] leading-8 font-semibold tracking-[-0.025em] text-ink">Kein Zugriff</h1>
+        <p className="mt-1.5 leading-6 text-ink-muted">Du hast keine Berechtigung für den Admin-Bereich.</p>
         <p className="mt-1 text-xs text-ink-muted" lang="en">
           You do not have permission to access the admin area.
         </p>
-        <div className="mt-7 flex flex-wrap justify-center gap-2 border-t border-line pt-6">
+        <div className="mt-6 flex flex-wrap justify-center gap-2 border-t border-line pt-5">
           <Link href="/" prefetch={false} className={adminButtonClass('secondary')}>
             Zur Startseite
           </Link>

@@ -11,7 +11,7 @@ export function PageEyebrow() {
   const group = ADMIN_NAV.find((g) => g.items.some((i) => i.id === active))
   if (!group) return null
   return (
-    <p className="mb-2 inline-flex items-center gap-2 text-[0.68rem] font-bold tracking-[0.18em] text-accent uppercase before:size-1.5 before:rounded-full before:bg-highlight">
+    <p className="mb-2 inline-flex items-center gap-2 text-[0.6875rem] font-medium tracking-[0.06em] text-ink-muted uppercase before:size-1.5 before:rounded-full before:bg-accent">
       {t(group.labelKey)}
     </p>
   )

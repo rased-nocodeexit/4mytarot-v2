@@ -38,9 +38,9 @@ export function MfaVerifyForm() {
       <span className="grid size-12 place-items-center rounded-2xl bg-accent-soft text-accent ring-1 ring-accent/15" aria-hidden>
         <KeyRound className="size-5" />
       </span>
-      <h1 className="mt-5 text-[2rem] leading-tight font-[450] tracking-[-0.02em] text-ink sm:text-[2.4rem]">{t('adminv2.mfa.title')}</h1>
-      <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-muted">{t('adminv2.mfa.subtitle')}</p>
-      <form onSubmit={onSubmit} className="mt-7 flex flex-col gap-5" noValidate>
+      <h1 className="mt-5 text-[1.5rem] leading-8 font-semibold tracking-[-0.025em] text-ink">{t('adminv2.mfa.title')}</h1>
+      <p className="mt-1.5 text-[0.875rem] leading-6 text-ink-muted">{t('adminv2.mfa.subtitle')}</p>
+      <form onSubmit={onSubmit} className="mt-6 flex flex-col gap-4" noValidate>
         <Field label={mode === 'otp' ? t('adminv2.mfa.code') : t('adminv2.mfa.recoveryCode')} error={error}>
           <Input
             value={value}
@@ -53,7 +53,7 @@ export function MfaVerifyForm() {
             required
           />
         </Field>
-        <Button type="submit" variant="primary" className="h-12 w-full text-[0.95rem] sm:h-12" loading={pending}>
+        <Button type="submit" variant="primary" className="h-11 w-full text-sm sm:h-10" loading={pending}>
           {t('adminv2.mfa.verify')}
         </Button>
       </form>

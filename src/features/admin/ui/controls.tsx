@@ -77,7 +77,7 @@ export function Field({
   return (
     <FieldContext.Provider value={{ id, describedBy, invalid: Boolean(errorText) }}>
       <div className={cn('flex flex-col gap-1.5', className)}>
-        <label htmlFor={id} className={cn('text-[0.8125rem] font-medium text-ink', labelHidden && 'sr-only')}>
+        <label htmlFor={id} className={cn('text-[0.8125rem] leading-5 font-medium text-ink', labelHidden && 'sr-only')}>
           {label}
           {required ? (
             <span className={cn('ml-0.5', TONE_TEXT.danger)} aria-hidden>
@@ -87,12 +87,12 @@ export function Field({
         </label>
         {children}
         {hint ? (
-          <p id={hintId} className="text-xs leading-relaxed text-ink-muted">
+          <p id={hintId} className="text-xs leading-5 text-ink-muted">
             {hint}
           </p>
         ) : null}
         {errorText ? (
-          <p id={errorId} className={cn('text-xs font-semibold', TONE_TEXT.danger)}>
+          <p id={errorId} className={cn('text-xs leading-5 font-medium', TONE_TEXT.danger)}>
             {errorText}
           </p>
         ) : null}
@@ -112,9 +112,9 @@ function useFieldProps(id?: string, required?: boolean) {
 }
 
 const CONTROL =
-  'w-full rounded-md bg-surface-raised px-3 text-sm text-ink ring-1 ring-inset ring-line ' +
-  'placeholder:text-ink-muted/70 outline-none transition duration-150 hover:ring-ink/25 ' +
-  'focus-visible:ring-2 focus-visible:ring-ink focus:ring-2 focus:ring-ink disabled:cursor-not-allowed disabled:opacity-60 ' +
+  'w-full rounded-lg bg-surface-raised px-3 text-[0.8125rem] text-ink shadow-[var(--sh-pop)] ring-1 ring-inset ring-[var(--line-strong)] ' +
+  'placeholder:text-ink-muted/75 outline-none transition-shadow duration-150 hover:ring-ink/35 ' +
+  'focus-visible:ring-2 focus-visible:ring-accent focus:ring-2 focus:ring-accent disabled:cursor-not-allowed disabled:bg-surface-sunken disabled:opacity-60 ' +
   'aria-[invalid=true]:ring-2 aria-[invalid=true]:ring-[hsl(4_75%_52%/0.7)] dark:aria-[invalid=true]:ring-[hsl(4_90%_68%/0.7)]'
 const CONTROL_H = 'h-11 sm:h-9'
 
@@ -182,13 +182,13 @@ export function Switch({
         // Invisible hit-area extension: ≥ 44 px tall on touch without changing the layout.
         'before:absolute before:-inset-x-1 before:-inset-y-3 before:content-[""]',
         size === 'sm' ? 'h-5 w-9' : 'h-6 w-11',
-        checked ? 'bg-accent shadow-[inset_0_0_0_1px_hsl(42_80%_30%/0.15)]' : 'bg-ink/15 ring-1 ring-inset ring-ink/10 dark:bg-ink/25',
+        checked ? 'bg-accent shadow-[inset_0_0_0_1px_hsl(42_80%_30%/0.15)]' : 'bg-ink/20 ring-1 ring-inset ring-ink/10 hover:bg-ink/25 dark:bg-ink/25 dark:hover:bg-ink/30',
       )}
     >
       <span
         aria-hidden
         className={cn(
-          'inline-block rounded-full bg-white shadow-[0_1px_3px_hsl(42_80%_9%/0.3)] transition-transform duration-200',
+          'inline-block rounded-full bg-white shadow-[0_1px_2px_hsl(40_30%_9%/0.35),0_0_0_0.5px_hsl(40_30%_9%/0.08)] transition-transform duration-200 ease-out',
           size === 'sm' ? 'size-4' : 'size-5',
           checked ? (size === 'sm' ? 'translate-x-[1.125rem]' : 'translate-x-[1.375rem]') : 'translate-x-0.5',
         )}
@@ -219,7 +219,7 @@ export function Checkbox({
       <input
         type="checkbox"
         id={inputId}
-        className="size-[1.05rem] cursor-pointer rounded-lg border-line accent-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2"
+        className="size-4 cursor-pointer rounded border-line accent-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2"
         {...props}
       />
       {label ? (
@@ -246,14 +246,14 @@ export function SearchInput({
 }) {
   return (
     <div className={cn('relative', className)}>
-      <Search className="pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-ink-muted" aria-hidden />
+      <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-ink-muted" aria-hidden />
       <input
         type="search"
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
         aria-label={label}
-        className={cn(CONTROL, CONTROL_H, 'rounded-md bg-surface-raised pl-10')}
+        className={cn(CONTROL, CONTROL_H, 'pl-9')}
       />
     </div>
   )
@@ -274,7 +274,7 @@ export function Segmented<T extends string>({
   className?: string
 }) {
   return (
-    <div role="radiogroup" aria-label={label} className={cn('inline-flex flex-wrap gap-0.5 rounded-md bg-surface-sunken p-1 ring-1 ring-line', className)}>
+    <div role="radiogroup" aria-label={label} className={cn('inline-flex flex-wrap gap-0.5 rounded-[0.625rem] bg-surface-sunken p-0.5 ring-1 ring-inset ring-line', className)}>
       {options.map((o) => {
         const active = o.value === value
         return (
@@ -285,8 +285,8 @@ export function Segmented<T extends string>({
             aria-checked={active}
             onClick={() => onChange(o.value)}
             className={cn(
-              'h-11 cursor-pointer rounded-md px-3.5 text-[0.8125rem] font-semibold transition duration-150 focus-visible:outline-2 sm:h-8',
-              active ? 'bg-surface-raised text-ink shadow-[var(--shadow-card)] ring-1 ring-line' : 'text-ink-muted hover:text-ink',
+              'h-11 cursor-pointer rounded-lg px-3 text-[0.8125rem] font-medium transition duration-150 focus-visible:outline-2 sm:h-8',
+              active ? 'bg-surface-raised text-ink shadow-[var(--sh-pop)] ring-1 ring-line' : 'text-ink-muted hover:bg-ink/[0.04] hover:text-ink',
             )}
           >
             {o.label}

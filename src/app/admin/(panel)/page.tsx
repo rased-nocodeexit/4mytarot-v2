@@ -51,11 +51,9 @@ const n = (v: number) => v.toLocaleString('de-DE')
 
 function SectionTitle({ title, description }: { title: string; description: string }) {
   return (
-    <div className="flex items-end justify-between gap-4 border-b border-line pb-3">
-      <div>
-        <h2 className="text-[1.45rem] leading-tight text-ink sm:text-[1.6rem]">{title}</h2>
-        <p className="mt-1 text-[0.84rem] text-ink-muted">{description}</p>
-      </div>
+    <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+      <h2 className="text-[0.9375rem] leading-6 font-semibold tracking-[-0.012em] text-ink">{title}</h2>
+      <p className="text-[0.8125rem] leading-5 text-ink-muted">{description}</p>
     </div>
   )
 }
@@ -105,8 +103,8 @@ async function Dashboard() {
   return (
     <>
       <PageHeader title={t('admin.dashboard.title')} description={t('admin.dashboard.subtitle')} />
-      <div className="flex flex-col gap-12">
-        <section className="flex flex-col gap-4" aria-labelledby="dash-revenue">
+      <div className="flex flex-col gap-10">
+        <section className="flex flex-col gap-3" aria-labelledby="dash-revenue">
           <div id="dash-revenue">
             <SectionTitle title={t('admin.dashboard.revenue')} description={t('admin.dashboard.revenueSectionDescription')} />
           </div>
@@ -115,14 +113,13 @@ async function Dashboard() {
               label={t('admin.stats.totalUsers')}
               value={n(s.totalUsers)}
               icon={<Users />}
-              tone="info"
               hint={`${n(s.verifiedUsers)} ${t('admin.dashboard.verifiedSuffix')}`}
             />
             <StatCard
               label={t('admin.stats.totalRevenue')}
               value={euro(s.totalRevenue)}
               icon={<CreditCard />}
-              tone="success"
+              tone="accent"
               visual={hasRevenue ? <Sparkline values={series.map((m) => m.revenue)} /> : undefined}
               hint={
                 <>
@@ -144,7 +141,7 @@ async function Dashboard() {
               hint={`${n(s.trialSubscriptions)} ${t('admin.dashboard.activeTrialsSuffix')}`}
             />
           </StatGrid>
-          <div className="grid gap-4 lg:grid-cols-3">
+          <div className="grid gap-3 lg:grid-cols-3">
             <Panel className="lg:col-span-2">
               <PanelHeader title={t('admin.dashboard.revenueChart')} description={t('admin.dashboard.revenueChartDescription')} />
               <PanelBody>
@@ -181,7 +178,7 @@ async function Dashboard() {
           </div>
         </section>
 
-        <section className="flex flex-col gap-4" aria-labelledby="dash-activity">
+        <section className="flex flex-col gap-3" aria-labelledby="dash-activity">
           <div id="dash-activity">
             <SectionTitle title={t('admin.dashboard.activity')} description={t('admin.dashboard.activitySectionDescription')} />
           </div>
@@ -190,7 +187,7 @@ async function Dashboard() {
             <StatCard label={t('admin.stats.readingsMonth')} value={n(s.readingsMonth)} icon={<CalendarDays />} />
             <StatCard label={t('admin.stats.readingsYear')} value={n(s.readingsYear)} icon={<TrendingUp />} />
             <StatCard label={t('admin.stats.singleCardReadings')} value={n(s.singleCardReadings)} icon={<Layers />} />
-            <StatCard label={t('admin.stats.freeReadings')} value={n(s.freeReadings)} icon={<Gift />} tone="success" />
+            <StatCard label={t('admin.stats.freeReadings')} value={n(s.freeReadings)} icon={<Gift />} />
             <StatCard label={t('admin.stats.paidReadings')} value={n(s.paidReadings)} icon={<DollarSign />} />
           </StatGrid>
           <Panel>
@@ -205,7 +202,7 @@ async function Dashboard() {
           </Panel>
         </section>
 
-        <section className="flex flex-col gap-4" aria-labelledby="dash-trials">
+        <section className="flex flex-col gap-3" aria-labelledby="dash-trials">
           <div id="dash-trials">
             <SectionTitle title={t('admin.dashboard.trialConversions')} description={t('admin.dashboard.trialConversionsDescription')} />
           </div>
@@ -214,38 +211,33 @@ async function Dashboard() {
               label={t('admin.dashboard.activeTrials')}
               value={n(s.trialSubscriptions)}
               icon={<Clock />}
-              tone="warning"
               hint={t('admin.dashboard.activeTrialsHint')}
             />
             <StatCard
               label={t('admin.dashboard.convertedTotal')}
               value={n(s.convertedTrials)}
               icon={<ArrowRightLeft />}
-              tone="success"
               hint={t('admin.dashboard.convertedTotalHint')}
             />
-            <div className="relative flex flex-col bg-surface-raised p-4 sm:p-5">
-              <div className="flex items-center gap-2.5">
-                <IconTile>
+            <div className="relative flex flex-col bg-surface-raised p-4 sm:px-5">
+              <div className="flex items-start justify-between gap-3">
+                <p className="min-w-0 pt-0.5 text-[0.8125rem] leading-5 font-medium text-ink-muted">{t('admin.dashboard.conversionRate')}</p>
+                <IconTile tone="accent" className="size-7 rounded-lg [&_svg]:size-3.5">
                   <TrendingUp />
                 </IconTile>
-                <p className="text-[0.8125rem] leading-snug font-semibold text-ink-muted">{t('admin.dashboard.conversionRate')}</p>
               </div>
-              <p className="mt-3 font-serif text-[2rem] leading-none font-[450] tracking-[-0.02em] text-ink tabular-nums">{pool > 0 ? `${rate}%` : '–'}</p>
+              <p className="mt-2 text-[1.625rem] leading-8 font-semibold tracking-[-0.03em] text-ink tabular-nums">{pool > 0 ? `${rate}%` : '–'}</p>
               <div
-                className="mt-3 h-2 overflow-hidden rounded-full bg-surface-sunken ring-1 ring-line ring-inset"
+                className="mt-2 h-1.5 overflow-hidden rounded-full bg-ink/[0.08]"
                 role="progressbar"
                 aria-valuemin={0}
                 aria-valuemax={100}
                 aria-valuenow={rate}
                 aria-label={t('admin.dashboard.conversionRate')}
               >
-                <div
-                  className="h-full rounded-full bg-[linear-gradient(90deg,var(--color-uv-400),var(--color-uv-600))] dark:bg-[linear-gradient(90deg,var(--color-uv-400),var(--color-uv-300))]"
-                  style={{ width: `${rate}%` }}
-                />
+                <div className="h-full rounded-full bg-accent" style={{ width: `${rate}%` }} />
               </div>
-              <p className="mt-2 text-xs text-ink-muted">
+              <p className="mt-2 text-xs leading-5 text-ink-muted tabular-nums">
                 {n(s.convertedTrials)} / {n(pool)} {t('admin.dashboard.trialsConvertedSuffix')}
               </p>
             </div>
@@ -282,7 +274,7 @@ async function Dashboard() {
                   <tbody>
                     {s.trialHistory.map((e) => (
                       <tr key={e.id} className={TABLE.row}>
-                        <td className={TABLE.td}>{e.email ?? '–'}</td>
+                        <td className={cn(TABLE.td, 'font-medium')}>{e.email ?? '–'}</td>
                         <td className={TABLE.td}>
                           {e.kind === 'trial' ? (
                             <Badge tone="warning">{t('admin.dashboard.subsTrial')}</Badge>

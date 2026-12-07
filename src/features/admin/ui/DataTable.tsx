@@ -102,10 +102,10 @@ export function DataTable<T>({
   return (
     <div className="flex flex-col">
       {search || toolbar ? (
-        <div className="flex flex-wrap items-center gap-2 border-b border-line px-3 py-3 sm:px-4">
+        <div className="flex flex-wrap items-center gap-2 border-b border-line px-4 py-3 sm:px-5">
           {search ? (
             <SearchInput
-              className="w-full sm:w-80"
+              className="w-full sm:w-72"
               value={query}
               onChange={(v) => {
                 setQuery(v)
@@ -145,20 +145,20 @@ export function DataTable<T>({
                         type="button"
                         onClick={() => toggleSort(col.id)}
                         className={cn(
-                          '-mx-1.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-1.5 py-0.5 uppercase transition hover:bg-ink/[0.05] hover:text-ink focus-visible:outline-2',
-                          active && 'text-accent',
+                          '-mx-1.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-1.5 py-1 tracking-[inherit] uppercase transition-colors hover:bg-ink/[0.06] hover:text-ink focus-visible:outline-2',
+                          active && 'text-ink',
                         )}
                         aria-label={t('adminv2.table.sortBy', { column: label })}
                       >
                         {col.header}
                         {active ? (
                           sort!.dir === 'asc' ? (
-                            <ArrowUp className="size-3.5" aria-hidden />
+                            <ArrowUp className="size-3 text-accent" aria-hidden />
                           ) : (
-                            <ArrowDown className="size-3.5" aria-hidden />
+                            <ArrowDown className="size-3 text-accent" aria-hidden />
                           )
                         ) : (
-                          <ArrowUpDown className="size-3 opacity-40" aria-hidden />
+                          <ArrowUpDown className="size-3 opacity-35" aria-hidden />
                         )}
                       </button>
                     ) : (
@@ -172,10 +172,12 @@ export function DataTable<T>({
           <tbody>
             {visible.length === 0 ? (
               <tr>
-                <td colSpan={columns.length} className="px-4 py-12 text-center text-ink-muted">
-                  <span className="mx-auto block max-w-sm rounded-2xl border border-dashed border-line bg-surface-sunken/40 px-6 py-8 text-[0.8125rem]">
-                    {empty ?? t('adminv2.table.empty')}
-                  </span>
+                <td colSpan={columns.length} className="relative isolate overflow-hidden px-4 py-14 text-center text-ink-muted">
+                  <span
+                    aria-hidden
+                    className="admin-grid pointer-events-none absolute inset-0 -z-10 opacity-60 [mask-image:radial-gradient(ellipse_50%_80%_at_50%_50%,#000_10%,transparent_75%)]"
+                  />
+                  <span className="mx-auto block max-w-sm text-[0.8125rem] leading-5">{empty ?? t('adminv2.table.empty')}</span>
                 </td>
               </tr>
             ) : (
@@ -185,8 +187,8 @@ export function DataTable<T>({
                     <td
                       key={col.id}
                       className={cn(
-                        'px-4 align-middle text-ink',
-                        dense ? 'py-2' : 'py-3',
+                        'px-4 align-middle text-ink first:pl-4 sm:first:pl-5 sm:last:pr-5',
+                        dense ? 'py-1.5' : 'py-2.5',
                         col.align === 'right' && 'text-right',
                         col.align === 'center' && 'text-center',
                         col.className,
@@ -202,8 +204,8 @@ export function DataTable<T>({
         </table>
       </div>
       {filtered.length > 10 ? (
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line bg-surface-sunken/30 px-4 py-2.5 text-[0.8125rem] text-ink-muted">
-          <p aria-live="polite" className="font-medium tabular-nums">{t('adminv2.table.rows', { from, to, total: filtered.length })}</p>
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-4 py-2 text-[0.8125rem] text-ink-muted sm:px-5">
+          <p aria-live="polite" className="tabular-nums">{t('adminv2.table.rows', { from, to, total: filtered.length })}</p>
           <div className="flex w-full min-w-0 items-center justify-between gap-1 sm:w-auto sm:justify-end sm:gap-2">
             <label className="flex items-center gap-2 whitespace-nowrap">
               <span className="sr-only sm:not-sr-only">{t('adminv2.table.perPage')}</span>
@@ -220,7 +222,7 @@ export function DataTable<T>({
             <Button size="icon" variant="ghost" onClick={() => setPage(current - 1)} disabled={current === 0} aria-label={t('adminv2.table.prev')}>
               <ChevronLeft aria-hidden />
             </Button>
-            <span className="font-semibold whitespace-nowrap text-ink tabular-nums">{t('adminv2.table.page', { page: current + 1, pages })}</span>
+            <span className="px-1 font-medium whitespace-nowrap text-ink tabular-nums">{t('adminv2.table.page', { page: current + 1, pages })}</span>
             <Button
               size="icon"
               variant="ghost"

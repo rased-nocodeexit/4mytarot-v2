@@ -9,11 +9,11 @@ export type Tone = 'neutral' | 'success' | 'warning' | 'danger' | 'info' | 'acce
 export const TONE_SOFT: Record<Tone, string> = {
   neutral: 'bg-surface-sunken text-ink-muted ring-line',
   success:
-    'bg-[hsl(152_60%_94%)] text-[hsl(152_60%_24%)] ring-[hsl(152_45%_40%/0.22)] dark:bg-[hsl(152_55%_45%/0.14)] dark:text-[hsl(152_60%_74%)] dark:ring-[hsl(152_55%_60%/0.22)]',
+    'bg-[hsl(152_50%_95.5%)] text-[hsl(152_60%_23%)] ring-[hsl(152_45%_40%/0.2)] dark:bg-[hsl(152_55%_45%/0.14)] dark:text-[hsl(152_60%_74%)] dark:ring-[hsl(152_55%_60%/0.22)]',
   warning:
-    'bg-[hsl(40_100%_93%)] text-[hsl(30_80%_28%)] ring-[hsl(36_80%_45%/0.25)] dark:bg-[hsl(40_100%_55%/0.13)] dark:text-[hsl(40_95%_74%)] dark:ring-[hsl(40_90%_60%/0.22)]',
+    'bg-[hsl(42_90%_95%)] text-[hsl(30_80%_27%)] ring-[hsl(36_70%_45%/0.22)] dark:bg-[hsl(40_100%_55%/0.13)] dark:text-[hsl(40_95%_74%)] dark:ring-[hsl(40_90%_60%/0.22)]',
   danger:
-    'bg-[hsl(4_90%_95%)] text-[hsl(4_70%_38%)] ring-[hsl(4_70%_50%/0.22)] dark:bg-[hsl(4_90%_60%/0.14)] dark:text-[hsl(4_95%_80%)] dark:ring-[hsl(4_90%_65%/0.25)]',
+    'bg-[hsl(4_80%_96.5%)] text-[hsl(4_70%_38%)] ring-[hsl(4_70%_50%/0.2)] dark:bg-[hsl(4_90%_60%/0.14)] dark:text-[hsl(4_95%_80%)] dark:ring-[hsl(4_90%_65%/0.25)]',
   info: 'bg-accent-soft text-accent ring-accent/20',
   accent: 'bg-accent-soft text-accent ring-accent/25',
 }

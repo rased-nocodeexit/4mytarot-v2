@@ -61,27 +61,27 @@ function ToastView({ item, dismissLabel }: { item: ToastItem; dismissLabel: stri
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
       className={cn(
-        'pointer-events-auto flex w-full animate-fade-up items-start gap-3 rounded-2xl bg-surface-raised p-3 pr-2 text-sm shadow-[var(--shadow-float)] ring-1 ring-line',
+        'pointer-events-auto flex w-full animate-[admin-rise_220ms_cubic-bezier(0.2,0.8,0.2,1)] items-start gap-3 rounded-xl bg-surface-raised p-2.5 pr-1.5 text-[0.8125rem] shadow-[var(--shadow-float)] ring-1 ring-line',
       )}
     >
       <span
         aria-hidden
         className={cn(
-          'grid size-8 shrink-0 place-items-center rounded-xl ring-1 ring-inset',
+          'grid size-7 shrink-0 place-items-center rounded-lg ring-1 ring-inset',
           TONE_SOFT[item.kind === 'error' ? 'danger' : item.kind === 'success' ? 'success' : 'info'],
         )}
       >
         <Icon className="size-4" />
       </span>
       <div className="min-w-0 flex-1 pt-1">
-        <p className="font-semibold text-ink">{item.title}</p>
+        <p className="leading-5 font-medium text-ink">{item.title}</p>
         {item.description ? <p className="mt-0.5 break-words text-[0.8125rem] text-ink-muted">{item.description}</p> : null}
       </div>
       <button
         type="button"
         onClick={() => dismissToast(item.id)}
         aria-label={dismissLabel}
-        className="grid size-9 shrink-0 place-items-center rounded-md text-ink-muted transition hover:bg-ink/[0.06] hover:text-ink"
+        className="grid size-9 shrink-0 place-items-center rounded-lg text-ink-muted transition-colors hover:bg-ink/[0.06] hover:text-ink sm:size-7"
       >
         <X className="size-4" aria-hidden />
       </button>

@@ -573,25 +573,105 @@
   font-synthesis-weight: auto;
 }
 
-/* Admin CMS: the same black and gold, denser; solid panels so tables stay crisp. */
+/*
+ * Admin CMS: the same black and gold as a calm product console. Three neutral layers
+ * (chrome = sidebar, surface = page, raised = panels), hairlines instead of shadows, one
+ * accent (the brand gold), an 8 px grid and small radii. Every admin component reads these
+ * tokens, so both themes follow. Text tokens keep WCAG 2.2 AA on all three layers.
+ */
 .admin-theme {
-  --surface: hsl(40 8% 3.5%);
-  --surface-raised: hsl(40 6% 7%);
-  --surface-sunken: hsl(40 6% 11%);
-  --line: hsl(43 30% 80% / 0.12);
-  --radius-card: 0.875rem;
+  --surface: hsl(40 6% 5%);
+  --surface-raised: hsl(40 5% 8%);
+  --surface-sunken: hsl(40 5% 11.5%);
+  --admin-chrome: hsl(40 8% 3.4%);
+  --line: hsl(42 24% 86% / 0.1);
+  --line-strong: hsl(42 24% 86% / 0.2);
+  --ink-muted: hsl(40 7% 64%);
+  --accent-soft: hsl(43 70% 60% / 0.11);
+  --sh-card: inset 0 1px 0 hsl(45 60% 92% / 0.025);
+  --sh-float: 0 0 0 1px hsl(0 0% 0% / 0.5), 0 18px 48px -12px hsl(0 0% 0% / 0.85), 0 6px 14px -6px hsl(0 0% 0% / 0.6);
+  --sh-pop: 0 1px 2px hsl(0 0% 0% / 0.5);
+  --radius-card: 0.75rem;
   --radius-xl: 0.5rem;
   --radius-2xl: 0.625rem;
-  --radius-3xl: 0.875rem;
+  --radius-3xl: 0.75rem;
   --radius-4xl: 1rem;
   font-size: 0.875rem;
   line-height: 1.5;
 }
 [data-theme='light'] .admin-theme {
-  --surface: hsl(44 30% 96%);
+  --surface: hsl(42 30% 97.6%);
   --surface-raised: #ffffff;
-  --surface-sunken: hsl(43 24% 93%);
-  --line: hsl(40 16% 86%);
+  --surface-sunken: hsl(42 22% 94.2%);
+  --admin-chrome: hsl(42 26% 95.4%);
+  --line: hsl(40 14% 88.5%);
+  --line-strong: hsl(40 12% 78%);
+  --ink-muted: hsl(40 6% 35%);
+  --accent-soft: hsl(43 62% 90%);
+  --sh-card: 0 1px 2px hsl(40 30% 20% / 0.04);
+  --sh-float: 0 0 0 1px hsl(40 20% 20% / 0.04), 0 16px 40px -12px hsl(40 30% 15% / 0.22), 0 4px 10px -4px hsl(40 30% 15% / 0.1);
+  --sh-pop: 0 1px 2px hsl(40 30% 20% / 0.08);
+}
+
+/* Focus: one ring everywhere, close to the control. */
+.admin-theme :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Quiet scrollbars inside the console (tables, sidebar, dialogs). */
+.admin-theme * {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, var(--ink) 22%, transparent) transparent;
+}
+
+/* Skeleton shimmer (the global reduced-motion rule stops it). */
+@keyframes admin-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+.admin-skeleton {
+  background-color: color-mix(in oklab, var(--ink) 7%, transparent);
+  background-image: linear-gradient(100deg, transparent 30%, color-mix(in oklab, var(--ink) 7%, transparent) 50%, transparent 70%);
+  background-size: 200% 100%;
+  animation: admin-shimmer 1.6s linear infinite;
+}
+
+/* Overlays: dialogs and menus fade in; the sheet slides. */
+@keyframes admin-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes admin-pop {
+  from {
+    opacity: 0;
+    scale: 0.97;
+  }
+}
+@keyframes admin-menu {
+  from {
+    opacity: 0;
+    translate: 0 -4px;
+  }
+}
+@keyframes admin-sheet {
+  from {
+    translate: -100% 0;
+  }
+}
+@keyframes admin-rise {
+  from {
+    opacity: 0;
+    translate: 0 6px;
+  }
+}
+
+/* Dot grid behind empty states and the sign-in screen (decorative). */
+.admin-grid {
+  background-image: radial-gradient(color-mix(in oklab, var(--ink) 13%, transparent) 1px, transparent 1px);
+  background-size: 16px 16px;
 }
 
 /* The site header is clear glass at the top of a page (the opening scene shows through it)

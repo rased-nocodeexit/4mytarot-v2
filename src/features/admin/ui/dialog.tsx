@@ -37,23 +37,23 @@ export function Modal({
   return (
     <RD.Root open={open} onOpenChange={onOpenChange}>
       <RD.Portal>
-        <RD.Overlay className="fixed inset-0 z-50 bg-ink-950/40 backdrop-blur-sm dark:bg-ink-950/65" />
+        <RD.Overlay className="fixed inset-0 z-50 bg-ink-950/45 backdrop-blur-[3px] data-[state=open]:animate-[admin-fade_150ms_ease-out] dark:bg-black/70" />
         <RD.Content
           role={role}
           {...(description ? {} : { 'aria-describedby': undefined })}
           className={cn(
             'fixed top-1/2 left-1/2 z-50 flex max-h-[min(90dvh,56rem)] w-[calc(100vw-1.5rem)] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden',
-            'rounded-3xl bg-surface-raised text-ink shadow-[var(--shadow-float)] ring-1 ring-line outline-none',
+            'rounded-4xl bg-surface-raised text-ink shadow-[var(--shadow-float)] ring-1 ring-line outline-none data-[state=open]:animate-[admin-pop_180ms_cubic-bezier(0.2,0.8,0.2,1)]',
             size === 'sm' && 'max-w-md',
             size === 'md' && 'max-w-xl',
             size === 'lg' && 'max-w-3xl',
             size === 'xl' && 'max-w-6xl',
           )}
         >
-          <div className="flex items-start justify-between gap-3 px-5 pt-5 pb-3 sm:px-7 sm:pt-6">
+          <div className="flex items-start justify-between gap-3 px-5 pt-4 pb-3 sm:px-6 sm:pt-5">
             <div className="min-w-0 pt-1">
-              <RD.Title className="font-serif text-[1.35rem] leading-tight font-[450] tracking-[-0.015em] text-ink">{title}</RD.Title>
-              {description ? <RD.Description className="mt-1.5 text-[0.84rem] leading-relaxed text-ink-muted">{description}</RD.Description> : null}
+              <RD.Title className="text-[1rem] leading-6 font-semibold tracking-[-0.012em] text-ink">{title}</RD.Title>
+              {description ? <RD.Description className="mt-1 text-[0.8125rem] leading-5 text-ink-muted">{description}</RD.Description> : null}
             </div>
             <RD.Close asChild>
               <Button variant="ghost" size="icon" aria-label={t('admin.common.close')}>
@@ -61,9 +61,9 @@ export function Modal({
               </Button>
             </RD.Close>
           </div>
-          {children ? <div className="min-h-0 flex-1 overflow-y-auto px-5 pt-2 pb-5 sm:px-7">{children}</div> : null}
+          {children ? <div className="min-h-0 flex-1 overflow-y-auto px-5 pt-1 pb-5 sm:px-6">{children}</div> : null}
           {footer ? (
-            <div className="flex flex-wrap justify-end gap-2 border-t border-line bg-surface-sunken/40 px-5 py-3.5 sm:px-7">{footer}</div>
+            <div className="flex flex-wrap justify-end gap-2 border-t border-line bg-surface-sunken/50 px-5 py-3 sm:px-6">{footer}</div>
           ) : null}
         </RD.Content>
       </RD.Portal>
