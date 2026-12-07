@@ -1,0 +1,35 @@
+# 4mytarot.com
+
+> Free online tarot and astrology for self-reflection, in German, English, Spanish, Italian, French and Turkish. Operated by Aare Beratung, Selzach, Switzerland. Readings are automated (no human readers); card meanings follow the Rider-Waite-Smith tradition. Tarot and astrology are presented as tools for reflection, not prediction.
+
+German is the main language (https://4mytarot.com/de/). Every page has hreflang alternates for the other five languages.
+
+## Tarot tools
+
+- [Tarot reading by topic](https://4mytarot.com/de/legung/): three-card reading for love, career or a decision
+- [Daily tarot card](https://4mytarot.com/de/tageskarte/): one card for today, free, no sign-up
+- [Yes/no tarot](https://4mytarot.com/de/ja-nein-tarot/): one card with a yes, no or maybe tendency and the yes/no table of all 78 cards
+- [Tarot year card calculator](https://4mytarot.com/de/tarot-jahreskarte/): the year card from day and month of birth
+- [Rauhnächte](https://4mytarot.com/de/rauhnaechte/): one card and one question for each of the twelve nights around New Year (German only)
+- [Free first card](https://4mytarot.com/de/erste-karte/)
+
+## Card meanings
+
+- [Tarot lexicon](https://4mytarot.com/de/lexikon/): all 78 cards — upright, reversed, love, career, yes/no, as feelings, as a person, symbolism
+- [Card articles](https://4mytarot.com/de/ratgeber/karten/): every card in love, career, spirituality and decisions
+- [Card groups](https://4mytarot.com/de/tarotkarten/grosse-arkana/): Major Arcana, Minor Arcana and the four suits
+- [Card combinations](https://4mytarot.com/de/ratgeber/kombinationen/)
+- [Guides](https://4mytarot.com/de/ratgeber/): what tarot is, first readings, limits of tarot and astrology
+
+## Astrology
+
+- [Horoscopes](https://4mytarot.com/de/horoskope/): daily, weekly and life-area horoscopes for the 12 signs
+- [Zodiac signs](https://4mytarot.com/de/sternzeichen/) and [moon signs](https://4mytarot.com/de/mondzeichen/)
+- [Chinese zodiac](https://4mytarot.com/de/chinesische-sternzeichen/) and [Chinese horoscope](https://4mytarot.com/de/chinesisches-horoskop/)
+- [Zodiac compatibility](https://4mytarot.com/de/sternzeichen-vergleich/)
+
+## About
+
+- [About 4mytarot.com](https://4mytarot.com/de/ueber-uns/)
+- [Site map](https://4mytarot.com/de/seitenuebersicht/)
+- [Imprint](https://4mytarot.com/de/impressum/)

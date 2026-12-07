@@ -1,0 +1,206 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { LOCALES } from './locales'
+import {
+  alternates,
+  enumerateStaticRoutes,
+  href,
+  internalPath,
+  resolvePath,
+  hrefOrNull,
+  type Route,
+} from './registry'
+
+/** Every page v1 prerendered into dist/ (3,230 URLs), captured on 2026-11-29. */
+const V1_URLS = readFileSync(join(__dirname, '../../fixtures/v1-urls.txt'), 'utf8')
+  .split('\n')
+  .map((line) => line.trim())
+  .filter(Boolean)
+
+const DB_SLUG_KEYS = new Set<Route['key']>(['lexiconEntry', 'guideArticle', 'cardArticle'])
+/** Routes v1 does not prerender because they are private (noindex). */
+const PRIVATE_KEYS = new Set<string>([
+  'login', 'profile', 'dashboard', 'myReadings', 'checkoutSuccess', 'resetPassword', 'astroProfile', 'partnerArea',
+])
+
+describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
+  it('has the full fixture', () => {
+    expect(V1_URLS).toHaveLength(3230)
+  })
+
+  it('resolves each v1 URL to a route whose href is the same URL', () => {
+    const failures: string[] = []
+    for (const url of V1_URLS) {
+      if (url === '/') continue
+      const res = resolvePath(url)
+      if (res.kind !== 'route') {
+        failures.push(`${url} → ${JSON.stringify(res)}`)
+        continue
+      }
+      const back = href(res.locale, res.route)
+      if (back !== url) failures.push(`${url} → ${back}`)
+    }
+    expect(failures).toEqual([])
+  })
+
+  /** Pages v2 adds (competitor analysis 2026-12): the only enumerated URLs v1 did not have. */
+  const V2_ONLY_KEYS = new Set(['moonCalendar', 'moonCalendarMonth', 'retrogradePlanets', 'retrogradesYear', 'ascendantCalculator', 'tarotSpreads', 'spread'])
+
+  it('enumerates exactly the v1 public URLs that do not depend on DB slugs (plus the new v2 pages)', () => {
+    const expected = new Set(
+      V1_URLS.filter((url) => {
+        const res = resolvePath(url)
+        return res.kind === 'route' && !DB_SLUG_KEYS.has(res.route.key)
+      }),
+    )
+    const enumerated = new Set(
+      LOCALES.flatMap((locale) =>
+        enumerateStaticRoutes(locale)
+          .filter((route) => !PRIVATE_KEYS.has(route.key) && !V2_ONLY_KEYS.has(route.key))
+          .map((route) => href(locale, route)),
+      ),
+    )
+    expect([...enumerated].filter((u) => !expected.has(u)).sort()).toEqual([])
+    expect([...expected].filter((u) => !enumerated.has(u)).sort()).toEqual([])
+  })
+})
+
+describe('new v2 pages (calendars, ascendant calculator, spreads)', () => {
+  it('builds and resolves the localised URLs', () => {
+    expect(href('de', { key: 'moonCalendar' })).toBe('/de/mondkalender/')
+    expect(href('de', { key: 'moonCalendarMonth', year: 2026, month: 12 })).toBe('/de/mondkalender/dezember-2026/')
+    expect(href('fr', { key: 'moonCalendarMonth', year: 2027, month: 2 })).toBe('/fr/calendrier-lunaire/fevrier-2027/')
+    expect(href('de', { key: 'retrogradesYear', year: 2027 })).toBe('/de/ruecklaeufige-planeten/2027/')
+    expect(href('de', { key: 'ascendantCalculator' })).toBe('/de/aszendent-berechnen/')
+    expect(href('de', { key: 'spread', spread: 'celticCross10' })).toBe('/de/legesysteme/keltisches-kreuz-10-karten/')
+    for (const locale of LOCALES) {
+      for (const route of [
+        { key: 'moonCalendarMonth', year: 2026, month: 3 },
+        { key: 'retrogradesYear', year: 2028 },
+        { key: 'spread', spread: 'loveCross' },
+        { key: 'tarotSpreads' },
+      ] as const) {
+        expect(resolvePath(href(locale, route))).toEqual({ kind: 'route', locale, route })
+      }
+    }
+  })
+
+  it('answers 404 outside the calendar years and for unknown slugs', () => {
+    expect(resolvePath('/de/mondkalender/dezember-1999/').kind).toBe('not-found')
+    expect(resolvePath('/de/mondkalender/december-2026/').kind).toBe('not-found')
+    expect(resolvePath('/de/ruecklaeufige-planeten/2099/').kind).toBe('not-found')
+    expect(resolvePath('/de/legesysteme/unbekannt/').kind).toBe('not-found')
+    expect(hrefOrNull('de', { key: 'retrogradesYear', year: 1999 })).toBeNull()
+  })
+})
+
+describe('redirects', () => {
+  it.each([
+    ['/', '/de/'],
+    ['/legung', '/de/legung/'],
+    ['/legung/', '/de/legung/'],
+    ['/profile/', '/de/profil/'],
+    ['/admin', '/admin/'],
+    ['/de/legung', '/de/legung/'],
+    ['/DE/Legung/', '/de/legung/'],
+    ['/de//legung/', '/de/legung/'],
+    // English sign keys and older translated spellings move to the localised slug
+    ['/de/sternzeichen/leo/', '/de/sternzeichen/loewe/'],
+    ['/de/horoskope/heute/aries/', '/de/horoskope/heute/widder/'],
+    ['/de/horoskope/beruf/leo/', '/de/horoskope/karriere/loewe/'],
+    ['/de/chinesische-sternzeichen/ochse/', '/de/chinesische-sternzeichen/bueffel/'],
+    ['/de/chinesische-sternzeichen/ox/', '/de/chinesische-sternzeichen/bueffel/'],
+    // v1 admin under each locale → single /admin/
+    ['/de/admin/', '/admin/'],
+    ['/en/admin/users/', '/admin/users/'],
+  ])('%s → %s', (from, to) => {
+    expect(resolvePath(from)).toEqual({ kind: 'redirect', location: to })
+  })
+
+  it('sends a mistyped URL to its target in one hop', () => {
+    expect(resolvePath('/DE/Sternzeichen/Leo')).toEqual({ kind: 'redirect', location: '/de/sternzeichen/loewe/' })
+  })
+})
+
+describe('not found', () => {
+  it.each([
+    '/xx/',
+    '/de/does-not-exist/',
+    '/de/sternzeichen/unicorn/',
+    '/de/tarotkarten/joker/',
+    '/en/rauhnaechte/',
+    '/de/lexikon/Bad_Slug/',
+    '/de/partner/dashboard/unknown/',
+    '/does-not-exist',
+  ])('%s is a 404', (url) => {
+    expect(resolvePath(url).kind).toBe('not-found')
+  })
+})
+
+describe('internal paths and alternates', () => {
+  it('uses the English structure inside app/ and keeps DB slugs', () => {
+    expect(internalPath('de', { key: 'westernSign', sign: 'leo' })).toBe('/de/zodiac-signs/leo/')
+    expect(internalPath('de', { key: 'lexiconEntry', slug: 'der-narr-tarot-lexikon' })).toBe(
+      '/de/lexicon/der-narr-tarot-lexikon/',
+    )
+    expect(internalPath('de', { key: 'rauhnaechte' })).toBe('/de/rauhnaechte/')
+  })
+
+  it('internal path equals the public path for English', () => {
+    for (const route of enumerateStaticRoutes('en')) {
+      expect(internalPath('en', route)).toBe(href('en', route))
+    }
+  })
+
+  it('lists six alternates for shared routes and one for German-only ones', () => {
+    expect(alternates({ key: 'yesNo' })).toHaveLength(6)
+    expect(alternates({ key: 'rauhnaechte' })).toEqual([{ locale: 'de', href: '/de/rauhnaechte/' }])
+    expect(
+      alternates({ key: 'lexiconEntry', slug: 'x' }, { de: 'der-narr-tarot-lexikon', en: 'the-fool-tarot-lexicon' }),
+    ).toHaveLength(2)
+  })
+})
+
+describe('blog', () => {
+  it('resolves the index and posts in every language under /blog/', () => {
+    for (const locale of LOCALES) {
+      expect(resolvePath(`/${locale}/blog/`)).toEqual({ kind: 'route', locale, route: { key: 'blog' } })
+      expect(resolvePath(`/${locale}/blog/tarot-im-alltag/`)).toEqual({ kind: 'route', locale, route: { key: 'blogPost', slug: 'tarot-im-alltag' } })
+      expect(internalPath(locale, { key: 'blogPost', slug: 'a' })).toBe(`/${locale}/blog/a/`)
+    }
+  })
+
+  it('rejects malformed slugs and deeper paths', () => {
+    expect(resolvePath('/de/blog/_/').kind).toBe('not-found')
+    expect(resolvePath('/de/blog/a/b/').kind).toBe('not-found')
+    expect(resolvePath('/de/Blog/').kind).toBe('redirect')
+  })
+
+  it('keeps the blog out of the static routes (its index exists only where there are posts)', () => {
+    for (const locale of LOCALES) expect(enumerateStaticRoutes(locale).some((r) => r.key === 'blog')).toBe(false)
+  })
+})
+
+describe('shared analyses', () => {
+  const id = '0123456789abcdef01234567'
+
+  it('lives under the tool page in every locale and rewrites to the English app folder', () => {
+    expect(href('de', { key: 'sharedAstroChart', shareId: id })).toBe(`/de/astro-profil/${id}/`)
+    expect(href('fr', { key: 'sharedCompatibility', shareId: id })).toBe(`/fr/analyse-compatibilite/${id}/`)
+    expect(internalPath('de', { key: 'sharedCompatibility', shareId: id })).toBe(`/de/compatibility-analysis/${id}/`)
+    for (const locale of LOCALES) {
+      const url = href(locale, { key: 'sharedAstroChart', shareId: id })
+      expect(resolvePath(url)).toEqual({ kind: 'route', locale, route: { key: 'sharedAstroChart', shareId: id } })
+    }
+  })
+
+  it('accepts only share ids', () => {
+    expect(resolvePath('/de/astro-profil/nope/').kind).toBe('not-found')
+    expect(resolvePath('/de/kompatibilitaet-analyse/0123456789abcdef0123456/').kind).toBe('not-found')
+  })
+
+  it('is not in the static route list (no sitemap entry)', () => {
+    expect(enumerateStaticRoutes('de').some((r) => r.key === 'sharedAstroChart' || r.key === 'sharedCompatibility')).toBe(false)
+  })
+})

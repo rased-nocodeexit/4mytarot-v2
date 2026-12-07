@@ -1,0 +1,164 @@
+import 'server-only'
+import { cacheLife, cacheTag } from 'next/cache'
+import { getCardImage } from '@core/data/tarotCardImages'
+import { getDb } from '@/db/client'
+import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent } from '@/db/schemas/content'
+import { astroToday } from '@/features/astro/horoscope/server'
+import { DAILY_CACHE_LIFE, SIGN_PROFILES_MODIFIED } from '@/features/astro/shared'
+import { LOCALES, type Locale } from '@/routes/locales'
+import { enumerateStaticRoutes, href, type Route } from '@/routes/registry'
+import { TAGS } from '@/server/content'
+import { absoluteUrl } from '@/seo/site'
+import {
+  blogEntries,
+  dbEntries,
+  guideEntries,
+  isoDate,
+  latestLastmod,
+  SITEMAP_PARTS,
+  sitemapFile,
+  staticRouteEntries,
+  type SitemapEntry,
+  type SitemapPart,
+} from './policy'
+
+/**
+ * Sitemap data, read from MongoDB inside 'use cache' functions (tagged like the pages, so
+ * an admin edit refreshes the sitemap with the page). The astro part reads the Zurich day,
+ * so it has the short horoscope cacheLife.
+ */
+
+const ROUTES_BY_LOCALE = Object.fromEntries(LOCALES.map((l) => [l, enumerateStaticRoutes(l)])) as Record<Locale, Route[]>
+
+/** Static pages whose text lives in the CMS (pageContents.pageKey): their lastmod is the CMS edit date. */
+const CMS_PAGE_KEY: Partial<Record<Route['key'], string>> = {
+  home: 'home',
+  about: 'about',
+  imprint: 'imprint',
+  privacy: 'privacy',
+  terms: 'terms',
+  disclaimer: 'disclaimer',
+  prices: 'prices',
+}
+
+async function cmsDates(): Promise<Record<string, string>> {
+  const db = await getDb()
+  const rows = await db
+    .collection<PageContent>('pageContents')
+    .aggregate<{ _id: { pageKey: string; lang: string }; updatedAt: Date }>([
+      { $match: { isPublished: true } },
+      { $group: { _id: { pageKey: '$pageKey', lang: '$lang' }, updatedAt: { $max: '$updatedAt' } } },
+    ])
+    .toArray()
+  return Object.fromEntries(rows.map((r) => [`${r._id.pageKey}:${r._id.lang}`, isoDate(r.updatedAt)]))
+}
+
+async function mainPart(): Promise<SitemapEntry[]> {
+  'use cache'
+  cacheLife('days')
+  cacheTag(TAGS.pages, TAGS.guides, TAGS.blogPosts)
+  const db = await getDb()
+  const [dates, guides, posts] = await Promise.all([
+    cmsDates(),
+    db.collection<Guide>('guides').find({}, { projection: { slug: 1, isPublished: 1, indexable: 1, updatedAt: 1 } }).sort({ sortOrder: 1 }).toArray(),
+    db
+      .collection<BlogPost>('blogPosts')
+      .find({ isPublished: true }, { projection: { slug: 1, isPublished: 1, indexable: 1, updatedAt: 1, 'translations.lang': 1, 'translations.title': 1, 'translations.content': 1 } })
+      .sort({ publishedAt: -1 })
+      .toArray(),
+  ])
+  const statics = staticRouteEntries(ROUTES_BY_LOCALE, 'main', absoluteUrl, (route, locale) => {
+    const pageKey = CMS_PAGE_KEY[route.key]
+    return pageKey ? dates[`${pageKey}:${locale}`] : undefined
+  })
+  return [...statics, ...guideEntries(guides, absoluteUrl), ...blogEntries(posts, absoluteUrl)]
+}
+
+async function lexiconPart(): Promise<SitemapEntry[]> {
+  'use cache'
+  cacheLife('days')
+  cacheTag(TAGS.lexicon)
+  const db = await getDb()
+  const docs = await db
+    .collection<LexiconEntry>('lexiconEntries')
+    .find({}, { projection: { cardId: 1, lang: 1, slug: 1, isPublished: 1, indexable: 1, updatedAt: 1 } })
+    .sort({ cardId: 1 })
+    .toArray()
+  return dbEntries(
+    docs.map((d) => ({ group: String(d.cardId), locale: d.lang, path: href(d.lang, { key: 'lexiconEntry', slug: d.slug }), isPublished: d.isPublished, indexable: d.indexable, updatedAt: d.updatedAt })),
+    absoluteUrl,
+  )
+}
+
+async function articlesPart(): Promise<SitemapEntry[]> {
+  'use cache'
+  cacheLife('days')
+  cacheTag(TAGS.cardArticles)
+  const db = await getDb()
+  const docs = await db
+    .collection<CardArticle>('cardArticles')
+    .find({}, { projection: { cardId: 1, context: 1, lang: 1, slug: 1, isPublished: 1, indexable: 1, updatedAt: 1 } })
+    .sort({ cardId: 1, context: 1 })
+    .toArray()
+  return dbEntries(
+    docs.map((d) => ({
+      group: `${d.cardId}:${d.context}`,
+      locale: d.lang,
+      path: href(d.lang, { key: 'cardArticle', slug: d.slug }),
+      isPublished: d.isPublished,
+      indexable: d.indexable,
+      updatedAt: d.updatedAt,
+    })),
+    absoluteUrl,
+  )
+}
+
+async function astroPart(): Promise<SitemapEntry[]> {
+  'use cache'
+  cacheLife(DAILY_CACHE_LIFE)
+  const { day, monday } = await astroToday()
+  // Sign profiles are static texts dated by SIGN_PROFILES_MODIFIED; daily pages change every day,
+  // weekly and life-area texts with the week (v1 sitemap function).
+  return staticRouteEntries(ROUTES_BY_LOCALE, 'astro', absoluteUrl, (route) => {
+    if (route.key === 'dailyHoroscopeSign') return day
+    if (route.key === 'weeklyHoroscopeSign' || route.key === 'lifeAreaHoroscope') return monday
+    if (route.key === 'westernSign' || route.key === 'chineseSign') return isoDate(SIGN_PROFILES_MODIFIED)
+    return undefined
+  })
+}
+
+export function sitemapPart(part: SitemapPart): Promise<SitemapEntry[]> {
+  switch (part) {
+    case 'main':
+      return mainPart()
+    case 'lexikon':
+      return lexiconPart()
+    case 'astro':
+      return astroPart()
+    case 'seo-articles':
+      return articlesPart()
+  }
+}
+
+/** The index: one child per part, lastmod = the newest lastmod inside it. */
+export async function sitemapIndex(): Promise<{ loc: string; lastmod?: string }[]> {
+  const parts = await Promise.all(SITEMAP_PARTS.map(async (part) => ({ part, entries: await sitemapPart(part) })))
+  return parts.map(({ part, entries }) => ({ loc: absoluteUrl(`/${sitemapFile(part)}`), lastmod: latestLastmod(entries) }))
+}
+
+/** Image sitemap: every indexable lexicon page with its card image (v1 dist/image-sitemap.xml). */
+export async function imageSitemap(): Promise<SitemapEntry[]> {
+  'use cache'
+  cacheLife('days')
+  cacheTag(TAGS.lexicon)
+  const db = await getDb()
+  const docs = await db
+    .collection<LexiconEntry>('lexiconEntries')
+    .find({ isPublished: true, indexable: true }, { projection: { cardId: 1, lang: 1, slug: 1 } })
+    .sort({ lang: 1, cardId: 1 })
+    .toArray()
+  return docs.map((d) => ({
+    loc: absoluteUrl(href(d.lang, { key: 'lexiconEntry', slug: d.slug })),
+    images: [getCardImage(d.cardId)].filter((src): src is string => !!src).map(absoluteUrl),
+  }))
+}

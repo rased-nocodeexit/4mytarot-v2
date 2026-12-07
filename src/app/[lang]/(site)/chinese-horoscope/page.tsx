@@ -1,0 +1,175 @@
+/**
+ * Chinese horoscope (v1 ChineseHoroscopeOverview): the current Chinese year banner, the
+ * birth-year calculator (client island), all twelve animals, the premium teaser and the
+ * Git explainer. The current year is computed in a daily cache, never at build time only.
+ * Page kit composition: animal astrolabe header, year + calculator bento, animal tiles,
+ * ink CTA, explainer.
+ */
+import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
+import { ArrowRight, Calculator, Calendar, Moon } from 'lucide-react'
+import { CHINESE_ZODIAC_SIGNS, getChineseZodiacSign, type ChineseElement } from '@core/data/chineseZodiacSigns'
+import { AstroExplainer } from '@/features/astro/AstroExplainer'
+import { AnimalRing, CtaFeatures, IconTile, Medallion, SignMedallion, cardClass } from '@/features/astro/lumen'
+import { astroOgImage } from '@/features/astro/shared'
+import { ChineseYearCalculator } from '@/features/astro/zodiac/ChineseYearCalculator.client'
+import { chineseHoroscopeMeta, currentChineseYear } from '@/features/astro/zodiac/data'
+import { CHINESE_TINTS } from '@/features/astro/zodiac/tints'
+import { getTranslator } from '@/i18n/server'
+import type { ChineseSign } from '@/routes/astro'
+import { isLocale } from '@/routes/locales'
+import { href } from '@/routes/registry'
+import { JsonLd, itemList, webApplication } from '@/seo/jsonld'
+import { pageMetadata } from '@/seo/metadata'
+import { Breadcrumbs } from '@/ui/Breadcrumbs'
+import { cn } from '@/ui/cn'
+import { CtaPanel, PageHeader, PageSection } from '@/ui/page'
+import { ButtonLink, Container } from '@/ui/primitives'
+
+type Props = { params: Promise<{ lang: string }> }
+
+const ELEMENTS: ChineseElement[] = ['wood', 'fire', 'earth', 'metal', 'water']
+
+async function resolveLocale(props: Props) {
+  const { lang } = await props.params
+  if (!isLocale(lang)) notFound()
+  return lang
+}
+
+export async function generateMetadata(props: Props): Promise<Metadata> {
+  const locale = await resolveLocale(props)
+  const meta = await chineseHoroscopeMeta(locale)
+  return pageMetadata({
+    locale,
+    route: { key: 'chineseHoroscope' },
+    title: meta.title,
+    description: meta.description,
+    image: astroOgImage('chinese', meta.title),
+  })
+}
+
+export default async function ChineseHoroscopePage(props: Props) {
+  const locale = await resolveLocale(props)
+  const [{ t }, meta, current] = await Promise.all([getTranslator(locale), chineseHoroscopeMeta(locale), currentChineseYear()])
+  const url = href(locale, { key: 'chineseHoroscope' })
+  const signHref = (key: string) => href(locale, { key: 'chineseSign', sign: key as ChineseSign })
+  const currentSign = getChineseZodiacSign(current.signKey)!
+  const currentTint = CHINESE_TINTS[current.element]
+
+  const signs = CHINESE_ZODIAC_SIGNS.map((s) => ({ ...s, name: t(`chineseZodiac.${s.key}`), href: signHref(s.key) }))
+  const ring = <AnimalRing className="max-w-[19rem] sm:max-w-[24rem] lg:max-w-[26rem]" signs={signs.map((s) => ({ key: s.key, emoji: s.emoji, tint: CHINESE_TINTS[s.element] }))} />
+
+  return (
+    <Container>
+      <Breadcrumbs
+        items={[
+          { name: t('nav.home'), href: href(locale, { key: 'home' }) },
+          { name: t('nav.astrology.horoscopes'), href: href(locale, { key: 'horoscopesOverview' }) },
+          { name: t('nav.astrology.chineseHoroscope'), href: url },
+        ]}
+      />
+
+      <PageHeader
+        eyebrow={
+          <>
+            <Moon className="size-3.5" aria-hidden />
+            {t('nav.astrology.chineseHoroscope')}
+          </>
+        }
+        title={t('horoscope.chinese.title')}
+        intro={<p>{t('horoscope.chinese.description')}</p>}
+        art={ring}
+      />
+
+      <div className="grid gap-3 sm:gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
+        <section aria-labelledby="current-year" className={cn('relative isolate flex flex-col overflow-hidden rounded-3xl p-6 shadow-[var(--shadow-card)] ring-1 sm:p-9', currentTint.panel)}>
+          <div aria-hidden className="lumen-dots pointer-events-none absolute inset-0 -z-10 opacity-40" />
+          <div aria-hidden className={cn('absolute -right-20 -top-20 -z-10 size-72 rounded-full opacity-70 blur-3xl dark:opacity-40', currentTint.orb)} />
+          <div className="flex items-start justify-between gap-4">
+            <p className="inline-flex items-center gap-2 rounded-full bg-surface-raised/80 px-3.5 py-1.5 text-sm font-semibold text-ink shadow-[var(--shadow-card)] ring-1 ring-line backdrop-blur">
+              <Calendar className="size-4 text-accent" aria-hidden />
+              {t('chineseZodiac.currentYear')}
+            </p>
+            <Medallion tint={currentTint} symbol={currentSign.emoji} emoji className="mx-0 w-28 shrink-0 sm:w-36" />
+          </div>
+          <h2 id="current-year" className="mt-2 hyphens-auto text-[2.2rem] font-[450] leading-[1.04] tracking-[-0.02em] text-ink sm:text-[3rem]">
+            {current.year} – {t('chineseZodiac.yearOf')} {t(`chineseZodiac.${current.signKey}`)}
+          </h2>
+          <p className="mt-5 flex flex-wrap gap-2 text-sm">
+            <span className={cn('rounded-full px-3.5 py-1.5 font-bold', currentTint.solid)}>{t(`chineseElements.${current.element}`)}</span>
+            <span className="rounded-full bg-surface-raised px-3.5 py-1.5 font-semibold text-ink ring-1 ring-line">{t(`chineseZodiac.${current.yinYang}`)}</span>
+          </p>
+          <div className="mt-auto pt-8">
+            <ButtonLink href={signHref(current.signKey)} variant="ink" size="lg">
+              {t('common.learnMore')}
+              <ArrowRight className="size-4" aria-hidden />
+            </ButtonLink>
+          </div>
+        </section>
+
+        <section aria-labelledby="calculator" className={cn(cardClass, 'relative isolate overflow-hidden rounded-3xl p-6 sm:p-9')}>
+          <div aria-hidden className="lumen-aurora pointer-events-none absolute -right-40 -top-40 -z-10 h-80 w-[30rem] opacity-40 blur-3xl" />
+          <IconTile className="mb-5">
+            <Calculator aria-hidden />
+          </IconTile>
+          <h2 id="calculator" className="hyphens-auto text-[1.9rem] font-[450] leading-[1.06] tracking-[-0.02em] text-ink sm:text-[2.3rem]">
+            {t('chineseZodiac.calculator.title')}
+          </h2>
+          <p className="mb-7 mt-3 leading-relaxed text-ink-muted">{t('chineseZodiac.calculator.description')}</p>
+          <ChineseYearCalculator
+            labels={{
+              placeholder: t('chineseZodiac.calculator.placeholder'),
+              calculate: t('chineseZodiac.calculator.calculate'),
+              viewProfile: t('chineseZodiac.viewProfile'),
+              names: Object.fromEntries(signs.map((s) => [s.key, s.name])),
+              hrefs: Object.fromEntries(signs.map((s) => [s.key, s.href])),
+              elements: Object.fromEntries(ELEMENTS.map((e) => [e, t(`chineseElements.${e}`)])) as Record<ChineseElement, string>,
+              yinYang: { yin: t('chineseZodiac.yin'), yang: t('chineseZodiac.yang') },
+            }}
+          />
+        </section>
+      </div>
+
+      <PageSection id="all-signs" title={t('chineseZodiac.allSigns')}>
+        <ul className="grid grid-cols-3 gap-2.5 min-[480px]:grid-cols-4 sm:gap-3 md:grid-cols-6">
+          {signs.map((sign) => {
+            const tint = CHINESE_TINTS[sign.element]
+            return (
+              <li key={sign.key}>
+                <SignMedallion
+                  href={sign.href}
+                  tint={tint}
+                  symbol={sign.emoji}
+                  emoji
+                  name={sign.name}
+                  meta={<span className={cn('font-bold', tint.text)}>{t(`chineseElements.${sign.element}`)}</span>}
+                />
+              </li>
+            )
+          })}
+        </ul>
+      </PageSection>
+
+      <CtaPanel
+        title={t('horoscope.premium.title')}
+        text={t('horoscope.chinese.premium')}
+        action={
+          <ButtonLink href={href(locale, { key: 'prices' })} size="lg">
+            {t('horoscope.premium.cta')}
+            <ArrowRight className="size-4" aria-hidden />
+          </ButtonLink>
+        }
+        aside={<CtaFeatures items={[1, 2, 3].map((i) => t(`chineseZodiac.premium.feature${i}`))} />}
+      />
+
+      <AstroExplainer locale={locale} page="chinesisches-horoskop" aside={ring} />
+
+      <JsonLd
+        data={[
+          webApplication({ url, name: meta.title, description: meta.description, locale }),
+          itemList({ url, name: t('chineseZodiac.allSigns'), items: signs.map((s) => ({ name: s.name, href: s.href })) }),
+        ]}
+      />
+    </Container>
+  )
+}

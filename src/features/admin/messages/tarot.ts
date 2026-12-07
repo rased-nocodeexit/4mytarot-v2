@@ -1,0 +1,41 @@
+import type { AreaMessages } from '.'
+
+/** adminv2.* strings of the tarot admin pages (de + en). */
+export const tarotMessages: AreaMessages = {
+  de: {
+    'adminv2.tarot.variants.from': 'Ab Karte',
+    'adminv2.tarot.variants.to': 'Bis Karte',
+    'adminv2.tarot.variants.rangeHint': 'Standard: alle 78 Karten (0–77). Ein Bereich eignet sich, um fehlgeschlagene Karten erneut zu erzeugen.',
+    'adminv2.tarot.variants.generateRange': 'Karten {from}–{to} generieren',
+    'adminv2.tarot.variants.stop': 'Abbrechen',
+    'adminv2.tarot.variants.stopped': 'Generierung abgebrochen',
+    'adminv2.tarot.debug.previousCard': 'Vorherige Karte',
+    'adminv2.tarot.debug.nextCard': 'Nächste Karte',
+    'adminv2.tarot.debug.missingFields': 'Fehlende Felder',
+    'adminv2.tarot.debug.allLanguages': 'Alle Sprachen',
+    'adminv2.tarot.matrix.view': 'Ansicht',
+    'adminv2.tarot.matrix.viewGrid': 'Raster',
+    'adminv2.tarot.matrix.viewTable': 'Tabelle',
+    'adminv2.tarot.matrix.suitFilter': 'Farbe',
+    'adminv2.tarot.matrix.average': 'Durchschnitt aller Sprachen',
+    'adminv2.tarot.matrix.legendComplete': '100% – Vollständig (36/36 Varianten)',
+  },
+  en: {
+    'adminv2.tarot.variants.from': 'From card',
+    'adminv2.tarot.variants.to': 'To card',
+    'adminv2.tarot.variants.rangeHint': 'Default: all 78 cards (0–77). Use a range to regenerate cards that failed.',
+    'adminv2.tarot.variants.generateRange': 'Generate cards {from}–{to}',
+    'adminv2.tarot.variants.stop': 'Stop',
+    'adminv2.tarot.variants.stopped': 'Generation stopped',
+    'adminv2.tarot.debug.previousCard': 'Previous card',
+    'adminv2.tarot.debug.nextCard': 'Next card',
+    'adminv2.tarot.debug.missingFields': 'Missing fields',
+    'adminv2.tarot.debug.allLanguages': 'All languages',
+    'adminv2.tarot.matrix.view': 'View',
+    'adminv2.tarot.matrix.viewGrid': 'Grid',
+    'adminv2.tarot.matrix.viewTable': 'Table',
+    'adminv2.tarot.matrix.suitFilter': 'Suit',
+    'adminv2.tarot.matrix.average': 'Average of all languages',
+    'adminv2.tarot.matrix.legendComplete': '100% – Complete (36/36 variants)',
+  },
+}

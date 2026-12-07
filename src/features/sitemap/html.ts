@@ -1,0 +1,281 @@
+/**
+ * HTML site map sections (v1 pages/SiteMapPage.tsx): every public page of one locale, in
+ * the v1 grouping and labels. Pure (labels and DB lists come in as arguments), so a test
+ * checks that no public route of the registry is missing.
+ */
+import { TAROT_GROUP_NAMES } from '@core/data/tarotGroupContent'
+import { getLifeAreaName } from '@core/data/lifeAreaHoroscopeTexts'
+import { CARD_CONTEXTS, CARD_LINK_LABELS, CONTEXT_LABELS, type CardContext } from '@core/utils/cardLinks'
+import { CHINESE_SIGNS, LIFE_AREAS, WESTERN_SIGNS } from '@/routes/astro'
+import { SPREADS, calendarYears } from '@/routes/calendar'
+import { TAROT_GROUPS } from '@/routes/groups'
+import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
+import type { Locale } from '@/routes/locales'
+import { href, hrefOrNull, type Route } from '@/routes/registry'
+
+/** Verbatim from v1 SiteMapPage (L). */
+export const SITE_MAP_LABELS: Record<
+  Locale,
+  {
+    title: string
+    intro: string
+    tarot: string
+    groups: string
+    astro: string
+    about: string
+    guides: string
+    daily: string
+    weekly: string
+    signs: string
+    chinese: string
+    firstCard: string
+    yesNo: string
+    yearCard: string
+  }
+> = {
+  de: {
+    title: 'Seitenübersicht',
+    intro: 'Alle Seiten von 4mytarot.com auf einen Blick: Tarot-Legungen, alle 78 Karten mit Bedeutungen, Ratgeber, Horoskope und Sternzeichen.',
+    tarot: 'Tarot online',
+    groups: 'Tarotkarten nach Gruppen',
+    astro: 'Astrologie & Horoskope',
+    about: 'Über 4mytarot.com',
+    guides: 'Ratgeber-Artikel',
+    daily: 'Tageshoroskop',
+    weekly: 'Wochenhoroskop',
+    signs: 'Sternzeichen',
+    chinese: 'Chinesische Tierkreiszeichen',
+    firstCard: 'Erste Karte ziehen',
+    yesNo: 'Ja-Nein-Tarot',
+    yearCard: 'Tarot-Jahreskarte berechnen',
+  },
+  en: {
+    title: 'Site map',
+    intro: 'Every page on 4mytarot.com at a glance: tarot readings, all 78 cards and their meanings, guides, horoscopes and zodiac signs.',
+    tarot: 'Tarot online',
+    groups: 'Tarot cards by group',
+    astro: 'Astrology & horoscopes',
+    about: 'About 4mytarot.com',
+    guides: 'Guide articles',
+    daily: 'Daily horoscope',
+    weekly: 'Weekly horoscope',
+    signs: 'Zodiac signs',
+    chinese: 'Chinese zodiac signs',
+    firstCard: 'Draw your first card',
+    yesNo: 'Yes or no tarot',
+    yearCard: 'Tarot year card calculator',
+  },
+  es: {
+    title: 'Mapa del sitio',
+    intro: 'Todas las páginas de 4mytarot.com de un vistazo: lecturas de tarot, las 78 cartas con sus significados, guías, horóscopos y signos.',
+    tarot: 'Tarot en línea',
+    groups: 'Cartas del tarot por grupo',
+    astro: 'Astrología y horóscopos',
+    about: 'Sobre 4mytarot.com',
+    guides: 'Artículos de la guía',
+    daily: 'Horóscopo diario',
+    weekly: 'Horóscopo semanal',
+    signs: 'Signos del zodiaco',
+    chinese: 'Signos del zodiaco chino',
+    firstCard: 'Tu primera carta',
+    yesNo: 'Tarot sí o no',
+    yearCard: 'Calcular la carta del año del tarot',
+  },
+  it: {
+    title: 'Mappa del sito',
+    intro: 'Tutte le pagine di 4mytarot.com in un colpo d’occhio: letture dei tarocchi, le 78 carte con i significati, guide, oroscopi e segni.',
+    tarot: 'Tarocchi online',
+    groups: 'Carte dei tarocchi per gruppo',
+    astro: 'Astrologia e oroscopi',
+    about: 'Su 4mytarot.com',
+    guides: 'Articoli della guida',
+    daily: 'Oroscopo del giorno',
+    weekly: 'Oroscopo settimanale',
+    signs: 'Segni zodiacali',
+    chinese: 'Segni zodiacali cinesi',
+    firstCard: 'La tua prima carta',
+    yesNo: 'Tarocchi sì o no',
+    yearCard: 'Calcola la carta dell’anno dei tarocchi',
+  },
+  fr: {
+    title: 'Plan du site',
+    intro: 'Toutes les pages de 4mytarot.com en un coup d’œil : tirages de tarot, les 78 cartes et leurs significations, guides, horoscopes et signes.',
+    tarot: 'Tarot en ligne',
+    groups: 'Cartes du tarot par groupe',
+    astro: 'Astrologie et horoscopes',
+    about: 'À propos de 4mytarot.com',
+    guides: 'Articles du guide',
+    daily: 'Horoscope du jour',
+    weekly: 'Horoscope de la semaine',
+    signs: 'Signes du zodiaque',
+    chinese: 'Signes du zodiaque chinois',
+    firstCard: 'Ta première carte',
+    yesNo: 'Tarot oui ou non',
+    yearCard: 'Calculer sa carte de l’année au tarot',
+  },
+  tr: {
+    title: 'Site haritası',
+    intro: '4mytarot.com’daki tüm sayfalar: tarot açılımları, anlamlarıyla 78 kart, rehberler, burç yorumları ve burçlar.',
+    tarot: 'Online tarot',
+    groups: 'Gruplara göre tarot kartları',
+    astro: 'Astroloji ve burç yorumları',
+    about: '4mytarot.com hakkında',
+    guides: 'Rehber makaleleri',
+    daily: 'Günlük burç yorumu',
+    weekly: 'Haftalık burç yorumu',
+    signs: 'Burçlar',
+    chinese: 'Çin burçları',
+    firstCard: 'İlk kartını çek',
+    yesNo: 'Evet hayır tarot',
+    yearCard: 'Tarot yıl kartı hesaplama',
+  },
+}
+
+export interface SiteMapItem {
+  href: string
+  label: string
+}
+export interface SiteMapSection {
+  id: string
+  title: string
+  items: SiteMapItem[]
+  /** v1 used two columns for the guide list, three elsewhere. */
+  columns: 2 | 3
+}
+
+export interface SiteMapInput {
+  locale: Locale
+  t: (key: string) => string
+  /** Published lexicon entries by card (DB slugs). */
+  lexicon: { cardId: number; href: string; name: string }[]
+  /** Published card × context articles. */
+  articles: { cardId: number; context: CardContext; href: string }[]
+  cardName: (cardId: number) => string
+  guides: { slug: string; title: string }[]
+  /** Published blog posts in this locale (none: no blog section). */
+  blogPosts?: { slug: string; title: string }[]
+  blogLabel?: string
+}
+
+export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, guides, blogPosts = [], blogLabel = 'Blog' }: SiteMapInput): SiteMapSection[] {
+  const l = SITE_MAP_LABELS[locale]
+  const C = CARD_LINK_LABELS[locale]
+  const route = (r: Route, label: string): SiteMapItem => ({ href: href(locale, r), label })
+  const optional = (r: Route, label: string): SiteMapItem[] => {
+    const url = hrefOrNull(locale, r)
+    return url ? [{ href: url, label }] : []
+  }
+  const sign = (k: (typeof WESTERN_SIGNS)[number]) => t(`zodiac.${k}`)
+
+  const sections: SiteMapSection[] = [
+    {
+      id: 'tarot',
+      title: l.tarot,
+      columns: 3,
+      items: [
+        route({ key: 'home' }, t('nav.home')),
+        route({ key: 'reading' }, t('nav.reading')),
+        route({ key: 'tarotFree' }, t('nav.tarotFree')),
+        route({ key: 'tarotOnline' }, t('nav.tarotOnline')),
+        route({ key: 'dailyCard' }, t('nav.dailyCard')),
+        route({ key: 'firstCard' }, l.firstCard),
+        route({ key: 'yesNo' }, l.yesNo),
+        route({ key: 'yearCard' }, l.yearCard),
+        ...optional({ key: 'rauhnaechte' }, 'Rauhnächte'),
+        route({ key: 'tarotSpreads' }, NEW_PAGE_LABELS[locale].spreads),
+        ...SPREADS.map((s) => route({ key: 'spread', spread: s }, t(`reading.layout.${s}`))),
+        route({ key: 'gallery' }, t('nav.gallery')),
+        route({ key: 'lexicon' }, t('nav.lexicon')),
+        route({ key: 'guideCards' }, C.allCardArticles),
+        route({ key: 'guideCombinations' }, t('nav.combinations')),
+        route({ key: 'guide' }, t('nav.guide')),
+      ],
+    },
+    { id: 'groups', title: l.groups, columns: 3, items: TAROT_GROUPS.map((group) => route({ key: 'tarotGroup', group }, TAROT_GROUP_NAMES[locale][group])) },
+    { id: 'lexicon', title: C.lexicon, columns: 3, items: [...lexicon].sort((a, b) => a.cardId - b.cardId).map((e) => ({ href: e.href, label: e.name })) },
+    ...CARD_CONTEXTS.map((context) => ({
+      id: `articles-${context}`,
+      title: `${C.allCardArticles}: ${CONTEXT_LABELS[locale][context]}`,
+      columns: 3 as const,
+      items: articles
+        .filter((a) => a.context === context)
+        .sort((a, b) => a.cardId - b.cardId)
+        .map((a) => ({ href: a.href, label: C.inContext(cardName(a.cardId), context) })),
+    })),
+    { id: 'guides', title: l.guides, columns: 2, items: guides.map((g) => route({ key: 'guideArticle', slug: g.slug }, g.title)) },
+    ...(blogPosts.length
+      ? [
+          {
+            id: 'blog',
+            title: blogLabel,
+            columns: 2 as const,
+            items: [route({ key: 'blog' }, blogLabel), ...blogPosts.map((b) => route({ key: 'blogPost', slug: b.slug }, b.title))],
+          },
+        ]
+      : []),
+    {
+      id: 'astro',
+      title: l.astro,
+      columns: 3,
+      items: [
+        route({ key: 'horoscopesOverview' }, t('nav.astrology.horoscopes')),
+        route({ key: 'westernSigns' }, t('nav.astrology.westernSigns')),
+        route({ key: 'chineseHoroscope' }, t('nav.astrology.chineseHoroscope')),
+        route({ key: 'chineseSigns' }, t('nav.astrology.chineseSigns')),
+        route({ key: 'moonSigns' }, t('nav.moonSigns')),
+        route({ key: 'moonCalendar' }, NEW_PAGE_LABELS[locale].moonCalendar),
+        route({ key: 'retrogradePlanets' }, NEW_PAGE_LABELS[locale].retrogrades),
+        route({ key: 'ascendantCalculator' }, NEW_PAGE_LABELS[locale].ascendant),
+        route({ key: 'zodiacComparison' }, t('nav.astrology.comparison')),
+        route({ key: 'chineseZodiacComparison' }, `${t('nav.astrology.chineseSigns')}: ${t('nav.astrology.chineseComparison')}`),
+        route({ key: 'combinedCompatibility' }, t('nav.astrology.eastWestAnalysis')),
+      ],
+    },
+    // New in v2: every month of the moon calendar and every retrograde year in the sitemap.
+    {
+      id: 'calendar',
+      title: NEW_PAGE_LABELS[locale].moonCalendar,
+      columns: 3,
+      items: calendarYears().flatMap((year) => [
+        route({ key: 'retrogradesYear', year }, `${NEW_PAGE_LABELS[locale].retrogrades} ${year}`),
+        ...Array.from({ length: 12 }, (_, i) =>
+          route(
+            { key: 'moonCalendarMonth', year, month: i + 1 },
+            `${NEW_PAGE_LABELS[locale].moonCalendar} ${new Intl.DateTimeFormat(locale, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(year, i, 15)))} ${year}`,
+          ),
+        ),
+      ]),
+    },
+    { id: 'signs', title: l.signs, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'westernSign', sign: s }, sign(s))) },
+    { id: 'daily', title: l.daily, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'dailyHoroscopeSign', sign: s }, `${l.daily} ${sign(s)}`)) },
+    { id: 'weekly', title: l.weekly, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'weeklyHoroscopeSign', sign: s }, `${l.weekly} ${sign(s)}`)) },
+    ...LIFE_AREAS.map((area) => ({
+      id: `area-${area}`,
+      title: getLifeAreaName(area, locale),
+      columns: 3 as const,
+      items: WESTERN_SIGNS.map((s) => route({ key: 'lifeAreaHoroscope', area, sign: s }, `${getLifeAreaName(area, locale)}: ${sign(s)}`)),
+    })),
+    { id: 'chinese', title: l.chinese, columns: 3, items: CHINESE_SIGNS.map((s) => route({ key: 'chineseSign', sign: s }, t(`chineseZodiac.${s}`))) },
+    {
+      id: 'about',
+      title: l.about,
+      columns: 3,
+      items: [
+        route({ key: 'about' }, t('nav.about')),
+        route({ key: 'whyUs' }, t('nav.whyUs')),
+        route({ key: 'faq' }, t('nav.faq')),
+        route({ key: 'prices' }, t('nav.prices')),
+        route({ key: 'premium' }, t('nav.premium')),
+        route({ key: 'contact' }, t('nav.contact')),
+        route({ key: 'partner' }, t('nav.partner')),
+        route({ key: 'imprint' }, t('footer.imprint')),
+        route({ key: 'privacy' }, t('footer.privacy')),
+        route({ key: 'terms' }, t('footer.terms')),
+        route({ key: 'affiliateTerms' }, `${t('nav.partner')} – ${t('footer.terms')}`),
+        route({ key: 'disclaimer' }, t('footer.disclaimer')),
+        route({ key: 'adsDisclaimer' }, t('footer.adsDisclaimer')),
+      ],
+    },
+  ]
+  return sections.filter((s) => s.items.length)
+}

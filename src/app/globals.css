@@ -1,0 +1,618 @@
+@import 'tailwindcss';
+
+/*
+ * 4mytarot v2 — "Noir & Or" design system (docs/DESIGN.md).
+ *
+ * Black and gold, like a jeweller's window at night. A true black canvas, warm ivory type,
+ * gold-foil hairlines, and one signature finish — the "foil" (pale gold → deep gold → pale
+ * gold) — for one headline line, the main button and the edge of the one featured element.
+ * Pages are built as full-screen scenes; the tarot artwork is lit like an object on display.
+ * Display type is Instrument Serif, text is Geist. No violet, no pink, no rainbow gradients.
+ * The light theme is the same system on ivory with deep gold.
+ *
+ * Components use the semantic tokens (bg-surface, text-ink, text-accent …) and the helpers
+ * below (.glass, .aura-text, .aura-btn, .aura-ring, .aurora, .stars, .scene). Older palette
+ * names (uv / ember / sun / gold / night …) are aliases of the gold and ink scales.
+ * Every text token passes WCAG 2.2 AA on its surface in both themes.
+ */
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme {
+  --font-serif: var(--font-display), 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-sans: var(--font-body), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display-stack: var(--font-display), Georgia, serif;
+
+  /* Gold — the one colour. */
+  --color-gold-50: hsl(46 80% 95%);
+  --color-gold-100: hsl(45 78% 89%);
+  --color-gold-200: hsl(44 76% 80%);
+  --color-gold-300: hsl(43 72% 70%);
+  --color-gold-400: hsl(41 66% 58%);
+  --color-gold-500: hsl(39 62% 47%);
+  --color-gold-600: hsl(37 64% 37%);
+  --color-gold-700: hsl(35 62% 28%);
+  --color-gold-800: hsl(34 55% 19%);
+  --color-gold-900: hsl(33 48% 12%);
+
+  /* Ink — black canvas and ivory type (warm neutrals). */
+  --color-ink-50: hsl(44 40% 96%);
+  --color-ink-100: hsl(44 26% 91%);
+  --color-ink-200: hsl(42 16% 82%);
+  --color-ink-300: hsl(40 10% 68%);
+  --color-ink-400: hsl(40 7% 52%);
+  --color-ink-500: hsl(40 6% 38%);
+  --color-ink-600: hsl(40 6% 24%);
+  --color-ink-700: hsl(40 6% 15%);
+  --color-ink-800: hsl(40 6% 9.5%);
+  --color-ink-900: hsl(40 6% 6%);
+  --color-ink-950: hsl(40 8% 3%);
+
+  /* Aliases: every older palette name resolves to gold or ink. */
+  --color-uv-50: var(--color-gold-50);
+  --color-uv-100: var(--color-gold-100);
+  --color-uv-200: var(--color-gold-200);
+  --color-uv-300: var(--color-gold-300);
+  --color-uv-400: var(--color-gold-400);
+  --color-uv-500: var(--color-gold-600);
+  --color-uv-600: var(--color-gold-700);
+  --color-uv-700: var(--color-gold-800);
+  --color-uv-800: var(--color-gold-900);
+  --color-uv-900: hsl(33 45% 8%);
+  --color-ember-200: var(--color-gold-200);
+  --color-ember-300: var(--color-gold-300);
+  --color-ember-400: var(--color-gold-400);
+  --color-ember-500: var(--color-gold-500);
+  --color-ember-600: var(--color-gold-600);
+  --color-sun-200: var(--color-gold-200);
+  --color-sun-300: var(--color-gold-300);
+  --color-sun-400: var(--color-gold-400);
+  --color-sun-500: var(--color-gold-500);
+  --color-bronze-200: var(--color-gold-200);
+  --color-bronze-300: var(--color-gold-300);
+  --color-bronze-400: var(--color-gold-400);
+  --color-bronze-500: var(--color-gold-500);
+  --color-bronze-600: var(--color-gold-600);
+  --color-stone-50: var(--color-ink-50);
+  --color-stone-100: var(--color-ink-100);
+  --color-stone-200: var(--color-ink-200);
+  --color-stone-300: var(--color-ink-300);
+  --color-stone-400: var(--color-ink-400);
+  --color-stone-500: var(--color-ink-500);
+  --color-stone-600: var(--color-ink-600);
+  --color-stone-700: var(--color-ink-700);
+  --color-stone-800: var(--color-ink-800);
+  --color-stone-900: var(--color-ink-900);
+  --color-stone-950: var(--color-ink-950);
+  --color-violet-200: var(--color-gold-200);
+  --color-violet-300: var(--color-gold-300);
+  --color-violet-400: var(--color-gold-400);
+  --color-violet-500: var(--color-gold-600);
+  --color-violet-600: var(--color-gold-700);
+  --color-violet-700: var(--color-gold-800);
+  --color-violet-900: var(--color-gold-900);
+  --color-night-950: var(--color-ink-950);
+  --color-night-900: var(--color-ink-900);
+  --color-night-800: var(--color-ink-800);
+  --color-night-700: var(--color-ink-700);
+  --color-parchment-50: var(--color-ink-50);
+  --color-parchment-100: var(--color-ink-100);
+  --color-parchment-200: var(--color-ink-200);
+
+  --radius-card: 1.25rem;
+  --radius-control: 0.75rem;
+  --radius-3xl: 1.25rem;
+  --radius-4xl: 1.5rem;
+
+  --shadow-card: var(--sh-card);
+  --shadow-float: var(--sh-float);
+  --shadow-glow: var(--sh-glow);
+
+  --animate-float: float 8s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(0, -12px, 0);
+    }
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Semantic tokens: dark theme (the default). Also "dark islands" inside a light page. */
+:root,
+[data-theme='dark'],
+.bg-ink-950,
+.bg-ink-900,
+.bg-stone-950,
+.bg-stone-900 {
+  color-scheme: dark;
+  --surface: hsl(40 10% 2.5%);
+  --surface-raised: hsl(40 7% 6.5%);
+  --surface-sunken: hsl(40 6% 10.5%);
+  --ink: hsl(44 38% 94%);
+  --ink-muted: hsl(40 9% 66%);
+  --line: hsl(43 60% 78% / 0.14);
+  --accent: hsl(43 74% 68%);
+  --accent-ink: hsl(40 20% 5%);
+  --accent-soft: hsl(43 70% 60% / 0.12);
+  --highlight: hsl(43 74% 68%);
+  --link: hsl(43 78% 74%);
+  --focus: hsl(43 74% 68%);
+  --aura-1: hsl(46 88% 84%);
+  --aura-2: hsl(40 66% 56%);
+  --aura-3: hsl(45 84% 78%);
+  --aurora-1: hsl(42 80% 52% / 0.16);
+  --aurora-2: hsl(36 70% 40% / 0.1);
+  --aurora-3: hsl(46 90% 70% / 0.07);
+  --glass: hsl(40 8% 8% / 0.6);
+  --glass-strong: hsl(40 8% 4% / 0.82);
+  --sh-card: inset 0 1px 0 hsl(45 80% 85% / 0.07), 0 24px 48px -28px hsl(0 0% 0% / 0.95);
+  --sh-float: inset 0 1px 0 hsl(45 80% 85% / 0.1), 0 30px 80px -24px hsl(0 0% 0% / 0.98);
+  --sh-glow: 0 12px 44px -14px hsl(42 85% 55% / 0.6);
+}
+
+/* Semantic tokens: light theme (ivory) */
+[data-theme='light'] {
+  color-scheme: light;
+  --surface: hsl(44 42% 96%);
+  --surface-raised: hsl(46 60% 99%);
+  --surface-sunken: hsl(43 30% 91.5%);
+  --ink: hsl(40 12% 8%);
+  --ink-muted: hsl(40 6% 36%);
+  --line: hsl(40 22% 82%);
+  --accent: hsl(36 66% 32%);
+  --accent-ink: hsl(46 60% 98%);
+  --accent-soft: hsl(43 60% 88%);
+  --highlight: hsl(36 66% 32%);
+  --link: hsl(36 70% 28%);
+  --focus: hsl(36 66% 32%);
+  --aura-1: hsl(38 72% 38%);
+  --aura-2: hsl(34 70% 28%);
+  --aura-3: hsl(40 74% 42%);
+  --aurora-1: hsl(42 90% 60% / 0.2);
+  --aurora-2: hsl(36 80% 55% / 0.12);
+  --aurora-3: hsl(46 95% 70% / 0.14);
+  --glass: hsl(46 60% 99% / 0.7);
+  --glass-strong: hsl(46 60% 99% / 0.9);
+  --sh-card: 0 1px 2px hsl(40 30% 20% / 0.05), 0 18px 40px -26px hsl(38 50% 25% / 0.3);
+  --sh-float: 0 2px 6px hsl(40 30% 20% / 0.06), 0 30px 70px -26px hsl(38 55% 22% / 0.4);
+  --sh-glow: 0 12px 36px -14px hsl(40 85% 45% / 0.55);
+}
+/* A light page keeps its dark islands dark. */
+[data-theme='light'] :is(.bg-ink-950, .bg-ink-900, .bg-stone-950, .bg-stone-900, [data-theme='dark']) {
+  color-scheme: dark;
+  --surface: hsl(40 10% 2.5%);
+  --surface-raised: hsl(40 7% 6.5%);
+  --surface-sunken: hsl(40 6% 10.5%);
+  --ink: hsl(44 38% 94%);
+  --ink-muted: hsl(40 9% 66%);
+  --line: hsl(43 60% 78% / 0.14);
+  --accent: hsl(43 74% 68%);
+  --accent-ink: hsl(40 20% 5%);
+  --accent-soft: hsl(43 70% 60% / 0.12);
+  --highlight: hsl(43 74% 68%);
+  --link: hsl(43 78% 74%);
+  --aura-1: hsl(46 88% 84%);
+  --aura-2: hsl(40 66% 56%);
+  --aura-3: hsl(45 84% 78%);
+  --glass: hsl(40 8% 8% / 0.6);
+  --glass-strong: hsl(40 8% 4% / 0.82);
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-highlight: var(--highlight);
+  --color-link: var(--link);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    scroll-padding-top: 5rem;
+    background: var(--surface);
+  }
+
+  body {
+    overflow-x: clip;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+    font-synthesis-weight: none;
+  }
+
+  h4,
+  h5,
+  h6 {
+    font-weight: 600;
+    letter-spacing: -0.005em;
+  }
+
+  a {
+    color: var(--link);
+    text-underline-offset: 0.22em;
+    text-decoration-thickness: 1px;
+  }
+
+  ::selection {
+    background: hsl(43 74% 62% / 0.4);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* ---- The foil: one finish for a headline line, the main button and one glowing edge ---- */
+  .aura-text,
+  .lumen-gradient-text {
+    background: linear-gradient(100deg, var(--aura-1), var(--aura-2) 48%, var(--aura-3) 78%, var(--aura-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    /* Room for italic overhang and descenders inside the clipped box. */
+    padding: 0.06em 0.12em 0.14em 0.02em;
+    margin: -0.06em -0.12em -0.14em -0.02em;
+  }
+
+  /* Main button: a gold-foil pill with a lit top edge, a warm glow and a light sweep on hover. */
+  .aura-btn {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: hsl(38 40% 8%);
+    background: linear-gradient(115deg, hsl(46 92% 84%), hsl(41 70% 60%) 46%, hsl(45 86% 78%) 78%, hsl(40 66% 56%));
+    box-shadow:
+      inset 0 1px 0 hsl(0 0% 100% / 0.6),
+      inset 0 0 0 1px hsl(46 90% 88% / 0.35),
+      var(--sh-glow);
+    transition:
+      transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1),
+      box-shadow 0.25s,
+      filter 0.25s;
+  }
+  .aura-btn::after {
+    content: '';
+    position: absolute;
+    inset: -20% -60%;
+    z-index: -1;
+    background: linear-gradient(105deg, transparent 42%, hsl(0 0% 100% / 0.75) 50%, transparent 58%);
+    transform: translateX(-70%);
+    transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .aura-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+    box-shadow:
+      inset 0 1px 0 hsl(0 0% 100% / 0.7),
+      inset 0 0 0 1px hsl(46 90% 88% / 0.4),
+      0 16px 54px -14px hsl(42 90% 55% / 0.8);
+  }
+  .aura-btn:hover::after {
+    transform: translateX(70%);
+  }
+  .aura-btn:active {
+    transform: none;
+  }
+
+  /* Glass panel: smoked, blurred, with a lit top edge. */
+  .glass {
+    background: var(--glass);
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+    box-shadow: var(--sh-card);
+    outline: 1px solid var(--line);
+    outline-offset: -1px;
+  }
+  .glass-strong {
+    background: var(--glass-strong);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+    box-shadow: var(--sh-float);
+    outline: 1px solid var(--line);
+    outline-offset: -1px;
+  }
+
+  /* Foil edge: a 1px gold border that catches the light (works on any radius). */
+  .aura-ring {
+    position: relative;
+  }
+  .aura-ring::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, var(--aura-1), var(--aura-2) 35%, transparent 62%, var(--aura-2) 88%, var(--aura-3));
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
+    pointer-events: none;
+  }
+
+  /* Card that rises and catches gold light under the pointer. */
+  .lift {
+    transition:
+      transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1),
+      box-shadow 0.4s,
+      outline-color 0.4s,
+      background-color 0.4s;
+  }
+  .lift:hover {
+    transform: translateY(-4px);
+    outline-color: color-mix(in oklab, var(--aura-2) 70%, transparent);
+    box-shadow:
+      var(--sh-card),
+      0 30px 70px -34px hsl(42 85% 50% / 0.55);
+  }
+
+  /* Warm light for scenes and panels (aria-hidden, absolutely positioned, blurred). */
+  .aurora,
+  .lumen-aurora {
+    background:
+      radial-gradient(42% 55% at 22% 24%, var(--aurora-1), transparent 70%),
+      radial-gradient(36% 46% at 82% 18%, var(--aurora-2), transparent 70%),
+      radial-gradient(44% 50% at 60% 96%, var(--aurora-3), transparent 70%);
+  }
+
+  /* Gold dust: a sparse field of tiny points that breathes. */
+  .stars {
+    background-image:
+      radial-gradient(1.2px 1.2px at 12% 18%, var(--aura-1) 50%, transparent 51%),
+      radial-gradient(1px 1px at 28% 62%, var(--ink) 50%, transparent 51%),
+      radial-gradient(1.4px 1.4px at 44% 28%, var(--aura-2) 50%, transparent 51%),
+      radial-gradient(1px 1px at 58% 74%, var(--ink) 50%, transparent 51%),
+      radial-gradient(1.2px 1.2px at 72% 14%, var(--aura-1) 50%, transparent 51%),
+      radial-gradient(1px 1px at 86% 48%, var(--ink) 50%, transparent 51%),
+      radial-gradient(1.3px 1.3px at 94% 82%, var(--aura-2) 50%, transparent 51%),
+      radial-gradient(1px 1px at 6% 86%, var(--ink) 50%, transparent 51%),
+      radial-gradient(1px 1px at 36% 92%, var(--aura-1) 50%, transparent 51%),
+      radial-gradient(1.2px 1.2px at 66% 44%, var(--ink) 50%, transparent 51%);
+    background-size: 36rem 28rem;
+    opacity: 0.5;
+    mask-image: radial-gradient(ellipse at 50% 40%, #000 30%, transparent 80%);
+  }
+  [data-theme='light'] .stars {
+    opacity: 0.3;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .stars {
+      animation: twinkle 6s ease-in-out infinite alternate;
+    }
+  }
+  @keyframes twinkle {
+    from {
+      opacity: 0.25;
+    }
+    to {
+      opacity: 0.6;
+    }
+  }
+
+  .lumen-dots {
+    background-image: radial-gradient(color-mix(in oklab, var(--ink) 16%, transparent) 1px, transparent 1px);
+    background-size: 22px 22px;
+    mask-image: radial-gradient(ellipse at center, #000 35%, transparent 75%);
+  }
+
+  /*
+   * Scenes. A page is a sequence of full-screen scenes. Inside a scene, `.scene-in` content
+   * rises as the scene enters and `.scene-art` (the lit object) glides in from the side and
+   * turns to face the viewer — both driven by the scroll position (CSS view timelines).
+   * Browsers without view timelines, and reduced motion, simply show the content.
+   */
+  .scene {
+    position: relative;
+    isolation: isolate;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+  }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .scene-in,
+      .reveal,
+      .home-reveal {
+        animation: scene-in linear both;
+        animation-timeline: view();
+        animation-range: entry 5% entry 45%;
+      }
+      .scene-art {
+        animation: scene-art linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 45%;
+      }
+      .scene-art-left {
+        animation-name: scene-art-left;
+      }
+      .scene-rule {
+        transform-origin: left;
+        animation: scene-rule linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 40%;
+      }
+    }
+  }
+  @keyframes scene-in {
+    from {
+      opacity: 0;
+      transform: translateY(48px);
+    }
+  }
+  @keyframes scene-art {
+    from {
+      opacity: 0;
+      transform: perspective(1400px) translate3d(22%, 14%, 0) rotateY(-55deg) rotateZ(10deg) scale(0.8);
+    }
+  }
+  @keyframes scene-art-left {
+    from {
+      opacity: 0;
+      transform: perspective(1400px) translate3d(-22%, 14%, 0) rotateY(55deg) rotateZ(-10deg) scale(0.8);
+    }
+  }
+  @keyframes scene-rule {
+    from {
+      transform: scaleX(0);
+    }
+  }
+
+  /* Rotating foil halo behind a displayed card. */
+  .sc-halo,
+  .halo {
+    background: conic-gradient(from 0deg, transparent 0deg, hsl(45 88% 78% / 0.7) 50deg, transparent 110deg, hsl(40 70% 55% / 0.5) 200deg, transparent 250deg, hsl(46 92% 84% / 0.55) 320deg, transparent 360deg);
+    mask-image: radial-gradient(closest-side, transparent 92%, #000 93.5%, #000 95.5%, transparent 97%);
+    animation: sc-spin 22s linear infinite;
+  }
+  .sc-gloss::after {
+    content: '';
+    position: absolute;
+    inset: -20% -60%;
+    background: linear-gradient(105deg, transparent 40%, hsl(0 0% 100% / 0.38) 50%, transparent 60%);
+    transform: translateX(-70%);
+    animation: sc-gloss 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) 0.7s both;
+  }
+  @keyframes sc-spin {
+    to {
+      rotate: 360deg;
+    }
+  }
+  @keyframes sc-gloss {
+    to {
+      transform: translateX(70%);
+    }
+  }
+  @keyframes sc-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  .lumen-card {
+    border-radius: var(--radius-card);
+    background: var(--surface-raised);
+    box-shadow: var(--sh-card);
+    outline: 1px solid var(--line);
+    outline-offset: -1px;
+  }
+}
+
+/* The display face has one weight: never fake a bold. */
+.font-serif {
+  font-synthesis-weight: none;
+  letter-spacing: -0.01em;
+}
+
+/*
+ * Admin, member and partner apps: one typeface. Headings and anything marked font-serif use
+ * the grotesque there, so the work surfaces read as a tool, not as a magazine.
+ */
+.app-sans :is(h1, h2, h3),
+.app-sans .font-serif {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  font-synthesis-weight: auto;
+}
+
+/* Admin CMS: the same black and gold, denser; solid panels so tables stay crisp. */
+.admin-theme {
+  --surface: hsl(40 8% 3.5%);
+  --surface-raised: hsl(40 6% 7%);
+  --surface-sunken: hsl(40 6% 11%);
+  --line: hsl(43 30% 80% / 0.12);
+  --radius-card: 0.875rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.625rem;
+  --radius-3xl: 0.875rem;
+  --radius-4xl: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+[data-theme='light'] .admin-theme {
+  --surface: hsl(44 30% 96%);
+  --surface-raised: #ffffff;
+  --surface-sunken: hsl(43 24% 93%);
+  --line: hsl(40 16% 86%);
+}
+
+/* The site header is clear glass at the top of a page (the opening scene shows through it)
+   and turns into the smoked bar as the page scrolls (scroll-driven; a browser without scroll
+   timelines runs the zero-length animation to its end: always the smoked bar). An open menu
+   keeps the bar solid. Longhands only: the shorthand would reset the timeline. */
+@keyframes site-header-clear {
+  from {
+    background-color: transparent;
+    border-color: transparent;
+    backdrop-filter: blur(0);
+  }
+}
+.site-header {
+  animation-name: site-header-clear;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+  animation-timeline: scroll(root);
+  animation-range: 0 9rem;
+}
+.site-header:has(.group:hover),
+.site-header:has(:focus-visible) {
+  animation-name: none;
+}

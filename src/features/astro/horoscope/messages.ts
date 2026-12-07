@@ -1,0 +1,23 @@
+/** Message keys the islands (and the PDF generators they lazy-load) read. */
+export const PERSONAL_MESSAGE_PREFIXES = [
+  'horoscope.personalized.',
+  'horoscope.sections.',
+  'weeklyHoroscope.',
+  'lifeAreaHoroscope.',
+  'common.new',
+  'common.refresh',
+  'common.error',
+  'footer.noReplacement',
+  'zodiac.aries',
+  'zodiac.taurus',
+  'zodiac.gemini',
+  'zodiac.cancer',
+  'zodiac.leo',
+  'zodiac.virgo',
+  'zodiac.libra',
+  'zodiac.scorpio',
+  'zodiac.sagittarius',
+  'zodiac.capricorn',
+  'zodiac.aquarius',
+  'zodiac.pisces',
+]

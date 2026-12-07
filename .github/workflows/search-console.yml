@@ -1,0 +1,74 @@
+# Daily Google index check (scripts/search-console.mjs): URL Inspection API over ~1,900
+# sitemap URLs (Google's daily limit), so the whole site is checked about every two days.
+# The result is the run's summary page, an index-status CSV artifact and a comment on the
+# pinned "Google index status" issue.
+#
+# Sitemap submit and IndexNow after a deploy are in search-console-deploy.yml. They used to
+# be a second job here, which showed as "skipped" on every daily run.
+#
+# Google's "Request indexing" button has no API for normal pages and is not automated.
+#
+# Repository secrets (Settings → Secrets and variables → Actions):
+#   GSC_CREDENTIALS  JSON key of a Google Cloud service account (whole file content);
+#                    add its client_email as a "Full" user in Search Console
+#   GSC_SITE         the Search Console property, e.g. sc-domain:4mytarot.com
+#                    (a URL-prefix property is written https://4mytarot.com/)
+name: Search Console
+
+on:
+  schedule:
+    - cron: '30 3 * * *'   # daily 03:30 UTC
+  workflow_dispatch:
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/search-console.mjs
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Stops at 50 minutes and reports what it has: at the 60-minute job limit GitHub would
+      # kill the script before it writes anything, and skip the report steps.
+      - name: Inspect today's slice of the sitemap
+        env:
+          GSC_CREDENTIALS: ${{ secrets.GSC_CREDENTIALS }}
+          GSC_SITE: ${{ secrets.GSC_SITE }}
+        run: node scripts/search-console.mjs inspect --limit=1900 --minutes=50
+      # One pinned issue collects the daily reports as comments; GitHub emails every
+      # comment to the repository's watchers, so nobody has to open Actions to see it.
+      - name: Post the report to the "Google index status" issue
+        if: success()
+        continue-on-error: true   # e.g. Issues switched off in the repo settings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Google index status (daily report)"
+          num=$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+                --jq ".[] | select(.title == \"$title\") | .number" | head -1)
+          if [ -z "$num" ]; then
+            num=$(gh issue create --title "$title" \
+                  --body "Daily Google index check of the sitemap (scripts/search-console.mjs). Each comment is one day's slice; the full CSV is attached to the workflow run." \
+                  | grep -o '[0-9]*$')
+            gh issue pin "$num" || true
+          fi
+          gh issue comment "$num" --body-file index-status.md
+
+      # Optional copy of the report: the issue comment and the run summary already carry it.
+      # A full artifact storage quota must not turn a successful check into a failed run.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: index-status-${{ github.run_id }}
+          path: |
+            index-status.csv
+            index-status.md
+          retention-days: 14
+          if-no-files-found: ignore

@@ -1,0 +1,231 @@
+import { describe, expect, it } from 'vitest'
+import { LOCALES, type Locale } from '@/routes/locales'
+import { enumerateStaticRoutes, type Route } from '@/routes/registry'
+import { buildSiteMapSections } from './html'
+import {
+  blogEntries,
+  dbEntries,
+  escapeXml,
+  guideEntries,
+  hreflangMap,
+  isSitemapRoute,
+  latestLastmod,
+  sitemapIndexXml,
+  staticRouteEntries,
+  urlsetXml,
+  type DbDoc,
+} from './policy'
+
+const abs = (p: string) => `https://4mytarot.com${p}`
+const ROUTES = Object.fromEntries(LOCALES.map((l) => [l, enumerateStaticRoutes(l)])) as Record<Locale, Route[]>
+
+describe('static routes', () => {
+  const main = staticRouteEntries(ROUTES, 'main', abs, () => undefined)
+  const astro = staticRouteEntries(ROUTES, 'astro', abs, () => undefined)
+  const all = [...main, ...astro].map((e) => e.loc)
+
+  it('leaves out every private route', () => {
+    for (const path of [
+      '/de/anmelden/',
+      '/de/profil/',
+      '/de/mein-bereich/',
+      '/de/meine-legungen/',
+      '/de/checkout/success/',
+      '/de/passwort-zuruecksetzen/',
+      '/de/astro-profil/',
+      '/de/partner/dashboard/',
+      '/de/partner/set-password/',
+      '/en/login/',
+    ]) {
+      expect(all).not.toContain(abs(path))
+    }
+    expect(isSitemapRoute({ key: 'partnerArea', section: 'dashboard' })).toBe(false)
+    expect(isSitemapRoute({ key: 'faq' })).toBe(true)
+  })
+
+  it('keeps the public pages, the partner signup page and Rauhnächte (German only)', () => {
+    for (const path of ['/de/', '/en/', '/de/legung/', '/de/partner/', '/de/seitenuebersicht/', '/de/tarotkarten/kelche/', '/de/rauhnaechte/']) {
+      expect(all).toContain(abs(path))
+    }
+    expect(all.some((u) => /\/(en|es|it|fr|tr)\/rauhnaechte\//.test(u))).toBe(false)
+  })
+
+  it('splits astro pages into their own part, one URL per page and locale', () => {
+    expect(astro.map((e) => e.loc)).toContain(abs('/de/horoskope/heute/widder/'))
+    expect(main.map((e) => e.loc)).not.toContain(abs('/de/horoskope/heute/widder/'))
+    // 12 signs × (profile + daily + weekly + 4 areas) + 12 Chinese signs, plus (new in v2) the moon
+    // calendar, retrograde and ascendant pages and, for each of the 12 calendar years (2024–2035), 12 months + 1 retrograde year — × 6 locales
+    expect(astro).toHaveLength((12 * 7 + 12 + 3 + 12 * 13) * 6)
+    expect(new Set(all).size).toBe(all.length)
+  })
+
+  it('cross-links translations with hreflang + x-default, but not single-locale pages', () => {
+    const faq = main.find((e) => e.loc === abs('/de/faq/'))!
+    expect(Object.keys(faq.alternates!).sort()).toEqual([...LOCALES, 'x-default'].sort())
+    expect(faq.alternates!['x-default']).toBe(abs('/de/faq/'))
+    expect(faq.alternates!.en).toBe(abs('/en/faq/'))
+    const rauh = main.find((e) => e.loc === abs('/de/rauhnaechte/'))!
+    expect(rauh.alternates).toBeUndefined()
+  })
+})
+
+describe('database pages', () => {
+  const doc = (over: Partial<DbDoc>): DbDoc => ({
+    group: '0',
+    locale: 'de',
+    path: '/de/lexikon/der-narr-tarot-lexikon/',
+    isPublished: true,
+    indexable: true,
+    updatedAt: new Date('2026-03-04T10:00:00Z'),
+    ...over,
+  })
+
+  it('lists only published, indexable documents with their updatedAt', () => {
+    const entries = dbEntries(
+      [
+        doc({}),
+        doc({ locale: 'en', path: '/en/lexicon/the-fool-tarot-lexikon/', indexable: false }),
+        doc({ locale: 'fr', path: '/fr/lexique/le-mat/', isPublished: false }),
+        doc({ locale: 'es', path: '/es/lexico/el-loco/', updatedAt: new Date('2026-05-01T00:00:00Z') }),
+      ],
+      abs,
+    )
+    expect(entries.map((e) => e.loc)).toEqual([abs('/de/lexikon/der-narr-tarot-lexikon/'), abs('/es/lexico/el-loco/')])
+    expect(entries[0].lastmod).toBe('2026-03-04')
+    // hreflang only to the indexable translations
+    expect(Object.keys(entries[0].alternates!).sort()).toEqual(['de', 'es', 'x-default'])
+    expect(latestLastmod(entries)).toBe('2026-05-01')
+  })
+
+  it('gives a lone indexable translation no hreflang', () => {
+    const [entry] = dbEntries([doc({}), doc({ locale: 'en', indexable: false })], abs)
+    expect(entry.alternates).toBeUndefined()
+  })
+
+  it('lists guide articles under every locale with the German slug', () => {
+    const entries = guideEntries(
+      [
+        { slug: 'was-ist-tarot', isPublished: true, indexable: true, updatedAt: '2026-02-17T16:54:36.467Z' },
+        { slug: 'hidden', isPublished: true, indexable: false, updatedAt: new Date() },
+      ],
+      abs,
+    )
+    expect(entries).toHaveLength(6)
+    expect(entries.map((e) => e.loc)).toContain(abs('/en/guide/was-ist-tarot/'))
+    expect(entries[0].lastmod).toBe('2026-02-17')
+  })
+
+  it('falls back to the first locale for x-default when German is missing', () => {
+    expect(hreflangMap({ en: '/en/a/', fr: '/fr/a/' }, abs)!['x-default']).toBe(abs('/en/a/'))
+  })
+})
+
+describe('XML', () => {
+  it('escapes and declares only the namespaces it uses', () => {
+    const xml = urlsetXml([{ loc: 'https://4mytarot.com/de/?a=1&b=<2>', lastmod: '2026-01-01' }])
+    expect(xml).toContain('<loc>https://4mytarot.com/de/?a=1&amp;b=&lt;2&gt;</loc>')
+    expect(xml).not.toContain('xmlns:xhtml')
+    expect(xml).not.toContain('xmlns:image')
+    expect(escapeXml(`"'`)).toBe('&quot;&apos;')
+  })
+
+  it('writes hreflang links and images', () => {
+    const xml = urlsetXml([{ loc: abs('/de/'), alternates: { de: abs('/de/'), en: abs('/en/'), 'x-default': abs('/de/') }, images: [abs('/cards/back.jpg')] }])
+    expect(xml).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"')
+    expect(xml).toContain('<xhtml:link rel="alternate" hreflang="x-default" href="https://4mytarot.com/de/"/>')
+    expect(xml).toContain('<image:image><image:loc>https://4mytarot.com/cards/back.jpg</image:loc></image:image>')
+    expect(xml).not.toContain('<lastmod>')
+  })
+
+  it('builds the index', () => {
+    const xml = sitemapIndexXml([{ loc: abs('/sitemap-main.xml'), lastmod: '2026-11-04' }, { loc: abs('/sitemap-astro.xml') }])
+    expect(xml).toMatch(/^<\?xml version="1.0" encoding="UTF-8"\?>\n<sitemapindex/)
+    expect(xml.match(/<sitemap>/g)).toHaveLength(2)
+  })
+})
+
+describe('HTML site map', () => {
+  it('links every public static route of the registry', () => {
+    for (const locale of LOCALES) {
+      const sections = buildSiteMapSections({ locale, t: (k) => k, lexicon: [], articles: [], cardName: String, guides: [] })
+      const linked = new Set(sections.flatMap((s) => s.items.map((i) => i.href)))
+      const missing = staticRouteEntries(
+        ROUTES,
+        'main',
+        (p) => p,
+        () => undefined,
+      )
+        .concat(
+          staticRouteEntries(
+            ROUTES,
+            'astro',
+            (p) => p,
+            () => undefined,
+          ),
+        )
+        .map((e) => e.loc)
+        .filter((p) => p.startsWith(`/${locale}/`) && !linked.has(p))
+      // The site map links to everything except itself.
+      expect(missing.filter((p) => !/\/(seitenuebersicht|site-map|mapa-del-sitio|mappa-del-sito|plan-du-site|site-haritasi)\/$/.test(p))).toEqual([])
+    }
+  })
+})
+
+describe('blog', () => {
+  const post = (slug: string, over: Partial<Parameters<typeof blogEntries>[0][number]> = {}) => ({
+    slug,
+    isPublished: true,
+    indexable: true,
+    updatedAt: new Date('2026-11-20T10:00:00Z'),
+    translations: [
+      { lang: 'de' as const, title: 'Titel', content: '<p>Text</p>' },
+      { lang: 'en' as const, title: 'Title', content: '<p>Text</p>' },
+    ],
+    ...over,
+  })
+
+  it('has no blog entries without posts', () => {
+    expect(blogEntries([], abs)).toEqual([])
+  })
+
+  it('lists the index only in languages with a complete published post', () => {
+    const entries = blogEntries(
+      [
+        post('a', {
+          translations: [
+            { lang: 'de', title: 'T', content: '<p>x</p>' },
+            { lang: 'fr', title: 'T', content: '' },
+          ],
+        }),
+        post('b', { isPublished: false, translations: [{ lang: 'it', title: 'T', content: '<p>x</p>' }] }),
+      ],
+      abs,
+    )
+    const locs = entries.map((e) => e.loc)
+    expect(locs).toContain(abs('/de/blog/'))
+    expect(locs).toContain(abs('/de/blog/a/'))
+    expect(locs).not.toContain(abs('/fr/blog/'))
+    expect(locs).not.toContain(abs('/fr/blog/a/'))
+    expect(locs).not.toContain(abs('/it/blog/'))
+  })
+
+  it('cross-links translations of a post and of the index with hreflang', () => {
+    const entries = blogEntries([post('tarot-im-alltag')], abs)
+    const de = entries.find((e) => e.loc === abs('/de/blog/tarot-im-alltag/'))!
+    expect(de.alternates).toEqual({ de: abs('/de/blog/tarot-im-alltag/'), en: abs('/en/blog/tarot-im-alltag/'), 'x-default': abs('/de/blog/tarot-im-alltag/') })
+    expect(entries.find((e) => e.loc === abs('/en/blog/'))!.alternates?.de).toBe(abs('/de/blog/'))
+    expect(de.lastmod).toBe('2026-11-20')
+  })
+
+  it('keeps noindex posts out but still lists the index', () => {
+    const locs = blogEntries([post('x', { indexable: false })], abs).map((e) => e.loc)
+    expect(locs).toEqual([abs('/de/blog/'), abs('/en/blog/')])
+  })
+
+  it('links the blog from the HTML site map only when there are posts', () => {
+    const base = { locale: 'de' as const, t: (k: string) => k, lexicon: [], articles: [], cardName: String, guides: [] }
+    expect(buildSiteMapSections(base).some((s) => s.id === 'blog')).toBe(false)
+    const withPosts = buildSiteMapSections({ ...base, blogPosts: [{ slug: 'a', title: 'A' }] }).find((s) => s.id === 'blog')!
+    expect(withPosts.items.map((i) => i.href)).toEqual(['/de/blog/', '/de/blog/a/'])
+  })
+})

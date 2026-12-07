@@ -1,0 +1,45 @@
+/**
+ * Tarot year card ("Jahreskarte"): day + month of birth + the year in question, then the
+ * digit sum until the number is 22 or less; 22 stands for The Fool (0). The result is always
+ * one of the 22 Major Arcana (card ids 0-21).
+ */
+
+const MAJOR_ARCANA = 22
+
+const digitSum = (n: number) =>
+  String(n)
+    .split('')
+    .reduce((sum, digit) => sum + Number(digit), 0)
+
+function isRealDate(day: number, month: number, year: number): boolean {
+  const date = new Date(Date.UTC(year, month - 1, day))
+  return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day
+}
+
+/**
+ * Card id (0-21) of the year card for a birthday (day, month) in `year`. The birthday is checked
+ * against a leap year, so 29 February works for every year.
+ */
+export function yearCard(day: number, month: number, year: number): number {
+  if (![day, month, year].every(Number.isInteger) || year < 1 || !isRealDate(day, month, 2000))
+    throw new RangeError(`not a valid birthday/year: ${day}.${month}. ${year}`)
+  let n = day + month + year
+  while (n > MAJOR_ARCANA) n = digitSum(n)
+  return n === MAJOR_ARCANA ? 0 : n
+}
+
+/** The year card of a year as a whole (digit sum of the year), e.g. 2027 → 11 Justice. */
+export function universalYearCard(year: number): number {
+  if (!Number.isInteger(year) || year < 1) throw new RangeError(`not a valid year: ${year}`)
+  let n = year
+  while (n > MAJOR_ARCANA) n = digitSum(n)
+  return n === MAJOR_ARCANA ? 0 : n
+}
+
+/**
+ * The year a visitor most likely asks about: the coming year from October on (year cards are
+ * looked up ahead of New Year), otherwise the current one.
+ */
+export function defaultYearCardYear(today: Date): number {
+  return today.getMonth() >= 9 ? today.getFullYear() + 1 : today.getFullYear()
+}
