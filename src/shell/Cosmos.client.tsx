@@ -5,12 +5,14 @@
  *
  * SEO / performance: the server renders only an empty, aria-hidden, fixed canvas that takes
  * no space (CLS 0) and holds no content. three.js is fetched in its own chunk when the
- * browser is idle after load — never on the critical path, so LCP and the HTML are untouched —
+ * browser is idle after load (on touch devices: after the first scroll or touch, see
+ * @/ui/whenDecorationFits) — never on the critical path, so LCP and the HTML are untouched —
  * and not at all with reduced motion, data saver or without WebGL. The canvas fades in once
  * the first frame is ready.
  */
 import { useEffect, useRef, useState } from 'react'
 import { cn } from '@/ui/cn'
+import { whenDecorationFits } from '@/ui/whenDecorationFits'
 
 export function Cosmos() {
   const canvas = useRef<HTMLCanvasElement>(null)
@@ -34,11 +36,10 @@ export function Cosmos() {
         // No WebGL (or a lost context): the page simply stays without the scene.
         .catch(() => undefined)
     }
-    const idle = window.requestIdleCallback ? window.requestIdleCallback(load, { timeout: 3000 }) : window.setTimeout(load, 1200)
+    const cancel = whenDecorationFits(load)
     return () => {
       cancelled = true
-      if (window.cancelIdleCallback) window.cancelIdleCallback(idle)
-      else window.clearTimeout(idle)
+      cancel()
       stop?.()
     }
   }, [])

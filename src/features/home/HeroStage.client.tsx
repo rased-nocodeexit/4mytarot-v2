@@ -7,13 +7,15 @@
  * SEO / performance: the server renders the drawn card as a normal image (`children`, inside
  * the anchor box), so the opening is complete without JavaScript, without WebGL and with
  * reduced motion. three.js and the card textures (small optimised sizes from the image
- * optimiser) are fetched when the browser is idle after load — never on the critical path;
+ * optimiser) are fetched when the browser is idle after load (touch devices: after the first scroll or
+ * touch, @/ui/whenDecorationFits) — never on the critical path;
  * the h1 text stays the LCP element. The canvas fades in over the image once the first card
  * is there. It is aria-hidden, takes no pointer events and has no size of its own (no shift).
  */
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { getCardImage } from '@core/data/tarotCardImages'
 import { cn } from '@/ui/cn'
+import { whenDecorationFits } from '@/ui/whenDecorationFits'
 
 /** Optimised texture URL (a width the image optimiser serves). */
 const texture = (cardId: number, width: 256 | 640) => `/_next/image?url=${encodeURIComponent(getCardImage(cardId) ?? '')}&w=${width}&q=75`
@@ -58,11 +60,10 @@ export function HeroStage({
         // No WebGL: the image stays.
         .catch(() => undefined)
     }
-    const idle = window.requestIdleCallback ? window.requestIdleCallback(load, { timeout: 2500 }) : window.setTimeout(load, 900)
+    const cancel = whenDecorationFits(load, 2500)
     return () => {
       cancelled = true
-      if (window.cancelIdleCallback) window.cancelIdleCallback(idle)
-      else window.clearTimeout(idle)
+      cancel()
       stop?.()
     }
     // The cards are static for the lifetime of the page.
