@@ -1,5 +1,5 @@
 ---
-title: Zehn der Schwerter Tarot: Gefühle, Ja/Nein & Liebe umgekehrt
+title: Zehn der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Ein Nein bei Ja/Nein-Fragen, ein Ende mit Licht am Horizont: die Zehn der Schwerter als Gefühle, als Tageskarte und umgekehrt in der Liebe erklärt.
 ---
 ## Symbolik: Was die Karte Zehn der Schwerter zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Zehn der Schwert
 
 Umgekehrt spricht die Karte eher von Gefühlen, die sich langsam erholen: Die Person beginnt, wieder Abstand und Ruhe zu finden. Lies das als Tendenz und als Anstoß, nicht als sichere Auskunft über ihr Inneres. Wie es ihr wirklich geht, kann nur sie selbst dir sagen.
 
-## Zehn der Schwerter: Ja oder Nein?
+## Zehn der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – die Zehn der Schwerter spricht klar gegen das, was du dir mit deiner Frage erhoffst, zumindest in der jetzigen Form. Sie zeigt, dass ein Weg an sein Ende gekommen ist und weiteres Drücken nur Kraft kostet. Das Nein bezieht sich dabei auf das Alte, nicht auf alles, was danach kommt. Umgekehrt bleibt die Antwort ein Nein, doch die Karte zeigt, dass du dich schon erholst und bald neue Fragen stellen kannst. Gut beantwortet sie Fragen wie „Lohnt es sich, hier noch weiterzukämpfen?“. Deine Frage kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) stellen.
 

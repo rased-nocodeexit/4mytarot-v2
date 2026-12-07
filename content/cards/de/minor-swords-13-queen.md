@@ -1,5 +1,5 @@
 ---
-title: Königin der Schwerter Tarot: Liebe umgekehrt & als Person
+title: Königin der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Bei Ja/Nein-Fragen zeigt die Königin der Schwerter ein Vielleicht. Was sie als Gefühle meint und warum sie umgekehrt in der Liebe auf alte Kränkungen deutet.
 ---
 ## Symbolik: Was die Karte Königin der Schwerter zeigt
@@ -20,7 +20,7 @@ Steht die Königin der Schwerter für die Gefühle einer Person, geht es weniger
 
 Umgekehrt kann die Karte auf zurückgehaltene, vielleicht verletzte Gefühle hinweisen: Die Person bleibt kühl, ironisch oder kritisch, weil sie nicht noch einmal enttäuscht werden will. Verstehe das als Möglichkeit, über die ihr reden könnt, nicht als Urteil über ihr Innenleben.
 
-## Königin der Schwerter: Ja oder Nein?
+## Königin der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Königin der Schwerter entscheidet nicht nach Hoffnung, sondern nach Fakten, und die liegen dir womöglich noch nicht vollständig vor. Ihr Vielleicht ist eine Aufforderung: Prüfe, was du tatsächlich weißt, und trenne es von dem, was du dir wünschst. Oft kippt die Antwort zu einem Ja, sobald eine offene Frage ehrlich geklärt ist. Umgekehrt warnt die Karte davor, dass alter Ärger oder Misstrauen dein Urteil gerade trübt. Besonders gut beantwortet sie Fragen wie „Soll ich die Wahrheit sagen?“ oder „Soll ich diese Grenze ziehen?“. Probiere es mit dem [Ja-Nein-Tarot für eine einzelne Frage](/de/ja-nein-tarot/).
 

@@ -1,5 +1,5 @@
 ---
-title: Fünf der Schwerter Tarot: Streit, Gefühle & Liebe umgekehrt
+title: Fünf der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Fünf der Schwerter steht bei Ja/Nein-Fragen für ein Nein. Was sie als Gefühle und als Person zeigt und wie umgekehrt in der Liebe Versöhnung möglich wird.
 ---
 ## Symbolik: Was die Karte Fünf der Schwerter zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Fünf der Schwer
 
 Umgekehrt kann die Fünf darauf hindeuten, dass die Person ihr Verhalten bereut und einen Schritt auf dich zugehen möchte, oder dass sie den Ärger noch nicht loslassen kann. Nimm das als Impuls zum Nachdenken und nicht als Gewissheit; was sie wirklich fühlt, erfährst du nur von ihr selbst.
 
-## Fünf der Schwerter: Ja oder Nein?
+## Fünf der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – die Fünf der Schwerter spricht bei einer Ja/Nein-Frage gegen dein Vorhaben, weil der Preis höher sein könnte als der Gewinn. Selbst wenn du dich durchsetzt, bleibt womöglich jemand verletzt zurück, und das wirkt nach. Besonders klar ist die Karte bei Fragen wie „Soll ich darauf bestehen, recht zu bekommen?“ oder „Soll ich mich auf diesen Machtkampf einlassen?“. Umgekehrt bleibt die Antwort ein Nein, doch sie zeigt einen Ausweg: Ein Kompromiss oder ein Rückzug ohne Gesichtsverlust wird möglich. Deine Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

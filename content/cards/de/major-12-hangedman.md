@@ -1,5 +1,5 @@
 ---
-title: Der Gehängte Tarot: Ja oder Nein, als Person & Jahreskarte
+title: Der Gehängte Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Gehängte antwortet mit Vielleicht. Was er als Gefühle, als Person und umgekehrt in der Liebe zeigt, wenn du in einer Warteschleife festhängst.
 ---
 ## Symbolik: Was die Karte Der Gehängte zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst den Gehängten, deut
 
 Umgekehrt kann die Karte auf jemanden hinweisen, der in diesem Zustand feststeckt: Die Gefühle sind nicht verschwunden, doch die Person redet sich ein, der richtige Moment komme noch. Nimm das als Tendenz, nicht als Gewissheit. Ob und wie es weitergeht, zeigt erst ein offenes Gespräch.
 
-## Der Gehängte: Ja oder Nein?
+## Der Gehängte bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – Der Gehängte legt sich nicht fest, weil die Lage selbst noch nicht entschieden ist. Die Antwort hängt davon ab, ob du bereit bist, deinen Blickwinkel zu ändern oder einen Preis zu zahlen, den du bisher vermeidest. Umgekehrt bleibt es beim Vielleicht, doch der Fokus verschiebt sich auf dich: Oft stellst du die Frage aus einer festgefahrenen Haltung heraus und solltest sie nach einer kleinen Veränderung neu stellen. Gut beantwortet die Karte Fragen nach dem Zeitpunkt, etwa „Ist jetzt schon der Moment zu handeln?“. Eine eigene Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

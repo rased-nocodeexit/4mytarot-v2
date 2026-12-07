@@ -1,5 +1,5 @@
 ---
-title: Drei der Münzen Tarot: Ja oder Nein, Person & Gefühle
+title: Drei der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Drei der Münzen sagt bei Ja/Nein-Fragen Ja. Was sie als Person und Gefühle zeigt und warum sie umgekehrt in der Liebe ungleich verteilte Arbeit meint.
 ---
 ## Symbolik: Was die Karte Drei der Münzen zeigt
@@ -20,7 +20,7 @@ Steht die Drei der Münzen für die Gefühle einer Person, spricht das für Resp
 
 Umgekehrt kann die Karte darauf hindeuten, dass sich die Person nicht gesehen fühlt oder eure Verbindung gerade eher funktional wirkt, ein wenig wie unter Kollegen. Verstehe das als Tendenz, über die sich zu sprechen lohnt.
 
-## Drei der Münzen: Ja oder Nein?
+## Drei der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Drei der Münzen gibt ein klares Ja, besonders bei Vorhaben, die Einsatz, Lernen oder Zusammenarbeit erfordern. Sie zeigt, dass deine Fähigkeiten tragen und dass du nicht alles allein stemmen musst. Typische Fragen, auf die sie gut antwortet: „Soll ich die Weiterbildung machen?“, „Lohnt es sich, das Projekt mit dieser Person zu starten?“ oder „Ist meine Arbeit gut genug, um sie vorzuzeigen?“. Umgekehrt bleibt die Antwort ein Ja, verbunden mit dem Rat, Rollen und Qualitätsansprüche vorher zu klären. Wo deine Fähigkeiten gerade gefragt sind, lässt sich im [Ja-Nein-Tarot](/de/ja-nein-tarot/) mit einer gezielten Frage erkunden.
 

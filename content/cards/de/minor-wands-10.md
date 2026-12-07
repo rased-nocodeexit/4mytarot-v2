@@ -1,5 +1,5 @@
 ---
-title: Zehn der Stäbe Tarot: Liebe umgekehrt, Ja/Nein & Gefühle
+title: Zehn der Stäbe Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Zehn der Stäbe tendiert bei Ja/Nein-Fragen zu Nein. Was sie als Gefühle, als Person und umgekehrt in der Liebe über ungleich verteilte Lasten sagt.
 ---
 ## Symbolik: Was die Karte Zehn der Stäbe zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Zehn der Stäbe,
 
 Umgekehrt kann die Karte zweierlei zeigen: dass die Person beginnt, Ballast abzuwerfen und sich dadurch wieder öffnet, oder dass sie sich zurückzieht, weil ihr alles zu viel wird. Lies das als Tendenz, nicht als Gewissheit. Was jemand wirklich fühlt, erfährst du nur, wenn ihr offen miteinander sprecht.
 
-## Zehn der Stäbe: Ja oder Nein?
+## Zehn der Stäbe bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – die Zehn der Stäbe rät bei einer Ja/Nein-Frage davon ab, noch etwas obendrauf zu packen. Die Karte zeigt jemanden, der schon jetzt an seiner Grenze trägt; ein weiteres Ja würde den Rücken nur noch tiefer beugen. Das gilt besonders für Fragen wie „Soll ich das zusätzliche Ehrenamt übernehmen?“ oder „Soll ich die Extraschicht am Wochenende annehmen?“. Umgekehrt bleibt die Antwort ein Nein, verschiebt aber den Fokus: Dann geht es weniger um das Vorhaben selbst als darum, was du zuerst abgeben musst, bevor ein Ja überhaupt tragbar wäre. Stell deine eigene Frage im [kostenlosen Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

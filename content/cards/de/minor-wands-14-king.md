@@ -1,5 +1,5 @@
 ---
-title: König der Stäbe Tarot: Ja oder Nein, als Person & Gefühle
+title: König der Stäbe Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der König der Stäbe sagt bei Ja/Nein-Fragen Ja. Was er als Person und als Gefühle zeigt und wann er umgekehrt in der Liebe Führung mit Kontrolle verwechselt.
 ---
 ## Symbolik: Was die Karte König der Stäbe zeigt
@@ -20,7 +20,7 @@ Als Antwort auf die Frage nach den Gefühlen einer Person spricht der König der
 
 Umgekehrt können dieselben Gefühle von Stolz gebremst werden. Die Person fühlt vielleicht viel, gibt aber ungern zu, dass sie jemanden braucht, oder versucht, die Beziehung zu kontrollieren. Sieh darin eine Tendenz, keine Gewissheit; offene Worte sagen dir mehr als jede Karte.
 
-## König der Stäbe: Ja oder Nein?
+## König der Stäbe bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der König der Stäbe antwortet mit einem klaren, souveränen Ja. Seine Stärke liegt bei Fragen, die Initiative und Verantwortung verlangen: „Soll ich mich selbständig machen?“, „Soll ich die Leitung des Projekts übernehmen?“ oder „Soll ich meine Idee jetzt öffentlich machen?“. Die Karte sagt: Du hast die Erfahrung, es fehlt nur der Entschluss. Umgekehrt bleibt die Antwort ein Ja, doch mit einer Bedingung: Nimm die Menschen mit, die von deiner Entscheidung betroffen sind, statt über sie hinweg zu planen. Probiere es mit deiner eigenen Frage im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

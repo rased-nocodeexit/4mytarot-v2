@@ -4,8 +4,8 @@ import type { Locale } from '@/routes/locales'
 /** v1 pages/ErsteKarte.tsx getMetaTitle / getMetaDescription. */
 export const FIRST_CARD_META: Record<Locale, { title: string; description: string }> = {
   de: {
-    title: 'Erste Tarotkarte ziehen – Gratis & Anonym | 4mytarot',
-    description: 'Ziehe jetzt deine erste Tarotkarte und erhalte eine persönliche Botschaft. Kostenlos, anonym, sofort sichtbar.',
+    title: 'Tarot Karte ziehen: kostenlos, anonym & sofort | 4mytarot',
+    description: 'Tarot Karte ziehen: eine Karte, kostenlos und anonym, mit sofort sichtbarer Deutung. Ideal als erster Schritt ins Tarot, ohne Anmeldung.',
   },
   en: {
     title: 'Draw Your First Tarot Card – Free & Anonymous | 4mytarot',

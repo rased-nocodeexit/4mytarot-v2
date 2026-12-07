@@ -1,5 +1,5 @@
 ---
-title: Acht der Kelche Tarot: Ja/Nein, Gefühle & umgekehrt Liebe
+title: Acht der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Acht der Kelche bedeutet bei Ja/Nein-Fragen eher Nein. Was sie als Gefühle, als Person und umgekehrt in der Liebe über leise Abschiede verrät.
 ---
 ## Symbolik: Was die Karte Acht der Kelche zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Acht der Kelche,
 
 Umgekehrt kann die Karte auf Gefühle hinweisen, die zwischen Bleiben und Gehen hin- und herschwanken; die Person zieht sich zurück und meldet sich dann doch wieder. Lies das als Tendenz, nicht als Gewissheit. Was in einem anderen Menschen vorgeht, zeigt erst ein offenes Gespräch.
 
-## Acht der Kelche: Ja oder Nein?
+## Acht der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – die Acht der Kelche spricht bei Ja/Nein-Fragen gegen das, worauf du gerade hoffst. Wer fragt „Wird es wieder wie früher?“ oder „Lohnt es sich, weiter zu warten?“, bekommt von dieser Karte eine ehrliche Absage, denn ihre Gestalt hat sich bereits umgedreht. Das Nein ist allerdings kein Urteil über dich, sondern ein Hinweis, dass die Erfüllung, nach der du suchst, an diesem Ort vermutlich nicht liegt. Umgekehrt bleibt es beim Nein; die Karte fragt dann zusätzlich, ob dich die Angst vor dem Unbekannten zögern lässt. Besonders klar antwortet sie auf Fragen nach Rückkehr, Neuauflage und Durchhalten. Eine Karte für deine eigene Frage ziehst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

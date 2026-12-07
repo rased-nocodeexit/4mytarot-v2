@@ -1,5 +1,5 @@
 ---
-title: Ritter der Münzen Tarot: Treue, Gefühle & Liebe umgekehrt
+title: Ritter der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Ritter der Münzen steht bei Ja/Nein-Fragen für ein langsames Ja. Was er als Gefühle zeigt und wann Treue umgekehrt in der Liebe zur Routine wird.
 ---
 ## Symbolik: Was die Karte Ritter der Münzen zeigt
@@ -20,7 +20,7 @@ Auf die Frage, was eine Person für dich fühlt, antwortet der Ritter der Münze
 
 Umgekehrt kann die Karte auf Gefühle hinweisen, die festgefahren sind: Die Person mag dich, findet aber keinen Weg, es zu zeigen, oder verharrt aus Gewohnheit in einer Beziehung, ohne sich wirklich zu bewegen. Betrachte das als Tendenz und als Anstoß zum Nachdenken; Gewissheit bringt nur ein ehrliches Gespräch.
 
-## Ritter der Münzen: Ja oder Nein?
+## Ritter der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – aber eines, das Geduld verlangt. Der Ritter der Münzen sagt Ja zu Vorhaben, die durch Ausdauer gelingen: eine Prüfung, für die du monatelang lernst, eine Renovierung Raum für Raum, ein Schuldenabbau in festen Raten. Fragst du dagegen „Klappt das bis nächste Woche?“, ist die Karte weniger hilfreich, denn sie spricht vom Ankommen, nicht von der Geschwindigkeit. Umgekehrt bleibt es beim Ja, doch die Karte rät, deinen Plan zu überprüfen: Gehst du noch voran oder trittst du nur auf der Stelle? Ob deine Geduldsprobe ein Ja bekommt, kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) prüfen.
 

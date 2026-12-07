@@ -1,5 +1,5 @@
 ---
-title: Der Mond Tarot: Gefühle, Gesundheit & umgekehrt in der Liebe
+title: Der Mond Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Mond steht bei Ja/Nein-Fragen für ein Nein, solange vieles unklar ist. Was er als Gefühle, als Person und umgekehrt in der Liebe über Zweifel verrät.
 ---
 ## Symbolik: Was die Karte Der Mond zeigt
@@ -20,7 +20,7 @@ Fragst du, was die Person für dich fühlt, und ziehst den Mond, sind ihre Gefü
 
 Umgekehrt beginnt sich das Bild zu klären: Die Person versteht allmählich, was sie empfindet, und wird vielleicht bald offener darüber sprechen. Nimm das als Tendenz, nicht als Gedankenlesen. Wirkliche Klarheit entsteht nur, wenn ihr miteinander redet.
 
-## Der Mond: Ja oder Nein?
+## Der Mond bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – zumindest nicht jetzt. Der Mond verneint, weil dir für eine gute Entscheidung wichtige Informationen fehlen und manches nicht so ist, wie es scheint. Er eignet sich besonders für Fragen mit unbekannten Größen: „Kann ich diesem Angebot trauen?“ oder „Soll ich den Vertrag schon unterschreiben?“. Umgekehrt bleibt es beim Nein für den Moment, doch der Nebel beginnt sich zu lichten; stell die Frage erneut, wenn du mehr Fakten kennst. Eine neue Frage stellst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

@@ -1,5 +1,5 @@
 ---
-title: König der Münzen Tarot: Geld, Person & Liebe umgekehrt
+title: König der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der König der Münzen steht bei Ja/Nein-Fragen für ein Ja. Was er als Person und als Gefühle zeigt und warum Sicherheit umgekehrt in der Liebe zu Kontrolle wird.
 ---
 ## Symbolik: Was die Karte König der Münzen zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was empfindet die Person für mich?“ antwortet der König der
 
 Umgekehrt kann die Karte auf Gefühle hindeuten, die mit Kontrolle oder Besitzdenken vermischt sind: Die Person mag dich, möchte aber bestimmen, wie es weitergeht. Behandle das als Tendenz zum Nachdenken, nicht als Urteil über einen Menschen; was in der Person vorgeht, erfährst du nur im Gespräch mit ihr.
 
-## König der Münzen: Ja oder Nein?
+## König der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – und zwar ein besonnenes Ja mit solidem Fundament. Der König der Münzen bestätigt Vorhaben, die gut durchgerechnet sind und auf Erfahrung beruhen: „Soll ich die Leitung der Filiale übernehmen?“, „Ist die Investition in die eigene Werkstatt sinnvoll?“, „Soll ich das Angebot zur Partnerschaft in der Firma annehmen?“. Er antwortet weniger gut auf Fragen nach schnellem Glück oder riskanten Wetten. Umgekehrt bleibt das Ja bestehen, die Karte rät aber, Motive zu prüfen: Geht es dir um Sicherheit für dich und andere oder vor allem um Status? Für deine eigene Geld- oder Karrierefrage gibt es das [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

@@ -1,5 +1,5 @@
 ---
-title: Drei der Stäbe Tarot: Fernbeziehung, Gefühle & Ja oder Nein
+title: Drei der Stäbe Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Drei der Stäbe sagt bei Ja/Nein-Fragen Ja, mit etwas Geduld. Was sie als Gefühle, als Person und umgekehrt in der Liebe zeigt, etwa in einer Fernbeziehung.
 ---
 ## Symbolik: Was die Drei der Stäbe zeigt
@@ -20,7 +20,7 @@ Ziehst du die Drei der Stäbe auf die Frage „Was fühlt die Person für mich?�
 
 Umgekehrt kann die Karte zeigen, dass die Person dich mag, aber gerade so sehr mit eigenen Vorhaben beschäftigt ist, dass für eine Bindung wenig Raum bleibt, oder dass sie die Entfernung zwischen euch als zu groß empfindet. Nimm das als Tendenz zum Nachdenken, nicht als Gewissheit; sicher erfährst du es nur im Gespräch.
 
-## Die Drei der Stäbe: Ja oder Nein?
+## Die Drei der Stäbe bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Drei der Stäbe sagt Ja, allerdings ein Ja mit Geduld. Die Richtung stimmt, du hast schon etwas in Bewegung gesetzt, und die ersten Ergebnisse kommen, nur nicht über Nacht. Besonders gut beantwortet die Karte Fragen nach Wachstum und Ausweitung: „Soll ich mein Angebot erweitern?“, „Lohnt sich die Bewerbung im Ausland?“, „Soll ich bei diesem langfristigen Projekt dranbleiben?“. Umgekehrt bleibt es ein Ja, doch die Karte deutet auf Verzögerungen oder einen Plan hin, der noch nicht weit genug gedacht ist. Prüfe dann vor allem den Zeitrahmen. Eine Karte zu deiner eigenen Frage ziehst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

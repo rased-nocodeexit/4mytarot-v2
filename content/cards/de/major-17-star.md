@@ -1,5 +1,5 @@
 ---
-title: Der Stern Tarot: Ja oder Nein, Tageskarte & als Gefühle
+title: Der Stern Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Stern steht bei Ja/Nein-Fragen für ein Ja. Was er als Gefühle, als Tageskarte und umgekehrt in der Liebe bedeutet, gerade nach einer Enttäuschung.
 ---
 ## Symbolik: Was die Karte Der Stern zeigt
@@ -20,7 +20,7 @@ Auf die Frage, was die Person für dich empfindet, antwortet der Stern mit Wärm
 
 Umgekehrt mischt sich Zweifel in diese Gefühle. Die Person mag dich, glaubt aber nicht recht daran, dass es zwischen euch funktionieren kann, oder sie ist von früheren Erfahrungen enttäuscht. Sieh die Karte als Tendenz, über die du nachdenken kannst; was die Person wirklich fühlt, sagt dir nur sie selbst.
 
-## Der Stern: Ja oder Nein?
+## Der Stern bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – ein hoffnungsvolles Ja, das eher auf längere Sicht trägt als auf ein schnelles Ergebnis. Der Stern bestärkt dich, weil er für Erholung und neues Vertrauen steht: Was du vorhast, hat Rückenwind, auch wenn es noch Zeit braucht. Er beantwortet Fragen wie „Lohnt es sich, dranzubleiben?“ oder „Darf ich wieder Vertrauen fassen?“ besonders gut. Umgekehrt bleibt es beim Ja, allerdings mit einer Bitte: Prüfe, ob du gerade zu früh aufgibst. Deine eigene Frage stellst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

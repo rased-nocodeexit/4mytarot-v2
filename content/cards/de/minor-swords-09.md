@@ -1,5 +1,5 @@
 ---
-title: Neun der Schwerter Tarot: Liebe umgekehrt & Gesundheit
+title: Neun der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Neun der Schwerter zeigt schlaflose Nächte und bei Ja/Nein-Fragen ein Nein. Was sie als Gefühle, fürs Wohlbefinden und umgekehrt in der Liebe sagt.
 ---
 ## Symbolik: Was die Karte Neun der Schwerter zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ beschreibt die Neun der Sch
 
 Umgekehrt deutet die Karte darauf hin, dass die Person ihre Befürchtungen langsam ablegt und offener wird. Bitte lies das als Tendenz und als Anstoß zur eigenen Reflexion. Was in jemandem vorgeht, kannst du nur im Gespräch erfahren, nicht aus einer Karte.
 
-## Neun der Schwerter: Ja oder Nein?
+## Neun der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – zumindest nicht jetzt. Die Neun der Schwerter zeigt, dass die Frage stark von Angst gefärbt ist, und eine Entscheidung aus einer schlaflosen Nacht heraus ist selten eine gute. Oft geht es weniger um das Ergebnis als um die Haltung, in der du fragst. Umgekehrt bleibt es beim Nein, allerdings mit einem Lichtblick: Die Sorge verliert an Kraft, und bald kannst du klarer sehen. Gut beantwortet die Karte Fragen wie „Soll ich das heute Nacht noch entscheiden?“. Deine eigene Frage stellst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

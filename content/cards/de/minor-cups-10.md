@@ -1,5 +1,5 @@
 ---
-title: Zehn der Kelche Tarot: Gefühle, als Person & Ja oder Nein
+title: Zehn der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Zehn der Kelche gibt ein Ja. Was sie als Gefühle und als Person bedeutet und warum sie umgekehrt in der Liebe nach Ehrlichkeit statt Fassade fragt.
 ---
 ## Symbolik: Was die Karte Zehn der Kelche zeigt
@@ -20,7 +20,7 @@ Wer auf die Frage „Was fühlt die Person für mich?“ die Zehn der Kelche zie
 
 Umgekehrt kann die Karte zeigen, dass die Person sich Harmonie wünscht, aber fürchtet, sie mit ehrlichen Gefühlen zu stören, und deshalb manches zurückhält. Verstehe das als Tendenz, über die du nachdenken kannst. Was jemand empfindet, sagt dir am verlässlichsten die Person selbst.
 
-## Zehn der Kelche: Ja oder Nein?
+## Zehn der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – und zwar ein Ja mit Blick auf das große Ganze. Die Zehn der Kelche zeigt, dass ein Vorhaben gut zu den Menschen passt, die dir wichtig sind, und auf Dauer tragen kann. Deshalb beantwortet sie Fragen mit Gemeinschaftsbezug besonders gut: „Sollen wir zusammenziehen?“, „Ist das der richtige Ort für uns?“, „Soll ich die ganze Familie zu meinem Geburtstag einladen?“. Umgekehrt bleibt das Ja bestehen; die Karte rät dann, Erwartungen offen abzusprechen, damit niemand ein anderes Bild im Kopf hat als die anderen. Eine eigene Frage stellst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

@@ -1,5 +1,5 @@
 ---
-title: Vier der Münzen Tarot: Liebe umgekehrt, Gefühle & als Person
+title: Vier der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Vier der Münzen antwortet bei Ja/Nein-Fragen mit Vielleicht. Was sie als Gefühle und als Person zeigt und warum sie umgekehrt in der Liebe Loslassen meint.
 ---
 ## Symbolik: Was die Karte Vier der Münzen zeigt
@@ -20,7 +20,7 @@ Ziehst du die Vier der Münzen auf die Frage „Was fühlt die Person für mich?
 
 Umgekehrt zeigt die Karte entweder, dass diese Vorsicht nachlässt und die Person mehr von sich preisgibt, oder dass die Angst, dich zu verlieren, in Eifersucht umschlägt. Nimm beides als Tendenz, nicht als Gewissheit. Was in einem anderen Menschen vorgeht, klärst du am besten im Gespräch.
 
-## Vier der Münzen: Ja oder Nein?
+## Vier der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Vier der Münzen hält die Antwort bewusst offen. Sie beschreibt etwas, das bereits gesichert ist, und fragt, was du davon aufs Spiel setzen möchtest. Geht es darum, etwas zu bewahren, etwa einen sicheren Job oder deine Ersparnisse, spricht die Karte für Vorsicht. Geht es um einen Schritt nach vorn, lautet ihre Gegenfrage: Hältst du gerade aus Vernunft fest oder aus Angst? Umgekehrt bleibt es beim Vielleicht, aber der Blick wandert zu dem, was du loslassen müsstest. Gut beantwortet die Karte Geld- und Bindungsfragen wie „Soll ich den Vertrag verlängern?“. Deine eigene Frage stellst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

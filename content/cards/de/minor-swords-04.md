@@ -1,5 +1,5 @@
 ---
-title: Vier der Schwerter Tarot: Ja/Nein, als Person & Gesundheit
+title: Vier der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Vier der Schwerter antwortet bei Ja/Nein-Fragen mit Vielleicht. Was sie als Gefühle, für deine Gesundheit und umgekehrt in der Liebe über Rückzug verrät.
 ---
 ## Symbolik: Was die Karte Vier der Schwerter zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ zeigt die Vier der Schwerte
 
 Umgekehrt deutet die Karte darauf hin, dass die Person langsam wieder ansprechbar wird oder unruhig zwischen Rückzug und Kontakt pendelt. Sieh das als Möglichkeit, nicht als sichere Auskunft über ihr Innenleben; Gewissheit gibt dir erst ein ruhiges, offenes Gespräch.
 
-## Vier der Schwerter: Ja oder Nein?
+## Vier der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Vier der Schwerter sagt weder klar Ja noch Nein, sondern eher: nicht jetzt. Sie empfiehlt, die Frage ruhen zu lassen, bis du ausgeruht und mit klarem Kopf darauf schauen kannst. Gut beantwortet sie Fragen nach dem richtigen Zeitpunkt, etwa „Soll ich die Wohnung sofort kündigen?“ oder „Muss ich heute noch zurückschreiben?“. Umgekehrt bleibt die Antwort offen, doch die Ungeduld wächst; dann lohnt es sich besonders, nichts zu überstürzen. Eine neue Frage stellst du später im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

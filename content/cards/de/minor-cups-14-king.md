@@ -1,5 +1,5 @@
 ---
-title: König der Kelche Tarot: als Person, Gefühle & Ja oder Nein
+title: König der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der König der Kelche spricht bei Ja/Nein-Fragen für ein Ja. Was er als Person und als Gefühle zeigt und wann umgekehrt Ruhe in der Liebe zur Fassade wird.
 ---
 ## Symbolik: Was die Karte König der Kelche zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ antwortet der König der Ke
 
 Umgekehrt deutet die Karte eher darauf hin, dass die Person ihre Gefühle kontrolliert oder verbirgt, vielleicht aus Sorge, verletzlich zu wirken. Nimm das als Tendenz und nicht als Gewissheit: Was sie tatsächlich empfindet, kann dir nur sie selbst sagen.
 
-## König der Kelche: Ja oder Nein?
+## König der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der König der Kelche unterstützt dein Anliegen, vor allem wenn es um Menschen geht. Er steht für eine Entscheidung, bei der Gefühl und Vernunft in dieselbe Richtung zeigen, und für die Fähigkeit, die Folgen für andere mitzudenken. Gut beantwortet er Fragen wie „Soll ich das klärende Gespräch mit meiner Schwester suchen?“ oder „Ist es richtig, die Teamleitung anzunehmen?“. Umgekehrt bleibt es beim Ja, allerdings mit einer Bedingung: Prüfe, ob du ehrlich zu dir bist oder nur sagst, was andere hören wollen. Deine eigene Frage kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) stellen.
 

@@ -1,5 +1,5 @@
 ---
-title: Die Hohepriesterin Tarot: Gefühle, Ja/Nein & umgekehrt
+title: Die Hohepriesterin Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Hohepriesterin antwortet bei Ja/Nein-Fragen mit Vielleicht. Was sie als Gefühle, als Tageskarte und umgekehrt in der Liebe über Schweigen verrät.
 ---
 ## Symbolik: Was die Karte Die Hohepriesterin zeigt
@@ -20,7 +20,7 @@ Ziehst du die Hohepriesterin auf die Frage nach den Gefühlen einer Person, deut
 
 Umgekehrt kann die Karte auf Gefühle hindeuten, die die Person bewusst zurückhält, oder auf eine Unsicherheit darüber, was sie eigentlich empfindet. Verstehe das als Tendenz und als Anstoß, deine eigenen Wahrnehmungen ernst zu nehmen. Was in einem anderen Menschen vorgeht, zeigt sich erst im offenen Gespräch.
 
-## Die Hohepriesterin: Ja oder Nein?
+## Die Hohepriesterin bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Hohepriesterin legt sich nicht fest. Das liegt nicht an einer schwachen Antwort, sondern daran, dass ihr wichtige Informationen fehlen, die erst noch auftauchen werden. Sie beantwortet am besten Fragen, bei denen Abwarten ein Vorteil ist: „Soll ich jetzt schon zusagen?“ oder „Soll ich das Thema heute ansprechen?“. Dort sagt sie meist: noch einen Moment beobachten. Umgekehrt bleibt es ein Vielleicht, das dich allerdings fragt, ob du eine Antwort längst kennst und sie nur nicht hören willst. Für eine zweite Frage steht dir das [Ja-Nein-Tarot](/de/ja-nein-tarot/) offen.
 

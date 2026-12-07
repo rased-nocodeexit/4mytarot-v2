@@ -1,5 +1,5 @@
 ---
-title: Königin der Münzen Tarot: als Person, Gesundheit & Ja/Nein
+title: Königin der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Königin der Münzen steht bei Ja/Nein-Fragen für ein Ja. Was sie als Person und fürs Wohlbefinden zeigt und warum Fürsorge umgekehrt in der Liebe erschöpft.
 ---
 ## Symbolik: Was die Karte Königin der Münzen zeigt
@@ -20,7 +20,7 @@ Steht die Königin der Münzen für die Gefühle einer Person, spricht sie von w
 
 Umgekehrt kann die Karte darauf hindeuten, dass die Person viel gibt und sich dabei übersehen fühlt, oder dass ihre Fürsorge gerade von eigenen Sorgen verdrängt wird. Nimm das als Tendenz, nicht als feststehende Wahrheit, und frag im Zweifel nach.
 
-## Königin der Münzen: Ja oder Nein?
+## Königin der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Königin der Münzen antwortet mit einem warmen, bodenständigen Ja. Sie bejaht besonders Fragen, bei denen es um Aufbau, Pflege und Versorgung geht: „Soll ich den Schrebergarten pachten?“, „Ist jetzt ein guter Zeitpunkt, mich mit einem kleinen Laden selbstständig zu machen?“, „Sollen wir ein Haustier aufnehmen?“. Ihr Ja setzt voraus, dass du die Sache pflegst, statt sie nur zu besitzen. Umgekehrt bleibt die Antwort ein Ja, doch die Karte fragt nach deinen Reserven: Hast du genug Zeit, Kraft und Geld, ohne dich selbst zu vergessen? Was die Karte zu deinem eigenen Vorhaben sagt, erfährst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

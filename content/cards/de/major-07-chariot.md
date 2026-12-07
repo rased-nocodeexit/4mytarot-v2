@@ -1,5 +1,5 @@
 ---
-title: Der Wagen Tarot: Ja/Nein, Person & umgekehrt in der Liebe
+title: Der Wagen Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Wagen steht bei Ja/Nein-Fragen für ein Ja. Wie er als Gefühle und als Person wirkt und was er umgekehrt zeigt, wenn ein Paar in zwei Richtungen zieht.
 ---
 ## Symbolik: Was die Karte Der Wagen zeigt
@@ -20,7 +20,7 @@ Liegt der Wagen auf die Frage „Was empfindet die Person für mich?“, deutet 
 
 Umgekehrt sind die Gefühle oft zwiespältig: Ein Teil der Person zieht zu dir hin, ein anderer bremst, etwa aus Sorge, die Kontrolle zu verlieren, oder weil andere Ziele gerade Vorrang haben. Betrachte das als Denkanstoß, nicht als Urteil über sie; Klarheit bringt am Ende nur ein offenes Gespräch.
 
-## Der Wagen: Ja oder Nein?
+## Der Wagen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der Wagen sagt Ja, und zwar eines, das deinen Einsatz verlangt. Er zeigt Bewegung nach vorn, keine glückliche Fügung, die einfach so geschieht. Am besten beantwortet er Fragen, bei denen du selbst handeln kannst: „Soll ich mich auf diese Stelle bewerben?“, „Lohnt sich der Umzug?“ oder „Soll ich die Prüfung jetzt angehen?“. Umgekehrt bleibt es beim Ja, doch die Karte rät, vorher die eigene Richtung zu klären; wer gleichzeitig in zwei Richtungen will, kommt kaum vorwärts. Eine eigene Frage stellst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

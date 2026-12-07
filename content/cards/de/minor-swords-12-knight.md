@@ -1,5 +1,5 @@
 ---
-title: Ritter der Schwerter Tarot: Als Person, Ja/Nein & Gefühle
+title: Ritter der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Ritter der Schwerter: bei Ja/Nein-Fragen ein Vielleicht. Was er als Person und als Gefühle zeigt und warum er umgekehrt in der Liebe zu Wortgefechten neigt.
 ---
 ## Symbolik: Was die Karte Ritter der Schwerter zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was empfindet die Person für mich?“ antwortet der Ritter der
 
 Umgekehrt deutet die Karte auf Gefühle, die hin und her springen: heute eine lange Nachricht, morgen Funkstille, oft aus innerer Unruhe statt aus Gleichgültigkeit. Lies das als mögliche Tendenz. Wie es in der Person wirklich aussieht, kann nur sie dir selbst sagen.
 
-## Ritter der Schwerter: Ja oder Nein?
+## Ritter der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – der Ritter der Schwerter gibt kein festes Ja und kein festes Nein, sondern eine Antwort unter Vorbehalt. Seine Energie ist da, die Richtung aber noch nicht geprüft. Oft heißt das: Die Sache kann gelingen, wenn du sie zügig, klar und ohne Umwege angehst, und sie kippt, wenn du nur aus Ungeduld handelst. Umgekehrt rät die Karte, eine Nacht darüber zu schlafen, bevor du dich festlegst. Gut passt sie zu Fragen wie „Soll ich das Problem offen ansprechen?“ oder „Ist jetzt der Moment für die Bewerbung?“. Für deine eigene Frage eignet sich das [Ja-Nein-Tarot mit einer gezogenen Karte](/de/ja-nein-tarot/).
 

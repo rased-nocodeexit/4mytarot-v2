@@ -1,5 +1,5 @@
 ---
-title: Sieben der Münzen Tarot: Gefühle, Gesundheit & Ja oder Nein
+title: Sieben der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Sieben der Münzen sagt bei Ja/Nein-Fragen Vielleicht. Was sie als Gefühle und für die Gesundheit zeigt und wann sie umgekehrt in der Liebe Ungeduld meint.
 ---
 ## Symbolik: Was die Karte Sieben der Münzen zeigt
@@ -20,7 +20,7 @@ Als Antwort auf „Was fühlt die Person für mich?“ beschreibt die Sieben der
 
 Umgekehrt kann die Karte auf Zweifel oder Frust hindeuten: Die Person hat vielleicht das Gefühl, viel gegeben und wenig zurückbekommen zu haben, oder ihr fehlt die Geduld, die Sache reifen zu lassen. Sieh das als Tendenz zum Nachdenken und frage im Zweifel direkt nach.
 
-## Sieben der Münzen: Ja oder Nein?
+## Sieben der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – und zwar eines mit eingebautem Zeitfaktor. Die Sieben der Münzen zeigt etwas, das bereits wächst, dessen Ernte aber noch aussteht. Ob daraus ein Ja wird, hängt davon ab, ob du weiter pflegst oder vorzeitig ausreißt. Umgekehrt bleibt es beim Vielleicht, doch die Karte rückt eine nüchterne Prüfung in den Vordergrund: Lohnt sich die weitere Investition, oder hältst du nur fest, weil du schon so viel hineingesteckt hast? Gut eignet sich die Karte für Fragen wie „Soll ich bei diesem Projekt dranbleiben?“ oder „Ist es zu früh, Bilanz zu ziehen?“. Probiere es mit einer eigenen Frage im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

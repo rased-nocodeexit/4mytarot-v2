@@ -1,5 +1,5 @@
 ---
-title: Das Rad des Schicksals Tarot: Jahreskarte, Gefühle & Ja/Nein
+title: Das Rad des Schicksals Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Das Rad des Schicksals steht bei Ja/Nein-Fragen für ein Ja. Was es als Gefühle, als Jahreskarte und umgekehrt in der Liebe zeigt, wenn sich Muster wiederholen.
 ---
 ## Symbolik: Was die Karte Das Rad des Schicksals zeigt
@@ -20,7 +20,7 @@ Ziehst du das Rad auf die Frage, was die Person für dich fühlt, zeigt es oft G
 
 Umgekehrt deutet die Karte eher auf ein Hin und Her, auf Unsicherheit oder auf das Gefühl, dass der Zeitpunkt nicht stimmt. Verstehe das als mögliche Tendenz, nicht als Wissen über einen anderen Menschen. Ob sich etwas entwickelt, zeigt sich im Kontakt miteinander, nicht in der Karte allein.
 
-## Das Rad des Schicksals: Ja oder Nein?
+## Das Rad des Schicksals bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – das Rad dreht sich zu deinen Gunsten, besonders bei Fragen, in denen das Timing eine Rolle spielt. Es zeigt Bewegung und eine Gelegenheit, die sich gerade öffnet: Jetzt ist ein guter Moment, nicht irgendwann. Gut beantwortet die Karte Fragen wie „Soll ich das Angebot annehmen?“ oder „Ist jetzt der richtige Zeitpunkt für den Neuanfang?“. Umgekehrt bleibt die Tendenz beim Ja, kommt aber mit einem Hinweis auf Verzögerung: Manches braucht noch eine Umdrehung, und Drängen beschleunigt es kaum. Stell deine Frage im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

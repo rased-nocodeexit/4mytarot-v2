@@ -1,5 +1,5 @@
 ---
-title: Der Tod Tarot: Gefühle, als Person & umgekehrt in der Liebe
+title: Der Tod Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Tod spricht bei Ja/Nein-Fragen für ein Nein. Warum die Karte kein Unglück ankündigt und was sie als Gefühle, als Person und umgekehrt in der Liebe zeigt.
 ---
 ## Symbolik: Was die Karte Der Tod zeigt
@@ -20,7 +20,7 @@ Ziehst du den Tod auf die Frage, was jemand für dich empfindet, zeigt die Karte
 
 Umgekehrt spricht die Karte eher von jemandem, der diese Veränderung nicht wahrhaben will. Die Person hält an einem Gefühl fest, das sich schon gewandelt hat, und sendet deshalb widersprüchliche Signale. Lies das als Tendenz und Anstoß zum Nachdenken; Gewissheit gibt dir nur ein ehrliches Gespräch.
 
-## Der Tod: Ja oder Nein?
+## Der Tod bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – der Tod verneint die Frage in ihrer jetzigen Form, weil er einen Abschluss beschreibt und keinen Fortgang. Er antwortet besonders klar auf Fragen, die etwas Vergangenes zurückholen wollen: „Soll ich es noch einmal versuchen?“ oder „Kann ich die alte Stelle zurückbekommen?“. Umgekehrt bleibt das Nein bestehen, es betrifft dann aber vor allem dein Festhalten; der Wandel kommt so oder so, nur mühsamer. Eine andere Frage kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) stellen.
 

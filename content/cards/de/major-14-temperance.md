@@ -1,5 +1,5 @@
 ---
-title: Die Mäßigkeit Tarot: Gefühle, Tageskarte & Liebe umgekehrt
+title: Die Mäßigkeit Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Mäßigkeit steht bei Ja/Nein-Fragen für ein geduldiges Ja. Was sie als Gefühle, als Tageskarte und umgekehrt in der Liebe über Tempo und Ausgleich sagt.
 ---
 ## Symbolik: Was die Karte Die Mäßigkeit zeigt
@@ -20,7 +20,7 @@ Bei der Frage „Was fühlt die Person für mich?“ beschreibt die Mäßigkeit 
 
 Umgekehrt wirken die Gefühle der Person unausgeglichen. Mal kommt viel Wärme, dann wieder Distanz, oder sie hält ihre Zuneigung absichtlich lauwarm, um sich nicht festzulegen. Betrachte diese Deutung als Tendenz, über die du nachdenken kannst. Was die Person wirklich empfindet, kann nur sie dir selbst sagen.
 
-## Die Mäßigkeit: Ja oder Nein?
+## Die Mäßigkeit bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – allerdings ein geduldiges. Die Mäßigkeit unterstützt dein Vorhaben, wenn du es in einem Tempo angehst, das du auch durchhältst, und wenn du bereit bist, unterwegs nachzujustieren. Besonders passend ist sie bei Fragen wie „Ist ein Kompromiss möglich?“ oder „Soll ich es Schritt für Schritt versuchen?“. Umgekehrt bleibt es ein Ja, doch die Karte verweist dann auf das Maß: zu schnell, zu viel oder zu halbherzig. Weitere Fragen kannst du mit einer einzelnen Karte im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

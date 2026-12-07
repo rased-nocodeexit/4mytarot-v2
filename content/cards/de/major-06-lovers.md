@@ -1,5 +1,5 @@
 ---
-title: Die Liebenden Tarot: Gefühle, Jahreskarte & Ja oder Nein
+title: Die Liebenden Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Liebenden stehen bei Ja/Nein-Fragen für ein Ja. Was die Karte als Gefühle zeigt und umgekehrt in der Liebe, wenn zwei Lebenspläne auseinanderdriften.
 ---
 ## Symbolik: Was die Karte Die Liebenden zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ gehören die Liebenden zu d
 
 Umgekehrt können die Gefühle genauso stark sein, aber gespalten. Die Person ist vielleicht noch an jemand anderen gebunden, an eine Entscheidung, die sie vor sich herschiebt, oder an eigene Zweifel. Lies das als Tendenz, nicht als Gewissheit: Was in einem anderen Menschen vorgeht, erfährst du am ehesten, wenn du fragst.
 
-## Die Liebenden: Ja oder Nein?
+## Die Liebenden bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Liebenden geben ein klares, warmes Ja, vor allem bei Fragen, die mit Verbindung und Verbindlichkeit zu tun haben. Der Grund liegt im Kern der Karte: Sie zeigt ein Einverständnis, ein „Wir wollen das beide“. Gut beantwortet sie Fragen wie „Soll ich mich auf diese Beziehung einlassen?“ oder „Passt diese Zusammenarbeit zu mir?“. Umgekehrt bleibt die Antwort ein Ja, bekommt aber eine Bedingung: Es trägt nur, wenn die Entscheidung zu deinen eigenen Werten passt und nicht bloß jemandem zuliebe fällt. Deine Frage kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) stellen.
 

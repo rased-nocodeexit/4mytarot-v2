@@ -1,5 +1,5 @@
 ---
-title: Ritter der Kelche Tarot: Gefühle, umgekehrt Liebe & Ja/Nein
+title: Ritter der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Ritter der Kelche bringt ein Ja. Was er als Gefühle bedeutet, ob er einen Antrag zeigt und warum er umgekehrt in der Liebe Worte an Taten misst.
 ---
 ## Symbolik: Was die Karte Ritter der Kelche zeigt
@@ -20,7 +20,7 @@ Als Antwort auf „Was fühlt die Person für mich?“ gehört der Ritter der Ke
 
 Umgekehrt können die Gefühle eher Schwärmerei als Bindungsbereitschaft sein: intensiv, solange alles neu ist, und unsicher, sobald es alltäglich wird. Solche Hinweise sind Denkanstöße, keine Gewissheiten. Ob ein Gefühl trägt, zeigt sich erst im echten Austausch.
 
-## Ritter der Kelche: Ja oder Nein?
+## Ritter der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der Ritter der Kelche kommt mit einem Angebot in der Hand und steht deshalb für ein Ja. Er spricht für Vorhaben, die aus dem Herzen kommen: eine Einladung annehmen, eine Liebeserklärung wagen, ein kreatives Projekt beginnen. Sein Ja ist allerdings ein gefühlvolles, kein nüchternes. Umgekehrt bleibt die Antwort ein Ja, doch die Karte bittet dich, genau hinzuschauen, ob das Angebot halten kann, was es verspricht, und ob du die Fakten kennst. Besonders gut beantwortet sie Fragen wie „Soll ich auf diese Einladung eingehen?“. Ziehe deine eigene Antwortkarte im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

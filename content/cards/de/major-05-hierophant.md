@@ -1,5 +1,5 @@
 ---
-title: Der Hierophant Tarot: Liebe umgekehrt, Jahreskarte & Ja/Nein
+title: Der Hierophant Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Hierophant antwortet bei Ja/Nein-Fragen mit Vielleicht. Was er als Gefühle und als Person zeigt und wie umgekehrt in der Liebe Familienerwartungen wirken.
 ---
 ## Symbolik: Was die Karte Der Hierophant zeigt
@@ -20,7 +20,7 @@ Als Antwort auf „Was empfindet die Person für mich?“ spricht der Hierophant
 
 Umgekehrt kann die Karte darauf hindeuten, dass die Gefühle der Person mit Erwartungen von außen ringen, oder dass sie sich von einer klassischen Beziehungsform eingeengt fühlt. Nimm das als Tendenz und als Anlass, genauer hinzuschauen. Was jemand fühlt, erfährst du verlässlich nur von ihm oder ihr selbst.
 
-## Der Hierophant: Ja oder Nein?
+## Der Hierophant bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – der Hierophant gibt keine klare Richtung vor, weil seine Antwort von deinen Werten abhängt. Passt dein Vorhaben zu dem, woran du wirklich glaubst, neigt die Karte in Richtung Zustimmung; tust du etwas nur, weil „man das so macht“, eher nicht. Gut beantwortet er Fragen nach bewährten Wegen: „Soll ich die klassische Ausbildung machen?“ oder „Soll ich mir eine Mentorin suchen?“. Umgekehrt bleibt es ein Vielleicht, das dich auffordert, Regeln zu prüfen, bevor du sie befolgst oder brichst. Eine weitere Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

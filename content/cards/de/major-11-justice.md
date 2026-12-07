@@ -1,5 +1,5 @@
 ---
-title: Die Gerechtigkeit Tarot: Ja/Nein, Gefühle & als Person
+title: Die Gerechtigkeit Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Gerechtigkeit gibt bei Ja/Nein-Fragen ein Vielleicht. Was sie als Gefühle, als Person und umgekehrt in der Liebe zeigt, wenn das Geben ungleich ist.
 ---
 ## Symbolik: Was die Karte Die Gerechtigkeit zeigt
@@ -20,7 +20,7 @@ Liegt die Gerechtigkeit auf die Frage „Was fühlt die Person für mich?“, be
 
 Umgekehrt kann die Karte darauf hindeuten, dass die Person sich ungerecht behandelt fühlt oder dass zwischen euch noch etwas offen ist, das sie zurückhält. Sieh das als Anlass, über die Verbindung nachzudenken, nicht als sichere Auskunft. Was sie empfindet, kann nur sie selbst dir sagen.
 
-## Die Gerechtigkeit: Ja oder Nein?
+## Die Gerechtigkeit bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Gerechtigkeit urteilt nicht, bevor alle Fakten auf dem Tisch liegen. Ihre Antwort hängt davon ab, ob die Voraussetzungen stimmen: Hast du ehrlich gehandelt, sind die Bedingungen fair, kennst du alle wichtigen Informationen? Die Waage ist noch in Bewegung, und dein nächster Schritt beeinflusst, wohin sie sich neigt. Gut geeignet ist die Karte für Fragen rund um Verträge, Verhandlungen und Abmachungen, bei denen du prüfen willst, worauf es noch ankommt. Umgekehrt bleibt es beim Vielleicht, verbunden mit dem Hinweis, zuerst Unklarheiten zu beseitigen. Deine eigene Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

@@ -1,5 +1,5 @@
 ---
-title: Drei der Kelche Tarot: Ja oder Nein, Gefühle & als Person
+title: Drei der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Drei der Kelche sagt im Ja/Nein-Tarot Ja. Was sie als Gefühle, als Person und umgekehrt in der Liebe zeigt, wenn der Freundeskreis mitredet.
 ---
 ## Symbolik: Was die Karte Drei der Kelche zeigt
@@ -20,7 +20,7 @@ Ziehst du die Drei der Kelche auf die Frage, was die Person für dich empfindet,
 
 Umgekehrt kann die Karte auf Gefühle hindeuten, die von anderen beeinflusst werden, etwa von der Meinung im Freundeskreis, oder auf eine Zuneigung, die eher dem gemeinsamen Spaß als dir gilt. Nimm das als Anregung zum Nachdenken; Gewissheit gibt dir nur ein offenes Gespräch.
 
-## Drei der Kelche: Ja oder Nein?
+## Drei der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja**. Die Drei der Kelche spricht bei einer Ja/Nein-Frage für ein herzliches Ja, weil sie zeigt, dass etwas gelungen ist und geteilt werden will. Am deutlichsten antwortet sie auf Fragen, bei denen andere Menschen eine Rolle spielen: „Soll ich mich dem Laufteam anschließen?“, „Lohnt es sich, den Verein mitzugründen?“ oder „Soll ich meine Freunde beim Umzug um Hilfe bitten?“. Erscheint die Karte umgekehrt, bleibt die Antwort ein Ja, aber mit einem Hinweis: Prüfe, ob du aus Freude zusagst oder nur, um niemanden zu enttäuschen. Weitere Fragen beantwortet dir das [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

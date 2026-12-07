@@ -1,5 +1,5 @@
 ---
-title: Ass der Kelche Tarot: Liebe umgekehrt, Gefühle & Ja/Nein
+title: Ass der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Das Ass der Kelche gibt bei Ja/Nein-Fragen ein warmes Ja. Was es als Gefühle und als Tageskarte zeigt und warum es umgekehrt in der Liebe um Selbstschutz geht.
 ---
 ## Symbolik: Was die Karte Ass der Kelche zeigt
@@ -20,7 +20,7 @@ Ziehst du das Ass der Kelche auf die Frage, was eine Person für dich empfindet,
 
 Umgekehrt kann die Karte zeigen, dass Gefühle vorhanden sind, aber zurückgehalten werden, etwa aus Angst vor Verletzung oder weil die Person emotional gerade erschöpft ist. Nimm das als Tendenz zum Nachdenken, nicht als Wissen über ein fremdes Herz. Gewissheit bringt nur ein offenes Gespräch.
 
-## Ass der Kelche: Ja oder Nein?
+## Ass der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – das Ass der Kelche gibt ein warmes, herzliches Ja. Es eignet sich besonders für Fragen, bei denen dein Gefühl die Hauptrolle spielt: „Soll ich der Person sagen, was ich empfinde?“, „Soll ich das kreative Projekt beginnen, das mich nicht loslässt?“ oder „Soll ich mich auf diese Freundschaft wirklich einlassen?“. Weniger klar antwortet die Karte bei rein sachlichen Fragen nach Zahlen oder Fristen. Umgekehrt bleibt es beim Ja, verbunden mit einer Rückfrage: Bist du gerade offen genug, um zu empfangen, und gibst du nicht aus einem leeren Kelch? Für deine Frage steht das [Ja-Nein-Tarot](/de/ja-nein-tarot/) bereit.
 

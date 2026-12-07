@@ -1,5 +1,5 @@
 ---
-title: Ass der Schwerter Tarot: Ja/Nein, Tageskarte & als Gefühle
+title: Ass der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Das Ass der Schwerter steht bei Ja/Nein-Fragen für ein Ja. Was es als Gefühle und als Tageskarte zeigt und warum umgekehrt in der Liebe Worte schärfer werden.
 ---
 ## Symbolik: Was die Karte Ass der Schwerter zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst das Ass der Schwerte
 
 Umgekehrt spricht die Karte eher von verworrenen Gedanken: Die Person zerdenkt die Situation, sendet widersprüchliche Signale oder hat ein falsches Bild im Kopf. Verstehe das als Hinweis zum Nachdenken, nicht als sicheres Wissen; ein direktes Gespräch sagt dir mehr als jede Karte.
 
-## Ass der Schwerter: Ja oder Nein?
+## Ass der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – das Ass der Schwerter spricht für dein Vorhaben, wenn du bereit bist, klar hinzusehen. Ein Ass bringt Anfangsenergie, und bei den Schwertern ist das die Energie einer Entscheidung, die auf Fakten steht. Besonders gut passt die Karte zu Fragen wie „Soll ich das Problem im Team offen ansprechen?“ oder „Ist meine Geschäftsidee es wert, sie konkret durchzurechnen?“. Umgekehrt bleibt die Antwort ein Ja, verlangt aber Vorarbeit: Hol erst die fehlende Information ein, bevor du handelst. Eine eigene Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

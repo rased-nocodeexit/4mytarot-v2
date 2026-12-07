@@ -1,5 +1,5 @@
 ---
-title: Zwei der Schwerter Tarot: Ja/Nein, Gefühle & Liebe umgekehrt
+title: Zwei der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Zwei der Schwerter antwortet bei Ja/Nein-Fragen mit Vielleicht. Was sie als Gefühle zeigt und was umgekehrt in der Liebe passiert, wenn ein Patt sich löst.
 ---
 ## Symbolik: Was die Karte Zwei der Schwerter zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ zeigt die Zwei der Schwerte
 
 Umgekehrt kann die Karte darauf hindeuten, dass die Person kurz davor ist, sich klar zu werden, und zwar in die eine oder die andere Richtung. Nimm das als Spiegel deiner Situation und nicht als gesicherte Auskunft über ihr Inneres; Klarheit darüber bringt nur ein offenes Gespräch.
 
-## Zwei der Schwerter: Ja oder Nein?
+## Zwei der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Zwei der Schwerter gibt kein klares Signal, weil die Sache noch nicht entschieden ist, oft nicht einmal in dir selbst. Die Antwort hängt davon ab, was du als Nächstes tust. Die Karte passt gut zu Fragen, bei denen du etwas beeinflussen kannst, etwa „Soll ich das Angebot annehmen?“ Dann lautet ihre eigentliche Botschaft: Sammle die fehlenden Fakten und lege fest, bis wann du entscheidest. Umgekehrt rückt eine Antwort näher, weil neue Informationen auftauchen. Stell deine Frage im [Ja-Nein-Tarot](/de/ja-nein-tarot/) und achte darauf, was du dir insgeheim erhoffst.
 

@@ -88,7 +88,7 @@ export interface SpreadsCopy {
 const de: SpreadsCopy = {
   navSpreads: 'Legesysteme',
   hub: {
-    metaTitle: 'Tarot Legesysteme erklärt: 5 Legungen | 4mytarot',
+    metaTitle: 'Tarot Legesysteme: 3 Karten, Liebe & Keltisches Kreuz',
     metaDescription:
       'Tarot Legesysteme im Vergleich: 3-Karten-Legung, Liebeskreuz, Keltisches Kreuz mit 5 und 10 Karten und Entscheidungs-Spiegel: Positionen und Beispiele.',
     title: 'Tarot Legesysteme',
@@ -245,7 +245,7 @@ const de: SpreadsCopy = {
     },
     celticCross: {
       title: 'Keltisches Kreuz mit 5 Karten: kompakt und tief',
-      metaTitle: 'Keltisches Kreuz (5 Karten) Tarot erklärt | 4mytarot',
+      metaTitle: 'Kleines Keltisches Kreuz: Tarot mit 5 Karten | 4mytarot',
       metaDescription:
         'Das Keltische Kreuz mit 5 Karten: Situation, Hindernis, Fundament, nahe Vergangenheit und Potenzial. Bedeutung der Positionen, Fragen und Beispiel.',
       bestFor: 'Komplexe Situationen, Ursachen und Hindernisse',
@@ -278,7 +278,7 @@ const de: SpreadsCopy = {
     },
     celticCross10: {
       title: 'Keltisches Kreuz mit 10 Karten: die große Legung',
-      metaTitle: 'Keltisches Kreuz (10 Karten): Bedeutung | 4mytarot',
+      metaTitle: 'Keltisches Kreuz Tarot: 10 Positionen & Bedeutung | 4mytarot',
       metaDescription:
         'Das klassische Keltische Kreuz mit 10 Karten: alle Positionen von Situation bis Ergebnis erklärt, mit passenden Fragen und einem Beispiel zum Lesen.',
       bestFor: 'Große Lebensthemen, ausführliche Analyse',

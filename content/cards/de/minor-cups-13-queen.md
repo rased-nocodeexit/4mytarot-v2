@@ -1,5 +1,5 @@
 ---
-title: Königin der Kelche Tarot: als Person, Gefühle & Ja/Nein
+title: Königin der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Königin der Kelche steht für ein warmes Ja. Was sie als Person und als Gefühle zeigt und warum sie umgekehrt in der Liebe nach deinen Grenzen fragt.
 ---
 ## Symbolik: Was die Karte Königin der Kelche zeigt
@@ -20,7 +20,7 @@ Ziehst du die Königin der Kelche auf die Frage „Was empfindet die Person für
 
 Umgekehrt kann die Karte auf Gefühle hinweisen, die die Person überwältigen oder die sie aus Selbstschutz zurückhält, etwa nach einer früheren Verletzung. Nimm das als Tendenz, nicht als feststehende Wahrheit. Was jemand fühlt, erfährst du am ehesten in einem ruhigen, ehrlichen Gespräch.
 
-## Königin der Kelche: Ja oder Nein?
+## Königin der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Königin der Kelche gibt ein ruhiges, warmes Ja. Es beruht nicht auf Kalkül, sondern auf Intuition: Wenn sich deine Frage im Innersten stimmig anfühlt, bestärkt dich die Karte darin. Besonders passend ist sie bei Fragen, in denen Fürsorge, Vertrauen oder Nähe eine Rolle spielen, etwa „Soll ich mich dieser Person öffnen?“ oder „Soll ich die Betreuung meiner Eltern mit übernehmen?“. Umgekehrt bleibt die Antwort ein Ja, doch die Karte fragt, ob du dabei auch auf deine eigenen Grenzen achtest. Stelle deine Frage im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

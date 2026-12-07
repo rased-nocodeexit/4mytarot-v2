@@ -1,5 +1,5 @@
 ---
-title: Fünf der Kelche Tarot: Ja/Nein, Gefühle & Liebe umgekehrt
+title: Fünf der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Fünf der Kelche steht im Ja/Nein-Tarot für ein Nein. Was sie als Gefühle zeigt und warum sie umgekehrt in der Liebe auf die zwei stehenden Kelche weist.
 ---
 ## Symbolik: Was die Karte Fünf der Kelche zeigt
@@ -20,7 +20,7 @@ Steht die Fünf der Kelche auf die Frage „Was fühlt die Person für mich?“,
 
 Umgekehrt kann die Karte darauf hinweisen, dass die Person beginnt, mit dem Vergangenen Frieden zu schließen, und wieder offener wird. Lies das als vorsichtige Tendenz, nicht als Tatsache über ihr Inneres. Was sie fühlt, kann dir am Ende nur sie selbst sagen.
 
-## Fünf der Kelche: Ja oder Nein?
+## Fünf der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – die Fünf der Kelche spricht im Moment gegen das, was du dir erhoffst. Der Grund liegt im Bild: Solange der Blick auf den verschütteten Kelchen ruht, fehlt die Kraft, etwas Neues gut zu beginnen. Das Nein ist allerdings kein endgültiges Urteil über deine Zukunft, sondern eher ein Hinweis, dass zuerst etwas verarbeitet werden will. Umgekehrt bleibt die Antwort ein Nein, wird aber weicher und lenkt den Blick auf die zwei Kelche, die noch stehen. Besonders klar antwortet die Karte auf Fragen wie „Soll ich das gescheiterte Projekt genau so noch einmal versuchen?“. Probiere es selbst im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

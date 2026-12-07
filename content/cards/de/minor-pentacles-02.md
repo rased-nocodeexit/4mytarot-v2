@@ -1,5 +1,5 @@
 ---
-title: Zwei der Münzen Tarot: Gefühle, Gesundheit & Liebe umgekehrt
+title: Zwei der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Zwei der Münzen antwortet auf Ja/Nein-Fragen mit Vielleicht. Was sie als Gefühle zeigt und warum die Liebe umgekehrt oft im vollen Kalender untergeht.
 ---
 ## Symbolik: Was die Karte Zwei der Münzen zeigt
@@ -20,7 +20,7 @@ Auf die Frage nach den Gefühlen einer Person antwortet die Zwei der Münzen mit
 
 Umgekehrt deutet die Karte eher auf Überforderung hin. Die Person zieht sich vielleicht zurück, nicht wegen dir, sondern weil ihr Alltag sie gerade auffrisst. Nimm das als Anregung zum Nachdenken; was wirklich in ihr vorgeht, erfährst du nur von ihr selbst.
 
-## Zwei der Münzen: Ja oder Nein?
+## Zwei der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Zwei der Münzen sagt nicht Ja und nicht Nein, sondern fragt zurück: Hast du gerade den Raum dafür? Ein Ja ist möglich, wenn du dein Vorhaben in deinen Alltag einbauen kannst, ohne an anderer Stelle alles fallen zu lassen. Umgekehrt bleibt es beim Vielleicht, doch die Bedingung wird deutlicher: Erst wenn du eine andere Verpflichtung abgibst, kann Neues dazukommen. Besonders hilfreich ist die Karte bei Fragen rund um Zeit und Prioritäten, etwa „Schaffe ich den Nebenjob neben dem Studium?“. Die Antwort auf deine eigene Frage zeigt dir das [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

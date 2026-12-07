@@ -1,5 +1,5 @@
 ---
-title: Zehn der Münzen Tarot: Familie, Gefühle & Ja oder Nein
+title: Zehn der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Zehn der Münzen steht bei Ja/Nein-Fragen für ein Ja. Was sie als Gefühle zeigt und warum es umgekehrt in der Liebe oft um Familie und Geld geht.
 ---
 ## Symbolik: Was die Karte Zehn der Münzen zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ antwortet die Zehn der Mün
 
 Umgekehrt kann die Karte auf Gefühle hindeuten, die von Pflichtgefühl oder Sorgen um Sicherheit überlagert sind: Die Zuneigung ist da, doch die Person fragt sich vielleicht, ob die Lebensumstände passen. Das bleibt eine Tendenz: Wie es in der Person tatsächlich aussieht, zeigt sich erst, wenn ihr darüber redet.
 
-## Zehn der Münzen: Ja oder Nein?
+## Zehn der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Zehn der Münzen gibt ein ruhiges, stabiles Ja. Sie steht am Ende der Münzreihe und zeigt etwas, das über Jahre gewachsen ist; deshalb passt sie besonders zu Fragen mit langem Atem: „Sollen wir diese Wohnung kaufen?“, „Ist es sinnvoll, in den Familienbetrieb einzusteigen?“ oder „Soll ich den unbefristeten Vertrag unterschreiben?“. Für schnelle, spontane Entscheidungen ist sie weniger aussagekräftig. Umgekehrt bleibt das Ja bestehen, bringt aber eine Bedingung mit: Kläre zuerst, wer mitentscheidet und wie Geld und Verantwortung verteilt werden. Wenn du eine Frage rund um Haus, Familie oder Vorsorge hast, zieh deine Karte im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

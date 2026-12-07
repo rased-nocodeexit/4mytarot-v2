@@ -1,5 +1,5 @@
 ---
-title: Sechs der Kelche Tarot: Gefühle, Person & Ja oder Nein
+title: Sechs der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Sechs der Kelche sagt im Ja/Nein-Tarot Ja. Was sie als Gefühle und als Person bedeutet und warum sie umgekehrt in der Liebe den Vergleich mit dem Ex zeigt.
 ---
 ## Symbolik: Was die Karte Sechs der Kelche zeigt
@@ -20,7 +20,7 @@ Ziehst du die Sechs der Kelche auf die Frage, was die Person für dich fühlt, b
 
 Umgekehrt kann die Karte darauf hindeuten, dass die Person an einem früheren Bild von dir oder von eurer Verbindung festhält, oder dass sie innerlich noch mit jemandem aus ihrer Vergangenheit beschäftigt ist. Nimm das als Tendenz, über die du nachdenken kannst. Klarheit über ihre Gefühle bringt dir nur das Gespräch mit ihr.
 
-## Sechs der Kelche: Ja oder Nein?
+## Sechs der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Sechs der Kelche antwortet mit einem warmen Ja, besonders wenn deine Frage eine Brücke zur Vergangenheit schlägt. Das Bild zeigt ein Geschenk, das ohne Bedingung überreicht wird, und genau diese Großzügigkeit trägt die Antwort. Gut passt die Karte zu Fragen wie „Soll ich mich bei meiner Schulfreundin melden?“, „Soll ich wieder mit dem Klavierspielen anfangen?“ oder „Ist ein Besuch in meinem Heimatort jetzt eine gute Idee?“. Umgekehrt bleibt das Ja bestehen, verlangt aber einen nüchternen Blick: Willst du zurück zu etwas, das es so nicht mehr gibt? Eine eigene Frage stellst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

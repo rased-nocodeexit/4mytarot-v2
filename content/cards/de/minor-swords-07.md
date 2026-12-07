@@ -1,5 +1,5 @@
 ---
-title: Sieben der Schwerter Tarot: Ja/Nein & Liebe umgekehrt
+title: Sieben der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Bei Ja/Nein-Fragen sagt die Sieben der Schwerter Nein. Was die Karte als Person, als Gefühle und umgekehrt in der Liebe über Geheimnisse verrät.
 ---
 ## Symbolik: Was die Karte Sieben der Schwerter zeigt
@@ -20,7 +20,7 @@ Ziehst du die Sieben der Schwerter auf die Frage „Was empfindet die Person fü
 
 Umgekehrt zeigt die Karte eher den Wunsch, reinen Tisch zu machen: Die Person merkt, dass das Versteckspiel sie selbst mehr kostet als die Wahrheit. Nimm das als Hinweis zum Nachdenken, nicht als Beweis. Was jemand fühlt, lässt sich nur im ehrlichen Gespräch klären.
 
-## Sieben der Schwerter: Ja oder Nein?
+## Sieben der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – die Sieben der Schwerter spricht bei einer Ja/Nein-Frage gegen ein klares Ja. Der Grund: Etwas an der Lage ist nicht so transparent, wie es scheint. Vielleicht fehlen dir Informationen, vielleicht verfolgt jemand eigene Interessen, oder du selbst willst ein Ziel auf einem Umweg erreichen, der sich nicht ganz richtig anfühlt. Umgekehrt bleibt es beim Nein, doch die Karte zeigt dann, dass die verdeckte Seite bald sichtbar wird. Besonders gut beantwortet sie Fragen wie „Kann ich diesem Angebot trauen?“. Deine eigene Frage stellst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

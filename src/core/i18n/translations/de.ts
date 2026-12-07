@@ -1,9 +1,9 @@
 export const de = {
   'astroChart.generateAnalysis': 'Analyse generieren',
   // Meta - CTR-optimiert (Phase 4 enhanced with CTAs)
-  'meta.title': 'Tarot Karten legen kostenlos online deutsch | 4mytarot',
+  'meta.title': 'Tarot online gratis: Karten legen kostenlos | 4mytarot',
   'meta.description':
-    '→ Tarot Karten legen kostenlos online deutsch: Sofortige Deutung für Liebe, Beruf & Entscheidungen. ✓ 78 Karten ✓ Anonym ✓ Keine Anmeldung – Jetzt Karte ziehen!',
+    'Tarot online gratis: Karten legen kostenlos und mit sofortiger Deutung zu Liebe, Beruf und Entscheidungen. Alle 78 Karten, anonym, ohne Anmeldung.',
 
   // Page-specific Meta - CTR-optimiert (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title': 'Tarot-Preise: Gratis starten | Ab €1,99 | 4mytarot',
@@ -18,9 +18,9 @@ export const de = {
   'guide.meta.description':
     'Wie tarotkarten interpretieren? Tarotkarten auslegen lernen auf Deutsch. Kartenbedeutungen, Legetechniken & Tipps. → Jetzt lesen & starten!',
   'dailyCard.meta.title':
-    'Tarot Tageskarte heute ziehen – Kostenlos Deutsch | 4mytarot',
+    'Tarot Tageskarte ziehen: kostenlos & täglich neu | 4mytarot',
   'dailyCard.meta.description':
-    'Tarot heute kostenlos: Deine Tageskarte auf Deutsch ziehen & persönliche Botschaft erhalten. ✓ Täglich neu ✓ Gratis ✓ Sofort',
+    'Tarot Tageskarte kostenlos ziehen: eine Karte für heute mit Deutung und Reflexionsfrage. Täglich neu, auf Deutsch und ohne Anmeldung.',
   'faqPage.meta.title': 'Tarot FAQ: Häufige Fragen beantwortet | 4mytarot',
   'faqPage.meta.description':
     'Alle Fragen zu Tarot, Preisen & Datenschutz beantwortet. ✓ Transparent ✓ Kostenlos testen → Jetzt FAQ lesen & starten!',
@@ -31,9 +31,9 @@ export const de = {
   'contact.meta.description':
     'Fragen? Schreib uns! Antwort innerhalb 24h garantiert. ✓ Datenschutz ✓ Persönlicher Support → Jetzt Kontakt aufnehmen',
   'reading.meta.title':
-    'Tarot Legung mit 3 Karten: Liebe, Beruf & Entscheidung | 4mytarot',
+    'Tarot 3 Karten legen: kostenlos online | 4mytarot',
   'reading.meta.description':
-    'Tarot Legung mit 3 Karten: Wähle Liebe, Beruf oder eine Entscheidung als Thema und erhalte sofort deine Deutung auf Deutsch. Anonym, ohne Registrierung.',
+    'Tarot mit 3 Karten kostenlos online legen: Thema wählen (Liebe, Beruf, Entscheidung), Karten ziehen und sofort die Deutung lesen. Ohne Registrierung.',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': 'Wie funktioniert eine Tarot-Legung online?',
@@ -7083,7 +7083,7 @@ export const de = {
   'horoscope.overview.meta.description':
     'Gratis Horoskope für alle 12 Sternzeichen: Tageshoroskop, Wochenvorschau, Liebe, Karriere & Gesundheit, mit dem aktuellen Mondstand.',
   'horoscope.weekly.meta.title':
-    'Wochenhoroskop {sign} | Aktuelle Woche | 4mytarot.com',
+    'Wochenhoroskop {sign}: Horoskop diese Woche | 4mytarot',
   'horoscope.weekly.meta.description':
     'Dein kostenloses Wochenhoroskop für {sign}. Chancen, Herausforderungen & kosmische Tipps für die kommenden Tage. Jetzt lesen.',
   'horoscope.lifeArea.love.meta.title':
@@ -7276,9 +7276,9 @@ export const de = {
 
   // Tarot Free Page (Kostenlos-fokussiert) - SEO optimiert für "kostenlos Tarot Karten legen", "Tarotkarten legen kostenlos"
   'tarotFree.meta.title':
-    'Kartenlegen kostenlos ohne Anmeldung – Tarot gratis | 4mytarot',
+    'Kartenlegen online gratis: kostenlos mit Deutung | 4mytarot',
   'tarotFree.meta.description':
-    'Kartenlegen kostenlos und ohne Anmeldung: Was beim Tarot gratis ist, was Premium bietet und wie du deine Karten sofort auf Deutsch deuten lässt.',
+    'Kartenlegen online gratis und ohne Anmeldung: Tarotkarten ziehen und kostenlos mit Deutung lesen. Was gratis ist und was Premium zusätzlich bietet.',
   'tarotFree.h1': 'Tarot Karten legen kostenlos – ohne Anmeldung',
   'tarotFree.intro.text':
     'Tarotkarten lesen gratis online – 100% kostenlos, keine versteckten Kosten. Tarot Karten legen kostenlos auf Deutsch war noch nie so einfach: Ziehe deine Karten und erhalte sofort persönliche Impulse. Tarotkarten deutung kostenlos für jeden.',

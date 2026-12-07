@@ -1,5 +1,5 @@
 ---
-title: Fünf der Stäbe Tarot: umgekehrt in der Liebe, Ja/Nein & Person
+title: Fünf der Stäbe Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Fünf der Stäbe bedeutet bei Ja/Nein-Fragen Nein. Was sie als Gefühle zeigt, wenn Necken zum Kräftemessen wird, und wie sie umgekehrt in der Liebe wirkt.
 ---
 ## Symbolik: Was die Karte Fünf der Stäbe zeigt
@@ -20,7 +20,7 @@ Ziehst du die Fünf der Stäbe auf die Frage „Was fühlt die Person für mich?
 
 Umgekehrt spricht die Karte eher von unterdrücktem Ärger oder vermiedener Nähe: Da ist etwas, das die Person stört, aber nicht ausspricht. Beides ist eine Deutung als Anregung, kein Blick in den Kopf eines anderen Menschen. Was sie tatsächlich empfindet, erfährst du nur, wenn ihr direkt miteinander redet.
 
-## Fünf der Stäbe: Ja oder Nein?
+## Fünf der Stäbe bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – zumindest nicht jetzt und nicht so, wie die Lage gerade ist. Die Fünf der Stäbe zeigt zu viele Kräfte, die in verschiedene Richtungen ziehen; solange das so bleibt, fehlt einem Vorhaben der gemeinsame Boden. Oft geht es um Fragen, bei denen andere mitreden, etwa „Bekomme ich die Stelle?“, wenn viele sich bewerben, oder „Sagt die Gruppe zu meinem Vorschlag ja?“. Umgekehrt bleibt die Antwort ein Nein, verschiebt den Blick aber auf einen Konflikt, der zuerst geklärt werden will. Eine neue Frage kannst du jederzeit im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

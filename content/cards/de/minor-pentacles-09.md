@@ -1,5 +1,5 @@
 ---
-title: Neun der Münzen Tarot: Als Gefühle, Ja/Nein & umgekehrt
+title: Neun der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Neun der Münzen steht bei Ja/Nein-Fragen für Ja. Was sie als Gefühle und als Person zeigt und wann Unabhängigkeit umgekehrt in der Liebe zur Mauer wird.
 ---
 ## Symbolik: Was die Karte Neun der Münzen zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ antwortet die Neun der Mün
 
 Umgekehrt deutet die Karte eher darauf hin, dass die Person ihre Freiheit verteidigt und Nähe als Risiko für ihre Unabhängigkeit erlebt. Nimm das als Tendenz, nicht als Gewissheit, und sprich offen darüber, was ihr euch voneinander wünscht.
 
-## Neun der Münzen: Ja oder Nein?
+## Neun der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja**. Die Neun der Münzen zeigt etwas, das du dir aus eigener Kraft aufgebaut hast und nun genießen darfst. Sie bestärkt deshalb vor allem Fragen nach Selbstständigkeit und Lebensqualität, zum Beispiel „Soll ich allein in eine eigene Wohnung ziehen?“, „Ist jetzt der richtige Moment, mich selbstständig zu machen?“ oder „Darf ich mir diese Reise gönnen?“. Umgekehrt bleibt die Antwort ein Ja, die Karte prüft aber dein Motiv: Willst du das wirklich, oder geht es um Status und darum, nach außen unabhängig zu wirken? Stell deine eigene Frage im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

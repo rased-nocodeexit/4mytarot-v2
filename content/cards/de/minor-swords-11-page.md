@@ -1,5 +1,5 @@
 ---
-title: Page der Schwerter Tarot: als Person, Gefühle & Ja/Nein
+title: Page der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Page der Schwerter steht bei Ja/Nein-Fragen für ein Vielleicht. Was er als Person, als Gefühle und umgekehrt in der Liebe über Neugier und Worte verrät.
 ---
 ## Symbolik: Was die Karte Page der Schwerter zeigt
@@ -20,7 +20,7 @@ Ziehst du den Page der Schwerter auf die Frage „Was fühlt die Person für mic
 
 Umgekehrt kann die Karte auf Misstrauen oder Unsicherheit hindeuten: Die Person beobachtet dich, hält ihre Gefühle aber zurück oder versteckt sie hinter Sticheleien. Beides sind Möglichkeiten, kein Blick in ihren Kopf; ob du richtig liegst, zeigt dir am ehesten eine direkte Frage.
 
-## Page der Schwerter: Ja oder Nein?
+## Page der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – der Page der Schwerter legt sich nicht fest, weil dir noch Informationen fehlen. Er steht für die Phase, in der du recherchierst, nachfragst und Fakten sammelst; erst danach lässt sich eine verlässliche Antwort geben. Umgekehrt kippt das Vielleicht eher in Richtung Vorsicht: Gerüchte, Missverständnisse oder voreilige Schlüsse könnten das Bild verzerren. Gut beantwortet die Karte Fragen wie „Sollte ich mich über diese Weiterbildung genauer informieren?“ oder „Ist es klug, jetzt nachzufragen?“. Im [Ja-Nein-Tarot](/de/ja-nein-tarot/) kannst du deine eigene Frage stellen.
 

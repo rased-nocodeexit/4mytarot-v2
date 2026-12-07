@@ -1,5 +1,5 @@
 ---
-title: Die Welt Tarot: Gefühle, Ja oder Nein & Liebe umgekehrt
+title: Die Welt Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Die Welt bedeutet bei Ja/Nein-Fragen Ja. Was die Karte als Gefühle und Jahreskarte zeigt und was umgekehrt in der Liebe fehlt, damit sich ein Kreis schließt.
 ---
 ## Symbolik: Was die Karte Die Welt zeigt
@@ -20,7 +20,7 @@ Ziehst du die Welt auf die Frage „Was fühlt die Person für mich?“, deutet 
 
 Umgekehrt kann die Karte zeigen, dass die Person zwar viel für dich empfindet, aber selbst noch etwas abschließen muss, etwa eine frühere Beziehung oder eine berufliche Umbruchphase. Lies das als Tendenz, nicht als Wissen über ihr Inneres; Klarheit bringt nur ein ehrliches Gespräch.
 
-## Die Welt: Ja oder Nein?
+## Die Welt bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Welt sagt Ja, und zwar das Ja eines erreichten Ziels. Die Karte steht am Ende der Großen Arkana; sie bestätigt, dass ein Vorhaben reif ist. Besonders gut beantwortet sie Fragen, bei denen es ums Abschließen geht: „Soll ich die Abschlussarbeit jetzt einreichen?“, „Ist es Zeit, den Schritt zu tun, auf den ich hingearbeitet habe?“. Umgekehrt bleibt die Antwort ein Ja, weist aber auf einen letzten fehlenden Baustein hin, eine Unterschrift, ein Gespräch, ein Detail. Deine eigene Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

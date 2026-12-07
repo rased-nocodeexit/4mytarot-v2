@@ -1,5 +1,5 @@
 ---
-title: Der Turm Tarot: Gefühle, Jahreskarte & Liebe umgekehrt
+title: Der Turm Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Turm steht bei Ja/Nein-Fragen für ein Nein. Was er als Gefühle, als Jahreskarte und umgekehrt in der Liebe zeigt, wenn ein Gespräch zu lange wartet.
 ---
 ## Symbolik: Was die Karte Der Turm zeigt
@@ -20,7 +20,7 @@ Ziehst du den Turm auf die Frage „Was fühlt die Person für mich?“, deutet 
 
 Umgekehrt spricht der Turm eher von zurückgehaltenen Gefühlen: Da ist etwas, das die Person nicht zulassen will und deshalb kleinhält. Nimm beides als Tendenz und als Anlass zum Nachdenken. Was jemand wirklich fühlt, erfährst du nur im direkten, offenen Austausch.
 
-## Der Turm: Ja oder Nein?
+## Der Turm bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – der Turm spricht bei einer Ja/Nein-Frage gegen das, was du dir gerade vorstellst. Der Grund liegt im Bild: Wenn das Fundament eines Vorhabens wackelt, ist ein Ja verfrüht. Oft zeigt die Karte, dass eine Voraussetzung fehlt, die du übersehen hast, etwa eine Zusage, die nicht verbindlich ist, oder eine Rechnung, die nicht aufgeht. Umgekehrt bleibt die Antwort ein Nein; sie fällt nur leiser aus und lenkt den Blick auf deinen eigenen Widerstand. Besonders gut beantwortet die Karte Fragen wie „Soll ich an diesem Plan unverändert festhalten?“. Deine eigene Frage kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) stellen.
 

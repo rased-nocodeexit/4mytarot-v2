@@ -1,5 +1,5 @@
 ---
-title: Der Magier Tarot: als Person, Ja/Nein & Liebe umgekehrt
+title: Der Magier Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Magier sagt bei Ja/Nein-Fragen Ja. Was er als Gefühle und als Person bedeutet und warum er umgekehrt in der Liebe vor schönen Worten ohne Taten warnt.
 ---
 ## Symbolik: Was die Karte Der Magier zeigt
@@ -20,7 +20,7 @@ Als Antwort auf „Was fühlt die Person für mich?“ beschreibt der Magier akt
 
 Umgekehrt kann der Magier darauf hindeuten, dass die Person ihre Gefühle zwar zeigt, sie aber gezielt dosiert, oder dass sie mehr Eindruck machen will, als sie tatsächlich einbringt. Nimm das als Tendenz, nicht als Urteil über einen Menschen. Wie es wirklich in jemandem aussieht, erfährst du nur, wenn ihr direkt miteinander redet.
 
-## Der Magier: Ja oder Nein?
+## Der Magier bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der Magier steht für ein Ja, weil er zeigt, dass die nötigen Mittel bereits da sind. Die Karte passt besonders zu Fragen, bei denen es auf dein eigenes Handeln ankommt: „Kann ich das Projekt selbst umsetzen?“, „Soll ich das Gespräch mit der Chefin suchen?“ oder „Lohnt es sich, mein Hobby zum Nebenerwerb zu machen?“. Umgekehrt bleibt die Antwort ein Ja, doch die Karte stellt eine Bedingung: Du musst die Werkzeuge auch benutzen und ehrlich mit ihnen umgehen. Für eine neue Frage gibt es das [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

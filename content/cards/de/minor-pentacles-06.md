@@ -1,5 +1,5 @@
 ---
-title: Sechs der Münzen Tarot: Ja/Nein, Liebe umgekehrt & Person
+title: Sechs der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Sechs der Münzen sagt bei Ja/Nein-Fragen Ja. Was sie als Gefühle und als Person bedeutet und wie sie umgekehrt in der Liebe ungleiches Geben sichtbar macht.
 ---
 ## Symbolik: Was die Karte Sechs der Münzen zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Sechs der Münze
 
 Umgekehrt kann die Karte darauf hindeuten, dass die Person innerlich Buch führt oder sich dir gegenüber verpflichtet fühlt, statt frei zu wählen. Nimm das als Tendenz, über die ihr reden könnt, nicht als feststehendes Urteil über ihre Gefühle.
 
-## Sechs der Münzen: Ja oder Nein?
+## Sechs der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja**. Die Sechs der Münzen zeigt etwas, das fließt: Hilfe kommt an, eine Bitte wird gehört, ein Austausch ist fair. Darum unterstützt die Karte Vorhaben, bei denen du etwas erbittest oder anbietest. Sie beantwortet besonders gut Fragen wie „Soll ich um eine Gehaltserhöhung bitten?“, „Soll ich das Unterstützungsangebot annehmen?“ oder „Soll ich meiner Schwester mit dem Darlehen helfen?“. Umgekehrt bleibt es ein Ja, allerdings mit einer Prüfung: Schau dir die Bedingungen genau an und frag dich, ob du danach noch auf Augenhöhe bist. Eine eigene Frage kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) stellen.
 

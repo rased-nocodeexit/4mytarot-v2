@@ -1,5 +1,5 @@
 ---
-title: Der Teufel Tarot: Gefühle, Ja/Nein & als Person
+title: Der Teufel Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Teufel antwortet bei Ja/Nein-Fragen mit Nein. Was er als Gefühle und als Person zeigt und warum er umgekehrt in der Liebe einen Ausweg aus Mustern andeutet.
 ---
 ## Symbolik: Was die Karte Der Teufel zeigt
@@ -20,7 +20,7 @@ Ziehst du den Teufel auf die Frage nach den Gefühlen einer Person, steht eine s
 
 Umgekehrt kann die Karte auf eine Person hinweisen, die versucht, sich von dieser Intensität zu lösen, oder die ihre eigenen Gefühle als zu viel empfindet und auf Abstand geht. Nimm das als Tendenz zum Nachdenken, nicht als Diagnose. Was jemand fühlt, erfährst du verlässlich nur von dieser Person selbst.
 
-## Der Teufel: Ja oder Nein?
+## Der Teufel bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – der Teufel rät ab, weil ein Ja dich wahrscheinlich enger an etwas binden würde, das dir nicht guttut. Häufig taucht die Karte bei Fragen auf, die man insgeheim schon kennt: „Soll ich ihr noch einmal schreiben?“, „Soll ich den gut bezahlten Job annehmen, obwohl er mich unglücklich macht?“. Umgekehrt bleibt die Antwort ein Nein, doch sie richtet sich dann gegen das Muster selbst: Ein Ausstieg ist möglich, und du hast ihn vielleicht schon begonnen. Stell deine eigene Frage im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

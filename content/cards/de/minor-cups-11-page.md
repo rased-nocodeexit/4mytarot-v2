@@ -1,5 +1,5 @@
 ---
-title: Page der Kelche Tarot: Gefühle, Tageskarte & Ja/Nein
+title: Page der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Page der Kelche steht für ein offenes Ja. Was er als Gefühle, als Tageskarte und umgekehrt in der Liebe über zarte, noch unsichere Gefühle sagt.
 ---
 ## Symbolik: Was die Karte Page der Kelche zeigt
@@ -20,7 +20,7 @@ Ziehst du den Page der Kelche auf die Frage „Was fühlt die Person für mich?�
 
 Umgekehrt kann die Karte auf schwankende Gefühle hinweisen, heute begeistert und morgen gekränkt, oder auf eine Schwärmerei, die mehr mit einem Wunschbild als mit dir zu tun hat. Betrachte das als Tendenz zum Nachdenken. Sicher weißt du es erst, wenn ihr offen miteinander redet.
 
-## Page der Kelche: Ja oder Nein?
+## Page der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der Page der Kelche steht für ein freundliches, offenes Ja. Er bringt Gutes, aber in kleiner Form: eine Zusage, eine Nachricht, einen ersten Schritt, keinen fertigen Plan. Darum passt er zu Fragen wie „Soll ich mich zuerst melden?“, „Soll ich mich für diesen Malkurs anmelden?“ oder „Soll ich meine Idee jemandem zeigen?“. Umgekehrt bleibt die Antwort ein Ja, verbunden mit dem Hinweis, nicht aus einer Laune heraus zu handeln und lieber eine Nacht darüber zu schlafen, wenn du gerade gekränkt bist. Für deine eigene Frage kannst du eine Karte im [Ja-Nein-Tarot ziehen](/de/ja-nein-tarot/).
 

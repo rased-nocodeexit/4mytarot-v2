@@ -1,5 +1,5 @@
 ---
-title: Die Sonne Tarot: Jahreskarte, Gefühle & Ja oder Nein
+title: Die Sonne Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Die Sonne ist bei Ja/Nein-Fragen ein klares Ja. Was sie als Gefühle, als Person und umgekehrt in der Liebe zeigt, wenn gute Laune nur noch Fassade ist.
 ---
 ## Symbolik: Was die Karte Die Sonne zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Sonne, deutet di
 
 Umgekehrt kann dieselbe Zuneigung gedämpft sein. Die Person mag dich, ist aber vielleicht gerade mit eigenen Sorgen beschäftigt oder traut ihrer Begeisterung noch nicht ganz. Nimm das als Tendenz, nicht als Gewissheit; was sie wirklich empfindet, erfährst du am ehesten im offenen Gespräch.
 
-## Die Sonne: Ja oder Nein?
+## Die Sonne bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Sonne gehört zu den deutlichsten Ja-Karten im Tarot. Im Bild liegt alles im vollen Licht, und genau so liest sich die Antwort: Die Voraussetzungen sind sichtbar, dein Vorhaben hat Rückenwind. Umgekehrt bleibt es ein Ja, nur ein leiseres; prüfe dann, ob du die Lage realistisch siehst oder dir etwas schönredest. Besonders gut beantwortet die Sonne Fragen, bei denen es um Sichtbarkeit und Lebensfreude geht, etwa „Soll ich mein Projekt öffentlich machen?“ oder „Tut mir dieser Schritt gut?“. Deine eigene Frage stellst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

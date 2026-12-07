@@ -1,5 +1,5 @@
 ---
-title: Die Kraft Tarot: Liebe umgekehrt, Gefühle & Gesundheit
+title: Die Kraft Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Die Kraft steht bei Ja/Nein-Fragen für ein Ja. Was sie als Gefühle zeigt und warum sie umgekehrt in der Liebe oft auf Selbstzweifel statt auf Streit hinweist.
 ---
 ## Symbolik: Was die Karte Die Kraft zeigt
@@ -20,7 +20,7 @@ Ziehst du die Kraft auf die Frage, was die Person für dich empfindet, beschreib
 
 Umgekehrt kann die Karte auf Gefühle hindeuten, die die Person lieber nicht zeigt, weil sie sich ihrer selbst unsicher ist oder fürchtet, verletzlich zu wirken. Das ist eine Anregung zum Nachdenken, kein Blick in ihr Inneres: Gewissheit bringt nur das Gespräch mit ihr.
 
-## Die Kraft: Ja oder Nein?
+## Die Kraft bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Kraft spricht für ein Ja, allerdings für ein geduldiges. Sie bestätigt, dass du einer Sache gewachsen bist, auch wenn sie dir gerade Respekt einflößt. Gut beantwortet sie Fragen wie „Schaffe ich das?“, „Soll ich das schwierige Gespräch suchen?“ oder „Soll ich an diesem Vorhaben dranbleiben?“. Weniger passt sie zu Fragen, die eine blitzschnelle Entscheidung verlangen; ihr Ja entfaltet sich eher mit der Zeit. Umgekehrt bleibt die Antwort ein Ja, doch zuerst geht es darum, Selbstzweifel oder Gereiztheit in den Griff zu bekommen. Probier es selbst im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) aus.
 

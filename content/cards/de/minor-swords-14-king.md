@@ -1,5 +1,5 @@
 ---
-title: König der Schwerter Tarot: Gefühle & umgekehrt in der Liebe
+title: König der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der König der Schwerter steht bei Ja/Nein-Fragen für ein Vielleicht. Was er als Person und Gefühle zeigt und ob er für Anwalt oder Gericht stehen kann.
 ---
 ## Symbolik: Was die Karte König der Schwerter zeigt
@@ -20,7 +20,7 @@ Fragst du, was eine Person für dich empfindet, und ziehst den König der Schwer
 
 Umgekehrt kann die Karte auf Gefühle hinweisen, die die Person kontrolliert oder kleinredet, etwa aus Angst, die Oberhand zu verlieren. Betrachte das als Denkanstoß; Gewissheit gibt dir nur ein offenes Gespräch.
 
-## König der Schwerter: Ja oder Nein?
+## König der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – der König der Schwerter gibt ein Vielleicht, das von einer nüchternen Prüfung abhängt. Hält dein Vorhaben einem kritischen Blick stand, sind Bedingungen, Zahlen und Zusagen schriftlich geklärt, dann kann aus dem Vielleicht ein Ja werden. Fehlen diese Grundlagen, rät er, die Entscheidung zu vertagen. Umgekehrt lohnt es sich, zusätzlich auf versteckte Interessen zu achten: Wer profitiert von deiner Entscheidung? Gut eignet sich die Karte für Fragen wie „Soll ich das Angebot annehmen?“ oder „Ist dieser Kompromiss fair?“. Ob dein konkretes Vorhaben diese Prüfung besteht, kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) reflektieren.
 

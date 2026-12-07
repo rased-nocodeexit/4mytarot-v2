@@ -13,7 +13,7 @@ export const ZODIAC_PROFILE_META: Record<
   { title: (sign: string) => string; tail: string }
 > = {
   de: {
-    title: (s) => `Sternzeichen ${s}: Eigenschaften, Liebe & Beruf | 4mytarot`,
+    title: (s) => `Sternzeichen ${s}: Eigenschaften, Datum & Partner`,
     tail: 'Eigenschaften, Stärken, Schwächen, Liebe, Beruf und Kompatibilität.',
   },
   en: {
@@ -80,9 +80,11 @@ const YEAR = new Date().getMonth() >= 10 ? new Date().getFullYear() + 1 : new Da
 
 export const CHINESE_HOROSCOPE_META: Record<Language, { title: string; description: string }> = {
   de: {
-    title: `Chinesisches Horoskop ${YEAR}: Tierzeichen berechnen & Jahre`,
+    title: YEAR === 2027 ? 'Chinesisches Horoskop 2027: Jahr der Feuer-Ziege & Rechner' : `Chinesisches Horoskop ${YEAR}: Tierzeichen berechnen & Jahre`,
     description:
-      'Chinesisches Horoskop: Finde dein Tierzeichen nach Geburtsjahr und entdecke Element, Charakter und Partnerschaft der 12 chinesischen Sternzeichen.',
+      YEAR === 2027
+        ? 'Chinesisches Horoskop 2027: Am 6. Februar beginnt das Jahr der Feuer-Ziege. Tierzeichen nach Geburtsjahr berechnen, mit Element, Charakter und Partnern.'
+        : 'Chinesisches Horoskop: Finde dein Tierzeichen nach Geburtsjahr und entdecke Element, Charakter und Partnerschaft der 12 chinesischen Sternzeichen.',
   },
   en: {
     title: `Chinese Horoscope ${YEAR}: Find Your Animal Sign by Year`,
@@ -131,9 +133,9 @@ export const DAILY_HOROSCOPE_TITLE: Record<Language, (sign: string) => string> =
 /** Western sign overview (hub) — "sternzeichen monate", "zodiac signs dates". */
 export const ZODIAC_OVERVIEW_META: Record<Language, { title: string; description: string }> = {
   de: {
-    title: 'Sternzeichen: alle 12 Tierkreiszeichen mit Daten & Eigenschaften',
+    title: 'Sternzeichen Monate & Daten: alle 12 Tierkreiszeichen',
     description:
-      'Alle 12 Sternzeichen mit Daten (Monaten), Element, Planet und Eigenschaften – plus Liebe, Beruf und welche Sternzeichen zusammenpassen.',
+      'Sternzeichen nach Monaten und Daten: alle 12 Tierkreiszeichen mit Zeitraum, Element, Planet und Eigenschaften. Dazu, welche Sternzeichen zusammenpassen.',
   },
   en: {
     title: 'Zodiac Signs: All 12 Signs with Dates & Traits',

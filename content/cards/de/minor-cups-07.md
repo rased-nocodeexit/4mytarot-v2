@@ -1,5 +1,5 @@
 ---
-title: Sieben der Kelche Tarot: Ja/Nein, Person & Liebe umgekehrt
+title: Sieben der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Sieben der Kelche antwortet im Ja/Nein-Tarot mit Vielleicht. Was sie als Gefühle und als Person zeigt und wie sie umgekehrt in der Liebe Klarheit bringt.
 ---
 ## Symbolik: Was die Karte Sieben der Kelche zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Sieben der Kelch
 
 Umgekehrt deutet die Karte eher darauf hin, dass die Person beginnt, Klarheit über ihre Gefühle zu gewinnen und dich realistischer zu sehen. Betrachte das als mögliche Tendenz. Wie es tatsächlich um sie steht, kannst du nur im ehrlichen Austausch herausfinden.
 
-## Sieben der Kelche: Ja oder Nein?
+## Sieben der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Sieben der Kelche hält die Antwort offen, weil zu viel noch in den Wolken liegt. Oft zeigt die Karte, dass deine Frage mehrere Möglichkeiten gleichzeitig umfasst oder dass dir wichtige Informationen fehlen. Umgekehrt neigt sie sich ein Stück zur Klarheit: Du erkennst eher, welche Option wirklich trägt, die Entscheidung selbst triffst aber du. Gut beantwortet die Karte Fragen, die du enger stellen kannst, zum Beispiel statt „Soll ich mich beruflich verändern?“ lieber „Soll ich mich auf diese eine Stelle bewerben?“. Eine präzisere Frage kannst du direkt im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

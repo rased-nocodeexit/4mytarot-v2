@@ -1,5 +1,5 @@
 ---
-title: Sechs der Stäbe Tarot: Person, Gefühle & Ja oder Nein
+title: Sechs der Stäbe Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Sechs der Stäbe steht bei Ja/Nein-Fragen für ein Ja. Was sie als Person und Gefühle zeigt und warum es umgekehrt in der Liebe um Wertschätzung geht.
 ---
 ## Symbolik: Was die Karte Sechs der Stäbe zeigt
@@ -20,7 +20,7 @@ Als Antwort auf „Was fühlt die Person für mich?“ beschreibt die Sechs der 
 
 Umgekehrt kann die Karte darauf hindeuten, dass Eitelkeit mitspielt: Die Person mag vor allem das Bild, das ihr zusammen abgebt, oder sie wartet auf Bestätigung von dir, bevor sie sich festlegt. Sieh das als mögliche Tendenz und Gesprächsanlass. Was jemand für dich empfindet, kann dir nur diese Person selbst sagen.
 
-## Sechs der Stäbe: Ja oder Nein?
+## Sechs der Stäbe bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja**. Die Sechs der Stäbe ist eine der deutlichsten Erfolgskarten der Stäbe und spricht dafür, dass sich deine Anstrengung auszahlt. Sie passt besonders gut zu Fragen nach Ergebnissen, für die du schon etwas getan hast: „Bestehe ich die Prüfung?“, „Wird mein Angebot angenommen?“, „Lohnt es sich, mich auf die Stelle zu bewerben?“. Umgekehrt bleibt das Ja bestehen, kommt aber leiser oder später, und die Karte fragt, ob du auf Applaus wartest, statt selbst den nächsten Schritt zu gehen. Deine eigene Frage legst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

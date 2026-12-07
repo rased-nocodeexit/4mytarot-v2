@@ -1,5 +1,5 @@
 ---
-title: Fünf der Münzen Tarot: Gefühle, Ja oder Nein & Tageskarte
+title: Fünf der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Fünf der Münzen steht bei Ja/Nein-Fragen für ein Nein. Was sie als Gefühle und Tageskarte zeigt und wann sie umgekehrt in der Liebe ein Aufatmen meint.
 ---
 ## Symbolik: Was die Karte Fünf der Münzen zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ beschreibt die Fünf der M�
 
 Umgekehrt deutet die Karte darauf hin, dass die Person wieder sicherer wird und sich mehr zutraut, oder dass sie sich noch weiter in sich zurückzieht. Nimm das als Tendenz und als Anlass zum Nachdenken, nicht als Gewissheit über ihr Inneres.
 
-## Fünf der Münzen: Ja oder Nein?
+## Fünf der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – zumindest nicht unter den Bedingungen, die gerade herrschen. Die Fünf der Münzen zeigt, dass eine wichtige Ressource fehlt: Geld, Kraft, Zeit oder Unterstützung. Ein Ja würde bedeuten, mit leeren Taschen loszugehen. Umgekehrt bleibt die Antwort ein Nein, sie wird aber weicher und klingt eher nach „noch nicht“: Die Lage beginnt sich zu bessern, ist aber noch nicht tragfähig. Besonders aufschlussreich ist die Karte bei Fragen wie „Schaffe ich das allein?“ Das Nein heißt dann oft: nicht allein, aber mit Hilfe vielleicht schon. Deine Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

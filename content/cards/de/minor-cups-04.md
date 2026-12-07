@@ -1,5 +1,5 @@
 ---
-title: Vier der Kelche Tarot: Liebe umgekehrt, Gefühle & Tageskarte
+title: Vier der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Vier der Kelche antwortet im Ja/Nein-Tarot mit Vielleicht. Was sie als Gefühle und Tageskarte zeigt und wie sie umgekehrt in der Liebe neu erwacht.
 ---
 ## Symbolik: Was die Karte Vier der Kelche zeigt
@@ -20,7 +20,7 @@ Ziehst du die Vier der Kelche auf die Frage „Was empfindet die Person für mic
 
 Umgekehrt deutet die Karte darauf hin, dass sich etwas öffnet: Die Person nimmt dich bewusster wahr und beginnt, Interesse zuzulassen. Verstehe beides als Tendenz. Wie es wirklich um ihre Gefühle steht, erfährst du nur von ihr selbst.
 
-## Vier der Kelche: Ja oder Nein?
+## Vier der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Vier der Kelche legt sich nicht fest, weil die Antwort noch bei dir liegt. Das Bild zeigt eine Gelegenheit, die bereits angeboten wird, aber noch nicht angenommen ist. Ob daraus ein Ja wird, hängt davon ab, ob du den Kelch überhaupt willst. Erscheint die Karte umgekehrt, kommt mehr Bewegung in die Sache, denn dann richtet sich der Blick auf das Angebot; zu einem Ja wird es trotzdem erst durch deinen nächsten Schritt. Gut beantwortet die Karte Fragen wie „Soll ich das Angebot noch einmal prüfen?“. Stell deine eigene Frage im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

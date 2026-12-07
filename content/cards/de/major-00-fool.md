@@ -1,5 +1,5 @@
 ---
-title: Der Narr Tarot: Ja oder Nein, Gefühle & Jahreskarte
+title: Der Narr Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Narr steht bei Ja/Nein-Fragen für ein Ja. Was er als Gefühle, als Person und umgekehrt in der Liebe zeigt, wenn Leichtigkeit in Flucht umschlägt.
 ---
 ## Symbolik: Was die Karte Der Narr zeigt
@@ -20,7 +20,7 @@ Fragst du, was eine Person für dich empfindet, und ziehst den Narren, spricht d
 
 Umgekehrt kann der Narr auf Gefühle hindeuten, die sie sich nicht recht erlaubt, etwa aus Angst, sich festzulegen, oder auf ein flatterhaftes Interesse, das schnell weiterzieht. Lies die Karte als Hinweis zum Nachdenken, nicht als Blick in einen fremden Kopf. Was jemand fühlt, klärt am Ende nur ein offenes Gespräch.
 
-## Der Narr: Ja oder Nein?
+## Der Narr bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der Narr ermutigt dich, den Schritt zu wagen, über den du gerade nachdenkst. Die Karte setzt auf Bewegung statt auf endloses Abwägen. Besonders gut beantwortet sie Fragen nach einem Anfang: „Soll ich mich für den Sprachkurs anmelden?“, „Soll ich die Reise allein antreten?“ oder „Soll ich mich auf die Stelle in der anderen Stadt bewerben?“. Umgekehrt bleibt es ein Ja, allerdings mit einer Bitte: Schau vor dem Sprung kurz hin, lies den Vertrag, kläre die Kosten. Deine eigene Frage kannst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/) stellen.
 

@@ -1,5 +1,5 @@
 ---
-title: Neun der Kelche Tarot: Wunschkarte, Gefühle & Ja oder Nein
+title: Neun der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Neun der Kelche steht für ein klares Ja. Warum sie Wunschkarte heißt, was sie als Gefühle zeigt und wann Zufriedenheit umgekehrt hohl wirkt.
 ---
 ## Symbolik: Was die Karte Neun der Kelche zeigt
@@ -20,7 +20,7 @@ Als Antwort auf die Frage „Was empfindet die Person für mich?“ ist die Neun
 
 Umgekehrt kann die Karte auf Gefühle hinweisen, die eher um die eigenen Bedürfnisse kreisen; die Person mag dich, sucht aber vor allem Bestätigung oder Ablenkung. Nimm das als Anstoß zum Nachdenken, nicht als Urteil. Wie es in einem anderen Menschen aussieht, kann dir letztlich nur dieser Mensch selbst sagen.
 
-## Neun der Kelche: Ja oder Nein?
+## Neun der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Neun der Kelche gehört zu den deutlichsten Ja-Karten im ganzen Deck. Der Mann auf der Bank hat erreicht, was er wollte, und diese Stimmung überträgt die Karte auf deine Frage: Die Voraussetzungen wirken günstig, und es lohnt sich, deinen Wunsch auszusprechen. Umgekehrt bleibt es beim Ja, nur mit einer Rückfrage: Ist das, was du dir wünschst, auch das, was dich zufrieden macht? Besonders gut passt die Karte zu Fragen wie „Soll ich mir das gönnen?“ oder „Darf ich mich auf dieses Ergebnis freuen?“. Probier es mit deiner eigenen Frage im [kostenlosen Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

@@ -1,5 +1,5 @@
 ---
-title: Der Herrscher Tarot: Gefühle, Jahreskarte & Ja oder Nein
+title: Der Herrscher Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Herrscher bedeutet bei Ja/Nein-Fragen Ja. Was er als Gefühle, als Person und umgekehrt in der Liebe zeigt, wenn Halt geben in Kontrolle kippt.
 ---
 ## Symbolik: Was die Karte Der Herrscher zeigt
@@ -20,7 +20,7 @@ Ziehst du den Herrscher auf die Frage „Was fühlt die Person für mich?“, de
 
 Umgekehrt kann der Herrscher auf Gefühle hinweisen, die mit Kontrollbedürfnis vermischt sind, oder auf eine Person, die sich emotional verschließt, weil Schwäche zeigen ihr schwerfällt. Verstehe das als Tendenz, die du überprüfen kannst. Was ein Mensch wirklich empfindet, lässt sich nur im Gespräch mit ihm herausfinden.
 
-## Der Herrscher: Ja oder Nein?
+## Der Herrscher bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – der Herrscher bejaht Vorhaben, die auf einem soliden Fundament stehen. Sein Ja ist kein Glücksversprechen, sondern eine Bestätigung, dass Planung, Disziplin und Verantwortung zum Ziel führen können. Am besten beantwortet er Fragen nach Stabilität: „Soll ich den Mietvertrag unterschreiben?“, „Soll ich die Teamleitung übernehmen?“ oder „Ist es sinnvoll, jetzt ein Budget aufzustellen?“. Umgekehrt bleibt die Antwort ein Ja, aber die Karte fragt, ob du gerade Ordnung schaffst oder nur Kontrolle ausübst. Probiere es selbst im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

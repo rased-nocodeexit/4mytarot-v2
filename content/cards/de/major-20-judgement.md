@@ -1,5 +1,5 @@
 ---
-title: Das Gericht Tarot: Ex, Gefühle & umgekehrt in der Liebe
+title: Das Gericht Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Das Gericht steht bei Ja/Nein-Fragen für ein Ja. Was die Karte als Gefühle zeigt und was sie umgekehrt in der Liebe sagt, wenn ein Ex sich wieder meldet.
 ---
 ## Symbolik: Was die Karte Das Gericht zeigt
@@ -20,7 +20,7 @@ Ziehst du das Gericht auf die Frage „Was fühlt die Person für mich?“, deut
 
 Umgekehrt spricht die Karte eher von einer Person, die mit sich selbst ins Gericht geht: Sie fühlt etwas, hält sich aber wegen alter Schuldgefühle oder Selbstzweifel zurück. Lies das als Tendenz und Anstoß zum Nachdenken; Gewissheit über die Gefühle eines Menschen bekommst du nur von ihm selbst.
 
-## Das Gericht: Ja oder Nein?
+## Das Gericht bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – das Gericht gibt ein Ja, das wie eine Antwort auf eine lange gestellte Frage wirkt. Wenn dich ein Gedanke seit Monaten nicht loslässt, bestätigt die Karte, dass er ernst genommen werden will. Besonders gut beantwortet sie Fragen nach zweiten Chancen: „Soll ich mich noch einmal bewerben?“, „Soll ich das abgebrochene Studium wieder aufnehmen?“. Umgekehrt bleibt die Antwort ein Ja, verbunden mit einer Prüffrage: Entscheidest du aus Überzeugung oder aus schlechtem Gewissen? Hast du eine konkrete Frage im Kopf, zieh deine Karte im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

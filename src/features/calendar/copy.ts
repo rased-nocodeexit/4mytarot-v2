@@ -120,15 +120,15 @@ const de: CalendarCopy = {
   },
   moon: {
     hubTitle: 'Mondkalender',
-    hubMetaTitle: (y) => `Mondkalender ${y}: Mondphasen, Vollmond & Mondzeichen`,
+    hubMetaTitle: (y) => `Mondkalender ${y} Schweiz: Mond heute, Vollmond & Neumond`,
     hubMetaDescription:
-      'Der Mond heute und jeden Tag: Mondphase, Mondzeichen, Vollmond- und Neumond-Zeiten – astronomisch berechnet, mit Impulsen zur Selbstreflexion.',
+      'Mondkalender für die Schweiz: Mond heute, nächster Vollmond und Neumond mit Uhrzeit (MEZ/MESZ) und das Mondzeichen jedes Tages, astronomisch berechnet.',
     hubIntro:
       'Wo steht der Mond heute, wann ist der nächste Vollmond, in welchem Zeichen wandert er gerade? Unser Mondkalender ist astronomisch berechnet – und lädt dich ein, den Mondzyklus als Spiegel für deine Stimmungen und Absichten zu nutzen.',
     monthTitle: (m, y) => `Mondkalender ${m} ${y}`,
-    monthMetaTitle: (m, y) => `Mondkalender ${m} ${y}: Mondphasen & Mondzeichen`,
+    monthMetaTitle: (m, y) => `Vollmond ${m} ${y}: Datum, Uhrzeit & Mondkalender`,
     monthMetaDescription: (m, y) =>
-      `Mondkalender für ${m} ${y}: Vollmond, Neumond und Halbmond mit Uhrzeit, das Mondzeichen jedes Tages und Mondpausen – astronomisch berechnet.`,
+      `Vollmond im ${m} ${y} mit Datum und Uhrzeit (Schweizer Zeit), dazu Neumond, Halbmonde, das Mondzeichen jedes Tages und Mondpausen.`,
     monthIntro: (m, y) =>
       `Alle Mondphasen und Mondzeichen im ${m} ${y}, Tag für Tag. Die Hauptphasen sind mit genauer Uhrzeit markiert, Zeichenwechsel und Mondpausen in der letzten Spalte.`,
     todayTitle: 'Der Mond heute',

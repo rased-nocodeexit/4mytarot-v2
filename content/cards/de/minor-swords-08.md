@@ -1,5 +1,5 @@
 ---
-title: Acht der Schwerter Tarot: Gefühle, Tageskarte & Ja oder Nein
+title: Acht der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Gefangen im eigenen Kopf? Die Acht der Schwerter bedeutet bei Ja/Nein-Fragen Nein. Ihre Deutung als Gefühle, Tageskarte und umgekehrt in der Liebe.
 ---
 ## Symbolik: Was die Karte Acht der Schwerter zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ deutet die Acht der Schwert
 
 Umgekehrt zeigt die Karte eher, dass die Person beginnt, sich aus dieser Enge zu lösen, und mutiger wird. Das ist eine mögliche Lesart, keine Gewissheit über ihr Innenleben. Klarheit bringt nur ein Gespräch, in dem sie selbst sagen kann, was sie bremst.
 
-## Acht der Schwerter: Ja oder Nein?
+## Acht der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – zumindest nicht, solange die Lage so bleibt, wie du sie gerade siehst. Die Acht der Schwerter zeigt, dass du dich bei dieser Frage in einer Zwickmühle erlebst, die du selbst noch nicht durchschaust. Ein Ja würde jetzt auf wackeligem Grund stehen. Umgekehrt bleibt die Antwort ein Nein, doch die Karte deutet darauf hin, dass sich bald ein Ausweg zeigt, den du bisher übersehen hast. Gut beantwortet sie Fragen wie „Habe ich in dieser Sache wirklich keine Wahl?“. Für deine eigene Frage nutze das [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

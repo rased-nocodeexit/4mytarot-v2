@@ -1,5 +1,5 @@
 ---
-title: Zwei der Stäbe Tarot: Ja oder Nein, als Person & Gefühle
+title: Zwei der Stäbe Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Zwei der Stäbe steht bei Ja/Nein-Fragen für ein Ja mit Entscheidungsbedarf. Was sie als Gefühle zeigt und umgekehrt in der Liebe, wenn Pläne stocken.
 ---
 ## Symbolik: Was die Zwei der Stäbe zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Zwei der Stäbe,
 
 Umgekehrt kann die Karte auf jemanden hinweisen, der sich zwischen dir und dem Vertrauten nicht entscheiden mag, etwa zwischen einer neuen Verbindung und der Sicherheit des Alleinseins. Nimm das als Tendenz, über die du nachdenken kannst; was die Person wirklich fühlt, erfährst du am ehesten, wenn du sie direkt danach fragst.
 
-## Die Zwei der Stäbe: Ja oder Nein?
+## Die Zwei der Stäbe bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Zwei der Stäbe gibt ein Ja, das allerdings eine Bedingung hat: Du musst dich entscheiden. Die Karte zeigt, dass die Möglichkeit real ist und dein Vorhaben Potenzial hat, aber sie nimmt dir den Schritt nicht ab. Besonders gut beantwortet sie Fragen wie „Soll ich mich auf die Stelle in einer anderen Stadt bewerben?“ oder „Soll ich meinen Plan weiterverfolgen?“. Umgekehrt bleibt es ein Ja, doch die Karte weist auf Zögern oder fehlende Vorbereitung hin; kläre zuerst, was du konkret brauchst, um loszugehen. Formuliere deine Frage möglichst konkret und stelle sie im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

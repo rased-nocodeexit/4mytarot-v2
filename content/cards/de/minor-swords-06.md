@@ -1,5 +1,5 @@
 ---
-title: Sechs der Schwerter Tarot: Gefühle & umgekehrt in der Liebe
+title: Sechs der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Sechs der Schwerter steht bei Ja/Nein-Fragen für ein Vielleicht. Was sie als Gefühle, als Person und umgekehrt in der Liebe über das Loslassen sagt.
 ---
 ## Symbolik: Was die Karte Sechs der Schwerter zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Sechs der Schwer
 
 Umgekehrt kann die Karte darauf hinweisen, dass die Person noch an ihrer Vergangenheit hängt und deshalb zögert, sich ganz auf dich einzulassen. Nimm das als Tendenz, nicht als Gewissheit: Was jemand empfindet, klärt nur ein offenes Gespräch.
 
-## Sechs der Schwerter: Ja oder Nein?
+## Sechs der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – die Sechs der Schwerter gibt keine klare Zusage, aber auch keine Absage. Sie zeigt eine Bewegung, die bereits begonnen hat und noch nicht angekommen ist. Ob daraus ein Ja wird, hängt meist davon ab, ob du bereit bist, etwas zurückzulassen. Umgekehrt neigt das Vielleicht eher in Richtung Verzögerung, weil der Übergang hakt. Gut beantwortet die Karte Fragen nach einem Wechsel, etwa „Ist jetzt der richtige Zeitpunkt, die Stelle zu wechseln?“ oder „Soll ich nach dem Streit den ersten Schritt machen?“. Eine eigene Frage stellst du im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

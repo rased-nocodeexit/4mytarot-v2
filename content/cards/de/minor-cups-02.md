@@ -1,5 +1,5 @@
 ---
-title: Zwei der Kelche Tarot: Gefühle, Ja/Nein & Liebe umgekehrt
+title: Zwei der Kelche Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Zwei der Kelche steht im Ja/Nein-Tarot für ein Ja. Was sie als Gefühle zeigt und warum sie umgekehrt in der Liebe nach Geben und Nehmen fragt.
 ---
 ## Symbolik: Was die Karte Zwei der Kelche zeigt
@@ -20,7 +20,7 @@ Fragst du „Was fühlt die Person für mich?“ und ziehst die Zwei der Kelche,
 
 Umgekehrt deutet die Karte eher auf Gefühle hin, die ins Stocken geraten sind, etwa weil ein Missverständnis zwischen euch steht oder die Person unsicher ist, ob ihre Zuneigung erwidert wird. Lies beides als Tendenz, nicht als Gewissheit. Was in einem anderen Menschen vorgeht, zeigt sich am verlässlichsten, wenn ihr offen miteinander sprecht.
 
-## Zwei der Kelche: Ja oder Nein?
+## Zwei der Kelche bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Zwei der Kelche gibt eine klare, freundliche Zustimmung. Das Bild erklärt, warum: Zwei Seiten kommen zusammen, und keine muss sich dafür verbiegen. Besonders gut passt die Karte zu Fragen, bei denen ein anderer Mensch beteiligt ist, zum Beispiel „Soll ich mich nach dem Streit zuerst melden?“, „Ist eine Zusammenarbeit mit dieser Kollegin sinnvoll?“ oder „Lohnt sich ein Versöhnungsversuch?“. Umgekehrt bleibt es beim Ja, doch die Karte knüpft es an eine Bedingung: Kläre zuerst, ob beide Seiten wirklich dasselbe wollen. Deine eigene Frage kannst du jederzeit im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

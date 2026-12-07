@@ -1,5 +1,5 @@
 ---
-title: Drei der Schwerter Tarot: Liebe umgekehrt & als Gefühle
+title: Drei der Schwerter Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Drei der Schwerter steht bei Ja/Nein-Fragen für ein Nein. Was sie als Gefühle bedeutet und wie sie umgekehrt in der Liebe zeigt, dass Heilung beginnen kann.
 ---
 ## Symbolik: Was die Karte Drei der Schwerter zeigt
@@ -20,7 +20,7 @@ Ziehst du die Drei der Schwerter auf die Frage „Was fühlt die Person für mic
 
 Umgekehrt deutet sie eher darauf hin, dass der Schmerz bei ihr nachlässt oder dass sie ihn wegschiebt, um nicht daran rühren zu müssen. Behandle diese Deutung als Anlass zur Reflexion, nicht als Wissen über ihr Herz; was sie fühlt, kann nur sie dir sagen.
 
-## Drei der Schwerter: Ja oder Nein?
+## Drei der Schwerter bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Nein** – die Drei der Schwerter rät bei einer Ja/Nein-Frage eher ab, zumindest für den Moment. Ihr Bild zeigt eine Wunde, die erst Aufmerksamkeit braucht, bevor ein nächster Schritt trägt. Oft geht es um Fragen wie „Soll ich der Person sofort schreiben?“ oder „Soll ich so tun, als wäre nichts gewesen?“, und gerade da lohnt es sich, innezuhalten. Umgekehrt bleibt es ein Nein, nur ein weicheres: Die Heilung hat begonnen, aber sie ist noch nicht abgeschlossen. Deine eigene Frage kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

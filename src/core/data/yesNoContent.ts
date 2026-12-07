@@ -26,8 +26,8 @@ export interface YesNoCopy {
 
 export const YES_NO_COPY: Record<Language, YesNoCopy> = {
   de: {
-    title: 'Ja-Nein-Tarot kostenlos – 1 Karte ziehen | 4mytarot',
-    description: 'Stelle deine Ja-Nein-Frage und ziehe eine Tarotkarte aus allen 78. Sofort Antwort mit Ja, Nein oder Vielleicht – ohne Anmeldung, mit Deutung.',
+    title: 'Tarot Ja Nein kostenlos: Ja-Nein-Orakel online | 4mytarot',
+    description: 'Tarot Ja Nein kostenlos: Frage stellen, eine von 78 Karten ziehen und sofort Ja, Nein oder Vielleicht lesen. Mit Deutung und Liste aller Ja-Nein-Karten.',
     h1: 'Ja-Nein-Tarot: Eine Karte, eine klare Antwort',
     lead: 'Denke an eine Frage, die sich mit Ja oder Nein beantworten lässt, und ziehe eine Karte aus dem vollständigen Deck mit allen 78 Tarotkarten. Du erhältst sofort eine Antwort – Ja, Nein oder Vielleicht – und eine kurze Deutung, die dir hilft, deine Frage aus einem neuen Blickwinkel zu sehen.',
     questionPlaceholder: 'Deine Frage (optional) …',

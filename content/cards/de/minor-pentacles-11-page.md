@@ -1,5 +1,5 @@
 ---
-title: Page der Münzen Tarot: Lernen, Liebe umgekehrt & Ja/Nein
+title: Page der Münzen Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Der Page der Münzen steht bei Ja/Nein-Fragen für ein Ja. Was er als Person und Tageskarte zeigt und warum er umgekehrt in der Liebe Zögern statt Handeln meint.
 ---
 ## Symbolik: Was die Karte Page der Münzen zeigt
@@ -20,7 +20,7 @@ Steht der Page der Münzen für die Gefühle einer Person, beschreibt er ehrlich
 
 Umgekehrt kann die Karte auf Gefühle hindeuten, die sich nicht recht trauen: Interesse ist da, doch Unsicherheit oder fehlende Erfahrung bremsen. Lies das als Tendenz. Was jemand wirklich empfindet, erfährst du am ehesten, wenn ihr offen miteinander sprecht.
 
-## Page der Münzen: Ja oder Nein?
+## Page der Münzen bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – allerdings ein Ja, das Arbeit mitbringt. Der Page der Münzen bejaht Vorhaben, bei denen du etwas lernst oder aufbaust: „Soll ich die Weiterbildung anfangen?“, „Lohnt sich das Praktikum?“, „Soll ich mit dem Sparplan beginnen?“. Er verspricht kein schnelles Ergebnis, aber einen guten Anfang, wenn du dranbleibst. Umgekehrt bleibt die Antwort ein Ja, nur mit einem Hinweis: Prüfe, ob du wirklich anfangen willst oder die Idee bloß gut findest. Fragen nach schnellen Gewinnen beantwortet die Karte weniger gut als Fragen nach Entwicklung. Probiere es selbst im [Ja-Nein-Tarot mit einer Karte](/de/ja-nein-tarot/).
 

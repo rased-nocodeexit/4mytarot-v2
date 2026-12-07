@@ -1,5 +1,5 @@
 ---
-title: Die Herrscherin Tarot: Ja/Nein, Person & Liebe umgekehrt
+title: Die Herrscherin Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Die Herrscherin steht bei Ja/Nein-Fragen für ein Ja. Was sie als Gefühle und als Person zeigt und warum sie umgekehrt in der Liebe nach Selbstfürsorge fragt.
 ---
 ## Symbolik: Was die Karte Die Herrscherin zeigt
@@ -20,7 +20,7 @@ Als Antwort auf die Frage, was eine Person für dich fühlt, beschreibt die Herr
 
 Umgekehrt kann sie auf eine Zuneigung hinweisen, die in Bemutterung umschlägt oder sich erschöpft hat, weil die Person sich zu wenig gesehen fühlt. Nimm das als Hinweis zum Nachdenken, nicht als sichere Auskunft. Was jemand empfindet, kann dir nur diese Person selbst sagen.
 
-## Die Herrscherin: Ja oder Nein?
+## Die Herrscherin bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Herrscherin gibt ein warmes Ja, vor allem bei allem, was wachsen soll. Sie passt zu Fragen wie „Soll ich das kreative Projekt beginnen?“, „Ist jetzt eine gute Zeit, zusammenzuziehen?“ oder „Soll ich das Angebot für die Gartenparzelle annehmen?“. Ihr Ja hat allerdings ein eigenes Tempo: Was sie bejaht, reift über Wochen und Monate, nicht über Nacht. Umgekehrt bleibt die Antwort ein Ja, verbunden mit der Bitte, zuerst die eigenen Reserven aufzufüllen. Weitere Fragen kannst du im [Ja-Nein-Tarot](/de/ja-nein-tarot/) stellen.
 

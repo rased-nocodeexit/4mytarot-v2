@@ -1,5 +1,5 @@
 ---
-title: Der Eremit Tarot: Ja oder Nein, Gefühle & Liebe umgekehrt
+title: Der Eremit Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein
 metaDescription: Der Eremit gibt bei Ja/Nein-Fragen ein Vielleicht. Was er als Gefühle, als Person und umgekehrt in der Liebe zeigt, wenn Rückzug zur Gewohnheit geworden ist.
 ---
 ## Symbolik: Was die Karte Der Eremit zeigt
@@ -20,7 +20,7 @@ Auf die Frage „Was fühlt die Person für mich?“ zeigt der Eremit eher still
 
 Umgekehrt kann die Karte darauf hinweisen, dass die Person sich gerade ganz abschottet, aus Überforderung oder weil sie mit sich selbst beschäftigt ist. Das ist eine mögliche Tendenz, keine Tatsache. Wie es wirklich um ihre Gefühle steht, kann dir nur sie selbst sagen.
 
-## Der Eremit: Ja oder Nein?
+## Der Eremit bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Vielleicht** – der Eremit legt sich nicht fest, weil für eine Antwort noch etwas fehlt: deine eigene Klarheit. Er zeigt, dass die Frage womöglich zu früh gestellt ist oder dass du mehr Informationen brauchst, bevor ein Ja oder Nein Sinn ergibt. Am meisten bringt dir die Karte bei Fragen, die du dir selbst beantworten kannst, wenn du ihnen Zeit gibst, etwa ob ein Jobwechsel wirklich zu dir passt. Umgekehrt bleibt es beim Vielleicht, doch die Karte fragt zusätzlich, ob du die Entscheidung aufschiebst, um ihr auszuweichen. Wenn du später neu fragen willst, nutze das [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 

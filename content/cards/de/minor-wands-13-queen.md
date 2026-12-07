@@ -1,5 +1,5 @@
 ---
-title: Königin der Stäbe Tarot: Person, Liebe umgekehrt & Ja/Nein
+title: Königin der Stäbe Tarot Bedeutung: umgekehrt & Liebe
 metaDescription: Wie die Königin der Stäbe als Person und als Gefühle wirkt, warum sie bei Ja/Nein-Fragen Ja sagt und was sie umgekehrt in der Liebe über Selbstzweifel verrät.
 ---
 ## Symbolik: Was die Karte Königin der Stäbe zeigt
@@ -20,7 +20,7 @@ Steht die Königin der Stäbe für die Gefühle einer Person, deutet sie auf Bew
 
 Umgekehrt kann die Karte auf Gefühle hinweisen, die von Unsicherheit gefärbt sind: Interesse, das sich als Rivalität oder gekränkter Stolz zeigt. Betrachte das als Tendenz zum Nachdenken. Was jemand wirklich empfindet, erfährst du nur im direkten Austausch.
 
-## Königin der Stäbe: Ja oder Nein?
+## Königin der Stäbe bei Ja-Nein-Fragen: die ausführliche Deutung
 
 **Ja** – die Königin der Stäbe bejaht selbstbewusst und mit offenem Blick. Sie passt besonders zu Fragen, bei denen es darum geht, sichtbar zu werden: „Soll ich mich auf die Leitungsstelle bewerben?“, „Soll ich meine Bilder ausstellen?“ oder „Soll ich das Fest selbst organisieren?“. Die Karte sagt: Du hast mehr Ausstrahlung, als du dir gerade zutraust. Umgekehrt bleibt es beim Ja, mit einer Prüffrage: Willst du das wirklich für dich, oder suchst du vor allem Bestätigung von außen? Stell deine Frage gern selbst im [Ja-Nein-Tarot](/de/ja-nein-tarot/).
 
