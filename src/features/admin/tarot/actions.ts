@@ -30,7 +30,7 @@ export const generateTarotVariants = adminAction(
   }),
   async ({ cardId, language }, ctx): Promise<VariantResult> => {
     ctx.audit(`tarotVariants:${language}:${cardId}`)
-    if (!aiConfigured()) throw new AdminError('ai_unavailable')
+    if (!(await aiConfigured())) throw new AdminError('ai_unavailable')
 
     const [de, tr] = await Promise.all([loadCards('de'), language === 'tr' ? loadCards('tr') : null])
     const deCard = de.card(cardId)

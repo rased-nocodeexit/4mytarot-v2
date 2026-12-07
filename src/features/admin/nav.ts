@@ -78,6 +78,7 @@ export const ADMIN_NAV: AdminNavGroup[] = [
     items: [
       item('languages', 'admin.nav.languages', 'languages'),
       item('url-export', 'admin.nav.urlExport', 'code'),
+      item('ai', 'adminv2.nav.ai', 'sparkles'),
       item('audit', 'adminv2.nav.audit', 'history'),
       item('security', 'adminv2.nav.security', 'shield'),
     ],

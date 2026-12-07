@@ -50,7 +50,7 @@ export const generateCardArticle = adminAction(
   'cardArticles.generate',
   z.object({ cardId: zCardId, lang: zLocale, context: zContext }),
   async ({ cardId, lang, context }, ctx): Promise<{ created: boolean; doc: ArticleDoc }> => {
-    requireAi()
+    await requireAi()
     const target = `cardArticle:${lang}:${context}:${cardId}`
     ctx.audit(target)
     const articles = await col()
@@ -105,7 +105,7 @@ export const updateArticleModules = adminAction(
   'cardArticles.updateModules',
   z.object({ id: zObjectId }),
   async ({ id }, ctx): Promise<{ doc: ArticleDoc }> => {
-    requireAi()
+    await requireAi()
     const target = `cardArticle:${id}`
     ctx.audit(target)
     const articles = await col()

@@ -368,7 +368,7 @@ function UserMenu({ email, compact, side = 'top' }: { email: string; compact?: b
             </Link>
           </DM.Item>
           <DM.Item asChild>
-            <Link href="/de/" className={MENU_ITEM}>
+            <Link href="/" prefetch={false} className={MENU_ITEM}>
               <ExternalLink className="size-4 text-ink-muted" strokeWidth={1.75} aria-hidden />
               {t('admin.backToSite')}
             </Link>
@@ -529,7 +529,8 @@ export function AdminFrame({ email, locale, banner, children }: { email: string;
               </nav>
               <div className="ml-auto flex items-center gap-0.5">
                 <Link
-                  href="/de/"
+                  href="/"
+                  prefetch={false}
                   className="hidden h-8 items-center gap-1.5 rounded-md px-2 text-[0.8125rem] text-ink-muted no-underline transition-colors hover:bg-ink/[0.06] hover:text-ink md:flex"
                 >
                   <ExternalLink className="size-4" strokeWidth={1.75} aria-hidden />

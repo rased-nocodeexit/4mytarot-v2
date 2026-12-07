@@ -1,5 +1,6 @@
 'use client'
 
+import { reloadIfStaleDeployment } from '@/ui/staleDeployment'
 import { useRouter } from 'next/navigation'
 import { useCallback, useState, useTransition } from 'react'
 import { useI18n } from '@/i18n/client'
@@ -43,7 +44,9 @@ export function useAdminAction<I, R>(
       let result: ActionResult<R>
       try {
         result = await action(input)
-      } catch {
+      } catch (error) {
+        // Admin page from before a deployment: reload it (src/ui/staleDeployment.ts).
+        reloadIfStaleDeployment(error)
         result = { ok: false, error: 'network' }
       }
       setPending(false)

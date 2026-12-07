@@ -32,10 +32,16 @@ export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; c
     .split('·')
     .map((s) => s.trim())
     .filter(Boolean)
+  // Only site paths and https URLs, and nothing that could break out of the CSS url("…").
+  const heroImage = cms.heroImage && /^(\/(?!\/)|https:\/\/)[^"\\\s()]+$/.test(cms.heroImage) ? cms.heroImage : null
   return (
     <section id="start" aria-labelledby="home-title" className="scene -mt-16 justify-start overflow-hidden pt-16">
       <div aria-hidden className="aurora pointer-events-none absolute -inset-x-[10%] -top-40 -z-10 h-[56rem] blur-3xl" />
       <div aria-hidden className="stars pointer-events-none absolute inset-0 -z-10" />
+      {/* v1: the hero image chosen in the admin (Pages → Home) lies behind the stage. */}
+      {heroImage ? (
+        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-center opacity-30" style={{ backgroundImage: `url("${heroImage}")` }} />
+      ) : null}
 
       <div className={cn(column, 'flex flex-1 flex-col justify-center py-8 lg:py-4')}>
         <div className="grid items-center gap-4 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-8">

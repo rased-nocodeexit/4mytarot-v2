@@ -47,7 +47,7 @@ export const generateLexiconEntry = adminAction(
   'lexicon.generate',
   z.object({ cardId: zCardId, lang: zLocale }),
   async ({ cardId, lang }, ctx): Promise<{ created: boolean; doc: LexiconDoc }> => {
-    requireAi()
+    await requireAi()
     const target = `lexicon:${lang}:${cardId}`
     ctx.audit(target)
     const lexicon = await col()

@@ -30,8 +30,11 @@ activate() { # $1 = release folder
   ln -sfn "$1" "$APP/current.new" && mv -T "$APP/current.new" "$APP/current"
   # cwd is the symlink, so the new process starts in the new release; the old one keeps
   # serving until the new one listens (cluster mode reload).
-  pm2 startOrReload "$APP/current/deploy/ecosystem.config.cjs" --update-env >/dev/null
-  pm2 save >/dev/null
+  # PM2 with an empty environment: the app reads its settings from .env.local at every start.
+  # A value that once reached PM2's own environment would win over that file for good
+  # (after the SMTP settings were changed, the site kept sending through the old server).
+  env -i HOME="$HOME" PATH="$PATH" pm2 startOrReload "$APP/current/deploy/ecosystem.config.cjs" >/dev/null
+  env -i HOME="$HOME" PATH="$PATH" pm2 save >/dev/null
 }
 
 [ "$(id -un)" = tarot ] || { echo "run as user tarot"; exit 1; }

@@ -39,14 +39,14 @@ const AI_CODES: Record<AiError['code'], string> = {
   AI_PARSE_ERROR: 'seo_ai_invalid',
 }
 
-/** Throws AdminError('ai_unavailable') when no GEMINI_API_KEY is set (checked before any write). */
-export function requireAi() {
-  if (!aiConfigured()) throw new AdminError('ai_unavailable')
+/** Throws AdminError('ai_unavailable') when no AI provider is configured (checked before any write). */
+export async function requireAi() {
+  if (!(await aiConfigured())) throw new AdminError('ai_unavailable')
 }
 
-/** One Gemini call; provider errors become admin error codes. */
+/** One AI call; provider errors become admin error codes. */
 export async function runAi(req: AiRequest): Promise<string> {
-  requireAi()
+  await requireAi()
   try {
     return (await geminiChat({ model: PREVIEW_MODEL, ...req })).content ?? ''
   } catch (error) {

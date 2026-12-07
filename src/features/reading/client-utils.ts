@@ -8,6 +8,7 @@
 import { useCallback, useState, useSyncExternalStore } from 'react'
 import type { Locale } from '@/routes/locales'
 import { track } from '@/shell/Analytics'
+import { callAction } from '@/ui/staleDeployment'
 import { fetchCardTexts, fetchToolMessages } from './actions'
 import type { MessageGroup } from './messages'
 import type { CardText } from './server'
@@ -74,7 +75,7 @@ export function loadMessageGroup(locale: Locale, group: MessageGroup): Promise<M
   const key = `${locale}:${group}`
   let pending = messageCache.get(key)
   if (!pending) {
-    pending = fetchToolMessages(locale, group).then((m) => m as Messages)
+    pending = callAction(() => fetchToolMessages(locale, group)).then((m) => m as Messages)
     pending.catch(() => messageCache.delete(key))
     messageCache.set(key, pending)
   }
@@ -101,7 +102,7 @@ export function useLazyMessages(locale: Locale, group: MessageGroup) {
 }
 
 export function loadCardTexts(locale: Locale, ids: number[]): Promise<CardText[]> {
-  return fetchCardTexts(locale, ids)
+  return callAction(() => fetchCardTexts(locale, ids))
 }
 
 // ---- GTM events (v1 names) -----------------------------------------------------

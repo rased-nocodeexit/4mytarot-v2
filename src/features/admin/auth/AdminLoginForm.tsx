@@ -53,7 +53,7 @@ export function AdminLoginForm({ initialError }: { initialError?: string | null 
       }
       if (!body.user?.roles.includes('admin')) {
         setAuthError(t('admin.notAuthorized'))
-        setTimeout(() => router.replace('/de/'), 2000)
+        setTimeout(() => router.replace('/'), 2000)
         return
       }
       router.replace('/admin/')

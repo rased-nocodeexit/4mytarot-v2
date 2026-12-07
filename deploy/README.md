@@ -83,7 +83,8 @@ certbot renew --dry-run                           # renewal runs by itself (cert
 cd /srv/4mytarot/current && sudo -u tarot node scripts/ops/admin-2fa-reset.mjs --email=…
 ```
 
-Changing a setting: edit `/srv/4mytarot/shared/.env`, then `sudo -u tarot -H pm2 reload 4mytarot`.
+Changing a setting: edit `/srv/4mytarot/shared/.env`, then `sudo -u tarot -H env -i HOME=/home/tarot PATH="$PATH" pm2 reload 4mytarot`
+(the empty environment matters: a setting that reaches PM2 itself would override the file from then on).
 `NEXT_PUBLIC_*`, `SITE_URL` and `SITE_ENV` are built into the pages: those need a new deploy.
 
 ## Own mail server (no third-party mail service)
@@ -117,7 +118,7 @@ SMTP_USER=
 SMTP_PASS=
 ```
 
-then `sudo -u tarot -H pm2 reload 4mytarot --update-env` and send a test mail from
+then reload as above and send a test mail from
 `/admin/settings/`. SMTP settings saved in the admin override the file: clear them there too.
 Before the records are in place, mails from this server land in spam or are refused.
 

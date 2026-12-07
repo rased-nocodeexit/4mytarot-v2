@@ -122,6 +122,8 @@ STORAGE_DIR=$APP/shared/data/storage
 SETTINGS_ENCRYPTION_KEY=$(openssl rand -base64 32)
 RATE_LIMIT_SALT=$(rand 48 48)
 CRON_SECRET=$(rand 48 48)
+# Stable key for server actions: without it every build gets a new one.
+NEXT_SERVER_ACTIONS_ENCRYPTION_KEY=$(openssl rand -base64 32)
 STRIPE_SECRET_KEY=
 STRIPE_WEBHOOK_SECRET=
 SMTP_HOST=127.0.0.1

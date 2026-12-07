@@ -18,7 +18,7 @@ export default function AdminForbidden() {
           You do not have permission to access the admin area.
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-2 border-t border-line pt-6">
-          <Link href="/de/" className={adminButtonClass('secondary')}>
+          <Link href="/" prefetch={false} className={adminButtonClass('secondary')}>
             Zur Startseite
           </Link>
           <form action="/api/auth/signout" method="post">

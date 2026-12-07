@@ -9,7 +9,7 @@
  * slash is added here in the same hop as any other correction.
  */
 import { NextResponse, type NextRequest } from 'next/server'
-import type { Locale } from '@/routes/locales'
+import { DEFAULT_LOCALE, LOCALE_COOKIE, isLocale, type Locale } from '@/routes/locales'
 import { href, internalPath, resolvePath, type Route } from '@/routes/registry'
 import { STAFF_COOKIE, STAFF_COOKIE_MAX_AGE } from '@/routes/staffCookie'
 import { checkSlug, storedRedirect } from '@/server/slugIndex'
@@ -91,6 +91,19 @@ export async function proxy(request: NextRequest) {
     if (!request.cookies.has(STAFF_COOKIE)) {
       response.cookies.set(STAFF_COOKIE, '1', { secure: request.nextUrl.protocol === 'https:', sameSite: 'lax', path: '/', maxAge: STAFF_COOKIE_MAX_AGE })
     }
+    return response
+  }
+
+  // "/" has no language. A browser that has been on the site returns to its last language;
+  // everyone else (and every crawler: they send no cookies) gets the 301 to German as in v1.
+  // no-store, or the browser would keep the first answer for good.
+  if (pathname === '/') {
+    const remembered = request.cookies.get(LOCALE_COOKIE)?.value ?? ''
+    const known = isLocale(remembered) && remembered !== DEFAULT_LOCALE
+    const target = new URL(`/${known ? remembered : DEFAULT_LOCALE}/`, request.url)
+    target.search = request.nextUrl.search
+    const response = NextResponse.redirect(target, known ? 307 : 301)
+    response.headers.set('Cache-Control', 'private, no-store')
     return response
   }
 

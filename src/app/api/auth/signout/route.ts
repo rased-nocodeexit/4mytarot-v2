@@ -4,7 +4,7 @@ import { seeOther } from '@/server/http'
 /** Form POST from the account menu; SameSite=Lax cookies are not sent cross-site, so no CSRF. */
 export async function POST(request: Request) {
   await destroySession()
-  let target = '/de/'
+  let target = '/'
   const referer = request.headers.get('referer')
   if (referer) {
     try {
