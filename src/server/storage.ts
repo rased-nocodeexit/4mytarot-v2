@@ -9,7 +9,7 @@ import { AwsClient } from 'aws4fetch'
  *
  * Production: any S3-compatible store (Cloudflare R2 or MinIO on the Coolify server)
  * via S3_ENDPOINT, S3_BUCKET, S3_ACCESS_KEY_ID, S3_SECRET_ACCESS_KEY, S3_PUBLIC_URL.
- * Development: local folder .data/storage.
+ * Without S3: a local folder, STORAGE_DIR (production on one server) or .data/storage (development).
  * Public files ("media", "email-assets") are served from S3_PUBLIC_URL (or /api/files/…
  * locally); "commission-notes" are private and only streamed through authorised routes.
  */
@@ -29,7 +29,10 @@ const s3 = process.env.S3_ENDPOINT
     }
   : null
 
-const LOCAL_ROOT = join(process.cwd(), '.data', 'storage')
+// STORAGE_DIR: an absolute folder outside the release (PM2 setup: /srv/4mytarot/shared/data/storage),
+// so uploads survive deploys. It must not be a link inside the project: the bundler follows
+// this path at build time and refuses links that leave the project folder.
+const LOCAL_ROOT = process.env.STORAGE_DIR || join(process.cwd(), '.data', 'storage')
 
 function safeKey(key: string): string {
   const clean = normalize(key).replace(/\\/g, '/').replace(/^\/+/, '')

@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Daily backup (root, /etc/cron.d/4mytarot): the whole MongoDB and the uploaded files,
+# kept for 14 days in /var/backups/4mytarot (root only).
+# These copies are on the same server: copy them elsewhere as well (see deploy/README.md).
+#
+# Restore:  mongorestore --uri "$MONGO_ADMIN_URI" --gzip --archive=mongo-<date>.gz --drop
+#           tar -xzf files-<date>.tgz -C /srv/4mytarot/shared
+set -Eeuo pipefail
+umask 077
+. /root/.4mytarot-mongo
+dir=/var/backups/4mytarot
+stamp="$(date -u +%F)"
+mkdir -p "$dir"
+mongodump --quiet --uri "$MONGO_ADMIN_URI" --gzip --archive="$dir/mongo-$stamp.gz.part"
+mv "$dir/mongo-$stamp.gz.part" "$dir/mongo-$stamp.gz"
+tar -czf "$dir/files-$stamp.tgz" -C /srv/4mytarot/shared data
+find "$dir" -type f -mtime +14 -delete

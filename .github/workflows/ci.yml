@@ -21,3 +21,35 @@ jobs:
       - run: npm run build
         env:
           SITE_ENV: ci
+
+  # Runs only when every check above passed, and only for pushes to main: the code is sent
+  # to the server, built there (the pages come from the production database) and switched
+  # over without downtime. A failed build or health check leaves the old release running.
+  # Repository secrets: DEPLOY_SSH_KEY, DEPLOY_HOST, DEPLOY_KNOWN_HOSTS (deploy/README.md).
+  deploy:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    concurrency:
+      group: production-deploy
+      cancel-in-progress: false
+    env:
+      DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+      DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+      DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+    steps:
+      - name: Not configured
+        if: env.DEPLOY_SSH_KEY == ''
+        run: echo "::warning::DEPLOY_SSH_KEY is not set, nothing was deployed."
+      - uses: actions/checkout@v4
+        if: env.DEPLOY_SSH_KEY != ''
+      - name: Send the release to the server and build it there
+        if: env.DEPLOY_SSH_KEY != ''
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          git archive --format=tar.gz HEAD | ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=yes -o ServerAliveInterval=30 -o ServerAliveCountMax=10 \
+            "tarot@$DEPLOY_HOST"

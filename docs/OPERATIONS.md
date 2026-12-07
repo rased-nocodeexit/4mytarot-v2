@@ -1,5 +1,11 @@
 # Operations: scheduled jobs, Stripe, environment
 
+**Production runs on PM2 + nginx + MongoDB Community** (no Docker): server setup, automatic
+deployment, backups and everyday commands are in `deploy/README.md`. There the jobs below are
+in `/etc/cron.d/4mytarot` (`deploy/cron.d-4mytarot`), the after-deploy pings are part of the
+deploy command, and settings live in `/srv/4mytarot/shared/.env`. The Coolify notes in this
+file apply only to the Docker alternative.
+
 ## Scheduled jobs
 
 Every job is a route handler: `POST /api/cron/<job>`, authorised by
@@ -58,7 +64,7 @@ Set this as the Coolify **post-deployment command** of the app (it runs in the c
 the new build serves): changed pages to IndexNow and the sitemap to Google.
 
 ```sh
-node -e 'for (const j of ["indexnow","search-console-sitemap"]) fetch("http://127.0.0.1:3000/api/cron/"+j,{method:"POST",headers:{authorization:"Bearer "+process.env.CRON_SECRET,"content-type":"application/json"},body:JSON.stringify({sinceHours:26})}).then(r=>console.log(j,r.status),e=>console.log(j,String(e)))'
+node -e 'for (const j of ["indexnow","search-console-sitemap"]) fetch("http://localhost:3000/api/cron/"+j,{method:"POST",headers:{authorization:"Bearer "+process.env.CRON_SECRET,"content-type":"application/json"},body:JSON.stringify({sinceHours:26})}).then(r=>console.log(j,r.status),e=>console.log(j,String(e)))'
 ```
 
 (The image is Alpine without curl; `node` is there. The scheduled tasks above work the same way

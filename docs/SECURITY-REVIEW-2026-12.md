@@ -81,11 +81,12 @@ the code, then fixed and tested. What was sound is listed at the end.
 
 ## Deployment requirements (production)
 
-- No Cloudflare: the app must be reachable only through the reverse proxy (Coolify: no host
-  port mapping for the app; firewall open for 80/443 only), `TRUSTED_IP_HEADER` stays empty.
+- No Cloudflare: the app must be reachable only through the reverse proxy (PM2 setup: the app
+  listens on 127.0.0.1 and nginx overwrites `X-Forwarded-For`, `deploy/`; Coolify: no host
+  port mapping for the app; firewall open for 22/80/443 only), `TRUSTED_IP_HEADER` stays empty.
   Check on `/admin/security/` that the server sees your public IP (docs/OPERATIONS.md).
 - Every admin sets up two-factor sign-in at `/admin/security/` after the first sign-in and
-  stores the recovery codes. Lost both: `node ops/admin-2fa-reset.mjs` in the app container
+  stores the recovery codes. Lost both: `node scripts/ops/admin-2fa-reset.mjs` in `/srv/4mytarot/current` (Docker: `node ops/admin-2fa-reset.mjs` in the app container)
   (docs/OPERATIONS.md).
 - `SETTINGS_ENCRYPTION_KEY`, `CRON_SECRET`, `RATE_LIMIT_SALT`, `STRIPE_WEBHOOK_SECRET` set.
 - `npm run db:indexes` against the production database (the unique indexes stop double

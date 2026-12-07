@@ -1,0 +1,22 @@
+# Scheduled jobs of 4mytarot v2 (installed as /etc/cron.d/4mytarot). Times are UTC, the
+# same slots as v1's pg_cron jobs. What each job does: docs/OPERATIONS.md.
+# Failures go to /var/log/4mytarot-cron.log.
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+J=/usr/local/bin/4mytarot-cron
+L=/var/log/4mytarot-cron.log
+
+*/5 6-21 * * 1   tarot  $J send-weekly-impulse-emails   >>$L 2>&1
+*/5 6-21 1 * *   tarot  $J send-monthly-message-emails  >>$L 2>&1
+*/5 10-11 * * *  tarot  $J send-new-moon-emails         >>$L 2>&1
+*/5 5-9 * * *    tarot  $J send-daily-horoscope-emails  >>$L 2>&1
+10 5 * * *       tarot  $J convert-trial-subscriptions  >>$L 2>&1
+*/5 8 * * *      tarot  $J send-payment-failed-emails   >>$L 2>&1
+20 6 * * *       tarot  $J release-affiliate-commissions >>$L 2>&1
+0 7 25 * *       tarot  $J run-affiliate-settlement     >>$L 2>&1
+30 4 * * *       tarot  $J sitemap-health-check         >>$L 2>&1
+30 5 * * *       tarot  $J indexnow                     >>$L 2>&1
+0 6 * * 1        tarot  $J search-console-sitemap       >>$L 2>&1
+
+# Database and uploaded files, every night, kept 14 days.
+15 3 * * *       root   /usr/local/bin/4mytarot-backup  >>/var/log/4mytarot-backup.log 2>&1

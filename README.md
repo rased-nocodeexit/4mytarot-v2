@@ -9,7 +9,7 @@ The live v1 site (React + Supabase) is in `i:\4mytarot`; every v1 URL and featur
 ## Stack
 
 Next.js 16 (App Router, Cache Components, Turbopack) · React 19 · TypeScript strict · Tailwind CSS v4 ·
-MongoDB 7 driver + Zod 4 · Vitest · deployed as a standalone Docker image on Coolify (behind its reverse proxy, no CDN in front).
+MongoDB 7 driver + Zod 4 · Vitest · deployed with PM2 behind nginx on one Ubuntu server with MongoDB Community (no CDN in front; push to `main` → checks → automatic deploy, see `deploy/README.md`). A Dockerfile for Coolify is kept as an alternative.
 
 ## Getting started
 

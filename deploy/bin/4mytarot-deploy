@@ -1,0 +1,106 @@
+#!/usr/bin/env bash
+# Builds and starts a new release of 4mytarot v2. Runs as user "tarot".
+#
+#   git archive --format=tar.gz HEAD | ssh tarot@server        (GitHub Actions; forced command)
+#   4mytarot-deploy < release.tar.gz                           (by hand, as tarot)
+#   4mytarot-deploy --rollback                                 (back to the previous release)
+#
+# The running site keeps serving the old release until the new one is built and healthy.
+# A failed build or health check changes nothing (or switches back).
+set -Eeuo pipefail
+umask 027
+
+APP=/srv/4mytarot
+KEEP=3
+PORT=3000
+export NEXT_TELEMETRY_DISABLED=1
+
+log() { printf '[deploy %s] %s\n' "$(date -u +%H:%M:%S)" "$*"; }
+healthy() {
+  for _ in $(seq 45); do
+    # The database answers and a real page renders (as nginx would ask for it).
+    curl -fsS --max-time 5 "http://localhost:$PORT/api/health/" 2>/dev/null | grep -q '"ok":true' \
+      && curl -fsS -o /dev/null --max-time 10 -H 'X-Forwarded-Proto: https' "http://localhost:$PORT/de/" 2>/dev/null \
+      && return 0
+    sleep 2
+  done
+  return 1
+}
+activate() { # $1 = release folder
+  ln -sfn "$1" "$APP/current.new" && mv -T "$APP/current.new" "$APP/current"
+  # cwd is the symlink, so the new process starts in the new release; the old one keeps
+  # serving until the new one listens (cluster mode reload).
+  pm2 startOrReload "$APP/current/deploy/ecosystem.config.cjs" --update-env >/dev/null
+  pm2 save >/dev/null
+}
+
+[ "$(id -un)" = tarot ] || { echo "run as user tarot"; exit 1; }
+exec 9>"$APP/deploy.lock"
+flock -n 9 || { echo "another deploy is running"; exit 1; }
+
+previous="$(readlink -f "$APP/current" 2>/dev/null || true)"
+
+if [ "${1:-}" = "--rollback" ] || [ "${SSH_ORIGINAL_COMMAND:-}" = "rollback" ]; then
+  target="$(ls -1d "$APP"/releases/*/ 2>/dev/null | sed 's:/$::' | grep -vx "$previous" | tail -1)"
+  [ -n "$target" ] || { echo "no other release to go back to"; exit 1; }
+  log "rolling back to $(basename "$target")"
+  activate "$target"
+  healthy && { log "ok"; exit 0; } || { log "NOT healthy after rollback"; exit 1; }
+fi
+
+release="$APP/releases/$(date -u +%Y%m%d-%H%M%S)"
+mkdir -p "$release"
+trap 'code=$?; [ $code -ne 0 ] && [ "$(readlink -f "$APP/current" 2>/dev/null)" != "$release" ] && rm -rf "$release"; exit $code' EXIT
+
+log "unpacking into $(basename "$release")"
+tar -xzf - -C "$release"
+[ -f "$release/package-lock.json" ] || { echo "no package-lock.json in the upload"; exit 1; }
+
+# Settings live outside the releases; uploaded files too (STORAGE_DIR in the settings).
+ln -s "$APP/shared/.env" "$release/.env.local"
+set -a; . "$APP/shared/.env"; set +a
+
+cd "$release"
+log "npm ci"
+npm ci --no-audit --no-fund --loglevel=error
+
+log "build (pages are generated from the database)"
+# Two workers and a capped heap keep the build inside a small server's memory.
+# Workers, not cores: Next hands each worker one batch (pages / workers) and gets the whole
+# batch back as one message. With 2 workers a batch of ~1900 pages is over Node's 512 MB
+# string limit and the build hangs ("RangeError: Invalid string length"); 6 keeps a batch
+# near 650 pages. The time limit turns any such hang into a failed deploy.
+NEXT_BUILD_CPUS="${NEXT_BUILD_CPUS:-6}" NODE_OPTIONS="--max-old-space-size=3072" \
+  timeout --kill-after=30 "${BUILD_TIMEOUT:-45m}" npm run build
+
+log "database indexes"
+npm run --silent db:indexes
+
+# Hashed build files of every release stay available for browsers that still have an
+# older page open; nginx serves this folder.
+mkdir -p "$APP/shared/static/_next/static"
+cp -r "$release/.next/static/." "$APP/shared/static/_next/static/"
+chmod -R g+rX "$APP/shared/static"
+find "$APP/shared/static" -type f -mtime +30 -delete 2>/dev/null || true
+
+log "switching"
+activate "$release"
+if ! healthy; then
+  log "new release is NOT healthy"
+  pm2 logs 4mytarot --nostream --lines 30 2>/dev/null | tail -40 || true
+  if [ -n "$previous" ] && [ -d "$previous" ]; then
+    log "switching back to $(basename "$previous")"
+    activate "$previous"
+  fi
+  exit 1
+fi
+
+# Tell search engines about changed pages (same as v1's deploy workflow). Never fails a deploy.
+for job in indexnow search-console-sitemap; do
+  /usr/local/bin/4mytarot-cron "$job" '{"sinceHours":26}' >/dev/null 2>&1 || true
+done
+
+ls -1d "$APP"/releases/*/ | sed 's:/$::' | head -n -"$KEEP" | while read -r old; do
+  [ "$old" != "$(readlink -f "$APP/current")" ] && rm -rf "$old"
+done
+log "live: $(basename "$release")"
