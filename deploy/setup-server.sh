@@ -124,8 +124,8 @@ RATE_LIMIT_SALT=$(rand 48 48)
 CRON_SECRET=$(rand 48 48)
 STRIPE_SECRET_KEY=
 STRIPE_WEBHOOK_SECRET=
-SMTP_HOST=
-SMTP_PORT=587
+SMTP_HOST=127.0.0.1
+SMTP_PORT=25
 SMTP_USER=
 SMTP_PASS=
 SMTP_FROM="4mytarot <noreply@$DOMAIN>"
@@ -189,5 +189,5 @@ if [ ! -f "/etc/letsencrypt/live/$DOMAIN/fullchain.pem" ]; then
 fi
 
 step "Done"
-echo "Settings:  $APP/shared/.env (fill in Stripe, SMTP, Gemini)"
+echo "Settings:  $APP/shared/.env (fill in Stripe, Gemini; mail goes through the server's own Postfix, see setup-mail.sh)"
 echo "Deploy:    git archive --format=tar.gz HEAD | ssh tarot@<server>   (see deploy/README.md)"
