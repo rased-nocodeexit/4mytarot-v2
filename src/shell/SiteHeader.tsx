@@ -7,6 +7,7 @@ import { CardArt, overlineClass } from '@/ui/page'
 import { buttonClass } from '@/ui/primitives'
 import { AccountButton } from './AccountButton'
 import { LanguageSwitcher } from './LanguageSwitcher'
+import { MenuDismiss } from './MenuDismiss.client'
 import { MobileMenu } from './MobileMenu'
 import type { NavGroup, NavModel } from './navigation'
 import { ThemeToggle } from './ThemeToggle'
@@ -45,7 +46,8 @@ export function SiteHeader({ locale, nav }: { locale: Locale; nav: NavModel }) {
           <Logo eager className="h-8" />
         </Link>
 
-        <nav aria-label="Main" className="hidden h-full items-center lg:flex">
+        <nav aria-label="Main" data-site-nav className="group/nav hidden h-full items-center lg:flex">
+          <MenuDismiss />
           {nav.menus.map((menu) => (
             <div key={menu.id} className="group flex h-full items-center">
               <button
@@ -108,7 +110,7 @@ function Sheet({ menu, nav }: { menu: Menu; nav: NavModel }) {
   const cards = MENU_CARDS[menu.id]
   const lead = menu.id === 'tarot' ? nav.readingCta : menu.groups[0].links[0]
   return (
-    <div className="invisible absolute inset-x-0 top-full opacity-0 transition duration-300 group-hover:visible group-hover:opacity-100 group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100">
+    <div className="invisible absolute inset-x-0 top-full opacity-0 transition duration-300 group-hover:visible group-hover:opacity-100 group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100 group-data-[menu-closed]/nav:invisible! group-data-[menu-closed]/nav:opacity-0!">
       <div className="relative isolate overflow-hidden border-b border-line bg-surface/95 shadow-[0_40px_80px_-30px_rgb(0_0_0/0.9)] backdrop-blur-xl">
         <span aria-hidden className="aurora pointer-events-none absolute inset-0 -z-10 opacity-70 blur-3xl" />
         <div className="mx-auto w-full max-w-7xl px-5 py-12 sm:px-8 lg:px-12">
