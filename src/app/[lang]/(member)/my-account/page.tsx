@@ -13,7 +13,7 @@ import { Suspense } from 'react'
 import { AlertTriangle, ArrowUpRight, Bookmark, Calendar, ChevronRight, CreditCard, Crown, Eye, Moon, Receipt, Sparkles, Sun, Sunrise } from 'lucide-react'
 import { JournalOverview } from '@/features/journal/JournalOverview'
 import { listPayments, subscriptionSummary } from '@/features/member/account'
-import { ManageSubscriptionButton, MarkAllReadButton, NewContentProvider, OverviewTabs, TodayHero } from '@/features/member/dashboard/Overview.client'
+import { ManageSubscriptionButton, MarkAllReadButton, NewContentProvider, OverviewOnly, OverviewTabs, TodayHero } from '@/features/member/dashboard/Overview.client'
 import { DASHBOARD_MESSAGE_PREFIXES } from '@/features/member/dashboard/messages'
 import { readingDto } from '@/features/member/readings'
 import { DangerZone, AccountSettings, EmailPreferences } from '@/features/member/settings/Settings.client'
@@ -298,6 +298,7 @@ async function Dashboard(props: Props) {
 
           {tab === 'overview' ? (
             <>
+              <OverviewOnly>
               {/* Bento: today's card (hero), plan, astro profile, quick stats. */}
               <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 xl:grid-cols-3">
                 <div className="md:col-span-2 xl:row-span-2">
@@ -391,6 +392,7 @@ async function Dashboard(props: Props) {
               <Suspense fallback={<SkeletonBlock className="h-72 rounded-3xl" />}>
                 <JournalOverview locale={locale} userId={user._id} />
               </Suspense>
+              </OverviewOnly>
 
               <OverviewTabs
                 locale={locale}

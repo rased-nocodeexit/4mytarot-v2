@@ -290,7 +290,8 @@ export function TodayHero({ locale, week, children }: { locale: Locale; week: We
 
 // ---- Feature tabs -------------------------------------------------------------------------
 
-export type FeatureTab = 'daily' | 'weekly' | 'monthly' | 'year' | 'astro' | 'stats'
+const FEATURE_TABS = ['daily', 'weekly', 'monthly', 'year', 'astro', 'stats'] as const
+export type FeatureTab = (typeof FEATURE_TABS)[number]
 const TAB_ICONS: Record<FeatureTab, typeof Sun> = {
   daily: Sun,
   weekly: CalendarRange,
@@ -305,6 +306,20 @@ const TAB_ICONS: Record<FeatureTab, typeof Sun> = {
  * arrow keys). The active tab follows the #hash, so the sidebar links and reloads land on
  * the right group.
  */
+/**
+ * The parts of the dashboard that belong to the overview only (bento, stats, journal). They
+ * are hidden while one feature section (#daily … #stats) is open, so the sidebar switches the
+ * content next to it instead of scrolling down the overview.
+ */
+export function OverviewOnly({ children }: { children: ReactNode }) {
+  const hash = useHash()
+  return (
+    <div hidden={(FEATURE_TABS as readonly string[]).includes(hash)} className="space-y-6 sm:space-y-8">
+      {children}
+    </div>
+  )
+}
+
 export function OverviewTabs({ locale, title, labels }: { locale: Locale; title: string; labels: Record<FeatureTab, string> }) {
   const state = useNew()
   const hash = useHash()
@@ -315,18 +330,17 @@ export function OverviewTabs({ locale, title, labels }: { locale: Locale; title:
   const fromTabs = useRef(false)
   const seen = useRef('')
 
-  // A jump from the sidebar (or a link with #section) brings the group into view.
+  // A section chosen in the sidebar (or a link with #section) is shown on its own: the
+  // overview above is hidden (OverviewOnly), so the view starts at the top of the page.
+  // Switching between the tabs of an open section keeps the scroll position.
   useEffect(() => {
-    if (!(hash in labels) || hash === seen.current) return
+    if (hash === seen.current) return
+    const wasSection = seen.current in labels
     seen.current = hash
-    if (fromTabs.current) {
-      fromTabs.current = false
-      return
-    }
-    section.current?.scrollIntoView({
-      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
-      block: 'start',
-    })
+    const viaTabs = fromTabs.current
+    fromTabs.current = false
+    if (!(hash in labels) || (viaTabs && wasSection)) return
+    window.scrollTo({ top: 0, behavior: 'auto' })
   }, [hash, labels])
 
   const select = (id: FeatureTab, focus = false) => {

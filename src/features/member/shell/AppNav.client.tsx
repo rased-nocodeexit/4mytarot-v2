@@ -37,9 +37,9 @@ import {
 } from 'lucide-react'
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
-import { useState, type ReactNode } from 'react'
+import { useState, type MouseEvent, type ReactNode } from 'react'
 import { cn } from '@/ui/cn'
-import { useHash } from './hash.client'
+import { announceSection, useHash } from './hash.client'
 
 export type AppNavIcon =
   | 'overview'
@@ -126,7 +126,9 @@ function useNavState() {
     const h = split(item.href)
     return Boolean(h.hash) && pathname === h.path && !tab
   }
-  return { current, plainAnchor }
+  /** The dashboard root while one of its sections is open: the link only closes the section. */
+  const closesSection = (item: AppNavItem) => Boolean(item.exact) && !item.external && pathname === split(item.href).path && !tab && hash !== ''
+  return { current, plainAnchor, closesSection }
 }
 
 /** Overline label of a nav group. */
@@ -156,7 +158,7 @@ export function AppNav({
   /** Sign-out form at the bottom. */
   footer?: ReactNode
 }) {
-  const { current, plainAnchor } = useNavState()
+  const { current, plainAnchor, closesSection } = useNavState()
   const [open, setOpen] = useState(false)
   const pathname = usePathname()
   // Close the sheet on navigation: adjust state while rendering instead of in an effect.
@@ -172,7 +174,14 @@ export function AppNav({
       href: item.href,
       className: cn(className, state === 'page' && 'is-active', state === 'location' && 'is-section'),
       'aria-current': state,
-      onClick,
+      onClick: closesSection(item)
+        ? (event: MouseEvent) => {
+            event.preventDefault()
+            announceSection('')
+            window.scrollTo({ top: 0, behavior: 'auto' })
+            onClick?.()
+          }
+        : onClick,
     }
     return item.external || plainAnchor(item) ? <a {...props}>{children}</a> : <Link {...props}>{children}</Link>
   }
