@@ -9,11 +9,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { Suspense } from 'react'
+import { Fragment, Suspense } from 'react'
 import { AlertTriangle, ArrowUpRight, Bookmark, Calendar, ChevronRight, CreditCard, Crown, Eye, Moon, Receipt, Sparkles, Sun, Sunrise } from 'lucide-react'
 import { JournalOverview } from '@/features/journal/JournalOverview'
 import { listPayments, subscriptionSummary } from '@/features/member/account'
-import { ManageSubscriptionButton, MarkAllReadButton, NewContentProvider, OverviewOnly, OverviewTabs, TodayHero } from '@/features/member/dashboard/Overview.client'
+import { ManageSubscriptionButton, MarkAllReadButton, NewContentProvider, OverviewOnly, OverviewTabs, SectionShortcuts, TodayHero } from '@/features/member/dashboard/Overview.client'
 import { DASHBOARD_MESSAGE_PREFIXES } from '@/features/member/dashboard/messages'
 import { readingDto } from '@/features/member/readings'
 import { DangerZone, AccountSettings, EmailPreferences } from '@/features/member/settings/Settings.client'
@@ -254,18 +254,29 @@ async function Dashboard(props: Props) {
       </div>
     )
 
+  // With a feature section open (#daily …) the overview header steps aside as well.
+  const HeaderFrame = tab === 'overview' ? OverviewOnly : Fragment
+  const featureLabels = {
+    daily: t('premium.features.daily'),
+    weekly: t('premium.features.weekly'),
+    monthly: t('premium.features.monthly'),
+    year: t('annualReading.title'),
+    astro: t('astroChart.title'),
+    stats: t('dashboard.statistics.title'),
+  }
   return (
     <I18nProvider locale={locale} messages={messages}>
       <NewContentProvider>
         <div className="space-y-6 sm:space-y-8">
           {/* Dashboard header: date, greeting with the name, account + plan, quick actions. */}
+          <HeaderFrame>
           <header className="relative pt-1">
             <div className="flex flex-col gap-6 xl:flex-row xl:items-end xl:justify-between">
               <div className="min-w-0">
                 <p className="inline-flex items-center gap-2 rounded-full bg-surface-raised/80 px-3.5 py-1.5 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-accent shadow-[var(--shadow-card)] ring-1 ring-line backdrop-blur before:size-1.5 before:shrink-0 before:rounded-full before:bg-highlight">
                   <time dateTime={zurichNow.toISOString().slice(0, 10)}>{today}</time>
                 </p>
-                <h1 className="mt-5 hyphens-auto text-[2.3rem] font-[450] leading-[1.04] tracking-[-0.02em] text-ink sm:text-[3rem]">
+                <h1 className="mt-4 hyphens-auto text-[2rem] font-[450] leading-[1.04] tracking-[-0.02em] text-ink sm:text-[3rem]">
                   {firstName ? (
                     <>
                       {greeting}, <span className="lumen-gradient-text">{firstName}</span>
@@ -282,7 +293,7 @@ async function Dashboard(props: Props) {
                   <PlanBadge label={currentPlan} premium={hasRealSubscription || summary.unusedPurchases.length > 0} />
                 </div>
               </div>
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2 max-sm:[&>a]:flex-1 max-sm:[&>a]:justify-center">
                 <MarkAllReadButton />
                 <ButtonLink href={href(locale, { key: 'myReadings' })} variant="secondary" className="h-11">
                   <Bookmark className="size-4 text-accent" aria-hidden />
@@ -295,10 +306,12 @@ async function Dashboard(props: Props) {
               </div>
             </div>
           </header>
+          </HeaderFrame>
 
           {tab === 'overview' ? (
             <>
               <OverviewOnly>
+              <SectionShortcuts title={t('dashboard.astrologySection')} labels={featureLabels} />
               {/* Bento: today's card (hero), plan, astro profile, quick stats. */}
               <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 xl:grid-cols-3">
                 <div className="md:col-span-2 xl:row-span-2">
@@ -397,14 +410,8 @@ async function Dashboard(props: Props) {
               <OverviewTabs
                 locale={locale}
                 title={t('dashboard.astrologySection')}
-                labels={{
-                  daily: t('premium.features.daily'),
-                  weekly: t('premium.features.weekly'),
-                  monthly: t('premium.features.monthly'),
-                  year: t('annualReading.title'),
-                  astro: t('astroChart.title'),
-                  stats: t('dashboard.statistics.title'),
-                }}
+                labels={featureLabels}
+                backLabel={t('dashboard.overview')}
               />
             </>
           ) : null}

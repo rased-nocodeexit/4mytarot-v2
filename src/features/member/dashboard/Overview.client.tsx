@@ -14,6 +14,7 @@ import {
   CalendarDays,
   CalendarRange,
   CheckCheck,
+  ChevronLeft,
   ExternalLink,
   Loader2,
   Lock,
@@ -320,11 +321,53 @@ export function OverviewOnly({ children }: { children: ReactNode }) {
   )
 }
 
-export function OverviewTabs({ locale, title, labels }: { locale: Locale; title: string; labels: Record<FeatureTab, string> }) {
+/**
+ * Phone / tablet home of the dashboard: the six personal features as app tiles. A tile opens
+ * its section as its own screen (the same #section the sidebar uses on desktop).
+ */
+export function SectionShortcuts({ title, labels }: { title: string; labels: Record<FeatureTab, string> }) {
+  return (
+    <nav aria-label={title} className="lg:hidden">
+      <p className="mb-3 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-ink-muted">{title}</p>
+      <ul className="grid grid-cols-3 gap-2.5">
+        {FEATURE_TABS.map((id) => {
+          const Icon = TAB_ICONS[id]
+          return (
+            <li key={id}>
+              <a
+                href={`#${id}`}
+                className="flex h-full min-h-[5.75rem] flex-col items-center justify-center gap-2 rounded-3xl bg-surface-raised px-2 py-3 text-center text-[0.78rem] font-semibold leading-tight text-ink no-underline shadow-[var(--shadow-card)] ring-1 ring-line transition active:scale-[0.97] motion-reduce:transition-none"
+              >
+                <span className="grid size-10 place-items-center rounded-2xl bg-accent-soft text-accent ring-1 ring-accent/15">
+                  <Icon className="size-5" strokeWidth={1.7} aria-hidden />
+                </span>
+                <span className="line-clamp-2 hyphens-auto">{labels[id]}</span>
+              </a>
+            </li>
+          )
+        })}
+      </ul>
+    </nav>
+  )
+}
+
+export function OverviewTabs({
+  locale,
+  title,
+  labels,
+  backLabel,
+}: {
+  locale: Locale
+  title: string
+  labels: Record<FeatureTab, string>
+  /** Label of the phone "back to the overview" button of an open section. */
+  backLabel: string
+}) {
   const state = useNew()
   const hash = useHash()
   const ids = Object.keys(labels) as FeatureTab[]
-  const active: FeatureTab = (ids as string[]).includes(hash) ? (hash as FeatureTab) : 'daily'
+  const focused = (ids as string[]).includes(hash)
+  const active: FeatureTab = focused ? (hash as FeatureTab) : 'daily'
   const section = useRef<HTMLElement>(null)
   const tabs = useRef<Partial<Record<FeatureTab, HTMLButtonElement | null>>>({})
   const fromTabs = useRef(false)
@@ -410,9 +453,24 @@ export function OverviewTabs({ locale, title, labels }: { locale: Locale; title:
   }
 
   return (
-    <section ref={section} aria-labelledby="astrology-section" className="scroll-mt-24 space-y-5">
+    // Phones: the features open from the tiles (SectionShortcuts) as their own screen, so the
+    // group is not repeated under the overview there.
+    <section ref={section} aria-labelledby="astrology-section" className={cn('scroll-mt-24 space-y-5', !focused && 'max-lg:hidden')}>
       <div className="flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between">
         <div>
+          {focused ? (
+            <button
+              type="button"
+              onClick={() => {
+                announceSection('')
+                window.scrollTo({ top: 0, behavior: 'auto' })
+              }}
+              className="-ml-1 mb-4 flex h-10 items-center gap-1 rounded-full bg-surface-raised pl-2 pr-4 text-sm font-semibold text-ink shadow-[var(--shadow-card)] ring-1 ring-line lg:hidden"
+            >
+              <ChevronLeft className="size-4" aria-hidden />
+              {backLabel}
+            </button>
+          ) : null}
           <p className="mb-2 inline-flex items-center gap-2 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-accent before:size-1.5 before:rounded-full before:bg-highlight">
             {labels[active]}
           </p>

@@ -216,7 +216,10 @@ export function AppNav({
 
   const primaryItems = primary.map((id) => groups.flatMap((g) => g.items).find((i) => i.id === id)).filter((i): i is AppNavItem => Boolean(i))
   const tab =
-    'group/tab flex min-h-14 flex-col items-center justify-center gap-1 px-1 py-1.5 text-[0.68rem] leading-tight text-ink-muted no-underline transition-colors hover:text-ink'
+    'group/tab flex min-h-[3.75rem] flex-col items-center justify-center gap-0.5 px-1 py-1.5 text-[0.66rem] font-medium leading-tight text-ink-muted no-underline transition-colors hover:text-ink'
+  /** Icon capsule of a tab: filled with the accent while its page is open (app tab bar). */
+  const tabIcon =
+    'grid h-8 w-14 place-items-center rounded-full transition-colors duration-200 group-[.is-active]/tab:bg-accent-soft group-[.is-active]/tab:text-accent group-data-[state=open]/tab:bg-accent-soft group-data-[state=open]/tab:text-accent'
 
   return (
     <>
@@ -234,8 +237,8 @@ export function AppNav({
 
       {/* Phone / tablet: floating tab bar + bottom sheet */}
       <Dialog.Root open={open} onOpenChange={setOpen}>
-        <nav aria-label={label} className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface-raised pb-[env(safe-area-inset-bottom)] lg:hidden">
-          <div className="mx-auto max-w-lg px-2">
+        <nav aria-label={label} className="fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] lg:hidden">
+          <div className="mx-auto max-w-lg rounded-[1.75rem] bg-surface-raised/90 px-1.5 shadow-[var(--shadow-float)] ring-1 ring-line backdrop-blur-xl">
             <ul className="flex">
               {primaryItems.map((item) => {
                 const Icon = ICONS[item.icon]
@@ -243,9 +246,11 @@ export function AppNav({
                   <li key={item.id} className="min-w-0 flex-1">
                     {linkFor(
                       item,
-                      cn(tab, '[&.is-active]:font-medium [&.is-active]:text-ink'),
+                      cn(tab, '[&.is-active]:font-semibold [&.is-active]:text-ink'),
                       <>
-                        <Icon className="size-5" strokeWidth={1.6} aria-hidden />
+                        <span className={tabIcon}>
+                          <Icon className="size-5" strokeWidth={1.7} aria-hidden />
+                        </span>
                         <span className="w-full truncate text-center">{item.label}</span>
                       </>,
                     )}
@@ -254,7 +259,9 @@ export function AppNav({
               })}
               <li className="min-w-0 flex-1">
                 <Dialog.Trigger className={cn(tab, 'w-full data-[state=open]:text-ink')}>
-                  <LayoutGrid className="size-5" strokeWidth={1.6} aria-hidden />
+                  <span className={tabIcon}>
+                    <LayoutGrid className="size-5" strokeWidth={1.7} aria-hidden />
+                  </span>
                   <span className="w-full truncate text-center">{moreLabel}</span>
                 </Dialog.Trigger>
               </li>
