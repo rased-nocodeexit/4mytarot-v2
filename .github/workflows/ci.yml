@@ -18,9 +18,9 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npm run test
-      - run: npm run build
-        env:
-          SITE_ENV: ci
+      # No `next build` here: the pages are generated from the production database (Cache
+      # Components refuses an empty generateStaticParams), so a build only works on the
+      # server. The deploy below builds there and keeps the old release if that fails.
 
   # Runs only when every check above passed, and only for pushes to main: the code is sent
   # to the server, built there (the pages come from the production database) and switched
