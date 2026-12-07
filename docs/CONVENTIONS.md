@@ -67,6 +67,7 @@ MongoDB. **Goal: SEO first, every v1 feature kept (even tiny ones), new modern d
   | zodiacComparison, chineseZodiacComparison, combinedCompatibility | `zodiac-comparison/`, `chinese-zodiac-comparison/`, `compatibility-analysis/` | |
   | tarotOnline, tarotFree, whyUs | `tarot-reading-online/`, `free-tarot-reading-online/`, `why-4mytarot/` | |
   | yesNo, yearCard, rauhnaechte (de only) | `yes-no-tarot/`, `tarot-year-card/`, `rauhnaechte/` | |
+  | birthCard, loveTarot | `tarot-birth-card/`, `love-tarot/` | /de/tarot-geburtskarte/, /de/liebestarot/ |
   | partner (public signup) | `partner/` | /de/partner/ |
 
   Every page validates `lang` with `isLocale()` and dynamic params against known keys (`notFound()`

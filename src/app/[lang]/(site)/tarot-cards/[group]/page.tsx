@@ -17,6 +17,7 @@ import { GROUP_PAGE_LABELS, TAROT_GROUP_COPY, TAROT_GROUP_NAMES } from '@core/da
 import { TAROT_GROUPS, TAROT_GROUP_SLUGS, cardIdsOfGroup, groupFromSlug, type TarotGroup } from '@core/data/tarotGroups'
 import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { YEAR_CARD_LINK } from '@core/data/yearCardContent'
+import { BIRTH_CARD_COPY } from '@core/data/birthCardContent'
 import { CARD_CONTEXTS, CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { articleLink, getCardLinkIndex, loadCards } from '@/features/cards/server'
 import { firstVariant } from '@/features/tarot-content/copy'
@@ -89,7 +90,12 @@ export default async function TarotGroupPage(props: Props) {
     ...TAROT_GROUPS.filter((g) => g !== group).map((g) => ({ href: href(locale, { key: 'tarotGroup', group: g }), title: names[g], cardId: GROUP_CARD[g] })),
     { href: href(locale, { key: 'guideCards' }), title: L.allCardArticles, cardId: 6 },
     { href: href(locale, { key: 'yesNo' }), title: yn.heading, cardId: 11 },
-    ...(group === 'major' ? [{ href: href(locale, { key: 'yearCard' }), title: YEAR_CARD_LINK[locale], cardId: 10 }] : []),
+    ...(group === 'major'
+      ? [
+          { href: href(locale, { key: 'yearCard' }), title: YEAR_CARD_LINK[locale], cardId: 10 },
+          { href: href(locale, { key: 'birthCard' }), title: BIRTH_CARD_COPY[locale].linkLabel, cardId: 17 },
+        ]
+      : []),
   ]
 
   return (

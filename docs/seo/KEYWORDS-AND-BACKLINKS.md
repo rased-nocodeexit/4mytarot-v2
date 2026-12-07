@@ -51,10 +51,10 @@ Observed in Google autocomplete on 2026-11-04 (`hl=de`, mostly `gl=ch`). **Volum
 | welche sternzeichen passen zusammen | Question | `/de/sternzeichen-vergleich/` | Title done, not deployed | P1 |
 | mondzeichen, mondzeichen berechnen | Informational | `/de/mondzeichen/` | Explains what a calculation needs; no calculator | P2 |
 | jahreshoroskop 2027 + sign | Informational | `/de/horoskope/2027/` (new) | Not built: needs an ephemeris check | P1 |
-| tarot geburtskarte berechnen, lebenskarte tarot | Tool | `/de/tarot-geburtskarte/` (new) | Not built | P1 |
+| tarot geburtskarte berechnen, lebenskarte tarot | Tool | `/de/tarot-geburtskarte/` (new) | Built, not deployed | P1 |
 | legesysteme tarot, keltisches kreuz tarot, tarot 3 karten | Tool + guide | `/de/legesysteme/` (new) | Not built | P1 |
 | mondkalender 2027 schweiz, vollmond 2027 schweiz | Reference | `/de/mondkalender/2027/` (new) | Not built | P2 |
-| liebestarot, tarot liebt er mich | Tool | Love spread pages (new) | Not built; sensitive topic | P2 |
+| liebestarot, tarot liebe single, tarot liebe ja nein | Tool | `/de/liebestarot/` (new) | Built, not deployed; framed as reflection, no predictions | P2 |
 
 To avoid cannibalization, each page keeps one intent: home `/de/` = free reading; `/de/tarot-legen-online/` = how online tarot works; `/de/tarot-legen-online-kostenlos/` = what is free versus Premium. The other five languages now follow the same split.
 

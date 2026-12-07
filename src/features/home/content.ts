@@ -26,6 +26,8 @@ export type ToolKey =
   | 'dailyCard'
   | 'yesNo'
   | 'yearCard'
+  | 'birthCard'
+  | 'loveTarot'
   | 'rauhnaechte'
   | 'horoscopes'
   | 'zodiac'
@@ -52,6 +54,8 @@ export const TOOLS: Record<Locale, ToolTexts> = {
       dailyCard: 'Deine Karte für heute als Impuls für den Tag.',
       yesNo: 'Eine klare Tendenz zu deiner Ja-Nein-Frage.',
       yearCard: 'Berechne deine Jahreskarte aus deinem Geburtstag.',
+      birthCard: 'Persönlichkeits- und Seelenkarte aus deinem Geburtsdatum berechnen.',
+      loveTarot: 'Eine oder drei Karten zu Liebe und Beziehung ziehen.',
       rauhnaechte: 'Zwölf Nächte zwischen den Jahren – zu jeder Nacht eine Karte und eine Frage.',
       horoscopes: 'Tages-, Wochen- und Lebensbereich-Horoskope für alle zwölf Sternzeichen.',
       zodiac: 'Eigenschaften, Elemente und Verbindungen der zwölf Sternzeichen.',
@@ -70,6 +74,8 @@ export const TOOLS: Record<Locale, ToolTexts> = {
       dailyCard: 'Your card for today as an impulse for the day.',
       yesNo: 'A clear tendency for your yes-or-no question.',
       yearCard: 'Calculate your year card from your birthday.',
+      birthCard: 'Work out your personality and soul card from your date of birth.',
+      loveTarot: 'Draw one or three cards about love and relationships.',
       rauhnaechte: 'Twelve nights between the years – one card and one question for each night.',
       horoscopes: 'Daily, weekly and life-area horoscopes for all twelve signs.',
       zodiac: 'Traits, elements and connections of the twelve zodiac signs.',
@@ -88,6 +94,8 @@ export const TOOLS: Record<Locale, ToolTexts> = {
       dailyCard: 'Tu carta de hoy como impulso para el día.',
       yesNo: 'Una tendencia clara para tu pregunta de sí o no.',
       yearCard: 'Calcula tu carta del año a partir de tu cumpleaños.',
+      birthCard: 'Calcula tu carta de personalidad y tu carta del alma con tu fecha de nacimiento.',
+      loveTarot: 'Saca una o tres cartas sobre el amor y la pareja.',
       rauhnaechte: 'Doce noches entre años: una carta y una pregunta para cada noche.',
       horoscopes: 'Horóscopos diarios, semanales y por área de vida para los doce signos.',
       zodiac: 'Rasgos, elementos y conexiones de los doce signos del zodiaco.',
@@ -106,6 +114,8 @@ export const TOOLS: Record<Locale, ToolTexts> = {
       dailyCard: 'La tua carta di oggi come spunto per la giornata.',
       yesNo: 'Una tendenza chiara per la tua domanda sì o no.',
       yearCard: 'Calcola la tua carta dell’anno dal tuo compleanno.',
+      birthCard: 'Calcola la carta della personalità e la carta dell’anima dalla data di nascita.',
+      loveTarot: 'Estrai una o tre carte su amore e relazione.',
       rauhnaechte: 'Dodici notti tra un anno e l’altro: una carta e una domanda per ogni notte.',
       horoscopes: 'Oroscopi del giorno, della settimana e per ambito di vita per i dodici segni.',
       zodiac: 'Caratteristiche, elementi e legami dei dodici segni zodiacali.',
@@ -124,6 +134,8 @@ export const TOOLS: Record<Locale, ToolTexts> = {
       dailyCard: 'Ta carte du jour comme impulsion pour la journée.',
       yesNo: 'Une tendance claire pour ta question oui ou non.',
       yearCard: 'Calcule ta carte de l’année à partir de ton anniversaire.',
+      birthCard: 'Calcule ta carte de personnalité et ta carte de l’âme avec ta date de naissance.',
+      loveTarot: 'Tire une ou trois cartes sur l’amour et le couple.',
       rauhnaechte: 'Douze nuits entre les années – une carte et une question pour chaque nuit.',
       horoscopes: 'Horoscopes du jour, de la semaine et par domaine de vie pour les douze signes.',
       zodiac: 'Traits, éléments et liens des douze signes du zodiaque.',
@@ -142,6 +154,8 @@ export const TOOLS: Record<Locale, ToolTexts> = {
       dailyCard: 'Gün için bir ilham olarak bugünün kartı.',
       yesNo: 'Evet-hayır sorun için net bir eğilim.',
       yearCard: 'Doğum gününden yıl kartını hesapla.',
+      birthCard: 'Doğum tarihinden kişilik ve ruh kartını hesapla.',
+      loveTarot: 'Aşk ve ilişki için bir ya da üç kart çek.',
       rauhnaechte: 'Yıllar arasındaki on iki gece – her gece için bir kart ve bir soru.',
       horoscopes: 'On iki burç için günlük, haftalık ve yaşam alanı yorumları.',
       zodiac: 'On iki burcun özellikleri, elementleri ve bağlantıları.',

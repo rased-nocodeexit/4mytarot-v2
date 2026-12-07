@@ -1,11 +1,13 @@
 import {
   BookOpen,
+  Cake,
   Calendar,
   Compass,
   Crown,
   Gift,
   Globe2,
   Handshake,
+  Heart,
   HelpCircle,
   Images,
   Info,
@@ -53,6 +55,8 @@ const ICONS: Record<NavIcon, LucideIcon> = {
   info: Info,
   mail: Mail,
   handshake: Handshake,
+  heart: Heart,
+  cake: Cake,
 }
 
 /** Small rounded tile with the link's icon or zodiac glyph (decorative). */

@@ -71,6 +71,13 @@ export async function currentYearCardYear(): Promise<number> {
   return defaultYearCardYear(zurichToday())
 }
 
+/** The current year in Zurich: the latest birth year the birth-card calculator offers. */
+export async function currentZurichYear(): Promise<number> {
+  'use cache'
+  cacheLife('hours')
+  return zurichToday().getFullYear()
+}
+
 /** The Rauhnächte season running or coming up (2026 for 2026/27). */
 export async function currentRauhnachtSeason(): Promise<number> {
   'use cache'

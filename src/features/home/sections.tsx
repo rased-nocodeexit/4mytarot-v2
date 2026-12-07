@@ -10,6 +10,7 @@ import { ArrowRight } from 'lucide-react'
 import type { Translator } from '@/i18n/server'
 import type { Locale } from '@/routes/locales'
 import { href, hrefOrNull } from '@/routes/registry'
+import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
 import { cn } from '@/ui/cn'
 import { CtaPanel } from '@/ui/page'
 import { ButtonLink } from '@/ui/primitives'
@@ -38,6 +39,8 @@ const TOOL_CARDS: Record<ToolKey, number> = {
   dailyCard: 19,
   yesNo: 11,
   yearCard: 10,
+  birthCard: 17,
+  loveTarot: 6,
   rauhnaechte: 14,
   horoscopes: 18,
   zodiac: 21,
@@ -52,6 +55,8 @@ export function ToolHub({ t, locale }: SectionProps) {
     { key: 'dailyCard', href: href(locale, { key: 'dailyCard' }), title: t('nav.dailyCard') },
     { key: 'yesNo', href: href(locale, { key: 'yesNo' }), title: t('nav.yesNo') },
     { key: 'yearCard', href: href(locale, { key: 'yearCard' }), title: t('nav.yearCard') },
+    { key: 'birthCard', href: href(locale, { key: 'birthCard' }), title: NEW_PAGE_LABELS[locale].birthCard },
+    { key: 'loveTarot', href: href(locale, { key: 'loveTarot' }), title: NEW_PAGE_LABELS[locale].loveTarot },
     { key: 'horoscopes', href: href(locale, { key: 'horoscopesOverview' }), title: t('nav.astrology.horoscopesOverview') },
     { key: 'zodiac', href: href(locale, { key: 'westernSigns' }), title: t('nav.astrology.allZodiacSigns') },
     { key: 'lexicon', href: href(locale, { key: 'lexicon' }), title: t('nav.lexicon') },

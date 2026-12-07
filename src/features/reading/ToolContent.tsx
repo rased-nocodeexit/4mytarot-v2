@@ -10,6 +10,7 @@ import { getTranslator } from '@/i18n/server'
 import type { Locale } from '@/routes/locales'
 import { href, hrefOrNull, type Route } from '@/routes/registry'
 import { readLongform } from '@/server/markdown'
+import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
 import { cn } from '@/ui/cn'
 import { CardArt, CtaPanel, PageSection, h2Class, liftClass, panelClass } from '@/ui/page'
 import { ButtonLink, Prose } from '@/ui/primitives'
@@ -118,7 +119,7 @@ export async function ToolExplainer({ locale, page }: { locale: Locale; page: st
   )
 }
 
-type ToolKey = 'reading' | 'dailyCard' | 'firstCard' | 'yesNo' | 'yearCard' | 'gallery' | 'lexicon' | 'guide'
+type ToolKey = 'reading' | 'dailyCard' | 'firstCard' | 'yesNo' | 'yearCard' | 'birthCard' | 'loveTarot' | 'gallery' | 'lexicon' | 'guide'
 
 /** The Major Arcana card that stands for each tool (same choice as the home tool list). */
 const TOOL_CARDS: Record<ToolKey, number> = {
@@ -127,6 +128,8 @@ const TOOL_CARDS: Record<ToolKey, number> = {
   firstCard: 0,
   yesNo: 11,
   yearCard: 10,
+  birthCard: 17,
+  loveTarot: 6,
   gallery: 21,
   lexicon: 5,
   guide: 9,
@@ -141,6 +144,8 @@ export async function ToolLinks({ locale, exclude, title }: { locale: Locale; ex
     firstCard: withoutBrand(FIRST_CARD_META[locale].title),
     yesNo: t('nav.yesNo'),
     yearCard: t('nav.yearCard'),
+    birthCard: NEW_PAGE_LABELS[locale].birthCard,
+    loveTarot: NEW_PAGE_LABELS[locale].loveTarot,
     gallery: t('nav.gallery'),
     lexicon: t('nav.lexicon'),
     guide: t('nav.guide'),

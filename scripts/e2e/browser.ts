@@ -50,6 +50,8 @@ const PUBLIC: Record<string, string[]> = {
     '/de/tageskarte/',
     '/de/ja-nein-tarot/',
     '/de/tarot-jahreskarte/',
+    '/de/tarot-geburtskarte/',
+    '/de/liebestarot/',
     '/de/rauhnaechte/',
     '/de/lexikon/',
     '/de/lexikon/der-narr-tarot-lexikon/',

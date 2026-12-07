@@ -44,8 +44,11 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     expect(failures).toEqual([])
   })
 
-  /** Pages v2 adds (competitor analysis 2026-12): the only enumerated URLs v1 did not have. */
-  const V2_ONLY_KEYS = new Set(['moonCalendar', 'moonCalendarMonth', 'retrogradePlanets', 'retrogradesYear', 'ascendantCalculator', 'tarotSpreads', 'spread'])
+  /** Pages v2 adds (competitor analysis 2026-12, keyword gaps 2026-11): the only enumerated URLs v1 did not have. */
+  const V2_ONLY_KEYS = new Set([
+    'moonCalendar', 'moonCalendarMonth', 'retrogradePlanets', 'retrogradesYear', 'ascendantCalculator', 'tarotSpreads', 'spread',
+    'birthCard', 'loveTarot',
+  ])
 
   it('enumerates exactly the v1 public URLs that do not depend on DB slugs (plus the new v2 pages)', () => {
     const expected = new Set(
@@ -159,6 +162,31 @@ describe('internal paths and alternates', () => {
     expect(
       alternates({ key: 'lexiconEntry', slug: 'x' }, { de: 'der-narr-tarot-lexikon', en: 'the-fool-tarot-lexicon' }),
     ).toHaveLength(2)
+  })
+})
+
+describe('birth card and love tarot (new in v2)', () => {
+  const SLUGS = {
+    birthCard: { de: 'tarot-geburtskarte', en: 'tarot-birth-card', es: 'carta-de-nacimiento-tarot', it: 'carta-di-nascita-tarocchi', fr: 'carte-de-naissance-tarot', tr: 'tarot-dogum-karti' },
+    loveTarot: { de: 'liebestarot', en: 'love-tarot', es: 'tarot-del-amor', it: 'tarocchi-amore', fr: 'tarot-amour', tr: 'ask-tarotu' },
+  } as const
+
+  it('resolves the localised slugs in all six languages and rewrites to the English folders', () => {
+    for (const key of ['birthCard', 'loveTarot'] as const) {
+      for (const locale of LOCALES) {
+        const url = `/${locale}/${SLUGS[key][locale]}/`
+        expect(href(locale, { key })).toBe(url)
+        expect(resolvePath(url)).toEqual({ kind: 'route', locale, route: { key } })
+        expect(internalPath(locale, { key })).toBe(`/${locale}/${SLUGS[key].en}/`)
+        expect(enumerateStaticRoutes(locale)).toContainEqual({ key })
+      }
+      expect(alternates({ key })).toHaveLength(6)
+    }
+  })
+
+  it('does not answer a slug of another language', () => {
+    expect(resolvePath('/en/liebestarot/').kind).toBe('not-found')
+    expect(resolvePath('/de/love-tarot/').kind).toBe('not-found')
   })
 })
 

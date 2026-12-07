@@ -181,6 +181,8 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         route({ key: 'firstCard' }, l.firstCard),
         route({ key: 'yesNo' }, l.yesNo),
         route({ key: 'yearCard' }, l.yearCard),
+        route({ key: 'birthCard' }, NEW_PAGE_LABELS[locale].birthCard),
+        route({ key: 'loveTarot' }, NEW_PAGE_LABELS[locale].loveTarot),
         ...optional({ key: 'rauhnaechte' }, 'Rauhnächte'),
         route({ key: 'tarotSpreads' }, NEW_PAGE_LABELS[locale].spreads),
         ...SPREADS.map((s) => route({ key: 'spread', spread: s }, t(`reading.layout.${s}`))),

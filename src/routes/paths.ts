@@ -60,6 +60,9 @@ export const ROUTE_PATHS = {
     yesNo: 'ja-nein-tarot',
 
     yearCard: 'tarot-jahreskarte',
+    // New in v2 (keyword gaps 2026-11): birth card calculator and love tarot.
+    birthCard: 'tarot-geburtskarte',
+    loveTarot: 'liebestarot',
     tarotSuits: 'tarotkarten',
     siteMap: 'seitenuebersicht',
   },
@@ -113,6 +116,8 @@ export const ROUTE_PATHS = {
     yesNo: 'yes-no-tarot',
 
     yearCard: 'tarot-year-card',
+    birthCard: 'tarot-birth-card',
+    loveTarot: 'love-tarot',
     tarotSuits: 'tarot-cards',
     siteMap: 'site-map',
   },
@@ -166,6 +171,8 @@ export const ROUTE_PATHS = {
     yesNo: 'tarot-si-o-no',
 
     yearCard: 'carta-del-ano-tarot',
+    birthCard: 'carta-de-nacimiento-tarot',
+    loveTarot: 'tarot-del-amor',
     tarotSuits: 'cartas-tarot',
     siteMap: 'mapa-del-sitio',
   },
@@ -219,6 +226,8 @@ export const ROUTE_PATHS = {
     yesNo: 'tarocchi-si-o-no',
 
     yearCard: 'carta-dell-anno-tarocchi',
+    birthCard: 'carta-di-nascita-tarocchi',
+    loveTarot: 'tarocchi-amore',
     tarotSuits: 'carte-tarocchi',
     siteMap: 'mappa-del-sito',
   },
@@ -272,6 +281,8 @@ export const ROUTE_PATHS = {
     yesNo: 'tarot-oui-non',
 
     yearCard: 'carte-de-l-annee-tarot',
+    birthCard: 'carte-de-naissance-tarot',
+    loveTarot: 'tarot-amour',
     tarotSuits: 'cartes-tarot',
     siteMap: 'plan-du-site',
   },
@@ -325,6 +336,8 @@ export const ROUTE_PATHS = {
     yesNo: 'evet-hayir-tarot',
 
     yearCard: 'tarot-yil-karti',
+    birthCard: 'tarot-dogum-karti',
+    loveTarot: 'ask-tarotu',
     tarotSuits: 'tarot-kartlari',
     siteMap: 'site-haritasi',
   },
