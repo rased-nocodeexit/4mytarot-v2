@@ -48,7 +48,9 @@ export const STRIPE_PLANS: Record<PlanType, StripePlan> = {
     price: 9.9,
   },
   yearly: {
-    priceId: 'price_1UBHBPPPgZkPKQSHDNM20bXJ', // EUR 74.90 recurring
+    // EUR 74.90 billed once a year. v1 used price_1UBHBPPPgZkPKQSHDNM20bXJ, which is set up
+    // in Stripe as EUR 74.90 every MONTH (no subscription was ever created on it).
+    priceId: 'price_1Swft2PPgZkPKQSHUDIfXwxJ',
     productId: 'prod_TuUsYl2WFwoAlf',
     mode: 'subscription',
     price: 74.9,
