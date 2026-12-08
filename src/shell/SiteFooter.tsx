@@ -59,8 +59,7 @@ export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkV
             ) : null}
             {/* Accepted payment methods, under the social profiles. */}
             <div className="mt-7">
-              {/* Same size as the tagline above. */}
-              <p className="text-[0.98rem] leading-relaxed text-ink-muted">{nav.labels.payments}</p>
+              <p className="text-[0.88rem] leading-relaxed text-ink-muted">{nav.labels.payments}</p>
               <PaymentMarks label={nav.labels.payments} className="mt-3" />
             </div>
           </div>
