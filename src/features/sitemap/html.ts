@@ -6,6 +6,7 @@
 import { TAROT_GROUP_NAMES } from '@core/data/tarotGroupContent'
 import { getLifeAreaName } from '@core/data/lifeAreaHoroscopeTexts'
 import { CARD_CONTEXTS, CARD_LINK_LABELS, CONTEXT_LABELS, type CardContext } from '@core/utils/cardLinks'
+import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { CHINESE_SIGNS, LIFE_AREAS, WESTERN_SIGNS } from '@/routes/astro'
 import { SPREADS, calendarYears } from '@/routes/calendar'
 import { TAROT_GROUPS } from '@/routes/groups'
@@ -226,6 +227,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         route({ key: 'chineseSigns' }, t('nav.astrology.chineseSigns')),
         route({ key: 'moonSigns' }, t('nav.moonSigns')),
         route({ key: 'moonCalendar' }, NEW_PAGE_LABELS[locale].moonCalendar),
+        route({ key: 'fullMoon' }, moonYearCopy(locale).navFullMoon),
         route({ key: 'retrogradePlanets' }, NEW_PAGE_LABELS[locale].retrogrades),
         route({ key: 'ascendantCalculator' }, NEW_PAGE_LABELS[locale].ascendant),
         route({ key: 'zodiacComparison' }, t('nav.astrology.comparison')),
@@ -240,6 +242,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
       columns: 3,
       items: calendarYears().flatMap((year) => [
         route({ key: 'retrogradesYear', year }, `${NEW_PAGE_LABELS[locale].retrogrades} ${year}`),
+        route({ key: 'moonCalendarYear', year }, moonYearCopy(locale).yearLabel(year)),
         ...Array.from({ length: 12 }, (_, i) =>
           route(
             { key: 'moonCalendarMonth', year, month: i + 1 },

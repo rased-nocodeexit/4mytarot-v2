@@ -23,9 +23,9 @@ export const CALENDAR_YEAR_MAX = 2035
 export const isCalendarYear = (year: number) => Number.isInteger(year) && year >= CALENDAR_YEAR_MIN && year <= CALENDAR_YEAR_MAX
 
 /**
- * Every calendar year, for the XML sitemap: each month and retrograde-year page carries its own
- * computed data and all of them are linked (year lists, previous/next month), so a linked page
- * left out of the sitemap would only be an "indexable but not in the sitemap" gap.
+ * Every calendar year, for the route list and the HTML site map. The XML sitemap lists only the
+ * years around the current one (src/features/sitemap/policy.ts, inCalendarSitemapWindow): the
+ * others stay indexable and linked, but nobody searches for them yet (keyword research 2026-12).
  */
 export const calendarYears = (): number[] => Array.from({ length: CALENDAR_YEAR_MAX - CALENDAR_YEAR_MIN + 1 }, (_, i) => CALENDAR_YEAR_MIN + i)
 

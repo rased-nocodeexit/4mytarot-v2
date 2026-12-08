@@ -8,6 +8,7 @@ import {
   escapeXml,
   guideEntries,
   hreflangMap,
+  inCalendarSitemapWindow,
   isSitemapRoute,
   latestLastmod,
   sitemapIndexXml,
@@ -54,9 +55,24 @@ describe('static routes', () => {
     expect(astro.map((e) => e.loc)).toContain(abs('/de/horoskope/heute/widder/'))
     expect(main.map((e) => e.loc)).not.toContain(abs('/de/horoskope/heute/widder/'))
     // 12 signs × (profile + daily + weekly + 4 areas) + 12 Chinese signs, plus (new in v2) the moon
-    // calendar, retrograde and ascendant pages and, for each of the 12 calendar years (2024–2035), 12 months + 1 retrograde year — × 6 locales
-    expect(astro).toHaveLength((12 * 7 + 12 + 3 + 12 * 13) * 6)
+    // calendar, next full moon, retrograde and ascendant pages and, for each of the 12 calendar years
+    // (2024–2035), 12 months + 1 moon year + 1 retrograde year — × 6 locales
+    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14) * 6)
     expect(new Set(all).size).toBe(all.length)
+  })
+
+  it('keeps calendar pages of far years out of the XML sitemap (window: last year to three years ahead)', () => {
+    const windowed = Object.fromEntries(LOCALES.map((l) => [l, ROUTES[l].filter((r) => inCalendarSitemapWindow(r, 2026))])) as Record<Locale, Route[]>
+    const locs = staticRouteEntries(windowed, 'astro', abs, () => undefined).map((e) => e.loc)
+    for (const path of ['/de/mondkalender/2027/', '/de/mondkalender/januar-2025/', '/de/mondkalender/dezember-2029/', '/de/ruecklaeufige-planeten/2029/', '/de/vollmond/', '/de/mondkalender/']) {
+      expect(locs).toContain(abs(path))
+    }
+    for (const path of ['/de/mondkalender/2024/', '/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/de/mondkalender/2035/', '/de/ruecklaeufige-planeten/2030/']) {
+      expect(locs).not.toContain(abs(path))
+    }
+    // 5 years × (12 months + moon year + retrograde year) instead of 12 years.
+    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 14) * 6)
+    expect(inCalendarSitemapWindow({ key: 'faq' }, 2026)).toBe(true)
   })
 
   it('cross-links translations with hreflang + x-default, but not single-locale pages', () => {

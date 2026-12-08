@@ -13,6 +13,7 @@ import {
   blogEntries,
   dbEntries,
   guideEntries,
+  inCalendarSitemapWindow,
   isoDate,
   latestLastmod,
   SITEMAP_PARTS,
@@ -116,10 +117,11 @@ async function articlesPart(): Promise<SitemapEntry[]> {
 async function astroPart(): Promise<SitemapEntry[]> {
   'use cache'
   cacheLife(DAILY_CACHE_LIFE)
-  const { day, monday } = await astroToday()
+  const { day, monday, year } = await astroToday()
+  const routes = Object.fromEntries(LOCALES.map((l) => [l, ROUTES_BY_LOCALE[l].filter((r) => inCalendarSitemapWindow(r, year))])) as Record<Locale, Route[]>
   // Sign profiles are static texts dated by SIGN_PROFILES_MODIFIED; daily pages change every day,
   // weekly and life-area texts with the week (v1 sitemap function).
-  return staticRouteEntries(ROUTES_BY_LOCALE, 'astro', absoluteUrl, (route) => {
+  return staticRouteEntries(routes, 'astro', absoluteUrl, (route) => {
     if (route.key === 'dailyHoroscopeSign') return day
     if (route.key === 'weeklyHoroscopeSign' || route.key === 'lifeAreaHoroscope') return monday
     if (route.key === 'westernSign' || route.key === 'chineseSign') return isoDate(SIGN_PROFILES_MODIFIED)

@@ -38,6 +38,8 @@ export const ROUTE_PATHS = {
     moonSigns: 'mondzeichen',
     // New in v2 (competitor analysis 2026-12): calendars, ascendant calculator, spreads library.
     moonCalendar: 'mondkalender',
+    // New in v2 (keyword research 2026-12, idea 9): next full moon.
+    fullMoon: 'vollmond',
     retrogradePlanets: 'ruecklaeufige-planeten',
     ascendantCalculator: 'aszendent-berechnen',
     tarotSpreads: 'legesysteme',
@@ -94,6 +96,7 @@ export const ROUTE_PATHS = {
     moonSigns: 'moon-signs',
     // New in v2 (competitor analysis 2026-12): calendars, ascendant calculator, spreads library.
     moonCalendar: 'moon-calendar',
+    fullMoon: 'full-moon',
     retrogradePlanets: 'retrograde-planets',
     ascendantCalculator: 'ascendant-calculator',
     tarotSpreads: 'tarot-spreads',
@@ -149,6 +152,7 @@ export const ROUTE_PATHS = {
     moonSigns: 'signos-lunares',
     // New in v2 (competitor analysis 2026-12): calendars, ascendant calculator, spreads library.
     moonCalendar: 'calendario-lunar',
+    fullMoon: 'luna-llena',
     retrogradePlanets: 'planetas-retrogrados',
     ascendantCalculator: 'calcular-ascendente',
     tarotSpreads: 'tiradas-de-tarot',
@@ -204,6 +208,7 @@ export const ROUTE_PATHS = {
     moonSigns: 'segni-lunari',
     // New in v2 (competitor analysis 2026-12): calendars, ascendant calculator, spreads library.
     moonCalendar: 'calendario-lunare',
+    fullMoon: 'luna-piena',
     retrogradePlanets: 'pianeti-retrogradi',
     ascendantCalculator: 'calcolo-ascendente',
     tarotSpreads: 'stese-tarocchi',
@@ -259,6 +264,7 @@ export const ROUTE_PATHS = {
     moonSigns: 'signes-lunaires',
     // New in v2 (competitor analysis 2026-12): calendars, ascendant calculator, spreads library.
     moonCalendar: 'calendrier-lunaire',
+    fullMoon: 'pleine-lune',
     retrogradePlanets: 'planetes-retrogrades',
     ascendantCalculator: 'calcul-ascendant',
     tarotSpreads: 'tirages-tarot',
@@ -314,6 +320,7 @@ export const ROUTE_PATHS = {
     moonSigns: 'ay-burclari',
     // New in v2 (competitor analysis 2026-12): calendars, ascendant calculator, spreads library.
     moonCalendar: 'ay-takvimi',
+    fullMoon: 'dolunay',
     retrogradePlanets: 'retro-gezegenler',
     ascendantCalculator: 'yukselen-burc-hesaplama',
     tarotSpreads: 'tarot-acilimlari',

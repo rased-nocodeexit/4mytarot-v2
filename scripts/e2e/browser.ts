@@ -88,6 +88,8 @@ const PUBLIC: Record<string, string[]> = {
     '/de/anmelden/',
     '/de/mondkalender/',
     '/de/mondkalender/dezember-2026/',
+    '/de/mondkalender/2027/',
+    '/de/vollmond/',
     '/de/ruecklaeufige-planeten/',
     '/de/ruecklaeufige-planeten/2027/',
     '/de/aszendent-berechnen/',

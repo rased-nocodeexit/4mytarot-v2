@@ -48,6 +48,8 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
   const V2_ONLY_KEYS = new Set([
     'moonCalendar', 'moonCalendarMonth', 'retrogradePlanets', 'retrogradesYear', 'ascendantCalculator', 'tarotSpreads', 'spread',
     'birthCard', 'loveTarot',
+    // Keyword research 2026-12: moon-calendar year pages and the next full moon.
+    'moonCalendarYear', 'fullMoon',
   ])
 
   it('enumerates exactly the v1 public URLs that do not depend on DB slugs (plus the new v2 pages)', () => {
@@ -91,10 +93,42 @@ describe('new v2 pages (calendars, ascendant calculator, spreads)', () => {
 
   it('answers 404 outside the calendar years and for unknown slugs', () => {
     expect(resolvePath('/de/mondkalender/dezember-1999/').kind).toBe('not-found')
+    expect(resolvePath('/de/mondkalender/1999/').kind).toBe('not-found')
+    expect(resolvePath('/de/mondkalender/2036/').kind).toBe('not-found')
+    expect(hrefOrNull('de', { key: 'moonCalendarYear', year: 2036 })).toBeNull()
     expect(resolvePath('/de/mondkalender/december-2026/').kind).toBe('not-found')
     expect(resolvePath('/de/ruecklaeufige-planeten/2099/').kind).toBe('not-found')
     expect(resolvePath('/de/legesysteme/unbekannt/').kind).toBe('not-found')
     expect(hrefOrNull('de', { key: 'retrogradesYear', year: 1999 })).toBeNull()
+  })
+})
+
+describe('moon-calendar year and next full moon (new in v2)', () => {
+  const FULL_MOON = { de: 'vollmond', en: 'full-moon', es: 'luna-llena', it: 'luna-piena', fr: 'pleine-lune', tr: 'dolunay' } as const
+  const MOON_CALENDAR = { de: 'mondkalender', en: 'moon-calendar', es: 'calendario-lunar', it: 'calendario-lunare', fr: 'calendrier-lunaire', tr: 'ay-takvimi' } as const
+
+  it('resolves the year page in all six languages and rewrites it to the month folder', () => {
+    for (const locale of LOCALES) {
+      const url = `/${locale}/${MOON_CALENDAR[locale]}/2027/`
+      expect(href(locale, { key: 'moonCalendarYear', year: 2027 })).toBe(url)
+      expect(resolvePath(url)).toEqual({ kind: 'route', locale, route: { key: 'moonCalendarYear', year: 2027 } })
+      expect(internalPath(locale, { key: 'moonCalendarYear', year: 2027 })).toBe(`/${locale}/moon-calendar/2027/`)
+      expect(enumerateStaticRoutes(locale)).toContainEqual({ key: 'moonCalendarYear', year: 2027 })
+    }
+    expect(alternates({ key: 'moonCalendarYear', year: 2027 })).toHaveLength(6)
+    // Month pages are untouched by the year rule.
+    expect(resolvePath('/de/mondkalender/januar-2027/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'moonCalendarMonth', year: 2027, month: 1 } })
+  })
+
+  it('resolves the next-full-moon page in all six languages', () => {
+    for (const locale of LOCALES) {
+      const url = `/${locale}/${FULL_MOON[locale]}/`
+      expect(href(locale, { key: 'fullMoon' })).toBe(url)
+      expect(resolvePath(url)).toEqual({ kind: 'route', locale, route: { key: 'fullMoon' } })
+      expect(internalPath(locale, { key: 'fullMoon' })).toBe(`/${locale}/full-moon/`)
+      expect(enumerateStaticRoutes(locale)).toContainEqual({ key: 'fullMoon' })
+    }
+    expect(resolvePath('/en/vollmond/').kind).toBe('not-found')
   })
 })
 
