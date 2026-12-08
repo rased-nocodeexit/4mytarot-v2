@@ -25,7 +25,7 @@ function ColumnTitle({ children }: { children: string }) {
  * Footer (Noir & Or): four columns on the black canvas, opened by a foil hairline.
  * 1 the site — logo, the tagline, the social profiles as outlined chips; 2–3 the link
  * columns (every page is at most two clicks away via the HTML site map); 4 legal.
- * Below: the legal row, with the accepted payment methods at its right end.
+ * The accepted payment methods sit in column 1 under the social profiles. Below: the legal row.
  */
 export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkView[] }) {
   return (
@@ -57,6 +57,12 @@ export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkV
                 ))}
               </ul>
             ) : null}
+            {/* Accepted payment methods, under the social profiles. */}
+            <div className="mt-7">
+              {/* Same size as the tagline above. */}
+              <p className="text-[0.98rem] leading-relaxed text-ink-muted">{nav.labels.payments}</p>
+              <PaymentMarks label={nav.labels.payments} className="mt-3" />
+            </div>
           </div>
 
           {/* 2–3 · Link columns */}
@@ -95,15 +101,11 @@ export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkV
           </nav>
         </div>
 
-        {/* Legal row as in v1 (copyright left, note right), the payment marks at its right end. */}
-        <div className="flex flex-col gap-3 border-t border-line py-6 text-[0.82rem] text-ink-muted lg:flex-row lg:items-center lg:justify-between lg:gap-6">
+        <div className="flex flex-col gap-2 border-t border-line py-6 text-[0.82rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <p>{nav.labels.copyright}</p>
-          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
-            <p>
-              {nav.labels.noAdvice} · {nav.labels.madeIn}
-            </p>
-            <PaymentMarks label={nav.labels.payments} />
-          </div>
+          <p>
+            {nav.labels.noAdvice} · {nav.labels.madeIn}
+          </p>
         </div>
       </div>
     </footer>
