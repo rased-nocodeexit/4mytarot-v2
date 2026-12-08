@@ -1,17 +1,32 @@
 /**
  * Pure data of the spreads library: the order of the spreads, their access level (from the
  * reading tool's LAYOUTS, never duplicated), the start link into the tool and the diagram
- * geometry. No React; covered by logic.test.ts.
+ * geometry. The New Year spread is not a tool layout: its 12 + 1 cards are drawn on its own
+ * page, free of charge. No React; covered by logic.test.ts.
  */
-import { LAYOUTS, type LayoutType } from '@/features/reading/logic'
+import { LAYOUTS, isLayoutType, type LayoutType } from '@/features/reading/logic'
 import { SPREADS, SPREAD_SLUGS, spreadFromSlug, type Spread } from '@/routes/calendar'
 
-/** The spreads in the order the tool lists them. */
-export const SPREAD_ORDER: readonly LayoutType[] = Object.keys(LAYOUTS) as LayoutType[]
+/** Spreads that are not reading-tool layouts (drawn on their own page). */
+export type PageSpread = Exclude<Spread, LayoutType>
+
+/** The spreads in the order the tool lists them, then the page-only spreads. */
+export const SPREAD_ORDER: readonly Spread[] = [...(Object.keys(LAYOUTS) as LayoutType[]), 'newYear']
+
+/** True for the spreads the reading tool lays (positions and names come from its translations). */
+export const isToolSpread = (id: Spread): id is LayoutType => isLayoutType(id)
+
+/** New Year spread: one card per month and the optional motto card in the centre. */
+export const NEW_YEAR_CARD_COUNT = 13
+
+export function spreadCardCount(id: Spread): number {
+  return isToolSpread(id) ? LAYOUTS[id].cardCount : NEW_YEAR_CARD_COUNT
+}
 
 export type SpreadAccess = 'free' | 'premium' | 'subscription'
 
-export function spreadAccess(id: LayoutType): SpreadAccess {
+export function spreadAccess(id: Spread): SpreadAccess {
+  if (!isToolSpread(id)) return 'free'
   const cfg = LAYOUTS[id]
   if (cfg.isSubscriptionOnly) return 'subscription'
   return cfg.isPremium ? 'premium' : 'free'
@@ -41,6 +56,8 @@ export interface DiagramSlot {
   y: number
   /** Laid across the previous card (Celtic Cross position 2). */
   crossing?: boolean
+  /** An optional card (New Year spread: the motto in the centre), drawn with a dashed edge. */
+  optional?: boolean
   /** Offset of the number badge from the card centre. */
   labelDx?: number
   labelDy?: number
@@ -56,7 +73,7 @@ export interface Diagram {
   slots: DiagramSlot[]
 }
 
-export const DIAGRAMS: Record<LayoutType, Diagram> = {
+const TOOL_DIAGRAMS: Record<LayoutType, Diagram> = {
   basic: {
     width: 100,
     height: 44,
@@ -119,3 +136,17 @@ export const DIAGRAMS: Record<LayoutType, Diagram> = {
     ],
   },
 }
+
+/**
+ * New Year spread: the twelve months in a ring read like a clock face (January at one o'clock,
+ * December at twelve), the motto card in the centre.
+ */
+function yearWheel(): Diagram {
+  const months = Array.from({ length: 12 }, (_, i) => {
+    const angle = ((i + 1) * Math.PI) / 6
+    return { x: Math.round((50 + 38 * Math.sin(angle)) * 10) / 10, y: Math.round((50 - 38 * Math.cos(angle)) * 10) / 10 }
+  })
+  return { width: 100, height: 100, card: 11, slots: [...months, { x: 50, y: 50, optional: true }] }
+}
+
+export const DIAGRAMS: Record<Spread, Diagram> = { ...TOOL_DIAGRAMS, newYear: yearWheel() }

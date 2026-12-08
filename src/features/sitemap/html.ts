@@ -9,6 +9,7 @@ import { CARD_CONTEXTS, CARD_LINK_LABELS, CONTEXT_LABELS, type CardContext } fro
 import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { CHINESE_SIGNS, LIFE_AREAS, WESTERN_SIGNS } from '@/routes/astro'
 import { SPREADS, calendarYears } from '@/routes/calendar'
+import { spreadName } from '@/features/spreads/copy'
 import { TAROT_GROUPS } from '@/routes/groups'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
@@ -188,7 +189,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         route({ key: 'loveTarot' }, NEW_PAGE_LABELS[locale].loveTarot),
         ...optional({ key: 'rauhnaechte' }, 'Rauhnächte'),
         route({ key: 'tarotSpreads' }, NEW_PAGE_LABELS[locale].spreads),
-        ...SPREADS.map((s) => route({ key: 'spread', spread: s }, t(`reading.layout.${s}`))),
+        ...SPREADS.map((s) => route({ key: 'spread', spread: s }, spreadName(locale, t, s))),
         route({ key: 'gallery' }, t('nav.gallery')),
         route({ key: 'lexicon' }, t('nav.lexicon')),
         route({ key: 'guideCards' }, C.allCardArticles),

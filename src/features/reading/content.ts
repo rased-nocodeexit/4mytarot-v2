@@ -31,9 +31,10 @@ export const FIRST_CARD_META: Record<Locale, { title: string; description: strin
 
 /** v1 pages/Rauhnaechte.tsx (German only). */
 export const RAUHNAECHTE_COPY = {
-  title: (label: string) => `Rauhnächte ${label}: 12 Nächte, 12 Tarotkarten | 4mytarot`,
+  // Keyword research 2026-12, row 16 (no brand suffix: the title would pass 60 characters).
+  title: (label: string) => `Rauhnächte ${label}: Tarotkarte ziehen, Daten & Rituale`,
   description: (label: string) =>
-    `Rauhnächte ${label}: Daten der zwölf Nächte, eine Tarotkarte und eine Frage für jede Nacht, dazu was über Herkunft und Bräuche wirklich belegt ist.`,
+    `Rauhnächte ${label}: für jede der zwölf Nächte eine Tarotkarte ziehen. Mit Daten, Fragen, Ritualen wie den 13 Wünschen und dem, was historisch belegt ist.`,
   h1: (label: string) => `Rauhnächte ${label}`,
   lead: 'Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht eine Tarotkarte und nimm dir die Frage dazu mit. Deine Karten bleiben in diesem Browser gespeichert, ganz ohne Anmeldung.',
   home: 'Startseite',

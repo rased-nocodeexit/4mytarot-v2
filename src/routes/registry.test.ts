@@ -132,6 +132,34 @@ describe('moon-calendar year and next full moon (new in v2)', () => {
   })
 })
 
+describe('New Year spread (new in v2, keyword research 2026-12)', () => {
+  const SLUGS = {
+    de: 'legesysteme/neujahrslegung',
+    en: 'tarot-spreads/new-year-spread',
+    es: 'tiradas-de-tarot/tirada-de-ano-nuevo',
+    it: 'stese-tarocchi/stesa-di-capodanno',
+    fr: 'tirages-tarot/tirage-du-nouvel-an',
+    tr: 'tarot-acilimlari/yilbasi-acilimi',
+  } as const
+  const route = { key: 'spread', spread: 'newYear' } as const
+
+  it('resolves the localised slugs in all six languages and rewrites to the English folder', () => {
+    for (const locale of LOCALES) {
+      const url = `/${locale}/${SLUGS[locale]}/`
+      expect(href(locale, route)).toBe(url)
+      expect(resolvePath(url)).toEqual({ kind: 'route', locale, route })
+      expect(internalPath(locale, route)).toBe(`/${locale}/tarot-spreads/new-year-spread/`)
+      expect(enumerateStaticRoutes(locale)).toContainEqual(route)
+    }
+    expect(alternates(route)).toHaveLength(6)
+  })
+
+  it('does not answer a slug of another language', () => {
+    expect(resolvePath('/en/tarot-spreads/neujahrslegung/').kind).toBe('not-found')
+    expect(resolvePath('/de/legesysteme/new-year-spread/').kind).toBe('not-found')
+  })
+})
+
 describe('redirects', () => {
   it.each([
     ['/', '/de/'],

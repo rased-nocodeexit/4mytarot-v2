@@ -1,19 +1,8 @@
 ---
-title: Rauhnächte: Daten, Herkunft und was belegt ist
-metaDescription: Die Rauhnächte erklärt: welche Nächte dazugehören, woher Name und Brauch kommen, was belegt ist und wie du die zwölf Karten für dich nutzen kannst.
+title: Rauhnächte: Herkunft und was belegt ist
+metaDescription: Die Rauhnächte erklärt: woher Name und Brauch kommen, was belegt ist und wie du die zwölf Karten für dich nutzen kannst.
 ---
 Die Rauhnächte sind die Nächte um den Jahreswechsel, die im Volksglauben als besondere Schwellenzeit galten. Heute nutzen viele sie für einen Rückblick auf das alte und einen Ausblick auf das neue Jahr. Auf dieser Seite findest du dafür zwölf Karten und zwölf Fragen, und unten steht, was über den Brauch tatsächlich bekannt ist und was eher moderne Praxis ist.
-
-### Welche Nächte sind die Rauhnächte?
-
-Eine einheitliche Antwort gibt es nicht. Meist sind die zwölf Nächte zwischen Weihnachten und dem Dreikönigstag am 6. Januar gemeint. Je nach Region zählen aber nur drei bis zwölf Nächte dazu, und manche Quellen beginnen schon mit der Thomasnacht um den 21. Dezember. Als besonders wichtig gelten oft diese vier:
-
-- die Thomasnacht (20./21. Dezember)
-- die Heilige Nacht (24./25. Dezember)
-- die Silvesternacht (31. Dezember/1. Januar)
-- die Nacht vor Dreikönig (5./6. Januar)
-
-Wir zählen hier zwölf Nächte vom 24./25. Dezember bis zum 4./5. Januar. Andere Anleitungen beginnen einen Tag später und enden am 5./6. Januar. Beides ist verbreitet. Nimm die Zählung, die dir vertraut ist: Die Karten hängen nicht am Datum, und du kannst sie auch nachholen, wenn du eine Nacht verpasst hast.
 
 ### Woher kommt der Name?
 
@@ -25,7 +14,7 @@ Oft wird erklärt, die Zeit stamme aus der Differenz zwischen Mondjahr und Sonne
 
 Zu den überlieferten Bräuchen gehören das Räuchern, das Orakeln zum Jahreswechsel und Sagen wie die von der Wilden Jagd. Dass manche in diesen Tagen keine Wäsche aufhängen, kennst du vielleicht noch von den Großeltern.
 
-Vieles, was heute unter dem Stichwort Rauhnächte kursiert, ist dagegen jünger oder in seinem Alter kaum zu belegen. Dazu gehört auch die Zuordnung je einer Nacht zu einem Monat des neuen Jahres, die wir hier verwenden, und das beliebte Ritual mit dreizehn Wunschzetteln. Das macht sie nicht wertlos, nur solltest du sie nicht für uralte Überlieferung halten. Tarotkarten gehörten nicht zum alten Brauch, sie sind eine moderne Ergänzung.
+Vieles, was heute unter dem Stichwort Rauhnächte kursiert, ist dagegen jünger oder in seinem Alter kaum zu belegen. Dazu gehört auch die Zuordnung je einer Nacht zu einem Monat des neuen Jahres, die wir hier verwenden, und das beliebte Ritual mit dreizehn Wunschzetteln, zu dem du weiter unten eine Anleitung findest. Das macht sie nicht wertlos, nur solltest du sie nicht für uralte Überlieferung halten. Tarotkarten gehörten nicht zum alten Brauch, sie sind eine moderne Ergänzung.
 
 ### So nutzt du die zwölf Karten
 
@@ -40,4 +29,4 @@ Kein Datum im Kalender entscheidet, was du im kommenden Jahr erlebst. Die Karten
 
 ### Passt auch dazu
 
-Wenn dir eine Karte für das ganze Jahr lieber ist, berechne deine [Tarot-Jahreskarte](/de/tarot-jahreskarte/). Für den Alltag danach gibt es die [Tageskarte](/de/tageskarte/), und für eine konkrete Frage eignet sich eine [Legung zu deinem Thema](/de/legung/).
+Wenn dir eine Karte für das ganze Jahr lieber ist, berechne deine [Tarot-Jahreskarte](/de/tarot-jahreskarte/). Willst du alle zwölf Monate an einem Abend legen, etwa an Silvester, nimm die [Tarot-Neujahrslegung](/de/legesysteme/neujahrslegung/). Für den Alltag danach gibt es die [Tageskarte](/de/tageskarte/), und für eine konkrete Frage eignet sich eine [Legung zu deinem Thema](/de/legung/).

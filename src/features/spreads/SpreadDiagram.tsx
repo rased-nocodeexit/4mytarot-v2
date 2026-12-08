@@ -1,13 +1,13 @@
 /**
- * Server-rendered layout diagram of a reading-tool spread: numbered card slots in the order
+ * Server-rendered layout diagram of a spread: numbered card slots in the order
  * they are laid out and read (the tool's own SpreadDiagram is a tiny client-only thumbnail
  * without numbers). Pure CSS, decorative (the positions are listed as text next to it).
  */
 import { cn } from '@/ui/cn'
-import type { LayoutType } from '@/features/reading/logic'
+import type { Spread } from '@/routes/calendar'
 import { DIAGRAMS } from './logic'
 
-export function SpreadDiagram({ id, size = 'lg', className }: { id: LayoutType; size?: 'sm' | 'lg'; className?: string }) {
+export function SpreadDiagram({ id, size = 'lg', className }: { id: Spread; size?: 'sm' | 'lg'; className?: string }) {
   const { width, height, card, slots } = DIAGRAMS[id]
   const pctX = (v: number) => `${(v / width) * 100}%`
   const pctY = (v: number) => `${(v / height) * 100}%`
@@ -23,7 +23,11 @@ export function SpreadDiagram({ id, size = 'lg', className }: { id: LayoutType; 
             key={i}
             className={cn(
               'absolute block aspect-[2/3] -translate-x-1/2 -translate-y-1/2 rounded-[10%] shadow-[var(--shadow-card)]',
-              slot.crossing ? 'z-10 bg-accent-soft ring-1 ring-accent/50 backdrop-blur-sm' : 'bg-surface-raised ring-1 ring-line',
+              slot.crossing
+                ? 'z-10 bg-accent-soft ring-1 ring-accent/50 backdrop-blur-sm'
+                : slot.optional
+                  ? 'border border-dashed border-accent/60 bg-accent-soft/50'
+                  : 'bg-surface-raised ring-1 ring-line',
             )}
             style={{ left: pctX(slot.x), top: pctY(slot.y), width: pctX(card), rotate: slot.crossing ? '90deg' : undefined }}
           />

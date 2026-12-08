@@ -49,8 +49,11 @@ export function parseMonthSlug(locale: Locale, slug: string): { year: number; mo
   return index >= 0 && isCalendarYear(year) ? { year, month: index + 1 } : null
 }
 
-/** The reading tool's layouts (src/features/reading/logic.ts LayoutType), each with a page. */
-export const SPREADS = ['basic', 'loveCross', 'celticCross', 'celticCross10', 'decisionMirror'] as const
+/**
+ * The reading tool's layouts (src/features/reading/logic.ts LayoutType), each with a page, plus
+ * spreads the tool does not lay (newYear: twelve month cards and a motto card, drawn on its page).
+ */
+export const SPREADS = ['basic', 'loveCross', 'celticCross', 'celticCross10', 'decisionMirror', 'newYear'] as const
 export type Spread = (typeof SPREADS)[number]
 
 export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
@@ -60,6 +63,7 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross: 'keltisches-kreuz',
     celticCross10: 'keltisches-kreuz-10-karten',
     decisionMirror: 'entscheidungsspiegel',
+    newYear: 'neujahrslegung',
   },
   en: {
     basic: 'three-card-spread',
@@ -67,6 +71,7 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross: 'celtic-cross',
     celticCross10: 'celtic-cross-10-cards',
     decisionMirror: 'decision-mirror',
+    newYear: 'new-year-spread',
   },
   es: {
     basic: 'tres-cartas',
@@ -74,6 +79,7 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross: 'cruz-celta',
     celticCross10: 'cruz-celta-10-cartas',
     decisionMirror: 'espejo-de-decision',
+    newYear: 'tirada-de-ano-nuevo',
   },
   it: {
     basic: 'tre-carte',
@@ -81,6 +87,7 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross: 'croce-celtica',
     celticCross10: 'croce-celtica-10-carte',
     decisionMirror: 'specchio-della-decisione',
+    newYear: 'stesa-di-capodanno',
   },
   fr: {
     basic: 'trois-cartes',
@@ -88,8 +95,16 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross: 'croix-celtique',
     celticCross10: 'croix-celtique-10-cartes',
     decisionMirror: 'miroir-de-decision',
+    newYear: 'tirage-du-nouvel-an',
   },
-  tr: { basic: 'uc-kart', loveCross: 'ask-acilimi', celticCross: 'kelt-haci', celticCross10: 'kelt-haci-10-kart', decisionMirror: 'karar-aynasi' },
+  tr: {
+    basic: 'uc-kart',
+    loveCross: 'ask-acilimi',
+    celticCross: 'kelt-haci',
+    celticCross10: 'kelt-haci-10-kart',
+    decisionMirror: 'karar-aynasi',
+    newYear: 'yilbasi-acilimi',
+  },
 }
 
 export const spreadFromSlug = (locale: Locale, slug: string): Spread | null =>

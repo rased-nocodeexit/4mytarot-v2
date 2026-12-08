@@ -97,6 +97,7 @@ const PUBLIC: Record<string, string[]> = {
     '/de/aszendent-berechnen/',
     '/de/legesysteme/',
     '/de/legesysteme/keltisches-kreuz/',
+    '/de/legesysteme/neujahrslegung/',
     ...BLOG,
   ],
   en: [
@@ -107,6 +108,7 @@ const PUBLIC: Record<string, string[]> = {
     '/en/prices/',
     '/en/moon-calendar/',
     '/en/tarot-spreads/celtic-cross/',
+    '/en/tarot-spreads/new-year-spread/',
     '/en/ascendant-calculator/',
   ],
   es: ['/es/', '/es/lectura/', '/es/horoscopos/'],

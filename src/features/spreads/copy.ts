@@ -3,9 +3,14 @@
  * and position names/meanings come from the reading tool's translations (reading.layout.*,
  * reading.position.*); this module adds the explanations around them. Positioning: tarot as
  * a mirror for reflection, never a prediction and never health or financial advice.
+ * Spreads the tool does not lay (the New Year spread) bring their own names and positions
+ * (newYearCopy.ts).
  */
 import type { Locale } from '@/routes/locales'
 import type { LayoutType } from '@/features/reading/logic'
+import type { Spread } from '@/routes/calendar'
+import { isToolSpread, type PageSpread } from './logic'
+import { NEW_YEAR_COPY } from './newYearCopy'
 
 export interface SpreadText {
   /** The spread page's h1. */
@@ -26,6 +31,35 @@ export interface SpreadText {
   example: { question: string; steps: string[] }
 }
 
+/** A spread the reading tool does not lay: it names its own positions and is drawn on its page. */
+export interface PageSpreadText extends SpreadText {
+  /** Short name (breadcrumb, hub, sitemap); tool spreads use reading.layout.<id>. */
+  name: string
+  /** One line for the hub card; tool spreads use reading.layout.<id>Desc. */
+  summary: string
+  /** "12 + 1 cards" (page eyebrow) and "12 + 1" (hub table). */
+  cardsLabel: string
+  cardsShort: string
+  positionsIntro: string
+  positions: { label: string; desc: string }[]
+  howTitle: string
+  howSteps: string[]
+  /** The on-page draw. */
+  draw: { title: string; intro: string; drawMonths: string; drawMotto: string; mottoLabel: string; optional: string; reset: string; readMore: string }
+  start: string
+  startNote: string
+  /** The worked example names real cards (NEW_YEAR_EXAMPLE_CARDS), unlike the tool spreads' examples. */
+  exampleIntro: string
+  limitsTitle: string
+  limits: string[]
+  /** Related pages; rauhnaechte only where that page exists (German). */
+  related: { title: string; yearCard: { title: string; text: string }; rauhnaechte?: { title: string; text: string } }
+  cta: { title: string; text: string; button: string }
+}
+
+/** The locale tables below: texts of the reading tool's spreads. */
+type ToolSpreadsCopy = Omit<SpreadsCopy, 'spreads'> & { spreads: Record<LayoutType, SpreadText> }
+
 export interface SpreadsCopy {
   /** Short menu label. */
   navSpreads: string
@@ -44,7 +78,7 @@ export interface SpreadsCopy {
     howTitle: string
     howParagraphs: string[]
     chooseTitle: string
-    choose: { situation: string; spread: LayoutType }[]
+    choose: { situation: string; spread: Spread }[]
     faqTitle: string
     faq: { question: string; answer: string }[]
     ctaTitle: string
@@ -82,10 +116,10 @@ export interface SpreadsCopy {
     subscriptionText: string
     prices: string
   }
-  spreads: Record<LayoutType, SpreadText>
+  spreads: Record<LayoutType, SpreadText> & Record<PageSpread, PageSpreadText>
 }
 
-const de: SpreadsCopy = {
+const de: ToolSpreadsCopy = {
   navSpreads: 'Legesysteme',
   hub: {
     metaTitle: 'Tarot Legesysteme: 3 Karten, Liebe & Keltisches Kreuz',
@@ -93,7 +127,7 @@ const de: SpreadsCopy = {
       'Tarot Legesysteme im Vergleich: 3-Karten-Legung, Liebeskreuz, Keltisches Kreuz mit 5 und 10 Karten und Entscheidungs-Spiegel: Positionen und Beispiele.',
     title: 'Tarot Legesysteme',
     intro:
-      'Jedes Legesystem gibt deinen Karten einen festen Platz mit eigener Bedeutung. Hier findest du alle Legungen unseres Tarot-Tools im Vergleich – mit Positionen, passenden Fragen und einem Beispiel, wie du sie liest.',
+      'Jedes Legesystem gibt deinen Karten einen festen Platz mit eigener Bedeutung. Hier findest du alle Legungen unseres Tarot-Tools und die Neujahrslegung im Vergleich – mit Positionen, passenden Fragen und einem Beispiel, wie du sie liest.',
     compareTitle: 'Alle Legesysteme im Vergleich',
     compareIntro: 'Anzahl der Karten, wofür sich die Legung eignet und ob sie kostenlos oder Teil von Premium ist.',
     colSpread: 'Legesystem',
@@ -114,6 +148,7 @@ const de: SpreadsCopy = {
       { situation: 'Eine Situation ist verzwickt und du möchtest Ursachen und Hindernisse verstehen.', spread: 'celticCross' },
       { situation: 'Du möchtest ein Lebensthema ausführlich und von allen Seiten betrachten.', spread: 'celticCross10' },
       { situation: 'Du stehst vor einer Entscheidung und willst Chancen, Risiken und dein eigentliches Motiv sortieren.', spread: 'decisionMirror' },
+      { situation: 'Das Jahr wechselt und du möchtest einen Ausblick auf alle zwölf Monate, mit einer Karte für jeden Monat.', spread: 'newYear' },
     ],
     faqTitle: 'Häufige Fragen zu Legesystemen',
     faq: [
@@ -348,7 +383,7 @@ const de: SpreadsCopy = {
   },
 }
 
-const en: SpreadsCopy = {
+const en: ToolSpreadsCopy = {
   navSpreads: 'Tarot spreads',
   hub: {
     metaTitle: 'Tarot Spreads Explained: 5 Layouts | 4mytarot',
@@ -356,7 +391,7 @@ const en: SpreadsCopy = {
       'Tarot spreads compared: three-card spread, love cross, Celtic Cross with 5 and 10 cards and the decision mirror – positions, questions and examples.',
     title: 'Tarot spreads',
     intro:
-      'Every tarot spread gives your cards a fixed place with its own meaning. Here are all the layouts of our tarot tool side by side – with their positions, fitting questions and an example of how to read them.',
+      'Every tarot spread gives your cards a fixed place with its own meaning. Here are all the layouts of our tarot tool and the New Year spread side by side – with their positions, fitting questions and an example of how to read them.',
     compareTitle: 'All spreads compared',
     compareIntro: 'Number of cards, what each spread is good for and whether it is free or part of premium.',
     colSpread: 'Spread',
@@ -377,6 +412,7 @@ const en: SpreadsCopy = {
       { situation: 'A situation is tangled and you want to understand causes and obstacles.', spread: 'celticCross' },
       { situation: 'You want to explore a big life theme in depth and from every side.', spread: 'celticCross10' },
       { situation: 'You face a decision and want to sort out opportunities, risks and your real motive.', spread: 'decisionMirror' },
+      { situation: 'The year is turning and you want a look ahead at all twelve months, with one card for each.', spread: 'newYear' },
     ],
     faqTitle: 'Tarot spreads FAQ',
     faq: [
@@ -609,7 +645,7 @@ const en: SpreadsCopy = {
   },
 }
 
-const es: SpreadsCopy = {
+const es: ToolSpreadsCopy = {
   navSpreads: 'Tiradas de tarot',
   hub: {
     metaTitle: 'Tiradas de tarot explicadas: 5 tiradas | 4mytarot',
@@ -617,7 +653,7 @@ const es: SpreadsCopy = {
       'Tiradas de tarot comparadas: tirada de 3 cartas, Cruz del Amor, Cruz Celta de 5 y 10 cartas y Espejo de Decisiones, con posiciones, preguntas y ejemplos.',
     title: 'Tiradas de tarot',
     intro:
-      'Cada tirada da a tus cartas un lugar fijo con su propio significado. Aquí encontrarás todas las tiradas de nuestra herramienta de tarot comparadas: con sus posiciones, preguntas adecuadas y un ejemplo de cómo leerlas.',
+      'Cada tirada da a tus cartas un lugar fijo con su propio significado. Aquí encontrarás todas las tiradas de nuestra herramienta de tarot y la tirada de Año Nuevo comparadas: con sus posiciones, preguntas adecuadas y un ejemplo de cómo leerlas.',
     compareTitle: 'Todas las tiradas comparadas',
     compareIntro: 'Número de cartas, para qué sirve cada tirada y si es gratuita o forma parte de premium.',
     colSpread: 'Tirada',
@@ -638,6 +674,7 @@ const es: SpreadsCopy = {
       { situation: 'Una situación está enredada y quieres entender sus causas y obstáculos.', spread: 'celticCross' },
       { situation: 'Quieres explorar a fondo un gran tema de tu vida desde todos los ángulos.', spread: 'celticCross10' },
       { situation: 'Tienes que tomar una decisión y quieres ordenar oportunidades, riesgos y tu verdadero motivo.', spread: 'decisionMirror' },
+      { situation: 'Cambia el año y quieres mirar los doce meses que vienen, con una carta para cada uno.', spread: 'newYear' },
     ],
     faqTitle: 'Preguntas frecuentes sobre las tiradas',
     faq: [
@@ -870,7 +907,7 @@ const es: SpreadsCopy = {
   },
 }
 
-const it: SpreadsCopy = {
+const it: ToolSpreadsCopy = {
   navSpreads: 'Stese dei tarocchi',
   hub: {
     metaTitle: 'Stese dei tarocchi spiegate: 5 stese | 4mytarot',
@@ -878,7 +915,7 @@ const it: SpreadsCopy = {
       'Stese dei tarocchi a confronto: stesa a 3 carte, Croce dell’Amore, Croce Celtica a 5 e 10 carte e Specchio delle Decisioni, con posizioni ed esempi.',
     title: 'Stese dei tarocchi',
     intro:
-      'Ogni stesa dà alle tue carte un posto preciso con un significato proprio. Qui trovi tutte le stese del nostro strumento dei tarocchi a confronto: con le posizioni, le domande adatte e un esempio di come leggerle.',
+      'Ogni stesa dà alle tue carte un posto preciso con un significato proprio. Qui trovi tutte le stese del nostro strumento dei tarocchi e la stesa di Capodanno a confronto: con le posizioni, le domande adatte e un esempio di come leggerle.',
     compareTitle: 'Tutte le stese a confronto',
     compareIntro: 'Numero di carte, a cosa serve ogni stesa e se è gratuita o fa parte di premium.',
     colSpread: 'Stesa',
@@ -899,6 +936,7 @@ const it: SpreadsCopy = {
       { situation: 'Una situazione è ingarbugliata e vuoi capirne cause e ostacoli.', spread: 'celticCross' },
       { situation: 'Vuoi esplorare a fondo un grande tema della tua vita, da ogni lato.', spread: 'celticCross10' },
       { situation: 'Devi prendere una decisione e vuoi mettere in ordine opportunità, rischi e il tuo vero motivo.', spread: 'decisionMirror' },
+      { situation: 'Cambia l’anno e vuoi uno sguardo su tutti i dodici mesi, con una carta per ciascuno.', spread: 'newYear' },
     ],
     faqTitle: 'Domande frequenti sulle stese',
     faq: [
@@ -1131,7 +1169,7 @@ const it: SpreadsCopy = {
   },
 }
 
-const fr: SpreadsCopy = {
+const fr: ToolSpreadsCopy = {
   navSpreads: 'Tirages de tarot',
   hub: {
     metaTitle: 'Tirages de tarot expliqués : 5 tirages | 4mytarot',
@@ -1139,7 +1177,7 @@ const fr: SpreadsCopy = {
       'Tirages de tarot comparés : tirage en 3 cartes, Croix de l’Amour, Croix Celtique en 5 et 10 cartes et Miroir de Décision, avec positions et exemples.',
     title: 'Tirages de tarot',
     intro:
-      'Chaque tirage donne à vos cartes une place précise, avec sa propre signification. Retrouvez ici tous les tirages de notre outil de tarot côte à côte : leurs positions, les questions adaptées et un exemple de lecture.',
+      'Chaque tirage donne à vos cartes une place précise, avec sa propre signification. Retrouvez ici tous les tirages de notre outil de tarot et le tirage du Nouvel An côte à côte : leurs positions, les questions adaptées et un exemple de lecture.',
     compareTitle: 'Tous les tirages comparés',
     compareIntro: 'Nombre de cartes, usage idéal de chaque tirage et accès gratuit ou premium.',
     colSpread: 'Tirage',
@@ -1160,6 +1198,7 @@ const fr: SpreadsCopy = {
       { situation: 'Une situation est embrouillée et vous voulez en comprendre les causes et les obstacles.', spread: 'celticCross' },
       { situation: 'Vous souhaitez explorer en profondeur un grand thème de votre vie, sous tous ses angles.', spread: 'celticCross10' },
       { situation: 'Vous devez prendre une décision et voulez démêler opportunités, risques et motivation profonde.', spread: 'decisionMirror' },
+      { situation: 'L’année change et vous voulez un aperçu des douze mois à venir, avec une carte pour chacun.', spread: 'newYear' },
     ],
     faqTitle: 'Questions fréquentes sur les tirages',
     faq: [
@@ -1392,7 +1431,7 @@ const fr: SpreadsCopy = {
   },
 }
 
-const tr: SpreadsCopy = {
+const tr: ToolSpreadsCopy = {
   navSpreads: 'Tarot açılımları',
   hub: {
     metaTitle: 'Tarot açılımları: 5 açılım açıklandı | 4mytarot',
@@ -1400,7 +1439,7 @@ const tr: SpreadsCopy = {
       'Tarot açılımları karşılaştırması: 3 Kartlı Açılım, Aşk Haçı, 5 ve 10 kartlık Kelt Haçı ve Karar Aynası. Pozisyonlar, uygun sorular ve örnekler.',
     title: 'Tarot açılımları',
     intro:
-      'Her açılım kartlarınıza kendine özgü anlamı olan sabit bir yer verir. Burada tarot aracımızdaki tüm açılımları yan yana bulursunuz: pozisyonları, uygun soruları ve nasıl okunacaklarına dair bir örnekle.',
+      'Her açılım kartlarınıza kendine özgü anlamı olan sabit bir yer verir. Burada tarot aracımızdaki tüm açılımları ve yılbaşı açılımını yan yana bulursunuz: pozisyonları, uygun soruları ve nasıl okunacaklarına dair bir örnekle.',
     compareTitle: 'Tüm açılımlar karşılaştırmalı',
     compareIntro: 'Kart sayısı, her açılımın neye uygun olduğu ve ücretsiz mi yoksa premium mu olduğu.',
     colSpread: 'Açılım',
@@ -1421,6 +1460,7 @@ const tr: SpreadsCopy = {
       { situation: 'Bir durum karışık ve nedenlerini, engellerini anlamak istiyorsunuz.', spread: 'celticCross' },
       { situation: 'Hayatınızdaki büyük bir konuyu her yönüyle derinlemesine incelemek istiyorsunuz.', spread: 'celticCross10' },
       { situation: 'Bir karar vermeniz gerekiyor ve fırsatları, riskleri ve asıl motivasyonunuzu netleştirmek istiyorsunuz.', spread: 'decisionMirror' },
+      { situation: 'Yıl değişiyor ve önümüzdeki on iki aya, her biri için bir kartla bakmak istiyorsunuz.', spread: 'newYear' },
     ],
     faqTitle: 'Açılımlarla ilgili sık sorulan sorular',
     faq: [
@@ -1650,7 +1690,31 @@ const tr: SpreadsCopy = {
   },
 }
 
-export const SPREADS_COPY: Record<Locale, SpreadsCopy> = { de, en, es, it, fr, tr }
+const withPageSpreads = (locale: Locale, copy: ToolSpreadsCopy): SpreadsCopy => ({
+  ...copy,
+  spreads: { ...copy.spreads, newYear: NEW_YEAR_COPY[locale] },
+})
+
+export const SPREADS_COPY: Record<Locale, SpreadsCopy> = {
+  de: withPageSpreads('de', de),
+  en: withPageSpreads('en', en),
+  es: withPageSpreads('es', es),
+  it: withPageSpreads('it', it),
+  fr: withPageSpreads('fr', fr),
+  tr: withPageSpreads('tr', tr),
+}
+
+type Translate = (key: string) => string
+
+/** The spread's name: the reading tool's label, or the page spread's own name. */
+export function spreadName(locale: Locale, t: Translate, id: Spread): string {
+  return isToolSpread(id) ? t(`reading.layout.${id}`) : SPREADS_COPY[locale].spreads[id].name
+}
+
+/** One line about the spread for the hub cards. */
+export function spreadSummary(locale: Locale, t: Translate, id: Spread): string {
+  return isToolSpread(id) ? t(`reading.layout.${id}Desc`) : SPREADS_COPY[locale].spreads[id].summary
+}
 
 /** Short menu labels for the orchestrator. */
 export const navSpreads: Record<Locale, string> = Object.fromEntries(

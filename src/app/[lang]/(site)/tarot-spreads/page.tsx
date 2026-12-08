@@ -1,17 +1,17 @@
 /**
- * Tarot spreads library hub ("Legesysteme"): every layout of the reading tool compared
- * (cards, best for, free / premium), a diagram card per spread linking to its page, how
- * spreads work, which spread fits which question, FAQ and the way into the tool.
- * Fully server-rendered; data from the reading tool (LAYOUTS + reading.* translations).
+ * Tarot spreads library hub ("Legesysteme"): every layout of the reading tool and the New Year
+ * spread compared (cards, best for, free / premium), a diagram card per spread linking to its
+ * page, how spreads work, which spread fits which question, FAQ and the way into the tool.
+ * Fully server-rendered; data from the reading tool (LAYOUTS + reading.* translations) and
+ * the spreads copy for the page-only spreads.
  */
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { AccessBadge } from '@/features/spreads/AccessBadge'
-import { LAYOUTS } from '@/features/reading/logic'
-import { SPREADS_COPY } from '@/features/spreads/copy'
-import { SPREAD_ORDER, spreadAccess } from '@/features/spreads/logic'
+import { SPREADS_COPY, spreadName, spreadSummary } from '@/features/spreads/copy'
+import { SPREAD_ORDER, isToolSpread, spreadAccess, spreadCardCount } from '@/features/spreads/logic'
 import { SpreadDiagram } from '@/features/spreads/SpreadDiagram'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
@@ -46,10 +46,11 @@ export default async function TarotSpreadsPage(props: Props) {
   const readingHref = href(locale, { key: 'reading' })
   const spreads = SPREAD_ORDER.map((id) => ({
     id,
-    name: t(`reading.layout.${id}`),
+    name: spreadName(locale, t, id),
+    summary: spreadSummary(locale, t, id),
     href: href(locale, { key: 'spread', spread: id }),
-    count: LAYOUTS[id].cardCount,
-    cards: copy.page.cards.replace('{count}', String(LAYOUTS[id].cardCount)),
+    count: isToolSpread(id) ? String(spreadCardCount(id)) : copy.spreads[id].cardsShort,
+    cards: isToolSpread(id) ? copy.page.cards.replace('{count}', String(spreadCardCount(id))) : copy.spreads[id].cardsLabel,
     access: spreadAccess(id),
   }))
   const byId = Object.fromEntries(spreads.map((s) => [s.id, s]))
@@ -131,7 +132,7 @@ export default async function TarotSpreadsPage(props: Props) {
                   <span className={cn(h3Class, 'block font-serif')}>{s.name}</span>
                   <ArrowUpRight className="mt-1 size-5 shrink-0 text-ink-muted transition group-hover:text-accent" aria-hidden />
                 </span>
-                <span className="mt-2 block text-sm leading-relaxed text-ink-muted">{t(`reading.layout.${s.id}Desc`)}</span>
+                <span className="mt-2 block text-sm leading-relaxed text-ink-muted">{s.summary}</span>
               </Link>
             </li>
           ))}
