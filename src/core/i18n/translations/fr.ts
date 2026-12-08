@@ -107,6 +107,7 @@ export const fr = {
   'footer.rights': 'Tous droits réservés.',
   'footer.madeWith': 'Fait avec',
   'footer.madeIn': 'en Suisse',
+  'footer.payments': 'Paiement sécurisé avec',
   'footer.noReplacement': 'Ne remplace pas un conseil professionnel.',
   'footer.description':
     "Impulsions numériques pour l'orientation personnelle. Outils de réflexion basés sur le tarot et l'astrologie.",

@@ -109,6 +109,7 @@ export const it = {
   'footer.rights': 'Tutti i diritti riservati.',
   'footer.madeWith': 'Fatto con',
   'footer.madeIn': 'in Svizzera',
+  'footer.payments': 'Pagamento sicuro con',
   'footer.noReplacement': 'Non sostituisce la consulenza professionale.',
   'footer.description':
     'Impulsi digitali per orientamento personale. Strumenti di riflessione basati su tarocchi e astrologia.',

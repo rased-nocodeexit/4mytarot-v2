@@ -6,11 +6,12 @@
  * through the whole scene. On the left, clear of the cards behind a veil of the page colour:
  * the gold overline, a very large serif h1 whose last line is italic in gold foil, one
  * sentence, the foil button and a quiet second button. Along the bottom: the trust line as
- * three cells between hairlines. The site header is transparent over this scene.
+ * three highlighted tiles with an icon each. The site header is transparent over this scene.
  *
  * Performance: the h1 text is the LCP element. Until the 3D scene is ready (and without
  * WebGL / with reduced motion) the drawn card is a normal image in the same place.
  */
+import { Compass, EyeOff, MonitorSmartphone, ShieldCheck } from 'lucide-react'
 import type { Translator } from '@/i18n/server'
 import type { Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -26,6 +27,8 @@ export const plain = (label: string) => label.replace(/^\p{Extended_Pictographic
 /** Cards the drawn card cycles through, and the cards of the vortex (never the Star). */
 const DRAWN_CARDS = [18, 19, 10, 21, 1, 2]
 const ORBIT_CARDS = [0, 3, 11, 5, 14, 8, 16, 4, 7, 9, 19, 10, 21, 1, 2, 18]
+/** In the order of 'hero.disclaimer': digital, anonymous, self-reflection (no fortune telling). */
+const TRUST_ICONS = [MonitorSmartphone, EyeOff, Compass]
 
 export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; cms: HomeData['cms'] }) {
   const trust = t('hero.disclaimer')
@@ -73,18 +76,25 @@ export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; c
         </div>
       </div>
 
-      {/* Trust line: three cells between hairlines along the bottom of the scene. */}
-      <div className={cn(column, 'pb-6')}>
-        <p className="grid border-t border-line text-[0.82rem] text-ink-muted sm:grid-cols-3">
-          {trust.map((item, i) => (
-            <span key={item} className={cn('flex items-center justify-center gap-3 px-4 py-3 sm:py-5', i > 0 && 'border-t border-line sm:border-l sm:border-t-0')}>
-              <span aria-hidden className="text-accent">
-                ✦
+      {/* Trust line: the three promises as gold-rimmed tiles along the bottom of the scene
+          (the client's key points: 100 % digital, anonymous, no fortune telling). */}
+      <div className={cn(column, 'pb-8')}>
+        <p className="grid grid-cols-3 gap-2 sm:gap-4">
+          {trust.map((item, i) => {
+            const Icon = TRUST_ICONS[i] ?? ShieldCheck
+            return (
+              <span
+                key={item}
+                className="flex flex-col items-center gap-2 rounded-2xl bg-[color-mix(in_oklab,var(--surface)_70%,transparent)] px-2 py-4 text-center ring-1 ring-inset ring-[color-mix(in_oklab,var(--aura-1)_45%,transparent)] backdrop-blur-sm sm:flex-row sm:justify-center sm:gap-4 sm:px-5 sm:py-5 sm:text-left"
+              >
+                <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-full bg-[color-mix(in_oklab,var(--aura-1)_16%,transparent)] text-accent ring-1 ring-[color-mix(in_oklab,var(--aura-1)_55%,transparent)] sm:size-12">
+                  <Icon className="size-5 sm:size-6" strokeWidth={1.6} />
+                </span>
+                <span className="text-[0.86rem] font-semibold leading-tight tracking-wide text-ink sm:text-[1.08rem]">{item}</span>
+                {i < trust.length - 1 ? <span className="sr-only"> · </span> : null}
               </span>
-              {item}
-              {i < trust.length - 1 ? <span className="sr-only"> · </span> : null}
-            </span>
-          ))}
+            )
+          })}
         </p>
       </div>
     </section>

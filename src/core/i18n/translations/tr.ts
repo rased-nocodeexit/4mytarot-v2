@@ -103,6 +103,7 @@ export const tr = {
   'footer.rights': 'Tüm hakları saklıdır.',
   'footer.madeWith': 'İle yapıldı',
   'footer.madeIn': "İsviçre'de",
+  'footer.payments': 'Güvenli ödeme',
   'footer.noReplacement': 'Profesyonel danışmanlığın yerini tutmaz.',
   'footer.description':
     'Kişisel yönlendirme için dijital içgörüler. Tarot ve astroloji tabanlı yansıma araçları.',

@@ -103,6 +103,7 @@ export const en = {
   'footer.rights': 'All rights reserved.',
   'footer.madeWith': 'Made with',
   'footer.madeIn': 'in Switzerland',
+  'footer.payments': 'Secure payment with',
   'footer.noReplacement': 'Not a substitute for professional advice.',
   'footer.description':
     'Digital impulses for personal orientation. Tarot and astrology-based reflection tools.',

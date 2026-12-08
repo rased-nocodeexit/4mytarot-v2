@@ -105,6 +105,7 @@ export const es = {
   'footer.rights': 'Todos los derechos reservados.',
   'footer.madeWith': 'Hecho con',
   'footer.madeIn': 'en Suiza',
+  'footer.payments': 'Pago seguro con',
   'footer.noReplacement': 'No sustituye el asesoramiento profesional.',
   'footer.description':
     'Impulsos digitales para orientación personal. Herramientas de reflexión basadas en tarot y astrología.',

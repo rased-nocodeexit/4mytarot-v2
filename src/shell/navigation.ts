@@ -242,6 +242,7 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
       tagline: t('footer.tagline'),
       noAdvice: t('footer.noAdvice'),
       madeIn: `${t('footer.madeWith')} ♥ ${t('footer.madeIn')}`,
+      payments: t('footer.payments'),
       copyright: t('footer.copyright'),
       legal: t('footer.legal'),
       skip: locale === 'de' ? 'Zum Inhalt springen' : 'Skip to content',

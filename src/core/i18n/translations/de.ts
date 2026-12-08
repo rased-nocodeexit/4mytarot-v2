@@ -110,6 +110,7 @@ export const de = {
   'footer.rights': 'Alle Rechte vorbehalten.',
   'footer.madeWith': 'Mit',
   'footer.madeIn': 'in der Schweiz entwickelt',
+  'footer.payments': 'Sicher bezahlen mit',
   'footer.noReplacement': 'Kein Ersatz für professionelle Beratung.',
   'footer.description':
     'Digitale Impulse für persönliche Orientierung. Tarot- und Astrologie-basierte Reflexionshilfen.',

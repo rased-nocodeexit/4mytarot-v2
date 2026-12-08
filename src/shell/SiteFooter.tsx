@@ -5,6 +5,7 @@ import { Logo } from '@/ui/Logo'
 import { overlineClass } from '@/ui/page'
 import { CookieSettingsLink } from './CookieConsent'
 import type { NavModel } from './navigation'
+import { PaymentMarks } from './PaymentMarks'
 
 const colLink =
   'group/link inline-flex items-center gap-0 py-0.5 text-[0.95rem] text-ink-muted no-underline transition-colors duration-300 hover:text-ink'
@@ -24,7 +25,7 @@ function ColumnTitle({ children }: { children: string }) {
  * Footer (Noir & Or): four columns on the black canvas, opened by a foil hairline.
  * 1 the site — logo, the tagline, the social profiles as outlined chips; 2–3 the link
  * columns (every page is at most two clicks away via the HTML site map); 4 legal.
- * Below: the legal row.
+ * Below: the accepted payment methods, then the legal row.
  */
 export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkView[] }) {
   return (
@@ -92,6 +93,10 @@ export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkV
               </li>
             </ul>
           </nav>
+        </div>
+
+        <div className="border-t border-line py-6">
+          <PaymentMarks label={nav.labels.payments} />
         </div>
 
         <div className="flex flex-col gap-2 border-t border-line py-6 text-[0.82rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
