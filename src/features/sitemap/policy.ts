@@ -63,6 +63,9 @@ const ASTRO_KEYS: ReadonlySet<Route['key']> = new Set<Route['key']>([
   'retrogradePlanets',
   'retrogradesYear',
   'ascendantCalculator',
+  // Yearly horoscopes (German only so far, see src/routes/yearly.ts).
+  'yearlyHoroscope',
+  'yearlyHoroscopeSign',
 ])
 
 export function isSitemapRoute(route: Route): boolean {

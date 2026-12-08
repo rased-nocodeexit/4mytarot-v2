@@ -10,9 +10,11 @@ import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { CHINESE_SIGNS, LIFE_AREAS, WESTERN_SIGNS } from '@/routes/astro'
 import { SPREADS, calendarYears } from '@/routes/calendar'
 import { TAROT_GROUPS } from '@/routes/groups'
+import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
 import type { Locale } from '@/routes/locales'
 import { href, hrefOrNull, type Route } from '@/routes/registry'
+import { yearlyHoroscopeYears } from '@/routes/yearly'
 
 /** Verbatim from v1 SiteMapPage (L). */
 export const SITE_MAP_LABELS: Record<
@@ -254,6 +256,22 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
     { id: 'signs', title: l.signs, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'westernSign', sign: s }, sign(s))) },
     { id: 'daily', title: l.daily, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'dailyHoroscopeSign', sign: s }, `${l.daily} ${sign(s)}`)) },
     { id: 'weekly', title: l.weekly, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'weeklyHoroscopeSign', sign: s }, `${l.weekly} ${sign(s)}`)) },
+    // Yearly horoscopes: only languages and years with written texts (German 2027 so far).
+    ...yearlyHoroscopeYears(locale).flatMap((year) => {
+      const yc = yearlyCopy(locale)
+      if (!yc) return []
+      return [
+        {
+          id: `yearly-${year}`,
+          title: yc.hubTitle(year),
+          columns: 3 as const,
+          items: [
+            route({ key: 'yearlyHoroscope', year }, yc.hubTitle(year)),
+            ...WESTERN_SIGNS.map((s) => route({ key: 'yearlyHoroscopeSign', year, sign: s }, yc.linkLabel(year, sign(s)))),
+          ],
+        },
+      ]
+    }),
     ...LIFE_AREAS.map((area) => ({
       id: `area-${area}`,
       title: getLifeAreaName(area, locale),

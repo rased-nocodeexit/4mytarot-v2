@@ -273,8 +273,8 @@ export function PeriodSwitcher({ label, items }: { label: string; items: { href:
 
 const AREA_ICON = { love: Heart, career: Briefcase, finance: Coins, health: Activity } as const
 
-/** Items of the period switcher for one sign; `current` is 'day', 'week' or a life area. */
-export function periodItems(locale: Locale, sign: WesternSign, current: 'day' | 'week' | LifeArea, labels: { daily: string; weekly: string }) {
+/** Items of the period switcher for one sign; `current` is 'day', 'week' or a life area ('year': none of these, the yearly page adds its own item). */
+export function periodItems(locale: Locale, sign: WesternSign, current: 'day' | 'week' | 'year' | LifeArea, labels: { daily: string; weekly: string }) {
   return [
     { href: href(locale, { key: 'dailyHoroscopeSign', sign }), label: labels.daily, icon: <Sun />, current: current === 'day' },
     { href: href(locale, { key: 'weeklyHoroscopeSign', sign }), label: labels.weekly, icon: <Calendar />, current: current === 'week' },

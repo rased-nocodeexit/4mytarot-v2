@@ -31,6 +31,7 @@ import { TAROT_GROUPS, TAROT_GROUP_SLUGS, groupFromSlug, type TarotGroup } from 
 import { PRE_I18N_REDIRECTS } from './legacy'
 import { DEFAULT_LOCALE, LOCALES, isLocale, type Locale } from './locales'
 import { ROUTE_PATHS, type StaticRouteKey } from './paths'
+import { YEARLY_INTERNAL_SEGMENT, isYearlyHoroscopeYear, yearlyHoroscopeYears } from './yearly'
 
 export const PARTNER_SECTIONS = [
   'dashboard',
@@ -91,6 +92,10 @@ export type Route =
   | { key: 'retrogradesYear'; year: number }
   /** New in v2: /de/legesysteme/keltisches-kreuz/ */
   | { key: 'spread'; spread: Spread }
+  /** New in v2: /de/horoskope/2027/ (only years with written texts, see ./yearly) */
+  | { key: 'yearlyHoroscope'; year: number }
+  /** New in v2: /de/horoskope/2027/widder/ */
+  | { key: 'yearlyHoroscopeSign'; year: number; sign: WesternSign }
 
 export type Resolution = { kind: 'route'; locale: Locale; route: Route } | { kind: 'redirect'; location: string } | { kind: 'not-found'; locale: Locale | null }
 
@@ -110,7 +115,7 @@ const join = (...parts: string[]) => parts.filter(Boolean).join('/')
  * `structure`. Public URLs use structure = locale; internal app paths use 'en', so
  * the app/ folders have stable English names while DB slugs pass through unchanged.
  */
-function buildPath(locale: Locale, structure: Locale, route: Route): string | null {
+function buildPath(locale: Locale, structure: Locale, route: Route, internal = false): string | null {
   const p = ROUTE_PATHS[structure]
   let rest: string
   switch (route.key) {
@@ -177,6 +182,16 @@ function buildPath(locale: Locale, structure: Locale, route: Route): string | nu
     case 'spread':
       rest = join(p.tarotSpreads, SPREAD_SLUGS[structure][route.spread])
       break
+    case 'yearlyHoroscope':
+    case 'yearlyHoroscopeSign':
+      if (!isYearlyHoroscopeYear(locale, route.year)) return null
+      rest = join(
+        p.horoscopesOverview,
+        internal ? YEARLY_INTERNAL_SEGMENT : '',
+        String(route.year),
+        route.key === 'yearlyHoroscopeSign' ? westernSignSlug(structure, route.sign) : '',
+      )
+      break
     default:
       rest = p[route.key]
   }
@@ -197,7 +212,7 @@ export function href(locale: Locale, route: Route): string {
 
 /** The app/ path the proxy rewrites a public URL to (English folder names). */
 export function internalPath(locale: Locale, route: Route): string {
-  const path = buildPath(locale, 'en', route)
+  const path = buildPath(locale, 'en', route, true)
   if (!path) throw new Error(`Route ${route.key} does not exist in locale ${locale}`)
   return path
 }
@@ -276,6 +291,13 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
   if ((seg = stripPrefix(rest, p.weeklyHoroscope)) && seg.length === 1) {
     const sign = resolveWesternSign(locale, seg[0])
     return sign ? canonical({ key: 'weeklyHoroscopeSign', sign }, rest) : null
+  }
+  if ((seg = stripPrefix(rest, p.horoscopesOverview)) && seg.length <= 2 && /^\d{4}$/.test(seg[0])) {
+    const year = Number(seg[0])
+    if (!isYearlyHoroscopeYear(locale, year)) return null
+    if (seg.length === 1) return found({ key: 'yearlyHoroscope', year })
+    const sign = resolveWesternSign(locale, seg[1])
+    return sign ? canonical({ key: 'yearlyHoroscopeSign', year, sign }, rest) : null
   }
   if ((seg = stripPrefix(rest, p.horoscopesOverview)) && seg.length === 2) {
     const area = resolveLifeArea(locale, seg[0])
@@ -380,6 +402,10 @@ export function enumerateStaticRoutes(locale: Locale): Route[] {
   for (const year of calendarYears()) {
     routes.push({ key: 'retrogradesYear', year }, { key: 'moonCalendarYear', year })
     for (let month = 1; month <= 12; month++) routes.push({ key: 'moonCalendarMonth', year, month })
+  }
+  for (const year of yearlyHoroscopeYears(locale)) {
+    routes.push({ key: 'yearlyHoroscope', year })
+    for (const sign of WESTERN_SIGNS) routes.push({ key: 'yearlyHoroscopeSign', year, sign })
   }
   return routes
 }
