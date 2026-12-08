@@ -13,18 +13,21 @@ const colLink =
 /** A short gold dash that slides in before a link on hover. */
 const dash = 'h-px w-0 bg-[var(--aura-1)] transition-all duration-300 ease-out group-hover/link:mr-2.5 group-hover/link:w-4'
 
-/** Each social icon button in the platform's own colours (black ones get a hairline on the black canvas). */
+/**
+ * Each social icon button in the platform's own colours. Black ones get a hairline on the black
+ * canvas; filled colour circles look larger than black ones there, so their colour stops 1.5 px inside the edge (the icon keeps its size).
+ */
 const BRAND: Record<string, string> = {
-  instagram: 'bg-[radial-gradient(circle_at_30%_107%,#fdf497_0%,#fdf497_5%,#fd5949_45%,#d6249f_60%,#285AEB_90%)] text-white',
+  instagram: 'bg-[radial-gradient(circle_at_30%_107%,#fdf497_0%,#fdf497_5%,#fd5949_45%,#d6249f_60%,#285AEB_90%)] text-white p-[1.5px] bg-clip-content',
   tiktok: 'bg-black text-white ring-1 ring-inset ring-white/25 [&_svg]:[filter:drop-shadow(-1px_-1px_0_#25F4EE)_drop-shadow(1px_1px_0_#FE2C55)]',
-  youtube: 'bg-[#FF0000] text-white',
+  youtube: 'bg-[#FF0000] text-white p-[1.5px] bg-clip-content',
   x: 'bg-black text-white ring-1 ring-inset ring-white/25',
-  facebook: 'bg-[#1877F2] text-white',
-  pinterest: 'bg-[#E60023] text-white',
-  linkedin: 'bg-[#0A66C2] text-white',
-  whatsapp: 'bg-[#25D366] text-white',
-  telegram: 'bg-[#26A5E4] text-white',
-  snapchat: 'bg-[#FFFC00] text-black',
+  facebook: 'bg-[#1877F2] text-white p-[1.5px] bg-clip-content',
+  pinterest: 'bg-[#E60023] text-white p-[1.5px] bg-clip-content',
+  linkedin: 'bg-[#0A66C2] text-white p-[1.5px] bg-clip-content',
+  whatsapp: 'bg-[#25D366] text-white p-[1.5px] bg-clip-content',
+  telegram: 'bg-[#26A5E4] text-white p-[1.5px] bg-clip-content',
+  snapchat: 'bg-[#FFFC00] text-black p-[1.5px] bg-clip-content',
   threads: 'bg-black text-white ring-1 ring-inset ring-white/25',
 }
 
@@ -69,7 +72,7 @@ export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkV
                         aria-label={label}
                         title={label}
                         className={cn(
-                          'grid size-9 place-items-center rounded-full shadow-[0_6px_16px_-8px_rgb(0_0_0/0.8)] transition duration-300 hover:-translate-y-0.5 hover:brightness-110 [&>span>svg]:size-4',
+                          'grid size-8 place-items-center rounded-full shadow-[0_6px_16px_-8px_rgb(0_0_0/0.8)] transition duration-300 hover:-translate-y-0.5 hover:brightness-110 [&>span>svg]:size-[0.9rem]',
                           BRAND[s.platform.toLowerCase()] ?? 'bg-accent text-accent-ink',
                         )}
                       >
