@@ -223,8 +223,10 @@ export function AppNav({
 
   return (
     <>
-      {/* Desktop sidebar */}
-      <aside className="hidden lg:block">
+      {/* Desktop sidebar. The aside stretches over the whole row (the layouts' grids align
+          items to the start), so the sticky panel inside it stays put on screen while the
+          content scrolls; on its own height it had no room to stick and scrolled away. */}
+      <aside className="hidden lg:block lg:self-stretch">
         <div className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto [scrollbar-width:thin]">
           <nav aria-label={label}>
             {header ? <div className="mb-7">{header}</div> : null}
