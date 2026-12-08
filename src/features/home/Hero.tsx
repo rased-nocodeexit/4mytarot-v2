@@ -6,7 +6,7 @@
  * through the whole scene. On the left, clear of the cards behind a veil of the page colour:
  * the gold overline, a very large serif h1 whose last line is italic in gold foil, one
  * sentence, the foil button and a quiet second button. Along the bottom: the trust line as
- * three highlighted tiles with an icon each. The site header is transparent over this scene.
+ * one slim highlighted pill, an icon with each of the three promises. The site header is transparent over this scene.
  *
  * Performance: the h1 text is the LCP element. Until the 3D scene is ready (and without
  * WebGL / with reduced motion) the drawn card is a normal image in the same place.
@@ -76,21 +76,19 @@ export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; c
         </div>
       </div>
 
-      {/* Trust line: the three promises as gold-rimmed tiles along the bottom of the scene
-          (the client's key points: 100 % digital, anonymous, no fortune telling). */}
+      {/* Trust line: the three promises (the client's key points: 100 % digital, anonymous,
+          no fortune telling) in one slim gold-rimmed glass pill, centred under the scene;
+          on phones three small columns with the icon above the words. */}
       <div className={cn(column, 'pb-8')}>
-        <p className="grid grid-cols-3 gap-2 sm:gap-4">
+        <p className="mx-auto grid w-full max-w-sm grid-cols-3 divide-x divide-[color-mix(in_oklab,var(--aura-1)_22%,transparent)] rounded-2xl bg-[color-mix(in_oklab,var(--surface)_62%,transparent)] py-3 shadow-[0_18px_50px_-24px_hsl(42_90%_50%/0.45)] ring-1 ring-inset ring-[color-mix(in_oklab,var(--aura-1)_38%,transparent)] backdrop-blur-md sm:flex sm:w-fit sm:max-w-none sm:rounded-full sm:p-1.5">
           {trust.map((item, i) => {
             const Icon = TRUST_ICONS[i] ?? ShieldCheck
             return (
-              <span
-                key={item}
-                className="flex flex-col items-center gap-2 rounded-2xl bg-[color-mix(in_oklab,var(--surface)_70%,transparent)] px-2 py-4 text-center ring-1 ring-inset ring-[color-mix(in_oklab,var(--aura-1)_45%,transparent)] backdrop-blur-sm sm:flex-row sm:justify-center sm:gap-4 sm:px-5 sm:py-5 sm:text-left"
-              >
-                <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-full bg-[color-mix(in_oklab,var(--aura-1)_16%,transparent)] text-accent ring-1 ring-[color-mix(in_oklab,var(--aura-1)_55%,transparent)] sm:size-12">
-                  <Icon className="size-5 sm:size-6" strokeWidth={1.6} />
+              <span key={item} className="flex flex-col items-center gap-1.5 px-2 text-center sm:flex-row sm:gap-2.5 sm:px-5 sm:py-1.5">
+                <span aria-hidden className="grid size-7 shrink-0 place-items-center rounded-full bg-[color-mix(in_oklab,var(--aura-1)_15%,transparent)] text-accent ring-1 ring-inset ring-[color-mix(in_oklab,var(--aura-1)_45%,transparent)]">
+                  <Icon className="size-3.5" strokeWidth={1.8} />
                 </span>
-                <span className="text-[0.86rem] font-semibold leading-tight tracking-wide text-ink sm:text-[1.08rem]">{item}</span>
+                <span className="text-[0.76rem] font-medium leading-tight tracking-wide text-ink sm:whitespace-nowrap sm:text-[0.9rem]">{item}</span>
                 {i < trust.length - 1 ? <span className="sr-only"> · </span> : null}
               </span>
             )
