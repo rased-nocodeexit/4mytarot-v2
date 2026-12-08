@@ -10,6 +10,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { cacheLife } from 'next/cache'
 import { Calendar, Heart, Moon, Sparkles, Zap } from 'lucide-react'
+import { yearOfSign } from '@core/data/chineseSignGrammar'
 import { CHINESE_ZODIAC_SIGNS, getChineseZodiacSign } from '@core/data/chineseZodiacSigns'
 import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { FactTiles, IconTile, Medallion, SignBadge, cardClass, chipClass, labelCapsClass } from '@/features/astro/lumen'
@@ -123,8 +124,8 @@ export default async function ChineseZodiacAnimalPage(props: Props) {
               {t('nav.astrology.chineseHoroscope')}
             </>
           }
-          title={name}
-          titleClassName="sm:text-[4.4rem] lg:text-[5.4rem]"
+          title={locale === 'de' ? `Chinesisches Sternzeichen ${name}` : name}
+          titleClassName={locale === 'de' ? 'sm:text-[3.4rem] lg:text-[4.2rem]' : 'sm:text-[4.4rem] lg:text-[5.4rem]'}
           art={
             <Medallion
               tint={tint}
@@ -156,7 +157,7 @@ export default async function ChineseZodiacAnimalPage(props: Props) {
               <div aria-hidden className={cn('absolute -right-14 -top-14 -z-10 size-40 rounded-full opacity-60 blur-2xl dark:opacity-30', tint.orb)} />
               <h2 className={cn(labelCapsClass, 'flex items-center gap-2.5')}>
                 <Calendar className="size-4 text-accent" aria-hidden />
-                {t('chineseZodiac.years.title')}
+                {yearOfSign(locale, animal, t('chineseZodiac.years.title'), name, true)}
               </h2>
               <ul className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-5 lg:grid-cols-2">
                 {years.map((year) => (

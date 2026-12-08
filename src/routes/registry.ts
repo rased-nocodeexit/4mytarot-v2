@@ -250,6 +250,14 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
     return { kind: 'redirect', location: rest === 'admin' ? '/admin/' : `/${rest}/` }
   }
 
+  // Parent levels without a page of their own (breadcrumbs, or a visitor who shortens the
+  // URL): the daily and weekly horoscope folders go to the horoscope hub, the suits folder
+  // to the lexicon, instead of a 404.
+  if (rest === p.dailyHoroscope || rest === p.weeklyHoroscope) {
+    return { kind: 'redirect', location: href(locale, { key: 'horoscopesOverview' }) }
+  }
+  if (rest === p.tarotSuits) return { kind: 'redirect', location: href(locale, { key: 'lexicon' }) }
+
   let seg: string[] | null
 
   if ((seg = stripPrefix(rest, p.dailyHoroscope)) && seg.length === 1) {

@@ -62,7 +62,7 @@ export interface AscendantCopy {
 const de: AscendantCopy = {
   navAscendant: 'Aszendent berechnen',
   meta: {
-    title: 'Aszendent berechnen – kostenlos & genau | 4mytarot',
+    title: 'Aszendent berechnen: kostenlos, genau, mit Mondzeichen',
     description:
       'Aszendent berechnen mit Geburtsdatum, Geburtszeit und Geburtsort: kostenlos, ohne Anmeldung, mit Sonnen- und Mondzeichen und Deutung aller 12 Aszendenten.',
   },

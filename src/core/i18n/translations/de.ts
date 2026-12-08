@@ -9,12 +9,14 @@ export const de = {
   'pricesPage.meta.title': 'Tarot-Preise: Gratis starten | Ab €1,99 | 4mytarot',
   'pricesPage.meta.description':
     'Gratis starten oder Premium freischalten: Ab €1,99 Testphase. ✓ 7 Tage testen ✓ Jederzeit kündbar → Jetzt Preise vergleichen',
+  // The gallery is about the pictures; "Bedeutung" belongs to the lexicon (no two pages for one query).
   'gallery.meta.title':
-    'Tarot-Galerie: 78 Karten Bedeutung & Bilder | 4mytarot',
+    'Tarot-Galerie: alle 78 Tarotkarten in Bildern | 4mytarot',
   'gallery.meta.description':
-    'Alle 78 Tarotkarten erklärt: Bedeutung (aufrecht & umgekehrt), Keywords & Bilder. → Jetzt Karte nachschlagen oder Deutung starten!',
+    'Alle 78 Tarotkarten als Bilder: Große Arkana, Stäbe, Kelche, Schwerter und Münzen im Überblick. Karte antippen und die Bedeutung im Lexikon lesen.',
+  // The hub; "Tarot für Anfänger" is the title of its own article.
   'guide.meta.title':
-    'Tarot für Anfänger: Karten deuten lernen deutsch | 4mytarot',
+    'Tarot Ratgeber: Tarot lernen, legen & Karten deuten',
   'guide.meta.description':
     'Wie tarotkarten interpretieren? Tarotkarten auslegen lernen auf Deutsch. Kartenbedeutungen, Legetechniken & Tipps. → Jetzt lesen & starten!',
   'dailyCard.meta.title':
@@ -7087,29 +7089,32 @@ export const de = {
     'Wochenhoroskop {sign}: Horoskop diese Woche | 4mytarot',
   'horoscope.weekly.meta.description':
     'Dein kostenloses Wochenhoroskop für {sign}. Chancen, Herausforderungen & kosmische Tipps für die kommenden Tage. Jetzt lesen.',
+  // The life-area pages are weekly texts: the titles say so (not "heute").
   'horoscope.lifeArea.love.meta.title':
-    'Liebeshoroskop {sign} | Beziehung & Partnerschaft | 4mytarot.com',
+    'Liebeshoroskop {sign}: Singles & Paare diese Woche',
   'horoscope.lifeArea.love.meta.description':
-    'Liebeshoroskop für {sign} heute. Erfahre was die Sterne für deine Beziehung, Singles & emotionale Verbindungen bereithalten.',
+    'Liebeshoroskop {sign} für diese Woche: was die Sterne Singles und Paaren raten, mit Mondstand und Tarotkarte der Woche. Kostenlos lesen.',
   'horoscope.lifeArea.career.meta.title':
-    'Berufshoroskop {sign} | Karriere & Erfolg | 4mytarot.com',
+    'Berufshoroskop {sign}: Karriere diese Woche | 4mytarot',
   'horoscope.lifeArea.career.meta.description':
-    'Karrierehoroskop für {sign}. Berufliche Chancen, Herausforderungen & optimale Zeitpunkte für wichtige Entscheidungen.',
+    'Berufshoroskop {sign} für diese Woche: berufliche Chancen, Herausforderungen und gute Zeitpunkte für wichtige Entscheidungen. Kostenlos lesen.',
   'horoscope.lifeArea.finance.meta.title':
-    'Finanzhoroskop {sign} | Geld & Wohlstand | 4mytarot.com',
+    'Finanzhoroskop {sign}: Geld diese Woche | 4mytarot',
   'horoscope.lifeArea.finance.meta.description':
     'Finanzhoroskop für {sign}. Kosmische Einflüsse auf Geld, Investitionen & finanzielle Entscheidungen. Heute & diese Woche.',
   'horoscope.lifeArea.health.meta.title':
-    'Gesundheitshoroskop {sign} | Wohlbefinden | 4mytarot.com',
+    'Gesundheitshoroskop {sign}: Wohlbefinden diese Woche',
   'horoscope.lifeArea.health.meta.description':
     'Gesundheitshoroskop für {sign}. Energie, Vitalität & Wohlbefinden-Tipps basierend auf den Sternen. Achtsam durchs Leben.',
 
   // Tarot Online Landing Page - SEO optimiert für "Tarot Karten legen", "Tarotkarten legen"
+  // "How it works" intent: home, /tarot-legen-online-kostenlos/, /erste-karte/ and /legung/
+  // already chase "Tarot kostenlos legen / ziehen" (keyword research 2026-12, row 4).
   'tarotOnline.meta.title':
-    'Tarot online: Tarotkarten ziehen & sofort deuten | 4mytarot',
+    'Tarot legen online: so funktioniert deine Legung | 4mytarot',
   'tarotOnline.meta.description':
-    'Tarot online mit allen 78 Karten: Tarotkarten ziehen, Legung wählen und sofort deuten – zu Liebe, Beruf und Zukunft. Anonym und ohne Anmeldung.',
-  'tarotOnline.h1': 'Tarot Karten legen – online, kostenlos & sofort',
+    'Tarot legen online, Schritt für Schritt: Frage formulieren, Legesystem wählen, Karten ziehen und die Deutung lesen. Mit allen 78 Karten, anonym.',
+  'tarotOnline.h1': 'Tarot legen online: so funktioniert es',
   'tarotOnline.intro.text':
     'Tarot online lesen – kostenlos und sofort! Lege jetzt Tarot Karten online: Deine direkte Methode, um Klarheit bei Liebe, Beruf und Lebensfragen zu gewinnen. Auf 4mytarot.com kannst du ohne Anmeldung Tarotkarten legen und erhältst sofort deine persönliche Deutung auf Deutsch.',
   'tarotOnline.cta.button': 'Jetzt Tarot Karten legen – kostenlos',

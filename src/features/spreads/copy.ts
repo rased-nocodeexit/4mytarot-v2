@@ -181,9 +181,9 @@ const de: SpreadsCopy = {
   spreads: {
     basic: {
       title: '3-Karten-Legung: Vergangenheit, Gegenwart, Zukunft',
-      metaTitle: '3-Karten-Legung: Tarot einfach erklärt | 4mytarot',
+      metaTitle: 'Tarot 3-Karten-Legesystem: Bedeutung & Anleitung | 4mytarot',
       metaDescription:
-        'Die 3-Karten-Legung im Tarot: Vergangenheit, Gegenwart und Zukunft. Bedeutung der Positionen, passende Fragen und ein Beispiel – kostenlos legen.',
+        'Tarot 3-Karten-Legesystem: Vergangenheit, Gegenwart, Zukunft. Bedeutung der Positionen, passende Fragen und ein Beispiel. Danach kostenlos legen.',
       bestFor: 'Schneller Überblick, Einstieg, klare Fragen',
       purpose:
         'Die 3-Karten-Legung ist das klassische Einstiegs-Legesystem. Drei Karten zeigen den Bogen deines Themas: was dich hierher geführt hat, wo du jetzt stehst und wohin sich die Energie bewegt. Sie ist schnell gelegt, leicht zu lesen und trotzdem erstaunlich aufschlussreich.',
@@ -212,9 +212,9 @@ const de: SpreadsCopy = {
     },
     loveCross: {
       title: 'Liebeskreuz: das Tarot-Legesystem für Beziehungen',
-      metaTitle: 'Liebeskreuz Tarot: Legesystem für die Liebe | 4mytarot',
+      metaTitle: 'Tarot Legesystem Liebe & Beziehung: Liebeskreuz | 4mytarot',
       metaDescription:
-        'Das Liebeskreuz im Tarot: 5 Karten für Beziehungsfragen – du, dein Gegenüber, Verbindung, Herausforderung, Ausgang. Positionen, Fragen und Beispiel.',
+        'Tarot Legesystem für Liebe und Beziehung: das Liebeskreuz mit 5 Karten. Du, dein Gegenüber, Verbindung, Herausforderung und Ausblick, mit Beispiel.',
       bestFor: 'Beziehungen, Dating, Verbindung zu einem Menschen',
       purpose:
         'Das Liebeskreuz richtet den Blick auf eine Verbindung zwischen zwei Menschen. Es zeigt deine Seite, die Energie deines Gegenübers, was euch verbindet, was zwischen euch steht und wohin sich die Beziehung entwickeln kann. Es eignet sich für Partnerschaften genauso wie für ein Kennenlernen, eine Freundschaft oder eine Familienbeziehung.',
@@ -316,9 +316,9 @@ const de: SpreadsCopy = {
     },
     decisionMirror: {
       title: 'Entscheidungs-Spiegel: Tarot für wichtige Entscheidungen',
-      metaTitle: 'Entscheidungs-Spiegel: Tarot bei Entscheidungen | 4mytarot',
+      metaTitle: 'Tarot Legesystem Entscheidung: 3 Karten | 4mytarot',
       metaDescription:
-        'Der Entscheidungs-Spiegel: 3 Karten für wichtige Entscheidungen – Chance, Risiko und der innere Kern. Keine Ja-Nein-Antwort, sondern neue Perspektiven.',
+        'Tarot Legesystem für Entscheidungen: 3 Karten zeigen Chance, Risiko und den inneren Kern. Kein Ja oder Nein, sondern Klarheit über deine Optionen.',
       bestFor: 'Wichtige Entscheidungen, Abwägen, eigene Motive',
       purpose:
         'Der Entscheidungs-Spiegel gibt dir keine Ja-Nein-Antwort. Er sortiert deine Gedanken: Die erste Karte zeigt, was für einen Schritt spricht, die zweite, was dich zurückhalten könnte, und die dritte das eigentliche Thema hinter deiner Entscheidung – das, worum es dir im Kern geht.',

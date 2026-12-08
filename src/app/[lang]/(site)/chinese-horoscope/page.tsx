@@ -8,6 +8,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowRight, Calculator, Calendar, Moon } from 'lucide-react'
+import { yearOfSign } from '@core/data/chineseSignGrammar'
 import { CHINESE_ZODIAC_SIGNS, getChineseZodiacSign, type ChineseElement } from '@core/data/chineseZodiacSigns'
 import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { AnimalRing, CtaFeatures, IconTile, Medallion, SignMedallion, cardClass } from '@/features/astro/lumen'
@@ -93,7 +94,7 @@ export default async function ChineseHoroscopePage(props: Props) {
             <Medallion tint={currentTint} symbol={currentSign.emoji} emoji className="mx-0 w-28 shrink-0 sm:w-36" />
           </div>
           <h2 id="current-year" className="mt-2 hyphens-auto text-[2.2rem] font-[450] leading-[1.04] tracking-[-0.02em] text-ink sm:text-[3rem]">
-            {current.year} – {t('chineseZodiac.yearOf')} {t(`chineseZodiac.${current.signKey}`)}
+            {current.year} – {yearOfSign(locale, current.signKey as ChineseSign, t('chineseZodiac.yearOf'), t(`chineseZodiac.${current.signKey}`))}
           </h2>
           <p className="mt-5 flex flex-wrap gap-2 text-sm">
             <span className={cn('rounded-full px-3.5 py-1.5 font-bold', currentTint.solid)}>{t(`chineseElements.${current.element}`)}</span>

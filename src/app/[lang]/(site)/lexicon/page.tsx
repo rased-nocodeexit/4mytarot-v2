@@ -82,7 +82,7 @@ export default async function LexiconPage(props: Props) {
               {entries.length} / {CARD_COUNT} {t('lexicon.cardsAvailable')}
             </>
           }
-          title={t('lexicon.title')}
+          title={locale === 'de' ? 'Tarot Karten Bedeutung: alle 78 Karten' : t('lexicon.title')}
           intro={<p>{t('lexicon.subtitle')}</p>}
           art={<CardFan ids={[1, 2, 9]} />}
         />

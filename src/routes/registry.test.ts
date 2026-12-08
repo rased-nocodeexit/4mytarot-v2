@@ -114,6 +114,12 @@ describe('redirects', () => {
     ['/de/horoskope/beruf/leo/', '/de/horoskope/karriere/loewe/'],
     ['/de/chinesische-sternzeichen/ochse/', '/de/chinesische-sternzeichen/bueffel/'],
     ['/de/chinesische-sternzeichen/ox/', '/de/chinesische-sternzeichen/bueffel/'],
+    // Parent folders without a page of their own
+    ['/de/horoskope/heute/', '/de/horoskope/'],
+    ['/de/horoskope/woche/', '/de/horoskope/'],
+    ['/en/horoscopes/today/', '/en/horoscopes/'],
+    ['/de/tarotkarten/', '/de/lexikon/'],
+    ['/en/tarot-cards/', '/en/lexicon/'],
     // v1 admin under each locale → single /admin/
     ['/de/admin/', '/admin/'],
     ['/en/admin/users/', '/admin/users/'],

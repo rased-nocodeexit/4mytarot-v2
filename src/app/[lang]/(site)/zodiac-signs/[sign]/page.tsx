@@ -118,8 +118,8 @@ export default async function ZodiacSignPage(props: Props) {
       <article className="pb-6">
         <PageHeader
           eyebrow={t('zodiac.overview.badge')}
-          title={name}
-          titleClassName="sm:text-[4.4rem] lg:text-[5.4rem]"
+          title={locale === 'de' ? `Sternzeichen ${name}` : name}
+          titleClassName={locale === 'de' ? 'sm:text-[3.6rem] lg:text-[4.4rem]' : 'sm:text-[4.4rem] lg:text-[5.4rem]'}
           intro={<p className="font-serif text-[1.45rem] italic leading-snug text-ink-muted sm:text-[1.75rem]">{summary}</p>}
           actions={
             <>
