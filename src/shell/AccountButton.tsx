@@ -3,19 +3,14 @@
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import { CircleUserRound } from 'lucide-react'
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
-import { onSessionChanged } from '@/features/session/client'
 import { NewContentBadge, NewContentLinks } from '@/features/member/dashboard/NotificationBadge.client'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
-
-interface SessionInfo {
-  user?: { name?: string | null; email?: string | null; roles?: string[] }
-}
+import { displayName, useSessionInfo } from './useSessionInfo'
 
 /**
- * Login link or account menu. The header is static (cached for everyone), so the
- * signed-in state is read after hydration from /api/auth/session.
+ * Login link or account menu (v1: the trigger shows the user's name on wider screens). The
+ * header is static (cached for everyone), so the signed-in state is read after hydration.
  */
 export function AccountButton({
   locale,
@@ -29,23 +24,7 @@ export function AccountButton({
   /** Extra classes for the login link / account trigger (e.g. light text on the dark header). */
   className?: string
 }) {
-  const [session, setSession] = useState<SessionInfo | null>(null)
-
-  useEffect(() => {
-    let alive = true
-    const load = () =>
-      fetch('/api/auth/session', { cache: 'no-store' })
-        .then((r) => (r.ok ? r.json() : null))
-        .then((data: SessionInfo | null) => alive && setSession(data))
-        .catch(() => {})
-    load()
-    // The header survives client navigations: after a login without a page load, ask again.
-    const off = onSessionChanged(load)
-    return () => {
-      alive = false
-      off()
-    }
-  }, [])
+  const session = useSessionInfo()
 
   if (!session?.user) {
     return (
@@ -56,11 +35,15 @@ export function AccountButton({
   }
 
   const roles = session.user.roles ?? []
+  const name = displayName(session.user)
   return (
     <DropdownMenu.Root>
-      <DropdownMenu.Trigger className={cn('relative grid size-10 place-items-center rounded-full text-ink/80 transition hover:bg-ink/[0.05] hover:text-ink', className)}
-        aria-label={labels.myAccount}>
-        <CircleUserRound className="size-5" aria-hidden />
+      <DropdownMenu.Trigger
+        className={cn('relative flex h-10 min-w-10 items-center justify-center gap-2 rounded-full px-2.5 text-ink/80 transition hover:bg-ink/[0.05] hover:text-ink', className)}
+        aria-label={labels.myAccount}
+      >
+        <CircleUserRound className="size-5 shrink-0" aria-hidden />
+        {name ? <span className="hidden max-w-[9rem] truncate text-sm font-semibold xl:inline">{name}</span> : null}
         {/* v1: gold badge when this week's impulse or this month's message is unseen. */}
         <NewContentBadge locale={locale} />
       </DropdownMenu.Trigger>

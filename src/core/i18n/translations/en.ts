@@ -5430,7 +5430,7 @@ export const en = {
     'With Premium you get unlimited access to all features, while single purchases only apply to one reading.',
   'premium.faq.payment.q': 'What payment methods are accepted?',
   'premium.faq.payment.a':
-    'We accept credit cards, debit cards, PayPal, Apple Pay, Google Pay and SEPA direct debit through our secure payment partner Stripe.',
+    'We accept credit and debit cards (Visa, Mastercard and others), Apple Pay and Google Pay, and depending on your country further methods such as Klarna, securely through our payment partner Stripe. The payment step shows which methods are available to you.',
 
   // Life Area Horoscope PDF
   'lifeAreaHoroscope.currentEnergy': 'Current Energy',

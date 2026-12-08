@@ -5556,7 +5556,7 @@ export const de = {
     'Mit Premium erhältst du unlimitierten Zugang zu allen Features, während Einzelkäufe nur für eine einzige Legung gelten.',
   'premium.faq.payment.q': 'Welche Zahlungsarten werden akzeptiert?',
   'premium.faq.payment.a':
-    'Wir akzeptieren Kreditkarten, Debitkarten, PayPal, Apple Pay, Google Pay und SEPA-Lastschrift über unseren sicheren Zahlungspartner Stripe.',
+    'Wir akzeptieren Kredit- und Debitkarten (Visa, Mastercard u. a.), Apple Pay und Google Pay sowie je nach Land weitere Zahlungsarten wie Klarna, sicher über unseren Zahlungspartner Stripe. Welche Zahlungsarten dir zur Verfügung stehen, siehst du im Bezahlschritt.',
 
   // Life Area Horoscope PDF
   'lifeAreaHoroscope.currentEnergy': 'Aktuelle Energie',

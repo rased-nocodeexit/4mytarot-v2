@@ -2,13 +2,13 @@
 
 /**
  * The stage of the home premium showcase: one large dark vitrine with a foil edge (dark on
- * both themes) that holds a real 3D scene (./showcase-scene, three.js) — seven tarot cards
- * in a ring around a glowing sphere — and, as HTML over and under it, the chosen feature
- * (large foil numeral, name, text), two arrows and seven numbered tabs whose top line fills
- * while the ring advances on its own.
+ * both themes) that holds a real 3D scene (./showcase-scene, three.js) — one tarot card per
+ * feature in a ring around a glowing sphere — and, as HTML over and under it, the chosen
+ * feature (large foil numeral, name, text), two arrows and one numbered tab per feature whose
+ * top line fills while the ring advances on its own.
  *
  * SEO / a11y / performance: the titles are server-rendered <h3><button aria-pressed> tabs
- * and all seven descriptions are in the HTML. The canvas is aria-hidden. three.js and the
+ * and all descriptions are in the HTML. The canvas is aria-hidden. three.js and the
  * card textures load only when the stage comes near the viewport; until then (and without
  * WebGL or with reduced motion) the chosen card is shown as a normal image, so the stage is
  * never empty. All boxes have fixed heights (no shift).
@@ -180,12 +180,13 @@ export function ShowcaseStage({ items, actions }: { items: StageItem[]; actions:
           </div>
         </div>
 
-        {/* Seven tabs; the top line of the chosen one fills while the ring advances. */}
-        <ul className="relative grid grid-cols-2 border-t border-line sm:grid-cols-4 lg:grid-cols-7">
+        {/* One tab per feature (nine: a 3 × 3 grid, one row on wide screens); the top line
+            of the chosen one fills while the ring advances. */}
+        <ul className="relative grid grid-cols-3 border-t border-line xl:grid-cols-9">
           {items.map((item, i) => {
             const on = i === active
             return (
-              <li key={item.key} className="relative border-b border-line lg:border-b-0 lg:border-r lg:last:border-r-0">
+              <li key={item.key} className="relative min-w-0 border-b border-line xl:border-b-0 xl:border-r xl:last:border-r-0">
                 <span aria-hidden className={cn('pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,hsl(43_80%_60%/0.18),transparent_75%)] transition-opacity duration-500', on ? 'opacity-100' : 'opacity-0')} />
                 <span aria-hidden className="absolute inset-x-0 -top-px block h-0.5 overflow-hidden">
                   {on ? (
@@ -210,7 +211,7 @@ export function ShowcaseStage({ items, actions }: { items: StageItem[]; actions:
                     aria-pressed={on}
                     onClick={() => go(i)}
                     className={cn(
-                      'group flex min-h-[5.75rem] w-full flex-col items-start gap-2 px-4 py-4 text-left transition-colors duration-300 sm:px-5',
+                      'group flex min-h-[5.75rem] w-full flex-col items-start gap-2 px-3 py-4 text-left transition-colors duration-300 sm:px-5 xl:px-3.5',
                       on ? 'text-ink' : 'text-ink-muted hover:bg-white/[0.04] hover:text-ink',
                     )}
                   >
@@ -218,7 +219,8 @@ export function ShowcaseStage({ items, actions }: { items: StageItem[]; actions:
                       <span className={cn('font-serif text-[1.25rem] leading-none tabular-nums transition-colors', on ? 'text-accent' : 'text-ink-muted group-hover:text-accent')}>{pad(i + 1)}</span>
                       <span className={cn('transition-colors', on ? 'text-accent' : 'text-ink-muted/70 group-hover:text-accent')}>{item.icon}</span>
                     </span>
-                    <span className={cn('hyphens-auto', on && 'font-medium')}>{item.title}</span>
+                    {/* Long German compounds: hyphenate, and never spill into the next tab. */}
+                    <span className={cn('w-full hyphens-auto break-words text-[0.8rem] sm:text-[0.88rem]', on && 'font-medium')}>{item.title}</span>
                   </button>
                 </h3>
               </li>

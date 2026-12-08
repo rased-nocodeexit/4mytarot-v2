@@ -5629,7 +5629,7 @@ export const it = {
     'Con Premium ottieni accesso illimitato a tutte le funzionalità, mentre gli acquisti singoli si applicano solo a una lettura.',
   'premium.faq.payment.q': 'Quali metodi di pagamento sono accettati?',
   'premium.faq.payment.a':
-    'Accettiamo carte di credito, carte di debito, PayPal, Apple Pay, Google Pay e addebito diretto SEPA tramite il nostro partner di pagamento sicuro Stripe.',
+    'Accettiamo carte di credito e di debito (Visa, Mastercard e altre), Apple Pay e Google Pay e, a seconda del paese, altri metodi come Klarna, in modo sicuro tramite il nostro partner di pagamento Stripe. Nel passaggio di pagamento vedi quali metodi sono disponibili per te.',
 
   // Life Area Horoscope PDF
   'lifeAreaHoroscope.currentEnergy': 'Energia Attuale',

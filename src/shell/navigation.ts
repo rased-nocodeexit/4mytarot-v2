@@ -30,6 +30,8 @@ export interface NavModel {
   home: string
   readingCta: NavLink
   menus: { id: 'tarot' | 'astrology' | 'more'; label: string; groups: NavGroup[] }[]
+  /** v1 astrology mega menu: the gold "Premium Horoskope" box (desktop) / button (mobile). */
+  astrologyPremium: { title: string; description: string; cta: NavLink }
   footer: { title: string; links: NavLink[] }[]
   legal: NavLink[]
   account: { login: string; dashboard: string; profile: string; partnerDashboard: string }
@@ -167,6 +169,11 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
       { id: 'astrology', label: t('nav.astrology'), groups: astrologyGroups },
       { id: 'more', label: t('nav.more'), groups: moreGroups },
     ],
+    astrologyPremium: {
+      title: t('nav.premium'),
+      description: t('nav.astrology.premiumDescription'),
+      cta: link({ key: 'premium' }, t('nav.astrology.premiumHoroscopes')),
+    },
     footer: [
       {
         title: t('footer.platform'),
@@ -223,7 +230,9 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
     labels: {
       login: t('auth.login'),
       logout: t('auth.logout'),
-      myAccount: t('auth.myAccount'),
+      // v1 header: "Mein Bereich" (dashboard.title), not "Mein Konto".
+      myAccount: t('dashboard.title'),
+      home: t('nav.home'),
       profile: t('profile.title'),
       partner: t('partner.headerLink'),
       menu: t('nav.toggleMenu'),

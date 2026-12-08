@@ -5371,7 +5371,7 @@ export const tr = {
     'Premium ile tüm özelliklere sınırsız erişim elde edersin, tekli satın almalar ise sadece bir okuma için geçerlidir.',
   'premium.faq.payment.q': 'Hangi ödeme yöntemleri kabul edilir?',
   'premium.faq.payment.a':
-    'Kredi kartları, banka kartları, PayPal, Apple Pay, Google Pay ve güvenli ödeme ortağımız Stripe aracılığıyla SEPA doğrudan borçlandırma kabul ediyoruz.',
+    'Kredi ve banka kartlarını (Visa, Mastercard ve diğerleri), Apple Pay ve Google Pay ile ülkene göre Klarna gibi başka yöntemleri, ödeme ortağımız Stripe aracılığıyla güvenle kabul ediyoruz. Hangi yöntemlerin sana açık olduğunu ödeme adımında görürsün.',
 
   // Life Area Horoscope PDF
   'lifeAreaHoroscope.currentEnergy': 'Mevcut Enerji',

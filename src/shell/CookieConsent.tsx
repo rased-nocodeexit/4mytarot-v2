@@ -118,6 +118,8 @@ export function CookieConsent({ privacyHref }: { privacyHref: string }) {
           <p id="consent-title" className="font-serif text-[1.45rem] font-[450] leading-tight tracking-[-0.01em] text-ink">
             {t('cookies.title')}
           </p>
+          {/* v1's subtitle under the title. */}
+          <p className="mt-0.5 text-[0.8rem] font-medium text-accent">{t('cookies.subtitle')}</p>
           <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
             {t('cookies.description')}{' '}
             <Link href={privacyHref} className="font-semibold text-link underline decoration-accent/40 underline-offset-2 hover:decoration-accent">

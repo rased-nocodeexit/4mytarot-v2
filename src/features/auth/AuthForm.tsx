@@ -136,7 +136,8 @@ export function AuthForm({
     if (!res.ok) return setError(res.error === 'user_exists' ? t('auth.userExists') : t('auth.registerError'))
     trackSignUp('email') // v1 Auth.tsx GTM event
     setLeaked(0)
-    setNotice(t('auth.verifyInboxHint'))
+    // v1 toast: "Erfolgreich registriert" + the inbox hint.
+    setNotice(`${t('auth.registerSuccess')}. ${t('auth.verifyInboxHint')}`)
     setView('verifyEmail')
   }
 
@@ -169,8 +170,13 @@ export function AuthForm({
   async function resend() {
     if (!email) return setError(t('auth.enterEmailFirst'))
     setBusy(true)
-    await post('/api/auth/resend-verification', { email, locale })
+    const res = await post('/api/auth/resend-verification', { email, locale })
     setBusy(false)
+    if (!res.ok) {
+      setNotice(null)
+      return setError(t('auth.resendFailed'))
+    }
+    setError(null)
     setNotice(`${t('auth.verificationEmailSent')} ${t('auth.checkInboxSpam')}`)
   }
 
@@ -398,8 +404,8 @@ export function AuthForm({
               >
                 {t('auth.passwordLeakedChooseAnother')}
               </button>
-              <button type="button" className={buttonClass('ghost', 'sm', 'h-11 sm:h-9')} onClick={(e) => register(e as unknown as FormEvent, true)}>
-                {t('auth.passwordLeakedContinue')}
+              <button type="button" disabled={busy} className={buttonClass('ghost', 'sm', 'h-11 sm:h-9')} onClick={(e) => register(e as unknown as FormEvent, true)}>
+                {busy ? t('auth.checkingPassword') : t('auth.passwordLeakedContinue')}
               </button>
             </div>
           </div>

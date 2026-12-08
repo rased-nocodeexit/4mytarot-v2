@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight, ChevronDown } from 'lucide-react'
+import { ArrowRight, ChevronDown, Crown } from 'lucide-react'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
 import { Logo } from '@/ui/Logo'
@@ -98,7 +98,7 @@ export function SiteHeader({ locale, nav }: { locale: Locale; nav: NavModel }) {
           <Link href={nav.readingCta.href} className={buttonClass('primary', 'sm', 'ml-2 hidden h-10 px-5 sm:inline-flex')}>
             {nav.readingCta.label}
           </Link>
-          <MobileMenu nav={nav} />
+          <MobileMenu nav={nav} locale={locale} />
         </div>
       </div>
     </header>
@@ -135,6 +135,7 @@ function Sheet({ menu, nav }: { menu: Menu; nav: NavModel }) {
                   <Column key={group.title} group={group} />
                 ))}
               </div>
+              {menu.id === 'astrology' ? <PremiumStrip premium={nav.astrologyPremium} /> : null}
             </div>
           ) : (
             <ul className="grid grid-cols-5 gap-10">
@@ -154,7 +155,33 @@ function Sheet({ menu, nav }: { menu: Menu; nav: NavModel }) {
   )
 }
 
+/** v1 astrology mega menu: the gold Premium box along the bottom of the sheet. */
+function PremiumStrip({ premium }: { premium: NavModel['astrologyPremium'] }) {
+  return (
+    <div className="col-span-2 flex items-center gap-5 rounded-2xl bg-[linear-gradient(90deg,color-mix(in_oklab,var(--aura-1)_14%,transparent),color-mix(in_oklab,var(--aura-1)_4%,transparent))] px-5 py-4 ring-1 ring-inset ring-[color-mix(in_oklab,var(--aura-1)_35%,transparent)]">
+      <span className="flex shrink-0 items-center gap-2 font-semibold text-accent">
+        <Crown className="size-5" aria-hidden />
+        {premium.title}
+      </span>
+      <p className="flex-1 text-sm text-ink-muted">{premium.description}</p>
+      <Link href={premium.cta.href} className={buttonClass('primary', 'sm', 'h-10 shrink-0 px-5')}>
+        {premium.cta.label}
+      </Link>
+    </div>
+  )
+}
+
 const sheetLink = '-mx-2.5 block rounded-lg px-2.5 py-1.5 text-[0.92rem] text-ink/85 no-underline transition-colors hover:bg-ink/[0.06] hover:text-ink'
+
+/** A link of a sheet column, with v1's one-line description under it where there is one. */
+function SheetLink({ item }: { item: NavGroup['links'][number] }) {
+  return (
+    <Link href={item.href} className={sheetLink}>
+      {item.label}
+      {item.description ? <span className="mt-0.5 block text-[0.78rem] leading-snug text-ink-muted">{item.description}</span> : null}
+    </Link>
+  )
+}
 
 /** One column: the pages first, then a compact grid for the twelve signs, then the rest. */
 function Column({ group }: { group: NavGroup }) {
@@ -169,9 +196,7 @@ function Column({ group }: { group: NavGroup }) {
       <ul>
         {before.map((item) => (
           <li key={item.href}>
-            <Link href={item.href} className={sheetLink}>
-              {item.label}
-            </Link>
+            <SheetLink item={item} />
           </li>
         ))}
       </ul>
@@ -195,9 +220,7 @@ function Column({ group }: { group: NavGroup }) {
         <ul>
           {after.map((item) => (
             <li key={item.href}>
-              <Link href={item.href} className={sheetLink}>
-                {item.label}
-              </Link>
+              <SheetLink item={item} />
             </li>
           ))}
         </ul>

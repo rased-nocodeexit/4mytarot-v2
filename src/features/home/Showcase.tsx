@@ -1,11 +1,11 @@
 /**
  * The home premium showcase (Noir & Or): a real 3D stage. Every premium feature is one Major
- * Arcana card; the seven cards stand in a ring around a glowing sphere inside a large dark
+ * Arcana card; the nine cards (v1's six feature tiles plus three newer ones) stand in a ring around a glowing sphere inside a large dark
  * vitrine (./ShowcaseStage.client, three.js). This server part gathers the existing strings,
  * so every title and every description is in the HTML.
  */
 import type { ReactNode } from 'react'
-import { Brain, Calendar, Crown, Layers, Scale, Sparkles, Sun, type LucideIcon } from 'lucide-react'
+import { Brain, Calendar, Crown, Layers, MessageCircle, Scale, Sparkles, Sun, Target, type LucideIcon } from 'lucide-react'
 import type { Translator } from '@/i18n/server'
 import { cn } from '@/ui/cn'
 import { overlinePillClass } from '@/ui/page'
@@ -23,9 +23,10 @@ export function FeatureShowcase({ t, actions }: { t: T; actions: ReactNode }) {
   )
   /** Feature → Major Arcana card that fits it, icon and the existing title/description. */
   const features: { key: string; cardId: number; icon: LucideIcon; title: string; description: string; exclusive?: boolean }[] = [
-    { key: 'result', cardId: 0, icon: Layers, title: t('readingPreview.title'), description: t('featureShowcase.personalized.description') },
+    { key: 'result', cardId: 0, icon: Layers, title: t('featureShowcase.personalized.title'), description: t('featureShowcase.personalized.description') },
     { key: 'astro', cardId: 19, icon: Sun, title: t('featureShowcase.astroProfile.title'), description: t('featureShowcase.astroProfile.description') },
     { key: 'weekly', cardId: 10, icon: Calendar, title: t('featureShowcase.weeklyImpulse.title'), description: t('featureShowcase.weeklyImpulse.description') },
+    { key: 'monthly', cardId: 18, icon: MessageCircle, title: t('featureShowcase.monthlyMessage.title'), description: t('featureShowcase.monthlyMessage.description') },
     {
       key: 'annual',
       cardId: 21,
@@ -34,6 +35,7 @@ export function FeatureShowcase({ t, actions }: { t: T; actions: ReactNode }) {
       description: t('featureShowcase.annualReading.description'),
       exclusive: true,
     },
+    { key: 'tips', cardId: 7, icon: Target, title: t('featureShowcase.recommendations.title'), description: t('featureShowcase.recommendations.description') },
     { key: 'summary', cardId: 2, icon: Brain, title: t('personalSummaryTeaser.title'), description: t('personalSummaryTeaser.description') },
     { key: 'digital', cardId: 1, icon: Sparkles, title: t('digitalAnalysis.title'), description: t('digitalAnalysis.leadText') },
     {
