@@ -1,6 +1,7 @@
 import Link from 'next/link'
-import { ArrowUpRight } from 'lucide-react'
+import { getPlatformIcon, getPlatformLabel } from '@core/utils/socialPlatforms'
 import type { SocialLinkView } from '@/server/content'
+import { cn } from '@/ui/cn'
 import { Logo } from '@/ui/Logo'
 import { overlineClass } from '@/ui/page'
 import { CookieSettingsLink } from './CookieConsent'
@@ -11,6 +12,21 @@ const colLink =
   'group/link inline-flex items-center gap-0 py-0.5 text-[0.95rem] text-ink-muted no-underline transition-colors duration-300 hover:text-ink'
 /** A short gold dash that slides in before a link on hover. */
 const dash = 'h-px w-0 bg-[var(--aura-1)] transition-all duration-300 ease-out group-hover/link:mr-2.5 group-hover/link:w-4'
+
+/** Each social icon button in the platform's own colours (black ones get a hairline on the black canvas). */
+const BRAND: Record<string, string> = {
+  instagram: 'bg-[radial-gradient(circle_at_30%_107%,#fdf497_0%,#fdf497_5%,#fd5949_45%,#d6249f_60%,#285AEB_90%)] text-white',
+  tiktok: 'bg-black text-white ring-1 ring-inset ring-white/25 [&_svg]:[filter:drop-shadow(-1px_-1px_0_#25F4EE)_drop-shadow(1px_1px_0_#FE2C55)]',
+  youtube: 'bg-[#FF0000] text-white',
+  x: 'bg-black text-white ring-1 ring-inset ring-white/25',
+  facebook: 'bg-[#1877F2] text-white',
+  pinterest: 'bg-[#E60023] text-white',
+  linkedin: 'bg-[#0A66C2] text-white',
+  whatsapp: 'bg-[#25D366] text-white',
+  telegram: 'bg-[#26A5E4] text-white',
+  snapchat: 'bg-[#FFFC00] text-black',
+  threads: 'bg-black text-white ring-1 ring-inset ring-white/25',
+}
 
 function ColumnTitle({ children }: { children: string }) {
   return (
@@ -23,7 +39,7 @@ function ColumnTitle({ children }: { children: string }) {
 
 /**
  * Footer (Noir & Or): four columns on the black canvas, opened by a foil hairline.
- * 1 the site — logo, the tagline, the social profiles as outlined chips; 2–3 the link
+ * 1 the site — logo, the tagline, the social profiles as round brand-icon buttons; 2–3 the link
  * columns (every page is at most two clicks away via the HTML site map); 4 legal.
  * The accepted payment methods sit in column 1 under the social profiles. Below: the legal row.
  */
@@ -42,19 +58,27 @@ export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkV
             <p className="mt-6 max-w-sm text-[0.98rem] leading-relaxed text-ink-muted">{nav.labels.tagline}</p>
             {social.length ? (
               <ul aria-label="Social" className="mt-7 flex flex-wrap gap-2">
-                {social.map((s) => (
-                  <li key={s.id}>
-                    <a
-                      href={s.url}
-                      rel="noopener me"
-                      target="_blank"
-                      className="group/chip inline-flex h-11 items-center gap-1.5 rounded-full px-4 text-[0.9rem] capitalize text-ink no-underline ring-1 ring-inset ring-line transition duration-300 hover:bg-accent hover:text-accent-ink hover:ring-accent"
-                    >
-                      {s.platform}
-                      <ArrowUpRight className="size-3.5 opacity-60 transition-transform duration-300 group-hover/chip:-translate-y-0.5 group-hover/chip:translate-x-0.5" aria-hidden />
-                    </a>
-                  </li>
-                ))}
+                {social.map((s) => {
+                  const label = getPlatformLabel(s.platform)
+                  return (
+                    <li key={s.id}>
+                      <a
+                        href={s.url}
+                        rel="noopener me"
+                        target="_blank"
+                        aria-label={label}
+                        title={label}
+                        className={cn(
+                          'grid size-9 place-items-center rounded-full shadow-[0_6px_16px_-8px_rgb(0_0_0/0.8)] transition duration-300 hover:-translate-y-0.5 hover:brightness-110 [&>span>svg]:size-4',
+                          BRAND[s.platform.toLowerCase()] ?? 'bg-accent text-accent-ink',
+                        )}
+                      >
+                        {/* Static icon set (src/core/utils/socialPlatforms.ts); the platform only picks one of them. */}
+                        <span aria-hidden className="grid place-items-center" dangerouslySetInnerHTML={{ __html: getPlatformIcon(s.platform) }} />
+                      </a>
+                    </li>
+                  )
+                })}
               </ul>
             ) : null}
             {/* Accepted payment methods, under the social profiles. */}
