@@ -68,6 +68,7 @@ MongoDB. **Goal: SEO first, every v1 feature kept (even tiny ones), new modern d
   | tarotOnline, tarotFree, whyUs | `tarot-reading-online/`, `free-tarot-reading-online/`, `why-4mytarot/` | |
   | yesNo, yearCard, rauhnaechte (de only) | `yes-no-tarot/`, `tarot-year-card/`, `rauhnaechte/` | |
   | birthCard, loveTarot | `tarot-birth-card/`, `love-tarot/` | /de/tarot-geburtskarte/, /de/liebestarot/ |
+  | yearlyHoroscope, yearlyHoroscopeSign (de only, years in `src/routes/yearly.ts`) | `horoscopes/year/[year]/`, `horoscopes/year/[year]/[sign]/` (the internal `year` segment keeps it apart from `[area]/[sign]`) | /de/horoskope/2027/, /de/horoskope/2027/widder/ |
   | partner (public signup) | `partner/` | /de/partner/ |
 
   Every page validates `lang` with `isLocale()` and dynamic params against known keys (`notFound()`

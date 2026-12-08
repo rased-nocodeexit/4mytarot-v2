@@ -16,14 +16,16 @@ import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { AstrologyBasics } from '@/features/astro/horoscope/AstrologyBasics'
 import { HideForPremium } from '@/features/astro/horoscope/personal.client'
 import { astroToday, formatDay, horoscopeKeywords } from '@/features/astro/horoscope/server'
-import { CtaFeatures, GLYPH_CLASS, IconTile, SignMedallion, ZodiacWheel, cardClass, textGlyph, type IconTone } from '@/features/astro/lumen'
+import { CtaFeatures, GLYPH_CLASS, IconTile, SignChip, SignMedallion, ZodiacWheel, cardClass, textGlyph, type IconTone } from '@/features/astro/lumen'
 import { astroOgImage, intlLocale } from '@/features/astro/shared'
+import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { DailyHoroscopeSignup } from '@/features/newsletter/Signup'
 import { CHINESE_TINTS, WESTERN_TINTS } from '@/features/astro/zodiac/tints'
 import { getTranslator } from '@/i18n/server'
 import type { ChineseSign, LifeArea, WesternSign } from '@/routes/astro'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
+import { latestYearlyHoroscopeYear } from '@/routes/yearly'
 import { JsonLd, itemList } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
@@ -42,10 +44,13 @@ async function resolveLocale(props: Props): Promise<Locale> {
 
 async function seo(locale: Locale) {
   const [{ t }, today] = await Promise.all([getTranslator(locale), astroToday()])
+  // {yearlyYear}: the newest year with yearly horoscope pages (German title and description only).
+  const fill = (text: string) =>
+    text.replace('{year}', String(today.year)).replace('{yearlyYear}', String(latestYearlyHoroscopeYear(locale) ?? today.year))
   return {
     today,
-    title: t('horoscope.overview.meta.title').replace('{year}', String(today.year)),
-    description: t('horoscope.overview.meta.description'),
+    title: fill(t('horoscope.overview.meta.title')),
+    description: fill(t('horoscope.overview.meta.description')),
   }
 }
 
@@ -140,6 +145,9 @@ export default async function HoroscopesOverviewPage(props: Props) {
   const lifeArea = (area: LifeArea, sign: WesternSign = 'aries') => href(locale, { key: 'lifeAreaHoroscope', area, sign })
   const signs = ZODIAC_SIGNS.map((s) => ({ ...s, key: s.key as WesternSign, name: t(`zodiac.${s.key}`) }))
   const animals = CHINESE_ZODIAC_SIGNS.map((a) => ({ ...a, key: a.key as ChineseSign, name: t(`chineseZodiac.${a.key}`) }))
+  const yearlyYear = latestYearlyHoroscopeYear(locale)
+  const yearlyText = yearlyYear ? yearlyCopy(locale) : null
+  const yearly = yearlyYear && yearlyText ? { year: yearlyYear, copy: yearlyText, hub: href(locale, { key: 'yearlyHoroscope', year: yearlyYear }) } : null
 
   const areas: { key: LifeArea; icon: ReactNode; tone: IconTone }[] = [
     { key: 'love', icon: <Heart aria-hidden />, tone: 'ember' },
@@ -234,6 +242,34 @@ export default async function HoroscopesOverviewPage(props: Props) {
           </ul>
         </EntryCard>
       </div>
+
+      {yearly ? (
+        <PageSection
+          id="yearly"
+          title={yearly.copy.hubTitle(yearly.year)}
+          intro={yearly.copy.linkTeaser(yearly.year)}
+          action={
+            <ButtonLink href={yearly.hub} variant="secondary" size="lg">
+              {yearly.copy.hubCta(yearly.year)}
+              <ArrowRight className="size-4" aria-hidden />
+            </ButtonLink>
+          }
+        >
+          <ul className="grid grid-cols-2 gap-2 min-[520px]:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+            {signs.map((s) => (
+              <li key={s.key}>
+                <SignChip
+                  href={href(locale, { key: 'yearlyHoroscopeSign', year: yearly.year, sign: s.key })}
+                  tint={WESTERN_TINTS[s.element]}
+                  symbol={s.symbol}
+                  name={s.name}
+                  label={yearly.copy.linkLabel(yearly.year, s.name)}
+                />
+              </li>
+            ))}
+          </ul>
+        </PageSection>
+      ) : null}
 
       <PageSection id="western-signs" title={t('nav.astrology.westernSigns')} intro={t('horoscope.westernSigns.subtitle')}>
         <ul className="grid grid-cols-3 gap-2.5 min-[480px]:grid-cols-4 sm:gap-3 md:grid-cols-6">

@@ -16,6 +16,7 @@ import { DailyPersonal } from '@/features/astro/horoscope/personal.client'
 import { astroToday, formatDay, horoscopeKeywords, noonOf } from '@/features/astro/horoscope/server'
 import { BackToOverview, HoroscopeHeader, HoroscopePanel, PeriodSwitcher, PremiumTeaser, SignQuickNav, TextBox, WeekStrip, periodItems, signData } from '@/features/astro/horoscope/ui'
 import { astroOgImage, intlLocale } from '@/features/astro/shared'
+import { YearlyHoroscopeLink } from '@/features/astro/yearly/ui'
 import { DailyHoroscopeSignup } from '@/features/newsletter/Signup'
 import { I18nProvider } from '@/i18n/client'
 import { getTranslator, pickMessages } from '@/i18n/server'
@@ -148,6 +149,8 @@ export default async function DailyHoroscopePage(props: Props) {
         </div>
 
         <DailyHoroscopeSignup locale={locale} sign={sign} source="daily" className="mt-6 sm:mt-8" />
+
+        <YearlyHoroscopeLink locale={locale} sign={sign} signName={signName} className="mt-6 sm:mt-8" />
 
         <SignQuickNav
           title={t('horoscope.otherSigns')}

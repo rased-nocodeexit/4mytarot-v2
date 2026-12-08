@@ -47,7 +47,7 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
   /** Pages v2 adds (competitor analysis 2026-12, keyword gaps 2026-11): the only enumerated URLs v1 did not have. */
   const V2_ONLY_KEYS = new Set([
     'moonCalendar', 'moonCalendarMonth', 'retrogradePlanets', 'retrogradesYear', 'ascendantCalculator', 'tarotSpreads', 'spread',
-    'birthCard', 'loveTarot',
+    'birthCard', 'loveTarot', 'yearlyHoroscope', 'yearlyHoroscopeSign',
   ])
 
   it('enumerates exactly the v1 public URLs that do not depend on DB slugs (plus the new v2 pages)', () => {
@@ -230,5 +230,34 @@ describe('shared analyses', () => {
 
   it('is not in the static route list (no sitemap entry)', () => {
     expect(enumerateStaticRoutes('de').some((r) => r.key === 'sharedAstroChart' || r.key === 'sharedCompatibility')).toBe(false)
+  })
+})
+
+describe('yearly horoscopes (new in v2, German only)', () => {
+  it('builds /de/horoskope/2027/ and the sign pages, and rewrites them to the horoscopes/year folder', () => {
+    expect(href('de', { key: 'yearlyHoroscope', year: 2027 })).toBe('/de/horoskope/2027/')
+    expect(href('de', { key: 'yearlyHoroscopeSign', year: 2027, sign: 'leo' })).toBe('/de/horoskope/2027/loewe/')
+    expect(internalPath('de', { key: 'yearlyHoroscope', year: 2027 })).toBe('/de/horoscopes/year/2027/')
+    expect(internalPath('de', { key: 'yearlyHoroscopeSign', year: 2027, sign: 'leo' })).toBe('/de/horoscopes/year/2027/leo/')
+    expect(resolvePath('/de/horoskope/2027/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'yearlyHoroscope', year: 2027 } })
+    expect(resolvePath('/de/horoskope/2027/jungfrau/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'yearlyHoroscopeSign', year: 2027, sign: 'virgo' } })
+    const routes = enumerateStaticRoutes('de')
+    expect(routes).toContainEqual({ key: 'yearlyHoroscope', year: 2027 })
+    expect(routes.filter((r) => r.key === 'yearlyHoroscopeSign')).toHaveLength(12)
+  })
+
+  it('keeps the life-area pages and answers 404 for other years, other languages and the internal folder', () => {
+    expect(resolvePath('/de/horoskope/liebe/loewe/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'lifeAreaHoroscope', area: 'love', sign: 'leo' } })
+    expect(resolvePath('/de/horoskope/2026/').kind).toBe('not-found')
+    expect(resolvePath('/de/horoskope/2028/widder/').kind).toBe('not-found')
+    expect(resolvePath('/de/horoskope/2027/unbekannt/').kind).toBe('not-found')
+    expect(resolvePath('/en/horoscopes/2027/').kind).toBe('not-found')
+    expect(resolvePath('/en/horoscopes/year/2027/leo/').kind).toBe('not-found')
+    expect(resolvePath('/de/horoskope/2027/loewe/extra/').kind).toBe('not-found')
+    for (const locale of LOCALES.filter((l) => l !== 'de')) {
+      expect(hrefOrNull(locale, { key: 'yearlyHoroscope', year: 2027 })).toBeNull()
+      expect(enumerateStaticRoutes(locale).some((r) => r.key === 'yearlyHoroscope' || r.key === 'yearlyHoroscopeSign')).toBe(false)
+    }
+    expect(alternates({ key: 'yearlyHoroscopeSign', year: 2027, sign: 'aries' })).toEqual([{ locale: 'de', href: '/de/horoskope/2027/widder/' }])
   })
 })

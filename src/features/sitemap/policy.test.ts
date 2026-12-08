@@ -54,9 +54,20 @@ describe('static routes', () => {
     expect(astro.map((e) => e.loc)).toContain(abs('/de/horoskope/heute/widder/'))
     expect(main.map((e) => e.loc)).not.toContain(abs('/de/horoskope/heute/widder/'))
     // 12 signs × (profile + daily + weekly + 4 areas) + 12 Chinese signs, plus (new in v2) the moon
-    // calendar, retrograde and ascendant pages and, for each of the 12 calendar years (2024–2035), 12 months + 1 retrograde year — × 6 locales
-    expect(astro).toHaveLength((12 * 7 + 12 + 3 + 12 * 13) * 6)
+    // calendar, retrograde and ascendant pages and, for each of the 12 calendar years (2024–2035), 12 months + 1 retrograde year — × 6 locales,
+    // plus the German yearly horoscope 2027 (hub + 12 signs)
+    expect(astro).toHaveLength((12 * 7 + 12 + 3 + 12 * 13) * 6 + 13)
     expect(new Set(all).size).toBe(all.length)
+  })
+
+  it('lists the yearly horoscope in German only, without hreflang', () => {
+    const locs = astro.map((e) => e.loc)
+    expect(locs).toContain(abs('/de/horoskope/2027/'))
+    expect(locs).toContain(abs('/de/horoskope/2027/loewe/'))
+    for (const locale of LOCALES.filter((l) => l !== 'de')) {
+      expect(ROUTES[locale].some((r) => r.key === 'yearlyHoroscope' || r.key === 'yearlyHoroscopeSign')).toBe(false)
+    }
+    expect(astro.find((e) => e.loc === abs('/de/horoskope/2027/'))!.alternates).toBeUndefined()
   })
 
   it('cross-links translations with hreflang + x-default, but not single-locale pages', () => {

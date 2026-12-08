@@ -66,6 +66,8 @@ const PUBLIC: Record<string, string[]> = {
     '/de/horoskope/heute/widder/',
     '/de/horoskope/woche/stier/',
     '/de/horoskope/liebe/loewe/',
+    '/de/horoskope/2027/',
+    '/de/horoskope/2027/skorpion/',
     '/de/sternzeichen/',
     '/de/sternzeichen/skorpion/',
     '/de/chinesisches-horoskop/',

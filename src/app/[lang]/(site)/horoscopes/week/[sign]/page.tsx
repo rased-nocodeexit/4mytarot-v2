@@ -13,6 +13,7 @@ import { WeeklyPersonal } from '@/features/astro/horoscope/personal.client'
 import { WEEKLY_SECTION, astroToday, formatDay, horoscopeKeywords, noonOf } from '@/features/astro/horoscope/server'
 import { BackToOverview, HoroscopeHeader, HoroscopePanel, PeriodSwitcher, PremiumTeaser, SignQuickNav, TextBox, WeekStrip, periodItems, signData } from '@/features/astro/horoscope/ui'
 import { astroOgImage, intlLocale } from '@/features/astro/shared'
+import { YearlyHoroscopeLink } from '@/features/astro/yearly/ui'
 import { I18nProvider } from '@/i18n/client'
 import { getTranslator, pickMessages } from '@/i18n/server'
 import { WESTERN_SIGNS, type WesternSign } from '@/routes/astro'
@@ -146,6 +147,8 @@ export default async function WeeklyHoroscopePage(props: Props) {
             />
           </I18nProvider>
         </div>
+
+        <YearlyHoroscopeLink locale={locale} sign={sign} signName={signName} className="mt-6 sm:mt-8" />
 
         <SignQuickNav
           title={t('horoscope.otherSigns')}

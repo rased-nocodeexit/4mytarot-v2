@@ -7080,9 +7080,9 @@ export const de = {
 
   // Horoscope SEO Meta-Tags (CTR-optimiert)
   'horoscope.overview.meta.title':
-    'Horoskope {year}: Tages-, Wochen- & Lebensbereich | 4mytarot.com',
+    'Horoskop heute, Woche & {yearlyYear}: alle 12 Sternzeichen',
   'horoscope.overview.meta.description':
-    'Gratis Horoskope für alle 12 Sternzeichen: Tageshoroskop, Wochenvorschau, Liebe, Karriere & Gesundheit, mit dem aktuellen Mondstand.',
+    'Horoskop heute und diese Woche für alle 12 Sternzeichen, dazu Liebe, Beruf und Finanzen, der aktuelle Mondstand und der Ausblick auf {yearlyYear}. Gratis.',
   'horoscope.weekly.meta.title':
     'Wochenhoroskop {sign}: Horoskop diese Woche | 4mytarot',
   'horoscope.weekly.meta.description':

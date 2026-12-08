@@ -1,6 +1,7 @@
 import 'server-only'
 import { cacheLife, cacheTag } from 'next/cache'
 import { getCardImage } from '@core/data/tarotCardImages'
+import { yearlyTextsModified } from '@core/data/yearlyHoroscopeContent'
 import { getDb } from '@/db/client'
 import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent } from '@/db/schemas/content'
 import { astroToday } from '@/features/astro/horoscope/server'
@@ -119,10 +120,14 @@ async function astroPart(): Promise<SitemapEntry[]> {
   const { day, monday } = await astroToday()
   // Sign profiles are static texts dated by SIGN_PROFILES_MODIFIED; daily pages change every day,
   // weekly and life-area texts with the week (v1 sitemap function).
-  return staticRouteEntries(ROUTES_BY_LOCALE, 'astro', absoluteUrl, (route) => {
+  return staticRouteEntries(ROUTES_BY_LOCALE, 'astro', absoluteUrl, (route, locale) => {
     if (route.key === 'dailyHoroscopeSign') return day
     if (route.key === 'weeklyHoroscopeSign' || route.key === 'lifeAreaHoroscope') return monday
     if (route.key === 'westernSign' || route.key === 'chineseSign') return isoDate(SIGN_PROFILES_MODIFIED)
+    if (route.key === 'yearlyHoroscope' || route.key === 'yearlyHoroscopeSign') {
+      const modified = yearlyTextsModified(locale, route.year)
+      return modified ? isoDate(modified) : undefined
+    }
     return undefined
   })
 }
