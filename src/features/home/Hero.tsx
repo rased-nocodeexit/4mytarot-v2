@@ -5,13 +5,12 @@
  * seconds, an armillary of gold rings turns around it, and a galaxy of smaller cards circles
  * through the whole scene. On the left, clear of the cards behind a veil of the page colour:
  * the gold overline, a very large serif h1 whose last line is italic in gold foil, one
- * sentence, the foil button and a quiet second button. Along the bottom: the trust line as
- * one slim highlighted pill, an icon with each of the three promises. The site header is transparent over this scene.
+ * sentence, the foil button and a quiet second button. (The trust line "100 % digital ·
+ * anonym · keine Wahrsagerei" was removed at the client's request, December 2026.) The site header is transparent over this scene.
  *
  * Performance: the h1 text is the LCP element. Until the 3D scene is ready (and without
  * WebGL / with reduced motion) the drawn card is a normal image in the same place.
  */
-import { Compass, EyeOff, MonitorSmartphone, ShieldCheck } from 'lucide-react'
 import type { Translator } from '@/i18n/server'
 import type { Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -27,14 +26,8 @@ export const plain = (label: string) => label.replace(/^\p{Extended_Pictographic
 /** Cards the drawn card cycles through, and the cards of the vortex (never the Star). */
 const DRAWN_CARDS = [18, 19, 10, 21, 1, 2]
 const ORBIT_CARDS = [0, 3, 11, 5, 14, 8, 16, 4, 7, 9, 19, 10, 21, 1, 2, 18]
-/** In the order of 'hero.disclaimer': digital, anonymous, self-reflection (no fortune telling). */
-const TRUST_ICONS = [MonitorSmartphone, EyeOff, Compass]
 
 export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; cms: HomeData['cms'] }) {
-  const trust = t('hero.disclaimer')
-    .split('·')
-    .map((s) => s.trim())
-    .filter(Boolean)
   // Only site paths and https URLs, and nothing that could break out of the CSS url("…").
   const heroImage = cms.heroImage && /^(\/(?!\/)|https:\/\/)[^"\\\s()]+$/.test(cms.heroImage) ? cms.heroImage : null
   return (
@@ -74,26 +67,6 @@ export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; c
             </div>
           </div>
         </div>
-      </div>
-
-      {/* Trust line: the three promises (the client's key points: 100 % digital, anonymous,
-          no fortune telling) in one slim gold-rimmed glass pill, centred under the scene;
-          on phones three small columns with the icon above the words. */}
-      <div className={cn(column, 'pb-8')}>
-        <p className="mx-auto grid w-full max-w-sm grid-cols-3 divide-x divide-[color-mix(in_oklab,var(--aura-1)_22%,transparent)] rounded-2xl bg-[color-mix(in_oklab,var(--surface)_62%,transparent)] py-3 shadow-[0_18px_50px_-24px_hsl(42_90%_50%/0.45)] ring-1 ring-inset ring-[color-mix(in_oklab,var(--aura-1)_38%,transparent)] backdrop-blur-md sm:flex sm:w-fit sm:max-w-none sm:rounded-full sm:p-1.5">
-          {trust.map((item, i) => {
-            const Icon = TRUST_ICONS[i] ?? ShieldCheck
-            return (
-              <span key={item} className="flex flex-col items-center gap-1.5 px-2 text-center sm:flex-row sm:gap-2.5 sm:px-5 sm:py-1.5">
-                <span aria-hidden className="grid size-7 shrink-0 place-items-center rounded-full bg-[color-mix(in_oklab,var(--aura-1)_15%,transparent)] text-accent ring-1 ring-inset ring-[color-mix(in_oklab,var(--aura-1)_45%,transparent)]">
-                  <Icon className="size-3.5" strokeWidth={1.8} />
-                </span>
-                <span className="text-[0.76rem] font-medium leading-tight tracking-wide text-ink sm:whitespace-nowrap sm:text-[0.9rem]">{item}</span>
-                {i < trust.length - 1 ? <span className="sr-only"> · </span> : null}
-              </span>
-            )
-          })}
-        </p>
       </div>
     </section>
   )

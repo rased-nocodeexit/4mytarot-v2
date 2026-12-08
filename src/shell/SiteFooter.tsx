@@ -25,7 +25,7 @@ function ColumnTitle({ children }: { children: string }) {
  * Footer (Noir & Or): four columns on the black canvas, opened by a foil hairline.
  * 1 the site — logo, the tagline, the social profiles as outlined chips; 2–3 the link
  * columns (every page is at most two clicks away via the HTML site map); 4 legal.
- * Below: the legal row, with the accepted payment methods in its middle.
+ * Below: the legal row, with the accepted payment methods at its right end.
  */
 export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkView[] }) {
   return (
@@ -95,13 +95,15 @@ export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkV
           </nav>
         </div>
 
-        {/* Legal row as in v1 (copyright · note), with the payment marks quietly in the middle. */}
-        <div className="flex flex-col gap-4 border-t border-line py-6 text-[0.82rem] text-ink-muted lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-6">
+        {/* Legal row as in v1 (copyright left, note right), the payment marks at its right end. */}
+        <div className="flex flex-col gap-3 border-t border-line py-6 text-[0.82rem] text-ink-muted lg:flex-row lg:items-center lg:justify-between lg:gap-6">
           <p>{nav.labels.copyright}</p>
-          <PaymentMarks label={nav.labels.payments} />
-          <p className="lg:text-right">
-            {nav.labels.noAdvice} · {nav.labels.madeIn}
-          </p>
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
+            <p>
+              {nav.labels.noAdvice} · {nav.labels.madeIn}
+            </p>
+            <PaymentMarks label={nav.labels.payments} />
+          </div>
         </div>
       </div>
     </footer>
