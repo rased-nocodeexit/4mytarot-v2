@@ -1,6 +1,7 @@
 import 'server-only'
 import { cacheLife } from 'next/cache'
 import { DAILY_CACHE_LIFE } from '@/features/astro/shared'
+import { fullMoonOutlook, moonYear, type FullMoonOutlook, type MoonYear } from './moonYear'
 import { moonMonth, moonNow, retrogradeAt, retrogradesOfYear, zurichParts, type MoonMonth, type PlanetKey, type RetroPeriod } from './astro'
 
 /**
@@ -36,4 +37,22 @@ export async function getSkyNow(iso: string) {
   const now = new Date(iso)
   const year = zurichParts(now).year
   return { moon: moonNow(now), retrograde: retrogradeAt(now, await getRetrogrades(year)) }
+}
+
+/** A year's full and new moons, supermoons and eclipses: computed once (~0.1 s), cached for good. */
+export async function getMoonYear(year: number): Promise<MoonYear> {
+  'use cache'
+  cacheLife('max')
+  return moonYear(year)
+}
+
+/**
+ * The next twelve full moons from a Zurich day. Depends on the day only, so one entry per day;
+ * the day itself comes from calendarNow() (short cacheLife), which is what makes the "next full
+ * moon" page roll over without a rebuild.
+ */
+export async function getFullMoonOutlook(dayKey: string): Promise<FullMoonOutlook> {
+  'use cache'
+  cacheLife('days')
+  return fullMoonOutlook(dayKey)
 }

@@ -82,6 +82,11 @@ export type Route =
   | { key: 'sharedCompatibility'; shareId: string }
   /** New in v2: /de/mondkalender/dezember-2026/ */
   | { key: 'moonCalendarMonth'; year: number; month: number }
+  /**
+   * New in v2: /de/mondkalender/2027/. Its app folder is the month page's dynamic segment
+   * (moon-calendar/[month]/), which renders the year when the segment is a year.
+   */
+  | { key: 'moonCalendarYear'; year: number }
   /** New in v2: /de/ruecklaeufige-planeten/2027/ */
   | { key: 'retrogradesYear'; year: number }
   /** New in v2: /de/legesysteme/keltisches-kreuz/ */
@@ -160,6 +165,10 @@ function buildPath(locale: Locale, structure: Locale, route: Route): string | nu
     case 'moonCalendarMonth':
       if (!isCalendarYear(route.year) || route.month < 1 || route.month > 12) return null
       rest = join(p.moonCalendar, monthSlug(structure, route.year, route.month))
+      break
+    case 'moonCalendarYear':
+      if (!isCalendarYear(route.year)) return null
+      rest = join(p.moonCalendar, String(route.year))
       break
     case 'retrogradesYear':
       if (!isCalendarYear(route.year)) return null
@@ -296,6 +305,10 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
   if ((seg = stripPrefix(rest, p.combinedCompatibility)) && seg.length === 1 && SHARE_ID_RE.test(seg[0])) {
     return found({ key: 'sharedCompatibility', shareId: seg[0] })
   }
+  if ((seg = stripPrefix(rest, p.moonCalendar)) && seg.length === 1 && /^\d{4}$/.test(seg[0])) {
+    const year = Number(seg[0])
+    return isCalendarYear(year) ? found({ key: 'moonCalendarYear', year }) : null
+  }
   if ((seg = stripPrefix(rest, p.moonCalendar)) && seg.length === 1) {
     const parsed = parseMonthSlug(locale, seg[0])
     return parsed ? found({ key: 'moonCalendarMonth', ...parsed }) : null
@@ -357,7 +370,7 @@ export function enumerateStaticRoutes(locale: Locale): Route[] {
   for (const section of PARTNER_SECTIONS) routes.push({ key: 'partnerArea', section })
   for (const spread of SPREADS) routes.push({ key: 'spread', spread })
   for (const year of calendarYears()) {
-    routes.push({ key: 'retrogradesYear', year })
+    routes.push({ key: 'retrogradesYear', year }, { key: 'moonCalendarYear', year })
     for (let month = 1; month <= 12; month++) routes.push({ key: 'moonCalendarMonth', year, month })
   }
   return routes

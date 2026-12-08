@@ -278,7 +278,12 @@ export function MonthNav({ locale, year, month }: { locale: Locale; year: number
         ) : null}
       </div>
       <div>
-        <p className={cn(labelCapsClass, 'mb-3')}>{c.monthsOfYear(year)}</p>
+        <p className="mb-3">
+          <Link href={href(locale, { key: 'moonCalendarYear', year })} className={cn(labelCapsClass, 'inline-flex items-center gap-1.5 hover:text-ink')}>
+            {c.monthsOfYear(year)}
+            <ArrowRight className="size-3.5" aria-hidden />
+          </Link>
+        </p>
         <ul className="flex flex-wrap gap-2">
           {Array.from({ length: 12 }, (_, i) => i + 1).map((m) => (
             <li key={m}>

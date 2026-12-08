@@ -5,14 +5,17 @@
  * calendarNow() (short cacheLife), so the page rolls over without a rebuild.
  */
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { Glyph, cardClass, labelCapsClass } from '@/features/astro/lumen'
 import { intlLocale } from '@/features/astro/shared'
 import { PHASES, SIGNS } from '@/features/calendar/astro'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
+import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { calendarNow, getMoonMonth, getSkyNow } from '@/features/calendar/server'
 import { MainPhases, MonthLinks, MoonDisc, MoonTable, RelatedLinks, SIGN_SYMBOL, formatDateTime } from '@/features/calendar/ui'
+import { MoonYearLinks } from '@/features/calendar/yearUi'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -44,6 +47,7 @@ export default async function MoonCalendarPage(props: Props) {
   const [{ t }, data, sky] = await Promise.all([getTranslator(locale), getMoonMonth(now.year, now.month), getSkyNow(now.iso)])
   const copy = calendarCopy(locale)
   const c = copy.moon
+  const yc = moonYearCopy(locale)
   const signName = (s: string) => t(`zodiac.${s}`)
   const url = href(locale, { key: 'moonCalendar' })
   const name = monthName(locale, now.month)
@@ -93,8 +97,8 @@ export default async function MoonCalendarPage(props: Props) {
             </div>
           </div>
           {[
-            { label: c.nextFull, event: moon.nextFull, elongation: 180 },
-            { label: c.nextNew, event: moon.nextNew, elongation: 0 },
+            { label: c.nextFull, event: moon.nextFull, elongation: 180, link: href(locale, { key: 'fullMoon' }) },
+            { label: c.nextNew, event: moon.nextNew, elongation: 0, link: null },
           ].map((item) => (
             <div key={item.label} className={cn(cardClass, 'flex items-center gap-4 p-5')}>
               <MoonDisc elongation={item.elongation} className="size-14" />
@@ -106,6 +110,11 @@ export default async function MoonCalendarPage(props: Props) {
                   </time>
                 </p>
                 <p className="text-sm text-ink-muted">{signName(item.event.sign)}</p>
+                {item.link ? (
+                  <Link href={item.link} className="mt-1 inline-block text-sm font-semibold text-ink underline decoration-line underline-offset-4 hover:decoration-accent">
+                    {yc.next.listTitle}
+                  </Link>
+                ) : null}
               </div>
             </div>
           ))}
@@ -139,6 +148,9 @@ export default async function MoonCalendarPage(props: Props) {
 
       <PageSection id="months" title={c.nextMonthsTitle}>
         <MonthLinks locale={locale} year={now.year} month={now.month} />
+        <div className="mt-6">
+          <MoonYearLinks locale={locale} years={[now.year, now.year + 1]} label={yc.next.yearsTitle} />
+        </div>
       </PageSection>
 
       <PageSection id="moon-phases" title={c.phasesTitle} intro={<p>{c.phasesIntro}</p>}>

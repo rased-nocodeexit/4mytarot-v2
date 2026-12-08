@@ -58,6 +58,8 @@ const ASTRO_KEYS: ReadonlySet<Route['key']> = new Set<Route['key']>([
   // New in v2: the computed calendars and the ascendant calculator.
   'moonCalendar',
   'moonCalendarMonth',
+  'moonCalendarYear',
+  'fullMoon',
   'retrogradePlanets',
   'retrogradesYear',
   'ascendantCalculator',
@@ -65,6 +67,20 @@ const ASTRO_KEYS: ReadonlySet<Route['key']> = new Set<Route['key']>([
 
 export function isSitemapRoute(route: Route): boolean {
   return !PRIVATE_ROUTE_KEYS.has(route.key) && !NOINDEX_ROUTE_KEYS.has(route.key)
+}
+
+/**
+ * Calendar pages bound to a year (moon months and years, retrograde years) are in the XML sitemap
+ * only from last year to three years ahead; in December 2026 that is 2025–2029. The pages of the
+ * other years (2024 and 2030–2035 today) still answer and are linked, but nobody searches for them
+ * now, and 96 of 144 month URLs in the sitemap were for such years (keyword research 2026-12,
+ * row 33). The window moves with the year.
+ */
+export const CALENDAR_SITEMAP_WINDOW = { before: 1, after: 3 } as const
+
+export function inCalendarSitemapWindow(route: Route, currentYear: number): boolean {
+  if (route.key !== 'moonCalendarMonth' && route.key !== 'moonCalendarYear' && route.key !== 'retrogradesYear') return true
+  return route.year >= currentYear - CALENDAR_SITEMAP_WINDOW.before && route.year <= currentYear + CALENDAR_SITEMAP_WINDOW.after
 }
 
 export function partOfStaticRoute(route: Route): 'main' | 'astro' {

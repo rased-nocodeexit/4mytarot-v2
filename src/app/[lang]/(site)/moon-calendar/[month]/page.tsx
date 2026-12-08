@@ -3,15 +3,19 @@
  * their exact time and a journaling question, the day-by-day table (phase, illumination,
  * sign, sign changes, void-of-course Moon) and links to the neighbouring months. All values
  * are computed (src/features/calendar/astro.ts), cached per month for good.
+ *
+ * The same dynamic segment serves the year page (/de/mondkalender/2027/): a sibling dynamic
+ * folder is not possible, so a four-digit segment renders MoonYearPage instead.
  */
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
+import { MoonYearPage, moonYearMetadata } from '@/features/calendar/MoonYearPage'
 import { getMoonMonth } from '@/features/calendar/server'
 import { MainPhases, MonthNav, MoonDisc, MoonTable, RelatedLinks, formatDateTime } from '@/features/calendar/ui'
 import { getTranslator } from '@/i18n/server'
-import { monthSlug, parseMonthSlug, featuredCalendarYears } from '@/routes/calendar'
+import { featuredCalendarYears, isCalendarYear, monthSlug, parseMonthSlug } from '@/routes/calendar'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { JsonLd, webPage } from '@/seo/jsonld'
@@ -22,14 +26,24 @@ import { ButtonLink, Container } from '@/ui/primitives'
 
 type Props = { params: Promise<{ lang: string; month: string }> }
 
-/** The sitemap years are prerendered; other calendar years render on first request. */
+/** The featured years and their months are prerendered; other calendar years render on first request. */
 export function generateStaticParams() {
-  return featuredCalendarYears().flatMap((year) => Array.from({ length: 12 }, (_, i) => ({ month: monthSlug('en', year, i + 1) })))
+  return featuredCalendarYears().flatMap((year) => [
+    { month: String(year) },
+    ...Array.from({ length: 12 }, (_, i) => ({ month: monthSlug('en', year, i + 1) })),
+  ])
 }
 
-async function resolveParams(props: Props): Promise<{ locale: Locale; year: number; month: number }> {
+type Resolved = { locale: Locale; year: number; month: number | null }
+
+async function resolveParams(props: Props): Promise<Resolved> {
   const { lang, month } = await props.params
   if (!isLocale(lang)) notFound()
+  if (/^\d{4}$/.test(month)) {
+    const year = Number(month)
+    if (!isCalendarYear(year)) notFound()
+    return { locale: lang, year, month: null }
+  }
   // The proxy rewrites the localised slug to the English app folder slug.
   const parsed = parseMonthSlug('en', month)
   if (!parsed) notFound()
@@ -38,6 +52,7 @@ async function resolveParams(props: Props): Promise<{ locale: Locale; year: numb
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, year, month } = await resolveParams(props)
+  if (month === null) return moonYearMetadata(locale, year)
   const c = calendarCopy(locale).moon
   const name = monthName(locale, month)
   return pageMetadata({
@@ -50,6 +65,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function MoonCalendarMonthPage(props: Props) {
   const { locale, year, month } = await resolveParams(props)
+  if (month === null) return <MoonYearPage locale={locale} year={year} />
   const [{ t }, data] = await Promise.all([getTranslator(locale), getMoonMonth(year, month)])
   const copy = calendarCopy(locale)
   const c = copy.moon
@@ -65,6 +81,7 @@ export default async function MoonCalendarMonthPage(props: Props) {
         items={[
           { name: t('nav.home'), href: href(locale, { key: 'home' }) },
           { name: copy.navMoonCalendar, href: href(locale, { key: 'moonCalendar' }) },
+          { name: String(year), href: href(locale, { key: 'moonCalendarYear', year }) },
           { name: `${name} ${year}`, href: url },
         ]}
       />
