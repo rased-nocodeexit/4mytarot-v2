@@ -54,15 +54,3 @@ Das chinesische Jahr beginnt mit dem Neujahrsfest, das zwischen dem 21. Januar u
 Das Jahr des Feuer-Pferdes begann am 17. Februar 2026, am 6. Februar 2027 folgt die Feuer-Ziege. Zwischen Schwein und Pferd besteht eine neutrale Beziehung, ohne besondere Harmonie und ohne klassischen Gegensatz. Das hohe Tempo des Pferdejahres kann sich für dich manchmal hektisch anfühlen. Es lohnt sich, bewusst Inseln der Ruhe zu schaffen und gleichzeitig offen für die Impulse zu bleiben, die diese lebendige Zeit mitbringt. Frag dich, wofür du deine Energie wirklich einsetzen möchtest.
 
 Eine weitere Sicht auf dich bietet die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/), die chinesische und westliche Sternzeichen zusammenführt.
-
-### Das Schwein im Jahr der Feuer-Ziege 2027
-
-Vom 6. Februar 2027 bis zum 25. Januar 2028 steht die Feuer-Ziege im Mittelpunkt, ein Jahr des sanften Yin-Feuers, das im chinesischen Kalender Ding Wei heißt. Für das Schwein ist das traditionell ein freundliches Jahr. Schwein, Ziege und Hase bilden ein Harmonie-Dreieck: drei Zeichen, die Wärme, Gemeinschaft und ein friedliches Miteinander schätzen. Nach dem hektischen Pferdejahr kehrt damit ein Rhythmus ein, der deinem eigenen Wesen nahekommt.
-
-Ein Jahr, das sich so vertraut anfühlt, hat für deine Gutmütigkeit eine kleine Falle: Wenn alles friedlich ist, sagt das Schwein noch leichter Ja, auch zu Dingen, die es eigentlich nicht möchte. In der Liebe könntest du beobachten, wie oft du deine Wünsche hinter die des anderen stellst, und einmal ausprobieren, sie zuerst zu nennen: „Heute brauche ich etwas für mich.“
-
-Beruflich passt das Ziegenjahr gut zu deinem Sinn für Gastfreundschaft, Genuss und Fürsorge. Dein Gespür für ein gutes Miteinander kann im Team viel bewegen, etwa wenn du eine gemeinsame Mittagspause oder ein kleines Ritual nach einem abgeschlossenen Projekt anstößt. Achte aber darauf, nicht stillschweigend die Aufgaben anderer mitzuübernehmen.
-
-Darüber hinaus lädt das Jahr zum Genießen ein, und das darfst du annehmen. Die Ziege erinnert daran, dass Genuss am schönsten ist, wenn er bewusst geschieht: ein Essen, das man in Ruhe kocht, ein Konzert, ein Spaziergang ohne Ziel.
-
-Eine Idee, die beides verbindet: Lade im Ziegenjahr einmal im Monat Menschen zu dir ein, diesmal mit einer Regel: Jeder bringt etwas mit, und du kochst nicht allein. So verbindest du deine Freude an Gemeinschaft mit der Übung, dir auch einmal etwas geben zu lassen.

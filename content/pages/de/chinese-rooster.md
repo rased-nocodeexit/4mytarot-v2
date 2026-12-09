@@ -54,15 +54,3 @@ Das chinesische Jahr beginnt mit dem Neujahrsfest, das je nach Mondkalender zwis
 Das Jahr des Feuer-Pferdes dauert vom 17. Februar 2026 bis zum 5. Februar 2027, dann beginnt das Jahr der Feuer-Ziege. Das Pferd zählt zu den Zeichen, mit denen der Hahn sich schwertut: Seine spontane, ungeplante Energie steht im Kontrast zu deinem Bedürfnis nach Ordnung. Das muss kein Nachteil sein. Du könntest dieses Jahr als Übungsfeld nutzen, um gelassener mit dem Unvorhergesehenen umzugehen, und dich fragen, welche deiner Regeln dir wirklich dienen und welche du lockern darfst.
 
 Eine ergänzende Sicht bietet die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/), und mehr über die westlichen Tierkreiszeichen erfährst du auf der Seite [Die 12 Sternzeichen](/de/sternzeichen/).
-
-### Der Hahn im Jahr der Feuer-Ziege 2027
-
-Am 6. Februar 2027 beginnt das Jahr der Feuer-Ziege, das bis zum 25. Januar 2028 dauert. In der Stamm-Zweig-Zählung heißt es Ding Wei, Yin-Feuer, und es gilt als deutlich ruhiger als das Pferdejahr, das dem Hahn traditionell weniger liegt. Ein besonders harmonisches oder spannungsreiches Paar bilden Hahn und Ziege in der Überlieferung nicht. Dass das sprunghafte Tempo nachlässt, dürfte dir dennoch entgegenkommen.
-
-Die Ziege bringt allerdings eine andere Art von Herausforderung mit: Sie lebt nicht nach Listen, sondern nach Gefühl. In der Liebe kann dein Partner sich in diesem Jahr weniger perfekte Planung und mehr spontane Zärtlichkeit wünschen. Du könntest dich fragen, wann du das letzte Mal etwas gesagt hast, das nicht der Organisation diente, sondern nur der Zuneigung.
-
-Bei der Arbeit passt die Zeit zu Aufgaben, in denen Genauigkeit und Gestaltung zusammenkommen. Vielleicht ist das Ziegenjahr auch ein guter Zeitpunkt, um zu üben, Arbeit abzugeben, selbst wenn sie dann nicht genau so erledigt wird, wie du es getan hättest. Vertrauen in andere ist eine Form von Harmonie, und um Harmonie geht es in diesem Jahr besonders.
-
-Persönlich ist das Ziegenjahr eine Einladung, Perfektionismus gegen Freude zu tauschen. Die Ziege sieht Schönheit im Unvollkommenen, in einem schiefen Tonkrug oder einem verwilderten Garten. Kannst du etwas genießen, das nicht fertig ist?
-
-Wenn du es ausprobieren möchtest: Nimm dir ein kreatives Vorhaben vor, bei dem es kein Richtig und Falsch gibt, etwa Aquarellmalen oder Kochen ohne Rezept. Setz dir dabei eine Regel: Nichts wird korrigiert. Beobachte, was in dir passiert, wenn du etwas einfach so lässt, wie es ist.

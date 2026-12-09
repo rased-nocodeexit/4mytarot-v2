@@ -5,6 +5,7 @@ import { yearlyTextsModified } from '@core/data/yearlyHoroscopeContent'
 import { getDb } from '@/db/client'
 import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent } from '@/db/schemas/content'
 import { astroToday } from '@/features/astro/horoscope/server'
+import { chineseHoroscope2027 } from '@core/data/chineseHoroscope2027'
 import { DAILY_CACHE_LIFE, SIGN_PROFILES_MODIFIED } from '@/features/astro/shared'
 import { LOCALES, type Locale } from '@/routes/locales'
 import { enumerateStaticRoutes, href, type Route } from '@/routes/registry'
@@ -125,6 +126,9 @@ async function astroPart(): Promise<SitemapEntry[]> {
   return staticRouteEntries(routes, 'astro', absoluteUrl, (route, locale) => {
     if (route.key === 'dailyHoroscopeSign') return day
     if (route.key === 'weeklyHoroscopeSign' || route.key === 'lifeAreaHoroscope') return monday
+    // German animal pages carry the 2027 texts (Year of the Fire Goat) from November 2026.
+    const chinese2027 = year <= 2027 ? chineseHoroscope2027(locale)?.modified : undefined
+    if (route.key === 'chineseSign' && chinese2027 && chinese2027 > SIGN_PROFILES_MODIFIED) return isoDate(chinese2027)
     if (route.key === 'westernSign' || route.key === 'chineseSign') return isoDate(SIGN_PROFILES_MODIFIED)
     if (route.key === 'yearlyHoroscope' || route.key === 'yearlyHoroscopeSign') {
       const modified = yearlyTextsModified(locale, route.year)

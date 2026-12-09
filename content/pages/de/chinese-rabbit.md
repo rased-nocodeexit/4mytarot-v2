@@ -54,15 +54,3 @@ Bis 2032 folgt kein weiteres Hasenjahr; das nächste beginnt 2035. Das chinesisc
 Vom 17. Februar 2026 bis zum 5. Februar 2027 prägt das Feuer-Pferd das chinesische Jahr, danach folgt die Feuer-Ziege. Das Pferd nennt den Hasen unter seinen passenden Zeichen, du stehst seiner Energie also nicht entgegen, auch wenn ihr Tempo lauter ist als deines. Das Jahr kann dich ermutigen, ein wenig mutiger sichtbar zu werden, ohne deine Feinfühligkeit aufzugeben. Frag dich, wo du dich bisher zurückgehalten hast, obwohl du eigentlich etwas zu sagen hättest. Gleichzeitig darfst du dir Rückzugsorte bewahren, wenn dir der Trubel zu viel wird.
 
 Wenn du wissen möchtest, wie dein Hase mit deinem westlichen Sternzeichen zusammenspielt, findest du in der [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/) eine zweite, ergänzende Perspektive auf dein Wesen.
-
-### Der Hase im Jahr der Feuer-Ziege 2027
-
-Das Jahr der Feuer-Ziege (Ding Wei, Yin-Feuer) beginnt am 6. Februar 2027 und endet am 25. Januar 2028. Für den Hasen ist das ein vertrautes Klima. Hase, Ziege und Schwein bilden in der chinesischen Tradition ein Harmonie-Dreieck, drei Zeichen, die sich in ihren Werten ähneln: Sanftheit, Sinn für Schönheit, der Wunsch nach Frieden. Nach dem lauten Pferdejahr kann sich das anfühlen, als käme die Welt wieder näher an dein eigenes Tempo heran.
-
-Gerade weil vieles leichter wirkt, lohnt ein ehrlicher Blick: Harmonie ist dein Element, doch sie kann auch zur Ausrede werden, Unbequemes nicht anzusprechen. In Beziehungen bietet das Ziegenjahr einen geschützten Rahmen, um genau das zu üben. Wenn die Stimmung ohnehin freundlich ist, fällt ein offenes Wort leichter, und das Vertrauen danach ist oft tiefer als vorher.
-
-Beruflich passt die Energie der Ziege zu Tätigkeiten, die mit Gestaltung, Zuhören oder Begleitung zu tun haben. Vielleicht ist das eine Zeit, in der du dir mehr zutraust: eine Idee im Team vorstellen, die du sonst für dich behalten hättest, oder Verantwortung für ein Vorhaben übernehmen, das dir am Herzen liegt.
-
-Privat darf das Jahr ein Jahr des Zuhauses sein. Ein Raum, der dich beruhigt, mit Pflanzen, gutem Licht und einem Platz zum Lesen, ist für den Hasen keine Nebensache, sondern eine Grundlage seines Wohlbefindens.
-
-Eine Anregung zum Ausprobieren: Nimm dir für jeden Monat des Ziegenjahres ein kleines gestalterisches Vorhaben vor, etwa eine Ecke der Wohnung neu ordnen, ein Familienrezept aufschreiben oder einen Brief von Hand verfassen. Am Ende hast du zwölf Spuren eines Jahres, das zu dir passt, und vielleicht auch ein paar Gespräche geführt, die du lange aufgeschoben hattest.

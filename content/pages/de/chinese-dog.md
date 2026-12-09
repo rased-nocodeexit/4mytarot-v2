@@ -54,15 +54,3 @@ Da das chinesische Jahr mit dem Neujahrsfest zwischen dem 21. Januar und dem 20.
 Das Feuer-Pferd prägt die Zeit vom 17. Februar 2026 bis zum 5. Februar 2027, danach beginnt das Jahr der Feuer-Ziege. Das Pferd gehört zu den Zeichen, mit denen der Hund gut harmoniert, und seine offene, direkte Energie passt zu deiner Ehrlichkeit. Das Jahr kann dich einladen, deine Sorgen etwas leichter zu nehmen und Neues zuzulassen. Vielleicht fragst du dich, wo du dir selbst mehr Freiheit gönnen könntest, statt nur für andere da zu sein.
 
 Wie dein chinesisches Zeichen und dein westliches Sternzeichen zusammenwirken, zeigt dir die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/).
-
-### Der Hund im Jahr der Feuer-Ziege 2027
-
-Das Jahr der Feuer-Ziege dauert vom 6. Februar 2027 bis zum 25. Januar 2028; im Stamm-Zweig-System trägt es den Namen Ding Wei und steht für Yin-Feuer. Für den Hund hat es eine traditionelle Besonderheit: Hund, Ziege und Büffel bilden in der chinesischen Überlieferung die Dreiergruppe der sogenannten „Bestrafung“. Der Begriff klingt hart, gemeint ist aber eher eine Konstellation, in der Prinzipien aufeinanderprallen und Reibung entsteht, wenn jeder auf seiner Sicht beharrt. Es ist ein Hinweis zur Achtsamkeit, keine Vorhersage.
-
-Gerade dein Gerechtigkeitssinn kann im Ziegenjahr auf die Probe gestellt werden. Die Ziege sucht Harmonie und weicht Konflikten eher aus, der Hund spricht Unfaires offen an. Bei der Arbeit lohnt es sich, vor einer Auseinandersetzung kurz innezuhalten: Geht es hier um ein echtes Unrecht oder nur um eine andere Art, Dinge zu erledigen?
-
-In der Liebe kann das Jahr dich einladen, deinen nüchternen Realismus etwas weicher zu verpacken. Dein Partner weiß, dass du ehrlich bist. Vielleicht braucht er im Moment mehr deine Wärme als deine Einschätzung. Frag nach, bevor du bewertest.
-
-Im Alltag kann das Ziegenjahr eine Gelegenheit sein, Sorgen abzulegen, die du dir um andere machst. Die Ziege steht für Fürsorge, aber auch für Behaglichkeit und Genuss. Du darfst dir erlauben, nicht ständig Wache zu halten.
-
-Eine einfache Gewohnheit für das Jahr: Wenn dich etwas ärgert, schreib es auf und lies es erst am nächsten Tag noch einmal. Entscheide dann, ob und wie du es ansprichst. Diese kleine Pause nimmt dir nichts von deiner Ehrlichkeit, aber sie gibt dir die Wahl, wie du sie einsetzt, gerade in einem Jahr, das traditionell zu mehr Feingefühl rät.

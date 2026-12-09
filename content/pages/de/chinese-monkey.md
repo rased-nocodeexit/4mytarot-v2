@@ -54,15 +54,3 @@ Das chinesische Jahr beginnt nicht am 1. Januar, sondern mit dem Neujahrsfest zw
 Seit dem 17. Februar 2026 läuft das Jahr des Feuer-Pferdes, am 6. Februar 2027 folgt das Jahr der Feuer-Ziege. Zwischen Affe und Pferd besteht eine neutrale Beziehung: weder ausgesprochene Harmonie noch ein klassischer Gegensatz. Das hohe Tempo dieser Zeit dürfte deiner Beweglichkeit entgegenkommen, kann aber auch dazu verleiten, dich in zu vielen Vorhaben zu verzetteln. Vielleicht hilft dir die Frage, welches Projekt du am Ende dieses Jahres wirklich abgeschlossen haben möchtest.
 
 Wenn du dein chinesisches Zeichen mit deinem westlichen Sternzeichen verbinden willst, bietet dir die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/) einen Ansatz dafür.
-
-### Der Affe im Jahr der Feuer-Ziege 2027
-
-Das Jahr der Feuer-Ziege beginnt am 6. Februar 2027 und endet am 25. Januar 2028, kurz bevor mit dem Erd-Affen dein eigenes Zeichen an der Reihe ist. Die Ziege bringt Yin-Feuer mit, im Kalender als Ding Wei verzeichnet, und wird traditionell mit Ruhe, Harmonie und schöpferischer Arbeit verbunden. Eine besondere Beziehung zueinander haben Affe und Ziege in der Überlieferung nicht. Das Jahr wirkt auf dich also vor allem durch seine Stimmung, und die ist langsamer, als dir vielleicht lieb ist.
-
-Gerade darin liegt eine Gelegenheit. Der Affe hat gern viele Projekte gleichzeitig am Laufen; das Ziegenjahr fragt eher, welche davon mit Sorgfalt gepflegt werden wollen. Bei der Arbeit könntest du deinen Erfindungsgeist in die Verfeinerung stecken und ein bestehendes Konzept verbessern, statt das fünfte neue zu beginnen.
-
-In der Liebe zeigt die Ziege, dass Nähe nicht ständig unterhaltsam sein muss. Wenn du merkst, dass du ein ernstes Gespräch mit einem Witz auflöst, kannst du einmal bewusst beim Thema bleiben. Dein Partner erfährt dann etwas von dir, das hinter dem Humor oft verborgen bleibt.
-
-Für dich selbst eignet sich das Jahr, um Ballast abzuwerfen, bevor dein eigenes Jahr beginnt. Was willst du in das Affenjahr 2028 mitnehmen, und was darf vorher einen ruhigen Abschluss finden?
-
-Für den Jahresbeginn bietet sich eine Bestandsaufnahme an: Mach eine Liste aller laufenden Vorhaben, vom Online-Kurs bis zum halb gebauten Regal. Schließe drei davon bewusst ab oder streiche sie ehrlich. Was am Ende des Jahres noch auf der Liste steht, nimmst du mit klarem Kopf in deine eigene Zeit.

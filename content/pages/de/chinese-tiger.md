@@ -54,15 +54,3 @@ Das nächste Tigerjahr beginnt 2034. Das chinesische Jahr startet mit dem Neujah
 Das Jahr des Feuer-Pferdes begann am 17. Februar 2026 und endet mit dem Beginn des Feuer-Ziegen-Jahres am 6. Februar 2027. Das Pferd zählt zu den Zeichen, die gut zum Tiger passen, und seine Energie aus Tempo, Aufbruch und Freiheitsdrang dürfte dir vertraut vorkommen. Gerade deshalb lohnt es sich, achtsam zu bleiben: Wenn alles nach vorne drängt, ist die Versuchung groß, zu viel gleichzeitig anzufangen. Überlege, welches eine Vorhaben dir wirklich am Herzen liegt, und gib ihm deine Kraft.
 
 Möchtest du deinen Tiger mit deinem westlichen Sternzeichen zusammendenken, hilft dir die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/) dabei. Wie sich der Tiger von den übrigen elf Tieren unterscheidet, zeigt dir der Überblick über [die 12 chinesischen Sternzeichen](/de/chinesische-sternzeichen/), wo du auch die Zeichen deiner Familie und Freunde nachschlagen kannst.
-
-### Der Tiger im Jahr der Feuer-Ziege 2027
-
-Nach dem schnellen Feuer-Pferd-Jahr beginnt am 6. Februar 2027 das Jahr der Feuer-Ziege, das bis zum 25. Januar 2028 dauert. Im Stamm-Zweig-System heißt es Ding Wei und steht für Yin-Feuer: Das Feuer bleibt, aber es brennt eher wie eine Kerze als wie ein Lagerfeuer. Eine besondere Verbindung zwischen Tiger und Ziege, ob harmonisch oder spannungsreich, kennt die Überlieferung nicht. Für dich zählt deshalb vor allem der allgemeine Charakter des Jahres: ruhiger, fürsorglicher, auf Zuhause, Gemeinschaft und Kreativität ausgerichtet.
-
-Für einen Tiger, der gern losstürmt, kann sich dieses Tempo zunächst gebremst anfühlen. Gerade darin liegt die Einladung. In der Liebe könnte es weniger um große Gesten und gemeinsame Abenteuer gehen als um stille Abende, an denen ihr einfach nebeneinander sitzt. Frag dich, ob du Nähe auch genießen kannst, wenn nichts Aufregendes passiert.
-
-Im Beruf eignet sich das Ziegenjahr weniger für den Sprung ins Ungewisse als für den Ausbau dessen, was du im Pferdejahr begonnen hast. Welche Idee braucht jetzt Pflege statt neuer Energie? Ein Tiger, der Geduld mit seinem eigenen Projekt aufbringt, überrascht damit manchmal vor allem sich selbst.
-
-Für deine Selbstfürsorge ist das ein guter Moment, die Müdigkeit wahrzunehmen, die du sonst gern übergehst. Die Ziege steht für Behaglichkeit und Rückzug; beides ist keine Schwäche, sondern ein Ort, an dem auch ein Tiger Kraft sammelt.
-
-Probier es ganz praktisch: Richte dir zu Beginn des Jahres einen festen Abend pro Woche ein, an dem du keine Termine annimmst. Nutze ihn für etwas Schöpferisches mit den Händen, ob Kochen, Zeichnen oder Reparieren, und beobachte, wie sich deine Ungeduld über die Monate verändert.

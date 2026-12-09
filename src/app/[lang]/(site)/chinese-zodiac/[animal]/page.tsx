@@ -2,7 +2,8 @@
  * Chinese zodiac animal (v1 ChineseZodiacPage): element and yin/yang, the animal's years
  * (current one marked, from a daily cache), personality, lucky numbers and colours, best
  * and challenging partners, the ranked partner analysis (premium island), the other
- * animals and the Git explainer. Page kit composition: astrolabe header with the animal
+ * animals and the Git explainer. In German, from November 2026, the animal's reading of the
+ * Year of the Fire Goat 2027 follows the personality. Page kit composition: astrolabe header with the animal
  * lit in the ring of twelve, key facts as stat tiles, a sticky years card on desktop.
  */
 import type { Metadata } from 'next'
@@ -16,10 +17,11 @@ import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { FactTiles, IconTile, Medallion, SignBadge, cardClass, chipClass, labelCapsClass } from '@/features/astro/lumen'
 import { SIGN_PROFILES_MODIFIED, SIGN_PROFILES_PUBLISHED, astroOgImage } from '@/features/astro/shared'
 import { CompatibilityAnalysis } from '@/features/astro/zodiac/CompatibilityAnalysis.client'
-import { chineseSignMeta, chineseSignYears } from '@/features/astro/zodiac/data'
+import { chinese2027Texts, chineseSignMeta, chineseSignYears } from '@/features/astro/zodiac/data'
 import { chineseCompatibility } from '@/features/astro/zodiac/server'
 import { SignNav } from '@/features/astro/zodiac/SignNav'
 import { CHINESE_TINTS } from '@/features/astro/zodiac/tints'
+import { Animal2027Section } from '@/features/astro/zodiac/year2027'
 import { getTranslator } from '@/i18n/server'
 import { CHINESE_SIGNS, type ChineseSign } from '@/routes/astro'
 import { isLocale, type Locale } from '@/routes/locales'
@@ -88,7 +90,7 @@ export default async function ChineseZodiacAnimalPage(props: Props) {
   if (!sign) notFound()
   const translator = await getTranslator(locale)
   const { t } = translator
-  const { name, title, description, years, currentYear } = await load(locale, animal)
+  const [{ name, title, description, years, currentYear }, texts2027] = await Promise.all([load(locale, animal), chinese2027Texts(locale)])
   const tint = CHINESE_TINTS[sign.element]
   const url = href(locale, { key: 'chineseSign', sign: animal })
   const signHref = (key: string) => href(locale, { key: 'chineseSign', sign: key as ChineseSign })
@@ -191,6 +193,8 @@ export default async function ChineseZodiacAnimalPage(props: Props) {
               />
               <p className="max-w-[68ch] text-[1.075rem] leading-[1.85] text-ink/90 sm:text-[1.15rem]">{t(`chineseZodiac.profile.${animal}.personality`)}</p>
             </section>
+
+            {texts2027 ? <Animal2027Section texts={texts2027} animal={animal} name={name} hubHref={href(locale, { key: 'chineseHoroscope' })} /> : null}
 
             <section className="pb-10 sm:pb-14">
               <SectionTitle
@@ -298,7 +302,7 @@ export default async function ChineseZodiacAnimalPage(props: Props) {
           locale,
           image: astroOgImage('chinese', name).url,
           datePublished: SIGN_PROFILES_PUBLISHED,
-          dateModified: SIGN_PROFILES_MODIFIED,
+          dateModified: texts2027 && texts2027.modified > SIGN_PROFILES_MODIFIED ? texts2027.modified : SIGN_PROFILES_MODIFIED,
           section: t('nav.astrology.chineseSigns'),
         })}
       />
