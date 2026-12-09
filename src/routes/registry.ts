@@ -31,6 +31,7 @@ import { TAROT_GROUPS, TAROT_GROUP_SLUGS, groupFromSlug, type TarotGroup } from 
 import { PRE_I18N_REDIRECTS } from './legacy'
 import { DEFAULT_LOCALE, LOCALES, isLocale, type Locale } from './locales'
 import { ROUTE_PATHS, type StaticRouteKey } from './paths'
+import { MONTHLY_INTERNAL_SEGMENT, monthlyHoroscopeSegment } from './monthly'
 import { YEARLY_INTERNAL_SEGMENT, isYearlyHoroscopeYear, yearlyHoroscopeYears } from './yearly'
 
 export const PARTNER_SECTIONS = [
@@ -96,6 +97,10 @@ export type Route =
   | { key: 'yearlyHoroscope'; year: number }
   /** New in v2: /de/horoskope/2027/widder/ */
   | { key: 'yearlyHoroscopeSign'; year: number; sign: WesternSign }
+  /** New in v2: /de/horoskope/monat/ (year-free; shows the current issue, see ./monthly) */
+  | { key: 'monthlyHoroscope' }
+  /** New in v2: /de/horoskope/monat/widder/ */
+  | { key: 'monthlyHoroscopeSign'; sign: WesternSign }
 
 export type Resolution = { kind: 'route'; locale: Locale; route: Route } | { kind: 'redirect'; location: string } | { kind: 'not-found'; locale: Locale | null }
 
@@ -192,6 +197,17 @@ function buildPath(locale: Locale, structure: Locale, route: Route, internal = f
         route.key === 'yearlyHoroscopeSign' ? westernSignSlug(structure, route.sign) : '',
       )
       break
+    case 'monthlyHoroscope':
+    case 'monthlyHoroscopeSign': {
+      const segment = monthlyHoroscopeSegment(locale)
+      if (!segment) return null
+      rest = join(
+        p.horoscopesOverview,
+        internal ? MONTHLY_INTERNAL_SEGMENT : segment,
+        route.key === 'monthlyHoroscopeSign' ? westernSignSlug(structure, route.sign) : '',
+      )
+      break
+    }
     default:
       rest = p[route.key]
   }
@@ -298,6 +314,12 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
     if (seg.length === 1) return found({ key: 'yearlyHoroscope', year })
     const sign = resolveWesternSign(locale, seg[1])
     return sign ? canonical({ key: 'yearlyHoroscopeSign', year, sign }, rest) : null
+  }
+  const monthly = monthlyHoroscopeSegment(locale)
+  if (monthly && (seg = stripPrefix(rest, p.horoscopesOverview)) && seg[0] === monthly && seg.length <= 2) {
+    if (seg.length === 1) return found({ key: 'monthlyHoroscope' })
+    const sign = resolveWesternSign(locale, seg[1])
+    return sign ? canonical({ key: 'monthlyHoroscopeSign', sign }, rest) : null
   }
   if ((seg = stripPrefix(rest, p.horoscopesOverview)) && seg.length === 2) {
     const area = resolveLifeArea(locale, seg[0])
@@ -406,6 +428,10 @@ export function enumerateStaticRoutes(locale: Locale): Route[] {
   for (const year of yearlyHoroscopeYears(locale)) {
     routes.push({ key: 'yearlyHoroscope', year })
     for (const sign of WESTERN_SIGNS) routes.push({ key: 'yearlyHoroscopeSign', year, sign })
+  }
+  if (monthlyHoroscopeSegment(locale)) {
+    routes.push({ key: 'monthlyHoroscope' })
+    for (const sign of WESTERN_SIGNS) routes.push({ key: 'monthlyHoroscopeSign', sign })
   }
   return routes
 }
