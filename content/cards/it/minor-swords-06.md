@@ -1,5 +1,5 @@
 ---
-title: Sei di Spade tarocchi: sì o no, sentimenti e salute
+title: Sei di Spade nei tarocchi: sì o no, sentimenti e salute
 metaDescription: Il Sei di Spade risponde forse: dipende dal prossimo passo. Sentimenti, salute, carta del giorno e cosa accade in amore quando il passato ti segue.
 ---
 ## Simbolismo del Sei di Spade
@@ -12,7 +12,7 @@ Ogni elemento dice qualcosa sul passaggio. Le spade, simbolo dell'aria e della m
 
 Quando il Sei di Spade esce rovesciato in amore, la traversata si inceppa. In coppia può descrivere un cambiamento deciso ma mai avviato davvero: vi siete detti che dopo l'ultima crisi le cose sarebbero andate diversamente, eppure i vecchi argomenti tornano a galla a ogni cena. Oppure uno dei due ha già lasciato la vecchia riva e l'altro è rimasto indietro. La carta non annuncia una rottura; suggerisce di chiedervi che cosa vi state portando dietro senza averlo mai affrontato.
 
-Per chi è single, il rovesciato riguarda spesso un ex che occupa ancora spazio: controllare il suo profilo, paragonare ogni nuova conoscenza a lui o a lei, rinviare gli appuntamenti perché "non è il momento". A volte indica anche chi salta da una relazione all'altra senza pausa, sperando che la nuova storia cancelli la fatica della precedente. Il lato dritto della carta, con il suo movimento verso un rapporto più sano, è spiegato nella guida [il Sei di Spade in amore e la trasformazione](/it/guida/carte/sei-di-spade-tarot-amore/).
+Per chi è single, il rovesciato riguarda spesso un ex che occupa ancora spazio: controllare il suo profilo, paragonare ogni nuova conoscenza a lui o a lei, rinviare gli appuntamenti perché "non è il momento". A volte indica anche chi salta da una relazione all'altra senza pausa, sperando che la nuova storia cancelli la fatica della precedente. Il lato dritto della carta, con il suo movimento verso un rapporto più sano, è spiegato nella guida al [Sei di Spade in amore e alla trasformazione](/it/guida/carte/sei-di-spade-tarot-amore/).
 
 ## Sei di Spade come sentimenti
 

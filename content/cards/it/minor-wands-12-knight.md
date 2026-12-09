@@ -1,5 +1,5 @@
 ---
-title: Cavaliere di Bastoni Tarocchi: amore rovesciato e sentimenti
+title: Cavaliere di Bastoni nei tarocchi: rovesciato in amore
 metaDescription: Il Cavaliere di Bastoni risponde sì, e in fretta. Cosa dice come sentimenti e come persona, e perché rovesciato in amore è passione che divampa e poi sparisce.
 ---
 ## Simbolismo del Cavaliere di Bastoni
@@ -18,7 +18,7 @@ Per chi è single la carta rovesciata può descrivere l'attrazione per persone e
 
 Alla domanda "cosa prova per me?" il Cavaliere di Bastoni risponde con un'immagine piuttosto chiara: attrazione forte, desiderio, impazienza di vederti. La persona potrebbe muoversi in fretta, proporre uscite improvvisate, scriverti a tarda sera perché le è venuta voglia di parlarti. È un sentimento intenso e generoso, ma legato in buona parte all'emozione della conquista e della novità. Se diventerà qualcosa di stabile dipende da come entrambi reggerete il passaggio alla quotidianità.
 
-Rovesciata, la carta suggerisce sentimenti caldi e freddi a intervalli: interesse vivo un giorno, silenzio il giorno dopo, oppure paura di sentirsi legati. Leggila come una tendenza, non come una lettura del pensiero altrui; per sapere cosa prova davvero qualcuno, serve una conversazione sincera.
+Rovesciata, la carta suggerisce sentimenti che passano dal caldo al freddo: interesse vivo un giorno, silenzio il giorno dopo, oppure paura di sentirsi legati. Leggila come una tendenza, non come una lettura del pensiero altrui; per sapere cosa prova davvero qualcuno, serve una conversazione sincera.
 
 ## Cavaliere di Bastoni: sì o no?
 

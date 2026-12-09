@@ -1,5 +1,5 @@
 ---
-title: Quattro di Denari tarocchi: rovesciato in amore e sentimenti
+title: Quattro di Denari nei tarocchi: rovesciato in amore
 metaDescription: Il Quattro di Denari risponde forse. Cosa rivela come sentimenti, come persona e rovesciato in amore, quando la paura di perdere l'altro diventa controllo.
 ---
 ## Simbolismo del Quattro di Denari
@@ -12,7 +12,7 @@ Ogni dettaglio parla di chiusura. Il denaro sul capo suggerisce pensieri occupat
 
 Rovesciato, il Quattro di Denari in amore indica spesso una presa che si allenta. In una coppia può essere il momento in cui uno dei due smette di controllare il telefono dell'altro, accetta che il partner abbia amici propri o, dopo anni di conti separati al centesimo, propone finalmente un progetto comune. È un movimento sano, anche se all'inizio può far sentire esposti.
 
-La carta capovolta ha però anche un'altra faccia: quando il bisogno di tenere tutto sotto controllo crolla di colpo, può lasciare spazio a scelte impulsive, come spendere molto per farsi perdonare o promettere più di quanto si possa mantenere. Per i single, invece, spesso segnala che le difese costruite dopo una delusione cominciano a cedere: ti accorgi che non devi più proteggerti da chiunque ti mostri interesse. Il lato dritto della carta nelle relazioni è spiegato nella guida al [Quattro di Denari in amore](/it/guida/carte/quattro-di-denari-tarot-amore/).
+La carta rovesciata ha però anche un'altra faccia: quando il bisogno di tenere tutto sotto controllo crolla di colpo, può lasciare spazio a scelte impulsive, come spendere molto per farsi perdonare o promettere più di quanto si possa mantenere. Per i single, invece, spesso segnala che le difese costruite dopo una delusione cominciano a cedere: ti accorgi che non devi più proteggerti da chiunque ti mostri interesse. Il lato dritto della carta nelle relazioni è spiegato nella guida al [Quattro di Denari in amore](/it/guida/carte/quattro-di-denari-tarot-amore/).
 
 ## Quattro di Denari come sentimenti
 

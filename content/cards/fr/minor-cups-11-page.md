@@ -1,5 +1,5 @@
 ---
-title: Page de Coupes Tarot : comme personne, oui/non et amour
+title: Page de Coupes Tarot : comme personne, oui ou non et amour
 metaDescription: Le Page de Coupes répond oui, un oui de premier pas. Son sens en sentiments, comme personne et inversé en amour, quand un message tendre n'ose pas partir.
 ---
 ## Symbolisme du Page de Coupes
@@ -32,7 +32,7 @@ Le Page de Coupes, tiré pour la journée, t'invite à rester attentif aux petit
 
 Comme personne, le Page de Coupes décrit un tempérament rêveur et sensible, quel que soit son âge. C'est quelqu'un qui remarque les détails que les autres ne voient pas, qui griffonne des poèmes dans ses carnets, aime la musique et les films qui font pleurer. Spontané et affectueux, il ose montrer ses émotions sans honte. Sa capacité à s'émerveiller et son intuition sont ses plus grands atouts ; il devine souvent l'humeur d'une pièce dès qu'il y entre.
 
-Son côté ombre : une susceptibilité qui transforme une critique en blessure, une tendance à fuir dans l'imaginaire quand la réalité devient difficile, ou des promesses enthousiastes qu'il ne tient pas toujours. Il peut aussi attendre des autres qu'ils devinent ce qu'il ressent. Si la carte te ressemble, demande-toi comment protéger ta sensibilité sans te fermer au monde.
+Sa part d'ombre : une susceptibilité qui transforme une critique en blessure, une tendance à fuir dans l'imaginaire quand la réalité devient difficile, ou des promesses enthousiastes qu'il ne tient pas toujours. Il peut aussi attendre des autres qu'ils devinent ce qu'il ressent. Si la carte te ressemble, demande-toi comment protéger ta sensibilité sans te fermer au monde.
 
 ## Page de Coupes : santé et bien-être
 

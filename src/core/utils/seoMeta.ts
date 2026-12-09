@@ -63,19 +63,20 @@ const LEXICON_TITLES: Record<Language, ((card: string) => string)[]> = {
     (c) => `${c} Tarot Card Meaning`,
   ],
   es: [
-    (c) => `${c} en el Tarot: significado, invertida, amor y sí/no`,
-    (c) => `${c} en el Tarot: significado, invertida y amor`,
-    (c) => `${c}: significado en el Tarot`,
+    (c) => `${c} en el tarot: significado al derecho e invertida, amor y sí o no`,
+    (c) => `${c} en el tarot: significado al derecho e invertida y amor`,
+    (c) => `${c}: significado en el tarot, amor y sí o no`,
+    (c) => `${c}: significado en el tarot`,
   ],
   it: [
-    (c) => `${c} nei Tarocchi: significato, rovesciata, amore e sì/no`,
-    (c) => `${c} nei Tarocchi: significato, rovesciata e amore`,
-    (c) => `${c}: significato nei Tarocchi`,
+    (c) => `${c} nei tarocchi: significato, rovesciata, amore e sì o no`,
+    (c) => `${c} nei tarocchi: significato, rovesciata e amore`,
+    (c) => `${c}: significato nei tarocchi`,
   ],
   fr: [
-    (c) => `${c} au Tarot : signification, inversée, amour et oui/non`,
-    (c) => `${c} au Tarot : signification, inversée et amour`,
-    (c) => `${c} : signification au Tarot`,
+    (c) => `${c} au tarot : signification, sens inversé, amour, oui/non`,
+    (c) => `${c} au tarot : signification, sens inversé et amour`,
+    (c) => `${c} : signification au tarot`,
   ],
   tr: [
     (c) => `${c} Tarot Kartı Anlamı: Düz, Ters, Aşk ve Evet/Hayır`,
@@ -93,9 +94,9 @@ export function lexiconTitle(language: Language, card: string): string {
 const LEXICON_DESCRIPTION_LEAD: Record<Language, (card: string) => string> = {
   de: (c) => `${c} im Tarot: Bedeutung aufrecht und umgekehrt, in Liebe und Beruf und als Ja/Nein-Antwort.`,
   en: (c) => `${c} in tarot: upright and reversed meaning, love and career, and yes/no answer.`,
-  es: (c) => `${c} en el tarot: significado al derecho e invertida, amor, trabajo y respuesta sí/no.`,
-  it: (c) => `${c} nei tarocchi: significato dritto e rovesciato, amore, lavoro e risposta sì/no.`,
-  fr: (c) => `${c} au tarot : signification à l'endroit et inversée, amour, travail et réponse oui/non.`,
+  es: (c) => `${c} en el tarot: significado al derecho e invertida, amor, trabajo y respuesta de sí o no.`,
+  it: (c) => `${c} nei tarocchi: significato dritto e rovesciato, amore, lavoro e risposta sì o no.`,
+  fr: (c) => `${c} au tarot : signification à l'endroit et inversée, en amour, au travail et en réponse oui ou non.`,
   tr: (c) => `${c} tarot kartı: düz ve ters anlamı, aşk, kariyer ve evet/hayır cevabı.`,
 }
 
@@ -139,22 +140,22 @@ const ARTICLE_TITLES: Record<Language, Record<CardContext, ((card: string) => st
     decision: [(c) => `${c} Tarot in Decisions: Upright & Reversed Meaning`, (c) => `${c} Tarot Decision Meaning`],
   },
   es: {
-    love: [(c) => `${c} Tarot: significado en el amor e invertida`, (c) => `${c} Tarot: significado en el amor`, (c) => `${c} Tarot amor`],
-    career: [(c) => `${c} Tarot: significado en el trabajo e invertida`, (c) => `${c} Tarot: significado en el trabajo`, (c) => `${c} Tarot trabajo`],
-    spirituality: [(c) => `${c} Tarot: significado espiritual e invertida`, (c) => `${c} Tarot: significado espiritual`],
-    decision: [(c) => `${c} Tarot: significado en decisiones e invertida`, (c) => `${c} Tarot: significado en decisiones`, (c) => `${c} Tarot decisiones`],
+    love: [(c) => `${c} tarot: significado en el amor, también invertida`, (c) => `${c} tarot: significado en el amor`, (c) => `${c} tarot amor`],
+    career: [(c) => `${c} tarot: significado en el trabajo, también invertida`, (c) => `${c} tarot: significado en el trabajo`, (c) => `${c} tarot trabajo`],
+    spirituality: [(c) => `${c} tarot: significado espiritual, también invertida`, (c) => `${c} tarot: significado espiritual`],
+    decision: [(c) => `${c} tarot: significado en las decisiones, también invertida`, (c) => `${c} tarot: significado en las decisiones`, (c) => `${c} tarot decisiones`],
   },
   it: {
-    love: [(c) => `${c} Tarocchi: significato in amore, dritta e rovescio`, (c) => `${c} Tarocchi: significato in amore`, (c) => `${c} Tarocchi amore`],
-    career: [(c) => `${c} Tarocchi: significato nel lavoro, dritta e rovescio`, (c) => `${c} Tarocchi: significato nel lavoro`, (c) => `${c} Tarocchi lavoro`],
-    spirituality: [(c) => `${c} Tarocchi: significato spirituale, dritta e rovescio`, (c) => `${c} Tarocchi: significato spirituale`],
-    decision: [(c) => `${c} Tarocchi: significato nelle decisioni e rovescio`, (c) => `${c} Tarocchi: significato nelle decisioni`, (c) => `${c} Tarocchi decisioni`],
+    love: [(c) => `${c} nei tarocchi: significato in amore, dritta e rovesciata`, (c) => `${c} nei tarocchi: significato in amore`, (c) => `${c} tarocchi: significato in amore`, (c) => `${c} tarocchi amore`],
+    career: [(c) => `${c} nei tarocchi: significato nel lavoro, dritta e rovesciata`, (c) => `${c} nei tarocchi: significato nel lavoro`, (c) => `${c} tarocchi: significato nel lavoro`, (c) => `${c} tarocchi lavoro`],
+    spirituality: [(c) => `${c} nei tarocchi: significato spirituale, dritta e rovesciata`, (c) => `${c} nei tarocchi: significato spirituale`, (c) => `${c} tarocchi: significato spirituale`],
+    decision: [(c) => `${c} nei tarocchi: significato nelle decisioni, dritta e rovesciata`, (c) => `${c} nei tarocchi: significato nelle decisioni`, (c) => `${c} tarocchi: significato nelle decisioni`, (c) => `${c} tarocchi decisioni`],
   },
   fr: {
-    love: [(c) => `${c} Tarot : signification en amour et à l'envers`, (c) => `${c} Tarot : signification en amour`, (c) => `${c} Tarot amour`],
-    career: [(c) => `${c} Tarot : signification au travail et à l'envers`, (c) => `${c} Tarot : signification au travail`, (c) => `${c} Tarot travail`],
-    spirituality: [(c) => `${c} Tarot : signification spirituelle et à l'envers`, (c) => `${c} Tarot : signification spirituelle`],
-    decision: [(c) => `${c} Tarot : signification pour une décision`, (c) => `${c} Tarot décision`],
+    love: [(c) => `${c} tarot : signification en amour, aussi à l'envers`, (c) => `${c} tarot : signification en amour`, (c) => `${c} tarot amour`],
+    career: [(c) => `${c} tarot : signification au travail, aussi à l'envers`, (c) => `${c} tarot : signification au travail`, (c) => `${c} tarot travail`],
+    spirituality: [(c) => `${c} tarot : signification spirituelle, aussi à l'envers`, (c) => `${c} tarot : signification spirituelle`],
+    decision: [(c) => `${c} tarot : signification face à une décision`, (c) => `${c} tarot décision`],
   },
   tr: {
     love: [(c) => `${c} Tarot Aşk Anlamı: Düz ve Ters`, (c) => `${c} Tarot Aşk Anlamı`],
@@ -172,9 +173,9 @@ const articleTitle = (language: Language, context: CardContext, card: string) =>
 const ARTICLE_DESCRIPTIONS: Record<Language, (title: string) => string> = {
   de: (t) => `${t}: aufrecht und umgekehrt, die Botschaft der Karte und konkrete Impulse für deine Situation.`,
   en: (t) => `${t}: upright and reversed, the card's message and practical guidance for your situation.`,
-  es: (t) => `${t}: al derecho e invertida, el mensaje de la carta y consejos concretos para tu situación.`,
+  es: (t) => `${t}. El mensaje de la carta al derecho e invertida, con consejos concretos para tu situación.`,
   it: (t) => `${t}: dritta e rovesciata, il messaggio della carta e consigli concreti per la tua situazione.`,
-  fr: (t) => `${t} : à l'endroit et inversée, le message de la carte et des conseils concrets pour ta situation.`,
+  fr: (t) => `${t} : à l'endroit et inversée, le message de la carte et des pistes concrètes pour ta situation.`,
   tr: (t) => `${t}: düz ve ters anlamı, kartın mesajı ve durumun için somut öneriler.`,
 }
 
@@ -207,7 +208,7 @@ const TEASER_AREAS: Record<Language, Record<CardContext, string>> = {
   en: { love: 'in love', career: 'in your career', spirituality: 'on your spiritual path', decision: 'in decisions' },
   es: { love: 'en el amor', career: 'en el trabajo', spirituality: 'en lo espiritual', decision: 'en las decisiones' },
   it: { love: 'in amore', career: 'nel lavoro', spirituality: 'nella spiritualità', decision: 'nelle decisioni' },
-  fr: { love: 'en amour', career: 'au travail', spirituality: 'sur le plan spirituel', decision: 'dans une décision' },
+  fr: { love: 'en amour', career: 'au travail', spirituality: 'sur le plan spirituel', decision: 'face à une décision' },
   tr: { love: 'aşkta', career: 'kariyerde', spirituality: 'maneviyatta', decision: 'kararlarda' },
 }
 
@@ -216,7 +217,7 @@ const ARTICLE_TEASERS: Record<Language, (card: string, area: string) => string> 
   en: (c, a) => `What ${c} means ${a}: upright and reversed, with practical guidance for your situation.`,
   es: (c, a) => `Qué significa ${c} ${a}: al derecho e invertida, con consejos concretos para tu situación.`,
   it: (c, a) => `Cosa significa ${c} ${a}: dritta e rovesciata, con consigli concreti per la tua situazione.`,
-  fr: (c, a) => `Ce que signifie ${c} ${a} : à l'endroit et inversée, avec des conseils concrets pour ta situation.`,
+  fr: (c, a) => `Ce que signifie ${c} ${a} : à l'endroit et inversée, avec des pistes concrètes pour ta situation.`,
   tr: (c, a) => `${c} ${a} ne anlama gelir? Düz ve ters anlamı, durumun için somut önerilerle.`,
 }
 
@@ -241,9 +242,9 @@ export function cardArticleTeaser(
 const GUIDE_SUFFIX: Record<Language, string> = {
   de: 'Tarot-Ratgeber | 4mytarot',
   en: 'Tarot Guide | 4mytarot',
-  es: 'Guía de Tarot | 4mytarot',
-  it: 'Guida ai Tarocchi | 4mytarot',
-  fr: 'Guide du Tarot | 4mytarot',
+  es: 'Guía de tarot | 4mytarot',
+  it: 'Guida ai tarocchi | 4mytarot',
+  fr: 'Guide du tarot | 4mytarot',
   tr: 'Tarot Rehberi | 4mytarot',
 }
 

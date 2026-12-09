@@ -1,6 +1,6 @@
 ---
-title: Eight of Swords Tarot Decision: Yes or No When You Feel Stuck
-metaDescription: The Eight of Swords tarot in a decision means not yet until fear loosens. See the yes or no answer, upright and reversed meanings and how to break free.
+title: Eight of Swords Tarot Decision: Yes or No When Stuck
+metaDescription: In a tarot decision, the Eight of Swords means not yet, until fear loosens. See the yes or no answer, upright and reversed meanings and how to break free.
 reflectionQuestions: ["Which of the obstacles I see are confirmed facts, and which are assumptions I have never tested?", "What would I choose if I were not afraid of how others might react?", "Where am I waiting for someone else to rescue me from this decision?", "What is one small step that would prove to me I am freer than I feel?"]
 notMeanings: ["It does not mean you are truly trapped or have no options.", "It does not mean you are weak or to blame for feeling stuck.", "It does not mean you must make a huge leap immediately to prove you are free."]
 lifeSituations: ["You want to leave a job but keep telling yourself nobody else would hire you.", "You feel unable to decide about a relationship because every option seems to hurt someone.", "You have been overthinking a choice for weeks and keep finding new reasons why it cannot work.", "You believe financial or family obligations leave you no room to change anything."]
@@ -19,7 +19,7 @@ In the Rider-Waite card, a woman in a red robe stands blindfolded with her upper
 
 Look again. The bindings are loose, her legs are free, and the swords do not form a closed circle. There is a clear gap in front of her. Nobody is guarding her. The prison is real only as long as she keeps the blindfold on and believes she cannot move.
 
-She stands in shallow, muddy pools of water, which suggests that emotions are clouding her judgement. Behind her, on a rocky cliff, stands a castle, the place she came from or could return to. The grey sky reflects the mood of indecision. In your own choice, the card asks: what is your blindfold, and how loose are your bindings really?
+She stands in shallow, muddy pools of water, which suggests that emotions are clouding her judgment. Behind her, on a rocky cliff, stands a castle, the place she came from or could return to. The gray sky reflects the mood of indecision. In your own choice, the card asks: what is your blindfold, and how loose are your bindings really?
 
 ## Eight of Swords Upright in a Decision
 
@@ -45,17 +45,17 @@ In each, the Eight of Swords asks how much of the trap is built from thoughts.
 
 The Eight of Swords reversed is a hopeful sign in a decision. The blindfold is coming off. You are beginning to see options you could not see before, and the sense of helplessness is lifting. In a yes or no reading, the reversed card leans toward yes: you are ready to choose.
 
-Reversed, the card describes a release of self-imposed limitations. You realise that you were never as trapped as you believed. The eight swords that looked like bars start to look like eight different paths. This can feel like relief, even before anything has changed on the outside.
+Reversed, the card describes a release of self-imposed limitations. You realize that you were never as trapped as you believed. The eight swords that looked like bars start to look like eight different paths. This can feel like relief, even before anything has changed on the outside.
 
-Keep the momentum. Freedom recognised is not yet freedom used. Take advantage of this clearer view by making at least one concrete move before old fears have a chance to settle back in.
+Keep the momentum. Freedom recognized is not yet freedom used. Take advantage of this clearer view by making at least one concrete move before old fears have a chance to settle back in.
 
 ## Advice: How to Decide With the Eight of Swords
 
-Write down every "I can't, because..." sentence that comes to mind about your decision. Then rewrite each one as "I won't, because..." and notice which reasons still hold. This simple shift turns perceived helplessness back into conscious choice.
+Write down every "I can't, because..." sentence that comes to mind about your decision. Then rewrite each one as "I won't, because..." and notice which reasons still hold. This simple shift turns perceived helplessness back into a deliberate choice.
 
 Check the facts. For each obstacle, ask: do I know this for certain, or am I assuming it? Where possible, gather real information. Ask the question, look at the numbers, talk to the person.
 
-Take one small step out of the circle. You do not need to solve everything at once. Updating a CV, booking one conversation or setting one boundary is enough to prove that you can move.
+Take one small step out of the circle. You do not need to solve everything at once. Updating your résumé, booking one conversation or setting one boundary is enough to prove that you can move.
 
 Ask for an outside view. Someone you trust may see the gap between the swords that you cannot see from inside.
 

@@ -1,5 +1,5 @@
 ---
-title: Sette di Bastoni tarocchi: sì o no, sentimenti e in amore
+title: Sette di Bastoni nei tarocchi: sì o no, sentimenti e amore
 metaDescription: Il Sette di Bastoni risponde forse. Scopri cosa rivela come sentimenti e come persona, e perché rovesciato in amore parla di stanchezza e di difese troppo alte.
 ---
 ## Simbolismo del Sette di Bastoni
@@ -10,7 +10,7 @@ La posizione elevata è un vantaggio, ma anche una responsabilità: chi sta in a
 
 ## Sette di Bastoni rovesciato in amore
 
-Rovesciato, il Sette di Bastoni in amore parla spesso di stanchezza da difesa. In una coppia può essere uno dei due che sente di dover giustificare di continuo la relazione davanti alla famiglia o agli amici, finché non sa più se lo fa per amore o per orgoglio. Oppure due persone che si arroccano ognuna sulla propria posizione, e ogni discussione sulle vacanze o sulle faccende di casa diventa una questione di principio. La carta capovolta invita a chiedersi quale battaglia valga davvero la pena e quale si possa lasciar cadere senza perdere nulla di importante.
+Rovesciato, il Sette di Bastoni in amore parla spesso di stanchezza da difesa. In una coppia può essere uno dei due che sente di dover giustificare di continuo la relazione davanti alla famiglia o agli amici, finché non sa più se lo fa per amore o per orgoglio. Oppure due persone che si arroccano ognuna sulla propria posizione, e ogni discussione sulle vacanze o sulle faccende di casa diventa una questione di principio. La carta rovesciata invita a chiedersi quale battaglia valga davvero la pena e quale si possa lasciar cadere senza perdere nulla di importante.
 
 Per i single, può descrivere difese così alte che nessuno riesce ad avvicinarsi: diffidenza verso chi mostra interesse, una battuta pronta per sviare ogni complimento, la paura di soffrire di nuovo. Abbassare un bastone, anche solo un po', non significa arrendersi. Come la carta dritta difende i sentimenti lo spiega la guida al [Sette di Bastoni in amore](/it/guida/carte/sette-di-bastoni-tarot-amore/).
 
@@ -50,7 +50,7 @@ Chi si sente sotto pressione spesso lo teme. La carta però non annuncia una sco
 
 ### Cosa significa il Sette di Bastoni insieme alla Forza?
 
-[La Forza](/it/lessico/la-forza-tarot-lexikon/) porta nel Sette di Bastoni una qualità preziosa: la fermezza gentile. Dove il Sette rischia di difendersi con rigidità, la Forza mostra che si può tenere la posizione con calma e pazienza, senza alzare la voce. Insieme indicano spesso una situazione in cui serve coraggio, ma un coraggio che nasce dalla fiducia interiore e non dalla paura. Ti chiedono di essere salda nella sostanza e morbida nei modi.
+[La Forza](/it/lessico/la-forza-tarot-lexikon/) porta nel Sette di Bastoni una qualità preziosa: la fermezza gentile. Dove il Sette rischia di difendersi con rigidità, la Forza mostra che si può tenere la posizione con calma e pazienza, senza alzare la voce. Insieme indicano spesso una situazione in cui serve coraggio, ma un coraggio che nasce dalla fiducia interiore e non dalla paura. Ti chiedono fermezza nella sostanza e morbidezza nei modi.
 
 ### Cosa significa il Sette di Bastoni rovesciato nel lavoro?
 

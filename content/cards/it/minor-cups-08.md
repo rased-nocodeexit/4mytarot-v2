@@ -1,5 +1,5 @@
 ---
-title: Otto di Coppe Tarocchi: sentimenti, sì o no e rovesciato
+title: Otto di Coppe nei tarocchi: sentimenti, sì o no, rovesciato
 metaDescription: L'Otto di Coppe tende al no: chiede di lasciare ciò che non nutre più. Cosa rivela come sentimenti, come persona e rovesciato in amore, quando restare pesa.
 ---
 ## Simbolismo dell'Otto di Coppe
@@ -12,7 +12,7 @@ Ogni dettaglio racconta una parte della scelta. Le coppe sono intatte: non c'è 
 
 Quando l'Otto di Coppe esce rovesciato in amore, il tema non è tanto partire quanto non riuscire a farlo. In una coppia può descrivere chi resta per abitudine, per paura della solitudine o perché "abbiamo investito troppi anni per mollare adesso". Pensa a una relazione in cui nessuno litiga più, ma nessuno si cerca: tutto funziona, eppure manca qualcosa. La carta non ti dice di andartene; ti chiede di guardare con onestà cosa ti tiene lì e se quella ragione ti rappresenta ancora.
 
-Rovesciata, la carta può indicare anche l'opposto: andare e tornare più volte, come succede con certi ex che riaffiorano ogni pochi mesi. Per chi è single, spesso segnala la tendenza a ritirarsi appena una conoscenza diventa seria, oppure a restare legati a un ricordo invece di aprirsi a qualcuno di nuovo. Un passo piccolo e concreto, come accettare un secondo appuntamento invece di sparire, vale più di una grande decisione rimandata. Il significato dritto è spiegato nella guida [l'Otto di Coppe in amore e la transizione](/it/guida/carte/otto-di-coppe-tarot-amore/).
+Rovesciata, la carta può indicare anche l'opposto: andare e tornare più volte, come succede con certi ex che riaffiorano ogni pochi mesi. Per chi è single, spesso segnala la tendenza a ritirarsi appena una conoscenza diventa seria, oppure a restare legati a un ricordo invece di aprirsi a qualcuno di nuovo. Un passo piccolo e concreto, come accettare un secondo appuntamento invece di sparire, vale più di una grande decisione rimandata. Il significato dritto è spiegato nella guida all'[Otto di Coppe in amore e la transizione](/it/guida/carte/otto-di-coppe-tarot-amore/).
 
 ## Otto di Coppe come sentimenti
 

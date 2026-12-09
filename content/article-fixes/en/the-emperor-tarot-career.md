@@ -5,17 +5,17 @@ reflectionQuestions: ["Where in my working life am I waiting for someone else to
 notMeanings: ["It does not mean you have to become cold, harsh or authoritarian to succeed at work.", "It does not guarantee a promotion, a raise or a particular job offer.", "It does not mean creativity and flexibility have no place in your career."]
 lifeSituations: ["You are offered a team lead or management role and wonder whether you are ready for it.", "Your projects keep slipping because nobody owns the deadlines, including you.", "You are starting your own business and need a plan, a budget and clear processes.", "You report to a demanding boss whose rules feel strict but whose standards you respect."]
 ---
-The Emperor in a tarot career reading is the card of the person who builds the system instead of waiting for one to appear. When you draw The Emperor tarot card for a career question, the message centres on authority, structure and long-term planning at work. Leadership qualities are in demand, and the card asks you to set clear goals and pursue them consistently. Below you will find what The Emperor means for your current job, your job search, your finances and what changes when the card appears reversed.
+The Emperor in a tarot career reading is the card of the person who builds the system instead of waiting for one to appear. When you draw The Emperor tarot card for a career question, the message centers on authority, structure and long-term planning at work. Leadership qualities are in demand, and the card asks you to set clear goals and pursue them consistently. Below you will find what The Emperor means for your current job, your job search, your finances and what changes when the card appears reversed.
 
 ## What The Emperor Shows About Your Working Life
 
-The Emperor is card IV of the Major Arcana. In the Rider-Waite deck he sits on a square stone throne carved with four ram heads, the sign of Aries and its driving, initiating energy. Under his red robe you can see steel armour, and he holds an ankh-shaped sceptre in his right hand and a golden orb in his left. Behind him rise bare orange mountains with only a thin stream at their foot.
+The Emperor is card IV of the Major Arcana. In the Rider-Waite deck he sits on a square stone throne carved with four ram heads, the sign of Aries and its driving, initiating energy. Under his red robe you can see steel armor, and he holds an ankh-shaped scepter in his right hand and a golden orb in his left. Behind him rise bare orange mountains with only a thin stream at their foot.
 
-For your career, each of these details matters. The number four is the square: four walls, four corners, a foundation that does not wobble. The rams stand for initiative, the armour for the readiness to stand behind your decisions, and the barren mountains for the fact that nothing here was handed over. The Emperor created order in a landscape where little grew on its own, and he invites you to do the same with your professional life.
+For your career, each of these details matters. The number four is the square: four walls, four corners, a foundation that does not wobble. The rams stand for initiative, the armor for the readiness to stand behind your decisions, and the barren mountains for the fact that nothing here was handed to him. The Emperor created order in a landscape where little grew on its own, and he invites you to do the same with your professional life.
 
 ## The Emperor Upright at Work
 
-Upright, The Emperor says your ability to organise, plan and lead is genuinely valued right now. This is a time to take charge of projects, define who does what and stop letting tasks drift. Career progress comes through discipline and strategic thinking rather than luck or charm.
+Upright, The Emperor says your ability to organize, plan and lead is genuinely valued right now. This is a time to take charge of projects, define who does what and stop letting tasks drift. Career progress comes through discipline and strategic thinking rather than luck or charm.
 
 The card often appears when you are already more capable than you give yourself credit for. If you keep second-guessing your authority, The Emperor asks you to step into the role with confidence. Typical signs of his energy at work include:
 
@@ -28,7 +28,7 @@ The card often appears when you are already more capable than you give yourself 
 
 If you are looking for work, The Emperor recommends a structured search rather than scattered applications. Decide which roles, industries and salary range you are aiming for, keep a simple record of every application and follow up on a fixed schedule. Treat the search itself like a project you are managing.
 
-In interviews, the card favours a calm, organised presentation. Speak about results you delivered, systems you improved and responsibility you carried. The Emperor can point toward established organisations, management tracks or fields that value order and reliability, such as administration, finance, law, logistics or public service. It reflects the energy you bring to the search; it is not a promise that a specific offer will arrive.
+In interviews, the card favors a calm, organized presentation. Speak about results you delivered, systems you improved and responsibility you carried. The Emperor can point toward established organizations, management tracks or fields that value order and reliability, such as administration, finance, law, logistics or public service. It reflects the energy you bring to the search; it is not a promise that a specific offer will arrive.
 
 ## Your Current Job, Bosses and Colleagues
 
@@ -44,9 +44,9 @@ For freelancers and business owners, the card asks for financial structure. Sepa
 
 ## The Emperor Reversed at Work
 
-The Emperor reversed in a career reading points to a problem with structure, and it can go in two directions. On one side is too much control: micromanagement, rigid rules, a boss who rules through fear or a workplace so bureaucratic that nobody can move. On the other side is too little: no plan, missed deadlines, avoided decisions and a sense that nobody is really in charge.
+The Emperor reversed in a career reading points to a problem with structure, and it can go in two directions. On one side is too much control: micromanagement, rigid rules, a boss who rules by fear or a workplace so bureaucratic that nobody can move. On the other side is too little: no plan, missed deadlines, avoided decisions and a sense that nobody is really in charge.
 
-Ask yourself honestly which side you are on. Perhaps you are holding on so tightly to every task that your team cannot breathe. Or perhaps you have been waiting for someone else to take responsibility that is actually yours. In the reversed position, the throne of control can become a prison and the armour no longer protects but isolates.
+Ask yourself honestly which side you are on. Perhaps you are holding on so tightly to every task that your team cannot breathe. Or perhaps you have been waiting for someone else to take responsibility that is actually yours. In the reversed position, the throne of control can become a prison and the armor isolates you instead of protecting you.
 
 The reversed card does not mean failure. It asks you to recalibrate. Loosen your grip where control has become suffocating, and build structure where chaos has taken over. Finding the right balance is an ongoing process, not a single correction.
 

@@ -18,7 +18,7 @@ For singles, the reversed ace sometimes describes a reliable, kind person who ge
 
 As an answer to "what do they feel for me?", the Ace of Pentacles points to interest that wants to become real. The person may see you as someone they could build a life with and may already be thinking in practical steps: introducing you to family, planning a holiday months ahead, offering a key. Their feelings tend to be calm and grounded rather than dramatic. You are more likely to see them in actions, a meal cooked for you, help with a move, a bike repaired without being asked, than in poetic messages.
 
-Reversed, the card can suggest that the interest is there but the follow-through is not, perhaps because of worries about money, time or commitment. Consider it a tendency, not a fact about another person's mind. A direct conversation is the only reliable way to know.
+Reversed, the card can suggest that the interest is there but the follow-through is not, perhaps because of worries about money, time or commitment. Treat this as a possibility, not a fact about another person's mind. A direct conversation is the only reliable way to know.
 
 ## Ace of Pentacles: yes or no?
 
@@ -36,11 +36,11 @@ The shadow side shows when security becomes the whole story. This person may mea
 
 ## Ace of Pentacles for health and wellbeing
 
-For health and wellbeing, the Ace of Pentacles is a card of new, simple foundations. It favours habits that are small enough to keep: a regular bedtime, one walk a day, a proper breakfast, a weekly hour outside. The card is about the body as the ground everything else stands on, and about starting something sustainable rather than dramatic. Reversed, it often points to basics that have been quietly neglected. A card can encourage a good habit, but it cannot judge your health; for that, please see a doctor.
+For health and wellbeing, the Ace of Pentacles is a card of new, simple foundations. It favors habits that are small enough to keep: a regular bedtime, one walk a day, a proper breakfast, a weekly hour outside. The card is about the body as the ground everything else stands on, and about starting something sustainable rather than dramatic. Reversed, it often points to basics that have been quietly neglected. A card can encourage a good habit, but it cannot judge your health; for that, please see a doctor.
 
 ## Ace of Pentacles affirmation
 
-"I recognise the opportunities in front of me, and I give them the time and care to grow."
+"I recognize the opportunities in front of me, and I give them the time and care to grow."
 
 "I build my security one real step at a time."
 

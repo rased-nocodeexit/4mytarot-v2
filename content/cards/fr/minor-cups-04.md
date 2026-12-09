@@ -10,7 +10,7 @@ La scène repose sur ce contraste entre ce qu'il regarde et ce qu'il ne voit pas
 
 ## Le Quatre de Coupes inversé en amour
 
-Renversé, le Quatre de Coupes parle souvent d'un réveil. Dans un couple installé dans la routine, il peut marquer le moment où l'un des deux relève la tête et revoit l'autre : l'envie de ressortir ensemble, de reprendre les conversations du début, de proposer un week-end imprévu. La lassitude se dissipe et laisse place à une question plus vivante : qu'est-ce qui nous ferait du bien maintenant ? Il peut aussi indiquer un besoin soudain de changement, à accueillir avec douceur plutôt que par un coup d'éclat.
+Inversé, le Quatre de Coupes parle souvent d'un réveil. Dans un couple installé dans la routine, il peut marquer le moment où l'un des deux relève la tête et revoit l'autre : l'envie de ressortir ensemble, de reprendre les conversations du début, de proposer un week-end imprévu. La lassitude se dissipe et laisse place à une question plus vivante : qu'est-ce qui nous ferait du bien maintenant ? Il peut aussi indiquer un besoin soudain de changement, à accueillir avec douceur plutôt que par un coup d'éclat.
 
 Pour une personne célibataire, la carte inversée marque souvent la fin d'une période de retrait. Après des mois où toute invitation semblait sans intérêt, la curiosité revient. Parfois, tu remarques enfin quelqu'un qui était là depuis longtemps, dans ton entourage proche. Accepte la prochaine proposition qui te fait un tout petit peu envie. La lecture à l'endroit est détaillée dans [le Quatre de Coupes en amour](/fr/guide/cartes/quatre-de-coupes-tarot-amour/).
 
@@ -18,7 +18,7 @@ Pour une personne célibataire, la carte inversée marque souvent la fin d'une p
 
 Pour la question « que ressent-il ou que ressent-elle pour moi ? », le Quatre de Coupes à l'endroit décrit une personne repliée sur elle-même. Elle n'est pas forcément indifférente, mais son attention est ailleurs : fatigue, doutes, préoccupations personnelles, ou une forme d'ambivalence qu'elle n'a pas encore tranchée. Elle peut aussi tenir pour acquis ce que tu lui offres, sans mesurer sa valeur. Ce n'est pas une absence de sentiments, plutôt un cœur en pause.
 
-Inversée, la carte suggère que l'intérêt revient : la personne redevient attentive, pose des questions, cherche à te revoir. Garde en tête que ce tirage reflète une tendance à méditer, pas ce que quelqu'un pense en secret ; une vraie conversation reste la meilleure source.
+Inversée, la carte suggère que l'intérêt revient : la personne redevient attentive, pose des questions, cherche à te revoir. Garde en tête que ce tirage reflète une tendance sur laquelle méditer, pas ce que quelqu'un pense en secret ; une vraie conversation reste la meilleure source.
 
 ## Quatre de Coupes : oui ou non ?
 
@@ -30,7 +30,7 @@ Aujourd'hui, le Quatre de Coupes te met en garde contre le « non » automatique
 
 ## Le Quatre de Coupes en tant que personne
 
-En tant que personne, le Quatre de Coupes décrit quelqu'un de contemplatif et difficile à impressionner. Cette personne observe longtemps avant de s'engager, se méfie des enthousiasmes collectifs et a besoin de temps seule pour savoir ce qu'elle veut. Ses forces : le discernement, l'indépendance d'esprit, la capacité à dire non aux propositions qui ne lui correspondent pas, et une vie intérieure riche. Son côté ombre : un air blasé qui décourage les autres, une tendance à remarquer ce qui manque plutôt que ce qui est là, une bouderie silencieuse quand les choses ne vont pas comme prévu. Si la carte te décrit, regarde quelle main tendue tu n'as pas encore saisie.
+En tant que personne, le Quatre de Coupes décrit quelqu'un de contemplatif et difficile à impressionner. Cette personne observe longtemps avant de s'engager, se méfie des enthousiasmes collectifs et a besoin de temps seule pour savoir ce qu'elle veut. Ses forces : le discernement, l'indépendance d'esprit, la capacité à dire non aux propositions qui ne lui correspondent pas, et une vie intérieure riche. Sa part d'ombre : un air blasé qui décourage les autres, une tendance à remarquer ce qui manque plutôt que ce qui est là, une bouderie silencieuse quand les choses ne vont pas comme prévu. Si la carte te décrit, regarde quelle main tendue tu n'as pas encore saisie.
 
 ## Quatre de Coupes : santé et bien-être
 

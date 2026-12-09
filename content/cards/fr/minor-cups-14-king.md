@@ -32,7 +32,7 @@ Le Roi de Coupes en carte du jour te propose d'être la personne calme de la pi�
 
 En tant que personne, le Roi de Coupes est celui ou celle vers qui l'on se tourne quand tout tangue. Médiateur naturel, il écoute les deux camps, désamorce sans humilier et sait garder un secret. On l'imagine bien en médecin de famille, en enseignant, en responsable d'équipe ou en ami que l'on appelle à minuit, mais c'est son attitude qui compte, pas son métier. Sa générosité est sobre : il aide sans en faire un spectacle. Sa maîtrise de soi inspire confiance, tout comme son humour discret dans les moments graves.
 
-L'ombre du Roi de Coupes, c'est le couvercle posé sur la marmite. À force de rester digne, il peut cacher sa tristesse jusqu'à l'épuisement, ou se servir de son calme pour garder le contrôle d'une situation et des gens qui y participent. Certains glissent vers l'évasion, un verre de trop ou des heures de travail en plus, pour ne pas sentir. Lorsque ce portrait est le tien, une question l'accompagne : à qui montres-tu tes propres tempêtes ?
+La part d'ombre du Roi de Coupes, c'est le couvercle posé sur la marmite. À force de rester digne, il peut cacher sa tristesse jusqu'à l'épuisement, ou se servir de son calme pour garder le contrôle d'une situation et des gens qui y participent. Certains glissent vers l'évasion, un verre de trop ou des heures de travail en plus, pour ne pas sentir. Lorsque ce portrait est le tien, une question l'accompagne : à qui montres-tu tes propres tempêtes ?
 
 ## Roi de Coupes : santé et bien-être
 

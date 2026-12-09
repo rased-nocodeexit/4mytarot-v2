@@ -50,7 +50,7 @@ Le Quatre de Bâtons à l'envers en amour signale une harmonie perturbée ou une
 
 Cela peut correspondre à plusieurs situations. Un projet d'emménagement est retardé, un mariage est repoussé, ou des désaccords sur l'organisation de la vie commune créent des frictions. Parfois, la tension vient de l'extérieur : une famille qui accepte mal la relation, des amis qui ne s'entendent pas avec ton partenaire, ou des attentes sociales qui pèsent sur le couple.
 
-La carte inversée peut aussi décrire un foyer où l'on ne se sent plus vraiment chez soi, où la routine a remplacé la joie. Ce n'est pas une sentence de rupture. C'est un signal pour prendre soin de la relation : résoudre ce qui empêche la joie de couler avant de chercher à célébrer. Quand chacun ose exprimer ses besoins, l'harmonie revient.
+La carte inversée peut aussi décrire un foyer où l'on ne se sent plus vraiment chez soi, où la routine a remplacé la joie. Ce n'est pas l'annonce d'une rupture. C'est un signal pour prendre soin de la relation : lever ce qui empêche la joie de circuler avant de chercher à célébrer. Quand chacun ose exprimer ses besoins, l'harmonie revient.
 
 ## Conseils du Quatre de Bâtons pour ta vie amoureuse
 
@@ -60,4 +60,4 @@ Construis votre foyer avec intention. Les quatre bâtons sont plantés solidemen
 
 Ouvre ton cœur à ton entourage. Que tu sois célibataire ou en couple, la carte montre que l'amour s'épanouit au milieu des autres. Accepte les invitations, partage tes joies, laisse les personnes qui t'aiment faire partie de ton histoire.
 
-Enfin, vis cette carte comme un encouragement plutôt qu'une promesse. Le Quatre de Bâtons montre une énergie favorable ; c'est à vous deux de la transformer en un quotidien chaleureux.
+Enfin, vis cette carte comme un encouragement plutôt que comme une promesse. Le Quatre de Bâtons montre une énergie favorable ; c'est à vous deux de la transformer en un quotidien chaleureux.

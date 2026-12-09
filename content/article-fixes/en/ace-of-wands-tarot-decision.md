@@ -1,11 +1,11 @@
 ---
 title: Ace of Wands Tarot Decision: Yes or No for a New Start
-metaDescription: The Ace of Wands tarot in a decision is a strong yes to a fresh start. See the upright and reversed meanings and how to act on the spark.
-reflectionQuestions: ["Which option makes me feel more energised when I picture myself starting it tomorrow?", "Is this a lasting passion or a short burst of excitement, and how can I tell the difference?", "What fear is telling me to wait, and is that fear based on real risk?", "What is one small step I could take within the next two days to test this idea?"]
+metaDescription: In a tarot decision, the Ace of Wands is a strong yes to a fresh start. Read its upright and reversed meanings and how to act on the spark.
+reflectionQuestions: ["Which option makes me feel more energized when I picture myself starting it tomorrow?", "Is this a lasting passion or a short burst of excitement, and how can I tell the difference?", "What fear is telling me to wait, and is that fear based on real risk?", "What is one small step I could take within the next two days to test this idea?"]
 notMeanings: ["It does not mean your idea is already finished or guaranteed to succeed.", "It does not mean you should jump into everything that excites you without a plan.", "It does not mean you need to quit your current life overnight to follow the spark."]
 lifeSituations: ["You have an idea for a creative project or small business and are deciding whether to start.", "You are offered a new role, collaboration or opportunity that excites you but feels unfamiliar.", "You are torn between a safe routine and a new hobby, course or venture that sparks your enthusiasm.", "You want to restart something you once loved, such as writing, music or sport."]
 ---
-The Ace of Wands in a tarot decision reading is the spark that tells you to begin. When you look up the Ace of Wands tarot decision meaning, you usually have an idea, an offer or a new direction in mind and want to know whether to go for it. In a decision spread, this card speaks for fresh energy, inspiration and the courage to start. Below you will find the yes or no answer, the card upright and reversed, typical situations and practical advice.
+The Ace of Wands in a tarot decision reading is the spark that tells you to begin. When you look up the Ace of Wands tarot decision meaning, you usually have an idea, an offer or a new direction in mind and want to know whether to go for it. In a decision spread, this card stands for fresh energy, inspiration and the courage to start. Below you will find the yes or no answer, the card upright and reversed, typical situations and practical advice.
 
 ## Ace of Wands Yes or No: A Strong Yes
 
@@ -15,7 +15,7 @@ The yes is a yes to beginning, not to a finished outcome. The Ace of Wands shows
 
 ## The Image: A Hand, a Living Wand and a Distant Castle
 
-In the Rider-Waite card, a hand emerges from a grey cloud on the right side, firmly holding a single wooden wand. The hand coming out of the cloud suggests an offer from beyond your usual thinking: an idea that seems to arrive out of nowhere. In a decision, it asks you to notice the impulse that came to you before you started analysing.
+In the Rider-Waite card, a hand emerges from a gray cloud on the right side, firmly holding a single wooden wand. The hand coming out of the cloud suggests an offer from beyond your usual thinking: an idea that seems to arrive out of nowhere. In a decision, it asks you to notice the first idea that came to you before you started analyzing.
 
 The wand is alive. Fresh green leaves sprout from it, and a few leaves drift down through the air. This is not dead wood; it is growing. Your decision is about something that wants to develop, and that tends to happen when you give it attention early.
 
@@ -27,7 +27,7 @@ Upright, the Ace of Wands tells you to trust your enthusiasm. If one option make
 
 The card also highlights timing. Inspiration has a shelf life. When the spark is hot, momentum is easier to build. The Ace of Wands encourages you to take a first concrete step while the motivation is strong, rather than waiting for perfect conditions that may never come.
 
-Upright, the Ace also leans toward growth and some healthy risk. If you are weighing a safe option against one that excites you, the card favours expansion, as long as the excitement is rooted in genuine interest rather than restlessness.
+Upright, the Ace also leans toward growth and some healthy risk. If you are weighing a safe option against one that excites you, the card favors expansion, as long as the excitement is rooted in genuine interest rather than restlessness.
 
 ## Typical Decision Situations for the Ace of Wands
 

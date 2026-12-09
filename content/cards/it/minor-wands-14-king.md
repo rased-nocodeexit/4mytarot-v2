@@ -1,5 +1,5 @@
 ---
-title: Re di Bastoni Tarocchi: sentimenti e rovesciato in amore
+title: Re di Bastoni nei tarocchi: sentimenti, rovesciato in amore
 metaDescription: Il Re di Bastoni è un sì che chiede responsabilità. Cosa indica come persona e come sentimenti, e rovesciato in amore, quando uno decide per entrambi.
 ---
 ## Simbolismo del Re di Bastoni

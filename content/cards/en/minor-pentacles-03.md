@@ -10,7 +10,7 @@ Each figure brings something the others lack. The plan stands for the vision, th
 
 ## Three of Pentacles reversed in love
 
-Reversed, the Three of Pentacles in love often shows two people working on the same relationship without a shared plan. For couples, that can mean renovating a flat and fighting about every decision, one partner organising everything while the other only reacts, or each person ignoring what the other is actually good at. Sometimes it is about family or friends who want a say in how you live together, so that the relationship has too many architects.
+Reversed, the Three of Pentacles in love often shows two people working on the same relationship without a shared plan. For couples, that can mean renovating a flat and fighting about every decision, one partner organizing everything while the other only reacts, or each person ignoring what the other is actually good at. Sometimes it is about family or friends who want a say in how you live together, so that the relationship has too many architects.
 
 For singles, the reversed card may describe trying to build a connection entirely alone, putting in all the effort while the other person contributes little. It can also point to treating dating like a project with a deadline, where every meeting is assessed for results. The card does not mean the structure is doomed. It asks who is doing which part of the work, and whether it is time to talk about it. The upright side, building love as partners, is described in [the Three of Pentacles love meaning](/en/guide/cards/three-of-pentacles-tarot-love/).
 
@@ -18,11 +18,11 @@ For singles, the reversed card may describe trying to build a connection entirel
 
 Asked "what do they feel for me?", the Three of Pentacles usually points to respect and appreciation. The person sees you as a good partner in the working sense of the word: someone they can plan with, rely on and learn from. They may feel that you two are good together because things get done when you are side by side. These feelings tend to grow slowly, through shared tasks and conversations rather than sudden sparks. Watch for small signs such as asking your opinion, involving you in their plans or praising your skills to others.
 
-Reversed, the tendency may be a feeling of not being valued, or a sense that you are not building towards the same thing. Read this as a reflection, not a verdict on someone else's heart; their own words will always tell you more.
+Reversed, the card may point to a feeling of not being valued, or a sense that you are not building towards the same thing. Read this as a reflection, not a verdict on someone else's heart; their own words will always tell you more.
 
 ## Three of Pentacles: yes or no?
 
-**Yes** – the Three of Pentacles says yes, especially when the plan involves the right people and real skill. It answers questions about joining, learning and collaborating particularly well: "Should I accept a place on this team?", "Is it a good idea to take this training?", "Should we start the project together?" Reversed, the answer remains yes, but with a condition: agree on roles and standards first, or the effort may be wasted on misunderstandings. You can put your own question to the [yes or no tarot card](/en/yes-no-tarot/).
+**Yes** – the Three of Pentacles says yes, especially when the plan involves the right people and real skill. It answers questions about joining, learning and collaborating particularly well: "Should I accept a place on this team?", "Is it a good idea to do this training?", "Should we start the project together?" Reversed, the answer remains yes, but with a condition: agree on roles and standards first, or the effort may be wasted on misunderstandings. You can put your own question to the [yes or no tarot card](/en/yes-no-tarot/).
 
 ## Three of Pentacles as your card of the day
 
@@ -48,11 +48,11 @@ For wellbeing, the Three of Pentacles is about building good habits with guidanc
 
 ### Does the Three of Pentacles mean a promotion?
 
-It is not a promise of a promotion, but it often appears when your skills are being noticed. The card shows competence being recognised within a team, which can lead to more responsibility over time. Look at where your work is visible and where it is not. Sometimes the step towards recognition is simply making sure the right people see what you have contributed.
+It is not a promise of a promotion, but it often appears when your skills are being noticed. The card shows competence being recognized within a team, which can lead to more responsibility over time. Look at where your work is visible and where it is not. Sometimes the step towards recognition is simply making sure the right people see what you have contributed.
 
 ### What does the Three of Pentacles mean with the Eight of Pentacles?
 
-Both cards are about craft. The [Eight of Pentacles](/en/lexicon/eight-of-pentacles-tarot-lexikon/) shows focused, repetitive practice, often alone, while the Three adds the team and the feedback. Together, they describe a time of real skill development, such as an apprenticeship, a training programme or learning a trade. The pairing encourages patience: the practice you put in now is what others will later recognise.
+Both cards are about craft. The [Eight of Pentacles](/en/lexicon/eight-of-pentacles-tarot-lexikon/) shows focused, repetitive practice, often alone, while the Three adds the team and the feedback. Together, they describe a time of real skill development, such as an apprenticeship, a training programme or learning a trade. The pairing encourages patience: the practice you put in now is what others will later recognize.
 
 ### What does the Three of Pentacles reversed mean at work?
 

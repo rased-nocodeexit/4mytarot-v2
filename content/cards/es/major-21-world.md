@@ -1,6 +1,6 @@
 ---
 title: El Mundo Tarot: sentimientos, carta del día y sí o no
-metaDescription: El Mundo responde sí: un ciclo llega a su cierre. Qué siente alguien con esta carta, cómo es como persona y qué falta cerrar si sale invertida en el amor.
+metaDescription: El Mundo responde sí: un ciclo llega a su cierre. Qué siente alguien con esta carta, cómo es como persona y qué falta cerrar si sale invertido en el amor.
 ---
 ## Simbolismo de El Mundo
 
@@ -10,7 +10,7 @@ Esas cuatro figuras son las mismas que rodean La Rueda de la Fortuna, y suelen r
 
 ## El Mundo invertido en el amor
 
-Invertido, El Mundo en el amor suele describir algo que está casi terminado pero no del todo. En pareja puede ser esa mudanza en la que siguen las cajas sin abrir meses después, o una relación que alcanzó un gran hito, como casarse o comprar una casa, y desde entonces no sabe hacia dónde ir. También encaja con parejas a distancia que nunca acaban de decidir quién se traslada. La carta pregunta qué necesitáis completar para sentiros de verdad en casa.
+Invertido, El Mundo en el amor suele describir algo que está casi terminado pero no del todo. En pareja puede ser esa mudanza en la que siguen las cajas sin abrir meses después, o una relación que alcanzó un gran hito, como casarse o comprar una casa, y desde entonces no sabe hacia dónde ir. También encaja con parejas a distancia que nunca acaban de decidir quién se traslada. La carta pregunta qué necesitan completar los dos para sentirse de verdad en casa.
 
 Si no tienes pareja, la carta invertida a menudo señala un cierre pendiente con una historia anterior: sigues teniendo sus cosas, revisas su perfil o te falta una conversación final que nunca se dio. No hace falta un gran gesto; basta con uno concreto que diga «esto ya terminó». Para la carta al derecho, consulta [El Mundo en el amor y las relaciones](/es/guia/cartas/el-mundo-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta sugiere que el afecto está ahí, pero esa persona tiene un 
 
 ## El Mundo: ¿sí o no?
 
-**Sí** – El Mundo da un sí de culminación. La carta representa el final logrado de un recorrido, así que apoya sobre todo las preguntas que tienen que ver con terminar, cerrar o dar el salto a una nueva etapa. Funciona muy bien con consultas como «¿Entrego ya el proyecto?» o «¿Acepto el trabajo en otro país?». Invertida, la respuesta sigue siendo sí, pero llega más despacio: falta rematar ese último tramo que siempre cuesta más. Puedes consultar tu propia pregunta en el [tarot sí o no gratis](/es/tarot-si-o-no/).
+**Sí**. El Mundo da un sí de culminación. La carta representa el final logrado de un recorrido, así que apoya sobre todo las preguntas que tienen que ver con terminar, cerrar o dar el salto a una nueva etapa. Funciona muy bien con consultas como «¿Entrego ya el proyecto?» o «¿Acepto el trabajo en otro país?». Invertido, la respuesta sigue siendo sí, pero llega más despacio: falta rematar ese último tramo que siempre cuesta más. Puedes consultar tu propia pregunta en el [tarot sí o no gratis](/es/tarot-si-o-no/).
 
 ## El Mundo como carta del día
 

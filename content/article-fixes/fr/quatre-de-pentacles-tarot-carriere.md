@@ -1,11 +1,11 @@
 ---
 title: Quatre de Pentacles tarot travail : sécurité ou stagnation
-metaDescription: Quatre de Pentacles au tarot travail : sécurité, contrôle et risque de stagnation. Sens à l'endroit et à l'envers pour ta carrière et ton argent.
+metaDescription: Quatre de Pentacles au tarot dans le travail : sécurité, contrôle et risque de stagnation. Sens à l'endroit et à l'envers pour ta carrière et ton argent.
 reflectionQuestions: ["Qu'est-ce que tu protèges vraiment dans ton travail : ta sécurité, ton statut ou ta peur du changement ?", "Quand as-tu appris quelque chose de nouveau au travail pour la dernière fois ?", "Quelle tâche pourrais-tu déléguer si tu faisais un peu plus confiance à ton équipe ?", "Quel risque mesuré pourrais-tu prendre sans mettre en danger ce que tu as construit ?"]
 notMeanings: ["Le Quatre de Pentacles ne signifie pas que tu es avare ou égoïste.", "Il n'annonce pas une perte d'emploi ou une ruine financière.", "Il ne te reproche pas de vouloir de la stabilité."]
 lifeSituations: ["Tu restes dans un poste sûr qui ne te motive plus par peur de perdre ton salaire.", "Tu as du mal à déléguer et tu veux tout contrôler dans ton équipe.", "Tu refuses une formation ou une mutation qui bousculerait tes habitudes.", "Tu épargnes beaucoup mais n'oses jamais investir dans ton évolution professionnelle."]
 ---
-Le Quatre de Pentacles au tarot du travail parle de sécurité professionnelle et de la tentation de s'y cramponner. Quand cette carte apparaît dans un tirage sur ta carrière, elle reconnaît souvent une position stable, un salaire régulier ou une réputation solide. Elle pose aussi une question franche : protèges-tu ce qui compte, ou la peur du changement est-elle en train de freiner ton évolution ?
+Au tarot, dans le travail, le Quatre de Pentacles parle de sécurité professionnelle et de la tentation de s'y cramponner. Quand cette carte apparaît dans un tirage sur ta carrière, elle reconnaît souvent une position stable, un salaire régulier ou une réputation solide. Elle pose aussi une question franche : protèges-tu ce qui compte, ou la peur du changement est-elle en train de freiner ton évolution ?
 
 ## L'image du Quatre de Pentacles au travail
 
@@ -42,13 +42,13 @@ En poste, le Quatre de Pentacles peut décrire un manager qui a du mal à délé
 
 Avec tes collègues, la carte peut aussi signaler une rétention d'informations ou un climat de méfiance, où chacun protège son territoire. Partager un savoir-faire ne diminue pas ta valeur ; cela la rend visible.
 
-Si ton poste te sécurise mais ne te nourrit plus, cherche des défis au sein même de ta position : un nouveau dossier, une compétence à acquérir, un rôle de tuteur.
+Si ton poste te sécurise mais ne te nourrit plus, cherche des défis là où tu es : un nouveau dossier, une compétence à acquérir, un rôle de tuteur.
 
 ## Argent et finances
 
-Sur le plan de l'argent, le Quatre de Pentacles valorise l'épargne et la gestion prudente. Garder une réserve de sécurité est sage, surtout si ton secteur est instable. La carte reconnaît ce besoin de sécurité comme légitime.
+Sur le plan financier, le Quatre de Pentacles valorise l'épargne et la gestion prudente. Garder une réserve de sécurité est sage, surtout si ton secteur est instable. La carte reconnaît ce besoin de sécurité comme légitime.
 
-Elle rappelle toutefois que l'argent est un outil, pas une identité. Refuser systématiquement toute dépense pour te former ou évoluer peut te coûter davantage à long terme. Le tarot n'est pas un conseil financier : pour tout choix chiffré, appuie-toi sur des données concrètes et, si besoin, sur un professionnel.
+Elle rappelle toutefois que l'argent est un outil, pas une identité. Refuser systématiquement toute dépense pour te former ou évoluer peut te coûter davantage à long terme. Le tarot ne remplace pas un conseil financier : pour tout choix chiffré, appuie-toi sur des données concrètes et, si besoin, sur un professionnel.
 
 ## Le Quatre de Pentacles à l'envers au travail
 
@@ -60,7 +60,7 @@ Si cette période t'angoisse, rappelle-toi que tu as déjà traversé des moment
 
 ## Le conseil du Quatre de Pentacles pour ta carrière
 
-Garde tes fondations solides, mais desserre un peu les bras. La véritable sécurité professionnelle ne vient pas de la rétention, mais de ta capacité à t'adapter et à continuer d'apprendre.
+Garde tes fondations solides, mais desserre un peu les bras. La véritable sécurité professionnelle ne vient pas du fait de tout retenir, mais de ta capacité à t'adapter et à continuer d'apprendre.
 
 Cette semaine, choisis un seul pentacle à libérer : une tâche à confier, une compétence à acquérir, une idée à partager. Observe ce que cela change dans ton énergie.
 

@@ -4,7 +4,7 @@ metaDescription: The Tower says no in yes or no tarot. See it as feelings, as a 
 ---
 ## The Tower symbolism: what the card shows
 
-Card XVI in the classic Rider-Waite-Smith deck is one of its most dramatic images. A tall grey tower stands on a jagged rocky peak against a black sky. A bolt of lightning strikes the top and knocks off the crown that sits on it like a lid. Flames burst from the windows, and two figures fall headfirst through the air, one of them still wearing a crown. Around them, small flame-like drops tumble down, shaped like the Hebrew letter yod.
+Card XVI in the classic Rider-Waite-Smith deck is one of its most dramatic images. A tall gray tower stands on a jagged rocky peak against a black sky. A bolt of lightning strikes the top and knocks off the crown that sits on it like a lid. Flames burst from the windows, and two figures fall headfirst through the air, one of them still wearing a crown. Around them, small flame-like drops tumble down, shaped like the Hebrew letter yod.
 
 The tower stands for a structure built on pride or on false assumptions: impressive from the outside, but sitting on a narrow, unsteady base. The lightning is a flash of truth that cannot be negotiated with, and the crown flying off shows that status offers no shelter. The falling yods are often read as sparks of insight raining down in the middle of the chaos. Taken together, the image says that what breaks was built on something unsound, and that seeing this clearly is the beginning of building better.
 
@@ -16,17 +16,17 @@ For singles, it often describes protecting yourself so carefully that nothing re
 
 ## The Tower as feelings
 
-As feelings, The Tower suggests a strong, unsettled reaction. The person may have been caught off guard by how much you affect them, and that surprise can show up as intense interest one day and sudden distance the next. Sometimes the card reflects a moment of realisation, as if they have suddenly seen you, or the relationship, in a completely new light, for better or for worse. Calm, predictable affection is not what this card describes.
+As feelings, The Tower suggests a strong, unsettled reaction. The person may have been caught off guard by how much you affect them, and that surprise can show up as intense interest one day and sudden distance the next. Sometimes the card reflects a moment of realization, as if they have suddenly seen you, or the relationship, in a completely new light, for better or for worse. Calm, predictable affection is not what this card describes.
 
 Reversed, it often points to feelings the person is suppressing because acknowledging them would turn their plans upside down. See this as a direction to explore, not a fact about another person's mind. A direct, honest conversation will tell you more than any card.
 
 ## The Tower: yes or no?
 
-**No** – The Tower gives a no because the ground under your question is not stable enough yet. Something you are counting on may not hold: an assumption, a promise or a timeline. The card is not saying the wish is wrong, only that the current plan is likely to be shaken before it can work. Reversed, the answer is still no, and it points to a crisis you are trying to delay. It answers questions like "Is it safe to keep things as they are?" with particular clarity. Ask your own with the [free yes or no tarot](/en/yes-no-tarot/).
+**No** – The Tower gives a no because the ground under your question is not stable enough yet. Something you are counting on may not hold: an assumption, a promise or a timeline. The card is not saying the wish is wrong, only that the current plan is likely to be shaken before it can work. Reversed, the answer is still no, and it points to a crisis you are trying to delay. It answers questions like "Is it safe to keep things as they are?" with particular clarity. Ask your own question with the [free yes or no tarot](/en/yes-no-tarot/).
 
 ## The Tower as your card of the day
 
-Expect the unexpected, but in small doses. As your card of the day, The Tower often shows up as a cancelled train, a surprising piece of feedback or a sudden insight in the middle of the shower. The point is how you respond: cling to the plan, or adjust quickly and look at what the disruption reveals. Something you hear today might clear up a misunderstanding that has been bothering you for weeks. One practical step: leave a gap in your schedule and resist filling it, so a surprise has somewhere to land. Your next card is waiting in the [daily card draw](/en/daily-card/).
+Expect the unexpected, but in small doses. As your card of the day, The Tower often shows up as a canceled train, a surprising piece of feedback or a sudden insight in the middle of the shower. The point is how you respond: cling to the plan, or adjust quickly and look at what the disruption reveals. Something you hear today might clear up a misunderstanding that has been bothering you for weeks. One practical step: leave a gap in your schedule and resist filling it, so a surprise has somewhere to land. Your next card is waiting in the [daily card draw](/en/daily-card/).
 
 ## The Tower as a person
 
@@ -58,4 +58,4 @@ The Tower and [The Star](/en/lexicon/the-star-tarot-lexikon/) follow each other 
 
 ### Can The Tower be positive in a career reading?
 
-Yes, especially if you have felt stuck. A Tower at work can mean a restructure, a lost contract or a surprising offer that forces you to change course, and sometimes that change is overdue. The card asks you to use the shake-up to rethink what you really want from your work. The [Tower career meaning](/en/guide/cards/the-tower-tarot-career/) looks at both the upheaval and the chances it opens.
+Yes, especially if you have felt stuck. A Tower at work can mean a restructure, a lost contract or a surprising offer that forces you to change course, and sometimes that change is overdue. The card asks you to use the shake-up to rethink what you really want from your work. The [Tower career meaning](/en/guide/cards/the-tower-tarot-career/) looks at both the upheaval and the opportunities it opens up.

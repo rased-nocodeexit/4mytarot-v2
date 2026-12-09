@@ -26,11 +26,11 @@ Inversée, la carte évoque plutôt une insécurité : la personne peut tenir à
 
 ## La Force comme carte du jour
 
-En carte du jour, La Force annonce une journée où ta manière de réagir comptera plus que les événements eux-mêmes. Un message agaçant, un collègue de mauvaise humeur, un enfant qui teste tes limites : tu auras sans doute l'occasion de choisir entre la riposte et le calme. La carte ne te demande pas de tout encaisser, mais de répondre depuis ton centre. Exercice concret : avant de répondre à quelque chose qui t'irrite, respire trois fois lentement et reformule ta réponse en une phrase. Tu peux découvrir une autre [carte du jour gratuite](/fr/carte-du-jour/) demain.
+En carte du jour, La Force annonce une journée où ta manière de réagir comptera plus que les événements eux-mêmes. Un message agaçant, un collègue de mauvaise humeur, un enfant qui teste tes limites : tu auras sans doute l'occasion de choisir entre la riposte et le calme. La carte ne te demande pas de tout encaisser, mais de répondre sans te laisser déborder. Exercice concret : avant de répondre à quelque chose qui t'irrite, respire trois fois lentement et reformule ta réponse en une phrase. Tu peux découvrir une autre [carte du jour gratuite](/fr/carte-du-jour/) demain.
 
 ## La Force en tant que personne
 
-En tant que personne, La Force décrit quelqu'un de calme et fiable, dont la présence rassure. Ce profil ne hausse pas le ton pour se faire entendre ; il convainc par sa constance. Il sait accompagner les personnes fragiles, désamorcer une crise et garder son sang-froid quand d'autres paniquent. Sa compassion est réelle, sans naïveté. Son ombre : se croire obligé d'être toujours fort, retenir ses propres besoins jusqu'à l'épuisement et confondre maîtrise de soi et refoulement. Si la carte te ressemble, elle te rappelle que demander de l'aide fait aussi partie du courage.
+En tant que personne, La Force décrit quelqu'un de calme et fiable, dont la présence rassure. Ce profil ne hausse pas le ton pour se faire entendre ; il convainc par sa constance. Il sait accompagner les personnes fragiles, désamorcer une crise et garder son sang-froid quand d'autres paniquent. Sa compassion est réelle, sans naïveté. Sa part d'ombre : se croire obligé d'être toujours fort, retenir ses propres besoins jusqu'à l'épuisement et confondre maîtrise de soi et refoulement. Si la carte te ressemble, elle te rappelle que demander de l'aide fait aussi partie du courage.
 
 ## La Force : santé et bien-être
 
@@ -50,7 +50,7 @@ Avec La Force comme carte de l'année, les mois à venir tendent à tester ta pa
 
 ### Pourquoi La Force porte-t-elle le numéro VIII et non XI ?
 
-Dans le tarot de Marseille, La Justice est la carte VIII et La Force la carte XI. Arthur Edward Waite a inversé les deux numéros dans son jeu de 1909, en s'appuyant sur les correspondances astrologiques de l'ordre de la Golden Dawn. Le sens de la carte ne change pas ; seule sa place dans la suite des arcanes majeurs diffère. Sur 4mytarot, c'est la numérotation Rider-Waite-Smith qui s'applique.
+Dans le tarot de Marseille, La Justice est la carte VIII et La Force la carte XI. Arthur Edward Waite a inversé les deux numéros dans son jeu de 1909, en s'appuyant sur les correspondances astrologiques de l'ordre de la Golden Dawn. Le sens de la carte ne change pas ; seule sa place dans la suite des Arcanes majeurs diffère. Sur 4mytarot, c'est la numérotation Rider-Waite-Smith qui s'applique.
 
 ### Que signifie La Force inversée au travail ?
 

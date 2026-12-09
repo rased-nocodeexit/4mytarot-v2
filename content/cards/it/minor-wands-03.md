@@ -1,10 +1,10 @@
 ---
-title: Tre di Bastoni nei tarocchi: sì o no e amore rovesciato
+title: Tre di Bastoni nei tarocchi: sì o no e rovesciato in amore
 metaDescription: Il Tre di Bastoni nei tarocchi dice sì. Scopri cosa rivela come sentimenti e come persona, e perché rovesciato in amore parla di progetti di coppia rimandati.
 ---
 ## Simbolismo del Tre di Bastoni
 
-Nel classico mazzo Rider-Waite-Smith, disegnato da Pamela Colman Smith nel 1909, il Tre di Bastoni mostra una figura vista di spalle, in piedi su un'altura che domina il mare. Accanto a lei tre bastoni sono piantati nel terreno e uno lo stringe con la mano. Sotto, su una distesa d'acqua dai toni caldi, scivolano alcune navi.
+Nel classico mazzo Rider-Waite-Smith, disegnato da Pamela Colman Smith nel 1909, il Tre di Bastoni mostra una figura vista di spalle, in piedi su un'altura che domina il mare. Accanto a lei sono piantati nel terreno tre bastoni, e uno lo stringe in mano. Sotto, su una distesa d'acqua dai toni caldi, scivolano alcune navi.
 
 La scena è costruita tutta sullo sguardo. Chi osserva non è più al punto di partenza: ha già fatto la sua mossa, le navi sono salpate e ora resta da capire quando torneranno e fin dove spingersi dopo. I Bastoni appartengono al fuoco, l'elemento della volontà, dell'iniziativa e della creatività. Il tre segna il primo risultato concreto: dall'impulso dell'Asso e dalla scelta del Due nasce qualcosa che può crescere. Anche il fatto che la figura ci volti le spalle ha un senso preciso. La carta non guarda indietro, a quello che è stato, ma oltre la linea dell'orizzonte, verso ciò che ancora non si vede e che però è già in viaggio.
 
@@ -12,7 +12,7 @@ La scena è costruita tutta sullo sguardo. Chi osserva non è più al punto di p
 
 Rovesciato, il Tre di Bastoni in amore parla spesso di un futuro che uno dei due immagina e l'altro rimanda. Per una coppia può essere il trasferimento in un'altra città di cui si discute da mesi senza mai fissare una data, oppure una relazione a distanza in cui le visite diventano più rare e i "poi vediamo" più frequenti. Non indica per forza che il legame sia finito: segnala che i progetti comuni si sono fermati in porto, e che vale la pena chiedersi se state ancora guardando nella stessa direzione.
 
-Per chi è single, la carta capovolta può descrivere l'attesa di qualcuno che "prima o poi" si farà vivo, o l'abitudine di rinviare gli incontri finché la vita non sarà più ordinata. A volte il messaggio è semplice: smetti di scrutare l'orizzonte e fai un passo verso chi hai già vicino. Il significato dritto della carta nelle relazioni lo trovi nella guida al [Tre di Bastoni in amore](/it/guida/carte/tre-di-bastoni-tarot-amore/).
+Per chi è single, la carta rovesciata può descrivere l'attesa di qualcuno che "prima o poi" si farà vivo, o l'abitudine di rinviare gli incontri finché la vita non sarà più ordinata. A volte il messaggio è semplice: smetti di scrutare l'orizzonte e fai un passo verso chi hai già vicino. Il significato dritto della carta nelle relazioni lo trovi nella guida al [Tre di Bastoni in amore](/it/guida/carte/tre-di-bastoni-tarot-amore/).
 
 ## Tre di Bastoni come sentimenti
 
@@ -30,7 +30,7 @@ Come carta del giorno, il Tre di Bastoni ti invita ad alzare lo sguardo dalle ur
 
 ## Tre di Bastoni come persona
 
-Come persona, il Tre di Bastoni descrive chi pensa sempre alla mossa successiva. È la mente strategica del gruppo: dopo la prima vendita immagina già il secondo negozio, organizza un viaggio con mesi di anticipo e ha sempre pronto un piano B. Ha una visione ampia, sa delegare e ispira fiducia perché sembra sapere dove sta andando. Spesso si trova a suo agio con lingue, culture e ambienti diversi, e cerca alleati più che sottoposti. Il lato d'ombra emerge quando il futuro diventa più interessante del presente: può trascurare chi le sta accanto, spazientirsi con chi ha ritmi più lenti o vivere in una perenne attesa del "quando". Se questa carta ti descrive, chiediti se ti godi anche la strada già percorsa.
+Come persona, il Tre di Bastoni descrive chi pensa sempre alla mossa successiva. È la mente strategica del gruppo: dopo la prima vendita immagina già il secondo negozio, organizza un viaggio con mesi di anticipo e ha sempre pronto un piano B. Ha una visione ampia, sa delegare e ispira fiducia perché sembra sapere dove sta andando. Spesso si trova a suo agio con lingue, culture e ambienti diversi, e cerca alleati più che sottoposti. Il lato d'ombra emerge quando il futuro diventa più interessante del presente: può trascurare chi gli sta accanto, spazientirsi con chi ha ritmi più lenti o vivere in una perenne attesa del "quando". Se questa carta ti descrive, chiediti se ti godi anche la strada già percorsa.
 
 ## Tre di Bastoni per salute e benessere
 
@@ -50,7 +50,7 @@ Molti lo chiedono perché la carta mostra navi e mare aperto. Più che predire u
 
 ### Cosa significa il Tre di Bastoni insieme al Due di Bastoni?
 
-Le due carte raccontano due tempi della stessa storia. Il [Due di Bastoni](/it/lessico/due-di-bastoni-tarot-lexikon/) mostra il momento della scelta, quando il mondo è ancora un'ipotesi da valutare; il Tre arriva quando la decisione è presa e i primi risultati iniziano a muoversi. Uscite vicine in una lettura, spesso indicano che stai passando dal progettare all'agire. La domanda che ti pongono è se sei pronto a lasciar andare l'idea perfetta per seguire quella reale.
+Le due carte raccontano due tempi della stessa storia. Il [Due di Bastoni](/it/lessico/due-di-bastoni-tarot-lexikon/) mostra il momento della scelta, quando il mondo è ancora un'ipotesi da valutare; il Tre arriva quando la decisione è presa e i primi risultati iniziano a muoversi. Quando escono vicine in una lettura, spesso indicano che stai passando dal progettare all'agire. La domanda che ti pongono è se sei pronto a lasciar andare l'idea perfetta per seguire quella reale.
 
 ### Cosa significa il Tre di Bastoni rovesciato nel lavoro?
 

@@ -12,14 +12,14 @@ export const es: LoveTarotCopy = {
     prompt: 'Piensa en tu pregunta sobre el amor y elige cuántas cartas quieres sacar.',
     one: 'Sacar una carta',
     three: 'Sacar tres cartas',
-    drawing: 'Barajando las cartas …',
+    drawing: 'Barajando las cartas…',
     again: 'Volver a sacar',
     single: 'Tu carta del amor',
     positions: ['Tú', 'El vínculo', 'Siguiente paso'],
     reflect: 'Para pensar',
     questions: [
       '¿Qué parte de esto reconoces en ti y cuál preferirías no ver?',
-      '¿Dónde se nota esto entre vosotros, o entre tú y la persona en la que piensas?',
+      '¿Dónde se nota esto en tu relación o entre tú y la persona en la que piensas?',
       '¿Qué parte de esto puedes hacer tú, sin esperar a nadie más?',
     ],
     singleQuestion: '¿Qué te provoca esta carta: acuerdo, rechazo o alivio?',
@@ -51,10 +51,10 @@ export const es: LoveTarotCopy = {
       title: 'Tarot del amor para parejas',
       text: [
         'En una relación las cartas sirven para abrir una conversación. Si cada uno saca una carta para la misma pregunta, por ejemplo «¿Qué necesito ahora de nosotros?», y cuenta lo que ve en ella, suele salir más que en una charla frente a frente.',
-        'Las cartas difíciles como el {c52} o {c16} no significan que una relación fracase. Nombran una herida o una sacudida de la que hay que hablar. Ninguna carta decide si os separáis o seguís juntos, y ante conflictos que duran ayuda más una terapia de pareja que cualquier tirada.',
+        'Las cartas difíciles como el {c52} o {c16} no significan que una relación fracase. Nombran una herida o una sacudida de la que hay que hablar. Ninguna carta decide si una pareja se separa o sigue unida, y ante conflictos que duran ayuda más una terapia de pareja que cualquier tirada.',
       ],
       questions: [
-        '¿Qué va bien entre nosotros sin que ya lo notemos?',
+        '¿Qué va bien entre nosotros aunque ya no lo notemos?',
         '¿Qué llevo mucho tiempo sin decir en voz alta?',
         '¿Qué pequeño paso puedo dar hacia ti esta semana?',
       ],
@@ -89,11 +89,11 @@ export const es: LoveTarotCopy = {
     'Heridas y mal de amores que piden ser dichos.',
     'Una sacudida que muestra lo que ya no se sostiene.',
   ],
-  moreTitle: 'Tarot sí o no, la Cruz del amor y compatibilidad',
+  moreTitle: 'Tarot sí o no, la Cruz del Amor y compatibilidad',
   more: {
     yesNo: { title: 'Tarot sí o no', text: 'Para una sola pregunta bien planteada: una carta con tendencia a sí, no o quizá.' },
     loveCross: {
-      title: 'Tirada de la Cruz del amor',
+      title: 'Tirada de la Cruz del Amor',
       text: 'Cinco cartas para una relación: tú, la otra persona, el vínculo, el reto y la perspectiva.',
     },
     zodiac: { title: 'Comparar signos', text: 'Cómo se llevan dos signos en el amor, según su elemento y su temperamento.' },
@@ -106,7 +106,7 @@ export const es: LoveTarotCopy = {
   faq: [
     {
       q: '¿El tarot del amor es gratis de verdad?',
-      a: 'Sí. Aquí sacas una carta o tres sin registrarte y sin pagar. Solo son de pago las tiradas premium más detalladas, como la Cruz del amor de cinco cartas.',
+      a: 'Sí. Aquí sacas una carta o tres sin registrarte y sin pagar. Solo son de pago las tiradas premium más detalladas, como la Cruz del Amor de cinco cartas.',
     },
     {
       q: '¿Puede el tarot decirme si me quiere?',

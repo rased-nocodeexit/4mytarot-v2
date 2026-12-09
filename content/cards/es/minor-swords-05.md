@@ -1,5 +1,5 @@
 ---
-title: Cinco de Espadas Tarot: amor invertido, persona y sí o no
+title: Cinco de Espadas Tarot: invertido en el amor y sí o no
 metaDescription: El Cinco de Espadas responde no: ganar a cualquier precio sale caro. Qué revela como sentimientos y por qué invertido en el amor invita a hacer las paces.
 ---
 ## Simbolismo del Cinco de Espadas
@@ -10,7 +10,7 @@ La escena cuenta el después de una pelea, no la pelea misma. El hombre se queda
 
 ## Cinco de Espadas invertido en el amor
 
-Invertido, el Cinco de Espadas en el amor suele hablar del momento en que alguien baja el arma. En pareja puede ser la discusión que llevaba semanas reabriéndose, por las vacaciones, por el dinero o por la familia, y que de pronto pierde fuerza porque uno de los dos dice «vale, puede que tenga parte de culpa». También puede describir lo contrario: un rencor que ya no se grita, pero que se queda en silencio y aparece en forma de ironías o de favores que se cobran. La carta te pregunta cuál de las dos cosas está pasando.
+Invertido, el Cinco de Espadas en el amor suele hablar del momento en que alguien baja el arma. En pareja puede ser la discusión que llevaba semanas reabriéndose, por las vacaciones, por el dinero o por la familia, y que de pronto pierde fuerza porque uno de los dos dice «bueno, puede que yo también tenga parte de culpa». También puede describir lo contrario: un rencor que ya no se grita, pero que se queda en silencio y aparece en forma de ironías o de favores que se cobran. La carta te pregunta cuál de las dos cosas está pasando.
 
 Si estás sin pareja, puede reflejar el cansancio de una historia anterior en la que todo era un pulso. Quizás todavía revisas mentalmente quién tuvo razón en aquella ruptura. Cerrar esa cuenta, aunque nadie te dé la razón, deja espacio para conocer a alguien sin ponerte a la defensiva. La lectura al derecho la tienes en [el Cinco de Espadas en el amor y las victorias que duelen](/es/guia/cartas/cinco-de-espadas-tarot-amor/).
 

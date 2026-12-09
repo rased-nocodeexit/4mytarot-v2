@@ -11,7 +11,7 @@ El Diez de Varas en el tarot y la espiritualidad habla de las cargas invisibles 
 
 La gran enseñanza de esta carta es que la carga espiritual más pesada suele ser la que te impones tú. Puedes haber leído muchos libros, asistido a muchos talleres y adoptado una disciplina tan estricta que la alegría del espíritu se ha perdido por el camino.
 
-A esto se le podría llamar el agobio del buscador. Cada práctica nueva parecía una puerta, pero sumadas se han vuelto un haz de leña que apenas te deja ver hacia dónde vas. El Diez de Varas te recuerda que el crecimiento espiritual no es una carrera de resistencia.
+A esto se le podría llamar el agobio del buscador. Cada práctica nueva parecía una puerta, pero, sumadas, se han convertido en un haz de leña que apenas te deja ver hacia dónde vas. El Diez de Varas te recuerda que el crecimiento espiritual no es una carrera de resistencia.
 
 La carta también señala una trampa sutil del ego: creer que ser espiritual significa cargar con el sufrimiento de todos. Ser el pilar de tu familia o de tu comunidad puede ser noble, pero si te estás vaciando, ya no estás sirviendo desde el amor, sino desde la exigencia.
 
@@ -37,7 +37,7 @@ El Diez de Varas no siempre aparece en momentos dramáticos. A menudo se cuela e
 - Acumulas libros, cursos y herramientas que nunca terminas.
 - Escuchas los problemas de todos, pero nadie sabe cómo estás tú.
 
-Ninguna de estas señales te hace menos espiritual. Solo indican que tu fuego necesita espacio para respirar. Reconocerlas ya es el primer gesto de soltar.
+Ninguna de estas señales te hace menos espiritual. Solo indican que tu fuego necesita espacio para respirar. Reconocerlas ya es el primer paso para soltar.
 
 ## Práctica: el inventario de las diez varas
 
@@ -55,7 +55,7 @@ Lee cada vara en voz baja y observa tu cuerpo. ¿Se expande el pecho o se tensan
 
 Elige una sola vara marcada con cruz y decide qué harás con ella durante el próximo mes: dejarla, reducirla a la mitad o transformarla en algo más amable. Por ejemplo, cambiar una hora de meditación forzada por cinco minutos de presencia consciente.
 
-Termina con esta pregunta de diario: "¿Cómo sería mi camino espiritual si fuera ligero?". Escribe lo que surja sin juzgarlo.
+Termina con esta pregunta de diario: «¿Cómo sería mi camino espiritual si fuera ligero?». Escribe lo que surja sin juzgarlo.
 
 ## El Diez de Varas invertido en el camino espiritual
 
@@ -63,7 +63,7 @@ El Diez de Varas invertido suele traer un mensaje de liberación. Las varas caen
 
 En lo espiritual, la carta invertida funciona como un permiso para descansar. Puede indicar que dejas una tradición rígida, que bajas el ritmo de tu formación o que te alejas de un papel de salvador que te desgastaba. Cada carga liberada aligera tu alma.
 
-A veces la inversión también advierte de un cansancio que ya no se puede ignorar. Si notas apatía, irritación o que la práctica ha perdido sentido, no lo leas como un fracaso espiritual. Es tu ser pidiendo una pausa. Escúchalo con la misma compasión que ofrecerías a otra persona.
+A veces la inversión también advierte de un cansancio que ya no se puede ignorar. Si notas apatía, irritación o que la práctica ha perdido sentido, no lo leas como un fracaso espiritual. Es tu ser, que te pide una pausa. Escúchalo con la misma compasión que ofrecerías a otra persona.
 
 ## Consejo del Diez de Varas para tu espiritualidad
 

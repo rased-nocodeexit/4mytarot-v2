@@ -6,7 +6,7 @@ metaDescription: ¿Para qué sirve el tarot de verdad? Cuándo ayuda a reflexion
 
 ## ¿Para qué sirve el tarot realmente?
 
-El mecanismo es sencillo. Sacas una carta al azar, y esa carta trae consigo una imagen y un conjunto de significados que la tradición ha ido acumulando desde que el tarot, que nació como juego de naipes en la Italia del siglo XV, empezó a usarse para interpretar a finales del siglo XVIII. Tú pones esa imagen junto a tu pregunta y observas qué se mueve en ti. Si quieres conocer el origen y la estructura de la baraja, empieza por [qué es el tarot](/es/guia/was-ist-tarot/).
+El mecanismo es sencillo. Sacas una carta al azar, y esa carta trae consigo una imagen y un conjunto de significados que la tradición ha ido acumulando desde que el tarot, que nació como juego de naipes en la Italia del siglo XV, empezó a usarse para interpretar situaciones de la vida a finales del siglo XVIII. Tú pones esa imagen junto a tu pregunta y observas qué se mueve en ti. Si quieres conocer el origen y la estructura de la baraja, empieza por [qué es el tarot](/es/guia/was-ist-tarot/).
 
 Un ejemplo: llevas meses dudando si cambiar de trabajo y sale el [Cuatro de Copas](/es/lexico/cuatro-de-copas-tarot-lexikon/), la figura sentada bajo un árbol que no mira la copa que una mano le ofrece desde una nube. La carta no te dice si debes irte. Te pregunta otra cosa: ¿hay una oportunidad que no estás viendo porque estás cansado o desencantado? El valor del tarot está en esa pregunta, no en una respuesta cerrada.
 
@@ -30,13 +30,13 @@ Hay terrenos en los que las cartas no son la herramienta adecuada, por muy tenta
 - **Asuntos legales:** juicios, contratos, herencias, conflictos con autoridades.
 - **Dinero:** inversiones, préstamos, deudas o la compra de una vivienda.
 - **Crisis agudas:** si estás en una situación de crisis o piensas en hacerte daño, habla hoy mismo con un profesional o con los servicios de emergencia de tu país. Las cartas pueden esperar.
-- **Vigilar a otras personas:** preguntar qué piensa o qué hace alguien a sus espaldas alimenta la desconfianza y no te da información real.
+- **Vigilar a otras personas:** preguntar qué piensa o qué hace alguien a tus espaldas alimenta la desconfianza y no te da información real.
 
 En nuestro [descargo de responsabilidad](/es/responsabilidad/) lo dejamos por escrito: las lecturas de 4mytarot.com son una herramienta de reflexión, no un consejo médico, psicológico, legal ni financiero.
 
 ## ¿Es peligroso leer el tarot?
 
-Las cartas en sí son cartón e imágenes. El riesgo no está en ellas, sino en el uso que se les da. Hay tres trampas habituales.
+Las cartas en sí no son más que cartón e imágenes. El riesgo no está en ellas, sino en el uso que se les da. Hay tres trampas habituales.
 
 La primera es la dependencia: consultar las cartas antes de cada pequeña decisión hasta no fiarte de tu propio criterio. La segunda es el miedo. Cartas como [La Muerte](/es/lexico/la-muerte-tarot-lexikon/) o [La Torre](/es/lexico/la-torre-tarot-lexikon/) asustan a quien empieza, pero en la tradición no anuncian desgracias: La Muerte habla del final de una etapa y La Torre de una estructura que se derrumba porque ya no se sostenía. La tercera es el dinero: personas que aprovechan la inquietud de otros para cobrar cada vez más.
 
@@ -79,7 +79,7 @@ Siete reglas sencillas para que las cartas sigan siendo útiles:
 4. Revisa tus notas al cabo de unas semanas y compáralas con lo que ocurrió.
 5. Decide tú; la carta solo aporta un ángulo más.
 6. Deja fuera la salud, la ley y el dinero.
-7. Si te sientes inquieto, cierra la baraja y vuelve otro día.
+7. Si te sientes inquieto, guarda la baraja y vuelve otro día.
 
 Con estas reglas, una [lectura de tarot por temas](/es/lectura/) se convierte en un rato de reflexión ordenada y no en una fuente de ansiedad.
 

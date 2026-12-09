@@ -4,7 +4,7 @@ metaDescription: The Death tarot card leans towards no in yes or no questions. S
 ---
 ## Death symbolism: what the card shows
 
-Card XIII in the classic Rider-Waite-Smith deck shows a skeleton in black armour riding a white horse. It carries a black banner marked with a white five-petalled rose. In front of the horse, a king lies on the ground with his crown fallen beside him, a churchman in a mitre stands with his hands joined, and a young woman turns her face away while a child looks up at the rider. Behind them a river runs with a small boat on it, and on the horizon the sun stands between two towers.
+Card XIII in the classic Rider-Waite-Smith deck shows a skeleton in black armor riding a white horse. It carries a black banner marked with a white five-petaled rose. In front of the horse, a king lies on the ground with his crown fallen beside him, a churchman in a miter stands with his hands joined, and a young woman turns her face away while a child looks up at the rider. Behind them a river runs with a small boat on it, and on the horizon the sun stands between two towers.
 
 Nobody in the scene can stop the rider, whatever their rank or age: change reaches the powerful, the devout and the innocent alike. Yet the image is not only about loss. The white rose on the banner is a traditional symbol of purity and renewal, the river keeps flowing, and the sun on the horizon shows that a new day follows the night. Death in tarot marks the moment a chapter closes so that the next one can actually start.
 
@@ -26,7 +26,7 @@ Reversed, Death can suggest feelings the person is holding on to out of habit or
 
 ## Death as your card of the day
 
-As a daily card, Death rarely means anything dramatic. More often it points to a small ending that frees up energy: unsubscribing from a newsletter you never read, deleting an app that eats your evenings, or finally answering "no" to a request you have been dodging. Watch today for a moment where you notice that something is simply finished. Rather than fight it, acknowledge it and let it go. One practical step: clear one drawer, one inbox folder or one shelf, and leave the space empty for a day. When you want tomorrow's card, the [daily card](/en/daily-card/) is free to draw.
+As a daily card, Death rarely means anything dramatic. More often it points to a small ending that frees up energy: unsubscribing from a newsletter you never read, deleting an app that eats your evenings, or finally saying no to a request you have been dodging. Watch today for a moment where you notice that something is simply finished. Rather than fight it, acknowledge it and let it go. One practical step: clear one drawer, one inbox folder or one shelf, and leave the space empty for a day. When you want tomorrow's card, the [daily card](/en/daily-card/) is free to draw.
 
 ## Death as a person
 
@@ -38,7 +38,7 @@ For wellbeing, Death speaks about habits that have reached their natural end. Pe
 
 ## Death as your year card
 
-A year under Death often closes a long chapter. Typical themes are leaving a job you have outgrown, ending a lease, finishing an education or letting a relationship change form. The first months can feel empty, but by the end of the year many people find they have room they did not have before. You can work out your year card by adding your birth day and month to the year and then adding the digits of the result until you reach 22 or less; 22 counts as The Fool (0). For example, a birthday on 12 August gives 12 + 8 + 2027 = 2047 → 2 + 0 + 4 + 7 = 13, Death. Let the year be one of clearing out, not of loss.
+A year under Death often closes a long chapter. Typical themes are leaving a job you have outgrown, ending a lease, finishing a course of study or letting a relationship change form. The first months can feel empty, but by the end of the year many people find they have room they did not have before. You can work out your year card by adding your birth day and month to the year and then adding the digits of the result until you reach 22 or less; 22 counts as The Fool (0). For example, a birthday on 12 August gives 12 + 8 + 2027 = 2047 → 2 + 0 + 4 + 7 = 13, Death. Let the year be one of clearing out, not of loss.
 
 ## Death affirmation
 
@@ -58,4 +58,4 @@ Both cards describe endings, but in very different ways. [The Tower](/en/lexicon
 
 ### What does Death mean next to the Six of Cups?
 
-The [Six of Cups](/en/lexicon/six-of-cups-tarot-lexikon/) is a card of memories, childhood and the past. Beside Death, it often points to saying goodbye to something you have been nostalgic about: an old relationship you still romanticise, a childhood home, or a version of a friendship that belongs to earlier years. The pair invites you to keep the good memories and still let the situation itself go.
+The [Six of Cups](/en/lexicon/six-of-cups-tarot-lexikon/) is a card of memories, childhood and the past. Beside Death, it often points to saying goodbye to something you have been nostalgic about: an old relationship you still romanticize, a childhood home, or a version of a friendship that belongs to earlier years. The pair invites you to keep the good memories and still let the situation itself go.

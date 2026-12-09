@@ -38,7 +38,7 @@ Estas preguntas ayudan a desglosar las diez varas:
 2. **¿Cuáles son urgentes?** No todo requiere tu atención hoy.
 3. **¿Cuáles se pueden delegar?** Pedir ayuda es una decisión estratégica, no un fracaso.
 
-Decidir bajo esta carta significa elegir qué dejar en el suelo para poder cruzar la puerta del pueblo. Si intentas entrar con todas las varas a la vez, quizá no pases por el umbral. Soltar lo superfluo es inteligencia, no debilidad.
+Decidir bajo esta carta significa elegir qué dejar en el suelo para poder cruzar la puerta del pueblo. Si intentas entrar con todas las varas a la vez, quizá no pases por el umbral. Soltar lo superfluo es una muestra de inteligencia, no de debilidad.
 
 También conviene revisar el momento. Una decisión importante tomada a última hora de un día agotador rara vez es la mejor. Si puedes, duerme, descansa un fin de semana o habla con alguien de confianza antes de responder. El fuego de las Varas necesita oxígeno para arder bien; cuando lo ahogas bajo demasiada leña, solo produce humo. Dar un paso atrás no retrasa tu decisión, la hace más clara.
 
@@ -70,9 +70,9 @@ En ambos casos el mensaje es el mismo: decide soltar de forma activa. Mejor deja
 
 El consejo central es decidir con madurez y con la vista despejada. Antes de responder a cualquier propuesta, aparta mentalmente algunas varas y mira el camino.
 
-- **Haz una lista física** de todo lo que te presiona y asigna a cada cosa una vara.
+- **Haz una lista por escrito** de todo lo que te presiona y asigna a cada cosa una vara.
 - **Marca tres** que puedas soltar, delegar o posponer esta semana.
 - **Recuerda la casa del fondo** y pregúntate si tu elección te acerca a ella.
 - **Acepta tus límites** como información útil, no como un defecto.
 
-Es mucho lo que cargas, y mereces reconocerlo sin minimizarlo. Usa esta carta como espejo para reflexionar, no como sentencia. La decisión más sabia es la que te permite llegar a tu destino con fuerzas para disfrutarlo.
+Cargas con mucho, y tienes derecho a reconocerlo sin quitarle importancia. Usa esta carta como espejo para reflexionar, no como sentencia. La decisión más sabia es la que te permite llegar a tu destino con fuerzas para disfrutarlo.

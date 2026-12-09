@@ -1,5 +1,5 @@
 ---
-title: Cinq de Bâtons Tarot : amour inversé, sentiments, oui ou non
+title: Cinq de Bâtons Tarot : inversé, sentiments, oui ou non
 metaDescription: Le Cinq de Bâtons tend vers le non. Ce qu'il dit en sentiments, en tant que personne et inversé en amour, quand un couple fuit la dispute au lieu d'en parler.
 ---
 ## Symbolisme du Cinq de Bâtons
@@ -18,7 +18,7 @@ Chez les célibataires, elle évoque plutôt une lutte intérieure : vouloir une
 
 Quand tu poses la question « que ressent cette personne pour moi ? », le Cinq de Bâtons évoque des sentiments vifs mais agités. L'attirance existe, souvent mêlée de défi : la personne aime peut-être vos joutes verbales, vos taquineries, cette énergie qui pétille entre vous. Elle peut aussi se sentir partagée, tiraillée entre plusieurs envies, ou hésiter à cause d'autres personnes qui comptent dans sa vie. Ce n'est pas de l'indifférence, mais ce n'est pas encore une émotion apaisée.
 
-Renversée, elle évoque des tensions que la personne garde pour elle : elle évite la confrontation, préfère se taire plutôt que de risquer un conflit. Considère ces pistes comme une tendance à observer ; ce que quelqu'un éprouve réellement, seul un échange direct peut te l'apprendre.
+Inversée, la carte évoque des tensions que la personne garde pour elle : elle évite la confrontation, préfère se taire plutôt que de risquer un conflit. Considère ces pistes comme une tendance à observer ; ce que quelqu'un éprouve réellement, seul un échange direct peut te l'apprendre.
 
 ## Cinq de Bâtons : oui ou non ?
 

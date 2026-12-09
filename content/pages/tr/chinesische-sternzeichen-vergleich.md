@@ -1,5 +1,5 @@
 ---
-title: Çin burçları uyumu: Çin burcu karşılaştırması nasıl işler?
+title: Çin burç uyumu: Çin burçları nasıl karşılaştırılır?
 metaDescription: Çin burçlarında uyum: dört geleneksel üçlü grup, altı çatışan çift, yılın elementi, doğum yılına göre burcunu bulmak ve karşılaştırmanın sınırları.
 ---
 Çin burçları uyumu, iki kişinin hayvan burçlarını karşılaştırır. Her burç doğum yılından gelir ve gelenek on iki hayvanı, birbirini kolayca anlayan ailelere ve birbirine sürtünmeye eğilimli çiftlere ayırır. Bu örüntüleri bilmek, bir karşılaştırmayı geçti-kaldı notu olarak değil, bir dinamiğin tarifi olarak okumana yardımcı olur.
@@ -32,11 +32,11 @@ Aralarında altı yıl olan burçlar, zodyak çarkında karşı karşıya durur.
 
 Çatışma, bir ilişkinin yürüyemeyeceği anlamına gelmez; dikkat isteyen bir mizaç farkını anlatır. [Ejderha](/tr/cin-zodyak/ejderha/) ile [Köpek](/tr/cin-zodyak/koepek/) örneğine bak: Ejderha büyük düşünür ve sahnede olmayı sever, Köpek ise önce dürüstlüğü ve adaleti sorgular. İkisi bu farkı anladığında, Köpek'in sağduyusu Ejderha'yı dengeleyebilir, Ejderha'nın cesareti de Köpek'e kendine güvenmeyi hatırlatabilir.
 
-Bir çatışan çiftle karşılaşırsanız kendinize şunu sorabilirsiniz: Aramızdaki fark en çok hangi durumlarda ortaya çıkıyor? Para harcarken mi, plan yaparken mi, tartışırken mi? Fare ile At örneğinde bu çoğu zaman güvenlik ile özgürlük arasındaki gerilimdir: Fare önceden plan yapmak ister, At ise anı yaşamak. Farkın adını koymak, onu karşı tarafın bir kusuru gibi görmekten çok daha yapıcıdır.
+Çatışan bir çift olduğunuzu görürsen kendine şunu sorabilirsin: Aramızdaki fark en çok hangi durumlarda ortaya çıkıyor? Para harcarken mi, plan yaparken mi, tartışırken mi? Fare ile At örneğinde bu çoğu zaman güvenlik ile özgürlük arasındaki gerilimdir: Fare önceden plan yapmak ister, At ise anı yaşamak. Farkın adını koymak, onu karşı tarafın bir kusuru gibi görmekten çok daha yapıcıdır.
 
 ### Yılın elementi
 
-Her doğum yılı ayrıca beş elementten birini taşır (Ağaç, Ateş, Toprak, Metal, Su) ve bu element hayvana kendi rengini katar. Ateş Atı genellikle Toprak Atı'ndan daha huzursuz olarak tarif edilir. Aynı şekilde 1988'de Yeni Yıl'dan sonra doğan biri Toprak Ejderhası, 2000'de Yeni Yıl'dan sonra doğan biri ise Metal Ejderhasıdır. Geleneksel Çin astrolojisinde elementler her eşleşmeye ikinci bir katman ekler: Bazıları birbirini destekler, bazıları zorlar. Her hayvanın ayrıca kendine ait sabit bir elementi de vardır; bu yüzden elementlerin iki farklı anlamda anıldığını görebilirsin. [Çin burçları](/tr/cin-burclari/) sayfası elementlerin ve 60 yıllık döngünün nasıl bir araya geldiğini anlatır.
+Her doğum yılı ayrıca beş elementten birini taşır (Ağaç, Ateş, Toprak, Metal, Su) ve bu element hayvana kendi rengini katar. Ateş Atı genellikle Toprak Atı'ndan daha huzursuz olarak tarif edilir. Aynı şekilde 1988'de Yeni Yıl'dan sonra doğan biri Toprak Ejderhası, 2000'de Yeni Yıl'dan sonra doğan biri ise Metal Ejderhası'dır. Geleneksel Çin astrolojisinde elementler her eşleşmeye ikinci bir katman ekler: Bazıları birbirini destekler, bazıları zorlar. Her hayvanın ayrıca kendine ait sabit bir elementi de vardır; bu yüzden elementlerin iki farklı anlamda anıldığını görebilirsin. [Çin burçları](/tr/cin-burclari/) sayfası elementlerin ve 60 yıllık döngünün nasıl bir araya geldiğini anlatır.
 
 ### Bu site uyumu nasıl ele alıyor?
 
@@ -44,4 +44,4 @@ Bu sayfadaki karşılaştırma ve tek tek burç sayfaları, iki hayvanın aşkta
 
 ### Çin burcu karşılaştırmasının sınırları
 
-Aynı Çin yılında doğan herkes aynı hayvanı paylaşır; bu yüzden burç karşılaştırması geniş bir fırçayla konuşur. Kişisel geçmişi, değerleri ya da iki insanın gerçekte nasıl iletişim kurduğunu göremez. Onu bir sohbet başlatıcı olarak kullan: "Bu bizi anlatıyor mu? Gerçekte nerede farklıyız?" Çin burcunu Batı astrolojisiyle birleştirmek istersen [Doğu-Batı uyumluluk analizi](/tr/uyumluluk-analizi/) iki sistemi bir araya getirir.
+Aynı Çin yılında doğan herkes aynı hayvanı paylaşır; bu yüzden burç karşılaştırması ancak genel hatları anlatabilir. Kişisel geçmişi, değerleri ya da iki insanın gerçekte nasıl iletişim kurduğunu göremez. Onu bir sohbet başlatıcı olarak kullan: "Bu bizi anlatıyor mu? Gerçekte nerede farklıyız?" Çin burcunu Batı astrolojisiyle birleştirmek istersen [Doğu-Batı uyumluluk analizi](/tr/uyumluluk-analizi/) iki sistemi bir araya getirir.

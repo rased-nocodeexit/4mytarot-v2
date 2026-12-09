@@ -22,7 +22,7 @@ Invertida, la carta puede apuntar a alguien que está aflojando el ritmo y empie
 
 ## Diez de Varas: ¿sí o no?
 
-**No** – el Diez de Varas se inclina hacia el no, sobre todo cuando la pregunta implica asumir algo más. Quien ya lleva diez varas no tiene manos libres para la undécima. Por eso responde con especial claridad a preguntas como «¿Acepto este encargo extra?», «¿Me ofrezco a organizar la boda de mi hermana?» o «¿Me apunto a otro curso este trimestre?». Invertida, sigue siendo un no al aumento de carga, pero se convierte en un sí implícito a soltar algo: la pregunta útil pasa a ser qué puedes dejar. Prueba tu propia pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
+**No**. El Diez de Varas se inclina hacia el no, sobre todo cuando la pregunta implica asumir algo más. Quien ya lleva diez varas no tiene manos libres para la undécima. Por eso responde con especial claridad a preguntas como «¿Acepto este encargo extra?», «¿Me ofrezco a organizar la boda de mi hermana?» o «¿Me apunto a otro curso este trimestre?». Invertida, sigue siendo un no al aumento de carga, pero se convierte en un sí implícito a soltar algo: la pregunta útil pasa a ser qué puedes dejar. Prueba tu propia pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
 
 ## Diez de Varas como carta del día
 

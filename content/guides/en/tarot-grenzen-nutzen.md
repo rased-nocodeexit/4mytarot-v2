@@ -1,6 +1,6 @@
 ---
 title: When Not to Use Tarot Cards: Benefits and Limits
-metaDescription: When does tarot help and when not? The real benefits of tarot reading, when not to use tarot cards, how often to read, and whether tarot is dangerous.
+metaDescription: When does tarot help, and when doesn't it? The real benefits of tarot reading, when not to use tarot cards, how often to read, and whether tarot is dangerous.
 ---
 Knowing when not to use tarot cards matters as much as knowing how to read them. Tarot is helpful when you want to look at a situation from a new angle, sort your thoughts or put a feeling into words. It is not helpful, and can even do harm, when you use it to replace medical, legal or financial advice, to make a decision for you, or to calm anxiety by drawing card after card.
 
@@ -12,7 +12,7 @@ Situations where this works well:
 
 - You are stuck in a loop of the same two or three thoughts and need a different starting point.
 - You are about to make a decision and want to check your motives, not get permission.
-- You want a short daily moment of reflection, for example with the [daily card](/en/daily-card/).
+- You want a short daily moment of reflection, for example with the [card of the day](/en/daily-card/).
 - You want to talk about something difficult with a friend or partner, and a card gives the conversation a neutral object to focus on.
 
 ## The Benefits of Tarot Reading
@@ -27,7 +27,7 @@ There are clear situations where tarot is the wrong tool. Do not use it:
 
 - **For health questions.** Whether a symptom is serious, whether to take a medication or whether to see a doctor are questions for a doctor. A card cannot examine you.
 - **For legal and financial decisions.** Signing a contract, investing savings, taking on debt: get professional advice and read the documents.
-- **In an acute crisis.** If you feel unsafe, overwhelmed or think about harming yourself, contact a doctor, a crisis line or emergency services. A reading is not support in that moment.
+- **In an acute crisis.** If you feel unsafe, overwhelmed or are thinking about harming yourself, contact a doctor, a crisis line or emergency services. A reading is not support in that moment.
 - **To decide about other people.** "Is my partner cheating?" or "Does my colleague dislike me?" are questions the cards cannot answer, and the answer you project into them can damage a real relationship.
 - **When you are drawing again and again.** If you shuffle a third time because you did not like the first two answers, the reading has stopped being reflection and become a search for reassurance.
 
@@ -37,7 +37,7 @@ The cards themselves are printed cardboard. They do not carry a curse, open a do
 
 The real risks are psychological and practical:
 
-- **Dependency:** reaching for the cards before every small decision until you no longer trust your own judgement.
+- **Dependency:** reaching for the cards before every small decision until you no longer trust your own judgment.
 - **Fear:** reading a difficult card as a fixed fate and carrying that worry around for days.
 - **Handing over responsibility:** "the cards said so" can become a way to avoid owning a choice.
 - **Money:** people in a vulnerable phase can be pressured into paying for ever more readings.
@@ -50,7 +50,7 @@ There is no rule, but a few practical guidelines help:
 
 - One card a day is a good rhythm for reflection. It is short, and over a few weeks you meet many different cards.
 - Ask a bigger question once, then live with the answer for a while. A week or two is a reasonable gap before asking the same question again, ideally after something has actually changed.
-- A quick check like the [yes/no tarot](/en/yes-no-tarot/) is fine for small matters, but do not repeat it until you get the answer you wanted.
+- A quick check with [yes or no tarot](/en/yes-no-tarot/) is fine for small matters, but do not repeat it until you get the answer you wanted.
 
 A good test: after the reading, do you feel clearer or more restless? If it is regularly the second, read less often.
 
@@ -101,7 +101,7 @@ A daily single card works well for many people. For bigger questions, ask once a
 
 ### Can tarot replace therapy?
 
-No. Tarot can help you put feelings into words, but it cannot diagnose, treat or support you through a crisis. If you are struggling, a doctor, therapist or counselling service is the right place, and tarot can at most be a small addition.
+No. Tarot can help you put feelings into words, but it cannot diagnose, treat or support you through a crisis. If you are struggling, a doctor, therapist or counseling service is the right place, and tarot can at most be a small addition.
 
 ### Is tarot a sin?
 

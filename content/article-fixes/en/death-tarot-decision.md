@@ -15,19 +15,19 @@ The reasoning lies in the number. Death is card XIII of the Major Arcana, and th
 
 ## Reading the Image: Skeleton, Horse and Rising Sun
 
-In the Rider-Waite card, a skeleton in black armour rides a white horse. He carries a black flag bearing a white rose with five petals, a symbol of renewal and of life that continues beyond change. The white horse suggests purity of purpose: this ending is not cruel, it is simply clear.
+In the Rider-Waite card, a skeleton in black armor rides a white horse. He carries a black flag bearing a white rose with five petals, a symbol of renewal and of life that continues beyond change. The white horse suggests purity of purpose: this ending is not cruel, it is simply clear.
 
-In front of the horse, figures react differently. A king lies fallen, his crown on the ground, showing that status and control cannot stop change. A bishop stands with his hands joined, meeting the moment with acceptance. A young woman turns her face away, and a child looks up openly. These are the ways people respond to a hard decision: resisting, accepting, avoiding or simply facing it.
+In front of the horse, figures react differently. A king lies fallen, his crown on the ground, showing that status and control cannot stop change. A bishop stands with his hands clasped, meeting the moment with acceptance. A young woman turns her face away, and a child looks up openly. These are the ways people respond to a hard decision: resisting, accepting, avoiding or simply facing it.
 
 In the background a river flows, a small boat drifts on it, and the sun rises between two towers. That rising sun is the key to the card in a decision. The ending in the foreground opens onto a new day in the distance.
 
 ## Death Upright in a Decision
 
-Upright, Death says something has run its course. A job, a relationship, a plan or a role you have played may have served its purpose. The decision is not really whether it ends, but whether you consciously choose that ending or let it drag on.
+Upright, Death says something has run its course. A job, a relationship, a plan or a role you have played may have served its purpose. The decision is not really whether it ends, but whether you deliberately choose that ending or let it drag on.
 
-The card favours a clean cut over patchwork repairs. If you have been trying to fix the same structure over and over, Death suggests the structure itself is finished. Choosing the option that creates real space, even if it hurts, is often the healthier path.
+The card favors a clean cut over patchwork repairs. If you have been trying to fix the same structure over and over, Death suggests the structure itself is finished. Choosing the option that creates real space, even if it hurts, is often the healthier path.
 
-Upright Death also asks for courage with the empty space that follows. You may not yet know what comes next. The card suggests that this gap is part of the process, not a sign that you chose wrong. Honour what was, carry its lessons forward and trust that new ground can only be planted once the old has been cleared.
+Upright Death also asks for courage with the empty space that follows. You may not yet know what comes next. The card suggests that this gap is part of the process, not a sign that you chose wrong. Honor what was, carry its lessons forward and trust that new ground can only be planted once the old has been cleared.
 
 ## Typical Decision Situations for Death
 
@@ -47,7 +47,7 @@ Death reversed points to resistance. You may already know the answer but keep po
 
 Reversed Death can also show stagnation. When a needed change is delayed, life can feel flat and repetitive, as if you are waiting in a room you have already left. The card reminds you that transformation delayed is not transformation avoided. If you do not choose the ending, circumstances may eventually choose it for you, usually with less grace.
 
-Be gentle with yourself here. Endings are genuinely hard, and the reversed card is not a judgement. It is an invitation to loosen your grip a little, to admit what has changed and to allow yourself to move forward at a pace you can manage.
+Be gentle with yourself here. Endings are genuinely hard, and the reversed card is not a judgment. It is an invitation to loosen your grip a little, to admit what has changed and to allow yourself to move forward at a pace you can manage.
 
 ## Advice: How to Decide With Death
 

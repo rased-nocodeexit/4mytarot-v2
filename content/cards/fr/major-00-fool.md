@@ -30,7 +30,7 @@ Comme carte du jour, Le Mat t'invite à laisser une porte ouverte à l'imprévu.
 
 ## Le Mat en tant que personne
 
-En tant que personne, Le Mat décrit quelqu'un qui avance à l'envie et à la curiosité. C'est l'ami qui propose de partir le week-end sans rien réserver, la collègue qui ose la question naïve que personne ne pose, la personne qui change de métier au moment où les autres s'installent. Ses forces : un enthousiasme contagieux, l'absence de préjugés, une vraie capacité à recommencer après un échec sans en faire un drame. Son côté ombre apparaît quand la liberté devient esquive : promesses oubliées, factures repoussées, difficulté à rester quand les choses deviennent sérieuses. Si la carte te décrit toi-même, elle te demande où ta spontanéité t'ouvre des portes, et où elle laisse les autres porter ce que tu as laissé derrière toi.
+En tant que personne, Le Mat décrit quelqu'un qui se laisse guider par l'envie et la curiosité. C'est l'ami qui propose de partir le week-end sans rien réserver, la collègue qui ose la question naïve que personne ne pose, la personne qui change de métier au moment où les autres s'installent. Ses forces : un enthousiasme contagieux, l'absence de préjugés, une vraie capacité à recommencer après un échec sans en faire un drame. Sa part d'ombre apparaît quand la liberté devient esquive : promesses oubliées, factures repoussées, difficulté à rester quand les choses deviennent sérieuses. Si la carte te décrit toi-même, elle te demande où ta spontanéité t'ouvre des portes, et où elle laisse les autres porter ce que tu as laissé derrière toi.
 
 ## Le Mat : santé et bien-être
 
@@ -50,11 +50,11 @@ Une année placée sous Le Mat ressemble souvent à une page blanche. Elle favor
 
 ### Le Mat est-il la première ou la dernière carte du tarot ?
 
-Les deux lectures existent. Dans le Rider-Waite-Smith, Le Mat porte le numéro 0 et ouvre la série des arcanes majeurs, juste avant Le Magicien. Dans le Tarot de Marseille, il n'a pas de numéro, et dans le jeu de tarot français, il devient « l'Excuse ». Cette position flottante dit quelque chose de la carte : elle peut surgir à n'importe quelle étape, chaque fois qu'un nouveau départ se présente.
+Les deux lectures existent. Dans le Rider-Waite-Smith, Le Mat porte le numéro 0 et ouvre la série des Arcanes majeurs, juste avant Le Magicien. Dans le Tarot de Marseille, il n'a pas de numéro, et dans le jeu de tarot français, il devient « l'Excuse ». Cette position flottante dit quelque chose de la carte : elle peut surgir à n'importe quelle étape, chaque fois qu'un nouveau départ se présente.
 
 ### Que signifie Le Mat avec Le Monde ?
 
-Le Mat et [Le Monde](/fr/lexique/le-monde-tarot-lexikon/) encadrent le voyage des arcanes majeurs : l'un part, l'autre arrive. Réunis dans un tirage, ils évoquent souvent la fin d'un cycle qui débouche directement sur un nouveau commencement, par exemple un diplôme suivi d'un départ à l'étranger, ou un projet abouti qui donne envie d'en lancer un autre. La combinaison invite à célébrer ce qui est accompli avant de reprendre la route.
+Le Mat et [Le Monde](/fr/lexique/le-monde-tarot-lexikon/) encadrent le voyage des Arcanes majeurs : l'un part, l'autre arrive. Réunis dans un tirage, ils évoquent souvent la fin d'un cycle qui débouche directement sur un nouveau commencement, par exemple un diplôme suivi d'un départ à l'étranger, ou un projet abouti qui donne envie d'en lancer un autre. La combinaison invite à célébrer ce qui est accompli avant de reprendre la route.
 
 ### Le Mat est-il une carte négative au travail ?
 

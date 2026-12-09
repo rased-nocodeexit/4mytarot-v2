@@ -1,5 +1,5 @@
 ---
-title: Cavalier de Pentacles Tarot : amour inversé, personne, oui/non
+title: Cavalier de Pentacles Tarot : inversé en amour, oui ou non
 metaDescription: Le Cavalier de Pentacles dit oui, à pas mesurés. Son sens en sentiments, comme personne et inversé en amour, quand la routine du couple tourne à l'immobilité.
 ---
 ## Symbolisme du Cavalier de Pentacles
@@ -22,15 +22,15 @@ Inversée, la carte peut évoquer quelqu'un qui tient à toi mais reste bloqué 
 
 ## Cavalier de Pentacles : oui ou non ?
 
-**Oui** – le Cavalier de Pentacles dit oui, avec une nuance de patience : la réponse est favorable, mais elle se réalisera à pas mesurés. Il éclaire bien les questions qui demandent de la persévérance : « Dois-je continuer cette formation jusqu'au bout ? », « Mon plan d'épargne vaut-il l'effort ? », « Faut-il garder ce poste stable encore un an ? ». Il convient moins à ceux qui attendent un résultat pour la semaine prochaine. Inversé, le oui reste valable, mais la carte t'invite à vérifier si tu avances encore ou si tu tournes en rond par habitude. Pose une question précise sur le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
+**Oui** – le Cavalier de Pentacles dit oui, avec une nuance de patience : la réponse est favorable, mais elle se réalisera à pas mesurés. Il éclaire bien les questions qui demandent de la persévérance : « Dois-je continuer cette formation jusqu'au bout ? », « Mon plan d'épargne vaut-il l'effort ? », « Faut-il garder ce poste stable encore un an ? ». Il convient moins à ceux qui attendent un résultat pour la semaine prochaine. Inversé, le oui reste valable, mais la carte t'invite à vérifier si tu avances encore ou si tu tournes en rond par habitude. Pose une question précise au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 
 ## Cavalier de Pentacles comme carte du jour
 
-Avec le Cavalier de Pentacles comme carte du jour, la journée récompense la régularité plutôt que l'éclat. Oublie les grands gestes : c'est le jour de la tâche que tu repousses parce qu'elle est ennuyeuse, la déclaration à remplir, les mails en retard, le rangement de la cave. Remarque aussi ce qui fonctionne grâce à ta routine, et ce qui s'y est figé sans que tu t'en rendes compte. Action concrète : choisis une seule tâche longue, découpe-la en trois étapes et termine au moins la première avant ce soir. Le lendemain, la [carte du jour](/fr/carte-du-jour/) te proposera une nouvelle orientation.
+Avec le Cavalier de Pentacles comme carte du jour, la journée récompense la régularité plutôt que l'éclat. Oublie les grands gestes : c'est le jour de la tâche que tu repousses parce qu'elle est ennuyeuse, la déclaration à remplir, les mails en retard, le rangement de la cave. Remarque aussi ce qui fonctionne grâce à ta routine, et ce qui s'y est figé sans que tu t'en rendes compte. Action concrète : choisis une seule tâche longue, découpe-la en trois étapes et termine au moins la première avant ce soir. Demain, la [carte du jour](/fr/carte-du-jour/) te proposera une nouvelle orientation.
 
 ## Cavalier de Pentacles en tant que personne
 
-En tant que personne, le Cavalier de Pentacles est quelqu'un sur qui l'on peut compter. Il arrive à l'heure, finit ce qu'il commence, connaît le solde de son compte et l'échéance de ses factures. Au travail, c'est le collègue qui maîtrise les procédures et qu'on appelle quand tout le monde a oublié comment faire. En amitié, il ne fait pas de bruit, mais il est là le jour du déménagement, avec des cartons et une perceuse. Ses forces : la loyauté, l'endurance, le sens des responsabilités et une patience rare. Son ombre : la rigidité, la peur du changement, une tendance à confondre sécurité et routine, et parfois un perfectionnisme qui le rend lent à décider. Il gagne à accepter qu'un détour imprévu ne détruit pas un plan.
+En tant que personne, le Cavalier de Pentacles est quelqu'un sur qui l'on peut compter. Il arrive à l'heure, finit ce qu'il commence, connaît le solde de son compte et l'échéance de ses factures. Au travail, c'est le collègue qui maîtrise les procédures et qu'on appelle quand tout le monde a oublié comment faire. En amitié, il ne fait pas de bruit, mais il est là le jour du déménagement, avec des cartons et une perceuse. Ses forces : la loyauté, l'endurance, le sens des responsabilités et une patience rare. Sa part d'ombre : la rigidité, la peur du changement, une tendance à confondre sécurité et routine, et parfois un perfectionnisme qui le rend lent à décider. Il gagne à accepter qu'un détour imprévu ne détruit pas un plan.
 
 ## Cavalier de Pentacles : santé et bien-être
 

@@ -4,9 +4,9 @@ metaDescription: The Four of Swords gives a maybe. See what it means as feelings
 ---
 ## Four of Swords symbolism: what the card shows
 
-Of all the cards in the suit of swords, this is the quietest. Pamela Colman Smith, who illustrated the classic Rider-Waite-Smith deck in 1909, gave the Four of Swords the stone effigy of a knight lying on a tomb inside a church. His hands are pressed together on his chest as if in prayer. Three swords hang on the wall above him, pointing down, and a fourth lies along the side of the tomb beneath him. In the upper corner, a stained-glass window shows a figure in colour, the only bright spot in a cool, still scene.
+Of all the cards in the suit of swords, this is the quietest. Pamela Colman Smith, who illustrated the classic Rider-Waite-Smith deck in 1909, gave the Four of Swords the stone effigy of a knight lying on a tomb inside a church. His hands are pressed together on his chest as if in prayer. Three swords hang on the wall above him, pointing down, and a fourth lies along the side of the tomb beneath him. In the upper corner, a stained-glass window shows a figure in color, the only bright spot in a cool, still scene.
 
-The details point to rest after effort. The knight is not dead in the reading of this card; he is lying still, out of the fight, with his weapons put away. The swords on the wall are thoughts and conflicts set aside for now, while the single sword below suggests one issue still present, just not being acted on. The church setting shows a protected space, and the window hints that meaning and comfort can enter even here. Four is the number of stability, and here air, the restless element of the mind, finally comes to a standstill.
+The details point to rest after effort. In readings of this card, the knight is not dead; he is lying still, out of the fight, with his weapons put away. The swords on the wall are thoughts and conflicts set aside for now, while the single sword below suggests one issue still present, just not being acted on. The church setting shows a protected space, and the window hints that meaning and comfort can enter even here. Four is the number of stability, and here air, the restless element of the mind, finally comes to a standstill.
 
 ## Four of Swords reversed in love
 
@@ -16,7 +16,7 @@ For singles, the reversed card may point to jumping back into dating before you 
 
 ## Four of Swords as feelings
 
-Draw the Four of Swords on "what do they feel for me?" and the card often says the person needs space before they can feel clearly. They may care about you but be emotionally tired, perhaps after a stressful time at work, a family crisis or a relationship that drained them. Their quiet is not necessarily disinterest; it can be a way of recovering. They might reply slowly, keep plans simple or avoid serious conversations for a while.
+Draw the Four of Swords for "what do they feel for me?" and the card often says the person needs space before they can feel clearly. They may care about you but be emotionally tired, perhaps after a stressful time at work, a family crisis or a relationship that drained them. Their quiet is not necessarily a lack of interest; it can be a way of recovering. They might reply slowly, keep plans simple or avoid serious conversations for a while.
 
 Reversed, the card can suggest they are coming out of that withdrawn phase and may be more ready to reconnect, or that they are restless and avoiding stillness by staying busy. Treat this as a way to think about what you see. The card reflects possibilities, and the person's own words remain the best guide to what they feel.
 
@@ -50,7 +50,7 @@ People sometimes worry about this because of the tomb in the image. The card doe
 
 ### What does the Four of Swords mean with The Hermit?
 
-[The Hermit](/en/lexicon/the-hermit-tarot-lexikon/) seeks solitude to find inner truth; the Four of Swords seeks it to recover. Together, they strongly emphasise time alone, perhaps a retreat, a quiet season or a deliberate step back from social life. The combination suggests that the pause is not only about rest but also about reflection: once you are less tired, you may see a question about your path more clearly. It is a pairing that asks you to protect your quiet.
+[The Hermit](/en/lexicon/the-hermit-tarot-lexikon/) seeks solitude to find inner truth; the Four of Swords seeks it to recover. Together, they strongly emphasize time alone, perhaps a retreat, a quiet season or a deliberate step back from social life. The combination suggests that the pause is not only about rest but also about reflection: once you are less tired, you may see a question about your path more clearly. It is a pairing that asks you to protect your quiet.
 
 ### How long does the Four of Swords pause last?
 

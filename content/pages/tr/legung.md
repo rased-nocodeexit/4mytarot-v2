@@ -1,6 +1,6 @@
 ---
-title: Tarot okuması nasıl işler? Konu, kartlar, pozisyonlar ve anlam
-metaDescription: Online tarot okumasının adım adım nasıl işlediği: konu seçmek, açık uçlu soru sormak, kart pozisyonlarını ve ters kartları okumak, sonuç üzerine düşünmek.
+title: Tarot açılımı nasıl yapılır? Konu, pozisyonlar ve anlam
+metaDescription: Online tarot okuması adım adım: konunu seç, açık uçlu bir soru sor, kart pozisyonlarını ve ters kartları okumayı öğren, sonra sonuç üzerine düşün.
 ---
 Birden fazla kartla yapılan bir tarot okuması, tek bir kartın gösterebileceğinden fazlasını gösterir: Her kart kendi görevi olan bir pozisyonda durur ve kartlar birlikte bir durumu farklı yönlerden anlatır. Halk dilinde buna çoğu zaman tarot falı denir; burada ise amaç geleceği okumak değil, durumuna daha net bakmaktır. Aşağıda bu sayfadaki okumanın nasıl işlediğini ve ondan en iyi şekilde nasıl yararlanabileceğini bulacaksın.
 
@@ -18,14 +18,14 @@ Aynı kart, durduğu yere göre farklı okunur. [Kılıçların Dokuzlusu](/tr/s
 
 Açık sorular kartlara işe yarar bir şey söyleme alanı tanır. Karşılaştır:
 
-- "Bu yıl yeni bir iş bulacak mıyım?" bir evet ya da hayır ister, başka pek bir şey değil.
-- "İş arayışımda şu anda bana en çok ne yardımcı olur?" üzerine harekete geçebileceğin fikirleri davet eder.
+- "Bu yıl yeni bir iş bulacak mıyım?" yalnızca bir evet ya da hayır ister.
+- "İş arayışımda şu anda bana en çok ne yardımcı olur?" harekete geçebileceğin fikirlere kapı açar.
 
 İyi sorular seninle, tek seferde tek bir meseleyle ve senin etkileyebileceğin bir şeyle ilgilidir. Gerçekten hızlı bir eğilim istiyorsan [evet hayır tarot](/tr/evet-hayir-tarot/) tam bunun için var. [İlk okuman için ipuçları](/tr/rehber/erste-legung-tipps/) rehberinde daha fazla örnek soru bulabilirsin.
 
 ### Ters kartları okumak
 
-Bazı kartlar baş aşağı gelir. Ters kart kendiliğinden olumsuz değildir. Çoğu zaman düz kartla aynı temayı gösterir, ama zayıflamış, gecikmiş, içe dönmüş ya da aşırıya kaçmış bir hâlde. Ters Savaş Arabası, örneğin, var olan ama iki ayrı yöne çeken bir hırsı anlatabilir. Kendine sor: Bu enerji tıkalı mı, yoksa onu fazla mı kullanıyorum? Ters kartlar sana başta zor geliyorsa önce kartın düz anlamını oku, sonra ters hâlin buna ne eklediğine bak.
+Bazı kartlar baş aşağı gelir. Ters kart kendiliğinden olumsuz değildir. Çoğu zaman düz kartla aynı temayı gösterir, ama zayıflamış, gecikmiş, içe dönmüş ya da aşırıya kaçmış bir hâlde. Örneğin ters Savaş Arabası, var olan ama seni iki ayrı yöne çeken bir hırsı anlatabilir. Kendine sor: Bu enerji tıkalı mı, yoksa onu fazla mı kullanıyorum? Ters kartlar sana başta zor geliyorsa önce kartın düz anlamını oku, sonra ters hâlin buna ne eklediğine bak.
 
 ### Okumaya bir bütün olarak bakmak
 

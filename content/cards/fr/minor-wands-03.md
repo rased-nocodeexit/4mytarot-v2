@@ -1,6 +1,6 @@
 ---
 title: Trois de Bâtons Tarot : sentiments, oui ou non et inversé
-metaDescription: Le Trois de Bâtons répond plutôt oui. Ce qu'il dit en sentiments, en tant que personne et inversé en amour, quand une relation à distance attend son retour.
+metaDescription: Le Trois de Bâtons répond plutôt oui. Son sens en sentiments, comme personne et inversé en amour, quand un couple à distance repousse ses retrouvailles.
 ---
 ## Symbolisme du Trois de Bâtons
 
@@ -30,7 +30,7 @@ Tiré comme carte du jour, le Trois de Bâtons t'invite à lever les yeux du dé
 
 ## Trois de Bâtons en tant que personne
 
-En tant que personne, le Trois de Bâtons décrit quelqu'un qui pense loin. C'est l'amie qui a toujours un plan pour partir quelques mois ailleurs, le collègue qui repère une occasion avant les autres, la personne qui parle de « l'année prochaine » comme d'un lieu qu'elle connaît déjà. Ses forces : la vision, le sens de l'anticipation, le goût du voyage et des échanges avec d'autres cultures, une confiance tranquille dans ce qu'elle a mis en route. Son côté ombre apparaît quand l'horizon devient une fuite : elle peut négliger le présent, laisser ses proches sur le quai ou s'impatienter quand les autres n'avancent pas à sa vitesse. Si la carte te décrit, demande-toi qui embarque avec toi.
+En tant que personne, le Trois de Bâtons décrit quelqu'un qui pense loin. C'est l'amie qui a toujours un plan pour partir quelques mois ailleurs, le collègue qui repère une occasion avant les autres, la personne qui parle de « l'année prochaine » comme d'un lieu qu'elle connaît déjà. Ses forces : la vision, le sens de l'anticipation, le goût du voyage et des échanges avec d'autres cultures, une confiance tranquille dans ce qu'elle a mis en route. Sa part d'ombre apparaît quand l'horizon devient une fuite : elle peut négliger le présent, laisser ses proches sur le quai ou s'impatienter quand les autres n'avancent pas à sa vitesse. Si la carte te décrit, demande-toi qui embarque avec toi.
 
 ## Trois de Bâtons : santé et bien-être
 

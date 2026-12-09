@@ -14,7 +14,7 @@ That is the core trick. Faced with "everything is difficult right now", you have
 
 The Swiss psychiatrist C. G. Jung described archetypes as universal patterns in the human psyche: the mother, the wise old man, the trickster, the hero, the shadow. They are not specific people but recurring roles and situations that turn up in myths, fairy tales and dreams across cultures. According to Jung, we recognize them instinctively because they mirror basic human experiences such as birth, love, conflict and death.
 
-This idea explains why some images move us even when we cannot say why. A lonely figure holding a lantern on a mountain top needs no caption: you understand withdrawal and searching without being told.
+This idea explains why some images move us even when we cannot say why. A lonely figure holding a lantern on a mountaintop needs no caption: you understand withdrawal and searching without being told.
 
 ## Tarot Archetypes: the Major Arcana as a Map
 
@@ -36,7 +36,7 @@ Like tarot, the I Ching combines chance with a fixed set of meanings. Unlike tar
 
 ## Synchronicity: Carl Jung's Idea of Meaningful Coincidence
 
-Jung coined the term synchronicity for coincidences that feel meaningful even though one event did not cause the other. You think of an old friend, and a minute later they call. You draw The Tower on the day you are about to hand in your notice. Nothing caused the card to appear, but the meaning you see in it is real to you.
+Jung coined the term synchronicity for coincidences that feel meaningful even though one event did not cause the other. You think of an old friend, and a minute later they call. You draw The Tower on the day you are about to quit your job. Nothing caused the card to appear, but the meaning you see in it is real to you.
 
 Jung used the idea to explain why oracles such as the I Ching can feel so striking. You do not have to accept his theory to use the insight behind it: the meaning of a reading comes from the encounter between a random image and a mind that is already full of questions. That is why tarot [is not a prediction](/en/guide/tarot-keine-vorhersage/) and can still feel meaningful.
 
@@ -49,7 +49,7 @@ Several things happen when you work with a symbol instead of only with your own 
 - **New angles.** A random card can push you toward an aspect you would never have chosen to think about.
 - **Language.** Symbols give names to feelings that are hard to put into words, which makes them easier to share or write down.
 
-A simple way to try it: draw one card in the morning, then write three sentences in the evening about where you noticed its theme during the day. The [daily card](/en/daily-card/) works well for this, because it gives you a new image each day without a big ritual.
+A simple way to try it: draw one card in the morning, then write three sentences in the evening about where you noticed its theme during the day. The [card of the day](/en/daily-card/) works well for this, because it gives you a new image each day without a big ritual.
 
 ## Limits of Symbolic Tools
 
@@ -69,7 +69,7 @@ Synchronicity is Jung's term for a meaningful coincidence: two events that are n
 
 ### How is tarot used for self-reflection?
 
-You draw one or a few cards on a question and look at how the images relate to your situation, feelings and options. Writing down your first reaction is often the most revealing part. The goal is not an answer from outside but a clearer view of what you already think and feel.
+You draw one or a few cards for a question and look at how the images relate to your situation, feelings and options. Writing down your first reaction is often the most revealing part. The goal is not an answer from outside but a clearer view of what you already think and feel.
 
 ### Is the I Ching a form of divination?
 

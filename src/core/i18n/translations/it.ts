@@ -1,136 +1,136 @@
 export const it = {
   'astroChart.generateAnalysis': 'Genera analisi',
   // Meta - CTR-ottimizzato (Phase 4 enhanced with CTAs)
-  'meta.title': 'Tarocchi Gratis Online: Estrai le Tue Carte | 4mytarot',
+  'meta.title': 'Tarocchi gratis online: estrai le tue carte | 4mytarot',
   'meta.description':
-    '→ Estrarre carte dei tarocchi gratis: Interpretazione istantanea per amore, lavoro e decisioni. ✓ 78 carte ✓ Anonimo – Estrai la tua carta ora!',
+    '→ Tarocchi gratis online: estrai le carte e ricevi subito un’interpretazione su amore, lavoro e decisioni. ✓ 78 carte ✓ Anonimo – Inizia ora!',
 
   // Page-specific Meta - CTR-ottimizzato (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
-    'Prezzi Tarocchi: Inizia Gratis | Da €1,99 | 4mytarot',
+    'Prezzi: inizia gratis, Premium da €1,99 | 4mytarot',
   'pricesPage.meta.description':
-    'Inizia gratis o sblocca Premium: Da €1,99 prova. ✓ 7 giorni per testare ✓ Cancella quando vuoi → Confronta i prezzi ora!',
-  'gallery.meta.title': 'Galleria Tarot: 78 Carte & Significati | 4mytarot',
+    'Inizia gratis o sblocca Premium: prova da €1,99. ✓ 7 giorni per provare ✓ Disdici quando vuoi → Confronta i prezzi!',
+  'gallery.meta.title': 'Significato dei tarocchi: le 78 carte | 4mytarot',
   'gallery.meta.description':
-    'Tutte le 78 carte spiegate: Significati (dritto e rovesciato), parole chiave e immagini. → Cerca qualsiasi carta o inizia la tua lettura!',
-  'guide.meta.title': 'Guida Tarocchi: Tutorial e Consigli | 4mytarot',
+    'Il significato di tutte le 78 carte dei tarocchi: dritte e rovesciate, parole chiave e immagini. → Cerca una carta o inizia la tua lettura!',
+  'guide.meta.title': 'Guida ai tarocchi per principianti | 4mytarot',
   'guide.meta.description':
-    'Capire i tarocchi in 5 minuti: Significati, tecniche di stesa e consigli. → Leggi ora e inizia la tua prima lettura!',
+    'Capire i tarocchi in 5 minuti: significati delle carte, stese e consigli pratici. → Leggi la guida e inizia la tua prima lettura!',
   'dailyCard.meta.title':
-    'Carta del Giorno Tarocchi – Gratis e Anonimo | 4mytarot',
+    'Carta del giorno dei tarocchi: gratis e anonima | 4mytarot',
   'dailyCard.meta.description':
-    'La tua carta del giorno ti aspetta! → Estrai ora e ricevi il tuo messaggio personale. ✓ Nuova ogni giorno ✓ Gratis ✓ Istantanea',
-  'faqPage.meta.title': 'FAQ Tarocchi: Domande Frequenti | 4mytarot',
+    'La tua carta del giorno ti aspetta! → Estraila ora e ricevi il tuo messaggio personale. ✓ Nuova ogni giorno ✓ Gratis ✓ Subito',
+  'faqPage.meta.title': 'Domande frequenti sui tarocchi (FAQ) | 4mytarot',
   'faqPage.meta.description':
-    'Tutte le domande su tarocchi, prezzi e privacy. ✓ Trasparente ✓ Prova gratuita → Leggi le FAQ e inizia!',
+    'Le risposte alle domande più frequenti su tarocchi, prezzi e privacy. ✓ Trasparenza ✓ Prova gratuita → Leggi le FAQ e inizia!',
   'about.meta.title':
-    'Chi Siamo: Piattaforma Svizzera di Tarocchi | 4mytarot.com',
+    'Chi siamo: piattaforma svizzera di tarocchi | 4mytarot.com',
   'about.meta.description':
-    "Chi c'è dietro 4mytarot.com? Piattaforma svizzera di tarocchi per auto-riflessione. ✓ Anonimo ✓ Trasparente → Scopri di più",
-  'contact.meta.title': 'Contatto: Scrivici | 4mytarot.com',
+    "Chi c'è dietro 4mytarot.com? Una piattaforma svizzera di tarocchi per la riflessione personale. ✓ Anonima ✓ Trasparente → Scopri di più",
+  'contact.meta.title': 'Contatti: scrivici | 4mytarot.com',
   'contact.meta.description':
-    'Domande? Scrivici! Risposta entro 24h garantita. ✓ Privacy ✓ Supporto personale → Contattaci ora!',
+    'Hai domande? Scrivici! Ti rispondiamo entro 24 ore. ✓ Privacy tutelata ✓ Assistenza personale → Contattaci ora!',
   'reading.meta.title':
-    'Estrarre Carte dei Tarocchi: Lettura Gratis | 4mytarot',
+    'Lettura dei tarocchi gratis: estrai le carte | 4mytarot',
   'reading.meta.description':
-    'Inizia la tua lettura di tarocchi gratis ora! Scegli il tema, estrai 3 carte, ottieni interpretazione istantanea. ✓ 100% anonimo ✓ Senza registrazione',
+    'Inizia ora la tua lettura dei tarocchi gratis! Scegli il tema, estrai 3 carte e ricevi subito l’interpretazione. ✓ 100% anonima ✓ Senza registrazione',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': 'Come funziona una lettura di tarocchi online?',
   'reading.faq.howWorks.a':
-    'Scegli il tuo tema (amore, lavoro, decisione, personalità), formula la tua domanda e pesca le tue carte. La nostra analisi digitale interpreta le costellazioni delle carte istantaneamente e anonimamente.',
+    'Scegli il tuo tema (amore, lavoro, decisione, personalità), formula la tua domanda e pesca le carte. La nostra analisi digitale interpreta subito la combinazione delle carte, in forma anonima.',
   'reading.faq.topics.q':
     'Quali temi posso scegliere per una lettura di tarocchi?',
   'reading.faq.topics.a':
-    'Puoi scegliere tra 7 aree tematiche: Amore e Relazioni, Carriera e Lavoro, Decisioni, Sviluppo Personale, Famiglia e Amici, Spiritualità e Orientamento Generale.',
+    'Puoi scegliere tra 7 aree tematiche: amore e relazioni, carriera e lavoro, decisioni, crescita personale, famiglia e amici, spiritualità e orientamento generale.',
   'reading.faq.layouts.q': 'Qual è la differenza tra stese a 3 e 5 carte?',
   'reading.faq.layouts.a':
-    "La stesa gratuita a 3 carte mostra passato, presente e futuro. Le stese premium a 5 carte come la Croce dell'Amore o la Croce Celtica offrono approfondimenti più profondi con posizioni aggiuntive per ostacoli e potenziale.",
+    "La stesa gratuita a 3 carte mostra passato, presente e futuro. Le stese Premium a 5 carte, come la Croce dell'Amore o la Croce Celtica, vanno più a fondo con posizioni aggiuntive per ostacoli e potenziale.",
   'reading.faq.reversed.q':
     'Cosa significano le carte dei tarocchi rovesciate?',
   'reading.faq.reversed.a':
     "Le carte rovesciate possono indicare energie bloccate, resistenze interne o l'aspetto opposto del significato dritto. Invitano a una riflessione più profonda.",
   'reading.faq.anonymous.q': 'La lettura dei tarocchi è davvero anonima?',
   'reading.faq.anonymous.a':
-    'Sì, 100% anonimo. Puoi usare le letture senza registrazione. Opzionalmente, puoi creare un profilo per salvare le letture – tutti i dati sono memorizzati crittografati.',
+    'Sì, è anonima al 100%. Puoi fare le letture senza registrarti. Se vuoi, puoi creare un profilo per salvarle: tutti i dati vengono conservati in forma crittografata.',
 
   // Navigation
   'nav.home': 'Home',
-  'nav.reading': 'Inizia Lettura',
-  'nav.gallery': 'Galleria Tarot',
-  'nav.tarotOnline': 'Tarocchi Online',
+  'nav.reading': 'Inizia la lettura',
+  'nav.gallery': 'Galleria dei tarocchi',
+  'nav.tarotOnline': 'Tarocchi online',
   'nav.whyUs': 'Perché 4mytarot.com',
-  'nav.tarotFree': 'Tarocchi Gratuiti',
+  'nav.tarotFree': 'Tarocchi gratis',
   'nav.prices': 'Prezzi',
-  'nav.about': 'Chi Siamo',
+  'nav.about': 'Chi siamo',
   'nav.guide': 'Guida',
-  'nav.contact': 'Contatto',
-  'nav.start': 'Inizia Ora',
-  'nav.cta': 'Inizia Ora',
+  'nav.contact': 'Contatti',
+  'nav.start': 'Inizia ora',
+  'nav.cta': 'Inizia ora',
   'nav.more': 'Altro',
   'nav.partner': 'Diventa partner',
   'nav.premium': 'Premium',
-  'nav.dailyCard': 'Carta del Giorno',
-  'nav.moonSigns': 'Segni Lunari',
-  'nav.yesNo': 'Tarocchi Sì o No',
-  'nav.yearCard': 'Carta dell’Anno',
+  'nav.dailyCard': 'Carta del giorno',
+  'nav.moonSigns': 'Segni lunari',
+  'nav.yesNo': 'Tarocchi sì o no',
+  'nav.yearCard': 'Carta dell’anno',
 
   // Daily Card Page
-  'dailyCard.title': 'Carta del Giorno',
-  'dailyCard.description': 'Estrai la tua ispirazione quotidiana dei tarocchi',
+  'dailyCard.title': 'Carta del giorno',
+  'dailyCard.description': 'Estrai la tua ispirazione quotidiana dai tarocchi',
   'dailyCard.subtitle':
     'Estrai una carta per la tua ispirazione e riflessione quotidiana.',
   'dailyCard.greetingMorning': 'Buongiorno',
-  'dailyCard.greetingAfternoon': 'Buon Pomeriggio',
+  'dailyCard.greetingAfternoon': 'Buon pomeriggio',
   'dailyCard.greetingEvening': 'Buonasera',
   'dailyCard.drawPrompt':
-    'Prenditi un momento per concentrarti, poi estrai la tua carta quotidiana.',
-  'dailyCard.drawButton': 'Estrai Carta del Giorno',
-  'dailyCard.drawing': 'Estrazione carta...',
+    'Prenditi un momento per concentrarti, poi estrai la tua carta del giorno.',
+  'dailyCard.drawButton': 'Estrai la carta del giorno',
+  'dailyCard.drawing': 'Estrazione della carta...',
   'dailyCard.clickToReveal': 'Clicca sulla carta per rivelarla',
   'dailyCard.todayMessage': 'Il tuo messaggio per oggi',
-  'dailyCard.dailyAdvice': 'Impulso Quotidiano',
-  'dailyCard.drawAnother': "Estrai Un'altra Carta",
-  'dailyCard.fullReading': 'Lettura Completa',
+  'dailyCard.dailyAdvice': 'Impulso del giorno',
+  'dailyCard.drawAnother': "Estrai un'altra carta",
+  'dailyCard.fullReading': 'Lettura completa',
   'dailyCard.disclaimer':
-    'La carta quotidiana è per la riflessione personale e non sostituisce la consulenza professionale.',
+    'La carta del giorno serve alla riflessione personale e non sostituisce una consulenza professionale.',
 
   // Footer
   'footer.platform': 'Piattaforma',
   'footer.resources': 'Risorse',
-  'footer.legal': 'Legale',
-  'footer.imprint': 'Note Legali',
+  'footer.legal': 'Informazioni legali',
+  'footer.imprint': 'Note legali',
   'footer.privacy': 'Privacy',
-  'footer.terms': 'Termini',
+  'footer.terms': 'Condizioni',
   'footer.disclaimer': 'Disclaimer',
-  'footer.adsDisclaimer': 'Avviso Pubblicitario',
-  'footer.cookies': 'Impostazioni Cookie',
-  'footer.whatIsTarot': "Cos'è il Tarocco?",
+  'footer.adsDisclaimer': 'Avviso pubblicitario',
+  'footer.cookies': 'Impostazioni cookie',
+  'footer.whatIsTarot': "Cosa sono i tarocchi?",
   'footer.rights': 'Tutti i diritti riservati.',
   'footer.madeWith': 'Fatto con',
   'footer.madeIn': 'in Svizzera',
   'footer.payments': 'Pagamento sicuro con',
   'footer.noReplacement': 'Non sostituisce la consulenza professionale.',
   'footer.description':
-    'Impulsi digitali per orientamento personale. Strumenti di riflessione basati su tarocchi e astrologia.',
+    'Spunti digitali per orientarti nella vita. Strumenti di riflessione basati su tarocchi e astrologia.',
   'footer.tagline':
-    'Impulsi digitali per orientamento personale. Strumenti di riflessione basati su tarocchi e astrologia.',
+    'Spunti digitali per orientarti nella vita. Strumenti di riflessione basati su tarocchi e astrologia.',
   'footer.noAdvice': 'Non sostituisce la consulenza professionale.',
   'footer.copyright': `© ${new Date().getFullYear()} 4mytarot.com. Tutti i diritti riservati.`,
 
   // Hero - Ottimizzato per conversione
-  'hero.badge': 'Gratis & Anonimo',
+  'hero.badge': 'Gratis e anonimo',
   'hero.title': 'Hai una domanda.',
   'hero.titleHighlight': 'Estrai la tua carta.',
   'hero.subtitle':
     'Senza registrazione. Interpretazione istantanea. Nessun trucco.',
   'hero.description':
     'Senza registrazione. Interpretazione istantanea. Nessun trucco.',
-  'hero.cta': '👉 Estrai carta ora',
-  'hero.learnMore': 'Scopri di Più',
-  'hero.ctaSecondary': 'Vedi Prezzi',
-  'hero.viewPrices': 'Vedi Prezzi',
-  'hero.disclaimer': '100% digitale · anonimo · nessuna preveggenza',
+  'hero.cta': '👉 Estrai la tua carta',
+  'hero.learnMore': 'Scopri di più',
+  'hero.ctaSecondary': 'Vedi i prezzi',
+  'hero.viewPrices': 'Vedi i prezzi',
+  'hero.disclaimer': '100% digitale · anonimo · niente chiaroveggenza',
 
   // Disclaimer Banner
   'disclaimer.entertainment':
@@ -138,163 +138,163 @@ export const it = {
   'disclaimer.learnMore': 'Scopri di più',
 
   // How it works
-  'howItWorks.title': 'Come Funziona',
+  'howItWorks.title': 'Come funziona',
   'howItWorks.subtitle': 'La tua lettura personale in soli tre passi',
 
   // Reading Process Section
-  'readingProcess.title': 'Cosa aspettarsi esattamente da una lettura?',
+  'readingProcess.title': 'Cosa ti aspetta, esattamente, in una lettura?',
   'readingProcess.subtitle': 'Trasparente, moderna e senza trucchi',
-  'readingProcess.flow.title': 'Il Processo',
+  'readingProcess.flow.title': 'Come si svolge',
   'readingProcess.flow.step1':
-    'Scegli un tema (es. amore, carriera, decisione)',
-  'readingProcess.flow.step2': 'Formuli una domanda personale',
+    'Scegli un tema (ad es. amore, carriera, decisione)',
+  'readingProcess.flow.step2': 'Formula una domanda personale',
   'readingProcess.flow.step3':
     'Le carte vengono estratte digitalmente da un mazzo di 78 carte',
   'readingProcess.flow.step4':
     'Ogni carta viene interpretata nel contesto della tua domanda',
-  'readingProcess.flow.step5': 'Ricevi un riassunto personalizzato',
+  'readingProcess.flow.step5': 'Ricevi una sintesi personalizzata',
   'readingProcess.not.title': 'Cosa NON troverai',
-  'readingProcess.not.item1': 'Niente preveggenza – non "prevediamo il futuro"',
+  'readingProcess.not.item1': 'Niente chiaroveggenza: non "prevediamo il futuro"',
   'readingProcess.not.item2':
-    'Nessun consulente umano – completamente automatizzato',
+    'Nessun consulente in carne e ossa: tutto è automatizzato',
   'readingProcess.not.item3':
-    'Nessun rituale esoterico – strumento moderno di riflessione',
-  'readingProcess.not.item4': 'Nessun costo nascosto – prezzi trasparenti',
-  'readingProcess.result.title': 'Il Risultato',
+    'Nessun rituale esoterico: è uno strumento moderno di riflessione',
+  'readingProcess.not.item4': 'Nessun costo nascosto: prezzi trasparenti',
+  'readingProcess.result.title': 'Il risultato',
   'readingProcess.result.item1':
-    'Impulsi simbolici per la tua auto-riflessione',
+    'Spunti simbolici per riflettere su di te',
   'readingProcess.result.item2':
     'Nuove prospettive sulla tua situazione attuale',
-  'readingProcess.result.item3': 'Opzionale: PDF per salvare la tua lettura',
-  'readingProcess.cta': 'Inizia Lettura Gratuita',
-  'howItWorks.step1.title': 'Scegli Tema',
+  'readingProcess.result.item3': 'Facoltativo: un PDF per salvare la tua lettura',
+  'readingProcess.cta': 'Inizia la lettura gratuita',
+  'howItWorks.step1.title': 'Scegli il tema',
   'howItWorks.step1.description':
-    "Seleziona tra sette aree della vita – dall'amore alla carriera.",
-  'howItWorks.step2.title': 'Fai la Domanda',
+    "Scegli tra sette aree della vita, dall'amore alla carriera.",
+  'howItWorks.step2.title': 'Fai la tua domanda',
   'howItWorks.step2.description':
     'Formula la tua domanda personale con le tue parole.',
-  'howItWorks.step3.title': 'Ricevi Analisi',
+  'howItWorks.step3.title': 'Ricevi l’analisi',
   'howItWorks.step3.description':
-    'Ottieni la tua lettura dei tarocchi con intuizioni personali.',
+    'Ricevi la tua lettura dei tarocchi con spunti personali.',
   'howItWorks.step': 'Passo',
   'howItWorks.stepLabel': 'Passo',
-  'howItWorks.demoButton': 'Vedi Demo Live',
+  'howItWorks.demoButton': 'Guarda la demo',
 
   // Topics
-  'topics.title': 'Scegli il Tuo Tema',
-  'topics.subtitle': 'Intuizioni per tutte le aree importanti della vita',
-  'topics.love': 'Amore e Relazioni',
-  'topics.career': 'Carriera e Finanze',
-  'topics.decision': 'Decisioni e Percorso di Vita',
-  'topics.decisions': 'Decisioni e Percorso di Vita',
-  'topics.personal': 'Sviluppo Personale',
-  'topics.growth': 'Sviluppo Personale',
-  'topics.family': 'Famiglia e Ambiente',
-  'topics.spiritual': 'Percorso Spirituale e Significato',
-  'topics.general': 'Domanda Aperta / Generale',
-  'topics.discover': 'Scopri Tutti i Temi',
-  'topics.cta': 'Scopri Tutti i Temi',
+  'topics.title': 'Scegli il tuo tema',
+  'topics.subtitle': 'Spunti per tutti gli ambiti importanti della vita',
+  'topics.love': 'Amore e relazioni',
+  'topics.career': 'Carriera e finanze',
+  'topics.decision': 'Decisioni e percorso di vita',
+  'topics.decisions': 'Decisioni e percorso di vita',
+  'topics.personal': 'Crescita personale',
+  'topics.growth': 'Crescita personale',
+  'topics.family': 'Famiglia e persone care',
+  'topics.spiritual': 'Percorso spirituale e senso della vita',
+  'topics.general': 'Domanda aperta / generale',
+  'topics.discover': 'Scopri tutti i temi',
+  'topics.cta': 'Scopri tutti i temi',
 
   // Trust
   'trust.title': 'Perché 4mytarot.com?',
-  'trust.anonymous.title': 'Anonimo e Discreto',
+  'trust.anonymous.title': 'Anonimo e discreto',
   'trust.anonymous.description':
     'Nessuna registrazione richiesta. Le tue domande rimangono private.',
-  'trust.instant.title': 'Disponibile Istantaneamente',
+  'trust.instant.title': 'Subito disponibile',
   'trust.instant.description':
-    'Accesso 24/7. Ottieni la tua lettura in pochi minuti.',
+    'Accesso 24 ore su 24. La tua lettura è pronta in pochi minuti.',
   'trust.automated.title': 'Automatizzato',
   'trust.automated.description':
-    'Completamente automatizzato – senza consulenti umani.',
+    'Completamente automatizzato, senza consulenti in carne e ossa.',
 
   // Pricing Preview
-  'pricing.title': 'Inizia Gratis',
-  'pricing.freeStart': 'Inizia Gratis',
+  'pricing.title': 'Inizia gratis',
+  'pricing.freeStart': 'Inizia gratis',
   'pricing.subtitle':
     "Prova una lettura breve gratuita o scegli un pacchetto per l'analisi completa.",
   'pricing.tryFree':
     "Prova una lettura breve gratuita o scegli un pacchetto per l'analisi completa.",
-  'pricing.free': 'Lettura Breve Gratuita',
-  'pricing.freeShort': 'Lettura Breve Gratuita',
-  'pricing.single': 'EUR 9.90 – 3 e 5 Carte',
-  'pricing.fromPrice': 'EUR 9.90 – 3 e 5 Carte',
-  'pricing.premium': 'EUR 3.99 – con Analisi Astro',
+  'pricing.free': 'Lettura breve gratuita',
+  'pricing.freeShort': 'Lettura breve gratuita',
+  'pricing.single': 'EUR 9.90 – 3 e 5 carte',
+  'pricing.fromPrice': 'EUR 9.90 – 3 e 5 carte',
+  'pricing.premium': 'EUR 3.99 – con analisi astrologica',
   'pricing.subscription': 'Abbonamento da EUR 9,90/mese',
   'pricing.trialUsed': "La prova si può usare una sola volta. Scegli un abbonamento mensile o annuale.",
   'pricing.couponUsed': "Hai già usato questo codice sconto. Riprova senza il codice.",
-  'pricing.trial': 'Prova tutte le funzionalità 7 giorni – solo 1,99 €',
-  'pricing.viewAll': 'Vedi Tutti i Prezzi',
+  'pricing.trial': 'Prova tutte le funzioni per 7 giorni – solo 1,99 €',
+  'pricing.viewAll': 'Vedi tutti i prezzi',
 
   // Astro Teaser
-  'astroTeaser.title': "Personalizzato con l'Astrologia",
+  'astroTeaser.title': "Personalizzato con l'astrologia",
   'astroTeaser.description':
-    "Su richiesta, consideriamo il tuo segno solare e lunare per un'interpretazione più personalizzata – basata sulla tua data di nascita o selezione manuale.",
-  'astroTeaser.cta': 'Configura Profilo Astro',
+    "Se lo desideri, teniamo conto del tuo segno solare e lunare per un'interpretazione più personale, in base alla tua data di nascita o a una scelta manuale.",
+  'astroTeaser.cta': 'Configura il profilo astrologico',
 
   // CTA
-  'cta.title': 'Pronto per la Chiarezza?',
+  'cta.title': 'Pronto a fare chiarezza?',
   'cta.subtitle':
-    'Inizia la tua prima lettura ora e ricevi intuizioni preziose per il tuo cammino.',
-  'cta.button': 'Inizia Lettura Ora',
+    'Inizia ora la tua prima lettura e ricevi spunti preziosi per il tuo cammino.',
+  'cta.button': 'Inizia la lettura ora',
 
   // Prices Page
-  'pricesPage.title': 'Scegli il Tuo Percorso',
+  'pricesPage.title': 'Scegli il tuo percorso',
   'pricesPage.subtitle':
     "Inizia gratis o scegli un pacchetto per l'analisi completa",
   'pricesPage.popular': 'Popolare',
   'pricesPage.free.name': 'Gratuito',
   'pricesPage.free.price': 'EUR 0',
-  'pricesPage.free.description': 'Offerta di prova per iniziare',
+  'pricesPage.free.description': 'Per iniziare e provare',
   'pricesPage.trial.name': 'Prova',
   'pricesPage.trial.price': 'EUR 1.99',
   'pricesPage.trial.period': '/ 7 giorni',
   'pricesPage.trial.description': '7 giorni di prova, poi 9,90€/mese',
-  'pricesPage.trial.savings': '80% più economico del mensile',
-  'pricesPage.single.name': 'Lettura Base',
+  'pricesPage.trial.savings': 'L’80% in meno rispetto al mensile',
+  'pricesPage.single.name': 'Lettura base',
   'pricesPage.single.price': 'EUR 9.90',
   'pricesPage.single.period': 'una tantum',
-  'pricesPage.single.description': 'Stese 3 e 5 carte, senza Astro',
+  'pricesPage.single.description': 'Stese a 3 e 5 carte, senza astrologia',
   'pricesPage.premium.name': 'Lettura Premium',
   'pricesPage.premium.price': 'EUR 3.99',
   'pricesPage.premium.period': 'una tantum',
-  'pricesPage.premium.description': 'Con Analisi Astro-Sinergia',
-  'pricesPage.abo.name': 'Abbonamento Mensile',
+  'pricesPage.premium.description': 'Con analisi della sinergia astrale',
+  'pricesPage.abo.name': 'Abbonamento mensile',
   'pricesPage.abo.price': 'EUR 9.90',
   'pricesPage.abo.period': '/ mese',
   'pricesPage.abo.description': 'Orientamento illimitato',
-  'pricesPage.yearly.name': 'Abbonamento Annuale',
+  'pricesPage.yearly.name': 'Abbonamento annuale',
   'pricesPage.yearly.price': 'EUR 74.90',
   'pricesPage.yearly.period': '/ anno',
   'pricesPage.yearly.description': 'Miglior rapporto qualità-prezzo',
   'pricesPage.yearly.savings': 'Risparmia oltre il 35%',
-  'pricesPage.startFree': 'Inizia Lettura Breve Gratuita',
-  'pricesPage.startTrial': 'Prova Tutte le Funzionalità 7 Giorni',
+  'pricesPage.startFree': 'Inizia la lettura breve gratuita',
+  'pricesPage.startTrial': 'Prova tutte le funzioni per 7 giorni',
   'pricesPage.select': 'Seleziona',
-  'pricesPage.faq.title': 'Domande Frequenti',
+  'pricesPage.faq.title': 'Domande frequenti',
   'pricesPage.faq.payment.q': 'Come funziona il pagamento?',
   'pricesPage.faq.payment.a':
-    'Il pagamento viene elaborato in modo sicuro tramite Stripe. Puoi pagare con carta di credito o altri metodi di pagamento comuni.',
+    'Il pagamento avviene in modo sicuro tramite Stripe. Puoi pagare con carta di credito o con altri metodi di pagamento diffusi.',
   'pricesPage.faq.cancel.q':
-    "Posso annullare l'abbonamento in qualsiasi momento?",
+    "Posso disdire l'abbonamento in qualsiasi momento?",
   'pricesPage.faq.cancel.a':
-    "Sì, l'abbonamento mensile può essere annullato in qualsiasi momento alla fine del periodo di fatturazione. Non c'è un termine minimo.",
+    "Sì, puoi disdire l'abbonamento mensile in qualsiasi momento, con effetto alla fine del periodo di fatturazione. Non c'è una durata minima.",
   'pricesPage.faq.astro.q': 'Cosa include il supplemento astrologico?',
   'pricesPage.faq.astro.a':
-    "Integriamo il tuo segno solare e lunare nell'interpretazione dei tarocchi per una lettura personalizzata. Puoi farli calcolare automaticamente in base alla tua data di nascita – l'ora di nascita è opzionale: senza ora, calcoliamo il segno lunare basandoci sul mezzogiorno del tuo compleanno. Se il risultato è vicino a un confine di segno, te lo segnaliamo. In alternativa, puoi sempre selezionare i tuoi segni manualmente se li conosci già. Opzionalmente, consideriamo anche la fase lunare attuale per intuizioni ancora più profonde.",
+    "Integriamo il tuo segno solare e lunare nell'interpretazione dei tarocchi per una lettura personalizzata. Puoi farli calcolare automaticamente in base alla tua data di nascita; l'ora di nascita è facoltativa: senza l'ora, calcoliamo il segno lunare prendendo come riferimento il mezzogiorno del giorno in cui sei nato. Se il risultato cade vicino al confine tra due segni, te lo segnaliamo. In alternativa, puoi sempre selezionare i tuoi segni a mano, se li conosci già. Se vuoi, teniamo conto anche della fase lunare attuale per spunti ancora più profondi.",
   'pricesPage.faq.trial.q': 'Come funziona la prova di 7 giorni?',
   'pricesPage.faq.trial.a':
-    "Con l'abbonamento di prova, hai accesso completo a tutte le funzionalità premium per 7 giorni a soli 1,99 €. Dopodiché, continua automaticamente come abbonamento mensile a 9,90 €/mese – puoi annullare in qualsiasi momento prima della fine della prova.",
+    "Con la prova hai accesso completo a tutte le funzioni Premium per 7 giorni a soli 1,99 €. Poi prosegue automaticamente come abbonamento mensile a 9,90 €/mese: puoi disdire in qualsiasi momento prima della fine della prova.",
   'pricesPage.faq.trialDetails.q':
     'Cosa succede esattamente dopo il periodo di prova?',
   'pricesPage.faq.trialDetails.a':
-    'Dopo la scadenza dei 7 giorni, il tuo abbonamento di prova si converte automaticamente in un abbonamento mensile regolare (9,90 €/mese). Riceverai un promemoria via email prima della conversione. Se non vuoi continuare, puoi annullare in qualsiasi momento prima della fine della prova nel portale clienti – senza dover dare spiegazioni. Il tuo accesso rimane attivo fino alla fine del periodo pagato.',
+    'Allo scadere dei 7 giorni, la prova diventa automaticamente un normale abbonamento mensile (9,90 €/mese). Prima del passaggio ti mandiamo un promemoria via email. Se non vuoi continuare, puoi disdire in qualsiasi momento prima della fine della prova dal portale clienti, senza dover dare spiegazioni. Il tuo accesso resta attivo fino alla fine del periodo pagato.',
   'pricesPage.faq.data.q': 'I miei dati sono al sicuro?',
   'pricesPage.faq.data.a':
-    'Sì, memorizziamo solo i dati necessari per la funzionalità e non condividiamo nulla con terze parti. Maggiori dettagli nella nostra informativa sulla privacy.',
+    'Sì, conserviamo solo i dati necessari al funzionamento del servizio e non condividiamo nulla con terzi. Trovi maggiori dettagli nella nostra informativa sulla privacy.',
 
   // Prices Page - Guarantee Banner
-  'pricesPage.guarantee.title': 'La Nostra Garanzia',
-  'pricesPage.guarantee.cancelAnytime': 'Annulla quando vuoi',
+  'pricesPage.guarantee.title': 'La nostra garanzia',
+  'pricesPage.guarantee.cancelAnytime': 'Disdici quando vuoi',
   'pricesPage.guarantee.noMinTerm': 'Nessun vincolo minimo',
   'pricesPage.guarantee.securePayment': 'Pagamento sicuro con Stripe',
 
@@ -302,342 +302,342 @@ export const it = {
   'pricesPage.decisionMirror.exclusive': 'Esclusivo per abbonati',
   'pricesPage.decisionMirror.title': 'Lo Specchio delle Decisioni',
   'pricesPage.decisionMirror.description':
-    'Il nostro layout unico di 3 carte per situazioni decisionali. Nessuna risposta – ma chiarezza.',
+    'La nostra stesa esclusiva a 3 carte per quando devi prendere una decisione. Nessuna risposta pronta, ma chiarezza.',
   'pricesPage.decisionMirror.position1':
-    "L'Opportunità – Cosa parla A FAVORE di questo passo?",
+    "L'opportunità – Cosa parla A FAVORE di questo passo?",
   'pricesPage.decisionMirror.position2':
-    'Il Rischio – Cosa potrebbe trattenerti?',
+    'Il rischio – Cosa potrebbe frenarti?',
   'pricesPage.decisionMirror.position3':
-    'Il Nucleo Interiore – Qual è il vero tema?',
+    'Il nucleo interiore – Qual è la vera questione?',
   'pricesPage.decisionMirror.included':
-    'Incluso nella Prova, Mensile e Annuale.',
+    'Incluso nella prova e negli abbonamenti mensile e annuale.',
 
   // FAQ Page
-  'faqPage.title': 'Domande Frequenti',
+  'faqPage.title': 'Domande frequenti',
   'faqPage.description':
-    'Trova risposte alle domande più importanti su 4mytarot.com, letture dei tarocchi e le nostre funzionalità.',
-  'faqPage.badge': 'Aiuto e Supporto',
+    'Trova le risposte alle domande più importanti su 4mytarot.com, sulle letture dei tarocchi e sulle nostre funzioni.',
+  'faqPage.badge': 'Aiuto e assistenza',
   'faqPage.subtitle':
-    'Trova risposte alle domande più importanti su 4mytarot.com, letture dei tarocchi, prezzi e privacy.',
+    'Trova le risposte alle domande più importanti su 4mytarot.com, sulle letture dei tarocchi, sui prezzi e sulla privacy.',
   'faqPage.category.general': 'Generale',
-  'faqPage.category.pricing': 'Prezzi e Abbonamenti',
-  'faqPage.category.features': 'Funzionalità e Caratteristiche',
-  'faqPage.category.privacy': 'Privacy e Sicurezza',
+  'faqPage.category.pricing': 'Prezzi e abbonamenti',
+  'faqPage.category.features': 'Funzioni e caratteristiche',
+  'faqPage.category.privacy': 'Privacy e sicurezza',
   'faqPage.general.what.q': "Cos'è 4mytarot.com?",
   'faqPage.general.what.a':
-    "4mytarot è una piattaforma digitale per l'autoriflessione basata sui tarocchi e l'orientamento personale. Offriamo letture dei tarocchi automatizzate che ti aiutano a ottenere diverse prospettive sulle tue domande – senza promesse esoteriche.",
+    "4mytarot è una piattaforma digitale per l'autoriflessione e l'orientamento personale basata sui tarocchi. Offriamo letture dei tarocchi automatizzate che ti aiutano a guardare le tue domande da prospettive diverse, senza promesse esoteriche.",
   'faqPage.general.how.q': 'Come funziona una lettura dei tarocchi?',
   'faqPage.general.how.a':
-    "Scegli un tema, formuli opzionalmente una domanda e poi ricevi una lettura automatizzata con 3 o 5 carte. Ogni carta viene interpretata nel contesto della tua domanda e ricevi un'analisi riassuntiva.",
+    "Scegli un tema, se vuoi formuli una domanda e poi ricevi una lettura automatizzata con 3 o 5 carte. Ogni carta viene interpretata nel contesto della tua domanda e alla fine ricevi un'analisi riassuntiva.",
   'faqPage.general.accurate.q': 'Le letture sono accurate?',
   'faqPage.general.accurate.a':
-    "I tarocchi servono per l'autoriflessione, non per la previsione. Le carte offrono impulsi simbolici che possono aiutarti a riflettere sulla tua situazione. La vera intuizione viene dalla tua interpretazione personale.",
+    "I tarocchi servono all'autoriflessione, non a fare previsioni. Le carte offrono spunti simbolici che possono aiutarti a riflettere sulla tua situazione. La vera comprensione nasce dalla tua interpretazione personale.",
   'faqPage.pricing.refund.q': "C'è una politica di rimborso?",
   'faqPage.pricing.refund.a':
-    "Gli acquisti singoli non sono rimborsabili dopo l'utilizzo. Per gli abbonamenti, puoi annullare in qualsiasi momento prima della fine del periodo corrente per evitare pagamenti futuri.",
+    "Gli acquisti singoli non sono rimborsabili dopo l'utilizzo. Gli abbonamenti puoi disdirli in qualsiasi momento prima della fine del periodo in corso, così non ci saranno addebiti futuri.",
   'faqPage.features.layouts.q':
     'Qual è la differenza tra letture a 3 e 5 carte?',
   'faqPage.features.layouts.a':
-    "La versione gratuita offre 3 carte con analisi di base. Le letture premium usano 5 carte (Croce dell'Amore, Croce Celtica) e includono prospettive temporali aggiuntive, raccomandazioni d'azione ed esportazione PDF.",
+    "La versione gratuita offre 3 carte con un'analisi di base. Le letture Premium usano 5 carte (Croce dell'Amore, Croce Celtica) e includono una prospettiva temporale, consigli pratici e l'esportazione in PDF.",
   'faqPage.features.pdf.q': 'Posso salvare o stampare la mia lettura?',
   'faqPage.features.pdf.a':
-    'Con un acquisto premium o un abbonamento, puoi scaricare e salvare la tua lettura come PDF. Gli abbonati hanno anche accesso alla loro cronologia delle letture salvate.',
+    'Con un acquisto Premium o un abbonamento puoi scaricare e salvare la tua lettura in PDF. Gli abbonati hanno anche accesso alla cronologia delle letture salvate.',
   'faqPage.features.save.q': 'Le mie letture vengono salvate?',
   'faqPage.features.save.a':
-    'Solo se hai effettuato l\'accesso e hai un abbonamento attivo, le tue letture vengono automaticamente salvate nel tuo account. Puoi accedervi in qualsiasi momento in "Le Mie Letture".',
+    'Se hai effettuato l\'accesso e hai un abbonamento attivo, le tue letture vengono salvate automaticamente nel tuo account. Le ritrovi in qualsiasi momento in "Le mie letture".',
   'faqPage.privacy.anonymous.q': 'Posso usare la piattaforma in modo anonimo?',
   'faqPage.privacy.anonymous.a':
-    'Sì, non è richiesta la registrazione per la lettura breve gratuita. Per le funzionalità premium e la cronologia salvata, è necessario un account.',
+    'Sì, per la lettura breve gratuita non serve registrarsi. Per le funzioni Premium e la cronologia salvata è necessario un account.',
   'faqPage.privacy.delete.q':
     'Come posso eliminare il mio account e i miei dati?',
   'faqPage.privacy.delete.a':
-    'Puoi eliminare il tuo account in qualsiasi momento nelle impostazioni del profilo. Questo eliminerà permanentemente tutti i tuoi dati personali e la cronologia delle letture.',
+    'Puoi eliminare il tuo account in qualsiasi momento dalle impostazioni del profilo. In questo modo verranno cancellati definitivamente tutti i tuoi dati personali e la cronologia delle letture.',
   // Astrology & Tarot FAQ Category
-  'faqPage.category.astroTarot': 'Astrologia e Interpretazione dei Tarocchi',
+  'faqPage.category.astroTarot': 'Astrologia e interpretazione dei tarocchi',
   'faqPage.astro.sunMoon.q':
     'Qual è la differenza tra segno solare e segno lunare?',
   'faqPage.astro.sunMoon.a':
-    "Il segno solare (segno zodiacale classico) rappresenta la tua identità centrale e personalità cosciente. Il segno lunare rappresenta la tua natura emotiva, intuizione e bisogni subconsci. Insieme creano un'immagine più completa.",
+    "Il segno solare (il classico segno zodiacale) rappresenta la tua identità profonda e la tua personalità consapevole. Il segno lunare rappresenta la tua natura emotiva, l'intuizione e i bisogni inconsci. Insieme danno un quadro più completo.",
   'faqPage.astro.elements.q':
     'Cosa significano i quattro elementi in astrologia?',
   'faqPage.astro.elements.a':
-    "I dodici segni zodiacali sono assegnati a quattro elementi: il Fuoco (Ariete, Leone, Sagittario) rappresenta energia e azione, la Terra (Toro, Vergine, Capricorno) stabilità, l'Aria (Gemelli, Bilancia, Acquario) intelletto, e l'Acqua (Cancro, Scorpione, Pesci) emozioni.",
+    "I dodici segni zodiacali sono suddivisi in quattro elementi: il Fuoco (Ariete, Leone, Sagittario) rappresenta energia e azione, la Terra (Toro, Vergine, Capricorno) la stabilità, l'Aria (Gemelli, Bilancia, Acquario) l'intelletto e l'Acqua (Cancro, Scorpione, Pesci) le emozioni.",
   'faqPage.astro.tarotAstro.q': 'Come sono collegati tarocchi e astrologia?',
   'faqPage.astro.tarotAstro.a':
-    "I tarocchi e l'astrologia sono entrambi sistemi simbolici per l'autoriflessione. Su 4mytarot.com, usiamo opzionalmente il tuo segno zodiacale come impulso supplementare per personalizzare l'interpretazione delle carte e offrire livelli aggiuntivi di riflessione.",
+    "I tarocchi e l'astrologia sono entrambi sistemi simbolici per l'autoriflessione. Su 4mytarot.com, se lo desideri, usiamo il tuo segno zodiacale come spunto in più per personalizzare l'interpretazione delle carte e aggiungere altri livelli di riflessione.",
   'faqPage.astro.majorArcana.q': 'Cosa sono gli Arcani Maggiori nei tarocchi?',
   'faqPage.astro.majorArcana.a':
-    'Gli Arcani Maggiori consistono di 22 carte (Il Matto fino a Il Mondo) che rappresentano temi di vita significativi e lezioni spirituali. Gli Arcani Minori (56 carte) si riferiscono più a situazioni ed eventi quotidiani.',
+    'Gli Arcani Maggiori sono 22 carte (da Il Matto a Il Mondo) che rappresentano i grandi temi della vita e le lezioni spirituali. Gli Arcani Minori (56 carte) riguardano piuttosto situazioni ed eventi quotidiani.',
   'faqPage.astro.reversed.q': 'Cosa significa una carta rovesciata?',
   'faqPage.astro.reversed.a':
-    'Le carte rovesciate spesso indicano energie bloccate, temi interiorizzati o una forma indebolita del significato dritto. Ti invitano a riflettere più profondamente su ciò che potrebbe non essere ancora in equilibrio dentro di te.',
+    'Le carte rovesciate indicano spesso energie bloccate, temi vissuti interiormente o una forma attenuata del significato dritto. Ti invitano a riflettere più a fondo su ciò che dentro di te potrebbe non essere ancora in equilibrio.',
   'faqPage.astro.prediction.q': 'I tarocchi possono predire il futuro?',
   'faqPage.astro.prediction.a':
-    'No, i tarocchi non sono uno strumento di divinazione. Le carte mostrano schemi, tendenze e impulsi di riflessione basati sulla tua situazione attuale. Modelli il tuo futuro attraverso le tue decisioni.',
+    'No, i tarocchi non sono uno strumento di divinazione. Le carte mostrano schemi, tendenze e spunti di riflessione a partire dalla tua situazione attuale. Il tuo futuro lo costruisci tu, con le tue decisioni.',
   'faqPage.stillQuestions': 'Hai ancora domande?',
   'faqPage.contactUs':
-    'Se non hai trovato la tua risposta, non esitare a contattarci.',
+    'Se non hai trovato la risposta che cercavi, non esitare a contattarci.',
   'faqPage.contactButton': 'Contattaci',
-  'faqPage.tryFree': 'Inizia Lettura Gratuita',
+  'faqPage.tryFree': 'Inizia la lettura gratuita',
   'nav.faq': 'FAQ',
 
   // Features
-  'feature.3card': 'Lettura 3 Carte',
-  'feature.5card': 'Lettura 5 Carte',
-  'feature.3and5card': 'Letture 3 e 5 Carte',
-  'feature.shortSummary': 'Riassunto Tarocchi Abbreviato',
-  'feature.fullAnalysis': 'Analisi Completa dei Tarocchi',
-  'feature.extendedAnalysis': 'Analisi Estesa dei Tarocchi',
-  'feature.basicImpulse': 'Intuizione Base',
-  'feature.zodiac': 'Integrazione Zodiaco e Luna',
-  'feature.fullAstro': 'Integrazione Astrologica Completa',
-  'feature.astroSynergy': 'Analisi Sinergia Astrale',
-  'feature.personalImpulse': 'Intuizione Personale Finale',
-  'feature.pdf': 'Download PDF',
-  'feature.timeframe': 'Prospettiva Temporale (3 mesi)',
-  'feature.recommendations': "Raccomandazioni d'Azione",
-  'feature.unlimited': 'Letture Illimitate',
-  'feature.allPremium': 'Tutte le Funzionalità Premium',
+  'feature.3card': 'Lettura a 3 carte',
+  'feature.5card': 'Lettura a 5 carte',
+  'feature.3and5card': 'Letture a 3 e 5 carte',
+  'feature.shortSummary': 'Sintesi breve dei tarocchi',
+  'feature.fullAnalysis': 'Analisi completa dei tarocchi',
+  'feature.extendedAnalysis': 'Analisi approfondita dei tarocchi',
+  'feature.basicImpulse': 'Spunto di base',
+  'feature.zodiac': 'Integrazione di segno zodiacale e Luna',
+  'feature.fullAstro': 'Integrazione astrologica completa',
+  'feature.astroSynergy': 'Analisi della sinergia astrale',
+  'feature.personalImpulse': 'Spunto personale finale',
+  'feature.pdf': 'Scarica in PDF',
+  'feature.timeframe': 'Prospettiva temporale (3 mesi)',
+  'feature.recommendations': 'Consigli pratici',
+  'feature.unlimited': 'Letture illimitate',
+  'feature.allPremium': 'Tutte le funzioni Premium',
   'feature.decisionMirror': 'Specchio delle Decisioni (esclusivo)',
-  'feature.personalized': 'Intuizioni Personalizzate',
+  'feature.personalized': 'Spunti personalizzati',
 
   // Dashboard - Decision Mirror Promo
   'dashboard.decisionMirror.title': 'Specchio delle Decisioni',
   'dashboard.decisionMirror.subtitle':
     'Analisi strutturata per decisioni importanti',
   'dashboard.decisionMirror.description':
-    'Nessuna risposta sì/no – ma prospettive profonde su opportunità, rischio e blocchi interiori.',
+    'Nessuna risposta sì o no, ma prospettive profonde su opportunità, rischi e blocchi interiori.',
   'dashboard.decisionMirror.chance': 'Opportunità',
   'dashboard.decisionMirror.chanceDesc':
     'Cosa parla a favore di questa decisione?',
   'dashboard.decisionMirror.risk': 'Rischio',
   'dashboard.decisionMirror.riskDesc': 'Cosa potrebbe parlare contro?',
-  'dashboard.decisionMirror.blockade': 'Il Nucleo Interiore',
-  'dashboard.decisionMirror.blockadeDesc': 'Qual è il vero tema?',
+  'dashboard.decisionMirror.blockade': 'Il nucleo interiore',
+  'dashboard.decisionMirror.blockadeDesc': 'Qual è la vera questione?',
   'dashboard.decisionMirror.exampleQuestions': 'Domande di esempio:',
   'dashboard.decisionMirror.example1': 'Dovrei restare o andare?',
   'dashboard.decisionMirror.example2': 'Dovrei cambiare lavoro?',
   'dashboard.decisionMirror.example3':
-    'Dovrei lasciar andare questa connessione?',
+    'Dovrei chiudere questa relazione?',
   'dashboard.decisionMirror.startNow': 'Inizia ora',
-  'dashboard.decisionMirror.unlock': 'Sblocca abbonamento',
+  'dashboard.decisionMirror.unlock': 'Sblocca con l’abbonamento',
   'dashboard.decisionMirror.exclusive': 'Esclusivo',
-  'dashboard.decisionMirror.subscriptionOnly': 'Solo abbonamento',
-  'feature.savedHistory': 'Cronologia Salvata',
-  'feature.weeklyReport': 'Report Energetico Settimanale',
-  'feature.cancelAnytime': 'Annulla in Qualsiasi Momento',
-  'feature.yearlySavings': 'Oltre il 35% di risparmio vs. mensile',
-  'feature.noAstro': 'Senza Supplemento Astrologico',
-  'feature.noAstroSynergy': 'Senza Analisi Sinergia Astrale',
-  'feature.noPersonalImpulse': 'Senza Intuizione Personale Finale',
+  'dashboard.decisionMirror.subscriptionOnly': 'Solo con abbonamento',
+  'feature.savedHistory': 'Cronologia salvata',
+  'feature.weeklyReport': 'Report energetico settimanale',
+  'feature.cancelAnytime': 'Disdici in qualsiasi momento',
+  'feature.yearlySavings': 'Risparmi oltre il 35% rispetto al mensile',
+  'feature.noAstro': 'Senza supplemento astrologico',
+  'feature.noAstroSynergy': 'Senza analisi della sinergia astrale',
+  'feature.noPersonalImpulse': 'Senza spunto personale finale',
 
   // Cookie Banner
-  'cookies.title': 'Impostazioni Cookie',
+  'cookies.title': 'Impostazioni cookie',
   'cookies.subtitle': 'Rispettiamo la tua privacy',
   'cookies.description':
-    'Utilizziamo i cookie per offrirti la migliore esperienza possibile sul nostro sito web. Alcuni cookie sono necessari per il funzionamento del sito, mentre altri ci aiutano a migliorare il sito e mostrarti contenuti personalizzati.',
-  'cookies.customize': 'Personalizza Impostazioni Cookie',
-  'cookies.essential': 'Cookie Essenziali',
+    'Utilizziamo i cookie per offrirti la migliore esperienza possibile sul nostro sito. Alcuni cookie sono necessari al funzionamento del sito, altri ci aiutano a migliorarlo e a mostrarti contenuti personalizzati.',
+  'cookies.customize': 'Personalizza le impostazioni dei cookie',
+  'cookies.essential': 'Cookie essenziali',
   'cookies.essentialDesc':
-    'Questi cookie sono necessari per le funzioni base del sito web e non possono essere disattivati.',
-  'cookies.analytics': 'Cookie di Analisi',
+    'Questi cookie sono necessari per le funzioni di base del sito e non possono essere disattivati.',
+  'cookies.analytics': 'Cookie di analisi',
   'cookies.analyticsDesc':
-    'Questi cookie ci aiutano a capire come i visitatori utilizzano il nostro sito web in modo da poterlo migliorare.',
-  'cookies.marketing': 'Cookie di Marketing',
+    'Questi cookie ci aiutano a capire come i visitatori usano il nostro sito, così da poterlo migliorare.',
+  'cookies.marketing': 'Cookie di marketing',
   'cookies.marketingDesc':
-    'Questi cookie vengono utilizzati per mostrare pubblicità rilevante per te.',
+    'Questi cookie servono a mostrarti pubblicità in linea con i tuoi interessi.',
   'cookies.moreInfo': 'Per maggiori informazioni, consulta la nostra',
-  'cookies.privacyLink': 'Informativa sulla Privacy',
-  'cookies.rejectAll': 'Solo Essenziali',
-  'cookies.saveSelection': 'Salva Selezione',
-  'cookies.acceptAll': 'Accetta Tutti',
-  'cookies.settings': 'Impostazioni Cookie',
+  'cookies.privacyLink': 'Informativa sulla privacy',
+  'cookies.rejectAll': 'Solo essenziali',
+  'cookies.saveSelection': 'Salva le preferenze',
+  'cookies.acceptAll': 'Accetta tutti',
+  'cookies.settings': 'Impostazioni cookie',
 
   // About Page
-  'about.title': 'Chi Siamo',
+  'about.title': 'Chi siamo',
   'about.subtitle':
-    'Una piattaforma digitale per orientamento personale e riflessione',
+    'Una piattaforma digitale per l’orientamento personale e la riflessione',
 
   // Platform Profile Section (E-E-A-T)
-  'about.platformProfile.title': 'Profilo della Piattaforma',
+  'about.platformProfile.title': 'Profilo della piattaforma',
   'about.platformProfile.p1':
-    "4mytarot.com è una piattaforma digitale per l'auto-riflessione basata sui tarocchi e impulsi contestualizzati astrologicamente.",
+    "4mytarot.com è una piattaforma digitale per l'autoriflessione basata sui tarocchi, con spunti inseriti nel contesto astrologico.",
   'about.platformProfile.p2':
     "I contenuti vengono generati automaticamente e servono esclusivamente per l'orientamento personale, l'ispirazione e la riflessione. Non si tratta di consulenza medica, psicologica o legale.",
   'about.platformProfile.p3':
     'Le carte dei tarocchi vengono utilizzate come strumento simbolico per aprire nuove prospettive sulle questioni personali.',
   'about.platformProfile.p4':
-    'I dati astrologici come i segni solari e lunari vengono calcolati astronomicamente o, se necessario, approssimati ragionevolmente.',
+    'I dati astrologici come il segno solare e quello lunare vengono calcolati su base astronomica o, se necessario, stimati con un’approssimazione ragionevole.',
   'about.platformProfile.p5':
-    '4mytarot.com si rivolge a persone che desiderano affrontare le questioni della vita in modo anonimo, senza impegno e digitale.',
+    '4mytarot.com si rivolge a chi desidera riflettere sulle questioni della vita in modo digitale, anonimo e senza impegno.',
 
-  'about.vision.title': 'La Nostra Visione',
+  'about.vision.title': 'La nostra visione',
   'about.vision.p1':
     "4mytarot.com offre un approccio moderno e rispettoso ai sistemi di orientamento simbolico. Crediamo che i tarocchi e l'astrologia possano essere strumenti preziosi per l'autoriflessione – senza esagerazioni esoteriche o promesse sul futuro.",
   'about.vision.p2':
-    'La nostra piattaforma opera in modo completamente automatizzato. Non ci sono consulenti umani – invece, utilizziamo algoritmi sviluppati con cura per fornirti intuizioni personali per le tue domande.',
-  'about.offer.title': 'Cosa Offriamo',
-  'about.offer.tarot.title': 'Riflessione Basata sui Tarocchi',
+    'La nostra piattaforma funziona in modo completamente automatizzato. Non ci sono consulenti in carne e ossa: utilizziamo invece algoritmi sviluppati con cura per offrirti spunti personali sulle tue domande.',
+  'about.offer.title': 'Cosa offriamo',
+  'about.offer.tarot.title': 'Riflessione con i tarocchi',
   'about.offer.tarot.description':
-    "Le 78 carte dei tarocchi servono come specchi per i tuoi pensieri e sentimenti. Ogni carta porta significati simbolici che possono ispirare l'autoriflessione.",
-  'about.offer.astro.title': 'Intuizioni Astrologiche',
+    "Le 78 carte dei tarocchi fanno da specchio ai tuoi pensieri e sentimenti. Ogni carta ha significati simbolici che possono stimolare l'autoriflessione.",
+  'about.offer.astro.title': 'Spunti astrologici',
   'about.offer.astro.description':
-    'Opzionalmente, integriamo la tua lettura con intuizioni basate sul tuo segno zodiacale. Queste servono per la personalizzazione – non per la previsione.',
-  'about.offer.privacy.title': 'Anonimato e Discrezione',
+    'Se lo desideri, arricchiamo la tua lettura con spunti basati sul tuo segno zodiacale. Servono a personalizzarla, non a fare previsioni.',
+  'about.offer.privacy.title': 'Anonimato e discrezione',
   'about.offer.privacy.description':
-    'Nessuna registrazione richiesta. Le tue domande e pensieri rimangono privati. Rispettiamo il tuo anonimato.',
-  'about.notTitle': 'Cosa Non Siamo',
-  'about.notIntro': '4mytarot.com non è un sostituto di:',
+    'Non serve registrarsi. Le tue domande e i tuoi pensieri restano privati. Rispettiamo il tuo anonimato.',
+  'about.notTitle': 'Cosa non siamo',
+  'about.notIntro': '4mytarot.com non sostituisce:',
   'about.not.medical': 'Consulenza medica o psicologica',
-  'about.not.legal': 'Consulenza legale o raccomandazioni finanziarie',
-  'about.not.therapy': 'Trattamento terapeutico',
-  'about.not.fortune': 'Predizioni del futuro o cartomanzia',
+  'about.not.legal': 'Consulenza legale o finanziaria',
+  'about.not.therapy': 'Una terapia',
+  'about.not.fortune': 'Previsioni sul futuro o cartomanzia',
   'about.notConclusion':
-    'I nostri contenuti sono esclusivamente per riflessione personale e orientamento. Per domande serie sulla vita, consulta sempre professionisti qualificati.',
-  'about.philosophy.title': 'La Nostra Filosofia',
+    'I nostri contenuti servono esclusivamente alla riflessione personale e all’orientamento. Per le questioni importanti della vita rivolgiti sempre a professionisti qualificati.',
+  'about.philosophy.title': 'La nostra filosofia',
   'about.philosophy.p1':
     "Crediamo che i sistemi simbolici come i tarocchi possano dare un prezioso contributo all'autoriflessione – quando vengono utilizzati con rispetto e senza manipolazione.",
   'about.philosophy.p2':
-    'Ogni interpretazione che ricevi da noi è un impulso per la riflessione. Il vero lavoro – comprendere la tua situazione e prendere decisioni – spetta a te.',
+    'Ogni interpretazione che ricevi da noi è uno spunto di riflessione. Il vero lavoro, cioè comprendere la tua situazione e prendere decisioni, spetta a te.',
 
   // Author Profile
-  'about.author.title': 'La Persona Dietro 4mytarot.com',
-  'about.author.role': 'Fondatrice & Appassionata di Tarocchi',
+  'about.author.title': 'La persona dietro 4mytarot.com',
+  'about.author.role': 'Fondatrice e appassionata di tarocchi',
   'about.author.bio':
-    "AT unisce anni di passione per i tarocchi e l'astrologia con un approccio moderno e riflessivo. Il suo obiettivo: rendere accessibili i sistemi simbolici – senza bagaglio esoterico, ma con profondità e rispetto per la tradizione.",
-  'about.author.astroTitle': 'Background Astrologico',
+    "AT unisce anni di passione per i tarocchi e l'astrologia a un approccio moderno e riflessivo. Il suo obiettivo: rendere accessibili i sistemi simbolici, senza zavorra esoterica ma con profondità e rispetto per la tradizione.",
+  'about.author.astroTitle': 'Formazione astrologica',
   'about.author.astroStudy': 'Studi di astrologia occidentale',
   'about.author.moonStudy': 'Fasi lunari e cicli',
-  'about.author.tarotExperience': '10+ anni di pratica con i tarocchi',
+  'about.author.tarotExperience': 'Oltre 10 anni di pratica con i tarocchi',
   'about.author.intuition': 'Interpretazione intuitiva delle carte',
   'about.author.quote':
-    'I tarocchi non mostrano un futuro fisso – rivelano possibilità e invitano alla riflessione.',
+    'I tarocchi non mostrano un futuro già scritto: rivelano possibilità e invitano alla riflessione.',
 
   // Contact Page
-  'contact.title': 'Contatto',
-  'contact.subtitle': 'Hai domande o commenti? Siamo felici di aiutarti.',
-  'contact.notice.title': 'Avviso Importante',
+  'contact.title': 'Contatti',
+  'contact.subtitle': 'Hai domande o osservazioni? Saremo felici di aiutarti.',
+  'contact.notice.title': 'Avviso importante',
   'contact.notice.text':
-    'Non offriamo consulenza personale. Per domande tecniche, feedback o questioni relative alla piattaforma, utilizza questo modulo.',
+    'Non offriamo consulenze personali. Per domande tecniche, feedback o questioni relative alla piattaforma, usa questo modulo.',
   'contact.form.name': 'Nome',
-  'contact.form.namePlaceholder': 'Il Tuo Nome',
+  'contact.form.namePlaceholder': 'Il tuo nome',
   'contact.form.email': 'Email',
   'contact.form.emailPlaceholder': 'tua@email.com',
   'contact.form.subject': 'Oggetto',
   'contact.form.subjectPlaceholder': 'Di cosa si tratta?',
   'contact.form.message': 'Messaggio',
   'contact.form.messagePlaceholder': 'Il tuo messaggio...',
-  'contact.form.submit': 'Invia Messaggio',
-  'contact.form.submitting': 'Invio...',
+  'contact.form.submit': 'Invia messaggio',
+  'contact.form.submitting': 'Invio in corso...',
   'contact.form.privacy':
     'Inviando, accetti il trattamento dei tuoi dati secondo la nostra',
-  'contact.form.privacyLink': 'Informativa sulla Privacy',
+  'contact.form.privacyLink': 'Informativa sulla privacy',
   'contact.form.privacySuffix': '.',
   'contact.success.title': 'Grazie!',
   'contact.success.text':
-    'Il tuo messaggio è stato inviato con successo. Ti ricontatteremo.',
-  'contact.toast.title': 'Messaggio Inviato',
+    'Il tuo messaggio è stato inviato. Ti risponderemo presto.',
+  'contact.toast.title': 'Messaggio inviato',
   'contact.toast.description': 'Ti ricontatteremo il prima possibile.',
 
   // Guide Page
   'guide.title': 'Guida',
   'guide.subtitle':
     'Conoscenze e approfondimenti su tarocchi, astrologia e autoriflessione',
-  'guide.featured': 'In Evidenza',
-  'guide.readTime': 'min. di lettura',
-  'guide.readMore': 'Leggi di Più',
-  'guide.allArticles': 'Tutti gli Articoli',
-  'guide.cta.title': 'Pronto a Provarlo?',
+  'guide.featured': 'In evidenza',
+  'guide.readTime': 'min di lettura',
+  'guide.readMore': 'Leggi di più',
+  'guide.allArticles': 'Tutti gli articoli',
+  'guide.cta.title': 'Vuoi provare?',
   'guide.cta.subtitle': 'Inizia ora la tua prima lettura gratuita',
-  'guide.cta.button': 'Inizia Ora',
-  'guide.featured.title': 'Cosa Sono i Tarocchi?',
+  'guide.cta.button': 'Inizia ora',
+  'guide.featured.title': 'Cosa sono i tarocchi?',
   'guide.featured.excerpt':
-    "I tarocchi sono un sistema di 78 carte usato da secoli per l'autoriflessione e la meditazione. Ogni carta porta immagini e significati simbolici che possono servire come specchio dei nostri pensieri e sentimenti interiori. In questo articolo imparerai le basi.",
-  'guide.article.tarot.title': 'Cosa Sono i Tarocchi?',
+    "I tarocchi sono un mazzo di 78 carte usato da secoli per l'autoriflessione e la meditazione. Ogni carta contiene immagini e significati simbolici che possono fare da specchio ai nostri pensieri e sentimenti più intimi. In questo articolo scoprirai le basi.",
+  'guide.article.tarot.title': 'Cosa sono i tarocchi?',
   'guide.article.tarot.excerpt':
     "Un'introduzione al mondo delle carte dei tarocchi e al loro significato simbolico per l'autoriflessione e l'orientamento personale.",
   'guide.article.tarot.category': 'Fondamenti',
-  'guide.article.decision.title': 'I Tarocchi come Strumento Decisionale',
+  'guide.article.decision.title': 'I tarocchi come aiuto nelle decisioni',
   'guide.article.decision.excerpt':
-    'Come le carte dei tarocchi possono aiutare a ottenere diverse prospettive su una decisione – senza previsioni.',
+    'Come le carte dei tarocchi possono aiutarti a guardare una decisione da prospettive diverse, senza previsioni.',
   'guide.article.decision.category': 'Pratica',
-  'guide.article.astrology.title': "Cosa Può Fare l'Astrologia – e Cosa No?",
+  'guide.article.astrology.title': "Cosa può fare l'astrologia, e cosa no?",
   'guide.article.astrology.excerpt':
     'Uno sguardo onesto alle possibilità e ai limiti dei sistemi astrologici come strumenti di autoconoscenza.',
   'guide.article.astrology.category': 'Conoscenza',
-  'guide.article.symbols.title': 'Perché i Sistemi Simbolici Creano Chiarezza',
+  'guide.article.symbols.title': 'Perché i sistemi simbolici aiutano a fare chiarezza',
   'guide.article.symbols.excerpt':
-    'La psicologia dietro tarocchi e astrologia: Come i simboli stimolano il nostro pensiero e aprono nuove prospettive.',
+    'La psicologia dietro tarocchi e astrologia: come i simboli stimolano il nostro pensiero e aprono nuove prospettive.',
   'guide.article.symbols.category': 'Psicologia',
-  'guide.article.tips.title': 'Consigli per la Tua Prima Lettura',
+  'guide.article.tips.title': 'Consigli per la tua prima lettura',
   'guide.article.tips.excerpt':
-    'Consigli pratici su come ottenere il massimo dalla tua lettura dei tarocchi e utilizzare gli impulsi in modo significativo.',
+    'Consigli pratici per ottenere il massimo dalla tua lettura dei tarocchi e mettere a frutto gli spunti che ricevi.',
   'guide.article.tips.category': 'Pratica',
-  'guide.article.zodiac.title': 'Comprendere i Dodici Segni Zodiacali',
+  'guide.article.zodiac.title': 'Capire i dodici segni zodiacali',
   'guide.article.zodiac.excerpt':
     'Una panoramica delle caratteristiche dei segni zodiacali e del loro ruolo nella tradizione astrologica.',
   'guide.article.zodiac.category': 'Fondamenti',
-  'guide.backToGuide': 'Torna alla Guida',
+  'guide.backToGuide': 'Torna alla guida',
 
   // Article Content - Cosa Sono i Tarocchi?
   'guide.article.tarot.content.intro':
-    "I tarocchi sono un sistema di 78 carte che esiste dal XV secolo. Originariamente creato come gioco di carte in Italia, si è evoluto in uno degli strumenti più conosciuti per l'autoriflessione e l'interpretazione simbolica.",
+    "I tarocchi sono un mazzo di 78 carte che esiste dal XV secolo. Nati in Italia come gioco di carte, sono diventati uno degli strumenti più conosciuti per l'autoriflessione e l'interpretazione simbolica.",
   'guide.article.tarot.content.history':
-    "La storia dei tarocchi risale a secoli fa. I primi mazzi di tarocchi documentati provengono dall'Italia settentrionale del XV secolo. Fu solo nel XVIII secolo che gli occultisti iniziarono ad attribuire significati simbolici più profondi alle carte. Oggi, i tarocchi sono usati in tutto il mondo come strumento di autoriflessione.",
+    "La storia dei tarocchi risale a secoli fa. I primi mazzi di tarocchi documentati provengono dall'Italia settentrionale del XV secolo. Solo nel XVIII secolo gli occultisti iniziarono ad attribuire alle carte significati simbolici più profondi. Oggi i tarocchi sono usati in tutto il mondo come strumento di autoriflessione.",
   'guide.article.tarot.content.structure':
-    'Un mazzo di tarocchi classico è composto da 78 carte: 22 carte degli Arcani Maggiori, che rappresentano temi di vita significativi, e 56 carte degli Arcani Minori, che riflettono situazioni quotidiane. Gli Arcani Minori sono divisi in quattro semi: Bastoni (Fuoco), Coppe (Acqua), Spade (Aria) e Denari (Terra).',
+    'Un mazzo di tarocchi classico è composto da 78 carte: 22 Arcani Maggiori, che rappresentano i grandi temi della vita, e 56 Arcani Minori, che riflettono situazioni quotidiane. Gli Arcani Minori sono divisi in quattro semi: Bastoni (Fuoco), Coppe (Acqua), Spade (Aria) e Denari (Terra).',
   'guide.article.tarot.content.usage':
-    'Su 4mytarot.com, usiamo i tarocchi come specchio per i tuoi pensieri e sentimenti. Le carte offrono immagini simboliche che incoraggiano la riflessione, senza fare previsioni sul futuro. Ogni lettura è un invito a vedere la tua situazione attuale da nuove prospettive.',
+    'Su 4mytarot.com usiamo i tarocchi come specchio dei tuoi pensieri e sentimenti. Le carte offrono immagini simboliche che incoraggiano la riflessione, senza fare previsioni sul futuro. Ogni lettura è un invito a vedere la tua situazione attuale da nuove prospettive.',
   'guide.article.tarot.content.conclusion':
-    'I tarocchi non sono magia né divinazione, ma uno strumento per la scoperta di sé. I simboli sulle carte parlano al nostro subconscio e possono aiutare a portare alla luce pensieri e sentimenti nascosti. Usalo come impulso per il tuo sviluppo personale.',
+    'I tarocchi non sono magia né divinazione, ma uno strumento per scoprire se stessi. I simboli delle carte parlano al nostro inconscio e possono aiutare a portare alla luce pensieri e sentimenti nascosti. Usali come spunto per la tua crescita personale.',
 
   // Article Content - I Tarocchi come Strumento Decisionale
   'guide.article.decision.content.intro':
-    'Stai affrontando una decisione importante e non sai cosa fare? I tarocchi possono aiutarti a illuminare diverse prospettive, non dicendoti cosa fare, ma aprendo nuovi punti di vista.',
+    'Hai davanti una decisione importante e non sai cosa fare? I tarocchi possono aiutarti a far luce su prospettive diverse: non ti dicono cosa fare, ma aprono nuovi punti di vista.',
   'guide.article.decision.content.howItWorks':
-    'In una lettura di tarocchi per prendere decisioni, l\'obiettivo non è ottenere la risposta "giusta". Invece, le carte agiscono come catalizzatore per i tuoi pensieri. I simboli e le immagini possono risvegliare associazioni e attirare la tua attenzione su aspetti che potresti aver trascurato.',
+    'In una lettura dei tarocchi su una decisione, l\'obiettivo non è ottenere la risposta "giusta". Le carte fanno piuttosto da catalizzatore per i tuoi pensieri. I simboli e le immagini possono risvegliare associazioni e attirare la tua attenzione su aspetti che potresti aver trascurato.',
   'guide.article.decision.content.perspectives':
-    'Una classica lettura a tre carte può illuminare diversi aspetti di una decisione: Cosa parla a favore? Cosa parla contro? Cosa dovresti considerare? Le carte non ti danno risposte, ma fanno le domande giuste.',
+    'Una classica stesa a tre carte può far luce su diversi aspetti di una decisione: cosa parla a favore? Cosa parla contro? Di cosa dovresti tenere conto? Le carte non ti danno risposte, ma ti pongono le domande giuste.',
   'guide.article.decision.content.limitations':
-    "Importante: I tarocchi non sostituiscono l'analisi razionale o la consulenza professionale. Per decisioni di vita importanti, che siano professionali, finanziarie o legate alla salute, dovresti sempre consultare professionisti qualificati. I tarocchi sono uno strumento complementare per l'autoriflessione, non una macchina per prendere decisioni.",
+    "Importante: i tarocchi non sostituiscono l'analisi razionale né la consulenza professionale. Per le decisioni importanti, che siano professionali, finanziarie o legate alla salute, rivolgiti sempre a professionisti qualificati. I tarocchi sono uno strumento complementare per l'autoriflessione, non una macchina per prendere decisioni.",
   'guide.article.decision.content.conclusion':
-    'Usa i tarocchi come uno dei tanti elementi del tuo processo decisionale. Le carte possono aiutare ad attivare la tua intuizione e portare alla coscienza preoccupazioni o desideri nascosti. La decisione finale è sempre tua.',
+    'Usa i tarocchi come uno dei tanti elementi del tuo processo decisionale. Le carte possono aiutarti ad ascoltare la tua intuizione e a rendere consapevoli preoccupazioni o desideri nascosti. La decisione finale spetta sempre a te.',
 
   // Article Content - L'Astrologia e i Suoi Limiti
   'guide.article.astrology.content.intro':
-    "L'astrologia affascina le persone da millenni. Ma cosa può realmente realizzare e dove sono i suoi limiti? Uno sguardo onesto a un sistema spesso frainteso.",
+    "L'astrologia affascina le persone da millenni. Ma cosa può fare davvero e quali sono i suoi limiti? Uno sguardo onesto a un sistema spesso frainteso.",
   'guide.article.astrology.content.canDo':
     "L'astrologia può servire come linguaggio per tipi di personalità e fasi della vita. Offre un vocabolario per parlare di caratteristiche umane, sfide e potenziali. Molte persone trovano ispirazione per l'autoriflessione nelle descrizioni astrologiche.",
   'guide.article.astrology.content.cannotDo':
-    "Cosa non può fare l'astrologia: Non può prevedere eventi specifici, determinare con precisione le personalità o fare affermazioni scientificamente fondate sulla tua vita. La posizione delle stelle al momento della tua nascita non ha un'influenza dimostrata sul tuo destino.",
+    "Cosa non può fare l'astrologia: non può prevedere eventi specifici, determinare con precisione le personalità o fare affermazioni scientificamente fondate sulla tua vita. La posizione delle stelle al momento della tua nascita non ha un'influenza dimostrata sul tuo destino.",
   'guide.article.astrology.content.balance':
-    'Su 4mytarot.com, usiamo elementi astrologici come impulsi complementari, senza pretese esagerate. Il tuo segno zodiacale può servire come ispirazione, ma non definisce chi sei o cosa ti aspetta. Sei sempre più del tuo oroscopo.',
+    'Su 4mytarot.com usiamo elementi astrologici come spunti complementari, senza pretese esagerate. Il tuo segno zodiacale può servire come ispirazione, ma non definisce chi sei o cosa ti aspetta. Sei sempre più del tuo oroscopo.',
   'guide.article.astrology.content.conclusion':
-    "Goditi l'astrologia come fenomeno culturale e fonte di ispirazione, ma mantieni una mente critica. Le stelle possono essere affascinanti, ma sei tu a plasmare la tua vita, indipendentemente dalle costellazioni cosmiche.",
+    "Goditi l'astrologia come fenomeno culturale e fonte di ispirazione, ma mantieni una mente critica. Le stelle possono essere affascinanti, ma sei tu a plasmare la tua vita, qualunque sia la posizione degli astri.",
 
   // Article Content - Sistemi Simbolici
   'guide.article.symbols.content.intro':
     'Perché tarocchi e astrologia possono creare chiarezza anche se non hanno basi scientifiche? La risposta sta nella psicologia dei simboli.',
   'guide.article.symbols.content.psychology':
-    'I simboli parlano un linguaggio universale profondamente radicato nel nostro subconscio. Lo psicologo Carl Gustav Jung ha coniato il termine "archetipi": modelli e immagini universali che si trovano in tutte le culture. Le carte dei tarocchi sono ricche di tali simboli archetipici.',
+    'I simboli parlano un linguaggio universale profondamente radicato nel nostro inconscio. Lo psicologo Carl Gustav Jung ha coniato il termine "archetipi": modelli e immagini universali che si trovano in tutte le culture. Le carte dei tarocchi sono ricche di tali simboli archetipici.',
   'guide.article.symbols.content.reflection':
     'Quando guardiamo una carta dei tarocchi, proiettiamo i nostri pensieri, sentimenti ed esperienze sui simboli. Questo processo, chiamato anche "proiezione", può aiutarci a riconoscere aspetti inconsci della nostra psiche. La carta diventa uno specchio.',
   'guide.article.symbols.content.patterns':
-    'I sistemi simbolici ci aiutano a riconoscere schemi e portare ordine in situazioni complesse. Ci danno un quadro per pensare a temi difficili. Questo da solo può già creare chiarezza, indipendentemente dal fatto che i simboli siano "veri".',
+    'I sistemi simbolici ci aiutano a riconoscere schemi e a mettere ordine in situazioni complesse. Ci offrono una cornice per riflettere su temi difficili. Già questo può fare chiarezza, indipendentemente dal fatto che i simboli siano "veri".',
   'guide.article.symbols.content.conclusion':
     'Il potere dei sistemi simbolici non sta in proprietà mistiche, ma nella loro capacità di attivare la nostra saggezza interiore. Tarocchi e astrologia sono strumenti per la scoperta di sé, niente di più, ma anche niente di meno.',
 
   // Article Content - Consigli per la Prima Lettura
   'guide.article.tips.content.intro':
-    'La tua prima lettura di tarocchi sta arrivando? Qui troverai consigli pratici su come ottenere il massimo da questa esperienza e utilizzare le intuizioni che ricevi in modo significativo.',
+    'Stai per fare la tua prima lettura dei tarocchi? Qui trovi consigli pratici per ottenere il massimo da questa esperienza e mettere a frutto gli spunti che ricevi.',
   'guide.article.tips.content.preparation':
-    'Prenditi un momento tranquillo. Spegni le distrazioni e calmati. Una lettura funziona meglio quando ti avvicini con mente chiara e cuore aperto. Fai qualche respiro profondo prima di iniziare.',
+    'Prenditi un momento di calma. Elimina le distrazioni e rilassati. Una lettura funziona meglio se ti ci avvicini con la mente lucida e il cuore aperto. Fai qualche respiro profondo prima di iniziare.',
   'guide.article.tips.content.question':
-    'Formula la tua domanda con cura. Le domande aperte ("Cosa dovrei considerare riguardo a...?") funzionano meglio delle domande sì/no. Più chiara è la tua domanda, più utili saranno gli impulsi. Evita domande su altre persone; concentrati su te stesso.',
+    'Formula la tua domanda con cura. Le domande aperte ("Cosa dovrei considerare riguardo a...?") funzionano meglio delle domande a cui si risponde sì o no. Più chiara è la tua domanda, più utili saranno gli spunti. Evita domande su altre persone e concentrati su di te.',
   'guide.article.tips.content.interpretation':
-    "Durante l'interpretazione: Lascia che i simboli lavorino su di te. Quali associazioni ti vengono in mente? Cosa noti per primo? La tua prima reazione è spesso la più rivelatrice. Prenditi del tempo per lasciare che l'interpretazione si sedimenti; a volte il significato diventa chiaro solo più tardi.",
+    "Durante l'interpretazione, lascia che i simboli agiscano su di te. Quali associazioni ti vengono in mente? Cosa noti per primo? La tua prima reazione è spesso la più rivelatrice. Prenditi del tempo per lasciare che l'interpretazione si sedimenti; a volte il significato diventa chiaro solo più tardi.",
   'guide.article.tips.content.conclusion':
-    'Tieni un diario delle tue letture. Annota le carte, la tua domanda e i tuoi pensieri al riguardo. In questo modo, potrai vedere in seguito quali impulsi sono stati particolarmente preziosi. E non dimenticare: Le carte mostrano possibilità, non certezze.',
+    'Tieni un diario delle tue letture. Annota le carte, la domanda e le tue riflessioni. Così potrai vedere in seguito quali spunti si sono rivelati più preziosi. E non dimenticare: le carte mostrano possibilità, non certezze.',
 
   // Article Content - Comprendere i Segni Zodiacali
   'guide.article.zodiac.content.intro':
@@ -645,110 +645,110 @@ export const it = {
   'guide.article.zodiac.content.elements':
     'I dodici segni sono assegnati a quattro elementi: Fuoco (Ariete, Leone, Sagittario), Terra (Toro, Vergine, Capricorno), Aria (Gemelli, Bilancia, Acquario) e Acqua (Cancro, Scorpione, Pesci). Questi elementi plasmano i tratti caratteriali fondamentali dei rispettivi segni.',
   'guide.article.zodiac.content.signs':
-    "Ogni segno ha i propri punti di forza e sfide: Dall'energia pionieristica dell'Ariete alla stabilità del Toro alla profondità dello Scorpione. Queste descrizioni sono archetipi, non profili di personalità precisi, ma ispirazione per la scoperta di sé.",
+    "Ogni segno ha i propri punti di forza e le proprie sfide: dall'energia pionieristica dell'Ariete alla stabilità del Toro, fino alla profondità dello Scorpione. Queste descrizioni sono archetipi, non profili di personalità precisi: sono uno spunto per scoprire te stesso.",
   'guide.article.zodiac.content.application':
-    'Su 4mytarot.com, usiamo il tuo segno zodiacale come impulso complementare alla tua lettura di tarocchi. Le caratteristiche del tuo segno possono creare risonanze interessanti con le carte estratte e aprire ulteriori livelli di riflessione.',
+    'Su 4mytarot.com usiamo il tuo segno zodiacale come spunto complementare alla tua lettura dei tarocchi. Le caratteristiche del tuo segno possono creare risonanze interessanti con le carte estratte e aprire ulteriori livelli di riflessione.',
   'guide.article.zodiac.content.conclusion':
-    'I segni zodiacali sono una parte affascinante della nostra tradizione culturale. Usali come fonte di ispirazione e conversazione, ma non lasciare che ti limitino. Sei unico e molto più della somma delle attribuzioni cosmiche.',
+    'I segni zodiacali sono una parte affascinante della nostra tradizione culturale. Usali come fonte di ispirazione e conversazione, ma non lasciare che ti limitino. Sei unico e molto più della somma delle tue caratteristiche astrologiche.',
 
   // E-E-A-T Articolo 1: Quando i Tarocchi sono utili – e quando no?
-  'guide.article.limits.title': 'Quando i Tarocchi sono utili – e quando no?',
+  'guide.article.limits.title': 'Quando i tarocchi sono utili, e quando no?',
   'guide.article.limits.excerpt':
-    "L'onestà come base: Scopri quando i tarocchi possono supportarti e dove sono i loro limiti. Uno sguardo differenziato alle possibilità e ai confini del lavoro con le carte.",
+    "L'onestà prima di tutto: scopri quando i tarocchi possono aiutarti e dove trovano i loro limiti. Uno sguardo equilibrato sulle possibilità e sui confini del lavoro con le carte.",
   'guide.article.limits.category': 'Pratica',
   'guide.article.limits.content.intro':
-    "L'onestà è la base di qualsiasi pratica seria dei tarocchi. Ecco perché parliamo apertamente di ciò che i tarocchi possono fare – e di ciò che non possono. Questa trasparenza distingue i fornitori responsabili dalle promesse dubbie.",
+    "L'onestà è la base di qualsiasi pratica seria dei tarocchi. Per questo parliamo apertamente di ciò che i tarocchi possono fare e di ciò che non possono fare. Questa trasparenza distingue chi lavora in modo responsabile da chi fa promesse dubbie.",
   'guide.article.limits.content.whenHelpful':
-    'I tarocchi possono essere uno strumento prezioso per: Autoriflessione e riconoscimento di schemi inconsci, cambiamenti di prospettiva quando i pensieri sono bloccati, preparazione per decisioni importanti soppesando vari aspetti, ispirazione creativa e nuovi modi di pensare, e come rituale per pause consapevoli nella vita quotidiana.',
+    'I tarocchi possono essere uno strumento prezioso per: l’autoriflessione e il riconoscimento di schemi inconsci, un cambio di prospettiva quando i pensieri girano a vuoto, la preparazione di decisioni importanti valutandone i vari aspetti, l’ispirazione creativa e nuovi modi di pensare, e come rituale per concedersi pause consapevoli nella vita quotidiana.',
   'guide.article.limits.content.whenNot':
-    'I tarocchi NON sono adatti per: Domande mediche, legali o finanziarie – qui appartengono i professionisti qualificati. Previsioni concrete del futuro – nessuno può dirti cosa accadrà domani. Sostituto della terapia per problemi di salute mentale. Tirare carte ossessivamente per ogni piccola decisione – questo può portare alla dipendenza.',
+    'I tarocchi NON sono adatti per: domande mediche, legali o finanziarie, che vanno affidate a professionisti qualificati; previsioni concrete sul futuro, perché nessuno può dirti cosa accadrà domani; sostituire una terapia in caso di problemi di salute mentale; estrarre carte in modo ossessivo per ogni piccola decisione, perché può creare dipendenza.',
   'guide.article.limits.content.expectations':
-    'Le giuste aspettative fanno tutta la differenza: Considera i tarocchi come uno specchio, non un oracolo. Le carte mostrano possibilità e stimolano il pensiero. Il lavoro vero – riflettere e agire – spetta a te. Una buona esperienza con i tarocchi ti lascia pensieroso, non dipendente.',
+    'Le aspettative giuste fanno tutta la differenza: considera i tarocchi uno specchio, non un oracolo. Le carte mostrano possibilità e stimolano il pensiero. Il lavoro vero, cioè riflettere e agire, spetta a te. Una buona esperienza con i tarocchi ti lascia qualcosa su cui riflettere, non una dipendenza.',
   'guide.article.limits.content.conclusion':
-    "I tarocchi sono uno strumento, non un oracolo. Come ogni strumento, sono tanto validi quanto l'intenzione dietro il loro uso. Chi si avvicina alle carte con un atteggiamento aperto ma critico può ottenere intuizioni preziose. Chi si aspetta miracoli rimarrà deluso – e questa è una cosa buona.",
+    "I tarocchi sono uno strumento, non un oracolo. Come ogni strumento, valgono quanto l'intenzione con cui li usi. Chi si avvicina alle carte con un atteggiamento aperto ma critico può ricavarne spunti preziosi. Chi si aspetta miracoli rimarrà deluso, ed è giusto così.",
 
   // E-E-A-T Articolo 2: Perché i Tarocchi NON sono una previsione
   'guide.article.noPrediction.title':
-    'Perché i Tarocchi NON sono una previsione',
+    'Perché i tarocchi NON servono a prevedere il futuro',
   'guide.article.noPrediction.excerpt':
-    'Il più grande malinteso sui tarocchi: che siano cartomanzia. Scopri perché questa supposizione è sbagliata e cosa le carte possono effettivamente mostrare.',
+    'Il più grande malinteso sui tarocchi? Che servano a predire il futuro. Scopri perché è un’idea sbagliata e cosa possono mostrarti davvero le carte.',
   'guide.article.noPrediction.category': 'Conoscenza',
   'guide.article.noPrediction.content.intro':
-    'Chiedi a dieci persone cosa sono i tarocchi, e nove diranno: prevedere il futuro. Questa supposizione è comprensibile – ma fondamentalmente sbagliata. Spieghiamo da dove viene questo malinteso e cosa possono realmente fare i tarocchi.',
+    'Chiedi a dieci persone a cosa servono i tarocchi e nove ti risponderanno: a prevedere il futuro. È un’idea comprensibile, ma sbagliata in partenza. Ti spieghiamo da dove nasce questo malinteso e cosa possono fare davvero i tarocchi.',
   'guide.article.noPrediction.content.history':
-    'Le carte dei tarocchi furono originariamente sviluppate come carte da gioco nel XV secolo. La reinterpretazione esoterica iniziò solo nel XVIII secolo. L\'associazione con la "cartomanzia" è quindi storicamente un\'invenzione tardiva, non una funzione originale delle carte.',
+    'Le carte dei tarocchi nacquero nel XV secolo come carte da gioco. La rilettura esoterica iniziò solo nel XVIII secolo. Il legame con la "cartomanzia" è quindi, storicamente, un\'invenzione tardiva, non la funzione originaria delle carte.',
   'guide.article.noPrediction.content.whatCardsShow':
-    'Ciò che le carte possono effettivamente mostrare: Schemi e tendenze nella tua vita attuale, temi e sentimenti inconsci che vogliono emergere, diverse prospettive su una situazione, e verità interiori che forse stai reprimendo. Questa non è magia – è lavoro simbolico e autoriflessione.',
+    'Ciò che le carte possono mostrarti davvero: schemi e tendenze della tua vita attuale, temi e sentimenti inconsci che chiedono di emergere, prospettive diverse su una situazione e verità interiori che forse stai reprimendo. Non è magia: è lavoro simbolico e autoriflessione.',
   'guide.article.noPrediction.content.ourApproach':
-    "Su 4mytarot.com, ci posizioniamo chiaramente: Non offriamo previsioni, né garanzie, né letture del destino. Le nostre letture sono impulsi per l'autoriflessione. Il futuro non è scritto nella pietra – lo plasmi attivamente con le tue decisioni.",
+    "Su 4mytarot.com la nostra posizione è chiara: non offriamo previsioni, garanzie o letture del destino. Le nostre letture sono spunti per l'autoriflessione. Il futuro non è scritto nella pietra: lo costruisci tu, con le tue decisioni.",
   'guide.article.noPrediction.content.conclusion':
-    'La migliore esperienza con i tarocchi è quella che ti dà potere invece di creare dipendenza. Se qualcuno ti dice di poter prevedere il tuo futuro, sii scettico. La vera saggezza non risiede nella preconoscenza, ma nella consapevolezza di sé – ed è lì che le carte possono davvero aiutare.',
+    'La migliore esperienza con i tarocchi è quella che ti rende più forte invece di creare dipendenza. Se qualcuno ti dice di poter prevedere il tuo futuro, diffida. La vera saggezza non sta nel sapere in anticipo, ma nella consapevolezza di sé: ed è lì che le carte possono davvero aiutarti.',
 
   // E-E-A-T Articolo 3: Letture intuitive vs. riflessive
   'guide.article.approaches.title': 'Letture intuitive vs. riflessive',
   'guide.article.approaches.excerpt':
-    "Due percorsi per il lavoro con le carte: Scopri la differenza tra l'approccio intuitivo e quello riflessivo e trova quello che fa per te.",
+    "Due modi di lavorare con le carte: scopri la differenza tra l'approccio intuitivo e quello riflessivo e trova quello che fa per te.",
   'guide.article.approaches.category': 'Pratica',
   'guide.article.approaches.content.intro':
-    'Non esiste "un solo modo giusto" per leggere i tarocchi. Sono emersi due approcci fondamentalmente diversi: il percorso intuitivo e quello riflessivo. Entrambi hanno i loro punti di forza – e la combinazione può essere particolarmente potente.',
+    'Non esiste "un solo modo giusto" per leggere i tarocchi. Nel tempo si sono affermati due approcci molto diversi: quello intuitivo e quello riflessivo. Entrambi hanno i loro punti di forza, e combinarli può essere particolarmente efficace.',
   'guide.article.approaches.content.intuitive':
-    "L'approccio intuitivo: Qui conta la prima impressione. Guardi la carta e permetti che emergano sentimenti, immagini e associazioni spontanee. Cosa ti colpisce? Quali emozioni evoca l'immagine? Questo metodo è particolarmente adatto per domande emotivamente cariche e persone che ascoltano bene il loro istinto.",
+    "L'approccio intuitivo: qui conta la prima impressione. Guardi la carta e lasci emergere sentimenti, immagini e associazioni spontanee. Cosa ti colpisce? Quali emozioni suscita l'immagine? Questo metodo è adatto soprattutto a domande cariche di emozioni e a chi sa ascoltare bene il proprio istinto.",
   'guide.article.approaches.content.reflective':
-    "L'approccio riflessivo: Qui l'analisi sistematica prende il centro della scena. Esamini il simbolismo, la posizione nella stesa, le connessioni con altre carte. Questo metodo è adatto per domande complesse e persone che preferiscono un approccio strutturato.",
+    "L'approccio riflessivo: qui al centro c'è l'analisi sistematica. Esamini il simbolismo, la posizione nella stesa, i legami con le altre carte. Questo metodo è adatto a domande complesse e a chi preferisce un approccio strutturato.",
   'guide.article.approaches.content.whenWhich':
-    'Quando si adatta quale approccio? Per questioni di cuore e temi emotivi: piuttosto intuitivo. Per decisioni con molti fattori: piuttosto riflessivo. Per la carta del giorno: intuitivo per impulsi rapidi. Per letture dettagliate: riflessivo per approfondire.',
+    'Quale approccio scegliere e quando? Per le questioni di cuore e i temi emotivi: meglio quello intuitivo. Per decisioni con molti fattori: meglio quello riflessivo. Per la carta del giorno: intuitivo, per spunti rapidi. Per letture dettagliate: riflessivo, per approfondire.',
   'guide.article.approaches.content.conclusion':
-    "L'ideale: Combini entrambi gli approcci. Inizia intuitivamente – cosa ti dice la tua prima sensazione? Poi approfondisci riflessivamente – cosa dicono i simboli e le posizioni? In questo modo, usi sia la tua intelligenza emotiva che analitica per un'interpretazione olistica.",
+    "L'ideale è combinare i due approcci. Parti dall'intuito: cosa ti dice la prima sensazione? Poi approfondisci con la riflessione: cosa dicono i simboli e le posizioni? Così usi sia l'intelligenza emotiva sia quella analitica per un'interpretazione completa.",
 
   // SEO-OPTIMIZED BEGINNER ARTICLE - Tarocchi per Principianti
   'guide.article.beginners.title':
-    'Tarocchi per Principianti – Impara a Leggere le Carte Passo dopo Passo',
+    'Tarocchi per principianti: impara a leggere le carte passo dopo passo',
   'guide.article.beginners.excerpt':
-    'Vuoi imparare a leggere i tarocchi? Questa guida completa ti insegna come interpretare le carte dei tarocchi – dalle basi alla tua prima stesa. Impara i tarocchi gratis online.',
+    'Vuoi imparare a leggere i tarocchi? Questa guida completa ti insegna a interpretare le carte, dalle basi alla tua prima stesa. Impara i tarocchi gratis online.',
   'guide.article.beginners.category': 'Principianti',
   'guide.article.beginners.content.intro':
-    'Vuoi imparare i tarocchi e provare a leggere le carte gratis? Benvenuto/a! Questa guida ti porta passo dopo passo nel mondo delle carte dei tarocchi. Imparerai come interpretare, disporre e usare le carte dei tarocchi per la riflessione personale – senza conoscenze pregresse.',
+    'Vuoi imparare i tarocchi e provare a leggere le carte gratis? Benvenuto/a! Questa guida ti accompagna passo dopo passo nel mondo dei tarocchi. Imparerai a interpretare le carte, a disporle e a usarle per la riflessione personale, anche senza conoscenze di partenza.',
   'guide.article.beginners.content.whatIsTarot':
-    "Prima di iniziare a imparare a leggere i tarocchi: Cosa sono realmente i tarocchi? I tarocchi sono un sistema di 78 carte con ricca simbologia usato per l'autoriflessione da secoli. Contrariamente alla credenza popolare, i tarocchi moderni non riguardano la divinazione, ma il riconoscimento di schemi, sentimenti e nuove prospettive. I tarocchi sono uno specchio per i tuoi pensieri interiori.",
+    "Prima di imparare a leggerli: cosa sono davvero i tarocchi? Sono un mazzo di 78 carte dalla ricca simbologia, usato da secoli per l'autoriflessione. Contrariamente a quanto si crede, i tarocchi moderni non riguardano la divinazione, ma il riconoscimento di schemi, sentimenti e nuove prospettive. Sono uno specchio dei tuoi pensieri più intimi.",
   'guide.article.beginners.content.deckStructure':
-    'Carte dei tarocchi spiegate: Le 78 carte si dividono in due gruppi. Gli Arcani Maggiori (22 carte) mostrano temi di vita significativi come "Il Matto" per nuovi inizi o "La Morte" per la trasformazione. Gli Arcani Minori (56 carte) riflettono situazioni quotidiane e sono divisi in quattro semi: Bastoni (energia, azione), Coppe (sentimenti, relazioni), Spade (pensieri, comunicazione) e Denari (questioni materiali, lavoro).',
+    'Le carte dei tarocchi spiegate: le 78 carte si dividono in due gruppi. Gli Arcani Maggiori (22 carte) mostrano i grandi temi della vita come "Il Matto" per nuovi inizi o "La Morte" per la trasformazione. Gli Arcani Minori (56 carte) riflettono situazioni quotidiane e sono divisi in quattro semi: Bastoni (energia, azione), Coppe (sentimenti, relazioni), Spade (pensieri, comunicazione) e Denari (questioni materiali, lavoro).',
   'guide.article.beginners.content.firstSteps':
-    'I tuoi primi passi per leggere le carte dei tarocchi: 1) Familiarizza con il tuo mazzo – guarda ogni carta con calma. 2) Inizia con domande semplici sulla tua vita quotidiana. 3) Inizia con la carta del giorno online – estrai una carta ogni giorno e annota le tue impressioni. 4) Non usare domande sì/no, ma domande aperte come "A cosa dovrei prestare attenzione oggi?".',
+    'I tuoi primi passi nella lettura dei tarocchi: 1) Prendi confidenza con il tuo mazzo: guarda ogni carta con calma. 2) Comincia con domande semplici sulla tua vita quotidiana. 3) Parti dalla carta del giorno online: estrai una carta ogni giorno e annota le tue impressioni. 4) Evita le domande a cui si risponde sì o no e preferisci domande aperte come "A cosa dovrei prestare attenzione oggi?".',
   'guide.article.beginners.content.howToInterpret':
-    'Come interpretare le carte dei tarocchi? Il segreto sta in tre passi: 1) Prima reazione: Cosa ti colpisce per primo guardando la carta? 2) Simbolismo: Quali simboli, colori e figure riconosci? 3) Contesto: Come si relaziona l\'immagine alla tua domanda? Importante: Non esiste interpretazione "sbagliata". La tua associazione personale conta più della memorizzazione dei significati.',
+    'Come si interpretano le carte dei tarocchi? Il segreto sta in tre passi: 1) Prima reazione: cosa ti colpisce per primo guardando la carta? 2) Simbolismo: quali simboli, colori e figure riconosci? 3) Contesto: che legame ha l\'immagine con la tua domanda? Importante: non esiste un\'interpretazione "sbagliata". Le tue associazioni personali contano più dei significati imparati a memoria.',
   'guide.article.beginners.content.commonMistakes':
-    'Errori comuni dei principianti nei tarocchi: 1) Fare troppe domande contemporaneamente – concentrati su un tema. 2) Farsi prendere dal panico per carte "negative" – ogni carta ha aspetti costruttivi. 3) Aspettarsi interpretazione letterale – i tarocchi lavorano con simboli e metafore. 4) Voler "leggere" altre persone – concentrati sui tuoi temi.',
+    'Gli errori più comuni dei principianti con i tarocchi: 1) Fare troppe domande alla volta: concentrati su un solo tema. 2) Farsi prendere dal panico per le carte "negative": ogni carta ha aspetti costruttivi. 3) Aspettarsi un\'interpretazione letterale: i tarocchi lavorano con simboli e metafore. 4) Voler "leggere" altre persone: concentrati sui tuoi temi.',
   'guide.article.beginners.content.practiceLayouts':
-    'Spiegazione delle stese di tarocchi per principianti: La stesa a 3 carte è perfetta per esercitarsi. Carta 1 mostra il passato/situazione iniziale, Carta 2 il presente/energia attuale, Carta 3 una prospettiva possibile. Questa semplice stesa ti permette di acquisire prima esperienza con i significati delle combinazioni di carte. In seguito potrai imparare stese più complesse come la Croce Celtica.',
+    'Le stese dei tarocchi per principianti: la stesa a 3 carte è perfetta per esercitarsi. La carta 1 mostra il passato o la situazione di partenza, la carta 2 il presente o l\'energia attuale, la carta 3 una prospettiva possibile. Questa semplice stesa ti permette di fare le prime esperienze con il significato delle combinazioni di carte. In seguito potrai imparare stese più complesse come la Croce Celtica.',
   'guide.article.beginners.content.conclusion':
-    'Tarocchi per principianti significa soprattutto: curiosità, pazienza e pratica. Non hai bisogno di conoscere tutte le 78 carte a memoria per effettuare letture significative. Inizia oggi con la tua prima lettura di tarocchi gratis online e raccogli le tue esperienze. Il modo migliore per imparare a leggere i tarocchi è semplicemente: Farlo!',
+    'Tarocchi per principianti significa soprattutto: curiosità, pazienza e pratica. Non serve conoscere a memoria tutte le 78 carte per fare letture ricche di significato. Inizia oggi con la tua prima lettura dei tarocchi gratis online e fai esperienza. Il modo migliore per imparare a leggere i tarocchi? Semplicemente, farlo!',
 
   // FAQ Schema for Beginners Article
   'guide.article.beginners.faq.interpret.q':
     'Come interpretare le carte dei tarocchi da principiante?',
   'guide.article.beginners.faq.interpret.a':
-    "Da principiante, inizia con le immagini delle carte: Cosa vedi sulla carta? Quali sentimenti evoca l'immagine? Poi combina la tua percezione intuitiva con i significati tradizionali. La pratica rende perfetti – più leggi, più diventi sicuro.",
+    "Da principiante, parti dalle immagini: cosa vedi sulla carta? Quali sentimenti suscita l'immagine? Poi unisci la tua percezione intuitiva ai significati tradizionali. È la pratica che fa la differenza: più leggi, più acquisti sicurezza.",
   'guide.article.beginners.faq.deck.q':
-    'Quale mazzo di tarocchi è migliore per principianti?',
+    'Qual è il mazzo di tarocchi migliore per i principianti?',
   'guide.article.beginners.faq.deck.a':
-    'Il Tarocco Rider-Waite-Smith è la scelta classica per principianti. I suoi simboli visivi chiari sono facili da interpretare e la maggior parte delle guide lo riferisce. Le letture online come questa spesso usano versioni stilizzate di questo mazzo tradizionale.',
+    'I tarocchi Rider-Waite-Smith sono la scelta classica per i principianti. I loro simboli chiari sono facili da interpretare e la maggior parte delle guide fa riferimento a questo mazzo. Le letture online come questa usano spesso versioni stilizzate di questo mazzo tradizionale.',
   'guide.article.beginners.faq.reversed.q':
-    'Cosa significano le carte dei tarocchi al rovescio?',
+    'Cosa significano le carte dei tarocchi rovesciate?',
   'guide.article.beginners.faq.reversed.a':
-    "Le carte al rovescio spesso indicano energia bloccata, processi interni o aspetti indeboliti del significato dritto. Da principiante, puoi ometterle inizialmente e leggere solo carte dritte – questo semplifica l'apprendimento.",
+    "Le carte rovesciate indicano spesso energia bloccata, processi interiori o aspetti attenuati del significato dritto. Da principiante, all'inizio puoi tralasciarle e leggere solo le carte dritte: così l'apprendimento è più semplice.",
   'guide.article.beginners.faq.daily.q':
-    'Quanto spesso si dovrebbero fare letture di tarocchi?',
+    'Quanto spesso conviene fare una lettura dei tarocchi?',
   'guide.article.beginners.faq.daily.a':
-    'Una carta giornaliera al mattino è un buon ritmo per principianti. Ti dà un focus per la giornata e aiuta a interiorizzare i significati. Evita di fare la stessa domanda più volte – questo confonde più di quanto aiuti.',
+    'Una carta del giorno al mattino è un buon ritmo per i principianti. Ti dà un punto di attenzione per la giornata e ti aiuta a interiorizzare i significati. Evita di fare la stessa domanda più volte: confonde più di quanto aiuti.',
   'guide.article.beginners.faq.online.q':
-    'Il tarocco online funziona come le carte fisiche?',
+    'I tarocchi online funzionano come le carte vere?',
   'guide.article.beginners.faq.online.a':
-    'Sì, il tarocco online può essere altrettanto significativo. La carta che peschi virtualmente riflette la tua energia attuale. Il vantaggio: Puoi fare una lettura in qualsiasi momento e luogo, senza possedere un mazzo fisico.',
+    'Sì, i tarocchi online possono essere altrettanto significativi. La carta che peschi virtualmente rispecchia la tua energia attuale. Il vantaggio: puoi fare una lettura in qualsiasi momento e ovunque, senza avere un mazzo fisico.',
 
   // Gallery Page
-  'gallery.title': 'Galleria Tarocchi',
+  'gallery.title': 'Galleria dei tarocchi',
   'gallery.subtitle':
-    'Scopri tutte le 78 carte del mazzo di tarocchi. Clicca su una carta per conoscere il suo significato e interpretazione completa.',
+    'Scopri tutte le 78 carte dei tarocchi. Clicca su una carta per conoscerne il significato e l’interpretazione completa.',
   'gallery.all': 'Tutte',
   'gallery.major': 'Arcani Maggiori',
   'gallery.wands': 'Bastoni',
@@ -756,7 +756,7 @@ export const it = {
   'gallery.swords': 'Spade',
   'gallery.pentacles': 'Denari',
   'gallery.majorDescription':
-    'Le 22 carte degli Arcani Maggiori rappresentano temi di vita significativi e lezioni spirituali.',
+    'Le 22 carte degli Arcani Maggiori rappresentano i grandi temi della vita e le lezioni spirituali.',
   'gallery.wandsDescription':
     'I Bastoni simboleggiano passione, creatività, energia e azione. Rappresentano ispirazione e forza di volontà.',
   'gallery.cupsDescription':
@@ -764,130 +764,130 @@ export const it = {
   'gallery.swordsDescription':
     'Le Spade rappresentano pensieri, comunicazione, conflitti e chiarezza. Simboleggiano la mente.',
   'gallery.pentaclesDescription':
-    'I Denari simboleggiano aspetti materiali, lavoro, finanze e salute. Rappresentano il fisico.',
+    'I Denari simboleggiano gli aspetti materiali: lavoro, finanze e salute. Rappresentano il piano fisico.',
   'gallery.element.fire': 'Fuoco',
   'gallery.element.water': 'Acqua',
   'gallery.element.air': 'Aria',
   'gallery.element.earth': 'Terra',
   'gallery.element.spirit': 'Spirito',
-  'gallery.upright': 'Significato Dritto',
-  'gallery.reversed': 'Significato Rovesciato',
-  'gallery.love': 'Amore e Relazioni',
-  'gallery.career': 'Carriera e Lavoro',
+  'gallery.upright': 'Significato dritto',
+  'gallery.reversed': 'Significato rovesciato',
+  'gallery.love': 'Amore e relazioni',
+  'gallery.career': 'Carriera e lavoro',
   'gallery.spiritual': 'Spiritualità',
   'gallery.advice': 'Consiglio',
 
   // Reading Page
-  'reading.chooseTheme': 'Scegli il Tuo Tema',
-  'reading.themeSubtitle': 'In quale area della vita cerchi orientamento?',
+  'reading.chooseTheme': 'Scegli il tuo tema',
+  'reading.themeSubtitle': 'In quale ambito della vita cerchi orientamento?',
   'reading.chooseSubtopic':
     "Scegli un sottotema per un'analisi più dettagliata",
-  'reading.yourQuestion': 'La Tua Domanda',
+  'reading.yourQuestion': 'La tua domanda',
   'reading.questionSubtitle': 'Formula la tua domanda con le tue parole',
   'reading.questionPlaceholder':
-    'Cosa ti preoccupa? Cosa vorresti sapere? (min. 10 caratteri)',
+    'Cosa ti sta a cuore? Cosa vorresti sapere? (min. 10 caratteri)',
   'reading.minChars': 'caratteri (minimo)',
   'reading.personalization': 'Personalizzazione',
   'reading.personalizationSubtitle':
-    'Opzionale: Aggiungi la tua data di nascita per intuizioni astrologiche',
-  'reading.birthdate': 'Data di Nascita (opzionale)',
-  'reading.yourSign': 'Il Tuo Segno Zodiacale:',
-  'reading.yourMoonSign': 'Il Tuo Segno Lunare:',
-  'reading.profileSigns': 'I Tuoi Segni del Profilo Astro',
-  'reading.useProfileSigns': 'Usa profilo',
-  'reading.useBirthdate': 'Usa data di nascita',
-  'reading.editAstroProfile': 'Modifica i segni nel Profilo Astro',
+    'Facoltativo: aggiungi la tua data di nascita per spunti astrologici',
+  'reading.birthdate': 'Data di nascita (facoltativa)',
+  'reading.yourSign': 'Il tuo segno zodiacale:',
+  'reading.yourMoonSign': 'Il tuo segno lunare:',
+  'reading.profileSigns': 'I segni del tuo profilo astrologico',
+  'reading.useProfileSigns': 'Usa il profilo',
+  'reading.useBirthdate': 'Usa la data di nascita',
+  'reading.editAstroProfile': 'Modifica i segni nel profilo astrologico',
   'reading.noProfileSigns':
-    'Non hai ancora salvato segni nel tuo Profilo Astro.',
-  'reading.createAstroProfile': 'Crea Profilo Astro',
+    'Non hai ancora salvato i tuoi segni nel profilo astrologico.',
+  'reading.createAstroProfile': 'Crea il profilo astrologico',
   'reading.birthdateNote':
-    'Questa informazione è volontaria e viene utilizzata solo per personalizzare la tua lettura.',
-  'reading.ready': 'Pronto per la Tua Lettura',
+    'Questa informazione è facoltativa e viene usata solo per personalizzare la tua lettura.',
+  'reading.ready': 'Pronto per la tua lettura',
   'reading.readySubtitle':
     'Concentrati sulla tua domanda e pesca tre carte per passato, presente e futuro.',
   'reading.readySubtitle5':
     "Concentrati sulla tua domanda e pesca cinque carte per un'analisi più approfondita.",
   'reading.readySubtitle10': "Concentrati sulla tua domanda e pesca dieci carte per l'analisi più completa.",
-  'reading.yourQuestionLabel': 'La Tua Domanda:',
-  'reading.drawCards': 'Pesca Carte',
-  'reading.shuffling': 'Mescolando le carte...',
+  'reading.yourQuestionLabel': 'La tua domanda:',
+  'reading.drawCards': 'Pesca le carte',
+  'reading.shuffling': 'Mescolo le carte...',
   'reading.shufflingSubtitle': 'Le carte vengono mescolate per te...',
-  'reading.yourCards': 'Le Tue Carte',
+  'reading.yourCards': 'Le tue carte',
   'reading.allRevealed': 'Tutte le carte sono state rivelate',
   'reading.clickToReveal': 'Clicca su una carta per rivelarla',
   'reading.clickToRevealSequential':
     'Clicca sulle carte per rivelarle una alla volta',
   'reading.revealPrevious': 'Rivela prima la carta precedente',
-  'reading.showInterpretation': 'Mostra Interpretazione',
+  'reading.showInterpretation': 'Mostra l’interpretazione',
   'reading.back': 'Indietro',
   'reading.next': 'Avanti',
   'reading.theme': 'Tema',
 
   // Time Perspective Selection
-  'reading.perspective': 'Prospettiva Temporale',
-  'reading.perspectiveSubtitle': 'Scegli il focus per la tua riflessione',
-  'reading.perspective.current': 'Situazione Attuale',
-  'reading.perspective.currentDesc': 'Cosa si mostra ora nella mia vita?',
-  'reading.perspective.nextWeeks': 'Prossime Settimane',
+  'reading.perspective': 'Prospettiva temporale',
+  'reading.perspectiveSubtitle': 'Scegli su cosa concentrare la tua riflessione',
+  'reading.perspective.current': 'Situazione attuale',
+  'reading.perspective.currentDesc': 'Cosa emerge ora nella mia vita?',
+  'reading.perspective.nextWeeks': 'Prossime settimane',
   'reading.perspective.nextWeeksDesc': 'Quali energie sono presenti?',
-  'reading.perspective.nextStep': 'Prossimo Passo di Sviluppo',
+  'reading.perspective.nextStep': 'Prossimo passo di crescita',
   'reading.perspective.nextStepDesc': 'Dove porta il cammino?',
 
   // Layout Selection
-  'reading.layoutTitle': 'Scegli il Tuo Layout di Lettura',
-  'reading.layoutSubtitle': 'Standard o Premium per intuizioni più profonde',
-  'reading.layout.basic': 'Stesa a 3 Carte',
+  'reading.layoutTitle': 'Scegli la tua stesa',
+  'reading.layoutSubtitle': 'Standard o Premium, per spunti più profondi',
+  'reading.layout.basic': 'Stesa a 3 carte',
   'reading.layout.basicDesc':
-    'Passato, Presente, Futuro – ideale per orientamento rapido.',
+    'Passato, presente, futuro: ideale per orientarti in fretta.',
   'reading.layout.basicFree': 'Gratis',
   'reading.layout.loveCross': "Croce dell'Amore",
   'reading.layout.loveCrossDesc':
-    '5 carte per domande relazionali: Tu, Partner, Connessione, Sfida, Esito.',
+    '5 carte per domande sulla relazione: tu, il partner, il legame, la sfida, l’esito.',
   'reading.layout.celticCross': 'Croce Celtica',
   'reading.layout.celticCrossDesc':
-    '5 carte per domande complesse: Situazione, Sfida, Fondamento, Passato, Futuro.',
+    '5 carte per domande complesse: situazione, sfida, fondamento, passato, futuro.',
   'reading.layout.celticCross10': "Croce Celtica (10 carte)",
   'reading.layout.celticCross10Desc': "10 carte per l'analisi più profonda: situazione, ostacolo, fondamento, passato, potenziale, futuro prossimo, te stesso, ambiente, speranze e paure, esito.",
   'reading.layout.premium': 'Premium',
   'reading.layout.premiumHint': 'Analisi estesa',
   'reading.layout.decisionMirror': 'Specchio delle Decisioni',
   'reading.layout.decisionMirrorDesc':
-    'Analisi strutturata per decisioni importanti – niente risposte sì/no, ma prospettive.',
-  'reading.layout.subscriptionOnly': 'Solo abbonamento',
+    'Analisi strutturata per decisioni importanti: niente risposte sì o no, ma prospettive.',
+  'reading.layout.subscriptionOnly': 'Solo con abbonamento',
   'reading.layout.subscriptionHint': 'Esclusivo per abbonati',
 
   // Premium Feature Gating
-  'reading.premiumRequired': 'Premium Richiesto',
+  'reading.premiumRequired': 'Serve Premium',
   'reading.premiumLayoutHint':
-    'Questo layout è disponibile solo con Premium o abbonamento.',
-  'reading.subscriptionRequired': 'Abbonamento Richiesto',
+    'Questa stesa è disponibile solo con Premium o con un abbonamento.',
+  'reading.subscriptionRequired': 'Serve un abbonamento',
   'reading.subscriptionLayoutHint':
-    'Questo layout esclusivo è disponibile solo per gli abbonati.',
+    'Questa stesa esclusiva è riservata agli abbonati.',
   'reading.upgradeToSubscription': 'Abbonati',
-  'reading.upgradeToPremium': 'Aggiorna',
-  'reading.premiumTeaser.title': 'Sblocca Approfondimenti Premium',
+  'reading.upgradeToPremium': 'Passa a Premium',
+  'reading.premiumTeaser.title': 'Sblocca gli approfondimenti Premium',
   'reading.premiumTeaser.description':
-    "Con Premium ottieni la prospettiva di 3 mesi, raccomandazioni d'azione concrete e download PDF.",
+    "Con Premium ottieni la prospettiva a 3 mesi, consigli pratici concreti e il download in PDF.",
   'reading.premiumTeaser.locked': 'Bloccato',
   'reading.premiumTeaser.lockedReason':
-    'Questa sezione fa parte della nostra analisi Premium. Sbloccala per ottenere approfondimenti più profondi sulla tua lettura.',
+    'Questa sezione fa parte della nostra analisi Premium. Sbloccala per approfondire la tua lettura.',
   'reading.premiumTeaser.cta': 'Sblocca Premium',
-  'reading.premiumTeaser.feature1': 'Prospettiva 3 mesi',
-  'reading.premiumTeaser.feature2': "Raccomandazioni d'azione",
-  'reading.premiumTeaser.feature3': 'Download PDF',
-  'reading.premiumTeaser.note': 'Acquisto singolo o abbonamento disponibile',
+  'reading.premiumTeaser.feature1': 'Prospettiva a 3 mesi',
+  'reading.premiumTeaser.feature2': 'Consigli pratici',
+  'reading.premiumTeaser.feature3': 'Download in PDF',
+  'reading.premiumTeaser.note': 'Disponibile con acquisto singolo o abbonamento',
   'pdf.premiumRequired':
-    'Il download PDF è disponibile con Premium o acquisto singolo',
+    'Il download in PDF è disponibile con Premium o con un acquisto singolo',
 
   // 5-Card Positions - Love Cross
   'reading.position.you': 'Tu',
-  'reading.position.youDesc': 'La tua posizione e sentimenti attuali',
-  'reading.position.partner': 'Partner/Altro',
+  'reading.position.youDesc': 'La tua posizione e i tuoi sentimenti attuali',
+  'reading.position.partner': 'Partner / l’altra persona',
   'reading.position.partnerDesc': "L'energia dell'altro",
-  'reading.position.connection': 'Connessione',
+  'reading.position.connection': 'Legame',
   'reading.position.connectionDesc': 'Ciò che vi collega',
   'reading.position.challenge': 'Sfida',
-  'reading.position.challengeDesc': 'Ciò che deve essere superato',
+  'reading.position.challengeDesc': 'Ciò che va superato',
   'reading.position.outcome': 'Esito',
   'reading.position.outcomeDesc': 'Sviluppo possibile',
 
@@ -895,11 +895,11 @@ export const it = {
   'reading.position.situation': 'Situazione',
   'reading.position.situationDesc': 'Il tuo stato attuale',
   'reading.position.obstacle': 'Ostacolo',
-  'reading.position.obstacleDesc': 'Ciò che ostacola',
+  'reading.position.obstacleDesc': 'Ciò che ti frena',
   'reading.position.foundation': 'Fondamento',
   'reading.position.foundationDesc': 'La base della situazione',
-  'reading.position.recentPast': 'Passato Recente',
-  'reading.position.recentPastDesc': 'Ciò che ha avuto influenza di recente',
+  'reading.position.recentPast': 'Passato recente',
+  'reading.position.recentPastDesc': 'Ciò che ha influito di recente',
   'reading.position.potential': 'Potenziale',
   'reading.position.potentialDesc': 'Futuro possibile',
   'reading.position.nearFuture': "Futuro prossimo",
@@ -916,30 +916,30 @@ export const it = {
   // Decision Mirror Positions
   'legung.position.chance': 'Opportunità',
   'legung.position.risk': 'Rischio',
-  'legung.position.blockade': 'Il Nucleo Interiore',
+  'legung.position.blockade': 'Il nucleo interiore',
   'reading.position.chance': 'Opportunità',
   'reading.position.chanceDesc': 'Cosa parla A FAVORE di questo passo?',
   'reading.position.chanceContext':
     'Questa carta mostra le opportunità e possibilità positive che potrebbero derivare da questa decisione.',
   'reading.position.risk': 'Rischio',
-  'reading.position.riskDesc': 'Cosa potrebbe trattenerti?',
+  'reading.position.riskDesc': 'Cosa potrebbe frenarti?',
   'reading.position.riskContext':
-    'Qui diventano visibili i possibili rischi e sfide che dovresti considerare nella tua decisione.',
-  'reading.position.blockade': 'Il Nucleo Interiore',
+    'Qui emergono i possibili rischi e le sfide di cui dovresti tenere conto nella tua decisione.',
+  'reading.position.blockade': 'Il nucleo interiore',
   'reading.position.blockadeDesc':
-    'Qual è il vero tema dietro la tua decisione?',
+    'Qual è la vera questione dietro la tua decisione?',
   'reading.position.blockadeContext':
-    'Questa carta suggerisce che si tratta meno della situazione esterna e più di motivazioni e bisogni profondi.',
+    'Questa carta suggerisce che conta meno la situazione esterna e più le motivazioni e i bisogni profondi.',
 
   // Decision Mirror Interpretation Frames (12 varianti per frame)
   'reading.decisionMirror.chanceFrame': [
     // Crescita e Potenziale (1-3)
-    "L'opportunità risiede meno in un risultato sicuro e più nella crescita interiore che questo passo potrebbe portare.",
+    "L'opportunità non sta tanto in un risultato sicuro, quanto nella crescita interiore che questo passo potrebbe portarti.",
     'Questa carta apre una finestra su possibilità che potresti non aver ancora pienamente riconosciuto.',
-    'Qui si rivela il potenziale di cambiamento positivo – se sei pronto ad abbracciarlo.',
+    'Qui si rivela il potenziale di un cambiamento positivo, se sei pronto ad accoglierlo.',
     // Apertura e Possibilità (4-6)
-    "L'opportunità non si nasconde nell'ovvio, ma in ciò che questo passo potrebbe scatenare in te.",
-    'Ciò che a prima vista sembra rischioso spesso porta il seme di uno sviluppo genuino.',
+    "L'opportunità non si nasconde nell'ovvio, ma in ciò che questo passo potrebbe smuovere in te.",
+    'Ciò che a prima vista sembra rischioso porta spesso in sé il seme di una crescita autentica.',
     'Questa posizione rivela quali porte potrebbero aprirsi se segui il tuo cuore.',
     // Coraggio e Fiducia (7-9)
     'La più grande opportunità sta nel vedere te stesso sotto una nuova luce.',
@@ -947,59 +947,59 @@ export const it = {
     "A volte l'opportunità non è il risultato, ma il coraggio di fare il primo passo.",
     // Trasformazione (10-12)
     'Questa carta mostra il potenziale trasformativo che dorme nella tua decisione.',
-    "L'opportunità sta nel rompere vecchi schemi e tracciare nuovi percorsi.",
+    "L'opportunità sta nel rompere i vecchi schemi e tracciare nuovi percorsi.",
     'Qui si rivela la possibilità di una connessione più profonda con il tuo sé autentico.',
   ],
   'reading.decisionMirror.riskFrame': [
     // Paura e Chiarezza (1-3)
-    'Il rischio sta nel prendere decisioni dalla paura piuttosto che dalla chiarezza.',
-    'Fai attenzione se sei guidato dalle aspettative esterne piuttosto che dalla tua verità interiore.',
-    'La sfida sta nel non affrettarsi né esitare troppo a lungo.',
+    'Il rischio è decidere spinto dalla paura anziché dalla chiarezza.',
+    'Fai attenzione a non farti guidare dalle aspettative degli altri anziché dalla tua verità interiore.',
+    'La sfida è non avere fretta, ma nemmeno esitare troppo a lungo.',
     // Aspettative Esterne (4-6)
     'Qui si mostra cosa potresti perdere se ignori i tuoi bisogni più profondi.',
-    "Il rischio più grande spesso non sta nella decisione stessa, ma nell'evitare di prendere una decisione.",
-    'Questa carta avverte di cosa potrebbe accadere se non ti interroghi onestamente.',
+    "Spesso il rischio più grande non sta nella decisione in sé, ma nell'evitare di decidere.",
+    'Questa carta ti mette in guardia su cosa potrebbe succedere se non ti interroghi con onestà.',
     // Evitamento delle Decisioni (7-9)
-    'Sii vigile se stai cercando di accontentare tutti – tranne te stesso.',
+    'Fai attenzione se stai cercando di accontentare tutti, tranne te stesso.',
     "Il rischio sta nell'ignorare la voce silenziosa della tua intuizione.",
-    'Esamina se delusioni passate stanno guidando la tua decisione.',
+    'Chiediti se sono delusioni passate a guidare la tua decisione.',
     // Autoinganno (10-12)
-    "Il pericolo sta nell'aggrapparsi a ciò che non ti si addice più.",
+    "Il pericolo è aggrapparti a ciò che non fa più per te.",
     'Questa posizione mostra cosa potrebbe accadere se neghi i tuoi veri sentimenti.',
     'Il rischio più profondo è perderti di vista in questo processo.',
   ],
   'reading.decisionMirror.coreFrame': [
     // Veri Bisogni (1-3)
-    'Questa decisione ti chiede di esaminare onestamente ciò di cui hai veramente bisogno ora.',
+    'Questa decisione ti chiede di guardare con onestà a ciò di cui hai davvero bisogno adesso.',
     'Al centro di questa domanda si nasconde un tema più profondo che merita la tua attenzione.',
-    'Qui si rivela di cosa tratta veramente questa decisione – oltre la superficie.',
+    'Qui si rivela di cosa si tratta davvero in questa decisione, al di là della superficie.',
     // Temi Nascosti (4-6)
     'Il tuo nucleo interiore ti mostra quali valori e bisogni sono veramente in gioco.',
-    "Questa posizione svela l'essenza nascosta della tua domanda – ciò che ti muove veramente.",
-    'Il vero nucleo di questa decisione giace più in profondità di quanto suggerisca la situazione esterna.',
+    "Questa posizione svela l'essenza nascosta della tua domanda: ciò che ti muove davvero.",
+    'Il vero nucleo di questa decisione si trova più in profondità di quanto lasci intendere la situazione esterna.',
     // Valori ed Essenza (7-9)
-    "Al centro c'è la domanda: Chi vuoi diventare attraverso questa decisione?",
-    'Il nucleo rivela quale schema di vita viene affrontato da questa situazione.',
-    'Qui si mostra ciò che hai voluto permetterti da tempo.',
+    "Al centro c'è una domanda: chi vuoi diventare con questa decisione?",
+    'Il nucleo rivela quale schema della tua vita viene messo in discussione da questa situazione.',
+    'Qui emerge ciò che da tempo vorresti concederti.',
     // Tema di Vita (10-12)
-    'Questa posizione tocca un aspetto della tua vita che chiede cambiamento.',
-    'Nel nucleo più profondo, si tratta di rimanere fedele alla tua verità.',
+    'Questa posizione tocca un aspetto della tua vita che chiede di cambiare.',
+    'In fondo, si tratta di restare fedele alla tua verità.',
     "L'essenza di questa decisione si collega a un tema più grande nella tua vita.",
   ],
 
   // Decision Mirror Synthesis
-  'legung.result.decisionMirror.synthesis.title': 'La Tua Sintesi Decisionale',
+  'legung.result.decisionMirror.synthesis.title': 'La sintesi della tua decisione',
   'legung.result.decisionMirror.synthesis.intro': [
     // Analitico (1-3)
     'Le tue carte mostrano che questa decisione non è bianca o nera.',
-    "Le tre prospettive della tua lettura rivelano un'immagine sfaccettata.",
+    "Le tre prospettive della tua lettura rivelano un quadro sfaccettato.",
     'Questa decisione tocca strati più profondi di quanto suggerisca la domanda esterna.',
     // Poetico (4-6)
-    'Come un fiume che si divide a un bivio, ti trovi di fronte a molteplici percorsi.',
-    'Le carte hanno dispiegato un mosaico di possibilità davanti a te.',
+    'Come un fiume che si divide in più rami, ti trovi davanti a strade diverse.',
+    'Le carte hanno disposto davanti a te un mosaico di possibilità.',
     'Ogni decisione nasconde una storia che aspetta di essere raccontata.',
     // Empatico (7-9)
-    "Percepisco che questa domanda ti occupa da un po' di tempo.",
+    "Sento che questa domanda ti accompagna già da un po'.",
     'Questa lettura mi mostra quanto significhi per te questa decisione.',
     'Il tuo cuore ha posto questa domanda – e le carte hanno ascoltato.',
     // Filosofico (10-12)
@@ -1011,112 +1011,112 @@ export const it = {
     // Incoraggiamento (1-3)
     "Ti invita a scegliere consapevolmente tra il desiderio interiore di cambiamento e la paura dell'incertezza.",
     "Le carte ti incoraggiano a riconoscere sia l'opportunità che il rischio prima di scegliere il tuo percorso.",
-    'Il tuo nucleo interiore mostra di cosa si tratta veramente – la risposta ti aspetta già dentro di te.',
+    'Il tuo nucleo interiore mostra di cosa si tratta davvero: la risposta ti aspetta già dentro di te.',
     // Riflessione (4-6)
     'Confida nel fatto che sai già cosa è giusto per te.',
-    'La forza di decidere non risiede nella conoscenza, ma nella fiducia.',
-    'Hai il potere di padroneggiare qualsiasi percorso tu scelga.',
+    'La forza di decidere non nasce dal sapere, ma dalla fiducia.',
+    'Hai la forza di affrontare qualsiasi strada tu scelga.',
     // Orientato all\'azione (7-9)
-    'Prenditi tempo per lasciare che queste intuizioni si depositino prima di agire.',
-    'Considera entrambi i lati con cuore aperto, senza affrettarti a giudicare.',
+    'Prenditi il tempo di lasciar sedimentare queste riflessioni prima di agire.',
+    'Considera entrambi i lati con il cuore aperto, senza giudicare in fretta.',
     'A volte la cosa più importante non è la risposta, ma la domanda giusta.',
     // Spirituale (10-12)
-    'Il primo passo potrebbe essere più piccolo di quanto pensi – ma conta.',
-    'Chiediti: Cosa posso fare oggi per guadagnare chiarezza?',
+    'Il primo passo potrebbe essere più piccolo di quanto pensi, ma conta.',
+    'Chiediti: cosa posso fare oggi per fare più chiarezza?',
     "Tra volere e fare c'è solo un respiro di decisione.",
   ],
   'legung.result.decisionMirror.reflectionQuestion.title':
-    'Impulso di Riflessione',
+    'Spunto di riflessione',
   'legung.result.decisionMirror.reflectionQuestions': [
     // Paura vs. Coraggio (1-3)
-    'Quale voce interiore è attualmente più forte – quella della paura o quella della curiosità?',
+    'Quale voce interiore è più forte in questo momento: quella della paura o quella della curiosità?',
     'Se la paura non fosse un fattore, cosa faresti?',
-    'Di cosa hai veramente bisogno, indipendentemente da questa decisione esterna?',
+    'Di cosa hai davvero bisogno, al di là di questa decisione?',
     // Autenticità (4-6)
     'Da cosa potrebbe proteggerti inconsciamente questa decisione?',
     'Quale percorso ti avvicinerebbe di più al tuo vero io?',
     'Cosa sceglieresti se nessuno stesse guardando?',
     // Prospettiva temporale (7-9)
     'Come vedresti questa decisione tra dieci anni?',
-    'Cosa ti ha portato a punti di svolta simili in passato?',
+    'Cosa ti ha aiutato in passato, in momenti di svolta simili?',
     'Quale decisione passata ti dà ancora forza oggi?',
     // Valori e Priorità (10-12)
-    'Cosa conta di più per te in questa decisione – sicurezza, crescita o libertà?',
-    'Quali dei tuoi valori sono toccati da questa decisione?',
-    'A cosa sei disposto a rinunciare per ottenere ciò che vuoi veramente?',
+    'Cosa conta di più per te in questa decisione: sicurezza, crescita o libertà?',
+    'Quali tuoi valori sono toccati da questa decisione?',
+    'A cosa sei disposto a rinunciare per ottenere ciò che vuoi davvero?',
   ],
 
   // Reading Topics - SEO ottimizzato per parole chiave
-  'reading.topic.love': 'Tarot Amore Online – Interpretazioni Personali',
-  'reading.topic.career': 'Tarot Carriera Online – Professione e Finanze',
+  'reading.topic.love': 'Tarocchi dell’amore online: letture personali',
+  'reading.topic.career': 'Tarocchi del lavoro online: carriera e finanze',
   'reading.topic.decision':
-    'Decisioni e Percorso di Vita – Stesa di Tarot Online',
-  'reading.topic.personal': 'Sviluppo Personale – Lettura Tarot Online',
-  'reading.topic.family': 'Famiglia e Ambiente',
-  'reading.topic.spiritual': 'Percorso Spirituale e Significato',
-  'reading.topic.general': 'Domanda Aperta / Generale',
+    'Decisioni e percorso di vita: stesa dei tarocchi online',
+  'reading.topic.personal': 'Crescita personale: lettura dei tarocchi online',
+  'reading.topic.family': 'Famiglia e persone care',
+  'reading.topic.spiritual': 'Percorso spirituale e senso della vita',
+  'reading.topic.general': 'Domanda aperta / generale',
 
   // Reading Subtopics - Love - SEO ottimizzato per "tarot amore online"
-  'reading.subtopic.love.newLove': 'Trova Amore Online con Tarot',
-  'reading.subtopic.love.existing': 'Tarot Amore Online – Lettura Relazione',
+  'reading.subtopic.love.newLove': 'Nuovo amore: chiedi ai tarocchi',
+  'reading.subtopic.love.existing': 'Tarocchi dell’amore: la tua relazione',
   'reading.subtopic.love.separation':
-    'Lettura Separazione – Tarot Online Interpretato',
-  'reading.subtopic.love.trust': 'Fiducia e Gelosia – Stesa di Tarot Online',
-  'reading.subtopic.love.distance': 'Relazione a Distanza',
-  'reading.subtopic.love.selfLove': 'Amore per Sé Stessi',
+    'Separazione: lettura dei tarocchi online',
+  'reading.subtopic.love.trust': 'Fiducia e gelosia: stesa dei tarocchi',
+  'reading.subtopic.love.distance': 'Relazione a distanza',
+  'reading.subtopic.love.selfLove': 'Amore per se stessi',
 
   // Reading Subtopics - Career - SEO ottimizzato per "tarot carriera online"
   'reading.subtopic.career.change':
-    'Cambio di Lavoro – Esplora con Tarot Online',
+    'Cambio di lavoro: esploralo con i tarocchi',
   'reading.subtopic.career.development':
-    'Sviluppo della Carriera – Stesa Tarot Online',
+    'Crescita professionale: stesa dei tarocchi',
   'reading.subtopic.career.climate':
-    'Ambiente di Lavoro – Lettura Tarot Online',
-  'reading.subtopic.career.selfEmployed': 'Lavoro Autonomo – Tarot Online',
+    'Clima di lavoro: lettura dei tarocchi',
+  'reading.subtopic.career.selfEmployed': 'Lavoro autonomo: tarocchi online',
   'reading.subtopic.career.finance':
-    'Decisione Finanziaria – Tarot Online Interpretato',
+    'Decisione finanziaria: tarocchi online',
   'reading.subtopic.career.balance':
-    'Equilibrio Vita-Lavoro – Lettura Tarot Online',
+    'Equilibrio tra lavoro e vita privata',
 
   // Reading Subtopics - Decision - SEO ottimizzato per "tarot decisione online"
   'reading.subtopic.decision.important':
-    'Decisione Importante – Stesa Tarot Online',
+    'Decisione importante: stesa dei tarocchi',
   'reading.subtopic.decision.change':
-    'Cambiamento di Vita – Lettura Tarot Online',
-  'reading.subtopic.decision.move': 'Trasloco e Nuovo Inizio – Tarot Online',
-  'reading.subtopic.decision.priorities': 'Stabilire Priorità – Tarot Online',
+    'Svolta nella vita: lettura dei tarocchi',
+  'reading.subtopic.decision.move': 'Trasloco e nuovo inizio: tarocchi online',
+  'reading.subtopic.decision.priorities': 'Stabilire le priorità: tarocchi online',
   'reading.subtopic.decision.past':
-    'Chiudere col Passato – Lettura Tarot Online',
+    'Chiudere con il passato: lettura dei tarocchi',
 
   // Reading Subtopics - Personal - SEO ottimizzato per "imparare a leggere tarot online"
-  'reading.subtopic.personal.identity': 'Scoperta di Sé – Impara Tarot Online',
-  'reading.subtopic.personal.blocks': 'Rompere i Blocchi – Stesa Tarot Online',
+  'reading.subtopic.personal.identity': 'Scoprire se stessi con i tarocchi',
+  'reading.subtopic.personal.blocks': 'Sciogliere i blocchi: stesa dei tarocchi',
   'reading.subtopic.personal.strengths':
-    'Riconoscere i Punti di Forza – Lettura Tarot Online',
+    'Riconoscere i tuoi punti di forza',
   'reading.subtopic.personal.fears':
-    'Superare le Paure – Tarot Online Interpretato',
+    'Superare le paure: tarocchi online',
   'reading.subtopic.personal.goals':
-    'Definire gli Obiettivi – Lettura Tarot Online',
+    'Definire gli obiettivi: lettura dei tarocchi',
 
   // Reading Subtopics - Family
-  'reading.subtopic.family.conflicts': 'Conflitti Familiari',
-  'reading.subtopic.family.parentChild': 'Relazione Genitori-Figli',
+  'reading.subtopic.family.conflicts': 'Conflitti familiari',
+  'reading.subtopic.family.parentChild': 'Rapporto genitori-figli',
   'reading.subtopic.family.friendships': 'Amicizie',
-  'reading.subtopic.family.boundaries': 'Stabilire Confini',
+  'reading.subtopic.family.boundaries': 'Porre dei limiti',
   'reading.subtopic.family.reconciliation': 'Riconciliazione',
 
   // Reading Subtopics - Spiritual
-  'reading.subtopic.spiritual.meaning': 'Trovare il Senso della Vita',
-  'reading.subtopic.spiritual.development': 'Sviluppo Spirituale',
-  'reading.subtopic.spiritual.intuition': "Rafforzare l'Intuizione",
-  'reading.subtopic.spiritual.letGo': 'Imparare a Lasciare Andare',
-  'reading.subtopic.spiritual.peace': 'Pace Interiore',
+  'reading.subtopic.spiritual.meaning': 'Trovare il senso della vita',
+  'reading.subtopic.spiritual.development': 'Crescita spirituale',
+  'reading.subtopic.spiritual.intuition': "Rafforzare l'intuizione",
+  'reading.subtopic.spiritual.letGo': 'Imparare a lasciar andare',
+  'reading.subtopic.spiritual.peace': 'Pace interiore',
 
   // Reading Subtopics - General
-  'reading.subtopic.general.orientation': 'Orientamento Generale',
-  'reading.subtopic.general.daily': 'Impulso Quotidiano',
-  'reading.subtopic.general.weekly': 'Anteprima Settimanale',
-  'reading.subtopic.general.free': 'Domanda Libera',
+  'reading.subtopic.general.orientation': 'Orientamento generale',
+  'reading.subtopic.general.daily': 'Impulso del giorno',
+  'reading.subtopic.general.weekly': 'Uno sguardo alla settimana',
+  'reading.subtopic.general.free': 'Domanda libera',
 
   // Suit names for reading
   'legung.suit.major': 'Arcani Maggiori',
@@ -1126,9 +1126,9 @@ export const it = {
   'legung.suit.pentacles': 'Denari',
 
   // Suit distribution
-  'legung.result.suitDistribution.title': 'Composizione Elementale',
+  'legung.result.suitDistribution.title': 'Distribuzione degli elementi',
   'legung.result.suitDistribution.hint':
-    'La distribuzione dei semi mostra quali aree della vita sono particolarmente trattate in questa lettura.',
+    'La distribuzione dei semi mostra quali ambiti della vita hanno più peso in questa lettura.',
 
   // Zodiac Signs
   'zodiac.capricorn': 'Capricorno',
@@ -1154,8 +1154,8 @@ export const it = {
     'temerario, temperamentale, potente',
     'assertivo, orientato agli obiettivi, autentico',
     'motivato, indipendente, vitale',
-    'avanzando coraggiosamente, vivace, diretto',
-    'impavido, energetico, deciso',
+    'intraprendente, vivace, diretto',
+    'impavido, energico, deciso',
     'competitivo, entusiasta, aperto',
     "orientato all'azione, ispiratore, sincero",
   ],
@@ -1163,7 +1163,7 @@ export const it = {
     'ha bisogno di passione e movimento',
     'cerca esperienze emotive intense',
     'ama la caccia e la conquista',
-    'ha bisogno di libertà nella connessione',
+    'ha bisogno di libertà nella relazione',
     'è leale quando il fuoco brucia',
     'mostra sentimenti attraverso azioni',
     'cerca un partner alla pari',
@@ -1223,7 +1223,7 @@ export const it = {
     'apprezza i rituali romantici',
     'costruisce lentamente ma durevolmente',
     'valorizza momenti di piacere condiviso',
-    'mostra amore attraverso le cure',
+    'mostra amore prendendosi cura dell’altro',
     'ha bisogno di presenza fisica',
     'è possessivo per amore',
     'cerca un partner affidabile',
@@ -1234,8 +1234,8 @@ export const it = {
     'costruisce fondamenta solide',
     'è abile finanziariamente',
     'valorizza la sicurezza materiale',
-    'lavora metodicamente e accuratamente',
-    'ha resistenza per progetti lunghi',
+    'lavora con metodo e accuratezza',
+    'ha la tenacia per i progetti lunghi',
     'è affidabile e puntuale',
     'crea valore attraverso la costanza',
     'preferisce compiti pratici',
@@ -1248,11 +1248,11 @@ export const it = {
     'decide dopo attenta considerazione',
     'si fida di metodi collaudati',
     'prende tempo per scelte importanti',
-    'considera conseguenze pratiche',
+    'valuta le conseguenze pratiche',
     'resta fedele alle decisioni prese',
     'segue il buon senso',
     'considera aspetti finanziari',
-    'ascolta le sensazioni corporee',
+    'ascolta le sensazioni del corpo',
     'sceglie la via sicura',
     'decide con i piedi per terra',
     "si fida dell'esperienza",
@@ -1267,8 +1267,8 @@ export const it = {
     'mutevole, interessato, eloquente',
     'mentalmente agile, desideroso di imparare, aperto',
     'giocoso, curioso, socievole',
-    'arguto, divertente, aereo',
-    'cercatore di conoscenza, connettore, giovane',
+    'arguto, divertente, leggero',
+    'assetato di sapere, capace di creare legami, giovanile',
     'sfaccettato, vivace, spiritoso',
   ],
   'zodiacProfile.gemini.love': [
@@ -1283,7 +1283,7 @@ export const it = {
     'ha bisogno di connessione mentale',
     'è affascinante e divertente',
     'cerca un partner flessibile',
-    'ama scoperte condivise',
+    'ama scoprire cose nuove insieme',
   ],
   'zodiacProfile.gemini.career': [
     'versatile, impara velocemente',
@@ -1300,17 +1300,17 @@ export const it = {
     'ama lavorare in team',
   ],
   'zodiacProfile.gemini.decision': [
-    'pensa in opzioni, cambia prospettive',
+    'ragiona per alternative, cambia prospettiva',
     'valuta molte possibilità',
-    'decide pensando',
+    'decide ragionando',
     'raccoglie informazioni prima di scegliere',
     'può cambiare idea e adattarsi',
     'ascolta argomenti logici',
     'ama discutere decisioni',
     'vede chiaramente pro e contro',
-    'decide mentalmente e razionalmente',
+    'decide con la testa, in modo razionale',
     'resta flessibile con nuovi fatti',
-    'usa la comunicazione per chiarezza',
+    'parla per fare chiarezza',
     'si fida del potere del ragionamento',
   ],
   'zodiacProfile.cancer.character': [
@@ -1322,7 +1322,7 @@ export const it = {
     'orientato ai sentimenti, altruista, radicato',
     'intuitivo, lunatico, familiare',
     'protettivo, gentile, profondo',
-    'nutriente, emotivamente intelligente, fedele',
+    'accudente, emotivamente intelligente, fedele',
     'materno/paterno, sensibile, riservato',
     'casalingo, ricco di ricordi, caloroso',
     'emotivamente profondo, premuroso, interiormente forte',
@@ -1334,7 +1334,7 @@ export const it = {
     'ricorda momenti speciali',
     'è profondamente leale e devoto',
     'ha bisogno di sicurezza emotiva',
-    'ama attraverso cure e cucina',
+    'ama prendendosi cura e cucinando',
     'cerca un partner protettivo',
     'è sensibile al rifiuto',
     'mantiene tradizioni romantiche',
@@ -1344,15 +1344,15 @@ export const it = {
   'zodiacProfile.cancer.career': [
     "agisce d'istinto",
     'si prende cura del team',
-    'crea atmosfera di lavoro familiare',
+    'crea un clima di lavoro familiare',
     'è leale verso il datore di lavoro',
     'lavora con intelligenza emotiva',
-    'ha buon senso per gli umori',
-    'supporta colleghi con premura',
+    'percepisce bene gli stati d’animo',
+    'sostiene i colleghi con premura',
     'ricorda dettagli importanti',
     'crea sicurezza e struttura',
     'lavora meglio in ambiente familiare',
-    'è un curatore naturale',
+    'si prende cura degli altri per natura',
     'porta calore al team',
   ],
   'zodiacProfile.cancer.decision': [
@@ -1360,7 +1360,7 @@ export const it = {
     'è guidato dai sentimenti',
     "si fida profondamente dell'intuizione",
     "considera l'impatto emotivo",
-    'dorme sulle decisioni importanti',
+    'sulle decisioni importanti ci dorme sopra',
     "ascolta l'istinto",
     'include la famiglia nelle decisioni',
     'pesa i costi emotivi',
@@ -1372,7 +1372,7 @@ export const it = {
   'zodiacProfile.leo.character': [
     'sicuro di sé, caloroso, creativo',
     'generoso, orgoglioso, carismatico',
-    'radiante, leale, leader',
+    'raggiante, leale, nato per guidare',
     'drammatico, cordiale, regale',
     'entusiasta, coraggioso, magnetico',
     'creativo, solare, sicuro di sé',
@@ -1388,7 +1388,7 @@ export const it = {
     'ama gesti generosi',
     'è fedele e protettivo',
     'ha bisogno di ammirazione e riconoscimento',
-    'coccola il partner regalmente',
+    'vizia il partner come un re',
     'mostra sentimenti apertamente e con orgoglio',
     'cerca un compagno leale',
     'ama il dramma romantico',
@@ -1432,19 +1432,19 @@ export const it = {
     'metodico, coscienzioso, riservato',
     'preciso, diligente, attento alla salute',
     'critico, organizzato, affidabile',
-    'perfezionista, servitore, intelligente',
+    'perfezionista, disponibile, intelligente',
     'minuzioso, radicato, attento',
     'sistematico, autocritico, puro',
     'razionale, premuroso, utile',
-    'perspicace, umile, preoccupato',
-    'analitico, pratico, supportivo',
+    'perspicace, umile, apprensivo',
+    'analitico, pratico, di supporto',
   ],
   'zodiacProfile.virgo.love': [
     'mostra sentimenti attraverso azioni',
-    'serve e supporta il partner',
+    'si mette al servizio del partner',
     'è attento ai piccoli dettagli',
     'ha bisogno di ordine anche in amore',
-    'analizza relazioni attentamente',
+    'analizza con attenzione le relazioni',
     'è fedele e affidabile',
     "mostra amore attraverso l'aiuto",
     'è riservato ma profondo',
@@ -1456,7 +1456,7 @@ export const it = {
   'zodiacProfile.virgo.career': [
     'orientato ai dettagli, affidabile',
     'eccellente in analisi e pianificazione',
-    'lavora precisamente e accuratamente',
+    'lavora con precisione e accuratezza',
     'è il risolutore di problemi del team',
     'presta attenzione a qualità e standard',
     'organizza con sistema e struttura',
@@ -1464,14 +1464,14 @@ export const it = {
     'migliora continuamente i processi',
     'offre soluzioni pratiche',
     'lavora silenziosamente ma efficacemente',
-    'è un dipendente prezioso',
+    'è un collaboratore prezioso',
     'porta ordine nel caos',
   ],
   'zodiacProfile.virgo.decision': [
     'esamina fatti e conseguenze',
     'analizza attentamente tutti i dettagli',
     'pesa pro e contro',
-    'decide razionalmente e praticamente',
+    'decide in modo razionale e pratico',
     'raccoglie tutte le informazioni necessarie',
     'ascolta la ragione',
     'fa liste e piani',
@@ -1483,16 +1483,16 @@ export const it = {
   ],
   'zodiacProfile.libra.character': [
     'cerca armonia, diplomatico',
-    'estetico, equilibratore, affascinante',
+    'raffinato, equilibrato, affascinante',
     'giusto, orientato alla coppia, elegante',
     'pacifico, colto, indeciso',
     'cooperativo, aggraziato, socievole',
     "equilibrato, amante dell'arte, mediatore",
     'cortese, idealista, orientato al partner',
-    "giusto, affascinante, apprezzatore d'arte",
+    "giusto, affascinante, sensibile all'arte",
     'pronto al compromesso, amabile, elegante',
-    'cercatore di armonia, estetico, sociale',
-    'equilibratore, diplomatico, amichevole',
+    'in cerca di armonia, raffinato, socievole',
+    'conciliante, diplomatico, amichevole',
     'giusto, romantico, equilibrato',
   ],
   'zodiacProfile.libra.love': [
@@ -1511,15 +1511,15 @@ export const it = {
   ],
   'zodiacProfile.libra.career': [
     'bravo a mediare e pianificare',
-    'crea lavoro di squadra armonioso',
-    'ha senso per estetica e design',
+    'crea un lavoro di squadra armonioso',
+    'ha gusto per l’estetica e il design',
     'è diplomatico e giusto',
     'lavora meglio in partnership',
     'unisce lati diversi',
     'ha occhio per la bellezza',
     'è un mediatore naturale',
-    'valorizza ambiente di lavoro equo',
-    'lavora in modo colto e stiloso',
+    'tiene a un ambiente di lavoro equo',
+    'lavora con gusto e stile',
     'media nei conflitti',
     'porta equilibrio al team',
   ],
@@ -1534,7 +1534,7 @@ export const it = {
     "decide per l'equilibrio",
     'odia decisioni ingiuste',
     'ha bisogno di tempo per pesare',
-    'cerca compromesso e equità',
+    'cerca compromesso ed equità',
     'decide in partnership',
   ],
   'zodiacProfile.scorpio.character': [
@@ -1542,14 +1542,14 @@ export const it = {
     'appassionato, misterioso, potente',
     'penetrante, leale, trasformativo',
     'magnetico, focalizzato, emotivo',
-    'controllato, investigatore, intenso',
+    'controllato, indagatore, intenso',
     'profondo, volitivo, misterioso',
     'ambizioso, complesso, psicologico',
     'strategico, persistente, appassionato',
     'irremovibile, sensibile, intenso',
     'rigenerativo, leale, penetrante',
     'potente, intuitivo, intransigente',
-    'trasformatore, focalizzato, profondo',
+    'capace di trasformarsi, concentrato, profondo',
   ],
   'zodiacProfile.scorpio.love': [
     'prova emozioni molto intensamente',
@@ -1558,7 +1558,7 @@ export const it = {
     'ha bisogno di legame emotivo profondo',
     'è leale fino alla fine',
     'perdona difficilmente, ama profondamente',
-    'cerca connessione di anime',
+    'cerca un legame tra anime',
     'è geloso per amore',
     'si trasforma attraverso le relazioni',
     'ha bisogno di onestà e profondità',
@@ -1566,7 +1566,7 @@ export const it = {
     "vive l'amore come trasformazione",
   ],
   'zodiacProfile.scorpio.career': [
-    'lavora focalizzato e strategicamente',
+    'lavora in modo concentrato e strategico',
     'va al fondo delle cose',
     'è irremovibile nelle crisi',
     'ha perseveranza e focus',
@@ -1582,14 +1582,14 @@ export const it = {
   'zodiacProfile.scorpio.decision': [
     'va costantemente in profondità',
     'analizza motivi nascosti',
-    'decide strategicamente e riflessivamente',
+    'decide in modo strategico e ponderato',
     "si fida dell'intuizione profonda",
     'pesa potere e controllo',
     'decide con intensità',
     'ascolta la conoscenza istintiva',
-    'ricerca tutti i retroscena',
+    'indaga tutti i retroscena',
     'resta fedele alle decisioni prese',
-    'decide trasformativamente',
+    'decide per trasformare',
     'segue la verità interiore',
     'prende decisioni con profondità',
   ],
@@ -1597,14 +1597,14 @@ export const it = {
     'ottimista, amante della libertà',
     'avventuroso, filosofico, onesto',
     'lungimirante, entusiasta, indipendente',
-    'aperto, umoristico, cercatore di conoscenza',
+    'aperto, spiritoso, assetato di sapere',
     'cosmopolita, idealista, spontaneo',
     'generoso, viaggiatore, diretto',
     'visionario, spirito libero, ottimista',
     'atletico, filosofico, gioviale',
     'espansivo, onesto, ispiratore',
     'amante della libertà, avventuroso, positivo',
-    'cercatore di fortuna, aperto, saggio',
+    'fortunato, aperto, saggio',
     'entusiasta, senza legami, orientato al significato',
   ],
   'zodiacProfile.sagittarius.love': [
@@ -1613,7 +1613,7 @@ export const it = {
     'è un partner onesto',
     'ha bisogno di connessione filosofica',
     'cerca un compagno di viaggio',
-    'ama romanticismo spontaneo',
+    'ama il romanticismo spontaneo',
     'è ottimista in amore',
     'ha bisogno di crescita e sviluppo',
     'è fedele ma amante della libertà',
@@ -1623,7 +1623,7 @@ export const it = {
   ],
   'zodiacProfile.sagittarius.career': [
     'visionario, pensa in grande',
-    'ispira altri con idee',
+    'ispira gli altri con le sue idee',
     'lavora meglio con libertà',
     'cerca significato e scopo',
     'è un insegnante naturale',
@@ -1637,17 +1637,17 @@ export const it = {
   ],
   'zodiacProfile.sagittarius.decision': [
     'segue il significato interiore',
-    'decide ottimisticamente e coraggiosamente',
+    'decide con ottimismo e coraggio',
     'si fida dei buoni risultati',
     'sceglie il sentiero della libertà',
     'segue convinzioni filosofiche',
-    'decide spontaneamente e apertamente',
+    'decide in modo spontaneo e aperto',
     'ascolta la saggezza interiore',
-    "sceglie l'avventura sulla sicurezza",
+    "preferisce l'avventura alla sicurezza",
     'decide con lungimiranza',
     'segue la chiamata del cuore',
     'si fida del destino',
-    'decide orientato al futuro',
+    'decide guardando al futuro',
   ],
   'zodiacProfile.capricorn.character': [
     'responsabile, disciplinato',
@@ -1679,13 +1679,13 @@ export const it = {
   ],
   'zodiacProfile.capricorn.career': [
     'orientato agli obiettivi, strutturato',
-    'sale la scala della carriera',
+    'scala i gradini della carriera',
     'è un manager naturale',
-    'lavora disciplinatamente e persistentemente',
+    'lavora con disciplina e costanza',
     'costruisce successo passo dopo passo',
     'è professionale e competente',
     'assume responsabilità volentieri',
-    'pianifica a lungo termine e strategicamente',
+    'pianifica a lungo termine, con strategia',
     'è rispettato e affidabile',
     'lavora duramente per il successo',
     'ha autorità e dignità',
@@ -1694,13 +1694,13 @@ export const it = {
   'zodiacProfile.capricorn.decision': [
     'pensa a lungo termine',
     'pesa conseguenze pratiche',
-    'decide strategicamente e riflessivamente',
-    'considera implicazioni di carriera',
+    'decide in modo strategico e ponderato',
+    'valuta le ricadute sulla carriera',
     'pianifica attentamente prima di decidere',
     'sceglie il percorso collaudato',
     'ascolta esperienza e tradizione',
     'decide responsabilmente',
-    'esamina rischi a fondo',
+    'esamina a fondo i rischi',
     'segue un piano chiaro',
     'decide per la stabilità',
     'si fida del duro lavoro',
@@ -1716,7 +1716,7 @@ export const it = {
     "rivoluzionario, amante dell'amicizia, unico",
     'analitico, umanitario, diverso',
     'progressista, libero pensatore, cosmico',
-    'altruista, cool, innovativo',
+    'altruista, distaccato, innovativo',
     'impersonale, creativo, umanista',
   ],
   'zodiacProfile.aquarius.love': [
@@ -1729,27 +1729,27 @@ export const it = {
     'sorprende con originalità',
     'è uno spirito libero nelle relazioni',
     'cerca un partner affine',
-    'ama romanticismo insolito',
+    'ama il romanticismo insolito',
     'ha bisogno di stimolazione mentale',
     'è amichevole e aperto',
   ],
   'zodiacProfile.aquarius.career': [
     'innovativo, non convenzionale',
-    'pensa avanti e visionario',
+    'lungimirante e visionario',
     'lavora per il bene comune',
     'porta idee originali',
     'è un riformatore naturale',
-    'lavora meglio indipendentemente',
+    'lavora meglio in autonomia',
     'connette persone e idee',
     'è esperto di tecnologia',
     'difende gli ideali',
     'rivoluziona vecchie strutture',
-    'è un giocatore di squadra con peculiarità',
+    'fa squadra, ma a modo suo',
     'lavora per il futuro',
   ],
   'zodiacProfile.aquarius.decision': [
     'segue le proprie idee',
-    'decide razionalmente e obiettivamente',
+    'decide in modo razionale e obiettivo',
     'ascolta la ragione',
     'sceglie il percorso non convenzionale',
     'considera il quadro generale',
@@ -1757,7 +1757,7 @@ export const it = {
     'segue valori umanitari',
     'pensa alla comunità',
     'è aperto a nuovi approcci',
-    'decide indipendentemente e liberamente',
+    'decide in modo libero e indipendente',
     'ascolta convinzioni interiori',
     'sceglie il percorso innovativo',
   ],
@@ -1767,17 +1767,17 @@ export const it = {
     'sensibile, artistico, senza confini',
     'spirituale, fantasioso, gentile',
     'mistico, romantico, profondo',
-    'comprensivo, sacrificato, visionario',
+    'comprensivo, pronto al sacrificio, visionario',
     'ricettivo, fluido, poetico',
     'onirico, empatico, trascendente',
-    'devoto, perdonante, sensitivo',
+    'devoto, indulgente, sensitivo',
     'artistico, intuitivo, spirituale',
     'compassionevole, idealista, magico',
     'romantico, guaritore, senza confini',
   ],
   'zodiacProfile.pisces.love': [
     "cerca una profonda connessione dell'anima",
-    'ama incondizionatamente e devotamente',
+    'ama in modo incondizionato e devoto',
     'è ricettivo al romanticismo',
     'ha bisogno di connessione spirituale',
     'si dona completamente in amore',
@@ -1786,7 +1786,7 @@ export const it = {
     "ama a livello dell'anima",
     'può lasciare che i confini sfumino',
     'è romantico e idealista',
-    'cerca fusione con il partner',
+    'cerca la fusione con il partner',
     'ama attraverso compassione e comprensione',
   ],
   'zodiacProfile.pisces.career': [
@@ -1795,17 +1795,17 @@ export const it = {
     'ha talento artistico',
     'è empatico nelle interazioni',
     'segue la guida interiore',
-    'lavora meglio in professioni di guarigione',
+    'dà il meglio nelle professioni di cura',
     'porta creatività e visione',
     'è flessibile e adattabile',
     'ha sensibilità per le persone',
     'lavora con fantasia e sentimento',
-    'supporta altri disinteressatamente',
+    'aiuta gli altri in modo disinteressato',
     'crea arte e bellezza',
   ],
   'zodiacProfile.pisces.decision': [
     'segue immagini interiori',
-    'decide intuitivamente ed emotivamente',
+    'decide con intuito ed emozione',
     'ascolta sogni e visioni',
     'è guidato dai sentimenti',
     'si fida della guida spirituale',
@@ -1813,20 +1813,20 @@ export const it = {
     'segue il flusso della vita',
     'ascolta la voce interiore silenziosa',
     'sceglie col cuore',
-    "lascia che l'intuizione guidi",
+    "si lascia guidare dall'intuizione",
     'decide per empatia',
     "si fida dell'universo",
   ],
 
   // Astrological Context Section
-  'zodiacContext.title': 'Il Tuo Profilo Astrologico',
+  'zodiacContext.title': 'Il tuo profilo astrologico',
   'zodiacContext.subtitle': 'Come il tuo segno solare influenza questa lettura',
   'zodiacContext.decisionStyle': 'Il tuo stile decisionale',
   'zodiacContext.characterLabel': 'Carattere',
   'zodiacContext.topicLabel': 'Per il tuo tema',
 
   // Age Gate
-  'ageGate.title': "Verifica dell'Età",
+  'ageGate.title': "Verifica dell'età",
   'ageGate.text':
     "L'uso di questa piattaforma è consentito solo a persone di età pari o superiore a 18 anni.",
   'ageGate.confirm': 'Confermo di avere almeno 18 anni.',
@@ -1849,130 +1849,130 @@ export const it = {
   'common.retry': 'Riprova',
 
   // Legal - Imprint
-  'legal.imprint.title': 'Note Legali',
+  'legal.imprint.title': 'Note legali',
   'legal.imprint.legalInfo':
-    "Informazioni secondo l'Art. 3 UWG / Legge Svizzera",
-  'legal.imprint.operator': 'Operatore',
+    "Informazioni ai sensi dell'art. 3 LCSl (UWG) / diritto svizzero",
+  'legal.imprint.operator': 'Gestore',
   'legal.imprint.address': 'Indirizzo',
-  'legal.imprint.contact': 'Contatto',
-  'legal.imprint.register': 'Iscrizione al Registro di Commercio',
-  'legal.imprint.responsible': 'Responsabile del Contenuto',
-  'legal.imprint.liability': 'Esclusione di Responsabilità',
-  'legal.imprint.contentTitle': 'Contenuto del Sito Web',
+  'legal.imprint.contact': 'Contatti',
+  'legal.imprint.register': 'Iscrizione al registro di commercio',
+  'legal.imprint.responsible': 'Responsabile dei contenuti',
+  'legal.imprint.liability': 'Esclusione di responsabilità',
+  'legal.imprint.contentTitle': 'Contenuti del sito',
   'legal.imprint.contentText1':
-    "Il contenuto di questo sito web è stato creato con la massima cura. Tuttavia, non possiamo garantire l'accuratezza, completezza o attualità del contenuto.",
+    "I contenuti di questo sito sono stati realizzati con la massima cura. Tuttavia, non possiamo garantirne l'esattezza, la completezza o l'attualità.",
   'legal.imprint.contentText2':
-    'Le letture di tarocchi e gli impulsi astrologici offerti su questa piattaforma sono esclusivamente per riflessione personale e intrattenimento. Non costituiscono previsioni, garanzie o consulenza professionale.',
-  'legal.imprint.linksTitle': 'Responsabilità per i Link',
+    'Le letture dei tarocchi e gli spunti astrologici offerti su questa piattaforma servono esclusivamente alla riflessione personale e all’intrattenimento. Non costituiscono previsioni, garanzie né consulenza professionale.',
+  'legal.imprint.linksTitle': 'Responsabilità per i link',
   'legal.imprint.linksText':
-    'Il nostro sito web può contenere link a siti web esterni di terzi sul cui contenuto non abbiamo alcuna influenza. Il rispettivo fornitore è sempre responsabile del contenuto delle pagine collegate.',
-  'legal.imprint.copyrightTitle': "Diritti d'Autore",
+    'Il nostro sito può contenere link a siti esterni di terzi, sui cui contenuti non abbiamo alcuna influenza. Dei contenuti delle pagine collegate risponde sempre il rispettivo gestore.',
+  'legal.imprint.copyrightTitle': "Diritto d'autore",
   'legal.imprint.copyrightText':
     "Il contenuto e le opere create su questo sito web sono soggetti alla legge svizzera sul diritto d'autore. La riproduzione, modifica, distribuzione e qualsiasi tipo di sfruttamento al di fuori dei limiti del diritto d'autore richiedono il consenso scritto del rispettivo autore o creatore.",
 
   // Legal - Privacy
-  'legal.privacy.title': 'Informativa sulla Privacy',
+  'legal.privacy.title': 'Informativa sulla privacy',
   'legal.privacy.intro':
-    "Questa informativa sulla privacy spiega la natura, la portata e lo scopo del trattamento dei dati personali su 4mytarot.com. Rispettiamo le disposizioni del Regolamento Generale sulla Protezione dei Dati dell'UE (GDPR) e della Legge Svizzera sulla Protezione dei Dati (DSG / revDSG).",
-  'legal.privacy.section1': '1. Entità Responsabile',
-  'legal.privacy.section2': '2. Raccolta e Archiviazione dei Dati Personali',
-  'legal.privacy.section2_1': '2.1 Dati Raccolti Automaticamente',
+    "Questa informativa sulla privacy spiega la natura, la portata e lo scopo del trattamento dei dati personali su 4mytarot.com. Rispettiamo le disposizioni del Regolamento generale sulla protezione dei dati dell'UE (GDPR) e della Legge federale svizzera sulla protezione dei dati (LPD / nLPD).",
+  'legal.privacy.section1': '1. Titolare del trattamento',
+  'legal.privacy.section2': '2. Raccolta e conservazione dei dati personali',
+  'legal.privacy.section2_1': '2.1 Dati raccolti automaticamente',
   'legal.privacy.section2_1_intro':
-    'Quando visiti il nostro sito web, vengono raccolti automaticamente i seguenti dati:',
+    'Quando visiti il nostro sito, vengono raccolti automaticamente i seguenti dati:',
   'legal.privacy.section2_1_item1':
-    'Indirizzo IP (archiviato in forma anonima)',
+    'Indirizzo IP (conservato in forma anonima)',
   'legal.privacy.section2_1_item2': 'Data e ora di accesso',
   'legal.privacy.section2_1_item3': 'Tipo e versione del browser',
   'legal.privacy.section2_1_item4': 'Sistema operativo utilizzato',
   'legal.privacy.section2_1_item5': 'URL di riferimento',
   'legal.privacy.section2_1_outro':
-    'Questi dati sono necessari per la fornitura tecnica del sito web e per migliorare i nostri servizi.',
-  'legal.privacy.section2_2': '2.2 Dati Forniti Volontariamente',
+    'Questi dati sono necessari per il funzionamento tecnico del sito e per migliorare i nostri servizi.',
+  'legal.privacy.section2_2': '2.2 Dati forniti volontariamente',
   'legal.privacy.section2_2_intro':
     'Quando utilizzi la nostra funzione di lettura, puoi fornire volontariamente i seguenti dati:',
   'legal.privacy.section2_2_item1': 'La tua domanda (campo di testo libero)',
   'legal.privacy.section2_2_item2':
-    'Data di nascita (opzionale, per personalizzazione astrologica)',
+    'Data di nascita (facoltativa, per la personalizzazione astrologica)',
   'legal.privacy.section2_2_item3':
     'Dati di contatto quando usi il modulo di contatto',
   'legal.privacy.section2_2_outro':
-    'Questi dati vengono utilizzati solo per fornire il servizio richiesto e non vengono archiviati permanentemente a meno che tu non sia registrato.',
-  'legal.privacy.section3': '3. Scopo del Trattamento dei Dati',
+    'Questi dati vengono usati solo per fornire il servizio richiesto e non vengono conservati in modo permanente, a meno che tu non sia registrato.',
+  'legal.privacy.section3': '3. Finalità del trattamento dei dati',
   'legal.privacy.section3_item1': 'Fornitura delle funzioni della piattaforma',
-  'legal.privacy.section3_item2': 'Personalizzazione delle letture di tarocchi',
+  'legal.privacy.section3_item2': 'Personalizzazione delle letture dei tarocchi',
   'legal.privacy.section3_item3': 'Risposta alle richieste di contatto',
   'legal.privacy.section3_item4':
     'Elaborazione dei pagamenti (per servizi a pagamento)',
   'legal.privacy.section3_item5': 'Miglioramento dei nostri servizi',
-  'legal.privacy.section4': '4. Divulgazione a Terzi',
+  'legal.privacy.section4': '4. Comunicazione a terzi',
   'legal.privacy.section4_intro':
     'Non condividiamo i tuoi dati personali con terzi a meno che:',
   'legal.privacy.section4_item1': 'Tu abbia dato il consenso esplicito',
   'legal.privacy.section4_item2': 'Esista un obbligo legale',
   'legal.privacy.section4_item3':
     'Sia necessario per adempiere al contratto (ad es. elaborazione dei pagamenti)',
-  'legal.privacy.section4_1': '4.1 Fornitori di Servizi',
+  'legal.privacy.section4_1': '4.1 Fornitori di servizi',
   'legal.privacy.section4_1_intro':
     'Lavoriamo con i seguenti fornitori di servizi:',
   'legal.privacy.section5': '5. Cookie',
   'legal.privacy.section5_text1':
-    'Il nostro sito web utilizza i cookie. I cookie sono piccoli file di testo memorizzati sul tuo dispositivo. Consentono un design user-friendly del sito web.',
+    'Il nostro sito utilizza i cookie. I cookie sono piccoli file di testo salvati sul tuo dispositivo e rendono il sito più semplice da usare.',
   'legal.privacy.section5_text2':
-    'Puoi impedire la memorizzazione dei cookie nelle impostazioni del browser. Tuttavia, ciò potrebbe limitare la funzionalità del sito web.',
-  'legal.privacy.section6': '6. I Tuoi Diritti',
+    'Puoi impedire il salvataggio dei cookie dalle impostazioni del browser. In tal caso, però, alcune funzioni del sito potrebbero essere limitate.',
+  'legal.privacy.section6': '6. I tuoi diritti',
   'legal.privacy.section6_intro':
     'Hai i seguenti diritti riguardo ai tuoi dati personali:',
   'legal.privacy.section6_item1':
-    'Diritto di accesso: Puoi richiedere informazioni sui tuoi dati archiviati',
+    'Diritto di accesso: puoi richiedere informazioni sui dati che conserviamo su di te',
   'legal.privacy.section6_item2':
-    'Diritto di rettifica: Puoi richiedere la correzione di dati inesatti',
+    'Diritto di rettifica: puoi richiedere la correzione di dati inesatti',
   'legal.privacy.section6_item3':
-    'Diritto alla cancellazione: Puoi richiedere la cancellazione dei tuoi dati',
+    'Diritto alla cancellazione: puoi richiedere la cancellazione dei tuoi dati',
   'legal.privacy.section6_item4':
-    'Limitazione: Puoi richiedere la limitazione del trattamento',
+    'Diritto di limitazione: puoi richiedere la limitazione del trattamento',
   'legal.privacy.section6_item5':
-    'Portabilità dei dati: Puoi ricevere i tuoi dati in un formato trasferibile',
+    'Portabilità dei dati: puoi ricevere i tuoi dati in un formato trasferibile',
   'legal.privacy.section6_item6':
-    'Diritto di opposizione: Puoi opporti al trattamento',
+    'Diritto di opposizione: puoi opporti al trattamento',
   'legal.privacy.section6_outro':
     'Per esercitare i tuoi diritti, contattaci a: datenschutz@4mytarot.com',
-  'legal.privacy.section7': '7. Sicurezza dei Dati',
+  'legal.privacy.section7': '7. Sicurezza dei dati',
   'legal.privacy.section7_text':
     'Utilizziamo misure di sicurezza tecniche e organizzative per proteggere i tuoi dati da manipolazione, perdita, distruzione o accesso non autorizzato. Ciò include la crittografia della trasmissione dei dati tramite SSL/TLS.',
-  'legal.privacy.section8': '8. Modifiche a questa Informativa sulla Privacy',
+  'legal.privacy.section8': '8. Modifiche alla presente informativa',
   'legal.privacy.section8_text':
-    'Ci riserviamo il diritto di adattare questa informativa sulla privacy per garantire che sia sempre conforme ai requisiti legali attuali o per implementare modifiche ai nostri servizi.',
+    'Ci riserviamo il diritto di aggiornare la presente informativa per mantenerla sempre conforme ai requisiti di legge o per recepire modifiche ai nostri servizi.',
 
   // Legal - Terms
-  'legal.terms.title': 'Termini e Condizioni',
-  'legal.terms.section1': '1. Ambito',
+  'legal.terms.title': 'Termini e condizioni',
+  'legal.terms.section1': '1. Ambito di applicazione',
   'legal.terms.section1_text':
-    'Questi Termini e Condizioni si applicano a tutti i servizi forniti attraverso la piattaforma 4mytarot.com. Utilizzando la piattaforma, accetti questi termini.',
+    'I presenti termini e condizioni si applicano a tutti i servizi forniti tramite la piattaforma 4mytarot.com. Utilizzando la piattaforma, accetti questi termini.',
   'legal.terms.section2': '2. Fornitore',
-  'legal.terms.section3': '3. Requisiti di Utilizzo',
-  'legal.terms.section3_1': '3.1 Età Minima',
+  'legal.terms.section3': '3. Requisiti di utilizzo',
+  'legal.terms.section3_1': '3.1 Età minima',
   'legal.terms.section3_1_text':
     "L'uso della piattaforma è consentito solo a persone che hanno compiuto 18 anni. Utilizzando la piattaforma, confermi di essere maggiorenne.",
-  'legal.terms.section3_2': '3.2 Scopo di Utilizzo',
+  'legal.terms.section3_2': '3.2 Finalità di utilizzo',
   'legal.terms.section3_2_text':
-    "La piattaforma è esclusivamente per riflessione personale e intrattenimento. L'uso commerciale o la ridistribuzione del contenuto senza permesso scritto è vietato.",
-  'legal.terms.section4': '4. Descrizione del Servizio',
+    "La piattaforma serve esclusivamente alla riflessione personale e all'intrattenimento. Sono vietati l'uso commerciale e la ridistribuzione dei contenuti senza autorizzazione scritta.",
+  'legal.terms.section4': '4. Descrizione del servizio',
   'legal.terms.section4_1': '4.1 Offerta',
   'legal.terms.section4_1_text':
-    '4mytarot.com offre letture di tarocchi automatizzate e impulsi astrologicamente migliorati. Il contenuto è generato algoritmicamente.',
-  'legal.terms.section4_2': '4.2 Nessuna Consulenza',
+    '4mytarot.com offre letture dei tarocchi automatizzate, arricchite da spunti astrologici. I contenuti sono generati da algoritmi.',
+  'legal.terms.section4_2': '4.2 Nessuna consulenza',
   'legal.terms.section4_2_text':
-    'Il contenuto non costituisce consulenza professionale. Non è consulenza medica, psicologica, legale o finanziaria. Per tali questioni, consulta professionisti qualificati.',
-  'legal.terms.section4_3': '4.3 Nessuna Garanzia',
+    'I contenuti non costituiscono consulenza professionale, né medica, psicologica, legale o finanziaria. Per queste questioni rivolgiti a professionisti qualificati.',
+  'legal.terms.section4_3': '4.3 Nessuna garanzia',
   'legal.terms.section4_3_text':
-    "Le letture di tarocchi e gli impulsi astrologici non costituiscono previsioni o garanzie. Non garantiamo l'accuratezza, completezza o idoneità del contenuto per alcuno scopo particolare.",
-  'legal.terms.section5': '5. Prezzi e Pagamento',
+    "Le letture dei tarocchi e gli spunti astrologici non costituiscono previsioni né garanzie. Non garantiamo l'esattezza, la completezza o l'idoneità dei contenuti a uno scopo particolare.",
+  'legal.terms.section5': '5. Prezzi e pagamento',
   'legal.terms.section5_1': '5.1 Prezzi',
   'legal.terms.section5_1_text':
-    'Tutti i prezzi sono in Euro (EUR) e sono prezzi finali comprensivi di tutti gli oneri di legge.',
-  'legal.terms.section5_2': '5.2 Elaborazione del Pagamento',
+    'Tutti i prezzi sono espressi in euro (EUR) e sono prezzi finali comprensivi di tutti gli oneri di legge.',
+  'legal.terms.section5_2': '5.2 Gestione dei pagamenti',
   'legal.terms.section5_2_text':
-    'Il pagamento viene elaborato tramite il fornitore di servizi di pagamento Stripe. Si applicano anche i termini di utilizzo di Stripe.',
+    'Il pagamento avviene tramite il fornitore di servizi di pagamento Stripe. Si applicano inoltre le condizioni d’uso di Stripe.',
   'legal.terms.section5_3': '5.3 Scadenza',
   'legal.terms.section5_3_text':
     "Per le letture singole, il prezzo è dovuto immediatamente al momento dell'ordine. Per gli abbonamenti, l'importo viene addebitato mensilmente o annualmente in anticipo, a seconda del piano scelto. Per l'abbonamento di prova, la quota di prova una tantum è dovuta immediatamente; al termine del periodo di prova, la fatturazione prosegue mensilmente.",
@@ -1980,13 +1980,13 @@ export const it = {
   'legal.terms.section6_1': '6.1 Durata',
   'legal.terms.section6_1_text':
     "Gli abbonamenti sono stipulati a tempo indeterminato e si rinnovano automaticamente per la durata scelta: un mese per il piano mensile, un anno per il piano annuale. Al termine del periodo di prova, l'abbonamento di prova prosegue automaticamente come abbonamento mensile.",
-  'legal.terms.section6_2': '6.2 Cancellazione',
+  'legal.terms.section6_2': '6.2 Disdetta',
   'legal.terms.section6_2_text':
-    "L'abbonamento può essere cancellato in qualsiasi momento alla fine del periodo di fatturazione corrente. La cancellazione avviene tramite l'account utente o via email a support@4mytarot.com.",
-  'legal.terms.section7': '7. Diritto di Recesso',
+    "L'abbonamento può essere disdetto in qualsiasi momento con effetto alla fine del periodo di fatturazione in corso. La disdetta si effettua dal proprio account utente o via email a support@4mytarot.com.",
+  'legal.terms.section7': '7. Diritto di recesso',
   'legal.terms.section7_text':
     "Per i contenuti digitali forniti immediatamente dopo l'ordine, non esiste diritto di recesso. Ordinando, accetti l'inizio immediato della fornitura del servizio e rinunci al tuo diritto di recesso.",
-  'legal.terms.section8': '8. Esclusione di Responsabilità',
+  'legal.terms.section8': '8. Esclusione di responsabilità',
   'legal.terms.section8_intro':
     "L'uso della piattaforma è a tuo rischio. Non siamo responsabili per:",
   'legal.terms.section8_item1': 'Decisioni prese in base al contenuto',
@@ -1994,36 +1994,36 @@ export const it = {
   'legal.terms.section8_item3': 'Malfunzionamenti tecnici o perdita di dati',
   'legal.terms.section8_item4': 'Danni dovuti a cause di forza maggiore',
   'legal.terms.section8_outro':
-    'La responsabilità per dolo e colpa grave rimane invariata.',
-  'legal.terms.section9': '9. Proprietà Intellettuale',
+    'Resta salva la responsabilità per dolo e colpa grave.',
+  'legal.terms.section9': '9. Proprietà intellettuale',
   'legal.terms.section9_text':
-    'Tutti i contenuti sulla piattaforma (testi, grafica, design) sono protetti da copyright. La riproduzione, distribuzione o utilizzo senza permesso è vietato.',
-  'legal.terms.section10': '10. Modifiche ai Termini',
+    'Tutti i contenuti della piattaforma (testi, grafica, design) sono protetti dal diritto d’autore. Sono vietati la riproduzione, la distribuzione e l’utilizzo senza autorizzazione.',
+  'legal.terms.section10': '10. Modifiche ai termini',
   'legal.terms.section10_text':
-    "Ci riserviamo il diritto di modificare questi termini in qualsiasi momento. Le modifiche saranno annunciate sulla piattaforma. L'uso continuato dopo l'annuncio costituisce accettazione.",
-  'legal.terms.section11': '11. Disposizioni Finali',
-  'legal.terms.section11_1': '11.1 Legge Applicabile',
+    "Ci riserviamo il diritto di modificare i presenti termini in qualsiasi momento. Le modifiche saranno comunicate sulla piattaforma. Continuare a usare il servizio dopo la comunicazione equivale ad accettarle.",
+  'legal.terms.section11': '11. Disposizioni finali',
+  'legal.terms.section11_1': '11.1 Legge applicabile',
   'legal.terms.section11_1_text':
-    'Si applica la legge svizzera, escludendo la Convenzione delle Nazioni Unite sui Contratti di Vendita Internazionale di Merci.',
-  'legal.terms.section11_2': '11.2 Foro Competente',
+    'Si applica il diritto svizzero, con esclusione della Convenzione delle Nazioni Unite sui contratti di compravendita internazionale di merci.',
+  'legal.terms.section11_2': '11.2 Foro competente',
   'legal.terms.section11_2_text':
     'Il foro competente è [Località], Svizzera, nella misura consentita dalla legge.',
-  'legal.terms.section11_3': '11.3 Clausola di Separabilità',
+  'legal.terms.section11_3': '11.3 Clausola di salvaguardia',
   'legal.terms.section11_3_text':
-    'Qualora singole disposizioni di questi termini fossero invalide, la validità delle restanti disposizioni rimane invariata.',
+    'Qualora singole disposizioni dei presenti termini fossero invalide, la validità delle restanti disposizioni rimane impregiudicata.',
 
   // Legal - Affiliate / Partner Program Terms
-  'legal.affiliateTerms.meta.title': "Termini del Programma di Affiliazione | 4mytarot",
+  'legal.affiliateTerms.meta.title': "Condizioni del programma partner | 4mytarot",
   'legal.affiliateTerms.meta.description':
     "I termini e le condizioni del programma partner di 4mytarot.com: partecipazione, provvigione, pagamento, obblighi, recesso e responsabilità.",
-  'legal.affiliateTerms.title': "Termini e Condizioni del Programma Partner di 4mytarot.com (Termini di Affiliazione)",
+  'legal.affiliateTerms.title': "Termini e condizioni del programma partner di 4mytarot.com (condizioni di affiliazione)",
   'legal.affiliateTerms.version': "Data della versione: 21 luglio 2026",
   'legal.affiliateTerms.operatorLabel': "Gestore",
   'legal.affiliateTerms.operatorValue': "4mytarot.com",
   'legal.affiliateTerms.providerNote': "Puoi trovare i dati completi del fornitore nelle note legali:",
   'legal.affiliateTerms.langNote':
     "Questa versione italiana è fornita per comodità. In caso di discrepanze, prevale la versione tedesca.",
-  'legal.affiliateTerms.footerLink': "Termini di Affiliazione",
+  'legal.affiliateTerms.footerLink': "Condizioni partner",
   'legal.affiliateTerms.s1.title': "1. Ambito di applicazione",
   'legal.affiliateTerms.s1.body':
     "1.1 I presenti termini disciplinano la partecipazione al programma partner (programma di affiliazione) di 4mytarot.com tra 4mytarot e il partner (affiliato).\n1.2 Condizioni divergenti del partner non si applicano, salvo che 4mytarot vi acconsenta espressamente per iscritto.",
@@ -2062,46 +2062,46 @@ export const it = {
     "12.1 Si applica il diritto svizzero, con esclusione delle norme sui conflitti di legge.\n12.2 Il foro competente è, nella misura in cui ciò sia ammissibile, la sede di 4mytarot.\n12.3 Qualora singole disposizioni fossero invalide, la validità delle restanti disposizioni rimane impregiudicata.",
 
   // Legal - Disclaimer
-  'legal.disclaimer.title': 'Esclusione di Responsabilità',
-  'legal.disclaimer.importantNote': 'Avviso Importante',
+  'legal.disclaimer.title': 'Esclusione di responsabilità',
+  'legal.disclaimer.importantNote': 'Avviso importante',
   'legal.disclaimer.importantText':
-    'Le letture di tarocchi e gli impulsi astrologici offerti su 4mytarot.com sono esclusivamente per riflessione personale, autoconsapevolezza e intrattenimento.',
+    'Le letture dei tarocchi e gli spunti astrologici offerti su 4mytarot.com servono esclusivamente alla riflessione personale, alla consapevolezza di sé e all’intrattenimento.',
   'legal.disclaimer.noReplacementTitle':
-    'Nessun Sostituto della Consulenza Professionale',
+    'Non sostituisce la consulenza professionale',
   'legal.disclaimer.noReplacementIntro':
-    'Il contenuto di questa piattaforma non sostituisce in nessun caso:',
+    'I contenuti di questa piattaforma non sostituiscono in nessun caso:',
   'legal.disclaimer.noReplacementItem1':
-    'Diagnosi o trattamento medico da parte di medici o terapeuti',
+    'Diagnosi o cure mediche da parte di medici o terapeuti',
   'legal.disclaimer.noReplacementItem2':
     'Consulenza psicologica o psichiatrica e terapia',
   'legal.disclaimer.noReplacementItem3':
-    'Consulenza legale da avvocati o notai',
+    'La consulenza legale di avvocati o notai',
   'legal.disclaimer.noReplacementItem4':
-    'Consulenza finanziaria o fiscale da professionisti',
+    'La consulenza finanziaria o fiscale di professionisti',
   'legal.disclaimer.noReplacementItem5':
-    'Consulenza relazionale o familiare da consulenti qualificati',
-  'legal.disclaimer.noPredictionsTitle': 'Nessuna Previsione o Garanzia',
+    'La consulenza di coppia o familiare di consulenti qualificati',
+  'legal.disclaimer.noPredictionsTitle': 'Nessuna previsione né garanzia',
   'legal.disclaimer.noPredictionsText1':
-    "Le letture di tarocchi e le aggiunte astrologiche non sono previsioni del futuro. Si basano su interpretazioni simboliche e servono come spunti per l'autoriflessione.",
+    "Le letture dei tarocchi e gli approfondimenti astrologici non sono previsioni del futuro. Si basano su interpretazioni simboliche e servono come spunti per l'autoriflessione.",
   'legal.disclaimer.noPredictionsText2': 'Non garantiamo:',
   'legal.disclaimer.noPredictionsItem1': 'Il verificarsi di eventi specifici',
   'legal.disclaimer.noPredictionsItem2':
     "L'accuratezza delle interpretazioni simboliche per la tua situazione",
   'legal.disclaimer.noPredictionsItem3':
-    "L'idoneità degli impulsi per le tue decisioni personali",
-  'legal.disclaimer.responsibilityTitle': 'Responsabilità Personale',
+    "L'idoneità degli spunti per le tue decisioni personali",
+  'legal.disclaimer.responsibilityTitle': 'Responsabilità personale',
   'legal.disclaimer.responsibilityText1':
-    "L'uso di questa piattaforma è sotto la tua responsabilità. Ogni decisione che prendi basandoti sugli impulsi ricevuti è tua esclusiva responsabilità.",
+    "Usi questa piattaforma sotto la tua responsabilità. Ogni decisione che prendi in base agli spunti ricevuti è di tua esclusiva responsabilità.",
   'legal.disclaimer.responsibilityText2':
-    'Per seri problemi di vita, problemi di salute o stress psicologico, consulta professionisti qualificati.',
-  'legal.disclaimer.liabilityTitle': 'Limitazione di Responsabilità',
+    'In caso di problemi seri, di salute o di disagio psicologico, rivolgiti a professionisti qualificati.',
+  'legal.disclaimer.liabilityTitle': 'Limitazione di responsabilità',
   'legal.disclaimer.liabilityIntro':
-    "L'operatore di 4mytarot.com non è responsabile per danni di qualsiasi tipo derivanti dall'uso della piattaforma o dall'applicazione degli impulsi ricevuti. Ciò si applica in particolare a:",
-  'legal.disclaimer.liabilityItem1': 'Perdite finanziarie da decisioni',
-  'legal.disclaimer.liabilityItem2': 'Compromissioni emotive o psicologiche',
+    "Il gestore di 4mytarot.com non risponde di danni di alcun tipo derivanti dall'uso della piattaforma o dall'applicazione degli spunti ricevuti. Ciò vale in particolare per:",
+  'legal.disclaimer.liabilityItem1': 'Perdite economiche dovute a decisioni prese',
+  'legal.disclaimer.liabilityItem2': 'Disagi emotivi o psicologici',
   'legal.disclaimer.liabilityItem3': 'Effetti sulle relazioni personali',
   'legal.disclaimer.liabilityItem4': 'Conseguenze professionali o commerciali',
-  'legal.disclaimer.ageTitle': 'Restrizione di Età',
+  'legal.disclaimer.ageTitle': 'Limite di età',
   'legal.disclaimer.ageText':
     "L'uso di 4mytarot.com è consentito solo a persone che hanno compiuto 18 anni. Utilizzando la piattaforma, confermi di essere maggiorenne.",
   'legal.disclaimer.agreementTitle': 'Accordo',
@@ -2110,10 +2110,10 @@ export const it = {
 
   // NotFound Page
   'notFound.title': '404',
-  'notFound.subtitle': 'Pagina Non Trovata',
+  'notFound.subtitle': 'Pagina non trovata',
   'notFound.description':
     'La pagina che stai cercando non esiste o è stata spostata.',
-  'notFound.backHome': 'Torna alla Home',
+  'notFound.backHome': 'Torna alla home',
 
   // Legung Result Page
   'legung.position.past': 'Passato',
@@ -2122,9 +2122,9 @@ export const it = {
   'legung.position.pastDesc': 'Cosa ti ha portato qui',
   'legung.position.presentDesc': 'Dove ti trovi ora',
   'legung.position.futureDesc': "Verso dove si muove l'energia",
-  'legung.result.title': 'La Tua Lettura',
+  'legung.result.title': 'La tua lettura',
   'legung.result.personalizedFor': 'Personalizzata per',
-  'legung.result.yourQuestion': 'La Tua Domanda',
+  'legung.result.yourQuestion': 'La tua domanda',
   'legung.result.toYourTopic': 'Sul tuo tema',
   'legung.result.impulse': 'Impulso',
   'legung.result.summary': 'Riepilogo',
@@ -2132,26 +2132,26 @@ export const it = {
   'legung.result.summaryIntro': [
     'Le tre carte mostrano un arco da',
     'In questa stesa, un percorso si dispiega da',
-    'Le carte tessono uno schema, iniziando con',
+    'Le carte tessono una trama che parte da',
     'Tre archetipi rivelano un sentiero cosmico, partendo da',
     'Tre carte, tre impulsi – in pratica il tuo tema inizia con',
     'Con uno sguardo amorevole, queste tre carte ti mostrano un cammino che parte da',
   ],
   'legung.result.summaryIntro5Card': [
-    "Le cinque carte rivelano un'immagine sfaccettata, iniziando con",
-    'In questa stesa estesa, un arazzo complesso si dispiega, partendo da',
-    'Le cinque posizioni dipingono una storia più profonda, iniziando da',
+    'Le cinque carte compongono un quadro sfaccettato che parte da',
+    'In questa stesa ampia si dispiega una trama complessa che parte da',
+    'Le cinque posizioni raccontano una storia più profonda che parte da',
     "Cinque porte archetipiche si aprono – la prima rivela l'energia di",
     'Cinque carte ti danno una panoramica completa, a partire da',
-    'Queste cinque carte reggono delicatamente uno specchio davanti a te, cominciando da',
+    'Queste cinque carte ti mettono con delicatezza davanti a uno specchio, a cominciare da',
   ],
   'legung.result.summaryMiddle': [
     'attraverso',
     'passando per',
-    'conducendo attraverso',
-    'trasportato da',
+    'passando attraverso',
+    'attraversando',
     'proseguendo attraverso',
-    'dolcemente guidato attraverso',
+    'passando dolcemente per',
   ],
   'legung.result.summaryEnd': [
     'a',
@@ -2163,16 +2163,16 @@ export const it = {
   ],
   'legung.result.summaryConclusions': [
     'Questa costellazione ti invita a integrare le lezioni del passato, agire consapevolmente nel qui e ora, e rimanere aperto alle possibilità che si schiudono. Usa questi impulsi come ispirazione per riflettere su',
-    "Le carte riflettono un flusso naturale: dall'esperienza passando per il presente verso ciò che verrà. Lascia che questi simboli servano come dolci guide per i tuoi pensieri su",
-    'Questa immagine di carte unisce esperienza, consapevolezza e potenziale. Invita alla contemplazione silenziosa e offre spazio per le tue intuizioni su',
+    "Le carte riflettono un flusso naturale: dall'esperienza, attraverso il presente, verso ciò che verrà. Lascia che questi simboli guidino con delicatezza i tuoi pensieri su",
+    'Questo quadro di carte unisce esperienza, consapevolezza e potenziale. Invita alla contemplazione silenziosa e offre spazio per le tue intuizioni su',
     'Le stelle hanno parlato: in questo triangolo di simboli si cela un messaggio che va oltre le parole. Apri il tuo occhio interiore per',
-    'In concreto, da queste tre carte puoi trarre: si tratta di evoluzione, non di un risultato definitivo. Guarda più attentamente a',
+    'In concreto, queste tre carte ti dicono: si tratta di un percorso di crescita, non di un risultato definitivo. Rifletti con più attenzione su',
     'Queste carte vogliono incoraggiarti a guardare il tuo cammino con fiducia. Mostrano con amore possibilità di crescita riguardo a',
   ],
   'legung.result.summaryConclusions5Card': [
-    'Questa stesa estesa rivela la profondità della tua situazione. Le cinque carte formano un mosaico di dinamiche relazionali e possibilità di sviluppo. Rifletti su',
-    "L'interazione di queste cinque carte svela correnti nascoste e potenziali. Lascia che queste immagini lavorino in te come uno specchio per",
-    'In questa immagine completa di carte, vari aspetti si uniscono in una visione olistica. I simboli invitano a una contemplazione più profonda di',
+    'Questa stesa ampia rivela la profondità della tua situazione. Le cinque carte formano un mosaico di dinamiche relazionali e possibilità di sviluppo. Rifletti su',
+    "L'interazione di queste cinque carte svela correnti nascoste e potenziali. Lascia che queste immagini agiscano in te come uno specchio per",
+    "In questo quadro completo, aspetti diversi si uniscono in una visione d'insieme. I simboli invitano a una contemplazione più profonda di",
     'Cinque messaggeri cosmici si sono riuniti per svelare un mistero. Il loro sussurro collettivo indica verità nascoste riguardo a',
     'Il quadro complessivo di queste cinque carte ti offre punti di partenza concreti. Guarda soprattutto le connessioni riguardo a',
     'Queste cinque carte ti sostengono con dolcezza e mostrano che non sei solo nel tuo cammino. Invitano a una contemplazione compassionevole di',
@@ -2183,25 +2183,25 @@ export const it = {
   'legung.result.summaryText3': 'a',
   'legung.result.summaryConclusion':
     'Questa costellazione ti invita a integrare le lezioni del passato, agire consapevolmente nel qui e ora, e rimanere aperto alle possibilità che si schiudono. Usa questi impulsi come ispirazione per riflettere su',
-  'legung.result.disclaimerTitle': 'Avviso Importante',
+  'legung.result.disclaimerTitle': 'Avviso importante',
   'legung.result.disclaimerText':
-    "Questa lettura è esclusivamente per la riflessione personale. Non rappresenta una previsione del futuro e non sostituisce la consulenza professionale. L'interpretazione si basa su significati simbolici di 78 carte dei tarocchi tradizionali.",
-  'legung.result.newReading': 'Inizia Nuova Lettura',
-  'legung.result.discoverPremium': 'Scopri Lettura Premium',
-  'legung.result.reversed': 'Invertita',
+    "Questa lettura è esclusivamente per la riflessione personale. Non rappresenta una previsione del futuro e non sostituisce la consulenza professionale. L'interpretazione si basa sui significati simbolici delle 78 carte dei tarocchi tradizionali.",
+  'legung.result.newReading': 'Inizia una nuova lettura',
+  'legung.result.discoverPremium': 'Scopri la lettura Premium',
+  'legung.result.reversed': 'Rovesciata',
   'legung.result.moonSign': 'Segno lunare (simbolico)',
   'legung.result.moonSignTooltip':
     "Il tuo segno lunare viene calcolato simbolicamente in base al mese di nascita. Serve come impulso ispiratore per la tua riflessione e non è un'interpretazione astrologica esatta.",
-  'legung.result.moonImpulseTitle': 'Impulso Emotivo',
+  'legung.result.moonImpulseTitle': 'Impulso emotivo',
   'legung.result.moonImpulse.aries': [
     // Diretto (2)
     "La tua Luna in Ariete porta un'iniziativa coraggiosa a questa lettura. Fidati del tuo istinto e non esitare a tracciare nuovi sentieri.",
-    "L'energia Ariete della tua Luna accende un fuoco interiore. Agisci ora – il tuo impulso ti guida correttamente.",
+    'La tua Luna in Ariete accende un fuoco interiore. Agisci ora – il tuo impulso ti guida nella giusta direzione.',
     // Fluido (2)
-    'Con la Luna in Ariete, lo spirito pionieristico pulsa attraverso questa lettura. Fai il primo passo senza esitazione.',
-    "L'energia lunare ardente dell'Ariete scorre attraverso di te. La tua spontaneità è la tua più grande forza oggi.",
+    'Con la Luna in Ariete, lo spirito pionieristico pervade questa lettura. Fai il primo passo senza esitazione.',
+    "L'energia lunare ardente dell'Ariete scorre in te. La tua spontaneità è la tua più grande forza oggi.",
     // Riflessivo (2)
-    "Luna in Ariete: La tua bussola emotiva punta verso l'azione. Ciò che il tuo cuore sente per primo merita attenzione.",
+    "Luna in Ariete: la tua bussola emotiva punta verso l'azione. Ciò che il tuo cuore sente per primo merita attenzione.",
     'Il potere impulsivo della tua Luna in Ariete brilla in questa lettura. Fidati del primo sentimento che emerge.',
     // Mistico (4)
     'La tua Luna in Ariete ti dà assertività emotiva oggi. Difendi i tuoi sentimenti con coraggio.',
@@ -2229,12 +2229,12 @@ export const it = {
   'legung.result.moonImpulse.taurus': [
     // Diretto (2)
     'La tua Luna in Toro porta stabilità a questa lettura. Cerca soluzioni sostenibili che ti offrano sicurezza a lungo termine.',
-    "L'energia terrestre della tua Luna in Toro ti ancora nel momento. Passi lenti e costanti portano alla meta.",
+    "L'energia di terra della tua Luna in Toro ti radica nel presente. Passi lenti e costanti portano alla meta.",
     // Fluido (2)
     'Con la Luna in Toro, cerchi stabilità emotiva. Fidati di ciò che ha dimostrato il suo valore e perdura.',
     "L'energia lunare del Toro porta calma alla tua vita emotiva. La pazienza è la tua virtù più potente oggi.",
     // Riflessivo (2)
-    'Luna in Toro: Il tuo fondamento emotivo è solido. Costruisci su ciò che ti dà sicurezza.',
+    'Luna in Toro: le tue basi emotive sono solide. Costruisci su ciò che ti dà sicurezza.',
     'Il potere sensuale della tua Luna in Toro cerca piacere e permanenza. Onora il tuo bisogno di comfort.',
     // Mistico (4)
     'La tua Luna in Toro consiglia pazienza. Non affrettarti – le cose giuste hanno bisogno di tempo per crescere.',
@@ -2242,13 +2242,13 @@ export const it = {
     'Con la Luna in Toro, riconosci il valore della costanza. Ciò che ha dimostrato il suo valore merita la tua lealtà.',
     'La tua Luna in Toro porta saggezza pratica. Le decisioni emotive hanno bisogno di una base solida.',
     // Zeitgenössisch (2)
-    'Il radicamento cosmico della Luna in Toro scorre attraverso di te. Fidati del ritmo lento della natura.',
+    'Il radicamento cosmico della Luna in Toro scorre in te. Fidati del ritmo lento della natura.',
     "Sotto l'influenza della tua Luna in Toro, la pazienza diventa un superpotere. La persistenza porta il raccolto.",
     // Zeitgenössisch neu (6)
-    'Luna in Toro: la stabilità emotiva è il tuo fondamento. Costruisci su di essa senza fretta – il tempo lavora per te.',
+    'Luna in Toro: la stabilità emotiva è la tua base. Costruisci su di essa senza fretta – il tempo lavora per te.',
     'La tua Luna in Toro ti ricorda che il comfort non è pigrizia. Prendersi cura di sé è un investimento intelligente.',
     'Con la Luna in Toro, le emozioni hanno bisogno di concretezza. Trasforma i sentimenti in azioni tangibili.',
-    'Luna in Toro: non inseguire ogni novità emotiva. Ciò che è solido e provato merita la tua attenzione.',
+    'Luna in Toro: non inseguire ogni novità emotiva. Ciò che è solido e collaudato merita la tua attenzione.',
     'La tua Luna in Toro porta un approccio pratico alle emozioni. Le carte confermano: fidati del processo lento.',
     "Con la Luna in Toro, il piacere sensoriale nutre l'anima. Concediti momenti di genuino godimento oggi.",
     // Empathisch (6)
@@ -2267,23 +2267,23 @@ export const it = {
     'Con la Luna in Gemelli, le tue emozioni danzano tra le possibilità. La varietà è la tua forza.',
     "L'energia lunare aerea dei Gemelli dà ali ai tuoi pensieri. La comunicazione apre tutte le porte oggi.",
     // Riflessivo (2)
-    'Luna in Gemelli: Il tuo intelletto emotivo è affinato. Connetti sentimento e ragione in saggezza.',
+    'Luna in Gemelli: la tua intelligenza emotiva è affinata. Unisci sentimento e ragione: ne nasce saggezza.',
     'Il potere vivace della tua Luna in Gemelli cerca lo scambio. Condividi i tuoi pensieri per crescere.',
     // Mistico (4)
     'La tua Luna in Gemelli ama la varietà. Permettiti di rimanere emotivamente flessibile.',
-    "L'energia lunare dei Gemelli connette cuore e mente. I tuoi sentimenti parlano con parole oggi.",
-    'Con la Luna in Gemelli, sei emotivamente adattabile. Usa questa agilità saggiamente.',
-    'La tua Luna in Gemelli porta leggerezza giocosa. Prendi le emozioni sul serio, ma non pesantemente.',
+    "L'energia lunare dei Gemelli unisce cuore e mente. Oggi i tuoi sentimenti trovano le parole.",
+    'Con la Luna in Gemelli, sei emotivamente adattabile. Usa questa agilità con saggezza.',
+    'La tua Luna in Gemelli porta leggerezza giocosa. Prendi sul serio le emozioni, ma senza appesantirti.',
     // Zeitgenössisch (2)
-    'La curiosità cosmica della Luna in Gemelli scorre attraverso di te. Ogni domanda porta a una comprensione più profonda.',
-    "Sotto l'influenza della tua Luna in Gemelli, la comunicazione diventa chiave. Esprimi ciò che senti.",
+    'La curiosità cosmica della Luna in Gemelli scorre in te. Ogni domanda porta a una comprensione più profonda.',
+    "Sotto l'influenza della tua Luna in Gemelli, la comunicazione diventa la chiave. Esprimi ciò che senti.",
     // Zeitgenössisch neu (6)
     'Luna in Gemelli: la tua agilità emotiva ti permette di adattarti rapidamente. Usa questa flessibilità a tuo vantaggio.',
     'La tua Luna in Gemelli elabora le emozioni attraverso le parole. Scrivi, parla, condividi – è la tua terapia.',
     'Con la Luna in Gemelli, la noia emotiva è il tuo peggior nemico. Cerca stimoli nuovi che alimentino il cuore.',
     'Luna in Gemelli: le informazioni nutrono le tue emozioni. Un buon libro o una conversazione possono cambiare la giornata.',
     'La tua Luna in Gemelli ti rende un camaleonte emotivo. Le carte celebrano la tua capacità di reinventarti.',
-    'Con la Luna in Gemelli, il networking emotivo è la tua forza. Connettiti con chi ti ispira oggi.',
+    'Con la Luna in Gemelli, creare legami è la tua forza. Oggi cerca chi ti ispira.',
     // Empathisch (6)
     'Cara Luna in Gemelli, è normale sentirsi divisi tra emozioni diverse. Le carte ti abbracciano in tutta la tua complessità.',
     'La tua Luna in Gemelli ha bisogno di essere ascoltata. Le carte ti offrono uno spazio sicuro per esprimerti.',
@@ -2300,21 +2300,21 @@ export const it = {
     'Con la Luna in Cancro, le emozioni scorrono profonde e forti. Onora la tua vulnerabilità come forza.',
     "L'energia lunare nutritiva del Cancro ti avvolge. Prenditi cura di te stesso come di una persona amata.",
     // Riflessivo (2)
-    'Luna in Cancro: La tua memoria emotiva è sveglia. I sentimenti passati illuminano il presente.',
+    'Luna in Cancro: la tua memoria emotiva è vigile. I sentimenti passati illuminano il presente.',
     'Il potere protettivo della tua Luna in Cancro cerca sicurezza. Crea spazi sicuri per la tua anima.',
     // Mistico (4)
     'La tua Luna in Cancro ti connette con la famiglia e le radici. La casa emotiva è importante oggi.',
     "L'energia lunare del Cancro amplifica la tua empatia. Senti ciò di cui gli altri hanno bisogno – e ciò di cui hai bisogno tu stesso.",
-    "Con la Luna in Cancro, sei emotivamente molto ricettivo. Proteggiti delicatamente dall'esaurimento.",
+    "Con la Luna in Cancro, sei emotivamente molto ricettivo. Proteggiti con delicatezza dall'esaurimento.",
     "La tua Luna in Cancro porta lacrime guaritrici. Lascia fluire i sentimenti – purificano l'anima.",
     // Zeitgenössisch (2)
-    'La cura cosmica della Luna in Cancro scorre attraverso di te. Nutri ciò che deve crescere – anche dentro di te.',
+    'La cura cosmica della Luna in Cancro scorre in te. Nutri ciò che deve crescere – anche dentro di te.',
     "Sotto l'influenza della tua Luna in Cancro, l'intuizione diventa linguaggio. Fidati delle immagini della tua anima.",
     // Zeitgenössisch neu (6)
-    'Luna in Cancro: il tuo istinto emotivo è quasi infallibile. Le carte confermano – fidati di quella sensazione nella pancia.',
+    'Luna in Cancro: il tuo istinto emotivo è quasi infallibile. Le carte confermano – fidati di quella sensazione di pancia.',
     'La tua Luna in Cancro ti rende un esperto di relazioni. Usa questa intelligenza emotiva nelle situazioni di oggi.',
     'Con la Luna in Cancro, la tua casa è il tuo santuario emotivo. Investire nel tuo spazio è investire in te stesso.',
-    'Luna in Cancro: il self-care non è un lusso, è una necessità. Le carte ti danno il permesso di metterti al primo posto.',
+    'Luna in Cancro: prenderti cura di te non è un lusso, è una necessità. Le carte ti danno il permesso di metterti al primo posto.',
     'La tua Luna in Cancro legge le situazioni emotive come nessun altro. Questa lettura conferma la tua percezione.',
     "Con la Luna in Cancro, i legami familiari influenzano il tuo stato d'animo. Le carte ti aiutano a navigare queste acque.",
     // Empathisch (6)
@@ -2333,7 +2333,7 @@ export const it = {
     'Con la Luna in Leone, il tuo cuore irradia calore. La generosità ti ritorna moltiplicata.',
     "L'energia lunare ardente del Leone rafforza la tua autostima. Meriti di essere visto.",
     // Riflessivo (2)
-    'Luna in Leone: La tua espressione emotiva è potente. Creatività e dramma appartengono alla tua natura.',
+    'Luna in Leone: la tua espressione emotiva è potente. Creatività e dramma appartengono alla tua natura.',
     'Il potere regale della tua Luna in Leone richiede riconoscimento. Celebra la tua unicità.',
     // Mistico (4)
     'La tua Luna in Leone ama i riflettori. Non nascondere i tuoi sentimenti – sono spettacolari.',
@@ -2341,8 +2341,8 @@ export const it = {
     'Con la Luna in Leone, sei emotivamente generoso. Il tuo cuore ha spazio per molto amore.',
     'La tua Luna in Leone porta gioia giocosa. Il bambino interiore vuole ballare e brillare oggi.',
     // Zeitgenössisch (2)
-    'La dignità cosmica della Luna in Leone scorre attraverso di te. Sii orgoglioso della tua forza emotiva.',
-    "Sotto l'influenza della tua Luna in Leone, l'amor proprio diventa la base. Trattati come royalty.",
+    'La dignità cosmica della Luna in Leone scorre in te. Sii orgoglioso della tua forza emotiva.',
+    "Sotto l'influenza della tua Luna in Leone, l'amor proprio diventa la base. Trattati da re o da regina.",
     // Zeitgenössisch neu (6)
     'Luna in Leone: la tua presenza emotiva riempie la stanza. Le carte confermano che il tuo carisma è genuino.',
     "La tua Luna in Leone sa che l'autostima si costruisce dall'interno. Questa lettura rafforza le tue fondamenta.",
@@ -2366,22 +2366,22 @@ export const it = {
     'Con la Luna in Vergine, trovi pace nel pratico. Piccoli miglioramenti guariscono grandi ferite.',
     "L'energia lunare terrestre della Vergine calma i sentimenti inquieti. Concentrati sull'essenziale.",
     // Riflessivo (2)
-    'Luna in Vergine: Il tuo perfezionismo emotivo serve da bussola oggi. I dettagli rivelano verità.',
-    'Il potere guaritore della tua Luna in Vergine cerca ordine. Riordina – esternamente e internamente.',
+    'Luna in Vergine: il tuo perfezionismo emotivo serve da bussola oggi. I dettagli rivelano verità.',
+    'Il potere guaritore della tua Luna in Vergine cerca ordine. Fai ordine, fuori e dentro di te.',
     // Mistico (4)
     'La tua Luna in Vergine analizza i sentimenti con cura. Comprendere è il primo passo verso la guarigione.',
-    "L'energia lunare della Vergine connette il servizio con l'amore. Aiutare gli altri nutre anche la tua anima.",
-    "Con la Luna in Vergine, riconosci ciò che conta davvero. Separa l'importante dal non importante.",
+    "L'energia lunare della Vergine unisce il servizio all'amore. Aiutare gli altri nutre anche la tua anima.",
+    "Con la Luna in Vergine, riconosci ciò che conta davvero. Separa l'essenziale dal superfluo.",
     'La tua Luna in Vergine porta una routine guaritrice. La cura di sé in piccoli rituali vale oro oggi.',
     // Zeitgenössisch (2)
-    'La precisione cosmica della Luna in Vergine scorre attraverso di te. Fidati del tuo occhio per i dettagli.',
+    'La precisione cosmica della Luna in Vergine scorre in te. Fidati del tuo occhio per i dettagli.',
     "Sotto l'influenza della tua Luna in Vergine, l'umiltà diventa forza. Servi con devozione.",
     // Zeitgenössisch neu (6)
-    'Luna in Vergine: la tua capacità di analisi emotiva è un asset. Usa questa chiarezza per prendere decisioni migliori.',
+    'Luna in Vergine: la tua capacità di analisi emotiva è una risorsa. Usa questa chiarezza per prendere decisioni migliori.',
     'La tua Luna in Vergine sa che i piccoli gesti contano. Un rituale quotidiano può trasformare la tua vita emotiva.',
     "Con la Luna in Vergine, l'organizzazione emotiva porta pace. Fai ordine dentro di te come faresti in casa.",
     'Luna in Vergine: non tutto deve essere perfetto per funzionare bene. Le carte ti invitano ad abbracciare il "buono abbastanza".',
-    'La tua Luna in Vergine elabora le emozioni in modo metodico. Questa lettura supporta il tuo processo naturale.',
+    'La tua Luna in Vergine elabora le emozioni in modo metodico. Questa lettura sostiene il tuo processo naturale.',
     "Con la Luna in Vergine, la salute emotiva è connessa a quella fisica. Prenditi cura del corpo per nutrire l'anima.",
     // Empathisch (6)
     'Cara Luna in Vergine, il tuo desiderio di migliorarti è ammirevole. Ma sappi che sei già abbastanza, esattamente come sei.',
@@ -2396,24 +2396,24 @@ export const it = {
     "La tua Luna in Bilancia cerca armonia in questa lettura. Punta all'equilibrio e a soluzioni giuste per tutti.",
     "L'energia lunare della Bilancia equilibra la tua vita emotiva. Cerca la via di mezzo tra gli estremi.",
     // Fluido (2)
-    'Con la Luna in Bilancia, aneli alla bellezza. Circondati di ciò che delizia il tuo cuore.',
+    'Con la Luna in Bilancia, desideri la bellezza. Circondati di ciò che rallegra il tuo cuore.',
     "L'energia lunare aerea della Bilancia favorisce la diplomazia. L'armonia nelle relazioni è al centro oggi.",
     // Riflessivo (2)
-    'Luna in Bilancia: Il tuo equilibrio emotivo cerca compagnia. Insieme siete più forti.',
+    'Luna in Bilancia: il tuo equilibrio emotivo cerca compagnia. In due si è più forti.',
     'Il potere equilibrante della tua Luna in Bilancia aspira alla giustizia. Soluzioni giuste guariscono tutti.',
     // Mistico (4)
     "La tua Luna in Bilancia ama l'armonia estetica. La bellezza è nutrimento per l'anima oggi.",
-    "L'energia lunare della Bilancia connette attraverso la comprensione. L'empatia apre porte chiuse.",
+    "L'energia lunare della Bilancia crea legami attraverso la comprensione. L'empatia apre porte chiuse.",
     'Con la Luna in Bilancia, cerchi equilibrio emotivo. Gli estremi esauriscono – la via di mezzo rinnova.',
     "La tua Luna in Bilancia porta una leggerezza affascinante. L'abilità diplomatica scioglie molti nodi oggi.",
     // Zeitgenössisch (2)
-    "L'eleganza cosmica della Luna in Bilancia scorre attraverso di te. La grazia nei sentimenti è il tuo dono.",
-    "Sotto l'influenza della tua Luna in Bilancia, la partnership diventa specchio. Le relazioni mostrano chi sei.",
+    "L'eleganza cosmica della Luna in Bilancia scorre in te. La grazia nei sentimenti è il tuo dono.",
+    "Sotto l'influenza della tua Luna in Bilancia, la relazione di coppia diventa uno specchio. Le relazioni mostrano chi sei.",
     // Zeitgenössisch neu (6)
     'Luna in Bilancia: le tue relazioni sono il barometro del tuo benessere. Le carte ti invitano a investire in quelle che contano.',
     'La tua Luna in Bilancia sa che la bellezza esteriore riflette quella interiore. Crea armonia in entrambi i mondi.',
     'Con la Luna in Bilancia, il compromesso non è debolezza – è intelligenza emotiva. Le carte celebrano il tuo equilibrio.',
-    'Luna in Bilancia: la tua capacità di vedere entrambi i lati di una questione è rara. Usala per trovare soluzioni win-win.',
+    'Luna in Bilancia: la tua capacità di vedere entrambi i lati di una questione è rara. Usala per trovare soluzioni vantaggiose per tutti.',
     'La tua Luna in Bilancia porta eleganza alle emozioni. Le carte confermano che la grazia è la tua firma.',
     'Con la Luna in Bilancia, le decisioni emotive beneficiano di una seconda opinione. Chiedi consiglio a chi ti conosce bene.',
     // Empathisch (6)
@@ -2427,28 +2427,28 @@ export const it = {
   'legung.result.moonImpulse.scorpio': [
     // Diretto (2)
     'La tua Luna in Scorpione dà potere trasformativo a questa lettura. Immergiti profondamente e non temere il cambiamento.',
-    "L'energia lunare dello Scorpione penetra tutte le superfici. La tua profondità rivela verità nascoste.",
+    "L'energia lunare dello Scorpione va oltre ogni superficie. La tua profondità rivela verità nascoste.",
     // Fluido (2)
-    'Con la Luna in Scorpione, trasformi il dolore in forza. Dalle ceneri ti alzi rinnovato.',
+    'Con la Luna in Scorpione, trasformi il dolore in forza. Rinasci dalle tue ceneri.',
     "L'energia lunare intensa dello Scorpione affina la tua intuizione. Senti ciò che gli altri nascondono.",
     // Riflessivo (2)
-    'Luna in Scorpione: La tua capacità emotiva è profonda. Le vecchie ferite vogliono essere guarite oggi.',
+    'Luna in Scorpione: la tua capacità di sentire è profonda. Oggi le vecchie ferite chiedono di guarire.',
     "Il potere magnetico della tua Luna in Scorpione attrae la verità. L'autenticità è la tua valuta.",
     // Mistico (4)
     'La tua Luna in Scorpione non conosce mezze misure. Ama intensamente – con tutte le conseguenze.',
     "L'energia lunare dello Scorpione richiede trasformazione. Ciò che deve morire, lascialo morire – per nuovi inizi.",
-    'Con la Luna in Scorpione, custodisci segreti emotivi. Scegli saggiamente a chi ti riveli.',
+    'Con la Luna in Scorpione, custodisci segreti emotivi. Scegli con cura a chi aprirti.',
     'La tua Luna in Scorpione porta alchimia emotiva. Trasforma il piombo in oro attraverso il lavoro interiore.',
     // Zeitgenössisch (2)
-    "La profondità cosmica della Luna in Scorpione scorre attraverso di te. Immergiti sotto la superficie dell'essere.",
+    "La profondità cosmica della Luna in Scorpione scorre in te. Immergiti sotto la superficie dell'essere.",
     "Sotto l'influenza della tua Luna in Scorpione, l'intensità diventa la norma. La superficialità non ha posto qui.",
     // Zeitgenössisch neu (6)
     'Luna in Scorpione: la tua capacità di leggere le persone è un superpotere. Le carte confermano le tue percezioni.',
-    "La tua Luna in Scorpione sa che la vera forza sta nell'essere onesti con se stessi. Questa lettura supporta la tua autenticità.",
+    "La tua Luna in Scorpione sa che la vera forza sta nell'essere onesti con se stessi. Questa lettura sostiene la tua autenticità.",
     'Con la Luna in Scorpione, le emozioni intense sono il tuo carburante. Canalizzale in progetti che ti appassionano.',
-    'Luna in Scorpione: il lasciar andare non è perdere – è fare spazio per qualcosa di migliore. Le carte ti guidano.',
+    'Luna in Scorpione: lasciar andare non significa perdere – è fare spazio per qualcosa di migliore. Le carte ti guidano.',
     'La tua Luna in Scorpione trasforma le crisi in opportunità. Le carte celebrano la tua resilienza straordinaria.',
-    'Con la Luna in Scorpione, la fiducia è sacra. Le carte ti aiutano a scegliere saggiamente in chi investirla.',
+    'Con la Luna in Scorpione, la fiducia è sacra. Le carte ti aiutano a scegliere con saggezza a chi concederla.',
     // Empathisch (6)
     "Cara Luna in Scorpione, dietro la tua armatura c'è un cuore tenero. Le carte ti invitano a lasciarlo respirare.",
     'La tua Luna in Scorpione sente tutto con intensità. Le carte ti assicurano che questa profondità è un dono prezioso.',
@@ -2460,21 +2460,21 @@ export const it = {
   'legung.result.moonImpulse.sagittarius': [
     // Diretto (2)
     "La tua Luna in Sagittario espande l'orizzonte di questa lettura. Resta ottimista e aperto a nuove possibilità.",
-    "L'energia lunare del Sagittario eleva il tuo spirito. Sogna in grande – l'universo sostiene la visione.",
+    "L'energia lunare del Sagittario eleva il tuo spirito. Sogna in grande – l'universo sostiene la tua visione.",
     // Fluido (2)
-    'Con la Luna in Sagittario, cerchi libertà emotiva. I confini stretti pesano oggi.',
+    'Con la Luna in Sagittario, cerchi libertà emotiva. Oggi i limiti stretti ti pesano.',
     "L'energia lunare ardente del Sagittario accende lo spirito avventuroso. Segui la chiamata dell'ignoto.",
     // Riflessivo (2)
-    'Luna in Sagittario: Il tuo ottimismo emotivo è contagioso. Credi nel bene – si manifesta.',
+    'Luna in Sagittario: il tuo ottimismo emotivo è contagioso. Credi nel bene – si manifesta.',
     'Il potere filosofico della tua Luna in Sagittario cerca significato. Le grandi domande portano a risposte profonde.',
     // Mistico (4)
     'La tua Luna in Sagittario ama le avventure mentali. Espandi il tuo orizzonte attraverso nuove prospettive.',
-    "L'energia lunare del Sagittario connette sentimento e saggezza. Le tue emozioni portano verità superiori.",
+    "L'energia lunare del Sagittario unisce sentimento e saggezza. Le tue emozioni custodiscono verità più alte.",
     "Con la Luna in Sagittario, hai bisogno di spazio emotivo. La libertà non è un'opzione, ma una necessità.",
     'La tua Luna in Sagittario porta generosità gioviale. Condividi il tuo entusiasmo con il mondo.',
     // Zeitgenössisch (2)
-    "L'immensità cosmica della Luna in Sagittario scorre attraverso di te. Non limitare ciò che potrebbe essere illimitato.",
-    "Sotto l'influenza della tua Luna in Sagittario, la speranza diventa un'ancora. Credi in domani – sarà migliore.",
+    "L'immensità cosmica della Luna in Sagittario scorre in te. Non limitare ciò che potrebbe essere illimitato.",
+    "Sotto l'influenza della tua Luna in Sagittario, la speranza diventa un'ancora. Credi nel domani – sarà migliore.",
     // Zeitgenössisch neu (6)
     'Luna in Sagittario: il tuo ottimismo emotivo è contagioso. Le carte confermano che la tua positività è fondata.',
     "La tua Luna in Sagittario trasforma ogni sfida in un'avventura. Questa lettura alimenta il tuo spirito esploratore.",
@@ -2493,25 +2493,25 @@ export const it = {
   'legung.result.moonImpulse.capricorn': [
     // Diretto (2)
     'La tua Luna in Capricorno porta struttura e determinazione a questa lettura. Lavora pazientemente verso i tuoi obiettivi.',
-    "L'energia lunare del Capricorno porta disciplina alla tua vita emotiva. La resistenza paga a lungo termine.",
+    "L'energia lunare del Capricorno porta disciplina alla tua vita emotiva. La costanza ripaga nel lungo periodo.",
     // Fluido (2)
     'Con la Luna in Capricorno, pianifichi le emozioni in anticipo. Il pensiero strategico porta agli obiettivi del cuore.',
-    "L'energia lunare terrestre del Capricorno ancora le alte ambizioni. Passo dopo passo verso la vetta.",
+    "L'energia lunare di terra del Capricorno dà radici alle grandi ambizioni. Passo dopo passo verso la vetta.",
     // Riflessivo (2)
-    'Luna in Capricorno: La tua ambizione emotiva è forte oggi. Non scoraggiarti per i contrattempi.',
-    'Il potere responsabile della tua Luna in Capricorno assume la leadership. La maturità si mostra nelle azioni.',
+    'Luna in Capricorno: la tua ambizione emotiva è forte oggi. Non scoraggiarti per i contrattempi.',
+    'Il senso di responsabilità della tua Luna in Capricorno ti porta a guidare. La maturità si mostra nelle azioni.',
     // Mistico (4)
     "La tua Luna in Capricorno rispetta la tradizione e l'esperienza. Impara da coloro che sono venuti prima.",
-    "L'energia lunare del Capricorno connette il sentimento con la responsabilità. La maturità emotiva è la tua forza.",
+    "L'energia lunare del Capricorno unisce sentimento e responsabilità. La maturità emotiva è la tua forza.",
     'Con la Luna in Capricorno, riconosci il valore del duro lavoro. Le ricompense arrivano a tempo debito.',
     'La tua Luna in Capricorno porta forza stoica. I sentimenti non devono essere rumorosi per essere reali.',
     // Zeitgenössisch (2)
-    'La perseveranza cosmica della Luna in Capricorno scorre attraverso di te. Il tempo è il tuo alleato.',
-    "Sotto l'influenza della tua Luna in Capricorno, la pazienza diventa virtù. I grandi obiettivi richiedono grande resistenza.",
+    'La perseveranza cosmica della Luna in Capricorno scorre in te. Il tempo è il tuo alleato.',
+    "Sotto l'influenza della tua Luna in Capricorno, la pazienza diventa virtù. I grandi obiettivi richiedono grande perseveranza.",
     // Zeitgenössisch neu (6)
     'Luna in Capricorno: la tua disciplina emotiva è ammirevole. Le carte confermano che la costanza porta risultati.',
     'La tua Luna in Capricorno sa che le emozioni mature sono la base del successo. Questa lettura rafforza le tue fondamenta.',
-    'Con la Luna in Capricorno, la pianificazione emotiva porta sicurezza. Le carte supportano il tuo approccio strutturato.',
+    'Con la Luna in Capricorno, la pianificazione emotiva porta sicurezza. Le carte sostengono il tuo approccio strutturato.',
     'Luna in Capricorno: il successo emotivo, come quello professionale, si costruisce passo dopo passo. Le carte ti accompagnano.',
     'La tua Luna in Capricorno non spreca energia in drammi inutili. Le carte celebrano la tua efficienza emotiva.',
     'Con la Luna in Capricorno, la maturità emotiva è il tuo vantaggio. Le carte confermano la saggezza del tuo approccio.',
@@ -2528,18 +2528,18 @@ export const it = {
     'La tua Luna in Acquario porta energia innovativa a questa lettura. Pensa in modo non convenzionale e segui la tua intuizione.',
     "L'energia lunare dell'Acquario libera la tua vita emotiva. L'originalità è il tuo più grande dono oggi.",
     // Fluido (2)
-    'Con la Luna in Acquario, rompi i confini emotivi. Permettiti di sentire diversamente da ciò che ci si aspetta.',
+    'Con la Luna in Acquario, superi i confini emotivi. Permettiti di sentire diversamente da ciò che ci si aspetta.',
     "L'energia lunare aerea dell'Acquario elettrizza il tuo pensiero. Le idee rivoluzionarie vengono dal cuore.",
     // Riflessivo (2)
-    'Luna in Acquario: Il tuo bisogno emotivo di libertà è legittimo. Liberati dalle aspettative.',
-    "Il potere progressivo della tua Luna in Acquario guarda avanti. L'evoluzione emotiva è il tuo percorso.",
+    'Luna in Acquario: il tuo bisogno emotivo di libertà è legittimo. Liberati dalle aspettative.',
+    "Lo spirito progressista della tua Luna in Acquario guarda avanti. L'evoluzione emotiva è il tuo percorso.",
     // Mistico (4)
     'La tua Luna in Acquario ama la comunità e gli ideali. Insieme cambiamo il mondo.',
-    "L'energia lunare dell'Acquario connette cuore e umanità. La compassione senza confini guarisce il mondo.",
+    "L'energia lunare dell'Acquario unisce cuore e umanità. La compassione senza confini guarisce il mondo.",
     'Con la Luna in Acquario, sei emotivamente indipendente. Questa libertà è preziosa – preservala.',
-    'La tua Luna in Acquario porta saggezza eccentrica. I tuoi sentimenti insoliti sono esattamente giusti.',
+    'La tua Luna in Acquario porta saggezza eccentrica. I tuoi sentimenti insoliti vanno benissimo così.',
     // Zeitgenössisch (2)
-    "L'innovazione cosmica della Luna in Acquario scorre attraverso di te. Il futuro inizia nel tuo cuore.",
+    "L'innovazione cosmica della Luna in Acquario scorre in te. Il futuro inizia nel tuo cuore.",
     "Sotto l'influenza della tua Luna in Acquario, essere diversi diventa forza. Sii l'originale che sei.",
     // Zeitgenössisch neu (6)
     'Luna in Acquario: il tuo approccio emotivo non convenzionale è un punto di forza. Le carte celebrano la tua originalità.',
@@ -2547,7 +2547,7 @@ export const it = {
     "Con la Luna in Acquario, l'indipendenza emotiva è la tua firma. Le carte confermano il valore della tua autonomia.",
     'Luna in Acquario: le emozioni collettive ti toccano profondamente. Le carte ti invitano a canalizzare questa empatia in azione.',
     'La tua Luna in Acquario vede le emozioni da una prospettiva unica. Questa lettura arricchisce la tua visione.',
-    'Con la Luna in Acquario, la tecnologia può essere un ponte emotivo. Le carte supportano le tue connessioni moderne.',
+    'Con la Luna in Acquario, la tecnologia può essere un ponte emotivo. Le carte sostengono i tuoi legami moderni.',
     // Empathisch (6)
     'Cara Luna in Acquario, la tua unicità emotiva è un tesoro. Le carte ti ricordano che essere diversi è essere speciali.',
     'La tua Luna in Acquario a volte si sente incompresa. Le carte ti assicurano che le persone giuste ti capiscono.',
@@ -2564,26 +2564,26 @@ export const it = {
     'Con la Luna in Pesci, i confini si dissolvono. La tua empatia ti connette con tutti gli esseri viventi.',
     "L'energia lunare acquatica dei Pesci ti porta sulle onde del sentimento. Lasciati trasportare – il mare conosce la via.",
     // Riflessivo (2)
-    "Luna in Pesci: La tua compassione emotiva non conosce confini. Proteggiti delicatamente dall'esaurimento.",
+    "Luna in Pesci: la tua compassione emotiva non conosce confini. Proteggiti con delicatezza dall'esaurimento.",
     'Il potere mistico della tua Luna in Pesci riceve segnali cosmici. Ascolta la voce del silenzio.',
     // Mistico (4)
     "La tua Luna in Pesci dissolve tutti i confini. Fonditi con l'oceano dell'essere – temporaneamente.",
-    "L'energia lunare dei Pesci connette cielo e terra. La tua anima ricorda verità superiori.",
+    "L'energia lunare dei Pesci unisce cielo e terra. La tua anima ricorda verità superiori.",
     'Con la Luna in Pesci, sei emotivamente molto permeabile. Scegli consapevolmente ciò che assorbi.',
     "La tua Luna in Pesci porta lacrime guaritrici e sogni sacri. Entrambi purificano e rinnovano l'anima.",
     // Zeitgenössisch (2)
-    "L'infinità cosmica della Luna in Pesci scorre attraverso di te. Sei una goccia nell'oceano – e tutto l'oceano.",
-    "Sotto l'influenza della tua Luna in Pesci, l'intuizione diventa il linguaggio di Dio. Ascolta nel silenzio.",
+    "L'infinità cosmica della Luna in Pesci scorre in te. Sei una goccia nell'oceano – e tutto l'oceano.",
+    "Sotto l'influenza della tua Luna in Pesci, l'intuizione diventa il linguaggio del divino. Ascolta nel silenzio.",
     // Zeitgenössisch neu (6)
-    'Luna in Pesci: la tua intuizione emotiva è il tuo GPS interiore. Le carte confermano che puoi fidarti di essa.',
+    'Luna in Pesci: la tua intuizione emotiva è il tuo GPS interiore. Le carte confermano che puoi fidartene.',
     "La tua Luna in Pesci elabora le emozioni attraverso l'arte e la creatività. Questa lettura ti invita a creare.",
     "Con la Luna in Pesci, l'empatia è la tua forza sociale più grande. Le carte celebrano la tua capacità di comprendere.",
     "Luna in Pesci: la musica, l'acqua e la natura sono medicine per la tua anima. Le carte ti invitano a immergerti.",
     'La tua Luna in Pesci sa che i sogni portano risposte. Le carte ti incoraggiano a prestare attenzione a ciò che sogni.',
-    'Con la Luna in Pesci, i confini emotivi sani non sono egoismo – sono necessità. Le carte supportano la tua protezione.',
+    'Con la Luna in Pesci, i confini emotivi sani non sono egoismo – sono necessità. Le carte ti aiutano a proteggerti.',
     // Empathisch (6)
     'Cara Luna in Pesci, la tua sensibilità è il tuo dono più prezioso. Le carte ti avvolgono in un mantello protettivo di luce.',
-    'La tua Luna in Pesci assorbe le emozioni del mondo. Le carte ti ricordano di schermarti con amore e consapevolezza.',
+    'La tua Luna in Pesci assorbe le emozioni del mondo. Le carte ti ricordano di proteggerti con amore e consapevolezza.',
     'Con la Luna in Pesci, ogni lacrima è sacra. Le carte onorano la profondità del tuo sentire con tenerezza infinita.',
     'Luna in Pesci: non devi salvare tutti per essere degno di amore. Le carte ti invitano a salvare prima te stesso.',
     'La tua Luna in Pesci connette mondi visibili e invisibili. Le carte celebrano la tua natura mistica e gentile.',
@@ -2591,39 +2591,39 @@ export const it = {
   ],
 
   // Premium Features - Time Perspective
-  'legung.result.timePerspective.title': 'Prospettiva a 3 Mesi',
+  'legung.result.timePerspective.title': 'Prospettiva a 3 mesi',
   'legung.result.timePerspective.intro':
-    'Basandosi sulla tua lettura, ecco lo sviluppo previsto per i prossimi tre mesi:',
+    'In base alla tua lettura, ecco come potrebbe evolvere la situazione nei prossimi tre mesi:',
   'legung.result.timePerspective.month1': 'Mese 1',
   'legung.result.timePerspective.month1Text':
     "L'energia delle prime carte indica una fase di riflessione e chiarezza interiore. Usa questo tempo per riconsiderare le tue priorità e lasciare andare i vecchi schemi.",
   'legung.result.timePerspective.month2': 'Mese 2',
   'legung.result.timePerspective.month2Text':
-    'Con crescente chiarezza, inizia una fase più attiva. Il focus qui è su passi concreti e la costruzione di nuove strutture che supportino i tuoi obiettivi.',
+    'Con una chiarezza crescente inizia una fase più attiva. Al centro ci sono passi concreti e la costruzione di nuove strutture che sostengano i tuoi obiettivi.',
   'legung.result.timePerspective.month3': 'Mese 3',
   'legung.result.timePerspective.month3Text':
     "L'energia si muove verso l'integrazione e la manifestazione. I primi risultati dei tuoi sforzi diventano visibili e si aprono nuove possibilità.",
 
   // Premium Features - Action Recommendations
   'legung.result.actionRecommendations.title':
-    'Raccomandazioni di Azione Concrete',
+    'Consigli concreti per agire',
   'legung.result.actionRecommendations.intro':
-    'Basandosi sulle carte e sul tuo tema, raccomandiamo i seguenti passi:',
+    'In base alle carte e al tuo tema, ti suggeriamo questi passi:',
   'legung.result.actionRecommendations.action1Title':
-    "Approfondire l'Auto-riflessione",
+    "Approfondire l'autoriflessione",
   'legung.result.actionRecommendations.action1Text':
     'Prenditi 10 minuti al giorno per una riflessione tranquilla. Tenere un diario può aiutare a elaborare gli impulsi di questa lettura.',
   'legung.result.actionRecommendations.action2Title':
-    'Comunicazione Consapevole',
+    'Comunicazione consapevole',
   'legung.result.actionRecommendations.action2Text':
-    'Fai una conversazione aperta con una persona fidata sui temi che ti preoccupano. A volte uno scambio porta nuove prospettive.',
+    'Parla apertamente con una persona di fiducia dei temi che ti preoccupano. A volte un confronto apre nuove prospettive.',
   'legung.result.actionRecommendations.action3Title':
-    'Pianificare Piccoli Passi',
+    'Pianificare piccoli passi',
   'legung.result.actionRecommendations.action3Text':
     'Definisci un prossimo passo concreto e raggiungibile per questa settimana. I grandi cambiamenti vengono da tante piccole azioni consapevoli.',
 
   // Personal Closing Impulse - 20 themed variants (5 per theme)
-  'legung.result.closingImpulse.title': 'Il Tuo Impulso',
+  'legung.result.closingImpulse.title': 'Il tuo impulso',
   'legung.result.closingImpulse.reminder':
     'Queste carte sono uno specchio, non un destino.',
 
@@ -2651,9 +2651,9 @@ export const it = {
     'I simboli delle carte sussurrano verità antiche. La tua anima riconosce ciò che la mente ancora non vede.',
     // Zeitgenössisch (17-20)
     'In poche parole: queste carte ti dicono che sei sulla strada giusta. Continua così, a modo tuo.',
-    'Non devi avere tutte le risposte adesso. A volte basta sapere la domanda giusta da porsi.',
+    'Non devi avere tutte le risposte adesso. A volte basta conoscere la domanda giusta da porsi.',
     'Prendila con calma. La crescita personale non è una gara – è un percorso al tuo ritmo.',
-    'Le carte ti danno spunti pratici. Scegli quello che risuona e lascia andare il resto.',
+    'Le carte ti danno spunti pratici. Scegli quello che senti tuo e lascia andare il resto.',
     // Empathisch (21-24)
     'Qualunque cosa tu stia attraversando, sappi che non sei solo/a. Queste carte ti abbracciano con gentilezza.',
     'Sii paziente con te stesso/a. Ogni passo, anche il più piccolo, conta nel tuo percorso di crescita.',
@@ -2700,7 +2700,7 @@ export const it = {
     // Diretto (1-4)
     'Il tuo percorso professionale è unico. Fidati delle tue capacità e fai il prossimo passo con convinzione.',
     'Il successo significa qualcosa di diverso per ognuno. Ascolta la tua voce interiore e segui il percorso che ti sembra giusto.',
-    "Ogni sfida professionale porta in sé un'opportunità di crescita. Usa questa intuizione come tua bussola.",
+    "Ogni sfida professionale porta in sé un'opportunità di crescita. Usa questa intuizione come bussola.",
     'Le carte sono chiare: è il momento di agire con determinazione nella tua carriera. Hai le competenze necessarie.',
     // Fluido (5-8)
     'La realizzazione professionale cresce dove la passione incontra la competenza. Le carte mostrano dove risiede il tuo potenziale.',
@@ -2713,17 +2713,17 @@ export const it = {
     'La vera realizzazione professionale nasce quando puoi portare il tuo io autentico nel tuo lavoro.',
     'Chiediti: il tuo lavoro nutre la tua anima o solo il tuo conto in banca? La risposta ti guiderà.',
     // Mistico (13-16)
-    'Sei allineato con uno scopo più grande. Le stelle supportano il tuo sviluppo professionale.',
+    'Sei allineato con uno scopo più grande. Le stelle sostengono la tua crescita professionale.',
     'Il tuo lavoro è un contributo cosmico al tutto. Riconosci il significato più profondo nella tua creazione.',
     "L'universo ha un piano per i tuoi talenti. Affidati al flusso del tuo viaggio professionale.",
     'I tuoi doni sono stati seminati dalle stelle. La tua vocazione è scritta nel cosmo – ascoltala.',
     // Zeitgenössisch (17-20)
     'Non devi avere tutto pianificato. A volte le migliori opportunità professionali arrivano quando meno te le aspetti.',
     'La carriera perfetta non esiste. Ma puoi creare un percorso che ha senso per te – un passo alla volta.',
-    "Burnout non è un badge d'onore. Il vero successo include anche il tuo benessere.",
-    'Fai networking autentico, non strategico. Le connessioni genuine aprono più porte di qualsiasi tattica.',
+    'Il burnout non è una medaglia al valore. Il vero successo include anche il tuo benessere.',
+    'Coltiva rapporti autentici, non strategici. I legami sinceri aprono più porte di qualsiasi tattica.',
     // Empathisch (21-24)
-    'Se ti senti perso/a professionalmente, va bene. Anche i migliori navigatori hanno momenti di incertezza.',
+    'Se sul lavoro ti senti perso/a, va bene così. Anche i migliori navigatori hanno momenti di incertezza.',
     'Il tuo valore va ben oltre il tuo titolo professionale. Non dimenticarlo mai, specialmente nei momenti difficili.',
     'Ogni passo della tua carriera, anche quelli che sembrano errori, ti ha portato esattamente dove dovevi essere.',
     'Sii gentile con te stesso/a riguardo alla tua carriera. La crescita professionale ha i suoi tempi – e i tuoi sono perfetti.',
@@ -2737,10 +2737,10 @@ export const it = {
     'Sei più di ciò che vedi. Le carte ti ricordano le infinite possibilità del tuo spirito.',
     'La tua crescita spirituale è tangibile. Queste carte confermano il cammino che stai percorrendo.',
     // Fluido (5-8)
-    'Il cammino spirituale non è lineare – si snoda, si approfondisce e porta a nuove intuizioni più e più volte.',
+    'Il cammino spirituale non è lineare – si snoda, si approfondisce e porta di continuo a nuove intuizioni.',
     "Ogni momento contiene un invito alla presenza. Le carte ti ricordano il dono dell'adesso.",
     'Meditazione, contemplazione o semplicemente respirazione consapevole – trova la tua via verso la fonte interiore.',
-    'La spiritualità scorre attraverso ogni aspetto della vita. Oggi, lasciala fluire liberamente.',
+    'La spiritualità attraversa ogni aspetto della vita. Oggi, lasciala fluire liberamente.',
     // Riflessivo (9-12)
     'Le verità spirituali più profonde sono spesso le più semplici. Non cercare troppo lontano – la risposta è vicina.',
     'La spiritualità vive nel quotidiano. Ogni piccola azione può diventare una pratica sacra.',
@@ -2754,7 +2754,7 @@ export const it = {
     // Zeitgenössisch (17-20)
     'La spiritualità non deve essere complicata. A volte basta fermarsi, respirare e sentire gratitudine.',
     "Non devi meditare per ore o leggere mille libri. La tua spiritualità è valida così com'è – unica e personale.",
-    'Mindfulness non è un trend – è tornare a ciò che gli antichi già sapevano. Sii presente, semplicemente.',
+    'La mindfulness non è una moda – è tornare a ciò che gli antichi già sapevano. Sii presente, semplicemente.',
     'La tua pratica spirituale può essere una passeggiata nel bosco, un caffè bevuto con consapevolezza, o semplicemente respirare.',
     // Empathisch (21-24)
     "Il tuo cammino spirituale è perfetto così com'è. Non paragonarlo a quello di nessun altro.",
@@ -2764,11 +2764,11 @@ export const it = {
   ],
 
   // Zodiac-specific impulses - personalized based on sun sign (12 variants per sign)
-  'legung.result.closingImpulse.zodiacTitle': 'Il Tuo Impulso Zodiacale',
+  'legung.result.closingImpulse.zodiacTitle': 'Il tuo impulso zodiacale',
   'legung.result.closingImpulse.zodiac.aries': [
     // Diretto (2)
     'Come Ariete, porti dentro di te il fuoco dei nuovi inizi. Questa lettura ti incoraggia ad andare avanti con coraggio – la tua energia pionieristica è richiesta ora.',
-    'Ariete, la tua forza intuitiva è particolarmente forte oggi. Il primo impulso porta spesso la direzione giusta – fidati di esso.',
+    'Ariete, oggi il tuo intuito è particolarmente forte. Il primo impulso indica spesso la direzione giusta – fidatene.',
     // Fluido (2)
     'Il tuo fuoco trasformatore, caro Ariete, è pronto per il cambiamento. Ciò che brucia i vecchi schemi fa spazio al nuovo.',
     'Come Ariete, porti passione in ogni connessione. Le carte mostrano dove il tuo cuore vuole guidarti.',
@@ -2776,10 +2776,10 @@ export const it = {
     'Ariete, il tuo fuoco creativo arde. Usa questa energia per trasformare le idee in azione.',
     'Anche se avanzi sempre, Ariete – a volte la forza sta nel fermarsi. Le carte ti invitano a una pausa consapevole.',
     // Mistico (4)
-    'Il tuo modo diretto, Ariete, è un dono. Dì ciò che ti muove – la chiarezza apre porte.',
+    'Il tuo modo diretto, Ariete, è un dono. Esprimi ciò che senti – la chiarezza apre porte.',
     'Il fuoco dentro di te, Ariete, cerca espressione. Segui ciò che ti entusiasma – la tua passione è la tua bussola.',
     'Ariete, anche i guerrieri hanno bisogno di riposo. Questa lettura ti ricorda che prendersi cura di sé è forza.',
-    "Il tuo sguardo, Ariete, è sempre rivolto all'orizzonte. Le carte supportano le tue visioni coraggiose.",
+    "Il tuo sguardo, Ariete, è sempre rivolto all'orizzonte. Le carte sostengono le tue visioni coraggiose.",
     // Zeitgenössisch (2)
     'Le esperienze che hai raccolto, Ariete, sono il tuo tesoro. Lascia che questa saggezza guidi i tuoi prossimi passi.',
     "Fuoco e calma, azione e riflessione – come Ariete, oggi trovi l'equilibrio che ti rafforza.",
@@ -2789,40 +2789,40 @@ export const it = {
     'Ariete, non hai bisogno del permesso di nessuno per brillare. Questa lettura conferma ciò che già sai dentro di te.',
     'Nella vita quotidiana, Ariete, la tua energia è contagiosa. Le carte ti invitano a condividerla con chi ti sta intorno.',
     'Ariete, le sfide non ti spaventano – ti motivano. Usa questa lettura come trampolino per il prossimo traguardo.',
-    'Il tuo istinto, Ariete, è il tuo navigatore migliore. Non sovranalizzare – agisci e aggiusta il tiro strada facendo.',
+    'Il tuo istinto, Ariete, è il tuo navigatore migliore. Non rimuginare troppo – agisci e aggiusta il tiro strada facendo.',
     // Empathisch (6)
     'Caro Ariete, il tuo coraggio ispira chi ti circonda. Sappi che la tua forza interiore è un faro per molti.',
     'Ariete, è giusto sentirsi vulnerabili a volte. La vera forza sta nel riconoscere le proprie emozioni con gentilezza.',
     'Il tuo cuore ardente, Ariete, merita altrettanto calore in cambio. Le carte ti abbracciano con un messaggio di speranza.',
-    'Ariete, prenditi un momento per celebrare quanto lontano sei arrivato. Ogni passo conta, anche i più piccoli.',
+    'Ariete, prenditi un momento per celebrare quanta strada hai fatto. Ogni passo conta, anche i più piccoli.',
     'La tua passione, Ariete, è un dono prezioso. Proteggila, nutrila e lascia che illumini anche i giorni più grigi.',
     'Caro Ariete, non devi portare tutto sulle tue spalle. Le carte ti ricordano che chiedere aiuto è un atto di coraggio.',
   ],
   'legung.result.closingImpulse.zodiac.taurus': [
     // Diretto (2)
     'Toro, la tua costanza è la tua più grande forza. Le carte ti invitano ad essere paziente – le cose buone hanno bisogno di tempo per crescere.',
-    'Toro, la tua connessione con la terra ti ancora. Fidati di questa stabilità mentre navighi il messaggio delle carte.',
+    'Toro, il tuo legame con la terra ti radica. Fidati di questa stabilità mentre esplori il messaggio delle carte.',
     // Fluido (2)
     'La tua natura sensuale, caro Toro, riconosce la bellezza nei dettagli. Lascia che le carte parlino ai tuoi sensi.',
-    'Come Toro, valorizzi sicurezza e lealtà. Le carte rivelano dove queste qualità ti servono ora.',
+    'Come Toro, dai valore alla sicurezza e alla lealtà. Le carte rivelano dove queste qualità ti servono ora.',
     // Riflessivo (2)
-    'Toro, il tuo talento pratico trasforma le visioni in realtà. Usa questa chiarezza per manifestare.',
+    'Toro, il tuo talento pratico trasforma le visioni in realtà. Usa questa chiarezza per concretizzare i tuoi progetti.',
     'Anche se ami la stabilità, Toro, la crescita richiede flessibilità. Le carte ti invitano ad abbracciare un cambiamento gentile.',
     // Mistico (4)
     'La tua determinazione, Toro, ti porta lontano. Le carte confermano il valore del tuo percorso costante.',
-    'Toro, la tua apprezzamento per il piacere è un dono. Permettiti di gustare i frutti del tuo lavoro.',
+    'Toro, il tuo apprezzamento per il piacere è un dono. Permettiti di gustare i frutti del tuo lavoro.',
     'La natura ti chiama, Toro. Questa lettura ti ricorda di riconnetterti con la terra e i suoi ritmi.',
     'La tua lealtà, Toro, è incrollabile. Le carte mostrano come questa devozione arricchisce le tue relazioni.',
     // Zeitgenössisch (2)
     "Toro, la tua saggezza viene dall'esperienza. Fidati delle lezioni che la vita ti ha insegnato.",
-    "Tra tenere e lasciare andare, Toro, oggi trovi l'equilibrio di cui hai bisogno.",
+    "Tra trattenere e lasciare andare, Toro, oggi trovi l'equilibrio di cui hai bisogno.",
     // Zeitgenössisch neu (6)
     'Toro, la costanza paga sempre. Le carte confermano che il tuo impegno quotidiano porta frutti concreti.',
     'Il tuo senso pratico, Toro, è il fondamento su cui costruisci tutto. Continua a fidarti del processo.',
     "Toro, non c'è niente di sbagliato nel voler sicurezza. Le carte ti dicono che la stabilità è una scelta saggia.",
     'A volte, Toro, il lusso più grande è la semplicità. Questa lettura ti invita a goderti le piccole gioie.',
     'Toro, il tuo realismo è un superpotere sottovalutato. Le carte celebrano i piedi ben piantati a terra.',
-    'Nella routine quotidiana, Toro, trovi la tua forza. Le carte ti ricordano che la coerenza crea miracoli.',
+    'Nella routine quotidiana, Toro, trovi la tua forza. Le carte ti ricordano che la costanza fa miracoli.',
     // Empathisch (6)
     'Caro Toro, meriti tutto il comfort e la pace che cerchi. Le carte ti avvolgono in un abbraccio di stabilità.',
     'Toro, la tua pazienza con gli altri è ammirevole. Ricordati di essere altrettanto paziente con te stesso.',
@@ -2837,14 +2837,14 @@ export const it = {
     'Gemelli, la tua curiosità è il tuo superpotere. Lascia che guidi la tua esplorazione dei messaggi di queste carte.',
     // Fluido (2)
     'Il tuo dono della comunicazione, caro Gemelli, apre porte. Le carte ti invitano ad esprimere le tue verità.',
-    'Come Gemelli, connetti le idee in modi unici. Questa lettura illumina nuove connessioni da fare.',
+    'Come Gemelli, colleghi le idee in modo unico. Questa lettura illumina nuovi collegamenti.',
     // Riflessivo (2)
     'Gemelli, la tua adattabilità è una forza. Le carte mostrano come la flessibilità ti serve ora.',
-    'Anche se la tua mente vola, Gemelli, a volte stare fermi rivela di più. Fermati e ascolta profondamente.',
+    'Anche se la tua mente vola, Gemelli, a volte stare fermi rivela di più. Fermati e ascolta con attenzione.',
     // Mistico (4)
     'Il tuo spirito arguto, Gemelli, ti aiuta in ogni situazione. Le carte celebrano la tua agilità mentale.',
-    'Gemelli, le parole sono il tuo mezzo. Questa lettura ti incoraggia ad articolare i tuoi sogni.',
-    "La tua natura giocosa, Gemelli, porta leggerezza al pesante. Lascia che l'umorismo ti guidi oggi.",
+    'Gemelli, le parole sono il tuo strumento. Questa lettura ti incoraggia ad articolare i tuoi sogni.',
+    "La tua natura giocosa, Gemelli, alleggerisce ciò che pesa. Lascia che l'umorismo ti guidi oggi.",
     'Gemelli, la tua rete di connessioni ti sostiene. Le carte rivelano chi può aiutarti ora.',
     // Zeitgenössisch (2)
     'La tua capacità di vedere entrambi i lati, Gemelli, è saggezza. Usa questa prospettiva per decisioni equilibrate.',
@@ -2869,7 +2869,7 @@ export const it = {
     'Cancro, la tua profondità emotiva è un dono. Fidati della tua intuizione – ti guida verso le risposte che cerchi.',
     'Cancro, la tua natura protettiva si prende cura degli altri. Le carte ti ricordano di prenderti cura anche di te stesso.',
     // Fluido (2)
-    'La tua connessione con la casa, caro Cancro, è la tua ancora. Lascia che il comfort ti nutra ora.',
+    'Il tuo legame con la casa, caro Cancro, è la tua ancora. Lascia che il comfort ti nutra ora.',
     'Come Cancro, senti profondamente il flusso delle emozioni. Le carte illuminano queste maree interiori.',
     // Riflessivo (2)
     'Cancro, la tua intuizione lunare è la tua guida. Fidati dei sussurri della tua saggezza interiore.',
@@ -2878,17 +2878,17 @@ export const it = {
     'La tua empatia, Cancro, crea connessioni profonde. Le carte celebrano il tuo cuore compassionevole.',
     'Cancro, i ricordi plasmano il tuo presente. Questa lettura ti aiuta a onorare la tua storia.',
     "La tua sensibilità, Cancro, è un'antenna per verità più profonde. Ascolta ciò che senti.",
-    'Cancro, la famiglia – scelta o di sangue – ti ancora. Le carte rivelano dove trovare supporto.',
+    'Cancro, la famiglia – scelta o di sangue – ti ancora. Le carte rivelano dove trovare sostegno.',
     // Zeitgenössisch (2)
     'La tua saggezza emotiva, Cancro, viene dalle profondità. Fidati di ciò che il tuo cuore sa.',
     'Tra dare e ricevere, Cancro, oggi trovi equilibrio.',
     // Zeitgenössisch neu (6)
     'Cancro, il tuo istinto per le persone è quasi infallibile. Le carte confermano che puoi fidarti delle tue sensazioni.',
     'La tua casa è il tuo santuario, Cancro. Questa lettura ti invita a creare ancora più comfort nel tuo spazio.',
-    'Cancro, prendersi cura degli altri è bello, ma non dimenticare il self-care. Le carte ti ricordano di metterti al primo posto.',
+    'Cancro, prendersi cura degli altri è bello, ma non dimenticare di prenderti cura di te. Le carte ti ricordano di metterti al primo posto.',
     'Nel caos quotidiano, Cancro, la tua calma interiore è la tua forza. Le carte celebrano la tua resilienza emotiva.',
     'Cancro, i legami che costruisci sono il tuo patrimonio più grande. Investici con consapevolezza.',
-    'A volte, Cancro, staccare la spina è la cosa più produttiva che puoi fare. Le carte supportano il tuo bisogno di ritiro.',
+    'A volte, Cancro, staccare la spina è la cosa più produttiva che puoi fare. Le carte rispettano il tuo bisogno di stare in disparte.',
     // Empathisch (6)
     'Caro Cancro, il tuo cuore grande merita di essere protetto. Le carte ti avvolgono in un abbraccio di luce.',
     'Cancro, le tue lacrime non sono debolezza – sono il linguaggio della tua anima. Onora ogni emozione.',
@@ -2905,10 +2905,10 @@ export const it = {
     "La tua creatività, caro Leone, trasforma l'ordinario in straordinario. Lascia che ispiri il tuo cammino.",
     'Come Leone, guidi con il cuore. Le carte mostrano dove la tua luce è più necessaria.',
     // Riflessivo (2)
-    'Leone, la tua fiducia attrae successo. Le carte confermano il tuo potere di manifestare grandezza.',
+    'Leone, la tua fiducia attrae successo. Le carte confermano la tua capacità di realizzare grandi cose.',
     'Anche se brilli intensamente, Leone, la vulnerabilità ha anche la sua forza. Permettiti di essere visto completamente.',
     // Mistico (4)
-    'La tua lealtà, Leone, ispira devozione. Le carte onorano la profondità delle tue connessioni.',
+    'La tua lealtà, Leone, ispira devozione. Le carte onorano la profondità dei tuoi legami.',
     'Leone, la gioia è il tuo diritto di nascita. Questa lettura ti invita a reclamare la tua felicità.',
     'Il tuo calore, Leone, crea spazi sicuri. Le carte celebrano la tua capacità di far sentire gli altri speciali.',
     "Leone, il riconoscimento che cerchi viene dall'interno. Le carte ti ricordano il tuo valore intrinseco.",
@@ -2920,8 +2920,8 @@ export const it = {
     'Il tuo carisma, Leone, è un superpotere naturale. Usalo per ispirare, non solo per impressionare.',
     'Leone, il successo non è solo riconoscimento esterno. Le carte ti invitano a definire la grandezza alle tue condizioni.',
     'La tua energia creativa, Leone, ha bisogno di sfoghi concreti. Questa lettura ti spinge a creare qualcosa di tangibile.',
-    'Leone, leadership significa anche ascoltare. Le carte ti ricordano che i migliori leader sono anche i migliori ascoltatori.',
-    'Nel mondo reale, Leone, la tua fiducia in te stesso apre porte. Le carte celebrano la tua determinazione.',
+    'Leone, guidare significa anche ascoltare. Le carte ti ricordano che i migliori leader sono anche i migliori ascoltatori.',
+    'Nella vita di tutti i giorni, Leone, la tua fiducia in te stesso apre porte. Le carte celebrano la tua determinazione.',
     // Empathisch (6)
     'Caro Leone, anche il sole ha bisogno di riposare. Le carte ti invitano a goderti la quiete senza sensi di colpa.',
     'Leone, il tuo bisogno di essere amato è profondamente umano. Sappi che sei amato, sempre, anche quando non lo senti.',
@@ -2935,16 +2935,16 @@ export const it = {
     'Vergine, il tuo occhio analitico ti aiuta a riconoscere i dettagli. Non dimenticare di vedere anche il quadro generale.',
     'Vergine, il tuo desiderio di servire migliora le vite. Le carte onorano la tua dedizione.',
     // Fluido (2)
-    'La tua praticità, cara Vergine, realizza i sogni. Usa questa chiarezza per manifestare.',
-    'Come Vergine, cerchi la perfezione. Le carte ti ricordano che il progresso supera la perfezione.',
+    'La tua praticità, cara Vergine, realizza i sogni. Usa questa chiarezza per dare forma ai tuoi progetti.',
+    'Come Vergine, cerchi la perfezione. Le carte ti ricordano che il progresso conta più della perfezione.',
     // Riflessivo (2)
-    'Vergine, la tua natura guaritrice tocca profondamente. Le carte rivelano dove le tue cure sono necessarie.',
-    'Anche se analizzi tutto, Vergine, a volte il cuore sa meglio. Fidati anche dei tuoi sentimenti.',
+    'Vergine, la tua natura guaritrice tocca nel profondo. Le carte rivelano dove le tue cure sono necessarie.',
+    'Anche se analizzi tutto, Vergine, a volte il cuore ne sa di più. Fidati anche dei tuoi sentimenti.',
     // Mistico (4)
     'La tua umiltà, Vergine, è una forza silenziosa. Le carte celebrano il tuo servizio discreto.',
-    "Vergine, l'ordine che crei porta pace. Questa lettura supporta la tua ricerca di armonia.",
-    'Il tuo occhio per i dettagli, Vergine, coglie ciò che altri mancano. Usa questo dono saggiamente.',
-    'Vergine, la natura ti rigenera. Le carte ti invitano a connetterti con il verde e la crescita.',
+    "Vergine, l'ordine che crei porta pace. Questa lettura sostiene la tua ricerca di armonia.",
+    'Il tuo occhio per i dettagli, Vergine, coglie ciò che agli altri sfugge. Usa questo dono con saggezza.',
+    'Vergine, la natura ti rigenera. Le carte ti invitano a stare a contatto con il verde e con ciò che cresce.',
     // Zeitgenössisch (2)
     "La tua saggezza pratica, Vergine, viene dall'osservazione attenta. Fidati di ciò che hai imparato.",
     'Tra critica e accettazione, Vergine, oggi trovi equilibrio.',
@@ -2953,8 +2953,8 @@ export const it = {
     'Il tuo approccio sistematico, Vergine, risolve problemi che altri trovano impossibili. Questa è la tua forza.',
     'Vergine, la perfezione è un viaggio, non una destinazione. Le carte ti invitano a celebrare ogni piccolo progresso.',
     'Nel lavoro quotidiano, Vergine, la tua affidabilità è oro. Le carte celebrano chi fa le cose bene, ogni giorno.',
-    'Vergine, a volte "abbastanza buono" è perfetto. Le carte ti liberano dalla pressione della perfezione.',
-    'La tua capacità di analisi, Vergine, è un asset nel mondo moderno. Usa questa lettura per fare scelte informate.',
+    'Vergine, a volte "buono abbastanza" è perfetto. Le carte ti liberano dalla pressione della perfezione.',
+    'La tua capacità di analisi, Vergine, è una risorsa nel mondo di oggi. Usa questa lettura per fare scelte consapevoli.',
     // Empathisch (6)
     "Cara Vergine, non devi essere perfetta per essere amata. Le carte ti avvolgono nell'accettazione incondizionata.",
     'Vergine, la tua autocritica può essere gentile. Le carte ti invitano a parlarti come parleresti a un amico caro.',
@@ -2965,19 +2965,19 @@ export const it = {
   ],
   'legung.result.closingImpulse.zodiac.libra': [
     // Diretto (2)
-    "Bilancia, la tua ricerca di armonia ti porta all'equilibrio. Le carte ti supportano nel trovare equilibrio interiore ed esteriore.",
+    "Bilancia, la tua ricerca di armonia è la tua bussola. Le carte ti aiutano a trovare l'equilibrio interiore ed esteriore.",
     'Bilancia, il tuo amore per la bellezza eleva tutto. Le carte celebrano il tuo occhio estetico.',
     // Fluido (2)
     'La tua diplomazia, cara Bilancia, costruisce ponti. Usa questo dono per guarire le divisioni.',
-    'Come Bilancia, valorizzi le partnership. Le carte rivelano come approfondire le tue connessioni.',
+    'Come Bilancia, dai valore ai rapporti a due. Le carte rivelano come approfondire i tuoi legami.',
     // Riflessivo (2)
-    'Bilancia, il tuo senso di giustizia guida le tue decisioni. Le carte supportano la tua ricerca di equità.',
+    'Bilancia, il tuo senso di giustizia guida le tue decisioni. Le carte sostengono la tua ricerca di equità.',
     'Anche se cerchi di piacere, Bilancia, anche i tuoi bisogni contano. Trova equilibrio tra dare e ricevere.',
     // Mistico (4)
-    'La tua grazia, Bilancia, ammorbidisce i bordi ruvidi. Le carte onorano la tua presenza armoniosa.',
-    'Bilancia, le relazioni ti insegnano su te stesso. Questa lettura illumina questi specchi.',
+    'La tua grazia, Bilancia, smussa gli spigoli. Le carte onorano la tua presenza armoniosa.',
+    'Bilancia, le relazioni ti insegnano molto su te stesso. Questa lettura illumina questi specchi.',
     "Il tuo apprezzamento per l'arte, Bilancia, nutre la tua anima. Le carte ti invitano a circondarti di bellezza.",
-    'Bilancia, le decisioni non richiedono sempre un equilibrio perfetto. A volte scegliere è la vittoria.',
+    'Bilancia, le decisioni non richiedono sempre un equilibrio perfetto. A volte la vera vittoria è scegliere.',
     // Zeitgenössisch (2)
     "La tua saggezza relazionale, Bilancia, viene dall'ascolto. Fidati di ciò che gli altri ti insegnano.",
     'Tra te e gli altri, Bilancia, oggi trovi armonia.',
@@ -2985,7 +2985,7 @@ export const it = {
     'Bilancia, il tuo talento nel mediare è prezioso nel mondo reale. Le carte confermano il tuo ruolo di pacificatore.',
     'Il tuo senso estetico, Bilancia, migliora tutto ciò che tocchi. Questa lettura ti invita ad applicarlo anche alla tua vita interiore.',
     'Bilancia, decidere non significa perdere qualcosa. Le carte ti liberano dalla paralisi della scelta.',
-    'Nel sociale, Bilancia, sei il collante che tiene insieme il gruppo. Le carte celebrano la tua intelligenza emotiva.',
+    'Nei rapporti sociali, Bilancia, sei il collante che tiene insieme il gruppo. Le carte celebrano la tua intelligenza emotiva.',
     "Bilancia, l'equilibrio perfetto non esiste – ma il tuo è abbastanza vicino. Le carte apprezzano il tuo sforzo.",
     'La tua capacità di vedere tutti i lati, Bilancia, è rara. Usa questa lettura per prendere una decisione con fiducia.',
     // Empathisch (6)
@@ -2999,16 +2999,16 @@ export const it = {
   'legung.result.closingImpulse.zodiac.scorpio': [
     // Diretto (2)
     'Scorpione, il tuo potere trasformativo è incomparabile. Questa lettura ti mostra dove il cambiamento porta a una verità più profonda.',
-    'Scorpione, la tua intensità penetra le superfici. Le carte rivelano verità nascoste per la tua comprensione.',
+    'Scorpione, la tua intensità va oltre la superficie. Le carte ti rivelano verità nascoste.',
     // Fluido (2)
     'Il tuo magnetismo, caro Scorpione, attrae ciò di cui hai bisogno. Fidati di questa forza.',
     "Come Scorpione, abbracci le profondità. Le carte illuminano tesori nell'oscurità.",
     // Riflessivo (2)
     'Scorpione, la tua lealtà è feroce e vera. Le carte onorano la profondità dei tuoi legami.',
-    'Anche se proteggi i tuoi segreti, Scorpione, la vulnerabilità può essere potere. Considera cosa condividere.',
+    'Anche se proteggi i tuoi segreti, Scorpione, la vulnerabilità può essere potere. Valuta che cosa condividere.',
     // Mistico (4)
-    'La tua intuizione, Scorpione, taglia attraverso le illusioni. Le carte confermano ciò che già senti.',
-    'Scorpione, la trasformazione è il tuo elemento. Questa lettura supporta la tua metamorfosi.',
+    'La tua intuizione, Scorpione, squarcia le illusioni. Le carte confermano ciò che già senti.',
+    'Scorpione, la trasformazione è il tuo elemento. Questa lettura accompagna la tua metamorfosi.',
     'La tua passione, Scorpione, alimenta tutto ciò che fai. Le carte celebrano la tua intensità.',
     'Scorpione, il controllo a volte significa lasciar andare. Le carte ti invitano a fidarti del processo.',
     // Zeitgenössisch (2)
@@ -3016,10 +3016,10 @@ export const it = {
     'Tra potere e resa, Scorpione, oggi trovi equilibrio.',
     // Zeitgenössisch neu (6)
     'Scorpione, la tua capacità di vedere oltre le apparenze è rara. Le carte confermano: fidati del tuo sesto senso.',
-    'Il tuo focus, Scorpione, è laser. Quando decidi qualcosa, niente ti ferma. Questa lettura alimenta la tua determinazione.',
+    'La tua concentrazione, Scorpione, è come un laser. Quando decidi qualcosa, niente ti ferma. Questa lettura alimenta la tua determinazione.',
     'Scorpione, la resilienza è il tuo secondo nome. Le carte celebrano la tua capacità di risorgere, sempre.',
-    'Nel mondo reale, Scorpione, la tua profondità emotiva è un vantaggio competitivo. Non sottovalutarla.',
-    'Scorpione, lasciar andare non è perdere – è fare spazio. Le carte ti invitano a un rilascio consapevole.',
+    'Nella vita di tutti i giorni, Scorpione, la tua profondità emotiva è un vantaggio competitivo. Non sottovalutarla.',
+    'Scorpione, lasciar andare non è perdere – è fare spazio. Le carte ti invitano a lasciar andare con consapevolezza.',
     'La tua autenticità, Scorpione, è magnetica. Le carte ti ricordano che essere veri attrae le persone giuste.',
     // Empathisch (6)
     "Caro Scorpione, dietro la tua corazza c'è un cuore tenero. Le carte ti invitano a lasciarlo respirare.",
@@ -3038,12 +3038,12 @@ export const it = {
     'Come Sagittario, cerchi la verità instancabilmente. Le carte illuminano percorsi di saggezza.',
     // Riflessivo (2)
     'Sagittario, il tuo umorismo alleggerisce i fardelli. Le carte celebrano la tua capacità di trovare gioia.',
-    'Anche se guardi lontano, Sagittario, il presente ha tesori. Le carte ti invitano a essere qui ora.',
+    'Anche se guardi lontano, Sagittario, anche il presente custodisce tesori. Le carte ti invitano a vivere il qui e ora.',
     // Mistico (4)
     'La tua generosità, Sagittario, arricchisce tutti. Le carte onorano il tuo spirito espansivo.',
-    'Sagittario, i viaggi – interiori o esteriori – ti chiamano. Questa lettura supporta la tua esplorazione.',
-    'La tua fede, Sagittario, ti sostiene nelle tempeste. Le carte confermano ragioni per credere.',
-    'Sagittario, la libertà che cerchi inizia dentro. Le carte rivelano come liberarti.',
+    'Sagittario, i viaggi – interiori o esteriori – ti chiamano. Questa lettura sostiene la tua esplorazione.',
+    'La tua fede, Sagittario, ti sostiene nelle tempeste. Le carte ti danno buone ragioni per credere.',
+    'Sagittario, la libertà che cerchi inizia dentro di te. Le carte rivelano come liberarti.',
     // Zeitgenössisch (2)
     'La tua saggezza filosofica, Sagittario, vede il quadro generale. Fidati della tua visione.',
     'Tra avventura e radici, Sagittario, oggi trovi equilibrio.',
@@ -3064,11 +3064,11 @@ export const it = {
   ],
   'legung.result.closingImpulse.zodiac.capricorn': [
     // Diretto (2)
-    'Capricorno, la tua resistenza ti porta alla vetta. Le carte confermano: passo dopo passo, raggiungi i tuoi obiettivi.',
+    'Capricorno, la tua tenacia ti porta alla vetta. Le carte confermano: passo dopo passo, raggiungi i tuoi obiettivi.',
     'Capricorno, la tua disciplina costruisce imperi. Le carte onorano la tua dedizione.',
     // Fluido (2)
     'La tua ambizione, caro Capricorno, sposta montagne. Lascia che le carte guidino la tua ascesa.',
-    'Come Capricorno, valorizzi tradizione e struttura. Le carte mostrano come queste fondamenta ti servono.',
+    'Come Capricorno, dai valore alla tradizione e alla struttura. Le carte mostrano come queste fondamenta ti sostengono.',
     // Riflessivo (2)
     'Capricorno, la tua responsabilità ispira fiducia. Le carte celebrano la tua integrità.',
     'Anche se lavori duramente, Capricorno, il riposo non è debolezza. Le carte ti invitano a rinnovarti.',
@@ -3076,13 +3076,13 @@ export const it = {
     'La tua pazienza, Capricorno, raccoglie grandi ricompense. Le carte confermano che il tempo è dalla tua parte.',
     'Capricorno, il successo che cerchi è vicino. Questa lettura illumina il percorso finale.',
     "La tua saggezza pratica, Capricorno, viene dall'esperienza. Le carte onorano il tuo viaggio.",
-    "Capricorno, l'eredità che costruisci perdurerà. Le carte mostrano il suo impatto duraturo.",
+    "Capricorno, ciò che costruisci è destinato a durare. Le carte ne mostrano l'impatto nel tempo.",
     // Zeitgenössisch (2)
     'La tua maturità, Capricorno, ti dà prospettiva. Fidati della visione a lungo termine.',
     'Tra lavoro e gioco, Capricorno, oggi trovi equilibrio.',
     // Zeitgenössisch neu (6)
     'Capricorno, la tua etica del lavoro è esemplare. Le carte confermano che la costanza paga – sempre.',
-    'Il tuo pragmatismo, Capricorno, taglia il rumore e va al sodo. Questa lettura supporta il tuo approccio concreto.',
+    'Il tuo pragmatismo, Capricorno, taglia il rumore e va al sodo. Questa lettura sostiene il tuo approccio concreto.',
     'Capricorno, il successo si costruisce un giorno alla volta. Le carte celebrano ogni piccolo passo verso la vetta.',
     'Nel mondo professionale, Capricorno, la tua affidabilità è la tua valuta più preziosa. Le carte lo confermano.',
     'Capricorno, a volte il piano migliore è quello flessibile. Le carte ti invitano ad adattarti senza perdere la direzione.',
@@ -3100,37 +3100,37 @@ export const it = {
     'Acquario, il tuo spirito visionario vede possibilità nascoste agli altri. Onora la tua prospettiva unica.',
     'Acquario, la tua originalità rompe gli schemi. Le carte celebrano il tuo pensiero rivoluzionario.',
     // Fluido (2)
-    'Il tuo umanitarismo, caro Acquario, sogna un mondo migliore. Lascia che le carte ispirino la tua visione.',
-    'Come Acquario, valorizzi libertà e autenticità. Le carte mostrano percorsi verso entrambe.',
+    'Il tuo spirito umanitario, caro Acquario, sogna un mondo migliore. Lascia che le carte ispirino la tua visione.',
+    "Come Acquario, dai valore alla libertà e all'autenticità. Le carte mostrano percorsi verso entrambe.",
     // Riflessivo (2)
-    'Acquario, la tua mente innovativa vede soluzioni dove altri vedono problemi. Le carte supportano la tua ingegnosità.',
-    "Anche se valorizzi l'indipendenza, Acquario, la connessione conta anche. Le carte ti invitano ad avvicinarti.",
+    'Acquario, la tua mente innovativa vede soluzioni dove altri vedono problemi. Le carte sostengono il tuo ingegno.',
+    "Anche se dai valore all'indipendenza, Acquario, anche i legami contano. Le carte ti invitano ad avvicinarti agli altri.",
     // Mistico (4)
     'La tua eccentricità, Acquario, è il tuo marchio. Le carte onorano ciò che ti rende unico.',
-    'Acquario, il futuro ti chiama. Questa lettura illumina il tuo ruolo in ciò che viene.',
+    'Acquario, il futuro ti chiama. Questa lettura illumina il tuo ruolo in ciò che verrà.',
     'Il tuo distacco, Acquario, ti dà chiarezza. Le carte celebrano la tua prospettiva oggettiva.',
     'Acquario, la comunità ti rafforza. Le carte rivelano dove trovare la tua tribù.',
     // Zeitgenössisch (2)
-    "La tua saggezza futuristica, Acquario, vede oltre l'ora. Fidati di ciò che sai sta arrivando.",
+    "La tua saggezza futuristica, Acquario, vede oltre il presente. Fidati di ciò che senti arrivare.",
     'Tra individuo e collettivo, Acquario, oggi trovi equilibrio.',
     // Zeitgenössisch neu (6)
     'Acquario, le tue idee sono avanti rispetto ai tempi. Le carte confermano che il mondo sta arrivando dove tu sei già.',
     "Il tuo pensiero fuori dagli schemi, Acquario, è la chiave dell'innovazione. Questa lettura alimenta la tua creatività.",
     "Acquario, la tecnologia e l'umanità non sono in conflitto per te. Le carte celebrano il tuo approccio integrato.",
-    'Nel sociale, Acquario, la tua autenticità attrae persone affini. Le carte ti ricordano di restare fedele a te stesso.',
+    'Nei rapporti sociali, Acquario, la tua autenticità attrae persone affini. Le carte ti ricordano di restare fedele a te stesso.',
     'Acquario, cambiare il mondo inizia con piccoli gesti quotidiani. Le carte ti invitano a fare il primo passo oggi.',
     'La tua indipendenza, Acquario, è una forza nel mondo moderno. Le carte confermano il valore della tua autonomia.',
     // Empathisch (6)
     'Caro Acquario, anche i visionari hanno bisogno di essere visti. Le carte ti ricordano che meriti attenzione e cura.',
     'Acquario, la tua unicità è ciò che ti rende speciale. Le carte ti abbracciano per tutto ciò che sei.',
     'Il tuo cuore umanitario, Acquario, sente il dolore del mondo. Le carte ti invitano a prenderti cura anche del tuo.',
-    'Acquario, non devi cambiare il mondo da solo. Le carte ti ricordano che anche i rivoluzionari hanno bisogno di supporto.',
+    'Acquario, non devi cambiare il mondo da solo. Le carte ti ricordano che anche i rivoluzionari hanno bisogno di sostegno.',
     'Caro Acquario, la connessione emotiva non limita la tua libertà – la arricchisce. Le carte celebrano i tuoi legami.',
     'Acquario, è giusto sentirsi diversi. Le carte ti assicurano che la tua diversità è il tuo più grande dono.',
   ],
   'legung.result.closingImpulse.zodiac.pisces': [
     // Diretto (2)
-    'Pesci, la tua sensibilità spirituale ti connette a correnti più profonde. Fidati dei messaggi sottili di questa lettura.',
+    'Pesci, la tua sensibilità spirituale ti collega a correnti più profonde. Fidati dei messaggi sottili di questa lettura.',
     'Pesci, la tua compassione abbraccia tutti. Le carte celebrano il tuo cuore infinito.',
     // Fluido (2)
     'La tua immaginazione, caro Pesci, tesse mondi. Lascia che le carte ispirino i tuoi sogni.',
@@ -3141,7 +3141,7 @@ export const it = {
     // Mistico (4)
     'La tua arte, Pesci, canalizza il divino. Le carte onorano il tuo dono creativo.',
     'Pesci, i sogni portano messaggi. Questa lettura ti invita ad ascoltare il tuo mondo interiore.',
-    'La tua spiritualità, Pesci, connette mondi. Le carte celebrano la tua natura trascendente.',
+    'La tua spiritualità, Pesci, unisce mondi. Le carte celebrano la tua natura trascendente.',
     'Pesci, la guarigione fluisce attraverso di te. Le carte rivelano dove la tua presenza guarisce.',
     // Zeitgenössisch (2)
     'La tua saggezza mistica, Pesci, viene da oltre il velo. Fidati di ciò che lo spirito sussurra.',
@@ -3150,7 +3150,7 @@ export const it = {
     'Pesci, la tua creatività è il tuo superpotere nel mondo reale. Le carte ti invitano a trasformare i sogni in progetti.',
     'Il tuo intuito, Pesci, è come un GPS interiore. Questa lettura conferma che puoi fidarti delle tue sensazioni.',
     'Pesci, la tua empatia ti rende un ascoltatore straordinario. Le carte celebrano questa qualità rara.',
-    'Nel caos quotidiano, Pesci, la tua calma interiore è un rifugio. Le carte ti ricordano di accedervi più spesso.',
+    'Nel caos quotidiano, Pesci, la tua calma interiore è un rifugio. Le carte ti ricordano di rifugiarti lì più spesso.',
     "Pesci, l'arte e la musica nutrono la tua anima. Le carte ti invitano a fare spazio per la bellezza nella tua routine.",
     'La tua adattabilità, Pesci, ti permette di fluire con i cambiamenti. Le carte confermano la saggezza della flessibilità.',
     // Empathisch (6)
@@ -3163,8 +3163,8 @@ export const it = {
   ],
 
   // Card energy-based impulses - selected based on overall reading energy
-  'legung.result.closingImpulse.energyTitle': 'Energia di questa Lettura',
-  'legung.result.closingImpulse.suitTitle': 'Messaggio Elementale',
+  'legung.result.closingImpulse.energyTitle': 'Energia di questa lettura',
+  'legung.result.closingImpulse.suitTitle': 'Messaggio elementale',
   'legung.result.closingImpulse.positive': [
     // Diretto (4)
     'Questa lettura irradia fiducia. Le carte mostrano che sei sulla strada giusta – fidati della tua bussola interiore.',
@@ -3179,16 +3179,16 @@ export const it = {
     // Riflessivo (4)
     'Queste carte ti invitano a fermarti e percepire consapevolmente le correnti positive nella tua vita. Cosa vorresti onorare?',
     'Nella quiete di questa lettura riconosci: porti già dentro di te tutto ciò di cui hai bisogno. Quali forze vuoi dispiegare ora?',
-    "Il messaggio di queste carte è un invito all'autoriflessione: Dove senti già la fioritura nella tua vita?",
+    "Il messaggio di queste carte è un invito all'autoriflessione: dove senti già la fioritura nella tua vita?",
     'Fermati un momento e osserva: quale gratitudine nasce in te guardando queste carte? Cosa sei pronto a coltivare?',
     // Mistico (4)
-    "Le stelle si sono allineate a tuo favore. Questa lettura porta la firma del supporto cosmico – l'universo ti sussurra.",
+    "Le stelle si sono allineate a tuo favore. Questa lettura porta la firma del sostegno cosmico – l'universo ti sussurra.",
     "Un filo d'oro del destino attraversa queste carte. Forze invisibili lavorano per te, anche quando non puoi vederle.",
-    "Antiche saggezze parlano attraverso questa lettura: Sei circondato da energie luminose. Apriti ai doni dell'universo.",
+    "Antiche saggezze parlano attraverso questa lettura: sei circondato da energie luminose. Apriti ai doni dell'universo.",
     'I simboli arcani rivelano un allineamento sacro: le forze celesti convergono per illuminare il tuo cammino con luce dorata.',
     // Contemporaneo (4)
     'Buone notizie dalle carte: le cose si stanno muovendo nella direzione giusta. È il momento perfetto per cavalcare questa onda positiva.',
-    "Questa lettura ha un'energia fantastica! Sei in un momento di slancio – approfitta di questo flow per i tuoi progetti.",
+    "Questa lettura ha un'energia fantastica! Sei in un momento di slancio – approfitta di questa corrente per i tuoi progetti.",
     'Le carte confermano quello che probabilmente senti già: sei su una bella strada. Continua così, stai facendo bene.',
     'Tutto indica che sei in una fase di crescita reale. Le opportunità sono lì – basta coglierle con coraggio.',
     // Empatico (4)
@@ -3204,14 +3204,14 @@ export const it = {
     "Il cambiamento è nell'aria. Ciò che sembra difficile ora può diventare le fondamenta di qualcosa di più forte. Fidati del processo.",
     "Le carte non addolciscono la realtà: c'è lavoro da fare. Ma ogni sfida superata ti rende più forte e più saggio.",
     // Fluido (4)
-    "Come la farfalla che emerge dal bozzolo, stai attraversando una fase di trasformazione. L'apparente costrizione racchiude il potenziale per lo sviluppo.",
-    "Questa lettura è come il momento prima dell'alba – è ancora buio, ma la luce è già in cammino. Mantieni dolcemente la tua speranza.",
+    "Come la farfalla che emerge dal bozzolo, stai attraversando una fase di trasformazione. L'apparente costrizione racchiude il potenziale per crescere.",
+    "Questa lettura è come il momento prima dell'alba – è ancora buio, ma la luce è già in cammino. Custodisci con delicatezza la tua speranza.",
     'Le carte raccontano di un viaggio attraverso la nebbia. Anche se il cammino non è chiaro, ogni passo ti avvicina alla tua destinazione.',
     "Come l'acqua che leviga la pietra, le sfide attuali stanno modellando dolcemente la forma della tua anima più autentica.",
     // Riflessivo (4)
-    'Queste carte ti invitano a guardare più in profondità: Quale saggezza nascosta giace nella sfida attuale? Cosa ti insegna questo momento?',
+    'Queste carte ti invitano a guardare più in profondità: quale saggezza nascosta giace nella sfida attuale? Cosa ti insegna questo momento?',
     'Nella quiete della riflessione riconosci: anche i tempi difficili portano doni dentro di sé. Quale forza interiore stai scoprendo ora?',
-    'Il messaggio di questa lettura è un invito alla contemplazione interiore: Dove trovi il tuo centro di calma in mezzo alla sfida?',
+    'Il messaggio di questa lettura è un invito alla contemplazione interiore: dove trovi il tuo centro di calma in mezzo alla sfida?',
     'Chiediti: cosa vuole insegnarmi questa difficoltà? Spesso le risposte più profonde nascono dalle domande più scomode.',
     // Mistico (4)
     'Le maree cosmiche ti sfidano, ma plasmano anche il diamante dentro di te. Prove invisibili ti preparano per qualcosa di più grande.',
@@ -3222,7 +3222,7 @@ export const it = {
     'Non sarà la lettura più facile, ma è onesta. Le sfide che vedi qui sono anche le aree dove hai il maggior potenziale di crescita.',
     'Le carte dicono le cose come stanno: ci sono ostacoli. Ma sapere cosa affrontare è già metà della soluzione.',
     'Momento tosto? Le carte lo confermano, ma ricorda: ogni fase difficile è temporanea. Concentrati su quello che puoi controllare.',
-    'Questa lettura è un reality check, non una condanna. Usa queste informazioni come mappa per navigare il periodo con più consapevolezza.',
+    'Questa lettura è un bagno di realtà, non una condanna. Usa queste informazioni come una mappa per attraversare questo periodo con più consapevolezza.',
     // Empatico (4)
     'So che questa lettura potrebbe non essere facile da accogliere. Ma sappi che le sfide non definiscono chi sei – la tua resilienza sì.',
     'Ti abbraccio attraverso queste carte: i momenti difficili non durano per sempre. Sei più forte di quanto pensi, e non sei solo in questo.',
@@ -3231,12 +3231,12 @@ export const it = {
   ],
 
   // Suit-specific energy impulses - shown when a suit dominates the reading (12 variants per suit)
-  'legung.result.closingImpulse.suitEnergyTitle': 'Energia Elementale',
+  'legung.result.closingImpulse.suitEnergyTitle': 'Energia elementale',
   'legung.result.closingImpulse.suitEnergy.cups': [
     // Diretto (4)
     'Le Coppe dominano la tua lettura – un tempo di profondità emotiva. Ascolta il tuo cuore e nutri le relazioni che ti stanno a cuore.',
     'Correnti emotive plasmano queste carte. Le Coppe ti invitano a usare i tuoi sentimenti come guide.',
-    "L'acqua scorre attraverso questa lettura. Intuizione, amore e guarigione emotiva sono in primo piano.",
+    "L'acqua attraversa questa lettura. Intuizione, amore e guarigione emotiva sono in primo piano.",
     'Le Coppe indicano chiaramente: è il momento di dare priorità ai legami affettivi e alla tua vita interiore.',
     // Fluido (4)
     'Come un ruscello dolce, le Coppe fluiscono attraverso la tua lettura, portando sentimenti e intuizione in superficie. Lasciati guidare da questa corrente.',
@@ -3245,7 +3245,7 @@ export const it = {
     'Come onde che accarezzano la riva, le Coppe portano alla luce ciò che il cuore sa da sempre ma non osa dire.',
     // Riflessivo (4)
     'Cosa ti dicono le tue emozioni oggi? Le Coppe invitano alla contemplazione silenziosa del paesaggio del cuore.',
-    'La dominanza delle Coppe indica questioni del cuore irrisolte. Prenditi tempo per guardare nello specchio dei tuoi sentimenti.',
+    'La prevalenza delle Coppe indica questioni del cuore irrisolte. Prenditi tempo per guardare nello specchio dei tuoi sentimenti.',
     "L'acqua riflette – quali schemi emotivi si mostrano in questa lettura? Le Coppe chiedono autoriflessione.",
     'Fermati e ascolta: quale emozione bussa alla porta della tua consapevolezza? Le Coppe ti chiedono di accoglierla.',
     // Mistico (4)
@@ -3254,20 +3254,20 @@ export const it = {
     "Le Coppe sussurrano di contratti dell'anima e connessioni del cuore attraverso tempo e spazio. Fai parte di una rete emotiva più grande.",
     "L'acqua sacra delle Coppe porta messaggi dal regno invisibile – ascolta con il cuore, non con la mente.",
     // Contemporaneo (4)
-    'Le Coppe dominano: è tutto incentrato sui sentimenti oggi. Un buon momento per check-in emotivi con te stesso e con chi ami.',
+    'Le Coppe dominano: è tutto incentrato sui sentimenti oggi. Un buon momento per chiederti come stai davvero, tu e chi ami.',
     'Tante Coppe in questa lettura significano che le relazioni e le emozioni sono al centro. Dedica tempo a chi conta davvero.',
     "L'energia delle Coppe ti dice: non ignorare quello che senti. Le emozioni sono informazioni preziose, usale.",
     'Periodo emotivo intenso? Le Coppe lo confermano. Prenditi cura del tuo benessere emotivo, è la priorità ora.',
     // Empatico (4)
-    'Le Coppe ti abbracciano con tenerezza: i tuoi sentimenti sono validi, ogni singolo di essi. Permettiti di sentire senza giudizio.',
+    'Le Coppe ti abbracciano con tenerezza: i tuoi sentimenti sono validi, nessuno escluso. Permettiti di sentire senza giudizio.',
     'Questa lettura ricca di Coppe ti ricorda che il tuo cuore merita attenzione e cura. Sii dolce con te stesso.',
-    'Le Coppe vedono la profondità del tuo mondo emotivo e la onorano. Non devi essere forte tutto il tempo – è okay lasciarsi andare.',
+    'Le Coppe vedono la profondità del tuo mondo emotivo e la onorano. Non devi essere forte tutto il tempo – va bene lasciarsi andare.',
     'I tuoi sentimenti sono la tua bussola più preziosa. Le Coppe ti invitano ad ascoltarli con compassione e fiducia.',
   ],
   'legung.result.closingImpulse.suitEnergy.wands': [
     // Diretto (4)
     'I Bastoni accendono la tua lettura – un tempo di azione e passione. Lascia bruciare il tuo fuoco interiore e fai il prossimo passo.',
-    'Energia focosa attraversa queste carte. I Bastoni ti incoraggiano a perseguire le tue visioni con entusiasmo.',
+    "Un'energia di fuoco attraversa queste carte. I Bastoni ti incoraggiano a perseguire le tue visioni con entusiasmo.",
     'Fiamme di creatività danzano attraverso questa lettura. Ora è il momento per iniziative audaci e progetti appassionati.',
     'I Bastoni parlano chiaro: smetti di pianificare e inizia ad agire. Il momento per muoverti è adesso.',
     // Fluido (4)
@@ -3276,13 +3276,13 @@ export const it = {
     'Il fuoco creativo arde dentro di te – i Bastoni mostrano che ora non è tempo di esitare, ma di avanzare con audacia.',
     'Come una fiamma che danza nel vento, i Bastoni ti invitano a muoverti con grazia e determinazione verso ciò che ti accende.',
     // Riflessivo (4)
-    'Per cosa bruci veramente? La dominanza dei Bastoni chiede della tua motivazione più profonda e del tuo impulso autentico.',
+    'Per cosa bruci veramente? La prevalenza dei Bastoni ti interroga sulla tua motivazione più profonda e sul tuo impulso autentico.',
     'Il fuoco può riscaldare o consumare – i Bastoni ti invitano a canalizzare la tua passione con saggezza.',
-    'Cosa faresti se sapessi che non puoi fallire? I Bastoni chiedono del fuoco del tuo coraggio.',
+    'Cosa faresti se sapessi che non puoi fallire? I Bastoni ti interrogano sul fuoco del tuo coraggio.',
     'La passione senza direzione è solo rumore. I Bastoni ti chiedono: verso cosa vuoi dirigere la tua energia?',
     // Mistico (4)
     'I Bastoni portano il fuoco della creazione stessa. Sei una scintilla del fuoco divino, pronto ad accendere mondi.',
-    "L'energia della fenice fluisce attraverso questa lettura. Dalle ceneri del vecchio sorge qualcosa di più radioso – tu sei il portatore della fiamma.",
+    "L'energia della fenice attraversa questa lettura. Dalle ceneri del vecchio sorge qualcosa di più radioso – tu sei il portatore della fiamma.",
     "I Bastoni ti connettono all'antico fuoco dell'ispirazione. Sciamani e veggenti di tutte le epoche parlano attraverso queste fiamme.",
     'Il fuoco sacro dei Bastoni risveglia la memoria ancestrale della creazione – sei chiamato a forgiare il tuo destino con le tue mani.',
     // Contemporaneo (4)
@@ -3292,14 +3292,14 @@ export const it = {
     'Energia alta, motivazione forte – i Bastoni ti danno il via libera. Non aspettare il momento perfetto, crealo tu.',
     // Empatico (4)
     'I Bastoni vedono la fiamma che arde nel tuo cuore. La tua passione è un dono – permettile di brillare senza paura.',
-    "So che a volte l'intensità dei Bastoni può essere travolgente. Ricorda: puoi bruciare luminoso senza bruciare te stesso.",
+    "So che a volte l'intensità dei Bastoni può essere travolgente. Ricorda: puoi ardere luminoso senza consumarti.",
     'La tua energia creativa merita di essere espressa. I Bastoni ti sostengono nel trovare il coraggio di essere autenticamente te stesso.',
     'Il fuoco dei Bastoni ti ricorda che sei nato per creare, ispirare e trasformare. Fidati della tua scintilla interiore.',
   ],
   'legung.result.closingImpulse.suitEnergy.swords': [
     // Diretto (4)
-    'Le Spade tagliano attraverso la tua lettura – un tempo di chiarezza e verità. Usa la tua mente per prendere decisioni.',
-    'Chiarezza mentale plasma queste carte. Le Spade ti chiamano a essere onesto con te stesso.',
+    'Le Spade fendono la tua lettura – un tempo di chiarezza e verità. Usa la tua mente per prendere decisioni.',
+    'La chiarezza mentale plasma queste carte. Le Spade ti chiamano a essere onesto con te stesso.',
     "Il vento dell'intelletto soffia attraverso questa lettura. Comunicazione, analisi e pensieri chiari mostrano la via.",
     "Le Spade non lasciano spazio all'ambiguità: è il momento di affrontare la realtà e prendere decisioni nette.",
     // Fluido (4)
@@ -3308,9 +3308,9 @@ export const it = {
     'I pensieri plasmano la realtà – le Spade ti ricordano il potere della tua mente e delle tue parole.',
     "Come l'aria che porta via le nuvole, le Spade dissolvono le illusioni e rivelano il cielo limpido della verità.",
     // Riflessivo (4)
-    'Quali credenze ti tengono prigioniero? La dominanza delle Spade chiede degli schemi mentali che meritano esame.',
+    'Quali credenze ti tengono prigioniero? La prevalenza delle Spade ti interroga sugli schemi mentali che meritano di essere esaminati.',
     'La mente è un meraviglioso servitore ma un padrone pericoloso. Le Spade invitano alla riflessione sul tuo mondo di pensieri.',
-    "Tra pensare e sentire – dove trovi l'equilibrio? Le Spade chiedono dell'integrazione di testa e cuore.",
+    "Tra pensare e sentire – dove trovi l'equilibrio? Le Spade ti chiedono di integrare testa e cuore.",
     'Quali pensieri ripeti senza accorgertene? Le Spade ti invitano a osservare i tuoi schemi mentali con occhi nuovi.',
     // Mistico (4)
     'Le Spade tagliano i veli tra i mondi. Nella chiarezza cristallina si rivela la verità cosmica.',
@@ -3318,7 +3318,7 @@ export const it = {
     'Le Spade sono antenne della mente cosmica. Ricevi i messaggi che attendono oltre il pensiero ordinario.',
     "La lama mistica delle Spade taglia l'illusione e rivela la geometria sacra della realtà – guarda oltre il visibile.",
     // Contemporaneo (4)
-    'Tante Spade: è tempo di usare la testa. Analizza la situazione, comunica chiaramente e prendi decisioni informate.',
+    'Tante Spade: è tempo di usare la testa. Analizza la situazione, comunica chiaramente e prendi decisioni ponderate.',
     'Le Spade dominano – il tuo cervello è il tuo miglior alleato ora. Pensa in modo strategico e agisci con logica.',
     'Periodo di grande attività mentale. Le Spade ti consigliano: scrivi, pianifica, organizza i tuoi pensieri.',
     'Le Spade dicono: smettila di girare in tondo con i pensieri. Prendi una decisione e vai avanti.',
@@ -3330,41 +3330,41 @@ export const it = {
   ],
   'legung.result.closingImpulse.suitEnergy.pentacles': [
     // Diretto (4)
-    'I Pentacoli radicano la tua lettura – un tempo per passi pratici. Costruisci su fondamenta solide e nutri ciò che dura.',
-    'Stabilità materiale plasma queste carte. I Pentacoli ti ricordano il valore della pazienza e del lavoro costante.',
+    'I Denari radicano la tua lettura – un tempo per passi pratici. Costruisci su fondamenta solide e nutri ciò che dura.',
+    'La stabilità materiale plasma queste carte. I Denari ti ricordano il valore della pazienza e del lavoro costante.',
     'La terra nutre questa lettura. Benessere fisico, sicurezza finanziaria e crescita costante sono i tuoi temi.',
-    'I Pentacoli sono chiari: concentrati sul concreto. Pianifica, risparmia, costruisci – i risultati arriveranno.',
+    'I Denari sono chiari: concentrati sul concreto. Pianifica, risparmia, costruisci – i risultati arriveranno.',
     // Fluido (4)
-    'Come semi in terra fertile, i Pentacoli crescono silenziosamente e costantemente. Fidati del processo di divenire.',
-    "I Pentacoli ti connettono al potere nutritivo della terra. Nella lentezza c'è forza, nella costanza c'è magia.",
-    'Il mondo materiale e fisico richiede attenzione. I Pentacoli ricordano che il pratico può anche essere sacro.',
-    'Come radici che si estendono nel terreno, i Pentacoli ti ancorano alla realtà e nutrono i tuoi sogni con sostanza.',
+    'Come semi in terra fertile, i Denari crescono silenziosamente e costantemente. Fidati del processo di crescita.',
+    "I Denari ti collegano alla forza nutriente della terra. Nella lentezza c'è forza, nella costanza c'è magia.",
+    'Il mondo materiale e fisico richiede attenzione. I Denari ricordano che il pratico può anche essere sacro.',
+    'Come radici che si estendono nel terreno, i Denari ti ancorano alla realtà e nutrono i tuoi sogni con sostanza.',
     // Riflessivo (4)
-    'Cosa ti dà vera sicurezza? La dominanza dei Pentacoli chiede della tua relazione con i possedimenti, il corpo e il mondo materiale.',
-    'Tra avere ed essere – i Pentacoli invitano alla riflessione. Di cosa hai veramente bisogno per sentirti radicato?',
-    "La terra ti sostiene, ma chiedi anche da essa? I Pentacoli chiedono dell'equilibrio tra prendere e dare.",
-    'Quale valore dai al tuo tempo, al tuo lavoro, al tuo corpo? I Pentacoli ti chiedono di riflettere su ciò che conta davvero.',
+    'Cosa ti dà vera sicurezza? La prevalenza dei Denari ti interroga sul tuo rapporto con i beni materiali, il corpo e il mondo concreto.',
+    'Tra avere ed essere – i Denari invitano alla riflessione. Di cosa hai veramente bisogno per sentirti radicato?',
+    "La terra ti sostiene, ma tu le restituisci qualcosa? I Denari ti interrogano sull'equilibrio tra prendere e dare.",
+    'Quale valore dai al tuo tempo, al tuo lavoro, al tuo corpo? I Denari ti chiedono di riflettere su ciò che conta davvero.',
     // Mistico (4)
-    'I Pentacoli sono luce cristallizzata della terra. In essi riposa la saggezza dei millenni, la pazienza delle montagne.',
-    'Gaia stessa parla attraverso questa lettura. I Pentacoli ti connettono al battito del pianeta e di tutti gli esseri su di esso.',
-    'I Pentacoli sono portali al potere elementale della terra. Nella quiete della pietra e nella pazienza della crescita trovi la verità eterna.',
-    'La terra sacra dei Pentacoli custodisce memorie antiche – ogni cristallo, ogni seme porta in sé la promessa della manifestazione.',
+    'I Denari sono luce cristallizzata della terra. In essi riposa la saggezza dei millenni, la pazienza delle montagne.',
+    'Gaia stessa parla attraverso questa lettura. I Denari ti collegano al battito del pianeta e di tutti gli esseri su di esso.',
+    'I Denari sono portali al potere elementale della terra. Nella quiete della pietra e nella pazienza della crescita trovi la verità eterna.',
+    'La terra sacra dei Denari custodisce memorie antiche – ogni cristallo, ogni seme porta in sé la promessa della manifestazione.',
     // Contemporaneo (4)
-    'Tanti Pentacoli: tempo di essere pratici. Fai un budget, organizza lo spazio, prenditi cura del corpo – le basi contano.',
-    'I Pentacoli dominano la lettura: concentrati sulle cose concrete. Salute, finanze, casa – le fondamenta della vita quotidiana.',
-    'Questa lettura è molto "terra terra" nel senso migliore. I Pentacoli ti dicono: investi nel lungo termine, i frutti arriveranno.',
-    'I Pentacoli ti ricordano: i grandi risultati nascono da piccoli passi quotidiani. Sii costante e paziente.',
+    'Tanti Denari: tempo di essere pratici. Fai un budget, organizza lo spazio, prenditi cura del corpo – le basi contano.',
+    'I Denari dominano la lettura: concentrati sulle cose concrete. Salute, finanze, casa – le fondamenta della vita quotidiana.',
+    'Questa lettura è molto "terra terra" nel senso migliore. I Denari ti dicono: investi nel lungo termine, i frutti arriveranno.',
+    'I Denari ti ricordano: i grandi risultati nascono da piccoli passi quotidiani. Sii costante e paziente.',
     // Empatico (4)
-    'I Pentacoli vedono quanto lavori duramente. Ricordati di prenderti cura anche di te stesso – meriti riposo e nutrimento.',
-    'La terra ti sostiene sempre, anche quando non lo senti. I Pentacoli ti abbracciano con la stabilità di cui hai bisogno.',
-    'Il tuo impegno quotidiano non passa inosservato. I Pentacoli onorano la tua dedizione e ti ricordano che ogni piccolo passo conta.',
-    'Sei radicato più di quanto pensi. I Pentacoli ti ricordano con dolcezza che hai costruito più di quanto realizzi.',
+    'I Denari vedono quanto lavori duramente. Ricordati di prenderti cura anche di te stesso – meriti riposo e nutrimento.',
+    'La terra ti sostiene sempre, anche quando non lo senti. I Denari ti abbracciano con la stabilità di cui hai bisogno.',
+    'Il tuo impegno quotidiano non passa inosservato. I Denari onorano la tua dedizione e ti ricordano che ogni piccolo passo conta.',
+    'Sei radicato più di quanto pensi. I Denari ti ricordano con dolcezza che hai costruito più di quanto ti renda conto.',
   ],
 
-  'legung.cardBack': 'Retro Carta dei Tarocchi',
+  'legung.cardBack': 'Retro della carta dei tarocchi',
 
   // Moon Signs Page
-  'moonSignsPage.title': 'I 12 Segni Lunari',
+  'moonSignsPage.title': 'I 12 segni lunari',
   'moonSignsPage.description':
     'Scopri le qualità emotive dei 12 segni lunari e il loro significato per la tua lettura dei tarocchi.',
   'moonSignsPage.subtitle':
@@ -3372,16 +3372,16 @@ export const it = {
   'moonSignsPage.symbolicNote': 'Calcolo simbolico',
   'moonSignsPage.symbolicTooltip':
     "Su questa piattaforma, il segno lunare viene calcolato simbolicamente in base al mese di nascita. Serve come impulso ispiratore e non è un'interpretazione astrologica esatta.",
-  'moonSignsPage.introTitle': "Cos'è il Segno Lunare?",
+  'moonSignsPage.introTitle': "Cos'è il segno lunare?",
   'moonSignsPage.introText':
-    "Mentre il tuo segno solare rappresenta il tuo io esteriore e l'identità conscia, il segno lunare rivela il tuo mondo interiore – le tue emozioni, istinti e reazioni inconsce.",
-  'moonSignsPage.sunSignTitle': 'Segno Solare',
+    "Mentre il tuo segno solare rappresenta il tuo io esteriore e la tua identità consapevole, il segno lunare rivela il tuo mondo interiore – le tue emozioni, i tuoi istinti e le tue reazioni inconsce.",
+  'moonSignsPage.sunSignTitle': 'Segno solare',
   'moonSignsPage.sunSignDesc':
-    'Rappresenta il tuo io consapevole, la tua identità e come ti presenti al mondo. È determinato dal giorno e mese della tua nascita.',
-  'moonSignsPage.moonSignTitle': 'Segno Lunare',
+    'Rappresenta il tuo io consapevole, la tua identità e come ti presenti al mondo. È determinato dal giorno e dal mese della tua nascita.',
+  'moonSignsPage.moonSignTitle': 'Segno lunare',
   'moonSignsPage.moonSignDesc':
-    'Rivela la tua natura emotiva, i tuoi istinti e bisogni interiori. Influenza come reagisci nelle relazioni intime.',
-  'moonSignsPage.allSignsTitle': 'Le Qualità Emotive dei 12 Segni Lunari',
+    'Rivela la tua natura emotiva, i tuoi istinti e i tuoi bisogni interiori. Influenza il modo in cui reagisci nelle relazioni intime.',
+  'moonSignsPage.allSignsTitle': 'Le qualità emotive dei 12 segni lunari',
   'moonSignsPage.element.fire': 'Fuoco',
   'moonSignsPage.element.earth': 'Terra',
   'moonSignsPage.element.air': 'Aria',
@@ -3395,7 +3395,7 @@ export const it = {
   'moonSignsPage.sign.taurus.keywords':
     'Stabile, Sensuale, Paziente, Affidabile',
   'moonSignsPage.sign.gemini.emotional':
-    'Le Lune in Gemelli elaborano i sentimenti attraverso la comunicazione e la comprensione intellettuale.',
+    'Chi ha la Luna in Gemelli elabora i sentimenti attraverso la comunicazione e la comprensione intellettuale.',
   'moonSignsPage.sign.gemini.keywords':
     'Comunicativo, Curioso, Adattabile, Versatile',
   'moonSignsPage.sign.cancer.emotional':
@@ -3410,7 +3410,7 @@ export const it = {
   'moonSignsPage.sign.virgo.keywords':
     'Analitico, Servizievole, Modesto, Pratico',
   'moonSignsPage.sign.libra.emotional':
-    'Le Lune in Bilancia cercano armonia emotiva e relazioni giuste.',
+    'Chi ha la Luna in Bilancia cerca armonia emotiva e relazioni equilibrate.',
   'moonSignsPage.sign.libra.keywords':
     'Armonioso, Diplomatico, Estetico, Collaborativo',
   'moonSignsPage.sign.scorpio.emotional':
@@ -3418,7 +3418,7 @@ export const it = {
   'moonSignsPage.sign.scorpio.keywords':
     'Profondo, Intenso, Leale, Trasformativo',
   'moonSignsPage.sign.sagittarius.emotional':
-    'Le persone con Luna in Sagittario hanno bisogno di libertà emotiva e ricerca di significato filosofico.',
+    'Le persone con Luna in Sagittario hanno bisogno di libertà emotiva e di cercare un significato più profondo.',
   'moonSignsPage.sign.sagittarius.keywords':
     'Ottimista, Avventuroso, Filosofico, Libero',
   'moonSignsPage.sign.capricorn.emotional':
@@ -3426,17 +3426,17 @@ export const it = {
   'moonSignsPage.sign.capricorn.keywords':
     'Responsabile, Disciplinato, Persistente, Ambizioso',
   'moonSignsPage.sign.aquarius.emotional':
-    'Le Lune in Acquario hanno bisogno di libertà emotiva e connessioni intellettuali.',
+    'Chi ha la Luna in Acquario ha bisogno di libertà emotiva e di legami intellettuali.',
   'moonSignsPage.sign.aquarius.keywords':
     'Indipendente, Originale, Umanitario, Non convenzionale',
   'moonSignsPage.sign.pisces.emotional':
     'La Luna in Pesci è molto sensibile ed empatica. I confini tra le proprie emozioni e quelle altrui possono sfumare.',
   'moonSignsPage.sign.pisces.keywords':
     'Empatico, Intuitivo, Creativo, Compassionevole',
-  'moonSignsPage.ctaTitle': 'Scopri il tuo Segno Lunare nella Lettura',
+  'moonSignsPage.ctaTitle': 'Scopri il tuo segno lunare nella lettura',
   'moonSignsPage.ctaText':
     'Inizia una lettura dei tarocchi personalizzata e ricevi il tuo impulso emotivo lunare.',
-  'moonSignsPage.ctaButton': 'Inizia Lettura',
+  'moonSignsPage.ctaButton': 'Inizia la lettura',
 
   // Auth
   'auth.login': 'Accedi',
@@ -3448,8 +3448,8 @@ export const it = {
   'auth.emailPlaceholder': 'tua@email.it',
   'auth.password': 'Password',
   'auth.passwordPlaceholder': 'Almeno 8 caratteri',
-  'auth.confirmPassword': 'Conferma Password',
-  'auth.confirmPasswordPlaceholder': 'Ripeti password',
+  'auth.confirmPassword': 'Conferma password',
+  'auth.confirmPasswordPlaceholder': 'Ripeti la password',
   'auth.alreadyHaveAccount': 'Hai già un account?',
   'auth.noAccount': 'Non hai ancora un account?',
   'auth.loginNow': 'Accedi ora',
@@ -3459,8 +3459,8 @@ export const it = {
   'auth.welcomeBack': 'Bentornato!',
   'auth.registerSuccess': 'Registrazione completata',
   'auth.welcomeNew': 'Benvenuto su 4mytarot.com!',
-  'auth.loginError': 'Accesso fallito. Riprova.',
-  'auth.registerError': 'Registrazione fallita. Riprova.',
+  'auth.loginError': 'Accesso non riuscito. Riprova.',
+  'auth.registerError': 'Registrazione non riuscita. Riprova.',
   'auth.invalidCredentials': 'Email o password non validi.',
   'auth.emailNotVerified':
     'Email non verificata. Verifica la tua email prima di accedere.',
@@ -3468,16 +3468,16 @@ export const it = {
   'auth.invalidEmail': 'Inserisci un indirizzo email valido.',
   'auth.passwordTooShort': 'La password deve avere almeno 8 caratteri.',
   'auth.passwordsNoMatch': 'Le password non corrispondono.',
-  'auth.myAccount': 'Il Mio Account',
+  'auth.myAccount': 'Il mio account',
   'auth.forgotPassword': 'Password dimenticata?',
   'auth.forgotPasswordTitle': 'Reimposta password',
   'auth.forgotPasswordSubtitle':
-    'Inserisci la tua email per ricevere un link di reset.',
-  'auth.sendResetLink': 'Invia link di reset',
+    'Inserisci la tua email: ti invieremo un link per reimpostare la password.',
+  'auth.sendResetLink': 'Invia il link',
   'auth.resetLinkSent': 'Link inviato',
   'auth.resetLinkSentDescription':
     "Se esiste un account con questa email, riceverai presto un'email.",
-  'auth.backToLogin': 'Torna al login',
+  'auth.backToLogin': "Torna all'accesso",
   'auth.newPassword': 'Nuova password',
   'auth.newPasswordPlaceholder': 'Almeno 8 caratteri',
   'auth.confirmNewPassword': 'Conferma nuova password',
@@ -3485,30 +3485,30 @@ export const it = {
   'auth.passwordResetSuccess': 'Password modificata con successo',
   'auth.passwordResetSuccessDescription':
     'Ora puoi accedere con la tua nuova password.',
-  'auth.passwordResetError': 'La password non può essere modificata.',
-  'auth.invalidResetLink': 'Link di reset non valido o scaduto.',
+  'auth.passwordResetError': 'Non è stato possibile modificare la password.',
+  'auth.invalidResetLink': 'Link di reimpostazione non valido o scaduto.',
   'auth.passwordLeaked':
     'Questa password è stata trovata in {count} violazioni di dati note. Ti consigliamo vivamente di scegliere una password diversa.',
-  'auth.passwordLeakedWarning': 'Avviso di sicurezza password',
+  'auth.passwordLeakedWarning': 'Avviso di sicurezza sulla password',
   'auth.passwordLeakedContinue': 'Continua comunque',
   'auth.passwordLeakedChooseAnother': "Scegli un'altra password",
-  'auth.checkingPassword': 'Verifica password...',
+  'auth.checkingPassword': 'Verifica della password...',
 
   // Age Gate (extended)
   'ageGate.description': 'Devi avere almeno 18 anni per usare 4mytarot.com.',
   'ageGate.required': 'Conferma la tua età per continuare.',
 
   // Profile
-  'profile.title': 'Il Mio Profilo',
+  'profile.title': 'Il mio profilo',
   'profile.subtitle': 'Gestisci le impostazioni del tuo account',
-  'profile.accountInfo': 'Informazioni Account',
+  'profile.accountInfo': 'Informazioni account',
   'profile.accountInfoDescription': 'Modifica le tue informazioni personali',
-  'profile.displayName': 'Nome Visualizzato',
+  'profile.displayName': 'Nome visualizzato',
   'profile.displayNamePlaceholder': 'Il tuo nome (opzionale)',
-  'profile.languagePreference': 'Lingua Preferita',
+  'profile.languagePreference': 'Lingua preferita',
   'profile.languagePreferenceHint':
-    'Questa lingua sarà usata per email e piattaforma.',
-  'profile.saveChanges': 'Salva Modifiche',
+    'Questa lingua verrà usata per le email e sulla piattaforma.',
+  'profile.saveChanges': 'Salva modifiche',
   'profile.saved': 'Profilo salvato',
   'profile.savedDescription': 'Le tue modifiche sono state salvate.',
   'profile.errorTitle': 'Errore',
@@ -3531,16 +3531,16 @@ export const it = {
   'admin.backToSite': 'Torna al sito',
 
   'admin.dashboard.title': 'Dashboard',
-  'admin.dashboard.welcome': 'Benvenuto nel Pannello Admin',
+  'admin.dashboard.welcome': 'Benvenuto nel pannello di amministrazione',
   'admin.dashboard.description':
     'Gestisci utenti, coupon e impostazioni lingua per 4mytarot.com.',
 
-  'admin.stats.totalUsers': 'Utenti Totali',
+  'admin.stats.totalUsers': 'Utenti totali',
   'admin.stats.verifiedUsers': 'Verificati (18+)',
-  'admin.stats.activeCoupons': 'Coupon Attivi',
-  'admin.stats.enabledLanguages': 'Lingue Attive',
+  'admin.stats.activeCoupons': 'Coupon attivi',
+  'admin.stats.enabledLanguages': 'Lingue attive',
 
-  'admin.users.title': 'Gestione Utenti',
+  'admin.users.title': 'Gestione utenti',
   'admin.users.search': 'Cerca per email o nome...',
   'admin.users.email': 'Email',
   'admin.users.name': 'Nome',
@@ -3549,12 +3549,12 @@ export const it = {
   'admin.users.roles': 'Ruoli',
   'admin.users.createdAt': 'Creato',
   'admin.users.noResults': 'Nessun utente trovato.',
-  'admin.users.makeAdmin': 'Rendi Admin',
-  'admin.users.removeAdmin': 'Rimuovi Admin',
-  'admin.users.promoteTitle': 'Promuovere ad Admin?',
+  'admin.users.makeAdmin': 'Rendi admin',
+  'admin.users.removeAdmin': 'Rimuovi admin',
+  'admin.users.promoteTitle': 'Promuovere ad admin?',
   'admin.users.promoteDescription':
     'Questo utente riceverà pieni diritti di amministratore:',
-  'admin.users.demoteTitle': 'Rimuovere diritti Admin?',
+  'admin.users.demoteTitle': 'Rimuovere i diritti di admin?',
   'admin.users.demoteDescription':
     'I diritti di amministratore saranno rimossi per:',
   'admin.users.promoted': 'Utente promosso ad amministratore.',
@@ -3564,7 +3564,7 @@ export const it = {
 
   'admin.coupons.title': 'Coupon',
   'admin.coupons.description': 'Crea e gestisci codici sconto per i pagamenti.',
-  'admin.coupons.create': 'Nuovo Coupon',
+  'admin.coupons.create': 'Nuovo coupon',
   'admin.coupons.code': 'Codice',
   'admin.coupons.discount': 'Sconto',
   'admin.coupons.validity': 'Validità',
@@ -3576,15 +3576,15 @@ export const it = {
   'admin.coupons.exhausted': 'Esaurito',
   'admin.coupons.noCoupons': 'Nessun coupon.',
   'admin.coupons.copied': 'Codice copiato',
-  'admin.coupons.createTitle': 'Crea Nuovo Coupon',
+  'admin.coupons.createTitle': 'Crea nuovo coupon',
   'admin.coupons.createDescription':
     'Crea un nuovo codice sconto per i pagamenti.',
-  'admin.coupons.editTitle': 'Modifica Coupon',
+  'admin.coupons.editTitle': 'Modifica coupon',
   'admin.coupons.editDescription': 'Modifica i dettagli del coupon.',
   'admin.coupons.discountPercent': 'Percentuale (%)',
   'admin.coupons.discountAmount': 'Importo (€)',
   'admin.coupons.validFrom': 'Valido da',
-  'admin.coupons.validUntil': 'Valido fino',
+  'admin.coupons.validUntil': 'Valido fino al',
   'admin.coupons.maxUses': 'Usi max.',
   'admin.coupons.unlimited': 'Illimitato',
   'admin.coupons.isActive': 'Attivo',
@@ -3597,47 +3597,47 @@ export const it = {
   'admin.coupons.deleteDescription':
     'Il codice sarà eliminato definitivamente:',
 
-  'admin.languages.title': 'Impostazioni Lingua',
+  'admin.languages.title': 'Impostazioni lingua',
   'admin.languages.description':
     "Attiva o disattiva le lingue per l'intera piattaforma.",
-  'admin.languages.current': 'Corrente',
+  'admin.languages.current': 'Attuale',
   'admin.languages.enabled': 'Attivato',
   'admin.languages.disabled': 'Disattivato',
   'admin.languages.lastUpdated': 'Ultimo aggiornamento',
   'admin.languages.cannotDisableCurrent':
-    'Non puoi disattivare la lingua corrente.',
+    'Non puoi disattivare la lingua attuale.',
   'admin.languages.atLeastOne': 'Almeno una lingua deve rimanere attiva.',
   'admin.languages.updateError': 'Impossibile aggiornare la lingua.',
   'admin.languages.noteTitle': 'Nota',
   'admin.languages.noteDescription':
     'Le lingue disattivate vengono rimosse dal selettore e i loro URL reindirizzano alla lingua predefinita.',
 
-  'admin.dashboard.revenue': 'Ricavi e Abbonamenti',
-  'admin.dashboard.activity': 'Attività e Utilizzo',
-  'admin.stats.totalRevenue': 'Ricavo Totale',
-  'admin.stats.monthlySubscriptions': 'Abbonamenti Mensili',
-  'admin.stats.yearlySubscriptions': 'Abbonamenti Annuali',
-  'admin.stats.readingsToday': 'Letture Oggi',
-  'admin.stats.readingsMonth': 'Letture Mese',
-  'admin.stats.readingsYear': 'Letture Anno',
-  'admin.stats.freeReadings': 'Letture Gratuite',
-  'admin.stats.paidReadings': 'Letture a Pagamento',
-  'admin.stats.singleCardReadings': 'Prima Carta',
-  'admin.dashboard.revenueChart': 'Andamento Ricavi (12 Mesi)',
-  'admin.dashboard.additional': 'Statistiche Aggiuntive',
+  'admin.dashboard.revenue': 'Ricavi e abbonamenti',
+  'admin.dashboard.activity': 'Attività e utilizzo',
+  'admin.stats.totalRevenue': 'Ricavo totale',
+  'admin.stats.monthlySubscriptions': 'Abbonamenti mensili',
+  'admin.stats.yearlySubscriptions': 'Abbonamenti annuali',
+  'admin.stats.readingsToday': 'Letture oggi',
+  'admin.stats.readingsMonth': 'Letture del mese',
+  'admin.stats.readingsYear': "Letture dell'anno",
+  'admin.stats.freeReadings': 'Letture gratuite',
+  'admin.stats.paidReadings': 'Letture a pagamento',
+  'admin.stats.singleCardReadings': 'Prima carta',
+  'admin.dashboard.revenueChart': 'Andamento ricavi (12 mesi)',
+  'admin.dashboard.additional': 'Statistiche aggiuntive',
 
   'admin.users.subscription': 'Abbonamento',
-  'admin.users.totalSpent': 'Totale Speso',
+  'admin.users.totalSpent': 'Totale speso',
   'admin.users.readingsCount': 'Letture',
   'admin.users.status': 'Stato',
   'admin.users.monthly': 'Mensile',
   'admin.users.yearly': 'Annuale',
   'admin.users.noSubscription': 'Nessuno',
   'admin.users.blockedStatus': 'Bloccato',
-  'admin.users.cancelSubscription': 'Annulla Abbonamento',
-  'admin.users.blockUser': 'Blocca Account',
-  'admin.users.unblockUser': 'Sblocca Account',
-  'admin.users.deleteUser': 'Elimina Account',
+  'admin.users.cancelSubscription': 'Annulla abbonamento',
+  'admin.users.blockUser': 'Blocca account',
+  'admin.users.unblockUser': 'Sblocca account',
+  'admin.users.deleteUser': 'Elimina account',
   'admin.users.blockTitle': "Bloccare l'account?",
   'admin.users.blockDescription': 'Questo utente non potrà più accedere:',
   'admin.users.unblockTitle': "Sbloccare l'account?",
@@ -3666,7 +3666,7 @@ export const it = {
   // Contact Error Messages
   'contact.error.rateLimit': 'Troppe richieste',
   'contact.error.rateLimitDescription':
-    'Attendere un momento prima di inviare di nuovo.',
+    'Attendi un momento prima di inviare di nuovo.',
   'contact.error.title': 'Errore di invio',
   'contact.error.description':
     'Il messaggio non è stato inviato. Riprova più tardi.',
@@ -3678,11 +3678,11 @@ export const it = {
   'theme.toggle': 'Cambia tema',
   'theme.lightEnabled': 'Tema chiaro attivato',
   'theme.darkEnabled': 'Tema scuro attivato',
-  'theme.systemEnabled': 'Segue impostazioni di sistema',
+  'theme.systemEnabled': 'Segue le impostazioni di sistema',
 
   // PDF
   'pdf.download': 'Salva come PDF',
-  'pdf.generating': 'Creazione PDF...',
+  'pdf.generating': 'Creazione del PDF...',
   'pdf.success': 'PDF scaricato',
   'pdf.successDesc': 'La tua lettura è stata salvata come PDF.',
   'pdf.error': 'Errore PDF',
@@ -3690,42 +3690,42 @@ export const it = {
   'pdf.footer': 'Creato su 4mytarot.com',
 
   // Ads Disclaimer Page
-  'adsDisclaimer.badge': 'Trasparenza Pubblicitaria',
-  'adsDisclaimer.title': 'Avviso Pubblicitario',
+  'adsDisclaimer.badge': 'Trasparenza pubblicitaria',
+  'adsDisclaimer.title': 'Avviso pubblicitario',
   'adsDisclaimer.subtitle':
     'Informazioni trasparenti per piattaforme pubblicitarie e utenti',
-  'adsDisclaimer.mainDisclaimer.title': 'Avviso Importante',
+  'adsDisclaimer.mainDisclaimer.title': 'Avviso importante',
   'adsDisclaimer.mainDisclaimer.text':
-    '4mytarot.com è una piattaforma di intrattenimento che fornisce letture di tarocchi e contenuti astrologici esclusivamente a scopo di intrattenimento. I nostri servizi non costituiscono consulenza professionale e non sono intesi come sostituti di consulenza medica, psicologica, legale o finanziaria professionale.',
-  'adsDisclaimer.entertainment.title': 'Solo Intrattenimento',
+    '4mytarot.com è una piattaforma di intrattenimento che fornisce letture di tarocchi e contenuti astrologici esclusivamente a scopo di intrattenimento. I nostri servizi non costituiscono una consulenza professionale e non sostituiscono in alcun modo la consulenza medica, psicologica, legale o finanziaria di un professionista.',
+  'adsDisclaimer.entertainment.title': 'Solo intrattenimento',
   'adsDisclaimer.entertainment.text':
     'Tutte le letture di tarocchi e i contenuti astrologici su questo sito web sono esclusivamente a scopo di intrattenimento e riflessione personale. Non forniscono previsioni garantite o consigli di vita.',
-  'adsDisclaimer.noAdvice.title': 'Nessuna Consulenza Professionale',
+  'adsDisclaimer.noAdvice.title': 'Nessuna consulenza professionale',
   'adsDisclaimer.noAdvice.text':
-    'I nostri contenuti non sostituiscono la consulenza medica, psicologica, legale o finanziaria professionale. Per questioni serie, consultare professionisti qualificati.',
-  'adsDisclaimer.noPredictions.title': 'Nessuna Previsione Garantita',
+    'I nostri contenuti non sostituiscono la consulenza medica, psicologica, legale o finanziaria professionale. Per questioni serie, rivolgiti a professionisti qualificati.',
+  'adsDisclaimer.noPredictions.title': 'Nessuna previsione garantita',
   'adsDisclaimer.noPredictions.text':
     'Non affermiamo di avere la capacità di prevedere il futuro o di possedere abilità soprannaturali. I tarocchi sono uno strumento di autoriflessione, non di divinazione.',
-  'adsDisclaimer.ageRestriction.title': 'Restrizione di Età',
+  'adsDisclaimer.ageRestriction.title': 'Limite di età',
   'adsDisclaimer.ageRestriction.text':
     "Questo sito web è destinato esclusivamente a persone di età pari o superiore a 18 anni. Abbiamo implementato la verifica dell'età per garantire la conformità a questo requisito.",
-  'adsDisclaimer.compliance.title': 'Privacy e Conformità',
+  'adsDisclaimer.compliance.title': 'Privacy e conformità',
   'adsDisclaimer.compliance.gdpr': 'Conforme al GDPR',
   'adsDisclaimer.compliance.chDsg': 'Conforme alla LPD svizzera',
   'adsDisclaimer.compliance.cookies': 'Politica sui cookie trasparente',
   'adsDisclaimer.compliance.age': "Verifica dell'età (18+)",
   'adsDisclaimer.compliance.transparent': 'Prezzi trasparenti',
   'adsDisclaimer.compliance.imprint': 'Note legali complete',
-  'adsDisclaimer.service.title': 'Informazioni sul Nostro Servizio',
+  'adsDisclaimer.service.title': 'Il nostro servizio',
   'adsDisclaimer.service.description':
     "4mytarot.com offre letture di tarocchi digitali e contenuti astrologici come strumenti per la riflessione personale e l'intrattenimento.",
   'adsDisclaimer.service.item1':
     'Letture di tarocchi interattive con interpretazioni personalizzate',
   'adsDisclaimer.service.item2':
-    'Estrazioni giornaliere di carte per ispirazione e riflessione',
+    'Una carta al giorno per trarre ispirazione e riflettere',
   'adsDisclaimer.service.item3':
     'Contenuti educativi sulla storia e sul simbolismo dei tarocchi',
-  'adsDisclaimer.contact.title': 'Informazioni di Contatto',
+  'adsDisclaimer.contact.title': 'Contatti',
   'adsDisclaimer.contact.company': 'Azienda',
   'adsDisclaimer.contact.address': 'Indirizzo',
   'adsDisclaimer.contact.country': 'Svizzera',
@@ -3734,72 +3734,72 @@ export const it = {
 
   // Checkout
   'checkout.verifying': 'Verifica del pagamento...',
-  'checkout.successTitle': 'Pagamento Riuscito!',
+  'checkout.successTitle': 'Pagamento riuscito!',
   'checkout.successDescription':
     'Grazie per il tuo acquisto. Ora puoi accedere a tutte le funzioni premium.',
-  'checkout.yourPlan': 'Il Tuo Piano',
-  'checkout.startReading': 'Inizia Lettura',
-  'checkout.viewProfile': 'Visualizza Profilo',
+  'checkout.yourPlan': 'Il tuo piano',
+  'checkout.startReading': 'Inizia una lettura',
+  'checkout.viewProfile': 'Visualizza profilo',
   'checkout.errorTitle': 'Qualcosa è andato storto',
   'checkout.errorDescription':
-    'Il pagamento non può essere verificato. Contattaci se il problema persiste.',
-  'checkout.backToPricing': 'Torna ai Prezzi',
+    'Non è stato possibile verificare il pagamento. Contattaci se il problema persiste.',
+  'checkout.backToPricing': 'Torna ai prezzi',
   'checkout.linkCopied': 'Link copiato',
   'checkout.linkCopiedDescription':
     'Incolla il link in una nuova scheda per continuare.',
   'checkout.blockerDetected': 'Pagina di pagamento bloccata',
   'checkout.blockerDescription':
-    'La pagina di pagamento Stripe non è stata caricata. Questo è spesso causato da blocchi di contenuti o impostazioni di privacy rigorose.',
+    'La pagina di pagamento Stripe non è stata caricata. Spesso la causa sono i blocchi dei contenuti o impostazioni di privacy molto restrittive.',
   'checkout.troubleshootingTitle': 'Possibili soluzioni:',
   'checkout.troubleshootingTip1':
     'Disattiva i blocchi di contenuto per stripe.com (Safari: menu AA → Disattiva blocchi contenuti)',
   'checkout.troubleshootingTip2':
     'Controlla la privacy di Safari: disattiva temporaneamente "Impedisci tracciamento tra siti"',
   'checkout.troubleshootingTip3':
-    'Alternativa: Apri il link di pagamento manualmente o in un altro browser',
+    'In alternativa: apri il link di pagamento manualmente o in un altro browser',
   'checkout.openManually': 'Apri pagina di pagamento',
   'checkout.copyLink': 'Copia link',
   'checkout.retry': 'Riprova',
-  'checkout.preRedirectTitle': 'Reindirizza al pagamento',
+  'checkout.preRedirectTitle': 'Reindirizzamento al pagamento',
   'checkout.preRedirectDescription':
-    'Clicca su "Continua al pagamento". Se la pagina non si carica, usa il link sotto o disattiva i blocchi di contenuti.',
+    'Clicca su "Continua al pagamento". Se la pagina non si carica, usa il link qui sotto o disattiva i blocchi dei contenuti.',
   'checkout.continueToPayment': 'Continua al pagamento',
 
   // Pricing page enhancements
-  'pricesPage.loginRequired': 'Per favore accedi per continuare',
+  'pricesPage.loginRequired': 'Accedi per continuare',
   'pricesPage.alreadySubscribed':
     'Hai già accesso premium tramite il tuo abbonamento',
   'pricesPage.processing': 'Elaborazione...',
-  'pricesPage.subscribe': 'Abbonati Ora',
-  'pricesPage.buyNow': 'Acquista Ora',
-  'pricesPage.manageSubscription': 'Gestisci Abbonamento',
-  'pricesPage.currentPlan': 'Piano Attuale',
+  'pricesPage.subscribe': 'Abbonati ora',
+  'pricesPage.buyNow': 'Acquista ora',
+  'pricesPage.manageSubscription': 'Gestisci abbonamento',
+  'pricesPage.currentPlan': 'Piano attuale',
 
   // Coupon
   'coupon.title': 'Codice sconto',
-  'coupon.placeholder': 'Inserisci codice sconto',
+  'coupon.placeholder': 'Inserisci il codice sconto',
   'coupon.apply': 'Applica',
   'coupon.invalid': 'Codice sconto non valido',
-  'coupon.error': 'Errore durante la validazione',
+  'coupon.error': 'Errore durante la verifica del codice',
   'coupon.applied': 'Codice sconto applicato',
   'coupon.removed': 'Codice sconto rimosso',
 
   // User Dashboard
-  'dashboard.title': 'Il Mio Account',
+  'dashboard.title': 'Il mio account',
   'dashboard.overview': 'Panoramica',
   'dashboard.payments': 'Pagamenti',
   'dashboard.readings': 'Letture',
   'dashboard.settings': 'Impostazioni',
-  'dashboard.subscription': 'Il Mio Abbonamento',
-  'dashboard.yearlyPlan': 'Piano Annuale',
-  'dashboard.monthlyPlan': 'Piano Mensile',
+  'dashboard.subscription': 'Il mio abbonamento',
+  'dashboard.yearlyPlan': 'Piano annuale',
+  'dashboard.monthlyPlan': 'Piano mensile',
   'dashboard.trialPlan': 'Prova',
-  'dashboard.subscriptionEnds': 'Valido fino a',
-  'dashboard.manageSubscription': 'Gestisci Abbonamento',
-  'dashboard.cancelled': 'Cancellato',
+  'dashboard.subscriptionEnds': 'Valido fino al',
+  'dashboard.manageSubscription': 'Gestisci abbonamento',
+  'dashboard.cancelled': 'Disdetto',
   'dashboard.accessUntil': 'Accesso fino al',
   'dashboard.cancelledInfo':
-    'Il tuo abbonamento è stato cancellato. Hai ancora accesso fino alla fine del periodo.',
+    'Il tuo abbonamento è stato disdetto. Hai comunque accesso fino alla fine del periodo in corso.',
   'dashboard.pastDue': 'Pagamento in sospeso',
   'dashboard.pastDueInfo':
     "L'ultimo pagamento non è andato a buon fine. Aggiorna il metodo di pagamento per ripristinare l'accesso.",
@@ -3809,11 +3809,11 @@ export const it = {
   'dashboard.resubscribe': 'Riabbonati',
   'dashboard.noSubscription': 'Nessun abbonamento attivo',
   'dashboard.unusedPurchases': 'Acquisti non utilizzati',
-  'dashboard.upgradeNow': 'Passa al Premium',
-  'dashboard.savedReadingsCount': 'Letture Salvate',
+  'dashboard.upgradeNow': 'Passa a Premium',
+  'dashboard.savedReadingsCount': 'Letture salvate',
   'dashboard.paymentsCount': 'Pagamenti',
-  'dashboard.unusedCredits': 'Crediti Disponibili',
-  'dashboard.paymentHistory': 'Storico Pagamenti',
+  'dashboard.unusedCredits': 'Crediti disponibili',
+  'dashboard.paymentHistory': 'Storico pagamenti',
   'dashboard.paymentHistoryDescription':
     'Panoramica di tutti i tuoi acquisti e abbonamenti',
   'dashboard.noPayments': 'Nessun pagamento',
@@ -3823,25 +3823,25 @@ export const it = {
   'dashboard.status': 'Stato',
   'dashboard.completed': 'Completato',
   'dashboard.usedOn': 'Usato il',
-  'dashboard.recentReadings': 'Ultime 12 Letture',
+  'dashboard.recentReadings': 'Ultime 12 letture',
   'dashboard.recentReadingsDescription':
     'Le tue letture di tarocchi salvate di recente',
-  'dashboard.viewAllReadings': 'Vedi Tutto',
+  'dashboard.viewAllReadings': 'Vedi tutte',
   'dashboard.noReadings': 'Nessuna lettura salvata',
-  'dashboard.startReading': 'Inizia Lettura',
+  'dashboard.startReading': 'Inizia una lettura',
   'dashboard.settingsDescription':
     "Gestisci il tuo profilo e le impostazioni dell'account",
-  'dashboard.dangerZone': 'Zona Pericolosa',
-  'dashboard.logoutDescription': 'Disconnetti dal tuo account',
-  'dashboard.deleteAccount': 'Elimina Account',
+  'dashboard.dangerZone': 'Zona pericolosa',
+  'dashboard.logoutDescription': 'Esci dal tuo account',
+  'dashboard.deleteAccount': 'Elimina account',
   'dashboard.deleteAccountDescription':
-    'Elimina permanentemente tutti i tuoi dati',
+    'Elimina definitivamente tutti i tuoi dati',
   'dashboard.deleteAccountConfirmTitle': "Eliminare davvero l'account?",
   'dashboard.deleteAccountConfirm':
-    'Questa azione non può essere annullata. Tutti i tuoi dati, letture e acquisti verranno eliminati permanentemente. Gli abbonamenti attivi verranno annullati automaticamente.',
+    'Questa azione non può essere annullata. Tutti i tuoi dati, le letture e gli acquisti verranno eliminati definitivamente. Gli abbonamenti attivi verranno annullati automaticamente.',
   'dashboard.enterPassword': 'Inserisci la password per confermare',
-  'dashboard.confirmDelete': 'Elimina Permanentemente',
-  'dashboard.accountDeleted': 'Account Eliminato',
+  'dashboard.confirmDelete': 'Elimina definitivamente',
+  'dashboard.accountDeleted': 'Account eliminato',
   'dashboard.accountDeletedDescription':
     'Il tuo account e tutti i dati sono stati eliminati.',
   'dashboard.deleteError': "Errore durante l'eliminazione dell'account",
@@ -3850,24 +3850,24 @@ export const it = {
   'dashboard.markAllRead': 'Segna tutti come letti',
 
   // Notifications
-  'notifications.newWeeklyImpulse': 'Nuovo Impulso Settimanale',
-  'notifications.newMonthlyMessage': 'Nuovo Messaggio Mensile',
+  'notifications.newWeeklyImpulse': 'Nuovo impulso settimanale',
+  'notifications.newMonthlyMessage': 'Nuovo messaggio mensile',
 
   // Dashboard Statistics
-  'dashboard.statistics.title': 'Statistiche delle Carte',
+  'dashboard.statistics.title': 'Statistiche delle carte',
   'dashboard.statistics.subtitle':
     "Le tue carte dei tarocchi più frequenti a colpo d'occhio",
   'dashboard.statistics.noData':
     'Ancora nessun dato. Inizia la tua prima lettura!',
-  'dashboard.statistics.startReading': 'Inizia Lettura',
-  'dashboard.statistics.cardsDrawn': 'Carte Estratte',
+  'dashboard.statistics.startReading': 'Inizia una lettura',
+  'dashboard.statistics.cardsDrawn': 'Carte estratte',
   'dashboard.statistics.readings': 'Letture',
-  'dashboard.statistics.impulses': 'Impulsi Settimanali',
-  'dashboard.statistics.topCards': 'Le Tue Top Carte',
+  'dashboard.statistics.impulses': 'Impulsi settimanali',
+  'dashboard.statistics.topCards': 'Le tue carte più frequenti',
   'dashboard.statistics.inReadings': 'nelle letture',
   'dashboard.statistics.inImpulses': 'negli impulsi',
-  'dashboard.statistics.reversed': 'invertita',
-  'dashboard.statistics.suitBreakdown': 'Distribuzione per Seme',
+  'dashboard.statistics.reversed': 'rovesciata',
+  'dashboard.statistics.suitBreakdown': 'Distribuzione per seme',
   'dashboard.statistics.suit.major': 'Arcani Maggiori',
   'dashboard.statistics.suit.wands': 'Bastoni',
   'dashboard.statistics.suit.cups': 'Coppe',
@@ -3878,42 +3878,42 @@ export const it = {
   'dashboard.statistics.unlockFull': 'Sblocca Premium',
 
   // Personal Summary
-  'dashboard.personalSummary.title': 'Il Tuo Riepilogo Personale',
+  'dashboard.personalSummary.title': 'Il tuo riepilogo personale',
   'dashboard.personalSummary.subtitle': "Tutte le intuizioni a colpo d'occhio",
-  'dashboard.personalSummary.tarotInsights': 'Pattern dei Tarocchi',
-  'dashboard.personalSummary.astroInsights': 'Intuizioni Astro',
-  'dashboard.personalSummary.currentEnergy': 'Energia Attuale',
-  'dashboard.personalSummary.focusPoints': 'I Tuoi Punti Focali',
-  'dashboard.personalSummary.synthesisTitle': 'Sintesi Personale',
-  'dashboard.personalSummary.generate': 'Genera Sintesi',
+  'dashboard.personalSummary.tarotInsights': 'Ricorrenze nei tarocchi',
+  'dashboard.personalSummary.astroInsights': 'Intuizioni astrologiche',
+  'dashboard.personalSummary.currentEnergy': 'Energia attuale',
+  'dashboard.personalSummary.focusPoints': 'I tuoi punti focali',
+  'dashboard.personalSummary.synthesisTitle': 'Sintesi personale',
+  'dashboard.personalSummary.generate': 'Genera sintesi',
   'dashboard.personalSummary.refresh': 'Rigenera',
   'dashboard.personalSummary.noData': 'Ancora nessun dato disponibile',
   'dashboard.personalSummary.noDataHint':
-    'Inizia una lettura dei tarocchi o configura il tuo profilo astro per raccogliere intuizioni.',
+    'Inizia una lettura dei tarocchi o configura il tuo profilo astrologico per raccogliere intuizioni.',
   'dashboard.personalSummary.upgradeHint':
     'Sblocca il riepilogo AI di tutte le tue intuizioni spirituali con un abbonamento.',
   'dashboard.personalSummary.generateHint':
-    'Clicca su "Genera Sintesi" per ottenere un riepilogo personalizzato.',
-  'dashboard.personalSummary.todayTheme': 'Tema di Oggi',
-  'dashboard.personalSummary.dominantEnergy': 'Energia Dominante',
-  'dashboard.personalSummary.astroProfile': 'Profilo Astro',
-  'dashboard.personalSummary.frequentCards': 'Carte Frequenti',
-  'dashboard.personalSummary.suitDistribution': 'Distribuzione dei Semi',
+    'Clicca su "Genera sintesi" per ottenere un riepilogo personalizzato.',
+  'dashboard.personalSummary.todayTheme': 'Tema di oggi',
+  'dashboard.personalSummary.dominantEnergy': 'Energia dominante',
+  'dashboard.personalSummary.astroProfile': 'Profilo astrologico',
+  'dashboard.personalSummary.frequentCards': 'Carte frequenti',
+  'dashboard.personalSummary.suitDistribution': 'Distribuzione dei semi',
   'dashboard.personalSummary.exportPdf': 'Salva come PDF',
   'dashboard.personalSummary.pdfClosing':
     'Utilizza queste intuizioni per il tuo percorso personale.',
 
   // Admin - Variants Overview
-  'admin.nav.variantsOverview': 'Varianti di Testo',
-  'admin.nav.emailTest': 'Test Email',
-  'admin.nav.emailPreview': 'Anteprima Email',
+  'admin.nav.variantsOverview': 'Varianti di testo',
+  'admin.nav.emailTest': 'Test email',
+  'admin.nav.emailPreview': 'Anteprima email',
   'admin.nav.emailLog': "Registro e-mail",
   'admin.nav.seoArticles': 'Articoli SEO',
   'admin.nav.sitemap': 'Sitemap',
   'admin.nav.lexikon': 'Lessico',
-  'admin.nav.socialLinks': 'Social Media',
+  'admin.nav.socialLinks': 'Social media',
   'admin.nav.adTags': 'Tag pubblicitari',
-  'admin.nav.urlExport': 'URL Export',
+  'admin.nav.urlExport': 'Esportazione URL',
 
   // admin.emailLog.*
   'admin.emailLog.title': "Registro e-mail",
@@ -3927,7 +3927,7 @@ export const it = {
   'admin.emailLog.summaryThisMonth': "Questo mese",
   'admin.emailLog.deliveryRate': "tasso di consegna",
   'admin.emailLog.tableHeading': "E-mail inviate",
-  'admin.emailLog.tableSubheading': "Prima i più recenti",
+  'admin.emailLog.tableSubheading': "Prima le più recenti",
   'admin.emailLog.searchPlaceholder': "Cerca destinatario…",
   'admin.emailLog.filterType': "Tipo",
   'admin.emailLog.allTypes': "Tutti i tipi",
@@ -3938,12 +3938,12 @@ export const it = {
   'admin.emailLog.colSentAt': "Inviata il",
   'admin.emailLog.statusSent': "Consegnata",
   'admin.emailLog.statusFailed': "Non riuscita",
-  'admin.emailLog.typeWeeklyImpulse': "Impulso Settimanale",
-  'admin.emailLog.typeMonthlyMessage': "Messaggio Mensile",
-  'admin.emailLog.typeAnnualReading': "Lettura Annuale",
+  'admin.emailLog.typeWeeklyImpulse': "Impulso settimanale",
+  'admin.emailLog.typeMonthlyMessage': "Messaggio mensile",
+  'admin.emailLog.typeAnnualReading': "Lettura annuale",
   'admin.emailLog.typeTrialConversion': "Conversione prova",
   'admin.emailLog.typePaymentFailed': "Pagamento non riuscito",
-  'admin.emailLog.typeNewMoon': "Promemoria Luna Nuova",
+  'admin.emailLog.typeNewMoon': "Promemoria luna nuova",
   'admin.emailLog.emptyTitle': "Nessuna e-mail inviata finora",
   'admin.emailLog.emptyDescription': "Quando le e-mail pianificate verranno eseguite, appariranno qui.",
   'admin.emailLog.emptyFilteredDescription': "Nessuna e-mail corrisponde ai filtri attuali.",
@@ -4171,7 +4171,7 @@ export const it = {
   'admin.emailPreview.namePreview': "Nome (anteprima)",
   'admin.emailPreview.random': "Casuale",
   'admin.emailPreview.recipientName': "Nome del destinatario",
-  'admin.emailPreview.reversed': "Invertita",
+  'admin.emailPreview.reversed': "Rovesciata",
   'admin.emailPreview.sampleData': "Dati di esempio",
   'admin.emailPreview.sampleDataDescription': "Modifica i dati per testare diversi scenari e-mail.",
   'admin.emailPreview.sending': "Invio in corso...",
@@ -4199,10 +4199,10 @@ export const it = {
   'admin.emailPreview.weeklyPreview': "Anteprima dell'impulso settimanale",
 
   // admin.emailTest.*
-  'admin.emailTest.actionMonthlyBatch': "Messaggio Mensile (batch)",
-  'admin.emailTest.actionMonthlyTest': "Messaggio Mensile (test)",
-  'admin.emailTest.actionWeeklyBatch': "Impulso Settimanale (batch)",
-  'admin.emailTest.actionWeeklyTest': "Impulso Settimanale (test)",
+  'admin.emailTest.actionMonthlyBatch': "Messaggio mensile (batch)",
+  'admin.emailTest.actionMonthlyTest': "Messaggio mensile (test)",
+  'admin.emailTest.actionWeeklyBatch': "Impulso settimanale (batch)",
+  'admin.emailTest.actionWeeklyTest': "Impulso settimanale (test)",
   'admin.emailTest.badgeSuccess': "Successo",
   'admin.emailTest.batchCardDescription': "Invia email a tutti gli utenti premium con le notifiche attive. Queste funzioni vengono normalmente attivate automaticamente da cron job.",
   'admin.emailTest.batchCardTitle': "Invio batch (tutti gli utenti premium)",
@@ -4214,11 +4214,11 @@ export const it = {
   'admin.emailTest.chartDescription': "Inviate vs. non riuscite (ultimi 7 giorni)",
   'admin.emailTest.chartTitle': "Invio email",
   'admin.emailTest.cronDescription': "pg_cron richiama le funzioni di invio. Ogni esecuzione invia un piccolo lotto; chi ha già ricevuto un'email per il periodo viene saltato.",
-  'admin.emailTest.cronMonthlyLabel': "Messaggio Mensile",
+  'admin.emailTest.cronMonthlyLabel': "Messaggio mensile",
   'admin.emailTest.cronMonthlySchedule': "Il 1° di ogni mese, ogni 5 minuti tra le 06:00 e le 21:00 UTC",
   'admin.emailTest.cronNote': "Per gli abbonati che non hanno visitato il sito in quel periodo, il contenuto viene generato dal cron job: l'invio quindi non dipende più dal fatto che qualcuno abbia effettuato l'accesso.",
   'admin.emailTest.cronTitle': "Cron job automatici",
-  'admin.emailTest.cronWeeklyLabel': "Impulso Settimanale",
+  'admin.emailTest.cronWeeklyLabel': "Impulso settimanale",
   'admin.emailTest.cronWeeklySchedule': "Il lunedì, ogni 5 minuti tra le 06:00 e le 21:00 UTC",
   'admin.emailTest.emptyChartDescription': "Non appena verranno inviate delle email, qui comparirà l'analisi degli ultimi 7 giorni.",
   'admin.emailTest.emptyChartTitle': "Nessun dato di invio finora",
@@ -4237,12 +4237,12 @@ export const it = {
   'admin.emailTest.sent': "Inviate",
   'admin.emailTest.sentCount': "Inviate",
   'admin.emailTest.statFailedHint': "Invio non possibile",
-  'admin.emailTest.statMonthlyMessages': "Messaggi Mensili",
+  'admin.emailTest.statMonthlyMessages': "Messaggi mensili",
   'admin.emailTest.statsDescription': "Analisi degli ultimi 30 giorni",
   'admin.emailTest.statsTitle': "Statistiche email",
   'admin.emailTest.statTotalSent': "Totale inviate",
   'admin.emailTest.statTotalSentHint': "Consegnate con successo",
-  'admin.emailTest.statWeeklyImpulses': "Impulsi Settimanali",
+  'admin.emailTest.statWeeklyImpulses': "Impulsi settimanali",
   'admin.emailTest.tableAction': "Azione",
   'admin.emailTest.tableResult': "Risultato",
   'admin.emailTest.tableTimestamp': "Ora",
@@ -4282,7 +4282,7 @@ export const it = {
   'admin.lexikon.generated': "Generate",
   'admin.lexikon.generatingCard': "Generazione",
   'admin.lexikon.groupCups': "Coppe (36-49)",
-  'admin.lexikon.groupMajor': "Arcani maggiori (0-21)",
+  'admin.lexikon.groupMajor': "Arcani Maggiori (0-21)",
   'admin.lexikon.groupPentacles': "Denari (64-77)",
   'admin.lexikon.groupSwords': "Spade (50-63)",
   'admin.lexikon.groupWands': "Bastoni (22-35)",
@@ -4704,202 +4704,202 @@ export const it = {
   'admin.variants.variants': "varianti",
 
   // Admin Login
-  'admin.login.title': 'Area Admin',
-  'admin.login.subtitle': 'Accedi per accedere al pannello di amministrazione.',
+  'admin.login.title': 'Area admin',
+  'admin.login.subtitle': 'Accedi al pannello di amministrazione.',
   'admin.login.button': 'Accedi',
   'admin.login.notice': 'Solo per amministratori autorizzati.',
   'admin.notAuthorized': "Non sei autorizzato ad accedere all'area admin.",
   'admin.welcomeBack': "Bentornato nell'area admin.",
 
   // Astro Profile
-  'nav.astroProfile': 'Profilo Astrologico',
-  'astroProfile.title': 'Il Mio Profilo Astrologico',
+  'nav.astroProfile': 'Profilo astrologico',
+  'astroProfile.title': 'Il mio profilo astrologico',
   'astroProfile.subtitle': 'Scegli i tuoi segni per letture personalizzate',
-  'astroProfile.sunSign': 'Segno Solare',
-  'astroProfile.moonSign': 'Segno Lunare',
+  'astroProfile.sunSign': 'Segno solare',
+  'astroProfile.moonSign': 'Segno lunare',
   'astroProfile.sunSignHint':
-    'Il tuo segno solare si basa sul tuo mese di nascita',
+    'Il tuo segno solare dipende dalla tua data di nascita',
   'astroProfile.moonSignHint':
-    'Il tuo segno lunare definisce il tuo lato emotivo',
+    'Il tuo segno lunare descrive il tuo lato emotivo',
   'astroProfile.selectPlaceholder': 'Scegli un segno...',
   'astroProfile.selectSign': 'Scegli un segno...',
   'astroProfile.noSelection': 'Non selezionato',
   'astroProfile.saved': 'Profilo astrologico salvato',
   'astroProfile.savedDescription':
-    'I tuoi segni saranno usati per le future letture',
+    'I tuoi segni verranno usati nelle prossime letture',
   'astroProfile.learnMore': 'Scopri di più sui segni lunari',
   'astroProfile.manualNote':
     'Puoi modificare i tuoi segni in qualsiasi momento',
   'astroProfile.profileHint':
-    'Per opzioni avanzate come il calcolo per ora di nascita',
+    "Per opzioni avanzate, come il calcolo in base all'ora di nascita",
   'astroProfile.advancedSettings': 'Avanzato',
 
   // Astro Profile - Compatibility Analysis
   'astroProfile.compatibility.title': 'Compatibilità Sole-Luna',
-  'astroProfile.compatibility.scoreLabel': 'Indice di Armonia',
-  'astroProfile.compatibility.scoreExcellent': 'Armonia Eccellente',
-  'astroProfile.compatibility.scoreGood': 'Buon Complemento',
-  'astroProfile.compatibility.scoreModerate': 'Potenziale Creativo',
-  'astroProfile.compatibility.scoreChallenging': 'Opportunità di Crescita',
-  'astroProfile.compatibility.analysisTitle': 'Analisi Dettagliata',
+  'astroProfile.compatibility.scoreLabel': 'Indice di armonia',
+  'astroProfile.compatibility.scoreExcellent': 'Armonia eccellente',
+  'astroProfile.compatibility.scoreGood': 'Buona complementarità',
+  'astroProfile.compatibility.scoreModerate': 'Potenziale creativo',
+  'astroProfile.compatibility.scoreChallenging': 'Opportunità di crescita',
+  'astroProfile.compatibility.analysisTitle': 'Analisi dettagliata',
   'astroProfile.compatibility.tarotTip':
-    'Consiglio per la Lettura dei Tarocchi',
+    'Consiglio per la lettura dei tarocchi',
   'astroProfile.compatibility.strength': 'Forza',
   'astroProfile.compatibility.challenge': 'Sfida',
   'astroProfile.compatibility.advice': 'Consiglio',
-  'astroProfile.compatibility.strength.harmonious': 'Autenticità Naturale',
-  'astroProfile.compatibility.strength.creative_tension': 'Crescita Dinamica',
-  'astroProfile.compatibility.strength.complementary': 'Equilibrio Interiore',
+  'astroProfile.compatibility.strength.harmonious': 'Autenticità naturale',
+  'astroProfile.compatibility.strength.creative_tension': 'Crescita dinamica',
+  'astroProfile.compatibility.strength.complementary': 'Equilibrio interiore',
   'astroProfile.compatibility.strength.challenging':
-    'Profonda Conoscenza di Sé',
+    'Profonda conoscenza di sé',
   'astroProfile.compatibility.challenge.harmonious':
-    'Uscire dalla Zona di Comfort',
+    'Uscire dalla zona di comfort',
   'astroProfile.compatibility.challenge.creative_tension':
-    'Trovare la Pace Interiore',
+    'Trovare la pace interiore',
   'astroProfile.compatibility.challenge.complementary':
-    'Integrare Entrambi i Lati',
-  'astroProfile.compatibility.challenge.challenging': 'Pazienza con Te Stesso',
-  'astroProfile.compatibility.advice.harmonious': 'Segui la Tua Intuizione',
-  'astroProfile.compatibility.advice.creative_tension': 'Usa la Tensione',
-  'astroProfile.compatibility.advice.complementary': 'Cerca il Giusto Mezzo',
-  'astroProfile.compatibility.advice.challenging': "Pratica l'Auto-Compassione",
+    'Integrare entrambi i lati',
+  'astroProfile.compatibility.challenge.challenging': 'Pazienza con te stesso',
+  'astroProfile.compatibility.advice.harmonious': 'Segui la tua intuizione',
+  'astroProfile.compatibility.advice.creative_tension': 'Sfrutta la tensione',
+  'astroProfile.compatibility.advice.complementary': 'Cerca il giusto mezzo',
+  'astroProfile.compatibility.advice.challenging': "Pratica l'autocompassione",
   'astroProfile.compatibility.analysis.fire_fire':
-    'Doppio fuoco porta immensa energia e passione. Vivi intensamente e agisci con il cuore.',
+    "Il doppio fuoco porta un'energia e una passione immense. Vivi intensamente e agisci con il cuore.",
   'astroProfile.compatibility.analysis.fire_earth':
-    'Fuoco incontra terra: Le tue visioni sono radicate dal pragmatismo. Tensione tra impulso e pazienza.',
+    'Il fuoco incontra la terra: le tue visioni trovano radici nel pragmatismo. Tensione tra impulso e pazienza.',
   'astroProfile.compatibility.analysis.fire_air':
-    'Fuoco e aria si amplificano – le idee diventano azioni. Dinamica creativa e agilità mentale.',
+    'Fuoco e aria si amplificano a vicenda – le idee diventano azioni. Dinamismo creativo e agilità mentale.',
   'astroProfile.compatibility.analysis.fire_water':
-    'Fuoco incontra acqua: Passione e profondità. Tensione tra azione e sentimento.',
+    "Il fuoco incontra l'acqua: passione e profondità. Tensione tra azione e sentimento.",
   'astroProfile.compatibility.analysis.earth_fire':
-    'La terra nutre il fuoco con sostanza. Le tue fondamenta danno direzione e permanenza ai tuoi impulsi.',
+    'La terra nutre il fuoco di sostanza. Le tue basi solide danno direzione e continuità ai tuoi impulsi.',
   'astroProfile.compatibility.analysis.earth_earth':
-    'Doppia terra dona radicamento profondo. Stabilità, resistenza e saggezza pratica.',
+    'La doppia terra dona un radicamento profondo. Stabilità, perseveranza e saggezza pratica.',
   'astroProfile.compatibility.analysis.earth_air':
-    'Terra e aria: Pragmatismo incontra intelletto. Tensione tra permanenza e cambiamento.',
+    "Terra e aria: il pragmatismo incontra l'intelletto. Tensione tra stabilità e cambiamento.",
   'astroProfile.compatibility.analysis.earth_water':
     'Terra e acqua si nutrono a vicenda. I sentimenti profondi trovano espressione pratica.',
   'astroProfile.compatibility.analysis.air_fire':
     "L'aria attizza il fuoco – i pensieri diventano azione entusiasta. Energia vivace.",
   'astroProfile.compatibility.analysis.air_earth':
-    'Aria e terra: Le idee hanno bisogno di implementazione. Tensione tra pensare e fare.',
+    'Aria e terra: le idee hanno bisogno di essere messe in pratica. Tensione tra pensare e fare.',
   'astroProfile.compatibility.analysis.air_air':
-    'Doppia aria porta brillantezza mentale. Comunicazione, curiosità e libertà intellettuale.',
+    'La doppia aria porta brillantezza mentale. Comunicazione, curiosità e libertà intellettuale.',
   'astroProfile.compatibility.analysis.air_water':
     'Aria e acqua collegano mente ed emozione. Le intuizioni diventano comunicabili.',
   'astroProfile.compatibility.analysis.water_fire':
-    'Acqua e fuoco: Emozioni profonde incontrano la spinta. Energia intensa e trasformativa.',
+    'Acqua e fuoco: le emozioni profonde incontrano lo slancio. Energia intensa e trasformativa.',
   'astroProfile.compatibility.analysis.water_earth':
-    "L'acqua nutre la terra – i sentimenti trovano forma sicura. Intuizione abbinata alla permanenza.",
+    "L'acqua nutre la terra – i sentimenti trovano una forma sicura. Intuizione unita a stabilità.",
   'astroProfile.compatibility.analysis.water_air':
-    'Acqua e aria: Profondità emotiva incontra chiarezza mentale. I sentimenti vengono compresi.',
+    'Acqua e aria: la profondità emotiva incontra la chiarezza mentale. I sentimenti vengono compresi.',
   'astroProfile.compatibility.analysis.water_water':
-    "Doppia acqua crea risonanza emotiva profonda. Intuizione, empatia e connessione dell'anima.",
+    "La doppia acqua crea una profonda risonanza emotiva. Intuizione, empatia e un legame profondo.",
 
   // Astro Chart Profile
   'astroChart.tabProfile': 'Segni',
   'astroChart.tabInsights': 'Personalità',
-  'astroChart.tabStrengths': 'Punti di Forza',
+  'astroChart.tabStrengths': 'Punti di forza',
   'astroChart.tabRelationships': 'Relazioni',
   'astroChart.tabCareer': 'Carriera',
-  'astroChart.title': 'Il Tuo Astro-Chart',
+  'astroChart.title': 'Il tuo profilo astrale',
   'astroChart.subtitle':
     'Analisi della personalità basata sulla tua impronta cosmica',
   'astroChart.downloadPdf': 'Scarica come PDF',
-  'astroChart.pdfTitle': 'Il Tuo Profilo Astro-Chart',
+  'astroChart.pdfTitle': 'Il tuo profilo astrale',
   'astroChart.pdfSubtitle':
-    'Analisi della personalità basata sulla tua costellazione cosmica',
+    'Analisi della personalità basata sulla tua impronta cosmica',
   'astroChart.pdfSuccess': 'PDF creato',
-  'astroChart.pdfSuccessDescription': 'Il tuo astro-chart è stato scaricato.',
-  'astroChart.pdfError': 'Errore nella creazione del PDF.',
+  'astroChart.pdfSuccessDescription': 'Il tuo profilo astrale è stato scaricato.',
+  'astroChart.pdfError': 'Errore durante la creazione del PDF.',
   'astroChart.pdfDisclaimer':
-    'Questa analisi è per autoriflessione e intrattenimento.',
-  'astroChart.sunSign': 'Segno Solare',
-  'astroChart.moonSign': 'Segno Lunare',
+    "Questa analisi è pensata per l'autoriflessione e l'intrattenimento.",
+  'astroChart.sunSign': 'Segno solare',
+  'astroChart.moonSign': 'Segno lunare',
   'astroChart.risingSign': 'Ascendente',
-  'astroChart.elementBalance': 'Equilibrio Elementale',
-  'astroChart.personality': 'Profilo di Personalità',
-  'astroChart.strengths': 'I Tuoi Punti di Forza',
-  'astroChart.shadows': 'I Tuoi Lati Ombra',
-  'astroChart.relationships': 'Profilo Relazionale',
-  'astroChart.career': 'Carriera & Percorso di Vita',
-  'astroChart.growthTip': 'Consiglio di Crescita:',
+  'astroChart.elementBalance': 'Equilibrio degli elementi',
+  'astroChart.personality': 'Profilo della personalità',
+  'astroChart.strengths': 'I tuoi punti di forza',
+  'astroChart.shadows': "I tuoi lati d'ombra",
+  'astroChart.relationships': 'Profilo relazionale',
+  'astroChart.career': 'Carriera e percorso di vita',
+  'astroChart.growthTip': 'Consiglio per crescere:',
   'astroChart.unlockDescription':
-    'Scopri la tua analisi di personalità unica basata sui tuoi segni solare e lunare.',
+    'Scopri la tua analisi della personalità, basata sui tuoi segni solare e lunare.',
   'astroChart.noSignsPrompt':
-    'Prima seleziona i tuoi segni zodiacali per ricevere la tua analisi personalizzata.',
+    'Seleziona prima i tuoi segni zodiacali per ricevere la tua analisi personalizzata.',
   'astroChart.generatePrompt':
-    "Genera la tua analisi astro-chart individuale con insights alimentati dall'IA.",
+    "Genera la tua analisi astrale personale, con spunti elaborati dall'IA.",
   'astroChart.cached': 'Salvato',
   'astroChart.complete': 'Completo',
-  'astroChart.viewFull': 'Analisi Completa',
+  'astroChart.viewFull': 'Analisi completa',
   'astroChart.regenerate': 'Rigenera',
   'astroChart.unlockNow': 'Sblocca Premium',
   'astroChart.share': 'Condividi',
   'astroChart.linkCopied': 'Link copiato!',
-  'astroChart.shareError': 'Errore nella creazione del link',
-  'astroChart.shareRevoke': "Disattiva link",
+  'astroChart.shareError': 'Errore durante la creazione del link',
+  'astroChart.shareRevoke': "Disattiva il link",
   'astroChart.shareRevoked': "Il link è disattivato.",
   'astroChart.loginToShare': 'Accedi per condividere',
-  'astroChart.sharedTitle': 'Analisi Astro-Chart',
+  'astroChart.sharedTitle': 'Analisi del profilo astrale',
   'astroChart.sharedDescription':
-    'Analisi di personalità Astro-Chart condivisa',
-  'astroChart.sharedBadge': 'Analisi Condivisa',
+    'Profilo astrale condiviso: analisi della personalità',
+  'astroChart.sharedBadge': 'Analisi condivisa',
   'astroChart.notFoundTitle': 'Analisi non trovata',
   'astroChart.notFoundDescription':
     'Questa analisi non esiste o è stata eliminata.',
   'astroChart.createOwn': 'Crea la tua analisi',
   'astroChart.tryYourOwn': 'Crea la tua analisi!',
-  'astroChart.startAnalysis': 'Inizia Analisi',
+  'astroChart.startAnalysis': "Inizia l'analisi",
   'astroChart.shareDisclaimer':
-    "Questa analisi è per l'autoriflessione e l'intrattenimento.",
+    "Questa analisi è pensata per l'autoriflessione e l'intrattenimento.",
 
   // Weekly Impulse
-  'weeklyImpulse.title': 'Impulso Settimanale',
+  'weeklyImpulse.title': 'Impulso settimanale',
   'weeklyImpulse.subtitle':
-    'Il tuo impulso tarot personalizzato per questa settimana',
+    'Il tuo impulso personalizzato dei tarocchi per questa settimana',
   'weeklyImpulse.subscribePrompt':
-    'Ricevi ogni settimana un impulso tarot personalizzato, adattato ai tuoi segni zodiacali.',
+    'Ricevi ogni settimana un impulso dei tarocchi personalizzato, in sintonia con i tuoi segni zodiacali.',
   'weeklyImpulse.unlockNow': 'Sblocca Premium',
   'weeklyImpulse.new': 'Nuovo',
-  'weeklyImpulse.generate': 'Genera Impulso Settimanale',
-  'weeklyImpulse.yourMessage': 'Il Tuo Messaggio Settimanale',
-  'weeklyImpulse.weeklyAdvice': 'Impulso della Settimana',
-  'weeklyImpulse.archiveTitle': 'Archivio Impulsi',
+  'weeklyImpulse.generate': "Genera l'impulso settimanale",
+  'weeklyImpulse.yourMessage': 'Il tuo messaggio della settimana',
+  'weeklyImpulse.weeklyAdvice': 'Impulso della settimana',
+  'weeklyImpulse.archiveTitle': 'Archivio degli impulsi',
   'weeklyImpulse.archiveDescription':
     'Consulta i tuoi impulsi settimanali passati',
   'weeklyImpulse.archiveLockedPrompt':
     'Sblocca Premium per vedere il tuo archivio personale.',
   'weeklyImpulse.noArchive':
-    'Nessun impulso ancora. Il tuo primo impulso sarà generato automaticamente.',
+    'Ancora nessun impulso. Il primo verrà generato automaticamente.',
 
   // Settings - Email Preferences
-  'settings.emailPreferences': 'Notifiche Email',
-  'settings.weeklyImpulseEmail': 'Impulso Settimanale via Email',
+  'settings.emailPreferences': 'Notifiche email',
+  'settings.weeklyImpulseEmail': 'Impulso settimanale via email',
   'settings.weeklyImpulseEmailDescription':
     'Ricevi il tuo impulso personalizzato ogni lunedì via email',
-  'settings.monthlyMessageEmail': 'Messaggio Mensile via Email',
+  'settings.monthlyMessageEmail': 'Messaggio mensile via email',
   'settings.monthlyMessageEmailDescription':
     "Ricevi il tuo messaggio mensile personalizzato all'inizio di ogni mese",
-  'settings.annualReadingEmail': 'Lettura Annuale via Email',
+  'settings.annualReadingEmail': 'Lettura annuale via email',
   'settings.annualReadingEmailDescription':
-    'Ricevi una notifica quando la tua lettura annuale viene generata',
-  'settings.lunarEventsEmail': 'Promemoria Luna Nuova',
+    'Ricevi una notifica quando la tua lettura annuale è pronta',
+  'settings.lunarEventsEmail': 'Promemoria luna nuova',
   'settings.lunarEventsEmailDescription':
-    'Ricevi un promemoria per il tuo rituale delle intenzioni ad ogni Luna Nuova',
+    'Ricevi un promemoria per il tuo rituale delle intenzioni a ogni luna nuova',
 
   // Weekly Impulse Theme Settings
-  'settings.weeklyImpulseTheme': 'Focus Tematico',
+  'settings.weeklyImpulseTheme': 'Focus tematico',
   'settings.weeklyImpulseThemeDescription':
-    'Scegli il focus per il tuo messaggio settimanale',
+    'Scegli il tema del tuo messaggio settimanale',
   'weeklyImpulse.theme.general': 'Generale',
-  'weeklyImpulse.theme.love': 'Amore & Relazioni',
-  'weeklyImpulse.theme.career': 'Carriera & Successo',
+  'weeklyImpulse.theme.love': 'Amore e relazioni',
+  'weeklyImpulse.theme.career': 'Carriera e successo',
   'weeklyImpulse.theme.spirituality': 'Spiritualità',
   'weeklyImpulse.themeLabel': 'Tema',
-  'weeklyImpulse.themeChanged': 'Tema Cambiato',
+  'weeklyImpulse.themeChanged': 'Tema cambiato',
   'weeklyImpulse.themeChangedDescription':
-    'Il tuo prossimo impulso settimanale sarà focalizzato su questo tema.',
+    'Il tuo prossimo impulso settimanale sarà dedicato a questo tema.',
   'weeklyImpulse.exportPdf': 'Salva come PDF',
   'weeklyImpulse.pdfExported': 'PDF scaricato',
   'weeklyImpulse.pdfExportedDescription':
@@ -4907,19 +4907,19 @@ export const it = {
   'weeklyImpulse.pdfExportError': 'Impossibile creare il PDF.',
   'weeklyImpulse.pdfClosing':
     'Fidati della tua bussola interiore – questa settimana è piena di possibilità.',
-  'weeklyImpulse.yourCard': 'La Tua Carta Questa Settimana',
-  'weeklyImpulse.cardForWeek': 'Questa carta ti guida attraverso la settimana',
+  'weeklyImpulse.yourCard': 'La tua carta della settimana',
+  'weeklyImpulse.cardForWeek': 'Questa carta ti accompagna per tutta la settimana',
 
   // Astro Synergy Section
-  'astroSynergy.title': 'Sinergia Astrale',
-  'astroSynergy.subtitle': 'Come il tuo segno solare e lunare lavorano insieme',
+  'astroSynergy.title': 'Sinergia astrale',
+  'astroSynergy.subtitle': 'Come il tuo segno solare e quello lunare lavorano insieme',
   'astroSynergy.sunLabel': 'Sole',
   'astroSynergy.moonLabel': 'Luna',
-  'astroSynergy.dynamicLabel': 'La Tua Dinamica Interiore',
-  'astroSynergy.dynamic.harmonious': 'Flusso Armonioso',
-  'astroSynergy.dynamic.creative_tension': 'Tensione Creativa',
-  'astroSynergy.dynamic.complementary': 'Forze Complementari',
-  'astroSynergy.dynamic.challenging': 'Equilibrio Sfidante',
+  'astroSynergy.dynamicLabel': 'La tua dinamica interiore',
+  'astroSynergy.dynamic.harmonious': 'Flusso armonioso',
+  'astroSynergy.dynamic.creative_tension': 'Tensione creativa',
+  'astroSynergy.dynamic.complementary': 'Forze complementari',
+  'astroSynergy.dynamic.challenging': 'Equilibrio impegnativo',
   'astroSynergy.dynamicDesc.harmonious': [
     'La tua espressione esteriore e il tuo mondo emotivo interiore fluiscono naturalmente insieme. Irradi autenticità.',
     'Come un fiume tranquillo che sfocia nel mare, i tuoi segni solare e lunare si uniscono in armonia naturale.',
@@ -4932,7 +4932,7 @@ export const it = {
   ],
   'astroSynergy.dynamicDesc.complementary': [
     "La tua testa e il tuo cuore si completano a vicenda – dove uno finisce, l'altro inizia. Questo crea equilibrio interiore.",
-    'Come giorno e notte si alternano, le tue energie cambiano – e in questo ritmo risiede la tua forza.',
+    'Come il giorno e la notte si alternano, così cambiano le tue energie – e in questo ritmo risiede la tua forza.',
     "Ciò che ti manca da una parte, lo porti dall'altra – i tuoi segni formano un tutto completo.",
   ],
   'astroSynergy.dynamicDesc.challenging': [
@@ -4940,10 +4940,10 @@ export const it = {
     'Dentro di te, gli opposti si incontrano come tempesta e quiete – da questo può nascere una profonda trasformazione.',
     'Il dialogo interiore tra i tuoi segni ti sfida a riconoscere e riconciliare entrambi i lati.',
   ],
-  'astroSynergy.element.fire': 'Energia del Fuoco',
-  'astroSynergy.element.earth': 'Energia della Terra',
-  'astroSynergy.element.air': "Energia dell'Aria",
-  'astroSynergy.element.water': "Energia dell'Acqua",
+  'astroSynergy.element.fire': 'Energia del fuoco',
+  'astroSynergy.element.earth': 'Energia della terra',
+  'astroSynergy.element.air': "Energia dell'aria",
+  'astroSynergy.element.water': "Energia dell'acqua",
   'astroSynergy.elementInfluence.fire':
     'Porta iniziativa, passione e il coraggio di avventurarsi in nuovi territori.',
   'astroSynergy.elementInfluence.earth':
@@ -4953,15 +4953,15 @@ export const it = {
   'astroSynergy.elementInfluence.water':
     'Nutre intuizione, empatia e profondità emotiva.',
   'astroSynergy.tarotInfluenceLabel':
-    'Influenza sulla Tua Lettura dei Tarocchi',
+    'Influenza sulla tua lettura dei tarocchi',
   'astroSynergy.tarotInfluence.harmonious': [
     'Le carte parlano direttamente alla tua essenza – fidati dei primi impulsi e sentimenti che emergono.',
     'La tua interpretazione scorre come un ruscello limpido – le carte si aprono a te senza resistenza.',
     'Poiché interiore ed esteriore si allineano in te, puoi comprendere immediatamente i messaggi delle carte.',
   ],
   'astroSynergy.tarotInfluence.creative_tension': [
-    'Presta attenzione alle carte che mostrano direzioni diverse – riflettono il tuo dibattito interiore e invitano a decisioni consapevoli.',
-    'Le carte potrebbero sorprenderti – accoglilo, perché qui risiede il tuo potenziale di crescita.',
+    'Presta attenzione alle carte che indicano direzioni diverse: riflettono il tuo dialogo interiore e ti invitano a decidere con consapevolezza.',
+    'Le carte potrebbero sorprenderti: accogli la sorpresa, perché è lì che si nasconde il tuo potenziale di crescita.',
     'Cerca il filo conduttore tra carte opposte – ti mostra il tuo percorso unico.',
   ],
   'astroSynergy.tarotInfluence.complementary': [
@@ -4970,75 +4970,75 @@ export const it = {
     'Confida che le carte ti mostrino come i tuoi diversi lati possono lavorare insieme.',
   ],
   'astroSynergy.tarotInfluence.challenging': [
-    'Le carte tese possono indicare conflitti interiori. Vedile come guide per integrare entrambi i lati del tuo essere.',
-    "Le carte ti sfidano particolarmente oggi – qui risiede l'opportunità di scoprire nuove prospettive.",
-    'Prenditi tempo con messaggi contraddittori – ti invitano a guardare più in profondità dentro di te.',
+    'Le carte in tensione tra loro possono indicare conflitti interiori. Considerale una guida per integrare entrambi i lati del tuo essere.',
+    "Oggi le carte ti mettono alla prova in modo particolare: proprio qui c'è l'occasione di scoprire nuove prospettive.",
+    'Concediti tempo per i messaggi contraddittori: ti invitano a guardare più a fondo dentro di te.',
   ],
 
   // Decision Style Highlight
-  'legung.result.decisionStyle.label': 'Il Tuo Stile Decisionale',
+  'legung.result.decisionStyle.label': 'Il tuo stile decisionale',
 
   // Monthly Message
-  'monthlyMessage.title': 'Messaggio Mensile',
+  'monthlyMessage.title': 'Messaggio mensile',
   'monthlyMessage.subtitle': 'La tua guida personale per questo mese',
   'monthlyMessage.subscribePrompt':
-    'Abbonati per ricevere il tuo messaggio mensile personalizzato con due carte dei tarocchi e orientamento astrologico.',
-  'monthlyMessage.unlockNow': 'Sblocca Ora',
+    'Abbonati per ricevere il tuo messaggio mensile personalizzato, con due carte dei tarocchi e spunti astrologici.',
+  'monthlyMessage.unlockNow': 'Sblocca ora',
   'monthlyMessage.new': 'Nuovo',
-  'monthlyMessage.generate': 'Genera Messaggio Mensile',
-  'monthlyMessage.yourMessage': 'Il Tuo Messaggio',
-  'monthlyMessage.focusCard': 'Carta Focus',
-  'monthlyMessage.challengeCard': 'Carta Sfida',
-  'monthlyMessage.focusAdvice': 'Impulso Focus',
-  'monthlyMessage.challengeAdvice': 'Impulso Sfida',
-  'monthlyMessage.archiveTitle': 'Archivio Messaggi Mensili',
+  'monthlyMessage.generate': 'Genera il messaggio mensile',
+  'monthlyMessage.yourMessage': 'Il tuo messaggio',
+  'monthlyMessage.focusCard': 'Carta focus',
+  'monthlyMessage.challengeCard': 'Carta sfida',
+  'monthlyMessage.focusAdvice': 'Impulso focus',
+  'monthlyMessage.challengeAdvice': 'Impulso sfida',
+  'monthlyMessage.archiveTitle': 'Archivio dei messaggi mensili',
   'monthlyMessage.archiveDescription': 'I tuoi messaggi mensili precedenti',
   'monthlyMessage.archiveLockedPrompt':
     'Abbonati per accedere al tuo archivio dei messaggi mensili.',
-  'monthlyMessage.noArchive': 'Nessun messaggio precedente ancora.',
+  'monthlyMessage.noArchive': 'Ancora nessun messaggio precedente.',
   'monthlyMessage.theme.general': 'Generale',
   'monthlyMessage.theme.love': 'Amore',
   'monthlyMessage.theme.career': 'Carriera',
   'monthlyMessage.theme.spirituality': 'Spiritualità',
-  'monthlyMessage.exportPdf': 'Esporta PDF',
-  'monthlyMessage.pdfExported': 'PDF Esportato',
+  'monthlyMessage.exportPdf': 'Esporta in PDF',
+  'monthlyMessage.pdfExported': 'PDF esportato',
   'monthlyMessage.pdfExportedDescription':
     'Il tuo messaggio mensile è stato esportato come PDF.',
   'monthlyMessage.pdfExportError':
-    "Errore durante l'esportazione del PDF. Per favore riprova.",
+    "Errore durante l'esportazione del PDF. Riprova.",
   'monthlyMessage.pdfClosing':
     'Lascia che questi messaggi ti accompagnino nel tuo cammino.',
 
   // Annual Reading
-  'annualReading.title': 'Lettura Annuale',
-  'annualReading.subtitle': 'Le tue 12 carte per {year}',
-  'annualReading.yearlyExclusive': 'Esclusivo Annuale',
+  'annualReading.title': 'Lettura annuale',
+  'annualReading.subtitle': 'Le tue 12 carte per il {year}',
+  'annualReading.yearlyExclusive': 'Esclusiva annuale',
   'annualReading.lockedPrompt':
-    'Questa lettura esclusiva di 12 carte è disponibile solo per abbonati annuali.',
-  'annualReading.upgradeNow': "Passa all'Annuale",
+    'Questa lettura esclusiva con 12 carte è riservata agli abbonati annuali.',
+  'annualReading.upgradeNow': "Passa all'abbonamento annuale",
   'annualReading.new': 'Nuovo',
-  'annualReading.generate': 'Crea Lettura Annuale',
+  'annualReading.generate': 'Crea la lettura annuale',
   'annualReading.generatePrompt':
     'Crea la tua lettura annuale personale con 12 carte uniche.',
-  'annualReading.generated': 'Lettura Annuale Creata',
+  'annualReading.generated': 'Lettura annuale creata',
   'annualReading.generatedDescription':
     'La tua lettura annuale personale è stata generata.',
   'annualReading.yearlyRequired':
-    'Questa funzione è disponibile solo per abbonati annuali.',
-  'annualReading.overallTheme': "Il Tuo Tema dell'Anno",
-  'annualReading.overallAdvice': 'Consiglio Annuale',
-  'annualReading.cardOverview': 'Panoramica Carte',
+    'Questa funzione è riservata agli abbonati annuali.',
+  'annualReading.overallTheme': "Il tuo tema dell'anno",
+  'annualReading.overallAdvice': "Consiglio per l'anno",
+  'annualReading.cardOverview': 'Panoramica delle carte',
   'annualReading.exportPdf': 'Salva come PDF',
-  'annualReading.pdfExported': 'PDF Creato',
+  'annualReading.pdfExported': 'PDF creato',
   'annualReading.pdfExportedDescription':
     'La tua lettura annuale è stata salvata come PDF.',
-  'annualReading.pdfError': 'Errore nella creazione del PDF.',
-  'annualReading.pdfTitle': 'Lettura Annuale {year}',
-  'annualReading.createdOn': 'Creato il',
+  'annualReading.pdfError': 'Errore durante la creazione del PDF.',
+  'annualReading.pdfTitle': 'Lettura annuale {year}',
+  'annualReading.createdOn': 'Creata il',
   'annualReading.clickToExpand': "Clicca su un mese per vedere l'impulso",
-  'annualReading.currentMonth': 'Mese Attuale',
-  'annualReading.energyChart.title': 'Panoramica Energetica Annuale',
-  'annualReading.energyChart.toggle': 'Mostra panoramica energetica annuale',
+  'annualReading.currentMonth': 'Mese attuale',
+  'annualReading.energyChart.title': "Panoramica energetica dell'anno",
+  'annualReading.energyChart.toggle': "Mostra la panoramica energetica dell'anno",
   'annualReading.energyChart.energy': 'Energia',
   'annualReading.energyChart.highEnergy': 'Mesi di forza',
   'annualReading.energyChart.lowEnergy': 'Periodi di riposo',
@@ -5047,112 +5047,112 @@ export const it = {
   'annualReading.energyChart.reflective': 'Riflessiva',
 
   // Birth Time & Moon Calculation (Phase 4)
-  'astroProfile.birthDate': 'Data di Nascita',
+  'astroProfile.birthDate': 'Data di nascita',
   'astroProfile.birthDatePlaceholder': 'GG/MM/AAAA',
   'astroProfile.birthDateHint':
-    'La tua data di nascita viene utilizzata per il calcolo astronomico dei tuoi segni solare e lunare.',
-  'astroProfile.birthTime': 'Ora di Nascita (opzionale)',
+    'La tua data di nascita serve per calcolare astronomicamente i tuoi segni solare e lunare.',
+  'astroProfile.birthTime': 'Ora di nascita (facoltativa)',
   'astroProfile.birthTimePlaceholder': 'es. 14:30',
   'astroProfile.birthTimeHint':
-    "Con l'ora di nascita, il tuo segno lunare viene calcolato esattamente. Senza ora, usiamo le 12:00 come approssimazione.",
-  'astroProfile.birthPlace': 'Luogo di Nascita',
+    "Con l'ora di nascita il tuo segno lunare viene calcolato con precisione. Senza, usiamo le 12:00 come approssimazione.",
+  'astroProfile.birthPlace': 'Luogo di nascita',
   'astroProfile.birthPlacePlaceholder': 'es. Roma, Italia',
   'astroProfile.birthPlaceHint':
-    "Il luogo di nascita è necessario insieme all'ora per il calcolo preciso del tuo Ascendente (AC).",
+    "Insieme all'ora, il luogo di nascita serve per calcolare con precisione il tuo ascendente (ASC).",
   'astroProfile.birthPlaceNote':
-    "Il luogo di nascita è importante per il tuo Ascendente poiché dipende dall'orizzonte orientale nel tuo luogo di nascita.",
-  'astroProfile.calculatedAscendant': 'Ascendente Calcolato',
-  'astroProfile.calculatingAscendant': "Calcolo dell'Ascendente...",
+    "Il luogo di nascita è importante per l'ascendente, perché dipende dall'orizzonte orientale nel punto in cui sei nato.",
+  'astroProfile.calculatedAscendant': 'Ascendente calcolato',
+  'astroProfile.calculatingAscendant': "Calcolo dell'ascendente...",
   'astroProfile.geocodingApprox': 'Approssimativo',
   'astroProfile.ascendantRequiresData':
-    "Ora e luogo di nascita sono richiesti per il calcolo dell'Ascendente.",
-  'astroChart.showChartWheel': 'Mostra Ruota del Tema Natale',
-  'astroChart.chartWheelPremium': 'Ruota del Tema Natale (Premium)',
-  'astroProfile.calculatedMoonSign': 'Segno Lunare Calcolato',
-  'astroProfile.calculatedSunSign': 'Segno Solare Calcolato',
-  'astroProfile.precisionExact': 'Calcolato esattamente',
+    "Per calcolare l'ascendente servono l'ora e il luogo di nascita.",
+  'astroChart.showChartWheel': 'Mostra la ruota del tema natale',
+  'astroChart.chartWheelPremium': 'Ruota del tema natale (Premium)',
+  'astroProfile.calculatedMoonSign': 'Segno lunare calcolato',
+  'astroProfile.calculatedSunSign': 'Segno solare calcolato',
+  'astroProfile.precisionExact': 'Calcolo preciso',
   'astroProfile.precisionApprox': 'Approssimativo (mezzogiorno)',
   'astroProfile.autoCalculate': 'Calcola automaticamente',
   'astroProfile.manualSelect': 'Seleziona manualmente',
-  'astroProfile.useCalculatedSign': 'Usa segno calcolato',
-  'astroProfile.calculationMode': 'Modalità di Calcolo',
+  'astroProfile.useCalculatedSign': 'Usa il segno calcolato',
+  'astroProfile.calculationMode': 'Modalità di calcolo',
   'astroProfile.calculationModeAuto':
     'Automatico (basato sulla data di nascita)',
   'astroProfile.calculationModeManual': 'Seleziona manualmente',
-  'astroProfile.astronomicalCalculation': 'Calcolo Astronomico',
+  'astroProfile.astronomicalCalculation': 'Calcolo astronomico',
   'astroProfile.basedOnBirthData': 'Basato sui tuoi dati di nascita',
   'astroProfile.noBirthDate':
     'Inserisci una data di nascita per il calcolo automatico',
-  'astroProfile.boundaryHint': 'Caso limite: Forse anche',
+  'astroProfile.boundaryHint': 'Caso limite: forse anche',
 
   // Feature Showcase
   'featureShowcase.badge': 'Funzionalità Premium',
-  'featureShowcase.title': 'Cosa Ci Distingue',
+  'featureShowcase.title': 'Cosa ci distingue',
   'featureShowcase.subtitle':
     'Scopri le funzionalità uniche che rendono le tue letture più personali e profonde',
   'featureShowcase.exclusive': 'Esclusivo',
-  'featureShowcase.astroProfile.title': 'Segni Solare & Lunare',
+  'featureShowcase.astroProfile.title': 'Segno solare e lunare',
   'featureShowcase.astroProfile.description':
-    "Calcola il tuo segno lunare astronomicamente – con l'ora di nascita esatta o un'approssimazione intelligente se non la conosci. Oppure seleziona semplicemente il tuo segno manualmente.",
-  'featureShowcase.personalized.title': 'Impulsi Personalizzati',
+    "Calcola il tuo segno lunare in modo astronomico: con l'ora di nascita esatta o, se non la conosci, con un'approssimazione intelligente. Oppure scegli semplicemente il tuo segno a mano.",
+  'featureShowcase.personalized.title': 'Impulsi personalizzati',
   'featureShowcase.personalized.description':
-    'Ogni interpretazione di carta è adattata al tuo profilo astrologico. Ricevi messaggi che risuonano veramente con te.',
-  'featureShowcase.weeklyImpulse.title': 'Impulso Settimanale',
+    'Ogni interpretazione delle carte è adattata al tuo profilo astrologico. Ricevi messaggi che parlano davvero di te.',
+  'featureShowcase.weeklyImpulse.title': 'Impulso settimanale',
   'featureShowcase.weeklyImpulse.description':
-    'Ogni lunedì ricevi automaticamente un nuovo messaggio di tarocchi, adattato al tuo segno zodiacale e tema di focus scelto.',
-  'featureShowcase.monthlyMessage.title': 'Messaggio Mensile',
+    'Ogni lunedì ricevi automaticamente un nuovo messaggio dei tarocchi, adattato al tuo segno zodiacale e al tema che hai scelto.',
+  'featureShowcase.monthlyMessage.title': 'Messaggio mensile',
   'featureShowcase.monthlyMessage.description':
-    "Una lettura di 2 carte all'inizio di ogni mese ti mostra il tuo focus e sfida per le prossime settimane.",
-  'featureShowcase.annualReading.title': 'Lettura Annuale',
+    "All'inizio di ogni mese una stesa di 2 carte ti mostra il tuo focus e la tua sfida per le settimane successive.",
+  'featureShowcase.annualReading.title': 'Lettura annuale',
   'featureShowcase.annualReading.description':
-    "12 carte degli Arcani Maggiori per 12 mesi – la tua prospettiva personale dell'anno con impulsi mensili e raccomandazioni.",
-  'featureShowcase.recommendations.title': "Raccomandazioni d'Azione",
+    "12 carte degli Arcani Maggiori per 12 mesi: la tua prospettiva personale sull'anno, con impulsi e consigli per ogni mese.",
+  'featureShowcase.recommendations.title': "Consigli pratici",
   'featureShowcase.recommendations.description':
-    'Consigli specifici adattati al tuo segno zodiacale e carte estratte ti aiutano a mettere i messaggi in pratica.',
+    'Consigli concreti, adattati al tuo segno zodiacale e alle carte estratte, ti aiutano a mettere in pratica i messaggi.',
   'featureShowcase.cta': 'Scopri Premium',
   'featureShowcase.comparison':
-    'Più che semplice lettura di carte: La tua esperienza di tarocchi, personalmente adattata a te.',
-  'featureShowcase.tryDemo': 'Vedi Demo Live',
+    'Più di una semplice lettura delle carte: la tua esperienza dei tarocchi, su misura per te.',
+  'featureShowcase.tryDemo': 'Guarda la demo',
 
   // Connections Section
-  'connections.badge': 'Sistema Olistico',
-  'connections.title': 'Tutto è Connesso',
+  'connections.badge': 'Sistema olistico',
+  'connections.title': 'Tutto è collegato',
   'connections.subtitle':
-    'Scopri come Tarocchi, Astrologia e i tuoi temi di vita si intrecciano – per intuizioni più profonde.',
-  'connections.pillar.tarot.title': 'Carte dei Tarocchi',
+    'Scopri come tarocchi, astrologia e i tuoi temi di vita si intrecciano, per spunti più profondi.',
+  'connections.pillar.tarot.title': 'Carte dei tarocchi',
   'connections.pillar.tarot.desc': '78 simboli di saggezza',
   'connections.pillar.astro.title': 'Astrologia',
   'connections.pillar.astro.desc': 'Influenze cosmiche',
-  'connections.pillar.life.title': 'Temi di Vita',
+  'connections.pillar.life.title': 'Temi di vita',
   'connections.pillar.life.desc': 'Le tue domande',
   'connections.tarot.major': 'Arcani Maggiori',
   'connections.tarot.cups': 'Coppe (Emozioni)',
   'connections.tarot.wands': 'Bastoni (Energia)',
-  'connections.astro.sun': 'Segno Solare',
-  'connections.astro.moon': 'Segno Lunare',
+  'connections.astro.sun': 'Segno solare',
+  'connections.astro.moon': 'Segno lunare',
   'connections.explanation':
-    'Ogni carta risuona con elementi astrologici e i tuoi temi di vita personali. La nostra piattaforma collega intelligentemente questi livelli – per interpretazioni che ti si adattano davvero.',
-  'connections.feature.semantic': 'Connessione Semantica',
-  'connections.feature.personalized': 'Rilevanza Personale',
-  'connections.feature.guidance': 'Orientamento Mirato',
-  'connections.cta': 'Vivi la Connessione',
+    'Ogni carta risuona con elementi astrologici e con i tuoi temi di vita personali. La nostra piattaforma collega in modo intelligente questi livelli, per interpretazioni davvero adatte a te.',
+  'connections.feature.semantic': 'Connessione semantica',
+  'connections.feature.personalized': 'Rilevanza personale',
+  'connections.feature.guidance': 'Orientamento mirato',
+  'connections.cta': 'Scopri la connessione',
   'connections.examples.hover':
     'Passa il mouse su un esempio per vedere la connessione',
   'connections.example.lovers': 'Gli Amanti',
   'connections.example.lovers.desc':
-    'Si collega al segno lunare per intuizioni emotive più profonde nelle domande sulle relazioni.',
+    'Si collega al segno lunare per spunti emotivi più profondi nelle domande sulle relazioni.',
   'connections.example.chariot': 'Il Carro',
   'connections.example.chariot.desc':
     "L'energia di fuoco del segno solare amplifica i temi di carriera e successo.",
   'connections.example.wheel': 'La Ruota della Fortuna',
   'connections.example.wheel.desc':
-    'Cicli cosmici e punti di svolta – ideale per decisioni di vita importanti.',
+    'Cicli cosmici e punti di svolta: ideale per le decisioni importanti della vita.',
   'connections.example.astroInfluence': 'Influenza astrologica',
   'connections.eastWest.title': 'Oriente incontra Occidente',
-  'connections.fiveElements.title': 'Il Ciclo dei Cinque Elementi',
+  'connections.fiveElements.title': 'Il ciclo dei cinque elementi',
   'connections.fiveElements.subtitle': 'La tradizione sapienziale cinese',
   'connections.fiveElements.description':
-    'Legno nutre Fuoco, Fuoco crea Terra, Terra genera Metallo, Metallo raccoglie Acqua, Acqua nutre Legno – un ciclo eterno di trasformazione.',
+    "Il Legno nutre il Fuoco, il Fuoco crea la Terra, la Terra genera il Metallo, il Metallo raccoglie l'Acqua, l'Acqua nutre il Legno: un eterno ciclo di trasformazione.",
   'elements.wood': 'Legno',
   'elements.fire': 'Fuoco',
   'elements.earth': 'Terra',
@@ -5161,262 +5161,262 @@ export const it = {
   'elements.air': 'Aria',
 
   // Demo Mode
-  'demo.title': 'Demo Interattiva: Come Funziona la Tua Lettura Personalizzata',
+  'demo.title': 'Demo interattiva: come funziona la tua lettura personalizzata',
   'demo.intro':
     'Scopri come il tuo profilo astrologico rende unica ogni lettura di tarocchi. Ti mostriamo una lettura di esempio con tutte le funzionalità premium.',
-  'demo.sampleProfile': 'Profilo Esempio',
-  'demo.sunSign': 'Segno Solare',
-  'demo.moonSign': 'Segno Lunare',
+  'demo.sampleProfile': 'Profilo di esempio',
+  'demo.sunSign': 'Segno solare',
+  'demo.moonSign': 'Segno lunare',
   'demo.leo': 'Leone',
   'demo.pisces': 'Pesci',
-  'demo.birthTimeSection': 'Calcolo del Segno Lunare',
-  'demo.withBirthTime': 'Con Ora di Nascita',
-  'demo.withoutBirthTime': 'Senza Ora di Nascita',
+  'demo.birthTimeSection': 'Calcolo del segno lunare',
+  'demo.withBirthTime': 'Con ora di nascita',
+  'demo.withoutBirthTime': 'Senza ora di nascita',
   'demo.exactBadge': 'Esatto',
   'demo.approximateBadge': 'Approssimazione',
   'demo.birthTimeHint':
     "Non conosci l'ora di nascita? Nessun problema – usiamo un'approssimazione intelligente.",
   'demo.astroExplanation':
-    "Il fuoco creativo del Leone incontra la profondità intuitiva dei Pesci – una combinazione affascinante per le domande d'amore.",
-  'demo.topicLove': 'Amore e Relazioni',
-  'demo.topicCareer': 'Carriera e Lavoro',
-  'demo.drawCards': 'Estrai Carte',
+    "Il fuoco creativo del Leone incontra la profondità intuitiva dei Pesci: una combinazione affascinante per le domande d'amore.",
+  'demo.topicLove': 'Amore e relazioni',
+  'demo.topicCareer': 'Carriera e lavoro',
+  'demo.drawCards': 'Estrai le carte',
   'demo.clickToReveal': 'Clicca su ogni carta per rivelarla',
-  'demo.cardsRemaining': 'Ancora {count} carta(e)',
+  'demo.cardsRemaining': 'Ancora {count} carta/e',
   'demo.positions.past': 'Passato',
   'demo.positions.present': 'Presente',
   'demo.positions.future': 'Futuro',
   'demo.cards.fool': 'Il Matto',
   'demo.cards.lovers': 'Gli Amanti',
   'demo.cards.sun': 'Il Sole',
-  'demo.summary.title': "La Tua Lettura d'Amore",
+  'demo.summary.title': "La tua lettura dell'amore",
   'demo.summary.text':
-    'Il Matto nel passato mostra un nuovo inizio coraggioso. Gli Amanti nel presente indicano una questione di cuore importante. Il Sole come carta del futuro promette realizzazione e gioia in amore.',
-  'demo.astroSynergy.title': 'Sinergia Astrale',
+    "Il Matto nel passato mostra un nuovo inizio coraggioso. Gli Amanti nel presente indicano una questione di cuore importante. Il Sole come carta del futuro porta un'energia di realizzazione e gioia in amore.",
+  'demo.astroSynergy.title': 'Sinergia astrale',
   'demo.astroSynergy.preview':
-    'Come Sole Leone con Luna Pesci, la tua natura appassionata si combina con profonda empatia. La carta degli Amanti risuona fortemente con la tua ricerca di connessione genuina...',
-  'demo.locked.timePerspective.title': 'Prospettiva 3 Mesi',
+    'Con il Sole in Leone e la Luna in Pesci, la tua natura appassionata si unisce a una profonda empatia. La carta degli Amanti risuona fortemente con il tuo desiderio di un legame autentico...',
+  'demo.locked.timePerspective.title': 'Prospettiva a 3 mesi',
   'demo.locked.timePerspective.description':
     'Analisi temporale dettagliata per le prossime settimane e mesi.',
   'demo.locked.recommendations.title':
-    "Raccomandazioni d'Azione Personalizzate",
+    "Consigli pratici personalizzati",
   'demo.locked.recommendations.description':
-    'Consigli specifici basati sul tuo segno zodiacale e carte.',
+    'Consigli concreti basati sul tuo segno zodiacale e sulle tue carte.',
   'demo.ctaText':
-    'Crea il tuo account gratuito per la tua lettura personalizzata',
-  'demo.ctaSignup': 'Inizia Gratis',
-  'demo.tryAgain': 'Riprova Demo',
+    'Crea il tuo account gratuito per ricevere la tua lettura personalizzata',
+  'demo.ctaSignup': 'Inizia gratis',
+  'demo.tryAgain': 'Riprova la demo',
 
   // Value Proposition Section
-  'valueProposition.badge': 'La Differenza',
-  'valueProposition.title': 'Più Che Semplici Carte',
+  'valueProposition.badge': 'La differenza',
+  'valueProposition.title': 'Più che semplici carte',
   'valueProposition.subtitle':
-    'Cosa ci distingue dai siti di tarocchi semplici',
-  'valueProposition.generic.title': 'Siti di Tarocchi Semplici',
+    'Cosa ci distingue dai classici siti di tarocchi',
+  'valueProposition.generic.title': 'Siti di tarocchi classici',
   'valueProposition.us.title': '4mytarot.com',
   'valueProposition.generic.zodiacCalc':
     'Interpretazioni generiche senza personalizzazione',
   'valueProposition.us.zodiacCalc': 'Segno solare calcolato astronomicamente',
   'valueProposition.generic.moonFallback': 'Nessun segno lunare possibile',
-  'valueProposition.us.moonFallback': 'Segno lunare con fallback intelligente',
-  'valueProposition.generic.weeklyImpulse': 'Lettura singola senza seguito',
+  'valueProposition.us.moonFallback': 'Segno lunare con approssimazione intelligente',
+  'valueProposition.generic.weeklyImpulse': 'Lettura singola, senza seguito',
   'valueProposition.us.weeklyImpulse': 'Impulsi settimanali e mensili',
   'valueProposition.generic.annualReading':
     'Nessuna prospettiva a lungo termine',
   'valueProposition.us.annualReading': 'Lettura annuale esclusiva per abbonati',
   'valueProposition.generic.manualChoice': 'Nessuna selezione manuale',
-  'valueProposition.us.manualChoice': 'Scelta manuale del segno o calcolo',
+  'valueProposition.us.manualChoice': 'Scelta manuale del segno o calcolo automatico',
 
   // Reading Preview Section
   'readingPreview.badge': 'Esempio',
-  'readingPreview.title': 'Ecco Come Appare il Tuo Risultato',
+  'readingPreview.title': 'Ecco come appare il tuo risultato',
   'readingPreview.subtitle': 'Un estratto di una lettura personalizzata',
-  'readingPreview.exampleProfile': 'Profilo di Esempio',
+  'readingPreview.exampleProfile': 'Profilo di esempio',
   'readingPreview.sunSign': 'Leone',
   'readingPreview.moonSign': 'Pesci',
-  'readingPreview.exactCalc': 'Calcolato esattamente',
+  'readingPreview.exactCalc': 'Calcolo preciso',
   'readingPreview.cardPosition': 'Passato',
   'readingPreview.cardName': 'Il Matto',
   'readingPreview.interpretation':
-    "Il Matto ti incoraggia ad esplorare coraggiosamente nuovi percorsi. Rappresenta un nuovo inizio senza paura dell'ignoto – un segno che sei pronto a lasciar andare il vecchio.",
-  'readingPreview.keywords': 'Parole Chiave',
-  'readingPreview.keyword1': 'Nuovo Inizio',
+    "Il Matto ti incoraggia a esplorare con coraggio nuove strade. Rappresenta un nuovo inizio senza paura dell'ignoto: un segno che sei pronto a lasciar andare il vecchio.",
+  'readingPreview.keywords': 'Parole chiave',
+  'readingPreview.keyword1': 'Nuovo inizio',
   'readingPreview.keyword2': 'Spontaneità',
   'readingPreview.keyword3': 'Fiducia',
-  'readingPreview.astroSynergy': 'Sinergia Astrale',
+  'readingPreview.astroSynergy': 'Sinergia astrale',
   'readingPreview.astroPreview':
-    "Il tuo segno solare di fuoco porta entusiasmo e slancio, mentre la tua luna d'acqua dona profonda intuizione...",
+    "Il tuo segno solare di fuoco porta entusiasmo e slancio, mentre la tua Luna d'acqua dona un'intuizione profonda...",
   'readingPreview.lockedContent':
-    "La prospettiva di 3 mesi analizza in dettaglio come l'energia delle carte si manifesterà nelle prossime settimane e mesi...",
+    "La prospettiva a 3 mesi analizza in dettaglio come l'energia delle carte potrebbe esprimersi nelle prossime settimane e nei prossimi mesi...",
   'readingPreview.lockedFeature': 'Funzione Premium',
-  'readingPreview.cta': 'Provalo Tu Stesso',
+  'readingPreview.cta': 'Provalo tu stesso',
   'readingPreview.ctaHint':
-    'Registrati gratuitamente e inizia la tua prima lettura',
-  'readingPreview.summaryTitle': 'Il Tuo Riassunto',
+    'Registrati gratis e inizia la tua prima lettura',
+  'readingPreview.summaryTitle': 'Il tuo riepilogo',
   'readingPreview.summaryExample':
-    'Le carte suggeriscono una fase di trasformazione. Come Leone con Luna in Pesci, combini determinazione con profonda intuizione – usa questa combinazione per dare forma attivamente al prossimo nuovo inizio.',
-  'readingPreview.recommendationTitle': 'Raccomandazione Concreta',
+    'Le carte indicano una fase di trasformazione. Come Leone con la Luna in Pesci, unisci determinazione e intuizione profonda: usa questa combinazione per dare forma in modo attivo al tuo prossimo nuovo inizio.',
+  'readingPreview.recommendationTitle': 'Consiglio concreto',
   'readingPreview.recommendationTeaser':
-    "Passi d'azione dettagliati per le prossime settimane, adattati alla tua situazione personale e costellazione astrologica.",
+    "Passi concreti per le prossime settimane, adattati alla tua situazione personale e al tuo profilo astrologico.",
   'readingPreview.astroLockedContent':
-    "La sinergia elementale tra il tuo segno solare e lunare influenza come puoi utilizzare al meglio l'energia delle carte...",
-  'readingPreview.personalSummaryTitle': 'Riepilogo Personale',
+    "La sinergia tra gli elementi del tuo segno solare e lunare influenza il modo in cui puoi usare al meglio l'energia delle carte...",
+  'readingPreview.personalSummaryTitle': 'Riepilogo personale',
   'readingPreview.personalSummaryDesc':
-    'Sintesi basata su IA delle tue letture, tendenze e profilo astrale – con domande di riflessione.',
+    "Sintesi basata sull'IA delle tue letture, delle tue tendenze e del tuo profilo astrale, con domande di riflessione.",
   'readingPreview.personalSummaryExample':
-    'Le tue letture recenti rivelano un tema chiaro: Il desiderio di maggiore chiarezza...',
-  'readingPreview.focusTag1': 'Focus: Chiarezza',
-  'readingPreview.focusTag2': 'Tendenza: Cambiamento',
+    'Le tue letture recenti rivelano un tema chiaro: il desiderio di maggiore chiarezza...',
+  'readingPreview.focusTag1': 'Focus: chiarezza',
+  'readingPreview.focusTag2': 'Tendenza: cambiamento',
 
   // Alt-Tag Translations for SEO & Accessibility
   'alt.heroBackground': 'Scena mistica dei tarocchi – estrai carte online',
-  'alt.tarotCardBack': 'Retro carta dei tarocchi – carta da rivelare',
-  'alt.foolCard': 'Il Matto – Carta dei tarocchi per nuovi inizi e avventura',
-  'alt.tarotCardSuffix': 'Carta dei Tarocchi',
+  'alt.tarotCardBack': 'Retro di una carta dei tarocchi – carta da scoprire',
+  'alt.foolCard': "Il Matto – carta dei tarocchi dei nuovi inizi e dell'avventura",
+  'alt.tarotCardSuffix': 'Carta dei tarocchi',
   'alt.blogImage': "Immagine dell'articolo",
 
   // Intro Section
   'intro.title': "Cos'è 4mytarot.com?",
   'intro.paragraph1':
-    "4mytarot.com è una piattaforma digitale per l'autoriflessione basata sui tarocchi e l'orientamento astrologico. Qui non troverai indovini o promesse esoteriche – invece, ricevi impulsi personalizzati che ti aiutano a ordinare i tuoi pensieri e ottenere nuove prospettive.",
+    "4mytarot.com è una piattaforma digitale di autoriflessione basata sui tarocchi e sull'orientamento astrologico. Qui non troverai indovini né promesse esoteriche: ricevi invece impulsi personalizzati che ti aiutano a mettere ordine nei pensieri e a trovare nuove prospettive.",
   'intro.paragraph2':
-    'Scegli un tema, formula la tua domanda e ricevi in pochi minuti una lettura individuale con interpretazioni delle carte adattate al tuo segno zodiacale.',
+    'Scegli un tema, formula la tua domanda e in pochi minuti ricevi una lettura personale, con interpretazioni delle carte adattate al tuo segno zodiacale.',
 
   // Expectations Section
-  'expectations.title': 'Cosa Aspettarsi',
+  'expectations.title': 'Cosa ti aspetta',
   'expectations.item1': 'Letture dei tarocchi personalizzate (3 o 5 carte)',
   'expectations.item2': 'Interpretazione adattata al tuo segno zodiacale',
   'expectations.item3':
-    'Opzionale: integrazione del segno lunare per intuizioni più profonde',
-  'expectations.item4': 'Riassunto con impulso personale',
+    'Facoltativo: integrazione del segno lunare per spunti più profondi',
+  'expectations.item4': 'Riepilogo con impulso personale',
   'expectations.item5':
-    "Premium: prospettiva di 3 mesi e raccomandazioni d'azione",
-  'expectations.item6': 'Esportazione PDF per salvare e rileggere',
+    "Premium: prospettiva a 3 mesi e consigli pratici",
+  'expectations.item6': 'Esportazione in PDF da salvare e rileggere',
 
   // Related Content
   'content.related.title': 'Scopri di più',
   'content.related.cards': 'Carte correlate',
   'content.related.articles': 'Articoli correlati',
   'content.related.topic': 'Tema correlato',
-  'content.related.startReading': 'Inizia lettura ora',
+  'content.related.startReading': 'Inizia ora la lettura',
   'content.related.viewGallery': 'Vedi nella galleria',
   'content.related.moonSigns': 'Esplora i segni lunari',
-  'nav.lexicon': 'Lessico Tarocchi',
-  'nav.combinations': 'Combinazioni Carte',
-  'lexicon.title': 'Lessico dei Tarocchi',
+  'nav.lexicon': 'Lessico dei tarocchi',
+  'nav.combinations': 'Combinazioni di carte',
+  'lexicon.title': 'Lessico dei tarocchi',
   'lexicon.subtitle': 'Scopri il significato profondo delle 78 carte.',
   'lexicon.cardsAvailable': 'carte disponibili',
-  'lexicon.searchPlaceholder': 'Cerca carte...',
+  'lexicon.searchPlaceholder': 'Cerca una carta...',
   'lexicon.noResults': 'Nessuna carta trovata.',
   'lexicon.infoTitle': 'Informazioni su questo lessico',
   'lexicon.infoText': 'Il nostro lessico spiega ogni carta su quattro livelli.',
-  'lexicon.layer.core': 'Significato Centrale',
-  'lexicon.layer.reflection': 'Significato Riflessivo',
-  'lexicon.layer.questions': 'Domande Tipiche',
-  'lexicon.layer.delimitation': 'Delimitazione',
+  'lexicon.layer.core': 'Significato centrale',
+  'lexicon.layer.reflection': 'Spunti di riflessione',
+  'lexicon.layer.questions': 'Domande tipiche',
+  'lexicon.layer.delimitation': 'Distinzioni',
   'lexicon.backToOverview': 'Indietro',
-  'lexicon.cta.title': 'Vivi questa carta',
+  'lexicon.cta.title': 'Scopri questa carta in una lettura',
   'lexicon.cta.subtitle': 'Scopri cosa significa questa carta per te.',
-  'lexicon.cta.button': 'Inizia lettura',
+  'lexicon.cta.button': 'Inizia la lettura',
   'common.previous': 'Precedente',
   'common.next': 'Successivo',
-  'lexicon.beginnerTip.title': 'Consiglio per Principianti',
+  'lexicon.beginnerTip.title': 'Consiglio per principianti',
   'lexicon.beginnerTip.text':
-    'Nuovo ai tarocchi? La nostra guida per principianti spiega le basi in modo comprensibile.',
-  'lexicon.beginnerTip.link': 'Leggi la Guida per Principianti',
+    'Sei alle prime armi con i tarocchi? La nostra guida per principianti spiega le basi in modo semplice.',
+  'lexicon.beginnerTip.link': 'Leggi la guida per principianti',
 
   // SEO Article Modules
-  'seoArticle.reflectionQuestions': "Domande per l'Autoriflessione",
-  'seoArticle.notMeanings': 'Cosa Questa Carta NON Significa',
-  'seoArticle.lifeSituations': 'Situazioni di Vita Tipiche',
-  'seoArticle.cardCombinations': 'Combinazioni di Carte Importanti',
+  'seoArticle.reflectionQuestions': "Domande per l'autoriflessione",
+  'seoArticle.notMeanings': 'Cosa NON significa questa carta',
+  'seoArticle.lifeSituations': 'Situazioni di vita tipiche',
+  'seoArticle.cardCombinations': 'Combinazioni di carte importanti',
 
   // SEO Meta - Phase 1: New dedicated meta tags
-  'lexicon.meta.title': 'Significato delle carte dei tarocchi: tutte le 78 | 4mytarot',
+  'lexicon.meta.title': 'Significato dei tarocchi: tutte le 78 carte | 4mytarot',
   'lexicon.meta.description':
-    "Il lessico completo dei tarocchi: Significato centrale, riflessione e domande tipiche per le 78 carte. Dal Matto all'Asso di Denari – gratis.",
+    "Il lessico completo dei tarocchi: significato, spunti di riflessione e domande tipiche per tutte le 78 carte, dal Matto al Re di Denari. Gratis.",
 
   'moonSignsPage.meta.title':
     'Segni lunari: i 12 profili emotivi | 4mytarot',
   'moonSignsPage.meta.description':
-    'Scopri il tuo segno lunare e il suo significato per emozioni e relazioni. Tutti i 12 segni lunari spiegati con elementi e tarocchi.',
+    'Scopri il tuo segno lunare e cosa significa per le tue emozioni e relazioni. Tutti i 12 segni lunari spiegati, con elementi e tarocchi.',
 
   'astroProfile.meta.title':
-    'Profilo Astro: Segno Solare e Lunare per Tarocchi | 4mytarot',
+    'Profilo astrologico: segno solare e lunare | 4mytarot',
   'astroProfile.meta.description':
-    'Crea il tuo profilo astrologico personale con segni solare e lunare. Ottieni interpretazioni tarocchi personalizzate.',
+    'Crea il tuo profilo astrologico personale con segno solare e lunare e ricevi interpretazioni dei tarocchi su misura per te.',
 
   'legal.imprint.meta.title':
-    'Note Legali | 4mytarot.com – Piattaforma Tarocchi Svizzera',
+    'Note legali | 4mytarot.com – Piattaforma svizzera di tarocchi',
   'legal.imprint.meta.description':
-    'Informazioni legali e contatti di 4mytarot.com. Gestore, responsabile e contatto della piattaforma tarocchi svizzera.',
+    'Note legali e contatti di 4mytarot.com: gestore, responsabile e recapiti della piattaforma svizzera di tarocchi.',
 
   'legal.privacy.meta.title':
-    'Privacy | 4mytarot.com – Come Proteggiamo i Tuoi Dati',
+    'Privacy | 4mytarot.com – Come proteggiamo i tuoi dati',
   'legal.privacy.meta.description':
-    'Informativa sulla privacy trasparente: Scopri come 4mytarot.com elabora i tuoi dati. Conforme al GDPR, uso anonimo possibile.',
+    'Informativa sulla privacy trasparente: scopri come 4mytarot.com tratta i tuoi dati. Conforme al GDPR, con possibilità di uso anonimo.',
 
-  'legal.terms.meta.title': 'Termini di Servizio | Condizioni | 4mytarot.com',
+  'legal.terms.meta.title': 'Termini e condizioni | 4mytarot.com',
   'legal.terms.meta.description':
-    "Termini e condizioni d'uso di 4mytarot.com. Abbonamenti, pagamenti e diritto di recesso spiegati chiaramente.",
+    "Termini e condizioni d'uso di 4mytarot.com: abbonamenti, pagamenti e diritto di recesso spiegati in modo chiaro.",
 
   'legal.disclaimer.meta.title':
-    'Disclaimer | 4mytarot.com – Avviso Importante',
+    'Disclaimer | 4mytarot.com – Avviso importante',
   'legal.disclaimer.meta.description':
-    'Avviso legale: Le letture dei tarocchi sono intrattenimento e non sostituiscono consulenza professionale. Disclaimer di 4mytarot.com.',
+    "Avviso legale: le letture dei tarocchi servono all'intrattenimento e non sostituiscono una consulenza professionale. Disclaimer di 4mytarot.com.",
 
   'adsDisclaimer.meta.title':
-    'Avviso Pubblicitario: Intrattenimento 18+ | 4mytarot.com',
+    'Avviso pubblicitario: intrattenimento 18+ | 4mytarot.com',
   'adsDisclaimer.meta.description':
-    'Importante per la pubblicità: 4mytarot.com è puro intrattenimento per i 18+. Nessuna previsione, nessun consiglio medico/legale.',
+    'Importante per la pubblicità: 4mytarot.com è puro intrattenimento per maggiorenni. Nessuna previsione, nessun consiglio medico o legale.',
 
   // Combinations page
   'combinations.subtitle':
-    'Scopri come le carte dei tarocchi si influenzano a vicenda e approfondiscono il loro significato.',
+    'Scopri come le carte dei tarocchi si influenzano a vicenda e ne approfondiscono il significato.',
 
   // Free Flow (First Card)
   'freeFlow.intro.title': 'Prima di iniziare:',
   'freeFlow.intro.text':
-    'Prenditi un momento per concentrarti su una domanda o un tema che ti sta a cuore.',
+    'Prenditi un momento per concentrarti su una domanda o su un tema che ti sta a cuore.',
   'freeFlow.intro.cta': 'Continua',
   'freeFlow.topic.title': 'Scegli il tuo tema',
-  'freeFlow.topic.love': 'Amore e Relazioni',
-  'freeFlow.topic.career': 'Carriera e Finanze',
-  'freeFlow.topic.decision': 'Decisione e Percorso di Vita',
-  'freeFlow.topic.growth': 'Crescita Personale',
-  'freeFlow.topic.family': 'Famiglia e Ambiente',
-  'freeFlow.topic.spiritual': 'Spiritualità e Significato',
+  'freeFlow.topic.love': 'Amore e relazioni',
+  'freeFlow.topic.career': 'Carriera e finanze',
+  'freeFlow.topic.decision': 'Decisioni e percorso di vita',
+  'freeFlow.topic.growth': 'Crescita personale',
+  'freeFlow.topic.family': 'Famiglia e amicizie',
+  'freeFlow.topic.spiritual': 'Spiritualità e senso della vita',
   'freeFlow.astro.title':
-    'Per rendere la tua lettura più personale, consideriamo il tuo segno solare e lunare.',
+    'Per rendere la tua lettura più personale, teniamo conto del tuo segno solare e lunare.',
   'freeFlow.astro.birthdate': 'Data di nascita',
-  'freeFlow.astro.birthtime': 'Ora di nascita (opzionale)',
-  'freeFlow.astro.birthplace': 'Luogo di nascita (opzionale)',
+  'freeFlow.astro.birthtime': 'Ora di nascita (facoltativa)',
+  'freeFlow.astro.birthplace': 'Luogo di nascita (facoltativo)',
   'freeFlow.astro.hint':
     "Se non conosci l'ora esatta, useremo un'approssimazione intelligente.",
   'freeFlow.astro.skip': 'Salta',
-  'freeFlow.astro.cta': 'Estrai carta ✨',
+  'freeFlow.astro.cta': 'Estrai la carta ✨',
   'freeFlow.reveal.title': 'La tua prima carta dei tarocchi',
   'freeFlow.reveal.cta': 'Continua',
   'freeFlow.upgrade.title': 'Vuoi più chiarezza?',
   'freeFlow.upgrade.feature1': 'Sblocca altre 2 carte',
   'freeFlow.upgrade.feature2': 'Interpretazione personale completa',
   'freeFlow.upgrade.feature3': 'PDF da salvare',
-  'freeFlow.upgrade.cta': 'Vedi lettura completa ora',
-  'freeFlow.upgrade.done': 'Finito per oggi',
+  'freeFlow.upgrade.cta': 'Vedi ora la lettura completa',
+  'freeFlow.upgrade.done': 'Per oggi basta così',
   'freeFlow.upgrade.back': 'Torna alla home',
-  'freeFlow.upgrade.trialTitle': 'Prova – 7 Giorni Premium',
-  'freeFlow.upgrade.trialPrice': 'SOLO €1,99 per 7 giorni (poi €9,90/mese)',
-  'freeFlow.upgrade.trialCta': 'Prova 7 giorni ora →',
+  'freeFlow.upgrade.trialTitle': 'Prova – 7 giorni di Premium',
+  'freeFlow.upgrade.trialPrice': 'Solo €1,99 per 7 giorni (poi €9,90/mese)',
+  'freeFlow.upgrade.trialCta': 'Prova ora per 7 giorni →',
   'freeFlow.upgrade.trialFeature1': 'Letture illimitate a 5 carte',
-  'freeFlow.upgrade.trialFeature2': 'Analisi sinergia astro',
+  'freeFlow.upgrade.trialFeature2': 'Analisi della sinergia astrale',
   'freeFlow.upgrade.trialFeature3': 'Impulsi settimanali',
   'freeFlow.upgrade.trialFeature4': 'Esportazione PDF',
 
   // Hero Trial Hint
-  'hero.trialHint': '✨ Prova 7 giorni Premium – solo €1,99',
+  'hero.trialHint': '✨ Prova Premium per 7 giorni – solo €1,99',
 
   // Sticky Trial Banner
-  'stickyTrial.title': '7 Giorni Premium',
+  'stickyTrial.title': '7 giorni di Premium',
   'stickyTrial.price': 'Solo €1,99 / 7 giorni',
   'stickyTrial.cta': 'Prova ora',
 
@@ -5428,134 +5428,134 @@ export const it = {
   'pricingPreview.gratis.subtitle': 'Lettura breve',
   'pricingPreview.gratis.cta': 'Inizia ora',
   'pricingPreview.trial.title': 'Prova',
-  'pricingPreview.trial.subtitle': '7 Giorni Premium',
+  'pricingPreview.trial.subtitle': '7 giorni di Premium',
   'pricingPreview.trial.price': '€1,99 / 7 giorni',
   'pricingPreview.trial.cta': 'Prova ora',
   'pricingPreview.compareAll': 'Confronta tutti i prezzi →',
-  'dashboard.astrologySection': 'Astrologia & Oroscopi',
-  'dailyHoroscope.title': 'Il Tuo Oroscopo Giornaliero',
-  'dailyHoroscope.subtitle': 'Lettura astrologica personale per oggi',
+  'dashboard.astrologySection': 'Astrologia e oroscopi',
+  'dailyHoroscope.title': 'Il tuo oroscopo del giorno',
+  'dailyHoroscope.subtitle': 'Una lettura astrologica personale per oggi',
   'dailyHoroscope.subscribePrompt':
     'Ricevi il tuo oroscopo personalizzato ogni giorno.',
   'dailyHoroscope.unlockNow': 'Sblocca Premium',
-  'dailyHoroscope.generate': 'Genera Oroscopo',
+  'dailyHoroscope.generate': "Genera l'oroscopo",
   'dailyHoroscope.new': 'Nuovo',
-  'dailyHoroscope.themeLabel': 'Energia del Giorno',
+  'dailyHoroscope.themeLabel': 'Energia del giorno',
   'dailyHoroscope.opportunities': 'Opportunità',
   'dailyHoroscope.challenges': 'Attenzione',
-  'dailyHoroscope.advice': 'Impulso Giornaliero',
+  'dailyHoroscope.advice': 'Impulso del giorno',
   'dailyHoroscope.exportPdf': 'Salva come PDF',
-  'dailyHoroscope.exportSuccess': 'PDF Creato',
+  'dailyHoroscope.exportSuccess': 'PDF creato',
   'dailyHoroscope.exportSuccessDesc':
-    'Il tuo oroscopo giornaliero è stato salvato come PDF.',
+    'Il tuo oroscopo del giorno è stato salvato in PDF.',
   'dailyHoroscope.exportError': 'Impossibile creare il PDF.',
   'dailyHoroscope.pdfClosing':
-    'Le stelle brillano per te – usa la loro saggezza per una giornata appagante.',
-  'morningImpulse.title': 'Impulso Mattutino',
+    'Le stelle brillano per te: lasciati ispirare dalla loro saggezza per una giornata piena.',
+  'morningImpulse.title': 'Impulso del mattino',
   'morningImpulse.subtitle': 'Il tuo focus per oggi',
   'morningImpulse.subscribePrompt':
     'Inizia ogni giorno con un impulso personale.',
   'morningImpulse.unlockNow': 'Sblocca Premium',
-  'morningImpulse.generate': 'Genera Impulso',
+  'morningImpulse.generate': "Genera l'impulso",
   'morningImpulse.new': 'Nuovo',
-  'morningImpulse.focusWord': 'La Tua Parola Chiave',
-  'morningImpulse.affirmation': 'La Tua Affermazione',
-  'morningImpulse.messageLabel': 'Il Tuo Messaggio per Oggi',
+  'morningImpulse.focusWord': 'La tua parola chiave',
+  'morningImpulse.affirmation': 'La tua affermazione',
+  'morningImpulse.messageLabel': 'Il tuo messaggio per oggi',
   'morningImpulse.exportPdf': 'Salva come PDF',
-  'morningImpulse.exportSuccess': 'PDF Creato',
+  'morningImpulse.exportSuccess': 'PDF creato',
   'morningImpulse.exportSuccessDesc':
-    'Il tuo impulso mattutino è stato salvato come PDF.',
+    'Il tuo impulso del mattino è stato salvato in PDF.',
   'morningImpulse.exportError': 'Impossibile creare il PDF.',
   'morningImpulse.pdfClosing':
-    'Possa questo impulso accompagnarti durante la giornata e portarti chiarezza.',
+    'Che questo impulso ti accompagni durante la giornata e ti porti chiarezza.',
 
   // Weekly Horoscope PDF
-  'weeklyHoroscope.title': 'Oroscopo Settimanale',
+  'weeklyHoroscope.title': 'Oroscopo settimanale',
   'weeklyHoroscope.subtitle': 'Il tuo riepilogo settimanale personalizzato',
-  'weeklyHoroscope.themeLabel': 'Tema Settimanale',
+  'weeklyHoroscope.themeLabel': 'Tema della settimana',
   'weeklyHoroscope.opportunities': 'Opportunità',
   'weeklyHoroscope.challenges': 'Sfide',
-  'weeklyHoroscope.advice': 'Consiglio Settimanale',
-  'weeklyHoroscope.luckyDays': 'Giorni Fortunati',
-  'weeklyHoroscope.focusAreas': 'Aree di Focus',
-  'weeklyHoroscope.exportSuccess': 'PDF Creato',
+  'weeklyHoroscope.advice': 'Consiglio della settimana',
+  'weeklyHoroscope.luckyDays': 'Giorni fortunati',
+  'weeklyHoroscope.focusAreas': 'Aree di focus',
+  'weeklyHoroscope.exportSuccess': 'PDF creato',
   'weeklyHoroscope.exportSuccessDesc':
-    'Il tuo oroscopo settimanale è stato salvato come PDF.',
+    'Il tuo oroscopo settimanale è stato salvato in PDF.',
   'weeklyHoroscope.exportError': 'Impossibile creare il PDF.',
   'weeklyHoroscope.pdfClosing':
-    'Usa le influenze cosmiche di questa settimana per il tuo progresso personale.',
+    'Sfrutta le influenze cosmiche di questa settimana per la tua crescita personale.',
 
-  'weeklyEnergy.title': 'La Tua Energia Settimanale',
+  'weeklyEnergy.title': 'La tua energia della settimana',
   'weeklyEnergy.subtitle': 'Panoramica astrologica per questa settimana',
   'weeklyEnergy.subscribePrompt':
-    'Ricevi la tua anteprima energetica settimanale.',
+    'Ricevi la tua anteprima energetica della settimana.',
   'weeklyEnergy.unlockNow': 'Sblocca Premium',
-  'weeklyEnergy.generate': 'Genera Energia Settimanale',
+  'weeklyEnergy.generate': "Genera l'energia della settimana",
   'weeklyEnergy.new': 'Nuovo',
-  'weeklyEnergy.actionDays': 'Giorni di Azione',
-  'weeklyEnergy.restDays': 'Giorni di Riposo',
-  'weeklyEnergy.focusArea': 'Area di Focus',
-  'weeklyEnergy.focusCard': 'Carta Tarot di Focus',
+  'weeklyEnergy.actionDays': "Giorni d'azione",
+  'weeklyEnergy.restDays': 'Giorni di riposo',
+  'weeklyEnergy.focusArea': 'Area di focus',
+  'weeklyEnergy.focusCard': 'Carta focus dei tarocchi',
   'weeklyEnergy.clickToReveal': 'Clicca sulla carta per rivelarla',
-  'weeklyEnergy.showEnergyCurve': 'Mostra curva energia',
+  'weeklyEnergy.showEnergyCurve': "Mostra la curva dell'energia",
   'weeklyEnergy.downloadPdf': 'Scarica come PDF',
   'weeklyEnergy.pdfDownloaded':
-    "Il tuo PDF dell'energia settimanale si sta scaricando",
+    "Il PDF della tua energia settimanale si sta scaricando",
   'weeklyEnergy.pdfClosing':
-    'Usa questa energia consapevolmente per una settimana appagante.',
+    'Usa questa energia in modo consapevole per una settimana appagante.',
   'weeklyEnergy.overview': 'Panoramica settimanale',
   'weeklyEnergy.energyCurve': "Curva dell'energia",
-  'weeklyEnergy.weeklyLeitmotiv': 'Il tuo leitmotiv settimanale',
-  'monthlyOutlook.title': 'Le Tue Prospettive Mensili',
+  'weeklyEnergy.weeklyLeitmotiv': 'Il tuo filo conduttore della settimana',
+  'monthlyOutlook.title': 'Le tue prospettive del mese',
   'monthlyOutlook.subtitle': 'Panoramica astrologica per questo mese',
   'monthlyOutlook.subscribePrompt':
-    'Ricevi la tua prospettiva astrologica mensile.',
+    'Ricevi le tue prospettive astrologiche del mese.',
   'monthlyOutlook.unlockNow': 'Sblocca Premium',
-  'monthlyOutlook.generate': 'Genera Prospettive',
+  'monthlyOutlook.generate': 'Genera le prospettive',
   'monthlyOutlook.new': 'Nuovo',
-  'monthlyOutlook.keyDates': 'Date Chiave',
+  'monthlyOutlook.keyDates': 'Date chiave',
   'monthlyOutlook.opportunities': 'Opportunità',
   'monthlyOutlook.challenges': 'Sfide',
-  'monthlyOutlook.advice': 'Impulso Mensile',
-  'monthlyOutlook.downloadPdf': 'Scarica PDF',
+  'monthlyOutlook.advice': 'Impulso del mese',
+  'monthlyOutlook.downloadPdf': 'Scarica il PDF',
   'monthlyOutlook.pdfSuccess': 'PDF creato con successo',
-  'monthlyOutlook.pdfError': 'Creazione PDF fallita',
+  'monthlyOutlook.pdfError': 'Creazione del PDF non riuscita',
   'monthlyOutlook.overviewLabel': 'Panoramica',
-  'monthlyOutlook.energyCalendar': 'Calendario Energetico',
+  'monthlyOutlook.energyCalendar': 'Calendario energetico',
 
   // Premium Landing Page
-  'premium.meta.title': 'Premium: Tarocchi e Astrologia Uniti | 4mytarot.com',
+  'premium.meta.title': 'Premium: tarocchi e astrologia insieme | 4mytarot.com',
   'premium.meta.description':
-    'Scopri 4mytarot.com Premium: Letture tarocchi illimitate, oroscopo giornaliero, energia settimanale e prospettive mensili. Prova 7 giorni per soli €1,99.',
+    'Scopri 4mytarot.com Premium: letture dei tarocchi illimitate, oroscopo del giorno, energia settimanale e prospettive mensili. Prova 7 giorni a soli €1,99.',
 
   'premium.hero.badge': 'Abbonamento Premium',
-  'premium.hero.title': 'La Tua Guida Personale',
+  'premium.hero.title': 'La tua guida personale',
   'premium.hero.subtitle':
-    'Tarocchi e astrologia combinati – per intuizioni più profonde e orientamento quotidiano.',
-  'premium.hero.trialInfo': '7 giorni per soli €1,99 • Annulla quando vuoi',
+    'Tarocchi e astrologia insieme, per spunti più profondi e un orientamento quotidiano.',
+  'premium.hero.trialInfo': '7 giorni a soli €1,99 • Disdici quando vuoi',
 
-  'premium.cta.startTrial': 'Prova 7 Giorni Premium',
-  'premium.cta.learnMore': 'Scopri di Più',
-  'premium.cta.dashboard': 'Vai alla Dashboard',
-  'premium.cta.startNow': 'Inizia Premium Ora',
-  'premium.cta.finalTitle': 'Pronto per Intuizioni Più Profonde?',
+  'premium.cta.startTrial': 'Prova Premium per 7 giorni',
+  'premium.cta.learnMore': 'Scopri di più',
+  'premium.cta.dashboard': 'Vai alla dashboard',
+  'premium.cta.startNow': 'Inizia ora con Premium',
+  'premium.cta.finalTitle': 'Pronto per spunti più profondi?',
   'premium.cta.finalSubtitle':
-    'Inizia ora il tuo abbonamento premium e accedi a tutte le funzionalità.',
+    'Attiva ora il tuo abbonamento Premium e accedi a tutte le funzionalità.',
 
-  'premium.included.title': 'Cosa è Incluso?',
+  'premium.included.title': 'Cosa include?',
   'premium.included.subtitle':
     "Tarocchi e astrologia in un'unica piattaforma – per un orientamento olistico.",
-  'premium.included.tarot.title': 'Letture dei Tarocchi',
+  'premium.included.tarot.title': 'Letture dei tarocchi',
   'premium.included.tarot.unlimitedReadings': 'Letture illimitate',
   'premium.included.tarot.5cardLayouts':
     "Stese a 5 carte (Croce dell'Amore, Croce Celtica)",
   'premium.included.tarot.decisionMirror': 'Specchio delle Decisioni',
-  'premium.included.tarot.pdfExport': 'Esportazione PDF di tutte le letture',
-  'premium.included.astro.title': 'Contenuti Astrologici',
-  'premium.included.astro.dailyHoroscope': 'Oroscopo Giornaliero',
-  'premium.included.astro.morningImpulse': 'Impulso Mattutino',
-  'premium.included.astro.weeklyEnergy': 'Energia Settimanale',
-  'premium.included.astro.monthlyOutlook': 'Prospettive Mensili',
+  'premium.included.tarot.pdfExport': 'Esportazione in PDF di tutte le letture',
+  'premium.included.astro.title': 'Contenuti astrologici',
+  'premium.included.astro.dailyHoroscope': 'Oroscopo del giorno',
+  'premium.included.astro.morningImpulse': 'Impulso del mattino',
+  'premium.included.astro.weeklyEnergy': 'Energia settimanale',
+  'premium.included.astro.monthlyOutlook': 'Prospettive mensili',
 
   'premium.comparison.title': 'Gratis vs. Premium',
   'premium.comparison.subtitle':
@@ -5564,127 +5564,127 @@ export const it = {
   'premium.comparison.free': 'Gratis',
   'premium.comparison.premium': 'Premium',
   'premium.comparison.feature.3cardReading': 'Stesa a 3 carte',
-  'premium.comparison.feature.basicInterpretation': 'Interpretazione base',
+  'premium.comparison.feature.basicInterpretation': 'Interpretazione di base',
   'premium.comparison.feature.5cardLayouts': 'Stese a 5 carte',
   'premium.comparison.feature.decisionMirror': 'Specchio delle Decisioni',
-  'premium.comparison.feature.astroSynergy': 'Analisi di sinergia astrale',
-  'premium.comparison.feature.pdfExport': 'Esportazione PDF',
-  'premium.comparison.feature.dailyHoroscope': 'Oroscopo giornaliero',
-  'premium.comparison.feature.morningImpulse': 'Impulso mattutino',
+  'premium.comparison.feature.astroSynergy': 'Analisi della sinergia astrale',
+  'premium.comparison.feature.pdfExport': 'Esportazione in PDF',
+  'premium.comparison.feature.dailyHoroscope': 'Oroscopo del giorno',
+  'premium.comparison.feature.morningImpulse': 'Impulso del mattino',
   'premium.comparison.feature.weeklyEnergy': 'Energia settimanale',
   'premium.comparison.feature.monthlyOutlook': 'Prospettive mensili',
   'premium.comparison.feature.savedReadings': 'Letture salvate',
   'premium.comparison.feature.personalizedContent': 'Contenuti personalizzati',
 
-  'premium.features.title': 'Le Tue Nuove Funzionalità Astrologiche',
+  'premium.features.title': 'Le tue nuove funzionalità astrologiche',
   'premium.features.subtitle':
-    'Impulsi giornalieri, settimanali e mensili – adattati al tuo profilo di nascita.',
+    'Impulsi giornalieri, settimanali e mensili, adattati ai tuoi dati di nascita.',
   'premium.features.daily': 'Giornaliero',
   'premium.features.weekly': 'Settimanale',
   'premium.features.monthly': 'Mensile',
-  'premium.features.dailyHoroscope.title': 'Oroscopo Giornaliero',
+  'premium.features.dailyHoroscope.title': 'Oroscopo del giorno',
   'premium.features.dailyHoroscope.description':
-    'Il tuo oroscopo personale per ogni giorno – basato sul segno solare e lunare.',
-  'premium.features.morningImpulse.title': 'Impulso Mattutino',
+    'Il tuo oroscopo personale per ogni giorno, basato sul tuo segno solare e lunare.',
+  'premium.features.morningImpulse.title': 'Impulso del mattino',
   'premium.features.morningImpulse.description':
-    'Inizia la giornata con un focus chiaro. Breve, conciso e motivante.',
-  'premium.features.weeklyEnergy.title': 'Energia Settimanale',
+    'Inizia la giornata con un focus chiaro. Breve, incisivo e motivante.',
+  'premium.features.weeklyEnergy.title': 'Energia settimanale',
   'premium.features.weeklyEnergy.description':
-    'Panoramica della settimana con giorni di azione, giorni di riposo e temi di focus.',
-  'premium.features.monthlyOutlook.title': 'Prospettive Mensili',
+    "Una panoramica della settimana con giorni d'azione, giorni di riposo e temi su cui concentrarti.",
+  'premium.features.monthlyOutlook.title': 'Prospettive mensili',
   'premium.features.monthlyOutlook.description':
     'Panoramica astrologica approfondita con date chiave e opportunità.',
 
-  'premium.pricing.title': 'Prova Premium Ora',
+  'premium.pricing.title': 'Prova Premium ora',
   'premium.pricing.subtitle':
-    'Inizia con una prova conveniente e scopri tutte le funzionalità premium.',
-  'premium.pricing.popular': 'Risparmia 80%',
-  'premium.pricing.trial.name': 'Prova di 7 Giorni',
+    'Inizia con una prova conveniente e scopri tutte le funzionalità Premium.',
+  'premium.pricing.popular': "Risparmia l'80%",
+  'premium.pricing.trial.name': 'Prova di 7 giorni',
   'premium.pricing.trial.price': '€1,99',
   'premium.pricing.trial.period': 'per 7 giorni, poi €9,90/mese',
   'premium.pricing.trial.feature1': 'Accesso immediato a tutte le funzionalità',
-  'premium.pricing.trial.feature2': 'Annulla quando vuoi',
+  'premium.pricing.trial.feature2': 'Disdici quando vuoi',
   'premium.pricing.trial.feature3': 'Nessun costo nascosto',
   'premium.pricing.trial.disclaimer':
-    'Dopo la prova, rinnovo automatico al prezzo regolare. Annulla in qualsiasi momento prima della scadenza.',
+    "Dopo la prova l'abbonamento si rinnova automaticamente al prezzo normale. Puoi disdirlo in qualsiasi momento prima della scadenza.",
   'premium.pricing.seeAllPlans': 'Vedi tutti i prezzi →',
 
-  'premium.guarantee.title': 'La Nostra Garanzia',
-  'premium.guarantee.cancelAnytime': 'Annulla quando vuoi',
+  'premium.guarantee.title': 'La nostra garanzia',
+  'premium.guarantee.cancelAnytime': 'Disdici quando vuoi',
   'premium.guarantee.securePayment': 'Pagamento sicuro',
 
-  'premium.faq.title': 'Domande Frequenti',
+  'premium.faq.title': 'Domande frequenti',
   'premium.faq.subtitle': 'Risposte alle domande più importanti su Premium.',
   'premium.faq.trial.q': 'Come funziona la prova di 7 giorni?',
   'premium.faq.trial.a':
-    'Paghi €1,99 una volta e ottieni 7 giorni di accesso completo a tutte le funzionalità premium. Se non sei soddisfatto, puoi annullare prima della scadenza.',
-  'premium.faq.cancel.q': 'Posso annullare in qualsiasi momento?',
+    'Paghi una sola volta €1,99 e ottieni 7 giorni di accesso completo a tutte le funzionalità Premium. Se non sei soddisfatto, puoi disdire prima della scadenza.',
+  'premium.faq.cancel.q': 'Posso disdire in qualsiasi momento?',
   'premium.faq.cancel.a':
-    "Sì, puoi annullare il tuo abbonamento in qualsiasi momento senza dare motivazioni. Mantieni l'accesso fino alla fine del periodo corrente.",
-  'premium.faq.astro.q': 'Come viene creato il contenuto astrologico?',
+    "Sì, puoi disdire il tuo abbonamento in qualsiasi momento, senza dover dare spiegazioni. Mantieni l'accesso fino alla fine del periodo in corso.",
+  'premium.faq.astro.q': 'Come vengono creati i contenuti astrologici?',
   'premium.faq.astro.a':
-    'Il contenuto viene generato fresco ogni giorno e tiene conto del tuo segno solare e lunare per interpretazioni personalizzate.',
-  'premium.faq.difference.q': 'Qual è la differenza con gli acquisti singoli?',
+    'I contenuti vengono generati ogni giorno da zero e tengono conto del tuo segno solare e lunare per interpretazioni personalizzate.',
+  'premium.faq.difference.q': 'Qual è la differenza rispetto agli acquisti singoli?',
   'premium.faq.difference.a':
-    'Con Premium ottieni accesso illimitato a tutte le funzionalità, mentre gli acquisti singoli si applicano solo a una lettura.',
+    'Con Premium hai accesso illimitato a tutte le funzionalità, mentre un acquisto singolo vale per una sola lettura.',
   'premium.faq.payment.q': 'Quali metodi di pagamento sono accettati?',
   'premium.faq.payment.a':
-    'Accettiamo carte di credito e di debito (Visa, Mastercard e altre), Apple Pay e Google Pay e, a seconda del paese, altri metodi come Klarna, in modo sicuro tramite il nostro partner di pagamento Stripe. Nel passaggio di pagamento vedi quali metodi sono disponibili per te.',
+    'Accettiamo carte di credito e di debito (Visa, Mastercard e altre), Apple Pay, Google Pay e, a seconda del Paese, altri metodi come Klarna, in modo sicuro tramite il nostro partner di pagamento Stripe. Al momento del pagamento vedrai quali metodi sono disponibili per te.',
 
   // Life Area Horoscope PDF
-  'lifeAreaHoroscope.currentEnergy': 'Energia Attuale',
+  'lifeAreaHoroscope.currentEnergy': 'Energia attuale',
   'lifeAreaHoroscope.exportPdf': 'Salva come PDF',
-  'lifeAreaHoroscope.exportSuccess': 'PDF Creato',
+  'lifeAreaHoroscope.exportSuccess': 'PDF creato',
   'lifeAreaHoroscope.exportSuccessDesc':
-    "Il tuo oroscopo dell'area di vita è stato salvato come PDF.",
+    "Il tuo oroscopo per area di vita è stato salvato in PDF.",
   'lifeAreaHoroscope.exportError': 'Impossibile creare il PDF.',
   'lifeAreaHoroscope.pdfClosing':
-    'Usa queste intuizioni come guida per la tua area di vita.',
+    'Usa questi spunti come guida per questo ambito della tua vita.',
 
   'nav.astrology': 'Astrologia',
   'nav.astrology.horoscopes': 'Oroscopi',
-  'nav.astrology.horoscopesOverview': 'Panoramica Oroscopi',
-  'nav.astrology.dailyHoroscope': 'Oroscopo del Giorno',
-  'nav.astrology.weeklyHoroscope': 'Oroscopo Settimanale',
-  'nav.astrology.chineseHoroscope': 'Oroscopo Cinese',
+  'nav.astrology.horoscopesOverview': 'Panoramica oroscopi',
+  'nav.astrology.dailyHoroscope': 'Oroscopo del giorno',
+  'nav.astrology.weeklyHoroscope': 'Oroscopo settimanale',
+  'nav.astrology.chineseHoroscope': 'Oroscopo cinese',
   'nav.astrology.chineseOverview': 'Panoramica',
-  'nav.astrology.westernSigns': 'Segni Zodiacali',
-  'nav.astrology.chineseSigns': 'Segni Cinesi',
-  'nav.astrology.comparison': 'Confronta Segni',
-  'nav.astrology.chineseComparison': 'Confronta Segni',
+  'nav.astrology.westernSigns': 'Segni zodiacali',
+  'nav.astrology.chineseSigns': 'Segni cinesi',
+  'nav.astrology.comparison': 'Confronta i segni',
+  'nav.astrology.chineseComparison': 'Confronta i segni',
   'nav.astrology.premiumHoroscopes': 'Oroscopi Premium',
   'nav.astrology.premiumDescription':
-    'Ottieni oroscopi personalizzati basati sulla tua carta natale.',
-  'nav.astrology.combinedAnalysis': 'Combinato',
-  'nav.astrology.eastWestAnalysis': 'Analisi Est-Ovest',
-  'nav.astrology.eastWestDescription': 'Astrologia occidentale e cinese unite',
+    'Ricevi oroscopi personalizzati basati sul tuo tema natale.',
+  'nav.astrology.combinedAnalysis': 'Combinata',
+  'nav.astrology.eastWestAnalysis': 'Analisi Oriente-Occidente',
+  'nav.astrology.eastWestDescription': 'Astrologia occidentale e cinese insieme',
   'nav.astrology.astroProfileDescription':
-    'Il tuo profilo di personalità cosmico',
+    'Il tuo profilo cosmico della personalità',
 
   // East-West Analysis Card (Homepage)
-  'eastWest.badge': 'Nuovo: Est incontra Ovest',
-  'eastWest.cardTitle': 'Analisi Combinata Est-Ovest',
+  'eastWest.badge': 'Novità: Oriente incontra Occidente',
+  'eastWest.cardTitle': 'Analisi combinata Oriente-Occidente',
   'eastWest.cardDescription':
-    'Scopri come i segni zodiacali occidentali (Sole e Luna) e i segni dello zodiaco cinese interagiscono. Ottieni una visione olistica della tua relazione.',
-  'eastWest.featureWestern': 'Segni Occidentali',
-  'eastWest.featureMoon': 'Analisi Lunare',
-  'eastWest.featureChinese': 'Oroscopo Cinese',
-  'eastWest.cardCta': 'Inizia Analisi',
+    "Scopri come interagiscono i segni zodiacali occidentali (Sole e Luna) e i segni dello zodiaco cinese. Ottieni una visione d'insieme della tua relazione.",
+  'eastWest.featureWestern': 'Segni occidentali',
+  'eastWest.featureMoon': 'Analisi lunare',
+  'eastWest.featureChinese': 'Oroscopo cinese',
+  'eastWest.cardCta': "Inizia l'analisi",
   'eastWest.save': 'Salva',
   'eastWest.saved': 'Salvato!',
-  'eastWest.saveError': 'Errore nel salvataggio',
+  'eastWest.saveError': 'Errore durante il salvataggio',
   'eastWest.deleted': 'Analisi eliminata',
-  'eastWest.deleteError': "Errore nell'eliminazione",
+  'eastWest.deleteError': "Errore durante l'eliminazione",
   'eastWest.loginToSave': 'Accedi per salvare',
-  'eastWest.downloadPdf': 'Scarica PDF',
+  'eastWest.downloadPdf': 'Scarica il PDF',
   'eastWest.share': 'Condividi',
   'eastWest.linkCopied': 'Link copiato!',
-  'eastWest.shareError': 'Errore nella creazione del link',
-  'eastWest.shareRevoke': "Disattiva link",
+  'eastWest.shareError': 'Errore durante la creazione del link',
+  'eastWest.shareRevoke': "Disattiva il link",
   'eastWest.shareRevoked': "Il link è disattivato.",
   'eastWest.loginToShare': 'Accedi per condividere',
   'eastWest.sharedTitle': 'Analisi di compatibilità',
-  'eastWest.sharedDescription': 'Analisi di compatibilità Est-Ovest condivisa',
+  'eastWest.sharedDescription': 'Analisi di compatibilità Oriente-Occidente condivisa',
   'eastWest.sharedBadge': 'Analisi condivisa',
   'eastWest.notFoundTitle': 'Analisi non trovata',
   'eastWest.notFoundDescription':
@@ -5693,71 +5693,71 @@ export const it = {
   'eastWest.tryYourOwn': 'Crea la tua analisi!',
   'eastWest.startAnalysis': "Inizia l'analisi",
   'eastWest.shareDisclaimer':
-    'Questa analisi è a scopo di intrattenimento e non sostituisce la consulenza professionale.',
+    'Questa analisi ha scopo di intrattenimento e non sostituisce una consulenza professionale.',
 
   // PDF Export Translations
-  'combinedCompatibility.pdfTitle': 'Analisi di Compatibilità Est-Ovest',
+  'combinedCompatibility.pdfTitle': 'Analisi di compatibilità Oriente-Occidente',
   'combinedCompatibility.pdfFooter':
-    'Questa analisi è a scopo di intrattenimento e non sostituisce la consulenza professionale.',
+    'Questa analisi ha scopo di intrattenimento e non sostituisce una consulenza professionale.',
   'horoscope.overview.title': 'Oroscopi',
   'horoscope.overview.description':
-    'Scopri le tue influenze cosmiche con oroscopi per il tuo segno.',
+    'Scopri le tue influenze cosmiche con gli oroscopi del tuo segno.',
   'horoscope.daily.teaser': 'Scopri cosa hanno in serbo le stelle per te oggi.',
-  'horoscope.daily.meta': 'Il tuo oroscopo giornaliero personale per',
+  'horoscope.daily.meta': 'Il tuo oroscopo del giorno personale per',
   'horoscope.weekly.teaser':
-    'Una panoramica delle energie per la prossima settimana.',
-  'horoscope.personalized.title': 'Il Tuo Oroscopo Giornaliero Personale',
+    'Una panoramica delle energie della prossima settimana.',
+  'horoscope.personalized.title': 'Il tuo oroscopo del giorno personale',
   'horoscope.personalized.subtitle': 'Basato sui tuoi segni solare e lunare',
-  'horoscope.general.title': 'Messaggio Stellare Quotidiano',
-  'horoscope.sections.theme': 'Tema del Giorno',
+  'horoscope.general.title': 'Il messaggio delle stelle di oggi',
+  'horoscope.sections.theme': 'Tema del giorno',
   'horoscope.sections.challenges': 'Sfide',
   'horoscope.sections.opportunities': 'Opportunità',
-  'horoscope.sections.advice': 'Consiglio Cosmico',
-  'horoscope.sections.focus': 'Focus Quotidiano',
+  'horoscope.sections.advice': 'Consiglio cosmico',
+  'horoscope.sections.focus': 'Focus del giorno',
   'horoscope.weekly.meta': 'Il tuo oroscopo settimanale personale per',
-  'horoscope.weekly.overview': 'Panoramica Settimanale',
-  'horoscope.sections.weeklyAdvice': 'Consiglio Settimanale',
-  'horoscope.premium.weeklyTitle': 'Oroscopo Settimanale Premium',
+  'horoscope.weekly.overview': 'Panoramica settimanale',
+  'horoscope.sections.weeklyAdvice': 'Consiglio della settimana',
+  'horoscope.premium.weeklyTitle': 'Oroscopo settimanale Premium',
   'horoscope.premium.weeklyDescription':
-    'Ricevi previsioni settimanali dettagliate con consigli personalizzati.',
+    'Ricevi spunti settimanali dettagliati con consigli personalizzati.',
   'horoscope.premium.weeklyFeature1':
-    'Previsioni giornaliere dettagliate per ogni giorno della settimana',
+    'Spunti dettagliati per ogni giorno della settimana',
   'horoscope.premium.weeklyFeature2':
-    'Giorni ottimali per decisioni importanti',
+    'Giorni favorevoli per le decisioni importanti',
   'horoscope.premium.weeklyFeature3':
     'Suggerimenti energetici personalizzati in base al tuo profilo',
-  'horoscope.chinese.title': 'Oroscopo Cinese',
+  'horoscope.chinese.title': 'Oroscopo cinese',
   'horoscope.chinese.description':
-    "La saggezza dell'astrologia orientale decodificata per te.",
+    "La saggezza dell'astrologia orientale, spiegata per te.",
   'horoscope.chinese.teaser': 'Scopri la saggezza dei 12 segni animali.',
   'horoscope.chinese.premium':
-    'Ottieni oroscopi annuali e mensili dettagliati basati sul tuo segno zodiacale cinese.',
-  'horoscope.lifeAreas.title': 'Oroscopi per Area di Vita',
+    'Ricevi oroscopi annuali e mensili dettagliati basati sul tuo segno zodiacale cinese.',
+  'horoscope.lifeAreas.title': 'Oroscopi per area di vita',
   'horoscope.lifeAreas.teaser':
     'Prospettive specifiche per amore, carriera, finanze e salute.',
   'horoscope.lifeAreas.love': 'Amore',
   'horoscope.lifeAreas.career': 'Carriera',
   'horoscope.lifeAreas.finance': 'Finanze',
   'horoscope.lifeAreas.health': 'Salute',
-  'horoscope.selectSign': 'Scegli il Segno',
+  'horoscope.selectSign': 'Scegli il segno',
   'horoscope.westernSigns.subtitle':
     'Clicca sul tuo segno per informazioni dettagliate',
   'horoscope.chineseSigns.subtitle':
     'Scopri il tuo animale dello zodiaco cinese',
-  'horoscope.premium.title': 'Oroscopi Premium Personalizzati',
+  'horoscope.premium.title': 'Oroscopi Premium personalizzati',
   'horoscope.premium.description':
-    'Ricevi oroscopi giornalieri personalizzati in base alla tua data di nascita esatta, segni solare e lunare.',
+    'Ricevi oroscopi giornalieri personalizzati in base alla tua data di nascita esatta e ai tuoi segni solare e lunare.',
   'horoscope.premium.cta': 'Scopri Premium',
-  'horoscope.premium.feature1': 'Impulso Mattutino Quotidiano',
-  'horoscope.premium.feature2': 'Oroscopo Personale Giornaliero',
-  'horoscope.premium.feature3': 'Anteprima Settimanale',
+  'horoscope.premium.feature1': 'Impulso del mattino ogni giorno',
+  'horoscope.premium.feature2': 'Oroscopo del giorno personale',
+  'horoscope.premium.feature3': 'Anteprima della settimana',
   'horoscope.backToOverview': 'Torna alla panoramica',
   'horoscope.otherSigns': 'Altri segni',
   'zodiac.profile': 'Profilo',
   'zodiac.meta.description': 'Tutto sul segno zodiacale',
-  'zodiac.premium.title': 'Profilo Premium dello Zodiaco',
+  'zodiac.premium.title': 'Profilo zodiacale Premium',
   'zodiac.premium.description':
-    'Ottieni analisi della personalità dettagliate, report di compatibilità e oroscopi personalizzati.',
+    'Ricevi analisi dettagliate della personalità, report di compatibilità e oroscopi personalizzati.',
   'zodiac.premium.feature1': 'Analisi approfondita della personalità',
   'zodiac.premium.feature2': 'Analisi di coppia dettagliate',
   'zodiac.premium.feature3': 'Integrazione del segno lunare',
@@ -5765,105 +5765,105 @@ export const it = {
 
   // Zodiac Overview Page
   'zodiac.overview.meta.title':
-    'I 12 Segni Zodiacali: Profili e Caratteristiche | 4mytarot.com',
+    'I 12 segni zodiacali: caratteristiche e profili | 4mytarot',
   'zodiac.overview.meta.description':
-    'Scopri tutti i 12 segni zodiacali con le loro caratteristiche, elementi e profili di personalità. Trova il tuo segno e scopri di più su te stesso.',
-  'zodiac.overview.badge': '12 Segni Zodiacali',
-  'zodiac.overview.title': 'I 12 Segni dello Zodiaco',
+    'Scopri i 12 segni zodiacali: caratteristiche, elemento e profilo di personalità di ciascuno. Trova il tuo segno e scopri di più su di te.',
+  'zodiac.overview.badge': '12 segni zodiacali',
+  'zodiac.overview.title': 'I 12 segni dello zodiaco',
   'zodiac.overview.subtitle':
     'Esplora le caratteristiche, i punti di forza e le sfide di ogni segno zodiacale e scopri cosa rivela il tuo segno su di te.',
   'zodiac.overview.learnMore': 'Scopri di più',
-  'zodiac.overview.info.title': 'Sui Segni Zodiacali',
+  'zodiac.overview.info.title': 'I segni zodiacali',
   'zodiac.overview.info.description':
-    'I 12 segni zodiacali si basano sulla posizione del sole al momento della nascita. Ogni segno appartiene a uno dei quattro elementi (Fuoco, Terra, Aria, Acqua) e possiede una qualità caratteristica (cardinale, fisso, mutevole). Clicca su un segno per scoprire di più sui suoi tratti unici, compatibilità e oroscopi.',
+    'I 12 segni zodiacali si basano sulla posizione del Sole al momento della nascita. Ogni segno appartiene a uno dei quattro elementi (Fuoco, Terra, Aria, Acqua) e ha una qualità caratteristica (cardinale, fissa, mobile). Clicca su un segno per saperne di più sui suoi tratti unici, sulla compatibilità e sugli oroscopi.',
 
   // Zodiac Comparison Page
   'zodiacComparison.meta.title': 'Affinità tra segni zodiacali: confronto | 4mytarot',
 
-  'zodiacComparison.title': 'Confronto Segni Zodiacali',
+  'zodiacComparison.title': 'Confronto tra segni zodiacali',
   'zodiacComparison.subtitle':
     'Scopri le dinamiche tra due segni zodiacali e quanto sono compatibili.',
   'zodiacComparison.meta.description':
-    'Confronta due segni zodiacali e analizza la loro compatibilità in amore, comunicazione, fiducia e valori.',
-  'zodiacComparison.selectSign': 'Seleziona segno',
+    'Confronta due segni zodiacali e scopri la loro affinità in amore, nella comunicazione, nella fiducia e nei valori.',
+  'zodiacComparison.selectSign': 'Seleziona il segno',
   'zodiacComparison.firstSign': 'Primo segno',
   'zodiacComparison.secondSign': 'Secondo segno',
-  'zodiacComparison.overallCompatibility': 'Compatibilità Complessiva',
-  'zodiacComparison.detailedAnalysis': 'Analisi Dettagliata',
+  'zodiacComparison.overallCompatibility': 'Compatibilità complessiva',
+  'zodiacComparison.detailedAnalysis': 'Analisi dettagliata',
   'zodiacComparison.element': 'Elemento',
   'zodiacComparison.quality': 'Qualità',
-  'zodiacComparison.ruler': 'Pianeta Reggente',
+  'zodiacComparison.ruler': 'Pianeta governatore',
   'zodiacComparison.emptyState':
     'Seleziona due segni per analizzare la loro compatibilità.',
-  'zodiacComparison.quickSelect': 'Selezione Rapida',
-  'zodiacComparison.premium.unlock': 'Sblocca Consigli Relazionali',
+  'zodiacComparison.quickSelect': 'Selezione rapida',
+  'zodiacComparison.premium.unlock': 'Sblocca i consigli per la relazione',
   'zodiacComparison.premium.description':
-    'Ottieni consigli personalizzati e approfondimenti su questa combinazione zodiacale con Premium.',
-  'zodiacComparison.tabs.selectSigns': 'Seleziona Segni',
-  'zodiacComparison.tabs.birthDateQuiz': 'Quiz Data di Nascita',
+    'Ricevi consigli personalizzati e approfondimenti su questa combinazione zodiacale con Premium.',
+  'zodiacComparison.tabs.selectSigns': 'Seleziona i segni',
+  'zodiacComparison.tabs.birthDateQuiz': 'Quiz sulla data di nascita',
 
   // Partner Matching Quiz
-  'zodiacQuiz.title': 'Quiz Compatibilità Partner',
+  'zodiacQuiz.title': 'Quiz di compatibilità di coppia',
   'zodiacQuiz.subtitle':
     'Scopri quanto siete compatibili in base alle vostre date di nascita.',
   'zodiacQuiz.intro':
-    'Inserisci le date di nascita tue e del tuo partner per scoprire la vostra connessione cosmica.',
-  'zodiacQuiz.startButton': 'Inizia Quiz',
+    'Inserisci la tua data di nascita e quella del tuo partner per scoprire il vostro legame cosmico.',
+  'zodiacQuiz.startButton': 'Inizia il quiz',
   'zodiacQuiz.person1.title': 'Persona 1',
   'zodiacQuiz.person2.title': 'Persona 2',
-  'zodiacQuiz.nameLabel': 'Nome (opzionale)',
+  'zodiacQuiz.nameLabel': 'Nome (facoltativo)',
   'zodiacQuiz.namePlaceholder': 'es. Anna',
-  'zodiacQuiz.birthDateLabel': 'Data di Nascita',
-  'zodiacQuiz.birthTimeLabel': 'Ora di Nascita',
-  'zodiacQuiz.birthTimeHint': 'Per calcolo preciso del segno lunare',
-  'zodiacQuiz.optional': 'opzionale',
-  'zodiacQuiz.calculateButton': 'Calcola Compatibilità',
-  'zodiacQuiz.showResultsButton': 'Mostra Analisi Dettagliata',
+  'zodiacQuiz.birthDateLabel': 'Data di nascita',
+  'zodiacQuiz.birthTimeLabel': 'Ora di nascita',
+  'zodiacQuiz.birthTimeHint': 'Per calcolare con precisione il segno lunare',
+  'zodiacQuiz.optional': 'facoltativa',
+  'zodiacQuiz.calculateButton': 'Calcola la compatibilità',
+  'zodiacQuiz.showResultsButton': "Mostra l'analisi dettagliata",
   'zodiacQuiz.restartButton': 'Ricomincia',
-  'zodiacQuiz.sunSigns': 'Segni Solari',
-  'zodiacQuiz.moonSigns': 'Segni Lunari',
+  'zodiacQuiz.sunSigns': 'Segni solari',
+  'zodiacQuiz.moonSigns': 'Segni lunari',
   'zodiacQuiz.moonApproximate': 'Approssimativo (senza ora di nascita)',
   'zodiacQuiz.moonBoundaryWarning':
-    'Segno lunare vicino al confine – ora di nascita consigliata',
+    "Segno lunare vicino al cambio di segno: consigliamo di indicare l'ora di nascita",
   'zodiac.tabs.personality': 'Personalità',
   'zodiac.tabs.love': 'Amore',
   'zodiac.tabs.career': 'Carriera',
   'zodiac.tabs.compatibility': 'Partner',
-  'zodiac.personality.title': 'Profilo della Personalità',
-  'zodiac.love.title': 'Amore e Relazioni',
-  'zodiac.career.title': 'Carriera e Lavoro',
+  'zodiac.personality.title': 'Profilo della personalità',
+  'zodiac.love.title': 'Amore e relazioni',
+  'zodiac.career.title': 'Carriera e lavoro',
   'zodiac.compatibility.title': 'Compatibilità',
-  'zodiac.strengths': 'Punti di Forza',
+  'zodiac.strengths': 'Punti di forza',
   'zodiac.challenges': 'Sfide',
-  'zodiac.compatibility.best': 'Partner Migliori',
-  'zodiac.compatibility.good': 'Buone Connessioni',
+  'zodiac.compatibility.best': 'Partner più affini',
+  'zodiac.compatibility.good': 'Buone affinità',
   'zodiac.compatibility.challenging': 'Impegnativi',
 
   // Premium Compatibility Analysis
-  'zodiac.compatibility.premium.title': 'Analisi di Compatibilità Dettagliata',
+  'zodiac.compatibility.premium.title': 'Analisi di compatibilità dettagliata',
   'zodiac.compatibility.premium.description':
     'Scopri le dinamiche più profonde delle tue relazioni con la nostra analisi astrologica completa.',
   'zodiac.compatibility.premium.unlock':
-    'Sblocca Premium per tutti gli insight di compatibilità',
+    'Sblocca Premium per tutti gli approfondimenti sulla compatibilità',
   'zodiac.compatibility.premium.feature1':
     'Punteggi dettagliati per amore, comunicazione, fiducia e valori',
   'zodiac.compatibility.premium.feature2':
-    'Consigli di relazione personalizzati per ogni combinazione',
+    'Consigli personalizzati per la coppia, per ogni combinazione',
   'zodiac.compatibility.premium.feature3':
-    'Analisi completa di tutti gli 11 segni zodiacali',
-  'zodiac.compatibility.score.love': 'Amore e Romanticismo',
+    'Analisi completa con tutti gli altri 11 segni zodiacali',
+  'zodiac.compatibility.score.love': 'Amore e romanticismo',
   'zodiac.compatibility.score.communication': 'Comunicazione',
-  'zodiac.compatibility.score.trust': 'Fiducia e Lealtà',
-  'zodiac.compatibility.score.values': 'Valori Condivisi',
-  'zodiac.compatibility.relationshipTip': 'Consiglio Relazionale',
-  'zodiac.compatibility.dynamics.harmonious': 'Connessione Armoniosa',
-  'zodiac.compatibility.dynamics.creative_tension': 'Tensione Creativa',
-  'zodiac.compatibility.dynamics.challenging': 'Dinamica Impegnativa',
-  'zodiac.compatibility.dynamics.transformative': 'Energia Trasformativa',
+  'zodiac.compatibility.score.trust': 'Fiducia e lealtà',
+  'zodiac.compatibility.score.values': 'Valori condivisi',
+  'zodiac.compatibility.relationshipTip': 'Consiglio per la coppia',
+  'zodiac.compatibility.dynamics.harmonious': 'Connessione armoniosa',
+  'zodiac.compatibility.dynamics.creative_tension': 'Tensione creativa',
+  'zodiac.compatibility.dynamics.challenging': 'Dinamica impegnativa',
+  'zodiac.compatibility.dynamics.transformative': 'Energia trasformativa',
 
   // Compatibility Tips (Sign Pairs)
   'zodiac.compatibility.tips.aries_leo':
-    'Due segni di fuoco che brillano insieme! Datevi spazio per brillare e celebrate le vostre forze individuali.',
+    'Due segni di fuoco che brillano insieme! Lasciatevi spazio a vicenda e celebrate i vostri punti di forza individuali.',
   'zodiac.compatibility.tips.aries_sagittarius':
     "L'avventura chiama! Mantenete la relazione viva con viaggi spontanei e nuove esperienze.",
   'zodiac.compatibility.tips.taurus_virgo':
@@ -5871,21 +5871,21 @@ export const it = {
   'zodiac.compatibility.tips.taurus_capricorn':
     'Una squadra da sogno per obiettivi a lungo termine. Fissate traguardi condivisi e celebrate ogni successo.',
   'zodiac.compatibility.tips.gemini_libra':
-    'La comunicazione è la vostra chiave. Fate conversazioni profonde ed esplorate nuove idee insieme.',
+    'La comunicazione è la vostra chiave. Concedetevi conversazioni profonde ed esplorate insieme nuove idee.',
   'zodiac.compatibility.tips.gemini_aquarius':
-    'Anime gemelle intellettuali. Datevi spazio per interessi individuali.',
+    'Anime gemelle sul piano intellettuale. Lasciatevi spazio per gli interessi individuali.',
   'zodiac.compatibility.tips.cancer_scorpio':
     'Un legame emotivo profondo. Confidatevi a vicenda le vostre vulnerabilità.',
   'zodiac.compatibility.tips.cancer_pisces':
-    'Anime gemelle a livello emotivo. Create rituali condivisi per la connessione emotiva.',
+    'Anime gemelle sul piano emotivo. Create rituali condivisi per coltivare il vostro legame.',
   'zodiac.compatibility.tips.leo_sagittarius':
-    "Il fuoco incontra il fuoco! Sostenete i sogni dell'altro e siate i più grandi fan l'uno dell'altro.",
+    "Fuoco incontra fuoco! Sostenete i rispettivi sogni e siate i più grandi fan l'uno dell'altro.",
   'zodiac.compatibility.tips.virgo_capricorn':
-    "La perfezione incontra l'ambizione. Usate la vostra etica del lavoro condivisa per grandi progetti.",
+    "La perfezione incontra l'ambizione. Sfruttate la vostra comune etica del lavoro per grandi progetti.",
   'zodiac.compatibility.tips.libra_aquarius':
     'Giustizia e innovazione unite. Impegnatevi insieme per cause sociali.',
   'zodiac.compatibility.tips.scorpio_pisces':
-    'La profondità mistica vi connette. Condividete le vostre esperienze spirituali e i vostri sogni.',
+    'Una profondità mistica vi unisce. Condividete le vostre esperienze spirituali e i vostri sogni.',
   'ruler.mars': 'Marte',
   'ruler.venus': 'Venere',
   'ruler.mercury': 'Mercurio',
@@ -5898,20 +5898,20 @@ export const it = {
   'ruler.pluto': 'Plutone',
   'zodiac.profile.aries.summary': 'Il coraggioso pioniere dello zodiaco',
   'zodiac.profile.aries.personality':
-    'Gli Ariete sono leader nati con uno spirito pionieristico incrollabile. La loro energia è contagiosa.',
+    "Chi è nato sotto l'Ariete ha la stoffa del leader e uno spirito pionieristico incrollabile. La sua energia è contagiosa.",
   'zodiac.profile.aries.strengths':
     'Coraggioso, deciso, sicuro, entusiasta, onesto, ottimista, indipendente',
   'zodiac.profile.aries.challenges':
-    'Impaziente, impulsivo, a volte egoista, può perdere la pazienza rapidamente',
+    'Impaziente, impulsivo, a volte egoista, perde facilmente le staffe',
   'zodiac.profile.aries.love':
-    "Nelle relazioni, l'Ariete è appassionato e leale. Hanno bisogno di un partner che rispetti la loro indipendenza.",
+    "Nelle relazioni l'Ariete è appassionato e leale. Ha bisogno di un partner che rispetti la sua indipendenza.",
   'zodiac.profile.aries.career':
     "L'Ariete eccelle in posizioni di leadership e professioni creative.",
   'zodiac.profile.aries.compatibility':
-    "L'Ariete armonizza meglio con altri segni di fuoco (Leone, Sagittario).",
-  'zodiac.profile.taurus.summary': "L'intenditore costante dello zodiaco",
+    "L'Ariete va più d'accordo con gli altri segni di fuoco (Leone, Sagittario).",
+  'zodiac.profile.taurus.summary': "Il buongustaio costante dello zodiaco",
   'zodiac.profile.taurus.personality':
-    'Il Toro è la roccia nella tempesta dello zodiaco. La loro costanza li rende partner preziosi.',
+    'Il Toro è la roccia nella tempesta dello zodiaco. La sua costanza lo rende un partner prezioso.',
   'zodiac.profile.taurus.strengths':
     'Affidabile, paziente, pratico, devoto, responsabile, leale, sensuale',
   'zodiac.profile.taurus.challenges':
@@ -5921,7 +5921,7 @@ export const it = {
   'zodiac.profile.taurus.career':
     'Il Toro prospera in professioni che richiedono costanza e abilità pratiche.',
   'zodiac.profile.taurus.compatibility':
-    'Il Toro trova partner comprensivi in altri segni di terra (Vergine, Capricorno).',
+    'Il Toro trova partner affini negli altri segni di terra (Vergine, Capricorno).',
   'zodiac.profile.gemini.summary': 'Il comunicatore versatile dello zodiaco',
   'zodiac.profile.gemini.personality':
     'I Gemelli sono le farfalle dello zodiaco – leggeri, versatili e sempre in movimento.',
@@ -5930,39 +5930,39 @@ export const it = {
   'zodiac.profile.gemini.challenges':
     'Incostante, superficiale, nervoso, indeciso',
   'zodiac.profile.gemini.love':
-    'I Gemelli hanno bisogno principalmente di connessione mentale nelle relazioni.',
+    "Nelle relazioni i Gemelli hanno bisogno soprattutto di un'intesa mentale.",
   'zodiac.profile.gemini.career':
     'I Gemelli brillano in professioni comunicative: giornalismo, marketing, insegnamento.',
   'zodiac.profile.gemini.compatibility':
-    "I Gemelli si trovano meglio con altri segni d'aria (Bilancia, Acquario).",
+    "I Gemelli vanno più d'accordo con gli altri segni d'aria (Bilancia, Acquario).",
   'zodiac.profile.cancer.summary': 'Il protettore premuroso dello zodiaco',
   'zodiac.profile.cancer.personality':
-    'I Cancro sono i guardiani della casa e della famiglia. La loro intelligenza emotiva è notevole.',
+    'I nati del Cancro sono i custodi della casa e della famiglia. La loro intelligenza emotiva è notevole.',
   'zodiac.profile.cancer.strengths':
     'Premuroso, intuitivo, leale, protettivo, empatico, tenace, fantasioso',
   'zodiac.profile.cancer.challenges':
     'Lunatico, ipersensibile, a volte possessivo, rancoroso',
   'zodiac.profile.cancer.love':
-    'Il Cancro cerca legami emotivi profondi. Sono partner devoti.',
+    'Il Cancro cerca legami emotivi profondi ed è un partner devoto.',
   'zodiac.profile.cancer.career':
-    'Il Cancro prospera in professioni di cura: infermieristica, educazione, ospitalità.',
+    'Il Cancro si realizza nelle professioni di cura: infermieristica, educazione, ospitalità.',
   'zodiac.profile.cancer.compatibility':
-    "Il Cancro trova comprensione profonda nei segni d'acqua (Scorpione, Pesci).",
+    "Il Cancro trova una profonda comprensione negli altri segni d'acqua (Scorpione, Pesci).",
   'zodiac.profile.leo.summary': 'Il re radioso dello zodiaco',
   'zodiac.profile.leo.personality':
-    'I Leone sono i re del sole dello zodiaco – carismatici, generosi e pieni di gioia di vivere.',
+    'I nati del Leone sono i re solari dello zodiaco: carismatici, generosi e pieni di gioia di vivere.',
   'zodiac.profile.leo.strengths':
     'Carismatico, generoso, creativo, leader, leale, ottimista, caloroso',
   'zodiac.profile.leo.challenges':
     'Vanitoso, dominante, drammatico, ha bisogno di molta attenzione',
   'zodiac.profile.leo.love':
-    'Il Leone ama essere innamorato. Sono romantici, generosi e appassionati.',
-  'zodiac.profile.leo.career': 'I Leone sono leader e artisti nati.',
+    'Il Leone ama essere innamorato: è romantico, generoso e appassionato.',
+  'zodiac.profile.leo.career': 'Il Leone è un leader e un artista nato.',
   'zodiac.profile.leo.compatibility':
-    'Il Leone armonizza con altri segni di fuoco (Ariete, Sagittario) e aria (Gemelli, Bilancia).',
+    "Il Leone va d'accordo con gli altri segni di fuoco (Ariete, Sagittario) e con quelli d'aria (Gemelli, Bilancia).",
   'zodiac.profile.virgo.summary': 'Il perfezionista analitico dello zodiaco',
   'zodiac.profile.virgo.personality':
-    'La Vergine è maestra dei dettagli. La loro mente analitica scopre errori che altri non vedono.',
+    'La Vergine è maestra dei dettagli: la sua mente analitica scopre errori che gli altri non vedono.',
   'zodiac.profile.virgo.strengths':
     'Analitico, diligente, pratico, affidabile, modesto, disponibile, organizzato',
   'zodiac.profile.virgo.challenges':
@@ -5972,29 +5972,29 @@ export const it = {
   'zodiac.profile.virgo.career':
     'La Vergine brilla in professioni che richiedono precisione: medicina, ricerca, contabilità.',
   'zodiac.profile.virgo.compatibility':
-    'La Vergine si trova bene con segni di terra (Toro, Capricorno) e acqua (Cancro, Scorpione).',
+    "La Vergine va d'accordo con i segni di terra (Toro, Capricorno) e d'acqua (Cancro, Scorpione).",
   'zodiac.profile.libra.summary': 'Il diplomatico armonioso dello zodiaco',
   'zodiac.profile.libra.personality':
-    'La Bilancia sono i pacificatori dello zodiaco. Il loro senso di armonia è straordinario.',
+    "I nati della Bilancia sono i pacificatori dello zodiaco. Il loro senso dell'armonia è straordinario.",
   'zodiac.profile.libra.strengths':
     'Diplomatico, giusto, socievole, affascinante, idealista, pacifico, cooperativo',
   'zodiac.profile.libra.challenges':
     'Indeciso, evita i conflitti, può essere superficiale',
   'zodiac.profile.libra.love':
-    'La Bilancia sono romantici nati. La partnership è un bisogno fondamentale.',
+    'La Bilancia è romantica per natura: la vita di coppia è per lei un bisogno fondamentale.',
   'zodiac.profile.libra.career':
     'La Bilancia brilla in professioni che richiedono estetica, diplomazia o giustizia.',
   'zodiac.profile.libra.compatibility':
-    "La Bilancia armonizza con segni d'aria (Gemelli, Acquario) e fuoco (Leone, Sagittario).",
+    "La Bilancia va d'accordo con i segni d'aria (Gemelli, Acquario) e di fuoco (Leone, Sagittario).",
   'zodiac.profile.scorpio.summary': 'Il mistico intenso dello zodiaco',
   'zodiac.profile.scorpio.personality':
-    'Lo Scorpione sono gli esseri più intensi dello zodiaco. La loro profondità è incomparabile.',
+    'I nati dello Scorpione sono le persone più intense dello zodiaco. La loro profondità non ha eguali.',
   'zodiac.profile.scorpio.strengths':
-    'Determinato, coraggioso, leale, intraprendente, intuitivo, appassionato, focalizzato',
+    'Determinato, coraggioso, leale, intraprendente, intuitivo, appassionato, concentrato',
   'zodiac.profile.scorpio.challenges':
-    'Geloso, rancoroso, controllante, diffidente',
+    'Geloso, rancoroso, dominante, diffidente',
   'zodiac.profile.scorpio.love':
-    "Per lo Scorpione, l'amore è questione di vita o morte. Amano completamente.",
+    "Per lo Scorpione l'amore è una questione di vita o di morte: ama in modo totale.",
   'zodiac.profile.scorpio.career':
     'Lo Scorpione prospera in professioni che richiedono profondità: psicologia, ricerca, finanza.',
   'zodiac.profile.scorpio.compatibility':
@@ -6002,9 +6002,9 @@ export const it = {
   'zodiac.profile.sagittarius.summary':
     "L'avventuriero ottimista dello zodiaco",
   'zodiac.profile.sagittarius.personality':
-    'Il Sagittario sono gli eterni ottimisti dello zodiaco. Il loro entusiasmo è contagioso.',
+    'I nati del Sagittario sono gli eterni ottimisti dello zodiaco. Il loro entusiasmo è contagioso.',
   'zodiac.profile.sagittarius.strengths':
-    'Ottimista, amante della libertà, filosofico, generoso, umoristico, onesto',
+    'Ottimista, amante della libertà, filosofico, generoso, spiritoso, onesto',
   'zodiac.profile.sagittarius.challenges':
     'Senza tatto, impaziente, promette più di quanto mantiene',
   'zodiac.profile.sagittarius.love':
@@ -6012,24 +6012,24 @@ export const it = {
   'zodiac.profile.sagittarius.career':
     'Il Sagittario brilla in professioni che coinvolgono viaggi, insegnamento o editoria.',
   'zodiac.profile.sagittarius.compatibility':
-    'Il Sagittario armonizza con segni di fuoco (Ariete, Leone) e aria (Bilancia, Acquario).',
+    "Il Sagittario va d'accordo con i segni di fuoco (Ariete, Leone) e d'aria (Bilancia, Acquario).",
   'zodiac.profile.capricorn.summary': 'Lo stratega ambizioso dello zodiaco',
   'zodiac.profile.capricorn.personality':
-    'Il Capricorno sono gli scalatori dello zodiaco – pazienti, persistenti e orientati agli obiettivi.',
+    'I nati del Capricorno sono gli scalatori dello zodiaco: pazienti, tenaci e concentrati sugli obiettivi.',
   'zodiac.profile.capricorn.strengths':
-    'Disciplinato, responsabile, affidabile, persistente, pratico, ambizioso',
+    'Disciplinato, responsabile, affidabile, tenace, pratico, ambizioso',
   'zodiac.profile.capricorn.challenges':
-    'Pessimista, testardo, consapevole dello status, può sembrare freddo',
+    'Pessimista, testardo, attento allo status, può sembrare freddo',
   'zodiac.profile.capricorn.love':
-    'Il Capricorno prende le relazioni seriamente – cercano partnership a lungo termine.',
-  'zodiac.profile.capricorn.career': 'Il Capricorno sono CEO e manager nati.',
+    'Il Capricorno prende le relazioni sul serio e cerca legami duraturi.',
+  'zodiac.profile.capricorn.career': 'Il Capricorno è un leader e un manager nato.',
   'zodiac.profile.capricorn.compatibility':
-    'Il Capricorno si trova con segni di terra (Toro, Vergine) e acqua (Scorpione, Pesci).',
+    "Il Capricorno si trova bene con i segni di terra (Toro, Vergine) e d'acqua (Scorpione, Pesci).",
   'zodiac.profile.aquarius.summary': 'Il ribelle visionario dello zodiaco',
   'zodiac.profile.aquarius.personality':
-    "L'Acquario sono i visionari dello zodiaco. Pensano anni avanti.",
+    "I nati dell'Acquario sono i visionari dello zodiaco: pensano con anni di anticipo.",
   'zodiac.profile.aquarius.strengths':
-    'Originale, indipendente, umanitario, progressivo, intellettuale, innovativo',
+    'Originale, indipendente, altruista, progressista, intellettuale, innovativo',
   'zodiac.profile.aquarius.challenges':
     'Emotivamente distante, testardo nelle convinzioni, imprevedibile',
   'zodiac.profile.aquarius.love':
@@ -6037,38 +6037,38 @@ export const it = {
   'zodiac.profile.aquarius.career':
     "L'Acquario brilla in campi innovativi: tecnologia, scienza, movimenti sociali.",
   'zodiac.profile.aquarius.compatibility':
-    "L'Acquario armonizza con segni d'aria (Gemelli, Bilancia) e fuoco (Ariete, Sagittario).",
+    "L'Acquario va d'accordo con i segni d'aria (Gemelli, Bilancia) e di fuoco (Ariete, Sagittario).",
   'zodiac.profile.pisces.summary': 'Il sognatore intuitivo dello zodiaco',
   'zodiac.profile.pisces.personality':
     'I Pesci sono i mistici e sognatori dello zodiaco. La loro empatia è straordinaria.',
   'zodiac.profile.pisces.strengths':
     'Compassionevole, artistico, intuitivo, gentile, saggio, romantico, fantasioso',
   'zodiac.profile.pisces.challenges':
-    'Ipersensibile, irrealistico, si sacrifica troppo',
+    'Ipersensibile, poco realista, si sacrifica troppo',
   'zodiac.profile.pisces.love':
-    'I Pesci cercano connessioni di anime gemelle. Amano incondizionatamente.',
+    'I Pesci cercano un legame da anime gemelle. Amano senza condizioni.',
   'zodiac.profile.pisces.career':
     'I Pesci prosperano in professioni creative e di guarigione: arte, musica, terapia.',
   'zodiac.profile.pisces.compatibility':
     "I Pesci trovano comprensione profonda nei segni d'acqua (Cancro, Scorpione).",
   'chineseZodiac.profile': 'Profilo',
-  'chineseZodiac.meta.description': 'Tutto sul segno cinese',
-  'chineseZodiac.premium.title': 'Profilo Premium del Segno Animale',
+  'chineseZodiac.meta.description': 'Tutto sul tuo segno zodiacale cinese',
+  'chineseZodiac.premium.title': 'Profilo Premium del tuo segno animale',
   'chineseZodiac.premium.description':
-    'Ottieni analisi della personalità, anteprime annuali e report di compatibilità.',
+    'Ricevi analisi della personalità, panoramiche annuali e report di compatibilità.',
   'chineseZodiac.premium.feature1':
     'Oroscopo annuale dettagliato per il tuo segno animale',
-  'chineseZodiac.premium.feature2': 'Anteprime energetiche mensili',
-  'chineseZodiac.premium.feature3': 'Analisi di compatibilità personali',
+  'chineseZodiac.premium.feature2': 'Panoramiche energetiche mensili',
+  'chineseZodiac.premium.feature3': 'Analisi di compatibilità personalizzate',
   'chineseZodiac.backToOverview': 'Torna alla panoramica',
   'chineseZodiac.otherSigns': 'Altri segni animali',
-  'chineseZodiac.allSigns': 'Tutti i 12 Segni Animali',
-  'chineseZodiac.currentYear': 'Anno Corrente',
+  'chineseZodiac.allSigns': 'Tutti i 12 segni animali',
+  'chineseZodiac.currentYear': 'Anno in corso',
   'chineseZodiac.yearOf': 'Anno del/della',
-  'chineseZodiac.viewProfile': 'Vedi Profilo',
+  'chineseZodiac.viewProfile': 'Vedi profilo',
   'chineseZodiac.yin': 'Yin',
   'chineseZodiac.yang': 'Yang',
-  'chineseZodiac.calculator.title': 'Calcola il Tuo Segno Zodiacale Cinese',
+  'chineseZodiac.calculator.title': 'Calcola il tuo segno zodiacale cinese',
   'chineseZodiac.calculator.description':
     'Inserisci il tuo anno di nascita per scoprire il tuo segno animale.',
   'chineseZodiac.calculator.placeholder': 'Anno di nascita (es. 1990)',
@@ -6076,12 +6076,12 @@ export const it = {
   'chineseZodiac.years.title': 'Anni del/della',
   'chineseZodiac.personality.title': 'Personalità',
   'chineseZodiac.lucky.title': 'Portafortuna',
-  'chineseZodiac.lucky.numbers': 'Numeri Fortunati',
-  'chineseZodiac.lucky.colors': 'Colori Fortunati',
+  'chineseZodiac.lucky.numbers': 'Numeri fortunati',
+  'chineseZodiac.lucky.colors': 'Colori fortunati',
   'chineseZodiac.compatibility.title': 'Compatibilità',
-  'chineseZodiac.compatibility.best': 'Partner Migliori',
-  'chineseZodiac.compatibility.challenging': 'Partner Impegnativi',
-  'chineseZodiac.compatibility.dynamics.soulmates': 'Anime Gemelle',
+  'chineseZodiac.compatibility.best': 'Partner ideali',
+  'chineseZodiac.compatibility.challenging': 'Partner più difficili',
+  'chineseZodiac.compatibility.dynamics.soulmates': 'Anime gemelle',
   'chineseZodiac.compatibility.dynamics.harmonious': 'Armonioso',
   'chineseZodiac.compatibility.dynamics.neutral': 'Neutrale',
   'chineseZodiac.compatibility.dynamics.challenging': 'Impegnativo',
@@ -6091,59 +6091,59 @@ export const it = {
   'chineseZodiac.compatibility.score.business': 'Affari',
   'chineseZodiac.compatibility.score.communication': 'Comunicazione',
   'chineseZodiac.compatibility.trineBonus':
-    'Appartenete allo stesso gruppo di triade – armonia naturale!',
-  'chineseZodiac.compatibility.premium.title': 'Analisi Compatibilità Premium',
+    'Appartenete alla stessa triade: armonia naturale!',
+  'chineseZodiac.compatibility.premium.title': 'Analisi di compatibilità Premium',
   'chineseZodiac.compatibility.premium.description':
-    "Scopri punteggi dettagliati per tutti gli 11 animali dello zodiaco basati sull'astrologia cinese tradizionale.",
-  'chineseZodiac.compatibility.premium.unlock': 'Sblocca Analisi Dettagliata',
+    "Scopri i punteggi dettagliati con tutti gli altri 11 animali, basati sull'astrologia cinese tradizionale.",
+  'chineseZodiac.compatibility.premium.unlock': "Sblocca l'analisi dettagliata",
   'chineseZodiac.compatibility.premium.feature1':
     'Punteggi per amore, amicizia e affari',
   'chineseZodiac.compatibility.premium.feature2':
-    'Compatibilità dei gruppi di triade spiegata',
+    'Le triadi di compatibilità spiegate',
   'chineseZodiac.compatibility.premium.feature3':
-    'Tutte le 11 analisi dei partner',
+    'Analisi con tutti gli 11 segni partner',
 
   // Chinese Zodiac Comparison Page
-  'chineseComparison.title': 'Confronta Segni Zodiacali Cinesi',
+  'chineseComparison.title': 'Confronta i segni zodiacali cinesi',
   'chineseComparison.subtitle':
     "Scopri la compatibilità secondo l'astrologia tradizionale cinese.",
   'chineseComparison.meta.description':
-    "Confronta due segni dello zodiaco cinese e scopri la compatibilità basata sull'astrologia tradizionale.",
+    "Confronta due segni dello zodiaco cinese e scopri la vostra compatibilità secondo l'astrologia cinese tradizionale. Gratis e senza registrazione.",
   'chineseComparison.selectSign': 'Seleziona segno',
-  'chineseComparison.firstSign': 'Primo Animale',
-  'chineseComparison.secondSign': 'Secondo Animale',
-  'chineseComparison.overallCompatibility': 'Compatibilità Complessiva',
-  'chineseComparison.detailedAnalysis': 'Analisi Dettagliata',
+  'chineseComparison.firstSign': 'Primo animale',
+  'chineseComparison.secondSign': 'Secondo animale',
+  'chineseComparison.overallCompatibility': 'Compatibilità complessiva',
+  'chineseComparison.detailedAnalysis': 'Analisi dettagliata',
   'chineseComparison.element': 'Elemento',
   'chineseComparison.yinYang': 'Yin/Yang',
-  'chineseComparison.luckyNumbers': 'Numeri Fortunati',
-  'chineseComparison.trineBonus': 'Bonus Gruppo di Triade',
-  'chineseComparison.tabs.selectSigns': 'Seleziona Segni',
-  'chineseComparison.tabs.birthYearQuiz': 'Quiz Anno di Nascita',
+  'chineseComparison.luckyNumbers': 'Numeri fortunati',
+  'chineseComparison.trineBonus': 'Bonus triade',
+  'chineseComparison.tabs.selectSigns': 'Scegli i segni',
+  'chineseComparison.tabs.birthYearQuiz': 'Quiz per anno di nascita',
   'chineseComparison.emptyState':
     'Seleziona due segni zodiacali o usa il quiz per calcolare la compatibilità.',
-  'chineseComparison.premium.unlock': 'Scopri di Più',
+  'chineseComparison.premium.unlock': 'Scopri di più',
   'chineseComparison.premium.description':
-    'Ottieni consigli dettagliati e analisi approfondite con Premium.',
+    'Ricevi consigli dettagliati e analisi approfondite con Premium.',
   'chineseComparison.premium.cta': 'Scopri Premium',
 
   // Chinese Partner Quiz
-  'chineseQuiz.title': 'Quiz Compatibilità Partner',
+  'chineseQuiz.title': 'Quiz di compatibilità di coppia',
   'chineseQuiz.subtitle':
     "Scopri quanto siete compatibili secondo l'oroscopo cinese.",
   'chineseQuiz.intro':
-    'Inserisci gli anni di nascita tuoi e del tuo partner per scoprire la vostra connessione cosmica.',
-  'chineseQuiz.startButton': 'Inizia Quiz',
+    'Inserisci il tuo anno di nascita e quello del tuo partner per scoprire la vostra connessione cosmica.',
+  'chineseQuiz.startButton': 'Inizia il quiz',
   'chineseQuiz.person1.title': 'Persona 1',
   'chineseQuiz.person2.title': 'Persona 2',
   'chineseQuiz.nameLabel': 'Nome (opzionale)',
   'chineseQuiz.namePlaceholder': 'es. Anna',
-  'chineseQuiz.birthYearLabel': 'Anno di Nascita',
+  'chineseQuiz.birthYearLabel': 'Anno di nascita',
   'chineseQuiz.birthYearPlaceholder': 'es. 1990',
   'chineseQuiz.birthYearHint':
     'Il tuo anno di nascita determina il tuo segno zodiacale cinese',
-  'chineseQuiz.calculateButton': 'Calcola Compatibilità',
-  'chineseQuiz.showResultsButton': 'Mostra Analisi Dettagliata',
+  'chineseQuiz.calculateButton': 'Calcola la compatibilità',
+  'chineseQuiz.showResultsButton': "Mostra l'analisi dettagliata",
   'chineseQuiz.restartButton': 'Ricomincia',
 
   // Chinese Element translations
@@ -6184,29 +6184,29 @@ export const it = {
   'chineseZodiac.dog': 'Cane',
   'chineseZodiac.pig': 'Maiale',
   'chineseZodiac.profile.rat.personality':
-    'I Topi sono acuti, intraprendenti e versatili. Sono ottimisti, energici e naturalmente simpatici. Con la loro mente veloce e adattabilità, gestiscono ogni situazione con facilità.',
+    'I Topi sono acuti, intraprendenti e versatili. Sono ottimisti, energici e simpatici per natura. Grazie alla mente rapida e alla capacità di adattamento, affrontano ogni situazione con facilità.',
   'chineseZodiac.profile.ox.personality':
-    'I Buoi sono diligenti, affidabili e metodici. Si caratterizzano per forza, onestà e costanza. Con la loro natura paziente, raggiungono i loro obiettivi attraverso il duro lavoro.',
+    'I Buoi sono diligenti, affidabili e metodici. Si distinguono per forza, onestà e costanza. Pazienti per natura, raggiungono i loro obiettivi con il duro lavoro.',
   'chineseZodiac.profile.tiger.personality':
-    'Le Tigri sono coraggiose, sicure e competitive. Amano le sfide e le avventure. Con autorità naturale e carisma, ispirano gli altri.',
+    'Le Tigri sono coraggiose, sicure di sé e competitive. Amano le sfide e le avventure. Con la loro autorità naturale e il loro carisma, ispirano gli altri.',
   'chineseZodiac.profile.rabbit.personality':
     "I Conigli sono gentili, eleganti e compassionevoli. Hanno un fine senso della bellezza e dell'armonia. Con la loro natura diplomatica, evitano abilmente i conflitti.",
   'chineseZodiac.profile.dragon.personality':
-    'I Draghi sono energici, carismatici e benedetti dalla fortuna. Si sforzano per il successo e la perfezione in tutto ciò che fanno.',
+    'I Draghi sono energici, carismatici e baciati dalla fortuna. Puntano al successo e alla perfezione in tutto ciò che fanno.',
   'chineseZodiac.profile.snake.personality':
-    'I Serpenti sono saggi, intuitivi e misteriosi. Hanno menti analitiche e percezione profonda. Con la loro eleganza e fascino, affascinano gli altri.',
+    'I Serpenti sono saggi, intuitivi e misteriosi. Hanno una mente analitica e una percezione profonda. Con la loro eleganza e il loro fascino, conquistano gli altri.',
   'chineseZodiac.profile.horse.personality':
     'I Cavalli sono energici, indipendenti e avventurosi. Amano la libertà e il movimento in tutti gli ambiti della vita.',
   'chineseZodiac.profile.goat.personality':
     'Le Capre sono creative, gentili ed empatiche. Hanno una forte vena artistica e amano la bellezza.',
   'chineseZodiac.profile.monkey.personality':
-    'Le Scimmie sono intelligenti, curiose e inventive. Hanno menti acute e risolvono i problemi in modo giocoso.',
+    'Le Scimmie sono intelligenti, curiose e inventive. Hanno una mente acuta e risolvono i problemi con leggerezza.',
   'chineseZodiac.profile.rooster.personality':
-    "I Galli sono onesti, sicuri e laboriosi. Apprezzano la puntualità e l'organizzazione.",
+    "I Galli sono onesti, sicuri di sé e laboriosi. Apprezzano la puntualità e l'organizzazione.",
   'chineseZodiac.profile.dog.personality':
     'I Cani sono leali, onesti e protettivi. Hanno un forte senso della giustizia e difendono le loro convinzioni.',
   'chineseZodiac.profile.pig.personality':
-    'I Maiali sono generosi, compassionevoli e tolleranti. Godono della vita e amano condividere con gli altri.',
+    'I Maiali sono generosi, compassionevoli e tolleranti. Si godono la vita e amano condividere con gli altri.',
   'element.fire': 'Fuoco',
   'element.earth': 'Terra',
   'element.air': 'Aria',
@@ -6215,95 +6215,95 @@ export const it = {
   'quality.fixed': 'Fisso',
   'quality.mutable': 'Mutabile',
   // Moon Sign Compatibility
-  'moonCompatibility.title': 'Compatibilità dei Segni Lunari',
+  'moonCompatibility.title': 'Compatibilità dei segni lunari',
   'moonCompatibility.subtitle':
     "La vostra connessione emotiva a livello dell'anima",
   'moonCompatibility.needBothMoons':
     "Abbiamo bisogno degli orari di nascita di entrambi per l'analisi del segno lunare.",
   'moonCompatibility.birthTimeHint':
     'Inserisci gli orari di nascita sopra per calcolare i segni lunari.',
-  'moonCompatibility.overallScore': 'Compatibilità Emotiva',
-  'moonCompatibility.detailedScores': 'Analisi Dettagliata del Segno Lunare',
-  'moonCompatibility.score.emotional': 'Risonanza Emotiva',
-  'moonCompatibility.score.intuition': 'Connessione Intuitiva',
-  'moonCompatibility.score.comfort': 'Comfort e Fiducia',
+  'moonCompatibility.overallScore': 'Compatibilità emotiva',
+  'moonCompatibility.detailedScores': 'Analisi dettagliata dei segni lunari',
+  'moonCompatibility.score.emotional': 'Risonanza emotiva',
+  'moonCompatibility.score.intuition': 'Connessione intuitiva',
+  'moonCompatibility.score.comfort': 'Comfort e fiducia',
   'moonCompatibility.approximateWarning':
     "Senza l'ora esatta di nascita, i segni lunari possono solo essere stimati. L'analisi potrebbe essere imprecisa.",
   'moonCompatibility.boundaryWarning':
-    'Uno o entrambi i segni lunari sono vicini a un confine di segno. I segni lunari effettivi potrebbero differire.',
-  'moonCompatibility.dynamics.harmonious': "Connessione Armoniosa dell'Anima",
-  'moonCompatibility.dynamics.creativeTension': 'Tensione Emotiva Creativa',
-  'moonCompatibility.dynamics.challenging': 'Dinamica Emotiva Sfidante',
-  'moonCompatibility.dynamics.transformative': 'Profondità Trasformativa',
-  'moonCompatibility.dynamics.neutral': 'Connessione Equilibrata',
-  'moonCompatibility.emotionalInsight': 'Intuizione Emotiva',
+    'Uno o entrambi i segni lunari sono vicini al passaggio tra due segni. I segni lunari effettivi potrebbero essere diversi.',
+  'moonCompatibility.dynamics.harmonious': 'Armonia profonda tra le anime',
+  'moonCompatibility.dynamics.creativeTension': 'Tensione emotiva creativa',
+  'moonCompatibility.dynamics.challenging': 'Dinamica emotiva impegnativa',
+  'moonCompatibility.dynamics.transformative': 'Profondità trasformativa',
+  'moonCompatibility.dynamics.neutral': 'Connessione equilibrata',
+  'moonCompatibility.emotionalInsight': 'Intuizione emotiva',
   'moonCompatibility.insight.harmonious':
-    "I vostri segni lunari si armonizzano meravigliosamente. Capite intuitivamente i bisogni emotivi dell'altro e vi sentite al sicuro e compresi nella presenza dell'altro.",
+    "I vostri segni lunari si armonizzano meravigliosamente. Capite d'istinto i bisogni emotivi l'uno dell'altro e insieme vi sentite al sicuro e compresi.",
   'moonCompatibility.insight.creative_tension':
-    "C'è tensione creativa tra i vostri segni lunari. Questa dinamica può portare a una profonda crescita emotiva ma richiede comunicazione consapevole sui sentimenti.",
+    "C'è tensione creativa tra i vostri segni lunari. Questa dinamica può portare a una profonda crescita emotiva, ma richiede di parlare dei sentimenti con consapevolezza.",
   'moonCompatibility.insight.challenging':
     'I vostri segni lunari presentano sfide emotive. Con pazienza e comprensione, potete usare queste differenze come opportunità di crescita personale.',
   'moonCompatibility.insight.transformative':
-    'La vostra connessione lunare ha potenziale trasformativo. Può consentire una profonda guarigione emotiva e crescita quando siete pronti ad abbracciare questa profondità.',
+    'La vostra connessione lunare ha potenziale trasformativo. Può favorire una profonda guarigione e crescita emotiva, se siete pronti ad accogliere questa profondità.',
   'moonCompatibility.elementInfluence.fire':
     'Emozioni appassionate e spontanee',
   'moonCompatibility.elementInfluence.earth': 'Sentimenti stabili e pratici',
   'moonCompatibility.elementInfluence.air':
     'Sentimenti comunicativi e intellettuali',
   'moonCompatibility.elementInfluence.water': 'Emozioni profonde e intuitive',
-  'moonCompatibility.premium.unlock': 'Analisi Premium del Segno Lunare',
+  'moonCompatibility.premium.unlock': 'Analisi Premium dei segni lunari',
   'moonCompatibility.premium.feature1': 'Punteggi emotivi dettagliati',
   'moonCompatibility.premium.feature2':
     'Analisi dei sentimenti basata sugli elementi',
-  'moonCompatibility.premium.feature3': 'Consigli relazionali personali',
+  'moonCompatibility.premium.feature3': 'Consigli personalizzati per la coppia',
 
   // Combined East-West Compatibility
   'combinedCompatibility.meta.title':
-    'Analisi di Compatibilità Est-Ovest | Astrologia Occidentale e Cinese',
+    'Compatibilità di coppia: oroscopo occidentale e cinese',
   'combinedCompatibility.meta.description':
-    'Analisi di compatibilità unificata combinando segni solari, lunari e zodiaco cinese.',
-  'combinedCompatibility.pageTitle': 'Analisi di Compatibilità Est-Ovest',
+    "Scopri la compatibilità di coppia unendo segno solare, segno lunare e zodiaco cinese: un'analisi gratuita tra astrologia occidentale e cinese.",
+  'combinedCompatibility.pageTitle': 'Analisi di compatibilità Est-Ovest',
   'combinedCompatibility.pageDescription':
     "Scopri la connessione profonda tra te e il tuo partner attraverso la sintesi dell'astrologia occidentale e cinese.",
-  'combinedCompatibility.title': 'Analisi di Coppia Est-Ovest',
+  'combinedCompatibility.title': 'Analisi di coppia Est-Ovest',
   'combinedCompatibility.subtitle':
     "L'astrologia occidentale incontra l'oroscopo cinese",
   'combinedCompatibility.intro':
-    'Scopri la connessione cosmica completa tra due persone – attraverso la sintesi dei segni solari, lunari e dello zodiaco cinese.',
-  'combinedCompatibility.sunSign': 'Segno Solare',
-  'combinedCompatibility.moonSign': 'Segno Lunare',
-  'combinedCompatibility.chineseSign': 'Segno Cinese',
-  'combinedCompatibility.startQuiz': 'Inizia Analisi',
-  'combinedCompatibility.person1': 'Prima Persona',
-  'combinedCompatibility.person2': 'Seconda Persona',
+    'Scopri la connessione cosmica completa tra due persone, unendo segni solari, segni lunari e zodiaco cinese.',
+  'combinedCompatibility.sunSign': 'Segno solare',
+  'combinedCompatibility.moonSign': 'Segno lunare',
+  'combinedCompatibility.chineseSign': 'Segno cinese',
+  'combinedCompatibility.startQuiz': "Inizia l'analisi",
+  'combinedCompatibility.person1': 'Prima persona',
+  'combinedCompatibility.person2': 'Seconda persona',
   'combinedCompatibility.nameLabel': 'Nome (opzionale)',
   'combinedCompatibility.namePlaceholder': 'es. Anna',
-  'combinedCompatibility.birthDateLabel': 'Data di Nascita',
-  'combinedCompatibility.birthTimeLabel': 'Ora di Nascita',
+  'combinedCompatibility.birthDateLabel': 'Data di nascita',
+  'combinedCompatibility.birthTimeLabel': 'Ora di nascita',
   'combinedCompatibility.birthTimeHint':
     "Con l'ora di nascita, il calcolo del segno lunare è più preciso.",
-  'combinedCompatibility.calculate': 'Calcola Compatibilità',
-  'combinedCompatibility.overallScore': 'Compatibilità Complessiva',
+  'combinedCompatibility.calculate': 'Calcola la compatibilità',
+  'combinedCompatibility.overallScore': 'Compatibilità complessiva',
   'combinedCompatibility.tab.combined': 'Panoramica',
   'combinedCompatibility.tab.western': 'Occidentale',
   'combinedCompatibility.tab.chinese': 'Cinese',
-  'combinedCompatibility.westernSun': 'Segni Solari Occidentali',
-  'combinedCompatibility.moonSigns': 'Armonia dei Segni Lunari',
-  'combinedCompatibility.chineseZodiac': 'Zodiaco Cinese',
+  'combinedCompatibility.westernSun': 'Segni solari occidentali',
+  'combinedCompatibility.moonSigns': 'Armonia dei segni lunari',
+  'combinedCompatibility.chineseZodiac': 'Zodiaco cinese',
   'combinedCompatibility.moonApproximate':
-    'Senza ora di nascita esatta, il segno lunare è solo stimato.',
-  'combinedCompatibility.trineBonus': 'Bonus di Armonia Trigonale',
+    "Senza l'ora di nascita esatta, il segno lunare è solo una stima.",
+  'combinedCompatibility.trineBonus': 'Bonus triade armonica',
   'combinedCompatibility.premiumInsights': 'Sintesi Premium',
   'combinedCompatibility.synthesis':
     'La combinazione dei tuoi segni occidentali e cinesi rivela uno schema relazionale unico.',
-  'combinedCompatibility.strengths': 'Punti di Forza',
+  'combinedCompatibility.strengths': 'Punti di forza',
   'combinedCompatibility.challenges': 'Sfide',
   'combinedCompatibility.strength.harmonious':
-    'Armonia naturale in comunicazione e valori',
+    'Armonia naturale nella comunicazione e nei valori',
   'combinedCompatibility.strength.creative_tension':
     'Ispirazione creativa e crescita attraverso le differenze',
   'combinedCompatibility.strength.challenging':
-    'Comprensione profonda attraverso sfide superate',
+    'Comprensione profonda grazie alle sfide superate',
   'combinedCompatibility.strength.transformative':
     'Potere trasformativo per la crescita reciproca',
   'combinedCompatibility.challenge.soulmates':
@@ -6317,19 +6317,19 @@ export const it = {
   'combinedCompatibility.premiumTeaser':
     'Sblocca la sintesi completa con approfondimenti dettagliati e consigli personalizzati.',
   'combinedCompatibility.unlockPremium': 'Sblocca Premium',
-  'combinedCompatibility.newAnalysis': 'Nuova Analisi',
-  'combinedCompatibility.info.western.title': 'Astrologia Occidentale',
+  'combinedCompatibility.newAnalysis': 'Nuova analisi',
+  'combinedCompatibility.info.western.title': 'Astrologia occidentale',
   'combinedCompatibility.info.western.description':
-    'I segni solari rivelano le personalità centrali, i segni lunari mostrano la compatibilità emotiva.',
-  'combinedCompatibility.info.moon.title': 'Armonia del Segno Lunare',
+    'Il segno solare descrive il nucleo della personalità, il segno lunare mostra la compatibilità emotiva.',
+  'combinedCompatibility.info.moon.title': 'Armonia dei segni lunari',
   'combinedCompatibility.info.moon.description':
-    'La posizione lunare alla nascita mostra come rispondi emotivamente.',
-  'combinedCompatibility.info.chinese.title': 'Astrologia Cinese',
+    'La posizione della Luna alla nascita mostra come reagisci a livello emotivo.',
+  'combinedCompatibility.info.chinese.title': 'Astrologia cinese',
   'combinedCompatibility.info.chinese.description':
     "L'anno di nascita determina il tuo segno cinese, rivelando tratti caratteriali profondi.",
-  'combinedCompatibility.exploreMore': 'Esplora Analisi Individuali',
-  'combinedCompatibility.westernComparison': 'Confronto Occidentale',
-  'combinedCompatibility.chineseComparison': 'Confronto Cinese',
+  'combinedCompatibility.exploreMore': 'Esplora le singole analisi',
+  'combinedCompatibility.westernComparison': 'Confronto occidentale',
+  'combinedCompatibility.chineseComparison': 'Confronto cinese',
 
   'common.learnMore': 'Scopri di più',
   'common.back': 'Indietro',
@@ -6341,15 +6341,15 @@ export const it = {
   'common.optional': 'opzionale',
 
   // FreeFlow Zodiac Impulse (12 variants per sign)
-  'freeFlow.reveal.zodiacImpulse.title': 'Il Tuo Impulso Zodiacale',
+  'freeFlow.reveal.zodiacImpulse.title': 'Il tuo impulso zodiacale',
   'freeFlow.reveal.zodiacImpulse.aries': [
     'Come Ariete, questa carta evidenzia il tuo spirito pionieristico. Fidati dei tuoi impulsi e fai il primo passo.',
     'Ariete, questa carta accende il tuo fuoco interiore. Lascia che la passione guidi la tua prossima mossa.',
     'Questa carta parla al tuo coraggio, Ariete. La trasformazione ti aspetta – osa.',
-    'Ariete, questa carta riflette la tua energia appassionata. Lascia che il tuo cuore guidi oggi.',
+    'Ariete, questa carta riflette la tua energia appassionata. Oggi lascia che sia il cuore a guidarti.',
     'La tua creatività arde con questa carta, Ariete. Esprimi ciò che porti dentro.',
     "Questa carta ti invita a fare una pausa, Ariete. Anche il fuoco ha bisogno d'aria per bruciare bene.",
-    'Ariete, questa carta celebra la tua franchezza. Dì la tua verità con chiarezza.',
+    "Ariete, questa carta celebra la tua franchezza. Di' la tua verità con chiarezza.",
     'Il messaggio di questa carta nutre la tua passione, Ariete. Segui ciò che infiamma la tua anima.',
     'Questa carta ti ricorda di riposare, Ariete. Rinnova il tuo fuoco per le battaglie future.',
     'Ariete, questa carta espande la tua visione. Guarda verso nuovi orizzonti senza paura.',
@@ -6357,7 +6357,7 @@ export const it = {
     'Questa carta ti equilibra, Ariete. Trova armonia tra azione e riflessione.',
     // Zeitgenössisch (6)
     'Ariete, questa carta è un promemoria pratico: a volte basta un primo passo deciso per sbloccare tutto.',
-    "Il tuo approccio no-nonsense, Ariete, è un vantaggio. Questa carta ti dice di fidarti del tuo istinto d'azione.",
+    "Il tuo approccio diretto e concreto, Ariete, è un vantaggio. Questa carta ti dice di fidarti del tuo istinto d'azione.",
     'Ariete, niente giri di parole: questa carta ti conferma che sei sulla strada giusta. Continua così.',
     'Nel caos quotidiano, Ariete, la tua energia è il tuo superpotere. Questa carta celebra la tua grinta.',
     'Ariete, le sfide non ti fermano – ti caricano. Questa carta ti spinge a trasformare gli ostacoli in trampolini.',
@@ -6373,27 +6373,27 @@ export const it = {
   'freeFlow.reveal.zodiacImpulse.taurus': [
     'Toro, questa carta parla alla tua costanza. Prenditi il tempo per assimilare il messaggio – qualità prima della velocità.',
     'Questa carta ancora la tua energia, Toro. Fidati della tua base stabile.',
-    'Toro, questa carta invita un cambiamento gentile. La crescita può essere dolce.',
+    'Toro, questa carta ti invita a un cambiamento gentile. La crescita può essere dolce.',
     'Questa carta tocca il tuo cuore leale, Toro. Le connessioni profonde ti sostengono.',
     'La tua creatività sensuale risponde a questa carta, Toro. Crea bellezza oggi.',
     'Questa carta ti chiama alla flessibilità, Toro. Piegarsi non è rompersi.',
-    'Toro, questa carta convalida la tua determinazione. Il tuo percorso costante ha senso.',
+    'Toro, questa carta conferma la tua determinazione. Il tuo percorso costante ha senso.',
     'Il piacere è il messaggio di questa carta, Toro. Gusta i frutti della vita.',
     'Questa carta ti connette alla natura, Toro. Cerca pace tra gli alberi.',
     'Toro, questa carta onora la tua devozione. La lealtà ha le sue ricompense.',
     "L'esperienza parla attraverso questa carta, Toro. La tua saggezza è la tua guida.",
-    'Questa carta equilibra la tua energia, Toro. Tenere e lasciar andare in armonia.',
+    'Questa carta equilibra la tua energia, Toro. Trattenere e lasciar andare, in armonia.',
     // Zeitgenössisch (6)
     'Toro, la costanza paga. Questa carta conferma che il tuo impegno quotidiano porta risultati concreti.',
     'Il tuo senso pratico, Toro, è il tuo fondamento. Questa carta celebra i piedi ben piantati a terra.',
     "Toro, non c'è niente di sbagliato nel voler sicurezza. Questa carta ti dice che la stabilità è saggezza.",
     'A volte, Toro, il lusso più grande è la semplicità. Questa carta ti invita a goderti le piccole gioie.',
     'Toro, il tuo realismo è un superpotere sottovalutato. Questa carta onora il tuo approccio concreto.',
-    'Nella routine, Toro, trovi la tua forza. Questa carta ti ricorda che la coerenza crea risultati straordinari.',
+    'Nella routine, Toro, trovi la tua forza. Questa carta ti ricorda che la costanza crea risultati straordinari.',
     // Empathisch (6)
     'Caro Toro, meriti tutto il comfort e la pace che cerchi. Questa carta ti avvolge in un abbraccio caldo.',
     'Toro, la tua pazienza con gli altri è ammirevole. Ricordati di essere altrettanto paziente con te stesso.',
-    'Il tuo cuore fedele, Toro, è un tesoro raro. Questa carta ti assicura che la tua dedizione è vista.',
+    'Il tuo cuore fedele, Toro, è un tesoro raro. Questa carta ti assicura che la tua dedizione non passa inosservata.',
     'Toro, va bene rallentare e prendersi cura di sé. La tua forza si rinnova nel riposo.',
     'Caro Toro, la tua presenza rassicurante è un dono per chi ti circonda. Sappi quanto sei importante.',
     "Toro, il tuo ritmo è perfetto così com'è. Questa carta onora la tua saggezza interiore con dolcezza.",
@@ -6405,7 +6405,7 @@ export const it = {
     'Le idee fluiscono con questa carta, Gemelli. Tessi nuove possibilità.',
     'Questa carta celebra la tua adattabilità, Gemelli. Cambia con grazia.',
     'Gemelli, questa carta ti chiama alla quiete. Nel silenzio ci sono risposte.',
-    'Il tuo spirito arguto brilla con questa carta, Gemelli. Nessun problema ti supera.',
+    'Il tuo spirito arguto brilla con questa carta, Gemelli. Nessun problema ti spaventa.',
     'Questa carta ti incoraggia ad esprimere i tuoi sogni, Gemelli. Le parole creano mondi.',
     "La leggerezza di questa carta ti solleva, Gemelli. L'umorismo guarisce.",
     'Gemelli, questa carta rivela alleati. La tua rete ti sostiene.',
@@ -6417,9 +6417,9 @@ export const it = {
     'Gemelli, le informazioni sono il tuo carburante. Questa carta ti offre nuovi spunti da esplorare.',
     'A volte, Gemelli, meno è più. Questa carta ti suggerisce di semplificare per trovare chiarezza.',
     'Gemelli, la tua versatilità ti permette di reinventarti sempre. Questa carta onora la tua adattabilità.',
-    'Nel mondo connesso, Gemelli, la tua agilità mentale è un vantaggio enorme. Usala con intelligenza.',
+    'In un mondo iperconnesso, Gemelli, la tua agilità mentale è un vantaggio enorme. Usala con intelligenza.',
     // Empathisch (6)
-    'Caro Gemelli, la tua mente brillante merita anche momenti di quiete. Respira profondamente e senti.',
+    'Caro Gemelli, la tua mente brillante merita anche momenti di quiete. Respira a fondo e ascoltati.',
     'Gemelli, è naturale sentirsi divisi a volte. Sappi che entrambe le parti di te sono preziose.',
     'Il tuo entusiasmo, Gemelli, illumina ogni stanza. Questa carta ti ricorda quanto la tua energia tocca gli altri.',
     "Gemelli, non devi avere tutte le risposte subito. Questa carta ti abbraccia nell'incertezza.",
@@ -6430,13 +6430,13 @@ export const it = {
     'Cancro, questa carta tocca la tua profondità emotiva. Ascolta il tuo istinto – conosce la via.',
     'Questa carta risveglia il tuo istinto protettivo, Cancro. Prenditi cura anche di te.',
     'Cancro, questa carta ti avvolge nel comfort. La casa è dove sei tu.',
-    'Le maree emotive di questa carta ti parlano, Cancro. Fluisci con i sentimenti.',
+    'Le maree emotive di questa carta ti parlano, Cancro. Lasciati portare dai sentimenti.',
     'La tua saggezza lunare risponde a questa carta, Cancro. Fidati della tua guida interiore.',
-    'Questa carta ti invita a ricevere, Cancro. Meriti anche le cure.',
+    'Questa carta ti invita a ricevere, Cancro. Anche tu meriti di essere accudito.',
     'Cancro, questa carta onora la tua compassione. La tua empatia è un dono.',
     'I ricordi plasmano questa carta, Cancro. La tua storia ti rende forte.',
-    'Questa carta amplifica la tua sensibilità, Cancro. Senti le verità sottili.',
-    'Cancro, questa carta rivela la tua tribù. Il supporto è vicino.',
+    'Questa carta amplifica la tua sensibilità, Cancro. Cogli le verità più sottili.',
+    'Cancro, questa carta rivela la tua tribù. Il sostegno è vicino.',
     'La saggezza del cuore brilla in questa carta, Cancro. Fidati di ciò che ami.',
     'Questa carta equilibra il tuo dare e ricevere, Cancro. Entrambi nutrono.',
     // Zeitgenössisch (6)
@@ -6445,14 +6445,14 @@ export const it = {
     'Cancro, prendersi cura degli altri è bello, ma non dimenticare te stesso. Mettiti al primo posto.',
     'Nel caos quotidiano, Cancro, la tua calma interiore è la tua forza. Questa carta la celebra.',
     'Cancro, i legami che costruisci sono il tuo patrimonio più grande. Investici con consapevolezza.',
-    'A volte, Cancro, staccare la spina è la cosa più produttiva. Questa carta supporta il tuo ritiro.',
+    'A volte, Cancro, staccare la spina è la cosa più produttiva. Questa carta sostiene il tuo bisogno di ritirarti.',
     // Empathisch (6)
-    'Caro Cancro, il tuo cuore grande merita di essere protetto. Questa carta ti avvolge in luce.',
+    'Caro Cancro, il tuo cuore grande merita di essere protetto. Questa carta ti avvolge di luce.',
     'Cancro, le tue lacrime non sono debolezza – sono il linguaggio della tua anima profonda.',
-    'Il tuo amore incondizionato, Cancro, è un dono raro. Sei degno dello stesso amore in cambio.',
+    'Il tuo amore incondizionato, Cancro, è un dono raro. Meriti di ricevere lo stesso amore.',
     'Cancro, non devi portare il peso del mondo. Condividi il carico con chi ti ama.',
     'Caro Cancro, la tua sensibilità è la tua forza più bella. Non lasciar mai che nessuno ti dica il contrario.',
-    'Cancro, ogni emozione che provi è valida. Questa carta ti tiene in uno spazio sicuro e protetto.',
+    'Cancro, ogni emozione che provi è valida. Questa carta ti accoglie in uno spazio sicuro e protetto.',
   ],
   'freeFlow.reveal.zodiacImpulse.leo': [
     'Leone, questa carta rafforza la tua radiosità naturale. Mostrati con coraggio e autenticità.',
@@ -6460,12 +6460,12 @@ export const it = {
     "Leone, questa carta accende la tua creatività. Trasforma l'ordinario in magia.",
     'La tua leadership risponde a questa carta, Leone. Guida con il cuore.',
     'Questa carta conferma il tuo potere, Leone. La grandezza ti appartiene.',
-    'Leone, questa carta ti invita alla vulnerabilità. Essere visto completamente è coraggio.',
+    'Leone, questa carta ti invita alla vulnerabilità. Mostrarsi per intero è coraggio.',
     'La lealtà brilla in questa carta, Leone. Le tue connessioni sono profonde.',
     'Questa carta celebra la tua gioia, Leone. La felicità è un tuo diritto.',
     'Leone, questa carta onora il tuo calore. Fai sentire gli altri speciali.',
     'Il riconoscimento di questa carta viene da dentro, Leone. Il tuo valore è intrinseco.',
-    "Questa carta porta saggezza del cuore, Leone. L'amore insegna.",
+    "Questa carta porta la saggezza del cuore, Leone. L'amore insegna.",
     "L'equilibrio è il messaggio di questa carta, Leone. Orgoglio e umiltà danzano insieme.",
     // Zeitgenössisch (6)
     'Leone, la tua presenza è magnetica. Questa carta conferma: è il tuo momento di brillare.',
@@ -6473,7 +6473,7 @@ export const it = {
     'Leone, il successo non è solo riconoscimento esterno. Definisci la grandezza alle tue condizioni.',
     'La tua energia creativa, Leone, ha bisogno di sfoghi concreti. Crea qualcosa di tangibile oggi.',
     'Leone, leadership significa anche ascoltare. I migliori leader sono anche i migliori ascoltatori.',
-    'Nel mondo reale, Leone, la tua fiducia apre porte. Questa carta celebra la tua determinazione.',
+    'Nella vita di tutti i giorni, Leone, la tua sicurezza apre porte. Questa carta celebra la tua determinazione.',
     // Empathisch (6)
     'Caro Leone, anche il sole ha bisogno di riposare. Goderti la quiete non è debolezza.',
     'Leone, il tuo bisogno di essere amato è profondamente umano. Sei amato, sempre, anche quando non lo senti.',
@@ -6485,16 +6485,16 @@ export const it = {
   'freeFlow.reveal.zodiacImpulse.virgo': [
     'Vergine, questa carta affina il tuo sguardo analitico. Presta attenzione ai dettagli, ma non perdere di vista il quadro generale.',
     'Questa carta onora il tuo servizio, Vergine. La tua dedizione fa la differenza.',
-    'Vergine, questa carta invita a manifestare. La tua praticità realizza i sogni.',
+    'Vergine, questa carta ti invita a concretizzare. Il tuo senso pratico trasforma i sogni in realtà.',
     'Il progresso è il messaggio di questa carta, Vergine. La perfezione può aspettare.',
-    'Questa carta riconosce il tuo dono guaritore, Vergine. Le tue cure toccano profondo.',
+    'Questa carta riconosce il tuo dono di guaritrice, Vergine. Le tue cure arrivano in profondità.',
     'Vergine, questa carta sussurra al cuore. I sentimenti sono anche guide.',
     'La tua umiltà brilla in questa carta, Vergine. Il servizio discreto ha potere.',
     "Questa carta porta ordine, Vergine. L'armonia segue il tuo tocco.",
-    'Vergine, questa carta affina la tua percezione. Vedi ciò che altri mancano.',
-    'La natura parla attraverso questa carta, Vergine. Riconnettiti al verde.',
+    'Vergine, questa carta affina la tua percezione. Vedi ciò che sfugge agli altri.',
+    'La natura parla attraverso questa carta, Vergine. Ritrova il contatto con il verde.',
     "Questa carta onora la tua saggezza pratica, Vergine. L'osservazione insegna.",
-    "L'equilibrio è il dono di questa carta, Vergine. Accetta e perfeziona in armonia.",
+    "L'equilibrio è il dono di questa carta, Vergine. Accettare e migliorare possono andare d'accordo.",
     // Zeitgenössisch (6)
     'Vergine, il tuo occhio per i dettagli è un vantaggio competitivo. Questa carta celebra la tua precisione.',
     'La tua organizzazione, Vergine, crea ordine dal caos. Questa carta conferma il valore del tuo metodo.',
@@ -6515,10 +6515,10 @@ export const it = {
     'Questa carta celebra la tua estetica, Bilancia. La bellezza nutre la tua anima.',
     'Bilancia, questa carta ti invita a costruire ponti. La tua diplomazia guarisce le divisioni.',
     'Le partnership brillano in questa carta, Bilancia. Le connessioni si approfondiscono.',
-    "Questa carta supporta la tua giustizia, Bilancia. L'equità guida il tuo cammino.",
-    "Bilancia, questa carta ricorda i tuoi bisogni. L'equilibrio include riceverti.",
-    'La tua grazia risplende in questa carta, Bilancia. Ammorbidisci i bordi ruvidi.',
-    'Questa carta è uno specchio, Bilancia. Le relazioni ti insegnano su te stesso.',
+    "Questa carta sostiene il tuo senso di giustizia, Bilancia. L'equità guida il tuo cammino.",
+    "Bilancia, questa carta ti ricorda i tuoi bisogni. L'equilibrio comprende anche il ricevere.",
+    'La tua grazia risplende in questa carta, Bilancia. Smussa gli spigoli.',
+    'Questa carta è uno specchio, Bilancia. Le relazioni ti insegnano qualcosa su te stessa.',
     "Bilancia, questa carta ti circonda di bellezza. L'arte nutre.",
     'La decisione è il messaggio di questa carta, Bilancia. Scegliere è avanzare.',
     'Questa carta porta saggezza relazionale, Bilancia. Ascoltare insegna.',
@@ -6529,7 +6529,7 @@ export const it = {
     'Bilancia, a volte decidere è meglio che rimanere in bilico. Questa carta ti spinge a scegliere.',
     'Le tue relazioni, Bilancia, sono il tuo investimento migliore. Questa carta ti invita a coltivarle.',
     "Bilancia, l'equilibrio non è statico – è un'arte dinamica. Questa carta onora la tua flessibilità.",
-    'Nel mondo reale, Bilancia, la tua capacità di vedere tutti i lati è un vantaggio strategico.',
+    'Nella vita di tutti i giorni, Bilancia, la tua capacità di vedere tutti i lati è un vantaggio strategico.',
     // Empathisch (6)
     "Cara Bilancia, il tuo desiderio di armonia è bellissimo. Questa carta ti ricorda di includere te stessa nell'equazione.",
     "Bilancia, è giusto mettere te stessa al primo posto a volte. L'equilibrio inizia dall'interno.",
@@ -6540,24 +6540,24 @@ export const it = {
   ],
   'freeFlow.reveal.zodiacImpulse.scorpio': [
     'Scorpione, questa carta richiama il tuo potere trasformativo. Non temere le profondità – lì risiede la tua forza.',
-    'Questa carta rivela verità nascoste, Scorpione. Il tuo sguardo penetra le superfici.',
+    'Questa carta rivela verità nascoste, Scorpione. Il tuo sguardo va oltre la superficie.',
     'Scorpione, questa carta attiva il tuo magnetismo. Attrai ciò di cui hai bisogno.',
     "Le profondità parlano in questa carta, Scorpione. I tesori attendono nell'oscurità.",
     'Questa carta onora la tua lealtà feroce, Scorpione. I tuoi legami sono profondi.',
     'Scorpione, questa carta sussurra di vulnerabilità. Mostrare debolezza può essere potere.',
     'La tua intuizione taglia le illusioni in questa carta, Scorpione. Fidati di ciò che senti.',
-    'Questa carta supporta la tua trasformazione, Scorpione. La metamorfosi è il tuo elemento.',
+    'Questa carta sostiene la tua trasformazione, Scorpione. La metamorfosi è il tuo elemento.',
     'La passione arde in questa carta, Scorpione. La tua intensità è il tuo dono.',
     'Scorpione, questa carta invita a lasciar andare. Fidati del flusso della vita.',
-    'Questa carta porta saggezza degli abissi, Scorpione. Le ombre insegnano.',
+    'Questa carta porta la saggezza degli abissi, Scorpione. Le ombre insegnano.',
     "L'equilibrio tra potere e resa brilla in questa carta, Scorpione.",
     // Zeitgenössisch (6)
     'Scorpione, la tua capacità di leggere le situazioni è un vantaggio strategico. Questa carta conferma il tuo fiuto.',
-    'Il tuo focus, Scorpione, è laser. Questa carta ti dice: quando ti concentri, nulla ti ferma.',
+    'La tua concentrazione, Scorpione, è come un laser. Questa carta ti dice: quando ti concentri, nulla ti ferma.',
     'Scorpione, la trasformazione non deve essere drammatica. A volte basta un piccolo cambiamento per grandi risultati.',
-    'Nel mondo reale, Scorpione, la tua determinazione è imbattibile. Questa carta celebra la tua tenacia.',
+    'Nella vita di tutti i giorni, Scorpione, la tua determinazione è imbattibile. Questa carta celebra la tua tenacia.',
     'Scorpione, la tua intensità è il tuo marchio. Questa carta ti invita a usarla con consapevolezza.',
-    'La tua capacità di rinascere, Scorpione, è il tuo superpotere. Ogni fine è un nuovo inizio pratico.',
+    'La tua capacità di rinascere, Scorpione, è il tuo superpotere. Ogni fine è un nuovo inizio concreto.',
     // Empathisch (6)
     "Caro Scorpione, dietro la tua corazza c'è un cuore incredibilmente tenero. Questa carta lo vede e lo onora.",
     'Scorpione, le tue ferite ti hanno reso più forte, non più duro. Questa carta celebra la tua resilienza emotiva.',
@@ -6569,21 +6569,21 @@ export const it = {
   'freeFlow.reveal.zodiacImpulse.sagittarius': [
     'Sagittario, questa carta ti indica nuovi orizzonti. Segui il tuo spirito avventuroso senza perdere il tuo radicamento.',
     'Questa carta celebra il tuo ottimismo, Sagittario. La speranza è la tua freccia.',
-    'Sagittario, questa carta espande la tua filosofia. Il significato ti aspetta.',
-    'La verità brilla in questa carta, Sagittario. La tua ricerca ha ricompense.',
+    'Sagittario, questa carta allarga la tua visione del mondo. Un senso più profondo ti aspetta.',
+    'La verità brilla in questa carta, Sagittario. La tua ricerca viene ripagata.',
     "Questa carta porta gioia, Sagittario. L'umorismo è medicina.",
     'Sagittario, questa carta ti ancora al presente. I tesori sono qui ora.',
-    'La tua generosità risplende in questa carta, Sagittario. Condividi abbondanza.',
-    'Questa carta supporta la tua esplorazione, Sagittario. Il viaggio ti chiama.',
+    "La tua generosità risplende in questa carta, Sagittario. Condividi l'abbondanza.",
+    'Questa carta sostiene la tua voglia di esplorare, Sagittario. Il viaggio ti chiama.',
     'La fede brilla in questa carta, Sagittario. Ci sono ragioni per credere.',
-    'Sagittario, questa carta rivela libertà interiore. La liberazione inizia dentro.',
-    'Questa carta porta visione ampia, Sagittario. Fidati della tua prospettiva.',
+    'Sagittario, questa carta rivela la tua libertà interiore. La liberazione comincia da dentro.',
+    'Questa carta porta una visione ampia, Sagittario. Fidati della tua prospettiva.',
     "L'equilibrio tra avventura e radici brilla in questa carta, Sagittario.",
     // Zeitgenössisch (6)
     'Sagittario, la tua sete di esperienze è il motore della tua crescita. Questa carta ti spinge a esplorare.',
     "Il tuo ottimismo, Sagittario, è contagioso. Questa carta conferma che l'atteggiamento positivo apre porte.",
     'Sagittario, il viaggio è la destinazione. Questa carta ti invita a goderti ogni tappa del percorso.',
-    'Nel mondo reale, Sagittario, la tua visione ampia è un vantaggio. Vedi possibilità dove altri vedono limiti.',
+    'Nella vita di tutti i giorni, Sagittario, la tua visione ampia è un vantaggio. Vedi possibilità dove altri vedono limiti.',
     'Sagittario, la libertà non è solo viaggiare – è pensare senza confini. Questa carta espande i tuoi orizzonti.',
     'La tua franchezza, Sagittario, è rinfrescante. Questa carta celebra la tua onestà diretta.',
     // Empathisch (6)
@@ -6598,14 +6598,14 @@ export const it = {
     'Capricorno, questa carta onora la tua determinazione. Passo dopo passo ti porta al tuo obiettivo.',
     'Questa carta celebra la tua disciplina, Capricorno. Costruisci imperi.',
     'Capricorno, questa carta eleva la tua ambizione. Le montagne cedono davanti a te.',
-    'Le fondamenta brillano in questa carta, Capricorno. La struttura ti serve.',
+    'Le fondamenta brillano in questa carta, Capricorno. La struttura ti sostiene.',
     'Questa carta onora la tua responsabilità, Capricorno. La tua integrità ispira.',
     'Capricorno, questa carta invita al riposo. Il rinnovamento non è debolezza.',
     'La tua pazienza brilla in questa carta, Capricorno. Il tempo è il tuo alleato.',
     'Questa carta illumina il tuo successo, Capricorno. La vetta è vicina.',
-    "Capricorno, questa carta onora il tuo viaggio. L'esperienza è il tuo maestro.",
+    "Capricorno, questa carta onora il tuo viaggio. L'esperienza è la tua maestra.",
     "L'eredità brilla in questa carta, Capricorno. Ciò che costruisci perdura.",
-    'Questa carta porta saggezza matura, Capricorno. La visione a lungo termine guida.',
+    'Questa carta porta una saggezza matura, Capricorno. Lasciati guidare dalla visione a lungo termine.',
     "L'equilibrio tra lavoro e gioco brilla in questa carta, Capricorno.",
     // Zeitgenössisch (6)
     'Capricorno, la tua disciplina è il fondamento del successo. Questa carta conferma che il duro lavoro paga.',
@@ -6613,7 +6613,7 @@ export const it = {
     'Capricorno, gli obiettivi a lungo termine richiedono pazienza. Questa carta ti ricorda che sei in vantaggio.',
     'Nel mondo professionale, Capricorno, la tua affidabilità è la tua moneta migliore. Questa carta la celebra.',
     'Capricorno, il successo non è solo la vetta – è il viaggio. Questa carta onora ogni passo compiuto.',
-    'La tua ambizione, Capricorno, è alimentata dalla sostanza. Questa carta conferma: vai avanti con fiducia.',
+    'La tua ambizione, Capricorno, poggia su basi concrete. Questa carta conferma: vai avanti con fiducia.',
     // Empathisch (6)
     'Caro Capricorno, non devi portare il mondo sulle spalle. Questa carta ti ricorda di chiedere aiuto quando serve.',
     'Capricorno, anche i più forti hanno bisogno di tenerezza. Questa carta ti avvolge in un abbraccio gentile.',
@@ -6625,26 +6625,26 @@ export const it = {
   'freeFlow.reveal.zodiacImpulse.aquarius': [
     'Acquario, questa carta ispira il tuo pensiero visionario. Permettiti di essere diverso – questo è il tuo dono.',
     'Questa carta celebra la tua originalità, Acquario. Rompere gli schemi è la tua arte.',
-    'Acquario, questa carta attiva il tuo umanitarismo. Un mondo migliore è possibile.',
+    'Acquario, questa carta risveglia il tuo spirito umanitario. Un mondo migliore è possibile.',
     "L'autenticità brilla in questa carta, Acquario. Sii veramente te stesso.",
-    'Questa carta supporta la tua innovazione, Acquario. Le soluzioni ti aspettano.',
-    'Acquario, questa carta ti avvicina agli altri. La connessione nutre anche.',
+    'Questa carta sostiene il tuo spirito innovativo, Acquario. Le soluzioni ti aspettano.',
+    'Acquario, questa carta ti avvicina agli altri. Anche i legami nutrono.',
     'La tua singolarità risplende in questa carta, Acquario. Essere diverso è il tuo marchio.',
     'Questa carta ti chiama al futuro, Acquario. Il tuo ruolo ti aspetta.',
     'La chiarezza oggettiva brilla in questa carta, Acquario. Il distacco dà prospettiva.',
     'Acquario, questa carta rivela la tua tribù. La comunità ti rafforza.',
-    'Questa carta porta visione futuristica, Acquario. Fidati di ciò che vedi arrivare.',
+    'Questa carta porta una visione lungimirante, Acquario. Fidati di ciò che vedi arrivare.',
     "L'equilibrio tra individuo e collettivo brilla in questa carta, Acquario.",
     // Zeitgenössisch (6)
     'Acquario, il tuo pensiero fuori dagli schemi è il tuo vantaggio. Questa carta celebra la tua originalità.',
     "La tua visione, Acquario, anticipa i tempi. Questa carta conferma che sei sulla strada dell'innovazione.",
     'Acquario, la comunità ha bisogno delle tue idee. Questa carta ti invita a condividerle con coraggio.',
-    'Nel mondo connesso, Acquario, la tua capacità di networking è strategica. Usa le connessioni giuste.',
+    'In un mondo iperconnesso, Acquario, la tua capacità di creare contatti è strategica. Coltiva le relazioni giuste.',
     'Acquario, essere diverso non è un difetto – è il tuo marchio di fabbrica. Questa carta lo celebra.',
     'La tua indipendenza, Acquario, è un valore. Questa carta ti ricorda di proteggerla con intelligenza.',
     // Empathisch (6)
     'Caro Acquario, anche i visionari hanno bisogno di calore umano. Questa carta ti avvicina a chi ti ama.',
-    'Acquario, la tua unicità è un dono che il mondo ha bisogno di vedere. Non nasconderla mai.',
+    'Acquario, la tua unicità è un dono che il mondo deve vedere. Non nasconderla mai.',
     'Il tuo cuore umanitario, Acquario, si preoccupa profondamente per tutti. Ricordati di preoccuparti anche di te.',
     'Acquario, è giusto sentirsi incompresi a volte. Questa carta ti dice: le persone giuste ti vedranno.',
     'Caro Acquario, la tua mente brillante ha anche bisogno di momenti di quiete emotiva. Concediti tenerezza.',
@@ -6653,34 +6653,34 @@ export const it = {
   'freeFlow.reveal.zodiacImpulse.pisces': [
     'Pesci, questa carta fluisce con la tua intuizione. Fidati delle voci sommesse della tua anima.',
     'Questa carta abbraccia la tua compassione, Pesci. Il tuo cuore è infinito.',
-    'Pesci, questa carta risveglia la tua immaginazione. Tessi i tuoi sogni in realtà.',
-    'Le profondità emotive brillano in questa carta, Pesci. Nuota nelle maree.',
+    'Pesci, questa carta risveglia la tua immaginazione. Trasforma i tuoi sogni in realtà.',
+    'Le profondità emotive brillano in questa carta, Pesci. Lasciati portare dalle maree.',
     'Questa carta conferma la tua intuizione, Pesci. Ciò che senti è reale.',
-    'Pesci, questa carta ricorda i tuoi confini. Proteggi la tua energia con amore.',
+    'Pesci, questa carta ti ricorda i tuoi confini. Proteggi la tua energia con amore.',
     'La tua arte risplende in questa carta, Pesci. Il divino fluisce attraverso di te.',
     'Questa carta porta messaggi dai sogni, Pesci. Ascolta il tuo mondo interiore.',
-    'Pesci, questa carta onora la tua spiritualità. Connetti i mondi.',
+    'Pesci, questa carta onora la tua spiritualità. Sei un ponte tra i mondi.',
     'La guarigione fluisce in questa carta, Pesci. La tua presenza guarisce.',
-    'Questa carta porta saggezza mistica, Pesci. Lo spirito sussurra verità.',
+    'Questa carta porta una saggezza mistica, Pesci. Lo spirito sussurra verità.',
     "L'equilibrio tra realtà e sogno brilla in questa carta, Pesci.",
     // Zeitgenössisch (6)
     'Pesci, la tua creatività è il tuo superpotere nella vita quotidiana. Questa carta ti invita a usarla.',
     'Il tuo istinto, Pesci, è più affidabile di qualsiasi analisi. Questa carta conferma le tue sensazioni.',
     'Pesci, i confini non limitano – proteggono. Questa carta ti ricorda di stabilirli con chiarezza.',
-    'Nel mondo frenetico, Pesci, la tua capacità di sognare è un dono raro. Non rinunciarci mai.',
-    'Pesci, la tua empatia ti rende un lettore di persone straordinario. Questa carta celebra questo talento.',
+    'In un mondo frenetico, Pesci, la tua capacità di sognare è un dono raro. Non rinunciarci mai.',
+    'Pesci, la tua empatia ti permette di leggere le persone in modo straordinario. Questa carta celebra questo talento.',
     'A volte, Pesci, la migliore strategia è ascoltare in silenzio. Questa carta onora la tua saggezza intuitiva.',
     // Empathisch (6)
     'Caro Pesci, il tuo cuore sensibile è il tuo più grande tesoro. Questa carta lo protegge con dolcezza.',
     'Pesci, non devi assorbire il dolore di tutti. Questa carta ti ricorda di proteggere la tua energia preziosa.',
-    'La tua compassione, Pesci, tocca anime. Questa carta ti dice: sei un raggio di luce in questo mondo.',
+    'La tua compassione, Pesci, tocca le anime. Questa carta ti dice: sei un raggio di luce in questo mondo.',
     'Pesci, i tuoi sogni non sono fughe – sono visioni. Questa carta onora la tua connessione col divino.',
     'Caro Pesci, è giusto ritirarsi quando il mondo è troppo. Il tuo silenzio è guarigione, non fuga.',
     'Pesci, ogni lacrima che versi per gli altri testimonia la profondità del tuo amore. Questa carta ti abbraccia.',
   ],
 
   // Element Synergy messages
-  'freeFlow.reveal.elementSynergy.title': '✨ Armonia Elementale',
+  'freeFlow.reveal.elementSynergy.title': '✨ Armonia degli elementi',
   'freeFlow.reveal.elementSynergy.fire':
     'Doppio potere del fuoco! Questa carta amplifica la tua passione naturale e il tuo slancio. Le fiamme bruciano particolarmente luminose per te oggi.',
   'freeFlow.reveal.elementSynergy.water':
@@ -6688,10 +6688,10 @@ export const it = {
   'freeFlow.reveal.elementSynergy.air':
     "Corrente d'aria mentale! Questa carta danza con la tua natura intellettuale. Chiarezza e nuove idee fluiscono nella tua giornata.",
   'freeFlow.reveal.elementSynergy.earth':
-    'Potere terrestre radicato! Questa carta si ancora nella tua natura pratica. Stabilità e manifestazione sono i tuoi alleati oggi.',
+    'Potere radicato della terra! Questa carta si ancora nella tua natura pratica. Stabilità e manifestazione sono i tuoi alleati oggi.',
 
   // Chinese Zodiac impulse messages (12 variants each)
-  'freeFlow.reveal.chineseZodiac.title': 'Eco dello Zodiaco Cinese',
+  'freeFlow.reveal.chineseZodiac.title': 'Eco dello zodiaco cinese',
   'freeFlow.reveal.chineseZodiac.rat': [
     'Topo, la tua astuzia incontra questa carta. Usa la tua mente acuta per scoprire opportunità nascoste.',
     'La vivacità del Topo si risveglia – la tua capacità di cogliere le opportunità è al suo apice oggi.',
@@ -6699,16 +6699,16 @@ export const it = {
     "L'energia del Topo affina i tuoi sensi – i dettagli sottili ti rivelano i loro segreti adesso.",
     'Topo astuto, questa carta amplifica la tua capacità di adattamento. Fidati del tuo istinto di sopravvivenza.',
     'La saggezza del primo segno cinese ti accompagna – ogni fine è un nuovo inizio per te.',
-    'Il tuo spirito di Topo rileva ciò che altri mancano. Questa carta conferma la tua perspicacia unica.',
+    'Il tuo spirito di Topo coglie ciò che sfugge agli altri. Questa carta conferma la tua perspicacia unica.',
     "Il Topo prospera nell'ombra e nella luce – questa dualità è la tua forza oggi.",
     'Come il Topo che accumula tesori, questa carta rivela ricchezze nascoste nella tua vita.',
-    "L'agilità del Topo ti permette di navigare le sfide con grazia. Questa carta è la tua alleata.",
+    "L'agilità del Topo ti permette di affrontare le sfide con grazia. Questa carta è la tua alleata.",
     'Topo, il tuo fascino naturale apre le porte. Questa carta rafforza i tuoi talenti comunicativi.',
     'La tenacia del Topo scorre nelle tue vene – nessun ostacolo può davvero fermarti oggi.',
   ],
   'freeFlow.reveal.chineseZodiac.ox': [
-    'Bue, questa carta onora la tua resistenza. Il tuo cammino paziente porta alla meta – passo fermo dopo passo fermo.',
-    'La forza tranquilla del Bue ti abita – avanza con fiducia sul tuo cammino scelto.',
+    'Bue, questa carta onora la tua resistenza. Il tuo cammino paziente porta alla meta, un passo deciso alla volta.',
+    'La forza tranquilla del Bue vive in te: avanza con fiducia sul cammino che hai scelto.',
     'Come il Bue che ara con costanza, la tua perseveranza porta i suoi frutti oggi.',
     "L'energia del Bue stabilizza questa lettura – la tua affidabilità è il tuo più grande pregio.",
     'Bue paziente, questa carta ricompensa la tua tenacia. Le fondamenta che costruisci sono solide.',
@@ -6736,14 +6736,14 @@ export const it = {
   ],
   'freeFlow.reveal.chineseZodiac.rabbit': [
     'Coniglio, questa carta parla alla tua sensibilità. La tua saggezza diplomatica porta armonia.',
-    'La dolcezza del Coniglio è una forza – il tuo approccio sfumato risolve ciò che la forza non può.',
+    'La dolcezza del Coniglio è una forza – il tuo tatto risolve ciò che la forza non può.',
     'Come il Coniglio che percepisce le vibrazioni sottili, la tua intuizione è particolarmente affilata.',
     "L'energia del Coniglio favorisce la pace – la tua presenza calmante è un dono prezioso oggi.",
     'Coniglio raffinato, questa carta celebra il tuo senso estetico. La bellezza ti circonda e ti ispira.',
     'La prudenza del Coniglio ti protegge – ascolta i tuoi istinti prima di fare il prossimo salto.',
     'La tua eleganza di Coniglio affascina naturalmente. Questa carta rafforza i tuoi talenti sociali.',
     'Il Coniglio sa quando avanzare e quando restare fermo – questa saggezza ti guida adesso.',
-    'Come il Coniglio fertile, la tua creatività germoglia nuove idee oggi.',
+    'Come il Coniglio fertile, oggi la tua creatività fa germogliare nuove idee.',
     "L'energia lunare del Coniglio amplifica la tua intuizione e i tuoi sogni rivelatori.",
     'Coniglio, la tua gentilezza apre i cuori. Questa carta rafforza le tue connessioni emotive.',
     'La longevità del Coniglio ti ricorda di prenderti cura di te – la pazienza porta i suoi frutti.',
@@ -6765,48 +6765,48 @@ export const it = {
   'freeFlow.reveal.chineseZodiac.snake': [
     'Serpente, questa carta danza con la tua intuizione. La tua profonda saggezza rivela verità nascoste.',
     'Lo sguardo del Serpente penetra i veli – le tue percezioni vanno oltre le apparenze.',
-    'Come il Serpente che muta, questo periodo di trasformazione ti rinnova profondamente.',
+    'Come il Serpente che cambia pelle, questo periodo di trasformazione ti rinnova profondamente.',
     "L'energia del Serpente affina la tua chiaroveggenza – i misteri si svelano davanti a te.",
     'Serpente mistico, questa carta onora la tua connessione al mondo invisibile.',
     'La pazienza del Serpente è la tua forza – il momento perfetto per agire si rivelerà.',
     'Il tuo magnetismo di Serpente è irresistibile. Questa carta rafforza il tuo potere di seduzione.',
     'Il Serpente guarisce con il suo veleno – la tua capacità di trasmutazione è potente oggi.',
-    "Come il Serpente kundalini, la tua energia spirituale si eleva verso l'illuminazione.",
+    "Come il serpente della kundalini, la tua energia spirituale si eleva verso l'illuminazione.",
     "L'intelligenza del Serpente risolve enigmi complessi con eleganza e sottigliezza.",
     'Serpente, la tua discrezione è un vantaggio. Questa carta protegge i tuoi progetti segreti.',
     "La saggezza ancestrale del Serpente scorre in te – ascolta i sussurri dell'anima.",
   ],
   'freeFlow.reveal.chineseZodiac.horse': [
-    'Cavallo, questa carta alimenta il tuo desiderio di libertà. La tua energia e gioia di vivere ti portano lontano oggi.',
+    'Cavallo, questa carta alimenta il tuo desiderio di libertà. Oggi la tua energia e la tua gioia di vivere ti portano lontano.',
     'Il galoppo del Cavallo risuona – la tua sete di avventura ti chiama verso nuovi orizzonti.',
     'Come il Cavallo selvaggio, il tuo spirito indomabile rifiuta le limitazioni oggi.',
     "L'energia del Cavallo ti infonde vitalità ed entusiasmo – il mondo è la tua prateria.",
     'Cavallo focoso, questa carta celebra la tua passione per la vita. Corri verso i tuoi sogni!',
     'La nobiltà del Cavallo ti conferisce grazia e dignità in tutte le tue imprese.',
     'Il tuo fascino di Cavallo attira naturalmente gli ammiratori. Questa carta rafforza le tue connessioni.',
-    'Il Cavallo conosce la strada di casa – la tua bussola interiore ti guida sicuramente.',
+    'Il Cavallo conosce la strada di casa – la tua bussola interiore ti guida con sicurezza.',
     'Come il Cavallo lavoratore, la tua energia produttiva compie meraviglie oggi.',
     "L'indipendenza del Cavallo è sacra – questa carta onora il tuo bisogno di spazio vitale.",
     'Cavallo, la tua lealtà verso i tuoi cari è ammirevole. Questa carta rafforza questi legami.',
-    'La velocità del Cavallo simboleggia il progresso rapido – i cambiamenti si accelerano favorevolmente.',
+    'La velocità del Cavallo simboleggia il progresso rapido – i cambiamenti accelerano nella giusta direzione.',
   ],
   'freeFlow.reveal.chineseZodiac.goat': [
-    'Capra, questa carta nutre la tua anima creativa. La tua sensibilità artistica trova espressione speciale oggi.',
+    'Capra, questa carta nutre la tua anima creativa. Oggi la tua sensibilità artistica trova un modo speciale per esprimersi.',
     'La dolcezza della Capra è la tua forza – il tuo approccio empatico tocca i cuori.',
     'Come la Capra che pascola in pace, trova la tua tranquillità interiore oggi.',
     "L'energia della Capra favorisce l'espressione artistica – lascia fiorire la tua creatività.",
-    'Capra sognatrice, questa carta convalida il tuo ricco mondo interiore. Le tue visioni hanno valore.',
+    'Capra sognatrice, questa carta conferma il tuo ricco mondo interiore. Le tue visioni hanno valore.',
     'La compassione della Capra guarisce le ferite – la tua tenerezza è un balsamo per gli altri.',
     'Il tuo senso estetico di Capra abbellisce tutto ciò che tocchi. Questa carta celebra la tua bellezza.',
     'La Capra sa apprezzare i piaceri semplici – questa saggezza ti porta la felicità.',
-    'Come la Capra dal passo sicuro, navighi i terreni difficili con grazia.',
+    'Come la Capra dal passo sicuro, attraversi i terreni difficili con grazia.',
     "L'energia Yin della Capra ti invita alla ricettività e all'introspezione.",
     'Capra, il tuo romanticismo incanta la vita. Questa carta rafforza le tue relazioni amorose.',
     'La perseveranza silenziosa della Capra porta i suoi frutti – continua il tuo cammino unico.',
   ],
   'freeFlow.reveal.chineseZodiac.monkey': [
-    'Scimmia, questa carta gioca con il tuo spirito inventivo. La tua astuzia e adattabilità sono oro puro oggi.',
-    "L'agilità della Scimmia ti permette acrobazie mentali brillanti – risolvi i problemi con creatività.",
+    'Scimmia, questa carta gioca con il tuo spirito inventivo. Oggi la tua astuzia e la tua capacità di adattamento valgono oro.',
+    "L'agilità della Scimmia ti consente brillanti acrobazie mentali – risolvi i problemi con creatività.",
     'Come la Scimmia curiosa, esplora nuove possibilità senza timore oggi.',
     "L'energia della Scimmia rende tutto giocoso – trova la gioia anche nelle sfide.",
     "Scimmia maliziosa, questa carta celebra il tuo senso dell'umorismo. La risata è la tua migliore medicina.",
@@ -6819,26 +6819,26 @@ export const it = {
     "L'astuzia della Scimmia non è mai malevola – la tua intelligenza serve il bene comune.",
   ],
   'freeFlow.reveal.chineseZodiac.rooster': [
-    'Gallo, questa carta affila il tuo occhio per i dettagli. La tua precisione e diligenza sono ricompensate oggi.',
+    'Gallo, questa carta affila il tuo occhio per i dettagli. Oggi la tua precisione e la tua diligenza vengono ricompensate.',
     'Il canto del Gallo annuncia un nuovo inizio – la tua puntualità apre opportunità.',
     'Come il Gallo vigile, la tua consapevolezza acuta ti protegge da errori costosi.',
     "L'energia del Gallo ti ispira a brillare di tutti i tuoi colori – mostrati al meglio.",
     'Gallo sgargiante, questa carta celebra la tua legittima fierezza. Hai guadagnato il diritto di risplendere.',
-    "L'onestà del Gallo è rinfrescante – la tua franchezza diretta chiarisce le situazioni confuse.",
-    'La tua organizzazione di Gallo mette ordine nel caos. Questa carta supporta la tua pianificazione.',
+    "L'onestà del Gallo è rinfrescante – la tua franchezza chiarisce le situazioni confuse.",
+    'La tua organizzazione di Gallo mette ordine nel caos. Questa carta sostiene la tua pianificazione.',
     'Il Gallo lavoratore conosce il valore dello sforzo – i tuoi risultati parlano per te.',
     'Come il Gallo protettore, la tua vigilanza mantiene i tuoi cari al sicuro.',
     "L'energia mattutina del Gallo ti infonde freschezza e ottimismo per la giornata.",
     'Gallo, la tua eleganza attira gli sguardi. Questa carta rafforza la tua immagine pubblica.',
-    'La costanza del Gallo nelle sue routine crea il successo – continua le tue buone abitudini.',
+    'La costanza del Gallo nelle sue routine crea il successo – mantieni le tue buone abitudini.',
   ],
   'freeFlow.reveal.chineseZodiac.dog': [
-    'Cane, questa carta onora la tua lealtà. Il tuo cuore fedele e senso di giustizia brillano oggi.',
+    'Cane, questa carta onora la tua lealtà. Oggi il tuo cuore fedele e il tuo senso di giustizia brillano.',
     'La fedeltà del Cane è leggendaria – i tuoi impegni sinceri creano legami duraturi.',
     'Come il Cane guardiano, la tua protezione si estende a tutti coloro che ami.',
     "L'energia del Cane rafforza la tua bussola morale – fidati del tuo senso del bene.",
     'Cane nobile, questa carta celebra la tua integrità. Sei un pilastro di fiducia per gli altri.',
-    "L'intuizione del Cane rileva le intenzioni nascoste – il tuo fiuto ti protegge dalle delusioni.",
+    "L'intuizione del Cane coglie le intenzioni nascoste – il tuo fiuto ti protegge dalle delusioni.",
     'La tua devozione di Cane ispira reciprocità. Questa carta attira amicizie sincere.',
     'Il Cane conosce il valore del focolare – questa carta rafforza le tue radici familiari.',
     'Come il Cane giocoso, la tua gioia semplice e autentica arricchisce la vita di tutti.',
@@ -6847,7 +6847,7 @@ export const it = {
     'La saggezza del Cane fedele ti guida verso relazioni autentiche e durature.',
   ],
   'freeFlow.reveal.chineseZodiac.pig': [
-    'Maiale, questa carta abbraccia la tua generosità. Il tuo cuore aperto e onestà portano benedizioni.',
+    'Maiale, questa carta abbraccia la tua generosità. Il tuo cuore aperto e la tua onestà portano benedizioni.',
     "L'abbondanza del Maiale si manifesta – la tua prosperità naturale attira ancora più ricchezze.",
     'Come il Maiale generoso, la tua condivisione senza calcoli ti ritorna moltiplicata.',
     "L'energia del Maiale favorisce i piaceri sensuali – gusta le cose buone della vita.",
@@ -6858,14 +6858,14 @@ export const it = {
     'Come il Maiale pacifico, la tua natura accomodante risolve i conflitti dolcemente.',
     "L'energia terrestre del Maiale ti connette ai piaceri semplici e autentici.",
     'Maiale, la tua sincerità tocca i cuori. Questa carta rafforza i tuoi legami affettivi.',
-    'La fortuna del Maiale ti accompagna – le buone fortune si moltiplicano sul tuo cammino.',
+    'La fortuna del Maiale ti accompagna – le occasioni felici si moltiplicano sul tuo cammino.',
   ],
 
   // Chinese Zodiac Section (full reading) - 12 variants each
-  'chineseZodiacSection.title': 'Il Tuo Segno Zodiacale Cinese',
+  'chineseZodiacSection.title': 'Il tuo segno zodiacale cinese',
   'chineseZodiacSection.subtitle':
-    'La saggezza orientale incontra la tradizione del tarocco occidentale',
-  'chineseZodiacSection.yourSign': 'Il Tuo Segno',
+    'La saggezza orientale incontra la tradizione occidentale dei tarocchi',
+  'chineseZodiacSection.yourSign': 'Il tuo segno',
   'chineseZodiacSection.element': 'Elemento',
   'chineseZodiacSection.impulseLabel': 'Il tuo impulso personale',
   'chineseZodiacSection.elements.fire': 'Fuoco',
@@ -6874,57 +6874,57 @@ export const it = {
   'chineseZodiacSection.elements.metal': 'Metallo',
   'chineseZodiacSection.elements.earth': 'Terra',
   'chineseZodiacSection.elementSynergy.title':
-    'Sinergia elementale con le tue carte',
+    'Sinergia degli elementi con le tue carte',
   'chineseZodiacSection.elementSynergy.same':
     'Doppia potenza! Le tue carte amplificano il tuo elemento naturale. Usa questa energia concentrata per decisioni chiare.',
   'chineseZodiacSection.elementSynergy.supports':
-    "Il tuo elemento nutre l'energia delle carte. Sei in grado di attuare attivamente i messaggi.",
+    "Il tuo elemento nutre l'energia delle carte. Puoi mettere in pratica i messaggi con slancio.",
   'chineseZodiacSection.elementSynergy.supported':
-    "L'energia delle carte nutre il tuo elemento. Ricevi questa forza di supporto con apertura.",
+    "L'energia delle carte nutre il tuo elemento. Accogli con apertura questa forza che ti sostiene.",
   'chineseZodiacSection.elementSynergy.weakens':
     "Il tuo elemento sopraffà l'energia delle carte. Fai attenzione a non forzare le cose – lasciale seguire il loro corso.",
   'chineseZodiacSection.elementSynergy.weakened':
-    "L'energia delle carte ti sfida. Questa tensione può portare a importanti impulsi di crescita.",
+    "L'energia delle carte ti sfida. Questa tensione può dare spinte importanti alla tua crescita.",
 
   // Legung result Chinese zodiac impulses (12 variants each)
   'legung.result.chineseZodiac.rat': [
     'La tua energia di Topo porta astuzia e adattabilità a questa lettura. Fidati della tua mente acuta per scoprire opportunità nascoste.',
-    'La vivacità del Topo affina la tua percezione – vedi chiaramente attraverso le complessità di questa lettura.',
+    'La vivacità del Topo affina la tua percezione – vedi con chiarezza oltre le complessità di questa lettura.',
     'Come il Topo ingegnoso, trovi soluzioni creative alle domande che le carte rivelano.',
-    "L'energia del Topo ti rende particolarmente ricettivo alle sottigliezze di questo tiraggio – ogni dettaglio conta.",
-    'Il tuo spirito di Topo rileva le connessioni nascoste tra le carte – fidati delle tue associazioni.',
+    "L'energia del Topo ti rende particolarmente ricettivo alle sottigliezze di questa stesa – ogni dettaglio conta.",
+    'Il tuo spirito di Topo coglie le connessioni nascoste tra le carte – fidati delle tue associazioni.',
     "L'intraprendenza del Topo ti guida verso un'interpretazione pratica e applicabile di questa lettura.",
-    'Topo perspicace, la tua lettura rivela opportunità che altri potrebbero mancare.',
+    'Topo perspicace, la tua lettura rivela opportunità che ad altri potrebbero sfuggire.',
     "L'adattabilità del Topo ti permette di integrare i messaggi talvolta contraddittori delle carte.",
     "Il tuo fascino naturale di Topo facilita l'attuazione dei consigli di questa lettura.",
     'La memoria del Topo ti aiuta a collegare questa lettura alle tue esperienze passate significative.',
-    "L'energia notturna del Topo amplifica gli aspetti intuitivi e misteriosi di questo tiraggio.",
+    "L'energia notturna del Topo amplifica gli aspetti intuitivi e misteriosi di questa stesa.",
     'Topo fortunato, questa lettura ti porta intuizioni preziose per cogliere le buone opportunità.',
   ],
   'legung.result.chineseZodiac.ox': [
     'La tua resistenza di Bue stabilizza questa lettura. La pazienza e la fermezza sono le tue forze oggi.',
     'La forza del Bue ancora questa lettura nella realtà pratica – le tue azioni saranno durature.',
     'Come il Bue metodico, integra i messaggi di questa lettura passo dopo passo, senza fretta.',
-    "L'energia del Bue dà peso e sostanza ai consigli delle carte – meritano considerazione.",
+    "L'energia del Bue dà peso e sostanza ai consigli delle carte: meritano attenzione.",
     'La tua integrità di Bue assicura che applicherai questa lettura con onestà e rettitudine.',
     'La perseveranza del Bue trasforma le intuizioni di questa lettura in risultati tangibili.',
     'Bue paziente, questa lettura ricompensa la tua tenacia – i frutti matureranno a tempo debito.',
     "L'energia terrestre del Bue connette questa lettura ai tuoi bisogni fondamentali e pratici.",
-    'Il tuo senso del dovere di Bue ti guida verso gli aspetti più importanti di questo tiraggio.',
+    'Il tuo senso del dovere di Bue ti guida verso gli aspetti più importanti di questa stesa.',
     'La stabilità del Bue ti permette di assorbire i messaggi profondi senza essere destabilizzato.',
     "L'approccio tradizionale del Bue onora la saggezza ancestrale contenuta nelle carte.",
-    'Bue determinato, questa lettura conferma che la tua via scelta merita il tuo impegno continuo.',
+    'Bue determinato, questa lettura conferma che la via che hai scelto merita il tuo impegno costante.',
   ],
   'legung.result.chineseZodiac.tiger': [
     'La tua audacia di Tigre rafforza questa lettura. Fai passi coraggiosi e fidati della tua leadership naturale.',
-    'Il coraggio della Tigre ti ispira ad agire sui messaggi più audaci di questa lettura.',
+    'Il coraggio della Tigre ti spinge a mettere in pratica i messaggi più audaci di questa lettura.',
     'Come la Tigre che balza con convinzione, cogli le opportunità che le carte rivelano.',
     "L'energia della Tigre infiamma gli aspetti passionali di questa lettura – lasciati ispirare.",
-    'Il tuo magnetismo di Tigre attira le circostanze favorevoli annunciate dalle carte.',
+    'Il tuo magnetismo di Tigre attira le circostanze favorevoli indicate dalle carte.',
     'La protezione della Tigre circonda questa lettura – sei guidato verso scelte sicure e potenti.',
     "Tigre intrepida, questa lettura ti chiama all'azione decisiva – il momento è propizio.",
     "L'indipendenza della Tigre ti permette di interpretare questa lettura secondo la tua saggezza.",
-    'Il tuo istinto di Tigre discerne istantaneamente ciò che risuona vero in questo tiraggio.',
+    'Il tuo istinto di Tigre riconosce subito ciò che suona vero in questa stesa.',
     'La nobiltà della Tigre ti eleva al di sopra delle interpretazioni superficiali verso la verità profonda.',
     "L'energia combattiva della Tigre trasforma le sfide rivelate dalle carte in vittorie.",
     'Tigre maestosa, questa lettura conferma il tuo diritto di regnare sul tuo destino.',
@@ -6933,11 +6933,11 @@ export const it = {
     "La tua sensibilità di Coniglio raffina questa lettura. Usa la tua saggezza diplomatica e il tuo senso dell'armonia.",
     'La delicatezza del Coniglio percepisce le sfumature sottili che questa lettura contiene.',
     'Come il Coniglio intuitivo, fidati delle prime impressioni che le carte ti ispirano.',
-    "L'energia del Coniglio addolcisce i messaggi difficili di questa lettura in guide costruttive.",
-    'Il tuo raffinamento di Coniglio apprezza la bellezza simbolica presente in questo tiraggio.',
+    "L'energia del Coniglio trasforma i messaggi difficili di questa lettura in indicazioni costruttive.",
+    'La tua raffinatezza di Coniglio apprezza la bellezza simbolica presente in questa stesa.',
     "La prudenza del Coniglio ti guida verso un'applicazione saggia e misurata di questa lettura.",
-    'Coniglio diplomatico, questa lettura ti aiuta a navigare le situazioni relazionali delicate.',
-    "L'energia lunare del Coniglio amplifica gli aspetti femminili e ricettivi di questo tiraggio.",
+    'Coniglio diplomatico, questa lettura ti aiuta a gestire le situazioni delicate nelle relazioni.',
+    "L'energia lunare del Coniglio amplifica gli aspetti femminili e ricettivi di questa stesa.",
     'La tua empatia di Coniglio ti connette profondamente alle emozioni evocate dalle carte.',
     'La creatività del Coniglio trasforma le intuizioni di questa lettura in espressioni artistiche.',
     "L'armonia del Coniglio cerca naturalmente l'equilibrio nei messaggi talvolta contrastanti.",
@@ -6948,13 +6948,13 @@ export const it = {
     "Il soffio del Drago anima questa lettura con un'energia trasformatrice straordinaria.",
     'Come il Drago celeste, eleva la tua interpretazione verso le più alte possibilità.',
     "L'energia del Drago amplifica ogni carta – i messaggi sono più potenti del solito.",
-    'Il tuo carisma di Drago attira verso di te la realizzazione delle previsioni favorevoli.',
-    'La maestosità del Drago ti pone naturalmente al centro degli eventi annunciati.',
+    'Il tuo carisma di Drago ti aiuta a cogliere gli sviluppi favorevoli indicati dalle carte.',
+    'La maestosità del Drago ti pone naturalmente al centro degli sviluppi indicati.',
     'Drago imperiale, questa lettura conferma il tuo destino straordinario e il tuo potenziale unico.',
     "L'energia celeste del Drago connette questa lettura alle dimensioni spirituali superiori.",
     'Il tuo potere di Drago trasforma gli ostacoli rivelati in opportunità di crescita.',
     'La saggezza antica del Drago ti aiuta a interpretare i simboli più misteriosi.',
-    "L'abbondanza del Drago si manifesta nelle promesse di prosperità di questo tiraggio.",
+    "L'abbondanza del Drago si manifesta nelle promesse di prosperità di questa stesa.",
     'Drago magnifico, questa lettura celebra la tua grandezza innata e il tuo destino luminoso.',
   ],
   'legung.result.chineseZodiac.snake': [
@@ -6962,11 +6962,11 @@ export const it = {
     'Lo sguardo penetrante del Serpente vede oltre i significati superficiali delle carte.',
     'Come il Serpente mistico, percepisci le correnti nascoste che attraversano questa lettura.',
     "L'energia del Serpente rivela le verità che le carte sussurrano tra le righe.",
-    "Il tuo discernimento di Serpente separa l'essenziale dal superfluo in questo tiraggio.",
-    'La pazienza del Serpente ti guida verso il momento perfetto per agire su queste rivelazioni.',
+    "Il tuo discernimento di Serpente separa l'essenziale dal superfluo in questa stesa.",
+    'La pazienza del Serpente ti guida verso il momento perfetto per agire in base a queste rivelazioni.',
     'Serpente chiaroveggente, questa lettura conferma i tuoi presentimenti più profondi.',
-    "L'energia di trasformazione del Serpente ti prepara ai cambiamenti annunciati.",
-    'Il tuo magnetismo di Serpente attira le circostanze favorevoli menzionate nelle carte.',
+    "L'energia di trasformazione del Serpente ti prepara ai cambiamenti indicati.",
+    'Il tuo magnetismo di Serpente attira le circostanze favorevoli indicate dalle carte.',
     'La saggezza del Serpente ti protegge dalle interpretazioni affrettate o ingannevoli.',
     "L'energia kundalini del Serpente eleva questa lettura verso una comprensione spirituale.",
     "Serpente saggio, questa lettura onora la tua connessione profonda ai misteri dell'esistenza.",
@@ -6975,32 +6975,32 @@ export const it = {
     'La tua energia di Cavallo anima questa lettura. Lascia fluire il tuo desiderio di libertà e gioia di vivere.',
     'Il galoppo del Cavallo infonde dinamismo e movimento ai messaggi di questa lettura.',
     'Come il Cavallo libero, questa lettura ti invita a esplorare nuovi territori.',
-    "L'energia del Cavallo trasforma i consigli statici in appelli all'azione avventurosa.",
+    "L'energia del Cavallo trasforma i consigli statici in inviti all'azione e all'avventura.",
     'Il tuo entusiasmo di Cavallo colora questa lettura di ottimismo e possibilità infinite.',
-    'La nobiltà del Cavallo ti eleva verso gli aspetti più onorevoli di questo tiraggio.',
+    'La nobiltà del Cavallo ti eleva verso gli aspetti più onorevoli di questa stesa.',
     'Cavallo focoso, questa lettura celebra il tuo spirito indomabile e la tua sete di vivere.',
     "L'energia sociale del Cavallo sottolinea gli aspetti relazionali e comunitari.",
     "La tua indipendenza di Cavallo ti guida verso un'interpretazione personale e autentica.",
-    'La velocità del Cavallo accelera la manifestazione delle promesse contenute nelle carte.',
-    "L'energia laboriosa del Cavallo ti motiva a mettere queste intuizioni in azione produttiva.",
+    'La velocità del Cavallo accelera la realizzazione di ciò che le carte suggeriscono.',
+    "L'energia laboriosa del Cavallo ti motiva a tradurre queste intuizioni in azioni concrete.",
     'Cavallo ardente, questa lettura conferma che la libertà è il tuo cammino verso la realizzazione.',
   ],
   'legung.result.chineseZodiac.goat': [
     'La tua creatività di Capra nutre questa lettura. La tua sensibilità artistica apre nuove prospettive.',
-    'La dolcezza della Capra addolcisce i messaggi più diretti in guide amorevoli.',
-    'Come la Capra contemplativa, lascia che questa lettura si infonda dolcemente nella tua coscienza.',
+    'La dolcezza della Capra trasforma i messaggi più diretti in indicazioni amorevoli.',
+    'Come la Capra contemplativa, lascia che questa lettura penetri dolcemente nella tua coscienza.',
     "L'energia della Capra favorisce un'interpretazione poetica e immaginativa delle carte.",
-    'Il tuo senso estetico di Capra percepisce la bellezza simbolica nascosta in questo tiraggio.',
+    'Il tuo senso estetico di Capra percepisce la bellezza simbolica nascosta in questa stesa.',
     'La compassione della Capra ti apre agli aspetti emotivi profondi di questa lettura.',
-    'Capra sognatrice, questa lettura convalida le tue aspirazioni più tenere e romantiche.',
-    "L'energia Yin della Capra ti invita a ricevere passivamente i messaggi prima di agire.",
-    'La tua empatia di Capra ti connette alle dimensioni relazionali di questo tiraggio.',
+    'Capra sognatrice, questa lettura conferma le tue aspirazioni più tenere e romantiche.',
+    "L'energia Yin della Capra ti invita ad accogliere i messaggi con calma prima di agire.",
+    'La tua empatia di Capra ti connette alle dimensioni relazionali di questa stesa.',
     'La tranquillità della Capra ti permette di assorbire questa lettura senza stress né urgenza.',
     "L'energia artistica della Capra trasforma queste intuizioni in ispirazione creativa.",
-    'Capra sensibile, questa lettura onora il tuo ricco mondo interiore sfumato.',
+    'Capra sensibile, questa lettura onora il tuo mondo interiore, ricco di sfumature.',
   ],
   'legung.result.chineseZodiac.monkey': [
-    "Il tuo genio di Scimmia arricchisce questa lettura. Usa il tuo spirito inventivo e l'astuzia giocosa.",
+    "Il tuo genio di Scimmia arricchisce questa lettura. Usa il tuo spirito inventivo e la tua astuzia giocosa.",
     "L'agilità mentale della Scimmia ti permette di vedere le carte da angolazioni inaspettate.",
     'Come la Scimmia curiosa, esplora tutti gli strati di significato di questa lettura.',
     "L'energia della Scimmia rende questa interpretazione più leggera e accessibile.",
@@ -7008,123 +7008,123 @@ export const it = {
     "L'umorismo della Scimmia ti aiuta a non prendere troppo sul serio i messaggi difficili.",
     'Scimmia brillante, questa lettura rivela soluzioni ingegnose alle tue domande.',
     "L'energia sociale della Scimmia sottolinea come condividere queste intuizioni possa arricchire gli altri.",
-    "La tua adattabilità di Scimmia ti permette di regolare l'interpretazione secondo i tuoi bisogni mutevoli.",
+    "La tua adattabilità di Scimmia ti permette di adattare l'interpretazione secondo i tuoi bisogni mutevoli.",
     'La curiosità della Scimmia ti invita ad approfondire la tua ricerca oltre questa lettura.',
-    "L'energia yang della Scimmia dinamizza gli aspetti attivi e pratici di questo tiraggio.",
+    "L'energia yang della Scimmia dà slancio agli aspetti attivi e pratici di questa stesa.",
     'Scimmia astuta, questa lettura conferma che la tua intelligenza è il tuo più grande pregio.',
   ],
   'legung.result.chineseZodiac.rooster': [
-    'La tua precisione di Gallo affina questa lettura. Il tuo occhio per i dettagli e la diligenza sono ricompensati oggi.',
+    'La tua precisione di Gallo affina questa lettura. Oggi la tua attenzione ai dettagli e la tua diligenza vengono ricompensate.',
     'La vigilanza del Gallo cattura ogni sfumatura e simbolo significativo nelle carte.',
-    'Come il Gallo mattiniero, questa lettura annuncia un nuovo inizio luminoso.',
-    "L'energia del Gallo ti ispira a organizzare e strutturare i messaggi di questo tiraggio.",
+    'Come il Gallo mattiniero, questa lettura indica un nuovo inizio luminoso.',
+    "L'energia del Gallo ti ispira a organizzare e strutturare i messaggi di questa stesa.",
     'La tua onestà di Gallo ti guida verso le interpretazioni più vere e dirette.',
     'La fierezza del Gallo ti ricorda di valorizzare le conferme positive di questa lettura.',
     'Gallo osservatore, questa lettura ricompensa la tua attenzione ai dettagli significativi.',
     "L'energia metodica del Gallo trasforma queste intuizioni in piani d'azione concreti.",
-    'Il tuo senso del tempismo di Gallo riconosce i momenti propizi annunciati dalle carte.',
-    'La diligenza del Gallo ti motiverà ad applicare coscienziosamente questi consigli.',
-    "L'energia solare del Gallo illumina gli aspetti più positivi di questo tiraggio.",
+    'Il tuo senso del tempismo di Gallo riconosce i momenti propizi indicati dalle carte.',
+    'La diligenza del Gallo ti spinge ad applicare questi consigli con coscienza.',
+    "L'energia solare del Gallo illumina gli aspetti più positivi di questa stesa.",
     'Gallo fiero, questa lettura celebra i tuoi successi e il tuo potenziale brillante.',
   ],
   'legung.result.chineseZodiac.dog': [
-    'La tua lealtà di Cane nobilita questa lettura. Il tuo cuore fedele e senso di giustizia brillano particolarmente.',
-    'La fedeltà del Cane assicura che onorerai gli impegni ispirati da questo tiraggio.',
+    'La tua lealtà di Cane nobilita questa lettura. Il tuo cuore fedele e il tuo senso di giustizia brillano in modo particolare.',
+    'La fedeltà del Cane assicura che onorerai gli impegni ispirati da questa stesa.',
     'Come il Cane protettore, questa lettura ti guida verso ciò che protegge i tuoi interessi.',
     "L'energia del Cane rafforza gli aspetti etici e morali dei messaggi ricevuti.",
-    'La tua intuizione di Cane rileva i consigli più autentici e sinceri.',
+    'La tua intuizione di Cane riconosce i consigli più autentici e sinceri.',
     'La devozione del Cane ti connette profondamente agli aspetti relazionali di questa lettura.',
     'Cane nobile, questa lettura onora i tuoi valori e la tua integrità incrollabile.',
     "L'energia protettiva del Cane circonda le decisioni che questa lettura ti ispira.",
     'Il tuo senso di giustizia di Cane valuta equamente tutte le prospettive offerte.',
-    "La lealtà del Cane verso te stesso ti guida verso un'interpretazione benevola.",
-    "L'energia guardiana del Cane veglia sull'applicazione saggia di questi consigli.",
+    "La lealtà del Cane, rivolta anche a te stesso, ti guida verso un'interpretazione benevola.",
+    "L'istinto protettivo del Cane veglia sull'applicazione saggia di questi consigli.",
     'Cane fedele, questa lettura conferma che le tue relazioni sincere sono il tuo più grande tesoro.',
   ],
   'legung.result.chineseZodiac.pig': [
-    "La tua generosità di Maiale benedice questa lettura. Il tuo cuore aperto e l'onestà aprono tutte le porte.",
-    "L'abbondanza del Maiale si riflette nelle promesse di prosperità di questo tiraggio.",
+    "La tua generosità di Maiale benedice questa lettura. Il tuo cuore aperto e la tua onestà aprono tutte le porte.",
+    "L'abbondanza del Maiale si riflette nelle promesse di prosperità di questa stesa.",
     'Come il Maiale generoso, questa lettura ti invita a condividere le tue benedizioni.',
-    "L'energia del Maiale favorisce gli aspetti sensuali e i piaceri della vita annunciati.",
+    "L'energia del Maiale mette in risalto la sensualità e i piaceri della vita.",
     'Il tuo ottimismo di Maiale colora questa lettura di possibilità gioiose e festive.',
     'La sincerità del Maiale ti guida verso le interpretazioni più oneste e vere.',
-    "Maiale fortunato, questa lettura attira l'abbondanza e le buone fortune verso di te.",
-    "L'energia terrestre del Maiale connette questo tiraggio ai bisogni materiali e pratici.",
-    'Il tuo cuore aperto di Maiale accoglie anche i messaggi difficili con accettazione.',
+    "Maiale fortunato, questa lettura richiama verso di te l'abbondanza e la buona sorte.",
+    "L'energia terrestre del Maiale connette questa stesa ai bisogni materiali e pratici.",
+    'Il tuo cuore aperto di Maiale accoglie con serenità anche i messaggi difficili.',
     'La pazienza del Maiale ti ricorda che le cose migliori arrivano a tempo debito.',
     "L'energia festiva del Maiale trasforma questa lettura in una celebrazione di possibilità.",
     'Maiale benedetto, questa lettura conferma che la tua generosità ti ritorna moltiplicata.',
   ],
 
   // East-West Element Harmony
-  'chineseZodiacSection.eastWest.title': 'Armonia degli Elementi Est-Ovest',
-  'chineseZodiacSection.eastWest.types.identical': 'Armonia Perfetta',
-  'chineseZodiacSection.eastWest.types.productive': 'Sinergia Produttiva',
+  'chineseZodiacSection.eastWest.title': 'Armonia degli elementi Est-Ovest',
+  'chineseZodiacSection.eastWest.types.identical': 'Armonia perfetta',
+  'chineseZodiacSection.eastWest.types.productive': 'Sinergia produttiva',
   'chineseZodiacSection.eastWest.types.neutral': 'Neutrale',
-  'chineseZodiacSection.eastWest.types.conflicting': 'Tensione Creativa',
+  'chineseZodiacSection.eastWest.types.conflicting': 'Tensione creativa',
   'chineseZodiacSection.eastWest.messages.identical':
-    "Il tuo elemento occidentale e cinese sono identici! Questo raro allineamento ti conferisce un'energia eccezionalmente focalizzata e armoniosa. Le tue forze interiori sono perfettamente bilanciate.",
+    "Il tuo elemento occidentale e quello cinese coincidono! Questo raro allineamento ti dona un'energia eccezionalmente concentrata e armoniosa. Le tue forze interiori sono in perfetto equilibrio.",
   'chineseZodiacSection.eastWest.messages.productive':
     'I tuoi elementi si nutrono a vicenda nel ciclo naturale. Est e Ovest lavorano insieme dentro di te per favorire crescita e progresso.',
   'chineseZodiacSection.eastWest.messages.neutral':
-    'I tuoi elementi orientali e occidentali esistono indipendentemente. Questa neutralità ti dà la libertà di passare flessibilmente tra diverse qualità di energia.',
+    "I tuoi elementi orientale e occidentale sono indipendenti l'uno dall'altro. Questa neutralità ti lascia libero di passare con flessibilità da una qualità di energia all'altra.",
   'chineseZodiacSection.eastWest.messages.conflicting':
-    'I tuoi elementi creano una tensione dinamica tra Est e Ovest. Questa frizione non è uno svantaggio – guida la trasformazione e lo sviluppo personale profondo.',
+    'I tuoi elementi creano una tensione dinamica tra Est e Ovest. Questa frizione non è uno svantaggio: alimenta la trasformazione e una profonda crescita personale.',
 
   // PDF East-West Harmony Deep Dive Page
-  'pdf.eastWest.pageTitle': 'Armonia degli Elementi Est-Ovest',
+  'pdf.eastWest.pageTitle': 'Armonia degli elementi Est-Ovest',
   'pdf.eastWest.pageSubtitle':
     'La connessione tra astrologia occidentale e cinese',
   'pdf.eastWest.western': 'Occidentale',
   'pdf.eastWest.chinese': 'Cinese',
-  'pdf.eastWest.cycleName': 'Il Ciclo dei Cinque Elementi',
+  'pdf.eastWest.cycleName': 'Il ciclo dei cinque elementi',
   'pdf.eastWest.cycleIntro':
-    "Nel sistema cinese, ogni elemento nutre il successivo in un ciclo eterno: Il Legno nutre il Fuoco, il Fuoco crea la Terra, la Terra genera il Metallo, il Metallo raccoglie l'Acqua, l'Acqua nutre il Legno.",
+    "Nel sistema cinese, ogni elemento nutre il successivo in un ciclo eterno: il Legno nutre il Fuoco, il Fuoco crea la Terra, la Terra genera il Metallo, il Metallo raccoglie l'Acqua, l'Acqua nutre il Legno.",
   'pdf.eastWest.cycleLoop': 'Il ciclo continua',
-  'pdf.eastWest.insightTitle': 'La Tua Chiave Energetica Personale',
+  'pdf.eastWest.insightTitle': 'La tua chiave energetica personale',
   'pdf.eastWest.footerNote':
     "Questa analisi collega due antiche tradizioni di saggezza. L'armonia dei tuoi elementi influenza come affronti le sfide e riconosci le opportunità.",
-  'pdf.eastWest.harmony.identical.title': '☯ Armonia degli Elementi Perfetta',
+  'pdf.eastWest.harmony.identical.title': '☯ Armonia perfetta degli elementi',
   'pdf.eastWest.harmony.productive.title':
-    '⇄ Sinergia degli Elementi Produttiva',
-  'pdf.eastWest.harmony.neutral.title': '○ Equilibrio degli Elementi Neutro',
+    '⇄ Sinergia produttiva degli elementi',
+  'pdf.eastWest.harmony.neutral.title': '○ Equilibrio neutro degli elementi',
   'pdf.eastWest.harmony.conflicting.title':
-    '⊘ Tensione degli Elementi Dinamica',
+    '⊘ Tensione dinamica degli elementi',
   'pdf.eastWest.insight.identical':
-    'Con elementi identici in entrambe le tradizioni, possiedi una rara unità energetica. Il tuo mondo interiore ed esteriore sono perfettamente sincronizzati. Usa questa chiarezza per agire con decisione.',
+    'Con elementi identici in entrambe le tradizioni, possiedi una rara unità energetica. Il tuo mondo interiore e quello esteriore sono perfettamente sincronizzati. Usa questa chiarezza per agire con decisione.',
   'pdf.eastWest.insight.productive':
-    "I tuoi elementi sono in scambio produttivo. Come in natura, dove un elemento nutre l'altro, la tua energia scorre costantemente in avanti. Questo ti dà un potere di crescita naturale.",
+    "I tuoi elementi si scambiano energia in modo produttivo. Come in natura, dove un elemento nutre l'altro, la tua energia scorre costantemente in avanti. Questo ti dona una naturale spinta alla crescita.",
   'pdf.eastWest.insight.neutral':
-    'I tuoi elementi esistono in pacifica coesistenza. Questo ti conferisce flessibilità e adattabilità – puoi attivare diverse qualità di energia a seconda della situazione, senza conflitti interni.',
+    'I tuoi elementi convivono pacificamente. Questo ti conferisce flessibilità e adattabilità – puoi attivare diverse qualità di energia a seconda della situazione, senza conflitti interni.',
   'pdf.eastWest.insight.conflicting':
-    "La tua tensione elementare non è uno svantaggio, ma un motore di trasformazione. Come fuoco e acqua insieme creano vapore – un'energia nuova e potente – questa frizione spinge la tua crescita personale.",
+    "La tensione tra i tuoi elementi non è uno svantaggio, ma un motore di trasformazione. Come fuoco e acqua insieme creano vapore – un'energia nuova e potente – questa frizione spinge la tua crescita personale.",
 
   // Onboarding Tour
   'tour.welcome.title': 'Benvenuto su 4mytarot.com',
   'tour.welcome.description':
     'Scopri la nostra piattaforma di autoriflessione basata sui tarocchi. Ti mostriamo le funzioni più importanti in questo breve tour.',
-  'tour.reading.title': 'Inizia una Lettura',
+  'tour.reading.title': 'Inizia una lettura',
   'tour.reading.description':
-    'Estrai carte dei tarocchi per temi come amore, carriera o decisioni. Scegli tra la lettura gratuita a 3 carte o layout premium con 5 carte.',
-  'tour.themes.title': '7 Aree della Vita',
+    'Estrai le carte dei tarocchi su temi come amore, carriera o decisioni. Scegli tra la lettura gratuita a 3 carte e le stese Premium a 5 carte.',
+  'tour.themes.title': '7 aree della vita',
   'tour.themes.description':
     'Scegli tra amore, carriera, decisione, personalità, famiglia, spiritualità o fai una domanda generale – ogni area ha interpretazioni uniche.',
-  'tour.astro.title': 'Integrazione Astrologica',
+  'tour.astro.title': 'Integrazione astrologica',
   'tour.astro.description':
-    'Collega il tuo segno solare e lunare alla tua lettura. Gli utenti premium ricevono sinergie astro personalizzate e analisi degli elementi.',
-  'tour.lexicon.title': 'Lessico dei Tarocchi',
+    'Collega il tuo segno solare e lunare alla tua lettura. Gli utenti Premium ricevono sinergie astrologiche personalizzate e analisi degli elementi.',
+  'tour.lexicon.title': 'Lessico dei tarocchi',
   'tour.lexicon.description':
     'Esplora tutte le 78 carte con significati dettagliati, domande di riflessione e contesti psicologici – gratis e senza registrazione.',
-  'tour.premium.title': 'Funzionalità Premium',
+  'tour.premium.title': 'Funzioni Premium',
   'tour.premium.description':
-    "Sblocca layout a 5 carte, prospettive a 3 mesi, raccomandazioni d'azione e download PDF. Inizia 7 giorni per soli 1,99€.",
-  'tour.dashboard.title': 'Dashboard Personale',
+    "Sblocca le stese a 5 carte, le prospettive a 3 mesi, i consigli pratici e il download in PDF. Prova 7 giorni a soli 1,99€.",
+  'tour.dashboard.title': 'Dashboard personale',
   'tour.dashboard.description':
-    'Come abbonato, salva tutte le letture, segui le statistiche delle carte e ricevi impulsi settimanali e mensili esclusivi.',
-  'tour.weekly.title': 'Impulsi Settimanali e Mensili',
+    'Da abbonato puoi salvare tutte le letture, seguire le statistiche delle carte e ricevere impulsi settimanali e mensili esclusivi.',
+  'tour.weekly.title': 'Impulsi settimanali e mensili',
   'tour.weekly.description':
-    'Gli utenti premium ricevono messaggi personalizzati basati sul loro profilo astro – via email e nella dashboard.',
-  'tour.pdf.title': 'Esportazione PDF e Archivio',
+    'Gli utenti Premium ricevono messaggi personalizzati basati sul loro profilo astrale, via email e nella dashboard.',
+  'tour.pdf.title': 'Esportazione PDF e archivio',
   'tour.pdf.description':
     'Scarica le tue letture come PDF di alta qualità e accedi al tuo archivio personale in qualsiasi momento.',
   'tour.faq.title': 'Aiuto e FAQ',
@@ -7133,8 +7133,8 @@ export const it = {
   'tour.next': 'Avanti',
   'tour.prev': 'Indietro',
   'tour.skip': 'Salta',
-  'tour.finish': 'Termina Tour',
-  'tour.startButton': 'Inizia Tour della Piattaforma',
+  'tour.finish': 'Termina il tour',
+  'tour.startButton': 'Inizia il tour della piattaforma',
 
   // Weekly Energy Curve
   'weeklyEnergy.highest': 'Massima',
@@ -7157,28 +7157,28 @@ export const it = {
   'weekdays.sun': 'Dom',
 
   // Daily Tarot-Astro Fusion
-  'dailyFusion.title': 'Tarocchi & Stelle',
+  'dailyFusion.title': 'Tarocchi e stelle',
   'dailyFusion.subtitle': 'La tua energia giornaliera combinata',
   'dailyFusion.cardOfTheDay': 'Carta del giorno',
   'dailyFusion.astroEnergy': 'Energia astrale',
   'dailyFusion.fusionNarrative': 'Il tuo messaggio di oggi',
-  'dailyFusion.elementHarmony': 'Armonia elementale',
+  'dailyFusion.elementHarmony': 'Armonia degli elementi',
   'dailyFusion.todayAdvice': 'Impulso quotidiano',
-  'dailyFusion.generate': 'Ottieni energia giornaliera',
+  'dailyFusion.generate': 'Scopri la tua energia del giorno',
   'dailyFusion.generated': 'Energia giornaliera generata',
   'dailyFusion.generatedDescription':
-    'La tua combinazione personale Tarocchi-Astro è pronta.',
+    'La tua combinazione personale di tarocchi e astrologia è pronta.',
   'dailyFusion.generateError':
     "Errore nella generazione dell'energia giornaliera.",
   'dailyFusion.premiumRequired':
-    'Questa funzione è disponibile esclusivamente per i membri premium.',
+    'Questa funzione è riservata ai membri Premium.',
   'dailyFusion.astroProfileRequired':
     'Configura prima il tuo profilo astrale per ricevere contenuti personalizzati.',
   'dailyFusion.readyTitle': 'La tua energia giornaliera ti aspetta',
   'dailyFusion.readyDescription':
     'Combina la saggezza delle carte dei tarocchi con la tua energia astrale personale.',
   'dailyFusion.harmony.identical': 'Risonanza perfetta',
-  'dailyFusion.harmony.supportive': 'Energia di supporto',
+  'dailyFusion.harmony.supportive': 'Energia di sostegno',
   'dailyFusion.harmony.neutral': 'Connessione neutra',
   'dailyFusion.harmony.challenging': 'Tensione trasformativa',
   'dailyFusion.harmonyDescription.identical':
@@ -7192,35 +7192,35 @@ export const it = {
   'dailyFusion.exportPdf': 'Salva come PDF',
   'dailyFusion.pdfExported': 'PDF esportato',
   'dailyFusion.pdfExportedDescription':
-    'La tua Fusione Tarocchi-Astro è stata salvata come PDF.',
+    'La tua fusione di tarocchi e astrologia è stata salvata in PDF.',
   'dailyFusion.pdfExportError': 'Errore durante la creazione del PDF.',
   'dailyFusion.pdfClosing':
-    'La connessione dei Tarocchi e delle stelle ti mostra la via verso la tua verità interiore.',
+    "L'unione di tarocchi e stelle ti mostra la via verso la tua verità interiore.",
   'dailyFusion.yourCard': 'La tua carta',
-  'elementHarmony.title': 'Armonia elementale',
+  'elementHarmony.title': 'Armonia degli elementi',
   'elementHarmony.fire': 'Energia del fuoco',
   'elementHarmony.water': "Energia dell'acqua",
   'elementHarmony.air': "Energia dell'aria",
   'elementHarmony.earth': 'Energia della terra',
   'elementHarmony.harmonious': 'Armonioso',
   'elementHarmony.creative_tension': 'Tensione creativa',
-  'elementHarmony.challenging': 'Sfidante',
+  'elementHarmony.challenging': 'Impegnativo',
   'elementHarmony.neutral': 'Neutrale',
   'elementHarmony.defaultDescription':
-    'Gli elementi della tua carta e segno zodiacale creano una dinamica energetica unica per oggi.',
+    'Gli elementi della tua carta e del tuo segno zodiacale creano oggi una dinamica energetica unica.',
   'elementHarmony.harmoniousDescription':
-    'I tuoi elementi sono in perfetta armonia – condizioni ideali per manifestazione e creatività.',
+    'I tuoi elementi sono in perfetta armonia – condizioni ideali per realizzare e creare.',
   'elementHarmony.creative_tensionDescription':
-    'La tensione tra elementi promuove crescita e nuove prospettive.',
+    'La tensione tra gli elementi favorisce la crescita e apre nuove prospettive.',
   'elementHarmony.challengingDescription':
     'Gli elementi opposti invitano alla trasformazione – usa questa energia per cambiamenti profondi.',
   'elementHarmony.neutralDescription':
-    'Gli elementi sono in relazione equilibrata – un giorno di flessibilità ed equilibrio.',
+    'Gli elementi sono in equilibrio tra loro: una giornata di flessibilità e armonia.',
   'lunarRitual.newMoon': 'Luna nuova',
   'lunarRitual.newMoonIntention': 'Intenzione di luna nuova',
   'lunarRitual.newMoonMessage':
     'La luna nuova è un momento di nuovi inizi. Usa questa carta come stella guida per le tue intenzioni nel prossimo ciclo lunare.',
-  'lunarRitual.setIntention': 'Imposta la tua intenzione',
+  'lunarRitual.setIntention': 'Fissa la tua intenzione',
   'moonPhase.new_moon': 'Luna nuova',
   'moonPhase.waxing_crescent': 'Luna crescente',
   'moonPhase.first_quarter': 'Primo quarto',
@@ -7239,15 +7239,15 @@ export const it = {
   'personalSummaryTeaser.badge': 'Sintesi con IA',
   'personalSummaryTeaser.title': 'Il tuo riepilogo personale',
   'personalSummaryTeaser.description':
-    'La nostra IA analizza le tue letture, il profilo astrale e le tendenze – creando una sintesi su misura con domande di riflessione concrete.',
+    'La nostra IA analizza le tue letture, il profilo astrale e le tendenze e crea una sintesi su misura con domande di riflessione concrete.',
   'personalSummaryTeaser.feature1': 'Intuizioni da tutte le tue letture',
-  'personalSummaryTeaser.feature2': 'Tendenze attuali e pattern ricorrenti',
+  'personalSummaryTeaser.feature2': 'Tendenze attuali e schemi ricorrenti',
   'personalSummaryTeaser.feature3': 'Domande di riflessione personali',
   'personalSummaryTeaser.cta': 'Scopri Premium',
   'personalSummaryTeaser.previewTitle': 'La tua sintesi',
   'personalSummaryTeaser.previewSubtitle': 'Basata sul tuo profilo',
   'personalSummaryTeaser.exampleText':
-    'Le tue letture recenti rivelano un tema chiaro: il desiderio di maggiore chiarezza nelle decisioni professionali. La presenza ricorrente delle Spade indica pensiero analitico...',
+    'Le tue letture recenti rivelano un tema chiaro: il desiderio di maggiore chiarezza nelle decisioni professionali. La presenza ricorrente delle Spade indica un pensiero analitico...',
   'personalSummaryTeaser.focusPoint1': 'Chiarezza professionale',
   'personalSummaryTeaser.focusPoint2': "Rafforzare l'intuizione",
   'personalSummaryTeaser.focusPoint3': 'Trovare equilibrio',
@@ -7256,14 +7256,14 @@ export const it = {
     'Cosa faresti se non avessi paura?',
 
   // Digital Analysis Section (Homepage)
-  'digitalAnalysis.badge': 'NUOVO: Funzione Premium',
+  'digitalAnalysis.badge': 'NUOVO: funzione Premium',
   'digitalAnalysis.title': 'Analisi personale digitale',
   'digitalAnalysis.titleHighlight': 'quando vuoi andare più a fondo',
   'digitalAnalysis.leadText':
     "Alcune domande richiedono più di un rapido impulso. Con l'analisi personale digitale, ricevi un'interpretazione strutturata di tarocchi e astrologia che affronta specificamente la tua situazione attuale.",
   'digitalAnalysis.availabilityText':
     "L'analisi viene creata digitalmente, è personalizzata per te e disponibile in qualsiasi momento. Senza chiamate. Senza appuntamenti. Senza impegno.",
-  'digitalAnalysis.whatToExpect': 'Cosa aspettarsi',
+  'digitalAnalysis.whatToExpect': 'Cosa ti aspetta',
   'digitalAnalysis.tarot.title': 'Tarocchi – Interpretazione digitale',
   'digitalAnalysis.tarot.item1': '3–5 carte per la tua domanda attuale',
   'digitalAnalysis.tarot.item2': 'Valutazione chiara della tua situazione',
@@ -7271,19 +7271,19 @@ export const it = {
     'Intuizioni sulle dinamiche interne, blocchi e opportunità',
   'digitalAnalysis.tarot.item4': 'Impulsi concreti per il tuo prossimo passo',
   'digitalAnalysis.astro.title': 'Contesto astrologico',
-  'digitalAnalysis.astro.item1': 'Prospettiva simbolica della tua fase attuale',
+  'digitalAnalysis.astro.item1': 'Uno sguardo simbolico sulla tua fase attuale',
   'digitalAnalysis.astro.item2': 'Qualità del tempo e direzione di sviluppo',
   'digitalAnalysis.astro.item3':
     'Connessione tra astrologia occidentale e cinese',
   'digitalAnalysis.synthesis':
-    "I tarocchi rivelano il tema. L'astrologia fornisce il contesto. Insieme emerge la chiarezza.",
+    "I tarocchi rivelano il tema. L'astrologia fornisce il contesto. Insieme portano chiarezza.",
   'digitalAnalysis.suitableFor': 'Adatto per domande su',
   'digitalAnalysis.topic.love': 'Amore e relazioni',
   'digitalAnalysis.topic.career': 'Carriera e vocazione',
   'digitalAnalysis.topic.decisions': 'Decisioni e direzione',
   'digitalAnalysis.topic.growth': 'Blocchi interni e crescita personale',
   'digitalAnalysis.disclaimer':
-    "Questa analisi serve per l'autoriflessione e l'orientamento. Non sostituisce consulenza, terapia o previsioni, ma ti supporta nel gestire la tua situazione in modo più consapevole.",
+    "Questa analisi serve per l'autoriflessione e l'orientamento. Non sostituisce una consulenza, una terapia o una previsione, ma ti aiuta ad affrontare la tua situazione in modo più consapevole.",
   'digitalAnalysis.priceBadge': "Incluso nell'abbonamento",
   'digitalAnalysis.feature.instant': 'Disponibile subito',
   'digitalAnalysis.feature.premium': 'Solo Premium',
@@ -7293,178 +7293,178 @@ export const it = {
 
   // Horoscope SEO Meta-Tags (CTR-ottimizzato)
   'horoscope.overview.meta.title':
-    'Oroscopi {year}: Giornaliero, Settimanale & Aree di Vita | 4mytarot.com',
+    'Oroscopo {year}: del giorno, settimanale, amore e lavoro | 4mytarot',
   'horoscope.overview.meta.description':
-    'Oroscopi gratuiti per tutti i 12 segni: giornaliero, settimanale, amore, carriera e salute, con la posizione attuale della Luna.',
+    'Oroscopo gratis per tutti i 12 segni: oroscopo di oggi, settimanale, amore, lavoro e salute, con la posizione attuale della Luna.',
   'horoscope.weekly.meta.title':
-    'Oroscopo Settimanale {sign} | Questa Settimana | 4mytarot.com',
+    'Oroscopo settimanale {sign}: la tua settimana | 4mytarot',
   'horoscope.weekly.meta.description':
-    'Il tuo oroscopo settimanale gratuito per {sign}. Opportunità, sfide e consigli cosmici per i prossimi giorni. Leggi ora.',
+    'Il tuo oroscopo settimanale gratuito per {sign}: opportunità, sfide e consigli cosmici per i prossimi giorni. Leggilo ora.',
   'horoscope.lifeArea.love.meta.title':
-    'Oroscopo Amore {sign} | Relazione & Romanticismo | 4mytarot.com',
+    "Oroscopo dell'amore {sign}: coppia e single | 4mytarot",
   'horoscope.lifeArea.love.meta.description':
-    'Oroscopo amore per {sign} oggi. Scopri cosa riservano le stelle per la tua relazione, single e connessioni emotive.',
+    "Oroscopo dell'amore di oggi per {sign}: scopri gli influssi delle stelle sulla tua relazione, sulla vita da single e sui legami emotivi.",
   'horoscope.lifeArea.career.meta.title':
-    'Oroscopo Carriera {sign} | Lavoro & Successo | 4mytarot.com',
+    'Oroscopo del lavoro {sign}: carriera e successo | 4mytarot',
   'horoscope.lifeArea.career.meta.description':
-    'Oroscopo carriera per {sign}. Opportunità professionali, sfide e tempistiche ottimali per decisioni importanti.',
+    'Oroscopo del lavoro per {sign}: opportunità professionali, sfide e momenti favorevoli per le decisioni importanti.',
   'horoscope.lifeArea.finance.meta.title':
-    'Oroscopo Finanze {sign} | Soldi & Prosperità | 4mytarot.com',
+    'Oroscopo delle finanze {sign}: soldi e prosperità | 4mytarot',
   'horoscope.lifeArea.finance.meta.description':
-    'Oroscopo finanze per {sign}. Influenze cosmiche su denaro, investimenti e decisioni finanziarie. Oggi e questa settimana.',
+    'Oroscopo delle finanze per {sign}: influssi astrali su denaro, investimenti e scelte economiche, oggi e questa settimana.',
   'horoscope.lifeArea.health.meta.title':
-    'Oroscopo Salute {sign} | Benessere | 4mytarot.com',
+    'Oroscopo della salute {sign}: energia e benessere | 4mytarot',
   'horoscope.lifeArea.health.meta.description':
-    'Oroscopo salute per {sign}. Energia, vitalità e consigli benessere basati sulle stelle. Vivi consapevolmente.',
+    'Oroscopo della salute per {sign}: energia, vitalità e consigli di benessere ispirati alle stelle. Vivi in modo consapevole.',
 
   // Tarot Online Landing Page - SEO ottimizzato "Estrarre Carte dei Tarocchi", "Estrazione Tarocchi"
   'tarotOnline.meta.title':
     'Tarocchi online: estrai le carte e leggile subito | 4mytarot',
   'tarotOnline.meta.description':
     'Tarocchi online con tutte le 78 carte: scegli una stesa, estrai le carte e leggile subito, su amore, lavoro o una decisione. Anonimo e senza registrazione.',
-  'tarotOnline.h1': 'Estrarre Carte dei Tarocchi – Online, Gratis & Immediato',
+  'tarotOnline.h1': 'Estrarre le carte dei tarocchi online – gratis e subito',
   'tarotOnline.intro.text':
-    'Estrai le tue carte dei tarocchi online ora – gratis e immediato! Estrarre carte dei tarocchi è il tuo metodo diretto per ottenere chiarezza su amore, lavoro e domande di vita. Su 4mytarot.com puoi estrarre carte dei tarocchi senza registrazione e ricevere la tua interpretazione personale immediatamente.',
-  'tarotOnline.cta.button': 'Estrai Carte dei Tarocchi – Gratis',
-  'tarotOnline.whyOnline.title': 'Perché Estrarre Carte dei Tarocchi Online?',
+    "Estrai subito le tue carte dei tarocchi online, gratis! Le carte ti aiutano a fare chiarezza su amore, lavoro e grandi domande della vita. Su 4mytarot.com puoi estrarre le carte dei tarocchi senza registrazione e ricevere all'istante la tua interpretazione personale.",
+  'tarotOnline.cta.button': 'Estrai le carte dei tarocchi gratis',
+  'tarotOnline.whyOnline.title': 'Perché estrarre le carte dei tarocchi online?',
   'tarotOnline.whyOnline.intro':
-    'Estrarre carte dei tarocchi online ti dà chiarezza rapida – esattamente quando ne hai bisogno. Lettura carte senza tempi di attesa, senza appuntamenti, e al tuo ritmo.',
+    'Estrarre le carte dei tarocchi online ti dà chiarezza in poco tempo, proprio quando ne hai bisogno. Una lettura senza attese, senza appuntamenti e al tuo ritmo.',
   'tarotOnline.whyOnline.fast': 'Veloce e disponibile in qualsiasi momento',
-  'tarotOnline.whyOnline.device': 'Funziona su telefono, tablet o laptop',
+  'tarotOnline.whyOnline.device': 'Funziona su smartphone, tablet e computer',
   'tarotOnline.whyOnline.anonymous': 'Anonimo e privato',
-  'tarotOnline.whyOnline.direct': 'Risposte dirette su amore, lavoro e futuro',
-  'tarotOnline.whyOnline.free': 'Inizia gratis, approfondisci opzionalmente',
-  'tarotOnline.whatIsTarot.title': 'Spiegazione dei Tarocchi: Cosa Sono?',
+  'tarotOnline.whyOnline.direct': 'Spunti diretti su amore, lavoro e futuro',
+  'tarotOnline.whyOnline.free': 'Inizia gratis, approfondisci se vuoi',
+  'tarotOnline.whatIsTarot.title': 'Che cosa sono i tarocchi?',
   'tarotOnline.whatIsTarot.subtitle': 'Una breve spiegazione dei tarocchi',
   'tarotOnline.whatIsTarot.text':
-    "I Tarocchi sono un sistema di 78 carte simboliche usato per l'autoriflessione da secoli. Questa spiegazione dei tarocchi mostra: Le immagini e gli archetipi ti aiutano a vedere la tua situazione più chiaramente. Se vuoi imparare a leggere i tarocchi, la nostra piattaforma è l'inizio perfetto.",
-  'tarotOnline.howItWorks.title': 'Come Funzionano i Tuoi Tarocchi Online',
+    "I tarocchi sono un mazzo di 78 carte simboliche, usato da secoli anche per la riflessione personale. Le loro immagini e i loro archetipi ti aiutano a vedere la tua situazione con più chiarezza. Se vuoi imparare a leggere i tarocchi, la nostra piattaforma è il punto di partenza ideale.",
+  'tarotOnline.howItWorks.title': 'Come funzionano i tarocchi online',
   'tarotOnline.howItWorks.step1.title': 'Scegli una stesa',
   'tarotOnline.howItWorks.step1.description':
-    'Per esempio carta del giorno, amore o sì-no',
+    'Ad esempio carta del giorno, amore o sì o no',
   'tarotOnline.howItWorks.step2.title': 'Concentrati',
   'tarotOnline.howItWorks.step2.description': 'Sulla tua domanda',
   'tarotOnline.howItWorks.step3.title': 'Estrai le tue carte',
   'tarotOnline.howItWorks.step3.description':
-    'Estrai carte dei tarocchi online',
+    'Pesca le carte con un clic',
   'tarotOnline.howItWorks.step4.title': 'Ricevi la tua lettura',
   'tarotOnline.howItWorks.step4.description':
     "La tua interpretazione personale all'istante",
-  'tarotOnline.whyUs.title': 'Perché Tarocchi Online su 4mytarot.com?',
+  'tarotOnline.whyUs.title': 'Perché i tarocchi online su 4mytarot.com?',
   'tarotOnline.whyUs.text':
-    'Su 4mytarot.com ottieni letture dei tarocchi chiare e comprensibili – senza segreti. Puoi iniziare immediatamente, senza registrazione, e ricevere impulsi intuitivi che ti aiutano davvero.',
-  'tarotOnline.faq.title': 'Domande Frequenti sui Tarocchi Online',
-  'tarotOnline.faq.serious.question': 'I tarocchi online sono seri?',
+    'Su 4mytarot.com ricevi letture dei tarocchi chiare e comprensibili, senza misteri. Puoi iniziare subito, senza registrazione, e ricevere spunti intuitivi che ti aiutano davvero.',
+  'tarotOnline.faq.title': 'Domande frequenti sui tarocchi online',
+  'tarotOnline.faq.serious.question': 'I tarocchi online sono affidabili?',
   'tarotOnline.faq.serious.answer':
-    "I tarocchi online servono per l'autoriflessione e possono aiutare a guadagnare nuove prospettive.",
+    "I tarocchi online servono per l'autoriflessione e possono aiutarti a trovare nuove prospettive.",
   'tarotOnline.faq.frequency.question':
     'Quanto spesso posso fare una lettura dei tarocchi?',
   'tarotOnline.faq.frequency.answer':
-    "Tutte le volte che vuoi – l'importante è prendersi tempo per l'interpretazione.",
-  'tarotOnline.faq.benefit.question': 'Cosa mi dà una lettura dei tarocchi?',
+    "Tutte le volte che vuoi: l'importante è prendersi il tempo per l'interpretazione.",
+  'tarotOnline.faq.benefit.question': 'A cosa serve una lettura dei tarocchi?',
   'tarotOnline.faq.benefit.answer':
     'I tarocchi possono darti chiarezza, orientamento e nuovi impulsi.',
   'tarotOnline.finalCta.text':
-    'Sei a un punto di svolta o cerchi chiarezza? Estrai le tue carte dei tarocchi ora – semplice, gratis e diretto.',
-  'tarotOnline.finalCta.button': 'Inizia Lettura Tarocchi Online',
-  'tarotOnline.finalCta.title': 'Pronto per il tuo viaggio nei Tarocchi?',
+    'Sei a un punto di svolta o cerchi chiarezza? Estrai ora le tue carte dei tarocchi: semplice, gratis e immediato.',
+  'tarotOnline.finalCta.button': 'Inizia la lettura dei tarocchi online',
+  'tarotOnline.finalCta.title': 'Pronto per il tuo viaggio nei tarocchi?',
 
   // Tarot Online - Card Preview Banner
-  'tarotOnline.cardPreview.title': '78 Carte ti Aspettano',
+  'tarotOnline.cardPreview.title': '78 carte ti aspettano',
   'tarotOnline.cardPreview.subtitle':
     'Scopri il classico mazzo Rider-Waite con illustrazioni uniche',
   'tarotOnline.cardPreview.exploreAll': 'Esplora tutte le carte',
 
   // Tarot Online - Benefits Grid - SEO ottimizzato per "Estrarre Carte dei Tarocchi", "Lettura Carte"
-  'tarotOnline.benefits.title': 'Perché Estrarre Carte dei Tarocchi Online?',
-  'tarotOnline.benefits.subtitle': 'Tutti i vantaggi di estrarre carte online',
-  'tarotOnline.benefits.available.title': 'Sempre Disponibile',
+  'tarotOnline.benefits.title': 'Perché estrarre le carte dei tarocchi online?',
+  'tarotOnline.benefits.subtitle': 'Tutti i vantaggi della lettura online',
+  'tarotOnline.benefits.available.title': 'Sempre disponibile',
   'tarotOnline.benefits.available.desc':
-    'Estrai carte quando cerchi chiarezza – 24/7 senza attese',
-  'tarotOnline.benefits.device.title': 'Su Qualsiasi Dispositivo',
+    'Estrai le carte quando cerchi chiarezza, 24 ore su 24, senza attese',
+  'tarotOnline.benefits.device.title': 'Su qualsiasi dispositivo',
   'tarotOnline.benefits.device.desc':
-    'Smartphone, tablet o computer – la tua lettura carte sempre con te',
-  'tarotOnline.benefits.anonymous.title': 'Anonimo e Privato',
+    'Smartphone, tablet o computer: la tua lettura sempre con te',
+  'tarotOnline.benefits.anonymous.title': 'Anonimo e privato',
   'tarotOnline.benefits.anonymous.desc':
-    'Estrai carte dei tarocchi gratis senza registrazione – le tue domande restano segrete',
-  'tarotOnline.benefits.instant.title': 'Risposte Istantanee',
+    'Estrai le carte dei tarocchi gratis, senza registrazione: le tue domande restano private',
+  'tarotOnline.benefits.instant.title': 'Risposte immediate',
   'tarotOnline.benefits.instant.desc':
-    'La tua lettura carte appare in secondi – senza attese, senza appuntamenti',
-  'tarotOnline.benefits.free.title': 'Lettura Carte Gratis',
+    'La tua lettura è pronta in pochi secondi, senza attese né appuntamenti',
+  'tarotOnline.benefits.free.title': 'Lettura gratuita',
   'tarotOnline.benefits.free.desc':
-    'Lettura a 3 carte senza registrazione – estrai carte gratis ora',
-  'tarotOnline.benefits.ai.title': 'Analisi Intelligente',
+    'Stesa a 3 carte senza registrazione: estrai le carte gratis ora',
+  'tarotOnline.benefits.ai.title': 'Analisi intelligente',
   'tarotOnline.benefits.ai.desc':
-    'Interpretazioni personalizzate con IA basate sul tuo profilo',
+    "Interpretazioni personalizzate con l'IA, basate sul tuo profilo",
 
   // Tarot Online - Spreads Section
-  'tarotOnline.spreads.title': 'Scegli la Tua Stesa',
+  'tarotOnline.spreads.title': 'Scegli la tua stesa',
   'tarotOnline.spreads.subtitle':
     "Dalla carta del giorno rapida all'analisi approfondita",
-  'tarotOnline.spreads.dailyCard.title': 'Carta del Giorno',
+  'tarotOnline.spreads.dailyCard.title': 'Carta del giorno',
   'tarotOnline.spreads.dailyCard.desc':
-    'Una carta per ispirazione e orientamento quotidiano',
-  'tarotOnline.spreads.dailyCard.cards': '1 Carta',
-  'tarotOnline.spreads.dailyCard.cta': 'Estrai Carta del Giorno',
-  'tarotOnline.spreads.basic.title': 'Lettura 3 Carte',
+    'Una carta al giorno per ispirazione e orientamento',
+  'tarotOnline.spreads.dailyCard.cards': '1 carta',
+  'tarotOnline.spreads.dailyCard.cta': 'Estrai la carta del giorno',
+  'tarotOnline.spreads.basic.title': 'Lettura a 3 carte',
   'tarotOnline.spreads.basic.desc':
-    'Passato, presente, futuro – per domande concrete di vita',
-  'tarotOnline.spreads.basic.cards': '3 Carte',
-  'tarotOnline.spreads.basic.cta': 'Inizia Lettura',
+    'Passato, presente, futuro – per le domande concrete della vita',
+  'tarotOnline.spreads.basic.cards': '3 carte',
+  'tarotOnline.spreads.basic.cta': 'Inizia la lettura',
   'tarotOnline.spreads.loveCross.title': "Croce dell'Amore",
   'tarotOnline.spreads.loveCross.desc':
     '5 carte per domande profonde sulle relazioni',
-  'tarotOnline.spreads.loveCross.cards': '5 Carte',
+  'tarotOnline.spreads.loveCross.cards': '5 carte',
   'tarotOnline.spreads.loveCross.badge': 'Premium',
   'tarotOnline.spreads.loveCross.cta': 'Scopri Premium',
   'tarotOnline.spreads.decisionMirror.title': 'Specchio Decisionale',
   'tarotOnline.spreads.decisionMirror.desc':
     'Opportunità, rischio e nucleo interiore – per decisioni difficili',
-  'tarotOnline.spreads.decisionMirror.cards': '3 Carte',
+  'tarotOnline.spreads.decisionMirror.cards': '3 carte',
   'tarotOnline.spreads.decisionMirror.badge': 'Abbonamento',
-  'tarotOnline.spreads.decisionMirror.cta': 'Scopri di Più',
+  'tarotOnline.spreads.decisionMirror.cta': 'Scopri di più',
 
   // Tarot Online - What is Tarot (enhanced)
-  'tarotOnline.whatIsTarot.intro': "L'Arte dei Tarocchi",
+  'tarotOnline.whatIsTarot.intro': "L'arte dei tarocchi",
   'tarotOnline.whatIsTarot.majorArcana': '22 Arcani Maggiori',
-  'tarotOnline.whatIsTarot.majorArcanaDesc': 'Archetipi della Vita',
+  'tarotOnline.whatIsTarot.majorArcanaDesc': 'Archetipi della vita',
   'tarotOnline.whatIsTarot.minorArcana': '56 Arcani Minori',
-  'tarotOnline.whatIsTarot.minorArcanaDesc': 'Situazioni Quotidiane',
+  'tarotOnline.whatIsTarot.minorArcanaDesc': 'Situazioni quotidiane',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'In Solo 4 Semplici Passi',
+  'tarotOnline.howItWorks.intro': 'In soli 4 semplici passi',
 
   // Tarot Online - Comparison Section
-  'tarotOnline.comparison.title': 'Tarocchi Online vs. Tradizionali',
+  'tarotOnline.comparison.title': 'Tarocchi online o tradizionali?',
   'tarotOnline.comparison.subtitle':
     'Perché sempre più persone scelgono di estrarre le carte online',
-  'tarotOnline.comparison.traditional.title': 'Lettura Tradizionale',
+  'tarotOnline.comparison.traditional.title': 'Lettura tradizionale',
   'tarotOnline.comparison.online.title': 'Online su 4mytarot.com',
   'tarotOnline.comparison.appointment.traditional': 'Appuntamento necessario',
   'tarotOnline.comparison.appointment.online':
     'Disponibile in qualsiasi momento',
-  'tarotOnline.comparison.privacy.traditional': 'Persona sconosciuta',
+  'tarotOnline.comparison.privacy.traditional': 'Davanti a uno sconosciuto',
   'tarotOnline.comparison.privacy.online': 'Anonimo e privato',
-  'tarotOnline.comparison.cost.traditional': 'Costo per sessione',
+  'tarotOnline.comparison.cost.traditional': 'Si paga ogni seduta',
   'tarotOnline.comparison.cost.online': 'Inizio gratuito',
   'tarotOnline.comparison.interpretation.traditional':
     'Interpretazione soggettiva',
   'tarotOnline.comparison.interpretation.online': 'Analisi coerente',
   'tarotOnline.comparison.archive.traditional':
-    'Nessuna possibilità di rivedere',
+    'Niente da rileggere in seguito',
   'tarotOnline.comparison.archive.online': 'Salva le tue letture',
 
   // Tarot Online - Extended FAQ
   'tarotOnline.faq.spreads.question':
-    'Qual è la differenza tra letture a 3 e 5 carte?',
+    'Qual è la differenza tra la lettura a 3 e quella a 5 carte?',
   'tarotOnline.faq.spreads.answer':
-    "La lettura a 3 carte mostra passato, presente e futuro – ideale per orientamento rapido. La lettura a 5 carte (Croce dell'Amore) offre prospettive aggiuntive come ostacoli e influenze nascoste – perfetta per domande più complesse.",
+    "La lettura a 3 carte mostra passato, presente e futuro – ideale per orientarti rapidamente. La lettura a 5 carte (Croce dell'Amore) offre prospettive aggiuntive come ostacoli e influenze nascoste – perfetta per domande più complesse.",
   'tarotOnline.faq.experience.question':
-    'Ho bisogno di esperienza con i tarocchi?',
+    'Serve esperienza con i tarocchi?',
   'tarotOnline.faq.experience.answer':
     'No, la nostra piattaforma spiega ogni carta in modo comprensibile. Ricevi interpretazioni chiare senza conoscenze pregresse – il simbolismo viene tradotto per te.',
   'tarotOnline.faq.others.question':
-    'Posso fare letture di tarocchi per altre persone?',
+    'Posso leggere i tarocchi per altre persone?',
   'tarotOnline.faq.others.answer':
     "Sì, puoi pensare a un'altra persona mentre estrai le carte. L'importante è formulare una domanda chiara e gestire le informazioni con rispetto.",
 
@@ -7472,29 +7472,29 @@ export const it = {
   'tarotFree.meta.title': 'Tarocchi gratis senza registrazione: cosa include | 4mytarot',
   'tarotFree.meta.description':
     'Cosa è gratis qui e cosa aggiunge Premium: la stesa di 3 carte e la carta del giorno restano gratuite, senza registrazione né costi nascosti.',
-  'tarotFree.h1': 'Tarocchi Gratis – Senza Registrazione',
+  'tarotFree.h1': 'Tarocchi gratis – senza registrazione',
   'tarotFree.intro.text':
-    'Estrai le tue carte dei tarocchi ora – completamente gratis e senza registrazione. Ottieni impulsi personali istantanei per la tua situazione attuale.',
-  'tarotFree.cta.button': 'Estrai Carte Gratis',
-  'tarotFree.cta.final': 'Inizia Ora – 100% Gratis',
+    'Estrai ora le tue carte dei tarocchi, completamente gratis e senza registrazione. Ricevi subito spunti personali sulla tua situazione attuale.',
+  'tarotFree.cta.button': 'Estrai le carte gratis',
+  'tarotFree.cta.final': 'Inizia ora – 100% gratis',
 
-  'tarotFree.freeFeatures.title': 'Cosa è Gratis?',
+  'tarotFree.freeFeatures.title': 'Che cosa è gratis?',
   'tarotFree.freeFeatures.subtitle':
     'Tutto ciò di cui hai bisogno per iniziare',
-  'tarotFree.freeFeatures.reading.title': 'Lettura a 3 Carte',
+  'tarotFree.freeFeatures.reading.title': 'Lettura a 3 carte',
   'tarotFree.freeFeatures.reading.desc':
-    'Passato, Presente, Futuro – senza costi',
-  'tarotFree.freeFeatures.daily.title': 'Carta del Giorno',
+    'Passato, presente, futuro – senza costi',
+  'tarotFree.freeFeatures.daily.title': 'Carta del giorno',
   'tarotFree.freeFeatures.daily.desc':
     'Ispirazione quotidiana completamente gratis',
-  'tarotFree.freeFeatures.noSignup.title': 'Nessuna Registrazione',
+  'tarotFree.freeFeatures.noSignup.title': 'Nessuna registrazione',
   'tarotFree.freeFeatures.noSignup.desc':
     'Inizia subito, nessuna registrazione richiesta',
-  'tarotFree.freeFeatures.noHidden.title': 'Nessun Costo Nascosto',
+  'tarotFree.freeFeatures.noHidden.title': 'Nessun costo nascosto',
   'tarotFree.freeFeatures.noHidden.desc':
-    'Trasparente: Gratis significa gratis',
+    'Trasparenza: gratis significa gratis',
 
-  'tarotFree.whyFree.title': 'Perché Tarocchi Gratis Online?',
+  'tarotFree.whyFree.title': 'Perché i tarocchi gratis online?',
   'tarotFree.whyFree.subtitle': 'I vantaggi della nostra offerta gratuita',
   'tarotFree.whyFree.anytime':
     'Disponibile in qualsiasi momento – giorno e notte',
@@ -7503,54 +7503,54 @@ export const it = {
   'tarotFree.whyFree.instant': 'Lettura istantanea – nessuna attesa',
   'tarotFree.whyFree.test': 'Perfetto per provare – senza rischi',
   'tarotFree.whyFree.quality':
-    'Interpretazioni di qualità – nonostante sia gratis',
+    'Interpretazioni di qualità, anche se gratis',
 
-  'tarotFree.comparison.title': 'Gratis vs. Premium',
+  'tarotFree.comparison.title': 'Gratis o Premium?',
   'tarotFree.comparison.subtitle':
-    'Panoramica trasparente di tutte le funzionalità',
-  'tarotFree.comparison.free.title': 'Funzionalità Gratis',
+    'Panoramica trasparente di tutte le funzioni',
+  'tarotFree.comparison.free.title': 'Funzioni gratuite',
   'tarotFree.comparison.premium.title': 'Vantaggi Premium',
-  'tarotFree.comparison.feature.threeCard': 'Lettura a 3 Carte',
-  'tarotFree.comparison.feature.dailyCard': 'Carta del Giorno',
+  'tarotFree.comparison.feature.threeCard': 'Lettura a 3 carte',
+  'tarotFree.comparison.feature.dailyCard': 'Carta del giorno',
   'tarotFree.comparison.feature.fiveCard':
-    "Lettura a 5 Carte (Croce dell'Amore)",
-  'tarotFree.comparison.feature.celtic': 'Croce Celtica (10 Carte)',
+    "Lettura a 5 carte (Croce dell'Amore)",
+  'tarotFree.comparison.feature.celtic': 'Croce Celtica (10 carte)',
   'tarotFree.comparison.feature.decision': 'Specchio Decisionale',
-  'tarotFree.comparison.feature.astro': 'Sinergia Astro Personalizzata',
-  'tarotFree.comparison.feature.save': 'Salva Letture',
-  'tarotFree.comparison.feature.impulse': 'Impulsi Mensili',
-  'tarotFree.comparison.moreInfo': 'Scopri di Più su Premium',
+  'tarotFree.comparison.feature.astro': 'Sinergia astrologica personalizzata',
+  'tarotFree.comparison.feature.save': 'Salvataggio delle letture',
+  'tarotFree.comparison.feature.impulse': 'Impulsi mensili',
+  'tarotFree.comparison.moreInfo': 'Scopri di più su Premium',
 
-  'tarotFree.faq.title': 'Domande Frequenti',
+  'tarotFree.faq.title': 'Domande frequenti',
   'tarotFree.faq.reallyFree.question': 'È davvero gratis?',
   'tarotFree.faq.reallyFree.answer':
-    'Sì! La lettura a 3 carte e la carta del giorno sono permanentemente gratuite – senza costi nascosti o abbonamento obbligatorio.',
+    'Sì! La lettura a 3 carte e la carta del giorno sono gratuite per sempre, senza costi nascosti né abbonamento obbligatorio.',
   'tarotFree.faq.signup.question': 'Devo registrarmi?',
   'tarotFree.faq.signup.answer':
-    'No, puoi iniziare subito. Non è richiesta registrazione per le funzionalità gratuite.',
+    'No, puoi iniziare subito. Per le funzioni gratuite non serve registrarsi.',
   'tarotFree.faq.hidden.question': 'Ci sono costi nascosti?',
   'tarotFree.faq.hidden.answer':
-    'No. Offriamo funzionalità premium opzionali, ma le funzioni di base rimangono permanentemente gratuite.',
+    'No. Offriamo funzioni Premium facoltative, ma quelle di base restano gratuite per sempre.',
   'tarotFree.faq.difference.question': 'Qual è la differenza con Premium?',
   'tarotFree.faq.difference.answer':
-    'Premium offre letture estese (5+ carte), personalizzazione astrologica, funzione di salvataggio e impulsi mensili. La lettura base rimane gratuita.',
+    'Premium offre stese più ampie (5 o più carte), personalizzazione astrologica, salvataggio delle letture e impulsi mensili. La lettura di base resta gratuita.',
   'tarotFree.faq.data.question': 'Cosa succede ai miei dati?',
   'tarotFree.faq.data.answer':
-    'Quando usi le funzionalità gratuite senza registrazione, non vengono memorizzati dati personali. Le tue domande e letture sono completamente anonime.',
+    'Quando usi le funzioni gratuite senza registrazione, non memorizziamo alcun dato personale. Le tue domande e letture sono completamente anonime.',
 
   // Chinese Zodiac Overview
-  'chineseZodiac.overview.badge': 'Astrologia Cinese',
+  'chineseZodiac.overview.badge': 'Astrologia cinese',
   'chineseZodiac.overview.title': 'I 12 segni dello zodiaco cinese',
   'chineseZodiac.overview.subtitle':
-    'Scopri il tuo segno zodiacale cinese e impara il suo significato per personalità, compatibilità e fortuna.',
+    'Scopri il tuo segno zodiacale cinese e cosa dice della tua personalità, della compatibilità e della fortuna.',
   'chineseZodiac.overview.learnMore': 'Scopri di più',
   'chineseZodiac.overview.info.title': 'Qual è il tuo segno zodiacale cinese?',
   'chineseZodiac.overview.info.description':
-    'Il tuo segno zodiacale cinese si basa sul tuo anno di nascita in un ciclo di 12 anni. Ogni segno è assegnato a un elemento (Legno, Fuoco, Terra, Metallo, Acqua) e una polarità Yin-Yang.',
+    'Il tuo segno zodiacale cinese si basa sul tuo anno di nascita in un ciclo di 12 anni. Ogni segno è associato a un elemento (Legno, Fuoco, Terra, Metallo, Acqua) e a una polarità Yin-Yang.',
   'chineseZodiac.overview.meta.title':
-    'Segni Zodiacali Cinesi: 12 Animali | 4mytarot.com',
+    'Oroscopo cinese: i 12 segni e il loro significato | 4mytarot',
   'chineseZodiac.overview.meta.description':
-    'Scopri i 12 segni dello zodiaco cinese: carattere, numeri fortunati, colori fortunati e compatibilità.',
+    "Oroscopo cinese: scopri il tuo segno in base all'anno di nascita e i 12 animali dello zodiaco cinese, con carattere, numeri e colori fortunati e compatibilità.",
 
   // Yin Yang
   'yinYang.yin': 'Yin',
@@ -7563,42 +7563,42 @@ export const it = {
   'tarotOnline.stats.variants.label': 'Varianti di testo',
   'tarotOnline.stats.variants.desc': 'Interpretazioni uniche',
   'tarotOnline.stats.cards.value': '78',
-  'tarotOnline.stats.cards.label': 'Carte dei Tarocchi',
+  'tarotOnline.stats.cards.label': 'Carte dei tarocchi',
   'tarotOnline.stats.cards.desc': 'Mazzo completo',
   'tarotOnline.stats.contexts.value': '6',
   'tarotOnline.stats.contexts.label': 'Contesti',
-  'tarotOnline.stats.contexts.desc': 'Per carta disponibili',
+  'tarotOnline.stats.contexts.desc': 'Disponibili per ogni carta',
   'tarotOnline.stats.languages.value': '6',
   'tarotOnline.stats.languages.label': 'Lingue',
   'tarotOnline.stats.languages.desc': 'Accessibile in tutto il mondo',
   'tarotOnline.stats.tagline':
-    'Ogni carta con 36 moduli di testo diversi. Matematicamente unico.',
+    'Ogni carta ha 36 moduli di testo diversi: un sistema matematicamente unico.',
   'tarotOnline.stats.stylesNote':
-    '6 stili: Diretto, Fluido, Riflessivo, Mistico, Contemporaneo ed Empatico – nessuna lettura è uguale',
+    "6 stili: diretto, fluido, riflessivo, mistico, contemporaneo ed empatico – nessuna lettura è uguale all'altra",
   'tarotOnline.comparison.depth.traditional':
     'Limitato alle conoscenze di una persona',
   'tarotOnline.comparison.depth.online': '22.500+ varianti di interpretazione',
 
   // Why Us Page
   'whyUs.meta.title':
-    'Perché 4mytarot.com? | 22.500+ Varianti per Letture Uniche',
+    'Perché 4mytarot? Oltre 22.500 varianti per letture uniche',
   'whyUs.meta.description':
-    'Scopri cosa rende unico il nostro sistema di tarocchi: 22.500+ varianti di testo, 6 lingue, 6 stili. Più profondità dei consulenti umani.',
+    'Scopri cosa rende unico il nostro sistema di tarocchi online: oltre 22.500 varianti di testo, 6 lingue e 6 stili. Più profondità di un singolo consulente.',
   'whyUs.hero.badge': 'Matematicamente unico',
   'whyUs.hero.title': 'Perché 4mytarot.com?',
   'whyUs.hero.subtitle':
-    '22.500+ varianti di interpretazione uniche – ogni lettura è composta individualmente.',
+    '22.500+ varianti di interpretazione uniche – ogni lettura è composta su misura.',
   'whyUs.hero.clarification':
     'Nessuna lettura generica – ogni risposta è adattata al tuo tema, alla tua lingua e al tuo stile personale.',
   'whyUs.stats.variants.value': '22.500+',
   'whyUs.stats.variants.label': 'Varianti di testo',
   'whyUs.stats.variants.desc': 'Interpretazioni uniche',
   'whyUs.stats.cards.value': '78',
-  'whyUs.stats.cards.label': 'Carte dei Tarocchi',
+  'whyUs.stats.cards.label': 'Carte dei tarocchi',
   'whyUs.stats.cards.desc': 'Mazzo completo',
   'whyUs.stats.contexts.value': '6',
   'whyUs.stats.contexts.label': 'Contesti',
-  'whyUs.stats.contexts.desc': 'Per carta disponibili',
+  'whyUs.stats.contexts.desc': 'Disponibili per ogni carta',
   'whyUs.stats.languages.value': '6',
   'whyUs.stats.languages.label': 'Lingue',
   'whyUs.stats.languages.desc': 'Accessibile in tutto il mondo',
@@ -7607,38 +7607,38 @@ export const it = {
   'whyUs.math.badge': 'Il calcolo',
   'whyUs.math.title': 'Come nascono 22.500+ varianti?',
   'whyUs.math.subtitle':
-    'Ogni carta, ogni contesto, ogni stile – combinati in profondità unica.',
+    'Ogni carta, ogni contesto, ogni stile – combinati per una profondità unica.',
   'whyUs.math.perLanguage': 'per lingua',
   'whyUs.math.cardInterpretations': 'interpretazioni di carte',
   'whyUs.math.closingImpulses': 'impulsi di chiusura',
-  'whyUs.math.cards.title': '78 Carte dei Tarocchi',
+  'whyUs.math.cards.title': '78 carte dei tarocchi',
   'whyUs.math.cards.desc':
     'Il mazzo Rider-Waite completo – 22 Arcani Maggiori e 56 Arcani Minori.',
-  'whyUs.math.contexts.title': '6 Campi di contesto',
+  'whyUs.math.contexts.title': '6 contesti di lettura',
   'whyUs.math.contexts.desc':
-    'Dritto, Invertito, Consiglio, Amore, Carriera e Spiritualità.',
-  'whyUs.math.styles.title': '6 Direzioni di stile',
+    'Dritta, rovesciata, consiglio, amore, carriera e spiritualità.',
+  'whyUs.math.styles.title': '6 stili di scrittura',
   'whyUs.math.styles.desc':
-    'Diretto, Fluido, Riflessivo, Mistico, Contemporaneo ed Empatico – per ogni tipo di lettura.',
-  'whyUs.math.languages.title': '6 Lingue',
+    'Diretto, fluido, riflessivo, mistico, contemporaneo ed empatico – per ogni tipo di lettura.',
+  'whyUs.math.languages.title': '6 lingue',
   'whyUs.math.languages.desc':
-    'Tedesco, Inglese, Spagnolo, Francese, Italiano e Turco.',
+    'Tedesco, inglese, spagnolo, francese, italiano e turco.',
   'whyUs.contexts.title': '6 Contesti per carta',
   'whyUs.contexts.subtitle':
     'Ognuna delle 78 carte è interpretata in 6 contesti di vita diversi.',
-  'whyUs.contexts.upright': 'Dritto',
-  'whyUs.contexts.reversed': 'Invertito',
+  'whyUs.contexts.upright': 'Dritta',
+  'whyUs.contexts.reversed': 'Rovesciata',
   'whyUs.contexts.advice': 'Consiglio',
   'whyUs.contexts.love': 'Amore',
   'whyUs.contexts.career': 'Carriera',
   'whyUs.contexts.spiritual': 'Spiritualità',
   'whyUs.styles.badge': 'Varietà di stili',
-  'whyUs.styles.title': '6 Direzioni di stile',
+  'whyUs.styles.title': '6 stili di scrittura',
   'whyUs.styles.subtitle':
     'Ogni interpretazione esiste in 6 stili di scrittura diversi.',
   'whyUs.styles.direct.name': 'Diretto',
   'whyUs.styles.direct.desc':
-    'Dichiarazioni chiare e concise senza giri di parole. Ideale per chiarezza rapida.',
+    'Frasi chiare e concise, senza giri di parole. Ideale per fare chiarezza in fretta.',
   'whyUs.styles.flowing.name': 'Fluido',
   'whyUs.styles.flowing.desc':
     'Linguaggio dolce e invitante che ti guida delicatamente attraverso il significato.',
@@ -7655,7 +7655,7 @@ export const it = {
   'whyUs.styles.empathic.desc':
     'Parole compassionevoli e premurose che sostengono e incoraggiano emotivamente.',
   'whyUs.styles.tagline':
-    'Nessuna lettura è mai uguale – grazie alla selezione casuale di 6 prospettive.',
+    "Nessuna lettura è mai uguale all'altra, grazie alla selezione casuale tra 6 prospettive.",
   'whyUs.compare.title': 'Cosa ci distingue',
   'whyUs.compare.subtitle':
     'Confronto con altre piattaforme di tarocchi online.',
@@ -7663,7 +7663,7 @@ export const it = {
   'whyUs.compare.platform': '4mytarot.com',
   'whyUs.compare.others': 'Altri',
   'whyUs.compare.variants': '22.500+ varianti di testo',
-  'whyUs.compare.styles': '6 diverse direzioni di stile',
+  'whyUs.compare.styles': '6 stili di scrittura diversi',
   'whyUs.compare.astroFusion': 'Fusione astrologica Est-Ovest',
   'whyUs.compare.chineseZodiac': 'Segno zodiacale cinese',
   'whyUs.compare.sixLanguages': '6 lingue disponibili',
@@ -7682,38 +7682,38 @@ export const it = {
     'Nessun giorno no – sempre la stessa profondità e precisione.',
   'whyUs.vsHuman.depth.title': 'Profondità imbattibile',
   'whyUs.vsHuman.depth.desc':
-    '22.500+ varianti – più di quanto chiunque possa conoscere.',
+    '22.500+ varianti – più di quante una persona possa conoscerne.',
   'whyUs.vsHuman.objectivity.title': 'Obiettività completa',
   'whyUs.vsHuman.objectivity.desc':
-    'Nessuna colorazione personale – solo il simbolismo puro.',
+    'Nessuna influenza personale – solo il simbolismo puro.',
   'whyUs.finalCta.title': 'Scopri la differenza',
   'whyUs.finalCta.subtitle':
-    'Inizia ora con una lettura di 3 carte gratuita e verifica tu stesso.',
+    'Inizia ora con una lettura gratuita a 3 carte e verifica di persona.',
 
   // WhyUs - Fusion Section
   'whyUs.fusion.badge': 'Tarocchi + Astrologia',
-  'whyUs.fusion.title': "I Tarocchi incontrano l'Astrologia",
+  'whyUs.fusion.title': "I tarocchi incontrano l'astrologia",
   'whyUs.fusion.subtitle':
     'Ogni lettura è collegata al tuo profilo astrale personale.',
-  'whyUs.fusion.sun.title': 'Segno Solare',
-  'whyUs.fusion.sun.desc': 'La tua personalità centrale e energia vitale.',
-  'whyUs.fusion.moon.title': 'Segno Lunare',
-  'whyUs.fusion.moon.desc': 'La tua profondità emotiva e bisogni interiori.',
-  'whyUs.fusion.chinese.title': 'Segno Cinese',
+  'whyUs.fusion.sun.title': 'Segno solare',
+  'whyUs.fusion.sun.desc': 'Il nucleo della tua personalità e la tua energia vitale.',
+  'whyUs.fusion.moon.title': 'Segno lunare',
+  'whyUs.fusion.moon.desc': 'La tua profondità emotiva e i tuoi bisogni interiori.',
+  'whyUs.fusion.chinese.title': 'Segno cinese',
   'whyUs.fusion.chinese.desc': 'Equilibrio Yin/Yang e saggezza orientale.',
-  'whyUs.fusion.tagline': 'Tre sistemi, un obiettivo: Capirti meglio.',
+  'whyUs.fusion.tagline': 'Tre sistemi, un obiettivo: capirti meglio.',
 
   // WhyUs - Elements Section
-  'whyUs.elements.badge': 'Risonanza Elementale',
-  'whyUs.elements.title': 'Armonia Elementale',
+  'whyUs.elements.badge': 'Risonanza degli elementi',
+  'whyUs.elements.title': 'Armonia degli elementi',
   'whyUs.elements.subtitle':
     'Calcoliamo la risonanza tra le tue carte e il tuo segno zodiacale.',
-  'whyUs.elements.western.title': 'Elementi Occidentali',
+  'whyUs.elements.western.title': 'Elementi occidentali',
   'whyUs.elements.western.desc':
     'Fuoco, Terra, Aria, Acqua – ogni carta appartiene a un elemento.',
-  'whyUs.elements.chinese.title': 'Elementi Cinesi',
+  'whyUs.elements.chinese.title': 'Elementi cinesi',
   'whyUs.elements.chinese.desc':
-    'Legno, Fuoco, Terra, Metallo, Acqua – nel ciclo produttivo.',
+    'Legno, Fuoco, Terra, Metallo, Acqua – nel ciclo generativo.',
   'whyUs.elements.fire': 'Fuoco',
   'whyUs.elements.earthEl': 'Terra',
   'whyUs.elements.air': 'Aria',
@@ -7723,7 +7723,7 @@ export const it = {
   'whyUs.elements.earthCn': 'Terra',
   'whyUs.elements.metal': 'Metallo',
   'whyUs.elements.waterCn': 'Acqua',
-  'whyUs.elements.mapping.title': "Calcolo dell'Armonia",
+  'whyUs.elements.mapping.title': "Calcolo dell'armonia",
   'whyUs.elements.mapping.desc':
     "L'elemento della carta incontra l'elemento zodiacale.",
   'whyUs.elements.identical': 'Identico',
@@ -7741,27 +7741,27 @@ export const it = {
 
   // WhyUs - East-West Section
   'whyUs.eastWest.badge': 'Est incontra Ovest',
-  'whyUs.eastWest.title': "Due Mondi, Un'Analisi",
+  'whyUs.eastWest.title': "Due mondi, un'unica analisi",
   'whyUs.eastWest.subtitle':
-    'Astrologia occidentale e cinese unite per approfondimenti più profondi.',
-  'whyUs.eastWest.western.title': 'Astrologia Occidentale',
+    'Astrologia occidentale e cinese unite per una visione più profonda.',
+  'whyUs.eastWest.western.title': 'Astrologia occidentale',
   'whyUs.eastWest.western.desc':
     '12 segni zodiacali, 4 elementi, influenze planetarie.',
-  'whyUs.eastWest.chinese.title': 'Astrologia Cinese',
+  'whyUs.eastWest.chinese.title': 'Astrologia cinese',
   'whyUs.eastWest.chinese.desc':
     '12 segni animali, 5 elementi, dinamica Yin/Yang.',
-  'whyUs.eastWest.cycle.title': 'Il Ciclo dei Cinque Elementi',
+  'whyUs.eastWest.cycle.title': 'Il ciclo dei cinque elementi',
   'whyUs.eastWest.cycle.desc':
     'Il legno nutre il fuoco, il fuoco crea la terra...',
 
   // WhyUs - Synthesis Section
-  'whyUs.synthesis.badge': 'Funzionalità Premium',
-  'whyUs.synthesis.title': 'Riepilogo Personale',
+  'whyUs.synthesis.badge': 'Funzione Premium',
+  'whyUs.synthesis.title': 'Riepilogo personale',
   'whyUs.synthesis.subtitle':
-    "Alla fine di ogni lettura premium, ricevi una panoramica generata dall'IA.",
+    "Alla fine di ogni lettura Premium ricevi una panoramica generata dall'IA.",
   'whyUs.synthesis.step1': 'Estrai le carte',
   'whyUs.synthesis.step2': 'Allineamento astrale',
-  'whyUs.synthesis.step3': 'Armonia elementale',
+  'whyUs.synthesis.step3': 'Armonia degli elementi',
   'whyUs.synthesis.step4': 'Sintesi IA',
   'whyUs.synthesis.step5': 'Riepilogo',
   'whyUs.synthesis.features.title': 'Cosa ottieni',
@@ -7769,10 +7769,10 @@ export const it = {
     'Riepilogo narrativo di tutte le intuizioni',
   'whyUs.synthesis.features.astro': 'Contesto astrologico per la tua lettura',
   'whyUs.synthesis.features.trends': 'Collegamento con le tendenze passate',
-  'whyUs.synthesis.features.pdf': 'Esporta come PDF per salvare',
-  'whyUs.synthesis.premiumCta.title': 'Sblocca approfondimenti più profondi',
+  'whyUs.synthesis.features.pdf': 'Esporta in PDF per conservarlo',
+  'whyUs.synthesis.premiumCta.title': 'Sblocca analisi più approfondite',
   'whyUs.synthesis.premiumCta.desc':
-    'Con Premium, ricevi un riepilogo IA personalizzato dopo ogni lettura.',
+    "Con Premium ricevi dopo ogni lettura un riepilogo personalizzato creato dall'IA.",
 
   // SEO Keyword Additions Phase 2-4
   'guide.beginners.badge': 'Per principianti',
@@ -7782,16 +7782,16 @@ export const it = {
   'guide.beginners.intro':
     'Come interpretare le carte dei tarocchi? Qui imparerai le basi in modo comprensibile.',
   'guide.beginners.fullArticleLink':
-    'Leggi la Guida Completa per Principianti →',
-  'guide.beginners.step1.title': 'Carte dei Tarocchi Spiegate: Le Basi',
+    'Leggi la guida completa per principianti →',
+  'guide.beginners.step1.title': 'Carte dei tarocchi spiegate: le basi',
   'guide.beginners.step1.desc':
     'Il mazzo dei tarocchi è composto da 78 carte: 22 Arcani Maggiori (temi di vita) e 56 Arcani Minori (situazioni quotidiane).',
-  'guide.beginners.step2.title': 'Spiegazione delle Stese dei Tarocchi',
+  'guide.beginners.step2.title': 'Le stese dei tarocchi spiegate',
   'guide.beginners.step2.desc':
     'In una stesa, le carte vengono disposte in posizioni specifiche. La forma più semplice: 3 carte per passato, presente e futuro.',
-  'guide.beginners.step3.title': 'Impara a Leggere i Tarocchi',
+  'guide.beginners.step3.title': 'Impara a leggere i tarocchi',
   'guide.beginners.step3.desc':
-    'Inizia con una domanda semplice. Mescola mentalmente, pesca intuitivamente e leggi i significati.',
+    "Inizia con una domanda semplice. Concentrati, pesca le carte d'istinto e leggine i significati.",
   'guide.beginners.cta': 'Inizia la tua prima lettura',
 
   'faqPage.interpret.q': 'Come interpretare le carte dei tarocchi?',
@@ -7800,35 +7800,35 @@ export const it = {
   'faqPage.meaningLove.q':
     "Cosa significano le carte dei tarocchi per l'amore?",
   'faqPage.meaningLove.a':
-    'Per domande d\'amore, le carte dei tarocchi mostrano modelli ed energie nelle relazioni. Carte come "Gli Amanti" parlano direttamente di questioni di cuore.',
+    'Nelle domande d\'amore, le carte dei tarocchi mostrano dinamiche ed energie delle relazioni. Carte come "Gli Amanti" parlano direttamente di questioni di cuore.',
   'faqPage.layout.q': "Cos'è una stesa dei tarocchi?",
   'faqPage.layout.a':
-    'Una stesa dei tarocchi: Le carte vengono disposte secondo uno schema specifico. Ogni posizione ha un significato. Le stese popolari includono quella a 3 carte e la Croce Celtica.',
+    'In una stesa dei tarocchi le carte vengono disposte secondo uno schema preciso. Ogni posizione ha un significato. Tra le stese più diffuse ci sono quella a 3 carte e la Croce Celtica.',
   'faqPage.combinations.q': 'Cosa significano le combinazioni di tarocchi?',
   'faqPage.combinations.a':
-    "I significati delle combinazioni di tarocchi emergono dall'interazione di più carte. L'interpretazione delle combinazioni è una tecnica avanzata.",
+    "Il significato di una combinazione nasce dall'interazione tra più carte. Interpretare le combinazioni è una tecnica avanzata.",
 
-  'dailyFusion.seo.title': 'Tarocchi Zodiacali Oggi',
+  'dailyFusion.seo.title': 'Tarocchi e segno zodiacale di oggi',
   'dailyFusion.seo.intro':
-    'I tuoi tarocchi zodiacali personali di oggi: Combiniamo la tua carta giornaliera con il tuo segno solare e lunare.',
+    'I tuoi tarocchi zodiacali personali di oggi: combiniamo la tua carta del giorno con il tuo segno solare e lunare.',
 
   'dailyCard.seo.intro':
-    'Interpretazione gratuita della carta del giorno – pesca la tua carta personale e ricevi una lettura istantanea.',
+    'Interpretazione gratuita della carta del giorno: pesca la tua carta personale e ricevi subito la sua lettura.',
   'reading.seo.loveMeaning':
-    'Significato tarocchi amore: Scopri cosa dicono le carte sulle questioni di cuore.',
+    'Significato dei tarocchi in amore: scopri cosa dicono le carte sulle questioni di cuore.',
   'reading.seo.careerMeaning':
-    'Significato tarocchi carriera: Intuizioni per le tue domande professionali.',
+    'Significato dei tarocchi nel lavoro: spunti per le tue domande professionali.',
 
   'reading.layout.celticCross.seo':
     'La Croce Celtica è la stesa più profonda con 10 carte. Illumina tutti gli aspetti della tua domanda.',
 
   // My Readings Page
-  'myReadings.title': 'Le Mie Letture',
-  'myReadings.subtitle': 'Tutte le tue letture tarocchi salvate',
-  'myReadings.loading': 'Caricamento letture...',
+  'myReadings.title': 'Le mie letture',
+  'myReadings.subtitle': 'Tutte le tue letture dei tarocchi salvate',
+  'myReadings.loading': 'Caricamento delle letture...',
   'myReadings.empty': 'Nessuna lettura salvata',
   'myReadings.emptyDesc': 'Inizia una lettura e salvala per ritrovarla qui.',
-  'myReadings.startReading': 'Inizia lettura',
+  'myReadings.startReading': 'Inizia una lettura',
   'myReadings.newReading': 'Nuova lettura',
   'myReadings.noQuestion': 'Nessuna domanda',
   'myReadings.deleteTitle': 'Eliminare la lettura?',
@@ -7841,7 +7841,7 @@ export const it = {
   'myReadings.error': 'Errore',
   'myReadings.expiredTitle': 'Nessun abbonamento attivo',
   'myReadings.expiredDesc':
-    'Il tuo accesso premium è scaduto. Le letture premium non sono più disponibili.',
+    'Il tuo accesso Premium è scaduto. Le letture Premium non sono più disponibili.',
   'myReadings.expiredCta': 'Scopri Premium',
 
   // TarotResult - Save/Error Toasts
@@ -7855,14 +7855,14 @@ export const it = {
   'tarotResult.myReadings': 'Le mie letture',
 
   // Legung - Perspective Preview
-  'reading.perspective.currentQuestion': 'Cosa si mostra ora?',
+  'reading.perspective.currentQuestion': 'Cosa emerge ora?',
   'reading.perspective.currentSnapshot': 'Il tuo momento',
   'reading.perspective.nextWeeksQuestion': 'Quali energie sono presenti?',
-  'reading.perspective.nextWeeksSnapshot': 'Prospettiva di 3 settimane',
+  'reading.perspective.nextWeeksSnapshot': 'Prospettiva a 3 settimane',
   'reading.perspective.nextStepQuestion': 'Dove porta il cammino?',
   'reading.perspective.nextStepSnapshot': 'Il tuo percorso di crescita',
   'reading.perspectiveNote':
-    'La prospettiva influenza come vengono interpretate le carte – senza promesse future, solo un quadro di riflessione.',
+    'La prospettiva influenza il modo in cui vengono interpretate le carte – nessuna promessa sul futuro, solo uno spunto di riflessione.',
   'reading.cardCount': 'Carte',
 
   // useAstroChart - Error Messages
@@ -7873,10 +7873,10 @@ export const it = {
   'astroChart.errorGeneral': 'Si è verificato un errore',
 
   // FreeFlowCardReveal
-  'freeFlow.reversed': 'invertita',
+  'freeFlow.reversed': 'rovesciata',
 
   // --- appended by responsive/i18n sweep (50 keys) ---
-  'tarotFree.badge': "100% Gratis",
+  'tarotFree.badge': "100% gratis",
   'dashboard.verificationEmailSent': "E-mail di verifica inviata",
   'dashboard.verificationEmailSentDescription': "Controlla la tua casella di posta e la cartella spam.",
   'dashboard.verificationEmailError': "Impossibile inviare l’e-mail di verifica.",
@@ -7890,7 +7890,7 @@ export const it = {
   'nav.toggleMenu': "Apri/chiudi menu",
   'scrollToTop.label': "Torna su",
   'legal.imprint.subtitle': "Informazioni ai sensi dell'obbligo svizzero sulle note legali",
-  'auth.verifyInboxHint': "Controlla la tua casella di posta per l'e-mail di verifica, poi verifica.",
+  'auth.verifyInboxHint': "Cerca l'e-mail di verifica nella tua casella di posta e conferma il tuo indirizzo.",
   'auth.enterCodePrompt': "Inserisci il codice di verifica a 6 cifre.",
   'auth.emailVerifiedSuccess': "E-mail verificata con successo.",
   'auth.verificationFailed': "Verifica non riuscita. Riprova.",
@@ -7899,17 +7899,17 @@ export const it = {
   'auth.checkInboxSpam': "Controlla la casella di posta e la cartella spam.",
   'auth.resendFailed': "Impossibile inviare di nuovo l'e-mail di verifica.",
   'auth.verifyEmailTitle': "Verifica la tua e-mail",
-  'auth.verifyEmailSubtitle': "Inserisci il codice dalla tua e-mail o usa il link di verifica che abbiamo inviato.",
-  'auth.almostDone': "Quasi fatto",
+  'auth.verifyEmailSubtitle': "Inserisci il codice ricevuto via e-mail o usa il link di verifica che ti abbiamo inviato.",
+  'auth.almostDone': "Ci sei quasi",
   'auth.sentVerificationTo': "Abbiamo inviato un'e-mail di verifica a",
   'auth.yourEmail': "la tua e-mail",
   'auth.verificationCodeLabel': "Codice di verifica (OTP)",
   'auth.codePlaceholder': "Inserisci il codice a 6 cifre",
   'auth.verifying': "Verifica in corso...",
   'auth.verifyEmailButton': "Verifica e-mail",
-  'auth.resending': "Invio di nuovo...",
+  'auth.resending': "Nuovo invio in corso...",
   'auth.resendVerification': "Invia di nuovo l'e-mail di verifica",
-  'auth.goToLogin': "Vai al login",
+  'auth.goToLogin': "Vai all'accesso",
   'auth.alreadyVerified': "Già verificato?",
   'auth.continueWithGoogle': "Continua con Google",
   'auth.continueWithApple': "Continua con Apple",
@@ -7918,7 +7918,7 @@ export const it = {
   'guide.cardArticles.subtitle': "Il significato degli Arcani Maggiori per le questioni d'amore",
   'guide.cardArticles.viewAll': "Mostra tutte le 22 carte",
   'tour.close': "Chiudi il tour",
-  'monthlyOutlook.showEnergyCalendar': "Mostra Calendario Energetico",
+  'monthlyOutlook.showEnergyCalendar': "Mostra il calendario energetico",
   'zodiac.notFound.title': "Segno zodiacale non trovato",
   'profile.emailVerification': "Verifica dell'e-mail",
   'profile.emailVerified': "La tua e-mail è verificata.",
@@ -7937,15 +7937,15 @@ export const it = {
   'gallery.majorShort': "Maggiori",
   'readingPreview.aiBadge': "IA",
   'nav.astrology.allZodiacSigns': "Tutti i segni zodiacali",
-  'nav.astrology.allChineseSigns': "Tutti i segni zodiacali",
+  'nav.astrology.allChineseSigns': "Tutti i segni cinesi",
   'legal.privacy.emailLabel': "E-mail:",
   'cardArticle.notFound': "L'articolo richiesto non è stato trovato.",
   'cardArticle.cta.title': "Vuoi saperne di più?",
-  'cardArticle.cta.description': "Inizia ora una lettura di tarocchi personale e scopri cosa le carte hanno in serbo per te.",
+  'cardArticle.cta.description': "Inizia ora una lettura dei tarocchi personale e scopri cosa le carte hanno da dirti.",
   'cardArticle.cta.viewAllCards': "Scopri tutte le 78 carte",
   'contentDiscovery.guide.understandZodiac': "Capire i segni zodiacali",
   'contentDiscovery.guide.astrologyLimits': "I limiti dell'astrologia",
-  'coupon.connectionFailed': "Connessione alla convalida non riuscita. Riprova.",
+  'coupon.connectionFailed': "Impossibile verificare il codice: errore di connessione. Riprova.",
   'coupon.noResponse': "Nessuna risposta dal server. Riprova.",
   'coupon.connectionError': "Errore di connessione. Riprova.",
   'legung.pieChart.card': "Carta",
@@ -7953,7 +7953,7 @@ export const it = {
   'weeklyHoroscope.personalTitle': "Il tuo oroscopo settimanale personale",
 
   // --- appended by responsive/i18n sweep (2 keys) ---
-  'a11y.breadcrumb': "breadcrumb",
+  'a11y.breadcrumb': "Percorso di navigazione",
   'a11y.more': "Altro",
 
   // --- appended by responsive/i18n sweep (2 keys) ---
@@ -7961,7 +7961,7 @@ export const it = {
   'errorBoundary.goHome': "Vai alla home",
 
   // --- appended by responsive/i18n sweep (2 keys) ---
-  'common.generating': "Generazione...",
+  'common.generating': "Generazione in corso...",
   'dashboard.viewReading': "Vedi lettura",
 
   // --- appended by responsive/i18n sweep (8 keys) ---
@@ -7972,7 +7972,7 @@ export const it = {
   'common.new': "Nuovo",
   'common.refresh': "Aggiorna",
   'common.tryAgain': "Riprova.",
-  'tarot.reversed': "Invertita",
+  'tarot.reversed': "Rovesciata",
 
   // ------------------------------------------------------- Portale partner
   'partner.chrome.portal': "Partner",
@@ -8107,7 +8107,7 @@ export const it = {
   'partner.promote.targetHoroscopes': "Oroscopi",
   'partner.promote.termsTitle': "Le tue condizioni",
   'partner.promote.termsRate': "Commissione",
-  'partner.promote.termsRateBody': "50% del ricavo netto al netto delle commissioni di pagamento, su prove e abbonamenti mensili e annuali.",
+  'partner.promote.termsRateBody': "50% del ricavo, al netto delle commissioni di pagamento, su prove e abbonamenti mensili e annuali.",
   'partner.promote.termsWindow': "Finestra di upgrade",
   'partner.promote.termsWindowBody': "Se un cliente segnalato passa dal piano mensile a quello annuale entro 45 giorni, la differenza viene pagata in aggiunta.",
   'partner.promote.termsPayout': "Pagamento",

@@ -1,5 +1,5 @@
 ---
-title: Análisis de compatibilidad Este-Oeste: cómo se combinan los signos
+title: Compatibilidad Este-Oeste: cómo se combinan los signos
 metaDescription: Cómo funciona el análisis de compatibilidad Este-Oeste: signo solar, lunar y chino de dos personas combinados, cómo leer el resultado y sus límites.
 ---
 El análisis de compatibilidad Este-Oeste reúne dos tradiciones astrológicas en una sola lectura. Por un lado, la astrología occidental, con el signo solar y el lunar de cada persona; por otro, el zodiaco chino, con el animal y el elemento de su año de nacimiento. El resultado no es una nota, sino un retrato de cómo podrían encontrarse dos personas en distintos planos.
@@ -16,7 +16,7 @@ En el zodiaco chino cuenta el año de nacimiento, teniendo en cuenta que el año
 
 ### Cómo se combinan las dos capas
 
-El análisis pone las capas una junto a otra y busca coincidencias y tensiones. Un ejemplo: dos personas cuyos signos solares chocan, como Leo y Escorpio (dos signos fijos de fuego y agua), pueden tener animales del mismo trígono, como Buey y Gallo. La lectura entonces podría decir: en el día a día os cuesta ceder, pero compartís valores de fondo como la constancia y la fiabilidad. Las capas no se suman para dar un número; se leen juntas para dar una imagen más rica.
+El análisis pone las capas una junto a otra y busca coincidencias y tensiones. Un ejemplo: dos personas cuyos signos solares chocan, como Leo y Escorpio (dos signos fijos de fuego y agua), pueden tener animales del mismo trígono, como Buey y Gallo. La lectura entonces podría decir: en el día a día les cuesta ceder, pero comparten valores de fondo como la constancia y la fiabilidad. Las capas no se suman para dar un número; se leen juntas para dar una imagen más rica.
 
 ### Cómo leer el resultado
 

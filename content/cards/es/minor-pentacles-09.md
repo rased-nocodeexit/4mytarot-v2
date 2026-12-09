@@ -1,5 +1,5 @@
 ---
-title: Nueve de Oros Tarot: amor invertido, como persona y salud
+title: Nueve de Oros Tarot: invertido en el amor y como persona
 metaDescription: El Nueve de Oros responde sí en el tarot. Qué revela como sentimientos y como persona, y por qué invertido en el amor la independencia puede volverse un muro.
 ---
 ## Simbolismo del Nueve de Oros
@@ -16,7 +16,7 @@ Si no tienes pareja, la carta invertida a veces refleja una lista de exigencias 
 
 ## Nueve de Oros como sentimientos
 
-¿Qué siente por ti alguien cuando la respuesta es el Nueve de Oros? La carta tiende a describir una admiración tranquila. A esa persona le atrae tu forma de estar en el mundo: que tengas tus propios proyectos, tu gusto, tu manera de cuidar tu espacio. No es un sentimiento ansioso ni posesivo; se parece más al respeto que despierta quien no necesita que lo rescaten. A veces indica, además, que la persona está bien consigo misma y se acerca desde la calma, sin urgencia por ponerle nombre a lo vuestro.
+¿Qué siente por ti alguien cuando la respuesta es el Nueve de Oros? La carta tiende a describir una admiración tranquila. A esa persona le atrae tu forma de estar en el mundo: que tengas tus propios proyectos, tu gusto, tu manera de cuidar tu espacio. No es un sentimiento ansioso ni posesivo; se parece más al respeto que despierta quien no necesita que lo rescaten. A veces indica, además, que la persona está bien consigo misma y se acerca desde la calma, sin prisa por ponerle nombre a la relación.
 
 Invertida, la carta puede apuntar a alguien que valora tanto su libertad que le cuesta dejarte entrar, o que se siente algo fuera de lugar a tu lado, como si tu autonomía le hiciera dudar de su papel. Son tendencias que invitan a pensar, no certezas: lo que otra persona siente de verdad solo lo sabrás hablando con ella.
 

@@ -96,3 +96,31 @@ export function cleanText(text: string): string {
         .replace(/\n{3,}/g, '\n\n')   // Collapse multiple newlines
         .trim();
 }
+
+/** Intl tag for dates printed in a PDF, per site language (German as the fallback). */
+const PDF_DATE_LOCALES: Record<string, string> = {
+    de: 'de-DE',
+    en: 'en-US',
+    es: 'es-ES',
+    it: 'it-IT',
+    fr: 'fr-FR',
+    tr: 'tr-TR',
+};
+
+export function pdfDateLocale(language: string): string {
+    return PDF_DATE_LOCALES[language] ?? PDF_DATE_LOCALES.de;
+}
+
+/** Month names for PDF headings and chart labels, per site language. */
+const PDF_MONTH_NAMES: Record<string, string[]> = {
+    de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+    en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    fr: ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre'],
+    es: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'],
+    it: ['Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno', 'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre'],
+    tr: ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'],
+};
+
+export function pdfMonthNames(language: string): string[] {
+    return PDF_MONTH_NAMES[language] ?? PDF_MONTH_NAMES.de;
+}

@@ -1,5 +1,5 @@
 ---
-title: Ocho de Varas Tarot: carta del día, sí o no y amor invertido
+title: Ocho de Varas Tarot: carta del día, sí o no e invertido
 metaDescription: El Ocho de Varas responde sí. Qué sentimientos rápidos refleja, cómo es como persona y qué significa invertido en el amor cuando los mensajes se retrasan.
 ---
 ## Simbolismo del Ocho de Varas

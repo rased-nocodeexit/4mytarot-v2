@@ -4,7 +4,7 @@ metaDescription: Le Trois de Pentacles répond oui. Découvre son sens en sentim
 ---
 ## Symbolisme du Trois de Pentacles
 
-Dans le tarot Rider-Waite-Smith classique, dessiné par Pamela Colman Smith en 1909, le Trois de Pentacles se déroule à l'intérieur d'une église en construction. Un tailleur de pierre, debout sur un banc, travaille à une voûte, outil en main. Plus bas, deux personnages le regardent et échangent avec lui : un moine et une silhouette en long manteau qui tient un plan déplié. Au-dessus d'eux, trois pentacles sont sculptés dans l'arc de pierre.
+Dans le tarot Rider-Waite-Smith classique, dessiné par Pamela Colman Smith en 1909, la scène du Trois de Pentacles se déroule à l'intérieur d'une église en construction. Un tailleur de pierre, debout sur un banc, travaille à une voûte, outil en main. Plus bas, deux personnages le regardent et échangent avec lui : un moine et une silhouette en long manteau qui tient un plan déplié. Au-dessus d'eux, trois pentacles sont sculptés dans l'arc de pierre.
 
 La scène raconte la rencontre de trois savoirs. L'artisan apporte le geste, le porteur de plans la vision d'ensemble, le moine le sens et la commande : aucun des trois ne pourrait bâtir seul. Après la dualité du deux, le chiffre trois marque une première forme aboutie, une idée qui prend corps grâce à un troisième élément. Les Pentacles, que l'on appelle aussi Deniers, relèvent de la terre, donc du concret, du métier et de ce qui dure. Le cadre n'est pas anodin non plus : on ne construit pas une église en une saison. La carte parle d'un travail dont on ne voit qu'une étape, mais qui s'inscrit dans un ouvrage plus grand que soi.
 
@@ -22,7 +22,7 @@ Inversée, la carte peut indiquer que la personne tient à toi sans savoir encor
 
 ## Trois de Pentacles : oui ou non ?
 
-**Oui** – le Trois de Pentacles répond par un oui de bâtisseur : ton projet tient la route, à condition de ne pas le porter seul. La carte montre des compétences qui se complètent et un plan que l'on discute avant de poser la première pierre. Elle soutient donc les questions où l'effort et la coopération comptent, comme « Dois-je accepter ce poste dans cette équipe ? », « Est-ce le bon moment pour lancer ce projet avec mon associé ? » ou « Faut-il entreprendre ces travaux ? ». Inversée, elle reste un oui, mais plus lent : un rôle mal défini ou un plan incomplet est à régler d'abord. Pour une question précise, tire une carte dans le [tarot oui ou non](/fr/tarot-oui-non/).
+**Oui** – le Trois de Pentacles répond par un oui de bâtisseur : ton projet tient la route, à condition de ne pas le porter seul. La carte montre des compétences qui se complètent et un plan que l'on discute avant de poser la première pierre. Elle soutient donc les questions où l'effort et la coopération comptent, comme « Dois-je accepter ce poste dans cette équipe ? », « Est-ce le bon moment pour lancer ce projet avec mon associé ? » ou « Faut-il entreprendre ces travaux ? ». Inversée, elle reste un oui, mais plus lent : un rôle mal défini ou un plan incomplet est à régler d'abord. Pour une question précise, tire une carte au [tarot oui ou non](/fr/tarot-oui-non/).
 
 ## Trois de Pentacles comme carte du jour
 
@@ -30,7 +30,7 @@ Tiré comme carte du jour, le Trois de Pentacles te pousse à travailler avec le
 
 ## Trois de Pentacles en tant que personne
 
-En tant que personne, le Trois de Pentacles représente quelqu'un qui aime le travail bien fait et sait qu'il se fait rarement seul. C'est le collègue qu'on appelle quand un projet coince, la personne qui pose les bonnes questions avant de commencer et respecte le métier des autres. Elle apprend vite, accepte la critique quand elle est fondée et transmet volontiers ce qu'elle sait. Sa force : relier des talents différents autour d'un même but sans écraser personne. Son côté ombre apparaît quand l'exigence tourne au pinaillage. Elle peut alors se définir uniquement par ce qu'elle produit, attendre une reconnaissance qui tarde ou juger sévèrement ceux qui avancent moins vite. Si cette carte te décrit, demande-toi si tu sais aussi te reposer sans rien avoir à montrer.
+En tant que personne, le Trois de Pentacles représente quelqu'un qui aime le travail bien fait et sait qu'il se fait rarement seul. C'est le collègue qu'on appelle quand un projet coince, la personne qui pose les bonnes questions avant de commencer et respecte le métier des autres. Elle apprend vite, accepte la critique quand elle est fondée et transmet volontiers ce qu'elle sait. Sa force : relier des talents différents autour d'un même but sans écraser personne. Sa part d'ombre apparaît quand l'exigence tourne au pinaillage. Elle peut alors se définir uniquement par ce qu'elle produit, attendre une reconnaissance qui tarde ou juger sévèrement ceux qui avancent moins vite. Si cette carte te décrit, demande-toi si tu sais aussi te reposer sans rien avoir à montrer.
 
 ## Trois de Pentacles : santé et bien-être
 

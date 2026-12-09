@@ -2,7 +2,7 @@
 title: Tarot y autoconocimiento: por qué los símbolos dan claridad
 metaDescription: Por qué el tarot, la astrología y el I Ching aportan claridad: arquetipos de Jung, sincronicidad y el símbolo como herramienta de autoconocimiento.
 ---
-El tarot funciona como herramienta de autoconocimiento porque traduce lo difuso en imágenes concretas: cuando algo te inquieta y no sabes nombrarlo, una carta como El Ermitaño o La Luna le da una forma a la que puedes mirar. Lo mismo ocurre con otros sistemas simbólicos, como la astrología o el I Ching. Ninguno sabe de ti nada que tú no sepas; su valor está en ayudarte a ordenar lo que ya sabes y a verlo desde otro lugar.
+El tarot funciona como herramienta de autoconocimiento porque traduce lo difuso en imágenes concretas: cuando algo te inquieta y no sabes nombrarlo, una carta como El Ermitaño o La Luna le da una forma que puedes mirar de frente. Lo mismo ocurre con otros sistemas simbólicos, como la astrología o el I Ching. Ninguno sabe de ti nada que tú no sepas; su valor está en ayudarte a ordenar lo que ya sabes y a verlo desde otro lugar.
 
 ## ¿Qué son los sistemas simbólicos?
 
@@ -34,7 +34,7 @@ Un ejemplo: alguien que duda ante un cambio de trabajo saca La Luna. La imagen m
 
 ## La astrología como lenguaje simbólico
 
-La astrología se puede leer de la misma manera: no como un pronóstico, sino como una gramática. Los planetas representan funciones (Venus, lo que valoras y cómo amas; Marte, cómo actúas y cómo te defiendes), los [signos del zodíaco](/es/signos-zodiacales/) describen estilos, y las casas, ámbitos de la vida.
+La astrología se puede leer de la misma manera: no como un pronóstico, sino como una gramática. Los planetas representan funciones (Venus, lo que valoras y cómo amas; Marte, cómo actúas y cómo te defiendes), los [signos del zodiaco](/es/signos-zodiacales/) describen estilos, y las casas, ámbitos de la vida.
 
 Leída así, una frase como «Marte en Libra» se convierte en una hipótesis sobre ti: «Actúo buscando el acuerdo y me cuesta el conflicto directo». Puedes comprobarla con tu experiencia, aceptarla o descartarla. Lo que no conviene es tomarla como una verdad científica; en la guía [qué puede hacer la astrología y qué no](/es/guia/astrologie-grenzen/) explicamos por qué.
 

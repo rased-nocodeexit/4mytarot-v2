@@ -10,9 +10,9 @@ Après la crise du Cinq, le chiffre six ramène l'harmonie et l'échange : dans 
 
 ## Le Six de Coupes inversé en amour
 
-Inversé, le Six de Coupes en amour montre souvent une relation qui regarde trop en arrière. Dans un couple, cela peut prendre la forme d'une phrase qui revient sans cesse, « c'était mieux au début », de comparaisons avec les premiers mois, ou de rôles hérités de l'enfance qui s'invitent dans la relation : l'un materne, l'autre se laisse porter. Les schémas familiaux, la manière dont tes parents se disputaient ou se réconciliaient, peuvent aussi rejouer sans que tu t'en rendes compte. La carte invite à créer de nouveaux souvenirs plutôt qu'à pleurer les anciens.
+Inversé, le Six de Coupes en amour montre souvent une relation qui regarde trop en arrière. Dans un couple, cela peut prendre la forme d'une phrase qui revient sans cesse, « c'était mieux au début », de comparaisons avec les premiers mois, ou de rôles hérités de l'enfance qui s'invitent dans la relation : l'un materne, l'autre se laisse porter. Les schémas familiaux, la manière dont tes parents se disputaient ou se réconciliaient, peuvent aussi se rejouer sans que tu t'en rendes compte. La carte invite à créer de nouveaux souvenirs plutôt qu'à pleurer les anciens.
 
-Pour les célibataires, la carte renversée décrit volontiers un ex idéalisé, un premier amour qui sert de mètre étalon à toutes les rencontres, ou l'habitude de consulter le profil de quelqu'un qui appartient au passé. Essaie de nommer ce que cette histoire t'apportait vraiment, pour le chercher maintenant. Le sens à l'endroit se trouve dans [le Six de Coupes en amour](/fr/guide/cartes/six-de-coupes-tarot-amour/).
+Pour les célibataires, la carte inversée décrit volontiers un ex idéalisé, un premier amour qui sert de mètre étalon à toutes les rencontres, ou l'habitude de consulter le profil de quelqu'un qui appartient au passé. Essaie de nommer ce que cette histoire t'apportait vraiment, pour le chercher maintenant. Le sens à l'endroit se trouve dans [le Six de Coupes en amour](/fr/guide/cartes/six-de-coupes-tarot-amour/).
 
 ## Le Six de Coupes en sentiments
 
@@ -30,7 +30,7 @@ Le Six de Coupes, tiré comme carte du jour, évoque souvent une journée où le
 
 ## Le Six de Coupes en tant que personne
 
-En tant que personne, le Six de Coupes décrit quelqu'un de bienveillant, qui a gardé une part d'enfance intacte. Cette personne se souvient des anniversaires, conserve les lettres et les photos, organise les retrouvailles d'anciens camarades. Elle aime offrir, prendre soin et créer une atmosphère rassurante autour d'elle. Ses forces : la gentillesse, la fidélité, un sens du jeu et une capacité à émerveiller les autres avec des choses simples. Son côté ombre : une certaine naïveté, la difficulté à affronter les conflits d'adulte, la tendance à se réfugier dans les souvenirs quand le présent devient exigeant. Si cette carte te décrit, demande-toi ce que l'enfant en toi a encore à t'apprendre.
+En tant que personne, le Six de Coupes décrit quelqu'un de bienveillant, qui a gardé une part d'enfance intacte. Cette personne se souvient des anniversaires, conserve les lettres et les photos, organise les retrouvailles d'anciens camarades. Elle aime offrir, prendre soin et créer une atmosphère rassurante autour d'elle. Ses forces : la gentillesse, la fidélité, un sens du jeu et une capacité à émerveiller les autres avec des choses simples. Sa part d'ombre : une certaine naïveté, la difficulté à affronter les conflits d'adulte, la tendance à se réfugier dans les souvenirs quand le présent devient exigeant. Si cette carte te décrit, demande-toi ce que l'enfant en toi a encore à t'apprendre.
 
 ## Six de Coupes : santé et bien-être
 

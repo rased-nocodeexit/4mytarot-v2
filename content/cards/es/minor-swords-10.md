@@ -10,13 +10,13 @@ La exageración es intencionada. Diez espadas son muchas más de las necesarias:
 
 ## Diez de Espadas invertido en el amor
 
-Invertido, el Diez de Espadas en el amor suele hablar de la recuperación tras un golpe fuerte. En pareja puede aparecer cuando habéis superado una crisis seria, como una traición, una separación temporal o una época de reproches constantes, y empezáis a reconstruir con cautela. También puede reflejar lo contrario: una relación que ya terminó por dentro, pero que se mantiene por miedo al vacío, y en ese caso la carta invita a reconocer el final.
+Invertido, el Diez de Espadas en el amor suele hablar de la recuperación tras un golpe fuerte. En pareja puede aparecer cuando han superado una crisis seria, como una traición, una separación temporal o una época de reproches constantes, y empiezan a reconstruir con cautela. También puede reflejar lo contrario: una relación que ya terminó por dentro, pero que se mantiene por miedo al vacío, y en ese caso la carta invita a reconocer el final.
 
 Si estás sin pareja, puede indicar que ya has salido de lo peor tras una ruptura dolorosa. Quizá todavía no tengas ganas de conocer a nadie, y está bien: primero toca ponerse de pie. Cuidado con revivir la historia una y otra vez contándola a todo el mundo; eso también mantiene las espadas en su sitio. La lectura al derecho está en [el Diez de Espadas en el amor: final definitivo o renacer](/es/guia/cartas/diez-de-espadas-tarot-amor/).
 
 ## Diez de Espadas como sentimientos
 
-Si preguntas qué siente alguien por ti y aparece el Diez de Espadas, la carta suele indicar agotamiento emocional. La persona puede sentirse herida, decepcionada o al límite, quizá por algo que ocurrió entre vosotros, quizá por su propia historia. Es frecuente cuando una relación ha dejado heridas y alguien siente que ya no le quedan fuerzas para seguir intentándolo. No siempre significa que no haya afecto, pero sí que el dolor pesa más en ese momento.
+Si preguntas qué siente alguien por ti y aparece el Diez de Espadas, la carta suele indicar agotamiento emocional. La persona puede sentirse herida, decepcionada o al límite, quizá por algo que ocurrió entre los dos, quizá por su propia historia. Es frecuente cuando una relación ha dejado heridas y alguien siente que ya no le quedan fuerzas para seguir intentándolo. No siempre significa que no haya afecto, pero sí que el dolor pesa más en ese momento.
 
 Invertida, la carta puede apuntar a que esa persona empieza a recuperarse y a mirar lo ocurrido con más distancia. Tómalo como una tendencia para reflexionar, no como certeza sobre otra mente. Lo que alguien siente de verdad solo puede contártelo esa persona, cuando esté lista.
 

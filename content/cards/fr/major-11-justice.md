@@ -4,13 +4,13 @@ metaDescription: La Justice répond peut-être : tout dépend des faits. Son sen
 ---
 ## Symbolisme de La Justice
 
-Dans le tarot classique Rider-Waite-Smith, dessiné par Pamela Colman Smith en 1909, La Justice est assise sur un trône entre deux piliers gris. Elle porte une robe rouge et une couronne. Dans sa main droite, elle tient droite une épée à double tranchant ; dans sa main gauche, une balance. Derrière elle, entre les piliers, est tendu un voile violet. Son regard est direct, tourné vers celui qui la regarde.
+Dans le tarot classique Rider-Waite-Smith, dessiné par Pamela Colman Smith en 1909, La Justice est assise sur un trône entre deux piliers gris. Elle porte une robe rouge et une couronne. De la main droite, elle tient une épée à double tranchant dressée vers le haut ; de la main gauche, une balance. Derrière elle, entre les piliers, est tendu un voile violet. Son regard est direct, tourné vers celui qui la regarde.
 
 Chaque élément a son rôle. La balance pèse : elle compare les faits, les besoins, ce qui a été donné et reçu. L'épée tranche : une fois la situation pesée, il faut décider, et la double lame rappelle qu'une décision a des effets dans les deux sens, y compris pour celui qui la prend. Les deux piliers encadrent la scène comme une règle stable, et le voile derrière eux suggère que tout n'est pas encore visible. Contrairement à de nombreuses représentations de la justice, elle n'a pas les yeux bandés : elle voit clairement, et elle t'invite à faire de même.
 
 ## La Justice inversée en amour
 
-Inversée, La Justice signale souvent un déséquilibre dans la relation. L'un des deux porte la charge mentale du foyer, organise les rendez-vous chez le dentiste et pense aux anniversaires, pendant que l'autre ne s'en rend même pas compte. Ou bien les comptes ne sont jamais faits à voix haute : chacun tient en silence la liste de ce qu'il a « sacrifié ». La carte peut aussi désigner un manque de transparence, une information cachée qui fausse la confiance. Elle vous invite à remettre les faits sur la table, calmement, sans chercher de coupable.
+Inversée, La Justice signale souvent un déséquilibre dans la relation. L'un des deux porte la charge mentale du foyer, organise les rendez-vous chez le dentiste et pense aux anniversaires, pendant que l'autre ne s'en rend même pas compte. Ou bien les comptes ne sont jamais faits à voix haute : chacun tient en silence la liste de ce qu'il a « sacrifié ». La carte peut aussi désigner un manque de transparence, une information cachée qui fausse la confiance. Elle invite à remettre les faits sur la table, calmement, sans chercher de coupable.
 
 Pour les célibataires, la carte inversée parle parfois d'un jugement trop sévère : envers les autres, qu'on écarte au premier défaut, ou envers soi-même, quand on se reproche encore une rupture passée. Être juste, c'est aussi reconnaître ce qui ne dépendait pas de toi. Découvre la lecture à l'endroit dans [La Justice en amour : équilibre et vérité](/fr/guide/cartes/la-justice-tarot-amour/).
 
@@ -30,7 +30,7 @@ En carte du jour, La Justice t'invite à la précision. C'est une bonne journée
 
 ## La Justice en tant que personne
 
-En tant que personne, La Justice décrit quelqu'un d'honnête et de cohérent, qui agit selon des principes clairs. Ce profil analyse avant de juger, écoute les deux parties dans un conflit et n'hésite pas à dire une vérité inconfortable. On peut compter sur sa parole, et il défend volontiers celles et ceux qui sont traités injustement. Son ombre : une rigidité morale qui laisse peu de place aux nuances, une froideur apparente et la tendance à juger les autres, ou lui-même, avec trop de sévérité. Si la carte te décrit, elle te demande d'ajouter un peu de compassion à ton sens de l'équité.
+En tant que personne, La Justice décrit quelqu'un d'honnête et de cohérent, qui agit selon des principes clairs. Ce profil analyse avant de juger, écoute les deux parties dans un conflit et n'hésite pas à dire une vérité inconfortable. On peut compter sur sa parole, et il défend volontiers celles et ceux qui sont traités injustement. Sa part d'ombre : une rigidité morale qui laisse peu de place aux nuances, une froideur apparente et la tendance à juger les autres, ou lui-même, avec trop de sévérité. Si la carte te décrit, elle te demande d'ajouter un peu de compassion à ton sens de l'équité.
 
 ## La Justice : santé et bien-être
 
@@ -50,7 +50,7 @@ L'année 2027 a déjà La Justice pour carte universelle, puisque 2 + 0 + 2 + 7 
 
 ### La Justice annonce-t-elle l'issue d'un procès ?
 
-On pose souvent cette question quand une procédure est en cours. La carte ne prédit pourtant aucun verdict, favorable ou non. Elle invite à se concentrer sur ce qui est en ton pouvoir : rassembler les documents, être exact dans tes déclarations, demander conseil à un professionnel du droit. Pour toute question juridique, c'est un avocat ou un service spécialisé qui peut t'orienter, pas un tirage de tarot.
+On pose souvent cette question quand une procédure est en cours. La carte ne prédit pourtant aucun verdict, favorable ou non. Elle t'invite à te concentrer sur ce qui est en ton pouvoir : rassembler les documents, être exact dans tes déclarations, demander conseil à un professionnel du droit. Pour toute question juridique, c'est un avocat ou un service spécialisé qui peut t'orienter, pas un tirage de tarot.
 
 ### Quelle différence entre La Justice et La Tempérance ?
 
@@ -58,4 +58,4 @@ Les deux cartes parlent d'équilibre, mais pas du même. La Justice pèse et tra
 
 ### Que signifie La Justice pour une décision ?
 
-Dans une question de choix, La Justice conseille de décider sur la base des faits plutôt que des émotions du moment ou de la pression des autres. Elle invite à se demander quelle option tu pourrais défendre ouvertement, devant toi-même comme devant les personnes concernées. Le bon choix est rarement le plus confortable, mais celui qui reste cohérent avec tes valeurs. Approfondis ce thème avec [La Justice et la prise de décision](/fr/guide/cartes/la-justice-tarot-decision/).
+Dans une question de choix, La Justice conseille de décider sur la base des faits plutôt que des émotions du moment ou de la pression des autres. Elle t'invite à te demander quelle option tu pourrais défendre ouvertement, devant toi-même comme devant les personnes concernées. Le bon choix est rarement le plus confortable, mais celui qui reste cohérent avec tes valeurs. Approfondis ce thème avec [La Justice et la prise de décision](/fr/guide/cartes/la-justice-tarot-decision/).

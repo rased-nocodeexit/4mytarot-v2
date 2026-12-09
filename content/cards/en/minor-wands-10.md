@@ -12,7 +12,7 @@ The details make the point. Ten is the end of the count, so the fire of the Wand
 
 Reversed, the Ten of Wands in love often points to an imbalance that has gone on long enough to show. In a couple, one person may be holding the calendar, the finances, the school runs or the emotional upkeep, while the other has not noticed or has stopped offering. Sometimes the reversal marks the moment it tips: a sharp remark over the dishes that is really about the last two years. It can also show relief beginning, as tasks are finally divided out loud instead of silently absorbed.
 
-Single people may read the reversed card as a sign that there is no room for love right now, because work, family duties or a side project eat every evening. Or they bring a heavy bag of old relationship stories into every new meeting. Ask what you could set down to make space. The upright card's view on relationships is explained in [the Ten of Wands love meaning](/en/guide/cards/ten-of-wands-tarot-love/).
+Single people may read the reversed card as a sign that there is no room for love right now, because work, family duties or a side project eat every evening. Or they carry a heavy bag of old relationship stories into every new date. Ask what you could set down to make space. The upright card's view on relationships is explained in [the Ten of Wands love meaning](/en/guide/cards/ten-of-wands-tarot-love/).
 
 ## Ten of Wands as feelings
 

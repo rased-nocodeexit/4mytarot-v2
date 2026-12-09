@@ -14,12 +14,12 @@ export const tarotES: TarotTranslations = {
       "Toda gran aventura comienza con alguien que no tenía todas las respuestas pero dio el primer paso. Tu historia apenas comienza — escríbela con audacia y alegría."
     ],
     reversed: [
-      "Quizás estás dudando demasiado o tomando riesgos sin reflexionar. Encuentra el equilibrio entre cautela y acción.",
+      "Quizás estás dudando demasiado o corriendo riesgos sin reflexionar. Encuentra el equilibrio entre cautela y acción.",
       "La niebla de la incertidumbre envuelve tu camino. No esperes claridad perfecta, pero tampoco actúes con imprudencia ciega.",
       "El miedo a caer puede paralizarte – pero saltar sin preparación alguna también conlleva sus propios peligros.",
       "Estás atrapado en un ciclo de análisis infinito o tomando decisiones impulsivas. Para, respira y encuentra tu punto medio.",
       "Si te sientes bloqueado o asustado, eso es perfectamente humano. Date permiso para dar pasos pequeños en lugar de saltos gigantes.",
-      "A veces oscilamos entre contenernos demasiado y precipitarnos. El punto dulce está en confiar en ti lo suficiente para moverte con sabiduría."
+      "A veces oscilamos entre contenernos demasiado y precipitarnos. El equilibrio está en confiar en ti lo suficiente para avanzar con sabiduría."
     ],
     advice: [
       "Da ese primer paso que has estado posponiendo. El universo apoya a quienes se atreven a comenzar.",
@@ -33,9 +33,9 @@ export const tarotES: TarotTranslations = {
       "Un nuevo romance puede estar a la vuelta de la esquina. Mantén el corazón abierto a conexiones inesperadas.",
       "El amor te invita a bailar sin conocer los pasos. Deja que la espontaneidad guíe tu corazón hacia nuevas aventuras.",
       "En asuntos del corazón, la inocencia no es debilidad sino la puerta a conexiones auténticas y transformadoras.",
-      "Si estás soltero, sal ahí fuera y ábrete a conocer a alguien completamente diferente a tu tipo habitual. Si estás en pareja, prueba algo nuevo juntos.",
+      "Si no tienes pareja, sal y ábrete a conocer a alguien muy distinto de tu tipo habitual. Si estás en pareja, prueba algo nuevo juntos.",
       "Tu corazón está listo para algo nuevo, incluso si tu mente aún no se ha puesto al día. Confía en que la vulnerabilidad es fortaleza.",
-      "El amor tiene la costumbre de aparecer cuando menos lo esperas. Mantente juguetón, curioso y deja que tu corazón guíe el camino."
+      "El amor tiene la costumbre de aparecer cuando menos lo esperas. Conserva las ganas de jugar y la curiosidad, y deja que tu corazón te guíe."
     ],
     careerContext: [
       "Oportunidades profesionales inesperadas pueden presentarse. Mantén la mente abierta a caminos no convencionales.",
@@ -43,14 +43,14 @@ export const tarotES: TarotTranslations = {
       "El siguiente capítulo profesional requiere que abandones la zona de confort. El crecimiento vive más allá de lo familiar.",
       "¿Ese cambio de carrera que llevas considerando? Esta es tu luz verde. Actualiza tu currículum, presenta la idea o empieza el proyecto.",
       "Empezar de nuevo profesionalmente puede parecer abrumador, pero recuerda: cada experto fue alguna vez un principiante.",
-      "Energía profesional fresca te rodea. Este es el momento perfecto para explorar oportunidades que genuinamente te entusiasmen."
+      "Se respira un aire nuevo en lo profesional. Es el momento perfecto para explorar oportunidades que de verdad te entusiasmen."
     ],
     spiritualContext: [
       "Tu alma está lista para un nuevo viaje espiritual. Explora nuevas filosofías o prácticas con mente de principiante.",
       "El camino espiritual se abre ante ti como un lienzo en blanco. Cada paso que das pinta nuevas posibilidades.",
       "La sabiduría más profunda viene de mantener la mente del principiante, donde todo es posible y nada está cerrado.",
-      "¿Buscando darle un giro a tu práctica espiritual? Prueba algo completamente diferente — un retiro, una nueva meditación, un camino que nunca habías considerado.",
-      "Tu espíritu ansía algo fresco, y eso es maravilloso. No necesitas tener todo claro antes de explorar. La búsqueda misma es el camino.",
+      "¿Quieres darle un giro a tu práctica espiritual? Prueba algo completamente diferente — un retiro, una nueva meditación, un camino que nunca habías considerado.",
+      "Tu espíritu ansía algo nuevo, y eso es maravilloso. No necesitas tener todo claro antes de explorar. La búsqueda misma es el camino.",
       "Cada tradición espiritual comenzó con alguien que se atrevió a explorar lo desconocido. Tu viaje interior apenas comienza — déjate sorprender."
     ]
   },
@@ -78,15 +78,15 @@ export const tarotES: TarotTranslations = {
       "Convierte tus sueños en planes y tus planes en acción. El universo responde a la voluntad enfocada.",
       "La maestría viene de conocer tus herramientas íntimamente. Perfecciona tus habilidades y los resultados seguirán.",
       "Deja de planificar y empieza a hacer. La mejor estrategia del mundo no vale nada sin ejecución. Toma una herramienta y ponte a trabajar.",
-      "Tienes un don genuino para hacer que las cosas sucedan. Honra ese poder usándolo con integridad y propósito.",
+      "Tienes un verdadero don para hacer que las cosas sucedan. Honra ese poder usándolo con integridad y propósito.",
       "La verdadera magia no está en los trucos sino en la maestría. Cada día que perfeccionas tu arte, te acercas más a convertir lo invisible en visible."
     ],
     loveContext: [
       "Tienes el encanto y las habilidades para crear la conexión que deseas. Comunica tus intenciones con claridad.",
       "El amor responde a tu capacidad de manifestar. Visualiza la relación que deseas y actúa para crearla.",
       "Tu magnetismo personal está en su punto más alto. Usa esta energía para atraer y cultivar el amor verdadero.",
-      "En el amor, tienes más poder del que crees. Sé claro sobre lo que quieres, comunícalo directamente y observa cómo la magia sucede.",
-      "Tu capacidad de crear conexión genuina es un regalo precioso. No la subestimes — entrégate con todo tu corazón.",
+      "En el amor, tienes más poder del que crees. Ten claro lo que quieres, dilo sin rodeos y observa cómo sucede la magia.",
+      "Tu capacidad de crear vínculos auténticos es un regalo precioso. No la subestimes — entrégate con todo tu corazón.",
       "El amor es la más alta forma de alquimia — transforma a dos personas separadas en algo completamente nuevo. Tú tienes la chispa para iniciar esa transformación."
     ],
     careerContext: [
@@ -111,7 +111,7 @@ export const tarotES: TarotTranslations = {
     keywords: ["intuición", "misterio", "sabiduría interior", "lo subconsciente", "paciencia"],
     upright: [
       "Tu intuición te guía hacia verdades profundas. Silencia el ruido exterior y escucha la voz de tu sabiduría interior.",
-      "Entre los velos del misterio yace el conocimiento que buscas. La paciencia revelará lo que el apuro oculta.",
+      "Entre los velos del misterio yace el conocimiento que buscas. La paciencia revelará lo que la prisa oculta.",
       "El mundo invisible tiene mensajes para ti. Confía en tus percepciones sutiles y en los sueños que te visitan.",
       "Esa corazonada que tienes sobre algo — hazle caso. Tu subconsciente ha procesado información que tu mente consciente aún no ha captado.",
       "Es totalmente válido no poder explicar por qué sabes lo que sabes. Tu intuición es un sentido tan real como la vista o el oído. Confía en ella.",
@@ -137,7 +137,7 @@ export const tarotES: TarotTranslations = {
       "Presta atención a lo que no se dice en tu relación. Tu intuición percibe verdades más profundas.",
       "El amor tiene capas ocultas esperando ser descubiertas. Escucha con el corazón, no solo con los oídos.",
       "Los misterios del otro se revelan a quien tiene paciencia. No apresures las revelaciones del corazón.",
-      "¿Algo en tu relación no se siente bien aunque 'sobre el papel' todo esté bien? Confía en esa sensación. Tu intuición romántica rara vez se equivoca.",
+      "¿Hay algo en tu relación que no te encaja aunque «sobre el papel» todo esté bien? Confía en esa sensación. Tu intuición romántica rara vez se equivoca.",
       "Los vínculos más profundos nacen cuando ambos se atreven a mostrar sus misterios. Crea un espacio seguro donde la vulnerabilidad sea bienvenida.",
       "El amor verdadero es un misterio que se revela lentamente, capa a capa. Ten paciencia con el proceso de conocer a otro ser humano."
     ],
@@ -145,7 +145,7 @@ export const tarotES: TarotTranslations = {
       "No te apresures en decisiones importantes. Recopila información y confía en tus instintos antes de actuar.",
       "El momento profesional requiere observación más que acción. Lo que está oculto pronto saldrá a la luz.",
       "Tu sabiduría interior sabe cuándo actuar y cuándo esperar. Escúchala antes de dar pasos importantes.",
-      "No firmes ese contrato ni aceptes esa oferta hasta que tu intuición diga 'sí'. Si algo se siente raro, investiga más a fondo.",
+      "No firmes ese contrato ni aceptes esa oferta hasta que tu intuición diga «sí». Si algo te da mala espina, investiga más a fondo.",
       "Tu instinto profesional es un recurso valioso que muchos subestiman. Si sientes que hay algo más detrás de una situación laboral, probablemente lo hay.",
       "En el mundo profesional, la información más valiosa a menudo no está en los informes sino en lo que se percibe entre líneas."
     ],
@@ -160,21 +160,21 @@ export const tarotES: TarotTranslations = {
   },
   3: {
     name: "La Emperatriz",
-    keywords: ["abundancia", "fertilidad", "naturaleza", "nutrición", "creatividad"],
+    keywords: ["abundancia", "fertilidad", "naturaleza", "cuidado", "creatividad"],
     upright: [
       "La abundancia fluye hacia ti en todas sus formas. Es tiempo de crecimiento, creatividad y conexión con la naturaleza.",
       "Como un jardín en primavera, tu vida florece con posibilidades. Nutre lo que amas y observa cómo crece.",
       "La energía maternal del universo te rodea y te sostiene. Permítete recibir tanto como dar.",
       "Todo lo que tocas tiene el potencial de florecer ahora mismo. Tu energía creativa está en su punto más alto — úsala para dar vida a tus proyectos.",
-      "Hay algo profundamente hermoso en tu capacidad de nutrir y crear. El mundo se beneficia de tu presencia generosa.",
+      "Hay algo profundamente hermoso en tu capacidad de cuidar y crear. El mundo se beneficia de tu presencia generosa.",
       "Como la tierra fértil que convierte semillas en bosques, tú posees el don de transformar ideas simples en creaciones magníficas."
     ],
     reversed: [
       "Puede haber un bloqueo creativo o descuido del autocuidado. Reconecta con lo que nutre tu espíritu.",
       "La abundancia se bloquea cuando olvidamos cuidarnos. Atiende primero tu propio jardín interior.",
-      "El dar excesivo sin recibir agota tu energía vital. Encuentra el equilibrio entre nutrir y ser nutrida.",
+      "El dar excesivo sin recibir agota tu energía vital. Encuentra el equilibrio entre cuidar y dejarte cuidar.",
       "¿Cuándo fue la última vez que hiciste algo solo para ti? Si no recuerdas, esa es tu respuesta. El autocuidado no es egoísmo.",
-      "Si te sientes creativa o emocionalmente agotada, es señal de que has estado dando más de lo que recibes. Mereces la misma nutrición que ofreces.",
+      "Si sientes agotadas tu creatividad o tus emociones, es señal de que has estado dando más de lo que recibes. Mereces el mismo cuidado que ofreces.",
       "El jardín que no se riega se marchita. Tu energía creativa necesita descanso y renovación para volver a florecer."
     ],
     advice: [
@@ -183,13 +183,13 @@ export const tarotES: TarotTranslations = {
       "Cuida tu cuerpo como un templo sagrado. La salud física es el fundamento de toda abundancia.",
       "Sal a caminar, cocina algo delicioso, pasa tiempo con plantas o personas que amas. La abundancia no se manifiesta desde el agotamiento sino desde la plenitud.",
       "Tu creatividad es un regalo precioso que merece espacio y tiempo. No la apresures ni la juzgues — simplemente déjala fluir.",
-      "La abundancia es tu estado natural. No necesitas perseguirla; solo necesitas remover los obstáculos que impiden que fluya."
+      "La abundancia es tu estado natural. No necesitas perseguirla; solo necesitas apartar los obstáculos que impiden que fluya."
     ],
     loveContext: [
       "El amor florece en un ambiente de cuidado mutuo. Esta carta favorece el romance y la expansión del corazón.",
       "La sensualidad y la ternura enriquecen tu vida amorosa. Permite que el amor crezca como un jardín cultivado.",
       "El momento es fértil para el amor en todas sus expresiones. Abre tu corazón a la abundancia afectiva.",
-      "El romance necesita nutrición activa — cenas a la luz de las velas, mensajes cariñosos, tiempo de calidad. Invierte en los pequeños gestos.",
+      "El romance necesita cuidados constantes — cenas a la luz de las velas, mensajes cariñosos, tiempo de calidad. Invierte en los pequeños gestos.",
       "Tu capacidad de amar con generosidad y calidez es uno de tus mayores dones. Las personas se sienten seguras y amadas a tu lado.",
       "El amor, como un jardín exuberante, florece cuando le dedicas atención amorosa y constante. Cada gesto tierno es una semilla de abundancia."
     ],
@@ -198,7 +198,7 @@ export const tarotES: TarotTranslations = {
       "La colaboración y el trabajo creativo florecen ahora. Nutre tus ideas y verás resultados abundantes.",
       "Tu carrera se beneficia de un enfoque más orgánico y menos forzado. Deja que las cosas maduren naturalmente.",
       "Los proyectos creativos están en su mejor momento. Si tienes una idea, desarróllala ahora. Si lideras un equipo, nutre su crecimiento con generosidad.",
-      "Tu enfoque profesional — cálido, creativo, nutritivo — es exactamente lo que muchos entornos laborales necesitan.",
+      "Tu forma de trabajar — cálida, creativa, atenta a los demás — es exactamente lo que muchos entornos laborales necesitan.",
       "Tu carrera profesional es un jardín que has sembrado con esmero. Los frutos están madurando — sigue cuidándolo con dedicación."
     ],
     spiritualContext: [
@@ -206,7 +206,7 @@ export const tarotES: TarotTranslations = {
       "Lo sagrado femenino despierta en tu práctica espiritual. Honra los ritmos y ciclos de la vida.",
       "La gratitud por la abundancia ya presente abre las puertas a más bendiciones. Celebra lo que tienes.",
       "Tu espiritualidad cobra vida cuando la llevas a lo sensorial — el aroma de las flores, el tacto de la tierra, el sonido del agua.",
-      "La conexión con lo sagrado femenino — esa fuerza creativa y nutritiva en todos nosotros — está despertando en ti de maneras hermosas.",
+      "La conexión con lo sagrado femenino — esa fuerza que crea y cuida y que vive en todos nosotros — está despertando en ti de maneras hermosas.",
       "La tierra misma es tu templo más antiguo. Cada flor que se abre te recuerda que la creación es el acto más espiritual que existe."
     ]
   },
@@ -226,7 +226,7 @@ export const tarotES: TarotTranslations = {
       "Los problemas con la autoridad pueden estar afectándote. Examina tu relación con el poder y el control.",
       "La estructura sin corazón se convierte en prisión. Asegúrate de que tus reglas sirvan a un propósito mayor.",
       "¿Estás siendo firme o inflexible? Hay una diferencia enorme. Si las personas se sienten controladas en lugar de protegidas, es hora de recalibrar.",
-      "Los conflictos con la autoridad son una invitación a examinar tu relación con el poder. No te castigues por ello; aprende de ello.",
+      "Los conflictos con la autoridad son una invitación a examinar tu relación con el poder. No te castigues por ellos; aprende de ellos.",
       "El orden sin compasión se vuelve tiranía. Revisa si tus estructuras sirven para proteger o si se han convertido en jaulas."
     ],
     advice: [
@@ -284,8 +284,8 @@ export const tarotES: TarotTranslations = {
     advice: [
       "Encuentra el equilibrio entre respetar la sabiduría ancestral y forjar tu propio camino.",
       "Un maestro o mentor puede acelerar tu crecimiento. Mantente abierto a aprender de quienes han caminado antes.",
-      "Examina qué tradiciones te nutren y cuáles te limitan. Mantén lo que sirve, libera lo que no.",
-      "Antes de rechazar toda tradición, investiga. Y antes de seguirla ciegamente, cuestiónala. El punto dulce está en tomar lo que sirve.",
+      "Examina qué tradiciones te nutren y cuáles te limitan. Quédate con lo que te sirve y suelta lo que no.",
+      "Antes de rechazar toda tradición, investiga. Y antes de seguirla ciegamente, cuestiónala. La clave está en quedarte con lo que te sirve.",
       "Tu crecimiento se acelera enormemente cuando encuentras el maestro o la comunidad adecuada. Permite que otros iluminen tu camino.",
       "La sabiduría no es solo ancestral o solo moderna — es la síntesis de ambas. Teje las enseñanzas del pasado con las revelaciones del presente."
     ],
@@ -293,25 +293,25 @@ export const tarotES: TarotTranslations = {
       "Las relaciones formales y los compromisos tradicionales están favorecidos. El matrimonio puede ser tema.",
       "Buscar consejo de parejas con más experiencia puede iluminar tu camino amoroso.",
       "Los rituales compartidos y las tradiciones fortalecen el vínculo. Crea ceremonias significativas juntos.",
-      "¿Considerando un compromiso formal? El matrimonio o cualquier ritual que formalice vuestro amor puede ser exactamente lo que necesitáis.",
+      "¿Estás pensando en un compromiso formal? El matrimonio o cualquier ritual que formalice la relación puede ser justo lo que necesitan los dos.",
       "Las parejas que crean tradiciones propias construyen un lenguaje de amor que solo ellos entienden. Crea ese mundo compartido.",
-      "El amor sagrado se nutre de rituales y promesas cumplidas. Formalizar vuestro vínculo le da una profundidad nueva."
+      "El amor sagrado se nutre de rituales y promesas cumplidas. Formalizar el vínculo le da una profundidad nueva."
     ],
     careerContext: [
       "Trabajar dentro de sistemas establecidos o buscar mentoría puede acelerar tu progreso.",
       "La educación formal o certificaciones pueden abrir puertas importantes.",
       "Las instituciones y organizaciones ofrecen oportunidades de crecimiento. Considera alianzas estratégicas.",
-      "¿Necesitas un título, una certificación o un curso? A veces las credenciales formales abren puertas que el talento solo no puede.",
-      "Un mentor profesional puede cambiar completamente tu trayectoria. Busca a alguien que ya haya llegado donde quieres ir.",
+      "¿Necesitas un título, una certificación o un curso? A veces las credenciales formales abren puertas que el talento por sí solo no logra abrir.",
+      "Un mentor profesional puede cambiar completamente tu trayectoria. Busca a alguien que ya haya llegado adonde tú quieres llegar.",
       "Las redes profesionales y las instituciones establecidas son puentes hacia oportunidades. Úsalos estratégicamente para avanzar."
     ],
     spiritualContext: [
-      "Explorar tradiciones espirituales establecidas puede enriquecer tu práctica. Busca un maestro si resuena.",
+      "Explorar tradiciones espirituales establecidas puede enriquecer tu práctica. Busca un maestro si sientes la llamada.",
       "La sabiduría ancestral tiene enseñanzas relevantes para tu vida actual. Estúdiala con mente abierta.",
       "Los rituales y prácticas tradicionales pueden profundizar tu conexión espiritual de maneras inesperadas.",
       "Explora una tradición espiritual que te intrigue. A veces el camino antiguo tiene la respuesta moderna que buscas.",
       "La sabiduría espiritual transmitida de generación en generación tiene un poder especial. Ábrete a recibirla con humildad.",
-      "Los rituales sagrados que han perdurado por milenios tocan algo esencial en el alma humana. Participa en ellos con reverencia."
+      "Los rituales sagrados que han perdurado durante milenios tocan algo esencial en el alma humana. Participa en ellos con reverencia."
     ]
   },
   6: {
@@ -328,7 +328,7 @@ export const tarotES: TarotTranslations = {
     reversed: [
       "El desequilibrio en las relaciones o los valores en conflicto crean tensión. Busca claridad interior.",
       "Las decisiones difíciles no pueden posponerse indefinidamente. Enfrenta los dilemas con honestidad.",
-      "La tentación de elegir lo fácil sobre lo correcto puede aparecer. Mantente fiel a tus valores esenciales.",
+      "Puede aparecer la tentación de elegir lo fácil antes que lo correcto. Mantente fiel a tus valores esenciales.",
       "Estás evitando una decisión importante y el limbo te está desgastando. Mejor una decisión imperfecta ahora que la parálisis indefinida.",
       "Los conflictos de valores que sientes son una invitación a conocerte mejor. No te castigues por la confusión — úsala como combustible para la claridad.",
       "Cuando el corazón y la mente se contradicen, no es señal de debilidad sino de complejidad. Honra ambas voces y busca la síntesis."
@@ -378,11 +378,11 @@ export const tarotES: TarotTranslations = {
       "Como un guerrero que cabalga hacia la batalla con claridad y propósito, tú avanzas hacia tus metas con una determinación que mueve montañas."
     ],
     reversed: [
-      "La falta de dirección o la pérdida de control crean obstáculos. Recalibra tu rumbo.",
+      "La falta de dirección o la pérdida de control crean obstáculos. Corrige el rumbo.",
       "La agresión descontrolada no es lo mismo que la fuerza. Encuentra el equilibrio en tu avance.",
       "Los obstáculos externos pueden reflejar conflictos internos. Alinea tus motivaciones antes de continuar.",
       "Estás gastando energía sin dirección clara. Es como correr en una cinta — mucho esfuerzo, cero avance. Para, define tu destino y entonces acelera.",
-      "Sentirse fuera de control o sin rumbo es temporal. Date permiso para detenerte, respirar y recalibrar.",
+      "Sentir que pierdes el control o el rumbo es algo pasajero. Date permiso para detenerte, respirar y reajustar.",
       "La fuerza sin dirección es solo ruido. Los obstáculos que encuentras pueden ser señales de que necesitas alinear tu voluntad con tu propósito."
     ],
     advice: [
@@ -394,19 +394,19 @@ export const tarotES: TarotTranslations = {
       "La verdadera maestría consiste en guiar con mano firme pero suave — dirigir la fuerza sin destruir, avanzar con poder sin perder la gracia."
     ],
     loveContext: [
-      "Avanza con confianza en asuntos del corazón. Si buscas amor, sal activamente a encontrarlo.",
+      "Avanza con confianza en asuntos del corazón. Si buscas amor, sal a buscarlo de forma activa.",
       "La relación avanza hacia nuevas metas cuando ambos toman las riendas juntos.",
-      "Tu determinación en el amor atrae resultados. Sé claro sobre lo que deseas y persíguelo.",
-      "Si quieres esa relación, ve a por ella. Invita a salir, ten la conversación difícil, da el siguiente paso.",
+      "Tu determinación en el amor atrae resultados. Ten claro lo que deseas y ve por ello.",
+      "Si quieres esa relación, lánzate. Propón una cita, ten esa conversación difícil, da el siguiente paso.",
       "Tu determinación en el amor es hermosa — solo asegúrate de que sea compartida. El amor avanza cuando ambos toman las riendas.",
       "El amor también requiere valentía y acción. Avanza hacia el amor con el corazón abierto y la voluntad firme."
     ],
     careerContext: [
       "El éxito profesional está a tu alcance. Mantén el rumbo y supera obstáculos con determinación.",
-      "Tu carrera gana momentum cuando actúas con propósito claro. Nada puede detenerte ahora.",
+      "Tu carrera gana impulso cuando actúas con propósito claro. Nada puede detenerte ahora.",
       "La ambición canalizada correctamente trae victorias significativas. Enfoca tu energía con precisión.",
-      "Es tu momento de brillar profesionalmente. Pide el ascenso, lanza el proyecto, cierra el trato. El momentum está de tu lado.",
-      "Tu drive profesional es impresionante y las personas a tu alrededor lo notan. Sigue empujando — los resultados están por llegar.",
+      "Es tu momento de brillar profesionalmente. Pide el ascenso, lanza el proyecto, cierra el trato. El impulso está de tu lado.",
+      "Tu empuje profesional es impresionante y las personas a tu alrededor lo notan. Sigue adelante — los resultados están por llegar.",
       "Tu carrera es un carro en movimiento — cuanto más claro es tu destino, más rápido y directo es el viaje."
     ],
     spiritualContext: [
@@ -420,25 +420,25 @@ export const tarotES: TarotTranslations = {
   },
   8: {
     name: "La Fuerza",
-    keywords: ["coraje", "paciencia", "compasión", "autocontrol", "influencia gentil"],
+    keywords: ["coraje", "paciencia", "compasión", "autocontrol", "influencia serena"],
     upright: [
-      "La verdadera fortaleza viene de la gentileza y el autocontrol. Tu paciencia domina lo que la fuerza bruta no puede.",
+      "La verdadera fortaleza nace de la suavidad y el autocontrol. Tu paciencia domina lo que la fuerza bruta no puede.",
       "El coraje para enfrentar tus miedos con compasión te transforma. La suavidad es tu mayor poder.",
-      "La influencia gentil mueve montañas que la agresión solo endurece. Confía en tu fortaleza interior.",
+      "La influencia serena mueve montañas que la agresión solo endurece. Confía en tu fortaleza interior.",
       "No necesitas gritar para ser escuchado ni pelear para ganar. Tu fuerza más poderosa es la calma inquebrantable en medio del caos.",
       "La fortaleza que has demostrado a lo largo de tu vida merece ser reconocida. Cada vez que elegiste la compasión, te hiciste más fuerte.",
-      "Como la mano que acaricia al león hasta calmarlo, tu gentileza posee un poder que la fuerza bruta jamás podrá igualar."
+      "Como la mano que acaricia al león hasta calmarlo, tu dulzura posee un poder que la fuerza bruta jamás podrá igualar."
     ],
     reversed: [
-      "Dudas sobre ti mismo pueden estar debilitándote. Recuerda la fortaleza que ya has demostrado.",
+      "Las dudas sobre ti mismo pueden estar debilitándote. Recuerda la fortaleza que ya has demostrado.",
       "El agotamiento emocional requiere atención. Cuida tu energía interior como cuidarías a un ser querido.",
       "La fuerza mal dirigida crea más problemas. Encuentra maneras más suaves de lograr tus objetivos.",
-      "¿Estás siendo demasiado duro contigo mismo o dejando que otros te pisoteen? Ambos extremos indican un desequilibrio. Recalibra.",
-      "Si te sientes emocionalmente agotado, es señal de que necesitas nutrirte, no exigirte más. La fortaleza incluye saber cuándo descansar.",
+      "¿Estás siendo demasiado duro contigo mismo o dejando que otros te pisoteen? Ambos extremos indican un desequilibrio. Busca el punto medio.",
+      "Si te sientes emocionalmente agotado, es señal de que necesitas cuidarte, no exigirte más. La fortaleza incluye saber cuándo descansar.",
       "La fuerza que se vuelve contra uno mismo pierde su nobleza. Redirige tu poder interior con la compasión que ofrecerías a un ser querido."
     ],
     advice: [
-      "Enfrenta los desafíos con gracia y compasión, incluyendo hacia ti mismo. Tu fortaleza interior es inmensa.",
+      "Enfrenta los desafíos con gracia y compasión, también contigo mismo. Tu fortaleza interior es inmensa.",
       "La paciencia es una forma de coraje. Mantén la calma cuando otros perderían el control.",
       "Doma tus impulsos con amor, no con represión. La maestría viene de la integración, no de la supresión.",
       "Cuando la situación te supere, respira profundo y recuerda: ya has sobrevivido al 100% de tus peores días. Tienes más fuerza de la que crees.",
@@ -448,10 +448,10 @@ export const tarotES: TarotTranslations = {
     loveContext: [
       "La paciencia y la comprensión fortalecen tu relación. Aborda los conflictos con amor.",
       "El amor incondicional tiene el poder de sanar heridas profundas. Ofrece y recibe esta fuerza.",
-      "La gentileza en el amor no es debilidad. Es la forma más elevada de fortaleza relacional.",
+      "La ternura en el amor no es debilidad. Es la forma más elevada de fortaleza en una relación.",
       "En el amor, ganar una discusión es perder la conexión. Elige entender antes de ser entendido.",
       "Tu capacidad de amar con paciencia y comprensión es extraordinaria. Las personas que aman así crean relaciones que sanan.",
-      "El amor más poderoso no es el que conquista sino el que abraza — con toda la imperfección y las vulnerabilidades."
+      "El amor más poderoso no es el que conquista sino el que abraza — con todas sus imperfecciones y vulnerabilidades."
     ],
     careerContext: [
       "El liderazgo suave pero firme te lleva lejos. Inspira a otros con tu ejemplo de integridad.",
@@ -459,14 +459,14 @@ export const tarotES: TarotTranslations = {
       "Tu capacidad de mantener la calma bajo presión es una ventaja profesional invaluable.",
       "Lidera con el ejemplo, no con el puño. Las personas respetan más al líder paciente. Tu calma bajo presión es tu mayor ventaja.",
       "Tu capacidad de mantener la compostura cuando todo se desmorona inspira confianza en quienes te rodean.",
-      "Los profesionales que lideran con gracia y firmeza simultáneamente son raros y extremadamente valiosos."
+      "Los profesionales que lideran con gracia y firmeza a la vez son raros y extremadamente valiosos."
     ],
     spiritualContext: [
-      "Doma tus impulsos más básicos con amor y paciencia. La maestría espiritual es un camino gentil.",
+      "Doma tus impulsos más básicos con amor y paciencia. La maestría espiritual es un camino amable.",
       "La integración de tu sombra viene de la compasión, no del juicio. Abraza todas tus partes.",
       "La fortaleza espiritual crece cuando enfrentas tus miedos con coraje y ternura.",
       "La práctica espiritual más poderosa no es la más intensa sino la más constante y compasiva. Abraza tu humanidad completa.",
-      "Tu camino espiritual se profundiza cada vez que eliges la compasión sobre el juicio. Esas son las verdaderas victorias del alma.",
+      "Tu camino espiritual se profundiza cada vez que eliges la compasión en lugar del juicio. Esas son las verdaderas victorias del alma.",
       "La maestría espiritual no se logra dominando la naturaleza humana sino integrándola con amor. Cada impulso abrazado con consciencia se transforma en sabiduría."
     ]
   },
@@ -485,9 +485,9 @@ export const tarotES: TarotTranslations = {
       "El aislamiento excesivo puede no ser saludable. Encuentra el equilibrio entre soledad y conexión.",
       "Evitar la introspección prolonga la confusión. Enfrenta lo que hay dentro con valentía.",
       "La soledad no elegida puede ser dolorosa. Busca conexiones significativas sin perder tu centro.",
-      "¿Te estás aislando por sabiduría o por miedo? Si la soledad se siente como escape más que como elección, es hora de reconectarte.",
+      "¿Te estás aislando por sabiduría o por miedo? Si la soledad te parece más una huida que una elección, es hora de volver a conectar.",
       "Si te sientes solo o desconectado, el aislamiento no es lo mismo que la soledad elegida. Mereces compañía y conexión.",
-      "La introspección que se convierte en evasión pierde su poder sanador. El universo te invita con gentileza a enfrentar lo que hay."
+      "La introspección que se convierte en evasión pierde su poder sanador. El universo te invita con suavidad a enfrentar lo que hay."
     ],
     advice: [
       "Tómate tiempo para estar a solas con tus pensamientos. Las respuestas vendrán en el silencio.",
@@ -508,7 +508,7 @@ export const tarotES: TarotTranslations = {
     careerContext: [
       "Reflexiona sobre tu verdadera vocación. Puede ser momento de buscar o convertirte en mentor.",
       "El trabajo solitario o la investigación profunda están favorecidos ahora.",
-      "Alejarte del bullicio profesional puede traer insights valiosos sobre tu camino.",
+      "Alejarte del bullicio profesional puede aportarte ideas valiosas sobre tu camino.",
       "¿Estás en la carrera correcta o simplemente en la más cómoda? Un día libre para pensar en tu futuro puede darte la claridad que necesitas.",
       "A veces la mejor inversión profesional es detenerse y reflexionar. La carrera correcta está esperando ser descubierta.",
       "El profesional que se conoce a sí mismo profundamente tiene una ventaja sobre todos los demás. Tu capacidad de reflexión guía tu verdadera vocación."
@@ -530,11 +530,11 @@ export const tarotES: TarotTranslations = {
       "Lo que sube debe bajar, y viceversa. La rueda gira a tu favor si fluyes con ella.",
       "El karma y el destino se entrelazan ahora. Los cambios que vienen traen oportunidades ocultas.",
       "Las cosas están a punto de cambiar — y para mejor. Estos ciclos son inevitables, así que en lugar de resistirte, súbete a la ola.",
-      "El cambio que se aproxima puede sentirse abrumador, pero confía en que la vida sabe lo que hace. Cada giro te acerca a donde necesitas estar.",
+      "El cambio que se aproxima puede parecer abrumador, pero confía en que la vida sabe lo que hace. Cada giro te acerca a donde necesitas estar.",
       "La gran rueda del destino gira incesantemente. Este giro trae oportunidades que el universo ha preparado especialmente para ti."
     ],
     reversed: [
-      "La resistencia al cambio puede estar causando sufrimiento. Deja ir lo que ya no sirve.",
+      "La resistencia al cambio puede estar causando sufrimiento. Suelta lo que ya no te sirve.",
       "Los ciclos parecen estancados o la suerte parece esquivarte. Mantén la fe; la rueda siempre gira.",
       "El karma negativo puede estar manifestándose. Examina qué lecciones trae esta fase difícil.",
       "Sientes que la vida está estancada o que la mala suerte te persigue. Recuerda: la rueda siempre gira. Esta fase pasará.",
@@ -547,7 +547,7 @@ export const tarotES: TarotTranslations = {
       "Siembra ahora lo que quieres cosechar después. Cada acción tiene consecuencias en el gran ciclo.",
       "No puedes controlar el giro de la rueda, pero sí puedes elegir cómo te posicionas. Prepárate para las oportunidades y ten fe en los momentos difíciles.",
       "Tanto los buenos como los malos momentos son temporales. Eso hace los buenos más preciosos y los malos más soportables.",
-      "La vida es un ciclo eterno de sembranza y cosecha. Tu sabiduría reside en fluir con estos ritmos en lugar de luchar contra ellos."
+      "La vida es un ciclo eterno de siembra y cosecha. Tu sabiduría reside en fluir con estos ritmos en lugar de luchar contra ellos."
     ],
     loveContext: [
       "Los ciclos del amor traen nuevas oportunidades. Si estás en un momento difícil, esto también pasará.",
@@ -562,7 +562,7 @@ export const tarotES: TarotTranslations = {
       "La fortuna puede girar a tu favor en el trabajo. Las oportunidades aparecen de formas inesperadas.",
       "El momento es propicio para aprovechar las corrientes cambiantes del mercado o la industria.",
       "Algo grande está por cambiar en tu carrera — una oportunidad, un giro inesperado o una puerta que se abre donde menos esperabas.",
-      "Los cambios profesionales pueden sentirse desestabilizadores, pero a menudo son exactamente lo que necesitas.",
+      "Los cambios profesionales pueden resultar desestabilizadores, pero a menudo son exactamente lo que necesitas.",
       "Tu carrera sigue los mismos ciclos que la naturaleza. Si has estado en un periodo de quietud, prepárate para una nueva estación de crecimiento."
     ],
     spiritualContext: [
@@ -570,7 +570,7 @@ export const tarotES: TarotTranslations = {
       "El destino y el libre albedrío bailan juntos. Tu respuesta a los cambios define tu crecimiento.",
       "Los ciclos cósmicos influyen en tu camino espiritual. Sintoniza con los ritmos mayores del universo.",
       "Los patrones que se repiten en tu vida no son coincidencia — son lecciones kármicas. Cuando los reconoces, dejan de repetirse.",
-      "El destino no es algo que te pasa — es algo que co-creas con el universo. Tu respuesta a cada giro define tu evolución.",
+      "El destino no es algo que te pasa — es algo que cocreas con el universo. Tu respuesta a cada giro define tu evolución.",
       "En el gran mandala de la existencia, cada ciclo te acerca más al centro de tu ser. Los giros de la fortuna son las espirales del alma."
     ]
   },
@@ -611,16 +611,16 @@ export const tarotES: TarotTranslations = {
     ],
     careerContext: [
       "Los asuntos legales o contractuales están favorecidos si actúas con honestidad.",
-      "Las decisiones justas traen resultados positivos a largo plazo. Elige la ética sobre la conveniencia.",
+      "Las decisiones justas traen resultados positivos a largo plazo. Elige la ética antes que la conveniencia.",
       "El reconocimiento profesional viene a quienes actúan con integridad. Tu reputación es valiosa.",
       "En los negocios, la ética no es un lujo — es una inversión a largo plazo. Las decisiones honestas de hoy construyen la reputación del mañana.",
-      "Tu integridad profesional es tu activo más valioso. En un mundo donde muchos cortan esquinas, tu honestidad te distingue.",
+      "Tu integridad profesional es tu activo más valioso. En un mundo donde muchos toman atajos, tu honestidad te distingue.",
       "Los contratos y las negociaciones te favorecen cuando actúas con transparencia. La justicia en los negocios construye imperios que perduran."
     ],
     spiritualContext: [
       "Examina tus acciones y su impacto kármico. La ley universal del equilibrio siempre se cumple.",
       "La justicia divina opera a través de ti cuando actúas con verdad. Sé un instrumento de equilibrio.",
-      "El camino espiritual requiere honestidad radical consigo mismo. Enfrenta tu verdad sin miedo.",
+      "El camino espiritual requiere honestidad radical contigo mismo. Enfrenta tu verdad sin miedo.",
       "El karma no es castigo sino equilibrio cósmico. Examina tus acciones sabiendo que todo lo que das vuelve a ti multiplicado.",
       "La honestidad radical contigo mismo es la práctica espiritual más valiente. Cuando te miras sin máscaras, encuentras la libertad.",
       "La justicia divina no pesa con la balanza del juicio sino con la del amor. Cada acto de verdad restaura el equilibrio sagrado."
@@ -638,7 +638,7 @@ export const tarotES: TarotTranslations = {
       "Como el árbol que extiende sus raíces más profundamente durante el invierno, tu aparente inmovilidad es la preparación invisible para el florecimiento."
     ],
     reversed: [
-      "La resistencia a soltar prolonga el sufrimiento. Examina qué te aferra a posiciones obsoletas.",
+      "La resistencia a soltar prolonga el sufrimiento. Examina qué te mantiene aferrado a posiciones obsoletas.",
       "Los sacrificios inútiles agotan sin recompensa. Asegúrate de que lo que das tiene propósito.",
       "El estancamiento autoimpuesto te mantiene en el mismo lugar. Es hora de elegir movimiento.",
       "Llevas demasiado tiempo en pausa. ¿Estás esperando una señal o evitando la acción? La espera puede convertirse en procrastinación.",
@@ -650,7 +650,7 @@ export const tarotES: TarotTranslations = {
       "Cambiar tu perspectiva puede transformar completamente una situación. Mira desde otro ángulo.",
       "La paciencia ahora traerá recompensas después. Confía en el proceso aunque no veas resultados inmediatos.",
       "Prueba a ver tu problema desde otra perspectiva — escríbelo al revés, cuéntaselo a alguien como si fuera de otra persona. El cambio de ángulo lo cambia todo.",
-      "La espera puede sentirse frustrante, pero confía en que este tiempo está lleno de gestación invisible. Lo que emerja será más valioso por la espera.",
+      "La espera puede resultar frustrante, pero confía en que este tiempo está lleno de gestación invisible. Lo que emerja será más valioso por la espera.",
       "La rendición consciente no es debilidad sino sabiduría. Cuando dejas de luchar contra la corriente, el río te lleva exactamente a donde necesitas ir."
     ],
     loveContext: [
@@ -662,19 +662,19 @@ export const tarotES: TarotTranslations = {
       "El amor más profundo requiere soltar el control y las expectativas. Cuando dejas de forzar, descubres algo mucho más hermoso."
     ],
     careerContext: [
-      "Una pausa en tu carrera puede traer insights valiosos. A veces retroceder es necesario para avanzar.",
+      "Una pausa en tu carrera puede aportarte ideas valiosas. A veces retroceder es necesario para avanzar.",
       "El sacrificio profesional ahora puede traer beneficios futuros. Evalúa el panorama completo.",
       "Ver tu trabajo desde una perspectiva diferente puede revelar nuevas posibilidades.",
-      "¿Considerar un año sabático, una reducción de jornada o un enfoque completamente diferente? A veces la mejor estrategia es pausar y replantear todo.",
+      "¿Y si te planteas un año sabático, una reducción de jornada o un enfoque completamente diferente? A veces la mejor estrategia es hacer una pausa y replantearlo todo.",
       "La sensación de estar profesionalmente estancado es temporal. Usa este tiempo para reflexionar: ¿qué sacrificarías para lograr lo que realmente quieres?",
       "En la carrera, como en el ajedrez, a veces el movimiento más brillante es no moverse. Observa, analiza y cuando actúes, hazlo con claridad."
     ],
     spiritualContext: [
       "La rendición espiritual puede llevarte a la iluminación. Suelta tus expectativas de cómo debería ser.",
-      "El ego suspendido permite que la sabiduría superior entre. Deja de luchar y permite.",
+      "El ego suspendido permite que la sabiduría superior entre. Deja de luchar y deja que suceda.",
       "Los grandes avances espirituales a menudo vienen después de períodos de aparente estancamiento.",
-      "Deja de intentar 'lograr' la iluminación y simplemente permite que sea. Los mayores saltos espirituales ocurren cuando dejas de esforzarte.",
-      "Si tu práctica espiritual parece estancada, eso puede ser exactamente el punto. El vacío aparente es el espacio donde la transformación se gesta.",
+      "Deja de intentar «lograr» la iluminación y simplemente permite que sea. Los mayores saltos espirituales ocurren cuando dejas de esforzarte.",
+      "Si tu práctica espiritual parece estancada, puede que precisamente de eso se trate. El vacío aparente es el espacio donde la transformación se gesta.",
       "La suspensión entre mundos — entre lo que fuiste y lo que serás — es el espacio sagrado donde nacen las revelaciones."
     ]
   },
@@ -687,7 +687,7 @@ export const tarotES: TarotTranslations = {
       "La resistencia al cambio solo prolonga el dolor. Permite que lo viejo se vaya con gracia.",
       "El portal entre mundos se abre: lo que fue se disuelve en el misterio de lo que será. Cada final es un umbral sagrado.",
       "Soltar no es perder, es hacer espacio. La vida te pide renovación práctica — despréndete de lo que ya no funciona.",
-      "Esta transición puede sentirse abrumadora, pero no estás solo en ella. Cada final trae consigo la semilla de un nuevo amanecer."
+      "Esta transición puede parecer abrumadora, pero no estás solo en ella. Cada final trae consigo la semilla de un nuevo amanecer."
     ],
     reversed: [
       "La resistencia al cambio necesario puede causar más sufrimiento. Suelta lo que ya no sirve.",
@@ -707,7 +707,7 @@ export const tarotES: TarotTranslations = {
     ],
     loveContext: [
       "Una relación puede estar terminando o transformándose profundamente. Acepta lo que debe cambiar.",
-      "El amor que muere puede renacer en forma diferente. O el espacio que deja permite amor nuevo.",
+      "El amor que muere puede renacer de otra forma. O el espacio que deja abre la puerta a un amor nuevo.",
       "Los patrones viejos en el amor deben morir para que puedas amar de maneras más saludables.",
       "El amor atraviesa un umbral místico: lo que no sobrevive a esta prueba nunca fue verdadero. Lo que permanece se vuelve inquebrantable.",
       "Si una relación termina, no fue un fracaso — fue una lección. Recoge la sabiduría y abre tu corazón a lo que viene.",
@@ -719,7 +719,7 @@ export const tarotES: TarotTranslations = {
       "Las estructuras profesionales obsoletas caen. Ve esto como liberación, no como pérdida.",
       "Tu carrera cruza un portal de metamorfosis. Lo que muere profesionalmente te libera para descubrir tu verdadera vocación.",
       "Cierra proyectos estancados, actualiza tu enfoque. La transformación profesional es práctica: actúa en lo concreto.",
-      "Perder algo profesional puede sentirse devastador. Date permiso para el duelo, y luego mira las puertas que se abren."
+      "Una pérdida en lo profesional puede ser devastadora. Date permiso para el duelo, y luego mira las puertas que se abren."
     ],
     spiritualContext: [
       "El ego o viejas creencias están muriendo para dar paso a un yo más auténtico.",
@@ -727,7 +727,7 @@ export const tarotES: TarotTranslations = {
       "Los apegos que sueltas liberan tu espíritu para volar más alto. Celebra esta liberación.",
       "En el gran misterio, la muerte es solo un cambio de vestidura del alma. Confía en la eternidad de tu esencia.",
       "Desapégate de las creencias que ya no te sostienen. Tu espiritualidad necesita una actualización honesta.",
-      "Este tránsito espiritual puede sentirse solitario. Recuerda: cada mariposa pasó primero por la oscuridad del capullo."
+      "Este tránsito espiritual puede resultar solitario. Recuerda: cada mariposa pasó primero por la oscuridad del capullo."
     ]
   },
   14: {
@@ -746,7 +746,7 @@ export const tarotES: TarotTranslations = {
       "La impaciencia puede llevarte a decisiones precipitadas. Respira y busca el centro.",
       "El conflicto entre diferentes aspectos de tu vida necesita atención. Integra en lugar de dividir.",
       "La balanza interior oscila sin control. Algo en ti clama por ser escuchado antes de que puedas encontrar el centro.",
-      "Los excesos — ya sea de trabajo, placer o preocupación — te están pasando factura. Recalibra tu rutina.",
+      "Los excesos — ya sea de trabajo, placer o preocupación — te están pasando factura. Reajusta tu rutina.",
       "La impaciencia que sientes es comprensible, pero te aleja de lo que necesitas. Date permiso para ir más despacio."
     ],
     advice: [
@@ -760,13 +760,13 @@ export const tarotES: TarotTranslations = {
     loveContext: [
       "El equilibrio y la comunicación armoniosa fortalecen tu relación. Practica la paciencia.",
       "El compromiso saludable no es sacrificio sino integración de necesidades mutuas.",
-      "El amor florece cuando hay espacio para ambos. Encuentra el balance entre dar y recibir.",
+      "El amor florece cuando hay espacio para ambos. Encuentra el equilibrio entre dar y recibir.",
       "El amor verdadero es alquimia: dos elementos distintos que al unirse crean algo sagrado e irrepetible.",
       "Revisa si das más de lo que recibes o viceversa. Una relación sana necesita reciprocidad práctica.",
-      "No necesitas ser perfecto en el amor. Busca el equilibrio con gentileza, aceptando los altibajos naturales."
+      "No necesitas ser perfecto en el amor. Busca el equilibrio con suavidad, aceptando los altibajos naturales."
     ],
     careerContext: [
-      "La colaboración y el trabajo en equipo traen mejores resultados. Busca el equilibrio vida-trabajo.",
+      "La colaboración y el trabajo en equipo traen mejores resultados. Busca el equilibrio entre la vida personal y el trabajo.",
       "Integrar diferentes habilidades y perspectivas mejora tus proyectos profesionales.",
       "La paciencia en el desarrollo de tu carrera trae resultados más duraderos que la prisa.",
       "Tu carrera necesita la alquimia de la paciencia: los grandes logros se destilan gota a gota en el crisol del tiempo.",
@@ -819,10 +819,10 @@ export const tarotES: TarotTranslations = {
     ],
     careerContext: [
       "Cuidado con la ambición desmedida o compromisos éticos cuestionables. El éxito vacío no satisface.",
-      "El materialismo excesivo puede esclavizarte al trabajo. Recuerda qué realmente valoras.",
+      "El materialismo excesivo puede esclavizarte al trabajo. Recuerda qué es lo que de verdad valoras.",
       "Las cadenas doradas siguen siendo cadenas. Examina si tu trabajo te libera o te ata.",
       "El pacto con la ambición desmedida cobra un precio que no aparece en ningún contrato. Revisa tus verdaderas prioridades.",
-      "¿Trabajas para vivir o vives para trabajar? Recalibra tu relación con el éxito material.",
+      "¿Trabajas para vivir o vives para trabajar? Replantea tu relación con el éxito material.",
       "Si tu trabajo te consume, no es señal de compromiso sino de desequilibrio. Mereces un camino profesional que también nutra tu alma."
     ],
     spiritualContext: [
@@ -842,8 +842,8 @@ export const tarotES: TarotTranslations = {
       "Un despertar súbito sacude los cimientos de lo que creías cierto. La revelación trae libertad.",
       "Lo que se construyó sobre arena debe caer. Solo lo auténtico permanece después de la tormenta.",
       "El rayo de la verdad cósmica descarga sobre las torres de ilusión. Lo que se derrumba nunca fue real — lo que queda es inquebrantable.",
-      "A veces la vida necesita un reset brusco. No es castigo, es corrección de rumbo. Reconstruirás con mejores materiales.",
-      "El derrumbe puede sentirse aterrador. Respira. No tienes que entenderlo todo ahora. Solo permite que pase."
+      "A veces la vida necesita un reinicio brusco. No es castigo, es corrección de rumbo. Reconstruirás con mejores materiales.",
+      "El derrumbe puede dar miedo. Respira. No tienes que entenderlo todo ahora. Solo permite que pase."
     ],
     reversed: [
       "La resistencia a un cambio inevitable prolonga el sufrimiento. Deja que caiga lo que debe caer.",
@@ -858,8 +858,8 @@ export const tarotES: TarotTranslations = {
       "Las crisis son oportunidades disfrazadas. En los escombros encontrarás los materiales para algo mejor.",
       "El rayo de la verdad puede doler, pero ilumina el camino hacia adelante. Agradece la claridad.",
       "En las ruinas de lo que fue, busca la piedra angular de lo que será. Todo gran templo comenzó con un solo cimiento verdadero.",
-      "Después del shock, actúa: evalúa qué es rescatable, suelta el resto y empieza a reconstruir con bases sólidas.",
-      "Si sientes que todo se cae, recuerda: has sobrevivido tormentas antes. Esta también pasará, y serás más fuerte."
+      "Después del golpe, actúa: evalúa qué es rescatable, suelta el resto y empieza a reconstruir con bases sólidas.",
+      "Si sientes que todo se cae, recuerda: ya has sobrevivido a otras tormentas. Esta también pasará, y serás más fuerte."
     ],
     loveContext: [
       "Una revelación puede sacudir tu relación. La verdad libera y permite reconstruir sobre bases honestas.",
@@ -874,7 +874,7 @@ export const tarotES: TarotTranslations = {
       "Las estructuras profesionales obsoletas caen. Reconstruye sobre bases más sólidas y auténticas.",
       "La pérdida de trabajo o posición puede ser el regalo disfrazado que necesitabas para cambiar de rumbo.",
       "Tu carrera experimenta un terremoto que destruye lo falso y revela dónde reside tu verdadero talento y propósito.",
-      "Crisis profesional = oportunidad de pivotear. Actualiza tu estrategia, aprende nuevas habilidades, reinvéntate.",
+      "Una crisis profesional es una oportunidad para cambiar de rumbo. Actualiza tu estrategia, aprende nuevas habilidades, reinvéntate.",
       "Perder un empleo o un proyecto puede ser devastador. Date tiempo para procesar, y luego mira las nuevas posibilidades."
     ],
     spiritualContext: [
@@ -882,7 +882,7 @@ export const tarotES: TarotTranslations = {
       "Las creencias limitantes caen para hacer espacio a una espiritualidad más auténtica.",
       "La muerte del ego falso, aunque dolorosa, es el nacimiento de tu ser verdadero.",
       "El rayo divino quiebra la cáscara del ego para que la semilla del alma pueda al fin germinar. Es destrucción sagrada.",
-      "Deja caer los dogmas y las creencias heredadas que ya no resuenan. Tu espiritualidad merece ser auténtica.",
+      "Deja caer los dogmas y las creencias heredadas que ya no te dicen nada. Tu espiritualidad merece ser auténtica.",
       "El despertar abrupto puede dejarte desorientado. No tienes que tenerlo todo claro. Solo permanece abierto y compasivo contigo mismo."
     ]
   },
@@ -903,14 +903,14 @@ export const tarotES: TarotTranslations = {
       "La duda oscurece temporalmente tu visión. La estrella sigue ahí aunque las nubes la oculten.",
       "La estrella parece haberse ocultado, pero brilla detrás del velo. Tu fe está siendo probada, no extinguida.",
       "Si sientes que perdiste el rumbo, no te castigues. Simplemente busca una cosa pequeña que te ilumine hoy.",
-      "La desesperanza es temporal, aunque no lo sienta así. Sé gentil contigo mismo mientras buscas tu camino de vuelta."
+      "La desesperanza es temporal, aunque ahora no lo parezca. Sé amable contigo mismo mientras buscas tu camino de vuelta."
     ],
     advice: [
       "Mantén la fe en tiempos difíciles. Después de cada noche oscura viene el amanecer.",
       "Sigue tu estrella interior, tu propósito único. El universo te apoya cuando sigues tu verdad.",
       "Permite que la esperanza te guíe hacia la curación y la renovación. El futuro es brillante.",
       "Vierte las aguas de tu alma sobre la tierra seca de tus sueños. Lo que riegas con fe florecerá en su momento perfecto.",
-      "Define una meta que te ilusione genuinamente. La esperanza sin dirección es bonita, pero la esperanza con plan es poderosa.",
+      "Define una meta que te ilusione de verdad. La esperanza sin dirección es bonita, pero la esperanza con plan es poderosa.",
       "No subestimes el poder sanador de la esperanza. Permítete creer que las cosas pueden mejorar — ese es el primer paso."
     ],
     loveContext: [
@@ -947,7 +947,7 @@ export const tarotES: TarotTranslations = {
       "Los misterios profundos de tu psique se revelan. Abraza lo desconocido con curiosidad, no con miedo.",
       "La luna llena ilumina los rincones ocultos del alma. Lo que emerge de las profundidades trae sabiduría antigua y arcana.",
       "No todo es lo que parece. Antes de tomar decisiones, verifica los hechos. La claridad llegará pronto.",
-      "Los miedos que surgen pueden sentirse abrumadores. No estás enloqueciendo — estás procesando verdades profundas."
+      "Los miedos que surgen pueden resultar abrumadores. No estás enloqueciendo — estás procesando verdades profundas."
     ],
     reversed: [
       "La confusión comienza a disiparse. La verdad emerge de las sombras gradualmente.",
@@ -955,7 +955,7 @@ export const tarotES: TarotTranslations = {
       "El autoengaño se hace evidente. Es tiempo de ver las cosas como realmente son.",
       "Las sombras retroceden y la niebla se disipa. Lo que fue oscuro se revela bajo una nueva luz de comprensión.",
       "Los miedos que te paralizaban empiezan a perder fuerza. Aprovecha esta claridad para actuar con decisión.",
-      "Si has estado confundido, respira aliviado. La verdad está llegando. Recíbela con gentileza."
+      "Si has estado confundido, respira aliviado. La verdad está llegando. Recíbela con calma."
     ],
     advice: [
       "Confía en tu intuición aunque la lógica no la apoye. Los sueños tienen mensajes importantes.",
@@ -970,7 +970,7 @@ export const tarotES: TarotTranslations = {
       "Los miedos subconscientes pueden afectar tu capacidad de amar. Enfréntalos con compasión.",
       "La intuición sobre el amor puede ser más precisa que el análisis. Escucha lo que sientes.",
       "Bajo la luna del amor, las sombras y los deseos se entremezclan. Distingue entre fantasía y conexión genuina.",
-      "Si algo no se siente bien en tu relación, no lo ignores. Tu instinto rara vez se equivoca en el amor.",
+      "Si algo no te encaja en tu relación, no lo ignores. Tu instinto rara vez se equivoca en el amor.",
       "La confusión emocional es normal. No te presiones a tener todo claro. El amor también necesita tiempo para revelarse."
     ],
     careerContext: [
@@ -1014,7 +1014,7 @@ export const tarotES: TarotTranslations = {
       "La claridad está disponible ahora. Las decisiones tomadas con optimismo traen buenos resultados.",
       "Abraza la vida con entusiasmo infantil. La alegría simple es un tesoro espiritual.",
       "Brilla con la intensidad de un sol que no pide permiso. Tu luz es un regalo para el mundo — no la ocultes por falsa modestia.",
-      "Haz hoy algo que te haga genuinamente feliz. La alegría no es un lujo sino combustible para todo lo demás.",
+      "Haz hoy algo que te haga feliz de verdad. La alegría no es un lujo sino combustible para todo lo demás.",
       "Comparte tu alegría con quienes te rodean. La felicidad se multiplica cuando se ofrece con generosidad."
     ],
     loveContext: [
@@ -1028,9 +1028,9 @@ export const tarotES: TarotTranslations = {
     careerContext: [
       "El éxito profesional está brillando. Tu trabajo es reconocido y valorado.",
       "La claridad sobre tu camino profesional te permite avanzar con confianza.",
-      "Los proyectos culminan exitosamente. Celebra los logros y planea el siguiente paso.",
+      "Los proyectos culminan con éxito. Celebra los logros y planea el siguiente paso.",
       "Tu carrera brilla bajo el sol del reconocimiento. El éxito que has cultivado florece a la vista de todos.",
-      "Capitaliza este momento de claridad profesional. Presenta ideas, cierra tratos, avanza con confianza.",
+      "Aprovecha este momento de claridad profesional. Presenta ideas, cierra tratos, avanza con confianza.",
       "El reconocimiento que recibes es merecido. Acéptalo con gratitud y úsalo como impulso para crecer."
     ],
     spiritualContext: [
@@ -1055,7 +1055,7 @@ export const tarotES: TarotTranslations = {
     ],
     reversed: [
       "Puedes estar ignorando un llamado importante. Escucha la voz que te pide despertar.",
-      "El auto-juicio severo puede impedirte avanzar. Ofrécete compasión y perdón.",
+      "Juzgarte con severidad puede impedirte avanzar. Ofrécete compasión y perdón.",
       "La resistencia al cambio necesario prolonga una fase que ya debería haber terminado.",
       "La trompeta suena pero tus oídos están cerrados. El despertar postergado se vuelve más urgente con cada día que pasa.",
       "Deja de postergarlo. La decisión que evitas tomar solo se vuelve más difícil con el tiempo.",
@@ -1082,8 +1082,8 @@ export const tarotES: TarotTranslations = {
       "Es tiempo de evaluar logros y fracasos sin juicio. Cada experiencia te preparó para ahora.",
       "La renovación profesional es posible. Levántate y abraza la próxima fase de tu carrera.",
       "Tu verdadera vocación resuena como una trompeta que no puedes ignorar. Es hora de alinear tu trabajo con tu propósito más alto.",
-      "Revisa tu CV no solo en papel sino en experiencia de vida. ¿Tu carrera refleja quién realmente eres?",
-      "Si sientes que tu carrera necesita un reset, confía en esa intuición. No es demasiado tarde para cambiar de dirección."
+      "Revisa tu currículum, no solo en papel sino como experiencia de vida. ¿Tu carrera refleja quién realmente eres?",
+      "Si sientes que tu carrera necesita un nuevo comienzo, confía en esa intuición. No es demasiado tarde para cambiar de dirección."
     ],
     spiritualContext: [
       "El despertar espiritual alcanza un punto crucial. Responde al llamado de tu alma.",
@@ -1107,18 +1107,18 @@ export const tarotES: TarotTranslations = {
     ],
     reversed: [
       "La sensación de incompletitud puede persistir. Examina qué falta para cerrar este ciclo.",
-      "Obstáculos finales retrasan la culminación. Ten paciencia; estás más cerca de lo que crees.",
+      "Los últimos obstáculos retrasan la culminación. Ten paciencia; estás más cerca de lo que crees.",
       "El cierre que buscas requiere soltar lo que te impide avanzar. Completa lo pendiente.",
-      "El círculo no se cierra porque un eslabón falta. Busca en tu interior qué necesita ser completado para alcanzar la totalidad.",
+      "El círculo no se cierra porque falta un eslabón. Busca en tu interior qué necesita ser completado para alcanzar la totalidad.",
       "Estás cerca del final pero algo frena el cierre. Identifica qué pendiente concreto necesitas resolver.",
       "La frustración de casi llegar es comprensible. No te rindas ahora — el último paso es a menudo el más difícil pero el más gratificante."
     ],
     advice: [
-      "Celebra cuán lejos has llegado. Cada paso del viaje te ha traído a este momento de plenitud.",
+      "Celebra lo lejos que has llegado. Cada paso del viaje te ha traído a este momento de plenitud.",
       "La integración de todas tus experiencias crea sabiduría. Eres más completo de lo que eras.",
       "Un ciclo termina y otro comienza. Abraza tanto la culminación como el nuevo comienzo.",
       "Danza con el cosmos en la celebración de tu totalidad. Este momento de plenitud es un reflejo de tu naturaleza infinita.",
-      "Cierra el ciclo con intención: agradece, celebra, y luego mira hacia el horizonte con ojos frescos.",
+      "Cierra el ciclo con intención: agradece, celebra, y luego mira hacia el horizonte con una mirada nueva.",
       "Mereces disfrutar este logro sin pensar ya en lo siguiente. Date permiso para simplemente estar satisfecho."
     ],
     loveContext: [
@@ -1126,22 +1126,22 @@ export const tarotES: TarotTranslations = {
       "El viaje del amor ha traído lecciones valiosas. Intégralas en una conexión más profunda.",
       "El mundo del amor se abre ante ti. Has crecido lo suficiente para recibir lo que mereces.",
       "El amor ha completado un gran ciclo de maduración. La unión que tienes o que viene es fruto de todo tu crecimiento interior.",
-      "Si buscas pareja, estás listo. Si estás en pareja, disfruten este nivel de conexión que han construido juntos.",
+      "Si buscas pareja, estás listo. Si ya la tienes, disfruta del nivel de conexión que los dos han construido.",
       "El amor completo no significa perfecto. Significa integrado: con sus luces, sombras y todo lo compartido."
     ],
     careerContext: [
       "Los logros profesionales traen satisfacción. Has alcanzado un nivel de maestría en tu campo.",
       "El reconocimiento global o la expansión internacional son posibles. El mundo ve tu valor.",
-      "Un capítulo profesional culmina exitosamente. Prepárate para el siguiente nivel de tu carrera.",
+      "Un capítulo profesional culmina con éxito. Prepárate para el siguiente nivel de tu carrera.",
       "Tu carrera alcanza la cima de un gran ciclo. El mundo entero reconoce la maestría que has cultivado con dedicación.",
       "Has completado una etapa profesional significativa. Documenta lo aprendido y prepárate para el siguiente nivel.",
       "El éxito que has alcanzado es el fruto de años de esfuerzo. Disfrútalo sin culpa — te lo mereces."
     ],
     spiritualContext: [
       "La integración espiritual alcanza un punto de totalidad. Tu viaje ha dado frutos.",
-      "La conexión con el todo se siente real y viva. Eres uno con el universo.",
+      "La conexión con el todo es real y viva. Eres uno con el universo.",
       "El ciclo espiritual completa una vuelta. Desde este punto de vista elevado, todo tiene sentido.",
-      "La gran mandala de tu existencia se completa. En este instante de totalidad, comprendes que siempre fuiste parte del todo.",
+      "El gran mandala de tu existencia se completa. En este instante de totalidad, comprendes que siempre fuiste parte del todo.",
       "Integra las lecciones de este ciclo espiritual. Escribe, reflexiona, comparte. Tu sabiduría puede iluminar a otros.",
       "Este momento de plenitud espiritual es un regalo. No lo des por sentado. Descansa en la gratitud y en la paz de saber quién eres."
     ]
@@ -1162,7 +1162,7 @@ export const tarotES: TarotTranslations = {
     reversed: [
       "La energía creativa puede estar bloqueada. Busca qué obstaculiza tu inspiración.",
       "Los falsos comienzos o la falta de dirección dispersan tu poder. Enfoca tu fuego interior.",
-      "La demora en actuar sobre la inspiración puede hacer que se desvanezca. No esperes demasiado.",
+      "Si tardas en llevar la inspiración a la práctica, puede desvanecerse. No esperes demasiado.",
       "La llama titila amenazando con apagarse. El fuego sagrado necesita oxígeno — libera lo que sofoca tu espíritu creador.",
       "Si nada te inspira últimamente, cambia de entorno, lee algo nuevo, habla con alguien diferente. A veces la chispa necesita un nuevo combustible.",
       "La frustración de tener ideas pero no poder ejecutarlas es agotadora. Sé paciente contigo — la inspiración volverá cuando dejes de forzarla."
@@ -1170,7 +1170,7 @@ export const tarotES: TarotTranslations = {
     advice: [
       "Aprovecha esta oleada de inspiración. El momento de comenzar nuevos proyectos es ahora.",
       "Deja que el fuego creativo te guíe hacia nuevos territorios. La pasión es tu brújula.",
-      "El poder está en tus manos. Enciende la llama de tus sueños y mantúela viva.",
+      "El poder está en tus manos. Enciende la llama de tus sueños y mantenla viva.",
       "Toma la antorcha que el universo te ofrece y enciende con ella cada rincón oscuro de tu existencia. Eres portador de fuego divino.",
       "No esperes el momento perfecto — no existe. Empieza con lo que tienes y mejora sobre la marcha.",
       "Tu energía creativa es un regalo. Trátala con respeto: aliméntala, protégela y compártela con generosidad."
@@ -1180,19 +1180,19 @@ export const tarotES: TarotTranslations = {
       "El fuego del amor nuevo trae emoción y aventura. Deja que la pasión te guíe.",
       "La chispa romántica puede reavivarse o comenzar de nuevo. El deseo busca expresión.",
       "El fuego de Eros prende con la fuerza de un nuevo amanecer. Esta pasión tiene raíces en lo más profundo de tu alma.",
-      "Si estás soltero, sal y conéctate. Si estás en pareja, sorpréndele. La pasión necesita acción.",
+      "Si no tienes pareja, sal y conoce gente. Si la tienes, sorpréndela. La pasión necesita acción.",
       "La emoción que sientes es hermosa. Permítete vivir este momento sin analizarlo demasiado."
     ],
     careerContext: [
       "Nuevas oportunidades profesionales aparecen con fuerza. La iniciativa es clave.",
       "Un proyecto creativo puede cambiar tu carrera. Sigue tu pasión con determinación.",
-      "El espíritu emprendedor se activa. Es momento de liderar y tomar acción.",
+      "El espíritu emprendedor se activa. Es momento de liderar y pasar a la acción.",
       "La antorcha del emprendimiento se enciende en tus manos. El universo conspira para que des el primer paso hacia tu visión.",
-      "Presenta esa idea, postúlate a ese puesto, lanza ese proyecto. La energía está a tu favor — actúa.",
+      "Presenta esa idea, solicita ese puesto, lanza ese proyecto. La energía está a tu favor — actúa.",
       "Tu entusiasmo profesional es contagioso. Úsalo para inspirar a tu equipo y abrir nuevas puertas."
     ],
     spiritualContext: [
-      "El despertar espiritual enciende tu camino. Nueva comprensión ilumina tu sendero.",
+      "El despertar espiritual enciende tu camino. Una nueva comprensión ilumina tu sendero.",
       "La energía vital fluye con fuerza a través de ti. Canalízala hacia tu crecimiento espiritual.",
       "El fuego sagrado interior se renueva. Permítele que ilumine cada aspecto de tu ser.",
       "La llama kundalini se eleva por tu columna de luz. Este despertar ígneo conecta lo terrenal con lo celestial en ti.",
@@ -1204,15 +1204,15 @@ export const tarotES: TarotTranslations = {
     name: "Dos de Varas",
     keywords: ["planificación", "decisiones", "exploración", "progreso", "visión"],
     upright: [
-      "Es tiempo de planificar tu próximo movimiento. El mundo espera con posibilidades.",
+      "Es tiempo de planificar tu próximo movimiento. El mundo te espera lleno de posibilidades.",
       "Las decisiones sobre el futuro requieren visión amplia. Mira más allá del horizonte.",
       "El progreso viene de la planificación cuidadosa. Define tu dirección antes de avanzar.",
       "Con un pie en lo conocido y la mirada en lo desconocido, sostienes el mapa del destino. El horizonte te pertenece.",
       "Deja de soñar en abstracto y haz un plan concreto. Escribe metas, plazos y primeros pasos. La claridad precede al progreso.",
-      "Tomar decisiones puede sentirse abrumador. No necesitas verlo todo claro — solo el próximo paso. Confía en tu capacidad."
+      "Tomar decisiones puede resultar abrumador. No necesitas verlo todo claro — solo el próximo paso. Confía en tu capacidad."
     ],
     reversed: [
-      "La falta de planificación puede crear obstáculos. Toma tiempo para definir tu visión.",
+      "La falta de planificación puede crear obstáculos. Tómate tiempo para definir tu visión.",
       "El miedo a lo desconocido puede paralizarte. Los planes imperfectos superan la inacción.",
       "Las expectativas irreales pueden decepcionar. Ajusta tu visión a la realidad.",
       "Los dos caminos se difuminan en la niebla de la indecisión. El miedo al error paraliza más que el error mismo.",
@@ -1220,7 +1220,7 @@ export const tarotES: TarotTranslations = {
       "Si te sientes perdido entre opciones, no te culpes. La confusión es parte del proceso de encontrar tu camino."
     ],
     advice: [
-      "Toma el tiempo para planificar sabiamente. Las decisiones bien pensadas traen mejores resultados.",
+      "Tómate el tiempo de planificar con sabiduría. Las decisiones bien pensadas traen mejores resultados.",
       "Explora tus opciones antes de comprometerte. La visión clara precede a la acción efectiva.",
       "El mundo es tuyo para conquistar. Define qué territorio quieres explorar primero.",
       "Sostén el globo del mundo en tus manos y elige tu dirección con intención sagrada. Cada camino conduce a la sabiduría.",
@@ -1232,7 +1232,7 @@ export const tarotES: TarotTranslations = {
       "Planificar juntos hacia dónde quieren ir fortalece el vínculo romántico.",
       "La exploración de nuevos territorios emocionales puede enriquecer el amor.",
       "Dos almas contemplan juntas el horizonte del amor. La visión compartida del futuro es el lazo invisible que une corazones.",
-      "Tengan una conversación honesta sobre hacia dónde va la relación. Los planes compartidos fortalecen la conexión.",
+      "Habla con honestidad con tu pareja sobre hacia dónde va la relación. Los planes compartidos fortalecen la conexión.",
       "Si no sabes qué quieres en el amor, está bien. Explora con honestidad y el camino se revelará."
     ],
     careerContext: [
@@ -1240,7 +1240,7 @@ export const tarotES: TarotTranslations = {
       "Las decisiones profesionales importantes están en el horizonte. Sopesa bien tus opciones.",
       "La expansión o nuevos territorios profesionales pueden ser atractivos ahora.",
       "Los territorios del éxito profesional se extienden ante ti como un mapa de tesoros. Elige sabiamente tu primera expedición.",
-      "Haz un plan de carrera a 1-3 años. No tiene que ser perfecto, pero sí darte dirección y prioridades claras.",
+      "Haz un plan de carrera a uno o tres años vista. No tiene que ser perfecto, pero sí darte dirección y prioridades claras.",
       "La incertidumbre profesional es normal. Tómate el tiempo de evaluar opciones sin presionarte demasiado."
     ],
     spiritualContext: [
@@ -1248,8 +1248,8 @@ export const tarotES: TarotTranslations = {
       "Contempla el panorama amplio de tu viaje espiritual. ¿Hacia dónde te llama tu alma?",
       "Las decisiones espirituales importantes pueden estar ante ti. Elige con conciencia.",
       "Dos senderos espirituales se abren: el conocido y el misterioso. Ambos conducen a la verdad, pero por caminos diferentes.",
-      "Define tu práctica espiritual con intención. ¿Qué quieres cultivar? Meditación, gratitud, servicio? Elige y comprométete.",
-      "No hay un camino espiritual correcto único. Explora con curiosidad y sin juicio hacia ti mismo."
+      "Define tu práctica espiritual con intención. ¿Qué quieres cultivar? ¿Meditación, gratitud, servicio? Elige y comprométete.",
+      "No existe un único camino espiritual correcto. Explora con curiosidad y sin juicio hacia ti mismo."
     ]
   },
   24: {
@@ -1260,7 +1260,7 @@ export const tarotES: TarotTranslations = {
       "El liderazgo visionario te posiciona para el éxito. Mira hacia horizontes más amplios.",
       "La colaboración con otros amplifica tus posibilidades. Juntos pueden llegar más lejos.",
       "Desde la cima de tu montaña personal, los barcos de las oportunidades navegan hacia tu puerto. El horizonte te llama a expandirte.",
-      "Tus inversiones de tiempo y esfuerzo empiezan a rendir. Escala lo que funciona y explora nuevas fronteras.",
+      "Tus inversiones de tiempo y esfuerzo empiezan a rendir. Amplía lo que funciona y explora nuevas fronteras.",
       "Es emocionante ver cómo las puertas se abren. Comparte esta energía expansiva con tu equipo o comunidad."
     ],
     reversed: [
@@ -1274,25 +1274,25 @@ export const tarotES: TarotTranslations = {
     advice: [
       "Piensa en grande y planifica la expansión. El momento de crecer ha llegado.",
       "Tu visión de futuro puede materializarse. Continúa mirando hacia adelante con confianza.",
-      "Busca aliados y colaboradores que compartan tu visión. El éxito es mejor compartido.",
+      "Busca aliados y colaboradores que compartan tu visión. El éxito sabe mejor compartido.",
       "Extiende tu mirada más allá de las fronteras conocidas. Los territorios del alma y del mundo esperan tu exploración consciente.",
       "Delega, colabora, busca socios estratégicos. No puedes hacerlo todo solo — el crecimiento sostenible requiere equipo.",
       "Celebra cada señal de progreso, por pequeña que sea. El camino largo se recorre paso a paso con ánimo."
     ],
     loveContext: [
-      "La relación está lista para expandirse a nuevos niveles. Planifiquen juntos el futuro.",
+      "La relación está lista para expandirse a nuevos niveles. Es momento de planificar juntos el futuro.",
       "Mirar hacia el horizonte juntos fortalece el compromiso a largo plazo.",
       "El amor puede traer oportunidades inesperadas de crecimiento y expansión.",
       "El amor expande sus velas hacia aguas más profundas. La aventura compartida fortalece la unión de las almas.",
-      "Planeen algo juntos: un viaje, un proyecto, una meta común. La expansión compartida fortalece el vínculo.",
-      "Ver crecer el amor da una alegría especial. Disfruten este momento de expansión juntos."
+      "Planea algo con tu pareja: un viaje, un proyecto, una meta común. La expansión compartida fortalece el vínculo.",
+      "Ver crecer el amor da una alegría especial. Disfruta este momento de expansión en pareja."
     ],
     careerContext: [
       "El éxito profesional se expande. Nuevas oportunidades y mercados se abren ante ti.",
       "El liderazgo visionario puede llevarte lejos. Otros están listos para seguir tu guía.",
       "Los proyectos internacionales o de expansión están favorecidos ahora.",
       "Tu imperio profesional se expande hacia nuevos horizontes. Los vientos del éxito impulsan tus velas hacia tierra fértil.",
-      "Explora mercados nuevos, aprende habilidades complementarias, amplía tu red de contactos. El momentum está de tu lado.",
+      "Explora mercados nuevos, aprende habilidades complementarias, amplía tu red de contactos. El impulso está de tu lado.",
       "Tu crecimiento profesional es merecido. Acepta las oportunidades con confianza y gratitud."
     ],
     spiritualContext: [
@@ -1317,9 +1317,9 @@ export const tarotES: TarotTranslations = {
     ],
     reversed: [
       "La armonía del hogar puede estar perturbada. Trabaja para restaurar el equilibrio.",
-      "Las celebraciones pueden posponerse o sentirse incompletas. Busca qué falta.",
+      "Las celebraciones pueden posponerse o parecer incompletas. Busca qué falta.",
       "La inestabilidad en la comunidad o familia requiere atención cuidadosa.",
-      "El templo de la celebración se siente vacío. Algo falta en la armonía del hogar — un lazo roto pide ser reparado.",
+      "El templo de la celebración parece vacío. Algo falta en la armonía del hogar — un lazo roto pide ser reparado.",
       "Si no sientes ganas de celebrar, pregúntate qué necesita tu atención primero. Resuelve lo pendiente para poder disfrutar.",
       "La tensión familiar o comunitaria puede ser difícil. No tienes que resolverlo solo — busca diálogo y apoyo."
     ],
@@ -1336,7 +1336,7 @@ export const tarotES: TarotTranslations = {
       "Las celebraciones románticas como bodas o aniversarios están favorecidas.",
       "El compromiso y la vida en pareja traen alegría y plenitud.",
       "El amor construye un hogar sagrado donde dos almas pueden florecer juntas. La celebración de la unión bendice todo lo que toca.",
-      "Celebren juntos: un aniversario, un logro compartido, o simplemente el hecho de estar juntos. Estos momentos crean recuerdos dorados.",
+      "Celebra con tu pareja: un aniversario, un logro compartido o simplemente el hecho de estar juntos. Estos momentos crean recuerdos dorados.",
       "La sensación de hogar que sientes con esa persona es un tesoro. Cuídala con actos cotidianos de amor."
     ],
     careerContext: [
@@ -1378,7 +1378,7 @@ export const tarotES: TarotTranslations = {
     advice: [
       "Enfrenta los desafíos con valentía pero sin agresión. El conflicto puede ser constructivo.",
       "La competencia puede impulsarte a mejorar. Aprende de tus rivales.",
-      "Busca soluciones ganar-ganar en las disputas. No todo tiene que ser suma cero.",
+      "Busca soluciones en las que todos ganen. No todo tiene que ser suma cero.",
       "En el crisol de la confrontación, el oro de tu verdadero carácter se refina. Cada desafío te acerca a tu mejor versión.",
       "Establece límites claros, comunica tus necesidades y escucha las del otro. El conflicto bien gestionado fortalece.",
       "No tienes que ganar cada discusión. A veces la mejor victoria es encontrar un punto medio que funcione para todos."
@@ -1404,7 +1404,7 @@ export const tarotES: TarotTranslations = {
       "La diversidad de caminos espirituales enriquece la comprensión. Respeta otras visiones.",
       "Los desafíos a tus creencias pueden fortalecer o refinar tu espiritualidad.",
       "Las varas interiores chocan cuando diferentes partes de tu alma buscan expresión. Esta lucha interna precede a la integración.",
-      "No todas las tradiciones espirituales tienen que resonar contigo. Elige lo que funciona y respeta lo que no.",
+      "No todas las tradiciones espirituales tienen que encajar contigo. Elige lo que funciona y respeta lo que no.",
       "El conflicto interior espiritual puede ser incómodo. Sé paciente contigo — estás creciendo, no retrocediendo."
     ]
   },
@@ -1424,8 +1424,8 @@ export const tarotES: TarotTranslations = {
       "El ego inflado por el éxito puede crear problemas. Mantén la humildad.",
       "La victoria privada puede ser más importante que la pública. Valora tu propio progreso.",
       "La corona de laurel se desliza. El reconocimiento esquivo puede deberse a factores que no controlas — pero tu valor permanece intacto.",
-      "Si no recibes el reconocimiento esperado, no dejes que eso defina tu valor. Sigue creando impacto.",
-      "La falta de reconocimiento duele. Valida tu propio esfuerzo — no necesitas aplausos externos para saber que lo hiciste bien."
+      "Si no recibes el reconocimiento esperado, no dejes que eso defina tu valor. Sigue aportando lo mejor de ti.",
+      "La falta de reconocimiento duele. Reconoce tú mismo tu esfuerzo — no necesitas aplausos externos para saber que lo hiciste bien."
     ],
     advice: [
       "Acepta el reconocimiento con gracia y humildad. Has trabajado duro por este momento.",
@@ -1438,17 +1438,17 @@ export const tarotES: TarotTranslations = {
     loveContext: [
       "El éxito en el amor trae reconocimiento. Tu relación puede ser admirada por otros.",
       "La confianza en ti mismo atrae el amor. Brilla con tu luz natural.",
-      "Las victorias compartidas fortalecen el vínculo. Celebren juntos los logros.",
+      "Las victorias compartidas fortalecen el vínculo. Celebra los logros con tu pareja.",
       "Tu amor triunfa como un estandarte que ondea orgulloso. La victoria romántica es dulce cuando se comparte con alma generosa.",
       "Si tu relación atraviesa un buen momento, reconócelo y celébralo activamente. No des por sentado lo bueno.",
       "Ver cómo el amor prospera es una de las mejores victorias. Comparte esa alegría con tu pareja."
     ],
     careerContext: [
-      "El reconocimiento profesional es tuyo. Promociones o premios pueden venir.",
+      "El reconocimiento profesional es tuyo. Pueden llegar ascensos o premios.",
       "Tu liderazgo es valorado y seguido. El éxito público corona tus esfuerzos.",
-      "La victoria profesional abre nuevas puertas. Aprovecha el momentum positivo.",
+      "La victoria profesional abre nuevas puertas. Aprovecha este buen impulso.",
       "Tu carrera marcha en procesión triunfal. El mundo profesional reconoce la excelencia que has cultivado con dedicación.",
-      "Documenta tus logros, actualiza tu perfil profesional y capitaliza este momentum para negociar mejores condiciones.",
+      "Documenta tus logros, actualiza tu perfil profesional y aprovecha este impulso para negociar mejores condiciones.",
       "El reconocimiento profesional es merecido. Acéptalo con gratitud y úsalo como plataforma para seguir creciendo."
     ],
     spiritualContext: [
@@ -1481,7 +1481,7 @@ export const tarotES: TarotTranslations = {
     ],
     advice: [
       "Defiende lo que crees con convicción pero sin agresión. Tu posición tiene mérito.",
-      "La persistencia eventualmente vence la resistencia. No te rindas fácilmente.",
+      "La persistencia acaba venciendo la resistencia. No te rindas fácilmente.",
       "El coraje no es ausencia de miedo sino actuar a pesar de él. Sé valiente.",
       "Empuña tu vara con la fuerza del que sabe que su causa es justa. La verdad es tu mejor armadura.",
       "Prioriza: ¿qué merece tu energía ahora? Defiende eso con todo. Lo demás puede esperar.",
@@ -1493,7 +1493,7 @@ export const tarotES: TarotTranslations = {
       "Mantén tu posición en los desacuerdos pero permanece abierto al diálogo.",
       "El amor que vale la pena defender se fortalece en la batalla. Los lazos probados por el fuego se vuelven inquebrantables.",
       "Si personas externas interfieren en tu relación, establece límites claros. Protege lo que es valioso para ti.",
-      "Defender tu relación no significa pelear — significa elegir activamente al otro cada día, especialmente en los difíciles."
+      "Defender tu relación no significa pelear — significa elegir activamente al otro cada día, sobre todo en los días difíciles."
     ],
     careerContext: [
       "Defiende tu posición profesional con confianza. Tus ideas tienen valor.",
@@ -1518,7 +1518,7 @@ export const tarotES: TarotTranslations = {
     upright: [
       "Las cosas se mueven rápidamente. Prepárate para el progreso acelerado y la acción.",
       "La comunicación fluye con velocidad. Las noticias y oportunidades llegan pronto.",
-      "El momentum está a tu favor. Aprovecha esta energía de movimiento rápido.",
+      "El impulso está a tu favor. Aprovecha esta energía de movimiento rápido.",
       "Ocho flechas de fuego cruzan el cielo del destino. El universo acelera tu camino — prepárate para volar.",
       "Las cosas avanzan rápido. Organízate, responde rápido y no dejes pasar oportunidades. El tren no espera.",
       "Es emocionante cuando todo se mueve a tu favor. Disfruta este impulso y confía en que la dirección es buena."
@@ -1532,33 +1532,33 @@ export const tarotES: TarotTranslations = {
       "La frustración por la lentitud es comprensible. Respira hondo — el progreso vendrá cuando sea el momento adecuado."
     ],
     advice: [
-      "Aprovecha el momentum actual. Las oportunidades pasan rápido; actúa cuando aparezcan.",
+      "Aprovecha el impulso actual. Las oportunidades pasan rápido; actúa cuando aparezcan.",
       "Muévete con la corriente pero mantén el control. La velocidad requiere enfoque.",
       "La comunicación clara acelera el progreso. Expresa tus intenciones sin ambigüedad.",
-      "Cabalga las ocho varas del viento cósmico. Este momentum es un regalo — surca el cielo con la precisión de un halcón.",
+      "Cabalga las ocho varas del viento cósmico. Este impulso es un regalo — surca el cielo con la precisión de un halcón.",
       "Responde rápido, decide con agilidad y mantén el foco. En momentos de aceleración, la claridad es tu mejor herramienta.",
       "Confía en el flujo. No necesitas controlar cada detalle — a veces la mejor acción es dejarte llevar con consciencia."
     ],
     loveContext: [
       "El romance puede acelerarse rápidamente. Disfruta la emoción pero mantén el equilibrio.",
       "Las comunicaciones románticas fluyen. Es momento de expresar tus sentimientos.",
-      "La relación avanza con buen momentum. Los obstáculos se superan rápidamente.",
+      "La relación avanza con buen ritmo. Los obstáculos se superan rápidamente.",
       "El amor vuela como una flecha hacia su destino. Los mensajes del corazón viajan a la velocidad de la luz.",
-      "Si sientes la conexión, exprésalo ahora. No esperes al momento perfecto — la espontaneidad tiene su propia magia.",
+      "Si sientes la conexión, exprésala ahora. No esperes al momento perfecto — la espontaneidad tiene su propia magia.",
       "Es bonito sentir que el amor avanza con buen ritmo. Disfruta cada mensaje, cada gesto, cada paso adelante."
     ],
     careerContext: [
       "Los proyectos avanzan con velocidad. Prepárate para un ritmo intenso.",
-      "Las oportunidades profesionales llegan rápido. Estate listo para actuar.",
+      "Las oportunidades profesionales llegan rápido. Prepárate para actuar.",
       "Los viajes de trabajo o la comunicación intensa pueden ser parte del momento.",
       "Tu carrera acelera como ocho varas impulsadas por el viento del destino. El éxito viene a velocidad de rayo.",
       "Prioriza tareas, automatiza lo que puedas y delega. En tiempos de aceleración, la eficiencia es clave.",
       "El ritmo intenso puede ser energizante. Aprovéchalo pero recuerda cuidar tu descanso."
     ],
     spiritualContext: [
-      "El crecimiento espiritual puede acelerarse. Estate abierto a revelaciones rápidas.",
+      "El crecimiento espiritual puede acelerarse. Mantente abierto a revelaciones rápidas.",
       "La comunicación con lo divino fluye con claridad. Escucha los mensajes.",
-      "El progreso espiritual encuentra momentum. Aprovecha esta fase de avance.",
+      "El progreso espiritual cobra impulso. Aprovecha esta fase de avance.",
       "Los mensajes espirituales llegan como relámpagos de comprensión. El velo se adelgaza y la verdad viaja más rápido.",
       "Aprovecha este momento de claridad espiritual para profundizar en tu práctica. Las revelaciones no siempre duran.",
       "Las sincronicidades se multiplican. Presta atención a los mensajes del universo — están llegando más rápido de lo habitual."
@@ -1580,7 +1580,7 @@ export const tarotES: TarotTranslations = {
       "La terquedad puede ser más perjudicial que beneficiosa. Reconsidera tu posición.",
       "Las defensas pueden estar demasiado altas. A veces la vulnerabilidad es fortaleza.",
       "Las varas se tambalean bajo el peso del cansancio. El guerrero más valiente necesita descansar para poder seguir.",
-      "Si sientes burnout, no es debilidad — es señal de que necesitas un descanso real. Tómalo sin culpa.",
+      "Si te sientes quemado, no es debilidad — es señal de que necesitas un descanso real. Tómalo sin culpa.",
       "No tienes que demostrar nada a nadie. Si necesitas parar, para. Tu bienestar es más importante que cualquier meta."
     ],
     advice: [
@@ -1589,13 +1589,13 @@ export const tarotES: TarotTranslations = {
       "El último tramo puede ser el más difícil pero también el más gratificante. Continúa.",
       "Apóyate en tus nueve varas y mira hacia la cima. El guerrero del alma sabe que la última batalla es contra la duda.",
       "Divide el tramo final en pasos pequeños. No pienses en todo lo que falta — solo en el siguiente paso.",
-      "Tu fortaleza es impresionante. Recuérdalo cuando las dudas aparezcan. Has sobrevivido todo lo anterior."
+      "Tu fortaleza es impresionante. Recuérdalo cuando las dudas aparezcan. Has superado todo lo anterior."
     ],
     loveContext: [
       "La relación ha superado pruebas. La resistencia compartida fortalece el vínculo.",
       "No te rindas en el amor aunque el camino haya sido difícil. La meta está cerca.",
       "La perseverancia en resolver problemas de pareja puede traer la curación.",
-      "El amor que ha resistido nueve pruebas merece la corona de la persistencia. Lo que no os destruye, os fortalece.",
+      "El amor que ha resistido nueve pruebas merece la corona de la persistencia. Lo que no destruye a un amor lo fortalece.",
       "Si la relación ha sido difícil, pregúntate: ¿vale la pena seguir luchando? Si la respuesta es sí, da un paso más.",
       "Aguantar juntos los momentos difíciles crea un vínculo que los tiempos fáciles no pueden igualar."
     ],
@@ -1604,8 +1604,8 @@ export const tarotES: TarotTranslations = {
       "Tu resistencia profesional es notable. El reconocimiento viene después del esfuerzo.",
       "Los obstáculos restantes pueden superarse con determinación renovada.",
       "El proyecto final se yergue como la novena vara en tu muralla de logros. Un último esfuerzo y la victoria es tuya.",
-      "Estás casi ahí. Cierra ese proyecto, entrega ese informe, completa esa tarea. La línea de meta está a la vista.",
-      "El cansancio profesional es real. Permítete celebrar lo logrado mientras reunís fuerzas para el sprint final."
+      "Ya casi lo tienes. Cierra ese proyecto, entrega ese informe, completa esa tarea. La línea de meta está a la vista.",
+      "El cansancio profesional es real. Permítete celebrar lo logrado mientras reúnes fuerzas para el último empujón."
     ],
     spiritualContext: [
       "Las pruebas espirituales te han fortalecido. Confía en el crecimiento ganado.",
@@ -1620,16 +1620,16 @@ export const tarotES: TarotTranslations = {
     name: "Diez de Varas",
     keywords: ["responsabilidad", "carga", "presión", "compromiso", "resistencia"],
     upright: [
-      "La carga de responsabilidades puede sentirse pesada. Evalúa qué es realmente necesario.",
+      "La carga de responsabilidades puede resultar pesada. Evalúa qué es realmente necesario.",
       "El compromiso excesivo puede abrumarte. Es válido delegar o soltar algunas cargas.",
-      "La presión del trabajo duro eventualmente produce resultados. Pero cuida tu bienestar.",
+      "La presión del trabajo duro acaba dando resultados. Pero cuida tu bienestar.",
       "Diez varas sobre tus hombros forman la cruz de la responsabilidad total. El peso del deber puede ser transformador o destructor.",
       "Haz un inventario de tus compromisos. ¿Todos son necesarios? Soltar lo superfluo no es fracaso — es inteligencia.",
       "Es mucho lo que cargas. Mereces reconocer lo pesado que es sin minimizarlo. Y mereces pedir ayuda."
     ],
     reversed: [
       "El alivio de las cargas está en el horizonte. Aprende a delegar y soltar.",
-      "Reconoce cuando estás cargando más de lo necesario. Simplifica tu vida.",
+      "Reconoce cuándo estás cargando más de lo necesario. Simplifica tu vida.",
       "La liberación de responsabilidades innecesarias trae renovación.",
       "Las varas caen una a una mientras aprendes el arte sagrado de soltar. Cada carga liberada aligera tu alma.",
       "Estás empezando a delegar y soltar. Bien hecho. La vida no tiene que ser tan pesada como la has hecho.",
@@ -1646,8 +1646,8 @@ export const tarotES: TarotTranslations = {
     loveContext: [
       "Las responsabilidades pueden estar afectando la relación. Busca equilibrio.",
       "Compartir las cargas con tu pareja fortalece el vínculo. No cargues solo.",
-      "El exceso de compromisos puede descuidar el romance. Prioriza la conexión.",
-      "El amor se ahoga bajo el peso de las responsabilidades no compartidas. Construyan un puente de ayuda mutua.",
+      "El exceso de compromisos puede hacer que descuides el romance. Prioriza la conexión.",
+      "El amor se ahoga bajo el peso de las responsabilidades no compartidas. Hace falta tender un puente de ayuda mutua.",
       "Habla con tu pareja sobre la distribución de responsabilidades. Las cargas compartidas pesan menos.",
       "Si sientes que no tienes tiempo para el amor por las responsabilidades, es señal de que algo debe cambiar."
     ],
@@ -1657,10 +1657,10 @@ export const tarotES: TarotTranslations = {
       "Evalúa si las responsabilidades actuales valen el esfuerzo que requieren.",
       "Las diez varas del trabajo pueden aplastarte si no aprendes a distribuir el peso. El líder sabio delega con confianza.",
       "Di que no a lo que no es esencial. Tu productividad mejora cuando te enfocas en menos tareas pero más importantes.",
-      "El exceso de trabajo no es medalla de honor. Si estás agotado, algo en tu sistema laboral necesita cambiar."
+      "El exceso de trabajo no es ninguna medalla. Si estás agotado, algo en tu sistema laboral necesita cambiar."
     ],
     spiritualContext: [
-      "Las cargas espirituales pueden venir de expectativas autoimpuestas. Sé gentil contigo.",
+      "Las cargas espirituales pueden venir de expectativas autoimpuestas. Sé amable contigo.",
       "Soltar el peso de la perfección espiritual libera tu práctica.",
       "A veces el camino espiritual más elevado es el más simple y ligero.",
       "La carga espiritual más pesada es la que nos imponemos nosotros mismos. El universo pide ligereza, no sacrificio.",
@@ -1689,10 +1689,10 @@ export const tarotES: TarotTranslations = {
     ],
     advice: [
       "Cultiva tu entusiasmo natural pero canalízalo hacia metas concretas.",
-      "La exploración es valiosa, pero eventualmente necesitas elegir un camino.",
+      "La exploración es valiosa, pero tarde o temprano tendrás que elegir un camino.",
       "Mantén viva la curiosidad juvenil mientras desarrollas la constancia adulta.",
       "Deja que el fuego juvenil de tu espíritu ilumine nuevos senderos. La sabiduría del principiante ve lo que el experto ha olvidado.",
-      "Combina entusiasmo con disciplina: explora con libertad pero comprométete con lo que realmente resuena.",
+      "Combina entusiasmo con disciplina: explora con libertad pero comprométete con lo que de verdad te llama.",
       "Tu curiosidad es tu superpoder. Aliméntala con experiencias nuevas y verás cómo la vida se expande."
     ],
     loveContext: [
@@ -1708,7 +1708,7 @@ export const tarotES: TarotTranslations = {
       "El entusiasmo por un nuevo proyecto o dirección profesional es prometedor.",
       "La exploración de diferentes caminos profesionales puede revelar tu vocación.",
       "El aprendiz del fuego profesional descubre su vocación entre chispas de entusiasmo. Cada nueva habilidad es un tesoro.",
-      "Toma esa oportunidad de formación, aplica a ese puesto diferente. Tu carrera necesita la energía de lo nuevo.",
+      "Aprovecha esa oportunidad de formación, preséntate a ese puesto diferente. Tu carrera necesita la energía de lo nuevo.",
       "El entusiasmo por un proyecto nuevo puede ser el impulso que tu carrera necesitaba. Confía en esa energía."
     ],
     spiritualContext: [
@@ -1752,7 +1752,7 @@ export const tarotES: TarotTranslations = {
       "El caballero apasionado puede representar un pretendiente o una nueva faceta tuya.",
       "El romance necesita acción, no solo palabras. Demuestra tu amor con hechos.",
       "El amor cabalga con la fuerza de un destino que no acepta tímidos. La pasión romántica exige audacia del corazón.",
-      "Organiza una cita sorpresa, declara tus sentimientos, da el primer paso. En el amor, la acción habla más fuerte.",
+      "Organiza una cita sorpresa, declara tus sentimientos, da el primer paso. En el amor, los hechos dicen más que las palabras.",
       "La pasión que sientes es hermosa y poderosa. Exprésala sin miedo — el amor necesita valentía."
     ],
     careerContext: [
@@ -1789,23 +1789,23 @@ export const tarotES: TarotTranslations = {
       "La independencia extrema puede crear aislamiento. Permite que otros te apoyen.",
       "La llama de la reina oscila entre iluminar y quemar. El poder sin compasión pierde su nobleza.",
       "Si sientes que necesitas controlar todo, pregúntate: ¿confías en los demás? A veces soltar el control es más poderoso.",
-      "La autosuficiencia tiene límites. Pedir ayuda no te hace menos capaz — te hace más humana y accesible."
+      "La autosuficiencia tiene límites. Pedir ayuda no te resta capacidad — te acerca a los demás."
     ],
     advice: [
       "Lidera con el corazón abierto y la mente clara. Tu carisma es un don.",
       "Confía en tu capacidad de lograr lo que te propones. Eres más capaz de lo que crees.",
       "Inspira a otros con tu ejemplo de determinación y calidez equilibradas.",
       "Gobierna tu vida con la gracia de una reina que sabe que su poder viene de adentro. La corona invisible es la más poderosa.",
-      "Sé directa, cálida y estratégica. Esta combinación es rara y poderosa. Úsala conscientemente.",
-      "Tu determinación combinada con empatía es tu superpoder. No dejes que nadie te diga que eres demasiado intensa."
+      "Franqueza, calidez y estrategia: esta combinación es rara y poderosa. Úsala conscientemente.",
+      "Tu determinación combinada con empatía es tu superpoder. No dejes que nadie te diga que tienes demasiada intensidad."
     ],
     loveContext: [
       "La confianza y el carisma atraen el amor. Brilla con tu luz natural.",
-      "La independencia dentro de la relación fortalece ambos. Mantén tu identidad.",
+      "La independencia dentro de la relación fortalece a ambos. Mantén tu identidad.",
       "La calidez y la pasión equilibradas crean un romance vibrante.",
       "La reina del amor no busca — atrae. Su confianza y calidez crean un campo magnético al que el amor genuino no puede resistirse.",
-      "Sé tú misma completamente en el amor. La persona correcta se enamorará de tu autenticidad, no de una versión recortada.",
-      "Tu capacidad de amar con fuerza y al mismo tiempo mantener tu independencia es extraordinaria. No la comprometas."
+      "Muéstrate tal como eres en el amor. La persona adecuada se enamorará de tu autenticidad, no de una versión recortada.",
+      "Tu capacidad de amar con fuerza y al mismo tiempo mantener tu independencia es extraordinaria. No renuncies a ella."
     ],
     careerContext: [
       "El liderazgo carismático te destaca profesionalmente. Confía en tu visión.",
@@ -1837,7 +1837,7 @@ export const tarotES: TarotTranslations = {
     ],
     reversed: [
       "El liderazgo puede volverse tiránico. Examina si estás escuchando a otros.",
-      "Las expectativas irrealistas pueden frustrar tus planes. Ajusta tu visión.",
+      "Las expectativas poco realistas pueden frustrar tus planes. Ajusta tu visión.",
       "La impulsividad en el liderazgo puede crear problemas. Piensa antes de actuar.",
       "El rey pierde su trono cuando confunde autoridad con autoritarismo. El poder sin escucha se convierte en tiranía.",
       "Si tu estilo de liderazgo genera resistencia, revisa tu enfoque. Liderar bien incluye escuchar activamente.",
@@ -1846,7 +1846,7 @@ export const tarotES: TarotTranslations = {
     advice: [
       "Lidera con visión clara y corazón abierto. Tu ejemplo inspira a muchos.",
       "El verdadero liderazgo empodera a otros, no los domina. Eleva a quienes te rodean.",
-      "Tu visión puede materializarse con acción consistente y determinación honorable.",
+      "Tu visión puede materializarse con acción constante y determinación honorable.",
       "Siéntate en el trono de tu propia soberanía interior. El rey verdadero sirve a su pueblo con la misma fuerza con que protege su visión.",
       "Crea un plan a largo plazo, comunícalo con claridad y empodera a tu equipo para ejecutarlo. Ese es liderazgo real.",
       "Tu visión merece ser honrada con acción. No basta con soñar — construye con las manos lo que ves con el espíritu."
@@ -1857,14 +1857,14 @@ export const tarotES: TarotTranslations = {
       "El honor en el amor significa mantener tus promesas y actuar con integridad.",
       "El rey del amor protege y eleva a su amado con la nobleza de quien sabe que el verdadero poder está en el servicio.",
       "Sé la persona que toma la iniciativa en construir el futuro de la relación. Lidera con actos, no solo con palabras.",
-      "El amor maduro requiere integridad: cumple tus promesas, sé consistente y protege lo que valoras."
+      "El amor maduro requiere integridad: cumple tus promesas, sé constante y protege lo que valoras."
     ],
     careerContext: [
       "El liderazgo ejecutivo o emprendedor puede ser tu camino.",
       "La visión estratégica te distingue en el ámbito profesional.",
       "Inspira a tu equipo con tu ejemplo de determinación y ética.",
       "Tu carrera alcanza la cumbre del liderazgo. El rey de los negocios gobierna con visión, ética y la inspiración que da resultados.",
-      "Piensa como CEO incluso si no lo eres: visión estratégica, desarrollo de talento y toma de decisiones con integridad.",
+      "Piensa como un director general aunque no lo seas: visión estratégica, desarrollo de talento y toma de decisiones con integridad.",
       "Tu liderazgo profesional puede transformar no solo tu carrera sino la de todos los que trabajan contigo."
     ],
     spiritualContext: [
@@ -1895,11 +1895,11 @@ export const tarotES: TarotTranslations = {
       "El amor puede estar disponible pero no reconocido. Abre los ojos del corazón.",
       "La copa está invertida y las aguas del amor se derraman sin ser recibidas. Algo en ti impide abrirte al torrente emocional.",
       "Si te cuesta conectar emocionalmente, no te fuerces. Pero sí pregúntate: ¿qué miedo te cierra el corazón?",
-      "Los muros emocionales que construiste como protección ahora te aíslan. Poco a poco, ladrillo a ladrillo, permítete abrir."
+      "Los muros emocionales que construiste como protección ahora te aíslan. Poco a poco, ladrillo a ladrillo, permítete abrirte."
     ],
     advice: [
       "Abre tu corazón a las posibilidades del amor en todas sus formas.",
-      "La intuición emocional es tu guía más confiable ahora. Síguelo.",
+      "La intuición emocional es tu guía más fiable ahora. Síguela.",
       "Permite que la compasión fluya hacia ti y hacia otros. El amor sana.",
       "Bebe del cáliz de la vida con la sed de un alma que sabe que el amor es la respuesta a todas las preguntas del universo.",
       "Practica la apertura emocional deliberada: exprésate más, escucha más profundamente, permite la vulnerabilidad.",
@@ -1907,7 +1907,7 @@ export const tarotES: TarotTranslations = {
     ],
     loveContext: [
       "El amor nuevo y puro llega a tu vida. Prepárate para el romance.",
-      "Los sentimientos profundos emergen en la relación existente. Nutré esta conexión.",
+      "Los sentimientos profundos emergen en la relación existente. Cuida esta conexión.",
       "La apertura emocional atrae el amor que mereces. Sé vulnerable.",
       "El cáliz del amor nuevo rebosa con néctar divino. Esta copa se ofrece una vez — bébela con reverencia y alegría.",
       "Déjate sorprender por el amor. No pongas condiciones previas — solo abre el corazón y mira quién responde.",
@@ -1916,7 +1916,7 @@ export const tarotES: TarotTranslations = {
     careerContext: [
       "La creatividad emocional puede enriquecer tu trabajo. Sigue tu pasión.",
       "Las relaciones laborales se benefician de más compasión y comprensión.",
-      "Una nueva oportunidad que amas puede aparecer. Síguelo.",
+      "Puede aparecer una oportunidad que te apasione. Síguela.",
       "Tu carrera se enriquece cuando trabajas con el corazón. La pasión profesional es la copa que nunca se vacía.",
       "Busca trabajo que te haga sentir algo. La satisfacción emocional profesional es tan importante como el salario.",
       "Las buenas relaciones laborales empiezan con empatía. Trata a tus colegas con la compasión que deseas recibir."
@@ -1938,23 +1938,23 @@ export const tarotES: TarotTranslations = {
       "La asociación equilibrada beneficia a ambas partes. Juntos son más fuertes.",
       "La atracción mutua florece. Esta es una conexión especial que merece atención.",
       "Dos cálices se elevan en brindis sagrado. La alquimia del encuentro transforma a ambas almas en algo mayor que sus partes.",
-      "Cultiva esta conexión con intención: escucha activamente, sé presente y muestra reciprocidad. Las mejores relaciones se construyen.",
+      "Cultiva esta conexión con intención: escucha de verdad, está presente y corresponde. Las mejores relaciones se construyen día a día.",
       "La conexión que sientes con alguien es real y especial. Cuídala con atención y gratitud."
     ],
     reversed: [
       "El desequilibrio en la relación necesita atención. Restaura la armonía.",
       "La desconexión emocional puede estar creciendo. Trabaja para reconectar.",
       "Las expectativas no correspondidas crean tensión. Comunica claramente.",
-      "Los cálices se inclinan y el néctar compartido se derrama. La unión que fue armónica pide recalibración urgente.",
-      "Si la relación se siente desigual, habla claro. La comunicación honesta es el primer paso para restaurar el equilibrio.",
-      "La distancia emocional puede sentirse solitaria. No la ignores — busca reconectar con honestidad y sin culpa."
+      "Los cálices se inclinan y el néctar compartido se derrama. La unión que fue armónica pide un reajuste urgente.",
+      "Si sientes que la relación es desigual, habla claro. La comunicación honesta es el primer paso para restaurar el equilibrio.",
+      "La distancia emocional puede dejarte una sensación de soledad. No la ignores — busca reconectar con honestidad y sin culpa."
     ],
     advice: [
       "Cultiva las conexiones que te elevan. Las asociaciones saludables son invaluables.",
       "El equilibrio en dar y recibir fortalece cualquier relación.",
       "Cuando dos corazones se unen con respeto mutuo, todo es posible.",
       "Brinda con el cáliz del compromiso mutuo. Las alianzas sagradas se forjan cuando dos almas se reconocen como iguales.",
-      "Invierte en tus relaciones clave: agenda tiempo, sé generoso con tu atención y mantén la reciprocidad.",
+      "Invierte en tus relaciones clave: resérvales tiempo, sé generoso con tu atención y mantén la reciprocidad.",
       "Las mejores conexiones son las que te hacen sentir visto, escuchado y valorado. Busca eso y ofrece lo mismo."
     ],
     loveContext: [
@@ -1971,7 +1971,7 @@ export const tarotES: TarotTranslations = {
       "Los contratos o acuerdos mutuamente beneficiosos están favorecidos.",
       "Los cálices profesionales brindan por alianzas que multiplican el talento. La sociedad correcta potencia ambas carreras.",
       "Busca socios complementarios, no idénticos. Las mejores alianzas profesionales combinan fortalezas diferentes.",
-      "Una buena relación profesional puede cambiar tu carrera. Invierte en construir conexiones genuinas con colegas y mentores."
+      "Una buena relación profesional puede cambiar tu carrera. Invierte en construir vínculos sinceros con colegas y mentores."
     ],
     spiritualContext: [
       "La unión espiritual con otros eleva tu práctica. La sangha importa.",
@@ -1998,8 +1998,8 @@ export const tarotES: TarotTranslations = {
       "El exceso de socialización puede agotar. Encuentra tiempo para ti.",
       "Las celebraciones superficiales no satisfacen. Busca conexiones más profundas.",
       "Las tres copas chocan en disonancia. La armonía del grupo se ha roto y necesita reparación o renovación.",
-      "Si la socialización te agota, no te fuerces. Está bien necesitar tiempo a solas para recargarte.",
-      "Si las amistades se sienten superficiales, busca profundizar o encuentra personas que compartan tus verdaderos intereses."
+      "Si tanta vida social te agota, no te fuerces. Está bien necesitar tiempo a solas para recargarte.",
+      "Si sientes que tus amistades son superficiales, busca profundizar o encuentra personas que compartan tus verdaderos intereses."
     ],
     advice: [
       "Celebra la vida con quienes amas. La alegría compartida se multiplica.",
@@ -2014,7 +2014,7 @@ export const tarotES: TarotTranslations = {
       "La alegría y la diversión fortalecen la relación. No todo tiene que ser serio.",
       "Las conexiones románticas pueden surgir en contextos sociales alegres.",
       "El amor flota en un mar de celebración. Los amigos bendicen la unión y la alegría colectiva nutre el romance.",
-      "Salgan con amigos, celebren juntos, dejen que la diversión sea parte de su historia de amor.",
+      "Sal con amigos, celebra en pareja y deja que la diversión forme parte de la relación.",
       "El amor no solo vive en la intimidad — también florece cuando se comparte la alegría con otros."
     ],
     careerContext: [
@@ -2022,7 +2022,7 @@ export const tarotES: TarotTranslations = {
       "Las relaciones laborales positivas mejoran el ambiente. Fomenta la camaradería.",
       "Los proyectos creativos en colaboración están especialmente favorecidos.",
       "El éxito profesional se celebra mejor en equipo. Tres mentes creativas producen magia que una sola no puede.",
-      "Organiza un team-building, celebra los logros del equipo, fomenta la creatividad colectiva. El ambiente mejora con alegría.",
+      "Organiza una actividad de equipo, celebra los logros comunes, fomenta la creatividad colectiva. El ambiente mejora con alegría.",
       "Los mejores proyectos nacen de la colaboración entusiasta. Busca colegas que compartan tu pasión y creen juntos."
     ],
     spiritualContext: [
@@ -2038,24 +2038,24 @@ export const tarotES: TarotTranslations = {
     name: "Cuatro de Copas",
     keywords: ["contemplación", "apatía", "reevaluación", "meditación", "descontento"],
     upright: [
-      "La contemplación profunda es necesaria. Toma tiempo para reevaluar lo que realmente deseas.",
+      "La contemplación profunda es necesaria. Tómate tiempo para replantearte lo que realmente deseas.",
       "El descontento puede señalar que algo necesita cambiar. Escucha tu insatisfacción.",
       "La meditación sobre tus opciones trae claridad. No te apresures en decisiones.",
       "Cuatro copas se presentan ante ti en el silencio sagrado de la introspección. El universo espera que mires más allá de lo evidente.",
-      "Ese aburrimiento que sientes es en realidad tu yo auténtico pidiendo algo diferente. No lo ignores, pero tampoco dramatices.",
-      "Es completamente válido sentir que nada te satisface ahora mismo. Esa insatisfacción es tu brújula interna recalibrándose."
+      "Ese aburrimiento que sientes es en realidad tu yo auténtico, que te pide algo diferente. No lo ignores, pero tampoco dramatices.",
+      "Es normal sentir que nada te satisface ahora mismo. Esa insatisfacción es tu brújula interior, que se está reajustando."
     ],
     reversed: [
-      "La apatía prolongada no sirve. Es tiempo de volver a comprometerte con la vida.",
+      "Prolongar la apatía no te ayuda. Es hora de volver a implicarte en la vida.",
       "Las oportunidades ignoradas pueden no regresar. Abre los ojos a lo que se ofrece.",
-      "El estancamiento emocional necesita movimiento. Toma pequeños pasos hacia adelante.",
+      "El estancamiento emocional necesita movimiento. Da pequeños pasos hacia delante.",
       "Las copas rechazadas regresan al río cósmico. El despertar de la contemplación excesiva libera energías dormidas.",
       "Has estado dándole demasiadas vueltas. Es momento de salir de tu cabeza y volver a conectar con el mundo real.",
       "Entiendo que te has sentido desconectado, y eso duele. Pero estás listo para reencontrarte con lo que te apasiona."
     ],
     advice: [
       "La contemplación tiene su lugar, pero no te pierdas en ella indefinidamente.",
-      "Examina qué causa tu descontento y toma acción para cambiarlo.",
+      "Examina qué causa tu descontento y actúa para cambiarlo.",
       "A veces lo que buscamos está frente a nosotros, solo necesitamos verlo.",
       "El cáliz invisible que el destino ofrece solo puede verse con los ojos del alma abiertos. Mira más allá de tus expectativas.",
       "Deja de buscar lo perfecto y mira lo que ya tienes. A veces la respuesta está en la copa que no has querido mirar.",
@@ -2066,12 +2066,12 @@ export const tarotES: TarotTranslations = {
       "La apatía en la relación puede ser señal de problemas más profundos.",
       "Contempla qué tipo de amor realmente deseas y mereces.",
       "El alma contempla el misterio del amor no reconocido. La copa ofrecida por lo divino espera ser vista.",
-      "Si tu relación se siente monótona, no significa que sea mala. Quizás necesitas cambiar la perspectiva, no la pareja.",
+      "Si tu relación se ha vuelto monótona, no significa que sea mala. Quizás necesitas cambiar la perspectiva, no la pareja.",
       "Es normal sentir que el amor pierde brillo a veces. Date espacio para redescubrir qué hace latir tu corazón."
     ],
     careerContext: [
       "La insatisfacción profesional invita a la reflexión. ¿Qué quieres realmente?",
-      "No ignores oportunidades por estar enfocado en lo que falta. Mira alrededor.",
+      "No ignores oportunidades por centrarte en lo que falta. Mira alrededor.",
       "La reevaluación de tu carrera puede traer nueva dirección.",
       "El destino laboral presenta opciones veladas. Solo el ojo interior despierto puede ver la oportunidad oculta.",
       "¿Estás aburrido en el trabajo o realmente necesitas un cambio? A veces un proyecto nuevo basta para reavivar la motivación.",
@@ -2082,7 +2082,7 @@ export const tarotES: TarotTranslations = {
       "El descontento espiritual puede indicar la necesidad de una práctica diferente.",
       "La meditación sobre tu camino puede revelar nuevas direcciones.",
       "En el silencio de las cuatro copas, el alma medita sobre los dones no reconocidos del universo. La revelación espera tu atención.",
-      "Si tu práctica espiritual se siente vacía, no la abandones. Simplemente prueba un enfoque diferente que resuene contigo ahora.",
+      "Si sientes vacía tu práctica espiritual, no la abandones. Simplemente prueba un enfoque diferente que encaje contigo ahora.",
       "Es natural pasar por fases de sequedad espiritual. Sé paciente contigo mismo; la conexión profunda regresará."
     ]
   },
@@ -2095,10 +2095,10 @@ export const tarotES: TarotTranslations = {
       "Aunque tres copas se han derramado, dos permanecen en pie. No todo está perdido.",
       "Tres cálices yacen derramados en el suelo sagrado del destino, pero dos permanecen erguidos como faros de esperanza. El oráculo te muestra que la pérdida no es total.",
       "Sí, perdiste algo importante. Es real y duele. Pero date cuenta de que no todo se fue: todavía tienes recursos y personas que importan.",
-      "El dolor que sientes es completamente legítimo, y merece ser honrado. Pero cuando estés listo, gira la vista hacia lo que aún permanece a tu lado."
+      "El dolor que sientes es completamente legítimo, y merece ser honrado. Pero cuando estés listo, vuelve la mirada hacia lo que aún permanece a tu lado."
     ],
     reversed: [
-      "La recuperación del duelo comienza. Voltea hacia lo que permanece.",
+      "Empiezas a recuperarte del duelo. Vuelve la mirada hacia lo que permanece.",
       "El arrepentimiento comienza a sanar. Perdónate y avanza.",
       "La perspectiva regresa después del dolor. La vida continúa y tú también.",
       "Las copas derramadas se transforman en ríos subterráneos de sabiduría. El ciclo del duelo completa su espiral ascendente.",
@@ -2119,14 +2119,14 @@ export const tarotES: TarotTranslations = {
       "La curación de heridas románticas abre espacio para nuevo amor.",
       "Las copas derramadas del amor pasado fertilizan el jardín donde florecerán nuevas conexiones sagradas.",
       "Una ruptura o decepción amorosa no define tu futuro romántico. Es solo un capítulo, no la historia completa.",
-      "Sé gentil con tu corazón herido. El amor que perdiste te enseñó algo valioso que llevarás contigo."
+      "Trata con cariño a tu corazón herido. El amor que perdiste te enseñó algo valioso que llevarás contigo."
     ],
     careerContext: [
       "La decepción profesional es dolorosa pero no definitiva. Nuevas oportunidades vendrán.",
       "Aprende de los fracasos sin quedarte atrapado en ellos.",
       "Lo que parece pérdida puede ser redirección hacia algo mejor.",
       "El destino profesional derrama las copas de lo viejo para llenar las del nuevo propósito. La redirección es evolución.",
-      "Perder un trabajo o un proyecto no es el fin del mundo, aunque lo sienta así. Usa esta experiencia como trampolín.",
+      "Perder un trabajo o un proyecto no es el fin del mundo, aunque lo parezca. Usa esta experiencia como trampolín.",
       "Entiendo lo difícil que es una decepción profesional. Permítete sentirlo, pero recuerda que tu valor no depende de un solo resultado."
     ],
     spiritualContext: [
@@ -2143,15 +2143,15 @@ export const tarotES: TarotTranslations = {
     keywords: ["nostalgia", "inocencia", "recuerdos", "generosidad", "alegría simple"],
     upright: [
       "Los recuerdos felices del pasado traen consuelo. Honra tu historia con gratitud.",
-      "La inocencia y la alegría simple pueden ser reclamadas. No todo tiene que ser complicado.",
+      "Puedes recuperar la inocencia y la alegría sencilla. No todo tiene que ser complicado.",
       "La generosidad del corazón abierto bendice a quien da y a quien recibe.",
-      "Seis copas doradas emergen del jardín de la memoria, cada una conteniendo un momento sagrado de tu pasado. Los recuerdos son portales del alma.",
+      "Seis copas doradas emergen del jardín de la memoria, cada una con un momento sagrado de tu pasado. Los recuerdos son portales del alma.",
       "A veces lo mejor que puedes hacer es volver a lo básico: un paseo, una llamada a alguien querido, un plato de la infancia. Lo simple sana.",
       "Esos recuerdos bonitos que te llegan no son casualidad. Tu corazón necesita recordar que hubo alegría, y que puede haberla de nuevo."
     ],
     reversed: [
       "Vivir en el pasado puede impedirte avanzar. Aprecia pero no te aferres.",
-      "La idealización de tiempos pasados puede distorsionar el presente. Mantén perspectiva.",
+      "La idealización de tiempos pasados puede distorsionar el presente. No pierdas la perspectiva.",
       "Los patrones de la infancia pueden estar afectándote. Examina qué cargas antiguas llevas.",
       "Los cálices de la memoria se invierten, derramando nostalgias que ya no nutren. El pasado idealizado puede ser una prisión dorada.",
       "Está bien recordar con cariño, pero no vivas ahí. El presente tiene cosas buenas que ofrecer si les das oportunidad.",
@@ -2159,24 +2159,24 @@ export const tarotES: TarotTranslations = {
     ],
     advice: [
       "Encuentra alegría en las cosas simples como lo hacías de niño.",
-      "La generosidad sin expectativas retorna multiplicada. Da con el corazón.",
+      "La generosidad sin expectativas vuelve multiplicada. Da con el corazón.",
       "Honra tu pasado pero vive en el presente. Los recuerdos iluminan, no encadenan.",
       "Las copas de la memoria son espejos del alma. Mira en ellas para encontrar la esencia pura de quien realmente eres.",
       "Regálate algo que te hacía feliz de niño. A veces reconectar con esa versión tuya es la mejor terapia.",
-      "Tu historia te ha formado y eso es hermoso. Lleva contigo lo mejor de ella mientras caminas hacia adelante."
+      "Tu historia te ha formado y eso es hermoso. Lleva contigo lo mejor de ella mientras sigues adelante."
     ],
     loveContext: [
       "Reencuentros con amores del pasado o conexiones nostálgicas son posibles.",
       "La inocencia en el amor trae frescura a la relación. Juega y disfruta.",
       "La generosidad emocional fortalece los vínculos románticos.",
       "Los cálices del amor pasado brillan con luz dorada. Un reencuentro significativo puede traer sanación y nuevas posibilidades.",
-      "Trae esa energía de 'primera cita' a tu relación actual. La inocencia y la curiosidad pueden reavivar la chispa.",
+      "Lleva esa energía de «primera cita» a tu relación actual. La inocencia y la curiosidad pueden reavivar la chispa.",
       "Los buenos recuerdos amorosos no son solo nostalgia; son prueba de que sabes amar y ser amado. Eso no se pierde."
     ],
     careerContext: [
       "Las habilidades o intereses de la infancia pueden ser relevantes ahora.",
       "Reconectar con lo que originalmente te inspiró revitaliza tu carrera.",
-      "La generosidad profesional crea buena voluntad que retorna.",
+      "La generosidad profesional crea una buena disposición que vuelve a ti.",
       "Los talentos sembrados en la infancia florecen ahora como vocación. El destino profesional honra las semillas del pasado.",
       "¿Recuerdas qué querías ser de niño? A veces esos sueños olvidados tienen más sabiduría de la que crees.",
       "Volver a las raíces de tu motivación profesional puede ser justo lo que necesitas para reencontrar tu dirección."
@@ -2186,7 +2186,7 @@ export const tarotES: TarotTranslations = {
       "Los recuerdos de momentos espirituales significativos nutren la práctica actual.",
       "La generosidad es una práctica espiritual que abre el corazón.",
       "Las seis copas sagradas del recuerdo contienen las experiencias espirituales más puras. Regresa a la inocencia del buscador.",
-      "Prueba abordar tu espiritualidad como cuando eras nuevo en ella: con curiosidad abierta y sin pretensiones. Esa frescura transforma.",
+      "Intenta vivir tu espiritualidad como cuando eras principiante: con curiosidad abierta y sin pretensiones. Esa frescura transforma.",
       "Los momentos espirituales más puros de tu vida siguen vivos dentro de ti. Conéctalos con tu práctica actual y sentirás la diferencia."
     ]
   },
@@ -2196,26 +2196,26 @@ export const tarotES: TarotTranslations = {
     upright: [
       "Múltiples opciones pueden crear confusión. No todas las posibilidades son reales.",
       "La fantasía y la ilusión pueden distraerte de lo sustancial. Distingue sueños de realidad.",
-      "La imaginación es un don, pero debe eventualmente aterrizar en acción concreta.",
-      "Siete copas aparecen entre nubes iridiscentes, cada una conteniendo un sueño diferente. El oráculo advierte: no todas las visiones son verdaderas.",
-      "Tienes tantas opciones que no sabes cuál elegir. Normal. Pero recuerda: elegir una cosa es dejar ir las demás, y eso está bien.",
-      "Es fácil perderse en posibilidades infinitas, y entiendo que puede ser abrumador. Respira, y pregúntate cuál opción resuena con tu verdad más profunda."
+      "La imaginación es un don, pero tarde o temprano debe traducirse en acción concreta.",
+      "Siete copas aparecen entre nubes iridiscentes, cada una con un sueño distinto. El oráculo advierte: no todas las visiones son verdaderas.",
+      "Tienes tantas opciones que no sabes cuál elegir. Normal. Pero recuerda: elegir una cosa es renunciar a las demás, y eso está bien.",
+      "Es fácil perderse en posibilidades infinitas, y entiendo que puede ser abrumador. Respira, y pregúntate qué opción conecta con tu verdad más profunda."
     ],
     reversed: [
-      "La claridad emerge de la confusión. Puedes ahora distinguir lo real de lo ilusorio.",
-      "La fantasía excesiva cede a decisiones más prácticas. El enfoque regresa.",
+      "La claridad emerge de la confusión. Ahora puedes distinguir lo real de lo ilusorio.",
+      "La fantasía excesiva da paso a decisiones más prácticas. Recuperas la concentración.",
       "La desilusión, aunque dolorosa, puede ser un regalo de claridad.",
-      "Las nubes de ilusión se disipan revelando la copa verdadera entre las falsas. El discernimiento ha sido ganado a través de la experiencia.",
+      "Las nubes de ilusión se disipan revelando la copa verdadera entre las falsas. La experiencia te ha dado discernimiento.",
       "Por fin empiezas a ver las cosas como son, no como las imaginabas. Esa claridad, aunque a veces duele, es un superpoder.",
       "Me alegra que estés aterrizando tus sueños. No es perder la magia, es dirigirla hacia lo que realmente importa."
     ],
     advice: [
       "No te pierdas en fantasías que evitan la acción real. Aterriza tus sueños.",
       "Evalúa tus opciones con discernimiento. No todo lo que brilla es oro.",
-      "La imaginación es valiosa, pero eventualmente debes elegir un camino.",
+      "La imaginación es valiosa, pero tarde o temprano tendrás que elegir un camino.",
       "Entre las siete copas de la ilusión, solo una contiene el elixir verdadero. Cierra los ojos del deseo y abre los del discernimiento.",
-      "Haz una lista de pros y contras si necesitas, pero al final confía en tu instinto. La parálisis por análisis es real.",
-      "Soñar es hermoso, pero los sueños necesitan pies para caminar. Elige uno y dale tu energía completa."
+      "Haz una lista de pros y contras si lo necesitas, pero al final confía en tu instinto. Pensar demasiado también paraliza.",
+      "Soñar es hermoso, pero los sueños necesitan pies para caminar. Elige uno y dale toda tu energía."
     ],
     loveContext: [
       "Las fantasías románticas pueden no coincidir con la realidad. Sé realista.",
@@ -2238,7 +2238,7 @@ export const tarotES: TarotTranslations = {
       "La fantasía espiritual no sustituye la práctica real y el trabajo interior.",
       "Múltiples caminos espirituales pueden distraer. Elige y profundiza.",
       "Las siete copas celestiales representan los siete velos de Maya. Solo la meditación profunda discierne la realidad tras la ilusión.",
-      "No saltes de una práctica espiritual a otra buscando la experiencia perfecta. Elige una y dale tiempo de transformarte.",
+      "No saltes de una práctica espiritual a otra buscando la experiencia perfecta. Elige una y dale tiempo para transformarte.",
       "Es natural explorar diferentes caminos espirituales, pero llega un momento en que profundizar en uno solo trae más frutos que probar muchos."
     ]
   },
@@ -2251,12 +2251,12 @@ export const tarotES: TarotTranslations = {
       "Dejar atrás lo conocido requiere coraje. Pero tu espíritu sabe que es necesario.",
       "Ocho copas alineadas bajo la luna menguante marcan el sendero de la partida sagrada. El alma busca lo que el mundo visible no puede ofrecer.",
       "A veces lo más valiente que puedes hacer es irte. No porque seas débil, sino porque eres lo suficientemente fuerte para buscar más.",
-      "Si algo dentro de ti dice 'ya no más', escúchalo. Ese anhelo de algo diferente merece ser honrado, aunque el camino sea incierto."
+      "Si algo dentro de ti dice «hasta aquí», escúchalo. Ese anhelo de algo diferente merece ser honrado, aunque el camino sea incierto."
     ],
     reversed: [
-      "El miedo a partir puede mantenerte en situaciones que ya no sirven.",
+      "El miedo a partir puede mantenerte en situaciones que ya no te sirven.",
       "El apego a lo conocido puede impedir el crecimiento. Examina qué te ata.",
-      "La búsqueda puede estar mal dirigida. Asegúrate de saber qué realmente buscas.",
+      "La búsqueda puede estar mal dirigida. Asegúrate de saber qué buscas realmente.",
       "Las copas abandonadas llaman de vuelta con voces de apego. El miedo a lo desconocido puede disfrazarse de prudencia.",
       "¿Estás evitando un cambio necesario o realmente es mejor quedarte? Sé honesto contigo sobre qué te retiene.",
       "Entiendo que irte da miedo. Pero quedarte por miedo tampoco es una buena razón. Busca claridad sobre lo que realmente quieres."
@@ -2274,8 +2274,8 @@ export const tarotES: TarotTranslations = {
       "La búsqueda de un amor más profundo puede requerir soltar lo actual.",
       "El viaje emocional interno puede alejarte temporalmente de las relaciones.",
       "Las copas del amor pasado quedan atrás mientras el corazón peregrino busca la fuente de amor eterno. El viaje es necesario.",
-      "Si tu relación se siente vacía a pesar de tus esfuerzos, quizás es momento de preguntarte si es el lugar correcto para ti.",
-      "Soltar un amor que ya no crece no es fracaso. Es honrar lo que ambos merecen: algo que realmente nutra."
+      "Si sientes tu relación vacía a pesar de tus esfuerzos, quizás es momento de preguntarte si es el lugar correcto para ti.",
+      "Soltar un amor que ya no crece no es fracaso. Es honrar lo que ambos merecen: algo que de verdad alimente a los dos."
     ],
     careerContext: [
       "Dejar un trabajo o carrera que ya no satisface puede ser necesario.",
@@ -2286,12 +2286,12 @@ export const tarotES: TarotTranslations = {
       "Entiendo lo aterrador que es dejar un trabajo seguro. Pero la seguridad sin satisfacción también tiene un precio alto."
     ],
     spiritualContext: [
-      "El camino espiritual a veces requiere dejar atrás prácticas que ya no sirven.",
+      "El camino espiritual a veces requiere dejar atrás prácticas que ya no te sirven.",
       "La búsqueda de verdad más profunda puede llevarte lejos de lo familiar.",
       "El peregrinaje interior es un viaje de alejamiento de lo superficial.",
       "El buscador de las ocho copas camina bajo la luna hacia el templo interior que solo se encuentra dejando atrás lo conocido.",
-      "Si tu práctica espiritual se siente como rutina vacía, quizás es momento de explorar algo que realmente te desafíe y transforme.",
-      "El anhelo espiritual que sientes es sagrado. No lo racionalices ni lo minimices; es tu alma pidiendo expansión."
+      "Si tu práctica espiritual se ha vuelto una rutina vacía, quizás es momento de explorar algo que realmente te desafíe y transforme.",
+      "El anhelo espiritual que sientes es sagrado. No lo racionalices ni lo minimices; es tu alma, que pide crecer."
     ]
   },
   44: {
@@ -2306,17 +2306,17 @@ export const tarotES: TarotTranslations = {
       "Qué hermoso es ver tus deseos cumplidos. Permítete la alegría plena; te la has ganado con cada esfuerzo."
     ],
     reversed: [
-      "La satisfacción superficial no llena el vacío interior. Busca más profundo.",
+      "La satisfacción superficial no llena el vacío interior. Busca más a fondo.",
       "Los deseos cumplidos pueden no traer la felicidad esperada. Reexamina qué quieres.",
       "La complacencia puede impedirte alcanzar aún más. No te conformes demasiado pronto.",
       "Las copas invertidas derraman su contenido de satisfacción ilusoria. Lo que creías desear puede no ser lo que tu alma necesita.",
       "Conseguiste lo que querías pero no te sientes como esperabas. Es momento de preguntarte si perseguías el deseo correcto.",
-      "Si la satisfacción se siente vacía, no te culpes. A veces necesitamos obtener algo para darnos cuenta de que queríamos otra cosa."
+      "Si la satisfacción te sabe a poco, no te culpes. A veces necesitamos obtener algo para darnos cuenta de que queríamos otra cosa."
     ],
     advice: [
       "Disfruta plenamente de lo que has logrado. La gratitud multiplica las bendiciones.",
       "El deseo cumplido es razón de celebración. Permítete la alegría sin culpa.",
-      "La satisfacción genuina viene de alinear deseos con valores profundos.",
+      "La satisfacción auténtica nace de alinear tus deseos con tus valores profundos.",
       "Las nueve copas del deseo cumplido son espejos de tu poder creativo. Reconoce tu capacidad de manifestar y úsala sabiamente.",
       "Celebra. En serio, celebra. No pases al siguiente objetivo sin disfrutar este logro. La vida no es solo una lista de pendientes.",
       "La gratitud por lo que tienes no te hace conformista; te hace sabio. Desde ese lugar de plenitud, todo lo que hagas será mejor."
@@ -2325,17 +2325,17 @@ export const tarotES: TarotTranslations = {
       "La satisfacción romántica es alta. Disfruta este período de plenitud amorosa.",
       "Los deseos del corazón se manifiestan. El amor que anhelabas está aquí.",
       "La abundancia emocional en la relación trae alegría y conexión profunda.",
-      "Las nueve copas del amor rebosan de néctar divino. El romance que soñaste se materializa en abrazo real.",
+      "Las nueve copas del amor rebosan de néctar divino. El romance que soñaste se materializa en un abrazo real.",
       "Si estás en una buena relación, deja de buscar problemas donde no los hay. Disfruta lo que tienes, es valioso.",
       "El amor que tienes ahora merece ser celebrado cada día. No esperes a perderlo para valorarlo."
     ],
     careerContext: [
       "Los logros profesionales traen satisfacción merecida. Celebra tu éxito.",
       "El reconocimiento y las recompensas llegan. Disfruta los frutos de tu trabajo.",
-      "La carrera está en un punto de bienestar. Aprecia antes de buscar más.",
+      "La carrera está en un punto de bienestar. Valóralo antes de buscar más.",
       "Las nueve copas profesionales brillan con el oro del reconocimiento merecido. El destino laboral sonríe ante tus esfuerzos.",
       "Ese ascenso, proyecto o reconocimiento que buscabas está aquí. Tómate un momento para sentirte orgulloso antes de seguir.",
-      "Tu trabajo duro ha dado frutos y es importante que lo reconozcas. Date ese mérito; te lo has ganado."
+      "Tu trabajo duro ha dado frutos y es importante que lo reconozcas. Reconócete ese mérito; te lo has ganado."
     ],
     spiritualContext: [
       "La satisfacción espiritual es un regalo. Agradece el progreso en tu camino.",
@@ -2343,7 +2343,7 @@ export const tarotES: TarotTranslations = {
       "El bienestar del alma es la verdadera riqueza. Cultívalo con gratitud.",
       "Las nueve copas espirituales contienen el elixir de la realización interior. El alma celebra su progreso en el camino sagrado.",
       "Tu práctica espiritual está dando frutos reales en tu vida. Reconócelo y agradécelo en lugar de buscar siempre más.",
-      "La plenitud espiritual que sientes es genuina. Descansa en ella y deja que irradie hacia todos los aspectos de tu vida."
+      "La plenitud espiritual que sientes es auténtica. Descansa en ella y deja que irradie hacia todos los aspectos de tu vida."
     ]
   },
   45: {
@@ -2355,15 +2355,15 @@ export const tarotES: TarotTranslations = {
       "El hogar como refugio de amor y apoyo se manifiesta en tu vida.",
       "Diez copas brillan bajo el arcoíris del destino cumplido. La familia del alma celebra la armonía perfecta entre cielo y tierra.",
       "La felicidad no siempre es un gran momento; a veces es una cena tranquila con las personas que amas. Valora esos momentos.",
-      "Esa sensación de 'estoy exactamente donde debo estar' es real. Tu hogar emocional está completo, y eso es extraordinario."
+      "Esa sensación de «estoy justo donde debo estar» es real. Tu hogar emocional está completo, y eso es extraordinario."
     ],
     reversed: [
       "La armonía familiar puede estar perturbada. Trabaja para restaurar los vínculos.",
       "Las expectativas de felicidad perfecta pueden crear decepción. Acepta la realidad.",
-      "Los conflictos en el hogar necesitan atención antes de que escalen.",
+      "Los conflictos en el hogar necesitan atención antes de que vayan a más.",
       "Las copas del hogar se agitan con corrientes de discordia. La armonía sagrada necesita ser restaurada con intención y amor.",
       "Ninguna familia es perfecta, y está bien. Lo importante es que haya voluntad de resolver los conflictos con respeto.",
-      "Si el hogar se siente tenso, no lo ignores. Habla, escucha, y trabaja en ello. La armonía se construye, no aparece sola."
+      "Si notas tensión en casa, no la ignores. Habla, escucha, y trabaja en ello. La armonía se construye, no aparece sola."
     ],
     advice: [
       "Cultiva la armonía en tu hogar y familia. Esta es la verdadera riqueza.",
@@ -2395,14 +2395,14 @@ export const tarotES: TarotTranslations = {
       "La plenitud espiritual incluye conexiones amorosas con otros seres.",
       "Las diez copas sagradas forman el arcoíris de la plenitud espiritual compartida. El templo más sagrado es el hogar amoroso.",
       "La espiritualidad no tiene que ser algo solitario. Compartir tu camino con otros lo enriquece enormemente.",
-      "Cuando tu hogar se siente como un santuario de paz y amor, sabes que tu práctica espiritual está dando frutos reales."
+      "Cuando tu hogar es un santuario de paz y amor, sabes que tu práctica espiritual está dando frutos reales."
     ]
   },
   46: {
     name: "Sota de Copas",
     keywords: ["sensibilidad", "creatividad", "intuición juvenil", "mensajes", "romance nuevo"],
     upright: [
-      "La sensibilidad emocional es un don, no una debilidad. Abrázala con orgullo.",
+      "La sensibilidad emocional es un don, no una debilidad. Acéptala con orgullo.",
       "Los mensajes del corazón o la intuición llegan. Presta atención a los sentimientos sutiles.",
       "La creatividad emocional florece. Nuevas formas de expresar el amor emergen.",
       "La Sota de Copas emerge del mar de las emociones portando un pez dorado en su cáliz: un mensaje del inconsciente que pide ser escuchado.",
@@ -2413,8 +2413,8 @@ export const tarotES: TarotTranslations = {
       "La sensibilidad extrema puede causar dolor innecesario. Desarrolla resiliencia.",
       "Los mensajes emocionales pueden estar distorsionados. Verifica tus percepciones.",
       "La inmadurez emocional puede complicar las relaciones. Crece y aprende.",
-      "El mensajero emocional pierde su camino cuando las aguas interiores están turbias. Clarifica tus emociones antes de actuar sobre ellas.",
-      "Si te sientes emocionalmente abrumado, toma un paso atrás. No toda emoción intensa requiere acción inmediata.",
+      "El mensajero emocional pierde su camino cuando las aguas interiores están turbias. Aclara lo que sientes antes de actuar.",
+      "Si te sientes emocionalmente abrumado, da un paso atrás. No toda emoción intensa requiere acción inmediata.",
       "Es normal sentirse vulnerable, pero no dejes que esa vulnerabilidad te paralice. Puedes ser sensible y fuerte al mismo tiempo."
     ],
     advice: [
@@ -2423,7 +2423,7 @@ export const tarotES: TarotTranslations = {
       "Mantén la apertura juvenil al amor y la belleza mientras maduras emocionalmente.",
       "El cáliz del joven mensajero contiene verdades emocionales que la razón no puede comprender. Escucha con el corazón.",
       "No reprimas lo que sientes; exprésalo de forma creativa. Escribe, pinta, habla. Las emociones necesitan salida.",
-      "Tu capacidad de sentir profundamente es un superpoder. Aprende a manejarlo y se convertirá en tu mayor fortaleza."
+      "Tu capacidad de sentir profundamente es un gran don. Aprende a manejarlo y se convertirá en tu mayor fortaleza."
     ],
     loveContext: [
       "Un nuevo amor puede aparecer, trayendo frescura y emoción.",
@@ -2431,18 +2431,18 @@ export const tarotES: TarotTranslations = {
       "La apertura emocional juvenil atrae experiencias románticas nuevas.",
       "El mensajero del amor se acerca con un cáliz lleno de promesas tiernas. Un nuevo romance o renovación emocional está en el horizonte.",
       "Si alguien nuevo aparece en tu vida, date la oportunidad de conocerlo sin proyectar experiencias pasadas.",
-      "Esa mariposa en el estómago es real. Permítete la ilusión de algo nuevo sin miedo."
+      "Esas mariposas en el estómago son reales. Permítete la ilusión de algo nuevo sin miedo."
     ],
     careerContext: [
       "La creatividad emocional enriquece el trabajo, especialmente en artes.",
       "Los proyectos que requieren sensibilidad están favorecidos.",
-      "Nuevas oportunidades que resuenan emocionalmente pueden aparecer.",
+      "Pueden aparecer nuevas oportunidades que te toquen el corazón.",
       "El joven creativo de los cálices trae inspiración fresca al mundo profesional. Los proyectos creativos están especialmente bendecidos.",
       "Si un proyecto te emociona, esa es una señal importante. La pasión por lo que haces es tu mejor motor profesional.",
       "Confía en tu instinto creativo en el trabajo. Las ideas que te emocionan suelen ser las que mejor resultan."
     ],
     spiritualContext: [
-      "La intuición espiritual en desarrollo trae nuevos insights.",
+      "La intuición espiritual en desarrollo trae nuevas revelaciones.",
       "Los mensajes espirituales pueden llegar de formas sutiles y emocionales.",
       "La sensibilidad espiritual es un don que necesita cultivo y protección.",
       "El aprendiz espiritual de las copas recibe su primera revelación del misterio. Los dones intuitivos despiertan como flores al amanecer.",
@@ -2456,18 +2456,18 @@ export const tarotES: TarotTranslations = {
     upright: [
       "El romance y el encanto entran en tu vida. Un admirador o una faceta romántica tuya emerge.",
       "La imaginación y el idealismo guían el corazón. Los sueños románticos pueden cumplirse.",
-      "Las proposiciones emocionales o románticas están en el aire. Recibe con gracia.",
+      "Las proposiciones emocionales o románticas están en el aire. Acógelas con gratitud.",
       "El Caballero de Copas cabalga sobre las olas del sentimiento puro, portando el grial del amor devocional. El romance arquetípico se manifiesta.",
       "Alguien podría hacer un gesto romántico hacia ti, o quizás eres tú quien siente ganas de expresar sus sentimientos. Hazlo.",
-      "El encanto que sientes o que alguien proyecta hacia ti es genuino en este momento. Permítete disfrutarlo sin sobreanalizarlo."
+      "El encanto que sientes o que alguien proyecta hacia ti es genuino en este momento. Permítete disfrutarlo sin darle demasiadas vueltas."
     ],
     reversed: [
       "El encanto puede ser superficial o manipulador. Mira más allá de las apariencias.",
       "El idealismo excesivo puede crear decepciones. Equilibra sueños con realidad.",
-      "Las promesas románticas pueden no cumplirse. Procede con ojos abiertos.",
+      "Las promesas románticas pueden no cumplirse. Avanza con los ojos abiertos.",
       "El caballero romántico pierde su rumbo cuando el idealismo nubla el discernimiento. Las promesas de amor necesitan fundamento en la realidad.",
-      "Si algo parece demasiado bueno para ser verdad, probablemente lo sea. No dejes que las palabras bonitas sustituyan las acciones.",
-      "Entiendo la desilusión cuando la realidad no coincide con la fantasía. Pero eso no significa que el amor real no exista; solo que se ve diferente."
+      "Si algo parece demasiado bueno para ser verdad, probablemente lo sea. No dejes que las palabras bonitas sustituyan a los hechos.",
+      "Entiendo la desilusión cuando la realidad no coincide con la fantasía. Pero eso no significa que el amor real no exista; solo que es distinto de lo que imaginabas."
     ],
     advice: [
       "Sigue tu corazón pero mantén los ojos abiertos. El romance es hermoso pero requiere discernimiento.",
@@ -2475,7 +2475,7 @@ export const tarotES: TarotTranslations = {
       "Los sueños románticos merecen ser perseguidos, pero con sabiduría.",
       "El cáliz del caballero contiene el elixir del amor verdadero, pero solo para quien lo busca con corazón puro y ojos abiertos.",
       "Sé romántico pero también realista. El mejor amor combina mariposas en el estómago con respeto mutuo y compromiso.",
-      "Si quieres expresar lo que sientes, hazlo con sinceridad. Las declaraciones genuinas siempre son mejor recibidas que las calculadas."
+      "Si quieres expresar lo que sientes, hazlo con sinceridad. Las declaraciones auténticas siempre se reciben mejor que las calculadas."
     ],
     loveContext: [
       "El romance caballeresco y apasionado entra en escena. Disfruta el cortejo.",
@@ -2483,7 +2483,7 @@ export const tarotES: TarotTranslations = {
       "Las proposiciones románticas significativas son posibles ahora.",
       "El caballero del amor eterno se acerca portando la copa sagrada de la devoción. Un cortejo significativo está en el horizonte.",
       "Disfruta esta fase de romance y cortejo. No la apresures; las mejores historias de amor se construyen con paciencia.",
-      "Si alguien se esfuerza por conquistarte, reconoce ese gesto. Y si eres tú quien siente, atrévete a dar el primer paso."
+      "Si alguien se esfuerza por conquistarte, reconoce ese gesto. Y si eres tú quien siente algo, atrévete a dar el primer paso."
     ],
     careerContext: [
       "La creatividad y el encanto pueden abrir puertas profesionales.",
@@ -2508,7 +2508,7 @@ export const tarotES: TarotTranslations = {
     upright: [
       "La compasión y la intuición profunda son tus dones. Úsalos para sanar y nutrir.",
       "El amor incondicional fluye a través de ti. Eres fuente de consuelo para muchos.",
-      "La sanación emocional es tu llamado o tu experiencia actual. Abraza este don.",
+      "La sanación emocional es tu llamado o tu experiencia actual. Acoge este don.",
       "La Reina de Copas reina sobre el océano de las emociones con compasión infinita. Su cáliz desborda con el néctar de la intuición pura.",
       "Confía en tu intuición ahora mismo. Sabes cosas que no puedes explicar racionalmente, y esa sabiduría emocional es legítima.",
       "Tu capacidad de amar y sanar a otros es extraordinaria. Pero recuerda que tú también mereces recibir ese mismo amor."
@@ -2519,37 +2519,37 @@ export const tarotES: TarotTranslations = {
       "La sensibilidad extrema requiere protección. Aprende a proteger tu energía.",
       "Las aguas de la compasión desbordan cuando la reina olvida cuidar su propio cáliz. El amor sin límites puede convertirse en martirio.",
       "Dejar de cuidarte para cuidar a otros no es generosidad; es agotamiento. Poner límites no te hace egoísta.",
-      "Entiendo que quieres ayudar a todos, pero no puedes servir de una copa vacía. Llénatela primero."
+      "Entiendo que quieres ayudar a todos, pero no puedes dar de beber de una copa vacía. Llena primero la tuya."
     ],
     advice: [
       "Tu profundidad emocional es un tesoro. Compártela con sabiduría y límites saludables.",
       "La intuición es tu guía más confiable. Confía en lo que sientes.",
-      "El amor incondicional empieza por amarte a ti misma. De ahí fluye hacia otros.",
+      "El amor incondicional empieza por amarte a ti. De ahí fluye hacia otros.",
       "El cáliz de la reina contiene las aguas de la sabiduría emocional eterna. Bebe de tu propia fuente antes de ofrecer a otros.",
       "Eres emocionalmente inteligente, y eso es raro y valioso. Usa ese don también para ti, no solo para los demás.",
-      "El autocuidado no es egoísmo. Es la base desde la cual puedes verdaderamente ayudar y amar a otros."
+      "El autocuidado no es egoísmo. Es la base desde la que puedes ayudar y amar de verdad a otros."
     ],
     loveContext: [
       "El amor profundo y compasivo caracteriza tu experiencia romántica.",
       "La intuición sobre las relaciones es muy aguda ahora. Confía en ella.",
       "La sanación emocional en el amor puede ocurrir cuando abres el corazón.",
       "La reina del amor incondicional bendice tu camino romántico con la profundidad del océano emocional. El amor que das regresa multiplicado.",
-      "Tu pareja necesita saber que te importa, no solo sentirlo implícitamente. Exprésalo con palabras y acciones.",
-      "Tu capacidad de amar profundamente es un regalo para quien la recibe. Pero asegúrate de que sea correspondido con la misma calidad."
+      "Tu pareja necesita saber que te importa, no solo intuirlo. Exprésalo con palabras y acciones.",
+      "Tu capacidad de amar profundamente es un regalo para quien la recibe. Pero asegúrate de que te correspondan con la misma entrega."
     ],
     careerContext: [
-      "Las carreras de sanación, consejería o cuidado están favorecidas.",
+      "Las carreras de sanación, orientación o cuidado están favorecidas.",
       "La inteligencia emocional es un activo valioso en cualquier profesión.",
       "La compasión en el lugar de trabajo mejora el ambiente para todos.",
       "La reina de los cálices profesionales aporta inteligencia emocional y sanación al mundo laboral. Tu empatía es tu mayor activo.",
       "Tu habilidad para entender a las personas es una ventaja profesional enorme. No la subestimes ni la des por sentada.",
-      "Si trabajas en algo que involucra ayudar a otros, estás en tu elemento. Si no, busca formas de incorporar esa compasión en lo que haces."
+      "Si trabajas en algo que implica ayudar a otros, estás en tu elemento. Si no, busca formas de incorporar esa compasión en lo que haces."
     ],
     spiritualContext: [
       "La compasión es la esencia de la práctica espiritual elevada.",
       "La intuición espiritual está muy aguda. Los mensajes fluyen claramente.",
       "El amor incondicional divino puede experimentarse a través de ti.",
-      "La sacerdotisa de las aguas sagradas canaliza la compasión divina a través de su corazón abierto. Tu intuición espiritual es canal puro.",
+      "La sacerdotisa de las aguas sagradas canaliza la compasión divina a través de su corazón abierto. Tu intuición espiritual es un canal puro.",
       "Tu conexión espiritual fluye mejor cuando la abordas desde el sentimiento, no desde el intelecto. Deja que el corazón guíe.",
       "El amor incondicional que practicas es la forma más elevada de espiritualidad. Sigue cultivándolo con paciencia y gracia."
     ]
@@ -2562,14 +2562,14 @@ export const tarotES: TarotTranslations = {
       "La diplomacia emocional resuelve conflictos. Eres el mediador que trae paz.",
       "El equilibrio entre sentir y pensar te da poder. Ni frío ni descontrolado.",
       "El Rey de Copas gobierna las mareas emocionales con cetro de compasión y corona de sabiduría. El dominio del corazón es el más elevado de los reinos.",
-      "Puedes sentir intensamente y aun así tomar decisiones sabias. Esa combinación es tu superpoder. Úsalo.",
+      "Puedes sentir intensamente y aun así tomar decisiones sabias. Esa combinación es tu gran fortaleza. Úsala.",
       "Tu habilidad para mantener la calma cuando otros se desbordan es admirable. Esa estabilidad emocional es un regalo para ti y para quienes te rodean."
     ],
     reversed: [
-      "Las emociones reprimidas pueden causar problemas. Permite que fluyan saludablemente.",
+      "Las emociones reprimidas pueden causar problemas. Permite que fluyan de forma sana.",
       "El control excesivo de sentimientos puede volverse frialdad. Encuentra el equilibrio.",
       "La manipulación emocional de otros es un mal uso del poder. Actúa con integridad.",
-      "El rey emocional pierde su trono cuando la represión sustituye al dominio sano. Las aguas contenidas eventualmente rompen los diques.",
+      "El rey emocional pierde su trono cuando la represión sustituye al dominio sano. Las aguas contenidas tarde o temprano rompen los diques.",
       "Si estás controlando tanto tus emociones que ya no sientes nada, eso no es fortaleza. Es desconexión. Permítete sentir.",
       "Es comprensible querer mantener el control, pero las emociones reprimidas encuentran salida de formas poco saludables. Exprésalas."
     ],
@@ -2587,11 +2587,11 @@ export const tarotES: TarotTranslations = {
       "La compasión profunda caracteriza tu forma de amar.",
       "El rey del amor sabio ofrece un cáliz de devoción madura y equilibrada. El romance se eleva cuando ambos gobiernan sus emociones con gracia.",
       "El amor maduro no siempre es emocionante, pero es profundo y estable. Eso vale más que cualquier montaña rusa emocional.",
-      "Tu capacidad de ser emocionalmente presente para tu pareja, incluso en momentos difíciles, es la base de un amor duradero."
+      "Tu capacidad de estar emocionalmente presente para tu pareja, incluso en momentos difíciles, es la base de un amor duradero."
     ],
     careerContext: [
       "El liderazgo compasivo gana respeto y lealtad. Guía con el corazón.",
-      "La diplomacia emocional resuelve conflictos profesionales efectivamente.",
+      "La diplomacia emocional resuelve conflictos profesionales con eficacia.",
       "Las carreras que requieren inteligencia emocional son tu fuerte.",
       "El rey de los cálices profesionales lidera con empatía y firmeza. El liderazgo compasivo construye equipos leales y productivos.",
       "Los mejores líderes no son los que gritan más fuerte, sino los que escuchan mejor. Esa es tu ventaja competitiva.",
@@ -2612,7 +2612,7 @@ export const tarotES: TarotTranslations = {
     name: "As de Espadas",
     keywords: ["claridad", "verdad", "nuevo pensamiento", "justicia", "triunfo mental"],
     upright: [
-      "La claridad mental corta a través de la confusión. La verdad se revela con filo.",
+      "La claridad mental atraviesa la confusión. La verdad se revela con filo.",
       "Un nuevo pensamiento o idea poderosa emerge. Tu mente está afilada.",
       "El triunfo a través de la verdad y la justicia es posible. La razón prevalece.",
       "La espada primordial desciende del cielo de la conciencia pura, cortando los velos de la ilusión. La verdad se revela en toda su gloria.",
@@ -2621,11 +2621,11 @@ export const tarotES: TarotTranslations = {
     ],
     reversed: [
       "La confusión mental puede nublar el juicio. Busca claridad antes de actuar.",
-      "La verdad puede ser distorsionada o mal utilizada. Asegúrate de tu integridad.",
+      "La verdad puede ser distorsionada o mal utilizada. Actúa con integridad.",
       "El pensamiento puede estar bloqueado o ser destructivo. Examina tus creencias.",
       "La espada de la verdad se oscurece cuando la mente la empuña con intenciones turbias. La claridad requiere pureza de propósito.",
       "Si no puedes pensar con claridad, no es el momento de tomar decisiones importantes. Dale tiempo a tu mente para despejarse.",
-      "La confusión mental que sientes es temporal. Sé gentil contigo mientras buscas la claridad que necesitas."
+      "La confusión mental que sientes es temporal. Sé amable contigo mientras buscas la claridad que necesitas."
     ],
     advice: [
       "Usa el poder de tu mente con integridad. La claridad es un arma de doble filo.",
@@ -2638,8 +2638,8 @@ export const tarotES: TarotTranslations = {
     loveContext: [
       "La claridad sobre los sentimientos es posible ahora. La verdad en el amor prevalece.",
       "Las comunicaciones claras y honestas fortalecen la relación.",
-      "Un nuevo entendimiento sobre el amor puede emerger. Escucha la razón también.",
-      "La espada de la verdad amorosa corta a través de las ilusiones románticas para revelar el amor auténtico que permanece.",
+      "Un nuevo entendimiento sobre el amor puede emerger. Escucha también a la razón.",
+      "La espada de la verdad amorosa atraviesa las ilusiones románticas para revelar el amor auténtico que permanece.",
       "Di lo que sientes con claridad y respeto. Las conversaciones honestas, aunque difíciles, fortalecen cualquier relación.",
       "A veces necesitas pensar con la cabeza en asuntos del corazón. No son enemigos; juntos toman mejores decisiones."
     ],
@@ -2665,10 +2665,10 @@ export const tarotES: TarotTranslations = {
     keywords: ["indecisión", "equilibrio", "punto muerto", "opciones", "paz tensa"],
     upright: [
       "La indecisión o el punto muerto requieren paciencia. No te apresures.",
-      "El equilibrio entre opciones opuestas necesita ser encontrado. Sopesa cuidadosamente.",
+      "Necesitas encontrar el equilibrio entre opciones opuestas. Sopésalas con cuidado.",
       "Una paz tensa o tregua puede ser necesaria mientras se busca claridad.",
       "Dos espadas cruzadas en equilibrio perfecto ante los ojos vendados del destino. La decisión espera entre las mareas del pensamiento.",
-      "Estás entre dos opciones y ninguna parece claramente mejor. Está bien tomarte tiempo; no toda decisión necesita ser instantánea.",
+      "Estás entre dos opciones y ninguna parece claramente mejor. Está bien tomarte tiempo; no todas las decisiones tienen que ser inmediatas.",
       "Entiendo la frustración de no saber qué elegir. A veces la mejor decisión es esperar hasta que tengas más información."
     ],
     reversed: [
@@ -2680,15 +2680,15 @@ export const tarotES: TarotTranslations = {
       "Si has estado evitando una decisión difícil, tu paz mental te agradecerá que la enfrentes de una vez. El alivio viene después."
     ],
     advice: [
-      "A veces la indecisión es sabiduría disfrazada. Pero no la prolongues infinitamente.",
-      "Busca la información que te falta antes de decidir. La paciencia ahora paga después.",
-      "El equilibrio no siempre significa no elegir. A veces significa elegir ambos o ninguno.",
+      "A veces la indecisión es sabiduría disfrazada. Pero no la prolongues indefinidamente.",
+      "Busca la información que te falta antes de decidir. La paciencia de ahora dará sus frutos después.",
+      "El equilibrio no siempre significa no elegir. A veces significa elegir ambas opciones o ninguna.",
       "Las dos espadas del dilema se resuelven cuando el corazón y la mente se alinean. Busca la síntesis, no la victoria de uno sobre otro.",
       "Si puedes, habla con alguien de confianza sobre tu dilema. A veces una perspectiva externa aclara lo que no puedes ver solo.",
       "No te castigues por la indecisión. Es señal de que te importa el resultado. Solo asegúrate de que la reflexión no se convierta en evasión."
     ],
     loveContext: [
-      "La indecisión romántica puede crear tensión. Eventualmente deberás elegir.",
+      "La indecisión romántica puede crear tensión. Tarde o temprano tendrás que elegir.",
       "La paz tensa en la relación no es sostenible. Enfrenta los problemas.",
       "Sopesa las opciones amorosas con cuidado, pero no indefinidamente.",
       "Las espadas del corazón dividido pesan igualmente en la balanza del amor. Solo tu verdad interior puede romper el equilibrio.",
@@ -2709,7 +2709,7 @@ export const tarotES: TarotTranslations = {
       "La indecisión puede ser una invitación a profundizar en la reflexión.",
       "Las dos espadas del discernimiento espiritual se equilibran en el altar de la contemplación. La respuesta emerge del silencio interior.",
       "Si tu mente está demasiado agitada para meditar, prueba simplemente caminar en silencio. La claridad espiritual llega de formas inesperadas.",
-      "La incertidumbre espiritual no es falta de fe; es parte del camino. Abráza la duda como maestra y sigue buscando."
+      "La incertidumbre espiritual no es falta de fe; es parte del camino. Acoge la duda como maestra y sigue buscando."
     ]
   },
   52: {
@@ -2740,11 +2740,11 @@ export const tarotES: TarotTranslations = {
       "Está bien no estar bien. Permítete el duelo y busca a quienes te apoyan."
     ],
     loveContext: [
-      "El desamor puede sentirse como el fin del mundo. Pero no lo es.",
+      "Un desengaño amoroso puede parecer el fin del mundo. Pero no lo es.",
       "La traición en el amor deja heridas profundas. La sanación es posible pero requiere tiempo.",
       "El dolor romántico actual es una etapa. El amor volverá de formas nuevas.",
       "El corazón roto es el corazón que ha amado con todo su ser. Honra ese coraje.",
-      "Si una relación te causa dolor constante, mereces evaluar si te está nutriendo realmente.",
+      "Si una relación te causa dolor constante, mereces plantearte si de verdad te hace bien.",
       "Tu corazón herido merece compasión, no juicio. Date tiempo para sanar antes de abrir nuevas puertas."
     ],
     careerContext: [
@@ -2753,7 +2753,7 @@ export const tarotES: TarotTranslations = {
       "La separación de un proyecto o equipo querido puede doler tanto como una pérdida personal.",
       "En el crisol del dolor profesional se templan las decisiones más transformadoras de tu carrera.",
       "Una decepción laboral puede ser la oportunidad de replantearte lo que realmente quieres profesionalmente.",
-      "Es válido sentir dolor por situaciones laborales. Reconócelo y busca apoyo si lo necesitas."
+      "Es normal sentir dolor por situaciones laborales. Reconócelo y busca apoyo si lo necesitas."
     ],
     spiritualContext: [
       "El sufrimiento puede ser un maestro espiritual si se aborda con consciencia.",
@@ -2780,8 +2780,8 @@ export const tarotES: TarotTranslations = {
       "La resistencia al retiro prolonga el agotamiento. Permítete parar.",
       "La actividad excesiva sin pausa lleva al agotamiento. Escucha tu cuerpo.",
       "El guerrero que rehúsa soltar la espada para descansar termina derrotado por su propio agotamiento interior.",
-      "Ignorar las señales de agotamiento solo empeora las cosas. Programa tiempo de descanso activamente.",
-      "Sé compasivo contigo mismo. No puedes dar lo mejor si estás funcionando vacío."
+      "Ignorar las señales de agotamiento solo empeora las cosas. Planifica tus momentos de descanso.",
+      "Sé compasivo contigo mismo. No puedes dar lo mejor de ti si funcionas con el depósito vacío."
     ],
     advice: [
       "El descanso no es pereza. Es sabiduría. Tu mente necesita recuperarse.",
@@ -2796,7 +2796,7 @@ export const tarotES: TarotTranslations = {
       "El descanso de la búsqueda romántica puede traer claridad sobre lo que realmente quieres.",
       "La meditación sobre tus patrones amorosos puede revelar caminos más saludables.",
       "En el retiro sagrado del corazón, los verdaderos deseos románticos se revelan sin el ruido del mundo.",
-      "Tomarte un tiempo de la búsqueda activa del amor puede ayudarte a reconectar contigo mismo.",
+      "Darte un respiro en la búsqueda del amor puede ayudarte a reconectar contigo mismo.",
       "No te presiones con plazos románticos. Tu corazón sabe cuándo estará listo."
     ],
     careerContext: [
@@ -2805,12 +2805,12 @@ export const tarotES: TarotTranslations = {
       "La contemplación antes de decisiones profesionales importantes mejora el resultado.",
       "En el templo del silencio profesional, las estrategias más brillantes se gestan sin prisa.",
       "Las vacaciones o un día libre no son un lujo sino una inversión en tu productividad futura.",
-      "Si sientes agotamiento laboral, escúchalo. Cuidar tu salud mental es profesional."
+      "Si sientes agotamiento laboral, escúchalo. Cuidar tu salud mental también es ser profesional."
     ],
     spiritualContext: [
       "La meditación profunda está favorecida. Retírate al silencio interior.",
       "El retiro espiritual puede proporcionar las respuestas que buscas.",
-      "El descanso contemplativo nutre el alma y clarifica la visión espiritual.",
+      "El descanso contemplativo nutre el alma y aclara la visión espiritual.",
       "En la cámara interior del templo, donde las cuatro espadas custodian el silencio, la iluminación espera.",
       "La práctica espiritual no siempre es activa. A veces es simplemente estar presente en el silencio.",
       "Permítete descansar en la paz interior. Tu alma se nutre en la quietud."
@@ -2821,18 +2821,18 @@ export const tarotES: TarotTranslations = {
     keywords: ["conflicto", "derrota", "victoria amarga", "tensión", "rendición"],
     upright: [
       "El conflicto puede traer una victoria amarga. ¿A qué precio has ganado?",
-      "Las tensiones y disputas pueden escalar. Considera si la batalla vale la pena.",
+      "Las tensiones y disputas pueden ir a más. Considera si la batalla vale la pena.",
       "La derrota o la victoria vacía son posibles. Elige tus batallas sabiamente.",
       "Las espadas del conflicto se alzan en el campo de batalla interior: ¿qué parte de ti lucha contra qué otra?",
       "Ganar una discusión no siempre significa ganar. Evalúa el costo real del conflicto.",
-      "Los conflictos duelen para todos los involucrados. Busca soluciones donde nadie tenga que perder todo."
+      "Los conflictos duelen para todos los involucrados. Busca soluciones en las que nadie tenga que perderlo todo."
     ],
     reversed: [
       "La reconciliación después del conflicto es posible. Extiende la rama de olivo.",
       "La rendición puede ser más sabia que seguir luchando. Suelta la espada.",
       "El reconocimiento de errores en el conflicto abre puertas a la paz.",
       "Las espadas caídas fertilizan la tierra de la reconciliación: del campo de batalla nace el jardín de la paz.",
-      "Es momento de dejar ir el orgullo y buscar la resolución. El conflicto ya ha durado demasiado.",
+      "Es momento de dejar a un lado el orgullo y buscar una solución. El conflicto ya ha durado demasiado.",
       "Perdonar no significa olvidar, sino liberarte del peso del resentimiento. Date esa libertad."
     ],
     advice: [
@@ -2840,12 +2840,12 @@ export const tarotES: TarotTranslations = {
       "A veces la mayor sabiduría es retirarse del campo de batalla.",
       "Examina si tus conflictos son por principios o por ego.",
       "El guerrero sabio conoce la diferencia entre las batallas del destino y las trampas del orgullo herido.",
-      "Antes de entrar en un conflicto, pregúntate: ¿importará esto en un año? Si no, déjalo ir.",
+      "Antes de entrar en un conflicto, pregúntate: ¿importará esto dentro de un año? Si no, déjalo pasar.",
       "No tienes que demostrar que tienes razón en cada situación. A veces la paz vale más."
     ],
     loveContext: [
-      "Los conflictos en la pareja pueden escalar sin control. Busca la paz.",
-      "Ganar una discusión a costa de la relación no es victoria. Elige sabiamente.",
+      "Los conflictos en la pareja pueden descontrolarse. Busca la paz.",
+      "Ganar una discusión a costa de la relación no es ninguna victoria. Elige sabiamente.",
       "La reconciliación después del conflicto es posible con humildad de ambos.",
       "En la arena del amor, las espadas del orgullo hieren más que las del enemigo exterior.",
       "Las peleas constantes erosionan el amor. Busca patrones de comunicación más sanos.",
@@ -2856,7 +2856,7 @@ export const tarotES: TarotTranslations = {
       "Las victorias a costa de colegas pueden volverse en contra. Actúa con integridad.",
       "Elige las batallas profesionales que realmente importan.",
       "En el tablero profesional, las espadas del conflicto cortan lazos que podrían haber sido puentes.",
-      "La política de oficina puede ser tóxica. Mantén tu integridad y elige tus batallas.",
+      "Las intrigas de oficina pueden ser tóxicas. Mantén tu integridad y elige tus batallas.",
       "Los desacuerdos profesionales no tienen que ser personales. Enfócate en soluciones."
     ],
     spiritualContext: [
@@ -2876,11 +2876,11 @@ export const tarotES: TarotTranslations = {
       "Dejar atrás tiempos difíciles es necesario y posible. El viaje ha comenzado.",
       "La sanación ocurre mientras avanzas. No mires tanto hacia atrás.",
       "La barca atraviesa las aguas oscuras hacia la orilla luminosa: el viaje del alma entre mundos ha comenzado.",
-      "Estás dejando atrás una etapa difícil. Puede no sentirse cómodo, pero es progreso real.",
+      "Estás dejando atrás una etapa difícil. Quizá no resulte cómodo, pero es un progreso real.",
       "Cada paso que das te aleja del dolor. Confía en que el camino te lleva a un lugar mejor."
     ],
     reversed: [
-      "La transición puede estar estancada o ser resistida. Examina qué te detiene.",
+      "La transición puede estar estancada o encontrar resistencia. Examina qué te detiene.",
       "El regreso a aguas turbulentas es posible si no se completa el viaje.",
       "Los problemas sin resolver pueden seguirte. Enfréntalos para liberarte.",
       "La barca gira en las corrientes del pasado: el viajero debe soltar el ancla del ayer para alcanzar la nueva orilla.",
@@ -2890,7 +2890,7 @@ export const tarotES: TarotTranslations = {
     advice: [
       "El viaje hacia la paz puede ser lento pero es constante. Mantén el rumbo.",
       "Dejar atrás lo doloroso requiere valentía y paciencia. Vas por buen camino.",
-      "La transición es un proceso. Sé gentil contigo mientras atraviesas.",
+      "La transición es un proceso. Sé amable contigo mientras la atraviesas.",
       "Las aguas del cambio llevan la barca del destino: confía en la corriente sagrada que te guía.",
       "No necesitas tener todo resuelto para avanzar. A veces avanzar es lo que trae la resolución.",
       "Sé paciente contigo durante esta transición. Estás haciendo algo valiente al dejar atrás lo conocido."
@@ -2901,23 +2901,23 @@ export const tarotES: TarotTranslations = {
       "El viaje hacia el amor sano puede requerir dejar atrás lo que no funcionó.",
       "La barca del corazón navega hacia puertos de amor más serenos y verdaderos.",
       "Salir de una relación tóxica o de patrones dañinos es un acto de amor propio.",
-      "La transición emocional toma tiempo. No te apresures a entrar en algo nuevo hasta estar listo."
+      "La transición emocional lleva tiempo. No te apresures a entrar en algo nuevo hasta estar listo."
     ],
     careerContext: [
       "La transición profesional hacia mejores condiciones está en proceso.",
       "Dejar un trabajo o situación difícil puede ser lo correcto. Avanza.",
       "El viaje hacia una carrera más satisfactoria puede requerir cambios.",
       "Las aguas profesionales cambian de curso: la nueva dirección promete horizontes más prósperos.",
-      "Un cambio de trabajo o de enfoque puede sentirse incómodo pero necesario para tu crecimiento.",
+      "Un cambio de trabajo o de enfoque puede resultar incómodo, pero es necesario para tu crecimiento.",
       "Confía en tu decisión de buscar algo mejor profesionalmente. Mereces un entorno que te valore."
     ],
     spiritualContext: [
       "El viaje espiritual atraviesa aguas turbulentas hacia la paz.",
-      "La transición espiritual puede sentirse lenta pero es real. Confía.",
+      "La transición espiritual puede parecer lenta, pero es real. Confía.",
       "Dejar atrás creencias limitantes libera el espíritu para crecer.",
       "La barca sagrada cruza el río entre los mundos: cada ola es una lección, cada brisa un mensaje del espíritu.",
-      "El crecimiento espiritual a menudo requiere dejar atrás lo que ya no sirve. Es un proceso natural.",
-      "Estás en un viaje espiritual importante. Sé gentil contigo mientras navegas estas aguas de cambio."
+      "El crecimiento espiritual a menudo requiere dejar atrás lo que ya no te sirve. Es un proceso natural.",
+      "Estás en un viaje espiritual importante. Sé amable contigo mientras atraviesas estas aguas de cambio."
     ]
   },
   56: {
@@ -2933,7 +2933,7 @@ export const tarotES: TarotTranslations = {
     ],
     reversed: [
       "Los engaños pueden ser descubiertos. La verdad sale a la luz.",
-      "La conciencia sobre tácticas deshonestas propias o ajenas emerge.",
+      "Tomas conciencia de tácticas deshonestas, propias o ajenas.",
       "La reconciliación con la honestidad trae alivio. Abandona las estrategias turbias.",
       "Las sombras del engaño se disipan ante la luz de la verdad revelada: el velo cae del rostro del impostor.",
       "Es momento de ser transparente. Los secretos y las medias verdades están perdiendo su poder.",
@@ -2950,17 +2950,17 @@ export const tarotES: TarotTranslations = {
     loveContext: [
       "El engaño o los secretos pueden estar afectando la relación. Busca la verdad.",
       "La independencia excesiva puede crear distancia. Encuentra el equilibrio.",
-      "Las estrategias manipulativas en el amor nunca funcionan a largo plazo.",
+      "Las estrategias manipuladoras en el amor nunca funcionan a largo plazo.",
       "En el jardín del amor, las espadas ocultas del secreto envenenan las raíces más profundas.",
       "Los secretos en una relación crean distancia emocional. La honestidad fortalece los vínculos.",
       "Si algo te incomoda en la relación, hablarlo es más sano que guardarlo. Mereces transparencia."
     ],
     careerContext: [
       "La astucia profesional puede ser necesaria pero mantén la ética.",
-      "Los engaños en el trabajo eventualmente se descubren. Actúa con integridad.",
-      "La estrategia inteligente, no manipulativa, lleva al éxito sostenible.",
+      "Los engaños en el trabajo tarde o temprano se descubren. Actúa con integridad.",
+      "La estrategia inteligente, no manipuladora, lleva al éxito sostenible.",
       "En el tablero profesional, el jugador astuto mueve sus piezas con inteligencia pero sin traicionar las reglas sagradas.",
-      "La política de oficina existe, pero tu reputación a largo plazo vale más que cualquier ventaja a corto plazo.",
+      "Las intrigas de oficina existen, pero tu reputación a largo plazo vale más que cualquier ventaja a corto plazo.",
       "Trabaja de forma inteligente y estratégica, pero siempre con valores que te permitan dormir tranquilo."
     ],
     spiritualContext: [
@@ -2980,7 +2980,7 @@ export const tarotES: TarotTranslations = {
       "La sensación de impotencia puede ser una ilusión. Tienes más poder del que crees.",
       "La confusión y la autocensura limitan tus opciones. Libera tu mente.",
       "Ocho espadas forman la jaula que la mente construye alrededor del alma: las llaves están en las manos vendadas.",
-      "Te sientes atrapado, pero muchas de estas limitaciones son percibidas, no reales. Cuestiona tus supuestos.",
+      "Te sientes atrapado, pero muchas de estas limitaciones están en tu percepción, no en la realidad. Cuestiona lo que das por hecho.",
       "Es comprensible sentirse paralizado. Pero recuerda: tienes más opciones de las que puedes ver ahora."
     ],
     reversed: [
@@ -3001,14 +3001,14 @@ export const tarotES: TarotTranslations = {
     ],
     loveContext: [
       "Las restricciones en el amor pueden ser más mentales que reales. Libérate.",
-      "La sensación de estar atrapado en la relación puede requerir examen interno.",
+      "La sensación de estar atrapado en la relación te pide mirar hacia dentro.",
       "Las creencias limitantes sobre el amor afectan tu experiencia. Cuestiónalas.",
       "El corazón atado por las espadas del miedo puede liberarse cuando reconoce que las cadenas son de humo.",
       "Tus creencias sobre lo que mereces en el amor pueden estar limitándote. Cuestiona esos patrones.",
       "Mereces amor libre y auténtico. No dejes que miedos pasados dicten tu futuro romántico."
     ],
     careerContext: [
-      "Te sientes atrapado profesionalmente pero puede ser percepción. Explora opciones.",
+      "Te sientes atrapado profesionalmente, pero puede que sea solo una percepción. Explora opciones.",
       "Las limitaciones autoimpuestas pueden estar frenando tu carrera.",
       "La claridad sobre tus verdaderas opciones profesionales trae libertad.",
       "En la torre de marfil profesional, las ocho espadas del miedo al cambio mantienen prisionero al talento.",
@@ -3041,7 +3041,7 @@ export const tarotES: TarotTranslations = {
       "La luz al final del túnel se hace visible. Mantén la fe.",
       "Las nueve espadas se retiran de la noche del alma: el amanecer interior comienza a disipar las sombras del miedo.",
       "Estás saliendo del ciclo de preocupación. Las cosas empiezan a verse más claras y manejables.",
-      "Reconoce el progreso que has hecho. Estás más fuerte de lo que crees después de este período difícil."
+      "Reconoce el progreso que has hecho. Eres más fuerte de lo que crees tras este período difícil."
     ],
     advice: [
       "La mente puede crear sufrimiento que no corresponde a la realidad. Verifica tus temores.",
@@ -3049,15 +3049,15 @@ export const tarotES: TarotTranslations = {
       "Las preocupaciones de las 3 de la mañana rara vez reflejan la verdad completa.",
       "En la noche más oscura del alma, recuerda: las espadas del miedo son sombras proyectadas por la luz que llevas dentro.",
       "Escribe tus preocupaciones. Muchas veces al verlas en papel pierden su poder intimidante.",
-      "No tienes que enfrentar la ansiedad solo. Hablar con alguien de confianza puede hacer una gran diferencia."
+      "No tienes que enfrentar la ansiedad solo. Hablar con alguien de confianza puede marcar una gran diferencia."
     ],
     loveContext: [
-      "Las preocupaciones sobre la relación pueden estar exageradas. Habla y verifica.",
+      "Las preocupaciones sobre la relación pueden estar exageradas. Habla y compruébalo.",
       "La ansiedad romántica puede necesitar atención. No la enfrentes solo.",
       "Los miedos sobre el amor pueden no ser tan reales como parecen.",
       "Las nueve espadas del miedo romántico tejen pesadillas que el amanecer del diálogo puede disipar.",
       "Si la ansiedad sobre tu relación te quita el sueño, es momento de tener una conversación honesta.",
-      "Tus miedos sobre el amor son válidos pero no tienen que definir tu realidad. Habla de ellos."
+      "Tus miedos sobre el amor son comprensibles, pero no tienen que definir tu realidad. Habla de ellos."
     ],
     careerContext: [
       "La ansiedad profesional puede estar distorsionando la realidad. Busca perspectiva.",
@@ -3065,7 +3065,7 @@ export const tarotES: TarotTranslations = {
       "El estrés laboral excesivo necesita atención antes de que afecte la salud.",
       "En la noche profesional, las nueve espadas del fracaso imaginado pesan más que cualquier derrota real.",
       "El estrés laboral nocturno merece atención. Considera técnicas de gestión del estrés o apoyo profesional.",
-      "Tu valor no se define por un proyecto o una evaluación. Cuida tu salud mental laboral."
+      "Tu valor no se define por un proyecto o una evaluación. Cuida tu salud mental en el trabajo."
     ],
     spiritualContext: [
       "La noche oscura del alma puede preceder al amanecer espiritual.",
@@ -3093,7 +3093,7 @@ export const tarotES: TarotTranslations = {
       "El renacimiento después del final está en proceso. Ten paciencia.",
       "Las diez espadas se retiran lentamente: de la tierra empapada de dolor brotan los primeros tallos del renacimiento.",
       "Lo peor ya pasó. Ahora es momento de reconstruir, paso a paso, sin prisa.",
-      "Has sobrevivido lo más difícil. Date crédito por tu resiliencia y mira hacia adelante con esperanza."
+      "Has superado lo más difícil. Reconoce tu resiliencia y mira hacia adelante con esperanza."
     ],
     advice: [
       "El final dramático es también un comienzo. Cada muerte trae renacimiento.",
@@ -3104,19 +3104,19 @@ export const tarotES: TarotTranslations = {
       "Permítete el duelo por lo que terminó, pero no te quedes ahí. La vida tiene mucho más reservado para ti."
     ],
     loveContext: [
-      "El final de una relación o etapa puede sentirse devastador. Pero sobrevivirás.",
+      "El final de una relación o etapa puede resultar devastador. Pero sobrevivirás.",
       "La traición profunda en el amor duele inmensamente. El tiempo sanará.",
       "El renacimiento romántico viene después del final total. No pierdas la esperanza.",
       "En el campo de las diez espadas románticas, el corazón roto germina las semillas del amor más auténtico.",
-      "Este final doloroso en el amor abre espacio para algo genuinamente mejor. Dale tiempo.",
+      "Este final doloroso en el amor abre espacio para algo realmente mejor. Dale tiempo.",
       "Tu corazón es más fuerte de lo que crees. Has sobrevivido esto y podrás amar de nuevo."
     ],
     careerContext: [
-      "El final de una carrera o trabajo puede sentirse catastrófico. Es un nuevo comienzo.",
+      "El final de una carrera o un trabajo puede parecer catastrófico. Es un nuevo comienzo.",
       "La pérdida profesional total puede ser la puerta a algo completamente nuevo.",
       "Desde el punto más bajo profesional, cada paso es hacia arriba.",
       "Las diez espadas profesionales señalan el fin de una era: del colapso surge la arquitectura del nuevo destino laboral.",
-      "Un despido o fracaso profesional puede sentirse terminal, pero muchas personas encuentran su mejor camino después.",
+      "Un despido o un fracaso profesional puede parecer definitivo, pero muchas personas encuentran su mejor camino después.",
       "Está bien sentirse devastado por una pérdida profesional. Pero recuerda: tu talento y valor van contigo."
     ],
     spiritualContext: [
@@ -3134,7 +3134,7 @@ export const tarotES: TarotTranslations = {
     upright: [
       "La curiosidad mental está despierta. Nuevas ideas y perspectivas emergen.",
       "La vigilancia y la atención a los detalles son importantes ahora.",
-      "Los mensajes o noticias pueden llegar. Mantente receptivo y alerta.",
+      "Pueden llegar mensajes o noticias. Mantente receptivo y alerta.",
       "El joven mensajero de las espadas porta verdades que cortan como el viento fresco del amanecer intelectual.",
       "Tu mente está especialmente receptiva ahora. Es buen momento para aprender algo nuevo.",
       "Mantente abierto a nueva información que puede cambiar tu perspectiva sobre una situación."
@@ -3156,12 +3156,12 @@ export const tarotES: TarotTranslations = {
       "Tu entusiasmo por aprender es maravilloso. No dejes que nadie lo apague."
     ],
     loveContext: [
-      "Nuevas perspectivas sobre el amor pueden emerger. Mantente abierto.",
+      "Pueden surgir nuevas perspectivas sobre el amor. Mantente abierto.",
       "Las comunicaciones románticas pueden traer información importante.",
       "La curiosidad sobre el otro profundiza la conexión. Haz preguntas.",
       "El mensajero del amor trae palabras frescas que iluminan rincones desconocidos del corazón.",
       "Una conversación honesta puede revelar aspectos de tu pareja o de ti mismo que no conocías.",
-      "Acércate al amor con curiosidad genuina. Preguntar y escuchar fortalece cualquier relación."
+      "Acércate al amor con curiosidad sincera. Preguntar y escuchar fortalece cualquier relación."
     ],
     careerContext: [
       "Las nuevas ideas profesionales merecen exploración. Sé curioso.",
@@ -3193,10 +3193,10 @@ export const tarotES: TarotTranslations = {
     ],
     reversed: [
       "La prisa excesiva puede causar errores. Modera la velocidad.",
-      "La comunicación agresiva puede alienar a otros. Suaviza tu enfoque.",
+      "La comunicación agresiva puede alejar a los demás. Suaviza tu enfoque.",
       "La impaciencia puede destruir lo que la paciencia construiría. Respira.",
       "El caballero sin freno choca contra los muros de su propia impaciencia: la espada sin dirección hiere al portador.",
-      "Actuar demasiado rápido puede salir mal. Toma un momento para planificar antes de lanzarte.",
+      "Actuar demasiado rápido puede salir mal. Tómate un momento para planificar antes de lanzarte.",
       "Tu pasión es valiosa, pero moderarla con paciencia multiplicará tus resultados."
     ],
     advice: [
@@ -3204,7 +3204,7 @@ export const tarotES: TarotTranslations = {
       "La determinación es valiosa pero no a costa del discernimiento.",
       "La comunicación directa es eficiente pero debe templarse con tacto.",
       "La espada del caballero es certera cuando el corazón y la mente cabalgan en la misma dirección.",
-      "Combina tu energía de acción con planificación estratégica para máximo impacto.",
+      "Combina tu energía de acción con planificación estratégica para lograr el máximo impacto.",
       "Tu impulso de actuar es bueno. Solo asegúrate de que estás corriendo en la dirección correcta."
     ],
     loveContext: [
@@ -3216,11 +3216,11 @@ export const tarotES: TarotTranslations = {
       "Tu intensidad emocional es un regalo, pero asegúrate de que el otro pueda recibirla al ritmo adecuado."
     ],
     careerContext: [
-      "La acción rápida profesional puede traer resultados. Pero evita errores por prisa.",
+      "Actuar con rapidez en el trabajo puede dar resultados. Pero evita errores por las prisas.",
       "La ambición te impulsa hacia adelante. Asegúrate de que la dirección es correcta.",
       "La comunicación clara y directa acelera el progreso profesional.",
       "El caballero profesional galopa hacia la meta: su ambición es el viento y su mente la espada que abre caminos.",
-      "Tienes la energía para impulsar un proyecto adelante. Hazlo, pero mantén la calidad.",
+      "Tienes la energía para sacar adelante un proyecto. Hazlo, pero mantén la calidad.",
       "Tu determinación profesional inspira a otros. Úsala para liderar con el ejemplo."
     ],
     spiritualContext: [
@@ -3236,12 +3236,12 @@ export const tarotES: TarotTranslations = {
     name: "Reina de Espadas",
     keywords: ["claridad", "independencia", "percepción aguda", "honestidad", "experiencia"],
     upright: [
-      "La claridad mental y la percepción aguda son tus fortalezas. Ve a través de las ilusiones.",
+      "La claridad mental y la percepción aguda son tus fortalezas. Mira más allá de las ilusiones.",
       "La independencia de pensamiento y la honestidad directa te definen.",
       "La experiencia ha afilado tu mente. Usa esta sabiduría con compasión.",
       "La reina alza su espada de cristal: desde su trono de experiencia, su mirada penetra los velos de la ilusión.",
       "Tu capacidad para ver la verdad es excepcional ahora. Confía en tu juicio pero mantén la compasión.",
-      "Has ganado esta claridad a través de la experiencia. Honra tu sabiduría y compártela con generosidad."
+      "Has ganado esta claridad con la experiencia. Honra tu sabiduría y compártela con generosidad."
     ],
     reversed: [
       "La frialdad emocional puede estar afectando tus relaciones. Encuentra el equilibrio.",
@@ -3253,30 +3253,30 @@ export const tarotES: TarotTranslations = {
     ],
     advice: [
       "La claridad mental es un don. Úsala con compasión, no como arma.",
-      "La honestidad directa es valiosa pero puede templarse con gentileza.",
+      "La honestidad directa es valiosa pero puede templarse con delicadeza.",
       "La independencia de pensamiento no significa aislamiento emocional.",
-      "La espada de la reina corta con precisión: pero la verdadera sabiduría sabe cuándo envai­nar y cuándo desenvainar.",
+      "La espada de la reina corta con precisión: pero la verdadera sabiduría sabe cuándo envainar y cuándo desenvainar.",
       "Di la verdad, pero envuélvela en amabilidad. La honestidad brutal puede ser solo brutalidad.",
       "Tu independencia es una fortaleza. Pero no te cierres a la vulnerabilidad; ahí también hay poder."
     ],
     loveContext: [
-      "La claridad sobre lo que quieres en el amor es alta. Comunícalo honestamente.",
+      "Ahora tienes claro lo que quieres en el amor. Comunícalo con honestidad.",
       "La independencia dentro de la relación fortalece a ambos.",
       "El dolor pasado no debe cerrar tu corazón al amor futuro.",
-      "La reina del amor claro ve a través de las máscaras románticas: su corazón sabio elige con los ojos abiertos.",
+      "La reina del amor claro ve más allá de las máscaras románticas: su corazón sabio elige con los ojos abiertos.",
       "Sabes lo que quieres y lo que no en una relación. Esa claridad es un regalo para ti y tu pareja.",
       "No tienes que protegerte tanto. Dejar entrar al amor no significa perder tu independencia."
     ],
     careerContext: [
       "La percepción aguda te da ventaja profesional. Ve lo que otros no ven.",
       "La comunicación clara y honesta gana respeto en el trabajo.",
-      "La experiencia profesional te hace valiosa. Comparte tu sabiduría.",
+      "Tu experiencia profesional es valiosa. Comparte tu sabiduría.",
       "La reina profesional domina su campo con la espada del conocimiento: su experiencia es corona y escudo.",
       "Tu capacidad analítica es un activo profesional enorme. Úsala para resolver problemas complejos.",
       "Compartir tu experiencia con colegas más jóvenes te enriquece a ti tanto como a ellos."
     ],
     spiritualContext: [
-      "El discernimiento espiritual agudo corta a través de las ilusiones.",
+      "El discernimiento espiritual agudo atraviesa las ilusiones.",
       "La verdad espiritual puede ser dura pero libera. Enfréntala.",
       "La claridad mental es herramienta espiritual cuando se usa con amor.",
       "La reina espiritual sostiene la espada del discernimiento sagrado: su claridad ilumina los rincones más oscuros del alma.",
@@ -3292,7 +3292,7 @@ export const tarotES: TarotTranslations = {
       "La verdad y la disciplina mental te guían. Tu mente es tu mayor activo.",
       "El liderazgo claro basado en la razón y la ética produce resultados.",
       "El rey alza la espada de la verdad absoluta: desde su trono de razón, imparte justicia con la precisión del rayo.",
-      "Tu capacidad de pensamiento claro y liderazgo te posiciona para tomar decisiones importantes.",
+      "Tu capacidad de pensamiento claro y liderazgo te sitúa en buena posición para tomar decisiones importantes.",
       "Lidera con integridad y claridad. Las personas confían en quienes dicen la verdad con respeto."
     ],
     reversed: [
@@ -3305,15 +3305,15 @@ export const tarotES: TarotTranslations = {
     ],
     advice: [
       "Lidera con la mente clara pero no olvides el corazón.",
-      "El juicio justo requiere escuchar todas las partes. Sé imparcial.",
+      "El juicio justo requiere escuchar a todas las partes. Sé imparcial.",
       "Tu poder mental es significativo. Úsalo para el bien de todos.",
       "La espada del rey justo equilibra verdad y compasión: el filo más noble es el que corta sin herir innecesariamente.",
       "Las mejores decisiones combinan análisis racional con inteligencia emocional.",
-      "Tu opinión tiene peso. Úsalo con responsabilidad y consideración por los demás."
+      "Tu opinión tiene peso. Úsala con responsabilidad y consideración por los demás."
     ],
     loveContext: [
-      "La claridad mental sobre el amor es alta. Las decisiones pueden tomarse.",
-      "El amor necesita corazón además de cabeza. No analices todo.",
+      "Ves el amor con claridad mental. Es buen momento para tomar decisiones.",
+      "El amor necesita corazón además de cabeza. No lo analices todo.",
       "La justicia en el amor significa equidad y respeto mutuo.",
       "El rey del amor claro gobierna su corazón con la espada de la verdad y el cetro de la compasión unidos.",
       "Tu pareja necesita sentirse amada, no solo comprendida intelectualmente. Muestra más corazón.",
@@ -3322,9 +3322,9 @@ export const tarotES: TarotTranslations = {
     careerContext: [
       "El liderazgo intelectual te destaca profesionalmente.",
       "Las decisiones justas y claras ganan respeto en el trabajo.",
-      "La disciplina mental produce resultados profesionales consistentes.",
+      "La disciplina mental produce resultados profesionales constantes.",
       "El rey profesional gobierna su dominio con la espada de la estrategia y la corona de la ética impecable.",
-      "Tu capacidad de tomar decisiones claras y justas te convierte en un líder natural. Abraza ese rol.",
+      "Tu capacidad de tomar decisiones claras y justas te convierte en un líder natural. Asume ese papel.",
       "La excelencia profesional sostenida requiere disciplina mental y ética. Cultiva ambas."
     ],
     spiritualContext: [
@@ -3333,7 +3333,7 @@ export const tarotES: TarotTranslations = {
       "La disciplina mental es práctica espiritual que fortalece la consciencia.",
       "El rey espiritual sostiene la espada del discernimiento supremo: su trono es la consciencia misma, eterna e inmutable.",
       "La maestría espiritual combina la disciplina mental con la apertura del corazón.",
-      "Tu autoridad espiritual viene de la práctica consistente y la honestidad interior, no de títulos o libros."
+      "Tu autoridad espiritual viene de la práctica constante y la honestidad interior, no de títulos o libros."
     ]
   },
 
@@ -3355,7 +3355,7 @@ export const tarotES: TarotTranslations = {
       "Los comienzos materiales pueden retrasarse. Mantén la paciencia y la fe.",
       "La moneda gira en el vacío sin encontrar tierra fértil: el oro del destino espera manos dispuestas a sembrarlo.",
       "Puede que estés dejando pasar oportunidades por miedo o indecisión. Abre los ojos.",
-      "Si las cosas materiales no fluyen, no te culpes. A veces el timing simplemente necesita ajustarse."
+      "Si las cosas materiales no fluyen, no te culpes. A veces simplemente no es el momento."
     ],
     advice: [
       "Reconoce las oportunidades materiales cuando se presenten. Son reales.",
@@ -3367,7 +3367,7 @@ export const tarotES: TarotTranslations = {
     ],
     loveContext: [
       "El amor puede manifestarse de formas tangibles. Las acciones hablan.",
-      "La estabilidad material puede beneficiar la relación. Construyan juntos.",
+      "La estabilidad material puede beneficiar la relación. Construir algo en común refuerza el vínculo.",
       "Las expresiones físicas del amor fortalecen el vínculo. Muestra tu cariño.",
       "La moneda del amor toma forma en el mundo tangible: cada gesto concreto es una semilla de devoción plantada.",
       "El amor se demuestra con acciones, no solo palabras. Busca formas tangibles de mostrar tu cariño.",
@@ -3394,7 +3394,7 @@ export const tarotES: TarotTranslations = {
     name: "Dos de Oros",
     keywords: ["equilibrio", "adaptabilidad", "malabarismo", "flexibilidad", "gestión"],
     upright: [
-      "El equilibrio entre múltiples responsabilidades es posible. Adapta y fluye.",
+      "El equilibrio entre múltiples responsabilidades es posible. Adáptate y fluye.",
       "El malabarismo de la vida requiere flexibilidad. Estás manejándolo bien.",
       "La gestión de recursos y tiempo necesita atención pero es manejable.",
       "Dos monedas danzan en el infinito: el equilibrista cósmico te enseña que la armonía nace del movimiento, no de la quietud.",
@@ -3407,19 +3407,19 @@ export const tarotES: TarotTranslations = {
       "La inflexibilidad ante el cambio crea problemas. Adapta tu enfoque.",
       "Las monedas caen del aire cuando el equilibrista olvida que la danza requiere soltar para sostener.",
       "No puedes hacerlo todo. Es momento de elegir qué es realmente importante y soltar lo demás.",
-      "Si te sientes abrumado, está bien pedir ayuda o simplificar. No tienes que cargar todo solo."
+      "Si te sientes abrumado, está bien pedir ayuda o simplificar. No tienes que cargar con todo tú solo."
     ],
     advice: [
       "La vida es un acto de equilibrio constante. Acepta el flujo.",
       "La flexibilidad es más valiosa que la rigidez en tiempos de cambio.",
-      "No puedes hacer todo perfectamente. Acepta y prioriza.",
+      "No puedes hacerlo todo a la perfección. Acéptalo y prioriza.",
       "La danza de las dos monedas enseña: el equilibrio no es estático sino un arte vivo que se practica cada día.",
       "Haz una lista de prioridades y enfócate en las dos o tres más importantes. Lo demás puede esperar.",
-      "Sé amable contigo cuando sientas que no alcanzas. Estás haciendo lo mejor que puedes."
+      "Sé amable contigo cuando sientas que no llegas a todo. Estás haciendo lo mejor que puedes."
     ],
     loveContext: [
       "El equilibrio entre el amor y otras responsabilidades necesita atención.",
-      "La flexibilidad en la relación ayuda a navegar los cambios.",
+      "La flexibilidad en la relación ayuda a afrontar los cambios.",
       "Manejar múltiples aspectos de la vida amorosa requiere adaptabilidad.",
       "Las dos monedas del corazón piden equilibrio: entre dar y recibir, entre libertad y compromiso.",
       "Tu relación necesita tiempo y atención. No dejes que otras responsabilidades la desplacen.",
@@ -3446,12 +3446,12 @@ export const tarotES: TarotTranslations = {
     name: "Tres de Oros",
     keywords: ["trabajo en equipo", "colaboración", "habilidad", "aprendizaje", "planificación"],
     upright: [
-      "El trabajo en equipo y la colaboración producen excelencia. Une fuerzas.",
+      "El trabajo en equipo y la colaboración producen excelencia. Suma fuerzas.",
       "Las habilidades artesanales y profesionales son reconocidas. Tu trabajo tiene valor.",
       "El aprendizaje y la planificación cuidadosa llevan al éxito. Invierte en la calidad.",
       "Tres artesanos elevan la catedral del destino: cada mano aporta una pieza del mosaico sagrado de la creación.",
       "La colaboración con otros multiplica tus resultados. No subestimes el poder del trabajo en equipo.",
-      "Tu dedicación y habilidad están siendo notadas. Sigue trabajando con la misma pasión."
+      "Tu dedicación y tu habilidad no pasan desapercibidas. Sigue trabajando con la misma pasión."
     ],
     reversed: [
       "Los conflictos en el equipo pueden obstaculizar el progreso. Busca armonía.",
@@ -3462,15 +3462,15 @@ export const tarotES: TarotTranslations = {
       "Si el trabajo no está saliendo como esperabas, revisa el proceso antes de culpar a las personas."
     ],
     advice: [
-      "La colaboración eleva la calidad del trabajo. No actúes solo cuando el equipo ayuda.",
+      "La colaboración eleva la calidad del trabajo. No vayas por libre cuando el equipo puede ayudarte.",
       "La maestría viene del aprendizaje y la práctica. Invierte en tu desarrollo.",
       "La planificación cuidadosa ahorra problemas después. Diseña antes de construir.",
       "En el taller del destino, cada herramienta tiene su propósito sagrado: aprende de los maestros que te rodean.",
-      "Busca mentores y colaboradores que complementen tus habilidades. Juntos llegarán más lejos.",
+      "Busca mentores y colaboradores que complementen tus habilidades. En equipo se llega más lejos.",
       "Tu disposición para aprender y mejorar es admirable. Sigue invirtiendo en tu crecimiento."
     ],
     loveContext: [
-      "La relación se construye juntos, como un equipo. Trabaja en colaboración.",
+      "La relación se construye entre los dos, como un equipo. Colabora con tu pareja.",
       "La planificación del futuro en pareja fortalece el compromiso.",
       "Las habilidades para la relación pueden aprenderse y mejorarse.",
       "Los tres pilares del amor se alzan: comunicación, compromiso y crecimiento compartido forman el templo de la unión.",
@@ -3478,9 +3478,9 @@ export const tarotES: TarotTranslations = {
       "Aprender juntos habilidades de comunicación puede transformar completamente la relación."
     ],
     careerContext: [
-      "El trabajo en equipo produce resultados superiores. Colabora efectivamente.",
+      "El trabajo en equipo produce resultados superiores. Colabora con eficacia.",
       "Tus habilidades profesionales son valoradas. Continúa desarrollándolas.",
-      "El aprendizaje continuo mantiene tu relevancia profesional.",
+      "El aprendizaje continuo te mantiene al día profesionalmente.",
       "En el taller profesional, cada pieza pulida con esmero eleva la obra maestra colectiva del equipo.",
       "Invertir en formación y certificaciones puede abrir puertas profesionales significativas.",
       "Tu trabajo de calidad habla por ti. Sigue construyendo tu reputación con cada proyecto."
@@ -3498,7 +3498,7 @@ export const tarotES: TarotTranslations = {
     name: "Cuatro de Oros",
     keywords: ["seguridad", "posesividad", "conservación", "control", "estabilidad"],
     upright: [
-      "La seguridad material está establecida. Pero ¿a qué costo de flexibilidad?",
+      "La seguridad material está establecida. Pero ¿a costa de cuánta flexibilidad?",
       "La conservación de recursos es prudente. Cuida que no se vuelva avaricia.",
       "El control sobre tus posesiones trae estabilidad pero puede limitar el crecimiento.",
       "Cuatro monedas sellan los puntos cardinales del dominio: el guardián del tesoro abraza su oro con manos de hierro.",
@@ -3506,16 +3506,16 @@ export const tarotES: TarotTranslations = {
       "Es natural querer seguridad. Solo asegúrate de que tu necesidad de control no te esté limitando."
     ],
     reversed: [
-      "La generosidad reemplaza la avaricia. Soltar trae más que aferrarse.",
+      "La generosidad sustituye a la avaricia. Soltar trae más que aferrarse.",
       "La posesividad excesiva puede estar aflojándose. Permite el flujo.",
-      "La pérdida de control puede ser liberadora. No todo puede ser controlado.",
+      "La pérdida de control puede ser liberadora. No todo se puede controlar.",
       "Las monedas del guardián caen al río de la vida: en el soltar descubre que la verdadera riqueza es el flujo.",
       "Estás aprendiendo a soltar el control y confiar más en el flujo natural de las cosas.",
       "Liberarte del miedo a perder te abre a recibir mucho más de lo que imaginas."
     ],
     advice: [
       "La seguridad es valiosa pero no debe convertirse en prisión.",
-      "Lo que aferras con demasiada fuerza tiende a escapar. Suelta un poco.",
+      "Aquello a lo que te aferras con demasiada fuerza tiende a escaparse. Suelta un poco.",
       "El equilibrio entre proteger y fluir es la verdadera sabiduría material.",
       "El tesoro más grande no es el que se guarda sino el que fluye: la moneda que circula multiplica su valor sagrado.",
       "Revisa si tu relación con el dinero o las posesiones es sana. La seguridad verdadera viene de dentro.",
@@ -3524,9 +3524,9 @@ export const tarotES: TarotTranslations = {
     loveContext: [
       "La posesividad en el amor puede asfixiar. Da espacio para crecer.",
       "La seguridad en la relación no viene del control sino de la confianza.",
-      "Aferrarse demasiado puede alejar lo que amas. Ama con manos abiertas.",
+      "Aferrarse demasiado puede alejar lo que amas. Ama con las manos abiertas.",
       "Las cuatro monedas del corazón posesivo sellan lo que debería fluir: el amor verdadero no se encierra, se libera.",
-      "La confianza en tu pareja es más valiosa que cualquier control. Practica soltar.",
+      "La confianza en tu pareja es más valiosa que cualquier control. Practica el arte de soltar.",
       "Tu pareja necesita libertad para elegirte cada día. Eso es más poderoso que cualquier control."
     ],
     careerContext: [
@@ -3535,7 +3535,7 @@ export const tarotES: TarotTranslations = {
       "Invertir en tu desarrollo a veces significa soltar la seguridad temporal.",
       "El trono profesional del control rígido se tambalea: la flexibilidad es la corona del verdadero líder material.",
       "A veces necesitas arriesgar la comodidad actual para alcanzar un nivel profesional superior.",
-      "Tu necesidad de seguridad laboral es válida, pero no dejes que te impida explorar mejores oportunidades."
+      "Tu necesidad de seguridad laboral es comprensible, pero no dejes que te impida explorar mejores oportunidades."
     ],
     spiritualContext: [
       "El apego a lo material puede obstaculizar el crecimiento espiritual.",
@@ -3550,7 +3550,7 @@ export const tarotES: TarotTranslations = {
     name: "Cinco de Oros",
     keywords: ["dificultad", "pérdida", "aislamiento", "preocupación material", "exclusión"],
     upright: [
-      "Las dificultades materiales pueden sentirse abrumadoras. Pero hay ayuda disponible.",
+      "Las dificultades materiales pueden resultar abrumadoras. Pero hay ayuda disponible.",
       "El aislamiento en tiempos difíciles aumenta el sufrimiento. Busca apoyo.",
       "La preocupación por las finanzas es real. Pero la situación no es permanente.",
       "Cinco monedas se oscurecen en la nieve del invierno del alma: pero la luz del templo cercano espera al peregrino.",
@@ -3570,23 +3570,23 @@ export const tarotES: TarotTranslations = {
       "La carencia material puede ser temporal. Enfócate en lo que puedes controlar.",
       "La comunidad y los recursos están disponibles. No sufras en silencio.",
       "En el invierno más frío, la moneda de la fe brilla con la promesa de la primavera que vendrá.",
-      "Haz un plan práctico para salir de esta situación. Pequeños pasos consistentes hacen la diferencia.",
+      "Haz un plan práctico para salir de esta situación. Los pasos pequeños y constantes marcan la diferencia.",
       "Tu valor como persona no se mide por tu situación financiera. Recuerda quién eres más allá del dinero."
     ],
     loveContext: [
-      "Las dificultades pueden probar la relación. Apóyense mutuamente.",
+      "Las dificultades pueden poner a prueba la relación. El apoyo mutuo es clave.",
       "El aislamiento emocional aumenta el sufrimiento. Abre tu corazón.",
       "El amor verdadero persiste a través de las dificultades materiales.",
       "En el frío del invierno emocional, dos corazones juntos generan el calor que ninguna moneda puede comprar.",
       "Las dificultades económicas pueden tensionar la relación. Comunícate abiertamente con tu pareja.",
-      "El amor que sobrevive tiempos difíciles se fortalece. Apóyense sin culparse mutuamente."
+      "El amor que sobrevive tiempos difíciles se fortalece. Apoyarse sin culparse es la clave."
     ],
     careerContext: [
       "Las dificultades profesionales son temporales. Busca alternativas y apoyo.",
       "El desempleo o la carencia no definen tu valor. Mantén la fe.",
       "Los tiempos difíciles en la carrera pueden ser oportunidades de reinvención.",
       "En el desierto profesional, las cinco monedas enterradas esperan al buscador persistente que no abandona.",
-      "Utiliza este tiempo para actualizar habilidades o explorar nuevas direcciones profesionales.",
+      "Aprovecha este tiempo para actualizar tus conocimientos o explorar nuevas direcciones profesionales.",
       "Tu situación laboral actual no define tu futuro. Tienes la capacidad de reconstruir."
     ],
     spiritualContext: [
@@ -3603,23 +3603,23 @@ export const tarotES: TarotTranslations = {
     keywords: ["generosidad", "dar y recibir", "caridad", "equilibrio", "compartir"],
     upright: [
       "El flujo de dar y recibir está equilibrado. La generosidad circula.",
-      "La caridad o la ayuda pueden ser dadas o recibidas. Acepta cualquiera con gracia.",
+      "Puede que te toque dar ayuda o recibirla. Acepta ambos papeles con naturalidad.",
       "Compartir los recursos beneficia a todos. La abundancia fluye cuando se comparte.",
       "Seis monedas danzan entre las manos del dador y el receptor: la balanza sagrada del intercambio universal resplandece.",
-      "Estás en una posición donde puedes ayudar a otros. Tu generosidad será recordada.",
+      "Estás en posición de ayudar a otros. Tu generosidad será recordada.",
       "El universo te devuelve lo que das. Comparte con corazón abierto y recibirás con la misma abundancia."
     ],
     reversed: [
       "El desequilibrio en dar y recibir necesita atención. ¿Das demasiado o muy poco?",
       "La caridad puede tener condiciones ocultas. Examina las intenciones.",
-      "La dependencia o el poder a través del dar puede ser un problema.",
+      "La dependencia, o usar la generosidad para ejercer poder, puede ser un problema.",
       "La balanza de las seis monedas se inclina: cuando el dar tiene precio oculto, la generosidad pierde su luz sagrada.",
       "Si siempre das y nunca recibes, estás en desequilibrio. Aprende a aceptar ayuda también.",
       "Examina si tu generosidad viene del corazón o de la necesidad de control o aprobación."
     ],
     advice: [
-      "La generosidad genuina no espera nada a cambio. Da con el corazón.",
-      "Recibir ayuda con gracia es tan importante como darla. Practica ambos.",
+      "La generosidad auténtica no espera nada a cambio. Da con el corazón.",
+      "Recibir ayuda con naturalidad es tan importante como darla. Practica las dos cosas.",
       "El equilibrio en el intercambio crea relaciones saludables.",
       "Las seis monedas enseñan: lo que fluye desde el corazón regresa multiplicado por la gracia del universo.",
       "Practica tanto dar como recibir. Ambos son expresiones de abundancia.",
@@ -3634,18 +3634,18 @@ export const tarotES: TarotTranslations = {
       "Tu generosidad emocional es un regalo. Asegúrate de que sea recíproca."
     ],
     careerContext: [
-      "La generosidad profesional, como mentoría, regresa multiplicada.",
+      "La generosidad profesional, como hacer de mentor, vuelve multiplicada.",
       "El equilibrio entre lo que das y recibes en el trabajo es importante.",
       "Compartir conocimientos y recursos beneficia a todo el equipo.",
       "Las seis monedas profesionales fluyen: el mentor generoso recibe la cosecha del crecimiento compartido.",
-      "Mentorear a colegas más jóvenes enriquece tu carrera tanto como la de ellos.",
+      "Ser mentor de colegas más jóvenes enriquece tu carrera tanto como la suya.",
       "Si sientes que das más de lo que recibes en el trabajo, es momento de reequilibrar."
     ],
     spiritualContext: [
       "La generosidad es práctica espiritual fundamental.",
       "El karma de dar y recibir fluye cuando la intención es pura.",
       "Compartir la abundancia espiritual con otros multiplica las bendiciones.",
-      "Las seis monedas del karma sagrado giran: cada acto de generosidad genuina es una oración materializada.",
+      "Las seis monedas del karma sagrado giran: cada acto de generosidad sincera es una oración materializada.",
       "La generosidad desinteresada es una de las prácticas espirituales más poderosas.",
       "Compartir tu sabiduría y recursos con otros es una forma de servicio sagrado."
     ]
@@ -3654,12 +3654,12 @@ export const tarotES: TarotTranslations = {
     name: "Siete de Oros",
     keywords: ["evaluación", "paciencia", "inversión", "recompensa", "crecimiento"],
     upright: [
-      "Es tiempo de evaluar el progreso de tus inversiones. Los frutos maduran lentamente.",
-      "La paciencia mientras esperas los resultados es necesaria. El crecimiento toma tiempo.",
-      "El trabajo duro eventualmente dará recompensas. Continúa cuidando tus semillas.",
+      "Es momento de evaluar el progreso de tus inversiones. Los frutos maduran lentamente.",
+      "La paciencia mientras esperas los resultados es necesaria. El crecimiento lleva tiempo.",
+      "El trabajo duro tarde o temprano dará su recompensa. Continúa cuidando tus semillas.",
       "Siete monedas brotan del árbol del esfuerzo: el jardinero sabio contempla la cosecha que el tiempo prometió.",
       "Has trabajado duro y los resultados están madurando. Ten paciencia, la cosecha está cerca.",
-      "Es válido preguntarse si el esfuerzo vale la pena. Evalúa con honestidad pero no abandones prematuramente."
+      "Es normal preguntarse si el esfuerzo vale la pena. Evalúa con honestidad, pero no abandones antes de tiempo."
     ],
     reversed: [
       "La impaciencia puede llevarte a abandonar antes de la cosecha. Persevera.",
@@ -3678,7 +3678,7 @@ export const tarotES: TarotTranslations = {
       "La paciencia es difícil pero necesaria. Confía en el proceso y en tu trabajo."
     ],
     loveContext: [
-      "Las relaciones toman tiempo para madurar. Sé paciente con el crecimiento.",
+      "Las relaciones necesitan tiempo para madurar. Sé paciente con el crecimiento.",
       "Evalúa si la inversión en la relación está dando los frutos esperados.",
       "El amor profundo crece lentamente. No esperes resultados instantáneos.",
       "Las siete monedas del amor plantado crecen en el jardín de la paciencia: cada estación revela nuevos pétalos.",
@@ -3686,16 +3686,16 @@ export const tarotES: TarotTranslations = {
       "Si has invertido en la relación, date tiempo para ver los frutos. El amor profundo no se apresura."
     ],
     careerContext: [
-      "El trabajo duro eventualmente produce resultados. Mantén el esfuerzo.",
+      "El trabajo duro tarde o temprano da resultados. Mantén el esfuerzo.",
       "Evalúa tu progreso profesional y ajusta la estrategia si es necesario.",
-      "La paciencia profesional es una virtud. Los grandes logros toman tiempo.",
+      "La paciencia profesional es una virtud. Los grandes logros llevan tiempo.",
       "El árbol profesional de las siete monedas promete cosecha: la perseverancia del agricultor será recompensada.",
       "Revisa tus metas profesionales y ajusta el plan si es necesario. La estrategia importa tanto como el esfuerzo.",
-      "Tu trabajo consistente está construyendo algo. No pierdas la fe en tu camino profesional."
+      "Tu trabajo constante está construyendo algo. No pierdas la fe en tu camino profesional."
     ],
     spiritualContext: [
-      "El crecimiento espiritual es gradual. No juzgues el progreso prematuramente.",
-      "La práctica constante eventualmente da frutos. Continúa con paciencia.",
+      "El crecimiento espiritual es gradual. No juzgues el progreso antes de tiempo.",
+      "La práctica constante acaba dando frutos. Continúa con paciencia.",
       "Evalúa tu camino espiritual con honestidad pero sin prisa.",
       "Las siete monedas del alma crecen en el jardín interior: la cosecha espiritual no conoce estaciones sino ciclos eternos.",
       "El progreso espiritual no siempre es visible. Confía en que cada práctica cuenta.",
@@ -3714,19 +3714,19 @@ export const tarotES: TarotTranslations = {
       "Disfruta el proceso de aprender y mejorar. La maestría es un viaje, no un destino."
     ],
     reversed: [
-      "El perfeccionismo puede convertirse en obstáculo. Sabe cuándo es suficiente.",
+      "El perfeccionismo puede convertirse en un obstáculo. Aprende a reconocer cuándo es suficiente.",
       "La falta de atención a los detalles afecta la calidad. Mejora tu enfoque.",
-      "El trabajo puede sentirse monótono. Encuentra la pasión en los detalles.",
+      "El trabajo puede volverse monótono. Encuentra la pasión en los detalles.",
       "Las ocho monedas sin pulir revelan: la maestría abandonada deja al artesano sin propósito ni brillo.",
-      "Si el trabajo se siente repetitivo, busca nuevos desafíos o perspectivas dentro de tu campo.",
-      "El perfeccionismo excesivo puede paralizarte. A veces 'suficientemente bueno' es lo que necesitas."
+      "Si el trabajo te resulta repetitivo, busca nuevos desafíos o perspectivas dentro de tu campo.",
+      "El perfeccionismo excesivo puede paralizarte. A veces «suficientemente bueno» es justo lo que necesitas."
     ],
     advice: [
-      "La maestría viene de la práctica dedicada. No hay atajos al dominio.",
-      "Cada detalle importa cuando buscas la excelencia. Pon atención.",
+      "La maestría viene de la práctica dedicada. No hay atajos hacia el dominio.",
+      "Cada detalle importa cuando buscas la excelencia. Presta atención.",
       "El trabajo que amas hacer merece tu máximo esfuerzo y dedicación.",
       "Cada moneda tallada es un mantra de dedicación: el artesano sagrado encuentra lo divino en cada golpe del cincel.",
-      "Invierte en tu desarrollo de habilidades. El aprendizaje continuo es la base de la maestría.",
+      "Invierte en desarrollar tus habilidades. El aprendizaje continuo es la base de la maestría.",
       "Tu disposición para mejorar constantemente es tu mayor fortaleza. Valórala."
     ],
     loveContext: [
@@ -3742,7 +3742,7 @@ export const tarotES: TarotTranslations = {
       "El perfeccionamiento de habilidades aumenta tu valor en el mercado.",
       "El trabajo detallado y de calidad construye tu reputación.",
       "En el taller profesional, las ocho monedas del esfuerzo se transforman en la corona de la maestría ganada.",
-      "La formación continua y la práctica deliberada son inversiones que siempre dan retorno.",
+      "La formación continua y la práctica deliberada son inversiones que siempre dan sus frutos.",
       "Tu ética de trabajo y atención al detalle te distinguen. Esas cualidades son invaluables."
     ],
     spiritualContext: [
@@ -3769,14 +3769,14 @@ export const tarotES: TarotTranslations = {
       "La dependencia de otros para la seguridad material puede ser limitante.",
       "El lujo superficial no llena el vacío interior. Busca significado más profundo.",
       "La autosuficiencia excesiva puede aislar. Permite que otros contribuyan.",
-      "El jardín de las nueve monedas pierde brillo cuando la soledad del éxito reemplaza la compañía del corazón.",
-      "El éxito material sin conexiones humanas puede sentirse vacío. No te aísles.",
-      "Si dependes demasiado de otros o de muy poco, busca un equilibrio que te haga sentir seguro y conectado."
+      "El jardín de las nueve monedas pierde brillo cuando la soledad del éxito sustituye a la compañía del corazón.",
+      "El éxito material sin conexiones humanas puede resultar vacío. No te aísles.",
+      "Si dependes demasiado de otros o, al contrario, no te apoyas en nadie, busca un equilibrio que te haga sentir seguro y conectado."
     ],
     advice: [
       "Disfruta los frutos de tu trabajo con gratitud y gracia.",
       "La verdadera abundancia incluye tiempo y libertad, no solo dinero.",
-      "La disciplina que te trajo aquí puede mantener y aumentar tu bienestar.",
+      "La disciplina que te ha traído hasta aquí puede mantener y aumentar tu bienestar.",
       "Las nueve monedas del jardín sagrado enseñan: la verdadera riqueza es la libertad de vivir según tu verdad.",
       "Define qué significa abundancia para ti. Puede ser mucho más que dinero.",
       "Date permiso para disfrutar sin culpa. Has trabajado para esto y lo mereces."
@@ -3786,7 +3786,7 @@ export const tarotES: TarotTranslations = {
       "El amor florece cuando no depende de la necesidad sino de la elección.",
       "Compartir tu abundancia con quien amas enriquece a ambos.",
       "Las nueve monedas del amor autosuficiente brillan: el corazón libre elige amar desde la plenitud, no desde la carencia.",
-      "Tu independencia te hace un mejor compañero. Amas por elección, no por necesidad.",
+      "Tu independencia te convierte en mejor pareja. Amas por elección, no por necesidad.",
       "Compartir tu vida con alguien desde la abundancia personal crea la relación más hermosa."
     ],
     careerContext: [
@@ -3818,9 +3818,9 @@ export const tarotES: TarotTranslations = {
       "La riqueza verdadera incluye valores, sabiduría y amor transmitidos a quienes vienen después."
     ],
     reversed: [
-      "Los conflictos familiares por herencia o dinero pueden surgir.",
-      "Las tradiciones pueden ser limitantes en lugar de sustentadoras. Evalúa.",
-      "La obsesión con el legado material puede descuidar lo que realmente importa.",
+      "Pueden surgir conflictos familiares por herencias o dinero.",
+      "Las tradiciones pueden limitarte en lugar de sostenerte. Evalúalas.",
+      "Obsesionarte con el legado material puede hacerte descuidar lo que realmente importa.",
       "El árbol de las diez monedas se agrieta: cuando el oro divide a la familia, el legado pierde su propósito sagrado.",
       "Los conflictos familiares por dinero pueden evitarse con comunicación abierta y planificación.",
       "No dejes que las expectativas familiares o las tradiciones te impidan vivir tu propia vida."
@@ -3834,7 +3834,7 @@ export const tarotES: TarotTranslations = {
       "Las tradiciones que te nutren merecen ser preservadas. Las que te limitan merecen ser revisadas con respeto."
     ],
     loveContext: [
-      "El amor que construye una familia y un hogar crea legado.",
+      "El amor que construye una familia y un hogar deja un legado.",
       "Las tradiciones familiares en la pareja fortalecen el vínculo.",
       "El compromiso a largo plazo crea seguridad generacional.",
       "Las diez monedas del amor ancestral brillan en el altar familiar: cada generación añade una nueva luz al linaje.",
@@ -3843,11 +3843,11 @@ export const tarotES: TarotTranslations = {
     ],
     careerContext: [
       "El éxito profesional puede crear un legado duradero.",
-      "Los negocios familiares o el mentorear a otros perpetúa tu impacto.",
+      "Los negocios familiares o hacer de mentor de otros perpetúan tu impacto.",
       "La riqueza profesional se construye pensando en el largo plazo.",
       "Las diez monedas profesionales se inscriben en el libro del legado: cada logro es un capítulo para las generaciones futuras.",
-      "Piensa en cómo tu trabajo puede impactar positivamente más allá de tu carrera individual.",
-      "Mentorear a otros y transmitir tu conocimiento es la forma más poderosa de legado profesional."
+      "Piensa en cómo tu trabajo puede tener un impacto positivo más allá de tu carrera individual.",
+      "Guiar a otros como mentor y transmitir tu conocimiento es la forma más poderosa de legado profesional."
     ],
     spiritualContext: [
       "La sabiduría espiritual es el legado más valioso que puedes transmitir.",
@@ -3872,7 +3872,7 @@ export const tarotES: TarotTranslations = {
     reversed: [
       "Las oportunidades pueden desperdiciarse por falta de acción o enfoque.",
       "El aprendizaje superficial no produce resultados duraderos.",
-      "La impracticidad o los sueños sin acción no manifestarán nada.",
+      "La falta de sentido práctico o los sueños sin acción no darán ningún fruto.",
       "La moneda del aprendiz cae sin que manos dispuestas la recojan: las oportunidades pasan cuando falta la acción.",
       "Si dejas pasar oportunidades por procrastinación, es momento de actuar de forma más decidida.",
       "Los sueños necesitan acciones concretas para hacerse realidad. Da el primer paso, por pequeño que sea."
@@ -3882,8 +3882,8 @@ export const tarotES: TarotTranslations = {
       "Las oportunidades requieren acción para materializarse. Muévete.",
       "La diligencia en los detalles pequeños construye logros grandes.",
       "La moneda del aprendiz sagrado brilla con la luz del potencial infinito: cada paso práctico acerca la manifestación.",
-      "Combina el aprendizaje teórico con la práctica. La aplicación es donde ocurre la verdadera maestría.",
-      "Cada pequeño paso cuenta. No subestimes el poder de la acción consistente y diligente."
+      "Combina el aprendizaje teórico con la práctica. Es en la aplicación donde se forja la verdadera maestría.",
+      "Cada pequeño paso cuenta. No subestimes el poder de la acción constante y diligente."
     ],
     loveContext: [
       "Aprender las habilidades del amor fortalece las relaciones.",
@@ -3926,23 +3926,23 @@ export const tarotES: TarotTranslations = {
       "La obstinación puede bloquear mejores caminos. Mantén la mente abierta.",
       "El perfeccionismo o la excesiva cautela pueden frenar el progreso.",
       "El caballero cuyo caballo se detiene en el barro de la indecisión: la cautela sin límite paraliza el avance del destino.",
-      "Si sientes que estás estancado, puede ser momento de tomar un riesgo calculado.",
+      "Si sientes que estás estancado, puede ser momento de correr un riesgo calculado.",
       "La cautela es sabia, pero demasiada puede impedirte avanzar. Encuentra el equilibrio."
     ],
     advice: [
       "La persistencia metódica es tu mejor aliado. Continúa paso a paso.",
       "La confiabilidad construye reputación y oportunidades. Cumple lo que prometes.",
-      "El trabajo duro eventualmente supera el talento sin esfuerzo. Trabaja.",
+      "El trabajo duro acaba superando al talento sin esfuerzo. Persevera.",
       "La moneda del caballero fiel se forja en la fragua de la constancia: cada paso firme es un ladrillo del castillo del éxito.",
       "Sé el tipo de persona que cumple lo que promete. Esa reputación abre puertas.",
-      "Tu dedicación y trabajo constante son tu superpoder. No los subestimes."
+      "Tu dedicación y tu trabajo constante son tu gran fortaleza. No los subestimes."
     ],
     loveContext: [
-      "La estabilidad y la confiabilidad fortalecen el amor. Sé consistente.",
+      "La estabilidad y la confiabilidad fortalecen el amor. Sé constante.",
       "El compromiso a largo plazo requiere trabajo constante. Invierte en la relación.",
       "La paciencia en el amor construye vínculos duraderos.",
       "El caballero del amor constante cabalga sin prisa pero sin pausa: su fidelidad es la moneda más valiosa del corazón.",
-      "La consistencia en el amor es más valiosa que los grandes gestos esporádicos. Sé presente cada día.",
+      "La constancia en el amor es más valiosa que los grandes gestos esporádicos. Está presente cada día.",
       "Tu fiabilidad como pareja crea la seguridad emocional que toda relación necesita."
     ],
     careerContext: [
@@ -3951,7 +3951,7 @@ export const tarotES: TarotTranslations = {
       "La reputación de confiabilidad es invaluable en la carrera.",
       "El caballero profesional avanza con paso seguro: cada proyecto completado es una moneda que se añade a la corona del éxito.",
       "Tu ética de trabajo sólida es tu mejor carta de presentación profesional.",
-      "Los resultados consistentes construyen confianza. Sigue entregando trabajo de calidad."
+      "Los resultados constantes generan confianza. Sigue entregando trabajo de calidad."
     ],
     spiritualContext: [
       "La práctica espiritual constante y metódica profundiza la conexión.",
@@ -3964,7 +3964,7 @@ export const tarotES: TarotTranslations = {
   },
   76: {
     name: "Reina de Oros",
-    keywords: ["abundancia", "seguridad", "practicidad", "nutrición", "generosidad terrenal"],
+    keywords: ["abundancia", "seguridad", "practicidad", "cuidado", "generosidad terrenal"],
     upright: [
       "La abundancia fluye a través de ti hacia otros. Tu generosidad nutre.",
       "La seguridad y la practicidad son tus fortalezas. Creas hogares acogedores.",
@@ -3978,19 +3978,19 @@ export const tarotES: TarotTranslations = {
       "La dependencia de la seguridad material puede limitar el crecimiento.",
       "La generosidad agotada necesita recargarse. Cuídate primero.",
       "La reina del jardín descuidado olvida regar sus propias raíces: la abundancia exterior sin nutrición interior se marchita.",
-      "Si estás dando tanto que te quedas vacía, es momento de cuidarte a ti misma primero.",
+      "Si das tanto que te quedas sin energía, es momento de cuidarte primero.",
       "La seguridad material es importante, pero no dejes que se convierta en lo único que te define."
     ],
     advice: [
-      "Comparte tu abundancia con generosidad pero cuida también de ti misma.",
+      "Comparte tu abundancia con generosidad pero cuídate también a ti.",
       "La practicidad y el sentido común son dones valiosos. Úsalos.",
       "La conexión con la naturaleza nutre el alma tanto como el cuerpo.",
       "La moneda de la reina sabia brilla con la luz de la generosidad que primero nutre sus propias raíces antes de dar frutos.",
-      "Encuentra el equilibrio entre cuidar a otros y cuidarte a ti misma. Ambos son necesarios.",
+      "Encuentra el equilibrio entre cuidar a otros y cuidarte a ti. Ambas cosas son necesarias.",
       "Tu conexión con lo práctico y lo terrenal es una fortaleza. Confía en tu sentido común."
     ],
     loveContext: [
-      "El amor se expresa a través del cuidado práctico y la nutrición.",
+      "El amor se expresa a través del cuidado práctico y cotidiano.",
       "La seguridad en la relación viene de la constancia y la generosidad.",
       "Crea un hogar amoroso y acogedor para quienes amas.",
       "La reina del amor terrenal teje con hilos de oro un nido donde el corazón encuentra su refugio más cálido.",
@@ -4029,8 +4029,8 @@ export const tarotES: TarotTranslations = {
       "El materialismo o la codicia pueden oscurecer valores más importantes.",
       "El control excesivo sobre los recursos puede crear conflictos.",
       "La obstinación en los negocios puede cerrar oportunidades. Sé flexible.",
-      "El rey cuyo trono de oro se convierte en prisión: cuando la riqueza reemplaza los valores, el reino se tambalea.",
-      "El éxito sin propósito o valores puede sentirse vacío. Reconecta con lo que realmente importa.",
+      "El rey cuyo trono de oro se convierte en prisión: cuando la riqueza sustituye a los valores, el reino se tambalea.",
+      "El éxito sin propósito ni valores puede resultar vacío. Reconecta con lo que realmente importa.",
       "Si tu necesidad de control está afectando tus relaciones, es momento de soltar y confiar más."
     ],
     advice: [
@@ -4042,7 +4042,7 @@ export const tarotES: TarotTranslations = {
       "Tu experiencia y éxito pueden inspirar y ayudar a muchos. No guardes esa sabiduría solo para ti."
     ],
     loveContext: [
-      "La estabilidad y la seguridad que provees fortalecen el amor.",
+      "La estabilidad y la seguridad que aportas fortalecen el amor.",
       "El compromiso práctico y confiable es la base de una relación duradera.",
       "La generosidad material es expresión de amor cuando viene del corazón.",
       "El rey del amor estable sostiene la corona del compromiso con manos firmes y corazón generoso.",
@@ -4054,7 +4054,7 @@ export const tarotES: TarotTranslations = {
       "El liderazgo en los negocios o la carrera es natural para ti.",
       "Usa tu posición para crear oportunidades para otros también.",
       "El rey del imperio profesional gobierna con visión y generosidad: cada decisión sabia fortalece el legado.",
-      "Tu posición de éxito te da la oportunidad de hacer una diferencia real. Aprovéchala.",
+      "Tu posición de éxito te da la oportunidad de marcar una diferencia real. Aprovéchala.",
       "Comparte tus conocimientos y oportunidades con otros. El éxito que se comparte se multiplica."
     ],
     spiritualContext: [

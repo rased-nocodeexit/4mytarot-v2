@@ -20,9 +20,9 @@ Además, tiende a guardarse lo que siente. Acumula tensión en silencio hasta qu
 
 En el amor, el Buey va despacio y en serio. No es de grandes declaraciones, sino de lealtad a largo plazo: construir un hogar, estar presente en lo cotidiano, cumplir con los compromisos. Le cuesta abrirse al principio, pero cuando lo hace es una pareja muy fiable.
 
-Sus afinidades más claras, según el sitio, son la [Rata](/es/zodiaco-chino/rata/), la [Serpiente](/es/zodiaco-chino/serpiente/) y el [Gallo](/es/zodiaco-chino/gallo/). La Rata le aporta chispa y rapidez, y el Buey le devuelve calma y seguridad, un intercambio que funciona en ambos sentidos. Con la Serpiente comparte reserva y profundidad: ninguno de los dos necesita hablar todo el tiempo para entenderse. Con el Gallo coincide en el gusto por el orden, el esfuerzo y las cosas bien hechas.
+Sus afinidades más claras son la [Rata](/es/zodiaco-chino/rata/), la [Serpiente](/es/zodiaco-chino/serpiente/) y el [Gallo](/es/zodiaco-chino/gallo/). La Rata le aporta chispa y rapidez, y el Buey le devuelve calma y seguridad, un intercambio que funciona en ambos sentidos. Con la Serpiente comparte reserva y profundidad: ninguno de los dos necesita hablar todo el tiempo para entenderse. Con el Gallo coincide en el gusto por el orden, el esfuerzo y las cosas bien hechas.
 
-Las relaciones más exigentes se dan con el Tigre, el Dragón, el Caballo y la Cabra. Tigre y Dragón buscan protagonismo y cambio rápido, algo que choca con el ritmo pausado del Buey. Con el Caballo, el contraste entre libertad y estabilidad es muy marcado, y con la Cabra las diferencias aparecen en la manera de gestionar emociones y responsabilidades. Puedes explorar cualquier par concreto en la [comparación del zodiaco chino](/es/comparar-zodiaco-chino/).
+Las relaciones más exigentes se dan con el Tigre, el Dragón, el Caballo y la Cabra. Tigre y Dragón buscan protagonismo y cambio rápido, algo que choca con el ritmo pausado del Buey. Con el Caballo, el contraste entre libertad y estabilidad es muy marcado, y con la Cabra las diferencias aparecen en la manera de gestionar emociones y responsabilidades. Puedes explorar cualquier pareja concreta en la [comparación del zodiaco chino](/es/comparar-zodiaco-chino/).
 
 ### Trabajo y dinero
 
@@ -48,7 +48,7 @@ El año chino comienza con el Año Nuevo chino, que se celebra entre el 21 de en
 
 ### El Buey ante el año del Caballo de Fuego
 
-El 17 de febrero de 2026 empezó el año del Caballo de Fuego, que dará paso al de la Cabra de Fuego el 6 de febrero de 2027. Buey y Caballo figuran en el sitio como signos incompatibles: el Caballo representa movimiento, impulso y cambio, justo lo que el Buey suele mirar con recelo. Este año puede servir como invitación a revisar qué rutinas te sostienen y cuáles solo te frenan, sin obligarte a cambiarlo todo de golpe. El [horóscopo chino](/es/horoscopo-chino/) ofrece más contexto, y el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/) te muestra cómo dialoga tu Buey con tu signo occidental.
+El 17 de febrero de 2026 empezó el año del Caballo de Fuego, que dará paso al de la Cabra de Fuego el 6 de febrero de 2027. En nuestra comparación, Buey y Caballo figuran como signos incompatibles: el Caballo representa movimiento, impulso y cambio, justo lo que el Buey suele mirar con recelo. Este año puede servir como invitación a revisar qué rutinas te sostienen y cuáles solo te frenan, sin obligarte a cambiarlo todo de golpe. El [horóscopo chino](/es/horoscopo-chino/) ofrece más contexto, y el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/) te muestra cómo dialoga tu Buey con tu signo occidental.
 
 ### El Buey en el año de la Cabra de Fuego 2027
 

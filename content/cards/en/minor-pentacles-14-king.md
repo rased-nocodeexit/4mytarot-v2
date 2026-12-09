@@ -1,12 +1,12 @@
 ---
 title: King of Pentacles Tarot: Yes or No, Love Reversed & Feelings
-metaDescription: The King of Pentacles says yes. Discover what he means as feelings and as a person, and how reversed in love money can quietly become a measure of control.
+metaDescription: The King of Pentacles says yes. Discover what he means as feelings and as a person, and how, reversed in love, money can quietly become a measure of control.
 ---
 ## King of Pentacles symbolism: what the card shows
 
-Grapes are everywhere in the King of Pentacles. In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the king's long robe is patterned with bunches of grapes and vine leaves, and the vines seem to grow around him until it is hard to tell where his garment ends and the garden begins. He sits on a throne carved with bulls' heads, holding a sceptre in one hand and a large pentacle in the other. Behind him rise the walls and towers of a castle.
+Grapes are everywhere in the King of Pentacles. In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the king's long robe is patterned with bunches of grapes and vine leaves, and the vines seem to grow around him until it is hard to tell where his garment ends and the garden begins. He sits on a throne carved with bulls' heads, holding a scepter in one hand and a large pentacle in the other. Behind him rise the walls and towers of a castle.
 
-Grapes take years of tending before a vineyard gives a good harvest, so they make a fitting emblem for wealth that has been grown rather than won. The bulls point to Taurus, an earth sign associated with patience, comfort and the enjoyment of material things. The castle shows what all that work has built: a secure place that protects more than one person. Pentacles are the suit of earth, of money, work, body and the physical world, and the king is the mature, outward-facing ruler of the suit. He does not chase opportunity anymore. He manages, protects and enjoys what years of steady effort have produced.
+Grapes take years of tending before a vineyard gives a good harvest, so they make a fitting emblem for wealth that has been grown rather than won. The bulls point to Taurus, an earth sign associated with patience, comfort and the enjoyment of material things. The castle shows what all that work has built: a secure place that protects more than one person. Pentacles are the suit of earth, of money, work, body and the physical world, and the king is the mature, outward-facing ruler of the suit. He no longer chases opportunity. He manages, protects and enjoys what years of steady effort have produced.
 
 ## King of Pentacles reversed in love
 
@@ -16,17 +16,17 @@ For singles, the reversed king can point to judging dates by status, income or j
 
 ## King of Pentacles as feelings
 
-The King of Pentacles, drawn to "how do they feel about me?", usually describes steady, protective and committed feelings. The person may want to look after you in tangible ways: helping with a problem at work, planning a future with a home in it, making sure you never have to worry about the practical side of things. They are unlikely to wear their heart on their sleeve, but loyalty runs deep, and their affection tends to be shown through reliability and generosity.
+The King of Pentacles, drawn for "how do they feel about me?", usually describes steady, protective and committed feelings. The person may want to look after you in tangible ways: helping with a problem at work, planning a future with a home in it, making sure you never have to worry about the practical side of things. They are unlikely to wear their heart on their sleeve, but loyalty runs deep, and their affection tends to be shown through reliability and generosity.
 
-Reversed, the card can suggest feelings filtered through control or insecurity: they care, yet they may measure the relationship in terms of what they give, or hold back emotionally because they fear losing what they have built. See this as a tendency to reflect on, not as a verdict on someone else's inner life.
+Reversed, the card can suggest feelings filtered through control or insecurity: they care, yet they may measure the relationship in terms of what they give, or hold back emotionally because they fear losing what they have built. See this as a possibility to reflect on, not as a verdict on someone else's inner life.
 
 ## King of Pentacles: yes or no?
 
-**Yes** – the King of Pentacles offers a confident, stable yes. It is especially strong for questions involving money, business, property or long-term responsibility: "Should I start my own company?", "Is this a good time to negotiate my salary?", "Should we buy rather than rent?" The yes rests on discipline and experience, so it favours plans backed by numbers and patience rather than hope. Reversed, the answer still leans yes, but asks you to check your motives and your calculations, especially if pride or fear of losing status is involved. You can put your own question to the [one-card yes or no tarot](/en/yes-no-tarot/).
+**Yes** – the King of Pentacles offers a confident, stable yes. It is especially strong for questions involving money, business, property or long-term responsibility: "Should I start my own company?", "Is this a good time to negotiate my salary?", "Should we buy rather than rent?" The yes rests on discipline and experience, so it favors plans backed by numbers and patience rather than hope. Reversed, the answer still leans yes, but the card asks you to check your motives and your calculations, especially if pride or fear of losing status is involved. You can put your own question to the [one-card yes or no tarot](/en/yes-no-tarot/).
 
 ## King of Pentacles as your card of the day
 
-As your card of the day, the King of Pentacles invites you to act like the manager of your own resources. Look at money, time and energy as you would at a small business: what comes in, what goes out, and what deserves investment. Watch for a moment today where someone asks for your judgment or help with a practical matter. One concrete step: review one recurring expense, such as a subscription or insurance, and decide whether it is still worth it. Alternatively, put a small sum aside for a goal. Tomorrow's card is waiting at the [free daily card](/en/daily-card/).
+As your card of the day, the King of Pentacles invites you to act like the manager of your own resources. Look at money, time and energy as you would at a small business: what comes in, what goes out, and what deserves investment. Watch for a moment today where someone asks for your judgement or help with a practical matter. One concrete step: review one recurring expense, such as a subscription or insurance, and decide whether it is still worth it. Alternatively, put a small sum aside for a goal. Tomorrow's card is waiting at the [free daily card](/en/daily-card/).
 
 ## King of Pentacles as a person
 
@@ -36,7 +36,7 @@ The shadow side shows when security becomes the whole point. They may resist new
 
 ## King of Pentacles for health and wellbeing
 
-For wellbeing, the King of Pentacles highlights how closely health and lifestyle are tied to long-term discipline. He favours sustainable habits: regular meals, steady exercise, and taking time to enjoy good food rather than overdoing it. Long hours behind a desk and constant work stress can take a toll on this king's energy, so balancing achievement with rest matters. The reversed card may point to indulgence or to ignoring tiredness until it becomes impossible to ignore. Think of your body as a long-term investment that deserves regular care. This card is for reflection only and does not replace a doctor, who is the right person for any health concern.
+For wellbeing, the King of Pentacles highlights how closely health and lifestyle are tied to long-term discipline. He favors sustainable habits: regular meals, steady exercise, and taking time to enjoy good food rather than overdoing it. Long hours at a desk and constant work stress can take a toll on this king's energy, so balancing achievement with rest matters. The reversed card may point to indulgence or to ignoring tiredness until it becomes impossible to ignore. Think of your body as a long-term investment that deserves regular care. This card is for reflection only and does not replace a doctor, who is the right person for any health concern.
 
 ## King of Pentacles affirmation
 

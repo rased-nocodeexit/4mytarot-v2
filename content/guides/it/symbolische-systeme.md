@@ -24,7 +24,7 @@ La teoria degli archetipi non è dimostrabile come una legge fisica, e la psicol
 
 ## I tarocchi e la psicologia del profondo
 
-Jung vedeva nelle immagini dei tarocchi una raccolta di archetipi, e molti lettori moderni li usano proprio così. Gli [arcani maggiori](/it/carte-tarocchi/arcani-maggiori/) si prestano particolarmente bene:
+Jung vedeva nelle immagini dei tarocchi una raccolta di archetipi, e molti lettori moderni li usano proprio così. Gli [Arcani Maggiori](/it/carte-tarocchi/arcani-maggiori/) si prestano particolarmente bene:
 
 - [L'Imperatrice](/it/lessico/l-imperatrice-tarot-lexikon/) richiama la Grande Madre: cura, fertilità, abbondanza;
 - [L'Eremita](/it/lessico/l-eremita-tarot-lexikon/), con la sua lanterna, è il Vecchio Saggio che cerca la verità nel silenzio;
@@ -71,7 +71,7 @@ Ogni sistema simbolico è valido quanto l'uso che se ne fa. Non sostituisce una 
 
 ### Quali sono gli archetipi di Jung?
 
-I più citati sono la Persona, l'Ombra, l'Anima e l'Animus e il Sé, a cui si aggiungono figure come la Grande Madre, il Vecchio Saggio, il Fanciullo e il Briccone. Per Jung non erano personaggi fissi, ma schemi universali che ogni cultura riveste di immagini proprie. Molte carte degli arcani maggiori si possono leggere come loro rappresentazioni.
+I più citati sono la Persona, l'Ombra, l'Anima e l'Animus e il Sé, a cui si aggiungono figure come la Grande Madre, il Vecchio Saggio, il Fanciullo e il Briccone. Per Jung non erano personaggi fissi, ma schemi universali che ogni cultura riveste di immagini proprie. Molte carte degli Arcani Maggiori si possono leggere come loro rappresentazioni.
 
 ### Cos'è la sincronicità?
 

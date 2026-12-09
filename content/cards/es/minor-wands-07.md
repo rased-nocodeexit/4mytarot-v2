@@ -1,5 +1,5 @@
 ---
-title: Siete de Varas Tarot: sí o no, como persona y amor invertido
+title: Siete de Varas Tarot: sí o no, persona y amor invertido
 metaDescription: El Siete de Varas responde quizás en el sí o no. Qué sentimientos refleja, cómo es como persona y qué indica invertido en el amor cuando defenderse agota.
 ---
 ## Simbolismo del Siete de Varas
@@ -22,7 +22,7 @@ Invertida, la carta puede indicar agotamiento: le importas, pero siente que la l
 
 ## Siete de Varas: ¿sí o no?
 
-**Quizás** – el Siete de Varas no da una respuesta cerrada, porque el resultado depende de lo que tú hagas. La carta muestra una posición que puede mantenerse, pero solo si estás dispuesto a defenderla con esfuerzo. Si tu pregunta es «¿Debo seguir con esta idea aunque mi equipo no la apoye?» o «¿Puedo conservar este puesto?», la carta te devuelve otra pregunta: ¿cuánto estás dispuesto a sostener? Invertido, el quizás se inclina hacia el cansancio y te invita a pensar si esa batalla es tuya. Si quieres contrastar tu duda con otra tirada, prueba el [tarot sí o no](/es/tarot-si-o-no/).
+**Quizás**. El Siete de Varas no da una respuesta cerrada, porque el resultado depende de lo que tú hagas. La carta muestra una posición que puede mantenerse, pero solo si estás dispuesto a defenderla con esfuerzo. Si tu pregunta es «¿Debo seguir con esta idea aunque mi equipo no la apoye?» o «¿Puedo conservar este puesto?», la carta te devuelve otra pregunta: ¿cuánto estás dispuesto a sostener? Invertido, el quizás se inclina hacia el cansancio y te invita a pensar si esa batalla es tuya. Si quieres contrastar tu duda con otra tirada, prueba el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## Siete de Varas como carta del día
 

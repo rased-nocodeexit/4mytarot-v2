@@ -60,102 +60,102 @@ const BASICS_CONTENT: Record<Locale, {
     moonSign: {
       title: "What is the Moon Sign?",
       description: "Your moon sign is determined by the moon's position at your birth and reveals your emotional nature.",
-      details: "The moon sign reveals your inner world – your feelings, instincts, and unconscious reactions. It shows how you behave emotionally, what you need to feel secure, and how you experience comfort. While the sun sign shows who you are, the moon sign shows how you feel. Birth time is needed for accurate calculation."
+      details: "The moon sign reveals your inner world – your feelings, instincts, and unconscious reactions. It shows how you behave emotionally, what you need to feel secure, and what comforts you. While the sun sign shows who you are, the moon sign shows how you feel. You need your birth time for an accurate calculation."
     },
     elements: {
       title: "The Four Elements",
-      description: "Each zodiac sign belongs to one of four elements that describe fundamental energy qualities.",
+      description: "Each zodiac sign belongs to one of four elements, each describing a fundamental kind of energy.",
       fire: { name: "Fire", traits: "Passion, energy, courage, impulsivity", signs: "Aries, Leo, Sagittarius" },
       earth: { name: "Earth", traits: "Stability, practicality, endurance, sensuality", signs: "Taurus, Virgo, Capricorn" },
-      air: { name: "Air", traits: "Intellect, communication, flexibility, social", signs: "Gemini, Libra, Aquarius" },
+      air: { name: "Air", traits: "Intellect, communication, flexibility, sociability", signs: "Gemini, Libra, Aquarius" },
       water: { name: "Water", traits: "Emotion, intuition, empathy, depth", signs: "Cancer, Scorpio, Pisces" }
     }
   },
   es: {
-    title: "Entendiendo la Astrología",
-    subtitle: "Los fundamentos de la interpretación zodiacal",
+    title: "Fundamentos de astrología",
+    subtitle: "Las bases para interpretar los signos del zodiaco",
     sunSign: {
-      title: "¿Qué es el Signo Solar?",
-      description: "Tu signo solar está determinado por tu fecha de nacimiento y representa tu esencia.",
-      details: "El signo solar es el elemento más conocido de tu carta natal. Muestra tu personalidad básica, propósito de vida y cómo te expresas en el mundo. El sol representa tu ego, voluntad e identidad consciente. Cuando alguien pregunta '¿Cuál es tu signo?', generalmente se refiere a tu signo solar."
+      title: "¿Qué es el signo solar?",
+      description: "Tu signo solar depende de tu fecha de nacimiento y representa tu esencia.",
+      details: "El signo solar es el elemento más conocido de tu carta natal. Muestra tu personalidad básica, tu propósito vital y tu forma de expresarte en el mundo. El Sol representa el ego, la voluntad y la identidad consciente. Cuando alguien te pregunta «¿De qué signo eres?», casi siempre se refiere a tu signo solar."
     },
     moonSign: {
-      title: "¿Qué es el Signo Lunar?",
-      description: "Tu signo lunar está determinado por la posición de la luna al nacer y revela tu naturaleza emocional.",
-      details: "El signo lunar revela tu mundo interior: tus sentimientos, instintos y reacciones inconscientes. Muestra cómo te comportas emocionalmente, qué necesitas para sentirte seguro y cómo experimentas la comodidad. Para un cálculo preciso se necesita la hora de nacimiento."
+      title: "¿Qué es el signo lunar?",
+      description: "Tu signo lunar depende de la posición de la Luna en el momento de tu nacimiento y revela tu naturaleza emocional.",
+      details: "El signo lunar revela tu mundo interior: tus sentimientos, tus instintos y tus reacciones inconscientes. Muestra cómo vives las emociones, qué necesitas para sentirte a salvo y qué te reconforta. Para calcularlo con precisión necesitas tu hora de nacimiento."
     },
     elements: {
-      title: "Los Cuatro Elementos",
-      description: "Cada signo zodiacal pertenece a uno de los cuatro elementos que describen cualidades energéticas fundamentales.",
-      fire: { name: "Fuego", traits: "Pasión, energía, coraje, impulsividad", signs: "Aries, Leo, Sagitario" },
-      earth: { name: "Tierra", traits: "Estabilidad, practicidad, resistencia, sensualidad", signs: "Tauro, Virgo, Capricornio" },
-      air: { name: "Aire", traits: "Intelecto, comunicación, flexibilidad, social", signs: "Géminis, Libra, Acuario" },
+      title: "Los cuatro elementos",
+      description: "Cada signo del zodiaco pertenece a uno de los cuatro elementos, que describen cualidades básicas de energía.",
+      fire: { name: "Fuego", traits: "Pasión, energía, valentía, impulsividad", signs: "Aries, Leo, Sagitario" },
+      earth: { name: "Tierra", traits: "Estabilidad, sentido práctico, constancia, sensualidad", signs: "Tauro, Virgo, Capricornio" },
+      air: { name: "Aire", traits: "Intelecto, comunicación, flexibilidad, sociabilidad", signs: "Géminis, Libra, Acuario" },
       water: { name: "Agua", traits: "Emoción, intuición, empatía, profundidad", signs: "Cáncer, Escorpio, Piscis" }
     }
   },
   fr: {
-    title: "Comprendre l'Astrologie",
-    subtitle: "Les bases de l'interprétation zodiacale",
+    title: "Comprendre l'astrologie",
+    subtitle: "Les bases pour interpréter les signes du zodiaque",
     sunSign: {
-      title: "Qu'est-ce que le Signe Solaire?",
-      description: "Votre signe solaire est déterminé par votre date de naissance et représente votre essence.",
-      details: "Le signe solaire est l'élément le plus connu de votre thème natal. Il montre votre personnalité de base, votre but de vie et comment vous vous exprimez dans le monde. Le soleil représente votre ego, votre volonté et votre identité consciente. Quand on vous demande 'Quel est votre signe?', on parle généralement de votre signe solaire."
+      title: "Qu'est-ce que le signe solaire ?",
+      description: "Ton signe solaire dépend de ta date de naissance et reflète ton essence.",
+      details: "Le signe solaire est l'élément le plus connu de ton thème natal. Il décrit ta personnalité profonde, ce qui te pousse à avancer et ta façon de t'exprimer dans le monde. Le Soleil représente ton ego, ta volonté et ton identité consciente. Quand on te demande « Tu es de quel signe ? », c'est généralement de ton signe solaire qu'il s'agit."
     },
     moonSign: {
-      title: "Qu'est-ce que le Signe Lunaire?",
-      description: "Votre signe lunaire est déterminé par la position de la lune à votre naissance et révèle votre nature émotionnelle.",
-      details: "Le signe lunaire révèle votre monde intérieur – vos sentiments, instincts et réactions inconscientes. Il montre comment vous vous comportez émotionnellement, ce dont vous avez besoin pour vous sentir en sécurité. L'heure de naissance est nécessaire pour un calcul précis."
+      title: "Qu'est-ce que le signe lunaire ?",
+      description: "Ton signe lunaire dépend de la position de la Lune à ta naissance et révèle ta nature émotionnelle.",
+      details: "Le signe lunaire révèle ton monde intérieur : tes émotions, tes instincts et tes réactions inconscientes. Il montre comment tu vis tes émotions et ce dont tu as besoin pour te sentir en sécurité. Pour le calculer avec précision, il faut connaître ton heure de naissance."
     },
     elements: {
-      title: "Les Quatre Éléments",
-      description: "Chaque signe du zodiaque appartient à l'un des quatre éléments qui décrivent des qualités énergétiques fondamentales.",
+      title: "Les quatre éléments",
+      description: "Chaque signe du zodiaque appartient à l'un des quatre éléments, qui décrivent des qualités d'énergie fondamentales.",
       fire: { name: "Feu", traits: "Passion, énergie, courage, impulsivité", signs: "Bélier, Lion, Sagittaire" },
-      earth: { name: "Terre", traits: "Stabilité, praticité, endurance, sensualité", signs: "Taureau, Vierge, Capricorne" },
-      air: { name: "Air", traits: "Intellect, communication, flexibilité, social", signs: "Gémeaux, Balance, Verseau" },
+      earth: { name: "Terre", traits: "Stabilité, sens pratique, endurance, sensualité", signs: "Taureau, Vierge, Capricorne" },
+      air: { name: "Air", traits: "Intellect, communication, flexibilité, sociabilité", signs: "Gémeaux, Balance, Verseau" },
       water: { name: "Eau", traits: "Émotion, intuition, empathie, profondeur", signs: "Cancer, Scorpion, Poissons" }
     }
   },
   it: {
-    title: "Capire l'Astrologia",
-    subtitle: "Le basi dell'interpretazione zodiacale",
+    title: "Capire l'astrologia",
+    subtitle: "Le basi per interpretare i segni zodiacali",
     sunSign: {
-      title: "Cos'è il Segno Solare?",
+      title: "Cos'è il segno solare?",
       description: "Il tuo segno solare è determinato dalla data di nascita e rappresenta la tua essenza.",
-      details: "Il segno solare è l'elemento più noto del tuo tema natale. Mostra la tua personalità di base, lo scopo della vita e come ti esprimi nel mondo. Il sole rappresenta il tuo ego, la tua volontà e la tua identità cosciente. Quando qualcuno chiede 'Qual è il tuo segno?', di solito si riferisce al tuo segno solare."
+      details: "Il segno solare è l'elemento più noto del tuo tema natale. Mostra la tua personalità di base, ciò che ti motiva e il modo in cui ti esprimi nel mondo. Il Sole rappresenta il tuo io, la tua volontà e la tua identità consapevole. Quando qualcuno ti chiede 'Di che segno sei?', di solito intende il segno solare."
     },
     moonSign: {
-      title: "Cos'è il Segno Lunare?",
-      description: "Il tuo segno lunare è determinato dalla posizione della luna alla nascita e rivela la tua natura emotiva.",
-      details: "Il segno lunare rivela il tuo mondo interiore – i tuoi sentimenti, istinti e reazioni inconsce. Mostra come ti comporti emotivamente, cosa ti serve per sentirti sicuro. L'ora di nascita è necessaria per un calcolo preciso."
+      title: "Cos'è il segno lunare?",
+      description: "Il tuo segno lunare dipende dalla posizione della Luna al momento della nascita e rivela la tua natura emotiva.",
+      details: "Il segno lunare rivela il tuo mondo interiore: sentimenti, istinti e reazioni inconsce. Mostra come vivi le emozioni e di che cosa hai bisogno per sentirti al sicuro. Per un calcolo preciso serve l'ora di nascita."
     },
     elements: {
-      title: "I Quattro Elementi",
-      description: "Ogni segno zodiacale appartiene a uno dei quattro elementi che descrivono qualità energetiche fondamentali.",
+      title: "I quattro elementi",
+      description: "Ogni segno zodiacale appartiene a uno dei quattro elementi, che ne descrivono il temperamento di fondo.",
       fire: { name: "Fuoco", traits: "Passione, energia, coraggio, impulsività", signs: "Ariete, Leone, Sagittario" },
       earth: { name: "Terra", traits: "Stabilità, praticità, resistenza, sensualità", signs: "Toro, Vergine, Capricorno" },
-      air: { name: "Aria", traits: "Intelletto, comunicazione, flessibilità, sociale", signs: "Gemelli, Bilancia, Acquario" },
+      air: { name: "Aria", traits: "Intelletto, comunicazione, flessibilità, socievolezza", signs: "Gemelli, Bilancia, Acquario" },
       water: { name: "Acqua", traits: "Emozione, intuizione, empatia, profondità", signs: "Cancro, Scorpione, Pesci" }
     }
   },
   tr: {
     title: "Astrolojiyi Anlamak",
-    subtitle: "Zodyak yorumunun temelleri",
+    subtitle: "Burç yorumlarının temelleri",
     sunSign: {
       title: "Güneş Burcu Nedir?",
-      description: "Güneş burcunuz doğum tarihinize göre belirlenir ve özünüzü temsil eder.",
-      details: "Güneş burcu, doğum haritanızın en bilinen unsurudur. Temel kişiliğinizi, yaşam amacınızı ve kendinizi dünyada nasıl ifade ettiğinizi gösterir. Güneş, egonuzu, iradenizi ve bilinçli kimliğinizi temsil eder. Biri 'Burcun ne?' diye sorduğunda, genellikle güneş burcunuzu kastediyordur."
+      description: "Güneş burcun doğum tarihine göre belirlenir ve özünü temsil eder.",
+      details: "Güneş burcu, doğum haritanın en bilinen unsurudur. Temel kişiliğini, yaşam amacını ve kendini dünyaya nasıl ifade ettiğini gösterir. Güneş; egonu, iradeni ve bilinçli kimliğini temsil eder. Biri 'Burcun ne?' diye sorduğunda genellikle güneş burcunu kastediyordur."
     },
     moonSign: {
       title: "Ay Burcu Nedir?",
-      description: "Ay burcunuz, doğumunuzdaki ay konumuna göre belirlenir ve duygusal doğanızı ortaya koyar.",
-      details: "Ay burcu iç dünyanızı ortaya koyar – duygularınız, içgüdüleriniz ve bilinçsiz tepkileriniz. Duygusal olarak nasıl davrandığınızı, kendinizi güvende hissetmek için neye ihtiyacınız olduğunu gösterir. Doğru hesaplama için doğum saati gereklidir."
+      description: "Ay burcun, doğduğun anda Ay'ın bulunduğu burca göre belirlenir ve duygusal doğanı ortaya koyar.",
+      details: "Ay burcu iç dünyanı ortaya koyar: duygularını, içgüdülerini ve bilinçsiz tepkilerini. Duygusal olarak nasıl tepki verdiğini ve kendini güvende hissetmek için neye ihtiyaç duyduğunu gösterir. Doğru hesaplama için doğum saatin gerekir."
     },
     elements: {
       title: "Dört Element",
-      description: "Her zodyak burcu, temel enerji niteliklerini tanımlayan dört elementten birine aittir.",
+      description: "Her burç, temel enerji niteliklerini tanımlayan dört elementten birine aittir.",
       fire: { name: "Ateş", traits: "Tutku, enerji, cesaret, dürtüsellik", signs: "Koç, Aslan, Yay" },
       earth: { name: "Toprak", traits: "Kararlılık, pratiklik, dayanıklılık, duyusallık", signs: "Boğa, Başak, Oğlak" },
-      air: { name: "Hava", traits: "Zeka, iletişim, esneklik, sosyallik", signs: "İkizler, Terazi, Kova" },
+      air: { name: "Hava", traits: "Zekâ, iletişim, esneklik, sosyallik", signs: "İkizler, Terazi, Kova" },
       water: { name: "Su", traits: "Duygu, sezgi, empati, derinlik", signs: "Yengeç, Akrep, Balık" }
     }
   }

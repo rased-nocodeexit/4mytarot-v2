@@ -56,13 +56,13 @@ export function yesNoExplanation(language: Language, card: string, answer: YesNo
       maybe: `En una pregunta de sí o no, ${card} no da una señal clara: la respuesta depende de tu próximo paso.`,
     },
     it: {
-      yes: `In una domanda sì/no, ${card} indica sì: l'energia della carta sostiene il tuo intento.`,
-      no: `In una domanda sì/no, ${card} tende al no: osserva cosa ti frena o ti mette in guardia.`,
-      maybe: `In una domanda sì/no, ${card} non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo.`,
+      yes: `In una domanda sì o no, ${card} indica sì: l'energia della carta sostiene il tuo intento.`,
+      no: `In una domanda sì o no, ${card} tende al no: osserva cosa ti frena o ti mette in guardia.`,
+      maybe: `In una domanda sì o no, ${card} non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo.`,
     },
     fr: {
       yes: `Pour une question oui/non, ${card} signifie oui : l'énergie de la carte soutient ton projet.`,
-      no: `Pour une question oui/non, ${card} penche vers le non : regarde ce qui te freine ou t'avertit.`,
+      no: `Pour une question oui/non, ${card} penche vers le non : regarde ce qui te freine ou te met en garde.`,
       maybe: `Pour une question oui/non, ${card} ne donne pas de signal clair : la réponse dépend de ta prochaine étape.`,
     },
     tr: {

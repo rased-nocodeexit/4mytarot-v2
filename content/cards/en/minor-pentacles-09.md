@@ -22,7 +22,7 @@ Reversed, the card can suggest someone who is comfortable alone and unsure about
 
 ## Nine of Pentacles: yes or no?
 
-**Yes** – the Nine of Pentacles answers with a confident yes. The woman in the vineyard has already built what she needed, so the card favours questions about investing in yourself, enjoying a reward, becoming more independent or trusting the results of past work. "Should I treat myself to this trip?", "Am I ready to work for myself?" or "Is it time to live on my own?" all fit it well. Reversed, the yes stays, but ask whether the choice truly serves your wellbeing or is mostly about appearances. Ask your own question in the [one-card yes or no tarot](/en/yes-no-tarot/).
+**Yes** – the Nine of Pentacles answers with a confident yes. The woman in the vineyard has already built what she needed, so the card favors questions about investing in yourself, enjoying a reward, becoming more independent or trusting the results of past work. "Should I treat myself to this trip?", "Am I ready to work for myself?" or "Is it time to live on my own?" all fit it well. Reversed, the yes stays, but ask whether the choice truly serves your wellbeing or is mostly about appearances. Ask your own question in the [one-card yes or no tarot](/en/yes-no-tarot/).
 
 ## Nine of Pentacles as your card of the day
 

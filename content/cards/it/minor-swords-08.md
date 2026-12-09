@@ -1,5 +1,5 @@
 ---
-title: Otto di Spade Tarocchi: sentirsi bloccati, amore e sì o no
+title: Otto di Spade nei tarocchi: sentirsi bloccati, sì o no
 metaDescription: L'Otto di Spade tende al no finché ti senti in trappola. Cosa dice come sentimenti, come persona e rovesciato in amore, quando la benda inizia a scivolare.
 ---
 ## Simbolismo dell'Otto di Spade
@@ -12,7 +12,7 @@ Nel classico Rider-Waite-Smith, il mazzo disegnato da Pamela Colman Smith nel 19
 
 La benda che comincia a scivolare: è questa, spesso, l'immagine dell'Otto di Spade rovesciato in amore. In una coppia può essere il momento in cui ti accorgi che la frase "non posso dirgli come mi sento, si arrabbierebbe" non è una legge, ma un'abitudine. Oppure capite insieme che alcune regole che vi eravate imposti, come non parlare mai di soldi o di figli, vi stanno soffocando. La carta suggerisce che un margine di manovra c'è, anche se prima sembrava inesistente.
 
-A volte il rovesciato indica il contrario: il panico di chi sente le corde stringersi e reagisce in modo brusco, chiudendo una storia per paura invece che per scelta. Per chi è single, può segnare la fine di convinzioni come "non sono il tipo di persona che si innamora" o "tutti alla fine se ne vanno". Ogni piccolo gesto che contraddice quella frase allenta il nodo. Per il significato dritto, leggi la guida [l'Otto di Spade in amore: liberi di amare](/it/guida/carte/otto-di-spade-tarot-amore/).
+A volte il rovesciato indica il contrario: il panico di chi sente le corde stringersi e reagisce in modo brusco, chiudendo una storia per paura invece che per scelta. Per chi è single, può segnare la fine di convinzioni come "non sono il tipo di persona che si innamora" o "tutti alla fine se ne vanno". Ogni piccolo gesto che contraddice quella frase allenta il nodo. Per il significato dritto, leggi la guida all'[Otto di Spade in amore: liberi di amare](/it/guida/carte/otto-di-spade-tarot-amore/).
 
 ## Otto di Spade come sentimenti
 
@@ -56,4 +56,4 @@ Con [la Torre](/it/lessico/la-torre-tarot-lexikon/) accanto, il blocco dell'Otto
 
 ### L'Otto di Spade rovesciato è una carta positiva?
 
-Spesso viene letto in modo più favorevole, perché segna l'inizio della liberazione: la benda si allenta e le spade non sembrano più così minacciose. Il rovesciato però non garantisce un cambiamento immediato. Indica una presa di coscienza che va trasformata in azione. Se stai valutando una scelta difficile, la guida [l'Otto di Spade nelle decisioni](/it/guida/carte/otto-di-spade-tarot-decisione/) ti aiuta a distinguere i limiti reali da quelli mentali.
+Spesso viene letto in modo più favorevole, perché segna l'inizio della liberazione: la benda si allenta e le spade non sembrano più così minacciose. Il rovesciato però non garantisce un cambiamento immediato. Indica una presa di coscienza che va trasformata in azione. Se stai valutando una scelta difficile, la guida all'[Otto di Spade nelle decisioni](/it/guida/carte/otto-di-spade-tarot-decisione/) ti aiuta a distinguere i limiti reali da quelli mentali.

@@ -12,7 +12,7 @@ Conviene aclarar desde el principio para qué lo vas a usar. En 4mytarot.com ent
 
 ## La mejor baraja de tarot para principiantes
 
-Para empezar, la opción más práctica es la baraja Rider-Waite-Smith o una baraja basada en ella. Se publicó en 1909, con dibujos de Pamela Colman Smith bajo la dirección de Arthur Edward Waite, y tiene una ventaja decisiva: las 78 cartas muestran escenas. El Cinco de Copas no es solo un número y cinco copas, sino una figura de luto mirando tres copas derramadas mientras dos siguen en pie a su espalda. La imagen ya te cuenta la historia.
+Para empezar, la opción más práctica es la baraja Rider-Waite-Smith o una baraja basada en ella. Se publicó en 1909, con dibujos de Pamela Colman Smith bajo la dirección de Arthur Edward Waite, y tiene una ventaja decisiva: las 78 cartas muestran escenas. El Cinco de Copas no es solo un número y cinco copas, sino una figura enlutada que mira tres copas derramadas mientras otras dos siguen en pie a su espalda. La imagen ya te cuenta la historia.
 
 El Tarot de Marsella, la otra gran baraja clásica, es igual de valioso, pero sus cartas numeradas muestran solo los símbolos del palo dispuestos de forma ornamental. Para quien empieza, eso exige mucha más memoria.
 
@@ -45,7 +45,7 @@ Haz la prueba: cinco (crisis, pérdida) más Copas (emociones) da una pérdida e
 
 El ejercicio más eficaz es también el más sencillo. Cada mañana, saca una carta, por ejemplo con nuestra [carta del día](/es/carta-diaria/), y apunta tres cosas: qué ves en la imagen, qué palabra te viene a la cabeza y qué crees que podría tener que ver con tu día. Por la noche, vuelve a la carta y anota si algo de lo que pasó encaja con ella.
 
-En pocas semanas habrás visto buena parte de la baraja varias veces, siempre ligada a situaciones reales de tu vida. Ese recuerdo vivido se queda mucho mejor que cualquier lista. Al principio puedes leer todas las cartas al derecho; las invertidas pueden esperar hasta que te sientas cómodo con los significados básicos.
+En pocas semanas habrás visto buena parte de la baraja varias veces, siempre ligada a situaciones reales de tu vida. Lo que se vive se recuerda mucho mejor que cualquier lista. Al principio puedes leer todas las cartas al derecho; las invertidas pueden esperar hasta que te sientas cómodo con los significados básicos.
 
 ## Tiradas sencillas para principiantes
 

@@ -57,7 +57,7 @@ Astroloji şu konularda yol gösterici olamaz:
 - hukuki ve mali kararlar
 - birini burcuna göre işe almak, dışlamak ya da yargılamak
 
-"Akrepler kıskanç olur" türünden genellemeler, insanlara haksızlık etmenin kolay bir yoludur. Astroloji kendini düşünmek için kullanıldığında yararlı olabilir; başkalarını etiketlemek için kullanıldığında zarar verir. Aynı dürüstlüğü tarot için de savunuyoruz: [Tarot Neden Bir Tahmin DEĞİLDİR](/tr/rehber/tarot-keine-vorhersage/).
+"Akrepler kıskanç olur" türünden genellemeler, insanlara haksızlık etmenin kolay bir yoludur. Astroloji kendini düşünmek için kullanıldığında yararlı olabilir; başkalarını etiketlemek için kullanıldığında zarar verir. Aynı dürüstlüğü tarot için de savunuyoruz: [Tarot neden kehanet değildir?](/tr/rehber/tarot-keine-vorhersage/).
 
 ## Sık sorulan sorular
 

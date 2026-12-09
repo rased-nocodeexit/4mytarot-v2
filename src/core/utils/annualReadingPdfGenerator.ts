@@ -1,5 +1,5 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText } from '@core/utils/pdfUtils';
+import { drawEmojiText, pdfDateLocale, pdfMonthNames } from '@core/utils/pdfUtils';
 import { cardImages } from '@core/data/tarotCardImages';
 import { AnnualCard, MonthlyImpulse } from '@core/types/personalContent';
 import { CardEnergyType, SuitDistribution, SuitEnergyType, getSuitFromId } from '@core/utils/cardEnergyAnalysis';
@@ -84,16 +84,6 @@ interface AnnualReadingPdfOptions {
   suitDistribution?: SuitDistribution;
 }
 
-// Month names by language
-const MONTH_NAMES: Record<string, string[]> = {
-  de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
-  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
-  fr: ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre'],
-  es: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'],
-  it: ['Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno', 'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre'],
-  tr: ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'],
-};
-
 // Helper to load image as base64
 const loadImageAsBase64 = async (src: string): Promise<string | null> => {
   return new Promise((resolve) => {
@@ -150,7 +140,7 @@ export async function generateAnnualReadingPdf(options: AnnualReadingPdfOptions)
   const textMuted = [156, 163, 175] as [number, number, number];
   const cardBg = [40, 35, 55] as [number, number, number];
 
-  const monthNames = MONTH_NAMES[language] || MONTH_NAMES.de;
+  const monthNames = pdfMonthNames(language);
 
   // =====================
   // PAGE 1: Title Page
@@ -193,7 +183,7 @@ export async function generateAnnualReadingPdf(options: AnnualReadingPdfOptions)
   pdf.setFontSize(10);
   pdf.setTextColor(...textMuted);
   const createdDate = new Date(createdAt);
-  pdf.text(`${t('annualReading.createdOn')}: ${createdDate.toLocaleDateString(language === 'de' ? 'de-DE' : 'en-US')}`, pageWidth / 2, yPos, { align: 'center' });
+  pdf.text(`${t('annualReading.createdOn')}: ${createdDate.toLocaleDateString(pdfDateLocale(language))}`, pageWidth / 2, yPos, { align: 'center' });
   yPos += 20;
 
   // Decorative line

@@ -1,6 +1,6 @@
 ---
-title: Le Dragon chinois : caractère, amour, travail et années
-metaDescription: Le Dragon du zodiaque chinois : charisme, ambition, zones d'ombre, meilleures et plus difficiles affinités, travail et argent, années du Dragon avec leur élément et l'année 2026.
+title: Signe chinois du Dragon : caractère, amour et années
+metaDescription: Le Dragon en astrologie chinoise : charisme, ambition, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Dragon est le cinquième signe du zodiaque chinois et le seul animal mythique du cycle. En Chine, il n'a rien du monstre des légendes européennes : il symbolise la puissance bienfaisante, la pluie qui nourrit les récoltes et, longtemps, l'autorité impériale. Les personnes nées sous ce signe dégagent souvent une présence que l'on remarque immédiatement.
 
@@ -32,7 +32,7 @@ Avec l'argent, il voit grand. Il peut gagner beaucoup, mais aussi dépenser larg
 
 ### Années du Dragon et éléments
 
-Les années du Dragon de 1924 à 2032 sont :
+Voici les années du Dragon entre 1924 et 2032, avec leur élément :
 
 - 1928 – Dragon de Terre
 - 1940 – Dragon de Métal
@@ -50,9 +50,9 @@ Le calendrier chinois fait commencer l'année au Nouvel An chinois, entre le 21 
 
 Le 17 février 2026 a ouvert l'année du Cheval de Feu, qui durera jusqu'au 5 février 2027, veille du début de l'année de la Chèvre de Feu. Entre le Dragon et le Cheval, la tradition ne note ni affinité particulière ni conflit : c'est une relation neutre. Cette neutralité laisse de la place à tes propres choix plutôt qu'à un climat imposé. L'énergie vive du Cheval peut stimuler tes projets ; la question est de savoir lesquels méritent d'être menés jusqu'au bout. L'[horoscope chinois](/fr/horoscope-chinois/) et l'[analyse de compatibilité Est-Ouest](/fr/analyse-compatibilite/) complètent ce regard.
 
-### Le Dragon dans l'année de la Chèvre de Feu 2027
+### Le Dragon en 2027, année de la Chèvre de Feu
 
-L'année de la Chèvre de Feu, tige et branche *Ding Wei*, s'étend du 6 février 2027 au 25 janvier 2028. Comme l'année du Cheval avant elle, la Chèvre n'entretient avec le Dragon aucune relation traditionnelle forte : ni trio d'harmonie, ni ami secret, ni opposition. L'année ne te met donc pas au défi de façon directe ; elle colore plutôt l'ambiance générale, avec un Feu yin plus doux et plus intérieur que les flammes du Cheval.
+L'année de la Chèvre de Feu (tronc céleste et branche terrestre *Ding Wei*) s'étend du 6 février 2027 au 25 janvier 2028. Comme l'année du Cheval avant elle, la Chèvre n'entretient avec le Dragon aucune relation traditionnelle forte : ni trio d'harmonie, ni ami secret, ni opposition. L'année ne te met donc pas au défi de façon directe ; elle colore plutôt l'ambiance générale, avec un Feu yin plus doux et plus intérieur que les flammes du Cheval.
 
 Pour un signe qui aime les grandes scènes, cette ambiance peut sembler feutrée. Ce qui compte cette année se joue moins sur la visibilité que sur la qualité des relations, le soin apporté aux détails et la patience. Une question à te poser : quels projets as-tu lancés avec éclat sans leur donner le temps de s'enraciner ?
 
@@ -60,4 +60,4 @@ En amour, la Chèvre invite à la tendresse et au partage du quotidien. Ton part
 
 Au travail, l'année valorise la coopération. Ton leadership naturel gagne en force quand il met en avant le travail des autres plutôt que le tien. Confier une décision importante à quelqu'un de confiance est une façon de grandir, pas de reculer.
 
-Côté bien-être, le Dragon s'impose souvent des attentes très hautes. Un petit rituel peut t'aider : à la fin de chaque mois, note une chose qui n'a pas marché et ce qu'elle t'a appris, sans te juger. Ce petit exercice t'aide à vivre l'imperfection comme une étape normale, et l'année de la Chèvre s'y prête particulièrement bien.
+Côté bien-être, le Dragon s'impose souvent des attentes très hautes. Un petit rituel peut t'aider : à la fin de chaque mois, note une chose qui n'a pas marché et ce qu'elle t'a appris, sans te juger. Cet exercice t'aide à vivre l'imperfection comme une étape normale, et l'année de la Chèvre s'y prête particulièrement bien.

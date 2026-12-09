@@ -16,7 +16,7 @@ For singles, the reversed card can show walls that once protected you and now ke
 
 ## Seven of Wands as feelings
 
-If you draw the Seven of Wands on the question "what do they feel for me?", the card often shows protective feelings. The person may stand up for you, feel strongly about the connection, and be ready to defend it against doubters. At the same time, they may be guarded: they care, but they keep a shield up, perhaps because they have been hurt before or because their situation is complicated.
+If you draw the Seven of Wands for the question "what do they feel for me?", the card often shows protective feelings. The person may stand up for you, feel strongly about the connection, and be ready to defend it against doubters. At the same time, they may be guarded: they care, but they keep a shield up, perhaps because they have been hurt before or because their situation is complicated.
 
 Reversed, the card can suggest someone who feels overwhelmed, unsure whether the connection is worth the struggle, or tired of having to justify it. Read this as a possible direction, not as certain insight into another person's feelings. A calm, honest conversation will tell you more than any card can.
 

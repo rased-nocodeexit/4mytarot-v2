@@ -1,5 +1,5 @@
 ---
-title: Il Sole Tarocchi: come persona, carta dell'anno e sì o no
+title: Il Sole nei tarocchi: come persona, carta dell'anno, sì o no
 metaDescription: Il Sole nei tarocchi dice sì. Cosa rivela come sentimenti, come persona e carta dell'anno, e perché rovesciato in amore chiede meno facciata e più sincerità.
 ---
 ## Simbolismo del Sole: cosa mostra la carta

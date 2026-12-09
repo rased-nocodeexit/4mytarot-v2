@@ -4,7 +4,7 @@ metaDescription: The Empress leans towards yes. See what she means as feelings, 
 ---
 ## The Empress symbolism: what the card shows
 
-Few cards in the classic Rider-Waite-Smith deck feel as relaxed as card III. In Pamela Colman Smith's 1909 design, The Empress reclines on soft cushions in the open air, with ripening wheat growing in front of her and a forest behind, where a waterfall feeds a stream. She wears a crown of twelve stars and a robe patterned with pomegranates, holds a sceptre, and beside her rests a heart-shaped shield bearing the symbol of Venus.
+Few cards in the classic Rider-Waite-Smith deck feel as relaxed as card III. In Pamela Colman Smith's 1909 design, The Empress reclines on soft cushions in the open air, with ripening wheat growing in front of her and a forest behind, where a waterfall feeds a stream. She wears a crown of twelve stars and a robe patterned with pomegranates, holds a scepter, and beside her rests a heart-shaped shield bearing the symbol of Venus.
 
 The wheat shows a harvest that cannot be rushed: it grows in its own season, and her task is to tend it, not to force it. The flowing water links feeling with growth, as if emotion itself were irrigating the field. The twelve stars are often read as the twelve months or the signs of the zodiac, the full cycle of a year. Venus brings love, beauty and the pleasure of the senses into the picture. And the posture matters too: she is not working hard or guarding anything. She receives, and that openness is part of what makes things grow around her.
 
@@ -12,7 +12,7 @@ The wheat shows a harvest that cannot be rushed: it grows in its own season, and
 
 Reversed, The Empress in love often asks who is looking after the person who looks after everyone. In a couple, one partner may have slipped into a parenting role, managing meals, birthdays and moods while their own needs disappear. Or the relationship has become pure logistics, with the house, the children and the calendar running smoothly and no time left for touch, play or pleasure. The card can also show care that has turned into smothering, where affection comes with conditions.
 
-For singles, the reversed card may describe putting yourself last: being the generous friend for everyone else while feeling unlovable in private. It can also point to hoping a partner will fill an emptiness that would be better tended first by you. A small, concrete act of self-care is often the most romantic thing the card can suggest. For the upright side of her love story, read [The Empress in love and relationships](/en/guide/cards/the-empress-tarot-love/).
+For singles, the reversed card may describe putting yourself last: being the generous friend to everyone else while feeling unlovable in private. It can also point to hoping a partner will fill an emptiness that would be better tended first by you. A small, concrete act of self-care is often the most romantic thing the card can suggest. For the upright side of her love story, read [The Empress in love and relationships](/en/guide/cards/the-empress-tarot-love/).
 
 ## The Empress as feelings
 
@@ -22,7 +22,7 @@ Reversed, affection is probably still there, but the person may feel drained or 
 
 ## The Empress: yes or no?
 
-**Yes**. The Empress gives a generous yes, especially to questions about growing something: "Should I start this project?", "Is it a good time to move in together?", "Should I plant the garden I keep talking about?" Her yes tends to ripen rather than arrive overnight, so expect results that need tending. Reversed, the answer is still yes, but with a practical check: do you have the energy, time and support to nourish what you are starting, or will it draw on reserves you do not have right now? Ask about your own situation with the [yes or no tarot](/en/yes-no-tarot/).
+**Yes** – The Empress gives a generous yes, especially to questions about growing something: "Should I start this project?", "Is it a good time to move in together?", "Should I plant the garden I keep talking about?" Her yes tends to ripen rather than arrive overnight, so expect results that need tending. Reversed, the answer is still yes, but with a practical check: do you have the energy, time and support to nourish what you are starting, or will it draw on reserves you do not have right now? Ask about your own situation with the [yes or no tarot](/en/yes-no-tarot/).
 
 ## The Empress as your card of the day
 
@@ -34,7 +34,7 @@ As a person, The Empress describes someone who makes others feel at home, whatev
 
 ## The Empress for health and wellbeing
 
-In questions about wellbeing, The Empress points to nourishment in the broadest sense: food that feels good, enough rest, time in nature and a kinder relationship with your body. She favours gentle rhythms over strict programmes and pleasure over punishment. Reversed or in a tense reading, she can be a reminder that caring for others has crowded out caring for yourself. The card is a mirror for reflection and does not stand in for medical advice; for any health concern, please talk to a doctor.
+In questions about wellbeing, The Empress points to nourishment in the broadest sense: food that feels good, enough rest, time in nature and a kinder relationship with your body. She favors gentle rhythms over strict programmes and pleasure over punishment. Reversed or in a tense reading, she can be a reminder that caring for others has crowded out caring for yourself. The card is a mirror for reflection and does not stand in for medical advice; for any health concern, please talk to a doctor.
 
 ## The Empress as your year card
 

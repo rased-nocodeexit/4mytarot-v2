@@ -1,5 +1,5 @@
 ---
-title: Il Mago tarocchi: come persona, sentimenti e sì o no
+title: Il Mago nei tarocchi: come persona, sentimenti e sì o no
 metaDescription: Il Mago risponde sì alle domande che dipendono da te. Scopri cosa prova chi lo rappresenta, il Mago rovesciato in amore e come carta dell'anno.
 ---
 ## Simbolismo del Mago
@@ -10,7 +10,7 @@ Il gesto delle braccia è il cuore della carta: ciò che si concepisce in alto d
 
 ## Il Mago rovesciato in amore
 
-Quando Il Mago esce capovolto in una lettura d'amore, il tema è la distanza tra parole e fatti. In una coppia può trattarsi di promesse brillanti che non arrivano mai a terra, come "il mese prossimo partiamo" o "da lunedì cambio", ripetute finché l'altra persona smette di crederci. A volte la carta indica anche un gioco di seduzione usato per evitare un discorso serio: il fascino sposta l'attenzione invece di chiarire. Non è un verdetto sulla relazione, ma l'invito a chiedersi se state comunicando o recitando.
+Quando Il Mago esce rovesciato in una lettura d'amore, il tema è la distanza tra parole e fatti. In una coppia può trattarsi di promesse brillanti che non arrivano mai a terra, come "il mese prossimo partiamo" o "da lunedì cambio", ripetute finché l'altra persona smette di crederci. A volte la carta indica anche un gioco di seduzione usato per evitare un discorso serio: il fascino sposta l'attenzione invece di chiarire. Non è un verdetto sulla relazione, ma l'invito a chiedersi se state comunicando o recitando.
 
 Per chi è single, la carta rovesciata può descrivere un'immagine curata con troppa attenzione, il profilo perfetto nell'app o la conversazione studiata a tavolino, che lascia poco spazio a chi sei davvero. Oppure c'è qualcuno che incanta con le parole ma resta vago su tutto il resto. Osserva la coerenza nel tempo più che il primo effetto. Il lato dritto è raccontato nell'articolo [Il Mago e il suo potere in amore](/it/guida/carte/il-mago-tarot-amore/).
 

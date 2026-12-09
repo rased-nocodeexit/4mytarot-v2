@@ -1,5 +1,5 @@
 ---
-title: Zodiac Sign Compatibility: How the Zodiac Sign Comparison Works
+title: Zodiac Sign Compatibility: Elements, Modalities and Limits
 metaDescription: How zodiac sign compatibility works: the four elements, the three modalities, sun sign versus moon sign, example pairs and the limits of comparing two signs.
 ---
 A zodiac sign comparison looks at two sun signs and asks how their typical styles fit together: how they handle feelings, conflict, pace and closeness. Astrology describes this mainly with two building blocks, the element and the modality of each sign. Knowing them helps you understand why a pairing is described as easy or challenging, instead of just accepting a score.
@@ -35,10 +35,10 @@ You can explore every sign in more detail on its own page, for example [Taurus](
 
 ### Sun sign vs. moon sign
 
-The sun sign, the one usually meant by "your sign", describes the conscious personality and how someone presents themselves. The moon sign describes emotional needs: what someone needs to feel safe and how they react under stress. Two people whose sun signs clash can still get along well if their moon signs fit, and the other way round. If you know your birth time, the [moon signs](/en/moon-signs/) add an important layer. The [East-West compatibility analysis](/en/compatibility-analysis/) combines sun sign, moon sign and Chinese sign for both people.
+The sun sign, the one usually meant by "your sign", describes the conscious personality and how someone presents themselves. The moon sign describes emotional needs: what someone needs to feel safe and how they react under stress. Two people whose sun signs clash can still get along well if their moon signs fit, and vice versa. If you know your birth time, the [moon signs](/en/moon-signs/) add an important layer. The [East-West compatibility analysis](/en/compatibility-analysis/) combines the sun sign, moon sign and Chinese zodiac sign of both people.
 
 ### What a zodiac comparison can and cannot tell you
 
 A sun sign comparison is a starting point for conversation, not a verdict on a relationship. A huge number of people share each sun sign, and the sign says nothing about upbringing, values, life situation or how two people actually treat each other. Our guide on [what astrology can and cannot do](/en/guide/astrologie-grenzen/) looks at this honestly.
 
-Used well, the comparison gives you a shared language. Ask each other: "Do you recognise yourself in this description? Where do you feel the difference in pace between us?" Those questions often bring more insight than any compatibility percentage.
+Used well, the comparison gives you a shared language. Ask each other: "Do you recognize yourself in this description? Where do you feel the difference in pace between us?" Those questions often bring more insight than any compatibility percentage.

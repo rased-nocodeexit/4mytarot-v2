@@ -1,5 +1,5 @@
 ---
-title: Dos de Espadas Tarot: indecisión, sí o no y amor invertido
+title: Dos de Espadas Tarot: sí o no e invertido en el amor
 metaDescription: El Dos de Espadas responde quizás: la decisión sigue en tus manos. Qué siente alguien con esta carta, cómo es como persona y qué pide invertido en el amor.
 ---
 ## Simbolismo del Dos de Espadas
@@ -10,7 +10,7 @@ La venda es la clave de la escena: ella misma ha decidido no mirar, quizá para 
 
 ## Dos de Espadas invertido en el amor
 
-Cuando el Dos de Espadas sale invertido en una pregunta de amor, el punto muerto ya no se sostiene. En pareja puede ser ese tema que lleváis meses esquivando, como iros a vivir juntos, tener o no hijos o cómo repartir el tiempo con la familia, y que ahora asoma en cada conversación aunque habléis de otra cosa. La venda empieza a caerse: aparece información que no querías ver, o una de las dos personas se cansa de esperar a que la otra decida. Puede incomodar, pero también desbloquea; por fin se puede hablar de lo que hay.
+Cuando el Dos de Espadas sale invertido en una pregunta de amor, el punto muerto ya no se sostiene. En pareja puede ser ese tema que llevan meses esquivando, como irse a vivir juntos, tener o no hijos o cómo repartir el tiempo con la familia, y que ahora asoma en cada conversación aunque hablen de otra cosa. La venda empieza a caerse: aparece información que no querías ver, o una de las dos personas se cansa de esperar a que la otra decida. Puede incomodar, pero también desbloquea; por fin se puede hablar de lo que hay.
 
 Para quien está sin pareja, la carta invertida describe a menudo el cansancio de dudar entre dos personas, o entre alguien del pasado y la posibilidad de conocer a alguien nuevo. A veces la indecisión ya ha decidido por ti, porque una de las opciones se ha ido enfriando sola. Pregúntate qué elegirías si nadie fuera a enterarse. Para la lectura al derecho, lee [el Dos de Espadas en el amor y la indecisión sentimental](/es/guia/cartas/dos-de-espadas-tarot-amor/).
 

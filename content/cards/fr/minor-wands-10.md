@@ -1,6 +1,6 @@
 ---
-title: Dix de Bâtons Tarot : amour inversé, oui ou non et personne
-metaDescription: Le Dix de Bâtons répond non. Son sens inversé en amour, en sentiments et en tant que personne, quand la charge mentale du couple pèse sur une seule personne.
+title: Dix de Bâtons Tarot : inversé en amour, oui ou non, personne
+metaDescription: Le Dix de Bâtons répond non. Son sens inversé en amour, en sentiments et en tant que personne, quand la charge mentale du couple repose sur l'un des deux.
 ---
 ## Symbolisme du Dix de Bâtons
 
@@ -12,7 +12,7 @@ La scène se lit comme la fin d'une histoire commencée avec l'As. Le feu des B�
 
 Inversé en amour, le Dix de Bâtons met souvent le doigt sur la répartition des tâches invisibles. Dans un couple, ce peut être celui ou celle qui pense aux rendez-vous chez le dentiste, aux cadeaux d'anniversaire de la belle-famille et au frigo vide, pendant que l'autre ne remarque rien. La carte inversée peut décrire le moment où cette personne craque, ou au contraire celui où elle ose enfin dire « je ne peux plus tout porter » et où la charge se redistribue. Les deux situations ouvrent une conversation nécessaire.
 
-Pour les célibataires, la carte renversée parle volontiers d'un agenda si rempli qu'une rencontre n'y trouverait pas de place, ou d'une ancienne relation dont on traîne encore les conflits. Poser un bâton, ici, peut signifier libérer une soirée par semaine ou clore une histoire qui continue à peser. L'article sur [le Dix de Bâtons en amour](/fr/guide/cartes/dix-de-batons-tarot-amour/) développe la lecture à l'endroit.
+Pour les célibataires, la carte inversée parle volontiers d'un agenda si rempli qu'une rencontre n'y trouverait pas de place, ou d'une ancienne relation dont on traîne encore les conflits. Poser un bâton, ici, peut signifier libérer une soirée par semaine ou clore une histoire qui continue à peser. L'article sur [le Dix de Bâtons en amour](/fr/guide/cartes/dix-de-batons-tarot-amour/) développe la lecture à l'endroit.
 
 ## Dix de Bâtons en sentiments
 
@@ -22,7 +22,7 @@ Inversé, le tableau change : la personne commence à poser ses fardeaux. Elle p
 
 ## Dix de Bâtons : oui ou non ?
 
-**Non** – le Dix de Bâtons conseille de ne pas ajouter de poids à ce que tu portes déjà. Quand la question est « Dois-je accepter ce projet supplémentaire ? », « Est-ce que je reprends l'organisation de la fête de famille ? » ou « Faut-il signer pour plus d'heures ? », la carte répond non, du moins pas dans ces conditions. Inversée, la réponse reste un non, mais il prend un sens libérateur : refuser quelque chose, c'est ici retrouver de l'air. Tu peux poser ta propre question au [tarot oui ou non](/fr/tarot-oui-non/).
+**Non** – le Dix de Bâtons conseille de ne pas ajouter de poids à ce que tu portes déjà. Quand la question est « Dois-je accepter ce projet supplémentaire ? », « Est-ce que je reprends l'organisation de la fête de famille ? » ou « Faut-il signer pour plus d'heures ? », la carte répond non, du moins pas dans ces conditions. Inversée, la réponse reste un non, mais elle prend un sens libérateur : refuser quelque chose, c'est ici retrouver de l'air. Tu peux poser ta propre question au [tarot oui ou non](/fr/tarot-oui-non/).
 
 ## Dix de Bâtons comme carte du jour
 

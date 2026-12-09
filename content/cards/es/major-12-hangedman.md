@@ -22,7 +22,7 @@ Invertido, El Colgado puede indicar que esa indecisión se ha vuelto cómoda y q
 
 ## El Colgado: ¿sí o no?
 
-**Quizás** – El Colgado deja la respuesta en el aire porque la situación todavía no está madura. Suele faltar una pieza: información que llegará más tarde, la decisión de otra persona o un cambio de enfoque por tu parte. La carta responde especialmente bien a preguntas de tiempo y de actitud, como «¿Es buen momento para insistir?» o «¿Espero su respuesta antes de aceptar otra oferta?». Invertido, el quizás se inclina hacia la prudencia: revisa si estás esperando por miedo más que por estrategia. Puedes plantear tu pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
+**Quizás**. El Colgado deja la respuesta en el aire porque la situación todavía no está madura. Suele faltar una pieza: información que llegará más tarde, la decisión de otra persona o un cambio de enfoque por tu parte. La carta responde especialmente bien a preguntas de tiempo y de actitud, como «¿Es buen momento para insistir?» o «¿Espero su respuesta antes de aceptar otra oferta?». Invertido, el quizás se inclina hacia la prudencia: revisa si estás esperando por miedo más que por estrategia. Puedes plantear tu pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 
 ## El Colgado como carta del día
 

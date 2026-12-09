@@ -5,13 +5,13 @@ reflectionQuestions: ["Elimde olan ama henüz kullanmadığım hangi beceri kari
 notMeanings: ["Hiç çaba göstermeden işlerin sihirli bir şekilde yoluna gireceği anlamına gelmez.", "Kesin bir terfi, zam ya da iş teklifi garantisi değildir.", "Hedefe ulaşmak için başkalarını manipüle etmenin uygun olduğu anlamına gelmez."]
 lifeSituations: ["Kendi işini kurmak ya da yan proje başlatmak için uzun süredir fikir biriktiriyorsun.", "Önemli bir iş görüşmesine, sunuma veya maaş pazarlığına hazırlanıyorsun.", "Ekipte bir projeyi üstlenip liderlik gösterme fırsatı önüne çıktı.", "Birçok yeteneğin var ama hangisine odaklanacağını bilemiyorsun."]
 ---
-Büyücü tarot kariyer okumasında karşına çıktığında, iş hayatında başlatma gücünün senin elinde olduğunu söyler. Büyücü anlamı kariyerde basittir ama talepkardır: ihtiyacın olan beceriler, bilgi ve kaynaklar zaten masanda duruyor, şimdi onları bilinçli bir şekilde bir araya getirme zamanı. Bu yazıda kartın düz ve ters yorumunu, iş arama, mevcut işin, para konuları ve atabileceğin somut adımlar üzerinden ele alıyoruz.
+Büyücü tarot kariyer okumasında karşına çıktığında, iş hayatında başlatma gücünün senin elinde olduğunu söyler. Büyücü anlamı kariyerde basittir ama talepkârdır: ihtiyacın olan beceriler, bilgi ve kaynaklar zaten masanda duruyor, şimdi onları bilinçli bir şekilde bir araya getirme zamanı. Bu yazıda kartın düz ve ters yorumunu iş arama, mevcut işin ve para konuları üzerinden ele alıyor, atabileceğin somut adımları gösteriyoruz.
 
 ## Büyücü Kartının Görseli Kariyer İçin Ne Anlatıyor?
 
 Büyücü, Büyük Arkana'nın 1 numaralı kartıdır. Bir, ilk adımın, fikrin eyleme dönüştüğü anın sayısıdır. Rider-Waite destesinde Büyücü sağ elindeki asayı göğe kaldırır, sol eliyle yeri işaret eder. Bu "yukarıda ne varsa aşağıda da o" duruşu, kafandaki vizyonu somut bir işe dönüştürme yeteneğini gösterir.
 
-Önündeki masada dört takımın sembolü yan yana durur: ateşin asası, suyun kupası, havanın kılıcı ve toprağın tılsımı. Kariyer dilinde bunlar motivasyon, insan ilişkileri, analitik düşünce ve maddi kaynaklardır. Başının üzerindeki sonsuzluk işareti sınırsız potansiyeli, beyaz iç giysinin üzerindeki kırmızı cüppe ise niyetin saflığıyla birleşen tutkuyu anlatır.
+Önündeki masada dört serinin sembolü yan yana durur: ateşin asası, suyun kupası, havanın kılıcı ve toprağın tılsımı. Kariyer dilinde bunlar motivasyon, insan ilişkileri, analitik düşünce ve maddi kaynaklardır. Başının üzerindeki sonsuzluk işareti sınırsız potansiyeli, beyaz iç giysinin üzerindeki kırmızı cüppe ise niyetin saflığıyla birleşen tutkuyu anlatır.
 
 ## Büyücü Kariyerde Düz: Başlatma ve Ustalık
 

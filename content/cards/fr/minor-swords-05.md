@@ -1,6 +1,6 @@
 ---
-title: Cinq d'Épées Tarot : amour inversé, sentiments et oui ou non
-metaDescription: Le Cinq d'Épées répond plutôt non. Ce qu'il dit des sentiments, de la personne et de l'amour inversé, quand avoir raison coûte plus cher que la dispute.
+title: Cinq d'Épées Tarot : inversé en amour, sentiments, oui ou non
+metaDescription: Le Cinq d'Épées répond plutôt non. Son sens en sentiments, en tant que personne et inversé en amour, quand avoir raison coûte plus cher que la dispute.
 ---
 ## Symbolisme du Cinq d'Épées
 
@@ -22,7 +22,7 @@ Inversé, le Cinq d'Épées suggère plutôt un adoucissement : la personne regr
 
 ## Cinq d'Épées : oui ou non ?
 
-**Non** – le Cinq d'Épées penche vers le non, parce que la victoire qu'il montre laisse plus de dégâts que de gains. Si tu demandes « Dois-je insister pour qu'il ou elle reconnaisse ses torts ? » ou « Faut-il accepter ce poste obtenu en écrasant un collègue ? », la carte invite à mesurer le prix avant de foncer. Inversée, la réponse reste un non, mais elle s'ouvre vers une autre option : renoncer au combat pour trouver un accord. Elle répond bien aux questions de conflit, de négociation ou de rivalité. Pose ta propre question au [tarot oui ou non en une carte](/fr/tarot-oui-non/).
+**Non** – le Cinq d'Épées penche vers le non, parce que la victoire qu'il montre laisse plus de dégâts que de gains. Si tu demandes « Dois-je insister pour qu'il ou elle reconnaisse ses torts ? » ou « Faut-il accepter ce poste obtenu en écrasant un collègue ? », la carte invite à mesurer le prix avant de foncer. Inversée, la réponse reste un non, mais elle s'ouvre sur une autre option : renoncer au combat pour trouver un accord. Elle répond bien aux questions de conflit, de négociation ou de rivalité. Pose ta propre question au [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 
 ## Cinq d'Épées comme carte du jour
 

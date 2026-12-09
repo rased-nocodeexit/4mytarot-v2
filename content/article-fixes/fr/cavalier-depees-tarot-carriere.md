@@ -9,13 +9,13 @@ Le Cavalier d'Épées au tarot, dans le travail, annonce une période d'action r
 
 ## Le Cavalier d'Épées au travail : la signification à l'endroit
 
-Dans le tarot Rider-Waite, un chevalier en armure charge à pleine vitesse sur un cheval blanc lancé au galop. Il brandit son épée vers le ciel, sa cape rouge flotte derrière lui. Les arbres sont pliés par le vent, les nuages filent et des oiseaux dispersés traversent le ciel. Tout dans cette image parle de mouvement et d'urgence.
+Dans le tarot Rider-Waite, un chevalier en armure charge à pleine vitesse sur un cheval blanc lancé au galop. Il brandit son épée vers le ciel, sa cape rouge flotte derrière lui. Les arbres ploient sous le vent, les nuages filent et des oiseaux dispersés traversent le ciel. Tout dans cette image parle de mouvement et d'urgence.
 
 Au travail, cette carte décrit une énergie de conquête. Les Épées sont liées à l'élément air : l'intellect, la stratégie, la communication. Le Cavalier est la figure de l'action dans chaque série, et celui des Épées est le plus rapide de tous. Il sait ce qu'il veut, il pense vite, il parle franchement et il avance sans attendre l'approbation des autres.
 
 Regarde aussi les détails du harnais : des oiseaux et des papillons y sont dessinés, symboles de l'air et des idées qui volent vite. Ils rappellent que ton principal outil professionnel en ce moment est ton esprit. Ce ne sont pas les muscles ni la patience qui feront la différence, mais la rapidité de ton analyse et la netteté de ta communication.
 
-À l'endroit, c'est un excellent signe pour sortir d'une période de stagnation. Ton esprit est clair, tes idées sont tranchantes, et tu as l'énergie nécessaire pour les défendre. L'ambition t'emporte vers le succès si tu gardes les yeux ouverts.
+À l'endroit, c'est un excellent signe pour sortir d'une période de stagnation. Ton esprit est clair, tes idées sont tranchantes, et tu as l'énergie nécessaire pour les défendre. L'ambition peut te porter loin si tu gardes les yeux ouverts.
 
 ## Recherche d'emploi et candidatures
 
@@ -31,11 +31,11 @@ Dans ton poste actuel, le Cavalier d'Épées montre une période de forte produc
 
 Avec tes collègues, la carte demande de la vigilance. Ta franchise peut être perçue comme de la brusquerie, et ta vitesse peut laisser les autres derrière toi. Le cheval lancé au galop ne regarde pas qui il dépasse. Si tu veux que ton élan soit suivi, explique où tu vas et donne aux autres le temps de comprendre.
 
-Le Cavalier peut aussi représenter une personne de ton entourage professionnel : un collègue ambitieux, un manager pressé ou un client exigeant qui veut des résultats immédiats. Apprendre à travailler avec cette énergie plutôt que contre elle sera utile.
+Le Cavalier peut aussi représenter une personne de ton entourage professionnel : un collègue ambitieux, un manager pressé ou un client exigeant qui veut des résultats immédiats. Tu gagneras à composer avec cette énergie plutôt qu'à lutter contre elle.
 
 ## Argent et finances
 
-Sur le plan financier, le Cavalier d'Épées parle de décisions rapides. Il peut favoriser une négociation salariale menée avec aplomb ou la saisie d'une opportunité qui demande de réagir vite. Ta capacité à argumenter est un atout pour défendre ta valeur.
+Sur le plan financier, le Cavalier d'Épées parle de décisions rapides. Il peut favoriser une négociation salariale menée avec aplomb ou une occasion qu'il faut saisir sans tarder. Ta capacité à argumenter est un atout pour défendre ta valeur.
 
 Mais cette carte met aussi en garde contre les achats impulsifs et les décisions financières prises sous le coup de l'enthousiasme. Avant de t'engager, accorde-toi un temps de vérification, même court. Le tarot ne prédit pas de résultat financier ; il te rappelle simplement que la vitesse doit s'accompagner d'un minimum de stratégie.
 

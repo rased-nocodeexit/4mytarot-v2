@@ -1,5 +1,5 @@
 ---
-title: Sette di Denari tarocchi: sì o no, tempi e carta del giorno
+title: Sette di Denari nei tarocchi: sì o no e carta del giorno
 metaDescription: Il Sette di Denari risponde forse: il raccolto non è ancora pronto. Cosa dice come sentimenti, come persona e rovesciato in amore, quando l'attesa logora.
 ---
 ## Simbolismo del Sette di Denari
@@ -12,7 +12,7 @@ La carta coglie un momento preciso del ciclo agricolo, quello in cui la semina �
 
 Rovesciato, il Sette di Denari in amore parla spesso di impazienza o di un investimento emotivo che non sembra rendere. In una coppia può emergere dopo qualche anno, quando uno dei due si chiede "dove stiamo andando?" e l'altro non ha ancora una risposta: convivenza, matrimonio, figli restano argomenti rimandati. Può anche descrivere la frustrazione di chi sente di dare molto senza vedere cambiamenti.
 
-Per i single, la carta capovolta riflette spesso la stanchezza degli appuntamenti: tante conoscenze avviate, poche che crescono, e la tentazione di mollare tutto o di accelerare con la prima persona che sembra interessata. La carta non dice di arrenderti, ma di rivedere dove metti le tue energie. A volte significa insistere ancora un po', altre volte cambiare terreno. La versione dritta della carta nella vita affettiva è spiegata nella guida al [Sette di Denari in amore](/it/guida/carte/sette-di-denari-tarot-amore/).
+Per i single, la carta rovesciata riflette spesso la stanchezza degli appuntamenti: tante conoscenze avviate, poche che crescono, e la tentazione di mollare tutto o di accelerare con la prima persona che sembra interessata. La carta non dice di arrenderti, ma di rivedere dove metti le tue energie. A volte significa insistere ancora un po', altre volte cambiare terreno. La versione dritta della carta nella vita affettiva è spiegata nella guida al [Sette di Denari in amore](/it/guida/carte/sette-di-denari-tarot-amore/).
 
 ## Sette di Denari come sentimenti
 
@@ -30,7 +30,7 @@ Come carta del giorno, il Sette di Denari ti invita a fermarti un momento, come 
 
 ## Sette di Denari come persona
 
-Come persona, il Sette di Denari descrive chi ragiona sui tempi lunghi. È paziente, metodica, capace di aspettare i risultati senza forzarli, ed è spesso brava a valutare ciò che funziona e ciò che va corretto. Ha una certa saggezza contadina: sa che ogni cosa ha la sua stagione. Nel lavoro è chi tiene d'occhio i numeri, rivede i piani e investe con criterio. Il lato d'ombra è l'esitazione che non finisce mai, il continuo rimandare una decisione in attesa di dati migliori, oppure un'insoddisfazione di fondo che le impedisce di godersi ciò che ha già ottenuto.
+Come persona, il Sette di Denari descrive chi ragiona sui tempi lunghi. È una persona paziente, metodica, capace di aspettare i risultati senza forzarli, ed è spesso brava a valutare ciò che funziona e ciò che va corretto. Ha una certa saggezza contadina: sa che ogni cosa ha la sua stagione. Nel lavoro è chi tiene d'occhio i numeri, rivede i piani e investe con criterio. Il lato d'ombra è l'esitazione che non finisce mai, il continuo rimandare una decisione in attesa di dati migliori, oppure un'insoddisfazione di fondo che le impedisce di godersi ciò che ha già ottenuto.
 
 ## Sette di Denari per salute e benessere
 

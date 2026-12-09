@@ -16,13 +16,13 @@ Si no tienes pareja, la carta invertida puede reflejar una atracción que no es 
 
 ## Dos de Copas como sentimientos
 
-Cuando preguntas «¿qué siente por mí?» y sale el Dos de Copas, la carta apunta a un interés que va en las dos direcciones. Suele describir a alguien que siente sintonía contigo: te encuentra fácil de hablar, valora tu opinión y percibe que entre vosotros hay algo que funciona sin forzarlo. Hay atracción, pero acompañada de respeto; más que deslumbramiento, es la sensación de haber encontrado a alguien a su altura. A menudo también hay ganas de construir algo, aunque todavía no se haya dicho.
+Cuando preguntas «¿qué siente por mí?» y sale el Dos de Copas, la carta apunta a un interés que va en las dos direcciones. Suele describir a alguien que siente sintonía contigo: te encuentra fácil de hablar, valora tu opinión y percibe que entre los dos hay algo que funciona sin forzarlo. Hay atracción, pero acompañada de respeto; más que deslumbramiento, es la sensación de haber encontrado a alguien a su altura. A menudo también hay ganas de construir algo, aunque todavía no se haya dicho.
 
 Invertida, puede indicar sentimientos que existen pero vienen con dudas: la persona quizás no está segura de que el interés sea mutuo, o siente que da más de lo que recibe y se repliega. La carta te ofrece una pista para reflexionar, no una ventana a la mente de nadie; para saber lo que siente alguien, la conversación sigue siendo el camino más fiable.
 
 ## Dos de Copas: ¿sí o no?
 
-**Sí**. El Dos de Copas da un sí compartido: las dos copas se encuentran, así que la respuesta favorable suele depender de que la otra parte quiera lo mismo. Por eso responde muy bien a preguntas en las que interviene alguien más, como «¿Le propongo vivir juntos?», «¿Me asocio con mi amiga para abrir la tienda?» o «¿Vale la pena retomar el contacto con mi hermano?». Invertida, la carta mantiene el sí, pero lo condiciona a una conversación previa: antes de avanzar, comprueba que los dos entendéis el acuerdo de la misma manera. Si quieres plantear tu propia pregunta, prueba el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
+**Sí**. El Dos de Copas da un sí compartido: las dos copas se encuentran, así que la respuesta favorable suele depender de que la otra parte quiera lo mismo. Por eso responde muy bien a preguntas en las que interviene alguien más, como «¿Le propongo vivir juntos?», «¿Me asocio con mi amiga para abrir la tienda?» o «¿Vale la pena retomar el contacto con mi hermano?». Invertida, la carta mantiene el sí, pero lo condiciona a una conversación previa: antes de avanzar, comprueba que ambas partes entienden el acuerdo de la misma manera. Si quieres plantear tu propia pregunta, prueba el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
 
 ## Dos de Copas como carta del día
 
@@ -50,7 +50,7 @@ Es una de las lecturas más populares de esta carta, y se entiende por la imagen
 
 ### ¿Puede el Dos de Copas indicar una reconciliación con un ex?
 
-Puede reflejar el deseo de volver a conectar o una conversación que por fin se da entre iguales, sin rencor. Aun así, no anuncia que esa persona vaya a volver. La pregunta útil es otra: ¿ha cambiado aquello que os separó? Si los dos podéis hablar de lo ocurrido sin buscar culpables, la carta apoya el intento. Si solo cambió la nostalgia, conviene ir más despacio.
+Puede reflejar el deseo de volver a conectar o una conversación que por fin se da entre iguales, sin rencor. Aun así, no anuncia que esa persona vaya a volver. La pregunta útil es otra: ¿ha cambiado aquello que provocó la separación? Si ambos pueden hablar de lo ocurrido sin buscar culpables, la carta apoya el intento. Si solo cambió la nostalgia, conviene ir más despacio.
 
 ### ¿Qué significa el Dos de Copas junto al Diablo?
 

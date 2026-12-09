@@ -3,38 +3,38 @@ export const en = {
   // Meta - CTR-optimized (Phase 4 enhanced with CTAs)
   'meta.title': 'Free Tarot Reading Online – Draw Your Cards | 4mytarot',
   'meta.description':
-    '→ Draw tarot cards free: Instant reading for love, career & decisions. ✓ 78 cards ✓ Anonymous ✓ No signup – Draw your card now!',
+    '→ Draw tarot cards for free: an instant reading for love, career & decisions. ✓ All 78 cards ✓ Anonymous ✓ No sign-up – draw your cards now!',
 
   // Page-specific Meta - CTR-optimized (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title': 'Tarot Pricing: Start Free | From €1.99 | 4mytarot',
   'pricesPage.meta.description':
-    'Start free or unlock Premium: From €1.99 trial. ✓ 7 days to test ✓ Cancel anytime → Compare prices now',
-  'gallery.meta.title': 'Tarot Gallery: 78 Card Meanings & Images | 4mytarot',
+    'Start free or unlock Premium with a 7-day trial for €1.99. ✓ Full access to every feature ✓ Cancel anytime → Compare plans and prices now',
+  'gallery.meta.title': 'Tarot Card Meanings: All 78 Cards & Images | 4mytarot',
   'gallery.meta.description':
-    'All 78 tarot cards explained: Meanings (upright & reversed), keywords & images. → Look up any card or start your reading!',
-  'guide.meta.title': 'Tarot Guide: Tutorials, Tips & Knowledge | 4mytarot',
+    'All 78 tarot cards explained: upright and reversed meanings, keywords and images. → Look up any card or start your own reading!',
+  'guide.meta.title': 'Tarot Guide: Tutorials, Tips & Basics | 4mytarot',
   'guide.meta.description':
-    'Understand tarot in 5 minutes: Card meanings, spread techniques & tips for beginners. → Read now & start your first reading!',
-  'dailyCard.meta.title': 'Draw Tarot Daily Card – Free & Anonymous | 4mytarot',
+    'Understand tarot in 5 minutes: card meanings, spread techniques and tips for beginners. → Read the guide and start your first reading!',
+  'dailyCard.meta.title': 'Tarot Card of the Day – Free & Anonymous | 4mytarot',
   'dailyCard.meta.description':
-    'Your daily tarot card awaits! → Draw now & receive your personal message for today. ✓ Fresh daily ✓ Free ✓ Instant',
+    'Your tarot card of the day is waiting! → Draw it now and get a personal message for today. ✓ New every day ✓ Free ✓ Instant',
   'faqPage.meta.title': 'Tarot FAQ: Common Questions Answered | 4mytarot',
   'faqPage.meta.description':
-    'All questions about tarot, pricing & privacy answered. ✓ Transparent ✓ Free to try → Read FAQ & get started!',
+    'Answers to your questions about tarot, pricing and privacy. ✓ Transparent ✓ Free to try → Read the FAQ and get started!',
   'about.meta.title': 'About Us: Swiss Tarot Platform | 4mytarot.com',
   'about.meta.description':
-    "Who's behind 4mytarot.com? Swiss tarot platform for digital self-reflection. ✓ Anonymous ✓ Transparent → Learn more",
-  'contact.meta.title': 'Contact: Write to Us | 4mytarot.com',
+    "Who's behind 4mytarot.com? A Swiss tarot platform for digital self-reflection. ✓ Anonymous ✓ Transparent → Learn more about us",
+  'contact.meta.title': 'Contact Us: Questions & Support | 4mytarot.com',
   'contact.meta.description':
-    'Questions? Write to us! Response within 24h guaranteed. ✓ Privacy ✓ Personal support → Contact us now',
-  'reading.meta.title': 'Draw Tarot Cards: Free Reading Online | 4mytarot',
+    'Have a question? Write to us – we guarantee a reply within 24 hours. ✓ Privacy respected ✓ Personal support → Get in touch now',
+  'reading.meta.title': 'Draw Tarot Cards – Free Online Tarot Reading | 4mytarot',
   'reading.meta.description':
-    'Start your free tarot reading now! Choose your topic, draw 3 cards, get instant interpretation. ✓ 100% anonymous ✓ No registration',
+    'Start your free tarot reading now! Choose a topic, draw 3 cards and get an instant interpretation. ✓ 100% anonymous ✓ No sign-up',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': 'How does an online tarot reading work?',
   'reading.faq.howWorks.a':
-    'Choose your topic (love, career, decision, personality), formulate your question and draw your cards. Our digital analysis interprets the card constellations instantly and anonymously.',
+    'Choose your topic (love, career, decision, personality), ask your question and draw your cards. Our digital analysis interprets the combination of cards instantly and anonymously.',
   'reading.faq.topics.q': 'What topics can I choose for a tarot reading?',
   'reading.faq.topics.a':
     'You can choose from 7 topic areas: Love & Relationships, Career & Work, Decisions, Personal Growth, Family & Friends, Spirituality, and General Guidance.',
@@ -47,7 +47,7 @@ export const en = {
     'Reversed cards can indicate blocked energies, inner resistance, or the opposite aspect of the upright meaning. They invite deeper self-reflection.',
   'reading.faq.anonymous.q': 'Is the tarot reading really anonymous?',
   'reading.faq.anonymous.a':
-    'Yes, 100% anonymous. You can use readings without registration. Optionally, you can create a profile to save readings – all data is stored encrypted.',
+    'Yes, 100% anonymous. You can get readings without registering. If you like, you can create a profile to save your readings – all data is stored encrypted.',
 
   // Navigation
   'nav.home': 'Home',
@@ -83,7 +83,7 @@ export const en = {
   'dailyCard.drawing': 'Drawing card...',
   'dailyCard.clickToReveal': 'Click on the card to reveal it',
   'dailyCard.todayMessage': 'Your message for today',
-  'dailyCard.dailyAdvice': 'Daily Impulse',
+  'dailyCard.dailyAdvice': 'Today’s Prompt',
   'dailyCard.drawAnother': 'Draw Another Card',
   'dailyCard.fullReading': 'Full Reading',
   'dailyCard.disclaimer':
@@ -93,7 +93,7 @@ export const en = {
   'footer.platform': 'Platform',
   'footer.resources': 'Resources',
   'footer.legal': 'Legal',
-  'footer.imprint': 'Imprint',
+  'footer.imprint': 'Legal Notice',
   'footer.privacy': 'Privacy Policy',
   'footer.terms': 'Terms',
   'footer.disclaimer': 'Disclaimer',
@@ -106,9 +106,9 @@ export const en = {
   'footer.payments': 'Secure payment with',
   'footer.noReplacement': 'Not a substitute for professional advice.',
   'footer.description':
-    'Digital impulses for personal orientation. Tarot and astrology-based reflection tools.',
+    'Digital prompts for finding your direction. Reflection tools based on tarot and astrology.',
   'footer.tagline':
-    'Digital impulses for personal orientation. Tarot and astrology-based reflection tools.',
+    'Digital prompts for finding your direction. Reflection tools based on tarot and astrology.',
   'footer.noAdvice': 'Not a substitute for professional advice.',
   'footer.copyright': `© ${new Date().getFullYear()} 4mytarot.com. All rights reserved.`,
 
@@ -116,9 +116,9 @@ export const en = {
   'hero.badge': 'Free & Anonymous',
   'hero.title': 'You have a question.',
   'hero.titleHighlight': 'Draw your card.',
-  'hero.subtitle': 'No signup. Instant reading. No nonsense.',
-  'hero.description': 'No signup. Instant reading. No nonsense.',
-  'hero.cta': '👉 Draw Card Now',
+  'hero.subtitle': 'No sign-up. Instant reading. No nonsense.',
+  'hero.description': 'No sign-up. Instant reading. No nonsense.',
+  'hero.cta': '👉 Draw Your Card Now',
   'hero.learnMore': 'Learn More',
   'hero.ctaSecondary': 'View Prices',
   'hero.viewPrices': 'View Prices',
@@ -139,7 +139,7 @@ export const en = {
   'readingProcess.flow.title': 'The Process',
   'readingProcess.flow.step1':
     'You choose a topic (e.g., love, career, decision)',
-  'readingProcess.flow.step2': 'You formulate a personal question',
+  'readingProcess.flow.step2': 'You ask a personal question',
   'readingProcess.flow.step3':
     'The cards are digitally drawn from a 78-card deck',
   'readingProcess.flow.step4':
@@ -150,20 +150,20 @@ export const en = {
     'No fortune-telling – we don\'t "predict the future"',
   'readingProcess.not.item2': 'No human advisor – fully automated',
   'readingProcess.not.item3':
-    'No esoteric rituals – modern tool for reflection',
+    'No esoteric rituals – a modern tool for reflection',
   'readingProcess.not.item4': 'No hidden costs – transparent pricing',
   'readingProcess.result.title': 'The Result',
-  'readingProcess.result.item1': 'Symbolic impulses for your self-reflection',
+  'readingProcess.result.item1': 'Symbolic prompts for your self-reflection',
   'readingProcess.result.item2': 'New perspectives on your current situation',
   'readingProcess.result.item3': 'Optional: PDF to save your reading',
   'readingProcess.cta': 'Start Free Reading',
-  'howItWorks.step1.title': 'Choose Topic',
+  'howItWorks.step1.title': 'Choose a Topic',
   'howItWorks.step1.description':
-    'Select from seven life areas – from love to career.',
-  'howItWorks.step2.title': 'Ask Question',
+    'Pick one of seven areas of life – from love to career.',
+  'howItWorks.step2.title': 'Ask Your Question',
   'howItWorks.step2.description':
-    'Formulate your personal question in your own words.',
-  'howItWorks.step3.title': 'Receive Analysis',
+    'Put your personal question into your own words.',
+  'howItWorks.step3.title': 'Get Your Analysis',
   'howItWorks.step3.description':
     'Get your tarot reading with personal insights.',
   'howItWorks.step': 'Step',
@@ -172,14 +172,14 @@ export const en = {
 
   // Topics
   'topics.title': 'Choose Your Topic',
-  'topics.subtitle': 'Insights for all important areas of life',
+  'topics.subtitle': 'Insights for every important area of life',
   'topics.love': 'Love & Relationships',
   'topics.career': 'Career & Finances',
   'topics.decision': 'Decisions & Life Path',
   'topics.decisions': 'Decisions & Life Path',
   'topics.personal': 'Personal Development',
   'topics.growth': 'Personal Development',
-  'topics.family': 'Family & Environment',
+  'topics.family': 'Family & Friends',
   'topics.spiritual': 'Spiritual Path & Meaning',
   'topics.general': 'Open / General Question',
   'topics.discover': 'Discover All Topics',
@@ -190,7 +190,7 @@ export const en = {
   'trust.anonymous.title': 'Anonymous & Discreet',
   'trust.anonymous.description':
     'No registration required. Your questions remain private.',
-  'trust.instant.title': 'Instantly Available',
+  'trust.instant.title': 'Available Instantly',
   'trust.instant.description': '24/7 access. Get your reading in minutes.',
   'trust.automated.title': 'Automated',
   'trust.automated.description': 'Fully automated – no human advisors.',
@@ -216,13 +216,13 @@ export const en = {
   // Astro Teaser
   'astroTeaser.title': 'Personalized with Astrology',
   'astroTeaser.description':
-    'On request, we consider your sun and moon sign for a more personalized interpretation – based on your birth date or manual selection.',
-  'astroTeaser.cta': 'Set up Astro Profile',
+    'If you wish, we factor in your sun and moon sign for a more personalized interpretation – calculated from your birth date or selected manually.',
+  'astroTeaser.cta': 'Set Up Astro Profile',
 
   // CTA
   'cta.title': 'Ready for Clarity?',
   'cta.subtitle':
-    'Start your first reading now and receive valuable insights for your path.',
+    'Start your first reading now and gain valuable insights for your path.',
   'cta.button': 'Start Reading Now',
 
   // Prices Page
@@ -232,20 +232,20 @@ export const en = {
   'pricesPage.popular': 'Popular',
   'pricesPage.free.name': 'Free',
   'pricesPage.free.price': 'EUR 0',
-  'pricesPage.free.description': 'Trial offer to get started',
+  'pricesPage.free.description': 'An easy way to get started',
   'pricesPage.trial.name': 'Trial',
   'pricesPage.trial.price': 'EUR 1.99',
   'pricesPage.trial.period': '/ 7 days',
-  'pricesPage.trial.description': '7 days trial, then €9.90/month',
+  'pricesPage.trial.description': '7-day trial, then €9.90/month',
   'pricesPage.trial.savings': '80% cheaper than monthly',
   'pricesPage.single.name': 'Basic Reading',
   'pricesPage.single.price': 'EUR 9.90',
   'pricesPage.single.period': 'one-time',
-  'pricesPage.single.description': '3 and 5-card layouts, without Astro',
+  'pricesPage.single.description': '3- and 5-card spreads, without astrology',
   'pricesPage.premium.name': 'Premium Reading',
   'pricesPage.premium.price': 'EUR 3.99',
   'pricesPage.premium.period': 'one-time',
-  'pricesPage.premium.description': 'With Astro-Synergy Analysis',
+  'pricesPage.premium.description': 'With Astro Synergy Analysis',
   'pricesPage.abo.name': 'Monthly Subscription',
   'pricesPage.abo.price': 'EUR 9.90',
   'pricesPage.abo.period': '/ month',
@@ -264,20 +264,20 @@ export const en = {
     'Payment is processed securely via Stripe. You can pay by credit card or other common payment methods.',
   'pricesPage.faq.cancel.q': 'Can I cancel the subscription anytime?',
   'pricesPage.faq.cancel.a':
-    'Yes, the monthly subscription can be cancelled at any time at the end of the billing period. There is no minimum term.',
+    'Yes, you can cancel the monthly subscription anytime, effective at the end of the billing period. There is no minimum term.',
   'pricesPage.faq.astro.q': 'What does the astrological supplement include?',
   'pricesPage.faq.astro.a':
-    "We integrate your sun sign and moon sign into the tarot interpretation for a personalized reading. You can have these calculated automatically based on your birth date – the birth time is optional: Without a time, we calculate the moon sign based on noon of your birthday. If the result is near a sign boundary, we'll let you know. Alternatively, you can always select your signs manually if you already know them. Optionally, we also consider the current moon phase for even deeper insights.",
+    "We weave your sun sign and moon sign into the tarot interpretation for a personalized reading. You can have them calculated automatically from your birth date – your birth time is optional: without it, we calculate your moon sign for noon on your birthday. If the result falls close to a sign boundary, we'll let you know. You can also select your signs manually at any time if you already know them. Optionally, we also factor in the current moon phase for even deeper insights.",
   'pricesPage.faq.trial.q': 'How does the 7-day trial work?',
   'pricesPage.faq.trial.a':
     'With the trial subscription, you get full access to all premium features for 7 days at just €1.99. After that, it automatically continues as a monthly subscription at €9.90/month – you can cancel anytime before the trial ends.',
   'pricesPage.faq.trialDetails.q':
     'What exactly happens after the trial period?',
   'pricesPage.faq.trialDetails.a':
-    "After the 7 days expire, your trial subscription automatically converts to a regular monthly subscription (€9.90/month). You'll receive an email reminder before the conversion. If you don't want to continue, you can cancel anytime before the trial ends in the customer portal – no questions asked. Your access remains active until the end of the paid period.",
+    "When the 7 days are up, your trial automatically converts to a regular monthly subscription (€9.90/month). You'll get an email reminder before it does. If you don't want to continue, you can cancel in the customer portal anytime before the trial ends – no questions asked. Your access remains active until the end of the paid period.",
   'pricesPage.faq.data.q': 'Is my data secure?',
   'pricesPage.faq.data.a':
-    'Yes, we only store data necessary for functionality and do not share anything with third parties. More details in our privacy policy.',
+    'Yes. We only store the data needed to run the service and never share anything with third parties. You can find more details in our privacy policy.',
 
   // Prices Page - Guarantee Banner
   'pricesPage.guarantee.title': 'Our Guarantee',
@@ -289,9 +289,9 @@ export const en = {
   'pricesPage.decisionMirror.exclusive': 'Exclusive to subscribers',
   'pricesPage.decisionMirror.title': 'The Decision Mirror',
   'pricesPage.decisionMirror.description':
-    'Our unique 3-card layout for decision-making situations. No answers – but clarity.',
+    'Our unique 3-card spread for when you face a decision. No answers – but clarity.',
   'pricesPage.decisionMirror.position1':
-    'The Opportunity – What speaks FOR this step?',
+    'The Opportunity – What speaks in FAVOR of this step?',
   'pricesPage.decisionMirror.position2': 'The Risk – What might hold you back?',
   'pricesPage.decisionMirror.position3':
     'The Inner Core – What is the real issue?',
@@ -314,33 +314,33 @@ export const en = {
     '4mytarot is a digital platform for tarot-based self-reflection and personal guidance. We offer automated tarot readings that help you gain different perspectives on your questions – without esoteric promises.',
   'faqPage.general.how.q': 'How does a tarot reading work?',
   'faqPage.general.how.a':
-    'You choose a topic, optionally formulate a question, and then receive an automated reading with 3 or 5 cards. Each card is interpreted in the context of your question, and you receive a summary analysis.',
+    'You choose a topic, ask a question if you like, and then receive an automated reading with 3 or 5 cards. Each card is interpreted in the context of your question, and you get a summary at the end.',
   'faqPage.general.accurate.q': 'Are the readings accurate?',
   'faqPage.general.accurate.a':
-    'Tarot serves self-reflection, not prediction. The cards offer symbolic impulses that can help you think about your situation. The actual insight comes from your personal interpretation.',
+    'Tarot is a tool for self-reflection, not prediction. The cards offer symbolic prompts that can help you think about your situation. The real insight comes from your own interpretation.',
   'faqPage.pricing.refund.q': 'Is there a refund policy?',
   'faqPage.pricing.refund.a':
-    'One-time purchases are non-refundable after redemption. For subscriptions, you can cancel at any time before the end of the current period to avoid future payments.',
+    'One-time purchases are non-refundable once they have been used. Subscriptions can be canceled anytime before the end of the current period to avoid future payments.',
   'faqPage.features.layouts.q':
     'What is the difference between 3-card and 5-card readings?',
   'faqPage.features.layouts.a':
-    'The free version offers 3 cards with basic analysis. Premium readings use 5 cards (Love Cross, Celtic Cross) and include additional time perspectives, action recommendations, and PDF export.',
+    'The free version offers 3 cards with a basic analysis. Premium readings use 5 cards (Love Cross, Celtic Cross) and add a time outlook, practical recommendations and PDF export.',
   'faqPage.features.pdf.q': 'Can I save or print my reading?',
   'faqPage.features.pdf.a':
-    'With a premium purchase or subscription, you can download and save your reading as PDF. Subscribers also have access to their saved reading history.',
+    'With a premium purchase or a subscription, you can download and save your reading as a PDF. Subscribers can also access their saved reading history.',
   'faqPage.features.save.q': 'Are my readings saved?',
   'faqPage.features.save.a':
-    'Only if you are logged in and have an active subscription, your readings are automatically saved in your account. You can access them anytime in "My Readings".',
+    'Your readings are saved to your account automatically only if you are logged in and have an active subscription. You can find them anytime under "My Readings".',
   'faqPage.privacy.anonymous.q': 'Can I use the platform anonymously?',
   'faqPage.privacy.anonymous.a':
-    'Yes, no registration is required for the free short reading. For premium features and saved history, an account is needed.',
+    'Yes. You don’t need to register for the free short reading. You only need an account for premium features and a saved history.',
   'faqPage.privacy.delete.q': 'How can I delete my account and data?',
   'faqPage.privacy.delete.a':
     'You can delete your account at any time in the profile settings. This will permanently remove all your personal data and reading history.',
   // Astrology & Tarot FAQ Category
   'faqPage.category.astroTarot': 'Astrology & Tarot Interpretation',
   'faqPage.astro.sunMoon.q':
-    'What is the difference between sun sign and moon sign?',
+    'What is the difference between a sun sign and a moon sign?',
   'faqPage.astro.sunMoon.a':
     'The sun sign (classic zodiac sign) represents your core identity and conscious personality. The moon sign represents your emotional nature, intuition, and subconscious needs. Together they create a more complete picture.',
   'faqPage.astro.elements.q': 'What do the four elements mean in astrology?',
@@ -348,7 +348,7 @@ export const en = {
     'The twelve zodiac signs are assigned to four elements: Fire (Aries, Leo, Sagittarius) stands for energy and action, Earth (Taurus, Virgo, Capricorn) for stability, Air (Gemini, Libra, Aquarius) for intellect, and Water (Cancer, Scorpio, Pisces) for emotions.',
   'faqPage.astro.tarotAstro.q': 'How are tarot and astrology connected?',
   'faqPage.astro.tarotAstro.a':
-    'Tarot and astrology are both symbolic systems for self-reflection. At 4mytarot.com, we optionally use your zodiac sign as a supplementary impulse to personalize the card interpretation and offer additional layers of reflection.',
+    'Tarot and astrology are both symbolic systems for self-reflection. At 4mytarot.com, you can choose to add your zodiac sign as an extra layer that personalizes the card interpretation and gives you more to reflect on.',
   'faqPage.astro.majorArcana.q': 'What is the Major Arcana in tarot?',
   'faqPage.astro.majorArcana.a':
     'The Major Arcana consists of 22 cards (The Fool to The World) representing significant life themes and spiritual lessons. The Minor Arcana (56 cards) relates more to everyday situations and events.',
@@ -357,7 +357,7 @@ export const en = {
     'Reversed cards often indicate blocked energies, internalized themes, or a weakened form of the upright meaning. They invite you to reflect more deeply on what may not yet be in balance within you.',
   'faqPage.astro.prediction.q': 'Can tarot predict the future?',
   'faqPage.astro.prediction.a':
-    'No, tarot is not a fortune-telling tool. The cards show patterns, tendencies, and reflection impulses based on your current situation. You shape your future yourself through your decisions.',
+    'No, tarot is not a fortune-telling tool. The cards point to patterns, tendencies and prompts for reflection based on your current situation. You shape your future yourself through your decisions.',
   'faqPage.stillQuestions': 'Still have questions?',
   'faqPage.contactUs':
     'If you did not find your answer, feel free to contact us.',
@@ -369,7 +369,7 @@ export const en = {
   'feature.3card': '3-Card Reading',
   'feature.5card': '5-Card Reading',
   'feature.3and5card': '3- and 5-Card Readings',
-  'feature.shortSummary': 'Abbreviated Tarot Summary',
+  'feature.shortSummary': 'Short Tarot Summary',
   'feature.fullAnalysis': 'Complete Tarot Analysis',
   'feature.extendedAnalysis': 'Extended Tarot Analysis',
   'feature.basicImpulse': 'Basic Insight',
@@ -378,8 +378,8 @@ export const en = {
   'feature.astroSynergy': 'Astro Synergy Analysis',
   'feature.personalImpulse': 'Personal Closing Insight',
   'feature.pdf': 'PDF Download',
-  'feature.timeframe': 'Time Perspective (3 months)',
-  'feature.recommendations': 'Action Recommendations',
+  'feature.timeframe': '3-Month Outlook',
+  'feature.recommendations': 'Practical Recommendations',
   'feature.unlimited': 'Unlimited Readings',
   'feature.allPremium': 'All Premium Features',
   'feature.decisionMirror': 'Decision Mirror (exclusive)',
@@ -390,25 +390,25 @@ export const en = {
   'dashboard.decisionMirror.subtitle':
     'Structured analysis for important decisions',
   'dashboard.decisionMirror.description':
-    'No yes/no answers – but deep perspectives on opportunity, risk, and inner blockades.',
+    'No yes/no answers – instead, deep perspectives on opportunity, risk and inner blocks.',
   'dashboard.decisionMirror.chance': 'Opportunity',
   'dashboard.decisionMirror.chanceDesc': 'What speaks for this decision?',
   'dashboard.decisionMirror.risk': 'Risk',
   'dashboard.decisionMirror.riskDesc': 'What could speak against it?',
   'dashboard.decisionMirror.blockade': 'The Inner Core',
-  'dashboard.decisionMirror.blockadeDesc': 'What is the real theme?',
+  'dashboard.decisionMirror.blockadeDesc': 'What is the real issue?',
   'dashboard.decisionMirror.exampleQuestions': 'Example questions:',
   'dashboard.decisionMirror.example1': 'Should I stay or go?',
   'dashboard.decisionMirror.example2': 'Should I change jobs?',
   'dashboard.decisionMirror.example3': 'Should I let go of this connection?',
   'dashboard.decisionMirror.startNow': 'Start now',
-  'dashboard.decisionMirror.unlock': 'Unlock subscription',
+  'dashboard.decisionMirror.unlock': 'Unlock with a subscription',
   'dashboard.decisionMirror.exclusive': 'Exclusive',
   'dashboard.decisionMirror.subscriptionOnly': 'Subscription only',
   'feature.savedHistory': 'Saved History',
   'feature.weeklyReport': 'Weekly Energy Report',
   'feature.cancelAnytime': 'Cancel Anytime',
-  'feature.yearlySavings': 'Over 35% savings vs. monthly',
+  'feature.yearlySavings': 'Save over 35% vs. monthly',
   'feature.noAstro': 'Without Astrological Supplement',
   'feature.noAstroSynergy': 'Without Astro Synergy Analysis',
   'feature.noPersonalImpulse': 'Without Personal Closing Insight',
@@ -443,28 +443,28 @@ export const en = {
   // Platform Profile Section (E-E-A-T)
   'about.platformProfile.title': 'Platform Profile',
   'about.platformProfile.p1':
-    '4mytarot.com is a digital platform for tarot-based self-reflection and astrologically contextualized impulses.',
+    '4mytarot.com is a digital platform for tarot-based self-reflection, with prompts set in an astrological context.',
   'about.platformProfile.p2':
-    'The content is generated automatically and serves exclusively for personal orientation, inspiration and thoughtful engagement. This is not medical, psychological or legal advice.',
+    'The content is generated automatically and is intended solely for personal guidance, inspiration and reflection. It is not medical, psychological or legal advice.',
   'about.platformProfile.p3':
     'Tarot cards are used as a symbolic tool to open new perspectives on personal questions.',
   'about.platformProfile.p4':
-    'Astrological data such as sun and moon signs are calculated astronomically or – if necessary – reasonably approximated.',
+    'Astrological data such as sun and moon signs are calculated astronomically or – where necessary – carefully approximated.',
   'about.platformProfile.p5':
-    '4mytarot.com is for people who want to engage with life questions anonymously, non-bindingly and digitally.',
+    '4mytarot.com is for people who want to explore life’s questions digitally, anonymously and without commitment.',
 
   'about.vision.title': 'Our Vision',
   'about.vision.p1':
-    '4mytarot.com offers a modern, respectful approach to symbolic orientation systems. We believe that tarot and astrology can be valuable tools for self-reflection – without esoteric exaggerations or promises about the future.',
+    '4mytarot.com offers a modern, respectful approach to symbolic systems of guidance. We believe that tarot and astrology can be valuable tools for self-reflection – without esoteric exaggeration or promises about the future.',
   'about.vision.p2':
-    'Our platform operates fully automated. There are no human advisors – instead, we use carefully developed algorithms to provide you with personal insights for your questions.',
+    'Our platform is fully automated. There are no human advisors – instead, carefully developed algorithms give you personal insights into your questions.',
   'about.offer.title': 'What We Offer',
   'about.offer.tarot.title': 'Tarot-Based Reflection',
   'about.offer.tarot.description':
     'The 78 cards of the tarot serve as mirrors for your thoughts and feelings. Each card carries symbolic meanings that can inspire self-reflection.',
   'about.offer.astro.title': 'Astrological Insights',
   'about.offer.astro.description':
-    'Optionally, we supplement your reading with insights based on your zodiac sign. These serve for personalization – not prediction.',
+    'If you like, we add insights based on your zodiac sign to your reading. They are there to personalize it – not to predict anything.',
   'about.offer.privacy.title': 'Anonymity & Discretion',
   'about.offer.privacy.description':
     'No registration required. Your questions and thoughts remain private. We respect your anonymity.',
@@ -475,22 +475,22 @@ export const en = {
   'about.not.therapy': 'Therapeutic treatment',
   'about.not.fortune': 'Fortune-telling or future predictions',
   'about.notConclusion':
-    'Our content is exclusively for personal reflection and orientation. For serious life questions, please always consult qualified professionals.',
+    'Our content is intended solely for personal reflection and guidance. For serious life issues, please always consult qualified professionals.',
   'about.philosophy.title': 'Our Philosophy',
   'about.philosophy.p1':
     'We believe that symbolic systems like tarot can make a valuable contribution to self-reflection – when used respectfully and without manipulation.',
   'about.philosophy.p2':
-    'Every interpretation you receive from us is an impulse for reflection. The actual work – understanding your situation and making decisions – is up to you.',
+    'Every interpretation you receive from us is a prompt for reflection. The real work – understanding your situation and making decisions – is up to you.',
 
   // Author Profile
   'about.author.title': 'The Person Behind 4mytarot.com',
   'about.author.role': 'Founder & Tarot Enthusiast',
   'about.author.bio':
-    'AT combines years of passion for tarot and astrology with a modern, reflective approach. Her goal: making symbolic systems accessible – without esoteric baggage, but with depth and respect for tradition.',
+    'AT combines years of passion for tarot and astrology with a modern, reflective approach. Her goal: to make symbolic systems accessible – without esoteric baggage, but with depth and respect for tradition.',
   'about.author.astroTitle': 'Astrological Background',
-  'about.author.astroStudy': 'Western astrology studies',
+  'about.author.astroStudy': 'Studies in Western astrology',
   'about.author.moonStudy': 'Moon phases & cycles',
-  'about.author.tarotExperience': '10+ years tarot practice',
+  'about.author.tarotExperience': '10+ years of tarot practice',
   'about.author.intuition': 'Intuitive card interpretation',
   'about.author.quote':
     "Tarot doesn't show a fixed future – it reveals possibilities and invites reflection.",
@@ -498,12 +498,12 @@ export const en = {
   // Contact Page
   'contact.title': 'Contact',
   'contact.subtitle':
-    'Do you have questions or comments? We are happy to help.',
+    'Have a question or comment? We’re happy to help.',
   'contact.notice.title': 'Important Notice',
   'contact.notice.text':
     'We do not offer personal advice. For technical questions, feedback, or platform-related concerns, please use this form.',
   'contact.form.name': 'Name',
-  'contact.form.namePlaceholder': 'Your Name',
+  'contact.form.namePlaceholder': 'Your name',
   'contact.form.email': 'Email',
   'contact.form.emailPlaceholder': 'your@email.com',
   'contact.form.subject': 'Subject',
@@ -513,7 +513,7 @@ export const en = {
   'contact.form.submit': 'Send Message',
   'contact.form.submitting': 'Sending...',
   'contact.form.privacy':
-    'By submitting, you agree to the processing of your data according to our',
+    'By submitting this form, you agree to the processing of your data in accordance with our',
   'contact.form.privacyLink': 'Privacy Policy',
   'contact.form.privacySuffix': '.',
   'contact.success.title': 'Thank You!',
@@ -525,9 +525,9 @@ export const en = {
   // Guide Page
   'guide.title': 'Guide',
   'guide.subtitle':
-    'Knowledge and background on tarot, astrology, and self-reflection',
+    'Essentials and background on tarot, astrology and self-reflection',
   'guide.featured': 'Featured',
-  'guide.readTime': 'min. read',
+  'guide.readTime': 'min read',
   'guide.readMore': 'Read More',
   'guide.allArticles': 'All Articles',
   'guide.cta.title': 'Ready to Try It?',
@@ -542,15 +542,15 @@ export const en = {
   'guide.article.tarot.category': 'Basics',
   'guide.article.decision.title': 'Tarot as a Decision-Making Tool',
   'guide.article.decision.excerpt':
-    'How tarot cards can help gain different perspectives on a decision – without fortune-telling.',
+    'How tarot cards can help you see a decision from different angles – without fortune-telling.',
   'guide.article.decision.category': 'Practice',
   'guide.article.astrology.title': "What Can Astrology Do – and What Can't It?",
   'guide.article.astrology.excerpt':
     'An honest look at the possibilities and limitations of astrological systems as tools for self-discovery.',
-  'guide.article.astrology.category': 'Knowledge',
+  'guide.article.astrology.category': 'Background',
   'guide.article.symbols.title': 'Why Symbolic Systems Create Clarity',
   'guide.article.symbols.excerpt':
-    'The psychology behind tarot and astrology: How symbols stimulate our thinking and open new perspectives.',
+    'The psychology behind tarot and astrology: how symbols stimulate our thinking and open up new perspectives.',
   'guide.article.symbols.category': 'Psychology',
   'guide.article.tips.title': 'Tips for Your First Reading',
   'guide.article.tips.excerpt':
@@ -566,35 +566,35 @@ export const en = {
   'guide.article.tarot.content.intro':
     'Tarot is a system of 78 cards that has existed since the 15th century. Originally created as a card game in Italy, it has evolved into one of the most well-known tools for self-reflection and symbolic interpretation.',
   'guide.article.tarot.content.history':
-    'The history of tarot goes back centuries. The first documented tarot decks come from 15th century Northern Italy. It was not until the 18th century that occultists began to ascribe deeper symbolic meanings to the cards. Today, tarot is used worldwide as an instrument for self-reflection.',
+    'The history of tarot goes back centuries. The first documented tarot decks come from 15th-century northern Italy. It was not until the 18th century that occultists began to ascribe deeper symbolic meanings to the cards. Today, tarot is used worldwide as a tool for self-reflection.',
   'guide.article.tarot.content.structure':
     'A classic tarot deck consists of 78 cards: 22 cards of the Major Arcana, representing significant life themes, and 56 cards of the Minor Arcana, reflecting everyday situations. The Minor Arcana is divided into four suits: Wands (Fire), Cups (Water), Swords (Air), and Pentacles (Earth).',
   'guide.article.tarot.content.usage':
     'At 4mytarot.com, we use tarot as a mirror for your thoughts and feelings. The cards offer symbolic images that encourage reflection – without making predictions about the future. Each reading is an invitation to view your current situation from new perspectives.',
   'guide.article.tarot.content.conclusion':
-    'Tarot is neither magic nor fortune-telling, but a tool for self-discovery. The symbols on the cards speak to our subconscious and can help bring hidden thoughts and feelings to light. Use it as an impulse for your personal development.',
+    'Tarot is neither magic nor fortune-telling, but a tool for self-discovery. The symbols on the cards speak to our subconscious and can help bring hidden thoughts and feelings to light. Use it as a source of inspiration for your personal growth.',
 
   // Article Content - Tarot as Decision-Making Tool
   'guide.article.decision.content.intro':
-    "Are you facing an important decision and don't know what to do? Tarot can help you illuminate different perspectives – not by telling you what to do, but by opening new viewpoints.",
+    "Facing an important decision and not sure what to do? Tarot can help you explore different perspectives – not by telling you what to do, but by opening up new points of view.",
   'guide.article.decision.content.howItWorks':
-    'In a tarot reading for decision-making, the goal is not to get the "right" answer. Instead, the cards act as a catalyst for your own thoughts. The symbols and images can awaken associations and draw your attention to aspects you may have overlooked.',
+    'In a tarot reading for a decision, the goal is not to get the "right" answer. Instead, the cards act as a catalyst for your own thoughts. The symbols and images can spark associations and draw your attention to aspects you may have overlooked.',
   'guide.article.decision.content.perspectives':
-    "A classic three-card reading can illuminate different aspects of a decision: What speaks in favor? What speaks against? What should you consider? The cards don't give you answers, but they ask the right questions.",
+    "A classic three-card reading can shed light on different aspects of a decision: What speaks in favor? What speaks against it? What should you keep in mind? The cards don't give you answers, but they ask the right questions.",
   'guide.article.decision.content.limitations':
     'Important: Tarot does not replace rational analysis or professional advice. For important life decisions – whether professional, financial, or health-related – you should always consult qualified professionals. Tarot is a supplementary tool for self-reflection, not a decision-making machine.',
   'guide.article.decision.content.conclusion':
-    'Use tarot as one of many building blocks in your decision-making process. The cards can help activate your intuition and bring hidden concerns or desires to consciousness. The final decision is always yours.',
+    'Use tarot as one of many building blocks in your decision-making process. The cards can help activate your intuition and bring hidden concerns or desires to the surface. The final decision is always yours.',
 
   // Article Content - Astrology and Its Limits
   'guide.article.astrology.content.intro':
-    'Astrology has fascinated people for millennia. But what can it really accomplish – and where are its limits? An honest look at an often misunderstood system.',
+    'Astrology has fascinated people for thousands of years. But what can it really do – and where are its limits? An honest look at an often misunderstood system.',
   'guide.article.astrology.content.canDo':
-    'Astrology can serve as a language for personality types and life phases. It offers a vocabulary to talk about human characteristics, challenges, and potentials. Many people find inspiration for self-reflection in astrological descriptions.',
+    'Astrology can serve as a language for personality types and phases of life. It offers a vocabulary for talking about human traits, challenges and potential. Many people find inspiration for self-reflection in astrological descriptions.',
   'guide.article.astrology.content.cannotDo':
     'What astrology cannot do: It cannot predict specific events, precisely determine personalities, or make scientifically based statements about your life. The position of the stars at the time of your birth has no proven influence on your destiny.',
   'guide.article.astrology.content.balance':
-    'At 4mytarot.com, we use astrological elements as supplementary impulses – without exaggerated claims. Your zodiac sign can serve as inspiration, but it does not define who you are or what lies ahead. You are always more than your horoscope.',
+    'At 4mytarot.com, we use astrological elements as an extra source of inspiration – without exaggerated claims. Your zodiac sign can inspire you, but it does not define who you are or what lies ahead. You are always more than your horoscope.',
   'guide.article.astrology.content.conclusion':
     'Enjoy astrology as a cultural phenomenon and source of inspiration, but keep a critical mind. The stars may be fascinating, but you shape your own life – regardless of cosmic constellations.',
 
@@ -612,41 +612,41 @@ export const en = {
 
   // Article Content - Tips for First Reading
   'guide.article.tips.content.intro':
-    'Your first tarot reading is coming up? Here you will find practical tips on how to get the most out of this experience and use the insights you receive meaningfully.',
+    'About to do your first tarot reading? Here are some practical tips on how to get the most out of the experience and make good use of the insights you gain.',
   'guide.article.tips.content.preparation':
-    'Take a quiet moment. Turn off distractions and calm down. A reading works best when you approach it with a clear mind and open heart. Take a few deep breaths before you begin.',
+    'Find a quiet moment. Switch off distractions and settle down. A reading works best when you approach it with a clear mind and an open heart. Take a few deep breaths before you begin.',
   'guide.article.tips.content.question':
-    'Formulate your question carefully. Open questions ("What should I consider about...?") work better than yes/no questions. The clearer you formulate your question, the more helpful the impulses will be. Avoid questions about other people – focus on yourself.',
+    'Word your question carefully. Open questions ("What should I keep in mind about...?") work better than yes/no questions. The clearer your question, the more helpful the prompts will be. Avoid questions about other people – focus on yourself.',
   'guide.article.tips.content.interpretation':
-    'During interpretation: Let the symbols work on you. What associations come to mind? What do you notice first? Your first reaction is often the most revealing. Take time to let the interpretation sink in – sometimes the meaning only becomes clear later.',
+    'When interpreting: let the symbols speak to you. What associations come to mind? What do you notice first? Your first reaction is often the most revealing. Give the interpretation time to sink in – sometimes the meaning only becomes clear later.',
   'guide.article.tips.content.conclusion':
-    "Keep a journal of your readings. Note the cards, your question, and your thoughts about them. This way, you can later see which impulses were particularly valuable. And don't forget: The cards show possibilities, not certainties.",
+    "Keep a journal of your readings. Note the cards, your question and your thoughts about them. That way, you can later see which insights were especially valuable. And don't forget: the cards show possibilities, not certainties.",
 
   // Article Content - Understanding Zodiac Signs
   'guide.article.zodiac.content.intro':
     'The twelve zodiac signs are perhaps the best-known aspect of astrology. But what lies behind Aries, Taurus, and the rest? An overview of the zodiac signs and their traditional characteristics.',
   'guide.article.zodiac.content.elements':
-    'The twelve signs are assigned to four elements: Fire (Aries, Leo, Sagittarius), Earth (Taurus, Virgo, Capricorn), Air (Gemini, Libra, Aquarius), and Water (Cancer, Scorpio, Pisces). These elements shape the fundamental character traits of their respective signs.',
+    'The twelve signs are assigned to four elements: Fire (Aries, Leo, Sagittarius), Earth (Taurus, Virgo, Capricorn), Air (Gemini, Libra, Aquarius), and Water (Cancer, Scorpio, Pisces). Each element shapes the core character traits of its signs.',
   'guide.article.zodiac.content.signs':
-    'Each sign has its own strengths and challenges: From the pioneering energy of Aries to the stability of Taurus to the depth of Scorpio. These descriptions are archetypes – not precise personality profiles, but inspiration for self-discovery.',
+    'Each sign has its own strengths and challenges: from the pioneering energy of Aries to the stability of Taurus and the depth of Scorpio. These descriptions are archetypes – not precise personality profiles, but inspiration for self-discovery.',
   'guide.article.zodiac.content.application':
-    'At 4mytarot.com, we use your zodiac sign as a supplementary impulse to your tarot reading. The characteristics of your sign can create interesting resonances with the drawn cards and open additional levels of reflection.',
+    'At 4mytarot.com, your zodiac sign adds an extra layer to your tarot reading. The traits of your sign can resonate in interesting ways with the cards you draw and open up further levels of reflection.',
   'guide.article.zodiac.content.conclusion':
-    "Zodiac signs are a fascinating part of our cultural tradition. Use them as a source of inspiration and conversation – but don't let them limit you. You are unique and far more than the sum of cosmic attributions.",
+    "Zodiac signs are a fascinating part of our cultural tradition. Use them as a source of inspiration and conversation – but don't let them limit you. You are unique and far more than the sum of any cosmic labels.",
 
   // E-E-A-T Article 1: When Is Tarot Helpful – And When Not?
   'guide.article.limits.title': 'When Is Tarot Helpful – And When Not?',
   'guide.article.limits.excerpt':
-    'Honesty as a foundation: Discover when tarot can support you and where its limits lie. A nuanced look at the possibilities and boundaries of card work.',
+    'Honesty first: discover when tarot can support you and where its limits lie. A nuanced look at what working with the cards can and cannot do.',
   'guide.article.limits.category': 'Practice',
   'guide.article.limits.content.intro':
-    "Honesty is the foundation of any serious tarot practice. That's why we speak openly about what tarot can do – and what it cannot. This transparency distinguishes responsible providers from dubious promises.",
+    "Honesty is the foundation of any serious tarot practice. That's why we speak openly about what tarot can do – and what it cannot. This transparency is what sets responsible providers apart from dubious promises.",
   'guide.article.limits.content.whenHelpful':
-    'Tarot can be a valuable tool for: Self-reflection and recognizing unconscious patterns, perspective shifts when thoughts are stuck, preparation for important decisions by weighing various aspects, creative inspiration and new ways of thinking, and as a ritual for conscious pauses in everyday life.',
+    'Tarot can be a valuable tool for: self-reflection and recognizing unconscious patterns, a change of perspective when your thoughts are stuck, preparing for important decisions by weighing different aspects, creative inspiration and new ways of thinking, and as a ritual for mindful pauses in everyday life.',
   'guide.article.limits.content.whenNot':
-    'Tarot is NOT suitable for: Medical, legal, or financial questions – qualified professionals belong here. Concrete predictions of the future – no one can tell you what will happen tomorrow. Replacement for therapy for mental health issues. Obsessive card pulling for every small decision – this can lead to dependency.',
+    'Tarot is NOT suitable for: medical, legal or financial questions – these belong with qualified professionals. Specific predictions about the future – no one can tell you what will happen tomorrow. Replacing therapy for mental health issues. Compulsively drawing cards for every small decision – this can lead to dependency.',
   'guide.article.limits.content.expectations':
-    'The right expectations make all the difference: View tarot as a mirror, not an oracle. The cards show possibilities and stimulate thought. The actual work – reflecting and acting – is up to you. A good tarot experience leaves you thoughtful, not dependent.',
+    'The right expectations make all the difference: see tarot as a mirror, not an oracle. The cards show possibilities and get you thinking. The real work – reflecting and acting – is up to you. A good tarot experience leaves you thoughtful, not dependent.',
   'guide.article.limits.content.conclusion':
     "Tarot is a tool, not an oracle. Like any tool, it's only as good as the intention behind its use. Those who approach the cards with an open but critical attitude can gain valuable insights. Those who expect miracles will be disappointed – and that's a good thing.",
 
@@ -654,62 +654,62 @@ export const en = {
   'guide.article.noPrediction.title': 'Why Tarot Is NOT a Prediction',
   'guide.article.noPrediction.excerpt':
     "The biggest misconception about tarot: that it's fortune-telling. Learn why this assumption is wrong and what the cards can actually show.",
-  'guide.article.noPrediction.category': 'Knowledge',
+  'guide.article.noPrediction.category': 'Background',
   'guide.article.noPrediction.content.intro':
-    'Ask ten people what tarot is, and nine will say: fortune-telling. This assumption is understandable – but fundamentally wrong. We explain where this misconception comes from and what tarot can really do.',
+    'Ask ten people what tarot is, and nine will say: fortune-telling. That assumption is understandable – but fundamentally wrong. We explain where this misconception comes from and what tarot can really do.',
   'guide.article.noPrediction.content.history':
-    'Tarot cards were originally developed as playing cards in the 15th century. The esoteric reinterpretation only began in the 18th century. The "fortune-telling" association is therefore historically a late invention, not an original function of the cards.',
+    'Tarot cards were originally developed as playing cards in the 15th century. Their esoteric reinterpretation only began in the 18th century. Historically, then, the link with "fortune-telling" is a late invention, not an original purpose of the cards.',
   'guide.article.noPrediction.content.whatCardsShow':
     "What the cards can actually show: Patterns and tendencies in your current life, unconscious themes and feelings that want to come to light, different perspectives on a situation, and inner truths you might be suppressing. This is not magic – it's symbol work and self-reflection.",
   'guide.article.noPrediction.content.ourApproach':
-    'At 4mytarot.com, we position ourselves clearly: We offer no predictions, no guarantees, no destiny readings. Our readings are impulses for self-reflection. The future is not set in stone – you actively shape it with your decisions.',
+    'At 4mytarot.com, our position is clear: no predictions, no guarantees, no destiny readings. Our readings are prompts for self-reflection. The future is not set in stone – you actively shape it with your decisions.',
   'guide.article.noPrediction.content.conclusion':
-    "The best tarot experience is one that empowers rather than creates dependency. If someone tells you they can predict your future, be skeptical. True wisdom lies not in foreknowledge, but in self-awareness – and that's where the cards can truly help.",
+    "The best tarot experience is one that empowers you rather than making you dependent. If someone tells you they can predict your future, be skeptical. True wisdom lies not in knowing the future, but in self-awareness – and that's where the cards can truly help.",
 
   // E-E-A-T Article 3: Intuitive vs. Reflective Readings
   'guide.article.approaches.title': 'Intuitive vs. Reflective Readings',
   'guide.article.approaches.excerpt':
-    'Two paths to card work: Discover the difference between intuitive and reflective approaches and find out which suits you.',
+    'Two ways of working with the cards: discover the difference between the intuitive and the reflective approach and find out which suits you.',
   'guide.article.approaches.category': 'Practice',
   'guide.article.approaches.content.intro':
-    'There is no "one right way" to read tarot. Two fundamentally different approaches have emerged: the intuitive and reflective paths. Both have their strengths – and the combination can be particularly powerful.',
+    'There is no "one right way" to read tarot. Two fundamentally different approaches have emerged: the intuitive and the reflective. Both have their strengths – and combining them can be especially powerful.',
   'guide.article.approaches.content.intuitive':
-    'The intuitive approach: Here, first impressions count. You look at the card and allow feelings, images, and spontaneous associations to arise. What catches your attention? What emotions does the image evoke? This method is especially suitable for emotionally charged questions and people who listen well to their gut feelings.',
+    'The intuitive approach: here, first impressions count. You look at the card and let feelings, images and spontaneous associations come up. What catches your eye? What emotions does the image stir? This method works especially well for emotionally charged questions and for people who trust their gut.',
   'guide.article.approaches.content.reflective':
-    'The reflective approach: Here, systematic analysis takes center stage. You examine the symbolism, the position in the spread, the connections to other cards. This method is suitable for complex questions and people who prefer a structured approach.',
+    'The reflective approach: here, systematic analysis takes center stage. You examine the symbolism, the card’s position in the spread and its connections to other cards. This method suits complex questions and people who prefer a structured approach.',
   'guide.article.approaches.content.whenWhich':
-    'When does which approach fit? For matters of the heart and emotional topics: rather intuitive. For decisions with many factors: rather reflective. For daily cards: intuitive for quick impulses. For detailed readings: reflective for depth.',
+    'Which approach fits when? For matters of the heart and emotional topics: more intuitive. For decisions with many factors: more reflective. For daily cards: intuitive, for a quick insight. For detailed readings: reflective, for depth.',
   'guide.article.approaches.content.conclusion':
-    'The ideal: You combine both approaches. Start intuitively – what does your first feeling tell you? Then deepen reflectively – what do the symbols and positions say? This way, you use both your emotional and analytical intelligence for a holistic interpretation.',
+    'Ideally, you combine both approaches. Start intuitively – what does your first feeling tell you? Then go deeper with reflection – what do the symbols and positions say? That way, you use both your emotional and your analytical intelligence for a holistic interpretation.',
 
   // SEO-OPTIMIZED BEGINNER ARTICLE - Tarot for Beginners
   'guide.article.beginners.title':
     'Tarot for Beginners – Learn to Read Cards Step by Step',
   'guide.article.beginners.excerpt':
-    'Want to learn tarot card reading? This comprehensive guide teaches you how to interpret tarot cards – from basics to your first reading. Learn tarot online for free.',
+    'Want to learn to read tarot cards? This comprehensive guide shows you how to interpret tarot cards – from the basics to your first reading. Learn tarot online for free.',
   'guide.article.beginners.category': 'Beginners',
   'guide.article.beginners.content.intro':
-    "Want to learn tarot and try reading tarot cards for free? Welcome! This guide takes you step by step into the world of tarot cards. You'll learn how to interpret, lay out, and use tarot cards for personal reflection – no prior knowledge required.",
+    "Want to learn tarot and try reading tarot cards for free? Welcome! This guide takes you step by step into the world of tarot. You'll learn how to lay out, interpret and use tarot cards for personal reflection – no prior knowledge required.",
   'guide.article.beginners.content.whatIsTarot':
-    'Before we start learning how to read tarot cards: What is tarot actually? Tarot is a system of 78 cards with rich symbolism that has been used for self-reflection for centuries. Contrary to popular belief, modern tarot is not about fortune-telling, but about recognizing patterns, feelings, and new perspectives. Tarot is a mirror for your inner thoughts.',
+    'Before we learn how to read tarot cards: what actually is tarot? Tarot is a system of 78 richly symbolic cards that has been used for self-reflection for centuries. Contrary to popular belief, modern tarot is not about fortune-telling, but about recognizing patterns, feelings and new perspectives. Tarot is a mirror for your inner thoughts.',
   'guide.article.beginners.content.deckStructure':
     'Tarot cards explained: The 78 cards are divided into two groups. The Major Arcana (22 cards) shows significant life themes like "The Fool" for new beginnings or "Death" for transformation. The Minor Arcana (56 cards) reflects everyday situations and is divided into four suits: Wands (energy, action), Cups (feelings, relationships), Swords (thoughts, communication), and Pentacles (material matters, work).',
   'guide.article.beginners.content.firstSteps':
-    'Your first steps to reading tarot cards: 1) Familiarize yourself with your deck – look at each card carefully. 2) Start with simple questions about your daily life. 3) Start with the daily card online – draw a card daily and note your impressions. 4) Don\'t use yes/no questions, but open questions like "What should I pay attention to today?".',
+    'Your first steps in reading tarot cards: 1) Get to know your deck – look at each card carefully. 2) Start with simple questions about your daily life. 3) Begin with the daily card online – draw one card a day and note your impressions. 4) Instead of yes/no questions, ask open questions like "What should I pay attention to today?".',
   'guide.article.beginners.content.howToInterpret':
-    'How to interpret tarot cards? The secret lies in three steps: 1) First reaction: What catches your eye first when looking at the card? 2) Symbolism: What symbols, colors, and figures do you recognize? 3) Context: How does the image relate to your question? Important: There is no "wrong" interpretation. Your personal association counts more than memorizing meanings.',
+    'How do you interpret tarot cards? The secret lies in three steps: 1) First reaction: what catches your eye first when you look at the card? 2) Symbolism: which symbols, colors and figures do you recognize? 3) Context: how does the image relate to your question? Important: there is no "wrong" interpretation. Your personal associations count for more than memorized meanings.',
   'guide.article.beginners.content.commonMistakes':
-    'Common beginner mistakes in tarot: 1) Asking too many questions at once – focus on one topic. 2) Panicking at "negative" cards – every card has constructive aspects. 3) Expecting literal interpretation – tarot works with symbols and metaphors. 4) Wanting to "read" other people – focus on your own topics.',
+    'Common beginner mistakes in tarot: 1) Asking too many questions at once – focus on one topic. 2) Panicking at "negative" cards – every card has constructive aspects. 3) Taking the interpretation literally – tarot works with symbols and metaphors. 4) Trying to "read" other people – focus on your own issues.',
   'guide.article.beginners.content.practiceLayouts':
-    'Tarot card layout explanation for beginners: The 3-card layout is perfect for practice. Card 1 shows the past/starting situation, Card 2 the present/current energy, Card 3 a possible outlook. This simple tarot card layout allows you to gain first experience with card combinations meaning. Later you can learn more complex spreads like the Celtic Cross.',
+    'Tarot spreads explained for beginners: the 3-card spread is perfect for practice. Card 1 shows the past or starting point, Card 2 the present or current energy, Card 3 a possible outlook. This simple spread lets you gain your first experience with what card combinations mean. Later you can move on to more complex spreads like the Celtic Cross.',
   'guide.article.beginners.content.conclusion':
-    "Tarot for beginners means above all: curiosity, patience, and practice. You don't need to know all 78 cards by heart to perform meaningful readings. Start today with your first free tarot reading online and gather your own experiences. The best way to learn tarot card reading is simply: To do it!",
+    "Tarot for beginners is, above all, about curiosity, patience and practice. You don't need to know all 78 cards by heart to do meaningful readings. Start today with your first free tarot reading online and gather your own experience. The best way to learn to read tarot cards is simple: just do it!",
 
   // FAQ Schema for Beginners Article
   'guide.article.beginners.faq.interpret.q':
-    'How to interpret tarot cards as a beginner?',
+    'How do I interpret tarot cards as a beginner?',
   'guide.article.beginners.faq.interpret.a':
-    'As a beginner, start with the card imagery: What do you see on the card? What feelings does the image evoke? Then combine your intuitive perception with the traditional meanings. Practice makes perfect – the more you read, the more confident you become.',
+    'As a beginner, start with the imagery: what do you see on the card? What feelings does the image evoke? Then combine your intuitive impressions with the traditional meanings. Practice makes perfect – the more you read, the more confident you become.',
   'guide.article.beginners.faq.deck.q':
     'Which tarot deck is best for beginners?',
   'guide.article.beginners.faq.deck.a':
@@ -717,20 +717,20 @@ export const en = {
   'guide.article.beginners.faq.reversed.q':
     'What do reversed tarot cards mean?',
   'guide.article.beginners.faq.reversed.a':
-    'Reversed cards often indicate blocked energy, internal processes, or weakened aspects of the upright meaning. As a beginner, you can leave them out initially and read only upright cards – this simplifies the learning process.',
+    'Reversed cards often indicate blocked energy, inner processes or a weakened form of the upright meaning. As a beginner, you can leave them out at first and read only upright cards – this makes learning easier.',
   'guide.article.beginners.faq.daily.q':
     'How often should you do tarot readings?',
   'guide.article.beginners.faq.daily.a':
-    'A daily card in the morning is a good rhythm for beginners. It gives you a focus for the day and helps internalize card meanings. Avoid asking the same question multiple times – this confuses more than it helps.',
+    'A daily card in the morning is a good rhythm for beginners. It gives you a focus for the day and helps you internalize the card meanings. Avoid asking the same question several times – it confuses more than it helps.',
   'guide.article.beginners.faq.online.q':
     'Does online tarot work as well as physical cards?',
   'guide.article.beginners.faq.online.a':
-    'Yes, online tarot can be just as meaningful. The card you draw virtually reflects your current energy. The advantage: You can perform a reading anytime, anywhere, without owning a physical deck.',
+    'Yes, online tarot can be just as meaningful. The card you draw online reflects your current energy. The advantage: you can do a reading anytime, anywhere, without owning a physical deck.',
 
   // Gallery Page
   'gallery.title': 'Tarot Gallery',
   'gallery.subtitle':
-    'Discover all 78 cards of the tarot deck. Click on a card to learn its full meaning and interpretation.',
+    'Discover all 78 cards of the tarot deck. Click a card to learn its full meaning and interpretation.',
   'gallery.all': 'All',
   'gallery.major': 'Major Arcana',
   'gallery.wands': 'Wands',
@@ -761,13 +761,13 @@ export const en = {
 
   // Reading Page
   'reading.chooseTheme': 'Choose Your Topic',
-  'reading.themeSubtitle': 'In which area of life are you seeking guidance?',
+  'reading.themeSubtitle': 'Which area of life would you like guidance on?',
   'reading.chooseSubtopic': 'Choose a subtopic for a more detailed analysis',
   'reading.yourQuestion': 'Your Question',
-  'reading.questionSubtitle': 'Formulate your question in your own words',
+  'reading.questionSubtitle': 'Put your question into your own words',
   'reading.questionPlaceholder':
     'What is on your mind? What would you like to know? (min. 10 characters)',
-  'reading.minChars': 'characters (minimum)',
+  'reading.minChars': 'characters (min.)',
   'reading.personalization': 'Personalization',
   'reading.personalizationSubtitle':
     'Optional: Add your birth date for astrological insights',
@@ -795,9 +795,9 @@ export const en = {
   'reading.shufflingSubtitle': 'The cards are being shuffled for you...',
   'reading.yourCards': 'Your Cards',
   'reading.allRevealed': 'All cards have been revealed',
-  'reading.clickToReveal': 'Click on a card to reveal it',
+  'reading.clickToReveal': 'Click a card to reveal it',
   'reading.clickToRevealSequential':
-    'Click on the cards to reveal them one by one',
+    'Click the cards to reveal them one by one',
   'reading.revealPrevious': 'Reveal previous card first',
   'reading.showInterpretation': 'Show Interpretation',
   'reading.back': 'Back',
@@ -808,14 +808,14 @@ export const en = {
   'reading.perspective': 'Time Perspective',
   'reading.perspectiveSubtitle': 'Choose the focus for your reflection',
   'reading.perspective.current': 'Current Situation',
-  'reading.perspective.currentDesc': 'What is showing up now in my life?',
-  'reading.perspective.nextWeeks': 'Next Weeks',
-  'reading.perspective.nextWeeksDesc': 'Which energies are present?',
-  'reading.perspective.nextStep': 'Next Development Step',
+  'reading.perspective.currentDesc': 'What is showing up in my life right now?',
+  'reading.perspective.nextWeeks': 'Coming Weeks',
+  'reading.perspective.nextWeeksDesc': 'Which energies are at play?',
+  'reading.perspective.nextStep': 'Next Step in My Growth',
   'reading.perspective.nextStepDesc': 'Where does the path lead?',
 
   // Layout Selection
-  'reading.layoutTitle': 'Choose Your Reading Layout',
+  'reading.layoutTitle': 'Choose Your Spread',
   'reading.layoutSubtitle': 'Standard or Premium for deeper insights',
   'reading.layout.basic': '3-Card Spread',
   'reading.layout.basicDesc':
@@ -833,38 +833,38 @@ export const en = {
   'reading.layout.premiumHint': 'Extended analysis',
   'reading.layout.decisionMirror': 'Decision Mirror',
   'reading.layout.decisionMirrorDesc':
-    'Structured analysis for important decisions – no yes/no answers, but perspectives.',
+    'Structured analysis for important decisions – perspectives instead of yes/no answers.',
   'reading.layout.subscriptionOnly': 'Subscription only',
-  'reading.layout.subscriptionHint': 'Exclusive for subscribers',
+  'reading.layout.subscriptionHint': 'Exclusive to subscribers',
 
   // Premium Feature Gating
   'reading.premiumRequired': 'Premium Required',
   'reading.premiumLayoutHint':
-    'This layout is only available with Premium or subscription.',
+    'This spread is only available with Premium or a subscription.',
   'reading.subscriptionRequired': 'Subscription Required',
   'reading.subscriptionLayoutHint':
-    'This exclusive layout is only available for subscribers.',
+    'This exclusive spread is only available to subscribers.',
   'reading.upgradeToSubscription': 'Subscribe',
   'reading.upgradeToPremium': 'Upgrade',
   'reading.premiumTeaser.title': 'Unlock Premium Insights',
   'reading.premiumTeaser.description':
-    'With Premium you get the 3-month perspective, concrete action recommendations and PDF download.',
+    'With Premium you get the 3-month outlook, practical recommendations and a PDF download.',
   'reading.premiumTeaser.locked': 'Locked',
   'reading.premiumTeaser.lockedReason':
     'This section is part of our Premium analysis. Unlock it to gain deeper insights into your reading.',
   'reading.premiumTeaser.cta': 'Unlock Premium',
-  'reading.premiumTeaser.feature1': '3-Month Perspective',
-  'reading.premiumTeaser.feature2': 'Action Recommendations',
+  'reading.premiumTeaser.feature1': '3-Month Outlook',
+  'reading.premiumTeaser.feature2': 'Practical Recommendations',
   'reading.premiumTeaser.feature3': 'PDF Download',
   'reading.premiumTeaser.note': 'One-time purchase or subscription available',
   'pdf.premiumRequired':
-    'PDF download is available with Premium or single purchase',
+    'PDF download is available with Premium or a one-time purchase',
 
   // 5-Card Positions - Love Cross
   'reading.position.you': 'You',
   'reading.position.youDesc': 'Your current position and feelings',
   'reading.position.partner': 'Partner/Other',
-  'reading.position.partnerDesc': 'The energy of the other',
+  'reading.position.partnerDesc': 'The other person’s energy',
   'reading.position.connection': 'Connection',
   'reading.position.connectionDesc': 'What connects you',
   'reading.position.challenge': 'Challenge',
@@ -880,7 +880,7 @@ export const en = {
   'reading.position.foundation': 'Foundation',
   'reading.position.foundationDesc': 'The basis of the situation',
   'reading.position.recentPast': 'Recent Past',
-  'reading.position.recentPastDesc': 'What recently had influence',
+  'reading.position.recentPastDesc': 'What has shaped things recently',
   'reading.position.potential': 'Potential',
   'reading.position.potentialDesc': 'Possible future',
   'reading.position.nearFuture': "Near future",
@@ -899,16 +899,16 @@ export const en = {
   'legung.position.risk': 'Risk',
   'legung.position.blockade': 'The Inner Core',
   'reading.position.chance': 'Opportunity',
-  'reading.position.chanceDesc': 'What speaks FOR this step?',
+  'reading.position.chanceDesc': 'What speaks in FAVOR of this step?',
   'reading.position.chanceContext':
     'This card shows the opportunities and positive possibilities that could arise from this decision.',
   'reading.position.risk': 'Risk',
   'reading.position.riskDesc': 'What could hold you back?',
   'reading.position.riskContext':
-    'Here possible risks and challenges become visible that you should consider in your decision.',
+    'Here you can see the possible risks and challenges to consider in your decision.',
   'reading.position.blockade': 'The Inner Core',
   'reading.position.blockadeDesc':
-    'What is the real theme behind your decision?',
+    'What is the real issue behind your decision?',
   'reading.position.blockadeContext':
     "This card suggests it's less about the outer situation and more about deeper motivation and needs.",
 
@@ -919,7 +919,7 @@ export const en = {
     'This card opens a window to possibilities you may not have fully recognized yet.',
     'Here the potential for positive change reveals itself – if you are ready to embrace it.',
     // Openness & Possibilities (4-6)
-    'The opportunity hides not in the obvious, but in what this step could trigger within you.',
+    'The opportunity lies not in the obvious, but in what this step could set in motion within you.',
     'What appears risky at first glance often carries the seed of genuine development.',
     'This position reveals which doors could open if you follow your heart.',
     // Courage & Trust (7-9)
@@ -927,21 +927,21 @@ export const en = {
     'Trust that this possibility has not entered your life by chance.',
     'Sometimes the opportunity is not the outcome, but the courage to take the first step.',
     // Transformation (10-12)
-    'This card shows the transformative potential sleeping within your decision.',
+    'This card shows the transformative potential lying dormant in your decision.',
     'The opportunity lies in breaking old patterns and forging new paths.',
-    'Here reveals the possibility of a deeper connection to your authentic self.',
+    'This reveals the possibility of a deeper connection to your authentic self.',
   ],
   'reading.decisionMirror.riskFrame': [
     // Fear & Clarity (1-3)
     'The risk lies in making decisions from fear rather than clarity.',
-    'Be mindful whether you are being guided by external expectations rather than your inner truth.',
+    'Notice whether you are being guided by other people’s expectations rather than your inner truth.',
     'The challenge lies in neither rushing nor hesitating too long.',
     // External Expectations (4-6)
-    'Here shows what you could lose if you ignore your deeper needs.',
+    'This shows what you could lose if you ignore your deeper needs.',
     'The greatest risk often lies not in the decision itself, but in avoiding a decision.',
     "This card warns of what could happen if you don't honestly question yourself.",
     // Decision Avoidance (7-9)
-    'Be watchful whether you are trying to please everyone – except yourself.',
+    'Watch out that you are not trying to please everyone – except yourself.',
     'The risk lies in ignoring the quiet voice of your intuition.',
     'Examine whether past disappointments are guiding your decision.',
     // Self-Deception (10-12)
@@ -952,16 +952,16 @@ export const en = {
   'reading.decisionMirror.coreFrame': [
     // True Needs (1-3)
     'This decision asks you to honestly examine what you really need right now.',
-    'At the core of this question hides a deeper theme that deserves your attention.',
-    'Here reveals what this decision is really about – beyond the surface.',
+    'At the core of this question lies a deeper theme that deserves your attention.',
+    'This reveals what this decision is really about – beneath the surface.',
     // Hidden Themes (4-6)
     'Your inner core shows you which values and needs are truly at stake.',
     'This position unveils the hidden essence of your question – what truly moves you.',
     'The true core of this decision lies deeper than the outer situation suggests.',
     // Values & Essence (7-9)
-    'At the center stands the question: Who do you want to become through this decision?',
-    'The core reveals which life pattern is being addressed by this situation.',
-    'Here shows what you have long wanted to allow yourself.',
+    'At the heart of it is the question: who do you want to become through this decision?',
+    'The core reveals which life pattern this situation is touching on.',
+    'This shows what you have long wanted to allow yourself.',
     // Life Theme (10-12)
     'This position touches an aspect of your life that is calling for change.',
     'At the deepest core, it is about staying true to your own truth.',
@@ -986,13 +986,13 @@ export const en = {
     // Philosophical (10-12)
     'Every decision is a gateway to a version of yourself.',
     'What we choose shapes not only our path, but who we become.',
-    'In uncertainty also lies the freedom of creation.',
+    'Uncertainty also holds the freedom to create.',
   ],
   'legung.result.decisionMirror.synthesis.conclusion': [
     // Encouragement (1-3)
-    'It invites you to consciously choose between inner desire for change and fear of uncertainty.',
+    'It invites you to choose consciously between your inner desire for change and your fear of uncertainty.',
     'The cards encourage you to acknowledge both opportunity and risk before choosing your path.',
-    'Your inner core shows what this is really about – the answer already waits within you.',
+    'Your inner core shows what this is really about – the answer is already within you.',
     // Reflection (4-6)
     'Trust that you already know what is right for you.',
     'The strength to decide lies not in knowledge, but in trust.',
@@ -1006,12 +1006,12 @@ export const en = {
     'Ask yourself: What can I do today to gain clarity?',
     'Between wanting and doing lies just a single breath of decision.',
   ],
-  'legung.result.decisionMirror.reflectionQuestion.title': 'Reflection Impulse',
+  'legung.result.decisionMirror.reflectionQuestion.title': 'Question for Reflection',
   'legung.result.decisionMirror.reflectionQuestions': [
     // Fear vs. Courage (1-3)
-    'Which inner voice is currently louder – the one of fear or the one of curiosity?',
+    'Which inner voice is louder right now – fear or curiosity?',
     'If fear were not a factor, what would you do?',
-    'What do you really need, independent of this external decision?',
+    'What do you really need, regardless of this outward decision?',
     // Authenticity (4-6)
     'What might this decision be unconsciously protecting you from?',
     'Which path would bring you closer to your true self?',
@@ -1027,54 +1027,54 @@ export const en = {
   ],
 
   // Reading Topics - SEO optimized for keywords
-  'reading.topic.love': 'Online Tarot Love – Personal Insights',
-  'reading.topic.career': 'Online Tarot Career – Career & Finance',
-  'reading.topic.decision': 'Decisions & Life Path – Draw Tarot Online',
-  'reading.topic.personal': 'Personal Development – Tarot Online Reading',
-  'reading.topic.family': 'Family & Environment',
+  'reading.topic.love': 'Love Tarot – Personal Insights',
+  'reading.topic.career': 'Career Tarot – Work & Finances',
+  'reading.topic.decision': 'Decisions & Life Path',
+  'reading.topic.personal': 'Personal Development',
+  'reading.topic.family': 'Family & Friends',
   'reading.topic.spiritual': 'Spiritual Path & Meaning',
   'reading.topic.general': 'Open / General Question',
 
   // Reading Subtopics - Love - SEO optimized for "tarot love online"
-  'reading.subtopic.love.newLove': 'Find New Love with Online Tarot',
+  'reading.subtopic.love.newLove': 'Finding New Love',
   'reading.subtopic.love.existing':
-    'Online Tarot for Love – Relationship Reading',
+    'Your Current Relationship',
   'reading.subtopic.love.separation':
-    'Separation Reading – Tarot Online Interpretation',
-  'reading.subtopic.love.trust': 'Trust & Jealousy – Draw Tarot Online',
-  'reading.subtopic.love.distance': 'Long Distance Relationship',
+    'Breakup & Separation',
+  'reading.subtopic.love.trust': 'Trust & Jealousy',
+  'reading.subtopic.love.distance': 'Long-Distance Relationship',
   'reading.subtopic.love.selfLove': 'Self-Love',
 
   // Reading Subtopics - Career - SEO optimized for "tarot career online"
-  'reading.subtopic.career.change': 'Job Change – Explore with Online Tarot',
+  'reading.subtopic.career.change': 'Changing Jobs',
   'reading.subtopic.career.development':
-    'Career Development – Draw Tarot Online',
-  'reading.subtopic.career.climate': 'Work Environment – Tarot Reading Online',
+    'Career Development',
+  'reading.subtopic.career.climate': 'Work Environment',
   'reading.subtopic.career.selfEmployed':
-    'Self-Employment – Online Tarot Reading',
+    'Self-Employment',
   'reading.subtopic.career.finance':
-    'Financial Decision – Tarot Reading Online',
+    'Financial Decisions',
   'reading.subtopic.career.balance':
-    'Work-Life Balance – Tarot Interpretation Online',
+    'Work-Life Balance',
 
   // Reading Subtopics - Decision - SEO optimized for "tarot decision online"
   'reading.subtopic.decision.important':
-    'Important Decision – Draw Tarot Online',
-  'reading.subtopic.decision.change': 'Life Change – Online Tarot Reading',
+    'An Important Decision',
+  'reading.subtopic.decision.change': 'Life Changes',
   'reading.subtopic.decision.move':
-    'Moving & Fresh Start – Tarot Online Reading',
+    'Moving & Fresh Starts',
   'reading.subtopic.decision.priorities':
-    'Setting Priorities – Tarot Interpretation Online',
-  'reading.subtopic.decision.past': 'Closing the Past – Online Tarot Reading',
+    'Setting Priorities',
+  'reading.subtopic.decision.past': 'Closing a Chapter',
 
   // Reading Subtopics - Personal - SEO optimized for "learn to read tarot online"
-  'reading.subtopic.personal.identity': 'Self-Discovery – Learn Tarot Online',
-  'reading.subtopic.personal.blocks': 'Breaking Blocks – Draw Tarot Online',
+  'reading.subtopic.personal.identity': 'Self-Discovery',
+  'reading.subtopic.personal.blocks': 'Breaking Through Blocks',
   'reading.subtopic.personal.strengths':
-    'Recognizing Strengths – Tarot Reading Online',
+    'Recognizing Your Strengths',
   'reading.subtopic.personal.fears':
-    'Overcoming Fears – Online Tarot Interpretation',
-  'reading.subtopic.personal.goals': 'Defining Goals – Tarot Online Reading',
+    'Overcoming Fears',
+  'reading.subtopic.personal.goals': 'Defining Your Goals',
 
   // Reading Subtopics - Family
   'reading.subtopic.family.conflicts': 'Family Conflicts',
@@ -1084,17 +1084,17 @@ export const en = {
   'reading.subtopic.family.reconciliation': 'Reconciliation',
 
   // Reading Subtopics - Spiritual
-  'reading.subtopic.spiritual.meaning': 'Finding Life Meaning',
+  'reading.subtopic.spiritual.meaning': 'Finding Meaning in Life',
   'reading.subtopic.spiritual.development': 'Spiritual Development',
   'reading.subtopic.spiritual.intuition': 'Strengthening Intuition',
   'reading.subtopic.spiritual.letGo': 'Learning to Let Go',
   'reading.subtopic.spiritual.peace': 'Inner Peace',
 
   // Reading Subtopics - General
-  'reading.subtopic.general.orientation': 'General Orientation',
-  'reading.subtopic.general.daily': 'Daily Impulse',
-  'reading.subtopic.general.weekly': 'Weekly Preview',
-  'reading.subtopic.general.free': 'Free Question',
+  'reading.subtopic.general.orientation': 'General Guidance',
+  'reading.subtopic.general.daily': 'Today’s Focus',
+  'reading.subtopic.general.weekly': 'The Week Ahead',
+  'reading.subtopic.general.free': 'Your Own Question',
 
   // Suit names for reading
   'legung.suit.major': 'Major Arcana',
@@ -1106,7 +1106,7 @@ export const en = {
   // Suit distribution
   'legung.result.suitDistribution.title': 'Elemental Composition',
   'legung.result.suitDistribution.hint':
-    'The distribution of card suits shows which life areas are particularly addressed in this reading.',
+    'The mix of suits shows which areas of life this reading focuses on most.',
 
   // Zodiac Signs
   'zodiac.capricorn': 'Capricorn',
@@ -1132,7 +1132,7 @@ export const en = {
     'daring, spirited, powerful',
     'assertive, goal-driven, authentic',
     'motivated, independent, vital',
-    'bravely advancing, lively, direct',
+    'bold trailblazer, lively, direct',
     'fearless, energetic, decisive',
     'competitive, enthusiastic, open',
     'action-oriented, inspiring, sincere',
@@ -1147,7 +1147,7 @@ export const en = {
     'seeks an equal partner',
     'needs adventure in love',
     'loves spontaneous romance',
-    'is honest and direct in heart',
+    'is honest and direct in matters of the heart',
     'fights for love',
     'needs admiration and respect',
   ],
@@ -1176,7 +1176,7 @@ export const en = {
     'makes clear, direct decisions',
     'stays undeterred',
     'takes risks for what is right',
-    'trusts own judgment',
+    'trusts their own judgment',
     'decides from the heart',
   ],
   'zodiacProfile.taurus.character': [
@@ -1184,14 +1184,14 @@ export const en = {
     'sensual, steady, nature-loving',
     'persistent, loyal, practical',
     'pleasure-seeking, stable, warm-hearted',
-    'earth-connected, dependable, calm',
+    'down-to-earth, dependable, calm',
     'persevering, solid, materially oriented',
     'steadfast, cozy, appreciative',
     'loyal, security-loving, sensitive',
     'patient, quality-conscious, peace-loving',
     'responsible, romantic, grounded',
-    'craftsman-like, indulgent',
-    'constant, loving, nature-loving',
+    'hands-on, indulgent',
+    'steady, loving, nature-loving',
   ],
   'zodiacProfile.taurus.love': [
     'seeks security, closeness and stability',
@@ -1219,7 +1219,7 @@ export const en = {
     'prefers practical tasks',
     'brings calm to hectic teams',
     'pays attention to quality and details',
-    'builds career step by step',
+    'builds a career step by step',
   ],
   'zodiacProfile.taurus.decision': [
     'deliberates at length, then stands firm',
@@ -1227,18 +1227,18 @@ export const en = {
     'trusts proven methods',
     'takes time for important choices',
     'considers practical consequences',
-    'stays with decisions made',
+    'sticks to a decision once made',
     'follows common sense',
     'considers financial aspects',
-    'listens to body feelings',
+    'listens to their body',
     'chooses the safe path',
     'decides with both feet on the ground',
     'trusts experience',
   ],
   'zodiacProfile.gemini.character': [
     'curious, communicative, flexible',
-    'versatile, witty, idea-rich',
-    'agile, knowledge-hungry, charming',
+    'versatile, witty, full of ideas',
+    'agile, hungry for knowledge, charming',
     'talkative, adaptable, clever',
     'intellectual, playful, quick',
     'sociable, informed, humorous',
@@ -1246,7 +1246,7 @@ export const en = {
     'mentally agile, eager to learn, open',
     'playful, curious, sociable',
     'quick-witted, entertaining, airy',
-    'knowledge-seeking, connecting, youthful',
+    'inquisitive, connecting, youthful',
     'multifaceted, lively, witty',
   ],
   'zodiacProfile.gemini.love': [
@@ -1267,7 +1267,7 @@ export const en = {
     'versatile, quick learner',
     'excellent communicator',
     'masters multitasking effortlessly',
-    'networks people and ideas',
+    'connects people and ideas',
     'adapts quickly to new things',
     'brings fresh perspectives',
     'is a natural mediator',
@@ -1280,34 +1280,34 @@ export const en = {
   'zodiacProfile.gemini.decision': [
     'thinks in options, switches perspectives',
     'weighs many possibilities',
-    'decides through thinking',
+    'thinks decisions through',
     'gathers information before choosing',
-    'can change mind and adapt',
+    'can change their mind and adapt',
     'listens to logical arguments',
     'likes to discuss decisions',
     'sees pros and cons clearly',
     'decides mentally and rationally',
     'stays flexible with new facts',
     'uses communication for clarity',
-    'trusts in reasoning power',
+    'trusts the power of reason',
   ],
   'zodiacProfile.cancer.character': [
     'sensitive, caring, intuitive',
     'protective, emotional, home-loving',
-    'feeling-rich, loyal, nostalgic',
+    'deeply feeling, loyal, nostalgic',
     'warm-hearted, domestic, empathetic',
-    'empathic, loving, tradition-bound',
-    'feeling-oriented, self-sacrificing, rooted',
+    'empathic, loving, traditional',
+    'emotion-driven, self-sacrificing, rooted',
     'intuitive, moody, family-oriented',
     'protective, gentle, profound',
     'nurturing, emotionally intelligent, faithful',
     'maternal/paternal, sensitive, reserved',
-    'home-loving, memory-rich, warm',
+    'home-loving, sentimental, warm',
     'emotionally deep, caring, inwardly strong',
   ],
   'zodiacProfile.cancer.love': [
     'seeks emotional security',
-    'gives and needs much tenderness',
+    'gives and needs lots of tenderness',
     'creates a loving home',
     'remembers special moments',
     'is deeply loyal and devoted',
@@ -1315,18 +1315,18 @@ export const en = {
     'loves through care and cooking',
     'seeks a protective partner',
     'is sensitive to rejection',
-    'maintains romantic traditions',
+    'keeps romantic traditions alive',
     'bonds deeply and lastingly',
     'needs intimacy and closeness',
   ],
   'zodiacProfile.cancer.career': [
     'acts from gut feeling',
     'takes care of the team',
-    'creates family-like work atmosphere',
+    'creates a family-like atmosphere at work',
     'is loyal to the employer',
     'works with emotional intelligence',
-    'has good sense for moods',
-    'supports colleagues caringly',
+    'has a good sense of people’s moods',
+    'supports colleagues with care',
     'remembers important details',
     'creates security and structure',
     'works best in familiar surroundings',
@@ -1345,13 +1345,13 @@ export const en = {
     'decides from the heart',
     'follows inner images and feelings',
     'needs emotional security to choose',
-    'trusts instinctive knowledge',
+    'trusts instinctive knowing',
   ],
   'zodiacProfile.leo.character': [
     'confident, warm-hearted, creative',
     'generous, proud, charismatic',
-    'radiant, loyal, leadership-oriented',
-    'dramatic, cordial, regal',
+    'radiant, loyal, a natural leader',
+    'dramatic, gracious, regal',
     'enthusiastic, courageous, magnetic',
     'creative, sunny, self-assured',
     'big-hearted, extroverted, shining',
@@ -1366,7 +1366,7 @@ export const en = {
     'loves generous gestures',
     'is faithful and protective',
     'needs admiration and recognition',
-    'pampers partner royally',
+    'pampers their partner like royalty',
     'shows feelings openly and proudly',
     'seeks a loyal companion',
     'loves romantic drama',
@@ -1384,20 +1384,20 @@ export const en = {
     'has charisma and presence',
     'strives for recognition and success',
     'is loyal to the team',
-    'takes challenges sportingly',
-    'represents with dignity',
+    'takes on challenges in a sporting spirit',
+    'represents others with dignity',
     'stands up for others',
     'leads with heart and pride',
   ],
   'zodiacProfile.leo.decision': [
     'decides from the heart',
     'chooses with conviction and pride',
-    'trusts inner greatness',
+    'trusts their inner greatness',
     'follows what feels right',
     'decides courageously and confidently',
-    'listens to heart, not head',
+    'listens to the heart, not the head',
     'chooses the royal path',
-    'stands by decisions',
+    'stands by their decisions',
     'is guided by passion',
     'decides with dignity and clarity',
     'follows the inner sun',
@@ -1410,32 +1410,32 @@ export const en = {
     'methodical, conscientious, reserved',
     'precise, diligent, health-conscious',
     'critical, organized, reliable',
-    'perfectionist, serving, intelligent',
+    'perfectionist, service-minded, intelligent',
     'thorough, grounded, attentive',
     'systematic, self-critical, pure',
     'rational, caring, useful',
-    'sharp-minded, humble, concerned',
+    'sharp-minded, humble, considerate',
     'analytical, practical, supportive',
   ],
   'zodiacProfile.virgo.love': [
     'shows feelings through actions',
-    'serves and supports partner',
+    'supports their partner devotedly',
     'is attentive to small details',
-    'needs order also in love',
+    'needs order in love, too',
     'analyzes relationships carefully',
     'is faithful and reliable',
     'shows love through help',
     'is reserved but deep',
     'seeks a sensible partner',
-    'cares for wellbeing',
-    'is perfectionist in love',
+    'cares about their partner’s well-being',
+    'is a perfectionist in love',
     'needs respect and appreciation',
   ],
   'zodiacProfile.virgo.career': [
     'detail-oriented, reliable',
     'excellent at analysis and planning',
     'works precisely and thoroughly',
-    'is the problem-solver in the team',
+    'is the team’s problem-solver',
     'pays attention to quality and standards',
     'organizes with system and structure',
     'is conscientious and punctual',
@@ -1468,7 +1468,7 @@ export const en = {
     'balanced, art-loving, mediating',
     'polite, idealistic, partnership-focused',
     'just, charming, art-appreciating',
-    'compromise-ready, amiable, stylish',
+    'willing to compromise, amiable, stylish',
     'harmony-seeking, aesthetic, social',
     'balancing, diplomatic, friendly',
     'fair, romantic, balanced',
@@ -1484,20 +1484,20 @@ export const en = {
     'is an attentive lover',
     'appreciates beauty and elegance',
     'seeks intellectual connection',
-    'is cooperative and compromise-ready',
+    'is cooperative and willing to compromise',
     'loves shared experiences',
   ],
   'zodiacProfile.libra.career': [
     'good at mediating and planning',
     'creates harmonious teamwork',
-    'has sense for aesthetics and design',
+    'has a sense for aesthetics and design',
     'is diplomatic and fair',
     'works best in partnership',
     'brings different sides together',
     'has an eye for beauty',
     'is a natural mediator',
-    'values fair work environment',
-    'works cultivated and stylishly',
+    'values a fair work environment',
+    'works with style and refinement',
     'mediates in conflicts',
     'brings balance to the team',
   ],
@@ -1505,13 +1505,13 @@ export const en = {
     'needs balance and fairness',
     'weighs all sides carefully',
     'has difficulty deciding alone',
-    'seeks the golden middle',
+    'seeks the golden mean',
     'considers all parties',
     'needs harmony when choosing',
     'asks others for opinions',
-    'decides for balance',
+    'chooses balance',
     'hates unfair decisions',
-    'needs time to weigh',
+    'needs time to weigh things up',
     'seeks compromise and fairness',
     'decides in partnership',
   ],
@@ -1520,7 +1520,7 @@ export const en = {
     'passionate, mysterious, powerful',
     'penetrating, loyal, transformative',
     'magnetic, focused, emotional',
-    'controlled, investigating, intense',
+    'controlled, probing, intense',
     'deep, strong-willed, mysterious',
     'ambitious, complex, psychological',
     'strategic, persistent, passionate',
@@ -1533,10 +1533,10 @@ export const en = {
     'experiences feelings very strongly',
     'loves with total devotion',
     'is intense and passionate',
-    'needs deep emotional bond',
+    'needs a deep emotional bond',
     'is loyal to the end',
-    'forgives hard, loves deep',
-    'seeks soul connection',
+    'is slow to forgive, loves deeply',
+    'seeks a soul connection',
     'is jealous out of love',
     'transforms through relationships',
     'needs honesty and depth',
@@ -1544,7 +1544,7 @@ export const en = {
     'experiences love as transformation',
   ],
   'zodiacProfile.scorpio.career': [
-    'works focused and strategically',
+    'works with focus and strategy',
     'gets to the bottom of things',
     'is unshakeable in crises',
     'has perseverance and focus',
@@ -1558,16 +1558,16 @@ export const en = {
     'works with total devotion',
   ],
   'zodiacProfile.scorpio.decision': [
-    'goes consistently to the depths',
+    'always gets to the heart of things',
     'analyzes hidden motives',
     'decides strategically and thoughtfully',
     'trusts deep intuition',
     'weighs power and control',
     'decides with intensity',
     'listens to instinctive knowledge',
-    'researches all backgrounds',
-    'stays with decisions made',
-    'decides transformatively',
+    'looks into all the background',
+    'sticks to a decision once made',
+    'decides in ways that transform',
     'follows inner truth',
     'makes decisions with depth',
   ],
@@ -1582,8 +1582,8 @@ export const en = {
     'athletic, philosophical, jovial',
     'expansive, honest, inspiring',
     'freedom-loving, adventurous, positive',
-    'fortune-seeking, open, wise',
-    'enthusiastic, unbound, meaning-oriented',
+    'happy-go-lucky, open, wise',
+    'enthusiastic, free, purpose-driven',
   ],
   'zodiacProfile.sagittarius.love': [
     'needs space and honesty',
@@ -1605,7 +1605,7 @@ export const en = {
     'works best with freedom',
     'seeks meaning and purpose',
     'is a natural teacher',
-    'brings global perspective',
+    'brings a global perspective',
     'is enthusiastic and motivating',
     'strives for growth and expansion',
     'is optimistic and courageous',
@@ -1614,9 +1614,9 @@ export const en = {
     'spreads positive energy',
   ],
   'zodiacProfile.sagittarius.decision': [
-    'follows the inner meaning',
+    'follows a sense of meaning',
     'decides optimistically and courageously',
-    'trusts in good outcomes',
+    'trusts that things will work out',
     'chooses the path of freedom',
     'follows philosophical convictions',
     'decides spontaneously and openly',
@@ -1625,7 +1625,7 @@ export const en = {
     'decides with foresight',
     'follows the call of the heart',
     'trusts in destiny',
-    'decides future-oriented',
+    'decides with the future in mind',
   ],
   'zodiacProfile.capricorn.character': [
     'responsible, disciplined',
@@ -1636,7 +1636,7 @@ export const en = {
     'hardworking, dignified, persevering',
     'mature, organized, career-oriented',
     'steady, focused, professional',
-    'responsible, wise, long-term',
+    'responsible, wise, a long-term thinker',
     'serious, loyal, success-oriented',
     'patient, wise, solid',
     'disciplined, respected, reliable',
@@ -1650,7 +1650,7 @@ export const en = {
     'is faithful and responsible',
     'needs respect and stability',
     'is reserved but deep',
-    'plans the shared future',
+    'plans a shared future',
     'is a reliable partner',
     'loves traditional values',
     'is patient in love',
@@ -1659,7 +1659,7 @@ export const en = {
     'goal-oriented, structured',
     'climbs the career ladder',
     'is a natural manager',
-    'works disciplined and persistently',
+    'works with discipline and persistence',
     'builds success step by step',
     'is professional and competent',
     'gladly takes responsibility',
@@ -1667,7 +1667,7 @@ export const en = {
     'is respected and reliable',
     'works hard for success',
     'has authority and dignity',
-    'achieves all set goals',
+    'achieves the goals they set',
   ],
   'zodiacProfile.capricorn.decision': [
     'thinks long-term',
@@ -1680,8 +1680,8 @@ export const en = {
     'decides responsibly',
     'examines risks thoroughly',
     'follows a clear plan',
-    'decides for stability',
-    'trusts in hard work',
+    'chooses stability',
+    'trusts hard work',
   ],
   'zodiacProfile.aquarius.character': [
     'independent, original, open',
@@ -1713,12 +1713,12 @@ export const en = {
   ],
   'zodiacProfile.aquarius.career': [
     'innovative, unconventional',
-    'thinks ahead and visionary',
+    'forward-thinking and visionary',
     'works for the common good',
     'brings original ideas',
     'is a natural reformer',
     'works best independently',
-    'networks people and ideas',
+    'connects people and ideas',
     'is technologically savvy',
     'stands up for ideals',
     'revolutionizes old structures',
@@ -1726,12 +1726,12 @@ export const en = {
     'works for the future',
   ],
   'zodiacProfile.aquarius.decision': [
-    'follows own ideas',
+    'follows their own ideas',
     'decides rationally and objectively',
     'listens to reason',
     'chooses the unconventional path',
     'considers the big picture',
-    'decides for progress',
+    'chooses progress',
     'follows humanitarian values',
     'thinks of the community',
     'is open to new approaches',
@@ -1759,25 +1759,25 @@ export const en = {
     'is receptive to romance',
     'needs spiritual connection',
     'gives completely in love',
-    'dreams of the great love',
+    'dreams of a great love',
     'is empathetic and understanding',
     'loves on a soul level',
     'can let boundaries blur',
     'is romantic and idealistic',
-    'seeks merger with partner',
+    'longs to merge with their partner',
     'loves through compassion and understanding',
   ],
   'zodiacProfile.pisces.career': [
     'creative and intuitive',
     'works with inspiration',
     'has artistic talent',
-    'is empathetic in interaction',
+    'is empathetic with others',
     'follows inner guidance',
     'works best in healing professions',
     'brings creativity and vision',
     'is flexible and adaptable',
-    'has feeling for people',
-    'works with fantasy and feeling',
+    'has a feel for people',
+    'works with imagination and feeling',
     'supports others selflessly',
     'creates art and beauty',
   ],
@@ -1791,7 +1791,7 @@ export const en = {
     'follows the flow of life',
     'listens to the quiet inner voice',
     'chooses with the heart',
-    'lets intuition guide',
+    'lets intuition lead the way',
     'decides from empathy',
     'trusts the universe',
   ],
@@ -1806,7 +1806,7 @@ export const en = {
   // Age Gate
   'ageGate.title': 'Age Verification',
   'ageGate.text':
-    'The use of this platform is only permitted for persons 18 years of age or older.',
+    'This platform may only be used by people aged 18 or older.',
   'ageGate.confirm': 'I confirm that I am at least 18 years old.',
 
   // Common
@@ -1891,7 +1891,7 @@ export const en = {
     'We work with the following service providers:',
   'legal.privacy.section5': '5. Cookies',
   'legal.privacy.section5_text1':
-    'Our website uses cookies. Cookies are small text files stored on your device. They enable a user-friendly design of the website.',
+    'Our website uses cookies. Cookies are small text files stored on your device. They help make the website more user-friendly.',
   'legal.privacy.section5_text2':
     'You can prevent the storage of cookies in your browser settings. However, this may limit the functionality of the website.',
   'legal.privacy.section6': '6. Your Rights',
@@ -1957,7 +1957,7 @@ export const en = {
     'Subscriptions are concluded for an indefinite period and are automatically renewed for the term selected – one month for the monthly plan, one year for the annual plan. After the trial period ends, the trial subscription automatically continues as a monthly subscription.',
   'legal.terms.section6_2': '6.2 Cancellation',
   'legal.terms.section6_2_text':
-    'The subscription can be cancelled at any time at the end of the current billing period. Cancellation is done through the user account or by email to support@4mytarot.com.',
+    'The subscription can be canceled at any time at the end of the current billing period. Cancellation is done through the user account or by email to support@4mytarot.com.',
   'legal.terms.section7': '7. Right of Withdrawal',
   'legal.terms.section7_text':
     'For digital content that is provided immediately after ordering, there is no right of withdrawal. By ordering, you agree to the immediate start of service provision and waive your right of withdrawal.',
@@ -1995,7 +1995,7 @@ export const en = {
   'legal.affiliateTerms.version': "Version date: 21 July 2026",
   'legal.affiliateTerms.operatorLabel': "Operator",
   'legal.affiliateTerms.operatorValue': "4mytarot.com",
-  'legal.affiliateTerms.providerNote': "You can find the full provider details in the imprint:",
+  'legal.affiliateTerms.providerNote': "You can find the full provider details in our legal notice:",
   'legal.affiliateTerms.langNote':
     "This English version is provided for convenience. In case of discrepancies, the German version shall prevail.",
   'legal.affiliateTerms.footerLink': "Affiliate Terms",
@@ -2004,13 +2004,13 @@ export const en = {
     "1.1 These Terms govern participation in the partner program (affiliate program) of 4mytarot.com between 4mytarot and the partner (affiliate).\n1.2 Deviating terms of the partner shall not apply unless 4mytarot expressly agrees to them in writing.",
   'legal.affiliateTerms.s2.title': "2. Participation and Registration",
   'legal.affiliateTerms.s2.body':
-    "2.1 Participation is open to natural persons aged 18 or over as well as legal entities.\n2.2 Registration takes place via https://4mytarot.com/partner. The partner is obliged to provide truthful and complete information and to keep it up to date (in particular address, e-mail, and payout details).\n2.3 There is no entitlement to admission to the partner program. 4mytarot decides at its sole discretion on the approval, rejection, suspension, or blocking of a partner account.\n2.4 The partner account is non-transferable. Login credentials must be kept confidential.",
+    "2.1 Participation is open to natural persons aged 18 or over as well as legal entities.\n2.2 Registration takes place via https://4mytarot.com/partner. The partner is obliged to provide truthful and complete information and to keep it up to date (in particular address, email, and payout details).\n2.3 There is no entitlement to admission to the partner program. 4mytarot decides at its sole discretion on the approval, rejection, suspension, or blocking of a partner account.\n2.4 The partner account is non-transferable. Login credentials must be kept confidential.",
   'legal.affiliateTerms.s3.title': "3. Services Provided by 4mytarot",
   'legal.affiliateTerms.s3.body':
     "3.1 Upon approval, the partner receives a personal discount code and a personal link to share.\n3.2 New customers who apply the partner’s discount code during checkout receive a 20 % discount on the selected subscription.\n3.3 4mytarot provides the partner with a dashboard showing an overview of redemptions, commissions, and statements.",
   'legal.affiliateTerms.s4.title': "4. Commission",
   'legal.affiliateTerms.s4.body':
-    "4.1 The partner receives a one-time commission per referred new customer. The commission amounts to 50 % of the revenue after a flat deduction of 5 % for payment fees (formula: gross amount × 0.95 × 0.50).\n4.2 Only the following payments by a referred new customer are commissionable:\na) the payment for the trial access;\nb) the first payment of a monthly subscription;\nc) the first payment of an annual subscription;\nd) in the event of an upgrade from the monthly to the annual subscription within 45 days of the first commissioned subscription payment: the difference between the annual subscription commission and the monthly subscription commission already credited.\n4.3 No recurring commissions are granted on subsequent payments.\n4.4 A new customer is anyone who has not previously had a subscription or trial access with 4mytarot (verified via the e-mail address). Existing customers receive the discount, but no commission is paid.\n4.5 A purchase is attributed to the partner exclusively via the applied discount code. No cookie or referrer tracking takes place. The code applied at checkout completion is decisive.\n4.6 All commissions are calculated and paid out exclusively in EUR.",
+    "4.1 The partner receives a one-time commission per referred new customer. The commission amounts to 50 % of the revenue after a flat deduction of 5 % for payment fees (formula: gross amount × 0.95 × 0.50).\n4.2 Only the following payments by a referred new customer are commissionable:\na) the payment for the trial access;\nb) the first payment of a monthly subscription;\nc) the first payment of an annual subscription;\nd) in the event of an upgrade from the monthly to the annual subscription within 45 days of the first commissioned subscription payment: the difference between the annual subscription commission and the monthly subscription commission already credited.\n4.3 No recurring commissions are granted on subsequent payments.\n4.4 A new customer is anyone who has not previously had a subscription or trial access with 4mytarot (verified via the email address). Existing customers receive the discount, but no commission is paid.\n4.5 A purchase is attributed to the partner exclusively via the applied discount code. No cookie or referrer tracking takes place. The code applied at checkout completion is decisive.\n4.6 All commissions are calculated and paid out exclusively in EUR.",
   'legal.affiliateTerms.s5.title': "5. Release, Settlement, and Payout",
   'legal.affiliateTerms.s5.body':
     "5.1 A commission is released when (a) the customer’s payment has been successfully collected and (b) a period of 20 days from the payment date has expired without a refund. Until then, the commission is considered pending.\n5.2 Settlement takes place monthly on the 25th. All commissions that have been released by the 24th of the month (11:59 pm) and not yet settled are included. Commissions released later roll into the next monthly run.\n5.3 For each settlement, 4mytarot automatically issues a commission credit note (PDF) under the self-billing procedure. The partner does not issue their own invoice.\n5.4 Payouts are made to the IBAN or PayPal address stored in the partner account. Payout amounts below €10 are carried over to the following month.\n5.5 If a commission that has already been paid out becomes void due to a refund or chargeback of the underlying customer payment, it will be offset as a negative line item on the next credit note. If offsetting is not possible, 4mytarot may demand repayment.",
@@ -2019,16 +2019,16 @@ export const en = {
     "6.1 The partner receives the agreed commission amount. 4mytarot does not calculate or itemize any value-added tax.\n6.2 The recipient is solely responsible for the taxation of the commissions received in accordance with the legal provisions of their place of residence or business. The partner expressly confirms this upon registration.\n6.3 If legal or tax requirements necessitate changes to the settlement process, 4mytarot is entitled to adapt the settlement procedure accordingly.",
   'legal.affiliateTerms.s7.title': "7. Partner Obligations and Prohibited Marketing Methods",
   'legal.affiliateTerms.s7.body':
-    "7.1 The partner promotes 4mytarot.com truthfully and labels advertising in accordance with applicable disclosure requirements (e.g., “ad”/“advertisement” in social media posts).\n7.2 The following in particular are prohibited:\na) unsolicited advertising (spam) via e-mail, messenger, or comment functions;\nb) misleading statements about 4mytarot, its services, or the amount of the discount;\nc) healing, health, or success promises in connection with the content of 4mytarot;\nd) search engine advertising on the brand “4mytarot” or typo variants thereof (brand bidding), as well as use of the brand in domains or account names without consent;\ne) publication of the discount code on voucher and coupon portals without the prior consent of 4mytarot;\nf) self-purchases via the partner’s own discount code and any artificial generation of sign-ups (e.g., via fake accounts);\ng) advertising in environments containing unlawful, youth-endangering, or discriminatory content.\n7.3 The partner acts as an independent entrepreneur. No employment, commercial agency, or corporate relationship is established.",
+    "7.1 The partner promotes 4mytarot.com truthfully and labels advertising in accordance with applicable disclosure requirements (e.g., “ad”/“advertisement” in social media posts).\n7.2 The following in particular are prohibited:\na) unsolicited advertising (spam) via email, messenger, or comment functions;\nb) misleading statements about 4mytarot, its services, or the amount of the discount;\nc) healing, health, or success promises in connection with the content of 4mytarot;\nd) search engine advertising on the brand “4mytarot” or typo variants thereof (brand bidding), as well as use of the brand in domains or account names without consent;\ne) publication of the discount code on voucher and coupon portals without the prior consent of 4mytarot;\nf) self-purchases via the partner’s own discount code and any artificial generation of sign-ups (e.g., via fake accounts);\ng) advertising in environments containing unlawful, youth-endangering, or discriminatory content.\n7.3 The partner acts as an independent entrepreneur. No employment, commercial agency, or corporate relationship is established.",
   'legal.affiliateTerms.s8.title': "8. Abuse",
   'legal.affiliateTerms.s8.body':
     "8.1 In the event of violations of Section 7 or other abuse, 4mytarot may cancel pending and released commissions that have not yet been paid out, block the partner account, and terminate the contract without notice.\n8.2 Commissions paid out unjustifiably may be reclaimed. Further claims remain reserved.",
   'legal.affiliateTerms.s9.title': "9. Term and Termination",
   'legal.affiliateTerms.s9.body':
-    "9.1 The contract runs for an indefinite period. Either party may terminate it at any time with 14 days’ notice in text form (e-mail is sufficient).\n9.2 The right to terminate without notice for good cause remains unaffected.\n9.3 In the event of ordinary termination, released commissions will still be settled and paid out in the regular run. In the event of termination without notice due to abuse, pending and unpaid commissions are forfeited in accordance with Section 8.1.",
+    "9.1 The contract runs for an indefinite period. Either party may terminate it at any time with 14 days’ notice in text form (email is sufficient).\n9.2 The right to terminate without notice for good cause remains unaffected.\n9.3 In the event of ordinary termination, released commissions will still be settled and paid out in the regular run. In the event of termination without notice due to abuse, pending and unpaid commissions are forfeited in accordance with Section 8.1.",
   'legal.affiliateTerms.s10.title': "10. Changes to These Terms",
   'legal.affiliateTerms.s10.body':
-    "10.1 4mytarot may amend these Terms with effect for the future. Changes will be communicated to the partner by e-mail at least 14 days before they take effect.\n10.2 If the partner does not object within this period or continues to use the program, the changes are deemed accepted. In the event of an objection, either party may terminate the contract.",
+    "10.1 4mytarot may amend these Terms with effect for the future. Changes will be communicated to the partner by email at least 14 days before they take effect.\n10.2 If the partner does not object within this period or continues to use the program, the changes are deemed accepted. In the event of an objection, either party may terminate the contract.",
   'legal.affiliateTerms.s11.title': "11. Liability and Availability",
   'legal.affiliateTerms.s11.body':
     "11.1 4mytarot strives for high availability of the platform and the tracking, but does not owe uninterrupted availability.\n11.2 4mytarot is liable only for intent and gross negligence and as required by mandatory law. Liability for the partner’s lost profits is excluded to the extent permitted by law.",
@@ -2044,7 +2044,7 @@ export const en = {
   'legal.disclaimer.noReplacementTitle':
     'No Substitute for Professional Advice',
   'legal.disclaimer.noReplacementIntro':
-    'The content of this platform does not replace under any circumstances:',
+    'Under no circumstances does the content of this platform replace:',
   'legal.disclaimer.noReplacementItem1':
     'Medical diagnosis or treatment by doctors or therapists',
   'legal.disclaimer.noReplacementItem2':
@@ -2057,7 +2057,7 @@ export const en = {
     'Relationship or family counseling from qualified counselors',
   'legal.disclaimer.noPredictionsTitle': 'No Predictions or Guarantees',
   'legal.disclaimer.noPredictionsText1':
-    'The tarot readings and astrological additions are not future predictions. They are based on symbolic interpretations and serve as prompts for self-reflection.',
+    'The tarot readings and astrological additions are not predictions of the future. They are based on symbolic interpretations and serve as prompts for self-reflection.',
   'legal.disclaimer.noPredictionsText2': 'We do not guarantee:',
   'legal.disclaimer.noPredictionsItem1': 'The occurrence of specific events',
   'legal.disclaimer.noPredictionsItem2':
@@ -2066,12 +2066,12 @@ export const en = {
     'The suitability of the insights for your personal decisions',
   'legal.disclaimer.responsibilityTitle': 'Personal Responsibility',
   'legal.disclaimer.responsibilityText1':
-    'The use of this platform is at your own responsibility. Every decision you make based on the received insights is your sole responsibility.',
+    'You use this platform at your own responsibility. You alone are responsible for any decision you make based on the insights you receive.',
   'legal.disclaimer.responsibilityText2':
     'For serious life problems, health issues, or psychological stress, please consult qualified professionals.',
   'legal.disclaimer.liabilityTitle': 'Limitation of Liability',
   'legal.disclaimer.liabilityIntro':
-    'The operator of 4mytarot.com is not liable for damages of any kind arising from the use of the platform or the application of the received insights. This applies in particular to:',
+    'The operator of 4mytarot.com is not liable for damages of any kind arising from the use of the platform or the application of the insights received. This applies in particular to:',
   'legal.disclaimer.liabilityItem1': 'Financial losses from decisions',
   'legal.disclaimer.liabilityItem2': 'Emotional or psychological impairments',
   'legal.disclaimer.liabilityItem3': 'Effects on personal relationships',
@@ -2100,8 +2100,8 @@ export const en = {
   'legung.result.title': 'Your Reading',
   'legung.result.personalizedFor': 'Personalized for',
   'legung.result.yourQuestion': 'Your Question',
-  'legung.result.toYourTopic': 'To your topic',
-  'legung.result.impulse': 'Impulse',
+  'legung.result.toYourTopic': 'For your topic',
+  'legung.result.impulse': 'Advice',
   'legung.result.summary': 'Summary',
   // Summary variants - 3 styles: Direct, Flowing, Reflective
   'legung.result.summaryIntro': [
@@ -2137,9 +2137,9 @@ export const en = {
     'opening warmly toward',
   ],
   'legung.result.summaryConclusions': [
-    'This constellation invites you to integrate the lessons of the past, act consciously in the here and now, and remain open to the unfolding possibilities. Use these impulses as inspiration for reflection on',
+    'This constellation invites you to integrate the lessons of the past, act consciously in the here and now, and remain open to the unfolding possibilities. Use these insights as inspiration for reflection on',
     'The cards reflect a natural flow: from experience through the present toward what is to come. Let these symbols serve as gentle guides for your thoughts on',
-    'This card image unites experience, awareness, and potential. It invites quiet contemplation and offers space for your own insights about',
+    'This spread brings together experience, awareness, and potential. It invites quiet contemplation and offers space for your own insights about',
     'The archetypal forces in these cards weave a tapestry of meaning across time. Let the symbols speak to the deepest layers of your being regarding',
     'In practical terms, these cards outline a clear progression. Take the concrete next step that feels right for you regarding',
     "These cards hold you with understanding and warmth. Whatever you're facing, know that this reading supports your growth in the area of",
@@ -2147,7 +2147,7 @@ export const en = {
   'legung.result.summaryConclusions5Card': [
     'This extended spread reveals the depth of your situation. The five cards form a mosaic of relationship dynamics and developmental possibilities. Reflect upon',
     'The interplay of these five cards unveils hidden currents and potentials. Let these images work within you as a mirror for',
-    'In this comprehensive card image, various aspects unite into a holistic view. The symbols invite deeper contemplation of',
+    'In this comprehensive spread, different aspects come together into a holistic view. The symbols invite deeper contemplation of',
     'The five cards form a sacred geometry of insight, each position a portal to deeper understanding. Allow the mysteries to speak to you about',
     'These five cards provide a thorough, grounded analysis of your situation. Focus on the actionable insights regarding',
     'With compassion and depth, these five cards illuminate multiple dimensions of your experience. Let their warmth guide your reflection on',
@@ -2157,7 +2157,7 @@ export const en = {
   'legung.result.summaryText2': 'through',
   'legung.result.summaryText3': 'to',
   'legung.result.summaryConclusion':
-    'This constellation invites you to integrate the lessons of the past, act consciously in the here and now, and remain open to the unfolding possibilities. Use these impulses as inspiration for reflection on',
+    'This constellation invites you to integrate the lessons of the past, act consciously in the here and now, and remain open to the unfolding possibilities. Use these insights as inspiration for reflection on',
   'legung.result.disclaimerTitle': 'Important Notice',
   'legung.result.disclaimerText':
     'This reading is exclusively for personal reflection. It does not represent a prediction of the future and does not replace professional advice. The interpretation is based on symbolic meanings from 78 traditional tarot cards.',
@@ -2166,18 +2166,18 @@ export const en = {
   'legung.result.reversed': 'Reversed',
   'legung.result.moonSign': 'Moon sign (symbolic)',
   'legung.result.moonSignTooltip':
-    'Your Moon sign is symbolically calculated based on your birth month. It serves as an inspirational impulse for your reflection and is not an exact astrological interpretation.',
-  'legung.result.moonImpulseTitle': 'Emotional Impulse',
+    'Your Moon sign is symbolically calculated based on your birth month. It is meant as inspiration for your reflection and is not an exact astrological interpretation.',
+  'legung.result.moonImpulseTitle': 'Emotional Insight',
   'legung.result.moonImpulse.aries': [
     "Your Moon in Aries brings courageous initiative to this reading. Trust your instincts and don't hesitate to forge new paths.",
-    'The Aries energy of your Moon ignites an inner fire. Act now – your impulse guides you right.',
-    'With the Moon in Aries, pioneer spirit pulses through this reading. Take the first step without hesitation.',
+    'The Aries energy of your Moon ignites an inner fire. Act now – your impulse is pointing you the right way.',
+    'With the Moon in Aries, a pioneering spirit pulses through this reading. Take the first step without hesitation.',
     'The fiery Moon energy of Aries flows through you. Your spontaneity is your greatest strength today.',
     'Aries Moon: Your emotional compass points toward action. What your heart feels first deserves attention.',
     'The impulsive power of your Aries Moon shines in this reading. Trust the first feeling that rises.',
     'Your Moon in Aries gives you emotional assertiveness today. Stand by your feelings with courage.',
     'The Aries Moon energy activates your inner warrior. Fight for what matters to you emotionally.',
-    'With the Moon in Aries, you feel impatience as guidance. This restlessness shows where change awaits.',
+    'With the Moon in Aries, your impatience is a guide. This restlessness shows where change awaits.',
     'Your Aries Moon brings passionate clarity. What ignites you emotionally is your true path.',
     'The cosmic energy of the Aries Moon permeates your emotional life. Let inner fire guide you.',
     "Under your Aries Moon's influence, hesitation becomes the enemy. Your heart knows the way – follow it.",
@@ -2198,7 +2198,7 @@ export const en = {
   ],
   'legung.result.moonImpulse.taurus': [
     'Your Moon in Taurus brings stability to this reading. Seek sustainable solutions that offer you long-term security.',
-    'The grounding Taurus Moon energy anchors you in the moment. Slow, steady steps lead to the goal.',
+    'The grounding Taurus Moon energy anchors you in the moment. Slow, steady steps will get you there.',
     'With the Moon in Taurus, you seek emotional stability. Trust what has proven itself and endures.',
     'The Taurus Moon energy brings calm to your emotional life. Patience is your most powerful virtue today.',
     'Taurus Moon: Your emotional foundation is strong. Build upon what gives you security.',
@@ -2253,13 +2253,13 @@ export const en = {
     'The lightness of your Gemini Moon is healing. Let yourself laugh, play, and keep things light today.',
   ],
   'legung.result.moonImpulse.cancer': [
-    'Your Moon in Cancer deepens the emotional depth of this reading. Listen to your gut feeling and nurture your important relationships.',
+    'Your Moon in Cancer adds emotional depth to this reading. Listen to your gut feeling and nurture your important relationships.',
     'The Cancer Moon energy opens your heart wide. Your intuition is a reliable guide today.',
     'With the Moon in Cancer, emotions flow deep and strong. Honor your vulnerability as strength.',
-    'The nurturing Moon energy of Cancer embraces you. Care for yourself as for a beloved person.',
+    'The nurturing Moon energy of Cancer embraces you. Care for yourself as you would for someone you love.',
     'Cancer Moon: Your emotional memory is awake. Past feelings illuminate the present.',
     'The caring power of your Cancer Moon seeks security. Create safe spaces for your soul.',
-    'Your Moon in Cancer connects you with family and roots. Emotional home is important today.',
+    'Your Moon in Cancer connects you with family and roots. Feeling emotionally at home matters today.',
     'The Cancer Moon energy amplifies your empathy. You sense what others need – and what you need yourself.',
     'With the Moon in Cancer, you are emotionally very receptive. Protect yourself gently from overwhelm.',
     'Your Cancer Moon brings healing tears. Let feelings flow – they cleanse the soul.',
@@ -2283,13 +2283,13 @@ export const en = {
   'legung.result.moonImpulse.leo': [
     'Your Moon in Leo brings self-expression to this reading. Stand by your truth and let your inner light shine.',
     'The Leo Moon energy ignites your inner sun. Show the world who you really are.',
-    'With the Moon in Leo, your heart radiates warmth. Generosity returns to you manifold.',
+    'With the Moon in Leo, your heart radiates warmth. Generosity comes back to you many times over.',
     'The fiery Moon energy of Leo strengthens your self-confidence. You deserve to be seen.',
     'Leo Moon: Your emotional expression is powerful. Creativity and drama belong to your nature.',
     'The royal power of your Leo Moon demands recognition. Celebrate your uniqueness.',
     "Your Moon in Leo loves the spotlight. Don't hide your feelings – they are spectacular.",
     'The Leo Moon energy ignites passion and loyalty. Love wholeheartedly, without reservation.',
-    'With the Moon in Leo, you are emotionally generous. Your heart has room for much love.',
+    'With the Moon in Leo, you are emotionally generous. Your heart has room for so much love.',
     'Your Leo Moon brings playful joy. The inner child wants to dance and shine today.',
     'The cosmic dignity of the Leo Moon flows through you. Be proud of your emotional strength.',
     "Under your Leo Moon's influence, self-love becomes the foundation. Treat yourself like royalty.",
@@ -2306,18 +2306,18 @@ export const en = {
     'Your generous heart gives so much. The Leo Moon reminds you: you deserve to receive love too.',
     "It's okay to want attention and applause. Your Leo Moon's need for recognition comes from a place of love.",
     'The warmth you share with the world is extraordinary. Be gentle with yourself on days when it feels hard to shine.',
-    'Your inner child deserves to play and be celebrated. The Leo Moon gives you permission to joy without apology.',
+    'Your inner child deserves to play and be celebrated. The Leo Moon gives you permission to feel joy without apology.',
   ],
   'legung.result.moonImpulse.virgo': [
     'Your Moon in Virgo sharpens the analytical view of this reading. Pay attention to details and trust your practical wisdom.',
-    'The Virgo Moon energy orders your emotional life. Structure brings emotional clarity today.',
+    'The Virgo Moon energy brings order to your emotional life. Structure brings emotional clarity today.',
     'With the Moon in Virgo, you find peace in the practical. Small improvements heal large wounds.',
     'The grounding Moon energy of Virgo calms restless feelings. Focus on what is essential.',
     'Virgo Moon: Your emotional perfectionism serves as a compass today. Details reveal truths.',
-    'The healing power of your Virgo Moon seeks order. Tidy up – externally and internally.',
+    'The healing power of your Virgo Moon seeks order. Tidy up – inside and out.',
     'Your Moon in Virgo analyzes feelings with care. Understanding is the first step to healing.',
     'The Virgo Moon energy connects service with love. Help others – it also nourishes your soul.',
-    'With the Moon in Virgo, you recognize what really counts. Separate important from unimportant.',
+    "With the Moon in Virgo, you recognize what really counts. Separate what matters from what doesn't.",
     'Your Virgo Moon brings healing routine. Self-care in small rituals is golden today.',
     'The cosmic precision of the Virgo Moon flows through you. Trust your eye for detail.',
     "Under your Virgo Moon's influence, humility becomes strength. Serve with devotion.",
@@ -2371,7 +2371,7 @@ export const en = {
     'The intense Moon energy of Scorpio sharpens your intuition. You sense what others hide.',
     'Scorpio Moon: Your emotional capacity runs deep. Old wounds want to be healed today.',
     'The magnetic power of your Scorpio Moon attracts truth. Authenticity is your currency.',
-    'Your Moon in Scorpio knows no half measures. Love intensely – with all consequences.',
+    'Your Moon in Scorpio knows no half measures. Love intensely – whatever the consequences.',
     'The Scorpio Moon energy demands transformation. What must die, let die – for new beginnings.',
     'With the Moon in Scorpio, you guard emotional secrets. Choose wisely who you reveal yourself to.',
     'Your Scorpio Moon brings emotional alchemy. Transform lead into gold through inner work.',
@@ -2395,11 +2395,11 @@ export const en = {
   'legung.result.moonImpulse.sagittarius': [
     'Your Moon in Sagittarius expands the horizon of this reading. Stay optimistic and open to new possibilities and adventures.',
     'The Sagittarius Moon energy uplifts your spirit. Dream big – the universe supports vision.',
-    'With the Moon in Sagittarius, you seek emotional freedom. Narrow boundaries weigh heavily today.',
+    'With the Moon in Sagittarius, you seek emotional freedom. Tight limits weigh heavily on you today.',
     'The fiery Moon energy of Sagittarius ignites wanderlust. Follow the call of the unknown.',
     'Sagittarius Moon: Your emotional optimism is contagious. Believe in the good – it manifests.',
     'The philosophical power of your Sagittarius Moon seeks meaning. Great questions lead to deep answers.',
-    'Your Moon in Sagittarius loves mental adventures. Expand your horizon through new perspectives.',
+    'Your Moon in Sagittarius loves mental adventures. Expand your horizons through new perspectives.',
     'The Sagittarius Moon energy connects feeling with wisdom. Your emotions carry higher truths.',
     'With the Moon in Sagittarius, you need emotional space. Freedom is not an option, but a necessity.',
     'Your Sagittarius Moon brings jovial generosity. Share your enthusiasm with the world.',
@@ -2423,16 +2423,16 @@ export const en = {
   'legung.result.moonImpulse.capricorn': [
     'Your Moon in Capricorn brings structure and determination to this reading. Work patiently toward your goals.',
     'The Capricorn Moon energy brings discipline to your emotional life. Endurance pays off long-term.',
-    "With the Moon in Capricorn, you plan emotions ahead. Strategic thinking leads to heart's goals.",
+    "With the Moon in Capricorn, you plan emotions ahead. Strategic thinking leads you to your heart's goals.",
     'The grounding Moon energy of Capricorn anchors high ambitions. Step by step to the summit.',
     "Capricorn Moon: Your emotional ambition is strong today. Don't be discouraged by setbacks.",
-    'The responsible power of your Capricorn Moon takes leadership. Maturity shows in actions.',
+    'The responsible power of your Capricorn Moon takes the lead. Maturity shows in actions.',
     'Your Moon in Capricorn respects tradition and experience. Learn from those who came before.',
     'The Capricorn Moon energy connects feeling with responsibility. Emotional maturity is your strength.',
     'With the Moon in Capricorn, you recognize the value of hard work. Rewards come in due time.',
     "Your Capricorn Moon brings stoic strength. Feelings don't need to be loud to be real.",
     'The cosmic persistence of the Capricorn Moon flows through you. Time is your ally.',
-    "Under your Capricorn Moon's influence, patience becomes virtue. Great goals need great endurance.",
+    "Under your Capricorn Moon's influence, patience becomes a virtue. Great goals need great endurance.",
     // Contemporary (13-18)
     "Your Capricorn Moon respects discipline, and that's a real asset. Set a goal and work toward it methodically.",
     'Emotional maturity is your superpower. Your Capricorn Moon handles pressure with grace.',
@@ -2485,10 +2485,10 @@ export const en = {
     'The mystical power of your Pisces Moon receives cosmic signals. Listen to the voice of silence.',
     'Your Moon in Pisces dissolves all boundaries. Merge with the ocean of being – temporarily.',
     'The Pisces Moon energy connects heaven and earth. Your soul remembers higher truths.',
-    'With the Moon in Pisces, you are emotionally very permeable. Choose consciously what you absorb.',
+    'With the Moon in Pisces, you absorb emotions easily. Choose consciously what you take in.',
     'Your Pisces Moon brings healing tears and sacred dreams. Both cleanse and renew the soul.',
     'The cosmic boundlessness of the Pisces Moon flows through you. You are a drop in the ocean – and the whole ocean.',
-    "Under your Pisces Moon's influence, intuition becomes God's language. Listen into the silence.",
+    "Under your Pisces Moon's influence, intuition becomes a sacred language. Listen to the silence.",
     // Contemporary (13-18)
     'Your Pisces Moon is highly intuitive. If something feels right, it probably is – trust that inner knowing.',
     "Boundaries are essential for your sensitive Pisces Moon. It's okay to say no to protect your energy.",
@@ -2502,13 +2502,13 @@ export const en = {
     "It's okay to cry. Your Pisces Moon knows that tears are the ocean's way of healing the heart.",
     "You absorb so much of the world's pain. The Pisces Moon reminds you: you can't pour from an empty cup.",
     'Your spiritual sensitivity connects you to something greater. Trust the invisible threads that guide you.',
-    'The dreamworld is as real to your Pisces Moon as waking life. Honor both, and find peace in the between.',
+    'The dreamworld is as real to your Pisces Moon as waking life. Honor both, and find peace in between.',
   ],
 
   // Premium Features - Time Perspective
   'legung.result.timePerspective.title': '3-Month Time Perspective',
   'legung.result.timePerspective.intro':
-    'Based on your reading, the following development unfolds over the next three months:',
+    'Based on your reading, here is how the next three months might unfold:',
   'legung.result.timePerspective.month1': 'Month 1',
   'legung.result.timePerspective.month1Text':
     'The energy of the first cards points to a phase of reflection and inner clarity. Use this time to reconsider your priorities and release old patterns.',
@@ -2517,7 +2517,7 @@ export const en = {
     'With growing clarity, a more active phase begins. The focus here is on concrete steps and building new structures that support your goals.',
   'legung.result.timePerspective.month3': 'Month 3',
   'legung.result.timePerspective.month3Text':
-    'The energy moves toward integration and manifestation. First results of your efforts become visible and new possibilities open up.',
+    'The energy moves toward integration and manifestation. The first results of your efforts become visible and new possibilities open up.',
 
   // Premium Features - Action Recommendations
   'legung.result.actionRecommendations.title':
@@ -2526,16 +2526,16 @@ export const en = {
     'Based on the cards and your topic, we recommend the following steps:',
   'legung.result.actionRecommendations.action1Title': 'Deepen Self-Reflection',
   'legung.result.actionRecommendations.action1Text':
-    'Take 10 minutes daily for quiet reflection. Journaling can help process the impulses from this reading and develop your own insights.',
+    'Set aside 10 minutes a day for quiet reflection. Journaling can help you process what this reading brings up and develop your own insights.',
   'legung.result.actionRecommendations.action2Title': 'Conscious Communication',
   'legung.result.actionRecommendations.action2Text':
-    'Have an open conversation with a trusted person about the topics that concern you. Sometimes an exchange brings new perspectives.',
+    'Have an open conversation with a trusted person about the topics that concern you. Talking things through often brings new perspectives.',
   'legung.result.actionRecommendations.action3Title': 'Plan Small Steps',
   'legung.result.actionRecommendations.action3Text':
     'Define a concrete, achievable next step for this week. Big changes come from many small, conscious actions.',
 
   // Personal Closing Impulse - 20 themed variants (5 per theme)
-  'legung.result.closingImpulse.title': 'Your Impulse',
+  'legung.result.closingImpulse.title': 'Your Closing Insight',
   'legung.result.closingImpulse.reminder':
     'These cards are a mirror, not a destiny.',
 
@@ -2548,7 +2548,7 @@ export const en = {
     // Flowing (4-6)
     'The path unfolds as you walk it. This reading shows possible directions – the choice is yours.',
     "Sometimes the greatest wisdom lies in pausing. Let what you've heard settle before you act.",
-    'The time is ripe for change. Tune into yourself and feel which step feels right now.',
+    'The time is ripe for change. Tune into yourself and sense which step feels right now.',
     // Reflective (7-9)
     'What we seek outside, we often find within. These cards invite you to inner contemplation.',
     'Between question and answer lies a space of possibilities. Allow yourself to dwell in this space.',
@@ -2619,11 +2619,11 @@ export const en = {
     'Your talents are seeds waiting to grow. Which talent would you like to nourish today?',
     // Reflective (7-9)
     'Work can be an expression of your deepest values. Reflect on what truly matters to you.',
-    'The path to professional success often leads through detours. Even seeming setbacks can be progress.',
+    'The path to professional success often leads through detours. Even apparent setbacks can be progress.',
     'True fulfillment in career arises when you can bring your authentic self to your work.',
     // Mystical (10-12)
-    'You are aligned with a greater purpose. The stars support your professional unfolding.',
-    'Your work is a cosmic contribution to the whole. Recognize the deeper meaning in your creation.',
+    'You are aligned with a greater purpose. The stars support your professional growth.',
+    'Your work is a cosmic contribution to the whole. Recognize the deeper meaning in what you create.',
     'The universe has a plan for your talents. Trust the flow of your professional journey.',
     // Contemporary (13-18)
     'Career growth often comes from saying yes to the uncomfortable. What opportunity are you avoiding?',
@@ -2676,10 +2676,10 @@ export const en = {
   ],
 
   // Zodiac-specific impulses - personalized based on sun sign (12 variants per sign)
-  'legung.result.closingImpulse.zodiacTitle': 'Your Zodiac Impulse',
+  'legung.result.closingImpulse.zodiacTitle': 'Your Zodiac Insight',
   'legung.result.closingImpulse.zodiac.aries': [
-    'As an Aries, you carry the fire of new beginnings within you. This reading encourages you to move forward boldly – your pioneer energy is called upon now.',
-    'Aries, your intuitive power is especially strong today. The first impulse often carries the right direction – trust it.',
+    'As an Aries, you carry the fire of new beginnings within you. This reading encourages you to move forward boldly – your pioneering energy is needed now.',
+    'Aries, your intuitive power is especially strong today. Your first impulse often points in the right direction – trust it.',
     'Your transformative fire, dear Aries, is ready for change. What burns old patterns makes room for the new.',
     'As an Aries, you bring passion into every connection. These cards show where your heart wants to lead.',
     'Aries, your creative fire blazes. Use this energy to turn ideas into action.',
@@ -2715,9 +2715,9 @@ export const en = {
     'Taurus, sometimes gestures say more than words. Show your affection in your steadfast way.',
     'Your quiet passion, Taurus, burns deep and enduring. Follow what brings you long-term fulfillment.',
     'Taurus, treat yourself to something good today. Physical well-being also nourishes your soul.',
-    'Your visions grow slowly but surely, Taurus. The cards show that patience leads to the goal.',
+    'Your visions grow slowly but surely, Taurus. The cards show that patience will get you there.',
     'Taurus, your life experience is an anchor for others. Share your wisdom – it is needed.',
-    'Enjoyment and discipline, security and risk – as a Taurus, you find your golden middle today.',
+    'Enjoyment and discipline, security and risk – as a Taurus, you find your golden mean today.',
     // Contemporary (13-18)
     "Taurus, invest in what lasts. Quick fixes don't satisfy you – build something with real substance.",
     'Your patience is a competitive advantage. While others rush, you build something that endures.',
@@ -2741,7 +2741,7 @@ export const en = {
     'Gemini, your creativity overflows. Let ideas flow – not every one needs to be acted upon immediately.',
     'Even the airiest Gemini needs grounding. The cards invite you to think one thought through completely today.',
     'Gemini, your words have special power today. Use them wisely – they can move worlds.',
-    'Your curiosity, Gemini, is contagious. Follow the questions that fascinate you – therein lies your path.',
+    'Your curiosity, Gemini, is contagious. Follow the questions that fascinate you – that is where your path lies.',
     'Gemini, give your mind a break. Sometimes answers are found in silence.',
     'Your foresight, Gemini, sees patterns others miss. Trust your unique perspective.',
     "The many experiences you've gathered, Gemini, form a colorful mosaic of wisdom.",
@@ -2770,7 +2770,7 @@ export const en = {
     'Your home is your anchor, dear Cancer. The cards remind you of the power of your safe harbor.',
     'Cancer, heartfelt communication is your strength. Speak heart to heart – understanding will follow.',
     "Your deep care, Cancer, is a blessing. Don't forget to give yourself this love too.",
-    'Cancer, water heals. Grant yourself moments of peace and emotional regeneration today.',
+    'Cancer, water heals. Allow yourself moments of peace and emotional renewal today.',
     'Your dreams, Cancer, carry important messages. The cards encourage you to listen to them.',
     'The depth of your experiences, Cancer, makes you a wise companion for others.',
     'Giving and receiving, closeness and space – as a Cancer, you find the balance that nourishes your heart today.',
@@ -2798,7 +2798,7 @@ export const en = {
     'Even kings need a throne of rest, Leo. The cards invite dignified self-care.',
     'Leo, your words carry authority. Use them to encourage and inspire.',
     'Your passion, Leo, is contagious. Follow what makes your heart blaze.',
-    'Leo, royal self-care is not weakness. Grant yourself the recognition you deserve today.',
+    'Leo, royal self-care is not weakness. Give yourself the recognition you deserve today.',
     'Your visions, Leo, shine bright. The cards confirm: you are on the way to great things.',
     'The wisdom of a Leo comes from the heart. Let your experiences warm others.',
     'Pride and humility, leading and following – as a Leo, you find the balance of true greatness today.',
@@ -2820,7 +2820,7 @@ export const en = {
   'legung.result.closingImpulse.zodiac.virgo': [
     "Virgo, your analytical eye helps you recognize details. Don't forget to also see the bigger picture.",
     'Virgo, your intuition works precisely today. Pay attention to the small signs that reveal great truths.',
-    'Transformation through refinement is your path, Virgo. The cards show how small adjustments have big impact.',
+    'Transformation through refinement is your path, Virgo. The cards show how small adjustments have a big impact.',
     'As a Virgo, you show love through actions. The cards reveal how your practical care touches deeply.',
     'Virgo, your creative precision seeks expression. Create something today that meets your high standards.',
     'Your foundation, Virgo, consists of carefully laid stones. The cards honor your thoroughness.',
@@ -2847,7 +2847,7 @@ export const en = {
   ],
   'legung.result.closingImpulse.zodiac.libra': [
     'Libra, your striving for harmony leads you to balance. The cards support you in finding inner and outer equilibrium.',
-    'Libra, your intuition for balance is especially fine today. Sense where adjustment is needed.',
+    'Libra, your intuition for balance is especially finely tuned today. Sense where adjustment is needed.',
     'Transformation through harmonization is your gift, Libra. The cards show how you reconcile opposites.',
     'As a Libra, you weave harmony into relationships. The cards reveal where your peacemaking skills are needed.',
     'Libra, your sense of beauty seeks expression. Create harmony today that delights heart and eye.',
@@ -2880,8 +2880,8 @@ export const en = {
     'Your foundation, Scorpio, lies in your ability to regenerate. The cards honor your resilience.',
     'Scorpio, words can heal or wound. Choose the power of healing truth today.',
     'Your passion, Scorpio, is an ocean. Let this depth carry you to your true goals.',
-    'Scorpio, transformation also requires rest. Grant yourself moments of quiet regeneration.',
-    'Your visions, Scorpio, reach deep. The cards confirm your ability for complete renewal.',
+    'Scorpio, transformation also requires rest. Allow yourself moments of quiet renewal.',
+    'Your visions, Scorpio, reach deep. The cards confirm your capacity for complete renewal.',
     'The wisdom of Scorpio comes from lived depths. Your experience is truly transformative.',
     'Control and surrender, power and vulnerability – as a Scorpio, you find the deep balance today.',
     'Scorpio, your ability to see through facades is a professional asset. Use it with integrity.',
@@ -2906,8 +2906,8 @@ export const en = {
     'Even the widest horizon needs a starting point, Sagittarius. The cards remind you of your roots.',
     'Sagittarius, your truth deserves to be heard. Speak today with the conviction that defines you.',
     'Your fire of enthusiasm, Sagittarius, is contagious. Follow the flame that burns brightest.',
-    'Sagittarius, between adventures lies recovery. Grant yourself moments of philosophical reflection.',
-    'Your visions, Sagittarius, reach beyond the horizon. The cards confirm your ability for great leaps.',
+    'Sagittarius, between adventures comes rest. Allow yourself moments of philosophical reflection.',
+    'Your visions, Sagittarius, reach beyond the horizon. The cards confirm your capacity for great leaps.',
     'The wisdom of Sagittarius springs from many journeys. Your experiences form a rich life philosophy.',
     'Freedom and commitment, adventure and arrival – as a Sagittarius, you find the right arc today.',
     "Sagittarius, your big-picture thinking is exactly what's needed. Zoom out and see the opportunity.",
@@ -2927,12 +2927,12 @@ export const en = {
     'Capricorn, your endurance leads you to the summit. The cards confirm: step by step, you reach your goals.',
     'Capricorn, your intuition for what matters is especially clear today. Listen to the quiet inner guidance.',
     'Transformation through structure is your path, Capricorn. The cards show how disciplined change bears fruit.',
-    'As a Capricorn, you show responsibility in relationships. The cards reveal where your reliability strengthens.',
+    'As a Capricorn, you show responsibility in relationships. The cards reveal where your reliability is a source of strength.',
     'Capricorn, your creativity has substance. Create something today that will endure.',
     'Your foundation, Capricorn, is built on rock. The cards honor the stability you create.',
     'Capricorn, clear words need no embellishment. Communicate today with your natural authority.',
-    'Your quiet passion, Capricorn, burns enduring. Follow the long-term vision that drives you.',
-    'Capricorn, even mountains take time to form. Grant yourself breaks on the way to the summit.',
+    'Your quiet passion, Capricorn, burns steadily. Follow the long-term vision that drives you.',
+    'Capricorn, even mountains take time to form. Allow yourself breaks on the way to the summit.',
     'Your visions, Capricorn, have substance. The cards confirm your strategic foresight.',
     'The wisdom of Capricorn comes from experience. Your path to the top is rich in lessons.',
     'Ambition and contentment, work and rest – as a Capricorn, you find the productive balance today.',
@@ -2958,7 +2958,7 @@ export const en = {
     'Your foundation, Aquarius, is freedom. The cards honor your independence of spirit.',
     'Aquarius, your words can shift paradigms. Use your power of inspiration today.',
     'Your passion for progress, Aquarius, is tireless. Let it carry you to new shores.',
-    'Aquarius, even revolutionaries need rest. Grant yourself moments away from change.',
+    'Aquarius, even revolutionaries need rest. Allow yourself moments away from change.',
     'Your visions, Aquarius, see the future. The cards confirm your role as pathfinder.',
     'The wisdom of Aquarius springs from free thinking. Your unconventional experiences are gold.',
     'Individuality and community, innovation and tradition – as an Aquarius, you find your synthesis today.',
@@ -2984,7 +2984,7 @@ export const en = {
     'Your foundation, Pisces, is anchored in the infinite. The cards honor your spiritual connection.',
     'Pisces, words can paint dreams. Communicate today with the poetry that is yours.',
     'Your deep longing, Pisces, points to true fulfillment. Follow this inner compass.',
-    'Pisces, come up for air. Grant yourself moments of grounding between spiritual depths.',
+    'Pisces, come up for air. Allow yourself moments of grounding between spiritual depths.',
     'Your visions, Pisces, come from the ocean of the unconscious. The cards confirm their wisdom.',
     'The wisdom of Pisces flows from universal sources. Your experiences connect heaven and earth.',
     'Dreaming and acting, surrender and boundaries – as a Pisces, you find the current of balance today.',
@@ -3003,7 +3003,7 @@ export const en = {
   ],
 
   // Card energy-based impulses - selected based on overall reading energy
-  'legung.result.closingImpulse.energyTitle': 'Energy of this Reading',
+  'legung.result.closingImpulse.energyTitle': 'Energy of This Reading',
   'legung.result.closingImpulse.suitTitle': 'Elemental Message',
   'legung.result.closingImpulse.positive': [
     // Direct (3)
@@ -3016,12 +3016,12 @@ export const en = {
     'The energies of this reading are like a warm spring breeze. Let their gentleness encourage you to continue weaving your dreams.',
     // Reflective (3)
     'These cards invite you to pause and consciously perceive the positive currents in your life. What would you like to honor?',
-    'In the stillness of this reading, you recognize: you already carry everything within you that you need. Which strengths do you want to unfold now?',
-    'The message of these cards is an invitation to self-reflection: Where do you already sense blossoming in your life?',
+    'In the stillness of this reading, you recognize: you already carry everything within you that you need. Which strengths do you want to develop now?',
+    'The message of these cards is an invitation to self-reflection: where do you already sense things blossoming in your life?',
     // Mystical (3)
     'The stars have aligned in your favor. This reading carries the signature of cosmic support – the universe whispers to you.',
     'A golden thread of destiny weaves through these cards. Invisible forces are working for you, even when you cannot see it.',
-    'Ancient wisdoms speak through this reading: You are surrounded by luminous energies. Open yourself to the gifts of the universe.',
+    'Ancient wisdom speaks through this reading: you are surrounded by luminous energies. Open yourself to the gifts of the universe.',
     // Contemporary (13-18)
     "Good news: the energy in this reading is genuinely positive. Use this momentum – it doesn't always come around.",
     "Things are lining up for you. Don't overthink it – just take the next obvious step.",
@@ -3043,13 +3043,13 @@ export const en = {
     'The cards hint at a time of testing. Yet every darkness carries the seed of light within. Hold on.',
     'Change is in the air. What seems difficult now can become the foundation for something stronger. Trust the process.',
     // Flowing (3)
-    'Like the butterfly emerging from its cocoon, you are going through a phase of transformation. The apparent constriction holds the potential for unfolding.',
+    'Like the butterfly emerging from its cocoon, you are going through a phase of transformation. What feels confining now holds the potential to unfold.',
     'This reading is like the moment before dawn – it is still dark, but the light is already on its way. Hold gently to your hope.',
     'The cards tell of a journey through the mist. Even if the path is not clear, each step brings you closer to your destination.',
     // Reflective (3)
     'These cards invite you to look deeper: What hidden wisdom lies in the current challenge? What is this moment teaching you?',
     'In the stillness of reflection, you recognize: difficult times also carry gifts within them. What inner strength are you discovering right now?',
-    'The message of this reading is an invitation to inner contemplation: Where do you find your center of calm amidst the challenge?',
+    'The message of this reading is an invitation to inner contemplation: where do you find your center of calm amid the challenge?',
     // Mystical (3)
     'The cosmic tides challenge you, yet they also shape the diamond within you. Invisible trials are preparing you for something greater.',
     'Ancient wisdom hides in the shadows of this reading. The mysteries of life often reveal themselves only after the darkness.',
@@ -3083,7 +3083,7 @@ export const en = {
     'Feelings want to be felt – the Cups remind you that emotional truth always finds its way.',
     // Reflective (6-8)
     "What are your emotions telling you today? The Cups invite quiet contemplation of the heart's landscape.",
-    'The dominance of Cups points to unresolved heart matters. Take time to look into the mirror of your feelings.',
+    'The dominance of Cups points to unresolved matters of the heart. Take time to look into the mirror of your feelings.',
     'Water reflects – what emotional patterns are showing in this reading? The Cups ask for self-reflection.',
     // Mystical (9-11)
     'The Cups open a portal to your soul. In the depths of the emotional ocean awaits wisdom older than words.',
@@ -3110,9 +3110,9 @@ export const en = {
     'Fiery energy runs through these cards. The Wands encourage you to pursue your visions with enthusiasm.',
     'Flames of creativity dance through this reading. Now is the time for bold initiatives and passionate projects.',
     // Flowing (3-5)
-    'Like sparks becoming fire, the Wands unfold their transformative power. Your passion wants expression.',
+    'Like sparks becoming fire, the Wands unfold their transformative power. Your passion wants to be expressed.',
     'The warmth of the Wands fills this reading. In movement and creation, you find your true calling.',
-    'Creative fire blazes within you – the Wands show that now is no time for hesitation, but for bold advancement.',
+    'Creative fire blazes within you – the Wands show that now is not the time to hesitate but to move boldly forward.',
     // Reflective (6-8)
     'What do you truly burn for? The dominance of Wands asks about your deepest motivation and authentic drive.',
     'Fire can warm or consume – the Wands invite you to channel your passion wisely.',
@@ -3147,8 +3147,8 @@ export const en = {
     'Thoughts shape reality – the Swords remind you of the power of your mind and your words.',
     // Reflective (6-8)
     'What beliefs hold you captive? The dominance of Swords asks about mental patterns that deserve examination.',
-    'The mind is a wonderful servant but a dangerous master. The Swords invite reflection on your thought world.',
-    'Between thinking and feeling – where do you find balance? The Swords ask about integration of head and heart.',
+    'The mind is a wonderful servant but a dangerous master. The Swords invite you to reflect on your patterns of thought.',
+    'Between thinking and feeling – where do you find balance? The Swords ask about integrating head and heart.',
     // Mystical (9-11)
     'The Swords cut through the veils between worlds. In crystalline clarity, cosmic truth reveals itself.',
     'Athena herself guides the blade in this reading. Wisdom and strategic thinking merge with divine guidance.',
@@ -3180,9 +3180,9 @@ export const en = {
     // Reflective (6-8)
     'What gives you true security? The dominance of Pentacles asks about your relationship to possessions, body, and the material world.',
     'Between having and being – the Pentacles invite reflection. What do you truly need to feel grounded?',
-    'The earth carries you, but do you also demand from it? The Pentacles ask about balance between taking and giving.',
+    'The earth carries you – but are you asking too much of it? The Pentacles ask about the balance between taking and giving.',
     // Mystical (9-11)
-    'The Pentacles are crystallized light of the earth. In them rests the wisdom of millennia, the patience of mountains.',
+    'The Pentacles are the crystallized light of the earth. In them rests the wisdom of millennia, the patience of mountains.',
     'Gaia herself speaks through this reading. The Pentacles connect you to the heartbeat of the planet and all beings upon it.',
     'The Pentacles are portals to elemental earth power. In the stillness of stone and the patience of growth, you find eternal truth.',
     // Contemporary (12-17)
@@ -3211,7 +3211,7 @@ export const en = {
     'The moon sign represents your emotional core – how you feel, react, and behave in relationships.',
   'moonSignsPage.symbolicNote': 'Symbolic calculation',
   'moonSignsPage.symbolicTooltip':
-    'On this platform, the moon sign is symbolically calculated based on the birth month. It serves as an inspirational impulse and is not an exact astrological interpretation.',
+    'On this platform, the moon sign is symbolically calculated based on the birth month. It is meant as inspiration and is not an exact astrological interpretation.',
   'moonSignsPage.introTitle': 'What is the Moon Sign?',
   'moonSignsPage.introText':
     'While your sun sign represents your outer self and conscious identity, the moon sign reveals your inner world – your emotions, instincts, and unconscious reactions. It influences how you behave in familiar situations and what you need to feel secure.',
@@ -3227,7 +3227,7 @@ export const en = {
   'moonSignsPage.element.air': 'Air',
   'moonSignsPage.element.water': 'Water',
   'moonSignsPage.sign.aries.emotional':
-    'People with Moon in Aries experience their feelings intensely and immediately. They need independence and challenges to feel emotionally fulfilled.',
+    'People with the Moon in Aries experience their feelings intensely and immediately. They need independence and challenges to feel emotionally fulfilled.',
   'moonSignsPage.sign.aries.keywords':
     'Passionate, Impulsive, Courageous, Direct',
   'moonSignsPage.sign.taurus.emotional':
@@ -3242,7 +3242,7 @@ export const en = {
   'moonSignsPage.sign.cancer.keywords':
     'Nurturing, Intuitive, Protective, Sensitive',
   'moonSignsPage.sign.leo.emotional':
-    'People with Leo Moon need recognition and creative self-expression. They love wholeheartedly and expect loyalty.',
+    'People with a Leo Moon need recognition and creative self-expression. They love wholeheartedly and expect loyalty.',
   'moonSignsPage.sign.leo.keywords': 'Generous, Warm-hearted, Creative, Proud',
   'moonSignsPage.sign.virgo.emotional':
     'The Virgo Moon finds emotional peace through order and helpfulness. Perfection can become an emotional challenge.',
@@ -3256,11 +3256,11 @@ export const en = {
   'moonSignsPage.sign.scorpio.keywords':
     'Profound, Intense, Loyal, Transformative',
   'moonSignsPage.sign.sagittarius.emotional':
-    'People with Sagittarius Moon need emotional freedom and philosophical meaning. Optimism shapes their emotional world.',
+    'People with a Sagittarius Moon need emotional freedom and philosophical meaning. Optimism shapes their emotional world.',
   'moonSignsPage.sign.sagittarius.keywords':
     'Optimistic, Adventurous, Philosophical, Freedom-loving',
   'moonSignsPage.sign.capricorn.emotional':
-    'The Capricorn Moon shows feelings restrainedly but deeply. Emotional security comes through success and structure.',
+    'The Capricorn Moon shows feelings with restraint, but deeply. Emotional security comes through success and structure.',
   'moonSignsPage.sign.capricorn.keywords':
     'Responsible, Disciplined, Persistent, Ambitious',
   'moonSignsPage.sign.aquarius.emotional':
@@ -3268,19 +3268,19 @@ export const en = {
   'moonSignsPage.sign.aquarius.keywords':
     'Independent, Original, Humanitarian, Unconventional',
   'moonSignsPage.sign.pisces.emotional':
-    'The Pisces Moon is highly sensitive and empathetic. Boundaries between own and others feelings can blur.',
+    "The Pisces Moon is highly sensitive and empathetic. The boundary between their own feelings and other people's can blur.",
   'moonSignsPage.sign.pisces.keywords':
     'Empathetic, Intuitive, Creative, Compassionate',
   'moonSignsPage.ctaTitle': 'Discover Your Moon Sign in the Reading',
   'moonSignsPage.ctaText':
-    'Start a personalized tarot reading and receive your emotional moon sign impulse.',
+    'Start a personalized tarot reading and receive your emotional moon sign insight.',
   'moonSignsPage.ctaButton': 'Start Reading',
 
   // Auth
-  'auth.login': 'Login',
-  'auth.register': 'Register',
-  'auth.logout': 'Logout',
-  'auth.loginSubtitle': 'Welcome back! Sign in to continue.',
+  'auth.login': 'Log In',
+  'auth.register': 'Sign Up',
+  'auth.logout': 'Log Out',
+  'auth.loginSubtitle': 'Welcome back! Log in to continue.',
   'auth.registerSubtitle': 'Create an account to save your readings.',
   'auth.email': 'Email',
   'auth.emailPlaceholder': 'your@email.com',
@@ -3290,10 +3290,10 @@ export const en = {
   'auth.confirmPasswordPlaceholder': 'Repeat password',
   'auth.alreadyHaveAccount': 'Already have an account?',
   'auth.noAccount': 'No account yet?',
-  'auth.loginNow': 'Sign in now',
-  'auth.registerNow': 'Register now',
+  'auth.loginNow': 'Log in now',
+  'auth.registerNow': 'Sign up now',
   'auth.submitting': 'Processing...',
-  'auth.loginSuccess': 'Successfully signed in',
+  'auth.loginSuccess': 'Successfully logged in',
   'auth.welcomeBack': 'Welcome back!',
   'auth.registerSuccess': 'Successfully registered',
   'auth.welcomeNew': 'Welcome to 4mytarot!',
@@ -3328,7 +3328,7 @@ export const en = {
     'This password was found in {count} known data breaches. We strongly recommend choosing a different password.',
   'auth.passwordLeakedWarning': 'Password Security Warning',
   'auth.passwordLeakedContinue': 'Continue anyway',
-  'auth.passwordLeakedChooseAnother': 'Choose different password',
+  'auth.passwordLeakedChooseAnother': 'Choose a different password',
   'auth.checkingPassword': 'Checking password...',
 
   // Age Gate (extended)
@@ -3512,7 +3512,7 @@ export const en = {
   'pdf.download': 'Save as PDF',
   'pdf.generating': 'Creating PDF...',
   'pdf.success': 'PDF downloaded',
-  'pdf.successDesc': 'Your reading has been saved as PDF.',
+  'pdf.successDesc': 'Your reading has been saved as a PDF.',
   'pdf.error': 'PDF Error',
   'pdf.errorDesc': 'The PDF could not be created.',
   'pdf.footer': 'Created on 4mytarot.com',
@@ -3524,7 +3524,7 @@ export const en = {
     'Transparent information for advertising platforms and users',
   'adsDisclaimer.mainDisclaimer.title': 'Important Notice',
   'adsDisclaimer.mainDisclaimer.text':
-    '4mytarot.com is an entertainment platform that provides tarot readings and astrological content for entertainment purposes only. Our services do not constitute professional advice and are not intended as a substitute for medical, psychological, legal, or financial professional guidance.',
+    '4mytarot.com is an entertainment platform that provides tarot readings and astrological content for entertainment purposes only. Our services do not constitute professional advice and are not intended as a substitute for professional medical, psychological, legal, or financial guidance.',
   'adsDisclaimer.entertainment.title': 'Entertainment Only',
   'adsDisclaimer.entertainment.text':
     'All tarot readings and astrological content on this website are for entertainment and personal reflection purposes only. They do not provide guaranteed predictions or life advice.',
@@ -3533,13 +3533,13 @@ export const en = {
     'Our content does not replace professional medical, psychological, legal, or financial advice. For serious concerns, please consult qualified professionals.',
   'adsDisclaimer.noPredictions.title': 'No Guaranteed Predictions',
   'adsDisclaimer.noPredictions.text':
-    'We make no claims about the ability to predict the future or possess supernatural abilities. Tarot is a tool for self-reflection, not fortune-telling.',
+    'We do not claim to be able to predict the future or to possess supernatural abilities. Tarot is a tool for self-reflection, not fortune-telling.',
   'adsDisclaimer.ageRestriction.title': 'Age Restriction',
   'adsDisclaimer.ageRestriction.text':
     'This website is intended for individuals aged 18 and older only. We have implemented age verification to ensure compliance with this requirement.',
   'adsDisclaimer.compliance.title': 'Privacy & Compliance',
   'adsDisclaimer.compliance.gdpr': 'GDPR compliant',
-  'adsDisclaimer.compliance.chDsg': 'Swiss DPA compliant',
+  'adsDisclaimer.compliance.chDsg': 'Swiss FADP compliant',
   'adsDisclaimer.compliance.cookies': 'Transparent cookie policy',
   'adsDisclaimer.compliance.age': 'Age verification (18+)',
   'adsDisclaimer.compliance.transparent': 'Transparent pricing',
@@ -3557,7 +3557,7 @@ export const en = {
   'adsDisclaimer.contact.company': 'Company',
   'adsDisclaimer.contact.address': 'Address',
   'adsDisclaimer.contact.country': 'Switzerland',
-  'adsDisclaimer.contact.responsible': 'Responsible',
+  'adsDisclaimer.contact.responsible': 'Person Responsible',
   'adsDisclaimer.contact.website': 'Website',
 
   // Checkout
@@ -3583,17 +3583,17 @@ export const en = {
   'checkout.troubleshootingTip2':
     'Check Safari Privacy: temporarily disable "Prevent Cross-Site Tracking"',
   'checkout.troubleshootingTip3':
-    'Alternatively: Open the checkout link manually or in a different browser',
+    'Alternatively, open the checkout link manually or in a different browser',
   'checkout.openManually': 'Open payment page',
   'checkout.copyLink': 'Copy link',
   'checkout.retry': 'Try again',
-  'checkout.preRedirectTitle': 'Redirect to Payment',
+  'checkout.preRedirectTitle': 'Redirecting to Payment',
   'checkout.preRedirectDescription':
     'Click "Continue to Payment". If the page doesn\'t load, use the link below or disable content blockers.',
   'checkout.continueToPayment': 'Continue to Payment',
 
   // Pricing page enhancements
-  'pricesPage.loginRequired': 'Please sign in to continue',
+  'pricesPage.loginRequired': 'Please log in to continue',
   'pricesPage.alreadySubscribed':
     'You already have premium access through your subscription',
   'pricesPage.processing': 'Processing...',
@@ -3623,10 +3623,10 @@ export const en = {
   'dashboard.trialPlan': 'Trial',
   'dashboard.subscriptionEnds': 'Valid until',
   'dashboard.manageSubscription': 'Manage Subscription',
-  'dashboard.cancelled': 'Cancelled',
+  'dashboard.cancelled': 'Canceled',
   'dashboard.accessUntil': 'Access until',
   'dashboard.cancelledInfo':
-    'Your subscription has been cancelled. You still have access until the end of your billing period.',
+    'Your subscription has been canceled. You still have access until the end of your billing period.',
   'dashboard.pastDue': 'Payment pending',
   'dashboard.pastDueInfo':
     'Your last payment could not be processed. Please update your payment method to restore access.',
@@ -3657,12 +3657,12 @@ export const en = {
   'dashboard.startReading': 'Start Reading',
   'dashboard.settingsDescription': 'Manage your profile and account settings',
   'dashboard.dangerZone': 'Danger Zone',
-  'dashboard.logoutDescription': 'Sign out of your account',
+  'dashboard.logoutDescription': 'Log out of your account',
   'dashboard.deleteAccount': 'Delete Account',
   'dashboard.deleteAccountDescription': 'Permanently deletes all your data',
-  'dashboard.deleteAccountConfirmTitle': 'Really delete account?',
+  'dashboard.deleteAccountConfirmTitle': 'Delete your account?',
   'dashboard.deleteAccountConfirm':
-    'This action cannot be undone. All your data, readings and purchases will be permanently deleted. Active subscriptions will be automatically cancelled.',
+    'This action cannot be undone. All your data, readings and purchases will be permanently deleted. Active subscriptions will be automatically canceled.',
   'dashboard.enterPassword': 'Enter password to confirm',
   'dashboard.confirmDelete': 'Delete Permanently',
   'dashboard.accountDeleted': 'Account Deleted',
@@ -3674,7 +3674,7 @@ export const en = {
   'dashboard.markAllRead': 'Mark all as read',
 
   // Notifications
-  'notifications.newWeeklyImpulse': 'New Weekly Impulse',
+  'notifications.newWeeklyImpulse': 'New Weekly Insight',
   'notifications.newMonthlyMessage': 'New Monthly Message',
 
   // Dashboard Statistics
@@ -3685,10 +3685,10 @@ export const en = {
   'dashboard.statistics.startReading': 'Start Reading',
   'dashboard.statistics.cardsDrawn': 'Cards Drawn',
   'dashboard.statistics.readings': 'Readings',
-  'dashboard.statistics.impulses': 'Weekly Impulses',
+  'dashboard.statistics.impulses': 'Weekly Insights',
   'dashboard.statistics.topCards': 'Your Top Cards',
   'dashboard.statistics.inReadings': 'in readings',
-  'dashboard.statistics.inImpulses': 'in impulses',
+  'dashboard.statistics.inImpulses': 'in weekly insights',
   'dashboard.statistics.reversed': 'reversed',
   'dashboard.statistics.suitBreakdown': 'Distribution by Suit',
   'dashboard.statistics.suit.major': 'Major Arcana',
@@ -4570,7 +4570,7 @@ export const en = {
   'astroProfile.compatibility.strength.creative_tension': 'Dynamic Growth',
   'astroProfile.compatibility.strength.complementary': 'Inner Balance',
   'astroProfile.compatibility.strength.challenging': 'Deep Self-Knowledge',
-  'astroProfile.compatibility.challenge.harmonious': 'Leaving Comfort Zone',
+  'astroProfile.compatibility.challenge.harmonious': 'Leaving Your Comfort Zone',
   'astroProfile.compatibility.challenge.creative_tension':
     'Finding Inner Peace',
   'astroProfile.compatibility.challenge.complementary':
@@ -4587,11 +4587,11 @@ export const en = {
   'astroProfile.compatibility.analysis.fire_air':
     'Fire and air amplify each other – ideas become actions. Creative dynamic and mental agility.',
   'astroProfile.compatibility.analysis.fire_water':
-    'Fire meets water: Passion and depth. Tension between action and feeling.',
+    'Fire meets water: passion and depth. Tension between action and feeling.',
   'astroProfile.compatibility.analysis.earth_fire':
     'Earth nurtures fire with substance. Your foundation gives direction and permanence to your impulses.',
   'astroProfile.compatibility.analysis.earth_earth':
-    'Double earth grants deep rootedness. Stability, endurance, and practical wisdom.',
+    'Double earth gives you deep roots: stability, endurance, and practical wisdom.',
   'astroProfile.compatibility.analysis.earth_air':
     'Earth and air: Pragmatism meets intellect. Tension between permanence and change.',
   'astroProfile.compatibility.analysis.earth_water':
@@ -4603,13 +4603,13 @@ export const en = {
   'astroProfile.compatibility.analysis.air_air':
     'Double air brings mental brilliance. Communication, curiosity, and intellectual freedom.',
   'astroProfile.compatibility.analysis.air_water':
-    'Air and water connect mind and emotion. Intuitive insights become communicable.',
+    'Air and water connect mind and emotion. Intuitive insights can be put into words.',
   'astroProfile.compatibility.analysis.water_fire':
     'Water and fire: Deep emotions meet drive. Intense, transformative energy.',
   'astroProfile.compatibility.analysis.water_earth':
-    'Water nourishes earth – feelings find secure form. Intuition paired with permanence.',
+    'Water nourishes earth – feelings take on a stable form. Intuition paired with constancy.',
   'astroProfile.compatibility.analysis.water_air':
-    'Water and air: Emotional depth meets mental clarity. Feelings become understood.',
+    'Water and air: emotional depth meets mental clarity. Feelings start to make sense.',
   'astroProfile.compatibility.analysis.water_water':
     'Double water creates deep emotional resonance. Intuition, empathy, and soul connection.',
 
@@ -4621,7 +4621,7 @@ export const en = {
   'astroChart.tabCareer': 'Career',
   'astroChart.title': 'Your Astro Chart',
   'astroChart.subtitle':
-    'Deep personality analysis based on your cosmic fingerprint',
+    'An in-depth personality analysis based on your cosmic fingerprint',
   'astroChart.downloadPdf': 'Download as PDF',
   'astroChart.pdfTitle': 'Your Astro Chart Profile',
   'astroChart.pdfSubtitle':
@@ -4644,7 +4644,7 @@ export const en = {
   'astroChart.unlockDescription':
     'Discover your unique personality analysis based on your sun and moon signs.',
   'astroChart.noSignsPrompt':
-    'First select your zodiac signs to receive your personalized analysis.',
+    'Select your zodiac signs first to get your personalized analysis.',
   'astroChart.generatePrompt':
     'Generate your individual astro chart analysis with AI-powered insights.',
   'astroChart.cached': 'Saved',
@@ -4654,12 +4654,12 @@ export const en = {
   'astroChart.unlockNow': 'Unlock Premium',
   'astroChart.share': 'Share',
   'astroChart.linkCopied': 'Link copied!',
-  'astroChart.shareError': 'Error creating share link',
+  'astroChart.shareError': 'Could not create the share link',
   'astroChart.shareRevoke': "Disable link",
   'astroChart.shareRevoked': "The link is disabled.",
   'astroChart.loginToShare': 'Please log in to share',
-  'astroChart.sharedTitle': 'Astro-Chart Analysis',
-  'astroChart.sharedDescription': 'Shared Astro-Chart personality analysis',
+  'astroChart.sharedTitle': 'Astro Chart Analysis',
+  'astroChart.sharedDescription': 'A shared astro chart personality analysis',
   'astroChart.sharedBadge': 'Shared Analysis',
   'astroChart.notFoundTitle': 'Analysis not found',
   'astroChart.notFoundDescription':
@@ -4671,36 +4671,36 @@ export const en = {
     'This analysis is for self-reflection and entertainment.',
 
   // Weekly Impulse
-  'weeklyImpulse.title': 'Weekly Impulse',
-  'weeklyImpulse.subtitle': 'Your personalized tarot impulse for this week',
+  'weeklyImpulse.title': 'Weekly Insight',
+  'weeklyImpulse.subtitle': 'Your personalized tarot insight for this week',
   'weeklyImpulse.subscribePrompt':
-    'Get a personalized tarot impulse every week, tailored to your zodiac signs.',
+    'Get a personalized tarot insight every week, tailored to your zodiac signs.',
   'weeklyImpulse.unlockNow': 'Unlock Premium',
   'weeklyImpulse.new': 'New',
-  'weeklyImpulse.generate': 'Generate Weekly Impulse',
+  'weeklyImpulse.generate': 'Generate Weekly Insight',
   'weeklyImpulse.yourMessage': 'Your Weekly Message',
-  'weeklyImpulse.weeklyAdvice': 'Weekly Impulse',
-  'weeklyImpulse.archiveTitle': 'Weekly Impulse Archive',
-  'weeklyImpulse.archiveDescription': 'Browse your past weekly impulses',
+  'weeklyImpulse.weeklyAdvice': 'Weekly Insight',
+  'weeklyImpulse.archiveTitle': 'Weekly Insight Archive',
+  'weeklyImpulse.archiveDescription': 'Browse your past weekly insights',
   'weeklyImpulse.archiveLockedPrompt':
-    'Unlock Premium to see your personal weekly impulse archive.',
+    'Unlock Premium to see your personal weekly insight archive.',
   'weeklyImpulse.noArchive':
-    'No weekly impulses yet. Your first impulse will be generated automatically.',
+    'No weekly insights yet. Your first one will be generated automatically.',
 
   // Settings - Email Preferences
   'settings.emailPreferences': 'Email Notifications',
-  'settings.weeklyImpulseEmail': 'Weekly Impulse by Email',
+  'settings.weeklyImpulseEmail': 'Weekly Insight by Email',
   'settings.weeklyImpulseEmailDescription':
-    'Receive your personalized weekly impulse every Monday by email',
+    'Receive your personalized weekly insight every Monday by email',
   'settings.monthlyMessageEmail': 'Monthly Message by Email',
   'settings.monthlyMessageEmailDescription':
     'Receive your personalized monthly message at the start of each month',
   'settings.annualReadingEmail': 'Annual Reading by Email',
   'settings.annualReadingEmailDescription':
-    'Receive a notification when your annual reading is generated',
+    'Get notified when your annual reading is ready',
   'settings.lunarEventsEmail': 'New Moon Reminders',
   'settings.lunarEventsEmailDescription':
-    'Receive a reminder for your intention-setting ritual on every New Moon',
+    'Get a reminder for your intention-setting ritual at every new moon',
 
   // Weekly Impulse Theme Settings
   'settings.weeklyImpulseTheme': 'Theme Focus',
@@ -4713,11 +4713,11 @@ export const en = {
   'weeklyImpulse.themeLabel': 'Theme',
   'weeklyImpulse.themeChanged': 'Theme Changed',
   'weeklyImpulse.themeChangedDescription':
-    'Your next weekly impulse will be focused on this theme.',
+    'Your next weekly insight will focus on this theme.',
   'weeklyImpulse.exportPdf': 'Save as PDF',
   'weeklyImpulse.pdfExported': 'PDF Downloaded',
   'weeklyImpulse.pdfExportedDescription':
-    'Your weekly impulse has been saved as PDF.',
+    'Your weekly insight has been saved as a PDF.',
   'weeklyImpulse.pdfExportError': 'Could not create the PDF.',
   'weeklyImpulse.pdfClosing':
     'Trust your inner compass – this week is full of possibilities.',
@@ -4737,12 +4737,12 @@ export const en = {
   'astroSynergy.dynamicDesc.harmonious': [
     'Your outer expression and inner emotional world flow naturally together. You radiate authenticity.',
     'Like a calm river meeting the sea, your Sun and Moon signs unite in natural harmony.',
-    'Light and feeling dance in unison within you – this inner unity grants you a special presence.',
+    'Light and feeling dance in unison within you – this inner unity gives you a special presence.',
   ],
   'astroSynergy.dynamicDesc.creative_tension': [
     'Between your rational self and your emotional world, a productive tension arises that leads to growth.',
     'Your inner fire meets still waters – from this contrast, the most creative sparks emerge.',
-    'The tension between head and heart is not conflict, but an invitation to creative unfolding.',
+    'The tension between head and heart is not a conflict but an invitation to grow creatively.',
   ],
   'astroSynergy.dynamicDesc.complementary': [
     'Your head and heart complement each other – where one ends, the other begins. This creates inner balance.',
@@ -4750,7 +4750,7 @@ export const en = {
     'What you lack in one area, you bring in another – your signs form a complete whole.',
   ],
   'astroSynergy.dynamicDesc.challenging': [
-    'Mind and feelings sometimes pull in different directions. This tension is an invitation for integration.',
+    'Mind and feelings sometimes pull in different directions. This tension invites you to bring both sides together.',
     'Within you, opposites meet like storm and stillness – from this, deep transformation can arise.',
     'The inner dialogue between your signs challenges you to acknowledge and reconcile both sides.',
   ],
@@ -4763,7 +4763,7 @@ export const en = {
   'astroSynergy.elementInfluence.earth':
     'Provides stability, pragmatism, and the desire for security.',
   'astroSynergy.elementInfluence.air':
-    'Carries curiosity, communication, and the urge for understanding.',
+    'Brings curiosity, communication, and the urge to understand.',
   'astroSynergy.elementInfluence.water':
     'Nurtures intuition, empathy, and emotional depth.',
   'astroSynergy.tarotInfluenceLabel': 'Influence on Your Tarot Reading',
@@ -4773,8 +4773,8 @@ export const en = {
     "Because inner and outer align within you, you can understand the cards' messages immediately.",
   ],
   'astroSynergy.tarotInfluence.creative_tension': [
-    'Pay attention to cards showing different directions – they mirror your inner debate and invite conscious decision-making.',
-    'The cards may surprise you – embrace it, for this is where your growth potential lies.',
+    'Pay attention to cards pointing in different directions – they mirror your inner debate and invite conscious decision-making.',
+    'The cards may surprise you – embrace that, because this is where your potential for growth lies.',
     'Look for the common thread between opposing cards – it shows your unique path.',
   ],
   'astroSynergy.tarotInfluence.complementary': [
@@ -4784,7 +4784,7 @@ export const en = {
   ],
   'astroSynergy.tarotInfluence.challenging': [
     'Tense cards may point to inner conflicts. View them as guides for integrating both sides of your being.',
-    'The cards challenge you particularly today – therein lies the chance to discover new perspectives.',
+    'The cards challenge you especially today – and that is your chance to discover new perspectives.',
     'Take time with contradictory messages – they invite you to look deeper within.',
   ],
 
@@ -4793,7 +4793,7 @@ export const en = {
 
   // Monthly Message
   'monthlyMessage.title': 'Monthly Message',
-  'monthlyMessage.subtitle': 'Your profound message for this month',
+  'monthlyMessage.subtitle': 'Your in-depth message for this month',
   'monthlyMessage.subscribePrompt':
     'Receive a personalized message with two tarot cards every month.',
   'monthlyMessage.unlockNow': 'Unlock Premium',
@@ -4802,8 +4802,8 @@ export const en = {
   'monthlyMessage.yourMessage': 'Your Monthly Message',
   'monthlyMessage.focusCard': 'Focus Card',
   'monthlyMessage.challengeCard': 'Challenge',
-  'monthlyMessage.focusAdvice': 'Focus Impulse',
-  'monthlyMessage.challengeAdvice': 'Challenge Impulse',
+  'monthlyMessage.focusAdvice': 'Focus Insight',
+  'monthlyMessage.challengeAdvice': 'Challenge Insight',
   'monthlyMessage.archiveTitle': 'Monthly Message Archive',
   'monthlyMessage.archiveDescription': 'Your past monthly messages',
   'monthlyMessage.archiveLockedPrompt':
@@ -4816,17 +4816,17 @@ export const en = {
   'monthlyMessage.exportPdf': 'Save as PDF',
   'monthlyMessage.pdfExported': 'PDF Created',
   'monthlyMessage.pdfExportedDescription':
-    'Your monthly message has been saved as PDF.',
-  'monthlyMessage.pdfExportError': 'Error creating PDF.',
+    'Your monthly message has been saved as a PDF.',
+  'monthlyMessage.pdfExportError': 'Could not create the PDF.',
   'monthlyMessage.pdfClosing':
-    'Let this message resonate within you and use it as a compass for the month.',
+    'Let this message sink in and use it as a compass for the month.',
 
   // Annual Reading
   'annualReading.title': 'Annual Reading',
   'annualReading.subtitle': 'Your 12 cards for {year}',
   'annualReading.yearlyExclusive': 'Yearly Exclusive',
   'annualReading.lockedPrompt':
-    'This exclusive 12-card reading is only available for yearly subscribers. Discover your monthly energies for the entire year.',
+    'This exclusive 12-card reading is only available to yearly subscribers. Discover your monthly energies for the entire year.',
   'annualReading.upgradeNow': 'Upgrade to Yearly',
   'annualReading.new': 'New',
   'annualReading.generate': 'Create Annual Reading',
@@ -4834,20 +4834,20 @@ export const en = {
     'Create your personal annual reading with 12 unique tarot cards – one for each month.',
   'annualReading.generated': 'Annual Reading Created',
   'annualReading.generatedDescription':
-    'Your personal annual reading has been successfully generated.',
+    'Your personal annual reading is ready.',
   'annualReading.yearlyRequired':
-    'This feature is only available for yearly subscribers.',
-  'annualReading.overallTheme': 'Your Year Theme',
-  'annualReading.overallAdvice': 'Year Advice',
+    'This feature is only available to yearly subscribers.',
+  'annualReading.overallTheme': 'Your Theme for the Year',
+  'annualReading.overallAdvice': 'Advice for the Year',
   'annualReading.cardOverview': 'Card Overview',
   'annualReading.exportPdf': 'Save as PDF',
   'annualReading.pdfExported': 'PDF Created',
   'annualReading.pdfExportedDescription':
-    'Your annual reading has been saved as PDF.',
-  'annualReading.pdfError': 'Error creating PDF.',
+    'Your annual reading has been saved as a PDF.',
+  'annualReading.pdfError': 'Could not create the PDF.',
   'annualReading.pdfTitle': 'Annual Reading {year}',
   'annualReading.createdOn': 'Created on',
-  'annualReading.clickToExpand': 'Click on a month to see the impulse',
+  'annualReading.clickToExpand': 'Click a month to see its message',
   'annualReading.currentMonth': 'Current Month',
   'annualReading.energyChart.title': 'Annual Energy Overview',
   'annualReading.energyChart.toggle': 'Show annual energy overview',
@@ -4866,23 +4866,23 @@ export const en = {
   'astroProfile.birthTime': 'Birth Time (optional)',
   'astroProfile.birthTimePlaceholder': 'e.g. 14:30',
   'astroProfile.birthTimeHint':
-    'With birth time, your moon sign is calculated exactly. Without time, we use 12:00 noon as an approximation.',
+    'With your birth time, your moon sign can be calculated exactly. Without it, we use 12:00 noon as an approximation.',
   'astroProfile.birthPlace': 'Birth Place',
   'astroProfile.birthPlacePlaceholder': 'e.g. Berlin, Germany',
   'astroProfile.birthPlaceHint':
-    'Birth place is needed together with birth time for precise calculation of your Ascendant (AC).',
+    'Your birth place and birth time are both needed to calculate your ascendant (AC) precisely.',
   'astroProfile.birthPlaceNote':
-    'Birth place is important for your Ascendant as it depends on the eastern horizon at your birthplace.',
+    'Your birth place matters for your ascendant, because the ascendant depends on the eastern horizon where you were born.',
   'astroProfile.calculatedAscendant': 'Calculated Ascendant',
   'astroProfile.calculatingAscendant': 'Calculating Ascendant...',
   'astroProfile.geocodingApprox': 'Approximate',
   'astroProfile.ascendantRequiresData':
-    'Birth time and birth place are required for Ascendant calculation.',
+    'Birth time and birth place are required to calculate your ascendant.',
   'astroChart.showChartWheel': 'Show Birth Chart Wheel',
   'astroChart.chartWheelPremium': 'Birth Chart Wheel (Premium)',
   'astroProfile.calculatedMoonSign': 'Calculated Moon Sign',
   'astroProfile.calculatedSunSign': 'Calculated Sun Sign',
-  'astroProfile.precisionExact': 'Exactly calculated',
+  'astroProfile.precisionExact': 'Calculated exactly',
   'astroProfile.precisionApprox': 'Approximate (noon)',
   'astroProfile.autoCalculate': 'Calculate automatically',
   'astroProfile.manualSelect': 'Select manually',
@@ -4893,7 +4893,7 @@ export const en = {
   'astroProfile.astronomicalCalculation': 'Astronomical Calculation',
   'astroProfile.basedOnBirthData': 'Based on your birth data',
   'astroProfile.noBirthDate': 'Enter a birth date for automatic calculation',
-  'astroProfile.boundaryHint': 'Boundary case: Possibly also',
+  'astroProfile.boundaryHint': 'Near a sign boundary: possibly also',
 
   // Feature Showcase
   'featureShowcase.badge': 'Premium Features',
@@ -4904,10 +4904,10 @@ export const en = {
   'featureShowcase.astroProfile.title': 'Sun & Moon Signs',
   'featureShowcase.astroProfile.description':
     "Calculate your moon sign astronomically – with exact birth time or an intelligent approximation if you don't know it. Or simply select your sign manually.",
-  'featureShowcase.personalized.title': 'Personalized Impulses',
+  'featureShowcase.personalized.title': 'Personalized Insights',
   'featureShowcase.personalized.description':
     'Every card interpretation is tailored to your astrological profile. Receive messages that truly resonate with you.',
-  'featureShowcase.weeklyImpulse.title': 'Weekly Impulse',
+  'featureShowcase.weeklyImpulse.title': 'Weekly Insight',
   'featureShowcase.weeklyImpulse.description':
     'Every Monday you automatically receive a new tarot message, tailored to your zodiac sign and chosen focus theme.',
   'featureShowcase.monthlyMessage.title': 'Monthly Message',
@@ -4915,20 +4915,20 @@ export const en = {
     'A 2-card reading at the beginning of each month shows you your focus and challenge for the coming weeks.',
   'featureShowcase.annualReading.title': 'Annual Reading',
   'featureShowcase.annualReading.description':
-    '12 Major Arcana cards for 12 months – your personal year outlook with monthly impulses and action recommendations.',
+    '12 Major Arcana cards for 12 months – your personal outlook for the year, with monthly insights and practical recommendations.',
   'featureShowcase.recommendations.title': 'Action Recommendations',
   'featureShowcase.recommendations.description':
-    'Specific tips tailored to your zodiac sign and drawn cards help you put the messages into practice.',
+    'Specific tips tailored to your zodiac sign and the cards you drew help you put the messages into practice.',
   'featureShowcase.cta': 'Discover Premium',
   'featureShowcase.comparison':
-    'More than just card reading: Your tarot experience, personally tailored to you.',
+    'More than just a card reading: your tarot experience, personally tailored to you.',
   'featureShowcase.tryDemo': 'Try Live Demo',
 
   // Connections Section
   'connections.badge': 'Holistic System',
-  'connections.title': 'Everything is Connected',
+  'connections.title': 'Everything Is Connected',
   'connections.subtitle':
-    'Discover how Tarot, Astrology, and your life themes intertwine – for deeper insights.',
+    'Discover how tarot, astrology, and your life themes intertwine – for deeper insights.',
   'connections.pillar.tarot.title': 'Tarot Cards',
   'connections.pillar.tarot.desc': '78 symbols of wisdom',
   'connections.pillar.astro.title': 'Astrology',
@@ -4949,10 +4949,10 @@ export const en = {
   'connections.examples.hover': 'Hover over an example to see the connection',
   'connections.example.lovers': 'The Lovers',
   'connections.example.lovers.desc':
-    'Connects with the Moon sign for deeper emotional insights in relationship questions.',
+    'Connects with your moon sign for deeper emotional insight into relationship questions.',
   'connections.example.chariot': 'The Chariot',
   'connections.example.chariot.desc':
-    'The fire energy of the Sun sign amplifies career and success themes.',
+    'The fire energy of your sun sign amplifies career and success themes.',
   'connections.example.wheel': 'Wheel of Fortune',
   'connections.example.wheel.desc':
     'Cosmic cycles and turning points – ideal for important life decisions.',
@@ -5000,38 +5000,38 @@ export const en = {
   'demo.cards.sun': 'The Sun',
   'demo.summary.title': 'Your Love Reading',
   'demo.summary.text':
-    'The Fool in the past shows a courageous new beginning. The Lovers in the present indicate an important matter of the heart. The Sun as the future card promises fulfillment and joy in love.',
+    'The Fool in the past shows a courageous new beginning. The Lovers in the present indicate an important matter of the heart. The Sun in the future position points to fulfillment and joy in love.',
   'demo.astroSynergy.title': 'Astro Synergy',
   'demo.astroSynergy.preview':
     'As a Leo Sun with Pisces Moon, your passionate nature combines with deep empathy. The Lovers card resonates strongly with your search for genuine connection...',
   'demo.locked.timePerspective.title': '3-Month Outlook',
   'demo.locked.timePerspective.description':
-    'Detailed time analysis for the coming weeks and months.',
+    'A detailed look at the coming weeks and months.',
   'demo.locked.recommendations.title': 'Personalized Action Recommendations',
   'demo.locked.recommendations.description':
     'Specific tips based on your zodiac sign and cards.',
-  'demo.ctaText': 'Create your free account for your own personalized reading',
+  'demo.ctaText': 'Create a free account to get your own personalized reading',
   'demo.ctaSignup': 'Start Free Now',
   'demo.tryAgain': 'Try Demo Again',
 
   // Value Proposition Section
   'valueProposition.badge': 'The Difference',
-  'valueProposition.title': 'More Than Just Card Reading',
+  'valueProposition.title': 'More Than Just a Card Reading',
   'valueProposition.subtitle': 'What sets us apart from simple tarot sites',
   'valueProposition.generic.title': 'Simple Tarot Sites',
   'valueProposition.us.title': '4mytarot.com',
   'valueProposition.generic.zodiacCalc':
     'Generic interpretations without personalization',
-  'valueProposition.us.zodiacCalc': 'Sun sign astronomically calculated',
+  'valueProposition.us.zodiacCalc': 'Sun sign calculated astronomically',
   'valueProposition.generic.moonFallback': 'No moon sign possible',
-  'valueProposition.us.moonFallback': 'Moon sign with intelligent fallback',
+  'valueProposition.us.moonFallback': 'Moon sign with a smart approximation',
   'valueProposition.generic.weeklyImpulse': 'One-time reading without guidance',
-  'valueProposition.us.weeklyImpulse': 'Weekly & monthly impulses',
+  'valueProposition.us.weeklyImpulse': 'Weekly & monthly insights',
   'valueProposition.generic.annualReading': 'No long-term perspective',
   'valueProposition.us.annualReading':
     'Exclusive annual reading for subscribers',
   'valueProposition.generic.manualChoice': 'No manual selection',
-  'valueProposition.us.manualChoice': 'Manual sign choice or calculation',
+  'valueProposition.us.manualChoice': 'Choose your sign or have it calculated',
 
   // Reading Preview Section
   'readingPreview.badge': 'Example',
@@ -5040,7 +5040,7 @@ export const en = {
   'readingPreview.exampleProfile': 'Example Profile',
   'readingPreview.sunSign': 'Leo',
   'readingPreview.moonSign': 'Pisces',
-  'readingPreview.exactCalc': 'Exactly calculated',
+  'readingPreview.exactCalc': 'Calculated exactly',
   'readingPreview.cardPosition': 'Past',
   'readingPreview.cardName': 'The Fool',
   'readingPreview.interpretation':
@@ -5051,50 +5051,50 @@ export const en = {
   'readingPreview.keyword3': 'Trust',
   'readingPreview.astroSynergy': 'Astro Synergy',
   'readingPreview.astroPreview':
-    'Your fire sun sign brings enthusiasm and drive, while your water moon grants deep intuition...',
+    'Your fire sun sign brings enthusiasm and drive, while your water moon adds deep intuition...',
   'readingPreview.lockedContent':
-    'The 3-month perspective analyzes in detail how the card energy will manifest in the coming weeks and months...',
+    'The 3-month perspective looks in detail at how the card energy could unfold over the coming weeks and months...',
   'readingPreview.lockedFeature': 'Premium Feature',
   'readingPreview.cta': 'Try It Yourself',
-  'readingPreview.ctaHint': 'Register for free and start your first reading',
+  'readingPreview.ctaHint': 'Sign up for free and start your first reading',
   'readingPreview.summaryTitle': 'Your Summary',
   'readingPreview.summaryExample':
-    'The cards suggest a phase of transformation. As a Leo with Pisces Moon, you combine drive with deep intuition – use this combination to actively shape the upcoming new beginning.',
-  'readingPreview.recommendationTitle': 'Concrete Recommendation',
+    'The cards suggest a phase of transformation. As a Leo with Pisces Moon, you combine drive with deep intuition – use this combination to actively shape the new beginning ahead.',
+  'readingPreview.recommendationTitle': 'Practical Recommendation',
   'readingPreview.recommendationTeaser':
-    'Detailed action steps for the coming weeks, tailored to your personal situation and astrological constellation.',
+    'Detailed action steps for the coming weeks, tailored to your personal situation and astrological profile.',
   'readingPreview.astroLockedContent':
-    'The elemental synergy between your sun and moon sign influences how you can best utilize the card energy...',
+    'The elemental synergy between your sun and moon signs influences how you can make the most of the card energy...',
   'readingPreview.personalSummaryTitle': 'Personal Summary',
   'readingPreview.personalSummaryDesc':
     'AI-powered synthesis of your readings, trends and astro profile – with reflection questions.',
   'readingPreview.personalSummaryExample':
-    'Your recent readings reveal a clear theme: The desire for more clarity...',
+    'Your recent readings reveal a clear theme: the desire for more clarity...',
   'readingPreview.focusTag1': 'Focus: Clarity',
   'readingPreview.focusTag2': 'Trend: Change',
 
   // Alt-Tag Translations for SEO & Accessibility
   'alt.heroBackground': 'Mystical tarot scene – draw cards online',
   'alt.tarotCardBack': 'Tarot card back – card to reveal',
-  'alt.foolCard': 'The Fool – Tarot card for new beginnings and adventure',
+  'alt.foolCard': 'The Fool – tarot card for new beginnings and adventure',
   'alt.tarotCardSuffix': 'Tarot Card',
   'alt.blogImage': 'Article image',
 
   // Intro Section
   'intro.title': 'What is 4mytarot.com?',
   'intro.paragraph1':
-    '4mytarot.com is a digital platform for tarot-based self-reflection and astrological guidance. Here you will find no fortune tellers or esoteric promises – instead, you receive personalized impulses that help you organize your thoughts and gain new perspectives.',
+    "4mytarot.com is a digital platform for tarot-based self-reflection and astrological guidance. You won't find fortune tellers or esoteric promises here – instead, you get personalized insights that help you sort your thoughts and gain new perspectives.",
   'intro.paragraph2':
-    'Choose a topic, formulate your question, and receive within minutes an individual reading with card interpretations tailored to your zodiac sign.',
+    "Choose a topic, ask your question, and within minutes you'll receive an individual reading with card interpretations tailored to your zodiac sign.",
 
   // Expectations Section
   'expectations.title': 'What to Expect',
   'expectations.item1': 'Personalized tarot readings (3 or 5 cards)',
   'expectations.item2': 'Interpretation tailored to your zodiac sign',
-  'expectations.item3': 'Optional: Moon sign integration for deeper insights',
-  'expectations.item4': 'Summary with personal impulse',
+  'expectations.item3': 'Optional: moon sign integration for deeper insights',
+  'expectations.item4': 'Summary with a personal insight',
   'expectations.item5': 'Premium: 3-month perspective & action recommendations',
-  'expectations.item6': 'PDF export for saving and reviewing',
+  'expectations.item6': 'PDF export to save and revisit',
 
   // Related Content
   'content.related.title': 'Discover More',
@@ -5113,17 +5113,17 @@ export const en = {
     'Discover the deeper meaning of all 78 tarot cards – psychologically grounded and free of esoteric clutter.',
   'lexicon.meta.title': 'Tarot Card Meanings: List of All 78 Cards | 4mytarot',
   'lexicon.meta.description':
-    'The complete tarot lexicon: Core meaning, reflection & typical questions for all 78 cards. From The Fool to Ace of Pentacles – free & in English.',
+    'All 78 tarot card meanings in one place: core meaning, reflection and typical questions for every card, from The Fool to the Ace of Pentacles. Free.',
   'lexicon.cardsAvailable': 'cards available',
   'lexicon.searchPlaceholder': 'Search cards...',
   'lexicon.noResults': 'No cards found.',
   'lexicon.infoTitle': 'About This Lexicon',
   'lexicon.infoText':
-    'Our lexicon explains each tarot card on four levels: core meaning, psychological reflection, typical questions, and clear delimitation. We deliberately avoid fortune-telling and focus on self-reflection.',
+    'Our lexicon explains each tarot card on four levels: core meaning, psychological reflection, typical questions, and what the card does not mean. We deliberately avoid fortune-telling and focus on self-reflection.',
   'lexicon.layer.core': 'Core Meaning',
-  'lexicon.layer.reflection': 'Reflection Meaning',
+  'lexicon.layer.reflection': 'Reflective Meaning',
   'lexicon.layer.questions': 'Typical Questions',
-  'lexicon.layer.delimitation': 'Delimitation',
+  'lexicon.layer.delimitation': "What It Doesn't Mean",
   'lexicon.backToOverview': 'Back to Overview',
   'lexicon.cta.title': 'Experience This Card in a Reading',
   'lexicon.cta.subtitle':
@@ -5152,29 +5152,29 @@ export const en = {
   'astroProfile.meta.title':
     'Astro Profile: Sun & Moon Sign for Tarot | 4mytarot',
   'astroProfile.meta.description':
-    'Create your personal astro profile with sun and moon signs. Get personalized tarot interpretations based on your horoscope.',
+    'Create your personal astro profile with your sun and moon signs and get tarot interpretations tailored to you, based on your birth date, time and place.',
 
-  'legal.imprint.meta.title': 'Imprint | 4mytarot.com – Swiss Tarot Platform',
+  'legal.imprint.meta.title': 'Legal Notice | 4mytarot.com – Swiss Tarot Platform',
   'legal.imprint.meta.description':
-    'Legal information and contact details for 4mytarot.com. Operator, responsible person and contact for the tarot platform from Switzerland.',
+    'Legal information and contact details for 4mytarot.com: the operator, the person responsible and how to reach the tarot platform from Switzerland.',
 
   'legal.privacy.meta.title':
     'Privacy Policy | 4mytarot.com – How We Protect Your Data',
   'legal.privacy.meta.description':
-    'Transparent privacy policy: Learn how 4mytarot.com processes your data. GDPR-compliant, anonymous usage possible.',
+    'Our privacy policy explains how 4mytarot.com processes your data. GDPR-compliant – and you can use the site anonymously.',
 
-  'legal.terms.meta.title': 'Terms of Service | Conditions | 4mytarot.com',
+  'legal.terms.meta.title': 'Terms of Service | 4mytarot.com',
   'legal.terms.meta.description':
-    'Terms and conditions for using 4mytarot.com. Subscriptions, payments, and cancellation rights explained transparently.',
+    'Terms of service for using 4mytarot.com: subscriptions, payments and cancellation rights, clearly explained.',
 
   'legal.disclaimer.meta.title': 'Disclaimer | 4mytarot.com – Important Notice',
   'legal.disclaimer.meta.description':
-    'Legal notice: Tarot readings are for entertainment and do not replace professional advice. Disclaimer for 4mytarot.com.',
+    'Important notice: tarot readings are for entertainment and do not replace professional advice. Read the full disclaimer for 4mytarot.com.',
 
   'adsDisclaimer.meta.title':
     'Advertising Notice: 18+ Entertainment | 4mytarot.com',
   'adsDisclaimer.meta.description':
-    'Important for advertising: 4mytarot.com is purely entertainment for 18+. No predictions, no medical/legal advice.',
+    'Advertising notice: 4mytarot.com is for entertainment only and intended for adults (18+). No predictions, no medical or legal advice.',
 
   // Combinations page
   'combinations.subtitle':
@@ -5190,36 +5190,36 @@ export const en = {
   'freeFlow.topic.career': 'Career & Finances',
   'freeFlow.topic.decision': 'Decision & Life Path',
   'freeFlow.topic.growth': 'Personal Growth',
-  'freeFlow.topic.family': 'Family & Environment',
+  'freeFlow.topic.family': 'Family & Friends',
   'freeFlow.topic.spiritual': 'Spirituality & Meaning',
   'freeFlow.astro.title':
-    'To make your reading more personal, we consider your sun and moon sign.',
+    'To make your reading more personal, we take your sun and moon signs into account.',
   'freeFlow.astro.birthdate': 'Birth date',
   'freeFlow.astro.birthtime': 'Birth time (optional)',
   'freeFlow.astro.birthplace': 'Birth place (optional)',
   'freeFlow.astro.hint':
-    "If you don't know your exact time, we'll use an intelligent approximation.",
+    "If you don't know your exact birth time, we'll use a smart approximation.",
   'freeFlow.astro.skip': 'Skip',
   'freeFlow.astro.cta': 'Draw card ✨',
   'freeFlow.reveal.title': 'Your first tarot card',
   'freeFlow.reveal.cta': 'Continue',
   'freeFlow.upgrade.title': 'Want more clarity?',
   'freeFlow.upgrade.feature1': 'Unlock 2 more cards',
-  'freeFlow.upgrade.feature2': 'Personal full interpretation',
-  'freeFlow.upgrade.feature3': 'PDF to save',
-  'freeFlow.upgrade.cta': 'View complete reading now',
+  'freeFlow.upgrade.feature2': 'Full personal interpretation',
+  'freeFlow.upgrade.feature3': 'PDF to keep',
+  'freeFlow.upgrade.cta': 'See the complete reading',
   'freeFlow.upgrade.done': 'Done for today',
   'freeFlow.upgrade.back': 'Back to homepage',
   'freeFlow.upgrade.trialTitle': 'Trial – 7 Days Premium',
-  'freeFlow.upgrade.trialPrice': 'ONLY €1.99 for 7 days (then €9.90/month)',
-  'freeFlow.upgrade.trialCta': 'Try 7 days now →',
+  'freeFlow.upgrade.trialPrice': 'Only €1.99 for 7 days (then €9.90/month)',
+  'freeFlow.upgrade.trialCta': 'Start your 7-day trial →',
   'freeFlow.upgrade.trialFeature1': 'Unlimited 5-card readings',
   'freeFlow.upgrade.trialFeature2': 'Astro synergy analysis',
-  'freeFlow.upgrade.trialFeature3': 'Weekly impulses',
+  'freeFlow.upgrade.trialFeature3': 'Weekly insights',
   'freeFlow.upgrade.trialFeature4': 'PDF export',
 
   // Hero Trial Hint
-  'hero.trialHint': '✨ Try 7 days Premium – only €1.99',
+  'hero.trialHint': '✨ Try Premium for 7 days – only €1.99',
 
   // Sticky Trial Banner
   'stickyTrial.title': '7 Days Premium',
@@ -5228,9 +5228,9 @@ export const en = {
 
   // Pricing Preview Section
   'pricingPreview.title': 'Start free – or try all features for 7 days',
-  'pricingPreview.subtitle': 'Choose the entry that fits you',
+  'pricingPreview.subtitle': 'Choose the option that suits you',
   'pricingPreview.gratis.title': 'Free',
-  'pricingPreview.gratis.subtitle': 'Brief reading',
+  'pricingPreview.gratis.subtitle': 'Quick reading',
   'pricingPreview.gratis.cta': 'Start now',
   'pricingPreview.trial.title': 'Trial',
   'pricingPreview.trial.subtitle': '7 Days Premium',
@@ -5240,7 +5240,7 @@ export const en = {
   'dashboard.astrologySection': 'Astrology & Horoscopes',
   'dailyHoroscope.title': 'Your Daily Horoscope',
   'dailyHoroscope.subtitle': 'Personal astrological reading for today',
-  'dailyHoroscope.subscribePrompt': 'Get your personalized horoscope daily.',
+  'dailyHoroscope.subscribePrompt': 'Get your personalized horoscope every day.',
   'dailyHoroscope.unlockNow': 'Unlock Premium',
   'dailyHoroscope.generate': 'Generate Horoscope',
   'dailyHoroscope.new': 'New',
@@ -5251,8 +5251,8 @@ export const en = {
   'dailyHoroscope.exportPdf': 'Save as PDF',
   'dailyHoroscope.exportSuccess': 'PDF Created',
   'dailyHoroscope.exportSuccessDesc':
-    'Your daily horoscope has been saved as PDF.',
-  'dailyHoroscope.exportError': 'Could not create PDF.',
+    'Your daily horoscope has been saved as a PDF.',
+  'dailyHoroscope.exportError': 'Could not create the PDF.',
   'dailyHoroscope.pdfClosing':
     'The stars shine for you – use their wisdom for a fulfilling day.',
 
@@ -5267,16 +5267,16 @@ export const en = {
   'weeklyHoroscope.focusAreas': 'Focus Areas',
   'weeklyHoroscope.exportSuccess': 'PDF Created',
   'weeklyHoroscope.exportSuccessDesc':
-    'Your weekly horoscope has been saved as PDF.',
-  'weeklyHoroscope.exportError': 'Could not create PDF.',
+    'Your weekly horoscope has been saved as a PDF.',
+  'weeklyHoroscope.exportError': 'Could not create the PDF.',
   'weeklyHoroscope.pdfClosing':
-    'Use the cosmic influences of this week for your personal progress.',
+    "Use this week's cosmic influences for your personal growth.",
 
-  'morningImpulse.title': 'Morning Impulse',
+  'morningImpulse.title': 'Morning Insight',
   'morningImpulse.subtitle': 'Your focus for today',
-  'morningImpulse.subscribePrompt': 'Start each day with a personal impulse.',
+  'morningImpulse.subscribePrompt': 'Start each day with a personal insight.',
   'morningImpulse.unlockNow': 'Unlock Premium',
-  'morningImpulse.generate': 'Generate Impulse',
+  'morningImpulse.generate': 'Generate Insight',
   'morningImpulse.new': 'New',
   'morningImpulse.focusWord': 'Your Focus Word',
   'morningImpulse.affirmation': 'Your Affirmation',
@@ -5284,10 +5284,10 @@ export const en = {
   'morningImpulse.exportPdf': 'Save as PDF',
   'morningImpulse.exportSuccess': 'PDF Created',
   'morningImpulse.exportSuccessDesc':
-    'Your morning impulse has been saved as PDF.',
-  'morningImpulse.exportError': 'Could not create PDF.',
+    'Your morning insight has been saved as a PDF.',
+  'morningImpulse.exportError': 'Could not create the PDF.',
   'morningImpulse.pdfClosing':
-    'May this impulse guide you through the day and bring you clarity.',
+    'May this insight guide you through the day and bring you clarity.',
   'weeklyEnergy.title': 'Your Weekly Energy',
   'weeklyEnergy.subtitle': 'Astrological overview for this week',
   'weeklyEnergy.subscribePrompt': 'Get your weekly energy preview.',
@@ -5303,10 +5303,10 @@ export const en = {
   'weeklyEnergy.downloadPdf': 'Download as PDF',
   'weeklyEnergy.pdfDownloaded': 'Your weekly energy PDF is downloading',
   'weeklyEnergy.pdfClosing':
-    'Use this energy consciously for a fulfilling week.',
+    'Use this energy mindfully for a fulfilling week.',
   'weeklyEnergy.overview': 'Weekly Overview',
   'weeklyEnergy.energyCurve': 'Energy Curve',
-  'weeklyEnergy.weeklyLeitmotiv': 'Your Weekly Leitmotiv',
+  'weeklyEnergy.weeklyLeitmotiv': 'Your Theme of the Week',
   'monthlyOutlook.title': 'Your Monthly Outlook',
   'monthlyOutlook.subtitle': 'Astrological overview for this month',
   'monthlyOutlook.subscribePrompt': 'Get your monthly astrological outlook.',
@@ -5319,14 +5319,14 @@ export const en = {
   'monthlyOutlook.advice': 'Monthly Insight',
   'monthlyOutlook.downloadPdf': 'Download PDF',
   'monthlyOutlook.pdfSuccess': 'PDF created successfully',
-  'monthlyOutlook.pdfError': 'PDF creation failed',
+  'monthlyOutlook.pdfError': 'Could not create the PDF',
   'monthlyOutlook.overviewLabel': 'Overview',
   'monthlyOutlook.energyCalendar': 'Energy Calendar',
 
   // Premium Landing Page
   'premium.meta.title': 'Premium: Tarot & Astrology Combined | 4mytarot.com',
   'premium.meta.description':
-    'Discover 4mytarot.com Premium: Unlimited tarot readings, daily horoscope, weekly energy & monthly outlook. Try 7 days for just €1.99.',
+    'Discover 4mytarot.com Premium: unlimited tarot readings, daily horoscope, weekly energy and monthly outlook. Try it for 7 days for just €1.99.',
 
   'premium.hero.badge': 'Premium Membership',
   'premium.hero.title': 'Your Personal Guide',
@@ -5334,7 +5334,7 @@ export const en = {
     'Tarot and astrology combined – for deeper insights and daily guidance.',
   'premium.hero.trialInfo': '7 days for just €1.99 • Cancel anytime',
 
-  'premium.cta.startTrial': 'Try 7 Days Premium',
+  'premium.cta.startTrial': 'Try Premium for 7 Days',
   'premium.cta.learnMore': 'Learn More',
   'premium.cta.dashboard': 'Go to Dashboard',
   'premium.cta.startNow': 'Start Premium Now',
@@ -5348,29 +5348,29 @@ export const en = {
   'premium.included.tarot.title': 'Tarot Readings',
   'premium.included.tarot.unlimitedReadings': 'Unlimited readings',
   'premium.included.tarot.5cardLayouts':
-    '5-card layouts (Love Cross, Celtic Cross)',
+    '5-card spreads (Love Cross, Celtic Cross)',
   'premium.included.tarot.decisionMirror': 'Decision Mirror',
   'premium.included.tarot.pdfExport': 'PDF export of all readings',
   'premium.included.astro.title': 'Astrology Content',
   'premium.included.astro.dailyHoroscope': 'Daily Horoscope',
-  'premium.included.astro.morningImpulse': 'Morning Impulse',
+  'premium.included.astro.morningImpulse': 'Morning Insight',
   'premium.included.astro.weeklyEnergy': 'Weekly Energy',
   'premium.included.astro.monthlyOutlook': 'Monthly Outlook',
 
   'premium.comparison.title': 'Free vs. Premium',
   'premium.comparison.subtitle':
-    'Compare features and find the right package for you.',
+    'Compare features and find the right plan for you.',
   'premium.comparison.feature.label': 'Feature',
   'premium.comparison.free': 'Free',
   'premium.comparison.premium': 'Premium',
   'premium.comparison.feature.3cardReading': '3-card reading',
   'premium.comparison.feature.basicInterpretation': 'Basic interpretation',
-  'premium.comparison.feature.5cardLayouts': '5-card layouts',
+  'premium.comparison.feature.5cardLayouts': '5-card spreads',
   'premium.comparison.feature.decisionMirror': 'Decision Mirror',
   'premium.comparison.feature.astroSynergy': 'Astro synergy analysis',
   'premium.comparison.feature.pdfExport': 'PDF export',
   'premium.comparison.feature.dailyHoroscope': 'Daily horoscope',
-  'premium.comparison.feature.morningImpulse': 'Morning impulse',
+  'premium.comparison.feature.morningImpulse': 'Morning insight',
   'premium.comparison.feature.weeklyEnergy': 'Weekly energy',
   'premium.comparison.feature.monthlyOutlook': 'Monthly outlook',
   'premium.comparison.feature.savedReadings': 'Saved readings',
@@ -5378,19 +5378,19 @@ export const en = {
 
   'premium.features.title': 'Your New Astrology Features',
   'premium.features.subtitle':
-    'Daily, weekly and monthly impulses – tailored to your birth profile.',
+    'Daily, weekly and monthly insights – tailored to your birth profile.',
   'premium.features.daily': 'Daily',
   'premium.features.weekly': 'Weekly',
   'premium.features.monthly': 'Monthly',
   'premium.features.dailyHoroscope.title': 'Daily Horoscope',
   'premium.features.dailyHoroscope.description':
-    'Your personal horoscope for each day – based on sun and moon sign.',
-  'premium.features.morningImpulse.title': 'Morning Impulse',
+    'Your personal horoscope for each day – based on your sun and moon signs.',
+  'premium.features.morningImpulse.title': 'Morning Insight',
   'premium.features.morningImpulse.description':
-    'Start your day with clear focus. Short, concise and motivating.',
+    'Start your day with a clear focus. Short, to the point and motivating.',
   'premium.features.weeklyEnergy.title': 'Weekly Energy',
   'premium.features.weeklyEnergy.description':
-    'Overview of the week with action days, rest days and focus topics.',
+    'An overview of your week with action days, rest days and focus areas.',
   'premium.features.monthlyOutlook.title': 'Monthly Outlook',
   'premium.features.monthlyOutlook.description':
     'In-depth astrological overview with key dates and opportunities.',
@@ -5406,7 +5406,7 @@ export const en = {
   'premium.pricing.trial.feature2': 'Cancel anytime',
   'premium.pricing.trial.feature3': 'No hidden costs',
   'premium.pricing.trial.disclaimer':
-    'After the trial, automatic renewal at the regular price. Cancel anytime before expiration.',
+    'After the trial, your subscription renews automatically at the regular price. Cancel anytime before the trial ends.',
   'premium.pricing.seeAllPlans': 'See all prices →',
 
   'premium.guarantee.title': 'Our Guarantee',
@@ -5418,16 +5418,16 @@ export const en = {
     'Answers to the most important questions about Premium.',
   'premium.faq.trial.q': 'How does the 7-day trial work?',
   'premium.faq.trial.a':
-    "You pay €1.99 once and get 7 days full access to all premium features. If you're not satisfied, you can cancel anytime before it expires.",
+    "You pay €1.99 once and get 7 days of full access to all premium features. If you're not satisfied, you can cancel anytime before the trial ends.",
   'premium.faq.cancel.q': 'Can I cancel anytime?',
   'premium.faq.cancel.a':
-    'Yes, you can cancel your subscription anytime without giving reasons. You keep access until the end of the current period.',
+    'Yes, you can cancel your subscription anytime without giving a reason. You keep access until the end of the current period.',
   'premium.faq.astro.q': 'How is the astrology content created?',
   'premium.faq.astro.a':
-    'The content is generated fresh daily and takes into account your sun and moon sign for personalized interpretations.',
-  'premium.faq.difference.q': "What's the difference to single purchases?",
+    'The content is freshly generated every day and takes your sun and moon signs into account for personalized interpretations.',
+  'premium.faq.difference.q': 'How is Premium different from a single purchase?',
   'premium.faq.difference.a':
-    'With Premium you get unlimited access to all features, while single purchases only apply to one reading.',
+    'With Premium you get unlimited access to all features, while a single purchase only covers one reading.',
   'premium.faq.payment.q': 'What payment methods are accepted?',
   'premium.faq.payment.a':
     'We accept credit and debit cards (Visa, Mastercard and others), Apple Pay and Google Pay, and depending on your country further methods such as Klarna, securely through our payment partner Stripe. The payment step shows which methods are available to you.',
@@ -5437,15 +5437,15 @@ export const en = {
   'lifeAreaHoroscope.exportPdf': 'Save as PDF',
   'lifeAreaHoroscope.exportSuccess': 'PDF Created',
   'lifeAreaHoroscope.exportSuccessDesc':
-    'Your life area horoscope has been saved as PDF.',
-  'lifeAreaHoroscope.exportError': 'Could not create PDF.',
+    'Your life area horoscope has been saved as a PDF.',
+  'lifeAreaHoroscope.exportError': 'Could not create the PDF.',
   'lifeAreaHoroscope.pdfClosing':
-    'Use these insights as a guide for your life area.',
+    'Use these insights as a guide for this area of your life.',
 
   // Astrology Mega Menu Navigation
   'nav.astrology': 'Astrology',
   'nav.astrology.horoscopes': 'Horoscopes',
-  'nav.astrology.horoscopesOverview': 'Horoscopes Overview',
+  'nav.astrology.horoscopesOverview': 'All Horoscopes',
   'nav.astrology.dailyHoroscope': 'Daily Horoscope',
   'nav.astrology.weeklyHoroscope': 'Weekly Horoscope',
   'nav.astrology.chineseHoroscope': 'Chinese Horoscope',
@@ -5473,19 +5473,19 @@ export const en = {
   'eastWest.cardCta': 'Start Analysis Now',
   'eastWest.save': 'Save',
   'eastWest.saved': 'Saved!',
-  'eastWest.saveError': 'Error saving',
+  'eastWest.saveError': 'Could not save',
   'eastWest.deleted': 'Analysis deleted',
-  'eastWest.deleteError': 'Error deleting',
-  'eastWest.loginToSave': 'Login to Save',
+  'eastWest.deleteError': 'Could not delete',
+  'eastWest.loginToSave': 'Log In to Save',
   'eastWest.downloadPdf': 'Download PDF',
   'eastWest.share': 'Share',
   'eastWest.linkCopied': 'Link copied!',
-  'eastWest.shareError': 'Error creating link',
+  'eastWest.shareError': 'Could not create the link',
   'eastWest.shareRevoke': "Disable link",
   'eastWest.shareRevoked': "The link is disabled.",
   'eastWest.loginToShare': 'Please log in to share',
   'eastWest.sharedTitle': 'Compatibility Analysis',
-  'eastWest.sharedDescription': 'Shared East-West Compatibility Analysis',
+  'eastWest.sharedDescription': 'A shared East-West compatibility analysis',
   'eastWest.sharedBadge': 'Shared Analysis',
   'eastWest.notFoundTitle': 'Analysis not found',
   'eastWest.notFoundDescription':
@@ -5506,7 +5506,7 @@ export const en = {
   'horoscope.overview.description':
     'Discover your cosmic influences with horoscopes for your zodiac sign.',
   'horoscope.daily.teaser':
-    'Find out what the stars have in store for you today.',
+    'See what the stars highlight for you today.',
   'horoscope.daily.meta': 'Your personal daily horoscope for',
   'horoscope.weekly.teaser': 'An overview of the energies for the coming week.',
   'horoscope.personalized.title': 'Your Personal Daily Horoscope',
@@ -5522,10 +5522,10 @@ export const en = {
   'horoscope.sections.weeklyAdvice': 'Weekly Advice',
   'horoscope.premium.weeklyTitle': 'Premium Weekly Horoscope',
   'horoscope.premium.weeklyDescription':
-    'Receive detailed weekly forecasts with personal recommendations.',
+    'Get detailed weekly insights with personal recommendations.',
   'horoscope.premium.weeklyFeature1':
-    'Detailed daily forecasts for each weekday',
-  'horoscope.premium.weeklyFeature2': 'Optimal days for important decisions',
+    'Detailed insights for each day of the week',
+  'horoscope.premium.weeklyFeature2': 'Favorable days for important decisions',
   'horoscope.premium.weeklyFeature3':
     'Personalized energy tips based on your profile',
   'horoscope.chinese.title': 'Chinese Horoscope',
@@ -5543,13 +5543,13 @@ export const en = {
   'horoscope.lifeAreas.health': 'Health',
   'horoscope.selectSign': 'Select Zodiac Sign',
   'horoscope.westernSigns.subtitle':
-    'Click on your sign for detailed information',
+    'Click your sign for detailed information',
   'horoscope.chineseSigns.subtitle': 'Discover your Chinese zodiac animal',
   'horoscope.premium.title': 'Personalized Premium Horoscopes',
   'horoscope.premium.description':
-    'Receive daily tailored horoscopes based on your exact birth date, sun and moon signs.',
+    'Get tailored horoscopes every day, based on your exact birth date and your sun and moon signs.',
   'horoscope.premium.cta': 'Discover Premium',
-  'horoscope.premium.feature1': 'Daily Morning Impulse',
+  'horoscope.premium.feature1': 'Daily Morning Insight',
   'horoscope.premium.feature2': 'Personal Daily Horoscope',
   'horoscope.premium.feature3': 'Weekly Energy Preview',
   'horoscope.backToOverview': 'Back to overview',
@@ -5562,7 +5562,7 @@ export const en = {
   'zodiac.premium.description':
     'Get detailed personality analyses, compatibility reports and personalized horoscopes.',
   'zodiac.premium.feature1': 'In-depth personality analysis',
-  'zodiac.premium.feature2': 'Detailed partnership analyses',
+  'zodiac.premium.feature2': 'Detailed relationship analyses',
   'zodiac.premium.feature3': 'Moon sign integration',
   'zodiac.otherSigns': 'Other zodiac signs',
 
@@ -5570,7 +5570,7 @@ export const en = {
   'zodiac.overview.meta.title':
     'All 12 Zodiac Signs: Profiles & Traits | 4mytarot.com',
   'zodiac.overview.meta.description':
-    'Discover all 12 zodiac signs with their traits, elements, and personality profiles. Find your star sign and learn more about yourself.',
+    'Discover all 12 zodiac signs with their traits, elements, and personality profiles. Find your zodiac sign and learn more about yourself.',
   'zodiac.overview.badge': '12 Zodiac Signs',
   'zodiac.overview.title': 'The 12 Zodiac Signs',
   'zodiac.overview.subtitle':
@@ -5578,7 +5578,7 @@ export const en = {
   'zodiac.overview.learnMore': 'Learn more',
   'zodiac.overview.info.title': 'About the Zodiac Signs',
   'zodiac.overview.info.description':
-    'The 12 zodiac signs are based on the position of the sun at the time of your birth. Each sign belongs to one of four elements (Fire, Earth, Air, Water) and possesses a characteristic quality (cardinal, fixed, mutable). Click on a sign to learn more about its unique traits, compatibilities, and horoscopes.',
+    'The 12 zodiac signs are based on the position of the sun at the time of your birth. Each sign belongs to one of four elements (Fire, Earth, Air, Water) and has a characteristic quality (cardinal, fixed or mutable). Click a sign to learn more about its unique traits, compatibilities, and horoscopes.',
 
   // Zodiac Comparison Page
   'zodiacComparison.meta.title': 'Zodiac Compatibility: Which Signs Match? | 4mytarot',
@@ -5587,7 +5587,7 @@ export const en = {
   'zodiacComparison.subtitle':
     'Discover the dynamics between two zodiac signs and find out how well they match.',
   'zodiacComparison.meta.description':
-    'Compare two zodiac signs and analyze their compatibility in love, communication, trust and values.',
+    'Compare any two zodiac signs and explore how compatible they are in love, communication, trust and shared values. A free zodiac compatibility check.',
   'zodiacComparison.selectSign': 'Select zodiac sign',
   'zodiacComparison.firstSign': 'First sign',
   'zodiacComparison.secondSign': 'Second sign',
@@ -5610,7 +5610,7 @@ export const en = {
   'zodiacQuiz.subtitle':
     'Find out how well you match based on your birth dates.',
   'zodiacQuiz.intro':
-    'Enter the birth dates of you and your partner to discover your cosmic connection.',
+    "Enter your birth date and your partner's to discover your cosmic connection.",
   'zodiacQuiz.startButton': 'Start Quiz',
   'zodiacQuiz.person1.title': 'Person 1',
   'zodiacQuiz.person2.title': 'Person 2',
@@ -5627,7 +5627,7 @@ export const en = {
   'zodiacQuiz.moonSigns': 'Moon Signs',
   'zodiacQuiz.moonApproximate': 'Approximate (without birth time)',
   'zodiacQuiz.moonBoundaryWarning':
-    'Moon sign near sign boundary – birth time recommended for precision',
+    'The moon is near a sign boundary – add a birth time for a precise result',
 
   // Zodiac Tabs
   'zodiac.tabs.personality': 'Personality',
@@ -5657,7 +5657,7 @@ export const en = {
   'zodiac.compatibility.premium.feature2':
     'Personalized relationship tips for every combination',
   'zodiac.compatibility.premium.feature3':
-    'Complete analysis of all 11 zodiac signs',
+    'Complete analysis with all 11 other zodiac signs',
   'zodiac.compatibility.score.love': 'Love & Romance',
   'zodiac.compatibility.score.communication': 'Communication',
   'zodiac.compatibility.score.trust': 'Trust & Loyalty',
@@ -5690,7 +5690,7 @@ export const en = {
   'zodiac.compatibility.tips.virgo_capricorn':
     'Perfection meets ambition. Use your shared work ethic for great projects.',
   'zodiac.compatibility.tips.libra_aquarius':
-    'Fairness and innovation united. Engage together in social causes.',
+    'Fairness and innovation united. Get involved in social causes together.',
   'zodiac.compatibility.tips.scorpio_pisces':
     'Mystical depth connects you. Share your spiritual experiences and dreams.',
 
@@ -5713,7 +5713,7 @@ export const en = {
   'zodiac.profile.aries.strengths':
     'Courageous, determined, confident, enthusiastic, honest, optimistic, independent',
   'zodiac.profile.aries.challenges':
-    'Impatient, impulsive, sometimes selfish, can lose temper quickly, prone to competitiveness',
+    'Impatient, impulsive, sometimes selfish, quick-tempered, overly competitive',
   'zodiac.profile.aries.love':
     'In relationships, Aries are passionate and loyal. They need a partner who respects their independence and shares their adventurous spirit. Boredom is poison for Aries relationships – they constantly need new challenges and surprises. They show love through actions and expect the same from their partner.',
   'zodiac.profile.aries.career':
@@ -5724,13 +5724,13 @@ export const en = {
   // Taurus Profile
   'zodiac.profile.taurus.summary': 'The steadfast connoisseur of the zodiac',
   'zodiac.profile.taurus.personality':
-    'Taurus are the rocks in the stormy sea of the zodiac. Their consistency and reliability make them valuable friends and partners. They have a keen sense for aesthetics and quality – only the best is good enough. Their patience is legendary, but when they do get angry, caution is advised. Taurus enjoy the finer things in life with all their senses.',
+    'Taurus are the rocks in the stormy sea of the zodiac. Their consistency and reliability make them valuable friends and partners. They have a keen sense for aesthetics and quality – only the best is good enough. Their patience is legendary, but when they do get angry, watch out. Taurus enjoy the finer things in life with all their senses.',
   'zodiac.profile.taurus.strengths':
     'Reliable, patient, practical, devoted, responsible, loyal, sensual',
   'zodiac.profile.taurus.challenges':
     'Stubborn, possessive, uncompromising, materialistic, resistant to change',
   'zodiac.profile.taurus.love':
-    "Taurus seek stability and security in relationships. They are faithful partners who invest heavily in their relationships. Romance for them means cozy evenings, good food, and physical closeness. Once in love, they don't give up easily, which is both their greatest strength and potential weakness.",
+    "Taurus seek stability and security in relationships. They are faithful partners who invest heavily in their relationships. Romance for them means cozy evenings, good food, and physical closeness. Once in love, they don't give up easily, which is both their greatest strength and a potential weakness.",
   'zodiac.profile.taurus.career':
     'Taurus thrive in professions requiring consistency and practical skills. Finance, real estate, art, and culinary arts are ideal fields. They are persistent workers who see projects through to completion. They take leadership positions when necessary but often prefer the reliable role behind the scenes.',
   'zodiac.profile.taurus.compatibility':
@@ -5760,22 +5760,22 @@ export const en = {
   'zodiac.profile.cancer.challenges':
     'Moody, overly sensitive, sometimes clingy, resentful, prone to self-pity',
   'zodiac.profile.cancer.love':
-    'Cancers seek deep emotional bonds. They are devoted partners who do everything for their loved ones. Security and comfort are more important to them than adventure. They need much emotional validation and can react hurt when feeling neglected.',
+    'Cancers seek deep emotional bonds. They are devoted partners who do everything for their loved ones. Security and comfort are more important to them than adventure. They need plenty of emotional reassurance and can feel hurt when neglected.',
   'zodiac.profile.cancer.career':
     'Cancers thrive in caring professions: nursing, education, hospitality, or real estate. They are excellent team players who create harmonious work environments. As leaders, they are supportive and parental, though sometimes emotional.',
   'zodiac.profile.cancer.compatibility':
-    'Cancers find deep understanding in water signs (Scorpio, Pisces). Earth signs (Taurus, Virgo) offer desired stability. Fire signs can be overwhelming, air signs too distant.',
+    'Cancers find deep understanding in water signs (Scorpio, Pisces). Earth signs (Taurus, Virgo) offer the stability they crave. Fire signs can be overwhelming, air signs too distant.',
 
   // Leo Profile
   'zodiac.profile.leo.summary': 'The radiant ruler of the zodiac',
   'zodiac.profile.leo.personality':
     'Leos are the sun kings of the zodiac – charismatic, generous, and full of joie de vivre. They love being the center of attention and radiate natural authority. Their generosity is legendary; they love to share and celebrate life. Behind the confident exterior lies a heart that needs recognition and admiration.',
   'zodiac.profile.leo.strengths':
-    'Charismatic, generous, creative, leadership, loyal, optimistic, warm',
+    'Charismatic, generous, creative, natural leader, loyal, optimistic, warm',
   'zodiac.profile.leo.challenges':
-    'Vain, dominant, dramatic, needs much attention, can appear arrogant',
+    'Vain, domineering, dramatic, attention-seeking, can appear arrogant',
   'zodiac.profile.leo.love':
-    'Leos love being in love. They are romantic, generous, and passionate. A partner should admire them but also be strong enough to stand up to them. Leos give much and expect the same in return – they cannot tolerate neglect.',
+    'Leos love being in love. They are romantic, generous, and passionate. A partner should admire them but also be strong enough to stand up to them. Leos give a lot and expect the same in return – they cannot tolerate neglect.',
   'zodiac.profile.leo.career':
     'Leos are born leaders and entertainers. Stage, management, politics, or creative professions are ideal. They inspire teams and bring major projects to success. Positions without recognition or advancement opportunities frustrate them quickly.',
   'zodiac.profile.leo.compatibility':
@@ -5788,11 +5788,11 @@ export const en = {
   'zodiac.profile.virgo.strengths':
     'Analytical, diligent, practical, reliable, modest, helpful, organized',
   'zodiac.profile.virgo.challenges':
-    'Overcritical, worried, perfectionist, sometimes pessimistic, can seem uptight',
+    'Overcritical, prone to worry, perfectionist, sometimes pessimistic, can seem uptight',
   'zodiac.profile.virgo.love':
     'Virgos show love through actions, not grand words. They are attentive partners who remember small details. Criticism can be an issue – both giving and receiving. They need someone who appreciates their dedication.',
   'zodiac.profile.virgo.career':
-    'Virgos shine in professions requiring precision: medicine, research, accounting, or craftsmanship. They are perfect deputies and indispensable team members. They take leadership roles when no one else can do the job properly.',
+    'Virgos shine in professions requiring precision: medicine, research, accounting, or craftsmanship. They make perfect seconds-in-command and indispensable team members. They take leadership roles when no one else can do the job properly.',
   'zodiac.profile.virgo.compatibility':
     'Virgos get along with earth signs (Taurus, Capricorn) and water signs (Cancer, Scorpio). Fire signs can be too chaotic, air signs too inconsistent.',
 
@@ -5838,9 +5838,9 @@ export const en = {
   'zodiac.profile.sagittarius.love':
     'Sagittarians need partners who respect their freedom and share their adventurous spirit. Routine and jealousy are poison for the relationship. They are generous lovers who want to celebrate life. Deep bonds form through shared adventures and philosophical conversations.',
   'zodiac.profile.sagittarius.career':
-    'Sagittarians excel in professions involving travel, teaching, or publishing. Tourism, publishing, sports, or philosophy are ideal fields. They inspire as visionary leaders but have little patience for details and bureaucracy.',
+    'Sagittarians excel in professions involving travel, teaching, or publishing. Tourism, media, sports, or philosophy are ideal fields. They inspire as visionary leaders but have little patience for details and bureaucracy.',
   'zodiac.profile.sagittarius.compatibility':
-    'Sagittarians harmonize with fire signs (Aries, Leo) and air signs (Libra, Aquarius). Water signs can be too binding, earth signs too restrictive.',
+    'Sagittarians harmonize with fire signs (Aries, Leo) and air signs (Libra, Aquarius). Water signs can be too clingy, earth signs too restrictive.',
 
   // Capricorn Profile
   'zodiac.profile.capricorn.summary': 'The ambitious strategist of the zodiac',
@@ -5849,7 +5849,7 @@ export const en = {
   'zodiac.profile.capricorn.strengths':
     'Disciplined, responsible, reliable, persistent, practical, ambitious, wise',
   'zodiac.profile.capricorn.challenges':
-    'Pessimistic, stubborn, status-conscious, can seem cold, overly strict with self and others',
+    'Pessimistic, stubborn, status-conscious, can seem cold, overly strict with themselves and others',
   'zodiac.profile.capricorn.love':
     'Capricorns take relationships seriously – they seek long-term partnerships, not fleeting affairs. They show love through reliability and practical support. A partner should understand their ambitions and be patient with their emotional reserve.',
   'zodiac.profile.capricorn.career':
@@ -5892,10 +5892,10 @@ export const en = {
   'chineseZodiac.meta.description': 'Everything about the Chinese zodiac sign',
   'chineseZodiac.premium.title': 'Premium Animal Sign Profile',
   'chineseZodiac.premium.description':
-    'Get detailed personality analyses, yearly previews and compatibility reports.',
+    'Get detailed personality analyses, yearly outlooks and compatibility reports.',
   'chineseZodiac.premium.feature1':
     'Detailed yearly horoscope for your animal sign',
-  'chineseZodiac.premium.feature2': 'Monthly energy previews',
+  'chineseZodiac.premium.feature2': 'Monthly energy outlooks',
   'chineseZodiac.premium.feature3': 'Personal compatibility analyses',
   'chineseZodiac.backToOverview': 'Back to overview',
   'chineseZodiac.otherSigns': 'Other animal signs',
@@ -5912,7 +5912,7 @@ export const en = {
   'chineseZodiac.calculator.calculate': 'Calculate',
   'chineseZodiac.years.title': 'Years of the',
   'chineseZodiac.personality.title': 'Personality',
-  'chineseZodiac.lucky.title': 'Lucky Charms',
+  'chineseZodiac.lucky.title': 'Lucky Symbols',
   'chineseZodiac.lucky.numbers': 'Lucky Numbers',
   'chineseZodiac.lucky.colors': 'Lucky Colors',
   'chineseZodiac.compatibility.title': 'Compatibility',
@@ -5931,20 +5931,20 @@ export const en = {
     'You belong to the same trine group – natural harmony!',
   'chineseZodiac.compatibility.premium.title': 'Premium Compatibility Analysis',
   'chineseZodiac.compatibility.premium.description':
-    'Discover detailed scores for all 11 zodiac animals based on traditional Chinese astrology.',
+    'Discover detailed scores for all 11 other zodiac animals, based on traditional Chinese astrology.',
   'chineseZodiac.compatibility.premium.unlock': 'Unlock Detailed Analysis',
   'chineseZodiac.compatibility.premium.feature1':
     'Scores for love, friendship & business',
   'chineseZodiac.compatibility.premium.feature2':
     'Trine group compatibility explained',
-  'chineseZodiac.compatibility.premium.feature3': 'All 11 partner analyses',
+  'chineseZodiac.compatibility.premium.feature3': 'Analyses for all 11 partner signs',
 
   // Chinese Zodiac Comparison Page
   'chineseComparison.title': 'Compare Chinese Zodiac Signs',
   'chineseComparison.subtitle':
     'Discover compatibility based on traditional Chinese astrology.',
   'chineseComparison.meta.description':
-    'Compare two Chinese zodiac signs and discover compatibility based on traditional astrology.',
+    'Compare two Chinese zodiac signs and explore their compatibility in love, friendship and business, based on traditional Chinese astrology.',
   'chineseComparison.selectSign': 'Select zodiac sign',
   'chineseComparison.firstSign': 'First Animal',
   'chineseComparison.secondSign': 'Second Animal',
@@ -5968,7 +5968,7 @@ export const en = {
   'chineseQuiz.subtitle':
     'Find out how well you match according to the Chinese horoscope.',
   'chineseQuiz.intro':
-    'Enter the birth years of you and your partner to discover your cosmic connection.',
+    "Enter your birth year and your partner's to discover your cosmic connection.",
   'chineseQuiz.startButton': 'Start Quiz',
   'chineseQuiz.person1.title': 'Person 1',
   'chineseQuiz.person2.title': 'Person 2',
@@ -6027,17 +6027,17 @@ export const en = {
 
   // Chinese Zodiac Personality Profiles
   'chineseZodiac.profile.rat.personality':
-    'Rats are quick-witted, resourceful, and versatile. They are optimistic, energetic, and naturally likeable. With their sharp minds and adaptability, they handle any situation with ease. They are sociable with many friends, though can be thrifty to the point of stinginess.',
+    'Rats are quick-witted, resourceful, and versatile. They are optimistic, energetic, and naturally likeable. With their sharp minds and adaptability, they handle any situation with ease. They are sociable with many friends, though they can be thrifty to the point of stinginess.',
   'chineseZodiac.profile.ox.personality':
     'Oxen are diligent, reliable, and methodical. They are characterized by strength, honesty, and consistency. With their patient nature, they achieve goals through hard work. They are modest, rarely seeking praise, and can sometimes be stubborn.',
   'chineseZodiac.profile.tiger.personality':
-    'Tigers are brave, confident, and competitive. They love challenges and adventures. With natural authority and charisma, they inspire others. They are generous and protective, but can be impatient and risk-taking.',
+    'Tigers are brave, confident, and competitive. They love challenges and adventures. With natural authority and charisma, they inspire others. They are generous and protective, but can be impatient and reckless.',
   'chineseZodiac.profile.rabbit.personality':
-    'Rabbits are gentle, elegant, and compassionate. They have a fine sense for beauty and harmony. With their diplomatic nature, they skillfully avoid conflicts. They are cautious and thoughtful, sometimes a bit reserved in company.',
+    'Rabbits are gentle, elegant, and compassionate. They have a fine sense of beauty and harmony. With their diplomatic nature, they skillfully avoid conflicts. They are cautious and thoughtful, sometimes a bit reserved in company.',
   'chineseZodiac.profile.dragon.personality':
-    'Dragons are energetic, charismatic, and blessed with good fortune. They strive for success and perfection in everything they do. With natural leadership, they attract people to them. They are confident and bold, sometimes a bit domineering.',
+    'Dragons are energetic, charismatic, and blessed with good fortune. They strive for success and perfection in everything they do. As natural leaders, they draw people to them. They are confident and bold, sometimes a bit domineering.',
   'chineseZodiac.profile.snake.personality':
-    'Snakes are wise, intuitive, and mysterious. They have analytical minds and deep perception. With their elegance and charm, they fascinate others. They are deliberate and thoughtful, but can be jealous.',
+    'Snakes are wise, intuitive, and mysterious. They have analytical minds and keen perception. With their elegance and charm, they fascinate others. They are deliberate and thoughtful, but can be jealous.',
   'chineseZodiac.profile.horse.personality':
     'Horses are energetic, independent, and adventurous. They love freedom and movement in all areas of life. With their warmth and humor, they easily make friends. They can be impatient and cannot stand routine.',
   'chineseZodiac.profile.goat.personality':
@@ -6045,9 +6045,9 @@ export const en = {
   'chineseZodiac.profile.monkey.personality':
     'Monkeys are clever, curious, and inventive. They have sharp minds and solve problems playfully. With their humor and versatility, they entertain everyone. They can be superficial and easily bored.',
   'chineseZodiac.profile.rooster.personality':
-    'Roosters are honest, confident, and hardworking. They value punctuality and organization. With their directness and sincerity, others know where they stand. They can be vain and critical of others.',
+    'Roosters are honest, confident, and hardworking. They value punctuality and organization. Thanks to their directness and sincerity, others always know where they stand with them. They can be vain and critical of others.',
   'chineseZodiac.profile.dog.personality':
-    'Dogs are loyal, honest, and protective. They have a strong sense of justice and stand up for their beliefs. With their loyalty, they are reliable partners and friends. They can sometimes be pessimistic and worried.',
+    'Dogs are loyal, honest, and protective. They have a strong sense of justice and stand up for their beliefs. Their loyalty makes them reliable partners and friends. They can sometimes be pessimistic and anxious.',
   'chineseZodiac.profile.pig.personality':
     'Pigs are generous, compassionate, and tolerant. They enjoy life and love to share with others. With their good nature and sincerity, they win trust. They can sometimes be naive and gullible.',
 
@@ -6066,18 +6066,18 @@ export const en = {
   'moonCompatibility.title': 'Moon Sign Compatibility',
   'moonCompatibility.subtitle': 'Your emotional connection on a soul level',
   'moonCompatibility.needBothMoons':
-    'We need birth times for both partners for moon sign analysis.',
+    "To analyze your moon signs, we need both partners' birth times.",
   'moonCompatibility.birthTimeHint':
-    'Enter birth times above to calculate moon signs.',
+    'Enter the birth times above to calculate the moon signs.',
   'moonCompatibility.overallScore': 'Emotional Compatibility',
   'moonCompatibility.detailedScores': 'Detailed Moon Sign Analysis',
   'moonCompatibility.score.emotional': 'Emotional Resonance',
   'moonCompatibility.score.intuition': 'Intuitive Connection',
   'moonCompatibility.score.comfort': 'Comfort & Trust',
   'moonCompatibility.approximateWarning':
-    'Without exact birth time, moon signs can only be estimated. Analysis may be inaccurate.',
+    'Without an exact birth time, moon signs can only be estimated, so the analysis may be less accurate.',
   'moonCompatibility.boundaryWarning':
-    'One or both moon signs are near a sign boundary. Actual moon signs may differ.',
+    'One or both moon signs are close to a sign boundary. The actual moon signs may differ.',
   'moonCompatibility.dynamics.harmonious': 'Harmonious Soul Connection',
   'moonCompatibility.dynamics.creativeTension': 'Creative Emotional Tension',
   'moonCompatibility.dynamics.challenging': 'Challenging Emotional Dynamics',
@@ -6099,14 +6099,14 @@ export const en = {
   'moonCompatibility.elementInfluence.water': 'Deep, intuitive emotions',
   'moonCompatibility.premium.unlock': 'Premium Moon Sign Analysis',
   'moonCompatibility.premium.feature1': 'Detailed emotional scores',
-  'moonCompatibility.premium.feature2': 'Element-based feeling analysis',
+  'moonCompatibility.premium.feature2': 'Element-based emotional analysis',
   'moonCompatibility.premium.feature3': 'Personal relationship tips',
 
   // Combined East-West Compatibility
   'combinedCompatibility.meta.title':
-    'East-West Compatibility Analysis | Western & Chinese Astrology',
+    'East-West Compatibility: Western & Chinese Astrology',
   'combinedCompatibility.meta.description':
-    'United compatibility analysis: Western sun and moon signs combined with Chinese astrology for a holistic partnership analysis.',
+    'Check your compatibility: Western sun and moon signs combined with Chinese astrology for a holistic look at your relationship.',
   'combinedCompatibility.pageTitle': 'East-West Compatibility Analysis',
   'combinedCompatibility.pageDescription':
     'Discover the deep connection between you and your partner through the synthesis of Western and Chinese astrology. A holistic analysis of your cosmic compatibility.',
@@ -6125,7 +6125,7 @@ export const en = {
   'combinedCompatibility.birthDateLabel': 'Birth Date',
   'combinedCompatibility.birthTimeLabel': 'Birth Time',
   'combinedCompatibility.birthTimeHint':
-    'With birth time, moon sign calculation is more accurate.',
+    'Adding a birth time makes the moon sign calculation more accurate.',
   'combinedCompatibility.calculate': 'Calculate Compatibility',
   'combinedCompatibility.overallScore': 'Overall Compatibility',
   'combinedCompatibility.tab.combined': 'Overview',
@@ -6135,7 +6135,7 @@ export const en = {
   'combinedCompatibility.moonSigns': 'Moon Sign Harmony',
   'combinedCompatibility.chineseZodiac': 'Chinese Zodiac',
   'combinedCompatibility.moonApproximate':
-    'Without exact birth time, moon sign is only estimated.',
+    'Without an exact birth time, the moon sign is only an estimate.',
   'combinedCompatibility.trineBonus': 'Trine Harmony Bonus',
   'combinedCompatibility.premiumInsights': 'Premium Synthesis',
   'combinedCompatibility.synthesis':
@@ -6147,11 +6147,11 @@ export const en = {
   'combinedCompatibility.strength.creative_tension':
     'Creative inspiration and growth through differences',
   'combinedCompatibility.strength.challenging':
-    'Deep understanding through mastered challenges',
+    "Deep understanding through challenges you've overcome",
   'combinedCompatibility.strength.transformative':
     'Transformative power for mutual growth',
   'combinedCompatibility.challenge.soulmates':
-    'The intensity of connection can be overwhelming',
+    'The intensity of the connection can be overwhelming',
   'combinedCompatibility.challenge.harmonious': 'Avoid routine and complacency',
   'combinedCompatibility.challenge.neutral':
     'Actively work on deepening the connection',
@@ -6167,10 +6167,10 @@ export const en = {
     'Sun signs reveal your core personalities, while moon signs show emotional compatibility.',
   'combinedCompatibility.info.moon.title': 'Moon Sign Harmony',
   'combinedCompatibility.info.moon.description':
-    'The moon position at birth shows how you emotionally respond to each other and feel secure.',
+    'The position of the moon at your birth shows how you respond to each other emotionally and what makes you feel secure.',
   'combinedCompatibility.info.chinese.title': 'Chinese Astrology',
   'combinedCompatibility.info.chinese.description':
-    'Birth year determines your Chinese sign, revealing deep character traits and life rhythms.',
+    'Your birth year determines your Chinese sign, which reveals deep character traits and life rhythms.',
   'combinedCompatibility.exploreMore': 'Explore Individual Analyses',
   'combinedCompatibility.westernComparison': 'Western Comparison',
   'combinedCompatibility.chineseComparison': 'Chinese Comparison',
@@ -6186,7 +6186,7 @@ export const en = {
   'common.optional': 'optional',
 
   // FreeFlow Zodiac Impulse (12 variants per sign)
-  'freeFlow.reveal.zodiacImpulse.title': 'Your Zodiac Impulse',
+  'freeFlow.reveal.zodiacImpulse.title': 'Your Zodiac Insight',
   'freeFlow.reveal.zodiacImpulse.aries': [
     'As an Aries, this card especially brings out your pioneering spirit. Trust your impulses and take the first step.',
     'Aries, this card speaks to your intuitive leadership. What your first instinct says deserves attention.',
@@ -6199,7 +6199,7 @@ export const en = {
     'Even Aries need self-care. This card reminds you: strength grows from rest.',
     'A visionary card for your forward-looking spirit, Aries. Your dreams are within reach.',
     'This card honors your gathered wisdom, Aries. Experience makes you unstoppable.',
-    'Aries, this card speaks of balance. Action and reflection in harmonious dance.',
+    'Aries, this card speaks of balance: action and reflection in a harmonious dance.',
   ],
   'freeFlow.reveal.zodiacImpulse.taurus': [
     'Taurus, this card speaks to your steadfastness. Take your time to let the message sink in – quality over speed.',
@@ -6213,7 +6213,7 @@ export const en = {
     'Taurus, treat yourself well. This card invites self-nurturing.',
     'Long-term visions are your Taurus gift. This card shows: patience pays off.',
     'A card of wisdom for you, Taurus. Your wealth of experience is valuable.',
-    'Taurus, balance between enjoyment and discipline. This card shows the golden middle path.',
+    'Taurus, find the balance between pleasure and discipline. This card shows the golden mean.',
   ],
   'freeFlow.reveal.zodiacImpulse.gemini': [
     'Gemini, this card opens multiple perspectives for you. Use your curiosity to explore all facets.',
@@ -6221,100 +6221,100 @@ export const en = {
     'Change is your element, Gemini. This card shows flexible paths of transformation.',
     'A card of connection for your communicative nature, Gemini. Building bridges is your art.',
     'Gemini, this card energizes your creativity. Let all ideas bubble forth.',
-    'Even for air signs: grounding. This card reminds you of your roots, Gemini.',
+    'Even air signs need grounding. This card reminds you of your roots, Gemini.',
     'Words are your magic, Gemini. This card amplifies their power.',
     'Your curiosity is your compass, Gemini. This card shows where it leads.',
-    'Gemini, mental pause. This card invites silence between thoughts.',
-    'Visionary thought flashes, Gemini. This card confirms your foresight.',
+    'Gemini, give your mind a break. This card invites silence between your thoughts.',
+    'Visionary flashes of insight, Gemini. This card confirms your foresight.',
     'A card of wisdom for your collecting mind, Gemini. Many things come together.',
-    'Balance between speaking and listening, Gemini. This card shows the equilibrium.',
+    'Find the balance between speaking and listening, Gemini. This card shows you how.',
   ],
   'freeFlow.reveal.zodiacImpulse.cancer': [
     'Cancer, this card touches your emotional depth. Listen to your gut feeling – it knows the way.',
-    'Your Cancer intuition receives this card intensely. Feelings are your guides today.',
-    'Transformation begins in the heart, Cancer. This card shows the path of emotional transformation.',
+    'Your Cancer intuition picks up this card strongly. Your feelings are your guides today.',
+    'Transformation begins in the heart, Cancer. This card shows the path of emotional change.',
     'A card of deep connection for you, Cancer. Your care touches souls.',
     'Cancer, this card nourishes your creative soul. Create from the heart.',
     'Your safe harbor, Cancer. This card reminds you of the power of home.',
-    'Heartfelt communication, Cancer. This card strengthens heart to heart.',
-    'Your deep care, Cancer, is a gift. This card reminds: you may receive too.',
+    'Heartfelt communication, Cancer. This card encourages heart-to-heart talks.',
+    "Your deep care, Cancer, is a gift. This card reminds you that you're allowed to receive, too.",
     'Cancer, water energy heals. This card invites emotional regeneration.',
     'Dreamlike visions, Cancer. This card confirms the wisdom of your inner images.',
     'A card of wisdom for your deep knowing, Cancer. Experience makes you a lighthouse.',
-    'Cancer, balance between giving and receiving. This card shows the nourishing center.',
+    'Cancer, find the balance between giving and receiving. This card shows the nourishing middle ground.',
   ],
   'freeFlow.reveal.zodiacImpulse.leo': [
     'Leo, this card strengthens your natural radiance. Show yourself boldly and authentically.',
-    'Your Leo intuition shines today. This card confirms your golden knowledge.',
+    'Your Leo intuition shines today. This card confirms what you already know deep down.',
     'Transformation through radiance, Leo. This card shows how you become even brighter through change.',
     'A card of heart connection, Leo. Your warmth inspires and opens doors.',
     'Leo, this card calls your creative expression. The stage is yours.',
-    'Even kings rest, Leo. This card reminds of dignified self-care.',
+    'Even kings rest, Leo. This card reminds you of dignified self-care.',
     'Your words carry power, Leo. This card encourages inspiring communication.',
     'Lion-hearted passion. This card shows the path to what ignites you.',
     'Royal self-care, Leo. This card says: you deserve recognition.',
     'Radiant visions, Leo. This card confirms your grand dreams.',
     'A card of heart wisdom, Leo. Your experience warms others.',
-    'Leo, balance between pride and humility. This card shows true greatness.',
+    'Leo, find the balance between pride and humility. This card shows true greatness.',
   ],
   'freeFlow.reveal.zodiacImpulse.virgo': [
     "Virgo, this card sharpens your analytical view. Pay attention to details, but don't lose sight of the bigger picture.",
-    'Precise intuition, Virgo. This card shows the small signs with great meaning.',
+    'Precise intuition, Virgo. This card points to small signs with great meaning.',
     'Transformation through refinement, Virgo. This card shows: small adjustments, big impact.',
-    'A card of serving love, Virgo. Your practical care touches deeply.',
-    'Virgo, precise creativity. This card calls your masterful creation.',
+    'A card of love expressed through service, Virgo. Your practical care touches people deeply.',
+    'Virgo, precise creativity. This card calls on your gift for masterful work.',
     'Solid foundation, Virgo. This card honors your thoroughness.',
     'Clear communication is your gift, Virgo. This card strengthens your voice.',
     'Quiet devotion, Virgo. This card shows the deep passion in your care.',
     'Perfection is a process, Virgo. This card allows you to be gentler with yourself.',
     'Constructive foresight, Virgo. This card confirms your potential for improvement.',
-    'A card of discerning wisdom, Virgo. Your view recognizes what counts.',
-    'Virgo, balance between analysis and trust. This card shows the helpful middle.',
+    'A card of discerning wisdom, Virgo. You see what really counts.',
+    'Virgo, find the balance between analysis and trust. This card shows the helpful middle ground.',
   ],
   'freeFlow.reveal.zodiacImpulse.libra': [
     'Libra, this card speaks to your sense of harmony. Seek the balance between head and heart.',
-    'Fine Libra intuition. This card shows where balance lies.',
-    'Transformation through harmonization, Libra. This card shows how you reconcile opposites.',
+    'Fine-tuned Libra intuition. This card shows where balance lies.',
+    'Transformation through harmony, Libra. This card shows how you reconcile opposites.',
     'A card of beautiful connection, Libra. Your peacemaking skill is needed.',
-    'Libra, harmonious creativity. This card calls your sense of beauty.',
-    'Inner balance as anchor, Libra. This card strengthens your equilibrium.',
+    'Libra, harmonious creativity. This card calls on your sense of beauty.',
+    'Inner balance as your anchor, Libra. This card strengthens your equilibrium.',
     'Diplomatic words, Libra. This card amplifies your bridge-building power.',
-    'Just passion, Libra. This card shows the path to fair action.',
-    'Libras need solitude too. This card reminds: honoring yourself is important.',
-    'Peace vision, Libra. This card confirms your harmonious foresight.',
+    'A passion for fairness, Libra. This card shows the path to just action.',
+    'Libras need solitude too. This card reminds you that honoring yourself matters.',
+    'A vision of peace, Libra. This card confirms your harmonious foresight.',
     'A card of weighing wisdom, Libra. Your experience sees all sides.',
-    'Libra, balance between yes and no. This card shows the point of center.',
+    'Libra, find the balance between yes and no. This card shows you your center.',
   ],
   'freeFlow.reveal.zodiacImpulse.scorpio': [
     "Scorpio, this card calls upon your transformative power. Don't fear the depths – that's where your strength lies.",
-    'Deep Scorpio intuition. This card penetrates through all layers to truth.',
-    'Transformation through death and rebirth, Scorpio. This card shows your renewal power.',
+    'Deep Scorpio intuition. This card cuts through every layer to the truth.',
+    'Transformation through death and rebirth, Scorpio. This card shows your power of renewal.',
     'A card of intense connection, Scorpio. Your love knows no half measures.',
-    'Scorpio, powerful creativity. This card calls your deep expression.',
+    'Scorpio, powerful creativity. This card calls on your deepest expression.',
     'Regeneration as foundation, Scorpio. This card honors your resilience.',
     'Healing truth, Scorpio. This card strengthens your power of honest words.',
     'Ocean-deep passion, Scorpio. This card leads to your true goals.',
     'Quiet regeneration, Scorpio. This card invites rest between transformations.',
-    'Deep-reaching visions, Scorpio. This card confirms your renewal power.',
-    'A card of transformative wisdom, Scorpio. Your lived depths are gold.',
-    'Scorpio, balance between control and surrender. This card shows deep harmony.',
+    'Far-reaching visions, Scorpio. This card confirms your power to renew yourself.',
+    'A card of transformative wisdom, Scorpio. The depths you have lived through are pure gold.',
+    'Scorpio, find the balance between control and surrender. This card shows deep harmony.',
   ],
   'freeFlow.reveal.zodiacImpulse.sagittarius': [
     'Sagittarius, this card points to new horizons. Follow your adventurous spirit without losing your grounding.',
     'Arrow-true Sagittarius intuition. This card hits the mark of your truth.',
     'Transformation through expansion, Sagittarius. This card shows how growth liberates.',
-    'A card of inspiring spark, Sagittarius. Your enthusiasm is contagious.',
+    'A card of inspiring sparks, Sagittarius. Your enthusiasm is contagious.',
     'Sagittarius, boundless creativity. This card expands your horizons.',
-    'Roots for the far traveler, Sagittarius. This card reminds of your starting point.',
+    'Roots for the far traveler, Sagittarius. This card reminds you of your starting point.',
     'Convincing truth, Sagittarius. This card strengthens your authentic voice.',
-    'Enthusiasm fire, Sagittarius. This card shows which flame burns brightest.',
+    'The fire of enthusiasm, Sagittarius. This card shows which flame burns brightest.',
     'Philosophical pause, Sagittarius. This card invites reflection between adventures.',
-    'Great leaping power, Sagittarius. This card confirms your ability for the new.',
-    'A card of journey wisdom, Sagittarius. Many paths form rich philosophy.',
-    'Sagittarius, balance between freedom and commitment. This card shows the right arc.',
+    'Great leaping power, Sagittarius. This card confirms your talent for the new.',
+    'A card of wisdom gained on the road, Sagittarius. Many paths make for a rich philosophy.',
+    'Sagittarius, find the balance between freedom and commitment. This card shows the right arc.',
   ],
   'freeFlow.reveal.zodiacImpulse.capricorn': [
-    'Capricorn, this card honors your determination. Step by step leads you to your goal.',
+    'Capricorn, this card honors your determination. Step by step, you will reach your goal.',
     'Clear Capricorn intuition. This card shows what truly matters.',
     'Transformation through structure, Capricorn. This card shows how discipline bears fruit.',
     'A card of reliable connection, Capricorn. Your responsibility strengthens relationships.',
@@ -6322,38 +6322,38 @@ export const en = {
     'Rock-solid foundation, Capricorn. This card honors the stability you create.',
     'Authoritative clarity, Capricorn. This card strengthens your natural leadership.',
     'Enduring passion, Capricorn. This card shows long-term fulfillment.',
-    'Mountains take time, Capricorn. This card allows pauses on the path.',
-    'Strategic foresight, Capricorn. This card confirms your planning power.',
-    'A card of experience wisdom, Capricorn. The path upward teaches much.',
-    'Capricorn, balance between ambition and rest. This card shows productive middle.',
+    'Mountains take time, Capricorn. This card allows you to pause along the way.',
+    'Strategic foresight, Capricorn. This card confirms your talent for planning.',
+    'A card of hard-earned wisdom, Capricorn. The climb teaches you a lot.',
+    'Capricorn, find the balance between ambition and rest. This card shows the productive middle ground.',
   ],
   'freeFlow.reveal.zodiacImpulse.aquarius': [
     "Aquarius, this card inspires your visionary thinking. Allow yourself to be different – that's your gift.",
-    'Cosmic Aquarius intuition. This card receives unusual inspirations.',
+    'Cosmic Aquarius intuition. This card opens you to unusual inspiration.',
     'Transformation through revolution, Aquarius. This card shows innovative change.',
-    'A card of idea connection, Aquarius. Your vision creates community.',
-    'Aquarius, future-pointing creativity. Create what will be standard tomorrow.',
+    'A card of connection through ideas, Aquarius. Your vision creates community.',
+    'Aquarius, forward-looking creativity. Create what will be standard tomorrow.',
     'Freedom as foundation, Aquarius. This card honors your mental independence.',
-    'Paradigm-shifting words, Aquarius. This card strengthens your inspiration power.',
-    'Tireless spirit of progress, Aquarius. This card shows new shores.',
-    'Revolutionaries need rest, Aquarius. This card allows recovery.',
-    'Future sight, Aquarius. This card confirms your pathfinder role.',
+    'Paradigm-shifting words, Aquarius. This card strengthens your power to inspire.',
+    'A tireless spirit of progress, Aquarius. This card shows you new shores.',
+    'Revolutionaries need rest too, Aquarius. This card gives you room to recover.',
+    'Foresight, Aquarius. This card confirms your role as a pathfinder.',
     'A card of free thinking, Aquarius. Your unconventional wisdom is gold.',
-    'Aquarius, balance between individuality and community. This card shows synthesis.',
+    'Aquarius, find the balance between individuality and community. This card shows how to unite both.',
   ],
   'freeFlow.reveal.zodiacImpulse.pisces': [
     'Pisces, this card flows with your intuition. Trust the quiet voices of your soul.',
-    'Open gateway of Pisces intuition. This card lets impressions flow freely.',
-    'Transformation through dissolution, Pisces. This card shows how letting go creates new.',
+    'Your Pisces intuition is an open gateway. This card lets impressions flow freely.',
+    'Transformation through dissolution, Pisces. This card shows how letting go makes room for the new.',
     'A card of deep compassion, Pisces. You sense where healing is needed.',
     'Pisces, soul-touching creativity. Create from the depths of your being.',
-    'Infinite anchoring, Pisces. This card honors your spiritual connection.',
+    'Anchored in the infinite, Pisces. This card honors your spiritual connection.',
     'Poetic communication, Pisces. This card paints dreams with words.',
-    'Deep longing as compass, Pisces. This card shows true fulfillment.',
-    'Coming up for air, Pisces. This card reminds of grounding moments.',
-    'Oceanic visions, Pisces. This card confirms unconscious wisdom.',
+    'Deep longing as your compass, Pisces. This card shows true fulfillment.',
+    'Coming up for air, Pisces. This card reminds you to seek grounding moments.',
+    'Oceanic visions, Pisces. This card confirms the wisdom of your unconscious.',
     'A card of universal wisdom, Pisces. Your experiences connect all levels.',
-    'Pisces, balance between dreaming and acting. This card shows the right current.',
+    'Pisces, find the balance between dreaming and acting. This card shows the right current.',
   ],
 
   // Element Synergy messages
@@ -6365,7 +6365,7 @@ export const en = {
   'freeFlow.reveal.elementSynergy.air':
     'Mental air current! This card dances with your intellectual nature. Clarity and new ideas flow through your day.',
   'freeFlow.reveal.elementSynergy.earth':
-    'Grounded earth power! This card anchors itself in your practical nature. Stability and manifestation are your allies today.',
+    'Grounded earth power! This card anchors itself in your practical nature. Stability and manifesting are your allies today.',
 
   // Chinese Zodiac impulse messages (12 variants per sign)
   'freeFlow.reveal.chineseZodiac.title': 'Chinese Zodiac Echo',
@@ -6374,8 +6374,8 @@ export const en = {
     'Your Rat intuition senses special opportunities today. This card amplifies your perception.',
     'With the agility of the Rat, you navigate through this message. Quick decisions are called for today.',
     'The Rat in you recognizes patterns hidden from others. This card speaks to your analytical mind.',
-    'Your Rat charm opens doors today. This card shows where your persuasiveness works.',
-    'The clever Rat knows: the first step is often the most important. This card calls to action.',
+    'Your Rat charm opens doors today. This card shows where your persuasiveness pays off.',
+    'The clever Rat knows that the first step is often the most important. This card calls you to action.',
     'Your adaptable Rat nature finds a way forward even in this card.',
     'The Rat plans ahead – this card gives you strategic hints for today.',
     'With Rat skill, you use resources optimally. This card reveals hidden wealth.',
@@ -6384,18 +6384,18 @@ export const en = {
     'Your Rat instinct for timing is especially sharp today. Act when the moment is ripe.',
   ],
   'freeFlow.reveal.chineseZodiac.ox': [
-    'Ox, this card honors your endurance. Your patient path leads to the goal – steady step by steady step.',
+    'Ox, this card honors your endurance. Your patient path leads to the goal – one steady step at a time.',
     'The strength of the Ox lies in consistency. This card confirms your solid path.',
     'Your Ox reliability is golden today. This card shows where trust grows.',
     'With Ox patience, you master any challenge. This card counsels calm.',
-    'The Ox knows the value of hard work. This card promises harvest for your efforts.',
+    'The Ox knows the value of hard work. This card suggests your efforts will bear fruit.',
     'Your Ox loyalty shines especially bright today. This card speaks of deep bonds.',
     'The earthiness of the Ox nourishes you. This card brings stability.',
     'With Ox strength, you move even heavy loads. This card shows what you can handle.',
     'The Ox does not rush – yet always arrives. This card confirms your pace.',
     'Your Ox honesty opens hearts. This card reveals true connections.',
     'The modest way of the Ox is your strength. This card honors your humility.',
-    'With Ox perseverance, you reach distant goals. This card points the long way.',
+    'With Ox perseverance, you reach distant goals. This card points the way for the long haul.',
   ],
   'freeFlow.reveal.chineseZodiac.tiger': [
     'Tiger, this card awakens your courageous spirit. Your natural boldness opens new paths today.',
@@ -6409,7 +6409,7 @@ export const en = {
     'The Tiger fears no darkness. This card gives you courage for the unknown.',
     'Your Tiger independence is your strength today. This card confirms your own path.',
     'The grace of the Tiger lies in its power. This card unites strength and elegance.',
-    'With Tiger instinct, you sense dangers and chances. This card sharpens your awareness.',
+    'With Tiger instinct, you sense dangers and opportunities. This card sharpens your awareness.',
   ],
   'freeFlow.reveal.chineseZodiac.rabbit': [
     'Rabbit, this card speaks to your sensitivity. Your diplomatic wisdom brings harmony.',
@@ -6419,7 +6419,7 @@ export const en = {
     'The Rabbit finds safety through foresight. This card warns and protects.',
     'Your Rabbit sensitivity feels moods. This card unveils hidden emotions.',
     'The elegance of the Rabbit makes you a diplomat. This card promotes negotiations.',
-    'With Rabbit luck, you encounter this card. Favorable alignments await.',
+    'With Rabbit luck, you draw this card. Favorable conditions are on your side.',
     'The Rabbit chooses wisely – this card helps with decisions.',
     'Your Rabbit creativity blooms today. This card inspires artistic expression.',
     'The calm of the Rabbit is inner strength. This card counsels serenity.',
@@ -6431,10 +6431,10 @@ export const en = {
     'With Dragon visions, you see far ahead. This card shows future paths.',
     'Your Dragon charisma attracts all eyes today. This card strengthens your radiance.',
     'The Dragon fears no heights. This card encourages lofty goals.',
-    'Your Dragon creativity creates anew. This card inspires your creative power.',
+    'Your Dragon creativity brings forth the new. This card inspires your creative power.',
     'The wisdom of the Dragon is ancient. This card connects you with deep insight.',
     'With Dragon fire, you ignite passion. This card shows where flames burn.',
-    'The Dragon brings luck and blessing. This card announces positivity.',
+    'The Dragon brings luck and blessings. This card brings positive energy.',
     'Your Dragon courage knows no bounds. This card calls for legendary deeds.',
     'The majesty of the Dragon ennobles this reading. Great energy is at play.',
     'With Dragon power, you shape your destiny. This card shows your sovereignty.',
@@ -6450,19 +6450,19 @@ export const en = {
     'With Snake focus, you pursue one goal. This card sharpens your concentration.',
     'The Snake knows secrets. This card whispers hidden knowledge to you.',
     'Your Snake elegance moves fluidly. This card shows flexible paths.',
-    'The healing power of the Snake works. This card brings regeneration.',
+    'The healing power of the Snake is at work. This card brings regeneration.',
     'With Snake wisdom, you read this card deeply. Trust your inner voice.',
   ],
   'freeFlow.reveal.chineseZodiac.horse': [
     'Horse, this card fuels your desire for freedom. Your energy and joy for life carry you far today.',
     'The Horse spirit in you gallops free. This card opens wide horizons.',
     'With Horse energy, you master any distance. This card shows endurance.',
-    'Your Horse optimism shines contagiously. This card brings joy of life.',
-    'The Horse loves adventure – this card calls to new shores.',
+    'Your Horse optimism is contagious. This card brings zest for life.',
+    'The Horse loves adventure – this card calls you to new shores.',
     'Your Horse speed carries you forward today. This card shows rapid progress.',
     'The loyalty of the Horse to its herd is strong. This card emphasizes community.',
     'With Horse instinct, you find the way. This card confirms your direction.',
-    'The Horse shies no work – this card promises success through effort.',
+    'The Horse never shies away from work – this card shows success through effort.',
     'Your Horse passion burns bright. This card ignites enthusiasm.',
     'The elegance of the Horse lies in movement. This card encourages action.',
     'With Horse freedom, you run toward your dreams. This card gives you wings.',
@@ -6497,21 +6497,21 @@ export const en = {
   ],
   'freeFlow.reveal.chineseZodiac.rooster': [
     'Rooster, this card sharpens your eye for detail. Your precision and diligence are rewarded today.',
-    'The proud Rooster in you crows loud today. This card strengthens your confidence.',
+    'The proud Rooster in you crows loudly today. This card strengthens your confidence.',
     'With Rooster punctuality, you meet every deadline. This card emphasizes reliability.',
     'Your Rooster perfectionism shines today. This card shows the quality of your work.',
     'The Rooster watches over its flock – this card emphasizes responsibility.',
     'Your Rooster honesty is needed today. This card calls for open words.',
-    'The elegance of the Rooster shows in style. This card emphasizes appearance.',
+    'The elegance of the Rooster shows in its style. This card emphasizes appearance.',
     'With Rooster organization, you master the day. This card brings structure.',
     'The Rooster is early to rise – this card shows initiative and drive.',
-    'Your Rooster sharp eye sees through situations. This card brings clarity.',
+    'The sharp eye of the Rooster sees through situations. This card brings clarity.',
     'The loyalty of the Rooster is unwavering. This card strengthens fidelity.',
     'With Rooster courage, you stand for your beliefs. This card gives you backbone.',
   ],
   'freeFlow.reveal.chineseZodiac.dog': [
     'Dog, this card honors your loyalty. Your faithful heart and sense of justice shine bright today.',
-    'The unwavering loyalty of the Dog shows. This card strengthens relationships.',
+    'The unwavering loyalty of the Dog shows today. This card strengthens relationships.',
     'With Dog loyalty, you stand by your people. This card honors bonds.',
     'Your Dog sense of justice is active today. This card shows where fairness is needed.',
     'The Dog protects its loved ones – this card emphasizes care.',
@@ -6526,16 +6526,16 @@ export const en = {
   'freeFlow.reveal.chineseZodiac.pig': [
     'Pig, this card embraces your generosity. Your open heart and honesty bring blessings.',
     'The warmhearted nature of the Pig shines today. This card brings goodwill.',
-    'With Pig generosity, you gift others. This card shows abundance to share.',
+    'With Pig generosity, you give to others. This card shows abundance to share.',
     'Your Pig optimism is contagious. This card brings good cheer.',
     "The Pig enjoys life's fruits – this card shows pleasure.",
     'Your Pig honesty is disarming. This card calls for open words.',
     'The kindness of the Pig knows no bounds. This card shows big-heartedness.',
-    'With Pig diligence, you harvest success today. This card promises reward.',
+    'With Pig diligence, you reap success today. This card points to reward.',
     'The Pig lives in the moment – this card invites enjoyment.',
     'Your Pig trust opens hearts. This card strengthens relationships.',
     'The sociability of the Pig shows today. This card emphasizes community.',
-    'With Pig luck, good things come your way. This card announces positive turns.',
+    'With Pig luck, good things come your way. This card points to positive turns.',
   ],
 
   // Chinese Zodiac Section (full reading)
@@ -6544,7 +6544,7 @@ export const en = {
     'Eastern wisdom meets Western tarot tradition',
   'chineseZodiacSection.yourSign': 'Your Sign',
   'chineseZodiacSection.element': 'Element',
-  'chineseZodiacSection.impulseLabel': 'Your personal impulse',
+  'chineseZodiacSection.impulseLabel': 'Your personal insight',
   'chineseZodiacSection.elements.fire': 'Fire',
   'chineseZodiacSection.elements.water': 'Water',
   'chineseZodiacSection.elements.wood': 'Wood',
@@ -6555,13 +6555,13 @@ export const en = {
   'chineseZodiacSection.elementSynergy.same':
     'Double power! Your cards amplify your natural element. Use this concentrated energy for clear decisions.',
   'chineseZodiacSection.elementSynergy.supports':
-    'Your element nourishes the card energy. You are able to actively implement the messages.',
+    'Your element nourishes the card energy. You can actively put the messages into practice.',
   'chineseZodiacSection.elementSynergy.supported':
-    'The card energy nourishes your element. Receive this supporting force with openness.',
+    'The card energy nourishes your element. Welcome this supportive force with an open mind.',
   'chineseZodiacSection.elementSynergy.weakens':
     'Your element overwhelms the card energy. Be careful not to force things – let them take their course.',
   'chineseZodiacSection.elementSynergy.weakened':
-    'The card energy challenges you. This tension can lead to important growth impulses.',
+    'The card energy challenges you. This tension can spark important growth.',
 
   // East-West Element Harmony
   'chineseZodiacSection.eastWest.title': 'East-West Element Harmony',
@@ -6574,7 +6574,7 @@ export const en = {
   'chineseZodiacSection.eastWest.messages.productive':
     'Your elements nourish each other in the natural cycle. East and West work together within you to foster growth and progress. This connection supports productive changes.',
   'chineseZodiacSection.eastWest.messages.neutral':
-    'Your Eastern and Western elements exist independently. This neutrality gives you the freedom to flexibly shift between different energy qualities.',
+    'Your Eastern and Western elements exist independently. This neutrality gives you the freedom to shift flexibly between different energy qualities.',
   'chineseZodiacSection.eastWest.messages.conflicting':
     'Your elements create a dynamic tension between East and West. This friction is not a disadvantage – it drives transformation and profound personal development.',
 
@@ -6587,8 +6587,8 @@ export const en = {
     'The Rat always finds a way – this reading shows you unexpected solution paths.',
     'Your Rat charm can open doors today. The cards hint at important encounters.',
     'With the agility of the Rat, you find exactly the answers you seek in this reading.',
-    'The clever Rat plans ahead – this reading gives you strategic hints for coming days.',
-    'Your Rat intuition for resources is sharpened today. These cards show where hidden wealth waits.',
+    'The clever Rat plans ahead – this reading gives you strategic hints for the coming days.',
+    'Your Rat intuition for resources is sharpened today. These cards show where hidden wealth is waiting.',
     'The Rat survives through wisdom – this reading honors your ability to act cleverly rather than forcefully.',
     'With Rat timing, you know when to act. This reading confirms your sense for the right moment.',
     'Your sociable Rat nature finds hints about important connections and networks in this reading.',
@@ -6598,13 +6598,13 @@ export const en = {
     'The Ox in you gives this reading solid ground. Your reliable nature is the key to interpretation.',
     'With Ox strength, you carry the messages of these cards. Your endurance will be rewarded.',
     'Your Ox patience allows you to look deeper. This reading reveals itself layer by layer.',
-    'The methodical way of the Ox reads these cards thoroughly. Overlook no details.',
+    "With the Ox's methodical approach, you read these cards thoroughly. Don't overlook any details.",
     'Your Ox work ethic finds resonance in this reading. Success comes through steady effort.',
     'The earthiness of the Ox grounds this reading. Practical wisdom awaits you.',
     'With Ox reliability, you interpret these cards truthfully. Honesty with yourself is important today.',
     'The Ox does not rush yet reaches its goal – this reading confirms your steady pace.',
     'Your Ox modesty sees true values in these cards. Inner wealth reveals itself.',
-    'The loyalty of the Ox finds echo in this reading. Relationships are in focus.',
+    'The loyalty of the Ox is echoed in this reading. Relationships are in focus.',
     'With Ox strength, you master even difficult messages. You are stronger than you think.',
   ],
   'legung.result.chineseZodiac.tiger': [
@@ -6612,9 +6612,9 @@ export const en = {
     'The Tiger in you roars at this reading. Your life energy is especially strong today.',
     'With Tiger courage, you interpret these cards fearlessly. Even difficult messages can strengthen you.',
     'Your Tiger presence dominates this reading. You have the power to master any challenge.',
-    'The hunt of the Tiger is focused – this reading sharpens your aim.',
+    'The Tiger hunts with focus – this reading sharpens your aim.',
     'Your Tiger protective instinct responds to these cards. Someone needs your strength.',
-    'The passion of the Tiger inflames this reading. Follow your enthusiasm.',
+    'The passion of the Tiger fires up this reading. Follow your enthusiasm.',
     'With Tiger speed, you grasp the essence of these cards. Your intuition is lightning-fast.',
     'The Tiger fears no darkness – even this reading contains light in shadow.',
     'Your Tiger independence is confirmed by this reading. Your own path is the right one.',
@@ -6628,8 +6628,8 @@ export const en = {
     'Your Rabbit sense for beauty refines this interpretation. Aesthetics play a role today.',
     'The Rabbit recognizes dangers early – this reading contains helpful warnings.',
     'Your Rabbit sensitivity feels the mood of these cards. Emotional intelligence is your key.',
-    'The diplomatic way of the Rabbit interprets this reading with mediation. Seek the golden mean.',
-    'With Rabbit luck, you encounter this reading. Favorable signs appear.',
+    'The diplomatic Rabbit reads these cards as a mediator. Seek the golden mean.',
+    'With Rabbit luck on your side, you come to this reading. Favorable signs appear.',
     'The Rabbit chooses wisely – these cards help with important decisions.',
     'Your Rabbit creativity illuminates this reading. Artistic solutions reveal themselves.',
     'The inner calm of the Rabbit carries you through this interpretation. Serenity is your anchor.',
@@ -6641,39 +6641,39 @@ export const en = {
     'With Dragon visions, you see beyond these cards. The future belongs to you.',
     'Your Dragon charisma amplifies the messages of this reading. Your radiance is magnetic.',
     'The Dragon knows no limits – this reading encourages lofty goals.',
-    'Your Dragon creativity creates new meanings in this reading. You are the creator.',
+    'Your Dragon creativity finds new meanings in this reading. You are the creator.',
     'The ancient wisdom of the Dragon whispers through these cards. Deep insight awaits.',
     'With Dragon fire, you ignite the energy of this reading. Passion guides you.',
-    'The Dragon brings luck – this reading announces blessing.',
-    'Your Dragon courage interprets even challenging cards. You are destined for greatness.',
+    'The Dragon brings luck – this reading points to blessings.',
+    'With Dragon courage, you take on even challenging cards. You are made for great things.',
     'The majesty of the Dragon ennobles this reading. You play in a league of your own.',
     'With Dragon power, you shape the meaning of these cards. You are the master of your destiny.',
   ],
   'legung.result.chineseZodiac.snake': [
     'Your Snake intuition deepens this reading. Trust your inner wisdom and the nuances you perceive.',
     'The Snake in you glides through the depths of this reading. Hidden things become visible.',
-    'With Snake patience, you wait for the right interpretation. Rush nothing.',
+    "With Snake patience, you wait for the right interpretation. Don't rush anything.",
     'Your Snake cleverness sees through the layers of these cards. Truth reveals itself to you.',
     'The Snake renews itself – this reading shows transformation.',
     'Your Snake charm lends allure to this reading. Magnetic energies are at work.',
-    'The meditative depth of the Snake immerses in these cards. Silence reveals wisdom.',
+    'With the meditative depth of the Snake, you immerse yourself in these cards. Silence reveals wisdom.',
     'With Snake focus, you concentrate on the essential. This reading shows your goal.',
     'The Snake knows secrets – these cards whisper hidden knowledge to you.',
-    'Your Snake elegance interprets this reading with finesse. Fluidity is your advantage.',
+    'With Snake elegance, you interpret this reading with finesse. Fluidity is your advantage.',
     'The healing power of the Snake runs through this reading. Regeneration and renewal await.',
     'With Snake wisdom, you read these cards at the deepest level. Your inner voice is loud.',
   ],
   'legung.result.chineseZodiac.horse': [
-    'Your Horse energy enlivens this reading. Let your desire for freedom and joy of life flow.',
+    'Your Horse energy enlivens this reading. Let your love of freedom and zest for life flow.',
     'The Horse spirit in you gallops through these cards. Wide horizons open up.',
     'With Horse endurance, you master any message. This reading shows the long run.',
-    'Your Horse optimism brightens this reading. Joy of life flows through the interpretation.',
-    'The Horse loves new paths – this reading calls for departure.',
-    'Your Horse speed grasps the messages quickly. Rapid progress shows itself.',
+    'Your Horse optimism brightens this reading. Zest for life flows through the interpretation.',
+    'The Horse loves new paths – this reading calls for a fresh start.',
+    'With Horse speed, you grasp the messages quickly. Rapid progress is in sight.',
     'The sociability of the Horse emphasizes community. This reading speaks of connections.',
-    'With Horse instinct, you find your direction in this reading. Trust your sense.',
-    'The Horse shies no effort – this reading promises success through commitment.',
-    'Your Horse passion inflames this interpretation. Enthusiasm is your engine.',
+    'With Horse instinct, you find your direction in this reading. Trust your instincts.',
+    'The Horse never shies away from effort – this reading shows success through commitment.',
+    'Your Horse passion fires up this interpretation. Enthusiasm is your engine.',
     'The elegance of the Horse shows in your interpretation. Grace and power unite.',
     'With Horse freedom, you run toward the messages. Nothing can stop you.',
   ],
@@ -6681,8 +6681,8 @@ export const en = {
     'Your Goat creativity nourishes this reading. Your artistic sensitivity opens new perspectives.',
     'The gentle Goat in you finds peace in this reading. Inner harmony is possible.',
     'With Goat creativity, you create your own interpretations. These cards are your canvas.',
-    'Your Goat compassion colors this reading warmly. Emotional depth shows itself.',
-    'The Goat enjoys the beautiful – this reading shows joy and pleasure.',
+    'Your Goat compassion gives this reading a warm glow. Emotional depth comes through.',
+    'The Goat enjoys beautiful things – this reading shows joy and pleasure.',
     'Your Goat peacefulness dissolves tensions in this interpretation. Harmony is possible.',
     'The Goat finds nourishment everywhere – this reading shows abundant resources.',
     'With Goat patience, the meaning of these cards ripens. Take your time.',
@@ -6693,7 +6693,7 @@ export const en = {
   ],
   'legung.result.chineseZodiac.monkey': [
     'Your Monkey genius enriches this reading. Use your inventive spirit and playful cleverness.',
-    'The playful Monkey in you dances through these cards. Lightness and humor liberate.',
+    'The playful Monkey in you dances through these cards. Lightness and humor set you free.',
     'With Monkey intelligence, you solve any puzzle in this reading. Unexpected solutions show themselves.',
     'Your Monkey curiosity discovers hidden meanings. These cards have surprises.',
     'The sociable Monkey emphasizes connections. This reading speaks of important people.',
@@ -6710,27 +6710,27 @@ export const en = {
     'The proud Rooster in you interprets this reading confidently. Trust your judgment.',
     'With Rooster punctuality, you recognize the right time to act. Timing is everything.',
     'Your Rooster perfectionism refines every interpretation. Quality over quantity.',
-    'The watchful Rooster overlooks nothing. This reading has no secrets from you.',
+    'The watchful Rooster misses nothing. This reading keeps no secrets from you.',
     'Your Rooster honesty demands true answers. These cards speak plainly.',
-    'The elegance of the Rooster shows in stylish interpretation. Form and content unite.',
+    'The elegance of the Rooster shows in your stylish interpretation. Form and content unite.',
     'With Rooster organization, you structure this reading. Order brings clarity.',
     'The early Rooster takes initiative – this reading calls for action.',
-    'Your Rooster sharp eye sees through every card. Nothing escapes you.',
-    'The loyalty of the Rooster finds faithful messages. Reliability shows itself.',
+    'The sharp eye of the Rooster sees through every card. Nothing escapes you.',
+    'The loyalty of the Rooster is reflected in these cards. Reliability is the theme.',
     'With Rooster courage, you stand by your interpretation. Your reading is valid.',
   ],
   'legung.result.chineseZodiac.dog': [
     'Your Dog loyalty ennobles this reading. Your faithful heart and sense of justice shine especially bright.',
     'The unwavering loyalty of the Dog runs through this reading. Relationships are in focus.',
     'With Dog loyalty, you interpret these cards honestly. Truth is your compass.',
-    'Your Dog sense of justice recognizes fairness in this reading. Ethics guide you.',
+    'Your Dog sense of justice looks for fairness in this reading. Ethics guide you.',
     'The Dog protects – this reading shows who you should guard.',
     'Your Dog honesty cuts through deception. These cards speak true.',
     'The vigilance of the Dog recognizes warning signs. This reading prepares you.',
     'With Dog instinct, you recognize true friends in this interpretation. Trust shows itself.',
     'The Dog is a faithful companion – this reading emphasizes partnership.',
     'Your Dog heart feels the emotional depth of these cards. Love is the theme.',
-    'The modesty of the Dog sees true values. Inner wealth outweighs.',
+    'The modesty of the Dog sees true values. Inner wealth counts for more.',
     'With Dog endurance, you stay true to your interpretation. Persistence pays off.',
   ],
   'legung.result.chineseZodiac.pig': [
@@ -6738,14 +6738,14 @@ export const en = {
     'The warmhearted nature of the Pig flows through this reading. Goodwill is your gift.',
     'With Pig generosity, you share the wisdom of these cards. Abundance wants to flow.',
     'Your Pig optimism brightens even difficult cards. Hope shines.',
-    'The Pig enjoys – this reading shows moments of joy.',
+    'The Pig knows how to enjoy life – this reading shows moments of joy.',
     'Your Pig honesty unmasks illusions. These cards show truth.',
-    'The kindness of the Pig forgives difficult messages. Compassion guides you.',
+    'The kindness of the Pig softens difficult messages. Compassion guides you.',
     'With Pig diligence, you work through this reading thoroughly. Effort is rewarded.',
     'The Pig lives in the moment – this reading invites enjoyment.',
     'Your Pig trust opens the meaning of these cards. Believe in the good.',
     'The sociability of the Pig emphasizes community. This reading speaks of people.',
-    'With Pig luck, blessing meets you in this interpretation. Positive turns approach.',
+    'With Pig luck, this interpretation holds blessings for you. Positive turns are in sight.',
   ],
 
   // PDF East-West Harmony Deep Dive Page
@@ -6768,11 +6768,11 @@ export const en = {
   'pdf.eastWest.insight.identical':
     "With identical elements in both traditions, you possess a rare energetic unity. Your inner and outer worlds are perfectly synchronized. Use this clarity for decisive action – you don't need to compromise between different energy qualities.",
   'pdf.eastWest.insight.productive':
-    'Your elements are in productive exchange. Like in nature, where one element nourishes another, your energy flows steadily forward. This gives you natural growth power and the ability to bring projects to bloom organically.',
+    'Your elements are in productive exchange. As in nature, where one element nourishes another, your energy flows steadily forward. This gives you a natural power to grow and the ability to bring projects to bloom organically.',
   'pdf.eastWest.insight.neutral':
-    'Your elements exist in peaceful coexistence. This grants you flexibility and adaptability – you can activate different energy qualities depending on the situation, without inner conflicts. Consider this energetic versatility.',
+    'Your elements exist in peaceful coexistence. This grants you flexibility and adaptability – you can activate different energy qualities depending on the situation, without inner conflict. Make the most of this energetic versatility.',
   'pdf.eastWest.insight.conflicting':
-    'Your element tension is not a disadvantage, but an engine for transformation. Like fire and water together create steam – a new, powerful energy – this friction drives your personal growth. Great changes arise from such tensions.',
+    'The tension between your elements is not a disadvantage but an engine for transformation. Just as fire and water together create steam – a new, powerful energy – this friction drives your personal growth. Great changes arise from such tensions.',
 
   // Onboarding Tour
   'tour.welcome.title': 'Welcome to 4mytarot.com',
@@ -6780,7 +6780,7 @@ export const en = {
     "Discover our platform for tarot-based self-reflection. We'll show you the most important features in this short tour.",
   'tour.reading.title': 'Start a Reading',
   'tour.reading.description':
-    'Draw tarot cards for topics like love, career, or decisions. Choose between the free 3-card reading or premium layouts with 5 cards.',
+    'Draw tarot cards for topics like love, career, or decisions. Choose between the free 3-card reading and premium 5-card spreads.',
   'tour.themes.title': '7 Life Areas',
   'tour.themes.description':
     'Choose from love, career, decision, personality, family, spirituality, or ask a general question – each area has unique interpretations.',
@@ -6789,14 +6789,14 @@ export const en = {
     'Connect your sun and moon sign with your reading. Premium users receive personalized astro synergies and element analyses.',
   'tour.lexicon.title': 'Tarot Lexicon',
   'tour.lexicon.description':
-    'Explore all 78 cards with detailed meanings, reflection questions, and psychological backgrounds – free and without registration.',
+    'Explore all 78 cards with detailed meanings, reflection questions, and psychological background – free, no sign-up needed.',
   'tour.premium.title': 'Premium Features',
   'tour.premium.description':
-    'Unlock 5-card layouts, 3-month perspectives, action recommendations, and PDF downloads. Start with 7 days for only €1.99.',
+    'Unlock 5-card spreads, 3-month outlooks, action recommendations, and PDF downloads. Try it for 7 days for just €1.99.',
   'tour.dashboard.title': 'Personal Dashboard',
   'tour.dashboard.description':
-    'As a subscriber, save all readings, track card statistics, and receive exclusive weekly and monthly impulses.',
-  'tour.weekly.title': 'Weekly & Monthly Impulses',
+    'As a subscriber, save all readings, track card statistics, and receive exclusive weekly and monthly insights.',
+  'tour.weekly.title': 'Weekly & Monthly Insights',
   'tour.weekly.description':
     'Premium users receive personalized messages based on their astro profile – via email and in the dashboard.',
   'tour.pdf.title': 'PDF Export & Archive',
@@ -6838,14 +6838,14 @@ export const en = {
   'dailyFusion.astroEnergy': 'Astro Energy',
   'dailyFusion.fusionNarrative': 'Your message for today',
   'dailyFusion.elementHarmony': 'Element Harmony',
-  'dailyFusion.todayAdvice': 'Daily impulse',
+  'dailyFusion.todayAdvice': 'Daily insight',
   'dailyFusion.generate': 'Get daily energy',
   'dailyFusion.generated': 'Daily energy generated',
   'dailyFusion.generatedDescription':
     'Your personal Tarot-Astro combination is ready.',
   'dailyFusion.generateError': 'Error generating daily energy.',
   'dailyFusion.premiumRequired':
-    'This feature is exclusively available for premium members.',
+    'This feature is available exclusively to Premium members.',
   'dailyFusion.astroProfileRequired':
     'Set up your astro profile first to receive personalized content.',
   'dailyFusion.readyTitle': 'Your daily energy awaits',
@@ -6860,16 +6860,16 @@ export const en = {
   'dailyFusion.harmonyDescription.supportive':
     'The elements support each other and create a nurturing energy flow.',
   'dailyFusion.harmonyDescription.neutral':
-    'The elements have no direct relationship – consciously use both qualities.',
+    'The elements have no direct relationship – make conscious use of both qualities.',
   'dailyFusion.harmonyDescription.challenging':
     'The elements create creative tension – ideal for transformation and growth.',
   'dailyFusion.exportPdf': 'Save as PDF',
   'dailyFusion.pdfExported': 'PDF exported',
   'dailyFusion.pdfExportedDescription':
-    'Your Tarot-Astro Fusion has been saved as PDF.',
+    'Your Tarot-Astro Fusion has been saved as a PDF.',
   'dailyFusion.pdfExportError': 'Error creating the PDF.',
   'dailyFusion.pdfClosing':
-    'The connection of Tarot and stars shows you the path to your inner truth.',
+    'The connection between tarot and the stars shows you the way to your inner truth.',
   'dailyFusion.yourCard': 'Your Card',
   'elementHarmony.title': 'Element Harmony',
   'elementHarmony.fire': 'Fire Energy',
@@ -6889,7 +6889,7 @@ export const en = {
   'elementHarmony.challengingDescription':
     'The opposing elements invite transformation – use this energy for profound changes.',
   'elementHarmony.neutralDescription':
-    'The elements are in balanced relationship – a day of flexibility and balance.',
+    'The elements are in a balanced relationship – a day of flexibility and equilibrium.',
   'lunarRitual.newMoon': 'New Moon',
   'lunarRitual.newMoonIntention': 'New Moon Intention',
   'lunarRitual.newMoonMessage':
@@ -6943,11 +6943,11 @@ export const en = {
   'digitalAnalysis.tarot.item2': 'Clear assessment of your situation',
   'digitalAnalysis.tarot.item3':
     'Insights into inner dynamics, blocks and opportunities',
-  'digitalAnalysis.tarot.item4': 'Concrete impulses for your next step',
+  'digitalAnalysis.tarot.item4': 'Concrete pointers for your next step',
   'digitalAnalysis.astro.title': 'Astrological Context',
   'digitalAnalysis.astro.item1': 'Symbolic perspective on your current phase',
-  'digitalAnalysis.astro.item2': 'Time quality & direction of development',
-  'digitalAnalysis.astro.item3': 'Connection of Western and Chinese astrology',
+  'digitalAnalysis.astro.item2': 'The quality of this period & where it is heading',
+  'digitalAnalysis.astro.item3': 'Western and Chinese astrology combined',
   'digitalAnalysis.synthesis':
     'Tarot reveals the theme. Astrology provides the context. Together, clarity emerges.',
   'digitalAnalysis.suitableFor': 'Suitable for questions about',
@@ -6956,7 +6956,7 @@ export const en = {
   'digitalAnalysis.topic.decisions': 'Decisions & Direction',
   'digitalAnalysis.topic.growth': 'Inner Blocks & Personal Growth',
   'digitalAnalysis.disclaimer':
-    'This analysis serves self-reflection and orientation. It does not replace counseling, therapy, or predictions, but supports you in dealing more consciously with your situation.',
+    'This analysis is a tool for self-reflection and orientation. It is no substitute for counseling or therapy and makes no predictions – it helps you approach your situation more consciously.',
   'digitalAnalysis.priceBadge': 'Included in subscription',
   'digitalAnalysis.feature.instant': 'Instantly available',
   'digitalAnalysis.feature.premium': 'Premium only',
@@ -6976,7 +6976,7 @@ export const en = {
   'horoscope.lifeArea.love.meta.title':
     'Love Horoscope {sign} | Relationship & Romance | 4mytarot.com',
   'horoscope.lifeArea.love.meta.description':
-    'Love horoscope for {sign} today. Discover what the stars hold for your relationship, singles & emotional connections.',
+    'Love horoscope for {sign} today. Discover what the stars say about your relationship, dating life & emotional connections.',
   'horoscope.lifeArea.career.meta.title':
     'Career Horoscope {sign} | Work & Success | 4mytarot.com',
   'horoscope.lifeArea.career.meta.description':
@@ -6997,44 +6997,44 @@ export const en = {
     'Online tarot with all 78 cards: pick a spread, draw your cards and read them instantly – on love, career or a decision. Anonymous, no sign-up.',
   'tarotOnline.h1': 'Draw Tarot Cards Online – Free & Instant',
   'tarotOnline.intro.text':
-    'Draw your tarot cards online now – free and instant! Drawing tarot cards is your direct method to gain clarity on love, career and life questions. At 4mytarot.com you can get a tarot card reading without registration and receive your personal interpretation immediately.',
+    'Draw your tarot cards online now – free and instant! A tarot reading is a direct way to gain clarity on love, career and other life questions. At 4mytarot.com you can get a free tarot reading without signing up and receive your personal interpretation right away.',
   'tarotOnline.cta.button': 'Draw Tarot Cards Now – Free',
   'tarotOnline.whyOnline.title': 'Why Draw Tarot Cards Online?',
   'tarotOnline.whyOnline.intro':
-    'Drawing tarot cards online gives you quick clarity – exactly when you need it. Get a tarot card reading without waiting times, appointments, and at your own pace.',
+    'Drawing tarot cards online gives you quick clarity – exactly when you need it. Get a tarot card reading with no waiting and no appointment, at your own pace.',
   'tarotOnline.whyOnline.fast': 'Fast & available anytime',
   'tarotOnline.whyOnline.device': 'Works on phone, tablet or laptop',
   'tarotOnline.whyOnline.anonymous': 'Anonymous & private',
-  'tarotOnline.whyOnline.direct': 'Direct answers about love, career & future',
+  'tarotOnline.whyOnline.direct': 'Clear insights on love, career & the road ahead',
   'tarotOnline.whyOnline.free': 'Start free, optionally go deeper',
-  'tarotOnline.whatIsTarot.title': 'Tarot Explained: What is Tarot?',
+  'tarotOnline.whatIsTarot.title': 'Tarot Explained: What Is Tarot?',
   'tarotOnline.whatIsTarot.subtitle': 'A brief tarot explanation',
   'tarotOnline.whatIsTarot.text':
-    'Tarot is a card system with 78 symbolic cards that has been used for self-reflection for centuries. This tarot explanation shows: The images and archetypes help you see your current life situation more clearly. If you want to learn tarot reading, our platform is the perfect start.',
+    'Tarot is a card system with 78 symbolic cards that has been used for self-reflection for centuries. Its images and archetypes help you see your current life situation more clearly. If you want to learn to read tarot, our platform is the perfect place to start.',
   'tarotOnline.howItWorks.title': 'How Your Online Tarot Works',
   'tarotOnline.howItWorks.step1.title': 'Choose a spread',
   'tarotOnline.howItWorks.step1.description':
-    'For example daily card, love or yes-no',
+    'e.g. daily card, love or yes or no',
   'tarotOnline.howItWorks.step2.title': 'Focus',
   'tarotOnline.howItWorks.step2.description': 'Concentrate on your question',
   'tarotOnline.howItWorks.step3.title': 'Draw your cards',
   'tarotOnline.howItWorks.step3.description': 'Draw tarot cards online',
   'tarotOnline.howItWorks.step4.title': 'Receive your reading',
   'tarotOnline.howItWorks.step4.description':
-    'Instantly your personal interpretation',
+    'Get your personal interpretation instantly',
   'tarotOnline.whyUs.title': 'Why Tarot Online at 4mytarot.com?',
   'tarotOnline.whyUs.text':
-    'At 4mytarot.com you get clear and understandable tarot readings – no secrecy. You can start immediately, without registration, and receive intuitive impulses that really help you.',
+    'At 4mytarot.com you get clear, easy-to-understand tarot readings – no hocus-pocus. You can start right away, without signing up, and get intuitive insights that genuinely help.',
   'tarotOnline.faq.title': 'Common Questions About Online Tarot',
   'tarotOnline.faq.serious.question': 'Is online tarot legitimate?',
   'tarotOnline.faq.serious.answer':
-    'Online tarot serves self-reflection and can help gain new perspectives.',
+    'Online tarot is a tool for self-reflection and can help you gain new perspectives.',
   'tarotOnline.faq.frequency.question': 'How often can I do a tarot reading?',
   'tarotOnline.faq.frequency.answer':
     'As often as you like – the important thing is to take time for the interpretation.',
-  'tarotOnline.faq.benefit.question': 'What does a tarot reading bring me?',
+  'tarotOnline.faq.benefit.question': 'What can a tarot reading do for me?',
   'tarotOnline.faq.benefit.answer':
-    'Tarot can give you clarity, guidance and new impulses.',
+    'Tarot can give you clarity, guidance and fresh inspiration.',
   'tarotOnline.finalCta.text':
     'Are you at a turning point or seeking clarity? Draw your tarot cards now – simple, free and direct.',
   'tarotOnline.finalCta.button': 'Start Tarot Reading Online',
@@ -7049,7 +7049,7 @@ export const en = {
   // Tarot Online - Benefits Grid - SEO optimized for "Draw Tarot Cards", "Tarot Card Reading"
   'tarotOnline.benefits.title': 'Why Draw Tarot Cards Online?',
   'tarotOnline.benefits.subtitle':
-    'All advantages of tarot card reading online at a glance',
+    'All the benefits of an online tarot reading at a glance',
   'tarotOnline.benefits.available.title': 'Always Available',
   'tarotOnline.benefits.available.desc':
     'Draw tarot cards whenever you need clarity – 24/7 without waiting',
@@ -7058,13 +7058,13 @@ export const en = {
     'Smartphone, tablet or computer – your tarot card reading is always with you',
   'tarotOnline.benefits.anonymous.title': 'Anonymous & Private',
   'tarotOnline.benefits.anonymous.desc':
-    'Draw tarot cards free without registration – your questions stay secret',
+    'Draw tarot cards for free without signing up – your questions stay private',
   'tarotOnline.benefits.instant.title': 'Instant Answers',
   'tarotOnline.benefits.instant.desc':
     'Your tarot card reading appears in seconds – no waiting, no appointments',
   'tarotOnline.benefits.free.title': 'Free Tarot Card Reading',
   'tarotOnline.benefits.free.desc':
-    '3-card reading without signup – try drawing tarot cards now for free',
+    '3-card reading with no sign-up – draw your tarot cards now for free',
   'tarotOnline.benefits.ai.title': 'Intelligent Analysis',
   'tarotOnline.benefits.ai.desc':
     'AI-powered personalized interpretations based on your profile',
@@ -7085,7 +7085,7 @@ export const en = {
   'tarotOnline.spreads.basic.cta': 'Start Reading',
   'tarotOnline.spreads.loveCross.title': 'Love Cross',
   'tarotOnline.spreads.loveCross.desc':
-    '5 cards for deep relationship questions and partnerships',
+    '5 cards for deeper questions about love and relationships',
   'tarotOnline.spreads.loveCross.cards': '5 Cards',
   'tarotOnline.spreads.loveCross.badge': 'Premium',
   'tarotOnline.spreads.loveCross.cta': 'Discover Premium',
@@ -7114,64 +7114,64 @@ export const en = {
   'tarotOnline.comparison.online.title': 'Online at 4mytarot.com',
   'tarotOnline.comparison.appointment.traditional': 'Appointment required',
   'tarotOnline.comparison.appointment.online': 'Available anytime',
-  'tarotOnline.comparison.privacy.traditional': 'Unknown person',
+  'tarotOnline.comparison.privacy.traditional': 'You open up to a stranger',
   'tarotOnline.comparison.privacy.online': 'Anonymous & private',
   'tarotOnline.comparison.cost.traditional': 'Cost per session',
   'tarotOnline.comparison.cost.online': 'Free to start',
   'tarotOnline.comparison.interpretation.traditional':
     'Subjective interpretation',
   'tarotOnline.comparison.interpretation.online': 'Consistent analysis',
-  'tarotOnline.comparison.archive.traditional': 'No way to review',
+  'tarotOnline.comparison.archive.traditional': 'Nothing to look back on',
   'tarotOnline.comparison.archive.online': 'Save your readings',
 
   // Tarot Online - Extended FAQ
   'tarotOnline.faq.spreads.question':
-    'What is the difference between 3 and 5 card readings?',
+    'What is the difference between 3-card and 5-card readings?',
   'tarotOnline.faq.spreads.answer':
     'The 3-card reading shows past, present and future – ideal for quick orientation. The 5-card reading (Love Cross) offers additional perspectives like obstacles and hidden influences – perfect for more complex questions.',
   'tarotOnline.faq.experience.question': 'Do I need tarot experience?',
   'tarotOnline.faq.experience.answer':
-    'No, our platform explains every card in an understandable way. You receive clear interpretations without prior knowledge – the symbolism is translated for you.',
+    'No, our platform explains every card in plain language. You get clear interpretations without any prior knowledge – the symbolism is translated for you.',
   'tarotOnline.faq.others.question':
     'Can I do tarot readings for other people?',
   'tarotOnline.faq.others.answer':
-    'Yes, you can think of another person while drawing the cards. The important thing is to formulate a clear question and handle the information respectfully.',
+    'Yes, you can think of another person while drawing the cards. The important thing is to ask a clear question and treat the information respectfully.',
 
   // Tarot Free Page - SEO optimized for "Free Tarot Card Reading", "Draw Tarot Cards Free"
   'tarotFree.meta.title':
     "Free Tarot Without Sign-Up: What's Included | 4mytarot",
   'tarotFree.meta.description':
-    'What is free in tarot here and what Premium adds: the 3-card reading and daily card stay free, with no sign-up and no hidden costs.',
-  'tarotFree.h1': 'Draw Tarot Cards Free – No Registration',
+    'Free tarot reading with no sign-up: the 3-card reading and the daily card stay free, with no hidden costs. See what Premium adds if you want more.',
+  'tarotFree.h1': 'Draw Tarot Cards for Free – No Sign-Up',
   'tarotFree.intro.text':
-    'Draw your tarot cards now – completely free and without registration! Free tarot card reading has never been easier: Draw your cards and receive instant personal insights.',
-  'tarotFree.cta.button': 'Draw Tarot Cards Free',
+    'Draw your tarot cards now – completely free, no sign-up needed! A free tarot reading has never been easier: draw your cards and get instant, personal insights.',
+  'tarotFree.cta.button': 'Draw Tarot Cards for Free',
   'tarotFree.cta.final': 'Start Now – 100% Free',
 
-  'tarotFree.freeFeatures.title': "What's Free When Drawing Tarot Cards?",
+  'tarotFree.freeFeatures.title': "What's Included in the Free Tarot Reading?",
   'tarotFree.freeFeatures.subtitle':
-    'Draw tarot cards free – everything you need',
+    'Everything you need to draw tarot cards for free',
   'tarotFree.freeFeatures.reading.title': '3-Card Reading',
   'tarotFree.freeFeatures.reading.desc':
-    'Tarot card reading: Past, Present, Future – at no cost',
+    'Past, present, future – at no cost',
   'tarotFree.freeFeatures.daily.title': 'Daily Card',
   'tarotFree.freeFeatures.daily.desc':
-    'Daily inspiration – draw tarot cards free',
-  'tarotFree.freeFeatures.noSignup.title': 'No Registration',
+    'Daily inspiration – one free card every day',
+  'tarotFree.freeFeatures.noSignup.title': 'No Sign-Up',
   'tarotFree.freeFeatures.noSignup.desc':
-    'Draw tarot cards immediately without registration',
+    'Draw tarot cards right away, without signing up',
   'tarotFree.freeFeatures.noHidden.title': 'No Hidden Costs',
   'tarotFree.freeFeatures.noHidden.desc':
-    'Transparent: Free tarot card reading means free',
+    'Transparent: a free tarot reading really is free',
 
-  'tarotFree.whyFree.title': 'Why Draw Tarot Cards Free?',
-  'tarotFree.whyFree.subtitle': 'The advantages of free tarot card reading',
+  'tarotFree.whyFree.title': 'Why Choose a Free Tarot Reading?',
+  'tarotFree.whyFree.subtitle': 'The benefits of a free tarot reading',
   'tarotFree.whyFree.anytime': 'Draw tarot cards anytime – day and night',
   'tarotFree.whyFree.anonymous':
-    'Completely anonymous – tarot card reading without data',
+    'Completely anonymous – no personal data needed',
   'tarotFree.whyFree.instant': 'Instant reading – no waiting',
   'tarotFree.whyFree.test': 'Perfect for trying out – no risk',
-  'tarotFree.whyFree.quality': 'Quality interpretations – despite being free',
+  'tarotFree.whyFree.quality': "Quality interpretations – even though it's free",
 
   'tarotFree.comparison.title': 'Free vs. Premium',
   'tarotFree.comparison.subtitle': 'Transparent overview of all features',
@@ -7184,26 +7184,26 @@ export const en = {
   'tarotFree.comparison.feature.decision': 'Decision Mirror',
   'tarotFree.comparison.feature.astro': 'Personalized Astro Synergy',
   'tarotFree.comparison.feature.save': 'Save Readings',
-  'tarotFree.comparison.feature.impulse': 'Monthly Impulses',
+  'tarotFree.comparison.feature.impulse': 'Monthly Insights',
   'tarotFree.comparison.moreInfo': 'Learn More About Premium',
 
   'tarotFree.faq.title':
-    'Frequently Asked Questions About Free Tarot Card Reading',
+    'Frequently Asked Questions About Free Tarot Readings',
   'tarotFree.faq.reallyFree.question': 'Is drawing tarot cards really free?',
   'tarotFree.faq.reallyFree.answer':
-    'Yes! Free tarot card reading means: The 3-card reading and daily card are permanently free – no hidden costs or subscription required.',
+    'Yes! The 3-card reading and the daily card are permanently free – no hidden costs and no subscription required.',
   'tarotFree.faq.signup.question': 'Do I need to sign up?',
   'tarotFree.faq.signup.answer':
-    'No, you can start right away. No registration is required for the free features.',
+    "No, you can start right away. You don't need an account for the free features.",
   'tarotFree.faq.hidden.question': 'Are there hidden costs?',
   'tarotFree.faq.hidden.answer':
     'No. We offer optional premium features, but the basic functions remain permanently free.',
-  'tarotFree.faq.difference.question': "What's the difference to Premium?",
+  'tarotFree.faq.difference.question': 'How is Premium different?',
   'tarotFree.faq.difference.answer':
-    'Premium offers extended readings (5+ cards), astrological personalization, save function, and monthly impulses. The basic reading remains free.',
-  'tarotFree.faq.data.question': 'What happens with my data?',
+    'Premium offers extended readings (5+ cards), astrological personalization, the option to save readings, and monthly insights. The basic reading stays free.',
+  'tarotFree.faq.data.question': 'What happens to my data?',
   'tarotFree.faq.data.answer':
-    'When using free features without registration, no personal data is stored. Your questions and readings are completely anonymous.',
+    'When you use the free features without an account, no personal data is stored. Your questions and readings are completely anonymous.',
 
   // Tarot Online - System Stats Section
   'tarotOnline.stats.badge': 'Our System in Numbers',
@@ -7216,14 +7216,14 @@ export const en = {
   'tarotOnline.stats.cards.desc': 'Complete deck',
   'tarotOnline.stats.contexts.value': '6',
   'tarotOnline.stats.contexts.label': 'Contexts',
-  'tarotOnline.stats.contexts.desc': 'Per card available',
+  'tarotOnline.stats.contexts.desc': 'Available per card',
   'tarotOnline.stats.languages.value': '6',
   'tarotOnline.stats.languages.label': 'Languages',
-  'tarotOnline.stats.languages.desc': 'Worldwide accessible',
+  'tarotOnline.stats.languages.desc': 'Accessible worldwide',
   'tarotOnline.stats.tagline':
-    'Each card with 36 different text modules. Mathematically unique.',
+    'Each card has 36 different text modules. Mathematically unique.',
   'tarotOnline.stats.stylesNote':
-    '6 style directions: Direct, Flowing, Reflective, Mystic, Contemporary & Empathic – no reading is ever the same',
+    '6 writing styles: Direct, Flowing, Reflective, Mystic, Contemporary & Empathic – no two readings are ever the same',
   'tarotOnline.comparison.depth.traditional':
     "Limited to one person's knowledge",
   'tarotOnline.comparison.depth.online': '22,500+ interpretation variants',
@@ -7232,7 +7232,7 @@ export const en = {
   'chineseZodiac.overview.badge': 'Chinese Astrology',
   'chineseZodiac.overview.title': 'The 12 Chinese Zodiac Signs',
   'chineseZodiac.overview.subtitle':
-    'Discover your Chinese zodiac sign and learn about its meaning for personality, compatibility, and fortune.',
+    'Discover your Chinese zodiac sign and what it says about personality, compatibility and luck.',
   'chineseZodiac.overview.learnMore': 'Learn more',
   'chineseZodiac.overview.info.title': 'What is your Chinese zodiac sign?',
   'chineseZodiac.overview.info.description':
@@ -7240,7 +7240,7 @@ export const en = {
   'chineseZodiac.overview.meta.title':
     'Chinese Zodiac Signs: 12 Animal Signs | 4mytarot.com',
   'chineseZodiac.overview.meta.description':
-    'Discover the 12 Chinese zodiac signs: character, lucky numbers, lucky colors & compatibility.',
+    'Discover the 12 Chinese zodiac signs: character traits, elements, lucky numbers, lucky colors and compatibility. Find your animal sign by birth year.',
 
   // Yin Yang
   'yinYang.yin': 'Yin',
@@ -7250,7 +7250,7 @@ export const en = {
   'whyUs.meta.title':
     'Why 4mytarot.com? | 22,500+ Variants for Unique Readings',
   'whyUs.meta.description':
-    'Discover what makes our tarot system unique: 22,500+ text variants, 6 languages, 6 style directions. More depth than human advisors.',
+    'Discover what makes our tarot system unique: 22,500+ text variants, 6 languages and 6 writing styles. More depth than any single human reader.',
   'whyUs.hero.badge': 'Mathematically unique',
   'whyUs.hero.title': 'Why 4mytarot.com?',
   'whyUs.hero.subtitle':
@@ -7265,10 +7265,10 @@ export const en = {
   'whyUs.stats.cards.desc': 'Complete deck',
   'whyUs.stats.contexts.value': '6',
   'whyUs.stats.contexts.label': 'Contexts',
-  'whyUs.stats.contexts.desc': 'Per card available',
+  'whyUs.stats.contexts.desc': 'Available per card',
   'whyUs.stats.languages.value': '6',
   'whyUs.stats.languages.label': 'Languages',
-  'whyUs.stats.languages.desc': 'Worldwide accessible',
+  'whyUs.stats.languages.desc': 'Accessible worldwide',
   'whyUs.cta.tryNow': 'Try free now',
   'whyUs.cta.seePremium': 'Discover Premium',
   'whyUs.math.badge': 'The math',
@@ -7277,14 +7277,14 @@ export const en = {
     'Every card, every context, every style – combined into unique depth.',
   'whyUs.math.perLanguage': 'per language',
   'whyUs.math.cardInterpretations': 'card interpretations',
-  'whyUs.math.closingImpulses': 'closing impulses',
+  'whyUs.math.closingImpulses': 'closing insights',
   'whyUs.math.cards.title': '78 Tarot Cards',
   'whyUs.math.cards.desc':
     'The complete Rider-Waite deck – 22 Major Arcana and 56 Minor Arcana.',
   'whyUs.math.contexts.title': '6 Context Fields',
   'whyUs.math.contexts.desc':
     'Upright, Reversed, Advice, Love, Career and Spirituality.',
-  'whyUs.math.styles.title': '6 Style Directions',
+  'whyUs.math.styles.title': '6 Writing Styles',
   'whyUs.math.styles.desc':
     'Direct, Flowing, Reflective, Mystic, Contemporary and Empathic – for every reading type.',
   'whyUs.math.languages.title': '6 Languages',
@@ -7300,18 +7300,18 @@ export const en = {
   'whyUs.contexts.career': 'Career',
   'whyUs.contexts.spiritual': 'Spirituality',
   'whyUs.styles.badge': 'Style variety',
-  'whyUs.styles.title': '6 Style Directions',
+  'whyUs.styles.title': '6 Writing Styles',
   'whyUs.styles.subtitle':
     'Each interpretation exists in 6 different writing styles.',
   'whyUs.styles.direct.name': 'Direct',
   'whyUs.styles.direct.desc':
-    'Clear, concise statements without circumlocution. Ideal for quick clarity.',
+    'Clear, concise statements – no beating around the bush. Ideal for quick clarity.',
   'whyUs.styles.flowing.name': 'Flowing',
   'whyUs.styles.flowing.desc':
-    'Gentle, inviting language that gently guides you through the meaning.',
+    'Soft, inviting language that gently guides you through the meaning.',
   'whyUs.styles.reflective.name': 'Reflective',
   'whyUs.styles.reflective.desc':
-    'Deep questions and food for thought for intense self-reflection.',
+    'Probing questions and food for thought for deeper self-reflection.',
   'whyUs.styles.mystic.name': 'Mystic',
   'whyUs.styles.mystic.desc':
     'Archetypal, oracular language rich in symbols and cosmic imagery.',
@@ -7322,22 +7322,22 @@ export const en = {
   'whyUs.styles.empathic.desc':
     'Compassionate, caring words that emotionally support and encourage.',
   'whyUs.styles.tagline':
-    'No reading is ever the same – thanks to random style selection from 6 perspectives.',
+    'No two readings are ever the same – thanks to a style chosen at random from 6 perspectives.',
   'whyUs.compare.title': 'What sets us apart',
-  'whyUs.compare.subtitle': 'Comparison with other online tarot platforms.',
+  'whyUs.compare.subtitle': 'How we compare with other online tarot platforms.',
   'whyUs.compare.feature': 'Feature',
   'whyUs.compare.platform': '4mytarot.com',
   'whyUs.compare.others': 'Others',
   'whyUs.compare.variants': '22,500+ text variants',
-  'whyUs.compare.styles': '6 different style directions',
+  'whyUs.compare.styles': '6 different writing styles',
   'whyUs.compare.astroFusion': 'East-West astrology fusion',
   'whyUs.compare.chineseZodiac': 'Chinese zodiac sign',
   'whyUs.compare.sixLanguages': '6 languages available',
   'whyUs.compare.moonSign': 'Moon sign integration',
   'whyUs.compare.saveReadings': 'Save readings',
-  'whyUs.compare.freeStart': 'Free start',
+  'whyUs.compare.freeStart': 'Free to start',
   'whyUs.vsHuman.badge': 'Objective analysis',
-  'whyUs.vsHuman.title': 'Compared to human advisors',
+  'whyUs.vsHuman.title': 'Compared to human tarot readers',
   'whyUs.vsHuman.subtitle': 'Where our digital system shows its strengths.',
   'whyUs.vsHuman.availability.title': '24/7 Availability',
   'whyUs.vsHuman.availability.desc':
@@ -7346,10 +7346,10 @@ export const en = {
   'whyUs.vsHuman.consistency.desc':
     'No off days – always the same depth and accuracy.',
   'whyUs.vsHuman.depth.title': 'Unmatched Depth',
-  'whyUs.vsHuman.depth.desc': '22,500+ variants – more than anyone can know.',
+  'whyUs.vsHuman.depth.desc': '22,500+ variants – more than any one person could know.',
   'whyUs.vsHuman.objectivity.title': 'Complete Objectivity',
   'whyUs.vsHuman.objectivity.desc':
-    'No personal coloring – just the pure symbolism.',
+    'No personal bias – just the pure symbolism.',
   'whyUs.finalCta.title': 'Experience the difference',
   'whyUs.finalCta.subtitle':
     'Start now with a free 3-card reading and see for yourself.',
@@ -7365,7 +7365,7 @@ export const en = {
   'whyUs.fusion.moon.desc': 'Your emotional depth and inner needs.',
   'whyUs.fusion.chinese.title': 'Chinese Sign',
   'whyUs.fusion.chinese.desc': 'Yin/Yang balance and Eastern wisdom.',
-  'whyUs.fusion.tagline': 'Three systems, one goal: Understanding you better.',
+  'whyUs.fusion.tagline': 'Three systems, one goal: understanding you better.',
 
   // WhyUs - Elements Section
   'whyUs.elements.badge': 'Element Resonance',
@@ -7390,7 +7390,7 @@ export const en = {
   'whyUs.elements.mapping.title': 'Harmony Calculation',
   'whyUs.elements.mapping.desc': 'Card element meets zodiac element.',
   'whyUs.elements.identical': 'Identical',
-  'whyUs.elements.identicalDesc': 'Perfect resonance – the energy amplifies.',
+  'whyUs.elements.identicalDesc': 'Perfect resonance – the energy is amplified.',
   'whyUs.elements.supportive': 'Supportive',
   'whyUs.elements.supportiveDesc':
     'Natural harmony – the elements complement each other.',
@@ -7428,7 +7428,7 @@ export const en = {
   'whyUs.synthesis.features.narrative': 'Narrative summary of all insights',
   'whyUs.synthesis.features.astro': 'Astrological context for your reading',
   'whyUs.synthesis.features.trends': 'Connection to past trends',
-  'whyUs.synthesis.features.pdf': 'Export as PDF to save',
+  'whyUs.synthesis.features.pdf': 'Save as a PDF',
   'whyUs.synthesis.premiumCta.title': 'Unlock deeper insights',
   'whyUs.synthesis.premiumCta.desc':
     'With Premium, you receive a personalized AI summary after every reading.',
@@ -7438,20 +7438,20 @@ export const en = {
   'guide.beginners.title': 'Tarot for Beginners',
   'guide.beginners.subtitle': 'Learn to read tarot cards – step by step',
   'guide.beginners.intro':
-    'How to interpret tarot cards? Here you will learn the basics: We explain tarot cards in an understandable way without esoteric ballast.',
-  'guide.beginners.fullArticleLink': 'Read the Complete Beginners Guide →',
+    'How do you interpret tarot cards? Here you will learn the basics: we explain the cards clearly, without esoteric jargon.',
+  'guide.beginners.fullArticleLink': "Read the Complete Beginner's Guide →",
   'guide.beginners.step1.title': 'Tarot Cards Explained: The Basics',
   'guide.beginners.step1.desc':
     'The tarot deck consists of 78 cards: 22 Major Arcana (life themes) and 56 Minor Arcana (everyday situations). Each card carries symbolic images.',
-  'guide.beginners.step2.title': 'Tarot Card Spread Explanation',
+  'guide.beginners.step2.title': 'Tarot Spreads Explained',
   'guide.beginners.step2.desc':
     'In a spread, cards are laid out in specific positions. The simplest form: 3 cards for past, present and future.',
   'guide.beginners.step3.title': 'Learn to Read Tarot Cards',
   'guide.beginners.step3.desc':
-    'Start with a simple question. Shuffle mentally, draw intuitively and read the meanings. Over time, you will develop your own interpretation.',
+    'Start with a simple question. Shuffle with focus, draw intuitively and read the meanings. Over time, you will develop your own way of interpreting the cards.',
   'guide.beginners.cta': 'Start your first reading now',
 
-  'faqPage.interpret.q': 'How to interpret tarot cards?',
+  'faqPage.interpret.q': 'How do I interpret tarot cards?',
   'faqPage.interpret.a':
     'Interpreting tarot cards means relating the symbolism of the cards to your personal situation. Start with each card\'s keywords and ask yourself: What does this image tell me about my current question? There is no "wrong" interpretation – tarot is a tool for self-reflection.',
   'faqPage.meaningLove.q': 'What do tarot cards mean for love?',
@@ -7459,24 +7459,24 @@ export const en = {
     'For love questions, tarot cards show patterns and energies in relationships. Cards like "The Lovers" or "Two of Cups" speak directly to matters of the heart. The meaning always depends on the context of your question.',
   'faqPage.layout.q': 'What is a tarot card spread?',
   'faqPage.layout.a':
-    'A tarot card spread explanation: Cards are laid out according to a specific pattern (spread). Each position has a meaning (e.g., "Past", "Obstacle", "Outlook"). Popular spreads include the 3-card spread and the Celtic Cross.',
+    'In a tarot spread, the cards are laid out in a specific pattern. Each position has a meaning (e.g., "Past", "Obstacle", "Outlook"). Popular spreads include the 3-card spread and the Celtic Cross.',
   'faqPage.combinations.q': 'What do tarot card combinations mean?',
   'faqPage.combinations.a':
-    "Tarot card combination meanings arise from the interplay of multiple cards. Two cards can strengthen, weaken, or reveal new aspects of each other's meanings. Combination interpretation is an advanced technique.",
+    "The meaning of a tarot card combination comes from the interplay of several cards. Two cards can strengthen, weaken or reveal new aspects of each other's meanings. Reading combinations is an advanced technique.",
 
   'dailyFusion.seo.title': 'Zodiac Tarot Today',
   'dailyFusion.seo.intro':
-    'Your personal zodiac tarot today: We combine your daily tarot card with your sun and moon sign for a personalized message.',
+    'Your personal zodiac tarot today: we combine your daily tarot card with your sun and moon sign for a personalized message.',
 
   'dailyCard.seo.intro':
-    'Free online tarot daily card interpretation – draw your personal card today and receive an instant reading.',
+    'Your free daily tarot card online – draw your personal card for today and get an instant reading.',
   'reading.seo.loveMeaning':
-    'Tarot card meaning love: Discover what the cards say about your heart matters.',
+    'Tarot card meanings for love: discover what the cards say about matters of the heart.',
   'reading.seo.careerMeaning':
-    'Tarot card meaning career: Insights for your career questions and professional development.',
+    'Tarot card meanings for career: insights into your work questions and professional growth.',
 
   'reading.layout.celticCross.seo':
-    'The Celtic Cross Tarot is the deepest and most comprehensive spread with 10 cards. It illuminates all aspects of your question.',
+    'The Celtic Cross is the most in-depth tarot spread, with 10 cards. It illuminates every aspect of your question.',
 
   // My Readings Page
   'myReadings.title': 'My Readings',
@@ -7493,7 +7493,7 @@ export const en = {
   'myReadings.delete': 'Delete',
   'myReadings.details': 'Details',
   'myReadings.deleted': 'Deleted',
-  'myReadings.deletedDesc': 'The reading was successfully deleted.',
+  'myReadings.deletedDesc': 'The reading has been deleted.',
   'myReadings.error': 'Error',
   'myReadings.expiredTitle': 'No active subscription',
   'myReadings.expiredDesc':
@@ -7514,11 +7514,11 @@ export const en = {
   'reading.perspective.currentQuestion': 'What is showing now?',
   'reading.perspective.currentSnapshot': 'Your snapshot',
   'reading.perspective.nextWeeksQuestion': 'What energies are present?',
-  'reading.perspective.nextWeeksSnapshot': '3-Week perspective',
+  'reading.perspective.nextWeeksSnapshot': '3-week outlook',
   'reading.perspective.nextStepQuestion': 'Where does the path lead?',
   'reading.perspective.nextStepSnapshot': 'Your growth path',
   'reading.perspectiveNote':
-    'The perspective influences how the cards are interpreted – no future promises, just a framework for reflection.',
+    'The perspective influences how the cards are interpreted – no promises about the future, just a framework for reflection.',
   'reading.cardCount': 'Cards',
 
   // useAstroChart - Error Messages
@@ -7545,8 +7545,8 @@ export const en = {
   'dashboard.sending': "Sending...",
   'nav.toggleMenu': "Toggle menu",
   'scrollToTop.label': "Back to top",
-  'legal.imprint.subtitle': "Information pursuant to Swiss imprint requirements",
-  'auth.verifyInboxHint': "Check your inbox for a verification email, then verify.",
+  'legal.imprint.subtitle': "Information required under Swiss law",
+  'auth.verifyInboxHint': "Check your inbox for the verification email to confirm your address.",
   'auth.enterCodePrompt': "Please enter the 6-digit verification code.",
   'auth.emailVerifiedSuccess': "Email verified successfully.",
   'auth.verificationFailed': "Verification failed. Please try again.",
@@ -7593,15 +7593,15 @@ export const en = {
   'gallery.majorShort': "Major",
   'readingPreview.aiBadge': "AI",
   'nav.astrology.allZodiacSigns': "All zodiac signs",
-  'nav.astrology.allChineseSigns': "All zodiac signs",
+  'nav.astrology.allChineseSigns': "All Chinese zodiac signs",
   'legal.privacy.emailLabel': "Email:",
   'cardArticle.notFound': "The requested article could not be found.",
   'cardArticle.cta.title': "Want to learn more?",
-  'cardArticle.cta.description': "Start a personal tarot reading now and discover what the cards have in store for you.",
+  'cardArticle.cta.description': "Start a personal tarot reading now and discover what the cards reveal about your situation.",
   'cardArticle.cta.viewAllCards': "Discover all 78 cards",
   'contentDiscovery.guide.understandZodiac': "Understanding Zodiac Signs",
   'contentDiscovery.guide.astrologyLimits': "Limits of Astrology",
-  'coupon.connectionFailed': "Connection to validation failed. Please try again.",
+  'coupon.connectionFailed': "Could not validate the code. Please try again.",
   'coupon.noResponse': "No response from the server. Please try again.",
   'coupon.connectionError': "Connection error. Please try again.",
   'legung.pieChart.card': "Card",
@@ -7715,7 +7715,7 @@ export const en = {
   'partner.commissions.statusPending': "In waiting period",
   'partner.commissions.statusReleased': "Released",
   'partner.commissions.statusSettled': "Settled",
-  'partner.commissions.statusCancelled': "Cancelled",
+  'partner.commissions.statusCancelled': "Canceled",
   'partner.commissions.filterType': "Type",
   'partner.commissions.filterStatus': "Status",
   'partner.commissions.allTypes': "All types",
@@ -7726,7 +7726,7 @@ export const en = {
   'partner.commissions.total': "Total",
 
   'partner.statements.title': "Credit notes",
-  'partner.statements.subtitle': "Your monthly credit notes as PDF.",
+  'partner.statements.subtitle': "Your monthly credit notes as PDFs.",
   'partner.statements.colPeriod': "Period",
   'partner.statements.colNumber': "Credit note #",
   'partner.statements.colConversions': "Conversions",
@@ -7799,7 +7799,7 @@ export const en = {
   'partner.share.discountNote': "Your code gives your audience {discount}.",
 
   'partner.account.title': "Profile & payout",
-  'partner.account.subtitle': "Your master data and your payout details.",
+  'partner.account.subtitle': "Your personal details and payout information.",
   'partner.account.personalTitle': "Personal details",
   'partner.account.personalDescription': "These details appear on your credit notes.",
   'partner.account.payoutTitle': "Payout details",
@@ -7821,8 +7821,8 @@ export const en = {
   'partner.account.save': "Save",
   'partner.account.saved': "Saved.",
   'partner.account.currentPassword': "Current password",
-  'partner.account.payoutPasswordHint': "To change your payout details, please enter your password. We will confirm the change by e-mail.",
-  'partner.account.wrongPassword': "The password is not correct.",
+  'partner.account.payoutPasswordHint': "To change your payout details, please enter your password. We will confirm the change by email.",
+  'partner.account.wrongPassword': "Incorrect password.",
   'partner.account.saveError': "Could not save.",
-  'partner.account.payoutHint': "Add an IBAN or a PayPal email so we can pay you out.",
+  'partner.account.payoutHint': "Add an IBAN or a PayPal email so we can pay you.",
 } as const

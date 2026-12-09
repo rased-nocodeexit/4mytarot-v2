@@ -10,7 +10,7 @@ La montagne dit qu'il a déjà fait une partie du chemin : sa sagesse vient de l
 
 ## L'Hermite inversé en amour
 
-Inversé, L'Hermite montre un retrait qui a dépassé sa fonction. Dans un couple, cela peut être un partenaire qui s'enferme dans le silence au lieu de dire ce qui ne va pas, ou deux personnes qui vivent côte à côte, chacune dans son écran, sans vraiment se parler. Le besoin d'espace est sain ; ce qui pose problème, c'est quand il sert à éviter une conversation. La carte vous invite à distinguer la solitude qui ressource de la distance qui protège.
+Inversé, L'Hermite montre un retrait qui a dépassé sa fonction. Dans un couple, cela peut être un partenaire qui s'enferme dans le silence au lieu de dire ce qui ne va pas, ou deux personnes qui vivent côte à côte, chacune dans son écran, sans vraiment se parler. Le besoin d'espace est sain ; ce qui pose problème, c'est quand il sert à éviter une conversation. La carte invite à distinguer la solitude qui ressource de la distance qui protège.
 
 Pour les célibataires, la carte inversée décrit souvent une période de pause qui s'est prolongée sans qu'on l'ait vraiment choisie. Après une rupture, tu as peut-être pris du recul, puis l'habitude de rester chez toi s'est installée. Elle peut aussi pointer l'inverse : enchaîner les rencontres pour ne jamais te retrouver seul avec tes questions. Un premier pas modeste suffit, comme accepter une seule invitation ce mois-ci. Pour le sens à l'endroit, consulte [L'Hermite en amour : introspection et sagesse](/fr/guide/cartes/lermite-tarot-amour/).
 
@@ -30,7 +30,7 @@ En carte du jour, L'Hermite te propose de baisser le volume. Les sollicitations 
 
 ## L'Hermite en tant que personne
 
-En tant que personne, L'Hermite décrit un esprit indépendant et réfléchi, qui préfère quelques conversations profondes à une soirée bruyante. Ce profil écoute vraiment, garde les confidences et donne des conseils mûris par l'expérience. Il aime souvent approfondir un domaine jusqu'à en devenir une référence, et il a besoin de solitude pour recharger son énergie. Son ombre : une distance qui peut paraître froide, du mal à demander de l'aide et la tentation de se croire au-dessus des préoccupations des autres. Si la carte te décrit, elle te demande avec qui tu partages ta lumière.
+En tant que personne, L'Hermite décrit un esprit indépendant et réfléchi, qui préfère quelques conversations profondes à une soirée bruyante. Ce profil écoute vraiment, garde les confidences et donne des conseils mûris par l'expérience. Il aime souvent approfondir un domaine jusqu'à en devenir une référence, et il a besoin de solitude pour recharger son énergie. Sa part d'ombre : une distance qui peut paraître froide, du mal à demander de l'aide et la tentation de se croire au-dessus des préoccupations des autres. Si la carte te décrit, elle te demande avec qui tu partages ta lumière.
 
 ## L'Hermite : santé et bien-être
 

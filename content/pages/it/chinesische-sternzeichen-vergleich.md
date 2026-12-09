@@ -1,5 +1,5 @@
 ---
-title: Affinità zodiaco cinese: come si confrontano i segni cinesi
+title: Affinità nello zodiaco cinese: come si confrontano i segni
 metaDescription: Affinità nello zodiaco cinese: i quattro trigoni, le sei coppie in opposizione, l'elemento dell'anno, come trovare il tuo segno e i limiti del confronto.
 ---
 Nello zodiaco cinese l'affinità tra due persone si legge a partire dall'animale del loro anno di nascita. La tradizione ha sviluppato alcune regole classiche per capire quali segni si sostengono e quali tendono a scontrarsi. Qui trovi le più note, per leggere il confronto con più consapevolezza.

@@ -14,13 +14,13 @@ Detrás de esa calma hay una mente observadora y prudente. Antes de comprometers
 
 La búsqueda de armonía puede volverse evasión. El Conejo tiende a esquivar los conflictos incluso cuando sería necesario afrontarlos, y a veces dice que sí cuando quiere decir que no. Con el tiempo, esos silencios pesan.
 
-También puede ser muy sensible a la crítica y preocuparse en exceso por los riesgos, lo que le lleva a quedarse en zonas cómodas que ya se le quedan pequeñas. Una pregunta que le ayuda: ¿estoy eligiendo la paz o solo estoy aplazando una conversación?
+También puede ser muy sensible a la crítica y preocuparse en exceso por los riesgos, lo que le lleva a instalarse en zonas cómodas que ya se le quedan pequeñas. Una pregunta que le ayuda: ¿estoy eligiendo la paz o solo estoy aplazando una conversación?
 
 ### Amor y relaciones del Conejo
 
 En el amor, el Conejo es tierno, atento y romántico. Busca seguridad emocional y un hogar tranquilo, y demuestra su cariño con pequeños cuidados: una comida preparada con mimo, un mensaje en el momento justo, la capacidad de escuchar sin juzgar. Los ambientes de gritos y dramas le agotan.
 
-El sitio le atribuye cuatro afinidades: la [Cabra](/es/zodiaco-chino/cabra/), el [Mono](/es/zodiaco-chino/mono/), el [Perro](/es/zodiaco-chino/perro/) y el [Cerdo](/es/zodiaco-chino/cerdo/). Con la Cabra comparte sensibilidad artística y necesidad de calma, lo que da lugar a una relación delicada y comprensiva. El Perro le ofrece lealtad y protección, justo lo que el Conejo necesita para sentirse seguro. Con el Cerdo hay bondad mutua y ganas de disfrutar de la vida sin complicaciones; el Mono, por su parte, le aporta humor y ligereza.
+Tiene cuatro afinidades destacadas: la [Cabra](/es/zodiaco-chino/cabra/), el [Mono](/es/zodiaco-chino/mono/), el [Perro](/es/zodiaco-chino/perro/) y el [Cerdo](/es/zodiaco-chino/cerdo/). Con la Cabra comparte sensibilidad artística y necesidad de calma, lo que da lugar a una relación delicada y comprensiva. El Perro le ofrece lealtad y protección, justo lo que el Conejo necesita para sentirse seguro. Con el Cerdo hay bondad mutua y ganas de disfrutar de la vida sin complicaciones; el Mono, por su parte, le aporta humor y ligereza.
 
 Las combinaciones difíciles son con la Serpiente y el Gallo. El Gallo suele ser franco hasta la crudeza, algo que hiere al Conejo, y con la Serpiente puede aparecer desconfianza mutua porque ambos se guardan mucho para sí. La [comparación de signos del zodiaco chino](/es/comparar-zodiaco-chino/) te permite mirar cualquier pareja con más detalle.
 

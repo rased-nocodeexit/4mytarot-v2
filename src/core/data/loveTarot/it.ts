@@ -28,7 +28,7 @@ export const it: LoveTarotCopy = {
   howTitle: 'Come funzionano i tarocchi dell’amore',
   how: [
     'Le carte vengono estratte a caso tra le 78 dei tarocchi Rider-Waite-Smith. Con una carta ricevi un solo spunto. Con tre, la prima parla di te, la seconda del legame e la terza di un prossimo passo che dipende da te.',
-    'Di ogni carta leggi il significato per l’amore e la coppia. Qui le carte escono sempre al diritto, perché il testo resti chiaro.',
+    'Di ogni carta leggi il significato per l’amore e la coppia. Qui le carte escono sempre dritte, perché il testo resti chiaro.',
     'Ne ricavi di più se prima formuli la domanda in una frase, e in modo che riguardi te. «Di che cosa ho bisogno per fidarmi di nuovo?» porta più lontano di «Tornerà?».',
     'I tarocchi non sanno che cosa pensa o farà un’altra persona. Ti danno un’immagine in cui ti accorgi di ciò che desideri, di ciò che temi e di ciò che sapevi già.',
   ],
@@ -89,11 +89,11 @@ export const it: LoveTarotCopy = {
     'Ferite e pene d’amore che chiedono di essere dette.',
     'Uno scossone che mostra ciò che non regge più.',
   ],
-  moreTitle: 'Tarocchi sì o no, la Croce dell’amore e compatibilità',
+  moreTitle: 'Tarocchi sì o no, la Croce dell’Amore e compatibilità',
   more: {
     yesNo: { title: 'Tarocchi sì o no', text: 'Per una sola domanda posta con chiarezza: una carta che tende al sì, al no o al forse.' },
     loveCross: {
-      title: 'Stesa della Croce dell’amore',
+      title: 'Stesa della Croce dell’Amore',
       text: 'Cinque carte per una relazione: tu, l’altra persona, il legame, la sfida e la prospettiva.',
     },
     zodiac: { title: 'Confronta i segni', text: 'Come si trovano due segni in amore, per elemento e temperamento.' },
@@ -106,7 +106,7 @@ export const it: LoveTarotCopy = {
   faq: [
     {
       q: 'I tarocchi dell’amore sono davvero gratis?',
-      a: 'Sì. Qui estrai una carta o tre senza registrarti e senza pagare. A pagamento sono solo le stese premium più approfondite, come la Croce dell’amore a cinque carte.',
+      a: 'Sì. Qui estrai una carta o tre senza registrarti e senza pagare. A pagamento sono solo le stese premium più approfondite, come la Croce dell’Amore a cinque carte.',
     },
     {
       q: 'I tarocchi possono dirmi se mi ama?',

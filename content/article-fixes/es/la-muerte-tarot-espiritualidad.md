@@ -1,5 +1,5 @@
 ---
-title: La Muerte en el tarot: espiritualidad, transformación y renacer
+title: La Muerte en el tarot: espiritualidad y renacimiento
 metaDescription: La Muerte en el tarot y la espiritualidad: el final simbólico del ego, su significado invertido y una práctica para soltar lo que ya no te sostiene.
 reflectionQuestions: ["¿Qué creencia sobre mí mismo estoy defendiendo aunque ya no me represente?", "¿A qué identidad espiritual me aferro por miedo a quedarme sin suelo?", "¿Qué espacio quiero dejar libre cuando suelte este apego?", "¿Cómo trato a la parte de mí que tiene miedo al cambio?"]
 notMeanings: ["No anuncia una muerte física ni un peligro para tu salud.", "No es un castigo espiritual, sino una poda que prepara un nuevo crecimiento.", "No significa que tengas que renunciar a toda tu fe o práctica de golpe."]
@@ -34,7 +34,7 @@ Al fondo, un barco navega por un río, como el que lleva las almas a la otra ori
 
 Muchos místicos describen una fase de vacío en la que lo viejo ya murió y lo nuevo todavía no ha tomado forma. La Muerte simboliza muy bien esa travesía. Puedes sentir que tus prácticas no funcionan, que tus respuestas antiguas se quedaron cortas o que estás sin brújula.
 
-Ese tránsito puede sentirse solitario, pero tiene sentido. Cada mariposa pasó primero por la oscuridad del capullo. En lo espiritual, el renacimiento puede tomar formas muy concretas: dejar un dogma rígido por una espiritualidad más libre, cambiar de maestro o de comunidad, o disolver patrones heredados que han guiado tu vida durante años.
+Ese tránsito puede sentirse solitario, pero tiene sentido. Toda mariposa pasó primero por la oscuridad del capullo. En lo espiritual, el renacimiento puede tomar formas muy concretas: dejar un dogma rígido por una espiritualidad más libre, cambiar de maestro o de comunidad, o disolver patrones heredados que han guiado tu vida durante años.
 
 La carta te invita a confiar en la eternidad de tu esencia. Lo que muere es la vestidura; lo que eres de verdad continúa.
 
@@ -44,7 +44,7 @@ La energía de La Muerte se integra mejor con una práctica sencilla y constante
 
 ### Paso 1: el inventario
 
-Siéntate con un cuaderno y escribe esta pregunta: "¿Qué creencia, hábito o identidad está muriendo en mí, aunque todavía la sostenga?". Escribe durante diez minutos sin corregir.
+Siéntate con un cuaderno y escribe esta pregunta: «¿Qué creencia, hábito o identidad está muriendo en mí, aunque todavía la sostenga?». Escribe durante diez minutos sin corregir.
 
 ### Paso 2: la despedida
 
@@ -66,7 +66,7 @@ La carta invertida no te juzga. El miedo a la transformación es humano. Te pide
 
 ## Consejo de La Muerte para tu espiritualidad
 
-El consejo de esta carta es que actualices tu espiritualidad con honestidad. Pregúntate qué parte de tu práctica nace de la convicción y qué parte del hábito o del miedo. Lo primero merece quedarse; lo segundo puede irse con gratitud.
+El consejo de esta carta es que renueves tu espiritualidad con honestidad. Pregúntate qué parte de tu práctica nace de la convicción y qué parte del hábito o del miedo. Lo primero merece quedarse; lo segundo puede irse con gratitud.
 
 No hace falta hacerlo todo de golpe. La transformación profunda suele avanzar por capas, como el río de la carta que fluye sin prisa hacia el mar. Celebra cada pequeña liberación, porque cada apego que sueltas permite que tu espíritu vuele más alto.
 

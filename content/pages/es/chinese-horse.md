@@ -6,7 +6,7 @@ El Caballo, séptimo signo del zodiaco chino, representa la libertad, el movimie
 
 ### El Caballo en su mejor versión
 
-El Caballo es abierto, sociable y entusiasta. Hace amigos con facilidad, se anima a cualquier plan y tiene un don para animar a un grupo que se había quedado sin energía. Si alguien propone un viaje de última hora, el Caballo ya está haciendo la maleta.
+El Caballo es abierto, sociable y entusiasta. Hace amigos con facilidad, se apunta a cualquier plan y tiene un don para animar a un grupo que se había quedado sin energía. Si alguien propone un viaje de última hora, el Caballo ya está haciendo la maleta.
 
 Es directo y honesto: dice lo que piensa sin rodeos. Aprende rápido, se adapta a los cambios y disfruta de la variedad. Su independencia es una gran fortaleza, porque le permite tomar decisiones valientes y seguir su propio camino aunque otros no lo entiendan.
 
@@ -20,7 +20,7 @@ A veces evita los compromisos a largo plazo por miedo a perder libertad, y su fr
 
 En el amor, el Caballo es apasionado y espontáneo. Se enamora rápido e intensamente, y le encanta compartir aventuras con su pareja. Necesita una relación que respire: confianza, espacio personal y la sensación de que el vínculo es una elección diaria, no una obligación.
 
-Sus afinidades, según el sitio, son el [Tigre](/es/zodiaco-chino/tigre/), la [Cabra](/es/zodiaco-chino/cabra/) y el [Conejo](/es/zodiaco-chino/conejo/). Con el Tigre comparte energía, valentía y amor por la libertad: es una pareja que se impulsa mutuamente. La Cabra aporta calidez y sensibilidad, y le da al Caballo un lugar al que volver. El Conejo, tranquilo y diplomático, equilibra su impulsividad con suavidad.
+Sus mejores afinidades son el [Tigre](/es/zodiaco-chino/tigre/), la [Cabra](/es/zodiaco-chino/cabra/) y el [Conejo](/es/zodiaco-chino/conejo/). Con el Tigre comparte energía, valentía y amor por la libertad: es una pareja que se impulsa mutuamente. La Cabra aporta calidez y sensibilidad, y le da al Caballo un lugar al que volver. El Conejo, tranquilo y diplomático, equilibra su impulsividad con suavidad.
 
 Las combinaciones más difíciles son con la Rata, el Buey y el Gallo. Con la Rata existe el choque clásico del zodiaco chino: dos signos opuestos en ritmo y prioridades. El Buey busca rutina y estabilidad, justo lo que al Caballo le pesa, y el Gallo, perfeccionista y crítico, puede sentir que el Caballo es poco fiable. Cualquier pareja concreta puede analizarse en la [comparación de signos del zodiaco chino](/es/comparar-zodiaco-chino/).
 
@@ -54,10 +54,10 @@ El 17 de febrero de 2026 empezó el año del Caballo de Fuego, que terminará el
 
 El 6 de febrero de 2027 termina tu propio año y empieza el de la Cabra de Fuego, Ding Wei, que durará hasta el 25 de enero de 2028. Para el Caballo es un relevo amable: en la tradición china, Caballo y Cabra forman una de las «seis armonías», la relación conocida como «amigo secreto». Es un vínculo discreto, de apoyo mutuo más que de entusiasmo compartido, y encaja con que la Cabra ya figure entre tus afinidades en esta página.
 
-Después de un año que te pedía hacer balance, el de la Cabra cambia de tempo. El fuego sigue presente, pero en su versión yin: más suave, más hacia dentro. Para un signo que vive con el acelerador pisado, eso puede sentirse como un descanso merecido o como una pequeña impaciencia. Las dos reacciones dicen algo de ti.
+Después de un año que te pedía hacer balance, el de la Cabra cambia de ritmo. El fuego sigue presente, pero en su versión yin: más suave, más hacia dentro. Para un signo que vive con el acelerador pisado, eso puede sentirse como un descanso merecido o como una pequeña impaciencia. Las dos reacciones dicen algo de ti.
 
 En el amor, el amigo secreto es una buena imagen para el año: lo que cuenta es la complicidad callada, el apoyo que no necesita testigos. Pregúntate qué vínculos has descuidado mientras corrías y cuáles te gustaría cuidar con más constancia. En el trabajo, el año valora la paciencia y la colaboración. Puede ser un buen periodo para terminar lo que empezaste en 2026 en lugar de abrir otro frente.
 
-En el cuidado propio, la Cabra invita a bajar el ritmo sin pararte del todo: dormir bien entre viaje y viaje, cuidar tu cuerpo sin convertirlo en otra competición, tener en casa un espacio que te descanse de verdad.
+En el cuidado propio, la Cabra invita a bajar el ritmo sin pararte del todo: dormir bien entre viaje y viaje, cuidar tu cuerpo sin convertirlo en otra competición, tener en casa un espacio donde descansar de verdad.
 
 Una sugerencia práctica: haz una lista de los proyectos que abriste durante tu año del Caballo y marca cuál te sigue importando. Dedícale una tarde fija por semana hasta cerrarlo.

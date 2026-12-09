@@ -12,7 +12,7 @@ That ambiguity is the heart of the card. The five figures are not an army agains
 
 Reversed, the Five of Wands in love is often less about shouting and more about silence. The arguments have stopped, but not because anything was settled: one partner gave up on the topic, or both learned to steer around it. The weekly fight about chores turns into a cold distribution of tasks; the debate about where to spend the holidays turns into separate plans. On the surface it looks calm, yet the friction has only moved underground.
 
-For singles, the reversed card can describe dating as a competition you no longer want to play: comparing yourself with others in the apps, or dropping out the moment interest becomes mutual and therefore a little risky. It can also point to rivalry fading because you have stopped trying to win someone who keeps you guessing. In both cases the card is not a sentence passed; it suggests naming the conflict calmly, one topic at a time. Its upright side is explored in [the Five of Wands in love and relationships](/en/guide/cards/five-of-wands-tarot-love/).
+For singles, the reversed card can describe dating as a competition you no longer want to enter: comparing yourself with others in the apps, or dropping out the moment interest becomes mutual and therefore a little risky. It can also point to rivalry fading because you have stopped trying to win someone who keeps you guessing. In both cases the card is not a verdict; it suggests naming the conflict calmly, one topic at a time. Its upright side is explored in [the Five of Wands in love and relationships](/en/guide/cards/five-of-wands-tarot-love/).
 
 ## Five of Wands as feelings
 
@@ -26,7 +26,7 @@ Reversed, the card can mean they are tired of the back-and-forth and want peace 
 
 ## Five of Wands as your card of the day
 
-As your card of the day, the Five of Wands prepares you for a lively, perhaps slightly chaotic day. Meetings where everyone talks at once, group chats with five opinions, a sibling who wants to argue about something small. Watch whether a disagreement is actually about the topic or about who gets the last word. A small practical step: before you answer in a heated discussion, repeat back what the other person said in one sentence. It often turns a scrum into a conversation. You can draw a new card tomorrow with the [daily card](/en/daily-card/).
+As your card of the day, the Five of Wands prepares you for a lively, perhaps slightly chaotic day: meetings where everyone talks at once, group chats with five opinions, a sibling who wants to argue about something small. Watch whether a disagreement is actually about the topic or about who gets the last word. A small practical step: before you answer in a heated discussion, repeat back what the other person said in one sentence. It often turns a scrum into a conversation. You can draw a new card tomorrow with the [daily card](/en/daily-card/).
 
 ## Five of Wands as a person
 
@@ -54,4 +54,4 @@ When you are torn between options, the card often mirrors the noise in your head
 
 ### What does the Five of Wands mean with the Six of Wands?
 
-The pair tells a short story: struggle, then a win. The Five shows the scramble of competition; the [Six of Wands](/en/lexicon/six-of-wands-tarot-lexikon/) shows the rider who comes out of it recognised. In a reading the combination often suggests that the current friction can lead to a visible success, provided you keep your focus on the goal rather than on the rivals around you.
+The pair tells a short story: struggle, then a win. The Five shows the scramble of competition; the [Six of Wands](/en/lexicon/six-of-wands-tarot-lexikon/) shows the rider who comes out of it recognized. In a reading the combination often suggests that the current friction can lead to a visible success, provided you keep your focus on the goal rather than on the rivals around you.

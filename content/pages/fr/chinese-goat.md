@@ -1,6 +1,6 @@
 ---
 title: Signe chinois de la Chèvre : caractère, amour et années
-metaDescription: La Chèvre dans l'astrologie chinoise : sensibilité, créativité, zones d'ombre, compatibilités amoureuses, travail et argent, années de la Chèvre avec leur élément et regard sur 2026.
+metaDescription: La Chèvre en astrologie chinoise : sensibilité, créativité, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 La Chèvre, huitième signe du zodiaque chinois, est celui de la sensibilité, de la créativité et de la douceur. Selon les traductions, on la nomme parfois aussi Mouton ou Bélier, car le caractère chinois désigne ces animaux de façon générale. Les personnes nées sous ce signe cherchent avant tout l'harmonie et la beauté, dans leurs relations comme dans leur environnement.
 
@@ -26,13 +26,13 @@ Les relations sont jugées plus délicates avec le Buffle, le Tigre et le Chien.
 
 ### Travail et argent
 
-La Chèvre se sent à sa place dans les métiers créatifs ou bienveillants : arts, artisanat, design, musique, jardinage, soin, accompagnement, éducation des jeunes enfants, métiers de bouche. Elle donne le meilleur d'elle-même dans une équipe respectueuse, avec des délais raisonnables et une reconnaissance de sa sensibilité. La concurrence féroce et les ambiances froides l'épuisent.
+La Chèvre se sent à sa place dans les métiers créatifs ou bienveillants : arts, artisanat, design, musique, jardinage, soin, accompagnement, éducation des jeunes enfants, métiers de bouche. Elle donne le meilleur d'elle-même dans une équipe respectueuse, avec des délais raisonnables, là où sa sensibilité est reconnue. La concurrence féroce et les ambiances froides l'épuisent.
 
 Avec l'argent, elle peut être généreuse au point de s'oublier, ou dépenser pour le confort et la beauté. Elle n'aime pas vraiment s'occuper des chiffres. Un budget simple, revu régulièrement avec une personne de confiance, l'aide à garder une sécurité qui la rassure.
 
 ### Années de la Chèvre et éléments
 
-Voici les années de la Chèvre entre 1924 et 2032 :
+Voici les années de la Chèvre entre 1924 et 2032, avec leur élément :
 
 - 1931 – Chèvre de Métal
 - 1943 – Chèvre d'Eau
@@ -48,11 +48,11 @@ L'année chinoise débute au Nouvel An chinois, entre le 21 janvier et le 20 fé
 
 ### La Chèvre en 2026, année du Cheval de Feu
 
-L'année du Cheval de Feu a commencé le 17 février 2026 et cédera la place à ta propre année, celle de la Chèvre de Feu, le 6 février 2027. Le Cheval figure parmi tes signes compatibles, ce qui donne à 2026 un climat plutôt porteur pour toi. Tu peux t'appuyer sur son énergie pour oser une décision que tu repousses, sans pour autant adopter un rythme qui n'est pas le tien. C'est aussi un bon moment pour réfléchir à ce que tu souhaites cultiver avant d'entrer dans ton année. L'[horoscope chinois](/fr/horoscope-chinois/) t'accompagne dans cette réflexion, et tu peux relier ton signe à ton signe solaire parmi les [douze signes du zodiaque](/fr/signes-zodiacaux/).
+L'année du Cheval de Feu a commencé le 17 février 2026 et cédera la place à ta propre année, celle de la Chèvre de Feu, le 6 février 2027. Le Cheval figure parmi tes signes compatibles, ce qui donne à 2026 un climat plutôt porteur pour toi. Tu peux t'appuyer sur son énergie pour oser une décision que tu repousses, sans pour autant adopter un rythme qui n'est pas le tien. C'est aussi un bon moment pour réfléchir à ce que tu souhaites cultiver avant d'entrer dans ton année. L'[horoscope chinois](/fr/horoscope-chinois/) t'accompagne dans cette réflexion, et tu peux aussi faire le lien avec ton signe solaire occidental en consultant les [douze signes du zodiaque](/fr/signes-zodiacaux/).
 
 ### La Chèvre en 2027, année de ton propre signe
 
-Le 6 février 2027 commence ta propre année, celle de la Chèvre de Feu, tige et branche *Ding Wei*, qui durera jusqu'au 25 janvier 2028. La dernière fois que cette combinaison s'est présentée, c'était en 1967. Dans la tradition chinoise, l'année de son propre signe, le *běnmìngnián*, n'est pas une année de chance garantie, mais une période où l'on avance avec prudence et attention. Beaucoup portent alors du rouge, un bracelet, une écharpe ou un vêtement, comme symbole de protection.
+Le 6 février 2027 commence ta propre année, celle de la Chèvre de Feu (tronc céleste et branche terrestre *Ding Wei*), qui durera jusqu'au 25 janvier 2028. La dernière fois que cette combinaison s'est présentée, c'était en 1967. Dans la tradition chinoise, l'année de son propre signe, le *běnmìngnián*, n'est pas une année de chance garantie, mais une période où l'on avance avec prudence et attention. Beaucoup portent alors du rouge (un bracelet, une écharpe, un vêtement) comme symbole de protection.
 
 Pour toi, qui hésites parfois longtemps avant de choisir, cette prudence peut sembler familière. La nuance est importante : avancer avec soin n'est pas la même chose que ne pas avancer. L'année peut t'inviter à prendre des décisions plus modestes, mais à les assumer pleinement.
 

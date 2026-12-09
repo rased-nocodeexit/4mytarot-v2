@@ -41,6 +41,7 @@ import { getLocalizedSuitElement, getLocalizedSuitName, type TarotCardData } fro
 import type { TarotCardTranslationResolved } from '@core/data/tarotTranslations'
 import { calculateSuitDistribution, getCardEnergyImpulse, getSuitEnergyImpulse } from '@core/utils/cardEnergyAnalysis'
 import { calculateCombinedHarmony } from '@core/utils/elementHarmony'
+import { openingQuoteMark, quoteText } from '@core/i18n/quotes'
 import { accountApi, useAccount, type ReadingUnlock } from '@/features/session/client'
 import { I18nProvider, useI18n } from '@/i18n/client'
 import type { Locale } from '@/routes/locales'
@@ -424,10 +425,10 @@ function ResultView({
             aria-label={t('legung.result.yourQuestion')}
           >
             <span aria-hidden className="absolute -top-4 right-5 font-serif text-[8rem] leading-none text-accent/15">
-              „
+              {openingQuoteMark(locale)}
             </span>
             <p className="relative text-[0.7rem] font-bold uppercase tracking-[0.18em] text-ink-muted">{t('legung.result.yourQuestion')}:</p>
-            <p className="relative mt-2 font-serif text-2xl leading-snug text-ink">„{question}“</p>
+            <p className="relative mt-2 font-serif text-2xl leading-snug text-ink">{quoteText(locale, question)}</p>
           </section>
 
           {context && sun ? (
@@ -552,7 +553,7 @@ function ResultView({
                         <Lightbulb className="size-4" aria-hidden />
                         {mirror.reflectionTitle}
                       </h4>
-                      <p className="font-serif text-lg italic">„{mirror.reflectionQuestion}“</p>
+                      <p className="font-serif text-lg italic">{quoteText(locale, mirror.reflectionQuestion)}</p>
                     </div>
                   </>
                 ) : (
@@ -564,7 +565,7 @@ function ResultView({
                       <SummaryCard card={cards[2]} label={label} fallback="future" />.
                     </p>
                     <p className="font-serif text-xl leading-snug text-ink">
-                      {summary.conclusion} „{topicLabel}“.
+                      {summary.conclusion} {quoteText(locale, topicLabel)}.
                     </p>
                   </>
                 )}
@@ -679,7 +680,7 @@ function ResultView({
               </span>
               <h3 className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-uv-200">{t('legung.result.closingImpulse.title')}</h3>
               <blockquote className="mx-auto max-w-2xl font-serif text-2xl font-[450] italic leading-snug text-white sm:text-[2rem]">
-                „{closingImpulse}“
+                {quoteText(locale, closingImpulse)}
               </blockquote>
               <div className="mx-auto mt-10 grid max-w-3xl gap-3 text-left sm:grid-cols-2">
                 <div className="rounded-2xl bg-white/[0.06] p-5 ring-1 ring-white/10 sm:col-span-2">

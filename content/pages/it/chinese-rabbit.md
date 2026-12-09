@@ -19,7 +19,7 @@ Lo caratterizzano soprattutto:
 
 Il desiderio di pace può diventare fuga dal conflitto. Il Coniglio a volte preferisce tacere piuttosto che dire una verità scomoda, e accumula malumori che poi esplodono in un momento inatteso o si traducono in un silenzioso allontanamento. Può essere molto sensibile alle critiche, esitante davanti alle scelte importanti e incline a rimandare.
 
-Un esercizio utile: scrivere ciò che vorresti dire prima di una conversazione difficile. Mettere ordine nei pensieri aiuta il Coniglio a esprimere un disaccordo senza sentirsi aggressivo.
+Un esercizio utile: prima di una conversazione difficile, mettere per iscritto ciò che si vuole dire. Mettere ordine nei pensieri aiuta il Coniglio a esprimere un disaccordo senza sentirsi aggressivo.
 
 ### Il Coniglio in amore
 
@@ -63,6 +63,6 @@ L'anno del Cavallo di Fuoco è iniziato il 17 febbraio 2026 e terminerà il 5 fe
 
 Dal 6 febbraio 2027 al 25 gennaio 2028 si vive l'anno della Capra di Fuoco, un anno yin che, dopo il rumore del Cavallo, riporta in primo piano la quiete, la bellezza e la cura delle relazioni. Per il Coniglio è un'atmosfera familiare: Coniglio, Capra e Maiale formano un triangolo di armonia, un gruppo di segni che la tradizione considera affini per indole. Non significa che tutto andrà liscio, ma che il tono dell'anno somiglia al tuo.
 
-Proprio per questo vale la pena osservare un rischio: quando l'ambiente è gentile, è più facile rimandare le conversazioni scomode. In amore l'anno può essere un buon momento per dare spazio ai rituali che ami, una cena curata, un fine settimana senza impegni, ma anche per dire con calma ciò che da tempo tieni per te. Nel lavoro il clima collaborativo può valorizzare i ruoli di mediazione e i progetti legati all'estetica; chiediti però se scegli un incarico perché ti interessa o perché ti evita un conflitto. Sul piano personale, la Capra invita alla creatività senza scopo: disegnare, cucinare, risistemare un angolo di casa sono modi concreti per ritrovare equilibrio dopo un anno vissuto a un ritmo che non era il tuo.
+Proprio per questo vale la pena osservare un rischio: quando l'ambiente è gentile, è più facile rimandare le conversazioni scomode. In amore l'anno può essere un buon momento per dare spazio ai rituali che ami (una cena curata, un fine settimana senza impegni), ma anche per dire con calma ciò che da tempo tieni per te. Nel lavoro il clima collaborativo può valorizzare i ruoli di mediazione e i progetti legati all'estetica; chiediti però se scegli un incarico perché ti interessa o perché ti evita un conflitto. Sul piano personale, la Capra invita alla creatività senza scopo: disegnare, cucinare, risistemare un angolo di casa sono modi concreti per ritrovare equilibrio dopo un anno vissuto a un ritmo che non era il tuo.
 
-Prova così: scegli un desiderio che rimandi da anni, un corso, un viaggio, un cambiamento in casa, e dividilo in tre passi piccoli da compiere entro l'estate. L'armonia dell'anno può sostenere la tua prudenza invece di trasformarla in attesa. Prendilo come uno spunto di riflessione, non come una promessa.
+Prova così: scegli un desiderio che rimandi da anni (un corso, un viaggio, un cambiamento in casa) e dividilo in tre passi piccoli da compiere entro l'estate. L'armonia dell'anno può sostenere la tua prudenza invece di trasformarla in attesa. Prendilo come uno spunto di riflessione, non come una promessa.

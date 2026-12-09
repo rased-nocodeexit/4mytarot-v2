@@ -1,5 +1,5 @@
 ---
-title: Nove di Coppe Tarocchi: carta dei desideri, sì o no e amore
+title: Nove di Coppe nei tarocchi: carta dei desideri, sì o no
 metaDescription: Il Nove di Coppe dice sì, è la carta dei desideri. Cosa significa come sentimenti, come persona e rovesciato in amore, quando la gioia resta di facciata.
 ---
 ## Simbolismo del Nove di Coppe
@@ -12,7 +12,7 @@ Per questo il Nove di Coppe è chiamato spesso "la carta dei desideri". Le bracc
 
 Il Nove di Coppe rovesciato in amore descrive spesso una soddisfazione incompleta. In coppia, può indicare una relazione che sulla carta ha tutto, come la casa, i progetti e le foto belle da mostrare, ma in cui uno dei due si sente solo. Altre volte segnala il rischio opposto: ottenere ciò che si desiderava, per esempio andare a vivere insieme, e scoprire che non porta la felicità immaginata. Non è un fallimento; è l'occasione per chiedersi che cosa si cercasse davvero dietro quel traguardo.
 
-Per chi è single, la carta rovesciata può parlare di aspettative molto alte o di una lista di requisiti così lunga che nessuno la supera. Può anche descrivere un certo autocompiacimento: stare bene con se stessi è prezioso, ma a volte diventa un modo per non rischiare. Un esercizio utile è distinguere i desideri che vengono da te da quelli presi in prestito dai social o dalle aspettative altrui. La lettura dritta è approfondita nella guida [il Nove di Coppe in amore e i desideri realizzati](/it/guida/carte/nove-di-coppe-tarot-amore/).
+Per chi è single, la carta rovesciata può parlare di aspettative molto alte o di una lista di requisiti così lunga che nessuno la supera. Può anche descrivere un certo autocompiacimento: stare bene con se stessi è prezioso, ma a volte diventa un modo per non rischiare. Un esercizio utile è distinguere i desideri che vengono da te da quelli presi in prestito dai social o dalle aspettative altrui. La lettura dritta è approfondita nella guida al [Nove di Coppe in amore e i desideri realizzati](/it/guida/carte/nove-di-coppe-tarot-amore/).
 
 ## Nove di Coppe come sentimenti
 

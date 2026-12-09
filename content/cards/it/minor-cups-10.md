@@ -1,5 +1,5 @@
 ---
-title: Dieci di Coppe Tarocchi: sì o no, persona e amore rovesciato
+title: Dieci di Coppe nei tarocchi: sì o no e rovesciato in amore
 metaDescription: Il Dieci di Coppe dice sì: armonia, casa, felicità condivisa. Cosa significa come sentimenti, come persona e rovesciato in amore, se l'ideale pesa sulla coppia.
 ---
 ## Simbolismo del Dieci di Coppe
@@ -12,7 +12,7 @@ L'arcobaleno, che compare dopo la pioggia, è un segno di pace ritrovata: la gio
 
 Rovesciato, il Dieci di Coppe in amore parla spesso della distanza tra la famiglia immaginata e quella reale. In coppia può emergere quando i progetti condivisi, come una casa, un figlio o un matrimonio, cominciano a pesare più di quanto uniscano, o quando una delle due famiglie d'origine prende troppo spazio. Pensa alle discussioni ricorrenti su dove passare le feste o su quanto spesso vedere i genitori. La carta non dice che l'armonia è perduta; invita a smettere di inseguire un'immagine perfetta e a parlare di ciò che ciascuno considera davvero "casa".
 
-Per chi è single, il Dieci di Coppe rovesciato può indicare una pressione esterna, quella dei parenti che chiedono "e tu quando ti sistemi?", oppure un ideale di famiglia così preciso da rendere difficile accogliere persone reali. Può anche invitarti a riconoscere la famiglia scelta che hai già: amici, coinquilini, una comunità. Il significato dritto è descritto nella guida [il Dieci di Coppe in amore e felicità](/it/guida/carte/dieci-di-coppe-tarot-amore/).
+Per chi è single, il Dieci di Coppe rovesciato può indicare una pressione esterna, quella dei parenti che chiedono "e tu quando ti sistemi?", oppure un ideale di famiglia così preciso da rendere difficile accogliere persone reali. Può anche invitarti a riconoscere la famiglia scelta che hai già: amici, coinquilini, una comunità. Il significato dritto è descritto nella guida al [Dieci di Coppe in amore e felicità](/it/guida/carte/dieci-di-coppe-tarot-amore/).
 
 ## Dieci di Coppe come sentimenti
 

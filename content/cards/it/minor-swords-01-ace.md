@@ -1,5 +1,5 @@
 ---
-title: Asso di Spade Tarocchi: sì o no, sentimenti e chiarezza
+title: Asso di Spade nei tarocchi: sì o no, sentimenti, chiarezza
 metaDescription: L'Asso di Spade dice sì quando cerchi chiarezza. Cosa significa come sentimenti e come carta del giorno, e perché rovesciato in amore chiede parole oneste.
 ---
 ## Simbolismo dell'Asso di Spade

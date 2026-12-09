@@ -30,7 +30,7 @@ Tiré comme carte du jour, le Neuf de Pentacles t'invite à savourer quelque cho
 
 ## Neuf de Pentacles en tant que personne
 
-En tant que personne, le Neuf de Pentacles décrit quelqu'un qui s'est fait une vie à sa mesure. Derrière cette aisance, il y a souvent des années de travail patient, et cela se sent dans sa façon de choisir : peu de choses, mais de qualité. On reconnaît cette personne à son goût pour les beaux objets, les rituels soignés, un intérieur où chaque détail a été pensé. Ses forces : l'autonomie, la discipline, une élégance tranquille et la capacité de dire non sans se justifier. Son ombre : un perfectionnisme qui tient les autres à distance, une difficulté à demander de l'aide, parfois l'impression que montrer un besoin serait une faiblesse. Elle gagne à se rappeler que l'indépendance n'interdit pas de recevoir.
+En tant que personne, le Neuf de Pentacles décrit quelqu'un qui s'est fait une vie à sa mesure. Derrière cette aisance, il y a souvent des années de travail patient, et cela se sent dans sa façon de choisir : peu de choses, mais de qualité. On reconnaît cette personne à son goût pour les beaux objets, les rituels soignés, un intérieur où chaque détail a été pensé. Ses forces : l'autonomie, la discipline, une élégance tranquille et la capacité de dire non sans se justifier. Sa part d'ombre : un perfectionnisme qui tient les autres à distance, une difficulté à demander de l'aide, parfois l'impression que montrer un besoin serait une faiblesse. Elle gagne à se rappeler que l'indépendance n'interdit pas de recevoir.
 
 ## Neuf de Pentacles : santé et bien-être
 

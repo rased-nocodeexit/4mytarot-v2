@@ -1,5 +1,5 @@
 ---
-title: Gli Amanti Tarocchi: sentimenti, sì/no e rovesciati in amore
+title: Gli Amanti nei tarocchi: sentimenti, sì o no, rovesciati
 metaDescription: Gli Amanti nei tarocchi tendono al sì. Scopri cosa dicono come sentimenti e come persona, e perché rovesciati in amore parlano di valori che non coincidono.
 ---
 ## Simbolismo degli Amanti
@@ -12,7 +12,7 @@ La scena richiama il giardino dell'Eden, e ogni elemento aggiunge una sfumatura.
 
 Rovesciati, Gli Amanti raramente annunciano una rottura improvvisa. Più spesso mostrano due persone che vogliono cose diverse senza dirselo: una sogna di trasferirsi in un'altra città, l'altra ha appena firmato un contratto a tempo indeterminato; una parla di figli, l'altra cambia discorso. In coppia, la carta chiede anche chi sta davvero decidendo. Un "abbiamo scelto" che in realtà è la scelta di uno solo, accettata per quieto vivere, alla lunga pesa su entrambi.
 
-Per chi è single, la carta rovesciata può indicare l'abitudine a scegliere partner che sembrano perfetti sulla carta ma non ti somigliano nei valori. Oppure una situazione in bilico tra due persone, in cui tenere aperte entrambe le porte ti evita di capire cosa vuoi. Non è una condanna: è l'invito a dare un nome a ciò che per te non è negoziabile. Per il lato dritto della carta trovi una guida su [il significato degli Amanti in amore e nelle relazioni](/it/guida/carte/gli-amanti-tarot-amore/).
+Per chi è single, la carta rovesciata può indicare l'abitudine a scegliere partner che sembrano perfetti sulla carta ma non ti somigliano nei valori. Oppure una situazione in bilico tra due persone, in cui tenere aperte entrambe le porte ti evita di capire cosa vuoi. Non è una condanna: è l'invito a dare un nome a ciò che per te non è negoziabile. Per il lato dritto della carta trovi una guida sul [significato degli Amanti in amore e nelle relazioni](/it/guida/carte/gli-amanti-tarot-amore/).
 
 ## Gli Amanti come sentimenti
 

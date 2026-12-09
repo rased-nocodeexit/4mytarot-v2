@@ -1,10 +1,10 @@
 ---
-title: Ten of Swords Tarot: Yes or No, Reversed Love & as Feelings
+title: Ten of Swords Tarot: Yes or No, Feelings & Reversed in Love
 metaDescription: The Ten of Swords gives a clear no to holding on. See it as feelings, as a person and reversed in love, where it often marks the slow climb after an ending.
 ---
 ## Ten of Swords symbolism: what the card shows
 
-The Ten of Swords in the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, is one of the most dramatic images of the Minor Arcana. A figure lies face down on the shore with ten swords standing in their back, a red cloth draped over part of the body. Above, the sky is black. Yet along the horizon a band of golden light is breaking, and beyond the figure lie still water and distant hills. One hand rests with its fingers in a gesture often compared to a sign of blessing.
+The Ten of Swords in the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, is one of the most dramatic images of the Minor Arcana. A figure lies face down on the shore with ten swords driven into their back, a red cloth draped over part of the body. Above, the sky is black. Yet along the horizon a band of golden light is breaking, and beyond the figure lie still water and distant hills. One hand rests with its fingers in a gesture often compared to a sign of blessing.
 
 The card is deliberately exaggerated. One sword would have been enough; ten say that this is complete, that there is nothing more to lose here. Ten is the final number of the suit, the point where the suit of air and thought has run its full course. That is why the light on the horizon matters as much as the swords: the night is ending, and the calm water suggests that the storm is over. The card shows the bottom of a cycle and, in the same picture, the first sign of the next day.
 
@@ -22,15 +22,15 @@ Reversed, it can suggest that they are slowly recovering and may look at the con
 
 ## Ten of Swords: yes or no?
 
-**No** – the Ten of Swords answers no, and it is one of the clearest no's in the deck. It usually means that the thing you are asking about has already run its course, or that pushing further would only add another sword. It answers questions such as "Should I give it one more try?" or "Can I still save this project?" with a calm suggestion to accept the ending and save your strength for what comes next. Reversed, the no remains, but the focus shifts to recovery. A single card for your own question is waiting in the [one-card yes or no tarot](/en/yes-no-tarot/).
+**No** – the Ten of Swords answers no, and it is one of the clearest noes in the deck. It usually means that the thing you are asking about has already run its course, or that pushing further would only add another sword. It answers questions such as "Should I give it one more try?" or "Can I still save this project?" with a calm suggestion to accept the ending and save your strength for what comes next. Reversed, the no remains, but the focus shifts to recovery. A single card for your own question is waiting in the [one-card yes or no tarot](/en/yes-no-tarot/).
 
 ## Ten of Swords as your card of the day
 
-As your card of the day, the Ten of Swords is less ominous than it looks. It often points to something that has reached its limit: a long week, an argument you are tired of having, a plan that clearly will not work. Today asks you to stop pushing and call it what it is. One practical action: choose one thing you have been forcing and officially let it go, for example by cancelling an obligation or closing a draft you will never finish. Notice the relief that follows. For a new card tomorrow, use the [free daily card](/en/daily-card/).
+As your card of the day, the Ten of Swords is less ominous than it looks. It often points to something that has reached its limit: a long week, an argument you are tired of having, a plan that clearly will not work. Today asks you to stop pushing and call it what it is. One practical action: choose one thing you have been forcing and officially let it go, for example by canceling an obligation or closing a draft you will never finish. Notice the relief that follows. For a new card tomorrow, use the [free daily card](/en/daily-card/).
 
 ## Ten of Swords as a person
 
-As a person, the Ten of Swords describes someone who has been through a great deal and is still here. They often have a dark, honest sense of humour, little patience for pretence and real compassion for others in crisis, because they know what rock bottom feels like. Their strength is resilience earned the hard way. The shadow side is a tendency to expect the worst or to tell their life as a series of betrayals, which can keep them in the role of the one who is always hurt. When this card describes you, it asks whether you are ready to look up and see the light on the horizon.
+As a person, the Ten of Swords describes someone who has been through a great deal and is still here. They often have a dark, honest sense of humor, little patience for pretence and real compassion for others in crisis, because they know what rock bottom feels like. Their strength is resilience earned the hard way. The shadow side is a tendency to expect the worst or to tell their life as a series of betrayals, which can keep them in the role of the one who is always hurt. When this card describes you, it asks whether you are ready to look up and see the light on the horizon.
 
 ## Ten of Swords for health and wellbeing
 
@@ -54,4 +54,4 @@ Both cards speak of endings, so together they are a strong signal that something
 
 ### What does the Ten of Swords mean in a decision?
 
-In a decision reading, the Ten of Swords rarely recommends the option that requires holding on. It often favours ending a commitment that has already cost you too much, even if leaving feels like failure. The card also suggests not deciding while you are at your most exhausted; rest first, then choose. For more on using this card in choices, read [the Ten of Swords in decisions](/en/guide/cards/ten-of-swords-tarot-decision/).
+In a decision reading, the Ten of Swords rarely recommends the option that requires holding on. It often favors ending a commitment that has already cost you too much, even if leaving feels like failure. The card also suggests not deciding while you are at your most exhausted; rest first, then choose. For more on using this card in choices, read [the Ten of Swords in decisions](/en/guide/cards/ten-of-swords-tarot-decision/).

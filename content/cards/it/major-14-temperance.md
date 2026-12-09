@@ -1,5 +1,5 @@
 ---
-title: La Temperanza tarocchi: come persona, sentimenti e sì o no
+title: La Temperanza nei tarocchi: come persona, sentimenti, sì o no
 metaDescription: La Temperanza dice sì, ma con calma. Cosa indica come sentimenti, come persona e rovesciata in amore, quando in coppia uno dà molto più dell'altro.
 ---
 ## Simbolismo della Temperanza

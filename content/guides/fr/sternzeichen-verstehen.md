@@ -6,7 +6,7 @@ Pour comprendre les signes astrologiques, les éléments sont la meilleure porte
 
 ## Les 12 signes astrologiques et leurs dates
 
-Les dates ci-dessous sont celles qu'on utilise en astrologie occidentale. Elles peuvent varier d'un jour d'une année à l'autre, parce que le Soleil n'entre pas dans un signe exactement à la même heure chaque année.
+Les dates ci-dessous sont celles qu'on utilise en astrologie occidentale. Elles peuvent varier d'un jour selon les années, parce que le Soleil n'entre pas dans un signe exactement à la même heure chaque année.
 
 - **Bélier** : 21 mars – 19 avril
 - **Taureau** : 20 avril – 20 mai
@@ -21,7 +21,7 @@ Les dates ci-dessous sont celles qu'on utilise en astrologie occidentale. Elles 
 - **Verseau** : 20 janvier – 18 février
 - **Poissons** : 19 février – 20 mars
 
-Si tu es né à la frontière entre deux signes, par exemple un 20 avril ou un 22 novembre, seule l'heure et le lieu de naissance permettent de trancher. Tu trouveras le portrait détaillé de chaque signe dans la page [les 12 signes du zodiaque](/fr/signes-zodiacaux/).
+Si tu es né à la frontière entre deux signes, par exemple un 20 avril ou un 22 novembre, seuls l'heure et le lieu de naissance permettent de trancher. Tu trouveras le portrait détaillé de chaque signe dans la page [les 12 signes du zodiaque](/fr/signes-zodiacaux/).
 
 ## Les signes dans l'ordre : pourquoi le Bélier commence
 
@@ -70,7 +70,7 @@ Chaque signe est associé à une planète dite maîtresse, qui colore son caract
 
 On voit que Vénus gouverne à la fois le Taureau (plaisir des sens) et la [Balance](/fr/signes-zodiacaux/balance/) (harmonie des relations) : la même planète, exprimée par deux éléments différents.
 
-## Signe solaire, lune et ascendant
+## Signe solaire, Lune et ascendant
 
 Quand on dit « je suis Scorpion », on parle du signe solaire : la position du Soleil à ta naissance. C'est la couche la plus connue, mais pas la seule.
 
@@ -78,15 +78,15 @@ Quand on dit « je suis Scorpion », on parle du signe solaire : la position du 
 - **Le signe lunaire** décrit la vie émotionnelle, les besoins de sécurité, les réactions spontanées. Tu peux explorer cette couche avec [les 12 signes lunaires](/fr/signes-lunaires/).
 - **L'ascendant** est le signe qui se levait à l'horizon à l'instant de ta naissance. Il demande l'heure exacte et décrit plutôt ta manière d'entrer en contact avec le monde.
 
-C'est pourquoi deux personnes du même signe solaire peuvent se ressembler si peu : un Cancer avec une lune en Bélier ne vit pas ses émotions comme un Cancer avec une lune en Poissons.
+C'est pourquoi deux personnes du même signe solaire peuvent se ressembler si peu : un Cancer avec la Lune en Bélier ne vit pas ses émotions comme un Cancer avec la Lune en Poissons.
 
 ## 12 ou 13 signes ? Ophiuchus et la précession
 
-Régulièrement, on lit que « les signes ont changé » ou qu'il existe un treizième signe, le Serpentaire (Ophiuchus). Voici ce qu'il en est.
+On lit régulièrement que « les signes ont changé » ou qu'il existe un treizième signe, le Serpentaire (Ophiuchus). Voici ce qu'il en est.
 
 L'astrologie occidentale utilise le zodiaque dit tropical : douze secteurs égaux de 30 degrés, calés sur l'équinoxe de printemps, et non sur les constellations du ciel. Or l'axe de la Terre oscille lentement, sur un cycle d'environ 26 000 ans : c'est la précession des équinoxes. Depuis l'Antiquité, les constellations se sont donc décalées d'environ un signe par rapport aux saisons.
 
-Le Serpentaire est une constellation que le Soleil traverse réellement, vers la fin novembre et le début décembre. Mais les constellations astronomiques ont des tailles inégales, alors que les signes astrologiques sont des divisions égales de l'année. Les dates de ton signe tropical n'ont donc pas changé ; ce sont deux systèmes différents qui portent les mêmes noms. Pour une réflexion plus large sur ce que l'astrologie peut et ne peut pas dire, lis notre guide sur [les limites de l'astrologie](/fr/guide/astrologie-grenzen/).
+Le Serpentaire est une constellation que le Soleil traverse réellement, entre fin novembre et mi-décembre. Mais les constellations astronomiques ont des tailles inégales, alors que les signes astrologiques sont des divisions égales de l'année. Les dates de ton signe tropical n'ont donc pas changé ; ce sont deux systèmes différents qui portent les mêmes noms. Pour une réflexion plus large sur ce que l'astrologie peut et ne peut pas dire, lis notre guide sur [les limites de l'astrologie](/fr/guide/astrologie-grenzen/).
 
 ## La compatibilité des éléments
 
@@ -107,7 +107,7 @@ L'astrologie occidentale compte douze signes, chacun couvrant 30 degrés du zodi
 
 ### Quel est l'élément de mon signe ?
 
-Bélier, Lion et Sagittaire sont de feu ; Taureau, Vierge et Capricorne de terre ; Gémeaux, Balance et Verseau d'air ; Cancer, Scorpion et Poissons d'eau. Ton élément solaire n'est qu'une partie du tableau : ta lune et ton ascendant peuvent appartenir à d'autres éléments.
+Bélier, Lion et Sagittaire sont de feu ; Taureau, Vierge et Capricorne de terre ; Gémeaux, Balance et Verseau d'air ; Cancer, Scorpion et Poissons d'eau. Ton élément solaire n'est qu'une partie du tableau : ta Lune et ton ascendant peuvent appartenir à d'autres éléments.
 
 ### Que veut dire cardinal, fixe ou mutable ?
 

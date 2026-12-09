@@ -1,10 +1,10 @@
 ---
-title: Dix de Coupes Tarot : sentiments, personne, amour inversé
+title: Dix de Coupes Tarot : sentiments, oui ou non, inversé en amour
 metaDescription: Le Dix de Coupes répond oui. Ce qu'il révèle en sentiments, en carte du jour et inversé en amour, quand deux partenaires ne rêvent pas du même foyer.
 ---
 ## Symbolisme du Dix de Coupes
 
-Le Rider-Waite-Smith classique, dessiné par Pamela Colman Smith en 1909, place sur le Dix de Coupes un couple enlacé, tourné vers le paysage, qui lève chacun un bras vers le ciel. Au-dessus d'eux, un arc-en-ciel porte dix coupes en arc. À côté du couple, deux enfants dansent en se tenant les mains. Au loin, une maison se dresse parmi les arbres, près d'une rivière qui serpente dans une campagne verdoyante.
+Le Rider-Waite-Smith classique, dessiné par Pamela Colman Smith en 1909, place sur le Dix de Coupes un couple enlacé, tourné vers le paysage, chacun levant un bras vers le ciel. Au-dessus d'eux, un arc-en-ciel porte dix coupes en arc. À côté du couple, deux enfants dansent en se tenant les mains. Au loin, une maison se dresse parmi les arbres, près d'une rivière qui serpente dans une campagne verdoyante.
 
 Ici, le bonheur prend la forme d'une famille : le couple, les enfants et le foyer. Le dix achève la série : après la satisfaction personnelle du Neuf de Coupes, la joie s'étend à ceux que l'on aime. L'arc-en-ciel, qui apparaît après la pluie, suggère une paix retrouvée, une harmonie qui ne nie pas les tempêtes passées. Les bras levés ressemblent à un salut ou à un geste de gratitude, et le couple ne pose pas pour le spectateur : la scène ne se montre pas, elle se vit. La maison, modeste et lointaine, rappelle que ce bonheur ne dépend ni du luxe ni de la perfection, mais de la qualité des liens.
 
@@ -32,7 +32,7 @@ Si le Dix de Coupes sort comme carte du jour, tes proches passent au centre. Un 
 
 Cette carte décrit celui ou celle qui fait d'une maison un foyer. C'est la personne chez qui l'on se retrouve pour les fêtes, qui garde le lien entre les générations et sait créer une ambiance où chacun se sent accueilli. Elle accorde une grande valeur à la loyauté, aux traditions et à la stabilité des liens, qu'il s'agisse de sa famille de sang ou de sa famille choisie.
 
-Son côté ombre : vouloir à tout prix que tout le monde s'entende, au point d'étouffer les conflits ou de nier ce qui ne va pas. Ce profil peut se sentir responsable du bonheur de chacun et s'épuiser à maintenir une façade parfaite. Il lui arrive aussi de juger les modes de vie qui ne ressemblent pas au sien. Si la carte te décrit, demande-toi si l'harmonie que tu défends laisse de la place aux désaccords.
+Sa part d'ombre : vouloir à tout prix que tout le monde s'entende, au point d'étouffer les conflits ou de nier ce qui ne va pas. Ce profil peut se sentir responsable du bonheur de chacun et s'épuiser à maintenir une façade parfaite. Il lui arrive aussi de juger les modes de vie qui ne ressemblent pas au sien. Si la carte te décrit, demande-toi si l'harmonie que tu défends laisse de la place aux désaccords.
 
 ## Dix de Coupes : santé et bien-être
 

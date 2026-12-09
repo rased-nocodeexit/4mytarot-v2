@@ -1,5 +1,5 @@
 ---
-title: Roi d'Épées Tarot : sentiments, personnalité, amour inversé
+title: Roi d'Épées Tarot : sentiments, personnalité, inversé en amour
 metaDescription: Le Roi d'Épées répond peut-être. Son sens en sentiments, en tant que personne et inversé en amour, quand la raison prend toute la place dans le couple.
 ---
 ## Symbolisme du Roi d'Épées
@@ -10,7 +10,7 @@ Le regard frontal dit beaucoup : ce roi ne détourne pas les yeux, il examine la
 
 ## Roi d'Épées inversé en amour
 
-Le Roi d'Épées renversé décrit souvent une relation où la logique écrase le reste. Un partenaire peut transformer chaque désaccord en procès, avec preuves et conclusions, ou décider seul de questions communes, des vacances au budget, en affirmant que c'est « la solution la plus rationnelle ». La carte peut aussi pointer un contrôle plus discret : corriger la façon dont l'autre s'exprime, minimiser ses émotions en les qualifiant d'exagérées. Elle n'annonce pas la fin du couple ; elle demande de rendre de la place au ressenti et de vérifier que les décisions appartiennent bien aux deux.
+Le Roi d'Épées inversé décrit souvent une relation où la logique écrase le reste. Un partenaire peut transformer chaque désaccord en procès, avec preuves et conclusions, ou décider seul de questions communes, des vacances au budget, en affirmant que c'est « la solution la plus rationnelle ». La carte peut aussi pointer un contrôle plus discret : corriger la façon dont l'autre s'exprime, minimiser ses émotions en les qualifiant d'exagérées. Elle n'annonce pas la fin du couple ; elle demande de rendre de la place au ressenti et de vérifier que les décisions appartiennent bien aux deux.
 
 Pour les célibataires, la carte inversée peut indiquer une approche trop calculée : comparer les profils comme des dossiers, renoncer avant d'essayer parce que « de toute façon, ça ne marchera pas ». Elle invite à laisser une chance à ce qui ne se démontre pas d'avance. Pour la face à l'endroit, découvre [le Roi d'Épées en amour, entre raison et vérité](/fr/guide/cartes/roi-depees-tarot-amour/).
 
@@ -30,7 +30,7 @@ Le Roi d'Épées en carte du jour t'invite à prendre une décision sur la base 
 
 ## Roi d'Épées en tant que personne
 
-Une autorité fondée sur la compétence : voilà le portrait du Roi d'Épées. C'est la personne qu'on consulte quand il faut un avis impartial ; elle écoute toutes les parties, pose des questions précises et rend une décision qu'elle sait justifier. Elle a des principes clairs, tient parole et ne se laisse pas manipuler par la flatterie. On rencontre ce profil chez une médiatrice, un chef de projet ou une enseignante exigeante, quel que soit le genre ou l'âge. Son ombre : une froideur qui fait passer les règles avant les personnes, la difficulté à reconnaître une erreur, une tendance à imposer sa logique comme la seule possible. Quand ce roi te ressemble, repense à la dernière fois où quelqu'un t'a fait changer d'avis.
+Une autorité fondée sur la compétence : voilà le portrait du Roi d'Épées. C'est la personne qu'on consulte quand il faut un avis impartial ; elle écoute toutes les parties, pose des questions précises et rend une décision qu'elle sait justifier. Elle a des principes clairs, tient parole et ne se laisse pas manipuler par la flatterie. On rencontre ce profil chez une médiatrice, un chef de projet ou une enseignante exigeante, quel que soit le genre ou l'âge. Sa part d'ombre : une froideur qui fait passer les règles avant les personnes, la difficulté à reconnaître une erreur, une tendance à imposer sa logique comme la seule possible. Quand ce roi te ressemble, repense à la dernière fois où quelqu'un t'a fait changer d'avis.
 
 ## Roi d'Épées : santé et bien-être
 

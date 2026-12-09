@@ -6,7 +6,7 @@ metaDescription: El Siete de Espadas responde no: algo no está claro. Qué reve
 
 Un hombre se aleja de puntillas de un campamento con los brazos cargados de espadas. Así lo dibujó Pamela Colman Smith en 1909 para el clásico tarot Rider-Waite-Smith: lleva cinco espadas sujetas por la hoja y deja otras dos clavadas en el suelo a su espalda. Detrás se ven las tiendas de campaña, y él gira la cabeza para mirar por encima del hombro, con un gesto que parece medio divertido, medio vigilante.
 
-Cada detalle añade una capa de ambigüedad. Coge las espadas por el filo, algo poco cómodo: lo que se obtiene a escondidas también puede cortar. Que no se lo lleve todo y deje dos atrás sugiere un plan incompleto o un cálculo sobre lo que puede cargar. Mira hacia atrás porque teme ser descubierto o porque comprueba si su jugada ha funcionado. En el palo de Espadas, ligado al aire y a la mente, el siete habla de prueba y de evaluación: la estrategia individual frente al grupo. La carta no juzga de entrada; pregunta si esa astucia sirve a algo legítimo o si es solo una forma de evitar el enfrentamiento directo.
+Cada detalle añade una capa de ambigüedad. Sujeta las espadas por el filo, algo poco cómodo: lo que se obtiene a escondidas también puede cortar. Que no se lo lleve todo y deje dos atrás sugiere un plan incompleto o un cálculo sobre lo que puede cargar. Mira hacia atrás porque teme ser descubierto o porque comprueba si su jugada ha funcionado. En el palo de Espadas, ligado al aire y a la mente, el siete habla de prueba y de evaluación: la estrategia individual frente al grupo. La carta no juzga de entrada; pregunta si esa astucia sirve a algo legítimo o si es solo una forma de evitar el enfrentamiento directo.
 
 ## Siete de Espadas invertido en el amor
 

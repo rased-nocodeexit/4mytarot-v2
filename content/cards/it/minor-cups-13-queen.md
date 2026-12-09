@@ -1,5 +1,5 @@
 ---
-title: Regina di Coppe Tarocchi: come persona, sentimenti e sì o no
+title: Regina di Coppe nei tarocchi: persona, sentimenti e sì o no
 metaDescription: La Regina di Coppe risponde sì, con dolcezza. Cosa rivela come sentimenti e come persona, e perché rovesciata in amore chiede confini più chiari.
 ---
 ## Simbolismo della Regina di Coppe
@@ -54,4 +54,4 @@ Le due carte si completano. Lei custodisce e comprende i sentimenti, il [Re di C
 
 ### Come aiuta la Regina di Coppe quando devo fare una scelta?
 
-Quando compare in una domanda su una decisione, la Regina di Coppe suggerisce di non affidarti soltanto alla lista dei pro e dei contro. Prova a immaginare di aver già scelto ciascuna opzione e osserva come reagisci: sollievo, peso, entusiasmo, indifferenza. Quella risposta non è l'unico criterio, ma merita un posto al tavolo accanto agli argomenti razionali. Puoi approfondire nella guida alla [Regina di Coppe e le scelte del cuore](/it/guida/carte/regina-di-coppe-tarot-decisione/).
+Quando compare in una domanda su una decisione, la Regina di Coppe suggerisce di non affidarti soltanto alla lista dei pro e dei contro. Prova a immaginare di aver già scelto ciascuna opzione e osserva come reagisci: sollievo, peso, entusiasmo, indifferenza. Quella risposta non è l'unico criterio, ma merita un posto al tavolo accanto agli argomenti razionali. Puoi approfondire nella guida [La Regina di Coppe e le scelte del cuore](/it/guida/carte/regina-di-coppe-tarot-decisione/).

@@ -1,5 +1,5 @@
 ---
-title: Signo chino de la Rata: carácter, amor y años
+title: La Rata en el horóscopo chino: carácter, amor y años
 metaDescription: La Rata del zodiaco chino en profundidad: carácter, lado sombra, amor y compatibilidades, trabajo y dinero, años con su elemento y su relación con el 2026.
 ---
 La Rata abre el ciclo de los [doce signos del zodiaco chino](/es/zodiaco-chino/), y la tradición la asocia con el ingenio, la rapidez mental y una habilidad poco común para ver oportunidades donde otros solo ven problemas. Es un signo yang de elemento fijo agua, y esa mezcla de impulso y flexibilidad se nota en casi todo lo que hace.

@@ -20,7 +20,7 @@ Otro punto delicado son los celos y la desconfianza. Como lee tantas señales, a
 
 En el amor, la Serpiente es intensa, fiel y bastante selectiva. No se entrega a cualquiera, pero cuando elige lo hace con profundidad. Busca una conexión intelectual y emocional real, y le atraen las personas con misterio y conversación.
 
-El sitio señala como afinidades al [Dragón](/es/zodiaco-chino/dragon/), el [Gallo](/es/zodiaco-chino/gallo/) y el [Buey](/es/zodiaco-chino/buey/). Con el Buey se crea un vínculo tranquilo y sólido: ambos son reservados y valoran la lealtad. El Gallo comparte su gusto por el orden y la excelencia, y juntos pueden construir mucho. Con el Dragón, la Serpiente aporta estrategia y profundidad a la energía expansiva de su pareja.
+Sus mejores afinidades son el [Dragón](/es/zodiaco-chino/dragon/), el [Gallo](/es/zodiaco-chino/gallo/) y el [Buey](/es/zodiaco-chino/buey/). Con el Buey se crea un vínculo tranquilo y sólido: ambos son reservados y valoran la lealtad. El Gallo comparte su gusto por el orden y la excelencia, y juntos pueden construir mucho. Con el Dragón, la Serpiente aporta estrategia y profundidad a la energía expansiva de su pareja.
 
 Las combinaciones difíciles son con el Tigre, el Conejo, el Cerdo y con otra Serpiente. El Tigre es demasiado directo e impulsivo para su estilo calculado, y el Cerdo, muy abierto y confiado, puede chocar con su reserva. Con el Conejo, la cautela de ambos dificulta la confianza. Dos Serpientes se entienden sin palabras, pero también pueden quedarse atrapadas en la sospecha mutua. Para profundizar en una pareja concreta, consulta la [comparación del zodiaco chino](/es/comparar-zodiaco-chino/).
 
@@ -48,7 +48,7 @@ El año del calendario chino empieza con el Año Nuevo chino, que cada año cae 
 
 ### La Serpiente en 2026, año del Caballo de Fuego
 
-El año del Caballo de Fuego empezó el 17 de febrero de 2026, justo después del año de la Serpiente, y durará hasta el 6 de febrero de 2027, cuando llega la Cabra de Fuego. Los datos del sitio no marcan ni afinidad ni choque entre Serpiente y Caballo, por lo que la relación se considera neutral. El ritmo más rápido y extrovertido de este periodo contrasta con la manera pausada de la Serpiente; puede ser una ocasión para preguntarte dónde te convendría mostrar más de ti y dónde prefieres seguir observando. Para una visión del ciclo completo, visita el [horóscopo chino](/es/horoscopo-chino/), y si te interesa combinar tu signo chino con el occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
+El año del Caballo de Fuego empezó el 17 de febrero de 2026, justo después del año de la Serpiente, y durará hasta el 6 de febrero de 2027, cuando llega la Cabra de Fuego. En nuestra comparación, Serpiente y Caballo no son ni afines ni opuestos, por lo que la relación se considera neutral. El ritmo más rápido y extrovertido de este periodo contrasta con la manera pausada de la Serpiente; puede ser una ocasión para preguntarte dónde te convendría mostrar más de ti y dónde prefieres seguir observando. Para una visión del ciclo completo, visita el [horóscopo chino](/es/horoscopo-chino/), y si te interesa combinar tu signo chino con el occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
 
 ### La Serpiente en el año de la Cabra de Fuego 2027
 

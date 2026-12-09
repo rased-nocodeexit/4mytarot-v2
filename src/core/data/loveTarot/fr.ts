@@ -3,7 +3,7 @@ import type { LoveTarotCopy } from '../loveTarotContent'
 export const fr: LoveTarotCopy = {
   title: 'Tarot amour gratuit : tirage d’une ou trois cartes',
   description:
-    'Tarot de l’amour gratuit, sans inscription : tire une ou trois cartes sur l’amour et le couple. Pour célibataires et couples, pour réfléchir, pas prédire.',
+    'Tarot de l’amour gratuit, sans inscription : tire une ou trois cartes sur l’amour et le couple. Pour célibataires et couples, pour réfléchir, pas pour prédire.',
   h1: 'Tarot de l’amour : des cartes pour l’amour et le couple',
   lead:
     'Tire une carte ou trois sur ce qui t’occupe en amour en ce moment. Chaque carte vient avec sa signification en amour et une question pour aller plus loin. Gratuit, sans inscription, et sans promesse sur la façon dont cela finira.',
@@ -50,7 +50,7 @@ export const fr: LoveTarotCopy = {
     {
       title: 'Tarot de l’amour pour les couples',
       text: [
-        'Dans un couple, les cartes servent à ouvrir la conversation. Si chacun tire une carte pour la même question, par exemple « De quoi ai-je besoin de nous en ce moment ? », et raconte ce qu’il y voit, il se dit souvent plus de choses que dans une explication frontale.',
+        'Dans un couple, les cartes servent à ouvrir la conversation. Si chacun tire une carte pour la même question, par exemple « De quoi ai-je besoin dans notre couple en ce moment ? », et raconte ce qu’il y voit, on se dit souvent plus de choses qu’au cours d’une grande explication.',
         'Les cartes difficiles comme le {c52} ou {c16} ne signifient pas qu’un couple échoue. Elles nomment une blessure ou un bouleversement dont il faut parler. Aucune carte ne décide si vous vous séparez ou restez ensemble, et quand les conflits durent, une thérapie de couple aide plus que n’importe quel tirage.',
       ],
       questions: [
@@ -74,7 +74,7 @@ export const fr: LoveTarotCopy = {
   ],
   cardsTitle: 'Les cartes d’amour les plus importantes du tarot',
   cardsIntro:
-    'Douze cartes qui donnent beaucoup à dire dans les questions d’amour. Chacune mène à son entrée complète dans le lexique du tarot, avec sa signification en amour.',
+    'Douze cartes qui ont beaucoup à dire sur les questions d’amour. Chacune mène à son entrée complète dans le lexique du tarot, avec sa signification en amour.',
   cardNotes: [
     'Une proximité qui repose sur le choix conscient de l’autre.',
     'Une rencontre d’égal à égal : deux personnes vont l’une vers l’autre.',
@@ -82,8 +82,8 @@ export const fr: LoveTarotCopy = {
     'Sensualité, soin et place pour grandir.',
     'Un bonheur partagé au quotidien, la famille au sens large.',
     'Une invitation pleine de sentiment, et la question de ce qu’elle engage.',
-    'Arriver et fêter ensemble, souvent un foyer.',
-    'La confiance qui revient après une période dure.',
+    'Fêter ensemble ce qu’on a construit, souvent un foyer commun.',
+    'La confiance qui revient après une période difficile.',
     'Du temps pour toi : y voir clair avant le prochain lien.',
     'Une forte attirance, et la question du moment où le lien devient dépendance.',
     'Blessure et chagrin d’amour qui demandent à être dits.',
@@ -117,7 +117,7 @@ export const fr: LoveTarotCopy = {
       a: 'Non, et un site qui le promet n’est pas sérieux. Les cartes peuvent te montrer ce que tu cherchais dans cette relation et ce dont tu as besoin maintenant. Qu’une personne revienne dépend de deux personnes, pas d’une carte.',
     },
     {
-      q: 'Puis-je poser une question par oui ou non sur l’amour ?',
+      q: 'Puis-je poser une question oui ou non sur l’amour ?',
       a: 'Oui, c’est à cela que sert le tarot oui ou non à une carte. Il convient surtout aux questions sur tes propres actes, comme « Dois-je proposer d’en parler ? », et non aux questions sur ce qui se passe à l’intérieur de quelqu’un d’autre.',
     },
     {
@@ -126,7 +126,7 @@ export const fr: LoveTarotCopy = {
     },
     {
       q: 'Combien de fois tirer les cartes pour la même question ?',
-      a: 'Une fois. À force de tirer jusqu’à obtenir la carte espérée, on n’apprend rien de neuf. Mieux vaut laisser la carte agir quelques jours et ne reposer la question que lorsque la situation a changé.',
+      a: 'Une fois. À force de tirer jusqu’à obtenir la carte espérée, on n’apprend rien de neuf. Mieux vaut laisser la carte faire son chemin quelques jours et ne reposer la question que lorsque la situation a changé.',
     },
   ],
 }

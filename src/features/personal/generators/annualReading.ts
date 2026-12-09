@@ -243,13 +243,13 @@ Write ALL content in English and keep the section labels exactly as given.
 Respond EXACTLY in this format:
 {format}`,
     fallbackImpulse: 'The energy of {card} accompanies you this month.',
-    fallbackImpulseOffline: 'The energy of "{card}" ({orientation}) accompanies you in {month}. Open yourself to the message of this card.',
+    fallbackImpulseOffline: 'The energy of "{card}" ({orientation}) accompanies you in {month}. Be open to the message of this card.',
     fallbackTheme: '{year} offers you the chance to dive deeper into your inner wisdom.',
     fallbackAdvice: 'Take time each month to reflect on the energy of its card. This annual reading is your personal compass.',
   },
   es: {
     systemPrompt:
-      'Eres una tarotista empática que escribe lecturas anuales profundas en español. Unes 12 cartas en una visión coherente del año.',
+      'Eres una tarotista empática que escribe lecturas anuales profundas en un español neutro y natural, tuteando a la persona. Unes 12 cartas en una visión coherente del año.',
     monthLabels: [
       'ENERO_IMPULSO',
       'FEBRERO_IMPULSO',
@@ -315,7 +315,7 @@ Responde EXACTAMENTE en el siguiente formato:
     adviceLabel: 'CONSEIL_ANNUEL',
     upright: "à l'endroit",
     reversed: 'inversée',
-    impulseHint: 'Impulsion pour {month}',
+    impulseHint: 'Message pour {month}',
     themeHint: 'Thème général en 1-2 phrases',
     adviceHint: "Conseil général pour l'année, 3 phrases max.",
     personalizationBoth: 'La personne a le Soleil en {sun} et la Lune en {moon}.',
@@ -328,19 +328,19 @@ Responde EXACTAMENTE en el siguiente formato:
 Cartes :
 {cardList}
 
-Pour chaque mois, rédige une impulsion courte et précise (2-3 phrases max.) décrivant l'énergie de la carte du mois. Ajoute ensuite un thème général pour l'année et un conseil pour l'année.
+Pour chaque mois, rédige un message court et précis (2-3 phrases max.) qui décrit l'énergie de la carte du mois. Ajoute ensuite un thème général et un conseil pour l'année.
 
-Le ton doit être chaleureux, mystique mais ancré. Pas de prédictions, mais des impulsions pour la réflexion personnelle.
+Le ton doit être chaleureux, mystique mais ancré. Pas de prédictions, mais des pistes de réflexion personnelle.
 
-Rédige TOUT le contenu en français et conserve les libellés de section exactement tels quels.
+Rédige TOUT le contenu en français naturel, en tutoyant la personne, et conserve les libellés de section exactement tels quels.
 
 Réponds EXACTEMENT dans ce format :
 {format}`,
     fallbackImpulse: "L'énergie de {card} t'accompagne ce mois-ci.",
     fallbackImpulseOffline: "L'énergie de « {card} » ({orientation}) t'accompagne en {month}. Ouvre-toi au message de cette carte.",
-    fallbackTheme: "{year} t'offre la chance de plonger plus profondément dans ta sagesse intérieure.",
+    fallbackTheme: "{year} t'offre l'occasion d'explorer plus profondément ta sagesse intérieure.",
     fallbackAdvice:
-      "Prends le temps chaque mois de réfléchir à l'énergie de la carte correspondante. Cette lecture annuelle est ta boussole personnelle.",
+      "Chaque mois, prends le temps de réfléchir à l'énergie de la carte du mois. Ce tirage annuel est ta boussole personnelle.",
   },
   it: {
     systemPrompt:
@@ -388,7 +388,7 @@ Rispondi ESATTAMENTE in questo formato:
     fallbackImpulseOffline: 'L\'energia di "{card}" ({orientation}) ti accompagna a {month}. Apriti al messaggio di questa carta.',
     fallbackTheme: 'Il {year} ti offre la possibilità di immergerti più a fondo nella tua saggezza interiore.',
     fallbackAdvice:
-      "Prenditi il tempo ogni mese per riflettere sull'energia della carta corrispondente. Questa lettura annuale è la tua bussola personale.",
+      "Ogni mese prenditi del tempo per riflettere sull'energia della carta corrispondente. Questa lettura annuale è la tua bussola personale.",
   },
   tr: {
     systemPrompt:

@@ -1,6 +1,6 @@
 ---
-title: Büyücü Tarot: Evet mi Hayır mı, Kişi Olarak ve Ters Aşkta
-metaDescription: Büyücü kartı evet/hayır sorusunda net bir evet verir. Duygular, kişi olarak anlamı ve ters Büyücü'nün aşkta sözle davranış arasındaki farkı nasıl gösterdiği.
+title: Büyücü Kartı: Evet/Hayır, Kişi Olarak ve Ters Aşk Anlamı
+metaDescription: Büyücü evet/hayır sorusunda net bir evet verir. Duygular ve kişi olarak anlamını, ters Büyücü'nün aşkta söz ile davranış arasındaki farkı nasıl gösterdiğini oku.
 ---
 ## Büyücü kartının sembolleri
 

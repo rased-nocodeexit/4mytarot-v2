@@ -1,14 +1,14 @@
 ---
-title: Le Cheval, signe chinois : caractère, amour et années
-metaDescription: Le Cheval du zodiaque chinois : énergie, liberté, impatience, affinités amoureuses, travail et argent, années du Cheval avec leur élément et 2026, année de son propre signe.
+title: Signe chinois du Cheval : caractère, amour et années
+metaDescription: Le Cheval en astrologie chinoise : énergie, goût de la liberté, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
-Le Cheval, septième signe du zodiaque chinois, incarne le mouvement, l'enthousiasme et le besoin de liberté. Il est le signe de l'année 2026, qui est même une année du Cheval de Feu, l'élément propre à ce signe. Les personnes nées sous le Cheval avancent vite, parlent avec chaleur et supportent mal qu'on leur passe la bride.
+Le Cheval, septième signe du zodiaque chinois, incarne le mouvement, l'enthousiasme et le besoin de liberté. C'est le signe de l'année 2026, et même d'une année du Cheval de Feu, le Feu étant l'élément fixe de ce signe. Les personnes nées sous le Cheval avancent vite, parlent avec chaleur et supportent mal qu'on leur passe la bride.
 
 ### Énergie, franchise et goût de l'aventure
 
 Si tu es Cheval, tu as probablement plus d'idées que d'heures dans une journée. Tu aimes partir sur un coup de tête, essayer un nouveau quartier, une nouvelle activité, une nouvelle manière de faire. Ton énergie réchauffe un groupe : c'est souvent toi qui proposes la sortie, lances la discussion ou remets de l'ambiance quand elle retombe.
 
-Le Cheval est direct et sincère. Il dit ce qu'il pense, avec un optimisme qui donne envie de le suivre. Il apprend vite par l'expérience, préfère essayer que lire le mode d'emploi, et rebondit rapidement après un échec. Son indépendance est profonde : il a besoin de sentir qu'il choisit sa route.
+Le Cheval est direct et sincère. Il dit ce qu'il pense, avec un optimisme qui donne envie de le suivre. Il apprend vite par l'expérience, préfère essayer plutôt que de lire le mode d'emploi, et rebondit rapidement après un échec. Son indépendance est profonde : il a besoin de sentir qu'il choisit sa route.
 
 ### L'impatience et la difficulté à se poser
 
@@ -32,7 +32,7 @@ Avec l'argent, il est généreux et parfois imprudent. Il dépense pour vivre de
 
 ### Années du Cheval et éléments
 
-Voici les années du Cheval entre 1924 et 2032 :
+Voici les années du Cheval entre 1924 et 2032, avec leur élément :
 
 - 1930 – Cheval de Métal
 - 1942 – Cheval d'Eau
@@ -50,7 +50,7 @@ L'année chinoise commence avec le Nouvel An chinois, entre le 21 janvier et le 
 
 L'année du Cheval de Feu a commencé le 17 février 2026 et durera jusqu'au 5 février 2027, veille du début de l'année de la Chèvre de Feu. Dans la tradition chinoise, l'année de son propre signe, appelée *běnmìngnián*, est considérée comme une période de remise en question plutôt que de facilité ; beaucoup portent alors du rouge comme symbole de protection. Tu peux y voir une occasion de faire le point : quels élans te ressemblent encore, et lesquels relèvent de l'habitude ? Avec le Feu de l'année qui rejoint ton élément fixe, ralentir parfois peut être un vrai choix plutôt qu'une contrainte. L'[horoscope chinois](/fr/horoscope-chinois/) et l'[analyse de compatibilité Est-Ouest](/fr/analyse-compatibilite/) offrent d'autres perspectives pour cette année.
 
-### Le Cheval dans l'année de la Chèvre de Feu 2027
+### Le Cheval en 2027, année de la Chèvre de Feu
 
 Après ta propre année, celle du Cheval de Feu, le relais passe à la Chèvre de Feu le 6 février 2027, et cette nouvelle année durera jusqu'au 25 janvier 2028. Pour toi, ce passage est particulièrement doux : la tradition fait du Cheval et de la Chèvre des « amis secrets », l'une des six alliances (*liu he*) du zodiaque chinois. Ces paires sont réputées se compléter discrètement, chacune apportant ce qui manque à l'autre : la Chèvre offre la patience et le sens du foyer, le Cheval apporte l'élan.
 

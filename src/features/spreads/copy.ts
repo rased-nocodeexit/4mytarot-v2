@@ -388,7 +388,7 @@ const en: ToolSpreadsCopy = {
   hub: {
     metaTitle: 'Tarot Spreads Explained: 5 Layouts | 4mytarot',
     metaDescription:
-      'Tarot spreads compared: three-card spread, love cross, Celtic Cross with 5 and 10 cards and the decision mirror – positions, questions and examples.',
+      'Tarot spreads compared: three-card spread, Love Cross, Celtic Cross with 5 and 10 cards and the Decision Mirror – positions, questions and examples.',
     title: 'Tarot spreads',
     intro:
       'Every tarot spread gives your cards a fixed place with its own meaning. Here are all the layouts of our tarot tool and the New Year spread side by side – with their positions, fitting questions and an example of how to read them.',
@@ -401,7 +401,7 @@ const en: ToolSpreadsCopy = {
     details: 'Learn more',
     howTitle: 'How a tarot spread works',
     howParagraphs: [
-      'A spread is a fixed arrangement of cards. Each position asks the card placed there a question – such as “What stands in the way?” or “What connects you?”. Single cards become a conversation about your topic.',
+      'A spread is a fixed arrangement of cards. Each position asks the card placed there a question – such as “What stands in the way?” or “What connects you?”. The individual cards turn into a conversation about your topic.',
       'The more cards a spread has, the more perspectives it opens – and the more time it takes to read. A clear, simple question often needs only three cards; complex situations benefit from a bigger picture.',
       'The cards do not predict what will happen. They are a mirror: they draw your attention to aspects you may have overlooked and help you find your own answer.',
     ],
@@ -418,7 +418,7 @@ const en: ToolSpreadsCopy = {
     faq: [
       {
         question: 'Which tarot spread is best for beginners?',
-        answer: 'The three-card spread. It is clear, quick to lay out and still shows a development: past, present and future. With us it is free.',
+        answer: 'The three-card spread. It is clear, quick to lay out and still shows a development: past, present and future. On 4mytarot it is free.',
       },
       {
         question: 'How many cards should a spread have?',
@@ -457,7 +457,7 @@ const en: ToolSpreadsCopy = {
     exampleTitle: 'Example: how to read this spread',
     exampleIntro: 'An example without specific cards – it shows which question you can ask yourself at each position.',
     exampleQuestion: 'Example question',
-    exampleNote: 'Read each card on its own first, then together: which cards repeat a theme, which contradict each other? Note down what moves you.',
+    exampleNote: 'Read each card on its own first, then together: which cards repeat a theme, which contradict each other? Note down what strikes you.',
     accessTitle: 'Free or premium?',
     start: 'Start this spread',
     startNote: 'The tool opens with this spread preselected.',
@@ -488,10 +488,10 @@ const en: ToolSpreadsCopy = {
         'You are new to tarot or short on time.',
         'You have a clear, manageable question.',
         'You want to see how a topic has developed.',
-        'You are looking for an impulse for the day or the week.',
+        'You are looking for a prompt for the day or the week.',
       ],
       notFor:
-        'If the question is about a relationship between two people, the love cross shows both sides. For tangled situations with many influences, the Celtic Cross offers more perspectives.',
+        'If the question is about a relationship between two people, the Love Cross shows both sides. For tangled situations with many influences, the Celtic Cross offers more perspectives.',
       questions: [
         'What helps me deal more calmly with the current situation at work?',
         'What should I pay attention to this week?',
@@ -508,21 +508,21 @@ const en: ToolSpreadsCopy = {
       },
     },
     loveCross: {
-      title: 'Love cross: the tarot spread for relationships',
+      title: 'Love Cross: the tarot spread for relationships',
       metaTitle: 'Love Cross Tarot Spread for Relationships | 4mytarot',
       metaDescription:
-        'The love cross tarot spread: 5 cards for relationship questions – you, the other person, connection, challenge, outcome. Positions, questions, example.',
+        'The Love Cross tarot spread: 5 cards for relationship questions – you, the other person, connection, challenge, outcome. Positions, questions, example.',
       bestFor: 'Relationships, dating, your bond with someone',
       purpose:
-        'The love cross focuses on the connection between two people. It shows your side, the other person’s energy, what connects you, what stands between you and where the relationship can develop. It works for partnerships as well as for getting to know someone, a friendship or a family relationship.',
+        'The Love Cross focuses on the connection between two people. It shows your side, the other person’s energy, what connects you, what stands between you and where the relationship can develop. It works for partnerships as well as for getting to know someone, a friendship or a family relationship.',
       whenToUse: [
         'You want to understand a partnership or a new acquaintance better.',
         'You are stuck in a recurring conflict.',
-        'You wonder what carries a connection – and what strains it.',
+        'You wonder what holds a connection together – and what strains it.',
         'You want to reflect on your own role in a relationship.',
       ],
       notFor:
-        'For questions that only concern you (such as self-love or career decisions), the three-card spread or the decision mirror fit better. The love cross does not read minds: the other person’s position shows an energy, not certainty about their feelings.',
+        'For questions that only concern you (such as self-love or career decisions), the three-card spread or the Decision Mirror fit better. The Love Cross does not read minds: the other person’s position shows an energy, not certainty about their feelings.',
       questions: [
         'What does our relationship need right now to grow closer again?',
         'How can I better understand my connection with the person I have met?',
@@ -534,7 +534,7 @@ const en: ToolSpreadsCopy = {
         steps: [
           'Where do you stand in the relationship right now – what do you feel, what do you wish for?',
           'What energy does the other person bring? Read the card as an invitation to see their side, not as a verdict.',
-          'What carries you: shared values, memories, habits?',
+          'What holds you together: shared values, memories, habits?',
           'What needs to be overcome – and which part of it lies with you?',
           'Where can the connection develop if you work with what the other cards show?',
         ],
@@ -555,7 +555,7 @@ const en: ToolSpreadsCopy = {
         'You want to know what is holding you back most right now.',
       ],
       notFor:
-        'For quick daily impulses the three-card spread is easier. If you also want to include your environment, your attitude and your hopes and fears, choose the ten-card Celtic Cross.',
+        'For a quick daily prompt the three-card spread is easier. If you also want to include your environment, your attitude and your hopes and fears, choose the ten-card Celtic Cross.',
       questions: [
         'Why am I not making progress with my project right now?',
         'What lies behind the restlessness I have been feeling lately?',
@@ -588,7 +588,7 @@ const en: ToolSpreadsCopy = {
         'You want to understand how your expectations colour a situation.',
       ],
       notFor:
-        'For simple yes-or-no questions or short impulses, ten cards are too many – use the three-card spread instead. If you are weighing up two options, the decision mirror is more focused.',
+        'For simple yes-or-no questions or a short prompt, ten cards are too many – use the three-card spread instead. If you are weighing up two options, the Decision Mirror is more focused.',
       questions: [
         'What helps me find my way after the break-up?',
         'How can I deal with the upheaval in my life right now?',
@@ -607,18 +607,18 @@ const en: ToolSpreadsCopy = {
           'How do you honestly feel about the change yourself?',
           'Which people and influences around you play a part?',
           'What do you hope for – and what do you fear? The two are often close together.',
-          'Where can the path lead if you take up the impulses of the other cards?',
+          'Where can the path lead if you act on what the other cards suggest?',
         ],
       },
     },
     decisionMirror: {
-      title: 'Decision mirror: tarot for important decisions',
+      title: 'Decision Mirror: tarot for important decisions',
       metaTitle: 'Decision Mirror: Tarot Spread for Decisions | 4mytarot',
       metaDescription:
-        'The decision mirror: 3 cards for important decisions – opportunity, risk and the inner core. No yes-or-no answer, but new perspectives.',
+        'The Decision Mirror: 3 cards for important decisions – opportunity, risk and the inner core. No yes-or-no answer, but new perspectives.',
       bestFor: 'Important decisions, weighing up, your real motives',
       purpose:
-        'The decision mirror does not give you a yes-or-no answer. It sorts your thoughts: the first card shows what speaks for a step, the second what might hold you back and the third the real theme behind your decision – what it is really about for you.',
+        'The Decision Mirror does not give you a yes-or-no answer. It sorts your thoughts: the first card shows what speaks for a step, the second what might hold you back and the third the real theme behind your decision – what it is really about for you.',
       whenToUse: [
         'You face an important decision and keep going round in circles.',
         'You want to weigh opportunities and risks consciously.',
@@ -626,18 +626,18 @@ const en: ToolSpreadsCopy = {
         'You want to prepare a decision, not hand it over.',
       ],
       notFor:
-        'For relationship questions with two sides, the love cross fits better. The decision mirror does not replace professional advice – for legal, health or financial decisions, please consult a qualified expert.',
+        'For relationship questions with two sides, the Love Cross fits better. The Decision Mirror does not replace professional advice – for legal, health or financial decisions, please consult a qualified expert.',
       questions: [
         'What speaks for moving to a new city – and what keeps me here?',
         'What really matters to me when I think about further training?',
-        'Should I seek that conversation – which opportunities and risks do I see?',
+        'Should I have that conversation – which opportunities and risks do I see?',
         'What lies behind my hesitation to decide?',
       ],
       example: {
         question: 'Should I accept the team lead role I have been offered?',
         steps: [
-          'What speaks for this step? Which sides of you could unfold?',
-          'What might hold you back – outer circumstances or inner doubts?',
+          'What speaks for this step? Which sides of you could come into their own?',
+          'What might hold you back – outside circumstances or inner doubts?',
           'What is it really about for you: recognition, security, freedom to shape things, belonging?',
         ],
       },
@@ -663,7 +663,7 @@ const es: ToolSpreadsCopy = {
     details: 'Saber más',
     howTitle: 'Cómo funciona una tirada de tarot',
     howParagraphs: [
-      'Una tirada es una disposición fija de cartas. Cada posición le hace una pregunta a la carta que cae en ella, como «¿Qué se interpone en el camino?» o «¿Qué os une?». Así, las cartas sueltas se convierten en una conversación sobre tu tema.',
+      'Una tirada es una disposición fija de cartas. Cada posición le hace una pregunta a la carta que cae en ella, como «¿Qué se interpone en el camino?» o «¿Qué une a las dos personas?». Así, las cartas sueltas se convierten en una conversación sobre tu tema.',
       'Cuantas más cartas tiene una tirada, más perspectivas abre, y más tiempo necesitas para leerla. Para una pregunta clara y sencilla suelen bastar tres cartas; las situaciones complejas se benefician de una imagen más amplia.',
       'Las cartas no predicen lo que va a pasar. Son un espejo: dirigen tu mirada hacia aspectos que quizá has pasado por alto y te ayudan a encontrar tu propia respuesta.',
     ],
@@ -703,7 +703,7 @@ const es: ToolSpreadsCopy = {
           'No. Entendemos el tarot como una herramienta de autorreflexión. Posiciones como «futuro» o «resultado» describen una dirección posible si todo sigue igual; lo que hagas con ello lo decides tú.',
       },
     ],
-    ctaTitle: '¿Lista o listo para tu tirada?',
+    ctaTitle: '¿Te animas a hacer tu tirada?',
     ctaText: 'Elige tu tema, formula tu pregunta y escoge una tirada en la herramienta. La tirada de 3 cartas es gratuita.',
     ctaButton: 'Empezar la tirada',
   },
@@ -745,12 +745,12 @@ const es: ToolSpreadsCopy = {
         'La tirada de tarot de 3 cartas: pasado, presente y futuro. Significado de cada posición, preguntas adecuadas y un ejemplo. Échala gratis.',
       bestFor: 'Visión rápida, primeras tiradas, preguntas claras',
       purpose:
-        'La tirada de 3 cartas es el punto de partida clásico. Tres cartas dibujan el arco de tu tema: lo que te ha traído hasta aquí, dónde estás ahora y hacia dónde se mueve la energía. Se echa en un momento, se lee con facilidad y, aun así, revela sorprendentemente mucho.',
+        'La tirada de 3 cartas es el punto de partida clásico. Tres cartas dibujan el arco de tu tema: lo que te ha traído hasta aquí, dónde estás ahora y hacia dónde se mueve la energía. Se echa en un momento, se lee con facilidad y, aun así, revela mucho más de lo que parece.',
       whenToUse: [
         'Te inicias en el tarot o tienes poco tiempo.',
         'Tienes una pregunta clara y acotada.',
         'Quieres ver cómo ha evolucionado un tema.',
-        'Buscas un impulso para el día o la semana.',
+        'Buscas una orientación para el día o la semana.',
       ],
       notFor:
         'Si la pregunta trata de una relación entre dos personas, la Cruz del Amor muestra ambos lados. Para situaciones enredadas con muchas influencias, la Cruz Celta ofrece más perspectivas.',
@@ -764,7 +764,7 @@ const es: ToolSpreadsCopy = {
         question: '¿Cómo puedo gestionar mi deseo de un cambio profesional?',
         steps: [
           '¿Qué experiencias, expectativas o decisiones hicieron nacer el deseo de cambio?',
-          '¿Cómo se siente tu situación hoy? ¿Qué te da fuerza y qué te desgasta?',
+          '¿Cómo vives tu situación hoy? ¿Qué te da fuerza y qué te desgasta?',
           '¿Hacia dónde apunta todo si sigues como hasta ahora? ¿Te gusta esa dirección?',
         ],
       },
@@ -773,13 +773,13 @@ const es: ToolSpreadsCopy = {
       title: 'Cruz del Amor: la tirada de tarot para relaciones',
       metaTitle: 'Cruz del Amor: tirada de tarot para el amor | 4mytarot',
       metaDescription:
-        'La Cruz del Amor: 5 cartas para preguntas de pareja: tú, la otra persona, vínculo, desafío y desenlace. Posiciones, preguntas y un ejemplo.',
+        'La Cruz del Amor, 5 cartas para preguntas de pareja: tú, la otra persona, el vínculo, el desafío y el desenlace. Posiciones, preguntas y un ejemplo.',
       bestFor: 'Relaciones, citas, tu vínculo con alguien',
       purpose:
-        'La Cruz del Amor pone el foco en el vínculo entre dos personas. Muestra tu lado, la energía de la otra persona, lo que os une, lo que se interpone entre vosotros y hacia dónde puede evolucionar la relación. Sirve tanto para la pareja como para un nuevo conocido, una amistad o una relación familiar.',
+        'La Cruz del Amor pone el foco en el vínculo entre dos personas. Muestra tu lado, la energía de la otra persona, lo que une a ambas, lo que se interpone entre ellas y hacia dónde puede evolucionar la relación. Sirve tanto para la pareja como para un nuevo conocido, una amistad o una relación familiar.',
       whenToUse: [
         'Quieres entender mejor tu relación de pareja o a alguien que acabas de conocer.',
-        'Estáis atrapados en un conflicto que se repite.',
+        'Hay un conflicto entre los dos que se repite una y otra vez.',
         'Te preguntas qué sostiene un vínculo y qué lo desgasta.',
         'Quieres reflexionar sobre tu propio papel en una relación.',
       ],
@@ -796,9 +796,9 @@ const es: ToolSpreadsCopy = {
         steps: [
           '¿Dónde estás tú ahora mismo en la relación? ¿Qué sientes y qué deseas?',
           '¿Qué energía aporta la otra persona? Lee la carta como una invitación a ponerte en su lugar, no como un veredicto.',
-          '¿Qué os sostiene: valores compartidos, recuerdos, costumbres?',
+          '¿Qué sostiene la relación: valores compartidos, recuerdos, costumbres?',
           '¿Qué hay que superar y qué parte de ello depende de ti?',
-          '¿Hacia dónde puede evolucionar el vínculo si trabajáis con lo que muestran las demás cartas?',
+          '¿Hacia dónde puede evolucionar el vínculo si se trabaja con lo que muestran las demás cartas?',
         ],
       },
     },
@@ -817,7 +817,7 @@ const es: ToolSpreadsCopy = {
         'Quieres saber qué es lo que más te frena ahora mismo.',
       ],
       notFor:
-        'Para impulsos rápidos del día, la tirada de 3 cartas es más sencilla. Si también quieres incluir tu entorno, tu actitud y tus esperanzas y miedos, elige la Cruz Celta de 10 cartas.',
+        'Para una orientación rápida en el día a día, la tirada de 3 cartas es más sencilla. Si también quieres incluir tu entorno, tu actitud y tus esperanzas y miedos, elige la Cruz Celta de 10 cartas.',
       questions: [
         '¿Por qué no avanzo ahora mismo con mi proyecto?',
         '¿Qué hay detrás de la inquietud que siento últimamente?',
@@ -850,11 +850,11 @@ const es: ToolSpreadsCopy = {
         'Quieres entender cómo tus expectativas tiñen una situación.',
       ],
       notFor:
-        'Para preguntas sencillas de sí o no o impulsos breves, diez cartas son demasiadas: usa la tirada de 3 cartas. Si estás sopesando dos opciones, el Espejo de Decisiones es más directo.',
+        'Para preguntas sencillas de sí o no o una orientación breve, diez cartas son demasiadas: usa la tirada de 3 cartas. Si estás sopesando dos opciones, el Espejo de Decisiones es más directo.',
       questions: [
         '¿Qué me ayuda a encontrar mi camino después de la ruptura?',
         '¿Cómo puedo llevar el cambio profundo que estoy viviendo?',
-        '¿Qué me muestra una mirada detallada a mi vida laboral?',
+        '¿Qué descubro si miro a fondo mi vida laboral?',
         '¿Qué esperanzas y miedos marcan mi deseo de empezar de nuevo?',
       ],
       example: {
@@ -865,11 +865,11 @@ const es: ToolSpreadsCopy = {
           '¿Qué experiencias y valores te sostienen, aunque todo sea nuevo?',
           '¿Qué te ha ocupado en las últimas semanas y todavía resuena?',
           '¿Qué posibilidad hay en este nuevo comienzo?',
-          '¿Qué se muestra a continuación? ¿Qué pequeño paso tienes a mano?',
+          '¿Qué viene a continuación? ¿Qué pequeño paso tienes a mano?',
           '¿Cómo te sientes tú, con sinceridad, ante el cambio?',
-          '¿Qué personas e influencias de tu entorno tienen un papel?',
+          '¿Qué personas e influencias de tu entorno juegan un papel?',
           '¿Qué esperas y qué temes? A menudo ambas cosas están muy cerca.',
-          '¿Hacia dónde puede llevarte el camino si recoges los impulsos de las demás cartas?',
+          '¿Hacia dónde puede llevarte el camino si tienes en cuenta lo que sugieren las demás cartas?',
         ],
       },
     },
@@ -877,10 +877,10 @@ const es: ToolSpreadsCopy = {
       title: 'Espejo de Decisiones: tarot para decisiones importantes',
       metaTitle: 'Espejo de Decisiones: tarot para decidir | 4mytarot',
       metaDescription:
-        'El Espejo de Decisiones: 3 cartas para decisiones importantes: oportunidad, riesgo y núcleo interior. Sin respuestas de sí o no, con nuevas perspectivas.',
+        'El Espejo de Decisiones, 3 cartas para decisiones importantes: oportunidad, riesgo y núcleo interior. Sin respuestas de sí o no, con nuevas perspectivas.',
       bestFor: 'Decisiones importantes, sopesar, tus verdaderos motivos',
       purpose:
-        'El Espejo de Decisiones no te da una respuesta de sí o no. Ordena tus pensamientos: la primera carta muestra lo que habla a favor de un paso, la segunda lo que podría frenarte y la tercera el verdadero tema detrás de tu decisión, aquello que de verdad te importa.',
+        'El Espejo de Decisiones no te da una respuesta de sí o no. Ordena tus pensamientos: la primera carta muestra lo que juega a favor de dar el paso, la segunda lo que podría frenarte y la tercera el verdadero tema detrás de tu decisión, aquello que de verdad te importa.',
       whenToUse: [
         'Tienes una decisión importante por delante y das vueltas sin parar.',
         'Quieres sopesar oportunidades y riesgos de forma consciente.',
@@ -890,7 +890,7 @@ const es: ToolSpreadsCopy = {
       notFor:
         'Para preguntas de pareja con dos lados encaja mejor la Cruz del Amor. El Espejo de Decisiones no sustituye el asesoramiento profesional: para decisiones legales, de salud o económicas, consulta a una persona experta.',
       questions: [
-        '¿Qué habla a favor de mudarme a otra ciudad y qué me retiene?',
+        '¿Qué juega a favor de mudarme a otra ciudad y qué me retiene?',
         '¿Qué es lo que de verdad me importa al pensar en formarme más?',
         '¿Debería buscar esa conversación? ¿Qué oportunidades y riesgos veo?',
         '¿Qué hay detrás de mis dudas a la hora de decidir?',
@@ -898,9 +898,9 @@ const es: ToolSpreadsCopy = {
       example: {
         question: '¿Debería aceptar el puesto de jefa o jefe de equipo que me han ofrecido?',
         steps: [
-          '¿Qué habla a favor de este paso? ¿Qué facetas tuyas podrían desplegarse?',
+          '¿Qué juega a favor de este paso? ¿Qué facetas tuyas podrían desplegarse?',
           '¿Qué podría frenarte: circunstancias externas o dudas internas?',
-          '¿De qué se trata en el fondo para ti: reconocimiento, seguridad, libertad para crear, pertenencia?',
+          '¿Qué está en juego para ti en el fondo: reconocimiento, seguridad, libertad para crear, pertenencia?',
         ],
       },
     },
@@ -910,14 +910,14 @@ const es: ToolSpreadsCopy = {
 const it: ToolSpreadsCopy = {
   navSpreads: 'Stese dei tarocchi',
   hub: {
-    metaTitle: 'Stese dei tarocchi spiegate: 5 stese | 4mytarot',
+    metaTitle: 'Stese dei tarocchi: le 5 stese spiegate | 4mytarot',
     metaDescription:
       'Stese dei tarocchi a confronto: stesa a 3 carte, Croce dell’Amore, Croce Celtica a 5 e 10 carte e Specchio delle Decisioni, con posizioni ed esempi.',
     title: 'Stese dei tarocchi',
     intro:
       'Ogni stesa dà alle tue carte un posto preciso con un significato proprio. Qui trovi tutte le stese del nostro strumento dei tarocchi e la stesa di Capodanno a confronto: con le posizioni, le domande adatte e un esempio di come leggerle.',
     compareTitle: 'Tutte le stese a confronto',
-    compareIntro: 'Numero di carte, a cosa serve ogni stesa e se è gratuita o fa parte di premium.',
+    compareIntro: 'Numero di carte, a cosa serve ogni stesa e se è gratuita o fa parte dell’offerta Premium.',
     colSpread: 'Stesa',
     colCards: 'Carte',
     colBestFor: 'Ideale per',
@@ -927,7 +927,7 @@ const it: ToolSpreadsCopy = {
     howParagraphs: [
       'Una stesa è una disposizione fissa di carte. Ogni posizione pone una domanda alla carta che vi cade, ad esempio «Che cosa mi ostacola?» o «Che cosa vi unisce?». Così le singole carte diventano un dialogo sul tuo tema.',
       'Più carte ha una stesa, più prospettive apre, e più tempo richiede la lettura. Per una domanda chiara e semplice spesso bastano tre carte; le situazioni complesse traggono beneficio da un quadro più ampio.',
-      'Le carte non predicono ciò che accadrà. Sono uno specchio: portano la tua attenzione su aspetti che forse hai trascurato e ti aiutano a trovare la tua risposta.',
+      'Le carte non prevedono ciò che accadrà. Sono uno specchio: portano la tua attenzione su aspetti che forse hai trascurato e ti aiutano a trovare la tua risposta.',
     ],
     chooseTitle: 'Quale stesa è adatta alla tua domanda?',
     choose: [
@@ -960,12 +960,12 @@ const it: ToolSpreadsCopy = {
           'La versione a cinque carte si concentra sulla croce: situazione, ostacolo, fondamento, passato recente e potenziale. La classica stesa a dieci carte aggiunge il «bastone», con il prossimo sviluppo, il tuo atteggiamento, il tuo ambiente, speranze e paure e il possibile esito.',
       },
       {
-        question: 'Le carte predicono il mio futuro?',
+        question: 'Le carte prevedono il mio futuro?',
         answer:
           'No. Consideriamo i tarocchi uno strumento di riflessione personale. Posizioni come «futuro» o «esito» descrivono una direzione possibile se le cose continuano così: che cosa farne lo decidi tu.',
       },
     ],
-    ctaTitle: 'Pronta o pronto per la tua stesa?',
+    ctaTitle: 'Vuoi iniziare la tua stesa?',
     ctaText: 'Scegli il tuo tema, formula la tua domanda e seleziona una stesa nello strumento. La stesa a 3 carte è gratuita.',
     ctaButton: 'Inizia la stesa',
   },
@@ -995,7 +995,7 @@ const it: ToolSpreadsCopy = {
     premium: 'Premium',
     subscription: 'Solo in abbonamento',
     freeText: 'Questa stesa è gratuita e disponibile senza registrazione.',
-    premiumText: 'Questa stesa fa parte di premium: la sblocchi con una lettura singola o con l’abbonamento.',
+    premiumText: 'Questa stesa fa parte dell’offerta Premium: la sblocchi con una lettura singola o con l’abbonamento.',
     subscriptionText: 'Questa stesa è disponibile in esclusiva per gli abbonati.',
     prices: 'Vedi i prezzi',
   },
@@ -1007,7 +1007,7 @@ const it: ToolSpreadsCopy = {
         'La stesa dei tarocchi a 3 carte: passato, presente e futuro. Significato di ogni posizione, domande adatte e un esempio. Provala gratis.',
       bestFor: 'Panoramica veloce, prime letture, domande chiare',
       purpose:
-        'La stesa a 3 carte è il classico punto di partenza. Tre carte tracciano l’arco del tuo tema: ciò che ti ha portato fin qui, dove ti trovi ora e verso dove si muove l’energia. Si dispone in un attimo, si legge facilmente e rivela comunque sorprendentemente tanto.',
+        'La stesa a 3 carte è il classico punto di partenza. Tre carte tracciano l’arco del tuo tema: ciò che ti ha portato fin qui, dove ti trovi ora e verso dove si muove l’energia. Si dispone in un attimo, si legge facilmente e rivela comunque più di quanto ci si aspetti.',
       whenToUse: [
         'Ti avvicini ai tarocchi per la prima volta o hai poco tempo.',
         'Hai una domanda chiara e circoscritta.',
@@ -1046,7 +1046,7 @@ const it: ToolSpreadsCopy = {
         'Vuoi riflettere sul tuo ruolo in una relazione.',
       ],
       notFor:
-        'Per domande che riguardano solo te (come l’amore per te stessa o te stesso o le scelte professionali) sono più adatti la stesa a 3 carte o lo Specchio delle Decisioni. La Croce dell’Amore non legge nel pensiero: la posizione dell’altra persona mostra un’energia, non una certezza sui suoi sentimenti.',
+        'Per domande che riguardano solo te (come l’amore verso di te o le scelte professionali) sono più adatti la stesa a 3 carte o lo Specchio delle Decisioni. La Croce dell’Amore non legge nel pensiero: la posizione dell’altra persona mostra un’energia, non una certezza sui suoi sentimenti.',
       questions: [
         'Di che cosa ha bisogno ora la nostra relazione per ritrovare vicinanza?',
         'Come posso capire meglio il legame con la persona che ho conosciuto?',
@@ -1174,10 +1174,10 @@ const fr: ToolSpreadsCopy = {
   hub: {
     metaTitle: 'Tirages de tarot expliqués : 5 tirages | 4mytarot',
     metaDescription:
-      'Tirages de tarot comparés : tirage en 3 cartes, Croix de l’Amour, Croix Celtique en 5 et 10 cartes et Miroir de Décision, avec positions et exemples.',
+      'Les tirages de tarot comparés : tirage en 3 cartes, Croix de l’Amour, Croix Celtique en 5 et 10 cartes et Miroir de Décision, avec positions et exemples.',
     title: 'Tirages de tarot',
     intro:
-      'Chaque tirage donne à vos cartes une place précise, avec sa propre signification. Retrouvez ici tous les tirages de notre outil de tarot et le tirage du Nouvel An côte à côte : leurs positions, les questions adaptées et un exemple de lecture.',
+      'Chaque tirage donne à tes cartes une place précise, avec sa propre signification. Retrouve ici, côte à côte, tous les tirages de notre outil de tarot et le tirage du Nouvel An : leurs positions, les questions qui s’y prêtent et un exemple de lecture.',
     compareTitle: 'Tous les tirages comparés',
     compareIntro: 'Nombre de cartes, usage idéal de chaque tirage et accès gratuit ou premium.',
     colSpread: 'Tirage',
@@ -1187,18 +1187,18 @@ const fr: ToolSpreadsCopy = {
     details: 'En savoir plus',
     howTitle: 'Comment fonctionne un tirage de tarot',
     howParagraphs: [
-      'Un tirage est une disposition fixe de cartes. Chaque position pose une question à la carte qui s’y trouve, par exemple « Qu’est-ce qui fait obstacle ? » ou « Qu’est-ce qui vous relie ? ». Les cartes isolées deviennent ainsi un dialogue autour de votre sujet.',
+      'Un tirage est une disposition fixe de cartes. Chaque position pose une question à la carte qui s’y trouve, par exemple « Qu’est-ce qui fait obstacle ? » ou « Qu’est-ce qui vous relie ? ». Les cartes isolées deviennent ainsi un dialogue autour de ton sujet.',
       'Plus un tirage compte de cartes, plus il ouvre de perspectives, et plus sa lecture demande de temps. Pour une question claire et simple, trois cartes suffisent souvent ; les situations complexes gagnent à être vues dans un cadre plus large.',
-      'Les cartes ne prédisent pas ce qui va arriver. Elles sont un miroir : elles attirent votre attention sur des aspects que vous avez peut-être négligés et vous aident à trouver votre propre réponse.',
+      'Les cartes ne prédisent pas ce qui va arriver. Elles sont un miroir : elles attirent ton attention sur des aspects que tu as peut-être négligés et t’aident à trouver ta propre réponse.',
     ],
-    chooseTitle: 'Quel tirage correspond à votre question ?',
+    chooseTitle: 'Quel tirage pour ta question ?',
     choose: [
-      { situation: 'Vous voulez un aperçu rapide ou vous tirez les cartes pour la première fois.', spread: 'basic' },
-      { situation: 'Il s’agit d’une relation, d’un rendez-vous ou de votre lien avec quelqu’un.', spread: 'loveCross' },
-      { situation: 'Une situation est embrouillée et vous voulez en comprendre les causes et les obstacles.', spread: 'celticCross' },
-      { situation: 'Vous souhaitez explorer en profondeur un grand thème de votre vie, sous tous ses angles.', spread: 'celticCross10' },
-      { situation: 'Vous devez prendre une décision et voulez démêler opportunités, risques et motivation profonde.', spread: 'decisionMirror' },
-      { situation: 'L’année change et vous voulez un aperçu des douze mois à venir, avec une carte pour chacun.', spread: 'newYear' },
+      { situation: 'Tu veux un aperçu rapide ou tu tires les cartes pour la première fois.', spread: 'basic' },
+      { situation: 'Il s’agit d’une relation, d’un rendez-vous ou de ton lien avec quelqu’un.', spread: 'loveCross' },
+      { situation: 'Une situation est embrouillée et tu veux en comprendre les causes et les obstacles.', spread: 'celticCross' },
+      { situation: 'Tu souhaites explorer en profondeur un grand thème de ta vie, sous tous ses angles.', spread: 'celticCross10' },
+      { situation: 'Tu dois prendre une décision et tu veux démêler opportunités, risques et motivation profonde.', spread: 'decisionMirror' },
+      { situation: 'L’année change et tu veux un aperçu des douze mois à venir, avec une carte pour chacun.', spread: 'newYear' },
     ],
     faqTitle: 'Questions fréquentes sur les tirages',
     faq: [
@@ -1209,26 +1209,26 @@ const fr: ToolSpreadsCopy = {
       {
         question: 'Combien de cartes un tirage doit-il compter ?',
         answer:
-          'Autant que votre question l’exige. Trois cartes suffisent pour une question claire. Cinq cartes éclairent une relation ou un contexte, dix cartes conviennent aux grands thèmes aux multiples facettes.',
+          'Autant que ta question l’exige. Trois cartes suffisent pour une question claire. Cinq cartes éclairent une relation ou un contexte, dix cartes conviennent aux grands thèmes aux multiples facettes.',
       },
       {
         question: 'Puis-je poser plusieurs fois la même question ?',
         answer:
-          'Vous le pouvez, mais cela aide rarement. Prenez plutôt le temps de lire le premier tirage et notez ce qui vous parle. Si votre situation a évolué, un nouveau tirage prend tout son sens.',
+          'Tu peux, mais cela aide rarement. Prends plutôt le temps de lire le premier tirage et note ce qui te parle. Si ta situation a évolué, un nouveau tirage prend tout son sens.',
       },
       {
         question: 'Quelle différence entre la Croix Celtique en 5 et en 10 cartes ?',
         answer:
-          'La version en cinq cartes se concentre sur la croix : situation, obstacle, fondation, passé récent et potentiel. Le tirage classique en dix cartes ajoute le « bâton », avec la prochaine évolution, votre attitude, votre entourage, vos espoirs et craintes et l’issue possible.',
+          'La version en cinq cartes se concentre sur la croix : situation, obstacle, fondation, passé récent et potentiel. Le tirage classique en dix cartes ajoute le « bâton », avec la prochaine évolution, ton attitude, ton entourage, tes espoirs et tes craintes, et l’issue possible.',
       },
       {
         question: 'Les cartes prédisent-elles mon avenir ?',
         answer:
-          'Non. Nous considérons le tarot comme un outil de réflexion personnelle. Des positions comme « futur » ou « issue » décrivent une direction possible si les choses continuent ainsi ; ce que vous en faites vous appartient.',
+          'Non. Nous voyons le tarot comme un outil de réflexion personnelle. Des positions comme « futur » ou « issue » décrivent une direction possible si les choses continuent ainsi ; ce que tu en fais t’appartient.',
       },
     ],
-    ctaTitle: 'Prêt·e pour votre tirage ?',
-    ctaText: 'Choisissez votre thème, formulez votre question et sélectionnez un tirage dans l’outil. Le tirage en 3 cartes est gratuit.',
+    ctaTitle: 'Prêt pour ton tirage ?',
+    ctaText: 'Choisis ton thème, formule ta question et sélectionne un tirage dans l’outil. Le tirage en 3 cartes est gratuit.',
     ctaButton: 'Commencer le tirage',
   },
   page: {
@@ -1241,25 +1241,25 @@ const fr: ToolSpreadsCopy = {
     notForTitle: 'Quand un autre tirage convient mieux',
     questionsTitle: 'Les questions qui s’y prêtent',
     exampleTitle: 'Exemple : comment lire ce tirage',
-    exampleIntro: 'Un exemple sans cartes précises : il montre quelle question vous pouvez vous poser à chaque position.',
+    exampleIntro: 'Un exemple sans cartes précises : il montre quelle question tu peux te poser à chaque position.',
     exampleQuestion: 'Question d’exemple',
     exampleNote:
-      'Lisez d’abord chaque carte séparément, puis l’ensemble : quelles cartes reprennent un même thème, lesquelles se contredisent ? Notez ce qui vous touche.',
+      'Lis d’abord chaque carte séparément, puis l’ensemble : quelles cartes reprennent un même thème, lesquelles se contredisent ? Note ce qui te touche.',
     accessTitle: 'Gratuit ou premium ?',
     start: 'Commencer ce tirage',
     startNote: 'L’outil s’ouvre avec ce tirage déjà sélectionné.',
     otherTitle: 'Autres tirages de tarot',
     allSpreads: 'Tous les tirages',
-    ctaTitle: 'Posez votre question aux cartes',
-    ctaText: 'Choisissez votre thème, formulez votre question : le tirage est déjà sélectionné.',
+    ctaTitle: 'Pose ta question aux cartes',
+    ctaText: 'Choisis ton thème, formule ta question : le tirage est déjà sélectionné.',
   },
   access: {
     free: 'Gratuit',
     premium: 'Premium',
     subscription: 'Abonnement uniquement',
     freeText: 'Ce tirage est gratuit et accessible sans inscription.',
-    premiumText: 'Ce tirage fait partie de l’offre premium : débloquez-le avec un tirage à l’unité ou avec l’abonnement.',
-    subscriptionText: 'Ce tirage est réservé exclusivement aux abonnés.',
+    premiumText: 'Ce tirage fait partie de l’offre premium : débloque-le avec un tirage à l’unité ou avec l’abonnement.',
+    subscriptionText: 'Ce tirage est réservé aux abonnés.',
     prices: 'Voir les tarifs',
   },
   spreads: {
@@ -1269,18 +1269,18 @@ const fr: ToolSpreadsCopy = {
       metaDescription: 'Le tirage de tarot en 3 cartes : passé, présent et futur. Sens de chaque position, questions adaptées et exemple de lecture. Gratuit.',
       bestFor: 'Aperçu rapide, premiers tirages, questions claires',
       purpose:
-        'Le tirage en 3 cartes est le grand classique pour commencer. Trois cartes dessinent l’arc de votre sujet : ce qui vous a mené·e ici, où vous en êtes aujourd’hui et dans quelle direction l’énergie évolue. Rapide à disposer, facile à lire, il se révèle pourtant étonnamment riche.',
+        'Le tirage en 3 cartes est le grand classique pour commencer. Trois cartes dessinent l’arc de ton sujet : ce qui t’a mené ici, où tu en es aujourd’hui et dans quelle direction l’énergie évolue. Rapide à disposer, facile à lire, il se révèle pourtant étonnamment riche.',
       whenToUse: [
-        'Vous découvrez le tarot ou disposez de peu de temps.',
-        'Vous avez une question claire et bien délimitée.',
-        'Vous voulez voir comment un sujet a évolué.',
-        'Vous cherchez une impulsion pour la journée ou la semaine.',
+        'Tu découvres le tarot ou tu as peu de temps.',
+        'Tu as une question claire et bien délimitée.',
+        'Tu veux voir comment un sujet a évolué.',
+        'Tu cherches une piste pour la journée ou la semaine.',
       ],
       notFor:
         'Si la question porte sur une relation entre deux personnes, la Croix de l’Amour montre les deux côtés. Pour les situations embrouillées aux influences multiples, la Croix Celtique offre davantage de perspectives.',
       questions: [
         'Qu’est-ce qui m’aide à vivre plus sereinement la situation actuelle au travail ?',
-        'À quoi puis-je être attentif·ve cette semaine ?',
+        'À quoi dois-je être attentif cette semaine ?',
         'Comment mon amitié avec… a-t-elle évolué ?',
         'De quoi ai-je besoin en ce moment pour retrouver de la clarté ?',
       ],
@@ -1288,27 +1288,27 @@ const fr: ToolSpreadsCopy = {
         question: 'Comment accueillir mon envie de changer de voie professionnelle ?',
         steps: [
           'Quelles expériences, attentes ou décisions ont fait naître ce désir de changement ?',
-          'Comment vivez-vous votre situation aujourd’hui : qu’est-ce qui vous donne de la force, qu’est-ce qui vous épuise ?',
-          'Vers où les choses se dirigent-elles si vous continuez comme avant, et cette direction vous plaît-elle ?',
+          'Comment vis-tu ta situation aujourd’hui : qu’est-ce qui te donne de la force, qu’est-ce qui t’épuise ?',
+          'Vers où les choses se dirigent-elles si tu continues comme avant, et cette direction te plaît-elle ?',
         ],
       },
     },
     loveCross: {
       title: 'Croix de l’Amour : le tirage de tarot des relations',
-      metaTitle: 'Croix de l’Amour : tirage tarot amoureux | 4mytarot',
+      metaTitle: 'Croix de l’Amour : tirage tarot amour | 4mytarot',
       metaDescription:
-        'La Croix de l’Amour : 5 cartes pour les questions de couple – vous, l’autre, le lien, le défi, l’issue. Positions, questions adaptées et exemple.',
-      bestFor: 'Relations, rencontres, votre lien avec quelqu’un',
+        'La Croix de l’Amour : 5 cartes pour les questions de couple – toi, l’autre, le lien, le défi, l’issue. Positions, questions adaptées et exemple de lecture.',
+      bestFor: 'Relations, rencontres, ton lien avec quelqu’un',
       purpose:
-        'La Croix de l’Amour se concentre sur le lien entre deux personnes. Elle montre votre côté, l’énergie de l’autre, ce qui vous unit, ce qui se dresse entre vous et la direction que peut prendre la relation. Elle convient au couple comme à une nouvelle rencontre, une amitié ou une relation familiale.',
+        'La Croix de l’Amour se concentre sur le lien entre deux personnes. Elle montre ton côté, l’énergie de l’autre, ce qui vous unit, ce qui se dresse entre vous et la direction que peut prendre la relation. Elle convient au couple comme à une nouvelle rencontre, une amitié ou une relation familiale.',
       whenToUse: [
-        'Vous voulez mieux comprendre votre couple ou une nouvelle rencontre.',
-        'Vous êtes pris·e dans un conflit qui se répète.',
-        'Vous vous demandez ce qui porte un lien et ce qui le fragilise.',
-        'Vous souhaitez réfléchir à votre propre rôle dans une relation.',
+        'Tu veux mieux comprendre ton couple ou une nouvelle rencontre.',
+        'Tu es pris dans un conflit qui se répète.',
+        'Tu te demandes ce qui porte un lien et ce qui le fragilise.',
+        'Tu souhaites réfléchir à ton propre rôle dans une relation.',
       ],
       notFor:
-        'Pour les questions qui ne concernent que vous (l’amour de soi ou les choix professionnels, par exemple), le tirage en 3 cartes ou le Miroir de Décision conviennent mieux. La Croix de l’Amour ne lit pas dans les pensées : la position de l’autre montre une énergie, pas une certitude sur ses sentiments.',
+        'Pour les questions qui ne concernent que toi (l’amour de soi ou les choix professionnels, par exemple), le tirage en 3 cartes ou le Miroir de Décision conviennent mieux. La Croix de l’Amour ne lit pas dans les pensées : la position de l’autre montre une énergie, pas une certitude sur ses sentiments.',
       questions: [
         'De quoi notre relation a-t-elle besoin pour que nous nous rapprochions ?',
         'Comment mieux comprendre mon lien avec la personne que j’ai rencontrée ?',
@@ -1318,11 +1318,11 @@ const fr: ToolSpreadsCopy = {
       example: {
         question: 'De quoi notre relation a-t-elle besoin pour que nous nous sentions de nouveau proches ?',
         steps: [
-          'Où en êtes-vous dans la relation en ce moment : que ressentez-vous, que souhaitez-vous ?',
-          'Quelle énergie l’autre apporte-t-il ou elle ? Lisez la carte comme une invitation à changer de regard, pas comme un verdict.',
+          'Où en es-tu dans la relation en ce moment : que ressens-tu, que souhaites-tu ?',
+          'Quelle énergie l’autre apporte-t-il ou elle ? Lis la carte comme une invitation à changer de regard, pas comme un verdict.',
           'Qu’est-ce qui vous porte : des valeurs communes, des souvenirs, des habitudes ?',
-          'Qu’y a-t-il à surmonter, et quelle part vous en revient ?',
-          'Vers où le lien peut-il évoluer si vous travaillez avec ce que montrent les autres cartes ?',
+          'Qu’y a-t-il à surmonter, et quelle part t’en revient ?',
+          'Vers où le lien peut-il évoluer si tu travailles avec ce que montrent les autres cartes ?',
         ],
       },
     },
@@ -1333,15 +1333,15 @@ const fr: ToolSpreadsCopy = {
         'La Croix Celtique en 5 cartes : situation, obstacle, fondation, passé récent et potentiel. Sens de chaque position, questions adaptées et exemple.',
       bestFor: 'Situations complexes, causes et obstacles',
       purpose:
-        'La Croix Celtique en cinq cartes est la version compacte du tirage de tarot le plus célèbre. Au centre se trouve votre situation, croisée par l’obstacle. Autour, la fondation, le passé récent et le potentiel montrent sur quoi repose la situation, ce qui a agi dernièrement et quelle possibilité elle recèle.',
+        'La Croix Celtique en cinq cartes est la version compacte du tirage de tarot le plus célèbre. Au centre se trouve ta situation, croisée par l’obstacle. Autour, la fondation, le passé récent et le potentiel montrent sur quoi repose la situation, ce qui a agi dernièrement et quelle possibilité elle recèle.',
       whenToUse: [
-        'Une situation semble bloquée et vous voulez comprendre pourquoi.',
-        'Vous voulez voir les causes et le contexte, pas seulement une direction.',
-        'Votre question est complexe, mais vous n’avez pas le temps pour dix cartes.',
-        'Vous voulez savoir ce qui vous freine le plus en ce moment.',
+        'Une situation semble bloquée et tu veux comprendre pourquoi.',
+        'Tu veux voir les causes et le contexte, pas seulement une direction.',
+        'Ta question est complexe, mais tu n’as pas le temps pour dix cartes.',
+        'Tu veux savoir ce qui te freine le plus en ce moment.',
       ],
       notFor:
-        'Pour une impulsion rapide au quotidien, le tirage en 3 cartes est plus simple. Si vous souhaitez aussi intégrer votre entourage, votre attitude, vos espoirs et vos craintes, choisissez la Croix Celtique en 10 cartes.',
+        'Pour une piste rapide au quotidien, le tirage en 3 cartes est plus simple. Si tu souhaites aussi intégrer ton entourage, ton attitude, tes espoirs et tes craintes, choisis la Croix Celtique en 10 cartes.',
       questions: [
         'Pourquoi est-ce que je n’avance pas dans mon projet en ce moment ?',
         'Que cache l’agitation que je ressens ces derniers temps ?',
@@ -1351,11 +1351,11 @@ const fr: ToolSpreadsCopy = {
       example: {
         question: 'Pourquoi est-ce que je n’avance pas dans le projet qui me tient à cœur ?',
         steps: [
-          'Comment décririez-vous votre situation en une phrase, et qu’ajoute la carte ?',
-          'Qu’est-ce qui fait obstacle ? Observez si l’obstacle se situe à l’extérieur ou en vous.',
+          'Comment décrirais-tu ta situation en une phrase, et qu’ajoute la carte ?',
+          'Qu’est-ce qui fait obstacle ? Observe si l’obstacle se situe à l’extérieur ou en toi.',
           'Sur quoi repose le projet : motivation, compétences, anciennes croyances ?',
           'Qu’est-ce qui a eu une influence récemment et résonne peut-être encore ?',
-          'Quelle possibilité recèle la situation si vous abordez l’obstacle en conscience ?',
+          'Quelle possibilité recèle la situation si tu abordes l’obstacle en conscience ?',
         ],
       },
     },
@@ -1366,15 +1366,15 @@ const fr: ToolSpreadsCopy = {
         'La Croix Celtique classique en 10 cartes : toutes les positions, de la situation à l’issue, avec des questions adaptées et un exemple de lecture.',
       bestFor: 'Grands thèmes de vie, exploration approfondie',
       purpose:
-        'La Croix Celtique classique est le tirage de tarot le plus connu et le plus détaillé. Les six premières cartes forment la croix : votre situation, l’obstacle, la fondation, le passé récent, le potentiel et le futur proche. Les quatre cartes du « bâton », à côté, montrent votre attitude, votre entourage, vos espoirs et craintes et l’issue possible.',
+        'La Croix Celtique classique est le tirage de tarot le plus connu et le plus détaillé. Les six premières cartes forment la croix : ta situation, l’obstacle, la fondation, le passé récent, le potentiel et le futur proche. Les quatre cartes du « bâton », à côté, montrent ton attitude, ton entourage, tes espoirs et tes craintes, et l’issue possible.',
       whenToUse: [
-        'Vous êtes à un tournant en amour, au travail ou dans vos projets de vie.',
-        'Vous voulez examiner un sujet sous tous ses angles, intérieurs comme extérieurs.',
-        'Vous avez le temps et le calme nécessaires pour un tirage approfondi.',
-        'Vous voulez comprendre comment vos attentes colorent une situation.',
+        'Tu es à un tournant en amour, au travail ou dans tes projets de vie.',
+        'Tu veux examiner un sujet sous tous ses angles, intérieurs comme extérieurs.',
+        'Tu as le temps et le calme nécessaires pour un tirage approfondi.',
+        'Tu veux comprendre comment tes attentes colorent une situation.',
       ],
       notFor:
-        'Pour une simple question oui ou non ou une courte impulsion, dix cartes, c’est trop : préférez le tirage en 3 cartes. Si vous hésitez entre deux options, le Miroir de Décision est plus ciblé.',
+        'Pour une simple question oui ou non ou une courte piste de réflexion, dix cartes, c’est trop : préfère le tirage en 3 cartes. Si tu hésites entre deux options, le Miroir de Décision est plus ciblé.',
       questions: [
         'Qu’est-ce qui m’aide à retrouver mon chemin après la rupture ?',
         'Comment vivre le bouleversement que je traverse en ce moment ?',
@@ -1384,16 +1384,16 @@ const fr: ToolSpreadsCopy = {
       example: {
         question: 'Comment trouver ma place après mon déménagement dans une nouvelle ville ?',
         steps: [
-          'Comment vivez-vous votre situation en ce moment : qu’est-ce qui est nouveau, qu’est-ce qui vous manque ?',
+          'Comment vis-tu ta situation en ce moment : qu’est-ce qui est nouveau, qu’est-ce qui te manque ?',
           'Qu’est-ce qui fait obstacle : les circonstances, des habitudes, des attentes ?',
-          'Quelles expériences et quelles valeurs vous portent, même quand tout est nouveau ?',
-          'Qu’est-ce qui vous a occupé·e ces dernières semaines et résonne encore ?',
+          'Quelles expériences et quelles valeurs te portent, même quand tout est nouveau ?',
+          'Qu’est-ce qui t’a occupé ces dernières semaines et résonne encore ?',
           'Quelle possibilité recèle ce nouveau départ ?',
-          'Qu’est-ce qui se profile ensuite : quel petit pas est à votre portée ?',
-          'Quel est, honnêtement, votre propre rapport à ce changement ?',
-          'Quelles personnes et quelles influences de votre entourage jouent un rôle ?',
-          'Qu’espérez-vous, et que craignez-vous ? Les deux sont souvent très proches.',
-          'Où le chemin peut-il mener si vous accueillez les impulsions des autres cartes ?',
+          'Qu’est-ce qui se profile ensuite : quel petit pas est à ta portée ?',
+          'Quel est, honnêtement, ton propre rapport à ce changement ?',
+          'Quelles personnes et quelles influences de ton entourage jouent un rôle ?',
+          'Qu’espères-tu, et que crains-tu ? Les deux sont souvent très proches.',
+          'Où le chemin peut-il mener si tu accueilles les pistes des autres cartes ?',
         ],
       },
     },
@@ -1401,30 +1401,30 @@ const fr: ToolSpreadsCopy = {
       title: 'Miroir de Décision : le tarot pour les décisions importantes',
       metaTitle: 'Miroir de Décision : tarot pour décider | 4mytarot',
       metaDescription:
-        'Le Miroir de Décision : 3 cartes pour les décisions importantes – opportunité, risque et noyau intérieur. Pas de oui ou non, de nouvelles perspectives.',
-      bestFor: 'Décisions importantes, peser le pour et le contre, vos vraies motivations',
+        'Le Miroir de Décision : 3 cartes pour les décisions importantes – opportunité, risque, motivation profonde. Pas de oui ou non, mais un regard neuf.',
+      bestFor: 'Décisions importantes, peser le pour et le contre, tes vraies motivations',
       purpose:
-        'Le Miroir de Décision ne vous donne pas de réponse par oui ou non. Il met de l’ordre dans vos pensées : la première carte montre ce qui plaide pour une démarche, la deuxième ce qui pourrait vous retenir et la troisième le véritable enjeu derrière votre décision, ce qui compte vraiment pour vous.',
+        'Le Miroir de Décision ne te donne pas de réponse par oui ou non. Il met de l’ordre dans tes pensées : la première carte montre ce qui plaide pour une démarche, la deuxième ce qui pourrait te retenir et la troisième le véritable enjeu derrière ta décision, ce qui compte vraiment pour toi.',
       whenToUse: [
-        'Une décision importante vous attend et vous tournez en rond.',
-        'Vous voulez peser consciemment les opportunités et les risques.',
-        'Vous pressentez un besoin plus profond derrière cette décision.',
-        'Vous voulez préparer une décision, pas la déléguer.',
+        'Une décision importante t’attend et tu tournes en rond.',
+        'Tu veux peser consciemment les opportunités et les risques.',
+        'Tu pressens un besoin plus profond derrière cette décision.',
+        'Tu veux préparer une décision, pas la déléguer.',
       ],
       notFor:
-        'Pour les questions de couple à deux côtés, la Croix de l’Amour convient mieux. Le Miroir de Décision ne remplace pas un conseil professionnel : pour toute décision juridique, médicale ou financière, adressez-vous à un·e spécialiste.',
+        'Pour les questions de couple à deux côtés, la Croix de l’Amour convient mieux. Le Miroir de Décision ne remplace pas un conseil professionnel : pour toute décision juridique, médicale ou financière, adresse-toi à un spécialiste.',
       questions: [
         'Qu’est-ce qui plaide pour un déménagement dans une autre ville, et qu’est-ce qui me retient ?',
         'Qu’est-ce qui compte vraiment pour moi quand je pense à une formation ?',
-        'Devrais-je provoquer cette discussion ? Quelles opportunités et quels risques je vois ?',
+        'Devrais-je provoquer cette discussion ? Quelles opportunités et quels risques est-ce que je vois ?',
         'Que cache mon hésitation à décider ?',
       ],
       example: {
         question: 'Devrais-je accepter le poste de responsable d’équipe que l’on m’a proposé ?',
         steps: [
-          'Qu’est-ce qui plaide pour cette démarche ? Quelles facettes de vous pourraient s’épanouir ?',
-          'Qu’est-ce qui pourrait vous retenir : les circonstances extérieures ou des doutes intérieurs ?',
-          'De quoi s’agit-il vraiment pour vous : reconnaissance, sécurité, liberté d’agir, appartenance ?',
+          'Qu’est-ce qui plaide pour cette démarche ? Quelles facettes de toi pourraient s’épanouir ?',
+          'Qu’est-ce qui pourrait te retenir : les circonstances extérieures ou des doutes intérieurs ?',
+          'De quoi s’agit-il vraiment pour toi : reconnaissance, sécurité, liberté d’agir, appartenance ?',
         ],
       },
     },
@@ -1434,12 +1434,12 @@ const fr: ToolSpreadsCopy = {
 const tr: ToolSpreadsCopy = {
   navSpreads: 'Tarot açılımları',
   hub: {
-    metaTitle: 'Tarot açılımları: 5 açılım açıklandı | 4mytarot',
+    metaTitle: 'Tarot açılımları: 5 açılım ve anlamları | 4mytarot',
     metaDescription:
       'Tarot açılımları karşılaştırması: 3 Kartlı Açılım, Aşk Haçı, 5 ve 10 kartlık Kelt Haçı ve Karar Aynası. Pozisyonlar, uygun sorular ve örnekler.',
     title: 'Tarot açılımları',
     intro:
-      'Her açılım kartlarınıza kendine özgü anlamı olan sabit bir yer verir. Burada tarot aracımızdaki tüm açılımları ve yılbaşı açılımını yan yana bulursunuz: pozisyonları, uygun soruları ve nasıl okunacaklarına dair bir örnekle.',
+      'Her açılım, kartlarına kendine özgü anlamı olan sabit bir yer verir. Burada tarot aracımızdaki tüm açılımları ve yılbaşı açılımını yan yana bulursun: pozisyonları, uygun soruları ve nasıl okunacaklarını gösteren birer örnekle.',
     compareTitle: 'Tüm açılımlar karşılaştırmalı',
     compareIntro: 'Kart sayısı, her açılımın neye uygun olduğu ve ücretsiz mi yoksa premium mu olduğu.',
     colSpread: 'Açılım',
@@ -1449,48 +1449,48 @@ const tr: ToolSpreadsCopy = {
     details: 'Daha fazla bilgi',
     howTitle: 'Bir tarot açılımı nasıl işler?',
     howParagraphs: [
-      'Açılım, kartların sabit bir düzenidir. Her pozisyon, oraya gelen karta bir soru sorar: “Önümde ne engel var?” ya da “Sizi ne birbirinize bağlıyor?” gibi. Böylece tek tek kartlar, konunuz hakkında bir sohbete dönüşür.',
+      'Açılım, kartların sabit bir düzenidir. Her pozisyon, oraya gelen karta bir soru sorar: “Önümde ne engel var?” ya da “Bizi birbirimize ne bağlıyor?” gibi. Böylece tek tek kartlar, konun üzerine bir sohbete dönüşür.',
       'Bir açılımda ne kadar çok kart varsa o kadar çok bakış açısı açılır ve okumak da o kadar zaman alır. Net ve basit bir soru için çoğu zaman üç kart yeterlidir; karmaşık durumlar daha geniş bir tablodan yararlanır.',
-      'Kartlar ne olacağını önceden söylemez. Onlar bir aynadır: gözden kaçırmış olabileceğiniz yönlere dikkatinizi çeker ve kendi cevabınızı bulmanıza yardımcı olur.',
+      'Kartlar ne olacağını önceden söylemez. Onlar bir aynadır: gözden kaçırmış olabileceğin yönlere dikkatini çeker ve kendi cevabını bulmana yardımcı olur.',
     ],
-    chooseTitle: 'Sorunuza hangi açılım uyuyor?',
+    chooseTitle: 'Soruna hangi açılım uyuyor?',
     choose: [
-      { situation: 'Hızlı bir genel bakış istiyorsunuz ya da ilk kez kart açıyorsunuz.', spread: 'basic' },
-      { situation: 'Konu bir ilişki, bir buluşma ya da biriyle olan bağınız.', spread: 'loveCross' },
-      { situation: 'Bir durum karışık ve nedenlerini, engellerini anlamak istiyorsunuz.', spread: 'celticCross' },
-      { situation: 'Hayatınızdaki büyük bir konuyu her yönüyle derinlemesine incelemek istiyorsunuz.', spread: 'celticCross10' },
-      { situation: 'Bir karar vermeniz gerekiyor ve fırsatları, riskleri ve asıl motivasyonunuzu netleştirmek istiyorsunuz.', spread: 'decisionMirror' },
-      { situation: 'Yıl değişiyor ve önümüzdeki on iki aya, her biri için bir kartla bakmak istiyorsunuz.', spread: 'newYear' },
+      { situation: 'Hızlı bir genel bakış istiyorsun ya da ilk kez kart açıyorsun.', spread: 'basic' },
+      { situation: 'Konu bir ilişki, bir buluşma ya da biriyle olan bağın.', spread: 'loveCross' },
+      { situation: 'Durum karışık ve nedenlerini, engellerini anlamak istiyorsun.', spread: 'celticCross' },
+      { situation: 'Hayatındaki büyük bir konuyu her yönüyle, derinlemesine incelemek istiyorsun.', spread: 'celticCross10' },
+      { situation: 'Bir karar vermen gerekiyor ve fırsatları, riskleri ve asıl motivasyonunu netleştirmek istiyorsun.', spread: 'decisionMirror' },
+      { situation: 'Yıl değişiyor ve önümüzdeki on iki aya her ay için bir kartla bakmak istiyorsun.', spread: 'newYear' },
     ],
     faqTitle: 'Açılımlarla ilgili sık sorulan sorular',
     faq: [
       {
         question: 'Yeni başlayanlar için en iyi tarot açılımı hangisi?',
-        answer: '3 Kartlı Açılım. Sade, hızlı açılır ve yine de bir gelişimi gösterir: geçmiş, şimdi ve gelecek. Bizde ücretsizdir.',
+        answer: '3 Kartlı Açılım. Sadedir, hızlı açılır ve yine de bir gelişimi gösterir: geçmiş, şimdi ve gelecek. Bizde ücretsizdir.',
       },
       {
         question: 'Bir açılımda kaç kart olmalı?',
         answer:
-          'Sorunuz ne kadar gerektiriyorsa o kadar. Net bir soru için üç kart yeterlidir. Beş kart ilişkileri ya da arka planı gösterir, on kart ise büyük ve çok katmanlı konulara uygundur.',
+          'Sorun ne kadar gerektiriyorsa o kadar. Net bir soru için üç kart yeterlidir. Beş kart ilişkileri ya da arka planı gösterir, on kart ise büyük ve çok katmanlı konulara uygundur.',
       },
       {
         question: 'Aynı soruyu birkaç kez sorabilir miyim?',
         answer:
-          'Sorabilirsiniz ama nadiren işe yarar. Bunun yerine ilk açılıma zaman ayırın ve size dokunan noktaları not edin. Durumunuz değiştiyse yeni bir açılım anlamlı olur.',
+          'Sorabilirsin ama nadiren işe yarar. Bunun yerine ilk açılıma zaman ayır ve sana dokunan noktaları not et. Durumun değiştiyse yeni bir açılım anlamlı olur.',
       },
       {
         question: '5 kartlık ve 10 kartlık Kelt Haçı arasındaki fark nedir?',
         answer:
-          'Beş kartlık versiyon haça odaklanır: durum, engel, temel, yakın geçmiş ve potansiyel. Klasik on kartlık açılım buna “asa”yı ekler: bir sonraki gelişme, tutumunuz, çevreniz, umutlarınız ve korkularınız ile olası sonuç.',
+          'Beş kartlık versiyon haça odaklanır: durum, engel, temel, yakın geçmiş ve potansiyel. Klasik on kartlık açılım buna “asa”yı ekler: yakın gelecek, tutumun, çevren, umutların ve korkuların ile olası sonuç.',
       },
       {
         question: 'Kartlar geleceğimi önceden söyler mi?',
         answer:
-          'Hayır. Tarotu bir öz yansıtma aracı olarak görüyoruz. “Gelecek” ya da “sonuç” gibi pozisyonlar, her şey böyle devam ederse olası bir yönü anlatır; bununla ne yapacağınıza siz karar verirsiniz.',
+          'Hayır. Tarotu, kendin üzerine düşünmen için bir araç olarak görüyoruz. “Gelecek” ya da “sonuç” gibi pozisyonlar, her şey böyle sürerse olası bir yönü anlatır; bununla ne yapacağına sen karar verirsin.',
       },
     ],
-    ctaTitle: 'Açılımınıza hazır mısınız?',
-    ctaText: 'Konunuzu seçin, sorunuzu yazın ve araçta bir açılım belirleyin. 3 Kartlı Açılım ücretsizdir.',
+    ctaTitle: 'Açılımına hazır mısın?',
+    ctaText: 'Konunu seç, sorunu yaz ve araçta bir açılım belirle. 3 Kartlı Açılım ücretsizdir.',
     ctaButton: 'Açılımı başlat',
   },
   page: {
@@ -1503,43 +1503,43 @@ const tr: ToolSpreadsCopy = {
     notForTitle: 'Ne zaman başka bir açılım daha uygundur?',
     questionsTitle: 'Uygun sorular',
     exampleTitle: 'Örnek: bu açılım nasıl okunur?',
-    exampleIntro: 'Belirli kartlar olmadan bir örnek: her pozisyonda kendinize hangi soruyu sorabileceğinizi gösterir.',
+    exampleIntro: 'Belirli kartlar olmadan bir örnek: her pozisyonda kendine hangi soruyu sorabileceğini gösterir.',
     exampleQuestion: 'Örnek soru',
     exampleNote:
-      'Önce her kartı tek başına, sonra bir bütün olarak okuyun: Hangi kartlar aynı temayı tekrarlıyor, hangileri birbiriyle çelişiyor? Sizi etkileyen şeyleri not edin.',
+      'Önce her kartı tek başına, sonra hepsini bir bütün olarak oku: Hangi kartlar aynı temayı tekrarlıyor, hangileri birbiriyle çelişiyor? Sana dokunan şeyleri not et.',
     accessTitle: 'Ücretsiz mi, premium mu?',
     start: 'Bu açılımı başlat',
     startNote: 'Araç, bu açılım önceden seçilmiş olarak açılır.',
     otherTitle: 'Diğer tarot açılımları',
     allSpreads: 'Tüm açılımlar',
-    ctaTitle: 'Sorunuzu kartlara sorun',
-    ctaText: 'Konunuzu seçin, sorunuzu yazın – açılım zaten seçili.',
+    ctaTitle: 'Sorunu kartlara sor',
+    ctaText: 'Konunu seç, sorunu yaz; açılım zaten seçili.',
   },
   access: {
     free: 'Ücretsiz',
     premium: 'Premium',
     subscription: 'Yalnızca abonelikle',
     freeText: 'Bu açılım ücretsizdir ve kayıt olmadan kullanılabilir.',
-    premiumText: 'Bu açılım premium kapsamındadır: tek seferlik bir okuma ya da abonelikle açabilirsiniz.',
+    premiumText: 'Bu açılım premium kapsamındadır: tek seferlik bir okuma ya da abonelikle açabilirsin.',
     subscriptionText: 'Bu açılım yalnızca abonelere özeldir.',
     prices: 'Fiyatları gör',
   },
   spreads: {
     basic: {
       title: '3 Kartlı Açılım: geçmiş, şimdi, gelecek',
-      metaTitle: '3 Kartlı Açılım: tarot rehberi | 4mytarot',
-      metaDescription: '3 kartlı tarot açılımı: geçmiş, şimdi ve gelecek. Her pozisyonun anlamı, uygun sorular ve okuma örneği. Ücretsiz deneyin.',
+      metaTitle: '3 Kartlı Tarot Açılımı: rehber ve örnek | 4mytarot',
+      metaDescription: '3 kartlı tarot açılımı: geçmiş, şimdi ve gelecek. Her pozisyonun anlamı, uygun sorular ve bir okuma örneği. Ücretsiz dene.',
       bestFor: 'Hızlı genel bakış, ilk açılımlar, net sorular',
       purpose:
-        '3 Kartlı Açılım, başlamak için klasik açılımdır. Üç kart konunuzun yayını çizer: sizi buraya neyin getirdiğini, şu anda nerede durduğunuzu ve enerjinin nereye doğru aktığını. Hızlı açılır, kolay okunur ve yine de şaşırtıcı derecede çok şey anlatır.',
+        '3 Kartlı Açılım, başlamak için klasik açılımdır. Üç kart konunun seyrini çizer: seni buraya neyin getirdiğini, şu anda nerede durduğunu ve enerjinin nereye doğru aktığını. Hızlı açılır, kolay okunur ve yine de şaşırtıcı derecede çok şey anlatır.',
       whenToUse: [
-        'Tarota yenisiniz ya da az vaktiniz var.',
-        'Net ve sınırları belli bir sorunuz var.',
-        'Bir konunun nasıl geliştiğini görmek istiyorsunuz.',
-        'Gün ya da hafta için bir ilham arıyorsunuz.',
+        'Tarota yenisin ya da az vaktin var.',
+        'Net ve sınırları belli bir sorun var.',
+        'Bir konunun nasıl geliştiğini görmek istiyorsun.',
+        'Gün ya da hafta için bir ilham arıyorsun.',
       ],
       notFor:
-        'Soru iki kişi arasındaki bir ilişkiyle ilgiliyse, Aşk Haçı iki tarafı da gösterir. Pek çok etkinin iç içe geçtiği karışık durumlarda Kelt Haçı daha fazla bakış açısı sunar.',
+        'Soru iki kişi arasındaki bir ilişkiyle ilgiliyse Aşk Haçı iki tarafı da gösterir. Pek çok etkinin iç içe geçtiği karışık durumlarda Kelt Haçı daha fazla bakış açısı sunar.',
       questions: [
         'İşteki mevcut durumla daha sakin başa çıkmama ne yardımcı olur?',
         'Bu hafta neye dikkat edebilirim?',
@@ -1547,29 +1547,29 @@ const tr: ToolSpreadsCopy = {
         'Yeniden netlik bulmak için şu anda neye ihtiyacım var?',
       ],
       example: {
-        question: 'Kariyer değişikliği isteğimle nasıl başa çıkabilirim?',
+        question: 'Kariyer değiştirme isteğimle nasıl başa çıkabilirim?',
         steps: [
           'Hangi deneyimler, beklentiler ya da kararlar değişim isteğini doğurdu?',
-          'Bugün durumunuz nasıl hissettiriyor? Size ne güç veriyor, ne yoruyor?',
-          'Her şeye eskisi gibi devam ederseniz gidişat hangi yöne işaret ediyor ve bu yön hoşunuza gidiyor mu?',
+          'Bugün durumun sana nasıl hissettiriyor? Sana ne güç veriyor, ne yoruyor?',
+          'Her şey eskisi gibi sürerse gidişat hangi yöne işaret ediyor ve bu yön hoşuna gidiyor mu?',
         ],
       },
     },
     loveCross: {
       title: 'Aşk Haçı: ilişkiler için tarot açılımı',
       metaTitle: 'Aşk Haçı: ilişkiler için tarot açılımı | 4mytarot',
-      metaDescription: 'Aşk Haçı: ilişki soruları için 5 kart – siz, karşınızdaki kişi, bağ, zorluk ve sonuç. Pozisyonlar, uygun sorular ve bir okuma örneği.',
-      bestFor: 'İlişkiler, flört, biriyle olan bağınız',
+      metaDescription: 'Aşk Haçı: ilişki soruları için 5 kart – sen, karşındaki kişi, bağ, zorluk ve sonuç. Pozisyonlar, uygun sorular ve bir okuma örneği.',
+      bestFor: 'İlişkiler, flört, biriyle olan bağın',
       purpose:
-        'Aşk Haçı, iki insan arasındaki bağa odaklanır. Sizin tarafınızı, karşınızdaki kişinin enerjisini, sizi neyin bağladığını, aranızda neyin durduğunu ve ilişkinin nereye gelişebileceğini gösterir. Partnerlik kadar yeni bir tanışıklık, bir arkadaşlık ya da aile ilişkisi için de uygundur.',
+        'Aşk Haçı, iki insan arasındaki bağa odaklanır. Senin tarafını, karşındaki kişinin enerjisini, sizi neyin bağladığını, aranızda neyin durduğunu ve ilişkinin nereye gelişebileceğini gösterir. Sevgili ilişkisi kadar yeni bir tanışıklık, bir arkadaşlık ya da aile ilişkisi için de uygundur.',
       whenToUse: [
-        'Bir ilişkiyi ya da yeni tanıştığınız birini daha iyi anlamak istiyorsunuz.',
-        'Tekrar eden bir çatışmanın içinde sıkışıp kaldınız.',
-        'Bir bağı neyin taşıdığını ve neyin yıprattığını merak ediyorsunuz.',
-        'Bir ilişkideki kendi rolünüz üzerine düşünmek istiyorsunuz.',
+        'Bir ilişkiyi ya da yeni tanıştığın birini daha iyi anlamak istiyorsun.',
+        'Tekrar eden bir çatışmanın içinde sıkışıp kaldın.',
+        'Bir bağı neyin ayakta tuttuğunu ve neyin yıprattığını merak ediyorsun.',
+        'Bir ilişkideki kendi rolün üzerine düşünmek istiyorsun.',
       ],
       notFor:
-        'Yalnızca sizi ilgilendiren sorular için (örneğin kendini sevme ya da kariyer kararları) 3 Kartlı Açılım veya Karar Aynası daha uygundur. Aşk Haçı akıl okumaz: karşınızdaki kişinin pozisyonu bir enerjiyi gösterir, duyguları hakkında kesinlik sunmaz.',
+        'Yalnızca seni ilgilendiren sorular için (örneğin kendini sevme ya da kariyer kararları) 3 Kartlı Açılım veya Karar Aynası daha uygundur. Aşk Haçı akıl okumaz: karşındaki kişinin pozisyonu bir enerjiyi gösterir, onun duyguları hakkında kesinlik sunmaz.',
       questions: [
         'Yeniden yakınlaşmamız için ilişkimizin şu anda neye ihtiyacı var?',
         'Tanıştığım kişiyle olan bağımı nasıl daha iyi anlayabilirim?',
@@ -1579,29 +1579,29 @@ const tr: ToolSpreadsCopy = {
       example: {
         question: 'Kendimizi yeniden yakın hissetmemiz için ilişkimizin neye ihtiyacı var?',
         steps: [
-          'Şu anda ilişkide siz neredesiniz? Ne hissediyor, ne diliyorsunuz?',
-          'Karşınızdaki kişi hangi enerjiyi getiriyor? Kartı bir hüküm olarak değil, onun bakış açısına geçme daveti olarak okuyun.',
-          'Sizi ne taşıyor: ortak değerler, anılar, alışkanlıklar?',
-          'Aşılması gereken ne ve bunun hangi kısmı sizin elinizde?',
-          'Diğer kartların gösterdikleriyle çalışırsanız bağınız nereye gelişebilir?',
+          'Şu anda ilişkide sen neredesin? Ne hissediyor, ne diliyorsun?',
+          'Karşındaki kişi hangi enerjiyi getiriyor? Kartı bir hüküm olarak değil, onun bakış açısına geçme daveti olarak oku.',
+          'Sizi ne ayakta tutuyor: ortak değerler, anılar, alışkanlıklar?',
+          'Aşılması gereken ne ve bunun hangi kısmı senin elinde?',
+          'Diğer kartların gösterdikleriyle çalışırsan bağınız nereye gelişebilir?',
         ],
       },
     },
     celticCross: {
-      title: '5 kartlık Kelt Haçı: kompakt ve derin',
+      title: '5 kartlık Kelt Haçı: kısa ve derin',
       metaTitle: 'Kelt Haçı (5 kart): tarot açılımı | 4mytarot',
       metaDescription: '5 kartlık Kelt Haçı: durum, engel, temel, yakın geçmiş ve potansiyel. Her pozisyonun anlamı, uygun sorular ve bir okuma örneği.',
       bestFor: 'Karmaşık durumlar, nedenler ve engeller',
       purpose:
-        'Beş kartlık Kelt Haçı, en bilinen tarot açılımının kompakt hâlidir. Merkezde durumunuz yer alır ve engel onu çaprazlar. Çevresindeki temel, yakın geçmiş ve potansiyel; durumun neye dayandığını, son zamanlarda neyin etkili olduğunu ve içinde hangi olasılığı taşıdığını gösterir.',
+        'Beş kartlık Kelt Haçı, en bilinen tarot açılımının kısa hâlidir. Merkezde durumun yer alır ve engel onu çaprazlama keser. Çevresindeki temel, yakın geçmiş ve potansiyel; durumun neye dayandığını, son zamanlarda neyin etkili olduğunu ve içinde hangi olasılığı taşıdığını gösterir.',
       whenToUse: [
-        'Bir durum tıkanmış gibi geliyor ve nedenini anlamak istiyorsunuz.',
-        'Yalnızca bir yön değil, nedenleri ve arka planı da görmek istiyorsunuz.',
-        'Karmaşık bir sorunuz var ama on kart için vaktiniz yok.',
-        'Şu anda sizi en çok neyin frenlediğini bilmek istiyorsunuz.',
+        'Bir durum tıkanmış gibi geliyor ve nedenini anlamak istiyorsun.',
+        'Yalnızca bir yön değil, nedenleri ve arka planı da görmek istiyorsun.',
+        'Karmaşık bir sorun var ama on kart için vaktin yok.',
+        'Şu anda seni en çok neyin frenlediğini bilmek istiyorsun.',
       ],
       notFor:
-        'Hızlı günlük ilhamlar için 3 Kartlı Açılım daha kolaydır. Çevrenizi, tutumunuzu, umutlarınızı ve korkularınızı da dahil etmek istiyorsanız 10 kartlık Kelt Haçı’nı seçin.',
+        'Hızlı günlük ilhamlar için 3 Kartlı Açılım daha kolaydır. Çevreni, tutumunu, umutlarını ve korkularını da hesaba katmak istiyorsan 10 kartlık Kelt Haçı’nı seç.',
       questions: [
         'Projemde şu anda neden ilerleyemiyorum?',
         'Son zamanlarda hissettiğim huzursuzluğun ardında ne var?',
@@ -1611,11 +1611,11 @@ const tr: ToolSpreadsCopy = {
       example: {
         question: 'Önem verdiğim projede neden ilerleyemiyorum?',
         steps: [
-          'Durumunuzu tek cümleyle nasıl anlatırdınız ve kart buna ne ekliyor?',
-          'Önünüzde ne engel var? Engelin dışarıda mı yoksa içinizde mi olduğuna dikkat edin.',
+          'Durumunu tek cümleyle nasıl anlatırdın ve kart buna ne ekliyor?',
+          'Önünde ne engel var? Engelin dışarıda mı yoksa içinde mi olduğuna dikkat et.',
           'Proje neye dayanıyor: motivasyon, beceriler, eski inançlar?',
           'Son zamanlarda ne etkili oldu ve belki hâlâ yankılanıyor?',
-          'Engelle bilinçli olarak ilgilenirseniz durum hangi olasılığı barındırıyor?',
+          'Engelle bilinçli olarak ilgilenirsen durum hangi olasılığı barındırıyor?',
         ],
       },
     },
@@ -1625,15 +1625,15 @@ const tr: ToolSpreadsCopy = {
       metaDescription: 'Klasik 10 kartlık Kelt Haçı: durumdan sonuca tüm pozisyonlar, uygun sorular ve nasıl okunacağını gösteren bir örnekle açıklandı.',
       bestFor: 'Büyük hayat konuları, derinlemesine inceleme',
       purpose:
-        'Klasik Kelt Haçı, en bilinen ve en ayrıntılı tarot açılımıdır. İlk altı kart haçı oluşturur: durumunuz, engel, temel, yakın geçmiş, potansiyel ve yakın gelecek. Yanındaki “asa”nın dört kartı ise tutumunuzu, çevrenizi, umutlarınızı ve korkularınızı ve olası sonucu gösterir.',
+        'Klasik Kelt Haçı, en bilinen ve en ayrıntılı tarot açılımıdır. İlk altı kart haçı oluşturur: durumun, engel, temel, yakın geçmiş, potansiyel ve yakın gelecek. Yanındaki “asa”nın dört kartı ise tutumunu, çevreni, umutlarını ve korkularını ve olası sonucu gösterir.',
       whenToUse: [
-        'Aşkta, işte ya da hayat planlarınızda bir dönüm noktasındasınız.',
-        'Bir konuya içiyle dışıyla her yönden bakmak istiyorsunuz.',
-        'Ayrıntılı bir açılım için vaktiniz ve sakinliğiniz var.',
-        'Beklentilerinizin bir durumu nasıl renklendirdiğini anlamak istiyorsunuz.',
+        'Aşkta, işte ya da hayat planlarında bir dönüm noktasındasın.',
+        'Bir konuya içiyle dışıyla, her yönden bakmak istiyorsun.',
+        'Ayrıntılı bir açılım için vaktin ve sakinliğin var.',
+        'Beklentilerinin bir durumu nasıl renklendirdiğini anlamak istiyorsun.',
       ],
       notFor:
-        'Basit evet-hayır soruları ya da kısa ilhamlar için on kart fazladır; bunun yerine 3 Kartlı Açılım’ı kullanın. İki seçenek arasında kalıyorsanız Karar Aynası daha odaklıdır.',
+        'Basit evet-hayır soruları ya da kısa ilhamlar için on kart fazladır; bunun yerine 3 Kartlı Açılım’ı kullan. İki seçenek arasında kaldıysan Karar Aynası daha odaklıdır.',
       questions: [
         'Ayrılıktan sonra yolumu bulmama ne yardımcı olur?',
         'Hayatımdaki bu büyük değişimle şu anda nasıl başa çıkabilirim?',
@@ -1643,16 +1643,16 @@ const tr: ToolSpreadsCopy = {
       example: {
         question: 'Yeni bir şehre taşındıktan sonra yerimi nasıl bulurum?',
         steps: [
-          'Durumunuzu şu anda nasıl yaşıyorsunuz? Neler yeni, neyi özlüyorsunuz?',
-          'Yolunuzda ne engel var: koşullar, alışkanlıklar, beklentiler?',
-          'Her şey yeni olsa da sizi hangi deneyimler ve değerler taşıyor?',
-          'Son haftalarda sizi ne meşgul etti ve hâlâ yankılanıyor?',
+          'Durumunu şu anda nasıl yaşıyorsun? Neler yeni, neyi özlüyorsun?',
+          'Yolunda ne engel var: koşullar, alışkanlıklar, beklentiler?',
+          'Her şey yeni olsa da seni hangi deneyimler ve değerler ayakta tutuyor?',
+          'Son haftalarda seni ne meşgul etti ve hâlâ yankılanıyor?',
           'Bu yeni başlangıçta hangi olasılık yatıyor?',
-          'Sırada ne beliriyor? Hangi küçük adım elinizin altında?',
-          'Dürüstçe bakınca değişime karşı siz nasıl bir tutum içindesiniz?',
-          'Çevrenizdeki hangi insanlar ve etkiler rol oynuyor?',
-          'Neyi umuyor, neden korkuyorsunuz? İkisi çoğu zaman birbirine çok yakındır.',
-          'Diğer kartların ilhamlarını benimserseniz yol nereye gidebilir?',
+          'Sırada ne beliriyor? Hangi küçük adım elinin altında?',
+          'Dürüstçe bakınca değişime karşı nasıl bir tutum içindesin?',
+          'Çevrendeki hangi insanlar ve etkiler rol oynuyor?',
+          'Neyi umuyor, neden korkuyorsun? İkisi çoğu zaman birbirine çok yakındır.',
+          'Diğer kartların ilhamlarını benimsersen yol nereye gidebilir?',
         ],
       },
     },
@@ -1661,17 +1661,17 @@ const tr: ToolSpreadsCopy = {
       metaTitle: 'Karar Aynası: kararlar için tarot | 4mytarot',
       metaDescription:
         'Karar Aynası: önemli kararlar için 3 kart – fırsat, risk ve iç öz. Evet-hayır cevabı yerine yeni bakış açıları sunan bir tarot açılımı.',
-      bestFor: 'Önemli kararlar, tartmak, asıl motivasyonlarınız',
+      bestFor: 'Önemli kararlar, artıları ve eksileri tartmak, asıl motivasyonların',
       purpose:
-        'Karar Aynası size evet ya da hayır cevabı vermez. Düşüncelerinizi düzene sokar: ilk kart bir adımın lehine olanı, ikincisi sizi neyin geri tutabileceğini, üçüncüsü ise kararınızın ardındaki asıl konuyu, yani sizin için gerçekten önemli olanı gösterir.',
+        'Karar Aynası sana evet ya da hayır cevabı vermez. Düşüncelerini düzene sokar: ilk kart bir adımın lehine olanı, ikincisi seni neyin geri tutabileceğini, üçüncüsü ise kararının ardındaki asıl konuyu, yani senin için gerçekten önemli olanı gösterir.',
       whenToUse: [
-        'Önünüzde önemli bir karar var ve kendi etrafınızda dönüp duruyorsunuz.',
-        'Fırsatları ve riskleri bilinçli olarak tartmak istiyorsunuz.',
-        'Kararın ardında daha derin bir ihtiyaç olduğunu seziyorsunuz.',
-        'Bir kararı devretmek değil, hazırlamak istiyorsunuz.',
+        'Önünde önemli bir karar var ve aynı düşüncelerin etrafında dönüp duruyorsun.',
+        'Fırsatları ve riskleri bilinçli olarak tartmak istiyorsun.',
+        'Kararın ardında daha derin bir ihtiyaç olduğunu seziyorsun.',
+        'Kararı kartlara bırakmak değil, ona hazırlanmak istiyorsun.',
       ],
       notFor:
-        'İki tarafı olan ilişki soruları için Aşk Haçı daha uygundur. Karar Aynası profesyonel danışmanlığın yerini tutmaz: hukuki, sağlıkla ilgili ya da finansal kararlar için lütfen bir uzmana danışın.',
+        'İki tarafı olan ilişki soruları için Aşk Haçı daha uygundur. Karar Aynası profesyonel danışmanlığın yerini tutmaz: hukuki, sağlıkla ilgili ya da finansal kararlar için lütfen bir uzmana danış.',
       questions: [
         'Başka bir şehre taşınmanın lehine ne var ve beni burada ne tutuyor?',
         'Yeni bir eğitim almayı düşünürken benim için gerçekten önemli olan ne?',
@@ -1681,9 +1681,9 @@ const tr: ToolSpreadsCopy = {
       example: {
         question: 'Bana teklif edilen ekip liderliği görevini kabul etmeli miyim?',
         steps: [
-          'Bu adımın lehine ne var? Hangi yönleriniz gelişebilir?',
-          'Sizi ne geri tutabilir: dış koşullar mı, iç şüpheler mi?',
-          'Sizin için asıl mesele ne: takdir, güvence, şekillendirme özgürlüğü, aidiyet?',
+          'Bu adımın lehine ne var? Hangi yönlerin gelişebilir?',
+          'Seni ne geri tutabilir: dış koşullar mı, iç şüpheler mi?',
+          'Senin için asıl mesele ne: takdir, güvence, kendi tarzını koyma özgürlüğü, aidiyet?',
         ],
       },
     },

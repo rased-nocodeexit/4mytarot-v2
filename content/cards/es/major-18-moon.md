@@ -10,7 +10,7 @@ Cada elemento añade una capa. El perro y el lobo suelen leerse como las dos car
 
 ## La Luna invertida en el amor
 
-Invertida, La Luna en el amor suele indicar que algo empieza a aclararse, aunque no siempre de forma cómoda. En una pareja puede ser el momento en que una incomodidad difusa por fin encuentra palabras: aquel mensaje que te dejó intranquilidad, los planes que nunca se concretan o la sensación de que ninguno de los dos dice del todo lo que piensa. A veces lo que sale a la luz no es un secreto de la otra persona, sino un miedo propio que estabas proyectando en ella. La carta te invita a separar lo que sabes de lo que imaginas.
+Invertida, La Luna en el amor suele indicar que algo empieza a aclararse, aunque no siempre de forma cómoda. En una pareja puede ser el momento en que una incomodidad difusa por fin encuentra palabras: aquel mensaje que te inquietó, los planes que nunca se concretan o la sensación de que ninguno de los dos dice del todo lo que piensa. A veces lo que sale a la luz no es un secreto de la otra persona, sino un miedo propio que estabas proyectando en ella. La carta te invita a separar lo que sabes de lo que imaginas.
 
 Si no tienes pareja, la carta invertida puede señalar el final de una idealización: dejas de ver a alguien a través de lo que esperabas y empiezas a fijarte en cómo se comporta de verdad. Es menos romántico, pero mucho más fiable. Un ejercicio útil es escribir tres hechos y tres suposiciones sobre esa persona y comparar las dos listas. Para la lectura al derecho, consulta [La Luna en el tarot del amor](/es/guia/cartas/la-luna-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta sugiere que esa niebla empieza a levantarse y que la persona
 
 ## La Luna: ¿sí o no?
 
-**No** – La Luna tiende al no, sobre todo cuando la pregunta pide una respuesta rápida. La razón está en la escena: el camino se ve solo a medias y falta información para decidir con seguridad. Más que un rechazo definitivo, es un «todavía no lo sabes». Invertida, la respuesta sigue siendo no, aunque más suave: la claridad se acerca y conviene esperar a que llegue antes de comprometerte. Responde bien a preguntas como «¿Firmo ya este contrato?» o «¿Me creo este rumor?». Puedes plantear tu propia consulta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
+**No**. La Luna tiende al no, sobre todo cuando la pregunta pide una respuesta rápida. La razón está en la escena: el camino se ve solo a medias y falta información para decidir con seguridad. Más que un rechazo definitivo, es un «todavía no lo sabes». Invertida, la respuesta sigue siendo no, aunque más suave: la claridad se acerca y conviene esperar a que llegue antes de comprometerte. Responde bien a preguntas como «¿Firmo ya este contrato?» o «¿Me creo este rumor?». Puedes plantear tu propia consulta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 
 ## La Luna como carta del día
 

@@ -4,886 +4,886 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
   // Major Arcana (0-21)
   0: {
     name: "Deli",
-    keywords: ["yeni başlangıçlar", "masumiyet", "spontanlık", "özgür ruh"],
+    keywords: ["yeni başlangıçlar", "masumiyet", "kendiliğindenlik", "özgür ruh"],
     upright: [
-      "Yeni bir başlangıç önünüzde duruyor. İçgüdülerinize güvenin ve bilinmeyene doğru adım atın.",
-      "Bir çocuğun dünyayı ilk kez keşfetmesi gibi, sınırsız olasılıkların eşiğindesiniz.",
-      "Son ve başlangıç arasındaki kutsal alanda, yeniden başlama cesaretini bulursunuz.",
-      "Evrenin spirali sizi sonsuzluğun eşiğine taşıyor; bilinmeyenin kapısı ardına kadar açık.",
-      "Hayat bazen sıfırdan başlamayı gerektirir – ve bu tamamen normal. Adımınızı atın.",
-      "Yeniden başlamak cesaret ister ve siz bu cesarete sahipsiniz. Kendinize güvenin."
+      "Önünde yeni bir başlangıç duruyor. İçgüdülerine güven ve bilinmeyene doğru adım at.",
+      "Dünyayı ilk kez keşfeden bir çocuk gibi, sınırsız olasılıkların eşiğindesin.",
+      "Bir sonla bir başlangıç arasındaki o kutsal boşlukta, yeniden başlama cesaretini buluyorsun.",
+      "Evrenin sarmalı seni sonsuzluğun eşiğine taşıyor; bilinmeyenin kapısı ardına kadar açık.",
+      "Hayat bazen sıfırdan başlamayı gerektirir – ve bu gayet normal. Adımını at.",
+      "Yeniden başlamak cesaret ister ve sende bu cesaret var. Kendine güven."
     ],
     reversed: [
-      "Belki çok tereddüt ediyorsunuz ya da pervasızca riskler alıyorsunuz. Dengeyi bulun.",
-      "Belirsizlik sisi yolunuzu gizliyor. Ne mükemmel netlik bekleyin ne de körü körüne atlayın.",
-      "Düşme korkusu sizi felç edebilir, ancak pervasızca atlamak da kendi tehlikelerini taşır.",
-      "Uçurumun kenarında durmak kaderin sınavıdır; ne ileri ne geri – ama ruhunuz cevabı biliyor.",
-      "Bazen fazla düşünmek hareketsizliğe yol açar. Küçük bir adımla başlayabilirsiniz.",
-      "Tereddütlerinizi anlıyorum. Kendinize nazik olun ama korkuların sizi yönetmesine izin vermeyin."
+      "Belki fazla tereddüt ediyorsun ya da pervasızca riskler alıyorsun. Dengeyi bul.",
+      "Belirsizlik sisi yolunu gizliyor. Ne kusursuz bir netlik bekle ne de körü körüne atla.",
+      "Düşme korkusu seni felç edebilir; ama düşünmeden atlamanın da kendi tehlikeleri var.",
+      "Uçurumun kenarında durmak kaderin bir sınavıdır; ne ileri ne geri – ama ruhun cevabı biliyor.",
+      "Bazen fazla düşünmek insanı yerinde saydırır. Küçük bir adımla başlayabilirsin.",
+      "Tereddütlerini anlıyorum. Kendine nazik ol ama korkularının seni yönetmesine izin verme."
     ],
     advice: [
-      "Korkularınızı bir kenara bırakın ve yeni deneyimlere açık olun.",
-      "Hayat sizi nereye götürürse götürsün, o yolculuğun tadını çıkarın.",
-      "Bazen en büyük bilgelik, hiçbir şey bilmediğinizi kabul etmektir.",
-      "Kadim bilgelik fısıldar: Her yolculuk ilk adımla başlar, o adımı atın.",
-      "Plansız olmak da bir plan olabilir. Bazen en iyi anlar kendiliğinden doğar.",
-      "Kendinize şans verin. Her yeni başlangıç, büyüme için bir hediyedir."
+      "Korkularını bir kenara bırak ve yeni deneyimlere açık ol.",
+      "Hayat seni nereye götürürse götürsün, yolculuğun tadını çıkar.",
+      "Bazen en büyük bilgelik, hiçbir şey bilmediğini kabul etmektir.",
+      "Kadim bilgelik fısıldar: Her yolculuk ilk adımla başlar; o adımı at.",
+      "Plansız olmak da bir plan olabilir. Bazen en güzel anlar kendiliğinden doğar.",
+      "Kendine bir şans ver. Her yeni başlangıç, büyümek için bir armağandır."
     ],
     loveContext: [
-      "Aşkta yeni ve heyecan verici bir dönem başlıyor. Kalbinizi açın.",
-      "Romantizm beklenmedik bir şekilde kapınızı çalabilir. Hazırlıklı olun.",
-      "İlişkinizde spontan anları kucaklayın, mükemmelliği aramayın.",
-      "Aşkın kozmik dansında yeni bir melodi başlıyor; ruhunuzun eşi yakınlarda olabilir.",
-      "Yeni biriyle tanışmak veya ilişkinize taze bir soluk katmak için harika bir zaman.",
-      "Kalbinizi korumak yerine açmayı deneyin. Savunmasızlık gerçek bağlantıyı mümkün kılar."
+      "Aşkta yeni ve heyecan verici bir dönem başlıyor. Kalbini aç.",
+      "Romantizm hiç beklemediğin bir anda kapını çalabilir. Hazırlıklı ol.",
+      "İlişkinde kendiliğinden gelişen anların tadını çıkar, mükemmeli arama.",
+      "Aşkın kozmik dansında yeni bir melodi başlıyor; ruh eşin yakınlarda olabilir.",
+      "Yeni biriyle tanışmak ya da ilişkine taze bir soluk getirmek için harika bir zaman.",
+      "Kalbini korumak yerine açmayı dene. Kırılgan olmayı göze almak gerçek bir bağı mümkün kılar."
     ],
     careerContext: [
-      "Kariyerinizde cesur bir adım atmanın zamanı geldi.",
-      "Yeni fırsatlar ufukta beliriyor. Risk almaktan korkmayın.",
-      "Alışılmışın dışına çıkarak profesyonel hayatınızda yeni kapılar açabilirsiniz.",
-      "Kaderin eli sizi beklenmedik bir mesleğe veya projeye yönlendiriyor.",
-      "CV'nize yeni bir satır eklemek istiyorsanız, şimdi tam zamanı.",
-      "Bilinmezlik korkutucu olabilir ama aynı zamanda en büyük fırsatları barındırır. Kendinize inanın."
+      "Kariyerinde cesur bir adım atmanın zamanı geldi.",
+      "Ufukta yeni fırsatlar beliriyor. Risk almaktan korkma.",
+      "Alışılmışın dışına çıkarak iş hayatında yeni kapılar açabilirsin.",
+      "Kaderin eli seni beklenmedik bir mesleğe ya da projeye yönlendiriyor.",
+      "CV'ne yeni bir satır eklemek istiyorsan, tam zamanı.",
+      "Bilinmezlik korkutucu olabilir ama en büyük fırsatlar da çoğu zaman orada saklıdır. Kendine inan."
     ],
     spiritualContext: [
-      "Ruhsal yolculuğunuzda yeni bir sayfa açılıyor.",
-      "İçsel çocuğunuzla yeniden bağlantı kurmanın zamanı.",
-      "Evrenin rehberliğine kendinizi bırakın ve akışa güvenin.",
-      "Sonsuzluğun kapısı aralanıyor; ruhunuzun bilmediği hiçbir yol yoktur.",
-      "Meditasyon veya yeni bir ruhsal pratik denemek için ideal bir dönem.",
-      "Ruhsal yolculuğunuzda kaybolmuş hissedebilirsiniz ama bu normaldir. Her arayış değerlidir."
+      "Ruhsal yolculuğunda yeni bir sayfa açılıyor.",
+      "İçindeki çocukla yeniden bağ kurmanın zamanı.",
+      "Kendini evrenin rehberliğine bırak ve akışa güven.",
+      "Sonsuzluğun kapısı aralanıyor; ruhunun bilmediği hiçbir yol yok.",
+      "Meditasyonu ya da yeni bir ruhsal pratiği denemek için ideal bir dönem.",
+      "Ruhsal yolculuğunda kendini kaybolmuş hissedebilirsin; bu çok normal. Her arayış değerlidir."
     ]
   },
   1: {
     name: "Büyücü",
-    keywords: ["irade gücü", "yaratıcılık", "beceri", "konsantrasyon"],
+    keywords: ["irade gücü", "yaratıcılık", "beceri", "odaklanma"],
     upright: [
-      "Hayallerinizi gerçekleştirmek için gereken tüm araçlara sahipsiniz.",
-      "İrade gücünüz ve yetenekleriniz mükemmel bir uyum içinde. Yaratın.",
-      "Evrenin enerjisini yönlendirme yeteneğiniz doruk noktasında.",
-      "Dört elementin gücü avuçlarınızda birleşiyor; istediğiniz her şeyi tezahür ettirebilirsiniz.",
-      "Elinizdekilere bakın – sandığınızdan çok daha donanımlısınız.",
-      "İçinizdeki güç inanılmaz. Kendinize olan inancınızı tazeleyin ve harekete geçin."
+      "Hayallerini gerçekleştirmek için gereken tüm araçlara sahipsin.",
+      "İrade gücün ve yeteneklerin tam bir uyum içinde. Yarat.",
+      "Evrenin enerjisini yönlendirme gücün doruk noktasında.",
+      "Dört elementin gücü avuçlarında birleşiyor; istediğin her şeyi gerçeğe dönüştürebilirsin.",
+      "Elindekilere bir bak – sandığından çok daha donanımlısın.",
+      "İçindeki güç inanılmaz. Kendine olan inancını tazele ve harekete geç."
     ],
     reversed: [
-      "Potansiyelinizi tam olarak kullanmıyorsunuz. Yeteneklerinize güvenin.",
-      "Dikkat! Manipülasyon veya aldatma tehlikesi mevcut.",
-      "Enerjiniz dağınık. Odaklanmanız gereken tek bir hedefe yönelin.",
-      "Büyünün kaynağı kirlenmiş olabilir; niyetlerinizi arındırın.",
-      "Yeteneklerinizi hafife almayın – kendinizi küçümsemek en büyük engeldir.",
-      "Enerjinizin dağıldığını hissediyorsanız, bu çok doğal. Bir adım geri atıp tekrar odaklanabilirsiniz."
+      "Potansiyelini tam olarak kullanmıyorsun. Yeteneklerine güven.",
+      "Dikkat! Manipülasyon ya da aldatılma tehlikesi var.",
+      "Enerjin dağınık. Odaklanman gereken tek bir hedefe yönel.",
+      "Büyünün kaynağı bulanmış olabilir; niyetlerini arındır.",
+      "Yeteneklerini hafife alma – kendini küçümsemek en büyük engeldir.",
+      "Enerjinin dağıldığını hissediyorsan, bu çok doğal. Bir adım geri çekilip yeniden odaklanabilirsin."
     ],
     advice: [
-      "Sahip olduğunuz kaynaklara bakın ve onları en iyi şekilde kullanın.",
-      "Niyetlerinizi netleştirin ve eyleme geçin.",
-      "Hem fiziksel hem de ruhsal dünyayı birleştirerek büyük işler başarabilirsiniz.",
-      "Büyücünün asası elinizde; niyetinizi belirleyin ve evreni harekete geçirin.",
-      "Yapılacaklar listesi yazın, öncelikleri belirleyin ve adım adım ilerleyin.",
-      "Potansiyelinizi görmezden gelmeyin. Küçük adımlarla bile büyük dönüşümler mümkün."
+      "Sahip olduğun kaynaklara bak ve onları en iyi şekilde kullan.",
+      "Niyetlerini netleştir ve harekete geç.",
+      "Maddi ve ruhsal dünyayı birleştirerek büyük işler başarabilirsin.",
+      "Büyücünün asası elinde; niyetini belirle ve evreni harekete geçir.",
+      "Bir yapılacaklar listesi yaz, önceliklerini belirle ve adım adım ilerle.",
+      "Potansiyelini görmezden gelme. Küçük adımlar bile büyük dönüşümler getirebilir."
     ],
     loveContext: [
-      "İlişkinizde aktif rol alın ve istediğiniz değişimleri başlatın.",
-      "Çekicilik ve karizma doruklarda. Bu enerjiyi pozitif kullanın.",
-      "Aşk hayatınızda yaratıcı yaklaşımlar mucizeler yaratabilir.",
-      "Aşkın simyası elinizde; iki kalbi birleştiren formülü keşfedin.",
-      "İlişkinize biraz yaratıcılık katmak her şeyi değiştirebilir.",
-      "Sevdiğiniz kişiye olan hislerinizi ifade etmekten çekinmeyin. Açıklık bağı güçlendirir."
+      "İlişkinde aktif rol al ve istediğin değişimleri sen başlat.",
+      "Çekiciliğin ve karizman doruklarda. Bu enerjiyi olumlu kullan.",
+      "Aşk hayatında yaratıcı yaklaşımlar mucizeler yaratabilir.",
+      "Aşkın simyası elinde; iki kalbi birleştiren formülü keşfet.",
+      "İlişkine biraz yaratıcılık katmak her şeyi değiştirebilir.",
+      "Sevdiğin kişiye hislerini açmaktan çekinme. Açık olmak bağı güçlendirir."
     ],
     careerContext: [
-      "Profesyonel hedeflerinize ulaşmak için tüm becerilerinizi kullanın.",
-      "Yeni bir proje başlatmak için mükemmel zamanlama.",
-      "Liderlik yetenekleriniz ön plana çıkıyor. Bu fırsatı değerlendirin.",
-      "Kariyer tahtasında tüm taşlar yerine oturuyor; hamlenizi yapın.",
-      "Şimdi o projeyi hayata geçirmek için harika bir zaman.",
-      "Becerileriniz takdir görecek. Kendinizi gösterme fırsatlarını değerlendirin."
+      "Mesleki hedeflerine ulaşmak için bütün becerilerini kullan.",
+      "Yeni bir projeye başlamak için mükemmel bir zamanlama.",
+      "Liderlik yeteneklerin öne çıkıyor. Bu fırsatı değerlendir.",
+      "Kariyer tahtasında bütün taşlar yerine oturuyor; hamleni yap.",
+      "O projeyi hayata geçirmek için şimdi harika bir zaman.",
+      "Becerilerin takdir görebilir. Kendini gösterme fırsatlarını değerlendir."
     ],
     spiritualContext: [
-      "İçsel gücünüzü keşfedin ve onu dünyaya yansıtın.",
-      "Meditasyon ve odaklanma pratiği ruhsal gelişiminizi hızlandıracak.",
-      "Yukarıdaki ile aşağıdakini birleştirme zamanı.",
-      "Kozmik enerjiyi dünyevi forma dönüştürme sanatını uygulayın.",
-      "Günlük bir niyet belirleme pratiği ruhsal farkındalığınızı artırabilir.",
-      "Ruhsal yolculuğunuzda kendinize nazik olun; her adım değerlidir."
+      "İçindeki gücü keşfet ve onu dünyaya yansıt.",
+      "Meditasyon ve odaklanma pratiği ruhsal gelişimini hızlandırabilir.",
+      "Yukarıdakini aşağıdakiyle birleştirme zamanı.",
+      "Kozmik enerjiyi dünyevi bir biçime dönüştürme sanatını uygula.",
+      "Her gün bir niyet belirlemek ruhsal farkındalığını artırabilir.",
+      "Ruhsal yolculuğunda kendine nazik ol; her adım değerlidir."
     ]
   },
   2: {
     name: "Baş Rahibe",
     keywords: ["sezgi", "gizem", "içsel bilgi", "bilinçaltı"],
     upright: [
-      "İç sesinizi dinleyin, o size doğru yolu gösterecek.",
-      "Gizemlerin peçesi aralanıyor. Sabırla bekleyin, gerçekler ortaya çıkacak.",
-      "Bilinçaltınız size önemli mesajlar gönderiyor. Rüyalarınıza dikkat edin.",
-      "Ay'ın gümüş ışığında, ruhunuzun bilgeliği fısıldıyor; dinleyin.",
-      "Bazen cevaplar mantıkta değil, içgüdülerinizde saklıdır.",
-      "Kendinize güvenmeyi unutmayın – sezgileriniz düşündüğünüzden daha güçlü."
+      "İç sesini dinle; sana doğru yolu gösterecek.",
+      "Gizemlerin peçesi aralanıyor. Sabırla bekle, gerçekler gün yüzüne çıkacak.",
+      "Bilinçaltın sana önemli mesajlar gönderiyor. Rüyalarına dikkat et.",
+      "Ay'ın gümüş ışığında ruhunun bilgeliği fısıldıyor; dinle.",
+      "Bazen cevaplar mantıkta değil, içgüdülerinde saklıdır.",
+      "Kendine güvenmeyi unutma – sezgilerin sandığından daha güçlü."
     ],
     reversed: [
-      "Sezgilerinizi görmezden geliyorsunuz. İç sesinize kulak verin.",
-      "Bazı sırlar henüz açığa çıkmaya hazır değil. Sabırlı olun.",
-      "Yüzeysel bilgiyle yetinmeyin, daha derine dalın.",
-      "Kutsal tapınağın kapıları şimdilik kapalı; sabırla bekleyin.",
-      "İç sesinizi bastırmak uzun vadede sizi zorlar. Ona alan açın.",
-      "Kendinizle bağlantınızı kaybetmiş hissedebilirsiniz. Bu geçici – kendinize zaman tanıyın."
+      "Sezgilerini görmezden geliyorsun. İç sesine kulak ver.",
+      "Bazı sırlar henüz açığa çıkmaya hazır değil. Sabırlı ol.",
+      "Yüzeydeki bilgiyle yetinme, daha derine in.",
+      "Kutsal tapınağın kapıları şimdilik kapalı; sabırla bekle.",
+      "İç sesini bastırmak uzun vadede seni zorlar. Ona alan aç.",
+      "Kendinle bağını kaybetmiş gibi hissedebilirsin. Bu geçici – kendine zaman tanı."
     ],
     advice: [
-      "Sessizlik içinde cevaplar bulacaksınız. Meditasyon yapın.",
-      "Her şeyi mantıkla çözmeye çalışmayın, sezgilerinize de güvenin.",
-      "Gizemli olanı kucaklayın, her şeyin cevabı olmak zorunda değil.",
-      "Bilinmeyenin bilgeliğine teslim olun; cevaplar sessizlikte yatar.",
-      "Bir süre sosyal medyadan uzaklaşıp kendi iç dünyanıza dönün.",
-      "Her şeyi anlamak zorunda değilsiniz. Bazen bilmemek de bir bilgeliktir."
+      "Cevapları sessizlikte bulacaksın. Meditasyon yap.",
+      "Her şeyi mantıkla çözmeye çalışma, sezgilerine de güven.",
+      "Gizemli olanı kucakla; her şeyin bir cevabı olmak zorunda değil.",
+      "Bilinmeyenin bilgeliğine teslim ol; cevaplar sessizlikte saklı.",
+      "Bir süre sosyal medyadan uzaklaşıp kendi iç dünyana dön.",
+      "Her şeyi anlamak zorunda değilsin. Bazen bilmemek de bir bilgeliktir."
     ],
     loveContext: [
       "Aşkta gizli duygular yüzeye çıkmak üzere.",
-      "Partnerinizin söylemediklerini dinlemeyi öğrenin.",
-      "Romantik bir bağlantı beklenmedik derinlikler kazanabilir.",
+      "Partnerinin söylemediklerini de dinlemeyi öğren.",
+      "Romantik bir bağ beklenmedik bir derinlik kazanabilir.",
       "Aşkın en derin gizemleri yüzeye çıkmaya hazırlanıyor.",
-      "İlişkinizde söylenmeyen şeyler, söylenenlerden daha önemli olabilir.",
-      "Partnerinizin ihtiyaçlarını sezgisel olarak anlama yeteneğiniz güçlü. Buna güvenin."
+      "İlişkinde söylenmeyenler, söylenenlerden daha önemli olabilir.",
+      "Partnerinin ihtiyaçlarını sezgiyle anlama yeteneğin güçlü. Buna güven."
     ],
     careerContext: [
-      "İş yerinde sezgileriniz size avantaj sağlayacak.",
-      "Önemli bilgiler henüz gizli. Araştırmanızı derinleştirin.",
-      "Sessiz gözlem, açık konuşmadan daha değerli olabilir şu an.",
-      "Perde arkasındaki güçler lehinize çalışıyor; sabırlı olun.",
-      "Bir karar vermeden önce biraz daha araştırma yapmanız faydalı olabilir.",
-      "İş hayatında her şeyin açıkça söylenmesini beklemeyin. Satır aralarını okuyun."
+      "İş yerinde sezgilerin sana avantaj sağlayabilir.",
+      "Önemli bilgiler henüz gizli. Araştırmanı derinleştir.",
+      "Şu an sessizce gözlemlemek, açık konuşmaktan daha değerli olabilir.",
+      "Perde arkasındaki güçler lehine çalışıyor; sabırlı ol.",
+      "Bir karar vermeden önce biraz daha araştırma yapman faydalı olabilir.",
+      "İş hayatında her şeyin açıkça söylenmesini bekleme. Satır aralarını oku."
     ],
     spiritualContext: [
-      "Ruhsal bilgeliğiniz derinleşiyor. Bu sürece güvenin.",
-      "Kadim bilgilere erişim kapıları açılıyor.",
-      "İçsel tapınağınıza çekilin ve evrenin fısıltılarını dinleyin.",
-      "Ay tanrıçasının bilgeliği ruhunuza akıyor; teslim olun.",
-      "Rüya günlüğü tutmak bu dönemde çok faydalı olabilir.",
-      "Ruhsal gelişiminizde kendinize baskı yapmayın. Doğal akışa güvenin."
+      "Ruhsal bilgeliğin derinleşiyor. Bu sürece güven.",
+      "Kadim bilgilere açılan kapılar aralanıyor.",
+      "İçindeki tapınağa çekil ve evrenin fısıltılarını dinle.",
+      "Ay tanrıçasının bilgeliği ruhuna akıyor; teslim ol.",
+      "Bu dönemde bir rüya günlüğü tutmak çok faydalı olabilir.",
+      "Ruhsal gelişiminde kendine baskı yapma. Doğal akışa güven."
     ]
   },
   3: {
     name: "İmparatoriçe",
     keywords: ["bereket", "doğurganlık", "doğa", "bolluk"],
     upright: [
-      "Hayatınıza bolluk ve bereket akıyor. Bu döngüyü kucaklayın.",
-      "Yaratıcılığınız çiçek açıyor. Fikirlerinizi dünyaya sunun.",
-      "Anne doğanın şefkati sizi sarıyor. Kendinize iyi bakın.",
-      "Toprak ananın rahminde her şey büyür; siz de büyümenin eşiğindesiniz.",
-      "Yaratıcılığınız akıyor – sanat, yemek, bahçe, her ne olursa, şimdi yapın.",
-      "Kendinize bakmayı ihmal etmeyin. Siz doldukça çevrenize de verebilirsiniz."
+      "Hayatına bolluk ve bereket akıyor. Bu döngüyü kucakla.",
+      "Yaratıcılığın çiçek açıyor. Fikirlerini dünyayla paylaş.",
+      "Doğa ananın şefkati seni sarıyor. Kendine iyi bak.",
+      "Toprak ananın rahminde her şey büyür; sen de büyümenin eşiğindesin.",
+      "Yaratıcılığın akıyor – sanat, yemek, bahçe, ne olursa olsun, şimdi yap.",
+      "Kendine bakmayı ihmal etme. Sen doldukça çevrene de verebilirsin."
     ],
     reversed: [
-      "Kendinize yeterince özen göstermiyorsunuz. Önce siz dolun.",
-      "Yaratıcı bir tıkanıklık yaşıyor olabilirsiniz. Doğayla vakit geçirin.",
-      "Bolluk korkusu veya kıtlık düşüncesi sizi engelliyor.",
+      "Kendine yeterince özen göstermiyorsun. Önce kendi bardağını doldur.",
+      "Yaratıcı bir tıkanıklık yaşıyor olabilirsin. Doğada vakit geçir.",
+      "Yetmeme korkusu ya da kıtlık düşüncesi seni engelliyor.",
       "Doğanın döngüsü kesintiye uğramış; yeniden topraklanma zamanı.",
-      "Kendinize yeterince mola veriyor musunuz? Bedenin sinyallerini dinleyin.",
-      "Tükenmiş hissediyorsanız bu çok anlaşılır. Önce kendinizi besleyin."
+      "Kendine yeterince mola veriyor musun? Bedeninin sinyallerini dinle.",
+      "Tükenmiş hissediyorsan bu çok anlaşılır. Önce kendini besle."
     ],
     advice: [
-      "Bedeninizi ve ruhunuzu besleyin. Öz bakım şu an çok önemli.",
-      "Doğayla bağlantı kurun, topraklanın.",
-      "Yaratıcılığınızı ifade etmenin yeni yollarını keşfedin.",
-      "Toprağa dokunun, çiçek dikin; bereketin ritüelini yaşayın.",
-      "Bir hobi veya yaratıcı proje hayatınıza renk katabilir.",
-      "Kendinizi sevgiyle sarmalayın. Dışarıya vermeden önce içerinizi doldurun."
+      "Bedenini ve ruhunu besle. Öz bakım şu an çok önemli.",
+      "Doğayla bağ kur, topraklan.",
+      "Yaratıcılığını ifade etmenin yeni yollarını keşfet.",
+      "Toprağa dokun, çiçek dik; bereketin ritüelini yaşa.",
+      "Bir hobi ya da yaratıcı bir proje hayatına renk katabilir.",
+      "Kendini sevgiyle sarmala. Dışarıya vermeden önce kendi içini doldur."
     ],
     loveContext: [
-      "Aşk hayatınızda verimli ve tutkulu bir dönem başlıyor.",
-      "İlişkiniz derinleşiyor, belki yeni bir aile üyesi yolda.",
-      "Şefkat ve sevgi vererek daha fazlasını alacaksınız.",
-      "Aşkın tohumları ekildi; sabırla sulayın, çiçek açacak.",
-      "İlişkinize daha fazla fiziksel yakınlık ve sıcaklık katın.",
-      "Partnerinize olan sevginizi küçük jestlerle gösterin. Bu onun için çok şey ifade eder."
+      "Aşk hayatında verimli ve tutkulu bir dönem başlıyor.",
+      "İlişkin derinleşiyor; belki aileye yeni bir üye katılması gündemde.",
+      "Şefkat ve sevgi verdikçe daha fazlasını alabilirsin.",
+      "Aşkın tohumları ekildi; sabırla sula, zamanı gelince çiçek açar.",
+      "İlişkine daha fazla fiziksel yakınlık ve sıcaklık kat.",
+      "Partnerine olan sevgini küçük jestlerle göster. Bu onun için çok şey ifade eder."
     ],
     careerContext: [
-      "Projeleriniz meyve veriyor. Hasat zamanı yaklaşıyor.",
-      "Yaratıcı işlerde başarı garantili bu dönemde.",
-      "İş arkadaşlarınızla uyum içinde çalışmak bereketli sonuçlar doğuracak.",
-      "İş hayatında bereketin kapıları ardına kadar açık; cesurca girin.",
-      "Yaratıcı fikirlerinizi sunmak için harika bir zamanlama.",
-      "Takımınızla uyumlu çalışma hem sizi hem projeyi büyütecek."
+      "Projelerin meyve veriyor. Hasat zamanı yaklaşıyor.",
+      "Bu dönem yaratıcı işler için çok verimli.",
+      "İş arkadaşlarınla uyum içinde çalışmak bereketli sonuçlar doğurabilir.",
+      "İş hayatında bereketin kapıları ardına kadar açık; cesurca gir.",
+      "Yaratıcı fikirlerini sunmak için harika bir zamanlama.",
+      "Ekibinle uyum içinde çalışmak hem seni hem projeyi büyütür."
     ],
     spiritualContext: [
-      "Dünya ile derin bir bağ kuruyorsunuz. Bu bağlantıyı besleyin.",
-      "Dişil enerjiniz güçleniyor ve sizi yönlendiriyor.",
-      "Doğanın döngülerini gözlemleyerek ruhsal dersler alabilirsiniz.",
-      "Toprak ananın bilgeliği ruhunuza akıyor; ona kulak verin.",
-      "Doğada yürüyüş yapmak ruhunuzu şarj edecek.",
-      "Bedeniniz ruhunuzun evidir. Ona sevgiyle bakmanız size güç verecek."
+      "Dünyayla derin bir bağ kuruyorsun. Bu bağı besle.",
+      "Dişil enerjin güçleniyor ve sana yön veriyor.",
+      "Doğanın döngülerini gözlemleyerek ruhsal dersler çıkarabilirsin.",
+      "Toprak ananın bilgeliği ruhuna akıyor; ona kulak ver.",
+      "Doğada yürüyüş yapmak ruhunu yeniler.",
+      "Bedenin ruhunun evidir. Ona sevgiyle bakmak sana güç verir."
     ]
   },
   4: {
     name: "İmparator",
     keywords: ["otorite", "yapı", "kontrol", "liderlik"],
     upright: [
-      "Düzen ve disiplin başarıya giden yolunuzu aydınlatıyor.",
-      "Liderlik rolünü üstlenme zamanı. Sorumluluk alın.",
-      "Sağlam temeller üzerine inşa ettiğiniz her şey kalıcı olacak.",
-      "Tahtınız hazır, tacınız parlıyor; hükmetme zamanı geldi.",
-      "Hayatınızda daha fazla yapı ve düzen size iyi gelecek.",
-      "Sorumluluk almak ağır gelebilir ama bu sizin güçlü yanınız."
+      "Düzen ve disiplin başarıya giden yolunu aydınlatıyor.",
+      "Liderliği üstlenme zamanı. Sorumluluk al.",
+      "Sağlam temeller üzerine kurduğun her şey kalıcı olabilir.",
+      "Tahtın hazır, tacın parlıyor; yönetme zamanı geldi.",
+      "Hayatında daha fazla yapı ve düzen sana iyi gelir.",
+      "Sorumluluk almak ağır gelebilir ama bu senin güçlü yanın."
     ],
     reversed: [
-      "Kontrolünüzü kaybetmiş hissedebilirsiniz. Esnek olmayı öğrenin.",
-      "Aşırı katılık ilişkilerinize zarar verebilir.",
-      "Otorite figürleriyle çatışmalar yaşanabilir. Diplomatik olun.",
-      "Taht sarsılıyor; güç illüzyonlarını bırakın ve gerçek otoriteyi bulun.",
+      "Kontrolü kaybetmiş gibi hissedebilirsin. Esnek olmayı öğren.",
+      "Aşırı katılık ilişkilerine zarar verebilir.",
+      "Otorite figürleriyle çatışmalar yaşanabilir. Diplomatik ol.",
+      "Taht sarsılıyor; güç yanılsamalarını bırak ve gerçek otoriteyi bul.",
       "Her şeyi kontrol etmeye çalışmak tükenmişliğe yol açar.",
-      "Katı kurallar bazen nefes almayı zorlaştırır. Kendinize esneklik tanıyın."
+      "Katı kurallar bazen nefes almayı zorlaştırır. Kendine biraz esneklik tanı."
     ],
     advice: [
-      "Hayatınıza daha fazla yapı ve düzen getirin.",
-      "Hedeflerinize ulaşmak için somut bir plan yapın.",
-      "Güçlü olun ama zalim olmayın. Adil liderlik en etkili olanıdır.",
-      "İmparatorun bilgeliği adalettedir; güç ve merhameti dengeleyin.",
-      "Hedeflerinizi yazılı hale getirmek onları somutlaştıracaktır.",
-      "Liderlik demek herkesin iyiliğini düşünmek demektir. Bu sorumluluğu sevgiyle taşıyın."
+      "Hayatına daha fazla yapı ve düzen getir.",
+      "Hedeflerine ulaşmak için somut bir plan yap.",
+      "Güçlü ol ama zalim olma. En etkili liderlik adil olandır.",
+      "İmparatorun bilgeliği adalettedir; gücü ve merhameti dengele.",
+      "Hedeflerini yazıya dökmek onları somutlaştırır.",
+      "Liderlik, herkesin iyiliğini düşünmek demektir. Bu sorumluluğu sevgiyle taşı."
     ],
     loveContext: [
-      "İlişkinizde güvenlik ve istikrar ön planda.",
-      "Partnerinizle sınırları ve beklentileri netleştirin.",
-      "Koruyucu ve destekleyici bir partner olun.",
-      "Aşkta sağlam kale kuran, duvarları sevgiyle ören bir enerjidesiniz.",
-      "İlişkinizde net sınırlar koymak sevgiyi zayıflatmaz, güçlendirir.",
-      "Partnerinize güvenli bir liman olun. Stabilite en büyük hediyedir."
+      "İlişkinde güven ve istikrar ön planda.",
+      "Partnerinle sınırları ve beklentileri netleştir.",
+      "Koruyan ve destekleyen bir partner ol.",
+      "Aşkta sağlam bir kale kuruyor, duvarlarını sevgiyle örüyorsun.",
+      "İlişkinde net sınırlar koymak sevgiyi zayıflatmaz, güçlendirir.",
+      "Partnerin için güvenli bir liman ol. İstikrar en büyük armağandır."
     ],
     careerContext: [
-      "Profesyonel hayatınızda otorite kazanıyorsunuz.",
-      "Organizasyon ve planlama başarınızın anahtarı olacak.",
-      "Yöneticilik becerileri ön plana çıkıyor.",
-      "Kurumsal piramidein tepesine yükselme zamanı.",
-      "Proje yönetimi ve organizasyon becerileriniz parlıyor.",
-      "Liderlik rolü ağır gelse de, takımınız size güveniyor."
+      "İş hayatında otorite kazanıyorsun.",
+      "Organizasyon ve planlama başarının anahtarı olabilir.",
+      "Yöneticilik becerilerin öne çıkıyor.",
+      "Kurumsal piramidin tepesine yükselme zamanı.",
+      "Proje yönetimi ve organizasyon becerilerin parlıyor.",
+      "Liderlik rolü ağır gelse de ekibin sana güveniyor."
     ],
     spiritualContext: [
-      "Ruhsal disiplin ve düzenli pratik size güç verecek.",
-      "İç gücünüzü keşfedin ve onu bilgelikle kullanın.",
-      "Maddi ve manevi dünyayı dengede tutmayı öğrenin.",
-      "Ruhsal tahtınıza oturun; iç imparatorunuz bilgelikle yönetir.",
-      "Düzenli bir meditasyon rutini ruhsal gücünüzü artıracak.",
-      "Ruhsal disiplin sert olmak değil, tutarlı olmaktır. Kendinize nazik olun."
+      "Ruhsal disiplin ve düzenli pratik sana güç verir.",
+      "İçindeki gücü keşfet ve onu bilgelikle kullan.",
+      "Maddi ve manevi dünyayı dengede tutmayı öğren.",
+      "Ruhsal tahtına otur; içindeki imparator bilgelikle yönetir.",
+      "Düzenli bir meditasyon rutini ruhsal gücünü artırabilir.",
+      "Ruhsal disiplin sert olmak değil, istikrarlı olmaktır. Kendine nazik ol."
     ]
   },
   5: {
     name: "Başrahip",
     keywords: ["gelenek", "uyum", "ahlak", "manevi rehberlik"],
     upright: [
-      "Geleneksel değerler ve kurumlar size rehberlik ediyor.",
-      "Bir mentor veya öğretmen hayatınıza giriyor.",
-      "Toplumsal normlara uyum sağlamak şu an faydalı olabilir.",
-      "Kadim bilgeliğin tapınağı kapılarını size açıyor; öğrenmeye hazır olun.",
-      "Deneyimli birinden öğrenmek bu dönemde çok değerli olabilir.",
-      "Bir topluluk veya gruba ait olmak size güç ve destek verecek."
+      "Geleneksel değerler ve kurumlar sana rehberlik ediyor.",
+      "Hayatına bir mentor ya da öğretmen giriyor olabilir.",
+      "Toplumsal normlara uyum sağlamak şu an işine yarayabilir.",
+      "Kadim bilgeliğin tapınağı kapılarını sana açıyor; öğrenmeye hazır ol.",
+      "Bu dönemde deneyimli birinden öğrenmek çok değerli olabilir.",
+      "Bir topluluğa ya da gruba ait olmak sana güç ve destek verebilir."
     ],
     reversed: [
-      "Gelenekleri sorgulamanın zamanı. Her kural sizin için doğru olmayabilir.",
-      "Dogmatik düşüncelerden kurtulun. Kendi gerçeğinizi bulun.",
-      "Otoriteye körü körüne güvenmeyin.",
-      "Tapınağın duvarları çatlıyor; dogmalardan kurtulup özgür düşüncenizi bulun.",
-      "Başkalarının kurallarına körü körüne uymak yerine kendi yolunuzu bulun.",
-      "Sorgulama cesareti gösterin. Kendi değerlerinizi keşfetmek bir zayıflık değil, güçtür."
+      "Gelenekleri sorgulamanın zamanı. Her kural senin için doğru olmayabilir.",
+      "Dogmatik düşüncelerden kurtul. Kendi gerçeğini bul.",
+      "Otoriteye körü körüne güvenme.",
+      "Tapınağın duvarları çatlıyor; dogmalardan kurtul ve özgür düşünceni bul.",
+      "Başkalarının kurallarına körü körüne uymak yerine kendi yolunu bul.",
+      "Sorgulama cesaretini göster. Kendi değerlerini keşfetmek zayıflık değil, güçtür."
     ],
     advice: [
-      "Bir öğretmen veya rehber arayın. Bilgelik paylaşıldıkça çoğalır.",
-      "Kendi inanç sisteminizi oluşturun ama başkalarının deneyimlerinden öğrenin.",
-      "Ritüeller ve gelenekler ruhunuza huzur verebilir.",
-      "Kadim ustalardan öğrenin ama kendi yolunuzu yürüme cesaretini de bulun.",
-      "Kurs, kitap veya mentor arayışı bu dönemde çok verimli olabilir.",
-      "Başkalarının deneyimlerinden öğrenirken kendi sezgilerinize de kulak verin."
+      "Bir öğretmen ya da rehber ara. Bilgelik paylaşıldıkça çoğalır.",
+      "Kendi inanç sistemini oluştur ama başkalarının deneyimlerinden de öğren.",
+      "Ritüeller ve gelenekler ruhuna huzur verebilir.",
+      "Kadim ustalardan öğren ama kendi yolunu yürüme cesaretini de bul.",
+      "Bu dönemde bir kurs, bir kitap ya da bir mentor çok verimli olabilir.",
+      "Başkalarının deneyimlerinden öğrenirken kendi sezgilerine de kulak ver."
     ],
     loveContext: [
-      "Geleneksel bir ilişki veya evlilik gündemde olabilir.",
+      "Geleneksel bir ilişki ya da evlilik gündemde olabilir.",
       "Ortak değerler üzerine kurulu bir bağ güçleniyor.",
-      "Ailelerin onayı veya katılımı önem kazanıyor.",
-      "Aşkın kadim ritüelleri sizi çağırıyor; kutsal bir birliktelik mümkün.",
-      "Ortak değerler üzerine kurulu ilişkiler daha dayanıklı olur.",
-      "Ailenizin görüşleri önemli olsa da, kalbinizin sesini de dinleyin."
+      "Ailelerin onayı ya da desteği önem kazanıyor.",
+      "Aşkın kadim ritüelleri seni çağırıyor; kutsal bir birliktelik mümkün.",
+      "Ortak değerler üzerine kurulan ilişkiler daha dayanıklı olur.",
+      "Ailenin görüşleri önemli olsa da kalbinin sesini de dinle."
     ],
     careerContext: [
-      "Kurumsal yapı içinde yükselme fırsatları.",
-      "Eğitim veya mentorluk rolü size yakışıyor.",
-      "Etik ve dürüstlük kariyer başarınızın temelidir.",
-      "Kurumsal hiyerarşide yükselen bir yıldızsınız; geleneğe saygı gösterin.",
-      "Profesyonel gelişim programlarına katılmak kariyerinizi hızlandırabilir.",
-      "Etik davranışınız uzun vadede en büyük kariyer yatırımınızdır."
+      "Kurumsal bir yapı içinde yükselme fırsatları.",
+      "Eğitim ya da mentorluk rolü sana çok yakışıyor.",
+      "Etik ve dürüstlük kariyerindeki başarının temelidir.",
+      "Kurumsal hiyerarşide yükselen bir yıldızsın; geleneğe saygı göster.",
+      "Mesleki gelişim programlarına katılmak kariyerini hızlandırabilir.",
+      "Etik davranışın uzun vadede en büyük kariyer yatırımındır."
     ],
     spiritualContext: [
-      "Organize din veya ruhani gruplar size destek olabilir.",
-      "Kadim öğretiler ve gelenekler ruhsal gelişiminizi destekliyor.",
-      "Bir ruhani rehber arayışınız karşılık bulabilir.",
-      "Bilgeliğin tapınağına girin; kadim öğretiler ruhunuzu besleyecek.",
-      "Bir ruhsal topluluk veya grupla bağlantı kurmak faydalı olabilir.",
-      "Ruhsal gelişimde yalnız olmak zorunda değilsiniz. Bir rehber aramak güçsüzlük değil."
+      "Dini ya da ruhani topluluklar sana destek olabilir.",
+      "Kadim öğretiler ve gelenekler ruhsal gelişimini destekliyor.",
+      "Ruhani bir rehber arayışın karşılık bulabilir.",
+      "Bilgeliğin tapınağına gir; kadim öğretiler ruhunu besleyecek.",
+      "Ruhsal bir toplulukla ya da grupla bağ kurmak faydalı olabilir.",
+      "Ruhsal gelişiminde yalnız olmak zorunda değilsin. Bir rehber aramak güçsüzlük değildir."
     ]
   },
   6: {
     name: "Aşıklar",
     keywords: ["aşk", "uyum", "ilişkiler", "değerler", "seçimler"],
     upright: [
-      "Önemli bir karar anındasınız. Kalbinizin sesini dinleyin.",
-      "Derin ve anlamlı bir bağlantı kuruluyor veya güçleniyor.",
-      "Değerleriniz ve eylemleriniz arasında uyum sağlama zamanı.",
-      "İki ruh arasındaki kutsal bağ güçleniyor; kalplerınız aynı ritimde atıyor.",
-      "Bir seçim yapmanız gerekiyor – ve bu seçim sizi tanımlayacak.",
-      "Kalbiniz ve aklınız arasında bir denge kurmak zor olabilir ama siz başarabilirsiniz."
+      "Önemli bir karar anındasın. Kalbinin sesini dinle.",
+      "Derin ve anlamlı bir bağ kuruluyor ya da güçleniyor.",
+      "Değerlerinle eylemlerin arasında uyum kurma zamanı.",
+      "İki ruh arasındaki kutsal bağ güçleniyor; kalpleriniz aynı ritimde atıyor.",
+      "Bir seçim yapman gerekiyor – ve bu seçim seni tanımlayacak.",
+      "Kalbinle aklın arasında denge kurmak zor olabilir ama sen bunu başarabilirsin."
     ],
     reversed: [
-      "İç çatışma yaşıyorsunuz. Gerçek değerlerinizi sorgulayın.",
-      "Bir ilişkide dengesizlik veya uyumsuzluk belirtileri.",
-      "Zor bir seçimden kaçınıyorsunuz ama karar vermek gerekiyor.",
-      "Aşkın aynasında gördüğünüz şey illüzyon mu gerçek mi? Dikkatli bakın.",
-      "Karar verememek de bir karardır – ama genellikle iyi sonuç vermez.",
-      "İç çatışmalar sizi yıpratabilir. Kendinizle barışık olmanız her şeyden önemli."
+      "İçinde bir çatışma yaşıyorsun. Gerçek değerlerini sorgula.",
+      "Bir ilişkide dengesizlik ya da uyumsuzluk belirtileri.",
+      "Zor bir seçimden kaçıyorsun ama karar vermen gerekiyor.",
+      "Aşkın aynasında gördüğün şey yanılsama mı, gerçek mi? Dikkatle bak.",
+      "Karar verememek de bir karardır – ama çoğu zaman iyi sonuç vermez.",
+      "İç çatışmalar seni yıpratabilir. Kendinle barışık olman her şeyden önemli."
     ],
     advice: [
-      "Seçimlerinizde hem aklınızı hem kalbinizi kullanın.",
-      "Özgünlüğünüzden ödün vermeden bağlantı kurun.",
-      "Sevgi, saygı ve uyum üzerine kurulu ilişkileri besleyin.",
-      "Kalp ve akıl birleştiğinde, seçimleriniz kaderin yolunu açar.",
-      "Değerlerinize sadık kalarak karar verdiğinizde pişman olmazsınız.",
-      "Kendinize dürüst olun. Başkalarını memnun etmek için kendi değerlerinizden vazgeçmeyin."
+      "Seçimlerinde hem aklını hem kalbini kullan.",
+      "Kendin olmaktan ödün vermeden bağ kur.",
+      "Sevgi, saygı ve uyum üzerine kurulu ilişkileri besle.",
+      "Kalp ve akıl birleştiğinde seçimlerin kaderin yolunu açar.",
+      "Değerlerine sadık kalarak karar verdiğinde pişman olmazsın.",
+      "Kendine dürüst ol. Başkalarını memnun etmek için kendi değerlerinden vazgeçme."
     ],
     loveContext: [
       "Romantik bir ilişki önemli bir dönüm noktasına geliyor.",
-      "Ruh eşinizle karşılaşma olasılığı yüksek.",
-      "Mevcut ilişkinizde tutkuyu yeniden keşfedebilirsiniz.",
-      "İki ruhun birleşimi yıldızlarda yazılı; kozmik aşk kapınızda.",
-      "İlişkiniz yeni bir seviyeye çıkabilir – buna hazır olun.",
-      "Aşk bazen korkutucu olabilir ama kalbinizi açmaya değer."
+      "Ruh eşinle karşılaşma ihtimali güçlü.",
+      "Mevcut ilişkinde tutkuyu yeniden keşfedebilirsin.",
+      "İki ruhun birleşimi yıldızlarda yazılı; kozmik aşk kapında.",
+      "İlişkin yeni bir aşamaya geçebilir – buna hazır ol.",
+      "Aşk bazen korkutucu olabilir ama kalbini açmaya değer."
     ],
     careerContext: [
-      "İş ortaklıkları veya işbirlikleri gündeme geliyor.",
-      "Kariyer seçimi ile kişisel değerleriniz arasında denge kurun.",
-      "Tutkulu olduğunuz işte çalışmak size mutluluk getirecek.",
-      "Kariyer yol ayrımında doğru seçimi yüreğiniz bilir.",
-      "İş ortağı veya mentor seçimi şu an çok kritik.",
-      "Tutkulu olduğunuz işi seçmek hem ruhunuzu hem cüzdanınızı besler."
+      "İş ortaklıkları ya da iş birlikleri gündeme geliyor.",
+      "Kariyer seçimlerinle kişisel değerlerin arasında denge kur.",
+      "Tutkuyla bağlı olduğun bir işte çalışmak seni mutlu edebilir.",
+      "Kariyerindeki yol ayrımında doğru seçimi yüreğin bilir.",
+      "Şu an bir iş ortağı ya da mentor seçimi çok kritik.",
+      "Tutkuyla bağlı olduğun işi seçmek hem ruhunu hem cüzdanını besler."
     ],
     spiritualContext: [
-      "Ruhsal yolculuğunuzda bir yol arkadaşı bulabilirsiniz.",
-      "İç uyum ve bütünlük arayışınız derinleşiyor.",
-      "Koşulsuz sevgi kavramını pratik edin.",
-      "Ruhsal ikizinizle karşılaşma ihtimali yüksek; kalbin kapılarını açın.",
-      "İç uyum bulduğunuzda dış dünyanız da ona uyum sağlar.",
-      "Koşulsuz sevgiyi önce kendinize gösterin. Dışarıya yansıması kendiliğinden gelecek."
+      "Ruhsal yolculuğunda bir yol arkadaşı bulabilirsin.",
+      "İç uyum ve bütünlük arayışın derinleşiyor.",
+      "Koşulsuz sevgiyi pratikte yaşamaya çalış.",
+      "Ruh ikizinle karşılaşma ihtimali güçlü; kalbinin kapılarını aç.",
+      "İçinde uyumu bulduğunda dış dünyan da ona uyum sağlar.",
+      "Koşulsuz sevgiyi önce kendine göster. Dışarıya yansıması kendiliğinden gelir."
     ]
   },
   7: {
     name: "Savaş Arabası",
     keywords: ["irade", "zafer", "kararlılık", "kontrol"],
     upright: [
-      "Zafer yaklaşıyor! Kararlılığınız sizi hedefe taşıyacak.",
-      "Zıt güçleri dengeleyerek ilerliyorsunuz. Bu ustalık takdire değer.",
-      "Engellerle karşılaşsanız da iradeniz her şeyin üstesinden gelecek.",
-      "Zafer arabanız kozmik yolda ilerliyor; yıldızlar sizinle.",
-      "Engeller var ama siz daha güçlüsünüz. İlerleyin.",
-      "Bu yolda çok emek harcadınız. Zaferi hak ediyorsunuz."
+      "Zafer yaklaşıyor! Kararlılığın seni hedefe taşıyacak.",
+      "Zıt güçleri dengeleyerek ilerliyorsun. Bu ustalık takdire değer.",
+      "Engellerle karşılaşsan da iraden her şeyin üstesinden gelebilir.",
+      "Zafer araban kozmik yolda ilerliyor; yıldızlar seninle.",
+      "Engeller var ama sen onlardan daha güçlüsün. İlerle.",
+      "Bu yolda çok emek verdin. Zaferi hak ediyorsun."
     ],
     reversed: [
-      "Kontrolü kaybetmiş hissediyorsunuz. Yön belirlemeniz gerekiyor.",
-      "Saldırganlık veya dürtüsellik size zarar verebilir.",
-      "İç çatışmalar ilerlemenizi engelliyor.",
-      "Savaş arabası rotasını kaybetti; pusulanızı yeniden kalibre edin.",
-      "Agresiflik yerine diplomasi daha iyi sonuç verebilir.",
-      "Kontrolsüz hissetmek normaldir. Bir adım geri atıp nefes alın."
+      "Kontrolü kaybetmiş gibi hissediyorsun. Bir yön belirlemen gerekiyor.",
+      "Saldırganlık ya da dürtüsellik sana zarar verebilir.",
+      "İç çatışmalar ilerlemeni engelliyor.",
+      "Savaş Arabası rotasını kaybetti; pusulanı yeniden ayarla.",
+      "Saldırganlık yerine diplomasi daha iyi sonuç verebilir.",
+      "Kontrolü kaybetmiş hissetmek normal. Bir adım geri çekil ve nefes al."
     ],
     advice: [
-      "Hedefinize odaklanın ve hiçbir engelin sizi yıldırmasına izin vermeyin.",
-      "Zıt enerjileri dengeleyerek güç kazanın.",
+      "Hedefine odaklan ve hiçbir engelin seni yıldırmasına izin verme.",
+      "Zıt enerjileri dengeleyerek güç kazan.",
       "Disiplin ve kararlılık başarının anahtarıdır.",
-      "Savaşçının bilgeliği: kazanmak için önce kendinizi feth edin.",
-      "Net bir hedef belirleyin ve tüm enerjinizi ona yönlendirin.",
-      "Kendinize inanın. Bugüne kadar geldiniz – geri kalan yol da sizin."
+      "Savaşçının bilgeliği: Kazanmak için önce kendini fethet.",
+      "Net bir hedef belirle ve bütün enerjini ona yönlendir.",
+      "Kendine inan. Buraya kadar geldin – yolun geri kalanı da senin."
     ],
     loveContext: [
-      "İlişkinizde aktif ve kararlı bir yaklaşım gerekiyor.",
-      "Sevdiğiniz kişi için mücadele etmekten çekinmeyin.",
-      "Ego savaşlarından kaçının, birlikte ilerlemeye odaklanın.",
+      "İlişkinde etkin ve kararlı bir yaklaşım gerekiyor.",
+      "Sevdiğin kişi için mücadele etmekten çekinme.",
+      "Ego savaşlarından uzak dur, birlikte ilerlemeye odaklan.",
       "Aşk savaşında zafer, kalplerin birleşmesiyle kazanılır.",
-      "İlişkiniz için çaba gösterin – güzel şeyler emek ister.",
-      "Birlikte mücadele ettiğinizde bağınız güçlenir. Takım olun."
+      "İlişkin için çaba göster – güzel şeyler emek ister.",
+      "Birlikte mücadele ettiğinizde bağınız güçlenir. Bir takım olun."
     ],
     careerContext: [
-      "Profesyonel hedeflerinize hızla ilerliyorsunuz.",
-      "Rekabet ortamında öne çıkacaksınız.",
-      "Zorlu bir proje veya görev başarıyla tamamlanacak.",
-      "Kariyer yolunda zırh giymiş bir savaşçı gibi ilerliyorsunuz.",
-      "Rekabetten korkmayın, bu sizi daha güçlü kılıyor.",
-      "Zorlu projelerde bile motivasyonunuzu koruyun. Sonuç sizi gururlandıracak."
+      "Mesleki hedeflerine hızla ilerliyorsun.",
+      "Rekabet ortamında öne çıkabilirsin.",
+      "Zorlu bir proje ya da görev başarıyla sonuçlanabilir.",
+      "Kariyer yolunda zırhını kuşanmış bir savaşçı gibi ilerliyorsun.",
+      "Rekabetten korkma; bu seni daha güçlü kılıyor.",
+      "Zorlu projelerde bile motivasyonunu koru. Sonuç seni gururlandırabilir."
     ],
     spiritualContext: [
-      "Ruhsal yolculuğunuzda önemli bir ilerleme kaydediyorsunuz.",
-      "İrade gücünüzü ruhsal gelişiminiz için kullanın.",
-      "İç ve dış dünyayı uyum içinde tutmayı öğrenin.",
-      "Ruhsal savaşçı, iç engellerini aşarak aydınlanmaya yol bulur.",
-      "İrade gücünüzü ruhsal pratiklere yönlendirmek büyük fark yaratır.",
-      "Ruhsal yolculuğunuzda engellerle karşılaşmak doğaldır. Her biri sizi güçlendirir."
+      "Ruhsal yolculuğunda önemli bir ilerleme kaydediyorsun.",
+      "İrade gücünü ruhsal gelişimin için kullan.",
+      "İç ve dış dünyanı uyum içinde tutmayı öğren.",
+      "Ruhsal savaşçı, içindeki engelleri aşarak aydınlanmaya giden yolu bulur.",
+      "İrade gücünü ruhsal pratiklere yönlendirmek büyük fark yaratır.",
+      "Ruhsal yolculuğunda engellerle karşılaşmak doğaldır. Her biri seni güçlendirir."
     ]
   },
   8: {
     name: "Güç",
     keywords: ["cesaret", "sabır", "şefkat", "iç güç"],
     upright: [
-      "İç gücünüz ve şefkatiniz en büyük silahınız.",
-      "Zorlukları sabır ve anlayışla aşacaksınız.",
-      "Korkularınızla yüzleşme cesaretine sahipsiniz.",
-      "Aslanın gücü kalbinizde yatar; şefkatle evcilleştirin.",
-      "Gerçek güç kas değil, kalptir. Ve sizin kalbiniz çok güçlü.",
-      "Zor anlardan geçiyorsanız, içinizdeki gücü hatırlayın. O hep orada."
+      "İç gücün ve şefkatin en büyük silahın.",
+      "Zorlukları sabır ve anlayışla aşabilirsin.",
+      "Korkularınla yüzleşecek cesarete sahipsin.",
+      "Aslanın gücü kalbinde saklı; onu şefkatle evcilleştir.",
+      "Gerçek güç kasta değil, kalptedir. Ve senin kalbin çok güçlü.",
+      "Zor anlardan geçiyorsan içindeki gücü hatırla. O hep orada."
     ],
     reversed: [
-      "Kendinize olan güveniniz sarsılmış olabilir.",
-      "Öfke veya korku kontrolünüzü ele geçiriyor olabilir.",
-      "İç gücünüzü yeniden keşfetmeniz gerekiyor.",
-      "İç aslan uykuda; onu uyandırmak için şefkatin sesini kullanın.",
-      "Kendine güven eksikliği herkeste olabilir. Önemli olan buna teslim olmamak.",
-      "Öfke veya korku hissediyorsanız, bunlar bastırılacak değil anlaşılacak duygulardır."
+      "Kendine olan güvenin sarsılmış olabilir.",
+      "Öfke ya da korku kontrolü ele geçiriyor olabilir.",
+      "İçindeki gücü yeniden keşfetmen gerekiyor.",
+      "İçindeki aslan uykuda; onu uyandırmak için şefkatin sesini kullan.",
+      "Özgüven eksikliği herkeste olabilir. Önemli olan buna teslim olmamak.",
+      "Öfke ya da korku hissediyorsan, bunlar bastırılacak değil anlaşılacak duygulardır."
     ],
     advice: [
-      "Nazik ama kararlı olun. Gerçek güç şefkatte yatar.",
-      "İç canavarlarınızı sevgiyle evcilleştirin.",
-      "Sabır, en güçlü erdemlerden biridir.",
-      "Aslanı sevgiyle kucaklayın; güç ve merhamet bir arada yaşar.",
-      "Kendinize karşı nazik olun – bu sizi zayıflatmaz, güçlendirir.",
-      "Zor durumlarda sabır göstermek en büyük cesarettir. Bunu yapabilirsiniz."
+      "Nazik ama kararlı ol. Gerçek güç şefkatte saklıdır.",
+      "İçindeki canavarları sevgiyle evcilleştir.",
+      "Sabır en güçlü erdemlerden biridir.",
+      "Aslanı sevgiyle kucakla; güç ve merhamet bir arada yaşar.",
+      "Kendine karşı nazik ol – bu seni zayıflatmaz, güçlendirir.",
+      "Zor durumlarda sabır göstermek en büyük cesarettir. Bunu yapabilirsin."
     ],
     loveContext: [
-      "İlişkinizde sabır ve anlayış mucizeler yaratacak.",
-      "Partnerinizi olduğu gibi kabul etmeyi öğrenin.",
-      "Sevgi, tüm engelleri aşacak güce sahip.",
-      "Aşkın aslanı sevgiyle evcilleştirilir; sabrınız meyvesini verecek.",
+      "İlişkinde sabır ve anlayış mucizeler yaratabilir.",
+      "Partnerini olduğu gibi kabul etmeyi öğren.",
+      "Sevgi bütün engelleri aşacak güce sahip.",
+      "Aşkın aslanı sevgiyle evcilleştirilir; sabrın meyvesini verecek.",
       "İlişkide sabır göstermek bazen en zor ama en değerli şeydir.",
-      "Partnerinizi yargılamak yerine anlamaya çalışın. Bu ilişkiyi dönüştürür."
+      "Partnerini yargılamak yerine anlamaya çalış. Bu, ilişkiyi dönüştürür."
     ],
     careerContext: [
-      "Zor durumları sakinlik ve kararlılıkla yönetin.",
-      "Liderlik, güç gösterisi değil, ilham verme sanatıdır.",
-      "Sabırlı çabanız sonunda meyve verecek.",
-      "İş hayatında gerçek güç, sakin kararlılıktır.",
-      "Stresli ortamlarda sakin kalabilmek en büyük profesyonel beceridir.",
-      "Zorlu süreçlerde sabrınız takdir edilecek. Bırakmayın."
+      "Zor durumları sakinlik ve kararlılıkla yönet.",
+      "Liderlik güç gösterisi değil, ilham verme sanatıdır.",
+      "Sabırlı çaban sonunda meyvesini verebilir.",
+      "İş hayatında gerçek güç, sakin bir kararlılıktır.",
+      "Stresli ortamlarda sakin kalabilmek en büyük mesleki beceridir.",
+      "Zorlu süreçlerde sabrın takdir görebilir. Pes etme."
     ],
     spiritualContext: [
-      "Ruhsal gücünüz derinlerden yükseliyor.",
-      "Gölge benliğinizle barış yapma zamanı.",
+      "Ruhsal gücün derinlerden yükseliyor.",
+      "Gölge yanınla barışma zamanı.",
       "Şefkat, en yüksek ruhsal güçtür.",
-      "Ruhun aslanı uyanıyor; onunla dans edin, savaşmayın.",
-      "Gölge çalışması yaparak iç gücünüzü keşfedebilirsiniz.",
-      "Kendinizin tüm yönlerini – karanlık ve aydınlık – kabullenin. Bu bütünlüktür."
+      "Ruhun aslanı uyanıyor; onunla savaşma, onunla dans et.",
+      "Gölge çalışması yaparak iç gücünü keşfedebilirsin.",
+      "Kendinin bütün yönlerini – karanlığını da aydınlığını da – kabullen. Bütünlük budur."
     ]
   },
   9: {
     name: "Ermiş",
     keywords: ["içe bakış", "arayış", "yalnızlık", "rehberlik"],
     upright: [
-      "Cevapları dışarıda değil, içinizde arayın.",
-      "Yalnızlık şu an büyüme için gerekli. Bunu kucaklayın.",
-      "Bilgelik sessizlikte bulunur. Kendinize zaman ayırın.",
-      "Dağın tepesindeki ışık yolunuzu aydınlatıyor; kendi rehberiniz olun.",
-      "Bazen kalabalıktan uzaklaşmak en akıllıca hamle olabilir.",
+      "Cevapları dışarıda değil, kendi içinde ara.",
+      "Yalnızlık şu an büyümen için gerekli. Bunu kucakla.",
+      "Bilgelik sessizlikte bulunur. Kendine zaman ayır.",
+      "Dağın tepesindeki ışık yolunu aydınlatıyor; kendi rehberin ol.",
+      "Bazen kalabalıktan uzaklaşmak en akıllıca hamledir.",
       "Yalnız vakit geçirmek yalnızlık değil, kendinle buluşmaktır."
     ],
     reversed: [
-      "Aşırı izolasyon size zarar veriyor olabilir.",
-      "Yardım istemekten çekinmeyin, yalnız değilsiniz.",
-      "Kaçış yerine yüzleşme zamanı.",
-      "Mağaranın derinliklerinde kaybolmuş olabilirsiniz; dışarıya çıkma zamanı.",
-      "Sürekli yalnız kalmak sağlıklı değil. Sosyal bağlantılarınızı ihmal etmeyin.",
-      "Yardım istemek güçsüzlük değildir. İnsanlara güvenmeyi tekrar deneyin."
+      "Kendini fazla soyutlamak sana zarar veriyor olabilir.",
+      "Yardım istemekten çekinme; yalnız değilsin.",
+      "Kaçmak yerine yüzleşme zamanı.",
+      "Mağaranın derinliklerinde kaybolmuş olabilirsin; dışarı çıkma zamanı.",
+      "Sürekli yalnız kalmak sağlıklı değil. Sosyal bağlarını ihmal etme.",
+      "Yardım istemek güçsüzlük değildir. İnsanlara güvenmeyi yeniden dene."
     ],
     advice: [
-      "Bir adım geri çekilin ve büyük resmi görün.",
-      "Meditasyon ve içe dönüş size aradığınız cevapları verecek.",
-      "Kendi ışığınız olun, başkalarının ışığını beklemeyin.",
-      "Fenerinizi yakın ve kendi yolunuzu aydınlatın; cevaplar içinizde saklı.",
+      "Bir adım geri çekil ve büyük resmi gör.",
+      "Meditasyon ve içe dönüş, aradığın cevapları bulmana yardım eder.",
+      "Kendi ışığın ol, başkalarının ışığını bekleme.",
+      "Fenerini yak ve kendi yolunu aydınlat; cevaplar içinde saklı.",
       "Bazen en iyi karar hiçbir şey yapmamak ve sadece gözlemlemektir.",
-      "Kendinizle baş başa kalma zamanı. Bu dönem sizi daha güçlü yapacak."
+      "Kendinle baş başa kalma zamanı. Bu dönem seni daha güçlü yapacak."
     ],
     loveContext: [
       "Bir ilişkide kişisel alan ve bağımsızlık önemli.",
-      "Belki yalnız kalmanız ve kendinizi tanımanız gerekiyor.",
-      "Gerçek sevgi, önce kendinizi sevmekle başlar.",
-      "Aşkın ermişi, önce kendi kalbini keşfeder; iç yolculuğa çıkın.",
-      "İlişkinizde her iki tarafın da kişisel alana ihtiyacı var.",
-      "Kendinizi tanımadan bir başkasıyla derin bağ kurmak zor. Önce kendinize dönün."
+      "Belki bir süre yalnız kalıp kendini tanıman gerekiyor.",
+      "Gerçek sevgi önce kendini sevmekle başlar.",
+      "Aşkta Ermiş önce kendi kalbini keşfeder; iç yolculuğa çık.",
+      "İlişkinizde iki tarafın da kişisel alana ihtiyacı var.",
+      "Kendini tanımadan bir başkasıyla derin bir bağ kurmak zor. Önce kendine dön."
     ],
     careerContext: [
-      "Kariyer hedeflerinizi yeniden değerlendirme zamanı.",
-      "Uzman danışmanlık veya mentorluk arayışı faydalı olabilir.",
-      "Sessiz çalışma ve araştırma verimli sonuçlar doğuracak.",
+      "Kariyer hedeflerini yeniden değerlendirme zamanı.",
+      "Bir uzmandan danışmanlık ya da mentorluk almak faydalı olabilir.",
+      "Sessizce çalışmak ve araştırmak verimli sonuçlar doğurabilir.",
       "Kariyerin dağ yolunda yalnız yürüyen, zirveyi ilk görür.",
-      "Bağımsız bir proje veya freelance çalışma düşünebilirsiniz.",
-      "Kariyerinizle ilgili büyük kararlar vermeden önce kendinize düşünme zamanı tanıyın."
+      "Bağımsız bir proje ya da serbest çalışmayı düşünebilirsin.",
+      "Kariyerinle ilgili büyük kararlar vermeden önce kendine düşünme zamanı tanı."
     ],
     spiritualContext: [
-      "Derin bir ruhsal arayış döneminden geçiyorsunuz.",
-      "İç ışığınız yolunuzu aydınlatacak.",
-      "Meditasyon ve tefekkür size bilgelik getirecek.",
-      "Ermiş'in feneri ruhunuzun derinliklerini aydınlatıyor; bakın ve görün.",
-      "Sessizlik pratiği bu dönemde çok güçlü sonuçlar verebilir.",
-      "Ruhsal arayışınızda acele etmeyin. Her adım kendi zamanında gelir."
+      "Derin bir ruhsal arayış döneminden geçiyorsun.",
+      "İç ışığın yolunu aydınlatacak.",
+      "Meditasyon ve tefekkür sana bilgelik getirir.",
+      "Ermiş'in feneri ruhunun derinliklerini aydınlatıyor; bak ve gör.",
+      "Bu dönemde sessizlik pratiği çok güçlü sonuçlar verebilir.",
+      "Ruhsal arayışında acele etme. Her adım kendi zamanında gelir."
     ]
   },
   10: {
     name: "Kader Çarkı",
     keywords: ["değişim", "döngüler", "kader", "dönüm noktası"],
     upright: [
-      "Hayatınızda önemli bir değişim rüzgarı esiyor.",
-      "Kader kapınızı çalıyor. Fırsatları değerlendirin.",
+      "Hayatında önemli bir değişim rüzgârı esiyor.",
+      "Kader kapını çalıyor. Fırsatları değerlendir.",
       "Döngüler değişiyor, yeni bir sayfa açılıyor.",
-      "Kozmik çark dönüyor; kaderin eli sizi yeni bir yöne çeviriyor.",
-      "Beklenmedik değişimler olabilir – ama bunlar genellikle en iyisi içindir.",
-      "Hayat bazen sürprizler yapar. Akışa güvenin, her şey bir sebepten olur."
+      "Kozmik çark dönüyor; kaderin eli seni yeni bir yöne çeviriyor.",
+      "Beklenmedik değişimler olabilir – ama çoğu zaman hayırlısı içindir.",
+      "Hayat bazen sürprizler yapar. Akışa güven; her şeyin bir anlamı vardır."
     ],
     reversed: [
-      "Değişime direnç gösteriyorsunuz ama akış durdurulamaz.",
-      "Kötü şans dönemi geçici. Bu da geçecek.",
-      "Kontrolünüz dışındaki olaylara uyum sağlayın.",
-      "Çark tersten dönüyor; karmik derslere dikkat edin.",
-      "İşler istediğiniz gibi gitmeyebilir ama bu kalıcı değil.",
-      "Zor dönemler geçici. Bu fırtına da dinecek, biraz daha dayanın."
+      "Değişime direniyorsun ama akış durdurulamaz.",
+      "Şanssız bir dönem geçici. Bu da geçecek.",
+      "Kontrolün dışındaki olaylara uyum sağla.",
+      "Çark tersine dönüyor; karmik derslere dikkat et.",
+      "İşler istediğin gibi gitmeyebilir ama bu kalıcı değil.",
+      "Zor dönemler geçicidir. Bu fırtına da dinecek; biraz daha dayan."
     ],
     advice: [
-      "Değişimi kucaklayın, direnç acıyı artırır.",
+      "Değişimi kucakla; direnmek acıyı artırır.",
       "Her iniş bir çıkışın habercisidir.",
-      "Evrenin zamanlamasına güvenin.",
-      "Çarkın dönüşüne teslim olun; evren sizin için en iyisini planlıyor.",
-      "Değişime direnmek yerine onunla akmayı deneyin.",
-      "Kontrolünüz dışındaki şeyler için kendinizi suçlamayın. Yapabildiğinizin en iyisini yapıyorsunuz."
+      "Evrenin zamanlamasına güven.",
+      "Çarkın dönüşüne teslim ol; evren senin için en iyisini hazırlıyor olabilir.",
+      "Değişime direnmek yerine onunla birlikte akmayı dene.",
+      "Kontrolün dışındaki şeyler için kendini suçlama. Elinden gelenin en iyisini yapıyorsun."
     ],
     loveContext: [
-      "Aşk hayatınızda beklenmedik gelişmeler olabilir.",
+      "Aşk hayatında beklenmedik gelişmeler olabilir.",
       "Bir ilişki yeni bir evreye geçiyor.",
-      "Kader sizi doğru kişiyle buluşturuyor olabilir.",
-      "Aşkın çarkı dönüyor; kaderin size hazırladığı sürprize hazır olun.",
-      "İlişkinizde yeni bir dönem başlıyor – heyecanla karşılayın.",
-      "Aşkta hayal kırıklığı yaşadıysanız, kaderin size daha iyisini hazırladığını bilin."
+      "Kader seni doğru kişiyle buluşturuyor olabilir.",
+      "Aşkın çarkı dönüyor; kaderin sana hazırladığı sürprize hazır ol.",
+      "İlişkinde yeni bir dönem başlıyor – onu heyecanla karşıla.",
+      "Aşkta hayal kırıklığı yaşadıysan, hayatın sana daha iyisini getirebileceğini unutma."
     ],
     careerContext: [
-      "Kariyer fırsatları beklenmedik şekilde ortaya çıkabilir.",
-      "Değişime hazır olun, piyasalar dönüşüyor.",
-      "Şans faktörü şu an lehinize çalışıyor.",
-      "Kariyer çarkı dönüyor; beklenmedik fırsatlara hazır olun.",
-      "Sektörünüzdeki değişimleri takip edin, yeni fırsatlar ortaya çıkıyor.",
+      "Kariyer fırsatları beklenmedik biçimde ortaya çıkabilir.",
+      "Değişime hazır ol; piyasalar dönüşüyor.",
+      "Şans şu an senden yana.",
+      "Kariyer çarkı dönüyor; beklenmedik fırsatlara hazır ol.",
+      "Sektöründeki değişimleri takip et; yeni fırsatlar doğuyor.",
       "İş hayatında her değişim bir kapanış ve yeni bir açılış getirir."
     ],
     spiritualContext: [
       "Karmik döngüler tamamlanıyor.",
-      "Evrenin büyük planına güvenin.",
-      "Her şeyin bir sebebi var, büyük resmi görmeye çalışın.",
-      "Kader çarkının arkasındaki ilahi düzeni görmeye başlıyorsunuz.",
-      "Yaşadığınız döngüleri fark etmek ruhsal büyümenin ilk adımıdır.",
-      "Her deneyim – iyi veya kötü – ruhsal gelişiminize katkıda bulunuyor."
+      "Evrenin büyük planına güven.",
+      "Her şeyin bir sebebi var; büyük resmi görmeye çalış.",
+      "Kader çarkının ardındaki ilahi düzeni görmeye başlıyorsun.",
+      "Yaşadığın döngüleri fark etmek ruhsal büyümenin ilk adımıdır.",
+      "Her deneyim – iyi ya da kötü – ruhsal gelişimine katkı sağlıyor."
     ]
   },
   11: {
     name: "Adalet",
     keywords: ["denge", "dürüstlük", "hukuk", "gerçek"],
     upright: [
-      "Adalet yerini bulacak. Dürüstlüğünüz ödüllendirilecek.",
-      "Kararlarınızda tarafsız ve adil olun.",
-      "Neden-sonuç yasası işliyor. Ektiğinizi biçeceksiniz.",
-      "Kozmik terazi dengeleniyor; gerçek ortaya çıkacak.",
-      "Dürüst davrandığınız sürece sonuç her zaman lehinize olur.",
-      "Adalet bazen yavaş gelir ama mutlaka gelir. Sabırlı olun."
+      "Adalet yerini bulmak üzere. Dürüstlüğünün karşılığını görebilirsin.",
+      "Kararlarında tarafsız ve adil ol.",
+      "Neden-sonuç yasası işliyor. Ne ekersen onu biçersin.",
+      "Kozmik terazi dengeleniyor; gerçek gün yüzüne çıkacak.",
+      "Dürüst davrandığın sürece sonuç çoğu zaman lehine olur.",
+      "Adalet bazen geç gelir ama gelir. Sabırlı ol."
     ],
     reversed: [
-      "Adaletsizlik veya dengesizlik yaşanıyor olabilir.",
-      "Kendi eylemlerinizin sorumluluğunu alın.",
-      "Taraflı davranmaktan kaçının.",
-      "Adaletin terazisi dengesiz; kendi adaletinizi yeniden kalibre edin.",
-      "Hayat her zaman adil olmayabilir ama sizin adil olmanız elinizde.",
-      "Adaletsizlik yaşadıysanız, bu duygularınızı bastırmayın. Sizi koruyan sınırlar koyun."
+      "Bir adaletsizlik ya da dengesizlik yaşanıyor olabilir.",
+      "Kendi eylemlerinin sorumluluğunu al.",
+      "Taraf tutmaktan kaçın.",
+      "Adaletin terazisi şaşmış; kendi adalet duygunu yeniden ayarla.",
+      "Hayat her zaman adil olmayabilir ama senin adil olman kendi elinde.",
+      "Bir adaletsizlik yaşadıysan duygularını bastırma. Seni koruyan sınırlar koy."
     ],
     advice: [
-      "Tüm tarafları dinleyin ve adil bir karar verin.",
-      "Dürüstlük en iyi politikadır.",
-      "Dengeyi korumak için gerekli düzenlemeleri yapın.",
-      "Adaletin kılıcı gerçeği keser; korkmadan gerçekle yüzleşin.",
-      "Karar verirken duygularınızı bir kenara bırakıp objektif düşünmeye çalışın.",
-      "Kendinize ve başkalarına karşı adil olun. Bu hem sizi hem çevrenizi rahatlatır."
+      "Bütün tarafları dinle ve adil bir karar ver.",
+      "Dürüstlük her zaman en iyi yoldur.",
+      "Dengeyi korumak için gereken düzenlemeleri yap.",
+      "Adaletin kılıcı gerçeği keser; korkmadan gerçekle yüzleş.",
+      "Karar verirken duygularını bir kenara bırakıp nesnel düşünmeye çalış.",
+      "Kendine ve başkalarına karşı adil ol. Bu hem seni hem çevreni rahatlatır."
     ],
     loveContext: [
-      "İlişkinizde dürüstlük ve şeffaflık önemli.",
-      "Adil ve dengeli bir ortaklık inşa edin.",
-      "Geçmiş yaraları iyileştirmek için gerçeklerle yüzleşin.",
+      "İlişkinde dürüstlük ve şeffaflık önemli.",
+      "Adil ve dengeli bir ortaklık kur.",
+      "Geçmişin yaralarını iyileştirmek için gerçeklerle yüzleş.",
       "Aşkta adalet, karşılıklı saygı ve dürüstlükle sağlanır.",
       "İlişkinizde eşit söz hakkı ve karşılıklı saygı temel olmalı.",
-      "Geçmiş kırgınlıkları affetmek hem sizi hem ilişkiyi özgürleştirir."
+      "Geçmiş kırgınlıkları affetmek hem seni hem ilişkini özgürleştirir."
     ],
     careerContext: [
-      "Hukuki konular veya sözleşmeler gündeme gelebilir.",
+      "Hukuki konular ya da sözleşmeler gündeme gelebilir.",
       "Etik davranış uzun vadede kazandırır.",
-      "Adil değerlendirme ve tanınma yaklaşıyor.",
-      "İş hayatında adalet terazisi lehinize dönüyor.",
-      "Sözleşmeleri ve anlaşmaları dikkatle okuyun.",
-      "Dürüstlüğünüz ve etik duruşunuz kariyer yolculuğunuzun en güçlü silahıdır."
+      "Emeğinin adil bir şekilde değerlendirilmesi yakın olabilir.",
+      "İş hayatında adalet terazisi lehine dönüyor.",
+      "Sözleşmeleri ve anlaşmaları dikkatle oku.",
+      "Dürüstlüğün ve etik duruşun, kariyer yolculuğundaki en güçlü silahın."
     ],
     spiritualContext: [
-      "Karmik denge sağlanıyor.",
-      "Eylemlerinizin ruhsal sonuçlarını değerlendirin.",
-      "İç denge ve uyum arayışınız yoğunlaşıyor.",
+      "Karmik denge kuruluyor.",
+      "Eylemlerinin ruhsal sonuçlarını gözden geçir.",
+      "İç denge ve uyum arayışın yoğunlaşıyor.",
       "Karmanın terazisi dengeleniyor; geçmişin hesapları kapanıyor.",
-      "Eylemlerinizin etkisini fark etmek ruhsal olgunluğun işaretidir.",
-      "İç dengenizi bulmak dış dünyadaki dengeyi de getirecek."
+      "Eylemlerinin etkisini fark etmek ruhsal olgunluğun işaretidir.",
+      "İç dengeni bulmak dış dünyadaki dengeyi de getirir."
     ]
   },
   12: {
     name: "Asılan Adam",
-    keywords: ["fedakarlık", "bekleme", "farklı bakış açısı", "teslimiyet"],
+    keywords: ["fedakârlık", "bekleyiş", "farklı bakış açısı", "teslimiyet"],
     upright: [
-      "Farklı bir perspektiften bakmak yeni kapılar açacak.",
-      "Beklemek bazen en doğru eylemdir. Sabırlı olun.",
-      "Bir şeylerden vazgeçmek, daha büyük bir şey kazanmak içindir.",
-      "Baş aşağı asılmak dünyayı farklı görmenizi sağlar; bu bilgeliktir.",
+      "Olaylara farklı bir açıdan bakmak yeni kapılar açabilir.",
+      "Beklemek bazen en doğru eylemdir. Sabırlı ol.",
+      "Bir şeyden vazgeçmek, bazen daha büyük bir şeyi kazanmak içindir.",
+      "Baş aşağı asılı durmak dünyayı farklı görmeni sağlar; bilgelik budur.",
       "Bazen durmak, ilerlemekten daha cesur bir eylemdir.",
       "Vazgeçmek zayıflık değildir. Bazen en güçlü hamle bırakmaktır."
     ],
     reversed: [
-      "Gereksiz fedakarlıklar yapıyor olabilirsiniz.",
-      "Erteleme alışkanlığından kurtulun.",
+      "Gereksiz fedakârlıklar yapıyor olabilirsin.",
+      "Erteleme alışkanlığından kurtul.",
       "Değişime direnmek işleri zorlaştırıyor.",
-      "Fedakarlığın sınırı aşıldı; kendi ihtiyaçlarınızı hatırlayın.",
-      "Sürekli ertelemek sorunu büyütür. Küçük adımlarla başlayın.",
-      "Kendinizi feda ederken kendinizi kaybetmeyin. Sizin ihtiyaçlarınız da önemli."
+      "Fedakârlığın sınırı aşıldı; kendi ihtiyaçlarını hatırla.",
+      "Sürekli ertelemek sorunu büyütür. Küçük adımlarla başla.",
+      "Kendini feda ederken kendini kaybetme. Senin ihtiyaçların da önemli."
     ],
     advice: [
-      "Durumu farklı bir açıdan değerlendirin.",
-      "Kontrol etmeye çalışmayı bırakın ve akışa teslim olun.",
-      "Bazen kaybetmek, kazanmanın başka bir formudur.",
-      "Teslimiyetin bilgeliğini keşfedin; kontrol illüzyondur.",
-      "Probleme farklı bir açıdan bakın – çözüm orada gizli olabilir.",
-      "Her şeyi kontrol etmek zorunda değilsiniz. Bırakın hayat da bir şeyler yapsın."
+      "Durumu farklı bir açıdan değerlendir.",
+      "Her şeyi kontrol etmeye çalışmayı bırak ve akışa teslim ol.",
+      "Bazen kaybetmek, kazanmanın başka bir biçimidir.",
+      "Teslimiyetin bilgeliğini keşfet; kontrol bir yanılsamadır.",
+      "Soruna farklı bir açıdan bak – çözüm orada saklı olabilir.",
+      "Her şeyi kontrol etmek zorunda değilsin. Bırak, biraz da hayat iş görsün."
     ],
     loveContext: [
-      "İlişkinizde fedakarlık gerekebilir.",
-      "Partnerinizin bakış açısını anlamaya çalışın.",
-      "Beklemek, ilişkiniz için en doğru eylem olabilir.",
+      "İlişkinde fedakârlık gerekebilir.",
+      "Partnerinin bakış açısını anlamaya çalış.",
+      "Beklemek, ilişkin için şu an en doğru adım olabilir.",
       "Aşkta teslimiyet, kalbin en cesur hareketi olabilir.",
-      "Partnerinizin perspektifini anlamak ilişkiyi derinleştirir.",
-      "İlişkiniz için sabır göstermeniz çok takdire değer. Bu emek karşılık bulacak."
+      "Partnerinin bakış açısını anlamak ilişkiyi derinleştirir.",
+      "İlişkin için gösterdiğin sabır gerçekten takdire değer. Bu emek karşılıksız kalmayabilir."
     ],
     careerContext: [
-      "Kariyer planlarınızda bir duraklama yaşanabilir.",
-      "Bu bekleme süresini öğrenme için kullanın.",
-      "Farklı yaklaşımlar denemeye açık olun.",
-      "Kariyer yolunda duraklamak bazen en bilge stratejidir.",
-      "Bu bekleme süresini kendinizi geliştirmek için kullanın.",
-      "Kariyerinizde bir duvar mı var? Belki de kapı başka yerde. Etrafınıza bakın."
+      "Kariyer planlarında bir duraklama yaşanabilir.",
+      "Bu bekleme dönemini öğrenmek için kullan.",
+      "Farklı yaklaşımlar denemeye açık ol.",
+      "Kariyer yolunda durmak bazen en bilgece stratejidir.",
+      "Bu bekleme dönemini kendini geliştirmek için kullan.",
+      "Kariyerinde bir duvara mı çarptın? Belki kapı başka bir yerdedir. Etrafına bak."
     ],
     spiritualContext: [
-      "Ruhsal uyanış için ego'dan vazgeçmek gerekebilir.",
+      "Ruhsal uyanış için egodan vazgeçmek gerekebilir.",
       "Teslimiyet, en derin özgürlüktür.",
-      "Bilgelik bazen eylem yerine beklemektir.",
-      "Ruhsal teslimiyetin kapısından geçtiğinizde, gerçek özgürlüğü bulursunuz.",
-      "Ego'yu bırakmak en zor ama en ödüllendirici ruhsal pratiktir.",
-      "Kontrol ihtiyacını bırakmak sizi özgürleştirecek. Güvenin."
+      "Bilgelik bazen harekete geçmek yerine beklemektir.",
+      "Ruhsal teslimiyetin kapısından geçtiğinde gerçek özgürlüğü bulursun.",
+      "Egoyu bırakmak en zor ama en ödüllendirici ruhsal pratiktir.",
+      "Kontrol ihtiyacını bırakmak seni özgürleştirir. Güven."
     ]
   },
   13: {
     name: "Ölüm",
     keywords: ["dönüşüm", "son", "değişim", "geçiş"],
     upright: [
-      "Eski olan ölüyor ki yeni olan doğabilsin. Bu dönüşümü kucaklayın.",
-      "Hayatınızda köklü bir değişim gerçekleşiyor.",
-      "Bir dönem kapanıyor. Yeni başlangıçlara hazır olun.",
-      "Ölüm ve yeniden doğuş döngüsü kutsal bir ritüeldir; katılın.",
-      "Her kapanan kapı yeni bir kapı açar. Geri bakmayın.",
-      "Bu son ne kadar acı verse de, hayatınıza alan açıyor. Güvenin."
+      "Eski olan ölüyor ki yeni olan doğabilsin. Bu dönüşümü kucakla.",
+      "Hayatında köklü bir değişim yaşanıyor.",
+      "Bir dönem kapanıyor. Yeni başlangıçlara hazır ol.",
+      "Ölüm ve yeniden doğuş döngüsü kutsal bir ritüeldir; ona katıl.",
+      "Kapanan her kapı yeni bir kapı açar. Geriye bakma.",
+      "Bu son ne kadar acı verse de hayatında yeni bir alan açıyor. Güven."
     ],
     reversed: [
-      "Gerekli bir sonu erteliyorsunuz. Bırakmanın zamanı geldi.",
-      "Değişime direnç acı veriyor. Akışa teslim olun.",
-      "Durgunluk veya takılıp kalma hissi yaşanıyor.",
-      "Dönüşüm erteleniyor; kaderin zamanlamasına müdahale etmeyin.",
-      "Artık işe yaramayan şeyleri bırakmak korkutucu ama gerekli.",
+      "Kaçınılmaz bir sonu erteliyorsun. Bırakmanın zamanı geldi.",
+      "Değişime direnmek acı veriyor. Akışa teslim ol.",
+      "Durgunluk ya da bir yerde takılıp kalmışlık hissi var.",
+      "Dönüşüm erteleniyor; kaderin zamanlamasına karışma.",
+      "Artık işine yaramayan şeyleri bırakmak korkutucu ama gerekli.",
       "Değişimden korkmak doğal. Ama ondan kaçmak daha çok acı verir."
     ],
     advice: [
-      "Eskiyi bırakın, yeniye yer açın.",
+      "Eskiyi bırak, yeniye yer aç.",
       "Her son aynı zamanda bir başlangıçtır.",
-      "Dönüşümden korkmayın, o büyümenin habercisidir.",
-      "Simyacının potasında eski olan eritilir; yeni altın doğar.",
-      "Gardırobunuzu, ilişkilerinizi veya alışkanlıklarınızı temizleme zamanı.",
+      "Dönüşümden korkma; o büyümenin habercisidir.",
+      "Simyacının potasında eski olan erir; yeni altın doğar.",
+      "Gardırobunu, ilişkilerini ya da alışkanlıklarını gözden geçirip sadeleştirme zamanı.",
       "Bırakmak acı verebilir ama gerçek büyüme bunun ötesindedir."
     ],
     loveContext: [
-      "Bir ilişki sona eriyor veya köklü bir dönüşüm geçiriyor.",
-      "Eski kalıpları bırakarak yeni bir aşk mümkün.",
-      "İlişkiniz yeniden doğabilir, ama önce eski ölebilmeli.",
-      "Aşkın ölümü ve yeniden doğuşu; kalpten kalbe dönüşüm yaşanıyor.",
-      "Eski ilişki dinamikleri artık çalışmıyor. Yeniden tanımlama zamanı.",
-      "Bir ilişkinin bitmesi dünya sonu değil. Daha güzel birini hak ediyorsunuz."
+      "Bir ilişki sona eriyor ya da köklü bir dönüşüm geçiriyor.",
+      "Eski kalıpları bıraktığında yeni bir aşk mümkün.",
+      "İlişkin yeniden doğabilir, ama önce eskinin ölmesi gerekir.",
+      "Aşkta ölüm ve yeniden doğuş; kalpten kalbe bir dönüşüm yaşanıyor.",
+      "Eski ilişki dinamikleri artık işlemiyor. İlişkiyi yeniden tanımlama zamanı.",
+      "Bir ilişkinin bitmesi dünyanın sonu değil. Daha güzelini hak ediyorsun."
     ],
     careerContext: [
-      "Kariyer değişikliği veya iş kapanışı gündemde olabilir.",
-      "Eski çalışma yöntemlerini bırakın, yeniliklere açık olun.",
-      "Bu son, daha iyi bir başlangıcın kapısını açacak.",
-      "Kariyer ölümü ve yeniden doğuşu; profesyonel bir simya yaşanıyor.",
-      "Eski iş veya pozisyon kapanıyor ama yenisi için zemin hazırlanıyor.",
-      "İş kaybı veya değişim korkutucu olabilir. Ama siz uyum sağlama gücüne sahipsiniz."
+      "Kariyer değişikliği ya da bir işin sona ermesi gündemde olabilir.",
+      "Eski çalışma yöntemlerini bırak, yeniliklere açık ol.",
+      "Bu son, daha iyi bir başlangıcın kapısını aralayabilir.",
+      "Kariyerinde ölüm ve yeniden doğuş; mesleki bir simya yaşanıyor.",
+      "Eski bir iş ya da pozisyon kapanıyor ama yenisi için zemin hazırlanıyor.",
+      "İş kaybı ya da değişim korkutucu olabilir. Ama sende uyum sağlama gücü var."
     ],
     spiritualContext: [
-      "Ego ölümü ve ruhsal yeniden doğuş yaşanıyor.",
-      "Eski inançları bırakarak daha derin bir bilgeliğe ulaşabilirsiniz.",
+      "Egonun ölümü ve ruhsal bir yeniden doğuş yaşanıyor.",
+      "Eski inançları bırakarak daha derin bir bilgeliğe ulaşabilirsin.",
       "Dönüşüm acı verici olabilir ama gereklidir.",
       "Ruhun ölümü ve yeniden doğuşu; en kutsal dönüşüm yaşanıyor.",
-      "Eski inançları sorgulamak büyümenin doğal parçasıdır.",
-      "Ruhsal dönüşüm sürecinde kendinize şefkat gösterin. Bu kolay bir yol değil."
+      "Eski inançları sorgulamak büyümenin doğal bir parçasıdır.",
+      "Ruhsal dönüşüm sürecinde kendine şefkat göster. Bu kolay bir yol değil."
     ]
   },
   14: {
     name: "Denge",
-    keywords: ["denge", "sabır", "ılımlılık", "uyum"],
+    keywords: ["denge", "sabır", "ölçülülük", "uyum"],
     upright: [
-      "Hayatınızda denge ve uyum zamanı. Orta yolu bulun.",
-      "Sabır ve ılımlılık size başarı getirecek.",
-      "Zıtlıkları uyum içinde birleştiriyorsunuz.",
-      "Simyacının kadehinde zıtlıklar mükemmel uyumla birleşiyor.",
-      "Her şeyde ölçülü olmak sizi daha huzurlu kılacak.",
-      "Dengeyi bulmak kolay değil ama siz doğru yoldasınız."
+      "Hayatında denge ve uyum zamanı. Orta yolu bul.",
+      "Sabır ve ölçülülük seni başarıya taşıyabilir.",
+      "Zıtlıkları uyum içinde bir araya getiriyorsun.",
+      "Simyacının kadehinde zıtlıklar kusursuz bir uyumla birleşiyor.",
+      "Her şeyde ölçülü olmak sana daha çok huzur getirir.",
+      "Dengeyi bulmak kolay değil ama sen doğru yoldasın."
     ],
     reversed: [
-      "Dengesizlik ve aşırılıklar hayatınızı etkiliyor.",
-      "Sabırsızlık veya dürtüsellik sorun yaratıyor.",
-      "Hedeflerinizi yeniden ayarlamanız gerekebilir.",
-      "Simyanın dengesi bozulmuş; elementleri yeniden uyumlamaya çalışın.",
-      "Aşırılıklar sizi yıpratıyor. Ortayı bulmak gerekiyor.",
-      "Sabırsız hissetmeniz normal ama acele kararlar uzun vadede zarar verebilir."
+      "Dengesizlik ve aşırılıklar hayatını etkiliyor.",
+      "Sabırsızlık ya da dürtüsellik sorun yaratıyor.",
+      "Hedeflerini yeniden ayarlaman gerekebilir.",
+      "Simyanın dengesi bozulmuş; elementleri yeniden uyumlu hale getirmeye çalış.",
+      "Aşırılıklar seni yıpratıyor. Orta yolu bulman gerekiyor.",
+      "Sabırsız hissetmen normal ama aceleyle verilen kararlar uzun vadede zarar verebilir."
     ],
     advice: [
-      "Her şeyde ölçülü olun. Aşırılıklardan kaçının.",
-      "Sabırla bekleyin, doğru zaman gelecek.",
-      "Farklı unsurları dengeli bir şekilde birleştirin.",
+      "Her şeyde ölçülü ol. Aşırılıklardan kaçın.",
+      "Sabırla bekle; doğru zaman gelecek.",
+      "Farklı unsurları dengeli bir şekilde bir araya getir.",
       "Kadim simyanın sırrı: sabır, denge ve doğru zamanlama.",
-      "İş, aşk ve kişisel zaman arasında sağlıklı bir denge kurun.",
-      "Kendinize karşı sabırlı olun. Güzel şeyler zaman alır."
+      "İş, aşk ve kendine ayırdığın zaman arasında sağlıklı bir denge kur.",
+      "Kendine karşı sabırlı ol. Güzel şeyler zaman alır."
     ],
     loveContext: [
-      "İlişkinizde denge ve uyum sağlanıyor.",
-      "Ver-al dengesini koruyun.",
-      "Sabırlı olun, ilişkiniz olgunlaşıyor.",
-      "Aşkın simyası iki kalbi mükemmel dengede tutuyor.",
-      "İlişkinizde her iki tarafın da ihtiyaçları dengelenmeli.",
-      "İlişkiniz olgunlaşıyor. Bu sürece güvenin ve sabırlı olun."
+      "İlişkinde denge ve uyum yerine oturuyor.",
+      "Alma ve verme dengesini koru.",
+      "Sabırlı ol; ilişkin olgunlaşıyor.",
+      "Aşkın simyası iki kalbi kusursuz bir dengede tutuyor.",
+      "İlişkinizde iki tarafın ihtiyaçları da dengelenmeli.",
+      "İlişkin olgunlaşıyor. Bu sürece güven ve sabırlı ol."
     ],
     careerContext: [
       "İş-yaşam dengesi şu an çok önemli.",
-      "Projelerinizi sabırla ve dikkatle yönetin.",
-      "Takım çalışmasında uyum başarı getirecek.",
-      "Kariyer simyasında sabır altındır; doğru zamanlamayı bekleyin.",
-      "İş ve özel hayat arasında sınır çizmek verimliliğinizi artıracak.",
-      "Projelerinizde acele etmeyin. Kaliteli iş sabrı gerektirir."
+      "Projelerini sabırla ve özenle yönet.",
+      "Takım çalışmasındaki uyum başarı getirebilir.",
+      "Kariyer simyasında sabır altın değerindedir; doğru zamanı bekle.",
+      "İş ile özel hayat arasına sınır çizmek verimliliğini artırır.",
+      "Projelerinde acele etme. Kaliteli iş sabır ister."
     ],
     spiritualContext: [
-      "Ruhsal ve maddi dünyayı dengede tutuyorsunuz.",
+      "Ruhsal ve maddi dünyayı dengede tutuyorsun.",
       "Sabır, en önemli ruhsal erdemlerden biri.",
-      "İç uyum ve huzur arayışınız karşılık buluyor.",
-      "Ruhsal simyanın sırrı: içsel ve dışsal dünyayı dengede tutmak.",
-      "Ruhsal ve günlük yaşam arasında denge kurmak en önemli göreviniz.",
-      "Huzur arayışınız karşılık bulacak. Kendinize zaman ve alan tanıyın."
+      "İç uyum ve huzur arayışın karşılık buluyor.",
+      "Ruhsal simyanın sırrı: iç ve dış dünyayı dengede tutmak.",
+      "Ruhsal hayatınla gündelik hayatın arasında denge kurmak şu an en önemli görevin.",
+      "Huzur arayışın karşılık bulabilir. Kendine zaman ve alan tanı."
     ]
   },
   15: {
     name: "Şeytan",
     keywords: ["bağımlılık", "tutku", "gölge", "kısıtlama"],
     upright: [
-      "Bağımlılıklar veya olumsuz kalıplar farkındalık gerektiriyor.",
-      "Gölge yönlerinizle yüzleşme zamanı.",
-      "Materyal arzular ruhsal özgürlüğünüzü kısıtlıyor olabilir.",
-      "Zincirlerin ustası siz olun; bağımlılıklarınızı tanıyın ve aşın.",
-      "Hangi alışkanlıklar sizi kontrol ediyor? Farkına varmanın zamanı.",
-      "Kendinizi yargılamayın ama bağımlılıklarınızı fark edin. Farkındalık ilk adımdır."
+      "Bağımlılıklar ya da olumsuz kalıplar farkındalık istiyor.",
+      "Gölge yanlarınla yüzleşme zamanı.",
+      "Maddi arzular ruhsal özgürlüğünü kısıtlıyor olabilir.",
+      "Zincirlerin efendisi sen ol; bağımlılıklarını tanı ve aş.",
+      "Hangi alışkanlıklar seni yönetiyor? Bunu fark etmenin zamanı.",
+      "Kendini yargılama ama bağımlılıklarını fark et. Farkındalık ilk adımdır."
     ],
     reversed: [
-      "Bağımlılıklardan kurtuluş mümkün. Zincirleri kırın.",
-      "Gölgenizle yüzleşme süreci başlıyor.",
-      "Özgürleşme yolunda ilerliyorsunuz.",
+      "Bağımlılıklardan kurtulmak mümkün. Zincirleri kır.",
+      "Gölgenle yüzleşme süreci başlıyor.",
+      "Özgürleşme yolunda ilerliyorsun.",
       "Zincirlerin kırılma sesi duyuluyor; özgürlük yaklaşıyor.",
-      "Eski kötü alışkanlıkları bırakma gücü içinizde var.",
-      "Özgürleşme yolundasınız. Bu cesaret takdire değer."
+      "Eski kötü alışkanlıkları bırakma gücü içinde var.",
+      "Özgürleşme yolundasın. Bu cesaret takdire değer."
     ],
     advice: [
-      "Hangi zincirler sizi bağlıyor? Onları tanıyın.",
-      "Gölgenizi bastırmak yerine onu anlayın.",
+      "Hangi zincirler seni bağlıyor? Onları tanı.",
+      "Gölgeni bastırmak yerine onu anla.",
       "Gerçek özgürlük farkındalıkla başlar.",
-      "Gölgenin karanlığında saklı olan altını bulun; dönüşüm burada başlar.",
-      "Profesyonel yardım almak güçsüzlük değil, bilgeliktir.",
-      "Kendinizi kısıtlayan kalıpları nazikçe fark edin. Değişim farkındalıkla başlar."
+      "Gölgenin karanlığında saklı altını bul; dönüşüm burada başlar.",
+      "Profesyonel destek almak güçsüzlük değil, bilgeliktir.",
+      "Seni kısıtlayan kalıpları nazikçe fark et. Değişim farkındalıkla başlar."
     ],
     loveContext: [
-      "İlişkinizde sağlıksız bağımlılıklar olabilir.",
-      "Tutku ile obsesyon arasındaki farkı görün.",
-      "Özgür bir aşk için önce kendinizi özgürleştirin.",
-      "Aşkın gölgesinde tutkuyla obsesyon arasındaki ince çizgiyi görün.",
-      "Sağlıksız ilişki dinamiklerini tanıyın ve değiştirin.",
-      "İlişkinizdeki sağlıksız kalıpları fark etmek cesaret ister. Bu adımı attınız bile."
+      "İlişkinde sağlıksız bağımlılıklar olabilir.",
+      "Tutku ile saplantı arasındaki farkı gör.",
+      "Özgür bir aşk için önce kendini özgürleştir.",
+      "Aşkın gölgesinde tutkuyla saplantı arasındaki ince çizgiyi gör.",
+      "Sağlıksız ilişki dinamiklerini tanı ve değiştir.",
+      "İlişkindeki sağlıksız kalıpları fark etmek cesaret ister. Bu adımı çoktan attın bile."
     ],
     careerContext: [
-      "İş bağımlılığı veya para hırsı sorgulanmalı.",
-      "Etik dışı uygulamalardan uzak durun.",
-      "Maddi başarı ruhsal huzurun yerine geçemez.",
-      "Kariyer zincirlerinin farkına varın; altın kafes de kafestir.",
-      "İş-yaşam dengesizliği sağlığınıza zarar verebilir.",
-      "Para önemli ama tek amaç olmamalı. Kendinize dürüst olun."
+      "İşkoliklik ya da para hırsı sorgulanmalı.",
+      "Etik dışı uygulamalardan uzak dur.",
+      "Maddi başarı ruhsal huzurun yerini tutamaz.",
+      "Kariyerindeki zincirlerin farkına var; altın kafes de olsa kafestir.",
+      "İş-yaşam dengesizliği sağlığına zarar verebilir.",
+      "Para önemli ama tek amaç olmamalı. Kendine dürüst ol."
     ],
     spiritualContext: [
       "Gölge çalışması için uygun bir dönem.",
-      "Karanlık taraflarınızı kabul etmek aydınlanmanın parçasıdır.",
-      "Gerçek ruhsal özgürlük için egoyu aşın.",
-      "Gölgenin derinliklerinde saklı olan ışığı bulun; dönüşüm burada başlar.",
+      "Karanlık yanlarını kabul etmek aydınlanmanın bir parçasıdır.",
+      "Gerçek ruhsal özgürlük için egonu aş.",
+      "Gölgenin derinliklerinde saklı ışığı bul; dönüşüm burada başlar.",
       "Gölge çalışması yapmak ruhsal olgunluğun işaretidir.",
-      "Karanlık yönlerinizi reddetmeyin – onları anlayın ve dönüştürün."
+      "Karanlık yanlarını reddetme – onları anla ve dönüştür."
     ]
   },
   16: {
     name: "Kule",
     keywords: ["ani değişim", "yıkım", "uyanış", "sarsıntı"],
     upright: [
-      "Ani ve beklenmedik değişimler kapıda. Hazırlıklı olun.",
-      "Yanlış temeller üzerine inşa edilenler yıkılıyor.",
+      "Ani ve beklenmedik değişimler kapıda. Hazırlıklı ol.",
+      "Çürük temeller üzerine kurulanlar yıkılıyor.",
       "Bu sarsıntı acı verse de gerekli bir uyanış.",
-      "Gökten düşen yıldırım illüzyonları parçalıyor; gerçek ortaya çıkıyor.",
+      "Gökten düşen yıldırım yanılsamaları paramparça ediyor; gerçek ortaya çıkıyor.",
       "Beklenmedik değişimler korkutucu olsa da yeni alanlar açıyor.",
-      "Bu çöküş sizi güçlendirecek. Şu an zor ama ileride anlayacaksınız."
+      "Bu çöküş seni güçlendirebilir. Şu an zor ama ileride anlamını göreceksin."
     ],
     reversed: [
-      "Kaçınılmaz bir değişimi erteliyorsunuz.",
-      "Felaket korkusu sizi felç ediyor.",
-      "Yavaş ama emin bir dönüşüm tercih ediliyor.",
-      "Kulenin çöküşü yavaşlatılmış; ama kaçınılmaz olan geliyor.",
-      "Değişimi ertelemek sorunu büyütür. Şimdi harekete geçin.",
-      "Değişim korkusu sizi felç ediyorsa, küçük adımlarla başlayın."
+      "Kaçınılmaz bir değişimi erteliyorsun.",
+      "Felaket korkusu seni felç ediyor.",
+      "Yavaş ama sağlam bir dönüşüm tercih ediliyor.",
+      "Kulenin çöküşü yavaşlamış; ama kaçınılmaz olan geliyor.",
+      "Değişimi ertelemek sorunu büyütür. Şimdi harekete geç.",
+      "Değişim korkusu seni felç ediyorsa küçük adımlarla başla."
     ],
     advice: [
-      "Yıkımdan korkmayın, yenilenme için alan açılıyor.",
-      "Sağlam temeller üzerine yeniden inşa edin.",
-      "Kriz, büyüme için bir fırsattır.",
-      "Yıkıntıların altından zümrüt çıkar; yeniden inşa edin, bu sefer daha sağlam.",
-      "Her kriz bir fırsattır. Yeniden inşa edin, bu sefer doğru temeller üzerine.",
-      "Bu zor zamanlar geçecek. Şimdi en önemli şey kendinize iyi bakmak."
+      "Yıkımdan korkma; yenilenmeye yer açılıyor.",
+      "Sağlam temeller üzerine yeniden kur.",
+      "Kriz, büyümek için bir fırsattır.",
+      "Yıkıntıların altından zümrüt çıkar; yeniden kur, bu sefer daha sağlam.",
+      "Her kriz bir fırsattır. Yeniden kur, bu kez doğru temeller üzerine.",
+      "Bu zor günler geçecek. Şu an en önemli şey kendine iyi bakmak."
     ],
     loveContext: [
-      "İlişkinizde beklenmedik bir gelişme yaşanabilir.",
-      "Yanlış üzerine kurulu bağlar çözülüyor.",
-      "Bu sarsıntı, daha sağlıklı bir ilişkinin habercisi olabilir.",
-      "Aşkın kulesi yıkılıyor; ama enkazdan daha güçlü bir bağ doğabilir.",
-      "İlişkinizdeki sorunları artık görmezden gelmeyin.",
-      "Bu kriz ilişkinizi yok edebilir veya daha güçlü kılabilir. Seçim sizin."
+      "İlişkinde beklenmedik bir gelişme yaşanabilir.",
+      "Yalan üzerine kurulu bağlar çözülüyor.",
+      "Bu sarsıntı daha sağlıklı bir ilişkinin habercisi olabilir.",
+      "Aşkın kulesi yıkılıyor; ama enkazın içinden daha güçlü bir bağ doğabilir.",
+      "İlişkindeki sorunları artık görmezden gelme.",
+      "Bu kriz ilişkinizi bitirebilir de güçlendirebilir de. Seçim ikinizin elinde."
     ],
     careerContext: [
-      "İş hayatında ani değişiklikler beklenebilir.",
-      "Eski sistemler çöküyor, yenilere hazır olun.",
-      "Kriz zamanları yeni fırsatlar yaratır.",
-      "Kariyer kulesinin yıkılması yeni bir vizyonun temelini atar.",
+      "İş hayatında ani değişiklikler olabilir.",
+      "Eski sistemler çöküyor; yenilerine hazır ol.",
+      "Kriz dönemleri yeni fırsatlar yaratır.",
+      "Kariyerindeki kulenin yıkılması yeni bir vizyonun temelini atar.",
       "Ani değişimler stresli olsa da yeni kapılar açıyor.",
-      "İş hayatınızda sarsıntılar yaşasanız da, uyum sağlama gücünüze güvenin."
+      "İş hayatında sarsıntılar yaşasan da uyum sağlama gücüne güven."
     ],
     spiritualContext: [
-      "Ego yapıları yıkılıyor, ruhsal uyanış yaklaşıyor.",
+      "Egonun kurduğu yapılar yıkılıyor; ruhsal uyanış yaklaşıyor.",
       "Yanlış inançlar parçalanıyor.",
-      "Bu yıkım, daha derin bir gerçeğe kapı açıyor.",
-      "Ego'nun kulesi yıkılırken, ruhun tapınağı ortaya çıkıyor.",
+      "Bu yıkım daha derin bir gerçeğe kapı açıyor.",
+      "Egonun kulesi yıkılırken ruhun tapınağı ortaya çıkıyor.",
       "Eski inançların çökmesi ruhsal büyümenin doğal bir parçasıdır.",
-      "Bu ruhsal sarsıntı sizi daha derin bir anlayışa taşıyacak. Güvenin."
+      "Bu ruhsal sarsıntı seni daha derin bir anlayışa taşıyabilir. Güven."
     ]
   },
   17: {
@@ -891,259 +891,259 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["umut", "ilham", "huzur", "yenilenme"],
     upright: [
       "Umut ışığı parlıyor. Fırtınadan sonra huzur geliyor.",
-      "İlham dolu bir dönem başlıyor. Hayallerinizi besleyin.",
-      "Evrenin desteğini hissediyorsunuz. Güvenin.",
-      "Gece gökyüzündeki yıldız size yol gösteriyor; umudunuzu koruyun.",
+      "İlham dolu bir dönem başlıyor. Hayallerini besle.",
+      "Evrenin desteğini hissediyorsun. Güven.",
+      "Gece gökyüzündeki yıldız sana yol gösteriyor; umudunu koru.",
       "En karanlık gecelerden sonra en parlak yıldızlar görünür.",
-      "Umudu kaybetmeyin. Güzel şeyler yolda ve siz onları hak ediyorsunuz."
+      "Umudunu kaybetme. Güzel şeyler yolda ve sen onları hak ediyorsun."
     ],
     reversed: [
-      "Umudunuzu kaybetmiş hissedebilirsiniz ama ışık hep var.",
-      "İnancınızı yenileyin, karanlık geçici.",
-      "Kendinize ve evrene güveninizi yeniden inşa edin.",
-      "Yıldızlar bulutların arkasında saklı; ama hep oradalar.",
-      "Motivasyon düşüklüğü geçici. Kendinize bir şans daha verin.",
-      "Umudunuzu kaybetmiş hissedebilirsiniz. Bu his geçecek, kendinize nazik olun."
+      "Umudunu kaybetmiş gibi hissedebilirsin ama ışık hep orada.",
+      "İnancını tazele; karanlık geçici.",
+      "Kendine ve evrene olan güvenini yeniden kur.",
+      "Yıldızlar bulutların ardında saklı; ama hep oradalar.",
+      "Motivasyon düşüklüğü geçici. Kendine bir şans daha ver.",
+      "Umudunu yitirmiş hissedebilirsin. Bu his geçecek; kendine nazik ol."
     ],
     advice: [
-      "Hayallerinizi canlı tutun, onlar gerçekleşebilir.",
-      "Şifa ve yenilenme için kendinize zaman tanıyın.",
-      "Evrene güvenin, yolunuz aydınlanacak.",
-      "Yıldızların rehberliğinde hayallerinizi ekin; onlar yeşerecek.",
-      "Küçük şeylerde güzellik bulmak umudunuzu tazeler.",
-      "Kendinize inanın ve hayallerinizden vazgeçmeyin. Onlar gerçekleşmeyi bekliyor."
+      "Hayallerini canlı tut; onlar gerçekleşebilir.",
+      "İyileşmek ve yenilenmek için kendine zaman tanı.",
+      "Evrene güven; yolun aydınlanacak.",
+      "Yıldızların rehberliğinde hayallerini ek; zamanla yeşerecekler.",
+      "Küçük şeylerde güzellik bulmak umudunu tazeler.",
+      "Kendine inan ve hayallerinden vazgeçme. Onlar gerçekleşmeyi bekliyor."
     ],
     loveContext: [
       "Aşkta umut ve yenilenme zamanı.",
-      "İdeal aşk mümkün, hayallerinizden vazgeçmeyin.",
-      "İlişkiniz iyileşiyor ve güzelleşiyor.",
-      "Aşkın yıldızı parlıyor; ideallerinize inanın, onlar gerçek olabilir.",
-      "İlişkinize taze bir başlangıç yapmanın tam zamanı.",
-      "Aşk hayatınız güzelleşiyor. Bu sürece güvenin ve açık olun."
+      "İdeal aşk mümkün; hayallerinden vazgeçme.",
+      "İlişkin iyileşiyor ve güzelleşiyor.",
+      "Aşkın yıldızı parlıyor; ideallerine inan, gerçek olabilirler.",
+      "İlişkinde yeni bir sayfa açmanın tam zamanı.",
+      "Aşk hayatın güzelleşiyor. Bu sürece güven ve açık ol."
     ],
     careerContext: [
-      "Kariyer hedefleriniz gerçekleşebilir. İnançlı olun.",
+      "Kariyer hedeflerin gerçekleşebilir. İnancını koru.",
       "İlham verici projeler ve fırsatlar yaklaşıyor.",
-      "Zorlu dönemden sonra başarı kapıda.",
-      "Kariyer gökyüzünde yeni bir yıldız doğuyor; bu sizsiniz.",
+      "Zorlu bir dönemin ardından başarı kapıda olabilir.",
+      "Kariyer gökyüzünde yeni bir yıldız doğuyor; o yıldız sensin.",
       "Zorlu dönemin ardından güzel fırsatlar beliriyor.",
-      "Kariyerinizde yaşadığınız zorluklar geride kalıyor. Önünüzde parlak bir dönem var."
+      "Kariyerinde yaşadığın zorluklar geride kalıyor. Önünde parlak bir dönem olabilir."
     ],
     spiritualContext: [
       "Ruhsal yenilenme ve arınma zamanı.",
-      "Evrenle derin bir bağlantı hissediyorsunuz.",
-      "Meditasyon ve ruhsal pratikler şifa getirecek.",
-      "Yıldız ışığında ruhunuz yıkanıyor; kozmik şifa akıyor.",
-      "Doğada vakit geçirmek ruhunuzu yenileyecek.",
-      "Ruhsal yolculuğunuzda umut ışığı parlıyor. Kendinize güvenin."
+      "Evrenle derin bir bağ hissediyorsun.",
+      "Meditasyon ve ruhsal pratikler sana şifa getirebilir.",
+      "Ruhun yıldız ışığında yıkanıyor; kozmik şifa akıyor.",
+      "Doğada vakit geçirmek ruhunu yeniler.",
+      "Ruhsal yolculuğunda umut ışığı parlıyor. Kendine güven."
     ]
   },
   18: {
     name: "Ay",
-    keywords: ["illüzyon", "korku", "bilinçaltı", "gizem"],
+    keywords: ["yanılsama", "korku", "bilinçaltı", "gizem"],
     upright: [
-      "Görünenin ötesinde bir gerçeklik var. Sezgilerinize güvenin.",
-      "Bilinçaltı mesajlar yüzeye çıkıyor. Rüyalarınıza dikkat edin.",
-      "Belirsizlik dönemi. Net görene kadar sabırlı olun.",
-      "Ay'ın gölgesinde gizlenen gerçekler yavaşça ortaya çıkıyor.",
-      "Her şey net görünmeyebilir. Büyük kararları biraz erteleyin.",
-      "Belirsizlik sizi tedirgin ediyorsa, bu çok doğal. Kendinize zaman tanıyın."
+      "Görünenin ötesinde başka bir gerçek var. Sezgilerine güven.",
+      "Bilinçaltından gelen mesajlar yüzeye çıkıyor. Rüyalarına dikkat et.",
+      "Belirsiz bir dönem. Her şey netleşene kadar sabırlı ol.",
+      "Ay'ın gölgesinde saklanan gerçekler yavaş yavaş ortaya çıkıyor.",
+      "Her şey net görünmeyebilir. Büyük kararları biraz ertele.",
+      "Belirsizlik seni tedirgin ediyorsa bu çok doğal. Kendine zaman tanı."
     ],
     reversed: [
       "Korkular ve yanılsamalar aydınlanıyor.",
       "Gizli gerçekler ortaya çıkıyor.",
       "Karanlık dönem sona eriyor, netlik yaklaşıyor.",
-      "Ay'ın illüzyonları dağılıyor; gerçeğin ışığı sızıyor.",
-      "Kafanızdaki sorular cevap bulmaya başlıyor.",
-      "Belirsizlik azalıyor. Artık daha net göreceksiniz."
+      "Ay'ın yanılsamaları dağılıyor; gerçeğin ışığı sızıyor.",
+      "Kafandaki sorular cevap bulmaya başlıyor.",
+      "Belirsizlik azalıyor. Artık her şeyi daha net görebilirsin."
     ],
     advice: [
-      "Her şey göründüğü gibi olmayabilir. Dikkatli olun.",
-      "İç korkularınızla yüzleşin, onlar gerçek olmayabilir.",
-      "Sezgileriniz size mantığın göremediğini gösterebilir.",
-      "Ay'ın aydınlattığı yolda sezgilerinizle yürüyün; mantık burada yetersiz kalır.",
-      "Rüya günlüğü tutmak bu dönemde çok aydınlatıcı olabilir.",
-      "Korkularınız düşündüğünüz kadar büyük olmayabilir. Onlara yakından bakın."
+      "Her şey göründüğü gibi olmayabilir. Dikkatli ol.",
+      "İçindeki korkularla yüzleş; belki de gerçek değiller.",
+      "Sezgilerin sana mantığın göremediğini gösterebilir.",
+      "Ay'ın aydınlattığı yolda sezgilerinle yürü; burada mantık yetersiz kalır.",
+      "Bu dönemde bir rüya günlüğü tutmak çok aydınlatıcı olabilir.",
+      "Korkuların sandığın kadar büyük olmayabilir. Onlara yakından bak."
     ],
     loveContext: [
-      "İlişkinizde belirsizlik veya gizli duygular var.",
-      "Partnerinizin veya kendi duygularınızın gerçekliğini sorgulayın.",
-      "Romantik yanılsamalara dikkat edin.",
-      "Aşkın gölgesinde gizlenen duygular yüzeye çıkmak istiyor.",
-      "İlişkinizde açık konuşma zamanı gelmiş olabilir.",
-      "Belirsizlik ilişkide stres yaratıyor. Duygularınızı paylaşmak rahatlatacak."
+      "İlişkinde belirsizlik ya da gizli duygular var.",
+      "Partnerinin ya da kendi duygularının ne kadar gerçek olduğunu sorgula.",
+      "Romantik yanılsamalara dikkat et.",
+      "Aşkın gölgesinde saklanan duygular yüzeye çıkmak istiyor.",
+      "İlişkinde açık konuşma zamanı gelmiş olabilir.",
+      "Belirsizlik ilişkide stres yaratıyor. Duygularını paylaşmak seni rahatlatır."
     ],
     careerContext: [
-      "İş ortamında belirsizlik veya gizli gündemler.",
-      "Tüm bilgilere sahip olmadan büyük kararlar vermeyin.",
-      "Sezgileriniz size önemli ipuçları verebilir.",
-      "Kariyer yolunda sis var; sezgilerinizle yol bulun.",
-      "İş yerindeki dinamikleri dikkatle gözlemleyin.",
-      "Belirsiz ortamda sakin kalmak en büyük avantajınızdır."
+      "İş ortamında belirsizlik ya da gizli gündemler.",
+      "Bütün bilgilere sahip olmadan büyük kararlar verme.",
+      "Sezgilerin sana önemli ipuçları verebilir.",
+      "Kariyer yolunda sis var; yolunu sezgilerinle bul.",
+      "İş yerindeki dinamikleri dikkatle gözlemle.",
+      "Belirsiz bir ortamda sakin kalmak en büyük avantajın."
     ],
     spiritualContext: [
-      "Bilinçaltının derinliklerine dalıyorsunuz.",
+      "Bilinçaltının derinliklerine dalıyorsun.",
       "Gölge ve korku çalışması için uygun bir dönem.",
-      "Psişik yetenekler güçleniyor, rüya çalışması faydalı.",
-      "Ay'ın kapısından geçerek bilinçaltının hazinelerine ulaşın.",
-      "Rüyalarınız bu dönemde önemli mesajlar taşıyor.",
-      "Bilinçaltınızla çalışmak sizi daha bütün bir insan yapacak."
+      "Sezgisel yeteneklerin güçleniyor; rüya çalışması faydalı olabilir.",
+      "Ay'ın kapısından geçerek bilinçaltının hazinelerine ulaş.",
+      "Bu dönemde rüyaların önemli mesajlar taşıyor olabilir.",
+      "Bilinçaltınla çalışmak seni daha bütün bir insan yapar."
     ]
   },
   19: {
     name: "Güneş",
-    keywords: ["mutluluk", "başarı", "canlılık", "pozitiflik"],
+    keywords: ["mutluluk", "başarı", "canlılık", "iyimserlik"],
     upright: [
-      "Mutluluk ve başarı döneminin tadını çıkarın!",
-      "Hayat size gülüyor. Işığınızı parlak tutun.",
+      "Mutluluk ve başarı döneminin tadını çıkar!",
+      "Hayat sana gülümsüyor. Işığını parlak tut.",
       "Enerji ve canlılık doruklarda. Kutlama zamanı!",
-      "Güneşin altın ışığında her şey mümkün; parlayın!",
-      "Bu dönem gerçekten güzel – tadını çıkarmayı unutmayın.",
-      "Enerjiniz muhteşem! Bu pozitifliği çevrenizle paylaşın."
+      "Güneşin altın ışığında her şey mümkün; parla!",
+      "Bu dönem gerçekten güzel – tadını çıkarmayı unutma.",
+      "Enerjin harika! Bu olumlu havayı çevrenle paylaş."
     ],
     reversed: [
-      "İç ışığınız geçici olarak gölgeleniyor.",
-      "Mutluluğu dışarıda aramayı bırakın, içinizde bulun.",
-      "Aşırı iyimserlik gerçekçiliği engelleyebilir.",
-      "Güneş bulutların arkasına geçici olarak saklandı; sabrınızı koruyun.",
-      "Mutluluk dışarıda değil, içeridedir. Kendinize dönün.",
-      "Neşenizi kaybetmiş hissediyorsanız, küçük güzelliklere odaklanın."
+      "İç ışığın geçici olarak gölgede kalıyor.",
+      "Mutluluğu dışarıda aramayı bırak, kendi içinde bul.",
+      "Aşırı iyimserlik gerçekçi bakmanı engelleyebilir.",
+      "Güneş bir süreliğine bulutların ardına saklandı; sabrını koru.",
+      "Mutluluk dışarıda değil, içeridedir. Kendine dön.",
+      "Neşeni kaybetmiş gibi hissediyorsan küçük güzelliklere odaklan."
     ],
     advice: [
-      "Pozitif enerjinizi çevrenizle paylaşın.",
-      "Hayatın güzelliklerini görün ve minnetle karşılayın.",
-      "Çocuksu neşenizi yeniden keşfedin.",
-      "Güneşin enerjisini içinize çekin ve her yöne yayın; ışık olun.",
-      "Bugün güzel bir şey yapın – kendinize veya başkasına.",
-      "Mutlu anları bilinçli olarak yaşayın. Bunlar en değerli hazineleriniz."
+      "Olumlu enerjini çevrenle paylaş.",
+      "Hayatın güzelliklerini gör ve onları şükranla karşıla.",
+      "İçindeki çocuğun neşesini yeniden keşfet.",
+      "Güneşin enerjisini içine çek ve her yöne yay; ışık ol.",
+      "Bugün güzel bir şey yap – kendin ya da bir başkası için.",
+      "Mutlu anları farkında olarak yaşa. Onlar en değerli hazinelerin."
     ],
     loveContext: [
       "Aşkta mutlu ve parlak bir dönem başlıyor.",
-      "İlişkiniz neşe ve sıcaklıkla doluyor.",
-      "Yeni bir aşk çok yakın veya mevcut aşk parlıyor.",
-      "Aşkın güneşi tepede; ilişkiniz altın çağını yaşıyor.",
-      "İlişkinize neşe ve eğlence katmanın tam zamanı.",
-      "Sevgi hayatınız güzelleşiyor. Bu mutluluğu birlikte kutlayın."
+      "İlişkin neşe ve sıcaklıkla doluyor.",
+      "Yeni bir aşk çok yakında olabilir ya da mevcut aşkın parlıyor.",
+      "Aşkın güneşi tepede; ilişkin altın çağını yaşıyor.",
+      "İlişkine neşe ve eğlence katmanın tam zamanı.",
+      "Aşk hayatın güzelleşiyor. Bu mutluluğu birlikte kutlayın."
     ],
     careerContext: [
-      "Kariyer başarısı ve tanınma zamanı.",
-      "Projeleriniz parlak sonuçlar veriyor.",
-      "Pozitif enerjiniz iş ortamını aydınlatıyor.",
-      "Kariyer güneşiniz doruklarda; başarınız herkes tarafından görülüyor.",
-      "Bu dönemde projeleriniz parlak sonuçlar verecek.",
-      "Başarınız takdir ediliyor. Bu anın tadını çıkarın."
+      "Kariyerde başarı ve takdir görme zamanı.",
+      "Projelerin parlak sonuçlar veriyor.",
+      "Olumlu enerjin iş ortamını aydınlatıyor.",
+      "Kariyer güneşin doruklarda; başarın herkesin gözü önünde.",
+      "Bu dönemde projelerin parlak sonuçlar verebilir.",
+      "Başarın takdir ediliyor. Bu anın tadını çıkar."
     ],
     spiritualContext: [
       "Ruhsal aydınlanma ve netlik dönemi.",
-      "İç güneşiniz parlıyor, bu ışığı yayın.",
-      "Evrenle mükemmel bir uyum içindesiniz.",
-      "Ruhsal güneş içinizde parlıyor; aydınlanmanın ışığı sizi sarıyor.",
+      "İçindeki güneş parlıyor; bu ışığı etrafına yay.",
+      "Evrenle tam bir uyum içindesin.",
+      "Ruhsal güneş içinde parlıyor; aydınlanmanın ışığı seni sarıyor.",
       "Ruhsal netlik dönemi – her şey daha anlamlı geliyor.",
-      "İç ışığınız her zamankinden parlak. Bu enerjiyi paylaşın."
+      "İç ışığın her zamankinden parlak. Bu enerjiyi paylaş."
     ]
   },
   20: {
     name: "Mahkeme",
-    keywords: ["yeniden doğuş", "içsel çağrı", "değerlendirme", "uyanış"],
+    keywords: ["yeniden doğuş", "içsel çağrı", "hesaplaşma", "uyanış"],
     upright: [
-      "İçsel bir çağrı sizi daha yüksek bir amaca yönlendiriyor.",
-      "Geçmişi değerlendirin ve geleceğe hazır olun.",
+      "İçsel bir çağrı seni daha yüksek bir amaca yönlendiriyor.",
+      "Geçmişi değerlendir ve geleceğe hazırlan.",
       "Yeniden doğuş ve dönüşüm zamanı.",
-      "Kaderin borusu çalıyor; uyanın ve gerçek amacınıza cevap verin.",
-      "Hayatınızı gözden geçirme ve yeni bir sayfa açma zamanı.",
-      "İçinizdeki ses sizi çağırıyor. Bu sesi duyduğunuz için şanslısınız."
+      "Kaderin borusu çalıyor; uyan ve gerçek amacına cevap ver.",
+      "Hayatını gözden geçirme ve yeni bir sayfa açma zamanı.",
+      "İçindeki ses seni çağırıyor. Bu sesi duyabildiğin için şanslısın."
     ],
     reversed: [
-      "İçsel çağrınızı görmezden geliyorsunuz.",
-      "Geçmişe takılmak ilerlemenizi engelliyor.",
-      "Kendini yargılama yerine kendini affetme zamanı.",
-      "Uyanış çağrısını duymazdan gelmek ruhunuzu yorar.",
-      "Geçmişte takılı kalmak sizi tutuyor. İleriye bakın.",
-      "Kendinizi yargılamayı bırakın. Affetme en büyük özgürlüktür."
+      "İçsel çağrını görmezden geliyorsun.",
+      "Geçmişe takılmak ilerlemeni engelliyor.",
+      "Kendini yargılamak yerine kendini affetme zamanı.",
+      "Uyanış çağrısını duymazdan gelmek ruhunu yorar.",
+      "Geçmişte takılı kalmak seni geride tutuyor. İleriye bak.",
+      "Kendini yargılamayı bırak. Affetmek en büyük özgürlüktür."
     ],
     advice: [
-      "Hayatınızı dürüstçe değerlendirin ve değişime açık olun.",
-      "İçsel sesinizi dinleyin, o sizi doğru yola çağırıyor.",
-      "Geçmiş hatalarınızdan ders alın ama onlara takılmayın.",
-      "Kaderin çağrısına cevap verin; yeniden doğuşun zamanı geldi.",
-      "Bir öz değerlendirme yapın – nerede olduğunuzu ve nereye gitmek istediğinizi netleştirin.",
-      "Geçmişten ders alın ama orada yaşamayın. Geleceğiniz sizin elinizde."
+      "Hayatını dürüstçe değerlendir ve değişime açık ol.",
+      "İç sesini dinle; seni doğru yola çağırıyor.",
+      "Geçmiş hatalarından ders al ama onlara takılıp kalma.",
+      "Kaderin çağrısına cevap ver; yeniden doğuşun zamanı geldi.",
+      "Kendinle bir hesaplaşma yap – nerede olduğunu ve nereye gitmek istediğini netleştir.",
+      "Geçmişten ders al ama orada yaşama. Geleceğin senin elinde."
     ],
     loveContext: [
-      "Bir ilişkiyi veya aşk hayatınızı değerlendirme zamanı.",
-      "Affetme ve yenilenme fırsatı önünüzde.",
-      "Kaderin size getireceği kişiye hazır olun.",
-      "Aşkın son mahkemesinde kalplerınız yargılanıyor; dürüstlük kurtaracak.",
-      "İlişkinizi dürüstçe değerlendirin – ne işe yarıyor, ne yaramıyor?",
-      "Affetmek hem sizi hem ilişkinizi özgürleştirir."
+      "Bir ilişkiyi ya da aşk hayatını gözden geçirme zamanı.",
+      "Affetme ve yenilenme fırsatı önünde.",
+      "Hayatına girebilecek kişiye hazır ol.",
+      "Aşkın son mahkemesinde kalpler tartılıyor; dürüstlük kurtaracak.",
+      "İlişkini dürüstçe değerlendir – ne işliyor, ne işlemiyor?",
+      "Affetmek hem seni hem ilişkini özgürleştirir."
     ],
     careerContext: [
-      "Kariyer seçimlerinizi gözden geçirin.",
-      "Daha anlamlı bir iş için içsel bir çağrı hissedebilirsiniz.",
-      "Performans değerlendirmesi veya önemli bir karar yaklaşıyor.",
-      "Kariyer mahkemesinde geçmişiniz değerlendiriliyor; geleceğe hazır olun.",
-      "Kariyerinizi değerlendirme zamanı – gerçekten istediğiniz bu mu?",
-      "İçsel çağrınızı dinleyin. Gerçekten tutkulu olduğunuz işi bulmak mümkün."
+      "Kariyer seçimlerini gözden geçir.",
+      "Daha anlamlı bir iş için içten gelen bir çağrı hissedebilirsin.",
+      "Bir performans değerlendirmesi ya da önemli bir karar yaklaşıyor.",
+      "Kariyer mahkemesinde geçmişin değerlendiriliyor; geleceğe hazır ol.",
+      "Kariyerini değerlendirme zamanı – gerçekten istediğin bu mu?",
+      "İçsel çağrını dinle. Gerçekten tutkuyla bağlı olduğun işi bulmak mümkün."
     ],
     spiritualContext: [
       "Ruhsal uyanış ve aydınlanma kapıda.",
-      "Hayat amacınızı keşfetme yolculuğu yoğunlaşıyor.",
-      "Karmik değerlendirme ve arınma dönemi.",
-      "Ruhun son çağrısı sizi uyandırıyor; karmik dönüşüm kapıda.",
-      "Hayat amacınızı sorgulamak ruhsal olgunluğun işaretidir.",
-      "Ruhsal uyanış sürecinde kendinize sabırlı olun. Bu derin bir yolculuk."
+      "Hayat amacını keşfetme yolculuğun yoğunlaşıyor.",
+      "Karmik hesaplaşma ve arınma dönemi.",
+      "Ruhun son çağrısı seni uyandırıyor; karmik dönüşüm kapıda.",
+      "Hayat amacını sorgulamak ruhsal olgunluğun işaretidir.",
+      "Ruhsal uyanış sürecinde kendine karşı sabırlı ol. Bu derin bir yolculuk."
     ]
   },
   21: {
     name: "Dünya",
     keywords: ["tamamlanma", "bütünlük", "başarı", "döngü"],
     upright: [
-      "Büyük bir döngü tamamlanıyor. Başarınızı kutlayın!",
-      "Bütünlük ve tatmin hissediyorsunuz. Hedeflerinize ulaştınız.",
-      "Dünya size açık. Yeni maceralar sizi bekliyor.",
-      "Kozmik dans tamamlanıyor; evrenle bir bütünsünüz.",
-      "Büyük bir başarıyı kutlama zamanı – bunu hak ettiniz!",
-      "Ne kadar yol kat ettiğinizi görün. Kendinizle gurur duymalısınız."
+      "Büyük bir döngü tamamlanıyor. Başarını kutla!",
+      "Bütünlük ve doyum hissediyorsun. Hedeflerine ulaştın.",
+      "Dünya sana açık. Yeni maceralar seni bekliyor.",
+      "Kozmik dans tamamlanıyor; evrenle bir bütünsün.",
+      "Büyük bir başarıyı kutlama zamanı – bunu hak ettin!",
+      "Ne kadar yol kat ettiğine bir bak. Kendinle gurur duyabilirsin."
     ],
     reversed: [
-      "Tamamlanmamış işler dikkat gerektiriyor.",
-      "Son adımı atmakta tereddüt ediyorsunuz.",
-      "Kapanmamış bir döngü size yük oluyor.",
-      "Döngü henüz tamamlanmadı; son dersi öğrenmek gerekiyor.",
-      "Bitmemiş işler sizi tutuyor. Onları tamamlamak özgürleştirecek.",
-      "Son adımı atmak en zor kısımdır. Ama bu kadar yakınken bırakmayın."
+      "Tamamlanmamış işler ilgi bekliyor.",
+      "Son adımı atmakta tereddüt ediyorsun.",
+      "Kapanmamış bir döngü sana yük oluyor.",
+      "Döngü henüz tamamlanmadı; öğrenilecek son bir ders var.",
+      "Bitmemiş işler seni geride tutuyor. Onları tamamlamak seni özgürleştirir.",
+      "Son adımı atmak en zor kısımdır. Ama bu kadar yaklaşmışken pes etme."
     ],
     advice: [
-      "Başardıklarınızı takdir edin ve kutlayın.",
-      "Eksik kalan işleri tamamlayın.",
-      "Yeni bir döngüye hazır olun, dünya ayaklarınızın altında.",
-      "Döngüyü tamamlayın ve yeni spirale adım atın; evrim devam ediyor.",
-      "Başarılarınızı kutlamayı unutmayın – bu motivasyonunuzu artırır.",
-      "Bugüne kadar başardıklarınızı takdir edin. Sonra geleceğe heyecanla bakın."
+      "Başardıklarının kıymetini bil ve onları kutla.",
+      "Yarım kalan işleri tamamla.",
+      "Yeni bir döngüye hazır ol; dünya ayaklarının altında.",
+      "Döngüyü tamamla ve yeni sarmala adım at; evrim sürüyor.",
+      "Başarılarını kutlamayı unutma – bu motivasyonunu artırır.",
+      "Bugüne kadar başardıklarının kıymetini bil. Sonra geleceğe heyecanla bak."
     ],
     loveContext: [
-      "İlişkinizde bütünlük ve uyum hissediyorsunuz.",
-      "Aşk yolculuğunuzda önemli bir dönüm noktasına ulaştınız.",
-      "Evlilik veya uzun vadeli bağlılık gündemde olabilir.",
-      "Aşkın kozmik dansında mükemmel uyum yakalandı; kutlayın.",
-      "İlişkiniz güzel bir noktaya geldi. Bu anın tadını çıkarın.",
-      "İlişkinizde derin bir tatmin hissediyorsanız, bu birlikte çaba göstermenizin sonucu."
+      "İlişkinde bütünlük ve uyum hissediyorsun.",
+      "Aşk yolculuğunda önemli bir dönüm noktasına ulaştın.",
+      "Evlilik ya da uzun vadeli bir bağlılık gündemde olabilir.",
+      "Aşkın kozmik dansında kusursuz bir uyum yakalandı; kutla.",
+      "İlişkin güzel bir noktaya geldi. Bu anın tadını çıkar.",
+      "İlişkinde derin bir doyum hissediyorsan, bu birlikte gösterdiğiniz çabanın sonucu."
     ],
     careerContext: [
-      "Kariyer hedeflerinize ulaştınız. Bunu kutlayın!",
-      "Uluslararası fırsatlar veya genişleme olasılığı.",
-      "Başarınız tanınıyor, yeni kapılar açılıyor.",
-      "Kariyer gökyüzünde tüm yıldızlar hizalanmış; zafer sizin.",
-      "Uluslararası iş veya seyahat fırsatları gündemde olabilir.",
-      "Kariyer yolculuğunuzda harika bir noktadasınız. Bu başarıyı sahiplenin."
+      "Kariyer hedeflerine ulaştın. Bunu kutla!",
+      "Uluslararası fırsatlar ya da büyüme ihtimali.",
+      "Başarın görülüyor, yeni kapılar açılıyor.",
+      "Kariyer gökyüzünde bütün yıldızlar hizalanmış; zafer senin.",
+      "Yurt dışıyla ilgili iş ya da seyahat fırsatları gündemde olabilir.",
+      "Kariyer yolculuğunda harika bir noktadasın. Bu başarıyı sahiplen."
     ],
     spiritualContext: [
-      "Ruhsal yolculuğunuzda önemli bir aşamayı tamamladınız.",
-      "Evrenle bütünlük ve birlik hissediyorsunuz.",
-      "Kazandığınız bilgeliği paylaşmanın zamanı.",
-      "Ruhsal döngü tamamlanıyor; kozmik bütünlüğe ulaşıyorsunuz.",
-      "Ruhsal bilgeliğinizi başkalarıyla paylaşma zamanı geldi.",
-      "Ruhsal yolculuğunuzda ne kadar büyüdüğünüzü görün. Kendinizle gurur duyun."
+      "Ruhsal yolculuğunda önemli bir aşamayı tamamladın.",
+      "Evrenle bütünlük ve birlik hissediyorsun.",
+      "Edindiğin bilgeliği paylaşma zamanı.",
+      "Ruhsal döngü tamamlanıyor; kozmik bütünlüğe ulaşıyorsun.",
+      "Ruhsal bilgeliğini başkalarıyla paylaşma zamanı geldi.",
+      "Ruhsal yolculuğunda ne kadar büyüdüğünü gör. Kendinle gurur duy."
     ]
   },
   // Minor Arcana - Wands (Asalar)
@@ -1151,728 +1151,728 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     name: "Asaların Ası",
     keywords: ["ilham", "yeni başlangıç", "potansiyel", "yaratıcılık"],
     upright: [
-      "Yeni bir fikir veya proje için mükemmel bir başlangıç zamanı.",
-      "Yaratıcı enerji doruklarda. Bu ilhamı yakalayın!",
-      "Potansiyeliniz çiçek açmaya hazır. Harekete geçin.",
-      "Ateşin ilk kıvılcımı ellerinizde yanıyor; evrensel yaratım gücü sizden akmaya hazır.",
-      "İçinizde bir proje fikri kıpırdanıyorsa, şimdi başlatmanın tam zamanı.",
-      "Bu enerji sizin için özel. İlhamınızı takip edin, çünkü o sizi doğru yere götürecek."
+      "Yeni bir fikir ya da proje için harika bir başlangıç zamanı.",
+      "Yaratıcı enerjin dorukta. Bu ilhamı yakala!",
+      "Potansiyelin çiçek açmaya hazır. Harekete geç.",
+      "Ateşin ilk kıvılcımı avuçlarında yanıyor; evrenin yaratıcı gücü senden akmaya hazır.",
+      "İçinde bir proje fikri kıpırdanıyorsa, başlamak için tam zamanı.",
+      "Bu enerji sana özel. İlhamının peşinden git; seni doğru yere götürecek."
     ],
     reversed: [
-      "Yaratıcı engeller veya erteleme söz konusu.",
-      "İlham eksikliği veya yanlış yönlendirilmiş enerji.",
-      "Fikirleri eyleme dönüştürmekte zorlanıyorsunuz.",
-      "Kutsal ateş sönmek üzere; kıvılcımı yeniden alevlendirmek sizin elinizde.",
-      "Bir sürü fikriniz var ama hiçbirini hayata geçiremiyorsanız, önce birini seçin.",
-      "Yaratıcı tıkanıklık sizi hayal kırıklığına uğratabilir. Kendinize zaman tanıyın, ilham geri gelecek."
+      "Yaratıcı tıkanıklık ya da erteleme söz konusu.",
+      "İlham eksikliği ya da yanlış yöne akan enerji.",
+      "Fikirlerini eyleme dökmekte zorlanıyorsun.",
+      "Kutsal ateş sönmek üzere; kıvılcımı yeniden alevlendirmek senin elinde.",
+      "Bir sürü fikrin var ama hiçbirini hayata geçiremiyorsan, önce birini seç.",
+      "Yaratıcı tıkanıklık seni hayal kırıklığına uğratabilir. Kendine zaman tanı, ilham geri gelecek."
     ],
     advice: [
-      "İlham geldiğinde hemen harekete geçin.",
-      "Yaratıcı enerjinizi somut projelere yönlendirin.",
-      "Tutkularınızı takip edin, onlar sizi doğru yere götürecek.",
+      "İlham geldiğinde hemen harekete geç.",
+      "Yaratıcı enerjini somut projelere yönlendir.",
+      "Tutkularının peşinden git; seni doğru yere götürecekler.",
       "Ateş elementi fısıldar: Yaratmak için beklemek değil, cesaretle başlamak gerekir.",
-      "Mükemmeliyetçiliği bırakın ve ilk adımı atın. Geri kalanı akışla gelir.",
-      "İçinizdeki yaratıcı çocuğa kulak verin. O ne istediğini biliyor."
+      "Mükemmeliyetçiliği bırak ve ilk adımı at. Gerisi akışında gelir.",
+      "İçindeki yaratıcı çocuğa kulak ver. O ne istediğini biliyor."
     ],
     loveContext: [
       "Aşkta yeni ve heyecan verici bir başlangıç.",
-      "Tutku ve çekicilik artıyor.",
-      "İlişkinize yeni enerji katın.",
-      "Aşkın kutsal alevi yeniden tutuşuyor; ruhlar arası bağ derinleşiyor.",
-      "Yeni biriyle tanışma veya ilişkinize taze bir heyecan katma fırsatı.",
-      "Kalbinizdeki sıcaklığı paylaşmaktan çekinmeyin. Sevgi verildiğinde büyür."
+      "Tutku ve çekim artıyor.",
+      "İlişkine yeni bir enerji kat.",
+      "Aşkın kutsal alevi yeniden tutuşuyor; ruhlar arasındaki bağ derinleşiyor.",
+      "Yeni biriyle tanışma ya da ilişkine taze bir heyecan katma fırsatı.",
+      "Kalbindeki sıcaklığı paylaşmaktan çekinme. Sevgi verildikçe büyür."
     ],
     careerContext: [
-      "Yeni bir iş fırsatı veya proje başlatma zamanı.",
-      "Girişimci ruhunuz uyanıyor.",
-      "Yaratıcı fikirleriniz kariyer başarısı getirebilir.",
-      "Kaderin ateşi meslek yolunuzu aydınlatıyor; yeni bir girişimin zamanı geldi.",
-      "Start-up, freelance veya yeni bir departman – harekete geçmenin tam zamanı.",
-      "Kariyerinizle ilgili o fikri artık ertelemeyin. İçgüdüleriniz sizi doğru yönlendiriyor."
+      "Yeni bir iş fırsatı ya da proje başlatma zamanı.",
+      "Girişimci ruhun uyanıyor.",
+      "Yaratıcı fikirlerin kariyerinde başarı getirebilir.",
+      "Kaderin ateşi meslek yolunu aydınlatıyor; yeni bir girişimin zamanı geldi.",
+      "Kendi işini kurmak, serbest çalışmak ya da yeni bir ekibe geçmek: harekete geçmenin tam zamanı.",
+      "Kariyerinle ilgili o fikri artık erteleme. İçgüdülerin seni doğru yönlendiriyor."
     ],
     spiritualContext: [
-      "Ruhsal yolculuğunuzda yeni bir sayfa açılıyor.",
-      "İlahi ilham size ulaşıyor.",
-      "Yaratıcı ifade ruhsal gelişiminizi destekleyecek.",
-      "Kozmik ateşin kıvılcımı ruhunuzu uyandırıyor; yeni bir uyanış başlıyor.",
-      "Meditasyon, sanat veya doğa yürüyüşü – ruhsal pratiğinize yeni bir boyut ekleyin.",
-      "İçinizdeki yaratıcı güç, ruhsal büyümenizin anahtarı. Ona güvenin."
+      "Ruhsal yolculuğunda yeni bir sayfa açılıyor.",
+      "İlahi ilham sana ulaşıyor.",
+      "Yaratıcı ifade ruhsal gelişimini destekleyecek.",
+      "Kozmik ateşin kıvılcımı ruhunu uyandırıyor; yeni bir uyanış başlıyor.",
+      "Meditasyon, sanat ya da doğa yürüyüşü: ruhsal pratiğine yeni bir boyut ekle.",
+      "İçindeki yaratıcı güç, ruhsal büyümenin anahtarı. Ona güven."
     ]
   },
   23: {
     name: "Asaların İkisi",
     keywords: ["planlama", "karar", "keşif", "ilerleme"],
     upright: [
-      "Büyük planlarınızı hayata geçirme zamanı.",
-      "Dünya sizin için keşfedilmeyi bekliyor.",
-      "İlerleme için cesur kararlar alın.",
-      "İki yol ayrımında duran gezgin, kaderin pusulasını kalbinde taşır.",
-      "Bir sonraki adımınızı planlamak için harika bir zaman. Araştırın, karşılaştırın, karar verin.",
-      "Kararsızlık sizi yoruyor olabilir. Ama içinizde cevap zaten var, ona güvenin."
+      "Büyük planlarını hayata geçirme zamanı.",
+      "Dünya, keşfetmen için seni bekliyor.",
+      "İlerlemek için cesur kararlar al.",
+      "Yol ayrımında duran gezgin, kaderin pusulasını kalbinde taşır.",
+      "Bir sonraki adımını planlamak için harika bir zaman. Araştır, karşılaştır, karar ver.",
+      "Kararsızlık seni yoruyor olabilir. Ama cevap zaten içinde; ona güven."
     ],
     reversed: [
-      "Planlamada sorunlar veya kararsızlık.",
-      "Konfor alanınızdan çıkmaktan korkuyorsunuz.",
-      "Detaylara dikkat etmezseniz hayal kırıklığı yaşayabilirsiniz.",
+      "Planlamada sorunlar ya da kararsızlık.",
+      "Konfor alanından çıkmaktan korkuyorsun.",
+      "Ayrıntılara dikkat etmezsen hayal kırıklığı yaşayabilirsin.",
       "Karar vermekten kaçmak, kaderin iplerini başkalarına bırakmaktır.",
-      "Fazla analiz felç yaratabilir. Bazen %80 hazır olmak yeterlidir.",
-      "Kararsızlığınız sizi strese sokuyorsa, güvendiğiniz birinden fikir alın."
+      "Fazla analiz insanı kilitleyebilir. Bazen yüzde 80 hazır olmak yeterlidir.",
+      "Kararsızlık seni strese sokuyorsa, güvendiğin birinin fikrini al."
     ],
     advice: [
-      "Hedeflerinizi netleştirin ve bir plan yapın.",
-      "Yeni ufuklara açılmaktan korkmayın.",
-      "Beklenmedik olana hazırlıklı olun ama ilerlemeyi durdurmayın.",
-      "Kadim seyyahların bilgeliğiyle yolunuzu seçin; harita değil, yıldızlar rehberiniz olsun.",
-      "Bir artı-eksi listesi yapın ve en çok heyecanlandıran seçeneği tercih edin.",
-      "Hangi yolu seçerseniz seçin, doğru olan o olacaktır. Kendinize güvenin."
+      "Hedeflerini netleştir ve bir plan yap.",
+      "Yeni ufuklara açılmaktan korkma.",
+      "Beklenmedik olana hazırlıklı ol ama ilerlemeyi bırakma.",
+      "Kadim gezginlerin bilgeliğiyle yolunu seç; rehberin harita değil, yıldızlar olsun.",
+      "Bir artı-eksi listesi yap ve seni en çok heyecanlandıran seçeneği seç.",
+      "Hangi yolu seçersen seç, kendi yolunu yürüdüğün sürece doğru yerdesin. Kendine güven."
     ],
     loveContext: [
-      "İlişkinizde yeni deneyimler ve keşifler.",
-      "Birlikte geleceği planlama zamanı.",
-      "Belki fiziksel bir yolculuk romantizmi artıracak.",
-      "İki ruhun yol haritası buluşma noktasına yaklaşıyor; evrensel çekim güçleniyor.",
-      "Partnerinizle birlikte bir tatil veya ortak proje planlayın.",
-      "İlişkinizin nereye gittiğini düşünmek sizi kaygılandırıyorsa, birlikte konuşun."
+      "İlişkinde yeni deneyimler ve keşifler.",
+      "Geleceği birlikte planlama zamanı.",
+      "Belki birlikte çıkılacak bir yolculuk romantizmi artırır.",
+      "İki ruhun yol haritası bir buluşma noktasına yaklaşıyor; aradaki çekim güçleniyor.",
+      "Partnerinle birlikte bir tatil ya da ortak bir proje planla.",
+      "İlişkinin nereye gittiğini düşünmek seni kaygılandırıyorsa, bunu birlikte konuşun."
     ],
     careerContext: [
-      "İş genişlemesi veya yeni pazarlara açılma.",
-      "Stratejik planlama başarı getirecek.",
-      "Liderlik rolü için hazırlıklı olun.",
-      "Kaderin ticaret yolları yeni pazarlara açılıyor; vizyonunuz pusulnız olsun.",
-      "İş planınızı güncelleyin ve yeni fırsatları değerlendirin.",
-      "Kariyerinizle ilgili büyük bir karar zamanı. Sezgilerinize de kulak verin."
+      "İşte büyüme ya da yeni pazarlara açılma.",
+      "Stratejik planlama başarı getirebilir.",
+      "Liderlik rolüne hazırlıklı ol.",
+      "Kaderin ticaret yolları yeni pazarlara açılıyor; pusulan vizyonun olsun.",
+      "İş planını güncelle ve yeni fırsatları değerlendir.",
+      "Kariyerinle ilgili büyük bir karar zamanı. Sezgilerine de kulak ver."
     ],
     spiritualContext: [
-      "Ruhsal keşif yolculuğuna çıkın.",
-      "Yeni ruhani pratikler veya öğretiler keşfetme zamanı.",
-      "Vizyonunuzu genişletin.",
-      "Ruhun haritası yeni topraklara uzanıyor; bilinmeyeni keşfetme cesaretini bulun.",
-      "Yeni bir meditasyon tekniği veya ruhsal kitap hayatınıza yeni bir perspektif katabilir.",
-      "İç dünyanızı keşfetmek dış dünyanızı da dönüştürecek."
+      "Ruhsal bir keşif yolculuğuna çık.",
+      "Yeni ruhsal pratikler ya da öğretiler keşfetme zamanı.",
+      "Bakış açını genişlet.",
+      "Ruhun haritası yeni topraklara uzanıyor; bilinmeyeni keşfetme cesaretini bul.",
+      "Yeni bir meditasyon tekniği ya da ruhsal bir kitap hayatına yeni bir bakış açısı katabilir.",
+      "İç dünyanı keşfetmek dış dünyanı da dönüştürür."
     ]
   },
   24: {
     name: "Asaların Üçü",
     keywords: ["genişleme", "vizyon", "liderlik", "fırsat"],
     upright: [
-      "Çabalarınız meyve veriyor. Ufuklarınız genişliyor.",
-      "Vizyonunuz gerçekleşmeye başlıyor.",
-      "Fırsatlar kapınızda. Onları değerlendirin.",
-      "Ufukta beliren gemiler altın yüklü; evrensel bolluk kapınıza geliyor.",
-      "Yatırımlarınız – maddi veya manevi – geri dönüş sağlamaya başlıyor.",
-      "Emeklerinizin karşılığını görmeye başlıyorsunuz. Bu sizi motive etsin."
+      "Çabaların meyve veriyor. Ufkun genişliyor.",
+      "Vizyonun gerçekleşmeye başlıyor.",
+      "Fırsatlar kapında. Onları değerlendir.",
+      "Ufukta beliren gemiler altın yüklü; evrenin bolluğu kapına geliyor.",
+      "Maddi ya da manevi yatırımların karşılığını vermeye başlıyor.",
+      "Emeklerinin karşılığını görmeye başlıyorsun. Bu seni motive etsin."
     ],
     reversed: [
-      "Gecikmeler veya engeller yaşanıyor.",
-      "Vizyonunuzu yeniden değerlendirin.",
-      "Hayal kırıklığından kaçınmak için beklentileri ayarlayın.",
-      "Ufuktaki gemiler gecikmiş olabilir ama yolda; kaderin zamanlamasına güvenin.",
-      "Planlarınız beklendiği gibi gitmiyorsa, stratejinizi gözden geçirin.",
-      "Hayal kırıklığı doğal ama geçici. Kendinize sabırlı olun."
+      "Gecikmeler ya da engeller yaşanıyor.",
+      "Vizyonunu yeniden değerlendir.",
+      "Hayal kırıklığı yaşamamak için beklentilerini gözden geçir.",
+      "Ufuktaki gemiler gecikmiş olabilir ama yolda; kaderin zamanlamasına güven.",
+      "Planların beklediğin gibi gitmiyorsa, stratejini gözden geçir.",
+      "Hayal kırıklığı doğal ama geçici. Kendine karşı sabırlı ol."
     ],
     advice: [
-      "Uzun vadeli düşünün ve sabırlı olun.",
-      "İşbirlikleri ve ortaklıklar başarıyı artıracak.",
-      "Fırsatları değerlendirmek için aktif olun.",
-      "Kadim tüccarların bilgeliğiyle hareket edin: uzun vadeli düşünün, kısa vadede harekete geçin.",
-      "Networking yapın, bağlantılar kurun. Doğru insanlarla tanışmak kapılar açar.",
-      "Sabrınız ve azminiz yakında ödüllendirilecek. Vazgeçmeyin."
+      "Uzun vadeli düşün ve sabırlı ol.",
+      "İş birlikleri ve ortaklıklar başarını artırabilir.",
+      "Fırsatları değerlendirmek için aktif ol.",
+      "Kadim tüccarların bilgeliğiyle hareket et: uzun vadeli düşün, kısa vadede harekete geç.",
+      "Çevreni genişlet, bağlantılar kur. Doğru insanlarla tanışmak kapılar açar.",
+      "Sabrın ve azmin karşılığını bulacak. Vazgeçme."
     ],
     loveContext: [
-      "İlişkiniz yeni ve olumlu yönlere doğru genişliyor.",
-      "Birlikte bir gelecek inşa etme vizyonu güçleniyor.",
-      "Uzun mesafeli ilişkiler veya seyahat gündemde olabilir.",
-      "Aşkın ufukları genişliyor; ruhsal eşinizle birlikte yeni dünyalar keşfedeceksiniz.",
-      "İlişkinizi bir sonraki seviyeye taşımak için birlikte planlar yapın.",
-      "Sevgi büyüdükçe ilişkiniz de büyüyor. Bu güzel sürece güvenin."
+      "İlişkin yeni ve olumlu yönlere doğru genişliyor.",
+      "Birlikte bir gelecek kurma vizyonu güçleniyor.",
+      "Uzak mesafe ilişkisi ya da seyahat gündemde olabilir.",
+      "Aşkın ufukları genişliyor; ruh eşinle birlikte yeni dünyalar keşfedebilirsin.",
+      "İlişkinizi bir sonraki aşamaya taşımak için birlikte planlar yapın.",
+      "Sevgi büyüdükçe ilişkin de büyüyor. Bu güzel sürece güven."
     ],
     careerContext: [
-      "Kariyer genişlemesi ve yeni fırsatlar.",
-      "Uluslararası iş veya seyahat olasılığı.",
-      "Liderlik yetenekleriniz ön plana çıkıyor.",
-      "Kaderin ticaret rüzgarları lehinize esiyor; küresel fırsatlar kapıda.",
-      "Yurt dışı bağlantıları, ihracat veya uzaktan çalışma fırsatları değerlendirin.",
-      "Kariyeriniz ivme kazanıyor. Bu fırsatları iyi değerlendirin."
+      "Kariyerde büyüme ve yeni fırsatlar.",
+      "Uluslararası bir iş ya da seyahat olasılığı.",
+      "Liderlik yeteneklerin ön plana çıkıyor.",
+      "Kaderin ticaret rüzgârları lehine esiyor; küresel fırsatlar kapıda.",
+      "Yurt dışı bağlantılarını, ihracatı ya da uzaktan çalışma fırsatlarını değerlendir.",
+      "Kariyerin ivme kazanıyor. Bu fırsatları iyi değerlendir."
     ],
     spiritualContext: [
-      "Ruhsal ufuklarınız genişliyor.",
-      "Yeni bir öğreti veya yol keşfediyorsunuz.",
-      "Vizyoner düşünce ruhsal büyümeyi destekliyor.",
+      "Ruhsal ufkun genişliyor.",
+      "Yeni bir öğreti ya da yol keşfediyorsun.",
+      "Vizyoner düşünce ruhsal büyümeni destekliyor.",
       "Ruhun ufukları sonsuzluğa açılıyor; kozmik bilinç genişliyor.",
-      "Farklı ruhsal geleneklerden ilham alın. Zenginlik çeşitlilikte gizlidir.",
-      "Ruhsal yolculuğunuz yeni bir aşamaya giriyor. Buna hazırsınız."
+      "Farklı ruhsal geleneklerden ilham al. Zenginlik çeşitlilikte gizlidir.",
+      "Ruhsal yolculuğun yeni bir aşamaya giriyor. Buna hazırsın."
     ]
   },
   25: {
     name: "Asaların Dörtlüsü",
     keywords: ["kutlama", "uyum", "ev", "topluluk"],
     upright: [
-      "Kutlama zamanı! Başarılarınızın tadını çıkarın.",
+      "Kutlama zamanı! Başarılarının tadını çıkar.",
       "Ev ve aile hayatında uyum ve mutluluk.",
-      "Topluluk desteği sizi güçlendiriyor.",
-      "Dört sütunun arasında dans eden ruhlar kutluyor; evrensel uyumun şenliğine katılın.",
-      "Bir dönüm noktasını geçtiniz – bunu fark edin ve kutlayın!",
-      "Çevrenizdekilerin sevgisi ve desteği sizi ayakta tutuyor. Bunun kıymetini bilin."
+      "Çevrenin desteği seni güçlendiriyor.",
+      "Dört direğin arasında dans eden ruhlar kutluyor; evrensel uyumun şenliğine katıl.",
+      "Bir dönüm noktasını geride bıraktın. Bunu fark et ve kutla!",
+      "Çevrendekilerin sevgisi ve desteği seni ayakta tutuyor. Bunun kıymetini bil."
     ],
     reversed: [
-      "Ev içi gerginlikler veya uyumsuzluk.",
-      "Topluluktan kopukluk hissedebilirsiniz.",
-      "Kutlama enerjisini kaçırıyorsunuz.",
-      "Şenliğin müziği kesilmiş olabilir ama dans bitmiş değil; yeniden bağlantı kurun.",
-      "Ev ortamında gerilim varsa, açık iletişimle çözüm arayın.",
-      "Kendinizi yalnız hissediyorsanız, sevdiklerinize ulaşın. Bağlantı iyileştirir."
+      "Ev içinde gerginlik ya da uyumsuzluk.",
+      "Çevrenden kopmuş hissedebilirsin.",
+      "Kutlanacak anları kaçırıyorsun.",
+      "Şenliğin müziği kesilmiş olabilir ama dans bitmedi; yeniden bağ kur.",
+      "Evde gerilim varsa, açık iletişimle çözüm ara.",
+      "Kendini yalnız hissediyorsan, sevdiklerine ulaş. Bağ kurmak iyileştirir."
     ],
     advice: [
-      "Sevdiklerinizle kaliteli vakit geçirin.",
-      "Başarılarınızı paylaşın ve kutlayın.",
-      "Evinizi ve yaşam alanınızı güzelleştirin.",
-      "Kadim şenliklerin bilgeliğiyle kutlayın: paylaşılan sevinç iki katına çıkar.",
-      "Küçük başarıları bile kutlamak motivasyonu artırır. Kendinizi ödüllendirin.",
-      "Sevdiklerinizle geçirdiğiniz an, en değerli yatırımınızdır."
+      "Sevdiklerinle kaliteli vakit geçir.",
+      "Başarılarını paylaş ve kutla.",
+      "Evini ve yaşam alanını güzelleştir.",
+      "Kadim şenliklerin bilgeliğiyle kutla: Paylaşılan sevinç iki katına çıkar.",
+      "Küçük başarıları bile kutlamak motivasyonu artırır. Kendini ödüllendir.",
+      "Sevdiklerinle geçirdiğin anlar en değerli yatırımındır."
     ],
     loveContext: [
-      "İlişkinizde mutlu ve uyumlu bir dönem.",
-      "Evlilik, birlikte yaşama veya ev satın alma gündemde.",
-      "Aile onayı veya desteği önem kazanıyor.",
+      "İlişkinde mutlu ve uyumlu bir dönem.",
+      "Evlilik, birlikte yaşama ya da ev alma gündemde olabilir.",
+      "Ailenin onayı ya da desteği önem kazanıyor.",
       "Aşkın kutsal çatısı altında iki ruh dans ediyor; birlikteliğin bayramı yakın.",
-      "Partnerinizle özel bir akşam yemeği veya sürpriz planlayın.",
-      "İlişkinizdeki uyum sizi güçlendiriyor. Bu mutluluğu birlikte yaşayın."
+      "Partnerine özel bir akşam yemeği ya da sürpriz planla.",
+      "İlişkinizdeki uyum ikinizi de güçlendiriyor. Bu mutluluğu birlikte yaşayın."
     ],
     careerContext: [
-      "İş başarısını takımla kutlama zamanı.",
-      "Çalışma ortamında olumlu atmosfer.",
-      "Takım çalışması ve uyum başarı getiriyor.",
-      "İş kalesinin surları sağlam; takım ruhu zaferlerin temelidir.",
-      "Takım yemeği veya kutlama etkinliği moral artırır.",
-      "Çalışma arkadaşlarınızla ilişkileriniz kariyerinizin en büyük sermayesi."
+      "İşteki başarıyı ekiple kutlama zamanı.",
+      "Çalışma ortamında olumlu bir hava.",
+      "Ekip çalışması ve uyum başarı getiriyor.",
+      "İş kalesinin surları sağlam; ekip ruhu zaferlerin temelidir.",
+      "Bir ekip yemeği ya da küçük bir kutlama morali yükseltir.",
+      "İş arkadaşlarınla ilişkilerin kariyerinin en büyük sermayesi."
     ],
     spiritualContext: [
-      "Ruhsal topluluğunuzla bağınız güçleniyor.",
-      "Minnettarlık pratiği ruhunuzu besleyecek.",
+      "Ruhsal topluluğunla bağın güçleniyor.",
+      "Şükran pratiği ruhunu besleyecek.",
       "Ev ve aile, ruhsal huzurun temeli olabilir.",
-      "Kutsal mekanın uyumu ruhunuzu sarıyor; topluluğun gücü sizi yükseltiyor.",
-      "Bir şükür günlüğü tutmak iç huzurunuzu artıracaktır.",
-      "Ruhsal yolculuğunuzda yalnız değilsiniz. Topluluğunuzun desteğini hissedin."
+      "Kutsal mekânın uyumu ruhunu sarıyor; topluluğun gücü seni yükseltiyor.",
+      "Bir şükran günlüğü tutmak iç huzurunu artırabilir.",
+      "Ruhsal yolculuğunda yalnız değilsin. Çevrendekilerin desteğini hisset."
     ]
   },
   26: {
     name: "Asaların Beşlisi",
     keywords: ["çatışma", "rekabet", "tartışma", "gerilim"],
     upright: [
-      "Çatışma veya rekabet durumu mevcut. Diplomatik olun.",
-      "Farklı fikirler çarpışıyor. Ortak zemin bulmaya çalışın.",
+      "Bir çatışma ya da rekabet söz konusu. Diplomatik ol.",
+      "Farklı fikirler çarpışıyor. Ortak bir zemin bulmaya çalış.",
       "Gerilim yaratıcı çözümlere kapı açabilir.",
       "Beş ateşin çarpışması kaos gibi görünür ama içinden yeni bir düzen doğar.",
-      "Tartışmalar stresli olabilir ama bazen gerçek ilerleme bunlardan çıkar.",
-      "Çatışma sizi yoruyor olabilir. Kendinize bir mola verin ve sonra çözüm arayın."
+      "Tartışmalar yorucu olabilir ama bazen gerçek ilerleme tam da onlardan çıkar.",
+      "Çatışma seni yoruyor olabilir. Kendine bir mola ver, sonra çözüm ara."
     ],
     reversed: [
-      "Çatışmadan kaçınma veya bastırma.",
-      "İç çatışmalar dışarıya yansıyor.",
-      "Gerginlik çözüme kavuşuyor veya artıyor.",
-      "Bastırılmış ateş yeraltında kaynamaya devam eder; görmezden gelmek çözüm değildir.",
+      "Çatışmadan kaçma ya da onu bastırma.",
+      "İçindeki çatışmalar dışarıya yansıyor.",
+      "Gerginlik ya çözülüyor ya da tırmanıyor.",
+      "Bastırılmış ateş yerin altında kaynamaya devam eder; görmezden gelmek çözüm değildir.",
       "Çatışmadan kaçmak kısa vadede rahatlatır ama sorunları büyütür.",
-      "İçinizdeki gerginliği bastırmak yerine, güvenli bir ortamda ifade edin."
+      "İçindeki gerginliği bastırmak yerine güvenli bir ortamda dile getir."
     ],
     advice: [
-      "Çatışmadan kaçmak yerine yapıcı bir şekilde çözün.",
-      "Rekabeti kişisel bir saldırı olarak algılamayın.",
-      "Farklı bakış açılarından öğrenin.",
+      "Çatışmadan kaçmak yerine onu yapıcı bir şekilde çöz.",
+      "Rekabeti kişisel bir saldırı olarak algılama.",
+      "Farklı bakış açılarından öğren.",
       "Kadim savaşçıların bilgeliği: Gerçek zafer barış masasında kazanılır.",
-      "Tartışmalarda 'kazanmak' yerine 'anlamak' hedefini koyun.",
-      "Herkesin bakış açısını dinleyin. Empati en güçlü silahınızdır."
+      "Tartışmalarda 'kazanmayı' değil 'anlamayı' hedefle.",
+      "Herkesin bakış açısını dinle. Empati en güçlü silahındır."
     ],
     loveContext: [
-      "İlişkinizde tartışmalar veya uyumsuzluk.",
-      "Ego savaşlarından kaçının.",
+      "İlişkinde tartışmalar ya da uyumsuzluk.",
+      "Ego savaşlarından uzak dur.",
       "Sağlıklı iletişim çatışmayı çözebilir.",
       "Aşkın arenasında ego savaşları ruhları yaralar; silahları bırakıp kucaklaşın.",
-      "İlişkinizde tekrar eden tartışmalar varsa, bir çift terapisi düşünebilirsiniz.",
+      "İlişkinizde aynı tartışmalar tekrar edip duruyorsa, çift terapisini düşünebilirsiniz.",
       "Tartışmalar ilişkinin sonu değil, büyüme fırsatıdır. Birbirinizi dinleyin."
     ],
     careerContext: [
-      "İş yerinde rekabet veya çatışma.",
-      "Takım içi uyumsuzluk sorunu.",
-      "Yapıcı rekabet motivasyon artırabilir.",
-      "İş meydanında kılıçlar çekilmiş; stratejik düşünün, duygusal tepki vermeyin.",
-      "Ofis politikasından uzak durun ve işinize odaklanın.",
-      "İş yerindeki gerilim sizi yıpratıyorsa, bir mentor veya koçtan destek alın."
+      "İş yerinde rekabet ya da çatışma.",
+      "Ekip içinde uyumsuzluk sorunu.",
+      "Sağlıklı rekabet motivasyonu artırabilir.",
+      "İş meydanında kılıçlar çekilmiş; stratejik düşün, duygusal tepki verme.",
+      "Ofis politikalarından uzak dur ve işine odaklan.",
+      "İş yerindeki gerilim seni yıpratıyorsa, bir mentordan ya da koçtan destek al."
     ],
     spiritualContext: [
-      "İç çatışmalarla yüzleşme zamanı.",
-      "Farklı inançlar veya yollar arasında gerilim.",
+      "İç çatışmalarınla yüzleşme zamanı.",
+      "Farklı inançlar ya da yollar arasında gerilim.",
       "Çatışma, ruhsal büyümenin bir parçası olabilir.",
       "Ruhun iç savaşı dönüşümün ateşinde erir; karanlıkla yüzleşmek aydınlanmanın başlangıcıdır.",
-      "İç çatışmalarınızı yargılamak yerine gözlemleyin. Farkındalık ilk adımdır.",
-      "Ruhsal yolculukta zorluklar sizi güçlendirir. Bu süreçte kendinize nazik olun."
+      "İç çatışmalarını yargılamak yerine gözlemle. Farkındalık ilk adımdır.",
+      "Ruhsal yolculukta zorluklar seni güçlendirir. Bu süreçte kendine nazik ol."
     ]
   },
   27: {
     name: "Asaların Altısı",
-    keywords: ["zafer", "başarı", "tanınma", "ilerleme"],
+    keywords: ["zafer", "başarı", "takdir", "ilerleme"],
     upright: [
-      "Zafer ve başarı! Çabalarınız ödüllendirilecek.",
-      "Tanınma ve takdir geliyor.",
-      "Liderlik konumunda parıldıyorsunuz.",
-      "Altı meşalenin aydınlattığı zafer yolunda yürüyorsunuz; kalabalıklar sizi alkışlıyor.",
-      "Sıkı çalışmanızın karşılığını almaya başlıyorsunuz. Tebrikler!",
-      "Başarınız hak edilmiş. Bunu kutlayın ve kendinizle gurur duyun."
+      "Zafer ve başarı! Çabaların karşılık bulabilir.",
+      "Tanınma ve takdir yolda.",
+      "Liderlik konumunda parlıyorsun.",
+      "Altı meşalenin aydınlattığı zafer yolunda yürüyorsun; kalabalıklar seni alkışlıyor.",
+      "Sıkı çalışmanın karşılığını almaya başlıyorsun. Tebrikler!",
+      "Bu başarıyı hak ettin. Kutla ve kendinle gurur duy."
     ],
     reversed: [
-      "Başarı gecikiyor veya tanınmıyor.",
-      "Ego sorunları veya kibir tehlikesi.",
-      "Zafer kutlamanızı erteleyin, iş bitmedi.",
-      "Zafer tacı düşmüş olabilir ama taht hâlâ sizin; sabırla yeniden yükselin.",
-      "Tanınma beklentiniz karşılanmadıysa, motivasyonunuzu dışarıdan değil içeriden alın.",
-      "Başarının gecikmesi başarısızlık değildir. Kendinize inanmaya devam edin."
+      "Başarı gecikiyor ya da görülmüyor.",
+      "Ego sorunları ya da kibir tehlikesi.",
+      "Zafer kutlamasını ertele, iş henüz bitmedi.",
+      "Zafer tacı düşmüş olabilir ama taht hâlâ senin; sabırla yeniden yüksel.",
+      "Beklediğin takdiri göremediysen, motivasyonunu dışarıdan değil içeriden al.",
+      "Başarının gecikmesi başarısızlık değildir. Kendine inanmaya devam et."
     ],
     advice: [
-      "Başarınızı alçakgönüllülükle kabul edin.",
-      "Sizi destekleyenleri unutmayın.",
-      "Bu zaferi daha büyük hedefler için bir basamak olarak kullanın.",
+      "Başarını alçakgönüllülükle kabul et.",
+      "Seni destekleyenleri unutma.",
+      "Bu zaferi daha büyük hedefler için bir basamak olarak kullan.",
       "Kadim kahramanların bilgeliği: Gerçek zafer alçakgönüllülükle taçlanır.",
-      "Başarılarınızı sosyal medyada paylaşmak yerine, kendinize sessiz bir teşekkür edin.",
-      "Başarı yolculuğunda size destek olanlara teşekkür etmeyi unutmayın."
+      "Başarılarını sosyal medyada paylaşmak yerine kendine sessizce teşekkür et.",
+      "Bu yolda sana destek olanlara teşekkür etmeyi unutma."
     ],
     loveContext: [
-      "İlişkinizde güzel bir başarı veya dönüm noktası.",
-      "Çiftin birlikte başarısı kutlanıyor.",
-      "Sevgi ve destek sizi zafere taşıyor.",
+      "İlişkinde güzel bir başarı ya da dönüm noktası.",
+      "Çift olarak birlikte elde ettiğiniz başarı kutlanıyor.",
+      "Sevgi ve destek seni zafere taşıyor.",
       "Aşkın zafer bayrakları dalgalanıyor; birlikte kazanılan zafer en tatlısıdır.",
-      "Partnerinizle birlikte bir başarıyı kutlayın – birlikte daha güçlüsünüz.",
+      "Partnerinle birlikte bir başarıyı kutla; birlikte daha güçlüsünüz.",
       "İlişkinizdeki uyum ve destek en büyük zaferiniz. Bunun kıymetini bilin."
     ],
     careerContext: [
-      "Kariyer başarısı ve tanınma.",
-      "Terfi veya ödül alabilirsiniz.",
-      "Liderlik becerileriniz takdir ediliyor.",
-      "Kariyer arenasında taç giyme zamanı; başarınız herkes tarafından görülüyor.",
-      "Terfi, zam veya ödül kapıda olabilir. Hazır olun.",
-      "Profesyonel başarılarınız hak ettiğiniz takdiri getiriyor. Gururlanın."
+      "Kariyerde başarı ve tanınma.",
+      "Terfi ya da ödül alabilirsin.",
+      "Liderlik becerilerin takdir görüyor.",
+      "Kariyer arenasında taç giyme zamanı; başarın herkesin gözü önünde.",
+      "Terfi, zam ya da ödül kapıda olabilir. Hazır ol.",
+      "Mesleki başarıların hak ettiğin takdiri getiriyor. Bununla gurur duy."
     ],
     spiritualContext: [
-      "Ruhsal yolculuğunuzda önemli bir zafer.",
-      "İç savaşlarınızı kazanıyorsunuz.",
-      "Ruhsal ilerleme topluluk tarafından tanınıyor.",
-      "Ruhun zafer çığlığı evrende yankılanıyor; aydınlanma yolunda büyük bir adım attınız.",
-      "İç dünyanızdaki dönüşüm dış dünyanıza da yansımaya başlıyor.",
-      "Ruhsal büyümeniz ilham verici. Bu yolda devam edin."
+      "Ruhsal yolculuğunda önemli bir zafer.",
+      "İç savaşlarını kazanıyorsun.",
+      "Ruhsal ilerlemen çevrendekiler tarafından da fark ediliyor.",
+      "Ruhun zafer çığlığı evrende yankılanıyor; aydınlanma yolunda büyük bir adım attın.",
+      "İç dünyandaki dönüşüm dış dünyana da yansımaya başlıyor.",
+      "Ruhsal büyümen ilham verici. Bu yolda devam et."
     ]
   },
   28: {
     name: "Asaların Yedilisi",
     keywords: ["savunma", "azim", "mücadele", "direnç"],
     upright: [
-      "Pozisyonunuzu savunun. Değerleriniz için mücadele edin.",
-      "Zorluklar karşısında yılmayın.",
-      "Azim ve kararlılık sizi zafere taşıyacak.",
-      "Yedi sınavın ortasında dimdik duruyorsunuz; kaderin savaşçısı olarak seçildiniz.",
-      "Eleştiriler ve zorluklar sizi test ediyor. Pes etmeyin.",
-      "Bu zorlu dönem geçici. Dayanma gücünüz sizi taşıyacak."
+      "Duruşunu savun. Değerlerin için mücadele et.",
+      "Zorluklar karşısında yılma.",
+      "Azim ve kararlılık seni zafere taşıyabilir.",
+      "Yedi sınavın ortasında dimdik duruyorsun; kaderin savaşçısı olarak seçildin.",
+      "Eleştiriler ve zorluklar seni sınıyor. Pes etme.",
+      "Bu zorlu dönem geçici. Dayanma gücün seni taşıyacak."
     ],
     reversed: [
-      "Savunmada gevşeklik veya tükenme.",
-      "Her savaşa değmez. Geri çekilmeyi düşünün.",
+      "Savunmada gevşeme ya da tükenmişlik.",
+      "Her kavgaya girmeye değmez. Geri çekilmeyi düşün.",
       "Aşırı savunmacı bir tutum ilişkilere zarar verebilir.",
       "Savaşçının kalkanı ağırlaşmış; bazen geri çekilmek de bir stratejidir.",
-      "Her tartışmayı kazanmak zorunda değilsiniz. Enerjinizi akıllıca kullanın.",
-      "Tükenmiş hissediyorsanız, geri adım atmanın zayıflık olmadığını hatırlayın."
+      "Her tartışmayı kazanmak zorunda değilsin. Enerjini akıllıca kullan.",
+      "Tükenmiş hissediyorsan, geri adım atmanın zayıflık olmadığını hatırla."
     ],
     advice: [
-      "Savaşlarınızı akıllıca seçin.",
-      "İnandığınız şeyler için durun.",
-      "Yardım istemekten çekinmeyin.",
+      "Savaşlarını akıllıca seç.",
+      "İnandığın şeylerin arkasında dur.",
+      "Yardım istemekten çekinme.",
       "Kadim savaşçıların öğretisi: En büyük zafer, hangi savaşa gireceğini bilmektir.",
-      "Önceliklerinizi belirleyin: Her şey için savaşamazsınız.",
-      "Güçlü olmak her şeyi tek başınıza yapmak demek değil. Destek almak da güçtür."
+      "Önceliklerini belirle: Her şey için savaşamazsın.",
+      "Güçlü olmak her şeyi tek başına yapmak demek değil. Destek almak da bir güçtür."
     ],
     loveContext: [
-      "İlişkinizi korumak için mücadele etmeniz gerekebilir.",
-      "Dış baskılara karşı birlik olun.",
-      "Savunmacılık yerine açık iletişim tercih edin.",
-      "Aşkın kalesi saldırı altında ama birlikte savunduğunuzda yenilmezsiniz.",
-      "İlişkinize yönelik dış baskılar varsa, partnerinizle birlikte sınır koyun.",
-      "İlişkiniz uğruna mücadele ediyorsanız, bu sevginizin gücünü gösterir."
+      "İlişkini korumak için mücadele etmen gerekebilir.",
+      "Dış baskılara karşı birlikte durun.",
+      "Savunmaya geçmek yerine açık iletişimi seç.",
+      "Aşkın kalesi saldırı altında ama onu birlikte savunduğunuzda yenilmezsiniz.",
+      "İlişkinize dışarıdan baskı varsa, partnerinle birlikte sınır koyun.",
+      "İlişkin için mücadele ediyorsan, bu sevginin gücünü gösterir."
     ],
     careerContext: [
-      "İş pozisyonunuzu veya fikirlerinizi savunun.",
-      "Rekabet yoğun ama siz hazırsınız.",
-      "Eleştirilere karşı dirençli olun.",
-      "İş kalesinin surlarında nöbet tutuyorsunuz; stratejik savunma başarıyı getirir.",
-      "Fikirlerinize inanıyorsanız, onları savunmaktan çekinmeyin.",
-      "İş yerindeki zorluklar sizi güçlendiriyor. Bu deneyimden öğrenin."
+      "İşteki konumunu ya da fikirlerini savun.",
+      "Rekabet yoğun ama sen hazırsın.",
+      "Eleştirilere karşı dirençli ol.",
+      "İş kalesinin surlarında nöbet tutuyorsun; stratejik savunma başarı getirir.",
+      "Fikirlerine inanıyorsan, onları savunmaktan çekinme.",
+      "İş yerindeki zorluklar seni güçlendiriyor. Bu deneyimden ders çıkar."
     ],
     spiritualContext: [
-      "İnançlarınız test ediliyor.",
-      "Ruhsal yolunuzda engellerle karşılaşıyorsunuz.",
-      "İç gücünüz sizi koruyacak.",
-      "Ruhun sınavları en karanlık gecede gelir; şafak yakındır, dayanın.",
-      "Ruhsal yolunuzdaki engeller sizi daha güçlü yapıyor.",
-      "İnançlarınız sorgulandığında, kalbinizin sesini dinleyin."
+      "İnançların sınanıyor.",
+      "Ruhsal yolunda engellerle karşılaşıyorsun.",
+      "İç gücün seni koruyacak.",
+      "Ruhun sınavları en karanlık gecede gelir; şafak yakındır, dayan.",
+      "Ruhsal yolundaki engeller seni daha da güçlendiriyor.",
+      "İnançların sorgulandığında kalbinin sesini dinle."
     ]
   },
   29: {
     name: "Asaların Sekizlisi",
     keywords: ["hız", "ilerleme", "hareket", "haber"],
     upright: [
-      "İşler hızla ilerliyor. Akışa ayak uydurun.",
-      "Beklenmedik haberler veya gelişmeler.",
-      "Seyahat veya fiziksel hareket gündemde.",
+      "İşler hızla ilerliyor. Akışa ayak uydur.",
+      "Beklenmedik haberler ya da gelişmeler.",
+      "Seyahat ya da hareket gündemde.",
       "Sekiz ateş oku gökyüzünde süzülüyor; kaderin habercileri mesajlarını getiriyor.",
-      "Her şey bir anda hızlanabilir. Hazırlıklı olun ve fırsatları yakalayın.",
-      "Heyecan verici haberler yolda olabilir. Olumlu bir tutum size kapılar açar."
+      "Her şey bir anda hızlanabilir. Hazırlıklı ol ve fırsatları yakala.",
+      "Heyecan verici haberler yolda olabilir. Olumlu bir tutum sana kapılar açar."
     ],
     reversed: [
-      "Gecikmeler veya engellemeler.",
-      "Haber beklentisi hayal kırıklığı yaratabilir.",
-      "Acele kararlar vermeyin, yavaşlayın.",
-      "Oklar hedefini şaşırmış olabilir; sabırla yeniden nişan alın.",
-      "Beklediğiniz haber gecikiyorsa, panik yapmayın. Her şeyin bir zamanı var.",
-      "Acele etmek hatalara yol açabilir. Bir nefes alın ve düşünün."
+      "Gecikmeler ya da aksaklıklar.",
+      "Beklenen haber hayal kırıklığı yaratabilir.",
+      "Aceleyle karar verme, yavaşla.",
+      "Oklar hedefini şaşırmış olabilir; sabırla yeniden nişan al.",
+      "Beklediğin haber gecikiyorsa panik yapma. Her şeyin bir zamanı var.",
+      "Acele etmek hatalara yol açabilir. Derin bir nefes al ve düşün."
     ],
     advice: [
-      "Hızlı hareket edin ama dikkatli olun.",
-      "İletişime açık olun.",
-      "Fırsatları kaçırmamak için uyanık olun.",
-      "Rüzgarın hızıyla hareket edin ama pusulanızı asla bırakmayın.",
-      "Telefonunuzu, e-postanızı kontrol edin – önemli bir haber gelebilir.",
-      "Hızlı tempoya ayak uydurmak yorucu olabilir. Kendinize de alan bırakın."
+      "Hızlı hareket et ama dikkatli ol.",
+      "İletişime açık ol.",
+      "Fırsatları kaçırmamak için uyanık ol.",
+      "Rüzgârın hızıyla hareket et ama pusulanı asla elinden bırakma.",
+      "Telefonuna, e-postana göz at; önemli bir haber gelebilir.",
+      "Hızlı tempoya ayak uydurmak yorucu olabilir. Kendine de alan bırak."
     ],
     loveContext: [
-      "Aşkta hızlı gelişmeler yaşanabilir.",
-      "Bir mesaj veya haber beklentisi.",
-      "Uzaktan gelen romantik ilgi.",
-      "Aşkın okları gökyüzünden yağıyor; beklenmedik bir mesaj kalbinizi hızlandıracak.",
-      "DM'den veya beklenmedik bir yerden romantik bir ilgi gelebilir.",
-      "Aşkta işler hızla gelişiyorsa, heyecanınızı paylaşın ama ayaklarınız yerde kalsın."
+      "Aşkta işler hızlı gelişebilir.",
+      "Bir mesaj ya da haber bekleniyor.",
+      "Uzaktan gelen romantik bir ilgi.",
+      "Aşkın okları gökyüzünden yağıyor; beklenmedik bir mesaj kalbini hızlandırabilir.",
+      "DM'den ya da hiç beklemediğin bir yerden romantik bir ilgi gelebilir.",
+      "Aşkta işler hızla ilerliyorsa heyecanını paylaş ama ayakların yere bassın."
     ],
     careerContext: [
       "İş hayatında hızlı değişimler.",
       "Seyahat gerektiren fırsatlar.",
-      "Hızlı karar verme gerekebilir.",
-      "İş dünyasının okları hedefe ulaşıyor; hızlı aksiyonlar büyük sonuçlar doğurur.",
-      "Hızlı bir iş teklifi veya proje daveti gelebilir. Hazır olun.",
-      "İş hayatında tempoya ayak uydurmak zor olabilir ama siz buna muktedirsiniz."
+      "Hızlı karar vermen gerekebilir.",
+      "İş dünyasının okları hedefe ulaşıyor; hızlı adımlar büyük sonuçlar doğurur.",
+      "Hızlı bir iş teklifi ya da proje daveti gelebilir. Hazır ol.",
+      "İş hayatında bu tempoya ayak uydurmak zor olabilir ama sen bunu başarabilirsin."
     ],
     spiritualContext: [
-      "Ruhsal mesajlar veya işaretler geliyor.",
-      "Enerji yoğunluğu artıyor.",
-      "Meditasyonda hızlı içgörüler elde edebilirsiniz.",
-      "Kozmik postacı mesajını getiriyor; rüyalara, senkronisitelere dikkat edin.",
-      "Ruhsal farkındalığınız artıyor. Sezgilerinize güvenin.",
-      "Evrenin size gönderdiği işaretleri fark edin. Onlar sizin için var."
+      "Ruhsal mesajlar ya da işaretler geliyor.",
+      "Enerji yoğunlaşıyor.",
+      "Meditasyonda hızlı içgörüler edinebilirsin.",
+      "Kozmik postacı mesajını getiriyor; rüyalara ve anlamlı tesadüflere dikkat et.",
+      "Ruhsal farkındalığın artıyor. Sezgilerine güven.",
+      "Evrenin sana gönderdiği işaretleri fark et. Onlar senin için orada."
     ]
   },
   30: {
     name: "Asaların Dokuzlusu",
     keywords: ["dayanıklılık", "azim", "sınır", "savunma"],
     upright: [
-      "Yorgun olsanız da vazgeçmeyin. Neredeyse hedefteysiniz.",
-      "Geçmiş yaralar sizi güçlendirdi.",
-      "Son bir çaba zafer getirecek.",
-      "Dokuzuncu sınavın eşiğinde, yaralı ama yenilmemiş duruyorsunuz; zafer bir adım ötede.",
-      "Finish çizgisi göründü. Son bir hamle yapın.",
-      "Çok şey atlattınız ve hâlâ ayaktasınız. Bu dayanıklılığınızın kanıtı."
+      "Yorgun olsan da vazgeçme. Hedefe çok yakınsın.",
+      "Geçmişteki yaralar seni güçlendirdi.",
+      "Son bir çaba seni hedefe ulaştırabilir.",
+      "Dokuzuncu sınavın eşiğinde, yaralı ama yenilmemiş duruyorsun; zafer bir adım ötede.",
+      "Bitiş çizgisi göründü. Son bir hamle yap.",
+      "Çok şey atlattın ve hâlâ ayaktasın. Bu, dayanıklılığının kanıtı."
     ],
     reversed: [
-      "Tükenme veya paranoya belirtileri.",
-      "Gereksiz savunma duvarları kaldırılabilir.",
+      "Tükenmişlik ya da aşırı şüphecilik belirtileri.",
+      "Gereksiz savunma duvarlarını indirebilirsin.",
       "Yardım kabul etmenin zamanı geldi.",
       "Savaşçının kalkanı artık onu korumak yerine hapsediyor; duvarları indirme zamanı.",
-      "Sürekli tetikte olmak sizi yoruyor. Güvenli alanlar yaratın.",
-      "Yardım istemek zayıflık değil, bilgeliktir. Yükünüzü paylaşın."
+      "Sürekli tetikte olmak seni yoruyor. Kendine güvenli alanlar yarat.",
+      "Yardım istemek zayıflık değil, bilgeliktir. Yükünü paylaş."
     ],
     advice: [
-      "Kendinizi koruyun ama aşırıya kaçmayın.",
-      "Geçmiş deneyimlerden güç alın.",
+      "Kendini koru ama aşırıya kaçma.",
+      "Geçmiş deneyimlerinden güç al.",
       "Bazen mola vermek yeniden güçlenmek içindir.",
       "Kadim savaşçının bilgeliği: Yaralar onur madalyalarıdır, utanılacak şeyler değil.",
-      "Bir mola verin, şarj olun. Dinlenmek de stratejinin bir parçasıdır.",
-      "Geçmişte yaşadıklarınız sizi bugün daha güçlü kıldı. Bunu unutmayın."
+      "Bir mola ver, şarj ol. Dinlenmek de stratejinin bir parçasıdır.",
+      "Geçmişte yaşadıkların seni bugün daha güçlü kıldı. Bunu unutma."
     ],
     loveContext: [
-      "Geçmiş yaralar ilişkinizi etkiliyor olabilir.",
-      "Güven inşa etmek zaman alacak.",
-      "Savunma duvarlarını yavaşça indirin.",
-      "Aşkın yaralı kalbi şifa arıyor; geçmişin gölgelerini ışıkla aydınlatın.",
-      "Geçmiş ilişkilerin izleri sizi korkutuyor olabilir. Yeni başlangıçlara şans verin.",
-      "Güven inşa etmek zaman alır ve sorun değil. Kendi temponuzda ilerleyin."
+      "Geçmişteki yaralar ilişkini etkiliyor olabilir.",
+      "Güven oluşması zaman alabilir.",
+      "Savunma duvarlarını yavaş yavaş indir.",
+      "Aşkın yaralı kalbi şifa arıyor; geçmişin gölgelerini ışıkla aydınlat.",
+      "Geçmiş ilişkilerin izleri seni korkutuyor olabilir. Yeni başlangıçlara şans ver.",
+      "Güven kurmak zaman alır ve bunda bir sorun yok. Kendi temponda ilerle."
     ],
     careerContext: [
-      "İş stresi artmış olabilir. Mola verin.",
-      "Geçmiş başarısızlıklar sizi güçlendirdi.",
-      "Son engeli aşmak için biraz daha dayanın.",
-      "İş kalesinin son savunma hattındasınız; tükenmeyin, zafer çok yakın.",
-      "İş yükü ağır olabilir ama bu proje bitince rahat bir nefes alacaksınız.",
-      "Kendinizi zorlamak bazen gereklidir ama sınırlarınızı da bilin."
+      "İş stresi artmış olabilir. Mola ver.",
+      "Geçmişteki başarısızlıklar seni güçlendirdi.",
+      "Son engeli aşmak için biraz daha dayan.",
+      "İş kalesinin son savunma hattındasın; tükenme, zafer çok yakın.",
+      "İş yükün ağır olabilir ama bu proje bitince rahat bir nefes alacaksın.",
+      "Kendini zorlamak bazen gerekir ama sınırlarını da bil."
     ],
     spiritualContext: [
-      "Ruhsal savaşlarınız neredeyse bitiyor.",
-      "Yaralar şifa buluyor.",
-      "Dayanıklılığınız ruhsal gücünüzün kanıtı.",
+      "Ruhsal savaşların bitmek üzere.",
+      "Yaraların şifa buluyor.",
+      "Dayanıklılığın ruhsal gücünün kanıtı.",
       "Ruhun karanlık gecesi şafağa dönüşmek üzere; en derin yaralar en parlak ışığı taşır.",
-      "Ruhsal dönüşüm sancılı olabilir ama sonuç muhteşem olacak.",
-      "Yaşadığınız zorluklar ruhsal derinliğinizi artırıyor. Bu süreçte kendinize nazik olun."
+      "Ruhsal dönüşüm sancılı olabilir ama seni daha derin bir yere taşır.",
+      "Yaşadığın zorluklar ruhsal derinliğini artırıyor. Bu süreçte kendine nazik ol."
     ]
   },
   31: {
     name: "Asaların Onlusu",
     keywords: ["yük", "sorumluluk", "stres", "baskı"],
     upright: [
-      "Çok fazla yük taşıyorsunuz. Delege etmeyi öğrenin.",
+      "Çok fazla yük taşıyorsun. İşleri paylaştırmayı öğren.",
       "Aşırı sorumluluk stres yaratıyor.",
       "Hedef yakın ama yük ağır.",
-      "On ateşin yükü omuzlarınızda; Atlas gibi dünyayı taşıyorsunuz ama bunu tek başınıza yapmak zorunda değilsiniz.",
-      "Yapılacaklar listeniz dolup taşıyorsa, öncelikleri belirleyin.",
-      "Her şeyi üstlenmeniz gerekmez. Hayır demek de bir seçenektir."
+      "On ateşin yükü omuzlarında; Atlas gibi dünyayı taşıyorsun ama bunu tek başına yapmak zorunda değilsin.",
+      "Yapılacaklar listen dolup taşıyorsa öncelikleri belirle.",
+      "Her şeyi üstlenmek zorunda değilsin. Hayır demek de bir seçenek."
     ],
     reversed: [
-      "Yüklerinizi bırakmayı öğreniyorsunuz.",
-      "Tükenmişlik belirtileri ciddiye alınmalı.",
+      "Yüklerini bırakmayı öğreniyorsun.",
+      "Tükenmişlik belirtilerini ciddiye al.",
       "Gereksiz sorumlulukları reddetme zamanı.",
-      "Atlas dünyayı indiriyor; yüklerin altından çıkmak özgürlüğün başlangıcıdır.",
-      "Bazı sorumlulukları bırakmak sizi rahatlatacak. Neyden vazgeçebilirsiniz?",
-      "Tükenmişlik hissediyorsanız, bu bir uyarı sinyali. Kendinize öncelik verin."
+      "Atlas dünyayı omzundan indiriyor; yüklerin altından çıkmak özgürlüğün başlangıcıdır.",
+      "Bazı sorumlulukları bırakmak seni rahatlatacak. Nelerden vazgeçebilirsin?",
+      "Tükenmiş hissediyorsan, bu bir uyarı işareti. Kendini önceliğin yap."
     ],
     advice: [
-      "Her şeyi tek başınıza yapmak zorunda değilsiniz.",
-      "Yardım isteyin ve kabul edin.",
-      "Öncelikleri belirleyin ve bazı şeyleri bırakın.",
-      "Kadim bilgelik öğretir: Akıllı kral yükü paylaşır, güçlü kral tek başına taşır – ama akıllı olan kazanır.",
-      "Bir liste yapın: 'Yapmam gereken', 'Delege edebileceğim', 'Bırakabileceğim'.",
-      "Kendinize merhamet gösterin. Mükemmel olmak zorunda değilsiniz."
+      "Her şeyi tek başına yapmak zorunda değilsin.",
+      "Yardım iste ve geleni kabul et.",
+      "Önceliklerini belirle ve bazı şeyleri bırak.",
+      "Kadim bilgelik öğretir: Güçlü kral yükü tek başına taşır, akıllı kral paylaşır; kazanan da akıllı olandır.",
+      "Bir liste yap: 'Yapmam gerekenler', 'Başkasına devredebileceklerim', 'Bırakabileceklerim'.",
+      "Kendine şefkat göster. Mükemmel olmak zorunda değilsin."
     ],
     loveContext: [
-      "İlişki sorumlulukları ağırlaşmış olabilir.",
+      "İlişkideki sorumluluklar ağırlaşmış olabilir.",
       "Yükleri paylaşın, birlikte taşıyın.",
-      "Aşırı fedakarlık ilişkiye zarar verebilir.",
-      "Aşkın yükü iki omuzda daha hafiftir; birlikte taşıyın veya bazılarını bırakın.",
-      "Partnerinizle sorumlulukları eşit paylaşmak ilişkinizi güçlendirir.",
-      "Kendinizi ilişkide tükenmiş hissediyorsanız, ihtiyaçlarınızı dile getirin."
+      "Aşırı fedakârlık ilişkiye zarar verebilir.",
+      "Aşkın yükü iki omuzda daha hafiftir; birlikte taşıyın ya da bir kısmını bırakın.",
+      "Sorumlulukları partnerinle eşit paylaşmak ilişkinizi güçlendirir.",
+      "Kendini ilişkide tükenmiş hissediyorsan, ihtiyaçlarını dile getir."
     ],
     careerContext: [
-      "İş yükü dayanılmaz hale gelmiş olabilir.",
-      "Delege etmeyi ve hayır demeyi öğrenin.",
-      "Tükenmişlikten kaçınmak için sınırlar koyun.",
-      "İş dünyasının on yükü omuzlarınızda; akıllı lider delege eder, kahraman her şeyi üstlenir.",
-      "Yöneticinizle iş yükü hakkında konuşun. Sınırlarınızı bildirin.",
-      "İş-yaşam dengesi sadece bir klişe değil, sağlığınız için kritik."
+      "İş yükü dayanılmaz hâle gelmiş olabilir.",
+      "İş devretmeyi ve hayır demeyi öğren.",
+      "Tükenmişliğe kapılmamak için sınırlar koy.",
+      "İş dünyasının on yükü omuzlarında; kahraman her şeyi üstlenir, akıllı lider işi paylaştırır.",
+      "Yöneticinle iş yükün hakkında konuş. Sınırlarını açıkça belirt.",
+      "İş-yaşam dengesi sadece bir klişe değil, sağlığın için hayati."
     ],
     spiritualContext: [
-      "Ruhsal yükler sizi yoruyor olabilir.",
-      "Bırakma ve teslim olma pratiği yapın.",
-      "Hafiflemek için gereksiz bağlılıkları bırakın.",
+      "Ruhsal yükler seni yoruyor olabilir.",
+      "Bırakmayı ve teslim olmayı çalış.",
+      "Hafiflemek için gereksiz bağlılıkları bırak.",
       "Ruhun yüklerini indirmek aydınlanmanın kapısını açar; teslim olmak güçsüzlük değil, bilgeliktir.",
-      "Meditasyonda 'bırakma' pratiği yapın. Neyi taşımanız gerekmiyor?",
-      "Ruhsal yolculukta her şeyi bilmek veya yapmak zorunda değilsiniz. Kendinize alan tanıyın."
+      "Meditasyonda 'bırakma' pratiği yap. Neyi taşımak zorunda değilsin?",
+      "Ruhsal yolculukta her şeyi bilmek ya da yapmak zorunda değilsin. Kendine alan tanı."
     ]
   },
   32: {
     name: "Asaların Prensi",
     keywords: ["keşif", "heves", "özgür ruh", "macera"],
     upright: [
-      "Yeni fikirlere ve deneyimlere açık olun.",
-      "Merak ve heves sizi ileriye taşıyor.",
-      "Maceraya atılın, keşfedin.",
-      "Genç kaşif ruhunuz ateşle parlıyor; bilinmeyenin haritasını çizme zamanı.",
-      "Yeni bir hobi, kurs veya deneyim hayatınıza renk katacak.",
-      "Heyecanınız bulaşıcı. Bu enerjiyi projelerinize ve ilişkilerinize taşıyın."
+      "Yeni fikirlere ve deneyimlere açık ol.",
+      "Merak ve heves seni ileriye taşıyor.",
+      "Maceraya atıl, keşfet.",
+      "Genç kâşif ruhun ateşle parlıyor; bilinmeyenin haritasını çizme zamanı.",
+      "Yeni bir hobi, kurs ya da deneyim hayatına renk katabilir.",
+      "Heyecanın bulaşıcı. Bu enerjiyi projelerine ve ilişkilerine taşı."
     ],
     reversed: [
-      "Yönsüz enerji veya dağınıklık.",
-      "Olgunlaşmamış fikirler veya projeler.",
-      "Başladığınız işleri bitirin.",
-      "Ateşin kıvılcımları dağılmış; odak noktanızı yeniden bulun.",
-      "Çok fazla projeye aynı anda başlamak hiçbirini bitirememek demek.",
-      "Dağınıklık sizi strese sokuyor olabilir. Bir adım geri atın ve öncelikleri belirleyin."
+      "Yönsüz enerji ya da dağınıklık.",
+      "Olgunlaşmamış fikirler ya da projeler.",
+      "Başladığın işleri bitir.",
+      "Ateşin kıvılcımları dağılmış; odak noktanı yeniden bul.",
+      "Aynı anda çok fazla projeye başlamak, hiçbirini bitirememek demektir.",
+      "Dağınıklık seni strese sokuyor olabilir. Bir adım geri at ve öncelikleri belirle."
     ],
     advice: [
-      "Merakınızı takip edin ama odaklanmayı unutmayın.",
-      "Yeni beceriler öğrenin.",
-      "Maceraperest ruhunuzu besleyin.",
-      "Genç kaşifin bilgeliği: Her kapıyı açmaya çalışma, doğru kapıyı bul ve aç.",
-      "Bir şeye 'evet' demek, başka bir şeye 'hayır' demektir. Akıllıca seçin.",
-      "Heyecanınızı kaybetmeyin ama ayaklarınız yerde kalsın. Denge her şeydir."
+      "Merakının peşinden git ama odaklanmayı unutma.",
+      "Yeni beceriler öğren.",
+      "Maceraperest ruhunu besle.",
+      "Genç kâşifin bilgeliği: Her kapıyı açmaya çalışma, doğru kapıyı bul ve aç.",
+      "Bir şeye 'evet' demek, başka bir şeye 'hayır' demektir. Akıllıca seç.",
+      "Heyecanını kaybetme ama ayakların yere bassın. Denge her şeydir."
     ],
     loveContext: [
       "Aşkta yeni ve heyecan verici gelişmeler.",
-      "Genç ve enerjik bir bağlantı.",
+      "Genç ve enerjik bir bağ.",
       "Flört ve eğlence zamanı.",
-      "Aşkın genç kıvılcımı dans ediyor; taze ve heyecanlı bir bağlantı kapıda.",
-      "Yeni tanışmalar veya ilişkinize taze bir soluk katma fırsatı.",
-      "Aşkta spontan olun. Bazen en güzel anlar planlanmamış olanlardır."
+      "Aşkın genç kıvılcımı dans ediyor; taze ve heyecanlı bir bağ kapıda olabilir.",
+      "Yeni tanışmalar ya da ilişkine taze bir soluk katma fırsatı.",
+      "Aşkta kendiliğinden ol. Bazen en güzel anlar planlanmamış olanlardır."
     ],
     careerContext: [
-      "Yeni kariyer fırsatlarını keşfedin.",
-      "Stajyer veya yeni başlayan enerjisi.",
-      "Öğrenmeye açık olun.",
-      "İş dünyasının genç kaşifi olarak yeni fırsatları koklayın; her deneyim bir ders.",
-      "Yeni bir beceri öğrenmek veya sertifika almak kariyerinizi hızlandırabilir.",
-      "Öğrenmeye açık olmanız en büyük avantajınız. Bu tutumu koruyun."
+      "Yeni kariyer fırsatlarını keşfet.",
+      "Stajyer ya da işe yeni başlayan enerjisi.",
+      "Öğrenmeye açık ol.",
+      "İş dünyasının genç kâşifi olarak yeni fırsatların peşine düş; her deneyim bir ders.",
+      "Yeni bir beceri öğrenmek ya da sertifika almak kariyerini hızlandırabilir.",
+      "Öğrenmeye açık olman en büyük avantajın. Bu tutumu koru."
     ],
     spiritualContext: [
       "Ruhsal yolculukta meraklı bir arayış.",
-      "Yeni pratikler ve inançlar keşfediyorsunuz.",
-      "Oyuncu bir ruhla ruhsallığa yaklaşın.",
+      "Yeni pratikler ve inançlar keşfediyorsun.",
+      "Ruhsallığa oyunbaz bir ruhla yaklaş.",
       "Ruhun genç gezgini yeni ufuklar arıyor; her yol bir ders, her durak bir öğreti.",
-      "Ruhsal kitaplar, podcast'ler veya atölyeler keşfedin.",
-      "Ruhsal yolculuğunuzda meraklı ve açık kalmak en güzel hediyedir."
+      "Ruhsal kitaplar, podcast'ler ya da atölyeler keşfet.",
+      "Ruhsal yolculuğunda meraklı ve açık kalmak en güzel hediyedir."
     ]
   },
   33: {
     name: "Asaların Şövalyesi",
     keywords: ["tutku", "macera", "cesaret", "dürtüsellik"],
     upright: [
-      "Tutkulu ve cesur bir şekilde ilerliyorsunuz.",
-      "Macera ruhu sizi yeni yerlere taşıyor.",
-      "Harekete geçme zamanı, düşünmek için sonra zaman olur.",
-      "Ateş atının sırtında rüzgarla yarışıyorsunuz; kaderin savaşçısı olarak tutkunuz yol gösteriyor.",
-      "Enerjiniz yüksek ve motivasyonunuz tam. Bu ivmeyi kullanın!",
-      "Cesaret gösterdiğiniz için kendinizle gurur duyun. Bu tutku sizi ileriye taşıyacak."
+      "Tutkuyla ve cesurca ilerliyorsun.",
+      "Macera ruhu seni yeni yerlere taşıyor.",
+      "Harekete geçme zamanı; düşünmeye sonra da vakit olur.",
+      "Ateşten bir atın sırtında rüzgârla yarışıyorsun; tutkun sana yol gösteriyor.",
+      "Enerjin yüksek, motivasyonun tam. Bu ivmeyi kullan!",
+      "Cesaret gösterdiğin için kendinle gurur duy. Bu tutku seni ileriye taşıyacak."
     ],
     reversed: [
       "Dürtüsellik sorun yaratabilir.",
-      "Aceleci kararlardan kaçının.",
-      "Enerji dağınık veya kontrolsüz.",
-      "Ateş atı dizginlerinden boşanmış; tutkuyu kontrol etmek de bir sanattır.",
+      "Aceleci kararlardan kaçın.",
+      "Enerji dağınık ya da kontrolsüz.",
+      "Ateşten at dizginlerinden boşanmış; tutkuyu kontrol etmek de bir sanattır.",
       "Hızlı hareket etmek iyidir ama düşünmeden atılmak risklidir.",
-      "Enerjiniz her yere dağılıyorsa, bir adım geri atın ve nefes alın."
+      "Enerjin her yere dağılıyorsa, bir adım geri at ve nefes al."
     ],
     advice: [
-      "Tutkularınızı takip edin ama sonuçları düşünün.",
-      "Cesaret gösterin ama pervasız olmayın.",
-      "Enerjinizi doğru yöne kanalize edin.",
+      "Tutkularının peşinden git ama sonuçlarını da düşün.",
+      "Cesur ol ama pervasız olma.",
+      "Enerjini doğru yöne aktar.",
       "Kadim şövalyelerin yasası: Cesaret bilgelikle birleştiğinde gerçek güç doğar.",
-      "Harekete geçmeden önce 5 dakika düşünün. Bu küçük mola büyük hataları önler.",
-      "Tutkulu olmak harika ama yanınızdakileri de düşünün. Birlikte daha güçlüsünüz."
+      "Harekete geçmeden önce beş dakika düşün. Bu küçük mola büyük hataları önler.",
+      "Tutkulu olmak harika ama yanındakileri de düşün. Birlikte daha güçlüsünüz."
     ],
     loveContext: [
       "Tutkulu ve heyecanlı bir romantizm.",
       "Hızlı gelişen bir ilişki.",
       "Beklenmedik romantik maceralar.",
-      "Aşkın ateş atı koşuyor; tutkulu ve heyecanlı bir romantizm sizi bekliyor.",
-      "Spontan bir randevu veya romantik bir jest ilişkinize ateş katacak.",
-      "Tutkulu duygularınız çok güzel ama partnerinizin temposuna da saygı gösterin."
+      "Aşkın ateşten atı dörtnala koşuyor; tutkulu ve heyecanlı bir romantizm kapıda olabilir.",
+      "Kendiliğinden bir buluşma ya da romantik bir jest ilişkine ateş katabilir.",
+      "Tutkulu duyguların çok güzel ama partnerinin temposuna da saygı göster."
     ],
     careerContext: [
-      "Kariyer değişikliği veya yeni girişim.",
-      "Cesur profesyonel hamleler.",
-      "Tutkulu bir şekilde projelerinizi takip edin.",
-      "İş dünyasının cesur şövalyesi olarak yeni topraklar fethediyorsunuz.",
-      "Cesur bir kariyer hamlesi düşünüyorsanız, şimdi harekete geçme zamanı.",
-      "Tutkuyla çalıştığınızda en iyi sonuçları alırsınız. Bu enerjiyi koruyun."
+      "Kariyer değişikliği ya da yeni bir girişim.",
+      "Cesur mesleki hamleler.",
+      "Projelerinin tutkuyla peşinden git.",
+      "İş dünyasının cesur şövalyesi olarak yeni topraklar fethediyorsun.",
+      "Cesur bir kariyer hamlesi düşünüyorsan, şimdi harekete geçme zamanı.",
+      "Tutkuyla çalıştığında en iyi sonuçları alırsın. Bu enerjiyi koru."
     ],
     spiritualContext: [
       "Ruhsal arayışta ateşli bir enerji.",
-      "Yeni pratiklere cesurca dalın.",
-      "Tutku, ruhsal yolculuğunuzu ateşliyor.",
+      "Yeni pratiklere cesurca dal.",
+      "Tutku, ruhsal yolculuğunu ateşliyor.",
       "Ruhun ateş şövalyesi karanlığı yarıp geçiyor; cesaret aydınlanmanın kılıcıdır.",
-      "Ruhsal pratiğinize yoğunluk ve tutku katın. Meditasyonda derinleşin.",
-      "Ruhsal yolculuğunuzdaki tutku sizi ileriye taşıyor. Bu ateşi canlı tutun."
+      "Ruhsal pratiğine yoğunluk ve tutku kat. Meditasyonda derinleş.",
+      "Ruhsal yolculuğundaki tutku seni ileriye taşıyor. Bu ateşi canlı tut."
     ]
   },
   34: {
     name: "Asaların Kraliçesi",
-    keywords: ["güven", "karizma", "bağımsızlık", "yaratıcılık"],
+    keywords: ["özgüven", "karizma", "bağımsızlık", "yaratıcılık"],
     upright: [
-      "Özgüvenli ve karizmatik bir enerji yayıyorsunuz.",
-      "Bağımsızlığınız ve yaratıcılığınız ilham veriyor.",
-      "Liderlik doğal olarak size geliyor.",
-      "Ateşin kraliçesi tahtında oturuyor; gücünüz içeriden parlıyor ve çevrenizi aydınlatıyor.",
-      "Özgüveniniz bugün tavan yapıyor. Bu enerjiyi iyi kullanın!",
-      "İçinizdeki güç ve yaratıcılık başkalarına ilham veriyor. Kendiniz olmaktan çekinmeyin."
+      "Özgüvenli ve karizmatik bir enerji yayıyorsun.",
+      "Bağımsızlığın ve yaratıcılığın ilham veriyor.",
+      "Liderlik sende doğal olarak ortaya çıkıyor.",
+      "Ateşin kraliçesi tahtında oturuyor; gücün içeriden parlıyor ve çevreni aydınlatıyor.",
+      "Özgüvenin bugün tavan yapıyor. Bu enerjiyi iyi kullan!",
+      "İçindeki güç ve yaratıcılık başkalarına ilham veriyor. Kendin olmaktan çekinme."
     ],
     reversed: [
-      "Özgüven eksikliği veya aşırı baskınlık.",
-      "Kıskançlık veya rekabet sorunları.",
-      "Enerjinizi olumsuz yönlere harcamayın.",
-      "Ateşin kraliçesi tahtından düşmüş olabilir ama tacı hâlâ onun; yeniden yükselin.",
-      "Başkalarıyla kendinizi karşılaştırmayı bırakın. Sizin yolunuz benzersiz.",
-      "Özgüveniniz sarsılmış olabilir. Kendinize nazik olun ve güçlü yanlarınızı hatırlayın."
+      "Özgüven eksikliği ya da aşırı baskınlık.",
+      "Kıskançlık ya da rekabet sorunları.",
+      "Enerjini olumsuz şeylere harcama.",
+      "Ateşin kraliçesi tahtından düşmüş olabilir ama tacı hâlâ onun; yeniden ayağa kalk.",
+      "Kendini başkalarıyla karşılaştırmayı bırak. Senin yolun eşsiz.",
+      "Özgüvenin sarsılmış olabilir. Kendine nazik ol ve güçlü yanlarını hatırla."
     ],
     advice: [
-      "İç ışığınızı parlak tutun.",
-      "Başkalarına ilham verin ama kontrol etmeye çalışmayın.",
-      "Yaratıcılığınızı cesurca ifade edin.",
+      "İç ışığını parlak tut.",
+      "Başkalarına ilham ver ama onları kontrol etmeye çalışma.",
+      "Yaratıcılığını cesurca ifade et.",
       "Kadim kraliçelerin bilgeliği: Gerçek güç başkalarını yükseltmekte yatar.",
-      "Yaratıcı bir proje başlatın. Resim, yazı, müzik – ne sizi mutlu ediyorsa.",
-      "Kendiniz olmak en büyük gücünüz. Başkalarının beklentilerine göre şekillenmeyin."
+      "Yaratıcı bir projeye başla. Resim, yazı, müzik; seni ne mutlu ediyorsa.",
+      "Kendin olmak en büyük gücün. Başkalarının beklentilerine göre şekil alma."
     ],
     loveContext: [
-      "Aşkta özgüvenli ve çekici enerjiniz dikkat çekiyor.",
-      "İlişkinizde bağımsızlığınızı koruyun.",
-      "Tutkulu ve sadık bir partner olabilirsiniz.",
-      "Aşkın ateş kraliçesi çekiciliğiyle büyülüyor; özgüveniniz en güçlü afrodizyağınız.",
-      "İlişkinizde kendiniz olun. Doğru kişi sizi olduğunuz gibi sevecektir.",
-      "Bağımsızlığınızı korurken sevgiyi de kucaklayabilirsiniz. İkisi birbirini dışlamaz."
+      "Aşkta özgüvenli ve çekici enerjin dikkat çekiyor.",
+      "İlişkinde bağımsızlığını koru.",
+      "Tutkulu ve sadık bir partner olabilirsin.",
+      "Aşkın ateş kraliçesi çekiciliğiyle büyülüyor; özgüvenin en güçlü cazibe kaynağın.",
+      "İlişkinde kendin ol. Doğru kişi seni olduğun gibi sever.",
+      "Bağımsızlığını korurken sevgiyi de kucaklayabilirsin. İkisi birbirini dışlamaz."
     ],
     careerContext: [
-      "Kariyerinizde liderlik ve yaratıcılık ön planda.",
+      "Kariyerinde liderlik ve yaratıcılık ön planda.",
       "Girişimcilik başarı getirebilir.",
-      "Karizmanız profesyonel ilişkileri güçlendiriyor.",
-      "İş dünyasının kraliçesi olarak yaratıcılık ve liderlik bir arada; tahtınız sizi bekliyor.",
-      "Kendi işinizi kurmak veya liderlik rolü almak için harika bir zaman.",
-      "Profesyonel kimliğiniz güçleniyor. Kendinize ve vizyonunuza güvenin."
+      "Karizman iş ilişkilerini güçlendiriyor.",
+      "İş dünyasının kraliçesi olarak yaratıcılığı ve liderliği bir arada taşıyorsun; tahtın seni bekliyor.",
+      "Kendi işini kurmak ya da bir liderlik rolü üstlenmek için harika bir zaman.",
+      "Mesleki kimliğin güçleniyor. Kendine ve vizyonuna güven."
     ],
     spiritualContext: [
-      "Ruhsal yolculukta güçlü bir kadın enerjisi.",
-      "İç ateşinizi besleyin ve yayın.",
+      "Ruhsal yolculukta güçlü bir dişil enerji.",
+      "İç ateşini besle ve çevrene yay.",
       "Dönüştürücü bir ruhsal liderlik potansiyeli.",
-      "Ateşin kutsal kraliçesi ruhsal dönüşümün kalbinde dans ediyor; gücünüz dönüştürücüdür.",
-      "Ruhsal pratiğinizde yaratıcılığı ön plana çıkarın.",
-      "İç gücünüz başkalarına da ilham veriyor. Bu armağanı paylaşın."
+      "Ateşin kutsal kraliçesi ruhsal dönüşümün kalbinde dans ediyor; gücün dönüştürücü.",
+      "Ruhsal pratiğinde yaratıcılığı ön plana çıkar.",
+      "İç gücün başkalarına da ilham veriyor. Bu armağanı paylaş."
     ]
   },
   35: {
     name: "Asaların Kralı",
     keywords: ["liderlik", "vizyon", "girişimcilik", "cesaret"],
     upright: [
-      "Vizyoner liderlik yetenekleriniz parlıyor.",
-      "Girişimci ruhunuz başarıya giden yolu açıyor.",
-      "Cesaret ve kararlılıkla hedeflerinize ulaşacaksınız.",
-      "Ateşin kralı tahtından evreni yönetiyor; vizyonunuz geleceği şekillendiriyor.",
-      "Liderlik zamanınız geldi. Vizyonunuzu paylaşın ve insanları peşinizden sürükleyin.",
-      "Cesaret ve kararlılığınız ilham verici. Bu güçle harikalar yaratabilirsiniz."
+      "Vizyoner liderlik yeteneklerin parlıyor.",
+      "Girişimci ruhun başarıya giden yolu açıyor.",
+      "Cesaret ve kararlılıkla hedeflerine ulaşabilirsin.",
+      "Ateşin kralı tahtından evreni yönetiyor; vizyonun geleceği şekillendiriyor.",
+      "Liderlik zamanın geldi. Vizyonunu paylaş ve insanları peşinden sürükle.",
+      "Cesaretin ve kararlılığın ilham verici. Bu güçle harikalar yaratabilirsin."
     ],
     reversed: [
-      "Liderlik sorunları veya tiranlık eğilimi.",
-      "Vizyonunuz gerçekçi olmayabilir.",
-      "Agresiflik veya kontrolcülük ilişkilere zarar veriyor.",
-      "Ateşin kralı tahtından düşme tehlikesiyle karşı karşıya; güç dengesini yeniden kurun.",
-      "Liderlik 'emretmek' değil, 'ilham vermek' demektir. Yaklaşımınızı gözden geçirin.",
-      "Kontrolcü eğilimleriniz ilişkilerinize zarar veriyor olabilir. Bir adım geri atın."
+      "Liderlik sorunları ya da zorbalık eğilimi.",
+      "Vizyonun gerçekçi olmayabilir.",
+      "Saldırganlık ya da kontrolcülük ilişkilere zarar veriyor.",
+      "Ateşin kralı tahtından düşme tehlikesiyle karşı karşıya; güç dengesini yeniden kur.",
+      "Liderlik 'emretmek' değil, 'ilham vermek' demektir. Yaklaşımını gözden geçir.",
+      "Kontrolcü eğilimlerin ilişkilerine zarar veriyor olabilir. Bir adım geri at."
     ],
     advice: [
-      "Vizyonunuzu başkalarıyla paylaşın ve onları motive edin.",
-      "Liderliğinizde adil ve dengeli olun.",
-      "Büyük hayaller kurun ama ayaklarınız yerde kalsın.",
+      "Vizyonunu başkalarıyla paylaş ve onları motive et.",
+      "Liderliğinde adil ve dengeli ol.",
+      "Büyük hayaller kur ama ayakların yere bassın.",
       "Kadim kralların bilgeliği: En büyük lider, hizmet eden liderdir.",
-      "Vizyonunuzu bir iş planına dönüştürün. Hayaller somut adımlarla gerçek olur.",
-      "Liderlik yalnız bir yol olabilir. Güvendiğiniz insanlarla çevrenizi oluşturun."
+      "Vizyonunu bir iş planına dönüştür. Hayaller somut adımlarla gerçek olur.",
+      "Liderlik yalnız bir yol olabilir. Çevreni güvendiğin insanlarla kur."
     ],
     loveContext: [
-      "İlişkinizde liderlik ve koruyuculuk rolü.",
+      "İlişkinde lider ve koruyucu rolü.",
       "Tutkulu ve kararlı bir partner.",
       "Birlikte büyük hayaller kurun.",
       "Aşkın kralı sadık ve tutkulu; birlikte bir imparatorluk kurabilirsiniz.",
-      "Partnerinizle birlikte büyük hedefler belirleyin ve onlara birlikte yürüyün.",
-      "İlişkinizde güç dengesine dikkat edin. Eşitlik en sağlıklı temeldir."
+      "Partnerinle birlikte büyük hedefler belirleyin ve onlara birlikte yürüyün.",
+      "İlişkinizde güç dengesine dikkat et. Eşitlik en sağlıklı temeldir."
     ],
     careerContext: [
-      "Üst düzey liderlik veya yöneticilik.",
+      "Üst düzey liderlik ya da yöneticilik.",
       "Girişimcilik ve iş kurma zamanı.",
-      "Vizyonunuz takımı ileriye taşıyacak.",
-      "İş dünyasının kralı olarak imparatorluğunuzu inşa ediyorsunuz; vizyonunuz yol gösteriyor.",
-      "CEO, kurucu veya lider rolü sizin için biçilmiş kaftan.",
-      "Takımınıza güvenin ve onlara alan verin. Mikro yönetim büyümeyi engeller."
+      "Vizyonun ekibi ileriye taşıyabilir.",
+      "İş dünyasının kralı olarak kendi imparatorluğunu kuruyorsun; vizyonun yol gösteriyor.",
+      "Yönetici, kurucu ya da lider rolü sana biçilmiş kaftan.",
+      "Ekibine güven ve onlara alan tanı. Her ayrıntıyı kontrol etmek büyümeyi engeller."
     ],
     spiritualContext: [
       "Ruhsal liderlik ve rehberlik potansiyeli.",
-      "Dönüştürücü bir güç olarak hizmet edin.",
-      "Vizyonunuzu ruhsal topluluğunuzla paylaşın.",
+      "Dönüştürücü bir güç olarak hizmet et.",
+      "Vizyonunu ruhsal topluluğunla paylaş.",
       "Ateşin kutsal kralı ruhsal dönüşümün tahtında oturuyor; rehberlik etme zamanı geldi.",
-      "Ruhsal bilginizi başkalarıyla paylaşın. Öğretmek de öğrenmenin bir yoludur.",
-      "Ruhsal liderlik alçakgönüllülük gerektirir. Hizmet ederek yükselirsiniz."
+      "Ruhsal bilgini başkalarıyla paylaş. Öğretmek de öğrenmenin bir yoludur.",
+      "Ruhsal liderlik alçakgönüllülük ister. Hizmet ettikçe yükselirsin."
     ]
   },
   // Minor Arcana - Cups (Kupalar)
@@ -1882,50 +1882,50 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     upright: [
       "Yeni duygusal başlangıçlar kapıda.",
       "Kalp açılıyor, sevgi akıyor.",
-      "Sezgileriniz güçleniyor, iç sesinizi dinleyin.",
-      "Kutsal kupa taşıyor; evrenin sevgi suyu ruhunuza akıyor.",
-      "Yeni bir duygusal dönem başlıyor – kalbinizi açık tutun.",
-      "İçinizdeki sevgi kaynağı taşmaya hazır. Bu güzel enerjiye güvenin."
+      "Sezgilerin güçleniyor; iç sesini dinle.",
+      "Kutsal kupa taşıyor; evrenin sevgi suyu ruhuna akıyor.",
+      "Yeni bir duygusal dönem başlıyor; kalbini açık tut.",
+      "İçindeki sevgi pınarı taşmaya hazır. Bu güzel enerjiye güven."
     ],
     reversed: [
-      "Duygusal engeller veya bastırılmış duygular.",
-      "Yeni bir ilişkiye açık değilsiniz.",
-      "İç huzursuzluk veya boşluk hissi.",
+      "Duygusal engeller ya da bastırılmış duygular.",
+      "Yeni bir ilişkiye açık değilsin.",
+      "İç huzursuzluk ya da boşluk hissi.",
       "Kutsal kupanın suyu bulanıklaşmış; duygusal arınma zamanı geldi.",
-      "Duygularınızı bastırmak uzun vadede size zarar verir.",
-      "İçinizdeki boşluk hissi geçici. Kendinize zaman ve şefkat gösterin."
+      "Duygularını bastırmak uzun vadede sana zarar verir.",
+      "İçindeki boşluk hissi geçici. Kendine zaman tanı ve şefkat göster."
     ],
     advice: [
-      "Kalbinizi yeni deneyimlere açın.",
-      "Duygularınızı bastırmak yerine onları onurlandırın.",
-      "Sevgiyi vermeye ve almaya hazır olun.",
+      "Kalbini yeni deneyimlere aç.",
+      "Duygularını bastırmak yerine onlara saygı göster.",
+      "Sevgiyi vermeye ve almaya hazır ol.",
       "Kadim su bilgeliği fısıldar: Akan su berraklaşır, tutulan su durgunlaşır.",
-      "Bir güzellik defteri tutun – her gün sizi mutlu eden bir şey yazın.",
-      "Duygularınız sizin pusulanız. Onları yargılamadan kabul edin."
+      "Bir güzellik defteri tut; her gün seni mutlu eden bir şeyi yaz.",
+      "Duyguların senin pusulan. Onları yargılamadan kabul et."
     ],
     loveContext: [
-      "Yeni bir aşk veya ilişkinin başlangıcı.",
+      "Yeni bir aşkın ya da ilişkinin başlangıcı.",
       "Duygusal yenilenme ve derinleşme.",
-      "Kalp kalbe bağlantı güçleniyor.",
+      "Kalpten kalbe bağ güçleniyor.",
       "Aşkın kutsal kadehi dolup taşıyor; ruhların buluşması yakın.",
-      "Yeni bir romantik bağlantı veya ilişkinizde taze bir sayfa açılıyor.",
-      "Sevgiyi hak ediyorsunuz. Kalbinizi açmaktan korkmayın."
+      "Yeni bir romantik bağ kuruluyor ya da ilişkinde taze bir sayfa açılıyor.",
+      "Sevgiyi hak ediyorsun. Kalbini açmaktan korkma."
     ],
     careerContext: [
-      "İşinize duygusal tatmin katın.",
-      "Yaratıcı ve duygu odaklı projeler başarılı olacak.",
+      "İşine duygusal tatmin kat.",
+      "Yaratıcı ve duygu odaklı projeler başarılı olabilir.",
       "İş ilişkilerinde empati önemli.",
-      "Kaderin kadehi meslek yolunuza duygusal zenginlik sunuyor.",
-      "Tutkuyla bağlandığınız bir projeye odaklanın – sonuçlar sizi şaşırtacak.",
-      "İşinizde anlam bulmak en büyük motivasyondur."
+      "Kaderin kadehi meslek yoluna duygusal zenginlik sunuyor.",
+      "Tutkuyla bağlandığın bir projeye odaklan; sonuçlar seni şaşırtabilir.",
+      "İşinde anlam bulmak en büyük motivasyondur."
     ],
     spiritualContext: [
       "Ruhsal kalp açılıyor.",
-      "İlahi sevgiyle bağlantı güçleniyor.",
-      "Şefkat ve merhamet pratiği için uygun dönem.",
-      "Kutsal kupadan ruhsal nectar akıyor; evrensel sevgiyle birleşme zamanı.",
-      "Şefkat meditasyonu veya sevgi-merhamet pratiği deneyin.",
-      "Ruhsal yolculuğunuzda kalp merkeziniz açılıyor. Bu güzel sürece izin verin."
+      "İlahi sevgiyle bağ güçleniyor.",
+      "Şefkat ve merhamet pratiği için uygun bir dönem.",
+      "Kutsal kupadan ruhsal bir nektar akıyor; evrensel sevgiyle birleşme zamanı.",
+      "Şefkat meditasyonu ya da sevgi dolu iyilik pratiği dene.",
+      "Ruhsal yolculuğunda kalp merkezin açılıyor. Bu güzel sürece izin ver."
     ]
   },
   37: {
@@ -1933,51 +1933,51 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["ortaklık", "bağ", "karşılıklılık", "uyum"],
     upright: [
       "Karşılıklı sevgi ve saygı üzerine kurulu bir bağ.",
-      "Ortaklık ve işbirliği zamanı.",
-      "Derin bir duygusal bağlantı oluşuyor.",
-      "İki ruhun aynası birbirini yansıtıyor; kozmik eşleşme gerçekleşiyor.",
-      "Hayatınıza giren veya derinleşen bir ilişki dikkatinizi çekecek.",
+      "Ortaklık ve iş birliği zamanı.",
+      "Derin bir duygusal bağ oluşuyor.",
+      "İki ruh birbirinin aynası oluyor; kozmik bir eşleşme gerçekleşiyor.",
+      "Hayatına giren ya da derinleşen bir ilişki dikkatini çekebilir.",
       "Karşılıklı anlayış ve saygı en güçlü bağın temelidir."
     ],
     reversed: [
-      "İlişkide dengesizlik veya uyumsuzluk.",
-      "Karşılıklı olmayan duygular.",
-      "Ortaklık sorunları çözüm bekliyor.",
-      "İki kupanın suyu karışmıyor; uyumu yeniden bulmak için çaba gerekli.",
-      "İlişkide 'veren-alan' dengesi bozulmuş olabilir.",
-      "Duygusal uyumsuzluk sizi üzüyorsa, bunu konuşmaya cesaret edin."
+      "İlişkide dengesizlik ya da uyumsuzluk.",
+      "Karşılıksız duygular.",
+      "Ortaklıktaki sorunlar çözüm bekliyor.",
+      "İki kupanın suyu birbirine karışmıyor; uyumu yeniden bulmak çaba ister.",
+      "İlişkide verme ve alma dengesi bozulmuş olabilir.",
+      "Duygusal uyumsuzluk seni üzüyorsa, bunu konuşmaya cesaret et."
     ],
     advice: [
-      "Karşılıklı veren ve alan bir ilişki kurun.",
-      "Açık ve dürüst iletişim kurun.",
-      "Ortaklıklarda dengeyi koruyun.",
-      "Kadim bilgelik öğretir: Gerçek birlik iki bütünün buluşmasıdır, iki yarımın değil.",
-      "İlişkilerinizde sınırlarınızı korurken sevgiyi de gösterin.",
-      "Sağlıklı bir bağ için önce kendinizle barışık olun."
+      "Karşılıklı verip aldığın bir ilişki kur.",
+      "Açık ve dürüst iletişim kur.",
+      "Ortaklıklarda dengeyi koru.",
+      "Kadim bilgelik öğretir: Gerçek birlik iki yarımın değil, iki bütünün buluşmasıdır.",
+      "İlişkilerinde sınırlarını korurken sevgini de göster.",
+      "Sağlıklı bir bağ için önce kendinle barışık ol."
     ],
     loveContext: [
       "Romantik bir bağ derinleşiyor.",
       "Karşılıklı aşk ve uyum.",
-      "İlişkiniz yeni bir seviyeye çıkıyor.",
-      "Aşkın kutsal birliği dans ediyor; iki kalp tek bir ritimde atıyor.",
-      "Partnerinizle özel bir anı paylaşın – bu bağınızı güçlendirecek.",
-      "İlişkinizdeki uyum sizi besliyor. Bu sevginin kıymetini bilin."
+      "İlişkin yeni bir aşamaya geçiyor.",
+      "Aşkın kutsal birliği dans ediyor; iki kalp aynı ritimde atıyor.",
+      "Partnerinle özel bir an paylaş; bu, bağınızı güçlendirir.",
+      "İlişkinizdeki uyum seni besliyor. Bu sevginin kıymetini bil."
     ],
     careerContext: [
-      "İş ortaklıkları verimli oluyor.",
-      "Takım çalışmasında uyum.",
-      "Müşteri veya meslektaş ilişkileri güçleniyor.",
+      "İş ortaklıkları verimli geçiyor.",
+      "Ekip çalışmasında uyum.",
+      "Müşteri ya da meslektaş ilişkilerin güçleniyor.",
       "İş dünyasında iki gücün birleşmesi büyük sonuçlar doğurur.",
-      "Bir iş ortağı veya mentor arayışındaysanız, şimdi bulabilirsiniz.",
+      "Bir iş ortağı ya da mentor arıyorsan, şimdi karşına çıkabilir.",
       "İş ilişkilerinde karşılıklı güven başarının anahtarıdır."
     ],
     spiritualContext: [
-      "Ruhsal ortaklık veya ikili bir yolculuk.",
-      "İlahi dişil ve eril enerji dengesi.",
-      "Ruh eşi kavramına dikkat.",
+      "Ruhsal bir ortaklık ya da birlikte yürünen bir yolculuk.",
+      "Dişil ve eril enerji arasında ilahi bir denge.",
+      "Ruh eşi kavramı öne çıkıyor.",
       "İki ruhun kozmik dansı aydınlanmayı hızlandırır; birlikte yürüyün.",
-      "Ruhsal yolculuğunuzda bir yol arkadaşı bulabilirsiniz.",
-      "İç dünyanızdaki dişil-eril dengeyi keşfedin."
+      "Ruhsal yolculuğunda bir yol arkadaşı bulabilirsin.",
+      "İç dünyandaki dişil-eril dengeyi keşfet."
     ]
   },
   38: {
@@ -1985,155 +1985,155 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["kutlama", "arkadaşlık", "topluluk", "neşe"],
     upright: [
       "Kutlama ve neşe zamanı!",
-      "Arkadaşlar ve sevdiklerle güzel anlar.",
-      "Topluluk desteği ve uyum.",
-      "Üç kupanın neşesi taşıyor; evrenin şenliğine davetlisiniz.",
-      "Arkadaşlarınızla buluşun, gülün, kutlayın – hayat bu anlar için var.",
-      "Çevrenizdeki insanların sevgisi sizi ayakta tutuyor."
+      "Arkadaşlarınla ve sevdiklerinle güzel anlar.",
+      "Çevrenin desteği ve uyum.",
+      "Üç kupanın neşesi taşıyor; evrenin şenliğine davetlisin.",
+      "Arkadaşlarınla buluş, gül, kutla; hayat bu anlar için var.",
+      "Çevrendeki insanların sevgisi seni ayakta tutuyor."
     ],
     reversed: [
-      "Sosyal izolasyon veya yalnızlık.",
-      "Kutlama enerjisi eksik.",
-      "Arkadaşlık sorunları veya çatışmalar.",
-      "Şenliğin müziği durmuş; sosyal bağlarınızı yeniden canlandırma zamanı.",
-      "Kendinizi topluluktan kopuk hissediyorsanız, ilk adımı siz atın.",
-      "Yalnızlık hissi geçicidir. Sevdiklerinize uzanın."
+      "Sosyal yalıtılmışlık ya da yalnızlık.",
+      "Kutlama havası eksik.",
+      "Arkadaşlık sorunları ya da çatışmalar.",
+      "Şenliğin müziği durmuş; sosyal bağlarını yeniden canlandırma zamanı.",
+      "Kendini çevrenden kopuk hissediyorsan, ilk adımı sen at.",
+      "Yalnızlık hissi geçicidir. Sevdiklerine ulaş."
     ],
     advice: [
-      "Başarıları paylaşın ve kutlayın.",
-      "Sosyal bağlarınızı güçlendirin.",
-      "Topluluk içinde yer alın.",
-      "Kadim bilgelik söyler: Paylaşılan neşe iki katına çıkar, paylaşılan acı yarıya iner.",
-      "Bir arkadaşınızı arayın veya sürpriz bir buluşma planlayın.",
-      "Sosyal bağlarınız ruhsal sağlığınız için kritik. Onları besleyin."
+      "Başarılarını paylaş ve kutla.",
+      "Sosyal bağlarını güçlendir.",
+      "Bir topluluğun parçası ol.",
+      "Kadim bilgelik der ki: Paylaşılan neşe iki katına çıkar, paylaşılan acı yarıya iner.",
+      "Bir arkadaşını ara ya da sürpriz bir buluşma planla.",
+      "Sosyal bağların ruh sağlığın için çok önemli. Onları besle."
     ],
     loveContext: [
-      "İlişkinizi arkadaşlarla ve aileyle paylaşın.",
+      "İlişkini arkadaşlarınla ve ailenle paylaş.",
       "Mutlu anları birlikte kutlayın.",
-      "Sosyal çevre ilişkinizi destekliyor.",
+      "Sosyal çevren ilişkini destekliyor.",
       "Aşkın neşesi üç kupada dans ediyor; birlikteliğiniz kutlanıyor.",
-      "Çiftler gecesi veya arkadaş buluşması planlayın.",
-      "Sevdiklerinizin ilişkinize olan desteği çok değerli."
+      "Çiftlerle bir akşam ya da arkadaş buluşması planla.",
+      "Sevdiklerinin ilişkinize verdiği destek çok değerli."
     ],
     careerContext: [
-      "Takım başarısını kutlayın.",
-      "İş arkadaşlarıyla olumlu ilişkiler.",
-      "İşbirliği ve ağ oluşturma başarı getirir.",
-      "İş dünyasının kutlaması üç kupada taşıyor; takım ruhu zirvelerde.",
-      "Networking etkinliklerine katılın – yeni bağlantılar kapılar açar.",
-      "İş arkadaşlarınızla ilişkileriniz kariyer başarınızı destekliyor."
+      "Ekibin başarısını kutla.",
+      "İş arkadaşlarınla olumlu ilişkiler.",
+      "İş birliği ve çevre edinmek başarı getirir.",
+      "İş dünyasının kutlaması üç kupadan taşıyor; ekip ruhu zirvede.",
+      "Sektör etkinliklerine katıl; yeni tanışıklıklar kapılar açar.",
+      "İş arkadaşlarınla ilişkilerin kariyerindeki başarını destekliyor."
     ],
     spiritualContext: [
       "Ruhsal topluluk ve paylaşım.",
-      "Grup ritüelleri veya kutlamalar.",
+      "Grup ritüelleri ya da kutlamalar.",
       "Birlikte büyümenin gücü.",
       "Üç kupanın ruhsal neşesi toplulukta yükseliyor; birlikte aydınlanma hızlanır.",
-      "Bir ruhsal gruba veya meditasyon topluluğuna katılmayı düşünün.",
-      "Ruhsal yolculukta paylaşım ve topluluk sizi güçlendirir."
+      "Bir ruhsal gruba ya da meditasyon topluluğuna katılmayı düşün.",
+      "Ruhsal yolculukta paylaşım ve topluluk seni güçlendirir."
     ]
   },
   39: {
     name: "Kupaların Dörtlüsü",
-    keywords: ["içe kapanma", "hoşnutsuzluk", "fırsatları kaçırma", "apati"],
+    keywords: ["içe kapanma", "hoşnutsuzluk", "kaçırılan fırsatlar", "ilgisizlik"],
     upright: [
-      "Dışarıdaki fırsatlara gözlerinizi açın.",
-      "Hoşnutsuzluk sizi körleştirebilir.",
-      "Yeni tekliflere dikkatle bakın.",
-      "Dört kupa önünüzde ama siz üçüne bakıyorsunuz; dördüncüyü görmek için başınızı kaldırın.",
-      "Hayat size sunulanları fark etmenizi bekliyor.",
-      "Sıkılganlık veya monotonluk hissediyorsanız, perspektifinizi değiştirin."
+      "Dışarıdaki fırsatlara gözlerini aç.",
+      "Hoşnutsuzluk seni körleştirebilir.",
+      "Yeni tekliflere dikkatle bak.",
+      "Önünde dört kupa var ama sen yalnızca üçüne bakıyorsun; dördüncüyü görmek için başını kaldır.",
+      "Hayat, sana sunulanları fark etmeni bekliyor.",
+      "Can sıkıntısı ya da tekdüzelik hissediyorsan, bakış açını değiştir."
     ],
     reversed: [
-      "Fırsatları görmeye ve değerlendirmeye başlıyorsunuz.",
-      "Apatiden çıkış yolu görünüyor.",
+      "Fırsatları görmeye ve değerlendirmeye başlıyorsun.",
+      "İlgisizlikten çıkış yolu görünüyor.",
       "Motivasyon yeniden canlanıyor.",
-      "Gözleriniz açılıyor; kaçırılan fırsatlar yeniden beliriyor.",
-      "Uzun süredir ertelediğiniz bir şeye nihayet başlıyorsunuz.",
-      "Motivasyonunuz geri geliyor. Bu enerjiyi iyi değerlendirin."
+      "Gözlerin açılıyor; kaçırılan fırsatlar yeniden beliriyor.",
+      "Uzun süredir ertelediğin bir şeye sonunda başlıyorsun.",
+      "Motivasyonun geri geliyor. Bu enerjiyi iyi değerlendir."
     ],
     advice: [
-      "Kendinizi dış dünyaya açın.",
-      "Mükemmeli beklemek iyiyi kaçırmanıza neden olabilir.",
-      "Yeni bakış açıları edinin.",
-      "Kadim bilgelik uyarır: Açlıktan şikayet eden kişi, sofradaki yemekleri görmezden geliyor olabilir.",
-      "Rutininizi kırın – yeni bir şey deneyin, farklı bir yol yürüyün.",
-      "Hayatınızdaki güzellikleri görmek için bilinçli bir çaba gösterin."
+      "Kendini dış dünyaya aç.",
+      "Mükemmeli beklemek, iyiyi kaçırmana neden olabilir.",
+      "Yeni bakış açıları edin.",
+      "Kadim bilgelik uyarır: Açlıktan yakınan kişi, sofradaki yemekleri görmüyor olabilir.",
+      "Rutinini kır; yeni bir şey dene, farklı bir yoldan yürü.",
+      "Hayatındaki güzellikleri görmek için bilinçli bir çaba göster."
     ],
     loveContext: [
-      "İlişkinizde sıkılma veya hoşnutsuzluk.",
-      "Yeni romantik fırsatları görmezden geliyor olabilirsiniz.",
-      "Mevcut ilişkiye farklı bir gözle bakın.",
-      "Aşkın dördüncü kupası bekliyor ama siz henüz fark etmediniz; gözlerinizi açın.",
-      "İlişkinize taze bir bakış açısı getirin – sürpriz bir aktivite planlayın.",
-      "Aşkta hoşnutsuzluk hissediyorsanız, neyin eksik olduğunu dürüstçe sorgulayın."
+      "İlişkinde sıkılma ya da hoşnutsuzluk.",
+      "Yeni romantik fırsatları görmezden geliyor olabilirsin.",
+      "Mevcut ilişkine farklı bir gözle bak.",
+      "Aşkın dördüncü kupası seni bekliyor ama henüz fark etmedin; gözlerini aç.",
+      "İlişkine taze bir bakış açısı getir; sürpriz bir etkinlik planla.",
+      "Aşkta hoşnutsuzluk hissediyorsan, neyin eksik olduğunu dürüstçe sorgula."
     ],
     careerContext: [
-      "İş tekliflerini veya fırsatları değerlendirin.",
-      "Kariyer sıkıntısı veya monotonluk.",
-      "Yeniliğe açık olun.",
-      "İş dünyasının sunduğu fırsatlar masada; görmezden gelmeyin.",
-      "Sıkıldıysanız, yeni bir proje veya sorumluluk talep edin.",
-      "Kariyer monotonluğu sizi yıpratıyorsa, değişim için harekete geçin."
+      "İş tekliflerini ya da fırsatları değerlendir.",
+      "Kariyerde bıkkınlık ya da tekdüzelik.",
+      "Yeniliğe açık ol.",
+      "İş dünyasının sunduğu fırsatlar masada; onları görmezden gelme.",
+      "Sıkıldıysan, yeni bir proje ya da sorumluluk iste.",
+      "İşindeki tekdüzelik seni yıpratıyorsa, değişim için harekete geç."
     ],
     spiritualContext: [
-      "Ruhsal durgunluk veya ilgisizlik.",
-      "Yeni ruhani yollar keşfetmeyi düşünün.",
-      "İç dünyaya fazla kapanmak dış rehberliği kaçırabilir.",
-      "Ruhun dört duvarı arasında kalmak büyümeyi engeller; kapıyı aralayın.",
-      "Yeni bir ruhsal pratik veya öğreti keşfetmeye açık olun.",
-      "Ruhsal durgunluk sizi rahatsız ediyorsa, bu aslında büyüme isteğinizin işareti."
+      "Ruhsal durgunluk ya da ilgisizlik.",
+      "Yeni ruhsal yollar keşfetmeyi düşün.",
+      "İç dünyana fazla kapanmak, dışarıdan gelen rehberliği kaçırmana yol açabilir.",
+      "Ruhun dört duvarı arasında kalmak büyümeyi engeller; kapıyı arala.",
+      "Yeni bir ruhsal pratiği ya da öğretiyi keşfetmeye açık ol.",
+      "Ruhsal durgunluk seni rahatsız ediyorsa, bu aslında büyüme isteğinin bir işareti."
     ]
   },
   40: {
     name: "Kupaların Beşlisi",
     keywords: ["kayıp", "üzüntü", "hayal kırıklığı", "pişmanlık"],
     upright: [
-      "Kayıp veya hayal kırıklığı acısı hissediyorsunuz.",
-      "Üzüntünüzü yaşayın ama umudunuzu kaybetmeyin.",
-      "Kaybettiklerinize değil, sahip olduklarınıza odaklanın.",
-      "Beş kupadan üçü devrilmiş ama ikisi hâlâ dolu; kayıpların ardındaki armağanları görün.",
-      "Zor bir dönemden geçiyorsunuz ama bu da geçecek.",
-      "Acınızı bastırmayın, yaşayın. Ama unutmayın: hâlâ sahip olduğunuz çok şey var."
+      "Bir kaybın ya da hayal kırıklığının acısını yaşıyorsun.",
+      "Üzüntünü yaşa ama umudunu kaybetme.",
+      "Kaybettiklerine değil, sahip olduklarına odaklan.",
+      "Beş kupadan üçü devrilmiş ama ikisi hâlâ dolu; kayıpların ardındaki armağanları gör.",
+      "Zor bir dönemden geçiyorsun ama bu da geçecek.",
+      "Acını bastırma, yaşa. Ama unutma: Hâlâ sahip olduğun çok şey var."
     ],
     reversed: [
       "Acı azalıyor, iyileşme başlıyor.",
-      "Kaybı kabul etme ve ileri bakma zamanı.",
+      "Kaybı kabul edip ileriye bakma zamanı.",
       "Umut yeniden doğuyor.",
       "Devrilmiş kupaları kaldırma zamanı; iyileşmenin ilk adımları atılıyor.",
-      "Yas süreciniz sona eriyor. İleriye bakmaya hazırsınız.",
-      "İyileşme başlıyor. Kendinize nazik olun bu süreçte."
+      "Yas sürecin sona eriyor. İleriye bakmaya hazırsın.",
+      "İyileşme başlıyor. Bu süreçte kendine nazik ol."
     ],
     advice: [
-      "Yasınızı yaşayın ama orada takılıp kalmayın.",
-      "Hala sahip olduklarınızı görün.",
-      "Yardım ve destek istemekten çekinmeyin.",
+      "Yasını yaşa ama orada takılıp kalma.",
+      "Hâlâ sahip olduklarını gör.",
+      "Yardım ve destek istemekten çekinme.",
       "Kadim bilgelik teselli eder: Her sonbahar bir baharın habercisidir.",
-      "Bir terapist, güvenilir arkadaş veya destek grubuyla konuşun.",
-      "Acı sizi daha güçlü ve empatik yapacak. Bu süreçte kendinize şefkat gösterin."
+      "Bir terapistle, güvendiğin bir arkadaşınla ya da bir destek grubuyla konuş.",
+      "Bu acı seni daha güçlü ve empatik biri yapabilir. Bu süreçte kendine şefkat göster."
     ],
     loveContext: [
-      "Aşkta hayal kırıklığı veya ayrılık acısı.",
-      "Geçmiş ilişkiler üzerinde yas.",
-      "İyileşme için kendinize zaman verin.",
+      "Aşkta hayal kırıklığı ya da ayrılık acısı.",
+      "Geçmiş ilişkilerin yasını tutmak.",
+      "İyileşmek için kendine zaman tanı.",
       "Aşkın beş kupasından bazıları döküldü; ama kalan damlalar yeni bir başlangıç için yeterli.",
-      "Ayrılık acısı doğal. Kendinize iyileşme zamanı tanıyın.",
-      "Kalp kırıklığı sonsuz sürmez. Sevgiyi yeniden bulacaksınız."
+      "Ayrılık acısı doğal. Kendine iyileşmek için zaman tanı.",
+      "Kalp kırıklığı sonsuza kadar sürmez. Sevgiye yeniden yer açabilirsin."
     ],
     careerContext: [
-      "İş kaybı veya hayal kırıklığı.",
+      "İş kaybı ya da hayal kırıklığı.",
       "Başarısızlık hissi geçici.",
-      "Mevcut fırsatları değerlendirin.",
-      "İş dünyasında düşüş dönemleri de kaderin bir parçası; yeniden yükseleceksiniz.",
-      "Bir kariyer hayal kırıklığı yaşadıysanız, bunu öğrenme fırsatı olarak görün.",
-      "Bu dönem geçici. Yetenekleriniz ve deneyimleriniz sizi ileriye taşıyacak."
+      "Elindeki fırsatları değerlendir.",
+      "İş dünyasında düşüş dönemleri de yolun bir parçası; yeniden yükselebilirsin.",
+      "Kariyerinde bir hayal kırıklığı yaşadıysan, bunu bir öğrenme fırsatı olarak gör.",
+      "Bu dönem geçici. Yeteneklerin ve deneyimlerin seni ileriye taşıyacak."
     ],
     spiritualContext: [
-      "Ruhsal karanlık gece döneminden geçiyor olabilirsiniz.",
-      "Kayıplar ruhsal büyümenin parçası olabilir.",
+      "Ruhun karanlık gecesi denen bir dönemden geçiyor olabilirsin.",
+      "Kayıplar ruhsal büyümenin bir parçası olabilir.",
       "Acı, daha derin bir anlayışa kapı açabilir.",
       "Ruhun karanlık gecesinde beş kupanın gözyaşları şifaya dönüşür.",
-      "Acı, ruhsal derinliğinizi artırıyor. Bu süreçten daha güçlü çıkacaksınız.",
-      "Kayıplar ruhsal büyümenin en güçlü katalizörlerinden biridir."
+      "Acı ruhsal derinliğini artırıyor. Bu süreçten daha güçlü çıkabilirsin.",
+      "Kayıplar ruhsal büyümeyi en güçlü tetikleyenlerden biridir."
     ]
   },
   41: {
@@ -2141,154 +2141,154 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["nostalji", "anılar", "geçmiş", "masumiyet"],
     upright: [
       "Güzel anılar ve nostalji dönemi.",
-      "Geçmişten gelen hediyeler veya mesajlar.",
-      "Masumiyet ve sadelik özlemi.",
-      "Altı kupanın çiçekleri geçmişten bugüne uzanıyor; anıların şifası ruhunuzu sarıyor.",
-      "Eski fotoğraflar, mektuplar veya anılar bugün sizi gülümsetecek.",
-      "Geçmişteki güzel anları hatırlamak size güç verecek."
+      "Geçmişten gelen hediyeler ya da mesajlar.",
+      "Masumiyete ve sadeliğe duyulan özlem.",
+      "Altı kupanın çiçekleri geçmişten bugüne uzanıyor; anıların şifası ruhunu sarıyor.",
+      "Eski fotoğraflar, mektuplar ya da anılar bugün yüzünü gülümsetebilir.",
+      "Geçmişteki güzel anları hatırlamak sana güç verebilir."
     ],
     reversed: [
-      "Geçmişe takılıp kalmak ilerlemeyi engelliyor.",
+      "Geçmişe takılıp kalmak ilerlemeni engelliyor.",
       "Nostaljiye aşırı bağlılık.",
-      "Geçmişi idealize etmekten kaçının.",
-      "Anıların zindanı sizi tutuyor; geçmişi onurlandırın ama şimdiye dönün.",
-      "Geçmişi romantize etmek şimdiki anı kaçırmanıza neden olabilir.",
-      "Geçmişe özlem doğal ama bugünün güzellikleri de sizi bekliyor."
+      "Geçmişi idealleştirmekten kaçın.",
+      "Anıların zindanı seni tutsak ediyor; geçmişe saygı göster ama şimdiye dön.",
+      "Geçmişi romantikleştirmek, şimdiki anı kaçırmana neden olabilir.",
+      "Geçmişe özlem doğal ama bugünün güzellikleri de seni bekliyor."
     ],
     advice: [
-      "Güzel anıları onurlandırın ama şimdiki anda yaşayın.",
-      "Çocukluk hatıralarından güç alın.",
-      "Geçmişin size öğrettiklerini takdir edin.",
-      "Kadim zaman bilgeliği: Anılar kökleridir ağacın, dallar ise geleceğe uzanır.",
-      "Nostalji güzel ama dengeli tutun. Bugün de güzel anılar yaratın.",
-      "Geçmişinizle barışık olmak geleceğinizi aydınlatır."
+      "Güzel anıların kıymetini bil ama şimdiki anı yaşa.",
+      "Çocukluk anılarından güç al.",
+      "Geçmişin sana öğrettiklerinin değerini bil.",
+      "Kadim zaman bilgeliği: Anılar ağacın kökleridir, dallar ise geleceğe uzanır.",
+      "Nostalji güzel ama dozunda kalsın. Bugün de güzel anılar biriktir.",
+      "Geçmişinle barışık olmak geleceğini aydınlatır."
     ],
     loveContext: [
-      "Eski bir aşk veya tanıdık yeniden ortaya çıkabilir.",
-      "İlişkinizde nostaljik anıları paylaşın.",
-      "Romantizmin masumane yönlerini canlandırın.",
-      "Aşkın nostalji kupası tatıyor; eski bir sevgili veya anı yeniden canlanabilir.",
-      "Partnerinizle 'ilk' anılarınızı hatırlayın – bu bağınızı güçlendirir.",
-      "Geçmiş ilişkilerden öğrendikleriniz bugünkü sevginizi daha güçlü kılıyor."
+      "Eski bir aşk ya da tanıdık biri yeniden karşına çıkabilir.",
+      "İlişkinizdeki nostaljik anıları paylaşın.",
+      "Romantizmin masum yanlarını yeniden canlandır.",
+      "Aşkın nostalji kupası taşıyor; eski bir sevgili ya da bir anı yeniden canlanabilir.",
+      "Partnerinle 'ilk'lerinizi hatırlayın; bu bağınızı güçlendirir.",
+      "Geçmiş ilişkilerden öğrendiklerin bugünkü sevgini daha da güçlü kılıyor."
     ],
     careerContext: [
-      "Geçmiş başarılar size ilham verebilir.",
-      "Eski iş bağlantıları yeniden canlanabilir.",
-      "Deneyimlerinizden güç alın.",
-      "İş dünyasının eski sayfaları yeniden açılıyor; geçmiş bağlantılar kapılar açabilir.",
-      "Eski bir meslektaşla yeniden bağlantı kurmak yeni fırsatlar doğurabilir.",
-      "Geçmiş deneyimleriniz bugünkü başarınızın temelidir."
+      "Geçmişteki başarılar sana ilham verebilir.",
+      "Eski iş bağlantıların yeniden canlanabilir.",
+      "Deneyimlerinden güç al.",
+      "İş dünyasının eski sayfaları yeniden açılıyor; geçmişteki bağlantılar kapılar açabilir.",
+      "Eski bir meslektaşınla yeniden iletişim kurmak yeni fırsatlar doğurabilir.",
+      "Geçmiş deneyimlerin bugünkü başarının temelidir."
     ],
     spiritualContext: [
       "Ruhsal köklere dönüş.",
-      "Çocukluk ruhsallığını yeniden keşfetme.",
-      "Geçmiş yaşamlar veya karmik bağlantılara dikkat.",
-      "Ruhun anı defteri açılıyor; geçmiş yaşamların izi bugünkü yolunuzu aydınlatır.",
-      "Çocukluğunuzdaki merak ve hayranlık duygusunu yeniden keşfedin.",
-      "Ruhsal köklerinize dönmek size derin bir huzur verecek."
+      "Çocukluktaki ruhsallığı yeniden keşfetmek.",
+      "Geçmiş yaşamlar ya da karmik bağlar öne çıkıyor.",
+      "Ruhun anı defteri açılıyor; geçmiş yaşamların izleri bugünkü yolunu aydınlatıyor.",
+      "Çocukluğundaki merak ve hayranlık duygusunu yeniden keşfet.",
+      "Ruhsal köklerine dönmek sana derin bir huzur verebilir."
     ]
   },
   42: {
     name: "Kupaların Yedilisi",
-    keywords: ["hayaller", "seçenekler", "illüzyon", "fantezi"],
+    keywords: ["hayaller", "seçenekler", "yanılsama", "fantezi"],
     upright: [
-      "Birçok seçenek ve olasılık önünüzde.",
-      "Hayaller ve fanteziler cazip ama gerçekçi olun.",
-      "Karar vermeden önce netlik kazanın.",
+      "Önünde birçok seçenek ve olasılık var.",
+      "Hayaller ve fanteziler cazip ama ayağını yere bas.",
+      "Karar vermeden önce kafanı netleştir.",
       "Yedi kupa yedi farklı düş sunuyor; hangisi gerçek, hangisi serap – ayırt etme zamanı.",
-      "Hayal kurmak güzel ama hangi hayalin peşinden koşacağınızı seçin.",
-      "Seçenekler bolken kafanız karışabilir. Bir adım geri atın ve kalbinizi dinleyin."
+      "Hayal kurmak güzel ama hangi hayalin peşinden koşacağını seç.",
+      "Seçenekler bolken kafan karışabilir. Bir adım geri çekil ve kalbini dinle."
     ],
     reversed: [
       "Gerçekçi olmayan hayallerden uyanış.",
       "Karar verme zamanı geldi.",
-      "İllüzyonlar dağılıyor.",
-      "Düş bulutları dağılıyor; gerçeklik tüm netliğiyle kendini gösteriyor.",
-      "Artık hayal kurmayı bırakıp eyleme geçme zamanı.",
-      "Gerçekçi olmayan beklentilerden kurtulmak sizi rahatlatacak."
+      "Yanılsamalar dağılıyor.",
+      "Düş bulutları dağılıyor; gerçek tüm açıklığıyla kendini gösteriyor.",
+      "Artık hayal kurmayı bırakıp harekete geçme zamanı.",
+      "Gerçekçi olmayan beklentilerden kurtulmak seni rahatlatabilir."
     ],
     advice: [
-      "Hayallerinizi gerçekçi bir şekilde değerlendirin.",
-      "Her şeyi isteyemezsiniz, öncelikleri belirleyin.",
-      "Karar vermek için daha fazla bilgi edinin.",
-      "Kadim orakel uyarır: Yedi yoldan birini seçmemek, hiçbirine varamamak demektir.",
-      "Bir karar matrisi oluşturun: Her seçeneğin artıları ve eksileri neler?",
-      "Mükemmel seçim diye bir şey yoktur. En uygun olanı seçin ve ilerleyin."
+      "Hayallerini gerçekçi bir gözle değerlendir.",
+      "Her şeyi birden isteyemezsin; önceliklerini belirle.",
+      "Karar vermeden önce daha fazla bilgi topla.",
+      "Kadim kâhin uyarır: Yedi yoldan birini seçmemek, hiçbirine varamamak demektir.",
+      "Bir artı-eksi listesi çıkar: Her seçeneğin artıları ve eksileri neler?",
+      "Mükemmel seçim diye bir şey yoktur. Sana en uygun olanı seç ve yoluna devam et."
     ],
     loveContext: [
-      "Aşkta birden fazla seçenek veya kararsızlık.",
-      "Romantik illüzyonlara dikkat.",
-      "Gerçek aşkı fanteziden ayırt edin.",
-      "Aşkın yedi hayali sisi ile sarılmış; gerçek sevgiyi illüzyondan ayırt edin.",
-      "Birden fazla kişiyle ilgileniyorsanız, ne istediğinizi netleştirin.",
-      "Romantik fanteziler güzel ama gerçek bağlantı çok daha değerli."
+      "Aşkta birden fazla seçenek ya da kararsızlık.",
+      "Romantik yanılsamalara dikkat.",
+      "Gerçek aşkı fanteziden ayırt et.",
+      "Aşkın yedi hayali sisle sarılı; gerçek sevgiyi yanılsamadan ayır.",
+      "Birden fazla kişiyle ilgileniyorsan, ne istediğini netleştir.",
+      "Romantik fanteziler güzel ama gerçek bir bağ çok daha değerli."
     ],
     careerContext: [
-      "Birden fazla kariyer seçeneği önünüzde.",
-      "Hayali projeler mi gerçekçi hedefler mi?",
-      "Karar vermek için araştırma yapın.",
-      "İş dünyasının yedi kapısı açık; ama hepsinden aynı anda geçemezsiniz.",
-      "Kariyer seçeneklerinizi değerlendirin ve bir mentor'dan fikir alın.",
-      "Hangi fırsatın gerçekçi olduğunu değerlendirin ve ona odaklanın."
+      "Önünde birden fazla kariyer seçeneği var.",
+      "Hayali projeler mi, gerçekçi hedefler mi?",
+      "Karar vermeden önce araştır.",
+      "İş dünyasının yedi kapısı açık; ama hepsinden aynı anda geçemezsin.",
+      "Kariyer seçeneklerini tart ve bir mentordan fikir al.",
+      "Hangi fırsatın gerçekçi olduğunu değerlendir ve ona odaklan."
     ],
     spiritualContext: [
       "Ruhsal yolda birçok olasılık.",
-      "İllüzyon ve gerçek arasında ayrım yapın.",
-      "Meditasyonla netlik kazanın.",
-      "Ruhun yedi perdesi aralanıyor; illüzyonun ötesinde gerçek aydınlanma sizi bekliyor.",
-      "Farklı ruhsal yollar arasında kararsızsanız, kalbinizin sesini dinleyin.",
-      "Ruhsal netlik için meditasyon ve sessizlik pratiği yapın."
+      "Yanılsamayla gerçeği birbirinden ayır.",
+      "Meditasyonla zihnini berraklaştır.",
+      "Ruhun yedi perdesi aralanıyor; yanılsamanın ötesinde gerçek aydınlanma seni bekliyor.",
+      "Farklı ruhsal yollar arasında kararsızsan, kalbinin sesini dinle.",
+      "Ruhsal berraklık için meditasyona ve sessizliğe zaman ayır."
     ]
   },
   43: {
     name: "Kupaların Sekizlisi",
-    keywords: ["terk etme", "hayal kırıklığı", "arayış", "geçiş"],
+    keywords: ["geride bırakma", "hayal kırıklığı", "arayış", "geçiş"],
     upright: [
       "Artık işe yaramayanı geride bırakma zamanı.",
-      "Daha derin anlam arayışıyla yola çıkıyorsunuz.",
+      "Daha derin bir anlam arayışıyla yola çıkıyorsun.",
       "Zor bir veda ama gerekli.",
-      "Sekiz kupa geride kalıyor; ruhunuz daha derin sulara yüzmeye hazır.",
-      "Artık size hizmet etmeyen şeyleri bırakma cesaretini gösterin.",
+      "Sekiz kupa geride kalıyor; ruhun daha derin sulara açılmaya hazır.",
+      "Artık sana iyi gelmeyen şeyleri bırakma cesaretini göster.",
       "Veda acı verebilir ama bazen büyümenin tek yolu budur."
     ],
     reversed: [
-      "Bırakmaktan korku veya takılıp kalma.",
-      "Değişime direniş.",
-      "Kalmak mı gitmek mi kararsızlığı.",
-      "Kupalar sizi tutuyor; bırakma cesaretini henüz bulamadınız ama bulacaksınız.",
-      "Değişimden korkmak doğal ama yerinde saymak sizi mutlu etmiyor.",
-      "Karar vermek zor olabilir. Kendinize zaman tanıyın ama ertelemeyin."
+      "Bırakmaktan korkma ya da takılıp kalma.",
+      "Değişime direnç.",
+      "Kalmakla gitmek arasında kararsızlık.",
+      "Kupalar seni tutuyor; bırakma cesaretini henüz bulamadın ama bulabilirsin.",
+      "Değişimden korkmak doğal ama yerinde saymak seni mutlu etmiyor.",
+      "Karar vermek zor olabilir. Kendine zaman tanı ama ertelemeye de kaçma."
     ],
     advice: [
-      "Cesaretinizi toplayın ve ilerleyin.",
-      "Bazen ayrılık büyümenin parçasıdır.",
-      "Daha derin bir şeyler arayın.",
-      "Kadim gezgin bilgeliği: Eski limanı terk etmeden yeni kıtalara ulaşamazsınız.",
-      "Bırakmanız gereken şeylerin bir listesini yapın ve cesurca harekete geçin.",
+      "Cesaretini topla ve yoluna devam et.",
+      "Bazen ayrılık büyümenin bir parçasıdır.",
+      "Daha derin bir şeyin peşine düş.",
+      "Kadim gezginlerin bilgeliği: Eski limandan ayrılmadan yeni kıyılara ulaşamazsın.",
+      "Bırakman gereken şeylerin bir listesini yap ve cesurca harekete geç.",
       "Geride bırakmak kaybetmek değil, yer açmaktır."
     ],
     loveContext: [
-      "Bir ilişkiden ayrılma veya uzaklaşma.",
-      "Duygusal olarak daha fazlasını arıyorsunuz.",
-      "Kırık bir kalpten yürüyerek uzaklaşma cesareti.",
-      "Aşkın sekiz kupası geride kalıyor; kalbiniz daha derin bir bağlantı arıyor.",
-      "Toksik veya tatmin etmeyen bir ilişkiden ayrılma cesareti gösterin.",
-      "Ayrılık kararı vermek acı verir ama bazen kendinize vereceğiniz en büyük hediyedir."
+      "Bir ilişkiden ayrılma ya da uzaklaşma.",
+      "Duygusal olarak daha fazlasını arıyorsun.",
+      "Kırık bir kalbi arkanda bırakıp yürüme cesareti.",
+      "Aşkın sekiz kupası geride kalıyor; kalbin daha derin bir bağ arıyor.",
+      "Zehirli ya da seni tatmin etmeyen bir ilişkiden ayrılma cesaretini göster.",
+      "Ayrılık kararı vermek acı verir ama bazen kendine verebileceğin en büyük hediyedir."
     ],
     careerContext: [
-      "Artık tatmin etmeyen bir işi bırakma.",
+      "Artık tatmin etmeyen bir işi bırakmak.",
       "Daha anlamlı bir kariyer arayışı.",
-      "Değişim için cesaret gerekli.",
-      "İş dünyasının eski sahnesini terk ediyorsunuz; yeni bir sahne sizi bekliyor.",
-      "İşinizden memnun değilseniz, alternatiflerinizi araştırmaya başlayın.",
+      "Değişim için cesaret gerekiyor.",
+      "İş dünyasındaki eski sahneyi geride bırakıyorsun; yeni bir sahne seni bekliyor.",
+      "İşinden memnun değilsen, alternatiflerini araştırmaya başla.",
       "Kariyer değişikliği korkutucu olabilir ama büyümenin anahtarıdır."
     ],
     spiritualContext: [
-      "Eski inançları veya pratikleri geride bırakma.",
-      "Daha derin ruhani arayış.",
+      "Eski inançları ya da alışkanlıkları geride bırakma.",
+      "Daha derin bir ruhsal arayış.",
       "Ruhsal yolculukta yeni bir sayfa.",
-      "Ruhun eski kıyafetleri çıkarılıyor; daha otantik bir benliğe doğru yürüyüş başlıyor.",
-      "Artık size hizmet etmeyen ruhsal pratikleri bırakın ve yeni yollar keşfedin.",
+      "Ruh eski kıyafetlerini çıkarıyor; daha sahici bir benliğe doğru yürüyüş başlıyor.",
+      "Artık sana iyi gelmeyen ruhsal pratikleri bırak ve yeni yollar keşfet.",
       "Ruhsal büyüme bazen geride bırakmayı gerektirir. Bu cesaret takdire değer."
     ]
   },
@@ -2296,104 +2296,104 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     name: "Kupaların Dokuzlusu",
     keywords: ["dileklerin gerçekleşmesi", "tatmin", "mutluluk", "bolluk"],
     upright: [
-      "Dilekleriniz gerçekleşiyor! Tatmin ve mutluluk.",
+      "Dileklerin gerçekleşiyor! Tatmin ve mutluluk.",
       "Duygusal bolluk ve huzur dönemi.",
-      "İstediğiniz şeylerin tadını çıkarın.",
-      "Dokuz kupanın bolluğu taşıyor; evrenin armağanları önünüzde serili.",
-      "Çok istediğiniz bir şey gerçekleşmek üzere. Kutlayın!",
-      "Mutluluk hakkınız. Başarılarınızın tadını çıkarmaktan çekinmeyin."
+      "İstediğin şeylerin tadını çıkar.",
+      "Dokuz kupa bolluktan taşıyor; evrenin armağanları önünde serili.",
+      "Çok istediğin bir şey gerçekleşmek üzere olabilir. Kutla!",
+      "Mutluluk senin de hakkın. Başarılarının tadını çıkarmaktan çekinme."
     ],
     reversed: [
-      "Materyalist tatmin ruhsal boşluğu doldurmaz.",
-      "İsteklerin gerçekleşmesine rağmen mutsuzluk.",
-      "Gerçek mutluluğu sorgulayın.",
-      "Dokuz kupa dolu ama susuzluk dinmiyor; gerçek tatminin kaynağını sorgulayın.",
-      "Her şeye sahip olsanız bile mutlu değilseniz, neyin eksik olduğunu araştırın.",
-      "Dışarıdan her şey mükemmel görünebilir ama iç dünyanıza kulak verin."
+      "Maddi doyum ruhsal boşluğu doldurmaz.",
+      "Dilekler gerçekleşse de içte bir mutsuzluk.",
+      "Gerçek mutluluğun ne olduğunu sorgula.",
+      "Dokuz kupa dolu ama susuzluk dinmiyor; gerçek doyumun kaynağını sorgula.",
+      "Her şeye sahip olduğun hâlde mutlu değilsen, neyin eksik olduğuna bak.",
+      "Dışarıdan her şey kusursuz görünebilir ama iç dünyana kulak ver."
     ],
     advice: [
-      "Minnettarlığı pratik edin.",
-      "Başarılarınızı kutlayın.",
-      "Gerçek tatminin ne olduğunu sorgulayın.",
+      "Şükretmeyi alışkanlık hâline getir.",
+      "Başarılarını kutla.",
+      "Gerçek tatminin senin için ne olduğunu sorgula.",
       "Kadim bilgelik öğretir: Gerçek zenginlik kalbin doymasıdır, kupanın dolması değil.",
-      "Her gün üç şey için minnettarlık ifade edin – bu alışkanlık mutluluğu artırır.",
-      "Başarılarınızı küçümsemeyin. Her birini hak ettiniz."
+      "Her gün minnettar olduğun üç şeyi yaz – bu alışkanlık mutluluğu artırır.",
+      "Başarılarını küçümseme. Her birini hak ettin."
     ],
     loveContext: [
       "Aşkta mutluluk ve tatmin.",
-      "İlişki dilekleriniz gerçekleşiyor.",
+      "İlişkiyle ilgili dileklerin gerçekleşiyor.",
       "Romantik hayaller gerçek oluyor.",
-      "Aşkın dokuz kupası neşeyle dolup taşıyor; romantik dilekleriniz gerçek oluyor.",
-      "İlişkinizde çok güzel bir dönemden geçiyorsunuz. Bu anların kıymetini bilin.",
-      "Sevginiz karşılık buluyor. Bu mutluluğu hak ediyorsunuz."
+      "Aşkın dokuz kupası neşeyle dolup taşıyor; romantik dileklerin gerçeğe dönüşüyor.",
+      "İlişkinde çok güzel bir dönemden geçiyorsun. Bu anların kıymetini bil.",
+      "Sevgin karşılık buluyor. Bu mutluluğu hak ediyorsun."
     ],
     careerContext: [
-      "Kariyer hedeflerinize ulaştınız.",
-      "Profesyonel başarı ve tanınma.",
+      "Kariyer hedeflerine ulaştın.",
+      "Profesyonel başarı ve takdir.",
       "İş memnuniyeti yüksek.",
-      "İş dünyasının dokuz kupası başarıyla dolu; emekleriniz meyvelerini veriyor.",
-      "Kariyer hedefinize ulaştıysanız, bir an durun ve tadını çıkarın.",
-      "Profesyonel başarılarınız hak edilmiş. Kendinizle gurur duyun."
+      "İş dünyasının dokuz kupası başarıyla dolu; emeklerinin meyvesini topluyorsun.",
+      "Kariyer hedefine ulaştıysan, bir an dur ve tadını çıkar.",
+      "Profesyonel başarılarını hak ettin. Kendinle gurur duy."
     ],
     spiritualContext: [
-      "Ruhsal tatmin ve huzur.",
-      "Evrenle uyum içindesiniz.",
+      "Ruhsal doyum ve huzur.",
+      "Evrenle uyum içindesin.",
       "Dileklerin gücüne tanıklık.",
-      "Ruhun dokuz kupası ilahi bolluğun yansıması; evrenle tam bir uyum içindesiniz.",
-      "Ruhsal pratiğiniz meyvelerini veriyor. Bu huzurun tadını çıkarın.",
-      "Evrenle uyum içinde olduğunuzda, dilekler kendiliğinden gerçekleşir."
+      "Ruhun dokuz kupası ilahi bolluğun yansıması; evrenle tam bir uyum içindesin.",
+      "Ruhsal pratiğin meyvesini veriyor. Bu huzurun tadını çıkar.",
+      "Evrenle uyum içinde olduğunda dilekler kendiliğinden yerini bulur."
     ]
   },
   45: {
     name: "Kupaların Onlusu",
     keywords: ["mutluluk", "aile", "uyum", "duygusal doyum"],
     upright: [
-      "Aile ve ilişkilerde derin mutluluk.",
+      "Ailede ve ilişkilerde derin bir mutluluk.",
       "Duygusal doyum ve bütünlük.",
-      "Hayatınızdaki sevgiyi kutlayın.",
+      "Hayatındaki sevgiyi kutla.",
       "On kupanın gökkuşağı ailenin üzerinde parlıyor; duygusal cennetin kapıları açık.",
-      "Ailevi ve duygusal hayatınız şu an harika. Bu anın tadını çıkarın.",
-      "Sevdiklerinizle birlikte olmanın verdiği huzur, en büyük zenginliktir."
+      "Aile hayatın ve duygusal dünyan şu an çok güzel bir yerde. Bu anın tadını çıkar.",
+      "Sevdiklerinle birlikte olmanın verdiği huzur, en büyük zenginliktir."
     ],
     reversed: [
-      "Aile sorunları veya uyumsuzluk.",
-      "İdeal mutluluğun altında kalan gerçeklik.",
+      "Aile sorunları ya da uyumsuzluk.",
+      "Kusursuz görünen mutluluğun altındaki gerçek.",
       "Duygusal bağlarda çatlaklar.",
       "Gökkuşağının renkleri solmuş olabilir; aile bağlarını yeniden boyama zamanı.",
       "Aile içi gerilimler çözüm bekliyor.",
-      "İdeal aile imajının peşinde koşmak yerine, gerçek bağlantıları güçlendirin."
+      "Kusursuz aile görüntüsünün peşinden koşmak yerine gerçek bağları güçlendir."
     ],
     advice: [
-      "Sevdiklerinize minnettarlığınızı gösterin.",
-      "Aile bağlarını güçlendirin.",
-      "Mutluluğu küçük anlarla inşa edin.",
+      "Sevdiklerine ne kadar minnettar olduğunu göster.",
+      "Aile bağlarını güçlendir.",
+      "Mutluluğu küçük anlarla inşa et.",
       "Kadim aile bilgeliği: Ev dört duvar değil, sevgiyle dolu kalplerin buluştuğu yerdir.",
-      "Bugün sevdiklerinize 'sizi seviyorum' deyin. Bu basit söz dünyaları değiştirir.",
-      "Mükemmel aile yoktur ama sevgi dolu aile vardır. Sizinkine değer verin."
+      "Bugün sevdiklerine 'sizi seviyorum' de. Bu basit söz çok şey değiştirir.",
+      "Kusursuz aile yoktur ama sevgi dolu aile vardır. Kendi aileni değerli bil."
     ],
     loveContext: [
-      "İlişkinizde derin mutluluk ve uyum.",
-      "Aile kurma veya genişletme zamanı.",
+      "İlişkinde derin mutluluk ve uyum.",
+      "Aile kurma ya da aileyi büyütme zamanı.",
       "Koşulsuz sevgi ve destek.",
-      "Aşkın on kupası gökkuşağıyla dans ediyor; ebedi bağın zamanı geldi.",
-      "İlişkiniz çok güzel bir noktada. Birlikte geleceğe bakın.",
-      "Koşulsuz sevgi en büyük hediye. Onu verin ve alın."
+      "Aşkın on kupası gökkuşağıyla dans ediyor; kalıcı bir bağın zamanı gelmiş olabilir.",
+      "İlişkin çok güzel bir noktada. Geleceğe birlikte bakın.",
+      "Koşulsuz sevgi en büyük hediyedir. Onu hem ver hem de kabul et."
     ],
     careerContext: [
-      "İş-aile dengesi mükemmel.",
-      "Çalışma ortamı aile gibi hissettiriyor.",
-      "Kariyer ve özel yaşam uyum içinde.",
-      "İş ve ev hayatının uyumu on kupada taçlanıyor; her alanda tatmin var.",
-      "İş-yaşam dengesini başarıyla kurmuşsunuz. Bu dengeyi koruyun.",
-      "İş yerinizde aile sıcaklığı hissediyorsanız, doğru yerdesiniz."
+      "İş ile aile arasında güzel bir denge.",
+      "Çalışma ortamı aile sıcaklığında.",
+      "Kariyer ve özel hayat uyum içinde.",
+      "İş ve ev hayatının uyumu on kupada taçlanıyor; her alanda doyum var.",
+      "İş-yaşam dengesini başarıyla kurmuşsun. Bu dengeyi koru.",
+      "İş yerinde aile sıcaklığı hissediyorsan, doğru yerdesin."
     ],
     spiritualContext: [
-      "Ruhsal aile veya topluluk bağları.",
-      "Evrensel sevgi ve birlik hissi.",
-      "Kalbin tam olarak açıldığı dönem.",
-      "Ruhun on kupası kozmik ailenin sevgisiyle dolup taşıyor; evrensel birlik hissi.",
-      "Ruhsal topluluğunuzla bağınız derinleşiyor.",
-      "Kalp çakranız tamamen açık. Bu evrensel sevgiyi hissedin ve paylaşın."
+      "Ruhsal aile ya da toplulukla kurulan bağlar.",
+      "Evrensel sevgi ve birlik duygusu.",
+      "Kalbin tamamen açıldığı bir dönem.",
+      "Ruhun on kupası kozmik ailenin sevgisiyle dolup taşıyor; evrensel bir birlik duygusu.",
+      "Ruhsal topluluğunla bağın derinleşiyor.",
+      "Kalp çakran tamamen açık. Bu evrensel sevgiyi hisset ve paylaş."
     ]
   },
   46: {
@@ -2401,155 +2401,155 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["yaratıcılık", "hassasiyet", "hayal gücü", "duygusal mesajlar"],
     upright: [
       "Yaratıcı ilham ve duygusal hassasiyet.",
-      "İçsel çocuğunuzla bağlantı kurun.",
-      "Güzel haberler veya duygusal mesajlar geliyor.",
-      "Suyun genç elçisi duygusal bir mesaj taşıyor; sezgileriniz özellikle keskin.",
-      "Yaratıcı bir fikir veya duygusal bir sürpriz yolda.",
-      "Hassasiyetiniz bir güçtür. Onu kucaklayın."
+      "İçindeki çocukla bağ kur.",
+      "Güzel haberler ya da duygusal mesajlar yolda olabilir.",
+      "Suyun genç habercisi duygusal bir mesaj taşıyor; sezgilerin şu sıralar çok keskin.",
+      "Yaratıcı bir fikir ya da duygusal bir sürpriz yolda.",
+      "Hassasiyetin bir güçtür. Onu kucakla."
     ],
     reversed: [
-      "Duygusal olgunlaşmamışlık.",
-      "Aşırı hassasiyet veya hayal dünyasına kaçış.",
-      "Yaratıcı engeller.",
-      "Suyun genç elçisi yolunu kaybetmiş; duygusal olgunlaşma için zaman gerekli.",
-      "Hayal dünyasına fazla kapanmak gerçeklikten kopmanıza neden olabilir.",
-      "Aşırı hassasiyetiniz sizi yoruyor olabilir. Duygusal sınırlar koymayı öğrenin."
+      "Duygusal olgunluk eksikliği.",
+      "Aşırı hassasiyet ya da hayal dünyasına kaçış.",
+      "Yaratıcı tıkanıklık.",
+      "Suyun genç habercisi yolunu kaybetmiş; duygusal olgunlaşma için zamana ihtiyaç var.",
+      "Hayal dünyasına fazla kapanmak gerçeklikten kopmana yol açabilir.",
+      "Aşırı hassasiyetin seni yoruyor olabilir. Duygusal sınırlar koymayı öğren."
     ],
     advice: [
-      "Yaratıcılığınızı ifade edin.",
-      "Duygusal sezgilerinize güvenin.",
-      "İç çocuğunuzla oynayın.",
-      "Kadim su bilgeliği: En derin sular en sessiz akar; hassasiyetiniz gücünüzdür.",
-      "Bir sanat formu deneyin – resim, şiir, müzik. Yaratıcılık ruhunuzu besler.",
-      "İç çocuğunuzun neşesini ve merakını yeniden keşfedin."
+      "Yaratıcılığını ifade et.",
+      "Duygusal sezgilerine güven.",
+      "İçindeki çocukla oyna.",
+      "Kadim su bilgeliği: En derin sular en sessiz akar; hassasiyetin senin gücündür.",
+      "Bir sanat dalı dene – resim, şiir, müzik. Yaratıcılık ruhunu besler.",
+      "İçindeki çocuğun neşesini ve merakını yeniden keşfet."
     ],
     loveContext: [
-      "Romantik mesajlar veya jestler.",
+      "Romantik mesajlar ya da jestler.",
       "Genç ve taze bir aşk enerjisi.",
       "Duygusal açıklık ve hassasiyet.",
-      "Aşkın genç elçisi tatlı bir mesaj taşıyor; romantik bir sürpriz kapıda.",
-      "Duygularınızı bir mektup veya mesajla ifade edin.",
-      "Aşkta savunmasız olmak cesaret ister ama gerçek bağlantıyı mümkün kılar."
+      "Aşkın genç habercisi tatlı bir mesaj taşıyor; romantik bir sürpriz kapıda olabilir.",
+      "Duygularını bir mektupla ya da mesajla ifade et.",
+      "Aşkta kırılganlığını göstermek cesaret ister ama gerçek bir bağı mümkün kılar."
     ],
     careerContext: [
       "Yaratıcı projeler ve fikirler.",
-      "Sanata veya duygusal zekaya dayalı işler.",
+      "Sanata ya da duygusal zekâya dayalı işler.",
       "Yeni ve taze bir bakış açısı.",
       "İş dünyasının genç sanatçısı yaratıcı çözümler sunuyor.",
-      "Yaratıcı bir sunum veya proje fikri hazırlayın.",
-      "Taze bakış açınız takımınız için çok değerli."
+      "Yaratıcı bir sunum ya da proje fikri hazırla.",
+      "Taze bakış açın ekibin için çok değerli."
     ],
     spiritualContext: [
-      "Ruhsal mesajlar veya vizyonlar.",
+      "Ruhsal mesajlar ya da imgeler.",
       "Sezgisel yeteneklerin gelişimi.",
       "Meditasyonda yaratıcı içgörüler.",
-      "Ruhun genç dalıcısı derin sularda hazineler buluyor; sezgisel yetenekleriniz açılıyor.",
-      "Rüyalarınıza ve sezgilerinize dikkat edin – önemli mesajlar taşıyorlar.",
-      "Sezgisel yetenekleriniz gelişiyor. Bu armağanı besleyin."
+      "Ruhun genç dalgıcı derin sularda hazineler buluyor; sezgisel yeteneklerin açılıyor.",
+      "Rüyalarına ve sezgilerine dikkat et – önemli mesajlar taşıyor olabilirler.",
+      "Sezgisel yeteneklerin gelişiyor. Bu armağanı besle."
     ]
   },
   47: {
     name: "Kupaların Şövalyesi",
     keywords: ["romantizm", "çekicilik", "yaratıcılık", "düşler"],
     upright: [
-      "Romantik ve çekici bir enerji yayıyorsunuz.",
-      "Duygularınızın peşinden gidin.",
-      "Yaratıcı ve duygusal girişimler başarılı.",
-      "Suyun şövalyesi beyaz atıyla geliyor; romantik bir rüya gerçeğe dönüşüyor.",
-      "Çekiciliğiniz ve karizmanız bugün tavan yapıyor.",
-      "Duygularınızı ifade etmekten çekinmeyin. Gerçeklik romantizmi güçlendirir."
+      "Romantik ve çekici bir enerji yayıyorsun.",
+      "Duygularının peşinden git.",
+      "Yaratıcı ve duygusal girişimler için iyi bir dönem.",
+      "Suyun şövalyesi beyaz atıyla geliyor; romantik bir düş gerçeğe dönüşebilir.",
+      "Çekiciliğin ve karizman bugün zirvede.",
+      "Duygularını ifade etmekten çekinme. İçtenlik romantizmi güçlendirir."
     ],
     reversed: [
       "Gerçeklikten kopuk romantizm.",
-      "Duygusal manipülasyon veya aldatma.",
-      "Vaatler yerine getirilmiyor.",
+      "Duygusal manipülasyon ya da aldatma.",
+      "Verilen sözler tutulmuyor.",
       "Suyun şövalyesi yolunu kaybetmiş; romantik hayaller gerçeklikle çarpışıyor.",
-      "Boş vaatlere veya aşırı idealize edilmiş kişilere dikkat edin.",
-      "Duygusal manipülasyona maruz kalıyorsanız, sınırlarınızı koruyun."
+      "Boş vaatlere ya da fazlasıyla idealleştirdiğin kişilere dikkat et.",
+      "Duygusal manipülasyona maruz kalıyorsan, sınırlarını koru."
     ],
     advice: [
-      "Kalbinizi takip edin ama gerçekçi kalın.",
-      "Romantizmi günlük hayata taşıyın.",
-      "Yaratıcı tutkularınızı ifade edin.",
+      "Kalbinin sesini dinle ama gerçekçi kal.",
+      "Romantizmi gündelik hayata taşı.",
+      "Yaratıcı tutkularını ifade et.",
       "Kadim aşk bilgeliği: Gerçek romantizm, sıradan anları olağanüstü kılma sanatıdır.",
-      "Küçük romantik jestler büyük etki yaratır. Bugün bir tane yapın.",
-      "Romantizm harika ama ayaklarınız yerde kalsın. Gerçek aşk pratiktir de."
+      "Küçük romantik jestler büyük etki yaratır. Bugün bir tane yap.",
+      "Romantizm harika ama ayakların yere bassın. Gerçek aşk aynı zamanda gündelik emektir."
     ],
     loveContext: [
-      "Romantik bir teklif veya jest.",
-      "İdeal aşık enerjisi yaklaşıyor.",
+      "Romantik bir teklif ya da jest.",
+      "İdeal âşık enerjisi yaklaşıyor.",
       "Duygusal bağlar derinleşiyor.",
-      "Aşkın beyaz şövalyesi geliyor; kalbinizi çalacak biri ufukta görünüyor.",
-      "Partnerinize sürpriz bir romantik jest yapın.",
-      "Aşkta yeni bir derinlik yaşamaya hazırsınız."
+      "Aşkın beyaz şövalyesi geliyor; kalbini çalabilecek biri ufukta görünebilir.",
+      "Partnerine romantik bir sürpriz yap.",
+      "Aşkta yeni bir derinlik yaşamaya hazırsın."
     ],
     careerContext: [
-      "Sanatsal veya yaratıcı kariyer fırsatları.",
-      "İş ilişkilerinde duygusal zeka önemli.",
-      "Tutkulu projeler başarı getirir.",
+      "Sanatsal ya da yaratıcı kariyer fırsatları.",
+      "İş ilişkilerinde duygusal zekâ önemli.",
+      "Tutkuyla yürütülen projeler başarı getirebilir.",
       "İş dünyasının yaratıcı şövalyesi yeni fikirlerle geliyor.",
-      "Yaratıcı bir kariyer hamlesi düşünüyorsanız, şimdi harekete geçin.",
-      "Tutkuyla bağlandığınız projeler en iyi sonuçları verir."
+      "Yaratıcı bir kariyer hamlesi düşünüyorsan, şimdi harekete geç.",
+      "Tutkuyla bağlandığın projeler genellikle en iyi sonuçları verir."
     ],
     spiritualContext: [
-      "Kalpten gelen ruhsal yolculuk.",
-      "Aşk ve şefkat temelli ruhsallık.",
+      "Kalpten gelen bir ruhsal yolculuk.",
+      "Sevgi ve şefkate dayalı bir ruhsallık.",
       "Sezgisel yetenekler güçleniyor.",
       "Ruhun romantik şövalyesi kalp yolculuğunda ilerliyor; sevgi en yüksek ruhsal güçtür.",
-      "Bhakti (sevgi) yolunu keşfedin – aşkla ruhsallık birleşir.",
-      "Ruhsal yolculuğunuzda kalp merkezinizi açık tutun."
+      "Bhakti (sevgi) yolunu keşfet – burada aşk ile ruhsallık birleşir.",
+      "Ruhsal yolculuğunda kalp merkezini açık tut."
     ]
   },
   48: {
     name: "Kupaların Kraliçesi",
-    keywords: ["şefkat", "sezgi", "duygusal zeka", "empati"],
+    keywords: ["şefkat", "sezgi", "duygusal zekâ", "empati"],
     upright: [
       "Derin şefkat ve duygusal bilgelik.",
-      "Sezgileriniz çok güçlü, onlara güvenin.",
-      "Başkalarına şifa verme yeteneğiniz var.",
-      "Suyun kraliçesi tahtında oturuyor; duygusal bilgeliğiniz ve sezgileriniz doruklarda.",
-      "Empatik yetenekleriniz bugün özellikle güçlü.",
-      "İçinizdeki şifacı uyanıyor. Bu güçle başkalarına da dokunabilirsiniz."
+      "Sezgilerin çok güçlü, onlara güven.",
+      "Başkalarına iyi gelme, onları iyileştirme yeteneğin var.",
+      "Suyun kraliçesi tahtında oturuyor; duygusal bilgeliğin ve sezgilerin doruğunda.",
+      "Empati yeteneğin bugün özellikle güçlü.",
+      "İçindeki şifacı uyanıyor. Bu güçle başkalarının da kalbine dokunabilirsin."
     ],
     reversed: [
-      "Duygusal bağımlılık veya aşırı hassasiyet.",
-      "Kendi ihtiyaçlarınızı ihmal etmeyin.",
-      "Sezgilerinizi bastırıyorsunuz.",
-      "Suyun kraliçesi duygusal girdaplara kapılmış; önce kendi oksijeninizi takın.",
-      "Başkalarına yardım ederken kendinizi ihmal etmeyin.",
-      "Duygusal sınırlar koymak bencillik değil, öz bakımdır."
+      "Duygusal bağımlılık ya da aşırı hassasiyet.",
+      "Kendi ihtiyaçlarını ihmal etme.",
+      "Sezgilerini bastırıyorsun.",
+      "Suyun kraliçesi duygusal girdaplara kapılmış; önce kendi oksijen maskeni tak.",
+      "Başkalarına yardım ederken kendini ihmal etme.",
+      "Duygusal sınırlar koymak bencillik değil, kendine özen göstermektir."
     ],
     advice: [
-      "Önce kendinize şefkat gösterin.",
-      "Sezgilerinizi günlük hayatta kullanın.",
-      "Duygusal sınırlar koymayı öğrenin.",
+      "Önce kendine şefkat göster.",
+      "Sezgilerini günlük hayatında kullan.",
+      "Duygusal sınırlar koymayı öğren.",
       "Kadim su kraliçesinin bilgeliği: Deniz her şeyi besler çünkü önce kendini doldurur.",
-      "Kendinize bakım rutini oluşturun – beden, zihin ve ruh için.",
-      "Sezgileriniz en güvenilir rehberiniz. Onları susturmayın."
+      "Kendine bir öz bakım rutini oluştur – beden, zihin ve ruh için.",
+      "Sezgilerin en güvenilir rehberin. Onları susturma."
     ],
     loveContext: [
       "Derin, şefkatli ve besleyici bir aşk.",
-      "Duygusal olarak destekleyici bir partner.",
-      "İlişkinizde sezgisel anlayış.",
-      "Aşkın su kraliçesi derin bir şefkatle seviyor; koşulsuz sevgi zamanı.",
-      "İlişkinizde derin bir duygusal bağ kuruluyor.",
-      "Sevdiklerinize koşulsuz destek olmak en güzel hediyedir."
+      "Duygusal olarak destek olan bir partner.",
+      "İlişkinde sezgiye dayalı bir anlayış.",
+      "Aşkın su kraliçesi derin bir şefkatle seviyor; koşulsuz sevginin zamanı.",
+      "İlişkinde derin bir duygusal bağ kuruluyor.",
+      "Sevdiklerine koşulsuz destek olmak en güzel hediyedir."
     ],
     careerContext: [
-      "Bakım, sağlık veya danışmanlık alanlarında başarı.",
-      "Duygusal zeka liderlik getirir.",
-      "İş yerinde empatik yaklaşım.",
-      "İş dünyasının şefkat kraliçesi duygusal zekayla liderlik ediyor.",
-      "Danışmanlık, koçluk veya sağlık alanında kariyer fırsatları.",
-      "Empatik liderlik tarzınız takımınızı güçlendiriyor."
+      "Bakım, sağlık ya da danışmanlık alanlarında başarı.",
+      "Duygusal zekâ liderliği beraberinde getirir.",
+      "İş yerinde empatiyle yaklaşmak.",
+      "İş dünyasının şefkat kraliçesi duygusal zekâyla liderlik ediyor.",
+      "Danışmanlık, koçluk ya da sağlık alanında kariyer fırsatları.",
+      "Empatik liderlik tarzın ekibini güçlendiriyor."
     ],
     spiritualContext: [
       "Ruhsal şifa ve sezgisel yetenekler.",
-      "Dişil ilahi enerji güçlü.",
-      "Meditasyon ve sezgisel pratikler faydalı.",
-      "Suyun kutsal kraliçesi ruhsal şifanın kaynağında oturuyor; sezgisel yetenekleriniz açılıyor.",
-      "Sezgisel meditasyon veya enerji şifası pratiği deneyin.",
-      "Dişil enerjiyle bağlantınız ruhsal derinliğinizi artırıyor."
+      "İlahi dişil enerji güçlü.",
+      "Meditasyon ve sezgisel pratikler iyi gelir.",
+      "Suyun kutsal kraliçesi ruhsal şifanın kaynağında oturuyor; sezgisel yeteneklerin açılıyor.",
+      "Sezgisel meditasyon ya da enerji şifası pratiğini dene.",
+      "Dişil enerjiyle bağın ruhsal derinliğini artırıyor."
     ]
   },
   49: {
@@ -2558,207 +2558,207 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     upright: [
       "Duygusal olgunluk ve denge.",
       "Bilge ve sakin bir yaklaşım.",
-      "Duygularınızı yönetme ustalığı.",
-      "Suyun kralı tahtında sakin ve bilge; duygusal ustalık doruklarda.",
-      "Sakinliğiniz ve dengeniz çevrenizdeki herkesi etkiliyor.",
-      "Duygusal olgunluğunuz en büyük gücünüz. Bu bilgeliği paylaşın."
+      "Duygularını yönetmede ustalık.",
+      "Suyun kralı tahtında sakin ve bilge; duygusal ustalık doruğunda.",
+      "Sakinliğin ve dengen çevrendeki herkesi etkiliyor.",
+      "Duygusal olgunluğun en büyük gücün. Bu bilgeliği paylaş."
     ],
     reversed: [
-      "Duygusal manipülasyon veya baskı.",
-      "Duyguları bastırma veya kontrol etme takıntısı.",
+      "Duygusal manipülasyon ya da baskı.",
+      "Duyguları bastırma ya da kontrol etme takıntısı.",
       "Duygusal dengesizlik.",
       "Suyun kralı duygusal fırtınalarda kaybolmuş; dengeyi yeniden bulma zamanı.",
-      "Duygularınızı bastırmak patlamaya yol açabilir.",
-      "Duygusal dengesizlik yaşıyorsanız, profesyonel destek almayı düşünün."
+      "Duygularını bastırmak bir gün patlamaya yol açabilir.",
+      "Duygusal olarak dengesiz hissediyorsan, profesyonel destek almayı düşün."
     ],
     advice: [
-      "Duygularınızı bilgelikle yönetin.",
-      "Diplomatik ve anlayışlı olun.",
-      "Duygusal zekayı liderliğe taşıyın.",
+      "Duygularını bilgelikle yönet.",
+      "Diplomatik ve anlayışlı ol.",
+      "Duygusal zekânı liderliğine yansıt.",
       "Kadim su kralının bilgeliği: Derin sular sakin akar; gerçek güç sakinlikte gizlidir.",
-      "Zor duygusal durumlarda bir nefes alın ve sakin kalın.",
-      "Duygusal dengeniz başkalarına ilham veriyor. Bu bilgeliği koruyun."
+      "Duygusal açıdan zor anlarda derin bir nefes al ve sakin kal.",
+      "Duygusal dengen başkalarına ilham veriyor. Bu bilgeliği koru."
     ],
     loveContext: [
-      "Olgun ve dengeli bir romantik partner.",
-      "İlişkide duygusal güvenlik.",
+      "Olgun ve dengeli bir partner.",
+      "İlişkide duygusal güven.",
       "Anlayışlı ve destekleyici bir aşk.",
-      "Aşkın bilge kralı sakin ve güvenli bir liman sunuyor; olgun bir sevgi zamanı.",
-      "İlişkinizde duygusal güvenlik ve istikrar ön planda.",
-      "Partnerinize güvenli bir alan sunmak aşkın en derin ifadesidir."
+      "Aşkın bilge kralı sakin ve güvenli bir liman sunuyor; olgun bir sevginin zamanı.",
+      "İlişkinde duygusal güven ve istikrar ön planda.",
+      "Partnerine güvenli bir alan sunmak aşkın en derin ifadesidir."
     ],
     careerContext: [
-      "Duygusal zeka ile liderlik.",
-      "Çatışma çözümünde ustalık.",
-      "Sakin ve bilge karar verme.",
-      "İş dünyasının bilge kralı duygusal zekayla yönetiyor; sakinlik başarının anahtarı.",
-      "Çatışma çözümünde arabulucu rolü üstlenebilirsiniz.",
-      "Sakin liderlik tarzınız kriz anlarında en büyük avantajınız."
+      "Duygusal zekâyla liderlik.",
+      "Çatışmaları çözmede ustalık.",
+      "Sakin ve bilgece kararlar.",
+      "İş dünyasının bilge kralı duygusal zekâyla yönetiyor; sakinlik başarının anahtarı.",
+      "Bir anlaşmazlıkta arabulucu rolünü üstlenebilirsin.",
+      "Sakin liderlik tarzın kriz anlarında en büyük avantajın."
     ],
     spiritualContext: [
       "Duygusal ve ruhsal denge.",
-      "Şifa verici bir varlık olma.",
-      "Kalp bilgeliğiyle rehberlik.",
+      "Çevresine şifa veren biri olmak.",
+      "Kalbin bilgeliğiyle yol göstermek.",
       "Suyun kutsal kralı ruhsal dengenin tahtında; duygusal ustalık aydınlanmanın anahtarı.",
-      "Duygusal denge ve ruhsal huzur birbiriyle doğrudan bağlantılı.",
-      "Kalp bilgeliğiniz başkalarına rehberlik etme gücüne sahip."
+      "Duygusal denge ile ruhsal huzur birbirine doğrudan bağlı.",
+      "Kalbinin bilgeliği başkalarına yol gösterebilir."
     ]
   },
   // Minor Arcana - Swords (Kılıçlar)
   50: {
     name: "Kılıçların Ası",
-    keywords: ["netlik", "gerçek", "zeka", "yeni fikirler"],
+    keywords: ["netlik", "gerçek", "zekâ", "yeni fikirler"],
     upright: [
       "Zihinsel netlik ve keskin içgörü.",
-      "Gerçek ortaya çıkıyor, görmezden gelmeyin.",
-      "Yeni fikirler ve düşünce atılımları.",
-      "Hakikat kılıcı perdeyi yırtıyor; göreceksiniz, bileceksiniz, anlayacaksınız.",
-      "Kafanızdaki sis dağılıyor – şimdi net düşünme zamanı.",
-      "Zihniniz berraklaşıyor ve bu size güç veriyor. Bu netliği kucaklayın."
+      "Gerçek ortaya çıkıyor; görmezden gelme.",
+      "Yeni fikirler ve düşüncede atılımlar.",
+      "Hakikat kılıcı perdeyi yırtıyor; göreceksin, bileceksin, anlayacaksın.",
+      "Kafandaki sis dağılıyor – şimdi net düşünme zamanı.",
+      "Zihnin berraklaşıyor ve bu sana güç veriyor. Bu netliği kucakla."
     ],
     reversed: [
-      "Karmaşa veya yanlış bilgi.",
+      "Kafa karışıklığı ya da yanlış bilgi.",
       "Fikirler henüz olgunlaşmamış.",
-      "Keskin zeka yıkıcı olabilir.",
-      "Gerçeğin kılıcı ters dönmüş; yanılsamalar sizi kuşatıyor ama uyanış yakın.",
-      "Bilgi kirliliği içinde kaybolmak kolay – güvenilir kaynaklara odaklanın.",
-      "Kafanız karışık olabilir ve bu çok anlaşılır. Kendinize zaman tanıyın."
+      "Keskin zekâ yıkıcı olabilir.",
+      "Hakikat kılıcı ters dönmüş; yanılsamalar seni kuşatıyor ama uyanış yakın.",
+      "Bilgi kirliliği içinde kaybolmak kolay – güvenilir kaynaklara odaklan.",
+      "Kafan karışık olabilir ve bu çok anlaşılır bir şey. Kendine zaman tanı."
     ],
     advice: [
-      "Gerçeği arayın ve kabul edin.",
-      "Zihinsel gücünüzü doğru kullanın.",
-      "Netlik için gereksiz karmaşıklığı kesin.",
-      "Kadim bilgelik der ki: Kılıç iki taraflı keser – onu adaletle kullanın.",
-      "Karmaşık bir konuyu basitleştirin. Cevap genellikle en sade olandır.",
-      "Gerçeği görmek bazen acıtır ama sizi özgürleştirir. Cesaretinize güvenin."
+      "Gerçeği ara ve kabul et.",
+      "Zihinsel gücünü doğru kullan.",
+      "Netlik için gereksiz karmaşayı kes at.",
+      "Kadim bilgelik der ki: Kılıç iki yanı keser – onu adaletle kullan.",
+      "Karmaşık bir konuyu sadeleştir. Cevap çoğu zaman en yalın olandır.",
+      "Gerçeği görmek bazen acıtır ama seni özgürleştirir. Cesaretine güven."
     ],
     loveContext: [
-      "İlişkinizde dürüst iletişim şart.",
-      "Gerçekler ortaya çıkıyor, hazır olun.",
+      "İlişkinde dürüst iletişim şart.",
+      "Gerçekler ortaya çıkıyor; hazır ol.",
       "Netlik ilişkiyi güçlendirir.",
-      "Aşkın gerçeği kalbin derinliklerinde gizli; onu bulmak için cesaretle bakın.",
-      "İlişkinizde açık ve net konuşma zamanı. Söylenmeyenler birikmesin.",
-      "Dürüstlük bazen zor olabilir ama ilişkinizi güçlendirecek olan da odur."
+      "Aşkın gerçeği kalbin derinliklerinde saklı; onu bulmak için cesaretle bak.",
+      "İlişkinde açık ve net konuşma zamanı. Söylenmeyenler birikmesin.",
+      "Dürüstlük bazen zor olabilir ama ilişkini güçlendirecek olan da odur."
     ],
     careerContext: [
       "Yeni fikirler ve stratejiler.",
       "Analitik düşünce başarı getirir.",
-      "Önemli bir karar veya duyuru.",
-      "Kaderin kılıcı kariyer yolunuzu aydınlatıyor; zekânızla ilerleyin.",
-      "Bir sunum veya proje için parlak fikirleriniz var – onları hayata geçirin.",
-      "Analitik yetenekleriniz şu an en büyük gücünüz. Kendinize güvenin."
+      "Önemli bir karar ya da duyuru.",
+      "Kaderin kılıcı kariyer yolunu aydınlatıyor; zekânla ilerle.",
+      "Bir sunum ya da proje için parlak fikirlerin var – onları hayata geçir.",
+      "Analitik yeteneklerin şu an en büyük gücün. Kendine güven."
     ],
     spiritualContext: [
       "Zihinsel uyanış ve aydınlanma.",
       "Gerçeği görme cesareti.",
-      "Düşünce gücünün farkındalığı.",
-      "Hakikat kılıcı illüzyonları keser; ruhsal uyanışın eşiğindesiniz.",
-      "Meditasyon veya farkındalık pratiği zihninizi berraklaştırabilir.",
-      "Zihinsel netlik ruhsal büyümenin temelidir. Kendinize bu alanı açın."
+      "Düşüncenin gücünün farkına varmak.",
+      "Hakikat kılıcı yanılsamaları keser; ruhsal uyanışın eşiğindesin.",
+      "Meditasyon ya da farkındalık pratiği zihnini berraklaştırabilir.",
+      "Zihinsel netlik ruhsal büyümenin temelidir. Kendine bu alanı aç."
     ]
   },
   51: {
     name: "Kılıçların İkisi",
     keywords: ["kararsızlık", "denge", "çatışma", "bekleme"],
     upright: [
-      "Zor bir karar öncesi düşünme zamanı.",
-      "Çatışan fikirler arasında denge kurun.",
-      "Tüm bilgileri toplamadan hareket etmeyin.",
+      "Zor bir karardan önce düşünme zamanı.",
+      "Çatışan fikirler arasında denge kur.",
+      "Tüm bilgileri toplamadan harekete geçme.",
       "İki kılıç dengede duruyor; evrenin sınavı sabır ve sezgidir.",
-      "Karar vermeden önce bir adım geri atın ve büyük resme bakın.",
-      "Her iki seçenek de geçerli görünüyor – kendinize baskı yapmayın, cevap gelecek."
+      "Karar vermeden önce bir adım geri çekil ve resmin bütününe bak.",
+      "İki seçenek de mantıklı görünüyor – kendine baskı yapma, cevap zamanla belirginleşir."
     ],
     reversed: [
-      "Kararsızlıktan çıkış zamanı.",
-      "Bilgi aşırı yüklemesi.",
+      "Kararsızlıktan çıkma zamanı.",
+      "Aşırı bilgi yükü.",
       "Çatışmadan kaçmak çözüm değil.",
-      "Dengenin bozulması kaçınılmaz; evren sizi bir yöne itiyor.",
+      "Dengenin bozulması kaçınılmaz; hayat seni bir yöne doğru itiyor.",
       "Artık düşünmeyi bırakıp bir karar vermenin zamanı geldi.",
-      "Kararsızlık sizi yıpratıyor – küçük bir adım bile ilerleme demektir."
+      "Kararsızlık seni yıpratıyor – küçük bir adım bile ilerleme demektir."
     ],
     advice: [
-      "Sabırla bekleyin, netlik gelecek.",
-      "Her iki tarafı da dikkatlice değerlendirin.",
-      "İç huzurunuzu dinleyin.",
+      "Sabırla bekle, netlik gelecek.",
+      "İki tarafı da dikkatlice tart.",
+      "İç huzurunu dinle.",
       "Kadim bilgelik der ki: Sabır en keskin kılıçtır.",
-      "Artıları ve eksileri bir kağıda yazın – görselleştirmek netlik getirir.",
-      "Karar verme sürecinizde kendinize nazik olun. Doğru an geldiğinde bileceksiniz."
+      "Artıları ve eksileri bir kâğıda yaz – görmek netlik getirir.",
+      "Karar verirken kendine nazik ol. Doğru an geldiğinde bunu hissedeceksin."
     ],
     loveContext: [
-      "İlişkide bir ayrılık noktası veya karar.",
+      "İlişkide bir yol ayrımı ya da verilmesi gereken bir karar.",
       "Duygular ve mantık çatışıyor.",
-      "İletişimi geçici olarak askıya almak faydalı olabilir.",
-      "İki kalp arasında terazi sallanıyor; ruhunuzun sesini dinleyin.",
-      "İlişkinizde bir konu hakkında karar vermeniz gerekiyor ama acele etmeyin.",
-      "Hem kalbinizin hem aklınızın söylediklerini dinleyin – ikisi de değerli."
+      "İletişime kısa bir ara vermek iyi gelebilir.",
+      "İki kalp arasında terazi sallanıyor; ruhunun sesini dinle.",
+      "İlişkinde bir konuda karar vermen gerekiyor ama acele etme.",
+      "Hem kalbinin hem aklının söylediklerini dinle – ikisi de değerli."
     ],
     careerContext: [
       "İş kararlarında bekleme dönemi.",
-      "Seçenekleri tartın.",
-      "Acele etmeyin, daha fazla bilgi toplayın.",
-      "Kariyer kavşağında iki yol beliriyor; sezgileriniz pusulânızdır.",
-      "İki iş teklifi veya proje arasında mı kaldınız? Önceliklerinizi gözden geçirin.",
-      "Karar baskısı hissediyorsanız, bir mentorla konuşmak perspektif kazandırabilir."
+      "Seçenekleri tart.",
+      "Acele etme, daha fazla bilgi topla.",
+      "Kariyer yolunda bir kavşaktasın; sezgilerin senin pusulan.",
+      "İki iş teklifi ya da proje arasında mı kaldın? Önceliklerini gözden geçir.",
+      "Karar verme baskısı hissediyorsan, bir mentorla konuşmak sana farklı bir bakış açısı kazandırabilir."
     ],
     spiritualContext: [
-      "Zihinsel durgunluk veya meditasyon dönemi.",
-      "İç çatışmaları sakinlikle gözlemleyin.",
+      "Zihinsel durgunluk ya da meditasyon dönemi.",
+      "İç çatışmalarını sakince gözlemle.",
       "Denge ve huzur arayışı.",
-      "İç dengenin kılıçları sessizlikte keskinleşir; meditasyonla yolunuzu bulun.",
-      "İç sesinizi dinlemek için dış dünyadan biraz uzaklaşın.",
-      "Çelişkili düşünceler doğal – onları yargılamadan gözlemleyin."
+      "İç dengenin kılıçları sessizlikte keskinleşir; yolunu meditasyonla bul.",
+      "İç sesini dinlemek için dış dünyadan biraz uzaklaş.",
+      "Çelişkili düşünceler doğaldır – onları yargılamadan gözlemle."
     ]
   },
   52: {
     name: "Kılıçların Üçü",
     keywords: ["kalp kırıklığı", "acı", "üzüntü", "yüzleşme"],
     upright: [
-      "Kalp kırıklığı veya duygusal acı yaşanıyor.",
+      "Kalp kırıklığı ya da duygusal bir acı yaşanıyor.",
       "Acıyla yüzleşmek iyileşmenin başlangıcıdır.",
-      "Zor bir gerçekle karşı karşıyasınız.",
+      "Zor bir gerçekle karşı karşıyasın.",
       "Üç kılıç kalbe saplanmış; ama bu yara iyileşmenin kutsal başlangıcıdır.",
-      "Acı veren bir durum var ama bunu görmezden gelmek yerine kabul etmek önemli.",
-      "Yaşadığınız acı gerçek ve geçerli. Kendinize yas tutma izni verin."
+      "Canını yakan bir durum var; onu görmezden gelmek yerine kabul etmek önemli.",
+      "Yaşadığın acı gerçek ve yerinde. Kendine yas tutma izni ver."
     ],
     reversed: [
       "Acıdan iyileşme süreci başlıyor.",
       "Affetme ve bırakma zamanı.",
       "Olumsuz düşüncelerden kurtuluş.",
       "Yaralar kapanıyor, ruhun karanlık gecesi sona eriyor.",
-      "En zor kısmı atlattınız – şimdi iyileşme zamanı.",
-      "Affetmek kolay değil ama yüreğinizi hafifletecek. Kendinize şans verin."
+      "En zor kısmı atlattın – şimdi iyileşme zamanı.",
+      "Affetmek kolay değil ama yüreğini hafifletebilir. Kendine bir şans ver."
     ],
     advice: [
-      "Acınızı bastırmayın, yaşayın ve bırakın.",
-      "Destek arayın, yalnız değilsiniz.",
-      "Bu acı geçici, güçleneceksiniz.",
+      "Acını bastırma; onu yaşa ve bırak.",
+      "Destek iste, yalnız değilsin.",
+      "Bu acı geçici; zamanla güçleneceksin.",
       "Kadim bilgelik der ki: Kırık bir kalp daha geniş bir kalptir.",
-      "Hissettiklerinizi bir günlüğe yazmak rahatlatıcı olabilir.",
-      "Acı çekmek insani bir deneyimdir. Sevdiklerinizden destek almaktan çekinmeyin."
+      "Hissettiklerini bir günlüğe yazmak rahatlatıcı olabilir.",
+      "Acı çekmek insana dairdir. Sevdiklerinden destek almaktan çekinme."
     ],
     loveContext: [
-      "İlişkide ihanet, ayrılık veya derin hayal kırıklığı.",
-      "Kalp kırıklığı iyileşecek.",
+      "İlişkide ihanet, ayrılık ya da derin bir hayal kırıklığı.",
+      "Kalp kırıklığı zamanla iyileşir.",
       "Kırık bir kalp yeni bir aşka kapı açabilir.",
-      "Aşkın kılıçları kalbi delmiş; ama bu yaradan bilgelik akacak.",
-      "Bir ilişki acı veriyorsa, sınırlarınızı gözden geçirmenin zamanı olabilir.",
-      "Kalp kırıklığı çok acı verici – ama zamanla iyileşeceksiniz, buna inanın."
+      "Aşkın kılıçları kalbi delmiş; ama bu yaradan bilgelik doğabilir.",
+      "Bir ilişki canını yakıyorsa, sınırlarını gözden geçirmenin zamanı gelmiş olabilir.",
+      "Kalp kırıklığı çok acı verir – ama zamanla iyileşeceksin, buna inan."
     ],
     careerContext: [
-      "İş yerinde hayal kırıklığı veya ayrılık.",
-      "Eleştiri veya ret acı verebilir.",
-      "Bu deneyimden öğreneceksiniz.",
-      "Profesyonel bir yara almış olabilirsiniz; bu deneyim sizi çelikleştirecek.",
-      "İşle ilgili bir hayal kırıklığı yaşıyorsanız, kendinizi suçlamayın.",
-      "Reddedilmek veya eleştirilmek acıtır ama sizi daha güçlü yapacak."
+      "İş yerinde hayal kırıklığı ya da ayrılık.",
+      "Eleştiri ya da ret acı verebilir.",
+      "Bu deneyimden öğreneceğin çok şey var.",
+      "Mesleki bir yara almış olabilirsin; bu deneyim seni çelikleştirebilir.",
+      "İşle ilgili bir hayal kırıklığı yaşıyorsan, kendini suçlama.",
+      "Reddedilmek ya da eleştirilmek acıtır ama seni daha güçlü kılabilir."
     ],
     spiritualContext: [
-      "Ruhsal karanlık gece veya acı verici uyanış.",
+      "Ruhun karanlık gecesi ya da acı veren bir uyanış.",
       "Acı, derin bir dönüşümün habercisi.",
-      "Yara almış kalbin bilgeliği.",
+      "Yaralı kalbin bilgeliği.",
       "Ruhun karanlık gecesinde üç kılıç parıldar; acının ötesinde aydınlanma bekler.",
-      "Acı verici deneyimler bazen en büyük ruhsal öğretmenlerdir.",
-      "Bu zor dönem ruhsal olgunlaşmanızın bir parçası. Kendinize şefkat gösterin."
+      "Acı veren deneyimler bazen en büyük ruhsal öğretmenlerdir.",
+      "Bu zor dönem ruhsal olgunlaşmanın bir parçası. Kendine şefkat göster."
     ]
   },
   53: {
@@ -2766,103 +2766,103 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["dinlenme", "yenilenme", "meditasyon", "içe çekilme"],
     upright: [
       "Dinlenme ve yenilenme zamanı.",
-      "Zihinsel ve fiziksel mola gerekli.",
-      "İçe çekilme sizi güçlendirecek.",
-      "Dört kılıç sessizliğin tapınağında dinleniyor; ruhunuz mola istiyor.",
-      "Vücudunuz ve zihniniz size 'dur' diyor – onu dinleyin.",
-      "Kendinize bir mola vermek bencillik değil, gereklilik. Hak ediyorsunuz."
+      "Zihinsel ve bedensel bir molaya ihtiyacın var.",
+      "İçine çekilmek seni güçlendirecek.",
+      "Dört kılıç sessizliğin tapınağında dinleniyor; ruhun mola istiyor.",
+      "Bedenin ve zihnin sana 'dur' diyor – onları dinle.",
+      "Kendine mola vermek bencillik değil, bir ihtiyaç. Bunu hak ediyorsun."
     ],
     reversed: [
-      "Tükenmişlik veya aşırı izolasyon.",
-      "Dinlenmeden kaçınma.",
-      "Yavaş yavaş aktif yaşama dönüş.",
-      "Sessizliğin tapınağından çıkma zamanı geldi; dünya sizi bekliyor.",
-      "Çok uzun süre kendinizi izole ettiyseniz, yavaşça sosyal hayata dönün.",
-      "Dinlenme önemliydi ama artık harekete geçme zamanı – adım adım ilerleyin."
+      "Tükenmişlik ya da aşırı yalnızlaşma.",
+      "Dinlenmekten kaçınma.",
+      "Yavaş yavaş hayata yeniden katılma.",
+      "Sessizliğin tapınağından çıkma zamanı geldi; dünya seni bekliyor.",
+      "Uzun süre kendini dünyadan çektiysen, sosyal hayata yavaş yavaş dön.",
+      "Dinlenmek önemliydi ama artık harekete geçme zamanı – adım adım ilerle."
     ],
     advice: [
-      "Kendinize mola verin.",
-      "Meditasyon ve sessizlik sizi yenileyecek.",
-      "Yeniden enerji toplamak için zaman ayırın.",
-      "Kadim bilgelik der ki: Sessizlikte en güçlü cevaplar duyulur.",
-      "Telefonu kapatın, bir gün kendinize ayırın – bedeniniz size teşekkür edecek.",
-      "Dinlenmeye ihtiyaç duymak güçsüzlük değil, öz farkındalıktır."
+      "Kendine mola ver.",
+      "Meditasyon ve sessizlik seni yenileyecek.",
+      "Yeniden enerji toplamak için zaman ayır.",
+      "Kadim bilgelik der ki: En güçlü cevaplar sessizlikte duyulur.",
+      "Telefonunu kapat, bir günü kendine ayır – bedenin sana teşekkür edecek.",
+      "Dinlenmeye ihtiyaç duymak güçsüzlük değil, kendini tanımaktır."
     ],
     loveContext: [
-      "İlişkide bir mola veya düşünme dönemi.",
-      "Kendi ihtiyaçlarınıza odaklanın.",
+      "İlişkide bir mola ya da düşünme dönemi.",
+      "Kendi ihtiyaçlarına odaklan.",
       "Dinlenmek ilişkiyi yenileyebilir.",
-      "Aşkın tapınağında sessizlik hüküm sürüyor; bu mola ilişkiyi yenileyecek.",
-      "İlişkinizde biraz kişisel alan talep etmek sağlıklı bir adımdır.",
-      "Hem kendinize hem partnerinize nefes alma alanı verin – bu ilişkiyi güçlendirir."
+      "Aşkın tapınağında sessizlik hüküm sürüyor; bu mola ilişkiyi tazeleyebilir.",
+      "İlişkinde biraz kişisel alan istemek sağlıklı bir adımdır.",
+      "Hem kendine hem partnerine nefes alacak alan bırak – bu ilişkiyi güçlendirir."
     ],
     careerContext: [
       "İş stresinden uzaklaşma zamanı.",
-      "Tatil veya izin düşünün.",
-      "Yenilenmeden sonra daha verimli olacaksınız.",
-      "Kılıçlar dinleniyor; profesyonel enerjinizi yenilemek için mola şart.",
-      "Tükenmişlik hissediyorsanız, izin kullanmayı ciddi olarak düşünün.",
-      "Mola vermek üretkenliğinizi artıracak – kendinize bu yatırımı yapın."
+      "Tatil ya da izin yapmayı düşün.",
+      "Dinlendikten sonra daha verimli olacaksın.",
+      "Kılıçlar dinleniyor; mesleki enerjini yenilemek için mola şart.",
+      "Tükenmiş hissediyorsan, izin kullanmayı ciddi olarak düşün.",
+      "Mola vermek verimliliğini artırır – kendine bu yatırımı yap."
     ],
     spiritualContext: [
       "Derin meditasyon ve içsel yolculuk.",
       "Ruhsal yenilenme için sessizlik.",
-      "İç tapınağınıza çekilin.",
-      "Dört kılıcın korumasında derin bir meditasyona dalın; cevaplar sessizlikte gelir.",
-      "Dijital detoks veya sessiz bir geri çekilme ruhunuzu yenileyebilir.",
-      "İçsel huzur bulmanız için kendinize alan açın. Bu sizin ruhsal hakkınız."
+      "İç tapınağına çekil.",
+      "Dört kılıcın korumasında derin bir meditasyona dal; cevaplar sessizlikte gelir.",
+      "Dijital detoks ya da sessiz bir inziva ruhunu yenileyebilir.",
+      "İç huzuru bulmak için kendine alan aç. Buna hakkın var."
     ]
   },
   54: {
     name: "Kılıçların Beşlisi",
     keywords: ["çatışma", "yenilgi", "tartışma", "uyumsuzluk"],
     upright: [
-      "Çatışma veya uyumsuzluk yaşanıyor.",
-      "Tartışmada kazanmak her zaman zafer değildir.",
-      "Ego savaşları herkes için zararlı.",
-      "Beş kılıç çatışma meydanında; ama gerçek zafer savaşmamaktır.",
-      "Bir tartışmada haklı olmak mı yoksa ilişkiyi korumak mı daha önemli?",
-      "Çatışma yıpratıcı olabilir – kendinizi korumak için sınır koymak önemli."
+      "Çatışma ya da uyumsuzluk yaşanıyor.",
+      "Bir tartışmayı kazanmak her zaman zafer değildir.",
+      "Ego savaşları herkese zarar verir.",
+      "Beş kılıç savaş meydanında; ama gerçek zafer savaşmamaktır.",
+      "Bir tartışmada haklı çıkmak mı daha önemli, yoksa ilişkiyi korumak mı?",
+      "Çatışma yıpratıcı olabilir – kendini korumak için sınır koymak önemli."
     ],
     reversed: [
-      "Çatışma çözülüyor veya kaçınılıyor.",
+      "Çatışma çözülüyor ya da ondan kaçınılıyor.",
       "Uzlaşma ve barış arayışı.",
-      "Geçmiş çatışmalardan ders alma.",
+      "Geçmiş çatışmalardan ders almak.",
       "Savaş meydanı sessizleşiyor; barışın zamanı geldi.",
-      "Geçmişteki bir anlaşmazlığı çözmek için doğru zaman olabilir.",
-      "Çatışma bitiyorsa rahat bir nefes alın – barış yapma cesaretiniz takdire değer."
+      "Eski bir anlaşmazlığı çözmek için doğru zaman olabilir.",
+      "Çatışma bitiyorsa derin bir nefes al – barışmaya cesaret etmen takdire değer."
     ],
     advice: [
-      "Savaşlarınızı akıllıca seçin.",
+      "Savaşlarını akıllıca seç.",
       "Kazanmak için her şeyi kaybetmeye değmez.",
-      "Onurunuzu koruyarak geri adım atabilirsiniz.",
+      "Onurunu koruyarak geri adım atabilirsin.",
       "Kadim bilgelik der ki: En büyük savaşçı savaşmadan kazanandır.",
-      "Her tartışmaya girmeniz gerekmiyor – enerjinizi doğru yere harcayın.",
+      "Her tartışmaya girmek zorunda değilsin – enerjini doğru yere harca.",
       "Geri adım atmak zayıflık değil, olgunluk göstergesidir."
     ],
     loveContext: [
-      "İlişkide sert tartışmalar veya anlaşmazlıklar.",
-      "Galip gelmek ilişkiyi zedeler.",
+      "İlişkide sert tartışmalar ya da anlaşmazlıklar.",
+      "Tartışmayı kazanmak ilişkiyi zedeler.",
       "Empati ve anlayış çözüm getirir.",
-      "Aşk savaş alanı olmamalı; kılıçları indirip kalple konuşun.",
-      "İlişkinizde tekrarlayan tartışmalar varsa, kalıpları kırmayı deneyin.",
-      "Partnerinizle kavga etmek yerine birlikte soruna karşı savaşın."
+      "Aşk bir savaş alanı olmamalı; kılıçları indirip kalpten konuşun.",
+      "İlişkinde sürekli tekrarlanan tartışmalar varsa, bu döngüyü kırmayı dene.",
+      "Partnerinle kavga etmek yerine birlikte soruna karşı durun."
     ],
     careerContext: [
-      "İş yerinde çatışma veya rekabet.",
-      "Politik oyunlardan uzak durun.",
-      "Adil mücadele edin.",
-      "Ofis savaşlarında kılıcınızı bilgece kullanın; stratejik geri çekilme de bir zaferdir.",
-      "İş yerindeki çatışmalarda profesyonel kalmaya çalışın.",
-      "Rekabet sağlıklı olabilir ama kişiselleştirmekten kaçının."
+      "İş yerinde çatışma ya da rekabet.",
+      "Ofis politikalarından uzak dur.",
+      "Adil mücadele et.",
+      "Ofis savaşlarında kılıcını bilgece kullan; stratejik bir geri çekilme de zaferdir.",
+      "İş yerindeki çatışmalarda profesyonel kalmaya çalış.",
+      "Rekabet sağlıklı olabilir ama işi kişiselleştirmekten kaçın."
     ],
     spiritualContext: [
-      "İç çatışmalar veya değer çatışmaları.",
-      "Ego ve ruh arasındaki savaş.",
-      "Barış içsel zaferdir.",
+      "İç çatışmalar ya da değerler arasında çatışma.",
+      "Ego ile ruh arasındaki savaş.",
+      "Barış içsel bir zaferdir.",
       "Beş kılıcın savaşı ruhun içinde yankılanır; iç barış en yüce zaferdir.",
-      "İçsel çatışmalarınızı fark etmek çözümün ilk adımıdır.",
-      "Kendinizle barış yapmak dış dünyayla barış yapmanın temelidir."
+      "İç çatışmalarını fark etmek çözümün ilk adımıdır.",
+      "Kendinle barışmak, dünyayla barışmanın temelidir."
     ]
   },
   55: {
@@ -2870,309 +2870,309 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["geçiş", "yolculuk", "iyileşme", "uzaklaşma"],
     upright: [
       "Zor bir dönemden çıkış yolculuğu.",
-      "Daha sakin sulara doğru ilerliyorsunuz.",
-      "Fiziksel veya duygusal bir yolculuk başlıyor.",
-      "Altı kılıç sizi sakin sulara taşıyor; fırtına geride kaldı.",
-      "Zor bir dönemden çıkıyorsunuz – önünüzde daha iyi günler var.",
-      "Geçmişi geride bırakmak cesaret ister ve siz bunu başarıyorsunuz."
+      "Daha sakin sulara doğru ilerliyorsun.",
+      "Fiziksel ya da duygusal bir yolculuk başlıyor.",
+      "Altı kılıç seni sakin sulara taşıyor; fırtına geride kaldı.",
+      "Zor bir dönemden çıkıyorsun – önünde daha iyi günler olabilir.",
+      "Geçmişi geride bırakmak cesaret ister ve sen bunu başarıyorsun."
     ],
     reversed: [
-      "Geçişte takılıp kalma.",
+      "Geçiş sürecinde takılıp kalma.",
       "Geçmişi geride bırakamama.",
-      "Seyahat sorunları veya gecikmeleri.",
-      "Kayık sığ sularda sıkışmış; geçmişin ağırlığını bırakmanız gerekiyor.",
-      "İlerlemek istiyorsunuz ama bir şey sizi tutuyor – ne olduğunu bulun.",
-      "Geçmişe takılmak sizi yavaşlatıyor. Bırakmak zor ama gerekli."
+      "Yolculukta aksilikler ya da gecikmeler.",
+      "Kayık sığ sulara oturmuş; geçmişin yükünü bırakman gerekiyor.",
+      "İlerlemek istiyorsun ama bir şey seni tutuyor – ne olduğunu bul.",
+      "Geçmişe takılmak seni yavaşlatıyor. Bırakmak zor ama gerekli."
     ],
     advice: [
-      "Bir şeyleri geride bırakmanın zamanı.",
-      "Değişim için fiziksel bir hareket faydalı olabilir.",
-      "Sakin sulara yüzünüzü dönün.",
+      "Bazı şeyleri geride bırakmanın zamanı.",
+      "Değişim için bir yer değişikliği iyi gelebilir.",
+      "Yüzünü sakin sulara çevir.",
       "Kadim bilgelik der ki: Her yolculuk içsel bir geçiştir.",
-      "Bazen mekân değişikliği zihniyet değişikliği getirir. Yeni bir ortam deneyin.",
-      "İleriye bakın – geride bıraktığınız şeyler sizi tanımlamıyor."
+      "Bazen ortam değiştirmek bakış açını da değiştirir. Yeni bir ortam dene.",
+      "İleriye bak – geride bıraktıkların seni tanımlamıyor."
     ],
     loveContext: [
       "İlişkide yeni bir sayfa açılıyor.",
-      "Birlikte bir yolculuk veya taşınma.",
-      "Geçmiş sorunları geride bırakma.",
-      "Aşkın kayığı sizi yeni kıyılara taşıyor; geçmişi bırakın, geleceğe bakın.",
-      "İlişkinizde yeni bir başlangıç için eski bagajları bırakın.",
-      "Birlikte ilerlemek için geçmişi affetmek gerekiyor – bunu yapabilirsiniz."
+      "Birlikte bir yolculuk ya da taşınma.",
+      "Geçmiş sorunları geride bırakmak.",
+      "Aşkın kayığı ikinizi yeni kıyılara taşıyor; geçmişi bırakın, geleceğe bakın.",
+      "İlişkinde yeni bir başlangıç için eski yükleri bırak.",
+      "Birlikte ilerlemek için geçmişi affetmek gerekiyor – bunu başarabilirsin."
     ],
     careerContext: [
-      "İş değişikliği veya taşınma.",
+      "İş değişikliği ya da taşınma.",
       "Zor bir iş döneminden çıkış.",
       "Yeni bir çalışma ortamına geçiş.",
-      "Kariyer kayığı yeni limanlara yöneliyor; değişimi kucaklayın.",
-      "Toksik bir iş ortamından ayrılmak doğru bir karar olabilir.",
-      "Yeni bir işe veya şehre geçiş düşünüyorsanız, şimdi iyi bir zaman."
+      "Kariyer kayığı yeni limanlara yöneliyor; değişimi kucakla.",
+      "Zehirli bir iş ortamından ayrılmak doğru bir karar olabilir.",
+      "Yeni bir işe ya da şehre geçmeyi düşünüyorsan, şimdi iyi bir zaman olabilir."
     ],
     spiritualContext: [
       "Ruhsal yolculukta yeni bir aşama.",
-      "Eski acıları geride bırakma.",
+      "Eski acıları geride bırakmak.",
       "Ruhsal iyileşme sürecinde ilerleme.",
-      "Ruhun kayığı kutsal sularda ilerliyor; iyileşme yolculuğunuz devam ediyor.",
-      "Eski inançları veya alışkanlıkları bırakmak ruhsal büyümenin parçasıdır.",
-      "İyileşme bir süreçtir ve siz doğru yoldasınız. Kendinize sabırlı olun."
+      "Ruhun kayığı kutsal sularda ilerliyor; iyileşme yolculuğun sürüyor.",
+      "Eski inançları ya da alışkanlıkları bırakmak ruhsal büyümenin bir parçasıdır.",
+      "İyileşme bir süreçtir ve sen doğru yoldasın. Kendine karşı sabırlı ol."
     ]
   },
   56: {
     name: "Kılıçların Yedilisi",
     keywords: ["strateji", "aldatma", "gizlilik", "dikkat"],
     upright: [
-      "Stratejik düşünme ve dikkat gerekli.",
+      "Stratejik düşünmek ve dikkatli olmak gerekiyor.",
       "Her şey göründüğü gibi olmayabilir.",
-      "Gizli gündemler veya aldatma olasılığı.",
-      "Yedi kılıç gizem içinde parıldıyor; görünenin ardında gizlenen gerçeği arayın.",
-      "Birisi size tüm gerçeği söylemiyor olabilir – dikkatli olun.",
-      "Sezgileriniz sizi uyarıyorsa, onları dinleyin. Kendinizi korumak önemli."
+      "Gizli niyetler ya da aldatma ihtimali.",
+      "Yedi kılıç gizem içinde parıldıyor; görünenin ardında saklanan gerçeği ara.",
+      "Biri sana gerçeğin tamamını söylemiyor olabilir – dikkatli ol.",
+      "Sezgilerin seni uyarıyorsa, onları dinle. Kendini korumak önemli."
     ],
     reversed: [
       "Gizli planlar ortaya çıkıyor.",
-      "Kendi kendini sabotaj.",
-      "Dürüstlük en iyi politika.",
-      "Maskelerin düştüğü an geldi; gizlenen gerçekler gün yüzüne çıkıyor.",
-      "Kendinize karşı dürüst olun – kendinizi kandırıyor olabilir misiniz?",
-      "Gizli kalan şeyler ortaya çıktığında rahatlama hissedebilirsiniz."
+      "Kendi kendini sabote etme.",
+      "Dürüstlük her zaman en iyi yoldur.",
+      "Maskelerin düştüğü an geldi; saklanan gerçekler gün yüzüne çıkıyor.",
+      "Kendine karşı dürüst ol – kendini kandırıyor olabilir misin?",
+      "Saklı kalan şeyler ortaya çıktığında rahatladığını hissedebilirsin."
     ],
     advice: [
-      "Dikkatli ve stratejik hareket edin.",
-      "Aldatmaya başvurmayın, bu geri teper.",
-      "Çevrenize karşı uyanık olun.",
+      "Dikkatli ve stratejik hareket et.",
+      "Hileye başvurma, bu sana geri döner.",
+      "Çevrene karşı uyanık ol.",
       "Kadim bilgelik der ki: En iyi strateji dürüstlüktür.",
-      "Kısa yoldan gitmeye çalışmayın – uzun vadede dürüstlük kazandırır.",
-      "Kendinizi güvende hissetmiyorsanız, sınırlarınızı korumaktan çekinmeyin."
+      "Kestirmeden gitmeye çalışma – uzun vadede dürüstlük kazandırır.",
+      "Kendini güvende hissetmiyorsan, sınırlarını korumaktan çekinme."
     ],
     loveContext: [
-      "İlişkide güven sorunları veya gizlilik.",
-      "Partnerinizle açık olun.",
-      "Aldatma veya saklamadan kaçının.",
-      "Aşkın gölgesinde gizli niyetler kıpırdanıyor; güven testinden geçiyorsunuz.",
-      "İlişkinizde şeffaflık eksikse, bunu konuşmanın zamanı geldi.",
-      "Güven ilişkinin temeli – onu korumak için açık iletişim şart."
+      "İlişkide güven sorunları ya da gizlilik.",
+      "Partnerine karşı açık ol.",
+      "Aldatmaktan ya da bir şeyler saklamaktan kaçın.",
+      "Aşkın gölgesinde gizli niyetler kıpırdanıyor; güveninin sınandığı bir dönemdesin.",
+      "İlişkinde şeffaflık eksikse, bunu konuşmanın zamanı geldi.",
+      "Güven ilişkinin temelidir – onu korumak için açık iletişim şart."
     ],
     careerContext: [
-      "İş yerinde dikkatli olun, gizli gündemler olabilir.",
+      "İş yerinde dikkatli ol, gizli niyetler olabilir.",
       "Stratejik planlama gerekli.",
-      "Etik sınırları aşmayın.",
-      "Ofis entrikalarında yedi kılıç parlıyor; stratejik ama etik hareket edin.",
-      "Bir anlaşma veya teklifte ince yazıları mutlaka okuyun.",
-      "İş yerinde politik oyunlara karışmak yerine işinize odaklanın."
+      "Etik sınırları aşma.",
+      "Ofis entrikalarında yedi kılıç parlıyor; stratejik ama etik hareket et.",
+      "Bir anlaşmada ya da teklifte küçük puntolu yazıları mutlaka oku.",
+      "İş yerinde politik oyunlara karışmak yerine işine odaklan."
     ],
     spiritualContext: [
-      "Kendi kendinize karşı dürüst olun.",
-      "Gölge yönlerinizi inceleyin.",
-      "Gerçek niyetlerinizi sorgulayın.",
+      "Kendine karşı dürüst ol.",
+      "Gölge yanlarını incele.",
+      "Gerçek niyetlerini sorgula.",
       "Yedi gizemli kılıç ruhun gölgelerini aydınlatıyor; iç dürüstlük zamanı.",
-      "Kendinize ne kadar dürüst olduğunuzu sorgulayın – gölge çalışması zamanı.",
-      "İç sesinizi bastırmak yerine dinleyin – o size gerçeği söylüyor."
+      "Kendine ne kadar dürüst olduğunu sorgula – gölge çalışması zamanı.",
+      "İç sesini bastırmak yerine dinle – o sana gerçeği söylüyor."
     ]
   },
   57: {
     name: "Kılıçların Sekizlisi",
-    keywords: ["kısıtlama", "korku", "çaresizlik", "zihinsel hapishane"],
+    keywords: ["kısıtlanmışlık", "korku", "çaresizlik", "zihinsel hapishane"],
     upright: [
-      "Kendi zihinsel hapishanenizde sıkışmış hissediyorsunuz.",
-      "Korkular sizi kısıtlıyor ama çıkış yolu var.",
-      "Çaresizlik hissi genellikle bir illüzyon.",
-      "Sekiz kılıç sizi kuşatmış gibi görünüyor; ama bağlar zihinseldir, kırılabilir.",
-      "Sıkışmış hissediyorsunuz ama seçenekleriniz sandığınızdan fazla.",
-      "Korkularınız sizi hapsetmiş – ama anahtarı siz taşıyorsunuz."
+      "Kendi zihninin hapishanesinde sıkışmış hissediyorsun.",
+      "Korkular seni kısıtlıyor ama bir çıkış yolu var.",
+      "Çaresizlik hissi çoğu zaman bir yanılsamadır.",
+      "Sekiz kılıç seni kuşatmış gibi görünüyor; ama bağlar zihinseldir, çözülebilir.",
+      "Sıkışmış hissediyorsun ama seçeneklerin sandığından fazla.",
+      "Korkuların seni hapsetmiş – ama anahtar senin elinde."
     ],
     reversed: [
       "Kısıtlamalardan kurtulma başlıyor.",
-      "Korkularla yüzleşme ve onları aşma.",
+      "Korkularla yüzleşmek ve onları aşmak.",
       "Zihinsel özgürleşme.",
-      "Zincirler kırılıyor; ruhunuz özgürlüğe adım atıyor.",
-      "Kendinizi kısıtlayan bir durumdan çıkma cesaretini buluyorsunuz.",
+      "Zincirler kırılıyor; ruhun özgürlüğe adım atıyor.",
+      "Seni kısıtlayan bir durumdan çıkma cesaretini buluyorsun.",
       "Özgürleşme süreci başladı – her küçük adım büyük bir zafer."
     ],
     advice: [
-      "Kendinizi kısıtlayan inançları sorgulayın.",
-      "Gözlerinizi açın, çıkış yolu yanı başınızda.",
-      "Yardım isteyin, yalnız değilsiniz.",
-      "Kadim bilgelik der ki: En güçlü zincirleri biz kendimiz yaratırız.",
-      "Sizi neyin tuttuğunu bir kağıda yazın – görmek çözümün başlangıcıdır.",
+      "Seni kısıtlayan inançları sorgula.",
+      "Gözlerini aç, çıkış yolu yanı başında.",
+      "Yardım iste, yalnız değilsin.",
+      "Kadim bilgelik der ki: En güçlü zincirleri kendimiz yaratırız.",
+      "Seni neyin tuttuğunu bir kâğıda yaz – görmek çözümün başlangıcıdır.",
       "Yardım istemek güçsüzlük değil, cesaret göstergesidir."
     ],
     loveContext: [
-      "İlişkide sıkışmış veya tuzağa düşmüş hissediyorsunuz.",
-      "Korku temelli kalıpları kırın.",
-      "Kendi seçimlerinizin farkına varın.",
-      "Aşkın zincirlerinde sıkışmış hissediyorsunuz; ama kurtulma gücünüz içinizde.",
-      "İlişkinizde kendinizi kaybettiyseniz, sınırlarınızı yeniden çizme zamanı.",
-      "Mutsuz bir ilişkide kalmak zorunda değilsiniz – seçenekleriniz var."
+      "İlişkide sıkışmış ya da kapana kısılmış hissediyorsun.",
+      "Korkudan beslenen kalıpları kır.",
+      "Kendi seçimlerinin farkına var.",
+      "Aşkın zincirlerinde sıkışmış hissediyorsun; ama kurtulma gücü içinde.",
+      "İlişkinde kendini kaybettiysen, sınırlarını yeniden çizme zamanı.",
+      "Mutsuz bir ilişkide kalmak zorunda değilsin – seçeneklerin var."
     ],
     careerContext: [
-      "İşte sıkışmış veya çaresiz hissediyorsunuz.",
-      "Seçeneklerinizi görmüyor olabilirsiniz.",
-      "Perspektif değişikliği özgürleştirici olabilir.",
-      "Kariyer zindanında sekiz kılıç – ama kapı aslında açık, fark edin.",
-      "İşinizde mutsuzmusunuz? CV'nizi güncellemenin zamanı gelmiş olabilir.",
-      "Kendinizi bir işe hapsolmuş hissediyorsanız, yeni seçenekleri araştırın."
+      "İşte sıkışmış ya da çaresiz hissediyorsun.",
+      "Seçeneklerini göremiyor olabilirsin.",
+      "Bakış açını değiştirmek seni özgürleştirebilir.",
+      "Kariyer zindanında sekiz kılıç – ama kapı aslında açık, bunu fark et.",
+      "İşinde mutsuz musun? CV'ni güncellemenin zamanı gelmiş olabilir.",
+      "Kendini bir işe hapsolmuş hissediyorsan, yeni seçenekleri araştır."
     ],
     spiritualContext: [
       "Zihinsel kısıtlamalar ruhsal büyümeyi engelliyor.",
-      "Korku temelli inançları bırakın.",
-      "Özgürlük içerden başlar.",
-      "Sekiz kılıcın zindanı bir illüzyondur; ruhunuz sonsuz ve özgürdür.",
-      "Sizi kısıtlayan eski inançları sorgulamak ruhsal özgürlüğün anahtarıdır.",
-      "İçsel özgürlük dış koşullardan bağımsızdır – bunu hatırlayın."
+      "Korkudan beslenen inançları bırak.",
+      "Özgürlük içeriden başlar.",
+      "Sekiz kılıcın zindanı bir yanılsamadır; ruhun sonsuz ve özgürdür.",
+      "Seni kısıtlayan eski inançları sorgulamak ruhsal özgürlüğün anahtarıdır.",
+      "İç özgürlük dış koşullara bağlı değildir – bunu hatırla."
     ]
   },
   58: {
     name: "Kılıçların Dokuzlusu",
     keywords: ["kaygı", "uykusuzluk", "endişe", "korku"],
     upright: [
-      "Kaygı ve endişe zihninizi ele geçirmiş.",
+      "Kaygı ve endişe zihnini ele geçirmiş.",
       "Uykusuz geceler ve kara düşünceler.",
-      "Korku gerçekten daha büyük görünüyor.",
-      "Dokuz kılıç gecenin karanlığında asılı; ama şafak mutlaka gelecek.",
-      "Geceleri kafanız çok çalışıyor – endişeleriniz gerçekten bu kadar büyük mü?",
-      "Kaygılarınız sizi bunaltıyorsa, yalnız değilsiniz. Destek almak güçtür."
+      "Korku, gerçekte olduğundan daha büyük görünüyor.",
+      "Dokuz kılıç gecenin karanlığında asılı; ama her gecenin bir sabahı vardır.",
+      "Geceleri kafan durmadan çalışıyor – endişelerin gerçekten bu kadar büyük mü?",
+      "Kaygıların seni bunaltıyorsa, yalnız değilsin. Destek istemek de bir güçtür."
     ],
     reversed: [
       "Kaygılardan yavaş yavaş kurtulma.",
-      "Korkuların temelsiz olduğunu görme.",
-      "İyileşme ve umut dönüyor.",
+      "Korkuların temelsiz olduğunu görmek.",
+      "İyileşme ve umut geri dönüyor.",
       "Karanlık gece sona eriyor; endişelerin perdeleri kalkmaya başlıyor.",
-      "En kötü senaryolarınız gerçekleşmedi – rahatlamaya izin verin kendinize.",
+      "Kafandaki en kötü senaryolar gerçekleşmedi – kendine rahatlama izni ver.",
       "Kaygı bulutları dağılıyor – umut yeniden parlıyor."
     ],
     advice: [
-      "Endişelerinizi gerçeklerle test edin.",
-      "Yardım isteyin, profesyonel destek faydalı olabilir.",
-      "Zihinsel hijyen pratiği yapın.",
+      "Endişelerini gerçeklerle sına.",
+      "Yardım iste; profesyonel destek iyi gelebilir.",
+      "Zihnine iyi bakmayı alışkanlık hâline getir.",
       "Kadim bilgelik der ki: Gecenin en karanlık anı şafaktan hemen öncedir.",
-      "Endişelerinizi yazıya dökmek zihninizi hafifletebilir.",
-      "Profesyonel destek almak zayıflık değil – kendinize bu iyiliği yapın."
+      "Endişelerini yazıya dökmek zihnini hafifletebilir.",
+      "Profesyonel destek almak zayıflık değil – kendine bu iyiliği yap."
     ],
     loveContext: [
-      "Aşk konusunda aşırı endişe veya paranoya.",
-      "Korkularınız ilişkiyi zehirleyebilir.",
-      "Partnerinizle açıkça konuşun.",
+      "Aşk konusunda aşırı endişe ya da kuruntu.",
+      "Korkuların ilişkiyi zehirleyebilir.",
+      "Partnerinle açıkça konuş.",
       "Aşkın karanlık gecesinde dokuz kılıç – endişeler gerçeği gölgeliyor.",
-      "İlişki kaygıları sizi yiyip bitiriyorsa, partnerinizle açıkça konuşun.",
-      "Korkularınız gerçek mi yoksa zihinsel senaryolar mı? Kendinize dürüst olun."
+      "İlişkiyle ilgili kaygılar seni yiyip bitiriyorsa, partnerinle açıkça konuş.",
+      "Korkuların gerçek mi, yoksa zihninin kurduğu senaryolar mı? Kendine dürüst ol."
     ],
     careerContext: [
-      "İş stresi uykusuzluğa neden oluyor.",
+      "İş stresi uykularını kaçırıyor.",
       "Aşırı endişe verimliliği düşürür.",
-      "Perspektif kazanmaya çalışın.",
-      "Kariyer kaygıları gecelerinize sızıyor; ama bu fırtına da geçecek.",
-      "İş stresi uykunuzu kaçırıyorsa, iş-yaşam dengesini gözden geçirin.",
-      "Endişelerinizi bir güvendiğiniz meslektaşla paylaşmak rahatlatabilir."
+      "Olaylara biraz mesafeden bakmaya çalış.",
+      "Kariyer kaygıları gecelerine sızıyor; ama bu fırtına da geçecek.",
+      "İş stresi uykunu kaçırıyorsa, iş-yaşam dengeni gözden geçir.",
+      "Endişelerini güvendiğin bir iş arkadaşınla paylaşmak seni rahatlatabilir."
     ],
     spiritualContext: [
-      "Karanlık düşünceler ruhunuzu etkiliyor.",
-      "Meditasyon ve dua şifa getirebilir.",
+      "Karanlık düşünceler ruhunu etkiliyor.",
+      "Meditasyon ve dua iyi gelebilir.",
       "Gece en karanlık olduğunda şafak yakındır.",
       "Dokuz kılıcın gölgesinde ruh sıkışmış; ama ışık her zaman karanlığı yener.",
-      "Gece meditasyonu veya nefes egzersizleri kaygıyı azaltabilir.",
-      "Ruhunuz ağırlaşmış hissediyorsa, kendinize şefkatle yaklaşın."
+      "Gece meditasyonu ya da nefes egzersizleri kaygını azaltabilir.",
+      "Ruhun ağırlaşmış gibi hissediyorsan, kendine şefkatle yaklaş."
     ]
   },
   59: {
     name: "Kılıçların Onlusu",
-    keywords: ["son", "ihanet", "çöküş", "acı verici final"],
+    keywords: ["son", "ihanet", "çöküş", "acı bir kapanış"],
     upright: [
-      "Acı verici bir son veya çöküş.",
+      "Acı verici bir son ya da çöküş.",
       "En karanlık an şafaktan hemen önce gelir.",
       "Bu bitiş yeni bir başlangıcın habercisi.",
-      "On kılıç son darbeyi indirmiş; ama bu çöküşten yeni bir dünya doğacak.",
-      "Her şeyin üst üste geldiği bir dönemdesiniz – ama bu dip noktadan sonra yukarı çıkılır.",
-      "Çok zor bir dönemden geçiyorsunuz. Ama bu da geçecek – siz güçlüsünüz."
+      "On kılıç son darbeyi indirmiş; ama bu çöküşten yeni bir dünya doğabilir.",
+      "Her şeyin üst üste geldiği bir dönemdesin – ama dibe vurduktan sonra yol yukarı gider.",
+      "Çok zor bir dönemden geçiyorsun. Ama bu da geçecek – sen güçlüsün."
     ],
     reversed: [
       "En kötüsü geride kaldı, iyileşme başlıyor.",
-      "Tekrar ayağa kalkma gücü.",
-      "Kaçınılmaz sonu kabul etme.",
+      "Yeniden ayağa kalkma gücü.",
+      "Kaçınılmaz sonu kabul etmek.",
       "On kılıç yavaşça çekiliyor; yeniden doğuşun zamanı geldi.",
-      "En zor kısmı atlattınız – artık toparlanma zamanı.",
-      "Ayağa kalkmak cesaret ister ve siz bunu yapıyorsunuz. Kendinizle gurur duyun."
+      "En zor kısmı atlattın – artık toparlanma zamanı.",
+      "Ayağa kalkmak cesaret ister ve sen bunu yapıyorsun. Kendinle gurur duy."
     ],
     advice: [
-      "Bu acı geçici, hayat devam edecek.",
-      "Destek arayın, tek başınıza olmak zorunda değilsiniz.",
+      "Bu acı geçici; hayat devam ediyor.",
+      "Destek iste, bununla tek başına baş etmek zorunda değilsin.",
       "Her son yeni bir başlangıçtır.",
       "Kadim bilgelik der ki: Anka kuşu küllerinden yeniden doğar.",
-      "Bir bölüm kapandığında yeni bir bölüm başlar – ileriye bakın.",
-      "Şu an çok zor olabilir ama bu deneyim sizi daha güçlü bir insan yapacak."
+      "Bir bölüm kapandığında yenisi başlar – ileriye bak.",
+      "Şu an çok zor olabilir ama bu deneyim seni daha güçlü biri yapabilir."
     ],
     loveContext: [
-      "İlişkide acı verici bir son veya ihanet.",
-      "En dipten yukarı çıkış başlıyor.",
-      "Bu deneyim sizi daha güçlü yapacak.",
+      "İlişkide acı verici bir son ya da ihanet.",
+      "Dipten yukarı doğru tırmanış başlıyor.",
+      "Bu deneyim seni daha güçlü kılabilir.",
       "Aşkın on kılıcı kalbi delmiş; ama bu yaradan daha derin bir sevgi doğabilir.",
-      "Bir ilişkinin bitmesi dünyanın sonu değil – kendinizi yeniden keşfedeceksiniz.",
-      "Bu acı çok derin ama zamanla iyileşecek. Kendinize zaman ve şefkat verin."
+      "Bir ilişkinin bitmesi dünyanın sonu değil – kendini yeniden keşfedeceksin.",
+      "Bu acı çok derin ama zamanla iyileşecek. Kendine zaman ve şefkat tanı."
     ],
     careerContext: [
-      "Kariyer çöküşü veya işten çıkarılma.",
-      "Profesyonel bir dönemin sona ermesi.",
+      "Kariyerde çöküş ya da işten çıkarılma.",
+      "Mesleki bir dönemin sona ermesi.",
       "Bu son, daha iyi fırsatlara kapı açabilir.",
-      "Kariyer kılıçları son darbeyi indirmiş; ama profesyonel yeniden doğuş kaçınılmaz.",
-      "İşten çıkarılmak veya bir projenin başarısız olması çok zor – ama yeni kapılar açılacak.",
-      "Bu profesyonel kriz sizi yeni ve daha iyi bir yöne götürebilir."
+      "Kariyer kılıçları son darbeyi indirmiş; ama mesleki bir yeniden doğuş mümkün.",
+      "İşten çıkarılmak ya da bir projenin başarısız olması çok zor – ama yeni kapılar açılabilir.",
+      "Bu mesleki kriz seni yeni ve daha iyi bir yöne götürebilir."
     ],
     spiritualContext: [
       "Ruhsal ölüm ve yeniden doğuş.",
-      "Ego'nun çöküşü aydınlanmanın parçası.",
+      "Egonun çöküşü aydınlanmanın bir parçası.",
       "En derin acıdan en büyük bilgelik doğar.",
       "On kılıcın ritüeli tamamlandı; ruhun karanlık gecesinden aydınlanmaya geçiş başlıyor.",
       "En dip noktalar bazen en büyük ruhsal dönüşümlerin başlangıcıdır.",
-      "Bu derin acı ruhunuzu olgunlaştırıyor. Kendinize şefkat ve sabır gösterin."
+      "Bu derin acı ruhunu olgunlaştırıyor. Kendine şefkat ve sabır göster."
     ]
   },
   60: {
     name: "Kılıçların Prensi",
-    keywords: ["merak", "zeka", "uyanıklık", "yeni fikirler"],
+    keywords: ["merak", "zekâ", "uyanıklık", "yeni fikirler"],
     upright: [
-      "Meraklı ve keskin bir zeka.",
+      "Meraklı ve keskin bir zekâ.",
       "Yeni fikirler ve öğrenme isteği.",
       "Dikkatli ve gözlemci bir yaklaşım.",
-      "Genç kılıç taşıyıcısı merakla dünyayı keşfediyor; zekânızı serbest bırakın.",
-      "Yeni bir şey öğrenmek için harika bir zaman – merakınızı takip edin.",
-      "Keskin zekanız şu an en büyük varlığınız. Onu kullanmaktan çekinmeyin."
+      "Genç kılıç taşıyıcısı dünyayı merakla keşfediyor; sen de zekânı serbest bırak.",
+      "Yeni bir şey öğrenmek için harika bir zaman – merakının peşinden git.",
+      "Keskin zekân şu an en büyük gücün. Onu kullanmaktan çekinme."
     ],
     reversed: [
-      "Dedikoduculuk veya manipülasyon.",
-      "Olgunlaşmamış fikirler veya sözler.",
+      "Dedikodu veya manipülasyon.",
+      "Olgunlaşmamış fikirler ya da düşünmeden söylenmiş sözler.",
       "Aşırı eleştirellik.",
-      "Genç kılıcın keskinliği kontrolsüz; sözleriniz yaralar açabilir.",
-      "Eleştiri yapmadan önce iki kez düşünün – sözleriniz sandığınızdan güçlü.",
-      "Dedikodu veya olumsuz konuşmalardan uzak durun – size de zarar verir."
+      "Genç kılıcın keskinliği kontrolden çıkmış; sözlerin yara açabilir.",
+      "Eleştirmeden önce iki kez düşün – sözlerin sandığından daha güçlü.",
+      "Dedikodudan ve olumsuz konuşmalardan uzak dur – sana da zarar verir."
     ],
     advice: [
-      "Merakınızı olumlu yönde kullanın.",
-      "Düşünmeden konuşmayın.",
-      "Öğrenmeye ve araştırmaya devam edin.",
-      "Kadim bilgelik der ki: Bilginin kılıcı en keskin silahtır – onu bilgelikle kullanın.",
-      "Bir kurs veya kitap başlatmak için mükemmel zaman.",
-      "Sözlerinizin gücünü bilin – yapıcı olun ve başkalarını cesaretlendirin."
+      "Merakını olumlu yönde kullan.",
+      "Düşünmeden konuşma.",
+      "Öğrenmeye ve araştırmaya devam et.",
+      "Kadim bilgelik der ki: Bilginin kılıcı en keskin silahtır – onu bilgelikle kullan.",
+      "Bir kursa başlamak ya da yeni bir kitaba dalmak için tam zamanı.",
+      "Sözlerinin gücünü bil – yapıcı ol ve başkalarını cesaretlendir."
     ],
     loveContext: [
       "İlişkide merak ve keşif.",
-      "Zekice flört ve iletişim.",
-      "Partnerinizi anlamaya çalışın.",
-      "Aşkın genç elçisi merakla kalpleri keşfediyor; iletişim anahtardır.",
-      "Partnerinize meraklı sorular sorun – onu gerçekten tanımak ilişkiyi derinleştirir.",
-      "İletişimde nazik ama dürüst olun – partneriniz bunu takdir edecektir."
+      "Esprili bir flört ve canlı bir iletişim.",
+      "Partnerini anlamaya çalış.",
+      "Aşkın genç elçisi kalpleri merakla keşfediyor; anahtar iletişim.",
+      "Partnerine merakla sorular sor – onu gerçekten tanımak ilişkiyi derinleştirir.",
+      "İletişimde nazik ama dürüst ol – partnerin bunu takdir edecektir."
     ],
     careerContext: [
       "Yeni beceriler öğrenme zamanı.",
       "Araştırma ve analiz başarı getirir.",
-      "Detaylara dikkat önemli.",
-      "Kariyer yolunda genç kılıç; öğrenmeye açık olun ve fırsatları yakalayın.",
-      "Yeni bir beceri öğrenmek veya sertifika almak kariyerinizi ilerletebilir.",
-      "Detaylara dikkat etmek sizi rakiplerinizden ayıracak."
+      "Ayrıntılara dikkat etmek önemli.",
+      "Kariyer yolunda genç bir kılıç; öğrenmeye açık ol ve fırsatları yakala.",
+      "Yeni bir beceri öğrenmek veya sertifika almak kariyerini ilerletebilir.",
+      "Ayrıntılara gösterdiğin özen seni diğerlerinden ayırabilir."
     ],
     spiritualContext: [
       "Ruhsal merak ve sorgulama.",
-      "Yeni öğretiler keşfetme.",
-      "Eleştirel düşünce ruhsallıkta da geçerli.",
-      "Genç kılıcın ışığında ruhsal gerçekleri sorgulayın; merak aydınlanmanın başlangıcıdır.",
+      "Yeni öğretiler keşfetmek.",
+      "Eleştirel düşünce ruhsal yolda da değerlidir.",
+      "Genç kılıcın ışığında ruhsal gerçekleri sorgula; merak aydınlanmanın başlangıcıdır.",
       "Yeni bir ruhsal pratik veya öğreti keşfetmek için harika bir zaman.",
       "Sorgulayarak öğrenmek en derin ruhsal büyümeyi getirir."
     ]
@@ -3181,313 +3181,313 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     name: "Kılıçların Şövalyesi",
     keywords: ["hız", "hırs", "kararlılık", "doğrudan eylem"],
     upright: [
-      "Hızlı ve kararlı eylem zamanı.",
-      "Hedeflerinize doğru ilerleyin, hiçbir engel durduramaz.",
-      "Zeka ve eylem mükemmel uyum içinde.",
-      "Kılıç şövalyesi fırtına gibi esiyor; hedefinize doğru durdurulamaz bir güçle ilerleyin.",
+      "Hızlı ve kararlı davranma zamanı.",
+      "Hedeflerine doğru ilerle; seni durdurmak kolay değil.",
+      "Zekâ ve eylem tam bir uyum içinde.",
+      "Kılıç şövalyesi fırtına gibi esiyor; hedefine durdurulamaz bir güçle ilerle.",
       "Hızlı hareket etmenin zamanı – fırsatlar beklemez.",
-      "Kararlılığınız ilham verici – bu enerjiyi doğru yönlendirin."
+      "Kararlılığın ilham verici – bu enerjiyi doğru yere yönlendir."
     ],
     reversed: [
       "Acelecilik veya saldırganlık.",
-      "Düşünmeden hareket etme.",
-      "Çatışmalara yol açan keskin sözler.",
+      "Düşünmeden hareket etmek.",
+      "Çatışmaya yol açan keskin sözler.",
       "Şövalyenin kılıcı kontrolden çıkmış; acelecilik kazalara yol açar.",
-      "Hızlı davranmak bazen hata yapmak demek – bir an durun ve düşünün.",
-      "Saldırgan bir tutum ilişkilere zarar verebilir – tonunuzu yumuşatın."
+      "Hızlı davranmak bazen hata yapmak demek – bir an dur ve düşün.",
+      "Saldırgan bir tutum ilişkilere zarar verebilir – sesinin tonunu yumuşat."
     ],
     advice: [
-      "Kararlı olun ama pervasız olmayın.",
-      "Sözlerinizin gücünü bilin.",
-      "Stratejik ve hızlı hareket edin.",
+      "Kararlı ol ama pervasız olma.",
+      "Sözlerinin gücünü bil.",
+      "Stratejik ve hızlı hareket et.",
       "Kadim bilgelik der ki: Şövalyenin gücü kılıcında değil, bilgeliğindedir.",
-      "Hızlı olun ama dikkatli – kalite her zaman hızdan önemlidir.",
-      "Enerjiniz yüksek – onu yapıcı projelere kanalize edin."
+      "Hızlı ol ama dikkatli – kalite her zaman hızdan önemlidir.",
+      "Enerjin yüksek – onu yapıcı işlere yönlendir."
     ],
     loveContext: [
       "İlişkide doğrudan ve dürüst iletişim.",
-      "Hızlı gelişen bir romantizm.",
-      "Keskin sözlere dikkat edin.",
-      "Aşkın şövalyesi tutkuyla ilerliyor; ama kalbe kılıçla değil, sevgiyle dokunun.",
-      "Hızlı gelişen bir romantizm heyecan verici olabilir ama temeli sağlam atın.",
-      "Dürüstlük önemli ama sözlerinizi seçerken partnerinizin duygularını da düşünün."
+      "Hızla gelişen bir romantizm.",
+      "Keskin sözlere dikkat et.",
+      "Aşkın şövalyesi tutkuyla ilerliyor; ama kalbe kılıçla değil, sevgiyle dokun.",
+      "Hızla gelişen bir romantizm heyecan verici olabilir ama temelini sağlam at.",
+      "Dürüstlük önemli ama sözlerini seçerken partnerinin duygularını da düşün."
     ],
     careerContext: [
-      "Kariyer hedeflerine hızla ilerleme.",
-      "Rekabette öne çıkma.",
-      "Hızlı karar verme gerekli.",
-      "Kariyer şövalyesi kılıcını çekmiş; hedeflerinize doğru cesurca ilerleyin.",
+      "Kariyer hedeflerine hızla ilerlemek.",
+      "Rekabette öne çıkmak.",
+      "Hızlı karar vermek gerekiyor.",
+      "Kariyer şövalyesi kılıcını çekmiş; hedeflerine doğru cesurca ilerle.",
       "Bir proje veya hedef için tam gaz gitmenin zamanı.",
-      "Rekabette öne çıkmak istiyorsanız, farklılaşan yaklaşımınızla dikkat çekin."
+      "Rekabette öne çıkmak istiyorsan, seni farklı kılan yaklaşımınla dikkat çek."
     ],
     spiritualContext: [
       "Ruhsal arayışta kararlı ilerleme.",
-      "Gerçeği aramada cesaret.",
+      "Gerçeği ararken cesaret.",
       "Zihinsel disiplin ve odaklanma.",
-      "Ruhsal şövalye kılıcıyla karanlığı yarıyor; cesaretle gerçeği arayın.",
-      "Ruhsal disiplin pratiğinizi yoğunlaştırmak için ideal bir dönem.",
-      "Gerçeği aramak cesaret ister – bu yolda kararlılığınızı koruyun."
+      "Ruhsal şövalye kılıcıyla karanlığı yarıyor; gerçeği cesaretle ara.",
+      "Ruhsal disiplinini derinleştirmek için ideal bir dönem.",
+      "Gerçeği aramak cesaret ister – bu yolda kararlılığını koru."
     ]
   },
   62: {
     name: "Kılıçların Kraliçesi",
-    keywords: ["bağımsızlık", "netlik", "objektiflik", "dürüstlük"],
+    keywords: ["bağımsızlık", "netlik", "nesnellik", "dürüstlük"],
     upright: [
       "Bağımsız düşünce ve net yargı.",
-      "Objektif ve dürüst bir yaklaşım.",
+      "Nesnel ve dürüst bir yaklaşım.",
       "Zihinsel netlik ve keskin içgörü.",
-      "Kılıçların kraliçesi berrak bir zihinle hüküm sürüyor; gerçeği cesaretle görün.",
-      "Duygularınızı bir kenara bırakıp objektif bakmanız gereken bir dönem.",
-      "Bağımsız düşünceniz en büyük gücünüz – onu kullanmaktan çekinmeyin."
+      "Kılıçların Kraliçesi berrak bir zihinle hüküm sürüyor; gerçeği cesaretle gör.",
+      "Duygularını bir kenara bırakıp olaylara nesnel bakman gereken bir dönem.",
+      "Bağımsız düşüncen en büyük gücün – onu kullanmaktan çekinme."
     ],
     reversed: [
       "Duygusal soğukluk veya kırıcılık.",
-      "Aşırı eleştirel veya yargılayıcı tutum.",
-      "Bağımsızlık izolasyona dönüşebilir.",
-      "Kraliçenin kılıcı çok keskin; soğukluk kalpleri uzaklaştırıyor.",
-      "Eleştirel bakış açınız faydalı ama aşırıya kaçmamaya dikkat edin.",
-      "Bağımsızlık güzel ama başkalarını uzaklaştırmamaya özen gösterin."
+      "Aşırı eleştirel ya da yargılayıcı bir tutum.",
+      "Bağımsızlık yalnızlığa dönüşebilir.",
+      "Kraliçenin kılıcı fazla keskin; soğukluk kalpleri uzaklaştırıyor.",
+      "Eleştirel bakışın işe yarıyor ama aşırıya kaçmamaya dikkat et.",
+      "Bağımsızlık güzel ama başkalarını kendinden uzaklaştırmamaya özen göster."
     ],
     advice: [
-      "Dürüstlüğü şefkatle dengeleyin.",
-      "Bağımsız düşünmeye devam edin.",
-      "Duygularınızı bastırmayın, onları anlayın.",
-      "Kadim bilgelik der ki: Gerçek güç kılıcı ne zaman kullanacağını bilmektir.",
-      "Mantık ve duygu arasında denge kurmaya çalışın – ikisi de geçerli.",
-      "Dürüstlük önemli ama onu şefkatle sunmak daha etkili."
+      "Dürüstlüğünü şefkatle dengele.",
+      "Bağımsız düşünmeye devam et.",
+      "Duygularını bastırma, onları anlamaya çalış.",
+      "Kadim bilgelik der ki: Gerçek güç, kılıcı ne zaman kullanacağını bilmektir.",
+      "Mantıkla duygu arasında denge kurmaya çalış – ikisinin de yeri var.",
+      "Dürüstlük önemli ama onu şefkatle dile getirmek çok daha etkili."
     ],
     loveContext: [
       "İlişkide bağımsızlık ve dürüstlük.",
-      "Duygusal olmayan bir bakış açısı gerekebilir.",
-      "Net sınırlar koyun.",
+      "Duygulardan biraz uzaklaşıp bakmak gerekebilir.",
+      "Net sınırlar koy.",
       "Aşkın kraliçesi kılıcıyla sınırları çiziyor; dürüstlük ilişkiyi güçlendirir.",
-      "İlişkinizde net sınırlar koymak sağlıklıdır – bunu yapmaktan çekinmeyin.",
-      "Partnerinize karşı dürüst olun ama sözlerinizi şefkatle seçin."
+      "İlişkinde net sınırlar koymak sağlıklıdır – bunu yapmaktan çekinme.",
+      "Partnerine karşı dürüst ol ama sözlerini şefkatle seç."
     ],
     careerContext: [
-      "Profesyonel başarı için objektif yaklaşım.",
+      "Mesleki başarı için nesnel bir yaklaşım.",
       "Liderlikte adalet ve netlik.",
       "Zor gerçekleri söyleme cesareti.",
-      "Kariyer kraliçesi adaletini kılıcıyla temin ediyor; profesyonel netlik zamanı.",
-      "Liderlik pozisyonunda adil ve tutarlı olmak size saygınlık kazandırır.",
-      "Zor geri bildirim vermek gerekiyorsa, yapıcı ve empatik bir dil kullanın."
+      "Kariyer kraliçesi adaleti kılıcıyla sağlıyor; iş hayatında netlik zamanı.",
+      "Liderlik pozisyonunda adil ve tutarlı olmak sana saygınlık kazandırır.",
+      "Zor bir geri bildirim vermen gerekiyorsa, yapıcı ve empatik bir dil kullan."
     ],
     spiritualContext: [
-      "Ruhsal ayrıt etme yeteneği.",
-      "Gerçeği illüzyondan ayırma.",
-      "Zihinsel berraklık meditasyonu.",
-      "Kraliçenin kristal kılıcı illüzyonları parçalıyor; ruhsal netlik zamanı.",
-      "Ruhsal yolculuğunuzda neyin gerçek neyin illüzyon olduğunu ayırt etme zamanı.",
-      "Zihinsel berraklık meditasyonu size derin içgörüler kazandırabilir."
+      "Ruhsal ayırt etme yeteneği.",
+      "Gerçeği yanılsamadan ayırmak.",
+      "Zihinsel berraklık için meditasyon.",
+      "Kraliçenin kristal kılıcı yanılsamaları parçalıyor; ruhsal netlik zamanı.",
+      "Ruhsal yolculuğunda neyin gerçek, neyin yanılsama olduğunu ayırt etme zamanı.",
+      "Zihni berraklaştıran bir meditasyon sana derin içgörüler kazandırabilir."
     ]
   },
   63: {
     name: "Kılıçların Kralı",
-    keywords: ["otorite", "zeka", "adalet", "analitik düşünce"],
+    keywords: ["otorite", "zekâ", "adalet", "analitik düşünce"],
     upright: [
       "Zihinsel ustalık ve entelektüel otorite.",
-      "Adil ve analitik karar verme.",
+      "Adil ve analitik kararlar.",
       "Liderlikte bilgelik ve netlik.",
-      "Kılıçların kralı tahtında oturuyor; zihinsel ustalık ve adaletle yönetin.",
-      "Analitik düşünceniz ve adalet anlayışınız sizi öne çıkarıyor.",
-      "Liderlik rolünüzde hem güçlü hem adil olabilirsiniz – dengeyi koruyun."
+      "Kılıçların Kralı tahtında oturuyor; zihinsel ustalık ve adaletle yönet.",
+      "Analitik düşüncen ve adalet duygun seni öne çıkarıyor.",
+      "Liderlik rolünde hem güçlü hem adil olabilirsin – dengeyi koru."
     ],
     reversed: [
-      "Zihinsel tiranlık veya manipülasyon.",
-      "Acımasız veya duygusuz davranış.",
-      "Güç kötüye kullanılıyor.",
-      "Kralın kılıcı tiranlığa dönüşmüş; gücü adaletle kullanmayı unutmayın.",
-      "Otoritenizi kötüye kullanmamaya dikkat edin – güç sorumluluk getirir.",
-      "Soğuk ve mesafeli bir tutum ilişkilere zarar verebilir – yumuşamaya izin verin."
+      "Zihinsel baskı veya manipülasyon.",
+      "Acımasız ya da duygusuz davranış.",
+      "Gücün kötüye kullanılması.",
+      "Kralın kılıcı zorbalığa dönüşmüş; gücü adaletle kullanmayı unutma.",
+      "Otoriteni kötüye kullanmamaya dikkat et – güç sorumluluk getirir.",
+      "Soğuk ve mesafeli bir tutum ilişkilere zarar verebilir – biraz yumuşamana izin ver."
     ],
     advice: [
-      "Zihinsel gücünüzü adil kullanın.",
-      "Duygularınızı mantıkla dengeleyin.",
+      "Zihinsel gücünü adil kullan.",
+      "Duygularını mantıkla dengele.",
       "Liderlikte adalet ve şeffaflık.",
-      "Kadim bilgelik der ki: Gerçek kral halkına hizmet edendir.",
-      "Güç ve otorite sorumluluk getirir – bunu bilgelikle taşıyın.",
-      "Güçlü olmak ve nazik olmak birbirini dışlamaz – ikisini birleştirin."
+      "Kadim bilgelik der ki: Gerçek kral, halkına hizmet edendir.",
+      "Güç ve otorite sorumluluk getirir – bunu bilgelikle taşı.",
+      "Güçlü olmakla nazik olmak birbirini dışlamaz – ikisini birleştir."
     ],
     loveContext: [
       "İlişkide mantıklı ve adil bir partner.",
-      "Duygusal bağlantıya alan açın.",
-      "İletişimde net ve dürüst olun.",
-      "Aşkın kralı kılıcıyla adaleti sağlıyor; ama kalbe de yer açın.",
-      "İlişkinizde mantık ve duygu arasında denge kurmaya çalışın.",
-      "Partnerinize karşı hem güçlü hem şefkatli olabilirsiniz."
+      "Duygusal yakınlığa alan aç.",
+      "İletişimde net ve dürüst ol.",
+      "Aşkın kralı kılıcıyla adaleti sağlıyor; ama kalbe de yer aç.",
+      "İlişkinde mantıkla duygu arasında denge kurmaya çalış.",
+      "Partnerine karşı hem güçlü hem şefkatli olabilirsin."
     ],
     careerContext: [
       "Üst düzey liderlik veya uzmanlık.",
       "Stratejik düşünce başarı getirir.",
       "Adil yönetim ve karar alma.",
-      "Kariyer tahtında kılıçların kralı; stratejik vizyonunuzla zirveye ulaşın.",
-      "Liderlik pozisyonunda stratejik kararlar almanız gerekebilir.",
-      "Ekibinize adil ve şeffaf davranmak uzun vadeli başarı getirir."
+      "Kariyer tahtında Kılıçların Kralı; stratejik vizyonunla zirveye uzan.",
+      "Liderlik pozisyonunda stratejik kararlar alman gerekebilir.",
+      "Ekibine adil ve şeffaf davranmak uzun vadede başarı getirir."
     ],
     spiritualContext: [
       "Ruhsal bilgelik ve anlayış.",
-      "Gerçeğin ustası olma.",
-      "Zihinsel ve ruhsal dengeyi sağlama.",
-      "Kralın kılıcı en yüce gerçeği temsil eder; ruhsal ustalığa yaklaşıyorsunuz.",
-      "Ruhsal olgunluk, bilgelik ve şefkatin birleşimidir.",
-      "Zihinsel ve ruhsal dengeyi korumak yaşam boyu süren güzel bir yolculuktur."
+      "Gerçeğin ustası olmak.",
+      "Zihinsel ve ruhsal dengeyi sağlamak.",
+      "Kralın kılıcı en yüce gerçeği temsil eder; ruhsal ustalığa yaklaşıyorsun.",
+      "Ruhsal olgunluk, bilgelikle şefkatin birleşimidir.",
+      "Zihinsel ve ruhsal dengeyi korumak, ömür boyu süren güzel bir yolculuktur."
     ]
   },
   // Minor Arcana - Pentacles (Tılsımlar)
   64: {
     name: "Tılsımların Ası",
-    keywords: ["yeni fırsat", "bolluk", "tezahür", "potansiyel"],
+    keywords: ["yeni fırsat", "bolluk", "somutlaşma", "potansiyel"],
     upright: [
       "Yeni bir maddi fırsat kapıda.",
-      "Bolluk ve refah tohumları ekiliyor.",
-      "Potansiyelinizi somut başarıya dönüştürme zamanı.",
-      "Evrenin altın mührü elinize düşüyor; bolluk kapıları ardına kadar açık.",
-      "Yeni bir iş, gelir kaynağı veya maddi fırsat beliriyor – gözünüzü açık tutun.",
-      "Hayatınıza güzel bir fırsat geliyor. Onu kucaklamaya hazır olun."
+      "Bolluk ve refahın tohumları ekiliyor.",
+      "Potansiyelini somut bir başarıya dönüştürme zamanı.",
+      "Evrenin altın mührü avucuna düşüyor; bolluğun kapıları ardına kadar açık.",
+      "Yeni bir iş, gelir kaynağı veya maddi fırsat belirebilir – gözünü açık tut.",
+      "Hayatına güzel bir fırsat geliyor olabilir. Onu kucaklamaya hazır ol."
     ],
     reversed: [
       "Kaçırılan fırsatlar veya gecikmeler.",
-      "Maddi planların aksamaması için dikkat.",
-      "Potansiyel henüz gerçekleşmiyor.",
+      "Maddi planların aksamaması için dikkatli ol.",
+      "Potansiyel henüz hayata geçmiyor.",
       "Altın tohum toprağa düşmüş ama henüz filizlenmemiş; sabır gerekiyor.",
-      "Fırsatları görmezden gelmiş olabilirsiniz – etrafınıza dikkatli bakın.",
-      "Planlar gecikebilir ama bu sizi yıldırmasın – zamanı gelecek."
+      "Bazı fırsatları gözden kaçırmış olabilirsin – etrafına dikkatle bak.",
+      "Planlar gecikebilir ama bu seni yıldırmasın – her şeyin bir zamanı var."
     ],
     advice: [
-      "Fırsatları değerlendirin, harekete geçin.",
-      "Somut hedefler belirleyin.",
-      "Bolluk zihniyeti geliştirin.",
-      "Kadim bilgelik der ki: Tohumu eken, hasadı biçer – şimdi ekme zamanı.",
-      "Hedeflerinizi somutlaştırın – yazıya dökmek gerçekleştirmenin ilk adımı.",
-      "Bolluğa layık olduğunuza inanın. Bu zihniyet fırsatları çeker."
+      "Fırsatları değerlendir, harekete geç.",
+      "Somut hedefler belirle.",
+      "Bolluk bilinci geliştir.",
+      "Kadim bilgelik der ki: Ne ekersen onu biçersin – şimdi ekme zamanı.",
+      "Hedeflerini somutlaştır – onları yazıya dökmek gerçekleştirmenin ilk adımı.",
+      "Bolluğu hak ettiğine inan. Bu bakış açısı fırsatları görmeni kolaylaştırır."
     ],
     loveContext: [
-      "İlişkinizde maddi veya fiziksel yeni başlangıçlar.",
-      "Güvenli ve istikrarlı bir bağ potansiyeli.",
+      "İlişkinde maddi ya da fiziksel yeni başlangıçlar.",
+      "Güvenli ve istikrarlı bir bağ kurma olasılığı.",
       "Sevgi somut jestlerle ifade ediliyor.",
       "Aşkın altın tohumları toprakta; yeni ve sağlam bir bağın temelleri atılıyor.",
-      "İlişkinizde somut adımlar atmanın zamanı – birlikte planlar yapın.",
-      "Sevgiyi küçük ama anlamlı jestlerle gösterin – bunlar büyük fark yaratır."
+      "İlişkinde somut adımlar atmanın zamanı – birlikte planlar yapın.",
+      "Sevgini küçük ama anlamlı jestlerle göster – bunlar büyük fark yaratır."
     ],
     careerContext: [
-      "Yeni iş fırsatı veya gelir kaynağı.",
-      "Kariyer atılımı için mükemmel zaman.",
-      "Maddi hedefler gerçekleşiyor.",
-      "Altın fırsat kariyer yolunuzda parlıyor; yakalayın ve değerlendirin.",
-      "Yeni bir proje, iş teklifi veya yan gelir kaynağı kapınızı çalabilir.",
-      "Finansal hedeflerinize ulaşmak için şimdi harika bir zamanlama."
+      "Yeni bir iş fırsatı veya gelir kaynağı.",
+      "Kariyer atılımı için çok uygun bir zaman.",
+      "Maddi hedefler somutlaşıyor.",
+      "Kariyer yolunda altın bir fırsat parlıyor; onu yakala ve değerlendir.",
+      "Yeni bir proje, iş teklifi veya ek gelir kaynağı kapını çalabilir.",
+      "Finansal hedeflerine yaklaşmak için şimdi harika bir zamanlama."
     ],
     spiritualContext: [
-      "Maddi dünya ile ruhsal bağlantı.",
-      "Topraklama ve bedenle bağlantı.",
-      "Bolluk ruhsal bir hediye olabilir.",
-      "Evrenin altın hediyesi toprakta gizli; maddi ve ruhsal birliğin sırrını keşfedin.",
-      "Topraklama pratiği yapın – doğada yürüyüş veya bahçe işleri ruhunuzu besler.",
-      "Maddi bolluk da ruhsal bir bereketir – şükranla karşılayın."
+      "Maddi dünya ile ruhsal bağ.",
+      "Topraklanma ve bedenle bağ kurma.",
+      "Bolluk ruhsal bir armağan olabilir.",
+      "Evrenin altın armağanı toprakta saklı; maddi ve ruhsal olanın birliğindeki sırrı keşfet.",
+      "Topraklanmaya zaman ayır – doğa yürüyüşü veya bahçe işleri ruhunu besler.",
+      "Maddi bolluk da ruhsal bir berekettir – onu şükranla karşıla."
     ]
   },
   65: {
     name: "Tılsımların İkisi",
     keywords: ["denge", "uyum", "esneklik", "zaman yönetimi"],
     upright: [
-      "Birden fazla öncelik arasında denge kuruyorsunuz.",
+      "Birden fazla öncelik arasında denge kuruyorsun.",
       "Esneklik ve uyum başarı getirir.",
-      "Zaman ve kaynak yönetimi önemli.",
-      "İki tılsım sonsuz döngüde dans ediyor; hayatın akışına uyum sağlayın.",
-      "Çok fazla şeyle uğraşıyorsunuz ama bunu başarıyla yönetebilirsiniz.",
-      "Dengeleme sanatında ustalaşıyorsunuz – kendinize güvenin."
+      "Zamanını ve kaynaklarını iyi yönetmek önemli.",
+      "İki tılsım sonsuz bir döngüde dans ediyor; hayatın akışına uyum sağla.",
+      "Aynı anda pek çok şeyle uğraşıyorsun ama bunu başarıyla yönetebilirsin.",
+      "Denge kurma sanatında ustalaşıyorsun – kendine güven."
     ],
     reversed: [
       "Dengesizlik veya aşırı yüklenme.",
-      "Öncelikleri netleştirmeniz gerekiyor.",
-      "Mali istikrarsızlık olasılığı.",
-      "Dengenin tılsımları düşmüş; önceliklerinizi yeniden düzenlemeniz gerekiyor.",
-      "Fazla yük altındasınız – bazı şeyleri bırakmanız veya devretmeniz gerek.",
+      "Önceliklerini netleştirmen gerekiyor.",
+      "Maddi dalgalanma olasılığı.",
+      "Dengenin tılsımları yere düşmüş; önceliklerini yeniden düzenlemen gerekiyor.",
+      "Fazla yük altındasın – bazı şeyleri bırakman ya da başkasına devretmen gerek.",
       "Her şeyi aynı anda yapmaya çalışmak tükenmişliğe yol açabilir."
     ],
     advice: [
-      "Önceliklerinizi gözden geçirin.",
-      "Esneklik gösterin ama odağınızı kaybetmeyin.",
-      "Dengeyi korumak için sınırlar koyun.",
-      "Kadim bilgelik der ki: Dengede durmak sürekli bir ayarlama sanatıdır.",
-      "Yapılacaklar listesi yapın ve en önemli üçe odaklanın.",
-      "Hayır demek de bir beceridir – sınırlarınızı koruyun."
+      "Önceliklerini gözden geçir.",
+      "Esnek ol ama odağını kaybetme.",
+      "Dengeyi korumak için sınırlar koy.",
+      "Kadim bilgelik der ki: Dengede durmak, sürekli ayar yapma sanatıdır.",
+      "Bir yapılacaklar listesi hazırla ve en önemli üç işe odaklan.",
+      "Hayır diyebilmek de bir beceridir – sınırlarını koru."
     ],
     loveContext: [
-      "İlişki ile diğer taahhütler arasında denge.",
-      "Zaman yönetimi ilişkiyi etkiliyor.",
+      "İlişki ile diğer sorumluluklar arasında denge.",
+      "Zamanı nasıl yönettiğin ilişkini etkiliyor.",
       "Esneklik ve anlayış gerekli.",
-      "Aşkın dengesinde iki tılsım; ilişki ve yaşam arasında uyum arayın.",
-      "Partnerinize yeterince zaman ayıramıyorsanız, bunu birlikte konuşun.",
-      "İlişkiniz de dahil olmak üzere hayatınızdaki dengeyi gözden geçirin."
+      "Aşkın dengesinde iki tılsım; ilişkiyle hayatın geri kalanı arasında uyum ara.",
+      "Partnerine yeterince zaman ayıramıyorsan bunu birlikte konuşun.",
+      "İlişkin de dahil, hayatındaki dengeyi gözden geçir."
     ],
     careerContext: [
       "İş ve özel hayat dengesi.",
-      "Birden fazla proje veya iş arasında denge.",
+      "Birden fazla proje ya da iş arasında denge.",
       "Zaman yönetimi başarının anahtarı.",
-      "Kariyer terazisinde iki tılsım; iş-yaşam dengesini ustaca yönetin.",
-      "Birden fazla projeyi yönetmek zor olabilir – önceliklendirin.",
+      "Kariyer terazisinde iki tılsım; iş-yaşam dengesini ustalıkla yönet.",
+      "Birden fazla projeyi yönetmek zor olabilir – öncelik sırası belirle.",
       "İş-yaşam dengesi kurmak uzun vadeli başarının anahtarıdır."
     ],
     spiritualContext: [
-      "Maddi ve ruhsal hayat dengesi.",
-      "Topraklama ve akış arasında denge.",
-      "Değişime uyum sağlama.",
-      "İki tılsımın ruhsal dansı; maddi ve manevi arasında kutsal dengeyi bulun.",
-      "Ruhsal pratiklerinizi günlük yaşamınıza entegre edin.",
-      "Denge hem dışarıda hem içeride başlar – her ikisine de dikkat edin."
+      "Maddi ve ruhsal hayat arasında denge.",
+      "Topraklanma ile akış arasında denge.",
+      "Değişime uyum sağlamak.",
+      "İki tılsımın ruhsal dansı; maddi ile manevi arasındaki kutsal dengeyi bul.",
+      "Ruhsal pratiklerini gündelik hayatına kat.",
+      "Denge hem dışarıda hem içeride başlar – ikisine de özen göster."
     ]
   },
   66: {
     name: "Tılsımların Üçü",
     keywords: ["ustalık", "ekip çalışması", "beceri", "planlama"],
     upright: [
-      "Becerileriniz tanınıyor ve değer görüyor.",
+      "Becerilerin fark ediliyor ve değer görüyor.",
       "Ekip çalışması başarı getiriyor.",
-      "Ustalık yolunda ilerliyorsunuz.",
-      "Üç tılsımın ustası becerilerini mabette sergiliyor; yeteneğiniz takdir görecek.",
-      "Bir projede kaliteli iş çıkarıyorsunuz – bu fark edilecek.",
-      "Ekip çalışması şu an en büyük gücünüz. Birlikte harika şeyler başarabilirsiniz."
+      "Ustalık yolunda ilerliyorsun.",
+      "Üç tılsımın ustası becerisini mabette sergiliyor; yeteneğin takdir görebilir.",
+      "Bir projede kaliteli iş çıkarıyorsun – bu büyük ihtimalle fark edilecek.",
+      "Ekip çalışması şu an en büyük gücün. Birlikte harika işler başarabilirsiniz."
     ],
     reversed: [
-      "Ekip uyumsuzluğu veya iletişim sorunları.",
+      "Ekip içinde uyumsuzluk veya iletişim sorunları.",
       "Beceri eksikliği veya yetersiz planlama.",
-      "Çalışma kalitesine dikkat edin.",
-      "Tılsımların ustası dengeden düşmüş; ekip uyumunu yeniden kurun.",
-      "Planlama eksikliği projeyi riske atabilir – bir adım geri atıp organize olun.",
-      "Ekip içi iletişim sorunları varsa, bunları açıkça konuşmak önemli."
+      "İşin kalitesine dikkat et.",
+      "Tılsımların ustası dengesini yitirmiş; ekip uyumunu yeniden kur.",
+      "Planlama eksikliği projeyi riske atabilir – bir adım geri çekil ve düzen kur.",
+      "Ekip içinde iletişim sorunları varsa, bunları açıkça konuşmak önemli."
     ],
     advice: [
-      "Becerilerinizi geliştirmeye devam edin.",
-      "Takım çalışmasına değer verin.",
-      "Kaliteli iş yapın, bu tanınacak.",
-      "Kadim bilgelik der ki: Usta, çırak olarak kalmayı bilendir.",
-      "Kendinizi geliştirmek için bir atölye veya kursa katılmayı düşünün.",
-      "Başkalarıyla işbirliği yapmak sizi daha iyiye taşır – açık olun."
+      "Becerilerini geliştirmeye devam et.",
+      "Takım çalışmasına değer ver.",
+      "Kaliteli iş çıkar; emeğin karşılıksız kalmaz.",
+      "Kadim bilgelik der ki: Gerçek usta, çıraklığı hiç bırakmayandır.",
+      "Kendini geliştirmek için bir atölyeye veya kursa katılmayı düşün.",
+      "Başkalarıyla iş birliği yapmak seni daha ileriye taşır – açık ol."
     ],
     loveContext: [
       "İlişkinizi birlikte inşa ediyorsunuz.",
       "Ortak projeler veya hedefler bağı güçlendiriyor.",
-      "Becerilerinizi ilişkiye katkı için kullanın.",
+      "Becerilerini ilişkine katkı sağlamak için kullan.",
       "Aşkın üç tılsımı birlikte inşa ediyor; ortak hayaller bağı güçlendirir.",
-      "Partnerinizle birlikte bir proje veya hobi başlatmak ilişkiyi canlandırır.",
-      "Birlikte bir şeyler inşa etmek en güçlü bağlardan birini oluşturur."
+      "Partnerinle birlikte bir projeye ya da hobiye başlamak ilişkinizi canlandırır.",
+      "Birlikte bir şeyler inşa etmek, en güçlü bağlardan birini yaratır."
     ],
     careerContext: [
-      "Profesyonel becerilerin tanınması.",
+      "Mesleki becerilerin fark edilmesi.",
       "Takım projelerinde başarı.",
       "Ustalık yolunda önemli bir adım.",
-      "Kariyer mabedinde üç tılsım parlıyor; uzmanlığınız tanınacak.",
-      "Takım projesinde öncü rol alın – liderlik becerilerinizi gösterme zamanı.",
-      "Yaptığınız işin kalitesi sizi konuşturacak – detaylara özen gösterin."
+      "Kariyer mabedinde üç tılsım parlıyor; uzmanlığın görünür hâle geliyor.",
+      "Takım projesinde öncü rol üstlen – liderlik becerilerini gösterme zamanı.",
+      "Yaptığın işin kalitesi seni öne çıkarabilir – ayrıntılara özen göster."
     ],
     spiritualContext: [
       "Ruhsal pratikte ustalık gelişiyor.",
-      "Ruhani toplulukla işbirliği.",
+      "Ruhsal bir toplulukla iş birliği.",
       "Hizmet odaklı çalışma.",
-      "Üç tılsımın ruhsal ustası; ruhani becerileriniz olgunlaşıyor.",
-      "Ruhsal bir topluluk veya gruba katılmak size çok şey katabilir.",
-      "Öğrendiklerinizi başkalarıyla paylaşmak hem size hem onlara fayda sağlar."
+      "Üç tılsımın ruhsal ustası; ruhsal becerilerin olgunlaşıyor.",
+      "Ruhsal bir topluluğa ya da gruba katılmak sana çok şey katabilir.",
+      "Öğrendiklerini başkalarıyla paylaşmak hem sana hem onlara iyi gelir."
     ]
   },
   67: {
@@ -3496,102 +3496,102 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     upright: [
       "Maddi güvenlik ve istikrar dönemi.",
       "Tutumluluk ve kontrol önemli.",
-      "Sahip olduklarınızı koruyun.",
-      "Dört tılsım sıkıca tutulmuş; güvenlik ve istikrar döneminde korumacı olun.",
-      "Finansal açıdan dikkatli olmanın tam zamanı – bütçenizi gözden geçirin.",
-      "Sahip olduklarınızın değerini bilin ve onları korumak için adımlar atın."
+      "Sahip olduklarını koru.",
+      "Dört tılsım sıkıca tutuluyor; güvenlik ve istikrar döneminde elindekini koru.",
+      "Para konusunda dikkatli olmanın tam zamanı – bütçeni gözden geçir.",
+      "Sahip olduklarının değerini bil ve onları korumak için adımlar at."
     ],
     reversed: [
-      "Aşırı cimrilik veya materyal bağımlılık.",
-      "Güvenlik takıntısı özgürlüğü engelliyor.",
-      "Paylaşmayı öğrenin.",
-      "Tılsımlar çok sıkı tutulmuş; kontrol takıntısı yaşam enerjinizi tıkıyor.",
-      "Aşırı tutumlu olmak hayattan zevk almanızı engelleyebilir.",
-      "Maddi şeylere çok bağlanmak duygusal özgürlüğünüzü kısıtlayabilir."
+      "Aşırı cimrilik veya maddiyata bağımlılık.",
+      "Güvenlik takıntısı özgürlüğünü kısıtlıyor.",
+      "Paylaşmayı öğren.",
+      "Tılsımlar fazla sıkı tutulmuş; kontrol takıntısı yaşam enerjini tıkıyor.",
+      "Aşırı tutumlu olmak hayattan keyif almanı engelleyebilir.",
+      "Maddi şeylere fazla bağlanmak duygusal özgürlüğünü kısıtlayabilir."
     ],
     advice: [
-      "Tasarruf edin ama aşırıya kaçmayın.",
+      "Tasarruf et ama aşırıya kaçma.",
       "Güvenlik önemli ama tek öncelik değil.",
-      "Vermenin zenginliğini keşfedin.",
-      "Kadim bilgelik der ki: Gerçek zenginlik paylaşıldığında çoğalır.",
-      "Bir acil durum fonu oluşturun ama hayattan keyif almayı da unutmayın.",
-      "Güvenlik ihtiyacınız anlaşılır – ama bazen kontolü bırakmak da gerekir."
+      "Vermenin getirdiği zenginliği keşfet.",
+      "Kadim bilgelik der ki: Gerçek zenginlik paylaşıldıkça çoğalır.",
+      "Kenara bir acil durum parası ayır ama hayattan keyif almayı da unutma.",
+      "Güvende olma ihtiyacın çok anlaşılır – ama bazen kontrolü bırakmak da gerekir."
     ],
     loveContext: [
-      "İlişkide güvenlik ve istikrar arayışı.",
-      "Duygusal veya maddi cimrilik sorun olabilir.",
+      "İlişkide güven ve istikrar arayışı.",
+      "Duygusal ya da maddi cimrilik sorun olabilir.",
       "Açık yüreklilik ve paylaşım gerekli.",
-      "Aşkın dört tılsımı güvenlik arıyor; ama kalbi açmak da gerekiyor.",
-      "İlişkinizde kontrol ihtiyacınızı fark edin – partnerinize alan verin.",
+      "Aşkın dört tılsımı güvenlik arıyor; ama kalbini açman da gerekiyor.",
+      "İlişkindeki kontrol ihtiyacını fark et – partnerine alan tanı.",
       "Güvenlik önemli ama sevgiyi paylaşmak ilişkiyi zenginleştirir."
     ],
     careerContext: [
-      "Mali güvenlik ve istikrar.",
-      "Gelirlerinizi ve varlıklarınızı koruyun.",
+      "Maddi güvenlik ve istikrar.",
+      "Gelirlerini ve birikimlerini koru.",
       "Yatırım veya tasarruf zamanı.",
-      "Karierin dört tılsımı güvenli bir kale inşa ediyor; mali planlamanız sağlam.",
-      "Emeklilik veya yatırım planlarınızı gözden geçirmek için iyi bir zaman.",
-      "Finansal güvenliğinizi sağlamak için akıllı adımlar atın."
+      "Kariyerin dört tılsımı sağlam bir kale inşa ediyor; mali planlaman güçlü.",
+      "Emeklilik veya yatırım planlarını gözden geçirmek için iyi bir zaman.",
+      "Maddi güvenliğini sağlamak için akıllıca adımlar at."
     ],
     spiritualContext: [
       "Maddi dünyaya aşırı bağlılık.",
       "Gerçek güvenlik içeridedir.",
-      "Bolluk ve kıtlık inançlarını inceleyin.",
-      "Dört tılsım toprağın derinliklerinde gömülü; gerçek güvenlik ruhta bulunur.",
-      "Maddi şeylere bağımlılığınızı sorgulayın – iç huzur en büyük güvenliktir.",
-      "Kıtlık zihniyetinden bolluk zihniyetine geçiş ruhsal bir yolculuktur."
+      "Bolluk ve kıtlıkla ilgili inançlarını incele.",
+      "Dört tılsım toprağın derinliklerine gömülü; gerçek güvenlik ruhta bulunur.",
+      "Maddi şeylere bağımlılığını sorgula – iç huzur en büyük güvencedir.",
+      "Kıtlık bilincinden bolluk bilincine geçmek ruhsal bir yolculuktur."
     ]
   },
   68: {
     name: "Tılsımların Beşlisi",
-    keywords: ["zorluk", "yoksulluk", "izolasyon", "sıkıntı"],
+    keywords: ["zorluk", "yoksunluk", "dışlanmışlık", "sıkıntı"],
     upright: [
-      "Maddi veya sağlık zorlukları yaşanıyor.",
-      "Zor dönemde destek arayın.",
-      "Bu sıkıntılar geçici, umudunuzu koruyun.",
+      "Maddi zorluklar ya da sağlık sorunları gündemde.",
+      "Zor bir dönemde destek ara.",
+      "Bu sıkıntılar geçici, umudunu koru.",
       "Beş tılsım karın altında kaybolmuş; ama sığınacak bir yer mutlaka vardır.",
-      "Maddi veya duygusal olarak zor bir dönemden geçiyorsunuz – destek arayın.",
-      "Bu zorluklar geçici. Kendinize karşı sabırlı ve şefkatli olun."
+      "Maddi ya da duygusal açıdan zor bir dönemden geçiyorsun – destek ara.",
+      "Bu zorluklar geçici. Kendine karşı sabırlı ve şefkatli ol."
     ],
     reversed: [
       "Zor dönemden çıkış başlıyor.",
-      "Yardım eli uzanıyor.",
+      "Sana bir yardım eli uzanıyor.",
       "İyileşme ve toparlanma.",
-      "Karlar eriyor, tılsımlar yeniden ortaya çıkıyor; iyileşme başlıyor.",
-      "En zor kısmı geride bırakıyorsunuz – ışık görünmeye başlıyor.",
-      "Yardım geliyor – onu kabul etmeye açık olun."
+      "Karlar eriyor, tılsımlar yeniden görünüyor; iyileşme başlıyor.",
+      "En zor kısmı geride bırakıyorsun – tünelin ucunda ışık görünmeye başlıyor.",
+      "Yardım yolda olabilir – onu kabul etmeye açık ol."
     ],
     advice: [
-      "Yardım istemekten utanmayın.",
+      "Yardım istemekten utanma.",
       "En karanlık gece bile şafakla biter.",
-      "Kaynaklarınızı akıllıca yönetin.",
+      "Kaynaklarını akıllıca yönet.",
       "Kadim bilgelik der ki: Fırtınadan sonra toprak daha verimli olur.",
-      "Kullanabileceğiniz destekleri araştırın – yalnız değilsiniz.",
-      "Zor zamanlar bizi daha güçlü ve bilge yapabilir. Umudunuzu koruyun."
+      "Yararlanabileceğin destekleri araştır – yalnız değilsin.",
+      "Zor zamanlar insanı daha güçlü ve bilge yapabilir. Umudunu koru."
     ],
     loveContext: [
-      "İlişkide maddi veya sağlık stresleri.",
+      "İlişkide maddi ya da sağlıkla ilgili stres.",
       "Zor dönemlerde birbirinize destek olun.",
-      "Zorluklardan birlikte güçlenerek çıkabilirsiniz.",
+      "Zorlukların içinden birlikte güçlenerek çıkabilirsiniz.",
       "Aşkın beş tılsımı fırtınada sınanıyor; birbirinize sıkıca tutunun.",
-      "Maddi zorluklar ilişkiyi zorlayabilir – birlikte çözüm arayın.",
+      "Maddi sıkıntılar ilişkiyi yıpratabilir – birlikte çözüm arayın.",
       "Zor zamanlarda birbirinize destek olmak ilişkiyi güçlendirir."
     ],
     careerContext: [
-      "Mali sıkıntılar veya iş kaybı.",
-      "Mesleki destek veya yeni fırsatlar arayın.",
+      "Maddi sıkıntılar veya iş kaybı.",
+      "Mesleki destek ya da yeni fırsatlar ara.",
       "Bu geçici bir dönem.",
-      "Karierin beş tılsımı donmuş toprakta; ama bahar mutlaka gelecek.",
-      "İş kaybı veya mali sıkıntı çok stresli – ama yeni fırsatlar mutlaka çıkacak.",
-      "Ağınızı genişletin ve yardım isteyin – insanlar yardım etmek ister."
+      "Kariyerin beş tılsımı donmuş toprakta; ama bahar er geç gelir.",
+      "İş kaybı veya maddi sıkıntı çok yıpratıcıdır – ama yeni kapılar açılabilir.",
+      "Çevreni genişlet ve yardım iste – insanlar çoğu zaman yardım etmeye isteklidir."
     ],
     spiritualContext: [
-      "Maddi zorluklardan ruhsal dersler.",
-      "Gerçek değerlerin farkındalığı.",
-      "Zorluk içinde büyüme.",
-      "Beş tılsımın sınavı ruhun derinliklerini ortaya çıkarır; zorlukta bilgelik gizli.",
+      "Maddi zorluklardan çıkan ruhsal dersler.",
+      "Gerçek değerlerin farkına varmak.",
+      "Zorluğun içinde büyümek.",
+      "Beş tılsımın sınavı ruhun derinliklerini açığa çıkarır; zorluğun içinde bilgelik saklı.",
       "Maddi zorluklar bazen neyin gerçekten önemli olduğunu gösterir.",
-      "Bu deneyim sizi ruhsal olarak olgunlaştırıyor – zamanla bunu göreceksiniz."
+      "Bu deneyim seni ruhsal olarak olgunlaştırıyor – zamanla bunu göreceksin."
     ]
   },
   69: {
@@ -3599,206 +3599,206 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["cömertlik", "paylaşma", "hayırseverlik", "denge"],
     upright: [
       "Cömertlik ve paylaşma zamanı.",
-      "Verme ve alma dengesi kurulmuş.",
-      "Hayırseverlik bereketleri artırır.",
-      "Altı tılsım adaletin terazisinde; veren el alan elden üstündür.",
-      "Başkalarına yardım etme veya yardım alma zamanı – ikisi de değerli.",
-      "Paylaşmak bolluğu çoğaltır – cömertliğinizi gösterin."
+      "Vermekle almak arasında denge kurulmuş.",
+      "Hayır yapmak bereketi artırır.",
+      "Altı tılsım adaletin terazisinde; veren el, alan elden üstündür.",
+      "Başkalarına yardım etme ya da yardım alma zamanı – ikisi de değerli.",
+      "Paylaşmak bolluğu çoğaltır – cömertliğini göster."
     ],
     reversed: [
-      "Tek taraflı verme veya alma.",
+      "Tek taraflı bir verme ya da alma.",
       "Bağımlılık veya istismar olasılığı.",
-      "Verme motivasyonlarını sorgulayın.",
-      "Tılsımların terazisi dengesiz; verme ve alma arasındaki uyumu yeniden kurun.",
-      "Sürekli veren taraf siz misiniz? Dengeyi gözden geçirin.",
-      "Yardım ederken kendi sınırlarınızı da korumayı unutmayın."
+      "Verirken asıl niyetini sorgula.",
+      "Tılsımların terazisi dengesiz; vermekle almak arasındaki uyumu yeniden kur.",
+      "Hep veren taraf sen misin? Dengeyi gözden geçir.",
+      "Yardım ederken kendi sınırlarını korumayı da unutma."
     ],
     advice: [
-      "Gücünüz varsa paylaşın.",
-      "Yardıma ihtiyacınız varsa kabul edin.",
-      "Karşılıklılık ilkesini uygulayın.",
+      "İmkânın varsa paylaş.",
+      "Yardıma ihtiyacın varsa kabul et.",
+      "Karşılıklılık ilkesine göre davran.",
       "Kadim bilgelik der ki: Cömertlik ruhun en soylu erdemlerinden biridir.",
-      "Zaman, bilgi veya para – paylaşabileceğiniz her şey değerlidir.",
-      "Almayı da öğrenin – başkalarının size vermesine izin verin."
+      "Zaman, bilgi ya da para – paylaşabileceğin her şey değerlidir.",
+      "Almayı da öğren – başkalarının sana bir şey vermesine izin ver."
     ],
     loveContext: [
       "İlişkide cömertlik ve destek.",
-      "Ver-al dengesi ilişkiyi güçlendirir.",
+      "Karşılıklı verip almak ilişkiyi güçlendirir.",
       "Birlikte daha güçlüsünüz.",
-      "Aşkın altı tılsımı cömertlikle parlıyor; verme ve alma dengesini koruyun.",
-      "İlişkinizde her iki taraf da eşit düzeyde verme ve alma deneyimlemeli.",
-      "Partnerinize küçük jestlerle sevginizi göstermek büyük fark yaratır."
+      "Aşkın altı tılsımı cömertlikle parlıyor; vermekle almak arasındaki dengeyi koruyun.",
+      "İlişkinizde iki taraf da eşit ölçüde verebilmeli ve alabilmeli.",
+      "Partnerine küçük jestlerle sevgini göstermek büyük fark yaratır."
     ],
     careerContext: [
-      "İş yerinde cömertlik ve işbirliği.",
+      "İş yerinde cömertlik ve iş birliği.",
       "Mentorluk veya destek rolleri.",
-      "Başarıyı paylaşın.",
-      "Karierin altı tılsımı cömertlikle büyüyor; bilgi ve başarı paylaşıldıkça çoğalır.",
-      "Bir meslektaşınıza mentorluk yapmak hem onlara hem size fayda sağlar.",
-      "Ekibinizin başarısını kutlamak ve paylaşmak liderlik göstergesidir."
+      "Başarıyı paylaş.",
+      "Kariyerin altı tılsımı cömertlikle büyüyor; bilgi ve başarı paylaşıldıkça çoğalır.",
+      "Bir iş arkadaşına mentorluk yapmak hem ona hem sana fayda sağlar.",
+      "Ekibinin başarısını kutlamak ve paylaşmak iyi bir liderin işaretidir."
     ],
     spiritualContext: [
       "Ruhsal cömertlik ve hizmet.",
       "Karmanın olumlu döngüsü.",
       "Vermek almaktır, almak vermektir.",
       "Altı tılsımın ruhsal dengesi; cömertlik karmanın altın anahtarıdır.",
-      "Hizmet etmek ruhun en derin tatmin kaynağıdır.",
-      "Cömertlik sadece maddi değil – zamanınız, dikkatiniz ve sevginiz de hediyedir."
+      "Hizmet etmek, ruhun en derin tatmin kaynaklarından biridir.",
+      "Cömertlik sadece maddi değildir – zamanın, ilgin ve sevgin de birer armağandır."
     ]
   },
   70: {
     name: "Tılsımların Yedilisi",
     keywords: ["sabır", "değerlendirme", "yatırım", "uzun vadeli düşünce"],
     upright: [
-      "Sabır ve uzun vadeli düşünce ödüllendirilecek.",
-      "Yatırımlarınızın meyvesini bekleyin.",
-      "Şu anki çabalar gelecekte karşılık bulacak.",
+      "Sabır ve uzun vadeli düşünce karşılığını verir.",
+      "Yatırımlarının meyve vermesini bekle.",
+      "Bugünkü çabaların ileride karşılık bulabilir.",
       "Yedi tılsım toprakta olgunlaşıyor; sabır en büyük erdemdir.",
-      "Emeklerinizin meyvesini henüz görmüyorsanız endişelenmeyin – zaman gerekiyor.",
-      "Uzun vadeli düşünün – bugünkü çabalarınız yarının başarısının temelidir."
+      "Emeğinin meyvesini henüz görmüyorsan endişelenme – bunun için zaman gerekiyor.",
+      "Uzun vadeli düşün – bugünkü çabaların yarının başarısının temelidir."
     ],
     reversed: [
       "Sabırsızlık veya yetersiz planlama.",
       "Yatırımlar beklenen sonucu vermiyor.",
-      "Stratejinizi gözden geçirin.",
+      "Stratejini gözden geçir.",
       "Tılsımlar erken hasat edilmiş; sabırsızlık sonuçları olumsuz etkiliyor.",
-      "Sonuç almıyorsanız stratejinizi gözden geçirin – belki yön değişikliği gerekiyor.",
-      "Sabırsızlık anlaşılır ama hemen sonuç beklemek gerçekçi olmayabilir."
+      "Sonuç alamıyorsan stratejini gözden geçir – belki yön değiştirmen gerekiyor.",
+      "Sabırsızlığın anlaşılır ama hemen sonuç beklemek gerçekçi olmayabilir."
     ],
     advice: [
-      "Sabırlı olun, iyi şeyler zaman alır.",
-      "Uzun vadeli perspektif edinin.",
-      "Çabalarınızı değerlendirin ve gerekirse ayarlayın.",
-      "Kadim bilgelik der ki: En güzel meyveler en uzun olgunlaşandır.",
-      "Yatırımlarınızı düzenli olarak değerlendirin ama panikle karar vermeyin.",
-      "Sabır bir erdemdir – sonuçlar gelecek, kendinize güvenin."
+      "Sabırlı ol, iyi şeyler zaman alır.",
+      "Uzun vadeli bakmayı öğren.",
+      "Çabalarını değerlendir ve gerekirse yönünü ayarla.",
+      "Kadim bilgelik der ki: En tatlı meyve, en uzun olgunlaşandır.",
+      "Yatırımlarını düzenli olarak değerlendir ama paniğe kapılıp karar verme.",
+      "Sabır bir erdemdir – sonuçlar zamanla gelir, kendine güven."
     ],
     loveContext: [
       "İlişkinizde sabır ve gelişim.",
-      "Birlikte inşa ettiğiniz şey zaman alıyor.",
-      "Uzun vadeli bağlılık meyvesini verecek.",
-      "Aşkın yedi tılsımı sabırla büyüyor; ilişki bahçenize bakım yapmaya devam edin.",
-      "İlişkiniz gelişiyor ama sabır gerekiyor – acele etmeyin.",
-      "Birlikte geçirdiğiniz her gün ilişkinize yapılan bir yatırımdır."
+      "Birlikte inşa ettiğiniz şey zaman istiyor.",
+      "Uzun vadeli bağlılık meyvesini verebilir.",
+      "Aşkın yedi tılsımı sabırla büyüyor; ilişkinizin bahçesine özen göstermeye devam edin.",
+      "İlişkiniz gelişiyor ama sabır gerekiyor – acele etme.",
+      "Birlikte geçirdiğiniz her gün, ilişkinize yapılmış bir yatırımdır."
     ],
     careerContext: [
       "Kariyer gelişimi zaman alıyor.",
-      "Uzun vadeli yatırımlar başarı getirecek.",
-      "Sabırla çalışmaya devam edin.",
-      "Karierin yedi tılsımı toprakta olgunlaşıyor; uzun vadeli planlarınıza güvenin.",
-      "Kariyer hedeflerinize ulaşmak zaman alabilir – süreçten keyif alın.",
-      "Bugün attığınız her adım gelecekteki başarınızın yapı taşıdır."
+      "Uzun vadeli yatırımlar başarı getirebilir.",
+      "Sabırla çalışmaya devam et.",
+      "Kariyerin yedi tılsımı toprakta olgunlaşıyor; uzun vadeli planlarına güven.",
+      "Kariyer hedeflerine ulaşmak zaman alabilir – yolculuğun tadını çıkar.",
+      "Bugün attığın her adım, gelecekteki başarının yapı taşıdır."
     ],
     spiritualContext: [
       "Ruhsal büyüme zaman alır.",
-      "Pratiğinizin meyvelerini sabırla bekleyin.",
-      "Uzun vadeli ruhsal hedefler belirleyin.",
+      "Pratiğinin meyvelerini sabırla bekle.",
+      "Uzun vadeli ruhsal hedefler belirle.",
       "Yedi tılsım ruhun bahçesinde büyüyor; ruhsal olgunluk sabır ister.",
-      "Ruhsal gelişim doğrusal değildir – iniş çıkışlar doğaldır.",
-      "Ruhsal pratiğinize sadık kalın – meyveler zamanla gelecek."
+      "Ruhsal gelişim düz bir çizgide ilerlemez – iniş çıkışlar doğaldır.",
+      "Ruhsal pratiğine sadık kal – meyveleri zamanla gelecek."
     ]
   },
   71: {
     name: "Tılsımların Sekizlisi",
     keywords: ["çalışkanlık", "ustalık", "beceri geliştirme", "adanmışlık"],
     upright: [
-      "Çalışkanlık ve adanmışlık mükemmelliğe götürür.",
-      "Becerilerinizi geliştiriyorsunuz.",
-      "Kaliteli iş yapma zamanı.",
-      "Sekiz tılsım ustanın elinde şekilleniyor; zanaatınıza adanmışlığınız meyve verecek.",
-      "Detaylara dikkat ederek harika sonuçlar elde edebilirsiniz.",
-      "İşinize gösterdiğiniz özen ve emek takdir görecek."
+      "Çalışkanlık ve adanmışlık ustalığa götürür.",
+      "Becerilerini geliştiriyorsun.",
+      "Kaliteli iş çıkarma zamanı.",
+      "Sekiz tılsım ustanın elinde şekilleniyor; zanaatına adanmışlığın meyve verecek.",
+      "Ayrıntılara dikkat ederek harika sonuçlar elde edebilirsin.",
+      "İşine gösterdiğin özen ve emek takdir görebilir."
     ],
     reversed: [
-      "İş bağımlılığı veya mükemmeliyetçilik.",
+      "İşkoliklik veya mükemmeliyetçilik.",
       "Motivasyon eksikliği.",
-      "Beceri gelişiminde takılma.",
-      "Tılsımlar üst üste yığılmış; iş bağımlılığı yaşam kalitenizi düşürüyor.",
-      "Mükemmeliyetçilik sizi yavaşlatıyorsa, 'yeterince iyi' de kabul edilebilir.",
-      "Motivasyonunuzu kaybettiyseniz, neden başladığınızı hatırlayın."
+      "Beceri gelişiminde tıkanma.",
+      "Tılsımlar üst üste yığılmış; işkoliklik yaşam kaliteni düşürüyor.",
+      "Mükemmeliyetçilik seni yavaşlatıyorsa, 'yeterince iyi' de kabul edilebilir.",
+      "Motivasyonunu kaybettiysen, neden başladığını hatırla."
     ],
     advice: [
-      "Zanaatınıza odaklanın ve ustalaşın.",
-      "Kaliteyi niceliğin önüne koyun.",
-      "Çalışmayı severek yapın.",
-      "Kadim bilgelik der ki: Ustanın sırrı tekrardan geçer – pratik yapmayı bırakmayın.",
-      "10.000 saat kuralını hatırlayın – ustalık emek ve tutarlılık gerektirir.",
-      "İşinizi severek yapmak en büyük motivasyon kaynağıdır."
+      "Zanaatına odaklan ve ustalaş.",
+      "Kaliteyi miktarın önüne koy.",
+      "İşini severek yap.",
+      "Kadim bilgelik der ki: Ustalığın sırrı tekrardadır – pratik yapmayı bırakma.",
+      "10.000 saat kuralını hatırla – ustalık emek ve süreklilik ister.",
+      "İşini severek yapmak, en büyük motivasyon kaynağıdır."
     ],
     loveContext: [
-      "İlişkinize emek ve özen veriyorsunuz.",
-      "İş-aşk dengesi önemli.",
-      "Kaliteli zaman geçirmeye odaklanın.",
-      "Aşkın sekiz tılsımı özenle işleniyor; ilişkinize verdiğiniz emek karşılık bulacak.",
-      "İş yüzünden ilişkinizi ihmal etmeyin – kaliteli zaman ayırın.",
-      "İlişkinize gösterdiğiniz özen, en güzel yatırımdır."
+      "İlişkine emek ve özen veriyorsun.",
+      "İş ile aşk arasındaki denge önemli.",
+      "Birlikte kaliteli zaman geçirmeye odaklan.",
+      "Aşkın sekiz tılsımı özenle işleniyor; ilişkine verdiğin emek karşılık bulabilir.",
+      "İş yüzünden ilişkini ihmal etme – birlikte kaliteli zaman ayırın.",
+      "İlişkine gösterdiğin özen, yapabileceğin en güzel yatırımdır."
     ],
     careerContext: [
-      "Profesyonel gelişim ve ustalık.",
-      "Becerileriniz gelişiyor ve tanınıyor.",
-      "Detaylara dikkat başarı getirir.",
-      "Karierin sekiz tılsımı ustalıkla şekilleniyor; profesyonel mükemmelliğe doğru ilerliyorsunuz.",
-      "Becerilerinizi sürekli geliştirmek sizi sektörde öne çıkaracak.",
-      "İşinize olan adanmışlığınız profesyonel itibarınızı güçlendiriyor."
+      "Mesleki gelişim ve ustalık.",
+      "Becerilerin gelişiyor ve fark ediliyor.",
+      "Ayrıntılara dikkat başarı getirir.",
+      "Kariyerin sekiz tılsımı ustalıkla şekilleniyor; mesleki mükemmelliğe doğru ilerliyorsun.",
+      "Becerilerini sürekli geliştirmek seni alanında öne çıkarabilir.",
+      "İşine olan bağlılığın mesleki itibarını güçlendiriyor."
     ],
     spiritualContext: [
       "Ruhsal pratikte disiplin.",
-      "Günlük pratik önemli.",
+      "Her günkü pratik önemli.",
       "Ustalık yolunda sabır.",
-      "Sekiz tılsım ruhsal pratiğin disiplininde parlıyor; günlük uygulamanız sizi ustalaştırır.",
-      "Ruhsal pratiğinizi bir rutin haline getirin – tutarlılık anahtar.",
-      "Her günkü küçük pratik, büyük ruhsal ilerlemenin temelidir."
+      "Sekiz tılsım ruhsal disiplinin ışığında parlıyor; her günkü pratiğin seni ustalaştırır.",
+      "Ruhsal pratiğini bir rutine dönüştür – anahtar süreklilik.",
+      "Her gün yapılan küçük pratik, büyük ruhsal ilerlemenin temelidir."
     ]
   },
   72: {
     name: "Tılsımların Dokuzlusu",
-    keywords: ["bağımsızlık", "lüks", "öz yeterlilik", "başarı"],
+    keywords: ["bağımsızlık", "lüks", "kendine yetme", "başarı"],
     upright: [
       "Maddi bağımsızlık ve başarı.",
-      "Çabalarınızın meyvesini topluyorsunuz.",
-      "Konforu ve lüksü hak ediyorsunuz.",
-      "Dokuz tılsım bolluğun bahçesinde parlıyor; başarınızın tadını çıkarın.",
-      "Emeklerinizin karşılığını alıyorsunuz – kutlamayı hak ediyorsunuz.",
-      "Kendi ayaklarınızın üzerinde durmanız harika bir başarı – bununla gurur duyun."
+      "Çabalarının meyvesini topluyorsun.",
+      "Konforu ve lüksü hak ediyorsun.",
+      "Dokuz tılsım bolluğun bahçesinde parlıyor; başarının tadını çıkar.",
+      "Emeğinin karşılığını alıyorsun – kutlamayı hak ediyorsun.",
+      "Kendi ayaklarının üzerinde durmak harika bir başarı – bununla gurur duy."
     ],
     reversed: [
-      "Maddi güvenlik endişeleri.",
-      "Bağımsızlık izolasyona dönüşebilir.",
-      "Başarının gerçek değerini sorgulayın.",
-      "Dokuz tılsımın bolluğu gölgelenmiş; maddi zenginlik içsel boşluğu doldurmayabilir.",
-      "Başarı sizi yalnızlaştırıyorsa, bağlantılarınızı gözden geçirin.",
-      "Sahip olduklarınız sizi mutlu etmiyorsa, gerçek ihtiyacınızın ne olduğunu düşünün."
+      "Maddi güvenceyle ilgili endişeler.",
+      "Bağımsızlık yalnızlığa dönüşebilir.",
+      "Başarının gerçek değerini sorgula.",
+      "Dokuz tılsımın bolluğu gölgelenmiş; maddi zenginlik içteki boşluğu doldurmayabilir.",
+      "Başarı seni yalnızlaştırıyorsa, ilişkilerini gözden geçir.",
+      "Sahip oldukların seni mutlu etmiyorsa, asıl neye ihtiyacın olduğunu düşün."
     ],
     advice: [
-      "Başarılarınızın tadını çıkarın.",
-      "Bağımsızlığınızı koruyun.",
-      "Maddi başarıyı mutlulukla dengeleyin.",
+      "Başarılarının tadını çıkar.",
+      "Bağımsızlığını koru.",
+      "Maddi başarıyı mutlulukla dengele.",
       "Kadim bilgelik der ki: Gerçek zenginlik kalbin huzurudur.",
-      "Kendinize güzel bir şey yapın – bunu hak ediyorsunuz.",
-      "Başarınızı kutlayın ama sevdiklerinizle paylaşmayı da unutmayın."
+      "Kendine güzel bir şey yap – bunu hak ediyorsun.",
+      "Başarını kutla ama sevdiklerinle paylaşmayı da unutma."
     ],
     loveContext: [
       "İlişkide bağımsızlık önemli.",
-      "Kendi ayaklarınızın üzerinde durun.",
-      "Lüks ve konfor paylaşın.",
+      "Kendi ayaklarının üzerinde dur.",
+      "Konforu ve güzel anları paylaş.",
       "Aşkın dokuz tılsımı bağımsızlıkla parlıyor; ama sevgiyi paylaşmak zenginliği çoğaltır.",
-      "İlişkinizde bağımsızlığınızı korurken yakınlığı da sürdürün.",
-      "Başarınızı partnerinizle paylaşmak ilişkinizi güçlendirir."
+      "İlişkinde bağımsızlığını korurken yakınlığı da sürdür.",
+      "Başarını partnerinle paylaşmak ilişkinizi güçlendirir."
     ],
     careerContext: [
       "Kariyer başarısı ve maddi refah.",
       "Bağımsız çalışma veya girişimcilik.",
-      "Çabalarınız ödüllendirildi.",
-      "Karierin dokuz tılsımı zirvedeki bahçede; profesyonel başarınız somut meyveler veriyor.",
-      "Finansal bağımsızlığınız güçleniyor – akıllı yatırımlarla bunu sürdürün.",
-      "Başarılarınız emeklerinizin sonucu – kendinizle gurur duyun."
+      "Çabaların karşılığını buluyor.",
+      "Kariyerin dokuz tılsımı zirvedeki bahçede; mesleki başarın somut meyveler veriyor.",
+      "Maddi bağımsızlığın güçleniyor – akıllıca yatırımlarla bunu sürdür.",
+      "Başarıların emeğinin sonucu – kendinle gurur duy."
     ],
     spiritualContext: [
-      "Ruhsal öz yeterlilik.",
-      "Maddi başarı içsel huzurla birleşiyor.",
+      "Ruhsal açıdan kendine yetmek.",
+      "Maddi başarı iç huzurla birleşiyor.",
       "Bolluk bilincinin meyvesi.",
-      "Dokuz tılsım ruhsal bahçede çiçek açıyor; maddi ve manevi bolluk bir arada.",
-      "Maddi başarınızı ruhsal gelişimle dengelemeyi unutmayın.",
+      "Dokuz tılsım ruhun bahçesinde çiçek açıyor; maddi ve manevi bolluk bir arada.",
+      "Maddi başarını ruhsal gelişimle dengelemeyi unutma.",
       "Şükran pratiği bolluğu hem maddi hem ruhsal olarak artırır."
     ]
   },
@@ -3806,208 +3806,208 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     name: "Tılsımların Onlusu",
     keywords: ["aile", "miras", "refah", "nesiller"],
     upright: [
-      "Aile refahı ve nesiller arası bolluk.",
-      "Miras veya uzun vadeli güvenlik.",
-      "Sağlam temeller üzerine inşa edilmiş başarı.",
-      "On tılsım nesillerin mirasında parlıyor; kurduğunuz temeller gelecek kuşaklara kalacak.",
-      "Aile ve güvenlik şu an hayatınızın merkezinde – ve bu çok değerli.",
-      "İnşa ettiğiniz her şey kalıcı bir miras – bununla gurur duyabilirsiniz."
+      "Ailede refah ve nesiller boyu süren bolluk.",
+      "Miras veya uzun vadeli güvence.",
+      "Sağlam temeller üzerine kurulmuş başarı.",
+      "On tılsım nesillerin mirasında parlıyor; attığın temeller gelecek kuşaklara kalacak.",
+      "Aile ve güven şu an hayatının merkezinde – ve bu çok değerli.",
+      "İnşa ettiğin her şey kalıcı bir miras – bununla gurur duyabilirsin."
     ],
     reversed: [
-      "Aile içi mali anlaşmazlıklar.",
+      "Aile içinde parayla ilgili anlaşmazlıklar.",
       "Miras sorunları veya istikrarsızlık.",
-      "Maddi güvenlik tehdit altında.",
-      "On tılsımın mirası sarsılıyor; aile birliğini maddi çıkarların üzerinde tutun.",
-      "Aile içi mali konuları açıkça konuşmak sorunları önleyebilir.",
-      "Maddi endişeler aileyi etkiliyorsa, birlikte çözüm arayın."
+      "Maddi güvence tehlikede.",
+      "On tılsımın mirası sarsılıyor; aile birliğini maddi çıkarların üstünde tut.",
+      "Aile içindeki para konularını açıkça konuşmak sorunları önleyebilir.",
+      "Maddi endişeler aileni etkiliyorsa, birlikte çözüm arayın."
     ],
     advice: [
-      "Aile birliğini maddi konuların üzerinde tutun.",
-      "Gelecek nesiller için planlayın.",
-      "Maddi mirası bilgelikle yönetin.",
+      "Aile birliğini maddi konuların üstünde tut.",
+      "Gelecek nesilleri de düşünerek plan yap.",
+      "Maddi mirası bilgelikle yönet.",
       "Kadim bilgelik der ki: En büyük miras sevgi ve bilgeliktir.",
-      "Finansal planlamanızda aile üyelerini de düşünün.",
+      "Mali planlarını yaparken aile üyelerini de hesaba kat.",
       "Aile bağlarını güçlendirmek en değerli yatırımdır."
     ],
     loveContext: [
-      "İlişkinizde aile ve güvenlik ön planda.",
+      "İlişkinde aile ve güven ön planda.",
       "Uzun vadeli bağlılık ve ortaklık.",
       "Birlikte bir miras inşa ediyorsunuz.",
       "Aşkın on tılsımı nesillere uzanan bir miras; birlikte kalıcı bir şey inşa ediyorsunuz.",
-      "Aile kurmak veya büyütmek konusunda güzel bir dönemdesiniz.",
-      "Partnerinizle birlikte inşa ettiğiniz yaşam, en güzel mirasınız."
+      "Aile kurmak ya da aileyi büyütmek için güzel bir dönemdesiniz.",
+      "Partnerinle birlikte kurduğunuz hayat, en güzel mirasınız."
     ],
     careerContext: [
       "Kariyer başarısı aileye yansıyor.",
-      "Aile işi veya kuşaklar arası işbirliği.",
-      "Uzun vadeli finansal güvenlik.",
-      "Karierin on tılsımı ailenin refahını sağlıyor; profesyonel başarı nesillere yayılıyor.",
-      "Aile işi veya kuşaklar arası bir proje düşünüyorsanız, şimdi iyi bir zaman.",
-      "Kariyer başarınız ailenize güvenlik sağlıyor – bu büyük bir başarı."
+      "Aile şirketi veya kuşaklar arası iş birliği.",
+      "Uzun vadeli maddi güvence.",
+      "Kariyerin on tılsımı ailenin refahını sağlıyor; mesleki başarı nesillere yayılıyor.",
+      "Bir aile işi veya kuşaklar arası bir proje düşünüyorsan, şimdi iyi bir zaman.",
+      "Kariyerindeki başarı ailene güvence sağlıyor – bu büyük bir başarı."
     ],
     spiritualContext: [
       "Ruhsal miras ve geleneğin önemi.",
-      "Ataların bilgeliği size rehberlik ediyor.",
-      "Toprak ve köklere bağlılık.",
-      "On tılsım ataların bilgeliğiyle parlıyor; ruhsal mirasınız nesillere ışık tutuyor.",
-      "Atalarınızın bilgeliğini ve geleneklerini onurlandırın.",
-      "Köklere bağlılık size güç ve istikrar verir."
+      "Ataların bilgeliği sana yol gösteriyor.",
+      "Toprağa ve köklere bağlılık.",
+      "On tılsım ataların bilgeliğiyle parlıyor; ruhsal mirasın nesillere ışık tutuyor.",
+      "Atalarının bilgeliğini ve geleneklerini onurlandır.",
+      "Köklerine bağlı kalmak sana güç ve istikrar verir."
     ]
   },
   74: {
     name: "Tılsımların Prensi",
-    keywords: ["öğrenme", "fırsat", "pratik", "yeni beceriler"],
+    keywords: ["öğrenme", "fırsat", "pratiklik", "yeni beceriler"],
     upright: [
       "Yeni beceriler öğrenme ve pratik yapma zamanı.",
-      "Maddi fırsatlar dikkatli değerlendirme bekliyor.",
+      "Maddi fırsatlar dikkatle değerlendirilmeyi bekliyor.",
       "Meraklı ve pratik bir yaklaşım başarı getirir.",
-      "Genç tılsım taşıyıcısı merakla dünyayı keşfediyor; yeni beceriler edinin.",
-      "Yeni bir şey öğrenmeye başlamak için mükemmel bir zaman.",
-      "Merakınız ve öğrenme isteğiniz sizi ileri taşıyacak."
+      "Genç tılsım taşıyıcısı dünyayı merakla keşfediyor; sen de yeni beceriler edin.",
+      "Yeni bir şey öğrenmeye başlamak için çok uygun bir zaman.",
+      "Merakın ve öğrenme isteğin seni ileriye taşıyacak."
     ],
     reversed: [
       "Fırsatları kaçırma veya dikkatsizlik.",
       "Öğrenme sürecinde sabırsızlık.",
       "Pratik eksikliği.",
-      "Genç tılsım taşıyıcısı dikkatsiz; fırsatlar elinizden kayabilir.",
-      "Öğrenme sürecinde sabırsızlanmayın – ustalık zaman alır.",
-      "Teoriyi pratiğe dönüştürmeyi unutmayın – uygulama önemli."
+      "Genç tılsım taşıyıcısı dikkatsiz; fırsatlar elinden kayıp gidebilir.",
+      "Öğrenirken sabırsızlanma – ustalık zaman alır.",
+      "Teoriyi pratiğe dökmeyi unutma – asıl önemli olan uygulama."
     ],
     advice: [
-      "Öğrenmeye açık olun.",
-      "Küçük fırsatları küçümsemeyin.",
-      "Pratik yaparak ustalaşın.",
+      "Öğrenmeye açık ol.",
+      "Küçük fırsatları hafife alma.",
+      "Pratik yaparak ustalaş.",
       "Kadim bilgelik der ki: Her usta bir zamanlar çıraktı.",
-      "Küçük başlangıçları küçümsemeyin – büyük başarılar oradan doğar.",
-      "Öğrenme sürecinden keyif alın – her gün biraz daha iyiye gidiyorsunuz."
+      "Küçük başlangıçları küçümseme – büyük başarılar oradan doğar.",
+      "Öğrenme sürecinin tadını çıkar – her gün biraz daha iyiye gidiyorsun."
     ],
     loveContext: [
-      "İlişkide yeni şeyler öğrenme ve büyüme.",
-      "Genç ve taze bir bağlantı.",
+      "İlişkide yeni şeyler öğrenmek ve birlikte büyümek.",
+      "Genç ve taze bir bağ.",
       "Birlikte yeni deneyimler keşfedin.",
       "Aşkın genç tılsımı merakla parlıyor; ilişkinizde yeni şeyler deneyin.",
-      "Partnerinizle birlikte yeni bir hobi veya aktivite keşfetmek bağı tazeler.",
+      "Partnerinle birlikte yeni bir hobi ya da etkinlik keşfetmek bağınızı tazeler.",
       "İlişkinizde öğrenmeye ve büyümeye devam edin – bu onu canlı tutar."
     ],
     careerContext: [
-      "Kariyer başlangıcı veya yeni alan.",
+      "Kariyere başlangıç veya yeni bir alan.",
       "Eğitim ve gelişim fırsatları.",
-      "Öğrenme tutumu başarıyı getirir.",
-      "Karierin genç tılsımı; öğrenmeye açık bir zihinle fırsatları yakalayın.",
-      "Staj, eğitim veya sertifika programları kariyerinize ivme kazandırabilir.",
-      "Yeni bir alanda çırak olmaktan çekinmeyin – bu cesaret gerektirir."
+      "Öğrenmeye açık olmak başarı getirir.",
+      "Kariyerin genç tılsımı; öğrenmeye açık bir zihinle fırsatları yakala.",
+      "Staj, eğitim veya sertifika programları kariyerine ivme kazandırabilir.",
+      "Yeni bir alanda çırak olmaktan çekinme – bu cesaret ister."
     ],
     spiritualContext: [
       "Ruhsal öğrenme ve pratik.",
-      "Yeni ruhani becerilerin gelişimi.",
-      "Acemi zihninin bilgeliği.",
-      "Genç tılsım ruhsal yolun başında; acemi zihninin merakı en büyük öğretmendir.",
-      "Yeni bir ruhsal pratik öğrenmeye başlayın – başlangıç seviyesi mükemmel.",
-      "Her şeyi bilmek zorunda değilsiniz – merak ve açıklık yeterli."
+      "Yeni ruhsal becerilerin gelişmesi.",
+      "Acemi zihnin bilgeliği.",
+      "Genç tılsım ruhsal yolun başında; acemi zihnin merakı en büyük öğretmendir.",
+      "Yeni bir ruhsal pratik öğrenmeye başla – en baştan başlamak hiç sorun değil.",
+      "Her şeyi bilmek zorunda değilsin – merak ve açıklık yeterli."
     ]
   },
   75: {
     name: "Tılsımların Şövalyesi",
-    keywords: ["güvenilirlik", "çalışkanlık", "sorumluluk", "metodoloji"],
+    keywords: ["güvenilirlik", "çalışkanlık", "sorumluluk", "yöntemlilik"],
     upright: [
       "Güvenilir ve çalışkan bir enerji.",
-      "Sorumlulukları ciddiye alıyorsunuz.",
-      "Metodlu ve planlı ilerleme başarı getirir.",
-      "Tılsımların şövalyesi kararlı adımlarla ilerliyor; güvenilirliğiniz en büyük gücünüz.",
-      "Adım adım, planlı bir şekilde hedefinize ilerliyorsunuz.",
-      "Sorumluluklarınızı ciddiye almanız çevrenizdekilere güven veriyor."
+      "Sorumluluklarını ciddiye alıyorsun.",
+      "Yöntemli ve planlı ilerlemek başarı getirir.",
+      "Tılsımların Şövalyesi kararlı adımlarla ilerliyor; güvenilirliğin en büyük gücün.",
+      "Adım adım ve planlı bir şekilde hedefine ilerliyorsun.",
+      "Sorumluluklarını ciddiye alman çevrene güven veriyor."
     ],
     reversed: [
-      "Aşırı rutinleşme veya sıkılma.",
+      "Aşırı rutin ya da sıkılmışlık.",
       "Güvenilirlik sorgulanabilir.",
       "Motivasyon kaybı veya tembellik.",
-      "Şövalyenin atı durmuş; rutin ve monotonluk ilerlemenizi engelliyor.",
-      "Rutinden sıkıldıysanız, küçük değişiklikler bile motivasyonu artırabilir.",
-      "Motivasyon düştüyse, hedeflerinizi hatırlayın – neden başladığınızı düşünün."
+      "Şövalyenin atı durmuş; rutin ve tekdüzelik ilerlemeni engelliyor.",
+      "Rutinden sıkıldıysan, küçük değişiklikler bile motivasyonunu artırabilir.",
+      "Motivasyonun düştüyse hedeflerini hatırla – neden başladığını düşün."
     ],
     advice: [
-      "Güvenilir ve tutarlı olun.",
-      "Çalışkanlığınız ödüllendirilecek.",
-      "Planlarınıza sadık kalın.",
+      "Güvenilir ve tutarlı ol.",
+      "Çalışkanlığın karşılığını bulabilir.",
+      "Planlarına sadık kal.",
       "Kadim bilgelik der ki: Güvenilirlik en değerli hazinedir.",
-      "Bir plan yapın ve ona sadık kalın – tutarlılık başarı getirir.",
-      "Çalışkanlığınız fark ediliyor – bu tempoya devam edin."
+      "Bir plan yap ve ona sadık kal – tutarlılık başarı getirir.",
+      "Çalışkanlığın fark ediliyor – bu tempoyu sürdür."
     ],
     loveContext: [
       "İlişkide güvenilirlik ve tutarlılık.",
       "İstikrarlı ve sadık bir partner.",
-      "Romantizme pratik bakış açısı katın.",
+      "Romantizme biraz da gerçekçi bir bakış kat.",
       "Aşkın şövalyesi sadakatle ilerliyor; güvenilirlik ilişkinin temel taşıdır.",
-      "Partnerinize güvenilir olduğunuzu gösterin – sözlerinizi tutun.",
+      "Partnerine güvenilir olduğunu göster – sözlerini tut.",
       "Romantizm önemli ama güvenilirlik daha kalıcıdır."
     ],
     careerContext: [
-      "Karierde güvenilirlik ve sorumluluk.",
-      "Çalışkanlık tanınıyor.",
-      "Metodlu ilerleme başarı getirir.",
-      "Karierin şövalyesi güvenilirliğiyle parlıyor; tutarlı çalışmanız ödüllendirilecek.",
-      "Güvenilir olmanız sizi iş yerinde vazgeçilmez kılıyor.",
-      "Metodlu çalışma tarzınız başkalarına ilham veriyor."
+      "Kariyerde güvenilirlik ve sorumluluk.",
+      "Çalışkanlığın fark ediliyor.",
+      "Yöntemli ilerlemek başarı getirir.",
+      "Kariyerin şövalyesi güvenilirliğiyle parlıyor; istikrarlı çalışman karşılığını bulabilir.",
+      "Güvenilir olman seni iş yerinde vazgeçilmez kılıyor.",
+      "Yöntemli çalışma tarzın başkalarına ilham veriyor."
     ],
     spiritualContext: [
-      "Ruhsal pratiktte disiplin ve tutarlılık.",
+      "Ruhsal pratikte disiplin ve tutarlılık.",
       "Somut ruhsal uygulamalar.",
-      "Topraklanmış bir yaklaşım.",
-      "Tılsımların şövalyesi ruhsal yolda kararlı; disiplinli pratik aydınlanmaya götürür.",
-      "Ruhsal pratiğinizi somut ve düzenli tutun – tutarlılık anahtardır.",
-      "Topraklanmış bir ruhsal yaklaşım günlük hayatınıza anlam katar."
+      "Ayakları yere basan bir yaklaşım.",
+      "Tılsımların Şövalyesi ruhsal yolda kararlı; disiplinli pratik aydınlanmaya götürür.",
+      "Ruhsal pratiğini somut ve düzenli tut – anahtar tutarlılık.",
+      "Ayakları yere basan bir ruhsal yaklaşım gündelik hayatına anlam katar."
     ]
   },
   76: {
     name: "Tılsımların Kraliçesi",
-    keywords: ["bolluk", "besleyicilik", "pratik bilgelik", "güvenlik"],
+    keywords: ["bolluk", "şefkatli bakım", "pratik bilgelik", "güvenlik"],
     upright: [
-      "Bolluk ve güvenlik enerjisi yayıyorsunuz.",
+      "Etrafına bolluk ve güven yayıyorsun.",
       "Pratik bilgelik ve besleyici bir yaklaşım.",
-      "Evinizi ve çevrenizi güzelleştiriyorsunuz.",
-      "Tılsımların kraliçesi bolluğun tahtında; besleyici enerjiniz çevrenize yayılıyor.",
-      "Ev, bahçe veya yaşam alanınızı güzelleştirmek için harika bir zaman.",
-      "Etrafınızdaki insanlara sıcaklık ve güvenlik veriyorsunuz – bu değerli bir yetenek."
+      "Evini ve çevreni güzelleştiriyorsun.",
+      "Tılsımların Kraliçesi bolluğun tahtında; besleyici enerjin çevrene yayılıyor.",
+      "Evini, bahçeni ya da yaşam alanını güzelleştirmek için harika bir zaman.",
+      "Etrafındaki insanlara sıcaklık ve güven veriyorsun – bu değerli bir yetenek."
     ],
     reversed: [
-      "Aşırı materyal odaklılık.",
+      "Aşırı maddiyatçılık.",
       "Güvensizlik veya bağımlılık.",
-      "Besleyicilik dengesizliği.",
+      "Bakım verirken dengesizlik.",
       "Kraliçenin tılsımları gölgelenmiş; maddi takıntı ruhsal dengeyi bozuyor.",
-      "Başkalarını beslerken kendinizi ihmal etmeyin.",
-      "Maddi şeylere çok fazla anlam yüklememeye dikkat edin."
+      "Başkalarına bakarken kendini ihmal etme.",
+      "Maddi şeylere fazla anlam yüklememeye dikkat et."
     ],
     advice: [
-      "Bolluk zihniyetini benimseyin.",
-      "Kendinize ve başkalarına iyi bakın.",
-      "Pratik ve ruhsal arasında denge kurun.",
-      "Kadim bilgelik der ki: Toprak ana herkesi besler – siz de öyle olun.",
-      "Kendinize bakmak öncelik olmalı – dolu bardaktan taşar.",
-      "Pratik bilgeliğinizi sevdiklerinizle paylaşın – onlara değer katarsınız."
+      "Bolluk bilincini benimse.",
+      "Kendine de başkalarına da iyi bak.",
+      "Pratik olanla ruhsal olan arasında denge kur.",
+      "Kadim bilgelik der ki: Toprak ana herkesi besler – sen de öyle ol.",
+      "Kendine bakmak öncelik olmalı – ancak dolu bir bardak taşabilir.",
+      "Pratik bilgeliğini sevdiklerinle paylaş – onların hayatına değer katarsın."
     ],
     loveContext: [
-      "İlişkide besleyicilik ve güvenlik.",
-      "Sıcak ve davetkar bir partner.",
-      "Sevgiyi somut yollarla ifade edin.",
-      "Aşkın kraliçesi bolluğuyla sevgiyi besliyor; sıcak ve güvenli bir bağ kuruyorsunuz.",
-      "Partnerinize güvenlik ve sıcaklık hissettirmek ilişkiyi derinleştirir.",
-      "Sevgiyi yemek pişirerek, küçük hediyelerle veya dokunarak gösterin."
+      "İlişkide şefkatli bakım ve güven.",
+      "Sıcak ve davetkâr bir partner.",
+      "Sevgini somut yollarla göster.",
+      "Aşkın kraliçesi bolluğuyla sevgiyi besliyor; sıcak ve güvenli bir bağ kuruyorsun.",
+      "Partnerine güven ve sıcaklık hissettirmek ilişkiyi derinleştirir.",
+      "Sevgini yemek pişirerek, küçük hediyelerle ya da dokunarak göster."
     ],
     careerContext: [
-      "Karierde bolluk ve başarı.",
+      "Kariyerde bolluk ve başarı.",
       "Liderlikte besleyici bir yaklaşım.",
-      "Mali bilgelik ve yönetim.",
-      "Karierin kraliçesi bolluğuyla parlıyor; liderlikte besleyici bir güç olun.",
-      "Mali yönetim becerileriniz sizi öne çıkarıyor.",
-      "Ekibinizi besleyen ve destekleyen bir lider olmak size büyük başarı getirir."
+      "Mali sağduyu ve iyi yönetim.",
+      "Kariyerin kraliçesi bolluğuyla parlıyor; liderlikte besleyici bir güç ol.",
+      "Mali konulardaki becerilerin seni öne çıkarıyor.",
+      "Ekibini besleyen ve destekleyen bir lider olmak sana büyük başarı getirebilir."
     ],
     spiritualContext: [
       "Toprak enerjisi ve bolluk.",
-      "Maddi dünyayı ruhsal bir hediye olarak görme.",
-      "Şükür pratiği bolluğu artırır.",
+      "Maddi dünyayı ruhsal bir armağan olarak görmek.",
+      "Şükran pratiği bolluğu artırır.",
       "Kraliçenin tılsımları toprak enerjisiyle titreşiyor; maddi ve ruhsal bolluk bir arada.",
-      "Doğayla bağlantı kurmak – bahçe, orman yürüyüşü – ruhunuzu besler.",
-      "Şükran pratiği hayatınızdaki bolluğu fark etmenizi sağlar."
+      "Doğayla bağ kurmak – bahçe işleri, orman yürüyüşü – ruhunu besler.",
+      "Şükran pratiği hayatındaki bolluğu fark etmeni sağlar."
     ]
   },
   77: {
@@ -4015,51 +4015,51 @@ export const trTarotTranslations: Record<number, TarotCardTranslation> = {
     keywords: ["zenginlik", "iş", "liderlik", "güvenlik"],
     upright: [
       "Maddi başarı ve zenginlik.",
-      "İş liderliği ve güvenilirlik.",
+      "İş dünyasında liderlik ve güvenilirlik.",
       "Sağlam temeller üzerine kurulu başarı.",
-      "Tılsımların kralı bolluk tahtında hüküm sürüyor; maddi ustalığınız doruğunda.",
-      "Finansal hedeflerinize ulaşıyorsunuz – bu uzun emeğin karşılığı.",
-      "Güvenilir liderliğiniz çevrenize güven ve istikrar veriyor."
+      "Tılsımların Kralı bolluğun tahtında hüküm sürüyor; maddi ustalığın doruğunda.",
+      "Finansal hedeflerine ulaşıyorsun – bu, uzun bir emeğin karşılığı.",
+      "Güvenilir liderliğin çevrene güven ve istikrar veriyor."
     ],
     reversed: [
-      "Materyal takıntısı veya açgözlülük.",
-      "İş kaygıları veya kontrolcülük.",
+      "Maddiyat takıntısı veya açgözlülük.",
+      "İşle ilgili kaygılar veya kontrolcülük.",
       "Zenginliğin yükü.",
       "Kralın tılsımları ağırlaşmış; zenginlik takıntısı kalbi karartabilir.",
-      "Kontrol ihtiyacınız ilişkilere zarar verebilir – gevşemeyi deneyin.",
-      "Maddi başarı her şey değil – duygusal zenginliği de önemseyin."
+      "Kontrol ihtiyacın ilişkilerine zarar verebilir – biraz gevşemeyi dene.",
+      "Maddi başarı her şey değil – duygusal zenginliği de önemse."
     ],
     advice: [
-      "Zenginliği bilgelikle yönetin.",
-      "Başarınızı paylaşın ve miras bırakın.",
-      "Maddi ve manevi dengeyi koruyun.",
-      "Kadim bilgelik der ki: Gerçek kral halkını zenginleştiren kişidir.",
-      "Başarınızı başkalarına ilham vermek ve yardım etmek için kullanın.",
-      "Maddi başarı ile içsel huzuru dengelemeyi öncelik yapın."
+      "Zenginliği bilgelikle yönet.",
+      "Başarını paylaş ve geride bir miras bırak.",
+      "Maddi ve manevi dengeyi koru.",
+      "Kadim bilgelik der ki: Gerçek kral, halkını zenginleştirendir.",
+      "Başarını başkalarına ilham vermek ve yardım etmek için kullan.",
+      "Maddi başarıyla iç huzuru dengelemeyi önceliğin yap."
     ],
     loveContext: [
-      "İlişkide güvenlik ve istikrar sağlayıcı.",
+      "İlişkide güven ve istikrar sağlayan biri.",
       "Maddi destek ve koruma.",
-      "Duygusal bağlantıyı ihmal etmeyin.",
-      "Aşkın kralı güvenlik ve bolluk sunuyor; ama kalbi de açık tutmayı unutmayın.",
-      "İlişkinizde maddi güvenlik sağlıyorsunuz ama duygusal yakınlığı da koruyun.",
-      "Partnerinize sadece maddi değil, duygusal güvenlik de verin."
+      "Duygusal bağı ihmal etme.",
+      "Aşkın kralı güven ve bolluk sunuyor; ama kalbini açık tutmayı unutma.",
+      "İlişkinde maddi güvence sağlıyorsun ama duygusal yakınlığı da koru.",
+      "Partnerine sadece maddi değil, duygusal güven de ver."
     ],
     careerContext: [
-      "Karierin zirvesi ve maddi başarı.",
+      "Kariyerin zirvesi ve maddi başarı.",
       "Liderlik ve yöneticilik.",
-      "İş imparatorluğu veya miras.",
-      "Karierin tahtında tılsımların kralı; iş dünyasında zirveye ulaştınız.",
-      "Liderlik pozisyonunda stratejik ve adil kararlar almaya devam edin.",
-      "Profesyonel başarınız ilham verici – bunu sürdürülebilir kılmaya odaklanın."
+      "Bir iş imparatorluğu veya miras.",
+      "Kariyer tahtında Tılsımların Kralı; iş dünyasında zirveye ulaştın.",
+      "Liderlik pozisyonunda stratejik ve adil kararlar almaya devam et.",
+      "Mesleki başarın ilham verici – onu sürdürülebilir kılmaya odaklan."
     ],
     spiritualContext: [
       "Maddi başarının ruhsal boyutu.",
-      "Zenginliği hizmet için kullanma.",
+      "Zenginliği hizmet için kullanmak.",
       "Toprak bilgeliğinin ustası.",
-      "Kralın tılsımları en yüce toprak bilgeliğini temsil eder; maddi ve ruhsal ustalık bir arada.",
-      "Maddi başarınızı ruhsal bir amaç için kullanmak size derin tatmin verir.",
-      "Toprak bilgeliğinin ustası olarak hem kendinize hem dünyaya hizmet edin."
+      "Kralın tılsımları toprak bilgeliğinin en yüce hâlini temsil eder; maddi ve ruhsal ustalık bir arada.",
+      "Maddi başarını ruhsal bir amaç için kullanmak sana derin bir tatmin verir.",
+      "Toprak bilgeliğinin ustası olarak hem kendine hem dünyaya hizmet et."
     ]
   }
 };

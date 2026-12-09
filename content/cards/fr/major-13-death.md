@@ -16,7 +16,7 @@ Chez les célibataires, la carte inversée décrit souvent un deuil inachevé : 
 
 ## La Mort en sentiments
 
-Quand La Mort sort à la question « que ressent-il ou elle pour moi ? », la réponse est rarement tiède. La carte évoque une personne dont le regard sur toi est en pleine transformation. Il peut s'agir de sentiments qui changent de forme, par exemple une amitié qui devient autre chose, ou au contraire un attachement qui se détache doucement. Souvent, la personne a elle-même tourné une page récemment et ne sait pas encore quelle place tu occupes dans le chapitre suivant.
+Quand La Mort sort à la question « que ressent-il ou elle pour moi ? », la réponse est rarement tiède. La carte évoque une personne dont le regard sur toi est en pleine transformation. Il peut s'agir de sentiments qui changent de forme, par exemple une amitié qui devient autre chose, ou au contraire un attachement qui s'estompe doucement. Souvent, la personne a elle-même tourné une page récemment et ne sait pas encore quelle place tu occupes dans le chapitre suivant.
 
 Inversée, La Mort suggère plutôt des émotions figées : la personne s'accroche à une image ancienne de la relation, ou n'ose pas reconnaître que ses sentiments ont évolué. Vois cela comme une piste de réflexion et non comme une lecture de ses pensées. Seul un échange sincère peut te dire ce qu'elle ressent.
 
@@ -26,7 +26,7 @@ Inversée, La Mort suggère plutôt des émotions figées : la personne s'accroc
 
 ## La Mort comme carte du jour
 
-Tirer La Mort comme carte du jour n'annonce rien de dramatique. La carte te pousse plutôt à clore quelque chose de petit mais encombrant. Une tâche commencée il y a des semaines, un abonnement inutile, une conversation que tu laisses traîner : aujourd'hui est un bon jour pour décider, ou pour y renoncer franchement. Remarque aussi ce qui se termine de lui-même, une saison, une habitude, une collaboration, et note ce que cela libère. Action simple : jette ou range trois objets qui ne servent plus. Pour la journée suivante, une autre [carte du jour](/fr/carte-du-jour/) t'attend.
+Tirer La Mort comme carte du jour n'annonce rien de dramatique. La carte te pousse plutôt à clore quelque chose de petit mais encombrant. Une tâche commencée il y a des semaines, un abonnement inutile, une conversation que tu laisses traîner : aujourd'hui est un bon jour pour aller au bout, ou pour y renoncer franchement. Remarque aussi ce qui se termine de lui-même, une saison, une habitude, une collaboration, et note ce que cela libère. Action simple : jette ou range trois objets qui ne servent plus. Pour la journée suivante, une autre [carte du jour](/fr/carte-du-jour/) t'attend.
 
 ## La Mort en tant que personne
 

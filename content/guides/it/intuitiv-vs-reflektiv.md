@@ -34,7 +34,7 @@ La lettura riflessiva usa la struttura del mazzo come una mappa:
 - **Il seme.** Bastoni per energia e progetti, Coppe per emozioni e relazioni, Spade per pensieri e conflitti, Denari per lavoro, denaro e corpo.
 - **Il numero.** L'Asso è un inizio, il Cinque spesso una crisi, il Dieci un compimento o un eccesso.
 - **La posizione nella stesa.** La stessa carta dice cose diverse se è "passato", "consiglio" o "ostacolo".
-- **Diritta o rovesciata.** Una carta rovesciata può indicare un'energia bloccata, interiorizzata o in eccesso.
+- **Dritta o rovesciata.** Una carta rovesciata può indicare un'energia bloccata, interiorizzata o in eccesso.
 
 Da questi elementi nascono domande: *dove nella mia vita c'è un inizio legato alle emozioni?* (Asso di Coppe). *Cosa sto difendendo, e da chi?* (Sette di Bastoni). Il limite qui è opposto: si rischia di recitare definizioni senza collegarle a nulla di vivo.
 

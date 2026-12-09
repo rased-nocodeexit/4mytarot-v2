@@ -2,7 +2,7 @@
 title: Signos del zodiaco: elementos, fechas y modalidades
 metaDescription: Los 12 signos del zodiaco con sus fechas y su orden, los cuatro elementos (fuego, tierra, aire y agua) y qué son los signos cardinales, fijos y mutables.
 ---
-Para entender los signos del zodiaco, sus elementos y fechas son el mejor punto de partida. Cada uno de los doce signos ocupa un tramo de 30 grados en el recorrido aparente del Sol durante el año y pertenece a uno de los cuatro elementos (fuego, tierra, aire o agua) y a una de las tres modalidades (cardinal, fija o mutable). Con esa pequeña cuadrícula puedes leer cualquier signo sin aprender de memoria listas interminables de rasgos.
+Si quieres entender los signos del zodiaco, lo mejor es empezar por sus elementos y sus fechas. Cada uno de los doce signos ocupa un tramo de 30 grados en el recorrido aparente del Sol durante el año y pertenece a uno de los cuatro elementos (fuego, tierra, aire o agua) y a una de las tres modalidades (cardinal, fija o mutable). Con este sencillo esquema puedes leer cualquier signo sin aprender de memoria listas interminables de rasgos.
 
 ## Los 12 signos del zodiaco y sus fechas
 
@@ -98,7 +98,7 @@ La modalidad añade otro matiz: dos signos fijos, como Leo y Escorpio, pueden ch
 
 En la astrología occidental hay doce signos, cada uno de 30 grados. Ofiuco es una constelación que el Sol cruza, pero no forma parte del zodiaco tropical.
 
-### ¿Qué elemento es mi signo?
+### ¿De qué elemento es mi signo?
 
 Aries, Leo y Sagitario son de fuego; Tauro, Virgo y Capricornio, de tierra; Géminis, Libra y Acuario, de aire; Cáncer, Escorpio y Piscis, de agua. Para un retrato más completo, mira también el elemento de tu signo lunar y el de tu ascendente.
 

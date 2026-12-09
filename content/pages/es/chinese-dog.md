@@ -20,7 +20,7 @@ También puede ser terco cuando cree tener razón, y su sentido de la justicia, 
 
 En pareja, el Perro es leal, protector y muy comprometido. Tarda en confiar, pero cuando lo hace, se entrega por completo. Valora la sinceridad, la estabilidad y la sensación de formar un equipo frente al mundo. Las mentiras, aunque sean pequeñas, le hacen mucho daño.
 
-El sitio señala como afinidades al [Conejo](/es/zodiaco-chino/conejo/), el [Tigre](/es/zodiaco-chino/tigre/) y el [Caballo](/es/zodiaco-chino/caballo/). Con el Tigre comparte el sentido de la justicia y la valentía: ambos defienden lo que consideran correcto. El Caballo le aporta alegría y ligereza, y ayuda al Perro a preocuparse menos. Con el Conejo surge una relación tranquila y afectuosa, basada en el cuidado mutuo.
+Sus mejores afinidades son el [Conejo](/es/zodiaco-chino/conejo/), el [Tigre](/es/zodiaco-chino/tigre/) y el [Caballo](/es/zodiaco-chino/caballo/). Con el Tigre comparte el sentido de la justicia y la valentía: ambos defienden lo que consideran correcto. El Caballo le aporta alegría y ligereza, y ayuda al Perro a preocuparse menos. Con el Conejo surge una relación tranquila y afectuosa, basada en el cuidado mutuo.
 
 Las combinaciones más difíciles son con el Dragón, la Cabra y el Gallo. El Dragón, orgulloso y expansivo, puede parecerle poco fiable o demasiado centrado en sí mismo. Con el Gallo, los dos tienden a criticar y a querer tener razón, y con la Cabra la inseguridad de ambos se alimenta mutuamente. Cualquier pareja concreta puede revisarse en la [comparación de signos del zodiaco chino](/es/comparar-zodiaco-chino/).
 

@@ -5,7 +5,7 @@ reflectionQuestions: ["Bu kararda gerçekten eksik olan bilgi ne, yoksa sadece c
 notMeanings: ["Kılıçların Şövalyesi, başkalarının duygularını tamamen yok sayman gerektiği anlamına gelmez.", "Hiç bilgi toplamadan körü körüne atılman gerektiği anlamına gelmez.", "Hızlı verilen her kararın mutlaka doğru çıkacağının garantisi değildir."]
 lifeSituations: ["Uzun süredir ertelediğin bir iş teklifine ya da istifa kararına cevap vermen gerektiğinde.", "Bir krizde hızlı müdahale edilmesi ve birinin inisiyatif alması gerektiğinde.", "Bir ilişkide söylenmemiş konuları açıkça konuşup netlik istemeye hazır olduğunda.", "Bir başvuru ya da projede son tarih yaklaştığında."]
 ---
-Kılıçların Şövalyesi tarot karar açılımında çıktığında, tereddüt döneminin bittiğini ve hızlı, kararlı bir eylemin zamanının geldiğini söyler. Kılıçlar serisinin hava enerjisini en keskin haliyle taşıyan bu şövalye, zihinsel netliğin, hırsın ve doğrudan eylemin kartıdır. Karar sorularında Kılıçların Şövalyesi tarot anlamı açıktır: Zeka ile eylem aynı yöne baktığında fırsatlar beklemez.
+Kılıçların Şövalyesi tarot karar açılımında çıktığında, tereddüt döneminin bittiğini ve hızlı, kararlı bir eylemin zamanının geldiğini söyler. Kılıçlar serisinin hava enerjisini en keskin haliyle taşıyan bu şövalye, zihinsel netliğin, hırsın ve doğrudan eylemin kartıdır. Karar sorularında Kılıçların Şövalyesi tarot anlamı açıktır: Zekâ ile eylem aynı yöne baktığında fırsatlar beklemez.
 
 ## Kılıçların Şövalyesi Evet mi Hayır mı?
 
@@ -17,7 +17,7 @@ Yine de bu evet düşünülmüş bir evettir. Şövalye körü körüne değil, 
 
 ### Fırtınaya Doğru Dörtnala
 
-Rider-Waite destesinde şövalye, beyaz bir atın üzerinde kılıcını havaya kaldırmış halde dörtnala ileri atılır. Arkasındaki ağaçlar rüzgarla eğilmiş, bulutlar parçalanmış, gökyüzünde kuşlar dağılmıştır. Her şey hareket halindedir. Bu sahne, kararı bekleyerek değil, fırtınanın içine girerek verdiğin bir anı anlatır.
+Rider-Waite destesinde şövalye, beyaz bir atın üzerinde kılıcını havaya kaldırmış halde dörtnala ileri atılır. Arkasındaki ağaçlar rüzgârla eğilmiş, bulutlar parçalanmış, gökyüzünde kuşlar dağılmıştır. Her şey hareket halindedir. Bu sahne, kararı bekleyerek değil, fırtınanın içine girerek verdiğin bir anı anlatır.
 
 ### Hava Elementi, Kılıç ve Pelerin
 
@@ -40,7 +40,7 @@ Bu durumların hepsinde Kılıçların Şövalyesi, belirsizliğin yükünü tek
 
 Bu kart duygularını yok saymanı istemez, ama kararını onlara teslim etmemeni ister. Elindeki verileri hızla gözden geçir, en önemli iki üç ölçütü belirle ve seçimini bunlara göre yap. Şövalyenin gücü, gereksiz ayrıntıları bir kenara bırakıp özü görebilmesinden gelir.
 
-Hırs burada olumlu bir yakıttır. Ne istediğini biliyorsan, bunu açıkça söylemekten ve ona doğru yürümekten çekinme. Zeka ve eylem uyum içinde olduğunda, uzun süredir çözemediğin bir düğüm birkaç gün içinde çözülebilir.
+Hırs burada olumlu bir yakıttır. Ne istediğini biliyorsan, bunu açıkça söylemekten ve ona doğru yürümekten çekinme. Zekâ ve eylem uyum içinde olduğunda, uzun süredir çözemediğin bir düğüm birkaç gün içinde çözülebilir.
 
 ## Kararını Açıklamak: Keskin Ama Adil Sözler
 

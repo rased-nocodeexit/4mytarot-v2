@@ -54,7 +54,7 @@ Quando le alternative sono due, una stesa a cinque carte rende il confronto più
 - **Carte 2 e 3, a sinistra:** che cosa porta la strada A e che cosa ti chiede;
 - **Carte 4 e 5, a destra:** che cosa porta la strada B e che cosa ti chiede.
 
-Non leggere le due colonne come "quella buona" e "quella cattiva". Chiediti piuttosto: quale strada mi chiede qualcosa che sono disposto a dare? Se la strada A mostra il Quattro di Denari (sicurezza, ma anche chiusura) e la strada B il Cavaliere di Bastoni (slancio, ma anche fretta), il punto non è quale carta sia "positiva", ma quale prezzo ti sembra sostenibile. Se esce [Gli Amanti](/it/lessico/gli-amanti-tarot-lexikon/), la carta stessa ti ricorda che una scelta vera riguarda i tuoi valori, non solo i vantaggi.
+Non leggere le due colonne come "quella buona" e "quella cattiva". Chiediti piuttosto: quale strada mi chiede qualcosa che sono disposto a dare? Se la strada A mostra il Quattro di Denari (sicurezza, ma anche chiusura) e la strada B il Cavaliere di Bastoni (slancio, ma anche fretta), il punto non è quale carta sia "positiva", ma quale prezzo ti sembra sostenibile. Se esce la carta degli [Amanti](/it/lessico/gli-amanti-tarot-lexikon/), è lei stessa a ricordarti che una scelta vera riguarda i tuoi valori, non solo i vantaggi.
 
 ## Decisioni sul lavoro e in amore
 

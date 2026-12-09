@@ -1,5 +1,5 @@
 ---
-title: Cavalier de Bâtons Tarot : sentiments, oui et amour inversé
+title: Cavalier de Bâtons Tarot : sentiments, oui ou non et inversé
 metaDescription: Le Cavalier de Bâtons répond oui, et vite. Son sens en sentiments, comme carte du jour et inversé en amour, quand une passion s'enflamme puis s'éteint.
 ---
 ## Symbolisme du Cavalier de Bâtons
@@ -12,7 +12,7 @@ Le cheval cabré résume la carte : une force énorme, prête à partir, mais pa
 
 Inversé en amour, le Cavalier de Bâtons parle souvent d'une passion qui brûle plus vite qu'elle ne chauffe. Pour les célibataires, cela peut être une rencontre électrisante pendant les vacances, trois semaines intenses, puis plus rien ; ou une attirance répétée pour des personnes toujours en partance, qui ne restent jamais assez longtemps pour construire. La carte demande si c'est l'intensité que tu recherches, ou la personne.
 
-Dans un couple, la carte renversée évoque volontiers l'impatience : des disputes qui s'enflamment pour un détail, un message de rupture envoyé à chaud puis regretté, ou un partenaire si occupé par ses projets et ses déplacements qu'il n'est jamais vraiment là. Elle n'annonce pas une séparation. Elle invite à ralentir assez pour se parler sans crier. Le sens à l'endroit est développé dans [le Cavalier de Bâtons en amour](/fr/guide/cartes/cavalier-de-batons-tarot-amour/).
+Dans un couple, la carte inversée évoque volontiers l'impatience : des disputes qui s'enflamment pour un détail, un message de rupture envoyé à chaud puis regretté, ou un partenaire si occupé par ses projets et ses déplacements qu'il n'est jamais vraiment là. Elle n'annonce pas une séparation. Elle invite à ralentir assez pour se parler sans crier. Le sens à l'endroit est développé dans [le Cavalier de Bâtons en amour](/fr/guide/cartes/cavalier-de-batons-tarot-amour/).
 
 ## Cavalier de Bâtons en sentiments
 
@@ -26,11 +26,11 @@ Si tu demandes « que ressent-on pour moi ? » et que le Cavalier de Bâtons app
 
 ## Cavalier de Bâtons comme carte du jour
 
-Comme carte du jour, le Cavalier de Bâtons t'apporte une bonne dose d'énergie. Profite-en pour attaquer ce que tu repousses depuis des jours, de préférence tôt, avant que l'élan ne retombe. Surveille cependant ta patience : un mail envoyé trop vite, une réponse sèche dans une file d'attente, une décision prise sans écouter la fin de la phrase. Action concrète : choisis une tâche lourde et règle-la d'un seul trait ce matin, puis relis une fois ce que tu envoies. Demain, la [carte du jour gratuite](/fr/carte-du-jour/) te dira si le rythme change.
+Comme carte du jour, le Cavalier de Bâtons t'apporte une bonne dose d'énergie. Profite-en pour attaquer ce que tu repousses depuis des jours, de préférence tôt, avant que l'élan ne retombe. Surveille cependant ta patience : un mail envoyé trop vite, une réponse sèche dans une file d'attente, une décision prise sans écouter la fin de la phrase. Action concrète : choisis une tâche lourde et règle-la d'une traite ce matin, puis relis une fois ce que tu envoies. Demain, la [carte du jour gratuite](/fr/carte-du-jour/) te dira si le rythme change.
 
 ## Cavalier de Bâtons en tant que personne
 
-En tant que personne, le Cavalier de Bâtons est celui qui propose un road trip le jeudi pour le samedi. Charismatique, drôle, courageux, il entraîne les autres avec lui et n'a pas peur de l'inconnu. Au travail, c'est la personne qu'on envoie ouvrir un nouveau marché ou débloquer une situation figée. Il apprend vite en faisant et s'ennuie dès que tout devient routinier. Son côté sombre suit la même pente : impatience, sautes d'humeur, engagements oubliés, tendance à partir avant la fin, en amour comme dans les projets. Il peut blesser sans le vouloir, simplement parce qu'il est déjà ailleurs. Son défi est d'apprendre à rester.
+En tant que personne, le Cavalier de Bâtons est celui qui propose un road trip le jeudi pour le samedi. Charismatique, drôle, courageux, il entraîne les autres avec lui et n'a pas peur de l'inconnu. Au travail, c'est la personne qu'on envoie ouvrir un nouveau marché ou débloquer une situation figée. Il apprend vite en faisant et s'ennuie dès que tout devient routinier. Sa part d'ombre suit la même pente : impatience, sautes d'humeur, engagements oubliés, tendance à partir avant la fin, en amour comme dans les projets. Il peut blesser sans le vouloir, simplement parce qu'il est déjà ailleurs. Son défi est d'apprendre à rester.
 
 ## Cavalier de Bâtons : santé et bien-être
 

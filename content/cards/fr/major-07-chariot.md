@@ -1,6 +1,6 @@
 ---
 title: Le Chariot Tarot : inversé en amour, oui ou non, sentiments
-metaDescription: Le Chariot dit oui au tarot. Ce qu'il révèle en sentiments, comme carte de l'année, et pourquoi, inversé en amour, il montre une lutte pour le volant.
+metaDescription: Le Chariot répond oui. Ce qu'il révèle en sentiments, comme carte de l'année, et pourquoi, inversé en amour, il montre une lutte pour le volant.
 ---
 ## Symbolisme du Chariot
 
@@ -22,7 +22,7 @@ Inversé, Le Chariot suggère des élans contradictoires : envie de se rapproche
 
 ## Le Chariot : oui ou non ?
 
-**Oui** – Le Chariot donne un oui dynamique, mais actif. La carte montre un conducteur en mouvement : la réussite est possible si tu prends les commandes au lieu d'attendre que la situation se décide toute seule. Elle répond très bien aux questions de progression, comme « Dois-je postuler à ce poste maintenant ? » ou « Est-ce le moment de lancer mon projet ? ». Inversé, le oui tient toujours, mais il demande de vérifier la direction : avancer vite ne sert à rien si tu vas au mauvais endroit. Pour tester ta question, utilise le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
+**Oui** – Le Chariot donne un oui dynamique, qui suppose de passer à l'action. La carte montre un conducteur en mouvement : la réussite est possible si tu prends les commandes au lieu d'attendre que la situation se décide toute seule. Elle répond très bien aux questions de progression, comme « Dois-je postuler à ce poste maintenant ? » ou « Est-ce le moment de lancer mon projet ? ». Inversé, le oui tient toujours, mais il demande de vérifier la direction : avancer vite ne sert à rien si tu vas au mauvais endroit. Pour tester ta question, utilise le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 
 ## Le Chariot comme carte du jour
 
@@ -30,7 +30,7 @@ Comme carte du jour, Le Chariot te pousse à choisir une priorité et à t'y ten
 
 ## Le Chariot en tant que personne
 
-En tant que personne, Le Chariot décrit quelqu'un de résolu, qui se fixe des objectifs clairs et s'y tient. Ce profil supporte bien la pression, aime les défis et prend volontiers la tête d'un projet quand les autres hésitent. Il inspire par son énergie et sa discipline, et il garde son sang-froid quand la situation se tend. Son ombre : un besoin de contrôle qui peut devenir pesant, une impatience face au rythme des autres et la tentation de cacher toute vulnérabilité derrière l'armure. Si la carte te représente, elle demande si tu laisses encore de la place à l'imprévu et à l'aide d'autrui.
+En tant que personne, Le Chariot décrit quelqu'un de résolu, qui se fixe des objectifs clairs et s'y tient. Ce profil supporte bien la pression, aime les défis et prend volontiers la tête d'un projet quand les autres hésitent. Il inspire par son énergie et sa discipline, et il garde son sang-froid quand la situation se tend. Sa part d'ombre : un besoin de contrôle qui peut devenir pesant, une impatience face au rythme des autres et la tentation de cacher toute vulnérabilité derrière l'armure. Si la carte te représente, elle demande si tu laisses encore de la place à l'imprévu et à l'aide d'autrui.
 
 ## Le Chariot : santé et bien-être
 
@@ -38,7 +38,7 @@ Pour le bien-être, Le Chariot signale une énergie forte, idéale pour se fixer
 
 ## Le Chariot comme carte de l'année
 
-Une année du Chariot est souvent une année de cap. Les projets mis de côté reprennent de la vitesse, les décisions se prennent plus vite, et tu peux sentir l'envie de quitter une situation confortable pour viser plus loin. Elle récompense la constance davantage que les coups d'éclat. Le calcul est simple : additionne le jour et le mois de ta naissance avec l'année, puis réduis le total en additionnant ses chiffres jusqu'à 22 au maximum ; le 22 représente Le Mat (0). Pour une naissance le 20 mars : 20 + 3 + 2027 = 2050, puis 2 + 0 + 5 + 0 = 7, donc Le Chariot. Garde simplement en tête que la vitesse n'est utile que si la destination te convient.
+Une année du Chariot est souvent une année de cap. Les projets mis de côté reprennent de l'élan, les décisions se prennent plus vite, et tu peux sentir l'envie de quitter une situation confortable pour viser plus loin. Elle récompense la constance davantage que les coups d'éclat. Le calcul est simple : additionne le jour et le mois de ta naissance avec l'année, puis réduis le total en additionnant ses chiffres jusqu'à 22 au maximum ; le 22 représente Le Mat (0). Pour une naissance le 20 mars : 20 + 3 + 2027 = 2050, puis 2 + 0 + 5 + 0 = 7, donc Le Chariot. Garde simplement en tête que la vitesse n'est utile que si la destination te convient.
 
 ## Affirmation du Chariot
 

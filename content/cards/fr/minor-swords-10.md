@@ -1,6 +1,6 @@
 ---
-title: Dix d'Épées Tarot : sentiments, oui ou non et amour inversé
-metaDescription: Le Dix d'Épées dit non à ce qui est fini. Son sens en sentiments, en carte du jour et inversé en amour, quand on s'accroche à une relation qui s'est arrêtée.
+title: Dix d'Épées Tarot : sentiments, oui ou non, inversé en amour
+metaDescription: Le Dix d'Épées dit non à ce qui est fini. Son sens en sentiments, en carte du jour et inversé en amour, quand on s'accroche à une relation déjà terminée.
 ---
 ## Symbolisme du Dix d'Épées
 
@@ -12,7 +12,7 @@ Dix est le nombre qui clôt chaque couleur : le cycle est arrivé au bout. Chez 
 
 Inversé, le Dix d'Épées en amour parle souvent de la difficulté à accepter qu'une histoire soit terminée. Dans un couple, cela peut ressembler à des tentatives répétées de « sauver » une relation que les deux savent épuisée, ou à une crise qu'on traverse sans jamais en tirer les conséquences, avec les mêmes reproches tous les dimanches soir. La carte retournée peut aussi montrer un rétablissement : après une très mauvaise période, le couple commence à se relever, lentement, en reconstruisant la confiance.
 
-Pour les célibataires, la lame inversée met souvent en évidence une rupture qu'on continue de revivre : on raconte l'histoire à chaque nouveau rendez-vous, on garde un œil sur la vie de l'ex, on se définit encore comme « la personne qui a été trahie ». Elle invite à se lever, à laisser les épées sur le sol. Tu trouveras le sens à l'endroit dans [le Dix d'Épées en amour et le nouveau départ](/fr/guide/cartes/dix-depees-tarot-amour/).
+Pour les célibataires, la lame inversée met souvent en évidence une rupture qu'on continue de revivre : on raconte l'histoire à chaque nouveau rendez-vous, on garde un œil sur la vie de l'ex, on se définit encore comme « la personne qui a été trahie ». Elle invite à se relever, à laisser les épées sur le sol. Tu trouveras le sens à l'endroit dans [le Dix d'Épées en amour et le nouveau départ](/fr/guide/cartes/dix-depees-tarot-amour/).
 
 ## Dix d'Épées en sentiments
 

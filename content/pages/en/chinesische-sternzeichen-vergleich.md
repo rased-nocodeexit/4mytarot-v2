@@ -1,8 +1,8 @@
 ---
-title: Chinese Zodiac Compatibility: How the Chinese Sign Comparison Works
-metaDescription: Chinese zodiac compatibility explained: the four traditional trines, the six clash pairs, the yearly element, how to find your sign by birth year, and the limits.
+title: Chinese Zodiac Compatibility: Trines, Clashes and Elements
+metaDescription: Chinese zodiac compatibility explained: the four trines, the six clash pairs, the yearly element, finding your sign by birth year, and the limits of a comparison.
 ---
-Chinese zodiac compatibility compares the animal signs of two people. Each sign comes from the year of birth, and the tradition groups the twelve animals into families that understand each other easily and pairs that tend to rub against each other. Knowing these patterns helps you read a comparison as a description of dynamics, not as a pass or fail.
+Chinese zodiac compatibility compares the animal signs of two people. Each sign comes from the year of birth, and the tradition groups the twelve animals into families that understand each other easily and pairs that tend to rub each other the wrong way. Knowing these patterns helps you read a comparison as a description of dynamics, not as a pass-or-fail verdict.
 
 ### Finding your sign: watch the New Year boundary
 
@@ -10,7 +10,7 @@ Your animal sign depends on your year of birth, but the Chinese year does not st
 
 ### The four traditional trines
 
-In the classical teaching, signs four years apart form a "trine", a group of three that share a basic attitude:
+Traditionally, signs four years apart form a "trine", a group of three that share a basic attitude:
 
 - **Rat, Dragon, Monkey:** quick, ambitious, action-oriented.
 - **Ox, Snake, Rooster:** thoughtful, determined, focused on planning.
@@ -34,7 +34,7 @@ A clash does not mean a relationship cannot work. It describes a difference in t
 
 ### The yearly element
 
-Every birth year also carries one of five elements (Wood, Fire, Earth, Metal, Water), which colours the animal. A Fire Horse is often described as more restless than an Earth Horse. In traditional Chinese astrology, the elements add a second layer to any pairing: some combine in a supportive way, others in a challenging one. Each animal is also linked to a fixed element of its own, so you will see elements mentioned in two senses. The [Chinese horoscope](/en/chinese-horoscope/) explains how the elements and the 60-year cycle fit together.
+Every birth year also carries one of five elements (Wood, Fire, Earth, Metal, Water), which colors the animal. A Fire Horse is often described as more restless than an Earth Horse. In traditional Chinese astrology, the elements add a second layer to any pairing: some combine in a supportive way, others in a challenging one. Each animal is also linked to a fixed element of its own, so you will see elements mentioned in two senses. The [Chinese horoscope](/en/chinese-horoscope/) explains how the elements and the 60-year cycle fit together.
 
 ### How this site handles compatibility
 
@@ -42,4 +42,4 @@ The comparison on this page and the individual sign pages describe how two anima
 
 ### The limits of a Chinese zodiac comparison
 
-Everyone born in the same Chinese year shares the same animal, so a sign comparison speaks in broad strokes. It cannot see personal history, values or how two people actually communicate. Use it as a conversation starter: "Does this describe us? Where do we really differ?" If you would like to combine the Chinese sign with western astrology, the [East-West compatibility analysis](/en/compatibility-analysis/) brings both systems together.
+Everyone born in the same Chinese year shares the same animal, so a sign comparison speaks in broad strokes. It cannot see personal history, values or how two people actually communicate. Use it as a conversation starter: "Does this describe us? Where do we really differ?" If you would like to combine your Chinese zodiac sign with Western astrology, the [East-West compatibility analysis](/en/compatibility-analysis/) brings both systems together.

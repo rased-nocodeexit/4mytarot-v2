@@ -1,6 +1,6 @@
 ---
 title: Two of Wands Tarot Decision: Yes or No and Next Steps
-metaDescription: The Two of Wands tarot in a decision leans yes when you plan and act. Learn the yes or no answer, upright and reversed meanings and how to choose.
+metaDescription: In a tarot decision, the Two of Wands leans toward yes when you plan and act. Learn the yes or no answer, upright and reversed meanings and how to choose.
 reflectionQuestions: ["Am I holding on to something only because it feels safe, even though it no longer excites me?", "Which goal both thrills and scares me, and what does that tell me?", "Have I gathered enough information to choose, or am I using research to avoid deciding?", "What is the smallest first step I could take this week toward the option I prefer?"]
 notMeanings: ["It does not mean you must make a reckless leap without any preparation.", "It does not mean you have to settle for the safe option just because it is familiar.", "It does not mean the decision is already made for you by fate."]
 lifeSituations: ["You have a stable job but feel drawn to start your own business or change fields.", "You are weighing whether to move abroad or stay where you are.", "You have planned a big project for months but have not taken the first step.", "Two attractive offers are on the table and you keep comparing them without choosing."]
@@ -22,8 +22,8 @@ Every element relates to your decision:
 - **The globe** shows that your options are wide. You are not a passive observer of your life; you shape it.
 - **The fixed wand** represents what you have already built, your current base and security.
 - **The wand in his hand** represents the desire to go further, the ambition that pulls you toward the horizon.
-- **The battlements** give him a high vantage point. Decisions here should be made with an overview, not on a whim.
-- **The roses and lilies** combine passion and pure intention, a reminder that the best choices honour both what you want and what you believe in.
+- **The battlements** give him a high vantage point. Decisions here should be made with the big picture in view, not on a whim.
+- **The roses and lilies** combine passion and pure intention, a reminder that the best choices honor both what you want and what you believe in.
 
 The man is still standing on the wall. He has not left yet. That is exactly where you are.
 
@@ -31,7 +31,7 @@ The man is still standing on the wall. He has not left yet. That is exactly wher
 
 Upright, the Two of Wands tells you that you have options and that this is exciting rather than a burden. The world is genuinely open to you right now. The card encourages you to think big, ask yourself what you would choose if fear were not part of the equation and then turn that answer into a plan.
 
-This is a strategic card. It favours weighing pros and cons, researching, mapping out timelines and considering resources. It also reminds you that you are in control. You do not need to wait for circumstances to decide for you. Pick a direction, make a plan and start moving; you can always adjust course later. The figure on the battlements is in charge of his territory, and so are you.
+This is a strategic card. It favors weighing pros and cons, researching, mapping out timelines and considering resources. It also reminds you that you are in control. You do not need to wait for circumstances to decide for you. Pick a direction, make a plan and start moving; you can always adjust course later. The figure on the battlements is in charge of his territory, and so are you.
 
 ## Typical Decision Situations with the Two of Wands
 
@@ -46,7 +46,7 @@ In most of these cases, the card leans toward the option that widens your horizo
 
 ## The Two of Wands Reversed in a Decision
 
-The Two of Wands reversed in a decision reading points to blocks in the decision-making process. The fire of the suit is either stuck or scattered. The answer becomes a not yet or a yes that needs a clearer head first.
+The Two of Wands reversed in a decision reading points to blocks in the decision-making process. The fire of the suit is either stuck or scattered. The answer becomes "not yet", or a yes that needs a clearer head first.
 
 ### Fear of the unknown
 

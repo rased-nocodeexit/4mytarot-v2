@@ -91,7 +91,7 @@ export const SITE_MAP_LABELS: Record<
     tarot: 'Tarocchi online',
     groups: 'Carte dei tarocchi per gruppo',
     astro: 'Astrologia e oroscopi',
-    about: 'Su 4mytarot.com',
+    about: 'Chi siamo',
     guides: 'Articoli della guida',
     daily: 'Oroscopo del giorno',
     weekly: 'Oroscopo settimanale',
@@ -103,7 +103,7 @@ export const SITE_MAP_LABELS: Record<
   },
   fr: {
     title: 'Plan du site',
-    intro: 'Toutes les pages de 4mytarot.com en un coup d’œil : tirages de tarot, les 78 cartes et leurs significations, guides, horoscopes et signes.',
+    intro: 'Toutes les pages de 4mytarot.com en un coup d’œil : tirages de tarot, les 78 cartes et leurs significations, guides, horoscopes et signes du zodiaque.',
     tarot: 'Tarot en ligne',
     groups: 'Cartes du tarot par groupe',
     astro: 'Astrologie et horoscopes',
@@ -115,7 +115,7 @@ export const SITE_MAP_LABELS: Record<
     chinese: 'Signes du zodiaque chinois',
     firstCard: 'Ta première carte',
     yesNo: 'Tarot oui ou non',
-    yearCard: 'Calculer sa carte de l’année au tarot',
+    yearCard: 'Calculer ta carte de l’année au tarot',
   },
   tr: {
     title: 'Site haritası',

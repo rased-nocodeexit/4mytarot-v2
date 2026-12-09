@@ -12,11 +12,11 @@ Cada elemento cuenta una parte del duelo. La capa negra es el color del luto y t
 
 Invertido, el Cinco de Copas en el amor suele hablar del momento en que alguien empieza a darse la vuelta. Si estás sin pareja después de una ruptura, puede reflejar que ya no revisas a diario las redes de tu ex, que vuelves a quedar con tus amigos o que te descubres riendo sin sentirte culpable. También avisa de un riesgo propio de esta fase: comparar a cada persona nueva con quien se fue, o lanzarte a algo rápido para no sentir el vacío.
 
-En pareja, la carta invertida puede aparecer después de una crisis, como una mentira descubierta, una mudanza que salió mal o un proyecto común que se vino abajo. Muestra la capacidad de hablar de lo perdido sin quedarse a vivir en ello y de mirar lo que todavía os une. A veces también indica una tristeza que se ha tragado en silencio y vuelve a salir. Ninguna de las dos lecturas es una condena. Para la lectura al derecho, centrada en el duelo, lee [el Cinco de Copas en el amor y cómo sanar el corazón](/es/guia/cartas/cinco-de-copas-tarot-amor/).
+En pareja, la carta invertida puede aparecer después de una crisis, como una mentira descubierta, una mudanza que salió mal o un proyecto común que se vino abajo. Muestra la capacidad de hablar de lo perdido sin quedarse a vivir en ello y de mirar lo que todavía une a la pareja. A veces también indica una tristeza que se ha tragado en silencio y vuelve a salir. Ninguna de las dos lecturas es una condena. Para la lectura al derecho, centrada en el duelo, lee [el Cinco de Copas en el amor y cómo sanar el corazón](/es/guia/cartas/cinco-de-copas-tarot-amor/).
 
 ## Cinco de Copas como sentimientos
 
-Con el Cinco de Copas como respuesta a «¿qué siente por mí?», la carta suele describir a una persona con pena o con arrepentimiento. Puede que esté dándole vueltas a lo que salió mal entre vosotros, que eche de menos algo que se rompió o que se sienta decepcionada por una expectativa que no se cumplió. A veces ese dolor ni siquiera tiene que ver contigo: arrastra una pérdida anterior que le impide abrirse ahora.
+Con el Cinco de Copas como respuesta a «¿qué siente por mí?», la carta suele describir a una persona con pena o con arrepentimiento. Puede que esté dándole vueltas a lo que salió mal entre los dos, que eche de menos algo que se rompió o que se sienta decepcionada por una expectativa que no se cumplió. A veces ese dolor ni siquiera tiene que ver contigo: arrastra una pérdida anterior que le impide abrirse ahora.
 
 Invertida, la carta apunta a sentimientos que empiezan a aclararse: el arrepentimiento puede transformarse en ganas de reparar, o la tristeza en una mirada más serena. Recuerda que esto es una lectura de tendencias para reflexionar; lo que alguien vive por dentro solo puede contarlo esa persona.
 
@@ -46,7 +46,7 @@ En el bienestar, el Cinco de Copas recuerda que el duelo también cansa. Una dec
 
 ### ¿El Cinco de Copas significa una ruptura?
 
-No necesariamente. La carta habla de una pérdida, y en una lectura de amor puede coincidir con una separación, pero también con algo más pequeño: una expectativa que no se cumplió o una etapa que terminó. No anuncia que una relación vaya a acabar. Describe cómo se vive una decepción y la tendencia a fijarse solo en lo que falta. Su pregunta es qué sigue vivo entre vosotros o en ti.
+No necesariamente. La carta habla de una pérdida, y en una lectura de amor puede coincidir con una separación, pero también con algo más pequeño: una expectativa que no se cumplió o una etapa que terminó. No anuncia que una relación vaya a acabar. Describe cómo se vive una decepción y la tendencia a fijarse solo en lo que falta. Su pregunta es qué sigue vivo en la relación o en ti.
 
 ### ¿Puede el Cinco de Copas hablar de arrepentimiento por una decisión?
 

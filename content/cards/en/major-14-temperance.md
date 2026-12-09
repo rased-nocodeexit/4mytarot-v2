@@ -26,7 +26,7 @@ Reversed, the card can suggest the person is unsure how much to invest, perhaps 
 
 ## Temperance as your card of the day
 
-Moderation is today's theme, and it applies to small things: one coffee less, one meeting shorter, one reply that is calmer than your first draft. As your card of the day, Temperance invites you to notice where you are overdoing something and where you are giving too little. A conversation that needs a middle ground may come up, and you are well placed to find it. One practical step: before you answer anything that annoys you today, wait ten minutes and then reply. If you want to see which card comes next, draw again tomorrow with the [free daily card](/en/daily-card/).
+Moderation is today's theme, and it applies to small things: one less coffee, one shorter meeting, one reply that is calmer than your first draft. As your card of the day, Temperance invites you to notice where you are overdoing something and where you are giving too little. A conversation that needs a middle ground may come up, and you are well placed to find it. One practical step: before you answer anything that annoys you today, wait ten minutes and then reply. If you want to see which card comes next, draw again tomorrow with the [free daily card](/en/daily-card/).
 
 ## Temperance as a person
 
@@ -58,4 +58,4 @@ At work, reversed Temperance often points to a workload that has tipped too far,
 
 ### What does Temperance mean next to The Devil?
 
-These neighbouring cards are near opposites. Temperance is moderation and blending, while [The Devil](/en/lexicon/the-devil-tarot-lexikon/) stands for excess, attachment and habits that take control. Together they often describe a tug-of-war between a healthy routine and a pull towards too much, whether that is work, spending or a relationship that drains you. The pair asks which of the two currently has the upper hand.
+These neighboring cards are near opposites. Temperance is moderation and blending, while [The Devil](/en/lexicon/the-devil-tarot-lexikon/) stands for excess, attachment and habits that take control. Together they often describe a tug-of-war between a healthy routine and a pull towards too much, whether that is work, spending or a relationship that drains you. The pair asks which of the two currently has the upper hand.

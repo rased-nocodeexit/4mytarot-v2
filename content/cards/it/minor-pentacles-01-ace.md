@@ -1,12 +1,12 @@
 ---
-title: Asso di Denari Tarocchi: sì o no, amore rovesciato e salute
+title: Asso di Denari nei tarocchi: sì o no, amore e salute
 metaDescription: L'Asso di Denari dà un sì concreto, a patto di coltivare ciò che arriva. Cosa dice come sentimenti, come persona e rovesciato in amore, tra promesse e fatti.
 ---
 ## Simbolismo dell'Asso di Denari
 
 Nel classico mazzo Rider-Waite-Smith, disegnato da Pamela Colman Smith nel 1909, l'Asso di Denari mostra una mano che esce da una nuvola e tiene sul palmo aperto un grande denaro d'oro con inciso un pentacolo, la stella a cinque punte. Sotto la mano si stende un giardino curato, con gigli bianchi in fiore. Una siepe di rose forma un arco, e un sentiero lo attraversa verso le montagne in lontananza.
 
-I Denari appartengono alla terra, l'elemento del corpo, del lavoro, del denaro e di tutto ciò che si può toccare. Come ogni asso, la carta rappresenta un seme: il potenziale puro del suo seme prima che diventi esperienza. La mano dalla nuvola indica che l'occasione arriva quasi come un dono, ma il palmo aperto dice anche che va presa e tenuta. Il giardino è ciò che diventa una risorsa quando la si coltiva con pazienza. L'arco nella siepe è un passaggio: oltre il giardino sicuro c'è una strada da percorrere, e le montagne ricordano che qualsiasi costruzione solida richiede tempo e fatica.
+I Denari appartengono alla terra, l'elemento del corpo, del lavoro, del denaro e di tutto ciò che si può toccare. Come ogni asso, la carta rappresenta un seme: il potenziale puro del suo elemento prima che diventi esperienza. La mano dalla nuvola indica che l'occasione arriva quasi come un dono, ma il palmo aperto dice anche che va presa e tenuta. Il giardino mostra ciò che diventa una risorsa quando la si coltiva con pazienza. L'arco nella siepe è un passaggio: oltre il giardino sicuro c'è una strada da percorrere, e le montagne ricordano che qualsiasi costruzione solida richiede tempo e fatica.
 
 ## Asso di Denari rovesciato in amore
 

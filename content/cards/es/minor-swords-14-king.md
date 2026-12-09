@@ -22,7 +22,7 @@ Invertido, puede señalar sentimientos que se racionalizan hasta quedar ocultos,
 
 ## Rey de Espadas: ¿sí o no?
 
-**Quizás** – el Rey de Espadas no dicta sentencia hasta haber oído todos los argumentos. Su quizás significa: depende de lo que digan los hechos, no de lo que desees. Responde especialmente bien a preguntas en las que hay que valorar condiciones, como «¿Firmo este acuerdo?» o «¿Acepto la propuesta tal como está?». Si los términos son claros y justos, la balanza se inclina a favor; si hay letra pequeña sin leer, todavía no. Invertido, el quizás pide desconfiar de quien te presiona con autoridad. Haz tu consulta en el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
+**Quizás** – el Rey de Espadas no dicta sentencia hasta haber oído todos los argumentos. Su quizás significa: depende de lo que digan los hechos, no de lo que desees. Responde especialmente bien a preguntas en las que hay que valorar condiciones, como «¿Firmo este acuerdo?» o «¿Acepto la propuesta tal como está?». Si los términos son claros y justos, la balanza se inclina a favor; si hay letra pequeña sin leer, todavía no. Invertido, el quizás pide desconfiar de quien te presiona con autoridad. Haz tu consulta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 
 ## Rey de Espadas como carta del día
 

@@ -1,5 +1,5 @@
 ---
-title: La Giustizia Tarocchi: carta dell'anno 2027, sì o no e amore
+title: La Giustizia nei tarocchi: carta dell'anno 2027, sì o no
 metaDescription: La Giustizia nei tarocchi risponde forse: tutto dipende dai fatti. Perché è la carta del 2027, cosa dice come sentimenti e cosa chiede rovesciata in amore.
 ---
 ## Simbolismo della Giustizia

@@ -1,5 +1,5 @@
 ---
-title: Dragón en el zodiaco chino: personalidad, amor y años
+title: El Dragón en el zodiaco chino: personalidad, amor y años
 metaDescription: El Dragón del zodiaco chino explicado: carisma, ambición, lado sombra, amor y compatibilidades, trabajo y dinero, años con su elemento y el año 2026.
 ---
 El Dragón es el único animal mítico del zodiaco chino, y la tradición lo vincula con la vitalidad, la ambición y una presencia que difícilmente pasa desapercibida. Es un signo yang con la tierra como elemento fijo: grandes ideas, pero con los pies más en el suelo de lo que parece.
@@ -20,7 +20,7 @@ También le cuesta reconocer sus propios límites: asume demasiados frentes a la
 
 En el amor, el Dragón es intenso, generoso y algo teatral. Le gusta conquistar, sorprender y sentirse admirado. Necesita una pareja con personalidad propia, que no se deje eclipsar, pero que tampoco convierta la relación en una competición constante.
 
-Según el sitio, se entiende especialmente bien con el [Gallo](/es/zodiaco-chino/gallo/), la [Rata](/es/zodiaco-chino/rata/) y el [Mono](/es/zodiaco-chino/mono/). La Rata aporta estrategia y olfato para las oportunidades, y juntos forman un equipo ambicioso. Con el Mono comparte inteligencia, creatividad y ganas de jugar; es una pareja que se divierte mucho. El Gallo, organizado y exigente, da forma concreta a los grandes planes del Dragón.
+Se entiende especialmente bien con el [Gallo](/es/zodiaco-chino/gallo/), la [Rata](/es/zodiaco-chino/rata/) y el [Mono](/es/zodiaco-chino/mono/). La Rata aporta estrategia y olfato para las oportunidades, y juntos forman un equipo ambicioso. Con el Mono comparte inteligencia, creatividad y ganas de jugar; es una pareja que se divierte mucho. El Gallo, organizado y exigente, da forma concreta a los grandes planes del Dragón.
 
 Las relaciones más complicadas son con el Buey, la Cabra y el Perro. El Buey prefiere el ritmo lento y las reglas claras, y eso choca con el ímpetu del Dragón. El Perro pone en duda su forma de actuar desde la ética y la prudencia, y la Cabra, más sensible, puede sentirse arrollada. Si quieres analizar una combinación concreta, usa la [comparación de signos del zodiaco chino](/es/comparar-zodiaco-chino/).
 
@@ -48,7 +48,7 @@ Un detalle importante: el año chino empieza con el Año Nuevo chino, que cae en
 
 ### El Dragón en 2026, el año del Caballo de Fuego
 
-El año del Caballo de Fuego arrancó el 17 de febrero de 2026 y cederá el paso a la Cabra de Fuego el 6 de febrero de 2027. Entre Dragón y Caballo no hay ni afinidad ni choque según los datos del sitio, así que la relación es neutral. Eso deja margen: la energía rápida del año puede acompañar los planes del Dragón, siempre que no confunda velocidad con dirección. Una buena pregunta para estos meses es qué proyecto merece de verdad tu fuerza y cuál solo alimenta tu necesidad de estar en movimiento. Para un contexto más amplio, visita el [horóscopo chino](/es/horoscopo-chino/) o cruza tu Dragón con tu signo solar en el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
+El año del Caballo de Fuego arrancó el 17 de febrero de 2026 y cederá el paso a la Cabra de Fuego el 6 de febrero de 2027. En nuestra comparación, Dragón y Caballo no son ni afines ni opuestos, así que la relación es neutral. Eso deja margen: la energía rápida del año puede acompañar los planes del Dragón, siempre que no confunda velocidad con dirección. Una buena pregunta para estos meses es qué proyecto merece de verdad tu fuerza y cuál solo alimenta tu necesidad de estar en movimiento. Para un contexto más amplio, visita el [horóscopo chino](/es/horoscopo-chino/) o cruza tu Dragón con tu signo solar en el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
 
 ### El Dragón en el año de la Cabra de Fuego 2027
 
@@ -58,6 +58,6 @@ Tras un 2026 rápido, la Cabra trae un ritmo más pausado, centrado en la armon�
 
 En el amor, la pregunta puede ser cuánto espacio ocupas en la relación. La Cabra habla de cuidado mutuo, y eso incluye dejar que tu pareja proponga, decida y marque el ritmo de vez en cuando. En el trabajo, los grandes planes pueden necesitar más apoyo del que crees, y las personas más discretas del equipo quizá tengan ideas valiosas que no se atreven a plantear delante de ti. Pregúntales directamente y dales tiempo para responder.
 
-En cuanto al cuidado de ti, el año es una buena ocasión para bajar revoluciones sin sentir que pierdes terreno. Descansar no es retroceder, y un Dragón agotado tampoco inspira a nadie.
+En cuanto al cuidado personal, el año es una buena ocasión para bajar revoluciones sin sentir que pierdes terreno. Descansar no es retroceder, y un Dragón agotado tampoco inspira a nadie.
 
 Una sugerencia práctica: en tus próximas conversaciones importantes, habla el último. Escucha primero todas las opiniones y observa cómo cambia tu propuesta y cómo la reciben los demás.

@@ -1,8 +1,8 @@
 ---
 title: Chinese Zodiac Rooster: Personality, Love and Years
-metaDescription: The Chinese zodiac Rooster in depth: precise, honest character, perfectionism, love matches, work and money, all Rooster years from 1933 to 2029 and the Rooster in 2026.
+metaDescription: The Chinese zodiac Rooster: precise, honest character, perfectionism, love matches, career, Rooster years from 1933 to 2029, and the Rooster in 2026 and 2027.
 ---
-The Rooster is the Chinese zodiac's early riser: organised, observant and proud of doing things well. People born in Rooster years tend to be honest, hard-working and confident, with a sharp eye for detail that others sometimes only appreciate later.
+The Rooster is the Chinese zodiac's early riser: organized, observant and proud of doing things well. People born in Rooster years tend to be honest, hard-working and confident, with a sharp eye for detail that others sometimes only appreciate later.
 
 ### Character and strengths
 
@@ -23,9 +23,9 @@ Roosters can also find it hard to let go of being right. A useful practice for t
 
 ### Love and relationships
 
-As partners, Roosters are loyal, dependable and attentive. They show love through practical care: planning the holiday, keeping the household running, remembering appointments. They want a partner they can respect and be proud of, and they appreciate honesty more than flattery. Beneath the confident surface, many Roosters are more sensitive than they show.
+As partners, Roosters are loyal, dependable and attentive. They show love through practical care: planning the vacation, keeping the household running, remembering appointments. They want a partner they can respect and be proud of, and they appreciate honesty more than flattery. Beneath the confident surface, many Roosters are more sensitive than they show.
 
-On this site the Rooster's best matches are the [Ox](/en/chinese-zodiac/ox/), the [Snake](/en/chinese-zodiac/snake/) and the [Dragon](/en/chinese-zodiac/dragon/). The Ox shares the Rooster's work ethic and love of structure, which makes everyday life together harmonious. With the Snake there is a meeting of minds: both are observant and value quality. The Dragon's vision and the Rooster's organisational talent complement each other well.
+On this site the Rooster's best matches are the [Ox](/en/chinese-zodiac/ox/), the [Snake](/en/chinese-zodiac/snake/) and the [Dragon](/en/chinese-zodiac/dragon/). The Ox shares the Rooster's work ethic and love of structure, which makes everyday life together harmonious. With the Snake there is a meeting of minds: both are observant and value quality. The Dragon's vision and the Rooster's organizational talent complement each other well.
 
 The list of difficult matches is longer for the Rooster: the Rat, the Rabbit, the Horse, the Dog and another Rooster. The Rabbit may feel wounded by the Rooster's directness, while the Horse resists its need for order. With the Rat and the Dog, both sides tend to be critical, which can lead to friction. Two Roosters may compete over who is right. Use the [Chinese zodiac comparison](/en/chinese-zodiac-comparison/) to see what any pairing asks of you.
 
@@ -33,7 +33,7 @@ The list of difficult matches is longer for the Rooster: the Rat, the Rabbit, th
 
 Roosters excel in roles where accuracy and reliability count: accounting, auditing, quality control, administration, law, medicine, editing, the military or event management. They like clear structures, measurable results and recognition for their effort. Chaotic workplaces without clear responsibilities frustrate them.
 
-With money, the Rooster is usually organised and careful, keeping track of income and expenses. Some Roosters, however, like to spend on appearance, such as clothes, a nice car or a well-presented home. A clear budget lets them enjoy this without undermining their long-term security.
+With money, the Rooster is usually organized and careful, keeping track of income and expenses. Some Roosters, however, like to spend on appearance, such as clothes, a nice car or a well-presented home. A clear budget lets them enjoy this without undermining their long-term security.
 
 ### Rooster years and elements
 
@@ -53,7 +53,7 @@ The Chinese year begins with Chinese New Year, which falls between 21 January an
 
 ### The Rooster in 2026, the Year of the Fire Horse
 
-The Fire Horse year began on 17 February 2026 and continues until the Fire Goat year starts on 6 February 2027. On this site the Horse is one of the Rooster's difficult signs, and the year's spontaneous, freewheeling mood may sit uneasily with your preference for plans and order. Instead of fighting that, you could treat it as practice: where could a little less control make room for something unexpected and good? For a fuller picture that includes your western sign, try the [East-West compatibility analysis](/en/compatibility-analysis/).
+The Fire Horse year began on 17 February 2026 and continues until the Fire Goat year starts on 6 February 2027. On this site the Horse is one of the Rooster's difficult signs, and the year's spontaneous, freewheeling mood may sit uneasily with your preference for plans and order. Instead of fighting that, you could treat it as practice: where could a little less control make room for something unexpected and good? For a fuller picture that includes your Western sign, try the [East-West compatibility analysis](/en/compatibility-analysis/).
 
 ### The Rooster in the Year of the Fire Goat 2027
 

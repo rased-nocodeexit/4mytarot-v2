@@ -22,7 +22,7 @@ Invertido, puede apuntar a alguien que siente más de lo que muestra y lo escond
 
 ## Rey de Copas: ¿sí o no?
 
-**Sí** – el Rey de Copas responde que sí, con un sí sereno y meditado. No es el entusiasmo de un comienzo, sino la confirmación de quien ya ha sopesado lo que siente y lo que conviene. Encaja muy bien con preguntas en las que hay que unir corazón y responsabilidad: «¿Me comprometo con esta relación?», «¿Acepto un puesto en el que tendría que cuidar de un equipo?», «¿Tiendo la mano para hacer las paces?». Invertido, el sí se mantiene, aunque pide revisar si decides desde la calma o desde las ganas de controlar la situación. Formula tu pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
+**Sí**. El Rey de Copas responde que sí, con un sí sereno y meditado. No es el entusiasmo de un comienzo, sino la confirmación de quien ya ha sopesado lo que siente y lo que conviene. Encaja muy bien con preguntas en las que hay que unir corazón y responsabilidad: «¿Me comprometo con esta relación?», «¿Acepto un puesto en el que tendría que cuidar de un equipo?», «¿Tiendo la mano para hacer las paces?». Invertido, el sí se mantiene, aunque pide revisar si decides desde la calma o desde las ganas de controlar la situación. Formula tu pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
 
 ## Rey de Copas como carta del día
 

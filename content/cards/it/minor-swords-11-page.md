@@ -1,5 +1,5 @@
 ---
-title: Fante di Spade Tarocchi: sentimenti, sì o no e persona
+title: Fante di Spade nei tarocchi: sentimenti, sì o no, persona
 metaDescription: Il Fante di Spade risponde forse: chiede di verificare prima di decidere. Cosa dice come sentimenti, come persona e rovesciato in amore, tra domande e sospetti.
 ---
 ## Simbolismo del Fante di Spade

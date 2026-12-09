@@ -1,5 +1,5 @@
 ---
-title: Regina di Bastoni Tarocchi: sì o no, persona e amore
+title: Regina di Bastoni nei tarocchi: sì o no, persona e amore
 metaDescription: Girasole, leoni e un gatto nero: la Regina di Bastoni dà un sì sicuro. Cosa indica come persona, nei sentimenti e rovesciata in amore, tra gelosia e orgoglio.
 ---
 ## Simbolismo della Regina di Bastoni

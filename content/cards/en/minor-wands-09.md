@@ -10,7 +10,7 @@ Wands belong to fire: drive, will and the urge to keep moving. Nine is the last 
 
 ## Nine of Wands reversed in love
 
-Reversed in a love reading, the Nine of Wands often shows a guard that has stopped serving its purpose. For couples, it can look like the same argument returning every few weeks because neither of you quite trusts that the other will change, or like keeping score: who forgot last time, who apologised last. The fence stays up even when nobody is attacking. Another version is plain fatigue. You are both still committed, but you have been coping for so long, through a long-distance stretch, a move or a demanding job, that little warmth is left over for each other.
+Reversed in a love reading, the Nine of Wands often shows a guard that has stopped serving its purpose. For couples, it can look like the same argument returning every few weeks because neither of you quite trusts that the other will change, or like keeping score: who forgot last time, who apologized last. The fence stays up even when nobody is attacking. Another version is plain fatigue. You are both still committed, but you have been coping for so long, through a long-distance stretch, a move or a demanding job, that little warmth is left over for each other.
 
 For singles, the reversed card can describe checking every new person for the flaws of the last one. A first date turns into an interview, and a slow reply reads as proof. The card does not ask you to drop all caution. It asks which of your rules protect you and which only replay an old injury. For the upright angle on boundaries and staying power, read [the Nine of Wands love meaning](/en/guide/cards/nine-of-wands-tarot-love/).
 
@@ -30,7 +30,7 @@ Drawn as your card of the day, the Nine of Wands suggests a day that asks for st
 
 ## Nine of Wands as a person
 
-As a person, the Nine of Wands describes someone who has been tested and kept going. They are steady in a crisis, hard to intimidate and loyal once they trust you, the colleague who is still there when a project goes wrong in its final week. Experience has given them a sharp eye for risk. The shadow side is vigilance that never switches off: they may expect betrayal, refuse help because accepting it feels like weakness, or wear exhaustion like a badge of honour. Getting close to them takes time, and they rarely admit when they are running on empty. If this card describes you, it asks who you allow to take a turn at the gate.
+As a person, the Nine of Wands describes someone who has been tested and kept going. They are steady in a crisis, hard to intimidate and loyal once they trust you, the colleague who is still there when a project goes wrong in its final week. Experience has given them a sharp eye for risk. The shadow side is vigilance that never switches off: they may expect betrayal, refuse help because accepting it feels like weakness, or wear exhaustion like a badge of honor. Getting close to them takes time, and they rarely admit when they are running on empty. If this card describes you, it asks who you allow to take a turn at the gate.
 
 ## Nine of Wands for health and wellbeing
 

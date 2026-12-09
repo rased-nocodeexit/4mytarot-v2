@@ -1,6 +1,6 @@
 ---
-title: Le Chien, signe chinois : caractère, amour et années de naissance
-metaDescription: Le Chien du zodiaque chinois : loyauté, sens de la justice, zones d'ombre, compatibilités amoureuses, travail et argent, années du Chien avec leur élément et réflexions pour 2026.
+title: Signe chinois du Chien : caractère, amour et années
+metaDescription: Le Chien en astrologie chinoise : loyauté, sens de la justice, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Chien, onzième signe du zodiaque chinois, est celui de la loyauté, de l'honnêteté et du sens de la justice. Gardien de la maison dans la tradition chinoise, il symbolise la protection et la fidélité. Les personnes nées sous ce signe sont souvent celles sur qui l'on peut compter quand tout va mal.
 
@@ -32,7 +32,7 @@ Avec l'argent, il est raisonnable et prudent. Il préfère une sécurité stable
 
 ### Années du Chien et éléments
 
-Voici les années du Chien entre 1924 et 2032 :
+Voici les années du Chien entre 1924 et 2032, avec leur élément :
 
 - 1934 – Chien de Bois
 - 1946 – Chien de Feu
@@ -48,9 +48,9 @@ L'année chinoise commence au Nouvel An chinois, à une date située entre le 21
 
 ### Le Chien en 2026, année du Cheval de Feu
 
-L'année du Cheval de Feu a commencé le 17 février 2026 et prendra fin le 5 février 2027, à la veille de l'arrivée de la Chèvre de Feu. Le Cheval fait partie des signes compatibles du Chien, ce qui donne à cette année une tonalité plutôt encourageante pour toi. Son énergie optimiste peut t'aider à lâcher un peu tes inquiétudes et à t'engager dans un projet qui te tient à cœur. Reste attentif à ne pas porter les problèmes de tout le monde : ta loyauté a aussi besoin de limites. L'[horoscope chinois](/fr/horoscope-chinois/) t'aide à suivre ces thèmes, et tu peux relier ton signe chinois à ton signe solaire parmi les [douze signes du zodiaque](/fr/signes-zodiacaux/).
+L'année du Cheval de Feu a commencé le 17 février 2026 et prendra fin le 5 février 2027, à la veille de l'arrivée de la Chèvre de Feu. Le Cheval fait partie des signes compatibles du Chien, ce qui donne à cette année une tonalité plutôt encourageante pour toi. Son énergie optimiste peut t'aider à lâcher un peu tes inquiétudes et à t'engager dans un projet qui te tient à cœur. Veille à ne pas porter les problèmes de tout le monde : ta loyauté a aussi besoin de limites. L'[horoscope chinois](/fr/horoscope-chinois/) t'aide à suivre ces thèmes, et tu peux aussi faire le lien avec ton signe solaire occidental en consultant les [douze signes du zodiaque](/fr/signes-zodiacaux/).
 
-### Le Chien dans l'année de la Chèvre de Feu 2027
+### Le Chien en 2027, année de la Chèvre de Feu
 
 L'année de la Chèvre de Feu commence le 6 février 2027 et se termine le 25 janvier 2028. Pour le Chien, la tradition note un lien particulier : avec le Buffle et la Chèvre, il forme le groupe dit de la « punition » (*xing*), un ensemble de trois signes dont les énergies se contrarient. Le mot sonne sévère, mais il désigne surtout des frictions, des malentendus et des exigences mal ajustées, pas une sanction. Après une année du Cheval plutôt encourageante pour toi, ce climat demande un peu plus d'attention.
 

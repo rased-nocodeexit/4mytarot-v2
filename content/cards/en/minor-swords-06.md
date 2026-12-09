@@ -26,11 +26,11 @@ Reversed, the feelings can look like hesitation: they want to come closer but ke
 
 ## Six of Swords as your card of the day
 
-As your card of the day, the Six of Swords favours steady progress over big gestures. Watch for moments when you could quietly step away from a tense situation instead of arguing it out once more: a group chat that keeps flaring up, a task you have redone three times. Today is good for transitions, even small ones, such as finishing one thing properly before starting the next. One practical action: pick a single item you have been carrying for too long, an unanswered email or a box of things from a past chapter, and deal with it before evening. Tomorrow you can draw a fresh [free daily card](/en/daily-card/).
+As your card of the day, the Six of Swords favors steady progress over big gestures. Watch for moments when you could quietly step away from a tense situation instead of arguing it out once more: a group chat that keeps flaring up, a task you have redone three times. Today is good for transitions, even small ones, such as finishing one thing properly before starting the next. One practical action: pick a single item you have been carrying for too long, an unanswered email or a box of things from a past chapter, and deal with it before evening. Tomorrow you can draw a fresh [free daily card](/en/daily-card/).
 
 ## Six of Swords as a person
 
-As a person, the Six of Swords describes someone who knows how to get through hard times without making a scene. They are calm in a crisis, practical and quietly protective, often the one who drives a friend home after bad news or helps someone pack up and start over. Their strength is endurance: they keep moving even when they feel low. The shadow side is that they may leave rather than talk. Changing jobs, homes or circles can become a way of avoiding feelings that would be better spoken aloud. If this card describes you, it asks whether you are travelling towards something or only away from it, and whether you let others take the pole sometimes.
+As a person, the Six of Swords describes someone who knows how to get through hard times without making a scene. They are calm in a crisis, practical and quietly protective, often the one who drives a friend home after bad news or helps someone pack up and start over. Their strength is endurance: they keep moving even when they feel low. The shadow side is that they may leave rather than talk. Changing jobs, homes or circles can become a way of avoiding feelings that would be better spoken aloud. If this card describes you, it asks whether you are traveling towards something or only away from it, and whether you let others take the pole sometimes.
 
 ## Six of Swords for health and wellbeing
 
@@ -54,4 +54,4 @@ Together, the two cards tell a story of hurt and recovery. The [Three of Swords]
 
 ### Is the Six of Swords a good card when deciding?
 
-It is a helpful card rather than a lucky one. When a choice feels heavy, the Six of Swords points to the option that brings more peace, even if it is less exciting or means admitting that something has run its course. It rarely favours staying in a conflict out of pride. For a closer look at weighing options with this card, see [the Six of Swords in decisions](/en/guide/cards/six-of-swords-tarot-decision/).
+It is a helpful card rather than a lucky one. When a choice feels heavy, the Six of Swords points to the option that brings more peace, even if it is less exciting or means admitting that something has run its course. It rarely favors staying in a conflict out of pride. For a closer look at weighing options with this card, see [the Six of Swords in decisions](/en/guide/cards/six-of-swords-tarot-decision/).

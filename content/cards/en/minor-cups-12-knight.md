@@ -4,7 +4,7 @@ metaDescription: The Knight of Cups answers yes. See what he means as feelings a
 ---
 ## Knight of Cups symbolism: what the card shows
 
-In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the Knight of Cups rides a white horse at a calm, measured walk. He wears armour, and small wings rise from his helmet and his heels. In his outstretched hand he holds a single cup, carried before him as though he were bringing it to someone. Ahead of him, a stream runs through the landscape, and he is moving towards it.
+In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the Knight of Cups rides a white horse at a calm, measured walk. He wears armor, and small wings rise from his helmet and his heels. In his outstretched hand he holds a single cup, carried before him as though he were bringing it to someone. Ahead of him, a stream runs through the landscape, and he is moving towards it.
 
 The pace matters. The Knights of Wands and Swords are usually read as fast and forceful, while this horse steps slowly, as if the rider were listening to something inside. Feelings set his speed. The cup held out in front is an offering: an invitation, a declaration, a gift, a creative idea on its way to an audience. The wings recall the messenger of the gods in old myth and point to imagination, the part of the mind that flies ahead of the facts. The stream suggests he is about to enter the waters of emotion, the realm his suit belongs to.
 
@@ -16,9 +16,9 @@ Sometimes the card points at you. You may be in love with being in love, or with
 
 ## Knight of Cups as feelings
 
-Drawn as feelings, the Knight of Cups usually shows romantic interest. The person may be drawn to you, think about you often and want to express it, perhaps with a thoughtful gesture, a long message or an invitation to something special. There is often an idealising quality: they see the best in you and may picture what you could be together. That is sincere, though it can run ahead of reality.
+Drawn as feelings, the Knight of Cups usually shows romantic interest. The person may be drawn to you, think about you often and want to express it, perhaps with a thoughtful gesture, a long message or an invitation to something special. There is often an idealizing quality: they see the best in you and may picture what you could be together. That is sincere, though it can run ahead of reality.
 
-Reversed, the card can point to infatuation that is strong but unsteady, mixed signals, or feelings that never quite turn into action. Treat this as a tendency to reflect on rather than a reading of their mind. Their behaviour over time will tell you most.
+Reversed, the card can point to infatuation that is strong but unsteady, mixed signals, or feelings that never quite turn into action. Treat this as a tendency to reflect on rather than a reading of their mind. Their behavior over time will tell you most.
 
 ## Knight of Cups: yes or no?
 
@@ -26,7 +26,7 @@ Reversed, the card can point to infatuation that is strong but unsteady, mixed s
 
 ## Knight of Cups as your card of the day
 
-As your card of the day, the Knight of Cups suggests that something heartfelt may be offered or asked of you, perhaps an invitation, a creative request, a moment to say something kind. Watch for your own impulses too, as today you may be inspired and a little dreamy. One practical step: give the compliment you have been holding back, or start the first page of a creative idea you keep talking about. Leave big commitments until the mood has settled. Draw again tomorrow at the [daily tarot card](/en/daily-card/).
+As your card of the day, the Knight of Cups suggests that something heartfelt may be offered or asked of you, perhaps an invitation, a creative request, a moment to say something kind. Watch for your own impulses too, as today you may be inspired and a little dreamy. One practical step: give the compliment you have been holding back, or write the first page of a creative idea you keep talking about. Leave big commitments until the mood has settled. Draw again tomorrow at the [daily tarot card](/en/daily-card/).
 
 ## Knight of Cups as a person
 

@@ -1,6 +1,6 @@
 ---
-title: L'Impératrice Tarot : sentiments, santé et inversée en amour
-metaDescription: L'Impératrice répond oui. Son sens en sentiments, inversée en amour et en tant que personne, quand prendre soin des autres fait oublier de se nourrir soi-même.
+title: L'Impératrice Tarot : sentiments, santé, inversée en amour
+metaDescription: L'Impératrice répond oui. Son sens en sentiments, en tant que personne et inversée en amour, quand le soin des autres fait oublier de se nourrir soi-même.
 ---
 ## Symbolisme de L'Impératrice
 
@@ -30,7 +30,7 @@ Avec L'Impératrice comme carte du jour, tes sens méritent un peu plus de place
 
 ## L'Impératrice en tant que personne
 
-En tant que personne, L'Impératrice évoque quelqu'un de généreux et d'accueillant, chez qui l'on se sent tout de suite à l'aise. C'est la personne qui transforme un appartement modeste en lieu chaleureux, qui fait pousser des tomates sur un balcon, qui soutient les projets des autres avec une vraie patience. Cette énergie n'a rien à voir avec le genre ni avec le fait d'avoir des enfants : elle décrit une manière de nourrir, au sens large. Ses forces : la créativité, la bienveillance, le sens du plaisir partagé. Son côté ombre : l'affection qui étouffe, la difficulté à dire non, ou une tendance à l'excès quand le confort devient un refuge. Si la carte te ressemble, demande-toi qui prend soin de toi en retour.
+En tant que personne, L'Impératrice évoque quelqu'un de généreux et d'accueillant, chez qui l'on se sent tout de suite à l'aise. C'est la personne qui transforme un appartement modeste en lieu chaleureux, qui fait pousser des tomates sur un balcon, qui soutient les projets des autres avec une vraie patience. Cette énergie n'a rien à voir avec le genre ni avec le fait d'avoir des enfants : elle décrit une manière de nourrir, au sens large. Ses forces : la créativité, la bienveillance, le sens du plaisir partagé. Sa part d'ombre : l'affection qui étouffe, la difficulté à dire non, ou une tendance à l'excès quand le confort devient un refuge. Si la carte te ressemble, demande-toi qui prend soin de toi en retour.
 
 ## L'Impératrice : santé et bien-être
 
@@ -54,7 +54,7 @@ C'est l'une des questions les plus fréquentes sur cette carte, à cause de ses 
 
 ### Que signifie L'Impératrice avec L'Empereur ?
 
-[L'Empereur](/fr/lexique/l-empereur-tarot-lexikon/) suit directement L'Impératrice dans les arcanes majeurs, et les deux cartes se complètent : l'une fait pousser, l'autre donne un cadre. Dans un tirage sur la vie de couple ou de famille, la paire évoque souvent un foyer solide où la tendresse et l'organisation se répondent. Pour un projet, elle suggère d'ajouter un plan clair et un budget à une idée créative déjà bien vivante.
+[L'Empereur](/fr/lexique/l-empereur-tarot-lexikon/) suit directement L'Impératrice dans les Arcanes majeurs, et les deux cartes se complètent : l'une fait pousser, l'autre donne un cadre. Dans un tirage sur la vie de couple ou de famille, la paire évoque souvent un foyer solide où la tendresse et l'organisation se répondent. Pour un projet, elle suggère d'ajouter un plan clair et un budget à une idée créative déjà bien vivante.
 
 ### Que veut dire L'Impératrice inversée au travail ?
 

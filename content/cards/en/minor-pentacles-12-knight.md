@@ -10,7 +10,7 @@ That stillness is the key to the card. The Knight of Wands charges, the Knight o
 
 ## Knight of Pentacles reversed in love
 
-Reversed, the Knight of Pentacles in love often describes steadiness that has hardened into routine. For couples, the same Friday takeaway, the same Sunday chores, the same answer to every suggestion of something new: "maybe next year". Nothing is wrong exactly, and that is the problem. One partner may feel safe while the other feels unseen. The card can also point to someone who works so many extra hours "for our future" that there is little present left to share.
+Reversed, the Knight of Pentacles in love often describes steadiness that has hardened into routine. For couples, it can look like the same Friday takeaway, the same Sunday chores, the same answer to every suggestion of something new: "maybe next year". Nothing is wrong exactly, and that is the problem. One partner may feel safe while the other feels unseen. The card can also point to someone who works so many extra hours "for our future" that there is little present left to share.
 
 For singles, the reversed knight may show dating at a pace so careful that the other person drifts away, or a habit of waiting for absolute certainty before sending a message. It can also describe being drawn to someone dependable who never quite commits to a next step. The invitation is to add one deliberate change: a new place, a direct question, an evening without the usual plan. How the upright knight builds trust over time is explained in [the Knight of Pentacles love meaning](/en/guide/cards/knight-of-pentacles-tarot-love/).
 
@@ -26,7 +26,7 @@ Reversed, the card can suggest feelings that have stalled. They care, but cautio
 
 ## Knight of Pentacles as your card of the day
 
-Today the Knight of Pentacles favours the unglamorous task. There is probably something on your list that is boring, repetitive and important: an invoice, a tax form, the next chapter of the report, a load of washing. Notice the urge to switch to something more exciting, and stay with the dull job a little longer than you want to. A practical step: choose one task, set a timer for forty-five minutes and work until it rings, without checking your phone. The satisfaction of finished work is this card's reward. You can see a new card each morning with the [free daily card](/en/daily-card/).
+Today the Knight of Pentacles favors the unglamorous task. There is probably something on your list that is boring, repetitive and important: an invoice, a tax form, the next chapter of the report, a load of washing. Notice the urge to switch to something more exciting, and stay with the dull job a little longer than you want to. A practical step: choose one task, set a timer for forty-five minutes and work until it rings, without checking your phone. The satisfaction of finished work is this card's reward. You can see a new card each morning with the [free daily card](/en/daily-card/).
 
 ## Knight of Pentacles as a person
 
@@ -48,7 +48,7 @@ For wellbeing, the Knight of Pentacles is the card of consistency. It values the
 
 ### Does the Knight of Pentacles mean things will take a long time?
 
-Often, yes, in the sense that the card favours gradual results over quick wins. It does not set a date or a fixed timeframe. It reflects a situation that responds to repeated effort: savings that grow month by month, skills that improve with practice, trust that builds over many meetings. If you want speed, the card asks you to check whether rushing would actually help.
+Often, yes, in the sense that the card favors gradual results over quick wins. It does not set a date or a fixed timeframe. It reflects a situation that responds to repeated effort: savings that grow month by month, skills that improve with practice, trust that builds over many meetings. If you want speed, the card asks you to check whether rushing would actually help.
 
 ### What is the difference between the Knight of Pentacles and the Knight of Wands?
 

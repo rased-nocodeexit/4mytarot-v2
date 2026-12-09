@@ -32,7 +32,7 @@ Cette carte du jour t'invite à savourer. Aujourd'hui, quelque chose pourrait se
 
 Le Neuf de Coupes dépeint quelqu'un de bien dans sa peau. C'est le bon vivant qui sait recevoir, apprécie la bonne table, les beaux objets et les moments de détente, et dont la joie de vivre met les autres à l'aise. Il a souvent travaillé pour ce qu'il possède et en tire une fierté légitime. Sa générosité dans l'accueil et son optimisme sont ses grandes forces.
 
-Le côté ombre apparaît quand la satisfaction devient autosatisfaction. Ce profil peut se reposer sur ses acquis, éviter tout ce qui dérange son confort ou parler de ses réussites plus qu'il n'écoute celles des autres. Il lui arrive aussi de confondre posséder et être heureux. Si la carte te décrit, demande-toi avec qui tu aimerais partager ce que tu as obtenu.
+La part d'ombre apparaît quand la satisfaction devient autosatisfaction. Ce profil peut se reposer sur ses acquis, éviter tout ce qui dérange son confort ou parler de ses réussites plus qu'il n'écoute celles des autres. Il lui arrive aussi de confondre posséder et être heureux. Si la carte te décrit, demande-toi avec qui tu aimerais partager ce que tu as obtenu.
 
 ## Neuf de Coupes : santé et bien-être
 

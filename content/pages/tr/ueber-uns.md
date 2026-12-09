@@ -1,6 +1,6 @@
 ---
 title: Hakkımızda – 4mytarot: İsviçre'den tarot ve astroloji
-metaDescription: 4mytarot.com'u kimin işlettiği, otomatik tarot ve astroloji platformunun nasıl çalıştığı, hangi ilkelere dayandığı ve yasal bilgilere nereden ulaşabileceğin.
+metaDescription: 4mytarot.com'u kimin işlettiğini, otomatik tarot ve astroloji platformunun nasıl çalıştığını, hangi ilkelere dayandığını ve yasal bilgileri burada bulabilirsin.
 ---
 4mytarot.com, İsviçre'den işletilen ve kendini tanımaya, düşünmeye yönelik bir tarot ve astroloji platformudur. Bu sayfada sitenin sorumlusunun kim olduğunu, arka planda nasıl çalıştığını ve ondan neler bekleyip neler bekleyemeyeceğini bulacaksın.
 

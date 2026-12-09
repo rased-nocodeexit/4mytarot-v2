@@ -9,7 +9,7 @@ El Caballero de Oros en el tarot de decisiones representa la elección prudente,
 
 ## Caballero de Oros: ¿sí o no?
 
-La tendencia del Caballero de Oros al derecho es un **sí, pero despacio**. La carta respalda la opción que preguntas si se apoya en un plan realista y en tu propio esfuerzo. Es un sí sólido, de los que dan fruto con el tiempo, no de los que cambian todo de la noche a la mañana.
+La tendencia del Caballero de Oros al derecho es un **sí, pero despacio**. La carta respalda la opción por la que preguntas si se apoya en un plan realista y en tu propio esfuerzo. Es un sí sólido, de los que dan fruto con el tiempo, no de los que cambian todo de la noche a la mañana.
 
 Si tu pregunta busca un resultado inmediato o una apuesta arriesgada, su respuesta se acerca más a un no. Este caballero desconfía de los atajos y prefiere lo que se construye paso a paso.
 
@@ -38,7 +38,7 @@ Al derecho, esta carta te invita a priorizar la seguridad a largo plazo frente a
 
 A veces la elección más valiente no es cambiar de rumbo, sino persistir. Si ya trazaste un plan sólido y los resultados aún no se ven, la carta suele aconsejar que sigas. La persistencia convierte las piedras del camino en escalones.
 
-### Confiabilidad como criterio
+### La fiabilidad como criterio
 
 Ante varias opciones, elige la que ofrezca una base firme y en la que puedas cumplir tu palabra. Tu constancia y tu fiabilidad son cualidades que otros valoran, y este es un buen momento para apoyarte en ellas.
 
@@ -70,4 +70,4 @@ El consejo central es decidir con método y avanzar a tu ritmo. Estos pasos te a
 3. **Fija una fecha límite** para decidir y evita que la reflexión se convierta en espera eterna.
 4. **Da un primer paso pequeño** en cuanto decidas, para que la decisión se vuelva real.
 
-Recuerda que el tarot es una herramienta de reflexión, no una promesa sobre tu futuro económico ni personal. El Caballero de Oros te recuerda que el progreso lento pero seguro suele llevarte más lejos que la prisa. Confía en tu ritmo y honra cada paso del camino.
+Recuerda que el tarot es una herramienta de reflexión, no una promesa sobre tu futuro económico ni personal. El Caballero de Oros te recuerda que el progreso lento pero seguro suele llevarte más lejos que la prisa. Confía en tu ritmo y valora cada paso del camino.

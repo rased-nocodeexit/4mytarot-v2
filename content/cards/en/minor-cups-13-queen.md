@@ -6,7 +6,7 @@ metaDescription: The Queen of Cups means yes. Learn what she says as feelings, a
 
 In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the Queen of Cups sits on a throne at the very edge of the sea. Small waves and pebbles lie at her feet, and her throne is carved with figures that look like little sea children. In her hands she holds an ornate golden cup with a lid and handles shaped like angels, and she gazes at it with complete attention.
 
-Unlike the open cups elsewhere in the suit, hers is closed. What it holds cannot be seen from outside, only sensed, which makes the cup a fitting image for intuition and the inner life. Her throne stands on land while the water reaches right up to her: she is steady, yet in constant contact with feeling. That balance is her gift. She can sit with strong emotions, her own and other people's, without being swept away. As a queen, she holds the suit's qualities in their mature, receptive form: she does not chase feelings like the Knight, she understands them.
+Unlike the open cups elsewhere in the suit, hers is closed. What it holds cannot be seen from the outside, only sensed, which makes the cup a fitting image for intuition and the inner life. Her throne stands on land while the water reaches right up to her: she is steady, yet in constant contact with feeling. That balance is her gift. She can sit with strong emotions, her own and other people's, without being swept away. As a queen, she holds the suit's qualities in their mature, receptive form: she does not chase feelings like the Knight, she understands them.
 
 ## Queen of Cups reversed in love
 
@@ -18,7 +18,7 @@ For singles, the card often shows a pattern of falling for people who need rescu
 
 When the Queen of Cups answers "what do they feel for me?", it tends to point to deep, tender care. The person may feel protective of you, sense your moods before you mention them and want you to feel safe with them. These feelings are often quiet rather than dramatic: steady attention, patience, a warmth that does not ask much in return.
 
-Reversed, the card can describe someone overwhelmed by their own emotions, feelings they keep closed like the Queen's covered cup, or care that is mixed with neediness. See this as a tendency, not a certainty about another person. A calm conversation will tell you more than any card.
+Reversed, the card can describe someone overwhelmed by their own emotions, feelings they keep covered like the Queen's lidded cup, or care that is mixed with neediness. See this as a tendency, not a certainty about another person. A calm conversation will tell you more than any card.
 
 ## Queen of Cups: yes or no?
 
@@ -34,11 +34,11 @@ As a person, the Queen of Cups describes someone with deep emotional intelligenc
 
 ## Queen of Cups for health and wellbeing
 
-For wellbeing, the Queen of Cups draws attention to emotional load. Caring for others is meaningful, and it can also drain you if you never refill. Under this card, rest might look like time near water, a long bath, journaling or an evening with no one to look after. Boundaries are part of self-care here: saying no to one extra favour can protect your energy. The card is meant for reflection, not as medical advice, so please take health questions to a doctor.
+For wellbeing, the Queen of Cups draws attention to emotional load. Caring for others is meaningful, and it can also drain you if you never refill your own cup. Under this card, rest might look like time near water, a long bath, journaling or an evening with no one to look after. Boundaries are part of self-care here: saying no to one extra favor can protect your energy. The card is meant for reflection, not as medical advice, so please take health questions to a doctor.
 
 ## Queen of Cups affirmation
 
-"I trust my intuition and honour my feelings without drowning in them."
+"I trust my intuition and honor my feelings without drowning in them."
 
 "I care for others from a full cup, and I fill my own first."
 

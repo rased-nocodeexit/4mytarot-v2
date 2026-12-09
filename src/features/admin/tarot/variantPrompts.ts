@@ -59,7 +59,7 @@ export function buildDePrompt(card: VariantCardInput): VariantPrompt {
 
 Wichtige Regeln:
 1. Jede Variante muss inhaltlich die gleiche Bedeutung transportieren, aber mit unterschiedlichen Worten und Perspektiven
-2. Schreibe auf Deutsch in einem mystischen, aber zugänglichen Stil
+2. Schreibe auf Deutsch in einem mystischen, aber zugänglichen Stil und sprich die Lesenden immer mit „du“ an (nie „Sie“)
 3. Varianten sollten sich in Formulierung, Metaphern und Betonung unterscheiden
 4. Behalte die Länge ähnlich zum Original (2-3 Sätze pro Feld)
 5. Variante 1 soll direkter und handlungsorientierter sein (Direkt)
@@ -111,7 +111,8 @@ export function buildTrPrompt(card: VariantCardInput): VariantPrompt {
 8. Varyant 4: Gizemli ve kehanet tarzında - orakelvari ve sırlarla dolu (Mistik)
 9. Varyant 5: Modern ve günlük hayata yakın - çağdaş bir dille ifade edin (Çağdaş)
 
-Alman referans metinlerinin kalitesini ve derinliğini Türkçe'ye aktarın. Kültürel olarak uygun mistik terimler kullanın.
+Okura her zaman samimi "sen" diliyle hitap edin (örn. "İçgüdülerine güven", "önünde yeni bir başlangıç var"); "siz" hitabını yalnızca bir çiftten söz ederken kullanın.
+Alman referans metinlerinin kalitesini ve derinliğini Türkçe'ye aktarın; kelimesi kelimesine çevirmeyin, doğal ve akıcı bir Türkçe yazın. Kültürel olarak uygun mistik terimler kullanın; küçük arkana takımları için Asalar, Kupalar, Kılıçlar ve Tılsımlar adlarını kullanın.
 
 SADECE aşağıdaki JSON formatında yanıt verin:
 {

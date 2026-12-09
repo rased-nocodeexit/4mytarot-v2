@@ -26,11 +26,11 @@ export const ZODIAC_PROFILE_META: Record<
   },
   it: {
     title: (s) => `Segno ${s}: caratteristiche, amore e lavoro | 4mytarot`,
-    tail: 'Caratteristiche, punti di forza, debolezze, amore, lavoro e compatibilità.',
+    tail: 'Caratteristiche, punti di forza e punti deboli, amore, lavoro e compatibilità.',
   },
   fr: {
-    title: (s) => `Signe ${s} : personnalité, amour et travail | 4mytarot`,
-    tail: 'Personnalité, forces, faiblesses, amour, travail et compatibilité.',
+    title: (s) => `Signe ${s} : caractère, amour et travail | 4mytarot`,
+    tail: 'Caractère, forces, faiblesses, amour, travail et compatibilité.',
   },
   tr: {
     title: (s) => `${s} Burcu: Özellikleri, Aşk ve Kariyer | 4mytarot`,
@@ -60,17 +60,17 @@ export const CHINESE_SIGN_META: Record<
   it: {
     title: (a) => `Segno cinese ${a} ${YEAR}: carattere, amore e anni`,
     description: (a, y) =>
-      `Segno zodiacale cinese ${a}: anni ${y}, elemento, carattere, punti di forza, debolezze e compatibilità in amore.`,
+      `Segno zodiacale cinese ${a}: anni ${y}, elemento, carattere, punti di forza e punti deboli, compatibilità in amore.`,
   },
   fr: {
-    title: (a) => `Signe chinois ${a} ${YEAR} : personnalité, amour et années`,
+    title: (a) => `Signe chinois ${a} ${YEAR} : caractère, amour et années`,
     description: (a, y) =>
-      `Signe du zodiaque chinois ${a} : années ${y}, élément, personnalité, forces, faiblesses et compatibilité amoureuse.`,
+      `Signe chinois ${a} : années de naissance ${y}, élément, caractère, forces, faiblesses et compatibilité amoureuse avec les autres signes.`,
   },
   tr: {
     title: (a) => `Çin Burcu ${a} ${YEAR}: Kişilik, Aşk ve Yıllar`,
     description: (a, y) =>
-      `Çin burcu ${a}: doğum yılları ${y}, element, kişilik, güçlü ve zayıf yönler ve aşk uyumu.`,
+      `Çin burcu ${a}: doğum yılları ${y}; elementi, kişiliği, güçlü ve zayıf yönleri ile aşk uyumu.`,
   },
 }
 
@@ -102,9 +102,9 @@ export const CHINESE_HOROSCOPE_META: Record<Language, { title: string; descripti
       "Oroscopo cinese: trova il tuo segno in base all'anno di nascita e scopri elemento, carattere e compatibilità dei 12 segni dello zodiaco cinese.",
   },
   fr: {
-    title: `Horoscope chinois ${YEAR} : calcule ton signe par année`,
+    title: `Horoscope chinois ${YEAR} : calcule ton signe chinois`,
     description:
-      "Horoscope chinois : trouve ton signe selon ton année de naissance et découvre l'élément, la personnalité et la compatibilité des 12 signes chinois.",
+      "Horoscope chinois : trouve ton signe selon ton année de naissance et découvre l'élément, la personnalité et la compatibilité des 12 signes chinois.",
   },
   tr: {
     title: `Çin Burçları ${YEAR}: Doğum Yılına Göre Burç Hesaplama`,
@@ -126,8 +126,8 @@ export const DAILY_HOROSCOPE_TITLE: Record<Language, (sign: string) => string> =
   en: (s) => `${s} Horoscope Today: Moon & Tarot Card of the Day`,
   es: (s) => `Horóscopo hoy ${s}: Luna y carta del tarot del día`,
   it: (s) => `Oroscopo oggi ${s}: Luna e carta dei tarocchi del giorno`,
-  fr: (s) => `Horoscope du jour ${s} : Lune et carte de tarot du jour`,
-  tr: (s) => `${s} Burcu Günlük Burç Yorumu: Ay ve Günün Tarot Kartı`,
+  fr: (s) => `Horoscope du jour ${s} : Lune et carte de tarot du jour`,
+  tr: (s) => `${s} Burcu Günlük Yorumu: Ay ve Günün Tarot Kartı`,
 }
 
 /** Western sign overview (hub) — "sternzeichen monate", "zodiac signs dates". */
@@ -150,12 +150,12 @@ export const ZODIAC_OVERVIEW_META: Record<Language, { title: string; description
   it: {
     title: 'Segni zodiacali: i 12 segni, date e caratteristiche',
     description:
-      'I 12 segni zodiacali con date, elemento, pianeta e caratteristiche, più amore, lavoro e compatibilità tra i segni.',
+      'I 12 segni zodiacali con date, elemento, pianeta dominante e caratteristiche, oltre ad amore, lavoro e compatibilità tra i segni.',
   },
   fr: {
-    title: 'Signes du zodiaque : les 12 signes, dates et caractère',
+    title: 'Signes astrologiques : dates et caractère des 12 signes',
     description:
-      'Les 12 signes du zodiaque avec leurs dates, élément, planète et traits de caractère, plus amour, travail et compatibilité entre signes.',
+      'Les 12 signes du zodiaque avec leurs dates, leur élément, leur planète et leur caractère, ainsi que l’amour, le travail et la compatibilité entre signes.',
   },
   tr: {
     title: 'Burçlar: 12 Burcun Tarihleri ve Özellikleri',

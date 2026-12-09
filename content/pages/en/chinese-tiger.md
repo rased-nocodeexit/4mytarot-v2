@@ -1,6 +1,6 @@
 ---
 title: Chinese Zodiac Tiger: Personality, Love and Years
-metaDescription: The Chinese zodiac Tiger explained: bold character, impatience, love matches, work and money, all Tiger years from 1926 to 2022 and how the Tiger meets the 2026 Fire Horse year.
+metaDescription: The Chinese zodiac Tiger: bold character, impatience, love matches, work and money, all Tiger years from 1926 to 2022, and the Tiger in 2026 and 2027.
 ---
 The Tiger is the Chinese zodiac's sign of courage, the one that steps forward when everyone else is still weighing the risks. Tigers are driven by a strong sense of justice and a need for freedom, and they bring energy into every room they enter.
 
@@ -31,7 +31,7 @@ Harder pairings are the Ox, the Snake, the Monkey and, interestingly, another Ti
 
 ### Work and money
 
-Tigers flourish where they can take initiative and see the effect of their actions: entrepreneurship, leadership roles, emergency services, sport, politics, activism, journalism or creative direction. Routine office work with little freedom drains them quickly. They need a cause or a goal they can believe in.
+Tigers flourish where they can take initiative and see the effect of their actions: entrepreneurship, leadership roles, emergency services, sports, politics, activism, journalism or creative direction. Routine office work with little freedom drains them quickly. They need a cause or a goal they can believe in.
 
 With money, the Tiger tends to be bold. They are willing to invest in an idea and generous with friends, but spontaneous spending and risky decisions can create gaps. A simple rule, such as waiting a few days before any large purchase, gives the Tiger's instinct a helpful check.
 
@@ -61,6 +61,6 @@ On 6 February 2027 the Fire Goat year begins, and it lasts until 25 January 2028
 
 That mood may feel slow to a Tiger. Decisions could take longer, other people may want to talk things through, and the urge to "just start" might meet more resistance than usual. Seen differently, a calmer year gives the Tiger something it rarely grants itself: time to finish what it began during the Horse year.
 
-In love, the Goat year favours tenderness over intensity. A Tiger who usually shows love through action could try showing it through attention: an unhurried evening, a question asked and then truly listened to. At work, the emphasis on cooperation may reward the Tiger who shares credit and lets others contribute at their own speed. On a personal level, notice how you handle waiting. Impatience, as this page describes, is the Tiger's classic weak spot, and a gentle year offers plenty of chances to practise.
+In love, the Goat year favors tenderness over intensity. A Tiger who usually shows love through action could try showing it through attention: an unhurried evening, a question asked and then truly listened to. At work, the emphasis on cooperation may reward the Tiger who shares credit and lets others contribute at their own speed. On a personal level, notice how you handle waiting. Impatience, as this page describes, is the Tiger's classic weak spot, and a gentle year offers plenty of chances to practice.
 
 Before starting anything new in 2027, try writing down one project from 2026 you want to bring to a proper ending, and give it your first energy of the new year.

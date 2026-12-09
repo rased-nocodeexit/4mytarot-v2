@@ -1,18 +1,18 @@
 ---
-title: Quatre de Bâtons Tarot : oui/non, personne et amour inversé
+title: Quatre de Bâtons Tarot : oui ou non, personne, inversé
 metaDescription: Le Quatre de Bâtons penche vers le oui. Découvre son sens en sentiments, comme carte du jour et inversé en amour, quand la fête de famille cache une tension.
 ---
 ## Symbolisme du Quatre de Bâtons
 
 Dans le Rider-Waite-Smith classique, publié en 1909 avec les dessins de Pamela Colman Smith, le Quatre de Bâtons s'ouvre sur quatre bâtons plantés au premier plan. Entre eux est suspendue une guirlande de fleurs et de fruits, si bien que l'ensemble ressemble à une arche dressée pour une fête. Derrière, deux personnages lèvent des bouquets au-dessus de leur tête, et plus loin se dresse un château.
 
-Le chiffre quatre est celui des fondations : quatre murs, quatre coins, une structure qui tient debout. Dans la suite du feu, souvent agitée, il offre un rare moment de stabilité où l'énergie ne s'éparpille plus mais se rassemble. La guirlande montre une récolte partagée, pas un butin gardé pour soi. Les bâtons ne sont pas brandis, ils sont enracinés. Quant au château à l'arrière-plan, il rappelle que cette joie s'appuie sur un lieu sûr. La carte décrit moins une fête isolée qu'un seuil : on marque une étape avant de repartir, entouré de ceux qui l'ont rendue possible.
+Le chiffre quatre est celui des fondations : quatre murs, quatre coins, une structure qui tient debout. Dans la couleur du feu, souvent agitée, il offre un rare moment de stabilité où l'énergie ne s'éparpille plus mais se rassemble. La guirlande montre une récolte partagée, pas un butin gardé pour soi. Les bâtons ne sont pas brandis, ils sont enracinés. Quant au château à l'arrière-plan, il rappelle que cette joie s'appuie sur un lieu sûr. La carte décrit moins une fête isolée qu'un seuil : on marque une étape avant de repartir, entouré de ceux qui l'ont rendue possible.
 
 ## Quatre de Bâtons inversé en amour
 
 À l'envers, le Quatre de Bâtons met souvent le doigt sur un foyer qui ne remplit plus son rôle de refuge. Dans un couple, cela peut prendre la forme d'un emménagement qui tourne aux disputes sur la place de chacun, de préparatifs de mariage devenus une source de stress plus que de joie, ou d'un repas de famille où l'un des deux ne se sent pas accueilli. La carte ne dit pas que l'union est menacée ; elle demande ce qui empêche la maison commune d'être un endroit où l'on respire.
 
-Côté célibataires, ce Quatre renversé traduit souvent un sentiment de décalage : les amis s'installent, se fiancent, et toi tu te demandes si tu as « raté une étape ». Parfois, c'est ton propre chez-toi qui ne te ressemble plus. Commencer par là, rendre ton espace accueillant pour toi d'abord, change souvent la façon dont tu accueilles les autres. Pour la lecture à l'endroit, vois [le Quatre de Bâtons en amour](/fr/guide/cartes/quatre-de-batons-tarot-amour/).
+Côté célibataires, ce Quatre inversé traduit souvent un sentiment de décalage : les amis s'installent, se fiancent, et toi tu te demandes si tu as « raté une étape ». Parfois, c'est ton propre chez-toi qui ne te ressemble plus. Commencer par là, rendre ton espace accueillant pour toi d'abord, change souvent la façon dont tu accueilles les autres. Pour la lecture à l'endroit, lis [le Quatre de Bâtons en amour](/fr/guide/cartes/quatre-de-batons-tarot-amour/).
 
 ## Quatre de Bâtons en sentiments
 

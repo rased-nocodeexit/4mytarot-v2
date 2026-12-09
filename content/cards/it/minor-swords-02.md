@@ -1,6 +1,6 @@
 ---
-title: Due di Spade Tarocchi: indecisione, sì o no e sentimenti
-metaDescription: Il Due di Spade risponde forse: la scelta resta sospesa. Come sentimenti, come persona e rovesciato in amore, quando è ora di togliere la benda.
+title: Due di Spade nei tarocchi: indecisione, sì o no, sentimenti
+metaDescription: Il Due di Spade risponde forse: la scelta resta sospesa. Cosa dice come sentimenti, come persona e rovesciato in amore, quando è ora di togliere la benda.
 ---
 ## Simbolismo del Due di Spade
 

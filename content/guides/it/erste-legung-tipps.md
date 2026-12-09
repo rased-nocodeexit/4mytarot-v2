@@ -25,9 +25,9 @@ Scrivi la domanda sul quaderno prima di toccare le carte. Ti costringe a essere 
 
 ## Come mescolare e tagliare il mazzo
 
-Non esiste un unico modo corretto per mescolare i tarocchi. Il metodo più semplice è quello "a mano sopra mano", come con le carte da gioco ma senza farle scorrere con forza, per non rovinarle. Se il mazzo è grande per le tue mani, stendilo a faccia in giù sul tavolo e muovi le carte in cerchio, poi raccoglile.
+Non esiste un unico modo corretto per mescolare i tarocchi. Il metodo più semplice è far passare piccoli blocchi di carte da una mano all'altra, come con le carte da gioco ma senza forzarle, per non rovinarle. Se il mazzo è grande per le tue mani, stendilo a faccia in giù sul tavolo e muovi le carte in cerchio, poi raccoglile.
 
-Mentre mescoli, ripeti mentalmente la domanda. Quando senti che basta, taglia il mazzo con la mano sinistra in tre mucchietti e riuniscili in un ordine qualsiasi. Se mescoli lasciando che alcune carte si girino, otterrai anche carte capovolte; all'inizio puoi tenerle tutte dritte e aggiungere le capovolte più avanti.
+Mentre mescoli, ripeti mentalmente la domanda. Quando senti che basta, taglia il mazzo con la mano sinistra in tre mucchietti e riuniscili in un ordine qualsiasi. Se mescoli lasciando che alcune carte si girino, otterrai anche carte rovesciate; all'inizio puoi tenerle tutte dritte e aggiungere le rovesciate più avanti.
 
 ## Quale stesa scegliere all'inizio
 
@@ -58,7 +58,7 @@ All'inizio è normale voler cercare subito il significato sul libro o nel [lessi
 - **La tua reazione**: quale dettaglio ti colpisce? Ti mette a disagio, ti consola?
 - **Il significato tradizionale**: solo ora leggi la descrizione della carta.
 - **La posizione**: come cambia la carta se la leggi come "ostacolo" o come "consiglio"?
-- **Il quadro generale**: c'è un seme che domina? Molte [Coppe](/it/carte-tarocchi/coppe/) indicano una questione emotiva, molte Spade una questione di pensieri e conflitti. Tre arcani maggiori segnalano un tema importante.
+- **Il quadro generale**: c'è un seme che domina? Molte [Coppe](/it/carte-tarocchi/coppe/) indicano una questione emotiva, molte Spade una questione di pensieri e conflitti. Tre Arcani Maggiori segnalano un tema importante.
 
 Non preoccuparti se una carta sembra non avere senso. Annotala comunque: a volte il significato diventa chiaro giorni dopo.
 

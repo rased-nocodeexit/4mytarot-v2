@@ -11,7 +11,7 @@ import { Logo } from '@/ui/Logo'
 import { passwordLinkPath, readLinkToken } from '@/server/auth/linkToken'
 import { hashToken } from '@/server/auth/session'
 
-/** v1 PartnerSetPassword texts (v1 shipped German and English only: English for "en", German otherwise). */
+/** v1 PartnerSetPassword texts (v1 shipped German and English only; v2 adds fr, it, es and tr). */
 const STRINGS = {
   de: {
     title: 'Passwort festlegen',
@@ -39,8 +39,60 @@ const STRINGS = {
     error: 'Could not save the password.',
     validating: 'Validating link…',
   },
-}
-const stringsFor = (locale: Locale) => (locale === 'en' ? STRINGS.en : STRINGS.de)
+  fr: {
+    title: 'Définir ton mot de passe',
+    subtitle: 'Définis ton mot de passe pour ouvrir ton tableau de bord partenaire.',
+    password: 'Nouveau mot de passe',
+    confirm: 'Confirmer le mot de passe',
+    submit: 'Enregistrer le mot de passe',
+    mismatch: 'Les mots de passe ne correspondent pas.',
+    tooShort: 'Le mot de passe doit contenir au moins 8 caractères.',
+    invalidLink: 'Ce lien n’est pas valide ou a expiré. Demande-en un nouveau.',
+    saved: 'Mot de passe enregistré. Bienvenue !',
+    error: 'Impossible d’enregistrer le mot de passe.',
+    validating: 'Vérification du lien…',
+  },
+  it: {
+    title: 'Imposta la tua password',
+    subtitle: 'Imposta la password per aprire la tua dashboard partner.',
+    password: 'Nuova password',
+    confirm: 'Conferma password',
+    submit: 'Salva password',
+    mismatch: 'Le password non coincidono.',
+    tooShort: 'La password deve contenere almeno 8 caratteri.',
+    invalidLink: 'Questo link non è valido o è scaduto. Richiedine uno nuovo.',
+    saved: 'Password salvata. Benvenuto!',
+    error: 'Impossibile salvare la password.',
+    validating: 'Verifica del link…',
+  },
+  es: {
+    title: 'Crea tu contraseña',
+    subtitle: 'Crea tu contraseña para abrir tu panel de socio.',
+    password: 'Nueva contraseña',
+    confirm: 'Confirmar contraseña',
+    submit: 'Guardar contraseña',
+    mismatch: 'Las contraseñas no coinciden.',
+    tooShort: 'La contraseña debe tener al menos 8 caracteres.',
+    invalidLink: 'Este enlace no es válido o ha caducado. Solicita uno nuevo.',
+    saved: 'Contraseña guardada. ¡Te damos la bienvenida!',
+    error: 'No se pudo guardar la contraseña.',
+    validating: 'Comprobando el enlace…',
+  },
+  tr: {
+    title: 'Şifreni belirle',
+    subtitle: 'Partner panelini açmak için şifreni belirle.',
+    password: 'Yeni şifre',
+    confirm: 'Şifreyi onayla',
+    submit: 'Şifreyi kaydet',
+    mismatch: 'Şifreler eşleşmiyor.',
+    tooShort: 'Şifre en az 8 karakter olmalıdır.',
+    invalidLink: 'Bu bağlantı geçersiz veya süresi dolmuş. Lütfen yeni bir bağlantı iste.',
+    saved: 'Şifre kaydedildi. Hoş geldin!',
+    error: 'Şifre kaydedilemedi.',
+    validating: 'Bağlantı kontrol ediliyor…',
+  },
+} satisfies Record<Locale, Record<string, string>>
+const stringsFor = (locale: Locale) => STRINGS[locale]
 
 type Props = PageProps<'/[lang]/partner/set-password'>
 

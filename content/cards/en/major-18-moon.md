@@ -10,9 +10,9 @@ Read together, the elements describe a passage at night. The pool stands for the
 
 ## The Moon reversed in love
 
-Reversed, The Moon in love often marks the point where something unclear starts to come into focus. For couples, that can be an uneasy feeling finally put into words. You notice that you have been reading your partner's silences as rejection, or that a jealousy carried over from an earlier relationship has been colouring this one. Sometimes a fact surfaces, such as a debt, regular contact with an ex or a plan that was never mentioned. Just as often it is a misunderstanding that dissolves once one of you asks directly.
+Reversed, The Moon in love often marks the point where something unclear starts to come into focus. For couples, that can be an uneasy feeling finally put into words. You notice that you have been reading your partner's silences as rejection, or that a jealousy carried over from an earlier relationship has been coloring this one. Sometimes a fact surfaces, such as a debt, regular contact with an ex or a plan that was never mentioned. Just as often it is a misunderstanding that dissolves once one of you asks directly.
 
-For singles, the reversed card can describe the end of a phase of mixed signals: you stop decoding late-night messages from someone who never makes concrete plans, or you realise that the image you built of a crush was mostly your own projection. Not every fog lifts at once, and the card can also show confusion thickening before it clears. The upright side is explored in [The Moon in love and relationships](/en/guide/cards/the-moon-tarot-love/).
+For singles, the reversed card can describe the end of a phase of mixed signals: you stop decoding late-night messages from someone who never makes concrete plans, or you realize that the image you built of a crush was mostly your own projection. Not every fog lifts at once, and the card can also show confusion thickening before it clears. The upright side is explored in [The Moon in love and relationships](/en/guide/cards/the-moon-tarot-love/).
 
 ## The Moon as feelings
 
@@ -26,7 +26,7 @@ Reversed, The Moon suggests the haze around their feelings is thinning. They may
 
 ## The Moon as your card of the day
 
-When The Moon is your card of the day, expect your mood to be more easily coloured than usual. A vague email, a short reply or an unanswered call can feel bigger than it is. The card invites you to notice when you are filling a gap with a story, and to check that story before you act on it. One small practice: before you react to something that unsettles you, write down three things you actually know and three you are only assuming. Tomorrow's card is waiting in the [free daily card](/en/daily-card/).
+When The Moon is your card of the day, expect your mood to be more easily colored than usual. A vague email, a short reply or an unanswered call can feel bigger than it is. The card invites you to notice when you are filling a gap with a story, and to check that story before you act on it. One small practice: before you react to something that unsettles you, write down three things you actually know and three you are only assuming. Tomorrow's card is waiting in the [free daily card](/en/daily-card/).
 
 ## The Moon as a person
 
@@ -54,8 +54,8 @@ The honest answer: not by itself. The Moon describes a situation in which you ca
 
 ### What does The Moon mean with The Star?
 
-[The Star](/en/lexicon/the-star-tarot-lexikon/) comes just before The Moon in the Major Arcana, and together they describe hope that has to pass through a stretch of doubt. The Star offers a calm sense of direction; The Moon is the uncertain night in which you have to hold on to it. In a reading, the pair often suggests that your trust in a path is being tested rather than cancelled. Keep the guiding idea, and accept that the route is unclear for a while.
+[The Star](/en/lexicon/the-star-tarot-lexikon/) comes just before The Moon in the Major Arcana, and together they describe hope that has to pass through a stretch of doubt. The Star offers a calm sense of direction; The Moon is the uncertain night in which you have to hold on to it. In a reading, the pair often suggests that your trust in a path is being tested rather than canceled. Keep the guiding idea, and accept that the route is unclear for a while.
 
 ### What does The Moon reversed mean at work?
 
-Reversed in a career reading, The Moon often shows uncertainty starting to lift: a restructuring is finally announced, a vague role gets defined, or rumours are replaced by real information. Occasionally it means confusion is growing, for example in a team where nobody owns decisions. Then the card asks you to request clarity, ideally in writing.
+Reversed in a career reading, The Moon often shows uncertainty starting to lift: a restructuring is finally announced, a vague role gets defined, or rumors are replaced by real information. Occasionally it means confusion is growing, for example in a team where nobody owns decisions. Then the card asks you to request clarity, ideally in writing.

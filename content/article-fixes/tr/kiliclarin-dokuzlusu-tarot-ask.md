@@ -41,7 +41,7 @@ Kartın alt kısmındaki yatağın oymasında bir figürün diğerine saldırdı
 
 Bu duygular sevgisizlikten değil, kaybetme korkusundan kaynaklanabilir. Bazen bu kişi suçluluk, pişmanlık ya da yetersizlik duygusuyla boğuşur. Kart, iki tarafın da aynı karanlık odada oturup birbirini görmediği bir durumu anlatıyor olabilir.
 
-Eğer bu kartı eski bir sevgili ya da henüz netleşmemiş bir ilişki için çektiysen, karşındaki kişinin geceleri sizi düşündüğünü ama bu düşüncelerin huzur değil, belirsizlik taşıdığını gösterebilir. Yine de tarot onun duygularını kesin olarak okumaz; yalnızca olası bir iç dünyayı yansıtır. En güvenilir bilgi, açık bir konuşmadan gelir.
+Eğer bu kartı eski bir sevgili ya da henüz netleşmemiş bir ilişki için çektiysen, karşındaki kişinin geceleri seni ve ilişkinizi düşündüğünü ama bu düşüncelerin huzur değil, belirsizlik taşıdığını gösterebilir. Yine de tarot onun duygularını kesin olarak okumaz; yalnızca olası bir iç dünyayı yansıtır. En güvenilir bilgi, açık bir konuşmadan gelir.
 
 ## Ters Kılıçların Dokuzlusu Aşkta
 
@@ -53,7 +53,7 @@ Bu, ilişkide uzun bir gerginlik döneminden sonra yeniden nefes alabildiğin bi
 
 Bu kart sana kendine dürüst olmanı öğütler: korkuların gerçek mi, yoksa zihinsel senaryolar mı? Şu adımlar yardımcı olabilir:
 
-- Seni en çok korkutan düşünceyi kağıda yaz ve yanına onu destekleyen ve çürüten kanıtları ekle.
+- Seni en çok korkutan düşünceyi kâğıda yaz ve yanına onu destekleyen ve çürüten kanıtları ekle.
 - Varsayımda bulunmak yerine partnerine sakin bir anda açık bir soru sor.
 - Geceleri düşüncelerin döngüye girdiğinde nefesine odaklan ve konuşmayı ertesi güne bırak.
 - Kaygıların seni bunaltıyorsa yalnız kalma; güvendiğin biriyle ya da bir uzmanla konuşmak bir güç göstergesidir.

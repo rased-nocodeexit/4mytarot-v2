@@ -1,12 +1,12 @@
 ---
-title: Sept de Coupes Tarot : peut-être, sentiments, amour inversé
+title: Sept de Coupes Tarot : sentiments, oui ou non, inversé
 metaDescription: Le Sept de Coupes répond peut-être. Ce qu'il dit en sentiments, en carte du jour et inversé en amour, quand trop d'options empêchent de choisir quelqu'un.
 ---
 ## Symbolisme du Sept de Coupes
 
 Dans le Rider-Waite-Smith classique, dessiné par Pamela Colman Smith en 1909, une silhouette sombre, vue de dos, se tient devant sept coupes qui flottent sur un banc de nuages. Chaque coupe offre une vision différente : une tête humaine, une figure voilée et lumineuse, un serpent, un château, un amas de bijoux, une couronne de laurier et un dragon. On ne voit pas le visage de la personne, seulement son geste de surprise, comme si elle découvrait d'un coup tout ce qu'elle pourrait avoir.
 
-Les nuages disent l'essentiel : rien de tout cela ne repose encore sur le sol. L'eau des Coupes, élément des émotions et de l'imagination, se disperse ici en mirages. Certaines visions séduisent, comme le trésor ou la gloire du laurier, d'autres inquiètent, comme le serpent ou le dragon, et la figure voilée reste énigmatique, parfois lue comme le vrai soi qu'on n'ose pas encore regarder en face. Le sept marque une étape de remise en question au milieu de la série. La carte ne condamne pas le rêve : elle demande lequel mérite qu'on y mette les mains.
+Les nuages disent l'essentiel : rien de tout cela ne repose encore sur le sol. L'eau des Coupes, élément des émotions et de l'imagination, se disperse ici en mirages. Certaines visions séduisent, comme le trésor ou la gloire du laurier, d'autres inquiètent, comme le serpent ou le dragon, et la figure voilée reste énigmatique, parfois lue comme le vrai soi qu'on n'ose pas encore regarder en face. Le sept marque une étape de remise en question au milieu de la série. La carte ne condamne pas le rêve : elle demande lequel mérite qu'on s'y attelle.
 
 ## Sept de Coupes inversé en amour
 
@@ -22,7 +22,7 @@ Si tu demandes « que ressent cette personne pour moi ? », le Sept de Coupes su
 
 ## Sept de Coupes : oui ou non ?
 
-**Peut-être** – le Sept de Coupes ne tranche pas, parce que la question elle-même manque souvent de contours. Quand plusieurs options semblent possibles à la fois, aucune réponse nette ne peut sortir du tirage. La carte répond donc mieux si tu reformules : au lieu de « vais-je trouver ma voie ? », demande « est-ce que je postule à ce poste précis ? ». Inversé, le peut-être se rapproche d'une décision, car le choix se clarifie, mais c'est à toi de le poser. Essaie une question resserrée avec le [tarot oui ou non en une carte](/fr/tarot-oui-non/), et approfondis la méthode avec [le Sept de Coupes face à une décision](/fr/guide/cartes/sept-de-coupes-tarot-decision/).
+**Peut-être** – le Sept de Coupes ne tranche pas, parce que la question elle-même manque souvent de contours. Quand plusieurs options semblent possibles à la fois, aucune réponse nette ne peut sortir du tirage. La carte répond donc mieux si tu reformules : au lieu de « vais-je trouver ma voie ? », demande « est-ce que je postule à ce poste précis ? ». Inversé, le peut-être se rapproche d'une décision, car le choix se clarifie, mais c'est à toi de le faire. Essaie une question resserrée avec le [tarot oui ou non en une carte](/fr/tarot-oui-non/), et approfondis la méthode avec [le Sept de Coupes face à une décision](/fr/guide/cartes/sept-de-coupes-tarot-decision/).
 
 ## Sept de Coupes comme carte du jour
 
@@ -32,7 +32,7 @@ Tirée le matin, cette carte annonce une journée riche en distractions. Les ong
 
 Cette carte décrit une imagination débordante. C'est quelqu'un qui a dix projets en tête, qui voit des possibilités là où les autres voient un mur et qui raconte avec passion la maison, le voyage ou l'entreprise qu'il imagine. Sa présence ouvre l'esprit et donne envie de rêver plus grand. Sa force tient dans la vision : il sent une idée avant qu'elle soit mûre.
 
-Le côté ombre apparaît quand rêver remplace agir. Ce profil peut repousser les choix pour garder toutes les portes ouvertes, se perdre dans des « et si » et laisser les autres porter le concret. Il lui arrive aussi de s'éprendre d'une image plutôt que d'une réalité. Si la carte te décrit, demande-toi quel rêve tu veux vraiment voir pousser, et lesquels tu peux laisser partir sans regret.
+La part d'ombre apparaît quand rêver remplace agir. Ce profil peut repousser les choix pour garder toutes les portes ouvertes, se perdre dans des « et si » et laisser les autres porter le concret. Il lui arrive aussi de s'éprendre d'une image plutôt que d'une réalité. Si la carte te décrit, demande-toi quel rêve tu veux vraiment voir pousser, et lesquels tu peux laisser partir sans regret.
 
 ## Sept de Coupes : santé et bien-être
 

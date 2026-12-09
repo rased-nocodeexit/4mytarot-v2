@@ -22,7 +22,7 @@ Reversed, it can suggest affection tangled up with obligation or keeping score: 
 
 ## Six of Pentacles: yes or no?
 
-**Yes** – the Six of Pentacles says yes, especially when your question involves help, exchange or fairness. The coins are moving and the scales are level, so the card supports asking for a raise, applying for funding, accepting a favour or offering one. It is a yes with good manners: things work out when both sides feel the deal is fair. Reversed, the answer remains yes, though the card asks you to read the terms. Who benefits, and is anything expected in return that has not been said? Questions such as "Will they help me?" or "Should I accept this offer?" suit it well. You can draw for your own question with the [yes or no tarot](/en/yes-no-tarot/).
+**Yes** – the Six of Pentacles says yes, especially when your question involves help, exchange or fairness. The coins are moving and the scales are level, so the card supports asking for a pay rise, applying for funding, accepting a favor or offering one. It is a yes with good manners: things work out when both sides feel the deal is fair. Reversed, the answer remains yes, though the card asks you to read the terms. Who benefits, and is anything expected in return that has not been said? Questions such as "Will they help me?" or "Should I accept this offer?" suit it well. You can draw for your own question with the [yes or no tarot](/en/yes-no-tarot/).
 
 ## Six of Pentacles as your card of the day
 

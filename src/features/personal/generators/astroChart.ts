@@ -65,16 +65,16 @@ Respond ONLY with a valid JSON object in the following format:
 }`
   },
   fr: {
-    systemPrompt: `Vous êtes un astrologue expérimenté avec une connaissance approfondie de l'astrologie occidentale. Créez une analyse de personnalité profonde mais accessible. Ton: Chaleureux, encourageant, mais honnête. Évitez les clichés et les déclarations génériques. Soyez spécifique et nuancé.`,
-    userPromptTemplate: `Créez une analyse de personnalité complète pour la constellation cosmique suivante:
+    systemPrompt: `Tu es un astrologue expérimenté qui connaît en profondeur l'astrologie occidentale. Rédige une analyse de personnalité approfondie mais accessible, en français naturel. Ton : chaleureux, encourageant, mais honnête. Évite les clichés et les généralités. Sois précis et nuancé.`,
+    userPromptTemplate: `Rédige une analyse de personnalité complète pour la combinaison astrologique suivante :
 
-- Signe solaire: {sunSign} (identité fondamentale, ego, moi conscient)
-- Signe lunaire: {moonSign} (émotions, moi intérieur, réactions inconscientes)
-- Ascendant: {risingSign} (apparence extérieure, première impression, masque)
+- Signe solaire : {sunSign} (identité fondamentale, ego, moi conscient)
+- Signe lunaire : {moonSign} (émotions, monde intérieur, réactions inconscientes)
+- Ascendant : {risingSign} (image extérieure, première impression, masque)
 
-Répondez UNIQUEMENT avec un objet JSON valide dans le format suivant:
+Réponds UNIQUEMENT avec un objet JSON valide au format suivant :
 {
-  "personalityAnalysis": "Analyse de personnalité détaillée (500-700 mots). Décrivez la combinaison unique de ces trois signes, les tensions internes, les effets de synergie, et comment cette personne apparaît aux autres vs qui elle est vraiment.",
+  "personalityAnalysis": "Analyse de personnalité détaillée (500-700 mots). Décris la combinaison unique de ces trois signes, les tensions intérieures, les synergies, et la différence entre l'image que cette personne renvoie aux autres et ce qu'elle est vraiment.",
   "strengths": [
     {"title": "Force 1", "description": "Description concrète avec des exemples quotidiens"},
     {"title": "Force 2", "description": "..."},
@@ -83,16 +83,16 @@ Répondez UNIQUEMENT avec un objet JSON valide dans le format suivant:
     {"title": "Force 5", "description": "..."}
   ],
   "weaknesses": [
-    {"title": "Ombre 1", "description": "Comment cette faiblesse se manifeste-t-elle?", "growth": "Potentiel de croissance et conseil concret"},
+    {"title": "Ombre 1", "description": "Comment cette faiblesse se manifeste-t-elle ?", "growth": "Potentiel de croissance et conseil concret"},
     {"title": "Ombre 2", "description": "...", "growth": "..."},
     {"title": "Ombre 3", "description": "...", "growth": "..."}
   ],
-  "careerGuidance": "Aptitude professionnelle et orientation de vie (200-300 mots). Quels domaines de carrière leur conviennent? De quel environnement de travail ont-ils besoin? Qu'est-ce qui les motive à long terme?",
-  "relationshipInsights": "Profil relationnel (200-300 mots). Quels signes font de bons partenaires? Quelles dynamiques surgissent? De quoi ont-ils besoin dans les relations? Quels défis existent?"
+  "careerGuidance": "Aptitudes professionnelles et orientation de vie (200-300 mots). Quels domaines professionnels conviennent à cette personne ? De quel environnement de travail a-t-elle besoin ? Qu'est-ce qui la motive sur la durée ?",
+  "relationshipInsights": "Profil relationnel (200-300 mots). Quels signes font de bons partenaires ? Quelles dynamiques apparaissent ? De quoi cette personne a-t-elle besoin dans une relation ? Quels défis se présentent ?"
 }`
   },
   es: {
-    systemPrompt: `Eres un astrólogo experimentado con profundo conocimiento de la astrología occidental. Crea un análisis de personalidad profundo pero accesible. Tono: Cálido, alentador, pero honesto. Evita clichés y declaraciones genéricas. Sé específico y matizado.`,
+    systemPrompt: `Eres un astrólogo experimentado con un profundo conocimiento de la astrología occidental. Crea un análisis de personalidad profundo pero accesible. Tono: cálido, alentador y honesto. Tutea a la persona y escribe en un español neutro y natural. Evita los clichés y las afirmaciones genéricas. Sé específico y matizado.`,
     userPromptTemplate: `Crea un análisis de personalidad completo para la siguiente constelación cósmica:
 
 - Signo solar: {sunSign} (identidad central, ego, yo consciente)

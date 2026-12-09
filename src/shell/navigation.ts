@@ -43,7 +43,7 @@ const ZODIAC_GLYPHS = ['♈', '♉', '♊', '♋', '♌', '♍', '♎', '♏', '
 
 const FIRST_CARD: Record<Locale, string> = {
   de: 'Erste Karte gratis',
-  en: 'Free first card',
+  en: 'First card free',
   es: 'Primera carta gratis',
   it: 'Prima carta gratis',
   fr: 'Première carte gratuite',
@@ -53,10 +53,10 @@ const FIRST_CARD: Record<Locale, string> = {
 /** Labels v1 kept inside the pages themselves (SiteMapPage, AffiliateTerms, CardMeaningsIndex). */
 const EXTRA: Record<Locale, { siteMap: string; affiliateTerms: string; cardArticles: string }> = {
   de: { siteMap: 'Seitenübersicht', affiliateTerms: 'Partner-AGB', cardArticles: 'Karten nach Lebensbereich' },
-  en: { siteMap: 'Site map', affiliateTerms: 'Affiliate terms', cardArticles: 'Cards by life area' },
-  es: { siteMap: 'Mapa del sitio', affiliateTerms: 'Condiciones de afiliados', cardArticles: 'Cartas por área de vida' },
+  en: { siteMap: 'Site Map', affiliateTerms: 'Affiliate Terms', cardArticles: 'Cards by Life Area' },
+  es: { siteMap: 'Mapa del sitio', affiliateTerms: 'Condiciones para afiliados', cardArticles: 'Cartas por ámbito de la vida' },
   it: { siteMap: 'Mappa del sito', affiliateTerms: 'Condizioni partner', cardArticles: 'Carte per ambito di vita' },
-  fr: { siteMap: 'Plan du site', affiliateTerms: 'Conditions partenaires', cardArticles: 'Cartes par domaine de vie' },
+  fr: { siteMap: 'Plan du site', affiliateTerms: 'Conditions d’affiliation', cardArticles: 'Cartes par domaine de vie' },
   tr: { siteMap: 'Site haritası', affiliateTerms: 'Ortaklık koşulları', cardArticles: 'Yaşam alanına göre kartlar' },
 }
 

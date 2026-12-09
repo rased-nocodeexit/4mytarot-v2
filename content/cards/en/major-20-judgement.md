@@ -1,22 +1,22 @@
 ---
 title: Judgement Tarot: As a Person, Feelings & Reversed in Love
-metaDescription: Judgement answers yes in a yes or no reading. Learn what it means as feelings and as a person, and why reversed in love it points to an old, unsettled argument.
+metaDescription: Judgement answers yes in a yes or no reading. Learn what it means as feelings and as a person, and why reversed in love it points to an old, unresolved argument.
 ---
 ## Judgement symbolism: what the card shows
 
-Pamela Colman Smith's 1909 drawing for card XX of the classic Rider-Waite-Smith deck shows a great angel leaning out of the clouds and blowing a long trumpet. From the trumpet hangs a white banner marked with a red cross. Below, open coffins float on grey water, and in them people are rising with their arms lifted towards the sound: a man, a woman and a child in front, more figures further back. Snow-covered mountains close off the horizon.
+Pamela Colman Smith's 1909 drawing for card XX of the classic Rider-Waite-Smith deck shows a great angel leaning out of the clouds and blowing a long trumpet. From the trumpet hangs a white banner marked with a red cross. Below, open coffins float on gray water, and in them people are rising with their arms lifted towards the sound: a man, a woman and a child in front, more figures further back. Snow-covered mountains close off the horizon.
 
 The angel is traditionally identified as Gabriel, yet the card is less about the messenger than about the response. The trumpet is a call that cannot be ignored, and each person has to rise for themselves. The coffins stand for whatever has kept a part of you shut away, such as an old role, a sense of guilt or a dream you shelved years ago. The group of man, woman and child shows that an awakening rarely stays private and touches the people closest to you. And the open, lifted arms make clear that this is not a sentence to be feared but a call that people answer willingly.
 
 ## Judgement reversed in love
 
-Reversed, Judgement in love often points to something that was never properly closed. For couples, that can be an old argument that keeps resurfacing in new clothes, a betrayal that was "forgiven" but still gets cited in every fight. The card asks whether you are judging each other by who you were years ago rather than who you are now. Sometimes the reversal also shows a call for change that both of you hear but neither answers, like the conversation about moving, children or a different way of living together that keeps being postponed.
+Reversed, Judgement in love often points to something that was never properly closed. For couples, that can be an old argument that keeps resurfacing in a new guise, a betrayal that was "forgiven" but still gets cited in every fight. The card asks whether you are judging each other by who you were years ago rather than who you are now. Sometimes the reversal also shows a call for change that both of you hear but neither answers, like the conversation about moving, children or a different way of living together that keeps being postponed.
 
 For singles, reversed Judgement can describe being hard on yourself after a breakup, or measuring every new person against an ex. It may also reflect an urge to go back to someone without asking what would really be different this time. The upright meaning, with its theme of renewal and second chances, is covered in [Judgement in love and relationships](/en/guide/cards/judgement-tarot-love/).
 
 ## Judgement as feelings
 
-When Judgement answers "what do they feel for me?", the feelings tend to be serious and reflective. The person may be reassessing what you mean to them, perhaps realising that the connection matters more than they admitted, or that they want to make up for something. If you share a past, the card often shows them thinking about it a great deal, with a wish to begin again on more honest terms. These are not light, flirtatious feelings; they are the kind that lead to a decision.
+When Judgement answers "what do they feel for me?", the feelings tend to be serious and reflective. The person may be reassessing what you mean to them, perhaps realizing that the connection matters more than they admitted, or that they want to make up for something. If you share a past, the card often shows them thinking about it a great deal, with a wish to begin again on more honest terms. These are not light, flirtatious feelings; they are the kind that lead to a decision.
 
 Reversed, Judgement can suggest feelings held back by guilt or self-doubt. They may care for you but believe they do not deserve another chance, or they are still caught in an old resentment. Read this as a tendency, not as knowledge of their mind; only talking with them will tell you.
 
@@ -34,7 +34,7 @@ As a person, Judgement describes someone who has been through a real turning poi
 
 ## Judgement for health and wellbeing
 
-In questions of wellbeing, Judgement often points to a moment of reassessment. A habit you have long known is not good for you may come back into your awareness, or a period of exhaustion may push you to rethink how you live. The card favours honest stocktaking over drastic resolutions: what gives you energy, what drains it, and which single change you are actually ready to make. This is an invitation to reflect, not medical advice; for any health concern, please speak with a doctor.
+In questions of wellbeing, Judgement often points to a moment of reassessment. A habit you have long known is not good for you may come back into your awareness, or a period of exhaustion may push you to rethink how you live. The card favors honest stocktaking over drastic resolutions: what gives you energy, what drains it, and which single change you are actually ready to make. This is an invitation to reflect, not medical advice; for any health concern, please speak with a doctor.
 
 ## Judgement as your year card
 
@@ -54,7 +54,7 @@ The question comes up often, because the card speaks of reassessment and second 
 
 ### Is Judgement about a court case or legal decision?
 
-The name makes many people wonder, but not in a literal sense. Judgement is about an inner evaluation: you looking at your own life and deciding what to carry forward. It does not forecast verdicts or official rulings. If fairness, contracts or a formal decision are your real topic, the card that speaks to them more directly is [Justice](/en/lexicon/justice-tarot-lexikon/), which deals with balance, responsibility and consequences.
+Not in a literal sense, although the name makes many people wonder. Judgement is about an inner evaluation: you looking at your own life and deciding what to carry forward. It does not forecast verdicts or official rulings. If fairness, contracts or a formal decision are your real topic, the card that speaks to them more directly is [Justice](/en/lexicon/justice-tarot-lexikon/), which deals with balance, responsibility and consequences.
 
 ### Is Judgement a sign to change careers?
 

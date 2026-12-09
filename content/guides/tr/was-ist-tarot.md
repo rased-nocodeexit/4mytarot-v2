@@ -48,7 +48,7 @@ Her seride Ası'ndan Onlusu'na kadar on sayı kartı ve dört [saray kartı](/tr
 
 Tarotun bir mekanizması varsa, o da kartlarda değil, senin bakışında işler. Kartlar rastgele çekilir. Bir resim karşına çıktığında zihnin onu hemen kendi durumuyla ilişkilendirmeye başlar: "Kılıçların Üçü... evet, geçen hafta söylenen o sözden hâlâ kırgınım." Böylece belki kendine itiraf etmediğin bir düşünce görünür hale gelir.
 
-Bu yüzden tarotta soru çok önemlidir. "Ne olacak?" yerine "Bu durumda neye dikkat etmeliyim?" gibi açık bir soru, kartların sana gerçekten düşünecek bir şey vermesini sağlar. Tarotun neden bir kehanet aracı olmadığını [Tarot Neden Bir Tahmin DEĞİLDİR](/tr/rehber/tarot-keine-vorhersage/) yazısında ayrıntılı olarak ele alıyoruz.
+Bu yüzden tarotta soru çok önemlidir. "Ne olacak?" yerine "Bu durumda neye dikkat etmeliyim?" gibi açık bir soru, kartların sana gerçekten düşünecek bir şey vermesini sağlar. Tarotun neden bir kehanet aracı olmadığını [Tarot neden kehanet değildir?](/tr/rehber/tarot-keine-vorhersage/) yazısında ayrıntılı olarak ele alıyoruz.
 
 ## Popüler desteler: Rider-Waite ve Marsilya
 
@@ -63,7 +63,7 @@ Tarot şunlar için iyi bir araçtır:
 - bir karar öncesinde kendi önceliklerini netleştirmek
 - günlük kısa bir düşünme alışkanlığı kazanmak
 
-Tarot ise geleceği önceden söylemez, başka insanların ne düşündüğünü bilmez ve tıbbi, psikolojik, hukuki ya da mali danışmanlığın yerini tutmaz. Pratik bir başlangıç için [Günün Kartı](/tr/gunun-karti/) ile her sabah tek bir kart çekebilir, desteyi adım adım tanımak için [Yeni Başlayanlar için Tarot](/tr/rehber/tarot-fuer-anfaenger/) rehberine geçebilirsin. Tek tek kartların anlamları [Tarot Sözlüğü](/tr/sozluk/)'nde yer alıyor.
+Tarot ise geleceği önceden söylemez, başka insanların ne düşündüğünü bilmez ve tıbbi, psikolojik, hukuki ya da mali danışmanlığın yerini tutmaz. Pratik bir başlangıç için [Günün Kartı](/tr/gunun-karti/) ile her sabah tek bir kart çekebilir, desteyi adım adım tanımak için [Yeni Başlayanlar için Tarot](/tr/rehber/tarot-fuer-anfaenger/) rehberine geçebilirsin. Tek tek kartların anlamlarını [Tarot Sözlüğü'nde](/tr/sozluk/) bulabilirsin.
 
 ## Sık sorulan sorular
 
@@ -79,6 +79,6 @@ Tarot kartları 15. yüzyılda kuzey İtalya'da bir kart oyunu olarak ortaya ç�
 
 Tarotun geleceği gösterdiğine dair bilimsel bir kanıt yoktur ve 4mytarot.com da böyle bir iddiada bulunmaz. Gerçek olan, kart resimlerinin düşüncelerini düzenlemene ve bir duruma yeni bir açıdan bakmana yardım edebilmesidir. Tarotu bir kehanet değil, bir düşünme aracı olarak görmek en dürüst yaklaşımdır.
 
-### Büyük ve küçük arkana arasındaki fark nedir?
+### Büyük Arkana ile Küçük Arkana arasındaki fark nedir?
 
 Büyük Arkana'nın 22 kartı hayatın büyük temalarını ve dönüm noktalarını anlatır; Küçük Arkana'nın 56 kartı ise gündelik durumları, duyguları ve somut adımları. Bir okumada çok sayıda Büyük Arkana kartı çıkması, konunun senin için derin bir anlam taşıdığı şeklinde yorumlanabilir.

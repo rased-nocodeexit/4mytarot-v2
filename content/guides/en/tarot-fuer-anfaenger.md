@@ -1,8 +1,8 @@
 ---
 title: Tarot for Beginners: How to Learn Tarot Step by Step
-metaDescription: Tarot for beginners: choose the best first deck, learn the 78 card meanings without rote memorising, and practise with simple beginner spreads.
+metaDescription: Tarot for beginners: choose the best first deck, learn the 78 card meanings without rote memorizing, and practice with simple beginner spreads.
 ---
-Tarot for beginners comes down to three steps: get to know the structure of the 78 cards, practise with one card a day, and move on to small spreads once the cards start to feel familiar. You do not need a special talent, an expensive deck or months of memorising. This guide gives you a learning path you can start today, with exercises, simple spreads and the mistakes most beginners make.
+Tarot for beginners comes down to three steps: get to know the structure of the 78 cards, practice with one card a day, and move on to small spreads once the cards start to feel familiar. You do not need a special talent, an expensive deck or months of memorizing. This guide gives you a learning path you can start today, with exercises, simple spreads and the mistakes most beginners make.
 
 ## Can Anyone Learn Tarot?
 
@@ -22,7 +22,7 @@ When choosing a deck, check three things:
 - Are the card titles printed on the cards?
 - Do you actually like looking at the images? You will spend a lot of time with them.
 
-## Learning the 78 Cards Without Memorising
+## Learning the 78 Cards Without Memorizing
 
 Seventy-eight meanings sound like a lot. The trick is to learn the system, not the list.
 
@@ -44,11 +44,11 @@ Aces are beginnings, twos are choices or partnerships, fives are conflict or los
 
 With this grid, you only have to look up the details, not the whole meaning.
 
-## First Exercise: a Daily Card
+## First Exercise: One Card a Day
 
 The single most effective habit for beginners: draw one card every morning. Look at it, note your first impression, then read its meaning. In the evening, ask yourself where the card's theme showed up during the day.
 
-You can use your own deck or the free [daily card](/en/daily-card/) on this site, which needs no sign-up. After a few weeks you will have met dozens of cards in the context of real days, which sticks far better than reading a list.
+You can use your own deck or the free [card of the day](/en/daily-card/) on this site, which needs no sign-up. After a few weeks you will have met dozens of cards in the context of real days, which sticks far better than reading a list.
 
 ## Easy Tarot Spreads for Beginners
 
@@ -85,7 +85,7 @@ When choosing books or apps, prefer those that explain the symbolism and the str
 
 ## How Long Does It Take to Learn Tarot?
 
-It depends on how often you practise. With a daily card and a short weekly spread, most people feel comfortable with the basics after a few weeks and can do simple three-card readings without constantly looking things up after a few months. Reading fluently, with combinations and reversed cards, is an ongoing process. Even experienced readers keep discovering new details in familiar cards.
+It depends on how often you practice. With a daily card and a short weekly spread, most people feel comfortable with the basics after a few weeks and can do simple three-card readings without constantly looking things up after a few months. Reading fluently, with combinations and reversed cards, is an ongoing process. Even experienced readers keep discovering new details in familiar cards.
 
 To deepen your reading style, the guide on [intuitive vs. reflective readings](/en/guide/intuitiv-vs-reflektiv/) shows two complementary ways of interpreting the cards.
 
@@ -107,9 +107,9 @@ A deck in the Rider-Waite-Smith tradition is usually the easiest start, because 
 
 Yes. The booklet in your deck, a free card lexicon, a daily card and a simple notebook are enough to learn the basics. Paid courses can help, but they are not necessary.
 
-### Do I need to memorise all 78 cards?
+### Do I need to memorize all 78 cards?
 
-No. If you understand the structure, meaning the Major Arcana, the four suits, the numbers and the court cards, you can work out most meanings yourself and only look up details. Memorising comes naturally with practice.
+No. If you understand the structure, meaning the Major Arcana, the four suits, the numbers and the court cards, you can work out most meanings yourself and only look up details. Memorizing comes naturally with practice.
 
 ### How long does it take to learn tarot?
 

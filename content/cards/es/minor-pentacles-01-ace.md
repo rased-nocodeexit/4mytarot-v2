@@ -10,7 +10,7 @@ Los Oros pertenecen a la tierra, el elemento de lo tangible: el dinero, el cuerp
 
 ## As de Oros invertido en el amor
 
-Invertido, el As de Oros en el amor suele hablar de un proyecto común que no termina de tocar tierra. En pareja puede notarse en planes que se aplazan una y otra vez, como buscar piso juntos, ahorrar para un viaje o hablar con claridad de cómo se reparten los gastos. A veces el dinero se convierte en tema tabú, y otras veces ocupa demasiado sitio: cada salida se mide en dinero y la ternura se queda sin presupuesto. La carta no anuncia una ruptura; señala que el vínculo necesita gestos concretos, no solo buenas intenciones.
+Invertido, el As de Oros en el amor suele hablar de un proyecto común que no termina de tocar tierra. En pareja puede notarse en planes que se aplazan una y otra vez, como buscar casa juntos, ahorrar para un viaje o hablar con claridad de cómo se reparten los gastos. A veces el dinero se convierte en tema tabú, y otras veces ocupa demasiado sitio: cada salida se mide en dinero y la ternura se queda sin presupuesto. La carta no anuncia una ruptura; señala que el vínculo necesita gestos concretos, no solo buenas intenciones.
 
 Sin pareja, la carta invertida puede reflejar que dejas pasar oportunidades porque esperas garantías antes de empezar, o que te atrae alguien que promete mucho y concreta poco. Un buen paso es fijarte en lo que la otra persona hace, no en lo que dice que hará. Si quieres ver cómo actúa al derecho en las relaciones, lee [el As de Oros en el amor y un futuro sólido](/es/guia/cartas/as-de-oros-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertido, puede señalar buenas intenciones que no se traducen en hechos, inseg
 
 ## As de Oros: ¿sí o no?
 
-**Sí** – el As de Oros da un sí sólido y terrenal. La carta muestra una oportunidad real que se pone literalmente en tus manos, y por eso responde especialmente bien a preguntas prácticas: «¿Acepto este trabajo?», «¿Empiezo este proyecto propio?», «¿Es buen momento para mudarme?». Su sí, eso sí, viene con tarea: la moneda hay que sembrarla. Invertido, la respuesta sigue siendo sí, pero pide revisar las cifras, preparar el terreno y no precipitarse por miedo a perder la ocasión. Puedes plantear tu propia pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
+**Sí** – el As de Oros da un sí sólido y terrenal. La carta muestra una oportunidad real que se pone literalmente en tus manos, y por eso responde especialmente bien a preguntas prácticas: «¿Acepto este trabajo?», «¿Empiezo este proyecto propio?», «¿Es buen momento para mudarme?». Su sí, eso sí, viene con tarea: la moneda hay que sembrarla. Invertido, la respuesta sigue siendo sí, pero pide revisar las cifras, preparar el terreno y no precipitarse por miedo a perder la ocasión. Puedes plantear tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## As de Oros como carta del día
 
@@ -30,7 +30,7 @@ Como carta del día, el As de Oros te pide atención a las oportunidades pequeñ
 
 ## As de Oros como persona
 
-Como persona, el As de Oros describe a alguien práctico, constante y con un talento especial para convertir ideas en algo que se puede tocar. Es quien abre un pequeño negocio desde cero, cuida un huerto o transforma un piso viejo en un hogar. Le gustan las cosas bien hechas y disfruta de los placeres sencillos: buena comida, materiales de calidad, tiempo en la naturaleza. Suele inspirar confianza porque cumple lo que promete.
+Como persona, el As de Oros describe a alguien práctico, constante y con un talento especial para convertir ideas en algo que se puede tocar. Es quien abre un pequeño negocio desde cero, cuida un huerto o convierte una vivienda vieja en un hogar. Le gustan las cosas bien hechas y disfruta de los placeres sencillos: buena comida, materiales de calidad, tiempo en la naturaleza. Suele inspirar confianza porque cumple lo que promete.
 
 Su sombra aparece cuando la necesidad de seguridad se impone. Puede costarle arriesgar, medir el valor de todo en dinero, aplazar un comienzo hasta que las condiciones sean perfectas o aferrarse a lo que tiene por miedo a perderlo. Si te reconoces en esta carta, la pregunta es qué semilla llevas tiempo guardando en el bolsillo.
 

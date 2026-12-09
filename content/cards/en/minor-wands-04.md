@@ -10,7 +10,7 @@ The four staves form a square, and four is the number of structure: walls, corne
 
 ## Four of Wands reversed in love
 
-When the Four of Wands appears reversed in a love reading, the question is often about home in a quite practical sense. A couple may be living together without the place ever feeling like theirs, or one partner may still feel like a guest in the other's flat, family or circle of friends. It can also show a milestone that did not get its moment: an anniversary forgotten, an engagement that one family met with silence, a move that happened in a rush between work deadlines.
+When the Four of Wands appears reversed in a love reading, the question is often about home in quite a practical sense. A couple may be living together without the place ever feeling like theirs, or one partner may still feel like a guest in the other's flat, family or circle of friends. It can also show a milestone that did not get its moment: an anniversary forgotten, an engagement that one family met with silence, a move that happened in a rush between work deadlines.
 
 For singles, the reversed card can reflect a sense of not belonging anywhere for now, after a breakup, a move or a change of friend group. Instead of searching for a partner to fill that gap, it may help to build a small place of belonging first: a regular evening, a club, a kitchen you enjoy cooking in. None of this is a final verdict; it points to what needs attention. For the upright story, see [the Four of Wands in love and commitment](/en/guide/cards/four-of-wands-tarot-love/).
 
@@ -40,7 +40,7 @@ For wellbeing, the Four of Wands points to the restoring power of a secure base.
 
 "I am allowed to stop and enjoy what I have built."
 
-"I create a home where I and the people I love can rest and be ourselves."
+"I create a home where the people I love and I can rest and be ourselves."
 
 ## Four of Wands: frequently asked questions
 
@@ -50,8 +50,8 @@ This is one of the most common questions about the card, because its garland and
 
 ### What does the Four of Wands mean for a decision about moving?
 
-The card favours choices that give you roots: a place where you can see yourself staying, near people who matter to you. It asks less "which option looks best on paper?" and more "where would I feel at home?" Reversed, it suggests checking whether you are leaving a place or running from it. More on this in [the Four of Wands for decisions](/en/guide/cards/four-of-wands-tarot-decision/).
+The card favors choices that give you roots: a place where you can see yourself staying, near people who matter to you. It asks less "which option looks best on paper?" and more "where would I feel at home?" Reversed, it suggests checking whether you are leaving a place or running from it. More on this in [the Four of Wands for decisions](/en/guide/cards/four-of-wands-tarot-decision/).
 
 ### What does the Four of Wands mean with the Ten of Cups?
 
-Together, the two cards describe happiness that is shared and rooted. The Four of Wands provides the celebration and the stable ground; the [Ten of Cups](/en/lexicon/ten-of-cups-tarot-lexikon/) adds emotional fulfilment within a family or close circle. In a reading, the pair often points to a time when home life and relationships feel unusually aligned, and it invites you to notice and appreciate it while it lasts.
+Together, the two cards describe happiness that is shared and rooted. The Four of Wands provides the celebration and the stable ground; the [Ten of Cups](/en/lexicon/ten-of-cups-tarot-lexikon/) adds emotional fulfillment within a family or close circle. In a reading, the pair often points to a time when home life and relationships feel unusually aligned, and it invites you to notice and appreciate it while it lasts.

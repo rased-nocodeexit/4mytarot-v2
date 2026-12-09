@@ -2,7 +2,7 @@
 title: Le tarot peut-il prédire l'avenir ? Réponse honnête
 metaDescription: Le tarot peut-il prédire l'avenir ? Ce que dit la recherche, pourquoi un tirage semble souvent juste et ce que le tarot peut réellement t'apporter.
 ---
-Le tarot peut-il prédire l'avenir ? La réponse honnête est non : aucune preuve solide ne montre que des cartes tirées au hasard annoncent des événements à venir. Pourtant, beaucoup de gens ont l'impression qu'un tirage « tombait juste », et cette impression n'est pas imaginaire : elle s'explique très bien par la façon dont notre esprit fonctionne. Ce guide regarde de près ces mécanismes, puis montre ce que le tarot peut faire à la place, et comment poser autrement les questions sur l'avenir.
+Le tarot peut-il prédire l'avenir ? La réponse honnête est non : aucune preuve solide ne montre que des cartes tirées au hasard annoncent des événements à venir. Pourtant, beaucoup de gens ont l'impression qu'un tirage « tombait juste », et cette impression n'est pas imaginaire : elle s'explique très bien par la façon dont notre esprit fonctionne. Ce guide examine ces mécanismes de près, puis montre ce que le tarot peut faire à la place, et comment poser autrement les questions sur l'avenir.
 
 ## La réponse courte
 
@@ -54,11 +54,11 @@ Les questions sur l'avenir sont naturelles ; il suffit de les déplacer vers ce 
 - « Est-ce que ça va marcher ? » devient « Qu'est-ce qui pourrait m'aider à réussir, et qu'est-ce qui pourrait me freiner ? »
 - « Quand vais-je rencontrer quelqu'un ? » devient « Qu'est-ce qui m'empêche aujourd'hui de m'ouvrir à une rencontre ? »
 
-Ces questions donnent prise. Tu peux les poser lors d'un [tirage de tarot en ligne](/fr/tirage-tarot-en-ligne/) et lire chaque carte comme une piste de réflexion. Même le [tarot oui ou non](/fr/tarot-oui-non/), qui donne une tendance oui, non ou peut-être, se lit mieux comme un indice de ce que tu ressens que comme un verdict sur le futur.
+Ces questions te donnent prise. Tu peux les poser lors d'un [tirage de tarot en ligne](/fr/tirage-tarot-en-ligne/) et lire chaque carte comme une piste de réflexion. Même le [tarot oui ou non](/fr/tarot-oui-non/), qui donne une tendance oui, non ou peut-être, se lit mieux comme un indice de ce que tu ressens que comme un verdict sur le futur.
 
 ## Repérer une voyance peu sérieuse
 
-Une personne honnête qui tire les cartes reconnaît leurs limites. Méfie-toi de quiconque :
+Une personne honnête qui tire les cartes en reconnaît les limites. Méfie-toi de quiconque :
 
 - annonce des dates précises, des maladies, des décès ou des héritages ;
 - affirme avec certitude ce que pense ou fera une autre personne ;
@@ -79,7 +79,7 @@ Parce que des images riches et des textes ouverts laissent beaucoup de place à 
 
 ### Le tarot peut-il se tromper ?
 
-Comme il ne prédit pas, il ne peut ni se tromper ni avoir raison au sens strict. Ce qui peut être faux, c'est l'interprétation qu'on en fait, surtout si elle est présentée comme une certitude. Garde toujours la carte comme une question, pas comme une réponse.
+Comme il ne prédit pas, il ne peut ni se tromper ni avoir raison au sens strict. Ce qui peut être faux, c'est l'interprétation qu'on en fait, surtout si elle est présentée comme une certitude. Prends toujours la carte comme une question, pas comme une réponse.
 
 ### Comment interroger le tarot sur l'avenir ?
 

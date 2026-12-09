@@ -1,15 +1,15 @@
 ---
-title: Dieci di Coppe tarot nel lavoro: armonia, carriera e famiglia
-metaDescription: Dieci di Coppe nei tarocchi per lavoro e carriera: significato dritto e al rovescio, colleghi, ricerca di impiego, finanze ed equilibrio con la famiglia.
+title: Dieci di Coppe nei tarocchi: lavoro, carriera e famiglia
+metaDescription: Dieci di Coppe nei tarocchi per lavoro e carriera: significato dritto e rovesciato, colleghi, ricerca di impiego, finanze ed equilibrio con la famiglia.
 reflectionQuestions: ["Che cosa rende il tuo lavoro qualcosa che arricchisce anche la tua vita a casa?", "In quale momento della settimana senti che carriera e vita privata sono in equilibrio?", "Quali relazioni sul lavoro ti fanno sentire parte di una squadra, e quali ti pesano?", "Se il successo professionale includesse la tua serenità, che cosa cambieresti già da domani?"]
 notMeanings: ["Non significa che devi scegliere tra carriera e famiglia.", "Non significa che riceverai una promozione o un aumento garantito.", "Non significa che il lavoro ideale sia privo di sforzi o di momenti difficili."]
 lifeSituations: ["Ti viene proposto un impiego con orari che ti permettono finalmente di cenare con chi ami.", "Il tuo team affronta un progetto importante con fiducia reciproca e senza rivalità.", "Valuti se lavorare da casa o ridurre le ore per dare più spazio alla famiglia.", "Avvii un'attività con un familiare o con amici e vuoi costruirla su basi solide."]
 ---
-Il Dieci di Coppe nei tarocchi, quando esce in una lettura sul lavoro e sulla carriera, porta un messaggio che va oltre la busta paga: il vero successo è quello che si accorda con la tua felicità a casa. Questa carta, simbolo di armonia familiare e pienezza emotiva, ti mostra un'idea di realizzazione professionale in cui non devi sacrificare le relazioni sull'altare dei risultati. Se cerchi il significato del Dieci di Coppe nel lavoro, qui trovi come leggerlo dritto e al rovescio, dalla ricerca di impiego ai rapporti con i colleghi.
+Il Dieci di Coppe nei tarocchi, quando esce in una lettura sul lavoro e sulla carriera, porta un messaggio che va oltre la busta paga: il vero successo è quello che si accorda con la tua felicità a casa. Questa carta, simbolo di armonia familiare e pienezza emotiva, ti mostra un'idea di realizzazione professionale in cui non devi sacrificare le relazioni sull'altare dei risultati. Se cerchi il significato del Dieci di Coppe nel lavoro, qui trovi come leggerlo dritto e rovesciato, dalla ricerca di impiego ai rapporti con i colleghi.
 
 ## Il Dieci di Coppe nel lavoro: il significato dritto
 
-Dritto, il Dieci di Coppe descrive una fase in cui il lavoro contribuisce alla tua felicità invece di sottrarle energia. Può indicare un ambiente sereno, un ruolo che rispecchia i tuoi valori o semplicemente la sensazione, alla fine della giornata, di tornare a casa contenta o contento e non svuotato.
+Dritto, il Dieci di Coppe descrive una fase in cui il lavoro contribuisce alla tua felicità invece di sottrarle energia. Può indicare un ambiente sereno, un ruolo che rispecchia i tuoi valori o semplicemente la sensazione, alla fine della giornata, di tornare a casa con il cuore pieno invece che con le energie a terra.
 
 La carta sposta l'attenzione dal "quanto" al "come". Non ti chiede di correre di più, ma di chiederti se il tuo modo di lavorare lascia spazio alle persone che ami. Quando lavoro e vita privata sono in equilibrio, dice il Dieci di Coppe, entrambi fioriscono.
 
@@ -50,11 +50,11 @@ Sul piano economico il Dieci di Coppe non parla di ricchezze improvvise, ma di s
 
 Può essere un buon momento per fare scelte finanziarie orientate alla famiglia e alla stabilità: pianificare spese per la casa, mettere da parte qualcosa per progetti comuni, rivedere il bilancio insieme a chi condivide la tua vita. Come ogni carta dei tarocchi, non è un consiglio d'investimento: è uno specchio delle tue priorità.
 
-## Il Dieci di Coppe al rovescio nel lavoro
+## Il Dieci di Coppe rovesciato nel lavoro
 
-Il Dieci di Coppe al rovescio segnala che l'arcobaleno si è un po' sbiadito. Sul lavoro può indicare un clima di squadra solo apparente, dove dietro la facciata della "grande famiglia aziendale" crescono tensioni non dette. Oppure può mostrare un impiego che chiede così tanto da far soffrire la vita privata.
+Il Dieci di Coppe rovesciato segnala che l'arcobaleno si è un po' sbiadito. Sul lavoro può indicare un clima di squadra solo apparente, dove dietro la facciata della "grande famiglia aziendale" crescono tensioni non dette. Oppure può mostrare un impiego che chiede così tanto da far soffrire la vita privata.
 
-Un'altra lettura del Dieci di Coppe rovescio riguarda le aspettative. Forse cerchi un lavoro perfetto, senza conflitti né difficoltà, e ogni delusione ti sembra un fallimento. La carta ti ricorda che il lavoro perfetto non esiste, ma esistono ambienti in cui le persone si impegnano a crescere insieme.
+Un'altra lettura del Dieci di Coppe rovesciato riguarda le aspettative. Forse cerchi un lavoro perfetto, senza conflitti né difficoltà, e ogni delusione ti sembra un fallimento. La carta ti ricorda che il lavoro perfetto non esiste, ma esistono ambienti in cui le persone si impegnano a crescere insieme.
 
 Se il tuo equilibrio si è incrinato, piccoli gesti quotidiani possono ricostruirlo: un orario di stacco rispettato, una conversazione sincera con un collega, una richiesta di flessibilità presentata con chiarezza.
 

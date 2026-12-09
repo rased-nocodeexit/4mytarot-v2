@@ -10,7 +10,7 @@ The equality of the pose is the first message: neither figure kneels, neither le
 
 ## Two of Cups reversed in love
 
-Reversed, the Two of Cups often points to a pair that has slipped out of step. One person texts more, plans more and apologises more; the other has gone quiet or permanently busy. That does not have to mean the end. Many couples know a phase where they live side by side and talk mostly about logistics, who picks up the shopping and whose parents to visit at the weekend. The card asks where the exchange stopped being mutual, and suggests that one calm conversation about it is worth more than a week of guessing.
+Reversed, the Two of Cups often points to a pair that has slipped out of step. One person texts more, plans more and apologizes more; the other has gone quiet or permanently busy. That does not have to mean the end. Many couples go through a phase where they live side by side and talk mostly about logistics: who picks up the shopping and whose parents to visit at the weekend. The card asks where the exchange stopped being mutual, and suggests that one calm conversation about it is worth more than a week of guessing.
 
 For singles, the reversed Two can describe attraction that runs only one way, or a match that looked perfect on paper and fell flat over coffee. It may also point inward: if you expect a partner to complete you, every date has to carry too much weight. A clearer sense of what you already give yourself tends to change who you meet. The upright side of this card is explored in [the Two of Cups love meaning](/en/guide/cards/two-of-cups-tarot-love/).
 
@@ -26,13 +26,13 @@ Reversed, the feelings may be real but out of balance: warm one day, cooler the 
 
 ## Two of Cups as your card of the day
 
-As your card of the day, the Two of Cups shifts the focus to one-to-one moments. Rather than group chats and long meetings, today favours a single real conversation: with your partner, a friend, or the colleague you usually only email. Watch for chances to meet someone halfway, whether that means agreeing on where to eat or settling a small disagreement before it grows. One practical step: ask someone a question you are genuinely curious about, then listen to the whole answer before you reply. If you want to see what tomorrow brings, the [daily card](/en/daily-card/) is ready when you are.
+As your card of the day, the Two of Cups shifts the focus to one-to-one moments. Rather than group chats and long meetings, today favors a single real conversation: with your partner, a friend, or the colleague you usually only email. Watch for chances to meet someone halfway, whether that means agreeing on where to eat or settling a small disagreement before it grows. One practical step: ask someone a question you are genuinely curious about, then listen to the whole answer before you reply. If you want to see what tomorrow brings, the [daily card](/en/daily-card/) is ready when you are.
 
 ## Two of Cups as a person
 
 As a person, the Two of Cups describes a natural partner. This is someone who thinks in terms of "we": they consult before deciding, share the credit and notice when the balance in a relationship tips. They are tactful, good at reconciling people who have fallen out, and often the kind of loyal friend who stays in touch for decades. Their charm lies in making the other person feel truly seen.
 
-The shadow appears when harmony becomes the goal at any price. They may mirror others so closely that their own opinions blur, avoid a conflict that really needs to happen, or feel lost when they spend long stretches on their own. If this card describes you, the question is whether you can stay in contact with yourself while staying close to someone else, the same balance the two figures on the card manage to hold.
+The shadow appears when harmony becomes the goal at any price. They may mirror others so closely that their own opinions blur, avoid a conflict that really needs to happen, or feel lost when they spend long stretches on their own. If this card describes you, the question is whether you can stay in touch with yourself while staying close to someone else, the same balance the two figures on the card manage to hold.
 
 ## Two of Cups for health and wellbeing
 
@@ -48,11 +48,11 @@ For wellbeing, the Two of Cups looks at balance and support. Your energy may imp
 
 ### Is the Two of Cups a soulmate card?
 
-Many people search for this, and the card is often labelled the soulmate card. It is better read as the start of a mutual, equal connection than as proof of a destined partner. What makes the bond special in the image is the choice both people make to meet each other, not fate deciding for them. If you are in such a connection, the card encourages you to keep that choice alive through attention, fairness and honest talk.
+Many people search for this, and the card is often labeled the soulmate card. It is better read as the start of a mutual, equal connection than as proof of a destined partner. What makes the bond special in the image is the choice both people make to meet each other, not fate deciding for them. If you are in such a connection, the card encourages you to keep that choice alive through attention, fairness and honest talk.
 
 ### What does the Two of Cups mean in a work reading?
 
-At work, the card often points to a promising partnership: a co-founder, a client who becomes a long-term collaborator, or a colleague whose strengths complement yours. It favours agreements where both sides clearly benefit. Reversed, it can show a business relationship in which expectations were never spelled out, so one side feels used. More on this angle in [the Two of Cups in career readings](/en/guide/cards/two-of-cups-tarot-career/).
+At work, the card often points to a promising partnership: a co-founder, a client who becomes a long-term collaborator, or a colleague whose strengths complement yours. It favors agreements where both sides clearly benefit. Reversed, it can show a business relationship in which expectations were never spelled out, so one side feels used. More on this angle in [the Two of Cups in career readings](/en/guide/cards/two-of-cups-tarot-career/).
 
 ### What does the Two of Cups mean with The Lovers?
 

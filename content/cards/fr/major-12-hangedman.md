@@ -1,6 +1,6 @@
 ---
 title: Le Pendu Tarot : oui ou non, sentiments et inversé en amour
-metaDescription: Le Pendu répond « peut-être » : la réponse dépend de ce que tu acceptes de lâcher. Sentiments, carte du jour et Pendu inversé en amour quand tout semble figé.
+metaDescription: Le Pendu répond « peut-être » : tout dépend de ce que tu acceptes de lâcher. Sentiments, carte du jour et Pendu inversé en amour quand tout semble figé.
 ---
 ## Symbolisme du Pendu
 
@@ -22,7 +22,7 @@ Inversée, la carte évoque plutôt une indécision qui sert de refuge : la pers
 
 ## Le Pendu : oui ou non ?
 
-**Peut-être** – Le Pendu ne tranche pas, parce que la scène elle-même montre un temps d'arrêt. La réponse dépend souvent d'une condition que tu ne remplis pas encore, ou d'un point de vue que tu n'as pas encore envisagé. Inversé, le « peut-être » reste, mais il vire au rappel : à force d'attendre une certitude, tu risques de laisser la décision se prendre sans toi. La carte répond bien aux questions de timing, comme « Est-ce le bon moment pour relancer ce projet ? », et invite à reformuler la question plutôt qu'à la répéter. Tu peux poser la tienne avec le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
+**Peut-être** – Le Pendu ne tranche pas, parce que la scène elle-même montre un temps d'arrêt. La réponse dépend souvent d'une condition que tu ne remplis pas encore, ou d'un point de vue que tu n'as pas encore envisagé. Inversé, le « peut-être » reste, mais il prend valeur d'avertissement : à force d'attendre une certitude, tu risques de laisser la décision se prendre sans toi. La carte répond bien aux questions qui portent sur le moment, comme « Est-ce le bon moment pour relancer ce projet ? », et invite à reformuler la question plutôt qu'à la répéter. Tu peux poser la tienne avec le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 
 ## Le Pendu comme carte du jour
 
@@ -30,7 +30,7 @@ En carte du jour, Le Pendu te propose une journée où forcer ne sert à rien. U
 
 ## Le Pendu en tant que personne
 
-Comme personne, Le Pendu décrit quelqu'un qui ne suit pas le rythme imposé. Il prend son temps avant de répondre, change d'avis quand un argument le convainc et pose des questions que les autres trouvent naïves, jusqu'à ce qu'elles débloquent la situation. Ses forces : une patience réelle, une grande capacité d'écoute et l'art de trouver une troisième voie quand tout le monde se dispute entre deux options. Son côté ombre : il peut se perdre dans l'attente, se sacrifier pour les autres sans le dire, puis se sentir incompris. Si la carte parle de toi, elle demande : ta patience est-elle un choix, ou une manière d'éviter de décider ?
+En tant que personne, Le Pendu décrit quelqu'un qui ne suit pas le rythme imposé. Il prend son temps avant de répondre, change d'avis quand un argument le convainc et pose des questions que les autres trouvent naïves, jusqu'à ce qu'elles débloquent la situation. Ses forces : une patience réelle, une grande capacité d'écoute et l'art de trouver une troisième voie quand tout le monde se dispute entre deux options. Sa part d'ombre : il peut se perdre dans l'attente, se sacrifier pour les autres sans le dire, puis se sentir incompris. Si la carte parle de toi, elle demande : ta patience est-elle un choix, ou une manière d'éviter de décider ?
 
 ## Le Pendu : santé et bien-être
 
@@ -46,7 +46,7 @@ Une année sous Le Pendu avance rarement en ligne droite. Elle ressemble plutôt
 
 « Quand je change de point de vue, je trouve des solutions que l'effort seul ne m'aurait pas montrées. »
 
-## Questions fréquentes sur le Pendu
+## Questions fréquentes sur Le Pendu
 
 ### Le Pendu est-il une carte négative ?
 
@@ -58,4 +58,4 @@ Le tarot ne donne pas de durée, et Le Pendu encore moins. La carte décrit une 
 
 ### Que signifie Le Pendu avec La Mort ?
 
-Les deux cartes se suivent dans les arcanes majeurs, et leur association raconte un passage : d'abord l'arrêt et le lâcher-prise, puis la fin réelle d'une étape. Dans un tirage, elles peuvent indiquer que la pause actuelle prépare une transformation plus nette. [La Mort](/fr/lexique/la-mort-tarot-lexikon/) apporte au Pendu ce qui lui manque : le moment où l'on cesse d'attendre et où l'ancien laisse vraiment la place.
+Les deux cartes se suivent dans les Arcanes majeurs, et leur association raconte un passage : d'abord l'arrêt et le lâcher-prise, puis la fin réelle d'une étape. Dans un tirage, elles peuvent indiquer que la pause actuelle prépare une transformation plus nette. [La Mort](/fr/lexique/la-mort-tarot-lexikon/) apporte au Pendu ce qui lui manque : le moment où l'on cesse d'attendre et où l'ancien laisse vraiment la place.

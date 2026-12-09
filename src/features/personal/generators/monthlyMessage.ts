@@ -112,29 +112,29 @@ export function monthlyMessageFallback(input: Pick<MonthlyMessagePromptInput, 'f
       challengeAdvice: `"${c}" lädt dich ein, über deine Komfortzone hinauszuwachsen. Welche Bereiche rufen nach Veränderung?`,
     },
     en: {
-      message: `The energy of "${f}" (${fr ? 'reversed' : 'upright'}) accompanies you as this month's focus. "${c}" (${cr ? 'reversed' : 'upright'}) shows you a growth opportunity. Open yourself to the message of these cards.`,
+      message: `The energy of "${f}" (${fr ? 'reversed' : 'upright'}) is with you as this month's focus. "${c}" (${cr ? 'reversed' : 'upright'}) shows you a chance to grow. Be open to the message of these cards.`,
       focusAdvice: `Take time to meditate on the symbolism of "${f}". What speaks to you most?`,
       challengeAdvice: `"${c}" invites you to grow beyond your comfort zone. Which areas call for change?`,
     },
     es: {
-      message: `La energía de "${f}" (${fr ? 'invertida' : 'derecha'}) te acompaña como enfoque de este mes. "${c}" (${cr ? 'invertida' : 'derecha'}) te muestra una oportunidad de crecimiento. Ábrete al mensaje de estas cartas.`,
-      focusAdvice: `Tómate tiempo para meditar sobre el simbolismo de "${f}". ¿Qué te habla más?`,
-      challengeAdvice: `"${c}" te invita a crecer más allá de tu zona de confort. ¿Qué áreas piden cambio?`,
+      message: `La energía de "${f}" (${fr ? 'invertida' : 'al derecho'}) te acompaña y marca el foco de este mes. "${c}" (${cr ? 'invertida' : 'al derecho'}) te muestra una oportunidad para crecer. Ábrete al mensaje de estas cartas.`,
+      focusAdvice: `Tómate tiempo para meditar sobre el simbolismo de "${f}". ¿Qué es lo que más te dice?`,
+      challengeAdvice: `"${c}" te invita a salir de tu zona de confort. ¿Qué ámbitos de tu vida piden un cambio?`,
     },
     fr: {
-      message: `L'énergie de "${f}" (${fr ? 'inversée' : 'droite'}) vous accompagne comme focus de ce mois. "${c}" (${cr ? 'inversée' : 'droite'}) vous montre une opportunité de croissance. Ouvrez-vous au message de ces cartes.`,
-      focusAdvice: `Prenez le temps de méditer sur le symbolisme de "${f}". Qu'est-ce qui vous parle le plus?`,
-      challengeAdvice: `"${c}" vous invite à grandir au-delà de votre zone de confort. Quels domaines appellent au changement?`,
+      message: `L'énergie de « ${f} » (${fr ? 'inversée' : "à l'endroit"}) t'accompagne et donne le ton de ce mois. « ${c} » (${cr ? 'inversée' : "à l'endroit"}) te montre une occasion de grandir. Ouvre-toi au message de ces cartes.`,
+      focusAdvice: `Prends le temps de méditer sur la symbolique de « ${f} ». Qu'est-ce qui te parle le plus ?`,
+      challengeAdvice: `« ${c} » t'invite à sortir de ta zone de confort. Quels domaines de ta vie appellent au changement ?`,
     },
     it: {
-      message: `L'energia di "${f}" (${fr ? 'invertita' : 'dritta'}) ti accompagna come focus di questo mese. "${c}" (${cr ? 'invertita' : 'dritta'}) ti mostra un'opportunità di crescita. Apriti al messaggio di queste carte.`,
-      focusAdvice: `Prenditi del tempo per meditare sul simbolismo di "${f}". Cosa ti parla di più?`,
-      challengeAdvice: `"${c}" ti invita a crescere oltre la tua zona di comfort. Quali aree chiedono cambiamento?`,
+      message: `L'energia di "${f}" (${fr ? 'rovesciata' : 'dritta'}) è il punto focale di questo mese. "${c}" (${cr ? 'rovesciata' : 'dritta'}) ti mostra un'occasione di crescita. Apriti al messaggio di queste carte.`,
+      focusAdvice: `Prenditi del tempo per meditare sul simbolismo di "${f}". Che cosa ti colpisce di più?`,
+      challengeAdvice: `"${c}" ti invita ad andare oltre la tua zona di comfort. Quali ambiti della tua vita chiedono un cambiamento?`,
     },
     tr: {
-      message: `"${f}" (${fr ? 'ters' : 'düz'}) enerjisi bu ayın odağı olarak seninle. "${c}" (${cr ? 'ters' : 'düz'}) sana bir büyüme fırsatı gösteriyor. Bu kartların mesajına açıl.`,
-      focusAdvice: `"${f}" sembolizmi üzerine meditasyon yapmak için zaman ayır. Sana en çok ne konuşuyor?`,
-      challengeAdvice: `"${c}" seni konfor alanının ötesine büyümeye davet ediyor. Hangi alanlar değişim çağrısında?`,
+      message: `"${f}" (${fr ? 'ters' : 'düz'}) kartının enerjisi bu ay odak noktan olarak seninle. "${c}" (${cr ? 'ters' : 'düz'}) kartı sana bir gelişim fırsatı gösteriyor. Bu kartların mesajına açık ol.`,
+      focusAdvice: `"${f}" kartının sembolleri üzerine düşünmek için zaman ayır. Sana en çok ne söylüyor?`,
+      challengeAdvice: `"${c}" kartı seni konfor alanının dışına çıkıp büyümeye davet ediyor. Hayatının hangi alanları değişim istiyor?`,
     },
   }
   return FALLBACK[input.language] || FALLBACK.de

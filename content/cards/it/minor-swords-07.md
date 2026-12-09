@@ -1,5 +1,5 @@
 ---
-title: Sette di Spade Tarocchi: sentimenti, inganno e sì o no
+title: Sette di Spade nei tarocchi: sentimenti, inganno, sì o no
 metaDescription: Il Sette di Spade tende al no: qualcosa resta non detto. Cosa indica come sentimenti, nel lavoro e in amore rovesciato, quando i segreti vengono a galla.
 ---
 ## Simbolismo del Sette di Spade
@@ -22,7 +22,7 @@ Rovesciato, il Sette di Spade suggerisce che quei sentimenti nascosti stiano cer
 
 ## Sette di Spade: sì o no?
 
-**No** – con il Sette di Spade quello che si vede non è tutto quello che c'è, e per questo la carta frena. Quando una situazione richiede di aggirare le regole, nascondere qualcosa o fidarsi di qualcuno che non mostra le carte, la risposta della carta è prudente. Domande come "Posso fidarmi di questa offerta?" o "Conviene firmare senza leggere tutto?" ricevono un no chiaro. Rovesciato, il no resta, ma l'accento si sposta sulla verità che sta emergendo: aspettare di sapere di più può cambiare la situazione. Prova il [tarocco sì o no](/it/tarocchi-si-o-no/) per una domanda formulata con precisione.
+**No** – con il Sette di Spade quello che si vede non è tutto quello che c'è, e per questo la carta frena. Quando una situazione richiede di aggirare le regole, nascondere qualcosa o fidarsi di qualcuno che non mostra le carte, la risposta della carta è prudente. Domande come "Posso fidarmi di questa offerta?" o "Conviene firmare senza leggere tutto?" ricevono un no chiaro. Rovesciato, il no resta, ma l'accento si sposta sulla verità che sta emergendo: aspettare di sapere di più può cambiare la situazione. Prova i [tarocchi sì o no](/it/tarocchi-si-o-no/) per una domanda formulata con precisione.
 
 ## Sette di Spade come carta del giorno
 

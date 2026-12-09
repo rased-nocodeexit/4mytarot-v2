@@ -89,10 +89,10 @@ function DashboardSkeleton() {
 
 const SINGLE_LABEL: Record<Locale, string> = {
   de: 'Einzel',
-  en: 'Single',
-  es: 'Individual',
-  it: 'Singola',
-  fr: 'Unique',
+  en: 'Single purchase',
+  es: 'Compra única',
+  it: 'Acquisto singolo',
+  fr: 'Achat unique',
   tr: 'Tekli',
 }
 

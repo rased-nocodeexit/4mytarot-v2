@@ -10,15 +10,15 @@ Two is the number of pairs, choices and balance, and pentacles belong to earth: 
 
 ## Two of Pentacles reversed in love
 
-Reversed, the Two of Pentacles in love tends to show the relationship becoming the ball that gets dropped. For couples, this can look like dates cancelled for overtime, shifts that never overlap, a long-distance arrangement where the logistics take more energy than the love, or a shared budget that keeps wobbling. Nobody has stopped caring; there is simply no slot left in the week for each other.
+Reversed, the Two of Pentacles in love tends to show the relationship becoming the ball that gets dropped. For couples, this can look like dates canceled for overtime, shifts that never overlap, a long-distance arrangement where the logistics take more energy than the love, or a shared budget that keeps wobbling. Nobody has stopped caring; there is simply no slot left in the week for each other.
 
 For singles, the reversed card often describes a calendar too full for anyone new, or dating more than one person without being ready to choose and feeling drained by it. Sometimes it is the other side: you keep waiting for someone who is always about to have more time. A good first step is concrete, not romantic. Name one fixed evening, or one thing you will stop doing, so that love gets a place in your schedule. The upright picture, where you balance heart and everyday life well, is in [the Two of Pentacles love meaning](/en/guide/cards/two-of-pentacles-tarot-love/).
 
 ## Two of Pentacles as feelings
 
-When you ask what someone feels for you, the Two of Pentacles often describes affection in motion. The person likes you, enjoys the playful and easy side of your connection, and may flirt with a lot of humour. Their feelings are real but they are not standing still: you may be one of several things competing for their attention, from work to family to their own plans. Sometimes the card points to someone weighing two options, and you may be one of them.
+When you ask what someone feels for you, the Two of Pentacles often describes affection in motion. The person likes you, enjoys the playful and easy side of your connection, and may flirt with a lot of humor. Their feelings are real but they are not standing still: you may be one of several things competing for their attention, from work to family to their own plans. Sometimes the card points to someone weighing two options, and you may be one of them.
 
-Reversed, the tendency leans towards overload. They may want to give more than they can right now, which can come across as mixed signals or late replies. See this as a pattern to reflect on, not as a reading of their mind. The clearest answer will come from them, not from the card.
+Reversed, the card leans towards overload. They may want to give more than they can right now, which can come across as mixed signals or late replies. See this as a pattern to reflect on, not as a reading of their mind. The clearest answer will come from them, not from the card.
 
 ## Two of Pentacles: yes or no?
 
@@ -30,7 +30,7 @@ As your card of the day, the Two of Pentacles suggests a day with several things
 
 ## Two of Pentacles as a person
 
-As a person, the Two of Pentacles is adaptable, quick and usually fun to be around. This is someone who manages a job, a side project and a full social calendar, and still remembers to water the plants. They improvise well, stay calm when plans change, and bring humour into stressful moments. Freelancers, parents and anyone with more than one role often recognise themselves in this card. Their flexibility makes them easy to work with and good at finding a way through a messy week.
+As a person, the Two of Pentacles is adaptable, quick and usually fun to be around. This is someone who manages a job, a side project and a full social calendar, and still remembers to water the plants. They improvise well, stay calm when plans change, and bring humor into stressful moments. Freelancers, parents and anyone with more than one role often recognize themselves in this card. Their flexibility makes them easy to work with and good at finding a way through a messy week.
 
 The shadow side is permanent motion. This person may struggle to commit to one thing, arrive late because they said yes to three plans, or use busyness to avoid quieter feelings. When the card describes you, it asks which ball you could put down for a while without anything breaking.
 
@@ -52,7 +52,7 @@ People often read it that way because of the two coins. The card can reflect a s
 
 ### What does the Two of Pentacles mean for money?
 
-In money questions, the Two of Pentacles often describes moving funds around to make things work: covering one bill with another account, waiting for a payment before making a purchase, or juggling two income sources. It shows that you can manage, but it also asks for a clear overview. A simple budget, even for one month, can turn the juggling act into a plan.
+In money questions, the Two of Pentacles often describes moving funds around to make things work: covering one bill from another account, waiting for a payment before making a purchase, or juggling two income sources. It shows that you can manage, but it also asks for a clear overview. A simple budget, even for one month, can turn the juggling act into a plan.
 
 ### What does the Two of Pentacles mean with the Two of Swords?
 

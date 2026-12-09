@@ -1,6 +1,6 @@
 ---
 title: Queen of Pentacles Tarot: Person, Health & Reversed in Love
-metaDescription: The Queen of Pentacles says yes. See how she reads as feelings and as a person, and why reversed in love she shows a partner who cares for all but themselves.
+metaDescription: The Queen of Pentacles says yes. See how she reads as feelings and as a person, and why reversed in love she shows a partner who cares for everyone but themselves.
 ---
 ## Queen of Pentacles symbolism: what the card shows
 
@@ -10,7 +10,7 @@ Each detail grounds her further. Pentacles belong to earth, the element of the b
 
 ## Queen of Pentacles reversed in love
 
-Reversed, the Queen of Pentacles in love often shows care that has become one-sided. In a couple, one partner cooks, organises the calendar, remembers the dentist appointments and the in-laws' birthdays, and slowly becomes the household manager rather than the beloved. Resentment may build without ever being spoken. The reversed queen can also point to the opposite pattern: affection measured in money or comfort, gifts replacing conversation, or worry about finances crowding out tenderness.
+Reversed, the Queen of Pentacles in love often shows care that has become one-sided. In a couple, one partner cooks, organizes the calendar, remembers the dentist appointments and the in-laws' birthdays, and slowly becomes the household manager rather than the beloved. Resentment may build without ever being spoken. The reversed queen can also point to the opposite pattern: affection measured in money or comfort, gifts replacing conversation, or worry about finances crowding out tenderness.
 
 For singles, the card may reflect a habit of "taking care" of people you date, smoothing their lives before you know whether they would do the same for you. It can also suggest that your own home and routines are so neglected that there is little energy left for meeting someone. The invitation is simple: let yourself be looked after, and say what you need. The upright queen's way of creating a warm, secure partnership is described in [the Queen of Pentacles love meaning](/en/guide/cards/queen-of-pentacles-tarot-love/).
 
@@ -22,11 +22,11 @@ Reversed, the card can suggest affection mixed with worry or fatigue. They may c
 
 ## Queen of Pentacles: yes or no?
 
-**Yes** – the Queen of Pentacles gives a warm, grounded yes. She favours plans that make life more secure and more comfortable for you and the people close to you. Questions such as "Should we get a dog?", "Is it a good idea to move closer to my parents?" or "Should I invest in my own small business from home?" fit her well. Reversed, the answer remains yes, but asks whether you are taking on more care than you can sustain; plan for your own needs too. You can try your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
+**Yes** – the Queen of Pentacles gives a warm, grounded yes. She favors plans that make life more secure and more comfortable for you and the people close to you. Questions such as "Should we get a dog?", "Is it a good idea to move closer to my parents?" or "Should I invest in my own small business from home?" fit her well. Reversed, the answer remains yes, but the card asks whether you are taking on more care than you can sustain; plan for your own needs too. You can try your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 
 ## Queen of Pentacles as your card of the day
 
-As your card of the day, the Queen of Pentacles asks you to make your surroundings work for you. Look at the small things that make the day harder than it needs to be: an empty fridge, a cluttered desk, a bill sitting unopened. Today favours practical kindness, both to others and to yourself. One concrete step: prepare a proper meal, even a simple one, and eat it sitting down without a screen. If you have a little more time, tidy one corner of your home. Each morning you can draw again with the [free daily card](/en/daily-card/).
+As your card of the day, the Queen of Pentacles asks you to make your surroundings work for you. Look at the small things that make the day harder than it needs to be: an empty fridge, a cluttered desk, a bill sitting unopened. Today favors practical kindness, both to others and to yourself. One concrete step: prepare a proper meal, even a simple one, and eat it sitting down without a screen. If you have a little more time, tidy one corner of your home. Each morning you can draw again with the [free daily card](/en/daily-card/).
 
 ## Queen of Pentacles as a person
 
@@ -36,7 +36,7 @@ Their shadow side lies in over-functioning. They may tie their worth to being us
 
 ## Queen of Pentacles for health and wellbeing
 
-The Queen of Pentacles is one of the most body-centred cards in the deck, so for wellbeing she draws attention to nourishment, rest and physical comfort. She favours cooking with fresh food, time in a garden or park, regular sleep and moving in ways that feel good rather than punishing. Reversed, she often points to running on empty while looking after children, parents, staff or a partner. Schedule your own care as seriously as you schedule theirs. As with any card, this is for self-reflection and not a medical opinion; if your health is troubling you, consult a doctor.
+The Queen of Pentacles is one of the most body-centered cards in the deck, so for wellbeing she draws attention to nourishment, rest and physical comfort. She favors cooking with fresh food, time in a garden or park, regular sleep and moving in ways that feel good rather than punishing. Reversed, she often points to running on empty while looking after children, parents, staff or a partner. Schedule your own care as seriously as you schedule theirs. As with any card, this is for self-reflection and not a medical opinion; if your health is troubling you, consult a doctor.
 
 ## Queen of Pentacles affirmation
 
@@ -52,8 +52,8 @@ This is a common question, because the queen sits among symbols of fertility suc
 
 ### What does the Queen of Pentacles mean with The Empress?
 
-[The Empress](/en/lexicon/the-empress-tarot-lexikon/) is the great Major Arcana image of abundance, fertility and nature, and the Queen of Pentacles is her everyday counterpart in the Minor Arcana. Together they strongly emphasise growth, comfort and care. In a reading, the pair often points to a period of creative or domestic flourishing, and asks you to enjoy it without carrying the whole garden alone.
+[The Empress](/en/lexicon/the-empress-tarot-lexikon/) is the great Major Arcana image of abundance, fertility and nature, and the Queen of Pentacles is her everyday counterpart in the Minor Arcana. Together they strongly emphasize growth, comfort and care. In a reading, the pair often points to a period of creative or domestic flourishing, and asks you to enjoy it without carrying the whole garden alone.
 
 ### How does the Queen of Pentacles help with decisions?
 
-When this queen appears in a decision question, she suggests choosing what supports your life in practical terms: the option that protects your health, your time and your finances, and that you can sustain. She favours sensible over impressive. Reversed, she may warn against a choice made only to keep everyone else comfortable. More on this is in [the Queen of Pentacles in decisions](/en/guide/cards/queen-of-pentacles-tarot-decision/).
+When this queen appears in a decision question, she suggests choosing what supports your life in practical terms: the option that protects your health, your time and your finances, and that you can sustain. She favors sensible over impressive. Reversed, she may warn against a choice made only to keep everyone else comfortable. More on this is in [the Queen of Pentacles in decisions](/en/guide/cards/queen-of-pentacles-tarot-decision/).

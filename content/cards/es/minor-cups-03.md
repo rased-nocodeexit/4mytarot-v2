@@ -10,7 +10,7 @@ La escena habla de algo que ha madurado y ahora se comparte. Las copas pertenece
 
 ## Tres de Copas invertido en el amor
 
-Invertido, el Tres de Copas en el amor suele mostrar que el equilibrio entre la pareja y la vida social se ha descolocado. A veces ocurre por exceso: cada fin de semana hay plan con los amigos y nunca queda una noche para vosotros dos, o las discusiones de pareja se comentan en el grupo de mensajes antes de hablarlas en casa. Otras veces ocurre por defecto: uno de los dos no termina de encajar con los amigos del otro, o la relación se ha cerrado tanto que ya no veis a nadie.
+Invertido, el Tres de Copas en el amor suele mostrar que el equilibrio entre la pareja y la vida social se ha descolocado. A veces ocurre por exceso: cada fin de semana hay plan con los amigos y nunca queda una noche para los dos solos, o las discusiones de pareja se comentan en el grupo de mensajes antes de hablarlas en casa. Otras veces ocurre por defecto: uno de los dos no termina de encajar con los amigos del otro, o la relación se ha cerrado tanto que ninguno de los dos ve ya a nadie.
 
 Para quien está sin pareja, la carta puede reflejar una vida social intensa que sirve de escudo: siempre en grupo, nunca a solas con alguien que te interesa. También puede apuntar a ligar solo dentro de un círculo donde todos conocen tu historia, lo que limita bastante. Un cambio pequeño ayuda: proponer un plan de dos o probar un entorno nuevo. La lectura al derecho, más festiva, está en [el Tres de Copas y su significado en el amor](/es/guia/cartas/tres-de-copas-tarot-amor/).
 

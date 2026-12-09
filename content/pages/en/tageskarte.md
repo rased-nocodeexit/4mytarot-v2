@@ -8,14 +8,14 @@ A daily tarot card is one card you draw in the morning (or whenever your day sta
 
 1. Take a breath and, if you like, ask yourself a simple question such as "What do I need to pay attention to today?"
 2. Press the button to draw. The card is chosen at random from all 78 cards of the Rider-Waite-Smith deck, and it can come up upright or reversed.
-3. Turn the card over and read the short message for the day and the daily impulse.
+3. Turn the card over and read the short message for the day and today's prompt.
 4. If you want to go deeper, you can draw a new card or continue to a [full tarot reading](/en/reading/) with several cards.
 
 The daily card is free and needs no account, so it fits into a coffee break.
 
 ### What does my daily card mean? Major vs. Minor Arcana
 
-The type of card already tells you something. If you draw one of the [22 Major Arcana](/en/tarot-cards/major-arcana/), such as The Hermit or The Star, read it as a bigger theme rather than a mood. The Hermit does not mean "you will be alone today", it asks where you would benefit from a quieter hour or your own opinion.
+The type of card already tells you something. If you draw one of the [22 Major Arcana](/en/tarot-cards/major-arcana/), such as The Hermit or The Star, read it as a bigger theme rather than a mood. The Hermit does not mean "you will be alone today"; it asks where you would benefit from a quieter hour or your own opinion.
 
 Cards from the [Minor Arcana](/en/tarot-cards/minor-arcana/) are more down to earth. Their suit points to the area of life: Wands to energy and projects, Cups to feelings and relationships, Swords to thoughts and conversations, Pentacles to work, money and the body. A Three of Pentacles on a workday might simply invite you to ask a colleague for input instead of finishing the task alone.
 
@@ -39,7 +39,7 @@ Avoid asking the daily card for big yes/no decisions. For that, a [yes or no tar
 The real value of a daily card shows up in the evening. Spend three minutes writing down:
 
 - the card and whether it was upright or reversed,
-- one moment today where its theme appeared,
+- one moment today when its theme came up,
 - one thing you would do differently tomorrow.
 
 Example: you drew the Four of Cups. In the evening you note that you turned down a lunch invitation without thinking and spent the afternoon bored. The card did not predict that; it gave you a word for a pattern you could then notice.

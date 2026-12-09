@@ -1,6 +1,6 @@
 ---
 title: Chinese Zodiac Horse: Personality, Love and Years
-metaDescription: The Chinese zodiac Horse explained: free-spirited character, restlessness, love matches, work and money, all Horse years from 1930 to 2026 and what the Fire Horse year means for Horses.
+metaDescription: The Chinese zodiac Horse: free-spirited character, restlessness, love matches, career, Horse years from 1930 to 2026, and the Horse in 2026 and 2027.
 ---
 The Horse is the Chinese zodiac's free spirit: energetic, warm and always ready to move. People born in Horse years tend to be enthusiastic, sociable and independent, with a strong need to follow their own path rather than someone else's map.
 
@@ -10,7 +10,7 @@ A Horse brings momentum. In a team that has been discussing an idea for weeks, t
 
 What often makes the Horse stand out:
 
-- **Energy:** they have stamina for work, sport, travel and social life, often all in the same week.
+- **Energy:** they have stamina for work, sports, travel and social life, often all in the same week.
 - **Openness:** Horses are direct, honest and easy to talk to.
 - **Independence:** they trust themselves to find a way, even in unfamiliar territory.
 - **Warmth:** a Horse's enthusiasm is generous, and they like sharing good moments.
@@ -31,7 +31,7 @@ Difficult matches are the Rat, the Ox and the Rooster. The Rat sits opposite the
 
 ### Work and money
 
-Horses do best in jobs with variety, movement and people: sales, travel and tourism, sport, journalism, events, marketing, field work or self-employment. They like freedom to organise their own time and quickly lose motivation in rigid structures. Short, energetic projects suit them better than long, slow processes.
+Horses do best in jobs with variety, movement and people: sales, travel and tourism, sports, journalism, events, marketing, field work or self-employment. They like the freedom to organize their own time and quickly lose motivation in rigid structures. Short, energetic projects suit them better than long, slow processes.
 
 With money, the Horse can be generous and spontaneous, earning well when motivated and spending just as freely on travel, experiences and friends. Building a habit of automatic saving, so the decision does not need to be made every month, works well for this sign.
 
@@ -61,6 +61,6 @@ Your own Fire Horse year lasts until 5 February 2027. On 6 February the Fire Goa
 
 After a year in which tradition advised extra care, the Goat year may feel like stepping out of the spotlight. The pace slows, the mood softens, and the focus moves to home, care and creative work. For a sign that loves movement, this can be a relief or a test, depending on how you meet it.
 
-In love, the "secret friend" relation suggests support that works in the background. The Goat year may favour relationships in which you feel free and still choose to stay, the kind described above as the ones that last. It might be a good time to put down roots a little deeper. At work, the year's patience could reward the projects you start and then actually see through, rather than the sprint at the beginning. And the Goat's love of a calm home base gives you permission to rest between adventures without feeling stuck.
+In love, the "secret friend" relation suggests support that works in the background. The Goat year may favor relationships in which you feel free and still choose to stay, the kind described above as the ones that last. It might be a good time to put down roots a little deeper. At work, the year's patience could reward the projects you start and then actually see through, rather than the sprint at the beginning. And the Goat's love of a calm home base gives you permission to rest between adventures without feeling stuck.
 
 When the Goat year starts, it can help to look back at your own Horse year and write down one lesson it taught you, then choose one long-term commitment for 2027 that would let that lesson take root.

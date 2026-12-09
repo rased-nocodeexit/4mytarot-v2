@@ -1,5 +1,5 @@
 ---
-title: Nove di Denari Tarocchi: indipendenza, sì o no e sentimenti
+title: Nove di Denari nei tarocchi: indipendenza e sì o no
 metaDescription: Il Nove di Denari dice sì. Scopri cosa indica come sentimenti e come persona, e perché rovesciato in amore chiede di non bastare sempre a se stessi.
 ---
 ## Simbolismo del Nove di Denari
@@ -30,7 +30,7 @@ Come carta del giorno, il Nove di Denari ti invita a goderti qualcosa che hai gi
 
 ## Nove di Denari come persona
 
-Come persona, il Nove di Denari descrive chi si è costruito una vita a propria misura. Ha gusto, cura i dettagli, sa stare bene da sola senza sentirsi sola. Spesso ha raggiunto l'indipendenza economica con fatica e ne va giustamente fiera; non chiede permessi e non ama dover rendere conto delle proprie scelte. È disciplinata in modo silenzioso: risparmia, investe, coltiva i propri interessi con costanza. Il lato d'ombra emerge quando l'autosufficienza diventa un'armatura. Può faticare a chiedere aiuto, giudicare chi vive in modo più disordinato o misurare il proprio valore sugli oggetti che possiede. Se la carta parla di te, ti chiede a chi permetti di entrare nel tuo giardino.
+Come persona, il Nove di Denari descrive una persona che si è costruita una vita a propria misura. Ha gusto, cura i dettagli, sa stare bene da sola senza sentirsi sola. Spesso ha raggiunto l'indipendenza economica con fatica e ne va giustamente fiera; non chiede permessi e non ama dover rendere conto delle proprie scelte. È disciplinata in modo silenzioso: risparmia, investe, coltiva i propri interessi con costanza. Il lato d'ombra emerge quando l'autosufficienza diventa un'armatura. Può faticare a chiedere aiuto, giudicare chi vive in modo più disordinato o misurare il proprio valore sugli oggetti che possiede. Se la carta parla di te, ti chiede a chi permetti di entrare nel tuo giardino.
 
 ## Nove di Denari per salute e benessere
 

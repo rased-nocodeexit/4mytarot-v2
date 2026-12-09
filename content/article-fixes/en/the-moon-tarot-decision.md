@@ -1,6 +1,6 @@
 ---
 title: The Moon Tarot Decision: Yes or No When Things Are Unclear
-metaDescription: The Moon tarot in a decision means wait: facts are hidden and fears loom large. Its yes or no answer, upright and reversed, and how to choose in the fog.
+metaDescription: In a tarot decision, The Moon means wait: facts are hidden and fears loom large. Its yes or no answer, upright and reversed, and how to choose in the fog.
 reflectionQuestions: ["What do I actually know about this situation, and what am I only assuming?", "Which of my fears about this choice are based on facts, and which on old experiences?", "What has my gut been telling me that I keep explaining away?", "What information would I need before I could decide with a calm mind?"]
 notMeanings: ["The Moon does not mean someone is definitely lying to you.", "It does not mean your intuition is unreliable; it asks you to listen more carefully.", "It does not mean the decision is doomed, only that it is not yet clear."]
 lifeSituations: ["Receiving a job or business offer that seems too good to be true", "Deciding whether to trust a person whose words and actions do not quite match", "Feeling anxious about a choice without being able to say exactly why", "Being asked to sign or commit before all the details are on the table"]
@@ -9,17 +9,17 @@ The Moon in a tarot decision reading tells you that not everything is as it seem
 
 ## The Moon Yes or No: Not Yet
 
-In a yes or no reading, The Moon leans towards "no for now" or "not yet". The reason is simple: you cannot see the whole picture. Moonlight is beautiful, but it distorts distances and turns harmless shapes into threats. Decisions made under these conditions are often based on anxiety or wishful thinking rather than facts.
+In a yes or no reading, The Moon leans toward "no for now" or "not yet". The reason is simple: you cannot see the whole picture. Moonlight is beautiful, but it distorts distances and turns harmless shapes into threats. Decisions made under these conditions are often based on anxiety or wishful thinking rather than facts.
 
 That does not mean the answer is permanently negative. It means the timing is wrong. Once the facts are clearer and your fears have been examined, the same question may receive a different answer. If you must give a response today, choose the option that keeps the most doors open and commits you to the least.
 
 ## The Moon Upright in a Decision
 
-Upright, The Moon describes a decision surrounded by uncertainty. Things aren't what they seem, and that is making you uneasy. Don't trust surface appearances, dig deeper and let your intuition lead.
+Upright, The Moon describes a decision surrounded by uncertainty. Things aren't what they seem, and that is making you uneasy. Don't trust surface appearances; dig deeper and let your intuition lead.
 
 ### Illusion and hidden details
 
-Look at the path in the card. It winds from a dark pool, between two grey towers, towards distant mountains, and you cannot see where it ends. In a decision, this is a warning about missing information. An offer may hide conditions, a person may not be telling you everything, or you may be idealising an option because you want it to work. Check the fine print, literally and figuratively.
+Look at the path in the card. It winds from a dark pool, between two gray towers, toward distant mountains, and you cannot see where it ends. In a decision, this is a warning about missing information. An offer may hide conditions, a person may not be telling you everything, or you may be idealizing an option because you want it to work. Check the fine print, literally and figuratively.
 
 ### Fear that is real and fear that is amplified
 
@@ -46,9 +46,9 @@ In each case, the card asks you to wait for clarity rather than force a choice i
 
 The Rider-Waite image carries a detailed message for anyone facing a decision. A full moon with a sleeping face drawn in a crescent profile looks down, and yellow drops of light fall like dew. The light is soft and indirect, enough to move by, but not enough to see clearly.
 
-Below, a dog and a wolf howl at the sky. They stand for the tame and the wild sides of your nature: the part that wants safety and the part that wants freedom. Both are reacting emotionally, and both are part of your decision. From the pool in the foreground a crayfish crawls out of the water, the image of fears and instincts rising from the unconscious.
+Below, a dog and a wolf howl at the sky. They stand for the tame and the wild sides of your nature: the part that wants safety and the part that wants freedom. Both are reacting emotionally, and both are part of your decision. From the pool in the foreground a crayfish crawls out of the water, an image of fears and instincts rising from the unconscious.
 
-The number eighteen reduces to nine (1 + 8), the number of The Hermit, who carries his own lantern. The message is clear: in the dark, your inner light matters more than outside certainty. The Moon is also linked to Pisces and the element of water, which underlines how strongly emotions colour your judgement right now.
+The number eighteen reduces to nine (1 + 8), the number of The Hermit, who carries his own lantern. The message is clear: in the dark, your inner light matters more than outside certainty. The Moon is also linked to Pisces and the element of water, which underlines how strongly emotions color your judgment right now.
 
 ## The Moon Reversed in a Decision
 
@@ -56,7 +56,7 @@ The Moon reversed can point in two directions, and the context of your question 
 
 ### The fog is lifting
 
-Often, the reversed card means illusions are dissolving. Information comes to light, fears turn out to be smaller than they seemed, and you begin to see the situation as it really is. The monsters in the dark turn out to be shadows. In a yes or no reading, The Moon reversed can then move towards a cautious yes, because you can finally decide with clearer eyes.
+Often, the reversed card means illusions are dissolving. Information comes to light, fears turn out to be smaller than they seemed, and you begin to see the situation as it really is. The monsters in the dark turn out to be shadows. In a yes or no reading, The Moon reversed can then move toward a cautious yes, because you can finally decide with clearer eyes.
 
 ### Confusion is deepening
 

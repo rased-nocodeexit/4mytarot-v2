@@ -4,15 +4,15 @@ metaDescription: The Hermit gives a maybe: step back before you answer. See what
 ---
 ## The Hermit symbolism: what the card shows
 
-The Hermit is card IX in the classic Rider-Waite-Smith deck, which Pamela Colman Smith illustrated in 1909. An old, bearded man in a long grey hooded cloak stands alone on a snowy mountain peak. In his right hand he raises a lantern in which a six-pointed star shines; with his left he leans on a tall staff. His head is bowed slightly, and his gaze falls on the path below.
+The Hermit is card IX in the classic Rider-Waite-Smith deck, which Pamela Colman Smith illustrated in 1909. An old, bearded man in a long gray hooded cloak stands alone on a snowy mountain peak. In his right hand he raises a lantern in which a six-pointed star shines; with his left he leans on a tall staff. His head is bowed slightly, and his gaze falls on the path below.
 
-The grey cloak makes him almost invisible, a figure who no longer needs to be noticed. The snow and the height say that he has already climbed a long way, through cold and quiet, to reach this point. The lantern does not light up the whole mountain, only the next few steps, which is how inner guidance usually works: enough clarity for now, not a full map. The six-pointed star inside it is often read as a symbol of wisdom. And the downward glance matters. Having reached the top, he holds up his light for anyone still climbing, so the card is about solitude that eventually serves others.
+The gray cloak makes him almost invisible, a figure who no longer needs to be noticed. The snow and the height say that he has already climbed a long way, through cold and quiet, to reach this point. The lantern does not light up the whole mountain, only the next few steps, which is how inner guidance usually works: enough clarity for now, not a full map. The six-pointed star inside it is often read as a symbol of wisdom. And the downward glance matters. Having reached the top, he holds up his light for anyone still climbing, so the card is about solitude that eventually serves others.
 
 ## The Hermit reversed in love
 
 Reversed, The Hermit in love often describes silence that has gone on too long. In a relationship, one partner may retreat into work, a hobby or their phone, and the other is left talking to a closed door. Sometimes both people have drifted into living side by side, polite but no longer really sharing anything. The opposite can happen too: someone stays in a relationship that no longer fits mainly because being alone feels frightening.
 
-For singles, the reversed card can mean avoiding dating altogether after a hurt, or jumping into a rebound so you never have to sit with your own company. A helpful move for couples is to agree on space with a clear frame, such as "I need this weekend for myself, and on Sunday evening we talk". For singles, it helps to ask whether your solitude currently feels chosen or imposed. More on the upright side in [The Hermit in love](/en/guide/cards/the-hermit-tarot-love/).
+For singles, the reversed card can mean avoiding dating altogether after a hurt, or jumping into a rebound so you never have to sit with your own company. A helpful move for couples is to agree on time apart with a clear end point, such as "I need this weekend for myself, and we'll talk on Sunday evening". For singles, it helps to ask whether your solitude currently feels chosen or imposed. More on the upright side in [The Hermit in love](/en/guide/cards/the-hermit-tarot-love/).
 
 ## The Hermit as feelings
 
@@ -54,7 +54,7 @@ People often fear this when the card turns up in a love reading. The Hermit is b
 
 ### What does The Hermit mean with The High Priestess?
 
-Both cards turn inward, and together they deepen the theme of quiet knowing. [The High Priestess](/en/lexicon/the-high-priestess-tarot-lexikon/) brings intuition and the things that are sensed before they are spoken; The Hermit adds patience and the willingness to search alone. The pair often suggests that you already hold an important answer, and that you will hear it best by slowing down rather than asking more people for their opinions.
+Both cards turn inwards, and together they deepen the theme of quiet knowing. [The High Priestess](/en/lexicon/the-high-priestess-tarot-lexikon/) brings intuition and the things that are sensed before they are spoken; The Hermit adds patience and the willingness to search alone. The pair often suggests that you already hold an important answer, and that you will hear it best by slowing down rather than asking more people for their opinions.
 
 ### What does The Hermit reversed mean in a career reading?
 

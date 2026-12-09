@@ -1,5 +1,5 @@
 ---
-title: Dos de Oros Tarot: como sentimientos, carta del día y amor
+title: Dos de Oros Tarot: sentimientos, carta del día y amor
 metaDescription: El Dos de Oros responde quizás: depende de cuánto margen te quede. Qué siente alguien cuando sale, cómo es como persona y qué indica invertido en el amor.
 ---
 ## Simbolismo del Dos de Oros
@@ -22,7 +22,7 @@ Invertido, puede señalar sobrecarga: la persona quisiera dar más, pero no lleg
 
 ## Dos de Oros: ¿sí o no?
 
-**Quizás** – en el Dos de Oros las monedas suben y bajan, y la respuesta también oscila. Su quizás depende sobre todo de una cosa: si tienes margen para sumar algo más sin que se te caiga lo que ya sostienes. Por eso responde muy bien a preguntas de capacidad, como «¿Acepto este segundo trabajo?» o «¿Puedo meterme en este curso además de todo lo demás?». Si puedes reorganizar, la tendencia es favorable; si ya vas al límite, lo prudente es esperar. Invertido, el quizás pide primero aligerar. Haz tu pregunta en el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
+**Quizás** – en el Dos de Oros las monedas suben y bajan, y la respuesta también oscila. Su quizás depende sobre todo de una cosa: si tienes margen para sumar algo más sin que se te caiga lo que ya sostienes. Por eso responde muy bien a preguntas de capacidad, como «¿Acepto este segundo trabajo?» o «¿Puedo meterme en este curso además de todo lo demás?». Si puedes reorganizar, la tendencia es favorable; si ya vas al límite, lo prudente es esperar. Invertido, el quizás pide primero aligerar. Haz tu pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 
 ## Dos de Oros como carta del día
 
@@ -32,11 +32,11 @@ Como carta del día, el Dos de Oros te anuncia una jornada de cambios de plan y 
 
 Como persona, el Dos de Oros describe a alguien con una capacidad admirable para adaptarse. Lleva varios proyectos a la vez, resuelve imprevistos con buen humor y encuentra soluciones creativas cuando los recursos escasean. Es quien consigue cuadrar un presupuesto ajustado, cambiar de turno a última hora y aun así llegar a la cena de cumpleaños. Su ligereza contagia y ayuda a quitar dramatismo a los problemas.
 
-Su sombra es la dispersión. Puede comprometerse con demasiadas cosas, dejar decisiones importantes en el aire para no cerrar ninguna puerta o vivir en un «ya lo arreglaré» permanente. Detrás del baile, a veces hay cansancio. Quien se identifique con esta carta puede preguntarse qué parte del malabarismo eliges y cuál solo arrastras.
+Su sombra es la dispersión. Puede comprometerse con demasiadas cosas, dejar decisiones importantes en el aire para no cerrar ninguna puerta o vivir en un «ya lo arreglaré» permanente. Detrás del baile, a veces hay cansancio. Si te identificas con esta carta, pregúntate qué parte del malabarismo eliges y cuál solo arrastras.
 
 ## Dos de Oros en la salud y el bienestar
 
-En el bienestar, el Dos de Oros pone el foco en el ritmo: actividad y descanso, horas de pantalla y horas al aire libre, días intensos y días tranquilos. La carta no pide una rutina rígida, sino un balance que puedas sostener en semanas cambiantes. Fíjate en tu horario de sueño, que suele ser lo primero que se resiente cuando vas haciendo malabares, y en las comidas que acabas saltándote. Pequeños márgenes en la agenda ayudan más que grandes propósitos. Recuerda que esta lectura no es consejo médico: para cualquier duda sobre tu salud, lo indicado es hablar con un médico.
+En el bienestar, el Dos de Oros pone el foco en el ritmo: actividad y descanso, horas de pantalla y horas al aire libre, días intensos y días tranquilos. La carta no pide una rutina rígida, sino un equilibrio que puedas sostener en semanas cambiantes. Fíjate en tu horario de sueño, que suele ser lo primero que se resiente cuando vas haciendo malabares, y en las comidas que acabas saltándote. Pequeños márgenes en la agenda ayudan más que grandes propósitos. Recuerda que esta lectura no es consejo médico: para cualquier duda sobre tu salud, lo indicado es hablar con un médico.
 
 ## Afirmación del Dos de Oros
 

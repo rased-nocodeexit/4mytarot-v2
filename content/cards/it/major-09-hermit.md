@@ -1,5 +1,5 @@
 ---
-title: L'Eremita Tarocchi: rovesciato in amore, sentimenti e salute
+title: L'Eremita nei tarocchi: rovesciato in amore e sentimenti
 metaDescription: L'Eremita nei tarocchi risponde forse: la risposta matura nel silenzio. Cosa dice come sentimenti, come persona e quando, rovesciato in amore, la distanza pesa.
 ---
 ## Simbolismo dell'Eremita

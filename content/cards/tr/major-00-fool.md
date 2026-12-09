@@ -1,5 +1,5 @@
 ---
-title: Deli Tarot: Ters Aşkta, Duygular ve Evet mi Hayır mı?
+title: Deli Kartı: Ters Anlamı, Aşk, Duygular ve Evet/Hayır
 metaDescription: Deli kartı evet/hayır sorusunda evete yakındır. Ters Deli'nin aşkta ertelenen bir adımı nasıl gösterdiğini, duygular ve kişi olarak anlamını oku.
 ---
 ## Deli kartının sembolleri

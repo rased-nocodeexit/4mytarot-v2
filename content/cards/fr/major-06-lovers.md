@@ -1,6 +1,6 @@
 ---
-title: Les Amoureux Tarot : sentiments, oui ou non et amour inversé
-metaDescription: Les Amoureux répondent oui au tarot. Découvre la carte en sentiments, en tant que personne et pourquoi, inversée en amour, elle parle surtout de valeurs.
+title: Les Amoureux Tarot : sentiments, oui ou non et inversés
+metaDescription: Les Amoureux répondent oui au tarot oui ou non. Ce qu'ils disent en sentiments, et pourquoi, inversés en amour, ils parlent surtout de valeurs.
 ---
 ## Symbolisme des Amoureux
 
@@ -22,7 +22,7 @@ Inversée, elle parle de sentiments réels mais tiraillés : la personne tient �
 
 ## Les Amoureux : oui ou non ?
 
-**Oui** – Les Amoureux penchent nettement vers une réponse positive. L'image montre deux personnes accordées sous un ciel lumineux : ce que tu envisages peut fonctionner, à condition qu'il corresponde à ce qui compte pour toi. La carte répond particulièrement bien aux questions d'engagement, comme « Est-ce le bon moment d'emménager ensemble ? » ou « Ce partenariat me correspond-il ? ». Inversée, elle reste un oui, mais un oui à vérifier : est-ce bien ton choix, ou celui que les autres attendent de toi ? Tu peux poser ta propre question dans le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
+**Oui** – Les Amoureux penchent nettement vers une réponse positive. L'image montre deux personnes accordées sous un ciel lumineux : ce que tu envisages peut fonctionner, à condition que cela corresponde à ce qui compte pour toi. La carte répond particulièrement bien aux questions d'engagement, comme « Est-ce le bon moment d'emménager ensemble ? » ou « Ce partenariat me correspond-il ? ». Inversée, elle reste un oui, mais un oui à vérifier : est-ce bien ton choix, ou celui que les autres attendent de toi ? Tu peux poser ta propre question dans le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 
 ## Les Amoureux comme carte du jour
 
@@ -30,11 +30,11 @@ Tirés comme carte du jour, Les Amoureux attirent ton attention sur les petits c
 
 ## Les Amoureux en tant que personne
 
-En tant que personne, Les Amoureux décrivent quelqu'un pour qui les relations sont au centre de la vie. Ce profil cherche la profondeur plutôt que la quantité, sait créer une vraie intimité et fait sentir aux autres qu'ils sont vus. Souvent, il a le sens de l'esthétique et de l'harmonie, et joue volontiers les médiateurs quand un groupe se divise. Sa grande force : quand il s'engage, c'est en pleine conscience. Son ombre : une indécision qui peut durer, la peur de décevoir et la tendance à se fondre dans l'autre jusqu'à oublier ses propres envies. Si la carte te décrit, elle te demande où tu choisis encore pour toi-même.
+En tant que personne, Les Amoureux décrivent quelqu'un pour qui les relations sont au centre de la vie. Ce profil cherche la profondeur plutôt que la quantité, sait créer une vraie intimité et fait sentir aux autres qu'ils sont vus. Souvent, il a le sens de l'esthétique et de l'harmonie, et joue volontiers les médiateurs quand un groupe se divise. Sa grande force : quand il s'engage, c'est en pleine conscience. Sa part d'ombre : une indécision qui peut durer, la peur de décevoir et la tendance à se fondre dans l'autre jusqu'à oublier ses propres envies. Si la carte te décrit, elle te demande où tu choisis encore pour toi-même.
 
 ## Les Amoureux : santé et bien-être
 
-Côté bien-être, Les Amoureux montrent à quel point ton énergie dépend de la cohérence entre ce que tu fais et ce que tu crois juste. Un conflit de loyauté, entre travail et famille par exemple, peut fatiguer plus qu'un emploi du temps chargé. La carte t'invite à choisir des habitudes que tu aimes vraiment plutôt que celles qu'on t'impose : une marche à deux, un repas partagé sans écran, une activité qui réunit corps et plaisir. La carte ne remplace pas un avis médical : pour toute question de santé, adresse-toi à un médecin.
+Côté bien-être, Les Amoureux montrent à quel point ton énergie dépend de la cohérence entre ce que tu fais et ce que tu crois juste. Un conflit de loyauté, entre travail et famille par exemple, peut fatiguer plus qu'un emploi du temps chargé. La carte t'invite à choisir des habitudes que tu aimes vraiment plutôt que celles qu'on t'impose : une marche à deux, un repas partagé sans écran, une activité qui réunit corps et plaisir. Elle ne remplace pas un avis médical : pour toute question de santé, adresse-toi à un médecin.
 
 ## Les Amoureux comme carte de l'année
 

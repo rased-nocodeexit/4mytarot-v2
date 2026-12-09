@@ -1,6 +1,6 @@
 ---
 title: Queen of Swords Tarot: Reversed in Love, Person & Feelings
-metaDescription: The Queen of Swords gives a maybe in yes or no readings. See her as feelings and as a person, and why reversed in love honesty can turn into armour.
+metaDescription: The Queen of Swords gives a maybe in yes or no readings. See her as feelings and as a person, and why reversed in love honesty can turn into armor.
 ---
 ## Queen of Swords symbolism: what the card shows
 
@@ -10,27 +10,27 @@ The upright blade is the heart of the card: a mind that does not bend the truth 
 
 ## Queen of Swords reversed in love
 
-Reversed, the Queen of Swords in love often shows honesty that has hardened into armour. In a couple, that can mean sarcasm in place of a real conversation, keeping score of every past mistake, or cold silence after an argument that lasts longer than the argument itself. Sometimes one partner analyses the relationship in great detail but never says how they actually feel. The words are clever; the closeness is missing.
+Reversed, the Queen of Swords in love often shows honesty that has hardened into armor. In a couple, that can mean sarcasm in place of a real conversation, keeping score of every past mistake, or cold silence after an argument that lasts longer than the argument itself. Sometimes one partner analyses the relationship in great detail but never says how they actually feel. The words are clever; the closeness is missing.
 
 For singles, the reversed queen can describe dating with a long checklist and a quick red pen. Someone is crossed off for one awkward message, or a new person is held at a distance because an old hurt still sets the rules. The card is not saying you should lower your standards. It asks whether your boundaries protect you or simply keep everyone out. A useful first step is to say one true sentence that is about you rather than about the other person. The upright side, with its clear and fair communication, is described in [the Queen of Swords love meaning](/en/guide/cards/queen-of-swords-tarot-love/).
 
 ## Queen of Swords as feelings
 
-If you ask how someone feels about you and the Queen of Swords appears, the answer is often respect before romance. The person tends to see you clearly, with your strengths and your contradictions, and appreciates that you do not play games. Their feelings may be real but carefully held: they want honesty, and they want to know where they stand before they open up further. Affection from this card rarely arrives as grand gestures. It shows as candour, as remembering exactly what you said, and as the occasional dry joke only the two of you understand.
+If you ask how someone feels about you and the Queen of Swords appears, the answer is often respect before romance. The person tends to see you clearly, with your strengths and your contradictions, and appreciates that you do not play games. Their feelings may be real but carefully held: they want honesty, and they want to know where they stand before they open up further. Affection from this card rarely arrives as grand gestures. It shows in candor, in remembering exactly what you said, and in the occasional dry joke only the two of you understand.
 
 Reversed, the card can point to guardedness, a past hurt that has made them cautious, or resentment they have not spoken out loud. These are tendencies to reflect on. What another person feels can only be confirmed by asking them.
 
 ## Queen of Swords: yes or no?
 
-**Maybe** – the Queen of Swords does not decide on hope or fear; she waits for the facts. That is why she answers questions well when the information is there to be checked: "Is this offer fair?", "Should I accept these terms?", "Is it time to tell my friend what I really think?" Read the contract, ask the direct question, and the maybe often turns into a clear answer of your own. Reversed, her clarity is clouded by bias or old pain, so separate what you know from what you fear before you decide. A quick tendency for a new question comes from the [one-card yes or no tarot](/en/yes-no-tarot/).
+**Maybe** – the Queen of Swords does not decide on the basis of hope or fear; she waits for the facts. That is why she answers questions well when the information is there to be checked: "Is this offer fair?", "Should I accept these terms?", "Is it time to tell my friend what I really think?" Read the contract, ask the direct question, and the maybe often turns into a clear answer of your own. Reversed, her clarity is clouded by bias or old pain, so separate what you know from what you fear before you decide. For a quick sense of where a new question leans, try the [one-card yes or no tarot](/en/yes-no-tarot/).
 
 ## Queen of Swords as your card of the day
 
-With the Queen of Swords as your card of the day, the theme is saying things plainly. Today you might notice how often you soften a no until it sounds like a yes, or how much extra explanation you add to a simple request. Try the opposite once. Write the important email in three sentences instead of three paragraphs, or decline one request without apologising twice. The queen is not asking you to be harsh, only clear. If you want a different card tomorrow, the [daily card draw](/en/daily-card/) is free and needs no sign-up.
+With the Queen of Swords as your card of the day, the theme is saying things plainly. Today you might notice how often you soften a no until it sounds like a yes, or how much extra explanation you add to a simple request. Try the opposite once. Write the important email in three sentences instead of three paragraphs, or decline one request without apologizing twice. The queen is not asking you to be harsh, only clear. If you want a different card tomorrow, the [daily card draw](/en/daily-card/) is free and needs no sign-up.
 
 ## Queen of Swords as a person
 
-As a person, the Queen of Swords is perceptive, independent and quietly witty. This is someone who listens properly, then asks the one question everyone else was avoiding. They value truth over social comfort and can usually spot a pretence from across the room. Often they have been through difficult experiences and turned them into judgement, which makes them a good friend to call when you need an honest view rather than reassurance. They keep firm boundaries and are rarely dependent on anyone's approval.
+As a person, the Queen of Swords is perceptive, independent and quietly witty. This is someone who listens properly, then asks the one question everyone else was avoiding. They value truth over social comfort and can usually spot a pretence from across the room. Often they have been through difficult experiences and turned them into sound judgement, which makes them a good friend to call when you need an honest view rather than reassurance. They keep firm boundaries and are rarely dependent on anyone's approval.
 
 The shadow side is coolness. Their remarks can cut deeper than they intend, their standards can make others feel permanently tested, and accepting help may feel like weakness to them. When this card describes you, it asks whether your sharpness still serves the truth, or whether it has started to serve as a wall.
 

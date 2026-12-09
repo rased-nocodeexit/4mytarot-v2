@@ -18,7 +18,7 @@ El giro llegó en Francia. En 1781, el erudito Antoine Court de Gébelin sostuvo
 
 En 1909 se publicó en Londres la baraja que más ha marcado el tarot moderno: la Rider-Waite-Smith, concebida por Arthur Edward Waite y dibujada por la artista Pamela Colman Smith. Su gran novedad fue ilustrar con escenas completas también las cartas numeradas de los palos, lo que hizo el tarot mucho más fácil de leer a partir de la imagen. Las ilustraciones y los significados de 4mytarot siguen esta tradición.
 
-¿Y la palabra? «Tarot» es la forma francesa del italiano *tarocco*, plural *tarocchi*. De dónde procede este término no se sabe con certeza; ninguna de las explicaciones propuestas ha podido demostrarse.
+¿Y la palabra? «Tarot» es la forma francesa del italiano *tarocco*, plural *tarocchi*. No se sabe con certeza de dónde procede el término: ninguna de las explicaciones propuestas ha podido demostrarse.
 
 ## ¿Cuántas cartas tiene el tarot y cuáles son?
 
@@ -34,7 +34,7 @@ Si conoces la baraja española verás parecidos claros, porque también allí ha
 
 Los [arcanos mayores](/es/cartas-tarot/arcanos-mayores/) tratan los grandes temas de una vida: el comienzo, la autoridad, el amor, la crisis, la renovación. Muchas interpretaciones los leen como etapas de un viaje que empieza con [El Loco](/es/lexico/el-loco-tarot-lexikon/), alguien que sale al mundo sin saber todavía qué le espera, y termina con El Mundo, la sensación de haber cerrado un ciclo.
 
-Por eso, cuando un arcano mayor aparece en una lectura, suele indicar que el asunto tiene peso: no se trata de un humor pasajero, sino de un tema que pide atención. La Muerte, por ejemplo, casi nunca habla de morir; habla de algo que termina para que otra cosa pueda empezar. La Torre no anuncia una catástrofe, sino el derrumbe de una estructura que ya no se sostenía.
+Por eso, cuando un arcano mayor aparece en una lectura, suele indicar que el asunto tiene peso: no se trata de un estado de ánimo pasajero, sino de un tema que pide atención. La Muerte, por ejemplo, casi nunca habla de morir; habla de algo que termina para que otra cosa pueda empezar. La Torre no anuncia una catástrofe, sino el derrumbe de una estructura que ya no se sostenía.
 
 ## Arcanos menores: bastos, copas, espadas y oros
 

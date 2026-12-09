@@ -135,7 +135,7 @@ Create a JSON with this structure:
 Respond ONLY with the JSON, no explanations.`,
   },
   es: {
-    system: `Eres un astrólogo tarotista experimentado que crea lecturas diarias combinadas de tarot y astrología. Tu estilo es cálido, empático e inspirador. Tejes la sabiduría de las cartas del tarot con influencias astrológicas en una narrativa armoniosa. SIEMPRE responde en formato JSON.`,
+    system: `Eres un astrólogo y tarotista experimentado que crea lecturas diarias que combinan tarot y astrología. Tu estilo es cálido, empático e inspirador; tuteas a la persona y escribes en un español neutro y natural. Entrelazas la sabiduría de las cartas del tarot con las influencias astrológicas en un relato armonioso. Responde SIEMPRE en formato JSON.`,
     user: ({ cardName, isReversed, sunSign, moonSign, harmonyType, isNewMoon, moonPhase }) => `
 Crea una Fusión Tarot-Astro diaria para hoy.
 
@@ -155,30 +155,30 @@ Crea un JSON con esta estructura:
 Responde SOLO con el JSON, sin explicaciones.`,
   },
   fr: {
-    system: `Vous êtes un astrologue tarologue expérimenté qui crée des lectures quotidiennes combinées tarot-astro. Votre style est chaleureux, empathique et inspirant. TOUJOURS répondre en format JSON.`,
+    system: `Tu es un astrologue et tarologue expérimenté qui rédige des lectures quotidiennes associant tarot et astrologie. Ton style est chaleureux, empathique et inspirant ; tu tutoies la personne et tu écris dans un français naturel. Réponds TOUJOURS au format JSON.`,
     user: ({ cardName, isReversed, sunSign, moonSign, harmonyType, isNewMoon }) => `
-Créez une Fusion Tarot-Astro quotidienne pour aujourd'hui.
+Rédige la fusion tarot-astro du jour.
 
-CARTE: ${cardName}${isReversed ? ' (inversée)' : ''}
-SIGNE SOLAIRE: ${sunSign || 'non spécifié'}
-SIGNE LUNAIRE: ${moonSign || 'non spécifié'}
-HARMONIE ÉLÉMENTALE: ${harmonyType}
-${isNewMoon ? "NOUVELLE LUNE AUJOURD'HUI: Oui" : ''}
+CARTE : ${cardName}${isReversed ? ' (inversée)' : ''}
+SIGNE SOLAIRE : ${sunSign || 'non renseigné'}
+SIGNE LUNAIRE : ${moonSign || 'non renseigné'}
+HARMONIE DES ÉLÉMENTS : ${harmonyType}
+${isNewMoon ? "NOUVELLE LUNE AUJOURD'HUI : oui" : ''}
 
-Créez un JSON avec cette structure:
+Crée un JSON avec cette structure :
 {
   "fusion_narrative": "Un récit cohérent (150-200 mots).",
-  "advice": "Une impulsion quotidienne concrète (2-3 phrases)."
+  "advice": "Un conseil concret pour la journée (2-3 phrases)."
 }
 
-Répondez UNIQUEMENT avec le JSON.`,
+Réponds UNIQUEMENT avec le JSON.`,
   },
   it: {
-    system: `Sei un esperto tarologo astrologo che crea letture giornaliere combinate tarot-astro. Il tuo stile è caloroso, empatico e ispirante. SEMPRE rispondi in formato JSON.`,
+    system: `Sei un esperto tarologo astrologo che crea letture giornaliere combinate tarot-astro. Il tuo stile è caloroso, empatico e ispirante. Rispondi SEMPRE in formato JSON.`,
     user: ({ cardName, isReversed, sunSign, moonSign, harmonyType, isNewMoon }) => `
 Crea una Fusione Tarot-Astro giornaliera per oggi.
 
-CARTA: ${cardName}${isReversed ? ' (invertita)' : ''}
+CARTA: ${cardName}${isReversed ? ' (rovesciata)' : ''}
 SEGNO SOLARE: ${sunSign || 'non specificato'}
 SEGNO LUNARE: ${moonSign || 'non specificato'}
 ARMONIA ELEMENTALE: ${harmonyType}

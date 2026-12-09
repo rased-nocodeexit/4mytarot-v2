@@ -10,13 +10,13 @@ Each element adds to her character. Lions belong to fire and to Leo, a fire sign
 
 ## Queen of Wands reversed in love
 
-Reversed, the Queen of Wands in love tends to show confidence out of balance, in one of two directions. Some days it dims: you hold back an opinion, dress to disappear or tell yourself you are "too much" for the person you like. Other days it flares up as jealousy, a need to be the centre of attention, or making every decision for both of you because waiting feels unbearable. For couples, the reversed queen may point to competition instead of partnership, such as who gets the credit with friends or whose career comes first.
+Reversed, the Queen of Wands in love tends to show confidence out of balance, in one of two directions. Some days it dims: you hold back an opinion, dress to disappear or tell yourself you are "too much" for the person you like. Other days it flares up as jealousy, a need to be the center of attention, or making every decision for both of you because waiting feels unbearable. For couples, the reversed queen may point to competition instead of partnership, such as who gets the credit with friends or whose career comes first.
 
 Singles might notice that they attract people who admire their spark but never meet them as equals, or that they shrink after one hurtful remark. The card invites you to find the steady middle: warm, direct and secure without needing applause. How the queen shines upright in relationships is the subject of [the Queen of Wands love meaning](/en/guide/cards/queen-of-wands-tarot-love/).
 
 ## Queen of Wands as feelings
 
-When you ask what someone feels and the Queen of Wands answers, the tendency is admiration combined with warmth. The person may find you attractive, magnetic and fun to be around, and likely feels more alive in your company. These are confident feelings: someone who feels this way does not usually play games and may well say what they want. There is respect in this card too, a sense that they see you as strong in your own right.
+When you ask what someone feels and the Queen of Wands answers, the tendency is admiration combined with warmth. The person may find you attractive, magnetic and fun to be around, and probably feels more alive in your company. These are confident feelings: someone who feels this way does not usually play games and may well say what they want. There is respect in this card too, a sense that they see you as strong in your own right.
 
 Reversed, the feelings may still be present but tangled with insecurity or possessiveness. The person might compare themselves to you, feel jealous of your attention elsewhere or hide their interest out of pride. Take these as tendencies to reflect on, not certainties. Real clarity about another person's heart comes from talking with them.
 
@@ -46,7 +46,7 @@ In wellbeing questions, the Queen of Wands often points to vitality that thrives
 
 ### Which zodiac sign is the Queen of Wands?
 
-Many readers connect her with the fire signs Aries, Leo and Sagittarius, and the lions on her throne make Leo a popular match. These links are a tradition rather than a fixed rule, and different systems assign the court cards differently. In a reading, the card can describe anyone, whatever their birth date: what counts is the confident, warm way of acting, not the sign on someone's chart.
+Many readers connect her with the fire signs Aries, Leo and Sagittarius, and the lions on her throne make Leo a popular match. These links are a tradition rather than a fixed rule, and different systems assign the court cards differently. In a reading, the card can describe anyone, whatever their birth date: what counts is the confident, warm way of acting, not the sign in someone's chart.
 
 ### What does the Queen of Wands mean with the King of Wands?
 
@@ -54,4 +54,4 @@ Two mature fire cards together often describe a powerful partnership between peo
 
 ### What does the Queen of Wands mean for your career?
 
-Upright, the queen is one of the strongest court cards for work. She favours visible roles, leadership, sales, teaching, creative fields and starting your own venture, and she suggests that your reputation and personal presence are assets right now. Reversed, she can point to overwork or to friction with a colleague who feels overshadowed. For more detail, see [the Queen of Wands in career readings](/en/guide/cards/queen-of-wands-tarot-career/).
+Upright, the queen is one of the strongest court cards for work. She favors visible roles, leadership, sales, teaching, creative fields and starting your own venture, and she suggests that your reputation and personal presence are assets right now. Reversed, she can point to overwork or to friction with a colleague who feels overshadowed. For more detail, see [the Queen of Wands in career readings](/en/guide/cards/queen-of-wands-tarot-career/).

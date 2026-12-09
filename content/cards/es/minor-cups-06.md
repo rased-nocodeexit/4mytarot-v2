@@ -16,7 +16,7 @@ Si no tienes pareja, la carta invertida aparece a menudo cuando sigues pensando 
 
 ## Seis de Copas como sentimientos
 
-En una pregunta sobre lo que alguien siente por ti, el Seis de Copas habla de un cariño tierno y familiar. La persona se siente cómoda y segura contigo, como en casa; quizás recuerda con frecuencia momentos que habéis compartido o siente que os conocéis desde siempre. Es un afecto dulce, con ganas de cuidarte y de tener pequeños detalles, aunque no siempre arde con la intensidad de una pasión. Puede ser amor, amistad profunda o algo a medio camino.
+En una pregunta sobre lo que alguien siente por ti, el Seis de Copas habla de un cariño tierno y familiar. La persona se siente cómoda y segura contigo, como en casa; quizás recuerda con frecuencia momentos compartidos contigo o siente que te conoce desde siempre. Es un afecto dulce, con ganas de cuidarte y de tener pequeños detalles, aunque no siempre arde con la intensidad de una pasión. Puede ser amor, amistad profunda o algo a medio camino.
 
 Invertida, la carta sugiere que el sentimiento puede estar más ligado al recuerdo que al presente: alguien que añora cómo erais antes, o que todavía tiene la cabeza en otra historia anterior. Úsalo como punto de partida para observar, no como certeza; los sentimientos de otra persona solo los conoce ella.
 

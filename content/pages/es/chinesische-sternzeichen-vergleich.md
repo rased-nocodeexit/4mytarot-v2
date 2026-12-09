@@ -1,5 +1,5 @@
 ---
-title: Compatibilidad en el zodiaco chino: trígonos, choques y elementos
+title: Compatibilidad en el zodiaco chino: trígonos y choques
 metaDescription: Cómo funciona la compatibilidad del zodiaco chino: los cuatro trígonos, las seis parejas en choque, el elemento del año y cómo encontrar tu signo.
 ---
 La compatibilidad en el zodiaco chino se basa en la relación entre los doce animales del ciclo. La tradición los agrupa en familias afines y en parejas opuestas, y añade una segunda capa con el elemento del año de nacimiento. Aquí tienes las reglas clásicas para entender una comparación.
@@ -38,7 +38,7 @@ Cada año tiene, además del animal, uno de los cinco elementos: metal, agua, ma
 
 ### Cómo leer el resultado de la comparación
 
-Ten en cuenta que esta página explica las reglas tradicionales. Las fichas de cada signo en el sitio describen algunas compatibilidades de forma más matizada, por lo que no todo se reduce a trígonos y choques. Lee el resultado como una descripción de dinámicas posibles: qué os resulta fácil, dónde podéis malinterpretaros y qué podríais negociar.
+Ten en cuenta que esta página explica las reglas tradicionales. Las fichas de cada signo en 4mytarot describen algunas compatibilidades de forma más matizada, por lo que no todo se reduce a trígonos y choques. Lee el resultado como una descripción de dinámicas posibles: qué les resulta fácil a ambos, dónde pueden malinterpretarse y qué podrían negociar.
 
 Una buena pregunta tras la comparación: «¿En qué situaciones nos complementamos y en cuáles chocamos de verdad?». Te dirá más que la etiqueta «compatible» o «incompatible».
 

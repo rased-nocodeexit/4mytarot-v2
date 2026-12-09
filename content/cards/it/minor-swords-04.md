@@ -1,5 +1,5 @@
 ---
-title: Quattro di Spade Tarocchi: sì o no, sentimenti e benessere
+title: Quattro di Spade nei tarocchi: sì o no, sentimenti, benessere
 metaDescription: Il Quattro di Spade risponde forse: prima serve una pausa. Cosa significa come sentimenti e come persona, e rovesciato in amore dopo un lungo silenzio.
 ---
 ## Simbolismo del Quattro di Spade

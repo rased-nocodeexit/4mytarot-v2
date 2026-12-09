@@ -1,5 +1,5 @@
 ---
-title: Cinque di Bastoni tarocchi: amore rovesciato e come persona
+title: Cinque di Bastoni nei tarocchi: rovesciato in amore, persona
 metaDescription: Il Cinque di Bastoni tende al no. Scopri cosa rivela come sentimenti e come persona, e perché rovesciato in amore i litigi lasciano spesso il posto ai silenzi.
 ---
 ## Simbolismo del Cinque di Bastoni
@@ -10,7 +10,7 @@ Negli Arcani Minori il cinque è il numero che rompe l'equilibrio raggiunto con 
 
 ## Cinque di Bastoni rovesciato in amore
 
-Rovesciato, il Cinque di Bastoni in amore cambia spesso la forma del conflitto: al posto delle discussioni accese arrivano i silenzi. Una coppia può evitare con cura gli argomenti scomodi, come i soldi, le vacanze con i suoceri o chi si occupa di cosa in casa, pur di non litigare, mentre la tensione resta sotto la superficie. In altri casi la carta capovolta indica che una fase di scontri sta davvero finendo e che entrambi cercano un terreno comune; la differenza la fa quanto vi sentite ascoltati.
+Rovesciato, il Cinque di Bastoni in amore cambia spesso la forma del conflitto: al posto delle discussioni accese arrivano i silenzi. Una coppia può evitare con cura gli argomenti scomodi, come i soldi, le vacanze con i suoceri o chi si occupa di cosa in casa, pur di non litigare, mentre la tensione resta sotto la superficie. In altri casi la carta rovesciata indica che una fase di scontri sta davvero finendo e che entrambi cercano un terreno comune; la differenza la fa quanto vi sentite ascoltati.
 
 Per i single, può descrivere la stanchezza di competere: le app di incontri vissute come una gara, il confronto continuo con l'ex della persona che ti interessa, oppure un conflitto interiore tra il desiderio di legarsi e quello di restare liberi. Spesso aiuta chiedersi per chi si sta gareggiando. Come la carta dritta si muove tra sfide e crescita nella coppia lo racconta la guida al [Cinque di Bastoni in amore](/it/guida/carte/cinque-di-bastoni-tarot-amore/).
 

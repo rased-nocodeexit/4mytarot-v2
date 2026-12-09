@@ -1,5 +1,5 @@
 ---
-title: Sei di Bastoni tarocchi: sentimenti, sì o no e come persona
+title: Sei di Bastoni nei tarocchi: sentimenti, sì o no, persona
 metaDescription: Il Sei di Bastoni dice sì nei tarocchi. Cosa significa come sentimenti e come persona, e perché rovesciato in amore mette a nudo il bisogno di approvazione.
 ---
 ## Simbolismo del Sei di Bastoni
@@ -10,7 +10,7 @@ Ogni elemento parla di riconoscimento pubblico. L'alloro, fin dall'antichità, �
 
 ## Sei di Bastoni rovesciato in amore
 
-Rovesciato, il Sei di Bastoni in amore mette in luce il rapporto tra la coppia e lo sguardo degli altri. Può succedere che uno dei due si senta poco apprezzato: fa tanto per la relazione, organizza, sostiene, ma nessuno se ne accorge, a partire dal partner. Oppure la relazione vive troppo in vetrina, tra foto perfette sui social e una quotidianità meno brillante, e il bisogno di sembrare felici prende il posto dell'esserlo. A volte la carta capovolta segnala anche una competizione nascosta: chi dei due ha più successo, chi guadagna di più, chi viene ammirato dagli amici.
+Rovesciato, il Sei di Bastoni in amore mette in luce il rapporto tra la coppia e lo sguardo degli altri. Può succedere che uno dei due si senta poco apprezzato: fa tanto per la relazione, organizza, sostiene, ma nessuno se ne accorge, a partire dal partner. Oppure la relazione vive troppo in vetrina, tra foto perfette sui social e una quotidianità meno brillante, e il bisogno di sembrare felici prende il posto dell'esserlo. A volte la carta rovesciata segnala anche una competizione nascosta: chi dei due ha più successo, chi guadagna di più, chi viene ammirato dagli amici.
 
 Per i single, può parlare di un'autostima che vacilla dopo un rifiuto, o della tendenza a cercare un partner che faccia bella figura più che uno con cui stare bene. Riconoscere da sé il proprio valore è il primo passo. Il lato dritto della carta è descritto nella guida al [Sei di Bastoni in amore](/it/guida/carte/sei-di-bastoni-tarot-amore/).
 
@@ -22,7 +22,7 @@ Rovesciato, l'ammirazione può mescolarsi a insicurezza o rivalità: forse ti st
 
 ## Sei di Bastoni: sì o no?
 
-**Sì** – il Sei di Bastoni dà un sì da vincitore. La carta mostra lo sforzo che viene riconosciuto, quindi sostiene soprattutto ciò per cui hai già lavorato. È particolarmente adatta a domande su esiti e valutazioni, come "Il mio progetto verrà approvato?" o "Ha senso candidarmi per quel ruolo di responsabilità?". Qui il sì non nasce dal caso, ma dalla preparazione. Rovesciata, la risposta resta positiva ma meno trionfale: il risultato può arrivare in ritardo, in forma più modesta o senza gli applausi sperati, e la carta ti chiede se ti basta sapere di aver fatto bene. Puoi provare con la tua domanda sui [tarocchi sì o no](/it/tarocchi-si-o-no/).
+**Sì** – il Sei di Bastoni dà un sì da vincitore. La carta mostra lo sforzo che viene riconosciuto, quindi sostiene soprattutto ciò per cui hai già lavorato. È particolarmente adatta a domande su esiti e valutazioni, come "Il mio progetto verrà approvato?" o "Ha senso candidarmi per quel ruolo di responsabilità?". Qui il sì non nasce dal caso, ma dalla preparazione. Rovesciata, la risposta resta positiva ma meno trionfale: il risultato può arrivare in ritardo, in forma più modesta o senza gli applausi sperati, e la carta ti chiede se ti basta sapere di aver fatto bene. Puoi fare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 
 ## Sei di Bastoni come carta del giorno
 

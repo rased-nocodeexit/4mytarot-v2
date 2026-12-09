@@ -6,7 +6,7 @@ export const en: LoveTarotCopy = {
     'Free love tarot reading, no sign-up: draw one or three cards about love and relationships. For singles and couples, to reflect on, not a prediction.',
   h1: 'Love Tarot: Cards for Love and Relationships',
   lead:
-    'Draw one card or three about whatever is on your mind in love right now. Each card comes with its meaning in love and a question to take further. Free, no sign-up, and no promises about how things turn out.',
+    'Draw one card or three about whatever is on your mind in love right now. Each card comes with its meaning in love and a question to reflect on. Free, no sign-up, and no promises about how things turn out.',
   linkLabel: 'Free love tarot reading',
   tool: {
     prompt: 'Think of your question about love and choose how many cards to draw.',
@@ -18,7 +18,7 @@ export const en: LoveTarotCopy = {
     positions: ['You', 'The connection', 'Next step'],
     reflect: 'To think about',
     questions: [
-      'Which part of this do you recognise in yourself, and which part would you rather not see?',
+      'Which part of this do you recognize in yourself, and which part would you rather not see?',
       'Where does this show between the two of you, or between you and the person you have in mind?',
       'Which part of this can you do yourself, without waiting for anyone else?',
     ],
@@ -29,7 +29,7 @@ export const en: LoveTarotCopy = {
   how: [
     'Cards are drawn at random from all 78 cards of the Rider-Waite-Smith deck. One card gives you a single prompt. With three cards, the first stands for you, the second for the connection and the third for a next step that is in your own hands.',
     'For each card you read its meaning for love and relationships. Cards are always upright here, so that the text stays unambiguous.',
-    'You get the most out of it if you put your question into one sentence first, and make it a question about yourself. “What do I need in order to trust again?” takes you further than “Will he come back?”.',
+    'You get the most out of it if you put your question into one sentence first, and make it a question about yourself. “What do I need in order to trust again?” takes you further than “Will he come back?”',
     'Tarot does not know what another person thinks or will do. It gives you an image in which you notice what you hope for, what you fear and what you have known for a while.',
   ],
   situationsTitle: 'Love tarot for singles, for couples and for open questions',
@@ -38,20 +38,20 @@ export const en: LoveTarotCopy = {
     {
       title: 'Love tarot for singles',
       text: [
-        'People who are single often ask the cards when they will meet someone. No card names a date. Questions about what you bring with you are more rewarding: what picture of a relationship do I carry around? What was missing for me before, and how would I recognise it today if it were there?',
-        'Cards such as the {c36} or the {c47} stand for openness and an offer, {c9} for a time when being alone is not a lack. None of them says that someone will arrive or stay away. They show the frame of mind you are travelling in.',
+        'People who are single often ask the cards when they will meet someone. No card names a date. Questions about what you bring with you are more rewarding: what picture of a relationship do I carry around? What was missing for me before, and how would I recognize it today if it were there?',
+        'Cards such as the {c36} or the {c47} stand for openness and an invitation, {c9} for a time when being alone is not a lack. None of them says that someone will arrive or stay away. They show the frame of mind you are in.',
       ],
       questions: [
         'What do I want from a relationship that I have not allowed myself so far?',
-        'Which old story do I tell myself about me and love?',
+        'Which old story do I tell myself about myself and love?',
         'What can I do in the next few weeks to meet people?',
       ],
     },
     {
       title: 'Love tarot for couples',
       text: [
-        'In a relationship the cards work well as a way into a conversation. If each of you draws a card for the same question, say “What do I need from us right now?”, and describes what you see in it, more tends to get said than in a head-on talk.',
-        'Hard cards such as the {c52} or {c16} do not mean a relationship is failing. They name a hurt or an upheaval that wants to be talked about. No card decides whether you part or stay together, and with lasting conflict couples counselling helps more than any spread.',
+        'In a relationship the cards work well as a way into a conversation. If each of you draws a card for the same question, say “What do I need from us right now?”, and you each describe what you see in it, more tends to get said than in a head-on talk.',
+        'Hard cards such as the {c52} or {c16} do not mean a relationship is failing. They name a hurt or an upheaval that needs to be talked about. No card decides whether you part or stay together, and with lasting conflict couples counselling helps more than any spread.',
       ],
       questions: [
         'What is going well between us that we no longer notice?',
@@ -60,10 +60,10 @@ export const en: LoveTarotCopy = {
       ],
     },
     {
-      title: '“What does he feel, what does she feel for me?”',
+      title: '“How does he or she feel about me?”',
       text: [
         'This is the most common question in love tarot, and the one no card can answer. What another person feels, you only learn from that person. Drawing cards to be certain about somebody else usually means drawing until the answer fits, and feeling more restless afterwards than before.',
-        'Turn the question round and it becomes useful: what do I feel? What am I reading into the other person’s behaviour, and how much of that is wishing? What would I do if I already knew the answer? If a break-up or unreturned love is weighing heavily on you, talk to people you trust or look for professional support.',
+        'Turn the question round and it becomes useful: what do I feel? What am I reading into the other person’s behavior, and how much of that is wishing? What would I do if I already knew the answer? If a break-up or unreturned love is weighing heavily on you, talk to people you trust or look for professional support.',
       ],
       questions: [
         'What do I know for certain, and what am I only guessing?',
@@ -81,12 +81,12 @@ export const en: LoveTarotCopy = {
     'A feeling begins, open and without a fixed shape yet.',
     'Sensuality, care and room to grow.',
     'Shared happiness in everyday life, family in the wide sense.',
-    'An invitation full of feeling, and the question of how binding it is.',
+    'An invitation full of feeling, and the question of how much commitment lies behind it.',
     'Arriving and celebrating together, often a home.',
     'Trust that returns after a hard time.',
     'Time for yourself: clarity before the next commitment.',
     'Strong attraction, and the question of where a bond turns into dependence.',
-    'Hurt and heartache that want to be put into words.',
+    'Hurt and heartache that need to be put into words.',
     'An upheaval that shows what no longer holds.',
   ],
   moreTitle: 'Yes or no tarot, the Love Cross and compatibility',

@@ -1,6 +1,6 @@
 ---
 title: Deux d'Épées Tarot : sentiments, oui ou non et carte du jour
-metaDescription: Le Deux d'Épées répond peut-être : tout dépend d'un choix pas encore fait. Ce qu'il dit des sentiments bloqués et de l'impasse qui se brise inversé en amour.
+metaDescription: Le Deux d'Épées répond peut-être : tout dépend d'un choix encore à faire. Ce qu'il dit des sentiments bloqués et, inversé en amour, de l'impasse qui se brise.
 ---
 ## Symbolisme du Deux d'Épées
 
@@ -12,7 +12,7 @@ Le bandeau dit l'essentiel : elle a choisi de ne pas regarder. Les bras croisés
 
 Inversé, le Deux d'Épées en amour signale souvent que l'impasse ne tient plus. Le bandeau glisse : une conversation repoussée depuis des mois finit par avoir lieu, une information sur l'autre arrive, ou l'un des deux annonce enfin ce qu'il veut. Pour un couple qui vivait dans une sorte de trêve, ce moment peut être inconfortable, mais il remet du mouvement. La carte peut aussi décrire l'inverse : davantage de confusion, quand on oscille désormais entre plusieurs avis, celui des amis, de la famille, des forums, sans plus entendre le sien.
 
-Pour les célibataires, la lame inversée évoque par exemple une hésitation entre deux personnes qui se règle d'elle-même, parce que l'une s'est lassée d'attendre. Ou la décision de revenir sur les applications de rencontre après une longue pause. L'invitation reste la même : choisir activement plutôt que laisser les circonstances choisir à ta place. Pour la lecture à l'endroit, vois [le Deux d'Épées en amour](/fr/guide/cartes/deux-depees-tarot-amour/).
+Pour les célibataires, la lame inversée évoque par exemple une hésitation entre deux personnes qui se règle d'elle-même, parce que l'une s'est lassée d'attendre. Ou la décision de revenir sur les applications de rencontre après une longue pause. L'invitation reste la même : choisir activement plutôt que laisser les circonstances choisir à ta place. Pour la lecture à l'endroit, lis [le Deux d'Épées en amour](/fr/guide/cartes/deux-depees-tarot-amour/).
 
 ## Le Deux d'Épées en sentiments
 
@@ -22,7 +22,7 @@ Inversé, la carte suggère que ce barrage commence à céder : la personne se r
 
 ## Deux d'Épées : oui ou non ?
 
-**Peut-être** – le Deux d'Épées ne tranche pas, et c'est justement son message. La réponse n'est pas encore écrite parce qu'une décision, la tienne ou celle d'une autre personne, n'a pas été prise. Il répond surtout bien aux questions où tu attends que la situation choisisse pour toi : « Dois-je accepter l'offre A ou attendre l'offre B ? », « Faut-il en parler maintenant ? ». Inversé, le peut-être se rapproche d'une réponse : les choses se débloquent, souvent parce qu'une information nouvelle arrive. Avant de tirer une autre carte, demande-toi quelle information te manque. Le [tarot oui ou non](/fr/tarot-oui-non/) peut t'aider à reformuler ta question de façon plus précise.
+**Peut-être** – le Deux d'Épées ne tranche pas, et c'est justement son message. La réponse n'est pas encore écrite parce qu'une décision, la tienne ou celle d'une autre personne, n'a pas été prise. Il éclaire surtout les questions où tu attends que la situation choisisse pour toi : « Dois-je accepter l'offre A ou attendre l'offre B ? », « Faut-il en parler maintenant ? ». Inversé, le peut-être se rapproche d'une réponse : les choses se débloquent, souvent parce qu'une information nouvelle arrive. Avant de tirer une autre carte, demande-toi quelle information te manque. Le [tarot oui ou non](/fr/tarot-oui-non/) peut t'aider à reformuler ta question de façon plus précise.
 
 ## Le Deux d'Épées comme carte du jour
 

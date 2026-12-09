@@ -1,5 +1,5 @@
 ---
-title: La Morte tarocchi: sentimenti, sì o no e rovesciata in amore
+title: La Morte nei tarocchi: sì o no e rovesciata in amore
 metaDescription: La Morte nei tarocchi tende al no nelle domande sì o no. Cosa dice come sentimenti, come carta dell'anno e rovesciata in amore, quando una storia non si chiude.
 ---
 ## Simbolismo della Morte

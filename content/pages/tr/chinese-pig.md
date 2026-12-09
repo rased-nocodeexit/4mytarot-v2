@@ -40,7 +40,7 @@ Domuz'un sabit elementi su, enerjisi yin'dir. Her Domuz yılı ise yılın son r
 
 ### Ateş Atı Yılında Domuz (2026)
 
-Ateş Atı Yılı 17 Şubat 2026'da başladı ve 6 Şubat 2027'de Ateş Keçisi Yılı başlayana kadar sürecek. Sitede At ile Domuz arasında ne özel bir uyum ne de bir zorluk listelenir; ilişki nötrdür. Hızlı ve coşkulu bir yıl, rahatına düşkün Domuz'u bazen yorabilir, ama yeni deneyimlere kapı da açabilir. Kendine şunu sorabilirsin: Bu yıl hangi konuda kendi sınırlarımı daha net çizmek istiyorum? Güncel temalar için [Çin burç yorumlarına](/tr/cin-burclari/), batı burçlarına genel bir bakış için ise [12 burç işareti](/tr/burc-isaretleri/) sayfasına göz atabilirsin.
+Ateş Atı Yılı 17 Şubat 2026'da başladı ve 6 Şubat 2027'de Ateş Keçisi Yılı başlayana kadar sürecek. Sitede At ile Domuz arasında ne özel bir uyum ne de bir zorluk listelenir; ilişki nötrdür. Hızlı ve coşkulu bir yıl, rahatına düşkün Domuz'u bazen yorabilir, ama yeni deneyimlere kapı da açabilir. Kendine şunu sorabilirsin: Bu yıl hangi konuda kendi sınırlarımı daha net çizmek istiyorum? Güncel temalar için [Çin burç yorumlarına](/tr/cin-burclari/), Batı burçlarına genel bir bakış için ise [12 burç](/tr/burc-isaretleri/) sayfasına göz atabilirsin.
 
 ### 2027 Ateş Keçisi Yılında Domuz
 

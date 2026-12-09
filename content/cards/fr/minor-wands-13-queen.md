@@ -12,7 +12,7 @@ Les lions renvoient au feu, au courage et à une force qui n'a pas besoin de rug
 
 Inversée en amour, la Reine de Bâtons montre un feu qui brûle trop fort ou qui faiblit. Dans un couple, cela peut prendre la forme d'une jalousie inhabituelle, de questions insistantes sur un collègue ou un ex, d'un besoin d'être au centre qui épuise l'autre. Ce peut être aussi la personne qui animait tout, organisait les sorties, relançait les projets, et qui n'en a plus la force : la relation perd soudain sa lumière, et personne n'ose le dire.
 
-Pour les célibataires, la carte renversée évoque souvent une confiance ébranlée après un refus, l'impression de ne plus savoir plaire, ou au contraire une assurance si affichée qu'elle intimide et tient les autres à distance. Dans les deux cas, la question est la même : où est passée ta chaleur naturelle ? Pour le sens à l'endroit, consulte [la Reine de Bâtons en amour](/fr/guide/cartes/reine-de-batons-tarot-amour/).
+Pour les célibataires, la carte inversée évoque souvent une confiance ébranlée après un refus, l'impression de ne plus savoir plaire, ou au contraire une assurance si affichée qu'elle intimide et tient les autres à distance. Dans les deux cas, la question est la même : où est passée ta chaleur naturelle ? Pour le sens à l'endroit, consulte [la Reine de Bâtons en amour](/fr/guide/cartes/reine-de-batons-tarot-amour/).
 
 ## Reine de Bâtons en sentiments
 
@@ -30,7 +30,7 @@ Avec la Reine de Bâtons comme carte du jour, la journée t'invite à être visi
 
 ## Reine de Bâtons en tant que personne
 
-En tant que personne, la Reine de Bâtons est l'une des figures les plus attachantes du jeu, quel que soit le genre de la personne qu'elle décrit. Elle mène plusieurs vies de front, dirige une équipe, tient une maison ouverte, lance un projet le week-end, et donne l'impression que tout cela la réjouit. On vient vers elle pour son énergie, son franc-parler et sa générosité : elle encourage, elle présente les gens les uns aux autres, elle célèbre les réussites des autres sans jalousie. Son indépendance n'est pas froide, elle est simplement non négociable. L'ombre apparaît quand elle se sent ignorée ou menacée : colère vive, besoin d'admiration, tendance à reprendre la main sur tout. Elle doit aussi apprendre à se reposer, car elle a tendance à brûler pour tout le monde.
+En tant que personne, la Reine de Bâtons est l'une des figures les plus attachantes du jeu, quel que soit le genre de la personne qu'elle décrit. Elle mène plusieurs vies de front, dirige une équipe, tient une maison ouverte, lance un projet le week-end, et donne l'impression que tout cela la réjouit. On vient vers elle pour son énergie, son franc-parler et sa générosité : elle encourage, elle présente les gens les uns aux autres, elle célèbre les réussites des autres sans jalousie. Son indépendance n'est pas froide, elle est simplement non négociable. La part d'ombre apparaît quand elle se sent ignorée ou menacée : colère vive, besoin d'admiration, tendance à reprendre la main sur tout. Elle doit aussi apprendre à se reposer, car elle a tendance à brûler pour tout le monde.
 
 ## Reine de Bâtons : santé et bien-être
 

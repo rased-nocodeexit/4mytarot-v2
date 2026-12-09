@@ -45,7 +45,7 @@ A useful exercise: instead of asking "what is my sign like?", ask "where in my l
 The second building block is the modality, also called quality. It describes how a sign handles change.
 
 - **Cardinal (Aries, Cancer, Libra, Capricorn):** these signs open a season. They like to initiate, set direction and get things moving.
-- **Fixed (Taurus, Leo, Scorpio, Aquarius):** these fall in the middle of a season, when it is at its fullest. They stabilise, persist and can be stubborn.
+- **Fixed (Taurus, Leo, Scorpio, Aquarius):** these fall in the middle of a season, when it is at its fullest. They stabilize, persist and can be stubborn.
 - **Mutable (Gemini, Virgo, Sagittarius, Pisces):** these close a season and prepare the next. They adapt, adjust and sometimes scatter.
 
 Put both blocks together and every sign becomes readable. Leo is fixed fire: a steady, warm, lasting flame. Sagittarius is mutable fire: a flame that keeps moving to new fuel. [Scorpio](/en/zodiac-signs/scorpio/) is fixed water: deep, intense feeling that does not let go easily, which is a lot more precise than "mysterious".
@@ -67,7 +67,7 @@ Traditionally each sign is linked to a planet that is said to "rule" it. Before 
 - Aquarius: Saturn (modern: Uranus)
 - Pisces: Jupiter (modern: Neptune)
 
-You do not need to memorise this. It helps to know, though, why Taurus and Libra both appear in texts about beauty and pleasure (Venus), or why Gemini and Virgo are both associated with thinking and communication (Mercury), even though they differ in element.
+You do not need to memorize this. It helps to know, though, why Taurus and Libra both appear in texts about beauty and pleasure (Venus), or why Gemini and Virgo are both associated with thinking and communication (Mercury), even though they differ in element.
 
 ## Sun, Moon and Rising Signs
 
@@ -82,7 +82,7 @@ This is why two people with the same sun sign can seem so different. A Capricorn
 
 Every few years a news story claims the zodiac has changed and there is a thirteenth sign, Ophiuchus. Here is what is behind it.
 
-The earth's axis wobbles slowly, a movement called precession. Over many centuries, the spring equinox drifts backwards against the background stars, by about one degree every 72 years. That means the constellation behind the sun at your birth is often not the one your sign is named after. In addition, the sun's path crosses the constellation Ophiuchus, between Scorpius and Sagittarius, from late November to mid-December.
+Earth's axis wobbles slowly, a movement called precession. Over many centuries, the spring equinox drifts backward against the background stars, by about one degree every 72 years. That means the constellation behind the sun at your birth is often not the one your sign is named after. In addition, the sun's path crosses the constellation Ophiuchus, between Scorpius and Sagittarius, from late November to mid-December.
 
 Western astrology has handled this for a long time: the tropical zodiac is tied to the seasons, not to the stars. Aries is defined as the 30 degrees after the spring equinox, whatever constellation sits behind it. Vedic astrology uses a sidereal zodiac that follows the stars instead. So your sign has not changed. There are simply two systems measuring different things.
 
@@ -101,13 +101,13 @@ These are starting points for a conversation, not a verdict on a relationship. I
 
 ### What element is my zodiac sign?
 
-Aries, Leo and Sagittarius are fire; Taurus, Virgo and Capricorn are earth; Gemini, Libra and Aquarius are air; Cancer, Scorpio and Pisces are water. A simple memory trick: going round the zodiac in order, the elements always repeat as fire, earth, air, water.
+Aries, Leo and Sagittarius are fire; Taurus, Virgo and Capricorn are earth; Gemini, Libra and Aquarius are air; Cancer, Scorpio and Pisces are water. A simple memory trick: going around the zodiac in order, the elements always repeat as fire, earth, air, water.
 
 ### Are there 13 zodiac signs?
 
-Not in western astrology. The sun does pass through the constellation Ophiuchus, but the tropical zodiac is based on the seasons and divides the year into twelve equal sections. Ophiuchus appears in astronomy, not in the traditional zodiac.
+Not in Western astrology. The sun does pass through the constellation Ophiuchus, but the tropical zodiac is based on the seasons and divides the year into twelve equal sections. Ophiuchus appears in astronomy, not in the traditional zodiac.
 
-### What does cardinal, fixed and mutable mean?
+### What do cardinal, fixed and mutable mean?
 
 They describe how a sign deals with change. Cardinal signs start things, fixed signs keep them going and mutable signs adapt and prepare the next step. Each element has exactly one sign of each modality.
 

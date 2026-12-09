@@ -1,5 +1,5 @@
 ---
-title: Cinque di Denari tarocchi: sì o no, sentimenti e salute
+title: Cinque di Denari nei tarocchi: sì o no, sentimenti, salute
 metaDescription: Il Cinque di Denari risponde no. Cosa dice rovesciato in amore, come sentimenti e come carta del giorno, quando l'aiuto è vicino ma non lo vedi ancora.
 ---
 ## Simbolismo del Cinque di Denari
@@ -10,7 +10,7 @@ Il cuore della carta sta proprio in quel dettaglio. La luce e il riparo ci sono,
 
 ## Cinque di Denari rovesciato in amore
 
-Rovesciato, il Cinque di Denari in amore parla spesso di un ritorno al caldo. Per una coppia che ha attraversato un periodo pesante, come la perdita di un lavoro, un trasloco forzato o mesi di preoccupazioni economiche, la carta capovolta può indicare che il peggio comincia a passare e che c'è di nuovo spazio per guardarsi, non solo per resistere. Può essere il momento di dirsi che cosa vi è mancato mentre eravate impegnati a tenere duro.
+Rovesciato, il Cinque di Denari in amore parla spesso di un ritorno al caldo. Per una coppia che ha attraversato un periodo pesante, come la perdita di un lavoro, un trasloco forzato o mesi di preoccupazioni economiche, la carta rovesciata può indicare che il peggio comincia a passare e che c'è di nuovo spazio per guardarsi, non solo per resistere. Può essere il momento di dirsi che cosa vi è mancato mentre eravate impegnati a tenere duro.
 
 Per i single, segnala spesso la fine di una fase di isolamento: torni a uscire, accetti un invito, smetti di pensare di non meritare attenzione. C'è però una sfumatura da guardare: a volte la carta rovesciata mostra chi resta in una relazione fredda solo per paura di restare solo, scambiando il riparo per l'amore. Il significato dritto della carta nelle relazioni lo trovi nella guida al [Cinque di Denari in amore](/it/guida/carte/cinque-di-denari-tarot-amore/).
 
@@ -30,7 +30,7 @@ Come carta del giorno, il Cinque di Denari ti invita a guardare la finestra illu
 
 ## Cinque di Denari come persona
 
-Come persona, il Cinque di Denari descrive chi sta attraversando, o ha attraversato, un periodo di mancanza e ne porta i segni. Spesso sa cosa vuol dire tirare la cinghia e per questo dà valore alle piccole cose: un pasto caldo, una telefonata, una porta aperta. Ha una resistenza notevole e una grande solidarietà verso chi è in difficoltà, perché la riconosce subito. Il lato d'ombra è l'orgoglio che impedisce di chiedere, oppure l'abitudine di sentirsi esclusa anche quando non lo è, rifiutando inviti per paura di disturbare. Il suo passo più importante è credere di poter bussare a quella porta.
+Come persona, il Cinque di Denari descrive chi sta attraversando, o ha attraversato, un periodo di mancanza e ne porta i segni. Spesso sa cosa vuol dire tirare la cinghia e per questo dà valore alle piccole cose: un pasto caldo, una telefonata, una porta aperta. Ha una resistenza notevole e una grande solidarietà verso chi è in difficoltà, perché la riconosce subito. Il lato d'ombra è l'orgoglio che impedisce di chiedere, oppure l'abitudine di sentirsi esclusi anche quando non lo si è, rifiutando inviti per paura di disturbare. Il suo passo più importante è credere di poter bussare a quella porta.
 
 ## Cinque di Denari per salute e benessere
 

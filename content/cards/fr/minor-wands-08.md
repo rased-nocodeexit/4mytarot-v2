@@ -1,5 +1,5 @@
 ---
-title: Huit de Bâtons Tarot : inversé en amour, oui/non, sentiments
+title: Huit de Bâtons Tarot : inversé, oui ou non, sentiments
 metaDescription: Le Huit de Bâtons dit oui, et souvent vite. Ce qu'il montre en sentiments, en tant que personne et inversé en amour, quand les messages restent sans réponse.
 ---
 ## Symbolisme du Huit de Bâtons
@@ -12,13 +12,13 @@ L'absence de figure humaine est parlante : ici, ce ne sont plus les gens qui agi
 
 Quand il sort à l'envers, le Huit de Bâtons parle souvent d'un rythme déréglé. Dans un couple, cela peut être des messages qui restent sans réponse, une relation à distance où les visites sont repoussées, ou des malentendus nés de textos lus trop vite. La carte peut aussi décrire l'excès inverse : tout est allé si vite, emménagement, projets, présentations à la famille, que l'un des deux a besoin de souffler. Elle invite à accorder vos tempos plutôt qu'à forcer l'un à suivre l'autre.
 
-Les célibataires y retrouvent parfois une conversation qui s'essouffle après des débuts enflammés, ou l'impatience de vouloir une réponse immédiate. Elle peut aussi montrer une hésitation à répondre à quelqu'un, par peur de s'engager trop vite. Ralentir un peu laisse souvent apparaître ce qui est vraiment là. L'article [le Huit de Bâtons en amour](/fr/guide/cartes/huit-de-batons-tarot-amour/) décrit l'autre face, quand tout circule.
+Les célibataires y retrouvent parfois une conversation qui s'essouffle après des débuts enflammés, ou l'impatience de vouloir une réponse immédiate. La carte peut aussi montrer une hésitation à répondre à quelqu'un, par peur de s'engager trop vite. Ralentir un peu laisse souvent apparaître ce qui est vraiment là. L'article [le Huit de Bâtons en amour](/fr/guide/cartes/huit-de-batons-tarot-amour/) décrit l'autre face, quand tout circule.
 
 ## Huit de Bâtons en sentiments
 
 Interrogé sur « que ressent cette personne pour moi ? », le Huit de Bâtons évoque des sentiments rapides et vifs. La personne pense sans doute souvent à toi, a envie d'échanger, de te voir bientôt, et ne cherche pas à cacher son intérêt. Les messages fréquents, les invitations spontanées ou un coup de foudre correspondent bien à l'énergie de cette carte. Ce sont des émotions en mouvement, qui avancent vite et parfois avant même que la personne ait mis des mots dessus.
 
-Quand il est renversé, le Huit signale plutôt un élan qui marque une pause : l'intérêt existe, mais la personne doute, se laisse distraire ou se sent dépassée par la vitesse des choses. Rien de tout cela n'est une certitude : pour savoir ce qu'elle ressent, le plus simple reste de le lui demander.
+Quand il est inversé, le Huit signale plutôt un élan qui marque une pause : l'intérêt existe, mais la personne doute, se laisse distraire ou se sent dépassée par la vitesse des choses. Rien de tout cela n'est une certitude : pour savoir ce qu'elle ressent, le plus simple reste de le lui demander.
 
 ## Huit de Bâtons : oui ou non ?
 
@@ -26,7 +26,7 @@ Quand il est renversé, le Huit signale plutôt un élan qui marque une pause : 
 
 ## Huit de Bâtons comme carte du jour
 
-Si le Huit de Bâtons est ta carte du jour, prépare-toi à une journée qui bouge. Des messages arrivent, un rendez-vous se décale, une décision attendue tombe enfin. L'enjeu est de rester réactif sans te disperser. Observe ce qui demande une réponse immédiate et ce qui peut attendre une heure. À faire aujourd'hui : réponds aujourd'hui à ce message que tu repousses depuis des jours, puis traite une seule tâche à la fois jusqu'au bout. Si tu veux voir l'élan de demain, la [carte du jour](/fr/carte-du-jour/) est là pour un nouveau tirage.
+Si le Huit de Bâtons est ta carte du jour, prépare-toi à une journée qui bouge. Des messages arrivent, un rendez-vous se décale, une décision attendue tombe enfin. L'enjeu est de rester réactif sans te disperser. Observe ce qui demande une réponse immédiate et ce qui peut attendre une heure. À faire aujourd'hui : réponds enfin à ce message que tu repousses depuis des jours, puis traite une seule tâche à la fois jusqu'au bout. Si tu veux voir l'élan de demain, la [carte du jour](/fr/carte-du-jour/) est là pour un nouveau tirage.
 
 ## Huit de Bâtons en tant que personne
 

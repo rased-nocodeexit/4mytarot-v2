@@ -10,7 +10,7 @@ Le contraste avec les autres cavaliers est parlant. Celui des Bâtons s'élance,
 
 ## Cavalier de Coupes inversé en amour
 
-Renversé, le Cavalier de Coupes parle souvent, en amour, de belles paroles qui ne deviennent pas des actes. Dans un couple, cela peut être un partenaire charmant lors des grands moments, mais absent quand il faut gérer le quotidien, ou une déclaration enflammée suivie d'un recul soudain. La carte peut aussi décrire des sautes d'humeur, une jalousie teintée de romantisme ou une tendance à idéaliser l'autre puis à être déçu.
+Inversé, le Cavalier de Coupes parle souvent, en amour, de belles paroles qui ne deviennent pas des actes. Dans un couple, cela peut être un partenaire charmant lors des grands moments, mais absent quand il faut gérer le quotidien, ou une déclaration enflammée suivie d'un recul soudain. La carte peut aussi décrire des sautes d'humeur, une jalousie teintée de romantisme ou une tendance à idéaliser l'autre puis à être déçu.
 
 Chez les célibataires, la lame inversée évoque volontiers une personne qui multiplie les compliments sans jamais s'engager, ou ta propre tendance à tomber amoureux d'un profil, d'une voix, d'une idée, avant de connaître vraiment la personne. Elle invite à observer la cohérence entre les mots et les actes, et à laisser le temps révéler ce qui est solide. Pour le sens à l'endroit, lis [le Cavalier de Coupes en amour](/fr/guide/cartes/cavalier-de-coupes-tarot-amour/).
 
@@ -32,7 +32,7 @@ Pour ta journée, le Cavalier de Coupes apporte une touche de romantisme et d'in
 
 En tant que personne, le Cavalier de Coupes décrit un tempérament romantique, charmant et artiste. C'est celui ou celle qui écrit des messages poétiques, organise des surprises et parle de ses rêves avec une sincérité désarmante. Diplomate, il évite les conflits et cherche à apporter de la beauté dans chaque situation. Souvent créatif, musicien, écrivain ou designer, il suit son inspiration plutôt que les règles. Sa force : la générosité émotionnelle et le talent de faire sentir aux autres qu'ils sont uniques.
 
-Son côté ombre : l'idéalisme qui fuit le quotidien. Ce profil peut promettre beaucoup et livrer peu, s'ennuyer dès que la magie des débuts s'estompe, ou se montrer d'humeur changeante. Si la carte te ressemble, demande-toi quelles promesses tu peux vraiment tenir, et lesquelles tu fais surtout pour plaire.
+Sa part d'ombre : l'idéalisme qui fuit le quotidien. Ce profil peut promettre beaucoup et livrer peu, s'ennuyer dès que la magie des débuts s'estompe, ou se montrer d'humeur changeante. Si la carte te ressemble, demande-toi quelles promesses tu peux vraiment tenir, et lesquelles tu fais surtout pour plaire.
 
 ## Cavalier de Coupes : santé et bien-être
 
@@ -42,7 +42,7 @@ Dans le domaine du bien-être, le Cavalier de Coupes invite à nourrir ton côt�
 
 « J'offre mes sentiments avec sincérité et je laisse mes actes porter mes paroles. »
 
-« Je suis mon cœur, et je garde les pieds sur terre pour que mes rêves prennent forme. »
+« J'écoute mon cœur, et je garde les pieds sur terre pour que mes rêves prennent forme. »
 
 ## Questions fréquentes sur le Cavalier de Coupes
 

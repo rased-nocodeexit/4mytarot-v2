@@ -30,31 +30,31 @@ export const MORNING_FALLBACKS: Record<string, MorningImpulseText> = {
   },
   en: {
     message:
-      'This morning carries fresh energy. Take a deep breath and feel how each breath brings you more clarity. Today, you are allowed to be exactly as you are.',
+      'This morning brings fresh energy. Take a deep breath and feel each breath bringing you more clarity. Today you can be exactly who you are.',
     focusWord: 'Presence',
     affirmation: 'I am open to all the good this day has in store for me.',
   },
   es: {
     message:
-      'Esta mañana trae una energía renovada. Respira profundo y siente cómo cada respiración te aporta más claridad. Hoy puedes ser exactamente como eres.',
+      'Esta mañana trae una energía renovada. Respira hondo y siente cómo cada respiración te aporta más claridad. Hoy puedes ser tal como eres.',
     focusWord: 'Presencia',
-    affirmation: 'Estoy abierta a todo lo bueno que este día tiene para mí.',
+    affirmation: 'Me abro a todo lo bueno que este día me trae.',
   },
   fr: {
     message:
       'Ce matin apporte une énergie nouvelle. Respire profondément et sens comment chaque souffle t’apporte plus de clarté. Aujourd’hui, tu peux être exactement toi-même.',
     focusWord: 'Présence',
-    affirmation: 'Je suis ouverte à tout le bon que cette journée m’apporte.',
+    affirmation: 'J’accueille tout ce que cette journée m’apporte de bon.',
   },
   it: {
     message:
-      'Questa mattina porta con sé energia nuova. Respira profondamente e senti come ogni respiro ti dia più chiarezza. Oggi puoi essere esattamente come sei.',
+      'Questa mattina porta con sé un\'energia nuova. Respira profondamente e senti come ogni respiro ti dà più chiarezza. Oggi puoi essere esattamente come sei.',
     focusWord: 'Presenza',
-    affirmation: 'Sono aperta a tutto il bene che questa giornata ha in serbo per me.',
+    affirmation: 'Accolgo tutto il bene che questa giornata ha in serbo per me.',
   },
   tr: {
     message:
-      'Bu sabah taze bir enerji taşıyor. Derin bir nefes al ve her nefesle daha da netleştiğini hisset. Bugün tam da olduğun gibi olabilirsin.',
+      'Bu sabah taze bir enerji taşıyor. Derin bir nefes al ve her nefeste zihninin biraz daha berraklaştığını hisset. Bugün tam da olduğun gibi olabilirsin.',
     focusWord: 'Anda Kalmak',
     affirmation: 'Bugünün bana getirdiği tüm güzelliklere açığım.',
   },

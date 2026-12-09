@@ -1,5 +1,5 @@
 ---
-title: Diez de Oros Tarot: sentimientos, sí o no y amor invertido
+title: Diez de Oros Tarot: sentimientos e invertido en el amor
 metaDescription: El Diez de Oros responde sí. Qué sentimientos indica, cómo es como persona y qué muestra invertido en el amor cuando la familia o el dinero pesan en la pareja.
 ---
 ## Simbolismo del Diez de Oros
@@ -10,7 +10,7 @@ La composición habla de continuidad. El arco funciona como una puerta entre lo 
 
 ## Diez de Oros invertido en el amor
 
-Con el Diez de Oros invertido, la conversación amorosa suele desplazarse hacia todo lo que rodea a la pareja: familias, dinero, casa y expectativas. En una relación consolidada puede aparecer cuando hay tensión por una hipoteca, por quién se ocupa de unos padres mayores o porque una de las familias opina demasiado sobre cómo debería vivir la pareja. A veces el conflicto es más silencioso: la relación se mantiene por la estructura que habéis levantado, el piso, los planes, la rutina, más que por el vínculo en sí. La carta no anuncia una ruptura; pide revisar los cimientos con honestidad.
+Con el Diez de Oros invertido, la conversación amorosa suele desplazarse hacia todo lo que rodea a la pareja: familias, dinero, casa y expectativas. En una relación consolidada puede aparecer cuando hay tensión por una hipoteca, por quién se ocupa de unos padres mayores o porque una de las familias opina demasiado sobre cómo debería vivir la pareja. A veces el conflicto es más silencioso: la relación se mantiene por la estructura que han levantado, la casa, los planes, la rutina, más que por el vínculo en sí. La carta no anuncia una ruptura; pide revisar los cimientos con honestidad.
 
 Para quien está sin pareja, puede reflejar presión familiar, el clásico «¿y tú para cuándo?», o un ideal de familia heredado que no encaja con lo que de verdad deseas. Separar lo que quieres de lo que se espera de ti es el primer paso para elegir con libertad. Si quieres ver la carta al derecho, consulta [el Diez de Oros en el amor y la estabilidad familiar](/es/guia/cartas/diez-de-oros-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta puede reflejar un cariño condicionado por factores externos
 
 ## Diez de Oros: ¿sí o no?
 
-**Sí** – el Diez de Oros da un sí sólido, de los que se apoyan en bases duraderas. Es una carta completa: diez oros, tres generaciones, una casa y una ciudad detrás. Responde especialmente bien a preguntas de largo recorrido, como «¿Compramos esta vivienda?», «¿Acepto entrar en el negocio familiar?» o «¿Es buen momento para formalizar nuestra relación?». Con la carta invertida, la respuesta sigue siendo sí, pero conviene aclarar antes los papeles, los repartos o los acuerdos económicos, para que la decisión no cargue con conflictos pendientes. Plantea tu duda en el [tarot de sí o no](/es/tarot-si-o-no/).
+**Sí** – el Diez de Oros da un sí sólido, de los que se apoyan en bases duraderas. Es una carta completa: diez oros, tres generaciones, una casa y una ciudad detrás. Responde especialmente bien a preguntas de largo recorrido, como «¿Compramos esta vivienda?», «¿Acepto entrar en el negocio familiar?» o «¿Es buen momento para formalizar nuestra relación?». Con la carta invertida, la respuesta sigue siendo sí, pero conviene aclarar antes los papeles, los repartos o los acuerdos económicos, para que la decisión no cargue con conflictos pendientes. Plantea tu duda en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## Diez de Oros como carta del día
 

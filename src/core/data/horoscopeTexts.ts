@@ -44,38 +44,38 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
       focus: "Pioniergeist und mutige Initiativen"
     },
     en: {
-      theme: "Your inner fire burns particularly bright today. The stars invite you to move forward courageously and use your natural leadership qualities.",
-      challenges: "Your impatience could be tested today. Be careful not to steamroll others in your drive forward.",
-      opportunities: "Spontaneous encounters bring unexpected impulses today. Your directness opens doors that remain closed to others.",
-      advice: "Use your energy consciously – a brief moment of reflection before important decisions strengthens your natural assertiveness.",
-      focus: "Pioneer spirit and bold initiatives"
+      theme: "Your inner fire burns especially bright today. The stars invite you to move forward boldly and put your natural leadership to use.",
+      challenges: "Your impatience could be tested today. Be careful not to steamroll others in your eagerness to push ahead.",
+      opportunities: "Chance encounters bring unexpected sparks today. Your directness opens doors that stay closed to others.",
+      advice: "Use your energy deliberately – pausing briefly before important decisions makes your natural assertiveness even stronger.",
+      focus: "Pioneering spirit and bold initiatives"
     },
     es: {
-      theme: "Tu fuego interior arde con especial intensidad hoy. Las estrellas te invitan a avanzar con valentía y usar tus cualidades naturales de liderazgo.",
-      challenges: "Tu impaciencia podría ponerse a prueba hoy. Ten cuidado de no atropellar a otros en tu impulso hacia adelante.",
-      opportunities: "Encuentros espontáneos traen impulsos inesperados. Tu franqueza abre puertas que permanecen cerradas para otros.",
-      advice: "Usa tu energía conscientemente – un breve momento de reflexión antes de decisiones importantes fortalece tu asertividad natural.",
+      theme: "Hoy tu fuego interior arde con especial intensidad. Las estrellas te invitan a avanzar con valentía y a poner en juego tu liderazgo natural.",
+      challenges: "Hoy tu paciencia podría ponerse a prueba. Procura no arrollar a los demás en tu afán por avanzar.",
+      opportunities: "Los encuentros espontáneos te aportan ideas inesperadas. Tu franqueza abre puertas que para otros siguen cerradas.",
+      advice: "Usa tu energía con conciencia: una breve pausa para reflexionar antes de las decisiones importantes refuerza tu asertividad natural.",
       focus: "Espíritu pionero e iniciativas audaces"
     },
     fr: {
-      theme: "Ton feu intérieur brûle particulièrement fort aujourd'hui. Les étoiles t'invitent à avancer courageusement et à utiliser tes qualités naturelles de leader.",
-      challenges: "Ton impatience pourrait être mise à l'épreuve. Fais attention à ne pas écraser les autres dans ton élan.",
-      opportunities: "Des rencontres spontanées apportent des impulsions inattendues. Ta franchise ouvre des portes fermées aux autres.",
-      advice: "Utilise ton énergie consciemment – un bref moment de réflexion avant les décisions importantes renforce ton assurance naturelle.",
+      theme: "Ton feu intérieur brûle particulièrement fort aujourd'hui. Les étoiles t'invitent à avancer avec audace et à affirmer ton sens naturel du leadership.",
+      challenges: "Ta patience pourrait être mise à rude épreuve. Veille à ne pas bousculer les autres dans ton élan.",
+      opportunities: "Des rencontres imprévues t'apportent un nouvel élan. Ta franchise t'ouvre des portes qui restent fermées aux autres.",
+      advice: "Canalise ton énergie avec discernement – prendre un instant de recul avant les décisions importantes renforce ton assurance naturelle.",
       focus: "Esprit pionnier et initiatives audacieuses"
     },
     it: {
-      theme: "Il tuo fuoco interiore brucia particolarmente intenso oggi. Le stelle ti invitano ad andare avanti coraggiosamente e usare le tue qualità naturali di leadership.",
-      challenges: "La tua impazienza potrebbe essere messa alla prova oggi. Fai attenzione a non travolgere gli altri nella tua spinta in avanti.",
-      opportunities: "Incontri spontanei portano impulsi inaspettati. La tua franchezza apre porte che rimangono chiuse agli altri.",
-      advice: "Usa la tua energia consapevolmente – un breve momento di riflessione prima delle decisioni importanti rafforza la tua naturale assertività.",
+      theme: "Oggi il tuo fuoco interiore arde più intenso del solito. Le stelle ti invitano ad andare avanti con coraggio e a mettere in gioco le tue doti naturali di leader.",
+      challenges: "Oggi la tua impazienza potrebbe essere messa alla prova. Fai attenzione a non travolgere gli altri con il tuo slancio.",
+      opportunities: "Incontri casuali ti portano spunti inaspettati. La tua franchezza apre porte che per altri restano chiuse.",
+      advice: "Usa la tua energia con consapevolezza: fermarti un attimo prima delle decisioni importanti rafforza la tua naturale capacità di farti valere.",
       focus: "Spirito pionieristico e iniziative audaci"
     },
     tr: {
       theme: "İçindeki ateş bugün özellikle parlak yanıyor. Yıldızlar seni cesurca ilerlemeye ve doğal liderlik özelliklerini kullanmaya davet ediyor.",
-      challenges: "Sabırsızlığın bugün teste tabi tutulabilir. İleri doğru hamlenizde başkalarını ezmemeye dikkat edin.",
-      opportunities: "Spontan karşılaşmalar beklenmedik dürtüler getirir. Doğrudan yaklaşımın başkalarına kapalı kalan kapıları açar.",
-      advice: "Enerjini bilinçli kullan – önemli kararlardan önce kısa bir düşünme anı doğal kararlılığını güçlendirir.",
+      challenges: "Sabırsızlığın bugün sınanabilir. Hızla ilerlerken başkalarını ezip geçmemeye dikkat et.",
+      opportunities: "Plansız karşılaşmalar bugün beklenmedik ilhamlar getirebilir. Dobralığın, başkalarına kapalı kalan kapıları açabilir.",
+      advice: "Enerjini bilinçli kullan – önemli kararlardan önce kısa bir an durup düşünmek, doğal kararlılığını güçlendirir.",
       focus: "Öncü ruh ve cesur girişimler"
     }
   },
@@ -89,38 +89,38 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
     },
     en: {
       theme: "Cosmic energies support your need for stability and enjoyment today. A day to appreciate life's small pleasures.",
-      challenges: "Stubbornness could stand in your way today. Try to respond more flexibly to changes.",
-      opportunities: "Financial matters are under good signs. Your practical sense helps you make wise decisions.",
-      advice: "Trust your proven pace. Consistency is your greatest strength today.",
+      challenges: "Stubbornness could stand in your way today. Try to meet change with a little more flexibility.",
+      opportunities: "Money matters are favored today. Your practical sense helps you make wise decisions.",
+      advice: "Trust your tried-and-true pace. Steadiness is your greatest strength today.",
       focus: "Material security and sensual pleasures"
     },
     es: {
-      theme: "Las energías cósmicas apoyan tu necesidad de estabilidad y disfrute hoy. Un día para apreciar los pequeños placeres de la vida.",
-      challenges: "La terquedad podría interponerse en tu camino hoy. Intenta responder con más flexibilidad a los cambios.",
-      opportunities: "Los asuntos financieros están bajo buenos auspicios. Tu sentido práctico te ayuda a tomar decisiones sabias.",
-      advice: "Confía en tu ritmo probado. La constancia es tu mayor fortaleza hoy.",
-      focus: "Seguridad material y placeres sensuales"
+      theme: "Hoy el ambiente favorece tu necesidad de estabilidad y disfrute. Es un día para saborear los pequeños placeres de la vida.",
+      challenges: "Hoy la terquedad podría interponerse en tu camino. Intenta afrontar los cambios con más flexibilidad.",
+      opportunities: "Los asuntos económicos se presentan con buenos auspicios. Tu sentido práctico te ayuda a tomar decisiones acertadas.",
+      advice: "Confía en tu ritmo, que ya ha demostrado funcionar. Hoy la constancia es tu mayor fortaleza.",
+      focus: "Seguridad material y placeres de los sentidos"
     },
     fr: {
-      theme: "Les énergies cosmiques soutiennent ton besoin de stabilité et de plaisir aujourd'hui. Un jour pour apprécier les petits plaisirs de la vie.",
-      challenges: "L'entêtement pourrait te barrer la route aujourd'hui. Essaie de répondre plus flexiblement aux changements.",
-      opportunities: "Les affaires financières sont sous de bons auspices. Ton sens pratique t'aide à prendre des décisions sages.",
-      advice: "Fais confiance à ton rythme éprouvé. La constance est ta plus grande force aujourd'hui.",
+      theme: "Les énergies du jour soutiennent ton besoin de stabilité et de douceur de vivre. Une journée pour savourer les petits plaisirs de la vie.",
+      challenges: "L'entêtement pourrait te barrer la route aujourd'hui. Essaie d'accueillir les changements avec plus de souplesse.",
+      opportunities: "Côté finances, les astres te sont favorables. Ton sens pratique t'aide à faire des choix avisés.",
+      advice: "Fais confiance à ton rythme, il a fait ses preuves. Aujourd'hui, ta constance est ta plus grande force.",
       focus: "Sécurité matérielle et plaisirs sensuels"
     },
     it: {
-      theme: "Le energie cosmiche supportano il tuo bisogno di stabilità e piacere oggi. Un giorno per apprezzare i piccoli piaceri della vita.",
-      challenges: "La testardaggine potrebbe ostacolarti oggi. Cerca di rispondere in modo più flessibile ai cambiamenti.",
+      theme: "Oggi le energie cosmiche sostengono il tuo bisogno di stabilità e di benessere. È la giornata giusta per goderti i piccoli piaceri della vita.",
+      challenges: "Oggi la testardaggine potrebbe ostacolarti. Cerca di affrontare i cambiamenti con più flessibilità.",
       opportunities: "Le questioni finanziarie sono sotto buoni auspici. Il tuo senso pratico ti aiuta a prendere decisioni sagge.",
-      advice: "Fidati del tuo ritmo collaudato. La costanza è la tua più grande forza oggi.",
-      focus: "Sicurezza materiale e piaceri sensuali"
+      advice: "Fidati del tuo ritmo collaudato: oggi la costanza è la tua forza più grande.",
+      focus: "Sicurezza materiale e piaceri dei sensi"
     },
     tr: {
-      theme: "Kozmik enerjiler bugün istikrar ve keyif ihtiyacını destekliyor. Hayatın küçük zevklerini takdir etmek için bir gün.",
-      challenges: "İnatçılık bugün yoluna çıkabilir. Değişikliklere daha esnek tepki vermeye çalış.",
-      opportunities: "Mali konular iyi işaretler altında. Pratik anlayışın akıllıca kararlar almana yardımcı oluyor.",
-      advice: "Kanıtlanmış tempona güven. Tutarlılık bugün en büyük gücün.",
-      focus: "Maddi güvenlik ve duyusal zevkler"
+      theme: "Kozmik enerjiler bugün istikrar ve keyif ihtiyacını destekliyor. Hayatın küçük zevklerinin tadını çıkarmak için güzel bir gün.",
+      challenges: "İnatçılık bugün önüne engel çıkarabilir. Değişikliklere daha esnek yaklaşmaya çalış.",
+      opportunities: "Para konularında işaretler olumlu. Pratik aklın, akıllıca kararlar vermene yardımcı oluyor.",
+      advice: "Kendi temponun doğru olduğuna güven. İstikrar bugün en büyük gücün.",
+      focus: "Maddi güvence ve duyusal keyifler"
     }
   },
   gemini: {
@@ -134,37 +134,37 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
     en: {
       theme: "Your mind is particularly alert and curious today. The stars favor communication, learning, and the exchange of ideas.",
       challenges: "Superficiality could be an issue today. Try to go deeper in important conversations.",
-      opportunities: "Networking opportunities appear unexpectedly. Your versatility is particularly in demand today.",
-      advice: "Stay focused despite many tempting distractions. Quality over quantity in your activities.",
-      focus: "Communication and mental exchange"
+      opportunities: "Networking opportunities pop up unexpectedly. Your versatility is especially in demand today.",
+      advice: "Stay focused despite many tempting distractions. Choose quality over quantity in what you take on.",
+      focus: "Communication and the exchange of ideas"
     },
     es: {
-      theme: "Tu mente está particularmente alerta y curiosa hoy. Las estrellas favorecen la comunicación, el aprendizaje y el intercambio de ideas.",
-      challenges: "La superficialidad podría ser un problema hoy. Intenta profundizar en las conversaciones importantes.",
-      opportunities: "Las oportunidades de networking aparecen inesperadamente. Tu versatilidad está especialmente demandada hoy.",
-      advice: "Mantente enfocado a pesar de muchas distracciones tentadoras. Calidad sobre cantidad en tus actividades.",
-      focus: "Comunicación e intercambio mental"
+      theme: "Hoy tu mente está especialmente despierta y curiosa. Las estrellas favorecen la comunicación, el aprendizaje y el intercambio de ideas.",
+      challenges: "Hoy la superficialidad podría jugarte en contra. Intenta profundizar en las conversaciones importantes.",
+      opportunities: "Surgen oportunidades inesperadas para ampliar tus contactos. Hoy tu versatilidad está especialmente solicitada.",
+      advice: "Mantén la concentración pese a las muchas distracciones tentadoras. En lo que hagas, prioriza la calidad sobre la cantidad.",
+      focus: "Comunicación e intercambio de ideas"
     },
     fr: {
-      theme: "Ton esprit est particulièrement alerte et curieux aujourd'hui. Les étoiles favorisent la communication, l'apprentissage et l'échange d'idées.",
-      challenges: "La superficialité pourrait être un problème aujourd'hui. Essaie d'approfondir les conversations importantes.",
-      opportunities: "Des opportunités de networking apparaissent de manière inattendue. Ta polyvalence est particulièrement demandée aujourd'hui.",
-      advice: "Reste concentré malgré de nombreuses distractions tentantes. La qualité plutôt que la quantité dans tes activités.",
-      focus: "Communication et échange mental"
+      theme: "Ton esprit est particulièrement vif et curieux aujourd'hui. Les étoiles favorisent la communication, l'apprentissage et l'échange d'idées.",
+      challenges: "Attention à ne pas rester en surface aujourd'hui. Prends le temps d'approfondir les conversations importantes.",
+      opportunities: "De belles occasions de réseautage se présentent à l'improviste. Ta polyvalence est particulièrement recherchée aujourd'hui.",
+      advice: "Garde le cap malgré les nombreuses distractions tentantes. Dans tout ce que tu fais, mise sur la qualité plutôt que sur la quantité.",
+      focus: "Communication et échanges d'idées"
     },
     it: {
-      theme: "La tua mente è particolarmente vigile e curiosa oggi. Le stelle favoriscono la comunicazione, l'apprendimento e lo scambio di idee.",
-      challenges: "La superficialità potrebbe essere un problema oggi. Cerca di approfondire nelle conversazioni importanti.",
-      opportunities: "Opportunità di networking appaiono inaspettatamente. La tua versatilità è particolarmente richiesta oggi.",
-      advice: "Resta concentrato nonostante le molte distrazioni allettanti. Qualità piuttosto che quantità nelle tue attività.",
-      focus: "Comunicazione e scambio mentale"
+      theme: "Oggi la tua mente è particolarmente vigile e curiosa. Le stelle favoriscono la comunicazione, l'apprendimento e lo scambio di idee.",
+      challenges: "Oggi rischi di restare in superficie. Nelle conversazioni importanti cerca di andare a fondo.",
+      opportunities: "Occasioni per creare nuovi contatti arrivano all'improvviso. Oggi la tua versatilità è particolarmente apprezzata.",
+      advice: "Resta concentrato nonostante le tante distrazioni allettanti: in quello che fai, punta sulla qualità più che sulla quantità.",
+      focus: "Comunicazione e scambio di idee"
     },
     tr: {
       theme: "Zihnin bugün özellikle uyanık ve meraklı. Yıldızlar iletişimi, öğrenmeyi ve fikir alışverişini destekliyor.",
-      challenges: "Yüzeysellik bugün bir sorun olabilir. Önemli konuşmalarda derinleşmeye çalış.",
-      opportunities: "Ağ kurma fırsatları beklenmedik şekilde ortaya çıkıyor. Çok yönlülüğün bugün özellikle talep görüyor.",
-      advice: "Birçok cazip dikkat dağıtıcıya rağmen odaklan. Aktivitelerinde nicelikten çok nitelik.",
-      focus: "İletişim ve zihinsel alışveriş"
+      challenges: "Yüzeysellik bugün sorun olabilir. Önemli konuşmalarda derine inmeye çalış.",
+      opportunities: "Beklenmedik yerlerden yeni bağlantılar kurma fırsatları çıkabilir. Çok yönlülüğün bugün özellikle işine yarıyor.",
+      advice: "Dikkatini dağıtan cazip şeyler çok olsa da odaklan. Yaptıklarında nicelikten çok niteliğe önem ver.",
+      focus: "İletişim ve fikir alışverişi"
     }
   },
   cancer: {
@@ -176,38 +176,38 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
       focus: "Emotionale Sicherheit und Fürsorge"
     },
     en: {
-      theme: "Emotional depth shapes this day. Your intuition is particularly strong, and domestic matters come to the fore.",
-      challenges: "Mood swings might accompany you today. Be careful not to bottle up too much inside.",
+      theme: "Emotional depth sets the tone today. Your intuition is especially strong, and home life comes to the fore.",
+      challenges: "Mood swings may come and go today. Try not to bottle too much up inside.",
       opportunities: "Family matters develop positively. Your caring nature is particularly appreciated today.",
-      advice: "Nurture your emotional balance through conscious self-care. A bath, good food, or time with loved ones nourishes your soul.",
+      advice: "Look after your emotional balance with mindful self-care. A bath, good food, or time with loved ones nourishes your soul.",
       focus: "Emotional security and nurturing"
     },
     es: {
-      theme: "La profundidad emocional marca este día. Tu intuición es particularmente fuerte, y los asuntos domésticos pasan al primer plano.",
-      challenges: "Los cambios de humor podrían acompañarte hoy. Ten cuidado de no guardarte demasiado dentro.",
-      opportunities: "Los asuntos familiares se desarrollan positivamente. Tu naturaleza cariñosa es particularmente apreciada hoy.",
-      advice: "Nutre tu equilibrio emocional a través del autocuidado consciente. Un baño, buena comida o tiempo con seres queridos alimenta tu alma.",
+      theme: "La profundidad emocional marca este día. Tu intuición es especialmente fuerte y los asuntos del hogar pasan a primer plano.",
+      challenges: "Hoy podrías tener altibajos de humor. Procura no guardártelo todo dentro.",
+      opportunities: "Los asuntos familiares evolucionan de forma positiva. Hoy tu lado cariñoso se valora especialmente.",
+      advice: "Cuida tu equilibrio emocional con un autocuidado consciente. Un baño, una buena comida o un rato con tus seres queridos te alimentan el alma.",
       focus: "Seguridad emocional y cuidado"
     },
     fr: {
-      theme: "La profondeur émotionnelle marque cette journée. Ton intuition est particulièrement forte, et les affaires domestiques passent au premier plan.",
-      challenges: "Des sautes d'humeur pourraient t'accompagner aujourd'hui. Fais attention à ne pas trop garder en toi.",
-      opportunities: "Les affaires familiales évoluent positivement. Ta nature attentionnée est particulièrement appréciée aujourd'hui.",
-      advice: "Nourris ton équilibre émotionnel par des soins personnels conscients. Un bain, un bon repas ou du temps avec tes proches nourrit ton âme.",
+      theme: "Cette journée est placée sous le signe de la profondeur émotionnelle. Ton intuition est particulièrement aiguisée, et ton foyer passe au premier plan.",
+      challenges: "Tes humeurs pourraient jouer aux montagnes russes aujourd'hui. Veille à ne pas tout garder pour toi.",
+      opportunities: "Les relations familiales évoluent dans le bon sens. Ta nature attentionnée est particulièrement appréciée aujourd'hui.",
+      advice: "Prends soin de ton équilibre émotionnel en t'accordant de vrais moments pour toi. Un bain, un bon repas ou du temps avec tes proches te ressourcent en profondeur.",
       focus: "Sécurité émotionnelle et bienveillance"
     },
     it: {
-      theme: "La profondità emotiva caratterizza questa giornata. La tua intuizione è particolarmente forte, e le questioni domestiche passano in primo piano.",
-      challenges: "Sbalzi d'umore potrebbero accompagnarti oggi. Fai attenzione a non tenere troppo dentro di te.",
-      opportunities: "Le questioni familiari si sviluppano positivamente. La tua natura premurosa è particolarmente apprezzata oggi.",
-      advice: "Nutri il tuo equilibrio emotivo attraverso la cura consapevole di te stesso. Un bagno, buon cibo o tempo con i cari nutre la tua anima.",
-      focus: "Sicurezza emotiva e cura"
+      theme: "Una giornata all'insegna della profondità emotiva. La tua intuizione è particolarmente forte e le questioni di casa passano in primo piano.",
+      challenges: "Oggi potresti avere qualche sbalzo d'umore. Cerca di non tenerti tutto dentro.",
+      opportunities: "In famiglia le cose prendono una piega positiva. Oggi la tua natura premurosa è particolarmente apprezzata.",
+      advice: "Coltiva il tuo equilibrio emotivo prendendoti cura di te. Un bagno caldo, un buon pasto o del tempo con le persone care nutrono l'anima.",
+      focus: "Sicurezza emotiva e cura di sé"
     },
     tr: {
-      theme: "Duygusal derinlik bu güne damgasını vuruyor. Sezgilen özellikle güçlü ve ev içi meseleler ön plana çıkıyor.",
-      challenges: "Ruh hali değişimleri bugün sana eşlik edebilir. İçinde çok fazla biriktirmemeye dikkat et.",
-      opportunities: "Aile meseleleri olumlu gelişiyor. Şefkatli yapın bugün özellikle takdir görüyor.",
-      advice: "Bilinçli öz bakımla duygusal dengesini besle. Bir banyo, iyi yemek veya sevdiklerinle zaman ruhunu besler.",
+      theme: "Bugüne duygusal derinlik damgasını vuruyor. Sezgilerin özellikle güçlü; ev ve aile konuları ön plana çıkıyor.",
+      challenges: "Bugün ruh halin sık sık değişebilir. Duygularını fazla içine atmamaya dikkat et.",
+      opportunities: "Aile ilişkilerinde olumlu gelişmeler var. Şefkatli yapın bugün özellikle takdir görüyor.",
+      advice: "Duygusal dengeni bilinçli bir öz bakımla besle. Sıcak bir banyo, güzel bir yemek ya da sevdiklerinle geçirdiğin zaman ruhuna iyi gelir.",
       focus: "Duygusal güvenlik ve şefkat"
     }
   },
@@ -220,39 +220,39 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
       focus: "Kreativität und herzliche Verbindungen"
     },
     en: {
-      theme: "The sun shines particularly on you today. Creativity, self-expression, and warmth take center stage.",
-      challenges: "Be careful that your need for recognition doesn't overwhelm you. Not every stage needs a performance.",
+      theme: "The sun shines especially brightly on you today. Creativity, self-expression, and warmth take center stage.",
+      challenges: "Don't let your need for recognition take over. Not every stage calls for a performance.",
       opportunities: "Creative projects flourish. Your generosity opens hearts today and creates loyal connections.",
       advice: "Let your light shine, but don't forget to give others space to shine too.",
       focus: "Creativity and heartfelt connections"
     },
     es: {
-      theme: "El sol brilla especialmente sobre ti hoy. La creatividad, la autoexpresión y la calidez ocupan el centro del escenario.",
-      challenges: "Ten cuidado de que tu necesidad de reconocimiento no te abrume. No todos los escenarios necesitan una actuación.",
-      opportunities: "Los proyectos creativos florecen. Tu generosidad abre corazones hoy y crea conexiones leales.",
-      advice: "Deja que tu luz brille, pero no olvides dar espacio a otros para que brillen también.",
+      theme: "Hoy el Sol brilla especialmente para ti. La creatividad, la expresión personal y la calidez ocupan el centro del escenario.",
+      challenges: "Procura que tu necesidad de reconocimiento no te domine. No todos los escenarios piden una actuación.",
+      opportunities: "Los proyectos creativos florecen. Hoy tu generosidad abre corazones y crea vínculos leales.",
+      advice: "Deja brillar tu luz, pero no olvides dejar espacio para que los demás también brillen.",
       focus: "Creatividad y conexiones sinceras"
     },
     fr: {
-      theme: "Le soleil brille particulièrement sur toi aujourd'hui. La créativité, l'expression de soi et la chaleur sont au centre.",
-      challenges: "Fais attention à ce que ton besoin de reconnaissance ne te submerge pas. Toutes les scènes n'ont pas besoin d'une performance.",
-      opportunities: "Les projets créatifs s'épanouissent. Ta générosité ouvre les cœurs aujourd'hui et crée des liens loyaux.",
-      advice: "Laisse ta lumière briller, mais n'oublie pas de donner aux autres de l'espace pour briller aussi.",
-      focus: "Créativité et connexions sincères"
+      theme: "Le soleil brille tout particulièrement pour toi aujourd'hui. Créativité, expression de soi et chaleur humaine sont au cœur de ta journée.",
+      challenges: "Veille à ce que ton besoin de reconnaissance ne prenne pas le dessus. Inutile de te donner en spectacle à chaque occasion.",
+      opportunities: "Tes projets créatifs s'épanouissent. Ta générosité touche les cœurs aujourd'hui et tisse des liens fidèles.",
+      advice: "Laisse ta lumière briller, mais pense à laisser aux autres la place de briller aussi.",
+      focus: "Créativité et liens sincères"
     },
     it: {
-      theme: "Il sole splende particolarmente su di te oggi. Creatività, espressione di sé e calore sono al centro dell'attenzione.",
-      challenges: "Fai attenzione che il tuo bisogno di riconoscimento non ti sopraffaccia. Non tutti i palcoscenici hanno bisogno di una performance.",
-      opportunities: "I progetti creativi fioriscono. La tua generosità apre i cuori oggi e crea legami leali.",
-      advice: "Lascia brillare la tua luce, ma non dimenticare di dare agli altri spazio per brillare anche loro.",
-      focus: "Creatività e connessioni sincere"
+      theme: "Oggi il sole splende soprattutto per te. Creatività, espressione di sé e calore sono al centro della scena.",
+      challenges: "Non lasciarti dominare dal bisogno di riconoscimento: non ogni occasione richiede uno spettacolo.",
+      opportunities: "I progetti creativi fioriscono. Oggi la tua generosità apre i cuori e crea legami leali.",
+      advice: "Lascia brillare la tua luce, ma ricordati di lasciare spazio anche alla luce degli altri.",
+      focus: "Creatività e legami sinceri"
     },
     tr: {
-      theme: "Güneş bugün özellikle üzerine parlıyor. Yaratıcılık, kendini ifade etme ve sıcaklık merkez sahneyi alıyor.",
-      challenges: "Tanınma ihtiyacının seni bunaltmamasına dikkat et. Her sahne bir performans gerektirmez.",
-      opportunities: "Yaratıcı projeler gelişiyor. Cömertliğin bugün kalpleri açıyor ve sadık bağlar yaratıyor.",
-      advice: "Işığının parlamasına izin ver, ama başkalarına da parlama alanı vermeyi unutma.",
-      focus: "Yaratıcılık ve içten bağlantılar"
+      theme: "Güneş bugün sanki senin için parlıyor. Yaratıcılık, kendini ifade etmek ve içten sıcaklık başrolde.",
+      challenges: "Takdir görme ihtiyacının seni yönetmesine izin verme. Her an bir sahne performansı gerektirmez.",
+      opportunities: "Yaratıcı projelerin gelişiyor. Cömertliğin bugün kalpleri açıyor ve sadık bağlar kurmanı sağlıyor.",
+      advice: "Işığının parlamasına izin ver, ama başkalarına da parlayacak alan bırakmayı unutma.",
+      focus: "Yaratıcılık ve içten bağlar"
     }
   },
   virgo: {
@@ -265,37 +265,37 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
     },
     en: {
       theme: "Your analytical mind is working at full speed today. The stars support practical improvements and health-conscious decisions.",
-      challenges: "Perfectionism could paralyze you today. Remember: Good enough is sometimes perfect.",
-      opportunities: "Details that others overlook will bring you clear advantages today. Your sense of order is in demand.",
-      advice: "Use your analytical abilities, but don't forget to let go sometimes and see the bigger picture.",
+      challenges: "Perfectionism could paralyze you today. Remember: good enough is sometimes perfect.",
+      opportunities: "Details others overlook can give you a clear edge today. Your sense of order is in demand.",
+      advice: "Use your analytical skills, but remember to step back now and then and see the bigger picture.",
       focus: "Practical improvements and organization"
     },
     es: {
-      theme: "Tu mente analítica está trabajando a toda velocidad hoy. Las estrellas apoyan mejoras prácticas y decisiones conscientes de la salud.",
-      challenges: "El perfeccionismo podría paralizarte hoy. Recuerda: Suficientemente bueno a veces es perfecto.",
-      opportunities: "Los detalles que otros pasan por alto te traerán claras ventajas hoy. Tu sentido del orden está en demanda.",
-      advice: "Usa tus habilidades analíticas, pero no olvides soltar a veces y ver el panorama general.",
+      theme: "Hoy tu mente analítica trabaja a toda máquina. Las estrellas favorecen las mejoras prácticas y las decisiones conscientes sobre tu salud.",
+      challenges: "Hoy el perfeccionismo podría paralizarte. Recuerda: a veces, lo suficientemente bueno es perfecto.",
+      opportunities: "Hoy los detalles que otros pasan por alto te darán una clara ventaja. Tu sentido del orden está muy solicitado.",
+      advice: "Aprovecha tu capacidad de análisis, pero no olvides soltar de vez en cuando y mirar el panorama general.",
       focus: "Mejoras prácticas y organización"
     },
     fr: {
-      theme: "Ton esprit analytique fonctionne à plein régime aujourd'hui. Les étoiles soutiennent les améliorations pratiques et les décisions soucieuses de la santé.",
-      challenges: "Le perfectionnisme pourrait te paralyser aujourd'hui. Rappelle-toi : Assez bien est parfois parfait.",
-      opportunities: "Les détails que d'autres négligent t'apporteront de clairs avantages aujourd'hui. Ton sens de l'ordre est demandé.",
-      advice: "Utilise tes capacités analytiques, mais n'oublie pas de lâcher prise parfois et de voir la vue d'ensemble.",
+      theme: "Ton esprit d'analyse tourne à plein régime aujourd'hui. Les étoiles soutiennent les améliorations concrètes et les choix bénéfiques pour ta santé.",
+      challenges: "Le perfectionnisme pourrait te paralyser aujourd'hui. Rappelle-toi : le mieux est parfois l'ennemi du bien.",
+      opportunities: "Les détails que d'autres négligent te donneront aujourd'hui une vraie longueur d'avance. Ton sens de l'ordre est précieux.",
+      advice: "Mets à profit ton sens de l'analyse, mais pense aussi à lâcher prise de temps en temps pour garder une vue d'ensemble.",
       focus: "Améliorations pratiques et organisation"
     },
     it: {
-      theme: "La tua mente analitica lavora a pieno ritmo oggi. Le stelle supportano miglioramenti pratici e decisioni attente alla salute.",
-      challenges: "Il perfezionismo potrebbe paralizzarti oggi. Ricorda: Abbastanza buono a volte è perfetto.",
-      opportunities: "I dettagli che altri trascurano ti porteranno chiari vantaggi oggi. Il tuo senso dell'ordine è richiesto.",
-      advice: "Usa le tue capacità analitiche, ma non dimenticare di lasciar andare a volte e vedere il quadro generale.",
+      theme: "Oggi la tua mente analitica lavora a pieno ritmo. Le stelle sostengono i miglioramenti pratici e le scelte che fanno bene alla salute.",
+      challenges: "Oggi il perfezionismo potrebbe bloccarti. Ricorda: meglio fatto che perfetto.",
+      opportunities: "I dettagli che gli altri trascurano oggi ti danno un vantaggio evidente. Il tuo senso dell'ordine è prezioso.",
+      advice: "Usa le tue capacità analitiche, ma ogni tanto lascia andare e guarda il quadro d'insieme.",
       focus: "Miglioramenti pratici e organizzazione"
     },
     tr: {
-      theme: "Analitik zihnin bugün tam hızda çalışıyor. Yıldızlar pratik iyileştirmeleri ve sağlık bilincine sahip kararları destekliyor.",
-      challenges: "Mükemmeliyetçilik bugün seni felç edebilir. Unutma: Yeterince iyi bazen mükemmeldir.",
-      opportunities: "Başkalarının gözden kaçırdığı detaylar bugün sana açık avantajlar getirecek. Düzen anlayışın talep görüyor.",
-      advice: "Analitik yeteneklerini kullan, ama bazen bırakmayı ve büyük resmi görmeyi de unutma.",
+      theme: "Analitik zihnin bugün tam gaz çalışıyor. Yıldızlar pratik iyileştirmeleri ve sağlığını gözeten kararları destekliyor.",
+      challenges: "Mükemmeliyetçilik bugün seni kilitleyebilir. Unutma: Bazen yeterince iyi olmak, mükemmel olmaktan iyidir.",
+      opportunities: "Başkalarının gözden kaçırdığı ayrıntılar bugün sana açık bir avantaj sağlayabilir. Düzen anlayışın çok işe yarıyor.",
+      advice: "Analiz yeteneğini kullan, ama ara sıra bırakıp büyük resme bakmayı da unutma.",
       focus: "Pratik iyileştirmeler ve düzen"
     }
   },
@@ -308,39 +308,39 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
       focus: "Beziehungsharmonie und ästhetisches Empfinden"
     },
     en: {
-      theme: "Harmony and beauty shape this day. The stars favor relationships, artistic activities, and diplomatic solutions.",
-      challenges: "Indecisiveness could hold you back today. Avoid postponing important decisions endlessly.",
-      opportunities: "Partnerships are under a good star. Your sense of fairness helps you resolve conflicts.",
+      theme: "Harmony and beauty define the day. The stars favor relationships, artistic activities, and diplomatic solutions.",
+      challenges: "Indecisiveness could hold you back today. Try not to put off important decisions indefinitely.",
+      opportunities: "Partnerships are favored today. Your sense of fairness helps you resolve conflicts.",
       advice: "Seek balance between your own needs and those of others. Both are important.",
       focus: "Relationship harmony and aesthetic sense"
     },
     es: {
       theme: "La armonía y la belleza marcan este día. Las estrellas favorecen las relaciones, las actividades artísticas y las soluciones diplomáticas.",
-      challenges: "La indecisión podría frenarte hoy. Evita posponer decisiones importantes indefinidamente.",
-      opportunities: "Las asociaciones están bajo una buena estrella. Tu sentido de la justicia te ayuda a resolver conflictos.",
+      challenges: "Hoy la indecisión podría frenarte. Evita aplazar indefinidamente las decisiones importantes.",
+      opportunities: "Las relaciones de pareja y las colaboraciones están bajo una buena estrella. Tu sentido de la justicia te ayuda a resolver conflictos.",
       advice: "Busca el equilibrio entre tus propias necesidades y las de los demás. Ambas son importantes.",
       focus: "Armonía en las relaciones y sentido estético"
     },
     fr: {
       theme: "L'harmonie et la beauté marquent cette journée. Les étoiles favorisent les relations, les activités artistiques et les solutions diplomatiques.",
       challenges: "L'indécision pourrait te freiner aujourd'hui. Évite de repousser indéfiniment les décisions importantes.",
-      opportunities: "Les partenariats sont sous une bonne étoile. Ton sens de l'équité t'aide à résoudre les conflits.",
-      advice: "Cherche l'équilibre entre tes propres besoins et ceux des autres. Les deux sont importants.",
+      opportunities: "Tes partenariats sont placés sous une bonne étoile. Ton sens de l'équité t'aide à apaiser les conflits.",
+      advice: "Cherche l'équilibre entre tes propres besoins et ceux des autres : les deux comptent.",
       focus: "Harmonie relationnelle et sens esthétique"
     },
     it: {
       theme: "Armonia e bellezza segnano questa giornata. Le stelle favoriscono le relazioni, le attività artistiche e le soluzioni diplomatiche.",
       challenges: "L'indecisione potrebbe trattenerti oggi. Evita di rimandare all'infinito le decisioni importanti.",
-      opportunities: "I partenariati sono sotto una buona stella. Il tuo senso di equità ti aiuta a risolvere i conflitti.",
+      opportunities: "Collaborazioni e rapporti di coppia sono sotto una buona stella. Il tuo senso di equità ti aiuta a risolvere i conflitti.",
       advice: "Cerca l'equilibrio tra i tuoi bisogni e quelli degli altri. Entrambi sono importanti.",
       focus: "Armonia nelle relazioni e senso estetico"
     },
     tr: {
-      theme: "Uyum ve güzellik bu günü şekillendiriyor. Yıldızlar ilişkileri, sanatsal aktiviteleri ve diplomatik çözümleri destekliyor.",
+      theme: "Bugüne uyum ve güzellik yön veriyor. Yıldızlar ilişkileri, sanatsal uğraşları ve diplomatik çözümleri destekliyor.",
       challenges: "Kararsızlık bugün seni geride tutabilir. Önemli kararları süresiz ertelemekten kaçın.",
-      opportunities: "Ortaklıklar iyi bir yıldız altında. Adalet duygun çatışmaları çözmene yardımcı oluyor.",
-      advice: "Kendi ihtiyaçların ve başkalarının ihtiyaçları arasında denge ara. İkisi de önemli.",
-      focus: "İlişki uyumu ve estetik anlayış"
+      opportunities: "Ortaklıklar için yıldızlar olumlu. Adalet duygun, anlaşmazlıkları çözmene yardımcı oluyor.",
+      advice: "Kendi ihtiyaçlarınla başkalarının ihtiyaçları arasında bir denge bul. İkisi de önemli.",
+      focus: "İlişkilerde uyum ve estetik duygusu"
     }
   },
   scorpio: {
@@ -352,38 +352,38 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
       focus: "Transformation und emotionale Tiefe"
     },
     en: {
-      theme: "Transformation and depth call to you today. The stars support intensive processes and uncovering secrets.",
-      challenges: "Control issues and jealousy could be themes today. Try to let go of what you cannot control.",
-      opportunities: "Deep conversations lead to breakthrough insights. Your intensity attracts the right people today.",
-      advice: "Use your capacity for regeneration. What dies today makes room for the new.",
+      theme: "Transformation and depth call to you today. The stars support deep inner work and uncovering what is hidden.",
+      challenges: "Control issues and jealousy could come up today. Try to let go of what you cannot control.",
+      opportunities: "Deep conversations can lead to breakthrough insights. Your intensity draws the right people to you today.",
+      advice: "Draw on your power to regenerate. Whatever ends today makes room for something new.",
       focus: "Transformation and emotional depth"
     },
     es: {
-      theme: "La transformación y la profundidad te llaman hoy. Las estrellas apoyan procesos intensivos y descubrir secretos.",
-      challenges: "Los problemas de control y los celos podrían ser temas hoy. Intenta soltar lo que no puedes controlar.",
-      opportunities: "Las conversaciones profundas conducen a percepciones reveladoras. Tu intensidad atrae a las personas correctas hoy.",
-      advice: "Usa tu capacidad de regeneración. Lo que muere hoy hace espacio para lo nuevo.",
+      theme: "Hoy te llaman la transformación y la profundidad. Las estrellas favorecen los procesos intensos y el descubrimiento de lo oculto.",
+      challenges: "Hoy el afán de control y los celos podrían aflorar. Intenta soltar lo que no puedes controlar.",
+      opportunities: "Las conversaciones profundas te aportan revelaciones. Hoy tu intensidad atrae a las personas adecuadas.",
+      advice: "Aprovecha tu capacidad de regeneración. Lo que hoy termina deja espacio a lo nuevo.",
       focus: "Transformación y profundidad emocional"
     },
     fr: {
-      theme: "La transformation et la profondeur t'appellent aujourd'hui. Les étoiles soutiennent les processus intensifs et la découverte de secrets.",
-      challenges: "Les problèmes de contrôle et la jalousie pourraient être des thèmes aujourd'hui. Essaie de lâcher ce que tu ne peux pas contrôler.",
-      opportunities: "Les conversations profondes mènent à des révélations percutantes. Ton intensité attire les bonnes personnes aujourd'hui.",
-      advice: "Utilise ta capacité de régénération. Ce qui meurt aujourd'hui fait place au nouveau.",
+      theme: "La transformation et la profondeur t'appellent aujourd'hui. Les étoiles favorisent les remises en question intenses et la découverte de ce qui était caché.",
+      challenges: "Le besoin de contrôle et la jalousie pourraient refaire surface aujourd'hui. Essaie de lâcher prise sur ce qui t'échappe.",
+      opportunities: "Les conversations profondes mènent à des prises de conscience marquantes. Ton intensité attire les bonnes personnes aujourd'hui.",
+      advice: "Fais confiance à ta capacité à renaître. Ce qui prend fin aujourd'hui laisse place au renouveau.",
       focus: "Transformation et profondeur émotionnelle"
     },
     it: {
-      theme: "La trasformazione e la profondità ti chiamano oggi. Le stelle supportano processi intensivi e la scoperta di segreti.",
-      challenges: "Problemi di controllo e gelosia potrebbero essere temi oggi. Cerca di lasciar andare ciò che non puoi controllare.",
-      opportunities: "Le conversazioni profonde portano a intuizioni rivoluzionarie. La tua intensità attrae le persone giuste oggi.",
-      advice: "Usa la tua capacità di rigenerazione. Ciò che muore oggi fa spazio al nuovo.",
+      theme: "Oggi trasformazione e profondità ti chiamano. Le stelle favoriscono i cambiamenti intensi e la scoperta di ciò che è nascosto.",
+      challenges: "Oggi controllo e gelosia potrebbero diventare un tema. Cerca di lasciar andare ciò che non puoi controllare.",
+      opportunities: "Le conversazioni profonde portano a intuizioni decisive. Oggi la tua intensità attira le persone giuste.",
+      advice: "Affidati alla tua capacità di rigenerarti: ciò che oggi finisce fa spazio al nuovo.",
       focus: "Trasformazione e profondità emotiva"
     },
     tr: {
-      theme: "Dönüşüm ve derinlik bugün seni çağırıyor. Yıldızlar yoğun süreçleri ve sırları ortaya çıkarmayı destekliyor.",
-      challenges: "Kontrol sorunları ve kıskançlık bugün temalar olabilir. Kontrol edemediğin şeyleri bırakmaya çalış.",
-      opportunities: "Derin sohbetler çığır açan içgörülere yol açıyor. Yoğunluğun bugün doğru insanları çekiyor.",
-      advice: "Yenilenme kapasiteni kullan. Bugün ölen şey yeniye yer açar.",
+      theme: "Bugün dönüşüm ve derinlik seni çağırıyor. Yıldızlar yoğun süreçleri ve gizli kalanların gün yüzüne çıkmasını destekliyor.",
+      challenges: "Kontrol ihtiyacı ve kıskançlık bugün gündeme gelebilir. Kontrol edemediğin şeyleri bırakmaya çalış.",
+      opportunities: "Derin sohbetler ufuk açıcı içgörüler getirebilir. Yoğunluğun bugün doğru insanları çekiyor.",
+      advice: "Yenilenme gücünü kullan. Bugün sona eren şey, yeniye yer açar.",
       focus: "Dönüşüm ve duygusal derinlik"
     }
   },
@@ -397,38 +397,38 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
     },
     en: {
       theme: "Adventure and optimism shape this day. The stars invite you to expand your horizons – mentally or physically.",
-      challenges: "Exaggeration and restlessness could be hindering today. Not every opportunity needs to be seized immediately.",
-      opportunities: "Education, travel, or philosophical conversations bring special fulfillment today. Your enthusiasm is contagious.",
-      advice: "Maintain your optimism, but don't forget to pause sometimes and appreciate what you've achieved.",
-      focus: "Expansion and seeking wisdom"
+      challenges: "Excess and restlessness could get in your way today. Not every opportunity needs to be seized immediately.",
+      opportunities: "Learning, travel, or philosophical conversations are especially fulfilling today. Your enthusiasm is contagious.",
+      advice: "Hold on to your optimism, but remember to pause now and then and appreciate what you've achieved.",
+      focus: "Expansion and the search for wisdom"
     },
     es: {
-      theme: "La aventura y el optimismo marcan este día. Las estrellas te invitan a expandir tus horizontes – mental o físicamente.",
-      challenges: "La exageración y la inquietud podrían ser obstáculos hoy. No todas las oportunidades necesitan ser aprovechadas inmediatamente.",
-      opportunities: "La educación, los viajes o las conversaciones filosóficas traen una satisfacción especial hoy. Tu entusiasmo es contagioso.",
-      advice: "Mantén tu optimismo, pero no olvides pausar a veces y apreciar lo que has logrado.",
+      theme: "La aventura y el optimismo marcan este día. Las estrellas te invitan a ampliar tus horizontes, en lo mental o en lo físico.",
+      challenges: "Hoy los excesos y la inquietud podrían ser un obstáculo. No hace falta aprovechar todas las oportunidades al instante.",
+      opportunities: "Hoy el estudio, los viajes o las conversaciones filosóficas te aportan una satisfacción especial. Tu entusiasmo es contagioso.",
+      advice: "Mantén tu optimismo, pero no olvides detenerte de vez en cuando a valorar lo que has logrado.",
       focus: "Expansión y búsqueda de sabiduría"
     },
     fr: {
-      theme: "L'aventure et l'optimisme marquent cette journée. Les étoiles t'invitent à élargir tes horizons – mentalement ou physiquement.",
-      challenges: "L'exagération et l'agitation pourraient être des obstacles aujourd'hui. Toutes les opportunités n'ont pas besoin d'être saisies immédiatement.",
-      opportunities: "L'éducation, les voyages ou les conversations philosophiques apportent un épanouissement particulier aujourd'hui. Ton enthousiasme est contagieux.",
-      advice: "Garde ton optimisme, mais n'oublie pas de faire une pause parfois et d'apprécier ce que tu as accompli.",
+      theme: "Aventure et optimisme sont au programme aujourd'hui. Les étoiles t'invitent à élargir tes horizons – au sens propre comme au figuré.",
+      challenges: "Les excès et l'agitation pourraient te jouer des tours aujourd'hui. Inutile de saisir toutes les occasions sur-le-champ.",
+      opportunities: "Les études, les voyages ou les discussions philosophiques te nourrissent particulièrement aujourd'hui. Ton enthousiasme est contagieux.",
+      advice: "Garde ton optimisme, mais pense à faire une pause de temps en temps pour savourer le chemin parcouru.",
       focus: "Expansion et recherche de sagesse"
     },
     it: {
-      theme: "Avventura e ottimismo segnano questa giornata. Le stelle ti invitano ad espandere i tuoi orizzonti – mentalmente o fisicamente.",
-      challenges: "L'esagerazione e l'irrequietezza potrebbero essere ostacoli oggi. Non tutte le opportunità devono essere colte immediatamente.",
-      opportunities: "L'istruzione, i viaggi o le conversazioni filosofiche portano una soddisfazione speciale oggi. Il tuo entusiasmo è contagioso.",
-      advice: "Mantieni il tuo ottimismo, ma non dimenticare di fermarti a volte e apprezzare ciò che hai raggiunto.",
+      theme: "Avventura e ottimismo segnano questa giornata. Le stelle ti invitano ad allargare i tuoi orizzonti, con la mente o in senso letterale.",
+      challenges: "Oggi eccessi e irrequietezza potrebbero ostacolarti. Non tutte le occasioni vanno colte subito.",
+      opportunities: "Oggi studio, viaggi o conversazioni filosofiche ti danno una soddisfazione speciale. Il tuo entusiasmo è contagioso.",
+      advice: "Mantieni il tuo ottimismo, ma ogni tanto fermati ad apprezzare ciò che hai già raggiunto.",
       focus: "Espansione e ricerca di saggezza"
     },
     tr: {
-      theme: "Macera ve iyimserlik bu günü şekillendiriyor. Yıldızlar seni ufkunu genişletmeye davet ediyor – zihinsel veya fiziksel olarak.",
-      challenges: "Abartı ve huzursuzluk bugün engel olabilir. Her fırsat hemen yakalanmak zorunda değil.",
-      opportunities: "Eğitim, seyahat veya felsefi sohbetler bugün özel tatmin getiriyor. Coşkun bulaşıcı.",
-      advice: "İyimserliğini koru, ama bazen durup başardıklarını takdir etmeyi de unutma.",
-      focus: "Genişleme ve bilgelik arayışı"
+      theme: "Bugüne macera ve iyimserlik yön veriyor. Yıldızlar seni ufkunu genişletmeye davet ediyor – zihnen ya da bedenen.",
+      challenges: "Abartı ve huzursuzluk bugün önüne engel çıkarabilir. Her fırsatı hemen yakalaman gerekmiyor.",
+      opportunities: "Eğitim, seyahat ya da felsefi sohbetler bugün sana ayrı bir doyum verebilir. Coşkun bulaşıcı.",
+      advice: "İyimserliğini koru, ama ara sıra durup başardıklarının kıymetini bilmeyi de unutma.",
+      focus: "Ufuk genişletmek ve bilgelik arayışı"
     }
   },
   capricorn: {
@@ -440,39 +440,39 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
       focus: "Karrierefortschritt und strukturiertes Vorgehen"
     },
     en: {
-      theme: "Ambition and sense of responsibility are in focus today. The stars support long-term goals and professional progress.",
+      theme: "Ambition and a sense of responsibility are in focus today. The stars support long-term goals and professional progress.",
       challenges: "Too much seriousness and strictness could isolate you today. Allow yourself moments of lightness.",
-      opportunities: "Authority and competence are recognized today. Your discipline pays off in concrete results.",
-      advice: "Use your natural leadership strength, but don't forget that you sometimes need support too.",
-      focus: "Career progress and structured approach"
+      opportunities: "Your authority and competence get noticed today. Your discipline pays off in concrete results.",
+      advice: "Use your natural leadership, but remember that you need support sometimes too.",
+      focus: "Career progress and a structured approach"
     },
     es: {
-      theme: "La ambición y el sentido de responsabilidad están en foco hoy. Las estrellas apoyan metas a largo plazo y progreso profesional.",
-      challenges: "Demasiada seriedad y rigidez podrían aislarte hoy. Permítete momentos de ligereza.",
-      opportunities: "La autoridad y la competencia son reconocidas hoy. Tu disciplina da frutos en resultados concretos.",
-      advice: "Usa tu fuerza natural de liderazgo, pero no olvides que a veces también necesitas apoyo.",
-      focus: "Progreso profesional y enfoque estructurado"
+      theme: "Hoy la ambición y el sentido de la responsabilidad pasan a primer plano. Las estrellas favorecen las metas a largo plazo y el avance profesional.",
+      challenges: "Hoy un exceso de seriedad y rigidez podría aislarte. Permítete momentos de ligereza.",
+      opportunities: "Hoy se reconocen tu autoridad y tu competencia. Tu disciplina da frutos concretos.",
+      advice: "Aprovecha tu liderazgo natural, pero no olvides que a veces tú también necesitas apoyo.",
+      focus: "Avance profesional y enfoque estructurado"
     },
     fr: {
-      theme: "L'ambition et le sens des responsabilités sont au centre aujourd'hui. Les étoiles soutiennent les objectifs à long terme et le progrès professionnel.",
+      theme: "L'ambition et le sens des responsabilités sont au premier plan aujourd'hui. Les étoiles soutiennent tes objectifs à long terme et ton évolution professionnelle.",
       challenges: "Trop de sérieux et de rigidité pourraient t'isoler aujourd'hui. Accorde-toi des moments de légèreté.",
-      opportunities: "L'autorité et la compétence sont reconnues aujourd'hui. Ta discipline porte ses fruits en résultats concrets.",
-      advice: "Utilise ta force naturelle de leadership, mais n'oublie pas que tu as parfois aussi besoin de soutien.",
-      focus: "Progrès de carrière et approche structurée"
+      opportunities: "Ton autorité et ta compétence sont reconnues aujourd'hui. Ta discipline porte ses fruits de façon concrète.",
+      advice: "Appuie-toi sur ton sens naturel du leadership, mais n'oublie pas que toi aussi, tu as parfois besoin de soutien.",
+      focus: "Évolution de carrière et approche structurée"
     },
     it: {
-      theme: "Ambizione e senso di responsabilità sono al centro dell'attenzione oggi. Le stelle supportano obiettivi a lungo termine e progresso professionale.",
+      theme: "Oggi ambizione e senso di responsabilità sono in primo piano. Le stelle sostengono gli obiettivi a lungo termine e la crescita professionale.",
       challenges: "Troppa serietà e rigidità potrebbero isolarti oggi. Concediti momenti di leggerezza.",
-      opportunities: "Autorità e competenza sono riconosciute oggi. La tua disciplina paga in risultati concreti.",
-      advice: "Usa la tua naturale forza di leadership, ma non dimenticare che a volte anche tu hai bisogno di supporto.",
-      focus: "Progresso di carriera e approccio strutturato"
+      opportunities: "Oggi la tua autorevolezza e la tua competenza vengono riconosciute. La disciplina si traduce in risultati concreti.",
+      advice: "Usa la tua naturale capacità di guida, ma non dimenticare che a volte anche tu hai bisogno di sostegno.",
+      focus: "Crescita professionale e metodo"
     },
     tr: {
-      theme: "Hırs ve sorumluluk duygusu bugün odakta. Yıldızlar uzun vadeli hedefleri ve mesleki ilerlemeyi destekliyor.",
-      challenges: "Çok fazla ciddiyet ve katılık bugün seni izole edebilir. Kendine hafiflik anları tanı.",
-      opportunities: "Otorite ve yetkinlik bugün tanınıyor. Disiplinin somut sonuçlarla karşılığını veriyor.",
-      advice: "Doğal liderlik gücünü kullan, ama bazen senin de desteğe ihtiyacın olduğunu unutma.",
-      focus: "Kariyer ilerlemesi ve yapılandırılmış yaklaşım"
+      theme: "Hırs ve sorumluluk duygusu bugün odakta. Yıldızlar uzun vadeli hedefleri ve kariyerde ilerlemeyi destekliyor.",
+      challenges: "Fazla ciddiyet ve katılık bugün seni yalnızlaştırabilir. Kendine biraz hafiflik tanı.",
+      opportunities: "Bugün otoriten ve yetkinliğin fark ediliyor. Disiplinin somut sonuçlarla karşılığını veriyor.",
+      advice: "Doğal liderlik gücünü kullan, ama zaman zaman senin de desteğe ihtiyacın olduğunu unutma.",
+      focus: "Kariyerde ilerleme ve planlı yaklaşım"
     }
   },
   aquarius: {
@@ -486,37 +486,37 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
     en: {
       theme: "Innovation and individuality shape this day. The stars encourage you to break new ground and show your uniqueness.",
       challenges: "Emotional distance could strain relationships today. Try to connect on an emotional level as well.",
-      opportunities: "Group activities and humanitarian causes are under a good star. Your original ideas find an audience.",
+      opportunities: "Group activities and humanitarian causes are favored today. Your original ideas find an audience.",
       advice: "Stay true to your vision, but don't forget that change often works better together.",
-      focus: "Innovation and social engagement"
+      focus: "Innovation and community involvement"
     },
     es: {
-      theme: "La innovación y la individualidad marcan este día. Las estrellas te animan a abrir nuevos caminos y mostrar tu singularidad.",
-      challenges: "La distancia emocional podría tensar las relaciones hoy. Intenta conectar también a nivel emocional.",
-      opportunities: "Las actividades grupales y las causas humanitarias están bajo una buena estrella. Tus ideas originales encuentran audiencia.",
-      advice: "Mantente fiel a tu visión, pero no olvides que el cambio a menudo funciona mejor juntos.",
+      theme: "La innovación y la individualidad marcan este día. Las estrellas te animan a abrir caminos nuevos y a mostrar tu singularidad.",
+      challenges: "Hoy la distancia emocional podría tensar tus relaciones. Intenta conectar también en el plano emocional.",
+      opportunities: "Las actividades en grupo y las causas solidarias están bajo una buena estrella. Tus ideas originales encuentran eco.",
+      advice: "Mantente fiel a tu visión, pero no olvides que el cambio suele funcionar mejor cuando se hace en equipo.",
       focus: "Innovación y compromiso social"
     },
     fr: {
-      theme: "L'innovation et l'individualité marquent cette journée. Les étoiles t'encouragent à ouvrir de nouvelles voies et à montrer ton unicité.",
-      challenges: "La distance émotionnelle pourrait peser sur les relations aujourd'hui. Essaie de te connecter aussi au niveau émotionnel.",
-      opportunities: "Les activités de groupe et les causes humanitaires sont sous une bonne étoile. Tes idées originales trouvent un public.",
-      advice: "Reste fidèle à ta vision, mais n'oublie pas que le changement fonctionne souvent mieux ensemble.",
+      theme: "Innovation et individualité sont à l'honneur aujourd'hui. Les étoiles t'encouragent à sortir des sentiers battus et à affirmer ta singularité.",
+      challenges: "Ta distance émotionnelle pourrait peser sur tes relations aujourd'hui. Essaie aussi de te livrer davantage sur le plan des sentiments.",
+      opportunities: "Les activités de groupe et les causes humanitaires sont placées sous une bonne étoile. Tes idées originales trouvent un écho.",
+      advice: "Reste fidèle à ta vision, mais n'oublie pas que le changement se construit souvent mieux à plusieurs.",
       focus: "Innovation et engagement social"
     },
     it: {
-      theme: "Innovazione e individualità segnano questa giornata. Le stelle ti incoraggiano ad aprire nuove strade e mostrare la tua unicità.",
-      challenges: "La distanza emotiva potrebbe mettere a dura prova le relazioni oggi. Cerca di connetterti anche a livello emotivo.",
+      theme: "Innovazione e individualità segnano questa giornata. Le stelle ti incoraggiano ad aprire nuove strade e a mostrare la tua unicità.",
+      challenges: "Oggi un certo distacco emotivo potrebbe mettere alla prova le tue relazioni. Cerca il contatto anche sul piano del cuore.",
       opportunities: "Le attività di gruppo e le cause umanitarie sono sotto una buona stella. Le tue idee originali trovano un pubblico.",
-      advice: "Resta fedele alla tua visione, ma non dimenticare che il cambiamento spesso funziona meglio insieme.",
+      advice: "Resta fedele alla tua visione, ma ricorda che spesso il cambiamento riesce meglio quando lo si fa insieme.",
       focus: "Innovazione e impegno sociale"
     },
     tr: {
-      theme: "Yenilik ve bireysellik bu günü şekillendiriyor. Yıldızlar seni yeni yollar açmaya ve benzersizliğini göstermeye teşvik ediyor.",
-      challenges: "Duygusal mesafe bugün ilişkileri zorlayabilir. Duygusal düzeyde de bağlantı kurmaya çalış.",
-      opportunities: "Grup aktiviteleri ve insani davalar iyi bir yıldız altında. Özgün fikirlerinin bir izleyici kitlesi buluyor.",
-      advice: "Vizyonuna sadık kal, ama değişimin genellikle birlikte daha iyi çalıştığını unutma.",
-      focus: "Yenilik ve toplumsal katılım"
+      theme: "Bugüne yenilik ve bireysellik yön veriyor. Yıldızlar seni yeni yollar açmaya ve farklılığını göstermeye teşvik ediyor.",
+      challenges: "Duygusal mesafe bugün ilişkilerini zorlayabilir. Duygusal düzeyde de bağ kurmaya çalış.",
+      opportunities: "Grup etkinlikleri ve toplumsal amaçlar için yıldızlar olumlu. Özgün fikirlerin karşılık buluyor.",
+      advice: "Vizyonuna sadık kal, ama değişimin çoğu zaman birlikte daha kolay gerçekleştiğini unutma.",
+      focus: "Yenilik ve topluma katkı"
     }
   },
   pisces: {
@@ -528,39 +528,39 @@ export const dailyHoroscopeTexts: Record<ZodiacSign, LanguageContent<DailyHorosc
       focus: "Spirituelle Verbindung und kreative Inspiration"
     },
     en: {
-      theme: "Spirituality and compassion flow particularly strong today. The stars invite you to surrender to your intuitive side.",
-      challenges: "The tendency to escape reality could be strong today. Stay grounded despite your dreams.",
+      theme: "Spirituality and compassion flow especially strongly today. The stars invite you to surrender to your intuitive side.",
+      challenges: "The urge to escape reality could be strong today. Dream all you like, but stay grounded.",
       opportunities: "Creative and spiritual activities bring deep fulfillment. Your empathy helps others feel understood.",
-      advice: "Trust your intuition, but also verify important impressions with your mind.",
+      advice: "Trust your intuition, but check important impressions with your rational mind too.",
       focus: "Spiritual connection and creative inspiration"
     },
     es: {
-      theme: "La espiritualidad y la compasión fluyen con especial fuerza hoy. Las estrellas te invitan a rendirte a tu lado intuitivo.",
-      challenges: "La tendencia a escapar de la realidad podría ser fuerte hoy. Mantente con los pies en la tierra a pesar de tus sueños.",
-      opportunities: "Las actividades creativas y espirituales traen una profunda satisfacción. Tu empatía ayuda a otros a sentirse comprendidos.",
-      advice: "Confía en tu intuición, pero también verifica las impresiones importantes con tu mente.",
+      theme: "Hoy la espiritualidad y la compasión fluyen con especial fuerza. Las estrellas te invitan a dejarte llevar por tu lado intuitivo.",
+      challenges: "Hoy la tendencia a evadirte de la realidad podría ser fuerte. Mantén los pies en la tierra sin renunciar a tus sueños.",
+      opportunities: "Las actividades creativas y espirituales te aportan una profunda satisfacción. Tu empatía ayuda a los demás a sentirse comprendidos.",
+      advice: "Confía en tu intuición, pero contrasta también con la razón las impresiones importantes.",
       focus: "Conexión espiritual e inspiración creativa"
     },
     fr: {
-      theme: "La spiritualité et la compassion coulent particulièrement fort aujourd'hui. Les étoiles t'invitent à t'abandonner à ton côté intuitif.",
-      challenges: "La tendance à fuir la réalité pourrait être forte aujourd'hui. Reste ancré malgré tes rêves.",
-      opportunities: "Les activités créatives et spirituelles apportent un épanouissement profond. Ton empathie aide les autres à se sentir compris.",
-      advice: "Fais confiance à ton intuition, mais vérifie aussi les impressions importantes avec ta raison.",
+      theme: "Spiritualité et compassion sont particulièrement présentes aujourd'hui. Les étoiles t'invitent à te laisser guider par ton intuition.",
+      challenges: "La tentation de fuir la réalité pourrait être forte aujourd'hui. Garde les pieds sur terre, même en rêvant.",
+      opportunities: "Les activités créatives et spirituelles t'apportent un profond épanouissement. Ton empathie aide les autres à se sentir compris.",
+      advice: "Fais confiance à ton intuition, mais confronte aussi les impressions importantes à ta raison.",
       focus: "Connexion spirituelle et inspiration créative"
     },
     it: {
-      theme: "Spiritualità e compassione scorrono particolarmente forti oggi. Le stelle ti invitano ad arrenderti al tuo lato intuitivo.",
-      challenges: "La tendenza a fuggire dalla realtà potrebbe essere forte oggi. Resta con i piedi per terra nonostante i tuoi sogni.",
+      theme: "Oggi spiritualità e compassione sono particolarmente forti. Le stelle ti invitano ad affidarti al tuo lato intuitivo.",
+      challenges: "Oggi la tentazione di fuggire dalla realtà potrebbe essere forte. Sogna pure, ma resta con i piedi per terra.",
       opportunities: "Le attività creative e spirituali portano una profonda soddisfazione. La tua empatia aiuta gli altri a sentirsi compresi.",
-      advice: "Fidati della tua intuizione, ma verifica anche le impressioni importanti con la mente.",
+      advice: "Fidati della tua intuizione, ma passa le impressioni importanti anche al vaglio della ragione.",
       focus: "Connessione spirituale e ispirazione creativa"
     },
     tr: {
-      theme: "Maneviyat ve şefkat bugün özellikle güçlü akıyor. Yıldızlar seni sezgisel tarafına teslim olmaya davet ediyor.",
-      challenges: "Gerçeklikten kaçma eğilimi bugün güçlü olabilir. Hayallerine rağmen ayakların yere bassın.",
-      opportunities: "Yaratıcı ve manevi aktiviteler derin tatmin getiriyor. Empatinin başkalarının anlaşıldığını hissetmesine yardımcı oluyor.",
-      advice: "Sezgine güven, ama önemli izlenimleri aklınla da doğrula.",
-      focus: "Manevi bağlantı ve yaratıcı ilham"
+      theme: "Maneviyat ve şefkat bugün özellikle güçlü. Yıldızlar seni sezgisel yanına kulak vermeye davet ediyor.",
+      challenges: "Gerçeklerden kaçma eğilimi bugün güçlü olabilir. Hayallere dalsan da ayakların yere bassın.",
+      opportunities: "Yaratıcı ve manevi uğraşlar sana derin bir doyum verebilir. Empatin, karşındakilerin kendini anlaşılmış hissetmesini sağlıyor.",
+      advice: "Sezgine güven, ama önemli izlenimleri aklınla da sına.",
+      focus: "Manevi bağ ve yaratıcı ilham"
     }
   }
 };
@@ -576,34 +576,34 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
       advice: "Kanalisiere deine Feuerenergie in Sport oder kreative Projekte. So bleibst du ausgeglichen und produktiv."
     },
     en: {
-      overview: "An energetic week awaits you! Your pioneer spirit will be tested several times, but that's exactly what drives you.",
-      opportunities: "New projects can now be launched successfully. Your initiative will be rewarded, especially in the first half of the week.",
-      challenges: "Impatience with others could lead to conflicts. Learn to respect others' pace.",
-      advice: "Channel your fire energy into sports or creative projects. This keeps you balanced and productive."
+      overview: "An energetic week awaits you! Your pioneering spirit may be tested more than once – but that's exactly what drives you.",
+      opportunities: "This is a good time to launch new projects. Your initiative can pay off, especially in the first half of the week.",
+      challenges: "Impatience with others could lead to friction. Try to respect other people's pace.",
+      advice: "Channel your fiery energy into exercise or creative projects. This keeps you balanced and productive."
     },
     es: {
-      overview: "¡Una semana llena de energía te espera! Tu espíritu pionero será puesto a prueba varias veces, pero eso es exactamente lo que te impulsa.",
-      opportunities: "Nuevos proyectos pueden lanzarse con éxito ahora. Tu iniciativa será recompensada, especialmente en la primera mitad de la semana.",
-      challenges: "La impaciencia con otros podría llevar a conflictos. Aprende a respetar el ritmo de los demás.",
-      advice: "Canaliza tu energía de fuego en deportes o proyectos creativos. Esto te mantiene equilibrado y productivo."
+      overview: "¡Te espera una semana llena de energía! Tu espíritu pionero se pondrá a prueba varias veces, y eso es justo lo que te impulsa.",
+      opportunities: "Es un buen momento para lanzar proyectos nuevos. Tu iniciativa tiene recompensa, sobre todo en la primera mitad de la semana.",
+      challenges: "La impaciencia con los demás podría provocar conflictos. Aprende a respetar el ritmo de cada persona.",
+      advice: "Canaliza tu energía de fuego en el deporte o en proyectos creativos. Así mantienes el equilibrio y la productividad."
     },
     fr: {
-      overview: "Une semaine énergique t'attend ! Ton esprit pionnier sera mis à l'épreuve plusieurs fois, mais c'est exactement ce qui te motive.",
-      opportunities: "De nouveaux projets peuvent maintenant être lancés avec succès. Ton initiative sera récompensée, surtout dans la première moitié de la semaine.",
-      challenges: "L'impatience envers les autres pourrait mener à des conflits. Apprends à respecter le rythme des autres.",
-      advice: "Canalise ton énergie de feu dans le sport ou les projets créatifs. Cela te garde équilibré et productif."
+      overview: "Une semaine pleine d'énergie t'attend ! Ton esprit pionnier sera mis à l'épreuve à plusieurs reprises, mais c'est justement ce qui te motive.",
+      opportunities: "C'est le bon moment pour lancer de nouveaux projets. Ton sens de l'initiative sera récompensé, surtout en début de semaine.",
+      challenges: "Ton impatience envers les autres pourrait créer des tensions. Apprends à respecter le rythme de chacun.",
+      advice: "Canalise ton énergie de feu dans le sport ou des projets créatifs : c'est ce qui t'aide à rester équilibré et productif."
     },
     it: {
-      overview: "Una settimana energica ti aspetta! Il tuo spirito pionieristico sarà messo alla prova più volte, ma è esattamente ciò che ti spinge.",
-      opportunities: "Nuovi progetti possono ora essere lanciati con successo. La tua iniziativa sarà premiata, specialmente nella prima metà della settimana.",
-      challenges: "L'impazienza con gli altri potrebbe portare a conflitti. Impara a rispettare il ritmo degli altri.",
-      advice: "Canalizza la tua energia di fuoco nello sport o in progetti creativi. Questo ti mantiene equilibrato e produttivo."
+      overview: "Ti aspetta una settimana piena di energia! Il tuo spirito pionieristico sarà messo alla prova più volte, ma è proprio questo a darti la spinta.",
+      opportunities: "È il momento giusto per lanciare nuovi progetti. La tua iniziativa sarà premiata, soprattutto nella prima metà della settimana.",
+      challenges: "L'impazienza verso gli altri potrebbe creare attriti. Impara a rispettare i tempi di chi ti sta intorno.",
+      advice: "Incanala la tua energia di fuoco nello sport o in progetti creativi: ti aiuta a restare in equilibrio e produttivo."
     },
     tr: {
-      overview: "Enerji dolu bir hafta seni bekliyor! Öncü ruhun birçok kez teste tabi tutulacak, ama seni harekete geçiren tam da bu.",
-      opportunities: "Yeni projeler artık başarıyla başlatılabilir. Girişimin ödüllendirilecek, özellikle haftanın ilk yarısında.",
-      challenges: "Başkalarına karşı sabırsızlık çatışmalara yol açabilir. Başkalarının temposuna saygı göstermeyi öğren.",
-      advice: "Ateş enerjini spora veya yaratıcı projelere kanalize et. Bu seni dengeli ve üretken tutar."
+      overview: "Enerji dolu bir hafta seni bekliyor! Öncü ruhun birkaç kez sınanabilir, ama seni harekete geçiren de tam olarak bu.",
+      opportunities: "Yeni projelere başlamak için uygun bir dönem. Girişimciliğin özellikle haftanın ilk yarısında karşılığını bulabilir.",
+      challenges: "Sabırsızlığın çatışmalara yol açabilir. Başkalarının temposuna saygı göstermeyi öğren.",
+      advice: "Ateşli enerjini spora ya da yaratıcı projelere yönlendir. Bu, seni hem dengede hem üretken tutar."
     }
   },
   taurus: {
@@ -615,33 +615,33 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
     },
     en: {
       overview: "Stability and material security are in focus this week. The stars favor long-term financial decisions.",
-      opportunities: "Investments and saving strategies appear particularly promising. Your practical sense is in demand.",
+      opportunities: "Investments and savings plans look especially promising. Your practical sense is in demand.",
       challenges: "Resistance to necessary changes could slow you down. Be open to new approaches.",
-      advice: "Treat yourself to regular small moments of pleasure – they fuel your consistency."
+      advice: "Treat yourself to small pleasures regularly – they fuel your staying power."
     },
     es: {
-      overview: "La estabilidad y la seguridad material están en foco esta semana. Las estrellas favorecen decisiones financieras a largo plazo.",
-      opportunities: "Las inversiones y estrategias de ahorro aparecen particularmente prometedoras. Tu sentido práctico está en demanda.",
-      challenges: "La resistencia a cambios necesarios podría frenarte. Mantente abierto a nuevos enfoques.",
-      advice: "Date pequeños momentos de placer regularmente – alimentan tu constancia."
+      overview: "Esta semana la estabilidad y la seguridad material pasan a primer plano. Las estrellas favorecen las decisiones económicas a largo plazo.",
+      opportunities: "Las inversiones y las estrategias de ahorro resultan especialmente prometedoras. Tu sentido práctico está muy solicitado.",
+      challenges: "Resistirte a cambios necesarios podría frenarte. Mantén la mente abierta a nuevos enfoques.",
+      advice: "Regálate con frecuencia pequeños momentos de placer: alimentan tu constancia."
     },
     fr: {
-      overview: "La stabilité et la sécurité matérielle sont au centre cette semaine. Les étoiles favorisent les décisions financières à long terme.",
-      opportunities: "Les investissements et les stratégies d'épargne apparaissent particulièrement prometteurs. Ton sens pratique est demandé.",
-      challenges: "La résistance aux changements nécessaires pourrait te ralentir. Sois ouvert aux nouvelles approches.",
-      advice: "Accorde-toi régulièrement de petits moments de plaisir – ils alimentent ta constance."
+      overview: "La stabilité et la sécurité matérielle sont au premier plan cette semaine. Les étoiles favorisent les décisions financières à long terme.",
+      opportunities: "Les placements et l'épargne s'annoncent particulièrement prometteurs. Ton sens pratique fait merveille.",
+      challenges: "Ta résistance aux changements nécessaires pourrait te freiner. Ouvre-toi à de nouvelles approches.",
+      advice: "Accorde-toi régulièrement de petits plaisirs – ils nourrissent ta constance."
     },
     it: {
-      overview: "Stabilità e sicurezza materiale sono al centro dell'attenzione questa settimana. Le stelle favoriscono le decisioni finanziarie a lungo termine.",
-      opportunities: "Gli investimenti e le strategie di risparmio appaiono particolarmente promettenti. Il tuo senso pratico è richiesto.",
+      overview: "Questa settimana stabilità e sicurezza materiale sono in primo piano. Le stelle favoriscono le decisioni finanziarie a lungo termine.",
+      opportunities: "Investimenti e strategie di risparmio appaiono particolarmente promettenti. Il tuo senso pratico fa la differenza.",
       challenges: "La resistenza ai cambiamenti necessari potrebbe rallentarti. Sii aperto a nuovi approcci.",
       advice: "Concediti regolarmente piccoli momenti di piacere – alimentano la tua costanza."
     },
     tr: {
-      overview: "Bu hafta istikrar ve maddi güvenlik odakta. Yıldızlar uzun vadeli finansal kararları destekliyor.",
-      opportunities: "Yatırımlar ve tasarruf stratejileri özellikle umut verici görünüyor. Pratik anlayışın talep görüyor.",
-      challenges: "Gerekli değişikliklere direnç seni yavaşlatabilir. Yeni yaklaşımlara açık ol.",
-      advice: "Düzenli olarak kendine küçük zevk anları tanı – tutarlılığının yakıtı onlar."
+      overview: "Bu hafta istikrar ve maddi güvence odakta. Yıldızlar uzun vadeli mali kararları destekliyor.",
+      opportunities: "Yatırım ve birikim planları özellikle umut verici görünüyor. Pratik aklın çok işe yarıyor.",
+      challenges: "Gerekli değişikliklere direnmek seni yavaşlatabilir. Yeni yaklaşımlara açık ol.",
+      advice: "Kendine düzenli olarak küçük keyif anları tanı – istikrarını besleyen yakıt onlar."
     }
   },
   gemini: {
@@ -653,33 +653,33 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
     },
     en: {
       overview: "Communication is your trump card this week! Ideas flow, connections are made, and your versatility opens new doors.",
-      opportunities: "Negotiations and contract conclusions are under good signs. Your eloquence impresses.",
+      opportunities: "Negotiations and contract signings are favored. Your way with words makes an impression.",
       challenges: "Too many projects at once could overwhelm you. Prioritize wisely.",
-      advice: "Keep an idea journal – many of your flashes of insight this week deserve to be recorded."
+      advice: "Keep an idea journal – many of this week's flashes of inspiration deserve to be written down."
     },
     es: {
-      overview: "¡La comunicación es tu carta de triunfo esta semana! Las ideas fluyen, se hacen conexiones, y tu versatilidad abre nuevas puertas.",
-      opportunities: "Las negociaciones y cierres de contratos están bajo buenos auspicios. Tu elocuencia impresiona.",
-      challenges: "Demasiados proyectos a la vez podrían abrumarte. Prioriza sabiamente.",
-      advice: "Lleva un diario de ideas – muchos de tus destellos de inspiración esta semana merecen ser registrados."
+      overview: "¡Esta semana la comunicación es tu mejor baza! Las ideas fluyen, surgen contactos y tu versatilidad te abre nuevas puertas.",
+      opportunities: "Las negociaciones y la firma de contratos se presentan con buenos auspicios. Tu elocuencia causa impresión.",
+      challenges: "Demasiados proyectos a la vez podrían abrumarte. Prioriza con criterio.",
+      advice: "Lleva un cuaderno de ideas: muchas de tus inspiraciones de esta semana merecen quedar por escrito."
     },
     fr: {
-      overview: "La communication est ton atout cette semaine ! Les idées coulent, les connexions se font, et ta polyvalence ouvre de nouvelles portes.",
-      opportunities: "Les négociations et conclusions de contrats sont sous de bons auspices. Ton éloquence impressionne.",
-      challenges: "Trop de projets à la fois pourraient te submerger. Priorise sagement.",
-      advice: "Tiens un journal d'idées – beaucoup de tes éclairs d'inspiration cette semaine méritent d'être enregistrés."
+      overview: "Cette semaine, la communication est ton atout maître ! Les idées fusent, les contacts se nouent et ta polyvalence t'ouvre de nouvelles portes.",
+      opportunities: "Les négociations et signatures de contrats sont sous de bons auspices. Ton éloquence fait forte impression.",
+      challenges: "Mener trop de projets de front pourrait te submerger. Fixe tes priorités avec sagesse.",
+      advice: "Tiens un carnet d'idées – bon nombre de tes éclairs d'inspiration cette semaine méritent d'être notés."
     },
     it: {
-      overview: "La comunicazione è la tua carta vincente questa settimana! Le idee scorrono, si creano connessioni, e la tua versatilità apre nuove porte.",
-      opportunities: "Le negoziazioni e le conclusioni di contratti sono sotto buoni auspici. La tua eloquenza impressiona.",
-      challenges: "Troppi progetti contemporaneamente potrebbero sopraffarti. Dai priorità saggiamente.",
-      advice: "Tieni un diario delle idee – molti dei tuoi lampi di intuizione questa settimana meritano di essere registrati."
+      overview: "La comunicazione è la tua carta vincente questa settimana! Le idee fluiscono, nascono nuovi contatti e la tua versatilità apre nuove porte.",
+      opportunities: "Trattative e firme di contratti sono sotto buoni auspici. La tua eloquenza colpisce.",
+      challenges: "Troppi progetti in contemporanea potrebbero sopraffarti. Scegli con saggezza le tue priorità.",
+      advice: "Tieni un quaderno delle idee: molte delle intuizioni di questa settimana meritano di essere annotate."
     },
     tr: {
-      overview: "İletişim bu hafta kozun! Fikirler akıyor, bağlantılar kuruluyor ve çok yönlülüğün yeni kapılar açıyor.",
-      opportunities: "Müzakereler ve sözleşme sonuçları iyi işaretler altında. Etkili konuşman etkileyici.",
-      challenges: "Aynı anda çok fazla proje seni bunaltabilir. Akıllıca öncelik ver.",
-      advice: "Bir fikir günlüğü tut – bu haftaki birçok anlık ilhamın kaydedilmeyi hak ediyor."
+      overview: "İletişim bu hafta en büyük kozun! Fikirler akıyor, bağlantılar kuruluyor ve çok yönlülüğün yeni kapılar açıyor.",
+      opportunities: "Pazarlıklar ve sözleşmeler için işaretler olumlu. İkna gücün bu hafta göz dolduruyor.",
+      challenges: "Aynı anda çok fazla projeyle uğraşmak seni bunaltabilir. Önceliklerini akıllıca belirle.",
+      advice: "Bir fikir defteri tut – bu haftaki anlık ilhamlarının çoğu not edilmeye değer."
     }
   },
   cancer: {
@@ -690,34 +690,34 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
       advice: "Pflege dein emotionales Gleichgewicht durch bewusste Selbstfürsorge. Wasser-Elemente bringen dir besondere Kraft."
     },
     en: {
-      overview: "This week calls you home. Emotional themes want to be addressed, and your nurturing nature is in demand.",
-      opportunities: "Family matters develop positively. Your intuition shows you the right path in relationship questions.",
+      overview: "This week calls you home. Emotional issues are asking for attention, and your nurturing nature is in demand.",
+      opportunities: "Family matters develop positively. Your intuition can guide you in matters of the heart.",
       challenges: "Don't let mood swings overwhelm you. Set clear boundaries, even if it's difficult.",
-      advice: "Nurture your emotional balance through conscious self-care. Water elements bring you special strength."
+      advice: "Look after your emotional balance with mindful self-care. Time near water gives you special strength."
     },
     es: {
-      overview: "Esta semana te llama a casa. Los temas emocionales quieren ser abordados, y tu naturaleza protectora está en demanda.",
-      opportunities: "Los asuntos familiares se desarrollan positivamente. Tu intuición te muestra el camino correcto en cuestiones de relaciones.",
-      challenges: "No dejes que los cambios de humor te abrumen. Establece límites claros, aunque sea difícil.",
-      advice: "Nutre tu equilibrio emocional a través del autocuidado consciente. Los elementos de agua te dan fuerza especial."
+      overview: "Esta semana el hogar te llama. Hay asuntos emocionales que piden atención, y tu lado protector está muy solicitado.",
+      opportunities: "Los asuntos familiares evolucionan de forma positiva. En cuestiones de pareja, tu intuición te señala el camino adecuado.",
+      challenges: "No dejes que los altibajos de humor te desborden. Pon límites claros, aunque te cueste.",
+      advice: "Cuida tu equilibrio emocional con un autocuidado consciente. El contacto con el agua te da una fuerza especial."
     },
     fr: {
-      overview: "Cette semaine t'appelle chez toi. Les thèmes émotionnels veulent être abordés, et ta nature bienveillante est demandée.",
-      opportunities: "Les affaires familiales évoluent positivement. Ton intuition te montre le bon chemin dans les questions relationnelles.",
-      challenges: "Ne te laisse pas submerger par les sautes d'humeur. Pose des limites claires, même si c'est difficile.",
-      advice: "Nourris ton équilibre émotionnel par des soins personnels conscients. Les éléments d'eau t'apportent une force particulière."
+      overview: "Cette semaine, ton foyer t'appelle. Des sujets émotionnels demandent à être abordés, et ta nature bienveillante est très sollicitée.",
+      opportunities: "Les relations familiales évoluent dans le bon sens. Ton intuition t'indique la bonne voie dans tes relations.",
+      challenges: "Ne te laisse pas submerger par tes sautes d'humeur. Pose des limites claires, même si c'est difficile.",
+      advice: "Prends soin de ton équilibre émotionnel en t'accordant de vrais moments pour toi. L'eau, sous toutes ses formes, te ressource particulièrement."
     },
     it: {
-      overview: "Questa settimana ti chiama a casa. I temi emotivi vogliono essere affrontati, e la tua natura premurosa è richiesta.",
-      opportunities: "Le questioni familiari si sviluppano positivamente. La tua intuizione ti mostra la strada giusta nelle questioni relazionali.",
+      overview: "Questa settimana ti riporta verso casa. Alcune questioni emotive chiedono di essere affrontate e la tua natura premurosa è preziosa.",
+      opportunities: "In famiglia le cose prendono una piega positiva. Nelle relazioni la tua intuizione ti indica la strada giusta.",
       challenges: "Non lasciare che gli sbalzi d'umore ti sopraffacciano. Stabilisci confini chiari, anche se è difficile.",
-      advice: "Nutri il tuo equilibrio emotivo attraverso la cura consapevole di te stesso. Gli elementi acqua ti portano forza speciale."
+      advice: "Coltiva il tuo equilibrio emotivo prendendoti cura di te. Il contatto con l'acqua ti dà una forza speciale."
     },
     tr: {
-      overview: "Bu hafta seni eve çağırıyor. Duygusal temalar ele alınmak istiyor ve şefkatli doğan talep görüyor.",
-      opportunities: "Aile meseleleri olumlu gelişiyor. Sezgilen ilişki sorularında doğru yolu gösteriyor.",
-      challenges: "Ruh hali değişimlerinin seni bunaltmasına izin verme. Zor olsa bile net sınırlar koy.",
-      advice: "Bilinçli öz bakımla duygusal dengesini besle. Su elementleri sana özel güç getiriyor."
+      overview: "Bu hafta seni yuvana çağırıyor. Duygusal konular ilgi bekliyor ve şefkatli yapın çok işe yarıyor.",
+      opportunities: "Aile ilişkileri olumlu gelişiyor. Sezgilerin, ilişkiyle ilgili sorularda sana doğru yolu gösteriyor.",
+      challenges: "Ruh hali değişimlerinin seni bunaltmasına izin verme. Zor gelse de net sınırlar koy.",
+      advice: "Duygusal dengeni bilinçli bir öz bakımla besle. Su kenarında geçirdiğin zaman sana ayrı bir güç verir."
     }
   },
   leo: {
@@ -729,33 +729,33 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
     },
     en: {
       overview: "The stage belongs to you this week! Creativity, romance, and being with people you love take center stage.",
-      opportunities: "Creative projects reach milestones. Your generosity will be rewarded with loyalty.",
+      opportunities: "Creative projects hit milestones. Your generosity is repaid with loyalty.",
       challenges: "The drama in your life could get a bit too intense this week. Stay grounded.",
-      advice: "Share the spotlight generously – true leadership shows itself in encouraging others."
+      advice: "Share the spotlight generously – true leadership shows in how you encourage others."
     },
     es: {
-      overview: "¡El escenario te pertenece esta semana! La creatividad, el romance y estar con personas que amas ocupan el centro del escenario.",
-      opportunities: "Los proyectos creativos alcanzan hitos. Tu generosidad será recompensada con lealtad.",
-      challenges: "El drama en tu vida podría volverse demasiado intenso esta semana. Mantente con los pies en la tierra.",
-      advice: "Comparte el protagonismo generosamente – el verdadero liderazgo se muestra en animar a otros."
+      overview: "¡Esta semana el escenario es tuyo! La creatividad, el romance y el tiempo con las personas que quieres ocupan el primer plano.",
+      opportunities: "Tus proyectos creativos alcanzan metas importantes. Tu generosidad recibe lealtad a cambio.",
+      challenges: "Esta semana el dramatismo podría desbordarse. Mantén los pies en la tierra.",
+      advice: "Comparte el protagonismo con generosidad: el verdadero liderazgo se nota en cómo animas a los demás."
     },
     fr: {
-      overview: "La scène t'appartient cette semaine ! La créativité, la romance et être avec les personnes que tu aimes sont au centre.",
-      opportunities: "Les projets créatifs atteignent des jalons. Ta générosité sera récompensée par la loyauté.",
-      challenges: "Le drame dans ta vie pourrait devenir un peu trop intense cette semaine. Reste ancré.",
-      advice: "Partage les projecteurs généreusement – le vrai leadership se montre en encourageant les autres."
+      overview: "Cette semaine, la scène est à toi ! Créativité, romance et moments partagés avec ceux que tu aimes sont au premier plan.",
+      opportunities: "Tes projets créatifs franchissent des étapes importantes. Ta générosité sera récompensée par la fidélité de ton entourage.",
+      challenges: "Les drames pourraient prendre un peu trop de place dans ta vie cette semaine. Garde les pieds sur terre.",
+      advice: "Partage volontiers la lumière des projecteurs – le vrai leadership, c'est aussi savoir encourager les autres."
     },
     it: {
-      overview: "Il palcoscenico appartiene a te questa settimana! Creatività, romanticismo e stare con le persone che ami sono al centro dell'attenzione.",
-      opportunities: "I progetti creativi raggiungono traguardi. La tua generosità sarà premiata con lealtà.",
-      challenges: "Il dramma nella tua vita potrebbe diventare un po' troppo intenso questa settimana. Resta con i piedi per terra.",
-      advice: "Condividi i riflettori generosamente – la vera leadership si mostra nell'incoraggiare gli altri."
+      overview: "Il palcoscenico è tutto tuo questa settimana! Creatività, romanticismo e il tempo con le persone che ami sono al centro dell'attenzione.",
+      opportunities: "I progetti creativi raggiungono traguardi importanti. La tua generosità sarà ricambiata con lealtà.",
+      challenges: "Questa settimana il melodramma potrebbe prendersi un po' troppo spazio. Resta con i piedi per terra.",
+      advice: "Condividi i riflettori con generosità: la vera leadership si vede quando incoraggi gli altri."
     },
     tr: {
-      overview: "Sahne bu hafta senin! Yaratıcılık, romantizm ve sevdiğin insanlarla birlikte olmak merkez sahneyi alıyor.",
-      opportunities: "Yaratıcı projeler kilometre taşlarına ulaşıyor. Cömertliğin sadakatle ödüllendirilecek.",
-      challenges: "Hayatındaki drama bu hafta biraz fazla yoğun olabilir. Ayakların yere bassın.",
-      advice: "Spot ışığını cömertçe paylaş – gerçek liderlik başkalarını cesaretlendirmekte kendini gösterir."
+      overview: "Sahne bu hafta senin! Yaratıcılık, romantizm ve sevdiğin insanlarla geçirdiğin zaman başrolde.",
+      opportunities: "Yaratıcı projelerinde önemli aşamalara ulaşabilirsin. Cömertliğinin karşılığını sadakatle alabilirsin.",
+      challenges: "Bu hafta hayatındaki dramlar biraz fazla yoğun olabilir. Ayakların yere bassın.",
+      advice: "Sahneyi cömertçe paylaş – gerçek liderlik, başkalarına cesaret vermekte kendini gösterir."
     }
   },
   virgo: {
@@ -767,33 +767,33 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
     },
     en: {
       overview: "Order and efficiency are your superpowers this week. Time for practical improvements in work and daily life.",
-      opportunities: "Health routines you establish now will have long-term effects. Your eye for detail is in demand.",
-      challenges: "Excessive self-criticism could slow you down. Be generous with yourself sometimes too.",
-      advice: "Schedule small breaks – even the busiest mind needs regeneration."
+      opportunities: "Health routines you start now can have lasting benefits. Your eye for detail is in demand.",
+      challenges: "Excessive self-criticism could slow you down. Go easy on yourself now and then.",
+      advice: "Schedule small breaks – even the busiest mind needs time to recharge."
     },
     es: {
-      overview: "El orden y la eficiencia son tus superpoderes esta semana. Tiempo para mejoras prácticas en el trabajo y la vida diaria.",
-      opportunities: "Las rutinas de salud que establezcas ahora tendrán efectos a largo plazo. Tu ojo para el detalle está en demanda.",
-      challenges: "La autocrítica excesiva podría frenarte. Sé generoso contigo mismo a veces también.",
-      advice: "Programa pequeños descansos – incluso la mente más ocupada necesita regeneración."
+      overview: "Esta semana el orden y la eficiencia son tus superpoderes. Es buen momento para introducir mejoras prácticas en el trabajo y en el día a día.",
+      opportunities: "Las rutinas de salud que adoptes ahora tendrán efectos duraderos. Tu ojo para el detalle está muy solicitado.",
+      challenges: "El exceso de autocrítica podría frenarte. Date también un poco de margen a ti.",
+      advice: "Reserva pequeñas pausas: hasta la mente más ocupada necesita recargarse."
     },
     fr: {
-      overview: "L'ordre et l'efficacité sont tes superpouvoirs cette semaine. C'est le moment pour des améliorations pratiques au travail et dans la vie quotidienne.",
-      opportunities: "Les routines de santé que tu établis maintenant auront des effets à long terme. Ton œil pour le détail est demandé.",
-      challenges: "L'autocritique excessive pourrait te ralentir. Sois parfois généreux avec toi-même aussi.",
-      advice: "Planifie de petites pauses – même l'esprit le plus occupé a besoin de régénération."
+      overview: "L'ordre et l'efficacité sont tes superpouvoirs cette semaine. C'est le moment d'apporter des améliorations concrètes, au travail comme au quotidien.",
+      opportunities: "Les routines santé que tu mets en place maintenant porteront leurs fruits sur la durée. Ton souci du détail est précieux.",
+      challenges: "Une autocritique excessive pourrait te freiner. Accorde-toi aussi un peu d'indulgence de temps en temps.",
+      advice: "Prévois de petites pauses – même l'esprit le plus actif a besoin de se ressourcer."
     },
     it: {
       overview: "Ordine ed efficienza sono i tuoi superpoteri questa settimana. È tempo di miglioramenti pratici nel lavoro e nella vita quotidiana.",
-      opportunities: "Le routine di salute che stabilisci ora avranno effetti a lungo termine. Il tuo occhio per i dettagli è richiesto.",
-      challenges: "L'eccessiva autocritica potrebbe rallentarti. Sii generoso con te stesso a volte.",
-      advice: "Programma piccole pause – anche la mente più impegnata ha bisogno di rigenerazione."
+      opportunities: "Le abitudini sane che inizi ora avranno effetti duraturi. Il tuo occhio per i dettagli è prezioso.",
+      challenges: "L'eccessiva autocritica potrebbe rallentarti. Ogni tanto sii più indulgente con te stesso.",
+      advice: "Programma delle piccole pause: anche la mente più attiva ha bisogno di ricaricarsi."
     },
     tr: {
-      overview: "Düzen ve verimlilik bu hafta süper güçlerin. İş ve günlük yaşamda pratik iyileştirmeler için zaman.",
-      opportunities: "Şimdi kurduğun sağlık rutinleri uzun vadeli etkilere sahip olacak. Detaylara göz gezdirmen talep görüyor.",
-      challenges: "Aşırı öz eleştiri seni yavaşlatabilir. Bazen kendine de cömert ol.",
-      advice: "Küçük molalar planla – en meşgul zihin bile yenilenmeye ihtiyaç duyar."
+      overview: "Düzen ve verimlilik bu hafta süper güçlerin. İşte ve gündelik hayatta pratik iyileştirmeler yapmanın tam zamanı.",
+      opportunities: "Şimdi oluşturduğun sağlıklı rutinler uzun vadede etkisini gösterebilir. Ayrıntılara gösterdiğin dikkat çok işe yarıyor.",
+      challenges: "Aşırı öz eleştiri seni yavaşlatabilir. Arada bir kendine karşı da cömert ol.",
+      advice: "Küçük molalar planla – en yoğun zihnin bile dinlenmeye ihtiyacı var."
     }
   },
   libra: {
@@ -805,33 +805,33 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
     },
     en: {
       overview: "Relationships and partnerships take center stage this week. Seeking and finding harmony is your mission.",
-      opportunities: "Cooperations and contracts develop positively. Your diplomatic skill is worth its weight in gold.",
+      opportunities: "Collaborations and contracts move in a good direction. Your diplomatic skill is worth its weight in gold.",
       challenges: "Postponing decisions to avoid conflicts won't work in the long run.",
       advice: "Actively seek balance – it won't come on its own, but you have the talent for it."
     },
     es: {
-      overview: "Las relaciones y asociaciones ocupan el centro del escenario esta semana. Buscar y encontrar armonía es tu misión.",
-      opportunities: "Las cooperaciones y contratos se desarrollan positivamente. Tu habilidad diplomática vale su peso en oro.",
-      challenges: "Posponer decisiones para evitar conflictos no funcionará a largo plazo.",
-      advice: "Busca activamente el equilibrio – no vendrá solo, pero tienes el talento para ello."
+      overview: "Esta semana las relaciones y las colaboraciones pasan a primer plano. Tu misión es buscar y encontrar la armonía.",
+      opportunities: "Las colaboraciones y los contratos evolucionan de forma positiva. Tu talento diplomático vale su peso en oro.",
+      challenges: "Aplazar decisiones para evitar conflictos no funciona a largo plazo.",
+      advice: "Busca activamente el equilibrio: no llegará solo, pero tienes talento para lograrlo."
     },
     fr: {
-      overview: "Les relations et les partenariats sont au centre cette semaine. Chercher et trouver l'harmonie est ta mission.",
-      opportunities: "Les coopérations et les contrats évoluent positivement. Ton talent diplomatique vaut son pesant d'or.",
-      challenges: "Reporter les décisions pour éviter les conflits ne fonctionnera pas à long terme.",
-      advice: "Cherche activement l'équilibre – il ne viendra pas tout seul, mais tu as le talent pour ça."
+      overview: "Les relations et les partenariats sont au premier plan cette semaine. Ta mission : chercher l'harmonie et la trouver.",
+      opportunities: "Les collaborations et les contrats évoluent favorablement. Ton talent diplomatique vaut son pesant d'or.",
+      challenges: "Repousser les décisions pour éviter les conflits ne marchera pas sur la durée.",
+      advice: "Cherche activement l'équilibre – il ne viendra pas tout seul, mais tu as le talent pour le trouver."
     },
     it: {
-      overview: "Relazioni e partnership sono al centro dell'attenzione questa settimana. Cercare e trovare l'armonia è la tua missione.",
-      opportunities: "Le cooperazioni e i contratti si sviluppano positivamente. La tua abilità diplomatica vale oro.",
+      overview: "Questa settimana relazioni e collaborazioni sono in primo piano. La tua missione: cercare e trovare l'armonia.",
+      opportunities: "Collaborazioni e contratti procedono bene. La tua abilità diplomatica vale oro.",
       challenges: "Rimandare le decisioni per evitare conflitti non funzionerà a lungo termine.",
-      advice: "Cerca attivamente l'equilibrio – non verrà da solo, ma hai il talento per questo."
+      advice: "Cerca attivamente l'equilibrio: non arriverà da solo, ma hai tutto il talento per trovarlo."
     },
     tr: {
-      overview: "İlişkiler ve ortaklıklar bu hafta merkez sahneyi alıyor. Uyum aramak ve bulmak senin görevin.",
+      overview: "İlişkiler ve ortaklıklar bu hafta başrolde. Uyumu aramak ve bulmak sana düşüyor.",
       opportunities: "İşbirlikleri ve sözleşmeler olumlu gelişiyor. Diplomatik becerin altın değerinde.",
-      challenges: "Çatışmalardan kaçınmak için kararları ertelemek uzun vadede işe yaramayacak.",
-      advice: "Aktif olarak denge ara – kendiliğinden gelmeyecek, ama bunun için yeteneğin var."
+      challenges: "Çatışmadan kaçmak için kararları ertelemek uzun vadede işe yaramaz.",
+      advice: "Dengeyi bilinçli olarak ara – kendiliğinden gelmeyecek, ama sende bunun yeteneği var."
     }
   },
   scorpio: {
@@ -842,34 +842,34 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
       advice: "Lass los, was nicht mehr dient. Deine Regenerationskraft ist gerade besonders stark."
     },
     en: {
-      overview: "Intense transformation shapes this week. Deeply hidden themes want to come to light, and you have the courage to look.",
-      opportunities: "Financial matters, especially shared resources, are under a good star. Deep connections form.",
-      challenges: "Need for control and mistrust could isolate you. Learn to trust sometimes.",
+      overview: "Intense transformation shapes this week. Deeply buried issues are ready to surface, and you have the courage to look.",
+      opportunities: "Financial matters, especially shared resources, are favored. Deep connections can form.",
+      challenges: "A need for control and mistrust could isolate you. Allow yourself to trust now and then.",
       advice: "Let go of what no longer serves you. Your regenerative power is particularly strong right now."
     },
     es: {
-      overview: "Una transformación intensa marca esta semana. Temas profundamente ocultos quieren salir a la luz, y tienes el coraje de mirar.",
-      opportunities: "Los asuntos financieros, especialmente los recursos compartidos, están bajo una buena estrella. Se forman conexiones profundas.",
-      challenges: "La necesidad de control y desconfianza podrían aislarte. Aprende a confiar a veces.",
-      advice: "Suelta lo que ya no te sirve. Tu poder regenerativo es particularmente fuerte ahora."
+      overview: "Una transformación intensa marca esta semana. Asuntos muy ocultos piden salir a la luz, y tienes el valor de mirarlos de frente.",
+      opportunities: "Los asuntos económicos, sobre todo los recursos compartidos, están bajo una buena estrella. Se crean vínculos profundos.",
+      challenges: "El afán de control y la desconfianza podrían aislarte. Aprende a confiar de vez en cuando.",
+      advice: "Suelta lo que ya no te sirve. Ahora tu capacidad de regeneración es especialmente fuerte."
     },
     fr: {
-      overview: "Une transformation intense marque cette semaine. Des thèmes profondément cachés veulent venir à la lumière, et tu as le courage de regarder.",
-      opportunities: "Les affaires financières, surtout les ressources partagées, sont sous une bonne étoile. Des connexions profondes se forment.",
-      challenges: "Le besoin de contrôle et la méfiance pourraient t'isoler. Apprends à faire confiance parfois.",
-      advice: "Laisse aller ce qui ne te sert plus. Ton pouvoir régénérateur est particulièrement fort en ce moment."
+      overview: "Une transformation intense marque cette semaine. Des sujets enfouis demandent à remonter à la surface, et tu as le courage de les regarder en face.",
+      opportunities: "Côté finances, surtout pour les ressources partagées, les astres te sont favorables. Des liens profonds se tissent.",
+      challenges: "Ton besoin de contrôle et ta méfiance pourraient t'isoler. Apprends à faire confiance de temps en temps.",
+      advice: "Laisse partir ce qui ne te sert plus. Ta capacité à te régénérer est particulièrement forte en ce moment."
     },
     it: {
-      overview: "Una trasformazione intensa segna questa settimana. Temi profondamente nascosti vogliono venire alla luce, e hai il coraggio di guardare.",
-      opportunities: "Le questioni finanziarie, specialmente le risorse condivise, sono sotto una buona stella. Si formano connessioni profonde.",
-      challenges: "Il bisogno di controllo e la diffidenza potrebbero isolarti. Impara a fidarti a volte.",
+      overview: "Una trasformazione intensa segna questa settimana. Questioni rimaste a lungo nascoste chiedono di venire alla luce, e tu hai il coraggio di guardarle.",
+      opportunities: "Le questioni finanziarie, soprattutto quelle legate a risorse condivise, sono sotto una buona stella. Nascono legami profondi.",
+      challenges: "Il bisogno di controllo e la diffidenza potrebbero isolarti. Prova, ogni tanto, a fidarti.",
       advice: "Lascia andare ciò che non ti serve più. Il tuo potere rigenerativo è particolarmente forte in questo momento."
     },
     tr: {
-      overview: "Yoğun dönüşüm bu haftayı şekillendiriyor. Derinde gizli temalar gün yüzüne çıkmak istiyor ve bakmaya cesaretin var.",
-      opportunities: "Finansal konular, özellikle paylaşılan kaynaklar, iyi bir yıldız altında. Derin bağlantılar oluşuyor.",
-      challenges: "Kontrol ihtiyacı ve güvensizlik seni izole edebilir. Bazen güvenmeyi öğren.",
-      advice: "Artık işine yaramayanı bırak. Yenilenme gücün şu anda özellikle güçlü."
+      overview: "Bu haftaya yoğun bir dönüşüm damgasını vuruyor. Derinlerde saklı konular gün yüzüne çıkmak istiyor ve onlara bakacak cesaretin var.",
+      opportunities: "Para konuları, özellikle de ortak kaynaklar için yıldızlar olumlu. Derin bağlar kuruluyor.",
+      challenges: "Kontrol ihtiyacı ve güvensizlik seni yalnızlaştırabilir. Zaman zaman güvenmeyi dene.",
+      advice: "Artık işine yaramayanı bırak. Yenilenme gücün şu sıralar özellikle yüksek."
     }
   },
   sagittarius: {
@@ -880,34 +880,34 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
       advice: "Kombiniere Vision mit Planung – so werden aus Träumen realisierbare Ziele."
     },
     en: {
-      overview: "Adventure and horizon expansion are calling! Whether through travel, study, or philosophical conversations – growth is the theme.",
+      overview: "Adventure and wider horizons are calling! Whether through travel, study, or philosophical conversations – growth is the theme.",
       opportunities: "Educational projects and international contacts flourish. Your optimism opens surprising doors.",
-      challenges: "The tendency to exaggerate could be counterproductive this week. Stay realistic.",
+      challenges: "A tendency to overdo things could backfire this week. Stay realistic.",
       advice: "Combine vision with planning – this turns dreams into achievable goals."
     },
     es: {
-      overview: "¡La aventura y la expansión de horizontes llaman! Ya sea a través de viajes, estudio o conversaciones filosóficas – el crecimiento es el tema.",
-      opportunities: "Los proyectos educativos y contactos internacionales florecen. Tu optimismo abre puertas sorprendentes.",
-      challenges: "La tendencia a exagerar podría ser contraproducente esta semana. Mantente realista.",
-      advice: "Combina visión con planificación – esto convierte los sueños en metas alcanzables."
+      overview: "¡La aventura y los nuevos horizontes te llaman! Ya sea a través de viajes, del estudio o de conversaciones filosóficas, el tema de la semana es crecer.",
+      opportunities: "Los proyectos de formación y los contactos internacionales florecen. Tu optimismo abre puertas sorprendentes.",
+      challenges: "Esta semana la tendencia a exagerar podría volverse en tu contra. Sé realista.",
+      advice: "Combina visión y planificación: así los sueños se convierten en metas alcanzables."
     },
     fr: {
-      overview: "L'aventure et l'expansion des horizons appellent ! Que ce soit par les voyages, les études ou les conversations philosophiques – la croissance est le thème.",
-      opportunities: "Les projets éducatifs et les contacts internationaux s'épanouissent. Ton optimisme ouvre des portes surprenantes.",
-      challenges: "La tendance à exagérer pourrait être contre-productive cette semaine. Reste réaliste.",
-      advice: "Combine vision et planification – cela transforme les rêves en objectifs réalisables."
+      overview: "L'aventure et les grands horizons t'appellent ! Voyages, études ou discussions philosophiques : cette semaine, tout tourne autour de ton évolution.",
+      opportunities: "Tes projets d'études et tes contacts internationaux s'épanouissent. Ton optimisme t'ouvre des portes inattendues.",
+      challenges: "Ta tendance à en faire trop pourrait jouer contre toi cette semaine. Reste réaliste.",
+      advice: "Allie vision et planification – c'est ainsi que les rêves deviennent des objectifs réalisables."
     },
     it: {
-      overview: "L'avventura e l'espansione degli orizzonti chiamano! Che sia attraverso viaggi, studio o conversazioni filosofiche – la crescita è il tema.",
+      overview: "L'avventura chiama e i tuoi orizzonti si allargano! Viaggi, studio o conversazioni filosofiche: il tema della settimana è la crescita.",
       opportunities: "I progetti educativi e i contatti internazionali fioriscono. Il tuo ottimismo apre porte sorprendenti.",
       challenges: "La tendenza ad esagerare potrebbe essere controproducente questa settimana. Resta realista.",
-      advice: "Combina visione e pianificazione – questo trasforma i sogni in obiettivi raggiungibili."
+      advice: "Unisci visione e pianificazione: così i sogni diventano obiettivi raggiungibili."
     },
     tr: {
-      overview: "Macera ve ufuk genişletme çağırıyor! Seyahat, çalışma veya felsefi sohbetler yoluyla olsun – büyüme tema.",
-      opportunities: "Eğitim projeleri ve uluslararası temaslar gelişiyor. İyimserliğin şaşırtıcı kapılar açıyor.",
-      challenges: "Abartma eğilimi bu hafta ters tepebilir. Gerçekçi kal.",
-      advice: "Vizyonu planlamayla birleştir – bu hayalleri ulaşılabilir hedeflere dönüştürür."
+      overview: "Macera ve yeni ufuklar seni çağırıyor! İster seyahat, ister eğitim, ister felsefi sohbetler – bu haftanın teması büyümek.",
+      opportunities: "Eğitim projeleri ve yurt dışı bağlantıları gelişiyor. İyimserliğin şaşırtıcı kapılar açıyor.",
+      challenges: "Abartma eğilimin bu hafta ters tepebilir. Gerçekçi kal.",
+      advice: "Vizyonunu planlamayla birleştir – hayallerin böylece ulaşılabilir hedeflere dönüşür."
     }
   },
   capricorn: {
@@ -919,33 +919,33 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
     },
     en: {
       overview: "Career and public recognition are in focus. The stars support your ambitions and reward hard work.",
-      opportunities: "Authority figures perceive you positively. Long-term career steps can now be initiated.",
-      challenges: "Work-life balance could suffer. Don't forget: Relationships also need attention.",
+      opportunities: "People in authority see you in a positive light. Now is a good time to take long-term career steps.",
+      challenges: "Work-life balance could suffer. Don't forget: relationships need attention too.",
       advice: "Set clear priorities and delegate where possible. You don't have to carry everything alone."
     },
     es: {
-      overview: "La carrera y el reconocimiento público están en foco. Las estrellas apoyan tus ambiciones y recompensan el trabajo duro.",
-      opportunities: "Las figuras de autoridad te perciben positivamente. Los pasos de carrera a largo plazo pueden iniciarse ahora.",
-      challenges: "El equilibrio trabajo-vida podría sufrir. No olvides: Las relaciones también necesitan atención.",
-      advice: "Establece prioridades claras y delega cuando sea posible. No tienes que cargar todo solo."
+      overview: "La carrera y el reconocimiento público pasan a primer plano. Las estrellas apoyan tus ambiciones y premian el trabajo constante.",
+      opportunities: "Las personas con autoridad te ven con buenos ojos. Es un buen momento para dar pasos profesionales a largo plazo.",
+      challenges: "El equilibrio entre trabajo y vida personal podría resentirse. No lo olvides: las relaciones también necesitan atención.",
+      advice: "Fija prioridades claras y delega cuando puedas. No tienes por qué cargar con todo tú."
     },
     fr: {
-      overview: "La carrière et la reconnaissance publique sont au centre. Les étoiles soutiennent tes ambitions et récompensent le travail acharné.",
-      opportunities: "Les figures d'autorité te perçoivent positivement. Des étapes de carrière à long terme peuvent maintenant être initiées.",
-      challenges: "L'équilibre travail-vie pourrait souffrir. N'oublie pas : Les relations ont aussi besoin d'attention.",
-      advice: "Fixe des priorités claires et délègue quand c'est possible. Tu n'as pas à tout porter seul."
+      overview: "Ta carrière et ta reconnaissance sociale sont au premier plan. Les étoiles soutiennent tes ambitions et récompensent tes efforts.",
+      opportunities: "Les personnes en position d'autorité te voient d'un bon œil. C'est le moment d'engager des étapes de carrière sur le long terme.",
+      challenges: "L'équilibre entre vie pro et vie perso pourrait en pâtir. N'oublie pas : tes relations ont aussi besoin d'attention.",
+      advice: "Fixe des priorités claires et délègue quand c'est possible. Tu n'as pas à tout porter sur tes épaules."
     },
     it: {
-      overview: "Carriera e riconoscimento pubblico sono al centro. Le stelle supportano le tue ambizioni e premiano il duro lavoro.",
-      opportunities: "Le figure di autorità ti percepiscono positivamente. Passi di carriera a lungo termine possono ora essere avviati.",
-      challenges: "L'equilibrio lavoro-vita potrebbe soffrire. Non dimenticare: Anche le relazioni hanno bisogno di attenzione.",
+      overview: "Carriera e riconoscimento pubblico sono in primo piano. Le stelle sostengono le tue ambizioni e premiano il duro lavoro.",
+      opportunities: "Chi ha autorità ti guarda con favore. È il momento di avviare passi importanti per la tua carriera a lungo termine.",
+      challenges: "L'equilibrio tra lavoro e vita privata potrebbe risentirne. Non dimenticare che anche le relazioni hanno bisogno di attenzione.",
       advice: "Stabilisci priorità chiare e delega dove possibile. Non devi portare tutto da solo."
     },
     tr: {
-      overview: "Kariyer ve kamusal tanınma odakta. Yıldızlar hırslarını destekliyor ve sıkı çalışmayı ödüllendiriyor.",
-      opportunities: "Otorite figürleri seni olumlu algılıyor. Uzun vadeli kariyer adımları artık başlatılabilir.",
-      challenges: "İş-yaşam dengesi zarar görebilir. Unutma: İlişkiler de ilgi gerektiriyor.",
-      advice: "Net öncelikler koy ve mümkün olduğunda delege et. Her şeyi tek başına taşımak zorunda değilsin."
+      overview: "Kariyerin ve görünürlüğün odakta. Yıldızlar hedeflerini destekliyor; emeğinin karşılığını görebilirsin.",
+      opportunities: "Yöneticilerin ve otorite figürleri seni olumlu görüyor. Uzun vadeli kariyer adımları atmak için uygun bir dönem.",
+      challenges: "İş-özel hayat dengen zarar görebilir. Unutma: İlişkiler de ilgi ister.",
+      advice: "Net öncelikler belirle ve mümkün olduğunda iş paylaş. Her şeyi tek başına taşımak zorunda değilsin."
     }
   },
   aquarius: {
@@ -956,34 +956,34 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
       advice: "Bringe Kopf und Herz in Einklang – die besten Innovationen entstehen mit Empathie."
     },
     en: {
-      overview: "Innovation and social engagement shape this week. Your visions for a better future find like-minded souls.",
-      opportunities: "Group activities and networking bring unexpected chances. Your originality is appreciated.",
+      overview: "Innovation and community involvement shape this week. Your vision of a better future finds kindred spirits.",
+      opportunities: "Group activities and networking bring unexpected opportunities. Your originality is appreciated.",
       challenges: "Too much emotional distance could prevent closeness. Open up on a personal level too.",
       advice: "Bring head and heart into harmony – the best innovations are created with empathy."
     },
     es: {
-      overview: "La innovación y el compromiso social marcan esta semana. Tus visiones para un futuro mejor encuentran almas afines.",
-      opportunities: "Las actividades grupales y el networking traen oportunidades inesperadas. Tu originalidad es apreciada.",
-      challenges: "Demasiada distancia emocional podría impedir la cercanía. Ábrete también a nivel personal.",
-      advice: "Pon cabeza y corazón en armonía – las mejores innovaciones se crean con empatía."
+      overview: "La innovación y el compromiso social marcan esta semana. Tus ideas para un futuro mejor encuentran almas afines.",
+      opportunities: "Las actividades en grupo y los nuevos contactos traen oportunidades inesperadas. Se valora tu originalidad.",
+      challenges: "Un exceso de distancia emocional podría impedir la cercanía. Ábrete también en lo personal.",
+      advice: "Pon en armonía la cabeza y el corazón: las mejores innovaciones nacen de la empatía."
     },
     fr: {
-      overview: "L'innovation et l'engagement social marquent cette semaine. Tes visions pour un avenir meilleur trouvent des âmes sœurs.",
-      opportunities: "Les activités de groupe et le networking apportent des chances inattendues. Ton originalité est appréciée.",
-      challenges: "Trop de distance émotionnelle pourrait empêcher la proximité. Ouvre-toi aussi au niveau personnel.",
-      advice: "Mets tête et cœur en harmonie – les meilleures innovations naissent avec empathie."
+      overview: "L'innovation et l'engagement social marquent cette semaine. Ta vision d'un avenir meilleur trouve un écho auprès d'esprits qui te ressemblent.",
+      opportunities: "Les activités de groupe et le réseautage t'apportent des occasions inattendues. Ton originalité est appréciée.",
+      challenges: "Trop de distance émotionnelle pourrait freiner la complicité. Ouvre-toi aussi sur le plan personnel.",
+      advice: "Accorde ta tête et ton cœur – les meilleures innovations naissent de l'empathie."
     },
     it: {
       overview: "Innovazione e impegno sociale segnano questa settimana. Le tue visioni per un futuro migliore trovano anime affini.",
       opportunities: "Le attività di gruppo e il networking portano opportunità inaspettate. La tua originalità è apprezzata.",
-      challenges: "Troppa distanza emotiva potrebbe impedire la vicinanza. Apriti anche a livello personale.",
-      advice: "Porta testa e cuore in armonia – le migliori innovazioni nascono con empatia."
+      challenges: "Troppo distacco emotivo potrebbe ostacolare l'intimità. Apriti anche sul piano personale.",
+      advice: "Metti d'accordo testa e cuore: le innovazioni migliori nascono dall'empatia."
     },
     tr: {
-      overview: "Yenilik ve sosyal katılım bu haftayı şekillendiriyor. Daha iyi bir gelecek için vizyonların benzer düşünen ruhlar buluyor.",
-      opportunities: "Grup aktiviteleri ve ağ kurma beklenmedik şanslar getiriyor. Özgünlüğün takdir ediliyor.",
-      challenges: "Çok fazla duygusal mesafe yakınlığı engelleyebilir. Kişisel düzeyde de açıl.",
-      advice: "Kafa ve kalbi uyuma getir – en iyi yenilikler empatiyle yaratılır."
+      overview: "Bu haftaya yenilik ve toplumsal katılım yön veriyor. Daha iyi bir gelecek için kurduğun hayaller, seninle aynı şeyleri düşünen insanlarla buluşuyor.",
+      opportunities: "Grup etkinlikleri ve yeni tanışıklıklar beklenmedik fırsatlar getirebilir. Özgünlüğün takdir görüyor.",
+      challenges: "Fazla duygusal mesafe yakınlaşmayı zorlaştırabilir. Kişisel düzeyde de açıl.",
+      advice: "Aklınla kalbini uyumlu hale getir – en iyi yenilikler empatiyle doğar."
     }
   },
   pisces: {
@@ -997,31 +997,31 @@ export const weeklyHoroscopeTexts: Record<ZodiacSign, LanguageContent<WeeklyHoro
       overview: "Spirituality and creativity reach special heights this week. Dreams could contain important messages.",
       opportunities: "Artistic projects flow effortlessly. Your intuition is a reliable compass for important decisions.",
       challenges: "The line between reality and fantasy could blur. Stay in touch with everyday life.",
-      advice: "Meditate regularly to process and integrate your received impressions."
+      advice: "Meditate regularly to process and integrate everything you're taking in."
     },
     es: {
-      overview: "La espiritualidad y la creatividad alcanzan alturas especiales esta semana. Los sueños podrían contener mensajes importantes.",
-      opportunities: "Los proyectos artísticos fluyen sin esfuerzo. Tu intuición es una brújula confiable para decisiones importantes.",
-      challenges: "La línea entre realidad y fantasía podría difuminarse. Mantente en contacto con la vida cotidiana.",
-      advice: "Medita regularmente para procesar e integrar las impresiones recibidas."
+      overview: "Esta semana la espiritualidad y la creatividad alcanzan cotas especiales. Tus sueños podrían traerte mensajes importantes.",
+      opportunities: "Los proyectos artísticos fluyen sin esfuerzo. Tu intuición es una brújula fiable para las decisiones importantes.",
+      challenges: "La frontera entre realidad y fantasía podría difuminarse. No pierdas el contacto con lo cotidiano.",
+      advice: "Medita con regularidad para procesar e integrar todo lo que vives."
     },
     fr: {
-      overview: "La spiritualité et la créativité atteignent des sommets particuliers cette semaine. Les rêves pourraient contenir des messages importants.",
-      opportunities: "Les projets artistiques coulent sans effort. Ton intuition est une boussole fiable pour les décisions importantes.",
-      challenges: "La frontière entre réalité et fantaisie pourrait s'estomper. Reste en contact avec la vie quotidienne.",
-      advice: "Médite régulièrement pour traiter et intégrer les impressions reçues."
+      overview: "Ta spiritualité et ta créativité atteignent des sommets cette semaine. Tes rêves pourraient contenir des messages importants.",
+      opportunities: "Tes projets artistiques avancent avec une belle fluidité. Ton intuition est une boussole fiable pour les décisions importantes.",
+      challenges: "La frontière entre réalité et imaginaire pourrait s'estomper. Garde un pied dans le quotidien.",
+      advice: "Médite régulièrement pour digérer et intégrer tout ce que tu ressens."
     },
     it: {
-      overview: "Spiritualità e creatività raggiungono altezze speciali questa settimana. I sogni potrebbero contenere messaggi importanti.",
-      opportunities: "I progetti artistici scorrono senza sforzo. La tua intuizione è una bussola affidabile per decisioni importanti.",
+      overview: "Questa settimana spiritualità e creatività toccano vette speciali. I sogni potrebbero contenere messaggi importanti.",
+      opportunities: "I progetti artistici procedono senza sforzo. La tua intuizione è una bussola affidabile nelle decisioni importanti.",
       challenges: "Il confine tra realtà e fantasia potrebbe sfumare. Resta in contatto con la vita quotidiana.",
       advice: "Medita regolarmente per elaborare e integrare le impressioni ricevute."
     },
     tr: {
-      overview: "Maneviyat ve yaratıcılık bu hafta özel yüksekliklere ulaşıyor. Rüyalar önemli mesajlar içerebilir.",
-      opportunities: "Sanatsal projeler zahmetsizce akıyor. Sezgilen önemli kararlar için güvenilir bir pusula.",
-      challenges: "Gerçeklik ve fantezi arasındaki çizgi bulanıklaşabilir. Günlük yaşamla temasta kal.",
-      advice: "Aldığın izlenimleri işlemek ve entegre etmek için düzenli olarak meditasyon yap."
+      overview: "Maneviyat ve yaratıcılık bu hafta doruğa çıkıyor. Rüyaların üzerine düşünmeye değer mesajlar taşıyabilir.",
+      opportunities: "Sanatsal projeler zahmetsizce akıyor. Sezgilerin önemli kararlarda güvenilir bir pusula.",
+      challenges: "Gerçekle hayal arasındaki çizgi bulanıklaşabilir. Gündelik hayatla bağını koru.",
+      advice: "Aldığın izlenimleri sindirmek ve hayatına katmak için düzenli olarak meditasyon yap."
     }
   }
 };

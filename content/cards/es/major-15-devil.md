@@ -1,5 +1,5 @@
 ---
-title: El Diablo Tarot: sentimientos, salud y amor invertido
+title: El Diablo Tarot: invertido en el amor, sentimientos y salud
 metaDescription: El Diablo responde no en el tarot de sí o no. Qué dice como sentimientos y como persona, y qué indica invertido en el amor cuando una dependencia afloja.
 ---
 ## Simbolismo del Diablo
@@ -22,7 +22,7 @@ Invertido, El Diablo sugiere que la persona quiere tomar distancia de ese enganc
 
 ## El Diablo: ¿sí o no?
 
-**No** – El Diablo responde no porque lo que deseas, tal como lo planteas ahora, puede estar ligado a un impulso, una tentación o una situación que te resta libertad. Es una carta muy clara ante preguntas como «¿Le escribo otra vez aunque siempre acabo mal?» o «¿Acepto ese dinero rápido aunque las condiciones no me convencen?». Invertida, la respuesta sigue siendo no, pero con una diferencia: indica que ya estás viendo la trampa y que tienes margen para elegir otra cosa. Para una respuesta rápida a tu propia pregunta, usa el [tarot sí o no de una carta](/es/tarot-si-o-no/).
+**No**. El Diablo responde no porque lo que deseas, tal como lo planteas ahora, puede estar ligado a un impulso, una tentación o una situación que te resta libertad. Es una carta muy clara ante preguntas como «¿Le escribo otra vez aunque siempre acabo mal?» o «¿Acepto ese dinero rápido aunque las condiciones no me convencen?». Invertido, la respuesta sigue siendo no, pero con una diferencia: indica que ya estás viendo la trampa y que tienes margen para elegir otra cosa. Para una respuesta rápida a tu propia pregunta, usa el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 
 ## El Diablo como carta del día
 

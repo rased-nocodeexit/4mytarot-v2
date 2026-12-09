@@ -129,7 +129,7 @@ describe('monthly message', () => {
     expect(r.data.focus_card_id).not.toBe(r.data.challenge_card_id)
     const fb = await monthlyMessage.generate(input({ periodKey: '2026-11', locale: 'tr' }), reply(''))
     expect(fb.model).toBeNull()
-    expect(String(fb.data.message)).toContain('enerjisi bu ayın odağı')
+    expect(String(fb.data.message)).toContain('enerjisi bu ay odak noktan')
     await expect(monthlyMessage.generate(input(), failing('AI_PAYMENT_REQUIRED'))).rejects.toBeInstanceOf(AiError)
   })
 })

@@ -35,7 +35,7 @@ Al derecho, esta carta te invita a separar hechos de deseos. Muchas decisiones s
 
 ### Ver a través de las ilusiones
 
-Si un proyecto no es viable o un acuerdo ya no te conviene, ella es la voz interna que dice: "Esto es lo que hay; actúa en consecuencia". No es cinismo, es respeto por la realidad.
+Si un proyecto no es viable o un acuerdo ya no te conviene, ella es la voz interna que dice: «Esto es lo que hay; actúa en consecuencia». No es cinismo, es respeto por la realidad.
 
 ### Independencia de criterio
 
@@ -43,7 +43,7 @@ La decisión final es tuya. Puedes escuchar consejos, pero esta carta te recuerd
 
 ### Honestidad con compasión
 
-La Reina sabe que, a largo plazo, la verdad dicha con cuidado es la forma más alta de respeto. Decidir con ella no significa ser dura, sino ser clara.
+La Reina sabe que, a largo plazo, la verdad dicha con cuidado es la mayor forma de respeto. Decidir con ella no significa ser dura, sino ser clara.
 
 ## Situaciones de decisión típicas
 

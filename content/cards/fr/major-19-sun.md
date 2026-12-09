@@ -6,13 +6,13 @@ metaDescription: Le Soleil répond oui au tarot oui ou non. Ce qu'il dit des sen
 
 Dans le tarot classique Rider-Waite-Smith, illustré par Pamela Colman Smith en 1909, le Soleil est l'arcane XIX. Un grand soleil au visage humain occupe le haut de la carte, entouré de rayons tantôt droits, tantôt ondulés. En dessous, un enfant nu, coiffé d'une couronne de fleurs et d'une plume rouge, chevauche un cheval blanc, les bras ouverts. Il tient une grande bannière rouge qui flotte derrière lui. À l'arrière-plan, un mur de pierre grise laisse dépasser une rangée de tournesols.
 
-Le contraste avec la carte précédente est frappant : chez la Lune, tout se devinait ; ici, tout se voit. L'enfant nu évoque une confiance sans armure, sans rien à cacher ni à prouver. Le cheval blanc représente une force puissante qui se laisse guider avec légèreté, sans lutte. Le mur rappelle ce qui a été construit et protégé, mais l'enfant est déjà devant lui, en plein air. Quant à la bannière rouge, elle dit la joie d'agir et de se montrer. Le Soleil parle d'une clarté simple, presque enfantine au bon sens du terme.
+Le contraste avec la carte précédente est frappant : avec la Lune, tout se devinait ; ici, tout se voit. L'enfant nu évoque une confiance sans armure, sans rien à cacher ni à prouver. Le cheval blanc représente une force puissante qui se laisse guider avec légèreté, sans lutte. Le mur rappelle ce qui a été construit et protégé, mais l'enfant est déjà devant lui, en plein air. Quant à la bannière rouge, elle dit la joie d'agir et de se montrer. Le Soleil parle d'une clarté simple, presque enfantine au bon sens du terme.
 
 ## Le Soleil inversé en amour
 
 Inversé, le Soleil en amour ne parle pas d'une lumière éteinte, mais d'une lumière voilée. En couple, cela ressemble parfois à une relation qui va bien sur le papier, mais où la spontanéité s'est perdue : vous parlez d'organisation, de courses et de dates de vacances, beaucoup moins de ce qui vous fait rire. La carte peut aussi montrer l'excès inverse, un optimisme qui refuse de regarder un vrai problème, comme une dispute récurrente qu'on « règle » par un dîner au restaurant. Et comparer votre histoire aux photos parfaites des autres couples n'arrange rien.
 
-Pour les célibataires, le Soleil inversé reflète souvent une fatigue de séduire : à chaque rendez-vous, tu montres ta meilleure version, et cela finit par t'épuiser. Il peut aussi pointer une attente trop haute, celle d'une rencontre parfaite dès le premier soir. Revenir au simple aide : une activité que tu aimes vraiment, où l'on te découvre comme tu es. Le versant lumineux de la carte est détaillé dans [le Soleil en amour](/fr/guide/cartes/le-soleil-tarot-amour/).
+Pour les célibataires, le Soleil inversé reflète souvent une fatigue de séduire : à chaque rendez-vous, tu montres ta meilleure version, et cela finit par t'épuiser. Il peut aussi pointer une attente trop haute, celle d'une rencontre parfaite dès le premier soir. Revenir à la simplicité aide : une activité que tu aimes vraiment, où l'on te découvre comme tu es. Le versant lumineux de la carte est détaillé dans [le Soleil en amour](/fr/guide/cartes/le-soleil-tarot-amour/).
 
 ## Le Soleil en sentiments
 
@@ -30,7 +30,7 @@ Le Soleil comme carte du jour t'encourage à te laisser voir. Partage une bonne 
 
 ## Le Soleil en tant que personne
 
-En tant que personne, le Soleil décrit quelqu'un de chaleureux, direct et contagieux dans sa bonne humeur. Cette personne entre dans une pièce et l'atmosphère se détend ; elle encourage, félicite, entraîne les autres par son enthousiasme plus que par son autorité. Elle garde une curiosité vive et un vrai sens du jeu, ce qui la rend créative et facile à suivre. Son côté ombre apparaît quand la lumière devient un rôle : besoin d'être au centre, difficulté à rester auprès de la tristesse des autres, tendance à répondre « ça va aller » trop vite. Si cette carte te représente, demande-toi si tu laisses aussi de la place à l'éclat de ton entourage.
+En tant que personne, le Soleil décrit quelqu'un de chaleureux, direct et contagieux dans sa bonne humeur. Cette personne entre dans une pièce et l'atmosphère se détend ; elle encourage, félicite, entraîne les autres par son enthousiasme plus que par son autorité. Elle garde une curiosité vive et un vrai sens du jeu, ce qui la rend créative et facile à suivre. Sa part d'ombre apparaît quand la lumière devient un rôle : besoin d'être au centre, difficulté à rester auprès de la tristesse des autres, tendance à répondre « ça va aller » trop vite. Si cette carte te représente, demande-toi si tu laisses aussi de la place à l'éclat de ton entourage.
 
 ## Le Soleil : santé et bien-être
 

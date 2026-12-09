@@ -22,7 +22,7 @@ Invertida, la carta puede indicar sentimientos condicionados por algo no resuelt
 
 ## La Justicia: ¿sí o no?
 
-**Quizás** – La Justicia no inclina la balanza por adelantado; la respuesta depende de los hechos y de cómo actúes. Si tu pregunta se apoya en algo justo y bien preparado, el resultado tiende a reflejarlo; si falta información o algo no está claro, la carta lo saca a la luz. Encaja bien con preguntas sobre contratos, acuerdos o decisiones éticas: «¿Firmo este acuerdo?», «¿Pido una revisión de mi sueldo?». Invertida, el quizás se vuelve más prudente: revisa primero qué parte no es del todo honesta o equilibrada. Haz tu pregunta en la [consulta de sí o no con una carta del tarot](/es/tarot-si-o-no/).
+**Quizás**. La Justicia no inclina la balanza por adelantado; la respuesta depende de los hechos y de cómo actúes. Si tu pregunta se apoya en algo justo y bien preparado, el resultado tiende a reflejarlo; si falta información o algo no está claro, la carta lo saca a la luz. Encaja bien con preguntas sobre contratos, acuerdos o decisiones éticas: «¿Firmo este acuerdo?», «¿Pido una revisión de mi sueldo?». Invertida, el quizás se vuelve más prudente: revisa primero qué parte no es del todo honesta o equilibrada. Haz tu pregunta en la [consulta de sí o no con una carta del tarot](/es/tarot-si-o-no/).
 
 ## La Justicia como carta del día
 
@@ -30,7 +30,7 @@ Como carta del día, La Justicia te invita a la precisión. Hoy puede tocarte re
 
 ## La Justicia como persona
 
-Como persona, La Justicia describe a alguien con un fuerte sentido de la equidad. Es quien reparte la cuenta al céntimo sin que nadie se sienta incómodo, quien escucha a las dos partes antes de opinar o quien defiende a un compañero cuando lo tratan mal. Es coherente, fiable y difícil de engañar, y suele dar buenos consejos porque no se deja llevar por simpatías. Su lado sombra es la rigidez: juicios demasiado severos, cierta distancia emocional y dificultad para perdonar un error, propio o ajeno. Si la carta habla de ti, pregúntate si aplicas contigo la misma justicia que ofreces a los demás.
+Como persona, La Justicia describe a alguien con un fuerte sentido de la equidad. Es quien divide la cuenta con total exactitud sin que nadie se sienta incómodo, quien escucha a las dos partes antes de opinar o quien defiende a un compañero cuando lo tratan mal. Es coherente, fiable y difícil de engañar, y suele dar buenos consejos porque no se deja llevar por simpatías. Su lado sombra es la rigidez: juicios demasiado severos, cierta distancia emocional y dificultad para perdonar un error, propio o ajeno. Si la carta habla de ti, pregúntate si aplicas contigo la misma justicia que ofreces a los demás.
 
 ## La Justicia en la salud y el bienestar
 

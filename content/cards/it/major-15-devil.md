@@ -1,5 +1,5 @@
 ---
-title: Il Diavolo tarocchi: rovesciato in amore, persona e sì o no
+title: Il Diavolo nei tarocchi: rovesciato in amore e sì o no
 metaDescription: Il Diavolo tende al no nelle domande sì o no. Cosa indica come sentimenti e come persona, e perché rovesciato in amore parla di catene che si allentano.
 ---
 ## Simbolismo del Diavolo

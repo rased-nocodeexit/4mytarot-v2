@@ -39,7 +39,7 @@ La Capra esprime il meglio di sé in ambiti creativi e di cura: arte, musica, de
 
 Con il denaro è generosa, a volte troppo: fa regali, presta soldi, compra cose belle per la casa. Non ama occuparsi di conti e scadenze. Un sistema semplice, come un conto separato per le spese fisse o un promemoria mensile, le permette di restare generosa senza preoccupazioni.
 
-### Gli anni della Capra ed elementi
+### Gli anni della Capra e i loro elementi
 
 L'elemento fisso della Capra è la **Terra**, la sua polarità è **yin**. A ogni ritorno del segno cambia l'elemento dell'anno:
 
@@ -61,8 +61,8 @@ L'anno del Cavallo di Fuoco è cominciato il 17 febbraio 2026 e terminerà il 5 
 
 ### La Capra nell'anno della Capra di Fuoco 2027
 
-Dal 6 febbraio 2027 al 25 gennaio 2028 la Capra vive il proprio anno, quello della Capra di Fuoco, indicato nel calendario tradizionale come Ding Wei: il fuoco yin unito al ramo della Capra. Nella tradizione cinese l'anno del proprio segno, il ben ming nian, non è automaticamente fortunato: è considerato un periodo in cui muoversi con cautela, ascoltarsi di più e non forzare i cambiamenti. Un'usanza molto diffusa è indossare qualcosa di rosso, per esempio un braccialetto, una sciarpa o un capo di biancheria, come segno di protezione e di buon augurio. Chi è nato nel 1967 vive inoltre il ritorno della stessa combinazione di animale ed elemento.
+Dal 6 febbraio 2027 al 25 gennaio 2028 la Capra vive il proprio anno, quello della Capra di Fuoco, indicato nel calendario tradizionale come Ding Wei: il fuoco yin unito al ramo della Capra. Nella tradizione cinese l'anno del proprio segno, il *benmingnian*, non è automaticamente fortunato: è considerato un periodo in cui muoversi con cautela, ascoltarsi di più e non forzare i cambiamenti. Un'usanza molto diffusa è indossare qualcosa di rosso, per esempio un braccialetto, una sciarpa o un capo di biancheria, come segno di protezione e di buon augurio. Chi è nato nel 1967 vive inoltre il ritorno della stessa combinazione di animale ed elemento.
 
-In amore il tuo anno può portare in primo piano il bisogno di stabilità e di protezione; la domanda utile è se chiedi ciò che desideri o aspetti che l'altro lo indovini. Nel lavoro l'atmosfera creativa dell'anno è vicina alla tua natura, ma l'indecisione resta il punto delicato: prova a distinguere le scelte che puoi davvero rimandare da quelle che rimandi solo per paura di sbagliare. Per la cura di te, il ben ming nian è un buon motivo per proteggere il ritmo, il sonno e gli spazi tranquilli, e per dire qualche no in più senza sensi di colpa.
+In amore il tuo anno può portare in primo piano il bisogno di stabilità e di protezione; la domanda utile è se chiedi ciò che desideri o aspetti che l'altro lo indovini. Nel lavoro l'atmosfera creativa dell'anno è vicina alla tua natura, ma l'indecisione resta il punto delicato: prova a distinguere le scelte che puoi davvero rimandare da quelle che rimandi solo per paura di sbagliare. Per la cura di te, il benmingnian è un buon motivo per proteggere il ritmo, il sonno e gli spazi tranquilli, e per dire qualche no in più senza sensi di colpa.
 
 Un suggerimento pratico: all'inizio dell'anno scrivi tre cose che vuoi custodire e una che vuoi lasciare andare, e rileggile ogni volta che arriva una richiesta importante. Un nastro rosso tra le pagine può fare da segnalibro e da piccolo rituale personale. È un modo di vivere la tradizione con consapevolezza, non una previsione.

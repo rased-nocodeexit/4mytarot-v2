@@ -18,7 +18,7 @@ In a relationship, the reversed Six can show a couple living on old memories, re
 
 When you ask what someone feels for you and draw the Six of Cups, the answer usually involves tenderness and familiarity. The person may feel safe with you and at home in your company, as if they had known you far longer than they actually have. Shared memories, inside jokes or a common background can play a big part. The feelings are often affectionate and protective, sometimes sweeter than they are passionate. If this is someone from your past, the card can suggest they think of you fondly.
 
-Reversed, those feelings may be tangled up with nostalgia that is more about an earlier time than about you now, or with old hurts that still colour how they see you. Read this as a tendency to reflect on, not a fact about another person's heart; asking them is the only way to know for sure.
+Reversed, those feelings may be tangled up with nostalgia that is more about an earlier time than about you now, or with old hurts that still color how they see you. Read this as a tendency to reflect on, not a fact about another person's heart; asking them is the only way to know for sure.
 
 ## Six of Cups: yes or no?
 
@@ -26,17 +26,17 @@ Reversed, those feelings may be tangled up with nostalgia that is more about an 
 
 ## Six of Cups as your card of the day
 
-The Six of Cups as your card of the day invites a little softness. A smell, a song on the radio or a photo that pops up on your phone may bring back a memory; let it be pleasant rather than wistful. The day also favours small acts of kindness of the sort you did as a child without thinking: sharing a snack, holding a door, helping before anyone asks. One practical idea: send an old photo to the person in it, with a line about why you remember that day. See what tomorrow brings with the [daily card](/en/daily-card/).
+The Six of Cups as your card of the day invites a little softness. A smell, a song on the radio or a photo that pops up on your phone may bring back a memory; let it be pleasant rather than wistful. The day also favors small acts of kindness of the sort you did as a child without thinking: sharing a snack, holding a door, helping before anyone asks. One practical idea: send an old photo to the person in it, with a line about why you remember that day. See what tomorrow brings with the [daily card](/en/daily-card/).
 
 ## Six of Cups as a person
 
 As a person, the Six of Cups describes someone warm, gentle and loyal to their own history. They keep in touch with childhood friends, remember the little details of shared stories and may still have letters from decades ago. They often know how to create a sense of safety, so people who feel lost or new in a place gravitate towards them. Their kindness tends to be simple and practical rather than grand.
 
-The shadow side is a preference for what was over what is. They may resist change, idealise the old days, or let the role they had in their family decide how they act as adults. Sometimes they find it easier to look after others than to admit their own needs. When this card describes you, it asks you to bring the best of your past along and to leave the rest where it belongs.
+The shadow side is a preference for what was over what is. They may resist change, idealize the old days, or let the role they had in their family decide how they act as adults. Sometimes they find it easier to look after others than to admit their own needs. When this card describes you, it asks you to bring the best of your past along and to leave the rest where it belongs.
 
 ## Six of Cups for health and wellbeing
 
-For wellbeing, the Six of Cups suggests drawing strength from simple, comforting things. Play, laughter, a favourite dish from childhood, a walk through familiar streets: these can lift your mood more than you might expect. The card can also highlight how early habits shape your current ones, such as what you eat when stressed or whether you let yourself rest at all. Notice which old routines still support you and which could be gently updated. This is a card for reflection rather than medical advice, so if you have a health concern, please talk to a doctor.
+For wellbeing, the Six of Cups suggests drawing strength from simple, comforting things. Play, laughter, a favorite dish from childhood, a walk through familiar streets: these can lift your mood more than you might expect. The card can also highlight how early habits shape your current ones, such as what you eat when stressed or whether you let yourself rest at all. Notice which old routines still support you and which could be gently updated. This is a card for reflection rather than medical advice, so if you have a health concern, please talk to a doctor.
 
 ## Six of Cups affirmation
 

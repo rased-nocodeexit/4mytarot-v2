@@ -5,7 +5,7 @@ reflectionQuestions: ["Quelle intuition ou quel élan intérieur ai-je ignoré c
 notMeanings: ["L'As de Bâtons ne promet pas une illumination instantanée et définitive.", "Il ne signifie pas que tu dois tout quitter pour suivre une voie spirituelle.", "Ce n'est pas une carte d'agitation : le feu dont il parle demande aussi d'être entretenu avec patience."]
 lifeSituations: ["Tu ressens soudain l'envie de commencer la méditation ou le yoga après des années d'indifférence.", "Une lecture, une rencontre ou un voyage réveille en toi une question de sens.", "Tu remarques des synchronicités répétées qui te poussent à explorer une nouvelle pratique.", "Tu reprends une quête spirituelle laissée de côté et tu sens l'élan revenir."]
 ---
-L'As de Bâtons au tarot, en spiritualité, est la carte de l'étincelle : le moment précis où quelque chose s'allume en toi et où ta vie intérieure prend une nouvelle direction. Si tu l'as tiré en te questionnant sur ton chemin spirituel, il annonce un nouveau départ, une inspiration vive et un potentiel de croissance encore brut. Ce n'est pas l'aboutissement d'un parcours, c'est son tout premier souffle.
+L'As de Bâtons au tarot, en spiritualité, est la carte de l'étincelle : le moment précis où quelque chose s'allume en toi et où ta vie intérieure prend une nouvelle direction. Si tu l'as tiré en t'interrogeant sur ton chemin spirituel, il annonce un nouveau départ, une inspiration vive et un potentiel de croissance encore brut. Ce n'est pas l'aboutissement d'un parcours, c'est son tout premier souffle.
 
 ## La leçon spirituelle de l'As de Bâtons
 
@@ -30,7 +30,7 @@ Les Bâtons correspondent à l'élément feu : la volonté, la passion, l'énerg
 
 ## Une pratique concrète : la méditation de la flamme
 
-Pour accueillir l'énergie de l'As de Bâtons, une pratique simple est la contemplation d'une bougie. Elle reprend directement le symbole du feu et t'aide à transformer une inspiration diffuse en présence attentive.
+Pour accueillir l'élan de l'As de Bâtons, une pratique simple consiste à contempler une bougie. Elle reprend directement le symbole du feu et t'aide à transformer une inspiration diffuse en présence attentive.
 
 1. Installe-toi dans un endroit calme, le soir, et allume une bougie à hauteur des yeux.
 2. Respire lentement pendant une minute en observant la flamme sans chercher à penser.
@@ -51,7 +51,7 @@ Le feu a tendance à s'emballer. Garde un regard lucide : une synchronicité est
 
 L'As de Bâtons à l'envers en spiritualité décrit une flamme qui vacille. Tu sens que quelque chose devrait s'éveiller, mais l'énergie reste bloquée. Les pratiques que tu commences s'arrêtent au bout de quelques jours, la motivation retombe, et tu as l'impression que l'inspiration t'a abandonné.
 
-Sur la carte inversée, la main semble lâcher le bâton vers le bas : le feu couve sous les cendres de l'inaction. Les causes sont souvent concrètes : fatigue, surcharge, doute envers toi-même ou peur de paraître ridicule aux yeux de ton entourage. Parfois aussi, tu attends une révélation spectaculaire et tu passes à côté des petites étincelles du quotidien.
+Sur la carte inversée, la main semble lâcher le bâton vers le bas : le feu couve sous les cendres de l'inaction. Les causes sont souvent concrètes : fatigue, surcharge, doute de toi ou peur de paraître ridicule aux yeux de ton entourage. Parfois aussi, tu attends une révélation spectaculaire et tu passes à côté des petites étincelles du quotidien.
 
 Le message n'est pas un reproche. L'inspiration revient toujours, parfois après un temps de repos. Demande-toi ce qui empêche l'étincelle de jaillir et commence par ce qui est le plus simple : dormir davantage, réduire les écrans le soir, ou reprendre une seule pratique de cinq minutes.
 
@@ -59,7 +59,7 @@ Le message n'est pas un reproche. L'inspiration revient toujours, parfois après
 
 Accueille l'élan sans attendre d'être prêt. L'As de Bâtons ne demande pas de perfection, il demande un premier geste. Inscris-toi à ce cours, ouvre ce livre, assieds-toi pour méditer ce soir.
 
-Protège ta flamme. Au début, un feu est fragile. Il n'est pas nécessaire de partager tout de suite ce que tu vis avec des personnes sceptiques. Laisse cette énergie s'enraciner avant de l'exposer au vent.
+Protège ta flamme. Au début, un feu est fragile. Il n'est pas nécessaire de partager tout de suite ce que tu vis avec des personnes sceptiques. Laisse ce feu s'enraciner avant de l'exposer au vent.
 
 Nourris-la avec régularité. Méditation, contemplation et gratitude sont les bûches qui entretiennent le feu sacré. Une pratique courte mais quotidienne vaut mieux qu'un grand élan suivi de semaines d'oubli.
 

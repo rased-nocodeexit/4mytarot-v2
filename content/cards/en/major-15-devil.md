@@ -12,7 +12,7 @@ Those loose chains are the heart of the card. Nothing in the picture prevents th
 
 The reversed Devil in a love reading often shows a grip that is starting to loosen. In a relationship, that might be the moment one partner stops checking the other's phone, or the point where both of you admit that jealousy has been running the show. It can also mark the end of an on-off cycle, when you finally see the pattern instead of the person. This is hopeful, but loosening is not the same as being free; old reflexes tend to return under stress.
 
-For singles, the reversed card can describe breaking an attachment to someone who kept you waiting, or recognising that you keep choosing the same type of unavailable partner. Sometimes it also points to the opposite: denying an attraction because it scares you. The card invites honesty about what keeps pulling you back. How the upright card shows up in partnerships is covered in [The Devil in love and relationships](/en/guide/cards/the-devil-tarot-love/).
+For singles, the reversed card can describe breaking an attachment to someone who kept you waiting, or recognizing that you keep choosing the same type of unavailable partner. Sometimes it also points to the opposite: denying an attraction because it scares you. The card invites honesty about what keeps pulling you back. How the upright card shows up in partnerships is covered in [The Devil in love and relationships](/en/guide/cards/the-devil-tarot-love/).
 
 ## The Devil as feelings
 
@@ -34,7 +34,7 @@ As a person, The Devil describes someone with magnetic presence. They are often 
 
 ## The Devil for health and wellbeing
 
-In wellbeing questions, The Devil puts the spotlight on habits that have become harder to stop than they were to start: late-night snacking, endless scrolling, overtraining, or relying on a drink to switch off. It also touches stress that keeps you hooked on adrenaline. The card does not judge; it simply asks you to look at what you reach for when you are tired or anxious, and what you might reach for instead. If a habit feels out of your control, seeking support is a sign of strength. The card offers reflection, not medical advice, and any real concern about your health or a dependency belongs with a doctor.
+In wellbeing questions, The Devil puts the spotlight on habits that have become harder to stop than they were to start: late-night snacking, endless scrolling, overtraining, or relying on a drink to switch off. It also touches on stress that keeps you hooked on adrenaline. The card does not judge; it simply asks you to look at what you reach for when you are tired or anxious, and what you might reach for instead. If a habit feels out of your control, seeking support is a sign of strength. The card offers reflection, not medical advice, and any real concern about your health or a dependency belongs with a doctor.
 
 ## The Devil as your year card
 
@@ -58,4 +58,4 @@ Because the Rider-Waite-Smith Devil mirrors the layout of [The Lovers](/en/lexic
 
 ### Is The Devil reversed a good sign?
 
-Often it is a hopeful one. Reversed, the card can show that a hold is weakening, that you are recognising a pattern and starting to step away from it. It does not mean the work is done; habits can return when life gets stressful. For a decision under this card, see [The Devil in decision readings](/en/guide/cards/the-devil-tarot-decision/), which explains how to tell freedom from a fresh form of the same chain.
+Often it is a hopeful one. Reversed, the card can show that a hold is weakening, that you are recognizing a pattern and starting to step away from it. It does not mean the work is done; habits can return when life gets stressful. For a decision under this card, see [The Devil in decision readings](/en/guide/cards/the-devil-tarot-decision/), which explains how to tell freedom from a fresh form of the same chain.

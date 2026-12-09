@@ -1,7 +1,7 @@
 ---
-title: The Hermit Tarot Spirituality: Finding Your Inner Light
-metaDescription: The Hermit tarot spirituality meaning: solitude, meditation and inner guidance. Learn the symbolism, a lantern practice and the reversed meaning.
-reflectionQuestions: ["What truth have I been too busy or too distracted to hear?", "Where in my day could I create ten minutes of real silence?", "Is my current retreat a conscious choice, or am I hiding from something?", "Which inner voice do I trust most when I am alone, and how do I recognise it?"]
+title: The Hermit Tarot and Spirituality: Finding Your Inner Light
+metaDescription: The spiritual meaning of The Hermit tarot card: solitude, meditation and inner guidance. Its symbolism, a lantern practice and the reversed meaning.
+reflectionQuestions: ["What truth have I been too busy or too distracted to hear?", "Where in my day could I create ten minutes of real silence?", "Is my current retreat a deliberate choice, or am I hiding from something?", "Which inner voice do I trust most when I am alone, and how do I recognize it?"]
 notMeanings: ["It does not mean you must cut yourself off from friends, family or community.", "It does not mean you are spiritually behind or doing something wrong.", "It does not mean you need a teacher or guru to tell you what is true for you."]
 lifeSituations: ["You feel drained by social media and constant noise and long for stillness.", "Your meditation or prayer practice has become shallow and you want to go deeper.", "You are considering a solo retreat, a silent weekend or time alone in nature.", "Old spiritual beliefs no longer fit and you need space to find your own answers."]
 ---
@@ -11,16 +11,16 @@ The Hermit in a tarot spirituality reading is a call inward. When The Hermit tar
 
 The Hermit teaches that the answers you are looking for are not hidden in the next book, workshop or teacher. They are already within you, waiting for enough quiet to be heard. The card speaks of the inner master awakening: the part of you that knows what is true without needing outside confirmation.
 
-This lesson can feel uncomfortable in a culture that rewards being busy and visible. The Hermit reminds you that needing solitude is not a sign that something is wrong. It is a sign that you are wise enough to know when your soul needs space. Honour that need without guilt, because solitude can be a sanctuary for spiritual growth rather than an escape from life.
+This lesson can feel uncomfortable in a culture that rewards being busy and visible. The Hermit reminds you that needing solitude is not a sign that something is wrong. It is a sign that you are wise enough to know when your soul needs space. Honor that need without guilt, because solitude can be a sanctuary for spiritual growth rather than an escape from life.
 
 ## Symbolism of The Hermit Card
 
-The Hermit is card IX of the Major Arcana. In the Rider-Waite deck an old man in a long grey hooded cloak stands alone on a snowy mountain peak. In his right hand he holds up a lantern, and inside it shines a six-pointed star, the Seal of Solomon. In his left hand he carries a long staff. The sky behind him is dark and almost empty.
+The Hermit is card IX of the Major Arcana. In the Rider-Waite deck an old man in a long gray hooded cloak stands alone on a snowy mountain peak. In his right hand he holds up a lantern, and inside it shines a six-pointed star, the Seal of Solomon. In his left hand he carries a long staff. The sky behind him is dark and almost empty.
 
 Each detail carries a spiritual message:
 
 - **The mountain peak** shows that he has already climbed. His wisdom comes from experience, not theory.
-- **The grey cloak** is the colour of neutrality and quiet. He no longer needs to be seen.
+- **The gray cloak** is the color of neutrality and quiet. He no longer needs to be seen.
 - **The lantern with the six-pointed star** joins the upward and downward triangles, spirit and matter meeting. The light he carries is his own.
 - **The staff** supports him on the path and connects him to the earth while his attention turns inward.
 - **The number nine** is the last single digit, a number of completion. The Hermit stands near the end of one cycle, gathering its wisdom before the Wheel of Fortune turns.
@@ -37,7 +37,7 @@ Dim the lights and light a single candle. Sit comfortably and look at the flame 
 
 ### Journaling prompts
 
-Afterwards, write for five minutes without editing. Use one of these prompts:
+Afterward, write for five minutes without editing. Use one of these prompts:
 
 - What did the silence want to tell me today?
 - What am I seeking outside myself that I may already have inside?

@@ -1,7 +1,7 @@
 /**
  * Weekly energy (v1 supabase/functions/generate-weekly-energy, table weekly_energy). Focus
- * card (random 0–77, 30 % reversed), prompt, parser, default scores and fallbacks are v1
- * verbatim, including the English/German default strings v1 stored.
+ * card (random 0–77, 30 % reversed), prompt, parser, default scores and fallbacks follow v1;
+ * the default strings v1 stored in English/German are in the user's language here.
  */
 import { isoWeekKey, mondayOfIsoWeek, weekStartKey } from '../period'
 import { LANGUAGE_NAMES, SIGN_ELEMENTS, ZODIAC_NAMES_DE, isFatalAiError, personalization } from './sharedA'
@@ -88,8 +88,107 @@ TAROTKARTE: [An inspiring message from the focus card ${focusCardName} for this 
   }
 }
 
-/** v1 parser; null when overview or focus area is missing (→ fallback). */
-export function parseWeeklyEnergy(content: string, focusCardId: number, focusCardReversed: boolean): WeeklyEnergyResult | null {
+/*
+ * Default strings for the user's language. Day abbreviations match the `weekdays.*` labels
+ * (WeeklyEnergyCurve looks scores up by them), and the action/rest days contain them.
+ * TAROT_CARDS holds German names, so only the German card messages name the card.
+ */
+const DAY_ABBREVIATIONS: Record<string, string[]> = {
+  de: ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'],
+  en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+  es: ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'],
+  fr: ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'],
+  it: ['Lun', 'Mar', 'Mer', 'Gio', 'Ven', 'Sab', 'Dom'],
+  tr: ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'],
+}
+
+interface WeeklyDefaults {
+  /** Labels for the parser's default scores (65, 75, 80, 85, 70, 60, 55). */
+  parsedLabels: string[]
+  /** Labels for the fallback's scores (60, 75, 70, 80, 65, 55, 50). */
+  fallbackLabels: string[]
+  parsedActionDays: string[]
+  parsedRestDays: string[]
+  fallbackActionDays: string[]
+  fallbackRestDays: string[]
+  parsedCardMessage: (germanCardName: string) => string
+  fallbackCardMessage: (germanCardName: string) => string
+}
+
+const WEEKLY_DEFAULTS: Record<string, WeeklyDefaults> = {
+  de: {
+    parsedLabels: ['Ruhiger Start', 'Aufbauend', 'Aktiv', 'Kraftvoll', 'Gesellig', 'Entspannt', 'Besinnlich'],
+    fallbackLabels: ['Ruhig', 'Aktiv', 'Kreativ', 'Kraftvoll', 'Gesellig', 'Entspannt', 'Besinnlich'],
+    parsedActionDays: ['Dienstag: gute Energie für Neues', 'Donnerstag: ideal für wichtige Gespräche'],
+    parsedRestDays: ['Sonntag: Zeit zum Auftanken'],
+    fallbackActionDays: ['Dienstag: gute Energie für neue Projekte', 'Donnerstag: ideal für wichtige Gespräche'],
+    fallbackRestDays: ['Sonntag: Zeit für innere Einkehr'],
+    parsedCardMessage: (card) => `${card} ist diese Woche dein Leitmotiv und lädt dich ein, die Energie dieser Karte in deinen Alltag zu bringen.`,
+    fallbackCardMessage: (card) => `${card} ist diese Woche dein Leitmotiv und lädt dich ein, die Energie dieser Karte achtsam wahrzunehmen.`,
+  },
+  en: {
+    parsedLabels: ['Calm start', 'Building up', 'Active', 'Powerful', 'Social', 'Relaxed', 'Reflective'],
+    fallbackLabels: ['Calm', 'Active', 'Creative', 'Powerful', 'Social', 'Relaxed', 'Reflective'],
+    parsedActionDays: ['Tuesday: good energy for new things', 'Thursday: ideal for important conversations'],
+    parsedRestDays: ['Sunday: time to recharge'],
+    fallbackActionDays: ['Tuesday: good energy for new projects', 'Thursday: ideal for important conversations'],
+    fallbackRestDays: ['Sunday: time for inner reflection'],
+    parsedCardMessage: () => 'Your focus card is your guiding theme this week and invites you to bring its energy into your daily life.',
+    fallbackCardMessage: () => 'Your focus card is your guiding theme this week and invites you to notice its energy mindfully.',
+  },
+  es: {
+    parsedLabels: ['Inicio tranquilo', 'Constructivo', 'Activo', 'Enérgico', 'Sociable', 'Relajado', 'Reflexivo'],
+    fallbackLabels: ['Tranquilo', 'Activo', 'Creativo', 'Enérgico', 'Sociable', 'Relajado', 'Reflexivo'],
+    parsedActionDays: ['Martes: buena energía para lo nuevo', 'Jueves: ideal para conversaciones importantes'],
+    parsedRestDays: ['Domingo: tiempo para recargar energías'],
+    fallbackActionDays: ['Martes: buena energía para nuevos proyectos', 'Jueves: ideal para conversaciones importantes'],
+    fallbackRestDays: ['Domingo: tiempo para la reflexión interior'],
+    parsedCardMessage: () => 'Tu carta de la semana es tu hilo conductor y te invita a llevar su energía a tu día a día.',
+    fallbackCardMessage: () => 'Tu carta de la semana es tu hilo conductor y te invita a percibir su energía con atención.',
+  },
+  fr: {
+    parsedLabels: ['Début en douceur', 'Constructif', 'Actif', 'Puissant', 'Sociable', 'Détendu', 'Introspectif'],
+    fallbackLabels: ['Calme', 'Actif', 'Créatif', 'Puissant', 'Sociable', 'Détendu', 'Introspectif'],
+    parsedActionDays: ['Mardi : belle énergie pour la nouveauté', 'Jeudi : idéal pour les conversations importantes'],
+    parsedRestDays: ['Dimanche : le moment de recharger tes batteries'],
+    fallbackActionDays: ['Mardi : belle énergie pour de nouveaux projets', 'Jeudi : idéal pour les conversations importantes'],
+    fallbackRestDays: ['Dimanche : un temps pour te recentrer'],
+    parsedCardMessage: () => "Ta carte de la semaine est ton fil conducteur et t'invite à faire entrer son énergie dans ton quotidien.",
+    fallbackCardMessage: () => "Ta carte de la semaine est ton fil conducteur et t'invite à accueillir son énergie en pleine conscience.",
+  },
+  it: {
+    parsedLabels: ['Inizio tranquillo', 'Costruttivo', 'Attivo', 'Energico', 'Socievole', 'Rilassato', 'Riflessivo'],
+    fallbackLabels: ['Calmo', 'Attivo', 'Creativo', 'Energico', 'Socievole', 'Rilassato', 'Riflessivo'],
+    parsedActionDays: ['Martedì: buona energia per le novità', 'Giovedì: ideale per le conversazioni importanti'],
+    parsedRestDays: ['Domenica: tempo per ricaricarti'],
+    fallbackActionDays: ['Martedì: buona energia per nuovi progetti', 'Giovedì: ideale per le conversazioni importanti'],
+    fallbackRestDays: ['Domenica: tempo per la riflessione interiore'],
+    parsedCardMessage: () => 'La tua carta della settimana è il tuo filo conduttore e ti invita a portare la sua energia nella vita di tutti i giorni.',
+    fallbackCardMessage: () => "La tua carta della settimana è il tuo filo conduttore e ti invita a percepirne l'energia con consapevolezza.",
+  },
+  tr: {
+    parsedLabels: ['Sakin başlangıç', 'Yükselişte', 'Aktif', 'Güçlü', 'Sosyal', 'Rahat', 'İçe dönük'],
+    fallbackLabels: ['Sakin', 'Aktif', 'Yaratıcı', 'Güçlü', 'Sosyal', 'Rahat', 'İçe dönük'],
+    parsedActionDays: ['Salı: yeni şeyler için güzel bir enerji', 'Perşembe: önemli konuşmalar için ideal'],
+    parsedRestDays: ['Pazar: enerjini toplama zamanı'],
+    fallbackActionDays: ['Salı: yeni projeler için güzel bir enerji', 'Perşembe: önemli konuşmalar için ideal'],
+    fallbackRestDays: ['Pazar: kendinle baş başa kalma zamanı'],
+    parsedCardMessage: () => 'Bu haftanın odak kartı sana yol gösteriyor ve seni onun enerjisini gündelik hayatına taşımaya davet ediyor.',
+    fallbackCardMessage: () => 'Bu haftanın odak kartı sana yol gösteriyor ve seni onun enerjisini bilinçle fark etmeye davet ediyor.',
+  },
+}
+
+const defaultsFor = (language: string) => ({
+  days: DAY_ABBREVIATIONS[language] ?? DAY_ABBREVIATIONS.de,
+  text: WEEKLY_DEFAULTS[language] ?? WEEKLY_DEFAULTS.de,
+})
+
+const scoresWithLabels = (days: string[], scores: number[], labels: string[]): DailyScore[] =>
+  days.map((day, i) => ({ day, score: scores[i], label: labels[i] }))
+
+/** v1 parser; null when overview or focus area is missing (→ fallback). Defaults are in `language`. */
+export function parseWeeklyEnergy(content: string, focusCardId: number, focusCardReversed: boolean, language = 'de'): WeeklyEnergyResult | null {
+  const defaults = defaultsFor(language)
   const focusCardName = TAROT_CARDS[focusCardId]
   const overviewMatch = content.match(/ÜBERBLICK:\s*(.+?)(?=AKTIONSTAGE:|$)/s)
   const actionDaysMatch = content.match(/AKTIONSTAGE:\s*(.+?)(?=RUHETAGE:|$)/s)
@@ -123,66 +222,49 @@ export function parseWeeklyEnergy(content: string, focusCardId: number, focusCar
       .filter((d) => d.day)
   }
   if (dailyScores.length < 7) {
-    dailyScores = [
-      { day: 'Mo', score: 65, label: 'Ruhiger Start' },
-      { day: 'Di', score: 75, label: 'Aufbauend' },
-      { day: 'Mi', score: 80, label: 'Aktiv' },
-      { day: 'Do', score: 85, label: 'Kraftvoll' },
-      { day: 'Fr', score: 70, label: 'Gesellig' },
-      { day: 'Sa', score: 60, label: 'Entspannt' },
-      { day: 'So', score: 55, label: 'Besinnlich' },
-    ]
+    dailyScores = scoresWithLabels(defaults.days, [65, 75, 80, 85, 70, 60, 55], defaults.text.parsedLabels)
   }
 
   return {
     overview: overviewMatch[1].trim(),
-    actionDays: actionDays.length > 0 ? actionDays : ['Tuesday: good energy for new things', 'Thursday: ideal for important conversations'],
-    restDays: restDays.length > 0 ? restDays : ['Sunday: time for regeneration'],
+    actionDays: actionDays.length > 0 ? actionDays : defaults.text.parsedActionDays,
+    restDays: restDays.length > 0 ? restDays : defaults.text.parsedRestDays,
     focusArea: focusAreaMatch[1].trim(),
     dailyScores,
     focusCardId,
     focusCardReversed,
-    focusCardMessage: tarotCardMatch
-      ? tarotCardMatch[1].trim()
-      : `${focusCardName} accompanies you this week as a guiding motif and invites you to integrate its energy into your daily life.`,
+    focusCardMessage: tarotCardMatch ? tarotCardMatch[1].trim() : defaults.text.parsedCardMessage(focusCardName),
   }
 }
 
 const FALLBACK_OVERVIEW: Record<string, string> = {
   de: 'Diese Woche trägt eine Energie der Transformation in sich. Du darfst alte Muster hinterfragen und neue Wege erkunden. Vertraue auf deinen inneren Kompass.',
-  en: 'This week carries an energy of transformation. You may question old patterns and explore new paths. Trust your inner compass.',
-  es: 'Esta semana lleva una energía de transformación. Puedes cuestionar viejos patrones y explorar nuevos caminos. Confía en tu brújula interior.',
-  fr: 'Cette semaine porte une énergie de transformation. Remettez en question les anciens schémas et explorez de nouvelles voies. Faites confiance à votre boussole intérieure.',
+  en: 'This week brings an energy of transformation. It is a good time to question old patterns and explore new paths. Trust your inner compass.',
+  es: 'Esta semana trae una energía de transformación. Puedes cuestionar viejos patrones y explorar caminos nuevos. Confía en tu brújula interior.',
+  fr: 'Cette semaine est placée sous le signe de la transformation. Tu peux remettre en question tes vieux schémas et explorer de nouvelles voies. Fais confiance à ta boussole intérieure.',
   it: "Questa settimana porta un'energia di trasformazione. Puoi mettere in discussione vecchi schemi ed esplorare nuovi percorsi. Fidati della tua bussola interiore.",
-  tr: 'Bu hafta dönüşüm enerjisi taşıyor. Eski kalıpları sorgulayabilir ve yeni yollar keşfedebilirsin. İç pusulanına güven.',
+  tr: 'Bu hafta dönüşüm enerjisi taşıyor. Eski kalıpları sorgulayabilir ve yeni yollar keşfedebilirsin. İç pusulana güven.',
 }
 const FALLBACK_FOCUS: Record<string, string> = {
   de: 'Selbstreflexion und bewusste Entscheidungen stehen diese Woche im Vordergrund.',
-  en: 'Self-reflection and conscious decisions are in the foreground this week.',
-  es: 'La autorreflexión y las decisiones conscientes están en primer plano esta semana.',
-  fr: "L'autoreflexion et les décisions conscientes sont au premier plan cette semaine.",
-  it: "L'autoriflessione e le decisioni consapevoli sono in primo piano questa settimana.",
-  tr: 'Bu hafta öz düşünme ve bilinçli kararlar ön planda.',
+  en: 'This week is all about self-reflection and mindful decisions.',
+  es: 'Esta semana, la reflexión personal y las decisiones conscientes pasan a primer plano.',
+  fr: "Cette semaine, l'introspection et les décisions prises en conscience passent au premier plan.",
+  it: "Questa settimana in primo piano ci sono l'autoriflessione e le decisioni consapevoli.",
+  tr: 'Bu hafta kendini dinlemek ve bilinçli kararlar vermek ön planda.',
 }
 
 export function weeklyEnergyFallback(language: string, focusCardId: number, focusCardReversed: boolean): WeeklyEnergyResult {
+  const defaults = defaultsFor(language)
   return {
     overview: FALLBACK_OVERVIEW[language] || FALLBACK_OVERVIEW.de,
-    actionDays: ['Tuesday: good energy for new projects', 'Thursday: ideal for important conversations'],
-    restDays: ['Sunday: time for inner reflection'],
+    actionDays: defaults.text.fallbackActionDays,
+    restDays: defaults.text.fallbackRestDays,
     focusArea: FALLBACK_FOCUS[language] || FALLBACK_FOCUS.de,
-    dailyScores: [
-      { day: 'Mo', score: 60, label: 'Calm' },
-      { day: 'Di', score: 75, label: 'Building' },
-      { day: 'Mi', score: 70, label: 'Creative' },
-      { day: 'Do', score: 80, label: 'Powerful' },
-      { day: 'Fr', score: 65, label: 'Social' },
-      { day: 'Sa', score: 55, label: 'Relaxed' },
-      { day: 'So', score: 50, label: 'Reflective' },
-    ],
+    dailyScores: scoresWithLabels(defaults.days, [60, 75, 70, 80, 65, 55, 50], defaults.text.fallbackLabels),
     focusCardId,
     focusCardReversed,
-    focusCardMessage: `${TAROT_CARDS[focusCardId]} accompanies you as the week's guiding motif and invites you to consciously perceive its energy.`,
+    focusCardMessage: defaults.text.fallbackCardMessage(TAROT_CARDS[focusCardId]),
   }
 }
 
@@ -191,7 +273,7 @@ async function generateResult(sunSign: string | null, moonSign: string | null, l
   const focusCardReversed = Math.random() < 0.3
   try {
     const res = await ai(buildWeeklyEnergyPrompt(sunSign, moonSign, language, focusCardId, focusCardReversed))
-    const parsed = parseWeeklyEnergy(res.content, focusCardId, focusCardReversed)
+    const parsed = parseWeeklyEnergy(res.content, focusCardId, focusCardReversed, language)
     if (parsed) return { result: parsed, model: res.model as string | null }
   } catch (error) {
     if (isFatalAiError(error)) throw error

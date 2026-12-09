@@ -30,7 +30,7 @@ As your card of the day, the Four of Cups hints that something worthwhile may be
 
 ## Four of Cups as a person
 
-As a person, the Four of Cups describes a reflective, somewhat reserved character. They think before they commit, are hard to impress with hype and often have a fine sense for anything fake. Friends value them as the calm voice when everyone else is getting carried away. They can be deeply introspective and need time alone to work out what they really feel.
+As a person, the Four of Cups describes a reflective, somewhat reserved character. They think before they commit, are hard to impress with hype and often have a sharp eye for anything fake. Friends value them as the calm voice when everyone else is getting carried away. They can be deeply introspective and need time alone to work out what they really feel.
 
 The shadow side is a habit of holding life at arm's length. They may be quick to find the flaw in every offer, slow to show enthusiasm and prone to a low-level dissatisfaction they struggle to name. Others can mistake their reserve for arrogance. When this card describes you, it asks whether your high standards are protecting you or keeping you from a cup that is already being held out.
 

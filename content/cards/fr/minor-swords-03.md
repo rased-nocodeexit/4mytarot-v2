@@ -1,6 +1,6 @@
 ---
 title: Trois d'Épées Tarot : inversé en amour, sentiments et santé
-metaDescription: Le Trois d'Épées penche vers le non. Ce qu'il révèle des sentiments blessés, de la guérison quand il est inversé en amour, et comment le vivre en carte du jour.
+metaDescription: Le Trois d'Épées penche vers le non. Ce qu'il révèle des sentiments blessés, de la guérison quand il est inversé en amour et de son sens en carte du jour.
 ---
 ## Symbolisme du Trois d'Épées
 

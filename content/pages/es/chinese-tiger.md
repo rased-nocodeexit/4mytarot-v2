@@ -1,5 +1,5 @@
 ---
-title: Tigre en el zodiaco chino: carácter, amor, trabajo y años
+title: El Tigre en el zodiaco chino: carácter, amor y años
 metaDescription: El Tigre del zodiaco chino a fondo: valentía, impulsividad, amor y compatibilidades, trabajo y dinero, años con su elemento y su relación con el 2026.
 ---
 El Tigre es el tercer signo del zodiaco chino y encarna el valor, la energía y el deseo de abrir caminos propios. Es un signo yang de elemento fijo madera: crece hacia fuera, busca espacio y no se conforma con quedarse a la sombra de nadie.
@@ -20,7 +20,7 @@ Su estado de ánimo cambia con rapidez: de la euforia al desánimo en una tarde.
 
 En pareja, el Tigre es apasionado, directo y muy leal cuando se compromete. Necesita admiración, aventuras compartidas y espacio personal; una relación que se siente como una jaula le hace huir. Expresa el amor con hechos intensos: un viaje improvisado, una defensa sin reservas, una sorpresa que nadie esperaba.
 
-Las afinidades que señala el sitio son el [Dragón](/es/zodiaco-chino/dragon/), el [Caballo](/es/zodiaco-chino/caballo/) y el [Cerdo](/es/zodiaco-chino/cerdo/). Con el Caballo comparte el amor por la libertad y el movimiento, lo que crea una pareja dinámica que rara vez se aburre. El Dragón está a su altura en energía y ambición. El Cerdo, cálido y tolerante, suaviza las aristas del Tigre sin intentar domesticarlo.
+Sus mejores afinidades son el [Dragón](/es/zodiaco-chino/dragon/), el [Caballo](/es/zodiaco-chino/caballo/) y el [Cerdo](/es/zodiaco-chino/cerdo/). Con el Caballo comparte el amor por la libertad y el movimiento, lo que crea una pareja dinámica que rara vez se aburre. El Dragón está a su altura en energía y ambición. El Cerdo, cálido y tolerante, suaviza las aristas del Tigre sin intentar domesticarlo.
 
 Las combinaciones difíciles son con el Buey, la Serpiente, el Mono y también con otro Tigre. El Buey frena donde el Tigre acelera; la Serpiente y el Mono juegan con la estrategia y la ironía, algo que el Tigre puede vivir como falta de franqueza. Dos Tigres juntos tienen mucha química, pero también muchas luchas de poder. Para comparar dos signos en detalle, prueba la [comparación de signos chinos](/es/comparar-zodiaco-chino/).
 

@@ -6,7 +6,7 @@ metaDescription: Strength leans to yes, a patient one. See what the card means a
 
 In the classic Rider-Waite-Smith deck, published in 1909 with images by Pamela Colman Smith, Strength carries the number VIII. A woman in a simple white robe bends over a lion, her hands resting calmly on its jaws. A garland of flowers circles her waist and crowns her hair, and above her head floats the infinity sign, the horizontal figure eight. Behind them the landscape is open, with a mountain in the distance.
 
-Every detail argues against force. The woman wears no armour, unlike the charioteer on the card before her, and she holds no weapon. The lion stands for raw instinct: anger, desire, fear, the urge to fight or flee. She does not defeat it; she befriends it, and the lion lets her. The chain of flowers suggests that what binds the two is gentleness rather than iron. The infinity sign, which also appears above The Magician, points to a power that renews itself instead of running out, the kind of patience that can be practised again tomorrow.
+Every detail argues against force. The woman wears no armor, unlike the charioteer on the card before her, and she holds no weapon. The lion stands for raw instinct: anger, desire, fear, the urge to fight or flee. She does not defeat it; she befriends it, and the lion lets her. The chain of flowers suggests that what binds the two is gentleness rather than iron. The infinity sign, which also appears above The Magician, points to a power that renews itself instead of running out, the kind of patience that can be practiced again tomorrow.
 
 ## Strength reversed in love
 
@@ -22,7 +22,7 @@ Reversed, the same depth can turn into insecurity. The person might doubt whethe
 
 ## Strength: yes or no?
 
-**Yes** – Strength says yes, though it is the yes of a long breath rather than a quick win. It fits questions where your stamina and calm matter more than speed: "Can I handle this new responsibility?", "Should I keep going with this course?" or "Should I raise this sensitive topic with my partner?" Reversed, the answer stays yes, but the card advises you not to force it; build your confidence first and the result will follow more easily. Try your own question with the [yes or no tarot](/en/yes-no-tarot/).
+**Yes** – Strength says yes, though it is a yes for the long haul rather than a quick win. It fits questions where your stamina and calm matter more than speed: "Can I handle this new responsibility?", "Should I keep going with this course?" or "Should I raise this sensitive topic with my partner?" Reversed, the answer stays yes, but the card advises you not to force it; build your confidence first and the result will follow more easily. Try your own question with the [yes or no tarot](/en/yes-no-tarot/).
 
 ## Strength as your card of the day
 
@@ -34,7 +34,7 @@ Strength as a person describes someone with quiet authority. They stay calm when
 
 ## Strength for health and wellbeing
 
-Strength favours steady habits over dramatic fixes when it comes to wellbeing. It invites you to build resilience slowly: a regular walk, enough sleep, meals that are not rushed. It also asks how you treat yourself when energy is low. Pushing harder rarely works; kind, consistent attention usually does. Notice where you carry tension during stressful days, and give that part of you a pause. These are suggestions for reflection only, and the card does not replace medical advice; if a health question is on your mind, please talk to a doctor.
+Strength favors steady habits over dramatic fixes when it comes to wellbeing. It invites you to build resilience slowly: a regular walk, enough sleep, meals that are not rushed. It also asks how you treat yourself when energy is low. Pushing harder rarely works; kind, consistent attention usually does. Notice where you carry tension during stressful days, and give that part of you a pause. These are suggestions for reflection only, and the card does not replace medical advice; if a health question is on your mind, please talk to a doctor.
 
 ## Strength as your year card
 

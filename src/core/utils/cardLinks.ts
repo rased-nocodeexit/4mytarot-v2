@@ -148,7 +148,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     lexiconTitleSuffix: 'Tarot Card Meaning',
   },
   es: {
-    otherContexts: (c) => `${c} en otras áreas de la vida`,
+    otherContexts: (c) => `${c} en otros ámbitos de la vida`,
     inContext: (c, ctx) =>
       ({ love: `${c} en el amor`, career: `${c} en el trabajo`, spirituality: `${c} en lo espiritual`, decision: `${c} en las decisiones` })[ctx],
     lexiconEntry: (c) => `${c}: significado en el léxico del tarot`,
@@ -160,7 +160,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     home: 'Inicio',
     guide: 'Guía',
     layers: { core: 'Significado central', reflection: 'Reflexión', questions: 'Preguntas típicas', delimitation: 'Lo que no significa' },
-    lexiconTitleSuffix: 'Significado en el Tarot',
+    lexiconTitleSuffix: 'Significado en el tarot',
   },
   it: {
     otherContexts: (c) => `${c} in altri ambiti della vita`,
@@ -175,7 +175,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     home: 'Home',
     guide: 'Guida',
     layers: { core: 'Significato centrale', reflection: 'Riflessione', questions: 'Domande tipiche', delimitation: 'Cosa non significa' },
-    lexiconTitleSuffix: 'Significato nei Tarocchi',
+    lexiconTitleSuffix: 'significato nei tarocchi',
   },
   fr: {
     otherContexts: (c) => `${c} dans les autres domaines de la vie`,

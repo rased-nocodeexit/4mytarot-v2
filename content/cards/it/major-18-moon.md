@@ -1,5 +1,5 @@
 ---
-title: La Luna Tarocchi: sì o no, sentimenti e rovesciata in amore
+title: La Luna nei tarocchi: sì o no e rovesciata in amore
 metaDescription: La Luna nei tarocchi tende al no. Cosa dice come sentimenti, come persona e carta dell'anno, e perché rovesciata in amore fa emergere ciò che era taciuto.
 ---
 ## Simbolismo della Luna: cosa mostra la carta

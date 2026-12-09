@@ -1,6 +1,6 @@
 ---
 title: Tarot intuitif ou réflexif : comment interpréter un tirage
-metaDescription: Tarot intuitif ou lecture réflexive ? Comment fonctionnent les deux approches, comment interpréter un tirage en les combinant et exercices d'intuition.
+metaDescription: Tarot intuitif ou lecture réflexive ? Comment fonctionnent les deux approches, comment les combiner pour interpréter un tirage, et des exercices d'intuition.
 ---
 Le tarot intuitif consiste à lire une carte d'abord par l'image et le ressenti, avant de consulter sa signification dans un livre. La lecture réflexive, à l'inverse, part des symboles, de la position de la carte dans le tirage et des questions qu'elle soulève. Ces deux approches ne s'opposent pas : les lectures les plus parlantes utilisent généralement les deux, dans un ordre précis. Ce guide t'explique comment chacune fonctionne, comment les combiner pour interpréter un tirage, et comment entraîner ton intuition sans perdre ton esprit critique.
 
@@ -30,13 +30,13 @@ La lecture réflexive s'appuie sur une structure. Elle utilise ce que l'on sait 
 2. **La couleur.** Bâtons pour l'énergie et les projets, Coupes pour les émotions, Épées pour les pensées et les conflits, Deniers pour le concret et le matériel.
 3. **Le nombre.** L'as ouvre, le cinq secoue, le dix achève.
 4. **La position.** La même carte ne se lit pas pareil en position « obstacle » et en position « conseil ».
-5. **La question à soi-même.** Chaque carte se transforme en une question : où est-ce que, dans ma vie, je fais ce que montre cette image ?
+5. **La question à soi-même.** Chaque carte se transforme en une question : où, dans ma vie, est-ce que je fais ce que montre cette image ?
 
 Cette approche est plus lente, mais plus stable. Elle te protège contre tes propres projections et t'aide à progresser, parce que tu construis un vocabulaire. Le [lexique du tarot](/fr/lexique/) te donne pour chaque carte une base de signification sur laquelle t'appuyer.
 
 ## Intuition ou signification du livre ?
 
-Que faire quand ton ressenti contredit la signification classique ? Par exemple, tu tires le [Dix de Coupes](/fr/lexique/dix-de-coupes-tarot-lexikon/), carte de bonheur familial, et tu ressens un pincement. Ni l'intuition ni le livre n'ont « raison » d'office. Le décalage est une information : peut-être que l'image du bonheur idéal te met mal à l'aise en ce moment, ou que tu compares ta vie à un modèle qui ne te correspond pas.
+Que faire quand ton ressenti contredit la signification classique ? Par exemple, tu tires le [Dix de Coupes](/fr/lexique/dix-de-coupes-tarot-lexikon/), carte de bonheur familial, et tu ressens un pincement. Ni l'intuition ni le livre n'ont « raison » d'office. Le décalage est en soi une information : peut-être que l'image du bonheur idéal te met mal à l'aise en ce moment, ou que tu compares ta vie à un modèle qui ne te correspond pas.
 
 Une bonne règle : quand les deux concordent, la lecture est souvent claire. Quand ils divergent, c'est précisément là qu'il faut creuser.
 
@@ -44,7 +44,7 @@ Une bonne règle : quand les deux concordent, la lecture est souvent claire. Qua
 
 Voici une méthode en quatre temps, applicable à une carte comme à un tirage complet :
 
-1. **Regarder (30 secondes).** Avant tout, laisse l'image agir. Note un mot, une émotion, un détail.
+1. **Regarder (30 secondes).** Avant tout, laisse l'image faire son effet. Note un mot, une émotion, un détail.
 2. **Situer.** Rappelle-toi la question et la position de la carte dans le tirage.
 3. **Comparer.** Lis la signification de la carte et compare-la à ta première impression. Qu'est-ce qui concorde ? Qu'est-ce qui surprend ?
 4. **Formuler.** Résume en une phrase qui commence par « je » : « Je vois que je me retiens par peur de décevoir. »

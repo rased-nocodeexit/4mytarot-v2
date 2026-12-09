@@ -6,7 +6,7 @@ Tarot açılımı nasıl yapılır diye soruyorsan, iyi haber şu: İlk açılı
 
 ## Başlamadan önce: yer, zaman ve deste
 
-Sana on beş dakika kimsenin dokunmayacağı bir zaman seç. Telefonunu sessize al, masayı boşalt. Mum ya da tütsü şart değildir; ama bu tür küçük alışkanlıklar, gündelik telaştan çıkıp düşünmeye geçtiğini zihnine haber verir.
+On beş dakika kimsenin seni rahatsız etmeyeceği bir zaman seç. Telefonunu sessize al, masayı boşalt. Mum ya da tütsü şart değildir; ama bu tür küçük alışkanlıklar, gündelik telaştan çıkıp düşünmeye geçtiğini zihnine haber verir.
 
 Kendi desten varsa, ilk açılımdan önce kartlara tek tek bak. Hangi resim seni çekiyor, hangisi rahatsız ediyor? Desten yoksa sorun değil: Sitemizdeki [online tarot okumasında](/tr/yorum/) bir konu seçersin ve kartlar senin için rastgele çekilir.
 
@@ -18,7 +18,7 @@ Kendi desten varsa, ilk açılımdan önce kartlara tek tek bak. Hangi resim sen
 - "Bu arkadaşlıkta benim payıma düşen ne?"
 - "Önümdeki ay bana en çok neyi öğretebilir?"
 
-Kaçınman gereken sorular ise şunlar: Başka birinin aklından geçenleri soran ("O ne düşünüyor?"), kesin bir tarih ya da olay bekleyen ("Ne zaman evleneceğim?") ve sağlık ya da hukuk gibi uzmanlık gerektiren konulardaki sorular. Sorunu açılımdan önce deftere yaz; sonradan sorunu "uydurmak" çok kolaydır.
+Kaçınman gereken sorular ise şunlar: Başka birinin aklından geçenleri soran ("O ne düşünüyor?"), kesin bir tarih ya da olay bekleyen ("Ne zaman evleneceğim?") ve sağlık ya da hukuk gibi uzmanlık gerektiren konulardaki sorular. Sorduğun soruyu açılımdan önce deftere yaz; sonradan soruyu kartlara göre "uydurmak" çok kolaydır.
 
 ## Tarot kartları nasıl karıştırılır?
 
@@ -28,7 +28,7 @@ Tek bir doğru yöntem yok. Yaygın olanlar şunlar:
 2. **Masada karıştırma:** Kartları yüzleri aşağıda masaya yayar, ellerinle dairesel hareketlerle karıştırırsın. Bu yöntem kartların bir kısmını ters çevirir; ters kartlarla çalışmak istiyorsan uygundur.
 3. **Kesme:** Karıştırdıktan sonra desteyi sol elinle üç parçaya ayırıp istediğin sırayla tekrar birleştirebilirsin.
 
-Karıştırırken sorunu aklında tut. Ne zaman duracağına sen karar verirsin; "doğru an" diye bir şey yoktur.
+Karıştırırken sorduğun soruyu aklında tut. Ne zaman duracağına sen karar verirsin; "doğru an" diye bir şey yoktur.
 
 ## Tarotta kaç kart çekilir?
 
@@ -62,11 +62,11 @@ Yorumlarken şunlara da bak:
 - **Büyük Arkana:** Örnekteki Asılan Adam gibi bir Büyük Arkana kartı, konunun senin için daha derin bir anlam taşıdığını düşündürür.
 - **Bakış yönleri:** Figürler birbirine mi bakıyor, yoksa birbirinden mi uzaklaşıyor?
 
-Kartların birlikte nasıl okunabileceğine dair daha fazla örneği [Tarot Kartı Kombinasyonları](/tr/rehber/kombinasyonlar/) yazısında, tek tek kart anlamlarını [Tarot Sözlüğü](/tr/sozluk/)'nde bulabilirsin.
+Kartların birlikte nasıl okunabileceğine dair daha fazla örneği [Tarot Kartı Kombinasyonları](/tr/rehber/kombinasyonlar/) yazısında, tek tek kart anlamlarını [Tarot Sözlüğü'nde](/tr/sozluk/) bulabilirsin.
 
 ## Kendi kendine tarot bakılır mı?
 
-Evet. Kendi kendine tarot bakmak, tarotu bir yansıtma aracı olarak kullanmanın en doğal yoludur. Tek risk, kartları duymak istediğin şeye göre yorumlamaktır. Buna karşı en iyi önlem, ilk izlenimini hemen yazmak ve yorumunu bir iki gün sonra tekrar okumaktır. Sezginle mi yoksa sistemli bir yöntemle mi okuyacağını merak ediyorsan [Sezgisel vs. Yansıtıcı Okumalar](/tr/rehber/intuitiv-vs-reflektiv/) yazısı işine yarar.
+Evet. Kendi kendine tarot bakmak, tarotu bir yansıtma aracı olarak kullanmanın en doğal yoludur. Tek risk, kartları duymak istediğin şeye göre yorumlamaktır. Buna karşı en iyi önlem, ilk izlenimini hemen yazmak ve yorumunu bir iki gün sonra tekrar okumaktır. Sezginle mi yoksa sistemli bir yöntemle mi okuyacağını merak ediyorsan [Sezgisel ve yansıtıcı okuma](/tr/rehber/intuitiv-vs-reflektiv/) yazısı işine yarar.
 
 ## Yeni başlayanların sık yaptığı hatalar
 
@@ -85,7 +85,7 @@ Evet, kendi kendine tarot bakmak hem mümkün hem de yaygındır. Önemli olan, 
 
 ### Tarot kartları nasıl karıştırılır?
 
-Kartları elde küçük gruplar halinde karıştırabilir ya da yüzleri aşağıda masaya yayıp dairesel hareketlerle karıştırabilirsin. İstersen sonunda desteyi üç parçaya kesip yeniden birleştir. Karıştırırken sorunu aklında tutman yeterlidir.
+Kartları elde küçük gruplar halinde karıştırabilir ya da yüzleri aşağıda masaya yayıp dairesel hareketlerle karıştırabilirsin. İstersen sonunda desteyi üç parçaya kesip yeniden birleştir. Karıştırırken sorduğun soruyu aklında tutman yeterlidir.
 
 ### Tarota hangi sorular sorulur?
 

@@ -6,7 +6,7 @@ metaDescription: À quoi sert vraiment le tarot divinatoire ? Quand il aide à r
 
 ## À quoi sert vraiment le tarot ?
 
-Le tarot fonctionne comme un miroir avec des images. Ses 78 cartes représentent des situations humaines très reconnaissables : un départ, une perte, une victoire, une attente, un conflit, une réconciliation. Quand tu tires une carte en pensant à une question, tu compares spontanément l'image à ce que tu vis. C'est ce rapprochement qui produit quelque chose d'utile.
+Le tarot fonctionne comme un miroir fait d'images. Ses 78 cartes représentent des situations humaines très reconnaissables : un départ, une perte, une victoire, une attente, un conflit, une réconciliation. Quand tu tires une carte en pensant à une question, tu compares spontanément l'image à ce que tu vis. C'est ce rapprochement qui produit quelque chose d'utile.
 
 Prenons un exemple. Tu hésites à accepter un nouveau poste et tu tires le [Huit de Coupes](/fr/lexique/huit-de-coupes-tarot-lexikon/), une silhouette qui s'éloigne de huit coupes soigneusement empilées. La carte ne te dit pas quoi faire. Elle pose une question précise : qu'est-ce que tu laisserais derrière toi, et est-ce que ce qui reste te nourrit encore ? Cette question-là, tu peux y répondre ; « dois-je accepter ? » était trop large.
 
@@ -36,7 +36,7 @@ Le tarot peut, en revanche, accompagner la réflexion autour de ces sujets : « 
 
 ## Le tarot est-il dangereux ?
 
-Les cartes elles-mêmes ne sont ni bénéfiques ni maléfiques : ce sont des images imprimées. Le danger vient de l'usage. Il y en a trois principaux.
+Les cartes elles-mêmes ne sont ni bénéfiques ni maléfiques : ce sont des images imprimées. Le danger vient de l'usage. Il en existe trois principaux.
 
 Le premier est la **dépendance** : tirer les cartes avant chaque choix, jusqu'à ne plus oser décider sans elles. Le deuxième est l'**anxiété** : une carte comme [La Tour](/fr/lexique/la-maison-dieu-tarot-lexikon/) ou [La Mort](/fr/lexique/la-mort-tarot-lexikon/), lue comme une annonce de catastrophe, peut gâcher une semaine entière, alors qu'elle parle d'un changement et non d'un événement fixé. Le troisième est l'**exploitation** : des personnes qui profitent de ta vulnérabilité pour te vendre des consultations à répétition.
 

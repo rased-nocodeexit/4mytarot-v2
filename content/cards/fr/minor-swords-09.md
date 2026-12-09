@@ -1,5 +1,5 @@
 ---
-title: Neuf d'Épées Tarot : amour inversé, oui ou non, sentiments
+title: Neuf d'Épées Tarot : inversé en amour, oui ou non, sentiments
 metaDescription: Le Neuf d'Épées répond non. Ce qu'il montre en sentiments, en tant que personne et inversé en amour, quand les angoisses nocturnes grossissent un souci.
 ---
 ## Symbolisme du Neuf d'Épées
@@ -54,4 +54,4 @@ Dans un contexte professionnel, la carte évoque le stress qui déborde sur la v
 
 ### Que veut dire le Neuf d'Épées avec Le Soleil ?
 
-C'est une association encourageante. [Le Soleil](/fr/lexique/le-soleil-tarot-lexikon/) apporte la lumière qui manque à la scène nocturne du Neuf d'Épées. Ensemble, les cartes suggèrent que tes inquiétudes vont perdre de leur force quand tu les exposeras au grand jour : en en parlant, en vérifiant les faits, en retrouvant des moments simples et joyeux. La nuit agitée laisse place à une vision plus claire.
+C'est une association encourageante. [Le Soleil](/fr/lexique/le-soleil-tarot-lexikon/) apporte la lumière qui manque à la scène nocturne du Neuf d'Épées. Ensemble, les cartes suggèrent que tes inquiétudes peuvent perdre de leur force quand tu les exposeras au grand jour : en en parlant, en vérifiant les faits, en retrouvant des moments simples et joyeux. La nuit agitée laisse place à une vision plus claire.

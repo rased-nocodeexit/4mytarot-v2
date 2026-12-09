@@ -1,6 +1,6 @@
 ---
-title: Los Enamorados Tarot: sentimientos, sí o no e invertida
-metaDescription: Los Enamorados responden sí en el tarot de sí o no. Descubre qué revelan como sentimientos e invertida en el amor, cuando una elección se aplaza demasiado.
+title: Los Enamorados Tarot: sentimientos, sí o no e invertidos
+metaDescription: Los Enamorados responden sí en el tarot de sí o no. Descubre qué revelan como sentimientos e invertidos en el amor, cuando una elección se aplaza demasiado.
 ---
 ## Simbolismo de Los Enamorados
 
@@ -8,7 +8,7 @@ En el clásico tarot Rider-Waite-Smith, Los Enamorados llevan el número VI. Pam
 
 La escena recuerda al jardín del Edén antes de cualquier caída: la desnudez habla de no tener nada que esconder. El ángel, que la tradición identifica con Rafael, sugiere que una unión verdadera necesita algo más alto que la atracción, un valor compartido. Fíjate en las miradas: el hombre mira a la mujer y ella levanta la vista hacia el ángel. El encuentro con otra persona se convierte así en una pregunta sobre lo que cada uno considera importante. La serpiente no anuncia un castigo; recuerda que toda elección real lleva una tentación al lado.
 
-## Los Enamorados invertida en el amor
+## Los Enamorados invertidos en el amor
 
 Invertida, esta carta rara vez habla de falta de cariño; habla más bien de una elección que no termina de hacerse. En pareja puede aparecer cuando cada uno tira hacia un proyecto de vida distinto: uno quiere tener hijos y el otro lo aplaza año tras año, o uno sueña con mudarse al extranjero y el otro ni se lo plantea. También puede reflejar acuerdos que solo se cumplen a medias, como una promesa de exclusividad que uno de los dos interpreta con demasiada libertad.
 
@@ -22,7 +22,7 @@ Invertida, la carta apunta a sentimientos reales pero divididos: puede haber car
 
 ## Los Enamorados: ¿sí o no?
 
-**Sí** – Los Enamorados dan un sí cálido, sobre todo cuando la pregunta toca tus valores. La razón está en la escena: dos personas que se encuentran sin máscaras y bajo la mirada de algo más alto que ellas. Responden muy bien a preguntas como «¿Le digo lo que siento?», «¿Acepto el trabajo que encaja con lo que me importa?» o «¿Nos vamos a vivir juntos?». Invertida, la respuesta sigue siendo sí, pero con una condición: aclara primero si el deseo es tuyo o si eliges por presión, por costumbre o por miedo a la soledad. Formula tu propia pregunta en el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
+**Sí**. Los Enamorados dan un sí cálido, sobre todo cuando la pregunta toca tus valores. La razón está en la escena: dos personas que se encuentran sin máscaras y bajo la mirada de algo más alto que ellas. Responden muy bien a preguntas como «¿Le digo lo que siento?», «¿Acepto el trabajo que encaja con lo que me importa?» o «¿Nos vamos a vivir juntos?». Si la carta sale invertida, la respuesta sigue siendo sí, pero con una condición: aclara primero si el deseo es tuyo o si eliges por presión, por costumbre o por miedo a la soledad. Formula tu propia pregunta en el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
 
 ## Los Enamorados como carta del día
 

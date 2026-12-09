@@ -1,5 +1,5 @@
 ---
-title: La Templanza Tarot: sí o no, carta del día y amor invertido
+title: La Templanza Tarot: invertida en el amor y sí o no
 metaDescription: La Templanza responde sí en el tarot de sí o no. Qué dice como persona y como sentimientos, y qué indica invertida en el amor cuando la pareja va a dos ritmos.
 ---
 ## Simbolismo de La Templanza
@@ -22,11 +22,11 @@ Invertida, la carta puede indicar sentimientos desajustados: momentos de mucha c
 
 ## La Templanza: ¿sí o no?
 
-**Sí** – La Templanza responde sí, aunque es un sí sin prisas. Indica que lo que preguntas puede salir bien si respetas los tiempos y combinas bien los elementos: el presupuesto con las ganas, tu deseo con las necesidades de los demás. Es una carta especialmente favorable para preguntas sobre reconciliaciones, colaboraciones o proyectos que exigen constancia. Invertida, el sí pierde firmeza: antes de avanzar, revisa si hay algún exceso o alguna urgencia que esté desequilibrando la situación. Si tienes una duda concreta, consúltala en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
+**Sí**. La Templanza responde sí, aunque es un sí sin prisas. Indica que lo que preguntas puede salir bien si respetas los tiempos y combinas bien los elementos: el presupuesto con las ganas, tu deseo con las necesidades de los demás. Es una carta especialmente favorable para preguntas sobre reconciliaciones, colaboraciones o proyectos que exigen constancia. Invertida, el sí pierde firmeza: antes de avanzar, revisa si hay algún exceso o alguna urgencia que esté desequilibrando la situación. Si tienes una duda concreta, consúltala en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 
 ## La Templanza como carta del día
 
-Como carta del día, La Templanza te propone una jornada de dosis justas. Observa dónde tiendes al todo o nada: trabajar sin parar y luego no poder más, responder con un mensaje larguísimo o con un silencio total. Hoy funciona mejor lo intermedio. También es un buen día para mediar, por ejemplo entre dos compañeros que no se entienden o entre dos deseos tuyos que parecen incompatibles. Gesto práctico: en una tarea que suelas hacer de un tirón, haz dos pausas breves y comprueba cómo cambia tu energía. Cuando quieras otra orientación, tira de nuevo en la [carta diaria](/es/carta-diaria/).
+Como carta del día, La Templanza te propone una jornada de dosis justas. Observa dónde tiendes al todo o nada: trabajar sin parar y luego no poder más, responder con un mensaje larguísimo o con un silencio total. Hoy funciona mejor lo intermedio. También es un buen día para mediar, por ejemplo entre dos compañeros que no se entienden o entre dos deseos tuyos que parecen incompatibles. Gesto práctico: en una tarea que suelas hacer de un tirón, haz dos pausas breves y comprueba cómo cambia tu energía. Cuando quieras otra orientación, vuelve a sacar una carta en la [carta diaria](/es/carta-diaria/).
 
 ## La Templanza como persona
 

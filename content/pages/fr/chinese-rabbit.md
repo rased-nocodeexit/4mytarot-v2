@@ -1,6 +1,6 @@
 ---
-title: Signe chinois du Lapin : caractère, vie amoureuse et années
-metaDescription: Le Lapin dans l'astrologie chinoise : douceur, diplomatie, zones d'ombre, compatibilités en amour, travail et argent, années du Lapin avec leur élément et regard sur 2026.
+title: Signe chinois du Lapin : caractère, amour et années
+metaDescription: Le Lapin en astrologie chinoise : douceur, diplomatie, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Lapin, quatrième signe du zodiaque chinois, représente la douceur, le tact et le goût de l'harmonie. Dans la tradition chinoise, on l'associe au lapin de jade qui vit sur la Lune, symbole de calme et de raffinement. Les personnes nées sous ce signe préfèrent souvent convaincre par la délicatesse plutôt que par la force.
 
@@ -12,9 +12,9 @@ Le Lapin aime les environnements soignés : un intérieur bien pensé, une table
 
 ### Quand le besoin de paix évite les vraies questions
 
-Le revers de ce talent pour l'harmonie, c'est l'évitement. Le Lapin peut repousser une conversation nécessaire pendant des mois pour ne pas créer de vague, quitte à accumuler de la frustration. Il dit parfois « oui » alors qu'il pense « non », puis se sent envahi. Face à la pression ou à l'agressivité, son premier réflexe est de se retirer plutôt que de défendre sa position.
+Le revers de ce talent pour l'harmonie, c'est l'évitement. Le Lapin peut repousser une conversation nécessaire pendant des mois pour ne pas faire de vagues, quitte à accumuler de la frustration. Il dit parfois « oui » alors qu'il pense « non », puis se sent envahi. Face à la pression ou à l'agressivité, son premier réflexe est de se retirer plutôt que de défendre sa position.
 
-Il peut aussi devenir très prudent au point de laisser passer de belles occasions, simplement parce que l'inconnu l'inquiète. Une piste : t'entraîner à exprimer un désaccord sur de petites choses, pour que les grandes deviennent moins effrayantes. Un conflit bien mené renforce souvent un lien au lieu de le briser.
+Sa prudence peut aussi l'amener à laisser passer de belles occasions, simplement parce que l'inconnu l'inquiète. Une piste : t'entraîner à exprimer un désaccord sur de petites choses, pour que les grandes deviennent moins effrayantes. Un conflit bien mené renforce souvent un lien au lieu de le briser.
 
 ### Le Lapin en amour
 
@@ -32,7 +32,7 @@ Avec l'argent, il est généralement prudent. Il préfère une sécurité modest
 
 ### Années du Lapin et éléments
 
-Voici les années du Lapin entre 1924 et 2032 :
+Voici les années du Lapin entre 1924 et 2032, avec leur élément :
 
 - 1927 – Lapin de Feu
 - 1939 – Lapin de Terre
@@ -50,11 +50,11 @@ Comme l'année chinoise commence au Nouvel An chinois, entre le 21 janvier et le
 
 L'année du Cheval de Feu a commencé le 17 février 2026 et se terminera le 5 février 2027, à la veille de l'arrivée de la Chèvre de Feu. Le Cheval compte le Lapin parmi ses signes compatibles, ce qui donne à cette année un climat plutôt bienveillant pour toi, même si son rythme rapide n'est pas le tien. Tu peux en profiter pour oser un pas que tu repousses depuis longtemps, en t'appuyant sur l'élan général plutôt qu'en le subissant. Garde aussi des moments de calme pour ne pas te laisser emporter par l'agitation ambiante. L'[horoscope chinois](/fr/horoscope-chinois/) t'accompagne dans cette réflexion au fil des semaines.
 
-### Le Lapin dans l'année de la Chèvre de Feu 2027
+### Le Lapin en 2027, année de la Chèvre de Feu
 
 Du 6 février 2027 au 25 janvier 2028, le zodiaque chinois vit l'année de la Chèvre de Feu, et pour le Lapin, c'est une année de famille. La tradition réunit en effet le Lapin, la Chèvre et le Cochon dans un même trio d'harmonie : trois signes qui partagent le goût de la douceur, de la beauté et de la paix. Après le rythme soutenu du Cheval, tu retrouves un climat qui te ressemble, attentif aux liens et moins pressé.
 
-Cette harmonie a pourtant un piège que tu connais bien : quand tout semble paisible, il devient encore plus tentant d'éviter les sujets qui fâchent. L'année peut être l'occasion d'utiliser cette atmosphère favorable pour aborder, calmement, une conversation que tu repousses. Un climat bienveillant est le meilleur moment pour dire ce qui ne va pas, justement parce que le lien ne risque pas de se rompre.
+Cette harmonie a pourtant un piège que tu connais bien : quand tout semble paisible, il devient encore plus tentant d'éviter les sujets qui fâchent. L'année peut être l'occasion de profiter de cette atmosphère favorable pour aborder, calmement, une conversation que tu repousses. C'est quand le climat est bienveillant qu'il est le plus facile de dire ce qui ne va pas, justement parce que le lien ne risque pas de se rompre.
 
 En amour, les thèmes de la Chèvre (le foyer, la créativité, les moments simples) rejoignent les tiens. Tu peux te demander ce que tu souhaites construire, et pas seulement préserver : un projet commun, une nouvelle habitude à deux, une pièce de la maison réaménagée ensemble.
 

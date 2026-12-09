@@ -22,7 +22,7 @@ Invertida, la carta puede reflejar sentimientos mezclados con necesidad de contr
 
 ## El Emperador: ¿sí o no?
 
-**Sí**. El Emperador da un sí firme, siempre que haya un plan detrás. Su respuesta se apoya en la estructura: si tienes claros los pasos, los recursos y los límites, la carta respalda tu propósito. Responde muy bien a preguntas prácticas y de compromiso: «¿Firmo el contrato?», «¿Asumo la jefatura del proyecto?», «¿Formalizamos la relación?». Invertida, el sí se mantiene, pero con un aviso: revisa si estás imponiendo tu criterio o si alguien te lo está imponiendo a ti. Puedes consultar tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
+**Sí**. El Emperador da un sí firme, siempre que haya un plan detrás. Su respuesta se apoya en la estructura: si tienes claros los pasos, los recursos y los límites, la carta respalda tu propósito. Responde muy bien a preguntas prácticas y de compromiso: «¿Firmo el contrato?», «¿Asumo la jefatura del proyecto?», «¿Formalizamos la relación?». Invertido, el sí se mantiene, pero con un aviso: revisa si estás imponiendo tu criterio o si alguien te lo está imponiendo a ti. Puedes consultar tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## El Emperador como carta del día
 
@@ -34,7 +34,7 @@ Como persona, El Emperador describe a alguien que asume el mando cuando hay caos
 
 ## El Emperador en la salud y el bienestar
 
-En cuanto al bienestar, El Emperador favorece la disciplina amable: horarios regulares, una rutina de ejercicio que puedas sostener y comidas a horas razonables. Su energía ayuda a construir hábitos estables. Invertida, puede indicar el extremo opuesto, una exigencia tan alta que no deja espacio para el descanso, o una tensión que se acumula por querer cargar con todo tú solo o sola. La carta te invita a revisar si tu rutina te sostiene o te aprieta. Recuerda que es una herramienta de reflexión; para cualquier duda sobre tu salud, lo adecuado es hablar con un médico.
+En cuanto al bienestar, El Emperador favorece la disciplina amable: horarios regulares, una rutina de ejercicio que puedas sostener y comidas a horas razonables. Su energía ayuda a construir hábitos estables. Invertido, puede indicar el extremo opuesto, una exigencia tan alta que no deja espacio para el descanso, o una tensión que se acumula por querer cargar con todo tú solo o sola. La carta te invita a revisar si tu rutina te sostiene o te aprieta. Recuerda que es una herramienta de reflexión; para cualquier duda sobre tu salud, lo adecuado es hablar con un médico.
 
 ## El Emperador como carta del año
 

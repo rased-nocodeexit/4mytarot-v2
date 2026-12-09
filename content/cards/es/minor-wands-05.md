@@ -1,5 +1,5 @@
 ---
-title: Cinco de Varas Tarot: como persona, sí o no y amor invertido
+title: Cinco de Varas Tarot: persona, sí o no y amor invertido
 metaDescription: El Cinco de Varas responde no en el sí o no. Qué sentimientos revela, cómo es como persona y qué pasa invertido en el amor cuando las discusiones se esconden.
 ---
 ## Simbolismo del Cinco de Varas
@@ -10,7 +10,7 @@ Arthur Edward Waite describió la escena como una lucha fingida, una especie de 
 
 ## Cinco de Varas invertido en el amor
 
-Cuando sale invertido en una pregunta de amor, el Cinco de Varas apunta muchas veces a discusiones que ya no se dicen en voz alta. En una pareja puede ser el silencio después de una pelea que nadie retoma, los comentarios irónicos en lugar de una conversación clara o ese «da igual, haz lo que quieras» que en realidad no da igual. A veces la tensión se está calmando de verdad y la carta invertida marca el final de una racha de roces; otras veces solo se ha escondido bajo la alfombra. La diferencia se nota en si podéis hablar del tema sin que vuelva a estallar.
+Cuando sale invertido en una pregunta de amor, el Cinco de Varas apunta muchas veces a discusiones que ya no se dicen en voz alta. En una pareja puede ser el silencio después de una pelea que nadie retoma, los comentarios irónicos en lugar de una conversación clara o ese «da igual, haz lo que quieras» que en realidad no da igual. A veces la tensión se está calmando de verdad y la carta invertida marca el final de una racha de roces; otras veces solo se ha escondido bajo la alfombra. La diferencia se nota en si los dos pueden hablar del tema sin que vuelva a estallar.
 
 Si no tienes pareja, la carta puede reflejar una pelea interna: quieres una relación estable pero te aburre lo previsible, o comparas sin descanso perfiles en aplicaciones de citas sin decidirte por nadie. También puede señalar que dejaste de competir por alguien y sientes alivio. Lo que la carta te sugiere es poner nombre al conflicto antes de seguir adelante. La lectura al derecho se desarrolla en [el Cinco de Varas en el amor: conflicto o crecimiento](/es/guia/cartas/cinco-de-varas-tarot-amor/).
 
@@ -22,11 +22,11 @@ Invertida, la carta sugiere cansancio de tanto tira y afloja: quizá esa persona
 
 ## Cinco de Varas: ¿sí o no?
 
-**No** – el Cinco de Varas responde que no, al menos por ahora. La imagen lo explica: cinco voces tiran en direcciones distintas y el asunto todavía no está decidido. Cuando tu pregunta depende de muchas personas, de un proceso de selección con varios candidatos o de un acuerdo que nadie termina de cerrar, la carta advierte que aún hay demasiado ruido. Invertido, el no se suaviza un poco, porque la disputa puede estar perdiendo fuerza, pero sigue sin ser una luz verde. Responde bien a preguntas como «¿Es buen momento para proponer este cambio al equipo?» o «¿Llegaremos a un acuerdo esta semana?». Puedes plantear la tuya en el [tarot sí o no](/es/tarot-si-o-no/).
+**No**. El Cinco de Varas responde que no, al menos por ahora. La imagen lo explica: cinco voces tiran en direcciones distintas y el asunto todavía no está decidido. Cuando tu pregunta depende de muchas personas, de un proceso de selección con varios candidatos o de un acuerdo que nadie termina de cerrar, la carta advierte que aún hay demasiado ruido. Invertido, el no se suaviza un poco, porque la disputa puede estar perdiendo fuerza, pero sigue sin ser una luz verde. Responde bien a preguntas como «¿Es buen momento para proponer este cambio al equipo?» o «¿Llegaremos a un acuerdo esta semana?». Puedes plantear la tuya en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## Cinco de Varas como carta del día
 
-Como carta del día, el Cinco de Varas te avisa de que hoy pueden saltar chispas: un grupo de chat que se calienta, una reunión con opiniones cruzadas o una cola en la que todo el mundo tiene prisa. No hace falta huir del roce, pero sí elegir dónde pones tu energía. Una acción práctica: antes de contestar en una discusión, escribe en una línea qué está defendiendo la otra persona. A menudo descubrirás que no queréis cosas tan distintas. Si te sobra empuje, gástalo en algo con reglas claras, como un partido o una sesión de ejercicio. Cada mañana te espera un mensaje distinto en la [carta del día](/es/carta-diaria/).
+Como carta del día, el Cinco de Varas te avisa de que hoy pueden saltar chispas: un grupo de chat que se calienta, una reunión con opiniones cruzadas o una cola en la que todo el mundo tiene prisa. No hace falta huir del roce, pero sí elegir dónde pones tu energía. Una acción práctica: antes de contestar en una discusión, escribe en una línea qué está defendiendo la otra persona. A menudo descubrirás que las dos posturas no están tan lejos. Si te sobra empuje, gástalo en algo con reglas claras, como un partido o una sesión de ejercicio. Cada mañana te espera un mensaje distinto en la [carta del día](/es/carta-diaria/).
 
 ## Cinco de Varas como persona
 

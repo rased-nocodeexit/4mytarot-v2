@@ -30,7 +30,7 @@ Why 78? The number is inherited from the original Italian game: a regular four-s
 
 ## The Major Arcana: 22 Archetypal Cards
 
-The [Major Arcana](/en/tarot-cards/major-arcana/) are the trump cards. They describe turning points and long-running themes rather than single events. In order, they are: The Fool, The Magician, The High Priestess, The Empress, The Emperor, The Hierophant, The Lovers, The Chariot, Strength, The Hermit, Wheel of Fortune, Justice, The Hanged Man, Death, Temperance, The Devil, The Tower, The Star, The Moon, The Sun, Judgement and The World. In the Rider-Waite-Smith deck Strength is number VIII and Justice number XI; older Marseille decks have them the other way round.
+The [Major Arcana](/en/tarot-cards/major-arcana/) are the trump cards. They describe turning points and long-running themes rather than single events. In order, they are: The Fool, The Magician, The High Priestess, The Empress, The Emperor, The Hierophant, The Lovers, The Chariot, Strength, The Hermit, Wheel of Fortune, Justice, The Hanged Man, Death, Temperance, The Devil, The Tower, The Star, The Moon, The Sun, Judgement and The World. In the Rider-Waite-Smith deck Strength is number VIII and Justice number XI; older Marseille decks have them the other way around.
 
 Many readers see the sequence as a journey. [The Fool](/en/lexicon/the-fool-tarot-lexikon/) sets out with almost nothing, meets teachers and tests along the way, faces loss and upheaval with Death and The Tower, and arrives at a sense of completion in The World. When a Major Arcana card turns up in a reading, it usually signals that the question touches something bigger than a passing mood.
 
@@ -65,7 +65,7 @@ Most modern decks, from minimalist to fantasy designs, are variations on the Rid
 
 Most people who use tarot today do it for self-reflection rather than fortune-telling. Common uses include:
 
-- a [daily card](/en/daily-card/) as a short prompt for the day
+- a [card of the day](/en/daily-card/) as a short prompt for the day
 - a reading on a decision, a relationship or a stuck situation
 - journaling: drawing a card and writing about what it brings up
 - creative work, as a source of characters and plot ideas

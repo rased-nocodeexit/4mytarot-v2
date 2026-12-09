@@ -21,7 +21,7 @@ Güneş burcun, doğduğun gün Güneş'in zodyak kuşağında hangi otuz derece
 - Kova: 20 Ocak – 18 Şubat
 - Balık: 19 Şubat – 20 Mart
 
-Her burcun karakterini, güçlü ve zorlandığı yanlarını [12 burç işareti](/tr/burc-isaretleri/) sayfasında tek tek okuyabilirsin.
+Her burcun karakterini, güçlü ve zorlandığı yanlarını [12 burcun özellikleri](/tr/burc-isaretleri/) sayfasında tek tek okuyabilirsin.
 
 ## 12 burç sıralaması: neden Koç ile başlar?
 
@@ -98,4 +98,4 @@ Bu üç nitelik, bir burcun mevsimin neresinde durduğunu ve enerjiyi nasıl kul
 
 ### Burç tarihleri değişti mi?
 
-Batı astrolojisinin kullandığı tropikal zodyakta hayır, çünkü burçlar mevsimlere göre tanımlanır. Değişen, gökyüzündeki takımyıldızların konumudur ve bu yalnızca yıldız kümelerini esas alan sistemleri ilgilendirir. Sınır bir tarihte doğduysan bir günlük yıllık kayma olabilir; o durumda doğum saatine bakmak gerekir.
+Batı astrolojisinin kullandığı tropikal zodyakta hayır, çünkü burçlar mevsimlere göre tanımlanır. Değişen, gökyüzündeki takımyıldızların konumudur ve bu yalnızca yıldız kümelerini esas alan sistemleri ilgilendirir. Sınır bir tarihte doğduysan yıldan yıla bir günlük kayma olabilir; o durumda doğum saatine bakmak gerekir.

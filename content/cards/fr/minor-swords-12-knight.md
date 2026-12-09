@@ -1,6 +1,6 @@
 ---
-title: Cavalier d'Épées Tarot : oui ou non, amour inversé, personne
-metaDescription: Le Cavalier d'Épées répond peut-être, selon ta préparation. Son sens en sentiments, inversé en amour et en tant que personne, quand l'élan dépasse la réflexion.
+title: Cavalier d'Épées Tarot : oui ou non, inversé, personne
+metaDescription: Le Cavalier d'Épées répond peut-être, selon ta préparation. Son sens en sentiments, inversé en amour et comme personne, quand l'élan dépasse la réflexion.
 ---
 ## Symbolisme du Cavalier d'Épées
 
@@ -10,9 +10,9 @@ L'air, élément des Épées, est ici à son point de mouvement maximal : la pen
 
 ## Cavalier d'Épées inversé en amour
 
-À l'envers, le Cavalier d'Épées parle souvent en amour de mots qui partent trop vite. Dans un couple, c'est la dispute où l'on gagne l'argument mais où l'on blesse au passage, le message envoyé à minuit sous le coup de la colère, ou la décision annoncée sans en avoir parlé : « J'ai accepté le poste à Genève. » La carte peut aussi montrer un partenaire qui fuit la discussion en enchaînant les arguments, pour ne jamais toucher au fond. Ralentir ne signifie pas se taire : il s'agit de laisser une nuit entre la réaction et la réponse.
+À l'envers, le Cavalier d'Épées parle souvent en amour de mots qui partent trop vite. Dans un couple, c'est la dispute où l'on a le dernier mot mais où l'on blesse au passage, le message envoyé à minuit sous le coup de la colère, ou la décision annoncée sans en avoir parlé : « J'ai accepté le poste à Genève. » La carte peut aussi montrer un partenaire qui fuit la discussion en enchaînant les arguments, pour ne jamais toucher au fond. Ralentir ne signifie pas se taire : il s'agit de laisser une nuit entre la réaction et la réponse.
 
-Pour les célibataires, la carte renversée décrit volontiers une séduction en coup de vent : une personne qui écrit beaucoup, très vite, puis disparaît, ou ta propre tendance à déclarer tes intentions avant de connaître l'autre. Elle invite à laisser le rythme s'installer de lui-même, sans forcer la cadence. L'article sur [le Cavalier d'Épées en amour](/fr/guide/cartes/cavalier-depees-tarot-amour/) détaille la version à l'endroit de cette énergie.
+Pour les célibataires, la carte inversée décrit volontiers une séduction en coup de vent : une personne qui écrit beaucoup, très vite, puis disparaît, ou ta propre tendance à déclarer tes intentions avant de connaître l'autre. Elle invite à laisser le rythme s'installer de lui-même, sans forcer la cadence. L'article sur [le Cavalier d'Épées en amour](/fr/guide/cartes/cavalier-depees-tarot-amour/) détaille la version à l'endroit de cette énergie.
 
 ## Cavalier d'Épées en sentiments
 
@@ -30,7 +30,7 @@ Tiré comme carte du jour, le Cavalier d'Épées annonce une journée qui va vit
 
 ## Cavalier d'Épées en tant que personne
 
-Le Cavalier d'Épées, comme personne, est quelqu'un de direct, rapide et convaincu. Il défend ses idées avec brio, ne craint pas les désaccords et sait mobiliser une équipe autour d'un objectif clair. Quand une situation stagne, c'est lui qui tranche, propose un plan et le lance dans l'heure. On admire son courage et son honnêteté sans détour. Son ombre ressemble à ses qualités poussées trop loin : impatience envers ceux qui réfléchissent plus lentement, tendance à interrompre, à confondre franchise et brutalité, à changer de cap dès qu'un nouveau combat l'attire. Il peut laisser derrière lui des projets inachevés et des personnes froissées. Une question pour toi, si ce portrait te parle : qui court à côté de toi, et lui laisses-tu le temps de suivre ?
+Le Cavalier d'Épées, comme personne, est quelqu'un de direct, rapide et convaincu. Il défend ses idées avec brio, ne craint pas les désaccords et sait mobiliser une équipe autour d'un objectif clair. Quand une situation stagne, c'est lui qui tranche, propose un plan et le lance dans l'heure. On admire son courage et son honnêteté sans détour. Sa part d'ombre ressemble à ses qualités poussées trop loin : impatience envers ceux qui réfléchissent plus lentement, tendance à interrompre, à confondre franchise et brutalité, à changer de cap dès qu'un nouveau combat l'attire. Il peut laisser derrière lui des projets inachevés et des personnes froissées. Une question pour toi, si ce portrait te parle : qui court à côté de toi, et lui laisses-tu le temps de suivre ?
 
 ## Cavalier d'Épées : santé et bien-être
 
@@ -50,7 +50,7 @@ On le pense souvent, à cause de l'épée brandie et de la charge. La carte ne p
 
 ### Que signifie le Cavalier d'Épées dans un tirage sur le travail ?
 
-Au travail, il évoque souvent une période de forte accélération : un projet à lancer vite, une négociation où il faut défendre sa position, une candidature à envoyer sans attendre. Il soutient l'initiative, mais rappelle que la vitesse sans plan produit des erreurs coûteuses. Prévois donc une étape de relecture avant chaque engagement. Pour approfondir ce volet, vois [le Cavalier d'Épées au travail et dans l'ambition](/fr/guide/cartes/cavalier-depees-tarot-carriere/).
+Au travail, il évoque souvent une période de forte accélération : un projet à lancer vite, une négociation où il faut défendre sa position, une candidature à envoyer sans attendre. Il soutient l'initiative, mais rappelle que la vitesse sans plan produit des erreurs coûteuses. Prévois donc une étape de relecture avant chaque engagement. Pour approfondir ce volet, lis [le Cavalier d'Épées au travail et dans l'ambition](/fr/guide/cartes/cavalier-depees-tarot-carriere/).
 
 ### Que signifie le Cavalier d'Épées avec le Huit de Bâtons ?
 

@@ -68,7 +68,7 @@ Usata con questa consapevolezza, l'astrologia resta uno specchio tra tanti: inte
 
 ### Perché l'astrologia non è una scienza?
 
-Perché le sue affermazioni non si lasciano verificare in modo rigoroso e, quando sono state testate in esperimenti controllati, non hanno dato risultati migliori del caso. Inoltre manca un meccanismo fisico plausibile che colleghi i pianeti al carattere. È una tradizione simbolica, non un sapere sperimentale.
+Perché le sue affermazioni non sono verificabili in modo rigoroso e, quando sono state testate in esperimenti controllati, non hanno dato risultati migliori del caso. Inoltre manca un meccanismo fisico plausibile che colleghi i pianeti al carattere. È una tradizione simbolica, non un sapere sperimentale.
 
 ### L'astrologia può prevedere il futuro?
 

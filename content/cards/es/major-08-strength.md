@@ -22,7 +22,7 @@ Invertida, la carta apunta a emociones intensas que la persona no sabe bien cóm
 
 ## La Fuerza: ¿sí o no?
 
-**Sí** – La Fuerza responde que sí, con un matiz: es un sí que se consigue con constancia, no de golpe. Lo explica la imagen, porque el león se calma gracias a una perseverancia suave. Encaja bien con preguntas en las que tienes que sostener un esfuerzo o enfrentarte a un miedo: «¿Podré con este nuevo puesto?», «¿Es buena idea retomar la conversación con mi hermana?», «¿Me presento otra vez al examen?». Invertida, sigue siendo sí, pero antes conviene recuperar la confianza o descansar. Plantea tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
+**Sí**. La Fuerza responde que sí, con un matiz: es un sí que se consigue con constancia, no de golpe. Lo explica la imagen, porque el león se calma gracias a una perseverancia suave. Encaja bien con preguntas en las que tienes que sostener un esfuerzo o enfrentarte a un miedo: «¿Podré con este nuevo puesto?», «¿Es buena idea retomar la conversación con mi hermana?», «¿Me presento otra vez al examen?». Invertida, sigue siendo sí, pero antes conviene recuperar la confianza o descansar. Plantea tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## La Fuerza como carta del día
 

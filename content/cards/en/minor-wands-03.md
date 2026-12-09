@@ -6,7 +6,7 @@ metaDescription: The Three of Wands leans towards yes. What it says as feelings,
 
 In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the Three of Wands shows a figure with their back to us, standing on the edge of a cliff and looking out over the sea. Three staves are planted firmly in the ground; the figure holds on to one of them. Far below and in the distance, ships are under way across the water.
 
-The back view is the first thing worth noticing: we do not see a face, we see a direction. The person is not busy, not hammering or sailing, but watching something they have already sent out. The planted staves say that the groundwork is done and rooted, while the ships carry it beyond what the person can control from the shore. Wands belong to fire, the element of drive, ideas and initiative, and three is the number of a first result: the spark of the Ace and the choice of the Two have turned into something that is now travelling. The card captures the tense, hopeful middle stretch between launching a plan and seeing it land.
+The back view is the first thing worth noticing: we do not see a face, we see a direction. The person is not busy, not hammering or sailing, but watching something they have already sent out. The planted staves say that the groundwork is done and rooted, while the ships carry it beyond what the person can control from the shore. Wands belong to fire, the element of drive, ideas and initiative, and three is the number of a first result: the spark of the Ace and the choice of the Two have turned into something that is now traveling. The card captures the tense, hopeful middle stretch between launching a plan and seeing it land.
 
 ## Three of Wands reversed in love
 
@@ -30,7 +30,7 @@ As your card of the day, the Three of Wands invites you to lift your eyes from t
 
 ## Three of Wands as a person
 
-As a person, the Three of Wands describes the planner with a wide-angle lens. They think in seasons and years, notice opportunities before others do, and feel most alive when something they have built starts to reach new people or places. They are often good at international contact, trade, travel or any work where you need patience between sowing and reaping. Others trust their sense of direction. The shadow side is restlessness: they can live so much in the next chapter that the present feels like a waiting room, and the people close to them may feel that they are always half elsewhere. When this card describes you, it asks who is standing on the cliff with you.
+As a person, the Three of Wands describes the planner with a wide-angle lens. They think in seasons and years, notice opportunities before others do, and feel most alive when something they have built starts to reach new people or places. They often thrive in international work, trade, travel or any field that needs patience between sowing and reaping. Others trust their sense of direction. The shadow side is restlessness: they can live so much in the next chapter that the present feels like a waiting room, and the people close to them may feel that they are always half elsewhere. When this card describes you, it asks who is standing on the cliff with you.
 
 ## Three of Wands for health and wellbeing
 

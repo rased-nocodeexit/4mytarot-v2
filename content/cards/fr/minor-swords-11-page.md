@@ -4,15 +4,15 @@ metaDescription: Le Page d'Épées répond peut-être. Ce qu'il dit en sentiment
 ---
 ## Symbolisme du Page d'Épées
 
-Dans le Rider-Waite-Smith classique, dessiné par Pamela Colman Smith et paru en 1909, le Page d'Épées (qu'on appelle aussi Valet d'Épées dans la tradition française) avance sur un terrain accidenté, l'épée levée à deux mains. Son regard part de côté, comme s'il venait d'entendre un bruit et s'attendait à voir surgir quelqu'un. Le vent est partout : il gonfle les nuages, plie les arbres à l'horizon, et un vol d'oiseaux traverse le ciel.
+Dans le Rider-Waite-Smith classique, dessiné par Pamela Colman Smith et paru en 1909, le Page d'Épées (qu'on appelle aussi Valet d'Épées dans la tradition française) avance sur un terrain accidenté, l'épée levée à deux mains. Son regard se porte de côté, comme s'il venait d'entendre un bruit et s'attendait à voir surgir quelqu'un. Le vent est partout : il gonfle les nuages, plie les arbres à l'horizon, et un vol d'oiseaux traverse le ciel.
 
 Chaque détail parle d'un esprit en alerte. L'Épée est le symbole de l'air, l'élément de la pensée, des mots et du discernement. Le Page, premier personnage de la cour, représente l'élève : il a l'arme en main, mais pas encore l'expérience pour s'en servir avec mesure. Le sol inégal montre qu'il n'a pas de position confortable d'où observer ; il doit rester sur le qui-vive. Les oiseaux, messagers traditionnels, rattachent la carte aux nouvelles, aux informations qui circulent et à la façon dont on les reçoit. L'ensemble décrit moins un combattant qu'un guetteur curieux, qui apprend en regardant.
 
 ## Page d'Épées inversé en amour
 
-Quand le Page d'Épées apparaît renversé dans une question d'amour, il touche souvent à la manière dont l'information circule entre deux personnes. Dans un couple, cela peut être un téléphone consulté en cachette, des questions posées sur un ton d'interrogatoire, ou une remarque piquante lancée « pour rire » qui laisse une trace. La carte peut aussi montrer un malentendu né d'un message mal lu : un « ok » sec interprété comme de la froideur alors que l'autre était simplement pressé. Rien de tout cela n'est définitif ; la carte invite à remplacer la surveillance par une vraie question posée en face.
+Quand le Page d'Épées apparaît inversé dans une question d'amour, il touche souvent à la manière dont l'information circule entre deux personnes. Dans un couple, cela peut être un téléphone consulté en cachette, des questions posées sur un ton d'interrogatoire, ou une remarque piquante lancée « pour rire » qui laisse une trace. La carte peut aussi montrer un malentendu né d'un message mal lu : un « ok » sec interprété comme de la froideur alors que l'autre était simplement pressé. Rien de tout cela n'est définitif ; la carte invite à remplacer la surveillance par une vraie question posée en face.
 
-Pour les célibataires, la carte renversée évoque volontiers les rumeurs et les enquêtes : fouiller le profil d'une personne avant même le premier rendez-vous, ou se laisser influencer par ce qu'un ami commun raconte. Elle peut aussi décrire une conversation qui reste bloquée au stade des échanges écrits, brillante mais sans suite. Pour la lecture à l'endroit, consulte [le Page d'Épées en amour et la communication](/fr/guide/cartes/page-depees-tarot-amour/).
+Pour les célibataires, la carte inversée évoque volontiers les rumeurs et les enquêtes : fouiller le profil d'une personne avant même le premier rendez-vous, ou se laisser influencer par ce qu'un ami commun raconte. Elle peut aussi décrire une conversation qui reste bloquée au stade des échanges écrits, brillante mais sans suite. Pour la lecture à l'endroit, consulte [le Page d'Épées en amour et la communication](/fr/guide/cartes/page-depees-tarot-amour/).
 
 ## Page d'Épées en sentiments
 
@@ -30,7 +30,7 @@ Comme carte du jour, le Page d'Épées te demande d'ouvrir l'œil et les oreille
 
 ## Page d'Épées en tant que personne
 
-En tant que personne, le Page d'Épées décrit l'esprit vif qui veut tout comprendre : celui qui lit les notices jusqu'au bout, pose la question que personne n'ose poser en réunion et repère la faille dans un raisonnement. Il apprend vite, écrit bien, aime les idées neuves et n'a pas peur de dire ce qu'il pense. On l'apprécie pour sa franchise et pour sa capacité à démêler une situation confuse. Son ombre apparaît quand la curiosité se fait intrusive ou quand l'esprit critique devient un réflexe défensif : il peut alors couper la parole, avoir réponse à tout ou garder les autres à distance avec des mots trop tranchants. Si cette carte te décrit, demande-toi si tes questions ouvrent la conversation ou la ferment.
+En tant que personne, le Page d'Épées décrit l'esprit vif qui veut tout comprendre : celui qui lit les notices jusqu'au bout, pose la question que personne n'ose poser en réunion et repère la faille dans un raisonnement. Il apprend vite, écrit bien, aime les idées neuves et n'a pas peur de dire ce qu'il pense. On l'apprécie pour sa franchise et pour sa capacité à démêler une situation confuse. Sa part d'ombre apparaît quand la curiosité se fait intrusive ou quand l'esprit critique devient un réflexe défensif : il peut alors couper la parole, avoir réponse à tout ou garder les autres à distance avec des mots trop tranchants. Si cette carte te décrit, demande-toi si tes questions ouvrent la conversation ou la ferment.
 
 ## Page d'Épées : santé et bien-être
 

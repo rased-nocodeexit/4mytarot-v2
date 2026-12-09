@@ -1,15 +1,15 @@
 ---
-title: Cavalier d'Épées tarot spiritualité : élan, vérité et patience
+title: Cavalier d'Épées tarot spiritualité : élan et vérité
 metaDescription: Cavalier d'Épées au tarot en spiritualité : une quête passionnée de vérité. Symbolisme, pratique concrète, sens à l'envers et conseils pour avancer.
 reflectionQuestions: ["Quelle vérité sur moi-même suis-je enfin prêt à regarder en face ?", "Est-ce que je confonds parfois vitesse et profondeur sur mon chemin spirituel ?", "Quelles croyances anciennes ai-je envie de trancher, et lesquelles mériteraient plutôt d'être examinées avec douceur ?", "Comment pourrais-je transformer mon élan en une pratique régulière plutôt qu'en sprints épuisants ?"]
 notMeanings: ["Le Cavalier d'Épées ne signifie pas que tu dois tout changer dans ta vie spirituelle du jour au lendemain.", "Il ne signifie pas que ta vérité est la seule valable et qu'il faut l'imposer aux autres.", "Il ne signifie pas que la méditation ou le calme sont une perte de temps pour toi."]
 lifeSituations: ["Tu dévores des livres de philosophie ou de spiritualité et tu veux tout comprendre très vite.", "Tu remets brusquement en question des croyances avec lesquelles tu as grandi.", "Tu ressens l'urgence de commencer une pratique intense, comme une retraite ou un jeûne.", "Une discussion passionnée sur le sens de la vie t'a laissé à la fois inspiré et agité."]
 ---
-Le Cavalier d'Épées au tarot, dans une lecture sur la spiritualité, représente une quête passionnée de vérité : l'esprit se lance au galop vers la lumière. Si tu cherches la signification du Cavalier d'Épées en spiritualité, retiens qu'il annonce un élan puissant de compréhension, une soif d'apprendre et une volonté de trancher les illusions. Mais il rappelle aussi que la sagesse demande des pauses. Voici sa leçon, son symbolisme, une pratique concrète et son sens à l'envers.
+Le Cavalier d'Épées au tarot, dans un tirage sur la spiritualité, représente une quête passionnée de vérité : l'esprit se lance au galop vers la lumière. Si tu cherches la signification du Cavalier d'Épées en spiritualité, retiens qu'il annonce un élan puissant de compréhension, une soif d'apprendre et une volonté de trancher les illusions. Mais il rappelle aussi que la sagesse demande des pauses. Voici sa leçon, son symbolisme, une pratique concrète et son sens à l'envers.
 
 ## La leçon spirituelle du Cavalier d'Épées
 
-Le Cavalier d'Épées ne médite pas assis pendant des heures ; il cherche la vérité par l'engagement. C'est l'énergie de celui qui décide soudain de remettre en question des croyances devenues trop étroites pour embrasser une compréhension plus vaste.
+Le Cavalier d'Épées ne médite pas assis pendant des heures ; il cherche la vérité par l'engagement. C'est l'énergie de celui qui décide soudain de remettre en question des croyances devenues trop étroites, pour s'ouvrir à une compréhension plus vaste.
 
 Sa leçon est double. D'un côté, l'élan spirituel est précieux : il t'empêche de stagner et t'aide à regarder tes zones d'ombre avec la lame claire de la conscience. De l'autre, la vitesse ne remplace pas la profondeur. Certaines vérités ne se laissent pas conquérir ; elles se révèlent quand tu ralentis.
 
@@ -17,7 +17,7 @@ Sa leçon est double. D'un côté, l'élan spirituel est précieux : il t'empêc
 
 Dans le tarot Rider-Waite, un chevalier en armure fonce sur un cheval blanc lancé à pleine vitesse. Il brandit son épée vers le ciel, sa cape rouge flotte derrière lui, et le harnais du cheval est orné de papillons et d'oiseaux. Les Épées correspondent à l'élément air, celui de la pensée, de la parole et de la clarté mentale.
 
-Le paysage est agité : les arbres sont courbés par le vent et les nuages se déchirent. Ce décor montre un mental en pleine tempête créatrice. Spirituellement, c'est une période de percées où des concepts complexes deviennent soudain limpides. Mais le cheval blanc, symbole de pureté d'intention, galope si vite qu'il ne regarde plus le sol.
+Le paysage est agité : les arbres ploient sous le vent et les nuages se déchirent. Ce décor montre un mental en pleine tempête créatrice. Spirituellement, c'est une période de percées où des concepts complexes deviennent soudain limpides. Mais le cheval blanc, symbole de pureté d'intention, galope si vite qu'il ne regarde plus le sol.
 
 ## Quand l'élan spirituel s'accélère
 
@@ -44,11 +44,11 @@ Cette pratique ne vise pas à éteindre ton élan, mais à le transformer en con
 
 ## Le Cavalier d'Épées à l'envers sur le chemin spirituel
 
-Lorsque le Cavalier d'Épées est renversé, l'élan se transforme en précipitation. Le cavalier charge dans le vide : l'épée brandie sans direction finit par blesser celui qui la tient. Spirituellement, cela peut se traduire par un épuisement, une sorte de burn-out de l'éveil, après avoir voulu tout comprendre et tout changer trop vite.
+Lorsque le Cavalier d'Épées est inversé, l'élan se transforme en précipitation. Le cavalier charge dans le vide : l'épée brandie sans direction finit par blesser celui qui la tient. Spirituellement, cela peut se traduire par un épuisement, une sorte de burn-out de l'éveil, après avoir voulu tout comprendre et tout changer trop vite.
 
 À l'envers, la carte met aussi en garde contre le dogmatisme. Dans sa course vers la vérité, le Cavalier peut devenir arrogant, convaincu de détenir la seule réponse valable et tenté de l'imposer aux autres avec la dureté de l'acier. La clarté mentale se change alors en froideur.
 
-Enfin, le Cavalier renversé révèle parfois une agitation qui vient de la frustration ou de l'anxiété plutôt que d'une vraie aspiration. Tu passes d'une méthode à l'autre, d'un enseignant à l'autre, sans rien approfondir. Le message est simple : freine, respire et laisse retomber la poussière avant de choisir ta prochaine direction.
+Enfin, le Cavalier inversé révèle parfois une agitation qui vient de la frustration ou de l'anxiété plutôt que d'une vraie aspiration. Tu passes d'une méthode à l'autre, d'un enseignant à l'autre, sans rien approfondir. Le message est simple : freine, respire et laisse retomber la poussière avant de choisir ta prochaine direction.
 
 ## Conseils du Cavalier d'Épées pour ta spiritualité
 

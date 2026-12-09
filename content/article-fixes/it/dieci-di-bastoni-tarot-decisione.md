@@ -1,13 +1,13 @@
 ---
-title: Dieci di Bastoni Tarot nelle decisioni: sì o no e significato
-metaDescription: Dieci di Bastoni nei tarocchi per le decisioni: sì o no, significato diritto e al rovescio, scelte tipiche e come alleggerire il carico.
+title: Dieci di Bastoni nei tarocchi: sì o no nelle decisioni
+metaDescription: Dieci di Bastoni nei tarocchi per le decisioni: sì o no, significato dritto e rovesciato, scelte tipiche e come alleggerire il carico.
 reflectionQuestions: ["Quale di questi pesi ho scelto davvero e quale porto solo per abitudine o senso del dovere?", "Se questa decisione aggiungesse un altro impegno, cosa dovrei togliere per non crollare?", "A chi potrei chiedere aiuto o delegare una parte del lavoro, e cosa mi trattiene dal farlo?", "Come cambierebbe la mia scelta se la prendessi da riposato invece che da esausto?"]
 notMeanings: ["Non significa che devi rinunciare a tutto: ti chiede di scegliere quali pesi portare.", "Non indica fallimento: l'obiettivo è vicino, è il modo di arrivarci che va rivisto.", "Non è un invito a stringere i denti a ogni costo: la resistenza ha un limite."]
 lifeSituations: ["Ti offrono un nuovo incarico mentre sei già sommerso da scadenze e responsabilità.", "Devi decidere se continuare a occuparti da solo di un familiare o chiedere supporto.", "Stai valutando se portare avanti un progetto che ti sta esaurendo o ridimensionarlo.", "Ti chiedono di organizzare l'ennesimo evento e non sai se riesci a dire di no."]
 ---
-Il Dieci di Bastoni nei tarocchi, quando lo estrai per una decisione, parla del peso delle responsabilità e della pressione che senti mentre devi scegliere. Il significato del Dieci di Bastoni tarot nelle decisioni è chiaro: prima di dire sì a qualcosa di nuovo, guarda quanto stai già portando sulle spalle.
+Il Dieci di Bastoni nei tarocchi, quando lo estrai per una decisione, parla del peso delle responsabilità e della pressione che senti mentre devi scegliere. Il messaggio del Dieci di Bastoni nelle decisioni è chiaro: prima di dire sì a qualcosa di nuovo, guarda quanto stai già portando sulle spalle.
 
-Questa carta non descrive una scelta sbagliata in sé, ma il rischio di decidere sotto sforzo, quando la stanchezza offusca la visione. Qui trovi la risposta sì o no, il significato diritto e al rovescio e alcune situazioni concrete in cui compare.
+Questa carta non descrive una scelta sbagliata in sé, ma il rischio di decidere sotto sforzo, quando la stanchezza offusca la visione. Qui trovi la risposta sì o no, il significato dritto e rovesciato e alcune situazioni concrete in cui compare.
 
 ## Dieci di Bastoni: sì o no?
 
@@ -25,9 +25,9 @@ In lontananza si vede una casa, o un piccolo paese, con alberi e campi. La meta 
 
 I bastoni portano piccole foglie verdi, segno che ogni impegno è nato da qualcosa di vivo e voluto. Non sono pesi estranei: sono progetti, promesse e ambizioni che hai accettato tu. Proprio per questo hai anche il potere di scegliere quali tenere e quali posare.
 
-## Il Dieci di Bastoni diritto in una decisione
+## Il Dieci di Bastoni dritto in una decisione
 
-Diritto, il Dieci di Bastoni ti chiede di valutare cosa è veramente necessario. L'impegno eccessivo può sopraffarti, e una decisione presa per senso del dovere, senza chiederti se quel peso ti appartiene ancora, rischia di allontanarti dal tuo obiettivo.
+Dritto, il Dieci di Bastoni ti chiede di valutare cosa è veramente necessario. L'impegno eccessivo può sopraffarti, e una decisione presa per senso del dovere, senza chiederti se quel peso ti appartiene ancora, rischia di allontanarti dal tuo obiettivo.
 
 La carta riconosce anche il valore della fatica: la pressione del duro lavoro alla fine produce risultati. Non ti dice di abbandonare tutto, ma di distinguere tra lo sforzo che ti porta alla meta e quello che ti consuma inutilmente.
 
@@ -45,9 +45,9 @@ Il Dieci di Bastoni appare spesso quando devi scegliere in uno di questi scenari
 
 In tutti questi casi, la carta suggerisce di mettere ogni opzione sulla bilancia del carico totale, non solo del singolo vantaggio.
 
-## Il Dieci di Bastoni al rovescio nelle decisioni
+## Il Dieci di Bastoni rovesciato nelle decisioni
 
-Il Dieci di Bastoni al rovescio indica che il sollievo è all'orizzonte. Stai iniziando a riconoscere quando porti più del necessario, e questo rende le decisioni più leggere. Nel linguaggio della carta, i bastoni cadono uno a uno mentre impari l'arte di lasciar andare.
+Il Dieci di Bastoni rovesciato indica che il sollievo è all'orizzonte. Stai iniziando a riconoscere quando porti più del necessario, e questo rende le decisioni più leggere. Nel linguaggio della carta, i bastoni cadono uno a uno mentre impari l'arte di lasciar andare.
 
 In una scelta, la posizione rovesciata è spesso un **sì** alla semplificazione: dimettersi da un ruolo che non ti appartiene più, chiudere un progetto, ridistribuire i compiti. Il messaggio è di non sentirti in colpa per aver lasciato ciò che non era più tuo da portare.
 

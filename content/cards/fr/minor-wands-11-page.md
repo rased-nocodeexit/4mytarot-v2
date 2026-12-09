@@ -16,7 +16,7 @@ Dans un couple, la carte inversée décrit volontiers une relation où le jeu a 
 
 ## Page de Bâtons en sentiments
 
-Quand tu demandes ce que l'autre ressent et que le Page de Bâtons se présente, la carte évoque une attirance fraîche et pétillante. La personne est curieuse de toi, elle a envie de te connaître, de te faire découvrir des choses, et ça se voit : elle relance, elle propose, elle rit facilement en ta présence. Ce sont des sentiments jeunes, au sens où ils en sont au début, pas encore un engagement mûri. Ils peuvent grandir, mais ils ont besoin d'aliment.
+Quand tu demandes ce que l'autre ressent et que le Page de Bâtons se présente, la carte évoque une attirance fraîche et pétillante. La personne est curieuse de toi, elle a envie de te connaître, de te faire découvrir des choses, et ça se voit : elle relance, elle propose, elle rit facilement en ta présence. Ce sont des sentiments jeunes, au sens où ils en sont au début, pas encore un engagement mûri. Ils peuvent grandir, mais ils ont besoin d'être nourris.
 
 À l'envers, cet intérêt devient plus changeant : un jour très présent, le lendemain distrait, ou partagé entre l'envie et la nervosité. Garde à l'esprit que la carte décrit une tendance ; seule la personne peut dire ce qu'elle ressent vraiment.
 
@@ -30,11 +30,11 @@ Aujourd'hui, le Page de Bâtons te souffle de suivre une étincelle. Sois attent
 
 ## Page de Bâtons en tant que personne
 
-En tant que personne, le Page de Bâtons est l'éternel débutant, au meilleur sens du terme. Il peut avoir vingt ans ou soixante-dix : ce qui le définit, c'est l'émerveillement. C'est l'ami qui t'envoie trois liens par jour sur sa nouvelle passion, la collègue qui se porte volontaire pour tester le nouvel outil, celui qui se lance dans la poterie sans savoir s'il aura du talent. Ses atouts : l'enthousiasme communicatif, l'audace de poser des questions naïves, une créativité spontanée. Son ombre : il commence mieux qu'il ne termine, s'éparpille, s'impatiente quand l'apprentissage devient répétitif, et peut promettre plus qu'il ne livre. Bien entouré, il apporte un souffle neuf à tout groupe.
+En tant que personne, le Page de Bâtons est l'éternel débutant, au meilleur sens du terme. Il peut avoir vingt ans ou soixante-dix : ce qui le définit, c'est l'émerveillement. C'est l'ami qui t'envoie trois liens par jour sur sa nouvelle passion, la collègue qui se porte volontaire pour tester le nouvel outil, celui qui se lance dans la poterie sans savoir s'il aura du talent. Ses atouts : l'enthousiasme communicatif, l'audace de poser des questions naïves, une créativité spontanée. Sa part d'ombre : il commence mieux qu'il ne termine, s'éparpille, s'impatiente quand l'apprentissage devient répétitif, et peut promettre plus qu'il ne livre. Bien entouré, il apporte un souffle neuf à tout groupe.
 
 ## Page de Bâtons : santé et bien-être
 
-Pour le bien-être, le Page de Bâtons aime le mouvement ludique : essayer l'escalade, la danse, une marche à un endroit inconnu, plutôt qu'un programme rigide. Il rappelle que la motivation naît souvent du plaisir. Son piège est le départ trop fougueux, comme courir dix kilomètres la première semaine puis abandonner. Commence petit et garde l'envie intacte. Cette carte t'aide à réfléchir à tes habitudes, mais elle ne remplace pas l'avis d'un médecin, à qui reviennent toutes les questions de santé.
+Pour le bien-être, le Page de Bâtons aime le mouvement ludique : essayer l'escalade, la danse, une balade dans un endroit inconnu, plutôt qu'un programme rigide. Il rappelle que la motivation naît souvent du plaisir. Son piège est le départ trop fougueux, comme courir dix kilomètres la première semaine puis abandonner. Commence petit et garde l'envie intacte. Cette carte t'aide à réfléchir à tes habitudes, mais elle ne remplace pas l'avis d'un médecin, à qui reviennent toutes les questions de santé.
 
 ## Affirmation du Page de Bâtons
 

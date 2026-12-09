@@ -6,7 +6,7 @@ Maymun, Çin zodyağının dokuzuncu burcudur ve zekâ, merak ve oyunbaz bir yar
 
 ### Maymun'un parlak tarafı
 
-Maymun insanı hızlı öğrenir. Yeni bir uygulamayı kılavuz okumadan çözen, bir yabancı dili birkaç ayda konuşur hale gelen, bozulan bir cihazı internetten bulduğu bir yöntemle tamir eden kişi çoğu zaman odur. Esprilidir ve sohbeti canlandırır; sıkıcı bir toplantıyı tek bir cümleyle güldürebilir. Esnektir, beklenmedik durumlara çabuk uyum sağlar. Merakı onu sürekli yeni konulara, hobilere ve insanlara yönlendirir.
+Maymun insanı hızlı öğrenir. Yeni bir uygulamayı kılavuz okumadan çözen, bir yabancı dili birkaç ayda konuşur hale gelen, bozulan bir cihazı internetten bulduğu bir yöntemle tamir eden kişi çoğu zaman odur. Esprilidir ve sohbeti canlandırır; sıkıcı bir toplantıda tek bir cümleyle herkesi güldürebilir. Esnektir, beklenmedik durumlara çabuk uyum sağlar. Merakı onu sürekli yeni konulara, hobilere ve insanlara yönlendirir.
 
 ### Maymun'un gölgesi
 

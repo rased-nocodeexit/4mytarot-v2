@@ -1,5 +1,5 @@
 ---
-title: Tre di Denari tarocchi: sì o no, come persona e in amore
+title: Tre di Denari nei tarocchi: sì o no, come persona e amore
 metaDescription: Il Tre di Denari dice sì. Cosa significa come sentimenti, come persona e rovesciato in amore, quando nella coppia ognuno porta avanti un progetto diverso.
 ---
 ## Simbolismo del Tre di Denari
@@ -12,7 +12,7 @@ La disposizione racconta già il significato. Chi esegue sta più in alto, sulla
 
 Rovesciato, il Tre di Denari in amore descrive spesso una coppia che ha smesso di funzionare come squadra. Non è detto che manchi l'affetto: manca il coordinamento. Uno organizza le vacanze, l'altro scopre le date all'ultimo momento; uno mette da parte i soldi per la casa, l'altro non sa nemmeno quanto costa l'affitto. Oppure le decisioni importanti vengono prese ascoltando tutti tranne il partner: i genitori, gli amici, un collega. La carta invita a rimettere sul tavolo il progetto comune e a chiedersi chi fa cosa, e se a entrambi sta davvero bene così.
 
-Per i single, la carta capovolta può indicare la tendenza a fare tutto da soli anche in amore, oppure a cercare un partner come si cerca un socio, con un elenco di requisiti che non lascia spazio alla sorpresa. A volte segnala il contrario: impegnarsi molto in una storia in cui l'altra persona contribuisce poco. Come lavora la carta dritta nella vita a due lo trovi nella guida al [Tre di Denari in amore](/it/guida/carte/tre-di-denari-tarot-amore/).
+Per i single, la carta rovesciata può indicare la tendenza a fare tutto da soli anche in amore, oppure a cercare un partner come si cerca un socio, con un elenco di requisiti che non lascia spazio alla sorpresa. A volte segnala il contrario: impegnarsi molto in una storia in cui l'altra persona contribuisce poco. Come lavora la carta dritta nella vita a due lo trovi nella guida al [Tre di Denari in amore](/it/guida/carte/tre-di-denari-tarot-amore/).
 
 ## Tre di Denari come sentimenti
 
@@ -30,7 +30,7 @@ Come carta del giorno, il Tre di Denari mette in luce il valore di chiedere un p
 
 ## Tre di Denari come persona
 
-Come persona, il Tre di Denari descrive chi conosce bene il proprio mestiere e sa anche spiegarlo. In un gruppo è la presenza affidabile: rispetta le scadenze, fa domande prima di iniziare e non si offende se qualcuno propone una correzione. Ama imparare da chi ne sa di più e, con il tempo, diventa a sua volta un punto di riferimento per chi è all'inizio. Ha un senso molto pratico della qualità: preferisce fare una cosa sola come si deve piuttosto che tre in modo approssimativo. Il lato d'ombra può essere il bisogno di approvazione, cioè lavorare bene soprattutto per sentirsi riconosciuta, oppure la fatica a delegare quando gli altri non seguono il suo metodo.
+Come persona, il Tre di Denari descrive chi conosce bene il proprio mestiere e sa anche spiegarlo. In un gruppo è la presenza affidabile: rispetta le scadenze, fa domande prima di iniziare e non si offende se qualcuno propone una correzione. Ama imparare da chi ne sa di più e, con il tempo, diventa a sua volta un punto di riferimento per chi è all'inizio. Ha un senso molto pratico della qualità: preferisce fare una cosa sola come si deve piuttosto che tre in modo approssimativo. Il lato d'ombra può essere il bisogno di approvazione, cioè lavorare bene soprattutto per ricevere riconoscimento, oppure la fatica a delegare quando gli altri non seguono il suo metodo.
 
 ## Tre di Denari per salute e benessere
 

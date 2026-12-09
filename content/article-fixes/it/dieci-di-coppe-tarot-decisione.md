@@ -1,13 +1,13 @@
 ---
-title: Dieci di Coppe Tarot nelle decisioni: sì o no e significato
-metaDescription: Dieci di Coppe nei tarocchi per le decisioni: un sì deciso, il significato diritto e al rovescio, le scelte di casa e famiglia e il consiglio.
+title: Dieci di Coppe nei tarocchi: sì o no nelle decisioni
+metaDescription: Dieci di Coppe nei tarocchi per le decisioni: un sì deciso, il significato dritto e rovesciato, le scelte di casa e famiglia e il consiglio.
 reflectionQuestions: ["Questa scelta mi avvicina alle persone che amo o mi allontana da loro?", "Sto decidendo in base a ciò che mi rende sereno o all'immagine di felicità che gli altri si aspettano?", "Come immagino la mia casa e la mia vita quotidiana tra qualche anno, se dico sì?", "Quale conflitto familiare dovrei affrontare prima di prendere questa decisione?"]
 notMeanings: ["Non significa che tutto sarà perfetto: indica armonia, non assenza di difficoltà.", "Non obbliga a scegliere la famiglia tradizionale: parla delle persone che senti come casa.", "Non è un via libera a ignorare i dubbi concreti: la serenità va costruita anche con buon senso."]
 lifeSituations: ["Devi decidere se andare a vivere insieme al tuo partner o fare un passo importante nella coppia.", "Valuti un trasferimento per stare più vicino ai tuoi genitori o ai tuoi figli.", "Scegli tra un lavoro meglio pagato e uno che ti lascia più tempo per la famiglia.", "Pensi di acquistare o ristrutturare una casa che diventi il centro della tua vita."]
 ---
-Il Dieci di Coppe nei tarocchi, quando appare per una decisione, è uno dei segnali più luminosi del mazzo: parla di armonia, di famiglia, di casa e di una felicità che dura nel tempo. Il significato del Dieci di Coppe tarot nelle decisioni è quello di una scelta che nutre i legami e porta pienezza emotiva.
+Il Dieci di Coppe nei tarocchi, quando appare per una decisione, è uno dei segnali più luminosi del mazzo: parla di armonia, di famiglia, di casa e di una felicità che dura nel tempo. Nelle decisioni, il Dieci di Coppe indica una scelta che nutre i legami e porta pienezza emotiva.
 
-Se stai valutando un passo che riguarda le persone che ami, la tua casa o il tuo equilibrio affettivo, questa carta ti invita ad ascoltare il cuore. Qui trovi la risposta sì o no, il significato diritto e al rovescio e le situazioni più tipiche in cui compare.
+Se stai valutando un passo che riguarda le persone che ami, la tua casa o il tuo equilibrio affettivo, questa carta ti invita ad ascoltare il cuore. Qui trovi la risposta sì o no, il significato dritto e rovesciato e le situazioni più tipiche in cui compare.
 
 ## Dieci di Coppe: sì o no?
 
@@ -25,9 +25,9 @@ L'arcobaleno appare dopo la pioggia. Per chi deve decidere, è un segno che una 
 
 Sullo sfondo si vedono una casa tra gli alberi, colline verdi e un fiume che scorre tranquillo. La casa rappresenta il rifugio, il luogo dove tornare; il fiume è l'acqua delle emozioni che fluisce senza ostacoli. Quando questa carta esce in una decisione, ti chiede: quale scelta rende la tua vita più simile a questo paesaggio?
 
-## Il Dieci di Coppe diritto in una decisione
+## Il Dieci di Coppe dritto in una decisione
 
-Diritto, il Dieci di Coppe indica che la felicità duratura non è un mito: la stai vivendo o ti stai avvicinando ad essa. In una decisione suggerisce di dare peso a ciò che conta davvero nel lungo periodo, cioè le relazioni, la tranquillità e il senso di casa.
+Dritto, il Dieci di Coppe indica che la felicità duratura non è un mito: la stai già vivendo o ti ci stai avvicinando. In una decisione suggerisce di dare peso a ciò che conta davvero nel lungo periodo, cioè le relazioni, la tranquillità e il senso di casa.
 
 È la carta di chi sceglie con il cuore, ma con un cuore maturo. Non parla di passione improvvisa, bensì di una gioia che si costruisce giorno dopo giorno con le persone giuste. Guardati intorno: le persone che ami e il tetto sopra la testa sono la vera ricchezza.
 
@@ -45,9 +45,9 @@ Il Dieci di Coppe compare spesso quando la scelta tocca la sfera affettiva e dom
 
 In ognuno di questi casi, il criterio della carta è lo stesso: la scelta giusta è quella che fa crescere l'armonia attorno a te.
 
-## Il Dieci di Coppe al rovescio nelle decisioni
+## Il Dieci di Coppe rovesciato nelle decisioni
 
-Il Dieci di Coppe al rovescio non trasforma il sì in un no secco, ma lo rende un **"non ancora"**. Indica che l'armonia familiare potrebbe essere disturbata e che ci sono conflitti in casa che hanno bisogno di attenzione prima di fare un passo importante.
+Il Dieci di Coppe rovesciato non trasforma il sì in un no secco, ma lo rende un **"non ancora"**. Indica che l'armonia familiare potrebbe essere disturbata e che ci sono conflitti in casa che hanno bisogno di attenzione prima di fare un passo importante.
 
 Un'altra lettura riguarda le aspettative. Potresti inseguire un'idea di felicità perfetta, quella delle foto e delle feste, e sentirti deluso quando la realtà non corrisponde. Prendere una decisione per salvare le apparenze, o per accontentare la famiglia, è proprio ciò che la carta rovesciata mette in discussione.
 

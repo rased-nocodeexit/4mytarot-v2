@@ -1,5 +1,5 @@
 ---
-title: Seis de Oros Tarot: sí o no, como persona y amor invertido
+title: Seis de Oros Tarot: sí o no e invertido en el amor
 metaDescription: El Seis de Oros responde sí. Qué sentimientos refleja, cómo es como persona y qué revela invertido en el amor cuando dar se convierte en una forma de mandar.
 ---
 ## Simbolismo del Seis de Oros

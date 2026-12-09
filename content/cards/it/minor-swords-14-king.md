@@ -1,5 +1,5 @@
 ---
-title: Re di Spade Tarocchi: sì o no, come persona e sentimenti
+title: Re di Spade nei tarocchi: sì o no, persona e sentimenti
 metaDescription: Il Re di Spade risponde forse: decide sui fatti, non sulle speranze. Cosa indica come persona, come sentimenti e rovesciato in amore, tra rigore e controllo.
 ---
 ## Simbolismo del Re di Spade

@@ -1,5 +1,5 @@
 ---
-title: La Papessa tarocchi: sì o no, persona e rovesciata in amore
+title: La Papessa nei tarocchi: sì o no e rovesciata in amore
 metaDescription: La Papessa nei tarocchi dice forse: mancano ancora informazioni. Cosa indica come sentimenti trattenuti, come persona e rovesciata in amore.
 ---
 ## Simbolismo della Papessa

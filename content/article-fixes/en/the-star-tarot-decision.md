@@ -1,6 +1,6 @@
 ---
 title: The Star Tarot Decision: Yes or No Answer and Meaning
-metaDescription: The Star tarot in a decision is a gentle yes based on hope and healing. Learn the yes or no answer, the upright and reversed meaning and advice.
+metaDescription: In a tarot decision, The Star is a gentle yes based on hope and healing. See the yes or no answer, the upright and reversed meanings and advice.
 reflectionQuestions: ["Which option would let me sleep peacefully and feel at ease with myself?", "Am I choosing from hope, or from the exhaustion of a difficult period that is now ending?", "What would I choose if I trusted that things really are getting better?", "Which path would support my healing rather than reopen old wounds?"]
 notMeanings: ["It does not mean instant success or that results will show up overnight.", "It does not mean you can skip practical planning and rely only on faith.", "It does not mean every option is equally right just because the mood is hopeful."]
 lifeSituations: ["After a breakup, job loss or crisis, you are deciding how to start again.", "You are torn between a safe option and one that genuinely inspires you.", "You are considering a fresh start in a new city, field or community.", "You hesitate to say yes to an opportunity because past disappointments made you wary."]
@@ -11,7 +11,7 @@ The Star in a tarot decision reading is one of the most encouraging cards you ca
 
 The Star is a yes. It is not a loud, rushed yes but a calm and steady one. The card says that the path you are considering can bring healing and renewal, and that your hope is not naive. If your question is whether to try again, start over or follow an inspiration, The Star encourages you to go ahead.
 
-The reasoning lies in the card's place in the Major Arcana. The Star follows The Tower, the card of sudden collapse. Where The Tower breaks what was unstable, The Star shows the quiet morning after. A decision made under The Star is a decision made once the worst is over, when you can see clearly again. That is why it favours yes, with the caveat that its rewards tend to grow slowly rather than arrive at once.
+The reasoning lies in the card's place in the Major Arcana. The Star follows The Tower, the card of sudden collapse. Where The Tower breaks what was unstable, The Star shows the quiet morning after. A decision made under The Star is a decision made once the worst is over, when you can see clearly again. That is why it favors yes, with the caveat that its rewards tend to grow slowly rather than arrive at once.
 
 ## The Imagery of The Star and What It Means for Your Choice
 
@@ -29,14 +29,14 @@ These details speak directly to decision-making:
 
 Upright, The Star asks you to choose the option that genuinely inspires you. When you are torn between two paths, notice which one makes you feel lighter and more open. This is not a call to ignore facts but a reminder that hope is valid information too. A choice that feels like breathing again deserves serious consideration.
 
-The Star favours long-term growth over quick wins. A decision taken under its influence may not pay off immediately, but it can lay the foundation for lasting peace. Think of it as planting seeds rather than harvesting fruit. The card also says that you are ready. After everything you have been through, you are allowed to receive something good, and you do not need to wait for a further sign.
+The Star favors long-term growth over quick wins. A decision taken under its influence may not pay off immediately, but it can lay the foundation for lasting peace. Think of it as planting seeds rather than harvesting fruit. The card also says that you are ready. After everything you have been through, you are allowed to receive something good, and you do not need to wait for a further sign.
 
 ## Typical Decision Situations with The Star
 
 The Star often appears when someone is weighing a fresh start after a difficult period. Common examples include:
 
 - Deciding whether to open up to love again after heartbreak.
-- Choosing a new career direction after redundancy or burnout.
+- Choosing a new career direction after a layoff or burnout.
 - Moving somewhere new to begin a calmer chapter of life.
 - Returning to a creative project, study or dream that was set aside.
 - Reconnecting with a person or community after a long separation.
@@ -53,6 +53,6 @@ The reversed card can also warn against the opposite: idealism without grounding
 
 ## Advice from The Star for Your Decision
 
-The Star's advice is to let hope guide you while you stay honest about the details. Try this simple exercise: sit quietly for five minutes and imagine a clear light above your head. Picture each option in turn. Notice with which one the light feels brighter, wider and warmer. That sensation is not a guarantee, but it is a useful signal about where your heart already leans.
+The Star's advice is to let hope guide you while you stay honest about the details. Try this simple exercise: sit quietly for five minutes and imagine a clear light above your head. Picture each option in turn. Notice which one makes the light feel brighter, wider and warmer. That sensation is not a guarantee, but it is a useful signal about where your heart already leans.
 
 Then take one concrete step in that direction, however small. The Star rewards patience and openness. Make your decision as an expression of trust in your own recovery, and allow better days to unfold at their own pace.

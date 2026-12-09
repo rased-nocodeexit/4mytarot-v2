@@ -1,5 +1,5 @@
 ---
-title: Asaların Şövalyesi Tarot: Aşkta Ters Anlamı, Evet/Hayır ve Kişi
+title: Asaların Şövalyesi: Ters Aşk Anlamı, Evet/Hayır ve Kişi Olarak
 metaDescription: Asaların Şövalyesi evet/hayır sorusunda evet der. Kişi olarak tutkulu karakteri, duygu olarak yoğun çekimi ve ters aşkta aceleci adımları oku.
 ---
 ## Asaların Şövalyesi kartının sembolleri
@@ -10,7 +10,7 @@ Klasik Rider-Waite-Smith destesinde, 1909'da Pamela Colman Smith'in elinden çı
 
 ## Ters Asaların Şövalyesi aşkta
 
-Ters Asaların Şövalyesi aşkta çoğu zaman hızın derinliğin önüne geçtiğini gösterir. Bekarlar için bu, birkaç hafta içinde baş döndürücü bir yakınlık yaşanıp sonra aynı hızla soğuyan bir tanışmayı anlatabilir. Ya da sen, hoşlandığın birine üst üste mesaj atıp cevap gelmeyince kırgınlıkla geri çekiliyor olabilirsin. Kart burada bir yasak koymaz; sadece ateşin uzun süre yanması için oduna, yani zamana ihtiyaç olduğunu hatırlatır.
+Ters Asaların Şövalyesi aşkta çoğu zaman hızın derinliğin önüne geçtiğini gösterir. Bekârlar için bu, birkaç hafta içinde baş döndürücü bir yakınlık yaşanıp sonra aynı hızla soğuyan bir tanışmayı anlatabilir. Ya da sen, hoşlandığın birine üst üste mesaj atıp cevap gelmeyince kırgınlıkla geri çekiliyor olabilirsin. Kart burada bir yasak koymaz; sadece ateşin uzun süre yanması için oduna, yani zamana ihtiyaç olduğunu hatırlatır.
 
 İlişkide olanlar için ters kart, ani tartışmalar, düşünmeden söylenmiş sözler ya da "hemen taşınalım", "hemen ayrılalım" gibi aceleci kararlarla kendini gösterebilir. Biri sürekli yeni heyecan peşindeyken diğeri ilişkinin ritmine yetişemeyebilir. Bir tartışmadan sonra cevap vermeden önce bir gece beklemek, bu kartın en sade önerisidir. Kartın aşktaki düz anlamı için [Asaların Şövalyesi'nin aşk ve tutku yorumu](/tr/rehber/kartlar/asalarin-soevalyesi-tarot-ask/) yazısına bakabilirsin.
 

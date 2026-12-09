@@ -1,5 +1,5 @@
 ---
-title: Le Magicien Tarot : inversé en amour, personnalité, oui/non
+title: Le Magicien Tarot : inversé en amour, personnalité, oui ou non
 metaDescription: Le Magicien penche vers le oui. Ce qu'il dit en sentiments, en tant que personne et inversé en amour, quand les belles paroles ne suivent pas les actes.
 ---
 ## Symbolisme du Magicien
@@ -12,7 +12,7 @@ Le geste vers le haut et vers le bas résume la carte : relier une idée à sa r
 
 Le Magicien inversé pose en amour une question gênante mais utile : les mots et les actes vont-ils dans le même sens ? Dans un couple, la carte peut décrire un partenaire très doué pour promettre, capable d'organiser un dîner parfait après une dispute, mais qui laisse les vrais sujets intacts. Elle peut aussi te concerner : tu sais exactement comment désamorcer une tension avec humour, et tu le fais si bien que rien ne se règle jamais. Le charme devient alors un outil pour éviter, plutôt que pour se rapprocher.
 
-Côté célibat, Le Magicien inversé évoque souvent un profil de rencontre soigné qui ne te ressemble plus vraiment, ou des conversations brillantes qui s'arrêtent au moment de proposer un vrai rendez-vous. Il peut aussi inviter à la vigilance face à quelqu'un dont le discours semble trop rodé. La piste la plus simple : un geste concret, tenu dans la durée, vaut mieux qu'un grand discours. La lecture à l'endroit se trouve dans l'article [Le Magicien en amour et la relation que tu construis](/fr/guide/cartes/le-magicien-tarot-amour/).
+Côté célibat, Le Magicien inversé évoque souvent un profil soigné sur une appli de rencontre qui ne te ressemble plus vraiment, ou des conversations brillantes qui s'arrêtent au moment de proposer un vrai rendez-vous. Il peut aussi inviter à la vigilance face à quelqu'un dont le discours semble trop rodé. La piste la plus simple : un geste concret, tenu dans la durée, vaut mieux qu'un grand discours. La lecture à l'endroit se trouve dans l'article [Le Magicien en amour et la relation que tu construis](/fr/guide/cartes/le-magicien-tarot-amour/).
 
 ## Le Magicien en sentiments
 

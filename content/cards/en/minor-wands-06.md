@@ -38,7 +38,7 @@ For wellbeing, the Six of Wands highlights the boost that comes from progress yo
 
 ## Six of Wands affirmation
 
-"I accept recognition for what I have done, and I honour the people who helped me get here."
+"I accept recognition for what I have done, and I honor the people who helped me get here."
 
 "My worth does not rise and fall with applause."
 
@@ -54,4 +54,4 @@ In career readings, the Six of Wands often stands for recognition you have earne
 
 ### What does the Six of Wands mean with the Seven of Wands?
 
-These neighbouring cards describe success followed by defence. The Six shows the rider being celebrated; the [Seven of Wands](/en/lexicon/seven-of-wands-tarot-lexikon/) shows someone holding a higher position against challengers. Together they often suggest that a new achievement may attract competition or criticism, and that keeping your ground calmly is part of the win.
+These neighboring cards describe success followed by defence. The Six shows the rider being celebrated; the [Seven of Wands](/en/lexicon/seven-of-wands-tarot-lexikon/) shows someone holding a higher position against challengers. Together they often suggest that a new achievement may attract competition or criticism, and that holding your ground calmly is part of the win.

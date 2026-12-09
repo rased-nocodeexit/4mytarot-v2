@@ -6,7 +6,7 @@ Pour tirer le tarot pour soi-même, il suffit d'une question claire, d'un moment
 
 ## Avant de commencer : lieu, moment et jeu
 
-Choisis un moment où tu ne seras pas interrompu pendant vingt minutes. Une table dégagée suffit ; une bougie ou un tissu sont agréables mais pas nécessaires. Ce qui aide vraiment, c'est d'avoir de quoi écrire : un carnet où tu noteras la date, la question, les cartes et tes premières impressions.
+Choisis un moment où personne ne te dérangera pendant une vingtaine de minutes. Une table dégagée suffit ; une bougie ou un tissu sont agréables mais pas nécessaires. Ce qui aide vraiment, c'est d'avoir de quoi écrire : un carnet où tu noteras la date, la question, les cartes et tes premières impressions.
 
 Côté jeu, un tarot de type Rider-Waite-Smith est le plus simple pour débuter, parce que toutes les cartes montrent une scène. Une image où un personnage tourne le dos à des coupes renversées se lit plus facilement qu'un simple motif de cinq coupes. Prends quelques minutes pour regarder les cartes une à une avant ton premier tirage, sans chercher leur sens.
 
@@ -28,7 +28,7 @@ Une bonne question est ouverte, centrée sur toi et tournée vers ce que tu peux
 Il n'existe pas de bonne ou de mauvaise méthode, seulement des habitudes. Les trois plus courantes :
 
 - **Le mélange par paquets** : tu fais passer de petits paquets d'une main à l'autre, comme pour un jeu de cartes ordinaire. C'est la méthode la plus douce pour les cartes.
-- **Le mélange étalé** : tu poses toutes les cartes face cachée sur la table et tu les fais tourner du plat de la main. Cette méthode crée naturellement des cartes à l'envers.
+- **Le mélange à plat** : tu poses toutes les cartes face cachée sur la table et tu les fais tourner du plat de la main. Cette méthode crée naturellement des cartes à l'envers.
 - **Le mélange à l'américaine** : rapide, mais il abîme les cartes plus grandes et plus fragiles d'un tarot.
 
 Pense à ta question pendant que tu mélanges, et arrête quand tu en as envie. Beaucoup de personnes coupent ensuite le paquet en trois tas, souvent de la main gauche par tradition, avant de les rassembler. Puis tu prends les cartes du dessus, ou tu les étales en éventail et tu choisis celles qui t'attirent.
@@ -47,7 +47,7 @@ Voici un tirage en trois cartes simple et efficace :
 2. **Carte 2 – L'obstacle** : ce qui bloque ou ce que tu ne vois pas.
 3. **Carte 3 – Le prochain pas** : une piste d'action ou d'attitude.
 
-Écris ta question, mélange, coupe, pose les trois cartes de gauche à droite et retourne-les une à une. Avant d'ouvrir un livre ou le [lexique du tarot](/fr/lexique/), note ce que tu remarques : couleurs, personnages, direction des regards, ton ressenti. Seulement ensuite, compare avec la signification classique.
+Écris ta question, mélange, coupe, pose les trois cartes de gauche à droite et retourne-les une à une. Avant d'ouvrir un livre ou le [lexique du tarot](/fr/lexique/), note ce que tu remarques : couleurs, personnages, direction des regards, ton ressenti. Ensuite seulement, compare avec la signification classique.
 
 Certains préfèrent le schéma passé – présent – futur. Il fonctionne aussi, mais il pousse à lire la troisième carte comme une prédiction. La version « prochain pas » te laisse aux commandes.
 
@@ -57,9 +57,9 @@ Prenons un exemple. Question : « Comment puis-je retrouver de l'énergie dans m
 
 - **Situation** : le [Dix de Bâtons](/fr/lexique/dix-de-batons-tarot-lexikon/). Un personnage porte dix bâtons, le dos courbé. Tu as accepté trop de tâches, peut-être par habitude de tout porter seul.
 - **Obstacle** : le [Quatre de Coupes](/fr/lexique/quatre-de-coupes-tarot-lexikon/). Quelqu'un, assis sous un arbre, ignore la coupe qu'on lui tend. La lassitude t'empêche de voir les aides ou les opportunités déjà présentes.
-- **Prochain pas** : le [Page de Pentacles](/fr/lexique/valet-de-deniers-tarot-lexikon/). Un jeune qui regarde attentivement une pièce. L'idée : revenir à la curiosité, apprendre quelque chose de nouveau, commencer petit.
+- **Prochain pas** : le [Page de Pentacles](/fr/lexique/valet-de-deniers-tarot-lexikon/). Un jeune homme qui contemple attentivement une pièce. L'idée : revenir à la curiosité, apprendre quelque chose de nouveau, commencer petit.
 
-Lues ensemble, les cartes racontent une histoire cohérente : surcharge, repli, puis envie d'apprendre. Le conseil qui s'en dégage n'est pas « change de travail », mais plutôt « délègue une partie de la charge et choisis un petit projet qui te donne envie ». Regarde aussi la tendance générale : ici, trois couleurs différentes (Bâtons, Coupes, Deniers), donc une question qui touche à la fois l'énergie, les émotions et le concret.
+Lues ensemble, les cartes racontent une histoire cohérente : surcharge, repli, puis envie d'apprendre. Le conseil qui s'en dégage n'est pas « change de travail », mais plutôt « délègue une partie de la charge et choisis un petit projet qui te donne envie ». Regarde aussi la tendance générale : ici, trois couleurs différentes (Bâtons, Coupes, Pentacles), donc une question qui touche à la fois à l'énergie, les émotions et le concret.
 
 Une carte à l'envers ? Pour commencer, lis-la comme la même énergie, mais freinée ou tournée vers l'intérieur. Tu affineras avec la pratique, en t'aidant de notre article sur les [lectures intuitives et réflexives](/fr/guide/intuitiv-vs-reflektiv/).
 

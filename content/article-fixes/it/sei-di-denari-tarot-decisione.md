@@ -1,13 +1,13 @@
 ---
-title: Sei di Denari Tarot nelle decisioni: sì o no e significato
-metaDescription: Sei di Denari nei tarocchi per le decisioni: sì o no, significato diritto e al rovescio, scelte su aiuto, soldi e accordi, e il consiglio.
+title: Sei di Denari nei tarocchi: sì o no nelle decisioni
+metaDescription: Sei di Denari nei tarocchi per le decisioni: sì o no, significato dritto e rovesciato, scelte su aiuto, soldi e accordi, e il consiglio.
 reflectionQuestions: ["In questa scelta sto dando più di quanto posso permettermi, o sto chiedendo meno di quanto merito?", "Quali aspettative silenziose accompagnano l'aiuto che sto per offrire o ricevere?", "Riesco ad accettare un sostegno senza sentirmi in debito o inferiore?", "Come sarebbe un accordo davvero equo per tutte le persone coinvolte in questa decisione?"]
 notMeanings: ["Non significa che devi dare tutto a tutti: la generosità del Sei di Denari è misurata.", "Non promette denaro in arrivo: parla di equilibrio negli scambi, non di guadagni certi.", "Non rende vergognoso chiedere aiuto: ricevere fa parte dello stesso flusso del dare."]
 lifeSituations: ["Un amico ti chiede un prestito e non sai se concederlo né a quali condizioni.", "Stai negoziando uno stipendio o un compenso e devi decidere quanto chiedere.", "Ti offrono un aiuto economico dalla famiglia e temi che porti con sé obblighi.", "Devi decidere come dividere spese, compiti o un'eredità in modo giusto."]
 ---
-Il Sei di Denari nei tarocchi, quando compare per una decisione, parla di equilibrio tra dare e ricevere, di generosità, di aiuto e di condivisione. Il significato del Sei di Denari tarot nelle decisioni è chiaro: la scelta giusta è quella in cui le risorse circolano in modo equo, senza che nessuno resti in debito o venga sfruttato.
+Il Sei di Denari nei tarocchi, quando compare per una decisione, parla di equilibrio tra dare e ricevere, di generosità, di aiuto e di condivisione. Il messaggio del Sei di Denari nelle decisioni è chiaro: la scelta giusta è quella in cui le risorse circolano in modo equo, senza che nessuno resti in debito o venga sfruttato.
 
-Questa carta entra in gioco ogni volta che una decisione tocca soldi, tempo, sostegno o accordi tra persone. Qui trovi la risposta sì o no, il significato diritto e al rovescio, le situazioni tipiche e un consiglio pratico per scegliere.
+Questa carta entra in gioco ogni volta che una decisione tocca soldi, tempo, sostegno o accordi tra persone. Qui trovi la risposta sì o no, il significato dritto e rovesciato, le situazioni tipiche e un consiglio pratico per scegliere.
 
 ## Sei di Denari: sì o no?
 
@@ -19,15 +19,15 @@ Diventa invece un **no** quando l'opzione che valuti crea dipendenza, nasconde c
 
 ## Il simbolismo della carta davanti a una scelta
 
-Nel mazzo Rider-Waite un mercante vestito di rosso tiene in una mano una bilancia e con l'altra lascia cadere alcune monete nelle mani di un uomo inginocchiato. Accanto, un secondo uomo attende con le mani aperte. In alto fluttuano sei pentacoli dorati.
+Nel mazzo Rider-Waite un mercante vestito di rosso tiene in una mano una bilancia e con l'altra lascia cadere alcune monete nelle mani di un uomo inginocchiato. Accanto, un secondo uomo attende con le mani aperte. In alto fluttuano sei denari dorati.
 
 La bilancia è il simbolo chiave per chi deve decidere. Indica che la generosità del mercante non è impulsiva: è pesata, ragionata, giusta. Una buona decisione con il Sei di Denari non nasce dal senso di colpa né dalla paura di dire no, ma da una valutazione onesta di ciò che è possibile.
 
 Le due figure inginocchiate ricordano anche che ogni scambio implica una posizione: chi dà sta in piedi, chi riceve sta in basso. Davanti a una scelta, la carta ti chiede di osservare questa dinamica. Sei a tuo agio nel ruolo che occupi? Il potere è distribuito in modo sano?
 
-## Il Sei di Denari diritto in una decisione
+## Il Sei di Denari dritto in una decisione
 
-Diritto, il Sei di Denari indica che il flusso del dare e ricevere è equilibrato. In una decisione suggerisce di scegliere la strada in cui la generosità crea un circolo virtuoso: aiuti senza svuotarti, ricevi senza sentirti in debito.
+Dritto, il Sei di Denari indica che il flusso del dare e del ricevere è equilibrato. In una decisione suggerisce di scegliere la strada in cui la generosità crea un circolo virtuoso: aiuti senza svuotarti, ricevi senza sentirti in debito.
 
 È una carta favorevole per contratti, trattative e accordi, perché descrive un terreno comune in cui le parti trovano un beneficio reciproco. Lo stesso vale per scelte che riguardano il sostegno: accettare un aiuto quando serve, oppure offrirlo quando sei in grado di farlo.
 
@@ -45,9 +45,9 @@ Il Sei di Denari compare spesso in queste scelte:
 
 In tutti questi casi il criterio è lo stesso: una decisione equa oggi evita risentimenti domani.
 
-## Il Sei di Denari al rovescio nelle decisioni
+## Il Sei di Denari rovesciato nelle decisioni
 
-Il Sei di Denari al rovescio segnala uno squilibrio. La domanda che pone è diretta: dai troppo o troppo poco? In una decisione, questa posizione suggerisce prudenza e tende verso un **no**, o almeno verso un "non a queste condizioni".
+Il Sei di Denari rovesciato segnala uno squilibrio. La domanda che pone è diretta: dai troppo o troppo poco? In una decisione, questa posizione suggerisce prudenza e tende verso un **no**, o almeno verso un "non a queste condizioni".
 
 Può indicare un aiuto con fili invisibili: un prestito che diventa strumento di controllo, un favore che crea un debito morale, una generosità che serve più a chi dà che a chi riceve. Il dono con condizioni non è un dono, ma una catena.
 

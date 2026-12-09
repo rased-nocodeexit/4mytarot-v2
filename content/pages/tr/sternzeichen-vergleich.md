@@ -1,5 +1,5 @@
 ---
-title: Burç uyumu: Burç karşılaştırması nasıl işler?
+title: Burç uyumu: Burç karşılaştırması nasıl yapılır?
 metaDescription: Burç uyumu nasıl değerlendirilir: dört element, üç nitelik, güneş burcu ile ay burcu farkı, örnek burç çiftleri ve iki burcu karşılaştırmanın sınırları.
 ---
 Burç karşılaştırması iki güneş burcunu yan yana koyar ve onların tipik tarzlarının nasıl uyuştuğuna bakar: duygularla, tartışmalarla, tempoyla ve yakınlıkla nasıl başa çıktıklarına. Astroloji burç uyumunu esas olarak iki yapı taşıyla anlatır: her burcun elementi ve niteliği. Bunları bilmek, bir eşleşmenin neden kolay ya da zorlayıcı diye tanımlandığını anlamanı sağlar; böylece bir puanı olduğu gibi kabul etmek zorunda kalmazsın.
@@ -27,7 +27,7 @@ Aynı niteliği paylaşan iki burç aynı ritmi taşır; bu uyum da olabilir, g�
 
 ### Üç örnek çift
 
-- **Boğa ve Başak** (toprak ve toprak): İkisi de düzene, güvenilirliğe ve küçük, pratik jestlere değer verir. Risk, rahat ama nadiren şaşırtan bir ilişkidir.
+- **Boğa ve Başak** (toprak ve toprak): İkisi de düzene, güvenilirliğe ve küçük, pratik jestlere değer verir. Risk: rahat ama pek az sürpriz barındıran bir ilişki.
 - **Aslan ve Akrep** (ateş ve su, ikisi de sabit): Güçlü bir çekim ve güçlü bir sadakat vardır, ama ikisi de ilk geri adımı atmayı sevmez. Tartışmalar gerekenden uzun sürebilir.
 - **Koç ve Terazi** (ateş ve hava, ikisi de öncü): Zodyakta karşı karşıya duran bu iki burç birbirini çeker. Koç hızlı karar verir, Terazi önce herkesin fikrini tartmak ister. Asıl soru, yönü kimin ve ne zaman belirleyeceğidir.
 
@@ -41,4 +41,4 @@ Güneş burcu, yani genellikle "burcun" denince kastedilen, bilinçli kişiliği
 
 Güneş burcu karşılaştırması bir sohbet için başlangıç noktasıdır, bir ilişki hakkında verilmiş bir hüküm değil. Her güneş burcunu çok sayıda insan paylaşır ve burç; kişinin yetiştirilme tarzı, değerleri, hayat koşulları ya da iki insanın birbirine gerçekte nasıl davrandığı hakkında hiçbir şey söylemez. [Astrolojinin neyi yapabildiğini ve neyi yapamadığını](/tr/rehber/astrologie-grenzen/) anlatan rehberimiz bu konuya dürüstçe bakar.
 
-İyi kullanıldığında karşılaştırma size ortak bir dil verir. Birbirinize sorun: "Bu tanımda kendini tanıyor musun? Aramızdaki tempo farkını en çok nerede hissediyorsun?" Bu sorular çoğu zaman herhangi bir uyum yüzdesinden daha fazlasını gösterir.
+İyi kullanıldığında karşılaştırma ikinize ortak bir dil verir. Birbirinize sorun: "Bu tanımda kendini tanıyor musun? Aramızdaki tempo farkını en çok nerede hissediyorsun?" Bu sorular çoğu zaman herhangi bir uyum yüzdesinden daha fazlasını gösterir.

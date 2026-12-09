@@ -29,7 +29,7 @@ Bunun bir sınırı var: Tek kart, karmaşık bir durumun nedenlerini göstermez
 
 ## Tarot karar açılımı adım adım
 
-Tek bir yol üzerinde düşündüğün kararlar için üç kartlık basit bir açılım yeterlidir:
+Tek bir seçeneği tarttığın kararlar için üç kartlık basit bir açılım yeterlidir:
 
 1. **Kart 1, durum:** Şu an gerçekte nerede duruyorum?
 2. **Kart 2, gizli etken:** Kararımı görmediğim hangi şey etkiliyor?
@@ -66,13 +66,13 @@ Bazı kararlar kartların değil, uzmanların işidir:
 - hukuki süreçler, sözleşmeler, boşanma
 - büyük yatırımlar, borçlanma, mali taahhütler
 
-Bu konularda tarot en fazla, bir uzmanla konuşmadan önce kendi sorularını toplamana yardım edebilir. Tarotun ne zaman işe yarayıp ne zaman yaramadığını [Tarot ne zaman faydalıdır – ve ne zaman değildir?](/tr/rehber/tarot-grenzen-nutzen/) yazısında ayrıntılı ele alıyoruz.
+Bu konularda tarot en fazla, bir uzmanla konuşmadan önce kendi sorularını toplamana yardım edebilir. Tarotun ne zaman işe yarayıp ne zaman yaramadığını [Tarot ne işe yarar, ne zaman yardımcı olmaz?](/tr/rehber/tarot-grenzen-nutzen/) yazısında ayrıntılı ele alıyoruz.
 
 ## Sık sorulan sorular
 
 ### Karar için hangi tarot açılımı kullanılır?
 
-Tek yollu bir karar için durum, gizli etken ve tavsiyeden oluşan üç kartlık açılım yeterlidir. İki seçenek arasında kaldığında, her seçenek için kazanç ve bedel kartlarının yer aldığı beş kartlık açılım daha net bir karşılaştırma sağlar. İlk kez kart çekiyorsan [İlk Okumanız İçin İpuçları](/tr/rehber/erste-legung-tipps/) yazısı işini kolaylaştırır.
+Tek bir seçeneği tartıyorsan durum, gizli etken ve tavsiyeden oluşan üç kartlık açılım yeterlidir. İki seçenek arasında kaldığında, her seçenek için kazanç ve bedel kartlarının yer aldığı beş kartlık açılım daha net bir karşılaştırma sağlar. İlk kez kart çekiyorsan [ilk açılımın için ipuçları](/tr/rehber/erste-legung-tipps/) yazısı işini kolaylaştırır.
 
 ### Evet-hayır tarot ne kadar güvenilir?
 

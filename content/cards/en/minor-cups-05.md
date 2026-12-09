@@ -4,15 +4,15 @@ metaDescription: The Five of Cups leans towards no. Find out what it means as fe
 ---
 ## Five of Cups symbolism: what the card shows
 
-The Five of Cups in the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith for the 1909 edition, centres on a figure in a long black cloak with head bowed. Three cups lie tipped over in front of them, their contents spilled on the ground. Two cups still stand upright behind the figure, unnoticed. To one side a river flows past, and a bridge leads across it towards a house or small castle in the distance.
+The Five of Cups in the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith for the 1909 edition, centers on a figure in a long black cloak with head bowed. Three cups lie tipped over in front of them, their contents spilled on the ground. Two cups still stand upright behind the figure, unnoticed. To one side a river flows past, and a bridge leads across it towards a house or small castle in the distance.
 
-The cloak wraps grief around the whole body; we cannot even see the person's face. The spilled cups are what was lost, and they outnumber what remains, which is exactly how loss tends to feel. Yet the two standing cups are the quiet centre of the card: something still exists, waiting for the figure to turn around. The river stands for feelings in motion, and the bridge offers a way across them to a place of shelter. Five in the Minor Arcana often marks a disruption after the stability of the fours. Here the disruption is emotional, and the way forward is not hidden. It is simply behind the person, outside their line of sight.
+The cloak wraps grief around the whole body; we cannot even see the person's face. The spilled cups are what was lost, and they outnumber what remains, which is exactly how loss tends to feel. Yet the two standing cups are the quiet center of the card: something still exists, waiting for the figure to turn around. The river stands for feelings in motion, and the bridge offers a way across them to a place of shelter. Five in the Minor Arcana often marks a disruption after the stability of the fours. Here the disruption is emotional, and the way forward is not hidden. It is simply behind the person, outside their line of sight.
 
 ## Five of Cups reversed in love
 
-Reversed, the Five of Cups in love often marks the turn from mourning towards recovery. If you are single after a breakup, it can describe the week you finally delete the shared playlist, or the evening you laugh with friends and realise you have not checked their profile all day. The pain is not gone; it is simply no longer the whole picture. Sometimes the card also shows an old regret resurfacing so it can be finished, instead of being carried into every new date.
+Reversed, the Five of Cups in love often marks the turn from mourning towards recovery. If you are single after a breakup, it can describe the week you finally delete the shared playlist, or the evening you laugh with friends and realize you have not checked their profile all day. The pain is not gone; it is simply no longer the whole picture. Sometimes the card also shows an old regret resurfacing so it can be finished, instead of being carried into every new date.
 
-For couples, the reversed Five can point to a disappointment you have both been circling, such as a cancelled trip, a broken promise or a hurtful remark, becoming something you can finally talk about. Forgiveness is not forced here. It grows from naming what was lost and noticing what is still there between you. The card does not promise a reconciliation, but it supports honest repair. More on the upright meaning in [the Five of Cups and healing after heartbreak](/en/guide/cards/five-of-cups-tarot-love/).
+For couples, the reversed Five can point to a disappointment you have both been circling, such as a canceled trip, a broken promise or a hurtful remark, becoming something you can finally talk about. Forgiveness is not forced here. It grows from naming what was lost and noticing what is still there between you. The card does not promise a reconciliation, but it supports honest repair. More on the upright meaning in [the Five of Cups and healing after heartbreak](/en/guide/cards/five-of-cups-tarot-love/).
 
 ## Five of Cups as feelings
 
@@ -26,7 +26,7 @@ Reversed, the regret starts to loosen. The person may be ready to see what still
 
 ## Five of Cups as your card of the day
 
-When the Five of Cups turns up as your card of the day, a small disappointment may be part of the day: a cancelled meeting, a reply that does not come, a result below your hopes. Give the feeling its minute; there is no need to cheer yourself up on the spot. Then look for the two cups still standing, such as a friend who checks in or the part of the plan that still works. One practical action: write down what went wrong this week and, next to each point, one thing that is still intact. Draw a new card tomorrow with the [daily tarot card](/en/daily-card/).
+When the Five of Cups turns up as your card of the day, a small disappointment may be part of the day: a canceled meeting, a reply that does not come, a result below your hopes. Give the feeling its minute; there is no need to cheer yourself up on the spot. Then look for the two cups still standing, such as a friend who checks in or the part of the plan that still works. One practical action: write down what went wrong this week and, next to each point, one thing that is still intact. Draw a new card tomorrow with the [daily tarot card](/en/daily-card/).
 
 ## Five of Cups as a person
 

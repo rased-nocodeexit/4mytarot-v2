@@ -1,16 +1,16 @@
 ---
-title: As de Bâtons Tarot : attirance, oui ou non et amour inversé
-metaDescription: L'As de Bâtons répond oui au tarot. Ce qu'il révèle d'une attirance soudaine, de la personne qu'il décrit et d'une étincelle qui, inversée, tarde à prendre.
+title: As de Bâtons Tarot : attirance, oui ou non et inversé en amour
+metaDescription: L'As de Bâtons répond oui. Ce qu'il révèle d'une attirance soudaine, de la personne qu'il décrit et, inversé en amour, d'une étincelle qui tarde à prendre.
 ---
 ## Symbolisme de l'As de Bâtons
 
 Dans le tarot classique Rider-Waite-Smith, dessiné par Pamela Colman Smith en 1909, l'As de Bâtons montre une main qui sort d'un nuage et tend un bâton vivant. Ce n'est pas un morceau de bois mort : des pousses et de jeunes feuilles y apparaissent. En contrebas s'étend un paysage paisible, avec des arbres, une rivière et, au loin, un château sur une hauteur.
 
-La suite des Bâtons est associée à l'élément feu : l'énergie, le désir, la volonté et la créativité. L'as, premier nombre de la suite, représente ce feu à l'état de germe, avant toute forme définie. La main qui surgit du nuage suggère que l'impulsion arrive comme un cadeau, sans qu'on l'ait fabriquée ; mais elle est tendue, pas posée dans ta main, et il te revient de la saisir. Les feuilles qui poussent sur le bâton disent que cette énergie est vivante et qu'elle veut croître. Le château lointain, enfin, montre qu'un but existe, encore à distance : l'As donne l'élan, il ne fait pas le chemin à ta place. C'est la carte du « je commence », pas du « j'ai réussi ».
+La couleur des Bâtons est associée à l'élément feu : l'énergie, le désir, la volonté et la créativité. L'as, premier nombre de la série, représente ce feu à l'état de germe, avant toute forme définie. La main qui surgit du nuage suggère que l'impulsion arrive comme un cadeau, sans qu'on l'ait fabriquée ; mais elle est tendue, pas posée dans ta main, et il te revient de la saisir. Les feuilles qui poussent sur le bâton disent que cette énergie est vivante et qu'elle veut croître. Le château lointain, enfin, montre qu'un but existe, encore à distance : l'As donne l'élan, il ne fait pas le chemin à ta place. C'est la carte du « je commence », pas du « j'ai réussi ».
 
 ## As de Bâtons inversé en amour
 
-Inversé, l'As de Bâtons en amour décrit souvent une étincelle qui a du mal à prendre. Dans un couple, cela peut être une période où le désir baisse sous le poids du quotidien : vous vous promettez un week-end à deux depuis des mois, mais la fatigue ou les horaires décalés l'emportent toujours. La carte peut aussi montrer un déséquilibre, quand l'un propose et que l'autre ne suit plus. Elle invite à parler franchement de ce qui vous allume encore, plutôt qu'à attendre que l'envie revienne toute seule.
+Inversé, l'As de Bâtons en amour décrit souvent une étincelle qui a du mal à prendre. Dans un couple, cela peut être une période où le désir baisse sous le poids du quotidien : vous vous promettez un week-end à deux depuis des mois, mais la fatigue ou les horaires décalés l'emportent toujours. La carte peut aussi montrer un déséquilibre, quand l'un propose et que l'autre ne suit plus. Elle invite à parler franchement de ce qui vous donne encore envie l'un de l'autre, plutôt qu'à attendre que l'envie revienne toute seule.
 
 Côté célibataires, l'As inversé évoque volontiers les flirts qui s'éteignent après trois messages, ou une attirance réelle que tu ne concrétises jamais, faute d'oser envoyer la première proposition. Il peut aussi décrire le schéma inverse : des débuts très intenses qui s'essoufflent en quelques semaines, parce que tout a brûlé trop vite. Un rythme plus patient laisse au feu le temps de s'installer. L'élan de la carte à l'endroit est décrit dans [l'As de Bâtons en amour](/fr/guide/cartes/as-de-batons-tarot-amour/).
 
@@ -30,7 +30,7 @@ L'As de Bâtons comme carte du jour annonce une journée où une idée ou une en
 
 ## As de Bâtons en tant que personne
 
-En tant que personne, l'As de Bâtons décrit un esprit pionnier : quelqu'un qui a toujours une idée d'avance et qui démarre avant que les autres aient fini de discuter. Son enthousiasme est contagieux, son courage réel, et on aime l'avoir à ses côtés quand il faut relancer une équipe ou une soirée qui s'endort. Il ou elle aime les débuts, les défis et tout ce qui a le goût de la découverte. La face d'ombre est connue de son entourage : beaucoup de projets entamés, moins de projets finis, une impatience face à la routine et une tendance à s'ennuyer dès que l'effort devient répétitif. Si la carte te décrit, elle te demande quel feu mérite aujourd'hui que tu restes auprès de lui assez longtemps pour qu'il devienne un foyer.
+En tant que personne, l'As de Bâtons décrit un esprit pionnier : quelqu'un qui a toujours une idée d'avance et qui démarre avant que les autres aient fini de discuter. Son enthousiasme est contagieux, son courage réel, et on aime l'avoir à ses côtés quand il faut relancer une équipe ou une soirée qui s'endort. Il ou elle aime les débuts, les défis et tout ce qui a le goût de la découverte. La part d'ombre est connue de son entourage : beaucoup de projets entamés, moins de projets finis, une impatience face à la routine et une tendance à s'ennuyer dès que l'effort devient répétitif. Si la carte te décrit, elle te demande quel feu mérite aujourd'hui que tu restes auprès de lui assez longtemps pour qu'il devienne un foyer.
 
 ## As de Bâtons : santé et bien-être
 

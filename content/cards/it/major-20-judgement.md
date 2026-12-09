@@ -1,5 +1,5 @@
 ---
-title: Il Giudizio Tarocchi: sentimenti, sì o no e amore rovesciato
+title: Il Giudizio nei tarocchi: sentimenti, sì o no e amore
 metaDescription: Il Giudizio nei tarocchi tende al sì. Cosa dice come sentimenti, come persona e carta dell'anno, e se rovesciato in amore parla davvero del ritorno di un ex.
 ---
 ## Simbolismo del Giudizio: cosa mostra la carta

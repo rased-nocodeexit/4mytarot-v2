@@ -44,7 +44,7 @@ Günlük kullanım için bir kart yeterlidir. Daha büyük sorular için haftada
 
 Bu dinî bir sorudur ve cevabı kendi inancına ve o inancı nasıl yorumladığına bağlıdır. Pek çok dinî gelenek, bilinmeyen geleceği bildiğini iddia eden falcılığa mesafelidir. Bazı inananlar tarotu bu nedenle tamamen reddeder; bazıları ise kartları gelecek tahmini için değil, kendi düşüncelerine bakmak için kullanmayı farklı değerlendirir. Bu soruyu senin yerine yanıtlamak bize düşmez; emin değilsen kendi inancında güvendiğin bir din bilginine danışabilirsin.
 
-4mytarot.com'un yaklaşımı ise nettir: kartlar geleceği bilmez ve biz böyle bir iddiada bulunmayız. Tarotun neden bir kehanet aracı olmadığını [tarot neden bir tahmin değildir](/tr/rehber/tarot-keine-vorhersage/) rehberinde ayrıntılı anlatıyoruz.
+4mytarot.com'un yaklaşımı ise nettir: kartlar geleceği bilmez ve biz böyle bir iddiada bulunmayız. Tarotun neden bir kehanet aracı olmadığını [tarot neden kehanet değildir](/tr/rehber/tarot-keine-vorhersage/) rehberinde ayrıntılı anlatıyoruz.
 
 ## Ücretli tarot yorumcularında uyarı işaretleri
 

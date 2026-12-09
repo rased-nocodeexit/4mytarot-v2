@@ -1,5 +1,5 @@
 ---
-title: Regina di Denari Tarocchi: come persona, sì o no e amore
+title: Regina di Denari nei tarocchi: persona, sì o no e amore
 metaDescription: La Regina di Denari risponde sì. Cosa rivela come persona e come sentimenti, e perché rovesciata in amore parla di chi cura tutti tranne se stesso.
 ---
 ## Simbolismo della Regina di Denari

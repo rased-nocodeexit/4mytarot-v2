@@ -1,7 +1,7 @@
 ---
 title: Kupaların Şövalyesi Tarot Maneviyat Anlamı ve Kalp Yolu
 metaDescription: Kupaların Şövalyesi tarot maneviyat anlamı, kalpten gelen ruhsal yolculuk, sezgi, kalp meditasyonu ve ters Kupaların Şövalyesi yorumu.
-reflectionQuestions: ["Ruhsal yolumda kalbimi en son ne zaman gerçekten açık tuttum?", "Sezgilerim bana son zamanlarda hangi mesajları fısıldıyor?", "Hissettiğim şefkat, insanlara davranışlarıma ne kadar yansıyor?", "Ruhsal hayallerimin hangisi gerçeklikle yüzleşmekten kaçmamın bir yolu olabilir?"]
+reflectionQuestions: ["Ruhsal yolumda kalbimi en son ne zaman gerçekten açık tuttum?", "Sezgilerim bana son zamanlarda hangi mesajları fısıldıyor?", "Hissettiğim şefkat, insanlara karşı davranışlarıma ne kadar yansıyor?", "Ruhsal hayallerimin hangisi gerçeklikle yüzleşmekten kaçmamın bir yolu olabilir?"]
 notMeanings: ["Kupaların Şövalyesi, ruhsallığın yalnızca güzel duygulardan ibaret olduğu anlamına gelmez.", "Her hissi ve rüyayı kesin bir ilahi işaret olarak yorumlaman gerektiği anlamına gelmez.", "Sana mucize vaat eden her öğretmene ya da öğretiye güvenmen gerektiği anlamına gelmez."]
 lifeSituations: ["Meditasyon yerine dua, şarkı ya da şükran gibi kalp merkezli bir pratiğe yöneldiğinde.", "Rüyaların ve sezgilerin alışılmadık derecede canlı ve anlamlı hale geldiğinde.", "Resim, müzik ya da yazı gibi yaratıcı bir uğraşın sana ruhsal bir derinlik kazandırdığında.", "Bir ruhsal öğretmen ya da topluluk seni büyülediğinde ve gerçeklik payını sorgulaman gerektiğinde."]
 ---
@@ -56,7 +56,7 @@ Bu konumda kart boş vaatlere karşı da uyarır. Hızlı aydınlanma ya da muci
 
 ## Kupaların Şövalyesi'nden Maneviyat İçin Tavsiye
 
-Kalbini açık tut, ama ayaklarını yerden kesme. Kupaların Şövalyesi'nin atı yavaş yürür; senin ruhsal yolun da acele gerektirmez. Duygularının peşinden git, ama onları gündelik hayatının içinde de sına: Hissettiğin şefkat, insanlara davranışına yansıyor mu?
+Kalbini açık tut, ama ayaklarını yerden kesme. Kupaların Şövalyesi'nin atı yavaş yürür; senin ruhsal yolun da acele gerektirmez. Duygularının peşinden git, ama onları gündelik hayatının içinde de sına: Hissettiğin şefkat, insanlara karşı davranışına yansıyor mu?
 
 Bir duygunun gerçek bir sezgi mi yoksa bir arzu mu olduğundan emin değilsen, ona zaman tanı. Gerçek sezgiler genellikle sakin ve ısrarlıdır; günler geçse de aynı yumuşaklıkla geri gelirler. Hayaller ise çoğu zaman ani bir heyecanla parlar ve hızla söner.
 

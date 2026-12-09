@@ -10,7 +10,7 @@ Cada elemento añade un matiz. En la tradición antigua, la salamandra era el an
 
 ## Sota de Varas invertida en el amor
 
-Invertida, la Sota de Varas en el amor suele hablar de chispas que prenden rápido y se apagan antes de dar calor. Si tienes pareja, puede reflejar una etapa en la que proponéis planes con mucho entusiasmo, como un viaje, unas clases de baile juntos o pintar el salón, y ninguno llega a hacerse realidad. También puede señalar que uno de los dos busca novedad fuera de la relación porque la rutina se le hace pesada, aunque no lo diga en voz alta. La carta no anuncia una ruptura; os invita a recordar qué os ilusionaba al principio y a elegir un plan pequeño que de verdad podáis cumplir este mes.
+Invertida, la Sota de Varas en el amor suele hablar de chispas que prenden rápido y se apagan antes de dar calor. Si tienes pareja, puede reflejar una etapa en la que se proponen planes con mucho entusiasmo, como un viaje, unas clases de baile juntos o pintar el salón, y ninguno llega a hacerse realidad. También puede señalar que uno de los dos busca novedad fuera de la relación porque la rutina se le hace pesada, aunque no lo diga en voz alta. La carta no anuncia una ruptura; invita a recordar qué ilusionaba a los dos al principio y a elegir juntos un plan pequeño que de verdad se pueda cumplir este mes.
 
 Si estás sin pareja, puede describir conversaciones en aplicaciones que arrancan con mucha energía y mueren al tercer día, o la costumbre de perder el interés en cuanto la otra persona deja de ser un misterio. A veces es miedo al compromiso disfrazado de curiosidad. Para la versión al derecho, lee [la Sota de Varas en el amor y la pasión de los comienzos](/es/guia/cartas/sota-de-varas-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta puede apuntar a un interés intermitente: mensajes intensos 
 
 ## Sota de Varas: ¿sí o no?
 
-**Sí** – la Sota de Varas dice que sí, con el gesto de quien levanta la mano para apuntarse. Responde especialmente bien a preguntas sobre empezar algo: «¿Me inscribo en el taller de cerámica?», «¿Le escribo yo primero?» o «¿Presento mi idea en la reunión del lunes?». Su sí es un permiso para probar, no una garantía de resultado, porque la carta habla del primer paso y no del último. Invertida, el sí se mantiene, aunque con una condición: comprueba que no te lanzas solo por aburrimiento y que tendrás tiempo para seguir cuando pase la emoción del arranque. Plantea tu propia pregunta en el [tarot sí o no online](/es/tarot-si-o-no/).
+**Sí**. La Sota de Varas dice que sí, con el gesto de quien levanta la mano para apuntarse. Responde especialmente bien a preguntas sobre empezar algo: «¿Me inscribo en el taller de cerámica?», «¿Le escribo yo primero?» o «¿Presento mi idea en la reunión del lunes?». Su sí es un permiso para probar, no una garantía de resultado, porque la carta habla del primer paso y no del último. Invertida, el sí se mantiene, aunque con una condición: comprueba que no te lanzas solo por aburrimiento y que tendrás tiempo para seguir cuando pase la emoción del arranque. Plantea tu propia pregunta en el [tarot sí o no online](/es/tarot-si-o-no/).
 
 ## Sota de Varas como carta del día
 

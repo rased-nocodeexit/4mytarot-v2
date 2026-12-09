@@ -22,7 +22,7 @@ Invertida, sugiere sentimientos inestables: hoy mucho interés, mañana distanci
 
 ## La Rueda de la Fortuna: ¿sí o no?
 
-**Sí** – La Rueda de la Fortuna da un sí ligado al momento oportuno: algo se mueve a tu favor y conviene aprovecharlo mientras dura. La imagen lo explica, porque la rueda está girando y Anubis va hacia arriba. Responde especialmente bien a preguntas de oportunidad: «¿Acepto esta propuesta que ha llegado de repente?», «¿Es buen momento para pedir el traslado?», «¿Vuelvo a intentarlo?». Invertida, la respuesta sigue siendo sí, pero más lenta: el giro llega cuando dejas de forzarlo o rompes un patrón repetido. Haz tu consulta en el [tarot sí o no online](/es/tarot-si-o-no/).
+**Sí**. La Rueda de la Fortuna da un sí ligado al momento oportuno: algo se mueve a tu favor y conviene aprovecharlo mientras dura. La imagen lo explica, porque la rueda está girando y Anubis va hacia arriba. Responde especialmente bien a preguntas de oportunidad: «¿Acepto esta propuesta que ha llegado de repente?», «¿Es buen momento para pedir el traslado?», «¿Vuelvo a intentarlo?». Invertida, la respuesta sigue siendo sí, pero más lenta: el giro llega cuando dejas de forzarlo o rompes un patrón repetido. Haz tu consulta en el [tarot sí o no online](/es/tarot-si-o-no/).
 
 ## La Rueda de la Fortuna como carta del día
 

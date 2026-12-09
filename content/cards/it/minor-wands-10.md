@@ -1,6 +1,6 @@
 ---
-title: Dieci di Bastoni Tarocchi: rovesciato in amore e sì o no
-metaDescription: Il Dieci di Bastoni tende al no: prima di aggiungere un impegno, chiede cosa puoi posare. Significato come sentimenti, come persona e rovesciato in amore.
+title: Dieci di Bastoni nei tarocchi: rovesciato in amore e sì o no
+metaDescription: Il Dieci di Bastoni tende al no: prima di aggiungere un impegno, chiede cosa puoi posare. Cosa dice come sentimenti, come persona e rovesciato in amore.
 ---
 ## Simbolismo del Dieci di Bastoni
 

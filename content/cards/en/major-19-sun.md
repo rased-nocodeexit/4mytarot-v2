@@ -4,7 +4,7 @@ metaDescription: The Sun is a clear yes card in tarot. See what it means as feel
 ---
 ## The Sun symbolism: what the card shows
 
-The Sun is card XIX in the classic Rider-Waite-Smith deck. In Pamela Colman Smith's 1909 drawing, a huge sun with a calm human face shines over a grey stone wall, and tall sunflowers rise above the top of it. In front of the wall, a naked child rides a white horse bareback, wearing a wreath and a red feather, and holds a large red banner out to one side.
+The Sun is card XIX in the classic Rider-Waite-Smith deck. In Pamela Colman Smith's 1909 drawing, a huge sun with a calm human face shines over a gray stone wall, and tall sunflowers rise above the top of it. In front of the wall, a naked child rides a white horse bareback, wearing a wreath and a red feather, and holds a large red banner out to one side.
 
 Nothing in this image hides. After the shadows of The Moon, the scene is lit from directly above, and the child's nakedness reads as openness: nothing to conceal, nothing to prove. The white horse suggests strength that is calm and willing rather than forced. The wall marks a protected garden, the space of what has been cultivated with care, and the child has ridden out in front of it into open ground. The sunflowers, grown tall behind the wall, show life that has had warmth and time to flourish. Even the banner is a gesture of showing rather than defending.
 
@@ -26,11 +26,11 @@ Reversed, The Sun may show feelings that are present but muted. They enjoy your 
 
 ## The Sun as your card of the day
 
-With The Sun as your card of the day, look for chances to be visible. A good idea you have been sitting on, a thank-you you meant to say, an achievement you were about to play down: today favours sharing it. A practical step: spend at least twenty minutes outside in daylight, and pay one sincere compliment out loud. When you want a fresh card, the [daily card](/en/daily-card/) is free to draw again tomorrow.
+With The Sun as your card of the day, look for chances to be visible. A good idea you have been sitting on, a thank-you you meant to say, an achievement you were about to play down: today favors sharing it. A practical step: spend at least twenty minutes outside in daylight, and pay one sincere compliment out loud. When you want a fresh card, the [daily card](/en/daily-card/) is free to draw again tomorrow.
 
 ## The Sun as a person
 
-As a person, The Sun describes someone whose good mood is contagious. When they walk into a room it seems lighter. They are direct, generous with encouragement and comfortable being themselves without much pretence. Their strengths are optimism, honesty and a gift for making others feel included. The shadow side shows when brightness becomes a rule. They may brush past other people's sadness with "look on the bright side", need to be the centre of attention, or find it hard to admit when they are struggling themselves. When the card stands for you, it asks whether your light also has room for a cloudy day.
+As a person, The Sun describes someone whose good mood is contagious. When they walk into a room it seems lighter. They are direct, generous with encouragement and comfortable being themselves without much pretence. Their strengths are optimism, honesty and a gift for making others feel included. The shadow side shows when brightness becomes a rule. They may brush past other people's sadness with "look on the bright side", need to be the center of attention, or find it hard to admit when they are struggling themselves. When the card stands for you, it asks whether your light also has room for a cloudy day.
 
 ## The Sun for health and wellbeing
 

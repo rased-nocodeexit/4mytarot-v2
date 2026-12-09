@@ -1,8 +1,8 @@
 ---
-title: Compatibilité des signes astrologiques : comment lire la comparaison
-metaDescription: Compatibilité entre deux signes du zodiaque : éléments, modes, signe solaire et lunaire, exemples de couples et limites de la comparaison.
+title: Compatibilité des signes astrologiques : lire la comparaison
+metaDescription: Compatibilité astrologique entre deux signes du zodiaque : éléments, modes, signes solaire et lunaire, exemples de couples et limites de la comparaison.
 ---
-La compatibilité des signes astrologiques compare deux signes solaires selon des critères classiques de l'astrologie occidentale : leur élément, leur mode (ou qualité) et leur planète maîtresse. Choisis deux signes plus haut, ou passe par le quiz avec les dates de naissance, et la comparaison te montre où les deux tempéraments se rejoignent et où ils frottent. Voici comment lire ce résultat.
+La compatibilité des signes astrologiques compare deux signes solaires selon des critères classiques de l'astrologie occidentale : leur élément, leur mode (ou qualité) et leur planète maîtresse. Choisis deux signes plus haut, ou passe par le quiz avec les dates de naissance, et la comparaison te montre où les deux tempéraments se rejoignent et où naissent les frictions. Voici comment lire ce résultat.
 
 ### Les quatre éléments
 
@@ -17,7 +17,7 @@ Deux signes du même élément se comprennent souvent sans beaucoup d'explicatio
 
 ### Les trois modes : cardinal, fixe, mutable
 
-Le mode décrit la manière d'agir. Les signes **cardinaux** (Bélier, Cancer, Balance, Capricorne) lancent les choses. Les signes **fixes** (Taureau, Lion, Scorpion, Verseau) tiennent la durée. Les signes **mutables** (Gémeaux, Vierge, Sagittaire, Poissons) s'adaptent. Deux signes cardinaux veulent souvent mener tous les deux ; deux signes fixes peuvent s'enliser dans un bras de fer ; deux signes mutables risquent de ne jamais trancher. Des modes différents se complètent souvent mieux.
+Le mode décrit la manière d'agir. Les signes **cardinaux** (Bélier, Cancer, Balance, Capricorne) lancent les choses. Les signes **fixes** (Taureau, Lion, Scorpion, Verseau) tiennent sur la durée. Les signes **mutables** (Gémeaux, Vierge, Sagittaire, Poissons) s'adaptent. Deux signes cardinaux veulent souvent mener tous les deux ; deux signes fixes peuvent s'enliser dans un bras de fer ; deux signes mutables risquent de ne jamais trancher. Des modes différents se complètent souvent mieux.
 
 ### Signe solaire et signe lunaire
 
@@ -33,4 +33,4 @@ La comparaison porte sur le signe solaire, c'est-à-dire la position du Soleil �
 
 ### Ce qu'une comparaison de signes ne dit pas
 
-Une comparaison de signes solaires est un point de départ, pas un verdict sur une relation. Elle ne tient compte ni de l'histoire de chacun, ni des valeurs, ni de la façon dont deux personnes communiquent vraiment. Le test en double aveugle de Shawn Carlson, publié dans Nature en 1985, n'a d'ailleurs trouvé aucun effet mesurable de l'astrologie. Utilise donc le résultat comme une conversation possible : « Tu te reconnais là-dedans ? Et moi ? » Le guide [Comprendre les douze signes du zodiaque](/fr/guide/sternzeichen-verstehen/) explique plus en détail ce que chaque signe représente.
+Une comparaison de signes solaires est un point de départ, pas un verdict sur une relation. Elle ne tient compte ni de l'histoire de chacun, ni des valeurs, ni de la façon dont deux personnes communiquent vraiment. Le test en double aveugle de Shawn Carlson, publié dans *Nature* en 1985, n'a d'ailleurs trouvé aucun effet mesurable de l'astrologie. Utilise donc le résultat comme point de départ d'une conversation : « Tu te reconnais là-dedans ? Et moi ? » Le guide [Comprendre les douze signes du zodiaque](/fr/guide/sternzeichen-verstehen/) explique plus en détail ce que chaque signe représente.

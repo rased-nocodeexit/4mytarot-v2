@@ -1,5 +1,5 @@
 ---
-title: Il Carro Tarocchi: sì o no, persona e rovesciato in amore
+title: Il Carro nei tarocchi: sì o no, persona, rovesciato in amore
 metaDescription: Il Carro nei tarocchi dice sì quando c'è una direzione chiara. Cosa indica come sentimenti, come carta dell'anno e quando, rovesciato, l'amore diventa una gara.
 ---
 ## Simbolismo del Carro

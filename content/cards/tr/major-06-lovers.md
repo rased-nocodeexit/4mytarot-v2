@@ -1,5 +1,5 @@
 ---
-title: Aşıklar Tarot: Duygular, Evet Hayır ve Ters Aşk Anlamı
+title: Aşıklar Kartı: Duygular, Evet/Hayır ve Ters Aşk Anlamı
 metaDescription: Aşıklar kartı evet/hayır sorusunda evet der. Duygular ve yıl kartı olarak anlamını, ters gelince ilişkide hangi seçimin ertelendiğini keşfet.
 ---
 ## Aşıklar kartının sembolleri

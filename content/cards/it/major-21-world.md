@@ -1,5 +1,5 @@
 ---
-title: Il Mondo Tarocchi: carta dell'anno e rovesciato in amore
+title: Il Mondo nei tarocchi: carta dell'anno e rovesciato in amore
 metaDescription: Il Mondo nei tarocchi indica sì. Cosa significa come sentimenti, come persona e carta dell'anno, e cosa resta in sospeso quando esce rovesciato in amore.
 ---
 ## Simbolismo del Mondo: cosa mostra la carta
@@ -30,11 +30,11 @@ Come carta del giorno, Il Mondo ti invita a portare a termine. Guarda le cose ch
 
 ## Il Mondo come persona
 
-Come persona, Il Mondo descrive qualcuno che si muove con naturalezza in ambienti diversi: parla con chiunque e si adatta a culture e contesti nuovi senza perdere il proprio centro. Porta a termine ciò che inizia e ha una visione d'insieme, capace di cogliere come si incastrano i pezzi di un progetto o di una famiglia. Le sue forze sono la maturità, la fiducia in sé e una calma che non nasce dall'indifferenza ma dall'esperienza. Il lato d'ombra: dopo un traguardo può sentirsi vuoto e cercare subito la sfida successiva, oppure faticare a tollerare ciò che resta imperfetto o incompiuto. Se la carta ti rappresenta, chiediti dove ti accontenti di un "quasi finito".
+Come persona, Il Mondo descrive qualcuno che si muove con naturalezza in ambienti diversi: parla con chiunque e si adatta a culture e contesti nuovi senza perdere il proprio centro. Porta a termine ciò che inizia e ha una visione d'insieme, capace di cogliere come si incastrano i pezzi di un progetto o di una famiglia. I suoi punti di forza sono la maturità, la fiducia in sé e una calma che non nasce dall'indifferenza ma dall'esperienza. Il lato d'ombra: dopo un traguardo può sentirsi vuoto e cercare subito la sfida successiva, oppure faticare a tollerare ciò che resta imperfetto o incompiuto. Se la carta ti rappresenta, chiediti dove ti accontenti di un "quasi finito".
 
 ## Il Mondo per salute e benessere
 
-Sul piano del benessere, Il Mondo parla di integrazione: corpo, mente e ritmi quotidiani che tornano a dialogare. Può indicare la fine di un periodo impegnativo e il bisogno di consolidare ciò che ti ha fatto bene, invece di cercare subito un nuovo programma. Le attività che uniscono movimento e piacere, come ballare, nuotare o camminare in un luogo nuovo, si accordano bene con l'immagine della figura danzante. Rovesciata, la carta suggerisce di non lasciare a metà le buone abitudini appena avviate. Tieni presente che si tratta di una chiave di riflessione e non di un parere medico: per i dubbi sulla salute rivolgiti a chi ti cura.
+Sul piano del benessere, Il Mondo parla di integrazione: corpo, mente e ritmi quotidiani che tornano a dialogare. Può indicare la fine di un periodo impegnativo e il bisogno di consolidare ciò che ti ha fatto bene, invece di cercare subito un nuovo programma. Le attività che uniscono movimento e piacere, come ballare, nuotare o camminare in un luogo nuovo, si accordano bene con l'immagine della figura danzante. Rovesciata, la carta suggerisce di non lasciare a metà le buone abitudini appena avviate. Tieni presente che si tratta di una chiave di riflessione e non di un parere medico: per i dubbi sulla salute rivolgiti al tuo medico.
 
 ## Il Mondo come carta dell'anno
 

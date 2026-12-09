@@ -6,11 +6,11 @@ metaDescription: La Sota de Oros responde sí en el tarot. Qué indica como sent
 
 En el clásico tarot Rider-Waite-Smith, dibujado por Pamela Colman Smith en 1909, la Sota de Oros muestra a una figura joven de pie en un prado verde salpicado de flores. Sostiene un único oro con ambas manos, a la altura del rostro, y lo contempla con total concentración, como si estudiara cada detalle. Detrás se extienden campos labrados, un pequeño grupo de árboles y, a lo lejos, una montaña.
 
-La escena es casi silenciosa, y ahí reside su mensaje. La moneda no se gasta ni se guarda: se observa. La Sota es la aprendiz del palo de tierra, alguien que todavía no domina el oficio pero quiere entender cómo funciona lo que tiene entre manos. Los surcos del campo indican que el terreno ya está preparado; falta sembrar y esperar. La montaña lejana sugiere una meta grande que se alcanzará por etapas, no de un salto. Como todas las sotas, esta carta se asocia también a mensajes y noticias, y en los Oros suelen ser concretos: una oferta de formación, una primera nómina, una propuesta de prácticas o la idea de un pequeño proyecto con margen para crecer.
+La escena es casi silenciosa, y ahí reside su mensaje. La moneda no se gasta ni se guarda: se observa. La Sota es la aprendiz del palo de tierra, alguien que todavía no domina el oficio pero quiere entender cómo funciona lo que tiene entre manos. Los surcos del campo indican que el terreno ya está preparado; falta sembrar y esperar. La montaña lejana sugiere una meta grande que se alcanzará por etapas, no de un salto. Como todas las sotas, esta carta se asocia también a mensajes y noticias, y en los Oros suelen ser concretos: una oferta de formación, un primer sueldo, una propuesta de prácticas o la idea de un pequeño proyecto con margen para crecer.
 
 ## Sota de Oros invertida en el amor
 
-En el terreno afectivo, la Sota de Oros invertida suele mostrar intenciones que no terminan de bajar a tierra. En pareja puede ser ese viaje que lleva meses en la lista sin que nadie reserve nada, o la promesa de buscar piso juntos que siempre se aplaza «hasta que las cosas se calmen». También puede reflejar una relación en la que uno de los dos sigue actuando como si estuviera empezando y evita las responsabilidades prácticas, como repartir gastos o sostener la rutina común.
+En el terreno afectivo, la Sota de Oros invertida suele mostrar intenciones que no terminan de bajar a tierra. En pareja puede ser ese viaje que lleva meses en la lista sin que nadie reserve nada, o la promesa de buscar casa juntos que siempre se aplaza «hasta que las cosas se calmen». También puede reflejar una relación en la que uno de los dos sigue actuando como si estuviera empezando y evita las responsabilidades prácticas, como repartir gastos o sostener la rutina común.
 
 Para quien está sin pareja, la carta invertida a veces describe conversaciones que nunca pasan de los mensajes, citas que se cancelan a última hora o la tendencia a investigar tanto a alguien en redes que no te das la oportunidad de conocerlo en persona. Otra lectura posible es la de una relación muy nueva que se enfría por falta de constancia. Un paso concreto, como proponer un día y una hora, vale más que mil planes. Para la versión al derecho, lee [la Sota de Oros en el amor](/es/guia/cartas/sota-de-oros-tarot-amor/).
 
@@ -50,7 +50,7 @@ Puede representar ambas cosas, y el resto de la tirada ayuda a ver cuál encaja.
 
 ### ¿Qué pasa si la Sota de Oros sale con el Ocho de Oros?
 
-Es una de las combinaciones más claras del palo. [El Ocho de Oros](/es/lexico/ocho-de-oros-tarot-lexikon/) representa la práctica repetida que conduce a la maestría, y la Sota aporta las ganas de aprender. Juntas hablan de una etapa de formación seria: un aprendizaje con alguien que sabe más, unas oposiciones, un curso técnico o un oficio nuevo. La combinación anima a valorar las horas de práctica aunque los resultados todavía no se vean.
+Es una de las combinaciones más claras del palo. [El Ocho de Oros](/es/lexico/ocho-de-oros-tarot-lexikon/) representa la práctica repetida que conduce a la maestría, y la Sota aporta las ganas de aprender. Juntas hablan de una etapa de formación seria: un aprendizaje con alguien que sabe más, la preparación de un examen exigente, un curso técnico o un oficio nuevo. La combinación anima a valorar las horas de práctica aunque los resultados todavía no se vean.
 
 ### ¿Es la Sota de Oros una buena carta para empezar un negocio?
 

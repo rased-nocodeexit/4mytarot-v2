@@ -2,7 +2,7 @@
 title: Draw a Tarot Card: Your Free One-Card Tarot Reading
 metaDescription: How the free one-card tarot reading works step by step, which questions suit a single card, what one card can and cannot show, and where to go next.
 ---
-When you draw a tarot card here, you get one card for one question you care about right now. It differs from the daily card: the daily card gives you a theme for the day, while this reading starts with a topic you choose and an issue you bring with you. No account and no prior knowledge are needed.
+When you draw a tarot card here, you get one card for one question you care about right now. That makes it different from the card of the day, which gives you a general theme for the day. This reading starts with a topic you choose and an issue you bring with you. No account and no prior knowledge are needed.
 
 ### How to draw a tarot card, step by step
 
@@ -22,7 +22,7 @@ One card works best with one clear, open question. Keep it about you and about s
 - **Family and surroundings:** "How can I make the conversation with my sister easier?"
 - **Spirituality and meaning:** "What gives me a sense of direction right now?"
 
-Questions like "Will he come back?" or "Will I get the job?" put the answer outside of you. Turning them into "What can I do?" makes the card far more useful.
+Questions like "Will he come back?" or "Will I get the job?" put the answer outside yourself. Turning them into "What can I do?" makes the card far more useful.
 
 ### What does my card mean?
 
@@ -39,12 +39,12 @@ Yes. The card and its orientation are chosen at random by the system. There is n
 ### What to do after your first card
 
 - For a fuller picture with several positions, try a [tarot reading with multiple cards](/en/reading/).
-- For a quick tendency on a concrete question, use the [yes or no tarot](/en/yes-no-tarot/).
+- For a quick read on a specific question, use the [yes or no tarot](/en/yes-no-tarot/).
 - To build a habit, draw a [daily tarot card](/en/daily-card/) each morning.
 
 ### Common questions
 
-**Is this one-card reading free?** Yes, drawing and reading your card costs nothing. Afterwards an optional Premium trial is offered, which you can simply ignore.
+**Is this one-card reading free?** Yes, drawing and reading your card costs nothing. Afterward, you may be offered an optional Premium trial, which you can simply ignore.
 
 **How often can I draw a card?** As often as you like, but one card per question gives the clearest result.
 

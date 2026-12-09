@@ -1,11 +1,11 @@
 ---
-title: Page de Coupes tarot décision : oui ou non, intuition et cœur
+title: Page de Coupes tarot décision : oui ou non et intuition
 metaDescription: Page de Coupes au tarot pour une décision : oui ou non, sens à l'endroit et à l'envers, et conseils pour choisir en écoutant ton intuition.
 reflectionQuestions: ["Que me dit mon intuition quand j'imagine chacune des options, avant que ma tête ne prenne le relais ?", "Quel message, rêve ou coïncidence récente pourrait éclairer ce choix ?", "Est-ce que je décide par envie sincère ou pour fuir une émotion inconfortable ?", "Quelle option nourrirait ma créativité et ma sensibilité sur le long terme ?"]
 notMeanings: ["Le Page de Coupes ne signifie pas que tu dois décider sur un coup de tête sans rien vérifier.", "Il ne signifie pas que ta décision est naïve ou vouée à l'échec parce qu'elle vient du cœur.", "Il ne signifie pas que quelqu'un d'autre doit choisir à ta place."]
 lifeSituations: ["Tu hésites à te lancer dans un projet artistique ou créatif à côté de ton travail.", "Tu reçois un message ou une invitation inattendue et tu ne sais pas si tu dois répondre.", "Tu dois choisir entre une option sûre et une option qui te touche davantage.", "Tu te demandes si tu dois exprimer tes sentiments à quelqu'un ou attendre encore."]
 ---
-Le Page de Coupes au tarot, dans une question de décision, t'invite à choisir avec ton intuition et ton cœur plutôt qu'avec un tableau de chiffres. Si tu cherches la signification du Page de Coupes pour une décision, retiens d'abord ceci : cette carte annonce un message émotionnel, une idée créative ou un ressenti subtil qui peut faire pencher la balance. Voici sa réponse en oui ou non, son sens à l'endroit et à l'envers, et des conseils concrets pour trancher.
+Le Page de Coupes au tarot, face à une décision, t'invite à choisir avec ton intuition et ton cœur plutôt qu'avec un tableau de chiffres. Si tu cherches la signification du Page de Coupes pour une décision, retiens d'abord ceci : cette carte annonce un message émotionnel, une idée créative ou un ressenti subtil qui peut faire pencher la balance. Voici sa réponse en oui ou non, son sens à l'endroit et à l'envers, et des conseils concrets pour trancher.
 
 ## Page de Coupes oui ou non : un oui doux et sincère
 
@@ -23,9 +23,9 @@ Les Coupes sont liées à l'élément eau, celui des émotions et de l'intuition
 
 À l'endroit, la carte dit que tu as souvent déjà la réponse en toi, mais que tu l'étouffes sous des analyses de risques. Le Page t'encourage à faire confiance à cette petite voix intérieure, à tes rêves, à tes pressentiments et à ces coïncidences qui semblent pointer dans une même direction.
 
-Il apporte aussi une énergie créative. Quand tu ne vois que deux options rigides, partir ou rester, il suggère qu'une troisième voie, plus originale, peut exister. Comme le poisson qui surgit de la coupe, l'idée la plus inattendue est parfois la meilleure.
+Il apporte aussi une énergie créative. Quand tu ne vois que deux options rigides (partir ou rester), il suggère qu'une troisième voie, plus originale, peut exister. Comme le poisson qui surgit de la coupe, l'idée la plus inattendue est parfois la meilleure.
 
-Enfin, le Page est un messager. Une information importante, souvent de nature affective, pourrait arriver bientôt. Avant de trancher, vérifie que ton choix résonne juste sur le plan émotionnel, pas seulement qu'il est « correct ».
+Enfin, le Page est un messager. Une information importante, souvent de nature affective, pourrait arriver bientôt. Avant de trancher, vérifie que ton choix sonne juste sur le plan émotionnel, pas seulement qu'il est « correct ».
 
 ## Situations de décision typiques avec le Page de Coupes
 
@@ -40,7 +40,7 @@ Dans chacun de ces cas, le Page te demande : laquelle des options te rend curieu
 
 ## Le Page de Coupes à l'envers dans une décision
 
-Lorsque le Page de Coupes est renversé, la prudence s'impose. Dans l'image, c'est comme si le poisson s'échappait de la coupe : l'émotion n'est plus maîtrisée et elle trouble ton jugement. La sensibilité devient hypersensibilité, et l'intuition peut se transformer en illusion.
+Lorsque le Page de Coupes est inversé, la prudence s'impose. Dans l'image, c'est comme si le poisson s'échappait de la coupe : l'émotion n'est plus maîtrisée et elle trouble ton jugement. La sensibilité devient hypersensibilité, et l'intuition peut se transformer en illusion.
 
 Demande-toi si tu décides par caprice, par vexation ou pour fuir une réalité inconfortable. Le Page à l'envers prévient que tes émotions actuelles sont peut-être trop instables pour servir de base à un engagement durable. Dans ce cas, la réponse tend vers « pas maintenant » plutôt que vers un oui franc.
 
@@ -50,7 +50,7 @@ Il peut aussi indiquer un blocage créatif ou la peur d'être vulnérable, qui t
 
 Pour utiliser l'énergie de cette carte dans ta décision, commence par écouter avant d'analyser. Quelques pistes :
 
-Imagine la version de toi à dix ans face à ce dilemme. Que dirait cet enfant curieux et spontané ? Sa réponse révèle souvent ce que tu désires vraiment.
+Imagine l'enfant de dix ans que tu étais face à ce dilemme. Que dirait-il, avec sa curiosité et sa spontanéité ? Sa réponse révèle souvent ce que tu désires vraiment.
 
 Tiens un petit journal pendant quelques jours. Note tes rêves, tes idées soudaines et les signes qui reviennent. Le Page de Coupes rappelle que ton subconscient travaille aussi la nuit.
 

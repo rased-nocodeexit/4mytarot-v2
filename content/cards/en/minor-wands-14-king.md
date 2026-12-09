@@ -10,13 +10,13 @@ Where the Queen of the same suit faces us directly, the King looks away towards 
 
 ## King of Wands reversed in love
 
-Reversed, the King of Wands in love often shows leadership that has turned into control. In a couple, one partner may set the plans, the pace and the rules, and stop asking for the other's view, deciding the holiday, the move and the budget and calling it "taking care of things". Another version is the reverse: a person who promised big things and lost interest in following through, leaving the other to carry the shared vision alone. Quick tempers and pride can make apologies rare on both sides.
+Reversed, the King of Wands in love often shows leadership that has turned into control. In a couple, one partner may set the plans, the pace and the rules, and stop asking for the other's view, deciding the holiday, the move and the budget and calling it "taking care of things". Another version is the opposite: a person who promised big things and lost interest in following through, leaving the other to carry the shared vision alone. Quick tempers and pride can make apologies rare on both sides.
 
 For singles, the reversed king may describe high standards that have turned rigid, or an attraction to partners who impress at first and dominate later. It can also point to you holding back from taking the lead in your own love life and waiting to be chosen. The card invites a balance of strength and listening. For the upright king's meaning in relationships, see [the King of Wands love meaning](/en/guide/cards/king-of-wands-tarot-love/).
 
 ## King of Wands as feelings
 
-If you ask what someone feels and draw the King of Wands, the card tends to describe serious, confident interest. The person may see a future with you and think in plans: travelling together, shared projects, introducing you to the people who matter in their life. Their feelings come with protectiveness and pride in you, and they are more likely to show them through action than through long emotional talks. There is passion here, but it burns more steadily than the Knight's.
+If you ask what someone feels and draw the King of Wands, the card tends to describe serious, confident interest. The person may see a future with you and think in plans: traveling together, shared projects, introducing you to the people who matter in their life. Their feelings come with protectiveness and pride in you, and they are more likely to show them through action than through long emotional talks. There is passion here, but it burns more steadily than the Knight's.
 
 Reversed, the king can point to feelings mixed with a need for control, or to someone who likes you but puts their ambitions first and has little time left to show it. Consider this a tendency and a starting point for reflection; how a person really feels becomes clear through what they say and do over time.
 

@@ -10,7 +10,7 @@ Laid over the whole scene are ten pentacles, arranged in the pattern of the Kabb
 
 ## Ten of Pentacles reversed in love
 
-Reversed, the Ten of Pentacles often shows a relationship that is carrying more than two people. For couples, that can mean money and family entangled with love: parents who helped with the deposit and now expect a say in the renovation, disagreement over whether to merge finances, or a family business that one partner is expected to take over. It can also be the quieter question of whose traditions count. Which family gets Christmas, which surname the children carry, whose way of handling money is "normal".
+Reversed, the Ten of Pentacles often shows a relationship that is carrying more than two people. For couples, that can mean money and family entangled with love: parents who helped with the deposit and now expect a say in the renovation, disagreement over whether to merge finances, or a family business that one partner is expected to take over. It can also be the quieter question of whose traditions count: which family gets Christmas, which surname the children carry, whose way of handling money is "normal".
 
 For singles, the reversed card can point to dating with a checklist inherited from home, or to holding back because a past family break-up still shapes what feels safe. None of this is a sentence on the relationship. The card invites you to separate what you want from what you were raised to want, and to talk about money before it becomes a fight. The upright view, where love grows into a shared and lasting home, is described in [the Ten of Pentacles love meaning](/en/guide/cards/ten-of-pentacles-tarot-love/).
 
@@ -18,7 +18,7 @@ For singles, the reversed card can point to dating with a checklist inherited fr
 
 If you ask "how do they feel about me?" and the Ten of Pentacles appears, the card tends to describe someone who is thinking long term. The person may picture you at their family table, wonder what a shared home would look like, or quietly test whether your values about money and family fit theirs. These feelings are less about butterflies and more about belonging: they see you as someone to build with. That can feel unromantic if you hoped for passion, yet it is a serious form of affection.
 
-Reversed, the card can suggest feelings that are real but complicated by outside pressure, such as worry about how their family will react or doubts about financial security. Read this as a tendency worth exploring together, not as a window into another person's mind.
+Reversed, the card can suggest feelings that are real but complicated by outside pressure, such as worry about how their family will react or doubts about financial security. Read this as a possibility worth exploring together, not as a window into another person's mind.
 
 ## Ten of Pentacles: yes or no?
 

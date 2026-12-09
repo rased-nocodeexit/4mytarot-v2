@@ -1,6 +1,6 @@
 ---
-title: Tigre, signe chinois : tempérament, relations et années de naissance
-metaDescription: Le Tigre du zodiaque chinois en détail : courage, impulsivité, affinités amoureuses, style de travail, années du Tigre avec leur élément et pistes de réflexion pour 2026.
+title: Signe chinois du Tigre : caractère, amour et années
+metaDescription: Le Tigre en astrologie chinoise : courage, impulsivité, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Tigre, troisième signe du zodiaque chinois, est celui du courage et de l'élan. Dans la culture chinoise, il est vu comme un protecteur capable d'éloigner le malheur, et les personnes nées sous ce signe gardent quelque chose de cette énergie : elles avancent, défendent, entraînent les autres. Avec le Tigre, les choses restent rarement tièdes.
 
@@ -8,7 +8,7 @@ Le Tigre, troisième signe du zodiaque chinois, est celui du courage et de l'él
 
 Si tu es Tigre, tu n'attends généralement pas qu'on te donne la permission. Tu te lances dans un nouveau sport, tu prends la parole en réunion quand une décision te paraît injuste, tu proposes un voyage improvisé le vendredi soir. Ton enthousiasme est contagieux, et les gens te suivent volontiers, parfois sans savoir exactement où.
 
-Le Tigre a un sens aigu de la justice. Il prend la défense d'un collègue mis à l'écart ou d'un ami critiqué en son absence. Il dit ce qu'il pense, sans détour, et apprécie qu'on fasse de même avec lui. Son indépendance est essentielle : il préfère se tromper par lui-même plutôt que réussir en suivant aveuglément les consignes d'un autre.
+Le Tigre a un sens aigu de la justice. Il prend la défense d'un collègue mis à l'écart ou d'un ami critiqué en son absence. Il dit ce qu'il pense, sans détour, et apprécie qu'on fasse de même avec lui. Son indépendance est essentielle : il préfère se tromper par lui-même plutôt que de réussir en suivant aveuglément les consignes d'un autre.
 
 ### L'impatience et le besoin d'avoir raison
 
@@ -20,9 +20,9 @@ Le Tigre peut aussi confondre force et invulnérabilité. Il montre rarement ses
 
 En amour, le Tigre est passionné et généreux. Il aime intensément, surprend, s'investit sans compter au début d'une relation. Il a pourtant besoin d'espace : un partenaire trop possessif ou qui veut tout planifier à sa place le fait fuir. Ce qu'il cherche, c'est un complice d'aventure qui reste lui-même.
 
-Ses meilleures correspondances sont le [Dragon](/fr/zodiaque-chinois/dragon/), le [Cheval](/fr/zodiaque-chinois/cheval/) et le [Cochon](/fr/zodiaque-chinois/cochon/). Le Cheval partage son goût de la liberté et du mouvement : ensemble, ils avancent sans se freiner. Le Cochon, chaleureux et indulgent, adoucit les angles du Tigre et lui offre un foyer où il peut baisser la garde. Le Dragon, lui, rivalise d'énergie et d'ambition, ce qui stimule les deux.
+Ses meilleures affinités sont le [Dragon](/fr/zodiaque-chinois/dragon/), le [Cheval](/fr/zodiaque-chinois/cheval/) et le [Cochon](/fr/zodiaque-chinois/cochon/). Le Cheval partage son goût de la liberté et du mouvement : ensemble, ils avancent sans se freiner. Le Cochon, chaleureux et indulgent, adoucit les angles du Tigre et lui offre un foyer où il peut baisser la garde. Le Dragon, lui, rivalise d'énergie et d'ambition, ce qui stimule les deux.
 
-Les affinités sont plus complexes avec le Buffle, un autre Tigre, le Serpent et le Singe. Deux Tigres se disputent facilement le premier rôle. Le Singe, son opposé sur la roue, aime jouer avec les règles là où le Tigre les affronte de face, ce qui crée vite de l'agacement mutuel. Pour explorer ces combinaisons en détail, consulte la [comparaison des signes du zodiaque chinois](/fr/comparaison-zodiaque-chinois/).
+Les relations sont plus complexes avec le Buffle, un autre Tigre, le Serpent et le Singe. Deux Tigres se disputent facilement le premier rôle. Le Singe, son opposé sur la roue, aime jouer avec les règles là où le Tigre les affronte de face, ce qui crée vite de l'agacement mutuel. Pour explorer ces combinaisons en détail, consulte la [comparaison des signes du zodiaque chinois](/fr/comparaison-zodiaque-chinois/).
 
 ### Travail et argent
 
@@ -32,7 +32,7 @@ Avec l'argent, il est plutôt généreux et parfois impulsif. Il peut dépenser 
 
 ### Années du Tigre et éléments
 
-Voici les années du Tigre de 1924 à 2032 :
+Voici les années du Tigre entre 1924 et 2032, avec leur élément :
 
 - 1926 – Tigre de Feu
 - 1938 – Tigre de Terre
@@ -50,11 +50,11 @@ Le Nouvel An chinois tombe chaque année à une date différente, entre le 21 ja
 
 L'année du Cheval de Feu a débuté le 17 février 2026 ; elle laissera place à la Chèvre de Feu le 6 février 2027. Le Cheval compte parmi les signes compatibles du Tigre, et cette année peut donc se vivre comme un climat familier, rapide et tourné vers le mouvement. Justement parce que ce rythme te convient, la question utile est peut-être celle de la direction : qu'est-ce qui mérite vraiment ton énergie ? Le Feu de l'année peut aussi amplifier ton impatience ; prendre le temps de finir ce que tu as commencé reste une bonne boussole. L'[horoscope chinois](/fr/horoscope-chinois/) et l'[analyse de compatibilité Est-Ouest](/fr/analyse-compatibilite/) t'offrent d'autres angles pour réfléchir.
 
-### Le Tigre dans l'année de la Chèvre de Feu 2027
+### Le Tigre en 2027, année de la Chèvre de Feu
 
 L'année de la Chèvre de Feu commence le 6 février 2027 et s'achève le 25 janvier 2028. Pour le Tigre, le changement de décor est net : après une année du Cheval rapide et familière, voici une année de Feu yin, plus intérieure, qui privilégie la patience, le soin et la création plutôt que la conquête. Le Tigre ne figure ni dans le trio d'harmonie de la Chèvre, ni parmi ses oppositions classiques ; l'année ne lui impose donc pas de thème particulier, elle lui propose surtout un autre tempo.
 
-Ce tempo peut te frustrer au début. Les décisions prennent du temps, les autres veulent discuter avant d'agir, les projets mûrissent lentement. Une question utile pour toi : que se passe-t-il quand tu n'es pas le premier à te lancer ? Parfois, laisser quelqu'un d'autre ouvrir la voie révèle des talents que ton élan aurait recouverts.
+Ce tempo peut te frustrer au début. Les décisions prennent du temps, les autres veulent discuter avant d'agir, les projets mûrissent lentement. Une question utile pour toi : que se passe-t-il quand tu n'es pas le premier à te lancer ? Parfois, laisser quelqu'un d'autre ouvrir la voie révèle des talents que ton élan aurait éclipsés.
 
 En amour, la Chèvre met en avant la tendresse et le quotidien partagé plutôt que l'aventure. Le Tigre, généreux mais parfois moins présent quand l'intensité retombe, peut explorer une forme d'attention plus discrète : être là un mardi soir ordinaire, pas seulement pour les grands moments.
 

@@ -4,13 +4,13 @@ metaDescription: Justice answers maybe: it depends on the facts. See what it mea
 ---
 ## Justice symbolism: what the card shows
 
-Justice is card XI in the classic Rider-Waite-Smith deck, illustrated by Pamela Colman Smith in 1909. A crowned figure in a red robe sits on a throne between two grey pillars, with a purple veil hanging behind. In the right hand a double-edged sword points straight up; the left hand holds a pair of scales. The figure looks directly at you.
+Justice is card XI in the classic Rider-Waite-Smith deck, illustrated by Pamela Colman Smith in 1909. A crowned figure in a red robe sits on a throne between two gray pillars, with a purple veil hanging behind. In the right hand a double-edged sword points straight up; the left hand holds a pair of scales. The figure looks directly at you.
 
 Unlike the familiar statue of Lady Justice in front of many courthouses, this figure wears no blindfold. Justice here is not blind; it sees the facts clearly and asks you to do the same. The scales weigh what has happened, and the sword turns that weighing into a decision. Because the blade is double-edged, it cuts both ways: every decision has consequences for everyone involved, including the person who makes it. The pillars recall those of The High Priestess, yet the mood is very different. Where she guards a mystery, Justice sits in the open and asks for an honest account.
 
 ## Justice reversed in love
 
-Reversed, Justice in love often shows a relationship that has tipped out of balance. One partner may carry most of the household, the planning or the emotional work, while the other hardly notices. Couples sometimes slip into keeping score: who apologised last, who paid for what, who gave up more. Secrets and half-truths can belong here too, such as an unmentioned debt or contact with an ex that is downplayed. Little by little they erode the trust the relationship depends on.
+Reversed, Justice in love often shows a relationship that has tipped out of balance. One partner may carry most of the household, the planning or the emotional work, while the other hardly notices. Couples sometimes slip into keeping score: who apologized last, who paid for what, who gave up more. Secrets and half-truths can belong here too, such as an unmentioned debt or contact with an ex that is downplayed. Little by little they erode the trust the relationship depends on.
 
 For singles, the reversed card may point to an old relationship that still feels unresolved, with blame that has not settled, or to judging new people by a strict checklist rather than by who they are. The card asks for an honest look at your own part as well as theirs. A useful first step is to name one thing that feels unfair and say it calmly. For the upright meaning, see [Justice in love](/en/guide/cards/justice-tarot-love/).
 
@@ -58,4 +58,4 @@ The two names sound alike, which causes confusion. Justice is about weighing fac
 
 ### What does Justice reversed mean at work?
 
-At work, the reversed card often points to unfair treatment or unclear rules: credit taken for your work, a promotion decided on favouritism, or an agreement that was never put in writing. It can also ask whether you have cut corners yourself. The card invites you to document facts and address the issue through fair channels. For the upright career meaning, see [Justice in your career](/en/guide/cards/justice-tarot-career/).
+At work, the reversed card often points to unfair treatment or unclear rules: credit taken for your work, a promotion decided by favouritism, or an agreement that was never put in writing. It can also ask whether you have cut corners yourself. The card invites you to document facts and address the issue through fair channels. For the upright career meaning, see [Justice in your career](/en/guide/cards/justice-tarot-career/).

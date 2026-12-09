@@ -1,5 +1,5 @@
 ---
-title: Quattro di Coppe Tarocchi: sentimenti, rovesciato e sì o no
+title: Quattro di Coppe nei tarocchi: sentimenti e sì o no
 metaDescription: Il Quattro di Coppe risponde forse. Cosa dice come sentimenti, come persona e rovesciato in amore, quando la noia lascia spazio al risveglio.
 ---
 ## Simbolismo del Quattro di Coppe
@@ -12,7 +12,7 @@ Ogni elemento racconta una chiusura. Le braccia incrociate sono il gesto di chi 
 
 Rovesciato, il Quattro di Coppe in amore segna spesso la fine di un torpore. Dopo settimane in cui tutto sembrava piatto, qualcosa si rimette in moto: torni a notare il partner, ti viene voglia di proporre un viaggio, di cambiare la routine del sabato sera. Nella coppia può essere il momento giusto per dire «mi manchi», anche se vivete sotto lo stesso tetto. La carta ha però anche un altro lato: se l'apatia si prolunga, rischia di diventare un modo per non decidere, né restare davvero né andarsene.
 
-Per chi è single, la carta capovolta invita ad alzare lo sguardo. Forse hai rifiutato inviti per abitudine, o hai stabilito in anticipo che «tanto non c'è nessuno di interessante». Il Quattro rovesciato suggerisce di accettare almeno una proposta che di solito scarteresti, senza aspettative, solo per vedere che cosa succede. Il quadro completo della carta dritta si trova nella guida [il Quattro di Coppe in amore](/it/guida/carte/quattro-di-coppe-tarot-amore/).
+Per chi è single, la carta rovesciata invita ad alzare lo sguardo. Forse hai rifiutato inviti per abitudine, o hai stabilito in anticipo che «tanto non c'è nessuno di interessante». Il Quattro rovesciato suggerisce di accettare almeno una proposta che di solito scarteresti, senza aspettative, solo per vedere che cosa succede. Il quadro completo della carta dritta si trova nella guida al [Quattro di Coppe in amore](/it/guida/carte/quattro-di-coppe-tarot-amore/).
 
 ## Quattro di Coppe come sentimenti
 
@@ -54,4 +54,4 @@ Con [L'Eremita](/it/lessico/l-eremita-tarot-lexikon/) il tema del ritiro si fa p
 
 ### Il Quattro di Coppe è una carta negativa?
 
-Non necessariamente. Descrive una pausa, e le pause hanno un valore: permettono di capire che cosa non ti soddisfa più e che cosa desideri davvero. Diventa problematica quando la chiusura si prolunga e fa perdere occasioni reali. In una scelta, la carta suggerisce di non decidere per noia né per inerzia; la guida [il Quattro di Coppe nelle decisioni](/it/guida/carte/quattro-di-coppe-tarot-decisione/) approfondisce questo aspetto.
+Non necessariamente. Descrive una pausa, e le pause hanno un valore: permettono di capire che cosa non ti soddisfa più e che cosa desideri davvero. Diventa problematica quando la chiusura si prolunga e fa perdere occasioni reali. In una scelta, la carta suggerisce di non decidere per noia né per inerzia; la guida al [Quattro di Coppe nelle decisioni](/it/guida/carte/quattro-di-coppe-tarot-decisione/) approfondisce questo aspetto.

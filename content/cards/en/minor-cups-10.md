@@ -10,7 +10,7 @@ The rainbow is the oldest symbol in the scene: a sign of peace after a storm, wh
 
 ## Ten of Cups reversed in love
 
-Reversed, the Ten of Cups in love often shows the distance between the picture and the reality. A couple may agree on loving each other and still disagree about the big frame: where to live, whether to have children, how much time belongs to each family. Sometimes the trouble is keeping up appearances, smiling through the family barbecue and arguing in the car on the way home. Blended families, holidays split between households and in-laws with strong opinions can all show up here.
+Reversed, the Ten of Cups in love often shows the distance between the picture and the reality. A couple may be sure of their love for each other and still disagree about the bigger picture: where to live, whether to have children, how much time belongs to each family. Sometimes the trouble is keeping up appearances, smiling through the family barbecue and arguing in the car on the way home. Blended families, holidays split between households and in-laws with strong opinions can all show up here.
 
 For singles, the reversed card can reflect comparison: everyone around you seems to be moving in, getting engaged or posting baby photos, and your own timeline starts to feel like a test you are failing. It may also point to an ideal of family taken from films rather than from life. The card invites you to describe what "home" would honestly mean for you. The upright side is in [the Ten of Cups love meaning and lasting happiness](/en/guide/cards/ten-of-cups-tarot-love/).
 
@@ -46,7 +46,7 @@ For wellbeing, the Ten of Cups highlights how much your home life shapes your en
 
 ### Does the Ten of Cups mean marriage or children?
 
-Many people read it that way, because the card shows a couple, two children and a house. The card itself does not predict a wedding or a birth. It reflects emotional readiness and a sense of belonging, which can grow in many forms of family: a couple without children, close friends, a patchwork household. If marriage or children are on your mind, the card invites you to talk openly about what you each want.
+Many people read it that way, because the card shows a couple, two children and a house. The card itself does not predict a wedding or a birth. It reflects emotional readiness and a sense of belonging, which can grow in many forms of family: a couple without children, close friends, a blended household. If marriage or children are on your mind, the card invites you to talk openly about what you each want.
 
 ### What is the difference between the Ten of Cups and the Four of Wands?
 

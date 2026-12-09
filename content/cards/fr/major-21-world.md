@@ -1,5 +1,5 @@
 ---
-title: Le Monde Tarot : carte de l'année, sentiments, amour inversé
+title: Le Monde Tarot : carte de l'année, sentiments, inversé
 metaDescription: Le Monde répond oui au tarot oui ou non. Ce qu'il dit des sentiments, d'une année de bilan et, inversé en amour, d'une histoire qui tarde à se conclure.
 ---
 ## Symbolisme du Monde
@@ -22,7 +22,7 @@ Tirer le Monde à la question « que ressent cette personne pour moi ? » évoqu
 
 ## Le Monde : oui ou non ?
 
-**Oui** – le Monde répond par un oui d'aboutissement. La couronne fermée montre qu'un cycle arrive à son terme : les efforts fournis ont préparé le terrain, et la réponse va dans ton sens. Inversée, la carte garde ce oui, mais elle signale qu'il manque les derniers pour cent : une signature, une conversation finale, un dossier à boucler avant que tout se mette en place. Elle convient très bien aux questions de fin de parcours ou d'ouverture vers l'extérieur, par exemple « Est-ce le bon moment pour terminer ce projet ? » ou « Dois-je accepter ce poste à l'étranger ? ». Tu peux formuler la tienne sur le [tarot oui ou non](/fr/tarot-oui-non/).
+**Oui** – le Monde répond par un oui d'aboutissement. La couronne fermée montre qu'un cycle arrive à son terme : les efforts fournis ont préparé le terrain, et la réponse va dans ton sens. Inversée, la carte garde ce oui, mais elle signale qu'il reste la dernière ligne droite : une signature, une conversation finale, un dossier à boucler avant que tout se mette en place. Elle convient très bien aux questions de fin de parcours ou d'ouverture vers l'extérieur, par exemple « Est-ce le bon moment pour terminer ce projet ? » ou « Dois-je accepter ce poste à l'étranger ? ». Tu peux formuler la tienne sur le [tarot oui ou non](/fr/tarot-oui-non/).
 
 ## Le Monde comme carte du jour
 
@@ -30,11 +30,11 @@ Le Monde comme carte du jour met l'accent sur ce que tu peux terminer aujourd'hu
 
 ## Le Monde en tant que personne
 
-En tant que personne, le Monde décrit quelqu'un qui a intégré beaucoup d'expériences et se sent à l'aise dans des milieux très différents. Cette personne a souvent voyagé, au sens propre ou intérieur, et en garde une vision large et nuancée. Elle sait faire la synthèse, relier les idées des autres et conclure un projet que tout le monde croyait enlisé. Sa sérénité inspire confiance. Son côté ombre : viser sans cesse le prochain horizon sans savourer ce qui est accompli, ou au contraire s'installer dans un confort qui ne la met plus au défi. Si la carte te décrit, demande-toi ce que tu as vraiment fini, et ce que tu fais semblant d'avoir clos.
+En tant que personne, le Monde décrit quelqu'un qui a intégré beaucoup d'expériences et se sent à l'aise dans des milieux très différents. Cette personne a souvent voyagé, au sens propre ou intérieur, et en garde une vision large et nuancée. Elle sait faire la synthèse, relier les idées des autres et conclure un projet que tout le monde croyait enlisé. Sa sérénité inspire confiance. Sa part d'ombre : viser sans cesse le prochain horizon sans savourer ce qui est accompli, ou au contraire s'installer dans un confort qui ne la met plus au défi. Si la carte te décrit, demande-toi ce que tu as vraiment fini, et ce que tu fais semblant d'avoir clos.
 
 ## Le Monde : santé et bien-être
 
-Pour le bien-être, le Monde parle d'équilibre global : sommeil, mouvement, alimentation et vie sociale qui fonctionnent ensemble plutôt qu'en concurrence. Il peut aussi accompagner la fin d'un long effort, comme un examen, une course préparée pendant des mois ou un gros projet, et rappeler que le corps a besoin d'une vraie récupération après l'aboutissement. Le petit creux qui suit un objectif atteint est fréquent ; laisse-lui du temps. Cette carte nourrit la réflexion, elle ne remplace pas une consultation : en cas de doute sur ta santé, vois un médecin.
+Pour le bien-être, le Monde parle d'équilibre global : sommeil, mouvement, alimentation et vie sociale qui fonctionnent ensemble plutôt qu'en concurrence. Il peut aussi accompagner la fin d'un long effort, comme un examen, une course préparée pendant des mois ou un gros projet, et rappeler que le corps a besoin d'une vraie récupération après l'aboutissement. Le petit creux qui suit un objectif atteint est fréquent ; laisse-lui du temps. Cette carte nourrit la réflexion, elle ne remplace pas une consultation : en cas de doute sur ta santé, parles-en à un médecin.
 
 ## Le Monde comme carte de l'année
 

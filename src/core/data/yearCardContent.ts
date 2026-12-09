@@ -156,7 +156,7 @@ const en: YearCardCopy = {
     'Read your card in the lexicon and note the two or three keywords that speak to you.',
     'Keep the card as an image or note where you see it often – in your journal, for example.',
     'At the start of each month, look back briefly: where did the card’s theme show up?',
-    'Draw a daily card as well when you want a concrete prompt for everyday life.',
+    'Draw a card of the day as well when you want a concrete prompt for everyday life.',
   ],
   faq: [
     {
@@ -165,7 +165,7 @@ const en: YearCardCopy = {
     },
     {
       q: 'Why doesn’t my birth year count?',
-      a: 'The year card is about one particular calendar year, so you add your birthday (day and month) to the number of that year. Your birth year is used for a different card: your life or soul card.',
+      a: 'The year card is about one particular calendar year, so you add your birthday (day and month) to the number of that year. Your birth year is used for different cards: your birth cards (personality and soul card).',
     },
     {
       q: 'Does the year card start on New Year’s Day or on my birthday?',
@@ -179,7 +179,7 @@ const en: YearCardCopy = {
 }
 
 const es: YearCardCopy = {
-  title: 'Carta del año tarot {year} – calcular gratis y al instante',
+  title: 'Carta del año del tarot {year}: calcúlala gratis al instante',
   description:
     'Calcula gratis tu carta del año del tarot {year} con tu cumpleaños, sin registro. Con el significado de las 22 cartas del año y la carta general de {year}.',
   h1: 'Calcula tu carta del año del tarot {year}',
@@ -191,7 +191,7 @@ const es: YearCardCopy = {
   readMore: 'Más sobre {card} en el léxico del tarot',
   universalTitle: 'La carta del año {year}: {card}',
   universalText:
-    'Al margen de los cumpleaños, cada año tiene también su propia carta: sumas las cifras del año. Para {year} el resultado es {card}. Describe el ambiente que todos compartimos, mientras que tu carta del año personal muestra cómo lo vives tú.',
+    'Al margen de los cumpleaños, cada año tiene también su propia carta: basta con sumar las cifras del año. Para {year} el resultado es {card}. Describe el ambiente que todos compartimos, mientras que tu carta del año personal muestra cómo lo vives tú.',
   howTitle: 'Cómo se calcula la carta del año',
   how: [
     'Suma tu cumpleaños (día y mes) al número del año que te interesa. Tu año de nacimiento no cuenta.',
@@ -240,7 +240,7 @@ const es: YearCardCopy = {
     },
     {
       q: '¿Por qué no cuenta mi año de nacimiento?',
-      a: 'La carta del año se refiere a un año concreto del calendario; por eso sumas tu cumpleaños (día y mes) al número de ese año. Con tu año de nacimiento se calcula otra carta: tu carta de vida o carta del alma.',
+      a: 'La carta del año se refiere a un año concreto del calendario; por eso sumas tu cumpleaños (día y mes) al número de ese año. Con tu año de nacimiento se calcula otra carta: tu carta de nacimiento, también llamada carta de vida.',
     },
     {
       q: '¿La carta del año empieza el 1 de enero o en mi cumpleaños?',
@@ -254,7 +254,7 @@ const es: YearCardCopy = {
 }
 
 const it: YearCardCopy = {
-  title: 'Carta dell’anno tarocchi {year}: calcolala gratis subito',
+  title: 'Carta dell’anno dei tarocchi {year}: calcolala gratis',
   description:
     'Calcola gratis la tua carta dell’anno dei tarocchi {year} dal compleanno, senza registrazione. Con il significato delle 22 carte dell’anno e la carta del {year}.',
   h1: 'Calcola la tua carta dell’anno dei tarocchi {year}',
@@ -276,7 +276,7 @@ const it: YearCardCopy = {
     'Esempio: compleanno il 14 marzo, anno 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → La Ruota della Fortuna.',
   listTitle: 'Tutte le 22 carte dell’anno e il loro tema',
   listIntro:
-    'Ogni carta dell’anno mette l’accento su un tema. Non predice cosa succederà: ti invita a portarlo con te, in modo consapevole, per tutto l’anno.',
+    'Ogni carta dell’anno mette l’accento su un tema. Non prevede cosa succederà: ti invita a portarlo con te, in modo consapevole, per tutto l’anno.',
   themes: [
     'Un anno di partenze: provare cose nuove senza sapere già tutto.',
     'Un anno di realizzazione: hai più strumenti di quanto pensi, ora si tratta di usarli.',
@@ -315,7 +315,7 @@ const it: YearCardCopy = {
     },
     {
       q: 'Perché il mio anno di nascita non conta?',
-      a: 'La carta dell’anno riguarda un preciso anno solare: per questo sommi il tuo compleanno (giorno e mese) al numero di quell’anno. Con l’anno di nascita si calcola invece un’altra carta: la carta della vita o carta dell’anima.',
+      a: 'La carta dell’anno riguarda un preciso anno solare: per questo sommi il tuo compleanno (giorno e mese) al numero di quell’anno. Con l’anno di nascita si calcola invece la carta di nascita, detta anche carta della vita.',
     },
     {
       q: 'La carta dell’anno vale da Capodanno o dal mio compleanno?',
@@ -351,7 +351,7 @@ const fr: YearCardCopy = {
     'Exemple : anniversaire le 14 mars, année 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → La Roue de Fortune.',
   listTitle: 'Les 22 cartes de l’année et leur thème',
   listIntro:
-    'Chaque carte de l’année met l’accent sur un thème. Elle ne prédit pas ce qui va arriver : elle t’invite à porter ce thème consciemment tout au long de l’année.',
+    'Chaque carte de l’année met l’accent sur un thème. Elle ne prédit pas ce qui va arriver : elle t’invite à vivre ce thème en conscience tout au long de l’année.',
   themes: [
     'Une année de départ : essayer du nouveau sans tout savoir d’avance.',
     'Une année de concrétisation : tu as plus d’outils que tu ne le crois, c’est le moment de t’en servir.',
@@ -381,7 +381,7 @@ const fr: YearCardCopy = {
     'Lis la signification de ta carte dans le lexique et note les deux ou trois mots-clés qui te parlent.',
     'Garde la carte, en image ou en note, là où tu la vois souvent, par exemple dans ton journal.',
     'Au début de chaque mois, fais un bref retour en arrière : où le thème de la carte s’est-il manifesté ?',
-    'Tire en plus une carte du jour quand tu cherches une impulsion concrète au quotidien.',
+    'Tire en plus une carte du jour quand tu cherches une piste concrète pour ta journée.',
   ],
   faq: [
     {
@@ -390,7 +390,7 @@ const fr: YearCardCopy = {
     },
     {
       q: 'Pourquoi mon année de naissance ne compte-t-elle pas ?',
-      a: 'La carte de l’année concerne une année civile précise : tu additionnes donc ton anniversaire (jour et mois) au nombre de cette année. Ton année de naissance sert à calculer une autre carte : ta carte de vie ou carte de l’âme.',
+      a: 'La carte de l’année concerne une année civile précise : tu additionnes donc ton anniversaire (jour et mois) au nombre de cette année. Ton année de naissance sert à calculer d’autres cartes : tes cartes de naissance (carte de personnalité et carte de l’âme).',
     },
     {
       q: 'La carte de l’année commence-t-elle au Nouvel An ou à mon anniversaire ?',
@@ -426,7 +426,7 @@ const tr: YearCardCopy = {
     'Örnek: doğum günü 14 Mart, yıl 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Kader Çarkı.',
   listTitle: '22 yıl kartı ve temaları',
   listIntro:
-    'Her yıl kartı bir odak noktası belirler. Ne olacağını önceden söylemez; seni bir temayı yıl boyunca bilinçli olarak taşımaya davet eder.',
+    'Her yıl kartı bir odak noktası belirler. Ne olacağını önceden söylemez; seni bir temayı yıl boyunca bilinçli olarak aklında tutmaya davet eder.',
   themes: [
     'Yola çıkış yılı: her şeyi bilmeden yeni şeyler denemek.',
     'Harekete geçme yılı: sandığından fazla aracın var, şimdi onları kullanma zamanı.',
@@ -465,11 +465,11 @@ const tr: YearCardCopy = {
     },
     {
       q: 'Doğum yılım neden hesaba katılmıyor?',
-      a: 'Yıl kartı belirli bir takvim yılıyla ilgilidir; bu yüzden doğum gününü (gün ve ay) o yılın sayısıyla toplarsın. Doğum yılın ise başka bir kartın hesabında kullanılır: yaşam kartın ya da ruh kartın.',
+      a: 'Yıl kartı belirli bir takvim yılıyla ilgilidir; bu yüzden doğum gününü (gün ve ay) o yılın sayısıyla toplarsın. Doğum yılın ise doğum kartlarının, yani kişilik kartının ve ruh kartının hesabında kullanılır.',
     },
     {
       q: 'Yıl kartı yılbaşında mı yoksa doğum günümde mi başlar?',
-      a: 'İki yaklaşım da yaygındır. Pek çok kişi kartı 1 Ocak’tan itibaren sayar, bazıları ise kendi doğum gününden itibaren. Sana daha tutarlı gelen yaklaşımı seç ve ona bağlı kal.',
+      a: 'İki yaklaşım da yaygındır. Pek çok kişi kartı 1 Ocak’tan itibaren sayar, bazıları ise kendi doğum gününden itibaren. Sana daha anlamlı gelen yaklaşımı seç ve ona bağlı kal.',
     },
     {
       q: 'Yıl kartını başkası için de hesaplayabilir miyim?',

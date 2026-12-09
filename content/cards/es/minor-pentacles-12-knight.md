@@ -1,5 +1,5 @@
 ---
-title: Caballero de Oros Tarot: amor invertido, salud y sí o no
+title: Caballero de Oros Tarot: invertido en el amor y sí o no
 metaDescription: El Caballero de Oros responde sí, aunque a su ritmo. Qué siente quien lo representa, cómo es como persona y qué advierte invertido en el amor sobre la rutina.
 ---
 ## Simbolismo del Caballero de Oros
@@ -22,7 +22,7 @@ Invertida, la carta puede apuntar a alguien que siente afecto pero no sabe expre
 
 ## Caballero de Oros: ¿sí o no?
 
-**Sí** – el Caballero de Oros responde que sí, aunque a su ritmo. Es un sí que se gana con trabajo constante y que rara vez se cumple de la noche a la mañana. La carta favorece las preguntas en las que la perseverancia es decisiva: «¿Sigo con esta formación aunque me quede un año?», «¿Me conviene este empleo estable?» o «¿Mantengo el plan de ahorro para la entrada del piso?». Invertido, el sí sigue en pie, pero avisa de que el exceso de cautela o la rutina pueden retrasarlo; quizá necesitas acelerar un poco o cambiar de método. Comprueba tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
+**Sí** – el Caballero de Oros responde que sí, aunque a su ritmo. Es un sí que se gana con trabajo constante y que rara vez se cumple de la noche a la mañana. La carta favorece las preguntas en las que la perseverancia es decisiva: «¿Sigo con esta formación aunque me quede un año?», «¿Me conviene este empleo estable?» o «¿Mantengo el plan de ahorro para comprar casa?». Invertido, el sí sigue en pie, pero avisa de que el exceso de cautela o la rutina pueden retrasarlo; quizá necesitas acelerar un poco o cambiar de método. Comprueba tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## Caballero de Oros como carta del día
 

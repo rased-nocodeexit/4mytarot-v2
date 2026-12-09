@@ -1,6 +1,6 @@
 ---
 title: Seis de Varas Tarot: éxito, sí o no y sentimientos
-metaDescription: El Seis de Varas dice sí en el sí o no. Qué sentimientos muestra, cómo es como persona y qué significa invertido en el amor cuando falta reconocimiento.
+metaDescription: El Seis de Varas responde sí. Qué sentimientos muestra, cómo es como persona y qué significa invertido en el amor cuando falta reconocimiento.
 ---
 ## Simbolismo del Seis de Varas
 
@@ -26,7 +26,7 @@ Invertida, la carta puede indicar inseguridad: quizá teme no estar a tu altura 
 
 ## Seis de Varas como carta del día
 
-¿Te ha salido algo bien últimamente? Si el Seis de Varas es tu carta del día, hoy no lo escondas. Hoy puede llegarte un comentario positivo, un mensaje con buenas noticias o simplemente la ocasión de mostrar un resultado. Observa cómo reaccionas: si tiendes a quitarle importancia, practica lo contrario. Una acción concreta: cuando alguien te felicite, responde solo «gracias», sin añadir «bueno, no era para tanto». Y antes de dormir, anota tres cosas que te hayan salido bien este mes. Si mañana quieres una carta nueva, la [carta del día gratuita](/es/carta-diaria/) está disponible.
+¿Te ha salido algo bien últimamente? Si el Seis de Varas es tu carta del día, hoy no lo escondas. Puede llegarte un comentario positivo, un mensaje con buenas noticias o simplemente la ocasión de mostrar un resultado. Observa cómo reaccionas: si tiendes a quitarle importancia, practica lo contrario. Una acción concreta: cuando alguien te felicite, responde solo «gracias», sin añadir «bueno, no era para tanto». Y antes de dormir, anota tres cosas que te hayan salido bien este mes. Si mañana quieres una carta nueva, la [carta del día gratuita](/es/carta-diaria/) está disponible.
 
 ## Seis de Varas como persona
 

@@ -1,5 +1,5 @@
 ---
-title: Tılsımların Onlusu Tarot Maneviyat: Ruhsal Miras ve Kökler
+title: Tılsımların Onlusu Manevi Anlamı: Ruhsal Miras ve Kökler
 metaDescription: Tılsımların Onlusu tarot maneviyat anlamı: ataların bilgeliği, ruhsal miras ve köklere bağlılık. Sembolizm, ters anlamı ve pratik bir ritüel.
 reflectionQuestions: ["Ailemden ya da atalarımdan hangi manevi değeri taşıyorum ve onu nasıl onurlandırıyorum?", "Bırakmak istediğim ailevi bir inanç ya da yük var mı?", "Bugün yaşadığım hayat, benden sonra gelenlere nasıl bir manevi miras bırakacak?", "Maddi güvenlik ile iç huzurum arasında nasıl bir denge kuruyorum?"]
 notMeanings: ["Tılsımların Onlusu maneviyatın yalnızca zenginlik ya da maddi başarıyla ölçüldüğü anlamına gelmez.", "Ailenin her geleneğini sorgulamadan kabul etmen gerektiği anlamına gelmez.", "Kendi ruhsal yolunu bulmak için ailenden kopman gerektiği anlamına gelmez."]
@@ -15,7 +15,7 @@ Bir ağacın dalları ancak kökleri derine indiğinde göğe yükselebilir. Bu 
 
 ## Kartın sembolizmi: Hayat Ağacı ve üç kuşak
 
-Rider-Waite destesinde bir kemerli geçidin altında üç kuşak bir aradadır: üzüm ve hilal desenli bir cüppe giymiş yaşlı bir adam, genç bir çift ve bir çocuk. Yaşlı adamın yanında iki beyaz köpek durur; arka planda sağlam bir kale ve kasaba yükselir.
+Rider-Waite destesinde kemerli bir geçidin altında üç kuşak bir aradadır: üzüm ve hilal desenli bir cüppe giymiş yaşlı bir adam, genç bir çift ve bir çocuk. Yaşlı adamın yanında iki beyaz köpek durur; arka planda sağlam bir kale ve kasaba yükselir.
 
 Kartın en dikkat çekici ayrıntısı, on altın tılsımın Kabala'daki Hayat Ağacı düzeninde yerleştirilmiş olmasıdır. Bu, maddi dünyanın da kutsal bir düzenin parçası olduğunu gösterir. Tılsımlar toprak elementine aittir; on sayısı ise bir döngünün tamamlanmasını anlatır. Manevi açıdan kart, toprağa, bedene ve aileye kök salmış bir bütünlüğü simgeler.
 

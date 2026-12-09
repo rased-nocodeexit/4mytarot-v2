@@ -22,7 +22,7 @@ Invertida, la carta puede apuntar a un repliegue más defensivo: alguien que sie
 
 ## El Ermitaño: ¿sí o no?
 
-**Quizás** – El Ermitaño no da una respuesta inmediata, y no por indecisión, sino porque te pide mirar dentro antes de actuar. Su farol alumbra un paso cada vez: la respuesta aparecerá cuando tengas más claridad. Funciona muy bien con preguntas sobre el momento oportuno, como «¿Es ahora cuando debo dejar este trabajo?» o «¿Vuelvo a escribirle?», y lo que suele decir es que todavía no lo sabes del todo. Invertido, el quizás se inclina hacia la espera: ni aislarte ni precipitarte te dará la claridad que buscas. Si quieres preguntar otra cosa, usa el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
+**Quizás**. El Ermitaño no da una respuesta inmediata, y no por indecisión, sino porque te pide mirar dentro antes de actuar. Su farol alumbra un paso cada vez: la respuesta aparecerá cuando tengas más claridad. Funciona muy bien con preguntas sobre el momento oportuno, como «¿Es ahora cuando debo dejar este trabajo?» o «¿Vuelvo a escribirle?», y lo que suele decir es que todavía no lo sabes del todo. Invertido, el quizás se inclina hacia la espera: ni aislarte ni precipitarte te dará la claridad que buscas. Si quieres preguntar otra cosa, usa el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
 
 ## El Ermitaño como carta del día
 

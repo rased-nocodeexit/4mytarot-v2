@@ -1,6 +1,7 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText } from '@core/utils/pdfUtils';
+import { drawEmojiText, pdfMonthNames } from '@core/utils/pdfUtils';
 import { cardImages } from '@core/data/tarotCardImages';
+import { quoteText } from '@core/i18n/quotes';
 
 interface MonthlyMessageData {
   focus_card_id: number;
@@ -109,11 +110,7 @@ export async function generateMonthlyMessagePdf(options: MonthlyMessagePdfOption
 
   // Month display
   const monthDate = new Date(message.month_start);
-  const monthNames: Record<string, string[]> = {
-    de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
-    en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
-  };
-  const monthList = monthNames[language] || monthNames.de;
+  const monthList = pdfMonthNames(language);
   const monthStr = `${monthList[monthDate.getMonth()]} ${monthDate.getFullYear()}`;
 
   pdf.setFontSize(12);
@@ -376,11 +373,11 @@ export async function generateMonthlyMessagePdf(options: MonthlyMessagePdfOption
       const maxBarWidth = contentWidth - 20;
 
       const elements = [
-        { name: 'Große Arkana', count: suitDistribution.major, color: goldColor },
-        { name: 'Stäbe', count: suitDistribution.wands, color: [249, 115, 22] as [number, number, number] },
-        { name: 'Kelche', count: suitDistribution.cups, color: [14, 165, 233] as [number, number, number] },
-        { name: 'Schwerter', count: suitDistribution.swords, color: [148, 163, 184] as [number, number, number] },
-        { name: 'Münzen', count: suitDistribution.pentacles, color: [16, 185, 129] as [number, number, number] },
+        { key: 'major', count: suitDistribution.major, color: goldColor },
+        { key: 'wands', count: suitDistribution.wands, color: [249, 115, 22] as [number, number, number] },
+        { key: 'cups', count: suitDistribution.cups, color: [14, 165, 233] as [number, number, number] },
+        { key: 'swords', count: suitDistribution.swords, color: [148, 163, 184] as [number, number, number] },
+        { key: 'pentacles', count: suitDistribution.pentacles, color: [16, 185, 129] as [number, number, number] },
       ].filter(e => e.count > 0);
 
       let currentX = barStartX;
@@ -407,7 +404,7 @@ export async function generateMonthlyMessagePdf(options: MonthlyMessagePdfOption
   pdf.setTextColor(...textMuted);
   pdf.setFont('helvetica', 'italic');
   const closingText = t('monthlyMessage.pdfClosing');
-  const closingLines = pdf.splitTextToSize(`"${closingText}"`, contentWidth - 40);
+  const closingLines = pdf.splitTextToSize(quoteText(language, closingText), contentWidth - 40);
   pdf.text(closingLines, pageWidth / 2, yPos, { align: 'center' });
 
   // Footer

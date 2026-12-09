@@ -1,5 +1,5 @@
 ---
-title: Due di Coppe Tarocchi: sentimenti, sì/no e rovesciato in amore
+title: Due di Coppe nei tarocchi: sentimenti, sì o no, rovesciato
 metaDescription: Il Due di Coppe tende al sì. Cosa rivela come sentimenti e come persona, e cosa significa rovesciato in amore quando dare e ricevere non sono più in pari.
 ---
 ## Simbolismo del Due di Coppe
@@ -10,9 +10,9 @@ La scena si regge sulla parità: i due stanno allo stesso livello, si guardano d
 
 ## Due di Coppe rovesciato in amore
 
-Quando esce capovolto, il Due di Coppe in amore mette a fuoco l'equilibrio tra dare e ricevere. In una coppia può emergere sotto forma di piccole asimmetrie che si accumulano: chi propone sempre i programmi del weekend, chi chiede scusa per primo dopo ogni litigio, chi si ricorda gli anniversari e chi no. Altre volte descrive una pace fredda: non si litiga più, ma nemmeno ci si cerca. La carta non dice che il legame sia finito; chiede di rimettere sul tavolo le aspettative che nessuno ha mai pronunciato ad alta voce.
+Quando esce rovesciato, il Due di Coppe in amore mette a fuoco l'equilibrio tra dare e ricevere. In una coppia può emergere sotto forma di piccole asimmetrie che si accumulano: chi propone sempre i programmi del weekend, chi chiede scusa per primo dopo ogni litigio, chi si ricorda gli anniversari e chi no. Altre volte descrive una pace fredda: non si litiga più, ma nemmeno ci si cerca. La carta non dice che il legame sia finito; chiede di rimettere sul tavolo le aspettative che nessuno ha mai pronunciato ad alta voce.
 
-Per chi è single, il Due di Coppe rovesciato riguarda spesso un'attrazione non corrisposta o mal calibrata: scrivere sempre per primi, idealizzare qualcuno che si conosce appena, restare in una situazione ambigua che non diventa mai una relazione. Può anche indicare un'amicizia in cui una delle due persone spera in qualcosa di più. Cosa cambierebbe se chiedessi chiaramente ciò che desideri? Il significato dritto è sviluppato in [il Due di Coppe in amore, tra coppia e reciprocità](/it/guida/carte/due-di-coppe-tarot-amore/).
+Per chi è single, il Due di Coppe rovesciato riguarda spesso un'attrazione non corrisposta o mal calibrata: scrivere sempre per primi, idealizzare qualcuno che si conosce appena, restare in una situazione ambigua che non diventa mai una relazione. Può anche indicare un'amicizia in cui una delle due persone spera in qualcosa di più. Cosa cambierebbe se chiedessi chiaramente ciò che desideri? Il significato dritto è sviluppato nell'articolo [Il Due di Coppe in amore, tra coppia e reciprocità](/it/guida/carte/due-di-coppe-tarot-amore/).
 
 ## Due di Coppe come sentimenti
 
@@ -54,4 +54,4 @@ Le due carte si somigliano, ma lavorano su piani diversi. Il Due di Coppe descri
 
 ### Cosa significa il Due di Coppe in una decisione?
 
-In una domanda su una scelta, il Due di Coppe indica che la strada migliore passa per un accordo, non per una mossa solitaria. Può suggerire di coinvolgere la persona interessata prima di decidere, di cercare un compromesso che rispetti entrambe le parti o di dare peso alla relazione oltre che al risultato. Approfondisci in [il Due di Coppe nelle decisioni](/it/guida/carte/due-di-coppe-tarot-decisione/).
+In una domanda su una scelta, il Due di Coppe indica che la strada migliore passa per un accordo, non per una mossa solitaria. Può suggerire di coinvolgere la persona interessata prima di decidere, di cercare un compromesso che rispetti entrambe le parti o di dare peso alla relazione oltre che al risultato. Approfondisci nell'articolo [Il Due di Coppe nelle decisioni](/it/guida/carte/due-di-coppe-tarot-decisione/).

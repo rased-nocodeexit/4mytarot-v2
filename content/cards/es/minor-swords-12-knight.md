@@ -1,5 +1,5 @@
 ---
-title: Caballero de Espadas Tarot: amor invertido, persona y salud
+title: Caballero de Espadas Tarot: invertido en el amor y salud
 metaDescription: El Caballero de Espadas responde quizás: la prisa decide si es sí. Cómo es como persona, qué siente quien lo muestra y por qué invertido en el amor pide frenar.
 ---
 ## Simbolismo del Caballero de Espadas
@@ -10,7 +10,7 @@ Cada elemento empuja en la misma dirección. El aire es el elemento de las Espad
 
 ## Caballero de Espadas invertido en el amor
 
-Invertido, el Caballero de Espadas en el amor suele describir palabras que llegan antes que la reflexión. En pareja puede ser la discusión que pasa de un plato sin fregar a «tú siempre» en dos frases, el mensaje enviado en caliente a las once de la noche o la sinceridad que se usa como arma: «solo te digo la verdad». También puede reflejar prisa por definir la relación, por mudarse juntos o por cerrar un conflicto sin haberlo entendido.
+Invertido, el Caballero de Espadas en el amor suele describir palabras que llegan antes que la reflexión. En pareja puede ser la discusión que pasa de un plato sin lavar a «tú siempre» en dos frases, el mensaje enviado en caliente a las once de la noche o la sinceridad que se usa como arma: «solo te digo la verdad». También puede reflejar prisa por definir la relación, por mudarse juntos o por cerrar un conflicto sin haberlo entendido.
 
 Para quien está sin pareja, la carta invertida puede señalar una insistencia que agobia a la otra persona, o lo contrario: descartar a alguien a la primera duda, sin darle margen. Nada de esto marca el final de una historia. Lo que pide es bajar una marcha: dejar la conversación importante para un momento de calma y escuchar la respuesta entera antes de replicar. La versión al derecho está en [el Caballero de Espadas en el amor y la verdad directa](/es/guia/cartas/caballero-de-espadas-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta puede hablar de un impulso que se apaga con la misma rapidez
 
 ## Caballero de Espadas: ¿sí o no?
 
-**Quizás** – el Caballero de Espadas empuja hacia un sí inmediato, y justo por eso la carta se queda en quizás. Pregunta si la prisa es del asunto o solo tuya. Responde bien a cuestiones de ritmo, como «¿Se lo digo ya?» o «¿Presento hoy la propuesta?». Si tienes los argumentos preparados, el impulso juega a tu favor; si actúas para quitarte la inquietud de encima, conviene esperar un poco. Invertido, el quizás se inclina hacia la pausa. Puedes consultar tu propia pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
+**Quizás** – el Caballero de Espadas empuja hacia un sí inmediato, y justo por eso la carta se queda en quizás. Pregunta si la prisa es del asunto o solo tuya. Responde bien a cuestiones de ritmo, como «¿Se lo digo ya?» o «¿Presento hoy la propuesta?». Si tienes los argumentos preparados, el impulso juega a tu favor; si actúas para quitarte la inquietud de encima, conviene esperar un poco. Invertido, el quizás se inclina hacia la pausa. Puedes consultar tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## Caballero de Espadas como carta del día
 

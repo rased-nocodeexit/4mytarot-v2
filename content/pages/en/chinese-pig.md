@@ -1,6 +1,6 @@
 ---
 title: Chinese Zodiac Pig: Personality, Love and Years
-metaDescription: The Chinese zodiac Pig in depth: warm, generous character, naivety and indulgence, love matches, work and money, all Pig years from 1935 to 2031 and the Pig in 2026.
+metaDescription: The Chinese zodiac Pig: warm, generous character, naivety and indulgence, love matches, career, all Pig years from 1935 to 2031, and the Pig in 2026 and 2027.
 ---
 The Pig closes the twelve-year cycle of the Chinese zodiac, and it brings a fitting sense of warmth and abundance to the end of the circle. People born in Pig years tend to be good-natured, generous and sincere, with a real talent for enjoying life and sharing that enjoyment with others.
 
@@ -23,7 +23,7 @@ Another shadow is indulgence: one more dessert, one more episode, one more purch
 
 ### Love and relationships
 
-In love, Pigs are affectionate, loyal and romantic. They give a lot, create a cosy shared life and enjoy simple pleasures together, like a long breakfast or a walk after dinner. What they need is a partner who is honest and who values their kindness rather than exploiting it.
+In love, Pigs are affectionate, loyal and romantic. They give a lot, create a cozy shared life and enjoy simple pleasures together, like a long breakfast or a walk after dinner. What they need is a partner who is honest and who values their kindness rather than exploiting it.
 
 On this site the Pig's best matches are the [Tiger](/en/chinese-zodiac/tiger/), the [Rabbit](/en/chinese-zodiac/rabbit/) and the [Goat](/en/chinese-zodiac/goat/). The Tiger brings courage and drive, while the Pig offers warmth and a calm place to rest. With the Rabbit, there is a shared love of harmony and home. The Goat matches the Pig's gentleness and creativity, so the two often build a peaceful, affectionate life together.
 
@@ -53,7 +53,7 @@ Keep in mind that the Chinese year starts with Chinese New Year, which falls bet
 
 ### The Pig in 2026, the Year of the Fire Horse
 
-The Fire Horse year began on 17 February 2026 and runs until the Fire Goat year starts on 6 February 2027. On this site the Horse is neutral for the Pig, neither a best nor a difficult match. The year's lively, outward energy can be a nudge to say yes to new experiences, while also reminding you to protect your time and generosity. You might ask where you give more than feels good. To see how your western sign adds to the picture, try the [East-West compatibility analysis](/en/compatibility-analysis/).
+The Fire Horse year began on 17 February 2026 and runs until the Fire Goat year starts on 6 February 2027. On this site the Horse is neutral for the Pig, neither a best nor a difficult match. The year's lively, outward energy can be a nudge to say yes to new experiences, while also reminding you to protect your time and generosity. You might ask where you give more than feels good. To see how your Western sign adds to the picture, try the [East-West compatibility analysis](/en/compatibility-analysis/).
 
 ### The Pig in the Year of the Fire Goat 2027
 
@@ -61,6 +61,6 @@ The Year of the Fire Goat begins on 6 February 2027 and ends on 25 January 2028.
 
 There is one thing to watch in such a comfortable year. The Pig's generosity and love of comfort fit the Goat year almost too well. When the mood around you is soft and kind, it becomes easy to say yes to every invitation, every request and every extra helping, and to set no limits at all.
 
-In love, the year can deepen the cosy, affectionate life the Pig enjoys, through shared meals, long breakfasts and evenings at home. It may also be a good moment to make sure the giving runs in both directions. At work, your cooperative nature suits a year that values harmony, and creative or hospitable tasks may feel especially meaningful. Enjoyment is part of a life well lived, as this page says, and in 2027 it can be balanced with a few gentle limits: one evening a week kept free, one clear "no" when you mean no.
+In love, the year can deepen the cozy, affectionate life the Pig enjoys, through shared meals, long breakfasts and evenings at home. It may also be a good moment to make sure the giving runs in both directions. At work, your cooperative nature suits a year that values harmony, and creative or hospitable tasks may feel especially meaningful. Enjoyment is part of a life well lived, as this page says, and in 2027 it can be balanced with a few gentle limits: one evening a week kept free, one clear "no" when you mean no.
 
-Why not host a small gathering early in the Goat year? Afterwards, ask yourself what you received as well as what you gave.
+Why not host a small gathering early in the Goat year? Afterward, ask yourself what you received as well as what you gave.

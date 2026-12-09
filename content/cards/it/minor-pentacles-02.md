@@ -1,5 +1,5 @@
 ---
-title: Due di Denari Tarocchi: equilibrio, sentimenti e sì o no
+title: Due di Denari nei tarocchi: equilibrio, sentimenti, sì o no
 metaDescription: Il Due di Denari risponde forse: dipende da cosa puoi lasciar andare. Cosa dice come sentimenti, come persona e rovesciato in amore, tra mille impegni.
 ---
 ## Simbolismo del Due di Denari

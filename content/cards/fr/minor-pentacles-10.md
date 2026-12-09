@@ -1,10 +1,10 @@
 ---
-title: Dix de Pentacles Tarot : famille, oui ou non et inversé en amour
+title: Dix de Pentacles Tarot : famille, oui ou non, inversé en amour
 metaDescription: Le Dix de Pentacles dit oui. Ce qu'il montre en sentiments, au quotidien et inversé en amour, quand l'argent ou la belle-famille s'invitent dans le couple.
 ---
 ## Symbolisme du Dix de Pentacles
 
-Le tarot Rider-Waite-Smith, illustré en 1909 par Pamela Colman Smith, place le Dix de Pentacles sous une arche de pierre qui ouvre sur une ville ou un domaine. Au premier plan, un vieil homme à la barbe blanche est assis, vêtu d'un manteau richement orné, et deux chiens se tiennent près de lui. Un peu plus loin, un homme et une femme se tiennent côte à côte, et un enfant se serre contre la femme. Dix pentacles se superposent à la scène, disposés selon le schéma de l'Arbre de Vie de la Kabbale.
+Le tarot Rider-Waite-Smith, illustré en 1909 par Pamela Colman Smith, place le Dix de Pentacles sous une arche de pierre qui ouvre sur une ville ou un domaine. Au premier plan, un vieil homme à la barbe blanche est assis, vêtu d'un manteau richement orné, et deux chiens l'entourent. Un peu plus loin, un homme et une femme se tiennent côte à côte, et un enfant se serre contre la femme. Dix pentacles se superposent à la scène, disposés selon le schéma de l'Arbre de Vie de la Kabbale.
 
 Trois générations partagent donc le même espace, chacune à sa place, et le lien passe par le lieu lui-même : la maison, le domaine, les animaux. Les chiens incarnent la fidélité et la continuité. L'arche marque un seuil entre la sphère privée et le monde extérieur, comme l'entrée d'une propriété de famille. Quant à l'Arbre de Vie, il suggère que cette richesse n'est pas seulement matérielle : elle a une structure, des racines et des branches. Le dix achève la série numérotée des Pentacles. Ce qui a été gagné ne concerne plus une seule personne ; il devient patrimoine, quelque chose que l'on reçoit et que l'on transmet.
 
@@ -30,7 +30,7 @@ Le Dix de Pentacles en carte du jour tourne ton attention vers tes racines et ve
 
 ## Dix de Pentacles en tant que personne
 
-En tant que personne, le Dix de Pentacles correspond à celui ou celle qui pense en générations. C'est l'oncle qui garde les albums photo, la cousine qui organise la fête de famille chaque été, l'artisan qui transmet son métier à un apprenti avec patience. Cette personne a le sens des traditions, de la parole donnée et du patrimoine, qu'il s'agisse d'une maison, d'une recette ou d'une manière de faire. Elle rassure par sa constance et sait réunir des gens très différents autour d'une même table. Son ombre : un attachement aux conventions qui peut étouffer la nouveauté, une tendance à juger ceux qui vivent autrement, ou l'idée que l'amour se mesure à ce qu'on possède. À son meilleur, elle offre un ancrage à tout son entourage.
+En tant que personne, le Dix de Pentacles correspond à celui ou celle qui pense en générations. C'est l'oncle qui garde les albums photo, la cousine qui organise la fête de famille chaque été, l'artisan qui transmet son métier à un apprenti avec patience. Cette personne a le sens des traditions, de la parole donnée et du patrimoine, qu'il s'agisse d'une maison, d'une recette ou d'une manière de faire. Elle rassure par sa constance et sait réunir des gens très différents autour d'une même table. Sa part d'ombre : un attachement aux conventions qui peut étouffer la nouveauté, une tendance à juger ceux qui vivent autrement, ou l'idée que l'amour se mesure à ce qu'on possède. À son meilleur, elle offre un ancrage à tout son entourage.
 
 ## Dix de Pentacles : santé et bien-être
 

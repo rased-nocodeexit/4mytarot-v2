@@ -15,9 +15,9 @@ En revanche, si ton choix repose surtout sur la peur, l'espoir ou la pression de
 
 ## Le symbolisme du Roi d'Épées dans un choix
 
-Dans le tarot Rider-Waite, le roi est assis bien droit sur un trône de pierre, face à toi. Il tient son épée levée, légèrement inclinée, prête à trancher. Son trône est orné de papillons et de croissants de lune, et derrière lui des nuages bas et deux oiseaux traversent un ciel clair. Les Épées sont liées à l'élément air : la pensée, la parole, la vérité.
+Dans le tarot Rider-Waite, le roi est assis bien droit sur un trône de pierre, face à toi. Il tient son épée levée, légèrement inclinée, prête à trancher. Son trône est orné de papillons et de croissants de lune, et derrière lui, des nuages bas et deux oiseaux se détachent sur un ciel clair. Les Épées sont liées à l'élément air : la pensée, la parole, la vérité.
 
-Le roi regarde de face, sans détour. Ce regard direct est un message pour ta décision : ne fuis pas la réalité, regarde-la tout entière. Comme roi, il représente l'air dans sa forme la plus mature, contrairement au Page qui explore les idées ou au Cavalier qui fonce tête baissée.
+Le roi regarde de face, sans détour. Ce regard direct est un message pour ta décision : ne fuis pas la réalité, regarde-la tout entière. En tant que roi, il incarne l'air dans sa forme la plus mature, contrairement au Page qui explore les idées ou au Cavalier qui fonce tête baissée.
 
 ## Le Roi d'Épées à l'endroit dans une décision
 
@@ -33,7 +33,7 @@ Enfin, le Roi ne décide pas seulement pour l'efficacité, mais pour la justice.
 
 Cette carte apparaît souvent quand un choix demande de la tête froide et de la droiture :
 
-- comparer deux offres, deux devis ou deux projets en se basant sur des critères clairs
+- comparer deux offres, deux devis ou deux projets en t'appuyant sur des critères clairs
 - poser une limite nette dans une relation professionnelle ou familiale
 - arbitrer un conflit en restant équitable envers toutes les personnes concernées
 - quitter une situation qui ne correspond plus à tes principes, même si c'est inconfortable
@@ -42,17 +42,17 @@ Dans chacun de ces cas, le Roi d'Épées te rappelle que tu es le souverain de t
 
 ## Le Roi d'Épées à l'envers dans une décision
 
-Lorsque le Roi d'Épées est renversé, l'épée de la justice devient un instrument de domination. L'intellect se met au service de l'ego plutôt que de la vérité. Dans une décision, cela peut signifier que tu cherches à avoir raison à tout prix, ou que tu utilises des arguments brillants pour justifier un choix déjà dicté par l'orgueil.
+Lorsque le Roi d'Épées est inversé, l'épée de la justice devient un instrument de domination. L'intellect se met au service de l'ego plutôt que de la vérité. Dans une décision, cela peut signifier que tu cherches à avoir raison à tout prix, ou que tu utilises des arguments brillants pour justifier un choix déjà dicté par l'orgueil.
 
 À l'envers, la carte peut aussi désigner une autre personne qui influence ta décision de manière froide ou manipulatrice : un supérieur autoritaire, un conseiller partial, quelqu'un qui tord les faits. Méfie-toi des raisonnements qui semblent parfaits mais qui te laissent un malaise.
 
-Enfin, le Roi renversé met en garde contre une décision coupée du cœur. Une logique sans empathie peut produire un choix juste sur le papier mais blessant dans la réalité. Si les personnes autour de toi se taisent, ce n'est peut-être pas du respect, mais de la peur. Dans ce cas, la réponse tend vers « non, pas comme ça » : reprends ta réflexion en y réintégrant l'écoute.
+Enfin, le Roi inversé met en garde contre une décision coupée du cœur. Une logique sans empathie peut produire un choix juste sur le papier mais blessant dans la réalité. Si les personnes autour de toi se taisent, ce n'est peut-être pas du respect, mais de la peur. Dans ce cas, la réponse tend vers « non, pas comme ça » : reprends ta réflexion en y réintégrant l'écoute.
 
 ## Conseils du Roi d'Épées pour trancher
 
 Commence par prendre de la hauteur. Imagine que tu observes ta situation d'en haut, comme un témoin neutre. Que verrait-il ? Note ensuite les faits d'un côté et tes suppositions de l'autre ; tu verras souvent que la moitié de ton dilemme repose sur des hypothèses.
 
-Définis clairement tes limites. Le Roi d'Épées est le maître des frontières : ta décision doit dire ce qui est acceptable pour toi et ce qui ne l'est pas.
+Définis clairement tes limites. Le Roi d'Épées est le maître des limites : ta décision doit dire ce qui est acceptable pour toi et ce qui ne l'est pas.
 
 Une fois la décision prise, exprime-la sans ambiguïté, mais avec respect. Être juste ne veut pas dire être dur. Le vrai pouvoir du Roi réunit la tête et le cœur.
 

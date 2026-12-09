@@ -31,7 +31,7 @@ No existe una única forma correcta. Estas son las más habituales:
 2. **Lavando las cartas:** las extiendes boca abajo sobre la mesa y las mezclas con movimientos circulares. Es la forma más suave para la baraja y hace que algunas cartas queden invertidas.
 3. **Intercalando:** divides el mazo en dos mitades y las entrelazas. Es rápido, pero dobla las cartas, así que mejor evitarlo con una baraja nueva.
 
-Baraja hasta que sientas que es suficiente; no hay un número mágico. Muchas personas cortan después el mazo en tres montones y lo vuelven a juntar, pero es una costumbre opcional. Decide también de antemano qué harás con las cartas invertidas: en tu primera lectura puedes ponerlas al derecho y leerlas normal, o interpretarlas como una energía bloqueada o vivida hacia dentro.
+Baraja hasta que sientas que es suficiente; no hay un número mágico. Muchas personas cortan después el mazo en tres montones y lo vuelven a juntar, pero es una costumbre opcional. Decide también de antemano qué harás con las cartas invertidas: en tu primera lectura puedes ponerlas al derecho y leerlas con su significado habitual, o interpretarlas como una energía bloqueada o vivida hacia dentro.
 
 ## Tiradas sencillas para principiantes
 
@@ -74,7 +74,7 @@ Las cartas también se matizan unas a otras; en la guía de [combinaciones de ca
 
 ## ¿Se puede leer el tarot a uno mismo?
 
-Sí, y es como la mayoría de la gente aprende. La dificultad es evidente: cuando deseas una respuesta concreta, tiendes a verla en cualquier carta. Tres trucos ayudan a mantener la honestidad:
+Sí, y así es como aprende la mayoría de la gente. La dificultad es evidente: cuando deseas una respuesta concreta, tiendes a verla en cualquier carta. Tres trucos ayudan a mantener la honestidad:
 
 - Escribe tu primera impresión antes de consultar ningún significado.
 - Lee como si la tirada fuera para una amiga: ¿qué le dirías a ella?

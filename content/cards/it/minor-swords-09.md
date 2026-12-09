@@ -1,6 +1,6 @@
 ---
-title: Nove di Spade Tarocchi: ansia, sentimenti e carta del giorno
-metaDescription: Il Nove di Spade tende al no finché la paura guida le scelte. Come sentimenti, come carta del giorno e quando i pensieri notturni pesano.
+title: Nove di Spade nei tarocchi: ansia e carta del giorno
+metaDescription: Il Nove di Spade tende al no finché la paura guida le scelte. Cosa dice come sentimenti, come carta del giorno e quando i pensieri notturni pesano.
 ---
 ## Simbolismo del Nove di Spade
 
@@ -26,7 +26,7 @@ Rovesciato, il Nove di Spade può suggerire che questa persona stia iniziando a 
 
 ## Nove di Spade come carta del giorno
 
-Oggi il Nove di Spade ti chiede di accorgerti di quando la mente corre verso lo scenario peggiore. Può accadere davanti a una mail senza risposta, a un controllo da fare o a una frase ambigua di un amico. Oggi la carta ti invita a non trattare ogni pensiero come una previsione. Un gesto pratico: quando una preoccupazione torna per la terza volta, scrivila su un foglio e accanto annota un fatto concreto che la conferma e uno che la smentisce. Spesso la colonna dei fatti è più corta di quanto credi. La [carta del giorno gratuita](/it/carta-giornaliera/) resta a disposizione quando vorrai pescarne una nuova.
+Oggi il Nove di Spade ti chiede di accorgerti di quando la mente corre verso lo scenario peggiore. Può accadere davanti a una mail senza risposta, a un controllo da fare o a una frase ambigua di un amico. La carta ti invita a non trattare ogni pensiero come una previsione. Un gesto pratico: quando una preoccupazione torna per la terza volta, scrivila su un foglio e accanto annota un fatto concreto che la conferma e uno che la smentisce. Spesso la colonna dei fatti è più corta di quanto credi. La [carta del giorno gratuita](/it/carta-giornaliera/) resta a disposizione quando vorrai pescarne una nuova.
 
 ## Nove di Spade come persona
 

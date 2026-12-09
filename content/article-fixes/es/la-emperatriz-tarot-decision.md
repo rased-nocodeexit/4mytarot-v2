@@ -17,12 +17,12 @@ Invertida, la respuesta se acerca a un **todavía no**. No es un rechazo definit
 
 ## Lo que la imagen te dice sobre tu elección
 
-En la baraja Rider-Waite, la Emperatriz está sentada en un trono acolchado en medio de la naturaleza. A sus pies crece un campo de trigo maduro, detrás se alza un bosque de cipreses y a un lado corre una cascada que alimenta un arroyo. Todo en la escena está vivo y en movimiento lento.
+En la baraja Rider-Waite, la Emperatriz está sentada en un trono acolchado en medio de la naturaleza. A sus pies crece un campo de trigo maduro, detrás se alza un bosque de cipreses y a un lado corre una cascada que alimenta un arroyo. Todo en la escena está vivo y se mueve despacio.
 
 Para una decisión, esos detalles son muy concretos:
 
 - **El trigo maduro** indica que el esfuerzo previo ya está dando fruto; elegir ahora es recoger algo que has cultivado.
-- **La cascada** representa el flujo emocional: la buena decisión es la que deja que las cosas fluyan, no la que fuerza.
+- **La cascada** representa el flujo emocional: la buena decisión es la que deja que las cosas fluyan, no la que las fuerza.
 - **El escudo en forma de corazón con el símbolo de Venus** recuerda que el placer y el cariño son criterios legítimos para elegir.
 - **La corona de doce estrellas** une su abundancia con los ciclos del año: cada decisión tiene su estación.
 
@@ -54,7 +54,7 @@ A veces la decisión es más interna: seguir cuidando a todos o reservar algo pa
 
 ## La Emperatriz invertida en una decisión
 
-La Emperatriz invertida advierte sobre bloqueo creativo o descuido del autocuidado. Puede que estés dando mucho más de lo que recibes y que el cansancio esté tiñendo tu juicio. Una decisión tomada desde el agotamiento suele estar marcada por el resentimiento o la urgencia de escapar.
+La Emperatriz invertida advierte de un bloqueo creativo o de que te estás descuidando. Puede que estés dando mucho más de lo que recibes y que el cansancio esté tiñendo tu juicio. Una decisión tomada desde el agotamiento suele estar marcada por el resentimiento o la urgencia de escapar.
 
 En la imagen invertida, el trigo queda arriba y la cascada parece detenida: la abundancia sigue ahí, pero no te llega porque el canal está obstruido. Antes de elegir, pregúntate cuándo fue la última vez que hiciste algo solo para ti. Si no lo recuerdas, esa es parte de la respuesta.
 
@@ -65,8 +65,8 @@ La carta invertida también puede señalar una decisión precipitada, como quere
 La Emperatriz te aconseja tratar tu decisión como si fuera una semilla. Antes de plantarla, prepara la tierra; después, dale agua y paciencia. Estos pasos te ayudarán a aplicar su energía:
 
 1. **Sal a la naturaleza** antes de decidir algo importante. Caminar entre árboles o junto al agua calma la mente y deja hablar a la intuición.
-2. **Imagina cada opción dentro de un año.** ¿Ha crecido o se ha estancado? ¿Te da más energía o te deja más cansancio?
+2. **Imagina cada opción dentro de un año.** ¿Ha crecido o se ha estancado? ¿Te da energía o te la quita?
 3. **Cuida tu cuerpo** antes de responder: descansa, come bien, date un momento de placer. La claridad suele aparecer cuando el cuerpo está tranquilo.
 4. **Busca la opción que sume**, la que permita crear algo nuevo a partir de lo que ya tienes.
 
-Recuerda que el tarot es una herramienta de reflexión y no una predicción cerrada. La Emperatriz no decide por ti, pero te recuerda tu capacidad para transformar ideas simples en creaciones grandes. Elige aquello que puedas nutrir con alegría, y permite que crezca a su propio ritmo.
+Recuerda que el tarot es una herramienta de reflexión y no una predicción cerrada. La Emperatriz no decide por ti, pero te recuerda tu capacidad para transformar ideas sencillas en grandes creaciones. Elige aquello que puedas nutrir con alegría, y permite que crezca a su propio ritmo.

@@ -1,6 +1,6 @@
 ---
 title: Çin burçları: 12 hayvan, beş element ve 60 yıllık döngü
-metaDescription: Çin horoskopu nasıl işler: 12 yıllık hayvan döngüsü, yılın son rakamına göre beş element, yin ve yang, 60 yıllık döngü, 2026 Ateş Atı ve 2027 Ateş Keçisi yılları.
+metaDescription: Çin burcun nasıl belirlenir? 12 yıllık hayvan döngüsü, yılın son rakamına göre beş element, yin ve yang, 60 yıllık döngü, 2026 Ateş Atı ve 2027 Ateş Keçisi yılı.
 ---
 Çin horoskopu, Batı astrolojisinden farklı olarak aylara değil yıllara dayanır. Her doğum yılı on iki hayvandan birine ve beş elementten birine bağlanır; bu ikisi birlikte bir yılın ve o yıl doğanların geleneksel "karakterini" anlatır. Aşağıda Çin burçları sisteminin nasıl kurulduğunu ve yıllık yorumları nasıl düşünerek kullanabileceğini bulacaksın.
 

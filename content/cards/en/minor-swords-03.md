@@ -4,7 +4,7 @@ metaDescription: The Three of Swords leans towards no. Read what it means as fee
 ---
 ## Three of Swords symbolism: what the card shows
 
-Few tarot images are recognised as quickly as this one. In the classic Rider-Waite-Smith deck, created by Pamela Colman Smith in 1909, the Three of Swords has no people at all: a large red heart floats in the air, pierced by three swords that meet at its centre. Behind it, heavy grey clouds fill the sky and rain falls in slanting lines.
+Few tarot images are recognized as quickly as this one. In the classic Rider-Waite-Smith deck, created by Pamela Colman Smith in 1909, the Three of Swords has no people at all: a large red heart floats in the air, pierced by three swords that meet at its center. Behind it, heavy gray clouds fill the sky and rain falls in slanting lines.
 
 The absence of figures matters. The card is not about who did what; it is about the experience of hurt itself. The heart stands for love and attachment, and the swords, as the suit of air, stand for thoughts, words and realisations. So the pain here often comes through the mind: something said, something understood, a fact that cannot be unlearned. Three is the number of the first result in each suit, the moment a situation takes a definite shape. The storm and rain add the last layer. Grief is weather; it is intense while it lasts, and rain is also how a sky clears.
 

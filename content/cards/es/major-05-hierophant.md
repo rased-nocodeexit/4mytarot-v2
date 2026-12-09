@@ -22,7 +22,7 @@ Invertida, la carta puede reflejar un afecto real que choca con lo que esa perso
 
 ## El Hierofante: ¿sí o no?
 
-**Quizás**. El Hierofante no se inclina claramente hacia un lado, porque la respuesta depende de si lo que preguntas encaja con tus valores y con el marco en el que te mueves. Si sigues un camino probado, pides consejo y respetas los pasos, la balanza se acerca al sí; si buscas un atajo o algo que contradice lo que crees, se acerca al no. Responde bien a preguntas sobre formación, instituciones o compromisos: «¿Me matriculo en ese máster?», «¿Pido consejo antes de firmar?». Invertida, sugiere cuestionar la norma antes de decidir. Puedes volver a preguntar en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
+**Quizás**. El Hierofante no se inclina claramente hacia un lado, porque la respuesta depende de si lo que preguntas encaja con tus valores y con el marco en el que te mueves. Si sigues un camino probado, pides consejo y respetas los pasos, la balanza se acerca al sí; si buscas un atajo o algo que contradice lo que crees, se acerca al no. Responde bien a preguntas sobre formación, instituciones o compromisos: «¿Me matriculo en ese máster?», «¿Pido consejo antes de firmar?». Invertido, sugiere cuestionar la norma antes de decidir. Puedes volver a preguntar en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 
 ## El Hierofante como carta del día
 
@@ -34,7 +34,7 @@ Como persona, El Hierofante describe a alguien que transmite conocimiento y valo
 
 ## El Hierofante en la salud y el bienestar
 
-En el ámbito del bienestar, El Hierofante favorece las rutinas probadas y la guía de personas que saben: seguir una pauta, mantener horarios regulares, recuperar costumbres que te sentaban bien, como las comidas tranquilas o un paseo diario. También puede sugerir que un grupo, una clase o una práctica compartida te ayuden a mantener la constancia. Invertida, invita a revisar normas que sigues por inercia aunque no te sienten bien. Esta carta no ofrece consejo médico: para cualquier pregunta sobre tu salud, la persona indicada es tu médico.
+En el ámbito del bienestar, El Hierofante favorece las rutinas probadas y la guía de personas que saben: seguir una pauta, mantener horarios regulares, recuperar costumbres que te sentaban bien, como las comidas tranquilas o un paseo diario. También puede sugerir que un grupo, una clase o una práctica compartida te ayuden a mantener la constancia. Invertido, invita a revisar normas que sigues por inercia aunque no te sienten bien. Esta carta no ofrece consejo médico: para cualquier pregunta sobre tu salud, la persona indicada es tu médico.
 
 ## El Hierofante como carta del año
 

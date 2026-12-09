@@ -1,5 +1,5 @@
 ---
-title: As de Espadas Tarot: sí o no, sentimientos y amor invertido
+title: As de Espadas Tarot: sí o no e invertido en el amor
 metaDescription: El As de Espadas responde sí: una verdad que aclara. Qué significa como sentimientos y como carta del día, y por qué invertido en el amor pide hablar sin herir.
 ---
 ## Simbolismo del As de Espadas

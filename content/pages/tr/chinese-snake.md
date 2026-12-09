@@ -20,7 +20,7 @@ Sitede Yılan için uyumlu burçlar [Ejderha](/tr/cin-zodyak/ejderha/), [Horoz](
 
 ### Meslek ve parayla ilişki
 
-Yılan, analiz, araştırma ve derin düşünce gerektiren işlerde başarılıdır: bilim, psikoloji, hukuk, finans analizi, strateji danışmanlığı, yazarlık ya da sanat. Gürültülü açık ofisler yerine kendi temposunda çalışabildiği ortamları tercih eder. Para konusunda planlıdır ve sezgilerine güvenir; uzun vadeli yatırımları anlık kazançlara tercih eder. Güzel ve kaliteli şeylere düşkünlüğü bazen pahalı tercihlere yol açabilir, ama genellikle bilinçli bir harcayıcıdır.
+Yılan, analiz, araştırma ve derin düşünce gerektiren işlerde başarılıdır: bilim, psikoloji, hukuk, finans analizi, strateji danışmanlığı, yazarlık ya da sanat. Gürültülü açık ofisler yerine kendi temposunda çalışabildiği ortamları tercih eder. Para konusunda planlıdır ve sezgilerine güvenir; uzun vadeli yatırımları anlık kazançlara tercih eder. Güzel ve kaliteli şeylere düşkünlüğü bazen pahalı tercihlere yol açabilir, ama genellikle bilinçli harcama yapar.
 
 ### Yılan yılları ve elementleri
 

@@ -1,5 +1,5 @@
 ---
-title: Tre di Coppe Tarocchi: carta del giorno, sentimenti, sì o no
+title: Tre di Coppe nei tarocchi: carta del giorno e sì o no
 metaDescription: Il Tre di Coppe dice sì. Cosa significa come sentimenti, come persona e carta del giorno, e perché rovesciato in amore chiede equilibrio tra coppia e amici.
 ---
 ## Simbolismo del Tre di Coppe
@@ -12,7 +12,7 @@ Molti vi riconoscono un'eco delle tre Grazie della tradizione classica, figure d
 
 Rovesciato, il Tre di Coppe in amore mette in luce il rapporto tra la coppia e la sua vita sociale. A volte la bilancia pende verso l'esterno: serate sempre in compagnia, cene di gruppo in cui non si riesce mai a parlare a due, un partner che sembra più presente con gli amici che a casa. Altre volte succede l'opposto: la relazione ha assorbito tutto, le amicizie si sono diradate e ciascuno chiede all'altro di essere ogni cosa. La carta invita a cercare una misura che lasci respirare entrambi i lati.
 
-Per chi è single, la carta capovolta può descrivere una fase di divertimento che non porta a nulla di profondo, flirt leggeri che svaniscono il giorno dopo, oppure il desiderio di innamorarsi senza però uscire dal solito giro di conoscenze. Può essere utile chiederti se cerchi davvero un legame o soprattutto compagnia. Per la versione dritta, leggi [il Tre di Coppe in amore e nelle relazioni](/it/guida/carte/tre-di-coppe-tarot-amore/).
+Per chi è single, la carta rovesciata può descrivere una fase di divertimento che non porta a nulla di profondo, flirt leggeri che svaniscono il giorno dopo, oppure il desiderio di innamorarsi senza però uscire dal solito giro di conoscenze. Può essere utile chiederti se cerchi davvero un legame o soprattutto compagnia. Per la versione dritta, leggi [il Tre di Coppe in amore e nelle relazioni](/it/guida/carte/tre-di-coppe-tarot-amore/).
 
 ## Tre di Coppe come sentimenti
 
@@ -46,7 +46,7 @@ Sul piano del benessere, il Tre di Coppe sottolinea quanto le relazioni nutrano 
 
 ### Il Tre di Coppe rovesciato indica un tradimento?
 
-Capita spesso di leggere che il Tre di Coppe capovolto segnali un «terzo incomodo». È un'interpretazione diffusa, ma la carta non accusa nessuno. Più spesso descrive un equilibrio alterato tra coppia e cerchia sociale: gelosie verso un'amicizia, un gruppo che interferisce, confini poco chiari con qualcuno vicino a entrambi. Se il dubbio c'è, la carta invita a nominarlo con calma in una conversazione diretta, invece di cercare conferme nei segni.
+Capita spesso di leggere che il Tre di Coppe rovesciato segnali un «terzo incomodo». È un'interpretazione diffusa, ma la carta non accusa nessuno. Più spesso descrive un equilibrio alterato tra coppia e cerchia sociale: gelosie verso un'amicizia, un gruppo che interferisce, confini poco chiari con qualcuno vicino a entrambi. Se il dubbio c'è, la carta invita a nominarlo con calma in una conversazione diretta, invece di cercare conferme nei segni.
 
 ### Cosa significa il Tre di Coppe insieme al Dieci di Coppe?
 

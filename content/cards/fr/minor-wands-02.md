@@ -1,6 +1,6 @@
 ---
 title: Deux de Bâtons Tarot : oui ou non, sentiments, carte du jour
-metaDescription: Le Deux de Bâtons répond oui au tarot oui ou non. Ses sentiments, la personne qu'il décrit et, inversé en amour, le couple qui hésite entre rester et partir.
+metaDescription: Le Deux de Bâtons répond oui. Son sens en sentiments, en tant que personne et inversé en amour, quand un couple hésite entre rester et partir ailleurs.
 ---
 ## Symbolisme du Deux de Bâtons
 
@@ -30,7 +30,7 @@ En carte du jour, le Deux de Bâtons t'invite à prendre de la hauteur. Plutôt 
 
 ## Deux de Bâtons en tant que personne
 
-En tant que personne, le Deux de Bâtons décrit un esprit stratège et indépendant. Cette personne aime avoir une vue d'ensemble, pense à long terme et n'a pas peur des responsabilités ; elle sait ce qu'elle a déjà construit et vise plus loin. Elle est souvent attirée par l'international, les langues, les projets qui dépassent son cadre habituel, et elle inspire confiance par la clarté de sa vision. Son côté ombre se manifeste par une forme d'insatisfaction : le regard toujours fixé sur l'horizon, elle profite peu de ce qu'elle a autour d'elle. Elle peut aussi planifier longuement sans passer à l'acte, ou vouloir garder le contrôle de chaque détail. Si cette carte te ressemble, demande-toi quelle part de ton plan pourrait commencer dès maintenant.
+En tant que personne, le Deux de Bâtons décrit un esprit stratège et indépendant. Cette personne aime avoir une vue d'ensemble, pense à long terme et n'a pas peur des responsabilités ; elle sait ce qu'elle a déjà construit et vise plus loin. Elle est souvent attirée par l'international, les langues, les projets qui dépassent son cadre habituel, et elle inspire confiance par la clarté de sa vision. Sa part d'ombre se manifeste par une forme d'insatisfaction : le regard toujours fixé sur l'horizon, elle profite peu de ce qu'elle a autour d'elle. Elle peut aussi planifier longuement sans passer à l'acte, ou vouloir garder le contrôle de chaque détail. Si cette carte te ressemble, demande-toi quelle part de ton plan pourrait commencer dès maintenant.
 
 ## Deux de Bâtons : santé et bien-être
 

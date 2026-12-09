@@ -6,13 +6,13 @@ metaDescription: ¿El tarot predice el futuro? Qué dice la investigación, por 
 
 ## La respuesta corta: no, y por qué no
 
-Hay una prueba sencilla que puedes hacer tú mismo. Si las cartas leyeran un futuro ya escrito, dos tiradas seguidas sobre la misma pregunta deberían mostrar lo mismo. Casi nunca ocurre: cada barajado produce una combinación distinta, porque el orden de las cartas es fruto del azar. En nuestras lecturas, además, las cartas se sacan de forma aleatoria y automática; no hay nadie que las elija.
+Hay una prueba sencilla que puedes hacer tú mismo. Si las cartas leyeran un futuro ya escrito, dos tiradas seguidas sobre la misma pregunta deberían mostrar lo mismo. Casi nunca ocurre: cada vez que barajas sale una combinación distinta, porque el orden de las cartas es fruto del azar. En nuestras lecturas, además, las cartas se sacan de forma aleatoria y automática; no hay nadie que las elija.
 
 La historia también ayuda a entenderlo. El tarot nació en el norte de Italia en el siglo XV como un juego de cartas, con barajas pintadas para familias nobles como la Visconti-Sforza. Su uso adivinatorio llegó más de tres siglos después: en 1781 Antoine Court de Gébelin le atribuyó un origen egipcio misterioso que nunca se pudo demostrar, y a partir de ahí se le fueron añadiendo significados ocultos. La idea de que el tarot «ve el futuro» es, por tanto, una capa que se le puso encima, no su esencia.
 
 ## Qué dice la investigación
 
-No hay estudios controlados fiables que demuestren que el tarot pueda prever acontecimientos. Lo más parecido que se ha examinado con rigor es la astrología. En un test doble ciego publicado en Nature en 1985, el físico Shawn Carlson pidió a astrólogos que emparejaran cartas natales con perfiles de personalidad, y no lo hicieron mejor de lo que habría permitido el azar. Si te interesa ese debate, lo tratamos en [qué puede hacer la astrología y qué no](/es/guia/astrologie-grenzen/).
+No hay estudios controlados fiables que demuestren que el tarot pueda prever acontecimientos. Lo más parecido que se ha examinado con rigor es la astrología. En un experimento a doble ciego publicado en Nature en 1985, el físico Shawn Carlson pidió a astrólogos que emparejaran cartas natales con perfiles de personalidad, y no lo hicieron mejor de lo que habría permitido el azar. Si te interesa ese debate, lo tratamos en [qué puede hacer la astrología y qué no](/es/guia/astrologie-grenzen/).
 
 Lo que la psicología sí ha estudiado a fondo es por qué tantas personas sienten que una lectura «ha dado en el clavo». Ahí está la clave.
 

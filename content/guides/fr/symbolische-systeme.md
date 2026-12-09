@@ -6,7 +6,7 @@ Le tarot psychologique utilise les cartes comme un miroir : au lieu de chercher 
 
 ## Qu'est-ce qu'un système symbolique ?
 
-Un système symbolique est un ensemble fermé d'images ou de signes, chacun chargé d'un sens, et des règles pour les combiner. Le tarot en compte 78, l'astrologie douze signes et dix planètes, le Yi King 64 hexagrammes. Ce nombre limité est un avantage : il t'oblige à ranger une situation floue dans une forme précise.
+Un système symbolique est un ensemble fermé d'images ou de signes, chacun chargé d'un sens, et des règles pour les combiner. Le tarot compte 78 cartes, l'astrologie douze signes et dix planètes, le Yi King 64 hexagrammes. Ce nombre limité est un avantage : il t'oblige à ranger une situation floue dans une forme précise.
 
 Prends une semaine où tout semble aller de travers sans que tu saches pourquoi. Dire « je suis fatigué » ne mène pas loin. Mais si tu tires le Dix de Bâtons – une silhouette courbée sous dix bâtons trop lourds – la question devient concrète : qu'est-ce que je porte que je pourrais poser ? Le symbole ne t'a rien appris de nouveau ; il t'a donné une prise.
 
@@ -33,7 +33,7 @@ La psychologie des profondeurs part de l'idée que nous ne connaissons pas toute
 
 ## L'astrologie comme langage symbolique
 
-L'astrologie fonctionne de la même manière lorsqu'on la lit symboliquement. Les douze signes forment un cycle complet : l'impulsion du Bélier, l'ancrage du Taureau, la curiosité des Gémeaux, et ainsi de suite jusqu'aux Poissons. Les quatre éléments décrivent des tempéraments : le feu agit, la terre construit, l'air relie, l'eau ressent.
+L'astrologie fonctionne de la même manière lorsqu'on la lit symboliquement. Les douze signes forment un cycle complet : l'élan du Bélier, l'ancrage du Taureau, la curiosité des Gémeaux, et ainsi de suite jusqu'aux Poissons. Les quatre éléments décrivent des tempéraments : le feu agit, la terre construit, l'air relie, l'eau ressent.
 
 Vue ainsi, la page de ton [signe du zodiaque](/fr/signes-zodiacaux/) n'est pas une prophétie, mais une liste de thèmes à vérifier sur toi. Cela n'en fait pas une science, et nous expliquons pourquoi dans notre guide sur [ce que l'astrologie peut faire – et ne peut pas faire](/fr/guide/astrologie-grenzen/).
 
@@ -41,7 +41,7 @@ Vue ainsi, la page de ton [signe du zodiaque](/fr/signes-zodiacaux/) n'est pas u
 
 Le Yi King, ou Livre des transformations, est un classique chinois très ancien. Il repose sur 64 hexagrammes, des figures de six lignes superposées, chacune pleine (yang) ou brisée (yin). Traditionnellement, on les obtient en manipulant des tiges d'achillée ou en lançant trois pièces six fois de suite.
 
-Chaque hexagramme porte un nom et un texte qui décrit une situation en mouvement : l'attente, le conflit, la persévérance, le retour. Certaines lignes sont dites « mobiles » et transforment l'hexagramme en un autre, ce qui souligne l'idée centrale du livre : tout change. Jung s'y est intéressé de près, pour la même raison que le tarot : le texte frappe l'esprit et l'oblige à se positionner.
+Chaque hexagramme porte un nom et un texte qui décrit une situation en mouvement : l'attente, le conflit, la persévérance, le retour. Certaines lignes sont dites « mobiles » et transforment l'hexagramme en un autre, ce qui souligne l'idée centrale du livre : tout change. Jung s'y est intéressé de près, pour la même raison qu'au tarot : le texte frappe l'esprit et l'oblige à prendre position.
 
 ## La synchronicité selon Jung
 
@@ -67,7 +67,7 @@ Ce sont des figures universelles que Jung retrouvait dans les mythes, les rêves
 
 ### Qu'est-ce que la synchronicité ?
 
-La synchronicité désigne, chez Jung, une coïncidence sans lien de cause mais chargée de sens pour celui qui la vit. Elle explique pourquoi un tirage peut sembler « tomber pile ». Ce n'est pas une preuve scientifique, mais une description de notre façon de donner du sens.
+La synchronicité désigne, chez Jung, une coïncidence sans lien de causalité mais chargée de sens pour celui qui la vit. Elle explique pourquoi un tirage peut sembler « tomber pile ». Ce n'est pas une preuve scientifique, mais une description de notre façon de donner du sens.
 
 ### Comment fonctionne le Yi King ?
 

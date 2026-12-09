@@ -1,5 +1,5 @@
 ---
-title: Cavaliere di Denari Tarocchi: sentimenti lenti e sì o no
+title: Cavaliere di Denari nei tarocchi: sentimenti e sì o no
 metaDescription: Il Cavaliere di Denari risponde sì, con calma. Cosa prova chi esce con questa carta, com'è come persona e cosa indica rovesciato in amore e nella routine.
 ---
 ## Simbolismo del Cavaliere di Denari

@@ -1,5 +1,5 @@
 ---
-title: Il Papa tarocchi: sì o no, sentimenti e carta del giorno
+title: Il Papa nei tarocchi: sì o no, sentimenti, carta del giorno
 metaDescription: Il Papa nei tarocchi risponde forse: dipende dalle regole del gioco. Sentimenti, carta del giorno e cosa significa rovesciato in amore e nelle tradizioni.
 ---
 ## Simbolismo del Papa

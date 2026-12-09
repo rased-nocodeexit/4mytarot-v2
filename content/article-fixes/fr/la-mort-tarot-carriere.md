@@ -1,15 +1,15 @@
 ---
 title: La Mort tarot travail : fin d'un cycle et renouveau pro
 metaDescription: La Mort au tarot dans le travail : signification d'une fin de cycle, d'une reconversion et de la carte à l'envers pour ta carrière et tes finances.
-reflectionQuestions: ["Quelle partie de mon travail actuel ai-je déjà quittée intérieurement, même si j'y suis encore chaque jour ?", "De quoi aurais-je besoin pour faire le deuil de mon ancien rôle sans me juger ?", "Quelle version de moi professionnelle cherche à naître derrière cette fin ?", "Qu'est-ce que je retiens par peur, alors que cela me retient en retour ?"]
+reflectionQuestions: ["Quelle partie de mon travail actuel ai-je déjà quittée intérieurement, même si j'y suis encore chaque jour ?", "De quoi aurais-je besoin pour faire le deuil de mon ancien rôle sans me juger ?", "Quelle nouvelle version professionnelle de moi cherche à naître derrière cette fin ?", "Qu'est-ce que je retiens par peur, alors que cela me retient en retour ?"]
 notMeanings: ["La Mort ne signifie pas que tu vas forcément perdre ton emploi demain.", "Elle n'annonce ni maladie ni danger physique : au travail, elle parle d'une fin de cycle.", "Ce n'est pas une punition pour tes erreurs, mais une transition naturelle."]
 lifeSituations: ["Ton poste est supprimé lors d'une réorganisation et tu dois repenser ta trajectoire.", "Tu envisages une reconversion après des années dans le même métier.", "Un projet sur lequel tu as beaucoup investi s'arrête définitivement.", "Tu sens que ton rôle actuel ne te correspond plus et que tu tournes en rond."]
 ---
-La Mort au tarot, dans le domaine du travail, annonce la fin d'un chapitre professionnel et l'ouverture d'un autre. Si tu as tiré cette carte en te posant une question sur ta carrière, ton emploi ou ta reconversion, elle ne t'annonce pas une catastrophe : elle t'indique qu'une forme de ta vie professionnelle a fait son temps. L'arcane XIII parle de transformation, de fin, de changement et de renouveau, et c'est exactement ce qu'elle met en scène dans ton parcours.
+La Mort au tarot, dans le travail, annonce la fin d'un chapitre professionnel et l'ouverture d'un autre. Si tu as tiré cette carte en te posant une question sur ta carrière, ton emploi ou ta reconversion, elle ne t'annonce pas une catastrophe : elle t'indique qu'une forme de ta vie professionnelle a fait son temps. L'arcane XIII parle de transformation, de fin, de changement et de renouveau, et c'est exactement ce qu'il met en scène dans ton parcours.
 
 ## La Mort au travail : ce que montre la carte à l'endroit
 
-Dans le tarot Rider-Waite, un squelette en armure noire avance sur un cheval blanc. Il porte une bannière noire ornée d'une rose blanche à cinq pétales, symbole de vie qui se renouvelle. Devant lui, un roi est tombé, sa couronne roulée au sol, tandis qu'un évêque le supplie et qu'un enfant le regarde sans peur. Au loin, entre deux tours, un soleil se lève.
+Dans le tarot Rider-Waite, un squelette en armure noire avance sur un cheval blanc. Il porte une bannière noire ornée d'une rose blanche à cinq pétales, symbole de vie qui se renouvelle. Devant lui, un roi est tombé, sa couronne roulée au sol, tandis qu'un évêque implore le cavalier et qu'un enfant le regarde sans peur. Au loin, entre deux tours, un soleil se lève.
 
 Transposée au travail, cette image est très parlante. Le roi déchu représente un statut, un titre ou une sécurité que tu croyais acquis. Aucun pouvoir, aucune ancienneté ne retient le cavalier : ce qui doit se terminer se termine. Mais le soleil à l'horizon rappelle que la fin n'est jamais le dernier mot. L'ancienne version professionnelle de toi doit céder la place pour que la nouvelle puisse naître.
 
@@ -56,6 +56,6 @@ Le premier conseil de l'arcane XIII est de nommer ce qui se termine. Tant que tu
 
 Le deuxième conseil est de faire le deuil. La rose blanche sur la bannière noire montre que la beauté et la perte coexistent. Tu peux être reconnaissant pour ce que ton ancien travail t'a apporté tout en acceptant qu'il ne fait plus partie de ton avenir.
 
-Le troisième conseil est de te tourner vers le soleil levant entre les deux tours. Une fois le terrain dégagé, commence à semer : une compétence à développer, un réseau à construire, une idée à tester. Un changement de carrière peut être la meilleure chose qui t'arrive si tu le vois comme une opportunité et non comme une perte.
+Le troisième conseil est de te tourner vers le soleil levant entre les deux tours. Une fois le terrain dégagé, commence à semer : une compétence à développer, un réseau à construire, une idée à tester. Un changement de carrière peut être la meilleure chose qui t'arrive si tu le vois comme une chance et non comme une perte.
 
 Enfin, garde à l'esprit que le tarot est un outil de réflexion, pas une prédiction figée. La Mort ne décide pas à ta place ; elle éclaire une transition que tu es déjà en train de vivre et t'invite à la traverser avec confiance, un pas après l'autre.

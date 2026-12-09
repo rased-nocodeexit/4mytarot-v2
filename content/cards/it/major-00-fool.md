@@ -1,5 +1,5 @@
 ---
-title: Il Matto tarocchi: sentimenti, sì o no e rovesciato in amore
+title: Il Matto nei tarocchi: rovesciato in amore e sì o no
 metaDescription: Il Matto nei tarocchi tende al sì. Cosa significa come sentimenti e come persona, e perché rovesciato in amore parla di una libertà vissuta a metà.
 ---
 ## Simbolismo del Matto
@@ -54,7 +54,7 @@ Un anno sotto Il Matto ha il sapore di una pagina bianca. Spesso coincide con un
 
 ### Cosa significa Il Matto insieme al Mondo?
 
-Il Matto e Il Mondo sono l'inizio e la fine degli Arcani Maggiori: lo zero e il ventuno. Insieme raccontano un ciclo che si chiude e un altro che si apre, come la fine degli studi seguita dal primo impiego, o un trasloco dopo un capitolo concluso. La combinazione suggerisce di riconoscere ciò che hai completato prima di ripartire, invece di correre subito avanti. Il significato di [Il Mondo nel lessico](/it/lessico/il-mondo-tarot-lexikon/) aiuta a leggere il lato del compimento.
+Il Matto e Il Mondo sono l'inizio e la fine degli Arcani Maggiori: lo zero e il ventuno. Insieme raccontano un ciclo che si chiude e un altro che si apre, come la fine degli studi seguita dal primo impiego, o un trasloco dopo un capitolo concluso. La combinazione suggerisce di riconoscere ciò che hai completato prima di ripartire, invece di correre subito avanti. La voce [Il Mondo nel lessico](/it/lessico/il-mondo-tarot-lexikon/) aiuta a leggere il lato del compimento.
 
 ### Il Matto rovesciato significa una decisione sbagliata?
 

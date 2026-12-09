@@ -22,7 +22,7 @@ Invertido, El Carro sugiere sentimientos que tiran en direcciones contrarias: at
 
 ## El Carro: ¿sí o no?
 
-**Sí** – El Carro da un sí con impulso, el de quien ya ha decidido y solo necesita arrancar. Se lo debe a la imagen: un vehículo preparado, un conductor firme y un camino por delante. Responde especialmente bien a preguntas sobre avanzar o competir: «¿Me presento a ese proceso de selección?», «¿Sigo con el plan de mudarme?», «¿Defiendo mi propuesta en la reunión?». Invertido, la respuesta sigue siendo sí, pero pide revisar el rumbo antes de acelerar, porque el riesgo es ir muy rápido hacia el lugar equivocado. Puedes hacer tu pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
+**Sí**. El Carro da un sí con impulso, el de quien ya ha decidido y solo necesita arrancar. Se lo debe a la imagen: un vehículo preparado, un conductor firme y un camino por delante. Responde especialmente bien a preguntas sobre avanzar o competir: «¿Me presento a ese proceso de selección?», «¿Sigo con el plan de mudarme?», «¿Defiendo mi propuesta en la reunión?». Invertido, la respuesta sigue siendo sí, pero pide revisar el rumbo antes de acelerar, porque el riesgo es ir muy rápido hacia el lugar equivocado. Puedes hacer tu pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
 
 ## El Carro como carta del día
 

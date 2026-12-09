@@ -1,5 +1,5 @@
 ---
-title: Fante di Bastoni Tarocchi: persona, sentimenti e sì o no
+title: Fante di Bastoni nei tarocchi: persona, sentimenti, sì o no
 metaDescription: Il Fante di Bastoni dice sì ai nuovi inizi. Cosa rivela come persona e come sentimenti, e perché rovesciato in amore somiglia a una cotta passeggera.
 ---
 ## Simbolismo del Fante di Bastoni

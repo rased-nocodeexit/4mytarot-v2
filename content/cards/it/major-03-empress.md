@@ -1,5 +1,5 @@
 ---
-title: L'Imperatrice tarocchi: sentimenti, carta dell'anno e amore
+title: L'Imperatrice nei tarocchi: sentimenti e carta dell'anno
 metaDescription: L'Imperatrice tende al sì, il sì del raccolto. Cosa significa come sentimenti, come carta dell'anno e perché rovesciata in amore indica una cura squilibrata.
 ---
 ## Simbolismo dell'Imperatrice

@@ -1,6 +1,6 @@
 ---
 title: Chinese Zodiac Dragon: Personality, Love and Years
-metaDescription: The Chinese zodiac Dragon explained: charismatic character, pride and impatience, love matches, work and money, all Dragon years from 1928 to 2024 and the Dragon in 2026.
+metaDescription: The Chinese zodiac Dragon: charismatic character, pride and impatience, love matches, career, Dragon years from 1928 to 2024, and the Dragon in 2026 and 2027.
 ---
 The Dragon is the only mythical creature in the Chinese zodiac, and people born under it often carry a matching sense of the extraordinary. Dragons are ambitious, charismatic and full of vision, and they like to aim high rather than settle for "good enough".
 
@@ -10,7 +10,7 @@ Dragons think big. Where others see a weekend project, a Dragon sees the start o
 
 Qualities often associated with the Dragon:
 
-- **Vision:** they imagine what could be and are willing to work towards it.
+- **Vision:** they imagine what could be and are willing to work toward it.
 - **Charisma:** their energy and confidence draw others in.
 - **Courage to take responsibility:** when a decision has to be made, a Dragon makes it.
 - **Generosity of spirit:** they enjoy lifting others up and celebrating shared success.
@@ -25,7 +25,7 @@ Some Dragons also struggle with the quieter parts of life: routine, waiting, det
 
 In relationships, Dragons are passionate, loyal and generous. They want a partner who admires them, yes, but also one who has a life and opinions of their own; a Dragon quickly loses interest in someone who only agrees. Romance with a Dragon is rarely boring, with spontaneous plans, big gestures and lively debates.
 
-The site names the [Rooster](/en/chinese-zodiac/rooster/), the [Rat](/en/chinese-zodiac/rat/) and the [Monkey](/en/chinese-zodiac/monkey/) as the Dragon's best matches. The Rat pairs the Dragon's vision with sharp practical sense, so plans actually get done. The Monkey's wit and inventiveness keep a Dragon entertained and challenged. The Rooster brings precision and organisation, quietly handling the details the Dragon tends to skip.
+The site names the [Rooster](/en/chinese-zodiac/rooster/), the [Rat](/en/chinese-zodiac/rat/) and the [Monkey](/en/chinese-zodiac/monkey/) as the Dragon's best matches. The Rat pairs the Dragon's vision with sharp practical sense, so plans actually get done. The Monkey's wit and inventiveness keep a Dragon entertained and challenged. The Rooster brings precision and organization, quietly handling the details the Dragon tends to skip.
 
 The more difficult matches are the Ox, the Goat and the Dog. The Ox does not like being led and moves at its own pace, which can frustrate a Dragon. The Goat needs gentleness and calm that the Dragon's intensity may not offer. The Dog's critical honesty can feel like a constant challenge to the Dragon's pride. Use the [Chinese zodiac comparison](/en/chinese-zodiac-comparison/) to explore what a particular pairing asks of both people.
 
@@ -61,6 +61,6 @@ The Fire Goat year begins on 6 February 2027 and runs until 25 January 2028. Chi
 
 Where the Horse year rewarded speed and bold moves, the Goat year is usually described as a time for care, patience and creative work. For a sign that likes to aim high, that can feel like a year without a stage. It can also be a year to lay the foundations that big plans need, the routines and details a Dragon tends to skip.
 
-In love, consider what admiration means to you. A gentle year may give more weight to quiet signs of affection than to grand gestures, and a partner may want reassurance more than excitement. At work, a Dragon who leads in the Goat year might get further by listening and inviting ideas than by deciding alone; the spirit of the year favours teams in which everyone feels heard. Notice, too, how you react when things move slowly. Patience is not a loss of status, and rest is not a sign of weakness.
+In love, consider what admiration means to you. A gentle year may give more weight to quiet signs of affection than to grand gestures, and a partner may want reassurance more than excitement. At work, a Dragon who leads in the Goat year might get further by listening and inviting ideas than by deciding alone; the spirit of the year favors teams in which everyone feels heard. Notice, too, how you react when things move slowly. Patience is not a loss of status, and rest is not a sign of weakness.
 
 An idea to work with: pick one ambitious goal for 2027 and break it into small, unglamorous monthly steps. Ticking off a modest step each month is a very Goat-like way of reaching a Dragon-sized result.

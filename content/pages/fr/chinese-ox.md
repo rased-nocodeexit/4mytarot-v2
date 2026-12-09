@@ -1,6 +1,6 @@
 ---
-title: Le Buffle en astrologie chinoise : personnalité, amour et années
-metaDescription: Tout sur le Buffle du zodiaque chinois : sa patience, ses zones d'ombre, ses affinités en amour, son rapport au travail et à l'argent, ses années de naissance et l'année 2026.
+title: Signe chinois du Buffle : caractère, amour et années
+metaDescription: Le Buffle en astrologie chinoise : patience, fiabilité, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Buffle est le deuxième signe du zodiaque chinois et sans doute le plus endurant des douze. Là où d'autres avancent par élans, il avance pas à pas, avec une constance qui finit presque toujours par payer. Sa force ne fait pas de bruit, mais on la remarque dès qu'il faut tenir sur la durée.
 
@@ -8,7 +8,7 @@ Le Buffle est le deuxième signe du zodiaque chinois et sans doute le plus endur
 
 Si tu es Buffle, on te reconnaît à ta fiabilité. Quand tu promets d'aider pour un déménagement, tu arrives à l'heure, avec des cartons en plus. Tu préfères finir correctement une tâche plutôt que d'en commencer trois à moitié. Les autres viennent vers toi quand ils ont besoin de quelqu'un qui ne panique pas : une panne, un dossier compliqué, une crise familiale.
 
-Le Buffle aime ce qui est solide : les habitudes qui ont fait leurs preuves, les objets de qualité, les amitiés anciennes. Il observe longtemps avant de se prononcer, mais une fois son avis formé, il est réfléchi et argumenté. Sa présence calme rassure, et beaucoup de gens se sentent en sécurité à ses côtés sans vraiment savoir pourquoi.
+Le Buffle aime ce qui est solide : les habitudes qui ont fait leurs preuves, les objets de qualité, les amitiés anciennes. Il observe longtemps avant de se prononcer, mais une fois qu'il s'est fait une opinion, elle est réfléchie et argumentée. Sa présence calme rassure, et beaucoup de gens se sentent en sécurité à ses côtés sans vraiment savoir pourquoi.
 
 ### Quand la constance devient rigidité
 
@@ -32,7 +32,7 @@ Avec l'argent, il est prudent et méthodique. Il épargne régulièrement, n'aim
 
 ### Années du Buffle et éléments
 
-Entre 1924 et 2032, les années du Buffle sont les suivantes :
+Voici les années du Buffle entre 1924 et 2032, avec leur élément :
 
 - 1925 – Buffle de Bois
 - 1937 – Buffle de Feu
@@ -48,9 +48,9 @@ L'année chinoise débute au Nouvel An chinois, à une date qui varie entre le 2
 
 ### Le Buffle en 2026, année du Cheval de Feu
 
-Depuis le 17 février 2026, et jusqu'au début de l'année de la Chèvre de Feu le 6 février 2027, le zodiaque chinois traverse l'année du Cheval de Feu. Le Cheval figure parmi les signes difficiles pour le Buffle : son énergie rapide et changeante contraste avec ton besoin de stabilité. Tu peux utiliser cette période pour observer où ton besoin de contrôle t'aide vraiment et où il te freine. Avancer à ton rythme reste légitime, même quand tout autour semble s'accélérer. L'[horoscope chinois](/fr/horoscope-chinois/) propose un regard régulier sur ces thèmes, et tu peux aussi comparer avec ton signe occidental parmi les [douze signes du zodiaque](/fr/signes-zodiacaux/).
+Depuis le 17 février 2026, et jusqu'au début de l'année de la Chèvre de Feu le 6 février 2027, le zodiaque chinois traverse l'année du Cheval de Feu. Le Cheval figure parmi les signes difficiles pour le Buffle : son énergie rapide et changeante contraste avec ton besoin de stabilité. Tu peux profiter de cette période pour observer où ton besoin de contrôle t'aide vraiment et où il te freine. Avancer à ton rythme reste légitime, même quand tout autour semble s'accélérer. L'[horoscope chinois](/fr/horoscope-chinois/) propose un regard régulier sur ces thèmes, et tu peux aussi faire le lien avec ton signe solaire occidental en consultant les [douze signes du zodiaque](/fr/signes-zodiacaux/).
 
-### Le Buffle dans l'année de la Chèvre de Feu 2027
+### Le Buffle en 2027, année de la Chèvre de Feu
 
 Du 6 février 2027 au 25 janvier 2028, l'année de la Chèvre de Feu place le Buffle face à son opposé direct. Six ans séparent les deux signes sur la roue, et la tradition parle ici d'opposition (*chong*), l'une des relations les plus marquées du zodiaque chinois. À cela s'ajoute un second motif classique : le Buffle, la Chèvre et le Chien forment ensemble le groupe dit de la « punition » (*xing*). Ces termes sonnent dur, mais ils décrivent surtout des frictions entre deux façons de vivre : le devoir et la structure d'un côté, le ressenti et l'inspiration de l'autre.
 

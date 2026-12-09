@@ -1,5 +1,5 @@
 ---
-title: La Forza Tarocchi: sentimenti, carta dell'anno e sì o no
+title: La Forza nei tarocchi: sentimenti, carta dell'anno, sì o no
 metaDescription: La Forza nei tarocchi indica un sì paziente, costruito con calma. Cosa rivela come sentimenti e come persona, e perché rovesciata in amore parla di silenzi.
 ---
 ## Simbolismo della Forza

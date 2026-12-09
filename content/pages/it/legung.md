@@ -2,13 +2,13 @@
 title: Lettura dei tarocchi online: come funziona e come interpretarla
 metaDescription: Come funziona la lettura dei tarocchi su 4mytarot: scegli il tema, le carte vengono estratte, ogni posizione ha un significato e tu rifletti sul risultato.
 ---
-Una lettura dei tarocchi con più carte ti mostra una situazione da diversi lati: non solo "che cosa", ma anche che cosa pesa, che cosa aiuta e dove puoi muoverti. Qui scegli un tema, le carte vengono estratte a caso dal mazzo Rider-Waite-Smith e ricevi un'interpretazione per ognuna. Ecco come ottenere il massimo da una lettura.
+Una lettura dei tarocchi con più carte ti mostra una situazione da diversi lati: non solo che cosa succede, ma anche che cosa pesa, che cosa aiuta e dove puoi muoverti. Qui scegli un tema, le carte vengono estratte a caso dal mazzo Rider-Waite-Smith e ricevi un'interpretazione per ognuna. Ecco come ottenere il massimo da una lettura.
 
 ### Come funziona la lettura, passo dopo passo
 
 1. **Scegli il tema** che ti sta a cuore, per esempio amore, lavoro o una decisione.
 2. **Formula la tua domanda** mentalmente o per iscritto. Più è chiara, più la lettura sarà utile.
-3. **Le carte vengono estratte.** Il sistema le sceglie a caso tra le 78 carte; alcune possono uscire capovolte.
+3. **Le carte vengono estratte.** Il sistema le sceglie a caso tra le 78 carte; alcune possono uscire rovesciate.
 4. **Leggi l'interpretazione.** Ogni carta occupa una posizione con un ruolo preciso, per esempio la situazione attuale, un ostacolo o un consiglio, e il testo collega il significato della carta a quella posizione.
 
 ### Posizioni e significati
@@ -29,9 +29,9 @@ Le domande sì/no chiudono la riflessione prima che inizi. Prova a trasformarle:
 
 Se ti serve davvero solo una tendenza rapida, usa i [tarocchi sì o no](/it/tarocchi-si-o-no/), che sono pensati per quello.
 
-### Come leggere le carte capovolte
+### Come leggere le carte rovesciate
 
-Una carta capovolta non è il contrario negativo della carta dritta. Di solito la sua energia è bloccata, ridotta o rivolta verso l'interno. Il Carro dritto parla di direzione e determinazione; capovolto può indicare che vuoi andare avanti ma tiri in due direzioni insieme. Nel [lessico dei tarocchi](/it/lessico/) trovi per ogni carta il significato dritto e capovolto.
+Una carta rovesciata non è il contrario negativo della carta dritta. Di solito la sua energia è bloccata, ridotta o rivolta verso l'interno. Il Carro dritto parla di direzione e determinazione; rovesciato può indicare che vuoi andare avanti ma tiri in due direzioni insieme. Nel [lessico dei tarocchi](/it/lessico/) trovi per ogni carta il significato dritto e rovesciato.
 
 ### Riflettere sul risultato
 

@@ -20,7 +20,7 @@ También le cuesta la constancia: cuando la novedad se acaba, su interés se apa
 
 En el amor, el Mono es juguetón, apasionado y muy estimulante. Necesita una pareja con la que pueda reír, debatir y descubrir cosas nuevas. Le atraen las personas inteligentes y con sentido del humor, y la monotonía es su gran enemiga.
 
-El sitio le atribuye cuatro afinidades: el [Buey](/es/zodiaco-chino/buey/), el [Conejo](/es/zodiaco-chino/conejo/), el [Dragón](/es/zodiaco-chino/dragon/) y la [Rata](/es/zodiaco-chino/rata/). Con la Rata comparte agilidad mental y astucia, y juntos son un equipo difícil de superar. El Dragón le aporta visión y ambición, y el Mono le devuelve creatividad y táctica. El Buey, por su parte, ofrece la estabilidad que al Mono le falta, mientras que el Conejo suaviza su lado más competitivo con calma y tacto.
+Tiene cuatro afinidades destacadas: el [Buey](/es/zodiaco-chino/buey/), el [Conejo](/es/zodiaco-chino/conejo/), el [Dragón](/es/zodiaco-chino/dragon/) y la [Rata](/es/zodiaco-chino/rata/). Con la Rata comparte agilidad mental y astucia, y juntos son un equipo difícil de superar. El Dragón le aporta visión y ambición, y el Mono le devuelve creatividad y táctica. El Buey, por su parte, ofrece la estabilidad que al Mono le falta, mientras que el Conejo suaviza su lado más competitivo con calma y tacto.
 
 Las combinaciones difíciles son con el Tigre y el Cerdo. El Tigre, directo y orgulloso, puede tomarse mal las bromas y la astucia del Mono. Con el Cerdo, sincero y confiado, el riesgo es que uno sienta que el otro no juega limpio. Para revisar una pareja en concreto, prueba la [comparación de signos del zodiaco chino](/es/comparar-zodiaco-chino/).
 
@@ -48,7 +48,7 @@ Ten en cuenta que el año chino cambia con el Año Nuevo chino, que cae entre el
 
 ### El Mono en 2026, el año del Caballo de Fuego
 
-Desde el 17 de febrero de 2026 transcurre el año del Caballo de Fuego, que se cerrará el 6 de febrero de 2027 al empezar el de la Cabra de Fuego. Según los datos del sitio, Mono y Caballo no son ni afines ni opuestos: la relación es neutral. El ritmo veloz del año puede encajar con la curiosidad del Mono, pero también multiplicar las distracciones. Una reflexión útil para estos meses: ¿cuál de tus muchas ideas merece de verdad que la lleves hasta el final? Para una visión general del ciclo, visita el [horóscopo chino](/es/horoscopo-chino/), y si quieres cruzar tu signo chino con tu signo occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
+Desde el 17 de febrero de 2026 transcurre el año del Caballo de Fuego, que se cerrará el 6 de febrero de 2027 al empezar el de la Cabra de Fuego. En nuestra comparación, Mono y Caballo no son ni afines ni opuestos: la relación es neutral. El ritmo veloz del año puede encajar con la curiosidad del Mono, pero también multiplicar las distracciones. Una reflexión útil para estos meses: ¿cuál de tus muchas ideas merece de verdad que la lleves hasta el final? Para una visión general del ciclo, visita el [horóscopo chino](/es/horoscopo-chino/), y si quieres cruzar tu signo chino con tu signo occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
 
 ### El Mono en el año de la Cabra de Fuego 2027
 

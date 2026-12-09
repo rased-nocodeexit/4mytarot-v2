@@ -12,7 +12,7 @@ After the falling tower of card XVI, this is the first quiet scene. The woman's 
 
 Reversed, The Star in love is less about something going wrong and more about hope that has gone quiet. In a relationship, it can describe a couple who got through a hard time and are technically fine, but who no longer talk about plans for the future together. Or one of you has stopped expecting much and is keeping the peace on autopilot. The card asks what you used to hope for together, and whether a small shared plan, like a weekend away or a project at home, could relight it.
 
-For singles, the reversed card often shows dating after disappointment: going through the motions while privately sure it will not work out. It may also point to idealising someone from afar instead of letting a real person get close. The invitation is to look after your own spark first, so you have something to offer again. You will find the upright meaning in [The Star in love: healing and hope](/en/guide/cards/the-star-tarot-love/).
+For singles, the reversed card often shows dating after disappointment: going through the motions while privately sure it will not work out. It may also point to idealizing someone from afar instead of letting a real person get close. The invitation is to look after your own spark first, so you have something to offer again. You will find the upright meaning in [The Star in love: healing and hope](/en/guide/cards/the-star-tarot-love/).
 
 ## The Star as feelings
 
@@ -34,7 +34,7 @@ As a person, The Star is someone whose calm presence makes others feel safe enou
 
 ## The Star for health and wellbeing
 
-The Star brings a soft, restorative tone to wellbeing questions. It often appears in a phase of recovery, when energy returns slowly after a demanding period and you are learning to trust your body again. The card favours gentle habits: time outdoors, especially in the evening, enough water, calm music, and sleep in a dark, quiet room. It also encourages hope as part of looking after yourself, by keeping something to look forward to on your calendar. Please see the card as encouragement for reflection, not as medical advice, and bring any worry about your health to a doctor.
+The Star brings a soft, restorative tone to wellbeing questions. It often appears in a phase of recovery, when energy returns slowly after a demanding period and you are learning to trust your body again. The card favors gentle habits: time outdoors, especially in the evening, enough water, calm music, and sleep in a dark, quiet room. It also encourages hope as part of looking after yourself, by keeping something to look forward to on your calendar. Please see the card as encouragement for reflection, not as medical advice, and bring any worry about your health to a doctor.
 
 ## The Star as your year card
 

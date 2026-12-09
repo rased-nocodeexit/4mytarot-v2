@@ -25,7 +25,7 @@ Una domanda che può fargli bene: "Sto guidando le persone o le sto trascinando?
 
 In amore il Drago è intenso, leale e protettivo. Ammira chi ha una personalità forte e si annoia con chi lo asseconda in tutto. Ha bisogno di sentirsi apprezzato, ma anche di un partner che gli tenga testa con affetto.
 
-Secondo la tradizione si intende al meglio con [il Gallo](/it/zodiaco-cinese/gallo/), [il Topo](/it/zodiaco-cinese/topo/) e [la Scimmia](/it/zodiaco-cinese/scimmia/):
+Secondo la tradizione si intende meglio con [il Gallo](/it/zodiaco-cinese/gallo/), [il Topo](/it/zodiaco-cinese/topo/) e [la Scimmia](/it/zodiaco-cinese/scimmia/):
 
 - Con il **Topo** forma una squadra brillante: il Drago sogna, il Topo pianifica come arrivarci.
 - La **Scimmia** lo diverte e lo stimola, con un'intelligenza vivace che non lo teme.

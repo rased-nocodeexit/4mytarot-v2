@@ -33,7 +33,7 @@ Bilge yaşlı, büyük anne, kahraman, gölge, düzenbaz: Bunlar arketiplere ör
 
 Astroloji de aynı şekilde okunabilir. On iki burç, on iki farklı tutumu temsil eder: Koç'un atılganlığı, Yengeç'in koruyuculuğu, Oğlak'ın sabrı. Dört element (ateş, toprak, hava, su) ise enerjinin dört temel biçimini anlatır.
 
-Bu dili bir ayna olarak kullanmak için burcunun seni "belirlediğine" inanman gerekmez. [12 Burç İşareti](/tr/burc-isaretleri/) arasında gezinip "Hangi burcun anlatımında kendimi gerçekten görüyorum, hangisinde hiç görmüyorum?" diye sormak, kendini tanımak için ilginç bir egzersizdir. Astrolojinin bilimsel sınırlarını [Astroloji Ne Yapabilir – ve Ne Yapamaz?](/tr/rehber/astrologie-grenzen/) yazısında ele alıyoruz.
+Bu dili bir ayna olarak kullanmak için burcunun seni "belirlediğine" inanman gerekmez. [12 burcun özellikleri](/tr/burc-isaretleri/) arasında gezinip "Hangi burcun anlatımında kendimi gerçekten görüyorum, hangisinde hiç görmüyorum?" diye sormak, kendini tanımak için ilginç bir egzersizdir. Astrolojinin bilimsel sınırlarını [Astroloji neyi söyler, neyi söyleyemez?](/tr/rehber/astrologie-grenzen/) yazısında ele alıyoruz.
 
 ## I Ching nedir?
 
@@ -61,7 +61,7 @@ Bu yüzden 4mytarot.com'da kartlar rastgele çekilir: Rastlantı, kendi seçseyd
 
 Semboller ne kadar güçlü olursa olsun, bir şeyi kanıtlamaz ve geleceği göstermez. Arketipler psikolojide bir yorum çerçevesidir; deneysel olarak kanıtlanmış bir yasa değildir. Bir kart, bir burç ya da bir heksagram sana düşünecek bir şey verir, ama kararı ve sorumluluğu senden almaz. Ciddi ruhsal sıkıntılarda bir uzmana başvurmanın yerini de tutmaz.
 
-Sembolleri sezgiyle mi yoksa yapılandırılmış bir yöntemle mi okumak gerektiğini merak ediyorsan, [Sezgisel vs. Yansıtıcı Okumalar](/tr/rehber/intuitiv-vs-reflektiv/) yazısına göz atabilirsin.
+Sembolleri sezgiyle mi yoksa yapılandırılmış bir yöntemle mi okumak gerektiğini merak ediyorsan, [Sezgisel ve yansıtıcı okuma](/tr/rehber/intuitiv-vs-reflektiv/) yazısına göz atabilirsin.
 
 ## Sık sorulan sorular
 

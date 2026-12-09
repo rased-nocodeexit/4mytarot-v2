@@ -1,5 +1,5 @@
 ---
-title: La Stella tarocchi: sì o no, carta dell'anno e rovesciata
+title: La Stella nei tarocchi: sì o no, carta dell'anno, rovesciata
 metaDescription: La Stella risponde sì nelle domande sì o no. Cosa indica come sentimenti, come persona e carta dell'anno, e cosa dice rovesciata quando la fiducia vacilla.
 ---
 ## Simbolismo della Stella

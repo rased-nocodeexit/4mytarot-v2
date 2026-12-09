@@ -1,6 +1,6 @@
 ---
 title: King of Swords Tarot: Yes or No, Feelings & as a Person
-metaDescription: Yes or no? The King of Swords says maybe and waits for evidence. See him as feelings, as a person, and when reversed in love logic becomes control.
+metaDescription: Yes or no? The King of Swords says maybe and waits for evidence. See him as feelings, as a person, and reversed in love, where logic becomes control.
 ---
 ## King of Swords symbolism: what the card shows
 
@@ -22,11 +22,11 @@ Reversed, the same person may be weighing pros and cons so coolly that no feelin
 
 ## King of Swords: yes or no?
 
-**Maybe** – this is a judge's answer, and a judge rules only after the evidence is in. The King of Swords suits questions that can be decided by facts and principles: "Should I sign this agreement?", "Is it fair to ask for more responsibility?", "Should I report what I saw?" His maybe asks you to read every clause, check your reasons and then decide; for legal or financial questions, that may include asking a professional. Reversed, the answer is clouded by pride or by someone else's authority, so a second opinion is wise. The [yes or no tarot](/en/yes-no-tarot/) gives you a quick first tendency for your question.
+**Maybe** – this is a judge's answer, and a judge rules only after the evidence is in. The King of Swords suits questions that can be decided by facts and principles: "Should I sign this agreement?", "Is it fair to ask for more responsibility?", "Should I report what I saw?" His maybe asks you to read every clause, check your reasons and then decide; for legal or financial questions, that may include asking a professional. Reversed, the answer is clouded by pride or by someone else's authority, so a second opinion is wise. The [yes or no tarot](/en/yes-no-tarot/) gives you a quick first read on your question.
 
 ## King of Swords as your card of the day
 
-As your card of the day, the King of Swords is a good companion for one overdue decision. Notice where you have been waiting for a feeling to make up your mind for you. Today, decide on the evidence instead. A practical way: take one open question, write the two strongest reasons for each option, choose, and note in one sentence why. If you have to give someone feedback, keep it fair and specific rather than general. Your [daily tarot card](/en/daily-card/) can come up reversed too, which shifts the focus from making judgements to checking them.
+As your card of the day, the King of Swords is a good companion for one overdue decision. Notice where you have been waiting for a feeling to make up your mind for you. Today, decide on the evidence instead. One practical approach: take one open question, write the two strongest reasons for each option, choose, and note in one sentence why. If you have to give someone feedback, keep it fair and specific rather than general. Your [daily tarot card](/en/daily-card/) can come up reversed too, which shifts the focus from making judgements to checking them.
 
 ## King of Swords as a person
 
@@ -36,7 +36,7 @@ The shadow side is rigidity. This person may treat feelings as noise, speak to o
 
 ## King of Swords for health and wellbeing
 
-For wellbeing, the King of Swords favours structure: regular sleep, planned meals, a routine you can actually keep. He is the card of reading the facts before you change a habit, which is a sensible instinct. The risk is living entirely in your head and overriding signals of tiredness because the schedule says otherwise. Treat rest as an appointment you would not cancel, and listen to your body with the same respect you give to good arguments. This is food for reflection only: the card is not medical advice, and anything about your health belongs in a conversation with a doctor.
+For wellbeing, the King of Swords favors structure: regular sleep, planned meals, a routine you can actually keep. He is the card of reading the facts before you change a habit, which is a sensible instinct. The risk is living entirely in your head and overriding signals of tiredness because the schedule says otherwise. Treat rest as an appointment you would not cancel, and listen to your body with the same respect you give to good arguments. This is food for reflection only: the card is not medical advice, and anything about your health belongs in a conversation with a doctor.
 
 ## King of Swords affirmation
 

@@ -1,6 +1,6 @@
 ---
 title: The Lovers Tarot Decision: Yes or No and Choosing by Values
-metaDescription: The Lovers tarot in a decision means a choice that tests your values. See the yes or no answer, upright and reversed meanings, and practical advice.
+metaDescription: In a tarot decision, The Lovers marks a choice that tests your values. See the yes or no answer, upright and reversed meanings, and practical advice.
 reflectionQuestions: ["Which of my core values is really at stake in this decision?", "If nobody else had an opinion, which option would I choose?", "Where do my heart and my head agree, and where do they pull apart?", "What would I need to accept or give up to fully commit to one path?"]
 notMeanings: ["It does not mean your decision is only about romance; it covers any choice rooted in your values.", "It does not mean there is one perfect option with no trade-offs.", "It does not mean you should follow your feelings and ignore practical reasoning."]
 lifeSituations: ["You are deciding whether to move in with a partner or take a relationship to the next stage.", "You have two attractive paths, such as a stable job and a meaningful but riskier one.", "Family expectations point one way while your own convictions point another.", "You are asked to compromise a principle at work in exchange for an advantage."]
@@ -11,7 +11,7 @@ The Lovers in a tarot decision reading marks a choice that goes deeper than prac
 
 The Lovers is a yes, with an important qualifier: it is a yes to the option that matches who you really are. The card rarely approves a choice made to please others or to avoid conflict. If you already sense which path feels honest, The Lovers confirms it.
 
-The number six explains why. In the Major Arcana, card VI follows The Hierophant, the card of tradition and inherited rules. With The Lovers, you move from following external guidance to making your own conscious choice. Six is also a number of balance and harmony, and the harmony here comes from aligning your decision with your inner compass.
+The number six explains why. In the Major Arcana, card VI follows The Hierophant, the card of tradition and inherited rules. With The Lovers, you move from following external guidance to making your own deliberate choice. Six is also a number of balance and harmony, and the harmony here comes from aligning your decision with your inner compass.
 
 ## The Imagery Behind the Choice
 
@@ -19,15 +19,15 @@ In the Rider-Waite card, a naked man and woman stand beneath a large angel, usua
 
 Behind the man stands a tree with twelve flames, often linked to the Tree of Life. Behind the woman grows a fruit tree with a serpent wound around its trunk, the Tree of Knowledge. These two trees show that every real choice involves temptation and consequence as well as vitality and desire. You are not choosing in a vacuum.
 
-Notice the gaze. The man looks at the woman, and she looks up to the angel. This chain is a picture of how a good decision works: feeling connects to reason, and reason connects to something higher, such as your principles. A mountain rises between the two figures, a reminder that the choice can feel like a real challenge to climb.
+Notice the gaze. The man looks at the woman, and she looks up at the angel. This chain is a picture of how a good decision works: feeling connects to reason, and reason connects to something higher, such as your principles. A mountain rises between the two figures, a reminder that the choice can feel like a real challenge to climb.
 
 ## The Lovers Upright in a Decision
 
-Upright, The Lovers says a significant choice is in front of you, and that it concerns your relationships or your personal values. It asks you to bring your heart and mind to the same table. A decision made only on logic may feel hollow later, and one made only on emotion may not hold up in daily life.
+Upright, The Lovers says a significant choice is in front of you, and that it concerns your relationships or your personal values. It asks you to bring your heart and mind to the same table. A decision based only on logic may feel hollow later, and one based only on emotion may not hold up in daily life.
 
-The card also emphasises commitment. Choosing one path means letting another go, and The Lovers asks you to accept that honestly instead of trying to keep both doors half open. Half-commitments tend to create the very disharmony this card warns against.
+The card also emphasizes commitment. Choosing one path means letting another go, and The Lovers asks you to accept that honestly instead of trying to keep both doors half open. Half-commitments tend to create the very disharmony this card warns against.
 
-Finally, upright Lovers suggests you have the capacity to choose well. You do not need someone else to make the call. Trust that you can honour both your feelings and your wisdom.
+Finally, upright Lovers suggests you have the capacity to choose well. You do not need someone else to make the call. Trust that you can honor both your feelings and your wisdom.
 
 ## Typical Decision Situations for The Lovers
 
@@ -55,7 +55,7 @@ Begin by naming your values. Write down the three that matter most in this situa
 
 Next, separate your voice from others' voices. List what you think you should do, then mark beside each point whose opinion it really is. Anything that comes from fear of disappointing someone deserves a second look.
 
-Try a short visualisation. Imagine yourself one year into each option, waking up on an ordinary day. Notice where your body relaxes and where it tightens. The Lovers is an air-associated card, linked to Gemini, so clear thinking matters, but it also asks you to listen to that physical response.
+Try a short visualization. Imagine yourself one year into each option, waking up on an ordinary day. Notice where your body relaxes and where it tightens. The Lovers is an air-associated card, linked to Gemini, so clear thinking matters, but it also asks you to listen to that physical response.
 
 Finally, commit fully once you choose. Tell the people involved, set a first step and stop reopening the question every day.
 

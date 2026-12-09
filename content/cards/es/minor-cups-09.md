@@ -1,6 +1,6 @@
 ---
 title: Nueve de Copas Tarot: carta de los deseos, sí o no y amor
-metaDescription: El Nueve de Copas dice sí: es la carta de los deseos. Qué siente alguien cuando sale, cómo es como persona y qué revela invertido en el amor sobre la imagen.
+metaDescription: El Nueve de Copas dice sí: es la carta de los deseos. Qué siente alguien cuando sale, cómo es como persona y qué revela invertido en el amor sobre las apariencias.
 ---
 ## Simbolismo del Nueve de Copas
 
@@ -10,7 +10,7 @@ La postura lo dice todo: brazos cruzados, cuerpo asentado, mirada directa al fre
 
 ## Nueve de Copas invertido en el amor
 
-Invertido, el Nueve de Copas en el amor suele hablar de una satisfacción que se queda en la superficie. En pareja puede notarse cuando la relación luce muy bien hacia fuera, en las fotos, en las cenas con amigos, en la casa bonita, mientras por dentro falta conversación o ternura. También puede reflejar comodidad excesiva: los dos están bien y por eso nadie propone nada nuevo, ni un plan distinto ni una charla sobre hacia dónde va lo vuestro.
+Invertido, el Nueve de Copas en el amor suele hablar de una satisfacción que se queda en la superficie. En pareja puede notarse cuando la relación luce muy bien hacia fuera, en las fotos, en las cenas con amigos, en la casa bonita, mientras por dentro falta conversación o ternura. También puede reflejar comodidad excesiva: los dos están bien y por eso nadie propone nada nuevo, ni un plan distinto ni una charla sobre hacia dónde va la relación.
 
 Si no tienes pareja, la carta invertida puede describir una lista de requisitos tan larga que nadie la cumple, o la sensación de haber conseguido a alguien que deseabas y descubrir que no te hace tan feliz como imaginabas. No es un mal presagio; es una invitación a preguntarte qué deseas de verdad y no solo qué queda bien. Para la lectura al derecho, consulta [el Nueve de Copas en el amor y los deseos del corazón](/es/guia/cartas/nueve-de-copas-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta puede reflejar a alguien que disfruta de la relación sin im
 
 ## Nueve de Copas: ¿sí o no?
 
-**Sí** – el Nueve de Copas es uno de los síes más claros del palo de Copas. Su escena es la de un deseo cumplido, y por eso responde bien a preguntas como «¿Conseguiré lo que estoy buscando?», «¿Es buen momento para darme este gusto?» o «¿Saldrá bien este plan que tanto me ilusiona?». Invertido, la respuesta sigue siendo sí, pero con una pregunta añadida: ¿lo que pides te hará feliz o solo te dará la imagen de serlo? Puedes formular tu consulta en la [tirada de sí o no con una sola carta](/es/tarot-si-o-no/).
+**Sí**. El Nueve de Copas es uno de los síes más claros del palo de Copas. Su escena es la de un deseo cumplido, y por eso responde bien a preguntas como «¿Conseguiré lo que estoy buscando?», «¿Es buen momento para darme este gusto?» o «¿Saldrá bien este plan que tanto me ilusiona?». Invertido, la respuesta sigue siendo sí, pero con una pregunta añadida: ¿lo que pides te hará feliz o solo te dará la imagen de serlo? Puedes formular tu consulta en la [tirada de sí o no con una sola carta](/es/tarot-si-o-no/).
 
 ## Nueve de Copas como carta del día
 
@@ -40,9 +40,9 @@ En el terreno del bienestar, el Nueve de Copas pone el acento en el placer y la 
 
 ## Afirmación del Nueve de Copas
 
-"Me permito disfrutar de lo que he logrado, sin pedir perdón por ello."
+«Me permito disfrutar de lo que he logrado, sin pedir perdón por ello.»
 
-"Mi satisfacción crece cuando la comparto con quienes quiero."
+«Mi satisfacción crece cuando la comparto con quienes quiero.»
 
 ## Preguntas frecuentes sobre el Nueve de Copas
 

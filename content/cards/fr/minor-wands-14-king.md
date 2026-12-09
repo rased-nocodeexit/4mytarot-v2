@@ -4,7 +4,7 @@ metaDescription: Le Roi de Bâtons répond oui. Son sens en sentiments, en tant 
 ---
 ## Symbolisme du Roi de Bâtons
 
-Avec le Roi de Bâtons, le feu de la suite atteint sa forme la plus mûre. Le tarot Rider-Waite-Smith, publié en 1909 avec les dessins de Pamela Colman Smith, le montre assis sur un trône orné de lions et de salamandres, le corps légèrement tourné de côté, comme s'il regardait déjà plus loin que la scène. Il tient un bâton fleuri et sa couronne évoque des flammes. À ses pieds se tient une petite salamandre vivante.
+Avec le Roi de Bâtons, le feu des Bâtons atteint sa forme la plus mûre. Le tarot Rider-Waite-Smith, publié en 1909 avec les dessins de Pamela Colman Smith, le montre assis sur un trône orné de lions et de salamandres, le corps légèrement tourné de côté, comme s'il regardait déjà plus loin que la scène. Il tient un bâton fleuri et sa couronne évoque des flammes. À ses pieds se tient une petite salamandre vivante.
 
 Les salamandres qui décorent son manteau et son trône se mordent la queue, formant des cercles fermés : une image de continuité, d'une énergie qui se renouvelle au lieu de s'épuiser. C'est la grande différence avec le Cavalier, dont le feu part dans toutes les directions. Les lions disent la noblesse et le courage, la salamandre au sol rappelle que ce roi garde le contact avec la source de sa force. Son regard de côté traduit la vision : il voit le projet entier avant qu'il n'existe. Comme tous les rois du tarot, il représente la maîtrise extérieure d'un élément. Ici, la passion est devenue direction.
 
@@ -12,7 +12,7 @@ Les salamandres qui décorent son manteau et son trône se mordent la queue, for
 
 Inversé en amour, le Roi de Bâtons signale souvent une relation où l'un décide et l'autre suit. Dans un couple, cela peut être le partenaire qui choisit seul les vacances, l'appartement et le calendrier, persuadé d'agir pour le bien commun, ou celui qui se fâche dès qu'on discute ses plans. La carte peut aussi montrer des promesses grandioses qui ne se concrétisent pas : le projet de maison, de mariage ou de voyage annoncé avec panache puis laissé en suspens.
 
-Pour les célibataires, la carte renversée évoque volontiers une attirance pour des personnes brillantes qui demandent surtout d'être admirées, ou des exigences si élevées que personne n'arrive à la hauteur. Elle n'annonce pas de rupture. Elle t'invite à vérifier si l'amour se vit à deux voix. Tu trouveras la lecture à l'endroit dans [le Roi de Bâtons en amour](/fr/guide/cartes/roi-de-batons-tarot-amour/).
+Pour les célibataires, la carte inversée évoque volontiers une attirance pour des personnes brillantes qui demandent surtout d'être admirées, ou des exigences si élevées que personne n'arrive à la hauteur. Elle n'annonce pas de rupture. Elle t'invite à vérifier si l'amour se vit à deux voix. Tu trouveras la lecture à l'endroit dans [le Roi de Bâtons en amour](/fr/guide/cartes/roi-de-batons-tarot-amour/).
 
 ## Roi de Bâtons en sentiments
 
@@ -22,7 +22,7 @@ Inversé, le Roi suggère des sentiments réels mais freinés par l'orgueil, l'i
 
 ## Roi de Bâtons : oui ou non ?
 
-**Oui** – le Roi de Bâtons répond par un oui solide, celui d'une décision qu'on assume. Il soutient les questions de leadership et d'initiative : « Dois-je me mettre à mon compte ? », « Est-ce le moment de prendre la tête de ce projet ? », « Faut-il présenter ma vision au comité ? ». Son oui suppose que tu prennes les rênes et que tu portes la responsabilité qui va avec. Inversé, le oui tient toujours, mais ne force personne à suivre ton rythme. Pour une autre question, fais un tirage au [tarot oui ou non](/fr/tarot-oui-non/).
+**Oui** – le Roi de Bâtons répond par un oui solide, celui d'une décision qu'on assume. Il soutient les questions de leadership et d'initiative : « Dois-je me mettre à mon compte ? », « Est-ce le moment de prendre la tête de ce projet ? », « Faut-il présenter ma vision au comité ? ». Son oui suppose que tu prennes les rênes et que tu portes la responsabilité qui va avec. Inversé, le oui tient toujours, à condition de ne forcer personne à suivre ton rythme. Pour une autre question, fais un tirage au [tarot oui ou non](/fr/tarot-oui-non/).
 
 ## Roi de Bâtons comme carte du jour
 
@@ -30,7 +30,7 @@ Quand le Roi de Bâtons arrive comme carte du jour, la journée t'appelle à mon
 
 ## Roi de Bâtons en tant que personne
 
-En tant que personne, le Roi de Bâtons est le bâtisseur qui inspire. C'est la fondatrice d'une petite entreprise qui embauche ses premiers salariés, l'entraîneur qui transforme une équipe de quartier, le voisin qui lance la fête de la rue et trouve des bénévoles en une soirée. Ses qualités : vision, courage, sens de l'honneur, capacité à transformer une idée en mouvement collectif. Il tient parole et attend la même chose des autres. Son ombre naît de cette intensité : impatience envers ceux qui vont moins vite, colères brèves mais vives, difficulté à écouter quand il est sûr d'avoir raison, et parfois un ego qui confond l'équipe avec son public. À son meilleur, il fait grandir les autres au lieu de les éclipser.
+En tant que personne, le Roi de Bâtons est le bâtisseur qui inspire. C'est la fondatrice d'une petite entreprise qui embauche ses premiers salariés, l'entraîneur qui transforme une équipe de quartier, le voisin qui lance la fête de la rue et trouve des bénévoles en une soirée. Ses qualités : vision, courage, sens de l'honneur, capacité à transformer une idée en mouvement collectif. Il tient parole et attend la même chose des autres. Sa part d'ombre naît de cette intensité : impatience envers ceux qui vont moins vite, colères brèves mais vives, difficulté à écouter quand il est sûr d'avoir raison, et parfois un ego qui confond l'équipe avec son public. À son meilleur, il fait grandir les autres au lieu de les éclipser.
 
 ## Roi de Bâtons : santé et bien-être
 

@@ -6,7 +6,7 @@ metaDescription: The Four of Pentacles answers maybe. Learn what it shows as fee
 
 In the classic Rider-Waite-Smith deck, published in 1909 with artwork by Pamela Colman Smith, the Four of Pentacles shows a crowned man seated on a stone block with a town behind him. He hugs one pentacle tightly against his chest, balances a second on top of his crown and keeps the last two pinned under his feet. Every coin he owns touches his body; nothing is in motion.
 
-The details carry the meaning. Pentacles are the earth suit, tied to money, the body, home and the practical things that keep life running. Four is the number of structure: four walls, four corners, a stable base. Here that stability has turned into a posture. The coin on the crown suggests thoughts organised around what he owns, the one at his heart that feelings are guarded too, and the two under his feet that he cannot walk anywhere without giving something up. The town hints at the world of trade and people he has turned his back on. The card is less about wealth than about the grip.
+The details carry the meaning. Pentacles are the earth suit, tied to money, the body, home and the practical things that keep life running. Four is the number of structure: four walls, four corners, a stable base. Here that stability has turned into a posture. The coin on the crown suggests thoughts organized around what he owns, the one at his heart that feelings are guarded too, and the two under his feet that he cannot walk anywhere without giving something up. The town hints at the world of trade and people he has turned his back on. The card is less about wealth than about the grip.
 
 ## Four of Pentacles reversed in love
 
@@ -16,9 +16,9 @@ For singles, the reversed card often points to old walls coming down. You may no
 
 ## Four of Pentacles as feelings
 
-If your question is "what do they feel for me?", the Four of Pentacles usually describes feelings that are real but closely held. The person may value you a great deal and want to keep you in their life, sometimes with a protective or even possessive streak. What they find harder is showing it openly. Commitment may come before tenderness and practical gestures before words, and they might measure how much they invest until they feel safe. It is the energy of someone who fears losing you more than they dare to open up.
+If your question is "what do they feel for me?", the Four of Pentacles usually describes feelings that are real but closely held. The person may value you a great deal and want to keep you in their life, sometimes with a protective or even possessive streak. What they find harder is showing it openly. Commitment may come before tenderness and practical gestures before words, and they might measure how much they invest until they feel safe. It is the energy of someone whose fear of losing you is stronger than their courage to open up.
 
-Reversed, the card can suggest that this guardedness is easing and the person is ready to share more of themselves. In another reading, it shows their fear of losing control pushing them to step back. Treat either as a tendency to reflect on; only they can tell you what they actually feel.
+Reversed, the card can suggest that this guardedness is easing and the person is ready to share more of themselves. In another reading, it shows their fear of losing control pushing them to step back. Treat either as a possibility to reflect on; only they can tell you what they actually feel.
 
 ## Four of Pentacles: yes or no?
 
@@ -54,4 +54,4 @@ The two cards follow each other in the suit and tell a short story. The Four hol
 
 ### Should I save or spend when the Four of Pentacles appears?
 
-Upright, it does favour keeping a reserve and avoiding impulse purchases, especially when your finances have felt shaky. It also asks whether saving has become a way of never using your resources for what you value. The card does not replace financial advice, but a clear budget with room for one meaningful expense often fits its spirit. For bigger choices, read [the Four of Pentacles in decisions](/en/guide/cards/four-of-pentacles-tarot-decision/).
+Upright, it does favor keeping a reserve and avoiding impulse purchases, especially when your finances have felt shaky. It also asks whether saving has become a way of never using your resources for what you value. The card does not replace financial advice, but a clear budget with room for one meaningful expense often fits its spirit. For bigger choices, read [the Four of Pentacles in decisions](/en/guide/cards/four-of-pentacles-tarot-decision/).

@@ -26,7 +26,7 @@ In the late 1940s the psychologist Bertram Forer gave his students a "personal" 
 
 ### Confirmation bias
 
-We notice what fits and forget what does not. If a reading mentions "a change at work" and you change jobs eight months later, the reading feels confirmed. The ten other statements that never happened quietly fade from memory.
+We notice what fits and forget what does not. If a reading mentions "a change at work" and you change jobs eight months later, the reading feels confirmed. The ten other predictions that never came true quietly fade from memory.
 
 ### Retrofitting
 
@@ -51,7 +51,7 @@ When you look at a card in relation to a question, several things happen at once
 - **Projection:** you read your own concerns into the image. The figure on the Five of Cups looks at three spilled cups; what you think they represent tells you what you are mourning.
 - **Distance:** talking about "the figure on the card" is easier than talking about yourself. That small step back can make a painful subject approachable.
 - **Structure:** spread positions such as "obstacle" or "advice" force you to think about aspects of a situation you might have skipped.
-- **Archetypes:** C. G. Jung saw images like the Fool, the Hermit or the Great Mother as archetypal patterns that recur across cultures. Whether or not you follow Jung, the figures are familiar enough that you recognise yourself in them.
+- **Archetypes:** C. G. Jung saw images like the Fool, the Hermit or the Great Mother as archetypal patterns that recur across cultures. Whether or not you follow Jung, the figures are familiar enough that you recognize yourself in them.
 
 This is also why the way you read matters. The guide on [intuitive vs. reflective readings](/en/guide/intuitiv-vs-reflektiv/) shows two different ways to work with these effects.
 
@@ -75,7 +75,7 @@ Because prediction is what many people hope for, it is also what some sellers pr
 - says a bad outcome can be prevented only with an extra paid service;
 - uses fear to keep you coming back.
 
-Honest tarot sounds different: open, careful, focused on your options. If you want to know more about the practical limits of tarot, such as when not to use it at all, see [when tarot is helpful and when not](/en/guide/tarot-grenzen-nutzen/).
+Honest tarot sounds different: open, careful, focused on your options. If you want to know more about the practical limits of tarot, such as when not to use it at all, see [when tarot helps and when it doesn't](/en/guide/tarot-grenzen-nutzen/).
 
 ## Frequently Asked Questions
 

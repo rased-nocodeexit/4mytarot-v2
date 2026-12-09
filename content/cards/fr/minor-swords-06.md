@@ -1,6 +1,6 @@
 ---
-title: Six d'Épées Tarot : oui ou non, sentiments, amour inversé
-metaDescription: Le Six d'Épées répond peut-être : tout dépend du pas suivant. Ce qu'il révèle en sentiments, en tant que personne et inversé en amour, quand on hésite à partir.
+title: Six d'Épées Tarot : oui ou non, sentiments, inversé en amour
+metaDescription: Le Six d'Épées répond peut-être : tout dépend du pas suivant. Son sens en sentiments, en tant que personne et inversé en amour, quand on hésite à partir.
 ---
 ## Symbolisme du Six d'Épées
 
@@ -16,7 +16,7 @@ Pour les célibataires, la lame retournée met souvent le doigt sur une ancienne
 
 ## Six d'Épées en sentiments
 
-Quand tu demandes « que ressent cette personne pour moi ? », le Six d'Épées évoque des sentiments calmes, encore marqués par une période difficile. La personne peut voir en toi un refuge, quelqu'un avec qui elle se sent en sécurité après des moments agités, sans forcément être prête à tout exprimer. Ses émotions avancent doucement, plus dans les gestes de soutien que dans les grandes déclarations. Parfois, la carte indique aussi qu'elle prend de la distance pour se remettre, sans que cela parle contre toi.
+Quand tu demandes « que ressent cette personne pour moi ? », le Six d'Épées évoque des sentiments calmes, encore marqués par une période difficile. La personne peut voir en toi un refuge, quelqu'un avec qui elle se sent en sécurité après des moments agités, sans forcément être prête à tout exprimer. Ses émotions avancent doucement, plus dans les gestes de soutien que dans les grandes déclarations. Parfois, la carte indique aussi qu'elle prend de la distance pour se remettre, sans que cela soit dirigé contre toi.
 
 Inversé, la lame suggère des sentiments freinés par le passé : une blessure ancienne ou un attachement qui n'est pas encore réglé l'empêche d'aller vers toi. Garde ces lectures comme des hypothèses ; seul un dialogue ouvert peut éclairer ce qu'elle vit.
 
@@ -30,11 +30,11 @@ Aujourd'hui, le Six d'Épées t'invite à quitter un état d'esprit agité plut�
 
 ## Six d'Épées en tant que personne
 
-En tant que personne, le Six d'Épées représente souvent quelqu'un qui accompagne les autres dans les passages difficiles : celle ou celui qui conduit l'ami à la gare, aide à faire les cartons, écoute sans juger après une séparation. On peut aussi y voir une personne qui a elle-même beaucoup traversé et qui en garde une forme de calme réfléchi. Ses forces : patience, discrétion, sens pratique dans les moments de crise. Son ombre : partir dès que l'atmosphère se tend, éviter les confrontations en changeant de cap, ou porter les fardeaux des autres au point d'oublier les siens. Si la carte parle de toi, elle te demande qui te fait traverser, à ton tour.
+En tant que personne, le Six d'Épées représente souvent quelqu'un qui accompagne les autres dans les passages difficiles : celle ou celui qui conduit l'ami à la gare, aide à faire les cartons, écoute sans juger après une séparation. On peut aussi y voir une personne qui a elle-même beaucoup traversé et qui en garde une forme de calme réfléchi. Ses forces : patience, discrétion, sens pratique dans les moments de crise. Sa part d'ombre : partir dès que l'atmosphère se tend, éviter les confrontations en changeant de cap, ou porter les fardeaux des autres au point d'oublier les siens. Si la carte parle de toi, elle te demande qui te fait traverser, à ton tour.
 
 ## Six d'Épées : santé et bien-être
 
-Pour le bien-être, le Six d'Épées évoque une phase de récupération après une période éprouvante. L'énergie revient par paliers, pas d'un seul coup, et la carte encourage à respecter ce rythme : reprendre une activité physique doucement, accepter des journées plus lentes, s'offrir un changement d'air si c'est possible, même un week-end. Elle rappelle aussi que l'eau calme se construit avec des habitudes simples, comme des repas réguliers ou un coucher à heure fixe. Cette carte est une invitation à réfléchir et non un avis médical ; si ta santé t'inquiète, consulte un médecin.
+Pour le bien-être, le Six d'Épées évoque une phase de récupération après une période éprouvante. L'énergie revient par paliers, pas d'un seul coup, et la carte encourage à respecter ce rythme : reprendre une activité physique doucement, accepter des journées plus lentes, s'offrir un changement d'air si c'est possible, même un week-end. Elle rappelle aussi que le calme se construit avec des habitudes simples, comme des repas réguliers ou un coucher à heure fixe. Cette carte est une invitation à réfléchir et non un avis médical ; si ta santé t'inquiète, consulte un médecin.
 
 ## Affirmation du Six d'Épées
 

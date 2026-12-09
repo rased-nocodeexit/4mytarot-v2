@@ -1,5 +1,5 @@
 ---
-title: Fante di Coppe Tarocchi: come persona, sentimenti e sì o no
+title: Fante di Coppe nei tarocchi: persona, sentimenti e sì o no
 metaDescription: Il Fante di Coppe dice sì con dolcezza. Chi descrive come persona, cosa rivela come sentimenti e cosa significa rovesciato in amore, tra timidezza e messaggi.
 ---
 ## Simbolismo del Fante di Coppe
@@ -12,7 +12,7 @@ La scena racconta l'incontro tra il mondo conscio e quello emotivo. Il pesce, cr
 
 Il Fante di Coppe rovesciato in amore descrive spesso emozioni immature o espresse male. In coppia può comparire quando uno dei due reagisce con il broncio invece di parlare, si offende per un dettaglio o aspetta che l'altro indovini ciò che prova. Pensa a una serata rovinata da un messaggio letto nel tono sbagliato, o alla gelosia per un like. La carta non dice che la relazione è fragile; invita a dare un nome ai sentimenti prima che diventino capricci.
 
-Per chi è single, la carta rovesciata può indicare una cotta vissuta solo nella fantasia, messaggi scritti e mai inviati, o un'attenzione eccessiva ai segnali, come l'orario di una risposta o un'emoji, a scapito della conoscenza reale. Può anche segnalare una persona affascinante ma poco affidabile sul piano emotivo. Fare un passo concreto, anche piccolo e un po' goffo, è il modo migliore per uscire dal sogno. La lettura dritta si trova nella guida [il Fante di Coppe in amore tra emozione e sogni](/it/guida/carte/fante-di-coppe-tarot-amore/).
+Per chi è single, la carta rovesciata può indicare una cotta vissuta solo nella fantasia, messaggi scritti e mai inviati, o un'attenzione eccessiva ai segnali, come l'orario di una risposta o un'emoji, a scapito della conoscenza reale. Può anche segnalare una persona affascinante ma poco affidabile sul piano emotivo. Fare un passo concreto, anche piccolo e un po' goffo, è il modo migliore per uscire dal sogno. La lettura dritta si trova nella guida al [Fante di Coppe in amore tra emozione e sogni](/it/guida/carte/fante-di-coppe-tarot-amore/).
 
 ## Fante di Coppe come sentimenti
 

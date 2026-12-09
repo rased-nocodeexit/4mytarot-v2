@@ -1,5 +1,5 @@
 ---
-title: Cinque di Coppe Tarocchi: rovesciato in amore e sentimenti
+title: Cinque di Coppe nei tarocchi: rovesciato in amore, sentimenti
 metaDescription: Il Cinque di Coppe tende al no. Cosa rivela come sentimenti e come persona, e perché rovesciato in amore segna il momento in cui si alza lo sguardo.
 ---
 ## Simbolismo del Cinque di Coppe
@@ -12,7 +12,7 @@ Il mantello nero è il colore del lutto e della chiusura: la figura si avvolge n
 
 Rovesciato, il Cinque di Coppe in amore indica spesso che la fase più acuta del dolore sta passando. Dopo una rottura o una delusione, cominci a voltarti verso le due coppe rimaste in piedi: torni a vedere gli amici, smetti di rileggere le vecchie chat, ti accorgi che riesci a pensare all'altra persona senza stringere i denti. In una coppia che ha attraversato una crisi, può segnare il momento in cui si smette di rinfacciarsi gli errori e si inizia a ricostruire, magari con regole nuove.
 
-La carta capovolta ha però anche un'altra lettura: il rifiuto di elaborare. Per chi è single, può essere la storia nuova cominciata subito dopo la fine della precedente per non sentire il vuoto, o la scelta di ripetere «sto benissimo» mentre qualcosa brucia ancora. Chiediti se stai guarendo o soltanto distraendoti; entrambe le cose sono umane, ma portano in luoghi diversi. Trovi l'interpretazione dritta in [il Cinque di Coppe in amore: guarire dal rimpianto](/it/guida/carte/cinque-di-coppe-tarot-amore/).
+La carta rovesciata ha però anche un'altra lettura: il rifiuto di elaborare. Per chi è single, può essere la storia nuova cominciata subito dopo la fine della precedente per non sentire il vuoto, o la scelta di ripetere «sto benissimo» mentre qualcosa brucia ancora. Chiediti se stai guarendo o soltanto distraendoti; entrambe le cose sono umane, ma portano in luoghi diversi. Trovi l'interpretazione dritta nell'articolo [Il Cinque di Coppe in amore: guarire dal rimpianto](/it/guida/carte/cinque-di-coppe-tarot-amore/).
 
 ## Cinque di Coppe come sentimenti
 
@@ -54,4 +54,4 @@ Il [Sei di Coppe](/it/lessico/sei-di-coppe-tarot-lexikon/) è la carta dei ricor
 
 ### Cosa significa il Cinque di Coppe nel lavoro?
 
-Nel lavoro la carta descrive spesso una delusione: un colloquio andato male, una promozione sfumata, un progetto chiuso prima del tempo. Il rischio è concentrarsi solo sul fallimento e perdere di vista ciò che resta, come le competenze acquisite o i contatti costruiti. La carta invita a fare un bilancio onesto, ma completo. La guida [il Cinque di Coppe nella carriera](/it/guida/carte/cinque-di-coppe-tarot-carriera/) entra nei dettagli.
+Nel lavoro la carta descrive spesso una delusione: un colloquio andato male, una promozione sfumata, un progetto chiuso prima del tempo. Il rischio è concentrarsi solo sul fallimento e perdere di vista ciò che resta, come le competenze acquisite o i contatti costruiti. La carta invita a fare un bilancio onesto, ma completo. La guida al [Cinque di Coppe nella carriera](/it/guida/carte/cinque-di-coppe-tarot-carriera/) entra nei dettagli.

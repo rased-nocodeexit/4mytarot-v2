@@ -4,7 +4,7 @@ metaDescription: El Cuatro de Varas dice sí. Qué sentimientos revela, cómo es
 ---
 ## Simbolismo del Cuatro de Varas
 
-El clásico tarot Rider-Waite-Smith, ilustrado por Pamela Colman Smith en 1909, presenta el Cuatro de Varas (o Cuatro de Bastos) como una escena de fiesta al aire libre. En primer plano se alzan cuatro varas clavadas en el suelo y, sobre ellas, cuelga una gran guirnalda de flores y frutos. Detrás, dos figuras levantan ramos por encima de la cabeza, como si dieran la bienvenida a alguien. Al fondo se ve un puente y una construcción con aspecto de castillo o casa señorial.
+El clásico tarot Rider-Waite-Smith, ilustrado por Pamela Colman Smith en 1909, presenta el Cuatro de Varas (o Cuatro de Bastos) como una escena de fiesta al aire libre. En primer plano se alzan cuatro varas clavadas en el suelo y, sobre ellas, cuelga una gran guirnalda de flores y frutos. Detrás, dos figuras levantan ramos por encima de la cabeza, como si dieran la bienvenida a alguien. Al fondo se ven un puente y una construcción con aspecto de castillo o casa señorial.
 
 Las cuatro varas forman algo parecido a un pórtico o a una estructura sin paredes: hay cimientos, pero el espacio sigue abierto a quien quiera entrar. En la tradición, el cuatro es el número de la estabilidad, y aquí esa estabilidad no se vive como encierro, sino como motivo de alegría. El fuego del palo aporta calidez y entusiasmo. La guirnalda indica una cosecha, algo que ha costado trabajo y que ahora se festeja. Las figuras no están dentro del castillo, sino delante: la celebración ocurre en el umbral, donde lo privado se encuentra con la comunidad.
 
@@ -46,7 +46,7 @@ En el terreno del bienestar, el Cuatro de Varas destaca la importancia de las pa
 
 ### ¿El Cuatro de Varas anuncia una boda?
 
-Es la pregunta más frecuente sobre esta carta, porque su guirnalda y su ambiente festivo recuerdan a un enlace. Sin embargo, la carta no predice acontecimientos concretos. Refleja un momento de estabilidad y alegría compartida que puede coincidir con un compromiso, una mudanza o una reunión familiar. Si estás pensando en casarte, el Cuatro de Varas te invita a preguntarte qué tipo de hogar queréis construir, más allá del día de la celebración.
+Es la pregunta más frecuente sobre esta carta, porque su guirnalda y su ambiente festivo recuerdan a un enlace. Sin embargo, la carta no predice acontecimientos concretos. Refleja un momento de estabilidad y alegría compartida que puede coincidir con un compromiso, una mudanza o una reunión familiar. Si estás pensando en casarte, el Cuatro de Varas te invita a preguntarte qué tipo de hogar quieres construir con tu pareja, más allá del día de la celebración.
 
 ### ¿Qué significa el Cuatro de Varas en una mudanza o compra de vivienda?
 

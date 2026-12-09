@@ -1,5 +1,5 @@
 ---
-title: Dieci di Denari Tarocchi: famiglia, amore rovesciato e sì/no
+title: Dieci di Denari nei tarocchi: famiglia, amore e sì o no
 metaDescription: Il Dieci di Denari risponde sì. Cosa significa come sentimenti e come persona, e perché rovesciato in amore parla di famiglie d'origine, case e soldi condivisi.
 ---
 ## Simbolismo del Dieci di Denari

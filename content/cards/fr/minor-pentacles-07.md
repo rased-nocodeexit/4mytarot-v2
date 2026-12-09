@@ -1,6 +1,6 @@
 ---
-title: Sept de Pentacles Tarot : oui ou non, inversé, amour, sentiments
-metaDescription: Le Sept de Pentacles répond peut-être : la récolte n'est pas encore mûre. Son sens en sentiments, comme carte du jour et inversé en amour, quand l'attente pèse.
+title: Sept de Pentacles Tarot : oui ou non, sentiments, inversé
+metaDescription: Le Sept de Pentacles répond peut-être : la récolte n'est pas encore mûre. Son sens en sentiments, en carte du jour et inversé en amour, quand l'attente pèse.
 ---
 ## Symbolisme du Sept de Pentacles
 
@@ -12,7 +12,7 @@ Cette pause est le vrai sujet de la carte. Le travail a été fait, la plante a 
 
 Tiré à l'envers, le Sept de Pentacles parle souvent, en amour, d'impatience ou d'un investissement qui semble ne rien rapporter. Dans un couple, cela peut prendre la forme d'un « on en est où, au juste ? » qui revient sans réponse : des années ensemble sans projet clair, des efforts consentis d'un seul côté, ou la tentation de tout remettre en cause parce que la relation ne grandit pas assez vite. La carte ne dit pas qu'il faut partir. Elle demande un bilan honnête : qu'avez-vous semé ensemble, et qu'est-ce qui pousse vraiment ?
 
-Sans partenaire pour l'instant, tu peux reconnaître dans la lame inversée la lassitude des rencontres qui n'aboutissent pas, au point de vouloir tout arrêter après trois rendez-vous décevants. Parfois, elle invite au contraire à cesser d'arroser une histoire qui ne donne plus rien depuis longtemps. Tout l'enjeu est de distinguer la lenteur de l'impasse. Le versant positif est détaillé dans [le Sept de Pentacles en amour](/fr/guide/cartes/sept-de-pentacles-tarot-amour/).
+Sans partenaire pour l'instant, tu peux reconnaître dans la lame inversée la lassitude des rencontres qui n'aboutissent pas, au point de vouloir tout arrêter après trois rendez-vous décevants. Parfois, elle invite au contraire à cesser d'arroser une histoire qui ne donne plus rien depuis longtemps. Tout l'enjeu est de distinguer la lenteur de l'impasse. Le versant à l'endroit est détaillé dans [le Sept de Pentacles en amour](/fr/guide/cartes/sept-de-pentacles-tarot-amour/).
 
 ## Sept de Pentacles en sentiments
 
@@ -30,7 +30,7 @@ En carte du jour, le Sept de Pentacles t'invite à lever la tête de ton travail
 
 ## Sept de Pentacles en tant que personne
 
-Comme portrait, le Sept de Pentacles décrit une personne patiente, qui pense en saisons plutôt qu'en jours. Elle investit sur le long terme, dans ses études, son épargne, son jardin ou ses amitiés, et sait que la plupart des choses solides poussent lentement. Elle observe avant d'agir, mesure ses progrès et n'a pas peur de corriger sa trajectoire. Dans une équipe, c'est elle qui demande « est-ce que ça marche vraiment ? » quand tout le monde s'emballe. Son côté ombre : l'évaluation peut tourner à la rumination. Elle compare sans fin ce qu'elle a donné et ce qu'elle a reçu, hésite à cueillir de peur que ce soit trop tôt, ou reste trop longtemps dans une situation stérile par attachement à l'effort déjà fourni. Si tu te reconnais, demande-toi ce que tu attends exactement pour récolter.
+Comme portrait, le Sept de Pentacles décrit une personne patiente, qui pense en saisons plutôt qu'en jours. Elle investit sur le long terme, dans ses études, son épargne, son jardin ou ses amitiés, et sait que la plupart des choses solides poussent lentement. Elle observe avant d'agir, mesure ses progrès et n'a pas peur de corriger sa trajectoire. Dans une équipe, c'est elle qui demande « est-ce que ça marche vraiment ? » quand tout le monde s'emballe. Sa part d'ombre : l'évaluation peut tourner à la rumination. Elle compare sans fin ce qu'elle a donné et ce qu'elle a reçu, hésite à cueillir de peur que ce soit trop tôt, ou reste trop longtemps dans une situation stérile par attachement à l'effort déjà fourni. Si tu te reconnais, demande-toi ce que tu attends exactement pour récolter.
 
 ## Sept de Pentacles : santé et bien-être
 

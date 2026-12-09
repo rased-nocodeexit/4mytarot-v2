@@ -29,7 +29,7 @@ export const tr: LoveTarotCopy = {
   how: [
     'Kartlar Rider-Waite-Smith destesinin 78 kartı arasından rastgele çekilir. Tek kart sana tek bir ipucu verir. Üç kartta birincisi seni, ikincisi aranızdaki bağı, üçüncüsü de senin elinde olan bir sonraki adımı anlatır.',
     'Her kartın aşk ve ilişki açısından anlamını okursun. Metin açık kalsın diye burada kartlar hep düz gelir.',
-    'Sorunu önce tek cümleyle ve kendinle ilgili olacak biçimde kurarsan daha çok şey alırsın. “Yeniden güvenebilmek için neye ihtiyacım var?” sorusu, “Geri dönecek mi?” sorusundan daha ileri götürür.',
+    'Sorunu önce tek cümleyle ve kendinle ilgili olacak biçimde kurarsan daha çok şey çıkarırsın. “Yeniden güvenebilmek için neye ihtiyacım var?” sorusu, “Geri dönecek mi?” sorusundan seni daha ileri götürür.',
     'Tarot başka birinin ne düşündüğünü ya da ne yapacağını bilemez. Sana bir imge verir; o imgede ne umduğunu, neden korktuğunu ve aslında çoktandır neyi bildiğini fark edersin.',
   ],
   situationsTitle: 'Bekârlar, çiftler ve yanıtsız sorular için aşk tarotu',
@@ -38,7 +38,7 @@ export const tr: LoveTarotCopy = {
     {
       title: 'Bekârlar için aşk tarotu',
       text: [
-        'Yalnız olanlar kartlara çoğu zaman biriyle ne zaman tanışacaklarını sorar. Hiçbir kart tarih vermez. Senin yanında ne getirdiğine dair sorular daha verimlidir: Kafamda nasıl bir ilişki resmi taşıyorum? Daha önce neyin eksikliğini duydum ve bugün onun var olduğunu nereden anlardım?',
+        'Yalnız olanlar kartlara çoğu zaman biriyle ne zaman tanışacaklarını sorar. Hiçbir kart tarih vermez. Senin ilişkiye ne getirdiğine dair sorular daha verimlidir: Kafamda nasıl bir ilişki resmi taşıyorum? Daha önce neyin eksikliğini duydum ve bugün onun var olduğunu nereden anlardım?',
         '{c36} ya da {c47} gibi kartlar açıklığı ve bir teklifi, {c9} kartı ise yalnızlığın eksiklik sayılmadığı bir dönemi anlatır. Hiçbiri birinin geleceğini ya da gelmeyeceğini söylemez. Şu an hangi ruh hâliyle yol aldığını gösterirler.',
       ],
       questions: [
@@ -50,7 +50,7 @@ export const tr: LoveTarotCopy = {
     {
       title: 'Çiftler için aşk tarotu',
       text: [
-        'Bir ilişkide kartlar konuşmayı başlatmaya yarar. İkiniz de aynı soru için, örneğin “Şu an bizden neye ihtiyacım var?”, birer kart çekip kartta ne gördüğünüzü anlatırsanız, çoğu zaman doğrudan bir yüzleşmede olduğundan fazlası dile gelir.',
+        'Bir ilişkide kartlar konuşmayı başlatmaya yarar. İkiniz de aynı soru için, örneğin “Şu an ilişkimizde neye ihtiyacım var?”, birer kart çekip kartta ne gördüğünüzü anlatırsanız, çoğu zaman doğrudan bir yüzleşmede olduğundan fazlası dile gelir.',
         '{c52} ya da {c16} gibi zor kartlar bir ilişkinin bittiği anlamına gelmez. Üzerine konuşulması gereken bir kırgınlığın ya da sarsıntının adını koyarlar. Ayrılıp ayrılmayacağınıza hiçbir kart karar vermez; süren çatışmalarda çift terapisi her açılımdan daha çok yardımcı olur.',
       ],
       questions: [
@@ -87,7 +87,7 @@ export const tr: LoveTarotCopy = {
     'Kendine ayırdığın zaman: bir sonraki bağdan önce netlik.',
     'Güçlü çekim ve bağın nerede bağımlılığa dönüştüğü sorusu.',
     'Dile getirilmek isteyen kırgınlık ve aşk acısı.',
-    'Artık neyin taşımadığını gösteren bir sarsıntı.',
+    'Artık neyin işlemediğini gösteren bir sarsıntı.',
   ],
   moreTitle: 'Evet hayır tarot, Aşk Haçı ve uyum',
   more: {
@@ -126,7 +126,7 @@ export const tr: LoveTarotCopy = {
     },
     {
       q: 'Aynı soru için kaç kez kart çekmeliyim?',
-      a: 'Bir kez. Umduğun kart çıkana kadar çekersen yeni bir şey öğrenmezsin. Kartı birkaç gün içinde taşımak ve ancak durum değiştiğinde yeniden sormak daha iyidir.',
+      a: 'Bir kez. Umduğun kart çıkana kadar çekersen yeni bir şey öğrenmezsin. Kartı birkaç gün aklında tutmak ve ancak durum değiştiğinde yeniden sormak daha iyidir.',
     },
   ],
 }

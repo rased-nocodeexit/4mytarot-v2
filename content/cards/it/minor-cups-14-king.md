@@ -1,5 +1,5 @@
 ---
-title: Re di Coppe Tarocchi: rovesciato in amore, persona e sì o no
+title: Re di Coppe nei tarocchi: rovesciato in amore e sì o no
 metaDescription: Il Re di Coppe tende al sì: calma e maturità emotiva. Scopri chi descrive come persona, cosa prova per te e cosa cambia quando è rovesciato in amore.
 ---
 ## Simbolismo del Re di Coppe

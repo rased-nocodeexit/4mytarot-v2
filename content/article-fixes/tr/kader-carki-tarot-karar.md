@@ -5,7 +5,7 @@ reflectionQuestions: ["Bu kararda kontrol edebildiğim ve edemediğim şeyler ne
 notMeanings: ["Kararın tamamen şansa kaldığı ve senin hiçbir etkinin olmadığı anlamına gelmez.", "Her şeyin kesinlikle iyi sonuçlanacağına dair bir garanti değildir.", "Ters geldiğinde kalıcı bir talihsizlik ya da cezalandırılma anlamına gelmez."]
 lifeSituations: ["Beklenmedik bir teklif geldi ve hızlı bir şekilde evet ya da hayır demen gerekiyor.", "Bir şehirden, işten veya ilişkiden ayrılıp yeni bir döneme geçmeyi düşünüyorsun.", "Aynı sorunun hayatında tekrar tekrar karşına çıktığını fark ediyorsun.", "Planladığın bir şey ertelendi ve beklemek mi yoksa vazgeçmek mi gerektiğini tartıyorsun."]
 ---
-Kader Çarkı tarot karar okumasında çıktığında, bir dönüm noktasında durduğunu ve hayatında bir değişim rüzgarının estiğini söyler. Kader Çarkı anlamı karar bağlamında net bir mesaj taşır: mevcut durum sabit değil, döngüler değişiyor ve yeni bir sayfa açılıyor. Bu yazıda Kader Çarkı evet hayır yanıtını, kartın düz ve ters yorumunu ve kararını verirken nelere dikkat edebileceğini bulacaksın.
+Kader Çarkı tarot karar okumasında çıktığında, bir dönüm noktasında durduğunu ve hayatında bir değişim rüzgârının estiğini söyler. Kader Çarkı anlamı karar bağlamında net bir mesaj taşır: mevcut durum sabit değil, döngüler değişiyor ve yeni bir sayfa açılıyor. Bu yazıda Kader Çarkı evet hayır yanıtını, kartın düz ve ters yorumunu ve kararını verirken nelere dikkat edebileceğini bulacaksın.
 
 ## Kader Çarkı Evet mi Hayır mı?
 
@@ -21,7 +21,7 @@ Rider-Waite destesinde gökyüzünde, bulutların arasında büyük turuncu bir 
 
 ## Düz Kader Çarkı Karar Verirken
 
-Düz geldiğinde Kader Çarkı, kaderin kapını çaldığını ve fırsatları değerlendirmeni ister. Beklenmedik gelişmeler olabilir; ilk anda kafa karıştırıcı görünseler de çoğu zaman seni ihtiyacın olan yöne çevirirler. Kart, akışa karşı kürek çekmek yerine rüzgarı arkana almanı önerir.
+Düz geldiğinde Kader Çarkı, kaderin kapını çaldığını söyler ve fırsatları değerlendirmeni ister. Beklenmedik gelişmeler olabilir; ilk anda kafa karıştırıcı görünseler de çoğu zaman seni ihtiyacın olan yöne çevirirler. Kart, akışa karşı kürek çekmek yerine rüzgârı arkana almanı önerir.
 
 Bu kart aynı zamanda zamanlamanın önemini vurgular. Bazı kararlar ancak belli bir pencere açıkken verilebilir. Kader Çarkı o pencerenin şu an açık olduğunu gösterir. Yine de akışa güvenmek, düşünmeden atlamak demek değildir; çarkın yönünü fark edip bilinçli bir şekilde onunla birlikte hareket etmek demektir.
 

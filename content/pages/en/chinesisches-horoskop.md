@@ -1,8 +1,8 @@
 ---
-title: Chinese Horoscope Explained: Animals, Elements and the 60-Year Cycle
-metaDescription: The Chinese horoscope explained: the 12-year animal cycle, the five elements by birth year, yin and yang, the 60-year cycle, the Fire Horse year 2026 and the Fire Goat year 2027.
+title: Chinese Horoscope: Animals, Elements and the 60-Year Cycle
+metaDescription: The Chinese horoscope explained: the 12-year animal cycle, the five elements, yin and yang, the 60-year cycle, the Fire Horse year 2026 and the Fire Goat year 2027.
 ---
-The Chinese horoscope is based on the year you were born, not the month. Each year belongs to one of twelve animals and one of five elements, and together they describe a temperament. Where western astrology looks at the position of the sun on your birthday, the Chinese system looks at the place of your birth year in a long, repeating cycle.
+The Chinese horoscope is based on the year you were born, not the month. Each year belongs to one of twelve animals and one of five elements, and together they describe a temperament. Where Western astrology looks at the position of the sun on your birthday, the Chinese system looks at the place of your birth year in a long, repeating cycle.
 
 ### The 12-year animal cycle
 
@@ -22,7 +22,7 @@ On top of the animal, each year carries one of five elements. You can read it fr
 - **6 or 7:** Fire
 - **8 or 9:** Earth
 
-The element colours the animal. A Metal Rabbit (born in 1951 or 2011) is often described as more determined than a Water Rabbit (1963), who is seen as more adaptable. Two people with the same animal can therefore read quite differently.
+The element colors the animal. A Metal Rabbit (born in 1951 or 2011) is often described as more determined than a Water Rabbit (1963), who is seen as more adaptable. Two people with the same animal can therefore read quite differently.
 
 ### Yin and yang
 
@@ -30,7 +30,7 @@ Every year is also either yang or yin. Years ending in an even digit are yang, a
 
 ### The 60-year cycle
 
-Twelve animals combined with five elements give sixty different pairings. Only after sixty years does exactly the same combination return. The Fire Horse of 2026, for example, last appeared in 1966. In traditional culture, a sixtieth birthday is therefore seen as the completion of a full cycle.
+Twelve animals combined with five elements give sixty different pairings. Only after sixty years does exactly the same combination return. The Fire Horse of 2026, for example, last appeared in 1966. In Chinese tradition, a sixtieth birthday is therefore seen as the completion of a full cycle.
 
 ### 2026: the Year of the Fire Horse
 
@@ -54,4 +54,4 @@ These are old descriptions of temperament and relationship, not forecasts. Each 
 
 ### Using the yearly outlook reflectively
 
-A yearly horoscope describes a general mood for everyone born in a given year, not a personal forecast. It cannot know your circumstances, and it should never replace your own judgement or professional advice. It works best as a set of questions: if this is a year of bold starts, which project have you been postponing? If it is a calmer year, where could you invest more in your relationships? The [Chinese zodiac comparison](/en/chinese-zodiac-comparison/) shows how your animal relates to the people around you.
+A yearly horoscope describes a general mood for everyone born in a given year, not a personal forecast. It cannot know your circumstances, and it should never replace your own judgment or professional advice. It works best as a set of questions: if this is a year of bold starts, which project have you been postponing? If it is a calmer year, where could you invest more in your relationships? The [Chinese zodiac comparison](/en/chinese-zodiac-comparison/) shows how your animal relates to the people around you.

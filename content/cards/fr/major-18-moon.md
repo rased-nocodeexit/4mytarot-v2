@@ -1,6 +1,6 @@
 ---
 title: La Lune Tarot : inversée en amour, sentiments et oui ou non
-metaDescription: La Lune penche vers le non au tarot oui ou non. Ce qu'elle dit des sentiments flous, de l'amour inversé et des nuits où l'imagination devance les faits.
+metaDescription: La Lune penche vers le non au tarot oui ou non. Ce qu'elle dit des sentiments flous, inversée en amour, et des nuits où l'imagination devance les faits.
 ---
 ## Symbolisme de la Lune
 
@@ -30,7 +30,7 @@ Comme carte du jour, la Lune te demande de distinguer ce que tu sais de ce que t
 
 ## La Lune en tant que personne
 
-En tant que personne, la Lune décrit quelqu'un de très perméable à l'atmosphère : cette personne sent la tension dans une pièce avant que quiconque ne parle. Elle a souvent une imagination riche, une mémoire émotionnelle tenace et un vrai talent pour l'art, l'écoute ou tout ce qui demande de lire entre les lignes. Son intuition est précieuse lorsque la logique ne suffit plus. Son côté ombre : elle peut se laisser envahir par des scénarios inquiets, prendre un détail pour une preuve ou garder ses émotions pour elle jusqu'à ce qu'elles débordent. Si la carte te décrit, elle te pose une question : ton intuition t'informe-t-elle, ou ta peur parle-t-elle à sa place ?
+En tant que personne, la Lune décrit quelqu'un de très perméable à l'atmosphère : cette personne sent la tension dans une pièce avant que quiconque ne parle. Elle a souvent une imagination riche, une mémoire émotionnelle tenace et un vrai talent pour l'art, l'écoute ou tout ce qui demande de lire entre les lignes. Son intuition est précieuse lorsque la logique ne suffit plus. Sa part d'ombre : elle peut se laisser envahir par des scénarios inquiets, prendre un détail pour une preuve ou garder ses émotions pour elle jusqu'à ce qu'elles débordent. Si la carte te décrit, elle te pose une question : ton intuition t'informe-t-elle, ou ta peur parle-t-elle à sa place ?
 
 ## La Lune : santé et bien-être
 

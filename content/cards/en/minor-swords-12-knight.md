@@ -1,10 +1,10 @@
 ---
 title: Knight of Swords Tarot: As a Person, Feelings & Yes or No
-metaDescription: The Knight of Swords answers yes or no with a maybe. Learn what it says about feelings, what it means reversed in love and what kind of person it describes.
+metaDescription: The Knight of Swords gives a maybe in yes or no readings. Learn what it says about feelings, what it means reversed in love and what kind of person it describes.
 ---
 ## Knight of Swords symbolism: what the card shows
 
-In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the Knight of Swords is usually seen as the fastest of the four knights. He wears armour, holds his sword raised high and leans forward on a white horse that is galloping flat out. Around him the landscape is anything but calm: clouds are torn apart by the wind, the trees bend in the same direction, and birds are scattered across the sky.
+In the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, the Knight of Swords is usually seen as the fastest of the four knights. He wears armor, holds his sword raised high and leans forward on a white horse that is galloping flat out. Around him the landscape is anything but calm: clouds are torn apart by the wind, the trees bend in the same direction, and birds are scattered across the sky.
 
 Everything in the scene points one way, and that is the message. Swords belong to air, the element of thought, words and decisions, and air here has become a gale. In the court cards, the page learns, the knight acts, the queen lives the suit from the inside and the king rules it. So the Knight of Swords is thinking turned into motion: an idea that will not wait, an argument already being made. Compare him with the Knight of Pentacles, whose horse stands still in a ploughed field, and you see the whole range from patience to speed. The image does not ask whether the charge is wise. It shows the moment when someone has stopped asking.
 
@@ -16,9 +16,9 @@ For singles, the reversed knight tends to show an intense start that burns out q
 
 ## Knight of Swords as feelings
 
-Drawn for the question "what do they feel for me?", the Knight of Swords usually points to interest that is direct and quick. The person may have made up their mind about you early and wants to move, talk, see where it goes. Much of the attraction can be mental: they enjoy your arguments, your humour, the way a conversation with you speeds up. What this card shows less often is slow, soft tenderness. Feelings tend to come out as action, as plans, or as a sudden message at an odd hour rather than as a long declaration.
+Drawn for the question "what do they feel for me?", the Knight of Swords usually points to interest that is direct and quick. The person may have made up their mind about you early and want to move, talk, see where it goes. Much of the attraction can be mental: they enjoy your arguments, your humor, the way a conversation with you speeds up. What this card shows less often is slow, soft tenderness. Feelings tend to come out as action, as plans, or as a sudden message at an odd hour rather than as a long declaration.
 
-Reversed, the tendency is more restless: hot one week and cold the next, or frustration that comes out as impatience. Read it as a pattern worth noticing, not as proof. Only the person themselves can tell you what is going on inside them.
+Reversed, the picture is more restless: hot one week and cold the next, or frustration that comes out as impatience. Read it as a pattern worth noticing, not as proof. Only the person themselves can tell you what is going on inside them.
 
 ## Knight of Swords: yes or no?
 

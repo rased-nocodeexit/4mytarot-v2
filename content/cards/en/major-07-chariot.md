@@ -4,7 +4,7 @@ metaDescription: The Chariot gives a yes that asks you to move. See what it mean
 ---
 ## The Chariot symbolism: what the card shows
 
-Card VII of the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, shows a young charioteer standing upright in a stone chariot beneath a canopy of stars. He wears armour and a crown set with a star, and he holds a wand in one hand. In front of the chariot rest two sphinxes, one black and one white. Behind him lie the walls and towers of a city.
+Card VII of the classic Rider-Waite-Smith deck, drawn by Pamela Colman Smith in 1909, shows a young charioteer standing upright in a stone chariot beneath a canopy of stars. He wears armor and a crown set with a star, and he holds a wand in one hand. In front of the chariot rest two sphinxes, one black and one white. Behind him lie the walls and towers of a city.
 
 The most striking detail is what is missing: there are no reins. The charioteer does not steer the sphinxes with straps or force; whatever moves this vehicle is held together by his focus and will. The black and white sphinxes stand for opposing drives inside one person, such as caution and ambition, duty and desire. Notice too that they are sitting rather than running. The card captures the poised moment just before the journey, when everything is lined up and ready. The city behind marks the comfort zone being left, and the starry canopy suggests that the drive is guided by something higher than ego alone.
 
@@ -18,7 +18,7 @@ For singles, the reversed card may point to treating love like a project to win.
 
 As an answer to "what are their feelings for me?", The Chariot points to purpose. The person is likely to know what they want and may be actively moving towards you: making plans, taking the first step, following up rather than waiting. Their interest tends to be direct, sometimes surprisingly determined. There can also be a practical streak to it; you may fit into a picture of the future they are already building.
 
-Reversed, the picture becomes restless. The person may feel pulled between you and other priorities, such as work, a move or an unfinished chapter, which can come across as hot-and-cold behaviour. Consider this a possible reading of the situation rather than a certainty; only they can say what is really going on inside.
+Reversed, the picture becomes restless. The person may feel pulled between you and other priorities, such as work, a move or an unfinished chapter, which can come across as hot-and-cold behavior. Consider this a possible reading of the situation rather than a certainty; only they can say what is really going on inside.
 
 ## The Chariot: yes or no?
 
@@ -30,7 +30,7 @@ The Chariot as your card for today asks for one clear direction. Distractions wi
 
 ## The Chariot as a person
 
-The Chariot as a person is the driven one: focused, competitive and at their best when there is a clear goal and a deadline. They are good at turning plans into action and at keeping a team moving when others lose heart. People admire their discipline and their ability to keep going after setbacks. The shadow side is armour. They may hide doubt behind confidence, control situations that do not need controlling, or measure their worth only by what they achieve. When the card describes you, it asks whether you are steering your life or simply speeding through it.
+The Chariot as a person is the driven one: focused, competitive and at their best when there is a clear goal and a deadline. They are good at turning plans into action and at keeping a team moving when others lose heart. People admire their discipline and their ability to keep going after setbacks. The shadow side is armor. They may hide doubt behind confidence, control situations that do not need controlling, or measure their worth only by what they achieve. When the card describes you, it asks whether you are steering your life or simply speeding through it.
 
 ## The Chariot for health and wellbeing
 
@@ -50,7 +50,7 @@ A Chariot year often brings momentum: a move, a demanding new role, a big person
 
 ### Does The Chariot mean travel or a new car?
 
-The card is often linked to travel, vehicles and moving house, because it literally shows a chariot leaving a city behind. It can reflect a period of physical movement, but it does not predict a specific trip or purchase. Its core is direction: you are ready to leave a familiar place, inside or outside, and move towards something you have chosen. If a journey is on your mind, the card mainly asks what you are travelling towards.
+The card is often linked to travel, vehicles and moving house, because it literally shows a chariot leaving a city behind. It can reflect a period of physical movement, but it does not predict a specific trip or purchase. Its core is direction: you are ready to leave a familiar place, inside or outside, and move towards something you have chosen. If a journey is on your mind, the card mainly asks what you are traveling towards.
 
 ### What does The Chariot reversed mean at work?
 

@@ -1,6 +1,6 @@
 ---
 title: Reine d'Épées Tarot : personne, sentiments et oui ou non
-metaDescription: La Reine d'Épées répond peut-être. Ce qu'elle dit en sentiments, en tant que personne et inversée en amour, quand l'honnêteté sert de bouclier contre la peine.
+metaDescription: La Reine d'Épées répond peut-être. Son sens en sentiments, en tant que personne et inversée en amour, quand l'honnêteté sert de bouclier contre la peine.
 ---
 ## Symbolisme de la Reine d'Épées
 
@@ -12,7 +12,7 @@ Chaque élément nuance l'image d'une reine sévère. L'épée verticale est cel
 
 Inversée en amour, la Reine d'Épées montre souvent une lucidité qui s'est durcie. Dans un couple, cela peut prendre la forme de remarques justes mais blessantes, d'un humour qui pique toujours au même endroit, ou d'une liste de reproches tenue à jour dans la tête. Parfois, c'est l'inverse : l'un des deux garde tout pour lui et répond « ça va » d'une voix trop nette. Derrière cette froideur se cache souvent une déception ancienne qui n'a jamais été dite. La carte invite à nommer la blessure plutôt qu'à la défendre avec des arguments.
 
-Pour les célibataires, la carte renversée peut décrire des critères si stricts que personne ne passe le cap du premier rendez-vous, ou une méfiance héritée d'une rupture qui fait voir des signaux d'alerte partout. Rester exigeant est légitime ; se fermer d'avance l'est beaucoup moins. Pour la lecture à l'endroit, lis [la Reine d'Épées en amour, entre clarté et indépendance](/fr/guide/cartes/reine-depees-tarot-amour/).
+Pour les célibataires, la carte inversée peut décrire des critères si stricts que personne ne passe le cap du premier rendez-vous, ou une méfiance héritée d'une rupture qui fait voir des signaux d'alerte partout. Rester exigeant est légitime ; se fermer d'avance l'est beaucoup moins. Pour la lecture à l'endroit, lis [la Reine d'Épées en amour, entre clarté et indépendance](/fr/guide/cartes/reine-depees-tarot-amour/).
 
 ## Reine d'Épées en sentiments
 
@@ -30,7 +30,7 @@ Avec la Reine d'Épées comme carte du jour, la clarté est ton atout. Une situa
 
 ## Reine d'Épées en tant que personne
 
-Comme figure humaine, la Reine d'Épées décrit quelqu'un qui voit clair et ne se laisse pas raconter d'histoires, quel que soit son genre. Cette personne repère vite les incohérences, donne des conseils sans détour et tient à son indépendance. Souvent, sa lucidité s'est forgée dans les épreuves : elle a appris à compter sur son propre jugement, ce qui lui donne une grande solidité. Dans une équipe, c'est elle qui rédige le compte rendu précis, pose les limites et protège les plus fragiles par des règles claires. Son ombre : une exigence qui tourne à la sévérité, une ironie qui tient les autres à distance, la difficulté à demander de l'aide. On la croit froide alors qu'elle se protège. La question qu'elle te pose : où ta franchise soigne-t-elle, et où coupe-t-elle ?
+Comme figure humaine, la Reine d'Épées décrit quelqu'un qui voit clair et ne se laisse pas raconter d'histoires, quel que soit son genre. Cette personne repère vite les incohérences, donne des conseils sans détour et tient à son indépendance. Souvent, sa lucidité s'est forgée dans les épreuves : elle a appris à compter sur son propre jugement, ce qui lui donne une grande solidité. Dans une équipe, c'est elle qui rédige le compte rendu précis, pose les limites et protège les plus fragiles par des règles claires. Sa part d'ombre : une exigence qui tourne à la sévérité, une ironie qui tient les autres à distance, la difficulté à demander de l'aide. On la croit froide alors qu'elle se protège. La question qu'elle te pose : où ta franchise soigne-t-elle, et où coupe-t-elle ?
 
 ## Reine d'Épées : santé et bien-être
 

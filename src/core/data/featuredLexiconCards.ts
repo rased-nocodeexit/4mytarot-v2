@@ -47,7 +47,7 @@ export const FEATURED_CARDS: Record<string, FeaturedCard[]> = {
   ],
   fr: [
     { slug: 'le-mat-tarot-lexikon', name: 'Le Mat' },
-    { slug: 'le-bateleur-tarot-lexikon', name: 'Le Bateleur' },
+    { slug: 'le-bateleur-tarot-lexikon', name: 'Le Magicien' },
     { slug: 'la-papesse-tarot-lexikon', name: 'La Papesse' },
     { slug: 'les-amoureux-tarot-lexikon', name: 'Les Amoureux' },
     { slug: 'la-roue-de-fortune-tarot-lexikon', name: 'La Roue de Fortune' },
@@ -68,7 +68,7 @@ export const FEATURED_CARDS: Record<string, FeaturedCard[]> = {
   tr: [
     { slug: 'deli-tarot-lexikon', name: 'Deli' },
     { slug: 'buyucu-tarot-lexikon', name: 'Büyücü' },
-    { slug: 'basrahibe-tarot-lexikon', name: 'Başrahibe' },
+    { slug: 'basrahibe-tarot-lexikon', name: 'Baş Rahibe' },
     { slug: 'as-klar-tarot-lexikon', name: 'Aşıklar' },
     { slug: 'kader-cark-tarot-lexikon', name: 'Kader Çarkı' },
     { slug: 'olum-tarot-lexikon', name: 'Ölüm' },

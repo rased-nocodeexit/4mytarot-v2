@@ -1,5 +1,5 @@
 ---
-title: Sei di Coppe Tarocchi: ritorno di fiamma, sentimenti, sì/no
+title: Sei di Coppe nei tarocchi: ritorno di fiamma e sì o no
 metaDescription: Il Sei di Coppe risponde sì. Cosa significa come sentimenti e come persona, se indica un ritorno di fiamma e cosa dice rovesciato in amore sul peso del passato.
 ---
 ## Simbolismo del Sei di Coppe
@@ -12,7 +12,7 @@ Il gesto del dono è il cuore della carta: qualcosa passa da una mano all'altra 
 
 Rovesciato, il Sei di Coppe in amore riguarda il peso del passato sul presente. In una coppia può indicare il confronto costante con com'era all'inizio, il classico «una volta mi scrivevi tutti i giorni», come se la relazione dovesse restare ferma al primo anno. Oppure può far emergere schemi familiari che si ripetono senza che ce ne si accorga: litigare come litigavano i genitori, aspettarsi dal partner le attenzioni che non si sono ricevute da piccoli. La carta invita a riconoscerli con gentilezza, senza cercare colpe.
 
-Per chi è single, il Sei capovolto può descrivere un ex idealizzato che rende ogni nuova conoscenza un po' sbiadita, o l'abitudine di tornare con il pensiero a una storia finita anni fa. Può anche segnalare la tentazione di riaprire un capitolo chiuso solo per ritrovare una sensazione familiare. Prova a chiederti se ti manca quella persona o la persona che eri allora. Il lato dritto è descritto in [il Sei di Coppe in amore tra passato e futuro](/it/guida/carte/sei-di-coppe-tarot-amore/).
+Per chi è single, il Sei rovesciato può descrivere un ex idealizzato che rende ogni nuova conoscenza un po' sbiadita, o l'abitudine di tornare con il pensiero a una storia finita anni fa. Può anche segnalare la tentazione di riaprire un capitolo chiuso solo per ritrovare una sensazione familiare. Prova a chiederti se ti manca quella persona o la persona che eri allora. Il lato dritto è descritto nell'articolo [Il Sei di Coppe in amore tra passato e futuro](/it/guida/carte/sei-di-coppe-tarot-amore/).
 
 ## Sei di Coppe come sentimenti
 

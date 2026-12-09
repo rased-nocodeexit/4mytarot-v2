@@ -25,7 +25,7 @@ const VERIFY: Record<Locale, { subject: string; heading: string; intro: string; 
   },
   es: {
     subject: 'Confirma tu dirección de correo – 4mytarot.com',
-    heading: 'Bienvenido a 4mytarot',
+    heading: 'Te damos la bienvenida a 4mytarot',
     intro: 'Confirma tu dirección de correo para que podamos activar tu cuenta.',
     codeHint: 'Introduce este código en la web o haz clic en el botón:',
     button: 'Confirmar correo',
@@ -40,12 +40,12 @@ const VERIFY: Record<Locale, { subject: string; heading: string; intro: string; 
     foot: 'Il link e il codice sono validi per 24 ore. Se non ti sei registrato, ignora questa email.',
   },
   fr: {
-    subject: 'Confirmez votre adresse e-mail – 4mytarot.com',
+    subject: 'Confirme ton adresse e-mail – 4mytarot.com',
     heading: 'Bienvenue sur 4mytarot',
-    intro: 'Merci de confirmer votre adresse e-mail pour activer votre compte.',
-    codeHint: 'Saisissez ce code sur le site ou cliquez sur le bouton :',
-    button: 'Confirmer l’e-mail',
-    foot: 'Le lien et le code sont valables 24 heures. Si vous ne vous êtes pas inscrit, ignorez cet e-mail.',
+    intro: 'Confirme ton adresse e-mail pour activer ton compte.',
+    codeHint: 'Saisis ce code sur le site ou clique sur le bouton :',
+    button: 'Confirmer mon e-mail',
+    foot: 'Le lien et le code sont valables 24 heures. Si tu ne t’es pas inscrit, ignore simplement cet e-mail.',
   },
   tr: {
     subject: 'E-posta adresini onayla – 4mytarot.com',

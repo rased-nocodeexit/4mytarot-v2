@@ -1,11 +1,11 @@
 ---
 title: La Tempérance tarot travail : équilibre et carrière durable
-metaDescription: La Tempérance au tarot travail : patience, juste dosage et rythme durable. Sens à l'endroit et à l'envers pour ta carrière et ton argent.
+metaDescription: La Tempérance au tarot dans le travail : patience, juste dosage et rythme durable. Sens à l'endroit et à l'envers pour ta carrière et ton argent.
 reflectionQuestions: ["Dans quelle partie de ton travail en fais-tu trop, et où n'en fais-tu pas assez ?", "Quel rythme de travail pourrais-tu tenir sereinement pendant les cinq prochaines années ?", "Quelle tension entre collègues pourrais-tu apaiser en jouant le rôle de passeur ?", "Quel projet professionnel demande plus de patience que tu ne lui en accordes aujourd'hui ?"]
 notMeanings: ["La Tempérance ne signifie pas que ta carrière stagne ou que rien ne bouge.", "Elle ne te demande pas de renoncer à ton ambition, seulement de la doser.", "Elle n'annonce ni un succès éclair ni une promotion immédiate."]
 lifeSituations: ["Tu reprends le travail après un arrêt ou une période d'épuisement.", "Tu dois faire collaborer deux équipes ou deux services qui se méfient l'un de l'autre.", "Tu hésites à accepter un projet de plus alors que ton agenda déborde déjà.", "Tu lances une activité indépendante qui demande du temps avant d'être rentable."]
 ---
-La Tempérance au tarot du travail parle d'une réussite qui se construit par le dosage plutôt que par la force. Quand cet arcane majeur numéro XIV apparaît dans un tirage sur ta carrière, il te demande de trouver ton rythme : assez d'élan pour avancer, assez de repos pour durer. Ce n'est pas une carte spectaculaire, mais c'est l'une des plus fiables pour qui veut bâtir un parcours professionnel solide et serein.
+Au tarot, dans le travail, la Tempérance parle d'une réussite qui se construit par le dosage plutôt que par la force. Quand cet arcane majeur, le XIV, apparaît dans un tirage sur ta carrière, il te demande de trouver ton rythme : assez d'élan pour avancer, assez de repos pour durer. Ce n'est pas une carte spectaculaire, mais c'est l'une des plus fiables pour qui veut bâtir un parcours professionnel solide et serein.
 
 ## L'image de la Tempérance appliquée à ta carrière
 
@@ -21,11 +21,11 @@ Au fond, un chemin mène vers des montagnes surmontées d'une lumière en forme 
 
 La Tempérance parle aussi d'alchimie professionnelle. Tu sais mêler effort et récupération, concentration et pauses, comme l'ange mélange les deux eaux. La productivité qui dure ne naît pas de l'épuisement, mais d'un rythme que tu peux tenir des mois sans t'effondrer.
 
-C'est enfin une carte de guérison. Si tu sors d'un licenciement, d'un échec ou d'une période de surmenage, elle suggère que tu reconstruis une base plus saine, étape après étape, sans brûler les étapes.
+C'est enfin une carte de guérison. Si tu sors d'un licenciement, d'un échec ou d'une période de surmenage, elle suggère que tu reconstruis une base plus saine, pas à pas, sans brûler les étapes.
 
 ## Recherche d'emploi et candidatures
 
-Dans une recherche d'emploi, la Tempérance déconseille la candidature en rafale. Envoyer cinquante CV identiques en une semaine ressemble davantage à l'excès qu'à une stratégie. Mieux vaut quelques candidatures soignées, adaptées à chaque poste, puis un suivi régulier.
+Dans une recherche d'emploi, la Tempérance déconseille la candidature en rafale. Envoyer cinquante CV identiques en une semaine relève davantage de l'excès que de la stratégie. Mieux vaut quelques candidatures soignées, adaptées à chaque poste, puis un suivi régulier.
 
 La carte peut aussi indiquer un processus de recrutement plus long que prévu. Les étapes s'enchaînent lentement, les réponses tardent, mais rien n'est forcément perdu. Profite de ce temps pour affiner ton projet plutôt que pour te décourager.
 
@@ -40,7 +40,7 @@ Quelques pistes concrètes sous l'influence de cette carte :
 
 Au sein d'une équipe, la Tempérance fait de toi un médiateur. Tu sais écouter les deux camps, reformuler, trouver le terrain d'entente. Quand les tensions montent entre services, ta présence posée peut faire baisser la pression sans que tu aies besoin de hausser le ton.
 
-Elle décrit aussi une collaboration qui fonctionne parce que chacun apporte un ingrédient différent. Comme les deux coupes de l'ange, des profils opposés, un créatif et un gestionnaire, un ancien et un nouveau, produisent ensemble un résultat qu'aucun n'obtiendrait seul.
+Elle décrit aussi une collaboration qui fonctionne parce que chacun apporte un ingrédient différent. Comme les deux coupes de l'ange, des profils opposés (un créatif et un gestionnaire, un ancien et un nouveau) produisent ensemble un résultat qu'aucun n'obtiendrait seul.
 
 Côté charge de travail, la carte pose une question simple : ton rythme actuel est-il tenable ? Si tu dis oui à tout, la Tempérance t'invite à apprendre à refuser poliment et à négocier tes délais.
 
@@ -62,6 +62,6 @@ Elle peut enfin désigner un conflit d'équipe mal géré, où plus personne ne 
 
 Le message central est clair : ta carrière fleurira quand ambition et bien-être cesseront de s'opposer. Les deux se nourrissent mutuellement. Une personne reposée prend de meilleures décisions, et un projet qui avance donne de l'énergie pour le reste de ta vie.
 
-Cette semaine, observe ton propre dosage. Où verses-tu trop, et quelle coupe reste vide ? Ajuste un seul paramètre, une réunion en moins, une heure de formation en plus, une vraie pause déjeuner, et note l'effet sur ta concentration.
+Cette semaine, observe ton propre dosage. Où verses-tu trop, et quelle coupe reste vide ? Ajuste un seul paramètre (une réunion en moins, une heure de formation en plus, une vraie pause déjeuner) et note l'effet sur ta concentration.
 
 L'ange ne renverse pas une goutte parce qu'il ne se presse pas. La voie du milieu n'est pas un manque d'ambition, c'est la force de tenir les extrêmes ensemble, et elle te mène souvent plus loin que la course.

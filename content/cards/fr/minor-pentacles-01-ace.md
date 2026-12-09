@@ -12,7 +12,7 @@ La main qui surgit du nuage est le motif commun aux quatre As : quelque chose es
 
 Dans un tirage amoureux, l'As de Pentacles inversé touche souvent à la sécurité concrète du couple. Ce peut être un projet commun qui ne démarre pas : l'appartement qu'on visite sans jamais se décider, le compte joint dont on parle depuis un an. Il peut aussi indiquer que l'argent prend trop de place, ou au contraire que personne n'ose en parler, ce qui crée des non-dits. La carte n'annonce pas d'échec ; elle t'invite à poser une base pratique, même modeste, plutôt que d'attendre les conditions idéales.
 
-Pour les célibataires, la carte renversée peut évoquer une belle rencontre qu'on laisse filer faute d'avoir proposé un vrai rendez-vous, ou une recherche de partenaire tellement centrée sur la stabilité matérielle qu'elle oublie le reste. Elle rappelle aussi qu'on se sent parfois peu prêt tant que sa propre vie n'est pas posée, alors qu'une relation peut se construire en même temps. Pour l'angle à l'endroit, lis [l'As de Pentacles en amour et en relation](/fr/guide/cartes/as-de-pentacles-tarot-amour/).
+Pour les célibataires, la carte inversée peut évoquer une belle rencontre qu'on laisse filer faute d'avoir proposé un vrai rendez-vous, ou une recherche de partenaire tellement centrée sur la stabilité matérielle qu'elle oublie le reste. Elle rappelle aussi qu'on se sent parfois peu prêt tant que sa propre vie n'est pas posée, alors qu'une relation peut se construire en même temps. Pour la lecture à l'endroit, lis [l'As de Pentacles en amour et en relation](/fr/guide/cartes/as-de-pentacles-tarot-amour/).
 
 ## As de Pentacles en sentiments
 
@@ -30,7 +30,7 @@ Ta carte du jour est l'As de Pentacles ? Repère aujourd'hui une occasion concr�
 
 ## As de Pentacles en tant que personne
 
-L'As de Pentacles n'est pas une figure de cour, mais il peut décrire une énergie que quelqu'un porte : celle de la personne qui transforme les idées en réalisations. Elle a du flair pour les opportunités tangibles, aime commencer des choses durables et sait se contenter de petits pas réguliers. On peut lui confier un budget ou un potager : elle en prendra soin. Elle apprécie le travail bien fait, les matériaux de qualité et les promesses qu'on peut vérifier. Son côté ombre : une attention si fixée sur la sécurité qu'elle refuse les risques utiles, ou une tendance à mesurer la valeur des choses, et parfois des gens, à ce qu'elles rapportent. Elle te pose une question simple : quelle graine plantes-tu cette saison, et pour qui ?
+L'As de Pentacles n'est pas une figure de cour, mais il peut décrire une énergie que quelqu'un porte : celle de la personne qui transforme les idées en réalisations. Elle a du flair pour les opportunités tangibles, aime commencer des choses durables et sait se contenter de petits pas réguliers. On peut lui confier un budget ou un potager : elle en prendra soin. Elle apprécie le travail bien fait, les matériaux de qualité et les promesses qu'on peut vérifier. Sa part d'ombre : une attention si fixée sur la sécurité qu'elle refuse les risques utiles, ou une tendance à mesurer la valeur des choses, et parfois des gens, à ce qu'elles rapportent. Elle te pose une question simple : quelle graine plantes-tu cette saison, et pour qui ?
 
 ## As de Pentacles : santé et bien-être
 
@@ -46,7 +46,7 @@ L'As de Pentacles parle du corps comme d'un terrain à cultiver. C'est un bon mo
 
 ### L'As de Pentacles annonce-t-il de l'argent ?
 
-C'est la question la plus posée à propos de cette carte. Elle ne garantit pas de gain soudain. Elle décrit une possibilité matérielle qui s'ouvre : une offre d'emploi, une compétence que tu pourrais valoriser, une ressource que tu as sous la main. L'argent peut en découler, mais par le travail et le temps, comme une plante qui pousse à partir d'une graine. La carte invite à identifier cette occasion et à agir dessus.
+C'est la question la plus posée à propos de cette carte. Elle ne garantit pas de gain soudain. Elle décrit une possibilité matérielle qui s'ouvre : une offre d'emploi, une compétence que tu pourrais valoriser, une ressource que tu as sous la main. L'argent peut en découler, mais par le travail et le temps, comme une plante qui pousse à partir d'une graine. La carte invite à identifier cette occasion et à la saisir.
 
 ### Que signifie l'As de Pentacles pour un nouvel emploi ?
 

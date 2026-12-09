@@ -1,6 +1,6 @@
 ---
-title: Signe chinois du Serpent : personnalité, amour et années
-metaDescription: Le Serpent en astrologie chinoise : intuition, discrétion, zones d'ombre, compatibilités amoureuses, travail et argent, années du Serpent avec leur élément et réflexions pour 2026.
+title: Signe chinois du Serpent : caractère, amour et années
+metaDescription: Le Serpent en astrologie chinoise : intuition, discrétion, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Serpent, sixième signe du zodiaque chinois, est celui de la réflexion, de l'intuition et de la discrétion. En Chine, on l'appelle parfois le « petit dragon », et il partage avec lui une certaine aura de mystère. Les personnes nées sous ce signe observent beaucoup, parlent peu et frappent juste au bon moment.
 
@@ -32,7 +32,7 @@ Avec l'argent, il est souvent avisé. Il réfléchit avant d'investir, sait atte
 
 ### Années du Serpent et éléments
 
-Entre 1924 et 2032, les années du Serpent sont :
+Voici les années du Serpent entre 1924 et 2032, avec leur élément :
 
 - 1929 – Serpent de Terre
 - 1941 – Serpent de Métal
@@ -48,9 +48,9 @@ L'année chinoise commence au Nouvel An chinois, entre le 21 janvier et le 20 f�
 
 ### Le Serpent en 2026, année du Cheval de Feu
 
-L'année du Cheval de Feu a commencé le 17 février 2026, juste après ta propre année, et elle durera jusqu'au 5 février 2027, veille du début de la Chèvre de Feu. Entre le Serpent et le Cheval, la tradition ne voit ni alliance ni conflit : la relation est neutre. Après une année centrée sur ton signe, ce changement de rythme peut t'inviter à sortir un peu de ta réserve et à partager ce que tu as mûri en silence. Rien ne t'oblige à suivre la cadence du Cheval ; observer ce qui te stimule et ce qui te disperse suffit déjà. L'[horoscope chinois](/fr/horoscope-chinois/) t'aide à garder ce fil, et tu peux aussi relier ton signe à ton signe solaire parmi les [douze signes du zodiaque](/fr/signes-zodiacaux/).
+L'année du Cheval de Feu a commencé le 17 février 2026, juste après ta propre année, et elle durera jusqu'au 5 février 2027, veille du début de la Chèvre de Feu. Entre le Serpent et le Cheval, la tradition ne voit ni alliance ni conflit : la relation est neutre. Après une année centrée sur ton signe, ce changement de rythme peut t'inviter à sortir un peu de ta réserve et à partager ce que tu as mûri en silence. Rien ne t'oblige à suivre la cadence du Cheval ; observer ce qui te stimule et ce qui te disperse suffit déjà. L'[horoscope chinois](/fr/horoscope-chinois/) t'aide à garder ce fil, et tu peux aussi faire le lien avec ton signe solaire occidental en consultant les [douze signes du zodiaque](/fr/signes-zodiacaux/).
 
-### Le Serpent dans l'année de la Chèvre de Feu 2027
+### Le Serpent en 2027, année de la Chèvre de Feu
 
 L'année de la Chèvre de Feu commence le 6 février 2027 et prend fin le 25 janvier 2028. Elle a un point commun avec toi : le Feu yin, qui réunit ton élément fixe et ta polarité. L'année en reprend la tonalité, une chaleur concentrée plutôt qu'une flamme visible. Dans les relations traditionnelles entre animaux, en revanche, le Serpent ne fait partie ni du trio d'harmonie de la Chèvre, ni de ses oppositions ou nuisances : le lien est neutre, et l'année te laisse libre d'y trouver ton propre rythme.
 

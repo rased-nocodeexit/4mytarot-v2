@@ -13,7 +13,7 @@ Bu kartın temel dersi şudur: ruhsal yol yalnızca çaba ve disiplinden ibaret 
 
 Kart ayrıca ruhsal huzurun yalnızca içe dönerek değil, bağ kurarak da beslendiğini anlatır. Ruhsal topluluğunla bağın güçleniyor olabilir. Ev ve aile, iç huzurunun temeli haline gelebilir. Yolculuğunda yalnız olmadığını hissetmek, bu dönemin en önemli armağanıdır.
 
-Asaların Üçlüsü'nde figür ufka bakıp gemilerinin dönmesini bekler. Dörtlüde ise bekleyiş sona ermiş, vizyon somut bir yuvaya dönüşmüştür. Ruhsal açıdan bu, uzun bir arayış ya da zorlu bir içsel dönemin ardından gelen berraklıktır. Bir şeyi tamamen bitirmiş olman gerekmez; yalnızca sağlam bir ara durağa ulaştığını kabul etmen yeterlidir.
+Asaların Üçü'nde figür ufka bakıp gemilerinin dönmesini bekler. Dörtlüde ise bekleyiş sona ermiş, vizyon somut bir yuvaya dönüşmüştür. Ruhsal açıdan bu, uzun bir arayış ya da zorlu bir içsel dönemin ardından gelen berraklıktır. Bir şeyi tamamen bitirmiş olman gerekmez; yalnızca sağlam bir ara durağa ulaştığını kabul etmen yeterlidir.
 
 ## Sembolizm: Çelenk, Dört Asa ve Şato
 

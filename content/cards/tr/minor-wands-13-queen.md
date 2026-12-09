@@ -1,6 +1,6 @@
 ---
-title: Asaların Kraliçesi Tarot: Ters Aşk, Duygular ve Günün Kartı
-metaDescription: Asaların Kraliçesi evet/hayır sorusunda evet der. Kişi olarak sıcak karizması, duygu olarak açık ilgisi ve ters aşkta kıskançlığın sakladıkları.
+title: Asaların Kraliçesi: Ters Aşk Anlamı, Duygular ve Günün Kartı
+metaDescription: Asaların Kraliçesi evet/hayır sorusunda evet der. Kişi olarak sıcak karizmasını, duygu olarak açık ilgisini ve ters aşkta kıskançlığın ardında yatanı oku.
 ---
 ## Asaların Kraliçesi kartının sembolleri
 
@@ -12,7 +12,7 @@ Bu sembollerin her biri kraliçenin karakterine bir katman ekler. Aslanlar cesar
 
 Ters Asaların Kraliçesi aşkta, sıcaklığın yerini rekabete ya da kıskançlığa bıraktığı anları gösterebilir. İlişkide olanlar için bu, partnerinin sosyal hayatından rahatsız olmak, onun başarısını sessizce kendi başarınla kıyaslamak ya da tartışmalarda son sözü söyleme ihtiyacı olarak ortaya çıkabilir. Bazen de tersi yaşanır: Normalde parlak ve kendinden emin biri, ilişkinin içinde küçülmüş, sesini kısmıştır. Kart, kimin ışığının kimin gölgesinde kaldığını sorar.
 
-Bekarlar için ters kart, özgüvenin bir hayal kırıklığından sonra sarsıldığı, flört etmeye isteksiz olduğun ya da kendini fazla sergilemek zorunda hissettiğin bir dönemi anlatabilir. Kendini sevdiğin bir uğraşla yeniden hatırlamak, yeni biriyle tanışmaktan önce gelebilir. Bir resim atölyesi, bir dans gecesi ya da sadece en sevdiğin kıyafetle dışarı çıkmak bile işe yarar. Kartın ilişkilerdeki düz anlamını [Asaların Kraliçesi aşk ve ilişkiler yazısında](/tr/rehber/kartlar/asalarin-kralicesi-tarot-ask/) bulabilirsin.
+Bekârlar için ters kart, özgüvenin bir hayal kırıklığından sonra sarsıldığı, flört etmeye isteksiz olduğun ya da kendini fazla sergilemek zorunda hissettiğin bir dönemi anlatabilir. Kendini sevdiğin bir uğraşla yeniden hatırlamak, yeni biriyle tanışmaktan önce gelebilir. Bir resim atölyesi, bir dans gecesi ya da sadece en sevdiğin kıyafetle dışarı çıkmak bile işe yarar. Kartın ilişkilerdeki düz anlamını [Asaların Kraliçesi aşk ve ilişkiler yazısında](/tr/rehber/kartlar/asalarin-kralicesi-tarot-ask/) bulabilirsin.
 
 ## Asaların Kraliçesi duygular olarak
 
@@ -22,7 +22,7 @@ Ters geldiğinde kart, ilginin kıskançlıkla ya da kırılmış bir gururla ka
 
 ## Asaların Kraliçesi: evet mi hayır mı?
 
-**Evet** – Asaların Kraliçesi kendinden emin ve sıcak bir evet verir. Kartın mesajı, istediğin şeyin arkasında durmaya hazır olduğundur. Özellikle görünür olmayı gerektiren sorularda bu evet güçlüdür: "Bu sunumu ben mi yapmalıyım?", "Projede öne çıkmalı mıyım?", "Duygularımı söylemeli miyim?" Ters geldiğinde cevap evet olarak kalır, ama önce kendine sor: Bu kararı kendi isteğinle mi veriyorsun, yoksa birine kendini kanıtlamak için mi? Sorunu [Evet Hayır Tarot aracında](/tr/evet-hayir-tarot/) kendin sorabilirsin.
+**Evet** – Asaların Kraliçesi kendinden emin ve sıcak bir evet verir. Kartın mesajı, istediğin şeyin arkasında durmaya hazır olduğundur. Özellikle görünür olmayı gerektiren sorularda bu evet güçlüdür: "Bu sunumu ben mi yapmalıyım?", "Projede öne çıkmalı mıyım?", "Duygularımı söylemeli miyim?" Ters geldiğinde cevap evet olarak kalır, ama önce kendine sor: Bu kararı kendi isteğinle mi veriyorsun, yoksa birine kendini kanıtlamak için mi? Sorunu [evet hayır tarot aracında](/tr/evet-hayir-tarot/) kendin sorabilirsin.
 
 ## Günün kartı olarak Asaların Kraliçesi
 

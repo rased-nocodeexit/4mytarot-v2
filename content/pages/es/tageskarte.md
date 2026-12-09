@@ -1,12 +1,12 @@
 ---
 title: Tarot del día gratis: cómo sacar y leer tu carta del día
-metaDescription: Saca tu tarot del día gratis y sin registro: qué significa tu carta del día, cómo leerla derecha o invertida y cómo llevar un diario de tarot.
+metaDescription: Saca tu tarot del día gratis y sin registro: qué significa tu carta del día, cómo leerla al derecho o invertida y cómo llevar un diario de tarot.
 ---
 El tarot del día gratis es un pequeño ritual: sacas una sola carta y la usas como pregunta de fondo para las próximas horas. No te dice qué va a pasar, sino en qué podrías fijarte hoy. Una carta, un tema, unos minutos de atención.
 
 ### Cómo sacar tu carta del día
 
-Pulsa el botón de arriba y elige una carta del mazo. No hace falta registrarse ni dar ningún dato. La carta se revela con su nombre, su imagen de la tradición Rider-Waite-Smith y un breve mensaje para el día. Puede salir derecha o invertida. Si quieres profundizar, desde ahí puedes pasar a una [lectura completa por temas](/es/lectura/) o sacar otra carta.
+Pulsa el botón de arriba y elige una carta del mazo. No hace falta registrarse ni dar ningún dato. La carta se revela con su nombre, su imagen de la tradición Rider-Waite-Smith y un breve mensaje para el día. Puede salir al derecho o invertida. Si quieres profundizar, desde ahí puedes pasar a una [lectura completa por temas](/es/lectura/) o sacar otra carta.
 
 Un consejo práctico: antes de pulsar, respira un momento y piensa en qué te espera hoy. No hace falta formular una pregunta exacta; basta con tener presente tu día.
 
@@ -18,7 +18,7 @@ El palo también da una pista rápida. Las Copas hablan de emociones y vínculos
 
 ### Carta del día invertida
 
-Una carta invertida no es una mala noticia. Suele indicar que la energía de la carta está bloqueada, retrasada o dirigida hacia dentro. El Tres de Oros derecho habla de trabajo en equipo; invertido puede preguntarte si hoy estás haciendo solo algo que sería más fácil compartir. Lee primero el significado derecho y después pregúntate dónde falta o sobra esa cualidad.
+Una carta invertida no es una mala noticia. Suele indicar que la energía de la carta está bloqueada, retrasada o dirigida hacia dentro. El Tres de Oros al derecho habla de trabajo en equipo; invertido puede preguntarte si hoy estás haciendo solo algo que sería más fácil compartir. Lee primero el significado al derecho y después pregúntate dónde falta o sobra esa cualidad.
 
 ### Amor, trabajo y día a día
 
@@ -28,9 +28,9 @@ La misma carta se puede mirar desde distintos ángulos. Imagina que te sale el C
 
 La carta del día gana sentido cuando la revisas al final de la jornada. Un ejemplo de entrada:
 
-- **Carta:** Siete de Bastos, derecha.
+- **Carta:** Siete de Varas, al derecho.
 - **Mensaje de la mañana:** defender tu posición.
-- **Por la noche:** en la reunión no cedí en el plazo que necesitaba, aunque me costó. Esa fue mi «colina» de hoy.
+- **Por la noche:** en la reunión no cedí en el plazo que necesitaba, aunque me costó. Esa fue mi pequeña batalla de hoy.
 - **Pregunta para mañana:** ¿qué batallas merecen de verdad la pena?
 
 Bastan tres o cuatro líneas. Lo importante no es acertar, sino observar.

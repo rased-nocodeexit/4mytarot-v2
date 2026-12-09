@@ -2,7 +2,7 @@
 title: Tarocchi per principianti: imparare a leggere i tarocchi
 metaDescription: Tarocchi per principianti: quale mazzo scegliere, come imparare le 78 carte senza memorizzare tutto e stese semplici per esercitarsi fin dal primo giorno.
 ---
-I tarocchi per principianti non richiedono doti speciali: servono un mazzo con immagini chiare, un metodo per orientarsi tra le 78 carte e l'abitudine di esercitarsi un poco ogni giorno. Il segreto è non partire dalla memoria, ma dalla struttura del mazzo, che rende ogni carta molto più facile da ricordare di quanto sembri. Questa guida ti accompagna passo dopo passo, dalla scelta del mazzo alla prima stesa a tre carte, fino al diario che ti farà progredire più di qualsiasi manuale.
+I tarocchi per principianti non richiedono doti speciali: servono un mazzo con immagini chiare, un metodo per orientarsi tra le 78 carte e l'abitudine di esercitarsi un po' ogni giorno. Il segreto è non partire dalla memoria, ma dalla struttura del mazzo, che rende ogni carta molto più facile da ricordare di quanto sembri. Questa guida ti accompagna passo dopo passo, dalla scelta del mazzo alla prima stesa a tre carte, fino al diario che ti farà progredire più di qualsiasi manuale.
 
 ## Chiunque può imparare i tarocchi?
 
@@ -49,14 +49,14 @@ Non serve partire con stese complicate. Tre schemi bastano per i primi mesi:
 2. **Tre carte: passato, presente, possibile sviluppo.** Ti aiuta a leggere una situazione come un racconto.
 3. **Tre carte: situazione, ostacolo, consiglio.** Più pratica, perché si chiude con un'indicazione su cosa puoi fare.
 
-Prima di pescare, scrivi la domanda in forma aperta: "Cosa mi serve sapere sul mio nuovo lavoro?" funziona molto meglio di "Andrà bene?". Altri suggerimenti per la prima volta li trovi nei [consigli per la tua prima lettura](/it/guida/erste-legung-tipps/). Stese più ampie, come la croce celtica con le sue dieci posizioni, possono aspettare: ti godrai di più il loro racconto quando conoscerai già bene le singole carte.
+Prima di pescare, scrivi la domanda in forma aperta: "Cosa mi serve sapere sul mio nuovo lavoro?" funziona molto meglio di "Andrà bene?". Altri suggerimenti per la prima volta li trovi nei [consigli per la tua prima lettura](/it/guida/erste-legung-tipps/). Stese più ampie, come la Croce Celtica con le sue dieci posizioni, possono aspettare: ti godrai di più il loro racconto quando conoscerai già bene le singole carte.
 
 ## Tenere un diario dei tarocchi
 
 Il diario è lo strumento che separa chi impara davvero da chi si limita a sfogliare carte. Per ogni lettura annota:
 
 - data e domanda;
-- carte uscite, diritte o rovesciate;
+- carte uscite, dritte o rovesciate;
 - la prima impressione, in poche parole;
 - il significato tradizionale che ti è sembrato più pertinente;
 - dopo qualche giorno, una riga su cosa ti ha fatto capire la lettura.
@@ -65,7 +65,7 @@ Rileggendo il diario dopo un mese scoprirai quali carte tornano spesso, quali ti
 
 ## Risorse gratuite, libri e app
 
-Si può imparare a leggere i tarocchi gratis, e senza spendere molto. Il libretto che accompagna quasi ogni mazzo contiene i significati di base. Sul sito trovi il [lessico dei tarocchi](/it/lessico/) con una scheda per ognuna delle 78 carte, le pagine dedicate ai semi e strumenti come la carta del giorno e la lettura per tema. Più avanti potrai affiancare un buon libro sul simbolismo del mazzo che usi: sceglilo sfogliandolo, e preferisci quelli che spiegano le immagini invece di limitarsi a elenchi di parole chiave.
+Si può imparare a leggere i tarocchi gratis, o quasi. Il libretto che accompagna quasi ogni mazzo contiene i significati di base. Sul sito trovi il [lessico dei tarocchi](/it/lessico/) con una scheda per ognuna delle 78 carte, le pagine dedicate ai semi e strumenti come la carta del giorno e la lettura per tema. Più avanti potrai affiancare un buon libro sul simbolismo del mazzo che usi: sceglilo sfogliandolo, e preferisci quelli che spiegano le immagini invece di limitarsi a elenchi di parole chiave.
 
 Un consiglio sulle app e sui siti in generale: usali per esercitarti e confrontare significati, ma diffida di quelli che promettono previsioni certe.
 

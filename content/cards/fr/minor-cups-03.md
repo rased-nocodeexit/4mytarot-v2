@@ -1,5 +1,5 @@
 ---
-title: Trois de Coupes Tarot : amitié, oui/non et inversé en amour
+title: Trois de Coupes Tarot : amitié, oui ou non et inversé en amour
 metaDescription: Le Trois de Coupes penche vers le oui. Sentiments, carte du jour et sens inversé en amour, quand les sorties et les amis prennent plus de place que le couple.
 ---
 ## Symbolisme du Trois de Coupes
@@ -12,7 +12,7 @@ Le chiffre trois est celui de la croissance et de la création : après la paire
 
 Inversé, le Trois de Coupes en amour parle souvent d'une fête qui cache quelque chose. Dans un couple, cela peut être une relation vécue surtout en soirée, entourée d'amis, où les moments vraiment à deux se font rares. Ou un partenaire qui flirte un peu trop une fois le deuxième verre servi, une amitié proche qui franchit une limite, un groupe qui commente chaque dispute. Certaines personnes y voient d'emblée une « tierce personne » ; c'est une question à examiner calmement, pas un verdict. Souvent, le vrai sujet est plus simple : il manque de l'intimité.
 
-Pour les célibataires, la carte renversée décrit volontiers le rôle de l'éternel ami ou de l'éternelle amie, ou une vie sociale si remplie qu'aucune rencontre n'a le temps de devenir sérieuse. Propose un tête-à-tête plutôt qu'une sortie de groupe. Le sens lumineux de la carte est expliqué dans [le Trois de Coupes en amour](/fr/guide/cartes/trois-de-coupes-tarot-amour/).
+Pour les célibataires, la carte inversée décrit volontiers le rôle de l'éternel ami ou de l'éternelle amie, ou une vie sociale si remplie qu'aucune rencontre n'a le temps de devenir sérieuse. Propose un tête-à-tête plutôt qu'une sortie de groupe. Le sens lumineux de la carte est expliqué dans [le Trois de Coupes en amour](/fr/guide/cartes/trois-de-coupes-tarot-amour/).
 
 ## Le Trois de Coupes en sentiments
 
@@ -22,7 +22,7 @@ Inversé, le Trois de Coupes évoque une affection qui reste en surface : la per
 
 ## Trois de Coupes : oui ou non ?
 
-**Oui** – le Trois de Coupes donne un oui festif et généreux. Les coupes sont levées : quelque chose a abouti et mérite d'être partagé. La carte répond particulièrement bien aux questions qui touchent au collectif, comme « Est-ce une bonne idée d'organiser cette fête ? », « Dois-je rejoindre cette association ? » ou « Partir en vacances avec ces amis, est-ce un bon plan ? ». Inversée, la réponse reste positive, avec une réserve : assure-toi que tu dis oui par envie et non par peur de décevoir, et garde la mesure dans les excès. Tu peux tester ta question avec le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
+**Oui** – le Trois de Coupes donne un oui festif et généreux. Les coupes sont levées : quelque chose a abouti et mérite d'être partagé. La carte répond particulièrement bien aux questions qui touchent au collectif, comme « Est-ce une bonne idée d'organiser cette fête ? », « Dois-je rejoindre cette association ? » ou « Partir en vacances avec ces amis, est-ce un bon plan ? ». Inversée, la réponse reste positive, avec une réserve : assure-toi que tu dis oui par envie et non par peur de décevoir, et évite les excès. Tu peux tester ta question avec le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 
 ## Le Trois de Coupes comme carte du jour
 
@@ -30,7 +30,7 @@ Le Trois de Coupes en carte du jour te demande de ne pas fêter tes réussites e
 
 ## Le Trois de Coupes en tant que personne
 
-Comme personnalité, le Trois de Coupes décrit l'âme d'un groupe. C'est la personne qui crée le groupe de discussion pour la sortie, qui pense à apporter un gâteau pour le départ d'une collègue, qui présente entre eux des gens qui ne se connaissaient pas. Ses forces : la générosité, l'humour, le sens de la fête et une vraie capacité à faire naître un « nous ». Elle est souvent la première à applaudir le succès des autres. Son côté ombre apparaît quand elle a besoin du groupe pour se sentir exister : difficulté à rester seule avec son humeur, tendance aux commérages, agenda surchargé de sorties qui l'épuisent. Si cette carte te ressemble, demande-toi quels liens te nourrissent vraiment.
+Comme personnalité, le Trois de Coupes décrit l'âme d'un groupe. C'est la personne qui crée le groupe de discussion pour la sortie, qui pense à apporter un gâteau pour le départ d'une collègue, qui présente entre eux des gens qui ne se connaissaient pas. Ses forces : la générosité, l'humour, le sens de la fête et une vraie capacité à faire naître un « nous ». Elle est souvent la première à applaudir le succès des autres. Sa part d'ombre apparaît quand elle a besoin du groupe pour se sentir exister : difficulté à rester seule avec son humeur, tendance aux commérages, agenda surchargé de sorties qui l'épuisent. Si cette carte te ressemble, demande-toi quels liens te nourrissent vraiment.
 
 ## Trois de Coupes : santé et bien-être
 

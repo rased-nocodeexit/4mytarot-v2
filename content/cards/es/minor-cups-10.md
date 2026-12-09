@@ -4,7 +4,7 @@ metaDescription: El Diez de Copas responde sí en el tarot. Qué siente alguien 
 ---
 ## Simbolismo del Diez de Copas
 
-En el tarot clásico Rider-Waite-Smith, dibujado por Pamela Colman Smith en 1909, el Diez de Copas muestra a una pareja abrazada por la cintura que levanta el brazo libre hacia el cielo, donde un arcoíris sostiene diez copas. A su lado, dos niños bailan cogidos de la mano. Al fondo se ve una casa entre árboles, sobre una colina, y un río que atraviesa el paisaje.
+En el tarot clásico Rider-Waite-Smith, dibujado por Pamela Colman Smith en 1909, el Diez de Copas muestra a una pareja abrazada por la cintura que levanta el brazo libre hacia el cielo, donde un arcoíris sostiene diez copas. A su lado, dos niños bailan tomados de la mano. Al fondo se ve una casa entre árboles, sobre una colina, y un río que atraviesa el paisaje.
 
 El gesto de la pareja no es de sorpresa sino de reconocimiento: miran juntos algo que han construido o que reciben como un regalo. El arcoíris, tras la lluvia, es una imagen de calma después de las dificultades, y su arco abarca toda la escena, como un techo emocional. Los niños no miran el cielo; juegan, y eso sugiere que la felicidad de este cuadro también es cotidiana y despreocupada. La casa y el río hablan de raíces y de vida que fluye. El diez cierra el ciclo del palo: tras el deseo personal del Nueve, aquí la plenitud ya no es de una sola persona, sino de un grupo que se siente en casa.
 
@@ -22,7 +22,7 @@ Invertida, la carta puede indicar que esa persona desea esa estabilidad, pero ti
 
 ## Diez de Copas: ¿sí o no?
 
-**Sí** – el Diez de Copas da un sí amplio, de los que incluyen a más gente que a ti. Responde especialmente bien a preguntas sobre convivencia, hogar o familia: «¿Nos vamos a vivir juntos?», «¿Es buena idea mudarme cerca de mis padres?», «¿Organizo yo la reunión familiar este año?». Su sí se apoya en la armonía: lo que preguntas tiende a sumar bienestar al grupo. Invertido, sigue siendo sí, pero pide revisar expectativas: quizá salga bien sin ser perfecto. Prueba con tu propia pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
+**Sí**. El Diez de Copas da un sí amplio, de los que incluyen a más gente que a ti. Responde especialmente bien a preguntas sobre convivencia, hogar o familia: «¿Nos vamos a vivir juntos?», «¿Es buena idea mudarme cerca de mis padres?», «¿Organizo yo la reunión familiar este año?». Su sí se apoya en la armonía: lo que preguntas tiende a sumar bienestar al grupo. Invertido, sigue siendo sí, pero pide revisar expectativas: quizá salga bien sin ser perfecto. Prueba con tu propia pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
 
 ## Diez de Copas como carta del día
 
@@ -40,9 +40,9 @@ En el bienestar, el Diez de Copas recuerda lo mucho que influye el entorno cerca
 
 ## Afirmación del Diez de Copas
 
-"Construyo un hogar donde el amor es real, aunque no sea perfecto."
+«Construyo un hogar donde el amor es real, aunque no sea perfecto.»
 
-"Agradezco a las personas que me hacen sentir que pertenezco."
+«Agradezco a las personas que me hacen sentir que pertenezco.»
 
 ## Preguntas frecuentes sobre el Diez de Copas
 
@@ -56,4 +56,4 @@ El [Nueve de Copas](/es/lexico/nueve-de-copas-tarot-lexikon/) muestra a una pers
 
 ### ¿Qué significa el Diez de Copas junto al Cuatro de Varas?
 
-Las dos cartas hablan de hogar y celebración, así que juntas refuerzan la idea de un momento de raíces y alegría compartida. El [Cuatro de Varas](/es/lexico/cuatro-de-bastos-tarot-lexikon/) aporta el festejo, la mudanza o la inauguración de una etapa estable, y el Diez de Copas el sentimiento de pertenencia que la sostiene. La combinación suele invitarte a celebrar con los tuyos algo que habéis construido juntos.
+Las dos cartas hablan de hogar y celebración, así que juntas refuerzan la idea de un momento de raíces y alegría compartida. El [Cuatro de Varas](/es/lexico/cuatro-de-bastos-tarot-lexikon/) aporta el festejo, la mudanza o la inauguración de una etapa estable, y el Diez de Copas el sentimiento de pertenencia que la sostiene. La combinación suele invitarte a celebrar con los tuyos algo construido en común.

@@ -1,6 +1,6 @@
 ---
-title: Dieci di Bastoni tarot e spiritualità: lasciar andare i pesi
-metaDescription: Dieci di Bastoni nei tarocchi e spiritualità: significato, simboli, carta al rovescio e una pratica concreta per alleggerire il tuo cammino interiore.
+title: Dieci di Bastoni nei tarocchi: spiritualità e lasciar andare
+metaDescription: Dieci di Bastoni nei tarocchi e spiritualità: significato, simboli, carta rovesciata e una pratica concreta per alleggerire il tuo cammino interiore.
 reflectionQuestions: ["Quali pratiche spirituali stai portando avanti per dovere più che per desiderio?", "Di chi sono davvero le aspettative che senti pesare sulle tue spalle?", "Che cosa succederebbe se per una settimana smettessi di sforzarti di migliorare?", "Quale peso potresti affidare a qualcun altro, o semplicemente posare, già da oggi?"]
 notMeanings: ["Non significa che il tuo cammino spirituale sia sbagliato o fallito.", "Non significa che devi abbandonare ogni pratica e ogni impegno.", "Non significa che sei debole perché ti senti stanca o stanco."]
 lifeSituations: ["Hai riempito la giornata di meditazioni, letture e rituali e invece di sentirti in pace ti senti esausto.", "Sei la persona a cui tutti si rivolgono per conforto e non trovi più spazio per te.", "Insegui l'idea di una versione perfetta e illuminata di te stessa e ti giudichi a ogni passo.", "Porti ancora il peso di credenze religiose o familiari che non senti più tue."]
@@ -44,11 +44,11 @@ Alla fine puoi strappare i foglietti nella ciotola o seppellirli in un vaso di t
 
 Se preferisci il diario, usa questa domanda di journaling: "Se la mia spiritualità fosse leggera e gioiosa, che cosa smetterei di fare domani?" Scrivi per dieci minuti senza correggerti.
 
-## Il Dieci di Bastoni al rovescio sul cammino spirituale
+## Il Dieci di Bastoni rovesciato sul cammino spirituale
 
-Il Dieci di Bastoni al rovescio porta spesso una notizia di sollievo. I bastoni cominciano a cadere uno a uno, e l'anima impara l'arte di lasciar andare. Potresti aver già iniziato a delegare, a dire qualche no, a semplificare la tua pratica. Questa carta rovesciata ti dice che stai andando nella direzione giusta.
+Il Dieci di Bastoni rovesciato porta spesso una notizia di sollievo. I bastoni cominciano a cadere uno a uno, e l'anima impara l'arte di lasciar andare. Potresti aver già iniziato a delegare, a dire qualche no, a semplificare la tua pratica. Questa carta rovesciata ti dice che stai andando nella direzione giusta.
 
-C'è però una seconda lettura del Dieci di Bastoni rovescio: la resistenza a mollare la presa. Sai che il carico è troppo, ma ti senti in colpa a posarlo, come se riposare fosse un tradimento del tuo percorso. In questo caso la carta ti invita a non sentirti in colpa per aver lasciato andare ciò che non era più tuo da portare.
+C'è però una seconda lettura del Dieci di Bastoni rovesciato: la resistenza a mollare la presa. Sai che il carico è troppo, ma ti senti in colpa a posarlo, come se riposare fosse un tradimento del tuo percorso. In questo caso la carta ti invita a non sentirti in colpa per aver lasciato andare ciò che non era più tuo da portare.
 
 In entrambi i casi il messaggio è di liberazione. Una fase di silenzio, di pausa o di semplice presenza può essere spiritualmente feconda quanto un periodo di pratica intensa.
 

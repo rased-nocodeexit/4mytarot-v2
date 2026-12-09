@@ -22,7 +22,7 @@ Si la carta sale invertida, puede indicar que hay interés, pero mezclado con c�
 
 ## El Mago: ¿sí o no?
 
-**Sí**. El Mago responde con un sí que depende de ti: tienes lo necesario y la carta indica que ha llegado el momento de usarlo. Responde muy bien a preguntas en las que tú tienes la iniciativa, como «¿Presento mi propuesta esta semana?», «¿Abro mi propio proyecto?» o «¿Le pido una cita?». Invertida, la respuesta sigue siendo sí, pero con una advertencia: revisa que tus intenciones sean claras y que no estés prometiendo más de lo que puedes dar. Donde el resultado depende sobre todo de otros, el sí del Mago es más débil. Haz tu consulta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
+**Sí**. El Mago responde con un sí que depende de ti: tienes lo necesario y la carta indica que ha llegado el momento de usarlo. Responde muy bien a preguntas en las que tú tienes la iniciativa, como «¿Presento mi propuesta esta semana?», «¿Lanzo mi propio proyecto?» o «¿Le pido una cita?». Invertido, la respuesta sigue siendo sí, pero con una advertencia: revisa que tus intenciones sean claras y que no estés prometiendo más de lo que puedes dar. Donde el resultado depende sobre todo de otros, el sí del Mago es más débil. Haz tu consulta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 
 ## El Mago como carta del día
 

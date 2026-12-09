@@ -1,5 +1,5 @@
 ---
-title: Kılıçların Onlusu Tarot Maneviyat: Karanlık Gece ve Şafak
+title: Kılıçların Onlusu Manevi Anlamı: Karanlık Gece ve Şafak
 metaDescription: Kılıçların Onlusu tarot maneviyat anlamı: egonun çöküşü, ruhsal yeniden doğuş, ters anlamı ve acıyı bilgeliğe dönüştürmek için pratik öneriler.
 reflectionQuestions: ["Hayatımda artık sürdüremediğim hangi inanç ya da düşünce kalıbı sona eriyor?", "Bu acının bana öğretmeye çalıştığı en önemli ders ne olabilir?", "Bırakmaya direndiğim şey ne ve direnci bıraksam ne değişirdi?", "Dip noktadan sonra kendime nasıl bir şefkatle yeniden başlamak istiyorum?"]
 notMeanings: ["Kılıçların Onlusu fiziksel bir felaket ya da ölüm haberi anlamına gelmez.", "Ruhsal yolunun bittiği ya da başarısız olduğun anlamına gelmez.", "Acıyı tek başına, kimseden destek almadan taşıman gerektiği anlamına gelmez."]
@@ -49,7 +49,7 @@ Kılıçların Onlusu ters geldiğinde, en kötüsünün geride kaldığını ve
 
 Ters kart aynı zamanda kaçınılmaz sonu kabul etmeyi anlatır. Belki bir süredir bitmiş bir inanca, bir öğretmene ya da bir yola tutunmaya çalıştın. Şimdi direnci bırakıp olanı kabullendiğinde, ruhun nefes almaya başlar.
 
-Bazen ters Kılıçların Onlusu bir uyarı da taşır: Yarayı tamamen iyileştirmeden aynı acı döngüye geri dönme eğilimi. Toparlanma sürecini acele ettirme. Ayağa kalkmak cesaret ister ve sen bunu yapıyorsun; kendinle gurur duyabilirsin.
+Bazen ters Kılıçların Onlusu bir uyarı da taşır: Yarayı tamamen iyileştirmeden aynı acı döngüye geri dönme eğilimi. Toparlanma sürecinde acele etme. Ayağa kalkmak cesaret ister ve sen bunu yapıyorsun; kendinle gurur duyabilirsin.
 
 ## Kılıçların Onlusu'ndan manevi tavsiye
 

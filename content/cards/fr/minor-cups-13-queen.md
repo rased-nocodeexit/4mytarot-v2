@@ -4,7 +4,7 @@ metaDescription: La Reine de Coupes penche vers le oui. Ce qu'elle dit des senti
 ---
 ## Symbolisme de la Reine de Coupes
 
-Pamela Colman Smith a peint la Reine de Coupes assise sur un trône posé au bord de l'eau, là où les vagues viennent mourir sur les galets. Elle tient à deux mains une coupe ouvragée, fermée par un couvercle et ornée de figures ailées, et la contemple avec une attention presque rêveuse. Dans le Rider-Waite-Smith classique (1909), c'est la seule coupe couverte de toute la suite, et ce détail change la lecture : ce qu'elle contient ne se montre pas, il se devine. Le trône est décoré de petites figures marines, et la mer arrive jusqu'à ses pieds sans jamais la submerger.
+Pamela Colman Smith a peint la Reine de Coupes assise sur un trône posé au bord de l'eau, là où les vagues viennent mourir sur les galets. Elle tient à deux mains une coupe ouvragée, fermée par un couvercle et ornée de figures ailées, et la contemple avec une attention presque rêveuse. Dans le Rider-Waite-Smith classique (1909), c'est la seule coupe couverte de toute la couleur, et ce détail change la lecture : ce qu'elle contient ne se montre pas, il se devine. Le trône est décoré de petites figures marines, et la mer arrive jusqu'à ses pieds sans jamais la submerger.
 
 L'eau est l'élément des Coupes, celui des émotions, des rêves et de l'inconscient. La Reine ne s'y baigne pas et ne s'en détourne pas non plus : elle se tient sur la frontière, entre la terre ferme et le flot. Parmi les figures de cour, la reine incarne la manière intérieure et réceptive d'habiter son élément. Sa coupe fermée dit qu'elle sait garder une confidence, porter l'émotion d'autrui sans la répandre, et que son intuition passe par un regard tourné vers l'intérieur plutôt que par les grands discours.
 
@@ -32,7 +32,7 @@ Comme carte du jour, la Reine de Coupes te demande d'écouter ce que tu captes s
 
 En tant que personne, la Reine de Coupes est celle à qui l'on confie ce qu'on n'a encore dit à personne. Elle écoute sans interrompre, comprend les silences et sait trouver le mot juste ou, plus souvent, se taire au bon moment. On la retrouve volontiers dans les métiers du soin, de l'écoute ou de la création, mais aussi chez le voisin qui sait toujours quand passer avec une soupe. Sa force est une intuition fine des états d'âme, alliée à une grande loyauté : ce qu'on lui confie reste entre ses mains.
 
-Son ombre tient à ses frontières. Elle absorbe l'humeur ambiante comme une éponge, peut se laisser envahir par la détresse des autres ou utiliser la culpabilité pour garder les gens près d'elle. Elle se replie parfois dans un monde intérieur où il devient difficile de la joindre. Quand cette carte te décrit, elle te demande qui écoute la personne qui écoute.
+Sa part d'ombre tient à ses limites, trop poreuses. Elle absorbe l'humeur ambiante comme une éponge, peut se laisser envahir par la détresse des autres ou utiliser la culpabilité pour garder les gens près d'elle. Elle se replie parfois dans un monde intérieur où il devient difficile de la joindre. Quand cette carte te décrit, elle te demande qui écoute la personne qui écoute.
 
 ## Reine de Coupes : santé et bien-être
 

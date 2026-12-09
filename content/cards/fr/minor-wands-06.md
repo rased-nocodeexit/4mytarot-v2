@@ -1,6 +1,6 @@
 ---
 title: Six de Bâtons Tarot : carte du jour, sentiments et inversé
-metaDescription: Le Six de Bâtons répond oui. Découvre-le en sentiments, en tant que personne et inversé en amour, quand l'un des deux ne se sent plus reconnu.
+metaDescription: Le Six de Bâtons répond oui. Son sens en sentiments, en tant que personne et inversé en amour, quand l'un des deux ne se sent plus reconnu.
 ---
 ## Symbolisme du Six de Bâtons
 
@@ -10,9 +10,9 @@ Chaque détail renforce l'idée de reconnaissance. Le laurier, depuis l'Antiquit
 
 ## Six de Bâtons inversé en amour
 
-Inversé, le Six de Bâtons en amour touche souvent à la reconnaissance. Dans un couple, l'un des deux peut avoir l'impression que ses efforts passent inaperçus : il organise, soutient, s'adapte, et personne ne le remarque. La carte peut aussi parler d'une réussite professionnelle de l'un qui fait de l'ombre à l'autre, ou d'une relation trop soucieuse de son image, celle qu'on affiche sur les réseaux sociaux pendant que les vrais sujets restent de côté. Elle invite à dire « merci » et « j'ai besoin que tu voies ceci » plus souvent.
+Inversé, le Six de Bâtons en amour touche souvent à la reconnaissance. Dans un couple, l'un des deux peut avoir l'impression que ses efforts passent inaperçus : il organise, soutient, s'adapte, et personne ne le remarque. La carte peut aussi parler d'une réussite professionnelle de l'un qui fait de l'ombre à l'autre, ou d'une relation trop soucieuse de son image, celle qu'on affiche sur les réseaux sociaux pendant que les vrais sujets restent de côté. Elle invite à dire « merci » et « j'ai besoin que tu le voies » plus souvent.
 
-Si tu es célibataire, le Six inversé met en garde contre la recherche de validation : multiplier les rendez-vous pour se rassurer, ou choisir quelqu'un parce qu'il impressionne l'entourage. Elle peut aussi refléter la peur d'un nouvel échec après une séparation que tout le monde a commentée. Un regard plus doux sur toi-même ouvre souvent la porte. À l'endroit, [le Six de Bâtons en amour](/fr/guide/cartes/six-de-batons-tarot-amour/) montre comment la carte salue un couple qui avance.
+Si tu es célibataire, le Six inversé met en garde contre la recherche de validation : multiplier les rendez-vous pour se rassurer, ou choisir quelqu'un parce qu'il impressionne l'entourage. Il peut aussi refléter la peur d'un nouvel échec après une séparation que tout le monde a commentée. Un regard plus doux sur toi-même ouvre souvent la porte. À l'endroit, [le Six de Bâtons en amour](/fr/guide/cartes/six-de-batons-tarot-amour/) montre comment la carte salue un couple qui avance.
 
 ## Six de Bâtons en sentiments
 
@@ -22,7 +22,7 @@ Quand le Six de Bâtons répond à « que ressent cette personne pour moi ? », 
 
 ## Six de Bâtons : oui ou non ?
 
-**Oui** – le Six de Bâtons est l'un des oui les plus nets de la suite. Il montre un effort reconnu et un résultat visible, ce qui en fait une bonne réponse aux questions sur un examen, une candidature, une présentation ou une compétition : « Mon dossier sera-t-il retenu ? », « Dois-je me présenter à cette élection associative ? ». Inversé, la réponse reste positive, mais la reconnaissance peut tarder ou ne pas venir de là où tu l'attends ; la carte te demande aussi si tu cherches la réussite ou les applaudissements. Essaie le [tirage oui ou non](/fr/tarot-oui-non/) pour ta propre question.
+**Oui** – le Six de Bâtons est l'un des oui les plus nets de la couleur. Il montre un effort reconnu et un résultat visible, ce qui en fait une bonne réponse aux questions sur un examen, une candidature, une présentation ou une compétition : « Mon dossier sera-t-il retenu ? », « Dois-je me présenter à cette élection associative ? ». Inversé, la réponse reste positive, mais la reconnaissance peut tarder ou ne pas venir de là où tu l'attends ; la carte te demande aussi si tu cherches la réussite ou les applaudissements. Essaie le [tirage oui ou non](/fr/tarot-oui-non/) pour ta propre question.
 
 ## Six de Bâtons comme carte du jour
 
@@ -30,7 +30,7 @@ Avec le Six de Bâtons comme carte du jour, la journée t'invite à accepter qu'
 
 ## Six de Bâtons en tant que personne
 
-Comme figure, le Six de Bâtons ressemble à un leader naturel : la capitaine d'équipe, le collègue à qui l'on confie la présentation devant la direction, l'ami dont la confiance donne du courage aux autres. Il sait fédérer, porte un projet jusqu'au bout et inspire par l'exemple. Il a souvent un sens aigu du moment et de la mise en scène, ce qui l'aide à défendre une idée en public. Son ombre : un besoin d'approbation qui peut devenir dépendance, une difficulté à encaisser l'échec, la tentation de s'attribuer un mérite collectif. Quand l'auditoire disparaît, il peut douter de sa valeur. Son défi : apprendre à se féliciter aussi quand personne ne regarde.
+Comme figure, le Six de Bâtons ressemble à un leader naturel : la capitaine d'équipe, le collègue à qui l'on confie la présentation devant la direction, l'ami dont la confiance donne du courage aux autres. Il sait fédérer, porte un projet jusqu'au bout et inspire par l'exemple. Il a souvent un sens aigu du moment et de la mise en scène, ce qui l'aide à défendre une idée en public. Sa part d'ombre : un besoin d'approbation qui peut devenir dépendance, une difficulté à encaisser l'échec, la tentation de s'attribuer un mérite collectif. Quand l'auditoire disparaît, il peut douter de sa valeur. Son défi : apprendre à se féliciter aussi quand personne ne regarde.
 
 ## Six de Bâtons : santé et bien-être
 

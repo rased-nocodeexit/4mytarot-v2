@@ -1,5 +1,5 @@
 ---
-title: La Torre tarocchi: sì o no, carta del giorno e sentimenti
+title: La Torre nei tarocchi: sì o no, carta del giorno, sentimenti
 metaDescription: La Torre risponde no nelle domande sì o no. Cosa indica come sentimenti, come carta del giorno e rovesciata in amore, quando una crisi viene rimandata.
 ---
 ## Simbolismo della Torre

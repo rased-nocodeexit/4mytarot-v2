@@ -1,5 +1,5 @@
 ---
-title: La Cabra en el zodiaco chino: carácter, amor, trabajo y años
+title: La Cabra en el zodiaco chino: carácter, amor y años
 metaDescription: La Cabra del zodiaco chino en profundidad: creatividad, empatía, lado sombra, amor y compatibilidades, trabajo y dinero, años con su elemento y el 2026.
 ---
 La Cabra es el octavo signo del zodiaco chino y la tradición la asocia con la sensibilidad, la creatividad y un fuerte deseo de paz. Es un signo yin de elemento fijo tierra: necesita raíces, un entorno amable y personas en las que confiar para dar lo mejor de sí.
@@ -20,7 +20,7 @@ En momentos de estrés puede caer en el pesimismo o en la queja, y refugiarse en
 
 En pareja, la Cabra es cariñosa, romántica y muy entregada. Busca una relación estable y un hogar acogedor, y valora los gestos de cuidado por encima de las grandes demostraciones. Necesita sentirse protegida y apreciada; a cambio ofrece ternura, paciencia y comprensión.
 
-El sitio señala como afinidades al [Conejo](/es/zodiaco-chino/conejo/), el [Caballo](/es/zodiaco-chino/caballo/) y el [Cerdo](/es/zodiaco-chino/cerdo/). Con el Conejo comparte el gusto por la calma, la belleza y la delicadeza, lo que da lugar a una relación muy armoniosa. El Caballo le aporta energía y valentía, mientras ella le ofrece un refugio emocional. Con el Cerdo hay generosidad mutua y ganas de disfrutar juntos de lo sencillo.
+Sus mejores afinidades son el [Conejo](/es/zodiaco-chino/conejo/), el [Caballo](/es/zodiaco-chino/caballo/) y el [Cerdo](/es/zodiaco-chino/cerdo/). Con el Conejo comparte el gusto por la calma, la belleza y la delicadeza, lo que da lugar a una relación muy armoniosa. El Caballo le aporta energía y valentía, mientras ella le ofrece un refugio emocional. Con el Cerdo hay generosidad mutua y ganas de disfrutar juntos de lo sencillo.
 
 Las combinaciones más complicadas son con el Buey, el Tigre y el Perro. El Buey puede parecerle demasiado rígido y exigente; el Tigre, demasiado impulsivo para su necesidad de seguridad. Con el Perro, que tiende a preocuparse tanto como ella, es fácil que la ansiedad de ambos se alimente. Si quieres comparar dos signos concretos, utiliza la [comparación del zodiaco chino](/es/comparar-zodiaco-chino/).
 

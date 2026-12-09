@@ -1,5 +1,5 @@
 ---
-title: La Ruota della Fortuna Tarocchi: sì o no e carta dell'anno
+title: La Ruota della Fortuna nei tarocchi: sì o no, carta dell'anno
 metaDescription: La Ruota della Fortuna nei tarocchi dice sì: qualcosa gira. Cosa significa come sentimenti, come persona e rovesciata in amore, tra vecchi schemi e svolte.
 ---
 ## Simbolismo della Ruota della Fortuna

@@ -10,7 +10,7 @@ Le décor donne le ton : un lieu à l'abri du bruit, où l'on vient se recueilli
 
 ## Le Quatre d'Épées inversé en amour
 
-Inversé, le Quatre d'Épées en amour décrit souvent un repos qui ne se fait pas. Dans un couple, c'est la relation qui n'a plus de temps mort : on enchaîne travail, enfants et obligations, et les discussions importantes ont lieu à 23 heures, quand les deux sont épuisés. La fatigue rend chacun plus irritable, et des broutilles tournent à la dispute. La carte peut aussi indiquer le contraire : une pause demandée par l'un des deux qui s'éternise, sans date ni explication, pendant que l'autre ne sait plus s'il attend un retour ou une fin.
+Inversé, le Quatre d'Épées en amour décrit souvent un repos qui ne se fait pas. Dans un couple, c'est la relation qui n'a plus de temps mort : on enchaîne travail, enfants et obligations, et les discussions importantes ont lieu à 23 heures, quand tous deux sont épuisés. La fatigue rend chacun plus irritable, et des broutilles tournent à la dispute. La carte peut aussi indiquer le contraire : une pause demandée par l'un des deux qui s'éternise, sans date ni explication, pendant que l'autre ne sait plus s'il attend un retour ou une fin.
 
 Pour les célibataires, elle peut parler de l'envie de replonger trop vite dans la séduction, avant d'avoir récupéré de la dernière histoire, ou à l'inverse d'un retrait qui dure au point de devenir une habitude confortable. Dans les deux cas, la question est la même : ce repos te sert-il encore ? Pour la signification à l'endroit, lis [le Quatre d'Épées en amour](/fr/guide/cartes/quatre-depees-tarot-amour/).
 
@@ -30,7 +30,7 @@ Le Quatre d'Épées en carte du jour te donne la permission de lever le pied. Ce
 
 ## Le Quatre d'Épées en tant que personne
 
-En tant que personne, le Quatre d'Épées décrit quelqu'un qui a besoin de solitude pour bien fonctionner. Ce profil recharge ses batteries dans le calme : une soirée seul, une retraite, une longue marche sans but. Il réfléchit avant de parler, prend du recul dans les crises et apporte souvent une vision posée là où les autres s'agitent. On le dit parfois distant, alors qu'il protège simplement son espace intérieur. Sa force est cette capacité à se retirer pour mieux revenir. Son ombre : le retrait qui devient fuite. Il peut se couper des autres au moment où il aurait besoin d'aide, repousser sans fin une reprise ou se cacher derrière la fatigue pour éviter une conversation. Et si c'est toi, une question compte : à quoi reconnaîtras-tu que ta pause est terminée ?
+En tant que personne, le Quatre d'Épées décrit quelqu'un qui a besoin de solitude pour bien fonctionner. Ce profil recharge ses batteries dans le calme : une soirée seul, une retraite, une longue marche sans but. Il réfléchit avant de parler, prend du recul dans les crises et apporte souvent une vision posée là où les autres s'agitent. On le dit parfois distant, alors qu'il protège simplement son espace intérieur. Sa force est cette capacité à se retirer pour mieux revenir. Sa part d'ombre : le retrait qui devient fuite. Il peut se couper des autres au moment où il aurait besoin d'aide, repousser sans fin une reprise ou se cacher derrière la fatigue pour éviter une conversation. Et si c'est toi, une question compte : à quoi reconnaîtras-tu que ta pause est terminée ?
 
 ## Quatre d'Épées : santé et bien-être
 

@@ -1,6 +1,6 @@
 ---
 title: Il Cavallo nello zodiaco cinese: carattere, amore e anni
-metaDescription: Il Cavallo nello zodiaco cinese: spirito libero e lati difficili, affinità di coppia, lavoro e denaro, anni dal 1930 al 2026 e il tuo anno del Fuoco.
+metaDescription: Il Cavallo nello zodiaco cinese: spirito libero e lati difficili, affinità di coppia, lavoro e denaro, anni di nascita e il 2026, anno del Cavallo di Fuoco.
 ---
 Il Cavallo è il segno della libertà e del movimento nello zodiaco cinese. Chi nasce in un suo anno ha bisogno di spazio, di orizzonti aperti e di persone che non cerchino di imbrigliarlo: è energico, socievole e sincero fino alla schiettezza.
 
@@ -13,7 +13,7 @@ Ciò che lo rende speciale:
 - **Entusiasmo**: sa accendere un gruppo e dare il via a un progetto.
 - **Indipendenza**: si muove volentieri da solo e prende decisioni in fretta.
 - **Franchezza**: con lui sai sempre come stanno le cose.
-- **Capacità di adattamento**: si ambienta presto in luoghi e situazioni nuove.
+- **Capacità di adattamento**: si ambienta presto in luoghi e situazioni nuovi.
 
 ### Le sfide del Cavallo
 
@@ -53,11 +53,11 @@ Il Cavallo ha come elemento fisso il **Fuoco** ed è un segno **yang**. Ogni ann
 - 2014 – Cavallo di Legno
 - 2026 – Cavallo di Fuoco
 
-Il ciclo successivo porterà al 2038. Ricorda che l'anno cinese parte dal Capodanno cinese, in una data tra il 21 gennaio e il 20 febbraio: se sei nato a gennaio o all'inizio di febbraio, potresti appartenere ancora al Serpente. Per un quadro più completo puoi abbinare il tuo animale al tuo [segno zodiacale occidentale](/it/segni-zodiacali/) nell'[analisi di compatibilità Est-Ovest](/it/analisi-compatibilita/).
+Il prossimo anno del Cavallo sarà il 2038. Ricorda che l'anno cinese parte dal Capodanno cinese, in una data tra il 21 gennaio e il 20 febbraio: se sei nato a gennaio o all'inizio di febbraio, potresti appartenere ancora al Serpente. Per un quadro più completo puoi abbinare il tuo animale al tuo [segno zodiacale occidentale](/it/segni-zodiacali/) nell'[analisi di compatibilità Est-Ovest](/it/analisi-compatibilita/).
 
 ### Il Cavallo nel 2026, il suo stesso anno
 
-Dal 17 febbraio 2026 al 5 febbraio 2027 si vive proprio l'anno del Cavallo di Fuoco, seguito poi dall'anno della Capra di Fuoco. Nella tradizione cinese l'anno del proprio segno, chiamato *benming nian*, non è considerato automaticamente fortunato: viene visto piuttosto come un periodo di passaggio, in cui conviene muoversi con un po' più di attenzione. Inoltre il 2026 unisce l'elemento dell'anno al Fuoco fisso del segno, raddoppiando simbolicamente la sua energia. Puoi leggerlo come un invito a chiederti dove il tuo slancio ti porta avanti e dove invece ti fa correre troppo. Altri spunti li trovi nell'[oroscopo cinese](/it/oroscopo-cinese/).
+Dal 17 febbraio 2026 al 5 febbraio 2027 si vive proprio l'anno del Cavallo di Fuoco, seguito poi dall'anno della Capra di Fuoco. Nella tradizione cinese l'anno del proprio segno, chiamato *benmingnian*, non è considerato automaticamente fortunato: viene visto piuttosto come un periodo di passaggio, in cui conviene muoversi con un po' più di attenzione. Inoltre il 2026 unisce l'elemento dell'anno al Fuoco fisso del segno, raddoppiando simbolicamente la sua energia. Puoi leggerlo come un invito a chiederti dove il tuo slancio ti porta avanti e dove invece ti fa correre troppo. Altri spunti li trovi nell'[oroscopo cinese](/it/oroscopo-cinese/).
 
 ### Il Cavallo nell'anno della Capra di Fuoco 2027
 

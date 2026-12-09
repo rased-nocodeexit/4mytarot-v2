@@ -1,5 +1,5 @@
 ---
-title: Re di Denari Tarocchi: sentimenti, rovesciato e come persona
+title: Re di Denari nei tarocchi: sentimenti, persona, rovesciato
 metaDescription: Il Re di Denari risponde sì, con solidità. Cosa prova chi lo rappresenta, com'è come persona e cosa indica rovesciato in amore, se i soldi diventano controllo.
 ---
 ## Simbolismo del Re di Denari
@@ -34,7 +34,7 @@ Come persona, il Re di Denari è chi ha costruito qualcosa di solido e sa gestir
 
 ## Re di Denari per salute e benessere
 
-Per il benessere, il Re di Denari descrive una costituzione solida e un amore per i piaceri della tavola e del comfort. La sua forza è la stabilità delle abitudini; il rischio è l'eccesso: cene abbondanti, poco movimento, ore di lavoro seduti che si accumulano senza che te ne accorga. La carta invita a investire nel corpo come in un patrimonio: con regolarità e prospettiva lunga, non con interventi sporadici. Anche il riposo è una forma di buona amministrazione. Ricorda che questa carta è uno spunto per riflettere e non un consiglio medico; per qualsiasi dubbio sulla salute, consulta un medico.
+Per il benessere, il Re di Denari descrive una costituzione solida e un amore per i piaceri della tavola e del comfort. La sua forza è la stabilità delle abitudini; il rischio è l'eccesso: cene abbondanti, poco movimento, ore seduto alla scrivania che si accumulano senza che tu te ne accorga. La carta invita a investire nel corpo come in un patrimonio: con regolarità e prospettiva lunga, non con interventi sporadici. Anche il riposo è una forma di buona amministrazione. Ricorda che questa carta è uno spunto per riflettere e non un consiglio medico; per qualsiasi dubbio sulla salute, consulta un medico.
 
 ## Affermazione del Re di Denari
 

@@ -38,7 +38,7 @@ Statements like "you have a lot of unused potential" or "you can be sociable, bu
 
 Seen as a language, astrology offers a rich vocabulary. The four elements describe temperaments: fire for drive, earth for practicality, air for ideas, water for feelings. The three modalities describe how you move: cardinal signs start things, fixed signs hold on, mutable signs adapt. Sun sign, [moon sign](/en/moon-signs/) and ascendant add layers: how you shine, what you need emotionally, how you meet the world.
 
-None of this is proven to be true of you because of your birth date. But as a set of questions it works well. "Am I really as stubborn as a fixed sign is supposed to be? Where am I, and where not?" is a useful question whatever the stars are doing. You can explore the signs one by one in [the twelve zodiac signs](/en/zodiac-signs/) or go deeper with the guide to [understanding the twelve zodiac signs](/en/guide/sternzeichen-verstehen/).
+None of this is proven to be true of you because of your birth date. But as a set of questions it works well. "Am I really as stubborn as a fixed sign is supposed to be? When am I, and when am I not?" is a useful question whatever the stars are doing. You can explore the signs one by one in [the twelve zodiac signs](/en/zodiac-signs/) or go deeper with the guide to [understanding the twelve zodiac signs](/en/guide/sternzeichen-verstehen/).
 
 ## Astrology and Psychology (Jung)
 

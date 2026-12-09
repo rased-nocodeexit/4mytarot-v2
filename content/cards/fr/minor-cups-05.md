@@ -1,5 +1,5 @@
 ---
-title: Cinq de Coupes Tarot : inversé en amour, sentiments, oui/non
+title: Cinq de Coupes Tarot : inversé, sentiments, oui ou non
 metaDescription: Le Cinq de Coupes répond non pour l'instant. Regrets, sentiments et sens inversé en amour : quand le regard quitte enfin les coupes renversées.
 ---
 ## Symbolisme du Cinq de Coupes
@@ -12,7 +12,7 @@ La cape noire est celle du deuil : la personne est tout entière absorbée par c
 
 Inversé, le Cinq de Coupes parle d'un tournant : la peine commence à desserrer son emprise. Dans un couple qui a traversé une crise, un mensonge découvert, une longue période de distance ou un projet commun abandonné, la carte peut marquer le moment où l'on cesse de rejouer le reproche pour regarder ce qui tient encore. La confiance ne revient pas d'un coup, mais une conversation apaisée devient possible. Attention toutefois à ne pas tourner la page trop vite pour faire plaisir à l'autre : une blessure qu'on refuse de nommer finit souvent par revenir.
 
-Pour une personne seule après une rupture, la carte renversée décrit souvent le moment où l'ex cesse d'être la mesure de toute chose. Tu relis moins vos anciens messages, tu recommences à faire des projets pour toi. Une première étape peut consister à ranger un objet qui te ramène sans cesse en arrière. Pour la lecture à l'endroit, consulte [le Cinq de Coupes en amour](/fr/guide/cartes/cinq-de-coupes-tarot-amour/).
+Pour une personne seule après une rupture, la carte inversée décrit souvent le moment où l'ex cesse d'être la mesure de toute chose. Tu relis moins vos anciens messages, tu recommences à faire des projets pour toi. Une première étape peut consister à ranger un objet qui te ramène sans cesse en arrière. Pour la lecture à l'endroit, consulte [le Cinq de Coupes en amour](/fr/guide/cartes/cinq-de-coupes-tarot-amour/).
 
 ## Le Cinq de Coupes en sentiments
 
@@ -30,7 +30,7 @@ Le Cinq de Coupes en carte du jour ne promet pas une journée triste. Il signale
 
 ## Le Cinq de Coupes en tant que personne
 
-Comme portrait, le Cinq de Coupes décrit une personne sensible et profonde, qui ne passe pas à autre chose à la légère. Elle prend ses pertes au sérieux, garde la mémoire de ce qui a compté et sait accompagner les autres dans leurs chagrins parce qu'elle connaît ce chemin. Ses forces : la loyauté, la profondeur émotionnelle, une empathie sans jugement pour ceux qui souffrent. Son côté ombre : la rumination, une tendance à voir d'abord ce qui a raté, la difficulté à accepter de l'aide ou à croire qu'une situation peut s'améliorer. Elle peut aussi s'identifier à sa blessure au point d'en faire son histoire. Si cette carte te décrit, demande-toi qui se tient derrière toi, prêt à t'aider.
+Comme portrait, le Cinq de Coupes décrit une personne sensible et profonde, qui ne passe pas à autre chose à la légère. Elle prend ses pertes au sérieux, garde la mémoire de ce qui a compté et sait accompagner les autres dans leurs chagrins parce qu'elle connaît ce chemin. Ses forces : la loyauté, la profondeur émotionnelle, une empathie sans jugement pour ceux qui souffrent. Sa part d'ombre : la rumination, une tendance à voir d'abord ce qui a raté, la difficulté à accepter de l'aide ou à croire qu'une situation peut s'améliorer. Elle peut aussi s'identifier à sa blessure au point d'en faire son histoire. Si cette carte te décrit, demande-toi qui se tient derrière toi, prêt à t'aider.
 
 ## Cinq de Coupes : santé et bien-être
 

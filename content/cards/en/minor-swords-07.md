@@ -34,7 +34,7 @@ As a person, the Seven of Swords describes a quick, independent mind. This is so
 
 ## Seven of Swords for health and wellbeing
 
-For wellbeing, the Seven of Swords often asks where you are telling yourself a convenient story. Maybe you say you sleep enough while scrolling past midnight, or you skip the rest days your plan includes and call it discipline. The card is not about blame; it simply invites an honest inventory of your habits. Keeping a short, truthful note for a week, of sleep, breaks and energy, can show more than good intentions do. Take the card as a mirror for reflection; if something about your body or mood worries you, a doctor is the right person to ask.
+For wellbeing, the Seven of Swords often asks where you are telling yourself a convenient story. Maybe you say you sleep enough while scrolling past midnight, or you skip the rest days your plan includes and call it discipline. The card is not about blame; it simply invites an honest inventory of your habits. Keeping a short, truthful log of your sleep, breaks and energy for a week can show more than good intentions do. Take the card as a mirror for reflection; if something about your body or mood worries you, a doctor is the right person to ask.
 
 ## Seven of Swords affirmation
 
@@ -54,4 +54,4 @@ Yes, in the right context. When you face a stronger opponent, a rigid system or 
 
 ### What does the Seven of Swords mean with The Moon?
 
-Both cards deal with what cannot be seen clearly, so together they ask for extra caution. [The Moon](/en/lexicon/the-moon-tarot-lexikon/) adds uncertainty, projection and fear, while the Seven of Swords adds secrecy or strategy. The pair often appears when rumours, assumptions and missing facts get mixed up. It invites you to separate what you know from what you imagine, and to wait for clearer information before acting on suspicion.
+Both cards deal with what cannot be seen clearly, so together they ask for extra caution. [The Moon](/en/lexicon/the-moon-tarot-lexikon/) adds uncertainty, projection and fear, while the Seven of Swords adds secrecy or strategy. The pair often appears when rumors, assumptions and missing facts get mixed up. It invites you to separate what you know from what you imagine, and to wait for clearer information before acting on suspicion.

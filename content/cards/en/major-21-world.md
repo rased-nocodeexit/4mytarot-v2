@@ -26,7 +26,7 @@ Reversed, The World can suggest feelings that are real but not fully integrated.
 
 ## The World as your card of the day
 
-The World as your card of the day favours finishing things. Look at what is almost done: the report that needs one final read, the cupboard you half cleared out, the email you have drafted twice. Today rewards closing loops rather than opening new ones. A practical step: choose one unfinished task, complete it fully, and then mark the moment in a small way, with a walk, a proper lunch break or by telling someone. Draw again tomorrow with the [free daily card](/en/daily-card/).
+The World as your card of the day favors finishing things. Look at what is almost done: the report that needs one final read, the cupboard you half cleared out, the email you have drafted twice. Today rewards closing loops rather than opening new ones. A practical step: choose one unfinished task, complete it fully, and then mark the moment in a small way, with a walk, a proper lunch break or by telling someone. Draw again tomorrow with the [free daily card](/en/daily-card/).
 
 ## The World as a person
 
@@ -34,7 +34,7 @@ As a person, The World describes someone who seems at ease in their own skin and
 
 ## The World for health and wellbeing
 
-For wellbeing, The World points to balance across the whole of your life rather than to one area. It often appears when sleep, movement, food, work and relationships are starting to fit together, or when one of them needs attention so that the rest can hold. The card favours rounding things off: keeping up an exercise routine you began, finally booking the check-up you postponed, or settling on habits you can sustain instead of chasing new ones. The card supports reflection, but it is no substitute for medical advice, so take health questions to a doctor.
+For wellbeing, The World points to balance across the whole of your life rather than to one area. It often appears when sleep, movement, food, work and relationships are starting to fit together, or when one of them needs attention so that the rest can hold. The card favors rounding things off: keeping up an exercise routine you began, finally booking the check-up you postponed, or settling on habits you can sustain instead of chasing new ones. The card supports reflection, but it is no substitute for medical advice, so take health questions to a doctor.
 
 ## The World as your year card
 
@@ -42,7 +42,7 @@ When The World is your year card, the year tends to bring things to completion. 
 
 ## The World affirmation
 
-"I honour how far I have come before I take the next step."
+"I honor how far I have come before I take the next step."
 
 "I am whole as I am, and I am still growing."
 
@@ -50,7 +50,7 @@ When The World is your year card, the year tends to bring things to completion. 
 
 ### Is The World the best card in tarot?
 
-Many people see it that way, because it closes the Major Arcana with a picture of fulfilment. Still, tarot has no single "best" card; each describes a stage, and The World only makes sense after everything that came before it. Its gift is completion, which also means something ends.
+Many people see it that way, because it closes the Major Arcana with a picture of fulfillment. Still, tarot has no single "best" card; each describes a stage, and The World only makes sense after everything that came before it. Its gift is completion, which also means something ends.
 
 ### What does The World mean together with Judgement?
 

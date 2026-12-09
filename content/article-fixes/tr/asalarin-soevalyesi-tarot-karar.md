@@ -46,7 +46,7 @@ Ayrıca heyecanının kaynağını kontrol et. Seni çeken şey gerçekten bu se
 
 Asaların Şövalyesi'nin zayıf noktası başlamak değil, sürdürmektir. Şövalyeler hareket halindeki figürlerdir; bir yerden bir yere giderler ama henüz bir krallık kurmamışlardır. Bu yüzden kararını verdikten sonraki ilk haftalar en kritik dönemdir.
 
-Heyecanın ilk dalgası geçtiğinde motivasyonun düşebilir. Bunu bir hata işareti olarak değil, doğal bir geçiş olarak gör. Küçük hedefler koy, ilerlemeni görünür kıl ve seni bu karara iten tutkuyu düzenli olarak hatırla. Neden başladığını bir kağıda yazıp görebileceğin bir yere asmak, ateşin sönmesini önleyen basit ama etkili bir yoldur.
+Heyecanın ilk dalgası geçtiğinde motivasyonun düşebilir. Bunu bir hata işareti olarak değil, doğal bir geçiş olarak gör. Küçük hedefler koy, ilerlemeni görünür kıl ve seni bu karara iten tutkuyu düzenli olarak hatırla. Neden başladığını bir kâğıda yazıp görebileceğin bir yere asmak, ateşin sönmesini önleyen basit ama etkili bir yoldur.
 
 Bir de çevreni düşün. Bu kararı destekleyecek, enerjini paylaşacak bir ya da iki kişi bulmak, şövalyenin yalnız yolculuğunu daha sürdürülebilir kılar.
 

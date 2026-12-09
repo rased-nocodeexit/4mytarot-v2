@@ -1,13 +1,13 @@
 ---
-title: Dieci di Spade Tarot e spiritualità: rinascita dal fondo
-metaDescription: Dieci di Spade nei tarocchi e nella spiritualità: la fine come soglia, la morte dell'ego, una pratica di rilascio e il significato al rovescio.
+title: Dieci di Spade nei tarocchi: spiritualità e rinascita
+metaDescription: Dieci di Spade nei tarocchi e nella spiritualità: la fine come soglia, la morte dell'ego, una pratica di rilascio e il significato rovesciato.
 reflectionQuestions: ["Quale vecchia convinzione su me stesso sta finendo, anche se una parte di me vuole trattenerla?", "Cosa ho imparato dal momento più basso che ho attraversato, che non avrei potuto imparare altrimenti?", "In quale ferita continuo a riaprire la stessa storia invece di lasciarla guarire?", "Chi sarei se smettessi di definirmi attraverso il tradimento o la perdita che ho vissuto?"]
 notMeanings: ["Non annuncia una disgrazia fisica o una morte reale: parla della fine di un vecchio modo di essere.", "Non significa che sei stato punito: la caduta è una tappa del percorso, non una colpa.", "Non chiede di negare il dolore per sembrare spirituale: lo riconosce come parte della trasformazione."]
 lifeSituations: ["Una fede, un gruppo o un maestro in cui credevi si rivela deludente e ti senti senza punti di riferimento.", "Dopo un tradimento profondo ti accorgi che anche l'immagine che avevi di te stesso è crollata.", "Un periodo di crisi ti costringe a lasciare abitudini e certezze che ti definivano da anni.", "Senti di aver toccato il fondo e cerchi un senso a ciò che è successo."]
 ---
-Il Dieci di Spade nei tarocchi, letto in chiave di spiritualità, è la carta della fine che apre la strada alla rinascita. A prima vista spaventa, ma il significato del Dieci di Spade tarot sul piano spirituale è profondamente liberatorio: indica il punto più basso di un ciclo, il momento in cui il vecchio sé cade e non c'è più nulla da difendere.
+Il Dieci di Spade nei tarocchi, letto in chiave di spiritualità, è la carta della fine che apre la strada alla rinascita. A prima vista spaventa, ma il significato del Dieci di Spade sul piano spirituale è profondamente liberatorio: indica il punto più basso di un ciclo, il momento in cui il vecchio sé cade e non c'è più nulla da difendere.
 
-Se questa carta compare nel tuo cammino interiore, non ti sta condannando. Ti sta mostrando che il peggio è passato e che da qui si può solo salire. In questa guida trovi la lezione spirituale, i simboli, una pratica concreta e il significato al rovescio.
+Se questa carta compare nel tuo cammino interiore, non ti sta condannando. Ti sta mostrando che il peggio è passato e che da qui si può solo salire. In questa guida trovi la lezione spirituale, i simboli, una pratica concreta e il significato rovesciato.
 
 ## La lezione spirituale del Dieci di Spade
 
@@ -44,9 +44,9 @@ Questa pratica di scrittura e meditazione ti aiuta a lavorare con l'energia dell
 
 Puoi bruciare o strappare il foglio con le dieci convinzioni, in sicurezza, come gesto simbolico di chiusura. La frase finale, invece, conservala.
 
-## Il Dieci di Spade al rovescio sul cammino spirituale
+## Il Dieci di Spade rovesciato sul cammino spirituale
 
-Il Dieci di Spade al rovescio indica che la ripresa è iniziata. Il momento peggiore è già alle spalle e, una alla volta, le spade vengono estratte. Spiritualmente è la fase della convalescenza: lenta, a volte faticosa, ma reale.
+Il Dieci di Spade rovesciato indica che la ripresa è iniziata. Il momento peggiore è già alle spalle e, una alla volta, le spade vengono estratte. Spiritualmente è la fase della convalescenza: lenta, a volte faticosa, ma reale.
 
 Questa posizione porta però anche un avvertimento. La resistenza a lasciar andare prolunga il dolore. Puoi continuare a rivivere il tradimento, a raccontarti la stessa storia, a riaprire la ferita ogni volta che sembra chiudersi. Così la rinascita resta sospesa.
 

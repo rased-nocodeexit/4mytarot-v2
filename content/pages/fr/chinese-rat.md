@@ -1,6 +1,6 @@
 ---
 title: Signe chinois du Rat : caractère, amour et années
-metaDescription: Le Rat dans l'astrologie chinoise : caractère, zones d'ombre, compatibilités amoureuses, travail et argent, années de naissance avec leur élément et l'année 2026 du Cheval de Feu.
+metaDescription: Le Rat en astrologie chinoise : vivacité, débrouillardise, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Rat ouvre le cycle des douze signes du zodiaque chinois, et la légende explique pourquoi : lors de la grande course organisée par l'Empereur de Jade, il se serait fait porter par le Buffle avant de sauter le premier sur la ligne d'arrivée. Vif, débrouillard et attentif aux occasions, le Rat incarne l'intelligence pratique, celle qui trouve une issue là où d'autres ne voient qu'un mur.
 
@@ -32,7 +32,7 @@ Côté finances, il est souvent un épargnant avisé, avec un vrai sens des bonn
 
 ### Années du Rat et éléments
 
-Voici les années du Rat entre 1924 et 2032, avec l'élément propre à chaque année :
+Voici les années du Rat entre 1924 et 2032, avec leur élément :
 
 - 1924 – Rat de Bois
 - 1936 – Rat de Feu
@@ -51,12 +51,12 @@ Attention : l'année chinoise ne commence pas le 1er janvier, mais au Nouvel An 
 
 L'année du Cheval de Feu a commencé le 17 février 2026 et durera jusqu'au 5 février 2027, veille de l'entrée dans l'année de la Chèvre de Feu. Pour le Rat, c'est traditionnellement une année d'opposition, puisque le Cheval est son signe contraire. Plutôt qu'une menace, tu peux y voir une invitation à examiner ce que tu contrôles trop et ce que tu pourrais laisser bouger. Le rythme rapide et spontané du Cheval peut te bousculer ; c'est peut-être l'occasion de tester ta souplesse plutôt que de renforcer tes défenses. L'[horoscope chinois](/fr/horoscope-chinois/) t'aide à suivre ces thèmes au fil du temps, et l'[analyse de compatibilité Est-Ouest](/fr/analyse-compatibilite/) relie ton signe chinois à ton signe solaire occidental.
 
-### Le Rat dans l'année de la Chèvre de Feu 2027
+### Le Rat en 2027, année de la Chèvre de Feu
 
-L'année de la Chèvre de Feu, de tige et branche *Ding Wei*, s'ouvre le 6 février 2027 et se termine le 25 janvier 2028. Après l'opposition directe avec le Cheval, le Rat change de partenaire de tension : la tradition range le Rat et la Chèvre parmi les six paires dites de « nuisance » (*hai*) du zodiaque chinois. On la décrit moins comme un choc frontal que comme une série de petits frottements, de malentendus qui s'installent sans bruit. C'est ce qui la rend intéressante pour toi, qui repères si bien les détails : cette fois, le détail à observer, c'est ta propre réaction.
+L'année de la Chèvre de Feu (tronc céleste et branche terrestre *Ding Wei*) s'ouvre le 6 février 2027 et se termine le 25 janvier 2028. Après l'opposition directe avec le Cheval, le Rat change de partenaire de tension : la tradition range le Rat et la Chèvre parmi les six paires dites de « nuisance » (*hai*) du zodiaque chinois. Cette relation se vit moins comme un choc frontal que comme une série de petits frottements, de malentendus qui s'installent sans bruit. C'est ce qui la rend intéressante pour toi, qui repères si bien les détails : cette fois, le détail à observer, c'est ta propre réaction.
 
 En amour et en amitié, le climat doux et sentimental de la Chèvre peut te sembler flou. Là où tu voudrais des réponses claires, l'année parle d'humeurs, de besoins non formulés, de gestes symboliques. Plutôt que de lire chaque silence comme un signal d'alerte, tu peux poser la question directement, sans en faire toute une affaire : « Qu'est-ce qui te ferait plaisir cette semaine ? »
 
 Au travail, la Chèvre valorise la coopération et la qualité plus que la vitesse. Ton talent pour trouver le raccourci reste précieux, à condition de laisser aux autres le temps de suivre. Un projet partagé, où tu n'es pas seul à tenir tous les fils, peut t'apprendre davantage qu'une victoire en solo.
 
-Pour prendre soin de toi, le Feu yin de l'année invite à une forme de repos que le Rat s'accorde rarement : un temps sans objectif, sans liste, sans calcul. Un essai concret : choisis un soir par semaine où tu ne planifies rien et note, le lendemain, ce qui t'a vraiment reposé. Au bout de quelques mois, ce carnet te dira plus sur ton année qu'un pronostic.
+Pour prendre soin de toi, le Feu yin de l'année invite à une forme de repos que le Rat s'accorde rarement : un temps sans objectif, sans liste, sans calcul. Un essai concret : choisis un soir par semaine où tu ne planifies rien et note, le lendemain, ce qui t'a vraiment reposé. Au bout de quelques mois, ce carnet t'en dira plus sur ton année que n'importe quel pronostic.

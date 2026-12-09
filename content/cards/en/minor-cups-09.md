@@ -10,7 +10,7 @@ Two details carry most of the meaning. First, he is not drinking from the cups. 
 
 ## Nine of Cups reversed in love
 
-Reversed, the Nine of Cups in love often raises an awkward question: you got what you wished for, so why does it feel flat? A couple may look perfect from outside, with the shared holidays, the nice flat and the photos everyone likes, while the conversations at home have grown thin. Sometimes the relationship has turned into a display piece, more about how it looks than how it feels. Too much of a good thing belongs here too: date nights that always revolve around food and wine, comfort that slowly replaces curiosity about each other.
+Reversed, the Nine of Cups in love often raises an awkward question: you got what you wished for, so why does it feel flat? A couple may look perfect from the outside, with the shared holidays, the nice flat and the photos everyone likes, while the conversations at home have grown thin. Sometimes the relationship has turned into a display piece, more about how it looks than how it feels. Too much of a good thing belongs here too: date nights that always revolve around food and wine, comfort that slowly replaces curiosity about each other.
 
 For singles, the reversed card can show a wish list so long that no real person can meet it, or a dream date that came true and left you strangely empty. Neither is a failure. Both are an invitation to ask which wish was really yours. The upright love meaning is covered in [the Nine of Cups and emotional satisfaction in love](/en/guide/cards/nine-of-cups-tarot-love/).
 
@@ -50,7 +50,7 @@ The nickname comes from older tarot tradition, where the Nine of Cups was linked
 
 ### What is the difference between the Nine of Cups and the Ten of Cups?
 
-Both are happy cards, but the circle is different. The Nine shows one person satisfied with their own life, cups lined up behind them like private trophies. The [Ten of Cups](/en/lexicon/ten-of-cups-tarot-lexikon/) shows a family or close group sharing joy under a rainbow. In a reading, the Nine often asks you to value your personal fulfilment, while the Ten asks how that fulfilment lives with the people around you.
+Both are happy cards, but the circle is different. The Nine shows one person satisfied with their own life, cups lined up behind them like private trophies. The [Ten of Cups](/en/lexicon/ten-of-cups-tarot-lexikon/) shows a family or close group sharing joy under a rainbow. In a reading, the Nine often asks you to value your personal fulfillment, while the Ten asks how that fulfillment lives with the people around you.
 
 ### Is the Nine of Cups a good outcome card in a decision?
 

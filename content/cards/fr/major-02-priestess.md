@@ -1,12 +1,12 @@
 ---
 title: La Papesse Tarot : oui ou non, sentiments et carte du jour
-metaDescription: La Papesse répond peut-être aux questions oui ou non. Découvre ses sentiments silencieux, sa lecture inversée en amour et son message comme carte du jour.
+metaDescription: La Papesse répond peut-être au tarot oui ou non. Ce qu'elle dit des sentiments discrets, de sa lecture inversée en amour et de son message comme carte du jour.
 ---
 ## Symbolisme de La Papesse
 
 La carte II du Rider-Waite-Smith classique, le jeu de 1909 illustré par Pamela Colman Smith, s'appelle The High Priestess, la Grande Prêtresse ; le Tarot de Marseille la nomme La Papesse. Elle est assise entre deux colonnes, l'une noire marquée d'un B, l'autre blanche marquée d'un J, que l'on associe à Boaz et Jakin, les colonnes du temple de Salomon. Derrière elle, un voile orné de grenades cache presque entièrement ce qui se trouve au fond. Sur ses genoux repose un rouleau portant l'inscription TORA, à moitié dissimulé sous son manteau. À ses pieds se trouve un croissant de lune.
 
-Les deux colonnes figurent les contraires, clarté et obscurité, que la carte ne cherche pas à départager : elle se tient au milieu. Le voile indique qu'une partie de la connaissance ne se livre pas d'emblée, elle se découvre avec le temps. Le rouleau à moitié caché dit la même chose du savoir : il est là, mais pas exposé. La lune, enfin, relie la carte aux cycles, aux rêves et à la perception intérieure.
+Les deux colonnes figurent les contraires, clarté et obscurité, que la carte ne cherche pas à départager : elle se tient au milieu. Le voile indique qu'une partie de la connaissance ne se livre pas d'emblée : elle se découvre avec le temps. Le rouleau à moitié caché dit la même chose du savoir : il est là, mais pas exposé. La lune, enfin, relie la carte aux cycles, aux rêves et à la perception intérieure.
 
 ## La Papesse inversée en amour
 
@@ -30,7 +30,7 @@ Comme carte du jour, La Papesse t'invite à parler moins et à remarquer davanta
 
 ## La Papesse en tant que personne
 
-En tant que personne, La Papesse représente quelqu'un de réservé et d'observateur, souvent plus perspicace qu'il n'y paraît. C'est la personne à qui l'on confie ses secrets parce qu'elle sait les garder, celle qui lit beaucoup, écoute plus qu'elle ne parle et remarque les non-dits d'une réunion. Ses forces : la discrétion, la profondeur, une intuition fiable sur les gens et les situations. Son côté ombre : une distance qui peut paraître froide, une tendance à garder ses idées pour elle au lieu de les partager, ou à tout comprendre sans jamais agir. Quand la carte te décrit, elle te demande quelle part de ton savoir tu pourrais enfin mettre en mots.
+En tant que personne, La Papesse représente quelqu'un de réservé et d'observateur, souvent plus perspicace qu'il n'y paraît. C'est la personne à qui l'on confie ses secrets parce qu'elle sait les garder, celle qui lit beaucoup, écoute plus qu'elle ne parle et remarque les non-dits d'une réunion. Ses forces : la discrétion, la profondeur, une intuition fiable sur les gens et les situations. Sa part d'ombre : une distance qui peut paraître froide, une tendance à garder ses idées pour elle au lieu de les partager, ou à tout comprendre sans jamais agir. Quand la carte te décrit, elle te demande quelle part de ton savoir tu pourrais enfin mettre en mots.
 
 ## La Papesse : santé et bien-être
 

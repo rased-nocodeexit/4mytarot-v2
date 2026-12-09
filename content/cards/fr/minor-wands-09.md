@@ -30,7 +30,7 @@ En carte du jour, le Neuf de Bâtons te demande d'observer où tu te tiens sur l
 
 ## Neuf de Bâtons en tant que personne
 
-En tant que personne, le Neuf de Bâtons décrit quelqu'un qui a traversé des tempêtes et qui est resté debout. C'est la collègue qu'on appelle quand tout s'effondre, l'ami qui a reconstruit sa vie après un coup dur et qui n'en parle presque jamais. Ses qualités : la ténacité, le sens du devoir, une loyauté solide et une capacité rare à tenir quand les autres lâchent. Son côté ombre tient à cette même armure. Il lui arrive de prendre un conseil pour une critique, de refuser l'aide qu'on lui tend ou de vivre en état d'alerte permanent. Si la carte te décrit, demande-toi contre qui tu te protèges encore, et si cette personne est toujours là.
+En tant que personne, le Neuf de Bâtons décrit quelqu'un qui a traversé des tempêtes et qui est resté debout. C'est la collègue qu'on appelle quand tout s'effondre, l'ami qui a reconstruit sa vie après un coup dur et qui n'en parle presque jamais. Ses qualités : la ténacité, le sens du devoir, une loyauté solide et une capacité rare à tenir quand les autres lâchent. Sa part d'ombre tient à cette même armure. Il lui arrive de prendre un conseil pour une critique, de refuser l'aide qu'on lui tend ou de vivre en état d'alerte permanent. Si la carte te décrit, demande-toi contre qui tu te protèges encore, et si cette personne est toujours là.
 
 ## Neuf de Bâtons : santé et bien-être
 

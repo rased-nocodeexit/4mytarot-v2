@@ -12,7 +12,7 @@ Cada detalle cuenta algo. La mano que aparece desde la nube sugiere un regalo qu
 
 Invertido, el As de Copas en el amor describe sobre todo un corazón que todavía no se atreve a abrirse del todo. Para quien está sin pareja, puede reflejarse en citas a las que vas por compromiso, en conversaciones que cortas en cuanto alguien se pone tierno o en la sensación de que, después de una decepción, es más seguro no sentir demasiado. La carta no dice que el amor no llegue; pregunta qué parte de ti sigue con la puerta entornada.
 
-En pareja, la imagen de la copa volcada sugiere afecto que existe pero no circula. Quizás os queréis, pero hace semanas que nadie dice «te he echado de menos», o uno de los dos da sin parar mientras el otro apenas recibe. Un paso sencillo suele bastar para que el agua vuelva a correr: nombrar en voz alta una cosa que valoras de la otra persona. La lectura al derecho, con sus nuevos comienzos, está en [el As de Copas en el amor](/es/guia/cartas/as-de-copas-tarot-amor/).
+En pareja, la imagen de la copa volcada sugiere afecto que existe pero no circula. Quizás hay cariño, pero hace semanas que nadie dice «te he echado de menos», o uno de los dos da sin parar mientras el otro apenas recibe. Un paso sencillo suele bastar para que el agua vuelva a correr: nombrar en voz alta una cosa que valoras de la otra persona. La lectura al derecho, con sus nuevos comienzos, está en [el As de Copas en el amor](/es/guia/cartas/as-de-copas-tarot-amor/).
 
 ## As de Copas como sentimientos
 

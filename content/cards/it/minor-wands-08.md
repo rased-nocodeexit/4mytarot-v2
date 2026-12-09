@@ -1,5 +1,5 @@
 ---
-title: Otto di Bastoni tarocchi: carta del giorno, sì o no e amore
+title: Otto di Bastoni nei tarocchi: carta del giorno, sì o no
 metaDescription: L'Otto di Bastoni risponde sì, e in fretta. Cosa dice come sentimenti, come carta del giorno e rovesciato in amore, quando i ritmi dei due non coincidono.
 ---
 ## Simbolismo dell'Otto di Bastoni
@@ -10,7 +10,7 @@ Waite la descriveva come il movimento attraverso l'immobile, e l'immagine lo ren
 
 ## Otto di Bastoni rovesciato in amore
 
-Rovesciato, l'Otto di Bastoni in amore parla soprattutto di ritmi che non coincidono. Può essere la storia nata in fretta, con messaggi a ogni ora e progetti fatti dopo due settimane, che poi rallenta all'improvviso lasciando uno dei due spiazzato. Oppure una coppia in cui la comunicazione si inceppa: risposte che tardano, messaggi fraintesi, una domanda importante lasciata in sospeso. La carta capovolta non indica per forza un raffreddamento; spesso invita a chiarire le intenzioni invece di interpretare i silenzi.
+Rovesciato, l'Otto di Bastoni in amore parla soprattutto di ritmi che non coincidono. Può essere la storia nata in fretta, con messaggi a ogni ora e progetti fatti dopo due settimane, che poi rallenta all'improvviso lasciando uno dei due spiazzato. Oppure una coppia in cui la comunicazione si inceppa: risposte che tardano, messaggi fraintesi, una domanda importante lasciata in sospeso. La carta rovesciata non indica per forza un raffreddamento; spesso invita a chiarire le intenzioni invece di interpretare i silenzi.
 
 Per i single, può descrivere un incontro promettente che non decolla o, al contrario, la tentazione di correre troppo con qualcuno appena conosciuto. In entrambi i casi aiuta ritrovare il proprio passo. In una relazione a distanza, la carta può riflettere anche la fatica di tenere vivo il contatto tra un viaggio e l'altro. Come si muove la carta dritta nelle relazioni lo trovi nella guida all'[Otto di Bastoni in amore](/it/guida/carte/otto-di-bastoni-tarot-amore/).
 

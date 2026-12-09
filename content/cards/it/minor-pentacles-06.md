@@ -1,6 +1,6 @@
 ---
-title: Sei di Denari tarocchi: amore rovesciato, persona e sì o no
-metaDescription: Il Sei di Denari risponde sì. Scopri cosa significa come sentimenti e come persona, e perché rovesciato in amore chiede chi dà di più e chi tiene il conto.
+title: Sei di Denari nei tarocchi: rovesciato in amore e sì o no
+metaDescription: Il Sei di Denari risponde sì. Scopri cosa significa come sentimenti e come persona, e perché rovesciato in amore fa chiedersi chi dà di più e chi tiene il conto.
 ---
 ## Simbolismo del Sei di Denari
 
@@ -12,7 +12,7 @@ La bilancia è il simbolo chiave: il dono qui non è casuale né impulsivo, ma m
 
 Rovesciato, il Sei di Denari in amore segnala uno squilibrio nello scambio. In una coppia può significare che uno dei due offre molto di più, in tempo, attenzioni, soldi o pazienza, e comincia a sentirsi dato per scontato. Oppure che i regali e i favori diventano un modo per avere l'ultima parola: "con tutto quello che faccio per te". Anche la dipendenza economica, quando uno guadagna e l'altro deve chiedere, può pesare sul rapporto senza che nessuno ne parli.
 
-Per i single, la carta capovolta può indicare la tendenza a innamorarsi di chi ha bisogno di essere salvato, oppure ad accontentarsi di briciole di attenzione aspettando che diventino di più. Vale la pena chiedersi se in ciò che dai c'è anche una richiesta nascosta. Una buona lettura dell'altra metà della carta è la guida al [Sei di Denari in amore](/it/guida/carte/sei-di-denari-tarot-amore/).
+Per i single, la carta rovesciata può indicare la tendenza a innamorarsi di chi ha bisogno di essere salvato, oppure ad accontentarsi di briciole di attenzione aspettando che diventino di più. Vale la pena chiedersi se in ciò che dai c'è anche una richiesta nascosta. Una buona lettura dell'altra metà della carta è la guida al [Sei di Denari in amore](/it/guida/carte/sei-di-denari-tarot-amore/).
 
 ## Sei di Denari come sentimenti
 

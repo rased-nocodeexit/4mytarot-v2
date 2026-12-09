@@ -1,5 +1,5 @@
 ---
-title: Cavaliere di Coppe Tarocchi: sentimenti e rovesciato in amore
+title: Cavaliere di Coppe nei tarocchi: rovesciato in amore
 metaDescription: Il Cavaliere di Coppe risponde sì, a patto di guardare oltre il fascino. Cosa prova chi lo rappresenta, chi è come persona e cosa dice rovesciato in amore.
 ---
 ## Simbolismo del Cavaliere di Coppe
@@ -12,7 +12,7 @@ A differenza di altri cavalieri dei tarocchi, lanciati al galoppo, questo proced
 
 Rovesciato, il Cavaliere di Coppe in amore mette in guardia dal fascino che non mantiene le promesse. In coppia può descrivere un partner molto romantico nei gesti, tra fiori, messaggi poetici e grandi dichiarazioni, ma sfuggente quando si tratta di scelte concrete, come presentarti alla famiglia o pianificare le vacanze. Può anche riguardare te: idealizzare la relazione al punto che ogni giornata normale sembra una delusione. La carta invita a misurare l'amore anche sui fatti, non solo sulle parole.
 
-Per chi è single, la carta rovesciata segnala spesso corteggiamenti intensi che svaniscono presto, oppure la tendenza a innamorarsi dell'idea di una persona dopo un solo appuntamento. Può indicare anche la paura di farsi avanti, mascherata da attesa del momento perfetto. Un buon esercizio è chiedersi: cosa so davvero di questa persona, al di là di come mi fa sentire? La lettura dritta è approfondita nella guida [il Cavaliere di Coppe in amore tra romanticismo e incanto](/it/guida/carte/cavaliere-di-coppe-tarot-amore/).
+Per chi è single, la carta rovesciata segnala spesso corteggiamenti intensi che svaniscono presto, oppure la tendenza a innamorarsi dell'idea di una persona dopo un solo appuntamento. Può indicare anche la paura di farsi avanti, mascherata da attesa del momento perfetto. Un buon esercizio è chiedersi: cosa so davvero di questa persona, al di là di come mi fa sentire? La lettura dritta è approfondita nella guida al [Cavaliere di Coppe in amore tra romanticismo e incanto](/it/guida/carte/cavaliere-di-coppe-tarot-amore/).
 
 ## Cavaliere di Coppe come sentimenti
 
@@ -22,7 +22,7 @@ Rovesciato, il Cavaliere di Coppe può parlare di sentimenti intensi ma instabil
 
 ## Cavaliere di Coppe: sì o no?
 
-**Sì** – il Cavaliere di Coppe dice sì, soprattutto quando la domanda riguarda inviti, proposte o passi guidati dal cuore. La carta mostra qualcuno che porta un'offerta con buone intenzioni, quindi risponde bene a domande come "Devo accettare questo invito?", "È il momento di dichiararmi?" o "Questa collaborazione creativa vale la pena?". Il sì è più solido se resti con i piedi per terra. Rovesciato, la risposta resta positiva, ma ti chiede di verificare che le promesse abbiano basi concrete. Puoi fare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
+**Sì** – il Cavaliere di Coppe dice sì, soprattutto quando la domanda riguarda inviti, proposte o passi guidati dal cuore. La carta mostra qualcuno che porta un'offerta con buone intenzioni, quindi risponde bene a domande come "Devo accettare questo invito?", "È il momento di dichiararmi?" o "Questa collaborazione creativa ne vale la pena?". Il sì è più solido se resti con i piedi per terra. Rovesciato, la risposta resta positiva, ma ti chiede di verificare che le promesse abbiano basi concrete. Puoi fare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 
 ## Cavaliere di Coppe come carta del giorno
 

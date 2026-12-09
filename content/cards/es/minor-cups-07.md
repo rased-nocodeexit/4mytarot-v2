@@ -10,7 +10,7 @@ Que la figura esté de espaldas nos coloca en su lugar: miramos lo mismo que ell
 
 ## Siete de Copas invertido en el amor
 
-Invertido, el Siete de Copas en el amor suele marcar el momento en que la niebla empieza a levantarse. En una pareja puede ser la conversación en la que por fin se nombra lo que cada uno esperaba: uno imaginaba vivir juntos este año y el otro ni siquiera lo había pensado. Duele un poco, pero a partir de ahí se negocia con datos y no con suposiciones. Otras veces la carta invertida señala una relación que se sostiene sobre promesas a futuro ("cuando cambie de trabajo", "cuando pase el verano") que nunca llegan a tener fecha.
+Invertido, el Siete de Copas en el amor suele marcar el momento en que la niebla empieza a levantarse. En una pareja puede ser la conversación en la que por fin se nombra lo que cada uno esperaba: uno imaginaba vivir juntos este año y el otro ni siquiera lo había pensado. Duele un poco, pero a partir de ahí se negocia con datos y no con suposiciones. Otras veces la carta invertida señala una relación que se sostiene sobre promesas a futuro («cuando cambie de trabajo», «cuando pase el verano») que nunca llegan a tener fecha.
 
 Si no tienes pareja, puede reflejar el cansancio de las aplicaciones de citas, donde siempre parece haber un perfil mejor a un deslizamiento de distancia. La carta te invita a cerrar opciones en lugar de abrir más: quedar en persona con alguien antes de seguir buscando. Para la lectura al derecho, consulta [el Siete de Copas en el amor, entre ilusión y realidad](/es/guia/cartas/siete-de-copas-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta apunta a alguien que empieza a ver con más claridad: puede 
 
 ## Siete de Copas: ¿sí o no?
 
-**Quizás** – el Siete de Copas no da ni un sí ni un no, porque la pregunta aún no está bien definida. Con siete copas delante, "¿me irá bien?" no tiene una sola respuesta: depende de qué copa elijas. La carta te pide reformular: en lugar de "¿encontraré trabajo?", prueba con "¿me conviene aceptar esta oferta concreta?". Invertido, el quizás se inclina hacia la claridad, porque ya distingues qué opción es real, aunque la decisión siga siendo tuya. Responde bien a preguntas sobre alternativas. Puedes plantear tu pregunta, ya más afinada, en el [tarot del sí o no con una carta](/es/tarot-si-o-no/).
+**Quizás**. El Siete de Copas no da ni un sí ni un no, porque la pregunta aún no está bien definida. Con siete copas delante, «¿me irá bien?» no tiene una sola respuesta: depende de qué copa elijas. La carta te pide reformular: en lugar de «¿encontraré trabajo?», prueba con «¿me conviene aceptar esta oferta concreta?». Invertida, el quizás se inclina hacia la claridad, porque ya distingues qué opción es real, aunque la decisión siga siendo tuya. Responde bien a preguntas sobre alternativas. Puedes plantear tu pregunta, ya más afinada, en el [tarot del sí o no con una carta](/es/tarot-si-o-no/).
 
 ## Siete de Copas como carta del día
 
@@ -30,7 +30,7 @@ Como carta del día, el Siete de Copas te avisa de que hoy será fácil dispersa
 
 ## Siete de Copas como persona
 
-Como persona, el Siete de Copas describe a alguien con una imaginación desbordante: ve posibilidades donde otros ven paredes, tiene diez proyectos en marcha y una facilidad envidiable para contagiar entusiasmo por una idea. Tiene curiosidad, creatividad y apertura, y a su lado la vida parece más amplia. Su sombra es la dificultad para comprometerse con una sola cosa. Puede posponer decisiones durante meses "por si aparece algo mejor", prometer más de lo que puede cumplir o refugiarse en planes futuros cuando el presente se vuelve incómodo. Si la carta te describe a ti, la pregunta no es si debes soñar menos, sino qué sueño merece que le dediques tiempo de verdad.
+Como persona, el Siete de Copas describe a alguien con una imaginación desbordante: ve posibilidades donde otros ven paredes, tiene diez proyectos en marcha y una facilidad envidiable para contagiar entusiasmo por una idea. Tiene curiosidad, creatividad y apertura, y a su lado la vida parece más amplia. Su sombra es la dificultad para comprometerse con una sola cosa. Puede posponer decisiones durante meses «por si aparece algo mejor», prometer más de lo que puede cumplir o refugiarse en planes futuros cuando el presente se vuelve incómodo. Si la carta te describe a ti, la pregunta no es si debes soñar menos, sino qué sueño merece que le dediques tiempo de verdad.
 
 ## Siete de Copas en la salud y el bienestar
 
@@ -38,9 +38,9 @@ En el bienestar, el Siete de Copas suele señalar una mente saturada de estímul
 
 ## Afirmación del Siete de Copas
 
-"Elijo una de mis copas y le doy mi tiempo, mi atención y mis manos."
+«Elijo una de mis copas y le doy mi tiempo, mi atención y mis manos.»
 
-"Mis sueños me inspiran, y mis decisiones los vuelven reales."
+«Mis sueños me inspiran, y mis decisiones los vuelven reales.»
 
 ## Preguntas frecuentes sobre el Siete de Copas
 

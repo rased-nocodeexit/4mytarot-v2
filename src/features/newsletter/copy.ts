@@ -9,7 +9,7 @@ import type { Locale } from '@/routes/locales'
  * Version of the consent text (FORM_COPY.consent*), stored with every sign-up as proof of
  * what the person agreed to. Bump it whenever the meaning of the consent text changes.
  */
-export const CONSENT_VERSION = 'daily-horoscope-2026-12-01'
+export const CONSENT_VERSION = 'daily-horoscope-2026-12-09'
 
 export interface FormCopy {
   eyebrow: string
@@ -69,43 +69,43 @@ export const FORM_COPY: Record<Locale, FormCopy> = {
     },
   },
   en: {
-    eyebrow: 'Free by e-mail',
+    eyebrow: 'Free by email',
     title: 'Your daily horoscope in your inbox every morning',
     intro:
-      'The horoscope for your sign, the Moon of the day and your tarot card – once a day, no account needed, and you can unsubscribe with one click at any time.',
-    emailLabel: 'E-mail address',
+      'The horoscope for your zodiac sign, today’s Moon and your tarot card – once a day, no account needed, and you can unsubscribe anytime with one click.',
+    emailLabel: 'Email address',
     emailPlaceholder: 'you@example.com',
     signLabel: 'Your zodiac sign',
     signPlaceholder: 'Choose your sign',
-    consentBefore: 'Yes, send me my free horoscope by e-mail every day. I can unsubscribe with one click at any time. Details in the ',
+    consentBefore: 'Yes, send me my free horoscope by email every day. I can unsubscribe anytime with one click. Details in the ',
     consentLink: 'privacy policy',
     consentAfter: '.',
     submit: 'Subscribe for free',
-    submitting: 'Sending …',
+    submitting: 'Sending…',
     successTitle: 'Almost done – please confirm your address',
-    successText: 'We have sent you an e-mail. Click the link inside to start your daily horoscope. Nothing there? Check your spam folder.',
+    successText: 'We’ve sent you an email. Click the link inside to start your daily horoscope. Can’t find it? Check your spam folder.',
     errorTitle: 'Something went wrong',
     errorText: 'Please check your details and try again.',
     rateLimitedText: 'Too many attempts in a short time. Please try again in an hour.',
     close: 'Close notice',
     notice: {
-      confirmed: { title: 'Your daily horoscope is on', text: 'From tomorrow morning you will find your horoscope in your inbox. Enjoy!' },
+      confirmed: { title: 'Your daily horoscope is activated', text: 'Starting tomorrow morning, you’ll find your horoscope in your inbox. Enjoy!' },
       unsubscribed: {
-        title: 'You have been unsubscribed',
-        text: 'You will no longer receive the daily horoscope by e-mail. You can sign up again here at any time.',
+        title: 'You’ve been unsubscribed',
+        text: 'You will no longer receive the daily horoscope by email. You can sign up again here anytime.',
       },
       invalid: { title: 'This link is no longer valid', text: 'Confirmation links are valid for 7 days. Simply sign up again – it only takes a moment.' },
     },
   },
   es: {
     eyebrow: 'Gratis por correo',
-    title: 'Tu horóscopo diario en tu bandeja de entrada cada mañana',
-    intro: 'El horóscopo de tu signo, la Luna del día y tu carta del tarot: una vez al día, sin cuenta y con baja en un clic cuando quieras.',
+    title: 'Tu horóscopo diario, cada mañana en tu correo',
+    intro: 'El horóscopo de tu signo, la Luna del día y tu carta del tarot: una vez al día, sin crear una cuenta y con la opción de darte de baja con un clic cuando quieras.',
     emailLabel: 'Correo electrónico',
     emailPlaceholder: 'tu@ejemplo.com',
     signLabel: 'Tu signo del zodiaco',
     signPlaceholder: 'Elige tu signo',
-    consentBefore: 'Sí, enviadme cada día mi horóscopo gratuito por correo. Puedo darme de baja en cualquier momento con un clic. Más detalles en la ',
+    consentBefore: 'Sí, quiero recibir cada día mi horóscopo gratuito por correo. Puedo darme de baja en cualquier momento con un clic. Más información en la ',
     consentLink: 'política de privacidad',
     consentAfter: '.',
     submit: 'Suscribirme gratis',
@@ -160,7 +160,7 @@ export const FORM_COPY: Record<Locale, FormCopy> = {
   fr: {
     eyebrow: 'Gratuit par e-mail',
     title: 'Ton horoscope du jour dans ta boîte mail chaque matin',
-    intro: "L'horoscope de ton signe, la Lune du jour et ta carte de tarot : une fois par jour, sans compte, et désinscription en un clic à tout moment.",
+    intro: "L'horoscope de ton signe, la Lune du jour et ta carte de tarot : une fois par jour, sans compte, et désinscription en un clic à tout moment.",
     emailLabel: 'Adresse e-mail',
     emailPlaceholder: 'toi@exemple.fr',
     signLabel: 'Ton signe du zodiaque',
@@ -170,18 +170,18 @@ export const FORM_COPY: Record<Locale, FormCopy> = {
     consentAfter: '.',
     submit: "M'abonner gratuitement",
     submitting: 'Envoi en cours…',
-    successTitle: 'Presque terminé : confirme ton adresse',
-    successText: "Nous t'avons envoyé un e-mail. Clique sur le lien qu'il contient pour activer ton horoscope du jour. Rien reçu ? Regarde dans tes spams.",
+    successTitle: 'Presque terminé : confirme ton adresse',
+    successText: "Nous t'avons envoyé un e-mail. Clique sur le lien qu'il contient pour activer ton horoscope du jour. Rien reçu ? Regarde dans tes spams.",
     errorTitle: "Ça n'a pas fonctionné",
     errorText: 'Vérifie tes informations et réessaie.',
     rateLimitedText: 'Trop de tentatives en peu de temps. Réessaie dans une heure.',
     close: "Fermer l'avis",
     notice: {
-      confirmed: { title: 'Ton horoscope du jour est activé', text: 'Dès demain matin, tu trouveras ton horoscope dans ta boîte mail. Bonne lecture !' },
-      unsubscribed: { title: 'Tu es désinscrit·e', text: "Tu ne recevras plus l'horoscope du jour par e-mail. Tu peux t'abonner à nouveau ici à tout moment." },
+      confirmed: { title: 'Ton horoscope du jour est activé', text: 'Dès demain matin, tu trouveras ton horoscope dans ta boîte mail. Bonne lecture !' },
+      unsubscribed: { title: 'Désinscription confirmée', text: "Tu ne recevras plus l'horoscope du jour par e-mail. Tu peux t'abonner à nouveau ici à tout moment." },
       invalid: {
         title: "Ce lien n'est plus valable",
-        text: "Les liens de confirmation sont valables 7 jours. Inscris-toi simplement à nouveau : ça ne prend qu'un instant.",
+        text: "Les liens de confirmation sont valables 7 jours. Inscris-toi simplement à nouveau : ça ne prend qu'un instant.",
       },
     },
   },
@@ -222,7 +222,7 @@ export const SETTINGS_COPY: Record<Locale, { label: string; description: string 
     description: 'Jeden Morgen das kostenlose Horoskop für dein Sonnenzeichen (aus deinem Astro-Profil bzw. Geburtsdatum).',
   },
   en: {
-    label: 'Daily horoscope by e-mail',
+    label: 'Daily horoscope by email',
     description: 'The free horoscope for your sun sign every morning (taken from your astro profile or date of birth).',
   },
   es: {
@@ -268,10 +268,10 @@ export const CONFIRM_MAIL_COPY: Record<Locale, ConfirmMailCopy> = {
     subject: 'Please confirm your free daily horoscope',
     heading: 'Just one more click',
     intro: (s) => `You signed up for the free daily horoscope for ${s} on 4mytarot.com.`,
-    action: 'Please confirm your e-mail address with the button below. Only then will we send you your horoscope – every morning until you unsubscribe.',
+    action: 'Please confirm your email address using the button below. Once you do, we’ll send you your horoscope every morning until you unsubscribe.',
     validity: 'The link is valid for 7 days.',
     button: 'Confirm subscription',
-    footnote: "Didn't sign up? Simply ignore this e-mail. Without confirmation you will receive nothing from us, and the address is deleted automatically.",
+    footnote: "Didn't sign up? Just ignore this email. Without confirmation, you won't receive anything from us, and your address will be deleted automatically.",
   },
   es: {
     subject: 'Confirma tu horóscopo diario gratuito',
@@ -295,13 +295,13 @@ export const CONFIRM_MAIL_COPY: Record<Locale, ConfirmMailCopy> = {
   fr: {
     subject: 'Confirme ton horoscope du jour gratuit',
     heading: 'Plus qu’un clic',
-    intro: (s) => `Tu t'es abonné·e sur 4mytarot.com à l'horoscope du jour gratuit pour ${s}.`,
+    intro: (s) => `Tu as demandé sur 4mytarot.com à recevoir l'horoscope du jour gratuit pour ${s}.`,
     action:
       "Confirme ton adresse e-mail avec le bouton ci-dessous. Ce n'est qu'ensuite que nous t'enverrons ton horoscope – chaque matin, jusqu'à ta désinscription.",
     validity: 'Le lien est valable 7 jours.',
     button: "Confirmer l'abonnement",
     footnote:
-      "Tu ne t'es pas inscrit·e ? Ignore simplement cet e-mail. Sans confirmation, tu ne recevras rien de notre part et l'adresse sera supprimée automatiquement.",
+      "Ce n'est pas toi qui as fait cette demande ? Ignore simplement cet e-mail. Sans confirmation, tu ne recevras rien de notre part et l'adresse sera supprimée automatiquement.",
   },
   tr: {
     subject: 'Lütfen ücretsiz günlük burç yorumunu onayla',
@@ -327,7 +327,7 @@ export const CONFIRM_PAGE_COPY: Record<Locale, { title: string; text: (sign: str
   },
   en: {
     title: 'Confirm your daily horoscope',
-    text: (s) => `One last click: confirm that you would like to receive the free daily horoscope for ${s} by e-mail every morning.`,
+    text: (s) => `One last click: confirm that you’d like to receive the free daily horoscope for ${s} by email every morning.`,
     button: 'Confirm subscription',
     back: 'Back to the horoscopes',
   },
@@ -345,7 +345,7 @@ export const CONFIRM_PAGE_COPY: Record<Locale, { title: string; text: (sign: str
   },
   fr: {
     title: 'Confirme ton horoscope du jour',
-    text: (s) => `Un dernier clic : confirme que tu souhaites recevoir chaque matin par e-mail l'horoscope du jour gratuit pour ${s}.`,
+    text: (s) => `Un dernier clic : confirme que tu souhaites recevoir chaque matin par e-mail l'horoscope du jour gratuit pour ${s}.`,
     button: "Confirmer l'abonnement",
     back: 'Retour aux horoscopes',
   },
@@ -393,16 +393,16 @@ export const DAILY_MAIL_COPY: Record<Locale, DailyMailCopy> = {
     adviceLabel: 'Tip of the day:',
     cardLabel: 'Your tarot card of the day:',
     button: 'Read the full horoscope',
-    teaser: 'Want more? With Premium you get a personal horoscope every day, written for you from your birth chart – try it for 7 days:',
+    teaser: 'Want more? With Premium, you get a personal horoscope every day, written just for you from your birth chart – try it for 7 days:',
     teaserLink: 'Discover your personal horoscope',
-    footnoteSubscriber: 'You are receiving this e-mail because you subscribed to and confirmed the free daily horoscope on 4mytarot.com.',
-    footnoteMember: 'You are receiving this e-mail because you turned on the daily horoscope in your 4mytarot.com account.',
+    footnoteSubscriber: 'You’re receiving this email because you subscribed to and confirmed the free daily horoscope on 4mytarot.com.',
+    footnoteMember: 'You’re receiving this email because you turned on the daily horoscope in your 4mytarot.com account.',
     unsubscribe: 'Unsubscribe with one click',
   },
   es: {
     subject: (s, d) => `${s}: tu horóscopo para el ${d}`,
-    heading: (s) => `Tu horóscopo diario para ${s}`,
-    focusLabel: 'Enfoque del día:',
+    heading: (s) => `Tu horóscopo diario de ${s}`,
+    focusLabel: 'Tema del día:',
     adviceLabel: 'Consejo del día:',
     cardLabel: 'Tu carta del tarot del día:',
     button: 'Leer el horóscopo completo',
@@ -413,7 +413,7 @@ export const DAILY_MAIL_COPY: Record<Locale, DailyMailCopy> = {
     unsubscribe: 'Darme de baja con un clic',
   },
   it: {
-    subject: (s, d) => `${s}: il tuo oroscopo per ${d}`,
+    subject: (s, d) => `${s}: il tuo oroscopo di ${d}`,
     heading: (s) => `Il tuo oroscopo del giorno per ${s}`,
     focusLabel: 'Focus del giorno:',
     adviceLabel: 'Consiglio del giorno:',
@@ -426,16 +426,16 @@ export const DAILY_MAIL_COPY: Record<Locale, DailyMailCopy> = {
     unsubscribe: 'Disiscriviti con un clic',
   },
   fr: {
-    subject: (s, d) => `${s} : ton horoscope du ${d}`,
+    subject: (s, d) => `${s} : ton horoscope du ${d}`,
     heading: (s) => `Ton horoscope du jour pour ${s}`,
-    focusLabel: 'Thème du jour :',
-    adviceLabel: 'Conseil du jour :',
-    cardLabel: 'Ta carte de tarot du jour :',
+    focusLabel: 'Thème du jour :',
+    adviceLabel: 'Conseil du jour :',
+    cardLabel: 'Ta carte de tarot du jour :',
     button: "Lire l'horoscope complet",
     teaser:
-      'Envie de plus ? Avec Premium, tu reçois chaque jour un horoscope personnel, écrit pour toi à partir de ton thème natal. Essaie-le pendant 7 jours :',
+      'Envie de plus ? Avec Premium, tu reçois chaque jour un horoscope personnel, écrit pour toi à partir de ton thème natal. Essaie-le pendant 7 jours :',
     teaserLink: 'Découvrir ton horoscope personnel',
-    footnoteSubscriber: "Tu reçois cet e-mail parce que tu t'es abonné·e à l'horoscope du jour gratuit sur 4mytarot.com et que tu l'as confirmé.",
+    footnoteSubscriber: "Tu reçois cet e-mail parce que tu as souscrit à l'horoscope du jour gratuit sur 4mytarot.com et confirmé ton abonnement.",
     footnoteMember: "Tu reçois cet e-mail parce que tu as activé l'horoscope du jour dans ton compte 4mytarot.com.",
     unsubscribe: 'Me désinscrire en un clic',
   },

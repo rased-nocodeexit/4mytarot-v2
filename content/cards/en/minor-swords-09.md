@@ -6,7 +6,7 @@ metaDescription: The Nine of Swords answers no while worry is in charge. Learn i
 
 In the classic Rider-Waite-Smith deck, painted by Pamela Colman Smith in 1909, the Nine of Swords is set at night. A figure sits upright in bed with their face buried in their hands. Behind them, nine swords hang horizontally against a black background, stacked one above the other like bars. The quilt is covered with roses and astrological symbols, and the side of the bed is carved with a small scene of one figure attacking another.
 
-The swords are the key detail: they hang in the dark, but none of them touches the sleeper. That is why this card is so often read as the weight of thought rather than of events. Nine is close to the end of the suit's cycle, so the pressure has built up over time. The carved fight suggests old conflicts replayed in the mind, while the roses and zodiac signs on the quilt hint that comfort and a larger order are still there, within reach, even if the person cannot see them in this hour.
+The swords are the key detail: they hang in the dark, but none of them touches the sleeper. That is why this card is so often read as the weight of thought rather than of events. Nine is close to the end of the suit's cycle, so the pressure has built up over time. The carved fight suggests old conflicts replayed in the mind, while the roses and zodiac signs on the quilt hint that comfort and a larger order are still there, within reach, even if the person cannot see them at this hour.
 
 ## Nine of Swords reversed in love
 
@@ -30,7 +30,7 @@ As your card of the day, the Nine of Swords asks you to notice when a worry star
 
 ## Nine of Swords as a person
 
-As a person, the Nine of Swords describes someone deeply conscientious who feels responsible for far more than they can control. They tend to be thoughtful, sensitive to other people's pain and quick to notice when something is wrong. Many are excellent at preparing for difficulty because they have already imagined it. The shadow side is a relentless inner critic: they may replay mistakes for years, apologise too often and keep their struggles hidden until they are exhausted. If this card describes you, it does not say anything is wrong with you. It invites you to treat yourself with the same kindness you would show a friend who could not sleep.
+As a person, the Nine of Swords describes someone deeply conscientious who feels responsible for far more than they can control. They tend to be thoughtful, sensitive to other people's pain and quick to notice when something is wrong. Many are excellent at preparing for difficulty because they have already imagined it. The shadow side is a relentless inner critic: they may replay mistakes for years, apologize too often and keep their struggles hidden until they are exhausted. If this card describes you, it does not say anything is wrong with you. It invites you to treat yourself with the same kindness you would show a friend who could not sleep.
 
 ## Nine of Swords for health and wellbeing
 

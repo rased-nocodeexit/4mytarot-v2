@@ -1,6 +1,6 @@
 ---
 title: Tarot du jour gratuit : tirer et lire ta carte du jour
-metaDescription: Ce qu'est la carte du jour au tarot divinatoire, comment la tirer ici gratuitement, la lire à l'endroit ou à l'envers et la noter le soir dans un journal.
+metaDescription: La carte du jour au tarot : comment la tirer gratuitement et sans inscription, la lire à l'endroit ou inversée, puis la noter le soir dans un journal.
 ---
 La carte du jour est une seule carte de tarot que tu tires pour la journée qui commence. Elle ne répond pas à une question précise et ne prédit pas ce qui va arriver : elle te donne un thème à garder en tête, une attitude à observer, une tension ou une occasion. Ce tarot du jour gratuit est un petit rituel de quelques minutes, et une manière douce d'apprivoiser les 78 cartes du tarot divinatoire dans la tradition Rider-Waite-Smith.
 
@@ -19,11 +19,11 @@ Les [arcanes mineurs](/fr/cartes-tarot/arcanes-mineurs/) sont plus proches du qu
 
 ### Carte du jour à l'envers : que faire ?
 
-Une carte renversée n'est pas un mauvais présage. Son énergie est le plus souvent freinée, tournée vers l'intérieur ou poussée à l'excès. Le Soleil à l'endroit parle de joie et d'ouverture ; à l'envers, il peut suggérer que ta confiance a besoin d'être retrouvée, ou que tu te mets la pression pour paraître de bonne humeur. Demande-toi : où est-ce que je bloque moi-même ce que cette carte représente ?
+Une carte inversée n'est pas un mauvais présage. Son énergie est le plus souvent freinée, tournée vers l'intérieur ou poussée à l'excès. Le Soleil à l'endroit parle de joie et d'ouverture ; à l'envers, il peut suggérer que ta confiance a besoin d'être retrouvée, ou que tu te mets la pression pour paraître de bonne humeur. Demande-toi : où est-ce que je bloque moi-même ce que cette carte représente ?
 
 ### Amour, travail et quotidien
 
-La même carte se lit différemment selon ce qui occupe ta journée. Le Deux de Coupes peut t'inviter à soigner un échange sincère avec ton ou ta partenaire ; au travail, à chercher un terrain d'entente avec un collègue ; au quotidien, à prendre enfin des nouvelles d'une amie. Choisis le domaine qui compte le plus aujourd'hui et garde la carte comme fil rouge pour celui-là.
+La même carte se lit différemment selon ce qui occupe ta journée. Le Deux de Coupes peut t'inviter à soigner un échange sincère avec ton ou ta partenaire ; au travail, à chercher un terrain d'entente avec un collègue ; au quotidien, à prendre enfin des nouvelles d'une amie. Choisis le domaine qui compte le plus aujourd'hui et garde la carte comme fil rouge dans ce domaine.
 
 ### Un exemple : la carte notée le soir
 
@@ -38,7 +38,7 @@ Ainsi, la carte ne devient pas un oracle, mais un miroir de ce que tu as vécu.
 
 ### Ta carte du jour sur une semaine ou un mois
 
-Si tu notes tes cartes pendant une semaine, des motifs apparaissent. Beaucoup d'Épées ? Les ruminations prennent peut-être de la place en ce moment. Plusieurs arcanes majeurs d'affilée ? Tu traverses peut-être un changement plus profond. Au bout d'un mois, relis tes notes : quels thèmes se sont confirmés, quelles cartes ne t'ont rien dit ? Pour apprendre les cartes pas à pas, vois le guide [Tarot pour débutants](/fr/guide/tarot-fuer-anfaenger/).
+Si tu notes tes cartes pendant une semaine, des motifs apparaissent. Beaucoup d'Épées ? Les ruminations prennent peut-être de la place en ce moment. Plusieurs arcanes majeurs d'affilée ? Tu traverses peut-être un changement plus profond. Au bout d'un mois, relis tes notes : quels thèmes se sont confirmés, quelles cartes ne t'ont rien dit ? Pour apprendre les cartes pas à pas, consulte le guide [Tarot pour débutants](/fr/guide/tarot-fuer-anfaenger/).
 
 ### Questions fréquentes sur le tarot du jour
 
@@ -55,6 +55,6 @@ Le hasard fait revenir la même carte plus souvent qu'on ne le croit. Prends-le 
 Le matin, elle t'accompagne dans la journée ; la veille au soir, elle te prépare au lendemain. Décide simplement à l'avance pour quel jour elle compte.
 
 **Et si je tire une carte difficile comme La Tour ?**
-[La Tour](/fr/lexique/la-maison-dieu-tarot-lexikon/) ne signale pas une catastrophe : elle montre que quelque chose de fragile ne tient plus. Demande-toi quelle certitude a le droit de vaciller aujourd'hui. Si une situation te pèse vraiment, parles-en à une personne de confiance ou à un professionnel.
+[La Tour](/fr/lexique/la-maison-dieu-tarot-lexikon/) ne signale pas une catastrophe : elle montre que quelque chose de fragile ne tient plus. Demande-toi quelle certitude tu pourrais accepter de voir vaciller aujourd'hui. Si une situation te pèse vraiment, parles-en à une personne de confiance ou à un professionnel.
 
 Tu préfères un thème pour toute l'année plutôt que pour une seule journée ? [Calcule ta carte de l'année](/fr/carte-de-l-annee-tarot/).

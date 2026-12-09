@@ -1,5 +1,5 @@
 ---
-title: Huit de Coupes Tarot : inversé en amour, sentiments, oui/non
+title: Huit de Coupes Tarot : inversé, sentiments, oui ou non
 metaDescription: Le Huit de Coupes penche vers le non. Son sens en sentiments, en tant que personne et inversé en amour, quand on sait qu'il faut partir mais qu'on reste.
 ---
 ## Symbolisme du Huit de Coupes
@@ -10,7 +10,7 @@ L'empilement compte : ces coupes ne sont pas renversées, rien n'a été cassé.
 
 ## Huit de Coupes inversé en amour
 
-À l'envers, cette carte décrit souvent quelqu'un qui sait qu'il devrait partir, mais qui reste. Dans un couple, cela prend parfois la forme d'une relation qui tient par habitude, par l'appartement partagé ou par peur de se retrouver seul. La carte peut aussi décrire un aller-retour : on quitte, on revient, on quitte encore, sans jamais trancher. Elle ne pousse pas à la rupture ; elle demande ce que tu gardes, et pourquoi.
+À l'envers, cette carte décrit souvent quelqu'un qui sait qu'il devrait partir, mais qui reste. Dans un couple, cela prend parfois la forme d'une relation qui tient par habitude, par l'appartement partagé ou par peur de se retrouver seul. La carte peut aussi décrire un aller-retour : on part, on revient, on repart, sans jamais trancher. Elle ne pousse pas à la rupture ; elle demande ce que tu gardes, et pourquoi.
 
 L'inversion peut aussi se lire dans l'autre sens : l'envie de fuir retombe, parce que vous avez enfin parlé de ce qui manquait et que le couple mérite une seconde chance. Chez les célibataires, la lame inversée évoque souvent un ex dont on n'arrive pas à se détacher, ou une peur de recommencer qui fait refuser chaque nouvelle rencontre. Le sens à l'endroit est développé dans [le Huit de Coupes en amour](/fr/guide/cartes/huit-de-coupes-tarot-amour/).
 
@@ -32,7 +32,7 @@ Aujourd'hui, le Huit de Coupes t'invite à remarquer ce qui t'épuise sans rien 
 
 Comme portrait, le Huit de Coupes représente le chercheur. C'est quelqu'un qui a souvent réussi ce qu'il entreprenait, puis qui a senti que le sens n'y était plus. Il ose changer de métier quand d'autres se stabilisent, partir vivre ailleurs ou quitter un cercle social confortable. Sa profondeur, son honnêteté envers lui-même et son courage face à l'inconnu inspirent ceux qui n'osent pas encore bouger.
 
-Son côté ombre : partir avant d'avoir vraiment essayé de réparer, ou fuir dès que les choses deviennent ordinaires. Ce profil peut laisser derrière lui des proches qui n'ont pas compris pourquoi il s'éloignait, faute d'explication. Il lui arrive aussi d'idéaliser l'ailleurs au point de ne plus voir ce qu'il a. Si la carte te ressemble, demande-toi si tu pars vers quelque chose ou seulement loin de quelque chose.
+Sa part d'ombre : partir avant d'avoir vraiment essayé de réparer, ou fuir dès que les choses deviennent ordinaires. Ce profil peut laisser derrière lui des proches qui n'ont pas compris pourquoi il s'éloignait, faute d'explication. Il lui arrive aussi d'idéaliser l'ailleurs au point de ne plus voir ce qu'il a. Si la carte te ressemble, demande-toi si tu pars vers quelque chose ou seulement loin de quelque chose.
 
 ## Huit de Coupes : santé et bien-être
 
@@ -56,4 +56,4 @@ Ces deux cartes renforcent le thème du retrait volontaire. [L'Hermite](/fr/lexi
 
 ### Le Huit de Coupes est-il un bon signe pour quitter son emploi ?
 
-La carte appuie souvent l'envie de partir d'un poste qui ne fait plus sens, mais elle ne dit pas de démissionner demain. Elle invite d'abord à identifier ce qui manque : reconnaissance, apprentissage, valeurs, rythme de vie. Ensuite, préparer le départ avec un plan réaliste rend la transition plus sereine. Les étapes de ce choix sont détaillées dans [le Huit de Coupes face à une décision](/fr/guide/cartes/huit-de-coupes-tarot-decision/).
+La carte appuie souvent l'envie de partir d'un poste qui n'a plus de sens pour toi, mais elle ne dit pas de démissionner demain. Elle invite d'abord à identifier ce qui manque : reconnaissance, apprentissage, valeurs, rythme de vie. Ensuite, préparer le départ avec un plan réaliste rend la transition plus sereine. Les étapes de ce choix sont détaillées dans [le Huit de Coupes face à une décision](/fr/guide/cartes/huit-de-coupes-tarot-decision/).

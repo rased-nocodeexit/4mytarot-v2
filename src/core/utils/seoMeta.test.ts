@@ -33,7 +33,7 @@ describe('seoMeta', () => {
   it('replaces German or too-short database text outside German', () => {
     const german = 'Erfahre die Bedeutung von Cuatro de Oros für Amor und was die Karte dir sagt'
     expect(cardArticleTitle('es', 'Cuatro de Oros', 'love')).toBe(
-      'Cuatro de Oros Tarot: significado en el amor e invertida'
+      'Cuatro de Oros tarot: significado en el amor, también invertida'
     )
     const d = cardArticleDescription('es', 'Cuatro de Oros', 'love', german, '')
     expect(d).not.toContain('Erfahre')

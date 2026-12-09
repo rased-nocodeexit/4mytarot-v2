@@ -26,7 +26,7 @@ Reversed, the card can show interest that is real but unsteady: attention that c
 
 ## Page of Wands as your card of the day
 
-Your card of the day is the Page of Wands, so today favours curiosity over routine. Watch for small invitations: a topic that grabs you in a conversation, a poster for a class, an idea that pops up in the shower. You do not have to commit to anything big. One practical action: spend fifteen minutes on something you have never done before, such as sketching, looking up a course or cooking a dish from a cuisine you do not know, and note what caught your interest. Beginners are allowed to be clumsy. Tomorrow you can pull a fresh card from the [daily card](/en/daily-card/).
+Your card of the day is the Page of Wands, so today favors curiosity over routine. Watch for small invitations: a topic that grabs you in a conversation, a poster for a class, an idea that pops up in the shower. You do not have to commit to anything big. One practical action: spend fifteen minutes on something you have never done before, such as sketching, looking up a course or cooking a dish from a cuisine you do not know, and note what caught your interest. Beginners are allowed to be clumsy. Tomorrow you can pull a fresh card from the [daily card](/en/daily-card/).
 
 ## Page of Wands as a person
 
@@ -46,7 +46,7 @@ In wellbeing questions, the Page of Wands often shows energy that wants to move.
 
 ### Does the Page of Wands mean a message or news is coming?
 
-Older fortune-telling books often say so, and people still search for it. Read in a reflective way, the card describes your own readiness to start something rather than a messenger at your door. If news does arrive, the Page asks how you respond to it: with openness or with hesitation. It is often more useful to ask which message you want to send yourself, whether that is a pitch, an application or an invitation.
+Older fortune-telling books often say so, and people still search for it. Read in a reflective way, the card describes your own readiness to start something rather than a messenger at your door. If news does arrive, the Page asks how you respond to it: with openness or with hesitation. It is often more useful to ask which message you want to send out yourself, whether that is a pitch, an application or an invitation.
 
 ### What does the Page of Wands mean with the Knight of Wands?
 
@@ -54,4 +54,4 @@ Together they show an idea gathering speed. The Page discovers the spark; the [K
 
 ### Is the Page of Wands a good card for a new job?
 
-Generally, yes. The card favours learning, trainee roles, career changes and anything where enthusiasm counts more than a long track record. It suggests you may be at the start of a learning curve, so mistakes are part of the deal. It also asks you to check whether the role leaves space to grow, not only whether it sounds exciting. More on work topics: [the Page of Wands in career readings](/en/guide/cards/page-of-wands-tarot-career/).
+Generally, yes. The card favors learning, trainee roles, career changes and anything where enthusiasm counts more than a long track record. It suggests you may be at the start of a learning curve, so mistakes are part of the deal. It also asks you to check whether the role leaves space to grow, not only whether it sounds exciting. More on work topics: [the Page of Wands in career readings](/en/guide/cards/page-of-wands-tarot-career/).

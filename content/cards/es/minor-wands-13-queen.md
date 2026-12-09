@@ -1,6 +1,6 @@
 ---
 title: Reina de Varas Tarot: como persona, sentimientos y salud
-metaDescription: La Reina de Varas responde sí en el tarot. Su gato negro, cómo es como persona y por qué invertida en el amor confunde brillar con mandar.
+metaDescription: La Reina de Varas responde sí en el tarot. Qué significa su gato negro, cómo es como persona y por qué invertida en el amor confunde brillar con mandar.
 ---
 ## Simbolismo de la Reina de Varas
 
@@ -22,7 +22,7 @@ Invertida, la carta puede apuntar a sentimientos teñidos de inseguridad: celos,
 
 ## Reina de Varas: ¿sí o no?
 
-**Sí** – la Reina de Varas responde con un sí seguro y luminoso. Favorece las preguntas en las que tienes que dar la cara o tomar la iniciativa: «¿Pido el aumento?», «¿Organizo yo la cena de la asociación?» o «¿Me presento a la candidatura del comité?». Es un sí que confía en tus capacidades y te anima a ocupar tu sitio. Invertida, la respuesta sigue siendo sí, pero con una pregunta añadida: ¿lo haces porque te ilusiona o para demostrar algo a alguien? Si es lo segundo, ajusta el motivo antes de seguir. Prueba con tu propia consulta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
+**Sí**. La Reina de Varas responde con un sí seguro y luminoso. Favorece las preguntas en las que tienes que dar la cara o tomar la iniciativa: «¿Pido el aumento?», «¿Organizo yo la cena de la asociación?» o «¿Me presento a la candidatura del comité?». Es un sí que confía en tus capacidades y te anima a ocupar tu sitio. Invertida, la respuesta sigue siendo sí, pero con una pregunta añadida: ¿lo haces porque te ilusiona o para demostrar algo a alguien? Si es lo segundo, ajusta el motivo antes de seguir. Prueba con tu propia consulta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 
 ## Reina de Varas como carta del día
 

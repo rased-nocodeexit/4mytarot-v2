@@ -1,5 +1,5 @@
 ---
-title: Tre di Spade Tarocchi: sì o no, sentimenti e cuore spezzato
+title: Tre di Spade nei tarocchi: cuore spezzato e sì o no
 metaDescription: Il Tre di Spade nei tarocchi tende al no. Cosa dice come sentimenti e come persona, e perché rovesciato in amore indica una ferita che inizia a rimarginarsi.
 ---
 ## Simbolismo del Tre di Spade

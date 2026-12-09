@@ -1,5 +1,5 @@
 ---
-title: Tek kart tarot: Ücretsiz bir tarot kartı çek ve anlamını oku
+title: Tek kart tarot: Ücretsiz bir kart çek ve anlamını oku
 metaDescription: Ücretsiz tek kart tarot okuması adım adım: konu seçimi, isteğe bağlı doğum tarihi, kartın açılması, her konuya uygun sorular ve tek bir kartın sınırları.
 ---
 Burada bir tarot kartı çektiğinde, şu anda seni meşgul eden tek bir soru için tek bir kart alırsın. Bu, [günün kartından](/tr/gunun-karti/) farklıdır: Günün kartı sana gün için bir tema verir, tek kart tarot okuması ise seçtiğin bir konu ve yanında getirdiğin bir meseleyle başlar. Üyelik ya da ön bilgi gerekmez.
@@ -22,11 +22,11 @@ Tek kart, net ve açık uçlu tek bir soruyla en iyi sonucu verir. Soru seninle 
 - **Aile ve Çevre:** "Annemle yapacağım konuşmayı nasıl kolaylaştırabilirim?"
 - **Maneviyat ve Anlam:** "Bu dönemde bana yön duygusu veren ne?"
 
-"Geri dönecek mi?" ya da "O işi alacak mıyım?" gibi sorular cevabı senin dışına koyar. Bunları "Ben ne yapabilirim?" diye çevirmek kartı çok daha kullanışlı kılar.
+"Geri dönecek mi?" ya da "O işi alacak mıyım?" gibi sorular cevabı senin dışına koyar. Bunları "Ben ne yapabilirim?" sorusuna dönüştürmek kartı çok daha kullanışlı kılar.
 
 ### Çektiğim kart ne anlama geliyor?
 
-Metni okumadan önce resme dair ilk izlenimine bak. Sonra kartın türüne bak. Aşıklar ya da Adalet gibi bir Büyük Arkana kartı daha büyük bir temaya, çoğu zaman bir değere ya da bir dönüm noktasına işaret eder. Küçük Arkana kartları gündelik hayata daha yakındır ve serileri alanı ima eder: Kupalar duygular, Asalar istek ve hareket, Kılıçlar düşünce ve iletişim, Tılsımlar pratik meseleler. Daha fazla arka plan istersen her kartın [tarot sözlüğünde](/tr/sozluk/) kendi maddesi vardır; [Büyük Arkana](/tr/tarot-kartlari/buyuk-arkana/) ve [Küçük Arkana](/tr/tarot-kartlari/kucuk-arkana/) sayfaları da destenin yapısını anlatır.
+Metni okumadan önce resme dair ilk izlenimine bak. Sonra kartın türüne bak. Aşıklar ya da Adalet gibi bir Büyük Arkana kartı daha büyük bir temaya, çoğu zaman bir değere ya da bir dönüm noktasına işaret eder. Küçük Arkana kartları gündelik hayata daha yakındır ve serileri hangi alana baktıklarını gösterir: Kupalar duygular, Asalar istek ve hareket, Kılıçlar düşünce ve iletişim, Tılsımlar pratik meseleler. Daha fazla arka plan istersen her kartın [tarot sözlüğünde](/tr/sozluk/) kendi maddesi vardır; [Büyük Arkana](/tr/tarot-kartlari/buyuk-arkana/) ve [Küçük Arkana](/tr/tarot-kartlari/kucuk-arkana/) sayfaları da destenin yapısını anlatır.
 
 ### Tek kart neyi gösterebilir, neyi gösteremez?
 

@@ -22,15 +22,15 @@ Reversed, the interest may be more about the game than about you: enjoying the e
 
 ## The Magician: yes or no?
 
-**Yes**. The Magician gives a confident yes, with one condition built in: the outcome depends on you acting. It answers questions about your own ability especially well, such as "Can I pull this off?", "Should I pitch my idea?" or "Should I make the first move?" The card says you already have the skills and resources; now they need to be used. Reversed, the answer remains yes, but it asks two honest questions: are you using the tools you have, and are your intentions clean? You can try a question of your own with the [one-card yes or no tarot](/en/yes-no-tarot/).
+**Yes** – The Magician gives a confident yes, with one condition built in: the outcome depends on you acting. It answers questions about your own ability especially well, such as "Can I pull this off?", "Should I pitch my idea?" or "Should I make the first move?" The card says you already have the skills and resources; now they need to be used. Reversed, the answer remains yes, but it asks two honest questions: are you using the tools you have, and are your intentions sincere? You can try a question of your own with the [one-card yes or no tarot](/en/yes-no-tarot/).
 
 ## The Magician as your card of the day
 
-As your card of the day, The Magician asks you to take stock of your tools before you wish for new ones. Which skill, contact or resource have you been overlooking? Today favours turning one idea into a visible result, however small. A practical step: write the outcome you want today in one sentence, then do the first concrete action before lunch, whether that is sending the email, sketching the design or making the phone call. Pay attention to how much changes once something leaves your head. Another card is waiting tomorrow in the [daily card draw](/en/daily-card/).
+As your card of the day, The Magician asks you to take stock of your tools before you wish for new ones. Which skill, contact or resource have you been overlooking? Today favors turning one idea into a visible result, however small. A practical step: write the outcome you want today in one sentence, then do the first concrete action before lunch, whether that is sending the email, sketching the design or making the phone call. Pay attention to how much changes once something leaves your head. Another card is waiting tomorrow in the [daily card draw](/en/daily-card/).
 
 ## The Magician as a person
 
-As a person, The Magician describes someone resourceful and articulate who makes things happen. They learn quickly, connect ideas from different fields and can explain them so that others want to join in. You will recognise them as the one who fixes the laptop, writes the speech and talks the landlord into repairing the heating, often in the same week. Their strengths are focus, initiative and confidence in their own abilities. The shadow side appears when charm replaces substance: they may promise more than they deliver, spread themselves across too many projects or use their persuasiveness to steer people. If this card reflects you, it asks whether your talent is serving something you truly care about.
+As a person, The Magician describes someone resourceful and articulate who makes things happen. They learn quickly, connect ideas from different fields and can explain them so that others want to join in. You will recognize them as the one who fixes the laptop, writes the speech and talks the landlord into repairing the heating, often in the same week. Their strengths are focus, initiative and confidence in their own abilities. The shadow side appears when charm replaces substance: they may promise more than they deliver, spread themselves across too many projects or use their persuasiveness to steer people. If this card reflects you, it asks whether your talent is serving something you truly care about.
 
 ## The Magician for health and wellbeing
 
@@ -38,7 +38,7 @@ For wellbeing, The Magician highlights the link between intention and habit. A c
 
 ## The Magician as your year card
 
-Your personal year card comes from adding your day and month of birth to the year, then adding the digits of the result until it reaches 22 or less, with 22 standing for The Fool (0). A birthday on 14 March gives 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10, Wheel of Fortune. A plain 1 practically never appears with this method, so some readers take a 10 one step further (1 + 0 = 1), or a 19 two steps (1 + 9 = 10, then 1 + 0 = 1), and treat The Magician as a companion card for that year. A year in its sign tends to reward initiative: launching a project, learning a craft properly, or finally presenting work you have kept to yourself. It favours people who stop waiting for permission.
+Your personal year card comes from adding your day and month of birth to the year, then adding the digits of the result until it reaches 22 or less, with 22 standing for The Fool (0). A birthday on 14 March gives 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10, Wheel of Fortune. A plain 1 practically never appears with this method, so some readers take a 10 one step further (1 + 0 = 1), or a 19 two steps (1 + 9 = 10, then 1 + 0 = 1), and treat The Magician as a companion card for that year. A year in its sign tends to reward initiative: launching a project, learning a craft properly, or finally presenting work you have kept to yourself. It favors people who stop waiting for permission.
 
 ## The Magician affirmation
 
@@ -50,7 +50,7 @@ Your personal year card comes from adding your day and month of birth to the yea
 
 ### Does The Magician mean someone is manipulating me?
 
-The question comes up because the reversed Magician is linked to trickery in many card guides. Upright, the card is about skill and agency, not deception. Reversed, it can raise the topic of influence, but as a question rather than an accusation: who is shaping this situation, and how openly? Sometimes the honest answer is that you are the one steering. Look at concrete behaviour, not at the card alone.
+The question comes up because the reversed Magician is linked to trickery in many card guides. Upright, the card is about skill and agency, not deception. Reversed, it can raise the topic of influence, but as a question rather than an accusation: who is shaping this situation, and how openly? Sometimes the honest answer is that you are the one steering. Look at concrete behavior, not at the card alone.
 
 ### What does The Magician mean with The High Priestess?
 

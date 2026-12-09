@@ -22,7 +22,7 @@ Reversed, the card points to feelings the person has not yet admitted even to th
 
 ## The High Priestess: yes or no?
 
-**Maybe**. The High Priestess leaves the answer open because something important is not yet visible. Information is missing, the timing is not ripe, or your own instinct has not yet settled. She answers questions about timing well, for example "Should I tell them how I feel now?" or "Should I sign this week?", and her reply is usually: wait, watch, and listen to your first quiet impression. Reversed, the maybe remains, but it shifts the focus to you: you may already sense the answer and be avoiding it. To ask again with a single card, use the [yes or no tarot reading](/en/yes-no-tarot/).
+**Maybe** – The High Priestess leaves the answer open because something important is not yet visible. Information is missing, the timing is not ripe, or your own instinct has not yet settled. She answers questions about timing well, for example "Should I tell them how I feel now?" or "Should I sign this week?", and her reply is usually: wait, watch, and listen to your first quiet impression. Reversed, the maybe remains, but it shifts the focus to you: you may already sense the answer and be avoiding it. To ask again with a single card, use the [yes or no tarot reading](/en/yes-no-tarot/).
 
 ## The High Priestess as your card of the day
 
@@ -38,7 +38,7 @@ For wellbeing, The High Priestess turns attention to rest, sleep and the subtle 
 
 ## The High Priestess as your year card
 
-The personal year card is calculated by adding your day and month of birth to the year and summing the digits of the result until you reach 22 or less; 22 stands for The Fool (0). For example, 14 March gives 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10, Wheel of Fortune. The High Priestess herself does not come out of this sum in 2027, where results run from 5 to 17. She does have a quiet link to the year, though: the universal card of 2027 is XI Justice (2 + 0 + 2 + 7 = 11), and some readers reduce 11 once more to 2. A year shaped by her tends to be an inward one, good for study, retreats, journalling or a slow decision that ripens in its own time.
+The personal year card is calculated by adding your day and month of birth to the year and summing the digits of the result until you reach 22 or less; 22 stands for The Fool (0). For example, 14 March gives 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10, Wheel of Fortune. The High Priestess herself does not come out of this sum in 2027, where results run from 5 to 17. She does have a quiet link to the year, though: the universal card of 2027 is XI Justice (2 + 0 + 2 + 7 = 11), and some readers reduce 11 once more to 2. A year shaped by her tends to be an inward one, good for study, retreats, journaling or a slow decision that ripens in its own time.
 
 ## The High Priestess affirmation
 

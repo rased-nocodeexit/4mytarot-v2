@@ -16,7 +16,7 @@ For singles, the reversed card often points to choosing with someone else's eyes
 
 ## The Lovers as feelings
 
-If you draw The Lovers on the question "how do they feel about me?", it tends to describe strong attraction joined to something steadier: the sense of being seen. The person may feel drawn to you physically and also find that you match how they want to live. Feelings like these often include thinking ahead, picturing shared plans and quietly checking whether your values fit theirs. It is a card of feeling chosen and wanting to choose back.
+If you draw The Lovers for the question "how do they feel about me?", it tends to describe strong attraction joined to something steadier: the sense of being seen. The person may feel drawn to you physically and also find that you match how they want to live. Feelings like these often include thinking ahead, picturing shared plans and quietly checking whether your values fit theirs. It is a card of feeling chosen and wanting to choose back.
 
 Reversed, the attraction is usually still there, but it comes with an inner tug-of-war. The person may feel torn between you and another loyalty, or unsure whether the connection fits the life they had planned. Read this as a direction to explore, not a verdict on someone's heart; a calm, direct conversation will tell you more than any card.
 
@@ -34,7 +34,7 @@ As a person, The Lovers describes someone who lives for real connection. They gi
 
 ## The Lovers for health and wellbeing
 
-In wellbeing questions, The Lovers is about the gap between what you know is good for you and what you actually do. If you have promised yourself earlier nights or more movement, the card asks you to make the habit match the intention, gently and without self-blame. It also highlights how much your close relationships colour your energy: shared walks, cooking together or simply going to bed at the same time can steady both of you. This is an invitation to reflect, not medical advice; anything that worries you about your health is best discussed with a doctor.
+In wellbeing questions, The Lovers is about the gap between what you know is good for you and what you actually do. If you have promised yourself earlier nights or more movement, the card asks you to make the habit match the intention, gently and without self-blame. It also highlights how much your close relationships color your energy: shared walks, cooking together or simply going to bed at the same time can steady both of you. This is an invitation to reflect, not medical advice; anything that worries you about your health is best discussed with a doctor.
 
 ## The Lovers as your year card
 
@@ -58,4 +58,4 @@ The two cards mirror each other: in the Rider-Waite-Smith deck, [The Devil](/en/
 
 ### What does The Lovers mean when I have to choose between two options?
 
-In a decision reading, The Lovers rarely points to the option that looks better on paper. It favours the one that fits your values, even if it costs more effort or comfort. A helpful test: imagine telling someone you respect why you chose it, and notice which explanation feels honest. More on this in [The Lovers in decisions](/en/guide/cards/the-lovers-tarot-decision/).
+In a decision reading, The Lovers rarely points to the option that looks better on paper. It favors the one that fits your values, even if it costs more effort or comfort. A helpful test: imagine telling someone you respect why you chose it, and notice which explanation feels honest. More on this in [The Lovers in decisions](/en/guide/cards/the-lovers-tarot-decision/).

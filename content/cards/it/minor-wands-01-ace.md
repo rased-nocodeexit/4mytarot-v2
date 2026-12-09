@@ -1,5 +1,5 @@
 ---
-title: Asso di Bastoni Tarocchi: sì o no, sentimenti e come persona
+title: Asso di Bastoni nei tarocchi: sì o no, sentimenti, persona
 metaDescription: L'Asso di Bastoni nei tarocchi dice sì. Cosa significa come sentimenti e come persona, e perché rovesciato in amore indica una scintilla che non si accende.
 ---
 ## Simbolismo dell'Asso di Bastoni

@@ -18,7 +18,7 @@ Cada posición hace una pregunta distinta. En la tirada de amor, por ejemplo, la
 
 1. **Tú:** tu posición y tus sentimientos actuales.
 2. **Pareja/Otro:** la energía de la otra persona.
-3. **Conexión:** lo que os une.
+3. **Conexión:** lo que une a ambos.
 4. **Desafío:** lo que hay que superar.
 5. **Resultado:** un desarrollo posible, no un destino fijo.
 
@@ -35,7 +35,7 @@ Si tu pregunta es realmente cerrada, el [tarot sí o no](/es/tarot-si-o-no/) es 
 
 ### Cartas invertidas
 
-Una carta invertida no es automáticamente negativa. Suele indicar que su energía está bloqueada, debilitada o vuelta hacia dentro. La Estrella derecha habla de esperanza y confianza; invertida puede preguntarte dónde has dejado de creer en ti. Lee primero el significado derecho y luego pregúntate qué parte falta o se exagera. En el [léxico de tarot](/es/lexico/) encontrarás ambos significados para cada carta.
+Una carta invertida no es automáticamente negativa. Suele indicar que su energía está bloqueada, debilitada o vuelta hacia dentro. La Estrella al derecho habla de esperanza y confianza; invertida puede preguntarte dónde has dejado de creer en ti. Lee primero el significado al derecho y luego pregúntate qué parte falta o se exagera. En el [léxico de tarot](/es/lexico/) encontrarás ambos significados para cada carta.
 
 ### Reflexionar sobre el resultado
 

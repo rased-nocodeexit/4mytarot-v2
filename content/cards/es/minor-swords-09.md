@@ -10,13 +10,13 @@ Lo esencial está en un detalle: las espadas no tocan a la persona. No la hieren
 
 ## Nueve de Espadas invertido en el amor
 
-Invertido, el Nueve de Espadas en el amor suele mostrar que la angustia empieza a ceder o que, al contrario, se ha vuelto tan habitual que ya no se habla de ella. En pareja puede ser la noche en que por fin le cuentas a la otra persona que llevas semanas sin dormir pensando que se va a ir, y descubres que su versión es muy distinta a la que imaginabas. También puede indicar celos o inseguridades que se calman cuando comprobáis los hechos juntos.
+Invertido, el Nueve de Espadas en el amor suele mostrar que la angustia empieza a ceder o que, al contrario, se ha vuelto tan habitual que ya no se habla de ella. En pareja puede ser la noche en que por fin le cuentas a la otra persona que llevas semanas sin dormir pensando que se va a ir, y descubres que su versión es muy distinta a la que imaginabas. También puede indicar celos o inseguridades que se calman cuando comprueban juntos los hechos.
 
 Si estás sin pareja, puede describir el final de una etapa de autorreproches: dejas de repasar qué hiciste mal en tu última relación o de imaginar rechazos antes de que ocurran. Hablar con alguien de confianza ayuda a sacar esas espadas de la pared. Para la versión al derecho, lee [el Nueve de Espadas en el amor: realidad o ansiedad](/es/guia/cartas/nueve-de-espadas-tarot-amor/).
 
 ## Nueve de Espadas como sentimientos
 
-Cuando preguntas qué siente alguien por ti y aparece el Nueve de Espadas, la carta suele hablar de preocupación más que de indiferencia. La persona puede estar dándole muchas vueltas a lo vuestro: miedo a no estar a la altura, culpa por algo que pasó, inseguridad sobre si tú sientes lo mismo. Son sentimientos intensos, pero teñidos de ansiedad, y pueden traducirse en silencios o en mensajes a deshoras.
+Cuando preguntas qué siente alguien por ti y aparece el Nueve de Espadas, la carta suele hablar de preocupación más que de indiferencia. La persona puede estar dándole muchas vueltas a la relación: miedo a no estar a la altura, culpa por algo que pasó, inseguridad sobre si tú sientes lo mismo. Son sentimientos intensos, pero teñidos de ansiedad, y pueden traducirse en silencios o en mensajes a deshoras.
 
 Invertida, la carta suele señalar que esa inquietud empieza a aflojar y que la persona se siente con más calma para expresarse. Úsalo como una tendencia para reflexionar, no como un diagnóstico de lo que pasa en otra cabeza; la manera más fiable de saberlo es preguntar sin presión.
 

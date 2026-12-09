@@ -1,5 +1,5 @@
 ---
-title: L'Imperatore tarocchi: come persona, rovesciato e sì o no
+title: L'Imperatore nei tarocchi: come persona, rovesciato, sì o no
 metaDescription: L'Imperatore dà un sì che chiede metodo. Scopri cosa prova chi lo rappresenta, il suo ritratto come persona e il tema del controllo rovesciato in amore.
 ---
 ## Simbolismo dell'Imperatore
@@ -30,7 +30,7 @@ Se esce come carta del giorno, L'Imperatore ti chiede di mettere ordine. Oggi un
 
 ## L'Imperatore come persona
 
-In una persona, L'Imperatore si riconosce dalla capacità di creare ordine dove c'è confusione. È chi prende in mano l'organizzazione di un evento, chi in un'emergenza mantiene la calma e distribuisce i compiti, chi si sente responsabile del benessere del proprio gruppo. Ha senso del dovere, coerenza e una forte capacità di pianificazione; mantiene la parola data. Non è una questione di età, di genere o di titolo: è uno stile di guida. Il lato d'ombra è l'autoritarismo: fatica ad ascoltare chi la pensa diversamente, bisogno di avere sempre l'ultima parola, emozioni chiuse dietro un'armatura. Se la carta ti descrive, chiediti se le tue regole proteggono o imprigionano.
+In una persona, L'Imperatore si riconosce dalla capacità di creare ordine dove c'è confusione. È chi prende in mano l'organizzazione di un evento, chi in un'emergenza mantiene la calma e distribuisce i compiti, chi si sente responsabile del benessere del proprio gruppo. Ha senso del dovere, coerenza e una forte capacità di pianificazione; mantiene la parola data. Non è una questione di età, di genere o di titolo: è uno stile di guida. Il lato d'ombra è l'autoritarismo: difficoltà ad ascoltare chi la pensa diversamente, bisogno di avere sempre l'ultima parola, emozioni chiuse dietro un'armatura. Se la carta ti descrive, chiediti se le tue regole proteggono o imprigionano.
 
 ## L'Imperatore per salute e benessere
 

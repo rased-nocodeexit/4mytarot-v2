@@ -4,7 +4,7 @@ metaDescription: The Knight of Wands gives a fast yes. Read what it means as fee
 ---
 ## Knight of Wands symbolism: what the card shows
 
-Of all the court cards, the Knight of Wands in the classic Rider-Waite-Smith deck is one of the most restless. Pamela Colman Smith's 1909 image shows an armoured rider on a horse that rears up, front hooves in the air. The knight holds a single leafy staff and wears a tunic patterned with salamanders over the armour, and flame-like plumes stream from the helmet. The background is a bare desert with pyramids on the horizon, the same dry country the Page stands in.
+Of all the court cards, the Knight of Wands in the classic Rider-Waite-Smith deck is one of the most restless. Pamela Colman Smith's 1909 image shows an armored rider on a horse that rears up, front hooves in the air. The knight holds a single leafy staff and wears a tunic patterned with salamanders over the armor, and flame-like plumes stream from the helmet. The background is a bare desert with pyramids on the horizon, the same dry country the Page stands in.
 
 Knights are the movers of each suit, the stage where the Page's idea is carried out into the world. In Wands, the suit of fire, that movement is fast and hot. The rearing horse shows energy that is barely contained: thrilling, but only partly steered. The salamanders, creatures said in old lore to live in fire, suggest that this rider is in their element when things heat up. And the empty landscape leaves open where the ride will end; the card is about the charge, not the destination.
 
@@ -26,7 +26,7 @@ Reversed, the card can hint at feelings that blow hot and cold: intense interest
 
 ## Knight of Wands as your card of the day
 
-With the Knight of Wands as your card of the day, the card points to high energy, and to the temptation to act first and think later. Watch for moments when you want to fire off a reply, book something on a whim or cut someone off mid-sentence. Use the drive for things that benefit from speed: the call you keep postponing, the workout, the first draft. One practical action: pick one task you have been circling and do it before noon, then pause before any decision that costs money or is hard to undo. Draw again tomorrow with the [daily tarot card](/en/daily-card/).
+With the Knight of Wands as your card of the day, expect high energy, and the temptation to act first and think later. Watch for moments when you want to fire off a reply, book something on a whim or cut someone off mid-sentence. Use the drive for things that benefit from speed: the call you keep postponing, the workout, the first draft. One practical action: pick one task you have been circling and do it before noon, then pause before any decision that costs money or is hard to undo. Draw again tomorrow with the [daily tarot card](/en/daily-card/).
 
 ## Knight of Wands as a person
 
@@ -46,7 +46,7 @@ For wellbeing, the Knight of Wands describes plenty of fire and a risk of burnin
 
 ### Does the Knight of Wands mean someone is coming into my life?
 
-People often read court knights as a new person arriving, sometimes a passionate new lover, sometimes a move abroad. The card is better read as a kind of energy than as an event: drive, courage and a hunger for change. That energy may come from you or from someone around you. Rather than waiting for an arrival, ask where you are ready to move, and what would happen if you took the first step yourself.
+People often read court knights as an arrival: sometimes a passionate new lover, sometimes a move abroad. The card is better read as a kind of energy than as an event: drive, courage and a hunger for change. That energy may come from you or from someone around you. Rather than waiting for an arrival, ask where you are ready to move, and what would happen if you took the first step yourself.
 
 ### What does the Knight of Wands mean with the Queen of Wands?
 

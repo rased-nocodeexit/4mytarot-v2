@@ -12,7 +12,7 @@ Le détail le plus parlant est celui des chaînes : elles pendent lâchement aut
 
 Inversé, Le Diable signale souvent en amour un moment de prise de conscience. Dans un couple, l'un des deux commence à voir clairement une dynamique qui l'étouffait : la jalousie qui contrôle les sorties, la dépendance financière qui empêche de dire non, ou une relation qui tient surtout par peur d'être seul. La carte ne pousse pas forcément à la rupture. Elle encourage à nommer le schéma, à en parler, et à vérifier si la relation peut exister sans lui.
 
-Pour une personne célibataire, la carte inversée peut décrire la fin d'une emprise : arrêter de répondre à un ex qui revient seulement quand il s'ennuie, sortir d'une relation cachée, ne plus confondre l'intensité avec l'amour. Ce n'est pas toujours confortable, car on lâche aussi une source de sensations fortes. Mais c'est souvent le début d'un vrai choix. Pour la carte à l'endroit, entre passion et piège, vois [Le Diable en amour](/fr/guide/cartes/le-diable-tarot-amour/).
+Pour une personne célibataire, la carte inversée peut décrire la fin d'une emprise : arrêter de répondre à un ex qui revient seulement quand il s'ennuie, sortir d'une relation cachée, ne plus confondre l'intensité avec l'amour. Ce n'est pas toujours confortable, car on lâche aussi une source de sensations fortes. Mais c'est souvent le début d'un vrai choix. Pour la carte à l'endroit, entre passion et piège, consulte [Le Diable en amour](/fr/guide/cartes/le-diable-tarot-amour/).
 
 ## Le Diable en sentiments
 
@@ -26,7 +26,7 @@ Inversée, la carte suggère que la personne prend du recul face à cette attira
 
 ## Le Diable comme carte du jour
 
-Le Diable en carte du jour attire ton attention sur les automatismes. Aujourd'hui, observe les moments où tu agis sans vraiment choisir : le téléphone attrapé dès le réveil, l'achat impulsif, le « oui » dit à quelqu'un par peur de déplaire. Il ne s'agit pas de te juger, seulement de remarquer. Exercice du jour : choisis une seule habitude et retarde-la de quinze minutes. Ce petit écart suffit souvent à montrer que la chaîne est plus lâche qu'il n'y paraît. Une nouvelle [carte du jour gratuite](/fr/carte-du-jour/) est disponible quand tu veux pour la suite.
+Le Diable en carte du jour attire ton attention sur les automatismes. Aujourd'hui, observe les moments où tu agis sans vraiment choisir : le téléphone attrapé dès le réveil, l'achat impulsif, le « oui » dit à quelqu'un par peur de déplaire. Il ne s'agit pas de te juger, seulement de remarquer. Exercice du jour : choisis une seule habitude et retarde-la de quinze minutes. Ce petit écart suffit souvent à montrer que la chaîne est plus lâche qu'il n'y paraît. Une nouvelle [carte du jour gratuite](/fr/carte-du-jour/) t'attend quand tu le souhaites.
 
 ## Le Diable en tant que personne
 
@@ -38,7 +38,7 @@ Dans le domaine du bien-être, Le Diable met le doigt sur les habitudes qui tien
 
 ## Le Diable comme carte de l'année
 
-Une année marquée par Le Diable met souvent les dépendances en pleine lumière, qu'elles soient matérielles, affectives ou professionnelles. Ce peut être l'année où tu comprends ce qui te retient vraiment, et où tu choisis de desserrer une chaîne après l'autre. Le désir et l'ambition y sont puissants : bien dirigés, ils donnent beaucoup d'énergie. Pour calculer la tienne, ajoute à l'année ton jour et ton mois de naissance, puis additionne les chiffres jusqu'à ne pas dépasser 22 ; 22 renvoie au Mat (0). Une naissance un 20 novembre donne ainsi 20 + 11 + 2027 = 2058, et 2 + 0 + 5 + 8 = 15 : Le Diable. L'année universelle 2027 étant celle de La Justice (XI), un Diable personnel invite à rééquilibrer ce que tu donnes et ce que tu prends.
+Une année marquée par Le Diable met souvent les dépendances en pleine lumière, qu'elles soient matérielles, affectives ou professionnelles. Ce peut être l'année où tu comprends ce qui te retient vraiment, et où tu choisis de desserrer une chaîne après l'autre. Le désir et l'ambition y sont puissants : bien dirigés, ils donnent beaucoup d'énergie. Pour calculer ta carte de l'année, ajoute à l'année ton jour et ton mois de naissance, puis additionne les chiffres jusqu'à ne pas dépasser 22 ; 22 renvoie au Mat (0). Une naissance un 20 novembre donne ainsi 20 + 11 + 2027 = 2058, et 2 + 0 + 5 + 8 = 15 : Le Diable. L'année universelle 2027 étant celle de La Justice (XI), un Diable personnel invite à rééquilibrer ce que tu donnes et ce que tu prends.
 
 ## Affirmation du Diable
 
@@ -46,7 +46,7 @@ Une année marquée par Le Diable met souvent les dépendances en pleine lumièr
 
 « Mon désir m'appartient ; il ne décide pas à ma place. »
 
-## Questions fréquentes sur le Diable
+## Questions fréquentes sur Le Diable
 
 ### Le Diable annonce-t-il une infidélité ?
 

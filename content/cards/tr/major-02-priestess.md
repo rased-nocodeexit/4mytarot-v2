@@ -1,6 +1,6 @@
 ---
-title: Baş Rahibe Tarot: Duygular, Ters Aşkta ve Belki Cevabı
-metaDescription: Baş Rahibe evet/hayır sorusunda belki der. Duygular olarak sessiz bir ilgiyi, ters hâlde aşkta söylenmeyenleri ve yıl kartı olarak içe dönük bir dönemi anlatır.
+title: Baş Rahibe Kartı: Duygular, Ters Aşk Anlamı ve Evet/Hayır
+metaDescription: Baş Rahibe evet/hayır sorusunda belki der. Duygularda sessiz bir ilgiyi, ters aşkta söylenmeyenleri ve yıl kartı olarak içe dönük bir dönemi anlatır.
 ---
 ## Baş Rahibe kartının sembolleri
 

@@ -1,6 +1,6 @@
 ---
-title: Huit d'Épées Tarot : oui ou non, amour inversé et sentiments
-metaDescription: Le Huit d'Épées tend vers le non. Ses sens en sentiments, en carte du jour et inversé en amour, quand le bandeau glisse et que l'issue apparaît enfin.
+title: Huit d'Épées Tarot : oui ou non, inversé en amour, sentiments
+metaDescription: Le Huit d'Épées tend vers le non. Son sens en sentiments, en carte du jour et inversé en amour, quand le bandeau glisse et que l'issue apparaît enfin.
 ---
 ## Symbolisme du Huit d'Épées
 
@@ -22,7 +22,7 @@ Si tu demandes « que ressent cette personne pour moi ? », le Huit d'Épées d�
 
 ## Huit d'Épées : oui ou non ?
 
-**Non** – pour l'instant, le Huit d'Épées répond non, parce que la question est posée depuis un sentiment d'enfermement. Tant que tu ne vois pas toutes tes options, le oui serait prématuré. Mais ce non a une particularité : il désigne souvent un obstacle intérieur plutôt qu'un refus du monde extérieur. La carte répond bien aux questions comme « Suis-je vraiment coincé dans ce travail ? » ou « Dois-je attendre que la situation change d'elle-même ? ». Inversé, le non s'adoucit, car tu commences à retirer le bandeau. Tente ta question au [tarot oui ou non en ligne](/fr/tarot-oui-non/).
+**Non** – pour l'instant, le Huit d'Épées répond non, parce que la question est posée depuis un sentiment d'enfermement. Tant que tu ne vois pas toutes tes options, le oui serait prématuré. Mais ce non a une particularité : il désigne souvent un obstacle intérieur plutôt qu'un refus du monde extérieur. La carte répond bien aux questions comme « Suis-je vraiment coincé dans ce travail ? » ou « Dois-je attendre que la situation change d'elle-même ? ». Inversé, le non s'adoucit, car tu commences à retirer le bandeau. Pose ta question au [tarot oui ou non en ligne](/fr/tarot-oui-non/).
 
 ## Huit d'Épées comme carte du jour
 
@@ -30,7 +30,7 @@ En carte du jour, le Huit d'Épées te propose de repérer une phrase qui te lim
 
 ## Huit d'Épées en tant que personne
 
-Comme personne, le Huit d'Épées décrit quelqu'un de sensible, réfléchi, souvent très lucide sur les risques, au point de ne plus voir les chances. Cette personne anticipe, analyse, imagine tous les scénarios, ce qui fait d'elle une alliée attentive aux détails. Elle sait aussi faire preuve d'une grande loyauté, quitte à rester trop longtemps dans des situations qui ne lui conviennent plus. Son ombre : le perfectionnisme qui paralyse, l'attente d'une permission extérieure, la tendance à se décrire comme victime des circonstances. Si la carte te ressemble, elle te pose une question simple : quelle petite liberté pourrais-tu prendre sans demander l'avis de personne ?
+Comme personne, le Huit d'Épées décrit quelqu'un de sensible, réfléchi, souvent très lucide sur les risques, au point de ne plus voir les chances. Cette personne anticipe, analyse, imagine tous les scénarios, ce qui fait d'elle une alliée attentive aux détails. Elle sait aussi faire preuve d'une grande loyauté, quitte à rester trop longtemps dans des situations qui ne lui conviennent plus. Sa part d'ombre : le perfectionnisme qui paralyse, l'attente d'une permission extérieure, la tendance à se décrire comme victime des circonstances. Si la carte te ressemble, elle te pose une question simple : quelle petite liberté pourrais-tu prendre sans demander l'avis de personne ?
 
 ## Huit d'Épées : santé et bien-être
 

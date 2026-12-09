@@ -29,7 +29,7 @@ The site is available in German, English, Spanish, Italian, French and Turkish. 
 
 ### Free tools and Premium
 
-The daily card, the first card, the yes or no tarot, the basic three-card reading and the astrology pages can be used free of charge. Premium adds further spreads and more detailed interpretations for people who want to go deeper; it is optional.
+The daily card, the first card, the yes or no tarot, the basic three-card reading and the astrology pages can be used free of charge. Premium adds more spreads and more detailed interpretations for people who want to go deeper; it is optional.
 
 ### Common questions
 

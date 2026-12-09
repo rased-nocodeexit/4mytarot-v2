@@ -1,7 +1,7 @@
 ---
 title: Asaların Şövalyesi Tarot Maneviyat Anlamı: Ruhun Ateşi
 metaDescription: Asaların Şövalyesi tarot maneviyat anlamı: tutku, cesaret ve ruhsal macera. Sembolizm, ters yorum ve ateşi dengeleyen somut bir pratik burada.
-reflectionQuestions: ["Ruhsal yolculuğumda beni en çok heyecanlandıran şey ne ve bu heyecan nereden geliyor?", "Yeni bir pratiğe başlarken bir öncekinden neden vazgeçtim?", "Cesaret göstermem gereken ama ertelediğim ruhsal bir adım var mı?", "Tutkumu derinleşmek için mi, yoksa sadece yeni bir uyarı aramak için mi kullanıyorum?"]
+reflectionQuestions: ["Ruhsal yolculuğumda beni en çok heyecanlandıran şey ne ve bu heyecan nereden geliyor?", "Yeni bir pratiğe başlarken bir öncekinden neden vazgeçtim?", "Cesaret göstermem gereken ama ertelediğim ruhsal bir adım var mı?", "Tutkumu derinleşmek için mi, yoksa sadece yeni bir heyecan aramak için mi kullanıyorum?"]
 notMeanings: ["Ruhsal yolda her şeyi hızla ve hemen deneyimlemen gerektiği anlamına gelmez.", "Sabır ve sessizlik gerektiren pratiklerin sana uygun olmadığı anlamına gelmez.", "Başkalarının inançlarını sorgulamadan çiğneyip geçmen gerektiği anlamına gelmez."]
 lifeSituations: ["Bir atölyeden ya da kitaptan sonra yeni bir meditasyon veya nefes pratiğine başlamak için yanıp tutuşuyorsun.", "Kutsal bir yere ya da doğada uzun bir yürüyüşe çıkmayı planlıyorsun.", "Bir öğretiden diğerine geçip hiçbirinde derinleşemediğini fark ediyorsun.", "İnançların için sesini yükseltmen gereken bir durumla karşılaştın."]
 ---
@@ -9,9 +9,9 @@ Asaların Şövalyesi tarot maneviyat okumasında çıktığında, ruhsal arayı
 
 ## Asaların Şövalyesi'nin Ruhsal Dersi
 
-Bu kartın dersi, maneviyatın yalnızca sessiz ve durağan bir süreç olmadığıdır. Bazen ruh hareket etmek, yola çıkmak ve risk almak ister. Asaların Şövalyesi sana tutkunun ruhsal yolculuğunu ateşleyebileceğini, inançlarını sadece düşünmek yerine yaşamaya davet edildiğini anlatır.
+Bu kartın dersi, maneviyatın yalnızca sessiz ve durağan bir süreç olmadığıdır. Bazen ruh hareket etmek, yola çıkmak ve risk almak ister. Asaların Şövalyesi, tutkunun ruhsal yolculuğunu ateşleyebileceğini ve inançlarını yalnızca düşünmeye değil, yaşamaya davet edildiğini anlatır.
 
-Ancak ders bununla bitmez. Şövalye, sayfanın coşkusu ile kralın olgunluğu arasında duran bir figürdür. Enerjisi yüksektir ama henüz tam ustalaşmamıştır. Bu yüzden kart sana iki şeyi birlikte öğretir: cesaretle başla ve bu ateşi yönlendirmeyi öğren.
+Ancak ders bununla bitmez. Şövalye, Prens'in coşkusu ile Kral'ın olgunluğu arasında duran bir figürdür. Enerjisi yüksektir ama henüz tam ustalaşmamıştır. Bu yüzden kart sana iki şeyi birlikte öğretir: cesaretle başla ve bu ateşi yönlendirmeyi öğren.
 
 ## Sembolizm: Şaha Kalkan At ve Semenderler
 

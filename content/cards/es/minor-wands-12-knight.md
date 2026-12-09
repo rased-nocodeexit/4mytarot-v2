@@ -1,6 +1,6 @@
 ---
 title: Caballero de Varas Tarot: sí o no, persona y sentimientos
-metaDescription: El Caballero de Varas responde sí en el tarot. Cómo es como persona, qué siente quien lo saca y por qué invertido en el amor habla de prisa, no de pasión.
+metaDescription: El Caballero de Varas responde sí en el tarot. Cómo es como persona, qué siente alguien cuando sale y por qué invertido en el amor habla de prisa, no de pasión.
 ---
 ## Simbolismo del Caballero de Varas
 
@@ -10,7 +10,7 @@ La lectura empieza por el caballo: no está trotando ni descansando, sino a punt
 
 ## Caballero de Varas invertido en el amor
 
-Invertido, el Caballero de Varas en el amor suele hablar de prisa más que de pasión. En una pareja puede verse en decisiones tomadas en caliente: proponer vivir juntos al mes de conoceros, reservar un viaje en plena discusión para arreglarlo todo o romper por mensaje y volver dos días después. También puede describir una relación que se alimenta de subidones, donde las reconciliaciones intensas tapan los problemas que nunca se hablan con calma. La carta no condena el vínculo; os invita a bajar del caballo un momento y preguntaros qué queréis construir cuando pase la adrenalina.
+Invertido, el Caballero de Varas en el amor suele hablar de prisa más que de pasión. En una pareja puede verse en decisiones tomadas en caliente: proponer vivir juntos al mes de conocerse, reservar un viaje en plena discusión para arreglarlo todo o romper por mensaje y volver dos días después. También puede describir una relación que se alimenta de subidones, donde las reconciliaciones intensas tapan los problemas que nunca se hablan con calma. La carta no condena el vínculo; invita a bajar del caballo un momento y a preguntarse qué quieren construir los dos cuando pase la adrenalina.
 
 Si no tienes pareja, puede reflejar una racha de citas que empiezan a toda velocidad y desaparecen sin explicación, o una atracción por personas que nunca se quedan. A veces la carta te señala a ti: quizá eres tú quien se aburre en cuanto la relación pide calma. Para ver la otra cara, la lectura al derecho está en [el Caballero de Varas en el amor, entre pasión y aventura](/es/guia/cartas/caballero-de-varas-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertido, puede apuntar a una pasión que va y viene: mucha intensidad seguida 
 
 ## Caballero de Varas: ¿sí o no?
 
-**Sí** – el Caballero de Varas responde con un sí rápido y decidido. Su energía empuja hacia el movimiento, así que encaja con preguntas del tipo «¿Me presento a esa audición?», «¿Acepto el puesto que exige viajar?» o «¿Doy el paso y se lo propongo ya?». Es un sí que premia la iniciativa, aunque también pide que no te saltes los detalles importantes. Invertido, sigue siendo sí, pero con freno de mano: revisa fechas, costes y consecuencias antes de lanzarte, porque el riesgo no está en el objetivo, sino en la prisa. Haz tu consulta en el [tarot de sí o no gratis](/es/tarot-si-o-no/).
+**Sí**. El Caballero de Varas responde con un sí rápido y decidido. Su energía empuja hacia el movimiento, así que encaja con preguntas del tipo «¿Me presento a esa audición?», «¿Acepto el puesto que exige viajar?» o «¿Doy el paso y se lo propongo ya?». Es un sí que premia la iniciativa, aunque también pide que no te saltes los detalles importantes. Invertido, sigue siendo sí, pero con freno de mano: revisa fechas, costes y consecuencias antes de lanzarte, porque el riesgo no está en el objetivo, sino en la prisa. Haz tu consulta en el [tarot de sí o no gratis](/es/tarot-si-o-no/).
 
 ## Caballero de Varas como carta del día
 
@@ -42,7 +42,7 @@ En el terreno del bienestar, el Caballero de Varas indica mucha energía disponi
 
 «Mi pasión me pone en marcha, y mi atención me mantiene en el camino.»
 
-«Puedo avanzar rápido sin dejarme atrás a mí ni a quienes me importan.»
+«Puedo avanzar rápido sin olvidarme de mí ni de quienes me importan.»
 
 ## Preguntas frecuentes sobre el Caballero de Varas
 

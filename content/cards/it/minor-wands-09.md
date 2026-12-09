@@ -1,5 +1,5 @@
 ---
-title: Nove di Bastoni Tarocchi: sì o no, sentimenti e rovesciato
+title: Nove di Bastoni nei tarocchi: sì o no, sentimenti, rovesciato
 metaDescription: Il Nove di Bastoni risponde con un forse: dipende dalle energie che ti restano. Cosa dice come sentimenti, come persona e rovesciato in amore.
 ---
 ## Simbolismo del Nove di Bastoni

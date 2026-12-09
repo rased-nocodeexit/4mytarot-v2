@@ -1,19 +1,19 @@
 ---
-title: L'Imperatrice Tarot nel lavoro: significato e carriera
-metaDescription: L'Imperatrice nei tarocchi del lavoro: progetti che maturano, creatività, colleghi, denaro e il significato al rovescio per la tua carriera.
+title: L'Imperatrice nei tarocchi: lavoro, carriera e significato
+metaDescription: L'Imperatrice nei tarocchi per il lavoro: progetti che maturano, creatività, colleghi, denaro e il significato rovesciato per la tua carriera.
 reflectionQuestions: ["Quale progetto professionale sto nutrendo davvero, e quale invece sto solo spingendo per impazienza?", "In che modo il mio lavoro potrebbe diventare più creativo e meno forzato nei prossimi mesi?", "Sto ricevendo per il mio lavoro un riconoscimento proporzionato a ciò che do?", "Di cosa avrei bisogno per sentirmi di nuovo fertile di idee in ufficio o nella mia attività?"]
 notMeanings: ["Non significa che il successo arriverà senza impegno: il raccolto richiede cura costante.", "Non indica per forza una gravidanza o un congedo: nel lavoro parla di progetti che crescono.", "Non promette un aumento o una cifra precisa: segnala un terreno favorevole, non una garanzia."]
 lifeSituations: ["Un progetto creativo seguito da mesi comincia finalmente a dare risultati visibili.", "Ti propongono di guidare un team giovane che ha bisogno di sostegno più che di ordini.", "Valuti di trasformare una passione manuale o artistica in una fonte di reddito.", "Dopo un periodo di superlavoro senti il bisogno di rallentare per ritrovare le idee."]
 ---
-L'Imperatrice nei tarocchi del lavoro è una delle carte più incoraggianti che tu possa estrarre quando pensi alla tua carriera: annuncia una fase di crescita, di creatività concreta e di progetti che maturano con i loro tempi. Il significato dell'Imperatrice tarot per il lavoro non è quello di una vittoria improvvisa, ma di un raccolto che arriva dopo cura, pazienza e costanza.
+Nei tarocchi sul lavoro, l'Imperatrice è una delle carte più incoraggianti che tu possa estrarre quando pensi alla tua carriera: annuncia una fase di crescita, di creatività concreta e di progetti che maturano con i loro tempi. Il significato dell'Imperatrice nel lavoro non è quello di una vittoria improvvisa, ma di un raccolto che arriva dopo cura, pazienza e costanza.
 
-Se ti chiedi cosa voglia dire questa carta per il tuo impiego, la tua attività o la tua prossima candidatura, qui trovi una lettura dedicata solo all'ambito professionale, compreso il significato al rovescio.
+Se ti chiedi cosa voglia dire questa carta per il tuo impiego, la tua attività o la tua prossima candidatura, qui trovi una lettura dedicata solo all'ambito professionale, compreso il significato rovesciato.
 
-## L'Imperatrice al lavoro: il significato diritto
+## L'Imperatrice al lavoro: il significato dritto
 
 L'Imperatrice è l'Arcano Maggiore numero III. Il tre è il numero della creazione: dall'incontro tra due forze nasce qualcosa di nuovo. Nel lavoro questo si traduce in idee che prendono forma, collaborazioni feconde e attività che si espandono.
 
-Quando appare diritta, la carta ti dice che il terreno è fertile. I tuoi progetti creativi sono pronti a dare frutti, ma solo se continui a nutrirli. La sua energia non è quella dell'ambizione aggressiva: la tua carriera beneficia ora di un approccio più organico, in cui lasci che le cose maturino invece di forzarle.
+Quando appare dritta, la carta ti dice che il terreno è fertile. I tuoi progetti creativi sono pronti a dare frutti, ma solo se continui a nutrirli. La sua energia non è quella dell'ambizione aggressiva: la tua carriera beneficia ora di un approccio più organico, in cui lasci che le cose maturino invece di forzarle.
 
 È una carta particolarmente favorevole per chi lavora nei settori creativi, nella cura delle persone, nel design, nella cucina, nell'agricoltura, nell'insegnamento o in qualunque attività in cui si "fa crescere" qualcosa. Ma vale anche per chi sta in un ufficio: anche un foglio di calcolo può diventare il seme di un progetto più grande.
 
@@ -21,7 +21,7 @@ Quando appare diritta, la carta ti dice che il terreno è fertile. I tuoi proget
 
 Nel mazzo Rider-Waite l'Imperatrice siede su un trono morbido, coperto di cuscini, in mezzo alla natura. Davanti a lei cresce un campo di grano dorato, pronto per la mietitura: è l'immagine più chiara del lavoro che porta frutto. Il grano non cresce in una notte, e nemmeno la tua reputazione professionale.
 
-Alle sue spalle c'è un bosco di cipressi e una cascata che scende verso un ruscello. L'acqua che scorre senza ostacoli rappresenta la creatività che fluisce quando non la blocchi con la paura di sbagliare. Sulla veste sono disegnate melagrane, simbolo di abbondanza e di molti semi: tante idee, tante possibilità.
+Alle sue spalle ci sono un bosco di cipressi e una cascata che scende verso un ruscello. L'acqua che scorre senza ostacoli rappresenta la creatività che fluisce quando non la blocchi con la paura di sbagliare. Sulla veste sono disegnate melagrane, simbolo di abbondanza e di molti semi: tante idee, tante possibilità.
 
 Ai suoi piedi c'è uno scudo a forma di cuore con il simbolo di Venere, e sul capo una corona di dodici stelle. Venere governa la bellezza, il piacere e i valori: nel lavoro ti ricorda che la qualità, l'estetica e la soddisfazione personale contano quanto il fatturato. Lo scettro che tiene in mano indica che questa dolcezza ha anche autorità.
 
@@ -56,7 +56,7 @@ Anche nella gestione del denaro vale l'immagine del campo di grano: mettere da p
 
 ## L'Imperatrice rovesciata nel lavoro
 
-L'Imperatrice al rovescio nel lavoro segnala che il flusso creativo si è interrotto. Potresti sentirti svuotato, senza idee, o avere la sensazione che il tuo impegno non porti più frutti. Spesso la causa non è la mancanza di talento, ma la trascuratezza verso te stesso.
+L'Imperatrice rovesciata nel lavoro segnala che il flusso creativo si è interrotto. Potresti sentirti svuotato, senza idee, o avere la sensazione che il tuo impegno non porti più frutti. Spesso la causa non è la mancanza di talento, ma la trascuratezza verso te stesso.
 
 Questa posizione descrive bene chi dà troppo agli altri senza ricaricarsi: colleghi da sostenere, clienti da accontentare, scadenze che si accumulano. Il giardino interiore resta senz'acqua e la creatività si secca. Può anche indicare un ambiente di lavoro sterile, in cui le tue idee non trovano spazio per crescere.
 

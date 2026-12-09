@@ -1,5 +1,5 @@
 ---
-title: Sobre 4mytarot: quién está detrás y cómo funciona la plataforma
+title: Sobre 4mytarot: quién está detrás y cómo funciona
 metaDescription: 4mytarot está gestionado por Aare Beratung en Selzach, Suiza: cómo funciona la plataforma automatizada de tarot y astrología y qué principios sigue.
 ---
 ### ¿Quién está detrás de 4mytarot?

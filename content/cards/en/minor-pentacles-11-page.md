@@ -16,17 +16,17 @@ For singles, the reversed Page can describe dating that stays theoretical: scrol
 
 ## Page of Pentacles as feelings
 
-When you draw the Page of Pentacles to the question "what do they feel for me?", the card usually points to sincere but cautious interest. The person may be curious about you, take you seriously and want to get to know you properly before saying much. Expect attention to detail rather than grand gestures: remembering your favourite coffee, asking practical questions about your life, offering help with something concrete. To them, this is a slow and serious beginning, not a game.
+When you draw the Page of Pentacles for the question "what do they feel for me?", the card usually points to sincere but cautious interest. The person may be curious about you, take you seriously and want to get to know you properly before saying much. Expect attention to detail rather than grand gestures: remembering your favorite coffee, asking practical questions about your life, offering help with something concrete. To them, this is a slow and serious beginning, not a game.
 
-Reversed, the Page can suggest feelings that are present but unfocused. They like you, yet they are distracted by work, studies or their own insecurity, and they may not know what they want yet. Treat this as a tendency to reflect on, not as a reading of someone's private thoughts.
+Reversed, the Page can suggest feelings that are present but unfocused. They like you, yet they are distracted by work, studies or their own insecurity, and they may not know what they want yet. Treat this as a possibility to reflect on, not as a reading of someone's private thoughts.
 
 ## Page of Pentacles: yes or no?
 
-**Yes** – the Page of Pentacles says yes, though it is the yes of a beginning rather than a finished result. It supports questions about learning and first steps: "Should I sign up for the evening course?", "Is it worth applying for the traineeship?", "Should I start saving a fixed amount each month?" The answer rests on effort, so the card works best when you are prepared to practise. Reversed, it still leans yes but warns that the opportunity needs commitment; if you start, plan how you will keep going. You can ask your own question through the [one-card yes or no tarot](/en/yes-no-tarot/).
+**Yes** – the Page of Pentacles says yes, though it is the yes of a beginning rather than a finished result. It supports questions about learning and first steps: "Should I sign up for the evening course?", "Is it worth applying for the traineeship?", "Should I start saving a fixed amount each month?" The answer rests on effort, so the card works best when you are prepared to practice. Reversed, it still leans yes but warns that the opportunity needs commitment; if you start, plan how you will keep going. You can ask your own question through the [one-card yes or no tarot](/en/yes-no-tarot/).
 
 ## Page of Pentacles as your card of the day
 
-As your card of the day, the Page of Pentacles favours small, concrete learning. An email may offer a webinar, a colleague may show you a shortcut, or you might notice a skill you have wanted to pick up for years. Pay attention to opportunities that look modest; this card rarely arrives with fanfare. One practical action: spend twenty focused minutes today on something you are bad at but want to get better at, and write down one thing you learned. Tomorrow you can see what the next morning brings with the [free daily card](/en/daily-card/).
+As your card of the day, the Page of Pentacles favors small, concrete learning. An email may offer a webinar, a colleague may show you a shortcut, or you might notice a skill you have wanted to pick up for years. Pay attention to opportunities that look modest; this card rarely arrives with fanfare. One practical action: spend twenty focused minutes today on something you are bad at but want to get better at, and write down one thing you learned. Tomorrow you can see what the new day brings with the [free daily card](/en/daily-card/).
 
 ## Page of Pentacles as a person
 
@@ -36,11 +36,11 @@ Their shadow side shows as perfectionism or procrastination: researching endless
 
 ## Page of Pentacles for health and wellbeing
 
-For wellbeing, the Page of Pentacles is about starting simple habits and giving them time. It favours learning about your body in a practical way, such as trying a beginner's yoga class, learning to cook a few nourishing meals or tracking how much you actually sleep. The card discourages dramatic overnight programmes; a habit you can repeat on a tired Tuesday is worth more than a plan you abandon in a week. Notice whether you study health topics more than you practise them. Treat the card as an invitation to reflect, not as medical guidance; if you have concerns about your health, see a doctor.
+For wellbeing, the Page of Pentacles is about starting simple habits and giving them time. It favors learning about your body in a practical way, such as trying a beginner's yoga class, learning to cook a few nourishing meals or tracking how much you actually sleep. The card discourages dramatic overnight programmes; a habit you can repeat on a tired Tuesday is worth more than a plan you abandon in a week. Notice whether you study health topics more than you practice them. Treat the card as an invitation to reflect, not as medical guidance; if you have concerns about your health, see a doctor.
 
 ## Page of Pentacles affirmation
 
-"I am allowed to be a beginner, and every small step I practise becomes solid ground."
+"I am allowed to be a beginner, and every small step I practice becomes solid ground."
 
 "I take good care of the opportunity in my hands."
 
@@ -56,4 +56,4 @@ The [Ace of Pentacles](/en/lexicon/ace-of-pentacles-tarot-lexikon/) is the seed:
 
 ### How should I decide when the Page of Pentacles comes up?
 
-In decision questions the Page suggests choosing the option that lets you learn, even if it looks slower or less impressive. It favours a trial period, a small test or a course before a big commitment. Reversed, it may ask whether you are avoiding a decision by gathering more and more information. More on this is in [the Page of Pentacles in decisions](/en/guide/cards/page-of-pentacles-tarot-decision/).
+In decision questions, the Page suggests choosing the option that lets you learn, even if it looks slower or less impressive. It favors a trial period, a small test or a course before a big commitment. Reversed, it may ask whether you are avoiding a decision by gathering more and more information. More on this is in [the Page of Pentacles in decisions](/en/guide/cards/page-of-pentacles-tarot-decision/).

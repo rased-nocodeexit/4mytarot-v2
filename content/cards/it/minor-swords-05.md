@@ -1,5 +1,5 @@
 ---
-title: Cinque di Spade Tarocchi: litigi, persona e sì o no
+title: Cinque di Spade nei tarocchi: litigi, persona e sì o no
 metaDescription: Il Cinque di Spade tende al no: una vittoria che costa troppo. Cosa rivela rovesciato in amore, come persona e quando si cerca la pace dopo un litigio.
 ---
 ## Simbolismo del Cinque di Spade
@@ -12,7 +12,7 @@ Le spade appartengono all'elemento aria: pensiero, parole, giudizio. Il cinque, 
 
 Rovesciato, il Cinque di Spade in amore descrive spesso il momento in cui la guerra si è stancata da sola. In una coppia può essere il giorno dopo una lite feroce, quando nessuno dei due ha più voglia di ripetere gli stessi argomenti e qualcuno manda un messaggio che dice soltanto "parliamone con calma". La carta invita a cogliere quell'apertura senza trasformarla in un nuovo round: chiedere scusa per il tono, anche se sul contenuto sei ancora convinto di aver ragione, è già un passo.
 
-Può però indicare anche ferite che restano sotto la superficie: una pace firmata in fretta, senza chiarire niente, in cui uno dei due cede solo per sfinimento. Per chi è single, il rovesciato riguarda spesso il bilancio di vecchie storie finite male. Forse ti accorgi che negli ultimi rapporti cercavi soprattutto di vincere le discussioni, e ora vuoi qualcosa di diverso. Per il significato dritto e i consigli pratici c'è la guida [il Cinque di Spade in amore](/it/guida/carte/cinque-di-spade-tarot-amore/).
+Può però indicare anche ferite che restano sotto la superficie: una pace firmata in fretta, senza chiarire niente, in cui uno dei due cede solo per sfinimento. Per chi è single, il rovesciato riguarda spesso il bilancio di vecchie storie finite male. Forse ti accorgi che negli ultimi rapporti cercavi soprattutto di vincere le discussioni, e ora vuoi qualcosa di diverso. Per il significato dritto e i consigli pratici c'è la guida al [Cinque di Spade in amore](/it/guida/carte/cinque-di-spade-tarot-amore/).
 
 ## Cinque di Spade come sentimenti
 

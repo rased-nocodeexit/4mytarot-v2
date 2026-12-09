@@ -1111,7 +1111,7 @@ const suitNamesByLanguage: Record<string, Record<TarotSuit, string>> = {
   es: { major: "Arcanos Mayores", wands: "Bastos", cups: "Copas", swords: "Espadas", pentacles: "Oros" },
   it: { major: "Arcani Maggiori", wands: "Bastoni", cups: "Coppe", swords: "Spade", pentacles: "Denari" },
   fr: { major: "Arcanes Majeurs", wands: "Bâtons", cups: "Coupes", swords: "Épées", pentacles: "Deniers" },
-  tr: { major: "Büyük Arkana", wands: "Asalar", cups: "Kupalar", swords: "Kılıçlar", pentacles: "Pentakller" },
+  tr: { major: "Büyük Arkana", wands: "Asalar", cups: "Kupalar", swords: "Kılıçlar", pentacles: "Tılsımlar" },
 };
 
 // Localized element names by language

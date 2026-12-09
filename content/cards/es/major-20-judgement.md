@@ -1,5 +1,5 @@
 ---
-title: El Juicio Tarot: invertido en el amor, carta del año y sí o no
+title: El Juicio Tarot: invertido en el amor y sí o no
 metaDescription: El Juicio responde sí, pero pide una respuesta tuya. Qué dice como sentimientos y carta del año, y qué significa invertido en el amor si el pasado pesa.
 ---
 ## Simbolismo de El Juicio
@@ -10,7 +10,7 @@ La trompeta es una llamada que llega desde fuera, pero solo despierta a quien es
 
 ## El Juicio invertido en el amor
 
-Invertido, El Juicio en el amor suele señalar una conversación que se evita o una herida que se sigue cobrando. En pareja puede ser la discusión que vuelve una y otra vez con el mismo fondo, o ese «acuérdate de lo que hiciste» que aparece cada vez que hay tensión. También puede reflejar una decisión aplazada durante meses, como irse a vivir juntos o reconocer que la relación necesita un cambio de rumbo. La carta pregunta qué estáis juzgando todavía y si ese juicio os deja avanzar.
+Invertido, El Juicio en el amor suele señalar una conversación que se evita o una herida que se sigue cobrando. En pareja puede ser la discusión que vuelve una y otra vez con el mismo fondo, o ese «acuérdate de lo que hiciste» que aparece cada vez que hay tensión. También puede reflejar una decisión aplazada durante meses, como irse a vivir juntos o reconocer que la relación necesita un cambio de rumbo. La carta pregunta qué siguen juzgando los dos y si ese juicio los deja avanzar.
 
 Para quien está sin pareja, la carta invertida a menudo habla de medir a cada persona nueva con la vara de la última relación, o de un juicio muy duro hacia uno mismo: «cuando cambie esto, entonces estaré listo». Un ejercicio útil es escribir qué le sigues reprochando al pasado y qué de eso ya no depende de ti. Sobre la carta al derecho, lee [El Juicio en el amor: renacimiento y segundas oportunidades](/es/guia/cartas/el-juicio-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta apunta a sentimientos mezclados con culpa, reproche o arrepe
 
 ## El Juicio: ¿sí o no?
 
-**Sí** – El Juicio responde que sí, aunque es un sí que pide algo de ti: contestar a la llamada. La carta apoya los planes que nacen de una revisión honesta de lo vivido y no de un impulso. Invertida, la respuesta se mantiene afirmativa, pero con condiciones: primero conviene cerrar un asunto pendiente o dejar de posponer lo que ya sabes que quieres. Va muy bien con preguntas sobre segundas oportunidades, como «¿Retomo los estudios que dejé?» o «¿Le doy otra oportunidad a esta amistad?». Plantea la tuya en el [tarot de sí o no](/es/tarot-si-o-no/).
+**Sí**. El Juicio responde que sí, aunque es un sí que pide algo de ti: contestar a la llamada. La carta apoya los planes que nacen de una revisión honesta de lo vivido y no de un impulso. Invertido, la respuesta se mantiene afirmativa, pero con condiciones: primero conviene cerrar un asunto pendiente o dejar de posponer lo que ya sabes que quieres. Va muy bien con preguntas sobre segundas oportunidades, como «¿Retomo los estudios que dejé?» o «¿Le doy otra oportunidad a esta amistad?». Plantea la tuya en el [tarot de sí o no](/es/tarot-si-o-no/).
 
 ## El Juicio como carta del día
 

@@ -1,12 +1,12 @@
 ---
 title: Chinese Zodiac Ox: Personality, Love and Years
-metaDescription: The Chinese zodiac Ox in depth: steady character, stubborn streak, best and difficult love matches, work and money, all Ox years from 1925 to 2021 and the Ox in 2026.
+metaDescription: The Chinese zodiac Ox: steady character, stubborn streak, love matches, work and money, all Ox years from 1925 to 2021, and the Ox in 2026 and 2027.
 ---
-The Ox is the Chinese zodiac's symbol of patience and endurance, the sign that keeps ploughing the field long after others have gone home. Oxen value reliability over flash, and their quiet strength becomes visible over years rather than minutes.
+The Ox is the Chinese zodiac's symbol of patience and endurance, the sign that keeps plowing the field long after others have gone home. Oxen value reliability over flash, and their quiet strength becomes visible over years rather than minutes.
 
 ### Character and strengths
 
-An Ox prefers to do one thing properly instead of five things halfway. This is the colleague who reads the whole contract, the friend who turns up with tools when you move house, the neighbour who has watered the same garden every evening for a decade. Oxen rarely talk about their plans in advance; they simply follow through.
+An Ox prefers to do one thing properly instead of five things halfway. This is the colleague who reads the whole contract, the friend who shows up with tools when you move, the neighbor who has watered the same garden every evening for a decade. Oxen rarely talk about their plans in advance; they simply follow through.
 
 What people tend to appreciate about the Ox:
 
@@ -17,7 +17,7 @@ What people tend to appreciate about the Ox:
 
 ### The shadow side of steadiness
 
-The Ox's firmness can turn into stubbornness. Once an Ox has decided how something should be done, convincing them otherwise can feel like pushing a wall. Change that arrives suddenly, such as a reorganised team or a last-minute change of holiday plans, can make them withdraw or dig in.
+The Ox's firmness can turn into stubbornness. Once an Ox has decided how something should be done, convincing them otherwise can feel like pushing a wall. Change that arrives suddenly, such as a reorganized team or a last-minute change of vacation plans, can make them withdraw or dig in.
 
 Oxen also tend to swallow frustration for a long time and then release it all at once. Learning to name small irritations early, before they pile up, is one of the most helpful habits this sign can build. It also helps to remember that rest is not laziness: an Ox who never pauses eventually runs out of strength.
 
@@ -27,13 +27,13 @@ The Ox loves in a practical, devoted way. Grand declarations are rare; instead y
 
 The site lists the [Rat](/en/chinese-zodiac/rat/), the [Snake](/en/chinese-zodiac/snake/) and the [Rooster](/en/chinese-zodiac/rooster/) as the Ox's best matches. The Rat brings ideas and social energy, while the Ox provides the stable ground those ideas need. With the Snake there is a shared preference for depth, privacy and careful decisions. The Rooster's love of order and precision fits the Ox's own sense of structure, so daily life together tends to run smoothly.
 
-Difficult matches for the Ox are the Tiger, the Dragon, the Horse and the Goat. The Tiger and the Horse want speed and freedom, which can feel chaotic to an Ox. The Dragon likes to take centre stage, and the Ox does not like being directed. With the Goat, the difference lies in temperament: emotional spontaneity meets steady routine. To see how a specific pairing plays out, try the [Chinese zodiac comparison](/en/chinese-zodiac-comparison/).
+Difficult matches for the Ox are the Tiger, the Dragon, the Horse and the Goat. The Tiger and the Horse want speed and freedom, which can feel chaotic to an Ox. The Dragon likes to take center stage, and the Ox does not like being directed. With the Goat, the difference lies in temperament: emotional spontaneity meets steady routine. To see how a specific pairing plays out, try the [Chinese zodiac comparison](/en/chinese-zodiac-comparison/).
 
 ### Work and money
 
 The Ox does well in roles that reward persistence and care: engineering, agriculture, craftsmanship, medicine, accounting, construction, administration or any job with long-term responsibility. They work best with clear expectations and enough time to do things thoroughly, and they are often the backbone of a team without seeking the spotlight.
 
-Financially, Oxen are cautious and consistent. They build wealth through regular saving rather than risky bets. The flip side is a reluctance to spend even when it would make life easier, so a conscious budget for enjoyment can be a healthy counterweight.
+Financially, Oxen are cautious and consistent. They build wealth through regular saving rather than risky bets. The flip side is a reluctance to spend even when it would make life easier, so setting aside a budget just for enjoyment can be a healthy counterweight.
 
 ### Ox years and elements
 
@@ -53,7 +53,7 @@ The next Ox year after 2021 falls in 2033. Keep in mind that each Chinese year s
 
 ### The Ox in 2026, the Year of the Fire Horse
 
-The Fire Horse year runs from 17 February 2026 to 5 February 2027; the Fire Goat takes over the next day. On this site the Horse is one of the Ox's difficult signs, and the fast, fiery mood of the year can feel at odds with the Ox's measured pace. That tension can be useful: it may show you where flexibility would serve you better than holding on. Consider which routines still support you and which ones you keep mostly out of habit. For a combined view of your western and Chinese signs, the [East-West compatibility analysis](/en/compatibility-analysis/) is a good next step.
+The Fire Horse year runs from 17 February 2026 to 5 February 2027; the Fire Goat takes over the next day. On this site the Horse is one of the Ox's difficult signs, and the fast, fiery mood of the year can feel at odds with the Ox's measured pace. That tension can be useful: it may show you where flexibility would serve you better than holding on. Consider which routines still support you and which ones you keep mostly out of habit. For a combined view of your Western and Chinese signs, the [East-West compatibility analysis](/en/compatibility-analysis/) is a good next step.
 
 ### The Ox in the Year of the Fire Goat 2027
 

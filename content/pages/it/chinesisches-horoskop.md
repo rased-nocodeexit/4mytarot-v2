@@ -45,7 +45,7 @@ Dodici animali per cinque elementi danno sessanta combinazioni. La stessa combin
 
 ### Perché l'anno inizia con il Capodanno cinese
 
-L'oroscopo cinese segue il calendario lunisolare, e l'anno nuovo comincia con il Capodanno cinese, che cade tra il 21 gennaio e il 20 febbraio. Chi è nato in quelle settimane deve controllare la data esatta: chi è nato il 10 febbraio 2026, per esempio, appartiene ancora al Serpente di Legno del 2025.
+L'oroscopo cinese segue il calendario lunisolare, e l'anno nuovo comincia con il Capodanno cinese, che cade tra il 21 gennaio e il 20 febbraio. Se sei nato in quelle settimane, controlla la data esatta: chi è nato il 10 febbraio 2026, per esempio, appartiene ancora al Serpente di Legno del 2025.
 
 ### Il 2026 e il 2027
 

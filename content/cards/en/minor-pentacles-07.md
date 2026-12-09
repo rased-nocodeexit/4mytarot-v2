@@ -1,6 +1,6 @@
 ---
 title: Seven of Pentacles Tarot: Feelings, Yes/No & Love Reversed
-metaDescription: The Seven of Pentacles answers maybe: the harvest is not ready yet. See what it means as feelings, as a person and reversed in love when patience runs thin.
+metaDescription: The Seven of Pentacles answers maybe: the harvest is not ready yet. See what it means as feelings, as a person and reversed in love, when patience runs thin.
 ---
 ## Seven of Pentacles symbolism: what the card shows
 
@@ -26,7 +26,7 @@ Reversed, the card can hint at impatience or uncertainty: the person may feel th
 
 ## Seven of Pentacles as your card of the day
 
-As a card of the day, the Seven of Pentacles asks you to step back for a moment rather than push harder. You may be tempted to check results over and over today: the inbox, the bank balance, the statistics of a long project. The card suggests a different rhythm. Take ten minutes to look at one long-term effort, perhaps a savings plan, a skill you are learning or a friendship you are building, and write down what has grown since you started and what you would change. Then return to work with that clearer view. A new prompt waits for you tomorrow in the [one-card daily draw](/en/daily-card/).
+As a card of the day, the Seven of Pentacles asks you to step back for a moment rather than push harder. You may be tempted to check results over and over today: the inbox, the bank balance, the numbers on a long-running project. The card suggests a different rhythm. Take ten minutes to look at one long-term effort, perhaps a savings plan, a skill you are learning or a friendship you are building, and write down what has grown since you started and what you would change. Then return to work with that clearer view. A new prompt waits for you tomorrow in the [one-card daily draw](/en/daily-card/).
 
 ## Seven of Pentacles as a person
 
@@ -34,7 +34,7 @@ As a person, the Seven of Pentacles describes a patient strategist: someone who 
 
 ## Seven of Pentacles for health and wellbeing
 
-In terms of wellbeing, the Seven of Pentacles speaks about habits that take time to show their effect. New routines, such as a steadier sleep schedule, regular movement or a calmer evening, rarely change how you feel within a week, and the card encourages you not to drop them too early. It also suggests looking honestly at what you have been doing: which habits nourish you and which only keep you busy. Rest counts as part of the growing season, not as a gap in it. Nothing in this card replaces medical advice, so take any concern about your health to a doctor.
+In terms of wellbeing, the Seven of Pentacles speaks of habits that take time to show their effect. New routines, such as a steadier sleep schedule, regular movement or a calmer evening, rarely change how you feel within a week, and the card encourages you not to drop them too early. It also suggests looking honestly at what you have been doing: which habits nourish you and which only keep you busy. Rest counts as part of the growing season, not as a gap in it. Nothing in this card replaces medical advice, so take any concern about your health to a doctor.
 
 ## Seven of Pentacles affirmation
 
@@ -50,7 +50,7 @@ People often ask this when they feel stuck. The card does not tell you to quit. 
 
 ### What does the Seven of Pentacles mean with the Eight of Pentacles?
 
-The two are neighbours in the suit, and together they describe a natural sequence. The Seven pauses to assess; the [Eight of Pentacles](/en/lexicon/eight-of-pentacles-tarot-lexikon/) rolls up its sleeves and works on the details. Side by side, they often suggest that your review is done and it is time to commit to steady practice, for example in training, a craft or a business you are building step by step.
+The two are neighbors in the suit, and together they describe a natural sequence. The Seven pauses to assess; the [Eight of Pentacles](/en/lexicon/eight-of-pentacles-tarot-lexikon/) rolls up its sleeves and works on the details. Side by side, they often suggest that your review is done and it is time to commit to steady practice, for example in training, a craft or a business you are building step by step.
 
 ### How long does the Seven of Pentacles take as a timing card?
 

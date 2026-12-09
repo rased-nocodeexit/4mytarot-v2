@@ -10,9 +10,9 @@ Nadie rema con prisa y nadie mira atrás. La escena habla de un traslado, de dej
 
 ## Seis de Espadas invertido en el amor
 
-Invertido, el Seis de Espadas en el amor suele mostrar un viaje que no termina de empezar. En pareja puede reflejar que habéis decidido dejar atrás una mala época, por ejemplo después de una crisis de confianza, pero que una y otra vez volvéis al mismo tema, como si la barca diera media vuelta. También puede describir un cambio práctico que se aplaza: la mudanza juntos, la conversación con la familia, el cambio de rutina que ambos sabéis necesario.
+Invertido, el Seis de Espadas en el amor suele mostrar un viaje que no termina de empezar. En pareja puede reflejar que han decidido dejar atrás una mala época, por ejemplo después de una crisis de confianza, pero que una y otra vez vuelven al mismo tema, como si la barca diera media vuelta. También puede describir un cambio práctico que se aplaza: la mudanza juntos, la conversación con la familia, el cambio de rutina que ambos saben necesario.
 
-Si estás sin pareja, la carta puede apuntar a que sigues anclado en la orilla anterior: comparas cada cita con tu ex, vuelves a leer viejos mensajes o mantienes un contacto que te impide cerrar. No hace falta cortar de golpe; basta con decidir hacia dónde quieres remar y dar una primera palada. El significado al derecho lo explica [el Seis de Espadas en el amor: sanar y empezar una etapa nueva](/es/guia/cartas/seis-de-espadas-tarot-amor/).
+Si estás sin pareja, la carta puede apuntar a que sigues anclado o anclada en la orilla anterior: comparas cada cita con tu ex, vuelves a leer viejos mensajes o mantienes un contacto que te impide cerrar. No hace falta cortar de golpe; basta con decidir hacia dónde quieres remar y dar una primera palada. El significado al derecho lo explica [el Seis de Espadas en el amor: sanar y empezar una etapa nueva](/es/guia/cartas/seis-de-espadas-tarot-amor/).
 
 ## Seis de Espadas como sentimientos
 

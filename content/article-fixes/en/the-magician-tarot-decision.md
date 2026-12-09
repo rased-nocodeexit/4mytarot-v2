@@ -1,6 +1,6 @@
 ---
 title: The Magician Tarot Decision: Yes or No and How to Choose
-metaDescription: The Magician tarot in a decision leans clearly toward yes. Learn what the card says about your choice, upright and reversed, and how to act on it.
+metaDescription: In a tarot decision, The Magician leans clearly toward yes. Learn what the card says about your choice, upright and reversed, and how to act on it.
 reflectionQuestions: ["Which of my skills, contacts or resources am I overlooking while I wait to feel ready?", "If I trusted my own ability completely, which option would I pick today?", "Is my decision driven by a clear intention, or by a wish to control how others see me?", "What is the smallest concrete action that would turn this decision from an idea into something real?"]
 notMeanings: ["It does not mean success is guaranteed without effort; the card shows tools, not finished results.", "It does not mean you should decide alone and ignore good advice from others.", "It does not mean any choice will work out simply because you want it badly enough."]
 lifeSituations: ["You are weighing whether to launch a side project or freelance offer you have been planning for months.", "You have two job offers and keep asking for one more opinion instead of choosing.", "You want to pitch an idea at work but doubt whether your skills are good enough.", "You are deciding whether to sign up for a course, a move or a commitment that would stretch you."]
@@ -15,7 +15,7 @@ The yes comes with a condition, though. The Magician does not promise that thing
 
 ## What the Card Shows: Tools on the Table
 
-In the Rider-Waite image, the Magician stands behind a table holding a wand raised toward the sky with his right hand while his left hand points to the earth. This gesture is often summed up as "as above, so below": he is the link between an idea and its physical result. In a decision, that means your job is to connect what you intend with what you do.
+In the Rider-Waite image, The Magician stands behind a table holding a wand raised toward the sky with his right hand while his left hand points to the earth. This gesture is often summed up as "as above, so below": he is the link between an idea and its physical result. In a decision, that means your job is to connect what you intend with what you do.
 
 On the table lie the four suit symbols: a wand for fire and drive, a cup for water and feeling, a sword for air and thought, and a pentacle for earth and practical means. None of them is missing. The card is telling you that your choice can draw on passion, emotional honesty, clear thinking and real-world resources at the same time.
 
@@ -27,7 +27,7 @@ Upright, The Magician tells you the period of gathering information is over. You
 
 It also asks for focus. The Magician holds one wand, not four. If you are trying to keep every option open, the card invites you to pick the path where your particular mix of talents counts most. A good question to ask is: "Which option lets me use what I am actually good at?"
 
-Finally, the upright card favours action over announcement. Decide, then take a visible first step soon after, so the decision becomes something you are doing rather than something you are still thinking about.
+Finally, the upright card favors action over announcement. Decide, then take a visible first step soon after, so the decision becomes something you are doing rather than something you are still thinking about.
 
 ## Typical Decision Situations for The Magician
 
@@ -61,4 +61,4 @@ Finally, keep your intention clean. Ask whether your choice is something you cou
 
 ## What The Magician Asks of You Now
 
-When this card appears in a decision spread, it is less a forecast and more a mirror. It reflects back a person who has been preparing for longer than they realise. Treat the reading as a prompt for self-reflection rather than a guarantee, and let it remind you that the choice, and the first step after it, are in your hands.
+When this card appears in a decision spread, it is less a forecast and more a mirror. It reflects back a person who has been preparing for longer than they realize. Treat the reading as a prompt for self-reflection rather than a guarantee, and let it remind you that the choice, and the first step after it, are in your hands.

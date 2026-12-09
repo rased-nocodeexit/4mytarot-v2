@@ -30,11 +30,11 @@ En carte du jour, Le Pape te suggère d'apprendre de quelqu'un ou de transmettre
 
 ## Le Pape en tant que personne
 
-En tant que personne, Le Pape représente quelqu'un qui transmet : enseignant, mentor, formatrice, responsable d'association, ou simplement l'ami qui connaît toujours la bonne démarche administrative. Cette personne aime les cadres clairs, respecte les engagements et accorde de l'importance à la loyauté envers un groupe, une famille, une communauté. Ses forces : la patience pédagogique, la fiabilité morale, le sens du rituel qui rassemble. Son ombre : le dogmatisme, le jugement envers ceux qui vivent autrement, ou la difficulté à remettre en question ce qu'elle a appris. Si la carte te décrit, elle te demande lesquelles de tes convictions sont vraiment les tiennes.
+En tant que personne, Le Pape représente quelqu'un qui transmet : enseignant, mentor, formatrice, responsable d'association, ou simplement l'ami qui connaît toujours la bonne démarche administrative. Cette personne aime les cadres clairs, respecte les engagements et accorde de l'importance à la loyauté envers un groupe, une famille, une communauté. Ses forces : la patience pédagogique, la fiabilité morale, le sens du rituel qui rassemble. Sa part d'ombre : le dogmatisme, le jugement envers ceux qui vivent autrement, ou la difficulté à remettre en question ce qu'elle a appris. Si la carte te décrit, elle te demande lesquelles de tes convictions sont vraiment les tiennes.
 
 ## Le Pape : santé et bien-être
 
-Pour le bien-être, Le Pape valorise les repères éprouvés : des rituels réguliers, des conseils fiables, des pratiques transmises comme la méditation, la marche ou un repas pris en famille. Il peut t'inviter à demander de l'aide plutôt que de tout chercher par toi-même sur internet, et à suivre un programme encadré plutôt qu'à improviser. Son ombre, ici, serait de t'imposer des règles strictes qui ne correspondent ni à ton corps ni à ton rythme. La carte t'aide à réfléchir à tes habitudes, rien de plus ; pour tout ce qui touche à ta santé, l'avis d'un médecin passe avant elle.
+Pour le bien-être, Le Pape valorise les repères éprouvés : des rituels réguliers, des conseils fiables, des pratiques transmises comme la méditation, la marche ou un repas pris en famille. Il peut t'inviter à demander de l'aide plutôt que de tout chercher par toi-même sur internet, et à suivre un programme encadré plutôt qu'à improviser. Sa part d'ombre, ici, serait de t'imposer des règles strictes qui ne correspondent ni à ton corps ni à ton rythme. La carte t'aide à réfléchir à tes habitudes, rien de plus ; pour tout ce qui touche à ta santé, l'avis d'un médecin passe avant elle.
 
 ## Le Pape comme carte de l'année
 

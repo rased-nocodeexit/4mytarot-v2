@@ -1,5 +1,5 @@
 ---
-title: Cavaliere di Spade Tarocchi: rovesciato in amore e sì o no
+title: Cavaliere di Spade nei tarocchi: rovesciato in amore
 metaDescription: Il Cavaliere di Spade dà un forse: la risposta arriva in fretta, ma va verificata. Cosa dice come sentimenti, come persona e rovesciato in amore.
 ---
 ## Simbolismo del Cavaliere di Spade

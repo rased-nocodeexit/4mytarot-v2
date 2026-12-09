@@ -27,7 +27,7 @@ Ogni segno ha la sua pagina descrittiva nella panoramica dei [12 segni dello zod
 
 L'ordine non è casuale. Lo zodiaco tropicale, quello degli oroscopi, è agganciato alle stagioni dell'emisfero nord: l'Ariete apre la primavera, il Cancro l'estate, la Bilancia l'autunno, il Capricorno l'inverno. Molti significati tradizionali nascono da qui. L'Ariete ha l'impeto del germoglio che spunta, la Vergine la cura del raccolto, i Pesci la dissoluzione di fine inverno prima che il ciclo ricominci.
 
-Un altro schema utile è l'alternanza: i segni si susseguono sempre nello stesso ritmo di elementi, fuoco, terra, aria, acqua, e poi da capo. Ariete (fuoco), Toro (terra), Gemelli (aria), Cancro (acqua), Leone (fuoco), e così via. Se ricordi questo ritmo, puoi ricavare l'elemento di qualunque segno contando la sua posizione.
+Un altro schema utile è l'alternanza: i segni si susseguono sempre con lo stesso ritmo di elementi: fuoco, terra, aria, acqua, e poi da capo. Ariete (fuoco), Toro (terra), Gemelli (aria), Cancro (acqua), Leone (fuoco), e così via. Se ricordi questo ritmo, puoi ricavare l'elemento di qualunque segno contando la sua posizione.
 
 ## I quattro elementi: fuoco, terra, aria, acqua
 
@@ -61,9 +61,9 @@ Ogni segno ha un pianeta "governatore" che ne colora il significato. Nell'astrol
 - Giove governa Sagittario e Pesci
 - Saturno governa Capricorno e Acquario
 
-Dopo la scoperta dei pianeti esterni, l'astrologia moderna ha assegnato Plutone allo Scorpione, Urano all'Acquario e Nettuno ai Pesci, mentre molti astrologi tengono anche i governatori classici. Non devi scegliere un campo: basta sapere che quando leggi "lo Scorpione è governato da Plutone" si tratta di un'aggiunta del Novecento.
+Dopo la scoperta dei pianeti esterni, l'astrologia moderna ha assegnato Plutone allo Scorpione, Urano all'Acquario e Nettuno ai Pesci, mentre molti astrologi tengono anche i governatori classici. Non devi per forza schierarti: basta sapere che quando leggi "lo Scorpione è governato da Plutone" si tratta di un'aggiunta del Novecento.
 
-## Segno solare, luna e ascendente
+## Segno solare, segno lunare e ascendente
 
 Quando dici "sono Bilancia" parli del segno solare, cioè della posizione del Sole il giorno in cui sei nato. È solo uno dei tasselli di un tema natale. Altri due sono molto usati:
 
@@ -76,7 +76,7 @@ Questo spiega perché due persone dello stesso segno solare possano sembrare mol
 
 Ogni tanto torna la notizia che "i segni sono cambiati" e che esiste un tredicesimo segno, l'Ofiuco. C'è un fondo di verità, ma la conclusione è sbagliata.
 
-Le *costellazioni* sono gruppi di stelle di grandezza diversa, e il Sole in effetti attraversa anche quella dell'Ofiuco, all'incirca tra fine novembre e metà dicembre. I *segni* dello zodiaco tropicale, invece, sono dodici settori uguali misurati a partire dall'equinozio di primavera, non dalle stelle. A causa della precessione degli equinozi, una lenta oscillazione dell'asse terrestre, segni e costellazioni oggi non coincidono più: lo scarto è ormai di quasi un segno intero rispetto a circa duemila anni fa. L'astrologia occidentale ha scelto di restare legata alle stagioni, quindi le date dei segni non sono cambiate e l'Ofiuco non ne fa parte. L'astrologia siderale, diffusa soprattutto in India, usa invece un sistema allineato alle stelle.
+Le *costellazioni* sono figure di stelle di dimensioni diverse, e il Sole in effetti attraversa anche quella dell'Ofiuco, all'incirca tra fine novembre e metà dicembre. I *segni* dello zodiaco tropicale, invece, sono dodici settori uguali misurati a partire dall'equinozio di primavera, non dalle stelle. A causa della precessione degli equinozi, una lenta oscillazione dell'asse terrestre, segni e costellazioni oggi non coincidono più: lo scarto è ormai di quasi un segno intero rispetto a circa duemila anni fa. L'astrologia occidentale ha scelto di restare legata alle stagioni, quindi le date dei segni non sono cambiate e l'Ofiuco non ne fa parte. L'astrologia siderale, diffusa soprattutto in India, usa invece un sistema allineato alle stelle.
 
 ## Elementi compatibili
 

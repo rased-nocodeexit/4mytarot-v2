@@ -1,16 +1,16 @@
 ---
 title: Chinese Zodiac Rat: Personality, Love and Years
-metaDescription: The Chinese zodiac Rat explained: quick-witted character, shadow side, love matches, work style, all Rat years from 1924 to 2032 and the Rat in the 2026 Fire Horse year.
+metaDescription: The Chinese zodiac Rat: quick-witted character, shadow side, love matches, work and money, all Rat years from 1924 to 2032, and the Rat in 2026 and 2027.
 ---
 The Rat opens the cycle of the Chinese zodiac, and that first place suits it: Rats notice opportunities before anyone else has looked up. Resourceful, alert and sociable, this sign is about reading a situation quickly and making the most of whatever is at hand.
 
 ### Character and strengths
 
-Rats are practical thinkers with a talent for improvising. If the train is cancelled, the Rat has already found the bus connection, booked the last seat and messaged the group chat. They are good listeners in conversation, partly out of genuine curiosity and partly because they collect information the way other people collect souvenirs.
+Rats are practical thinkers with a talent for improvising. If the train is canceled, the Rat has already found the bus connection, booked the last seat and messaged the group chat. They are good listeners in conversation, partly out of genuine curiosity and partly because they collect information the way other people collect souvenirs.
 
 Typical strengths include:
 
-- **Quick judgement:** they size up people and options fast and rarely freeze under pressure.
+- **Quick judgment:** they size up people and options fast and rarely freeze under pressure.
 - **Thrift and foresight:** a Rat tends to keep a reserve, whether that is savings, spare batteries or a plan B.
 - **Charm in company:** at a dinner party, the Rat is often the one who connects two guests who turn out to have something in common.
 - **Loyalty to their inner circle:** once you belong, a Rat will go out of their way for you.
@@ -23,7 +23,7 @@ Many Rats also find it hard to switch off. A useful question for this sign is no
 
 ### Love and relationships
 
-In love, Rats are attentive and protective. They remember the small details, like your favourite café or the name of your difficult colleague, and they show affection by solving problems for you. What they need in return is a partner who is open with them; secrecy unsettles the Rat more than almost anything else.
+In love, Rats are attentive and protective. They remember the small details, like your favorite café or the name of your difficult colleague, and they show affection by solving problems for you. What they need in return is a partner who is open with them; secrecy unsettles the Rat more than almost anything else.
 
 On this site, the Rat's best matches are the [Dragon](/en/chinese-zodiac/dragon/), the [Monkey](/en/chinese-zodiac/monkey/) and the [Ox](/en/chinese-zodiac/ox/). The Dragon brings big vision and confidence, which the Rat's practical sense can turn into something real. With the Monkey, the attraction is mental: two quick minds that enjoy plans, jokes and clever solutions. The Ox offers the steadiness the Rat often lacks, a calm anchor for a busy head.
 
@@ -60,7 +60,7 @@ The Fire Horse year began on 17 February 2026 and runs until the Fire Goat year 
 
 The Year of the Fire Goat begins on 6 February 2027 and ends on 25 January 2028, taking over from the Fire Horse, whose year lasts until 5 February 2027. For the Rat, one demanding year gives way to another of a different kind. Tradition counts the Rat and the Goat as a "harm" pairing, a relation that is less about open conflict than about small misunderstandings and crossed expectations. It echoes what this page already says: the Goat is among the Rat's more difficult matches.
 
-What could that look like? The Goat year tends to move at a slower, softer pace, with more weight on mood, care and home. Your speed and directness may sometimes meet a world that wants to take its time. Instead of reading this as a bad omen, you can treat it as a prompt to notice where quick judgement leaves out how someone feels.
+What could that look like? The Goat year tends to move at a slower, softer pace, with more weight on mood, care and home. Your speed and directness may sometimes meet a world that wants to take its time. Instead of reading this as a bad omen, you can treat it as a prompt to notice where quick judgment leaves out how someone feels.
 
 In love and close relationships, the theme may be tone rather than content. A Rat often means well when solving a partner's problem in two minutes, but in a gentle year it might be more welcome simply to listen first. At work, the Goat's emphasis on cooperation can reward the Rat who shares information instead of keeping it to itself. Your old habit of keeping a reserve may also need a new object: this year, the reserve worth building might be time and rest rather than another plan B.
 

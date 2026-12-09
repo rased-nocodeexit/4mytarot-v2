@@ -1,18 +1,18 @@
 ---
-title: Asaların Onlusu Tarot: Evet mi Hayır mı, Duygular ve Ters Aşk
+title: Asaların Onlusu: Evet mi Hayır mı, Duygular ve Ters Aşk
 metaDescription: Asaların Onlusu evet/hayır sorusunda hayıra yakındır. Duygular, sağlık ve ters aşkta yükün paylaşılmaya başlaması üzerine sakin bir yorum.
 ---
 ## Asaların Onlusu kartının sembolleri
 
 Pamela Colman Smith'in 1909'da çizdiği klasik Rider-Waite-Smith destesinde Asaların Onlusu, on asayı kollarına toplamış, öne doğru eğilerek yürüyen bir adamı gösterir. Asalar o kadar kalabalık bir demet oluşturur ki adamın yüzü neredeyse arkalarında kaybolur; önündeki yolu göremeden ilerler. Uzakta ise evler, belki de varmak istediği yer görünür.
 
-Bu sahnede her ayrıntı bir uyarı taşır. Adamın hedefi uzak değildir; sorun yön değil, taşıma biçimidir. Asaları dengeli bir şekilde değil, kucak dolusu ve zorlanarak tutar: Tek tek alındığında makul olan sorumluluklar, bir arada taşınınca insanı büker. Ateş elementi burada coşku değil, tükenmeye yakın bir yanma halidir. On sayısı da bir döngünün tamamlandığını gösterir; Asaların Ası'ndaki ilk kıvılcım bu noktada bir yüke dönüşmüştür. Kart, varış noktasına bu haliyle ulaşmanın gerçekten mümkün olup olmadığını düşünmeye davet eder.
+Bu sahnede her ayrıntı bir uyarı taşır. Adamın hedefi uzak değildir; sorun yön değil, taşıma biçimidir. Asaları dengeli bir şekilde değil, kucak dolusu ve zorlanarak tutar: Tek tek alındığında makul olan sorumluluklar, bir arada taşınınca insanı büker. Ateş elementi burada coşku değil, tükenmeye yakın bir yanma hâlidir. On sayısı da bir döngünün tamamlandığını gösterir; Asaların Ası'ndaki ilk kıvılcım bu noktada bir yüke dönüşmüştür. Kart, varış noktasına bu hâliyle ulaşmanın gerçekten mümkün olup olmadığını düşünmeye davet eder.
 
 ## Ters Asaların Onlusu aşkta
 
 Ters Asaların Onlusu aşkta iki farklı hikâye anlatabilir. Birincisinde yük nihayet yere bırakılır: Bir çift, ev işlerini, faturaları ya da aileye bakmayı yıllardır tek bir kişinin üstlendiğini fark eder ve paylaşımı yeniden konuşur. Bu konuşma rahatsız edici olabilir ama ilişkiye nefes aldırır. İkincisinde ise yük o kadar ağırlaşmıştır ki biri sessizce "artık yeter" noktasına gelir; şikâyet etmeyi bırakmak bazen barış değil, uzaklaşma işaretidir.
 
-Bekarlar için ters kart, aşka yer açamayacak kadar dolu bir hayatı gösterebilir: uzayan mesailer, aile sorumlulukları, bitmeyen projeler. Ya da yeni birine, eski ilişkiden kalan ve hiç bırakılmamış duyguları devretme eğilimini. Biriyle tanışmadan önce takvimde gerçekten boş bir akşam yaratmak bile bir başlangıçtır. Kartın ilişkilerdeki düz anlamını [Asaların Onlusu aşk yorumu](/tr/rehber/kartlar/asalarin-onlusu-tarot-ask/) yazısında okuyabilirsin.
+Bekârlar için ters kart, aşka yer açamayacak kadar dolu bir hayatı gösterebilir: uzayan mesailer, aile sorumlulukları, bitmeyen projeler. Ya da yeni birine, eski ilişkiden kalan ve hiç bırakılmamış duyguları devretme eğilimini. Biriyle tanışmadan önce takvimde gerçekten boş bir akşam yaratmak bile bir başlangıçtır. Kartın ilişkilerdeki düz anlamını [Asaların Onlusu aşk yorumu](/tr/rehber/kartlar/asalarin-onlusu-tarot-ask/) yazısında okuyabilirsin.
 
 ## Asaların Onlusu duygular olarak
 
@@ -22,7 +22,7 @@ Ters gelirse kart, kişinin bu yükün farkına vardığını ve bir şeyleri b�
 
 ## Asaların Onlusu: evet mi hayır mı?
 
-**Hayır** – Asaların Onlusu, şu anki haliyle bu planın sana fazla geldiğini düşündürür. Kartta adam hedefe yürüyor ama önünü göremiyor; yeni bir sorumluluğa evet demek o demete bir asa daha eklemek anlamına gelebilir. Ters geldiğinde cevap yine hayırdır, ama tonu yumuşar: Bir şeyi bırakırsan ya da paylaşırsan, ileride aynı soru başka bir cevap alabilir. Kart en iyi "Bu ek görevi almalı mıyım?", "Bir proje daha üstlenmeli miyim?" gibi sorulara cevap verir. Sorunu [evet hayır tarot](/tr/evet-hayir-tarot/) aracında tek kartla sorabilirsin.
+**Hayır** – Asaların Onlusu, şu anki hâliyle bu planın sana fazla geldiğini düşündürür. Kartta adam hedefe yürüyor ama önünü göremiyor; yeni bir sorumluluğa evet demek o demete bir asa daha eklemek anlamına gelebilir. Ters geldiğinde cevap yine hayırdır, ama tonu yumuşar: Bir şeyi bırakırsan ya da paylaşırsan, ileride aynı soru başka bir cevap alabilir. Kart en iyi "Bu ek görevi almalı mıyım?", "Bir proje daha üstlenmeli miyim?" gibi sorulara cevap verir. Sorunu [evet hayır tarot](/tr/evet-hayir-tarot/) aracında tek kartla sorabilirsin.
 
 ## Günün kartı olarak Asaların Onlusu
 
@@ -30,7 +30,7 @@ Günün kartı olarak Asaların Onlusu, bugün yapılacaklar listenin gerçekçi
 
 ## Kişi olarak Asaların Onlusu
 
-Kişi olarak Asaların Onlusu, herkesin güvendiği ama kimsenin yükünü sormadığı birini anlatır. Bu kişi çalışkandır, sorumluluk sahibidir ve verdiği sözü tutmak için gece yarısına kadar oturmaktan çekinmez. Ailede de iş yerinde de "o halleder" denen kişidir. Gücü azminde ve sadakatindedir. Gölge tarafı ise "hayır" diyememek, kontrolü bırakamamak ve yorgunluğunu bir kahramanlık nişanı gibi taşımaktır. Zamanla bu kişi sevdiği işlerden bile keyif alamaz hale gelebilir, çünkü her şey yapılması gereken bir göreve dönüşmüştür. Bu kart seni anlatıyorsa, bırakmanın da öğrenilebilir bir beceri olduğunu hatırlatır.
+Kişi olarak Asaların Onlusu, herkesin güvendiği ama kimsenin yükünü sormadığı birini anlatır. Bu kişi çalışkandır, sorumluluk sahibidir ve verdiği sözü tutmak için gece yarısına kadar oturmaktan çekinmez. Ailede de iş yerinde de "o halleder" denen kişidir. Gücü azminde ve sadakatindedir. Gölge tarafı ise "hayır" diyememek, kontrolü bırakamamak ve yorgunluğunu bir kahramanlık nişanı gibi taşımaktır. Zamanla bu kişi sevdiği işlerden bile keyif alamaz hâle gelebilir, çünkü her şey yapılması gereken bir göreve dönüşmüştür. Bu kart seni anlatıyorsa, bırakmanın da öğrenilebilir bir beceri olduğunu hatırlatır.
 
 ## Asaların Onlusu: sağlık ve iyi oluş
 

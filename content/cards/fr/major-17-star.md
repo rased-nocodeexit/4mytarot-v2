@@ -1,6 +1,6 @@
 ---
 title: L'Étoile Tarot : carte de l'année, sentiments et oui ou non
-metaDescription: L'Étoile répond oui avec douceur. En sentiments, en tant que personne, carte de l'année, et pourquoi inversée en amour elle invite à raviver l'espoir.
+metaDescription: L'Étoile répond oui avec douceur. Son sens en sentiments, comme carte de l'année, et pourquoi, inversée en amour, elle invite à raviver l'espoir.
 ---
 ## Symbolisme de L'Étoile
 
@@ -30,7 +30,7 @@ L'Étoile en carte du jour te propose une journée plus légère. Remarque ce qu
 
 ## L'Étoile en tant que personne
 
-En tant que personne, L'Étoile décrit quelqu'un de lumineux sans être bruyant. Cette personnalité inspire par sa sincérité et sa capacité à garder espoir après des épreuves qu'elle évoque rarement. Elle encourage les autres, voit leur potentiel avant eux et crée autour d'elle une atmosphère apaisante. Souvent créative, elle a besoin de sens dans ce qu'elle fait. Son ombre : un idéalisme qui la rend vulnérable aux déceptions, une tendance à donner sans recevoir ou à fuir les aspects concrets de la vie. Si la carte te correspond, elle te demande si tu prends autant soin de toi que des autres.
+En tant que personne, L'Étoile décrit quelqu'un de lumineux sans être bruyant. Cette personnalité inspire par sa sincérité et sa capacité à garder espoir après des épreuves qu'elle évoque rarement. Elle encourage les autres, voit leur potentiel avant eux et crée autour d'elle une atmosphère apaisante. Souvent créative, elle a besoin de sens dans ce qu'elle fait. Sa part d'ombre : un idéalisme qui la rend vulnérable aux déceptions, une tendance à donner sans recevoir ou à fuir les aspects concrets de la vie. Si la carte te correspond, elle te demande si tu prends autant soin de toi que des autres.
 
 ## L'Étoile : santé et bien-être
 
@@ -38,7 +38,7 @@ Sur le plan du bien-être, L'Étoile accompagne volontiers les phases de récup�
 
 ## L'Étoile comme carte de l'année
 
-Une année sous L'Étoile ressemble souvent à une éclaircie. Après une période agitée, elle favorise la reconstruction, la confiance retrouvée et les projets qui ont du sens, notamment créatifs ou tournés vers les autres. Les progrès y sont parfois lents, mais ils sont solides. Pour connaître ta carte de l'année, additionne ton jour de naissance, ton mois de naissance et l'année concernée, puis additionne les chiffres du résultat jusqu'à arriver à 22 ou moins ; le 22 correspond au Mat (0). En 2027, L'Étoile ne revient qu'à une seule date de naissance, le 30 décembre : 30 + 12 + 2027 = 2069, puis 2 + 0 + 6 + 9 = 17.
+Une année sous L'Étoile ressemble souvent à une éclaircie. Après une période agitée, elle favorise la reconstruction, la confiance retrouvée et les projets qui ont du sens, notamment créatifs ou tournés vers les autres. Les progrès y sont parfois lents, mais ils sont solides. Pour connaître ta carte de l'année, additionne ton jour de naissance, ton mois de naissance et l'année concernée, puis additionne les chiffres du résultat jusqu'à arriver à 22 ou moins ; le 22 correspond au Mat (0). En 2027, L'Étoile ne correspond qu'à une seule date de naissance, le 30 décembre : 30 + 12 + 2027 = 2069, puis 2 + 0 + 6 + 9 = 17.
 
 ## Affirmation de L'Étoile
 

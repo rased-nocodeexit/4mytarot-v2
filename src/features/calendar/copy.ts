@@ -403,17 +403,17 @@ const en: CalendarCopy = {
     phases: {
       newMoon: {
         name: 'New moon',
-        text: 'The Moon stands between Earth and Sun and stays invisible. Many treat this dark phase like a blank page: a moment to pause and set an intention without having to prove anything yet.',
-        question: 'What do I want to tend consciously over the next four weeks?',
+        text: 'The Moon stands between Earth and Sun and cannot be seen. Many treat this dark phase like a blank page: a moment to pause and set an intention without having to prove anything yet.',
+        question: 'What do I want to nurture consciously over the next four weeks?',
       },
       waxingCrescent: {
         name: 'Waxing crescent',
-        text: 'The first thin sliver appears in the evening sky. Symbolically the phase of first steps: ideas take shape but are still tender.',
+        text: 'The first thin sliver appears in the evening sky. Symbolically, this is the phase of first steps: ideas take shape but are still tender.',
         question: 'Which small step would make my intention visible today?',
       },
       firstQuarter: {
         name: 'First quarter',
-        text: 'Half of the disc is lit. In the image of the lunar cycle a moment of decision: where resistance shows up, you see what really matters to you.',
+        text: 'Half of the disc is lit. Symbolically, a moment of decision: where resistance shows up, you see what really matters to you.',
         question: 'What am I holding on to even though it slows me down?',
       },
       waxingGibbous: {
@@ -423,7 +423,7 @@ const en: CalendarCopy = {
       },
       fullMoon: {
         name: 'Full moon',
-        text: 'Sun and Moon face each other and the whole disc shines. Symbolically a moment of clarity: feelings and connections stand out more sharply.',
+        text: 'Sun and Moon face each other and the whole disc shines. Symbolically, a moment of clarity: feelings and connections stand out more sharply.',
         question: 'What has become clear to me over the past two weeks?',
       },
       waningGibbous: {
@@ -433,17 +433,17 @@ const en: CalendarCopy = {
       },
       lastQuarter: {
         name: 'Last quarter',
-        text: 'Half of the disc is lit again, this time the other side. An image for taking stock and clearing up.',
+        text: 'Half of the disc is lit again, this time the other side. A time for taking stock and clearing out.',
         question: 'What can I close or let go of?',
       },
       waningCrescent: {
         name: 'Waning crescent',
-        text: 'Only a fine sliver remains in the morning sky. Symbolically the quiet time before a new beginning: rest, look back, allow emptiness.',
+        text: 'Only a fine sliver remains in the morning sky. Symbolically, the quiet time before a new beginning: rest, look back, make room for stillness.',
         question: 'What am I grateful for in this cycle?',
       },
     },
     signsTitle: 'The Moon in the twelve signs',
-    signsIntro: 'Every two to three days the Moon changes sign. In astrology the sign colours the mood – use it as inspiration, not as a rule.',
+    signsIntro: 'Every two to three days the Moon changes sign. In astrology, the sign colors the mood – use it as inspiration, not as a rule.',
     signs: {
       aries: {
         text: 'Drive and directness. Impulses come quickly – a good moment to notice them before you act.',
@@ -454,11 +454,11 @@ const en: CalendarCopy = {
         question: 'What gives me a sense of security right now?',
       },
       gemini: {
-        text: 'Curiosity, conversation and many thoughts at once. Good for writing ideas down and letting conversations echo.',
+        text: 'Curiosity, conversation and many thoughts at once. Good for writing ideas down and letting conversations sink in.',
         question: 'Which question is on my mind the most?',
       },
       cancer: {
-        text: 'In its own sign the Moon stands for feelings, home and care. A moment to listen inwards.',
+        text: 'In its own sign the Moon stands for feelings, home and care. A moment to turn inward and listen.',
         question: 'Where and with whom do I feel at home?',
       },
       leo: { text: 'Expression, warmth and the wish to be seen.', question: 'What would I like to show that I usually hold back?' },
@@ -467,7 +467,7 @@ const en: CalendarCopy = {
       scorpio: { text: 'Depth, intensity and honesty with yourself.', question: 'Which feeling do I want to admit to myself honestly?' },
       sagittarius: { text: 'Wide horizons, questions of meaning and an appetite for the new.', question: 'What gives my everyday life meaning right now?' },
       capricorn: { text: 'Structure, responsibility and long-term goals.', question: 'Which goal deserves my patience today?' },
-      aquarius: { text: 'Freedom, ideas, community and a fresh view from outside.', question: 'Where would I like to do something differently than usual?' },
+      aquarius: { text: 'Freedom, ideas, community and a fresh view from outside.', question: 'Where would I like to break with my usual routine?' },
       pisces: { text: 'Imagination, compassion and dreams.', question: 'What are my dreams or daydreams showing me right now?' },
     },
     voidTitle: 'What is a void-of-course Moon?',
@@ -483,7 +483,7 @@ const en: CalendarCopy = {
       {
         question: 'What does the Moon sign of a day mean?',
         answer:
-          'The Moon travels through all twelve signs in about 27.3 days and changes sign every two to three days. In astrology the sign colours the mood of the day. We use it as a prompt for self-reflection – with a question for your journal.',
+          'The Moon travels through all twelve signs in about 27.3 days and changes sign every two to three days. In astrology, the sign colors the mood of the day. We use it as a prompt for self-reflection – with a question for your journal.',
       },
       {
         question: 'What does void of course mean?',
@@ -511,13 +511,13 @@ const en: CalendarCopy = {
     hubMetaDescription:
       'Which planets are retrograde right now? Every retrograde from Mercury to Pluto with dates, times and zodiac signs – calculated astronomically.',
     hubIntro:
-      'Mercury retrograde – hardly any configuration is better known. Here you can see which planets are retrograde right now and when the next phases begin and end, calculated to the minute.',
+      'Mercury retrograde – few astrological phases are better known. Here you can see which planets are retrograde right now and when the next phases begin and end, calculated to the minute.',
     yearTitle: (y) => `Retrograde planets ${y}`,
     yearMetaTitle: (y) => `Retrograde Planets ${y}: Mercury Retrograde & All Dates`,
     yearMetaDescription: (y) =>
       `Mercury retrograde ${y} and every other retrograde: dates, times, signs and degrees from Mercury to Pluto – calculated astronomically.`,
     yearIntro: (y) =>
-      `Every retrograde phase of ${y} at a glance – including those that began the year before or end the year after. With the retrograde and direct stations, zodiac sign and degree.`,
+      `Every retrograde phase of ${y} at a glance – including those that began the year before or end the year after. Including the retrograde and direct stations, zodiac sign and degree.`,
     nowTitle: 'Retrograde right now',
     nowNone: 'No planet is retrograde at the moment.',
     until: 'until',
@@ -539,7 +539,7 @@ const en: CalendarCopy = {
       },
       mars: {
         name: 'Mars',
-        note: 'Drive and assertion. Retrograde roughly every 26 months for a little over two months – an image of energy turned inwards: rethink strategies rather than push ahead.',
+        note: 'Drive and assertiveness. Retrograde roughly every 26 months for a little over two months – an image of energy turned inwards: rethink strategies rather than push ahead.',
       },
       jupiter: {
         name: 'Jupiter',
@@ -549,17 +549,17 @@ const en: CalendarCopy = {
         name: 'Saturn',
         note: 'Structure, responsibility, time. Retrograde for about four and a half months a year – time to look honestly at commitments and limits.',
       },
-      uranus: { name: 'Uranus', note: 'Change and freedom. Retrograde for about five months a year – a look at where you want to free yourself inwardly.' },
+      uranus: { name: 'Uranus', note: 'Change and freedom. Retrograde for about five months a year – a chance to ask where you would like more inner freedom.' },
       neptune: {
         name: 'Neptune',
-        note: 'Imagination, intuition, longing. Retrograde for around five months a year – an image for sorting ideals from illusions.',
+        note: 'Imagination, intuition, longing. Retrograde for around five months a year – a symbol for telling ideals from illusions.',
       },
       pluto: {
         name: 'Pluto',
         note: 'Depth and transformation. Retrograde for five to six months every year – a reason to think about what you would like to transform.',
       },
     },
-    overviewTitle: (y) => `Overview ${y}`,
+    overviewTitle: (y) => `${y} at a glance`,
     tableCaption: (y) => `Retrograde phases in ${y}: start and end for each planet`,
     th: { planet: 'Planet', retrograde: 'Stations retrograde', direct: 'Stations direct' },
     stationRetrograde: 'Retrograde from',
@@ -574,7 +574,7 @@ const en: CalendarCopy = {
       {
         question: 'What does “Mercury retrograde” mean?',
         answer:
-          'Seen from Earth, Mercury appears to move backwards for about three weeks, three or four times a year. Astrologically it is a phase for review: reread texts, clarify agreements, pick up what was left undone. An image for reflection, not a warning.',
+          'Seen from Earth, Mercury appears to move backwards for about three weeks, three or four times a year. Astrologically it is a phase for review: reread texts, clarify agreements, pick up what was left undone. A prompt for reflection, not a warning.',
       },
       {
         question: 'Do planets really move backwards?',
@@ -693,7 +693,7 @@ const es: CalendarCopy = {
     signs: {
       aries: {
         text: 'Impulso y franqueza. Los impulsos llegan rápido: buen momento para notarlos antes de actuar.',
-        question: '¿Por qué quiero dar la cara hoy?',
+        question: '¿Qué quiero defender hoy?',
       },
       taurus: {
         text: 'Calma, sensualidad y constancia. Una invitación a ir más despacio y fijarte en lo que te sostiene.',
@@ -729,7 +729,7 @@ const es: CalendarCopy = {
       {
         question: '¿Qué significa el signo lunar de un día?',
         answer:
-          'La Luna recorre los doce signos en unos 27,3 días y cambia de signo cada dos o tres días. En astrología el signo tiñe el ambiente del día. Lo usamos como impulso para la autorreflexión, con una pregunta para tu diario.',
+          'La Luna recorre los doce signos en unos 27,3 días y cambia de signo cada dos o tres días.  En astrología el signo tiñe el ambiente del día. Lo usamos como punto de partida para la autorreflexión, con una pregunta para tu diario.',
       },
       {
         question: '¿Qué significa «vacía de curso»?',
@@ -747,7 +747,7 @@ const es: CalendarCopy = {
           'Muchos calendarios usan otra zona horaria (por ejemplo UTC u hora de EE. UU.) o definen la Luna vacía de curso de otra manera. Nuestras horas son para Europa Central, horario de verano incluido.',
       },
     ],
-    ctaTitle: 'Trae tu pregunta',
+    ctaTitle: '¿Tienes una pregunta?',
     ctaText: 'La Luna marca el ambiente; las cartas aportan imágenes. Saca cartas sobre lo que te ocupa ahora.',
     ctaButton: 'Empezar una tirada',
   },
@@ -771,7 +771,7 @@ const es: CalendarCopy = {
     whatText: [
       'Vistos desde la Tierra, los planetas a veces parecen detenerse y recorrer el zodiaco hacia atrás durante un tiempo. Es un efecto óptico: la Tierra adelanta a un planeta exterior en su órbita – o es adelantada por Mercurio y Venus – y el ángulo de visión cambia.',
       'El momento en que un planeta parece quedarse quieto y dar la vuelta se llama estación: primero la estación retrógrada y, semanas o meses después, la estación directa. Las fechas de esta página se calculan astronómicamente.',
-      'En astrología las fases retrógradas se consideran tiempos de revisión. Las entendemos como un impulso para reflexionar, no como una predicción: nada tiene que salir mal solo porque Mercurio esté retrógrado.',
+      'En astrología las fases retrógradas se consideran tiempos de revisión.  Las entendemos como una invitación a reflexionar, no como una predicción: nada tiene por qué salir mal solo porque Mercurio esté retrógrado.',
     ],
     planetsTitle: 'Los planetas y sus retrogradaciones',
     planets: {
@@ -897,26 +897,26 @@ const it: CalendarCopy = {
       },
       waxingCrescent: {
         name: 'Luna crescente',
-        text: 'La prima sottile falce compare nel cielo della sera. Simbolicamente la fase dei primi passi: le idee prendono forma, ma sono ancora delicate.',
+        text: 'La prima sottile falce compare nel cielo della sera. Simbolicamente è la fase dei primi passi: le idee prendono forma, ma sono ancora delicate.',
         question: 'Quale piccolo passo renderebbe visibile oggi la mia intenzione?',
       },
       firstQuarter: {
         name: 'Primo quarto',
-        text: 'Metà del disco è illuminata. Nell’immagine del ciclo lunare un momento di scelta: dove emerge una resistenza si vede che cosa conta davvero per te.',
+        text: 'Metà del disco è illuminata. Nell’immagine del ciclo lunare è un momento di scelta: dove emerge una resistenza si vede che cosa conta davvero per te.',
         question: 'A che cosa mi aggrappo anche se mi frena?',
       },
       waxingGibbous: {
-        name: 'Gibbosa crescente',
-        text: 'La Luna è quasi piena. Una fase per regolare: verificare, rifinire, perseverare.',
+        name: 'Luna gibbosa crescente',
+        text: 'La Luna è quasi piena. Una fase per mettere a punto: verificare, rifinire, perseverare.',
         question: 'Che cosa ha ancora bisogno di un ultimo ritocco prima che io lo lasci andare?',
       },
       fullMoon: {
         name: 'Luna piena',
-        text: 'Sole e Luna si fronteggiano e tutto il disco risplende. Simbolicamente un momento di chiarezza: emozioni e legami emergono con più nitidezza.',
+        text: 'Sole e Luna si fronteggiano e tutto il disco risplende. Simbolicamente è un momento di chiarezza: emozioni e legami emergono con più nitidezza.',
         question: 'Che cosa mi è diventato chiaro nelle ultime due settimane?',
       },
       waningGibbous: {
-        name: 'Gibbosa calante',
+        name: 'Luna gibbosa calante',
         text: 'La luce comincia a diminuire. Una fase per condividere e riordinare: lascia che ciò che hai vissuto si sedimenti.',
         question: 'Quale intuizione vorrei condividere con qualcuno?',
       },
@@ -927,7 +927,7 @@ const it: CalendarCopy = {
       },
       waningCrescent: {
         name: 'Luna calante',
-        text: 'Resta solo una sottile falce nel cielo del mattino. Simbolicamente il tempo quieto prima di un nuovo inizio: riposare, guardare indietro, accogliere il vuoto.',
+        text: 'Resta solo una sottile falce nel cielo del mattino. Simbolicamente è il tempo quieto prima di un nuovo inizio: riposare, guardare indietro, accogliere il vuoto.',
         question: 'Per che cosa sono grato in questo ciclo?',
       },
     },
@@ -951,12 +951,12 @@ const it: CalendarCopy = {
         question: 'Dove e con chi mi sento a casa?',
       },
       leo: { text: 'Espressione, calore e il desiderio di essere visti.', question: 'Che cosa vorrei mostrare che di solito trattengo?' },
-      virgo: { text: 'L’attenzione va all’ordine, ai dettagli e alla vita quotidiana.', question: 'Quale piccola abitudine mi fa bene e quale non più?' },
+      virgo: { text: 'L’attenzione va all’ordine, ai dettagli e alla vita quotidiana.', question: 'Quale piccola abitudine mi fa bene e quale non me ne fa più?' },
       libra: { text: 'Relazioni, equilibrio e bellezza passano in primo piano.', question: 'Dove desidero più equilibrio tra dare e ricevere?' },
       scorpio: { text: 'Profondità, intensità e onestà con te stesso.', question: 'Quale emozione voglio ammettere sinceramente a me stesso?' },
       sagittarius: { text: 'Orizzonti ampi, domande di senso e voglia di novità.', question: 'Che cosa dà senso alla mia quotidianità ora?' },
       capricorn: { text: 'Struttura, responsabilità e obiettivi a lungo termine.', question: 'Quale obiettivo merita oggi la mia pazienza?' },
-      aquarius: { text: 'Libertà, idee, comunità e uno sguardo fresco da fuori.', question: 'Dove vorrei fare qualcosa di diverso dal solito?' },
+      aquarius: { text: 'Libertà, idee, comunità e uno sguardo nuovo dall’esterno.', question: 'Dove vorrei fare qualcosa di diverso dal solito?' },
       pisces: { text: 'Fantasia, compassione e sogni.', question: 'Che cosa mi mostrano ora i miei sogni o le mie fantasticherie?' },
     },
     voidTitle: 'Che cos’è la Luna fuori corso?',
@@ -982,7 +982,7 @@ const it: CalendarCopy = {
       {
         question: 'Il calendario lunare può dirmi che cosa succederà?',
         answer:
-          'No. Mostra dove si trova la Luna. Il significato è simbolico: intendiamo astrologia e tarocchi come uno specchio dei tuoi pensieri, non come previsione. Per questioni di salute, denaro o diritto non sostituisce una consulenza professionale.',
+          'No. Mostra dove si trova la Luna. Il significato è simbolico: intendiamo astrologia e tarocchi come uno specchio dei tuoi pensieri, non come previsione. Per questioni di salute, finanziarie o legali non sostituisce una consulenza professionale.',
       },
       {
         question: 'Perché gli orari differiscono da altri calendari?',
@@ -990,7 +990,7 @@ const it: CalendarCopy = {
           'Molti calendari usano un altro fuso orario (per esempio UTC o l’ora degli USA) o definiscono la Luna fuori corso in modo diverso. I nostri orari valgono per l’Europa centrale, ora legale compresa.',
       },
     ],
-    ctaTitle: 'Porta la tua domanda',
+    ctaTitle: 'Fai la tua domanda alle carte',
     ctaText: "La Luna dà l'atmosfera, le carte aggiungono immagini. Pesca le carte su ciò che ti sta a cuore adesso.",
     ctaButton: 'Inizia una lettura',
   },
@@ -1088,28 +1088,28 @@ const fr: CalendarCopy = {
   navMoonCalendar: 'Calendrier lunaire',
   navRetrogrades: 'Planètes rétrogrades',
   months: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
-  timeNote: "Toutes les heures en heure d'Europe centrale (Zurich, CET/CEST), calculées astronomiquement.",
+  timeNote: "Toutes les heures sont données à l'heure d'Europe centrale (Zurich, CET/CEST) et calculées astronomiquement.",
   related: {
     title: 'Continuer la découverte',
     moonSigns: ['Signes lunaires', 'Ce que ton signe lunaire dit de ton monde émotionnel.'],
     horoscopes: ['Horoscopes', 'Horoscope du jour et de la semaine pour les douze signes.'],
-    reading: ['Tirage de tarot', 'Tire des cartes pour ta question et réfléchis-y.'],
+    reading: ['Tirage de tarot', 'Tire les cartes sur ta question et prends le temps d’y réfléchir.'],
     moonCalendar: ['Calendrier lunaire', 'Phases et signes lunaires pour chaque jour.'],
     retrogrades: ['Planètes rétrogrades', 'Quand Mercure, Vénus et les autres sont rétrogrades.'],
   },
   moon: {
     hubTitle: 'Calendrier lunaire',
-    hubMetaTitle: (y) => `Calendrier lunaire ${y} : phases, pleine lune, signes`,
+    hubMetaTitle: (y) => `Calendrier lunaire ${y} : phases, pleine lune, signes`,
     hubMetaDescription:
-      "La Lune aujourd'hui et chaque jour : phase, signe lunaire, heures de pleine et de nouvelle lune, calculées astronomiquement, avec des pistes de réflexion.",
+      "La Lune aujourd'hui et chaque jour : phase, signe lunaire, heures de pleine et de nouvelle lune, calculées astronomiquement, avec des pistes de réflexion.",
     hubIntro:
-      "Où se trouve la Lune aujourd'hui, quand aura lieu la prochaine pleine lune, quel signe traverse-t-elle ? Notre calendrier lunaire est calculé astronomiquement et t'invite à utiliser le cycle lunaire comme un miroir de tes humeurs et de tes intentions.",
+      "Où se trouve la Lune aujourd'hui, quand aura lieu la prochaine pleine lune, quel signe traverse-t-elle ? Notre calendrier lunaire est calculé astronomiquement et t'invite à utiliser le cycle lunaire comme un miroir de tes humeurs et de tes intentions.",
     monthTitle: (m, y) => `Calendrier lunaire ${m} ${y}`,
-    monthMetaTitle: (m, y) => `Calendrier lunaire ${m} ${y} : phases et signes`,
+    monthMetaTitle: (m, y) => `Calendrier lunaire ${m} ${y} : phases et signes`,
     monthMetaDescription: (m, y) =>
-      `Calendrier lunaire de ${m} ${y} : pleines et nouvelles lunes à l'heure près, signe lunaire du jour et Lune hors cours, calculés astronomiquement.`,
+      `Calendrier lunaire ${m} ${y} : pleines et nouvelles lunes à l'heure près, signe lunaire du jour et Lune vide de course, calculés astronomiquement.`,
     monthIntro: (m, y) =>
-      `Toutes les phases et tous les signes lunaires de ${m} ${y}, jour après jour. Les phases principales sont indiquées avec leur heure exacte ; changements de signe et Lune hors cours figurent dans la dernière colonne.`,
+      `Toutes les phases et tous les signes lunaires en ${m} ${y}, jour après jour. Les phases principales sont indiquées avec leur heure exacte ; les changements de signe et la Lune vide de course figurent dans la dernière colonne.`,
     todayTitle: "La Lune aujourd'hui",
     phase: 'Phase lunaire',
     sign: 'Signe lunaire',
@@ -1117,15 +1117,15 @@ const fr: CalendarCopy = {
     nextFull: 'Prochaine pleine lune',
     nextNew: 'Prochaine nouvelle lune',
     question: 'Une question pour ton journal',
-    mainPhasesTitle: (m, y) => `Les phases principales de ${m} ${y}`,
+    mainPhasesTitle: (m, y) => `Les phases principales en ${m} ${y}`,
     phaseInSign: (p, s) => `${p} en ${s}`,
     tableTitle: (m, y) => `La Lune en ${m} ${y}, jour après jour`,
-    tableCaption: (m, y) => `Phase lunaire, illumination et signe lunaire pour chaque jour de ${m} ${y}`,
-    th: { day: 'Jour', phase: 'Phase lunaire', sign: 'Signe lunaire', notes: 'Changement et hors cours' },
+    tableCaption: (m, y) => `Phase lunaire, illumination et signe lunaire, jour par jour, en ${m} ${y}`,
+    th: { day: 'Jour', phase: 'Phase lunaire', sign: 'Signe lunaire', notes: 'Changement de signe et Lune vide de course' },
     enters: 'Entre en',
-    voidFrom: 'Hors cours dès',
+    voidFrom: 'Vide de course dès',
     currentMonthTitle: (m, y) => `Calendrier lunaire ${m} ${y}`,
-    openMonth: (m, y) => `Tout le mois : ${m} ${y}`,
+    openMonth: (m, y) => `Tout le mois : ${m} ${y}`,
     prevMonth: 'Mois précédent',
     nextMonth: 'Mois suivant',
     monthsOfYear: (y) => `Tous les mois de ${y}`,
@@ -1135,165 +1135,165 @@ const fr: CalendarCopy = {
     phases: {
       newMoon: {
         name: 'Nouvelle lune',
-        text: "La Lune se trouve entre la Terre et le Soleil et reste invisible. Beaucoup vivent cette phase sombre comme une page blanche : un moment pour s'arrêter et formuler une intention, sans rien devoir prouver encore.",
-        question: 'Que veux-je cultiver consciemment au cours des quatre prochaines semaines ?',
+        text: "La Lune se trouve entre la Terre et le Soleil et reste invisible. Beaucoup vivent cette phase sombre comme une page blanche : un moment pour s'arrêter et formuler une intention, sans rien devoir prouver encore.",
+        question: 'Que veux-je cultiver consciemment au cours des quatre prochaines semaines ?',
       },
       waxingCrescent: {
         name: 'Premier croissant',
-        text: 'Le premier mince croissant apparaît dans le ciel du soir. Symboliquement, la phase des premiers pas : les idées prennent forme, mais restent fragiles.',
-        question: "Quel petit pas rendrait mon intention visible aujourd'hui ?",
+        text: 'Le premier mince croissant apparaît dans le ciel du soir. Symboliquement, la phase des premiers pas : les idées prennent forme, mais restent fragiles.',
+        question: "Quel petit pas rendrait mon intention visible aujourd'hui ?",
       },
       firstQuarter: {
         name: 'Premier quartier',
-        text: "La moitié du disque est éclairée. Dans l'image du cycle lunaire, un moment de choix : là où surgit une résistance, on voit ce qui compte vraiment pour toi.",
-        question: "À quoi est-ce que je m'accroche alors que cela me freine ?",
+        text: "La moitié du disque est éclairée. Dans l'image du cycle lunaire, un moment de choix : là où surgit une résistance, tu vois ce qui compte vraiment pour toi.",
+        question: "À quoi est-ce que je m'accroche alors que cela me freine ?",
       },
       waxingGibbous: {
         name: 'Lune gibbeuse croissante',
-        text: 'La Lune est presque pleine. Une phase pour ajuster : vérifier, affiner, persévérer.',
-        question: "Qu'est-ce qui a encore besoin d'une dernière retouche avant que je le laisse aller ?",
+        text: 'La Lune est presque pleine. Une phase pour ajuster : vérifier, affiner, persévérer.',
+        question: "Qu'est-ce qui a encore besoin d'une dernière retouche avant que je le laisse aller ?",
       },
       fullMoon: {
         name: 'Pleine lune',
-        text: 'Le Soleil et la Lune se font face et tout le disque brille. Symboliquement, un moment de clarté : sentiments et liens apparaissent plus nettement.',
-        question: "Qu'est-ce qui m'est apparu clairement ces deux dernières semaines ?",
+        text: 'Le Soleil et la Lune se font face et tout le disque brille. Symboliquement, un moment de clarté : sentiments et liens apparaissent plus nettement.',
+        question: "Qu'est-ce qui m'est apparu clairement ces deux dernières semaines ?",
       },
       waningGibbous: {
         name: 'Lune gibbeuse décroissante',
-        text: 'La lumière commence à décroître. Une phase pour partager et mettre en ordre : laisse ce que tu as vécu se déposer.',
-        question: "Quelle prise de conscience aimerais-je partager avec quelqu'un ?",
+        text: 'La lumière commence à décroître. Une phase pour partager et mettre en ordre : laisse ce que tu as vécu se déposer.',
+        question: "Quelle prise de conscience aimerais-je partager avec quelqu'un ?",
       },
       lastQuarter: {
         name: 'Dernier quartier',
         text: "De nouveau la moitié du disque est éclairée, cette fois de l'autre côté. Une image pour faire le bilan et ranger.",
-        question: 'Que puis-je clore ou laisser partir ?',
+        question: 'Que puis-je clore ou laisser partir ?',
       },
       waningCrescent: {
         name: 'Dernier croissant',
-        text: "Il ne reste qu'un fin croissant dans le ciel du matin. Symboliquement, le temps calme avant un nouveau départ : se reposer, regarder en arrière, accueillir le vide.",
-        question: 'De quoi suis-je reconnaissant dans ce cycle ?',
+        text: "Il ne reste qu'un fin croissant dans le ciel du matin. Symboliquement, le temps calme avant un nouveau départ : se reposer, regarder en arrière, accueillir le vide.",
+        question: 'De quoi suis-je reconnaissant dans ce cycle ?',
       },
     },
     signsTitle: 'La Lune dans les douze signes',
     signsIntro:
-      "Tous les deux à trois jours, la Lune change de signe. En astrologie, le signe colore l'ambiance : prends-le comme une inspiration, pas comme une règle.",
+      "Tous les deux à trois jours, la Lune change de signe. En astrologie, le signe colore l'ambiance : prends-le comme une inspiration, pas comme une règle.",
     signs: {
       aries: {
-        text: "Élan et franchise. Les impulsions arrivent vite : un bon moment pour les remarquer avant d'agir.",
-        question: "Pour quoi ai-je envie de m'engager aujourd'hui ?",
+        text: "Élan et franchise. Les impulsions arrivent vite : un bon moment pour les remarquer avant d'agir.",
+        question: "Pour quoi ai-je envie de m'engager aujourd'hui ?",
       },
       taurus: {
         text: 'Calme, sensualité et constance. Une invitation à ralentir et à remarquer ce qui t’ancre.',
-        question: "Qu'est-ce qui me donne de la sécurité en ce moment ?",
+        question: "Qu'est-ce qui me donne de la sécurité en ce moment ?",
       },
       gemini: {
         text: 'Curiosité, échanges et mille pensées à la fois. Idéal pour noter des idées et laisser résonner les conversations.',
-        question: 'Quelle question m’occupe le plus en ce moment ?',
+        question: 'Quelle question m’occupe le plus en ce moment ?',
       },
       cancer: {
-        text: "Dans son propre signe, la Lune parle d'émotions, de foyer et de soin. Un moment pour écouter à l'intérieur.",
-        question: 'Où et avec qui est-ce que je me sens chez moi ?',
+        text: "Dans son propre signe, la Lune parle d'émotions, de foyer et de soin. Un moment pour écouter ce qui se passe en toi.",
+        question: 'Où et avec qui est-ce que je me sens chez moi ?',
       },
-      leo: { text: "Expression, chaleur et désir d'être vu.", question: "Qu'aimerais-je montrer que je retiens d'habitude ?" },
+      leo: { text: "Expression, chaleur et désir d'être vu.", question: "Qu'aimerais-je montrer de moi que je garde d'habitude pour moi ?" },
       virgo: {
         text: "L'attention se porte sur l'ordre, les détails et le quotidien.",
-        question: 'Quelle petite habitude me fait du bien – et laquelle plus du tout ?',
+        question: 'Quelle petite habitude me fait du bien – et laquelle plus du tout ?',
       },
-      libra: { text: 'Relations, équilibre et beauté passent au premier plan.', question: "Où ai-je besoin de plus d'équilibre entre donner et recevoir ?" },
-      scorpio: { text: 'Profondeur, intensité et honnêteté envers toi-même.', question: "Quel sentiment ai-je envie de m'avouer honnêtement ?" },
-      sagittarius: { text: 'Grands horizons, quête de sens et envie de nouveauté.', question: "Qu'est-ce qui donne du sens à mon quotidien en ce moment ?" },
-      capricorn: { text: 'Structure, responsabilité et objectifs à long terme.', question: "Quel objectif mérite ma patience aujourd'hui ?" },
-      aquarius: { text: "Liberté, idées, communauté et un regard neuf venu de l'extérieur.", question: "Où ai-je envie de faire autrement que d'habitude ?" },
-      pisces: { text: 'Imagination, compassion et rêves.', question: 'Que me montrent mes rêves ou mes rêveries en ce moment ?' },
+      libra: { text: 'Relations, équilibre et beauté passent au premier plan.', question: "Où ai-je besoin de plus d'équilibre entre donner et recevoir ?" },
+      scorpio: { text: 'Profondeur, intensité et honnêteté envers toi-même.', question: "Quel sentiment ai-je envie de m'avouer honnêtement ?" },
+      sagittarius: { text: 'Grands horizons, quête de sens et envie de nouveauté.', question: "Qu'est-ce qui donne du sens à mon quotidien en ce moment ?" },
+      capricorn: { text: 'Structure, responsabilité et objectifs à long terme.', question: "Quel objectif mérite ma patience aujourd'hui ?" },
+      aquarius: { text: "Liberté, idées, communauté et un regard neuf venu de l'extérieur.", question: "Où ai-je envie de faire autrement que d'habitude ?" },
+      pisces: { text: 'Imagination, compassion et rêves.', question: 'Que me montrent mes rêves ou mes rêveries en ce moment ?' },
     },
-    voidTitle: "Qu'est-ce que la Lune hors cours ?",
+    voidTitle: "Qu'est-ce que la Lune vide de course ?",
     voidText:
-      "La Lune est hors cours (« void of course ») depuis son dernier aspect majeur exact – conjonction, sextile, carré, trigone ou opposition au Soleil ou à une planète jusqu'à Pluton – jusqu'à son entrée dans le signe suivant. Traditionnellement, c'est un temps pour faire une pause plutôt que pour commencer quelque chose. Vois-le comme une invitation, pas comme une règle.",
+      "La Lune est vide de course (« void of course ») depuis son dernier aspect majeur exact – conjonction, sextile, carré, trigone ou opposition au Soleil ou à une planète jusqu'à Pluton – jusqu'à son entrée dans le signe suivant. Traditionnellement, c'est un temps pour faire une pause plutôt que pour commencer quelque chose. Vois-le comme une invitation, pas comme une règle.",
     faqTitle: 'Questions fréquentes sur le calendrier lunaire',
     faq: [
       {
-        question: 'Comment le calendrier lunaire est-il calculé ?',
+        question: 'Comment le calendrier lunaire est-il calculé ?',
         answer:
-          "Toutes les valeurs sont calculées astronomiquement, ni écrites à la main ni par une IA : phases, illumination et signes lunaires proviennent d'un modèle d'éphémérides précis. Le signe lunaire est la position de la Lune dans le zodiaque tropical. Toutes les heures sont données pour le fuseau Europe/Zurich (CET/CEST).",
+          "Toutes les valeurs sont calculées astronomiquement, ni saisies à la main ni générées par une IA : phases, illumination et signes lunaires proviennent d'un modèle d'éphémérides précis. Le signe lunaire est la position de la Lune dans le zodiaque tropical. Toutes les heures sont données pour le fuseau Europe/Zurich (CET/CEST).",
       },
       {
-        question: "Que signifie le signe lunaire d'une journée ?",
+        question: "Que signifie le signe lunaire d'une journée ?",
         answer:
           "La Lune traverse les douze signes en 27,3 jours environ et change de signe tous les deux à trois jours. En astrologie, le signe colore l'ambiance du jour. Nous l'utilisons comme piste de réflexion, avec une question pour ton journal.",
       },
       {
-        question: 'Que signifie « Lune hors cours » ?',
+        question: 'Que signifie « Lune vide de course » ?',
         answer:
-          "C'est le temps entre le dernier aspect majeur exact de la Lune au Soleil ou à une planète et son entrée dans le signe suivant. Il dure de quelques minutes à plus d'une journée. Traditionnellement, c'est une phase pour s'arrêter : vois-le comme une invitation, pas comme une règle.",
+          "C'est le temps entre le dernier aspect majeur exact de la Lune au Soleil ou à une planète et son entrée dans le signe suivant. Il dure de quelques minutes à plus d'une journée. Traditionnellement, c'est une phase pour s'arrêter : vois-le comme une invitation, pas comme une règle.",
       },
       {
-        question: 'Le calendrier lunaire peut-il me dire ce qui va arriver ?',
+        question: 'Le calendrier lunaire peut-il me dire ce qui va arriver ?',
         answer:
-          "Non. Il montre où se trouve la Lune. Sa signification est symbolique : nous voyons l'astrologie et le tarot comme un miroir de tes pensées, pas comme une prédiction. Pour la santé, l'argent ou les questions juridiques, il ne remplace pas un conseil professionnel.",
+          "Non. Il montre où se trouve la Lune. Sa signification est symbolique : nous voyons l'astrologie et le tarot comme un miroir de tes pensées, pas comme une prédiction. Pour la santé, l'argent ou les questions juridiques, il ne remplace pas un conseil professionnel.",
       },
       {
-        question: "Pourquoi les heures diffèrent-elles d'autres calendriers ?",
+        question: "Pourquoi les heures diffèrent-elles d'autres calendriers ?",
         answer:
-          "Beaucoup de calendriers utilisent un autre fuseau horaire (UTC ou heure des États-Unis, par exemple) ou définissent la Lune hors cours autrement. Nos heures valent pour l'Europe centrale, heure d'été comprise.",
+          "Beaucoup de calendriers utilisent un autre fuseau horaire (UTC ou heure des États-Unis, par exemple) ou définissent la Lune vide de course autrement. Nos heures valent pour l'Europe centrale, heure d'été comprise.",
       },
     ],
-    ctaTitle: 'Apporte ta question',
-    ctaText: "La Lune donne l'ambiance, les cartes apportent des images. Tire des cartes sur ce qui t'occupe en ce moment.",
+    ctaTitle: 'Pose ta question aux cartes',
+    ctaText: "La Lune donne l'ambiance, les cartes apportent des images. Tire les cartes sur ce qui t'occupe en ce moment.",
     ctaButton: 'Commencer un tirage',
   },
   retro: {
     hubTitle: 'Planètes rétrogrades',
-    hubMetaTitle: (y) => `Planètes rétrogrades ${y} : Mercure rétrograde & co`,
+    hubMetaTitle: (y) => `Planètes rétrogrades ${y} : Mercure rétrograde & co`,
     hubMetaDescription:
-      'Quelles planètes sont rétrogrades en ce moment ? Toutes les rétrogradations de Mercure à Pluton avec dates, heures et signes, calculées astronomiquement.',
+      'Quelles planètes sont rétrogrades en ce moment ? Toutes les rétrogradations de Mercure à Pluton avec dates, heures et signes, calculées astronomiquement.',
     hubIntro:
-      'Mercure rétrograde : peu de configurations sont aussi connues. Ici, tu vois quelles planètes sont rétrogrades en ce moment et quand commencent et finissent les prochaines phases, calculées à la minute près.',
+      'Mercure rétrograde : peu de configurations sont aussi connues. Ici, tu vois quelles planètes sont rétrogrades en ce moment et quand commencent et finissent les prochaines phases, calculées à la minute près.',
     yearTitle: (y) => `Planètes rétrogrades ${y}`,
-    yearMetaTitle: (y) => `Planètes rétrogrades ${y} : Mercure rétrograde, dates`,
+    yearMetaTitle: (y) => `Planètes rétrogrades ${y} : Mercure rétrograde, dates`,
     yearMetaDescription: (y) =>
-      `Mercure rétrograde ${y} et toutes les autres rétrogradations : dates, heures, signes et degrés de Mercure à Pluton, calculés astronomiquement.`,
+      `Mercure rétrograde ${y} et toutes les autres rétrogradations : dates, heures, signes et degrés de Mercure à Pluton, calculés astronomiquement.`,
     yearIntro: (y) =>
       `Toutes les phases rétrogrades de ${y} en un coup d'œil, y compris celles qui ont commencé l'année précédente ou se terminent l'année suivante. Avec station rétrograde et station directe, signe et degré.`,
     nowTitle: 'Rétrogrades en ce moment',
     nowNone: "Aucune planète n'est rétrograde en ce moment.",
     until: "jusqu'au",
-    whatTitle: 'Que signifie rétrograde ?',
+    whatTitle: 'Que signifie rétrograde ?',
     whatText: [
-      "Vues de la Terre, les planètes semblent parfois s'arrêter puis reculer dans le zodiaque pendant un certain temps. C'est un effet d'optique : la Terre dépasse une planète extérieure sur son orbite – ou se fait dépasser par Mercure et Vénus – et l'angle de vue change.",
-      "Le moment où une planète semble s'immobiliser puis faire demi-tour s'appelle une station : d'abord la station rétrograde, puis, des semaines ou des mois plus tard, la station directe. Les dates de cette page sont calculées astronomiquement.",
-      'En astrologie, les phases rétrogrades sont vues comme des temps de relecture. Nous les considérons comme une invitation à réfléchir, pas comme une prédiction : rien ne doit mal tourner simplement parce que Mercure est rétrograde.',
+      "Vues de la Terre, les planètes semblent parfois s'arrêter puis reculer dans le zodiaque pendant un certain temps. C'est un effet d'optique : la Terre dépasse une planète extérieure sur son orbite – ou se fait dépasser par Mercure et Vénus – et l'angle de vue change.",
+      "Le moment où une planète semble s'immobiliser puis faire demi-tour s'appelle une station : d'abord la station rétrograde, puis, des semaines ou des mois plus tard, la station directe. Les dates de cette page sont calculées astronomiquement.",
+      'En astrologie, les phases rétrogrades sont vues comme des temps de relecture. Nous les considérons comme une invitation à réfléchir, pas comme une prédiction : rien ne va forcément mal tourner simplement parce que Mercure est rétrograde.',
     ],
     planetsTitle: 'Les planètes et leurs rétrogradations',
     planets: {
       mercury: {
         name: 'Mercure',
-        note: 'Pensée, langage, échanges. Rétrograde environ trois fois par an pendant trois semaines : une occasion de revoir ses projets, de relire ce qui a été dit et de reprendre d’anciens fils.',
+        note: 'Pensée, langage, échanges. Rétrograde environ trois fois par an pendant trois semaines : une occasion de revoir ses projets, de relire ce qui a été dit et de reprendre d’anciens fils.',
       },
       venus: {
         name: 'Vénus',
-        note: 'Relations, valeurs, plaisir. Rétrograde seulement tous les 18 mois environ, pendant six semaines : le temps de voir ce qui compte vraiment pour toi.',
+        note: 'Relations, valeurs, plaisir. Rétrograde seulement tous les 18 mois environ, pendant six semaines : le temps de voir ce qui compte vraiment pour toi.',
       },
       mars: {
         name: 'Mars',
-        note: "Élan et affirmation. Rétrograde environ tous les 26 mois pendant un peu plus de deux mois : une image de l'énergie tournée vers l'intérieur ; repenser ses stratégies plutôt que foncer.",
+        note: "Élan et affirmation. Rétrograde environ tous les 26 mois pendant un peu plus de deux mois : une image de l'énergie tournée vers l'intérieur ; repenser ses stratégies plutôt que foncer.",
       },
       jupiter: {
         name: 'Jupiter',
-        note: 'Croissance, sens, confiance. Rétrograde environ quatre mois chaque année : une invitation à réfléchir à tes convictions.',
+        note: 'Croissance, sens, confiance. Rétrograde environ quatre mois chaque année : une invitation à réfléchir à tes convictions.',
       },
       saturn: {
         name: 'Saturne',
-        note: 'Structure, responsabilité, temps. Rétrograde environ quatre mois et demi par an : le temps de regarder honnêtement engagements et limites.',
+        note: 'Structure, responsabilité, temps. Rétrograde environ quatre mois et demi par an : le temps de regarder honnêtement engagements et limites.',
       },
-      uranus: { name: 'Uranus', note: 'Changement et liberté. Rétrograde environ cinq mois par an : un regard sur ce dont tu veux te libérer intérieurement.' },
-      neptune: { name: 'Neptune', note: 'Imagination, intuition, aspiration. Rétrograde environ cinq mois par an : une image pour trier idéaux et illusions.' },
+      uranus: { name: 'Uranus', note: 'Changement et liberté. Rétrograde environ cinq mois par an : un regard sur ce dont tu veux te libérer intérieurement.' },
+      neptune: { name: 'Neptune', note: 'Imagination, intuition, aspiration. Rétrograde environ cinq mois par an : une image pour trier idéaux et illusions.' },
       pluto: {
         name: 'Pluton',
-        note: "Profondeur et transformation. Rétrograde cinq à six mois chaque année : l'occasion de penser à ce que tu aimerais transformer.",
+        note: "Profondeur et transformation. Rétrograde cinq à six mois chaque année : l'occasion de penser à ce que tu aimerais transformer.",
       },
     },
     overviewTitle: (y) => `Vue d'ensemble ${y}`,
-    tableCaption: (y) => `Phases rétrogrades en ${y} : début et fin par planète`,
+    tableCaption: (y) => `Phases rétrogrades en ${y} : début et fin par planète`,
     th: { planet: 'Planète', retrograde: 'Station rétrograde', direct: 'Station directe' },
     stationRetrograde: 'Rétrograde dès le',
     stationDirect: 'Directe dès le',
@@ -1305,22 +1305,22 @@ const fr: CalendarCopy = {
     faqTitle: 'Questions fréquentes sur les planètes rétrogrades',
     faq: [
       {
-        question: 'Que signifie « Mercure rétrograde » ?',
+        question: 'Que signifie « Mercure rétrograde » ?',
         answer:
-          "Vu de la Terre, Mercure semble reculer pendant environ trois semaines, trois ou quatre fois par an. En astrologie, c'est une phase de relecture : relire ses textes, clarifier ses accords, reprendre ce qui est resté en suspens. Une image pour réfléchir, pas un avertissement.",
+          "Vu de la Terre, Mercure semble reculer pendant environ trois semaines, trois ou quatre fois par an. En astrologie, c'est une phase de relecture : relire ses textes, clarifier ses accords, reprendre ce qui est resté en suspens. Une image pour réfléchir, pas un avertissement.",
       },
       {
-        question: 'Les planètes reculent-elles vraiment ?',
+        question: 'Les planètes reculent-elles vraiment ?',
         answer:
-          'Non. Le mouvement rétrograde est apparent : il vient des vitesses orbitales différentes de la Terre et de la planète. Le Soleil et la Lune ne sont jamais rétrogrades.',
+          'Non. Le mouvement rétrograde est apparent : il vient des vitesses orbitales différentes de la Terre et de la planète. Le Soleil et la Lune ne sont jamais rétrogrades.',
       },
       {
-        question: 'Quelle est la précision des dates ?',
+        question: 'Quelle est la précision des dates ?',
         answer:
           'Les stations sont calculées à la minute près à partir de la longitude écliptique géocentrique des planètes. Les planètes lentes comme Neptune ou Pluton bougent à peine pendant des jours autour de la station, si bien que les heures publiées diffèrent souvent de quelques heures.',
       },
       {
-        question: 'Faut-il éviter les décisions pendant une rétrogradation ?',
+        question: 'Faut-il éviter les décisions pendant une rétrogradation ?',
         answer:
           "Nous ne donnons pas de règles de ce genre. Une phase rétrograde peut être l'occasion de faire une pause et de vérifier. Les décisions se prennent mieux l'esprit clair et, si besoin, avec un conseil professionnel – pas selon le calendrier.",
       },
@@ -1347,7 +1347,7 @@ const tr: CalendarCopy = {
   moon: {
     hubTitle: 'Ay takvimi',
     hubMetaTitle: (y) => `Ay Takvimi ${y}: Ay Evreleri, Dolunay ve Ay Burcu`,
-    hubMetaDescription: 'Bugün ve her gün Ay: evre, Ay burcu, dolunay ve yeni ay saatleri – astronomik olarak hesaplanmış, öz düşünüm için sorularla.',
+    hubMetaDescription: 'Bugün ve her gün Ay: evre, Ay burcu, dolunay ve yeni ay saatleri – astronomik olarak hesaplanmış, kendine sorabileceğin sorularla.',
     hubIntro:
       'Ay bugün nerede, bir sonraki dolunay ne zaman, hangi burçtan geçiyor? Ay takvimimiz astronomik olarak hesaplanır ve seni Ay döngüsünü ruh hâlin ve niyetlerin için bir ayna olarak kullanmaya davet eder.',
     monthTitle: (m, y) => `Ay takvimi ${m} ${y}`,
@@ -1396,8 +1396,8 @@ const tr: CalendarCopy = {
       },
       waxingGibbous: {
         name: 'Büyüyen şişkin ay',
-        text: 'Ay neredeyse dolunay. İnce ayar evresi: gözden geçirmek, rafine etmek, sürdürmek.',
-        question: 'Bırakmadan önce neyin hâlâ biraz cilaya ihtiyacı var?',
+        text: 'Ay neredeyse dolunay. İnce ayar evresi: gözden geçirmek, geliştirmek, sürdürmek.',
+        question: 'Elimden çıkarmadan önce neyin biraz daha ince ayara ihtiyacı var?',
       },
       fullMoon: {
         name: 'Dolunay',
@@ -1406,7 +1406,7 @@ const tr: CalendarCopy = {
       },
       waningGibbous: {
         name: 'Küçülen şişkin ay',
-        text: 'Işık yeniden azalmaya başlar. Paylaşma ve yerine koyma evresi: yaşadıklarının yerine oturmasına izin ver.',
+        text: 'Işık yeniden azalmaya başlar. Paylaşma ve sindirme evresi: yaşadıklarının yerine oturmasına izin ver.',
         question: 'Hangi farkındalığı biriyle paylaşmak isterim?',
       },
       lastQuarter: {
@@ -1424,7 +1424,7 @@ const tr: CalendarCopy = {
     signsIntro: 'Ay iki üç günde bir burç değiştirir. Astrolojide burç, günün havasını renklendirir – onu bir kural değil, bir ilham olarak gör.',
     signs: {
       aries: {
-        text: 'Dürtü ve doğrudanlık. Dürtüler hızlı gelir – harekete geçmeden önce onları fark etmek için iyi bir an.',
+        text: 'Enerji ve dolaysızlık. Dürtüler hızlı gelir – harekete geçmeden önce onları fark etmek için iyi bir an.',
         question: 'Bugün neyin arkasında cesurca durmak istiyorum?',
       },
       taurus: {
@@ -1450,7 +1450,7 @@ const tr: CalendarCopy = {
     },
     voidTitle: 'Boşlukta Ay nedir?',
     voidText:
-      'Ay, son tam majör açısından – Güneş’e ya da Plüton’a kadar bir gezegene kavuşum, altmışlık, kare, üçgen veya karşıt açı – bir sonraki burca girene kadar boşluktadır (“void of course”). Geleneksel olarak yeni bir şeye başlamaktan çok durup soluklanma zamanı olarak görülür. Bunu bir kural değil, bir davet olarak al.',
+      'Ay, son tam majör açısından – Güneş’e ya da Plüton’a kadar bir gezegene kavuşum, sekstil, kare, üçgen veya karşıt açı – bir sonraki burca girene kadar boşluktadır (“void of course”). Geleneksel olarak yeni bir şeye başlamaktan çok durup soluklanma zamanı olarak görülür. Bunu bir kural değil, bir davet olarak al.',
     faqTitle: 'Ay takvimi hakkında sık sorulan sorular',
     faq: [
       {
@@ -1461,7 +1461,7 @@ const tr: CalendarCopy = {
       {
         question: 'Bir günün Ay burcu ne anlama gelir?',
         answer:
-          'Ay on iki burcu yaklaşık 27,3 günde dolaşır ve iki üç günde bir burç değiştirir. Astrolojide burç günün havasını renklendirir. Biz onu, günlüğün için bir soruyla birlikte öz düşünüm için bir ilham olarak kullanıyoruz.',
+          'Ay on iki burcu yaklaşık 27,3 günde dolaşır ve iki üç günde bir burç değiştirir. Astrolojide burç günün havasını renklendirir. Biz onu, günlüğün için bir soruyla birlikte kendini dinlemene yardımcı bir ilham olarak kullanıyoruz.',
       },
       {
         question: '“Boşlukta Ay” ne demek?',

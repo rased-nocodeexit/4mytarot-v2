@@ -26,7 +26,7 @@ Reversed, the card can suggest feelings that are stuck in indecision, where the 
 
 ## The Hanged Man as your card of the day
 
-Today may not reward speed. As your card of the day, The Hanged Man suggests that a delay, a cancelled meeting or a slow reply could give you room to notice something you have been missing. Instead of filling every gap, try looking at one stubborn problem from the other person's position, or from the end result backwards. A small practical step: write down the question that has been bothering you, then rewrite it starting with "What if the opposite were true?" and see what changes. A new card for tomorrow is waiting in the [free daily card draw](/en/daily-card/).
+Today may not reward speed. As your card of the day, The Hanged Man suggests that a delay, a canceled meeting or a slow reply could give you room to notice something you have been missing. Instead of filling every gap, try looking at one stubborn problem from the other person's position, or from the end result backwards. A small practical step: write down the question that has been bothering you, then rewrite it starting with "What if the opposite were true?" and see what changes. A new card for tomorrow is waiting in the [free daily card draw](/en/daily-card/).
 
 ## The Hanged Man as a person
 
@@ -34,7 +34,7 @@ As a person, The Hanged Man is the one who sees what others miss because they re
 
 ## The Hanged Man for health and wellbeing
 
-For wellbeing, The Hanged Man often appears when your body or mind is asking you to slow down and you keep negotiating with it. That can mean recovery taking longer than you hoped, or a busy phase where rest only happens when you are forced into it. The card invites you to make pauses deliberate: a proper lunch break, an evening without screens, or simply lying down for ten minutes before you reach empty. A shift in routine can help as well, such as moving your walk to a new time of day. This is a reflection prompt rather than medical advice; anything that worries you about your health is best discussed with a doctor.
+For wellbeing, The Hanged Man often appears when your body or mind is asking you to slow down and you keep negotiating with it. That can mean recovery taking longer than you hoped, or a busy phase where rest only happens when you are forced into it. The card invites you to make pauses deliberate: a proper lunch break, an evening without screens, or simply lying down for ten minutes before you are running on empty. A shift in routine can help as well, such as moving your walk to a new time of day. This is a reflection prompt rather than medical advice; anything that worries you about your health is best discussed with a doctor.
 
 ## The Hanged Man as your year card
 
@@ -58,4 +58,4 @@ Tarot does not give dates, and this card in particular resists being rushed. A u
 
 ### What does The Hanged Man mean with The Lovers?
 
-Together, the two cards often describe a choice that has been left hanging. [The Lovers](/en/lexicon/the-lovers-tarot-lexikon/) stand for a decision of the heart and a commitment made in line with your values; The Hanged Man beside them suggests that this decision is being postponed, or that it needs a change of perspective before it can be made honestly. In a love reading, the pair can point to a relationship waiting for one person to say what they really want.
+Together, the two cards often describe a choice that has been left hanging. [The Lovers](/en/lexicon/the-lovers-tarot-lexikon/) stands for a decision of the heart and a commitment made in line with your values; The Hanged Man beside it suggests that this decision is being postponed, or that it needs a change of perspective before it can be made honestly. In a love reading, the pair can point to a relationship waiting for one person to say what they really want.

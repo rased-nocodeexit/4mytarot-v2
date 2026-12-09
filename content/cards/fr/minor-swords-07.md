@@ -1,6 +1,6 @@
 ---
-title: Sept d'Épées Tarot : sentiments, amour inversé, oui ou non
-metaDescription: Le Sept d'Épées penche vers le non. Ce qu'il dit des sentiments cachés, de la personne rusée et de l'amour inversé, quand un secret remonte à la surface.
+title: Sept d'Épées Tarot : sentiments, inversé en amour, oui ou non
+metaDescription: Le Sept d'Épées penche vers le non. Ce qu'il dit des sentiments cachés, de la personne rusée et, inversé en amour, du secret qui remonte à la surface.
 ---
 ## Symbolisme du Sept d'Épées
 
@@ -12,7 +12,7 @@ Le sept est, dans le tarot, le nombre de l'évaluation et de la stratégie perso
 
 Inversé, le Sept d'Épées en amour parle souvent de ce qui sort enfin au grand jour. Dans un couple, cela peut être un mensonge mineur qu'on ne parvient plus à tenir, des dépenses cachées, un contact maintenu avec un ex sans en avoir parlé, ou simplement un désir qu'on n'osait pas avouer, comme l'envie de vivre ailleurs. La carte retournée offre une chance : dire les choses soi-même avant qu'elles ne soient découvertes. Elle peut aussi parler de remords, quand l'un des deux reconnaît avoir manœuvré.
 
-Pour les célibataires, la lame inversée invite à poser les masques des applis de rencontre : photos trop flatteuses, intérêts inventés, stratégie de séduction calculée au message près. Elle peut aussi désigner une personne qui cache une situation, d'où l'intérêt de poser des questions claires. Une rencontre honnête vaut mieux qu'une conquête habile. Le sens à l'endroit se trouve dans [le Sept d'Épées en amour, secrets et ruse](/fr/guide/cartes/sept-depees-tarot-amour/).
+Pour les célibataires, la lame inversée invite à faire tomber les masques des applis de rencontre : photos trop flatteuses, intérêts inventés, stratégie de séduction calculée au message près. Elle peut aussi désigner une personne qui cache une situation, d'où l'intérêt de poser des questions claires. Une rencontre honnête vaut mieux qu'une conquête habile. Le sens à l'endroit se trouve dans [le Sept d'Épées en amour, secrets et ruse](/fr/guide/cartes/sept-depees-tarot-amour/).
 
 ## Sept d'Épées en sentiments
 
@@ -30,7 +30,7 @@ Comme carte du jour, le Sept d'Épées te suggère de garder l'œil ouvert, sans
 
 ## Sept d'Épées en tant que personne
 
-Le Sept d'Épées décrit une personne débrouillarde, maligne, capable de trouver la porte de sortie là où les autres ne voient qu'un mur. Elle observe avant d'agir, sait garder une information pour elle et préfère la solution détournée à l'affrontement frontal. Ses qualités en font une excellente stratège, une négociatrice fine ou quelqu'un de précieux quand il faut contourner une règle absurde. Son côté sombre : la tendance à cacher, à mentir par confort, à jouer seule même dans une équipe, et une méfiance qui l'empêche de se confier. Si cette carte te décrit, demande-toi ce que tu protèges en gardant tes cartes si près de toi.
+Le Sept d'Épées décrit une personne débrouillarde, maligne, capable de trouver la porte de sortie là où les autres ne voient qu'un mur. Elle observe avant d'agir, sait garder une information pour elle et préfère la solution détournée à l'affrontement frontal. Ses qualités en font une excellente stratège, une négociatrice fine ou quelqu'un de précieux quand il faut contourner une règle absurde. Sa part d'ombre : la tendance à cacher, à mentir par confort, à jouer seule même dans une équipe, et une méfiance qui l'empêche de se confier. Si cette carte te décrit, demande-toi ce que tu protèges en cachant ainsi ton jeu.
 
 ## Sept d'Épées : santé et bien-être
 

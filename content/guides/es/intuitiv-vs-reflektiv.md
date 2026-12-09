@@ -8,7 +8,7 @@ El tarot intuitivo parte de lo que la imagen de una carta te hace sentir en el p
 
 Toma una misma carta, el [Ocho de Copas](/es/lexico/ocho-de-copas-tarot-lexikon/): una figura con capa roja se aleja de noche de ocho copas apiladas, camino de unas montañas, bajo una luna que la observa.
 
-Una lectura intuitiva empieza por la sensación: «alguien se va y no mira atrás; siento alivio, pero también un poco de pena». Una lectura reflexiva empieza por la estructura: es una carta de Copas, el palo de las emociones; el ocho habla de movimiento después de la estabilidad; en la fila de copas falta una, como si algo no terminara de completarse. Las dos llegan a un tema parecido, dejar atrás algo que ya no llena, pero con matices distintos. La intuición aporta el tono personal; la reflexión, el contexto.
+Una lectura intuitiva empieza por la sensación: «alguien se va y no mira atrás; siento alivio, pero también un poco de pena». Una lectura reflexiva empieza por la estructura: es una carta de Copas, el palo de las emociones; el ocho habla de movimiento después de la estabilidad; en la fila de copas falta una, como si algo no terminara de completarse. Las dos llegan a un tema parecido, dejar atrás algo que ya no te llena, pero con matices distintos. La intuición aporta el tono personal; la reflexión, el contexto.
 
 ## Tarot intuitivo: imagen, emoción, primera impresión
 
@@ -47,7 +47,7 @@ Un ejemplo completo: preguntas por tu carrera y en la posición «obstáculo» s
 
 Cuando hay varias cartas sobre la mesa, la intuición lee la tirada como una escena: ¿las figuras se miran o se dan la espalda? ¿Hay una carta que «abre» y otra que «cierra»? La reflexión, en cambio, cuenta y compara: si dominan las Espadas, el asunto pasa por la cabeza; si hay muchos Arcanos Mayores, se trata de un tema de fondo; si casi todo son Copas, de sentimientos.
 
-Juntas, las dos miradas dan resultados ricos. El Diez de Varas, alguien que carga con diez palos pesados, seguido del Cuatro de Espadas, una figura que descansa tendida, cuenta una historia clara: la carga ha llegado a su límite y el descanso no es opcional. En nuestra guía de [combinaciones de cartas del tarot](/es/guia/combinaciones/) encontrarás más parejas comentadas.
+Juntas, las dos miradas dan una lectura más rica. El Diez de Varas, alguien que carga con diez palos pesados, seguido del Cuatro de Espadas, una figura que descansa tendida, cuenta una historia clara: la carga ha llegado a su límite y el descanso no es opcional. En nuestra guía de [combinaciones de cartas del tarot](/es/guia/combinaciones/) encontrarás más parejas comentadas.
 
 ## Ejercicios para desarrollar la intuición
 
@@ -61,7 +61,7 @@ La intuición en el tarot no es un don misterioso, sino atención entrenada. Est
 
 ## Errores frecuentes al interpretar
 
-- **Quedarse en la palabra clave:** reducir cada carta a una sola idea («la Torre es desastre») empobrece la lectura.
+- **Quedarse en la palabra clave:** reducir cada carta a una sola idea («La Torre significa desastre») empobrece la lectura.
 - **Volver a tirar hasta que salga lo deseado:** si repites la tirada, ya no estás interpretando, estás negociando.
 - **Confundir intuición con certeza sobre otros:** «siento que me engaña» habla de tu inseguridad, no de lo que hace otra persona.
 - **Ignorar la posición:** la misma carta significa algo distinto como consejo que como obstáculo.

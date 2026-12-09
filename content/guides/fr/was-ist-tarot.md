@@ -1,5 +1,5 @@
 ---
-title: Qu'est-ce que le tarot divinatoire ? Histoire, 78 cartes
+title: Qu'est-ce que le tarot divinatoire ? Origine et 78 cartes
 metaDescription: Qu'est-ce que le tarot divinatoire ? Son origine, la structure des 78 cartes (22 arcanes majeurs, 56 mineurs) et la façon dont on l'utilise aujourd'hui.
 ---
 Le tarot divinatoire est un jeu de 78 cartes illustrées – 22 arcanes majeurs et 56 arcanes mineurs – que l'on tire pour réfléchir à une question à l'aide d'images symboliques. Il est né comme simple jeu de cartes dans l'Italie du XVe siècle et n'a pris son sens ésotérique qu'à la fin du XVIIIe siècle, en France. Aujourd'hui, la plupart des gens s'en servent moins pour connaître l'avenir que pour mettre des mots sur ce qu'ils vivent. Voici d'où vient le tarot, comment il est construit et ce qu'il peut réellement t'apporter.
@@ -8,13 +8,13 @@ Le tarot divinatoire est un jeu de 78 cartes illustrées – 22 arcanes majeurs 
 
 Concrètement, le tarot divinatoire réunit deux choses : un jeu de cartes et une méthode. Tu formules une question, tu mélanges, tu tires une ou plusieurs cartes et tu les poses à des places précises, appelées positions. Chaque position a un rôle (la situation, l'obstacle, le conseil…) et chaque carte apporte une image, un nom, un nombre et une couleur.
 
-Le sens naît de la rencontre entre ces trois éléments : la carte, sa position et ta question. Imagine que tu demandes « Qu'est-ce qui me freine dans ce projet ? » et que tu tires le Quatre de Deniers, une figure qui serre ses pièces contre elle. La carte ne t'annonce rien ; elle te tend une question en retour : de quoi as-tu peur de te séparer ? C'est ce mouvement de miroir qui fait l'intérêt du tarot.
+Le sens naît de la rencontre entre ces trois éléments : la carte, sa position et ta question. Imagine que tu demandes « Qu'est-ce qui me freine dans ce projet ? » et que tu tires le Quatre de Pentacles, une figure qui serre ses pièces contre elle. La carte ne t'annonce rien ; elle te tend une question en retour : de quoi as-tu peur de te séparer ? C'est ce mouvement de miroir qui fait l'intérêt du tarot.
 
 ## Histoire et origine du tarot
 
 Les premières cartes de tarot apparaissent dans le nord de l'Italie au XVe siècle, dans les cours princières de Milan et de Ferrare. Les plus célèbres sont les jeux peints à la main pour la famille Visconti-Sforza, vers les années 1440–1450. On les appelait alors cartes de triomphe, puis *tarocchi*. Elles servaient à un jeu de levées : les « triomphes », nos futurs arcanes majeurs, battaient les cartes ordinaires.
 
-Pendant près de trois siècles, personne n'y voit autre chose qu'un divertissement. Le tournant arrive en 1781, lorsque l'érudit français Antoine Court de Gébelin affirme que le tarot renferme une sagesse de l'Égypte ancienne. Aucune source historique ne confirme cette idée, mais elle séduit. Peu après, Etteilla publie le premier jeu conçu spécialement pour la cartomancie. Au XIXe siècle, les occultistes relient le tarot à la kabbale et à l'astrologie.
+Pendant près de trois siècles, personne n'y voit rien d'autre qu'un divertissement. Le tournant arrive en 1781, lorsque l'érudit français Antoine Court de Gébelin affirme que le tarot renferme une sagesse de l'Égypte ancienne. Aucune source historique ne confirme cette idée, mais elle séduit. Peu après, Etteilla publie le premier jeu conçu spécialement pour la cartomancie. Au XIXe siècle, les occultistes relient le tarot à la kabbale et à l'astrologie.
 
 En 1909 paraît le jeu Rider-Waite-Smith, conçu par Arthur Edward Waite et dessiné par Pamela Colman Smith. Pour la première fois, les 78 cartes, y compris les arcanes mineurs numérotés, montrent des scènes illustrées. C'est encore aujourd'hui le modèle le plus répandu dans le monde.
 
@@ -30,7 +30,7 @@ Un jeu complet compte 78 cartes, réparties en deux grands groupes. Cette struct
 
 ### Les 22 arcanes majeurs
 
-Les [arcanes majeurs](/fr/cartes-tarot/arcanes-majeurs/) vont de [Le Mat](/fr/lexique/le-mat-tarot-lexikon/), numéroté 0, jusqu'au Monde, numéroté XXI. Entre les deux, on trouve Le Magicien, La Papesse, L'Impératrice, L'Empereur, Le Pape, Les Amoureux, Le Chariot, La Force, L'Hermite, La Roue de Fortune, La Justice, Le Pendu, La Mort, La Tempérance, Le Diable, La Tour, L'Étoile, La Lune, Le Soleil et Le Jugement.
+Les [arcanes majeurs](/fr/cartes-tarot/arcanes-majeurs/) vont du [Mat](/fr/lexique/le-mat-tarot-lexikon/), numéroté 0, jusqu'au Monde, numéroté XXI. Entre les deux, on trouve Le Magicien, La Papesse, L'Impératrice, L'Empereur, Le Pape, Les Amoureux, Le Chariot, La Force, L'Hermite, La Roue de Fortune, La Justice, Le Pendu, La Mort, La Tempérance, Le Diable, La Tour, L'Étoile, La Lune, Le Soleil et Le Jugement.
 
 Ces cartes parlent des grands thèmes d'une vie : le départ, l'autorité, le choix, la perte, l'espoir, l'accomplissement. Beaucoup de lecteurs les lisent comme un voyage, celui du Mat qui traverse chaque étape. Quand une carte comme [La Tour](/fr/lexique/la-maison-dieu-tarot-lexikon/) apparaît, on parle d'un bouleversement de fond, pas d'un simple contretemps.
 
@@ -43,7 +43,7 @@ Les [arcanes mineurs](/fr/cartes-tarot/arcanes-mineurs/) se divisent en quatre c
 - **Épées** : les pensées, les conflits, les décisions difficiles.
 - **Deniers** (aussi appelés Pentacles) : l'argent, le travail, le corps, le concret.
 
-Les [cartes de cour](/fr/cartes-tarot/cartes-de-cour/) – Valet (ou Page), Cavalier, Reine et Roi – représentent souvent des attitudes ou des personnes de ton entourage. Les mineurs décrivent le quotidien : une dispute, une rentrée d'argent, une invitation.
+Les [cartes de cour](/fr/cartes-tarot/cartes-de-cour/) – Page (ou Valet), Cavalier, Reine et Roi – représentent souvent des attitudes ou des personnes de ton entourage. Les mineurs décrivent le quotidien : une dispute, une rentrée d'argent, une invitation.
 
 ## Comment fonctionne le tarot ?
 
@@ -69,13 +69,13 @@ Ce que le tarot ne remplace pas : un avis médical, psychologique, juridique ou 
 
 ### Combien de cartes compte un tarot divinatoire ?
 
-Un tarot divinatoire compte 78 cartes : 22 arcanes majeurs et 56 arcanes mineurs. Les mineurs se répartissent en quatre couleurs de 14 cartes (As à dix, plus Valet, Cavalier, Reine et Roi). Certains jeux modernes ajoutent une carte blanche, mais elle ne fait pas partie de la structure classique.
+Un tarot divinatoire compte 78 cartes : 22 arcanes majeurs et 56 arcanes mineurs. Les mineurs se répartissent en quatre couleurs de 14 cartes (de l'As au Dix, plus Page, Cavalier, Reine et Roi). Certains jeux modernes ajoutent une carte blanche, mais elle ne fait pas partie de la structure classique.
 
 ### Quelle est l'origine du tarot ?
 
 Le tarot apparaît dans le nord de l'Italie au XVe siècle comme jeu de cartes, sous le nom de *tarocchi*. Son usage divinatoire ne commence qu'en 1781 en France, avec Antoine Court de Gébelin, puis avec Etteilla. L'idée d'une origine égyptienne ou très ancienne n'a aucune base historique.
 
-### Le tarot de Marseille diffère-t-il du Rider-Waite ?
+### Quelle différence entre le Tarot de Marseille et le Rider-Waite ?
 
 Oui. Le Marseille montre des scènes uniquement sur les arcanes majeurs et les figures, tandis que le Rider-Waite-Smith illustre les 78 cartes. Les noms varient (Le Bateleur devient Le Magicien) et La Force et La Justice échangent leurs numéros. Le sens général des cartes reste proche.
 

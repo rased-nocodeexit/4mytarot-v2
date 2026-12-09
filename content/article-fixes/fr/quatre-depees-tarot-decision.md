@@ -1,11 +1,11 @@
 ---
 title: Quatre d'Épées tarot décision : oui ou non, pause et recul
-metaDescription: Quatre d'Épées au tarot décision : oui ou non ? Plutôt pas maintenant : repose-toi avant de trancher. Sens à l'endroit, à l'envers et conseils.
+metaDescription: Quatre d'Épées au tarot pour une décision : oui ou non ? Plutôt pas maintenant : repose-toi avant de trancher. Sens à l'endroit, à l'envers et conseils.
 reflectionQuestions: ["De quoi aurais-tu besoin pour te sentir assez reposé avant de décider ?", "Cette décision est-elle vraiment urgente, ou est-ce la pression qui le fait croire ?", "Quelles voix extérieures pourrais-tu mettre en sourdine quelques jours ?", "Que te dit ton intuition quand ton esprit est enfin calme ?"]
 notMeanings: ["Le Quatre d'Épées ne signifie pas que la réponse est un non définitif.", "Il ne t'encourage pas à fuir indéfiniment la décision.", "Il ne parle pas d'échec, mais d'une pause qui prépare la suite."]
 lifeSituations: ["On te presse de répondre à une offre alors que tu es épuisé.", "Tu sors d'une période difficile et tu dois faire un choix important.", "Tu as recueilli tellement d'avis que tu ne sais plus ce que tu penses toi-même.", "Tu hésites à prendre un congé ou une pause avant de t'engager dans un nouveau projet."]
 ---
-Le Quatre d'Épées au tarot de la décision te demande de faire une pause avant de choisir. Quand cette carte de repos et de retrait apparaît face à un dilemme, elle ne te pousse pas à agir : elle t'invite à poser les armes, à récupérer et à laisser ton esprit se clarifier. Une bonne décision naît rarement de la fatigue, et cette carte le rappelle avec douceur.
+Au tarot, face à une décision, le Quatre d'Épées te demande de faire une pause avant de choisir. Quand cette carte de repos et de retrait apparaît face à un dilemme, elle ne te pousse pas à agir : elle t'invite à poser les armes, à récupérer et à laisser ton esprit se clarifier. Une bonne décision naît rarement de la fatigue, et cette carte le rappelle avec douceur.
 
 ## Quatre d'Épées : oui ou non ?
 
@@ -25,7 +25,7 @@ Les Épées sont liées à l'élément air, celui du mental. Le chiffre quatre e
 
 À l'endroit, la carte suggère que ton esprit est saturé. Trop d'informations, trop de stress, trop d'avis divergents. Dans cet état, chaque option paraît floue ou menaçante. Le Quatre d'Épées te dit : arrête-toi, ne décide rien aujourd'hui.
 
-Ce n'est pas de la procrastination, c'est de l'entretien. En te retirant, tu coupes les influences extérieures et laisses retomber la poussière. Les pressions sociales et les peurs immédiates s'estompent, et ta propre vérité peut émerger.
+Ce n'est pas de la procrastination, c'est de la récupération. En te retirant, tu coupes les influences extérieures et laisses retomber la poussière. Les pressions sociales et les peurs immédiates s'estompent, et ta propre vérité peut émerger.
 
 La carte rappelle aussi que tu as le droit de faire une pause sans culpabilité. Le repos n'est pas de la paresse, c'est de la sagesse. Ton énergie reviendra, et avec elle, la clarté.
 
@@ -47,7 +47,7 @@ Le Quatre d'Épées ne demande pas une pause floue, mais un retrait conscient. P
 
 Pendant ce temps, évite de ressasser. Chaque fois que la question revient, note-la sur un papier et remets-la à plus tard, comme le chevalier qui laisse ses épées accrochées au mur. Occupe-toi de ton corps : dormir, marcher, respirer lentement quelques minutes.
 
-À la fin de la pause, relis ton dilemme d'un œil reposé. Souvent, une option paraît soudain plus évidente, ou une nouvelle piste apparaît. Si rien n'a bougé, ce n'est pas grave : tu décideras au moins avec un esprit plus clair et moins de regrets possibles.
+À la fin de la pause, relis ton dilemme d'un œil reposé. Souvent, une option paraît soudain plus évidente, ou une nouvelle piste apparaît. Si rien n'a bougé, ce n'est pas grave : tu décideras au moins avec un esprit plus clair et moins de risques de regrets.
 
 ## Le Quatre d'Épées à l'envers dans une décision
 
@@ -59,8 +59,8 @@ Pour savoir quelle lecture s'applique, écoute ton corps. Es-tu épuisé et agit
 
 ## Le conseil du Quatre d'Épées pour décider
 
-Accorde-toi une incubation. Formule clairement ta question avant de dormir, puis laisse-la de côté jusqu'au lendemain ou pendant quelques jours. Souvent, la réponse émerge d'elle-même lorsque l'esprit cesse de la chercher.
+Accorde-toi un temps d'incubation. Formule clairement ta question avant de dormir, puis laisse-la de côté jusqu'au lendemain ou pendant quelques jours. Souvent, la réponse émerge d'elle-même lorsque l'esprit cesse de la chercher.
 
-Crée un vrai silence : éteins tes écrans, évite de redemander l'avis de tout le monde, marche seul dans un lieu calme. Un vrai repos, pas juste du défilement sur ton téléphone.
+Crée un vrai silence : éteins tes écrans, évite de redemander l'avis de tout le monde, marche seul dans un lieu calme. Un vrai repos, pas des heures à faire défiler ton téléphone.
 
 Le chevalier de la carte garde son épée tout près de lui. Quand tu te relèveras, elle sera là, plus affûtée, et ta décision aura la netteté qu'aucune précipitation ne peut offrir.

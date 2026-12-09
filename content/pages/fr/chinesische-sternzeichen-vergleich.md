@@ -1,8 +1,8 @@
 ---
-title: Compatibilité des signes chinois : triades, oppositions et éléments
+title: Compatibilité des signes chinois : triades et oppositions
 metaDescription: Compatibilité des signes chinois : les quatre triades, les six oppositions, l'élément de l'année et ton signe selon la date du Nouvel An chinois.
 ---
-La compatibilité des signes chinois compare deux des douze animaux du [zodiaque chinois](/fr/zodiaque-chinois/). Choisis deux signes plus haut, ou entre les années de naissance dans le quiz, et la comparaison te montre leurs éléments, leur polarité yin ou yang et leurs affinités. Pour lire ce résultat avec du recul, il est utile de connaître les règles classiques sur lesquelles l'astrologie chinoise s'appuie.
+La compatibilité des signes chinois compare deux des douze animaux du [zodiaque chinois](/fr/zodiaque-chinois/). Choisis deux signes plus haut, ou saisis les années de naissance dans le quiz, et la comparaison te montre leurs éléments, leur polarité yin ou yang et leurs affinités. Pour lire ce résultat avec du recul, il est utile de connaître les règles classiques sur lesquelles l'astrologie chinoise s'appuie.
 
 ### Les quatre triades traditionnelles
 
@@ -17,7 +17,7 @@ Deux signes de la même triade sont traditionnellement considérés comme très 
 
 ### Les six oppositions
 
-À l'inverse, les signes séparés de six ans se font face dans le cercle des douze animaux. La tradition parle d'opposition ou de « clash » :
+À l'inverse, les signes séparés de six ans se font face dans le cercle des douze animaux. La tradition parle d'opposition (*chong*) :
 
 - Rat et Cheval
 - Buffle et Chèvre
@@ -26,7 +26,7 @@ Deux signes de la même triade sont traditionnellement considérés comme très 
 - Dragon et Chien
 - Serpent et Cochon
 
-Une opposition ne veut pas dire qu'une relation est vouée à l'échec. Elle décrit deux rythmes très différents : le [Cheval](/fr/zodiaque-chinois/cheval/) veut bouger quand le [Rat](/fr/zodiaque-chinois/rat/) veut sécuriser, le Dragon cherche la grandeur quand le Chien veut d'abord être juste. Ces couples se heurtent plus vite, mais peuvent aussi beaucoup apprendre l'un de l'autre.
+Une opposition ne veut pas dire qu'une relation est vouée à l'échec. Elle décrit deux rythmes très différents : le [Cheval](/fr/zodiaque-chinois/cheval/) veut bouger quand le [Rat](/fr/zodiaque-chinois/rat/) veut assurer ses arrières, le Dragon cherche la grandeur quand le Chien veut d'abord être juste. Ces couples se heurtent plus vite, mais peuvent aussi beaucoup apprendre l'un de l'autre.
 
 ### L'élément de l'année
 

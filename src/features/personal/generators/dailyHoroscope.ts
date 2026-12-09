@@ -122,32 +122,32 @@ export const DAILY_FALLBACKS: Record<string, DailyHoroscopeText> = {
   en: {
     theme: 'Today, cosmic energy invites you to listen to your inner voice and stay open to new perspectives.',
     challenges: 'Try not to get lost in details. Sometimes it is more important to keep the bigger picture in view.',
-    opportunities: 'Encounters and conversations can be especially enriching today. Stay open to unexpected impulses.',
+    opportunities: 'Encounters and conversations can be especially rewarding today. Stay open to unexpected ideas.',
     advice: 'Take a quiet moment before making important decisions. Your intuition is especially strong today.',
   },
   es: {
     theme: 'Hoy la energía cósmica te invita a escuchar tu voz interior y a abrirte a nuevas perspectivas.',
     challenges: 'Procura no perderte en los detalles. A veces es más importante mantener una visión global.',
-    opportunities: 'Los encuentros y conversaciones pueden ser especialmente enriquecedores hoy. Mantente abierta a impulsos inesperados.',
-    advice: 'Tómate un momento de calma antes de tomar decisiones importantes. Tu intuición está especialmente fuerte hoy.',
+    opportunities: 'Hoy los encuentros y las conversaciones pueden ser especialmente enriquecedores. Déjate sorprender por ideas inesperadas.',
+    advice: 'Date un momento de calma antes de tomar decisiones importantes: hoy tu intuición es especialmente fuerte.',
   },
   fr: {
-    theme: 'Aujourd’hui, l’énergie cosmique t’invite à écouter ta voix intérieure et à rester ouverte à de nouvelles perspectives.',
+    theme: 'Aujourd’hui, l’énergie cosmique t’invite à écouter ta voix intérieure et à t’ouvrir à de nouvelles perspectives.',
     challenges: 'Veille à ne pas te perdre dans les détails. Parfois, il est plus important de garder une vue d’ensemble.',
-    opportunities: 'Les rencontres et les échanges peuvent être particulièrement enrichissants aujourd’hui. Reste ouverte aux impulsions inattendues.',
+    opportunities: 'Les rencontres et les échanges peuvent être particulièrement enrichissants aujourd’hui. Laisse-toi surprendre par des idées inattendues.',
     advice: 'Prends un moment de calme avant de prendre des décisions importantes. Ton intuition est particulièrement forte aujourd’hui.',
   },
   it: {
     theme: 'Oggi l’energia cosmica ti invita ad ascoltare la tua voce interiore e ad aprirti a nuove prospettive.',
     challenges: 'Cerca di non perderti nei dettagli. A volte è più importante mantenere una visione d’insieme.',
-    opportunities: 'Incontri e conversazioni possono essere particolarmente arricchenti oggi. Rimani aperta a impulsi inaspettati.',
-    advice: 'Prenditi un momento di quiete prima di prendere decisioni importanti. La tua intuizione è particolarmente forte oggi.',
+    opportunities: 'Oggi incontri e conversazioni possono rivelarsi particolarmente arricchenti. Lasciati sorprendere da spunti inattesi.',
+    advice: 'Prenditi un momento di quiete prima di prendere decisioni importanti: oggi la tua intuizione è particolarmente forte.',
   },
   tr: {
     theme: 'Bugün kozmik enerji seni iç sesini dinlemeye ve yeni bakış açılarına açık olmaya davet ediyor.',
-    challenges: 'Detaylarda kaybolmamaya dikkat et. Bazen büyük resmi görmek daha önemlidir.',
-    opportunities: 'Karşılaşmalar ve sohbetler bugün özellikle besleyici olabilir. Beklenmedik ilhamlara açık ol.',
-    advice: 'Önemli kararlar almadan önce kısa bir sessizlik anı yarat. Sezgilerin bugün özellikle güçlü.',
+    challenges: 'Ayrıntılarda kaybolmamaya dikkat et. Bazen büyük resmi görmek daha önemlidir.',
+    opportunities: 'Karşılaşmalar ve sohbetler bugün sana özellikle iyi gelebilir. Beklenmedik ilhamlara açık ol.',
+    advice: 'Önemli kararlar vermeden önce kendine kısa bir sessizlik anı tanı. Sezgilerin bugün özellikle güçlü.',
   },
 }
 

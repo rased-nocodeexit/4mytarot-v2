@@ -1,5 +1,5 @@
 ---
-title: Sette di Coppe Tarocchi: rovesciato in amore e sì o no
+title: Sette di Coppe nei tarocchi: rovesciato in amore e sì o no
 metaDescription: Il Sette di Coppe risponde forse: troppe opzioni, poca chiarezza. Cosa dice come sentimenti, come persona e rovesciato in amore, quando la nebbia si dirada.
 ---
 ## Simbolismo del Sette di Coppe
@@ -12,7 +12,7 @@ Il messaggio sta proprio in questa sospensione. Le coppe appartengono all'acqua,
 
 Rovesciato, il Sette di Coppe in amore indica spesso il momento in cui le fantasie cominciano a mostrare le loro crepe. In coppia può emergere una domanda scomoda: amo la persona che ho accanto o l'immagine che avevo costruito nella mia testa? Capita, per esempio, dopo una convivenza appena iniziata, quando le abitudini quotidiane sostituiscono le serate perfette immaginate all'inizio. La carta non annuncia una crisi; invita a confrontare aspettative e fatti con calma, magari raccontandovi a vicenda che cosa ciascuno immaginava.
 
-Per chi è single, la carta rovesciata può descrivere due situazioni opposte. A volte è un risveglio: smetti di scorrere profili all'infinito e capisci che cosa cerchi davvero. Altre volte segnala che ti rifugi in un amore immaginato, come una persona irraggiungibile o un ex idealizzato, per non rischiare un incontro reale. Chiederti quale delle due ti somiglia è già un passo. Il lato dritto della carta è approfondito nella guida [il Sette di Coppe in amore tra sogni e realtà](/it/guida/carte/sette-di-coppe-tarot-amore/).
+Per chi è single, la carta rovesciata può descrivere due situazioni opposte. A volte è un risveglio: smetti di scorrere profili all'infinito e capisci che cosa cerchi davvero. Altre volte segnala che ti rifugi in un amore immaginato, come una persona irraggiungibile o un ex idealizzato, per non rischiare un incontro reale. Chiederti quale delle due ti somiglia è già un passo. Il lato dritto della carta è approfondito nella guida al [Sette di Coppe in amore tra sogni e realtà](/it/guida/carte/sette-di-coppe-tarot-amore/).
 
 ## Sette di Coppe come sentimenti
 

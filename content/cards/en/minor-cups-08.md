@@ -16,7 +16,7 @@ For singles, it often points backwards: rereading old messages from an ex at mid
 
 ## Eight of Cups as feelings
 
-Drawn on "what do they feel for me?", the Eight of Cups often describes someone who feels that something is missing. They may be quieter, slower to reply, more absorbed in their own thoughts, as if part of them has already started walking. That does not always mean they stopped caring. People often leave things they care about, simply because those things no longer answer a deeper need. The restlessness may also concern their own life rather than you: work, home, a sense of drifting.
+Drawn for "what do they feel for me?", the Eight of Cups often describes someone who feels that something is missing. They may be quieter, slower to reply, more absorbed in their own thoughts, as if part of them has already started walking. That does not always mean they stopped caring. People often leave things they care about, simply because those things no longer answer a deeper need. The restlessness may also concern their own life rather than you: work, home, a sense of drifting.
 
 Reversed, the card can show someone torn between going and staying, or someone who drifted away and now thinks about reaching back. Treat both readings as possibilities to reflect on. Only the person can tell you what they actually feel.
 
@@ -26,7 +26,7 @@ Reversed, the card can show someone torn between going and staying, or someone w
 
 ## Eight of Cups as your card of the day
 
-As your card of the day, the Eight of Cups points to the places where you are going through the motions. Notice the meeting you sit through out of habit, the group chat you open without reading, the evening plan you keep only because it is on the calendar. Today is a good day to leave one small thing early. Concretely: unsubscribe from one list, close a project file you know is finished, or take a twenty-minute walk alone after dinner and let your thoughts wander. Tomorrow you can see what comes next with the [daily tarot card](/en/daily-card/).
+As your card of the day, the Eight of Cups points to the places where you are going through the motions. Notice the meeting you sit through out of habit, the group chat you open without reading, the evening plan you keep only because it is on the calendar. Today is a good day to leave one small thing early. A practical step: unsubscribe from one list, close a project file you know is finished, or take a twenty-minute walk alone after dinner and let your thoughts wander. Tomorrow you can see what comes next with the [daily tarot card](/en/daily-card/).
 
 ## Eight of Cups as a person
 
@@ -38,7 +38,7 @@ For wellbeing, the Eight of Cups draws attention to routines that drain more tha
 
 ## Eight of Cups affirmation
 
-"I can honour what I built and still choose to walk on."
+"I can honor what I built and still choose to walk on."
 
 "I am allowed to want more than a life that only looks complete."
 
@@ -46,11 +46,11 @@ For wellbeing, the Eight of Cups draws attention to routines that drain more tha
 
 ### Does the Eight of Cups mean a breakup?
 
-It is one of the most common worries when this card appears in a love reading. The card can describe the end of a relationship, but it does not predict who leaves or when. Its core is an inner realisation that something no longer fills you. That may concern the whole relationship, or only a role you play in it, a routine, or an old way of arguing. Ask yourself what exactly feels empty before deciding what has to go.
+It is one of the most common worries when this card appears in a love reading. The card can describe the end of a relationship, but it does not predict who leaves or when. Its core is an inner realization that something no longer fills you. That may concern the whole relationship, or only a role you play in it, a routine, or an old way of arguing. Ask yourself what exactly feels empty before deciding what has to go.
 
 ### What is the difference between the Eight of Cups and the Five of Cups?
 
-Both cards involve cups and a sense of loss, but the stories differ. In the [Five of Cups](/en/lexicon/five-of-cups-tarot-lexikon/), cups have spilled and the figure is still grieving over them. In the Eight, the cups stand intact and the figure leaves them by choice. The Five asks you to mourn what went wrong; the Eight asks you to accept that something can be fine and still not be yours anymore.
+Both cards involve cups and a sense of loss, but the stories differ. In the [Five of Cups](/en/lexicon/five-of-cups-tarot-lexikon/), cups have spilled and the figure is still grieving over them. In the Eight, the cups stand intact and the figure leaves them by choice. The Five asks you to mourn what went wrong; the Eight asks you to accept that something can be fine and still not be yours any more.
 
 ### What does the Eight of Cups mean reversed at work?
 

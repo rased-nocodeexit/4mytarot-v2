@@ -1,5 +1,5 @@
 ---
-title: As de Coupes Tarot : sentiments, inversé en amour et oui/non
+title: As de Coupes Tarot : sentiments, inversé et oui ou non
 metaDescription: L'As de Coupes répond oui. Ce qu'il révèle en sentiments, comme carte du jour et inversé en amour, quand le cœur hésite à s'ouvrir de nouveau.
 ---
 ## Symbolisme de l'As de Coupes
@@ -30,7 +30,7 @@ Une journée placée sous l'As de Coupes invite à remarquer ce qui te touche. U
 
 ## L'As de Coupes en tant que personne
 
-Comme portrait, l'As de Coupes décrit quelqu'un dont le cœur est grand ouvert. Cette personne pleure devant un film sans s'en excuser, sent l'ambiance d'une pièce dès qu'elle y entre et offre son écoute avant même qu'on la lui demande. Ses forces : l'empathie, la sincérité, une intuition fine et une rare capacité à faire sentir aux autres qu'ils comptent. Elle aime les commencements, qu'il s'agisse d'amitiés, d'élans créatifs ou de coups de cœur. Son côté ombre tient au même débordement : elle peut donner jusqu'à s'épuiser, confondre l'intensité d'un début avec la profondeur d'un lien, ou absorber les émotions des autres au point de perdre les siennes de vue. Si cette carte te ressemble, demande-toi qui remplit ta coupe à toi.
+Comme portrait, l'As de Coupes décrit quelqu'un dont le cœur est grand ouvert. Cette personne pleure devant un film sans s'en excuser, sent l'ambiance d'une pièce dès qu'elle y entre et offre son écoute avant même qu'on la lui demande. Ses forces : l'empathie, la sincérité, une intuition fine et une rare capacité à faire sentir aux autres qu'ils comptent. Elle aime les commencements, qu'il s'agisse d'amitiés, d'élans créatifs ou de coups de cœur. Sa part d'ombre tient au même débordement : elle peut donner jusqu'à s'épuiser, confondre l'intensité d'un début avec la profondeur d'un lien, ou absorber les émotions des autres au point de perdre les siennes de vue. Si cette carte te ressemble, demande-toi qui remplit ta coupe à toi.
 
 ## As de Coupes : santé et bien-être
 

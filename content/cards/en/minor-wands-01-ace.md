@@ -16,7 +16,7 @@ For singles, the reversed Ace often shows hesitation at the starting line. Think
 
 ## Ace of Wands as feelings
 
-Upright, the Ace of Wands as feelings speaks of attraction with real energy behind it. The person tends to feel excited about you, curious and drawn in, with a sense that something new and lively could start between you. This is often a spark that is physical and emotional at once: they may think about you more than they expected, want to see you again soon. What the card does not show yet is depth or durability. It describes the beginning of feelings, not their final shape.
+Upright, the Ace of Wands as feelings speaks of attraction with real energy behind it. The person tends to feel excited about you, curious and drawn in, with a sense that something new and lively could start between you. This is often a spark that is physical and emotional at once: they may think about you more than they expected and want to see you again soon. What the card does not show yet is depth or durability. It describes the beginning of feelings, not their final shape.
 
 Reversed, the Ace suggests interest that is held back or uncertain. They may be attracted but cautious, distracted by other parts of their life, or unsure whether to act on what they feel. Read this as a tendency to reflect on rather than as knowledge of their inner life. Asking them, kindly and directly, is the reliable way to find out where you stand.
 
@@ -26,11 +26,11 @@ Reversed, the Ace suggests interest that is held back or uncertain. They may be 
 
 ## Ace of Wands as your card of the day
 
-As your card of the day, the Ace of Wands brings a burst of energy and ideas. Watch for the moment when something sparks your interest: a thought in the shower, a conversation that makes you want to try something, a sudden urge to rearrange a room or start sketching. Today favours action over long planning, as long as the action is small enough to begin immediately. A useful step: give one new idea fifteen focused minutes before the evening, whether that means writing the first paragraph, sending one email or buying the materials. Tomorrow you can draw again with the [daily card](/en/daily-card/).
+As your card of the day, the Ace of Wands brings a burst of energy and ideas. Watch for the moment when something sparks your interest: a thought in the shower, a conversation that makes you want to try something, a sudden urge to rearrange a room or start sketching. Today favors action over long planning, as long as the action is small enough to begin immediately. A useful step: give one new idea fifteen focused minutes before the evening, whether that means writing the first paragraph, sending one email or buying the materials. Tomorrow you can draw again with the [daily card](/en/daily-card/).
 
 ## Ace of Wands as a person
 
-As a person, the Ace of Wands is less a personality type than a person in a particular state: someone who has just been lit up by a new passion. They talk quickly about their plan, their new hobby or the business they want to found, and their enthusiasm can motivate everyone around them. In a reading, the card may also point to someone who brings a spark into your life. Their strengths are energy, courage and originality. The shadow side is staying power. They may start many things and finish few, or lose interest the moment the work turns into routine. When the card describes you, it asks which of your sparks deserves real fuel.
+As a person, the Ace of Wands is less a personality type than a person in a particular state: someone who has just been lit up by a new passion. They talk quickly about their plan, their new hobby or the business they want to start, and their enthusiasm can motivate everyone around them. In a reading, the card may also point to someone who brings a spark into your life. Their strengths are energy, courage and originality. The shadow side is staying power. They may start many things and finish few, or lose interest the moment the work turns into routine. When the card describes you, it asks which of your sparks deserves real fuel.
 
 ## Ace of Wands for health and wellbeing
 
@@ -46,7 +46,7 @@ For wellbeing, the Ace of Wands points to a return of energy and a wish to move.
 
 ### Is the Ace of Wands about passion and desire?
 
-Often, yes. Because wands belong to fire, many readers associate this ace with attraction, sexual energy and the thrill of a new romance, and in a love reading that is a fair way to read it. But the card's fire is broader than romance. The same spark can show up as creative drive, ambition or the urge to change something in your life.
+Often, yes. Because Wands belong to fire, many readers associate this ace with attraction, sexual energy and the thrill of a new romance, and in a love reading that is a fair way to read it. But the card's fire is broader than romance. The same spark can show up as creative drive, ambition or the urge to change something in your life.
 
 ### What is the difference between the Ace of Wands and the Ace of Cups?
 

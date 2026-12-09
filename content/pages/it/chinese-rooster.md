@@ -53,7 +53,7 @@ Il Gallo ha come elemento fisso il **Metallo** e una polarità **yin**. A ogni a
 - 2017 – Gallo di Fuoco
 - 2029 – Gallo di Terra
 
-Una nota importante sulle date: il nuovo anno cinese inizia con il Capodanno cinese, tra il 21 gennaio e il 20 febbraio. Chi è nato a gennaio o nei primi giorni di febbraio potrebbe dunque essere ancora una Scimmia. Tutti i dodici animali sono descritti nella pagina dei [segni dello zodiaco cinese](/it/zodiaco-cinese/).
+Una nota importante sulle date: il nuovo anno cinese inizia con il Capodanno cinese, tra il 21 gennaio e il 20 febbraio. Chi è nato a gennaio o nei primi giorni di febbraio potrebbe dunque essere ancora una Scimmia. Tutti e dodici gli animali sono descritti nella pagina dei [segni dello zodiaco cinese](/it/zodiaco-cinese/).
 
 ### Il Gallo nel 2026, anno del Cavallo di Fuoco
 
@@ -61,7 +61,7 @@ L'anno del Cavallo di Fuoco va dal 17 febbraio 2026 al 5 febbraio 2027, poi lasc
 
 ### Il Gallo nell'anno della Capra di Fuoco 2027
 
-Dal 6 febbraio 2027 al 25 gennaio 2028 è l'anno della Capra di Fuoco. Dopo un anno del Cavallo che la tradizione considera difficile per il Gallo, la Capra non rientra tra i segni con cui il Gallo ha una relazione tradizionale particolare: niente armonia speciale, niente scontro. Resta il carattere generale dell'anno, un fuoco yin che scalda senza divampare: più quieto, sensibile, orientato alla casa, alla bellezza e alla pazienza. Per un segno che ama l'ordine è un clima meno caotico, ma anche meno strutturato di quanto vorrebbe.
+Dal 6 febbraio 2027 al 25 gennaio 2028 è l'anno della Capra di Fuoco. Dopo l'anno del Cavallo, che la tradizione considera difficile per il Gallo, arriva un segno con cui il Gallo non ha legami particolari: niente armonia speciale, niente scontro. Resta il carattere generale dell'anno, un fuoco yin che scalda senza divampare: più quieto, sensibile, orientato alla casa, alla bellezza e alla pazienza. Per un segno che ama l'ordine è un clima meno caotico, ma anche meno strutturato di quanto vorrebbe.
 
 In amore il tema può essere la tenerezza espressa senza uno scopo pratico. Il Gallo mostra affetto organizzando e risolvendo; l'anno della Capra suggerisce di chiederti se la persona accanto a te desideri anche, ogni tanto, un momento di vicinanza senza agenda. Sul lavoro potresti trovarti in contesti dove le decisioni nascono dal consenso più che dalle regole: osserva quando la tua precisione aiuta il gruppo e quando invece diventa una critica che frena. Per il tuo equilibrio, l'anno invita a smettere di misurare i risultati anche nel tempo libero: un'attività creativa fatta in modo imperfetto, ma con piacere, è un ottimo esercizio.
 

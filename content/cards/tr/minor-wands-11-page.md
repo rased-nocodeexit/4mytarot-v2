@@ -1,5 +1,5 @@
 ---
-title: Asaların Prensi Tarot: Kişi Olarak, Duygular ve Ters Aşk
+title: Asaların Prensi: Kişi Olarak, Duygular ve Ters Aşk Anlamı
 metaDescription: Asaların Prensi evet/hayır sorusunda evet der. Kişi olarak meraklı ruhu, duygulardaki taze heyecanı ve ters aşkta sönen hevesleri keşfet.
 ---
 ## Asaların Prensi kartının sembolleri
@@ -10,7 +10,7 @@ Semender, eski inanışlarda ateşte yaşayabildiği düşünülen bir canlıdı
 
 ## Ters Asaların Prensi aşkta
 
-Ters Asaların Prensi aşkta, başlangıçtaki heyecanın sürdürülemediği durumları anlatır. Bekarlar için bu, uygulamada uzun uzun yazışıp buluşma sırası gelince ortadan kaybolan birini ya da senin her yeni tanışmaya büyük bir coşkuyla başlayıp üç hafta sonra ilgini kaybetmeni anlatabilir. Kart burada "aşk bulamayacaksın" demez; merakla bağlılık arasındaki köprünün henüz kurulmadığını gösterir.
+Ters Asaların Prensi aşkta, başlangıçtaki heyecanın sürdürülemediği durumları anlatır. Bekârlar için bu, uygulamada uzun uzun yazışıp buluşma sırası gelince ortadan kaybolan birini ya da senin her yeni tanışmaya büyük bir coşkuyla başlayıp üç hafta sonra ilgini kaybetmeni anlatabilir. Kart burada "aşk bulamayacaksın" demez; merakla bağlılık arasındaki köprünün henüz kurulmadığını gösterir.
 
 İlişkide olanlar için ters kart, mesajı bol ama derinliği az bir döneme işaret edebilir: Planlar yapılır ama hayata geçmez, "bir gün şuraya gideriz" cümleleri havada kalır. Bazen de partnerlerden biri ilişkinin rutinini sıkıcı bulur ve heyecanı başka yerde arar. Ufak ama somut bir sürpriz, hiç denemediğiniz bir etkinlik ya da birlikte öğrenilecek yeni bir şey kıvılcımı yeniden yakabilir. Düz anlamı merak ediyorsan [Asaların Prensi'nin aşktaki anlamı](/tr/rehber/kartlar/asalarin-prensi-tarot-ask/) yazısına göz at.
 
@@ -22,7 +22,7 @@ Ters gelirse kart, ilginin dalgalı olabileceğini anlatır: Bir gün coşkulu m
 
 ## Asaların Prensi: evet mi hayır mı?
 
-**Evet** – Asaların Prensi, yeni bir şeye başlamaya, denemeye ve öğrenmeye açık bir evet verir. Kartın enerjisi taze bir merak ve hareket isteğidir; bu yüzden "Bu kursa yazılmalı mıyım?", "İlk mesajı ben mi atayım?", "Hobi olarak başladığım işi paylaşmalı mıyım?" gibi sorular için çok uygundur. Ters geldiğinde cevap evet olarak kalır ama bir şartla gelir: İşe başlamadan önce gerçekten sürdürmeye niyetin olup olmadığına bak. Büyük ve geri dönüşü zor kararlarda ise kart, önce küçük bir deneme yapmayı vurgular. Sorunu [evet mi hayır mı sorusuna tek kart](/tr/evet-hayir-tarot/) çekerek sorabilirsin.
+**Evet** – Asaların Prensi, yeni bir şeye başlamaya, denemeye ve öğrenmeye açık bir evet verir. Kartın enerjisi taze bir merak ve hareket isteğidir; bu yüzden "Bu kursa yazılmalı mıyım?", "İlk mesajı ben mi atayım?", "Hobi olarak başladığım işi paylaşmalı mıyım?" gibi sorular için çok uygundur. Ters geldiğinde cevap evet olarak kalır ama bir şartla gelir: İşe başlamadan önce gerçekten sürdürmeye niyetin olup olmadığına bak. Büyük ve geri dönüşü zor kararlarda ise kart, önce küçük bir deneme yapmayı vurgular. Sorunu [evet hayır tarot](/tr/evet-hayir-tarot/) ile tek kart çekerek sorabilirsin.
 
 ## Günün kartı olarak Asaların Prensi
 

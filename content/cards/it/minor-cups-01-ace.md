@@ -1,5 +1,5 @@
 ---
-title: Asso di Coppe Tarocchi: sì o no, sentimenti e come persona
+title: Asso di Coppe nei tarocchi: sì o no, sentimenti e persona
 metaDescription: L'Asso di Coppe risponde sì. Scopri cosa dice come sentimenti e come persona, e perché rovesciato in amore parla di un cuore che fatica a ricevere.
 ---
 ## Simbolismo dell'Asso di Coppe
@@ -12,7 +12,7 @@ La mano che spunta dalla nuvola è un motivo comune a tutti gli assi: indica un 
 
 Rovesciato, l'Asso di Coppe in amore raramente parla di un amore che manca. Più spesso descrive un cuore che, per qualche motivo, non riesce a ricevere ciò che già gli viene offerto. Nella coppia può essere il partner che ti scrive un messaggio affettuoso mentre tu rispondi con una battuta per cambiare discorso, oppure una fase in cui l'intimità si è ridotta a gesti di routine: il bacio veloce prima di uscire, la serata davanti a uno schermo. Nulla di grave, ma l'acqua non scorre più come prima.
 
-Per chi è single, la carta capovolta può indicare un'apertura solo apparente: profili sulle app, appuntamenti fissati e poi disdetti, la tendenza a misurare ogni persona nuova sulla delusione precedente. A volte segnala anche il bisogno di riempire prima la propria coppa, con tempo, cura e amicizie, invece di cercarla negli altri. Una domanda utile: cosa ti renderebbe più facile lasciarti voler bene? Il lato dritto della carta è approfondito nella guida [l'Asso di Coppe in amore e nelle relazioni](/it/guida/carte/asso-di-coppe-tarot-amore/).
+Per chi è single, la carta rovesciata può indicare un'apertura solo apparente: profili sulle app, appuntamenti fissati e poi disdetti, la tendenza a misurare ogni persona nuova sulla delusione precedente. A volte segnala anche il bisogno di riempire prima la propria coppa, con tempo, cura e amicizie, invece di cercarla negli altri. Una domanda utile: cosa ti renderebbe più facile lasciarti voler bene? Il lato dritto della carta è approfondito nella guida all'[Asso di Coppe in amore e nelle relazioni](/it/guida/carte/asso-di-coppe-tarot-amore/).
 
 ## Asso di Coppe come sentimenti
 
@@ -54,4 +54,4 @@ Sul piano del benessere, l'Asso di Coppe richiama il legame tra emozioni ed ener
 
 ### Cosa significa l'Asso di Coppe rovesciato nel lavoro?
 
-Nel lavoro, la carta capovolta indica spesso una creatività che non trova spazio: idee lasciate nel cassetto, un progetto che ami ridotto a pura routine, o la sensazione di dare molto a un ambiente che restituisce poco. Può essere il segnale per chiederti dove investire il tuo entusiasmo, anche fuori dall'orario d'ufficio. Il lato dritto e le opportunità creative sono descritti in [l'Asso di Coppe nella carriera](/it/guida/carte/asso-di-coppe-tarot-carriera/).
+Nel lavoro, la carta rovesciata indica spesso una creatività che non trova spazio: idee lasciate nel cassetto, un progetto che ami ridotto a pura routine, o la sensazione di dare molto a un ambiente che restituisce poco. Può essere il segnale per chiederti dove investire il tuo entusiasmo, anche fuori dall'orario d'ufficio. Il lato dritto e le opportunità creative sono descritti nell'articolo [L'Asso di Coppe nella carriera](/it/guida/carte/asso-di-coppe-tarot-carriera/).

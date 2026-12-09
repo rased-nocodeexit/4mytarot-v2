@@ -1,6 +1,6 @@
 ---
 title: Five of Swords Tarot: Feelings, Yes or No & As a Person
-metaDescription: The Five of Swords leans towards no. Explore it as feelings, as a person and reversed in love, when pride decides who apologises after a fight.
+metaDescription: The Five of Swords leans towards no. Explore it as feelings, as a person and reversed in love, when pride decides who apologizes after a fight.
 ---
 ## Five of Swords symbolism: what the card shows
 
@@ -10,13 +10,13 @@ Read together, the details describe a win that leaves the winner alone. He has c
 
 ## Five of Swords reversed in love
 
-Reversed, the Five of Swords in love often describes the moment after a fight when pride decides what happens next. For couples, it can show a long-running argument finally losing steam: you are both tired of scoring points about whose family gets Christmas or who forgot what. That opens a door to apologise and repair, if one of you is willing to stop needing to win. The reversed card can also point to resentment that lingers after a "resolved" conflict, where one partner gave in to keep the peace and quietly keeps the score.
+Reversed, the Five of Swords in love often describes the moment after a fight when pride decides what happens next. For couples, it can show a long-running argument finally losing steam: you are both tired of scoring points about whose family gets Christmas or who forgot what. That opens a door to apologize and repair, if one of you is willing to stop needing to win. The reversed card can also point to resentment that lingers after a "resolved" conflict, where one partner gave in to keep the peace and quietly keeps the score.
 
-For singles, the card may relate to leaving a relationship where you always lost the argument, and learning to trust your own perspective again. It can also ask whether you bring a defensive stance into new dating, ready for a battle before anyone has attacked. Choosing curiosity over defence is often the first step. For the upright side, see [the Five of Swords love meaning](/en/guide/cards/five-of-swords-tarot-love/).
+For singles, the card may relate to leaving a relationship where you always lost the argument, and learning to trust your own perspective again. It can also ask whether you bring a defensive stance to new dates, ready for a battle before anyone has attacked. Choosing curiosity over defence is often the first step. For the upright side, see [the Five of Swords love meaning](/en/guide/cards/five-of-swords-tarot-love/).
 
 ## Five of Swords as feelings
 
-When you ask "what do they feel for me?" and draw the Five of Swords, the card tends to point to feelings coloured by tension. The person may feel hurt, defensive or resentful after a conflict between you, or they may still be caught up in proving a point. Some of that can be pride rather than a lack of care: they might miss you and still refuse to make the first move. In other cases, the card reflects a dynamic of competition, where attraction and rivalry are hard to tell apart.
+When you ask "what do they feel for me?" and draw the Five of Swords, the card tends to point to feelings colored by tension. The person may feel hurt, defensive or resentful after a conflict between you, or they may still be caught up in proving a point. Some of that can be pride rather than a lack of care: they might miss you and still refuse to make the first move. In other cases, the card reflects a dynamic of competition, where attraction and rivalry are hard to tell apart.
 
 Reversed, it can suggest that they are tired of the struggle and more open to making peace, or that they regret how something was handled. Read this as a reflection to weigh against what you know, because no card can confirm what is going on inside another person; only they can.
 
@@ -34,7 +34,7 @@ As a person, the Five of Swords describes someone who is quick, competitive and 
 
 ## Five of Swords for health and wellbeing
 
-For wellbeing, the Five of Swords points to the stress of ongoing conflict. Constant arguments, at home or at work, can leave you on edge, sleeping badly and replaying conversations long after they ended. The card encourages you to notice which battles drain you most and whether some can be dropped or postponed. Physical outlets such as a run, a long walk or a workout can help discharge tension, and so can talking a situation through with someone outside it. This card supports reflection and is not medical advice; for health worries, the right place to go is a doctor.
+For wellbeing, the Five of Swords points to the stress of ongoing conflict. Constant arguments, at home or at work, can leave you on edge, sleeping badly and replaying conversations long after they ended. The card encourages you to notice which battles drain you most and whether some can be dropped or postponed. Physical outlets such as a run, a long walk or a workout can help discharge tension, and so can talking a situation through with someone outside it. This card supports reflection and is not medical advice; for health worries, a doctor is the right person to see.
 
 ## Five of Swords affirmation
 

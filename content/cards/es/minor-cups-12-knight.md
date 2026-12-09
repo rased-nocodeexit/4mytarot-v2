@@ -22,7 +22,7 @@ Invertida, la carta puede indicar sentimientos intensos, pero inconstantes, que 
 
 ## Caballero de Copas: ¿sí o no?
 
-**Sí** – el Caballero de Copas responde con un sí ilusionado, el de una propuesta que llega con buena intención. Funciona especialmente bien en preguntas como «¿Debo declararme?», «¿Acepto esta invitación?» o «¿Presento mi proyecto creativo?». Su sí acompaña los pasos que nacen del corazón y se dan con delicadeza. Invertido, la respuesta sigue siendo sí, pero con una condición: comprueba que la oferta tiene fondo y que no te dejas llevar solo por el encanto del momento. Puedes plantear tu consulta en el [tarot sí o no online](/es/tarot-si-o-no/).
+**Sí**. El Caballero de Copas responde con un sí ilusionado, el de una propuesta que llega con buena intención. Funciona especialmente bien en preguntas como «¿Debo declararme?», «¿Acepto esta invitación?» o «¿Presento mi proyecto creativo?». Su sí acompaña los pasos que nacen del corazón y se dan con delicadeza. Invertido, la respuesta sigue siendo sí, pero con una condición: comprueba que la oferta tiene fondo y que no te dejas llevar solo por el encanto del momento. Puedes plantear tu consulta en el [tarot sí o no online](/es/tarot-si-o-no/).
 
 ## Caballero de Copas como carta del día
 
@@ -40,9 +40,9 @@ En el bienestar, el Caballero de Copas invita a moverte al ritmo de su caballo: 
 
 ## Afirmación del Caballero de Copas
 
-"Ofrezco mi corazón con delicadeza y lo acompaño con actos."
+«Ofrezco mi corazón con delicadeza y lo acompaño con actos.»
 
-"Sigo mis sueños sin perder de vista el camino que piso."
+«Sigo mis sueños sin perder de vista el camino que piso.»
 
 ## Preguntas frecuentes sobre el Caballero de Copas
 

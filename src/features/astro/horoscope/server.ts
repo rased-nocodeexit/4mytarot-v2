@@ -121,7 +121,7 @@ const TYPE_KEYWORDS: Record<'overview' | 'weekly' | 'lifeArea', Record<Locale, s
     de: ['Wochenhoroskop', 'diese Woche'],
     en: ['weekly horoscope', 'this week'],
     es: ['horóscopo semanal', 'esta semana'],
-    fr: ['horoscope hebdomadaire', 'cette semaine'],
+    fr: ['horoscope de la semaine', 'horoscope hebdomadaire'],
     it: ['oroscopo settimanale', 'questa settimana'],
     tr: ['haftalık burç yorumu', 'bu hafta'],
   },
@@ -137,17 +137,17 @@ const TYPE_KEYWORDS: Record<'overview' | 'weekly' | 'lifeArea', Record<Locale, s
     de: ['Horoskop-Übersicht', 'alle Sternzeichen'],
     en: ['horoscope overview', 'all zodiac signs'],
     es: ['resumen del horóscopo', 'todos los signos'],
-    fr: ['aperçu horoscope', 'tous les signes'],
+    fr: ['horoscope de tous les signes', 'signes astrologiques'],
     it: ['panoramica oroscopo', 'tutti i segni'],
     tr: ['burç özeti', 'tüm burçlar'],
   },
 }
 
 const LIFE_AREA_KEYWORDS: Record<LifeArea, Record<Locale, string>> = {
-  love: { de: 'Liebeshoroskop', en: 'love horoscope', es: 'horóscopo del amor', fr: 'horoscope amour', it: 'oroscopo amore', tr: 'aşk burcu' },
-  career: { de: 'Berufshoroskop', en: 'career horoscope', es: 'horóscopo laboral', fr: 'horoscope carrière', it: 'oroscopo lavoro', tr: 'kariyer burcu' },
-  finance: { de: 'Finanzhoroskop', en: 'finance horoscope', es: 'horóscopo financiero', fr: 'horoscope finances', it: 'oroscopo finanze', tr: 'finans burcu' },
-  health: { de: 'Gesundheitshoroskop', en: 'health horoscope', es: 'horóscopo salud', fr: 'horoscope santé', it: 'oroscopo salute', tr: 'sağlık burcu' },
+  love: { de: 'Liebeshoroskop', en: 'love horoscope', es: 'horóscopo del amor', fr: 'horoscope amour', it: 'oroscopo amore', tr: 'aşk burç yorumu' },
+  career: { de: 'Berufshoroskop', en: 'career horoscope', es: 'horóscopo laboral', fr: 'horoscope carrière', it: 'oroscopo lavoro', tr: 'kariyer burç yorumu' },
+  finance: { de: 'Finanzhoroskop', en: 'finance horoscope', es: 'horóscopo financiero', fr: 'horoscope finances', it: 'oroscopo finanze', tr: 'finans burç yorumu' },
+  health: { de: 'Gesundheitshoroskop', en: 'health horoscope', es: 'horóscopo de salud', fr: 'horoscope santé', it: 'oroscopo salute', tr: 'sağlık burç yorumu' },
 }
 
 /** Daily pages had no v1 HoroscopeSchema; their keywords reuse the daily wording above. */
@@ -172,14 +172,14 @@ export const WEEKLY_SECTION: Record<Locale, string> = {
   de: 'Wochenhoroskop',
   en: 'Weekly Horoscope',
   es: 'Horóscopo Semanal',
-  fr: 'Horoscope Hebdomadaire',
-  it: 'Oroscopo Settimanale',
+  fr: 'Horoscope de la semaine',
+  it: 'Oroscopo settimanale',
   tr: 'Haftalık Burç Yorumu',
 }
 
 export const LIFE_AREA_SECTION: Record<LifeArea, Record<Locale, string>> = {
-  love: { de: 'Liebeshoroskop', en: 'Love Horoscope', es: 'Horóscopo del Amor', fr: 'Horoscope Amour', it: 'Oroscopo Amore', tr: 'Aşk Burcu' },
-  career: { de: 'Berufshoroskop', en: 'Career Horoscope', es: 'Horóscopo Laboral', fr: 'Horoscope Carrière', it: 'Oroscopo Lavoro', tr: 'Kariyer Burcu' },
-  finance: { de: 'Finanzhoroskop', en: 'Finance Horoscope', es: 'Horóscopo Financiero', fr: 'Horoscope Finances', it: 'Oroscopo Finanze', tr: 'Finans Burcu' },
-  health: { de: 'Gesundheitshoroskop', en: 'Health Horoscope', es: 'Horóscopo Salud', fr: 'Horoscope Santé', it: 'Oroscopo Salute', tr: 'Sağlık Burcu' },
+  love: { de: 'Liebeshoroskop', en: 'Love Horoscope', es: 'Horóscopo del Amor', fr: 'Horoscope amour', it: "Oroscopo dell'amore", tr: 'Aşk Burç Yorumu' },
+  career: { de: 'Berufshoroskop', en: 'Career Horoscope', es: 'Horóscopo Laboral', fr: 'Horoscope carrière', it: 'Oroscopo del lavoro', tr: 'Kariyer Burç Yorumu' },
+  finance: { de: 'Finanzhoroskop', en: 'Finance Horoscope', es: 'Horóscopo Financiero', fr: 'Horoscope finances', it: 'Oroscopo delle finanze', tr: 'Finans Burç Yorumu' },
+  health: { de: 'Gesundheitshoroskop', en: 'Health Horoscope', es: 'Horóscopo de Salud', fr: 'Horoscope santé', it: 'Oroscopo della salute', tr: 'Sağlık Burç Yorumu' },
 }

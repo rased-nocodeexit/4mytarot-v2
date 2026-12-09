@@ -1,6 +1,6 @@
 ---
 title: L'Empereur Tarot : inversé en amour, personne et oui ou non
-metaDescription: L'Empereur répond oui à une question fermée. Ce qu'il dit en sentiments, inversé en amour et comme carte de l'année, quand la sécurité se change en contrôle.
+metaDescription: L'Empereur répond oui. Ce qu'il dit en sentiments, inversé en amour et comme carte de l'année, quand le besoin de sécurité se change en contrôle.
 ---
 ## Symbolisme de L'Empereur
 
@@ -30,7 +30,7 @@ Aujourd'hui, L'Empereur te pousse à mettre de l'ordre. Ce peut être au sens pr
 
 ## L'Empereur en tant que personne
 
-En tant que personne, L'Empereur désigne quelqu'un de fiable et organisé, qui prend naturellement les responsabilités. Dans une équipe, c'est la personne qui crée le planning, rassure quand tout vacille et tient parole. Dans une famille ou un groupe d'amis, on se tourne vers elle quand il faut trancher. Ses qualités : la constance, le sens du devoir, la capacité de protéger. Son ombre : l'autoritarisme, la difficulté à déléguer ou à montrer sa vulnérabilité, et une résistance au changement quand les règles ne servent plus. Cette carte ne décrit pas forcément un homme ni un père : tout le monde peut incarner son énergie. Si elle parle de toi, demande-toi si tes règles protègent encore ou si elles enferment.
+En tant que personne, L'Empereur désigne quelqu'un de fiable et organisé, qui prend naturellement les responsabilités. Dans une équipe, c'est la personne qui crée le planning, rassure quand tout vacille et tient parole. Dans une famille ou un groupe d'amis, on se tourne vers elle quand il faut trancher. Ses qualités : la constance, le sens du devoir, la capacité de protéger. Sa part d'ombre : l'autoritarisme, la difficulté à déléguer ou à montrer sa vulnérabilité, et une résistance au changement quand les règles ne servent plus. Cette carte ne décrit pas forcément un homme ni un père : tout le monde peut incarner son énergie. Si elle parle de toi, demande-toi si tes règles protègent encore ou si elles enferment.
 
 ## L'Empereur : santé et bien-être
 
@@ -50,7 +50,7 @@ Une année sous L'Empereur tend à mettre la construction au centre : stabiliser
 
 ### L'Empereur représente-t-il toujours un homme ou une figure paternelle ?
 
-Non. Les mots-clés de la carte incluent la paternité, et on y voit souvent un père, un patron ou un partenaire protecteur. Mais L'Empereur décrit avant tout une fonction : poser un cadre, décider, protéger. Une directrice d'équipe, une mère qui tient le budget familial, ou toi-même lorsque tu organises ta vie, vous pouvez tous incarner cette énergie. Le contexte du tirage aide à savoir de qui il s'agit.
+Non. Les mots-clés de la carte incluent la paternité, et on y voit souvent un père, un patron ou un partenaire protecteur. Mais L'Empereur décrit avant tout une fonction : poser un cadre, décider, protéger. Une directrice d'équipe, une mère qui tient le budget familial, ou toi-même lorsque tu organises ta vie : chacun peut incarner cette énergie. Le contexte du tirage aide à savoir de qui il s'agit.
 
 ### Que signifie L'Empereur avec Le Chariot ?
 

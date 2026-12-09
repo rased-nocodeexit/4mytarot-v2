@@ -1,11 +1,11 @@
 ---
-title: Dieci di Spade tarot e decisioni: sì o no al punto più basso
-metaDescription: Dieci di Spade nei tarocchi per le decisioni: risposta sì o no, significato dritto e al rovescio e come scegliere quando qualcosa è davvero finito.
+title: Dieci di Spade nei tarocchi: sì o no nelle decisioni
+metaDescription: Dieci di Spade nei tarocchi per le decisioni: risposta sì o no, significato dritto e rovesciato e come scegliere quando qualcosa è davvero finito.
 reflectionQuestions: ["Che cosa sai già essere finito, anche se non hai ancora avuto il coraggio di dirlo ad alta voce?", "Quanta energia stai spendendo per tenere in vita una situazione che non ti fa più bene?", "Quale parte di te ha bisogno di tempo per guarire prima di prendere una nuova strada?", "Se questo fosse solo la fine di un capitolo, quale titolo daresti al prossimo?"]
 notMeanings: ["Non significa che la tua vita sia rovinata o che non ci sia più via d'uscita.", "Non significa che devi prendere una decisione drastica in preda al dolore.", "Non significa che sei tu la causa di tutto ciò che è andato storto."]
-lifeSituations: ["Ti chiedi se dare un'altra possibilità a una relazione dopo un tradimento profondo.", "Devi decidere se continuare a investire tempo in un progetto che è fallito più volte.", "Dopo un licenziamento o una perdita importante non sai da dove ripartire.", "Valuti se chiudere un'amicizia o una collaborazione in cui ti sei sentita o sentito pugnalato alle spalle."]
+lifeSituations: ["Ti chiedi se dare un'altra possibilità a una relazione dopo un tradimento profondo.", "Devi decidere se continuare a investire tempo in un progetto che è fallito più volte.", "Dopo un licenziamento o una perdita importante non sai da dove ripartire.", "Valuti se chiudere un'amicizia o una collaborazione in cui hai ricevuto una pugnalata alle spalle."]
 ---
-Il Dieci di Spade nei tarocchi, quando lo consulti per le decisioni, è una delle carte più dure da guardare e allo stesso tempo una delle più chiare. Parla di una fine, di un punto più basso oltre il quale non si può scendere. In una scelta ti dice che una situazione ha esaurito le sue possibilità e che continuare a lottare per tenerla in vita prolunga soltanto il dolore. Se cerchi il significato del Dieci di Spade e una risposta sì o no, qui trovi come leggerlo, dritto e al rovescio, senza drammi inutili.
+Il Dieci di Spade nei tarocchi, quando esce per una decisione, è una delle carte più dure da guardare e allo stesso tempo una delle più chiare. Parla di una fine, del punto più basso oltre il quale non si può scendere. In una scelta ti dice che una situazione ha esaurito le sue possibilità e che continuare a lottare per tenerla in vita prolunga soltanto il dolore. Se cerchi il significato del Dieci di Spade e una risposta sì o no, qui trovi come leggerlo, dritto e rovesciato, senza drammi inutili.
 
 ## Dieci di Spade sì o no: la risposta della carta
 
@@ -13,7 +13,7 @@ Alla domanda "devo continuare?", "tornerà come prima?" o "posso ancora salvarlo
 
 Ma c'è un rovescio della medaglia. Se la domanda è "devo chiudere?", "devo lasciar andare?" o "è il momento di voltare pagina?", la tendenza diventa un **sì**. La carta sostiene la decisione di accettare la fine, perché da quel punto parte la rinascita.
 
-In sintesi: no alla continuazione di ciò che è finito, sì alla chiusura consapevole. Al rovescio la risposta si sposta verso un sì lento e graduale alla ripresa, a patto che tu ti conceda tempo.
+In sintesi: no alla continuazione di ciò che è finito, sì alla chiusura consapevole. Con la carta rovesciata, la risposta si sposta verso un sì lento e graduale alla ripresa, a patto che tu ti conceda tempo.
 
 ## I simboli del Dieci di Spade che parlano alla tua scelta
 
@@ -42,17 +42,17 @@ Il Dieci di Spade appare spesso in questi momenti:
 
 In tutti questi casi conviene non prendere decisioni irreversibili nel picco del dolore, ma riconoscere con chiarezza che cosa è finito.
 
-## Il Dieci di Spade al rovescio nelle decisioni
+## Il Dieci di Spade rovesciato nelle decisioni
 
-Il Dieci di Spade al rovescio indica che il momento peggiore è già passato. Le spade vengono estratte una a una e la guarigione è iniziata, anche se è lenta. In una decisione significa che stai uscendo dalla crisi e che puoi cominciare a pensare a nuovi passi, con prudenza.
+Il Dieci di Spade rovesciato indica che il momento peggiore è già passato. Le spade vengono estratte una a una e la guarigione è iniziata, anche se è lenta. In una decisione significa che stai uscendo dalla crisi e che puoi cominciare a pensare a nuovi passi, con prudenza.
 
-C'è però un avvertimento. Il Dieci di Spade rovescio può segnalare anche resistenza a lasciar andare: senti che qualcosa è finito, ma continui a riaprire la ferita, a ricontattare chi ti ha ferito, a riprovare la stessa strada. In questo caso la carta ti dice che la resistenza prolunga il dolore.
+C'è però un avvertimento. Il Dieci di Spade rovesciato può segnalare anche resistenza a lasciar andare: senti che qualcosa è finito, ma continui a riaprire la ferita, a ricontattare chi ti ha ferito, a riprovare la stessa strada. In questo caso la carta ti dice che la resistenza prolunga il dolore.
 
 La scelta giusta con la carta rovesciata è concederti tempo per rigenerarti. Evita di tornare in fretta a vecchi schemi solo perché il dolore si è attenuato: ogni giorno sei un po' più forte di ieri, e quella forza merita di essere usata per qualcosa di nuovo.
 
 ## Dopo la fine: come ripartire
 
-Una volta accettata la conclusione, il Dieci di Spade ti chiede di guardare l'alba sull'orizzonte. Non serve sapere subito dove andrai. Basta il prossimo passo: una conversazione chiarificatrice, una pausa, un aiuto chiesto a qualcuno di fiducia.
+Una volta accettata la conclusione, il Dieci di Spade ti chiede di guardare l'alba all'orizzonte. Non serve sapere subito dove andrai. Basta il prossimo passo: una conversazione chiarificatrice, una pausa, un aiuto chiesto a qualcuno di fiducia.
 
 Molte persone, guardando indietro, riconoscono che proprio un momento da Dieci di Spade ha aperto la strada a una vita più autentica. Non devi crederci adesso. Ti basta lasciare aperta la possibilità.
 

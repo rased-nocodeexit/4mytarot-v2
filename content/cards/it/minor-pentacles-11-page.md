@@ -1,6 +1,6 @@
 ---
-title: Fante di Denari Tarocchi: sentimenti, sì o no e come persona
-metaDescription: Il Fante di Denari indica sì, un sì da coltivare. Cosa dice come sentimenti e carta del giorno, e rovesciato in amore, quando le promesse restano a metà.
+title: Fante di Denari nei tarocchi: sentimenti, sì o no, persona
+metaDescription: Il Fante di Denari indica sì, un sì da coltivare. Cosa dice come sentimenti, come carta del giorno e rovesciato in amore, quando le promesse restano a metà.
 ---
 ## Simbolismo del Fante di Denari
 

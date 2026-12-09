@@ -4,7 +4,7 @@ metaDescription: Le Jugement penche vers le oui. Ce qu'il dit d'un ex qui revien
 ---
 ## Symbolisme du Jugement
 
-Dans le tarot classique Rider-Waite-Smith, dessiné par Pamela Colman Smith en 1909, le Jugement est l'arcane XX. Un grand ange ailé, souvent identifié à l'archange Gabriel, surgit des nuages et souffle dans une trompette à laquelle est attachée une bannière marquée d'une croix. En bas, des cercueils ouverts flottent sur l'eau. Un homme, une femme et un enfant s'y dressent, les bras levés vers l'ange ; d'autres silhouettes répondent au même appel plus loin. Au fond se dressent des montagnes enneigées.
+Dans le tarot classique Rider-Waite-Smith, dessiné par Pamela Colman Smith en 1909, le Jugement est l'arcane XX. Un grand ange ailé, souvent identifié à l'archange Gabriel, surgit des nuages et souffle dans une trompette à laquelle est attachée une bannière marquée d'une croix. En bas, des cercueils ouverts flottent sur l'eau. Un homme, une femme et un enfant s'y dressent, les bras levés vers l'ange ; d'autres silhouettes répondent au même appel plus loin. Au fond s'élèvent des montagnes enneigées.
 
 L'image ne met pas en scène un tribunal, mais un réveil. La trompette est un son que l'on ne peut pas ignorer : un appel qui vient d'en haut ou de très loin en soi. Les personnages ne sont pas jugés de l'extérieur, ils se lèvent par eux-mêmes et répondent. La famille réunie montre que ce réveil touche aussi nos liens et notre histoire, pas seulement l'individu. L'eau et les sommets enneigés rappellent enfin qu'une page ancienne se referme : on laisse derrière soi un état figé pour se remettre debout.
 
@@ -16,7 +16,7 @@ Pour les célibataires, le Jugement inversé décrit volontiers une hésitation 
 
 ## Le Jugement en sentiments
 
-À la question « que ressent cette personne pour moi ? », le Jugement évoque des sentiments qui ont pris une dimension sérieuse. La relation l'a peut-être amenée à reconsidérer sa façon d'aimer ou ses priorités ; elle te voit comme quelqu'un qui compte dans un tournant de sa vie. Après une séparation, la carte peut aussi traduire des regrets sincères et l'envie de réparer, à condition que cela se traduise en actes et non en promesses vagues.
+À la question « que ressent cette personne pour moi ? », le Jugement évoque des sentiments qui ont pris une dimension sérieuse. La relation l'a peut-être amenée à reconsidérer sa façon d'aimer ou ses priorités ; elle te voit comme quelqu'un qui compte dans un tournant de sa vie. Après une séparation, la carte peut aussi exprimer des regrets sincères et l'envie de réparer, à condition que cela se traduise en actes et non en promesses vagues.
 
 Inversé, le Jugement montre plutôt une personne qui entend cet appel mais hésite à y répondre, par peur d'être jugée ou de reproduire les mêmes erreurs. Considère cette lecture comme une hypothèse à confronter à la réalité : ce qu'une autre personne ressent, elle seule peut te le dire.
 
@@ -30,7 +30,7 @@ Le Jugement comme carte du jour te demande de prêter l'oreille à ce qui revien
 
 ## Le Jugement en tant que personne
 
-Comme personne, le Jugement décrit quelqu'un qui aide les autres à se réveiller. Cette personne pose la question qui fait réfléchir, rappelle les engagements oubliés et pousse son entourage à viser plus juste. Elle a un sens moral affirmé, une grande lucidité sur elle-même et une capacité rare à se relever après un échec en tirant les leçons qui s'imposent. Sa part d'ombre : elle peut devenir sévère, avec elle-même comme avec les autres, raisonner en tout ou rien et attendre que chacun change à son rythme à elle. Si la carte te décrit, elle te demande si ta lucidité reste bienveillante.
+En tant que personne, le Jugement décrit quelqu'un qui aide les autres à se réveiller. Cette personne pose la question qui fait réfléchir, rappelle les engagements oubliés et pousse son entourage à viser plus juste. Elle a un sens moral affirmé, une grande lucidité sur elle-même et une capacité rare à se relever après un échec en tirant les leçons qui s'imposent. Sa part d'ombre : elle peut devenir sévère, avec elle-même comme avec les autres, raisonner en tout ou rien et attendre que chacun change à son rythme à elle. Si la carte te décrit, elle te demande si ta lucidité reste bienveillante.
 
 ## Le Jugement : santé et bien-être
 

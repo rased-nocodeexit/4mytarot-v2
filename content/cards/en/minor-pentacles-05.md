@@ -16,7 +16,7 @@ For singles, the reversed card may describe coming out of a phase of loneliness 
 
 ## Five of Pentacles as feelings
 
-Drawn for "how do they feel about me?", the Five of Pentacles rarely describes indifference. More often it shows someone who feels insecure, left out or not good enough at the moment, and whose feelings for you are coloured by that. The person might care about you deeply but be convinced they have little to offer, for example because of money, a lost job or a difficult time at home. They may also feel that you are drifting away, or that they are standing outside your life looking in.
+Drawn for "how do they feel about me?", the Five of Pentacles rarely describes indifference. More often it shows someone who feels insecure, left out or not good enough at the moment, and whose feelings for you are colored by that. The person might care about you deeply but be convinced they have little to offer, for example because of money, a lost job or a difficult time at home. They may also feel that you are drifting away, or that they are standing outside your life looking in.
 
 Reversed, the card can point to these feelings slowly thawing: the person is regaining confidence and may be more willing to reach out. Read this as a mood worth understanding, not as a verdict on what is in anyone's heart. The clearest answer still comes from asking them.
 

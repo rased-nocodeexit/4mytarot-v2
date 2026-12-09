@@ -10,7 +10,7 @@ What makes this card unusual is how much of the trap is loose. Her feet are free
 
 ## Eight of Swords reversed in love
 
-Reversed in love, the Eight of Swords often shows the blindfold beginning to slip. For couples, this can mean recognising that a rule you both treated as fixed was never really agreed: that one of you must always give in, that some topics cannot be raised, that nothing can change because "that is just how we are". Seeing that clearly is not yet a solution, but it opens the gap between the swords. A first honest sentence, said calmly, is often enough to test whether the trap still holds.
+Reversed in love, the Eight of Swords often shows the blindfold beginning to slip. For couples, this can mean recognizing that a rule you both treated as fixed was never really agreed: that one of you must always give in, that some topics cannot be raised, that nothing can change because "that is just how we are". Seeing that clearly is not yet a solution, but it opens the gap between the swords. A first honest sentence, said calmly, is often enough to test whether the trap still holds.
 
 For singles, the reversed card can point to letting go of a story about yourself, for instance that you always pick the wrong people or that no one would want you as you are. Stepping out does not have to be dramatic: one date where you say what you actually want counts. If the bonds feel real rather than imagined, the card also supports asking someone you trust for an outside view. More on the upright card is in [the Eight of Swords love meaning](/en/guide/cards/eight-of-swords-tarot-love/).
 

@@ -45,7 +45,7 @@ Büyük açılımlarla başlamak cazip gelir, ama az kartla başlamak daha çok 
 - **Üç kart (durum – engel – tavsiye):** Bir konunun şu anki hâlini, önündeki engeli ve atabileceğin adımı gösterir.
 - **İki kart (A yolu – B yolu):** İki seçenek arasında kalınca, her seçeneğe bir kart çekip ikisinin sende uyandırdığı hisleri karşılaştırırsın.
 
-Sorunu açık uçlu sor: "Terfi alacak mıyım?" yerine "Bu işte büyümek için neye ihtiyacım var?" İlk açılımında nelere dikkat edeceğini [ilk okuman için ipuçları](/tr/rehber/erste-legung-tipps/) rehberinde ayrıntılı bulabilirsin.
+Soruyu açık uçlu sor: "Terfi alacak mıyım?" yerine "Bu işte büyümek için neye ihtiyacım var?" İlk açılımında nelere dikkat edeceğini [ilk okuman için ipuçları](/tr/rehber/erste-legung-tipps/) rehberinde ayrıntılı bulabilirsin.
 
 ## Tarot günlüğü tutmak
 
@@ -73,7 +73,7 @@ Rider-Waite-Smith destesi ya da onun sembolizmine dayanan bir deste en iyi başl
 
 ### Tarot öğrenmek zor mu?
 
-Hayır. Yapıyı anladığında, yani dört seriyi ve sayıların anlamını öğrendiğinde, kartların büyük kısmı mantıklı bir sistem gibi okunur. Zorluk ezberde değil, kartları sorunla ilişkilendirmekte ve bu da pratikle gelişir.
+Hayır. Yapıyı anladığında, yani dört seriyi ve sayıların anlamını öğrendiğinde, kartların büyük kısmı mantıklı bir sistem gibi okunur. Zorluk ezberde değil, kartları sorduğun soruyla ilişkilendirmektedir ve bu da pratikle gelişir.
 
 ### 78 kartın hepsini ezberlemek gerekir mi?
 
@@ -81,4 +81,4 @@ Hayır. 22 Büyük Arkana kartını tanımak ve Küçük Arkana'da seri ile say�
 
 ### Tarot ücretsiz öğrenilebilir mi?
 
-Evet. Bu sitedeki kart sözlüğü, seri sayfaları ve günün kartı ücretsizdir ve kayıt gerektirmez. Bir defter ve düzenli pratik, en değerli öğrenme kaynağındır.
+Evet. Bu sitedeki kart sözlüğü, seri sayfaları ve günün kartı ücretsizdir ve kayıt gerektirmez. Bir defter ve düzenli pratik, en değerli öğrenme kaynaklarıdır.

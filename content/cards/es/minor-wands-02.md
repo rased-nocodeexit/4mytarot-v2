@@ -10,7 +10,7 @@ Es la escena de alguien que ya tiene recursos y una posición segura, y se pregu
 
 ## Dos de Varas invertido en el amor
 
-Invertido, el Dos de Varas en el amor suele mostrar una relación que no consigue decidir su futuro. Quizá a una de las dos personas le han ofrecido un trabajo en otra ciudad y nadie se atreve a plantear qué pasará, o lleváis meses hablando de iros a vivir juntos sin dar un paso concreto. También puede reflejar que uno de los dos planifica en solitario, como si el proyecto común fuera solo suyo. La carta pregunta si estáis mirando el mismo horizonte o cada uno desde su propia almena.
+Invertido, el Dos de Varas en el amor suele mostrar una relación que no consigue decidir su futuro. Quizá a una de las dos personas le han ofrecido un trabajo en otra ciudad y nadie se atreve a plantear qué pasará, o llevan meses hablando de irse a vivir juntos sin dar un paso concreto. También puede reflejar que uno de los dos planifica en solitario, como si el proyecto común fuera solo suyo. La carta pregunta si los dos miran hacia el mismo horizonte o cada uno desde su propia almena.
 
 Para quien está sin pareja, la carta invertida a menudo habla de planear el amor en la cabeza sin salir de la zona conocida: siempre los mismos sitios, las mismas aplicaciones, el mismo tipo de persona. Un paso útil es elegir una sola cosa distinta este mes, como apuntarte a una actividad nueva o aceptar una invitación que normalmente rechazarías. La interpretación al derecho la tienes en [el Dos de Varas en el amor y las decisiones de pareja](/es/guia/cartas/dos-de-varas-tarot-amor/).
 
@@ -22,7 +22,7 @@ Invertida, la carta suele apuntar a dudas que frenan: miedo a perder independenc
 
 ## Dos de Varas: ¿sí o no?
 
-**Sí** – el Dos de Varas dice sí, siempre que haya un plan detrás. La carta muestra a alguien que tiene el mundo literalmente en la mano: los recursos y la visión están, falta concretar el rumbo. Por eso responde especialmente bien a preguntas sobre expansión y cambios meditados, como «¿Pido el traslado a otra sede?» o «¿Me matriculo en el máster de otra ciudad?». Invertida, la respuesta sigue siendo afirmativa, pero señala que el plan necesita más realismo o que el miedo a lo desconocido lo está retrasando. Haz tu pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
+**Sí**. El Dos de Varas dice sí, siempre que haya un plan detrás. La carta muestra a alguien que tiene el mundo literalmente en la mano: los recursos y la visión están, falta concretar el rumbo. Por eso responde especialmente bien a preguntas sobre expansión y cambios meditados, como «¿Pido el traslado a otra sede?» o «¿Me matriculo en el máster de otra ciudad?». Invertida, la respuesta sigue siendo afirmativa, pero señala que el plan necesita más realismo o que el miedo a lo desconocido lo está retrasando. Haz tu pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 
 ## Dos de Varas como carta del día
 

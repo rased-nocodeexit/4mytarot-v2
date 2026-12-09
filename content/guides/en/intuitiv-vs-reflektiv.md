@@ -1,12 +1,12 @@
 ---
-title: Intuitive Tarot Reading vs. Reflective: How to Read Cards
+title: Intuitive vs. Reflective Tarot Reading: How to Read Cards
 metaDescription: Intuitive tarot reading or a reflective approach? How each method works, how to interpret tarot cards together, and exercises to develop your intuition.
 ---
 Intuitive tarot reading means starting from your first impression of the card: the feeling, the detail that catches your eye, the memory it brings up. Reflective reading starts from the other end: the traditional meaning, the card's position in the spread and a few deliberate questions. Both are legitimate, both have blind spots, and the most useful readings usually combine them.
 
 ## Two Ways to Read Tarot
 
-Imagine you draw the [Three of Swords](/en/lexicon/three-of-swords-tarot-lexikon/) for a question about a friendship that has cooled off. Three swords pierce a red heart against a grey sky with rain.
+Imagine you draw the [Three of Swords](/en/lexicon/three-of-swords-tarot-lexikon/) for a question about a friendship that has cooled off. Three swords pierce a red heart against a gray sky with rain.
 
 An intuitive reader might say: "The rain strikes me. It is not a storm, just a steady, tired rain. This is less about a big betrayal and more about sadness that has been there for a while." A reflective reader might say: "Traditionally the card stands for grief, hurt and painful truth. In the position 'what is in the way', it suggests that unspoken hurt is blocking the friendship. What was said, or not said, that still stings?"
 
@@ -41,7 +41,7 @@ The strength of the reflective approach is reliability: you are less likely to r
 
 What should you do when your gut says one thing and the book says another? Take the gap seriously. It is often the most interesting part of the reading.
 
-Say you draw the Ten of Cups, a family under a rainbow, traditionally a card of emotional fulfilment. But your first reaction is discomfort. Instead of overruling either side, ask: why does a picture of a happy family make me uneasy right now? Maybe it shows an expectation you feel you are not meeting. That is a far more useful insight than either "it means happiness" or "I just don't like this card".
+Say you draw the Ten of Cups, a family under a rainbow, traditionally a card of emotional fulfillment. But your first reaction is discomfort. Instead of overruling either side, ask: why does a picture of a happy family make me uneasy right now? Maybe it shows an expectation you feel you are not meeting. That is a far more useful insight than either "it means happiness" or "I just don't like this card".
 
 Neither side is automatically right. The book meanings are a shared language that has grown over more than a century. Your reaction is the only source of information about you. A good reading lets them talk to each other.
 
@@ -54,25 +54,25 @@ A simple four-step routine that uses both modes:
 3. **Place it (reflective).** Consider the position: what does this card say as "the situation", "the obstacle" or "the advice"?
 4. **Ask (both).** Turn it into one question to yourself, and answer it honestly in two or three sentences.
 
-This works with a single card from the [daily card](/en/daily-card/) as well as with a full spread.
+This works just as well with a single [card of the day](/en/daily-card/) as with a full spread.
 
 ## How to Interpret Tarot Cards Together
 
 Reading cards together is where intuition and reflection most need each other. Some things to look for:
 
 - **Patterns:** are there several cards from the same suit? Three cards from the Swords suit point to a situation dominated by thinking, worry or conflict. Many Major Arcana suggest that the question touches something big.
-- **Direction:** do the figures face toward each other or away? Does the story move from heavy to light or the other way round?
+- **Direction:** do the figures face toward each other or away? Does the story move from heavy to light or the other way around?
 - **Contrasts:** a Nine of Cups next to a Five of Pentacles might point to emotional satisfaction alongside material worry.
 - **A small story:** try to tell the cards as a sequence. The Three of Swords followed by the [Six of Swords](/en/lexicon/six-of-swords-tarot-lexikon/), a boat carrying figures to calmer water, reads like "hurt, then a quiet move away from it".
 
-More examples of how particular pairs work are collected in [tarot card combinations](/en/guide/combinations/). To practise on a real spread, try a [tarot reading by topic](/en/reading/).
+More examples of how particular pairs work are collected in [tarot card combinations](/en/guide/combinations/). To practice on a real spread, try a [tarot reading by topic](/en/reading/).
 
 ## Exercises to Develop Your Intuition
 
-Intuition in tarot is not a gift you either have or lack. It is mostly practised attention. A few exercises:
+Intuition in tarot is not a gift you either have or lack. It is mostly practiced attention. A few exercises:
 
-- **Describe without interpreting.** Take one card and describe only what you see for two minutes: colours, figures, objects, the sky. No meanings. You will notice details you overlooked for months.
-- **One word a day.** With your daily card, write down one word before reading anything. After a month, compare your words with the meanings.
+- **Describe without interpreting.** Take one card and describe only what you see for two minutes: colors, figures, objects, the sky. No meanings. You will notice details you overlooked for months.
+- **One word a day.** With your card of the day, write down one word before reading anything. After a month, compare your words with the meanings.
 - **Change the question.** Look at the same card for three different questions, for example work, love and health habits. Notice how your reading shifts.
 - **Compare suits.** Lay out all four aces side by side and ask what makes them different. Repeat with the fives.
 
@@ -98,7 +98,7 @@ Yes, especially with the Rider-Waite-Smith deck, whose pictured scenes carry a l
 
 ### How do I improve my tarot intuition?
 
-Practise regularly with small exercises: describe cards without interpreting them, note one word for your daily card, and compare readings of the same card for different questions. Keeping notes lets you see your own patterns over time.
+Practice regularly with small exercises: describe cards without interpreting them, note one word for your card of the day, and compare readings of the same card for different questions. Keeping notes lets you see your own patterns over time.
 
 ### What if my intuition contradicts the card meaning?
 

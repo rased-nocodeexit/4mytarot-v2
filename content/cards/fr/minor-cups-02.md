@@ -1,5 +1,5 @@
 ---
-title: Deux de Coupes Tarot : oui/non, sentiments et amour inversé
+title: Deux de Coupes Tarot : oui ou non, sentiments et inversé
 metaDescription: Le Deux de Coupes répond oui. Sentiments, portrait et sens inversé en amour, quand l'équilibre entre deux personnes commence à pencher d'un seul côté.
 ---
 ## Symbolisme du Deux de Coupes
@@ -10,9 +10,9 @@ L'égalité de la posture est la première clé : aucun des deux ne domine, aucu
 
 ## Le Deux de Coupes inversé en amour
 
-À l'envers, le Deux de Coupes signale le plus souvent un déséquilibre entre deux personnes. Dans un couple, cela peut se voir à des détails : c'est toujours toi qui écris le premier message, qui proposes les week-ends, qui t'excuses après une dispute. Ou bien une décision importante a été prise par l'un sans l'autre, et la confiance s'est fissurée. Un conflit jamais vidé peut aussi laisser chacun derrière sa coupe, poli mais distant. La carte inversée ne parle pas de fin inévitable : elle demande de remettre les deux coupes à la même hauteur, ce qui commence par dire tranquillement ce qui te manque.
+À l'envers, le Deux de Coupes signale le plus souvent un déséquilibre entre deux personnes. Dans un couple, cela peut se voir à des détails : c'est toujours toi qui écris le premier message, qui proposes les week-ends, qui t'excuses après une dispute. Ou bien une décision importante a été prise par l'un sans l'autre, et la confiance s'est fissurée. Un conflit jamais réglé peut aussi laisser chacun derrière sa coupe, poli mais distant. La carte inversée ne parle pas de fin inévitable : elle demande de remettre les deux coupes à la même hauteur, ce qui commence par dire tranquillement ce qui te manque.
 
-Côté célibataires, le Deux de Coupes renversé décrit volontiers une attirance qui n'est pas réciproque, ou une amitié dans laquelle l'un espère davantage. Il peut aussi refléter la tentation d'idéaliser quelqu'un qu'on connaît à peine. Regarde ce qui est réellement échangé, pas seulement ce que tu imagines. Le sens à l'endroit est développé dans [le Deux de Coupes en amour](/fr/guide/cartes/deux-de-coupes-tarot-amour/).
+Côté célibataires, le Deux de Coupes inversé décrit volontiers une attirance qui n'est pas réciproque, ou une amitié dans laquelle l'un espère davantage. Il peut aussi refléter la tentation d'idéaliser quelqu'un qu'on connaît à peine. Regarde ce qui est réellement échangé, pas seulement ce que tu imagines. Le sens à l'endroit est développé dans [le Deux de Coupes en amour](/fr/guide/cartes/deux-de-coupes-tarot-amour/).
 
 ## Le Deux de Coupes en sentiments
 
@@ -30,7 +30,7 @@ Avec le Deux de Coupes comme carte du jour, ce sont tes échanges en tête-à-t�
 
 ## Le Deux de Coupes en tant que personne
 
-En tant que personne, le Deux de Coupes décrit quelqu'un pour qui le lien est une évidence. Cette personne pense naturellement en « nous », sait créer un climat de confiance et fait souvent office de médiatrice quand deux amis se brouillent. Elle repère ce que l'autre ressent, cherche des accords justes et reste fidèle à ceux qu'elle a choisis. On aime travailler avec elle, car elle partage les mérites sans compter. Son côté ombre : elle peut se définir à travers ses relations au point d'oublier ses propres envies, éviter tout conflit pour préserver l'harmonie, ou se sentir incomplète dès qu'elle est seule. Si la carte te décrit, demande-toi ce que tu veux, toi, en dehors du duo.
+En tant que personne, le Deux de Coupes décrit quelqu'un pour qui le lien est une évidence. Cette personne pense naturellement en « nous », sait créer un climat de confiance et fait souvent office de médiatrice quand deux amis se brouillent. Elle repère ce que l'autre ressent, cherche des accords justes et reste fidèle à ceux qu'elle a choisis. On aime travailler avec elle, car elle partage les mérites sans compter. Sa part d'ombre : elle peut se définir à travers ses relations au point d'oublier ses propres envies, éviter tout conflit pour préserver l'harmonie, ou se sentir incomplète dès qu'elle est seule. Si la carte te décrit, demande-toi ce que tu veux, toi, en dehors du duo.
 
 ## Deux de Coupes : santé et bien-être
 

@@ -1,6 +1,6 @@
 ---
-title: Horóscopo chino: animales, elementos y el Año del Caballo de Fuego
-metaDescription: Qué es el horóscopo chino: el ciclo de doce animales, los cinco elementos, el yin y el yang, el ciclo de 60 años y cómo usar la previsión anual para reflexionar.
+title: Horóscopo chino: animales, elementos y el Caballo de Fuego
+metaDescription: Qué es el horóscopo chino: los doce animales, los cinco elementos, el yin y el yang, el ciclo de 60 años y cómo usar la previsión anual para reflexionar.
 ---
 El horóscopo chino describe el carácter y los temas de una persona a partir de su año de nacimiento, no de su mes. Combina tres piezas: uno de doce animales, uno de cinco elementos y la polaridad yin o yang. Juntas forman un sistema simbólico que se usa en muchas culturas de Asia oriental desde hace siglos, sobre todo como lenguaje para hablar de temperamentos y de las energías de cada año.
 

@@ -10,7 +10,7 @@ La escena reúne tres saberes distintos: quien ejecuta con las manos, quien dise
 
 ## Tres de Oros invertido en el amor
 
-Invertido, el Tres de Oros en el amor suele mostrar a una pareja que intenta construir algo sin ponerse de acuerdo en el plano. Puede ser la reforma del piso en la que cada uno decide por su lado, una boda que organizan más las familias que los propios novios o un reparto de tareas domésticas que siempre recae en la misma persona. El problema rara vez es la falta de cariño; suele ser la falta de método y de escucha. Una conversación con papel y bolígrafo sobre quién hace qué, y para cuándo, puede desbloquear más que diez discusiones.
+Invertido, el Tres de Oros en el amor suele mostrar a una pareja que intenta construir algo sin ponerse de acuerdo en el plano. Puede ser la reforma de la casa en la que cada uno decide por su lado, una boda que organizan más las familias que los propios novios o un reparto de tareas domésticas que siempre recae en la misma persona. El problema rara vez es la falta de cariño; suele ser la falta de método y de escucha. Una conversación con papel y bolígrafo sobre quién hace qué, y para cuándo, puede desbloquear más que diez discusiones.
 
 Si estás sin pareja, la carta invertida puede señalar que buscas a alguien «ya terminado» en lugar de alguien con quien construir, o que repites los mismos patrones sin revisar qué te enseñaron tus relaciones anteriores. También puede hablar de amistades o compañeros que opinan demasiado sobre tu vida sentimental. Lo que la carta propone al derecho se desarrolla en [el Tres de Oros en el amor y la pareja como equipo](/es/guia/cartas/tres-de-oros-tarot-amor/).
 
@@ -18,7 +18,7 @@ Si estás sin pareja, la carta invertida puede señalar que buscas a alguien «y
 
 Si preguntas qué siente alguien por ti y sale el Tres de Oros, la carta suele describir respeto y ganas de hacer cosas contigo. Esa persona valora cómo piensas, cómo resuelves problemas y cómo te comportas cuando hay trabajo de por medio, y se siente cómoda imaginándote como compañero o compañera de proyecto. Muchas veces el vínculo nace en un contexto práctico: una clase, un voluntariado, un equipo de trabajo. Es un afecto que se demuestra más con hechos que con declaraciones: te echa una mano con la mudanza, te pide opinión, te incluye en sus planes.
 
-Invertida, la carta puede indicar que la admiración existe, pero que la persona todavía no sabe si encajáis fuera de ese marco, o que se contiene por miedo a estropear una colaboración que funciona. Tómalo como una tendencia para reflexionar; lo que alguien siente de verdad solo puede decírtelo esa persona.
+Invertida, la carta puede indicar que la admiración existe, pero que la persona todavía no sabe si encajan fuera de ese marco, o que se contiene por miedo a estropear una colaboración que funciona. Tómalo como una tendencia para reflexionar; lo que alguien siente de verdad solo puede decírtelo esa persona.
 
 ## Tres de Oros: ¿sí o no?
 
@@ -34,7 +34,7 @@ Como persona, el Tres de Oros describe a alguien competente que disfruta trabaja
 
 ## Tres de Oros en la salud y el bienestar
 
-En el terreno del bienestar, el Tres de Oros favorece los hábitos que se construyen con apoyo y con método. Puede ser apuntarte a una clase en grupo en lugar de entrenar a solas, quedar con una amiga para caminar dos tardes por semana o aprender una técnica de respiración con alguien que la enseñe bien. La carta también recuerda que el cuerpo es tu herramienta de trabajo: si pasas muchas horas de pie, con las manos ocupadas o frente al ordenador, cuidar la postura, las pausas y el descanso forma parte del oficio. Esta lectura invita a reflexionar y no sustituye ningún consejo médico; ante cualquier duda sobre tu salud, lo adecuado es consultar a un médico.
+En el terreno del bienestar, el Tres de Oros favorece los hábitos que se construyen con apoyo y con método. Puede ser apuntarte a una clase en grupo en lugar de entrenar a solas, quedar con una amiga para caminar dos tardes por semana o aprender una técnica de respiración con alguien que la enseñe bien. La carta también recuerda que el cuerpo es tu herramienta de trabajo: si pasas muchas horas de pie, con las manos ocupadas o frente a la pantalla, cuidar la postura, las pausas y el descanso forma parte del oficio. Esta lectura invita a reflexionar y no sustituye ningún consejo médico; ante cualquier duda sobre tu salud, lo adecuado es consultar a un médico.
 
 ## Afirmación del Tres de Oros
 

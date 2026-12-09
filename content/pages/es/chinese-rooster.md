@@ -20,7 +20,7 @@ También puede ser orgulloso y tener dificultad para admitir un error o pedir pe
 
 En el amor, el Gallo es fiel, protector y muy comprometido. No es especialmente romántico en lo verbal, pero demuestra su cariño cuidando los detalles prácticos: organiza, resuelve y está pendiente de que a su pareja no le falte nada. Valora la sinceridad y la coherencia por encima de todo.
 
-Sus afinidades, según el sitio, son el [Buey](/es/zodiaco-chino/buey/), la [Serpiente](/es/zodiaco-chino/serpiente/) y el [Dragón](/es/zodiaco-chino/dragon/). Con el Buey comparte la ética del esfuerzo y el gusto por la estabilidad: una pareja seria y fiable. La Serpiente aporta profundidad e intuición a su mente práctica. Con el Dragón, el Gallo pone la organización y el Dragón, la visión; juntos pueden lograr mucho.
+Sus mejores afinidades son el [Buey](/es/zodiaco-chino/buey/), la [Serpiente](/es/zodiaco-chino/serpiente/) y el [Dragón](/es/zodiaco-chino/dragon/). Con el Buey comparte la ética del esfuerzo y el gusto por la estabilidad: una pareja seria y fiable. La Serpiente aporta profundidad e intuición a su mente práctica. Con el Dragón, el Gallo pone la organización y el Dragón, la visión; juntos pueden lograr mucho.
 
 La lista de combinaciones difíciles es larga: Rata, Conejo, Caballo, Perro y también otro Gallo. Con el Conejo, la franqueza del Gallo choca con la sensibilidad del otro; con el Caballo, el orden choca con la necesidad de libertad. El Perro y la Rata pueden sentirse juzgados, y dos Gallos juntos tienden a competir por tener la última palabra. Nada de esto es definitivo, pero conviene saberlo. Para analizar una combinación concreta, usa la [comparación del zodiaco chino](/es/comparar-zodiaco-chino/).
 
@@ -48,7 +48,7 @@ El año chino empieza con el Año Nuevo chino, que cae entre el 21 de enero y el
 
 ### El Gallo frente al año del Caballo de Fuego
 
-El año del Caballo de Fuego comenzó el 17 de febrero de 2026 y terminará el 6 de febrero de 2027, cuando empiece el de la Cabra de Fuego. Gallo y Caballo figuran como incompatibles en el sitio: la espontaneidad y el ritmo cambiante de este año contrastan con la necesidad de orden del Gallo. En vez de luchar contra ello, puede ser útil observar qué te altera cuando los planes cambian y qué parte de tu exigencia podrías aflojar sin perder calidad. Para más contexto, visita el [horóscopo chino](/es/horoscopo-chino/), y para combinar tu signo chino con el occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
+El año del Caballo de Fuego comenzó el 17 de febrero de 2026 y terminará el 6 de febrero de 2027, cuando empiece el de la Cabra de Fuego. En nuestra comparación, Gallo y Caballo figuran como incompatibles: la espontaneidad y el ritmo cambiante de este año contrastan con la necesidad de orden del Gallo. En vez de luchar contra ello, puede ser útil observar qué te altera cuando los planes cambian y qué parte de tu exigencia podrías aflojar sin perder calidad. Para más contexto, visita el [horóscopo chino](/es/horoscopo-chino/), y para combinar tu signo chino con el occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
 
 ### El Gallo en el año de la Cabra de Fuego 2027
 

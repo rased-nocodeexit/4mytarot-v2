@@ -1,11 +1,11 @@
 ---
 title: Cinq de Bâtons tarot spiritualité : le conflit intérieur
-metaDescription: Cinq de Bâtons au tarot spiritualité : conflits intérieurs, friction créatrice et croissance. Sens à l'endroit, à l'envers et rituel à pratiquer.
+metaDescription: Cinq de Bâtons au tarot en spiritualité : conflits intérieurs, friction créatrice et croissance. Sens à l'endroit, à l'envers et rituel à pratiquer.
 reflectionQuestions: ["Quelles voix intérieures s'affrontent en toi en ce moment, et que veut chacune d'elles ?", "Quelle croyance spirituelle défends-tu surtout parce que tu as besoin d'avoir raison ?", "Quel conflit évites-tu alors qu'il pourrait t'apprendre quelque chose ?", "Comment pourrais-tu accueillir une contradiction en toi sans chercher à la supprimer ?"]
 notMeanings: ["Le Cinq de Bâtons ne signifie pas que ton chemin spirituel est un échec.", "Il n'annonce pas une guerre destructrice, mais une friction qui fait grandir.", "Il ne te demande pas de gagner le débat contre les autres."]
 lifeSituations: ["Tes anciennes croyances entrent en collision avec ce que tu découvres aujourd'hui.", "Tu pratiques plusieurs disciplines et elles semblent se contredire.", "Un échange tendu dans un groupe de méditation ou de développement personnel te secoue.", "Pendant ta méditation, ton mental part dans tous les sens et refuse de se calmer."]
 ---
-Le Cinq de Bâtons au tarot de la spiritualité parle du conflit intérieur comme d'un moteur de croissance. Quand cette carte apparaît dans un tirage sur ton chemin spirituel, plusieurs parts de toi tirent dans des directions différentes. Ce tumulte est inconfortable, mais il n'est pas un recul : c'est souvent dans la friction que l'âme s'aiguise et que ta vérité personnelle prend forme.
+Au tarot, en spiritualité, le Cinq de Bâtons parle du conflit intérieur comme d'un moteur de croissance. Quand cette carte apparaît dans un tirage sur ton chemin spirituel, plusieurs parts de toi tirent dans des directions différentes. Ce tumulte est inconfortable, mais il n'est pas un recul : c'est souvent dans la friction que l'âme s'aiguise et que ta vérité personnelle prend forme.
 
 ## La leçon spirituelle du Cinq de Bâtons
 
@@ -33,7 +33,7 @@ Enfin, la carte peut évoquer des désaccords avec d'autres chercheurs, un group
 
 ## Une pratique : le dialogue des cinq voix
 
-Pour travailler avec l'énergie de cette carte, essaie ce rituel d'écriture. Prévois vingt minutes au calme, une bougie si tu le souhaites, pour honorer l'élément feu, et un carnet.
+Pour travailler avec l'énergie de cette carte, essaie ce rituel d'écriture. Prévois vingt minutes au calme, un carnet et, si tu le souhaites, une bougie pour honorer l'élément feu.
 
 - Note en haut de la page la question ou le conflit qui t'occupe.
 - Dessine cinq colonnes, une par bâton, et donne à chacune le nom d'une part de toi (la prudente, la rebelle, la croyante, la sceptique, l'enfant, par exemple).
@@ -49,7 +49,7 @@ Si l'écriture ne te parle pas, essaie une courte méditation en mouvement. Debo
 
 Inversé, le Cinq de Bâtons montre que les armes se baissent. Cela peut être une bonne nouvelle : un conflit intérieur s'apaise, une synthèse émerge, la paix revient après une période de lutte. Le guerrier fatigué peut alors intégrer la leçon de la bataille.
 
-Mais la carte à l'envers pose aussi une question plus délicate : résous-tu vraiment le conflit, ou l'évites-tu ? Le conflit évité ne disparaît pas, il attend. Réprimer tes doutes, fuir un échange nécessaire ou te réfugier dans une spiritualité de façade empêche la croissance.
+Mais la carte à l'envers pose aussi une question plus délicate : résous-tu vraiment le conflit, ou l'évites-tu ? Un conflit évité ne disparaît pas, il attend. Réprimer tes doutes, fuir un échange nécessaire ou te réfugier dans une spiritualité de façade empêche la croissance.
 
 Elle peut enfin indiquer que le combat s'est retourné vers l'intérieur, sous forme de culpabilité ou d'autocritique. Si tu évites les confrontations par peur, souviens-toi que la paix véritable naît du dialogue, pas du silence.
 
@@ -57,6 +57,6 @@ Elle peut enfin indiquer que le combat s'est retourné vers l'intérieur, sous f
 
 Sois bienveillant envers tes contradictions intérieures. Elles ne prouvent pas que tu es perdu ; elles font partie de ta richesse humaine. Une spiritualité vivante sait contenir le doute et la foi, l'élan et la résistance.
 
-Quand la tension monte, demande-toi qui parle : ton âme qui cherche, ou ton ego qui se sent menacé ? Observe sans réagir tout de suite, puis choisis consciemment ta réponse.
+Quand la tension monte, demande-toi qui parle : ton âme qui cherche, ou ton ego qui se sent menacé ? Observe sans réagir tout de suite, puis choisis ta réponse en conscience.
 
 Regarde encore les cinq jeunes hommes de la carte : leurs bâtons s'entrechoquent, mais aucun ne tombe. Ta mêlée intérieure peut elle aussi devenir un entraînement, d'où tu sortiras plus souple, plus lucide et plus fidèle à toi-même.

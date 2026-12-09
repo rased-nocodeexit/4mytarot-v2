@@ -40,7 +40,7 @@ export const tarotEN: TarotTranslations = {
       "Love has a way of showing up when you least expect it. Stay playful, stay curious, and let your heart lead the way into uncharted romantic territory."
     ],
     careerContext: [
-      "New career opportunities or a complete fresh start. Trust in your abilities.",
+      "New career opportunities or a completely fresh start. Trust in your abilities.",
       "Professional horizons expand before you. Take the leap into that new venture or role.",
       "The universe presents a blank canvas for your professional dreams. Paint boldly.",
       "That career pivot you've been considering? This is your green light. Update your resume, pitch the idea, or start the side project. Just do the thing.",
@@ -97,7 +97,7 @@ export const tarotEN: TarotTranslations = {
       "Career magic happens when skill meets intention. Channel your abilities toward your goals.",
       "You've got the skills, the knowledge, and the drive. Now combine them strategically and pitch that idea, ask for that raise, or launch that project.",
       "Your professional abilities are genuinely impressive—own them. Don't wait for someone else to recognize your worth. Show the world what you can do.",
-      "Professional mastery comes from applying your diverse talents with laser focus. Identify your biggest career goal and pour your energy into making it reality."
+      "Professional mastery comes from applying your diverse talents with laser focus. Identify your biggest career goal and pour your energy into making it a reality."
     ],
     spiritualContext: [
       "Connect the spiritual with the material. Manifest your higher goals.",
@@ -168,7 +168,7 @@ export const tarotEN: TarotTranslations = {
       "Life flows through you in rivers of creativity. All that you nurture with love shall flourish and multiply.",
       "The fertile garden of existence opens before you. Plant your seeds of intention and watch them blossom magnificently.",
       "Everything you touch has the potential to grow right now. Your creative energy is through the roof—channel it into something you care about and watch it flourish.",
-      "You radiate warmth and creative power. Trust in your ability to nurture beautiful things into being—whether that's a project, a relationship, or your own wellbeing.",
+      "You radiate warmth and creative power. Trust in your ability to nurture beautiful things into being—whether that's a project, a relationship, or your own well-being.",
       "Abundance isn't just about having more—it's about appreciating what's already blooming in your life. When you nurture with love and attention, everything grows."
     ],
     reversed: [
@@ -276,7 +276,7 @@ export const tarotEN: TarotTranslations = {
       "Wisdom passed down through generations carries a special kind of power. Connect with the teachings and teachers that resonate with your soul and let their guidance light your way."
     ],
     reversed: [
-      "Questioning traditions or searching for your own path. Not all rules fit for you.",
+      "Questioning traditions or searching for your own path. Not every rule fits you.",
       "Conventional wisdom may not serve your unique journey. Trust your inner authority.",
       "The established path feels confining. Perhaps it's time to forge your own spiritual tradition.",
       "The traditional route doesn't feel right? That's totally valid. Question the rules, challenge the status quo, and find your own way. Not every convention deserves your compliance.",
@@ -328,7 +328,7 @@ export const tarotEN: TarotTranslations = {
       "The most meaningful choices in life are made when we honor both love and truth. This is a moment to choose authentically, knowing that real alignment creates lasting harmony."
     ],
     reversed: [
-      "Disharmony or difficult decisions. Check whether you are authentic to your values.",
+      "Disharmony or difficult decisions. Check whether you are true to your values.",
       "Misalignment between heart and action creates conflict. Return to your core values for guidance.",
       "Love tested by discord asks for honest examination. Are you being true to yourself?",
       "Something's off. You might be compromising your values or avoiding a tough decision. Get honest with yourself about what you really want—half-commitments help no one.",
@@ -344,7 +344,7 @@ export const tarotEN: TarotTranslations = {
       "When heart and mind speak the same language, choices become clear. Take time to listen to both, and then move forward with the confidence that comes from inner alignment."
     ],
     loveContext: [
-      "Deep connection and possible soulmates. Important relationship decisions.",
+      "Deep connection, possibly a soulmate. Important relationship decisions.",
       "Love reaches a pivotal moment. Choices made now shape the path of the heart.",
       "Sacred partnership awaits those who choose consciously. Honor the depth of connection offered.",
       "This could be a major relationship moment—a deepening of commitment, a meaningful choice, or meeting someone who truly gets you. Show up authentically.",
@@ -435,7 +435,7 @@ export const tarotEN: TarotTranslations = {
       "Self-doubt or suppressed emotions. Acknowledge your inner power.",
       "Fear masks your innate strength. Reconnect with the courage that lives in your heart.",
       "Raw emotion overwhelms refined power. Find the balance between passion and control.",
-      "Feeling weak or overwhelmed? It's probably because you're trying to force things instead of flowing with them. Or you're doubting yourself when you shouldn't be. Neither is true.",
+      "Feeling weak or overwhelmed? It's probably because you're trying to force things instead of flowing with them. Or you're doubting yourself when you shouldn't be. Neither serves you.",
       "If self-doubt has crept in, please hear this: your strength hasn't gone anywhere. It's just buried under layers of stress or fear. Be patient with yourself—it will resurface.",
       "When emotions run wild or confidence falters, it's a call to reconnect with your inner core. The strength is still there—it just needs your gentle attention to reawaken."
     ],
@@ -536,7 +536,7 @@ export const tarotEN: TarotTranslations = {
       "Everything in life moves in cycles—the highs, the lows, the in-betweens. Embrace this moment of transition knowing that the wheel is always turning toward new opportunities."
     ],
     reversed: [
-      "Resistance to change or unfortunate turns. Remember: The wheel keeps turning.",
+      "Resistance to change or unfortunate turns. Remember: the wheel keeps turning.",
       "Clinging to what was prevents what will be. Trust that this too shall pass.",
       "Karma works in mysterious ways. Accept responsibility for your part in current circumstances.",
       "Resisting change is like trying to stop the tide—exhausting and pointless. Whatever's happening right now, remember: this too shall pass. The wheel never stops turning.",
@@ -580,7 +580,7 @@ export const tarotEN: TarotTranslations = {
     name: "Justice",
     keywords: ["Fairness", "Truth", "Law", "Consequence"],
     upright: [
-      "Justice and balance are called for. This card calls for honesty and taking responsibility. Decisions should be made fairly.",
+      "Justice and balance are called for. This card asks for honesty and taking responsibility. Decisions should be made fairly.",
       "The scales of truth weigh all actions. Integrity in this moment creates a foundation for the future.",
       "Universal law operates with perfect precision. Align your actions with truth and fairness.",
       "It's time to get honest—with yourself and others. Make decisions based on what's actually fair, not what's convenient. Integrity isn't always easy, but it always pays off.",
@@ -665,8 +665,8 @@ export const tarotEN: TarotTranslations = {
     ],
     careerContext: [
       "Wait and gather new perspectives before acting.",
-      "Career pause creates space for reconsideration. Use this time for strategic thinking.",
-      "What appears as professional delay may be preparation for breakthrough.",
+      "A career pause creates space for reconsideration. Use this time for strategic thinking.",
+      "What appears as professional delay may be preparation for a breakthrough.",
       "Before making your next career move, pause and look at the bigger picture. The opportunity you're overlooking might be right under your nose—you just need a different perspective.",
       "A career pause isn't failure—it's strategic. Use this time to reassess, gather new perspectives, and prepare for the next chapter. The best moves are often preceded by patience.",
       "What feels like professional delay is often preparation for something significant. Trust the timing, use this pause productively, and know that breakthrough often follows patience."
@@ -677,14 +677,14 @@ export const tarotEN: TarotTranslations = {
       "In the stillness of suspension, divine wisdom descends. Be patient with your awakening.",
       "Spiritual growth sometimes means letting your old self die. It's uncomfortable, messy, and necessary. Surrender the person you were to become the person you're meant to be.",
       "If you're in a spiritual limbo, that's actually a sacred space. The in-between is where transformation happens. Be patient with yourself and trust the process of inner awakening.",
-      "The deepest spiritual insights come through surrender, not striving. Release your attachment to spiritual outcomes and allow the divine wisdom to reveal itself in its own perfect timing."
+      "The deepest spiritual insights come through surrender, not striving. Release your attachment to spiritual outcomes and allow divine wisdom to reveal itself in its own perfect timing."
     ],
   },
   13: {
     name: "Death",
     keywords: ["Transformation", "Ending", "New Beginning", "Letting Go"],
     upright: [
-      "One chapter ends, another begins. Death symbolizes profound transformation—not physical ending, but necessary change.",
+      "One chapter ends, another begins. Death symbolizes profound transformation—not a physical ending, but necessary change.",
       "The old self must die for the new to be born. Embrace this metamorphosis with courage.",
       "In the garden of existence, death feeds life. What falls away creates fertile ground for growth.",
       "Something in your life has run its course, and that's okay. Let it end so something better can begin. Change isn't loss—it's evolution. Clear the old to welcome the new.",
@@ -695,7 +695,7 @@ export const tarotEN: TarotTranslations = {
       "Resistance to necessary change. Holding on to what no longer serves.",
       "The death that is resisted becomes suffering. Let go of what has already ended.",
       "Transformation delayed is not transformation avoided. The change will come.",
-      "You're holding on to something that's already gone. Resisting the inevitable just prolongs the discomfort. Rip off the bandaid and make space for what's trying to come in.",
+      "You're holding on to something that's already gone. Resisting the inevitable just prolongs the discomfort. Rip off the Band-Aid and make space for what's trying to come in.",
       "If you're struggling to let go, be compassionate with yourself—endings are genuinely hard. But the thing you're clinging to has already changed. Allow yourself to move forward.",
       "Resistance to necessary endings creates stagnation and suffering. Gently release your grip on what has served its time, and trust that transformation always leads to renewal."
     ],
@@ -736,7 +736,7 @@ export const tarotEN: TarotTranslations = {
     name: "Temperance",
     keywords: ["Balance", "Patience", "Healing", "Integration"],
     upright: [
-      "Balance and patience lead to the goal. Temperance calls for the golden mean—integrate opposites and proceed carefully.",
+      "Balance and patience will get you there. Temperance calls for the golden mean—integrate opposites and proceed carefully.",
       "The alchemist within you blends seemingly incompatible elements into gold. Patience is your philosopher's stone.",
       "Harmony emerges through careful calibration. Pour slowly between vessels until perfect balance is achieved.",
       "Everything in moderation—including moderation. Find the sweet spot between extremes and blend the different parts of your life into something that actually works together.",
@@ -772,7 +772,7 @@ export const tarotEN: TarotTranslations = {
       "Professional success requires tempering ambition with wisdom. Proceed methodically.",
       "Integrate diverse skills and perspectives for career advancement.",
       "Don't put all your eggs in one basket at work. Balance ambition with sustainability, hustle with rest, and short-term wins with long-term strategy. The measured approach wins.",
-      "Professional patience is underrated. The most sustainable career success comes from a balanced approach—one that honors both your ambitions and your wellbeing. You can have both.",
+      "Professional patience is underrated. The most sustainable career success comes from a balanced approach—one that honors both your ambitions and your well-being. You can have both.",
       "Career advancement comes through thoughtful integration of your diverse skills and experiences. Proceed methodically, blend your abilities strategically, and let patience be your guide."
     ],
     spiritualContext: [
@@ -823,7 +823,7 @@ export const tarotEN: TarotTranslations = {
       "Work could become a chain. Question material dependencies.",
       "Professional life may have become a golden cage. Examine what truly serves you.",
       "Ambition without soul leads to bondage. Balance material pursuit with meaning.",
-      "Is your job a career or a cage? If you're staying just for the paycheck while your soul is dying, it might be time to plan an exit. Money isn't worth your wellbeing.",
+      "Is your job a career or a cage? If you're staying just for the paycheck while your soul is dying, it might be time to plan an exit. Money isn't worth your well-being.",
       "If your professional life feels more like bondage than purpose, give yourself permission to imagine something different. You deserve work that energizes rather than depletes you.",
       "Professional ambition without meaning becomes its own prison. Examine whether your career serves your growth and values, or whether material security has become a golden cage."
     ],
@@ -844,8 +844,8 @@ export const tarotEN: TarotTranslations = {
       "Lightning strikes false constructs. What crumbles was never meant to stand. Trust the destruction.",
       "Revelation shatters illusion. The tower of ego falls so something authentic can rise.",
       "Everything just fell apart? Good. Well, not good exactly—but what broke wasn't built to last. Now you can rebuild on foundations that are actually solid. Chaos before clarity.",
-      "This upheaval feels overwhelming right now, and your feelings are completely valid. But please trust: what's crumbling needed to fall. Something stronger and truer will rise from the rubble.",
-      "When life sends lightning to shatter what you've built, it's not punishment—it's liberation. The structures that fall were limiting you. From these ruins, something magnificent will emerge."
+      "This upheaval feels overwhelming right now, and your feelings are completely valid. But please trust: what's crumbling needed to fall. Something stronger and truer can rise from the rubble.",
+      "When life sends lightning to shatter what you've built, it's not punishment—it's liberation. The structures that fall were limiting you. From these ruins, something magnificent can emerge."
     ],
     reversed: [
       "Resistance to necessary change or delayed collapse.",
@@ -1023,8 +1023,8 @@ export const tarotEN: TarotTranslations = {
       "Happy, fulfilled relationship. Joy and vitality in love.",
       "Love basks in sunlight. Romance flourishes in warmth and clarity.",
       "Relationship joy radiates outward. Celebrate the love you share.",
-      "Your love life is shining right now. Whether you're in a great relationship or radiating attractive energy as a single, enjoy this warm, happy phase. Love looks good on you.",
-      "Relational happiness is real and present in your life. Don't overthink it or wait for problems to appear. Savor this beautiful connection and let your shared joy deepen the bond.",
+      "Your love life is shining right now. Whether you're in a great relationship or single and radiating attractive energy, enjoy this warm, happy phase. Love looks good on you.",
+      "Happiness in love is real and present in your life. Don't overthink it or wait for problems to appear. Savor this beautiful connection and let your shared joy deepen the bond.",
       "Love radiates with warmth and clarity right now. Celebrate the joy in your relationship, bask in the closeness, and let this sunny phase deepen your appreciation for each other."
     ],
     careerContext: [
@@ -1072,8 +1072,8 @@ export const tarotEN: TarotTranslations = {
       "True transformation begins with honest self-reflection and the courage to forgive. When you release the weight of the past, you rise naturally into the purpose that has always been waiting for you."
     ],
     loveContext: [
-      "Re-evaluation of the relationship. Forgiveness and new beginning.",
-      "Love calls for honest assessment. Judgment brings clarity about true feelings.",
+      "Re-evaluation of the relationship. Forgiveness and a new beginning.",
+      "Love calls for honest assessment. Judgement brings clarity about your true feelings.",
       "Relationship renewal through forgiveness and renewed commitment.",
       "Time to take an honest look at your relationship. What needs forgiving? What needs changing? What needs celebrating? This assessment isn't about judgment—it's about renewal and truth.",
       "Love asks for honest reflection right now. Whether it's forgiving past hurts or recommitting to your partnership, this moment of clarity can transform your relationship profoundly.",
@@ -1111,7 +1111,7 @@ export const tarotEN: TarotTranslations = {
       "Incompleteness or delayed fulfillment. The conclusion is near.",
       "The final piece remains elusive. Patience—completion approaches.",
       "Full integration awaits one more step. Don't abandon the journey before its end.",
-      "Almost there—but not quite. Something still needs finishing, one more piece needs falling into place. Don't give up now. You're literally steps away from completion.",
+      "Almost there—but not quite. Something still needs finishing, one more piece needs to fall into place. Don't give up now. You're literally steps away from completion.",
       "If fulfillment feels just out of reach, be patient. You're closer than you think. Sometimes the last stretch of any journey is the hardest, but the finish line is truly in sight.",
       "Completion approaches but hasn't fully arrived. Don't abandon the journey so close to its culmination. One more step, one more effort, and the circle will close beautifully."
     ],
@@ -1128,7 +1128,7 @@ export const tarotEN: TarotTranslations = {
       "Love achieves beautiful completion. Partnership reaches its fullest expression.",
       "Relationship wholeness blesses both partners. Celebrate what you've built together.",
       "Your relationship has reached a beautiful place of fulfillment. Celebrate what you've built together—the understanding, the trust, the genuine connection. This is what love looks like when it works.",
-      "The love you share has evolved into something truly whole and beautiful. Take time to appreciate the depth of your connection and celebrate the partnership you've nurtuously built.",
+      "The love you share has evolved into something truly whole and beautiful. Take time to appreciate the depth of your connection and celebrate the partnership you've so lovingly built.",
       "Love reaches its fullest, most harmonious expression. The relationship you've built together is a testament to patience, commitment, and genuine care. Celebrate this beautiful achievement."
     ],
     careerContext: [
@@ -1140,7 +1140,7 @@ export const tarotEN: TarotTranslations = {
       "A cycle of professional growth reaches its beautiful culmination. Celebrate the mastery you've demonstrated, enjoy the fruits of your labor, and prepare for the next exciting chapter."
     ],
     spiritualContext: [
-      "Cosmic consciousness. Integration of all life aspects.",
+      "Cosmic consciousness. Integration of all aspects of life.",
       "Spiritual completion embraces all of existence. You touch universal awareness.",
       "The journey returns to its source, transformed. Enlightenment and wholeness unite.",
       "You've come full circle spiritually. The lessons have been learned, the integration has happened, and you're operating from a place of genuine wholeness. This is what growth looks like.",
@@ -1284,7 +1284,7 @@ export const tarotEN: TarotTranslations = {
       "Maintain confidence in the seeds you've planted. With continued patience and steadfast vision, your efforts will bear fruit beyond your expectations. The best is yet to come."
     ],
     loveContext: [
-      "Relationship develops in a positive direction. Growth together.",
+      "The relationship develops in a positive direction. Growth together.",
       "Love expands and deepens with time. Your investment in partnership pays off.",
       "Romantic ventures progress well. Look forward with hope.",
       "Your relationship is growing in a really positive direction. The effort you've both put in is paying off. Keep building together—the future of this partnership looks genuinely bright.",
@@ -1320,7 +1320,7 @@ export const tarotEN: TarotTranslations = {
       "Milestones reached, foundations secured, and joy overflows. This is a moment for celebration and gratitude. Gather your loved ones close and honor the beautiful stability you've created."
     ],
     reversed: [
-      "Disrupted celebrations or feeling homeless. Seek your place of belonging.",
+      "Disrupted celebrations or feeling rootless. Seek your place of belonging.",
       "Joy is dampened by discord. Harmony must be restored.",
       "Celebration is delayed or incomplete. Address what prevents full enjoyment.",
       "Something is off with your celebrations or sense of belonging. Maybe the milestone feels hollow, or home doesn't feel like home. Figure out what's missing and address it directly.",
@@ -1336,7 +1336,7 @@ export const tarotEN: TarotTranslations = {
       "Creating a sense of home and belonging is one of life's most important achievements. Celebrate your milestones, nurture your community, and let gratitude for what you've built overflow."
     ],
     loveContext: [
-      "Celebrations in the relationship. Possibly engagement or wedding.",
+      "Celebrations in the relationship. Possibly an engagement or a wedding.",
       "Love builds a home of the heart. Celebrate your partnership.",
       "Romantic joy reaches a high point. Share the happiness.",
       "Something worth celebrating is happening in your love life—maybe a commitment, a milestone, or simply a deep moment of shared joy. Mark it. Celebrate the love you've built together.",
@@ -1398,7 +1398,7 @@ export const tarotEN: TarotTranslations = {
     careerContext: [
       "Professional competition or team conflicts. Navigate carefully.",
       "Work brings competitive pressure. Rise to meet the challenge.",
-      "Career requires defending your position. Compete with integrity.",
+      "Your career requires you to defend your position. Compete with integrity.",
       "In the arena of professional rivalry, your inner flame determines victory. Let competition refine rather than consume you.",
       "Office politics or competitive dynamics are heating up. Stay focused on your own performance and let your work speak louder than any drama.",
       "Workplace tension can be draining, but it's also a sign that things are in motion. Stay true to your values and navigate with both strength and grace."
@@ -1494,7 +1494,7 @@ export const tarotEN: TarotTranslations = {
     loveContext: [
       "Defending the relationship or facing external challenges together.",
       "Love requires standing firm. Protect what you value.",
-      "Relationship faces pressure. Stand together against obstacles.",
+      "The relationship faces pressure. Stand together against obstacles.",
       "Your love is a flame worth guarding against the winds of doubt and interference. Stand as guardians of your sacred bond.",
       "Outside opinions or circumstances are testing your relationship. Present a united front. What you have is worth fighting for.",
       "It takes courage to stand up for your relationship when others question it. Trust what you feel in your heart and protect your connection together."
@@ -1502,14 +1502,14 @@ export const tarotEN: TarotTranslations = {
     careerContext: [
       "Defending your position at work. Competition requires vigilance.",
       "Professional territory needs protection. Stay alert and assertive.",
-      "Career challenges demand firm response. Don't back down.",
+      "Career challenges demand a firm response. Don't back down.",
       "Your professional flame burns atop the mountain of your achievement. Others may challenge your position, but your mastery speaks for itself.",
       "Someone's coming for your role, your idea, or your territory at work. Document your contributions, speak up in meetings, and make your value undeniable.",
       "Workplace challenges can feel personal, but you've got the skills and track record to back you up. Stand confident in your abilities and let your work speak."
     ],
     spiritualContext: [
       "Defending your beliefs. Spiritual courage is tested.",
-      "Inner convictions face challenge. Hold to what you know is true.",
+      "Inner convictions face challenges. Hold to what you know is true.",
       "Spiritual strength reveals itself in adversity. Stand firm.",
       "The spiritual warrior stands at the threshold between doubt and faith, and in choosing to hold fast, transforms both into wisdom.",
       "Your beliefs or practices might be getting pushback from others. That's fine—your spiritual path is yours. You don't need anyone's approval to walk it.",
@@ -1572,7 +1572,7 @@ export const tarotEN: TarotTranslations = {
     name: "Nine of Wands",
     keywords: ["Resilience", "Persistence", "Boundaries", "Last Stand"],
     upright: [
-      "You've been through much but remain standing. The Nine of Wands shows resilience—keep going, the finish line is near.",
+      "You've been through a lot but are still standing. The Nine of Wands shows resilience—keep going, the finish line is near.",
       "Battle-worn but unbroken, you persist. One more push brings victory.",
       "Endurance is tested to its limit. Draw on your deep reserves of strength.",
       "Scarred by nine trials of fire, you stand unbowed at the threshold of triumph. The universe witnesses your indomitable spirit with awe.",
@@ -1596,7 +1596,7 @@ export const tarotEN: TarotTranslations = {
       "Your persistence is inspiring, and your exhaustion is valid. Find the balance between pushing through and taking care of yourself. Both are forms of strength."
     ],
     loveContext: [
-      "Relationship persists through challenges. Keep fighting for what matters.",
+      "The relationship persists through challenges. Keep fighting for what matters.",
       "Love is tested but endures. Hold on through difficulty.",
       "Partnership faces fatigue. Renew commitment and continue.",
       "Love has weathered nine storms and still the flame burns. This endurance speaks to a bond forged in the fires of genuine commitment.",
@@ -1608,7 +1608,7 @@ export const tarotEN: TarotTranslations = {
       "Career endurance is tested. The finish line approaches.",
       "Work demands continued effort. Push through to completion.",
       "Nine professional trials have tempered your resolve into steel. The final challenge awaits—and you have already proven yourself worthy.",
-      "That project, that goal, that deadline—you're almost there. Don't let fatigue steal your victory at the last mile. Push through.",
+      "That project, that goal, that deadline—you're almost there. Don't let fatigue steal your victory in the last mile. Push through.",
       "You've put in incredible effort professionally, and it hasn't gone unnoticed. The finish line is closer than it feels. Keep going—you've got this."
     ],
     spiritualContext: [
@@ -1651,7 +1651,7 @@ export const tarotEN: TarotTranslations = {
       "Feeling burdened by relationship responsibilities. Communication is key.",
       "Love feels heavy with obligation. Discuss sharing the load.",
       "Partnership requires redistributing burdens. Work together.",
-      "When love becomes a burden rather than a balm, the sacred flames of partnership must be redistributed. Honest communion restores balance.",
+      "When love becomes a burden rather than a balm, the sacred flames of partnership must be redistributed. Honest communication restores balance.",
       "If your relationship feels like another obligation on your endless to-do list, it's time for an honest conversation about sharing responsibilities.",
       "Feeling overwhelmed in love doesn't mean the love is wrong. It means the balance is off. Talk openly with your partner about what you need."
     ],
@@ -1718,7 +1718,7 @@ export const tarotEN: TarotTranslations = {
     spiritualContext: [
       "Beginning a new spiritual exploration. Enthusiasm leads the way.",
       "Spiritual curiosity awakens. Follow where it leads.",
-      "New spiritual paths reveal themselves. Explore with open heart.",
+      "New spiritual paths reveal themselves. Explore with an open heart.",
       "A fresh mystical flame ignites within, illuminating ancient paths previously hidden from your sight. The neophyte's wonder is itself a form of wisdom.",
       "A new spiritual practice, book, or community has caught your attention. Dive in without judgment. Some of the best spiritual growth starts with simple curiosity.",
       "Your spiritual curiosity is beautiful. There's no wrong way to explore—follow what resonates, leave what doesn't, and trust that your path is uniquely yours."
@@ -1754,8 +1754,8 @@ export const tarotEN: TarotTranslations = {
     loveContext: [
       "Passionate romantic pursuit or whirlwind romance.",
       "Love ignites with intensity. Pursue your heart's desire.",
-      "Romance moves at rapid pace. Enjoy the passionate ride.",
-      "Love arrives like a wild fire across the plains, untamed and unstoppable. Surrender to the intensity of a connection that defies ordinary bounds.",
+      "Romance moves at a rapid pace. Enjoy the passionate ride.",
+      "Love arrives like wildfire across the plains, untamed and unstoppable. Surrender to the intensity of a connection that defies ordinary bounds.",
       "This is the whirlwind romance energy—spontaneous dates, intense chemistry, big gestures. Enjoy the ride, but remember to check in with reality occasionally.",
       "The passionate energy in your love life is thrilling and beautiful. Let yourself be swept up in it while staying grounded in your own sense of self."
     ],
@@ -1850,14 +1850,14 @@ export const tarotEN: TarotTranslations = {
     advice: [
       "Lead with vision and honor. Your example inspires others to greatness.",
       "Take charge with confidence and integrity. True leadership serves all.",
-      "Command your realm with wisdom. Bold vision requires steady hand.",
+      "Command your realm with wisdom. Bold vision requires a steady hand.",
       "The king's fire burns brightest when it serves the kingdom, not the crown. Lead with the sacred understanding that true power uplifts all it touches.",
       "Be the leader, not the boss. Inspire through action, decide with data, and always bring your vision back to how it serves others. That's the kind of leadership that lasts.",
       "Your ability to hold vision and take action is powerful. Lead with the understanding that the greatest kings empower their people to become kings themselves."
     ],
     loveContext: [
       "Strong, passionate partner. Leadership balanced with romance.",
-      "Love requires bold, generous heart. Lead your relationship with honor.",
+      "Love requires a bold, generous heart. Lead your relationship with honor.",
       "Romantic fire burns with wisdom. Passion guided by maturity.",
       "The king of flames loves with the intensity of the sun and the constancy of eternal fire. His devotion transforms love into legend.",
       "Bring your leadership energy into love—not by controlling, but by showing up fully, being decisive about plans, and making your partner feel like a priority.",
@@ -1905,7 +1905,7 @@ export const tarotEN: TarotTranslations = {
     ],
     advice: [
       "Open yourself to love and emotional experiences. Let feelings flow.",
-      "Receive the gift of love being offered. Your cup awaits filling.",
+      "Receive the gift of love being offered. Your cup is waiting to be filled.",
       "Begin anew in matters of the heart. Fresh emotional starts are blessed.",
       "Hold your cup beneath the waterfall of cosmic love and let it fill to overflowing. The universe offers emotional abundance to those who dare to receive.",
       "Stop overthinking your feelings and just let them happen. Emotions aren't problems to solve—they're experiences to embrace. Open up and let love in.",
@@ -1916,13 +1916,13 @@ export const tarotEN: TarotTranslations = {
       "Romance overflows with possibility. Open your heart completely.",
       "Love renews and refreshes. Drink deeply from the cup offered.",
       "The chalice of sacred romance overflows with the nectar of new love. A connection blessed by the stars themselves approaches your heart.",
-      "New love energy is entering your life—could be a new person, a renewed spark with someone existing, or falling in love with yourself. All are equally valid and beautiful.",
+      "New love energy is entering your life—could be a new person, a renewed spark with your current partner, or falling in love with yourself. All are equally valid and beautiful.",
       "Your heart is opening to love in the most tender way. Whether it's new romance or renewed passion, this emotional connection is exactly what your soul has been calling for."
     ],
     careerContext: [
       "Emotional satisfaction in work. Creative inspiration flows.",
       "Professional fulfillment comes through heart-centered work.",
-      "Career aligned with passion brings deep satisfaction.",
+      "A career aligned with your passion brings deep satisfaction.",
       "The professional chalice fills with the waters of emotional fulfillment. Work that feeds the soul is the truest form of abundance.",
       "You're finding (or about to find) work that actually makes you feel something. Creative inspiration is flowing. Follow projects that light up your emotional radar.",
       "Professional fulfillment comes when your work aligns with your heart. If you're feeling that alignment now, cherish it. If not, this is your sign to seek it."
@@ -1944,7 +1944,7 @@ export const tarotEN: TarotTranslations = {
       "Two hearts meet in perfect understanding. Love flows both ways in balanced exchange.",
       "Soul connection transcends the ordinary. True partnership is found.",
       "Two chalices rise in perfect mirrored dance, their waters mingling in a stream of cosmic harmony. The universe celebrates the union of kindred souls.",
-      "You've found your match—someone who gets you, complements you, and makes life better just by being in it. This is the real deal kind of connection.",
+      "You've found your match—someone who gets you, complements you, and makes life better just by being in it. This is the real-deal kind of connection.",
       "The connection you're experiencing right now is special and deeply reciprocal. Both of you bring something beautiful to this bond. Cherish it."
     ],
     reversed: [
@@ -1957,7 +1957,7 @@ export const tarotEN: TarotTranslations = {
     ],
     advice: [
       "Nurture your connections with care and attention. Harmony is possible.",
-      "Meet others with open heart and balanced exchange. True partnership awaits.",
+      "Meet others with an open heart and balanced exchange. True partnership awaits.",
       "Honor the sacred exchange of love. Give and receive equally.",
       "When two flames join in sacred ceremony, the light they create surpasses anything either could produce alone. Honor the alchemy of true partnership.",
       "Invest in your key relationships—schedule the catch-up, have the real conversation, show appreciation. Great partnerships don't happen on autopilot.",
@@ -1965,9 +1965,9 @@ export const tarotEN: TarotTranslations = {
     ],
     loveContext: [
       "Deep romantic connection and mutual attraction.",
-      "Love finds its perfect mirror. Soul mate connection is possible.",
+      "Love finds its perfect mirror. A soulmate connection is possible.",
       "Romance flourishes in mutual understanding. Hearts unite.",
-      "Two souls recognize each other across the cosmic dance floor, their chalices raised in eternal toast to a love written in the stars.",
+      "Two souls recognize each other across the cosmic dance floor, their chalices raised in an eternal toast to a love written in the stars.",
       "This is the 'we just click' energy. Whether it's a new match or a long-term partner, the chemistry and mutual understanding are undeniable right now.",
       "The romantic connection you're experiencing feels like coming home. Trust that feeling. When love is this mutual and easy, it's worth protecting and nurturing."
     ],
@@ -1980,7 +1980,7 @@ export const tarotEN: TarotTranslations = {
       "The professional relationship you're building is based on genuine mutual benefit. Both parties grow stronger together. This is the kind of partnership that creates lasting success."
     ],
     spiritualContext: [
-      "Sacred connection with divine or spiritual partner.",
+      "Sacred connection with the divine or a spiritual partner.",
       "Soul connections reveal themselves. Recognize kindred spirits.",
       "Spiritual partnership supports growth. Unite with like-minded souls.",
       "The mystical union of two spiritual seekers creates a vortex of transcendence. In finding your spiritual counterpart, you find a doorway to the divine.",
@@ -2018,7 +2018,7 @@ export const tarotEN: TarotTranslations = {
     loveContext: [
       "Joyful time with loved ones. Celebration in relationships.",
       "Love expands through shared joy. Celebrate your connections.",
-      "Romance blooms in festive atmosphere. Enjoy love with friends.",
+      "Romance blooms in a festive atmosphere. Enjoy love with friends.",
       "Love expands in the sacred circle of celebration, as three chalices toast to the divine joy of connection. Hearts open wider in community.",
       "Bring your partner into your social world, or enjoy the love of friendships. Romance thrives when you're both having fun together with people you care about.",
       "Love feels lighthearted and joyful right now. Whether it's romantic love or deep friendship, celebrate the connections that fill your heart with happiness."
@@ -2072,12 +2072,12 @@ export const tarotEN: TarotTranslations = {
       "Love needs fresh perspective. Contemplate what you truly desire.",
       "Romance feels stale. Reflection reveals the path forward.",
       "The heart sits veiled in its own shadow, neither giving nor receiving—yet in this sacred withdrawal, it rediscovers what love truly means.",
-      "Relationship feels like watching the same episode on repeat? That boredom is a signal, not a sentence. Time to explore what's underneath.",
+      "Does your relationship feel like the same episode on repeat? That boredom is a signal, not a sentence. Time to explore what's underneath.",
       "I can feel how emotionally distant things have become. You're not cold—you're protecting a heart that needs time to understand what it really wants."
     ],
     careerContext: [
       "Professional dissatisfaction. Consider new opportunities.",
-      "Work no longer satisfies. Time to reflect on true calling.",
+      "Work no longer satisfies. Time to reflect on your true calling.",
       "Career contemplation reveals new directions. Stay open.",
       "The work altar stands untended—your spirit yearns for offerings that carry meaning beyond mere accomplishment.",
       "Feeling checked out at work? That's not laziness—it's your brain telling you this role has stopped growing you.",
@@ -2100,7 +2100,7 @@ export const tarotEN: TarotTranslations = {
       "Focus on what remains, not only what's gone. Though loss hurts, blessings still stand.",
       "Allow yourself to mourn, then notice what survives. Grief makes way for renewal.",
       "Three cups have fallen, their waters mingling with the earth—yet behind you, two still stand, patient sentinels of what endures.",
-      "Loss hits different when you're in it. The grief is real, but so are the things that didn't break. Don't forget to look behind you.",
+      "Loss feels different when you're in the middle of it. The grief is real, but so are the things that didn't break. Don't forget to look behind you.",
       "My heart aches for what you're going through. The pain of losing something precious is one of the deepest human experiences—and you don't have to rush through it."
     ],
     reversed: [
@@ -2116,7 +2116,7 @@ export const tarotEN: TarotTranslations = {
       "Grief is natural but shouldn't blind you to blessings. Turn around.",
       "Process your disappointment fully, then embrace what's still standing.",
       "Let the river of grief flow—it cleanses as it passes. But lift your gaze: behind the sorrow, abundance quietly waits.",
-      "Feel it all. Cry if you need to. But when you're ready, literally turn around—metaphorically speaking. What survived deserves your attention too.",
+      "Feel it all. Cry if you need to. But when you're ready, turn around—metaphorically speaking. What survived deserves your attention too.",
       "Please don't judge yourself for grieving. Take all the time you need. And when a small moment of peace finds you, let it stay."
     ],
     loveContext: [
@@ -2124,7 +2124,7 @@ export const tarotEN: TarotTranslations = {
       "Romance has suffered loss. Mourn, then open to new possibilities.",
       "Relationship grief needs expression. Healing follows honest emotion.",
       "Love's chalice has cracked, its sweetness spilled—yet the heart, once emptied of old love, creates space for waters yet unknown.",
-      "Heartbreak is brutal, no sugarcoating it. But every great love story started after someone thought they'd never love again.",
+      "Heartbreak is brutal, no sugarcoating it. But plenty of great love stories started after someone thought they'd never love again.",
       "The pain in your heart is a testament to how deeply you loved. That capacity hasn't gone anywhere—it's just healing right now."
     ],
     careerContext: [
@@ -2204,8 +2204,8 @@ export const tarotEN: TarotTranslations = {
       "Fantasy and reality mix in confusing abundance. Discernment is needed.",
       "Imagination runs wild with possibilities. Ground yourself before choosing.",
       "Seven chalices float in clouds of vision—each holds a different dream, but not all dreams survive the dawn of waking.",
-      "Options overload is real. You've got so many possibilities swirling around that analysis paralysis has kicked in. Time to get real about what's actually doable.",
-      "I can feel how overwhelmed you are with all these possibilities. It's exciting but also exhausting. Let's help you find which of these dreams has real roots."
+      "Option overload is real. You've got so many possibilities swirling around that analysis paralysis has kicked in. Time to get real about what's actually doable.",
+      "I can feel how overwhelmed you are with all these possibilities. It's exciting but also exhausting. Let's find out which of these dreams has real roots."
     ],
     reversed: [
       "Clarity emerging from confusion. Making realistic choices.",
@@ -2224,7 +2224,7 @@ export const tarotEN: TarotTranslations = {
       "It's okay to want everything. But choosing one thing wholeheartedly will bring you more joy than chasing seven things halfheartedly."
     ],
     loveContext: [
-      "Romantic fantasies need reality check. Choose wisely in love.",
+      "Romantic fantasies need a reality check. Choose wisely in love.",
       "Love offers many possibilities. Discern what's real from illusion.",
       "Romance requires clear seeing. Don't let fantasy blind you.",
       "The heart drifts through gardens of romantic possibility—but love, true love, grows not in clouds but in the honest soil of presence.",
@@ -2284,7 +2284,7 @@ export const tarotEN: TarotTranslations = {
       "Walking away from love that no longer nourishes you is one of the bravest things you can do. Your heart deserves more than 'good enough.'"
     ],
     careerContext: [
-      "Leaving unfulfilling work. Seeking meaningful career.",
+      "Leaving unfulfilling work. Seeking a meaningful career.",
       "Professional dissatisfaction leads to new searching. Trust the journey.",
       "Work no longer serves your growth. Move toward purpose.",
       "The professional altar, once ablaze with passion's fire, now holds only embers—the soul-worker seeks a forge worthy of their flame.",
@@ -2308,7 +2308,7 @@ export const tarotEN: TarotTranslations = {
       "The wish card grants your heart's desire. Contentment radiates from within.",
       "Emotional satisfaction overflows. Your dreams manifest in reality.",
       "Nine golden cups arch behind the contented soul—each one a realized dream, a prayer answered in the abundant language of the heart.",
-      "This is your 'I made it' moment. Whatever you've been wishing for? It's arriving. Sit back and actually let yourself enjoy it.",
+      "This is your 'I made it' moment. Whatever you've been wishing for? It's within reach. Sit back and actually let yourself enjoy it.",
       "I'm so happy for this moment in your journey. You've wished and worked and waited, and now the universe is saying yes. Let that in."
     ],
     reversed: [
@@ -2321,7 +2321,7 @@ export const tarotEN: TarotTranslations = {
     ],
     advice: [
       "Enjoy your achievements and emotional fulfillment. Gratitude multiplies blessings.",
-      "Your wishes are coming true. Savor this moment of satisfaction.",
+      "Your wishes are taking shape. Savor this moment of satisfaction.",
       "Contentment is a choice. Appreciate what you have while it's here.",
       "Rest in the fullness of this moment—let gratitude crown each cup like sacred flame, for the heart that gives thanks receives twice.",
       "Don't skip over the good stuff. Journal about it. Take a photo. Tell someone. You worked for this—document the win.",
@@ -2357,7 +2357,7 @@ export const tarotEN: TarotTranslations = {
     keywords: ["Happiness", "Family", "Harmony", "Fulfillment"],
     upright: [
       "Emotional bliss and family harmony! The Ten of Cups shows lasting happiness and fulfillment in relationships.",
-      "The rainbow of blessing arches over your life. Love and joy overflow in family.",
+      "The rainbow of blessing arches over your life. Love and joy overflow in your family.",
       "Perfect emotional fulfillment is achieved. Happiness radiates through all connections.",
       "A rainbow of ten cups arches across the sky of your life—beneath it, love dances in the garden where all hearts are home.",
       "This is the emotional jackpot. Family harmony, deep connections, genuine happiness—the whole beautiful package is available to you right now.",
@@ -2372,7 +2372,7 @@ export const tarotEN: TarotTranslations = {
       "Family tensions can feel so personal and painful. Remember that every family has its struggles—healing starts with honest, compassionate conversation."
     ],
     advice: [
-      "Cherish your blessings and nurture family bonds. This is the goal achieved.",
+      "Cherish your blessings and nurture family bonds. This is the dream realized.",
       "Happiness flows through loving connections. Nurture what matters most.",
       "Count your blessings and share your joy. Love multiplies when given.",
       "Stand beneath the rainbow and let gratitude rain upon you—for this harmony was not given but grown from the garden of devoted love.",
@@ -2428,7 +2428,7 @@ export const tarotEN: TarotTranslations = {
       "Nurture your inner child's creativity. Imagination guides the way.",
       "Remain open to emotional and creative inspiration. Magic appears unexpectedly.",
       "Hold the cup of wonder with open hands—what speaks from its depths carries the encoded wisdom of the soul's most innocent knowing.",
-      "Say yes to the weird creative impulse. Doodle in meetings. Write poetry at 2am. Follow the thread of inspiration wherever it goes.",
+      "Say yes to the weird creative impulse. Doodle in meetings. Write poetry at 2 a.m. Follow the thread of inspiration wherever it goes.",
       "Your intuition is speaking softly right now. Create a quiet space to listen. The messages coming through are tender and important."
     ],
     loveContext: [
@@ -2500,7 +2500,7 @@ export const tarotEN: TarotTranslations = {
       "Your professional passion is contagious right now. Channel that energy into the creative work that makes you feel most alive."
     ],
     spiritualContext: [
-      "Spiritual quest guided by heart. Creative devotion.",
+      "Spiritual quest guided by the heart. Creative devotion.",
       "The mystic path is walked with romantic vision. Follow inspiration.",
       "Spiritual romance with the divine. Creative spiritual pursuit.",
       "The mystic knight rides between worlds—cup raised to catch moonlight, the spiritual quest becomes a love affair with the divine mystery.",
@@ -2538,7 +2538,7 @@ export const tarotEN: TarotTranslations = {
     loveContext: [
       "Deep emotional connection. Nurturing, intuitive love.",
       "Love flows with compassionate wisdom. Emotional depth enriches romance.",
-      "Relationship thrives on emotional understanding. Give and receive care.",
+      "Your relationship thrives on emotional understanding. Give and receive care.",
       "Love becomes a sanctuary—the queen's heart holds space where vulnerability transforms into intimacy, and being truly seen becomes the deepest gift.",
       "Your partner is lucky to have someone who loves with this much emotional depth. Or if you're single, this energy is attracting someone who values genuine connection.",
       "The emotional intimacy available to you right now is extraordinary. You have the ability to create a love that feels like the safest place in the world."
@@ -2574,7 +2574,7 @@ export const tarotEN: TarotTranslations = {
     reversed: [
       "Emotional manipulation or suppression. Seek authentic balance.",
       "The calm surface hides troubled waters. Address what's beneath.",
-      "Emotional control becomes cold detachment. Reconnect with heart.",
+      "Emotional control becomes cold detachment. Reconnect with your heart.",
       "The king's scepter becomes a dam against feeling—when mastery hardens into suppression, the waters of the heart stagnate and grow cold.",
       "Stoic to a fault? There's a difference between emotional intelligence and emotional avoidance. Which one are you doing right now?",
       "I sense that the calm exterior might be hiding some real turmoil underneath. It's okay to not have it all together—vulnerability is strength too."
@@ -2589,7 +2589,7 @@ export const tarotEN: TarotTranslations = {
     ],
     loveContext: [
       "Emotionally mature partnership. Wise, caring love.",
-      "Love deepens through emotional wisdom. Navigate relationship with skill.",
+      "Love deepens through emotional wisdom. Navigate your relationship with skill.",
       "Romance benefits from emotional mastery. Lead with heart and mind.",
       "Love in its most evolved form—the wise heart that loves deeply yet holds gently, offering the rare gift of presence without possession.",
       "Relationship green flag energy. Emotional availability, clear communication, genuine care—this is what healthy love looks like.",
@@ -2606,7 +2606,7 @@ export const tarotEN: TarotTranslations = {
     spiritualContext: [
       "Mastery of emotional and spiritual realms. Wise guide.",
       "Spiritual depth combined with practical wisdom. Balance heart and mind.",
-      "Divine love flows through balanced channel. Share wisdom generously.",
+      "Divine love flows through a balanced channel. Share wisdom generously.",
       "The spiritual king commands both the depths and the surface—his throne bridges the ocean of feeling and the sky of understanding in sacred equilibrium.",
       "Spiritual maturity isn't about transcending emotions—it's about integrating them. You're doing exactly that right now.",
       "The wisdom you've cultivated through your spiritual journey is becoming a gift you can share with others. Your balanced presence is a form of teaching."
@@ -2623,7 +2623,7 @@ export const tarotEN: TarotTranslations = {
       "Mental clarity and breakthrough! The Ace of Swords cuts through confusion with sharp insight.",
       "Truth pierces the veil of illusion. A new understanding emerges.",
       "The mind's sword is drawn. Clarity and justice are at hand.",
-      "A single blade rises from the crown of clouds—wreathed in light, it cleaves the fog of confusion and reveals the crystalline truth beneath.",
+      "A single crowned blade rises from the clouds—wreathed in light, it cleaves the fog of confusion and reveals the crystalline truth beneath.",
       "Lightbulb moment! That thing you've been struggling to understand just clicked into place. The clarity is almost startling.",
       "A breakthrough is arriving with breathtaking clarity. After all the confusion, truth cuts through like a beam of pure light. Trust what you now see."
     ],
@@ -2648,8 +2648,8 @@ export const tarotEN: TarotTranslations = {
       "Love benefits from truthful speaking. Clear the air.",
       "Romance needs honest dialogue. Speak your truth kindly.",
       "Love's truth demands a clean cut—the sword of honest communication, wielded with care, frees both hearts from the bondage of unspoken words.",
-      "Time for 'the talk.' Whatever needs to be said in your relationship, say it now. The clarity you bring will be refreshing, not destructive.",
-      "Honest communication is the greatest gift you can give your relationship right now. Speak your truth with love—it will set both of you free."
+      "Time for 'the talk.' Whatever needs to be said in your relationship, say it now. The clarity you bring can be refreshing, not destructive.",
+      "Honest communication is the greatest gift you can give your relationship right now. Speak your truth with love—it can set both of you free."
     ],
     careerContext: [
       "Professional breakthrough. New ideas and clarity.",
@@ -2673,7 +2673,7 @@ export const tarotEN: TarotTranslations = {
     keywords: ["Decision", "Stalemate", "Avoidance", "Balance"],
     upright: [
       "A difficult decision looms. The Two of Swords shows a temporary stalemate while gathering information.",
-      "Crossed swords create standoff. Neither side yields, but eventually you must choose.",
+      "Crossed swords create a standoff. Neither side yields, but eventually you must choose.",
       "Balanced on the knife's edge, you must decide. Gather what you need, then act.",
       "Blindfolded between two truths, the soul holds crossed blades in perfect tension—the moment before choice, when the universe holds its breath.",
       "Stuck between two options, both equally compelling, both equally terrifying. The blindfold isn't ignorance—it's you trying to decide with your gut instead of your eyes.",
@@ -2689,7 +2689,7 @@ export const tarotEN: TarotTranslations = {
     ],
     advice: [
       "Gather information but don't stay stuck forever. A decision awaits.",
-      "Balance is temporary. Use this pause to prepare for necessary choice.",
+      "Balance is temporary. Use this pause to prepare for the choice ahead.",
       "Neither avoiding nor rushing serves you. Find the right timing.",
       "Hold the crossed swords gently—they are not adversaries but two halves of a truth. When the blindfold falls, wisdom will unite what seemed divided.",
       "Set a deadline for your decision. Analysis paralysis has an expiration date. Once you have enough info, commit and course-correct later if needed.",
@@ -2697,16 +2697,16 @@ export const tarotEN: TarotTranslations = {
     ],
     loveContext: [
       "Relationship stalemate or difficult romantic choice.",
-      "Love waits for decision. Gather clarity before choosing.",
-      "Romance pauses at crossroads. Choose when ready.",
+      "Love waits for a decision. Gather clarity before choosing.",
+      "Romance pauses at a crossroads. Choose when ready.",
       "Two hearts, two paths—the blindfolded lover stands between, waiting for the soul's whisper to reveal which love is true.",
       "Stay or go? Commit or keep your options open? Love is waiting for your answer, but it's patient enough to give you space to decide.",
       "This romantic crossroads must feel overwhelming. Both options have something beautiful to offer. Trust that when you're ready, your heart will know."
     ],
     careerContext: [
       "Professional decision required. Weigh options carefully.",
-      "Work presents difficult choice. Take time but don't delay forever.",
-      "Career crossroads demand clear thinking. Decide with wisdom.",
+      "Work presents a difficult choice. Take time but don't delay forever.",
+      "A career crossroads demands clear thinking. Decide with wisdom.",
       "The professional scales hang in perfect, precarious balance—the career crossroads demands the courage to choose one path and release the other.",
       "Two job offers? Two career directions? Stop making more pros-and-cons lists and trust your gut. You know which one excites you more.",
       "I understand the weight of this professional decision. Both options could work out. The key isn't choosing perfectly—it's choosing and then making it work."
@@ -2733,7 +2733,7 @@ export const tarotEN: TarotTranslations = {
     ],
     reversed: [
       "Beginning to heal from heartbreak. Pain releases.",
-      "Grief processed and releasing. Recovery is underway.",
+      "Grief is processed and released. Recovery is underway.",
       "The worst is over. Healing replaces acute pain.",
       "The swords slowly withdraw from the mending heart—scars remain as teachers, but the bleeding has ceased and new tissue forms.",
       "The worst part is behind you. You can feel the pain starting to dull, replaced by something that almost resembles hope.",
@@ -2758,13 +2758,13 @@ export const tarotEN: TarotTranslations = {
     careerContext: [
       "Professional disappointment or loss. Acknowledge the pain.",
       "Work brings sorrow. Process grief before moving forward.",
-      "Career blow needs emotional processing. Don't suppress.",
+      "A career blow needs emotional processing. Don't suppress.",
       "The professional dream shatters upon the altar of reality—yet from these shards, wisdom cuts a clearer path than ambition alone ever could.",
       "Getting fired, passed over, or professionally betrayed—career heartbreak is real even if people tell you 'it's just a job.' Feel what you feel.",
       "Professional disappointment can cut just as deeply as personal loss. Your feelings about this career setback are completely valid."
     ],
     spiritualContext: [
-      "Spiritual heartbreak or dark night. Pain opens depth.",
+      "Spiritual heartbreak or a dark night of the soul. Pain opens depth.",
       "The soul grieves on its journey. This suffering teaches.",
       "Spiritual pain carves deeper capacity for love. Trust the process.",
       "The soul's heart breaks open—not apart—and through the cracks, a light more profound than comfort pours into the deepened vessel.",
@@ -2804,15 +2804,15 @@ export const tarotEN: TarotTranslations = {
       "Love benefits from quiet time. Pause to restore.",
       "Romance rests while partners heal. Honor the retreat.",
       "Love retreats to the sanctuary of quietude—in the temple of shared silence, hearts mend what words and action have wearied.",
-      "Take a break from the relationship drama. Not a breakup—a breathing room. Both of you need space to recharge.",
+      "Take a break from the relationship drama. Not a breakup—just some breathing room. Both of you need space to recharge.",
       "Your love life needs a gentle pause right now. It's not about avoiding issues—it's about gathering the energy to address them with care."
     ],
     careerContext: [
       "Work burnout requires rest. Take time off.",
-      "Professional life needs pause. Recharge before continuing.",
+      "Professional life needs a pause. Recharge before continuing.",
       "Career recovery demands stillness. Rest now, work later.",
       "The professional sword is sheathed in the chapel of restoration—the wise worker knows that the pause between efforts sharpens the blade of productivity.",
-      "Use your PTO. Seriously. That project can survive without you for a few days, but your health can't survive without a break.",
+      "Use your time off. Seriously. That project can survive without you for a few days, but your health can't survive without a break.",
       "Professional burnout isn't a badge of honor—it's a warning sign. Please prioritize your recovery. Your career will benefit from a rested, restored you."
     ],
     spiritualContext: [
@@ -2838,7 +2838,7 @@ export const tarotEN: TarotTranslations = {
     reversed: [
       "Moving past conflict or accepting defeat. Peace is possible.",
       "The fight ends, one way or another. Time for reconciliation.",
-      "Learning from defeat or releasing need to win. Growth from conflict.",
+      "Learning from defeat or releasing the need to win. Growth from conflict.",
       "The scattered swords are gathered—not as weapons but as lessons. The defeated warrior finds wisdom the victor may never know.",
       "Letting go of the need to be right. The fight is over, and honestly? Nobody won. But now peace is actually possible.",
       "The conflict is resolving, and even though it didn't go perfectly, there's relief in the release. Healing can start now."
@@ -2864,7 +2864,7 @@ export const tarotEN: TarotTranslations = {
       "Work brings competition that damages all. Choose wisely.",
       "Career advancement at others' expense backfires. Stay ethical.",
       "The professional battlefield yields hollow trophies—advancement gained through others' defeat erects a throne on unstable ground.",
-      "Office politics getting brutal? Watch your back but also watch your own behavior. Winning through manipulation always catches up with you.",
+      "Office politics getting brutal? Watch your back but also watch your own behavior. Winning through manipulation has a way of catching up with you.",
       "This professional conflict is taking a toll on everyone involved. Consider whether the outcome you're fighting for is worth the relationships you might lose."
     ],
     spiritualContext: [
@@ -2880,7 +2880,7 @@ export const tarotEN: TarotTranslations = {
     name: "Six of Swords",
     keywords: ["Transition", "Moving On", "Journey", "Healing"],
     upright: [
-      "Moving toward calmer waters. The Six of Swords shows transition from troubled times to better shores.",
+      "Moving toward calmer waters. The Six of Swords shows a transition from troubled times to better shores.",
       "Leave the storm behind. The journey to peace has begun.",
       "Difficult passage leads to easier times. Trust the crossing.",
       "The ferryman guides the vessel across dark waters—six swords stand as silent sentinels, carrying the weight of what was into the promise of what shall be.",
@@ -2890,8 +2890,8 @@ export const tarotEN: TarotTranslations = {
     reversed: [
       "Stuck in troubled waters or resistance to moving on. Face the journey.",
       "The transition stalls or returns. Examine what holds you back.",
-      "Healing journey is delayed. Something needs resolution first.",
-      "The boat returns to troubled shores—the soul, unable to release what weighs it down, must first lighten its cargo before the crossing can complete.",
+      "The healing journey is delayed. Something needs resolution first.",
+      "The boat returns to troubled shores—the soul, unable to release what weighs it down, must first lighten its cargo before the crossing can be made.",
       "Going back to the drama you just left? Or refusing to leave in the first place? Something is keeping you stuck in rough waters. Identify it.",
       "I sense you're struggling to let go of something that keeps pulling you back. It's okay—some crossings take more than one attempt. Be patient with yourself."
     ],
@@ -2914,7 +2914,7 @@ export const tarotEN: TarotTranslations = {
     careerContext: [
       "Professional transition to better circumstances.",
       "Work situation improves through change. Trust the move.",
-      "Career journey takes you from difficulty to improvement.",
+      "Your career journey takes you from difficulty toward better days.",
       "The professional waters calm as the vessel of career crosses from the shore of struggle—each sword carried forward becomes a tool, not a wound.",
       "Job change, industry pivot, relocation—whatever this career transition looks like, you're moving toward better professional waters. Trust the process.",
       "I know career transitions are stressful, but this change is leading somewhere genuinely better. The discomfort of the crossing is temporary."
@@ -2940,7 +2940,7 @@ export const tarotEN: TarotTranslations = {
       "I sense an undercurrent of dishonesty in your situation. This doesn't necessarily mean malice—sometimes people hide things out of fear. Look beneath the surface."
     ],
     reversed: [
-      "Deception revealed or returned. Truth comes to light.",
+      "Deception exposed or turned back on itself. Truth comes to light.",
       "Strategy backfires or conscience returns. Face what's been hidden.",
       "The sneaky approach fails. Try honesty instead.",
       "The stolen swords clatter to the ground—what was taken in shadow is revealed in light, and the thief must face the consequence of cunning.",
@@ -2961,12 +2961,12 @@ export const tarotEN: TarotTranslations = {
       "Relationship needs honesty. Hidden agendas damage trust.",
       "In love's moonlit garden, shadows move where trust should stand—the heart cannot thrive in secrecy, for honesty is the only soil where true love grows.",
       "Someone's not being fully honest. Whether it's you or your partner, the secrets are creating distance. Truth is the only way back to real intimacy.",
-      "I sense there's something unspoken in your love life. Secrets create walls between hearts. Whatever it is, honesty—even scary honesty—will bring you closer."
+      "I sense there's something unspoken in your love life. Secrets create walls between hearts. Whatever it is, honesty—even scary honesty—can bring you closer."
     ],
     careerContext: [
       "Strategic moves or workplace politics. Navigate carefully.",
       "Professional cunning may be at play. Protect yourself.",
-      "Career strategy requires ethical boundaries. Don't cross lines.",
+      "Career strategy requires ethical boundaries. Don't cross the line.",
       "The professional thief tiptoes through corridors of power—but swords stolen in corporate moonlight cast long shadows when the office lights return.",
       "Office politics at play. Someone might be taking credit, cutting corners, or working against you. Stay alert but don't sink to that level.",
       "I want to caution you about workplace dynamics right now. Protect yourself, document things, but keep your own integrity intact. It matters more than winning."
@@ -2985,7 +2985,7 @@ export const tarotEN: TarotTranslations = {
     keywords: ["Restriction", "Fear", "Imprisonment", "Victimhood"],
     upright: [
       "Feeling trapped by circumstances. The Eight of Swords shows that often the binding is in the mind.",
-      "Imprisonment is perception. The swords don't actually pin you—you can move.",
+      "The imprisonment is a matter of perception. The swords don't actually pin you—you can move.",
       "Fear creates the cage. Examine what truly holds you back.",
       "Blindfolded and bound amidst eight standing swords, yet the bindings are loose and the cage has no walls—freedom waits for the prisoner who dares to see.",
       "You feel stuck, but here's the plot twist: the cage isn't locked. Most of what's trapping you is in your head. Challenge those limiting beliefs.",
@@ -2994,7 +2994,7 @@ export const tarotEN: TarotTranslations = {
     reversed: [
       "Freedom from mental prison. Seeing options clearly now.",
       "The blindfold comes off. You realize you were never truly trapped.",
-      "Self-imposed limitations release. Freedom is recognized.",
+      "Self-imposed limitations fall away. Freedom is recognized.",
       "The blindfold falls and eight swords become eight doorways—the prisoner awakens to discover that the cage was woven from threads of their own fear.",
       "The mental fog is lifting. You're starting to see options you were completely blind to before. Freedom isn't coming—it's already here.",
       "What a relief to feel those invisible walls dissolving. You're realizing that the limitations were mostly perceptions, and that's incredibly empowering."
@@ -3018,7 +3018,7 @@ export const tarotEN: TarotTranslations = {
     careerContext: [
       "Feeling stuck professionally. Challenge those perceptions.",
       "Work feels like a trap. But options exist that you don't see.",
-      "Career limitation may be largely mental. Look again.",
+      "Career limitations may be largely mental. Look again.",
       "The professional prison has walls of perception—the swords of limitation are merely standing, and the blindfold of habit prevents seeing the open gate.",
       "Golden handcuffs? Imposter syndrome? Fear of starting over? Name what's actually keeping you stuck. Once you see it clearly, you can deal with it.",
       "I know your career feels like a dead end right now, but I truly believe you have more options than you realize. Let's think about this without the lens of fear."
@@ -3036,11 +3036,11 @@ export const tarotEN: TarotTranslations = {
     name: "Nine of Swords",
     keywords: ["Anxiety", "Worry", "Nightmares", "Despair"],
     upright: [
-      "Anxiety and worry plague the mind. The Nine of Swords shows sleepless nights but also that things are often worse in fear than reality.",
+      "Anxiety and worry plague the mind. The Nine of Swords shows sleepless nights but also that things are often worse in fear than in reality.",
       "The darkness of the night magnifies fear. Dawn brings perspective.",
       "Mental anguish feels overwhelming. But morning light reveals truth.",
       "Nine swords hang upon the wall of midnight—the figure sits upright in the dark, head in hands, as worry weaves its shadow tapestry of what-ifs.",
-      "3am anxiety spiral. Your brain is catastrophizing, running worst-case scenarios on repeat. Most of what you're afraid of won't actually happen.",
+      "3 a.m. anxiety spiral. Your brain is catastrophizing, running worst-case scenarios on repeat. Most of what you're afraid of probably won't happen.",
       "I can feel the weight of your worry, and I want you to know: you are not alone in this darkness. Anxiety lies to us—it makes everything seem worse than it is."
     ],
     reversed: [
@@ -3056,7 +3056,7 @@ export const tarotEN: TarotTranslations = {
       "Seek perspective on your worries. Often fears are exaggerated.",
       "Talk to someone. The nighttime terrors shrink in the light of sharing.",
       "Sit with the nine swords of worry, but remember—they hang upon the wall, not within you. The darkness between you and dawn is thinner than fear suggests.",
-      "Call a friend at 3am if you need to. Text a crisis line. Write it all down. Anxiety shrinks dramatically when you stop fighting it alone.",
+      "Call a friend at 3 a.m. if you need to. Text a crisis line. Write it all down. Anxiety shrinks dramatically when you stop fighting it alone.",
       "Please reach out to someone you trust. Anxiety thrives in isolation. You don't have to carry this alone, and sharing the weight will make it lighter."
     ],
     loveContext: [
@@ -3068,11 +3068,11 @@ export const tarotEN: TarotTranslations = {
       "Love anxiety is so painful because it threatens what matters most to us. But most of your worries are projections, not predictions. Talk to your partner."
     ],
     careerContext: [
-      "Work-related anxiety and stress. Find healthy coping.",
+      "Work-related anxiety and stress. Find healthy ways to cope.",
       "Professional worries keep you awake. Seek support.",
-      "Career fears need examination. Often worse than reality.",
+      "Career fears need examination. They're often worse than reality.",
       "Nine professional swords haunt the midnight office—but dawn's light will reveal that most career anxieties cast longer shadows than their substance warrants.",
-      "Sunday-night dread. Work anxiety keeping you up. Reality check: what's the actual worst that could happen? Usually far less terrible than 3am-brain suggests.",
+      "Sunday-night dread. Work anxiety keeping you up. Reality check: what's the actual worst that could happen? Usually far less terrible than your 3 a.m. brain suggests.",
       "Work stress that follows you to bed is a sign something needs to change. But right now, the most important thing is to be kind to your exhausted, worried self."
     ],
     spiritualContext: [
@@ -3088,15 +3088,15 @@ export const tarotEN: TarotTranslations = {
     name: "Ten of Swords",
     keywords: ["Ending", "Rock Bottom", "Betrayal", "Dawn"],
     upright: [
-      "Rock bottom is reached. The Ten of Swords shows painful ending—but also that the worst is over.",
+      "Rock bottom is reached. The Ten of Swords shows a painful ending—but also that the worst is over.",
       "When you can't go lower, the only way is up. Dawn breaks on the horizon.",
-      "Complete ending brings new beginning. The darkest moment precedes dawn.",
+      "A complete ending brings a new beginning. The darkest moment precedes dawn.",
       "Ten swords pierce the fallen figure, yet on the horizon, golden dawn already paints the sky—absolute ending carries within it the seed of absolute renewal.",
       "This is the end. Full stop. But look at the horizon—there's literally a sunrise. The worst is over. You can only go up from here.",
       "I know this feels like everything has collapsed. And in a way, it has. But I need you to hear this: the worst is done. What comes next is rebuilding, and you will rebuild."
     ],
     reversed: [
-      "Beginning to recover from crisis. The worst is definitely past.",
+      "Beginning to recover from crisis. The worst is behind you.",
       "Rising from rock bottom. Recovery is underway.",
       "The end wasn't as final as feared. Or you're resisting completion.",
       "The figure stirs beneath the swords—the dawn that was only promised now floods the horizon, and what seemed like death reveals itself as transformation.",
@@ -3109,7 +3109,7 @@ export const tarotEN: TarotTranslations = {
       "Sometimes complete collapse precedes renewal. Trust the process.",
       "Let the ten swords have their moment—resist nothing, for only when the old has fully fallen can the new arise unburdened by what refused to die.",
       "Stop fighting the ending. Let it be over. The sooner you accept that this chapter is done, the sooner you can start writing the next one.",
-      "It takes incredible courage to accept when something is completely over. But this ending isn't your story's conclusion—it's the turning point. New dawn awaits."
+      "It takes incredible courage to accept when something is completely over. But this ending isn't your story's conclusion—it's the turning point. A new dawn awaits."
     ],
     loveContext: [
       "Painful relationship ending. But space for new love opens.",
@@ -3117,7 +3117,7 @@ export const tarotEN: TarotTranslations = {
       "Romantic rock bottom. The only way now is up.",
       "Love's chapter closes with the finality of ten swords—yet the heart, pierced and emptied, becomes a vessel waiting for dawn's new offering.",
       "The relationship is done. Like, truly done. Grieve it, honor what it was, and know that this ending is creating space for love you can't yet imagine.",
-      "This heartbreak feels absolute, and I won't minimize that. But your capacity to love hasn't been destroyed—it's been deepened. New love will find its way to you."
+      "This heartbreak feels absolute, and I won't minimize that. But your capacity to love hasn't been destroyed—it's been deepened. New love can still find its way to you."
     ],
     careerContext: [
       "Professional crisis or complete ending. New beginnings await.",
@@ -3133,7 +3133,7 @@ export const tarotEN: TarotTranslations = {
       "Rock bottom of the soul. Dawn follows this darkest night.",
       "The ego lies pierced by ten truths it could no longer deny—and in this ultimate surrender, the soul discovers the freedom it had been running from all along.",
       "Ego death. Everything you thought you knew about yourself has been dismantled. That's not destruction—that's the prerequisite for spiritual rebirth.",
-      "When spiritual rock bottom arrives, it feels like the end of everything meaningful. But this is actually the most powerful moment of transformation. A new dawn is literally breaking."
+      "When spiritual rock bottom arrives, it feels like the end of everything meaningful. But this is actually the most powerful moment of transformation. A new dawn is already breaking."
     ],
   },
   60: {
@@ -3152,7 +3152,7 @@ export const tarotEN: TarotTranslations = {
       "Sharp tongue cuts the wrong way. Choose words carefully.",
       "Ideas lack grounding. Connect thinking to reality.",
       "The scout's blade swings wild in the wind—sharp words scatter like leaves, cutting without purpose, the curious mind turned to restless gossip.",
-      "Brain is all over the place. Or worse, that sharp mind is being used for gossip and criticism instead of constructive thinking. Refocus.",
+      "Your brain is all over the place. Or worse, that sharp mind is being used for gossip and criticism instead of constructive thinking. Refocus.",
       "That brilliant mind of yours is a bit scattered right now, and the sharp edges are cutting in the wrong direction. Pause and redirect your mental energy."
     ],
     advice: [
@@ -3197,18 +3197,18 @@ export const tarotEN: TarotTranslations = {
       "Ambition drives forward at full speed. The charge is underway.",
       "Horse and rider become a single arrow of purpose—the knight's sword cleaves the very wind as ambition carries them beyond all hesitation.",
       "Full send. You're in go-mode, moving fast, thinking faster. Just make sure you know where you're charging before you get there.",
-      "I can feel your determination and drive right now—it's electrifying. Channel this powerful energy with precision and you'll accomplish incredible things."
+      "I can feel your determination and drive right now—it's electrifying. Channel this powerful energy with precision and you can accomplish incredible things."
     ],
     reversed: [
       "Impulsive action or scattered energy. Focus before charging.",
-      "The charge misdirects or exhausts itself. Reconsider strategy.",
+      "The charge goes astray or exhausts itself. Reconsider strategy.",
       "Haste makes waste. Slow down and think.",
       "The knight's steed stumbles—the charge that began with brilliant force veers off course when speed outpaces wisdom and ambition outruns strategy.",
       "Moving fast in the wrong direction is worse than not moving at all. Pump the brakes, recalculate your GPS, then charge again.",
       "Your energy and drive are admirable, but I sense they might be slightly misdirected right now. A brief pause to reassess could save you a major detour."
     ],
     advice: [
-      "Act swiftly when opportunity presents. Hesitation loses the moment.",
+      "Act swiftly when opportunity presents itself. Hesitation loses the moment.",
       "Channel your mental energy purposefully. Focus creates impact.",
       "Charge toward your goals with determination. Speed serves you now.",
       "Let the knight's charge carry you forward—but steer with the reins of strategy, for the most devastating sword is one wielded with both speed and direction.",
@@ -3235,7 +3235,7 @@ export const tarotEN: TarotTranslations = {
       "Swift spiritual insights. Mental breakthroughs.",
       "Spiritual understanding comes quickly. Capture the insight.",
       "The path of knowledge accelerates. Keep pace with revelation.",
-      "The mystic knight rides the winds of revelation—spiritual understanding arrives not as gentle whisper but as thundering certainty that reshapes the inner landscape.",
+      "The mystic knight rides the winds of revelation—spiritual understanding arrives not as a gentle whisper but as thundering certainty that reshapes the inner landscape.",
       "Spiritual downloads coming in fast and furious. Journal everything. These insights are moving quickly and you'll want to capture them before they fade.",
       "Your spiritual understanding is accelerating at a remarkable pace. Rapid insights are arriving—stay present and receptive to this powerful wave of awakening."
     ],
@@ -3248,7 +3248,7 @@ export const tarotEN: TarotTranslations = {
       "Sharp perception cuts through illusion. Independence guides clear judgment.",
       "Mental mastery meets honest expression. Truth is your sword and shield.",
       "She sits upon the throne of clarity, sword raised to heaven—her crown of butterflies marks a mind that transforms truth into wisdom through direct perception.",
-      "No-nonsense energy. You're seeing through the BS with laser precision and you're not afraid to say what needs to be said. Respect.",
+      "No-nonsense energy. You're seeing through the excuses with laser precision and you're not afraid to say what needs to be said. Respect.",
       "There's a powerful clarity about you right now. You see truth that others miss, and your ability to communicate it directly is a genuine gift."
     ],
     reversed: [
@@ -3264,7 +3264,7 @@ export const tarotEN: TarotTranslations = {
       "Trust your clear thinking. Independent judgment guides you well.",
       "Maintain boundaries while remaining open to connection. Balance is key.",
       "Raise the sword of discernment but let compassion guide the stroke—for the queen who sees clearly and speaks kindly transforms the court she commands.",
-      "Trust your BS detector—it's extremely accurate right now. But deliver truth with enough grace that people can actually hear it. Precision, not brutality.",
+      "Trust your gut for what rings false—it's extremely accurate right now. But deliver truth with enough grace that people can actually hear it. Precision, not brutality.",
       "Your clear-eyed perspective is incredibly valuable right now. Use it to help, not to hurt. The most powerful truth-tellers are those who speak with both honesty and love."
     ],
     loveContext: [
@@ -3377,11 +3377,11 @@ export const tarotEN: TarotTranslations = {
     ],
     loveContext: [
       "Solid new beginning in love. Grounded romance.",
-      "Relationship with stable, material foundation. Build together.",
+      "A relationship with a stable, material foundation. Build together.",
       "Love takes practical, earthy form. Commitment grows.",
       "Love plants its roots in the rich earth of practical commitment—this new beginning carries the golden promise of something built to last.",
       "New relationship energy but with substance. This isn't just butterflies—it's someone who wants to build something real with you.",
-      "A love with real foundation is emerging. This connection has the stability and groundedness that makes lasting partnership possible. Build together."
+      "A love with a real foundation is emerging. This connection has the stability and groundedness that make a lasting partnership possible. Build together."
     ],
     careerContext: [
       "New job or business opportunity. Professional prosperity.",
@@ -3405,7 +3405,7 @@ export const tarotEN: TarotTranslations = {
     keywords: ["Balance", "Adaptation", "Juggling", "Flexibility"],
     upright: [
       "Juggling multiple responsibilities with skill. The Two of Pentacles shows adaptability and balance in action.",
-      "Many demands require flexible response. You're handling it well.",
+      "Many demands require a flexible response. You're handling it well.",
       "Balance is maintained through continuous adjustment. Keep dancing.",
       "You're basically a professional plate-spinner right now. Multiple projects, deadlines, and commitments—and somehow you're keeping it all going. Respect.",
       "It's okay to feel stretched thin when life asks so much of you. The fact that you're still managing shows incredible resilience. Take a moment to appreciate how well you're doing.",
@@ -3432,7 +3432,7 @@ export const tarotEN: TarotTranslations = {
       "Relationship requires adaptation. Navigate changes together.",
       "Romance juggled among many responsibilities. Prioritize well.",
       "Date night keeps getting pushed back? Schedule it like a meeting—because your relationship deserves the same commitment as your other priorities.",
-      "It's hard to give love your full attention when life is so demanding. Your partner understands more than you think. Communicate openly about what you're juggling.",
+      "It's hard to give love your full attention when life is so demanding. Your partner probably understands more than you think. Communicate openly about what you're juggling.",
       "Love, like balance itself, requires constant gentle adjustment. Neither rigid control nor neglect—just a tender, ongoing dance of attention."
     ],
     careerContext: [
@@ -3469,18 +3469,18 @@ export const tarotEN: TarotTranslations = {
       "The team isn't functioning well. Address the dysfunction.",
       "Communication breakdown alert. Misaligned goals, ego clashes, or unclear roles—figure out where the disconnect is before the project derails.",
       "It hurts when teamwork falls apart, especially when you've been giving your best. It's okay to address the issues directly while being kind to everyone involved.",
-      "When the builders disagree on the blueprint, the structure suffers. Return to shared vision before continuing the work."
+      "When the builders disagree on the blueprint, the structure suffers. Return to a shared vision before continuing the work."
     ],
     advice: [
       "Collaborate with skilled others. Together you create excellence.",
       "Continue developing your craft. Mastery comes through practice.",
-      "Work as part of a team. Your contributions matter in the whole.",
+      "Work as part of a team. Your contributions matter to the whole.",
       "Find your people—the ones whose skills complement yours. Then communicate clearly about expectations. Great teamwork is built on clear communication, not just good intentions.",
       "Remember that asking for feedback isn't weakness—it's a sign of someone committed to excellence. Let others help you grow, and offer the same in return.",
       "Excellence is a collective endeavor. Bring your best craftsmanship to the table and honor the mastery others bring. Together, you build what endures."
     ],
     loveContext: [
-      "Building relationship together. Teamwork in love.",
+      "Building a relationship together. Teamwork in love.",
       "Partnership involves collaborative effort. Work together.",
       "Love strengthens through joint projects. Build as partners.",
       "Couples that build something together—renovating, planning trips, even cooking dinner—strengthen their bond. Find your shared project.",
@@ -3518,7 +3518,7 @@ export const tarotEN: TarotTranslations = {
     reversed: [
       "Letting go of possessiveness. Or losing what was held too tightly.",
       "The grip loosens, willingly or not. Resources flow again.",
-      "Fear of loss releases. Generosity becomes possible.",
+      "Fear of loss eases. Generosity becomes possible.",
       "Whether by choice or circumstance, you're loosening your grip. It's uncomfortable but also liberating. Let things flow.",
       "Releasing control is scary, and your feelings about it are completely valid. Trust that what's truly yours cannot be lost by opening your hands.",
       "What was held too tightly slips away, not as punishment but as liberation. The universe is teaching you that true security lives within, not in what you grasp."
@@ -3534,7 +3534,7 @@ export const tarotEN: TarotTranslations = {
     loveContext: [
       "Relationship security or possessiveness. Examine the grip.",
       "Love needs both stability and freedom. Find the balance.",
-      "Romance suffers from too-tight holding. Loosen control.",
+      "Romance suffers from holding on too tightly. Loosen control.",
       "If you're getting clingy or controlling in your relationship, pause and ask: is this love or fear? Secure love gives space. Fearful love suffocates.",
       "Wanting closeness and security in love is natural and beautiful. Just make sure you're building walls of safety, not walls that keep connection out.",
       "Love cannot be possessed, only experienced. Like trying to hold water—the tighter you grip, the more it slips away. Cup your hands gently and it stays."
@@ -3542,7 +3542,7 @@ export const tarotEN: TarotTranslations = {
     careerContext: [
       "Financial security but perhaps too conservative.",
       "Work provides stability. But is fear limiting growth?",
-      "Career focused on security. Consider whether risk might serve.",
+      "Career focused on security. Consider whether some risk might serve you.",
       "Playing it safe at work? Sometimes that's smart, sometimes it's stagnation dressed as security. Assess honestly which one this is.",
       "It's natural to prioritize job security, especially in uncertain times. Honor that need while also asking: what small risks could lead to growth?",
       "Professional security is valuable, but the fortress you've built around your career may also be keeping opportunities out. Consider where a calculated risk might serve you."
@@ -3563,7 +3563,7 @@ export const tarotEN: TarotTranslations = {
       "Financial or physical hardship tests you. The Five of Pentacles shows difficult times—but also that help is available.",
       "Poverty of resources or spirit creates suffering. Yet sanctuary exists.",
       "Hard times reveal themselves. But look for the light in the window.",
-      "Tough times are real—whether it's money stress, health issues, or feeling left out in the cold. But here's the thing: the church door is open. Help exists if you look for it.",
+      "Tough times are real—whether it's money stress, health issues, or feeling left out in the cold. But here's the thing: there's a light in the church window. Help exists if you look for it.",
       "If you're going through a difficult period, please know that your struggle is valid and temporary. You are not alone, even when it feels like it. Reach out—someone cares.",
       "In the darkest night, a warm light glows through the stained-glass window. Hardship has not abandoned you to darkness—it has brought you to the threshold of grace."
     ],
@@ -3579,7 +3579,7 @@ export const tarotEN: TarotTranslations = {
       "Seek help during hard times. You don't have to suffer alone.",
       "This difficulty is temporary. Look for the light that's always present.",
       "Ask for assistance. Others want to help if you let them.",
-      "Swallow the pride and ask for help. Call that friend, apply for that assistance, see that doctor. The strongest people are the ones who know when to reach out.",
+      "Swallow your pride and ask for help. Call that friend, apply for that assistance, see that doctor. The strongest people are the ones who know when to reach out.",
       "You deserve support during difficult times. Accepting help isn't weakness—it's wisdom. Let the people who love you show up for you right now.",
       "Even the mightiest oak accepts rain from the sky. Your willingness to receive help is not surrender—it's the wisdom that allows recovery and renewal."
     ],
@@ -3595,9 +3595,9 @@ export const tarotEN: TarotTranslations = {
       "Professional or financial hardship. Look for assistance.",
       "Work difficulties or job loss. Resources exist—find them.",
       "Career faces challenges. This is temporary—seek help.",
-      "Job loss, money troubles, or career setbacks—they hurt but they're not permanent. Update that resume, network hard, and look into every available resource.",
+      "Job loss, money troubles, or career setbacks—they hurt but they're not permanent. Update that résumé, network hard, and look into every available resource.",
       "Financial or career struggles can feel devastating, but they don't define your worth. This is a chapter, not the whole story. Take one step today toward recovery.",
-      "Professional hardship, though painful, often redirects us toward paths we would never have discovered otherwise. This difficult chapter is writing the setup for your comeback."
+      "Professional hardship, though painful, often redirects us toward paths we would never have discovered otherwise. This difficult chapter may be setting the stage for your comeback."
     ],
     spiritualContext: [
       "Spiritual poverty or feeling abandoned. Help is near.",
@@ -3649,7 +3649,7 @@ export const tarotEN: TarotTranslations = {
       "Career benefits from balanced exchange. Give and receive.",
       "Mentor someone junior. Share credit on projects. Help a colleague. Professional generosity builds the kind of reputation that opens doors you didn't know existed.",
       "Receiving mentorship or help at work isn't a sign of incompetence—it's smart career development. Similarly, sharing your knowledge makes you invaluable.",
-      "Professional abundance flows through networks of mutual support. Be the colleague who lifts others up, and watch how the rising tide carries all boats."
+      "Professional abundance flows through networks of mutual support. Be the colleague who lifts others up, and watch how a rising tide lifts all boats."
     ],
     spiritualContext: [
       "Spiritual generosity and receiving blessings. Flow of grace.",
@@ -3684,13 +3684,13 @@ export const tarotEN: TarotTranslations = {
       "Assess your progress honestly. Adjust if needed, but give things time.",
       "Trust the process of slow growth. Your efforts are accumulating.",
       "Do a quarterly review of your goals. Are you on track? Do you need to pivot? Strategic patience isn't the same as passive waiting. Be intentional.",
-      "Your hard work will pay off—just not on your preferred timeline. Be patient with yourself and the process. You're building something meaningful, and that takes time.",
+      "Hard work tends to pay off—just not on your preferred timeline. Be patient with yourself and the process. You're building something meaningful, and that takes time.",
       "The greatest harvests come to those who plant with intention and wait with faith. Don't uproot your seedlings to check if they're growing—trust the process."
     ],
     loveContext: [
       "Evaluating relationship investment. Is it growing?",
-      "Love develops slowly. Patience with partnership evolution.",
-      "Romance requires long-term view. Assess and adjust.",
+      "Love develops slowly. Be patient as the partnership evolves.",
+      "Romance requires a long-term view. Assess and adjust.",
       "Relationships are long games. Step back and honestly assess: is this partnership growing? If yes, keep nurturing. If not, have the conversation.",
       "It's okay to wonder whether your relationship investment is paying off. Every healthy partnership goes through seasons of questioning. Use this as an opportunity for deeper connection.",
       "Love is the slowest-blooming flower in the garden of life. Don't rush the petals open—instead, tend the soil and trust the timing of your heart's season."
@@ -3727,7 +3727,7 @@ export const tarotEN: TarotTranslations = {
       "Cutting corners or perfectionism blocking progress.",
       "Work lacks quality or passion has departed. Reassess your craft.",
       "Skill development stalls. Find renewed dedication or new direction.",
-      "Are you phoning it in, or has perfectionism paralyzed you? Either way, the quality is suffering. Reconnect with why you started, or find a new 'why'.",
+      "Are you phoning it in, or has perfectionism paralyzed you? Either way, the quality is suffering. Reconnect with why you started, or find a new 'why.'",
       "Losing motivation in your craft feels discouraging. It's okay to take a step back and remember what originally inspired you. Passion can be rekindled.",
       "When the artisan's hands grow weary, it's not the craft that has failed—it's the connection to purpose. Return to the source of your creative fire."
     ],
@@ -3740,7 +3740,7 @@ export const tarotEN: TarotTranslations = {
       "Mastery is not a destination but a devotion. Each day's practice is an offering to excellence. Trust that consistent, loving effort creates extraordinary results over time."
     ],
     loveContext: [
-      "Working diligently on relationship. Building love through effort.",
+      "Working diligently on the relationship. Building love through effort.",
       "Romance improves through dedicated attention. Practice loving.",
       "Love is crafted through conscious effort. Keep working at it.",
       "Love is a skill you can actually get better at. Active listening, thoughtful gestures, conflict resolution—practice these like a craft and watch your relationship transform.",
@@ -3833,10 +3833,10 @@ export const tarotEN: TarotTranslations = {
       "The family fortune struggles. Address underlying issues.",
       "Family money drama? Inheritance disputes? Or realizing that legacy requires more than just financial planning? Address the emotional foundations, not just the financial ones.",
       "Family financial difficulties are stressful for everyone involved. Remember that your worth isn't defined by your inheritance or financial legacy. Focus on what you can control.",
-      "When the great tree's roots become tangled, the whole family feels the tremor. Address legacy issues with honesty and compassion, knowing that true wealth is measured in bonds, not bonds."
+      "When the great tree's roots become tangled, the whole family feels the tremor. Address legacy issues with honesty and compassion, knowing that true wealth is measured in family bonds, not financial ones."
     ],
     advice: [
-      "Build for the long term. Create legacy that outlasts you.",
+      "Build for the long term. Create a legacy that outlasts you.",
       "Consider family in your prosperity. Wealth shared multiplies.",
       "Establish lasting foundations. Your efforts benefit generations.",
       "Think beyond your lifetime. Estate planning, family values, educational funds—build structures that support not just you, but the generations that follow.",
@@ -3852,7 +3852,7 @@ export const tarotEN: TarotTranslations = {
       "Your partnership has become an anchor for the wider family—a love story that creates stability, tradition, and a warm hearth around which future generations will gather."
     ],
     careerContext: [
-      "Career creates lasting prosperity. Building family business.",
+      "Career creates lasting prosperity. Building a family business.",
       "Professional legacy takes shape. Long-term success.",
       "Work creates multi-generational wealth. Think big.",
       "Family business, long-term investments, or career moves that set up your kids for success—think about the long game. What professional legacy are you creating?",
@@ -3862,7 +3862,7 @@ export const tarotEN: TarotTranslations = {
     spiritualContext: [
       "Spiritual legacy and wisdom inheritance. Pass on what matters.",
       "Family spiritual traditions strengthen. Honor ancestors.",
-      "Build lasting spiritual wealth. Create legacy of wisdom.",
+      "Build lasting spiritual wealth. Create a legacy of wisdom.",
       "What spiritual wisdom will you pass down? Family rituals, philosophical traditions, values that matter—these are the real inheritance. Money can be lost; wisdom endures.",
       "The spiritual traditions you carry from your ancestors and pass to the next generation create an unbroken chain of wisdom. You are a vital link in this sacred lineage.",
       "Beyond material inheritance lies the true family treasure: the wisdom traditions, the ancestral prayers, the spiritual values that weave through generations like golden threads."
@@ -3872,7 +3872,7 @@ export const tarotEN: TarotTranslations = {
     name: "Page of Pentacles",
     keywords: ["Opportunity", "Study", "Diligence", "Manifestation"],
     upright: [
-      "Practical new beginnings and studious approach! The Page of Pentacles brings opportunity through learning and diligence.",
+      "Practical new beginnings and a studious approach! The Page of Pentacles brings opportunity through learning and diligence.",
       "New skills developing. Study leads to practical results.",
       "Opportunity appears for those willing to learn. Approach with dedication.",
       "A real-world opportunity is knocking. Maybe it's a course, an internship, a business idea, or a practical skill to learn. Grab it and commit to the work.",
@@ -3888,7 +3888,7 @@ export const tarotEN: TarotTranslations = {
       "The golden coin has slipped from distracted fingers. Return to fundamentals—ground your scattered energy and recommit to the practical steps that turn vision into reality."
     ],
     advice: [
-      "Approach opportunities with willingness to learn. Study pays off.",
+      "Approach opportunities with a willingness to learn. Study pays off.",
       "Ground your dreams in practical steps. Manifestation requires work.",
       "Begin with beginner's mind. Diligent study brings rewards.",
       "Enroll in the course. Read the book. Start the project. But do it systematically—make a plan, set milestones, and actually follow through. Dreams need spreadsheets too.",
@@ -3905,7 +3905,7 @@ export const tarotEN: TarotTranslations = {
     ],
     careerContext: [
       "New job or educational opportunity. Professional learning.",
-      "Career begins new phase of skill-building. Study hard.",
+      "Your career begins a new phase of skill-building. Study hard.",
       "Work offers practical advancement. Seize the opportunity.",
       "New job offer? Training program? Side hustle opportunity? This is your entry point to the next level. Treat it seriously, even if it feels small right now.",
       "A professional learning opportunity is presenting itself, and it could be a real game-changer. Invest your time and energy—future you will be so grateful.",
@@ -3927,7 +3927,7 @@ export const tarotEN: TarotTranslations = {
       "Steady, reliable progress through persistence! The Knight of Pentacles advances through methodical effort.",
       "Slow and steady wins the race. Dependable action achieves goals.",
       "Routine and responsibility create results. Trust the process.",
-      "Not flashy, not fast—but absolutely unstoppable. You're the tortoise in the race, and spoiler alert: you win. Consistency beats intensity every single time.",
+      "Not flashy, not fast—but absolutely unstoppable. You're the tortoise in the race, and spoiler alert: the tortoise wins. Consistency beats intensity every single time.",
       "Your steady, reliable approach may not feel exciting, but it's incredibly powerful. The people who show up every day are the ones who ultimately succeed. You're doing this right.",
       "Like a knight who rides not in a charge but in a patient march across the landscape, your steady pace covers more ground than any burst of speed. Trust your rhythm."
     ],
@@ -3945,7 +3945,7 @@ export const tarotEN: TarotTranslations = {
       "Be reliable and methodical. Success comes through consistent effort.",
       "Create systems and stick to them. Meal prep Sundays, workout schedule, daily task list—boring wins. Build the infrastructure and let consistency do the heavy lifting.",
       "Your methodical approach is a superpower, even if it doesn't feel like one. Keep showing up, keep doing the work. The results compound in ways you can't see yet.",
-      "There is a profound nobility in patient persistence. While others chase shortcuts, you walk the long road with determination. The destination is certain for those who refuse to stop."
+      "There is a profound nobility in patient persistence. While others chase shortcuts, you walk the long road with determination. The destination comes within reach for those who refuse to stop."
     ],
     loveContext: [
       "Stable, reliable love. Steady romantic progress.",
@@ -3959,7 +3959,7 @@ export const tarotEN: TarotTranslations = {
       "Steady professional progress. Reliable work ethic.",
       "Career advances through persistence. Stay the course.",
       "Work rewards consistent effort. Keep showing up.",
-      "You might not get the most 'likes' in the office, but you'll get the promotion. Reliability, thoroughness, and consistency—these are the career currencies that never depreciate.",
+      "You might not get the most 'likes' in the office, but you're the one in line for the promotion. Reliability, thoroughness, and consistency—these are the career currencies that never depreciate.",
       "Your steady work ethic is building a professional reputation that money can't buy. Employers and clients trust you because you consistently deliver. That's career gold.",
       "In a world obsessed with disruption and quick wins, your methodical excellence stands out like a lighthouse. Steady professional progress builds a career that weathers any storm."
     ],
@@ -4000,7 +4000,7 @@ export const tarotEN: TarotTranslations = {
       "Channel your earthy wisdom into creating environments where both you and others can flourish. True abundance grows when the caretaker is also cared for."
     ],
     loveContext: [
-      "Nurturing, practical love. Creating comfortable partnership.",
+      "Nurturing, practical love. Creating a comfortable partnership.",
       "Romance grounded in earthy care. Build a home together.",
       "Love flourishes through practical nurturing. Comfort shared.",
       "Love expressed through action—cooking dinner, creating a comfortable home, handling logistics so your partner can relax. This is practical love, and it's deeply powerful.",
@@ -4040,7 +4040,7 @@ export const tarotEN: TarotTranslations = {
       "Wealth without wisdom. Or security built on shaky foundations.",
       "Business acumen serves ego over ethics. Realign priorities.",
       "Money's great, but it's not everything. If you're sacrificing health, relationships, or ethics for the bottom line, the 'success' is hollow. Reassess what wealth really means.",
-      "If financial stress or mismanagement is weighing on you, remember that your worth isn't measured in dollars. Address the practical issues while being compassionate with yourself.",
+      "If financial stress or mismanagement is weighing on you, remember that your worth isn't measured in money. Address the practical issues while being compassionate with yourself.",
       "When the king mistakes gold for wisdom, the kingdom suffers. Material abundance without ethical grounding or personal fulfillment is a throne built on quicksand."
     ],
     advice: [
@@ -4049,7 +4049,7 @@ export const tarotEN: TarotTranslations = {
       "Your material success can serve greater purposes. Share wisely.",
       "Manage your wealth portfolio, mentor others in financial literacy, and use your prosperity to create positive impact. True wealth is measured by what you build for others, not just yourself.",
       "Your financial wisdom can be a tremendous force for good. Use your mastery of the material world to create security not just for yourself, but for those you care about.",
-      "The true king of the material realm doesn't hoard—he circulates. Use your disciplined wealth-building wisdom to create lasting abundance that serves both your legacy and the greater good."
+      "The true king of the material realm doesn't hoard—he keeps wealth circulating. Use your disciplined wealth-building wisdom to create lasting abundance that serves both your legacy and the greater good."
     ],
     loveContext: [
       "Stable, prosperous partnership. Material security in love.",
@@ -4061,7 +4061,7 @@ export const tarotEN: TarotTranslations = {
     ],
     careerContext: [
       "Business mastery and financial achievement.",
-      "Career reaches pinnacle of material success. Lead wisely.",
+      "Your career reaches the pinnacle of material success. Lead wisely.",
       "Professional authority in financial matters. Use power well.",
       "You're at the top of your professional game. CEO energy, investor mindset, financial mastery—whatever form it takes, you've earned this authority. Now mentor the next generation.",
       "Your career has reached a level of success that commands respect. Use this position of authority to make decisions that benefit not just the bottom line, but everyone who depends on your leadership.",

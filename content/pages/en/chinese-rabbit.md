@@ -1,6 +1,6 @@
 ---
 title: Chinese Zodiac Rabbit: Personality, Love and Years
-metaDescription: The Chinese zodiac Rabbit in depth: gentle and tactful character, conflict avoidance, love matches, career, all Rabbit years from 1927 to 2023 and the Rabbit in 2026.
+metaDescription: The Chinese zodiac Rabbit: gentle, tactful character, conflict avoidance, love matches, career, Rabbit years from 1927 to 2023, and the Rabbit in 2026 and 2027.
 ---
 The Rabbit is the Chinese zodiac's diplomat: gentle, perceptive and gifted at creating calm around itself. People born in Rabbit years tend to value harmony, beauty and kindness, and they often sense the mood of a room before a word has been spoken.
 
@@ -12,18 +12,18 @@ Common Rabbit strengths:
 
 - **Empathy:** they listen closely and respond with care, which makes them trusted confidants.
 - **Diplomacy:** in a dispute, the Rabbit finds the sentence that lets both sides save face.
-- **Aesthetic sense:** colours, design, music and atmosphere matter to them.
+- **Aesthetic sense:** colors, design, music and atmosphere matter to them.
 - **Thoughtfulness:** Rabbits prefer to think things through before acting, which spares them many hasty mistakes.
 
 ### The cost of keeping the peace
 
 The Rabbit's love of harmony has a price. Many Rabbits avoid conflict so carefully that their own needs go unspoken. They may agree to plans they dislike, then feel quietly resentful. Under stress, they tend to retreat rather than confront, which can leave others guessing.
 
-Rabbits can also be cautious to the point of hesitation, waiting for the "perfect" moment that never comes. A gentle practice for this sign is to voice one small preference each day, such as which film to watch or where to eat, and notice that the relationship survives it.
+Rabbits can also be cautious to the point of hesitation, waiting for the "perfect" moment that never comes. A gentle practice for this sign is to voice one small preference each day, such as which movie to watch or where to eat, and notice that the relationship survives it.
 
 ### Love and relationships
 
-In love, Rabbits are tender, romantic and attentive. They create a cosy home, remember anniversaries and prefer calm evenings to dramatic gestures. What they need most is emotional safety: a partner who is kind in disagreements and does not use loudness as a weapon.
+In love, Rabbits are tender, romantic and attentive. They create a cozy home, remember anniversaries and prefer calm evenings to dramatic gestures. What they need most is emotional safety: a partner who is kind in disagreements and does not use loudness as a weapon.
 
 The Rabbit's best matches on this site are the [Goat](/en/chinese-zodiac/goat/), the Monkey, the [Dog](/en/chinese-zodiac/dog/) and the [Pig](/en/chinese-zodiac/pig/). The Goat shares the Rabbit's sensitivity and love of beauty, so the two often build a gentle, creative household. The Dog brings loyalty and honesty, which gives the Rabbit the security it longs for. The Pig's warmth and good nature make everyday life easy and affectionate. With the Monkey, the attraction lies in contrast: the Monkey's playfulness draws the Rabbit out of its shell.
 
@@ -31,7 +31,7 @@ More difficult matches are the Snake and the Rooster. The Rooster's directness a
 
 ### Work and money
 
-Rabbits do well in calm, cooperative environments and in fields that call for sensitivity: design, the arts, counselling and social work, healthcare, education, human resources, hospitality or mediation. A harsh, highly competitive workplace wears them down, while a respectful team brings out their best.
+Rabbits do well in calm, cooperative environments and in fields that call for sensitivity: design, the arts, counseling and social work, healthcare, education, human resources, hospitality or mediation. A harsh, highly competitive workplace wears them down, while a respectful team brings out their best.
 
 With money, the Rabbit is usually careful and sensible, and likes having a comfortable cushion. Their soft spot is spending on beautiful things for the home or on gifts for others. Setting aside a fixed amount for those pleasures lets them enjoy it without worry.
 
@@ -53,7 +53,7 @@ The next Rabbit year comes in 2035. Note that the Chinese year starts with Chine
 
 ### The Rabbit in 2026, the Year of the Fire Horse
 
-The Fire Horse year started on 17 February 2026 and continues until the Fire Goat year begins on 6 February 2027. On this site the Horse counts the Rabbit among its compatible signs, so the relationship is a friendly one, even though the year's pace is much faster than the Rabbit's own. You might use this lively energy as encouragement to say yes to something new while keeping your need for calm in view. Notice where you hold back out of habit rather than conviction. To see how your western sign adds to the picture, try the [East-West compatibility analysis](/en/compatibility-analysis/).
+The Fire Horse year started on 17 February 2026 and continues until the Fire Goat year begins on 6 February 2027. On this site the Horse counts the Rabbit among its compatible signs, so the relationship is a friendly one, even though the year's pace is much faster than the Rabbit's own. You might use this lively energy as encouragement to say yes to something new while keeping your need for calm in view. Notice where you hold back out of habit rather than conviction. To see how your Western sign adds to the picture, try the [East-West compatibility analysis](/en/compatibility-analysis/).
 
 ### The Rabbit in the Year of the Fire Goat 2027
 

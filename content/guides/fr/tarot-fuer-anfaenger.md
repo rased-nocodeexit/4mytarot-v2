@@ -2,7 +2,7 @@
 title: Tarot pour débutant : apprendre le tarot facilement
 metaDescription: Tarot pour débutant : quel jeu choisir, comment apprendre les 78 cartes sans tout mémoriser et des tirages simples pour pratiquer dès le premier jour.
 ---
-Le tarot pour débutant tient en peu de choses : un jeu de cartes clair, quelques repères de structure et une pratique régulière, une carte à la fois. Tu n'as pas besoin de don particulier ni d'apprendre 78 significations par cœur avant de commencer. Ce guide te propose un parcours concret, du choix du jeu jusqu'à tes premiers tirages à trois cartes, avec un journal pour suivre tes progrès.
+Pour un débutant, le tarot tient en peu de choses : un jeu de cartes clair, quelques repères de structure et une pratique régulière, une carte à la fois. Tu n'as pas besoin de don particulier ni d'apprendre 78 significations par cœur avant de commencer. Ce guide te propose un parcours concret, du choix du jeu jusqu'à tes premiers tirages à trois cartes, avec un journal pour suivre tes progrès.
 
 ## Tout le monde peut-il apprendre le tarot ?
 
@@ -46,11 +46,11 @@ Les [56 arcanes mineurs](/fr/cartes-tarot/arcanes-mineurs/) se répartissent en 
 
 ### Les nombres : une progression
 
-L'as est un début, le deux un choix ou une rencontre, le trois une première réalisation, le cinq une crise, le dix un aboutissement. Combine le nombre et la couleur : le Cinq de Bâtons devient une crise dans l'énergie, c'est-à-dire une rivalité ou une dispute. Tu viens de lire une carte sans l'avoir apprise.
+L'as est un début, le deux un choix ou une rencontre, le trois une première réalisation, le cinq une crise, le dix un aboutissement. Combine le nombre et la couleur : le Cinq de Bâtons devient une crise de l'élan, c'est-à-dire une rivalité ou une dispute. Tu viens de lire une carte sans l'avoir apprise.
 
 ### Les cartes de cour : des personnes ou des attitudes
 
-Valet, Cavalier, Reine et Roi représentent des niveaux de maturité : l'apprenti, l'action, la maîtrise intérieure, la maîtrise extérieure. Les [cartes de cour](/fr/cartes-tarot/cartes-de-cour/) sont souvent les plus déroutantes au début ; c'est normal.
+Page (ou Valet), Cavalier, Reine et Roi représentent des niveaux de maturité : l'apprenti, l'action, la maîtrise intérieure, la maîtrise extérieure. Les [cartes de cour](/fr/cartes-tarot/cartes-de-cour/) sont souvent les plus déroutantes au début ; c'est normal.
 
 ## Premier exercice : une carte par jour
 

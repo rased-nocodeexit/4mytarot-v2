@@ -40,7 +40,7 @@ Sitede Öküz'e uyumlu burçlar [Fare](/tr/cin-zodyak/fare/), [Yılan](/tr/cin-z
 
 ### Ateş Atı Yılı 2026 ve Öküz
 
-17 Şubat 2026'da başlayan Ateş Atı Yılı, 6 Şubat 2027'de Ateş Keçisi Yılı'na devredecek. Sitedeki verilerde At, Öküz için zorlayıcı burçlar arasında yer alır. Bu, olacakları belirleyen bir işaret değil; daha çok bir yansıma sorusu: Hızın, aniden açılan fırsatların ve değişimin öne çıktığı bir dönemde kendi temponu nasıl korursun? Belki de bu yıl, alışkanlıklarından birini bilinçli olarak gözden geçirmek için iyi bir vesiledir. Diğer burçların bu yıla bakışını [Çin burç yorumları](/tr/cin-burclari/) sayfasında bulabilirsin.
+17 Şubat 2026'da başlayan Ateş Atı Yılı, 6 Şubat 2027'de Ateş Keçisi Yılı'na devredecek. Sitedeki verilerde At, Öküz için zorlayıcı burçlar arasında yer alır. Bu, olacakları belirleyen bir işaret değil; daha çok bir düşünme sorusu: Hızın, aniden açılan fırsatların ve değişimin öne çıktığı bir dönemde kendi temponu nasıl korursun? Belki de bu yıl, alışkanlıklarından birini bilinçli olarak gözden geçirmek için iyi bir vesiledir. Diğer burçların bu yıla bakışını [Çin burç yorumları](/tr/cin-burclari/) sayfasında bulabilirsin.
 
 ### 2027 Ateş Keçisi Yılında Öküz
 

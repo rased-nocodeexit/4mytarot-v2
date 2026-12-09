@@ -1,11 +1,11 @@
 ---
-title: Sei di Denari tarot e spiritualità: l'arte di dare e ricevere
-metaDescription: Sei di Denari nei tarocchi e spiritualità: significato, simboli, carta al rovescio e una pratica di generosità consapevole tra dare e ricevere.
+title: Sei di Denari nei tarocchi: spiritualità, dare e ricevere
+metaDescription: Sei di Denari nei tarocchi e spiritualità: significato, simboli, carta rovesciata e una pratica di generosità consapevole tra dare e ricevere.
 reflectionQuestions: ["Ti viene più facile dare o ricevere, e che cosa racconta di te questa preferenza?", "Quando aiuti qualcuno, che cosa speri di ottenere in cambio, anche senza dirlo?", "Quale aiuto stai rifiutando per orgoglio o per paura di sentirti in debito?", "In che modo potresti condividere oggi qualcosa che non costa denaro: tempo, ascolto, conoscenza?"]
 notMeanings: ["Non significa che la spiritualità si misuri con quanto denaro doni.", "Non significa che devi dare sempre, fino a svuotarti.", "Non significa che chi riceve aiuto valga meno di chi lo offre."]
 lifeSituations: ["Fai volontariato o sostieni una causa e ti chiedi se lo fai con il cuore o per sentirti una brava persona.", "Un amico ti offre aiuto in un momento difficile e fai fatica ad accettarlo.", "In un gruppo spirituale ti accorgi che qualcuno dona per esercitare potere sugli altri.", "Senti che stai dando troppo a chi ti circonda e ti chiedi come ristabilire l'equilibrio."]
 ---
-Il Sei di Denari nei tarocchi, letto in chiave di spiritualità, parla di una delle leggi più antiche della vita interiore: il flusso del dare e del ricevere. Questa carta ti mostra che la generosità è una pratica spirituale fondamentale, ma anche che ricevere con grazia è un atto di umiltà altrettanto prezioso. Se cerchi il significato del Sei di Denari nella spiritualità, qui trovi la sua lezione, i simboli, una pratica concreta e la lettura della carta al rovescio.
+Il Sei di Denari nei tarocchi, letto in chiave di spiritualità, parla di una delle leggi più antiche della vita interiore: il flusso del dare e del ricevere. Questa carta ti mostra che la generosità è una pratica spirituale fondamentale, ma anche che ricevere con grazia è un atto di umiltà altrettanto prezioso. Se cerchi il significato del Sei di Denari nella spiritualità, qui trovi la sua lezione, i simboli, una pratica concreta e la lettura della carta rovesciata.
 
 ## La lezione spirituale del Sei di Denari
 
@@ -17,7 +17,7 @@ Infine c'è il tema dell'intenzione. Il karma del dare e ricevere fluisce quando
 
 ## I simboli della carta: la bilancia e le monete
 
-Nell'immagine Rider-Waite un uomo vestito con un mantello rosso tiene nella mano sinistra una bilancia in equilibrio. Con la destra lascia cadere alcune monete nelle mani di una delle due figure inginocchiate ai suoi piedi, vestite di abiti poveri. Sopra la scena fluttuano sei pentacoli d'oro e sullo sfondo si intravede una città.
+Nell'immagine Rider-Waite un uomo vestito con un mantello rosso tiene nella mano sinistra una bilancia in equilibrio. Con la destra lascia cadere alcune monete nelle mani di una delle due figure inginocchiate ai suoi piedi, vestite di abiti poveri. Sopra la scena fluttuano sei denari d'oro e sullo sfondo si intravede una città.
 
 La bilancia è il simbolo chiave. Non serve a pesare l'oro, ma a ricordare che dare e ricevere devono restare in equilibrio, dentro e fuori di te. Il fatto che l'uomo dia a una sola figura mentre l'altra attende pone una domanda spirituale scomoda: con quale criterio scegli a chi dare? Per amore, per giustizia o per approvazione?
 
@@ -44,11 +44,11 @@ Alla fine della settimana osserva le due colonne. Una è molto più lunga dell'a
 
 Chiudi la pratica con questa domanda di journaling: "Che cosa cambierebbe se dessi e ricevessi con la stessa leggerezza?" Scrivi per dieci minuti e lascia che la risposta ti sorprenda.
 
-## Il Sei di Denari al rovescio sul cammino spirituale
+## Il Sei di Denari rovesciato sul cammino spirituale
 
-Il Sei di Denari al rovescio indica che la bilancia è inclinata. Potresti dare troppo, fino a sentirti esausta o esausto, convinto che la tua bontà dipenda da quanto ti sacrifichi. Oppure potresti avere difficoltà a ricevere, chiudendo la porta a sostegni che ti farebbero bene.
+Il Sei di Denari rovesciato indica che la bilancia è inclinata. Potresti dare troppo, fino a esaurirti, nella convinzione che la tua bontà dipenda da quanto ti sacrifichi. Oppure potresti avere difficoltà a ricevere, chiudendo la porta a sostegni che ti farebbero bene.
 
-Un'altra lettura del Sei di Denari rovescio riguarda le condizioni nascoste. Il dono con condizioni non è dono, ma catena. In ambito spirituale può manifestarsi in gruppi o rapporti in cui l'aiuto crea dipendenza, debiti morali o gerarchie di potere. La carta ti chiede di esaminare le intenzioni, le tue e quelle degli altri.
+Un'altra lettura del Sei di Denari rovesciato riguarda le condizioni nascoste. Il dono con condizioni non è dono, ma catena. In ambito spirituale può manifestarsi in gruppi o rapporti in cui l'aiuto crea dipendenza, debiti morali o gerarchie di potere. La carta ti chiede di esaminare le intenzioni, le tue e quelle degli altri.
 
 Sentirsi a disagio in uno squilibrio è naturale. Il passo successivo è stabilire confini sani: imparare a dire di no quando dai troppo e a dire sì quando qualcuno ti tende la mano.
 

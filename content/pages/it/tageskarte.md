@@ -1,5 +1,5 @@
 ---
-title: Tarocchi carta del giorno gratis: come leggere la tua carta di oggi
+title: Carta del giorno dei tarocchi gratis: la tua carta di oggi
 metaDescription: Estrai la tua carta del giorno dei tarocchi gratis e senza registrazione: significato della carta, una domanda per riflettere oggi e consigli pratici.
 ---
 La carta del giorno è la forma più semplice di lettura dei tarocchi: una sola carta, estratta al mattino, che ti accompagna fino a sera come un tema su cui riflettere. Non dice che cosa succederà, ma ti offre un punto di vista con cui guardare le ore che hai davanti. Qui la estrai gratis, senza registrazione e in pochi secondi.
@@ -7,19 +7,19 @@ La carta del giorno è la forma più semplice di lettura dei tarocchi: una sola 
 ### Come estrarre la carta del giorno
 
 1. Prenditi un attimo di calma e pensa alla giornata che ti aspetta: un incontro, una scadenza, o semplicemente come ti senti.
-2. Estrai la carta. Viene scelta a caso tra le 78 del mazzo e può uscire dritta o capovolta.
+2. Estrai la carta. Viene scelta a caso tra le 78 del mazzo e può uscire dritta o rovesciata.
 3. Leggi il breve messaggio per la giornata e chiediti in quale situazione concreta di oggi potrebbe tornarti utile.
 4. Se vuoi approfondire, passa a una [lettura completa dei tarocchi](/it/lettura/) con più carte su un tema preciso.
 
 Per una domanda specifica, invece, è più adatta la [prima carta per una domanda](/it/prima-carta/): la carta del giorno parla della giornata, non di un problema in particolare.
 
-### Cosa significa la mia carta? Arcani maggiori e minori
+### Cosa significa la mia carta? Arcani Maggiori e Minori
 
 Il mazzo segue la tradizione Rider-Waite-Smith. Se esce uno dei 22 [Arcani Maggiori](/it/carte-tarocchi/arcani-maggiori/), come L'Eremita o La Ruota della Fortuna, leggilo come un tema di fondo più che come uno stato d'animo: L'Eremita può invitarti a ritagliarti un'ora di silenzio, non a isolarti dal mondo. Gli [Arcani Minori](/it/carte-tarocchi/arcani-minori/) parlano invece di cose quotidiane: le Coppe di emozioni e relazioni, i Bastoni di energia e iniziativa, le Spade di pensieri e conflitti, i Denari di lavoro, soldi e corpo. Per ogni carta trovi la spiegazione dettagliata nel [lessico dei tarocchi](/it/lessico/).
 
-### Carta del giorno capovolta
+### Carta del giorno rovesciata
 
-Una carta capovolta non è una carta "cattiva". Spesso indica che l'energia della carta è bloccata, rivolta verso l'interno o poco presente. Il Sole capovolto, per esempio, può suggerire che la gioia c'è ma fatichi a notarla. Chiediti: dove oggi trattengo qualcosa che potrei lasciar fluire?
+Una carta rovesciata non è una carta "cattiva". Spesso indica che l'energia della carta è bloccata, rivolta verso l'interno o poco presente. Il Sole rovesciato, per esempio, può suggerire che la gioia c'è ma fatichi a notarla. Chiediti: dove oggi trattengo qualcosa che potrei lasciar fluire?
 
 ### Amore, lavoro e vita quotidiana
 

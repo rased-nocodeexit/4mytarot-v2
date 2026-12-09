@@ -1,5 +1,5 @@
 ---
-title: Quatre de Pentacles Tarot : inversé en amour, sentiments, oui/non
+title: Quatre de Pentacles Tarot : sentiments, oui ou non, inversé
 metaDescription: Le Quatre de Pentacles répond peut-être : tout dépend de ce que tu acceptes de lâcher. Sentiments, personne et inversé en amour, entre jalousie et confiance.
 ---
 ## Symbolisme du Quatre de Pentacles
@@ -30,7 +30,7 @@ En carte du jour, le Quatre de Pentacles te demande d'observer ce que tu retiens
 
 ## Quatre de Pentacles en tant que personne
 
-Comme portrait, le Quatre de Pentacles décrit quelqu'un de prévoyant, organisé et fiable, qui a appris à compter d'abord sur lui-même. Il épargne, anticipe les coups durs et tient ses engagements ; dans un groupe, c'est souvent lui qui garde la caisse, surveille le budget et rappelle que tout a un coût. On peut s'appuyer sur lui les yeux fermés. Son ombre tient à la peur du manque : il a du mal à partager ses ressources, son temps ou ses sentiments, s'accroche à ses habitudes et vit le moindre changement comme une menace. Il peut finir par se définir par son compte en banque ou par son statut. Si la carte te ressemble, une question utile : de quoi aurais-tu besoin pour te sentir en sécurité sans tout tenir ?
+Comme portrait, le Quatre de Pentacles décrit quelqu'un de prévoyant, organisé et fiable, qui a appris à compter d'abord sur lui-même. Il épargne, anticipe les coups durs et tient ses engagements ; dans un groupe, c'est souvent lui qui garde la caisse, surveille le budget et rappelle que tout a un coût. On peut s'appuyer sur lui les yeux fermés. Sa part d'ombre tient à la peur du manque : il a du mal à partager ses ressources, son temps ou ses sentiments, s'accroche à ses habitudes et vit le moindre changement comme une menace. Il peut finir par se définir par son compte en banque ou par son statut. Si la carte te ressemble, une question utile : de quoi aurais-tu besoin pour te sentir en sécurité sans tout tenir ?
 
 ## Quatre de Pentacles : santé et bien-être
 

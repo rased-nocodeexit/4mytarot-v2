@@ -20,7 +20,7 @@ También puede dejarse llevar por la comodidad y los excesos: comer, gastar o ap
 
 En el amor, el Cerdo es tierno, fiel y muy entregado. Le gusta cuidar y ser cuidado, y crea un ambiente acogedor allí donde va. Busca una relación sincera, sin juegos ni dobles intenciones, en la que pueda mostrarse tal como es.
 
-Sus afinidades, según el sitio, son el [Tigre](/es/zodiaco-chino/tigre/), el [Conejo](/es/zodiaco-chino/conejo/) y la [Cabra](/es/zodiaco-chino/cabra/). Con la Cabra comparte sensibilidad y amor por la armonía, lo que da una relación cálida y comprensiva. El Conejo aporta calma y tacto, y ambos valoran un hogar tranquilo. Con el Tigre, el Cerdo ofrece aceptación y afecto, y el Tigre le aporta valentía y le anima a salir de su zona de confort.
+Sus mejores afinidades son el [Tigre](/es/zodiaco-chino/tigre/), el [Conejo](/es/zodiaco-chino/conejo/) y la [Cabra](/es/zodiaco-chino/cabra/). Con la Cabra comparte sensibilidad y amor por la armonía, lo que da una relación cálida y comprensiva. El Conejo aporta calma y tacto, y ambos valoran un hogar tranquilo. Con el Tigre, el Cerdo ofrece aceptación y afecto, y el Tigre le aporta valentía y le anima a salir de su zona de confort.
 
 Las combinaciones difíciles son con la Serpiente y el Mono. La reserva y el cálculo de la Serpiente chocan con la transparencia del Cerdo, y el ingenio travieso del Mono puede hacerle sentir que no se juega limpio. Para revisar cualquier combinación, puedes usar la [comparación del zodiaco chino](/es/comparar-zodiaco-chino/).
 
@@ -48,7 +48,7 @@ Recuerda que el año chino empieza con el Año Nuevo chino, entre el 21 de enero
 
 ### El Cerdo en 2026, el año del Caballo de Fuego
 
-El año del Caballo de Fuego empezó el 17 de febrero de 2026 y dejará paso a la Cabra de Fuego el 6 de febrero de 2027. Los datos del sitio no indican ni afinidad ni choque entre Cerdo y Caballo, así que su relación es neutral. El ritmo animado de este periodo puede resultar estimulante para el Cerdo, siempre que no se deje arrastrar por compromisos que no desea. Puedes preguntarte qué te gustaría disfrutar más este año y dónde necesitas decir que no con más claridad. Para una visión del ciclo completo, visita el [horóscopo chino](/es/horoscopo-chino/), y si quieres combinar tu signo chino con tu signo occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
+El año del Caballo de Fuego empezó el 17 de febrero de 2026 y dejará paso a la Cabra de Fuego el 6 de febrero de 2027. En nuestra comparación, Cerdo y Caballo no son ni afines ni opuestos, así que su relación es neutral. El ritmo animado de este periodo puede resultar estimulante para el Cerdo, siempre que no se deje arrastrar por compromisos que no desea. Puedes preguntarte qué te gustaría disfrutar más este año y dónde necesitas decir que no con más claridad. Para una visión del ciclo completo, visita el [horóscopo chino](/es/horoscopo-chino/), y si quieres combinar tu signo chino con tu signo occidental, el [análisis de compatibilidad Este-Oeste](/es/analisis-compatibilidad/).
 
 ### El Cerdo en el año de la Cabra de Fuego 2027
 

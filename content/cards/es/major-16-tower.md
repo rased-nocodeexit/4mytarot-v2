@@ -1,5 +1,5 @@
 ---
-title: La Torre Tarot: ¿sí o no?, como persona y amor invertido
+title: La Torre Tarot: invertida en el amor, sí o no y como persona
 metaDescription: La Torre responde no en el tarot de sí o no. Qué revela como sentimientos y como carta del año, y por qué invertida en el amor señala una verdad que se calla.
 ---
 ## Simbolismo de La Torre
@@ -22,7 +22,7 @@ Invertida, sugiere emociones reprimidas: algo intenso que la persona prefiere no
 
 ## La Torre: ¿sí o no?
 
-**No** – La Torre se inclina por el no porque las bases de lo que preguntas no parecen sólidas en este momento. Puede faltar información, un acuerdo que no es firme o una expectativa que choca con la realidad. Es una carta útil para preguntas como «¿Sigo adelante con este plan tal como está?» o «¿Todo seguirá igual?»: en ambos casos invita a revisar antes de avanzar. Invertida, el no se mantiene, pero suena más bajo y apunta a tu propia resistencia al cambio. Formula tu pregunta en el [tarot de sí o no online](/es/tarot-si-o-no/).
+**No**. La Torre se inclina por el no porque las bases de lo que preguntas no parecen sólidas en este momento. Puede faltar información, un acuerdo que no es firme o una expectativa que choca con la realidad. Es una carta útil para preguntas como «¿Sigo adelante con este plan tal como está?» o «¿Todo seguirá igual?»: en ambos casos invita a revisar antes de avanzar. Invertida, el no se mantiene, pero suena más bajo y apunta a tu propia resistencia al cambio. Formula tu pregunta en el [tarot de sí o no online](/es/tarot-si-o-no/).
 
 ## La Torre como carta del día
 

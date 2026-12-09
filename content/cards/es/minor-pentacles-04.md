@@ -1,5 +1,5 @@
 ---
-title: Cuatro de Oros Tarot: amor invertido, persona y sí o no
+title: Cuatro de Oros Tarot: invertido en el amor y sí o no
 metaDescription: El Cuatro de Oros responde quizás. Descubre qué sentimientos guarda, cómo es como persona y qué revela invertido en el amor cuando por fin se aflojan los puños.
 ---
 ## Simbolismo del Cuatro de Oros
@@ -50,7 +50,7 @@ Mucha gente asocia la carta con la avaricia por la figura que abraza su moneda. 
 
 ### ¿Qué dice el Cuatro de Oros si dudas entre quedarte o cambiar?
 
-En una decisión, la carta suele representar la opción conocida: el empleo estable, el piso de siempre, la inversión segura. No la descarta, pero te pide sincerarte sobre el coste de no moverte. Una forma práctica de usarla es escribir qué perderías si cambias y qué perderías si te quedas. Encontrarás más ejemplos en [el Cuatro de Oros en las decisiones](/es/guia/cartas/cuatro-de-oros-tarot-decision/).
+En una decisión, la carta suele representar la opción conocida: el empleo estable, la casa de siempre, la inversión segura. No la descarta, pero te pide sincerarte sobre el coste de no moverte. Una forma práctica de usarla es escribir qué perderías si cambias y qué perderías si te quedas. Encontrarás más ejemplos en [el Cuatro de Oros en las decisiones](/es/guia/cartas/cuatro-de-oros-tarot-decision/).
 
 ### ¿Qué significa el Cuatro de Oros junto al Seis de Oros?
 

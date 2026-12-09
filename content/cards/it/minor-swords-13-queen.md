@@ -1,5 +1,5 @@
 ---
-title: Regina di Spade Tarocchi: come persona, sentimenti e amore
+title: Regina di Spade nei tarocchi: persona, sentimenti e amore
 metaDescription: La Regina di Spade risponde forse e chiede chiarezza prima di dire sì. Come persona, come sentimenti e rovesciata in amore, quando l'onestà diventa una difesa.
 ---
 ## Simbolismo della Regina di Spade
@@ -30,7 +30,7 @@ Come carta del giorno, la Regina di Spade ti invita a dire le cose come stanno, 
 
 ## Regina di Spade come persona
 
-Come persona, la Regina di Spade è chi vede attraverso le scuse e le apparenze. Può rappresentare chiunque, uomo o donna, giovane o meno: conta lo sguardo. È lucida, indipendente, spiritosa in modo asciutto e molto onesta. Spesso ha attraversato esperienze difficili e ne ha tratto una saggezza pratica: sa ascoltare un problema e restituirti in poche parole il nodo centrale. Le persone la cercano quando hanno bisogno di un consiglio sincero, non di essere consolate. Il lato d'ombra emerge quando la chiarezza diventa durezza: può giudicare in fretta, isolarsi per non dover dipendere da nessuno, ferire con una battuta precisa. Se la carta parla di te, ti chiede di usare la tua spada anche per difendere la tua tenerezza.
+Come persona, la Regina di Spade è chi vede oltre le scuse e le apparenze. Può rappresentare chiunque, uomo o donna, giovane o meno: conta lo sguardo. È lucida, indipendente, spiritosa in modo asciutto e molto onesta. Spesso ha attraversato esperienze difficili e ne ha tratto una saggezza pratica: sa ascoltare un problema e restituirti in poche parole il nodo centrale. Le persone la cercano quando hanno bisogno di un consiglio sincero, non di essere consolate. Il lato d'ombra emerge quando la chiarezza diventa durezza: può giudicare in fretta, isolarsi per non dover dipendere da nessuno, ferire con una battuta precisa. Se la carta parla di te, ti chiede di usare la tua spada anche per difendere la tua tenerezza.
 
 ## Regina di Spade per salute e benessere
 

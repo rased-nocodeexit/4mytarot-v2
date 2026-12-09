@@ -10,19 +10,19 @@ La desnudez del niño no es un detalle menor: no hay nada que ocultar ni ningún
 
 ## El Sol invertido en el amor
 
-Invertido, El Sol en el amor no apaga la relación, pero sí la nubla un poco. En pareja suele aparecer cuando la felicidad se ha vuelto un escaparate: fotos perfectas, planes que se cuentan a los amigos y, en casa, conversaciones cada vez más cortas. También puede describir a la persona que siempre pone buena cara y nunca dice que está agotada, hasta que el cansancio se nota en todo. La carta pregunta qué pasaría si os permitierais un día normal, sin tener que demostrar nada.
+Invertido, El Sol en el amor no apaga la relación, pero sí la nubla un poco. En pareja suele aparecer cuando la felicidad se ha vuelto un escaparate: fotos perfectas, planes que se cuentan a los amigos y, en casa, conversaciones cada vez más cortas. También puede describir a la persona que siempre pone buena cara y nunca dice que está agotada, hasta que el cansancio se nota en todo. La carta pregunta qué pasaría si los dos se permitieran un día normal, sin tener que demostrar nada.
 
-Si estás sin pareja, la carta invertida puede reflejar que esperas fuegos artificiales desde la primera cita y descartas a quien no deslumbra de inmediato. O que te comparas con la vida sentimental de tus amistades y la tuya te parece gris. Prueba a quedar con alguien en un plan sencillo, de día y sin expectativas de guion. La lectura al derecho la encontrarás en [El Sol en el amor y las relaciones](/es/guia/cartas/el-sol-tarot-amor/).
+Si estás sin pareja, la carta invertida puede reflejar que esperas fuegos artificiales desde la primera cita y descartas a quien no deslumbra de inmediato. O que te comparas con la vida sentimental de tus amistades y la tuya te parece gris. Prueba a quedar con alguien en un plan sencillo, de día y sin guion previo. La lectura al derecho la encontrarás en [El Sol en el amor y las relaciones](/es/guia/cartas/el-sol-tarot-amor/).
 
 ## El Sol como sentimientos
 
-Si preguntas qué siente alguien por ti y sale El Sol, la carta apunta a un cariño sin complicaciones. Esa persona suele sentirse a gusto contigo, se ríe con facilidad cuando estáis juntos y no tiene problema en que la vean a tu lado. Hay ganas de compartir planes, de presentarte a su gente y de hacer cosas sencillas en común. No es un sentimiento atormentado ni lleno de dudas; es calor y franqueza.
+Si preguntas qué siente alguien por ti y sale El Sol, la carta apunta a un cariño sin complicaciones. Esa persona suele sentirse a gusto contigo, se ríe con facilidad cuando están juntos y no tiene problema en que la vean a tu lado. Hay ganas de compartir planes, de presentarte a su gente y de hacer cosas sencillas en común. No es un sentimiento atormentado ni lleno de dudas; es calor y franqueza.
 
 Invertida, la carta sugiere que el afecto existe pero está a media luz: quizá la persona atraviesa una etapa de cansancio o se esfuerza tanto en parecer que todo va bien que no muestra lo que de verdad siente. La carta marca una inclinación, no una lectura de su mente: la confirmación llega cuando esa persona habla contigo.
 
 ## El Sol: ¿sí o no?
 
-**Sí** – El Sol es una de las respuestas afirmativas más claras de la baraja. En su escena no queda nada a oscuras: lo que ves es lo que hay, y eso favorece decisiones tomadas con transparencia. Invertido, la respuesta sigue siendo sí, aunque más modesta: el resultado puede llegar más tarde o ser menor de lo que imaginabas, o depender de que sueltes la necesidad de que salga perfecto. Responde especialmente bien a preguntas como «¿Comparto ya la noticia con mi familia?» o «¿Me presento a esa prueba?». Haz tu propia pregunta en el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
+**Sí**. El Sol es una de las respuestas afirmativas más claras de la baraja. En su escena no queda nada a oscuras: lo que ves es lo que hay, y eso favorece decisiones tomadas con transparencia. Invertido, la respuesta sigue siendo sí, aunque más modesta: el resultado puede llegar más tarde o ser menor de lo que imaginabas, o depender de que sueltes la necesidad de que salga perfecto. Responde especialmente bien a preguntas como «¿Comparto ya la noticia con mi familia?» o «¿Me presento a esa prueba?». Haz tu propia pregunta en el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
 
 ## El Sol como carta del día
 

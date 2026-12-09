@@ -402,7 +402,7 @@ const es: MoonYearCopy = {
     ],
   },
   next: {
-    metaTitle: 'Próxima luna llena: fecha y hora (hora de Europa Central)',
+    metaTitle: 'Próxima luna llena: fecha, hora y signo lunar',
     metaDescription:
       '¿Cuándo es la próxima luna llena? Fecha, hora de Europa Central (CET/CEST) y signo lunar, además de las próximas 12 lunas llenas con superlunas y eclipses.',
     title: '¿Cuándo es la próxima luna llena?',
@@ -481,7 +481,7 @@ const it: MoonYearCopy = {
     supermoonNone: (y) => `Nel ${y}, secondo questa definizione, nessuna luna piena si avvicina tanto alla Terra.`,
     nearFar: (n, f) => `La luna piena più vicina è quella del ${n}, la più lontana quella del ${f}.`,
     monthsTitle: (y) => `Calendario lunare ${y} mese per mese`,
-    monthsIntro: 'Ogni mese giorno per giorno: fase lunare, illuminazione, segno lunare, cambi di segno e Luna vuota di corso.',
+    monthsIntro: 'Ogni mese giorno per giorno: fase lunare, illuminazione, segno lunare, cambi di segno e Luna fuori corso.',
     otherYears: 'Altri anni',
     methodTitle: 'Come è calcolato questo calendario',
     methodText:
@@ -544,22 +544,22 @@ const fr: MoonYearCopy = {
   th: { date: 'Date', time: 'Heure', sign: 'Signe lunaire', distance: 'Distance à la Terre', notes: 'Remarque' },
   supermoon: 'Super lune',
   blueMoon: 'Deuxième pleine lune du mois (lune bleue)',
-  lunarEclipse: { penumbral: 'Éclipse lunaire par la pénombre', partial: 'Éclipse lunaire partielle', total: 'Éclipse lunaire totale' },
+  lunarEclipse: { penumbral: 'Éclipse lunaire pénombrale', partial: 'Éclipse lunaire partielle', total: 'Éclipse lunaire totale' },
   solarEclipse: { partial: 'Éclipse solaire partielle', annular: 'Éclipse solaire annulaire', total: 'Éclipse solaire totale' },
   year: {
-    metaTitle: (y) => `Calendrier lunaire ${y} : pleines lunes, nouvelles lunes, éclipses`,
+    metaTitle: (y) => `Calendrier lunaire ${y} : pleines et nouvelles lunes`,
     metaDescription: (y) =>
-      `Calendrier lunaire ${y} : toutes les pleines et nouvelles lunes avec date et heure (heure d'Europe centrale), les éclipses de l'année et le signe lunaire. À imprimer.`,
+      `Calendrier lunaire ${y} : toutes les pleines et nouvelles lunes avec date et heure (Europe centrale), signe lunaire et éclipses de l'année. À imprimer.`,
     title: (y) => `Calendrier lunaire ${y}`,
     intro: (y) =>
       `Toutes les pleines et nouvelles lunes de ${y} avec la date, l'heure d'Europe centrale et le signe où se trouve la Lune, ainsi que les éclipses de l'année et celles que l'on voit depuis la Suisse. Calculé astronomiquement et pensé pour l'impression.`,
     facts: { fullMoons: 'Pleines lunes', newMoons: 'Nouvelles lunes', eclipses: 'Éclipses', supermoons: 'Super lunes' },
     print: 'Imprimer la page',
-    fullTitle: (y) => `Pleine lune ${y} : toutes les dates`,
+    fullTitle: (y) => `Pleine lune ${y} : toutes les dates`,
     fullIntro:
-      "La pleine lune est un instant, pas une journée entière : le Soleil et la Lune sont exactement opposés. L'heure indique cet instant en heure d'Europe centrale. La nuit d'avant et celle d'après, la Lune paraît presque aussi pleine.",
+      "La pleine lune est un instant, pas une journée entière : le Soleil et la Lune sont exactement opposés. L'heure indique cet instant en heure d'Europe centrale. La nuit d'avant et celle d'après, la Lune paraît presque aussi pleine.",
     fullCaption: (y) => `Toutes les pleines lunes de ${y} avec date, heure (CET/CEST), signe lunaire et distance à la Terre`,
-    newTitle: (y) => `Nouvelle lune ${y} : toutes les dates`,
+    newTitle: (y) => `Nouvelle lune ${y} : toutes les dates`,
     newIntro:
       "À la nouvelle lune, la Lune se trouve entre la Terre et le Soleil et reste invisible. Beaucoup profitent de ce moment pour formuler une intention pour le cycle lunaire qui commence.",
     newCaption: (y) => `Toutes les nouvelles lunes de ${y} avec date, heure (CET/CEST) et signe lunaire`,
@@ -572,25 +572,25 @@ const fr: MoonYearCopy = {
     duration: 'Durée',
     worldwidePeak: 'Maximum mondial',
     lunarVisibility: {
-      visible: "Visible depuis la Suisse : la Lune est au-dessus de l'horizon pendant toute l'éclipse.",
-      partly: "Visible en partie depuis la Suisse : la Lune se lève ou se couche pendant l'éclipse.",
-      none: "Invisible depuis la Suisse : la Lune est sous l'horizon.",
+      visible: "Visible depuis la Suisse : la Lune est au-dessus de l'horizon pendant toute l'éclipse.",
+      partly: "Visible en partie depuis la Suisse : la Lune se lève ou se couche pendant l'éclipse.",
+      none: "Invisible depuis la Suisse : la Lune est sous l'horizon.",
     },
-    penumbralNote: "Une éclipse par la pénombre se remarque à peine à l'œil nu : la Lune paraît seulement un peu plus terne.",
-    solarSeen: (p, t) => `Visible depuis la Suisse : jusqu'à ${p} % de la surface du Soleil est masquée, au maximum à ${t}.`,
+    penumbralNote: "Une éclipse pénombrale se remarque à peine à l'œil nu : la Lune paraît seulement un peu plus terne.",
+    solarSeen: (p, t) => `Visible depuis la Suisse : jusqu'à ${p} % de la surface du Soleil est masquée, au maximum à ${t}.`,
     solarPartly: (p, t) =>
-      `Visible en partie depuis la Suisse, car le Soleil se lève ou se couche pendant l'éclipse. Couverture maximale à ${t} : ${p} % du Soleil.`,
+      `Visible en partie depuis la Suisse, car le Soleil se lève ou se couche pendant l'éclipse. Couverture maximale à ${t} : ${p} % du Soleil.`,
     solarNone: 'Invisible depuis la Suisse.',
-    localCoverage: (p) => `jusqu'à ${p} % masqué en Suisse`,
-    solarSafety: "Ne regardez jamais le Soleil sans lunettes d'éclipse certifiées, même pendant une éclipse partielle.",
+    localCoverage: (p) => `jusqu'à ${p} % masqué en Suisse`,
+    solarSafety: "Ne regarde jamais le Soleil sans lunettes d'éclipse certifiées, même pendant une éclipse partielle.",
     supermoonTitle: (y) => `Super lune ${y}`,
     supermoonDefinition:
       "Il n'existe pas de définition officielle. Nous appelons super lune une pleine lune lorsque, à l'instant exact, la Lune est à moins de 360 000 km de la Terre (de centre à centre). Sans image de comparaison, la différence avec une pleine lune ordinaire se voit à peine dans le ciel.",
-    supermoonList: (y, d) => `Super lunes ${y} : ${d}.`,
+    supermoonList: (y, d) => `Super lunes ${y} : ${d}.`,
     supermoonNone: (y) => `En ${y}, selon cette définition, aucune pleine lune ne s'approche autant de la Terre.`,
     nearFar: (n, f) => `La pleine lune la plus proche est celle du ${n}, la plus lointaine celle du ${f}.`,
     monthsTitle: (y) => `Calendrier lunaire ${y} mois par mois`,
-    monthsIntro: 'Chaque mois jour par jour : phase lunaire, éclairement, signe lunaire, changements de signe et Lune vide de course.',
+    monthsIntro: 'Chaque mois, jour par jour : phase lunaire, éclairement, signe lunaire, changements de signe et Lune vide de course.',
     otherYears: 'Autres années',
     methodTitle: 'Comment ce calendrier est calculé',
     methodText:
@@ -598,48 +598,48 @@ const fr: MoonYearCopy = {
     faqTitle: (y) => `Questions sur le calendrier lunaire ${y}`,
     faq: (f) => [
       {
-        question: `Combien y a-t-il de pleines lunes en ${f.year} ?`,
+        question: `Combien y a-t-il de pleines lunes en ${f.year} ?`,
         answer: `En ${f.year}, il y a ${f.fullMoons} pleines lunes et ${f.newMoons} nouvelles lunes. ${
           f.blueMoonMonths.length
-            ? `En ${list(f.blueMoonMonths, 'et')}, deux pleines lunes tombent dans le même mois ; la seconde s'appelle lune bleue.`
-            : "Aucun mois n'a deux pleines lunes : il n'y a donc pas de lune bleue."
+            ? `En ${list(f.blueMoonMonths, 'et')}, deux pleines lunes tombent dans le même mois ; la seconde s'appelle lune bleue.`
+            : "Aucun mois n'a deux pleines lunes : il n'y a donc pas de lune bleue."
         }`,
       },
       {
-        question: `Quelles éclipses voit-on depuis la Suisse en ${f.year} ?`,
+        question: `Quelles éclipses voit-on depuis la Suisse en ${f.year} ?`,
         answer: f.visibleEclipses.length
-          ? `Visibles depuis la Suisse : ${f.visibleEclipses.join(' ; ')}. Les autres éclipses de l'année ont lieu quand le Soleil ou la Lune y sont sous l'horizon.`
-          : `Aucune éclipse de ${f.year} n'est visible depuis la Suisse : le Soleil ou la Lune sont chaque fois sous l'horizon.`,
+          ? `Visibles depuis la Suisse : ${f.visibleEclipses.join(' ; ')}. Les autres éclipses de l'année ont lieu quand le Soleil ou la Lune y sont sous l'horizon.`
+          : `Aucune éclipse de ${f.year} n'est visible depuis la Suisse : le Soleil ou la Lune sont chaque fois sous l'horizon.`,
       },
       {
-        question: `Y a-t-il une super lune en ${f.year} ?`,
+        question: `Y a-t-il une super lune en ${f.year} ?`,
         answer: f.supermoonDates.length
-          ? `Oui : ${list(f.supermoonDates, 'et')}. Nous comptons comme super lune une pleine lune à moins de 360 000 km de la Terre.`
+          ? `Oui : ${list(f.supermoonDates, 'et')}. Nous comptons comme super lune une pleine lune à moins de 360 000 km de la Terre.`
           : 'Non, pas selon notre définition (pleine lune à moins de 360 000 km).',
       },
     ],
   },
   next: {
-    metaTitle: "Prochaine pleine lune : date et heure (heure d'Europe centrale)",
+    metaTitle: 'Prochaine pleine lune : date, heure et signe lunaire',
     metaDescription:
-      "Quand a lieu la prochaine pleine lune ? Date, heure d'Europe centrale (CET/CEST) et signe lunaire, plus les 12 prochaines pleines lunes avec super lunes et éclipses.",
-    title: 'Quand a lieu la prochaine pleine lune ?',
+      'Quand a lieu la prochaine pleine lune ? Date, heure (CET/CEST) et signe lunaire, plus les 12 prochaines pleines lunes, super lunes et éclipses comprises.',
+    title: 'Quand a lieu la prochaine pleine lune ?',
     answer: (d, t, z, s) => `La prochaine pleine lune a lieu le ${d} à ${t} (${z}), en ${s}.`,
-    today: (t, z, s) => `Aujourd'hui, c'est la pleine lune : exactement à ${t} (${z}), en ${s}.`,
+    today: (t, z, s) => `Aujourd'hui, c'est la pleine lune : exactement à ${t} (${z}), en ${s}.`,
     countdown: (n) => (n === 0 ? "Aujourd'hui" : n === 1 ? 'Demain' : `Dans ${n} jours`),
     after: 'La pleine lune suivante',
     openMonth: (m, y) => `Calendrier lunaire ${m} ${y}`,
     listTitle: 'Les 12 prochaines pleines lunes',
     listCaption: 'Les 12 prochaines pleines lunes avec date, heure (CET/CEST), signe lunaire et remarques',
-    whatTitle: "Qu'est-ce que la pleine lune, exactement ?",
+    whatTitle: "Qu'est-ce que la pleine lune, exactement ?",
     whatText: [
-      "La pleine lune est l'instant où le Soleil et la Lune, vus de la Terre, sont exactement opposés. Cet instant est le même partout dans le monde ; seule l'heure affichée dépend du fuseau horaire.",
+      "La pleine lune est l'instant où le Soleil et la Lune, vus de la Terre, sont exactement opposés. Cet instant est le même partout dans le monde ; seule l'heure affichée dépend du fuseau horaire.",
       "Autour de cet instant, la Lune paraît presque entièrement éclairée pendant deux ou trois nuits. À la pleine lune, elle se lève à peu près au coucher du Soleil et culmine vers minuit.",
-      "D'une pleine lune à la suivante, il s'écoule en moyenne 29,5 jours : une année compte donc le plus souvent douze pleines lunes, parfois treize.",
+      "D'une pleine lune à la suivante, il s'écoule en moyenne 29,5 jours : une année compte donc le plus souvent douze pleines lunes, parfois treize.",
     ],
     zoneTitle: 'Fuseau horaire',
     zoneText:
-      "Toutes les heures valent pour le fuseau Europe/Zurich : CET (UTC+1) en hiver, CEST (UTC+2) en été, la même heure qu'en France métropolitaine, en Belgique et en Suisse romande.",
+      "Toutes les heures valent pour le fuseau Europe/Zurich : CET (UTC+1) en hiver, CEST (UTC+2) en été, la même heure qu'en France métropolitaine, en Belgique et en Suisse romande.",
     yearsTitle: "Pleines et nouvelles lunes de toute l'année",
     yearsIntro: "Toutes les pleines lunes, nouvelles lunes et éclipses d'une année sur une page, à consulter et à imprimer.",
   },
@@ -667,7 +667,7 @@ const tr: MoonYearCopy = {
     print: 'Sayfayı yazdır',
     fullTitle: (y) => `${y} dolunay tarihleri`,
     fullIntro:
-      'Dolunay bütün bir gün değil, bir andır: Güneş ile Ay tam karşı karşıya gelir. Saat, bu anı Orta Avrupa saatiyle gösterir. Bir gece önce ve bir gece sonra Ay neredeyse aynı dolgunlukta görünür. Türkiye saati için CET’e 2 saat, CEST’e 1 saat ekleyin.',
+      'Dolunay bütün bir gün değil, bir andır: Güneş ile Ay tam karşı karşıya gelir. Saat, bu anı Orta Avrupa saatiyle gösterir. Bir gece önce ve bir gece sonra Ay neredeyse aynı dolgunlukta görünür. Türkiye saati için CET’e 2 saat, CEST’e 1 saat ekle.',
     fullCaption: (y) => `${y} yılının tüm dolunayları: tarih, saat (CET/CEST), Ay burcu ve Dünya’ya uzaklık`,
     newTitle: (y) => `${y} yeni ay tarihleri`,
     newIntro:
@@ -691,7 +691,7 @@ const tr: MoonYearCopy = {
     solarPartly: (p, t) => `İsviçre’den kısmen görülür, çünkü Güneş tutulma sırasında doğar ya da batar. En fazla kapanma: Güneş’in %${p} kadarı (saat ${t}).`,
     solarNone: 'İsviçre’den görülmez.',
     localCoverage: (p) => `İsviçre’de %${p} kadar kapanır`,
-    solarSafety: 'Parçalı bir tutulmada bile Güneş’e asla onaylı tutulma gözlüğü olmadan bakmayın.',
+    solarSafety: 'Parçalı bir tutulmada bile Güneş’e asla onaylı tutulma gözlüğü olmadan bakma.',
     supermoonTitle: (y) => `${y} süper ayları`,
     supermoonDefinition:
       'Resmî bir tanımı yoktur. Dolunay anında Ay’ın Dünya’ya uzaklığı (merkezden merkeze) 360.000 km’den azsa o dolunaya süper ay diyoruz. Karşılaştıracak bir fotoğraf olmadan gökyüzünde sıradan bir dolunaydan farkı pek görülmez.',
@@ -748,7 +748,7 @@ const tr: MoonYearCopy = {
     ],
     zoneTitle: 'Saat dilimi',
     zoneText:
-      'Tüm saatler Avrupa/Zürih saat dilimine göredir: kışın CET (UTC+1), yazın CEST (UTC+2). Türkiye saati (UTC+3) için kışın 2, yazın 1 saat ekleyin.',
+      'Tüm saatler Avrupa/Zürih saat dilimine göredir: kışın CET (UTC+1), yazın CEST (UTC+2). Türkiye saati (UTC+3) için kışın 2, yazın 1 saat ekle.',
     yearsTitle: 'Tüm yılın dolunayları ve yeni ayları',
     yearsIntro: 'Bir yılın tüm dolunayları, yeni ayları ve tutulmaları tek sayfada; bakmak ve yazdırmak için.',
   },

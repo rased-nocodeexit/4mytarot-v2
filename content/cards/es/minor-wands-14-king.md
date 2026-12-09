@@ -22,7 +22,7 @@ Invertido, puede apuntar a sentimientos intensos mezclados con necesidad de cont
 
 ## Rey de Varas: ¿sí o no?
 
-**Sí** – el Rey de Varas da un sí firme, el de quien ya tiene un plan. Responde especialmente bien a preguntas sobre asumir responsabilidad o lanzar algo propio: «¿Me hago cargo de la dirección del proyecto?», «¿Doy el paso de trabajar como autónomo?» o «¿Propongo mi idea a la junta directiva?». Su sí se apoya en la experiencia, no en la suerte. Invertido, sigue siendo sí, pero con dos condiciones: escucha a quienes se verán afectados por tu decisión y revisa si tus cifras son realistas o solo optimistas. Puedes consultar tu pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
+**Sí**. El Rey de Varas da un sí firme, el de quien ya tiene un plan. Responde especialmente bien a preguntas sobre asumir responsabilidad o lanzar algo propio: «¿Me hago cargo de la dirección del proyecto?», «¿Doy el paso de trabajar como autónomo?» o «¿Propongo mi idea a la junta directiva?». Su sí se apoya en la experiencia, no en la suerte. Invertido, sigue siendo sí, pero con dos condiciones: escucha a quienes se verán afectados por tu decisión y revisa si tus cifras son realistas o solo optimistas. Puedes consultar tu pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
 
 ## Rey de Varas como carta del día
 

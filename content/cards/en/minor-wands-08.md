@@ -34,7 +34,7 @@ As a person, the Eight of Wands describes someone who moves quickly. They answer
 
 ## Eight of Wands for health and wellbeing
 
-For wellbeing, the Eight of Wands often reflects a busy, high-tempo phase. That can feel energising, but it can also leave little room to notice tiredness until it catches up with you. The card supports movement, such as cycling, dancing or a quick daily walk, and it also suggests deliberate breaks between tasks so your nervous system can follow the pace. Notice whether you eat or sleep on the run. This is a nudge to reflect, not medical advice; any health concern belongs with a doctor.
+For wellbeing, the Eight of Wands often reflects a busy, high-tempo phase. That can feel energizing, but it can also leave little room to notice tiredness until it catches up with you. The card supports movement, such as cycling, dancing or a quick daily walk, and it also suggests deliberate breaks between tasks so your nervous system can follow the pace. Notice whether you eat or sleep on the run. This is a nudge to reflect, not medical advice; any health concern belongs with a doctor.
 
 ## Eight of Wands affirmation
 
@@ -50,7 +50,7 @@ Many sources link the card to travel, especially flights, because of the staves 
 
 ### How soon does the Eight of Wands say something will happen?
 
-The card is one of the most time-related in the deck, so people often ask about a time frame. It does not give a date, but it suggests that things are moving now rather than in the distant future. The more useful question is whether you are ready to respond when they arrive. For how this plays out in choices, see [the Eight of Wands for decision making](/en/guide/cards/eight-of-wands-tarot-decision/).
+The card is one of the most closely tied to timing in the deck, so people often ask about a time frame. It does not give a date, but it suggests that things are moving now rather than in the distant future. The more useful question is whether you are ready to respond when they arrive. For how this plays out in choices, see [the Eight of Wands for decision-making](/en/guide/cards/eight-of-wands-tarot-decision/).
 
 ### What does the Eight of Wands mean with the Ace of Cups?
 

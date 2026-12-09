@@ -1,5 +1,5 @@
 ---
-title: Nueve de Varas Tarot: sentimientos, sí o no y amor invertido
+title: Nueve de Varas Tarot: sentimientos, sí o no e invertido
 metaDescription: El Nueve de Varas responde «quizás» en el sí o no. Descubre qué dice como sentimientos y en la salud, y por qué invertido en el amor pide bajar la guardia.
 ---
 ## Simbolismo del Nueve de Varas
@@ -22,7 +22,7 @@ Invertida, la carta puede apuntar a alguien agotado emocionalmente, que siente a
 
 ## Nueve de Varas: ¿sí o no?
 
-**Quizás** – el Nueve de Varas no cierra la puerta, pero tampoco la abre del todo. Su imagen es la de alguien que todavía no ha llegado a la meta: el resultado depende de si te quedan fuerzas y de cómo las administras. Funciona bien con preguntas como «¿Merece la pena aguantar un poco más en este proceso?» o «¿Debo volver a intentarlo después de este tropiezo?». Invertida, el quizás se inclina hacia la pausa: antes de decidir, conviene descansar o revisar si sigues defendiendo algo que ya no quieres. Haz tu propia pregunta en el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
+**Quizás**. El Nueve de Varas no cierra la puerta, pero tampoco la abre del todo. Su imagen es la de alguien que todavía no ha llegado a la meta: el resultado depende de si te quedan fuerzas y de cómo las administras. Funciona bien con preguntas como «¿Merece la pena aguantar un poco más en este proceso?» o «¿Debo volver a intentarlo después de este tropiezo?». Invertida, el quizás se inclina hacia la pausa: antes de decidir, conviene descansar o revisar si sigues defendiendo algo que ya no quieres. Haz tu propia pregunta en el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
 
 ## Nueve de Varas como carta del día
 
@@ -32,7 +32,7 @@ Como carta del día, el Nueve de Varas te invita a fijarte en dónde estás gast
 
 Como persona, el Nueve de Varas describe a alguien curtido: la compañera que sacó adelante el proyecto cuando todos se habían ido, el amigo que no se rinde aunque le hayan dicho que no tres veces. Son personas leales, resistentes y muy fiables en las crisis; si te apoyan, lo hacen hasta el final. Saben leer los riesgos antes que nadie y rara vez se dejan engañar dos veces.
 
-Su lado sombra es la desconfianza. Les cuesta pedir ayuda, porque sienten que depender de otros es exponerse, y pueden interpretar un comentario neutro como un ataque. A veces confunden la terquedad con la perseverancia y siguen defendiendo una posición que ya no les sirve. Cuando esta carta te describe a ti, pregunta quién te cuida a ti mientras tú vigilas a los demás.
+Su lado sombra es la desconfianza. Les cuesta pedir ayuda, porque sienten que depender de otros es exponerse, y pueden interpretar un comentario neutro como un ataque. A veces confunden la terquedad con la perseverancia y siguen defendiendo una posición que ya no les sirve. Cuando esta carta te describe a ti, pregúntate quién te cuida a ti mientras tú vigilas a los demás.
 
 ## Nueve de Varas en la salud y el bienestar
 

@@ -1,17 +1,17 @@
 ---
-title: Re di Spade tarot e spiritualità: chiarezza e discernimento
-metaDescription: Re di Spade nei tarocchi e spiritualità: significato, simboli, carta al rovescio e una meditazione per coltivare discernimento e chiarezza interiore.
-reflectionQuestions: ["Quali credenze spirituali hai accolto senza mai chiederti se fossero vere per te?", "In che modo la tua mente ti aiuta a vedere con chiarezza, e quando invece ti allontana dal cuore?", "Sei onesta o onesto con te stesso sulle vere ragioni delle tue scelte spirituali?", "Quale piccola disciplina quotidiana potrebbe rendere la tua pratica più stabile e lucida?"]
+title: Re di Spade nei tarocchi: spiritualità e discernimento
+metaDescription: Re di Spade nei tarocchi e spiritualità: significato, simboli, carta rovesciata e una meditazione per coltivare discernimento e chiarezza interiore.
+reflectionQuestions: ["Quali credenze spirituali hai accolto senza mai chiederti se fossero vere per te?", "In che modo la tua mente ti aiuta a vedere con chiarezza, e quando invece ti allontana dal cuore?", "Ti racconti la verità sulle ragioni profonde delle tue scelte spirituali?", "Quale piccola disciplina quotidiana potrebbe rendere la tua pratica più stabile e lucida?"]
 notMeanings: ["Non significa che la spiritualità debba diventare fredda o puramente intellettuale.", "Non significa che devi giudicare il percorso degli altri.", "Non significa che le emozioni e l'intuizione non contino."]
 lifeSituations: ["Ti trovi davanti a insegnanti o correnti spirituali che dicono cose opposte e devi capire di chi fidarti.", "Ti accorgi di aver seguito una pratica per abitudine e vuoi verificare se ti fa ancora bene.", "Altri ti chiedono consiglio sul loro cammino e senti la responsabilità di parlare con onestà.", "Vuoi dare struttura e costanza a una pratica di meditazione che finora è stata discontinua."]
 ---
-Il Re di Spade nei tarocchi, letto in chiave di spiritualità, ti presenta un maestro interiore che non parla con le emozioni travolgenti ma con la limpidezza della mente. In un cammino spirituale questa carta rappresenta il discernimento, la verità e la disciplina mentale: la capacità di vedere le cose senza distorsioni e di separare ciò che è autentico da ciò che è illusione. Se cerchi il significato del Re di Spade nella spiritualità, qui trovi la sua lezione, i suoi simboli, una pratica concreta e la lettura della carta al rovescio.
+Il Re di Spade nei tarocchi, letto in chiave di spiritualità, ti presenta un maestro interiore che non parla con le emozioni travolgenti ma con la limpidezza della mente. In un cammino spirituale questa carta rappresenta il discernimento, la verità e la disciplina mentale: la capacità di vedere le cose senza distorsioni e di separare ciò che è autentico da ciò che è illusione. Se cerchi il significato del Re di Spade nella spiritualità, qui trovi la sua lezione, i suoi simboli, una pratica concreta e la lettura della carta rovesciata.
 
 ## La lezione spirituale del Re di Spade
 
 Spesso si pensa alla spiritualità come a un territorio di sole sensazioni, visioni e intuizioni. Il Re di Spade ricorda che anche la mente può essere una via sacra. Senza chiarezza, il cuore rischia di perdersi in illusioni, promesse facili o dipendenze da guide esterne.
 
-La lezione di questa carta è il discernimento. Significa chiederti, con onestà: questa idea mi rende più libera o più libero, o solo più confuso? Questa pratica mi avvicina alla verità o mi fa sentire speciale? Il Re non accetta nulla per fede cieca, ma neppure rifiuta tutto per cinismo. Esamina, ascolta, decide.
+La lezione di questa carta è il discernimento. Significa chiederti, con onestà: questa idea mi dà più libertà o solo più confusione? Questa pratica mi avvicina alla verità o mi fa sentire speciale? Il Re non accetta nulla per fede cieca, ma neppure rifiuta tutto per cinismo. Esamina, ascolta, decide.
 
 C'è poi il tema dell'integrità. La verità, a volte, taglia come una lama: ti mostra le motivazioni che preferiresti non vedere. Il Re di Spade ti invita a non distogliere lo sguardo, perché proprio quella sincerità è la porta verso una crescita reale.
 
@@ -43,19 +43,19 @@ Poi immagina di tenere una spada di luce rivolta verso l'alto. Ogni volta che so
 
 Alla fine scrivi in un diario la risposta a questa domanda: "Quale verità su me stessa o me stesso ho evitato di guardare questa settimana?" Ripeti la pratica per sette giorni e rileggi le risposte: noterai una chiarezza crescente.
 
-## Il Re di Spade al rovescio sul cammino spirituale
+## Il Re di Spade rovesciato sul cammino spirituale
 
-Il Re di Spade al rovescio mostra il lato ombra dell'intelletto. Sul piano spirituale può indicare l'uso della conoscenza per dominare gli altri, per sentirsi superiori o per manipolare. È il rischio di chi cita testi sacri per avere ragione, o di chi guida un gruppo imponendo la propria verità come unica.
+Il Re di Spade rovesciato mostra il lato ombra dell'intelletto. Sul piano spirituale può indicare l'uso della conoscenza per dominare gli altri, per sentirsi superiori o per manipolare. È il rischio di chi cita testi sacri per avere ragione, o di chi guida un gruppo imponendo la propria verità come unica.
 
 Può riguardare anche il rapporto con te stessa o te stesso: un giudizio interiore troppo severo, una mente che analizza ogni emozione fino a congelarla, un cinismo spirituale che non lascia spazio al mistero. La tirannia dell'intelletto raffredda il regno del cuore.
 
-Il significato del Re di Spade rovescio è un invito a temperare la ragione con la compassione. A volte è più saggio essere gentili che avere ragione. Se ti accorgi di usare la tua lucidità per controllare, fermati e chiediti che cosa stai cercando di proteggere.
+Il significato del Re di Spade rovesciato è un invito a temperare la ragione con la compassione. A volte è più saggio essere gentili che avere ragione. Se ti accorgi di usare la tua lucidità per controllare, fermati e chiediti che cosa stai cercando di proteggere.
 
 ## Trovare l'equilibrio tra mente e cuore
 
 Il Re di Spade non chiede di scegliere tra pensiero e sentimento. Chiede di metterli in dialogo. Una spiritualità solo emotiva può diventare confusa; una spiritualità solo razionale può diventare arida. La sintesi è una mente chiara al servizio di un cuore aperto.
 
-Un buon segnale di equilibrio è questo: dopo una riflessione profonda ti senti più leggera o più leggero, non più duro con te stesso.
+Un buon segnale di equilibrio è questo: dopo una riflessione profonda senti più leggerezza, non più durezza verso di te.
 
 ## Consigli per vivere il Re di Spade nella spiritualità
 

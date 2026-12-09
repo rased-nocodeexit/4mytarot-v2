@@ -476,9 +476,9 @@ export const de = {
 
   // Cookie Banner
   'cookies.title': 'Cookie-Einstellungen',
-  'cookies.subtitle': 'Wir respektieren Ihre Privatsphäre',
+  'cookies.subtitle': 'Wir respektieren deine Privatsphäre',
   'cookies.description':
-    'Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung auf unserer Website zu bieten. Einige Cookies sind für die Funktion der Website notwendig, während andere uns helfen, die Website zu verbessern und Ihnen personalisierte Inhalte anzuzeigen.',
+    'Wir verwenden Cookies, um dir die bestmögliche Erfahrung auf unserer Website zu bieten. Einige Cookies sind für die Funktion der Website notwendig, während andere uns helfen, die Website zu verbessern und dir personalisierte Inhalte anzuzeigen.',
   'cookies.customize': 'Cookie-Einstellungen anpassen',
   'cookies.essential': 'Notwendige Cookies',
   'cookies.essentialDesc':
@@ -488,8 +488,8 @@ export const de = {
     'Diese Cookies helfen uns zu verstehen, wie Besucher unsere Website nutzen, damit wir sie verbessern können.',
   'cookies.marketing': 'Marketing-Cookies',
   'cookies.marketingDesc':
-    'Diese Cookies werden verwendet, um Werbung anzuzeigen, die für Sie relevant ist.',
-  'cookies.moreInfo': 'Weitere Informationen finden Sie in unserer',
+    'Diese Cookies werden verwendet, um Werbung anzuzeigen, die für dich relevant ist.',
+  'cookies.moreInfo': 'Weitere Informationen findest du in unserer',
   'cookies.privacyLink': 'Datenschutzerklärung',
   'cookies.rejectAll': 'Nur Notwendige',
   'cookies.saveSelection': 'Auswahl speichern',
@@ -1910,7 +1910,7 @@ export const de = {
   // Legal - Privacy
   'legal.privacy.title': 'Datenschutzerklärung',
   'legal.privacy.intro':
-    'Diese Datenschutzerklärung klärt Sie über die Art, den Umfang und Zweck der Verarbeitung von personenbezogenen Daten auf 4mytarot.com auf. Wir halten uns an die Bestimmungen der EU-Datenschutz-Grundverordnung (DSGVO) sowie des Schweizer Datenschutzgesetzes (DSG / revDSG).',
+    'Diese Datenschutzerklärung klärt dich über die Art, den Umfang und Zweck der Verarbeitung von personenbezogenen Daten auf 4mytarot.com auf. Wir halten uns an die Bestimmungen der EU-Datenschutz-Grundverordnung (DSGVO) sowie des Schweizer Datenschutzgesetzes (DSG / revDSG).',
   'legal.privacy.section1': '1. Verantwortliche Stelle',
   'legal.privacy.section2':
     '2. Erhebung und Speicherung personenbezogener Daten',
@@ -1926,14 +1926,14 @@ export const de = {
     'Diese Daten werden für die technische Bereitstellung der Webseite und zur Verbesserung unseres Angebots benötigt.',
   'legal.privacy.section2_2': '2.2 Freiwillig eingegebene Daten',
   'legal.privacy.section2_2_intro':
-    'Bei der Nutzung unserer Legungsfunktion können Sie freiwillig folgende Daten eingeben:',
-  'legal.privacy.section2_2_item1': 'Ihre Frage (Freitextfeld)',
+    'Bei der Nutzung unserer Legungsfunktion kannst du freiwillig folgende Daten eingeben:',
+  'legal.privacy.section2_2_item1': 'Deine Frage (Freitextfeld)',
   'legal.privacy.section2_2_item2':
     'Geburtsdatum (optional, für astrologische Personalisierung)',
   'legal.privacy.section2_2_item3':
     'Kontaktdaten bei Nutzung des Kontaktformulars',
   'legal.privacy.section2_2_outro':
-    'Diese Daten werden nur zur Erbringung des angefragten Dienstes verwendet und nicht dauerhaft gespeichert, sofern Sie nicht registriert sind.',
+    'Diese Daten werden nur zur Erbringung des angefragten Dienstes verwendet und nicht dauerhaft gespeichert, sofern du nicht registriert bist.',
   'legal.privacy.section3': '3. Zweck der Datenverarbeitung',
   'legal.privacy.section3_item1': 'Bereitstellung der Plattform-Funktionen',
   'legal.privacy.section3_item2': 'Personalisierung der Tarot-Legungen',
@@ -1943,8 +1943,8 @@ export const de = {
   'legal.privacy.section3_item5': 'Verbesserung unseres Angebots',
   'legal.privacy.section4': '4. Weitergabe an Dritte',
   'legal.privacy.section4_intro':
-    'Wir geben Ihre personenbezogenen Daten nicht an Dritte weiter, es sei denn:',
-  'legal.privacy.section4_item1': 'Sie haben ausdrücklich eingewilligt',
+    'Wir geben deine personenbezogenen Daten nicht an Dritte weiter, es sei denn:',
+  'legal.privacy.section4_item1': 'Du hast ausdrücklich eingewilligt',
   'legal.privacy.section4_item2': 'Es besteht eine gesetzliche Verpflichtung',
   'legal.privacy.section4_item3':
     'Dies ist zur Erfüllung des Vertrages erforderlich (z.B. Zahlungsabwicklung)',
@@ -1953,29 +1953,29 @@ export const de = {
     'Wir arbeiten mit folgenden Dienstleistern zusammen:',
   'legal.privacy.section5': '5. Cookies',
   'legal.privacy.section5_text1':
-    'Unsere Webseite verwendet Cookies. Cookies sind kleine Textdateien, die auf Ihrem Endgerät gespeichert werden. Sie ermöglichen eine nutzerfreundliche Gestaltung der Webseite.',
+    'Unsere Webseite verwendet Cookies. Cookies sind kleine Textdateien, die auf deinem Endgerät gespeichert werden. Sie ermöglichen eine nutzerfreundliche Gestaltung der Webseite.',
   'legal.privacy.section5_text2':
-    'Sie können die Speicherung von Cookies in Ihren Browsereinstellungen unterbinden. Dies kann jedoch die Funktionalität der Webseite einschränken.',
-  'legal.privacy.section6': '6. Ihre Rechte',
+    'Du kannst die Speicherung von Cookies in deinen Browsereinstellungen unterbinden. Dies kann jedoch die Funktionalität der Webseite einschränken.',
+  'legal.privacy.section6': '6. Deine Rechte',
   'legal.privacy.section6_intro':
-    'Sie haben folgende Rechte bezüglich Ihrer personenbezogenen Daten:',
+    'Du hast folgende Rechte bezüglich deiner personenbezogenen Daten:',
   'legal.privacy.section6_item1':
-    'Auskunftsrecht: Sie können Auskunft über Ihre gespeicherten Daten verlangen',
+    'Auskunftsrecht: Du kannst Auskunft über deine gespeicherten Daten verlangen',
   'legal.privacy.section6_item2':
-    'Berichtigungsrecht: Sie können die Berichtigung unrichtiger Daten verlangen',
+    'Berichtigungsrecht: Du kannst die Berichtigung unrichtiger Daten verlangen',
   'legal.privacy.section6_item3':
-    'Löschungsrecht: Sie können die Löschung Ihrer Daten verlangen',
+    'Löschungsrecht: Du kannst die Löschung deiner Daten verlangen',
   'legal.privacy.section6_item4':
-    'Einschränkung: Sie können die Einschränkung der Verarbeitung verlangen',
+    'Einschränkung: Du kannst die Einschränkung der Verarbeitung verlangen',
   'legal.privacy.section6_item5':
-    'Datenübertragbarkeit: Sie können Ihre Daten in einem übertragbaren Format erhalten',
+    'Datenübertragbarkeit: Du kannst deine Daten in einem übertragbaren Format erhalten',
   'legal.privacy.section6_item6':
-    'Widerspruchsrecht: Sie können der Verarbeitung widersprechen',
+    'Widerspruchsrecht: Du kannst der Verarbeitung widersprechen',
   'legal.privacy.section6_outro':
-    'Zur Ausübung Ihrer Rechte kontaktieren Sie uns bitte unter: datenschutz@4mytarot.com',
+    'Zur Ausübung deiner Rechte kontaktiere uns bitte unter: datenschutz@4mytarot.com',
   'legal.privacy.section7': '7. Datensicherheit',
   'legal.privacy.section7_text':
-    'Wir setzen technische und organisatorische Sicherheitsmassnahmen ein, um Ihre Daten gegen Manipulation, Verlust, Zerstörung oder unbefugten Zugriff zu schützen. Dazu gehört die Verschlüsselung der Datenübertragung mittels SSL/TLS.',
+    'Wir setzen technische und organisatorische Sicherheitsmassnahmen ein, um deine Daten gegen Manipulation, Verlust, Zerstörung oder unbefugten Zugriff zu schützen. Dazu gehört die Verschlüsselung der Datenübertragung mittels SSL/TLS.',
   'legal.privacy.section8': '8. Änderungen dieser Datenschutzerklärung',
   'legal.privacy.section8_text':
     'Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen umzusetzen.',
@@ -1984,12 +1984,12 @@ export const de = {
   'legal.terms.title': 'Allgemeine Geschäftsbedingungen',
   'legal.terms.section1': '1. Geltungsbereich',
   'legal.terms.section1_text':
-    'Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Leistungen, die über die Plattform 4mytarot.com erbracht werden. Mit der Nutzung der Plattform akzeptieren Sie diese AGB.',
+    'Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Leistungen, die über die Plattform 4mytarot.com erbracht werden. Mit der Nutzung der Plattform akzeptierst du diese AGB.',
   'legal.terms.section2': '2. Anbieter',
   'legal.terms.section3': '3. Nutzungsvoraussetzungen',
   'legal.terms.section3_1': '3.1 Mindestalter',
   'legal.terms.section3_1_text':
-    'Die Nutzung der Plattform ist ausschliesslich Personen gestattet, die das 18. Lebensjahr vollendet haben. Mit der Nutzung bestätigen Sie, dass Sie volljährig sind.',
+    'Die Nutzung der Plattform ist ausschliesslich Personen gestattet, die das 18. Lebensjahr vollendet haben. Mit der Nutzung bestätigst du, dass du volljährig bist.',
   'legal.terms.section3_2': '3.2 Nutzungszweck',
   'legal.terms.section3_2_text':
     'Die Plattform dient ausschliesslich zur persönlichen Reflexion und Unterhaltung. Eine kommerzielle Nutzung oder Weiterverbreitung der Inhalte ist ohne schriftliche Genehmigung untersagt.',
@@ -1999,7 +1999,7 @@ export const de = {
     '4mytarot.com bietet automatisierte Tarot-Legungen und astrologisch ergänzte Impulse an. Die Inhalte werden algorithmisch generiert.',
   'legal.terms.section4_2': '4.2 Keine Beratung',
   'legal.terms.section4_2_text':
-    'Die Inhalte stellen keine professionelle Beratung dar. Es handelt sich nicht um medizinische, psychologische, rechtliche oder finanzielle Beratung. Für derartige Anliegen konsultieren Sie bitte qualifizierte Fachpersonen.',
+    'Die Inhalte stellen keine professionelle Beratung dar. Es handelt sich nicht um medizinische, psychologische, rechtliche oder finanzielle Beratung. Für derartige Anliegen wende dich bitte an qualifizierte Fachpersonen.',
   'legal.terms.section4_3': '4.3 Keine Garantien',
   'legal.terms.section4_3_text':
     'Die Tarot-Legungen und astrologischen Impulse stellen keine Vorhersagen oder Garantien dar. Wir übernehmen keine Gewähr für die Richtigkeit, Vollständigkeit oder Eignung der Inhalte für einen bestimmten Zweck.',
@@ -2022,7 +2022,7 @@ export const de = {
     'Das Abonnement kann jederzeit zum Ende des aktuellen Abrechnungszeitraums gekündigt werden. Die Kündigung erfolgt über das Benutzerkonto oder per E-Mail an support@4mytarot.com.',
   'legal.terms.section7': '7. Widerrufsrecht',
   'legal.terms.section7_text':
-    'Für digitale Inhalte, die sofort nach der Bestellung bereitgestellt werden, besteht kein Widerrufsrecht. Mit der Bestellung stimmen Sie dem sofortigen Beginn der Leistungserbringung und dem Verzicht auf Ihr Widerrufsrecht zu.',
+    'Für digitale Inhalte, die sofort nach der Bestellung bereitgestellt werden, besteht kein Widerrufsrecht. Mit der Bestellung stimmst du dem sofortigen Beginn der Leistungserbringung und dem Verzicht auf dein Widerrufsrecht zu.',
   'legal.terms.section8': '8. Haftungsausschluss',
   'legal.terms.section8_intro':
     'Die Nutzung der Plattform erfolgt auf eigene Verantwortung. Wir haften nicht für:',
@@ -2125,14 +2125,14 @@ export const de = {
   'legal.disclaimer.noPredictionsText2': 'Wir übernehmen keine Gewähr für:',
   'legal.disclaimer.noPredictionsItem1': 'Das Eintreten bestimmter Ereignisse',
   'legal.disclaimer.noPredictionsItem2':
-    'Die Richtigkeit der symbolischen Deutungen für Ihre Situation',
+    'Die Richtigkeit der symbolischen Deutungen für deine Situation',
   'legal.disclaimer.noPredictionsItem3':
-    'Die Eignung der Impulse für Ihre persönlichen Entscheidungen',
+    'Die Eignung der Impulse für deine persönlichen Entscheidungen',
   'legal.disclaimer.responsibilityTitle': 'Eigenverantwortung',
   'legal.disclaimer.responsibilityText1':
-    'Die Nutzung dieser Plattform erfolgt auf eigene Verantwortung. Jede Entscheidung, die Sie auf Basis der erhaltenen Impulse treffen, liegt in Ihrer alleinigen Verantwortung.',
+    'Die Nutzung dieser Plattform erfolgt auf eigene Verantwortung. Jede Entscheidung, die du auf Basis der erhaltenen Impulse triffst, liegt in deiner alleinigen Verantwortung.',
   'legal.disclaimer.responsibilityText2':
-    'Bei ernsthaften Lebensproblemen, gesundheitlichen Beschwerden oder psychischen Belastungen wenden Sie sich bitte an qualifizierte Fachpersonen.',
+    'Bei ernsthaften Lebensproblemen, gesundheitlichen Beschwerden oder psychischen Belastungen wende dich bitte an qualifizierte Fachpersonen.',
   'legal.disclaimer.liabilityTitle': 'Haftungsbeschränkung',
   'legal.disclaimer.liabilityIntro':
     'Der Betreiber von 4mytarot.com haftet nicht für Schäden jeglicher Art, die durch die Nutzung der Plattform oder die Anwendung der erhaltenen Impulse entstehen. Dies gilt insbesondere für:',
@@ -2145,10 +2145,10 @@ export const de = {
     'Berufliche oder geschäftliche Konsequenzen',
   'legal.disclaimer.ageTitle': 'Altersbeschränkung',
   'legal.disclaimer.ageText':
-    'Die Nutzung von 4mytarot.com ist nur Personen gestattet, die das 18. Lebensjahr vollendet haben. Mit der Nutzung bestätigen Sie, dass Sie volljährig sind.',
+    'Die Nutzung von 4mytarot.com ist nur Personen gestattet, die das 18. Lebensjahr vollendet haben. Mit der Nutzung bestätigst du, dass du volljährig bist.',
   'legal.disclaimer.agreementTitle': 'Einverständnis',
   'legal.disclaimer.agreementText':
-    'Mit der Nutzung von 4mytarot.com erklären Sie, dass Sie diesen Haftungsausschluss gelesen und verstanden haben und ihm zustimmen.',
+    'Mit der Nutzung von 4mytarot.com erklärst du, dass du diesen Haftungsausschluss gelesen und verstanden hast und ihm zustimmst.',
 
   // NotFound Page
   'notFound.title': '404',
@@ -3591,10 +3591,10 @@ export const de = {
   // Contact Error Messages
   'contact.error.rateLimit': 'Zu viele Anfragen',
   'contact.error.rateLimitDescription':
-    'Bitte warten Sie einen Moment, bevor Sie erneut senden.',
+    'Bitte warte einen Moment, bevor du erneut sendest.',
   'contact.error.title': 'Fehler beim Senden',
   'contact.error.description':
-    'Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.',
+    'Deine Nachricht konnte nicht gesendet werden. Bitte versuche es später erneut.',
 
   // Theme
   'theme.light': 'Hell',
@@ -3627,7 +3627,7 @@ export const de = {
     'Alle Tarot-Lesungen und astrologischen Inhalte auf dieser Website dienen ausschließlich der Unterhaltung und persönlichen Reflexion. Sie bieten keine garantierten Vorhersagen oder Lebensberatung.',
   'adsDisclaimer.noAdvice.title': 'Keine professionelle Beratung',
   'adsDisclaimer.noAdvice.text':
-    'Unsere Inhalte ersetzen keine professionelle medizinische, psychologische, rechtliche oder finanzielle Beratung. Bei ernsthaften Anliegen wenden Sie sich bitte an qualifizierte Fachpersonen.',
+    'Unsere Inhalte ersetzen keine professionelle medizinische, psychologische, rechtliche oder finanzielle Beratung. Bei ernsthaften Anliegen wende dich bitte an qualifizierte Fachpersonen.',
   'adsDisclaimer.noPredictions.title': 'Keine garantierten Vorhersagen',
   'adsDisclaimer.noPredictions.text':
     'Wir machen keine Behauptungen über die Fähigkeit, die Zukunft vorherzusagen oder übernatürliche Fähigkeiten zu besitzen. Tarot ist ein Werkzeug zur Selbstreflexion, keine Wahrsagerei.',
@@ -4509,7 +4509,7 @@ export const de = {
   'admin.tarotVariants.generatedCodeDescription': "Kopiere diesen Code und ersetze den Inhalt von",
   'admin.tarotVariants.generationCompleted': "Generation abgeschlossen",
   'admin.tarotVariants.generationFinished': "Generierung abgeschlossen",
-  'admin.tarotVariants.generatorDescription': "Generiert 3 Textvarianten für alle 78 Tarotkarten mit Lovable AI. Wählen Sie die Zielsprache und starten Sie die Generierung.",
+  'admin.tarotVariants.generatorDescription': "Generiert 3 Textvarianten für alle 78 Tarotkarten mit Lovable AI. Wähle die Zielsprache und starte die Generierung.",
   'admin.tarotVariants.generatorTitle': "Tarot Textvarianten Generator",
   'admin.tarotVariants.languageDe': "Deutsch",
   'admin.tarotVariants.languageDeDescription': "Generiert neue Varianten für de.ts",

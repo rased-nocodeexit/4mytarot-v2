@@ -1,5 +1,5 @@
 ---
-title: Ay Tarot Kartı: Duygular, Evet mi Hayır mı ve Ters Aşk
+title: Ay Kartı: Duygular, Evet mi Hayır mı ve Ters Aşk Anlamı
 metaDescription: Ay kartı evet/hayır sorularında hayıra yakındır. Duygular olarak ne anlattığını ve ters Ay'ın aşkta sisin dağılmasını nasıl gösterdiğini oku.
 ---
 ## Ay kartının sembolleri
@@ -12,7 +12,7 @@ Her öğenin ayrı bir payı vardır. Köpek evcilleşmiş, kurt ise vahşi tara
 
 Ters Ay aşkta çoğu zaman sisin yavaş yavaş dağıldığı bir anı anlatır. İlişkide uzun süredir sorulamayan bir soru nihayet dile gelir: "Telefonun neden hep sessizde?" ya da "Biz gerçekte nereye gidiyoruz?" gibi. Açıklık rahatlatır ama ilk anda tedirgin de edebilir, çünkü artık tahminler yerine gerçek cevaplarla uğraşmak gerekir. Çiftler için kart, kıskançlık ya da güvensizlik üzerine kurulan senaryoların ne kadarının gerçeğe, ne kadarının korkuya dayandığını ayırma fırsatıdır.
 
-Bekarlar için ters Ay, birini kafanda idealleştirdiğin bir dönemin kapandığına işaret edebilir. Mesajlaşırken büyüttüğün kişi, yüz yüze görüştüğünde bambaşka biri çıkabilir; bu bir yıkımdan çok, gerçekçi bir başlangıç noktasıdır. Kartın düz hâlinin ilişkilere etkisini [Ay kartının aşk anlamı: gizem, sezgi ve yanılsamalar](/tr/rehber/kartlar/ay-tarot-ask/) yazısında bulabilirsin.
+Bekârlar için ters Ay, birini kafanda idealleştirdiğin bir dönemin kapandığına işaret edebilir. Mesajlaşırken büyüttüğün kişi, yüz yüze görüştüğünde bambaşka biri çıkabilir; bu bir yıkımdan çok, gerçekçi bir başlangıç noktasıdır. Kartın düz hâlinin ilişkilere etkisini [Ay kartının aşk anlamı: gizem, sezgi ve yanılsamalar](/tr/rehber/kartlar/ay-tarot-ask/) yazısında bulabilirsin.
 
 ## Ay kartı duygular olarak
 

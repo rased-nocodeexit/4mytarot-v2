@@ -16,7 +16,7 @@ Si estás sin pareja, puede mostrar cansancio tras muchas citas sin chispa y la 
 
 ## Siete de Oros como sentimientos
 
-Si preguntas qué siente alguien por ti y aparece el Siete de Oros, la carta suele describir un interés que se toma su tiempo. Esa persona ha puesto algo en la relación y ahora observa cómo responde: no es indiferencia, es cautela. Le importa no equivocarse y prefiere que las cosas maduren antes de hablar de futuro. Puede parecer distante, cuando en realidad está evaluando si lo vuestro tiene raíces.
+Si preguntas qué siente alguien por ti y aparece el Siete de Oros, la carta suele describir un interés que se toma su tiempo. Esa persona ha puesto algo en la relación y ahora observa cómo responde: no es indiferencia, es cautela. Le importa no equivocarse y prefiere que las cosas maduren antes de hablar de futuro. Puede parecer distante, cuando en realidad está evaluando si la relación tiene raíces.
 
 Invertida, la carta puede indicar que la persona se impacienta, duda de que merezca la pena o siente que ha invertido más de lo que recibe. Úsalo como una tendencia sobre la que reflexionar, no como una certeza: solo esa persona puede contarte lo que siente de verdad.
 

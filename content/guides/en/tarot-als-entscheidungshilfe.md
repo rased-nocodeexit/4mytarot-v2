@@ -1,6 +1,6 @@
 ---
 title: Tarot Spread for Decision Making: Yes/No & Two Options
-metaDescription: How to use tarot for decision making: a simple decision spread, a two-option layout, yes or no tarot, and how to phrase questions that bring clarity.
+metaDescription: How to use tarot for decision making: a simple decision spread, a two-option spread, yes or no tarot, and how to phrase questions that bring clarity.
 ---
 A tarot spread for decision making will not tell you which option is right, but it can show you what you are weighing, what you are avoiding and what matters most to you. Used that way, tarot becomes a decision-making tool: a structured conversation with yourself, prompted by images. This guide shows how to phrase a good question, two spreads you can use (one for a single choice, one for two options), what yes or no tarot can and cannot do, and how to turn a reading into an actual next step.
 
@@ -23,7 +23,7 @@ Some questions that tend to work well: "What am I not seeing about this choice?"
 
 ## Yes or No Tarot: How It Works and Its Limits
 
-Sometimes you just want a quick tendency. In [yes or no tarot](/en/yes-no-tarot/) you ask a closed question and draw one card, which is read as leaning toward yes, no or maybe. Bright, forward-moving cards such as The Sun or the Six of Wands usually count as yes; cards of loss or blockage such as the Ten of Swords lean toward no; ambiguous cards land on maybe.
+Sometimes you just want a quick read on a question. In [yes or no tarot](/en/yes-no-tarot/) you ask a closed question and draw one card, which is read as leaning toward yes, no or maybe. Bright, forward-moving cards such as The Sun or the Six of Wands usually count as yes; cards of loss or blockage such as the Ten of Swords lean toward no; ambiguous cards land on maybe.
 
 This is useful in one specific way: notice your reaction. If you draw a "no" and feel relief, that tells you something. If you draw a "yes" and immediately want to draw again, that tells you something too. What a single card cannot do is carry the weight of a big decision. Use it as a gut check, not a verdict. If you would rather have one card with a short personal message, the [free first card](/en/first-card/) lets you choose the topic "decision & life path".
 
@@ -68,21 +68,21 @@ A reading that ends with "interesting" changes nothing. After you lay the cards,
 2. What do I now know that I did not admit to myself before?
 3. What is one thing I will do in the next seven days?
 
-The step can be small: ask a colleague a direct question, check your budget, sleep on it for two more nights. If you want a lighter prompt while the decision is still open, a [daily card](/en/daily-card/) can keep the question in view without turning it into an obsession.
+The step can be small: ask a colleague a direct question, check your budget, sleep on it for two more nights. If you want a lighter prompt while the decision is still open, a [card of the day](/en/daily-card/) can keep the question in view without turning it into an obsession.
 
 ## When Not to Rely on Tarot
 
-Some decisions need more than reflection. Do not let a reading decide on medical treatment, legal steps, large investments or anything involving your safety. If you feel pressured, exhausted or in crisis, talk to a qualified professional or someone you trust first. And if you notice you are drawing cards again and again on the same question, take that as a sign that the problem is not a lack of information but fear of choosing. The guide on [when tarot is helpful and when not](/en/guide/tarot-grenzen-nutzen/) goes into this in more detail.
+Some decisions need more than reflection. Do not let a reading decide on medical treatment, legal steps, large investments or anything involving your safety. If you feel pressured, exhausted or in crisis, talk to a qualified professional or someone you trust first. And if you notice you are drawing cards again and again for the same question, take that as a sign that the problem is not a lack of information but fear of choosing. The guide on [when tarot helps and when it doesn't](/en/guide/tarot-grenzen-nutzen/) goes into this in more detail.
 
 ## Frequently Asked Questions
 
 ### What is the best tarot spread for a decision?
 
-For a single choice, a four-card spread (situation, blind spot, what matters, next step) is usually enough. For two clear options, a five-card layout with one card in the center and two cards for each path works well. More cards rarely add clarity; they usually add noise.
+For a single choice, a four-card spread (situation, blind spot, what matters, next step) is usually enough. For two clear options, a five-card spread with one card in the center and two cards for each path works well. More cards rarely add clarity; they usually add noise.
 
 ### Is yes or no tarot accurate?
 
-It is not accurate in the sense of predicting outcomes, because the card is drawn at random. It is useful as a mirror: your reaction to a yes or a no often shows you what you were hoping for. Treat the answer as a tendency to think about, not as a ruling.
+It is not accurate in the sense of predicting outcomes, because the card is drawn at random. It is useful as a mirror: your reaction to a yes or a no often shows you what you were hoping for. Treat the answer as a leaning to think about, not as a ruling.
 
 ### How do you ask tarot about two options?
 

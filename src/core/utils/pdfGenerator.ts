@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { cleanText, drawEmoji, drawEmojiText } from '@core/utils/pdfUtils';
+import { cleanText, drawEmoji, drawEmojiText, pdfDateLocale } from '@core/utils/pdfUtils';
+import { quoteText } from '@core/i18n/quotes';
 import { TarotCardData, getLocalizedSuitName } from '@core/data/tarotDeck';
 import { TarotCardTranslationResolved } from '@core/data/tarotTranslations';
 import { cardImages } from '@core/data/tarotCardImages';
@@ -207,7 +208,7 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
   yPos += 12;
 
   // Date
-  const dateStr = new Date().toLocaleDateString(language === 'de' ? 'de-DE' : language === 'en' ? 'en-US' : language, {
+  const dateStr = new Date().toLocaleDateString(pdfDateLocale(language), {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -424,7 +425,7 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
 
   pdf.setFontSize(11);
   pdf.setTextColor(...textLight);
-  const questionLines = pdf.splitTextToSize(`"${question}"`, contentWidth - 10);
+  const questionLines = pdf.splitTextToSize(quoteText(language, question), contentWidth - 10);
   pdf.text(questionLines, margin + 5, yPos + 15);
   yPos += 30;
 
@@ -614,7 +615,7 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
   pdf.setTextColor(...textLight);
   pdf.setFont('helvetica', 'normal');
 
-  const summaryText = t('legung.result.summaryConclusion') + ` "${topic}".`;
+  const summaryText = `${t('legung.result.summaryConclusion')} ${quoteText(language, topic)}.`;
   const summaryLines = pdf.splitTextToSize(summaryText, contentWidth - 10);
   pdf.text(summaryLines.slice(0, 3), margin + 5, yPos + 20);
 
@@ -765,7 +766,7 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
   pdf.setFontSize(9);
   pdf.setTextColor(...textLight);
   pdf.setFont('helvetica', 'italic');
-  const impulseText = `"${closingImpulseText || t('legung.result.closingImpulse.general')}"`;
+  const impulseText = quoteText(language, closingImpulseText || t('legung.result.closingImpulse.general'));
   const impulseLines = pdf.splitTextToSize(impulseText, contentWidth - 60);
   pdf.text(impulseLines.slice(0, 2), pageWidth / 2, yPos + 20, { align: 'center' });
 

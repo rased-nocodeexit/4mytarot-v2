@@ -40,7 +40,7 @@ Horoz'un sabit elementi metal, enerjisi yin'dir. Her Horoz yılı ise yılın so
 
 ### 2026 Ateş Atı Yılında Horoz
 
-Ateş Atı Yılı 17 Şubat 2026'da başladı ve 6 Şubat 2027'de Ateş Keçisi Yılı'na devredecek. Sitede At, Horoz için zorlayıcı burçlar arasında yer alır. Bu bir uyarı değil, bir farkındalık noktasıdır: At'ın spontane ve plansız enerjisi, düzen seven Horoz'a zaman zaman kaotik gelebilir. Kendine şunu sorabilirsin: Her şeyi kontrol edemediğim durumlarda nasıl daha esnek olabilirim? Batı burcunla birlikte bir bakış için [Doğu-Batı uyumluluk analizini](/tr/uyumluluk-analizi/), batı burçlarına genel bir bakış için ise [12 burç işareti](/tr/burc-isaretleri/) sayfasını inceleyebilirsin.
+Ateş Atı Yılı 17 Şubat 2026'da başladı ve 6 Şubat 2027'de Ateş Keçisi Yılı'na devredecek. Sitede At, Horoz için zorlayıcı burçlar arasında yer alır. Bu bir uyarı değil, bir farkındalık noktasıdır: At'ın spontane ve plansız enerjisi, düzen seven Horoz'a zaman zaman kaotik gelebilir. Kendine şunu sorabilirsin: Her şeyi kontrol edemediğim durumlarda nasıl daha esnek olabilirim? Batı burcunla birlikte bir bakış için [Doğu-Batı uyumluluk analizini](/tr/uyumluluk-analizi/), Batı burçlarına genel bir bakış için ise [12 burç](/tr/burc-isaretleri/) sayfasını inceleyebilirsin.
 
 ### 2027 Ateş Keçisi Yılında Horoz
 

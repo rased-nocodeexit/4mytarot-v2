@@ -1,12 +1,12 @@
 ---
 title: Chinese Zodiac Dog: Personality, Love and Years
-metaDescription: The Chinese zodiac Dog explained: loyal and fair-minded character, worry and distrust, love matches, work and money, all Dog years from 1934 to 2030 and the Dog in 2026.
+metaDescription: The Chinese zodiac Dog: loyal, fair-minded character, worry and distrust, love matches, career, all Dog years from 1934 to 2030, and the Dog in 2026 and 2027.
 ---
 The Dog is the Chinese zodiac's guardian: loyal, honest and deeply committed to fairness. People born in Dog years tend to stand by the people they love and the values they believe in, even when that is not the easy choice.
 
 ### Character and strengths
 
-Dogs are the friends who show up. When you are ill, the Dog brings soup; when someone is treated unfairly at work, the Dog is the one who raises it at the meeting. They have a strong moral compass and little patience for hypocrisy, and they would rather say an uncomfortable truth than keep up a pleasant pretence.
+Dogs are the friends who show up. When you are sick, the Dog brings soup; when someone is treated unfairly at work, the Dog is the one who raises it at the meeting. They have a strong moral compass and little patience for hypocrisy, and they would rather say an uncomfortable truth than keep up a pleasant pretense.
 
 Strengths that define many Dogs:
 
@@ -17,7 +17,7 @@ Strengths that define many Dogs:
 
 ### Worry, suspicion and self-doubt
 
-Because Dogs care so much, they also worry a lot. A Dog may lie awake thinking about a friend's problem or a mistake at work, imagining what could go wrong. Their protective instinct can turn into suspicion, especially towards new people or situations, and they may take a long time to trust.
+Because Dogs care so much, they also worry a lot. A Dog may lie awake thinking about a friend's problem or a mistake at work, imagining what could go wrong. Their protective instinct can turn into suspicion, especially toward new people or situations, and they may take a long time to trust.
 
 Dogs can also be quite critical, of others and of themselves, and they sometimes see the world in black and white. A useful practice for this sign is to separate real dangers from imagined ones, perhaps by writing worries down and asking which of them can actually be acted on today.
 
@@ -59,7 +59,7 @@ The Fire Horse year started on 17 February 2026 and lasts until the Fire Goat ye
 
 The Fire Goat year runs from 6 February 2027 to 25 January 2028, following a Horse year ruled by one of the Dog's best matches. The new year is more complex for you. In Chinese tradition, the Dog belongs, together with the Ox and the Goat, to a "punishment" group, a relation associated with friction, misunderstandings and lessons that tend to come through difficulty. This page also lists the Goat among the Dog's harder matches, mostly because frankness and sensitivity do not always meet easily.
 
-None of this is a forecast. It simply points to a theme: your honest, sometimes critical style may meet a year that values softness and harmony. Where the Dog tends to see situations in black and white, the Goat year leans towards nuance, moods and compromise.
+None of this is a forecast. It simply points to a theme: your honest, sometimes critical style may meet a year that values softness and harmony. Where the Dog tends to see situations in black and white, the Goat year leans toward nuance, moods and compromise.
 
 In relationships, the year may ask you to temper truth with gentleness. You do not need to stop being honest, but you might think about how and when you say difficult things, especially to more sensitive people. At work, fairness remains your compass; the Goat year's focus on cooperation can turn your sense of justice into quiet mediation rather than open confrontation. Keep an eye on worry, too. A year described in tradition as tense can feed anxious thoughts, so it is worth separating real concerns from imagined ones, as suggested above.
 

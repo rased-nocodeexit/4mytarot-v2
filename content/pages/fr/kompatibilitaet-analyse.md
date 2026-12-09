@@ -1,14 +1,14 @@
 ---
-title: Analyse de compatibilité Est-Ouest : signes occidentaux et chinois
+title: Compatibilité Est-Ouest : signes astrologiques et chinois
 metaDescription: Comment l'analyse de compatibilité Est-Ouest combine signe solaire, signe lunaire et signe chinois de deux personnes, et comment lire le résultat avec recul.
 ---
 L'analyse de compatibilité Est-Ouest réunit deux traditions astrologiques pour un même couple. Pour chaque personne, tu entres la date de naissance (l'heure est facultative) ; l'analyse en déduit le signe solaire et le signe lunaire occidentaux, ainsi que le signe du zodiaque chinois, puis compare les deux profils. Le résultat combine ces couches en une vue d'ensemble, avec un onglet pour la partie occidentale et un autre pour la partie chinoise.
 
 ### La couche occidentale : signe solaire et signe lunaire
 
-Le signe solaire est défini par la position du Soleil à la naissance. La comparaison regarde son **élément** (feu, terre, air, eau) et son **mode** (cardinal, fixe, mutable). Feu et air, terre et eau se complètent traditionnellement bien ; deux signes fixes risquent le bras de fer. Le détail de ces règles se trouve dans la [comparaison des signes du zodiaque](/fr/comparaison-signes/).
+Le signe solaire est défini par la position du Soleil à la naissance. La comparaison tient compte de son **élément** (feu, terre, air, eau) et son **mode** (cardinal, fixe, mutable). Feu et air, terre et eau se complètent traditionnellement bien ; deux signes fixes risquent le bras de fer. Le détail de ces règles se trouve dans la [comparaison des signes du zodiaque](/fr/comparaison-signes/).
 
-Le signe lunaire décrit en astrologie la part émotionnelle : ce dont chacun a besoin pour se sentir en sécurité. La Lune change de signe environ tous les deux jours et demi, c'est pourquoi l'heure de naissance compte. Sans elle, le signe lunaire n'est qu'une estimation. Tu peux lire le portrait de chaque Lune dans les [signes lunaires](/fr/signes-lunaires/).
+Le signe lunaire décrit en astrologie la part émotionnelle : ce dont chacun a besoin pour se sentir en sécurité. La Lune change de signe environ tous les deux jours et demi, c'est pourquoi l'heure de naissance compte. Sans elle, le signe lunaire n'est qu'une estimation. Tu trouveras le portrait de chaque signe lunaire dans les [signes lunaires](/fr/signes-lunaires/).
 
 ### La couche chinoise : animal et élément
 
@@ -16,7 +16,7 @@ Le signe chinois dépend de l'année de naissance, avec un changement d'année a
 
 ### Comment les couches se combinent
 
-Les deux traditions ne disent pas forcément la même chose, et c'est justement intéressant. Un exemple : une personne Taureau née en mai 1990 (Cheval de Métal) et une personne Scorpion née en novembre 1984 (Rat de Bois). Côté occidental, terre et eau se complètent, même si deux signes fixes peuvent se montrer têtus. Côté chinois, Rat et Cheval forment une opposition classique. Le score global fait la synthèse, mais l'essentiel est dans le détail : les deux couches parlent ici de stabilité d'un côté et de rythmes différents de l'autre.
+Les deux traditions ne disent pas forcément la même chose, et c'est justement ce qui est intéressant. Un exemple : une personne Taureau née en mai 1990 (Cheval de Métal) et une personne Scorpion née en novembre 1984 (Rat de Bois). Côté occidental, terre et eau se complètent, même si deux signes fixes peuvent se montrer têtus. Côté chinois, Rat et Cheval forment une opposition classique. Le score global fait la synthèse, mais l'essentiel est dans le détail : les deux couches parlent ici de stabilité d'un côté et de rythmes différents de l'autre.
 
 Quand les deux traditions vont dans le même sens, par exemple deux signes de feu qui sont aussi Singe et Dragon, le thème commun ressort plus nettement. Quand elles se contredisent, la question devient : dans quelles situations vivons-nous plutôt l'harmonie, et dans lesquelles plutôt la friction ?
 

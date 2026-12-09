@@ -1,6 +1,6 @@
 ---
 title: Chinese Zodiac Goat: Personality, Love and Years
-metaDescription: The Chinese zodiac Goat in depth: gentle, creative character, worry and indecision, love matches, work and money, all Goat years from 1931 to 2027 and the Goat in 2026.
+metaDescription: The Chinese zodiac Goat: gentle, creative character, worry and indecision, love matches, career, Goat years from 1931 to 2027, and the Goat in 2026 and 2027.
 ---
 The Goat, sometimes also called the Sheep, is the Chinese zodiac's gentle artist. People born in Goat years tend to be kind, imaginative and deeply sensitive to their surroundings, and they bring softness and creativity to the people around them.
 
@@ -10,7 +10,7 @@ Goats feel their way through life. They notice when a friend is sad before it is
 
 Typical Goat strengths:
 
-- **Compassion:** they offer comfort without judgement.
+- **Compassion:** they offer comfort without judgment.
 - **Creativity:** Goats have a strong imagination and a feel for beauty and atmosphere.
 - **Peacefulness:** they prefer cooperation to competition and help groups get along.
 - **Adaptability:** a Goat can make itself at home in many different settings.
@@ -23,7 +23,7 @@ Goats can also slip into a passive role, letting circumstances decide instead of
 
 ### Love and relationships
 
-Goats are tender, devoted and romantic partners. They value closeness, shared rituals and a peaceful home, and they show love through care: a favourite meal, a handwritten note, a quiet evening together. They need a partner who offers emotional security and does not mistake their gentleness for weakness.
+Goats are tender, devoted and romantic partners. They value closeness, shared rituals and a peaceful home, and they show love through care: a favorite meal, a handwritten note, a quiet evening together. They need a partner who offers emotional security and does not mistake their gentleness for weakness.
 
 The site lists the [Rabbit](/en/chinese-zodiac/rabbit/), the [Horse](/en/chinese-zodiac/horse/) and the [Pig](/en/chinese-zodiac/pig/) as the Goat's best matches. The Rabbit shares the Goat's sensitivity and sense of beauty, so the two understand each other almost without words. The Horse brings energy, courage and direction, while the Goat offers a warm place to come home to. The Pig's generosity and easygoing nature make daily life together comfortable and kind.
 
@@ -53,13 +53,13 @@ Every Chinese year begins with Chinese New Year, which falls between 21 January 
 
 ### The Goat in 2026, the Year of the Fire Horse
 
-The Fire Horse year began on 17 February 2026 and leads directly into the Goat's own year: the Fire Goat year starts on 6 February 2027. On this site the Horse is one of the Goat's best matches, so the year's energy can feel supportive, even if its pace is quicker than the Goat's own. It may be a good time to borrow some of the Horse's courage for a creative plan you have been holding back. Ask yourself what you would start if you trusted yourself a little more. For a combined view with your western sign, try the [East-West compatibility analysis](/en/compatibility-analysis/).
+The Fire Horse year began on 17 February 2026 and leads directly into the Goat's own year: the Fire Goat year starts on 6 February 2027. On this site the Horse is one of the Goat's best matches, so the year's energy can feel supportive, even if its pace is quicker than the Goat's own. It may be a good time to borrow some of the Horse's courage for a creative plan you have been holding back. Ask yourself what you would start if you trusted yourself a little more. For a combined view with your Western sign, try the [East-West compatibility analysis](/en/compatibility-analysis/).
 
 ### The Goat in the Year of the Fire Goat 2027
 
 From 6 February 2027 to 25 January 2028, the Goat returns to its own year, this time as a Fire Goat, sixty years after the Fire Goat year of 1967. In Chinese tradition, a year of your own sign is called "ben ming nian". It is not seen as automatically lucky; instead, it is traditionally treated as a year to move carefully, to take stock and to avoid unnecessary risks. One well-known custom is to wear something red during your own year, such as a red thread, a scarf or red socks. You can enjoy that custom for its symbolism without expecting it to change events.
 
-For a sign that already tends to worry, the idea of a careful year can sound heavy. It can also be read as permission to slow down, look after yourself and make decisions in your own time. The qualities of the year, harmony, creativity, care and home, are your own qualities, which makes 2027 a year of recognising yourself.
+For a sign that already tends to worry, the idea of a careful year can sound heavy. It can also be read as permission to slow down, look after yourself and make decisions in your own time. The year's qualities (harmony, creativity, care and home) are your own, which makes 2027 a year of recognizing yourself.
 
 In love and close relationships, it could be a time to notice whether you give more care than you receive, and to ask clearly for what you need. At work, rather than waiting for others to decide for you, you might use the year to make one clear choice about a creative project and stand by it, as this page suggests. To protect your sensitivity, simple structures help: enough sleep, a calm place at home and fewer commitments that drain you.
 

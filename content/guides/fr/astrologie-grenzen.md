@@ -34,7 +34,7 @@ Si l'astrologie ne prédit rien, pourquoi tant de descriptions semblent-elles é
 
 Les phrases efficaces ont toutes la même forme : « Tu peux te montrer sociable, mais tu as aussi besoin de moments de solitude. » « Tu as un potentiel que tu n'exploites pas encore pleinement. » Elles s'appliquent à presque tout le monde. Ajoute à cela le biais de confirmation – on retient ce qui colle et on oublie le reste – et l'impression de justesse s'explique sans aucune influence des astres.
 
-Le connaître ne gâche rien. Au contraire, cela te permet de lire un portrait de [signe du zodiaque](/fr/signes-zodiacaux/) en te demandant : « Qu'est-ce qui me ressemble vraiment, et qu'est-ce qui conviendrait à n'importe qui ? »
+Connaître cet effet ne gâche rien. Au contraire, cela te permet de lire un portrait de [signe du zodiaque](/fr/signes-zodiacaux/) en te demandant : « Qu'est-ce qui me ressemble vraiment, et qu'est-ce qui conviendrait à n'importe qui ? »
 
 ## Ce que l'astrologie peut apporter
 
@@ -73,4 +73,4 @@ Non. Aucune étude contrôlée n'a montré une capacité de prédiction supérie
 
 ### Quelle différence avec l'astronomie ?
 
-L'astronomie est une science qui étudie les astres comme objets physiques, par l'observation et la mesure. L'astrologie donne un sens symbolique à leur position pour la vie humaine. Les deux partagent une histoire commune, mais plus la même méthode.
+L'astronomie est une science qui étudie les astres comme objets physiques, par l'observation et la mesure. L'astrologie donne un sens symbolique à leur position pour la vie humaine. Les deux ont une histoire commune, mais plus la même méthode.

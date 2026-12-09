@@ -1,5 +1,5 @@
 ---
-title: Quattro di Bastoni tarocchi: casa, sentimenti e sì o no
+title: Quattro di Bastoni nei tarocchi: casa, sentimenti e sì o no
 metaDescription: Il Quattro di Bastoni risponde sì. Cosa rivela come sentimenti e come persona, e cosa dice rovesciato in amore su convivenza, famiglia e feste rimandate.
 ---
 ## Simbolismo del Quattro di Bastoni
@@ -12,7 +12,7 @@ I quattro bastoni disegnano una specie di portale: non un muro che chiude, ma un
 
 Rovesciato, il Quattro di Bastoni in amore riguarda spesso la casa e chi la abita. Una coppia può ritrovarsi a convivere senza aver mai parlato davvero di come dividere spazi, tempi e spese, oppure uno dei due può sentirsi ospite nella casa dell'altro. Altre volte la festa che doveva sancire un passo importante, che sia una convivenza, un fidanzamento o un matrimonio, viene rimandata o vissuta con un velo di tensione, magari per le aspettative delle famiglie. La carta non dice che il legame sia fragile; dice che le fondamenta meritano attenzione prima di aggiungere un altro piano.
 
-Per i single, la carta capovolta può indicare un periodo in cui ci si sente fuori posto nel proprio giro di amici, o in cui si rimanda l'amore finché "tutto il resto" non sarà sistemato. Un piccolo passo concreto, come invitare qualcuno a casa tua invece di aspettare l'occasione perfetta, può riaprire la porta. Il significato dritto è approfondito nella guida al [Quattro di Bastoni in amore](/it/guida/carte/quattro-di-bastoni-tarot-amore/).
+Per i single, la carta rovesciata può indicare un periodo in cui ci si sente fuori posto nel proprio giro di amici, o in cui si rimanda l'amore finché "tutto il resto" non sarà sistemato. Un piccolo passo concreto, come invitare qualcuno a casa tua invece di aspettare l'occasione perfetta, può riaprire la porta. Il significato dritto è approfondito nella guida al [Quattro di Bastoni in amore](/it/guida/carte/quattro-di-bastoni-tarot-amore/).
 
 ## Quattro di Bastoni come sentimenti
 

@@ -4,7 +4,7 @@ metaDescription: The Fool leans towards yes. Read what it says as feelings, as a
 ---
 ## The Fool symbolism: what the card shows
 
-The Fool carries the number 0 in the classic Rider-Waite-Smith deck, and Pamela Colman Smith's 1909 drawing makes that zero feel like a held breath. A young traveller stands at the very edge of a cliff, face turned up towards a bright sun in a yellow sky, apparently not watching where the next step will land. Over one shoulder hangs a small bundle tied to a staff; the other hand holds a white rose. A little white dog jumps at the traveller's heels, and far in the background rise snow-covered mountains.
+The Fool carries the number 0 in the classic Rider-Waite-Smith deck, and Pamela Colman Smith's 1909 drawing makes that zero feel like a held breath. A young traveler stands at the very edge of a cliff, face turned up towards a bright sun in a yellow sky, apparently not watching where the next step will land. Over one shoulder hangs a small bundle tied to a staff; the other hand holds a white rose. A little white dog jumps at the traveler's heels, and far in the background rise snow-covered mountains.
 
 Taken piece by piece, the scene is a portrait of readiness. The bundle is small: whatever is needed has been packed light. The white rose suggests an openness that disappointment has not yet tested. The dog is often read as instinct, either warning or cheering, and the image leaves that question open. The distant peaks hint at the hard climbs that belong to any real journey. And the zero places The Fool outside the numbered sequence, in the moment just before the first step, when everything is still possible.
 
@@ -12,7 +12,7 @@ Taken piece by piece, the scene is a portrait of readiness. The bundle is small:
 
 Reversed, The Fool in love tends to describe a leap that is either postponed forever or taken without looking at all. In a couple, that might be the trip you keep planning but never book, or the idea of moving in together that comes up every few months and is then quietly dropped. Sometimes the card points the other way: one of you makes big decisions, such as quitting a job or adopting a dog, without really asking the other.
 
-For singles, the reversed Fool often shows up as hesitation dressed as caution. You open the dating app, write three messages and delete them unsent. Or you rush into something intense with someone you hardly know, just to escape the waiting. The card is no verdict; it simply asks which habit is yours right now. How the upright card colours a fresh romance is covered in [The Fool in love and relationships](/en/guide/cards/the-fool-tarot-love/).
+For singles, the reversed Fool often shows up as hesitation dressed as caution. You open the dating app, write three messages and delete them unsent. Or you rush into something intense with someone you hardly know, just to escape the waiting. The card is not a verdict; it simply asks which habit is yours right now. How the upright card colors a fresh romance is covered in [The Fool in love and relationships](/en/guide/cards/the-fool-tarot-love/).
 
 ## The Fool as feelings
 
@@ -22,7 +22,7 @@ Reversed, the card hints at feelings held back by a fear of being tied down, or 
 
 ## The Fool: yes or no?
 
-**Yes**. The Fool says yes, and it says it most clearly to questions about starting: "Should I apply?", "Should I take the trip?", "Should I say hello first?" The card belongs to the open road, and its energy favours movement over endless preparation. What it does not promise is a smooth landing; it supports the step, not a guaranteed outcome. Reversed, the yes stays, but it comes with a check: have you packed what you truly need, and are you heading towards something rather than running away? To put your own question to a single card, try the [yes or no tarot](/en/yes-no-tarot/).
+**Yes** – The Fool says yes, and it says it most clearly to questions about starting: "Should I apply?", "Should I take the trip?", "Should I say hello first?" The card belongs to the open road, and its energy favors movement over endless preparation. What it does not promise is a smooth landing; it supports the step, not a guaranteed outcome. Reversed, the yes stays, but it comes with a check: have you packed what you truly need, and are you heading towards something rather than running away? To put your own question to a single card, try the [yes or no tarot](/en/yes-no-tarot/).
 
 ## The Fool as your card of the day
 
@@ -54,7 +54,7 @@ Mostly good, though people ask because the name sounds unflattering. The Fool is
 
 ### What does The Fool mean with The World?
 
-The two cards frame the Major Arcana: The Fool stands at the start with the number 0, and [The World](/en/lexicon/the-world-tarot-lexikon/) closes the series as XXI. Together they often describe the point where one chapter is complete and the next one is already calling, for example finishing a degree and immediately wondering what comes after. The pair invites you to honour what you have finished before you set off again.
+The two cards frame the Major Arcana: The Fool stands at the start with the number 0, and [The World](/en/lexicon/the-world-tarot-lexikon/) closes the series as XXI. Together they often describe the point where one chapter is complete and the next one is already calling, for example finishing a degree and immediately wondering what comes after. The pair invites you to honor what you have finished before you set off again.
 
 ### What does The Fool reversed mean in a career reading?
 

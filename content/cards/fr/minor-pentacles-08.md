@@ -1,12 +1,12 @@
 ---
-title: Huit de Pentacles Tarot : carte du jour, sentiments et oui ou non
+title: Huit de Pentacles Tarot : carte du jour, sentiments, oui ou non
 metaDescription: Le Huit de Pentacles répond oui, un oui qui se gagne. Son sens en sentiments, comme carte du jour et inversé en amour, quand le couple s'use.
 ---
 ## Symbolisme du Huit de Pentacles
 
 Dans le tarot Rider-Waite-Smith classique, publié en 1909 avec les dessins de Pamela Colman Smith, le Huit de Pentacles montre un artisan assis sur un banc, penché sur son ouvrage. Avec un marteau et un ciseau, il grave un pentacle. Six autres, déjà terminés, sont accrochés à un poteau à côté de lui, et un dernier attend au sol. Au loin, on aperçoit une ville, reliée à l'atelier par un chemin.
 
-Le message tient dans la répétition : huit fois le même motif, et pourtant chaque pièce reçoit la même attention. La ville à distance suggère une concentration choisie : pour un temps, le bruit du monde passe après l'ouvrage. Le huit évoque souvent le rythme et la persévérance ; ici, il montre un progrès qui naît de la pratique. Après le bilan du Sept de Pentacles, la carte reprend les outils et se remet au travail. Dans la suite de la terre, elle parle d'un savoir-faire qui se construit à la main, heure après heure, sans raccourci. Ce n'est pas encore la maîtrise accomplie, c'est le chemin qui y mène : l'apprentissage, la rigueur et la fierté discrète du travail soigné.
+Le message tient dans la répétition : huit fois le même motif, et pourtant chaque pièce reçoit la même attention. La ville à distance suggère une concentration choisie : pour un temps, le bruit du monde passe après l'ouvrage. Le huit évoque souvent le rythme et la persévérance ; ici, il montre un progrès qui naît de la pratique. Après le bilan du Sept de Pentacles, l'artisan reprend ses outils et se remet au travail. Dans la suite de la terre, elle parle d'un savoir-faire qui se construit à la main, heure après heure, sans raccourci. Ce n'est pas encore la maîtrise accomplie, c'est le chemin qui y mène : l'apprentissage, la rigueur et la fierté discrète du travail soigné.
 
 ## Huit de Pentacles inversé en amour
 
@@ -30,7 +30,7 @@ Le Huit de Pentacles comme carte du jour te propose une journée d'atelier. Choi
 
 ## Huit de Pentacles en tant que personne
 
-En tant que personne, le Huit de Pentacles décrit quelqu'un d'appliqué, qui aime comprendre comment les choses fonctionnent et les faire bien. C'est l'élève qui reprend l'exercice jusqu'à le maîtriser, le professionnel qui continue de se former, l'amateur qui passe ses dimanches à perfectionner une technique. Cette personne est fiable, humble face à ce qu'elle ne sait pas encore et fière d'un travail propre. On lui confie volontiers ce qui demande de la précision. Son côté ombre : elle peut se réfugier dans le travail pour éviter les émotions ou les relations, se montrer rigide sur la « bonne » méthode, ou ne jamais trouver son ouvrage assez abouti pour le montrer. Quand cette carte parle de toi, demande-toi pour qui tu perfectionnes : pour toi, ou pour obtenir enfin une validation ?
+En tant que personne, le Huit de Pentacles décrit quelqu'un d'appliqué, qui aime comprendre comment les choses fonctionnent et les faire bien. C'est l'élève qui reprend l'exercice jusqu'à le maîtriser, le professionnel qui continue de se former, l'amateur qui passe ses dimanches à perfectionner une technique. Cette personne est fiable, humble face à ce qu'elle ne sait pas encore et fière d'un travail propre. On lui confie volontiers ce qui demande de la précision. Sa part d'ombre : elle peut se réfugier dans le travail pour éviter les émotions ou les relations, se montrer rigide sur la « bonne » méthode, ou ne jamais trouver son ouvrage assez abouti pour le montrer. Quand cette carte parle de toi, demande-toi pour qui tu perfectionnes : pour toi, ou pour obtenir enfin une validation ?
 
 ## Huit de Pentacles : santé et bien-être
 

@@ -1,6 +1,6 @@
 ---
 title: La Tempérance Tarot : sentiments, oui ou non, carte du jour
-metaDescription: La Tempérance dit oui, à condition de doser ses efforts. En sentiments, en tant que personne et inversée en amour quand l'un donne plus que l'autre.
+metaDescription: La Tempérance dit oui, à condition de doser tes efforts. Son sens en sentiments, en tant que personne et inversée en amour, quand l'un donne plus que l'autre.
 ---
 ## Symbolisme de La Tempérance
 
@@ -22,7 +22,7 @@ En réponse à « que ressent cette personne pour moi ? », La Tempérance décr
 
 ## La Tempérance : oui ou non ?
 
-**Oui** – La Tempérance donne une réponse favorable, mais un oui patient. L'ange ne renverse rien ; il ajuste. Ton projet a donc de bonnes chances d'aboutir si tu avances avec mesure, sans brûler les étapes ni tout miser d'un coup. La carte éclaire particulièrement les questions de compromis : « Puis-je concilier ce nouveau poste avec ma vie de famille ? », « Faut-il accepter cette proposition en négociant les conditions ? ». Inversée, elle garde le cap du oui, mais te demande d'abord de corriger un excès, de temps, d'argent ou d'énergie. Essaie avec ta propre question grâce au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
+**Oui** – La Tempérance donne une réponse favorable : un oui patient. L'ange ne renverse rien ; il ajuste. Ton projet a donc de bonnes chances d'aboutir si tu avances avec mesure, sans brûler les étapes ni tout miser d'un coup. La carte éclaire particulièrement les questions de compromis : « Puis-je concilier ce nouveau poste avec ma vie de famille ? », « Faut-il accepter cette proposition en négociant les conditions ? ». Inversée, elle garde le cap du oui, mais te demande d'abord de corriger un excès, de temps, d'argent ou d'énergie. Essaie avec ta propre question grâce au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 
 ## La Tempérance comme carte du jour
 
@@ -30,7 +30,7 @@ Aujourd'hui, La Tempérance te recommande le juste milieu. Une discussion pourra
 
 ## La Tempérance en tant que personne
 
-Comme personne, La Tempérance correspond à quelqu'un qui apaise les tensions sans élever la voix. Dans une équipe ou une famille, c'est souvent la personne vers qui l'on se tourne quand les esprits s'échauffent, car elle sait reformuler, trouver un compromis et rappeler à chacun ce qui compte vraiment. Elle a de la patience, du tact et un sens aigu du dosage, dans l'effort comme dans les mots. Son revers : à force de chercher l'harmonie, elle peut taire ses propres besoins ou retarder une confrontation nécessaire. Si la carte parle de toi, elle te demande où ton calme sert la paix, et où il sert à éviter un conflit.
+En tant que personne, La Tempérance correspond à quelqu'un qui apaise les tensions sans élever la voix. Dans une équipe ou une famille, c'est souvent la personne vers qui l'on se tourne quand les esprits s'échauffent, car elle sait reformuler, trouver un compromis et rappeler à chacun ce qui compte vraiment. Elle a de la patience, du tact et un sens aigu du dosage, dans l'effort comme dans les mots. Son revers : à force de chercher l'harmonie, elle peut taire ses propres besoins ou retarder une confrontation nécessaire. Si la carte parle de toi, elle te demande où ton calme sert la paix, et où il sert à éviter un conflit.
 
 ## La Tempérance : santé et bien-être
 

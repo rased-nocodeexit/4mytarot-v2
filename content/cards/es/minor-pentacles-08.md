@@ -16,7 +16,7 @@ Si estás sin pareja, la carta invertida puede reflejar la idea de que primero t
 
 ## Ocho de Oros como sentimientos
 
-Cuando preguntas qué siente alguien por ti y sale el Ocho de Oros, la carta suele describir un compromiso que se demuestra con hechos. Esa persona se toma en serio lo vuestro y quiere hacerlo bien: recuerda lo que le contaste, se esfuerza por entenderte y construye confianza paso a paso. No es de grandes declaraciones; su forma de querer es constante y algo discreta. Puede que esté muy ocupada, pero cuando te dedica tiempo, lo hace con atención.
+Cuando preguntas qué siente alguien por ti y sale el Ocho de Oros, la carta suele describir un compromiso que se demuestra con hechos. Esa persona se toma en serio la relación y quiere hacerlo bien: recuerda lo que le contaste, se esfuerza por entenderte y construye confianza paso a paso. No es de grandes declaraciones; su forma de querer es constante y algo discreta. Puede que esté muy ocupada, pero cuando te dedica tiempo, lo hace con atención.
 
 Invertida, la carta puede indicar que la persona está absorbida por otras obligaciones, que la relación ha caído en piloto automático o que se exige tanto que no se permite mostrarse vulnerable. Tómalo como una tendencia que te ayuda a reflexionar; lo que siente alguien de verdad solo puede decírtelo esa persona.
 

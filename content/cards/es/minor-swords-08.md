@@ -10,7 +10,7 @@ Lo que más llama la atención es lo que falta. Las espadas no forman un círcul
 
 ## Ocho de Espadas invertido en el amor
 
-Invertido, el Ocho de Espadas en el amor suele describir el momento en que la venda empieza a aflojarse. En pareja puede ser darte cuenta de que llevas meses callando lo que necesitas por miedo a «estropearlo», y decidir decirlo por fin. O reconocer que una regla tácita de la relación, como no hablar nunca de dinero o de los suegros, os estaba encerrando a los dos. A veces, en cambio, muestra que te sientes libre para irte de una relación que ya no funciona.
+Invertido, el Ocho de Espadas en el amor suele describir el momento en que la venda empieza a aflojarse. En pareja puede ser darte cuenta de que llevas meses callando lo que necesitas por miedo a «estropearlo», y decidir decirlo por fin. O reconocer que una regla tácita de la relación, como no hablar nunca de dinero o de los suegros, los estaba encerrando a los dos. A veces, en cambio, muestra que te sientes libre para irte de una relación que ya no funciona.
 
 Si estás sin pareja, puede reflejar que dejas de repetirte frases como «nadie se fija en mí» o «siempre elijo mal». Empiezas a ver que esas ideas eran más un hábito que una realidad. Un paso útil: escribir una creencia limitante sobre el amor y buscar un ejemplo concreto que la contradiga. Lee la versión al derecho en [el Ocho de Espadas en el amor: prisión real o mental](/es/guia/cartas/ocho-de-espadas-tarot-amor/).
 

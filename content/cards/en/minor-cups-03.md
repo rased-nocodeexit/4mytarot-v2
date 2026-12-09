@@ -26,11 +26,11 @@ Reversed, the card can point to mixed feelings shaped by other people: they may 
 
 ## Three of Cups as your card of the day
 
-As your card of the day, the Three of Cups asks you to notice the people who make your day lighter. Watch for small moments of connection: a colleague's joke, a message from someone you have not heard from in a while, an offer to grab lunch. Today favours saying yes to company and sharing good news instead of downplaying it. One practical step: contact a friend you have been meaning to call and suggest a concrete date, not a vague "we should catch up sometime". If you would like a fresh card tomorrow, the [free daily card](/en/daily-card/) is there whenever you need it.
+As your card of the day, the Three of Cups asks you to notice the people who make your day lighter. Watch for small moments of connection: a colleague's joke, a message from someone you have not heard from in a while, an offer to grab lunch. Today favors saying yes to company and sharing good news instead of downplaying it. One practical step: contact a friend you have been meaning to call and suggest a concrete date, not a vague "we should catch up sometime". If you would like a fresh card tomorrow, the [free daily card](/en/daily-card/) is there whenever you need it.
 
 ## Three of Cups as a person
 
-As a person, the Three of Cups describes the one who holds a group together: the friend who remembers birthdays, organises the dinner and notices who has not been invited yet. They are warm, generous with praise and good at making newcomers feel welcome. Their strength is turning separate people into a "we", and their creativity often comes alive in collaboration rather than alone. The shadow side shows when the social role takes over. They may avoid difficult one-to-one conversations, find it hard to be alone with their own mood, or say yes to every plan and then feel drained. When this card describes you, it asks whether your circle also gives back to you.
+As a person, the Three of Cups describes the one who holds a group together: the friend who remembers birthdays, organizes the dinner and notices who has not been invited yet. They are warm, generous with praise and good at making newcomers feel welcome. Their strength is turning separate people into a "we", and their creativity often comes alive in collaboration rather than alone. The shadow side shows when the social role takes over. They may avoid difficult one-to-one conversations, find it hard to be alone with their own mood, or say yes to every plan and then feel drained. When this card describes you, it asks whether your circle also gives back to you.
 
 ## Three of Cups for health and wellbeing
 

@@ -1,5 +1,5 @@
 ---
-title: Deux de Pentacles Tarot : amour inversé, santé, oui ou non
+title: Deux de Pentacles Tarot : inversé en amour, santé, oui ou non
 metaDescription: Le Deux de Pentacles répond peut-être. Ce qu'il dit en sentiments, inversé en amour et pour la santé, quand tu jongles entre travail, couple et budget.
 ---
 ## Symbolisme du Deux de Pentacles
@@ -12,7 +12,7 @@ Le contraste fait tout le sens de l'image. Au premier plan, le jongleur reste l�
 
 Le couple qui passe après tout le reste : c'est souvent ce que montre le Deux de Pentacles inversé en amour. Horaires décalés, enfants, travail le week-end, proches à aider : la relation devient le dossier qu'on traite quand il reste de l'énergie, c'est-à-dire rarement. La carte peut aussi décrire des tensions autour du budget, quand l'un dépense et l'autre compte, ou un partenaire qui annule les plans à la dernière minute. Plutôt que d'ajouter une balle de plus, elle invite à en poser une : bloquer un soir fixe par semaine, ou revoir ensemble qui porte quoi.
 
-Pour les célibataires, la carte renversée peut refléter une hésitation entre deux personnes, ou entre deux vies : rester en ville ou partir, privilégier la carrière ou les rencontres. À force de garder toutes les options en l'air, aucune ne se concrétise. Elle peut aussi pointer des conversations menées en parallèle sur plusieurs applications, sans réelle envie. Pour la version à l'endroit, consulte [le Deux de Pentacles en amour et l'art de l'équilibre](/fr/guide/cartes/deux-de-pentacles-tarot-amour/).
+Pour les célibataires, la carte inversée peut refléter une hésitation entre deux personnes, ou entre deux vies : rester en ville ou partir, privilégier la carrière ou les rencontres. À force de garder toutes les options en l'air, aucune ne se concrétise. Elle peut aussi pointer des conversations menées en parallèle sur plusieurs applications, sans réelle envie. Pour la version à l'endroit, consulte [le Deux de Pentacles en amour et l'art de l'équilibre](/fr/guide/cartes/deux-de-pentacles-tarot-amour/).
 
 ## Deux de Pentacles en sentiments
 
@@ -26,11 +26,11 @@ Inversé, le Deux de Pentacles peut indiquer une personne qui hésite, entre toi
 
 ## Deux de Pentacles comme carte du jour
 
-Une journée à plusieurs fronts : voilà ce que le Deux de Pentacles annonce souvent comme carte du jour. Des rendez-vous qui se chevauchent, une dépense imprévue, un plan qui change en cours de route. Le message n'est pas de tout contrôler, mais de rester souple et de garder un peu d'humour. Surveille le moment où tu dis oui par réflexe à une demande de plus. Action pratique : ce matin, choisis les deux priorités qui comptent vraiment et accepte que le reste glisse à demain. En fin de journée, la [carte du jour](/fr/carte-du-jour/) peut t'aider à faire le point sur ce que ce jonglage t'a appris.
+Une journée sur plusieurs fronts : voilà ce que le Deux de Pentacles annonce souvent comme carte du jour. Des rendez-vous qui se chevauchent, une dépense imprévue, un plan qui change en cours de route. Le message n'est pas de tout contrôler, mais de rester souple et de garder un peu d'humour. Surveille le moment où tu dis oui par réflexe à une demande de plus. Action pratique : ce matin, choisis les deux priorités qui comptent vraiment et accepte que le reste glisse à demain. En fin de journée, la [carte du jour](/fr/carte-du-jour/) peut t'aider à faire le point sur ce que ce jonglage t'a appris.
 
 ## Deux de Pentacles en tant que personne
 
-Souple, débrouillard, à l'aise quand les plans changent : voilà le Deux de Pentacles en tant que personne. Cette personne mène de front un emploi, une formation et une activité associative, gère un budget serré avec créativité et trouve une solution quand les autres paniquent. Son humour allège l'ambiance, et sa capacité d'adaptation en fait une ressource précieuse dans les périodes de transition, un déménagement ou un changement d'équipe. Son ombre : la difficulté à choisir, la tendance à repousser les décisions en gardant toutes les portes ouvertes, et une fatigue cachée derrière un sourire. Elle peut aussi éparpiller son énergie au point de ne plus rien terminer. Si tu te reconnais dans ce jongleur, demande-toi quelle balle tu tiens par habitude plutôt que par choix.
+Souple, débrouillard, à l'aise quand les plans changent : voilà le Deux de Pentacles en tant que personne. Cette personne mène de front un emploi, une formation et une activité associative, gère un budget serré avec créativité et trouve une solution quand les autres paniquent. Son humour allège l'ambiance, et sa capacité d'adaptation en fait une ressource précieuse dans les périodes de transition, un déménagement ou un changement d'équipe. Sa part d'ombre : la difficulté à choisir, la tendance à repousser les décisions en gardant toutes les portes ouvertes, et une fatigue cachée derrière un sourire. Elle peut aussi éparpiller son énergie au point de ne plus rien terminer. Si tu te reconnais dans ce jongleur, demande-toi quelle balle tu tiens par habitude plutôt que par choix.
 
 ## Deux de Pentacles : santé et bien-être
 

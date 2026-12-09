@@ -1,12 +1,12 @@
 ---
-title: Six de Pentacles Tarot : inversé en amour, personne et oui ou non
+title: Six de Pentacles Tarot : inversé, personne, oui ou non
 metaDescription: Le Six de Pentacles répond oui. Son sens en sentiments, comme personne et inversé en amour, quand la balance penche et que l'un tient les comptes.
 ---
 ## Symbolisme du Six de Pentacles
 
 Dans le jeu Rider-Waite-Smith de 1909, illustré par Pamela Colman Smith, le Six de Pentacles met en scène un homme richement vêtu qui tient une balance d'une main. De l'autre, il laisse tomber des pièces dans la paume tendue de l'une des deux personnes agenouillées à ses pieds. Six pentacles flottent au-dessus de la scène.
 
-La balance est le détail qui change tout. Elle dit que ce don est mesuré, pesé : on donne selon ce que l'on peut et selon ce dont l'autre a besoin. Le six, nombre d'harmonie, ramène l'équilibre après la crise du Cinq de Pentacles : ceux qui avaient froid trouvent maintenant une main tendue. Mais la scène a aussi une hauteur : l'un est debout, les autres à genoux. Elle invite donc à regarder comment circulent les ressources, argent, temps, attention, et quels rôles cette circulation crée. Qui donne, qui reçoit, et ces rôles peuvent-ils s'inverser un jour ? Les Pentacles relevant de l'élément terre, la générosité dont il est question ici est très concrète : un prêt, un salaire, un service rendu, un savoir transmis.
+La balance est le détail qui change tout. Elle dit que ce don est mesuré, pesé : on donne selon ce que l'on peut et selon ce dont l'autre a besoin. Le six, nombre d'harmonie, ramène l'équilibre après la crise du Cinq de Pentacles : ceux qui avaient froid trouvent maintenant une main tendue. Mais la scène montre aussi une hiérarchie : l'un est debout, les autres à genoux. Elle invite donc à regarder comment circulent les ressources, argent, temps, attention, et quels rôles cette circulation crée. Qui donne, qui reçoit, et ces rôles peuvent-ils s'inverser un jour ? Les Pentacles relevant de l'élément terre, la générosité dont il est question ici est très concrète : un prêt, un salaire, un service rendu, un savoir transmis.
 
 ## Six de Pentacles inversé en amour
 
@@ -26,11 +26,11 @@ Inversée, la carte peut révéler un sentiment d'inégalité : la personne se s
 
 ## Six de Pentacles comme carte du jour
 
-Le Six de Pentacles en carte du jour te propose de regarder ce qui circule entre toi et les autres. Aujourd'hui, tu seras peut-être en position de donner, un conseil, un peu de temps, un coup de pouce, ou de recevoir, et ce second rôle est souvent le plus délicat. Remarque si tu refuses par réflexe une aide offerte, ou si tu proposes la tienne en espérant un retour. Idée simple : rends un service sans en parler ensuite, et accepte sans te justifier la prochaine chose qu'on t'offre. Observe ce que ces deux gestes changent dans ton humeur. Pour une nouvelle impulsion demain, tire ta [carte du jour](/fr/carte-du-jour/).
+Le Six de Pentacles en carte du jour te propose de regarder ce qui circule entre toi et les autres. Aujourd'hui, tu seras peut-être en position de donner, un conseil, un peu de temps, un coup de pouce, ou de recevoir, et ce second rôle est souvent le plus délicat. Remarque si tu refuses par réflexe une aide offerte, ou si tu proposes la tienne en espérant un retour. Idée simple : rends un service sans en parler ensuite, et accepte sans te justifier la prochaine chose qu'on t'offre. Observe ce que ces deux gestes changent dans ton humeur. Pour un nouvel éclairage demain, tire ta [carte du jour](/fr/carte-du-jour/).
 
 ## Six de Pentacles en tant que personne
 
-En tant que personne, le Six de Pentacles représente quelqu'un de généreux et attentif aux besoins des autres, qui sait aussi doser ce qu'il offre. C'est la personne qui partage ses contacts, prête volontiers, forme le nouveau collègue ou soutient une association du quartier. Elle a un sens aigu de la justice dans les échanges et remarque vite quand quelqu'un est laissé de côté. Son ombre : une générosité qui place l'autre en position d'obligé. Elle peut avoir du mal à recevoir, se sentir supérieure quand elle aide, ou se vexer si son geste passe inaperçu. À l'inverse, elle peut s'épuiser à donner sans limites. Une question à te poser si tu te reconnais : te souviens-tu de la dernière fois où tu as accepté de l'aide sans gêne ?
+En tant que personne, le Six de Pentacles représente quelqu'un de généreux et attentif aux besoins des autres, qui sait aussi doser ce qu'il offre. C'est la personne qui partage ses contacts, prête volontiers, forme le nouveau collègue ou soutient une association du quartier. Elle a un sens aigu de la justice dans les échanges et remarque vite quand quelqu'un est laissé de côté. Sa part d'ombre : une générosité qui place l'autre en position d'obligé. Elle peut avoir du mal à recevoir, se sentir supérieure quand elle aide, ou se vexer si son geste passe inaperçu. À l'inverse, elle peut s'épuiser à donner sans limites. Une question à te poser si tu te reconnais : te souviens-tu de la dernière fois où tu as accepté de l'aide sans gêne ?
 
 ## Six de Pentacles : santé et bien-être
 
@@ -46,7 +46,7 @@ Côté bien-être, le Six de Pentacles parle d'équilibre entre ce que tu dépen
 
 ### Le Six de Pentacles annonce-t-il une rentrée d'argent ?
 
-Pas au sens d'un gain soudain. La carte parle de circulation : un remboursement, un salaire négocié, une aide demandée qui est accordée, ou un don que tu fais toi-même. Elle met l'accent sur l'équité de l'échange plus que sur la somme. Si tu attends une réponse financière, elle t'invite à formuler clairement ta demande et à vérifier que les conditions te conviennent. Pour décider sereinement, vois [le Six de Pentacles et les décisions](/fr/guide/cartes/six-de-pentacles-tarot-decision/).
+Pas au sens d'un gain soudain. La carte parle de circulation : un remboursement, un salaire négocié, une aide demandée qui est accordée, ou un don que tu fais toi-même. Elle met l'accent sur l'équité de l'échange plus que sur la somme. Si tu attends une réponse financière, elle t'invite à formuler clairement ta demande et à vérifier que les conditions te conviennent. Pour décider sereinement, lis [le Six de Pentacles et les décisions](/fr/guide/cartes/six-de-pentacles-tarot-decision/).
 
 ### Dans le Six de Pentacles, suis-je du côté qui donne ou qui reçoit ?
 

@@ -1,10 +1,10 @@
 ---
 title: Doğu-Batı uyumluluk analizi: Batı ve Çin burçları bir arada
-metaDescription: Doğu-Batı uyumluluk analizi iki kişinin güneş burcunu, ay burcunu ve Çin burcunu nasıl birleştirir, her katman ne söyler ve sonuç nasıl düşünerek okunur.
+metaDescription: Doğu-Batı uyumluluk analizi iki kişinin güneş, ay ve Çin burcunu birleştirir. Her katmanın ne anlattığını ve sonucu nasıl okuyacağını burada öğren.
 ---
 Doğu-Batı uyumluluk analizi, iki kişiye aynı anda iki astroloji geleneğinin gözünden bakar. Her doğum tarihinden Batı astrolojisindeki güneş burcunu, tahmini bir ay burcunu ve Çin hayvan burcunu çıkarır, sonra bunları katman katman karşılaştırır. Sonuç; genel bir puan, ayrı Batı ve Çin değerlendirmeleri ve çift için güçlü yanlar ile zorluklardan oluşan bir özettir.
 
-### Neler giriyorsun?
+### Hangi bilgileri giriyorsun?
 
 Her kişi için bir doğum tarihi ve biliyorsan doğum saati girersin. İsim isteğe bağlıdır ve yalnızca sonucu etiketlemek için kullanılır. Doğum saati tek bir şey için önemlidir: Ay bir burcu yaklaşık iki buçuk günde geçer, bu yüzden saat olmadan ay burcu ancak tahmin edilebilir. Sonuçta kendine ait olduğunu düşünmediğin bir ay burcu görüyorsan, en olası sebep budur.
 
@@ -18,11 +18,11 @@ Ay burcu duygusal ihtiyaçları anlatır: Birini neyin güvende hissettirdiğini
 
 ### 3. katman: Çin burçları
 
-Çin hayvan burcu doğum yılından gelir; yıl 1 Ocak'ta değil, Çin Yeni Yılı'nda başlar. Analiz iki hayvan arasındaki ilişkiye bakar: Aynı geleneksel üçlü gruba mı aitler (örneğin Tavşan, Keçi ve Domuz), ki bu bir uyum artısı getirir; yoksa klasik çatışan çiftlerden birini mi oluştururlar? Yılın elementi (Ağaç, Ateş, Toprak, Metal, Su) tabloya ayrıntı katar. Arka planı [Çin burçlarını karşılaştır](/tr/cin-zodyak-karsilastirma/) ve [12 Çin burcu](/tr/cin-zodyak/) sayfalarında bulursun.
+Çin hayvan burcu doğum yılından gelir; yıl 1 Ocak'ta değil, Çin Yeni Yılı'nda başlar. Analiz iki hayvan arasındaki ilişkiye bakar: Aynı geleneksel üçlü gruba ait olmaları (örneğin Tavşan, Keçi ve Domuz) uyuma artı puan getirir; klasik çatışan çiftlerden birini oluşturmaları ise tabloyu zorlaştırır. Yılın elementi (Ağaç, Ateş, Toprak, Metal, Su) tabloya ayrıntı katar. Arka planı [Çin burçlarını karşılaştır](/tr/cin-zodyak-karsilastirma/) ve [12 Çin burcu](/tr/cin-zodyak/) sayfalarında bulursun.
 
 ### Katmanlar nasıl birleşir?
 
-Sonucu tek bir katman belirlemez. Güneş burçları çatışan ama Çin burçları uyuşan bir çift, her şeyin aynı yönü gösterdiği bir çiftten farklı bir tablo alır. Örneğin bir Koç ile bir Yay iki ateş burcu olarak aynı coşkuyu paylaşır; Çin burçlarında Fare ile At gibi çatışan bir çift oluşturuyorlarsa, tablo şunu söyleyebilir: Enerji ortak, ama güvenlik ve özgürlük ihtiyacı farklı. Katmanlar birbiriyle çeliştiğinde, en ilginç kısım çoğu zaman orasıdır: İlişkinin nerede kendiliğinden aktığını, nerede emek istediğini gösterebilir.
+Sonucu tek bir katman belirlemez. Güneş burçları çatışan ama Çin burçları uyuşan bir çiftin tablosu, her şeyin aynı yönü gösterdiği bir çiftinkinden farklıdır. Örneğin bir Koç ile bir Yay iki ateş burcu olarak aynı coşkuyu paylaşır; Çin burçlarında Fare ile At gibi çatışan bir çift oluşturuyorlarsa, tablo şunu söyleyebilir: Enerji ortak, ama güvenlik ve özgürlük ihtiyacı farklı. Katmanlar birbiriyle çeliştiğinde, en ilginç kısım çoğu zaman orasıdır: İlişkinin nerede kendiliğinden aktığını, nerede emek istediğini gösterebilir.
 
 ### Sonucu bir düşünme aracı olarak okumak
 

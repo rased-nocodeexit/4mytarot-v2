@@ -1,6 +1,6 @@
 ---
-title: Cinq de Pentacles Tarot : sentiments, oui ou non et carte du jour
-metaDescription: Le Cinq de Pentacles répond plutôt non. Découvre son sens en sentiments, comme carte du jour et inversé en amour, quand le couple sort d'une période de froid.
+title: Cinq de Pentacles Tarot : sentiments, oui ou non, carte du jour
+metaDescription: Le Cinq de Pentacles répond plutôt non. Son sens en sentiments, comme carte du jour et inversé en amour, quand le couple sort d'une période de froid.
 ---
 ## Symbolisme du Cinq de Pentacles
 
@@ -10,7 +10,7 @@ Dans le tarot, le cinq rompt souvent l'équilibre du quatre : après la sécurit
 
 ## Cinq de Pentacles inversé en amour
 
-Inversé, le Cinq de Pentacles en amour annonce souvent un dégel. Après une période rude traversée à deux, une perte d'emploi, un souci de santé chez un proche, une distance imposée, le couple recommence à respirer. Concrètement, cela peut être le premier week-end serein depuis longtemps, une dette enfin soldée, ou une conversation où l'un ose dire « j'ai eu peur que tu partes ». La carte demande de ne pas oublier trop vite ce que cette épreuve a appris : qui a tendu la main, et comment. Elle peut aussi montrer un couple qui accepte enfin l'aide de son entourage après avoir tout porté seul.
+Inversé, le Cinq de Pentacles en amour décrit souvent un dégel. Après une période rude traversée à deux, une perte d'emploi, un souci de santé chez un proche, une distance imposée, le couple recommence à respirer. Concrètement, cela peut être le premier week-end serein depuis longtemps, une dette enfin soldée, ou une conversation où l'un ose dire « j'ai eu peur que tu partes ». La carte demande de ne pas oublier trop vite ce que cette épreuve a enseigné : qui a tendu la main, et comment. Elle peut aussi montrer un couple qui accepte enfin l'aide de son entourage après avoir tout porté seul.
 
 Pour qui cherche l'amour, la carte inversée décrit volontiers la sortie d'une longue période de solitude ou de dévalorisation. Tu retrouves le sentiment de mériter l'affection, tu acceptes une invitation que tu aurais refusée il y a quelques mois. Le froid ne disparaît pas en un jour ; laisse-toi le temps d'entrer au chaud. Le sens à l'endroit est approfondi dans [le Cinq de Pentacles en amour](/fr/guide/cartes/cinq-de-pentacles-tarot-amour/).
 
@@ -30,7 +30,7 @@ Comme carte du jour, le Cinq de Pentacles t'invite à repérer l'aide que tu ne 
 
 ## Cinq de Pentacles en tant que personne
 
-En tant que personne, le Cinq de Pentacles décrit quelqu'un qui connaît la débrouille et les fins de mois serrées, ou qui a longtemps eu le sentiment d'être en marge. Cette expérience lui donne de vraies qualités : de l'endurance, de la lucidité sur ce qui compte, une empathie immédiate pour ceux qui traversent des temps durs. On ne lui apprend rien sur la valeur de l'entraide. Son côté ombre : une fierté qui l'empêche de demander, une tendance à se voir toujours du mauvais côté de la vitre, ou le refus d'une aide par peur d'être redevable. Parfois, la personne s'identifie à son épreuve au point d'oublier ses propres ressources. Si elle te décrit, note une seule ressource dont tu disposes déjà, même modeste : c'est souvent par là que le froid recule.
+En tant que personne, le Cinq de Pentacles décrit quelqu'un qui connaît la débrouille et les fins de mois serrées, ou qui a longtemps eu le sentiment d'être en marge. Cette expérience lui donne de vraies qualités : de l'endurance, de la lucidité sur ce qui compte, une empathie immédiate pour ceux qui traversent des temps durs. On ne lui apprend rien sur la valeur de l'entraide. Sa part d'ombre : une fierté qui l'empêche de demander, une tendance à se voir toujours du mauvais côté de la vitre, ou le refus d'une aide par peur d'être redevable. Parfois, la personne s'identifie à son épreuve au point d'oublier ses propres ressources. Si elle te décrit, note une seule ressource dont tu disposes déjà, même modeste : c'est souvent par là que le froid recule.
 
 ## Cinq de Pentacles : santé et bien-être
 

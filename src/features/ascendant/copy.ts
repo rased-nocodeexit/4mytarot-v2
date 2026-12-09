@@ -215,9 +215,9 @@ const de: AscendantCopy = {
 const en: AscendantCopy = {
   navAscendant: 'Rising sign calculator',
   meta: {
-    title: 'Rising Sign Calculator – Free Ascendant | 4mytarot',
+    title: 'Free Rising Sign Calculator (Ascendant) | 4mytarot',
     description:
-      'Calculate your rising sign from birth date, time and place: free, no sign-up, with your sun and moon sign and a reading of all 12 ascendants.',
+      'Find your rising sign (ascendant) from your birth date, time and place – free, no sign-up, with your sun and moon sign and all 12 rising signs explained.',
   },
   title: 'Rising sign calculator',
   intro:
@@ -231,10 +231,10 @@ const en: AscendantCopy = {
     place: 'Place of birth',
     placeHint: 'City and country, e.g. “Leeds, United Kingdom”.',
     placePlaceholder: 'e.g. Boston, USA',
-    timeZone: 'Time zone of the birthplace',
+    timeZone: 'Time zone of your birthplace',
     timeZoneHint: 'Your device’s time zone is preselected. Daylight saving time is applied automatically.',
     submit: 'Calculate rising sign',
-    calculating: 'Calculating …',
+    calculating: 'Calculating…',
     privacy: 'Your details are not stored. Only the place name is sent to OpenStreetMap to look up its coordinates.',
     errors: {
       date: 'Please enter a valid date of birth.',
@@ -251,11 +251,11 @@ const en: AscendantCopy = {
     sun: 'Sun sign',
     moon: 'Moon sign',
     degree: '{degree}° into the sign',
-    moonBoundary: 'The moon was close to a sign boundary – the neighbouring sign may resonate too.',
+    moonBoundary: 'The moon was close to a sign boundary – the neighboring sign may resonate too.',
     placeFound: 'Place found',
     placeApprox: 'Approximate match – please check',
     timeZoneUsed: 'Calculated with {offset}',
-    zoneMismatch: 'The selected time zone hardly matches the location of this place. Please check that you chose the birthplace’s time zone.',
+    zoneMismatch: 'The selected time zone doesn’t seem to match this place. Please check that you chose the time zone of your birthplace.',
     signProfile: 'View sign profile',
     interpretationTitle: 'What your rising sign says about you',
     ctaTitle: 'Go deeper',
@@ -267,20 +267,20 @@ const en: AscendantCopy = {
     title: 'What is the rising sign?',
     paragraphs: [
       'Your rising sign, or ascendant, is the zodiac sign that was rising on the eastern horizon at the moment you were born. Your sun sign depends on your birthday; the ascendant depends on the time and place – which is why two people born on the same day often have very different rising signs.',
-      'In astrology the ascendant describes how you approach the world: your first impression, your spontaneous style and the attitude with which you begin new things. It is the starting point of the birth chart and marks the cusp of the first house.',
-      'See it as a mirror, not as fate. The descriptions invite you to observe yourself – which sides do you recognise, and which not so much?',
+      'In astrology the ascendant describes how you approach the world: the first impression you make, your spontaneous style and the attitude you bring to new beginnings. It is the starting point of the birth chart and marks the cusp of the first house.',
+      'See it as a mirror, not as fate. The descriptions invite you to observe yourself – which traits do you recognize in yourself, and which not so much?',
     ],
   },
   birthTime: {
     title: 'Why your birth time matters',
     paragraphs: [
       'As the Earth turns, the whole zodiac passes over the horizon in about 24 hours. On average the ascendant changes sign roughly every two hours – at mid latitudes sometimes in under an hour, sometimes only after more than three.',
-      'If you were born close to a change of sign, a few minutes can make the difference. That is why the calculator also shows the degree within the sign: values near 0° or 29° mean the neighbouring sign is possible too.',
+      'If you were born close to a change of sign, a few minutes can make the difference. That is why the calculator also shows the degree within the sign: values near 0° or 29° mean the neighboring sign is possible too.',
     ],
     tips: [
       'The most reliable source is your birth certificate.',
-      'Enter the clock time that applied locally back then – we take care of daylight saving time.',
-      'If you only know an approximate time, calculate the earliest and latest possibility and compare.',
+      'Enter the local clock time at your birth – we take care of daylight saving time.',
+      'If you only know an approximate time, calculate the earliest and latest possible times and compare the results.',
     ],
   },
   trio: {
@@ -302,9 +302,9 @@ const en: AscendantCopy = {
       taurus:
         'Taurus rising appears calm, grounded and dependable. You take your time before committing and value beauty, pleasure and stability. People feel safe around you. The challenge can be to allow change when the familiar feels good.',
       gemini:
-        'With Gemini rising you meet the world with curiosity and ease. You make contacts quickly, ask questions and usually have a quick reply ready. Others experience you as alert and versatile. It helps to stay with one topic when it really matters.',
+        'With Gemini rising you meet the world with curiosity and ease. You make contacts quickly, ask questions and usually have a quick reply ready. Others experience you as alert and versatile. It helps to stick with one topic when it really matters.',
       cancer:
-        'Cancer rising gives you a gentle, attentive presence. You sense moods instantly and approach new things with some caution. Those who know you value your care and your memory for detail. It matters to look after yourself, not only after others.',
+        'Cancer rising gives you a gentle, attentive presence. You sense moods instantly and approach new things with some caution. Those who know you value your care and your memory for detail. It’s important to look after yourself, not just others.',
       leo: 'With Leo rising you have a warm, radiant presence. You like to appear confident, inspire others and show what you care about. Generosity and pride are part of you. A lovely lesson: feeling appreciated even when there is no audience.',
       virgo:
         'Virgo rising comes across as attentive, clear and helpful. You observe closely before you act and quickly see what can be improved. Others trust your care. Remember to be as kind to yourself as you are to the people you help.',
@@ -315,11 +315,11 @@ const en: AscendantCopy = {
       sagittarius:
         'With Sagittarius rising you come across as open, optimistic and adventurous. You look for wide horizons – in travel, ideas or conversation – and lift others with your confidence. Your honesty is refreshing; a moment’s pause before you voice it can help.',
       capricorn:
-        'Capricorn rising gives you a serious, composed presence. You approach things with structure, take on responsibility and often seem older than your years. Your dry humour shows over time. Allow yourself to enjoy a success before setting the next goal.',
+        'Capricorn rising gives you a serious, composed presence. You approach things with structure, take on responsibility and often seem older than your years. Your dry humor shows over time. Allow yourself to enjoy a success before setting the next goal.',
       aquarius:
         'With Aquarius rising you appear independent, friendly and a little unconventional. You like to think outside the box, are drawn to new ideas and meet people as equals. Freedom matters to you – closeness can still have its place, even when it surprises you.',
       pisces:
-        'Pisces rising gives you a soft, empathetic and imaginative presence. You pick up subtle moods and approach people intuitively. Others experience you as understanding and creative. Clear boundaries help you stay with yourself instead of getting lost in other people’s feelings.',
+        'Pisces rising gives you a soft, empathetic and imaginative presence. You pick up subtle moods and approach people intuitively. Others experience you as understanding and creative. Clear boundaries help you stay grounded in yourself instead of getting lost in other people’s feelings.',
     },
   },
   faq: {
@@ -333,7 +333,7 @@ const en: AscendantCopy = {
       {
         question: 'How accurate is the rising sign calculator?',
         answer:
-          'It calculates the ascendant astronomically from sidereal time, latitude and the tilt of the Earth’s axis. Accuracy depends mostly on your input: a birth time that is 15 minutes off can shift the result by several degrees. If the result is near 0° or 29°, it is worth looking at the neighbouring sign.',
+          'It calculates the ascendant astronomically from sidereal time, latitude and the tilt of the Earth’s axis. Accuracy depends mostly on your input: a birth time that is 15 minutes off can shift the result by several degrees. If the result is near 0° or 29°, it is worth looking at the neighboring sign.',
       },
       {
         question: 'Do I need to adjust for daylight saving time myself?',
@@ -379,7 +379,7 @@ const es: AscendantCopy = {
     title: 'Tus datos de nacimiento',
     date: 'Fecha de nacimiento',
     time: 'Hora de nacimiento',
-    timeHint: 'Lo más exacta posible; lo ideal es tomarla de tu partida de nacimiento.',
+    timeHint: 'Lo más exacta posible; lo ideal es tomarla de tu partida o acta de nacimiento.',
     place: 'Lugar de nacimiento',
     placeHint: 'Ciudad y país, p. ej. «Sevilla, España» o «Bogotá, Colombia».',
     placePlaceholder: 'p. ej. Valencia, España',
@@ -430,7 +430,7 @@ const es: AscendantCopy = {
       'Si naciste cerca de un cambio de signo, unos pocos minutos pueden marcar la diferencia. Por eso la calculadora también muestra el grado dentro del signo: valores cercanos a 0° o 29° indican que el signo vecino también es posible.',
     ],
     tips: [
-      'La fuente más fiable es tu partida de nacimiento o el libro de familia.',
+      'La fuente más fiable es tu partida o acta de nacimiento.',
       'Introduce la hora que regía entonces en el lugar; del horario de verano nos encargamos nosotros.',
       'Si solo conoces una hora aproximada, calcula la opción más temprana y la más tardía y compáralas.',
     ],
@@ -609,7 +609,7 @@ const it: AscendantCopy = {
       taurus:
         'L’ascendente Toro trasmette calma, concretezza e affidabilità. Ti prendi il tuo tempo prima di impegnarti e apprezzi la bellezza, il piacere e la stabilità. Accanto a te le persone si sentono al sicuro. La sfida può essere accettare il cambiamento quando ciò che conosci ti fa stare bene.',
       gemini:
-        'Con ascendente Gemelli accogli il mondo con curiosità e leggerezza. Stringi contatti in fretta, fai domande e di solito hai una risposta brillante pronta. Gli altri ti percepiscono sveglio e versatile. Ti aiuta restare su un tema quando conta davvero.',
+        'Con ascendente Gemelli accogli il mondo con curiosità e leggerezza. Stringi contatti in fretta, fai domande e di solito hai una risposta brillante pronta. Gli altri ti percepiscono sveglio e versatile. Ti aiuta restare concentrato su un solo tema quando conta davvero.',
       cancer:
         'L’ascendente Cancro ti dona una presenza dolce e attenta. Cogli gli stati d’animo all’istante e ti avvicini alle novità con una certa prudenza. Chi ti conosce apprezza la tua premura e la tua memoria per i dettagli. È importante prenderti cura anche di te, non solo degli altri.',
       leo: 'Con ascendente Leone hai una presenza calda e luminosa. Ti piace mostrarti sicuro, entusiasmare gli altri e far vedere ciò che ti sta a cuore. Generosità e orgoglio fanno parte di te. Una bella lezione: sentirti apprezzato anche quando non c’è pubblico.',
@@ -624,7 +624,7 @@ const it: AscendantCopy = {
       capricorn:
         'L’ascendente Capricorno ti dona una presenza seria e composta. Affronti le cose con metodo, ti assumi responsabilità e spesso sembri più maturo della tua età. Col tempo emerge il tuo umorismo asciutto. Concediti di goderti un successo prima di fissare il prossimo obiettivo.',
       aquarius:
-        'Con ascendente Acquario ti presenti indipendente, cordiale e un po’ anticonvenzionale. Ti piace pensare fuori dagli schemi, sei attratto dalle novità e tratti le persone alla pari. La libertà per te è importante, ma anche la vicinanza può trovare spazio, anche quando ti sorprende.',
+        'Con ascendente Acquario ti presenti indipendente, cordiale e un po’ anticonvenzionale. Ti piace pensare fuori dagli schemi, sei attratto dalle novità e tratti le persone alla pari. La libertà per te è importante, ma anche la vicinanza può trovare spazio, persino quando ti sorprende.',
       pisces:
         'L’ascendente Pesci ti dona una presenza morbida, empatica e piena di fantasia. Cogli le sfumature di ogni atmosfera e ti avvicini alle persone in modo intuitivo. Gli altri ti percepiscono comprensivo e creativo. Confini chiari ti aiutano a restare te stesso invece di perderti nelle emozioni altrui.',
     },
@@ -635,7 +635,7 @@ const it: AscendantCopy = {
       {
         question: 'Posso calcolare l’ascendente senza l’ora di nascita?',
         answer:
-          'Non in modo affidabile. Poiché l’ascendente cambia circa ogni due ore, il calcolo ha bisogno dell’orario. Senza puoi solo restringere le possibilità confrontando orari presto e tardi. Il segno solare, e di solito anche quello lunare, si ricavano invece già dalla data.',
+          'Non in modo affidabile. Poiché l’ascendente cambia circa ogni due ore, il calcolo ha bisogno dell’orario. Senza, puoi solo restringere le possibilità confrontando il primo e l’ultimo orario possibile. Il segno solare, e di solito anche quello lunare, si ricavano invece già dalla data.',
       },
       {
         question: 'Quanto è preciso il calcolo dell’ascendente?',
@@ -643,7 +643,7 @@ const it: AscendantCopy = {
           'L’ascendente viene calcolato in modo astronomico a partire dal tempo siderale, dalla latitudine e dall’inclinazione dell’asse terrestre. La precisione dipende soprattutto dai tuoi dati: un’ora di nascita sbagliata di 15 minuti può spostare il risultato di diversi gradi. Se il risultato è vicino a 0° o 29°, vale la pena guardare anche il segno vicino.',
       },
       {
-        question: 'Devo togliere io l’ora legale?',
+        question: 'Devo sottrarre io l’ora legale?',
         answer:
           'No. Inserisci l’ora in vigore nel luogo di nascita e scegli il fuso orario corrispondente. Il calcolatore applica automaticamente l’ora legale e le regole storiche di quel fuso.',
       },
@@ -677,150 +677,150 @@ const fr: AscendantCopy = {
   meta: {
     title: 'Calcul ascendant gratuit et précis | 4mytarot',
     description:
-      'Calculez votre ascendant avec date, heure et lieu de naissance : gratuit, sans inscription, avec signe solaire et lunaire et les 12 ascendants expliqués.',
+      'Calcule ton ascendant gratuitement et sans inscription à partir de ta date, ton heure et ton lieu de naissance, avec tes signes solaire et lunaire.',
   },
   title: 'Calcul de l’ascendant',
   intro:
-    'Indiquez votre date, votre heure et votre lieu de naissance pour découvrir quel signe du zodiaque se levait à l’horizon est à votre naissance, ainsi que votre signe solaire, votre signe lunaire et une courte interprétation.',
+    'Indique ta date, ton heure et ton lieu de naissance pour découvrir quel signe du zodiaque se levait à l’horizon est au moment de ta naissance, ainsi que ton signe solaire, ton signe lunaire et une courte interprétation.',
   facts: ['Gratuit, sans inscription', 'Fuseau horaire et heure d’été inclus', 'Soleil, Lune et ascendant'],
   form: {
-    title: 'Vos données de naissance',
+    title: 'Tes données de naissance',
     date: 'Date de naissance',
     time: 'Heure de naissance',
-    timeHint: 'Aussi précise que possible, idéalement celle de votre acte de naissance.',
+    timeHint: 'Aussi précise que possible, idéalement celle de ton acte de naissance.',
     place: 'Lieu de naissance',
-    placeHint: 'Ville et pays, par ex. « Lyon, France ».',
+    placeHint: 'Ville et pays, par ex. « Lyon, France ».',
     placePlaceholder: 'par ex. Nantes, France',
     timeZone: 'Fuseau horaire du lieu de naissance',
-    timeZoneHint: 'Le fuseau horaire de votre appareil est présélectionné. L’heure d’été est prise en compte automatiquement.',
+    timeZoneHint: 'Le fuseau horaire de ton appareil est présélectionné. L’heure d’été est prise en compte automatiquement.',
     submit: 'Calculer mon ascendant',
     calculating: 'Calcul en cours…',
-    privacy: 'Vos données ne sont pas enregistrées. Seul le nom du lieu est envoyé à OpenStreetMap pour trouver ses coordonnées.',
+    privacy: 'Tes données ne sont pas enregistrées. Seul le nom du lieu est envoyé à OpenStreetMap pour trouver ses coordonnées.',
     errors: {
-      date: 'Veuillez saisir une date de naissance valide.',
-      time: 'Veuillez saisir votre heure de naissance (heures et minutes).',
-      place: 'Veuillez saisir votre lieu de naissance (au moins deux caractères).',
-      timeZone: 'Veuillez choisir un fuseau horaire valide.',
-      geocoding: 'Nous n’avons pas trouvé ce lieu. Essayez avec la ville et le pays, par ex. « Liège, Belgique ».',
-      failed: 'Le calcul n’a pas abouti. Vérifiez vos données et réessayez.',
+      date: 'Saisis une date de naissance valide.',
+      time: 'Saisis ton heure de naissance (heures et minutes).',
+      place: 'Saisis ton lieu de naissance (au moins deux caractères).',
+      timeZone: 'Choisis un fuseau horaire valide.',
+      geocoding: 'Nous n’avons pas trouvé ce lieu. Essaie avec la ville et le pays, par ex. « Liège, Belgique ».',
+      failed: 'Le calcul n’a pas abouti. Vérifie tes données et réessaie.',
     },
   },
   result: {
-    title: 'Votre résultat',
+    title: 'Ton résultat',
     ascendant: 'Ascendant',
     sun: 'Signe solaire',
     moon: 'Signe lunaire',
     degree: '{degree}° dans le signe',
-    moonBoundary: 'La Lune se trouvait près de la limite entre deux signes : le signe voisin peut aussi résonner en vous.',
+    moonBoundary: 'La Lune se trouvait près de la limite entre deux signes : le signe voisin peut aussi résonner en toi.',
     placeFound: 'Lieu trouvé',
     placeApprox: 'Correspondance approximative – à vérifier',
     timeZoneUsed: 'Calculé avec {offset}',
-    zoneMismatch: 'Le fuseau horaire choisi correspond mal à la position de ce lieu. Vérifiez que vous avez bien choisi le fuseau du lieu de naissance.',
+    zoneMismatch: 'Le fuseau horaire choisi ne correspond pas bien à la position de ce lieu. Vérifie que tu as bien choisi le fuseau du lieu de naissance.',
     signProfile: 'Voir le profil du signe',
-    interpretationTitle: 'Ce que votre ascendant dit de vous',
+    interpretationTitle: 'Ce que ton ascendant dit de toi',
     ctaTitle: 'Aller plus loin',
     ctaText:
-      'L’analyse astrologique premium réunit Soleil, Lune et ascendant en un portrait détaillé de votre personnalité. Ou posez votre question aux cartes.',
+      'L’analyse astrologique Premium réunit Soleil, Lune et ascendant en un portrait détaillé de ta personnalité. Ou pose ta question aux cartes.',
     ctaAstro: 'Voir l’analyse astrologique',
     ctaReading: 'Commencer un tirage de tarot',
   },
   what: {
-    title: 'Qu’est-ce que l’ascendant ?',
+    title: 'Qu’est-ce que l’ascendant ?',
     paragraphs: [
-      'L’ascendant est le signe du zodiaque qui se levait à l’horizon est au moment de votre naissance. Votre signe solaire dépend de votre date d’anniversaire ; l’ascendant, lui, dépend de l’heure et du lieu. C’est pourquoi deux personnes nées le même jour ont souvent des ascendants très différents.',
-      'En astrologie, l’ascendant décrit votre manière d’aborder le monde : la première impression que vous donnez, votre style spontané et l’attitude avec laquelle vous commencez quelque chose de nouveau. C’est le point de départ du thème astral, à la pointe de la maison I.',
-      'Voyez-le comme un miroir, non comme un destin. Les descriptions vous invitent à vous observer : quels traits reconnaissez-vous, lesquels moins ?',
+      'L’ascendant est le signe du zodiaque qui se levait à l’horizon est au moment de ta naissance. Ton signe solaire dépend de ta date d’anniversaire ; l’ascendant, lui, dépend de l’heure et du lieu. C’est pourquoi deux personnes nées le même jour ont souvent des ascendants très différents.',
+      'En astrologie, l’ascendant décrit ta manière d’aborder le monde : la première impression que tu donnes, ton style spontané et l’attitude avec laquelle tu te lances dans quelque chose de nouveau. C’est le point de départ du thème astral, à la pointe de la maison I.',
+      'Vois-le comme un miroir, pas comme un destin. Les descriptions t’invitent à t’observer : quels traits reconnais-tu, lesquels moins ?',
     ],
   },
   birthTime: {
     title: 'Pourquoi l’heure de naissance compte autant',
     paragraphs: [
-      'Avec la rotation de la Terre, tout le zodiaque défile à l’horizon en environ 24 heures. En moyenne, l’ascendant change donc de signe toutes les deux heures environ – aux latitudes moyennes parfois en moins d’une heure, parfois seulement après plus de trois.',
-      'Si vous êtes né près d’un changement de signe, quelques minutes peuvent faire la différence. C’est pourquoi le calcul indique aussi le degré dans le signe : une valeur proche de 0° ou de 29° signifie que le signe voisin est également possible.',
+      'Avec la rotation de la Terre, tout le zodiaque défile à l’horizon en environ 24 heures. En moyenne, l’ascendant change donc de signe toutes les deux heures environ – sous nos latitudes, parfois en moins d’une heure, parfois seulement au bout de plus de trois heures.',
+      'Si ta naissance a eu lieu près d’un changement de signe, quelques minutes peuvent faire la différence. C’est pourquoi le calcul indique aussi le degré dans le signe : une valeur proche de 0° ou de 29° signifie que le signe voisin est également possible.',
     ],
     tips: [
-      'La source la plus fiable est votre acte de naissance (copie intégrale).',
-      'Saisissez l’heure en vigueur à l’époque sur place : nous nous occupons de l’heure d’été.',
-      'Si vous ne connaissez qu’une heure approximative, calculez l’hypothèse la plus tôt et la plus tardive, puis comparez.',
+      'La source la plus fiable est ton acte de naissance (copie intégrale).',
+      'Saisis l’heure locale de l’époque : nous nous occupons de l’heure d’été.',
+      'Si tu ne connais qu’une heure approximative, fais le calcul avec l’heure la plus tôt et la plus tardive possibles, puis compare.',
     ],
   },
   trio: {
     title: 'Soleil, Lune et ascendant',
     items: [
-      { label: 'Soleil', text: 'Votre essence : ce qui vous anime et la personne que vous voulez devenir.' },
-      { label: 'Lune', text: 'Votre monde émotionnel : ce dont vous avez besoin pour vous sentir en sécurité.' },
-      { label: 'Ascendant', text: 'Votre présence : votre façon d’apparaître, de commencer et d’agir sur les autres.' },
+      { label: 'Soleil', text: 'Ton essence : ce qui t’anime et la personne que tu veux devenir.' },
+      { label: 'Lune', text: 'Ton monde émotionnel : ce dont tu as besoin pour te sentir en sécurité.' },
+      { label: 'Ascendant', text: 'Ta présence : ta façon d’apparaître, de commencer et d’agir sur les autres.' },
     ],
   },
   signs: {
     title: 'Les 12 ascendants en un coup d’œil',
-    intro: 'En bref : comment chaque ascendant peut colorer la façon dont vous apparaissez aux autres et abordez la nouveauté.',
+    intro: 'En bref : comment chaque ascendant peut colorer la façon dont tu apparais aux autres et abordes la nouveauté.',
     more: 'Voir le profil',
     heading: 'Ascendant {sign}',
     items: {
       aries:
-        'Ascendant Bélier, vous apparaissez direct et plein d’élan. Vous aimez prendre l’initiative, dire ce que vous pensez, et vous avez besoin de bouger. Les autres vous trouvent courageux et franc – parfois impatient. Votre défi : orienter votre énergie consciemment plutôt que foncer tête baissée.',
+        'Avec un ascendant Bélier, tu dégages franchise et élan. Tu aimes prendre l’initiative, dire ce que tu penses, et tu as besoin de bouger. Les autres voient en toi quelqu’un de courageux et de direct – parfois d’impatient. Ton défi : canaliser ton énergie consciemment plutôt que foncer tête baissée.',
       taurus:
-        'L’ascendant Taureau dégage calme, ancrage et fiabilité. Vous prenez votre temps avant de vous engager et appréciez la beauté, le plaisir et la stabilité. On se sent en sécurité à vos côtés. Le défi peut être d’accepter le changement quand le connu vous convient.',
+        'L’ascendant Taureau dégage calme, ancrage et fiabilité. Tu prends ton temps avant de t’engager et tu apprécies la beauté, le plaisir et la stabilité. On se sent en sécurité à tes côtés. Le défi peut être d’accepter le changement quand le connu te convient.',
       gemini:
-        'Ascendant Gémeaux, vous abordez le monde avec curiosité et aisance. Vous créez vite des liens, posez des questions et avez souvent la réplique facile. Les autres vous voient vif et polyvalent. Il vous aide de rester sur un sujet quand il compte vraiment.',
+        'Avec un ascendant Gémeaux, tu abordes le monde avec curiosité et aisance. Tu crées vite des liens, tu poses des questions et tu as souvent la répartie facile. Les autres voient en toi quelqu’un de vif et de polyvalent. Ce qui t’aide : rester concentré sur un sujet quand il compte vraiment.',
       cancer:
-        'L’ascendant Cancer vous donne une présence douce et attentive. Vous captez les ambiances aussitôt et vous approchez de la nouveauté avec une certaine prudence. Vos proches apprécient votre sollicitude et votre mémoire des détails. Pensez à prendre soin de vous, pas seulement des autres.',
-      leo: 'Ascendant Lion, vous avez une présence chaleureuse et rayonnante. Vous aimez vous montrer assuré, enthousiasmer les autres et montrer ce qui vous tient à cœur. Générosité et fierté font partie de vous. Une belle leçon : vous sentir reconnu même sans public.',
+        'L’ascendant Cancer te donne une présence douce et attentive. Tu captes les ambiances aussitôt et tu abordes la nouveauté avec une certaine prudence. Tes proches apprécient ta sollicitude et ta mémoire des détails. Pense à prendre soin de toi, pas seulement des autres.',
+      leo: 'Avec un ascendant Lion, tu as une présence chaleureuse et rayonnante. Tu aimes te montrer sûr de toi, enthousiasmer les autres et montrer ce qui te tient à cœur. Générosité et fierté font partie de toi. Une belle leçon : te sentir reconnu même sans public.',
       virgo:
-        'L’ascendant Vierge paraît attentif, clair et serviable. Vous observez avec soin avant d’agir et voyez vite ce qui peut être amélioré. Les autres se fient à votre rigueur. Soyez aussi bienveillant envers vous-même qu’envers les personnes que vous aidez.',
+        'L’ascendant Vierge donne une allure attentive, claire et serviable. Tu observes avec soin avant d’agir et tu vois vite ce qui peut être amélioré. Les autres se fient à ta rigueur. Sois aussi bienveillant envers toi-même qu’envers les personnes que tu aides.',
       libra:
-        'Ascendant Balance, vous allez vers les autres avec charme, tact et ouverture. Vous avez le sens de l’harmonie, du style et des solutions équitables, et vous rapprochez les gens. Trancher ou dire non peut être difficile : vos propres envies méritent de compter tout autant.',
+        'Avec un ascendant Balance, tu vas vers les autres avec charme, tact et ouverture. Tu as le sens de l’harmonie, du style et des solutions équitables, et tu rapproches les gens. Trancher ou dire non peut être difficile : tes propres envies méritent de compter tout autant.',
       scorpio:
-        'L’ascendant Scorpion vous confère une présence intense, un peu mystérieuse. Vous ne vous dévoilez pas tout de suite, mais vous percevez énormément. Les autres sentent votre profondeur et votre détermination. Chez vous, la confiance se construit lentement – et n’en est que plus solide.',
+        'L’ascendant Scorpion te confère une présence intense, un peu mystérieuse. Tu ne te dévoiles pas tout de suite, mais tu perçois énormément de choses. Les autres sentent ta profondeur et ta détermination. Chez toi, la confiance se construit lentement – et n’en est que plus solide.',
       sagittarius:
-        'Ascendant Sagittaire, vous paraissez ouvert, optimiste et aventureux. Vous cherchez les grands horizons – en voyage, dans les idées ou la conversation – et communiquez votre confiance. Votre franchise est rafraîchissante ; un court temps de réflexion avant de parler peut aider.',
+        'Avec un ascendant Sagittaire, tu parais ouvert, optimiste et aventureux. Tu cherches les grands horizons – en voyage, dans les idées ou la conversation – et tu transmets ta confiance. Ta franchise est rafraîchissante ; un court temps de réflexion avant de parler peut aider.',
       capricorn:
-        'L’ascendant Capricorne vous donne une présence sérieuse et posée. Vous abordez les choses avec méthode, prenez vos responsabilités et semblez souvent plus mûr que votre âge. Votre humour pince-sans-rire se révèle avec le temps. Accordez-vous le temps de savourer une réussite avant le prochain objectif.',
+        'L’ascendant Capricorne te donne une présence sérieuse et posée. Tu abordes les choses avec méthode, tu prends tes responsabilités et tu sembles souvent plus mûr que ton âge. Ton humour pince-sans-rire se révèle avec le temps. Accorde-toi le temps de savourer une réussite avant de viser l’objectif suivant.',
       aquarius:
-        'Ascendant Verseau, vous apparaissez indépendant, amical et un brin original. Vous aimez sortir des sentiers battus, êtes attiré par la nouveauté et traitez chacun d’égal à égal. Votre liberté vous est précieuse – la proximité peut pourtant trouver sa place, même quand elle vous surprend.',
+        'Avec un ascendant Verseau, tu parais indépendant, amical et un brin original. Tu aimes sortir des sentiers battus, la nouveauté t’attire et tu traites chacun d’égal à égal. Ta liberté t’est précieuse – la proximité peut pourtant trouver sa place, même quand elle te surprend.',
       pisces:
-        'L’ascendant Poissons vous donne une présence douce, empathique et pleine d’imagination. Vous percevez les ambiances les plus subtiles et allez vers les autres de façon intuitive. On vous trouve compréhensif et créatif. Des limites claires vous aident à rester vous-même au lieu de vous perdre dans les émotions des autres.',
+        'L’ascendant Poissons te donne une présence douce, empathique et pleine d’imagination. Tu perçois les ambiances les plus subtiles et tu vas vers les autres de façon intuitive. On te trouve compréhensif et créatif. Des limites claires t’aident à rester toi-même au lieu de te perdre dans les émotions des autres.',
     },
   },
   faq: {
     title: 'Questions fréquentes sur l’ascendant',
     items: [
       {
-        question: 'Puis-je calculer mon ascendant sans heure de naissance ?',
+        question: 'Puis-je calculer mon ascendant sans heure de naissance ?',
         answer:
-          'Pas de façon fiable. Comme l’ascendant change environ toutes les deux heures, le calcul a besoin de l’heure. Sans elle, vous pouvez seulement réduire les possibilités en comparant une heure matinale et une heure tardive. Le signe solaire, et le plus souvent le signe lunaire, se déduisent en revanche de la seule date.',
+          'Pas de façon fiable. Comme l’ascendant change environ toutes les deux heures, le calcul a besoin de l’heure. Sans elle, tu peux seulement réduire les possibilités en comparant une heure matinale et une heure tardive. Le signe solaire, et le plus souvent le signe lunaire, se déduisent en revanche de la seule date.',
       },
       {
-        question: 'Quelle est la précision du calcul de l’ascendant ?',
+        question: 'Quelle est la précision du calcul de l’ascendant ?',
         answer:
-          'L’ascendant est calculé de façon astronomique à partir du temps sidéral, de la latitude et de l’inclinaison de l’axe terrestre. La précision dépend surtout de vos données : une heure de naissance décalée de 15 minutes peut déplacer le résultat de plusieurs degrés. Si le résultat est proche de 0° ou de 29°, regardez aussi le signe voisin.',
+          'L’ascendant est calculé de façon astronomique à partir du temps sidéral, de la latitude et de l’inclinaison de l’axe terrestre. La précision dépend surtout de tes données : une heure de naissance décalée de 15 minutes peut déplacer le résultat de plusieurs degrés. Si le résultat est proche de 0° ou de 29°, regarde aussi le signe voisin.',
       },
       {
-        question: 'Dois-je retirer moi-même l’heure d’été ?',
+        question: 'Dois-je retirer moi-même l’heure d’été ?',
         answer:
-          'Non. Saisissez l’heure en vigueur sur le lieu de naissance et choisissez le fuseau horaire correspondant. Le calcul applique automatiquement l’heure d’été et les règles historiques de ce fuseau.',
+          'Non. Saisis l’heure en vigueur sur le lieu de naissance et choisis le fuseau horaire correspondant. Le calcul applique automatiquement l’heure d’été et les règles historiques de ce fuseau.',
       },
       {
-        question: 'Quelle différence entre signe astrologique et ascendant ?',
+        question: 'Quelle différence entre signe astrologique et ascendant ?',
         answer:
-          'Votre signe astrologique (signe solaire) indique où se trouvait le Soleil le jour de votre naissance et décrit votre essence. L’ascendant dépend de l’heure et du lieu et décrit plutôt votre façon d’apparaître et de commencer. Avec le signe lunaire, ce sont les trois points clés d’un thème astral.',
+          'Ton signe astrologique (signe solaire) indique où se trouvait le Soleil le jour de ta naissance et décrit ton essence. L’ascendant dépend de l’heure et du lieu et décrit plutôt ta façon d’apparaître et de te lancer. Avec le signe lunaire, ce sont les trois points clés d’un thème astral.',
       },
       {
-        question: 'Mes données de naissance sont-elles enregistrées ?',
+        question: 'Mes données de naissance sont-elles enregistrées ?',
         answer:
-          'Non. Le calcul se fait dans votre navigateur. Seul le nom du lieu saisi est envoyé au service de cartographie OpenStreetMap pour trouver ses coordonnées.',
+          'Non. Le calcul se fait dans ton navigateur. Seul le nom du lieu saisi est envoyé au service de cartographie OpenStreetMap pour trouver ses coordonnées.',
       },
       {
-        question: 'Mon ascendant détermine-t-il mon avenir ?',
+        question: 'Mon ascendant détermine-t-il mon avenir ?',
         answer:
-          'Non. Nous voyons l’astrologie comme un outil de réflexion sur soi. Les interprétations peuvent nourrir votre réflexion, mais elles ne remplacent ni vos propres décisions ni l’avis d’un professionnel.',
+          'Non. Nous voyons l’astrologie comme un outil de réflexion sur soi. Les interprétations peuvent nourrir ta réflexion, mais elles ne remplacent ni tes propres décisions ni l’avis d’un professionnel.',
       },
     ],
   },
   cta: {
-    title: 'Votre profil astrologique complet',
-    text: 'Dans l’analyse astrologique, nous réunissons Soleil, Lune et ascendant en un portrait détaillé de vos forces, de vos besoins et de vos pistes d’évolution.',
+    title: 'Ton profil astrologique complet',
+    text: 'Dans l’analyse astrologique, nous réunissons Soleil, Lune et ascendant en un portrait détaillé de tes forces, de tes besoins et de tes pistes d’évolution.',
     astro: 'Ouvrir l’analyse astrologique',
     reading: 'Interroger les cartes',
   },
@@ -879,8 +879,8 @@ const tr: AscendantCopy = {
   what: {
     title: 'Yükselen burç nedir?',
     paragraphs: [
-      'Yükselen burç (asendant), doğduğun anda doğu ufkunda yükselen zodyak burcudur. Güneş burcun doğum gününe bağlıdır; yükselen burç ise doğum saatine ve yerine. Bu yüzden aynı gün doğan iki kişinin yükselen burçları çoğu zaman birbirinden çok farklıdır.',
-      'Astrolojide yükselen burç, dünyaya nasıl yaklaştığını anlatır: bıraktığın ilk izlenimi, kendiliğinden tarzını ve yeni bir şeye başlarken takındığın tavrı. Doğum haritasının başlangıç noktasıdır ve birinci evin başlangıcını belirler.',
+      'Yükselen burç (asendan), doğduğun anda doğu ufkunda yükselen burçtur. Güneş burcun doğum gününe bağlıdır; yükselen burç ise doğum saatine ve yerine. Bu yüzden aynı gün doğan iki kişinin yükselen burçları çoğu zaman birbirinden çok farklıdır.',
+      'Astrolojide yükselen burç, dünyaya nasıl yaklaştığını anlatır: bıraktığın ilk izlenimi, doğal tarzını ve yeni bir şeye başlarken takındığın tavrı. Doğum haritasının başlangıç noktasıdır ve birinci evin başlangıcını belirler.',
       'Onu bir kader değil, bir ayna olarak gör. Açıklamalar seni kendini gözlemlemeye davet ediyor: hangi yönleri kendinde tanıyorsun, hangilerini daha az?',
     ],
   },
@@ -899,26 +899,26 @@ const tr: AscendantCopy = {
   trio: {
     title: 'Güneş, Ay ve yükselen burç',
     items: [
-      { label: 'Güneş', text: 'Özün: seni harekete geçiren şey ve dönüşmek istediğin kişi.' },
+      { label: 'Güneş', text: 'Özün: seni harekete geçiren şey ve olmak istediğin kişi.' },
       { label: 'Ay', text: 'Duygu dünyan: kendini güvende ve evinde hissetmek için neye ihtiyaç duyduğun.' },
       { label: 'Yükselen', text: 'Duruşun: nasıl göründüğün, yeni şeylere nasıl başladığın ve başkalarını nasıl etkilediğin.' },
     ],
   },
   signs: {
     title: 'Bir bakışta 12 yükselen burç',
-    intro: 'Kısaca: her yükselen burç, başkalarına nasıl göründüğünü ve yeniliklere nasıl yaklaştığını nasıl şekillendirebilir.',
+    intro: 'Kısaca: Her yükselen burç, başkalarına nasıl göründüğünü ve yeniliklere yaklaşımını nasıl şekillendirebilir?',
     more: 'Profili gör',
     heading: 'Yükselen {sign}',
     items: {
       aries:
         'Yükselen Koç ile doğrudan ve canlı bir izlenim bırakırsın. İnisiyatif almayı seversin, düşündüğünü söylersin ve harekete ihtiyaç duyarsın. Başkaları seni cesur ve dürüst bulur – bazen de sabırsız. Görevin, enerjini körü körüne atılmak yerine bilinçli biçimde yönlendirmek.',
       taurus:
-        'Yükselen Boğa sakin, ayakları yere basan ve güvenilir bir hava taşır. Bir şeye bağlanmadan önce acele etmezsin; güzelliğe, keyfe ve istikrara değer verirsin. İnsanlar yanında kendini güvende hisseder. Zorluk, tanıdık olan iyi hissettirirken değişime alan açmak olabilir.',
+        'Yükselen Boğa sakin, ayakları yere basan ve güvenilir bir hava taşır. Bir şeye bağlanmadan önce acele etmezsin; güzelliğe, keyfe ve istikrara değer verirsin. İnsanlar yanında kendini güvende hisseder. Zorlandığın nokta, tanıdık olan bu kadar iyi hissettirirken değişime alan açmak olabilir.',
       gemini:
         'Yükselen İkizler ile dünyayı merak ve rahatlıkla karşılarsın. Hızla bağlantı kurar, sorular sorar ve çoğu zaman hazır cevaplı olursun. Başkaları seni uyanık ve çok yönlü bulur. Gerçekten önemli olduğunda tek bir konuda kalmak sana iyi gelir.',
       cancer:
         'Yükselen Yengeç sana yumuşak ve dikkatli bir duruş verir. Ortamdaki havayı anında sezer, yeniliklere biraz temkinli yaklaşırsın. Seni tanıyanlar ilgini ve ayrıntılara dair hafızanı takdir eder. Yalnızca başkalarına değil, kendine de özen göstermen önemli.',
-      leo: 'Yükselen Aslan ile sıcak ve ışıltılı bir varlığın vardır. Kendinden emin görünmeyi, başkalarını coşturmayı ve önem verdiğin şeyleri göstermeyi seversin. Cömertlik ve gurur senin bir parçan. Güzel bir ders: seyirci olmadığında da değerli hissetmek.',
+      leo: 'Yükselen Aslan ile sıcak ve ışıltılı bir varlığın vardır. Kendinden emin görünmeyi, başkalarını coşturmayı ve önem verdiğin şeyleri göstermeyi seversin. Cömertlik ve gurur senin bir parçan. Güzel bir ders: Alkışlayan kimse yokken de kendini değerli hissetmek.',
       virgo:
         'Yükselen Başak dikkatli, net ve yardımsever görünür. Harekete geçmeden önce dikkatle gözlemler, neyin iyileştirilebileceğini hemen görürsün. Başkaları titizliğine güvenir. Yardım ettiğin insanlara olduğu kadar kendine de nazik olmayı unutma.',
       libra:
@@ -930,7 +930,7 @@ const tr: AscendantCopy = {
       capricorn:
         'Yükselen Oğlak sana ciddi ve toparlanmış bir duruş verir. İşlere düzenli yaklaşır, sorumluluk alır ve çoğu zaman yaşından olgun görünürsün. Zamanla ince mizahın ortaya çıkar. Bir sonraki hedefi koymadan önce başarının tadını çıkarmaya izin ver.',
       aquarius:
-        'Yükselen Kova ile bağımsız, dostça ve biraz sıra dışı görünürsün. Farklı düşünmeyi seversin, yeniliklere ilgi duyar ve insanlara eşit düzeyde yaklaşırsın. Özgürlüğün senin için önemli – yakınlık da yer bulabilir, seni şaşırtsa bile.',
+        'Yükselen Kova ile bağımsız, dostça ve biraz sıra dışı görünürsün. Farklı düşünmeyi seversin, yeniliklere ilgi duyar ve insanlara eşit düzeyde yaklaşırsın. Özgürlüğün senin için önemli – ama yakınlığa da yer açabilirsin, bu seni şaşırtsa bile.',
       pisces:
         'Yükselen Balık sana yumuşak, empatik ve hayal gücü zengin bir duruş verir. İnce ruh hâllerini sezer, insanlara sezgisel yaklaşırsın. Başkaları seni anlayışlı ve yaratıcı bulur. Net sınırlar, başkalarının duygularında kaybolmak yerine kendinde kalmana yardım eder.',
     },
@@ -949,7 +949,7 @@ const tr: AscendantCopy = {
           'Yükselen burç; yıldız zamanı, enlem ve Dünya ekseninin eğikliğinden astronomik olarak hesaplanır. Doğruluk büyük ölçüde girdiğin bilgilere bağlıdır: 15 dakika sapan bir doğum saati sonucu birkaç derece kaydırabilir. Sonuç 0° ya da 29°’a yakınsa komşu burca da bakmaya değer.',
       },
       {
-        question: 'Yaz saatini kendim mi düşmeliyim?',
+        question: 'Yaz saati farkını kendim mi hesaplamalıyım?',
         answer:
           'Hayır. Doğum yerinde geçerli olan saati gir ve uygun saat dilimini seç. Hesaplayıcı o saat diliminin yaz saati ve tarihsel kurallarını otomatik olarak uygular.',
       },
@@ -965,7 +965,7 @@ const tr: AscendantCopy = {
       {
         question: 'Yükselen burcum geleceğimi belirler mi?',
         answer:
-          'Hayır. Astrolojiyi bir öz düşünüm aracı olarak görüyoruz. Yorumlar sana düşünecek bir şeyler verebilir, ama kendi kararlarının ya da uzman bir danışmanlığın yerini tutmaz.',
+          'Hayır. Astrolojiyi kendini tanımaya yardımcı bir düşünme aracı olarak görüyoruz. Yorumlar sana düşünecek bir şeyler verebilir, ama kendi kararlarının ya da uzman bir danışmanlığın yerini tutmaz.',
       },
     ],
   },

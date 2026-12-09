@@ -12,7 +12,7 @@ Each element speaks of the suit of air. Wind, clouds and birds all belong to the
 
 Reversed in love, the Page of Swords often shows communication that has become sharp, scattered or secretive. For couples, it can be the habit of turning every disagreement into a debate you need to win, or of reading your partner's phone, checking their likes and collecting "evidence" instead of asking. It can also show messages sent in a rush: a sarcastic comment in the middle of the night that lands far harder than intended.
 
-For singles, the reversed card may describe overanalysing every text, sharing screenshots with friends to decode a reply, or judging a new person on one remark. Sometimes it points to gossip in your circle that colours how you see someone. The card's advice is simple: slow down, ask directly and listen to the whole answer. A conversation in person usually clears up what ten messages cannot. The upright side is explained in [the Page of Swords in love](/en/guide/cards/page-of-swords-tarot-love/).
+For singles, the reversed card may describe overanalyzing every text, sharing screenshots with friends to decode a reply, or judging a new person on one remark. Sometimes it points to gossip in your circle that colors how you see someone. The card's advice is simple: slow down, ask directly and listen to the whole answer. A conversation in person usually clears up what ten messages cannot. The upright side is explained in [the Page of Swords in love](/en/guide/cards/page-of-swords-tarot-love/).
 
 ## Page of Swords as feelings
 
@@ -22,7 +22,7 @@ Reversed, the card can point to mixed signals: they are interested but defensive
 
 ## Page of Swords: yes or no?
 
-**Maybe** – the Page of Swords sits in the middle because it usually means you do not yet have enough information. The card is a messenger and a researcher; it asks you to find out more before you commit. It moves towards yes for questions about learning, writing, applying or asking: "Should I sign up for the course?" or "Should I ask my manager about the open role?" It moves towards no when you are about to act on rumours or a hasty assumption. Reversed, the maybe leans more towards "check your facts first". If you have a question waiting, the [yes or no tarot] lets you draw one card for it(/en/yes-no-tarot/).
+**Maybe** – the Page of Swords sits in the middle because it usually means you do not yet have enough information. The card is a messenger and a researcher; it asks you to find out more before you commit. It moves towards yes for questions about learning, writing, applying or asking: "Should I sign up for the course?" or "Should I ask my manager about the open role?" It moves towards no when you are about to act on rumors or a hasty assumption. Reversed, the maybe leans more towards "check your facts first". If you have a question waiting, the [yes or no tarot](/en/yes-no-tarot/) lets you draw one card for it.
 
 ## Page of Swords as your card of the day
 

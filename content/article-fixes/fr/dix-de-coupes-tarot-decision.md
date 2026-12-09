@@ -1,11 +1,11 @@
 ---
 title: Dix de Coupes tarot décision : oui ou non pour ton bonheur
 metaDescription: Dix de Coupes au tarot pour une décision : réponse oui ou non, signification à l'endroit et à l'envers et conseils pour choisir selon tes valeurs.
-reflectionQuestions: ["Si je choisis cette option, comment est-ce que je me vois vivre dans cinq ans, entouré de qui ?", "Quelle décision renforcerait les liens qui comptent vraiment pour moi ?", "Est-ce que je poursuis un bonheur réel ou une image idéale de la famille parfaite ?", "Quels besoins de mes proches et de moi-même n'ont pas encore été exprimés à voix haute ?"]
-notMeanings: ["Le Dix de Coupes ne garantit pas que ta décision n'aura aucune difficulté.", "Il ne signifie pas que tu dois sacrifier tes propres besoins pour satisfaire ta famille.", "Ce n'est pas une promesse de vie parfaite, mais une orientation vers ce qui nourrit le cœur."]
+reflectionQuestions: ["Si je choisis cette option, comment est-ce que je me vois vivre dans cinq ans, entouré de qui ?", "Quelle décision renforcerait les liens qui comptent vraiment pour moi ?", "Est-ce que je poursuis un bonheur réel ou une image idéale de la famille parfaite ?", "Quels besoins, les miens comme ceux de mes proches, n'ont pas encore été exprimés à voix haute ?"]
+notMeanings: ["Le Dix de Coupes ne garantit pas que ta décision sera sans difficulté.", "Il ne signifie pas que tu dois sacrifier tes propres besoins pour satisfaire ta famille.", "Ce n'est pas une promesse de vie parfaite, mais une orientation vers ce qui nourrit le cœur."]
 lifeSituations: ["Tu hésites à déménager pour te rapprocher de ta famille.", "Tu dois choisir entre un poste plus prestigieux et un rythme de vie plus serein.", "Vous vous demandez s'il est temps d'agrandir la famille ou d'acheter une maison.", "Tu envisages de te réconcilier avec un proche après une longue brouille."]
 ---
-Le Dix de Coupes au tarot, dans une question de décision, oriente vers le choix qui apporte le plus de paix et de bonheur durable, à toi comme à ceux que tu aimes. Cette carte incarne le bonheur familial, l'harmonie, l'accomplissement émotionnel et la bénédiction. Si tu l'as tirée face à un dilemme, elle te demande de placer ton cœur et tes relations au centre de la balance.
+Le Dix de Coupes au tarot, face à une décision, oriente vers le choix qui apporte le plus de paix et de bonheur durable, à toi comme à ceux que tu aimes. Cette carte incarne le bonheur familial, l'harmonie, l'accomplissement émotionnel et la bénédiction. Si tu l'as tirée face à un dilemme, elle te demande de placer ton cœur et tes relations au centre de la balance.
 
 ## Dix de Coupes : oui ou non ?
 
@@ -17,7 +17,7 @@ Ce oui vaut surtout pour les décisions liées à la vie personnelle : famille, 
 
 ## Le Dix de Coupes à l'endroit dans une décision
 
-Dans le tarot Rider-Waite, un couple se tient enlacé, un bras levé vers un arc-en-ciel où apparaissent dix coupes dorées. À côté d'eux, deux enfants dansent en se tenant la main. Devant s'étend un paysage verdoyant traversé par une rivière, avec une maison sur une colline.
+Dans le tarot Rider-Waite, un couple se tient enlacé, chacun levant un bras vers un arc-en-ciel où apparaissent dix coupes dorées. À côté d'eux, deux enfants dansent en se tenant la main. Devant s'étend un paysage verdoyant traversé par une rivière, avec une maison sur une colline.
 
 Cette image est un guide précieux pour décider. Le couple ne regarde pas les coupes avec envie : il les contemple avec gratitude. Le bonheur est déjà là, et le choix juste est celui qui protège et prolonge cet état. Les enfants qui dansent rappellent la légèreté : une bonne décision ne devrait pas te laisser crispé. La maison sur la colline représente la sécurité affective, un lieu où l'on se sent chez soi.
 
@@ -40,7 +40,7 @@ Le bonheur familial n'est pas un conte de fées. Il se construit jour après jou
 
 Les Coupes sont la série de l'eau, et l'eau ne se raisonne pas : elle se ressent. Face à une décision, le Dix de Coupes t'invite à laisser une place à ton intuition, à côté des tableaux de comparaison et des listes d'avantages. La rivière qui serpente au pied de la colline sur la carte rappelle que les choix justes suivent souvent une pente naturelle.
 
-Contrairement à l'As de Coupes, qui représente une émotion neuve et encore brute, le Dix exprime une émotion mûre, intégrée, éprouvée par le temps. Ton ressenti a donc du poids ici : il s'appuie sur tout ce que tu sais déjà de toi et de tes proches. Si une option te serre la gorge chaque fois que tu l'imagines, ce signal mérite autant d'attention qu'un argument chiffré.
+Contrairement à l'As de Coupes, qui représente une émotion neuve et encore brute, le Dix exprime une émotion mûre, intégrée, éprouvée par le temps. Ton ressenti a donc du poids ici : il s'appuie sur tout ce que tu sais déjà de toi et de tes proches. Si une option te noue la gorge chaque fois que tu l'imagines, ce signal mérite autant d'attention qu'un argument chiffré.
 
 ## Le Dix de Coupes à l'envers dans une décision
 

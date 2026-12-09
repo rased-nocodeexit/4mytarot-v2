@@ -15,7 +15,7 @@ Imagina que dudas entre aceptar un ascenso o quedarte en tu puesto actual, y sal
 La calidad de una lectura depende casi por completo de la pregunta. Algunas pautas:
 
 - **Pregunta por ti, no por los demás.** «¿Qué siente él por mí?» deja la respuesta fuera de tu alcance. «¿Qué necesito para sentirme en paz en esta relación?» te devuelve el protagonismo.
-- **Usa preguntas abiertas.** Empieza con «qué», «cómo» o «qué necesito saber sobre».
+- **Usa preguntas abiertas.** Empieza por «qué», «cómo» o «qué necesito saber sobre».
 - **Sé concreto.** «Mi trabajo» es demasiado amplio; «la conversación con mi jefa del jueves» es manejable.
 - **Una pregunta por tirada.** Si mezclas dos asuntos, mezclarás también las respuestas.
 

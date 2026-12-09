@@ -1,6 +1,6 @@
 ---
 title: Signe chinois du Cochon : caractère, amour et années
-metaDescription: Le Cochon dans l'astrologie chinoise : générosité, sincérité, zones d'ombre, compatibilités amoureuses, travail et argent, années du Cochon avec leur élément et regard sur 2026.
+metaDescription: Le Cochon en astrologie chinoise : générosité, sincérité, compatibilités amoureuses, travail, argent, années de naissance et pistes pour 2026 et 2027.
 ---
 Le Cochon, douzième et dernier signe du zodiaque chinois, est celui de la générosité, de la sincérité et de la joie de vivre. Selon la légende de la grande course, il serait arrivé dernier parce qu'il s'était arrêté pour manger et faire une sieste, ce qui résume assez bien son talent pour profiter de l'instant. En Chine, il symbolise aussi l'abondance et le bien-être.
 
@@ -32,7 +32,7 @@ Avec l'argent, il est généreux et aime en profiter. Il peut gagner correctemen
 
 ### Années du Cochon et éléments
 
-Entre 1924 et 2032, les années du Cochon sont :
+Voici les années du Cochon entre 1924 et 2032, avec leur élément :
 
 - 1935 – Cochon de Bois
 - 1947 – Cochon de Feu
@@ -44,17 +44,17 @@ Entre 1924 et 2032, les années du Cochon sont :
 - 2019 – Cochon de Terre
 - 2031 – Cochon de Métal
 
-L'année chinoise débute au Nouvel An chinois, qui tombe entre le 21 janvier et le 20 février. Si tu es né ou née en janvier ou début février, tu appartiens peut-être encore au Chien, le signe précédent ; à l'inverse, une naissance au début d'une année suivant celle du Cochon peut encore relever de ce signe. L'élément fixe du Cochon est l'Eau, et sa polarité est yin : une énergie douce, fluide et réceptive. Les douze signes sont présentés sur la page du [zodiaque chinois](/fr/zodiaque-chinois/).
+L'année chinoise débute au Nouvel An chinois, qui tombe entre le 21 janvier et le 20 février. Si tu es né ou née en janvier ou début février, tu appartiens peut-être encore au Chien, le signe précédent ; à l'inverse, une personne née en janvier ou début février de l'année qui suit une année du Cochon peut encore être Cochon. L'élément fixe du Cochon est l'Eau, et sa polarité est yin : une énergie douce, fluide et réceptive. Les douze signes sont présentés sur la page du [zodiaque chinois](/fr/zodiaque-chinois/).
 
 ### Le Cochon en 2026, année du Cheval de Feu
 
 Depuis le 17 février 2026, et jusqu'au 5 février 2027, veille de l'entrée dans l'année de la Chèvre de Feu, le zodiaque chinois vit l'année du Cheval de Feu. Entre le Cochon et le Cheval, la tradition ne relève ni affinité particulière ni conflit : la relation est neutre. L'énergie rapide de l'année peut t'inviter à sortir de ta zone de confort, mais tu restes libre de choisir ton propre rythme. C'est peut-être un bon moment pour clarifier ce que tu donnes, à qui, et ce que tu souhaites recevoir en retour. L'[horoscope chinois](/fr/horoscope-chinois/) et l'[analyse de compatibilité Est-Ouest](/fr/analyse-compatibilite/) t'offrent d'autres pistes.
 
-### Le Cochon dans l'année de la Chèvre de Feu 2027
+### Le Cochon en 2027, année de la Chèvre de Feu
 
-Du 6 février 2027 au 25 janvier 2028, l'année de la Chèvre de Feu offre au Cochon un climat traditionnellement favorable. Le Cochon appartient en effet au trio d'harmonie qu'il forme avec la Chèvre et le Lapin : trois signes yin qui partagent le goût de la paix, du confort et des liens chaleureux. Après une année du Cheval neutre et rapide, tu retrouves une énergie plus proche de la tienne, qui valorise le foyer, la générosité et le temps pris pour vivre.
+Du 6 février 2027 au 25 janvier 2028, l'année de la Chèvre de Feu offre au Cochon un climat traditionnellement favorable. Le Cochon forme en effet avec la Chèvre et le Lapin un trio d'harmonie : trois signes yin qui partagent le goût de la paix, du confort et des liens chaleureux. Après une année du Cheval neutre et rapide, tu retrouves une énergie plus proche de la tienne, qui valorise le foyer, la générosité et le temps pris pour vivre.
 
-Ce climat porteur a sa face moins visible. Quand tout est agréable, ton penchant pour le plaisir et la procrastination peut s'installer sans bruit. L'année est propice à se faire du bien, mais aussi à se demander ce qui te nourrit vraiment et ce qui te sert simplement de refuge.
+Ce climat porteur a sa face moins visible. Quand tout est agréable, ton penchant pour le plaisir et la procrastination peut s'installer sans bruit. L'année est propice pour te faire du bien, mais aussi pour te demander ce qui te nourrit vraiment et ce qui te sert simplement de refuge.
 
 En amour et en amitié, la Chèvre et toi partagez une même tendresse. C'est une bonne année pour recevoir autant que tu donnes. Remarque qui t'invite, qui t'écoute, qui pense à toi, et ose demander de l'aide quand tu en as besoin au lieu de tout porter.
 

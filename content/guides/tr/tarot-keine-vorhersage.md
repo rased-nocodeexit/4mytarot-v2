@@ -1,6 +1,6 @@
 ---
-title: Tarot gerçek mi? Tarot geleceği söyler mi, dürüst cevap
-metaDescription: Tarot gerçek mi, geleceği söyler mi? Araştırmaların ne dediği, tarot neden bazen doğru çıkar gibi göründüğü ve tarotun gerçekte neler yapabileceği.
+title: Tarot gerçek mi, geleceği söyler mi? Dürüst bir cevap
+metaDescription: Tarot gerçek mi, geleceği söyler mi? Araştırmalar ne diyor, tarot neden bazen doğru çıkıyor gibi görünür ve kartlar gerçekte neye yarar? Dürüst bir rehber.
 ---
 Tarot gerçek mi sorusunun dürüst cevabı iki parçalıdır: kartlar geleceği öngörmez, ama bir okumanın sende uyandırdığı düşünceler gerçektir ve işe yarayabilir. Bir kartın "tuttuğu" hissi çoğu zaman kartın bir şey bilmesinden değil, zihnimizin anlam kurma biçiminden gelir. Bu rehber bunun nasıl işlediğini ve tarotu bu bilgiyle nasıl daha iyi kullanabileceğini anlatıyor.
 

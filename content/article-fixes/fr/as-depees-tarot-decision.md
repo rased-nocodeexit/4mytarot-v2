@@ -1,11 +1,11 @@
 ---
 title: As d'Épées tarot décision : oui ou non, clarté et vérité
-metaDescription: As d'Épées au tarot décision : oui ou non ? Un oui net quand la clarté est là. Sens à l'endroit, à l'envers et conseils pour trancher.
+metaDescription: As d'Épées au tarot pour une décision : oui ou non ? Un oui net quand la clarté est là. Sens à l'endroit, à l'envers et conseils pour trancher.
 reflectionQuestions: ["Quelle vérité connais-tu déjà au fond de toi, sans oser la formuler ?", "Si tu devais résumer ton dilemme en une seule phrase, laquelle écrirais-tu ?", "Quels faits objectifs as-tu réellement, et quelles suppositions s'y mêlent ?", "Qu'est-ce que tu devrais couper pour que ta décision devienne simple ?"]
 notMeanings: ["L'As d'Épées ne signifie pas qu'il faut décider dans la précipitation.", "Il ne t'autorise pas à blesser les autres au nom de la franchise.", "Il ne garantit pas que la décision sera facile, seulement qu'elle peut être claire."]
 lifeSituations: ["Après des semaines d'hésitation, la solution t'apparaît soudain évidente.", "Tu dois dire non à une proposition qui ne te correspond plus.", "Tu dois annoncer une décision difficile à un proche ou à ton équipe.", "On te demande de choisir entre deux options et tu as enfin toutes les informations."]
 ---
-L'As d'Épées au tarot de la décision annonce un moment de clarté rare. Quand cette carte apparaît alors que tu hésites, elle signale que le brouillard se lève : une idée nette, une vérité ou une information nouvelle te permet enfin de trancher. C'est la carte de la percée mentale, et elle te demande de saisir cette lucidité tant qu'elle est là.
+Au tarot, face à une décision, l'As d'Épées annonce un moment de clarté rare. Quand cette carte apparaît alors que tu hésites, elle signale que le brouillard se lève : une idée nette, une vérité ou une information nouvelle te permet enfin de trancher. C'est la carte de la percée mentale, et elle te demande de saisir cette lucidité tant qu'elle est là.
 
 ## As d'Épées : oui ou non ?
 
@@ -25,7 +25,7 @@ Les Épées appartiennent à l'élément air, celui de la pensée, du langage et
 
 À l'endroit, la carte décrit ce moment où tout devient évident. Tu tournais en rond, et soudain les éléments s'emboîtent. Saisis-le : écris cette idée, prends cette décision, dis cette vérité, car la lucidité ne dure pas éternellement.
 
-Décider vient du latin « couper », et l'As d'Épées te demande justement de couper. Couper avec une option qui ne te sert plus, avec une croyance limitante, avec un compromis qui te coûte trop. La décision qu'il soutient est directe et assumée.
+Le mot « décider » vient du latin *decidere*, « trancher », et l'As d'Épées te demande justement de trancher : renoncer à une option qui ne te sert plus, lâcher une croyance limitante, refuser un compromis qui te coûte trop. La décision qu'il soutient est directe et assumée.
 
 La carte valorise aussi l'honnêteté envers toi-même. Même si la vérité est inconfortable, elle te libère, car elle offre une base solide pour la suite.
 
@@ -37,13 +37,13 @@ L'As d'Épées apparaît souvent dans ces contextes :
 - Une conversation importante que tu repousses depuis longtemps.
 - La fin d'une situation floue, qu'il s'agisse d'un projet, d'un contrat ou d'une relation.
 - Le lancement d'une idée nouvelle qui te paraît soudain évidente.
-- Un engagement à dire non clairement plutôt que de laisser traîner.
+- La résolution de dire clairement non plutôt que de laisser traîner les choses.
 
 Dans tous ces cas, la question à te poser est la même : quelle option résiste le mieux à un examen honnête et lucide ?
 
 ## Décider avec la tête sans oublier le reste
 
-L'As d'Épées privilégie la raison, mais il ne te demande pas de devenir froid. L'air a besoin des autres éléments pour donner quelque chose de concret. Une décision lucide tient compte de tes émotions comme d'informations, sans les laisser piloter seules.
+L'As d'Épées privilégie la raison, mais il ne te demande pas de devenir froid. L'air a besoin des autres éléments pour donner quelque chose de concret. Une décision lucide considère tes émotions comme des informations, sans leur laisser seules les commandes.
 
 Concrètement, la carte t'invite à vérifier trois points avant de dire oui. D'abord, tes informations sont-elles complètes et fiables ? Ensuite, ta décision est-elle cohérente avec ce que tu affirmes vouloir ? Enfin, es-tu prêt à assumer les conséquences, y compris celles qui déplaisent ?
 
@@ -55,7 +55,7 @@ Garde aussi à l'esprit que l'épée de la carte est tenue d'une seule main, fer
 
 Inversé, l'As d'Épées montre une épée voilée de brume. La vérité existe, mais tu ne la vois pas encore clairement. Il peut te manquer des informations, ou tu analyses tellement que tu ne parviens plus à agir.
 
-La carte à l'envers met aussi en garde contre une vérité déformée. Peut-être n'es-tu pas tout à fait honnête avec toi-même, ou quelqu'un te présente une version incomplète des faits. Elle peut encore signaler une décision prématurée, prise sous le coup de l'impulsion, avant que l'idée soit mûre.
+La carte à l'envers met aussi en garde contre une vérité déformée. Peut-être n'es-tu pas tout à fait honnête avec toi-même, ou quelqu'un te présente une version incomplète des faits. Elle peut encore signaler une décision prématurée, prise sous le coup d'une impulsion, avant que l'idée soit mûre.
 
 Le message est simple : ne prends pas de décision importante dans le brouillard. La confusion est temporaire et fait partie du processus. Attends que la visibilité revienne, et sois patient avec toi-même.
 
