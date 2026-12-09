@@ -416,7 +416,7 @@ export const JOURNAL_COPY: Record<Locale, JournalCopy> = {
   },
 }
 
-export const INTL_LOCALE: Record<Locale, string> = { de: 'de-DE', en: 'en-GB', es: 'es-ES', it: 'it-IT', fr: 'fr-FR', tr: 'tr-TR' }
+export const INTL_LOCALE: Record<Locale, string> = { de: 'de-DE', en: 'en-US', es: 'es-ES', it: 'it-IT', fr: 'fr-FR', tr: 'tr-TR' }
 
 /** "November 2026" in the locale (the month key is YYYY-MM). */
 export function formatMonth(locale: Locale, month: string): string {

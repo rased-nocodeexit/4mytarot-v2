@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmoji, drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmoji, drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 import { cardImages } from '@core/data/tarotCardImages';
 
 interface DailyFusionData {
@@ -88,10 +89,12 @@ export async function generateDailyFusionPdf(options: DailyFusionPdfOptions): Pr
 
   // Create PDF
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -374,7 +377,7 @@ export async function generateDailyFusionPdf(options: DailyFusionPdfOptions): Pr
 
   // Generate filename
   const dateFileName = fusionDate.toISOString().split('T')[0];
-  const filename = `tarot-astro-fusion-${dateFileName}.pdf`;
+  const filename = pdfFileName(language, 'dailyFusion', dateFileName);
 
   // Save PDF
   pdf.save(filename);

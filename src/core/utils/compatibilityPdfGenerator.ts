@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 import { ZodiacSignKey } from '@core/utils/moonCalculator';
 import { getZodiacSign, getElementColor } from '@core/data/zodiacSigns';
 import { getChineseZodiacSign } from '@core/data/chineseZodiacSigns';
@@ -43,10 +44,12 @@ export async function generateCompatibilityPdf(options: CompatibilityPdfOptions)
 
   // Create PDF
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -365,8 +368,6 @@ export async function generateCompatibilityPdf(options: CompatibilityPdfOptions)
   pdf.text('4mytarot.com', pageWidth / 2, yPos + 15, { align: 'center' });
 
   // Download PDF
-  const person1NameClean = (person1.name || 'Person1').replace(/[^a-zA-Z0-9äöüÄÖÜß]/g, '_');
-  const person2NameClean = (person2.name || 'Person2').replace(/[^a-zA-Z0-9äöüÄÖÜß]/g, '_');
-  const filename = `Kompatibilität_${person1NameClean}_${person2NameClean}_${new Date().toISOString().split('T')[0]}.pdf`;
+  const filename = pdfFileName(language, 'compatibility', person1.name || 'Person1', person2.name || 'Person2', new Date().toISOString().split('T')[0]);
   pdf.save(filename);
 }

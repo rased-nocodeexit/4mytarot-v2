@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmoji, drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmoji, drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 import { cardImages } from '@core/data/tarotCardImages';
 
 interface WeeklyImpulseData {
@@ -61,10 +62,12 @@ export async function generateWeeklyImpulsePdf(options: WeeklyImpulsePdfOptions)
 
   // Create PDF
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -347,7 +350,7 @@ export async function generateWeeklyImpulsePdf(options: WeeklyImpulsePdfOptions)
 
   // Generate filename
   const dateStr = weekStart.toISOString().split('T')[0];
-  const filename = `wochenimpuls-${dateStr}.pdf`;
+  const filename = pdfFileName(language, 'weeklyImpulse', dateStr);
 
   // Save PDF
   pdf.save(filename);

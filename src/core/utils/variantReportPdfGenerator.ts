@@ -1,4 +1,5 @@
 import jsPDF from "jspdf";
+import { embedPdfFont } from "./pdfFont";
 import { tarotDeck } from "@core/data/tarotDeck";
 import { getCardTranslation, getAllTranslations, loadAllTarotTranslations } from "@core/data/tarotTranslations";
 import { translations as i18nTranslations, loadAllTranslations } from "@core/i18n/translations";
@@ -122,10 +123,12 @@ export async function generateVariantReportPdf(): Promise<void> {
   await Promise.all([loadAllTranslations(), loadAllTarotTranslations()]);
 
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: "portrait",
     unit: "mm",
     format: "a4",
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = 210;
   const pageHeight = 297;

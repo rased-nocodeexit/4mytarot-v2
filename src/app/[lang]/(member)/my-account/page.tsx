@@ -96,7 +96,7 @@ const SINGLE_LABEL: Record<Locale, string> = {
   tr: 'Tekli',
 }
 
-const INTL: Record<Locale, string> = { de: 'de-DE', en: 'en-GB', es: 'es-ES', it: 'it-IT', fr: 'fr-FR', tr: 'tr-TR' }
+const INTL: Record<Locale, string> = { de: 'de-DE', en: 'en-US', es: 'es-ES', it: 'it-IT', fr: 'fr-FR', tr: 'tr-TR' }
 
 /** Bento tile of the overview (white card, tone glow, rounded like the panels). */
 const tileClass = 'relative isolate flex flex-col overflow-hidden rounded-3xl bg-surface-raised p-5 shadow-[var(--shadow-card)] ring-1 ring-line sm:p-6'

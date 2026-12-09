@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 
 interface MorningImpulseData {
   date: string;
@@ -20,10 +21,12 @@ export async function generateMorningImpulsePdf(options: MorningImpulsePdfOption
   const { impulse, language, t } = options;
 
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -231,7 +234,7 @@ export async function generateMorningImpulsePdf(options: MorningImpulsePdfOption
 
   // Generate filename
   const dateFileName = impulseDate.toISOString().split('T')[0];
-  const filename = `morgen-impuls-${dateFileName}.pdf`;
+  const filename = pdfFileName(language, 'morningImpulse', dateFileName);
 
   // Save PDF
   pdf.save(filename);

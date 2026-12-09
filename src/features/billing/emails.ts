@@ -71,7 +71,7 @@ const CONVERSION: Record<Locale, Record<string, string>> = {
     body: 'I tuoi 7 giorni di prova sono terminati e ora è attivo il tuo abbonamento mensile. Hai accesso illimitato a tutte le funzioni Premium.',
     features_title: 'Cosa ti aspetta:',
     feature1: 'Letture di tarocchi illimitate con interpretazione IA',
-    feature2: 'Impulsi settimanali e mensili',
+    feature2: 'Ispirazioni settimanali e mensili',
     feature3: 'Profilo astro personale e oroscopi',
     feature4: 'Lettura annuale esclusiva',
     cta: 'Vai alla dashboard',

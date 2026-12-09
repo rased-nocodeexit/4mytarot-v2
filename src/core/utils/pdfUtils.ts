@@ -124,3 +124,47 @@ const PDF_MONTH_NAMES: Record<string, string[]> = {
 export function pdfMonthNames(language: string): string[] {
     return PDF_MONTH_NAMES[language] ?? PDF_MONTH_NAMES.de;
 }
+
+/** First word(s) of a downloaded PDF's file name, per document and site language (ASCII only). */
+const PDF_FILE_SLUGS = {
+    annualReading: { de: 'jahreslegung', en: 'annual-reading', fr: 'tirage-annuel', it: 'lettura-annuale', es: 'lectura-anual', tr: 'yillik-okuma' },
+    astroChart: { de: 'astro-chart', en: 'astro-chart', fr: 'theme-astral', it: 'tema-natale', es: 'carta-astral', tr: 'dogum-haritasi' },
+    compatibility: { de: 'kompatibilitaet', en: 'compatibility', fr: 'compatibilite', it: 'compatibilita', es: 'compatibilidad', tr: 'uyum' },
+    dailyFusion: { de: 'tarot-astro-fusion', en: 'tarot-and-stars', fr: 'tarot-et-etoiles', it: 'tarocchi-e-stelle', es: 'tarot-y-estrellas', tr: 'tarot-ve-yildizlar' },
+    dailyHoroscope: { de: 'tageshoroskop', en: 'daily-horoscope', fr: 'horoscope-du-jour', it: 'oroscopo-del-giorno', es: 'horoscopo-diario', tr: 'gunluk-burc-yorumu' },
+    lifeAreaHoroscope: { de: 'horoskop', en: 'horoscope', fr: 'horoscope', it: 'oroscopo', es: 'horoscopo', tr: 'burc-yorumu' },
+    monthlyMessage: { de: 'monatsbotschaft', en: 'monthly-message', fr: 'message-du-mois', it: 'messaggio-mensile', es: 'mensaje-mensual', tr: 'aylik-mesaj' },
+    monthlyOutlook: { de: 'monatsausblick', en: 'monthly-outlook', fr: 'perspectives-du-mois', it: 'prospettive-del-mese', es: 'perspectiva-mensual', tr: 'aylik-gorunum' },
+    morningImpulse: { de: 'morgen-impuls', en: 'morning-insight', fr: 'inspiration-du-matin', it: 'ispirazione-del-mattino', es: 'impulso-matutino', tr: 'sabah-ilhami' },
+    personalSummary: { de: 'persoenliche-zusammenfassung', en: 'personal-summary', fr: 'resume-personnel', it: 'riepilogo-personale', es: 'resumen-personal', tr: 'kisisel-ozet' },
+    tarotReading: { de: 'tarot-legung', en: 'tarot-reading', fr: 'tirage-tarot', it: 'lettura-tarocchi', es: 'tirada-tarot', tr: 'tarot-acilimi' },
+    weeklyEnergy: { de: 'wochenenergie', en: 'weekly-energy', fr: 'energie-de-la-semaine', it: 'energia-della-settimana', es: 'energia-semanal', tr: 'haftalik-enerji' },
+    weeklyHoroscope: { de: 'wochenhoroskop', en: 'weekly-horoscope', fr: 'horoscope-de-la-semaine', it: 'oroscopo-settimanale', es: 'horoscopo-semanal', tr: 'haftalik-burc-yorumu' },
+    weeklyImpulse: { de: 'wochenimpuls', en: 'weekly-insight', fr: 'inspiration-de-la-semaine', it: 'ispirazione-della-settimana', es: 'impulso-semanal', tr: 'haftalik-ilham' },
+} satisfies Record<string, Record<'de' | 'en' | 'fr' | 'it' | 'es' | 'tr', string>>;
+
+export type PdfFileKind = keyof typeof PDF_FILE_SLUGS;
+
+/** ASCII file-name part: "Çağrı & Zoë" → "cagri-zoe" (German umlauts as ae/oe/ue on German pages). */
+export function fileSlug(text: string, language?: string): string {
+    const german = language === 'de'
+        ? text.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/Ä/g, 'Ae').replace(/Ö/g, 'Oe').replace(/Ü/g, 'Ue')
+        : text;
+    return german
+        .replace(/ß/g, 'ss')
+        .replace(/ı/g, 'i')
+        .replace(/[æÆ]/g, 'ae')
+        .replace(/[œŒ]/g, 'oe')
+        .normalize('NFKD')
+        .replace(/\p{M}/gu, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+}
+
+/** Download name of a PDF in the site language: `pdfFileName('en', 'annualReading', '2027')` → "annual-reading-2027.pdf". */
+export function pdfFileName(language: string, kind: PdfFileKind, ...parts: string[]): string {
+    const slugs: Record<string, string> = PDF_FILE_SLUGS[kind];
+    const tail = parts.map((part) => fileSlug(part, language)).filter(Boolean);
+    return `${[slugs[language] ?? slugs.de, ...tail].join('-')}.pdf`;
+}

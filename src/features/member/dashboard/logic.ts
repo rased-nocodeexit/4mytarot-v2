@@ -274,7 +274,7 @@ export function heatmapLevel(score: number): 0 | 1 | 2 | 3 | 4 | 5 {
 /** v1 LOCALE_MAP for Intl date formatting. */
 export const INTL_LOCALE: Record<string, string> = {
   de: 'de-DE',
-  en: 'en-GB',
+  en: 'en-US',
   es: 'es-ES',
   it: 'it-IT',
   fr: 'fr-FR',

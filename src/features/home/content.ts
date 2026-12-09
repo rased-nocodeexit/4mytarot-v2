@@ -67,7 +67,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     heading: 'All tarot and astrology tools',
     intro: 'Choose where you would like to start.',
     firstCard: 'First card free',
-    rauhnaechte: 'Rauhnächte',
+    rauhnaechte: 'The Twelve Nights (Rauhnächte)',
     desc: {
       reading: 'Choose a life area and a spread and get a detailed interpretation.',
       firstCard: 'Draw one card for your question – free, no sign-up.',
@@ -87,7 +87,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     heading: 'Todas las herramientas de tarot y astrología',
     intro: 'Elige por dónde quieres empezar.',
     firstCard: 'Primera carta gratis',
-    rauhnaechte: 'Rauhnächte',
+    rauhnaechte: 'Las doce noches (Rauhnächte)',
     desc: {
       reading: 'Elige un ámbito de tu vida y una tirada, y recibe una interpretación detallada.',
       firstCard: 'Saca una carta para tu pregunta: gratis y sin registro.',
@@ -107,7 +107,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     heading: 'Tutti gli strumenti di tarocchi e astrologia',
     intro: 'Scegli da dove vuoi iniziare.',
     firstCard: 'Prima carta gratis',
-    rauhnaechte: 'Rauhnächte',
+    rauhnaechte: 'Le dodici notti (Rauhnächte)',
     desc: {
       reading: 'Scegli un ambito di vita e una stesa e ricevi un’interpretazione dettagliata.',
       firstCard: 'Pesca una carta per la tua domanda: gratis e senza registrazione.',
@@ -127,7 +127,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     heading: 'Tous les outils de tarot et d’astrologie',
     intro: 'Choisis par où tu veux commencer.',
     firstCard: 'Première carte gratuite',
-    rauhnaechte: 'Rauhnächte',
+    rauhnaechte: 'Les douze nuits (Rauhnächte)',
     desc: {
       reading: 'Choisis un domaine de ta vie et un tirage, puis reçois une interprétation détaillée.',
       firstCard: 'Tire une carte pour ta question – gratuit et sans inscription.',
@@ -147,7 +147,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     heading: 'Tüm tarot ve astroloji araçları',
     intro: 'Nereden başlamak istediğini seç.',
     firstCard: 'Ücretsiz ilk kart',
-    rauhnaechte: 'Rauhnächte',
+    rauhnaechte: 'On İki Gece (Rauhnächte)',
     desc: {
       reading: 'Bir yaşam alanı ve açılım seç, ayrıntılı bir yorum al.',
       firstCard: 'Sorduğun soru için bir kart çek – ücretsiz, üye olmadan.',

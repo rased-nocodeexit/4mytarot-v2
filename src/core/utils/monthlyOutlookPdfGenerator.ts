@@ -1,4 +1,6 @@
 import jsPDF from 'jspdf';
+import { embedPdfFont } from './pdfFont';
+import { pdfFileName } from './pdfUtils';
 import type { MonthlyOutlook, DailyEnergy } from '@core/types/personalContent';
 
 interface MonthlyOutlookPdfOptions {
@@ -108,10 +110,12 @@ export async function generateMonthlyOutlookPdf(options: MonthlyOutlookPdfOption
   const { outlook, translations, zodiacTranslations, locale } = options;
 
   const doc = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(doc);
 
   const pageWidth = doc.internal.pageSize.getWidth();
   const pageHeight = doc.internal.pageSize.getHeight();
@@ -317,6 +321,6 @@ export async function generateMonthlyOutlookPdf(options: MonthlyOutlookPdfOption
   doc.text(footerText, pageWidth / 2, pageHeight - 10, { align: 'center' });
 
   // Save PDF
-  const fileName = `monatsausblick-${outlook.month_start}.pdf`;
+  const fileName = pdfFileName(locale.slice(0, 2), 'monthlyOutlook', outlook.month_start);
   doc.save(fileName);
 }

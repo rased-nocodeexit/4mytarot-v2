@@ -14,7 +14,7 @@ export interface BuiltMail {
   headers?: Record<string, string>
 }
 
-const INTL: Record<Locale, string> = { de: 'de-CH', en: 'en-GB', es: 'es', it: 'it-CH', fr: 'fr-CH', tr: 'tr' }
+const INTL: Record<Locale, string> = { de: 'de-CH', en: 'en-US', es: 'es', it: 'it-CH', fr: 'fr-CH', tr: 'tr' }
 
 /** Trailing slash: the site uses trailingSlash, so the link must not hop through a 308. */
 export const newsletterApiUrl = (action: 'confirm' | 'unsubscribe', token: string, locale: Locale) =>

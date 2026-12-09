@@ -1,7 +1,8 @@
 import jsPDF from 'jspdf';
+import { embedPdfFont } from './pdfFont';
 import { getZodiacSign, ELEMENT_COLORS, ZodiacElement } from '@core/data/zodiacSigns';
 import { AstroChartAnalysis, AstroChartStrength, AstroChartWeakness } from '@core/types/personalContent';
-import { drawEmoji, drawEmojiText, cleanText } from '@core/utils/pdfUtils';
+import { drawEmoji, drawEmojiText, cleanText, pdfFileName } from '@core/utils/pdfUtils';
 
 interface AstroChartPdfOptions {
   sunSign: string;
@@ -31,10 +32,12 @@ export async function generateAstroChartPdf(options: AstroChartPdfOptions): Prom
   } = options;
 
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -393,6 +396,6 @@ export async function generateAstroChartPdf(options: AstroChartPdfOptions): Prom
   pdf.text('www.4mytarot.com', pageWidth / 2, yPos, { align: 'center' });
 
   // Save PDF
-  const fileName = `astro-chart-${sunSign}-${moonSign}-${new Date().toISOString().split('T')[0]}.pdf`;
+  const fileName = pdfFileName(language, 'astroChart', t(`zodiac.${sunSign}`), t(`zodiac.${moonSign}`), new Date().toISOString().split('T')[0]);
   pdf.save(fileName);
 }

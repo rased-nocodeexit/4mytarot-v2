@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText, pdfDateLocale, pdfMonthNames } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmojiText, pdfDateLocale, pdfMonthNames, pdfFileName } from '@core/utils/pdfUtils';
 import { cardImages } from '@core/data/tarotCardImages';
 import { AnnualCard, MonthlyImpulse } from '@core/types/personalContent';
 import { CardEnergyType, SuitDistribution, SuitEnergyType, getSuitFromId } from '@core/utils/cardEnergyAnalysis';
@@ -122,10 +123,12 @@ export async function generateAnnualReadingPdf(options: AnnualReadingPdfOptions)
   );
 
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -560,7 +563,7 @@ export async function generateAnnualReadingPdf(options: AnnualReadingPdfOptions)
   }
 
   // Generate filename
-  const filename = `jahreslegung-${year}.pdf`;
+  const filename = pdfFileName(language, 'annualReading', String(year));
 
   // Save PDF
   pdf.save(filename);

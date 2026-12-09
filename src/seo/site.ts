@@ -17,10 +17,10 @@ export function absoluteUrl(path: string): string {
   return `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`
 }
 
-/** BCP 47 tags used in hreflang and og:locale. */
+/** og:locale per site language (hreflang uses the bare language codes). English copy is US English. */
 export const OG_LOCALE: Record<string, string> = {
   de: 'de_DE',
-  en: 'en_GB',
+  en: 'en_US',
   es: 'es_ES',
   it: 'it_IT',
   fr: 'fr_FR',

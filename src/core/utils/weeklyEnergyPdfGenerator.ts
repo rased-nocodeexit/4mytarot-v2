@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmoji, drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmoji, drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 import { cardImages } from '@core/data/tarotCardImages';
 
 interface DailyScore {
@@ -67,10 +68,12 @@ export async function generateWeeklyEnergyPdf(options: WeeklyEnergyPdfOptions): 
 
   // Create PDF
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -387,7 +390,7 @@ export async function generateWeeklyEnergyPdf(options: WeeklyEnergyPdfOptions): 
 
   // Generate filename
   const dateStr = weekStart.toISOString().split('T')[0];
-  const filename = `wochenenergie-${dateStr}.pdf`;
+  const filename = pdfFileName(language, 'weeklyEnergy', dateStr);
 
   // Save PDF
   pdf.save(filename);

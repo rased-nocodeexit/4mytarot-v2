@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 
 interface SynthesisData {
   narrative: string;
@@ -37,10 +38,12 @@ export async function generatePersonalSummaryPdf(options: PersonalSummaryPdfOpti
   const { data, language, t, getSuitName } = options;
 
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -336,7 +339,7 @@ export async function generatePersonalSummaryPdf(options: PersonalSummaryPdfOpti
 
   // Generate filename
   const fileDate = today.toISOString().split('T')[0];
-  const filename = `persoenliche-zusammenfassung-${fileDate}.pdf`;
+  const filename = pdfFileName(language, 'personalSummary', fileDate);
 
   // Save PDF
   pdf.save(filename);

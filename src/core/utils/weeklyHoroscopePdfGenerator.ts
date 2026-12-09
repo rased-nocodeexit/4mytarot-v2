@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 
 interface WeeklyHoroscopeData {
   week_start: string;
@@ -23,10 +24,12 @@ export async function generateWeeklyHoroscopePdf(options: WeeklyHoroscopePdfOpti
   const { horoscope, language, t } = options;
 
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -306,7 +309,7 @@ export async function generateWeeklyHoroscopePdf(options: WeeklyHoroscopePdfOpti
 
   // Generate filename
   const weekStartStr = weekStart.toISOString().split('T')[0];
-  const filename = `wochenhoroskop-${weekStartStr}.pdf`;
+  const filename = pdfFileName(language, 'weeklyHoroscope', weekStartStr);
 
   // Save PDF
   pdf.save(filename);

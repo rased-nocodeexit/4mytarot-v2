@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmojiText, pdfFileName } from '@core/utils/pdfUtils';
 
 type LifeArea = 'love' | 'career' | 'finance' | 'health';
 
@@ -61,10 +62,12 @@ export async function generateLifeAreaHoroscopePdf(options: LifeAreaHoroscopePdf
   const { horoscope, zodiacSign, zodiacSymbol, areaName, language, t } = options;
 
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -312,8 +315,7 @@ export async function generateLifeAreaHoroscopePdf(options: LifeAreaHoroscopePdf
 
   // Generate filename
   const dateFileName = horoscopeDate.toISOString().split('T')[0];
-  const areaKey = horoscope.life_area;
-  const filename = `${areaKey}-horoskop-${zodiacSign}-${dateFileName}.pdf`;
+  const filename = pdfFileName(language, 'lifeAreaHoroscope', areaName || horoscope.life_area, t(`zodiac.${zodiacSign}`), dateFileName);
 
   // Save PDF
   pdf.save(filename);

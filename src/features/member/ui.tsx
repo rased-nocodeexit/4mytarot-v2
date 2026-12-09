@@ -335,7 +335,7 @@ export function EmptyState({
 
 const INTL: Record<Locale, string> = {
   de: 'de-DE',
-  en: 'en-GB',
+  en: 'en-US',
   es: 'es-ES',
   it: 'it-IT',
   fr: 'fr-FR',

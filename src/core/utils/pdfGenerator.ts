@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { cleanText, drawEmoji, drawEmojiText, pdfDateLocale } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { cleanText, drawEmoji, drawEmojiText, pdfDateLocale, pdfFileName } from '@core/utils/pdfUtils';
 import { quoteText } from '@core/i18n/quotes';
 import { TarotCardData, getLocalizedSuitName } from '@core/data/tarotDeck';
 import { TarotCardTranslationResolved } from '@core/data/tarotTranslations';
@@ -160,10 +161,12 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
 
   // Create PDF
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -1087,6 +1090,6 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
   pdf.text(t('pdf.footer'), pageWidth / 2, pageHeight - 10, { align: 'center' });
 
   // Save the PDF
-  const fileName = `tarot-legung-${new Date().toISOString().split('T')[0]}.pdf`;
+  const fileName = pdfFileName(language, 'tarotReading', new Date().toISOString().split('T')[0]);
   pdf.save(fileName);
 }

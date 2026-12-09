@@ -3,7 +3,10 @@
  * text/vector only). Contents per spec: partner details, settlement period, line items,
  * commission amounts, total, credit-note number and the mandatory tax notice.
  */
+import { readFileSync } from 'node:fs'
+import path from 'node:path'
 import { jsPDF } from 'jspdf'
+import { PDF_FONT_FACES, registerPdfFont, type PdfFontFiles, type PdfFontStyle } from '@core/utils/pdfFont'
 
 export interface CreditNotePartner {
   firstName: string
@@ -61,8 +64,30 @@ export const TAX_NOTICE_EN =
   'The recipient is solely responsible for the taxation of the commissions received in ' +
   'accordance with the legal provisions of their place of residence or business.'
 
+let serverFontFiles: PdfFontFiles | null | undefined
+
+/**
+ * Noto Sans from public/fonts (shipped next to server.js in the image), so partner names and
+ * addresses with ş ğ ı İ, → etc. print correctly. Falls back to the built-in Helvetica if missing.
+ */
+function loadServerFontFiles(): PdfFontFiles | null {
+  if (serverFontFiles !== undefined) return serverFontFiles
+  try {
+    const dir = path.join(process.cwd(), 'public', 'fonts')
+    const styles = Object.keys(PDF_FONT_FACES) as PdfFontStyle[]
+    serverFontFiles = Object.fromEntries(
+      styles.map((style) => [style, readFileSync(path.join(dir, PDF_FONT_FACES[style])).toString('binary')]),
+    ) as PdfFontFiles
+  } catch {
+    serverFontFiles = null
+  }
+  return serverFontFiles
+}
+
 export function buildCreditNotePdf(partner: CreditNotePartner, statement: CreditNoteStatement, items: CreditNoteItem[]): Buffer {
-  const doc = new jsPDF({ unit: 'mm', format: 'a4' })
+  const doc = new jsPDF({ unit: 'mm', format: 'a4', compress: true })
+  const fontFiles = loadServerFontFiles()
+  if (fontFiles) registerPdfFont(doc, fontFiles)
   const W = 210
   const margin = 18
   let y = 20

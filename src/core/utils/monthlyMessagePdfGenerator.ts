@@ -1,5 +1,6 @@
 import jsPDF from 'jspdf';
-import { drawEmojiText, pdfMonthNames } from '@core/utils/pdfUtils';
+import { embedPdfFont } from './pdfFont';
+import { drawEmojiText, pdfMonthNames, pdfFileName } from '@core/utils/pdfUtils';
 import { cardImages } from '@core/data/tarotCardImages';
 import { quoteText } from '@core/i18n/quotes';
 
@@ -69,10 +70,12 @@ export async function generateMonthlyMessagePdf(options: MonthlyMessagePdfOption
 
   // Create PDF
   const pdf = new jsPDF({
+    compress: true, // the embedded Unicode font is ~3x smaller deflated
     orientation: 'portrait',
     unit: 'mm',
     format: 'a4',
   });
+  await embedPdfFont(pdf);
 
   const pageWidth = pdf.internal.pageSize.getWidth();
   const pageHeight = pdf.internal.pageSize.getHeight();
@@ -417,7 +420,7 @@ export async function generateMonthlyMessagePdf(options: MonthlyMessagePdfOption
 
   // Generate filename
   const dateStr = monthDate.toISOString().split('T')[0].substring(0, 7);
-  const filename = `monatsbotschaft-${dateStr}.pdf`;
+  const filename = pdfFileName(language, 'monthlyMessage', dateStr);
 
   // Save PDF
   pdf.save(filename);
