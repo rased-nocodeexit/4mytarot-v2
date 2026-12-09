@@ -15,10 +15,11 @@ import { BirthCardTool } from '@/features/reading/BirthCardTool.client'
 import { cardDirectory, currentZurichYear } from '@/features/reading/server'
 import { EntertainmentDisclaimer, ToolCta, ToolLinks } from '@/features/reading/ToolContent'
 import { FaqBlock, ToolStage } from '@/features/reading/ui'
+import { LIFE_PATH_COPY } from '@/features/numerology/content'
 import { TABLE_HEAD, TABLE_WRAP } from '@/features/tarot-content/ui'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
-import { href } from '@/routes/registry'
+import { href, hrefOrNull } from '@/routes/registry'
 import { JsonLd, faqPage, webApplication } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
@@ -57,6 +58,8 @@ export default async function BirthCardPage(props: Props) {
   const url = href(locale, { key: 'birthCard' })
   const yearCardUrl = href(locale, { key: 'yearCard' })
   const readingUrl = href(locale, { key: 'reading' })
+  /** The Lebenszahl calculator (German only): same date, the numerology view. */
+  const lifePathUrl = hrefOrNull(locale, { key: 'lifePathNumber' })
   const texts = copy.cards.slice(0, 22).map(fill)
   const faq = copy.faq.map((f) => ({ question: fill(f.q), answer: fill(f.a) }))
 
@@ -221,6 +224,12 @@ export default async function BirthCardPage(props: Props) {
                 {copy.result.yearCard}
                 <ArrowRight className="size-4 transition group-hover:translate-x-0.5" aria-hidden />
               </Link>
+              {lifePathUrl ? (
+                <Link href={lifePathUrl} className={buttonClass('secondary', 'md', 'group')}>
+                  {LIFE_PATH_COPY.linkLabel}
+                  <ArrowRight className="size-4 transition group-hover:translate-x-0.5" aria-hidden />
+                </Link>
+              ) : null}
             </p>
           </div>
         </section>

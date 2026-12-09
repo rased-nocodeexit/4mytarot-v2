@@ -50,6 +50,8 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     'birthCard', 'loveTarot', 'yearlyHoroscope', 'yearlyHoroscopeSign',
     // Keyword research 2026-12: moon-calendar year pages and the next full moon.
     'moonCalendarYear', 'fullMoon',
+    // Keyword research 2026-12, idea 8: the Lebenszahl calculator (German only).
+    'lifePathNumber',
   ])
 
   it('enumerates exactly the v1 public URLs that do not depend on DB slugs (plus the new v2 pages)', () => {
@@ -327,5 +329,26 @@ describe('yearly horoscopes (new in v2, German only)', () => {
       expect(enumerateStaticRoutes(locale).some((r) => r.key === 'yearlyHoroscope' || r.key === 'yearlyHoroscopeSign')).toBe(false)
     }
     expect(alternates({ key: 'yearlyHoroscopeSign', year: 2027, sign: 'aries' })).toEqual([{ locale: 'de', href: '/de/horoskope/2027/widder/' }])
+  })
+})
+
+describe('Lebenszahl calculator (new in v2, German only)', () => {
+  it('lives at /de/lebenszahl-berechnen/ and rewrites to the life-path-number folder', () => {
+    expect(href('de', { key: 'lifePathNumber' })).toBe('/de/lebenszahl-berechnen/')
+    expect(resolvePath('/de/lebenszahl-berechnen/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'lifePathNumber' } })
+    expect(internalPath('de', { key: 'lifePathNumber' })).toBe('/de/life-path-number/')
+    expect(enumerateStaticRoutes('de')).toContainEqual({ key: 'lifePathNumber' })
+    expect(alternates({ key: 'lifePathNumber' })).toEqual([{ locale: 'de', href: '/de/lebenszahl-berechnen/' }])
+  })
+
+  it('does not exist in other languages or under its folder name', () => {
+    expect(resolvePath('/de/life-path-number/').kind).toBe('not-found')
+    expect(resolvePath('/de/Lebenszahl-Berechnen').kind).toBe('redirect')
+    for (const locale of LOCALES.filter((l) => l !== 'de')) {
+      expect(hrefOrNull(locale, { key: 'lifePathNumber' })).toBeNull()
+      expect(resolvePath(`/${locale}/lebenszahl-berechnen/`).kind).toBe('not-found')
+      expect(resolvePath(`/${locale}/life-path-number/`).kind).toBe('not-found')
+      expect(enumerateStaticRoutes(locale).some((r) => r.key === 'lifePathNumber')).toBe(false)
+    }
   })
 })

@@ -7,6 +7,7 @@ import {
   Gift,
   Globe2,
   Handshake,
+  Hash,
   Heart,
   HelpCircle,
   Images,
@@ -57,6 +58,7 @@ const ICONS: Record<NavIcon, LucideIcon> = {
   handshake: Handshake,
   heart: Heart,
   cake: Cake,
+  hash: Hash,
 }
 
 /** Small rounded tile with the link's icon or zodiac glyph (decorative). */

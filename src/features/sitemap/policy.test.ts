@@ -44,11 +44,13 @@ describe('static routes', () => {
     expect(isSitemapRoute({ key: 'faq' })).toBe(true)
   })
 
-  it('keeps the public pages, the partner signup page and Rauhnächte (German only)', () => {
-    for (const path of ['/de/', '/en/', '/de/legung/', '/de/partner/', '/de/seitenuebersicht/', '/de/tarotkarten/kelche/', '/de/rauhnaechte/']) {
+  it('keeps the public pages, the partner signup page, Rauhnächte and the Lebenszahl calculator (German only)', () => {
+    for (const path of ['/de/', '/en/', '/de/legung/', '/de/partner/', '/de/seitenuebersicht/', '/de/tarotkarten/kelche/', '/de/rauhnaechte/', '/de/lebenszahl-berechnen/']) {
       expect(all).toContain(abs(path))
     }
     expect(all.some((u) => /\/(en|es|it|fr|tr)\/rauhnaechte\//.test(u))).toBe(false)
+    expect(all.filter((u) => /lebenszahl|life-path/.test(u))).toEqual([abs('/de/lebenszahl-berechnen/')])
+    expect(main.find((e) => e.loc === abs('/de/lebenszahl-berechnen/'))!.alternates).toBeUndefined()
   })
 
   it('splits astro pages into their own part, one URL per page and locale', () => {

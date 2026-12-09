@@ -5,13 +5,14 @@ import { NEW_PAGE_LABELS } from './newPageLabels'
 import { href, hrefOrNull, type Route } from '@/routes/registry'
 import { getTranslator } from '@/i18n/server'
 import { BLOG_COPY } from '@/features/blog/copy'
+import { LIFE_PATH_COPY } from '@/features/numerology/content'
 import { blogLocales } from '@/server/content'
 import { TAROT_GROUP_NAMES } from '@core/data/tarotGroupContent'
 
 export type NavIcon =
   | 'reading' | 'gift' | 'sun' | 'yesno' | 'calendar' | 'snow' | 'book' | 'layers' | 'grid' | 'link' | 'image'
   | 'compass' | 'globe' | 'help' | 'star' | 'moon' | 'user' | 'yinyang' | 'scale' | 'tag' | 'crown' | 'info'
-  | 'mail' | 'handshake' | 'heart' | 'cake'
+  | 'mail' | 'handshake' | 'heart' | 'cake' | 'hash'
 
 export interface NavLink {
   label: string
@@ -70,9 +71,10 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
   const hasBlog = withBlog.includes(locale)
   const link = (route: Route, label: string, description?: string): NavLink => ({ label, href: href(locale, route), description })
   const ic = (l: NavLink, icon: NavIcon): NavLink => ({ ...l, icon })
-  const optional = (route: Route, label: string): NavLink[] => {
+  /** A link to a page that exists only in some languages (Rauhnächte, Lebenszahl: German). */
+  const optional = (route: Route, label: string, icon: NavIcon = 'snow'): NavLink[] => {
     const url = hrefOrNull(locale, route)
-    return url ? [{ label, href: url, icon: 'snow' as const }] : []
+    return url ? [{ label, href: url, icon }] : []
   }
 
   const NEW = NEW_PAGE_LABELS[locale]
@@ -86,6 +88,7 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
         ic(link({ key: 'yesNo' }, t('nav.yesNo')), 'yesno'),
         ic(link({ key: 'yearCard' }, t('nav.yearCard')), 'calendar'),
         ic(link({ key: 'birthCard' }, NEW.birthCard), 'cake'),
+        ...optional({ key: 'lifePathNumber' }, LIFE_PATH_COPY.linkLabel, 'hash'),
         ic(link({ key: 'loveTarot' }, NEW.loveTarot), 'heart'),
         ...optional({ key: 'rauhnaechte' }, 'Rauhnächte'),
         ic(link({ key: 'tarotSpreads' }, NEW.spreads), 'grid'),
@@ -184,6 +187,7 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
           link({ key: 'yesNo' }, t('nav.yesNo')),
           link({ key: 'yearCard' }, t('nav.yearCard')),
           link({ key: 'birthCard' }, NEW.birthCard),
+          ...optional({ key: 'lifePathNumber' }, LIFE_PATH_COPY.linkLabel, 'hash'),
           link({ key: 'loveTarot' }, NEW.loveTarot),
           ...optional({ key: 'rauhnaechte' }, 'Rauhnächte'),
           link({ key: 'horoscopesOverview' }, t('nav.astrology.horoscopes')),
