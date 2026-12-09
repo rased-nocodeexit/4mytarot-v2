@@ -52,6 +52,8 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     'moonCalendarYear', 'fullMoon',
     // Keyword research 2026-12, idea 8: the Lebenszahl calculator (German only).
     'lifePathNumber',
+    // Keyword research 2026-12, idea 6: the monthly horoscope (German, year-free URLs).
+    'monthlyHoroscope', 'monthlyHoroscopeSign',
   ])
 
   it('enumerates exactly the v1 public URLs that do not depend on DB slugs (plus the new v2 pages)', () => {
@@ -350,5 +352,33 @@ describe('Lebenszahl calculator (new in v2, German only)', () => {
       expect(resolvePath(`/${locale}/life-path-number/`).kind).toBe('not-found')
       expect(enumerateStaticRoutes(locale).some((r) => r.key === 'lifePathNumber')).toBe(false)
     }
+  })
+})
+
+describe('monthly horoscopes (new in v2, German only, year-free URLs)', () => {
+  it('builds /de/horoskope/monat/ and the sign pages, and rewrites them to the horoscopes/month folder', () => {
+    expect(href('de', { key: 'monthlyHoroscope' })).toBe('/de/horoskope/monat/')
+    expect(href('de', { key: 'monthlyHoroscopeSign', sign: 'leo' })).toBe('/de/horoskope/monat/loewe/')
+    expect(internalPath('de', { key: 'monthlyHoroscope' })).toBe('/de/horoscopes/month/')
+    expect(internalPath('de', { key: 'monthlyHoroscopeSign', sign: 'leo' })).toBe('/de/horoscopes/month/leo/')
+    expect(resolvePath('/de/horoskope/monat/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'monthlyHoroscope' } })
+    expect(resolvePath('/de/horoskope/monat/schuetze/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'monthlyHoroscopeSign', sign: 'sagittarius' } })
+    expect(resolvePath('/de/horoskope/monat/sagittarius/')).toEqual({ kind: 'redirect', location: '/de/horoskope/monat/schuetze/' })
+    const routes = enumerateStaticRoutes('de')
+    expect(routes).toContainEqual({ key: 'monthlyHoroscope' })
+    expect(routes.filter((r) => r.key === 'monthlyHoroscopeSign')).toHaveLength(12)
+  })
+
+  it('keeps the life-area pages and answers 404 for other languages, unknown signs and the internal folder', () => {
+    expect(resolvePath('/de/horoskope/karriere/widder/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'lifeAreaHoroscope', area: 'career', sign: 'aries' } })
+    expect(resolvePath('/de/horoskope/monat/unbekannt/').kind).toBe('not-found')
+    expect(resolvePath('/de/horoskope/monat/widder/extra/').kind).toBe('not-found')
+    expect(resolvePath('/de/horoskope/month/widder/').kind).toBe('not-found')
+    expect(resolvePath('/en/horoscopes/month/aries/').kind).toBe('not-found')
+    for (const locale of LOCALES.filter((l) => l !== 'de')) {
+      expect(hrefOrNull(locale, { key: 'monthlyHoroscope' })).toBeNull()
+      expect(enumerateStaticRoutes(locale).some((r) => r.key === 'monthlyHoroscope' || r.key === 'monthlyHoroscopeSign')).toBe(false)
+    }
+    expect(alternates({ key: 'monthlyHoroscopeSign', sign: 'aries' })).toEqual([{ locale: 'de', href: '/de/horoskope/monat/widder/' }])
   })
 })

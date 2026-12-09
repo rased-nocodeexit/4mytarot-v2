@@ -18,6 +18,7 @@ import { CompatWheel, CtaFeatures, FactTiles, Glyph, IconTile, Medallion, SignBa
 import { SIGN_PROFILES_MODIFIED, SIGN_PROFILES_PUBLISHED, astroOgImage } from '@/features/astro/shared'
 import { CompatibilityAnalysis, HideForPremium } from '@/features/astro/zodiac/CompatibilityAnalysis.client'
 import { westernCompatibility } from '@/features/astro/zodiac/server'
+import { MonthlyHoroscopeLink } from '@/features/astro/monthly/ui'
 import { YearlyHoroscopeLink } from '@/features/astro/yearly/ui'
 import { SignNav } from '@/features/astro/zodiac/SignNav'
 import { WESTERN_TINTS } from '@/features/astro/zodiac/tints'
@@ -232,6 +233,7 @@ export default async function ZodiacSignPage(props: Props) {
               </section>
             </div>
 
+            <MonthlyHoroscopeLink locale={locale} sign={sign} signName={name} className="mt-3" />
             <YearlyHoroscopeLink locale={locale} sign={sign} signName={name} className="mt-3" />
 
             <PageSection id="compatibility" tone="tint" title={t('zodiac.compatibility.heading', { sign: name })}>

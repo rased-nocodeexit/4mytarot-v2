@@ -11,6 +11,7 @@ import { CHINESE_SIGNS, LIFE_AREAS, WESTERN_SIGNS } from '@/routes/astro'
 import { SPREADS, calendarYears } from '@/routes/calendar'
 import { spreadName } from '@/features/spreads/copy'
 import { TAROT_GROUPS } from '@/routes/groups'
+import { monthlyCopy } from '@/features/astro/monthly/copy'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { LIFE_PATH_COPY } from '@/features/numerology/content'
 import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
@@ -259,6 +260,20 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
     { id: 'signs', title: l.signs, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'westernSign', sign: s }, sign(s))) },
     { id: 'daily', title: l.daily, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'dailyHoroscopeSign', sign: s }, `${l.daily} ${sign(s)}`)) },
     { id: 'weekly', title: l.weekly, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'weeklyHoroscopeSign', sign: s }, `${l.weekly} ${sign(s)}`)) },
+    // Monthly horoscope: year-free URLs, only in languages with written issues (German so far).
+    ...(() => {
+      const mc = monthlyCopy(locale)
+      const hub = hrefOrNull(locale, { key: 'monthlyHoroscope' })
+      if (!mc || !hub) return []
+      return [
+        {
+          id: 'monthly',
+          title: mc.hubLinkLabel,
+          columns: 3 as const,
+          items: [route({ key: 'monthlyHoroscope' }, mc.hubLinkLabel), ...WESTERN_SIGNS.map((s) => route({ key: 'monthlyHoroscopeSign', sign: s }, mc.linkLabel(sign(s))))],
+        },
+      ]
+    })(),
     // Yearly horoscopes: only languages and years with written texts (German 2027 so far).
     ...yearlyHoroscopeYears(locale).flatMap((year) => {
       const yc = yearlyCopy(locale)
