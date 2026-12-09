@@ -1,4 +1,22 @@
-import { ZodiacElement } from './zodiacSigns';
+/**
+ * Western sun-sign compatibility: the ONE rule set behind the comparison tool
+ * (/de/sternzeichen-vergleich/), the 12 × 12 table below it, the ranked partner list on the
+ * sign pages and the Moon / East-West layers. Symmetric: (a, b) and (b, a) give the same scores.
+ *
+ * Each of the four areas (love, communication, trust, values) starts from
+ *   1. the element pair (ELEMENT_COMPATIBILITY): same element (trine / same sign) and the
+ *      complementary pairs fire–air and earth–water (sextile / opposition) score highest;
+ *      fire–earth, fire–water, earth–air and air–water (square, quincunx, semi-sextile) lower;
+ *   2. the modality pair (QUALITY_MODIFIERS): two fixed signs −10, two cardinal signs −5,
+ *      a mutable sign with a cardinal or fixed one +5;
+ *   3. the aspect (ASPECT_MODIFIERS): a square (signs three apart) −5;
+ *   4. classic pairs (SIGN_PAIR_MODIFIERS): the six oppositions (more attraction, more friction)
+ *      and the traditional trine / sextile matches, per area;
+ *   5. a small fixed variance per pair and area (−7 … +7, hashed from the sorted pair).
+ * Each area is clamped to 30–100; overall is their rounded mean. The table's rating bands
+ * (src/features/astro/compat/matrix.ts) are cut from overall.
+ */
+import { ZODIAC_SIGNS, getZodiacSign, type ZodiacElement } from './zodiacSigns';
 
 export interface CompatibilityScore {
   overall: number;
@@ -51,6 +69,24 @@ const QUALITY_MODIFIERS: Record<string, number> = {
   'mutable-mutable': 0, // Can lack direction
 };
 
+/** Aspect = distance between the two signs on the zodiac wheel (0 … 6 signs apart). */
+export type ZodiacAspect = 'conjunction' | 'semi_sextile' | 'sextile' | 'square' | 'trine' | 'quincunx' | 'opposition';
+const ASPECTS: ZodiacAspect[] = ['conjunction', 'semi_sextile', 'sextile', 'square', 'trine', 'quincunx', 'opposition'];
+
+// The square is the classic tension aspect; the others are already carried by the element pair.
+const ASPECT_MODIFIERS: Partial<Record<ZodiacAspect, number>> = {
+  square: -5,
+};
+
+/** Aspect between two signs, or null for an unknown key. */
+export function getAspect(sign1Key: string, sign2Key: string): ZodiacAspect | null {
+  const i = ZODIAC_SIGNS.findIndex((s) => s.key === sign1Key);
+  const j = ZODIAC_SIGNS.findIndex((s) => s.key === sign2Key);
+  if (i < 0 || j < 0) return null;
+  const d = Math.abs(i - j);
+  return ASPECTS[Math.min(d, 12 - d)];
+}
+
 // Specific sign pair bonuses/penalties
 const SIGN_PAIR_MODIFIERS: Record<string, Partial<CompatibilityScore>> = {
   // Opposing signs (high attraction, can be challenging)
@@ -76,8 +112,6 @@ const SIGN_PAIR_MODIFIERS: Record<string, Partial<CompatibilityScore>> = {
   'scorpio-pisces': { love: 15, trust: 10 },
 };
 
-import { ZODIAC_SIGNS, getZodiacSign } from './zodiacSigns';
-
 export function getCompatibilityDetail(sign1Key: string, sign2Key: string): CompatibilityDetail | null {
   const zodiac1 = getZodiacSign(sign1Key);
   const zodiac2 = getZodiacSign(sign2Key);
@@ -89,9 +123,9 @@ export function getCompatibilityDetail(sign1Key: string, sign2Key: string): Comp
   const baseScore = elementCompat.base;
   const dynamics = elementCompat.dynamics;
 
-  // Apply quality modifier
+  // Apply quality (modality) and aspect modifiers
   const qualityKey = [zodiac1.quality, zodiac2.quality].sort().join('-');
-  const qualityMod = QUALITY_MODIFIERS[qualityKey] || 0;
+  const qualityMod = (QUALITY_MODIFIERS[qualityKey] || 0) + (ASPECT_MODIFIERS[getAspect(sign1Key, sign2Key)!] || 0);
 
   // Apply sign-specific modifiers
   const pairKey = [sign1Key, sign2Key].sort().join('-');
@@ -112,9 +146,11 @@ export function getCompatibilityDetail(sign1Key: string, sign2Key: string): Comp
   return { scores, dynamics };
 }
 
-// Deterministic variance based on sign combination
+// Deterministic variance based on the sign combination. The pair is sorted first so the
+// result does not depend on which sign is picked first (v1 hashed the pair in call order,
+// so swapping the two signs in the comparison tool changed the scores).
 function getVariance(sign1: string, sign2: string, category: string): number {
-  const combined = sign1 + sign2 + category;
+  const combined = [sign1, sign2].sort().join('') + category;
   let hash = 0;
   for (let i = 0; i < combined.length; i++) {
     hash = ((hash << 5) - hash) + combined.charCodeAt(i);
