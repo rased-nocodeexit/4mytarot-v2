@@ -54,15 +54,3 @@ Das chinesische Jahr beginnt jeweils mit dem Neujahrsfest, das zwischen dem 21. 
 Das Jahr des Feuer-Pferdes begann am 17. Februar 2026, und am 6. Februar 2027 übernimmt die Feuer-Ziege, also dein eigenes Zeichen. Das Pferd zählt zu deinen harmonischen Partnern, seine lebhafte Energie steht dir nicht entgegen, sondern kann dich ermutigen, etwas mutiger zu sein. Vielleicht ist dies eine gute Zeit, um ein kreatives Vorhaben, das schon lange in der Schublade liegt, behutsam ans Licht zu holen. Frag dich, was du mit ins nächste Jahr nehmen möchtest, wenn dein eigenes Zeichen an der Reihe ist.
 
 Eine zweite Perspektive auf deine Persönlichkeit bietet die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/).
-
-### Die Ziege im eigenen Jahr der Feuer-Ziege 2027
-
-Vom 6. Februar 2027 bis zum 25. Januar 2028 ist dein eigenes Zeichen an der Reihe: das Jahr der Feuer-Ziege, ein Yin-Feuer-Jahr mit der Stamm-Zweig-Kombination Ding Wei. In der chinesischen Tradition heißt das Jahr des eigenen Tieres ben ming nian. Es gilt nicht als Glücksjahr, wie man vermuten könnte, sondern als Zeit, in der man umsichtig vorgehen und gut auf sich achten soll. Ein bekannter Brauch dazu: Viele tragen in ihrem eigenen Jahr etwas Rotes, ein Armband, einen Schal oder rote Socken. Wer im Feuer-Ziegen-Jahr 1967 geboren ist, erlebt dabei sogar die Rückkehr der eigenen Kombination, Feuer-Ziege auf Feuer-Ziege, sechzig Jahre nach der Geburt.
-
-In der Liebe kann dein eigenes Jahr Gefühle in den Vordergrund rücken, die du sonst gern zurückhältst. Statt dich nach der Zustimmung anderer zu richten, darfst du dich fragen, was du selbst dir von einer Beziehung wünschst, und das auch aussprechen. Dein Gespür für andere bleibt eine Stärke, solange es dich nicht selbst unsichtbar macht.
-
-Beruflich kann es eine gute Zeit sein, nicht jeden neuen Weg sofort einzuschlagen, sondern Vorhandenes behutsam weiterzuentwickeln. Wenn du aus dem Pferdejahr ein kreatives Vorhaben mitgenommen hast, darf es jetzt wachsen, Schritt für Schritt statt im Sprung.
-
-Für deine Selbstfürsorge passt die traditionelle Vorsicht gut zu deiner Natur: Sorge für Rückzugsorte, für ausreichend Ruhe und für Menschen, bei denen du nichts leisten musst.
-
-Ein praktischer Vorschlag: Wähle zu Beginn des Jahres einen roten Gegenstand, den du oft bei dir hast, und verbinde ihn mit einer Frage, etwa: „Entscheide ich gerade für mich oder für die anderen?“ Jedes Mal, wenn du ihn siehst, erinnert er dich daran, dein eigenes Jahr bewusst zu leben.

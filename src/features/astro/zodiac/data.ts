@@ -8,6 +8,7 @@ import {
   type ChineseElement,
 } from '@core/data/chineseZodiacSigns'
 import { CHINESE_HOROSCOPE_META, CHINESE_SIGN_META } from '@core/data/astroSeoMeta'
+import { chineseHoroscope2027, type Chinese2027Texts } from '@core/data/chineseHoroscope2027'
 import type { Locale } from '@/routes/locales'
 import type { ChineseSign } from '@/routes/astro'
 
@@ -48,6 +49,23 @@ export async function currentChineseYear(): Promise<CurrentChineseYear> {
     element: getYearElement(year),
     yinYang: getYearYinYang(year),
   }
+}
+
+/** Whether 2027 is still the year people look up (from November 2026 until it moves to 2028). */
+async function year2027Live(): Promise<boolean> {
+  'use cache'
+  cacheLife('days')
+  return searchYear(new Date()) <= 2027
+}
+
+/**
+ * The German 2027 texts (Year of the Fire Goat) while they are current; null in the other
+ * languages and once the search year has moved on. The texts hold functions, so only the
+ * date check is cached.
+ */
+export async function chinese2027Texts(locale: Locale): Promise<Chinese2027Texts | null> {
+  const texts = chineseHoroscope2027(locale)
+  return texts && (await year2027Live()) ? texts : null
 }
 
 export async function chineseHoroscopeMeta(locale: Locale): Promise<{ title: string; description: string }> {

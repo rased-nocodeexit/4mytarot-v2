@@ -3,19 +3,23 @@
  * birth-year calculator (client island), all twelve animals, the premium teaser and the
  * Git explainer. The current year is computed in a daily cache, never at build time only.
  * Page kit composition: animal astrolabe header, year + calculator bento, animal tiles,
- * ink CTA, explainer.
+ * ink CTA, explainer. In German, from November 2026, the banner shows the Year of the Fire
+ * Goat 2027 and the page adds the New Year 2027 section and the year table 1930–2031
+ * (features/astro/zodiac/year2027).
  */
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowRight, Calculator, Calendar, Moon } from 'lucide-react'
+import { chineseYearRow, formatDateDe } from '@core/data/chineseNewYear'
 import { yearOfSign } from '@core/data/chineseSignGrammar'
 import { CHINESE_ZODIAC_SIGNS, getChineseZodiacSign, type ChineseElement } from '@core/data/chineseZodiacSigns'
 import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { AnimalRing, CtaFeatures, IconTile, Medallion, SignMedallion, cardClass } from '@/features/astro/lumen'
 import { astroOgImage } from '@/features/astro/shared'
 import { ChineseYearCalculator } from '@/features/astro/zodiac/ChineseYearCalculator.client'
-import { chineseHoroscopeMeta, currentChineseYear } from '@/features/astro/zodiac/data'
+import { chinese2027Texts, chineseHoroscopeMeta, currentChineseYear } from '@/features/astro/zodiac/data'
 import { CHINESE_TINTS } from '@/features/astro/zodiac/tints'
+import { ChineseYearTableSection, NewYear2027Section, YEAR_TABLE_ANCHOR } from '@/features/astro/zodiac/year2027'
 import { getTranslator } from '@/i18n/server'
 import type { ChineseSign } from '@/routes/astro'
 import { isLocale } from '@/routes/locales'
@@ -51,13 +55,26 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function ChineseHoroscopePage(props: Props) {
   const locale = await resolveLocale(props)
-  const [{ t }, meta, current] = await Promise.all([getTranslator(locale), chineseHoroscopeMeta(locale), currentChineseYear()])
+  const [{ t }, meta, calendarYear, texts2027] = await Promise.all([
+    getTranslator(locale),
+    chineseHoroscopeMeta(locale),
+    currentChineseYear(),
+    chinese2027Texts(locale),
+  ])
+  // German, from November 2026: the banner shows the coming Year of the Fire Goat.
+  const row2027 = texts2027 ? chineseYearRow(2027)! : null
+  const current = row2027
+    ? { year: row2027.year, signKey: row2027.sign as ChineseSign, element: row2027.element, yinYang: row2027.yinYang }
+    : calendarYear
   const url = href(locale, { key: 'chineseHoroscope' })
   const signHref = (key: string) => href(locale, { key: 'chineseSign', sign: key as ChineseSign })
   const currentSign = getChineseZodiacSign(current.signKey)!
   const currentTint = CHINESE_TINTS[current.element]
 
   const signs = CHINESE_ZODIAC_SIGNS.map((s) => ({ ...s, name: t(`chineseZodiac.${s.key}`), href: signHref(s.key) }))
+  const names = Object.fromEntries(signs.map((s) => [s.key, s.name]))
+  const elements = Object.fromEntries(ELEMENTS.map((e) => [e, t(`chineseElements.${e}`)])) as Record<ChineseElement, string>
+  const yinYang = { yin: t('chineseZodiac.yin'), yang: t('chineseZodiac.yang') }
   const ring = <AnimalRing className="max-w-[19rem] sm:max-w-[24rem] lg:max-w-[26rem]" signs={signs.map((s) => ({ key: s.key, emoji: s.emoji, tint: CHINESE_TINTS[s.element] }))} />
 
   return (
@@ -89,13 +106,16 @@ export default async function ChineseHoroscopePage(props: Props) {
           <div className="flex items-start justify-between gap-4">
             <p className="inline-flex items-center gap-2 rounded-full bg-surface-raised/80 px-3.5 py-1.5 text-sm font-semibold text-ink shadow-[var(--shadow-card)] ring-1 ring-line backdrop-blur">
               <Calendar className="size-4 text-accent" aria-hidden />
-              {t('chineseZodiac.currentYear')}
+              {row2027 && texts2027 ? `${texts2027.labels.newYearOn}: ${formatDateDe(row2027.start)}` : t('chineseZodiac.currentYear')}
             </p>
             <Medallion tint={currentTint} symbol={currentSign.emoji} emoji className="mx-0 w-28 shrink-0 sm:w-36" />
           </div>
           <h2 id="current-year" className="mt-2 hyphens-auto text-[2.2rem] font-[450] leading-[1.04] tracking-[-0.02em] text-ink sm:text-[3rem]">
-            {current.year} – {yearOfSign(locale, current.signKey as ChineseSign, t('chineseZodiac.yearOf'), t(`chineseZodiac.${current.signKey}`))}
+            {texts2027
+              ? texts2027.bannerTitle
+              : `${current.year} – ${yearOfSign(locale, current.signKey as ChineseSign, t('chineseZodiac.yearOf'), t(`chineseZodiac.${current.signKey}`))}`}
           </h2>
+          {texts2027 ? <p className="mt-4 max-w-prose leading-relaxed text-ink/90">{texts2027.bannerText}</p> : null}
           <p className="mt-5 flex flex-wrap gap-2 text-sm">
             <span className={cn('rounded-full px-3.5 py-1.5 font-bold', currentTint.solid)}>{t(`chineseElements.${current.element}`)}</span>
             <span className="rounded-full bg-surface-raised px-3.5 py-1.5 font-semibold text-ink ring-1 ring-line">{t(`chineseZodiac.${current.yinYang}`)}</span>
@@ -122,14 +142,24 @@ export default async function ChineseHoroscopePage(props: Props) {
               placeholder: t('chineseZodiac.calculator.placeholder'),
               calculate: t('chineseZodiac.calculator.calculate'),
               viewProfile: t('chineseZodiac.viewProfile'),
-              names: Object.fromEntries(signs.map((s) => [s.key, s.name])),
+              names,
               hrefs: Object.fromEntries(signs.map((s) => [s.key, s.href])),
-              elements: Object.fromEntries(ELEMENTS.map((e) => [e, t(`chineseElements.${e}`)])) as Record<ChineseElement, string>,
-              yinYang: { yin: t('chineseZodiac.yin'), yang: t('chineseZodiac.yang') },
+              elements,
+              yinYang,
             }}
           />
+          {texts2027 ? (
+            <p className="mt-5 text-sm leading-relaxed text-ink-muted">
+              {texts2027.calculatorNote}{' '}
+              <a href={`#${YEAR_TABLE_ANCHOR}`} className="font-semibold text-accent underline-offset-4 hover:underline">
+                {texts2027.labels.tableLink}
+              </a>
+            </p>
+          ) : null}
         </section>
       </div>
+
+      {texts2027 ? <NewYear2027Section texts={texts2027} names={names} signHref={signHref} /> : null}
 
       <PageSection id="all-signs" title={t('chineseZodiac.allSigns')}>
         <ul className="grid grid-cols-3 gap-2.5 min-[480px]:grid-cols-4 sm:gap-3 md:grid-cols-6">
@@ -150,6 +180,8 @@ export default async function ChineseHoroscopePage(props: Props) {
           })}
         </ul>
       </PageSection>
+
+      {texts2027 ? <ChineseYearTableSection texts={texts2027} names={names} elements={elements} yinYang={yinYang} signHref={signHref} /> : null}
 
       <CtaPanel
         title={t('horoscope.premium.title')}

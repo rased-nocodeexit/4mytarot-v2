@@ -54,15 +54,3 @@ Das chinesische Jahr beginnt mit dem Neujahrsfest, das zwischen dem 21. Januar u
 Vom 17. Februar 2026 bis zum 5. Februar 2027 ist Jahr des Feuer-Pferdes, danach beginnt das Jahr der Feuer-Ziege. In der chinesischen Tradition gilt das Jahr des eigenen Zeichens als besondere Zeit, in der man achtsam mit sich umgehen und sich auf das Wesentliche besinnen soll; manche tragen dafür traditionell etwas Rotes. Da sowohl dein festes Element als auch das Jahreselement Feuer ist, liegt viel Energie in der Luft. Nutze sie bewusst: Statt allem nachzujagen, könntest du dich fragen, welche Richtung dir wirklich entspricht, wenn du einmal innehältst.
 
 Wie dein Pferd mit deinem westlichen Sternzeichen zusammenpasst, zeigt die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/).
-
-### Das Pferd im Jahr der Feuer-Ziege 2027
-
-Am 6. Februar 2027 gibt das Pferd die Bühne ab: Das Jahr der Feuer-Ziege beginnt und läuft bis zum 25. Januar 2028. Für dich gilt dieser Wechsel traditionell als besonders freundlich. Pferd und Ziege gelten in der Tradition als „geheime Freunde“ und bilden eines der sechs harmonischen Paare des Tierkreises. Nach deinem eigenen, oft fordernden Jahr folgt also ein Zeichen, das dir wohlgesinnt ist. Das Yin-Feuer der Ziege, in der Stamm-Zweig-Rechnung Ding Wei, ist sanfter als dein eigenes Yang-Feuer, bleibt aber Feuer und damit verwandt mit deinem Element.
-
-In der Liebe kann das Ziegenjahr dem Pferd zeigen, wie schön Ankommen sein kann. Die Ziege steht für Geborgenheit und Zuhause, also für genau das, was dem rastlosen Pferd manchmal fehlt. Vielleicht entdeckst du, dass Nähe nicht einengen muss, wenn du sie freiwillig wählst.
-
-Bei der Arbeit lädt die Zeit ein, das zu Ende zu führen, was du im Pferdejahr angestoßen hast. Bei langwierigen Projekten verliert das Pferd gern die Lust; das ruhigere Klima der Ziege kann helfen, dranzubleiben, ohne dass es sich nach Stillstand anfühlt.
-
-Vor allem aber ist das Jahr eine Gelegenheit, durchzuatmen. Wer zwölf Monate im eigenen Zeichen mit viel Feuer gelebt hat, darf jetzt langsamer werden. Achte darauf, ob du Ruhe wirklich zulässt oder sie gleich wieder mit neuen Plänen füllst.
-
-Ein Ritual für den Übergang: Schreib rund um das chinesische Neujahr auf, was dir dein Pferdejahr gebracht hat, eine Erfahrung, eine Begegnung, eine Erkenntnis. Wähle dann einen Punkt von dieser Liste, den du im Ziegenjahr in Ruhe weiterpflegen möchtest, statt sofort das nächste Abenteuer zu beginnen.

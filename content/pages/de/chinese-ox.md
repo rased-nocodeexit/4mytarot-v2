@@ -54,15 +54,3 @@ Das nächste Büffeljahr folgt erst 2033. Beachte, dass das chinesische Jahr mit
 Seit dem 17. Februar 2026 steht das Feuer-Pferd im Zentrum, bis am 6. Februar 2027 das Jahr der Feuer-Ziege beginnt. Das Pferd gehört zu den Zeichen, die bei dir als schwierig gelten, und seine Energie ist schnell, laut und drängend, also ziemlich das Gegenteil deines Rhythmus. Statt dich davon treiben zu lassen, kannst du dieses Jahr nutzen, um bewusst zu prüfen, wo ein wenig mehr Beweglichkeit dir guttun würde und wo du zu Recht an deinem Tempo festhältst. Es ist eine Einladung zur Reflexion, keine Vorhersage.
 
 Eine zusätzliche Sicht auf dich bietet die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/), die dein chinesisches Zeichen mit deinem westlichen Sternzeichen verbindet.
-
-### Der Büffel im Jahr der Feuer-Ziege 2027
-
-Vom 6. Februar 2027 bis zum 25. Januar 2028 regiert die Feuer-Ziege, nach Himmelsstamm und Erdzweig ein Ding-Wei-Jahr im Zeichen des Yin-Feuers. Für den Büffel ist das traditionell ein besonderes Jahr, denn Büffel und Ziege liegen im Tierkreis sechs Jahre auseinander und stehen sich direkt gegenüber. Diese Konstellation gilt als Gegensatz, als „Zusammenstoß“. Dazu kommt, dass Büffel, Ziege und Hund in der Überlieferung eine Dreiergruppe der sogenannten „Bestrafung“ bilden. Beides klingt dramatischer, als es gemeint ist: Es beschreibt Spannungen zwischen Haltungen, keine Ereignisse, die eintreten müssen.
-
-Wo könnte diese Spannung spürbar werden? Der Büffel hält an Bewährtem fest, die Ziege folgt eher ihrem Gefühl und ihrem Sinn für Harmonie. In der Partnerschaft könnte das heißen, dass dein Gegenüber sich mehr Zärtlichkeit, Worte und gemeinsame schöne Momente wünscht, während du Liebe weiterhin vor allem durch Taten zeigst. Beides hat Wert; vielleicht lohnt es sich, einmal ausdrücklich zu fragen, was beim anderen eigentlich ankommt.
-
-Bei der Arbeit kann es Situationen geben, in denen Entscheidungen weniger nach Fakten als nach Stimmung fallen. Das reizt deinen Sinn für Gründlichkeit. Bleib sorgfältig, aber prüfe, ob deine Beharrlichkeit dich gerade mehr kostet, als sie dir bringt.
-
-Ganz persönlich ist das Jahr eine Gelegenheit, die eigene Belastungsgrenze ernst zu nehmen. Der Büffel trägt viel, und gerade in einem Jahr, das traditionell mit Reibung verbunden wird, darf er früher als sonst sagen: „Das ist mir zu viel.“
-
-Konkret könnte das so aussehen: Wähle für das Ziegenjahr eine einzige Gewohnheit, die du bewusst veränderst, etwa einen neuen Weg zur Arbeit oder ein Hobby mit Farbe, Ton oder Musik. Eine kleine, selbst gewählte Veränderung macht es leichter, gelassen auf Veränderungen zu reagieren, die du dir nicht ausgesucht hast.

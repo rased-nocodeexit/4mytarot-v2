@@ -54,15 +54,3 @@ Weil das chinesische Jahr mit dem Neujahrsfest zwischen dem 21. Januar und dem 2
 Am 17. Februar 2026 hat das Feuer-Pferd das Jahr der Holz-Schlange abgelöst; am 6. Februar 2027 beginnt das Jahr der Feuer-Ziege. Zwischen Schlange und Pferd besteht eine neutrale Beziehung, beide teilen jedoch das Element Feuer. Nach einem Jahr im eigenen Zeichen kann dieser Wechsel zu mehr Tempo und Offenheit dich herausfordern, aber auch frische Luft bringen. Beobachte, wo du dich von der Lebendigkeit dieser Zeit mitnehmen lassen möchtest und wo du bewusst bei deinem eigenen, ruhigeren Rhythmus bleibst.
 
 Eine weitere Perspektive auf dich bietet die [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/), die dein chinesisches mit deinem westlichen Sternzeichen verbindet.
-
-### Die Schlange im Jahr der Feuer-Ziege 2027
-
-Vom 6. Februar 2027 bis zum 25. Januar 2028 dauert das Jahr der Feuer-Ziege. Es trägt die Stamm-Zweig-Kombination Ding Wei und ist ein Yin-Feuer-Jahr. Für die Schlange, deren festes Element ebenfalls Feuer und deren Polarität ebenfalls Yin ist, klingt diese Mischung vertraut: eine warme, nach innen gerichtete Energie statt der Lautstärke des Pferdejahres. Eine eigene traditionelle Beziehung, ob freundlich oder spannungsreich, verbindet Schlange und Ziege nicht; das Jahr wirkt vor allem über seinen allgemeinen Charakter aus Ruhe, Fürsorge und Kreativität.
-
-In der Liebe kann das Ziegenjahr dich einladen, etwas mehr von dir zu zeigen. Die Ziege steht für offene Zuneigung, kleine Gesten und ausgesprochene Gefühle. Für die verschwiegene Schlange ist das ungewohnt, aber vielleicht genau der Schritt, den eine Beziehung gerade braucht. Frag dich, welchen Gedanken du deinem Partner schon lange sagen wolltest und bisher für dich behalten hast.
-
-Bei der Arbeit passt die Zeit zu gründlicher, stiller Vertiefung: Recherche, Schreiben, Gestalten oder das Ausarbeiten eines Konzepts, das Zeit braucht. Statt alles im Hintergrund zu lenken, könntest du ausprobieren, deine Überlegungen früher zu teilen und andere mitdenken zu lassen.
-
-Für dich selbst ist das Jahr eine gute Gelegenheit, alten Groll anzuschauen. Die Ziege steht für Sanftheit und Harmonie. Das heißt nicht, alles zu vergessen, sondern zu prüfen, ob eine Kränkung dir heute noch etwas Wichtiges sagt oder nur noch Kraft kostet.
-
-Zum Ausprobieren: Führe im Ziegenjahr ein kleines Notizbuch, in das du jede Woche einen Satz schreibst, den du jemandem gern gesagt hättest. Einmal im Monat wählst du einen davon aus und sprichst ihn tatsächlich aus. So wird aus Beobachtung Verbindung, ohne dass du deine Zurückhaltung ganz aufgeben musst.

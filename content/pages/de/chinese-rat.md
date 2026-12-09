@@ -55,15 +55,3 @@ Wichtig: Das chinesische Jahr beginnt nicht am 1. Januar, sondern mit dem chines
 Das Jahr des Feuer-Pferdes begann am 17. Februar 2026 und dauert bis zum 5. Februar 2027, bevor das Jahr der Feuer-Ziege beginnt. Ratte und Pferd stehen sich im Tierkreis direkt gegenüber und gelten traditionell als Gegensatzpaar. Das bedeutet nicht, dass dir ein schweres Jahr bevorsteht, sondern dass das schnelle, impulsive Tempo dieser Zeit deinem Wunsch nach Planung widersprechen kann. Eine gute Haltung ist, nicht jedem Impuls nachzugeben und bewusst Pausen einzubauen. Frag dich, welche Pläne wirklich zu dir passen und welche du nur aus Unruhe verfolgst.
 
 Wenn du die Ratte mit deinem westlichen Sternzeichen verbinden möchtest, findest du in der [Ost-West Kompatibilitätsanalyse](/de/kompatibilitaet-analyse/) eine zweite Perspektive, und einen Überblick über die zwölf westlichen Zeichen bietet die Seite [Die 12 Sternzeichen](/de/sternzeichen/).
-
-### Die Ratte im Jahr der Feuer-Ziege 2027
-
-Am 6. Februar 2027 beginnt das Jahr der Feuer-Ziege, ein Yin-Feuer-Jahr mit der Stamm-Zweig-Kombination Ding Wei; es endet am 25. Januar 2028. Für dich hat dieses Jahr eine eigene Note: Ratte und Ziege gelten in der Tradition als Paar, das sich gegenseitig „schadet“. Gemeint ist keine Bedrohung, sondern eine leise Reibung. Die Ziege lebt aus Gefühl, Stimmung und Geduld, du aus Überblick und schnellen Entscheidungen. Wo diese beiden Arten aufeinandertreffen, entstehen leicht kleine Missverständnisse, die niemand böse meint.
-
-In Beziehungen kann das bedeuten, dass dein Partner oder deine Freunde in diesem Jahr weniger Lösungen und mehr Anteilnahme von dir erwarten. Wenn jemand von einem schwierigen Tag erzählt, ist die Ratte oft schon beim dritten Verbesserungsvorschlag. Probier aus, wie es wirkt, wenn du zuerst nur nachfragst: „Wie ging es dir dabei?“
-
-Bei der Arbeit passt das ruhigere Tempo der Ziege nicht immer zu deinem Wunsch, Dinge rasch voranzubringen. Vorhaben, die Abstimmung, Gestaltung oder Rücksicht auf ein Team brauchen, dauern vielleicht länger, als du es gewohnt bist. Statt zu drängen, kannst du dich fragen, welche Entscheidung wirklich heute fallen muss und welche ein paar Wochen reifen darf.
-
-Für dich selbst lädt das Ziegenjahr ein, den inneren Rechner gelegentlich abzuschalten. Die Ratte sorgt gern vor; die Ziege erinnert daran, dass auch Musik, ein schön gedeckter Tisch oder ein Nachmittag im Garten eine Form von Vorsorge sind, nämlich für die eigene Ruhe.
-
-Eine kleine Übung: Schreib dir zu Beginn des Jahres drei Dinge auf, die du nur aus Freude tust, ohne Nutzen und ohne Ziel, und schau jeden Monat nach, ob mindestens eines davon Platz gefunden hat. So wird aus der traditionellen Reibung ein Lernfeld statt eines Störfaktors.
