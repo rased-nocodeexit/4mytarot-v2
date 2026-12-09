@@ -5515,13 +5515,13 @@ export const tr = {
     '12 burç, doğduğun anda Güneş’in bulunduğu konuma dayanır. Her burç dört elementten birine (Ateş, Toprak, Hava, Su) ve üç nitelikten birine (öncü, sabit, değişken) aittir. Kendine özgü özelliklerini, uyumlarını ve burç yorumlarını görmek için bir burca tıkla.',
 
   // Zodiac Comparison Page
-  'zodiacComparison.meta.title': 'Burç Uyumu: Hangi Burçlar Uyumlu? | 4mytarot',
+  'zodiacComparison.meta.title': 'Burç Uyumu Tablosu: Hangi Burçlar Uyumlu?',
 
   'zodiacComparison.title': 'Burç Karşılaştırması',
   'zodiacComparison.subtitle':
     'İki burç arasındaki dinamiği keşfet ve ne kadar uyumlu olduklarını öğren.',
   'zodiacComparison.meta.description':
-    'Burç uyumu testi: İki burcu karşılaştır; aşk, iletişim, güven ve ortak değerler açısından ne kadar uyumlu olduklarını gör. Ücretsiz ve anında.',
+    'Hangi burçlar uyumlu? İki burç seç; aşk, iletişim, güven ve ortak değerler açısından karşılaştır. 12 burcun tamamını gösteren uyum tablosuyla.',
   'zodiacComparison.selectSign': 'Burç seç',
   'zodiacComparison.firstSign': 'İlk burç',
   'zodiacComparison.secondSign': 'İkinci burç',
@@ -5533,6 +5533,25 @@ export const tr = {
   'zodiacComparison.emptyState':
     'Uyumlarını görmek için iki burç seç.',
   'zodiacComparison.quickSelect': 'Hızlı Seçim',
+  'zodiacComparison.table.title': 'Burç uyum tablosu: Hangi burçlar uyumlu?',
+  'zodiacComparison.table.intro': 'Kendi burcunu solda, diğer burcu üstte bul: Satır ile sütunun kesiştiği kutuda değerlendirmeyi görürsün. Bir kutuya dokunduğunda bu çiftin ayrıntılı karşılaştırması yukarıda açılır.',
+  'zodiacComparison.table.caption': '12 burcun tamamının uyumu: Satırlar ve sütunlar burçlardır, her kutu çiftin değerlendirmesini ve puanını gösterir.',
+  'zodiacComparison.table.signs': 'Burç',
+  'zodiacComparison.table.legend': 'Değerlendirmeler',
+  'zodiacComparison.table.rating.veryGood': 'çok iyi',
+  'zodiacComparison.table.rating.good': 'iyi',
+  'zodiacComparison.table.rating.challenging': 'zorlayıcı',
+  'zodiacComparison.table.range.veryGood': '%{min} ve üzeri',
+  'zodiacComparison.table.range.good': '%{min}–{max}',
+  'zodiacComparison.table.range.challenging': '%{max} altı',
+  'zodiacComparison.table.cell': '{first} ve {second}: {rating}, %{score}. Karşılaştırmayı aç',
+  'zodiacComparison.table.sameSign': '{first} ve {second}: {rating}, %{score}',
+  'zodiacComparison.table.scrollHint': 'On iki sütunun hepsini görmek için yana kaydır. Soldaki burçlar sabit kalır.',
+  'zodiacComparison.table.howTitle': 'Değerlendirme nasıl hesaplanıyor?',
+  'zodiacComparison.table.how1': 'Başlangıç noktası elementtir. Aynı elementteki burçlar birbiriyle üçgen (trigon) açısı yapar ve geleneksel olarak en uyumlu eşleşmeler sayılır. Ateş ile hava, toprak ile su birbirini tamamlar; bu burçlar sekstil açısı yapar ya da karşı karşıya durur. Ateş toprakla ya da suyla, hava toprakla ya da suyla buluştuğunda başlangıç değeri daha düşüktür.',
+  'zodiacComparison.table.how2': 'Ardından nitelik ve açı devreye girer. İki sabit burç puan kaybeder, çünkü ikisi de kolay kolay geri adım atmaz; iki kardinal burç biraz daha az kaybeder, çünkü ikisi de yönü belirlemek ister. Değişken bir burç kardinal ya da sabit bir burçla eşleşince biraz puan kazanır. Kare açıdaki, yani aralarında üç burç olan burçlar birkaç puan daha kaybeder. Karşıt burçlar aşkta çoğu zaman birbirini çeker ama iletişimde ya da güvende sürtüşebilir; bazı klasik çiftler de kendi ek puanlarını alır.',
+  'zodiacComparison.table.how3': 'Böylece aşk, iletişim, güven ve ortak değerler için puanlar çıkar; her birine çifte özgü küçük ve sabit bir ince ayar eklenir. Bunların ortalaması kutudaki sayıdır ve yukarıdaki karşılaştırmanın sana gösterdiği genel uyumun ta kendisidir. %{veryGood} ve üzeri “çok iyi”, %{good} ve üzeri “iyi”, daha altı “zorlayıcı” olarak gösterilir.',
+  'zodiacComparison.table.note': 'Bu tablo bir ilişki hakkında hüküm değil, üzerine düşünmen için bir davettir. Yalnızca güneş burçlarını karşılaştırır; ay burcu, yükselen burç ve hepsinden önemlisi birbirinizle nasıl konuştuğunuz ve anlaşmazlıkları nasıl çözdüğünüz sizin hakkınızda çok daha fazlasını söyler. “Zorlayıcı”, “uyumsuz” demek değildir; farklılıklarınızı açıkça konuşmaya değecek yeri gösterir.',
   'zodiacComparison.premium.unlock': 'İlişki İpuçlarını Aç',
   'zodiacComparison.premium.description':
     'Premium ile bu burç kombinasyonu için sana özel tavsiyeler ve derin içgörüler al.',
@@ -5570,6 +5589,7 @@ export const tr = {
   'zodiac.love.title': 'Aşk ve İlişkiler',
   'zodiac.career.title': 'Kariyer ve İş',
   'zodiac.compatibility.title': 'Burç Uyumu',
+  'zodiac.compatibility.heading': 'Burç Uyumu',
   'zodiac.strengths': 'Güçlü Yönler',
   'zodiac.challenges': 'Zorluklar',
   'zodiac.compatibility.best': 'En İyi Partnerler',

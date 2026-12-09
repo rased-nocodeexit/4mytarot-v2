@@ -5702,13 +5702,13 @@ export const es = {
     'Los 12 signos del zodiaco se basan en la posición del Sol en el momento de tu nacimiento. Cada signo pertenece a uno de los cuatro elementos (fuego, tierra, aire, agua) y tiene una cualidad característica (cardinal, fijo, mutable). Haz clic en un signo para conocer sus rasgos únicos, sus compatibilidades y sus horóscopos.',
 
   // Zodiac Comparison Page
-  'zodiacComparison.meta.title': 'Compatibilidad de signos: ¿cuáles combinan? | 4mytarot',
+  'zodiacComparison.meta.title': 'Tabla de compatibilidad de signos: ¿cuáles combinan?',
 
   'zodiacComparison.title': 'Comparar signos',
   'zodiacComparison.subtitle':
     'Descubre la dinámica entre dos signos del zodiaco y averigua cuánto se complementan.',
   'zodiacComparison.meta.description':
-    'Compara dos signos zodiacales y analiza su compatibilidad en amor, comunicación, confianza y valores.',
+    '¿Qué signos del zodiaco combinan? Elige dos signos y compara amor, comunicación, confianza y valores. Con la tabla de compatibilidad de los 12 signos.',
   'zodiacComparison.selectSign': 'Seleccionar signo',
   'zodiacComparison.firstSign': 'Primer signo',
   'zodiacComparison.secondSign': 'Segundo signo',
@@ -5720,6 +5720,25 @@ export const es = {
   'zodiacComparison.emptyState':
     'Selecciona dos signos para analizar su compatibilidad.',
   'zodiacComparison.quickSelect': 'Selección rápida',
+  'zodiacComparison.table.title': 'Tabla de compatibilidad: ¿qué signos combinan?',
+  'zodiacComparison.table.intro': 'Busca tu signo a la izquierda y el otro signo arriba: en la casilla donde se cruzan la fila y la columna verás la valoración. Toca una casilla para abrir arriba la comparación detallada de esa pareja.',
+  'zodiacComparison.table.caption': 'Compatibilidad de los 12 signos del zodiaco: las filas y las columnas son los signos, y cada casilla indica la valoración y la puntuación de la pareja.',
+  'zodiacComparison.table.signs': 'Signo',
+  'zodiacComparison.table.legend': 'Valoraciones',
+  'zodiacComparison.table.rating.veryGood': 'muy buena',
+  'zodiacComparison.table.rating.good': 'buena',
+  'zodiacComparison.table.rating.challenging': 'exigente',
+  'zodiacComparison.table.range.veryGood': 'desde {min}%',
+  'zodiacComparison.table.range.good': '{min}–{max}%',
+  'zodiacComparison.table.range.challenging': 'menos de {max}%',
+  'zodiacComparison.table.cell': '{first} y {second}: {rating}, {score}%. Abrir la comparación',
+  'zodiacComparison.table.sameSign': '{first} y {second}: {rating}, {score}%',
+  'zodiacComparison.table.scrollHint': 'Desliza hacia un lado para ver las doce columnas. Los signos de la izquierda se quedan fijos.',
+  'zodiacComparison.table.howTitle': 'Cómo se calcula la valoración',
+  'zodiacComparison.table.how1': 'El punto de partida es el elemento. Los signos del mismo elemento forman un trígono y tradicionalmente se consideran los más armoniosos. Fuego y aire, igual que tierra y agua, se complementan: estos signos forman un sextil o están en oposición. Cuando el fuego se encuentra con la tierra o el agua, o el aire con la tierra o el agua, el valor de partida es más bajo.',
+  'zodiacComparison.table.how2': 'Después entran la modalidad y el aspecto. Dos signos fijos pierden puntos porque a ninguno le gusta ceder; dos cardinales, algo menos, porque ambos quieren llevar la iniciativa. Un signo mutable junto a uno cardinal o fijo suma un poco. Los signos en cuadratura, a tres signos de distancia, pierden algunos puntos más. Los signos opuestos suelen atraerse en el amor, pero tienden a chocar en la comunicación o la confianza, y algunas parejas clásicas reciben su propio bonus.',
+  'zodiacComparison.table.how3': 'Así salen puntuaciones para amor, comunicación, confianza y valores compartidos, cada una con un pequeño matiz fijo por pareja. Su media es el número de la casilla y la misma compatibilidad global que te muestra la comparación de arriba. Desde {veryGood}% la casilla dice «muy buena», desde {good}% «buena» y por debajo «exigente».',
+  'zodiacComparison.table.note': 'La tabla es una invitación a reflexionar, no un veredicto sobre una relación. Solo compara signos solares; el signo lunar, el ascendente y, sobre todo, la forma en que una pareja habla y resuelve sus conflictos dicen mucho más. «Exigente» no significa «no encaja», sino que ahí vale la pena hablar abiertamente de las diferencias.',
   'zodiacComparison.premium.unlock': 'Desbloquear consejos para la relación',
   'zodiacComparison.premium.description':
     'Obtén con Premium consejos personalizados y una visión más profunda de esta combinación de signos.',
@@ -5757,6 +5776,7 @@ export const es = {
   'zodiac.love.title': 'Amor y relaciones',
   'zodiac.career.title': 'Carrera y trabajo',
   'zodiac.compatibility.title': 'Compatibilidad',
+  'zodiac.compatibility.heading': 'Compatibilidad',
   'zodiac.strengths': 'Fortalezas',
   'zodiac.challenges': 'Desafíos',
   'zodiac.compatibility.best': 'Mejores parejas',
