@@ -57,8 +57,8 @@ describe('static routes', () => {
     // 12 signs × (profile + daily + weekly + 4 areas) + 12 Chinese signs, plus (new in v2) the moon
     // calendar, next full moon, retrograde and ascendant pages and, for each of the 12 calendar years
     // (2024–2035), 12 months + 1 moon year + 1 retrograde year — × 6 locales,
-    // plus the German yearly horoscope 2027 (hub + 12 signs)
-    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14) * 6 + 13)
+    // plus the German yearly horoscope 2027 (hub + 12 signs) and the German monthly horoscope (hub + 12 signs)
+    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14) * 6 + 13 + 13)
     expect(new Set(all).size).toBe(all.length)
   })
 
@@ -72,7 +72,7 @@ describe('static routes', () => {
       expect(locs).not.toContain(abs(path))
     }
     // 5 years × (12 months + moon year + retrograde year) instead of 12 years; the yearly horoscope is not a calendar page.
-    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 14) * 6 + 13)
+    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 14) * 6 + 13 + 13)
     expect(inCalendarSitemapWindow({ key: 'faq' }, 2026)).toBe(true)
   })
 
@@ -84,6 +84,16 @@ describe('static routes', () => {
       expect(ROUTES[locale].some((r) => r.key === 'yearlyHoroscope' || r.key === 'yearlyHoroscopeSign')).toBe(false)
     }
     expect(astro.find((e) => e.loc === abs('/de/horoskope/2027/'))!.alternates).toBeUndefined()
+  })
+
+  it('lists the year-free monthly horoscope in German only, without hreflang', () => {
+    const locs = astro.map((e) => e.loc)
+    expect(locs).toContain(abs('/de/horoskope/monat/'))
+    expect(locs).toContain(abs('/de/horoskope/monat/widder/'))
+    for (const locale of LOCALES.filter((l) => l !== 'de')) {
+      expect(ROUTES[locale].some((r) => r.key === 'monthlyHoroscope' || r.key === 'monthlyHoroscopeSign')).toBe(false)
+    }
+    expect(astro.find((e) => e.loc === abs('/de/horoskope/monat/steinbock/'))!.alternates).toBeUndefined()
   })
 
   it('cross-links translations with hreflang + x-default, but not single-locale pages', () => {

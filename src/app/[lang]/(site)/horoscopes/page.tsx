@@ -18,13 +18,14 @@ import { HideForPremium } from '@/features/astro/horoscope/personal.client'
 import { astroToday, formatDay, horoscopeKeywords } from '@/features/astro/horoscope/server'
 import { CtaFeatures, GLYPH_CLASS, IconTile, SignChip, SignMedallion, ZodiacWheel, cardClass, textGlyph, type IconTone } from '@/features/astro/lumen'
 import { astroOgImage, intlLocale } from '@/features/astro/shared'
+import { monthlyCopy } from '@/features/astro/monthly/copy'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { DailyHoroscopeSignup } from '@/features/newsletter/Signup'
 import { CHINESE_TINTS, WESTERN_TINTS } from '@/features/astro/zodiac/tints'
 import { getTranslator } from '@/i18n/server'
 import type { ChineseSign, LifeArea, WesternSign } from '@/routes/astro'
 import { isLocale, type Locale } from '@/routes/locales'
-import { href } from '@/routes/registry'
+import { href, hrefOrNull } from '@/routes/registry'
 import { latestYearlyHoroscopeYear } from '@/routes/yearly'
 import { JsonLd, itemList } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
@@ -147,6 +148,9 @@ export default async function HoroscopesOverviewPage(props: Props) {
   const animals = CHINESE_ZODIAC_SIGNS.map((a) => ({ ...a, key: a.key as ChineseSign, name: t(`chineseZodiac.${a.key}`) }))
   const yearlyYear = latestYearlyHoroscopeYear(locale)
   const yearlyText = yearlyYear ? yearlyCopy(locale) : null
+  const monthlyText = monthlyCopy(locale)
+  const monthlyHub = hrefOrNull(locale, { key: 'monthlyHoroscope' })
+  const monthly = monthlyText && monthlyHub ? { copy: monthlyText, hub: monthlyHub } : null
   const yearly = yearlyYear && yearlyText ? { year: yearlyYear, copy: yearlyText, hub: href(locale, { key: 'yearlyHoroscope', year: yearlyYear }) } : null
 
   const areas: { key: LifeArea; icon: ReactNode; tone: IconTone }[] = [
@@ -242,6 +246,34 @@ export default async function HoroscopesOverviewPage(props: Props) {
           </ul>
         </EntryCard>
       </div>
+
+      {monthly ? (
+        <PageSection
+          id="monthly"
+          title={monthly.copy.hubLinkLabel}
+          intro={monthly.copy.hubLinkTeaser}
+          action={
+            <ButtonLink href={monthly.hub} variant="secondary" size="lg">
+              {monthly.copy.hubCta}
+              <ArrowRight className="size-4" aria-hidden />
+            </ButtonLink>
+          }
+        >
+          <ul className="grid grid-cols-2 gap-2 min-[520px]:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+            {signs.map((s) => (
+              <li key={s.key}>
+                <SignChip
+                  href={href(locale, { key: 'monthlyHoroscopeSign', sign: s.key })}
+                  tint={WESTERN_TINTS[s.element]}
+                  symbol={s.symbol}
+                  name={s.name}
+                  label={monthly.copy.linkLabel(s.name)}
+                />
+              </li>
+            ))}
+          </ul>
+        </PageSection>
+      ) : null}
 
       {yearly ? (
         <PageSection

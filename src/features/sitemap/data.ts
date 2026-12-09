@@ -1,6 +1,7 @@
 import 'server-only'
 import { cacheLife, cacheTag } from 'next/cache'
 import { getCardImage } from '@core/data/tarotCardImages'
+import { monthlyIssueAt } from '@core/data/monthlyHoroscope'
 import { yearlyTextsModified } from '@core/data/yearlyHoroscopeContent'
 import { getDb } from '@/db/client'
 import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent } from '@/db/schemas/content'
@@ -121,7 +122,8 @@ async function astroPart(): Promise<SitemapEntry[]> {
   const { day, monday, year } = await astroToday()
   const routes = Object.fromEntries(LOCALES.map((l) => [l, ROUTES_BY_LOCALE[l].filter((r) => inCalendarSitemapWindow(r, year))])) as Record<Locale, Route[]>
   // Sign profiles are static texts dated by SIGN_PROFILES_MODIFIED; daily pages change every day,
-  // weekly and life-area texts with the week (v1 sitemap function).
+  // weekly and life-area texts with the week (v1 sitemap function); yearly and monthly horoscopes
+  // carry the edit date of their texts.
   return staticRouteEntries(routes, 'astro', absoluteUrl, (route, locale) => {
     if (route.key === 'dailyHoroscopeSign') return day
     if (route.key === 'weeklyHoroscopeSign' || route.key === 'lifeAreaHoroscope') return monday
@@ -129,6 +131,11 @@ async function astroPart(): Promise<SitemapEntry[]> {
     if (route.key === 'yearlyHoroscope' || route.key === 'yearlyHoroscopeSign') {
       const modified = yearlyTextsModified(locale, route.year)
       return modified ? isoDate(modified) : undefined
+    }
+    if (route.key === 'monthlyHoroscope' || route.key === 'monthlyHoroscopeSign') {
+      // The issue shown today (year-free URL): its last editorial change.
+      const issue = monthlyIssueAt(locale, new Date(`${day}T12:00:00Z`))
+      return issue ? isoDate(issue.modified) : undefined
     }
     return undefined
   })
