@@ -5778,13 +5778,13 @@ export const it = {
     'I 12 segni zodiacali si basano sulla posizione del Sole al momento della nascita. Ogni segno appartiene a uno dei quattro elementi (Fuoco, Terra, Aria, Acqua) e ha una qualità caratteristica (cardinale, fissa, mobile). Clicca su un segno per saperne di più sui suoi tratti unici, sulla compatibilità e sugli oroscopi.',
 
   // Zodiac Comparison Page
-  'zodiacComparison.meta.title': 'Affinità tra segni zodiacali: confronto | 4mytarot',
+  'zodiacComparison.meta.title': 'Affinità tra segni zodiacali: tabella e confronto',
 
   'zodiacComparison.title': 'Confronto tra segni zodiacali',
   'zodiacComparison.subtitle':
     'Scopri le dinamiche tra due segni zodiacali e quanto sono compatibili.',
   'zodiacComparison.meta.description':
-    'Confronta due segni zodiacali e scopri la loro affinità in amore, nella comunicazione, nella fiducia e nei valori.',
+    'Quali segni zodiacali vanno d’accordo? Scegli due segni e confronta amore, comunicazione, fiducia e valori. Con la tabella delle affinità dei 12 segni.',
   'zodiacComparison.selectSign': 'Seleziona il segno',
   'zodiacComparison.firstSign': 'Primo segno',
   'zodiacComparison.secondSign': 'Secondo segno',
@@ -5796,6 +5796,25 @@ export const it = {
   'zodiacComparison.emptyState':
     'Seleziona due segni per analizzare la loro compatibilità.',
   'zodiacComparison.quickSelect': 'Selezione rapida',
+  'zodiacComparison.table.title': 'Tabella delle affinità: quali segni stanno bene insieme?',
+  'zodiacComparison.table.intro': 'Cerca il tuo segno a sinistra e l’altro segno in alto: nella casella dove si incrociano riga e colonna trovi la valutazione. Tocca una casella per aprire qui sopra il confronto dettagliato di quella coppia.',
+  'zodiacComparison.table.caption': 'Affinità tra tutti i 12 segni zodiacali: righe e colonne sono i segni, ogni casella indica valutazione e punteggio della coppia.',
+  'zodiacComparison.table.signs': 'Segno',
+  'zodiacComparison.table.legend': 'Valutazioni',
+  'zodiacComparison.table.rating.veryGood': 'ottima',
+  'zodiacComparison.table.rating.good': 'buona',
+  'zodiacComparison.table.rating.challenging': 'impegnativa',
+  'zodiacComparison.table.range.veryGood': 'da {min}%',
+  'zodiacComparison.table.range.good': '{min}–{max}%',
+  'zodiacComparison.table.range.challenging': 'sotto {max}%',
+  'zodiacComparison.table.cell': '{first} e {second}: {rating}, {score}%. Apri il confronto',
+  'zodiacComparison.table.sameSign': '{first} e {second}: {rating}, {score}%',
+  'zodiacComparison.table.scrollHint': 'Scorri di lato per vedere tutte e dodici le colonne. I segni a sinistra restano fermi.',
+  'zodiacComparison.table.howTitle': 'Come nasce la valutazione',
+  'zodiacComparison.table.how1': 'Il punto di partenza è l’elemento. I segni dello stesso elemento formano un trigono e sono tradizionalmente considerati i più armoniosi. Fuoco e aria, così come terra e acqua, si completano: questi segni formano un sestile o si trovano in opposizione. Quando il fuoco incontra la terra o l’acqua, oppure l’aria incontra la terra o l’acqua, il valore di partenza è più basso.',
+  'zodiacComparison.table.how2': 'Poi entrano in gioco modalità e aspetto. Due segni fissi perdono punti perché nessuno dei due cede volentieri, due segni cardinali un po’ meno perché entrambi vogliono guidare. Un segno mutabile insieme a uno cardinale o fisso guadagna qualcosa. I segni in quadratura, a tre segni di distanza, perdono qualche punto in più. I segni opposti spesso si attraggono in amore ma tendono a scontrarsi su comunicazione e fiducia, e alcune coppie classiche ricevono un bonus proprio.',
+  'zodiacComparison.table.how3': 'Ne risultano punteggi per amore, comunicazione, fiducia e valori condivisi, ciascuno con una piccola sfumatura fissa per coppia. La loro media è il numero nella casella ed è la stessa affinità complessiva che ti mostra il confronto qui sopra. Da {veryGood}% la casella indica «ottima», da {good}% «buona», al di sotto «impegnativa».',
+  'zodiacComparison.table.note': 'La tabella è uno spunto di riflessione, non un verdetto su una relazione. Confronta solo i segni solari; segno lunare, ascendente e soprattutto il modo in cui vi parlate e risolvete i conflitti dicono molto di più su di voi. «Impegnativa» non significa «incompatibile»: indica dove vale la pena parlare apertamente delle vostre differenze.',
   'zodiacComparison.premium.unlock': 'Sblocca i consigli per la relazione',
   'zodiacComparison.premium.description':
     'Ricevi consigli personalizzati e approfondimenti su questa combinazione zodiacale con Premium.',
@@ -5833,6 +5852,7 @@ export const it = {
   'zodiac.love.title': 'Amore e relazioni',
   'zodiac.career.title': 'Carriera e lavoro',
   'zodiac.compatibility.title': 'Compatibilità',
+  'zodiac.compatibility.heading': 'Compatibilità',
   'zodiac.strengths': 'Punti di forza',
   'zodiac.challenges': 'Sfide',
   'zodiac.compatibility.best': 'Partner più affini',

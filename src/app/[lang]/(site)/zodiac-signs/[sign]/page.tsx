@@ -234,7 +234,7 @@ export default async function ZodiacSignPage(props: Props) {
 
             <YearlyHoroscopeLink locale={locale} sign={sign} signName={name} className="mt-3" />
 
-            <PageSection id="compatibility" tone="tint" title={t('zodiac.compatibility.title')}>
+            <PageSection id="compatibility" tone="tint" title={t('zodiac.compatibility.heading', { sign: name })}>
               <p className={cn(bodyText, '-mt-2 max-w-[68ch]')}>{t(`zodiac.profile.${sign}.compatibility`)}</p>
               <div className="mt-8 grid items-center gap-8 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
                 <CompatWheel

@@ -4,10 +4,10 @@
  * v1 pages/ZodiacComparison (interactive part): pick two signs or use the birth-date
  * quiz, then overall score, both signs' profiles, the four detailed scores, the Moon
  * layer (after the quiz) and the premium relationship tip / teaser. Quick-select grid.
- * The pair lives in ?sign1=&sign2= like v1.
+ * The pair lives in ?sign1=&sign2= like v1. Below: the 12 × 12 table, whose cells open a pair here.
  */
 import Link from 'next/link'
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { ArrowLeftRight, Calendar, ChevronDown, Crown, Gem, Heart, MessageCircle, Shield, Sparkles } from 'lucide-react'
 import { getCompatibilityDetail, getDynamicsKey } from '@core/data/zodiacCompatibility'
 import { ZODIAC_SIGNS, getRulerSymbol, getZodiacSign, type ZodiacSign } from '@core/data/zodiacSigns'
@@ -17,6 +17,7 @@ import { cn } from '@/ui/cn'
 import { GLYPH_CLASS, ScoreGauge, textGlyph } from '../lumen'
 import { WESTERN_TINTS, scoreTone } from '../zodiac/tints'
 import { isWesternKey, tipKeyFor, elementText, type MoonInfo } from './logic'
+import { CompatibilityTable } from './CompatibilityTable.client'
 import { MoonSignCompatibility } from './MoonSignCompatibility.client'
 import { PartnerMatchingQuiz } from './PartnerMatchingQuiz.client'
 import { PairJoint, PremiumTeaser, ScoreBar, SignToken, Tabs, inputClass } from './ui.client'
@@ -75,6 +76,21 @@ export function ZodiacComparisonTool({ signHrefs, premiumHref }: { signHrefs: Re
   const [sign2, setSign2] = useState('')
   const [tab, setTab] = useState<'select' | 'quiz'>('select')
   const [moonData, setMoonData] = useState<{ person1: MoonInfo; person2: MoonInfo } | null>(null)
+  const resultRef = useRef<HTMLDivElement>(null)
+
+  /** A table cell: show that pair (the quiz's Moon layer belonged to another pair) and go to the result. */
+  const openPair = (s1: string, s2: string) => {
+    setSign1(s1)
+    setSign2(s2)
+    setMoonData(null)
+    setTab('select')
+    requestAnimationFrame(() => {
+      const el = resultRef.current
+      if (!el) return
+      el.focus({ preventScroll: true })
+      el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' })
+    })
+  }
 
   useSignQuery(
     sign1,
@@ -144,7 +160,7 @@ export function ZodiacComparisonTool({ signHrefs, premiumHref }: { signHrefs: Re
         ]}
       />
 
-      <div aria-live="polite">
+      <div ref={resultRef} tabIndex={-1} aria-live="polite" className="scroll-mt-28 outline-none">
         {compat && zodiac1 && zodiac2 ? (
           <div key={`${sign1}-${sign2}`} className="animate-fade-up space-y-5">
             <div className={cn('relative isolate overflow-hidden rounded-3xl p-6 ring-1 ring-line sm:p-10', scoreTone(compat.scores.overall).soft)}>
@@ -297,6 +313,8 @@ export function ZodiacComparisonTool({ signHrefs, premiumHref }: { signHrefs: Re
           })}
         </div>
       </div>
+
+      <CompatibilityTable onSelect={openPair} />
     </div>
   )
 }

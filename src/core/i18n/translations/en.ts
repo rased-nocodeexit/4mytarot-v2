@@ -5581,13 +5581,13 @@ export const en = {
     'The 12 zodiac signs are based on the position of the sun at the time of your birth. Each sign belongs to one of four elements (Fire, Earth, Air, Water) and has a characteristic quality (cardinal, fixed or mutable). Click a sign to learn more about its unique traits, compatibilities, and horoscopes.',
 
   // Zodiac Comparison Page
-  'zodiacComparison.meta.title': 'Zodiac Compatibility: Which Signs Match? | 4mytarot',
+  'zodiacComparison.meta.title': 'Zodiac Compatibility Chart & Calculator: Which Signs Match?',
 
   'zodiacComparison.title': 'Zodiac Sign Comparison',
   'zodiacComparison.subtitle':
     'Discover the dynamics between two zodiac signs and find out how well they match.',
   'zodiacComparison.meta.description':
-    'Compare any two zodiac signs and explore how compatible they are in love, communication, trust and shared values. A free zodiac compatibility check.',
+    'Which zodiac signs go together? Pick two signs and compare love, communication, trust and values. With a compatibility chart of all 12 signs.',
   'zodiacComparison.selectSign': 'Select zodiac sign',
   'zodiacComparison.firstSign': 'First sign',
   'zodiacComparison.secondSign': 'Second sign',
@@ -5599,6 +5599,25 @@ export const en = {
   'zodiacComparison.emptyState':
     'Select two zodiac signs to analyze their compatibility.',
   'zodiacComparison.quickSelect': 'Quick Select',
+  'zodiacComparison.table.title': 'Zodiac compatibility chart: which signs go together?',
+  'zodiacComparison.table.intro': 'Find your sign on the left and the other sign along the top: where row and column meet, you see the rating. Tap a cell to open the full comparison for that pair above.',
+  'zodiacComparison.table.caption': 'Compatibility of all 12 zodiac signs: rows and columns are the signs, each cell gives the rating and score of the pair.',
+  'zodiacComparison.table.signs': 'Zodiac sign',
+  'zodiacComparison.table.legend': 'Ratings',
+  'zodiacComparison.table.rating.veryGood': 'very good',
+  'zodiacComparison.table.rating.good': 'good',
+  'zodiacComparison.table.rating.challenging': 'challenging',
+  'zodiacComparison.table.range.veryGood': 'from {min}%',
+  'zodiacComparison.table.range.good': '{min}–{max}%',
+  'zodiacComparison.table.range.challenging': 'below {max}%',
+  'zodiacComparison.table.cell': '{first} and {second}: {rating}, {score}%. Open the comparison',
+  'zodiacComparison.table.sameSign': '{first} and {second}: {rating}, {score}%',
+  'zodiacComparison.table.scrollHint': 'Swipe sideways to see all twelve columns. The signs on the left stay in place.',
+  'zodiacComparison.table.howTitle': 'How the ratings are worked out',
+  'zodiacComparison.table.how1': 'The starting point is the element. Signs of the same element form a trine and are traditionally seen as the most harmonious. Fire and air, like earth and water, complement each other; these signs form a sextile or sit opposite each other. When fire meets earth, fire meets water, earth meets air or air meets water, the starting value is lower.',
+  'zodiacComparison.table.how2': 'Modality and aspect come next. Two fixed signs lose points because neither likes to give way; two cardinal signs lose a few because both want to lead. A mutable sign paired with a cardinal or fixed one gains a little. Signs in a square, three signs apart, lose a few more points. Opposite signs often attract each other in love but tend to clash over communication or trust, and some classic pairs get bonuses of their own.',
+  'zodiacComparison.table.how3': 'This gives scores for love, communication, trust and shared values, each with a small fixed nuance per pair. Their average is the number in the cell, and it is the same overall compatibility the comparison above shows you. From {veryGood}% the cell says “very good”, from {good}% “good”, below that “challenging”.',
+  'zodiacComparison.table.note': 'The chart is a prompt for reflection, not a verdict on a relationship. It only compares sun signs; your moon sign, your ascendant and above all the way you talk to each other and settle conflicts say far more about you. “Challenging” does not mean “doesn’t work”: it shows where it is worth talking openly about your differences.',
   'zodiacComparison.premium.unlock': 'Unlock Relationship Tips',
   'zodiacComparison.premium.description':
     'Get personalized advice and deeper insights into this zodiac combination with Premium.',
@@ -5640,6 +5659,7 @@ export const en = {
   'zodiac.love.title': 'Love & Relationships',
   'zodiac.career.title': 'Career & Work',
   'zodiac.compatibility.title': 'Compatibility',
+  'zodiac.compatibility.heading': 'Compatibility',
   'zodiac.strengths': 'Strengths',
   'zodiac.challenges': 'Challenges',
   'zodiac.compatibility.best': 'Best Partners',

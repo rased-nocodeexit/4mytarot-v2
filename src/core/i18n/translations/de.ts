@@ -5700,12 +5700,12 @@ export const de = {
   'zodiac.otherSigns': 'Andere Sternzeichen',
 
   // Zodiac Comparison Page
-  'zodiacComparison.meta.title': 'Welche Sternzeichen passen zusammen? Vergleich | 4mytarot',
+  'zodiacComparison.meta.title': 'Welche Sternzeichen passen zusammen? Tabelle & Rechner',
   'zodiacComparison.title': 'Sternzeichen-Vergleich',
   'zodiacComparison.subtitle':
     'Entdecke die Dynamik zwischen zwei Sternzeichen und finde heraus, wie gut sie zusammenpassen.',
   'zodiacComparison.meta.description':
-    'Vergleiche zwei Sternzeichen und analysiere ihre Kompatibilität in Liebe, Kommunikation, Vertrauen und Werten.',
+    'Welche Sternzeichen passen zusammen? Zwei Zeichen wählen und Liebe, Kommunikation, Vertrauen und Werte vergleichen. Mit Tabelle aller 12 Sternzeichen.',
   'zodiacComparison.selectSign': 'Sternzeichen wählen',
   'zodiacComparison.firstSign': 'Erstes Sternzeichen',
   'zodiacComparison.secondSign': 'Zweites Sternzeichen',
@@ -5717,6 +5717,25 @@ export const de = {
   'zodiacComparison.emptyState':
     'Wähle zwei Sternzeichen aus, um ihre Kompatibilität zu analysieren.',
   'zodiacComparison.quickSelect': 'Schnellauswahl',
+  'zodiacComparison.table.title': 'Sternzeichen-Tabelle: Welche Zeichen passen zusammen?',
+  'zodiacComparison.table.intro': 'Such links dein Sternzeichen und oben das andere Zeichen: Wo sich Zeile und Spalte treffen, steht die Einschätzung. Tippst du auf ein Feld, öffnet sich oben der ausführliche Vergleich für dieses Paar.',
+  'zodiacComparison.table.caption': 'Kompatibilität aller 12 Sternzeichen: Zeilen und Spalten sind die Sternzeichen, jedes Feld nennt Bewertung und Punktzahl des Paares.',
+  'zodiacComparison.table.signs': 'Sternzeichen',
+  'zodiacComparison.table.legend': 'Bewertungen',
+  'zodiacComparison.table.rating.veryGood': 'sehr gut',
+  'zodiacComparison.table.rating.good': 'gut',
+  'zodiacComparison.table.rating.challenging': 'herausfordernd',
+  'zodiacComparison.table.range.veryGood': 'ab {min} %',
+  'zodiacComparison.table.range.good': '{min}–{max} %',
+  'zodiacComparison.table.range.challenging': 'unter {max} %',
+  'zodiacComparison.table.cell': '{first} und {second}: {rating}, {score} %. Vergleich öffnen',
+  'zodiacComparison.table.sameSign': '{first} und {second}: {rating}, {score} %',
+  'zodiacComparison.table.scrollHint': 'Wische seitlich, um alle zwölf Spalten zu sehen. Die Sternzeichen links bleiben stehen.',
+  'zodiacComparison.table.howTitle': 'So entsteht die Bewertung',
+  'zodiacComparison.table.how1': 'Grundlage ist das Element. Zeichen desselben Elements stehen im Tierkreis im Trigon zueinander und gelten traditionell als besonders harmonisch. Feuer und Luft sowie Erde und Wasser ergänzen sich; diese Zeichen bilden ein Sextil oder stehen sich gegenüber. Treffen Feuer und Erde, Feuer und Wasser, Erde und Luft oder Luft und Wasser aufeinander, ist der Ausgangswert niedriger.',
+  'zodiacComparison.table.how2': 'Dann kommen Qualität und Aspekt dazu. Zwei fixe Zeichen bekommen einen Abzug, weil keines gerne nachgibt, zwei kardinale einen kleineren, weil beide führen wollen. Ein veränderliches Zeichen zusammen mit einem kardinalen oder fixen bringt einen kleinen Bonus. Stehen zwei Zeichen im Quadrat, also drei Zeichen auseinander, gibt es einen weiteren Abzug. Gegenüberliegende Zeichen ziehen sich in der Liebe oft an, reiben sich aber eher in Kommunikation oder Vertrauen; einige klassische Paare erhalten eigene Zuschläge.',
+  'zodiacComparison.table.how3': 'Daraus entstehen Punktzahlen für Liebe, Kommunikation, Vertrauen und gemeinsame Werte, jeweils mit einer kleinen, festen Abstufung je Paar. Ihr Durchschnitt ist die Zahl im Feld und genau die Gesamtkompatibilität, die dir der Vergleich oben zeigt. Ab {veryGood} % steht im Feld „sehr gut“, ab {good} % „gut“, darunter „herausfordernd“.',
+  'zodiacComparison.table.note': 'Die Tabelle ist eine Anregung zum Nachdenken, kein Urteil über eine Beziehung. Sie vergleicht nur Sonnenzeichen; Mondzeichen, Aszendent und vor allem die Art, wie ihr miteinander redet und Konflikte löst, sagen viel mehr über euch. „Herausfordernd“ heißt nicht „passt nicht“, sondern: Hier lohnt es sich, Unterschiede bewusst anzusprechen.',
   'zodiacComparison.premium.unlock': 'Beziehungstipps freischalten',
   'zodiacComparison.premium.description':
     'Erhalte personalisierte Ratschläge und tiefere Einblicke in diese Sternzeichen-Kombination mit Premium.',
@@ -5758,6 +5777,7 @@ export const de = {
   'zodiac.love.title': 'Liebe & Beziehungen',
   'zodiac.career.title': 'Beruf & Karriere',
   'zodiac.compatibility.title': 'Kompatibilität',
+  'zodiac.compatibility.heading': 'Welches Sternzeichen passt zu {sign}?',
   'zodiac.strengths': 'Stärken',
   'zodiac.challenges': 'Herausforderungen',
   'zodiac.compatibility.best': 'Beste Partner',

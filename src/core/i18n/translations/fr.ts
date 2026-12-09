@@ -5687,12 +5687,12 @@ export const fr = {
     "Les 12 signes du zodiaque reposent sur la position du Soleil au moment de ta naissance. Chaque signe appartient à l'un des quatre éléments (Feu, Terre, Air, Eau) et possède une qualité (cardinal, fixe, mutable). Clique sur un signe pour en savoir plus sur son caractère, ses compatibilités et ses horoscopes.",
 
   // Zodiac Comparison Page
-  'zodiacComparison.meta.title': 'Compatibilité des signes astrologiques | 4mytarot',
+  'zodiacComparison.meta.title': 'Compatibilité des signes astrologiques : tableau et test',
   'zodiacComparison.title': 'Comparaison des signes',
   'zodiacComparison.subtitle':
     'Découvre la dynamique entre deux signes du zodiaque et leur compatibilité.',
   'zodiacComparison.meta.description':
-    'Compare deux signes astrologiques et découvre leur compatibilité amoureuse : amour, communication, confiance et valeurs. Gratuit et sans inscription.',
+    'Quels signes astrologiques vont ensemble ? Choisis deux signes et compare amour, communication, confiance et valeurs. Avec le tableau des 12 signes.',
   'zodiacComparison.selectSign': 'Choisir un signe',
   'zodiacComparison.firstSign': 'Premier signe',
   'zodiacComparison.secondSign': 'Deuxième signe',
@@ -5704,6 +5704,25 @@ export const fr = {
   'zodiacComparison.emptyState':
     'Choisis deux signes pour analyser leur compatibilité.',
   'zodiacComparison.quickSelect': 'Sélection rapide',
+  'zodiacComparison.table.title': 'Tableau de compatibilité : quels signes vont ensemble ?',
+  'zodiacComparison.table.intro': 'Cherche ton signe à gauche et l’autre signe en haut : la case où se croisent la ligne et la colonne donne l’évaluation. Touche une case pour ouvrir plus haut la comparaison détaillée de ce duo.',
+  'zodiacComparison.table.caption': 'Compatibilité des 12 signes du zodiaque : les lignes et les colonnes sont les signes, chaque case indique l’évaluation et le score du duo.',
+  'zodiacComparison.table.signs': 'Signe',
+  'zodiacComparison.table.legend': 'Évaluations',
+  'zodiacComparison.table.rating.veryGood': 'excellente',
+  'zodiacComparison.table.rating.good': 'bonne',
+  'zodiacComparison.table.rating.challenging': 'exigeante',
+  'zodiacComparison.table.range.veryGood': 'dès {min} %',
+  'zodiacComparison.table.range.good': '{min}–{max} %',
+  'zodiacComparison.table.range.challenging': 'moins de {max} %',
+  'zodiacComparison.table.cell': '{first} et {second} : {rating}, {score} %. Ouvrir la comparaison',
+  'zodiacComparison.table.sameSign': '{first} et {second} : {rating}, {score} %',
+  'zodiacComparison.table.scrollHint': 'Fais glisser le tableau sur le côté pour voir les douze colonnes. Les signes à gauche restent visibles.',
+  'zodiacComparison.table.howTitle': 'Comment l’évaluation est calculée',
+  'zodiacComparison.table.how1': 'Le point de départ est l’élément. Les signes d’un même élément forment un trigone et passent traditionnellement pour les plus harmonieux. Le feu et l’air, comme la terre et l’eau, se complètent : ces signes forment un sextile ou se font face. Quand le feu rencontre la terre ou l’eau, ou quand l’air rencontre la terre ou l’eau, la valeur de départ est plus basse.',
+  'zodiacComparison.table.how2': 'Viennent ensuite la modalité et l’aspect. Deux signes fixes perdent des points, car aucun ne cède volontiers ; deux signes cardinaux un peu moins, car tous deux veulent mener. Un signe mutable associé à un signe cardinal ou fixe gagne un peu. Les signes en carré, à trois signes d’écart, perdent encore quelques points. Les signes opposés s’attirent souvent en amour, mais se heurtent plutôt sur la communication ou la confiance, et quelques duos classiques reçoivent leurs propres bonus.',
+  'zodiacComparison.table.how3': 'On obtient ainsi des scores pour l’amour, la communication, la confiance et les valeurs communes, chacun avec une petite nuance fixe propre au duo. Leur moyenne est le chiffre de la case, et c’est la même compatibilité globale que celle affichée par la comparaison ci-dessus. Dès {veryGood} %, la case indique « excellente », dès {good} % « bonne », en dessous « exigeante ».',
+  'zodiacComparison.table.note': 'Ce tableau est une invitation à la réflexion, pas un verdict sur une relation. Il ne compare que les signes solaires ; le signe lunaire, l’ascendant et surtout votre façon de vous parler et de régler vos conflits en disent bien plus sur vous. « Exigeante » ne veut pas dire « incompatible » : cela montre où il vaut la peine de parler ouvertement de vos différences.',
   'zodiacComparison.premium.unlock': 'Débloquer les conseils relationnels',
   'zodiacComparison.premium.description':
     'Avec Premium, reçois des conseils personnalisés et un éclairage plus approfondi sur cette combinaison de signes.',
@@ -5741,6 +5760,7 @@ export const fr = {
   'zodiac.love.title': 'Amour et relations',
   'zodiac.career.title': 'Carrière et travail',
   'zodiac.compatibility.title': 'Compatibilité',
+  'zodiac.compatibility.heading': 'Compatibilité',
   'zodiac.strengths': 'Forces',
   'zodiac.challenges': 'Défis',
   'zodiac.compatibility.best': 'Meilleurs partenaires',
