@@ -51,10 +51,19 @@ export type PartnerSection = (typeof PARTNER_SECTIONS)[number]
  */
 export const BLOG_SEGMENT = 'blog'
 
-/** Routes that exist only in some locales. Everything else exists in all six. */
+/**
+ * Routes that exist only in some locales: the app/ folder name and the public slug per locale.
+ * Everything else exists in all six.
+ */
 const LOCALE_ONLY_PATHS = {
-  rauhnaechte: { de: 'rauhnaechte' },
-} as const satisfies Record<string, Partial<Record<Locale, string>>>
+  rauhnaechte: { folder: 'rauhnaechte', paths: { de: 'rauhnaechte' } },
+  /** New in v2 (keyword research 2026-12, idea 8): the Lebenszahl calculator. */
+  lifePathNumber: { folder: 'life-path-number', paths: { de: 'lebenszahl-berechnen' } },
+} as const satisfies Record<string, { folder: string; paths: Partial<Record<Locale, string>> }>
+type LocaleOnlyKey = keyof typeof LOCALE_ONLY_PATHS
+const LOCALE_ONLY_KEYS = Object.keys(LOCALE_ONLY_PATHS) as LocaleOnlyKey[]
+const localeOnlyPath = (key: LocaleOnlyKey, locale: Locale): string | undefined =>
+  (LOCALE_ONLY_PATHS[key].paths as Partial<Record<Locale, string>>)[locale]
 
 /**
  * Keys in ROUTE_PATHS that are only URL prefixes
@@ -66,7 +75,7 @@ const PAGE_KEYS = (Object.keys(ROUTE_PATHS.de) as StaticRouteKey[]).filter((key)
 
 export type Route =
   | { key: PageKey }
-  | { key: 'rauhnaechte' }
+  | { key: LocaleOnlyKey }
   | { key: 'lexiconEntry'; slug: string }
   | { key: 'guideArticle'; slug: string }
   | { key: 'blog' }
@@ -119,10 +128,11 @@ function buildPath(locale: Locale, structure: Locale, route: Route, internal = f
   const p = ROUTE_PATHS[structure]
   let rest: string
   switch (route.key) {
-    case 'rauhnaechte': {
-      const own = (LOCALE_ONLY_PATHS.rauhnaechte as Partial<Record<Locale, string>>)[locale]
+    case 'rauhnaechte':
+    case 'lifePathNumber': {
+      const own = localeOnlyPath(route.key, locale)
       if (!own) return null
-      rest = structure === locale ? own : 'rauhnaechte'
+      rest = structure === locale ? own : LOCALE_ONLY_PATHS[route.key].folder
       break
     }
     case 'lexiconEntry':
@@ -266,8 +276,8 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
   const staticKey = STATIC_LOOKUP[locale].get(rest)
   if (staticKey) return found({ key: staticKey })
 
-  const localeOnly = (LOCALE_ONLY_PATHS.rauhnaechte as Partial<Record<Locale, string>>)[locale]
-  if (localeOnly && rest === localeOnly) return found({ key: 'rauhnaechte' })
+  const localeOnly = LOCALE_ONLY_KEYS.find((key) => localeOnlyPath(key, locale) === rest)
+  if (localeOnly) return found({ key: localeOnly })
 
   // v1 had the admin under every locale; v2 has one /admin/.
   if (rest === 'admin' || rest.startsWith('admin/')) {
@@ -390,7 +400,7 @@ export function resolvePath(pathname: string): Resolution {
 export function enumerateStaticRoutes(locale: Locale): Route[] {
   const routes: Route[] = []
   for (const key of PAGE_KEYS) routes.push({ key })
-  if (hrefOrNull(locale, { key: 'rauhnaechte' })) routes.push({ key: 'rauhnaechte' })
+  for (const key of LOCALE_ONLY_KEYS) if (hrefOrNull(locale, { key })) routes.push({ key })
   for (const group of TAROT_GROUPS) routes.push({ key: 'tarotGroup', group })
   for (const sign of WESTERN_SIGNS) {
     routes.push({ key: 'westernSign', sign }, { key: 'dailyHoroscopeSign', sign }, { key: 'weeklyHoroscopeSign', sign })
