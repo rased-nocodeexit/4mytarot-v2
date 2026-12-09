@@ -26,7 +26,7 @@ async function Login() {
   const session = await getSessionUser()
   // v1: an admin who is already signed in goes straight to the dashboard.
   if (session?.user.roles.includes('admin')) redirect('/admin/')
-  const locale = session?.user.preferredLanguage ?? 'de'
+  const locale = session?.user.adminLanguage ?? session?.user.preferredLanguage ?? 'de'
   const { messages, t } = await getAdminI18n(locale)
   return (
     <I18nProvider locale={locale} messages={messages}>

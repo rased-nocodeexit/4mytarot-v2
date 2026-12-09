@@ -300,8 +300,9 @@ export function AccountSettings({ locale, account, variant, route }: { locale: L
   const { t } = useI18n()
   const id = useId()
   const [displayName, setDisplayName] = useState(account.displayName ?? '')
-  // v1: the dropdown follows the current UI language.
-  const [language, setLanguage] = useState<Locale>(locale)
+  // The stored language (it also sets the language of the e-mails), not the page being viewed:
+  // saving the name on an English page must not switch a German member's e-mails to English.
+  const [language, setLanguage] = useState<Locale>(account.preferredLanguage)
   const [saving, setSaving] = useState(false)
   const [msg, setMsg] = useState<Msg>(null)
 
@@ -313,7 +314,7 @@ export function AccountSettings({ locale, account, variant, route }: { locale: L
         displayName: displayName.trim() || null,
         preferredLanguage: language,
       })
-      if (language !== locale) {
+      if (language !== account.preferredLanguage && language !== locale) {
         window.location.assign(href(language, route))
         return
       }

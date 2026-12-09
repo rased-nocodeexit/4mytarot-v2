@@ -21,6 +21,9 @@ export const userSchema = z.object({
   isBlocked: z.boolean(),
   displayName: z.string().max(80).nullable(),
   preferredLanguage: locale,
+  /** Language of the admin back office only; absent = preferredLanguage. Kept apart so switching the
+   *  admin UI never changes the language of the member's own e-mails and content. */
+  adminLanguage: locale.optional(),
   ageVerified: z.boolean(),
   birth: z.object({
     date: z.iso.date().nullable(),

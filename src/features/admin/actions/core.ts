@@ -6,7 +6,7 @@ import type { User } from '@/db/schemas/users'
 import { LOCALES } from '@/routes/locales'
 import { adminAction } from '../server/action'
 
-/** Admin UI language = the admin's preferredLanguage (v1 used the site language). */
+/** Admin UI language, stored apart from preferredLanguage (which drives the member's own e-mails). */
 export const setAdminLanguage = adminAction(
   'admin.setLanguage',
   z.object({ locale: z.enum(LOCALES) }),
@@ -14,7 +14,7 @@ export const setAdminLanguage = adminAction(
     ctx.audit(`user:${ctx.user._id.toHexString()}`)
     await (await getDb())
       .collection<User>('users')
-      .updateOne({ _id: ctx.user._id }, { $set: { preferredLanguage: locale, updatedAt: new Date() } })
+      .updateOne({ _id: ctx.user._id }, { $set: { adminLanguage: locale, updatedAt: new Date() } })
     return { locale }
   },
 )

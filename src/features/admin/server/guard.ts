@@ -49,7 +49,7 @@ const loadAdminState = cache(async () => {
 })
 
 function toContext(state: NonNullable<Awaited<ReturnType<typeof loadAdminState>>>): AdminContext {
-  return { user: state.user, sessionId: state.sessionId, locale: state.user.preferredLanguage, mfa: state.mfa }
+  return { user: state.user, sessionId: state.sessionId, locale: state.user.adminLanguage ?? state.user.preferredLanguage, mfa: state.mfa }
 }
 
 /**
