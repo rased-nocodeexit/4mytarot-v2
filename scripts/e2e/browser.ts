@@ -150,6 +150,7 @@ const ADMIN = [
   '/admin/sitemap/',
   '/admin/social-links/',
   '/admin/ad-tags/',
+  '/admin/chatgpt-ads/',
   '/admin/languages/',
   '/admin/url-export/',
   '/admin/audit/',

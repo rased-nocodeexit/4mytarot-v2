@@ -8,7 +8,7 @@ import { LOCALES, isLocale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { SITE_URL } from '@/seo/site'
 import { Analytics } from '@/shell/Analytics'
-import { OpenAIPixel } from '@/features/ads/openai/OpenAIPixel.client'
+import { OpenAIPixelMount } from '@/features/ads/openai/OpenAIPixelMount'
 import { CONSENT_INIT_SCRIPT } from '@/shell/consent'
 import { CookieConsent } from '@/shell/CookieConsent'
 import { themeInitScript } from '@/shell/ThemeToggle'
@@ -60,7 +60,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
           <CookieConsent privacyHref={href(lang, { key: 'privacy' })} />
         </I18nProvider>
         <Analytics />
-        <OpenAIPixel />
+        <OpenAIPixelMount />
         <VisitTracker />
         <AffiliateCapture />
         <AdTags placement="body_end" />

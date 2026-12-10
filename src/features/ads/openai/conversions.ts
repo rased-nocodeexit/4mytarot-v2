@@ -2,9 +2,9 @@
  * OpenAI Conversions API (server half of the ChatGPT Ads tracking, see ./shared.ts).
  * POST https://bzr.openai.com/v1/events?pid=<pixel id>, Authorization: Bearer <key>.
  *
- * The key lives only in the server environment (OPENAI_ADS_CAPI_KEY in shared/.env); without
- * it nothing is sent. OPENAI_ADS_VALIDATE_ONLY=1 makes OpenAI validate without saving (for the
- * verification phase). A failure is logged and swallowed: tracking can never break a payment.
+ * Pixel id, key, test mode and the on/off switches are edited in the admin (Admin → ChatGPT
+ * Ads, see ./config.server.ts); OPENAI_ADS_CAPI_KEY in the environment is the fallback key.
+ * A failure is logged and swallowed: tracking can never break a payment.
  *
  * Only these fields leave the server: the Stripe session / invoice id as event id, the plan
  * type, the amount in cents, the currency, the click id (oppref) and the pixel's random
@@ -93,41 +93,63 @@ export function subscriptionRenewedEvent(input: {
   }
 }
 
-/** Real sender; null when OPENAI_ADS_CAPI_KEY is not configured. */
+export interface SendConfig {
+  apiKey: string
+  pixelId: string
+  /** validate_only: checked by OpenAI, not saved. */
+  testMode: boolean
+}
+
+export interface SendResult {
+  ok: boolean
+  status: number | null
+  detail: string | null
+}
+
+/**
+ * One POST to the Conversions API. One retry for network errors, 429 and 5xx, with the same
+ * event ids (OpenAI dedupes). Never throws; the key never appears in a log or result.
+ */
+export async function postEvents(cfg: SendConfig, events: ConversionEvent[], fetchImpl: typeof fetch = fetch): Promise<SendResult> {
+  const body = JSON.stringify({ integration_source: '4mytarot', ...(cfg.testMode ? { validate_only: true } : {}), events })
+  let last: SendResult = { ok: false, status: null, detail: null }
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetchImpl(`${ENDPOINT}?pid=${encodeURIComponent(cfg.pixelId)}`, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${cfg.apiKey}`, 'Content-Type': 'application/json' },
+        body,
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      })
+      const detail = (await res.text().catch(() => '')).slice(0, 300).split(cfg.apiKey).join('***') || null
+      last = { ok: res.ok, status: res.status, detail }
+      if (res.ok) {
+        console.log(`[OPENAI-ADS] sent ${events.map((e) => e.custom_event_name ?? e.type).join(', ')}${cfg.testMode ? ' (validate_only)' : ''}`)
+        return last
+      }
+      if (res.status !== 429 && res.status < 500) {
+        console.error(`[OPENAI-ADS] rejected (${res.status}): ${detail ?? ''}`)
+        return last
+      }
+      console.warn(`[OPENAI-ADS] attempt ${attempt} failed (${res.status})`)
+    } catch (error) {
+      last = { ok: false, status: null, detail: String(error).slice(0, 300) }
+      console.warn(`[OPENAI-ADS] attempt ${attempt} failed: ${String(error)}`)
+    }
+    if (attempt === 1) await new Promise((r) => setTimeout(r, 800))
+  }
+  console.error('[OPENAI-ADS] giving up after 2 attempts')
+  return last
+}
+
+/** Sender from the environment only (OPENAI_ADS_CAPI_KEY); null without a key. */
 export function conversionsFromEnv(env: NodeJS.ProcessEnv = process.env, fetchImpl: typeof fetch = fetch): ConversionsPort | null {
   const key = env.OPENAI_ADS_CAPI_KEY?.trim()
   if (!key) return null
-  const pixelId = env.NEXT_PUBLIC_OPENAI_PIXEL_ID || OPENAI_PIXEL_ID
-  const validateOnly = env.OPENAI_ADS_VALIDATE_ONLY === '1'
+  const cfg: SendConfig = { apiKey: key, pixelId: env.NEXT_PUBLIC_OPENAI_PIXEL_ID || OPENAI_PIXEL_ID, testMode: env.OPENAI_ADS_VALIDATE_ONLY === '1' }
   return {
     async send(events) {
-      if (events.length === 0) return
-      const body = JSON.stringify({ integration_source: '4mytarot', ...(validateOnly ? { validate_only: true } : {}), events })
-      // One retry for network errors, 429 and 5xx, with the same event ids (OpenAI dedupes).
-      for (let attempt = 1; attempt <= 2; attempt++) {
-        try {
-          const res = await fetchImpl(`${ENDPOINT}?pid=${encodeURIComponent(pixelId)}`, {
-            method: 'POST',
-            headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-            body,
-            signal: AbortSignal.timeout(TIMEOUT_MS),
-          })
-          if (res.ok) {
-            console.log(`[OPENAI-ADS] sent ${events.map((e) => e.custom_event_name ?? e.type).join(', ')}${validateOnly ? ' (validate_only)' : ''}`)
-            return
-          }
-          const detail = (await res.text().catch(() => '')).slice(0, 300)
-          if (res.status !== 429 && res.status < 500) {
-            console.error(`[OPENAI-ADS] rejected (${res.status}): ${detail}`)
-            return
-          }
-          console.warn(`[OPENAI-ADS] attempt ${attempt} failed (${res.status})`)
-        } catch (error) {
-          console.warn(`[OPENAI-ADS] attempt ${attempt} failed: ${String(error)}`)
-        }
-        if (attempt === 1) await new Promise((r) => setTimeout(r, 800))
-      }
-      console.error('[OPENAI-ADS] giving up after 2 attempts')
+      if (events.length) await postEvents(cfg, events, fetchImpl)
     },
   }
 }

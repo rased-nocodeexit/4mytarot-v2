@@ -4,6 +4,7 @@
  * to English. One file per admin area so parallel work does not collide.
  */
 import type { Locale } from '@/routes/locales'
+import { adsMessages } from './ads'
 import { aiMessages } from './ai'
 import { commerceMessages } from './commerce'
 import { contentMessages } from './content'
@@ -18,7 +19,7 @@ export interface AreaMessages {
   en: Record<string, string>
 }
 
-const AREAS: AreaMessages[] = [coreMessages, contentMessages, seoMessages, commerceMessages, emailMessages, tarotMessages, visitorMessages, aiMessages]
+const AREAS: AreaMessages[] = [coreMessages, contentMessages, seoMessages, commerceMessages, emailMessages, tarotMessages, visitorMessages, aiMessages, adsMessages]
 
 export function adminV2Messages(locale: Locale): Record<string, string> {
   const out: Record<string, string> = {}

@@ -86,3 +86,20 @@ describe('checkout metadata for ads attribution', () => {
     expect(adsMetadata({ consent: true, oppref: 'x'.repeat(501) })).toEqual({ oai_consent: '1' })
   })
 })
+
+describe('admin settings document', () => {
+  it('keeps, replaces or clears the encrypted key and validates the pixel id', async () => {
+    const { adsInputSchema, buildAdsDoc } = await import('./settings')
+    const enc = (p: string) => `enc(${p})`
+    const now = new Date('2026-12-11T00:00:00Z')
+    const base = { enabled: true, pixelId: 'DVy7e8TwRxS3XLZcmg7j4P', apiKey: '', clearApiKey: false, testMode: true, trackRenewals: true }
+    const first = buildAdsDoc(null, { ...base, apiKey: 'sk_ads_1' }, enc, now)
+    expect(first).toMatchObject({ keyChanged: true, doc: { apiKeyEncrypted: 'enc(sk_ads_1)', testMode: true } })
+    const kept = buildAdsDoc(first.doc, base, enc, now)
+    expect(kept).toMatchObject({ keyChanged: false, doc: { apiKeyEncrypted: 'enc(sk_ads_1)' } })
+    expect(buildAdsDoc(first.doc, { ...base, clearApiKey: true }, enc, now).doc.apiKeyEncrypted).toBe('')
+    expect(adsInputSchema.safeParse(base).success).toBe(true)
+    expect(adsInputSchema.safeParse({ ...base, pixelId: 'bad id!' }).success).toBe(false)
+    expect(adsInputSchema.safeParse({ ...base, apiKey: 'has space' }).success).toBe(false)
+  })
+})

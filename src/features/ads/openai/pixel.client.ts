@@ -5,7 +5,7 @@
  * consent in the cookie banner; withdrawing it calls oaiq("consent", false), which stops all
  * pings and deletes the pixel's cookies (__oppref, __obref).
  */
-import { OBREF_COOKIE, OPENAI_PIXEL_ID, OPENAI_PIXEL_SCRIPT, OPPREF_COOKIE, SUBSCRIPTION_CREATED, cleanRef } from './shared'
+import { OBREF_COOKIE, OPENAI_PIXEL_SCRIPT, OPPREF_COOKIE, SUBSCRIPTION_CREATED, cleanRef } from './shared'
 
 type Oaiq = ((...args: unknown[]) => void) & { q?: unknown[] }
 declare global {
@@ -43,13 +43,13 @@ function loadScript() {
 }
 
 /** Loads and initialises the pixel (idempotent). Call only with marketing consent. */
-export function enablePixel() {
+export function enablePixel(pixelId: string) {
   if (typeof window === 'undefined' || process.env.NEXT_PUBLIC_ANALYTICS === 'off') return
   loadScript()
   window.oaiq!('consent', true)
   if (!initialised) {
     initialised = true
-    window.oaiq!('init', { pixelId: OPENAI_PIXEL_ID })
+    window.oaiq!('init', { pixelId })
   }
 }
 

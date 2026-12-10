@@ -70,6 +70,7 @@ export const ADMIN_NAV: AdminNavGroup[] = [
       item('sitemap', 'admin.nav.sitemap', 'map'),
       item('social-links', 'admin.nav.socialLinks', 'share'),
       item('ad-tags', 'admin.nav.adTags', 'code'),
+      item('chatgpt-ads', 'adminv2.nav.chatgptAds', 'megaphone'),
     ],
   },
   {
