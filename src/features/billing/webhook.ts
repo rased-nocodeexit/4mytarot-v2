@@ -9,6 +9,11 @@
  */
 import type { Db } from 'mongodb'
 import { recordCheckoutAttribution, recordInvoiceCommission, recordRefund, recordSubscriptionAttribution } from '@/features/affiliate/ledger'
+import { sendConversion, subscriptionCreatedEvent, subscriptionRenewedEvent } from '@/features/ads/openai/conversions'
+import { META } from '@/features/ads/openai/shared'
+import { isLocale } from '@/routes/locales'
+import { href } from '@/routes/registry'
+import { absoluteUrl } from '@/seo/site'
 import { STRIPE_PLANS, type PlanType } from './catalog'
 import { claimCouponUse, releaseCouponReservation, resolveCouponId } from './coupons'
 import type { BillingDeps } from './ports'
@@ -21,7 +26,7 @@ import {
   upsertSubscription,
   userIdForCustomer,
 } from './records'
-import { get, idOf, metadata, num, purchaseKeyForInvoice, readChargeInvoiceId, readInvoiceSubscriptionId, str, type Obj } from './shapes'
+import { get, idOf, metadata, num, purchaseKeyForInvoice, readChargeInvoiceId, readInvoiceSubscriptionId, readInvoiceSubscriptionMetadata, str, type Obj } from './shapes'
 
 export const HANDLED_EVENTS = [
   'checkout.session.completed',
@@ -163,6 +168,23 @@ export async function handleCheckoutSessionCompleted(session: unknown, deps: Bil
 
   if (couponCapExceeded) return
   await affiliate('checkout attribution', () => recordCheckoutAttribution(db, session, { userId, couponId }))
+
+  // ChatGPT Ads: the first paid subscription checkout (same event id as the success page's pixel event).
+  if (str(get(session, 'mode')) === 'subscription') {
+    const locale = isLocale(md.language ?? '') ? (md.language as Parameters<typeof href>[0]) : 'de'
+    await sendConversion(
+      deps.ads,
+      subscriptionCreatedEvent({
+        sessionId,
+        planType: md.plan_type,
+        amountCents: num(get(session, 'amount_total')),
+        currency: str(get(session, 'currency')),
+        metadata: md,
+        sourceUrl: absoluteUrl(href(locale, { key: 'checkoutSuccess' })),
+        now: deps.now?.() ?? new Date(),
+      }),
+    )
+  }
 }
 
 export async function handleSubscriptionUpdated(event: unknown, deps: BillingDeps): Promise<void> {
@@ -229,6 +251,29 @@ export async function handleInvoicePaid(invoice: unknown, deps: BillingDeps): Pr
     status: 'completed',
   })
   await affiliate('invoice commission', () => recordInvoiceCommission(db, invoice, row, deps.now?.() ?? new Date()))
+
+  // ChatGPT Ads: renewals are counted apart from the first paid checkout.
+  let subMeta = readInvoiceSubscriptionMetadata(invoice)
+  // Older API versions omit subscription_details on the invoice: read the subscription itself.
+  if (deps.ads && deps.stripe && !subMeta[META.consent]) {
+    try {
+      subMeta = { ...subMeta, ...metadata(await deps.stripe.subscriptions.retrieve(subscriptionId)) }
+    } catch (error) {
+      console.error(`[OPENAI-ADS] could not read subscription ${subscriptionId}: ${String(error)}`)
+    }
+  }
+  await sendConversion(
+    deps.ads,
+    subscriptionRenewedEvent({
+      invoiceId,
+      billingReason: str(get(invoice, 'billing_reason')),
+      planType: subMeta.plan_type,
+      amountCents: amount,
+      currency: str(get(invoice, 'currency')),
+      metadata: subMeta,
+      now: deps.now?.() ?? new Date(),
+    }),
+  )
 }
 
 async function handleDisputeCreated(dispute: unknown, deps: BillingDeps): Promise<void> {

@@ -1,4 +1,5 @@
 import 'server-only'
+import { conversionsFromEnv } from '@/features/ads/openai/conversions'
 import Stripe from 'stripe'
 import { getDb } from '@/db/client'
 import type { BillingDeps, StripePort } from './ports'
@@ -53,7 +54,7 @@ export function portFor(stripe: Stripe): StripePort {
 
 export async function billingDeps(): Promise<BillingDeps> {
   const stripe = stripeClient()
-  return { db: await getDb(), stripe: stripe ? portFor(stripe) : null }
+  return { db: await getDb(), stripe: stripe ? portFor(stripe) : null, ads: conversionsFromEnv() }
 }
 
 /** Verifies the Stripe-Signature header against the raw body (no API key needed). */

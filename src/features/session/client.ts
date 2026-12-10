@@ -151,6 +151,8 @@ export interface CheckoutInput {
   coupon?: string | null
   /** Where Stripe returns on cancel (current page). */
   cancelPath?: string
+  /** ChatGPT Ads attribution (marketing consent, click id, browser id), see features/ads/openai. */
+  ads?: { consent: boolean; oppref?: string; obref?: string }
 }
 
 export const accountApi = {

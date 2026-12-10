@@ -9,7 +9,9 @@ import { AlertCircle, BadgeCheck, Info, Loader2, Settings, Tag, X } from 'lucide
 import { useRouter } from 'next/navigation'
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { trackCheckoutStarted } from '@core/utils/gtmTracking'
+import { adsAttribution } from '@/features/ads/openai/pixel.client'
 import { accountApi, readAffiliateCode, useAccount } from '@/features/session/client'
+import { readConsent } from '@/shell/CookieConsent'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
 import { TONE_SOFT, errorClass, fieldClass, iconButtonClass } from '@/features/marketing/ui'
@@ -132,6 +134,7 @@ export function CheckoutProvider({
           locale,
           coupon: coupon?.code ?? null,
           cancelPath: window.location.pathname,
+          ads: adsAttribution(Boolean(readConsent()?.marketing)),
         })
         if (!url) {
           setNotice({ title: labels.error, description: labels.checkoutErrorDescription, tone: 'error' })

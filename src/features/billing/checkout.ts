@@ -7,6 +7,7 @@
  * Sofort, SEPA …) apply exactly as in v1.
  */
 import type { ObjectId } from 'mongodb'
+import { META, cleanRef } from '@/features/ads/openai/shared'
 import type { Product } from '@/features/session/client'
 import type { User } from '@/db/schemas/users'
 import type { Locale } from '@/routes/locales'
@@ -44,6 +45,16 @@ export interface CreateCheckoutInput {
   /** Localised paths from the route registry. */
   successPath: string
   pricesPath: string
+  /** ChatGPT Ads: marketing consent + click/browser ids, carried in the Stripe metadata. */
+  ads?: { consent: boolean; oppref?: string | null; obref?: string | null } | null
+}
+
+/** Stripe metadata for the ChatGPT Ads conversion: only with marketing consent, ids capped by cleanRef. */
+export function adsMetadata(ads: CreateCheckoutInput['ads']): Record<string, string> {
+  if (!ads?.consent) return {}
+  const oppref = cleanRef(ads.oppref)
+  const obref = cleanRef(ads.obref)
+  return { [META.consent]: '1', ...(oppref ? { [META.oppref]: oppref } : {}), ...(obref ? { [META.obref]: obref } : {}) }
 }
 
 export async function createCheckout(deps: BillingDeps, user: Pick<User, '_id' | 'email'> & Partial<Pick<User, 'stripeCustomerId'>>, input: CreateCheckoutInput): Promise<{ url: string; sessionId: string }> {
@@ -119,6 +130,7 @@ export async function createCheckout(deps: BillingDeps, user: Pick<User, '_id' |
   const lineItems = planType === 'trial' ? [{ price: plan.trialFeePrice, quantity: 1 }, { price: plan.priceId, quantity: 1 }] : [{ price: plan.priceId, quantity: 1 }]
   const userId = user._id.toHexString()
   const couponMeta = { coupon_id: coupon?.id.toHexString() ?? '', coupon_code: coupon?.code ?? '' }
+  const adsMeta = adsMetadata(input.ads)
 
   const params: Obj = {
     customer: customerId ?? undefined,
@@ -127,12 +139,12 @@ export async function createCheckout(deps: BillingDeps, user: Pick<User, '_id' |
     mode: plan.mode,
     success_url: successUrl,
     cancel_url: cancelUrl,
-    metadata: { user_id: userId, plan_type: planType, language: input.locale, ...couponMeta },
+    metadata: { user_id: userId, plan_type: planType, language: input.locale, ...couponMeta, ...adsMeta },
     locale: stripeLocale(input.locale),
   }
   if (plan.mode === 'subscription') {
     params.subscription_data = {
-      metadata: { subscription_type: subscriptionMetadataType(planType), plan_type: planType, user_id: userId, ...couponMeta },
+      metadata: { subscription_type: subscriptionMetadataType(planType), plan_type: planType, user_id: userId, ...couponMeta, ...adsMeta },
       ...(planType === 'trial' ? { trial_period_days: TRIAL_PERIOD_DAYS } : {}),
     }
   }

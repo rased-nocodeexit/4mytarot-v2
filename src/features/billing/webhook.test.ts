@@ -11,6 +11,7 @@ import { getEntitlements } from '@/server/entitlements'
 import { ensureReferral } from '@/features/affiliate/ledger'
 import { createCheckout } from './checkout'
 import { claimCouponUse, evaluateCoupon, releaseCouponReservation } from './coupons'
+import type { ConversionEvent } from '@/features/ads/openai/conversions'
 import type { BillingDeps, StripePort } from './ports'
 import { handleStripeEvent } from './webhook'
 
@@ -526,5 +527,74 @@ describe('self-referral', () => {
     const { partner, coupon } = await makePartner()
     const buyer = await makeUser({ email: 'customer@example.org' })
     expect(await attribution(buyer._id, coupon._id, 'customer@example.org')).toMatchObject({ partnerId: partner._id })
+  })
+})
+
+describe('ChatGPT Ads conversions (OpenAI Conversions API)', () => {
+  const adsDeps = (stripe: StripePort | null = fakeStripe()) => {
+    const sent: ConversionEvent[] = []
+    const d: BillingDeps = { db, stripe, ads: { send: async (events) => void sent.push(...events) } }
+    return { d, sent }
+  }
+  const consented = { oai_consent: '1', oai_oppref: 'opp-abc', oai_obref: 'ob-123' }
+
+  it('sends subscription_created once the first subscription checkout is paid, with the session id as event id', async () => {
+    const user = await makeUser()
+    const { d, sent } = adsDeps()
+    const s = session({ mode: 'subscription', amount_total: 199, metadata: { user_id: user._id.toHexString(), plan_type: 'trial', language: 'fr', ...consented } })
+    await handleStripeEvent(evt('checkout.session.completed', s), d)
+    expect(sent).toHaveLength(1)
+    expect(sent[0]).toMatchObject({
+      id: s.id,
+      type: 'subscription_created',
+      action_source: 'web',
+      oppref: 'opp-abc',
+      user: { obref: 'ob-123' },
+      data: { type: 'plan_enrollment', plan_id: 'trial', amount: 199, currency: 'EUR' },
+    })
+    expect(sent[0].source_url).toMatch(/^https?:\/\/[^/]+\/fr\//)
+    // Nothing personal: no e-mail, name, birth data or reading content in the event.
+    expect(JSON.stringify(sent[0])).not.toMatch(/@|example\.com|birth|question|reading/i)
+  })
+
+  it('sends nothing without marketing consent, for unpaid sessions and for the single reading', async () => {
+    const user = await makeUser()
+    const uid = user._id.toHexString()
+    const { d, sent } = adsDeps()
+    await handleStripeEvent(evt('checkout.session.completed', session({ mode: 'subscription', amount_total: 199, metadata: { user_id: uid, plan_type: 'trial' } })), d)
+    await handleStripeEvent(evt('checkout.session.completed', session({ mode: 'subscription', payment_status: 'unpaid', amount_total: 990, metadata: { user_id: uid, plan_type: 'monthly', ...consented } })), d)
+    await handleStripeEvent(evt('checkout.session.completed', session({ mode: 'payment', amount_total: 399, payment_intent: 'pi_x', metadata: { user_id: uid, plan_type: 'premium', ...consented } })), d)
+    expect(sent).toHaveLength(0)
+  })
+
+  it('tracks renewals separately as the custom event subscription_renewed', async () => {
+    const user = await makeUser()
+    const uid = user._id.toHexString()
+    const sub = subscription(uid, { metadata: { user_id: uid, plan_type: 'trial', subscription_type: 'trial', ...consented } })
+    const { d, sent } = adsDeps()
+    await handleStripeEvent(evt('customer.subscription.created', sub), d)
+    const subDetails = { subscription_details: { subscription: sub.id, metadata: { plan_type: 'trial', ...consented } } }
+    // The trial-fee invoice is part of the first checkout, not a renewal.
+    await handleStripeEvent(evt('invoice.paid', invoice(sub.id, { amount_paid: 199, billing_reason: 'subscription_create', parent: subDetails })), d)
+    expect(sent).toHaveLength(0)
+    const cycle = invoice(sub.id, { amount_paid: 990, billing_reason: 'subscription_cycle', parent: subDetails })
+    await handleStripeEvent(evt('invoice.paid', cycle), d)
+    expect(sent).toEqual([
+      expect.objectContaining({
+        id: `renewal_${cycle.id}`,
+        type: 'custom',
+        custom_event_name: 'subscription_renewed',
+        action_source: 'other',
+        oppref: 'opp-abc',
+        data: { type: 'custom', plan_id: 'monthly', amount: 990, currency: 'EUR' },
+      }),
+    ])
+  })
+
+  it('never lets a tracking failure break the webhook', async () => {
+    const user = await makeUser()
+    const d: BillingDeps = { db, stripe: fakeStripe(), ads: { send: async () => { throw new Error('boom') } } }
+    const s = session({ mode: 'subscription', amount_total: 990, metadata: { user_id: user._id.toHexString(), plan_type: 'monthly', ...consented } })
+    expect(await handleStripeEvent(evt('checkout.session.completed', s), d)).toBe('processed')
   })
 })

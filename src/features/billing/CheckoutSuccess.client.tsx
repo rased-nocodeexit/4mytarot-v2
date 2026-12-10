@@ -9,6 +9,8 @@ import { AlertCircle, ArrowLeft, CheckCircle, Crown, Sparkles } from 'lucide-rea
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import { trackPurchaseCompleted } from '@core/utils/gtmTracking'
+import { measureSubscriptionCreated } from '@/features/ads/openai/pixel.client'
+import { SUBSCRIPTION_PLANS, subscriptionCreatedEventId } from '@/features/ads/openai/shared'
 import { useAccount } from '@/features/session/client'
 import { useI18n } from '@/i18n/client'
 import { TONE_SOFT } from '@/features/marketing/ui'
@@ -20,6 +22,7 @@ interface Result {
   success: boolean
   mode?: string
   planType?: string
+  conversion?: { sessionId: string; amount: number; currency: string }
 }
 
 
@@ -49,6 +52,10 @@ export function CheckoutSuccess({ readingHref, profileHref, pricesHref, planName
       }
       if (data.success && data.planType) {
         trackPurchaseCompleted(sessionId ?? `checkout_${Date.now()}`, data.planType, purchaseValue(data.planType), ['monthly', 'yearly', 'trial'].includes(data.planType))
+        // ChatGPT Ads (only if the pixel runs, i.e. with marketing consent); the webhook sends the same id.
+        if (data.conversion && SUBSCRIPTION_PLANS.has(data.planType)) {
+          measureSubscriptionCreated({ eventId: subscriptionCreatedEventId(data.conversion.sessionId), planId: data.planType, amount: data.conversion.amount, currency: data.conversion.currency })
+        }
         try {
           for (const key of ['zl_last_checkout_session_id', 'zl_last_checkout_plan_type', 'zl_last_checkout_ts']) localStorage.removeItem(key)
         } catch {

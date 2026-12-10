@@ -16,6 +16,8 @@ export interface VerifyResult {
   message?: string
   /** True when the session belongs to another user (HTTP 403). */
   forbidden?: boolean
+  /** Verified session only: what was charged, for the ChatGPT Ads browser event (same id as the server event). */
+  conversion?: { sessionId: string; amount: number; currency: string }
 }
 
 type Caller = Pick<User, '_id' | 'email'>
@@ -104,7 +106,13 @@ export async function verifyCheckout(deps: BillingDeps, user: Caller, sessionId:
 
   const planType = metadata(session).plan_type
   await recordSession(deps, user, session, customerId, planType)
-  return { success: true, mode: str(get(session, 'mode')) as VerifyResult['mode'], planType }
+  const amount = num(get(session, 'amount_total')) ?? 0
+  return {
+    success: true,
+    mode: str(get(session, 'mode')) as VerifyResult['mode'],
+    planType,
+    ...(amount > 0 ? { conversion: { sessionId, amount, currency: str(get(session, 'currency')) ?? 'eur' } } : {}),
+  }
 }
 
 /** v1 verify-checkout-fallback: the newest settled session of the user's Stripe customer. */

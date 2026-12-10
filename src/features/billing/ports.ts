@@ -5,6 +5,7 @@
  * version), which keeps this code independent of the SDK's pinned types.
  */
 import type { Db } from 'mongodb'
+import type { ConversionsPort } from '@/features/ads/openai/conversions'
 import type { Obj } from './shapes'
 
 export interface StripeList {
@@ -44,6 +45,8 @@ export interface BillingDeps {
   db: Db
   stripe: StripePort | null
   now?: () => Date
+  /** OpenAI Conversions API (ChatGPT Ads); null/absent when OPENAI_ADS_CAPI_KEY is unset. */
+  ads?: ConversionsPort | null
 }
 
 export const nowOf = (deps: { now?: () => Date }) => (deps.now ? deps.now() : new Date())
