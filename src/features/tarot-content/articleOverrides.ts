@@ -29,6 +29,7 @@ export const INDEXABLE_ARTICLE_OVERRIDES: ReadonlySet<string> = new Set([
 /** Languages whose 78 love articles passed the review, with the slug ending of a love article. */
 export const REVIEWED_LOVE_ARTICLES: Readonly<Partial<Record<string, string>>> = {
   en: '-tarot-love',
+  es: '-tarot-amor',
   it: '-tarot-amore',
   tr: '-tarot-ask',
 }
