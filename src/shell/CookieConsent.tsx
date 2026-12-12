@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react'
 import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
 import { buttonClass } from '@/ui/primitives'
-import { CONSENT_EXPIRY_DAYS, CONSENT_KEY } from './consent'
+import { CONSENT_KEY, consentOutdated } from './consent'
 
 /**
  * Cookie consent (CH nDSG / EU GDPR). Same storage key and shape as v1, so choices made
@@ -35,11 +35,9 @@ export function readConsent(): Consent | null {
     const raw = localStorage.getItem(CONSENT_KEY)
     if (!raw) return null
     const parsed = JSON.parse(raw) as Partial<Consent>
-    const at = typeof parsed.timestamp === 'number' ? parsed.timestamp : parsed.timestamp ? Date.parse(parsed.timestamp) : NaN
-    if (at && Date.now() - at > CONSENT_EXPIRY_DAYS * 86_400_000) {
-      localStorage.removeItem(CONSENT_KEY)
-      return null
-    }
+    // Expired, or marketing granted before the marketing providers changed: ask again (and
+    // until then nothing beyond the essentials runs).
+    if (consentOutdated(parsed)) return null
     return { essential: true, analytics: Boolean(parsed.analytics), marketing: Boolean(parsed.marketing), timestamp: parsed.timestamp }
   } catch {
     return null

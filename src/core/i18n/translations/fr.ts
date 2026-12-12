@@ -444,10 +444,10 @@ export const fr = {
     'Ces cookies sont nécessaires aux fonctions de base du site et ne peuvent pas être désactivés.',
   'cookies.analytics': "Cookies de mesure d'audience",
   'cookies.analyticsDesc':
-    "Ces cookies nous aident à comprendre comment les visiteurs utilisent notre site afin de l'améliorer.",
+    "Avec Google Analytics 4 (via Google Tag Manager), nous comprenons comment les visiteurs utilisent notre site afin de l'améliorer.",
   'cookies.marketing': 'Cookies marketing',
   'cookies.marketingDesc':
-    'Ces cookies servent à t’afficher des publicités pertinentes.',
+    'Ils nous permettent de mesurer l’efficacité de nos annonces, par exemple avec le pixel de mesure et l’API Conversions d’OpenAI pour les annonces dans ChatGPT. Le contenu de tes tirages n’est jamais transmis.',
   'cookies.moreInfo': "Pour plus d'informations, consulte notre",
   'cookies.privacyLink': 'politique de confidentialité',
   'cookies.rejectAll': 'Essentiels uniquement',
@@ -2023,7 +2023,7 @@ export const fr = {
     "Le droit suisse s'applique, à l'exclusion de la Convention des Nations unies sur les contrats de vente internationale de marchandises.",
   'legal.terms.section11_2': '11.2 For juridique',
   'legal.terms.section11_2_text':
-    'Le for juridique est [Lieu], Suisse, dans la mesure où la loi le permet.',
+    'Le for juridique est Selzach (canton de Soleure), Suisse, dans la mesure où la loi le permet. Les fors impératifs du domicile des consommateurs sont réservés.',
   'legal.terms.section11_3': '11.3 Clause de sauvegarde',
   'legal.terms.section11_3_text':
     "Si certaines dispositions des présentes conditions devaient être invalides, la validité des autres dispositions n'en serait pas affectée.",

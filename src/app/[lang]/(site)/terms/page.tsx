@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { FileCheck, FileText, Gavel, Lock, RefreshCw, Scale, Shield, Sparkles, Wallet } from 'lucide-react'
 import { Bullets, CmsPanel, fallbackAsOf, LegalSection, LegalShell, SubHeading } from '@/features/legal/LegalShell'
-import { cmsHtml, metadataFromKeys } from '@/features/legal/server'
+import { LEGAL_TEXTS_MODIFIED, cmsHtml, metadataFromKeys } from '@/features/legal/server'
 import { asOfLine, withToc } from '@/features/legal/toc'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
@@ -22,7 +22,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function TermsPage(props: Props) {
   const lang = await locale(props)
-  const [{ t }, raw] = await Promise.all([getTranslator(lang), cmsHtml('terms', lang)])
+  const [{ t }, raw] = await Promise.all([getTranslator(lang), cmsHtml('terms', lang, 'content', LEGAL_TEXTS_MODIFIED)])
   const cms = raw ? withToc(raw) : null
   const html = cms?.html
   /** "§n.m" subsection: h3 + paragraph. */

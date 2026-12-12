@@ -424,10 +424,10 @@ export const en = {
     'These cookies are required for the basic functions of the website and cannot be disabled.',
   'cookies.analytics': 'Analytics Cookies',
   'cookies.analyticsDesc':
-    'These cookies help us understand how visitors use our website so we can improve it.',
+    'Google Analytics 4 (through Google Tag Manager) helps us understand how visitors use our website so we can improve it.',
   'cookies.marketing': 'Marketing Cookies',
   'cookies.marketingDesc':
-    'These cookies are used to display advertising that is relevant to you.',
+    'These let us measure whether our ads work – for example the OpenAI Measurement Pixel and Conversions API for ads in ChatGPT. The content of your readings is never shared.',
   'cookies.moreInfo': 'For more information, see our',
   'cookies.privacyLink': 'Privacy Policy',
   'cookies.rejectAll': 'Essential Only',
@@ -1982,7 +1982,7 @@ export const en = {
     'Swiss law applies, excluding the UN Convention on Contracts for the International Sale of Goods.',
   'legal.terms.section11_2': '11.2 Place of Jurisdiction',
   'legal.terms.section11_2_text':
-    'The place of jurisdiction is [Location], Switzerland, to the extent legally permissible.',
+    'The place of jurisdiction is Selzach (Canton of Solothurn), Switzerland, to the extent legally permissible. Mandatory places of jurisdiction for consumers at their place of residence remain unaffected.',
   'legal.terms.section11_3': '11.3 Severability Clause',
   'legal.terms.section11_3_text':
     'Should individual provisions of these terms be invalid, the validity of the remaining provisions remains unaffected.',

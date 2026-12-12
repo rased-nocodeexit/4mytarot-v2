@@ -25,7 +25,9 @@ const LEGAL_LINKS: { key: LegalKey; label: string }[] = [
 /** "Stand: Januar 2025" of the v1 fallback texts. */
 export async function fallbackAsOf(locale: Locale) {
   const { t } = await getTranslator(locale)
-  return `${t('common.asOf')} ${t('common.january')} 2025`
+  // The legal texts in the code were last revised on LEGAL_TEXTS_MODIFIED (Dec 2026).
+  const month = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date('2026-12-13T12:00:00Z'))
+  return `${t('common.asOf')} ${month}`
 }
 
 /**

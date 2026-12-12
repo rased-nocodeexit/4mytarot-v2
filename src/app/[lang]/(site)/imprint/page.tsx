@@ -4,7 +4,8 @@ import type { ReactNode } from 'react'
 import { notFound } from 'next/navigation'
 import { Building2, ExternalLink, Mail, MapPin, Scale, User } from 'lucide-react'
 import { CmsPanel, fallbackAsOf, LegalSection, LegalShell, SubHeading } from '@/features/legal/LegalShell'
-import { cmsHtml, metadataFromKeys } from '@/features/legal/server'
+import { PRIVACY_EXTRA } from '@/features/legal/privacy'
+import { LEGAL_TEXTS_MODIFIED, cmsHtml, metadataFromKeys } from '@/features/legal/server'
 import { asOfLine, withToc } from '@/features/legal/toc'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
@@ -23,7 +24,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function ImprintPage(props: Props) {
   const lang = await locale(props)
-  const [{ t }, raw] = await Promise.all([getTranslator(lang), cmsHtml('imprint', lang)])
+  const [{ t }, raw] = await Promise.all([getTranslator(lang), cmsHtml('imprint', lang, 'content', LEGAL_TEXTS_MODIFIED)])
   const cms = raw ? withToc(raw) : null
   const html = cms?.html
 
@@ -53,7 +54,7 @@ export default async function ImprintPage(props: Props) {
                 <br />
                 2545 Selzach
                 <br />
-                Schweiz
+                {PRIVACY_EXTRA[lang].address[2]}
               </address>
             </Block>
             <Block icon={<Mail className="size-5" />} title={t('legal.imprint.contact')}>

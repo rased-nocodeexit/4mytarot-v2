@@ -8,16 +8,28 @@ import type { Route } from '@/routes/registry'
 import { sanitizeCmsHtml } from './sanitize'
 
 /**
+ * The complete legal documents in the code (translation tables + src/features/legal/privacy)
+ * were published in all six languages on this day (client decision, Dec 2026). The CMS rows of
+ * these pages dated from the v1 import (Feb 2026) and were shorter and outdated (CHF prices, no
+ * service providers, stubs in it/es/fr/tr), so they are shown only when someone edits them in
+ * the admin after this date.
+ */
+export const LEGAL_TEXTS_MODIFIED = '2026-12-13'
+
+/**
  * Sanitised CMS rich text of one page section (v1 useDynamicContent(pageKey).getHtml),
  * or null when the admin has not published one for this language: the page then
- * shows the v1 fallback text from the translation tables.
+ * shows the v1 fallback text from the translation tables. With `editedAfter` (YYYY-MM-DD),
+ * only a section saved after that day counts.
  */
-export async function cmsHtml(pageKey: string, locale: Locale, sectionKey = 'content'): Promise<string | null> {
+export async function cmsHtml(pageKey: string, locale: Locale, sectionKey = 'content', editedAfter?: string): Promise<string | null> {
   'use cache'
   cacheLife('days')
   cacheTag(TAGS.pages, `page:${pageKey}`)
   const sections = await getPageContent(pageKey, locale)
-  const raw = sections[sectionKey]?.content
+  const section = sections[sectionKey]
+  if (editedAfter && !(section?.updatedAt && new Date(section.updatedAt).toISOString().slice(0, 10) > editedAfter)) return null
+  const raw = section?.content
   if (!raw?.trim()) return null
   const html = sanitizeCmsHtml(raw)
   return html || null

@@ -442,10 +442,10 @@ export const it = {
     'Questi cookie sono necessari per le funzioni di base del sito e non possono essere disattivati.',
   'cookies.analytics': 'Cookie di analisi',
   'cookies.analyticsDesc':
-    'Questi cookie ci aiutano a capire come i visitatori usano il nostro sito, così da poterlo migliorare.',
+    'Con Google Analytics 4 (tramite Google Tag Manager) capiamo come i visitatori usano il nostro sito, così da poterlo migliorare.',
   'cookies.marketing': 'Cookie di marketing',
   'cookies.marketingDesc':
-    'Questi cookie servono a mostrarti pubblicità in linea con i tuoi interessi.',
+    "Ci permettono di misurare l'efficacia dei nostri annunci, ad esempio con il pixel di misurazione e la Conversions API di OpenAI per gli annunci in ChatGPT. Il contenuto delle tue letture non viene mai trasmesso.",
   'cookies.moreInfo': 'Per maggiori informazioni, consulta la nostra',
   'cookies.privacyLink': 'Informativa sulla privacy',
   'cookies.rejectAll': 'Solo essenziali',
@@ -2007,7 +2007,7 @@ export const it = {
     'Si applica il diritto svizzero, con esclusione della Convenzione delle Nazioni Unite sui contratti di compravendita internazionale di merci.',
   'legal.terms.section11_2': '11.2 Foro competente',
   'legal.terms.section11_2_text':
-    'Il foro competente è [Località], Svizzera, nella misura consentita dalla legge.',
+    'Il foro competente è Selzach (Cantone di Soletta), Svizzera, nella misura consentita dalla legge. Restano salvi i fori imperativi del domicilio dei consumatori.',
   'legal.terms.section11_3': '11.3 Clausola di salvaguardia',
   'legal.terms.section11_3_text':
     'Qualora singole disposizioni dei presenti termini fossero invalide, la validità delle restanti disposizioni rimane impregiudicata.',

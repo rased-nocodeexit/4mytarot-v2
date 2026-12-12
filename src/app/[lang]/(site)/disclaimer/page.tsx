@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { AlertTriangle } from 'lucide-react'
 import { Bullets, CmsPanel, fallbackAsOf, LegalSection, LegalShell } from '@/features/legal/LegalShell'
-import { cmsHtml, metadataFromKeys } from '@/features/legal/server'
+import { LEGAL_TEXTS_MODIFIED, cmsHtml, metadataFromKeys } from '@/features/legal/server'
 import { asOfLine, withToc } from '@/features/legal/toc'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
@@ -24,7 +24,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function DisclaimerPage(props: Props) {
   const lang = await locale(props)
-  const [{ t }, raw] = await Promise.all([getTranslator(lang), cmsHtml('disclaimer', lang)])
+  const [{ t }, raw] = await Promise.all([getTranslator(lang), cmsHtml('disclaimer', lang, 'content', LEGAL_TEXTS_MODIFIED)])
   const cms = raw ? withToc(raw) : null
   const html = cms?.html
   const d = (key: string) => t(`legal.disclaimer.${key}`)

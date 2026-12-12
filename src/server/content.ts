@@ -218,7 +218,7 @@ export async function getGuide(slug: string): Promise<GuideView | null> {
 // ---- CMS page texts and site settings ------------------------------------
 
 /** All published CMS sections of one page in one language, keyed by section. */
-export async function getPageContent(pageKey: string, locale: Locale): Promise<Record<string, Pick<PageContent, 'content' | 'imageUrl' | 'contentType' | 'metadata'>>> {
+export async function getPageContent(pageKey: string, locale: Locale): Promise<Record<string, Pick<PageContent, 'content' | 'imageUrl' | 'contentType' | 'metadata' | 'updatedAt'>>> {
   'use cache'
   cacheLife('days')
   cacheTag(TAGS.pages, `page:${pageKey}`)
@@ -228,7 +228,7 @@ export async function getPageContent(pageKey: string, locale: Locale): Promise<R
     .find({ pageKey, lang: locale, isPublished: true })
     .toArray()
   return Object.fromEntries(
-    docs.map((d) => [d.sectionKey, { content: d.content, imageUrl: d.imageUrl, contentType: d.contentType, metadata: d.metadata }]),
+    docs.map((d) => [d.sectionKey, { content: d.content, imageUrl: d.imageUrl, contentType: d.contentType, metadata: d.metadata, updatedAt: d.updatedAt }]),
   )
 }
 

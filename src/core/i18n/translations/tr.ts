@@ -416,10 +416,10 @@ export const tr = {
     'Bu çerezler web sitesinin temel işlevleri için gereklidir ve devre dışı bırakılamaz.',
   'cookies.analytics': 'Analiz Çerezleri',
   'cookies.analyticsDesc':
-    'Bu çerezler, web sitemizi iyileştirebilmemiz için ziyaretçilerin sitemizi nasıl kullandığını anlamamıza yardımcı olur.',
+    'Google Analytics 4 (Google Tag Manager üzerinden) sayesinde ziyaretçilerin sitemizi nasıl kullandığını anlar ve siteyi geliştiririz.',
   'cookies.marketing': 'Pazarlama Çerezleri',
   'cookies.marketingDesc':
-    'Bu çerezler, sana uygun reklamlar göstermek için kullanılır.',
+    "Reklamlarımızın işe yarayıp yaramadığını ölçmemizi sağlar; örneğin ChatGPT'deki reklamlar için OpenAI ölçüm pikseli ve Conversions API. Açılımlarının içeriği asla paylaşılmaz.",
   'cookies.moreInfo': 'Daha fazla bilgi için bkz.',
   'cookies.privacyLink': 'Gizlilik Politikası',
   'cookies.rejectAll': 'Sadece Gerekli',
@@ -1966,7 +1966,7 @@ export const tr = {
     'Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşması (CISG) hariç olmak üzere İsviçre hukuku uygulanır.',
   'legal.terms.section11_2': '11.2 Yargı Yeri',
   'legal.terms.section11_2_text':
-    "Yasal olarak izin verilen ölçüde yetkili mahkeme [Konum], İsviçre'dir.",
+    "Yasal olarak izin verilen ölçüde yetkili mahkeme Selzach (Solothurn Kantonu), İsviçre'dir. Tüketicilerin yerleşim yerindeki zorunlu yetkili mahkemeler saklıdır.",
   'legal.terms.section11_3': '11.3 Ayrılabilirlik Maddesi',
   'legal.terms.section11_3_text':
     'Bu koşulların tek tek hükümlerinden biri geçersiz olursa, kalan hükümlerin geçerliliği bundan etkilenmez.',

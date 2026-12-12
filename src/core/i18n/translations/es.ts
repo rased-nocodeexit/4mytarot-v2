@@ -429,10 +429,10 @@ export const es = {
     'Estas cookies son necesarias para las funciones básicas del sitio web y no se pueden desactivar.',
   'cookies.analytics': 'Cookies de análisis',
   'cookies.analyticsDesc':
-    'Estas cookies nos ayudan a entender cómo los visitantes usan nuestro sitio web para poder mejorarlo.',
+    'Con Google Analytics 4 (a través de Google Tag Manager) entendemos cómo usan los visitantes nuestro sitio web para poder mejorarlo.',
   'cookies.marketing': 'Cookies de marketing',
   'cookies.marketingDesc':
-    'Estas cookies se utilizan para mostrarte publicidad relevante.',
+    'Nos permiten medir si nuestros anuncios funcionan, por ejemplo con el píxel de medición y la API de conversiones de OpenAI para anuncios en ChatGPT. Nunca se comparte el contenido de tus tiradas.',
   'cookies.moreInfo': 'Para más información, consulta nuestra',
   'cookies.privacyLink': 'política de privacidad',
   'cookies.rejectAll': 'Solo esenciales',
@@ -1998,7 +1998,7 @@ export const es = {
     'Se aplica el derecho suizo, con exclusión de la Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías.',
   'legal.terms.section11_2': '11.2 Fuero competente',
   'legal.terms.section11_2_text':
-    'El fuero competente es [Ubicación], Suiza, en la medida en que la ley lo permita.',
+    'El fuero competente es Selzach (cantón de Soleura), Suiza, en la medida en que la ley lo permita. Quedan a salvo los fueros imperativos del domicilio de los consumidores.',
   'legal.terms.section11_3': '11.3 Cláusula de divisibilidad',
   'legal.terms.section11_3_text':
     'Si alguna disposición de estos términos fuera inválida, ello no afectará a la validez de las disposiciones restantes.',

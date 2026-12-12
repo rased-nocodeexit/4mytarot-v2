@@ -485,10 +485,10 @@ export const de = {
     'Diese Cookies sind für die Grundfunktionen der Website erforderlich und können nicht deaktiviert werden.',
   'cookies.analytics': 'Analyse-Cookies',
   'cookies.analyticsDesc':
-    'Diese Cookies helfen uns zu verstehen, wie Besucher unsere Website nutzen, damit wir sie verbessern können.',
+    'Mit Google Analytics 4 (über den Google Tag Manager) verstehen wir, wie Besucher unsere Website nutzen, damit wir sie verbessern können.',
   'cookies.marketing': 'Marketing-Cookies',
   'cookies.marketingDesc':
-    'Diese Cookies werden verwendet, um Werbung anzuzeigen, die für dich relevant ist.',
+    'Damit messen wir, ob unsere Werbeanzeigen wirken – z. B. mit dem OpenAI Measurement Pixel und der Conversions API für Anzeigen in ChatGPT. Inhalte deiner Legungen werden nie übermittelt.',
   'cookies.moreInfo': 'Weitere Informationen findest du in unserer',
   'cookies.privacyLink': 'Datenschutzerklärung',
   'cookies.rejectAll': 'Nur Notwendige',
@@ -2046,7 +2046,7 @@ export const de = {
     'Es gilt schweizerisches Recht unter Ausschluss des UN-Kaufrechts.',
   'legal.terms.section11_2': '11.2 Gerichtsstand',
   'legal.terms.section11_2_text':
-    'Gerichtsstand ist [Ort], Schweiz, soweit gesetzlich zulässig.',
+    'Gerichtsstand ist Selzach (Kanton Solothurn), Schweiz, soweit gesetzlich zulässig. Zwingende Gerichtsstände für Verbraucherinnen und Verbraucher an ihrem Wohnsitz bleiben vorbehalten.',
   'legal.terms.section11_3': '11.3 Salvatorische Klausel',
   'legal.terms.section11_3_text':
     'Sollten einzelne Bestimmungen dieser AGB unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.',
