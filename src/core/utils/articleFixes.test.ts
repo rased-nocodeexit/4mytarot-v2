@@ -40,3 +40,12 @@ describe('articleFixes', () => {
     expect(applyArticleFix(row, null)).toBe(row)
   })
 })
+
+describe('combinationCardIds', () => {
+  it('reads a stored → correct card id map and drops invalid entries', () => {
+    const fix = parseArticleFix('---\ntitle: T\ncombinationCardIds: {"3":38,"10":21,"x":1,"5":99}\n---\nText')
+    expect(fix?.combinationCardIds).toEqual({ 3: 38, 10: 21 })
+    expect(parseArticleFix('---\ntitle: T\ncombinationCardIds: {"#0":6,"#3":36,"#x":1}\n---\nText')?.combinationCardIds).toEqual({ '#0': 6, '#3': 36 })
+    expect(parseArticleFix('---\ntitle: T\ncombinationCardIds: {broken\n---\nText')?.combinationCardIds).toBeUndefined()
+  })
+})

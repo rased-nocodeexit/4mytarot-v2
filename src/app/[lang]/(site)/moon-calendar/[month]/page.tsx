@@ -13,6 +13,8 @@ import { ArrowRight } from 'lucide-react'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
 import { MoonYearPage, moonYearMetadata } from '@/features/calendar/MoonYearPage'
 import { getMoonMonth } from '@/features/calendar/server'
+import { astroToday } from '@/features/astro/horoscope/server'
+import { isCalendarMonthIndexable } from '@/features/sitemap/policy'
 import { MainPhases, MonthNav, MoonDisc, MoonTable, RelatedLinks, formatDateTime } from '@/features/calendar/ui'
 import { getTranslator } from '@/i18n/server'
 import { featuredCalendarYears, isCalendarYear, monthSlug, parseMonthSlug } from '@/routes/calendar'
@@ -55,11 +57,15 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   if (month === null) return moonYearMetadata(locale, year)
   const c = calendarCopy(locale).moon
   const name = monthName(locale, month)
+  // Same rule as the sitemap: months from last year to three years ahead are indexable, the
+  // others noindex, follow (astroToday is cached per day, so the robots tag moves with the year).
+  const { year: currentYear } = await astroToday()
   return pageMetadata({
     locale,
     route: { key: 'moonCalendarMonth', year, month },
     title: c.monthMetaTitle(name, year),
     description: c.monthMetaDescription(name, year),
+    indexable: isCalendarMonthIndexable(year, currentYear),
   })
 }
 

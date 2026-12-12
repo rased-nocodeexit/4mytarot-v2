@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { markdownToHtml } from './markdownHtml'
+import { markdownToHtml, withoutLeadingTitle } from './markdownHtml'
 
 describe('markdownToHtml', () => {
   it('renders headings, lists, links and emphasis without classes', () => {
@@ -31,5 +31,18 @@ describe('markdownToHtml', () => {
     expect(markdownToHtml('<script>x</script> [e](https://evil.example)')).toBe(
       '<p>&lt;script&gt;x&lt;/script&gt; [e](https://evil.example)</p>'
     )
+  })
+})
+
+describe('horizontal rules and leading titles', () => {
+  it('treats ---, *** and ___ lines as separators, not text', () => {
+    expect(markdownToHtml('One\n---\nTwo')).toBe('<p>One</p>\n<p>Two</p>')
+    expect(markdownToHtml('A\n\n***\n\nB')).toBe('<p>A</p>\n<p>B</p>')
+    expect(markdownToHtml('- item')).toBe('<ul><li>item</li></ul>')
+  })
+  it('drops only a leading top-level heading', () => {
+    expect(withoutLeadingTitle('# Title\n\nText\n# Later')).toBe('\nText\n# Later')
+    expect(withoutLeadingTitle('## Section\nText')).toBe('## Section\nText')
+    expect(withoutLeadingTitle('Text\n# Heading')).toBe('Text\n# Heading')
   })
 })

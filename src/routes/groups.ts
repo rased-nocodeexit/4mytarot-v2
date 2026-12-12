@@ -17,3 +17,12 @@ export function groupFromSlug(locale: Locale, slug: string): TarotGroup | null {
   const hit = (Object.entries(TAROT_GROUP_SLUGS[locale]) as [TarotGroup, string][]).find(([, s]) => s === slug)
   return hit ? hit[0] : null
 }
+
+/**
+ * Groups of the card-combination pages (/de/ratgeber/kombinationen/kelche/): the Major Arcana and
+ * the four suits, so every card is on exactly one page. Same slugs as the card-group hubs.
+ */
+export const COMBINATION_GROUPS = ['major', 'wands', 'cups', 'swords', 'pentacles'] as const satisfies readonly TarotGroup[]
+export type CombinationGroup = (typeof COMBINATION_GROUPS)[number]
+
+export const isCombinationGroup = (group: TarotGroup): group is CombinationGroup => (COMBINATION_GROUPS as readonly TarotGroup[]).includes(group)

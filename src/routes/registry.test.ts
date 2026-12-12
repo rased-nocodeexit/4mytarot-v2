@@ -54,7 +54,25 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     'lifePathNumber',
     // Keyword research 2026-12, idea 6: the monthly horoscope (German, year-free URLs).
     'monthlyHoroscope', 'monthlyHoroscopeSign',
+    // SEO audit 2026-12-12: the combinations hub split into five group pages (page weight).
+    'guideCombinationsGroup',
   ])
+
+  it('serves the card combinations of each group under the combinations hub', () => {
+    expect(href('de', { key: 'guideCombinationsGroup', group: 'cups' })).toBe('/de/ratgeber/kombinationen/kelche/')
+    expect(href('en', { key: 'guideCombinationsGroup', group: 'major' })).toBe('/en/guide/combinations/major-arcana/')
+    expect(href('tr', { key: 'guideCombinationsGroup', group: 'pentacles' })).toBe('/tr/rehber/kombinasyonlar/tilsimlar/')
+    for (const locale of LOCALES) {
+      for (const route of enumerateStaticRoutes(locale).filter((r) => r.key === 'guideCombinationsGroup')) {
+        const url = href(locale, route)
+        expect(resolvePath(url)).toEqual({ kind: 'route', locale, route })
+      }
+    }
+    // Only the Major Arcana and the four suits; court/minor are not combination pages.
+    expect(resolvePath('/de/ratgeber/kombinationen/hofkarten/').kind).toBe('not-found')
+    // The hub and the guide articles keep their URLs.
+    expect(resolvePath('/de/ratgeber/kombinationen/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'guideCombinations' } })
+  })
 
   it('enumerates exactly the v1 public URLs that do not depend on DB slugs (plus the new v2 pages)', () => {
     const expected = new Set(

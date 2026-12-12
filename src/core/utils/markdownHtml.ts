@@ -38,6 +38,16 @@ export function inlineMarkdown(text: string, cls: MarkdownClasses = {}): string 
     .replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, '$1<em>$2</em>')
 }
 
+const THEMATIC_BREAK = /^([-*_])(?:\s*\1){2,}$/
+
+/**
+ * Markdown without a leading top-level "# " heading: card articles from the generator open with
+ * their own title, which repeated the page's h1 as the first h2 and contents entry.
+ */
+export function withoutLeadingTitle(markdown: string): string {
+  return (markdown || '').replace(/^\s*#[ \t]+[^\n]*(?:\n|$)/, '')
+}
+
 export function markdownToHtml(markdown: string, cls: MarkdownClasses = {}): string {
   const out: string[] = []
   let list: { tag: 'ul' | 'ol'; items: string[] } | null = null
@@ -59,7 +69,8 @@ export function markdownToHtml(markdown: string, cls: MarkdownClasses = {}): str
     const line = raw.trim()
     const heading = line.match(/^(#{1,6})\s+(.+)$/)
     const item = line.match(/^(?:([-*+])|\d+[.)])\s+(.+)$/)
-    if (!line) {
+    if (!line || THEMATIC_BREAK.test(line)) {
+      // A horizontal rule ("---") is no part of the subset: it only separates, like a blank line.
       flushPara()
       flushList()
     } else if (heading) {

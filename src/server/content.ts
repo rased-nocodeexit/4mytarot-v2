@@ -143,8 +143,18 @@ function withOverrides(view: CardArticleView, fix: ArticleFix | null, withConten
     reflectionQuestions: fix.reflectionQuestions ?? view.reflectionQuestions,
     notMeanings: fix.notMeanings ?? view.notMeanings,
     lifeSituations: fix.lifeSituations ?? view.lifeSituations,
+    cardCombinations: fixCombinationIds(view.cardCombinations, fix.combinationCardIds),
     updatedAt: fixedAt && fixedAt > view.updatedAt ? fixedAt : view.updatedAt,
   }
+}
+
+/** Combinations whose stored card id was wrong get the card their text is about (fix front matter). */
+function fixCombinationIds(list: CardArticleView['cardCombinations'], ids: Record<string, number> | undefined): CardArticleView['cardCombinations'] {
+  if (!ids || !list) return list
+  return list.map((c, i) => {
+    const to = ids[`#${i}`] ?? ids[String(Number(c.cardId))]
+    return to === undefined ? c : { ...c, cardId: to, cardName: '' }
+  })
 }
 
 export async function listCardArticles(locale: Locale): Promise<CardArticleView[]> {

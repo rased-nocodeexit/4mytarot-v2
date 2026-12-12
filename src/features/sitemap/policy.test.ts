@@ -9,6 +9,7 @@ import {
   guideEntries,
   hreflangMap,
   inCalendarSitemapWindow,
+  isCalendarMonthIndexable,
   isSitemapRoute,
   latestLastmod,
   sitemapIndexXml,
@@ -67,14 +68,19 @@ describe('static routes', () => {
   it('keeps calendar pages of far years out of the XML sitemap (window: last year to three years ahead)', () => {
     const windowed = Object.fromEntries(LOCALES.map((l) => [l, ROUTES[l].filter((r) => inCalendarSitemapWindow(r, 2026))])) as Record<Locale, Route[]>
     const locs = staticRouteEntries(windowed, 'astro', abs, () => undefined).map((e) => e.loc)
-    for (const path of ['/de/mondkalender/2027/', '/de/mondkalender/januar-2025/', '/de/mondkalender/dezember-2029/', '/de/ruecklaeufige-planeten/2029/', '/de/vollmond/', '/de/mondkalender/']) {
+    for (const path of ['/de/mondkalender/2027/', '/de/mondkalender/januar-2025/', '/de/mondkalender/dezember-2029/', '/de/ruecklaeufige-planeten/2029/', '/de/vollmond/', '/de/mondkalender/', '/de/mondkalender/2024/', '/de/mondkalender/2035/', '/de/ruecklaeufige-planeten/2030/', '/en/retrograde-planets/2024/', '/tr/ay-takvimi/2033/']) {
       expect(locs).toContain(abs(path))
     }
-    for (const path of ['/de/mondkalender/2024/', '/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/de/mondkalender/2035/', '/de/ruecklaeufige-planeten/2030/']) {
+    for (const path of ['/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/en/moon-calendar/december-2035/', '/tr/ay-takvimi/aralik-2035/']) {
       expect(locs).not.toContain(abs(path))
     }
-    // 5 years × (12 months + moon year + retrograde year) instead of 12 years; the yearly horoscope is not a calendar page.
-    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 14) * 6 + 13 + 13)
+    // Months of 5 years, moon and retrograde year pages of all 12 years; the yearly horoscope is not a calendar page.
+    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 12 + 12 * 2) * 6 + 13 + 13)
+    expect(isCalendarMonthIndexable(2025, 2026)).toBe(true)
+    expect(isCalendarMonthIndexable(2029, 2026)).toBe(true)
+    expect(isCalendarMonthIndexable(2024, 2026)).toBe(false)
+    expect(isCalendarMonthIndexable(2030, 2026)).toBe(false)
+    expect(isCalendarMonthIndexable(2030, 2027)).toBe(true)
     expect(inCalendarSitemapWindow({ key: 'faq' }, 2026)).toBe(true)
   })
 

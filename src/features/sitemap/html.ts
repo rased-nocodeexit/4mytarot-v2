@@ -10,7 +10,8 @@ import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { CHINESE_SIGNS, LIFE_AREAS, WESTERN_SIGNS } from '@/routes/astro'
 import { SPREADS, calendarYears } from '@/routes/calendar'
 import { spreadName } from '@/features/spreads/copy'
-import { TAROT_GROUPS } from '@/routes/groups'
+import { COMBINATION_GROUPS, TAROT_GROUPS } from '@/routes/groups'
+import { COMBINATION_GROUPS_COPY } from '@/features/tarot-content/combinationGroups'
 import { monthlyCopy } from '@/features/astro/monthly/copy'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { LIFE_PATH_COPY } from '@/features/numerology/content'
@@ -197,6 +198,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         route({ key: 'lexicon' }, t('nav.lexicon')),
         route({ key: 'guideCards' }, C.allCardArticles),
         route({ key: 'guideCombinations' }, t('nav.combinations')),
+        ...COMBINATION_GROUPS.map((group) => route({ key: 'guideCombinationsGroup', group }, COMBINATION_GROUPS_COPY[locale].groups[group].h1)),
         route({ key: 'guide' }, t('nav.guide')),
       ],
     },

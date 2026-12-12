@@ -76,17 +76,26 @@ export function isSitemapRoute(route: Route): boolean {
 }
 
 /**
- * Calendar pages bound to a year (moon months and years, retrograde years) are in the XML sitemap
- * only from last year to three years ahead; in December 2026 that is 2025–2029. The pages of the
- * other years (2024 and 2030–2035 today) still answer and are linked, but nobody searches for them
- * now, and 96 of 144 month URLs in the sitemap were for such years (keyword research 2026-12,
- * row 33). The window moves with the year.
+ * One indexing rule for the calendar pages bound to a year (SEO audit 2026-12-12: 588 such URLs
+ * were indexable but outside the sitemap):
+ *   - year overviews (moon calendar /de/mondkalender/2031/, retrograde planets
+ *     /de/ruecklaeufige-planeten/2031/) cover every calendar year (2024–2035): each is distinct
+ *     data people search for ahead of time ("Mondkalender 2030") or look back on, so all of them
+ *     are indexable and in the sitemap;
+ *   - month pages (/de/mondkalender/maerz-2031/) are indexable and in the sitemap only from last
+ *     year to three years ahead (December 2026: 2025–2029). The others still answer and stay
+ *     linked from the year pages, but are `noindex, follow`: nobody searches for "Vollmond März
+ *     2034" yet, and 504 near-template month URLs would dilute the crawl of the site.
+ * The window moves with the (Zurich) year; the month page reads the same rule for its robots tag.
  */
 export const CALENDAR_SITEMAP_WINDOW = { before: 1, after: 3 } as const
 
+export function isCalendarMonthIndexable(year: number, currentYear: number): boolean {
+  return year >= currentYear - CALENDAR_SITEMAP_WINDOW.before && year <= currentYear + CALENDAR_SITEMAP_WINDOW.after
+}
+
 export function inCalendarSitemapWindow(route: Route, currentYear: number): boolean {
-  if (route.key !== 'moonCalendarMonth' && route.key !== 'moonCalendarYear' && route.key !== 'retrogradesYear') return true
-  return route.year >= currentYear - CALENDAR_SITEMAP_WINDOW.before && route.year <= currentYear + CALENDAR_SITEMAP_WINDOW.after
+  return route.key !== 'moonCalendarMonth' || isCalendarMonthIndexable(route.year, currentYear)
 }
 
 export function partOfStaticRoute(route: Route): 'main' | 'astro' {

@@ -19,7 +19,7 @@ import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { linkifyArticleMarkdown } from '@core/utils/articleLinks'
 import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, suitOf, type CardContext } from '@core/utils/cardLinks'
 import { looksGerman } from '@core/utils/looksGerman'
-import { markdownToHtml } from '@core/utils/markdownHtml'
+import { markdownToHtml, withoutLeadingTitle } from '@core/utils/markdownHtml'
 import { cardArticleDescription, cardArticleTitle } from '@core/utils/seoMeta'
 import { CardRelatedLinks } from '@/features/cards/CardRelatedLinks'
 import { articleLink, getCardLinkIndex, loadCards } from '@/features/cards/server'
@@ -76,7 +76,7 @@ async function load(locale: Locale, slug: string) {
     article,
     context,
     cardName,
-    html: markdownToHtml(linked),
+    html: markdownToHtml(withoutLeadingTitle(linked)),
     combinations: parseCombinations(cardCombinations),
     title: cardArticleTitle(locale, cardName, context),
     description: cardArticleDescription(locale, cardName, context, row.metaDescription, content),

@@ -27,7 +27,7 @@ import {
   type WesternSign,
 } from './astro'
 import { SPREADS, SPREAD_SLUGS, calendarYears, isCalendarYear, monthSlug, parseMonthSlug, spreadFromSlug, type Spread } from './calendar'
-import { TAROT_GROUPS, TAROT_GROUP_SLUGS, groupFromSlug, type TarotGroup } from './groups'
+import { COMBINATION_GROUPS, TAROT_GROUPS, TAROT_GROUP_SLUGS, groupFromSlug, isCombinationGroup, type CombinationGroup, type TarotGroup } from './groups'
 import { PRE_I18N_REDIRECTS } from './legacy'
 import { DEFAULT_LOCALE, LOCALES, isLocale, type Locale } from './locales'
 import { ROUTE_PATHS, type StaticRouteKey } from './paths'
@@ -83,6 +83,8 @@ export type Route =
   | { key: 'blogPost'; slug: string }
   | { key: 'cardArticle'; slug: string }
   | { key: 'tarotGroup'; group: TarotGroup }
+  /** Card combinations of one group (/de/ratgeber/kombinationen/kelche/), split from the hub (page weight). */
+  | { key: 'guideCombinationsGroup'; group: CombinationGroup }
   | { key: 'westernSign'; sign: WesternSign }
   | { key: 'dailyHoroscopeSign'; sign: WesternSign }
   | { key: 'weeklyHoroscopeSign'; sign: WesternSign }
@@ -157,6 +159,9 @@ function buildPath(locale: Locale, structure: Locale, route: Route, internal = f
       break
     case 'tarotGroup':
       rest = join(p.tarotSuits, TAROT_GROUP_SLUGS[structure][route.group])
+      break
+    case 'guideCombinationsGroup':
+      rest = join(p.guideCombinations, TAROT_GROUP_SLUGS[structure][route.group])
       break
     case 'westernSign':
       rest = join(p.westernSigns, westernSignSlug(structure, route.sign))
@@ -348,6 +353,10 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
     const group = groupFromSlug(locale, seg[0])
     return group ? found({ key: 'tarotGroup', group }) : null
   }
+  if ((seg = stripPrefix(rest, p.guideCombinations)) && seg.length === 1) {
+    const group = groupFromSlug(locale, seg[0])
+    return group && isCombinationGroup(group) ? found({ key: 'guideCombinationsGroup', group }) : null
+  }
   if ((seg = stripPrefix(rest, p.guideCards)) && seg.length === 1 && SLUG_RE.test(seg[0])) {
     return found({ key: 'cardArticle', slug: seg[0] })
   }
@@ -424,6 +433,7 @@ export function enumerateStaticRoutes(locale: Locale): Route[] {
   for (const key of PAGE_KEYS) routes.push({ key })
   for (const key of LOCALE_ONLY_KEYS) if (hrefOrNull(locale, { key })) routes.push({ key })
   for (const group of TAROT_GROUPS) routes.push({ key: 'tarotGroup', group })
+  for (const group of COMBINATION_GROUPS) routes.push({ key: 'guideCombinationsGroup', group })
   for (const sign of WESTERN_SIGNS) {
     routes.push({ key: 'westernSign', sign }, { key: 'dailyHoroscopeSign', sign }, { key: 'weeklyHoroscopeSign', sign })
     for (const area of LIFE_AREAS) routes.push({ key: 'lifeAreaHoroscope', area, sign })

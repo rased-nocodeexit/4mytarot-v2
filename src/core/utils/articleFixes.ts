@@ -23,6 +23,13 @@ export interface ArticleFix {
   lifeSituations?: string[]
   /** Front matter `modified: YYYY-MM-DD`: when the rewrite last changed (lastmod / dateModified). */
   modified?: string
+  /**
+   * Front matter `combinationCardIds: {"3":38}` (single-line JSON): stored combination card id →
+   * the card its text is really about. The generator sometimes stored the wrong id, and the page
+   * takes the combined card's name and image from the id. A key "#2" addresses the combination
+   * by its position (0-based) instead, for rows that stored the same wrong id several times.
+   */
+  combinationCardIds?: Record<string, number>
 }
 
 const LIST_KEYS = ['reflectionQuestions', 'notMeanings', 'lifeSituations'] as const
@@ -44,6 +51,16 @@ export function parseArticleFix(raw: string): ArticleFix | null {
     content,
   }
   if (/^\d{4}-\d{2}-\d{2}$/.test(meta.modified ?? '')) fix.modified = meta.modified
+  if (meta.combinationCardIds?.startsWith('{')) {
+    try {
+      const map = JSON.parse(meta.combinationCardIds) as Record<string, unknown>
+      const ok = (n: unknown) => Number.isInteger(Number(n)) && Number(n) >= 0 && Number(n) <= 77
+      const entries = Object.entries(map).filter(([from, to]) => (ok(from) || /^#\d{1,2}$/.test(from)) && ok(to))
+      if (entries.length) fix.combinationCardIds = Object.fromEntries(entries.map(([from, to]) => [from.startsWith('#') ? from : String(Number(from)), Number(to)]))
+    } catch {
+      // ignored like a malformed list
+    }
+  }
   for (const key of LIST_KEYS) {
     if (!meta[key]?.startsWith('[')) continue
     try {
