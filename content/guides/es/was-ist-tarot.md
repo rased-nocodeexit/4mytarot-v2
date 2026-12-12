@@ -40,7 +40,7 @@ Por eso, cuando un arcano mayor aparece en una lectura, suele indicar que el asu
 
 Los [arcanos menores](/es/cartas-tarot/arcanos-menores/) bajan esos grandes temas al día a día. Cada palo se asocia tradicionalmente con un elemento y con un ámbito de la experiencia:
 
-- **Bastos** (también llamados varas): fuego. Energía, iniciativa, proyectos, ganas de hacer.
+- **Bastos**: fuego. Energía, iniciativa, proyectos, ganas de hacer.
 - **Copas**: agua. Emociones, vínculos, amor, intuición.
 - **Espadas**: aire. Pensamientos, conflictos, decisiones, verdad.
 - **Oros**: tierra. Dinero, trabajo, cuerpo, todo lo concreto.

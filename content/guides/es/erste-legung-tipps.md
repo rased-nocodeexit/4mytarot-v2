@@ -57,7 +57,7 @@ Un ejemplo con la pregunta «¿Qué necesito entender sobre mi situación en el 
 
 - **Pasado: [Cinco de Copas](/es/lexico/cinco-de-copas-tarot-lexikon/).** Una figura con capa negra mira tres copas derramadas, sin ver las dos que siguen en pie detrás de ella. Una decepción, quizá un proyecto que no salió, ha dejado huella.
 - **Presente: [Ocho de Oros](/es/lexico/ocho-de-oros-tarot-lexikon/).** Un artesano trabaja con paciencia, moneda a moneda. Ahora estás centrado en hacer bien tu trabajo y en mejorar tu oficio.
-- **Futuro: [As de Varas](/es/lexico/as-de-bastos-tarot-lexikon/).** Una mano sale de una nube con una vara que echa brotes. Una nueva iniciativa está al alcance si te atreves a proponerla.
+- **Futuro: [As de Bastos](/es/lexico/as-de-bastos-tarot-lexikon/).** Una mano sale de una nube con una vara que echa brotes. Una nueva iniciativa está al alcance si te atreves a proponerla.
 
 Resumen: «La decepción quedó atrás, he ganado oficio y ahora me toca proponer algo nuevo». Recuerda que la posición «futuro» señala una tendencia si las cosas siguen como van, no un destino fijo.
 

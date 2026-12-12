@@ -1,6 +1,6 @@
 ---
 title: Cavalier d'Épées en amour : franchise, élan et vérités
-modified: 2026-12-12
+modified: 2026-12-13
 metaDescription: Cavalier d'Épées en amour : une énergie rapide et franche. Sens pour les célibataires et les couples, sentiments de l'autre et carte à l'envers.
 reflectionQuestions: ["Est-ce que je cherche une vraie connexion ou ai-je surtout besoin d'avoir raison ?", "Ma précipitation actuelle sert-elle mon histoire ou est-ce qu'elle l'abîme ?", "Quelle vérité ai-je besoin de dire, et comment la formuler sans blesser ?", "Où aurais-je besoin d'un peu d'audace pour débloquer ma situation amoureuse ?"]
 notMeanings: ["Le Cavalier d'Épées ne signifie pas que la relation est vouée aux disputes.", "Il ne t'autorise pas à dire tout ce qui te passe par la tête sans égard pour l'autre.", "Ce n'est pas la promesse qu'une rencontre rapide deviendra une histoire durable."]
@@ -12,7 +12,7 @@ Le Cavalier d'Épées en amour arrive rarement en douceur. Il bouscule le rythme
 
 Dans le tarot Rider-Waite, un cavalier en armure fonce au grand galop sur un cheval blanc, l'épée levée vers le ciel. Les nuages sont déchirés par le vent, les arbres ploient, quelques oiseaux s'éparpillent. Tout, dans cette image, dit la vitesse et la détermination.
 
-Les Épées sont liées à l'élément air : la pensée, la parole, la vérité. Les cavaliers du tarot, eux, incarnent le mouvement et la quête. Réunis, ils donnent un personnage qui n'attend pas que les choses arrivent : il les provoque. Contrairement au paisible Cavalier de Pentacles ou au romantique Cavalier de Coupes, il avance porté par ses idées plus que par ses émotions. En amour, cela donne une approche directe, parfois brute, mais rarement ennuyeuse.
+Les Épées sont liées à l'élément air : la pensée, la parole, la vérité. Les cavaliers du tarot, eux, incarnent le mouvement et la quête. Réunis, ils donnent un personnage qui n'attend pas que les choses arrivent : il les provoque. Contrairement au paisible Cavalier de Deniers ou au romantique Cavalier de Coupes, il avance porté par ses idées plus que par ses émotions. En amour, cela donne une approche directe, parfois brute, mais rarement ennuyeuse.
 
 ### Une communication sans détour
 

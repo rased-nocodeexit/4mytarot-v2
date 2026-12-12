@@ -27,7 +27,7 @@ Si tu veux simplement une tendance rapide, le [tarot oui ou non](/fr/tarot-oui-n
 
 Question : « Comment retrouver de la motivation dans mon travail ? »
 
-- **Passé : Huit de Pentacles.** Une période de travail appliqué, peut-être de perfectionnisme. Tu t'es beaucoup investi dans les détails.
+- **Passé : Huit de Deniers.** Une période de travail appliqué, peut-être de perfectionnisme. Tu t'es beaucoup investi dans les détails.
 - **Présent : Quatre de Coupes.** Lassitude, sentiment que rien ne t'attire. Peut-être qu'une proposition passe sous ton nez sans que tu la voies.
 - **Futur : Page de Bâtons.** Une curiosité nouvelle peut naître si tu t'autorises à essayer quelque chose, même modestement.
 

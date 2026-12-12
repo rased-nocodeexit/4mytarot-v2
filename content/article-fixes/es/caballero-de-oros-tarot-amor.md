@@ -1,13 +1,13 @@
 ---
 title: Caballero de Oros en el amor: estabilidad y compromiso real
-modified: 2026-12-12
+modified: 2026-12-13
 metaDescription: Descubre qué significa el Caballero de Oros en el amor. Guía completa sobre su interpretación al derecho e invertida para tu relación y soltería.
 ---
 De los cuatro Caballeros, es el que avanza más despacio, pero también el que llega más lejos. **El Caballero de Oros en el amor** no promete pasión desenfrenada ni palabras brillantes, sino algo más escaso: constancia, responsabilidad y la solidez de la tierra. Al derecho es una gran carta para quien busca algo serio; invertido, advierte del estancamiento y la rutina.
 
 ## Visión general del Caballero de Oros
 
-El Caballero de Oros es el arquetipo del constructor. Visualmente, se le suele representar montado sobre un caballo robusto que tiene los cuatro cascos sobre la tierra, sosteniendo una sola moneda con cuidado y contemplación. A diferencia del Caballero de Varas, que corre hacia la aventura, este caballero sabe que **las cosas que valen la pena requieren tiempo y esfuerzo metódico**.
+El Caballero de Oros es el arquetipo del constructor. Visualmente, se le suele representar montado sobre un caballo robusto que tiene los cuatro cascos sobre la tierra, sosteniendo una sola moneda con cuidado y contemplación. A diferencia del Caballero de Bastos, que corre hacia la aventura, este caballero sabe que **las cosas que valen la pena requieren tiempo y esfuerzo metódico**.
 
 Sus palabras clave son:
 * Trabajo duro

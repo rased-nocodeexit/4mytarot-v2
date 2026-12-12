@@ -14,7 +14,7 @@ Un consejo práctico: antes de pulsar, respira un momento y piensa en qué te es
 
 El mazo tiene 78 cartas. Si te sale uno de los 22 [Arcanos Mayores](/es/cartas-tarot/arcanos-mayores/), como La Emperatriz o El Ermitaño, tómalo como un tema de fondo: una actitud o una lección que puede acompañarte más allá de este día. Si sale uno de los 56 [Arcanos Menores](/es/cartas-tarot/arcanos-menores/), suele hablar de algo más concreto y cotidiano: una conversación, un esfuerzo, un estado de ánimo.
 
-El palo también da una pista rápida. Las Copas hablan de emociones y vínculos; las Espadas, de pensamientos y decisiones; los Bastos o Varas, de energía y proyectos; los Oros, de trabajo, dinero y cuerpo. Si quieres leer más sobre una carta concreta, el [léxico de tarot](/es/lexico/) tiene una entrada para cada una de las 78.
+El palo también da una pista rápida. Las Copas hablan de emociones y vínculos; las Espadas, de pensamientos y decisiones; los Bastos, de energía y proyectos; los Oros, de trabajo, dinero y cuerpo. Si quieres leer más sobre una carta concreta, el [léxico de tarot](/es/lexico/) tiene una entrada para cada una de las 78.
 
 ### Carta del día invertida
 
@@ -28,7 +28,7 @@ La misma carta se puede mirar desde distintos ángulos. Imagina que te sale el C
 
 La carta del día gana sentido cuando la revisas al final de la jornada. Un ejemplo de entrada:
 
-- **Carta:** Siete de Varas, al derecho.
+- **Carta:** Siete de Bastos, al derecho.
 - **Mensaje de la mañana:** defender tu posición.
 - **Por la noche:** en la reunión no cedí en el plazo que necesitaba, aunque me costó. Esa fue mi pequeña batalla de hoy.
 - **Pregunta para mañana:** ¿qué batallas merecen de verdad la pena?

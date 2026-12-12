@@ -57,7 +57,7 @@ Cuando dudas entre dos alternativas claras, la tirada de dos caminos te ayuda a 
 - **Cartas 2 y 3, a la izquierda:** cómo se presenta el camino A y qué te pediría.
 - **Cartas 4 y 5, a la derecha:** cómo se presenta el camino B y qué te pediría.
 
-Un ejemplo: dudas entre seguir en una empresa estable o lanzarte con un proyecto propio. En el camino A aparecen el Cuatro de Oros y el Ocho de Oros: seguridad y oficio, pero también la tendencia a aferrarte a lo que tienes. En el camino B salen el As de Varas y el Diez de Varas: entusiasmo inicial y, a la vez, una carga de trabajo considerable. Ninguno de los dos caminos sale «ganador». Lo que obtienes son dos preguntas honestas: ¿cuánto pesa para ti la seguridad? ¿Estás dispuesto a cargar con casi todo al principio?
+Un ejemplo: dudas entre seguir en una empresa estable o lanzarte con un proyecto propio. En el camino A aparecen el Cuatro de Oros y el Ocho de Oros: seguridad y oficio, pero también la tendencia a aferrarte a lo que tienes. En el camino B salen el As de Bastos y el Diez de Bastos: entusiasmo inicial y, a la vez, una carga de trabajo considerable. Ninguno de los dos caminos sale «ganador». Lo que obtienes son dos preguntas honestas: ¿cuánto pesa para ti la seguridad? ¿Estás dispuesto a cargar con casi todo al principio?
 
 Si en el centro aparece [Los Enamorados](/es/lexico/los-enamorados-tarot-lexikon/), la carta clásica de la elección, merece la pena preguntarte qué valores quieres respetar con tu decisión, más allá de las ventajas prácticas.
 

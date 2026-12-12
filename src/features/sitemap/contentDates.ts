@@ -10,9 +10,13 @@
  * Dates come from the git history (commit date of the change that went live).
  */
 import type { Locale } from '@/routes/locales'
+import type { TarotGroup } from '@/routes/groups'
 import type { Route } from '@/routes/registry'
 
 type Key = Route['key']
+
+/** Client decision: one suit name per language (es "Bastos" instead of "Varas", fr "Deniers" instead of "Pentacles"). */
+export const SUIT_NAMES_DATE = '2026-12-13'
 
 /** v2 went live (Next.js rewrite): every page in the code has had its current text since then at the latest. */
 export const V2_LAUNCH = '2026-12-07'
@@ -25,6 +29,8 @@ interface Release {
   locales: readonly Locale[]
   /** Route keys whose main text changed; 'all' = every page of those languages. */
   keys: readonly Key[] | 'all'
+  /** Only these groups of the group pages (tarotGroup, guideCombinationsGroup); omitted = every group. */
+  groups?: readonly TarotGroup[]
   note: string
 }
 
@@ -55,6 +61,19 @@ export const CONTENT_RELEASES: readonly Release[] = [
   { date: '2026-12-12', locales: NON_GERMAN, keys: ['lifePathNumber'], note: 'life path number calculator in en, es, it, fr, tr' },
   // The monthly pages themselves are dated by their issue (MonthlyIssue.modified, see data.ts).
   { date: '2026-12-12', locales: NON_GERMAN, keys: ['horoscopesOverview'], note: 'seo/monthly-i18n: monthly horoscope section on the horoscope hub' },
+  // content/suit-names: one suit name per language ("Bastos" in Spanish, "Deniers" in French). Only the
+  // pages whose main content lists the renamed cards or explains the suit; the card pages themselves
+  // (lexicon entries, card articles, guides) are dated in SUIT_NAME_PAGES below.
+  {
+    date: SUIT_NAMES_DATE,
+    locales: ['es', 'fr'],
+    keys: ['gallery', 'lexicon', 'guideCards', 'guideCombinations', 'siteMap'],
+    note: 'content/suit-names: card lists show "… de Bastos" (es) / "… de Deniers" (fr)',
+  },
+  { date: SUIT_NAMES_DATE, locales: ['es'], keys: ['tarotGroup', 'guideCombinationsGroup'], groups: ['wands', 'minor', 'court'], note: 'content/suit-names: Bastos cards and suit text' },
+  { date: SUIT_NAMES_DATE, locales: ['fr'], keys: ['tarotGroup', 'guideCombinationsGroup'], groups: ['pentacles', 'minor', 'court'], note: 'content/suit-names: Deniers cards and suit text' },
+  { date: SUIT_NAMES_DATE, locales: ['es', 'fr'], keys: ['dailyCard'], note: 'content/suit-names: content/pages/<lang>/tageskarte.md' },
+  { date: SUIT_NAMES_DATE, locales: ['fr'], keys: ['reading'], note: 'content/suit-names: content/pages/fr/legung.md' },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */
@@ -72,12 +91,69 @@ export function newestDate(...dates: (string | undefined | null)[]): string | un
 }
 
 /** Last significant change of a code-based page in one language (never earlier than the v2 launch). */
-export function codeContentModified(route: Pick<Route, 'key'>, locale: Locale): string {
+export function codeContentModified(route: Pick<Route, 'key'> & { group?: TarotGroup }, locale: Locale): string {
   let date = V2_LAUNCH
   for (const r of CONTENT_RELEASES) {
     if (!r.locales.includes(locale)) continue
     if (r.keys !== 'all' && !r.keys.includes(route.key)) continue
+    if (r.groups && !(route.group && r.groups.includes(route.group))) continue
     if (r.date > date) date = r.date
   }
   return date
 }
+
+/**
+ * Database pages (lexicon entries, card articles, guides) whose visible text changed through the
+ * code: the card name from src/core/data/tarotTranslations, the Markdown under content/ or the
+ * read-time suit-name normalisation (src/core/utils/suitNames.ts). Listed page by page, never a
+ * whole language. Reviewed rewrites (content/article-fixes) carry their own `modified` date.
+ */
+interface PageRelease {
+  date: string
+  locale: Locale
+  /** Lexicon entries by card id (H1 = card name, plus content/cards/<lang>/<card>.md). */
+  lexicon?: readonly number[]
+  /** All four card articles of these card ids (title, H1 and text carry the card name). */
+  articles?: readonly number[]
+  /** Guides by slug (content/guides/<lang>/<slug>.md). */
+  guides?: readonly string[]
+  note: string
+}
+
+const idRange = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i)
+/** Card ids of the wands (22–35) and pentacles (64–77) suits. */
+export const WANDS_IDS: readonly number[] = idRange(22, 35)
+export const PENTACLES_IDS: readonly number[] = idRange(64, 77)
+
+export const SUIT_NAME_PAGES: readonly PageRelease[] = [
+  {
+    date: SUIT_NAMES_DATE,
+    locale: 'es',
+    // The 14 Bastos cards, plus Strength (8), Ten of Cups (45), Knight of Swords (61) and Knight of
+    // Pentacles (75), whose deep dives name a Bastos card.
+    lexicon: [...WANDS_IDS, 8, 45, 61, 75],
+    articles: WANDS_IDS,
+    guides: ['erste-legung-tipps', 'intuitiv-vs-reflektiv', 'tarot-als-entscheidungshilfe', 'tarot-fuer-anfaenger', 'was-ist-tarot'],
+    note: 'content/suit-names: Varas → Bastos',
+  },
+  {
+    date: SUIT_NAMES_DATE,
+    locale: 'fr',
+    // The 14 Deniers cards, plus The Magician (1), whose deep dive names the suit.
+    lexicon: [...PENTACLES_IDS, 1],
+    articles: PENTACLES_IDS,
+    guides: ['erste-legung-tipps', 'tarot-als-entscheidungshilfe', 'tarot-fuer-anfaenger', 'was-ist-tarot'],
+    note: 'content/suit-names: Pentacles → Deniers',
+  },
+]
+
+function pageModified(locale: Locale, hit: (r: PageRelease) => boolean | undefined): string | undefined {
+  return newestDate(...SUIT_NAME_PAGES.filter((r) => r.locale === locale && hit(r)).map((r) => r.date))
+}
+
+/** Last code-side change of one lexicon entry, if any. */
+export const lexiconPageModified = (locale: Locale, cardId: number) => pageModified(locale, (r) => r.lexicon?.includes(cardId))
+/** Last code-side change of one card's four articles, if any. */
+export const articlePageModified = (locale: Locale, cardId: number) => pageModified(locale, (r) => r.articles?.includes(cardId))
+/** Last code-side change of one guide, if any. */
+export const guidePageModified = (locale: Locale, slug: string) => pageModified(locale, (r) => r.guides?.includes(slug))

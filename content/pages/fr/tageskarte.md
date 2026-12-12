@@ -15,7 +15,7 @@ La carte du jour est une seule carte de tarot que tu tires pour la journée qui 
 
 Si ta carte fait partie des [arcanes majeurs](/fr/cartes-tarot/arcanes-majeurs/), comme Le Mat ou L'Hermite, elle parle d'un thème de fond plutôt que d'une humeur. L'Hermite peut dire : aujourd'hui, réfléchis seul à une décision avant de demander l'avis des autres.
 
-Les [arcanes mineurs](/fr/cartes-tarot/arcanes-mineurs/) sont plus proches du quotidien. Leur couleur donne une première direction : les Bâtons parlent d'élan et de projets, les Coupes d'émotions et de relations, les Épées de pensées et de conflits, les Deniers (ou Pentacles) de travail, d'argent et de corps. Le Trois de Pentacles peut simplement évoquer une bonne réunion d'équipe, le Cinq d'Épées une dispute qui n'en vaut pas la peine. Le sens détaillé de chaque carte se trouve dans le [lexique du tarot](/fr/lexique/).
+Les [arcanes mineurs](/fr/cartes-tarot/arcanes-mineurs/) sont plus proches du quotidien. Leur couleur donne une première direction : les Bâtons parlent d'élan et de projets, les Coupes d'émotions et de relations, les Épées de pensées et de conflits, les Deniers de travail, d'argent et de corps. Le Trois de Deniers peut simplement évoquer une bonne réunion d'équipe, le Cinq d'Épées une dispute qui n'en vaut pas la peine. Le sens détaillé de chaque carte se trouve dans le [lexique du tarot](/fr/lexique/).
 
 ### Carte du jour à l'envers : que faire ?
 

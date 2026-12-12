@@ -1,7 +1,24 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { cardFileKey } from '@core/data/tarotCardKeys'
+import type { TarotGroup } from '@/routes/groups'
 import { parseArticleFix } from '@core/utils/articleFixes'
 import { INDEXABLE_ARTICLE_OVERRIDES, isIndexableArticle } from '@/features/tarot-content/articleOverrides'
-import { CONTENT_RELEASES, LONGFORM_MODIFIED, V2_LAUNCH, codeContentModified, newestDate } from './contentDates'
+import {
+  CONTENT_RELEASES,
+  LONGFORM_MODIFIED,
+  PENTACLES_IDS,
+  SUIT_NAMES_DATE,
+  SUIT_NAME_PAGES,
+  V2_LAUNCH,
+  WANDS_IDS,
+  articlePageModified,
+  codeContentModified,
+  guidePageModified,
+  lexiconPageModified,
+  newestDate,
+} from './contentDates'
 
 describe('lastmod of code-based pages', () => {
   it('dates the homepages by their last content release, not by the old CMS date', () => {
@@ -55,5 +72,64 @@ describe('card article overrides', () => {
     const fix = parseArticleFix('---\ntitle: T\nmodified: 2026-12-12\nmetaDescription: D\n---\nText')
     expect(fix).toMatchObject({ title: 'T', metaDescription: 'D', content: 'Text', modified: '2026-12-12' })
     expect(parseArticleFix('---\ntitle: T\nmodified: soon\n---\nText')?.modified).toBeUndefined()
+  })
+})
+
+describe('suit-name release (es Bastos, fr Deniers)', () => {
+  const group = (key: 'tarotGroup' | 'guideCombinationsGroup', g: TarotGroup) => ({ key, group: g })
+
+  it('dates only the group pages that show the renamed suit', () => {
+    for (const key of ['tarotGroup', 'guideCombinationsGroup'] as const) {
+      expect(codeContentModified(group(key, 'wands'), 'es')).toBe(SUIT_NAMES_DATE)
+      expect(codeContentModified(group(key, 'pentacles'), 'fr')).toBe(SUIT_NAMES_DATE)
+      expect(codeContentModified(group(key, 'cups'), 'es') < SUIT_NAMES_DATE).toBe(true)
+      expect(codeContentModified(group(key, 'wands'), 'fr') < SUIT_NAMES_DATE).toBe(true)
+      expect(codeContentModified(group(key, 'pentacles'), 'es') < SUIT_NAMES_DATE).toBe(true)
+      expect(codeContentModified(group(key, 'wands'), 'de') < SUIT_NAMES_DATE).toBe(true)
+    }
+    expect(codeContentModified(group('tarotGroup', 'minor'), 'es')).toBe(SUIT_NAMES_DATE)
+    expect(codeContentModified(group('tarotGroup', 'court'), 'fr')).toBe(SUIT_NAMES_DATE)
+    expect(codeContentModified(group('tarotGroup', 'major'), 'fr') < SUIT_NAMES_DATE).toBe(true)
+    for (const l of ['es', 'fr'] as const) expect(codeContentModified({ key: 'gallery' }, l)).toBe(SUIT_NAMES_DATE)
+    for (const l of ['de', 'en', 'it', 'tr'] as const) expect(codeContentModified({ key: 'gallery' }, l) < SUIT_NAMES_DATE).toBe(true)
+    expect(codeContentModified({ key: 'faq' }, 'es') < SUIT_NAMES_DATE).toBe(true)
+  })
+
+  it('dates the lexicon entries, articles and guides of the renamed cards only', () => {
+    for (const id of WANDS_IDS) {
+      expect(lexiconPageModified('es', id)).toBe(SUIT_NAMES_DATE)
+      expect(articlePageModified('es', id)).toBe(SUIT_NAMES_DATE)
+      expect(articlePageModified('fr', id)).toBeUndefined()
+    }
+    for (const id of PENTACLES_IDS) {
+      expect(lexiconPageModified('fr', id)).toBe(SUIT_NAMES_DATE)
+      expect(articlePageModified('fr', id)).toBe(SUIT_NAMES_DATE)
+      expect(articlePageModified('es', id)).toBeUndefined()
+    }
+    expect(lexiconPageModified('es', 0)).toBeUndefined()
+    expect(lexiconPageModified('de', 22)).toBeUndefined()
+    expect(articlePageModified('en', 64)).toBeUndefined()
+    expect(guidePageModified('fr', 'was-ist-tarot')).toBe(SUIT_NAMES_DATE)
+    expect(guidePageModified('fr', 'sternzeichen-verstehen')).toBeUndefined()
+    expect(guidePageModified('de', 'was-ist-tarot')).toBeUndefined()
+  })
+
+  it('lists exactly the cards and guides whose repo text names the suit', () => {
+    const root = join(process.cwd(), 'content')
+    const mentions = (dir: string, lang: string, name: string, word: RegExp) => {
+      try {
+        return word.test(readFileSync(join(root, dir, lang, `${name}.md`), 'utf8'))
+      } catch {
+        return false
+      }
+    }
+    const word = { es: /\bBastos\b/, fr: /\b[Dd]eniers?\b/ }
+    for (const r of SUIT_NAME_PAGES) {
+      const suit = r.locale === 'es' ? WANDS_IDS : PENTACLES_IDS
+      // Extra lexicon entries (outside the suit) are there because their deep dive names the suit.
+      for (const id of r.lexicon ?? []) if (!suit.includes(id)) expect(mentions('cards', r.locale, cardFileKey(id), word[r.locale as 'es' | 'fr']), `${r.locale} ${id}`).toBe(true)
+      for (const slug of r.guides ?? []) expect(mentions('guides', r.locale, slug, word[r.locale as 'es' | 'fr']), `${r.locale} ${slug}`).toBe(true)
+      expect(r.articles).toEqual(suit)
+    }
   })
 })

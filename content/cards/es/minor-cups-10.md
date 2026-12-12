@@ -54,6 +54,6 @@ Es una de las preguntas más frecuentes, porque la carta muestra una familia fel
 
 El [Nueve de Copas](/es/lexico/nueve-de-copas-tarot-lexikon/) muestra a una persona sola satisfecha con lo que ha conseguido: es un bienestar individual. El Diez abre la escena a una pareja, unos niños y una casa: es el bienestar que se comparte. Si en una tirada aparece el Nueve, la pregunta suele ser qué deseas tú; con el Diez, cómo encaja tu felicidad con la de quienes te rodean.
 
-### ¿Qué significa el Diez de Copas junto al Cuatro de Varas?
+### ¿Qué significa el Diez de Copas junto al Cuatro de Bastos?
 
-Las dos cartas hablan de hogar y celebración, así que juntas refuerzan la idea de un momento de raíces y alegría compartida. El [Cuatro de Varas](/es/lexico/cuatro-de-bastos-tarot-lexikon/) aporta el festejo, la mudanza o la inauguración de una etapa estable, y el Diez de Copas el sentimiento de pertenencia que la sostiene. La combinación suele invitarte a celebrar con los tuyos algo construido en común.
+Las dos cartas hablan de hogar y celebración, así que juntas refuerzan la idea de un momento de raíces y alegría compartida. El [Cuatro de Bastos](/es/lexico/cuatro-de-bastos-tarot-lexikon/) aporta el festejo, la mudanza o la inauguración de una etapa estable, y el Diez de Copas el sentimiento de pertenencia que la sostiene. La combinación suele invitarte a celebrar con los tuyos algo construido en común.

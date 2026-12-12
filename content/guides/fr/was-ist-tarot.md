@@ -8,7 +8,7 @@ Le tarot divinatoire est un jeu de 78 cartes illustrées – 22 arcanes majeurs 
 
 Concrètement, le tarot divinatoire réunit deux choses : un jeu de cartes et une méthode. Tu formules une question, tu mélanges, tu tires une ou plusieurs cartes et tu les poses à des places précises, appelées positions. Chaque position a un rôle (la situation, l'obstacle, le conseil…) et chaque carte apporte une image, un nom, un nombre et une couleur.
 
-Le sens naît de la rencontre entre ces trois éléments : la carte, sa position et ta question. Imagine que tu demandes « Qu'est-ce qui me freine dans ce projet ? » et que tu tires le Quatre de Pentacles, une figure qui serre ses pièces contre elle. La carte ne t'annonce rien ; elle te tend une question en retour : de quoi as-tu peur de te séparer ? C'est ce mouvement de miroir qui fait l'intérêt du tarot.
+Le sens naît de la rencontre entre ces trois éléments : la carte, sa position et ta question. Imagine que tu demandes « Qu'est-ce qui me freine dans ce projet ? » et que tu tires le Quatre de Deniers, une figure qui serre ses pièces contre elle. La carte ne t'annonce rien ; elle te tend une question en retour : de quoi as-tu peur de te séparer ? C'est ce mouvement de miroir qui fait l'intérêt du tarot.
 
 ## Histoire et origine du tarot
 
@@ -41,7 +41,7 @@ Les [arcanes mineurs](/fr/cartes-tarot/arcanes-mineurs/) se divisent en quatre c
 - **Bâtons** : l'élan, les projets, l'énergie, l'envie d'agir.
 - **Coupes** : les émotions, les relations, l'intuition.
 - **Épées** : les pensées, les conflits, les décisions difficiles.
-- **Deniers** (aussi appelés Pentacles) : l'argent, le travail, le corps, le concret.
+- **Deniers** : l'argent, le travail, le corps, le concret.
 
 Les [cartes de cour](/fr/cartes-tarot/cartes-de-cour/) – Page (ou Valet), Cavalier, Reine et Roi – représentent souvent des attitudes ou des personnes de ton entourage. Les mineurs décrivent le quotidien : une dispute, une rentrée d'argent, une invitation.
 

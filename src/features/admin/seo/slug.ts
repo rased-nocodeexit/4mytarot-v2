@@ -72,9 +72,22 @@ function articleSlugPart(name: string): string {
     .replace(/^-+|-+$/g, '')
 }
 
+/**
+ * Article URLs were created when the cards were called "… de Varas" (es) and "… de Pentacles" (fr);
+ * the pages now say Bastos and Deniers, but the 56 + 56 live slugs keep the old word. A new
+ * article of such a card gets the same spelling as its siblings ("diez-de-varas-tarot-carrera").
+ * Lexicon slugs already used Bastos/Deniers, so lexiconSlug needs no such step.
+ */
+const ARTICLE_SLUG_SUIT: Partial<Record<Locale, [RegExp, string]>> = {
+  es: [/(?<![\p{L}])Bastos(?![\p{L}])/u, 'Varas'],
+  fr: [/(?<![\p{L}])Deniers(?![\p{L}])/u, 'Pentacles'],
+}
+
 export function articleSlug(cardName: string, context: ArticleContext, lang: Locale): string {
   const label = ARTICLE_CONTEXT_LABELS[context]?.[lang] ?? context
-  return `${articleSlugPart(cardName)}-tarot-${articleSlugPart(label)}`
+  const suit = ARTICLE_SLUG_SUIT[lang]
+  const name = suit ? cardName.replace(suit[0], suit[1]) : cardName
+  return `${articleSlugPart(name)}-tarot-${articleSlugPart(label)}`
 }
 
 /** Error code for an invalid slug (translated as adminv2.seo.fieldError.<code>), or null. */

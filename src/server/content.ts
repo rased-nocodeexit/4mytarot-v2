@@ -5,6 +5,7 @@ import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent, SocialLin
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { parseArticleFix, type ArticleFix } from '@core/utils/articleFixes'
+import { normalizeSuitNamesDeep } from '@core/utils/suitNames'
 import { isIndexableArticle } from '@/features/tarot-content/articleOverrides'
 import type { Locale } from '@/routes/locales'
 
@@ -25,6 +26,13 @@ function plain<T extends { _id: unknown }>(doc: T): Plain<T> {
   delete (rest as { updatedBy?: unknown }).updatedBy
   return { ...(rest as Omit<T, '_id'>), id: String(_id) } as Plain<T>
 }
+
+/**
+ * One name per suit in the texts read from the database ("Bastos" in Spanish, "Deniers" in
+ * French; see src/core/utils/suitNames.ts). Applied where rows become views, so pages, JSON-LD
+ * and metadata all get the corrected text while the stored rows and every slug stay as they are.
+ */
+const localized = <T extends { lang: Locale }>(view: T): T => normalizeSuitNamesDeep(view.lang, view)
 
 export type LexiconEntryView = Plain<LexiconEntry>
 export type CardArticleView = Plain<CardArticle>
@@ -57,7 +65,7 @@ export async function listLexicon(locale: Locale): Promise<LexiconEntryView[]> {
     .find({ lang: locale, isPublished: true })
     .sort({ cardId: 1 })
     .toArray()
-  return docs.map(plain)
+  return docs.map((d) => localized(plain(d)))
 }
 
 export async function getLexiconEntry(locale: Locale, slug: string): Promise<LexiconEntryView | null> {
@@ -66,7 +74,7 @@ export async function getLexiconEntry(locale: Locale, slug: string): Promise<Lex
   cacheTag(TAGS.lexicon, TAGS.lexiconEntry(locale, slug))
   const db = await getDb()
   const doc = await db.collection<LexiconEntry>('lexiconEntries').findOne({ lang: locale, slug, isPublished: true })
-  return doc ? plain(doc) : null
+  return doc ? localized(plain(doc)) : null
 }
 
 export async function getLexiconByCard(locale: Locale, cardId: number): Promise<LexiconEntryView | null> {
@@ -168,7 +176,7 @@ export async function listCardArticles(locale: Locale): Promise<CardArticleView[
     .sort({ cardId: 1, context: 1 })
     .toArray()
   const fixes = await articleFixSlugs(locale)
-  return Promise.all(docs.map(async (d) => withOverrides(plain({ ...d, content: '' }), fixes.has(d.slug) ? await articleFix(locale, d.slug) : null, false)))
+  return Promise.all(docs.map(async (d) => localized(withOverrides(plain({ ...d, content: '' }), fixes.has(d.slug) ? await articleFix(locale, d.slug) : null, false))))
 }
 
 export async function getCardArticle(locale: Locale, slug: string): Promise<CardArticleView | null> {
@@ -177,7 +185,7 @@ export async function getCardArticle(locale: Locale, slug: string): Promise<Card
   cacheTag(TAGS.cardArticles, TAGS.cardArticle(locale, slug))
   const db = await getDb()
   const doc = await db.collection<CardArticle>('cardArticles').findOne({ lang: locale, slug, isPublished: true })
-  return doc ? withOverrides(plain(doc), await articleFix(locale, slug), true) : null
+  return doc ? localized(withOverrides(plain(doc), await articleFix(locale, slug), true)) : null
 }
 
 /** Slugs of one card × context article in every locale where it is indexable (hreflang). */
@@ -228,7 +236,7 @@ export async function getPageContent(pageKey: string, locale: Locale): Promise<R
     .find({ pageKey, lang: locale, isPublished: true })
     .toArray()
   return Object.fromEntries(
-    docs.map((d) => [d.sectionKey, { content: d.content, imageUrl: d.imageUrl, contentType: d.contentType, metadata: d.metadata }]),
+    docs.map((d) => [d.sectionKey, normalizeSuitNamesDeep(locale, { content: d.content, imageUrl: d.imageUrl, contentType: d.contentType, metadata: d.metadata })]),
   )
 }
 
@@ -276,7 +284,7 @@ export async function listBlogPosts(locale: Locale): Promise<BlogPostView[]> {
   for (const doc of docs) {
     const tr = doc.translations.find((t) => t.lang === locale)
     if (!tr || !isComplete(tr)) continue
-    out.push({
+    out.push(normalizeSuitNamesDeep(locale, {
       id: String(doc._id),
       slug: doc.slug,
       category: doc.category,
@@ -291,7 +299,7 @@ export async function listBlogPosts(locale: Locale): Promise<BlogPostView[]> {
       metaTitle: tr.metaTitle?.trim() || null,
       metaDescription: tr.metaDescription?.trim() || null,
       locales: doc.translations.filter(isComplete).map((t) => t.lang),
-    })
+    }))
   }
   return out
 }
