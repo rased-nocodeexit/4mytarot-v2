@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { LOCALES, type Locale } from '@/routes/locales'
 import { enumerateStaticRoutes, type Route } from '@/routes/registry'
+import { codeContentModified } from './contentDates'
 import { buildSiteMapSections } from './html'
 import {
   blogEntries,
@@ -44,13 +45,28 @@ describe('static routes', () => {
     expect(isSitemapRoute({ key: 'faq' })).toBe(true)
   })
 
-  it('keeps the public pages, the partner signup page, Rauhnächte and the Lebenszahl calculator (German only)', () => {
+  it('keeps the public pages, the partner signup page and Rauhnächte (German only)', () => {
     for (const path of ['/de/', '/en/', '/de/legung/', '/de/partner/', '/de/seitenuebersicht/', '/de/tarotkarten/kelche/', '/de/rauhnaechte/', '/de/lebenszahl-berechnen/']) {
       expect(all).toContain(abs(path))
     }
     expect(all.some((u) => /\/(en|es|it|fr|tr)\/rauhnaechte\//.test(u))).toBe(false)
-    expect(all.filter((u) => /lebenszahl|life-path/.test(u))).toEqual([abs('/de/lebenszahl-berechnen/')])
-    expect(main.find((e) => e.loc === abs('/de/lebenszahl-berechnen/'))!.alternates).toBeUndefined()
+  })
+
+  it('lists the life path number calculator in all six languages with reciprocal hreflang and its release dates', () => {
+    const urls = {
+      de: abs('/de/lebenszahl-berechnen/'),
+      en: abs('/en/life-path-number-calculator/'),
+      es: abs('/es/calcular-numero-de-vida/'),
+      it: abs('/it/calcolo-numero-del-destino/'),
+      fr: abs('/fr/calcul-chemin-de-vie/'),
+      tr: abs('/tr/yasam-yolu-sayisi-hesaplama/'),
+    }
+    const dated = staticRouteEntries(ROUTES, 'main', abs, codeContentModified)
+    const entries = dated.filter((e) => Object.values(urls).includes(e.loc))
+    expect(entries.map((e) => e.loc)).toEqual(LOCALES.map((l) => urls[l]))
+    expect(astro.some((e) => Object.values(urls).includes(e.loc))).toBe(false)
+    for (const e of entries) expect(e.alternates).toEqual({ ...urls, 'x-default': urls.de })
+    expect(entries.map((e) => e.lastmod)).toEqual(LOCALES.map((l) => (l === 'de' ? '2026-12-09' : '2026-12-12')))
   })
 
   it('splits astro pages into their own part, one URL per page and locale', () => {
