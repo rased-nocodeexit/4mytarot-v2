@@ -1,6 +1,6 @@
 ---
 title: Quatre de Bâtons tarot amour : célébration, foyer et union
-modified: 2026-12-09
+modified: 2026-12-12
 metaDescription: Quatre de Bâtons au tarot en amour : signification pour les célibataires et les couples, sentiments de l'autre et sens de la carte à l'envers.
 reflectionQuestions: ["Qu'est-ce qui, dans ma relation, mérite d'être célébré aujourd'hui et que je tiens pour acquis ?", "À quoi ressemblerait pour moi un foyer amoureux où je me sens vraiment chez moi ?", "Est-ce que je désire un engagement pour moi-même ou pour répondre aux attentes des autres ?", "Quelle tension faudrait-il apaiser avant de pouvoir savourer pleinement la joie à deux ?"]
 notMeanings: ["Le Quatre de Bâtons ne garantit pas un mariage à une date précise.", "Il ne signifie pas que la relation est parfaite et n'a plus besoin d'attention.", "Ce n'est pas une invitation à afficher ton couple pour impressionner ton entourage."]
@@ -18,7 +18,7 @@ Le message principal est donc double : il y a de la joie à vivre maintenant, et
 
 ## Pour les célibataires
 
-Si tu es célibataire, le Quatre de Bâtons t'invite à sortir. Les rencontres liées à cette carte se font rarement seul devant un écran : elles naissent lors de fêtes, de mariages, de réunions de famille, de soirées entre amis ou d'événements dans ta communauté. La foule de la carte rappelle que l'amour arrive parfois par l'intermédiaire de ton entourage.
+Le Quatre de Bâtons t'invite à sortir. Les rencontres liées à cette carte se font rarement seul devant un écran : elles naissent lors de fêtes, de mariages, de réunions de famille, de soirées entre amis ou d'événements dans ta communauté. La foule de la carte rappelle que l'amour arrive parfois par l'intermédiaire de ton entourage.
 
 Cette carte parle aussi de ton propre foyer. Avant d'accueillir quelqu'un, elle t'encourage à te sentir bien chez toi et dans ta vie. Une personne épanouie, entourée et à l'aise dans son quotidien attire plus naturellement une relation stable.
 
@@ -52,6 +52,8 @@ Le Quatre de Bâtons à l'envers en amour signale une harmonie perturbée ou une
 Cela peut correspondre à plusieurs situations. Un projet d'emménagement est retardé, un mariage est repoussé, ou des désaccords sur l'organisation de la vie commune créent des frictions. Parfois, la tension vient de l'extérieur : une famille qui accepte mal la relation, des amis qui ne s'entendent pas avec ton partenaire, ou des attentes sociales qui pèsent sur le couple.
 
 La carte inversée peut aussi décrire un foyer où l'on ne se sent plus vraiment chez soi, où la routine a remplacé la joie. Ce n'est pas l'annonce d'une rupture. C'est un signal pour prendre soin de la relation : lever ce qui empêche la joie de circuler avant de chercher à célébrer. Quand chacun ose exprimer ses besoins, l'harmonie revient.
+
+Si tu es célibataire, la carte à l'envers parle plutôt d'un sentiment de décalage. Les mariages et les fêtes des autres te renvoient peut-être à ce qui te manque, ou tu as l'impression que ton entourage attend de toi une vie de couple que tu n'as pas encore. Ce n'est pas un retard à rattraper. C'est une invitation à retrouver du plaisir dans ta vie sociale pour toi-même, sans faire de chaque sortie une mission de rencontre.
 
 ## Conseils du Quatre de Bâtons pour ta vie amoureuse
 

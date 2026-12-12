@@ -30,6 +30,7 @@ export const INDEXABLE_ARTICLE_OVERRIDES: ReadonlySet<string> = new Set([
 export const REVIEWED_LOVE_ARTICLES: Readonly<Partial<Record<string, string>>> = {
   en: '-tarot-love',
   es: '-tarot-amor',
+  fr: '-tarot-amour',
   it: '-tarot-amore',
   tr: '-tarot-ask',
 }

@@ -42,7 +42,8 @@ describe('card article overrides', () => {
     expect(isIndexableArticle('it', 'il-matto-tarot-amore', false)).toBe(true)
     expect(isIndexableArticle('en', 'the-fool-tarot-decision', false)).toBe(false)
     expect(isIndexableArticle('es', 'el-loco-tarot-amor', false)).toBe(true)
-    expect(isIndexableArticle('fr', 'le-mat-tarot-amour', false)).toBe(false)
+    expect(isIndexableArticle('fr', 'le-mat-tarot-amour', false)).toBe(true)
+    expect(isIndexableArticle('fr', 'le-mat-tarot-carriere', false)).toBe(false)
   })
 
   it('reads the modified date of a reviewed rewrite', () => {
