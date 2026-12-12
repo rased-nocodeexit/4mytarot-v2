@@ -1,5 +1,6 @@
 ---
 title: Re di Spade nei tarocchi: spiritualità e discernimento
+modified: 2026-12-09
 metaDescription: Re di Spade nei tarocchi e spiritualità: significato, simboli, carta rovesciata e una meditazione per coltivare discernimento e chiarezza interiore.
 reflectionQuestions: ["Quali credenze spirituali hai accolto senza mai chiederti se fossero vere per te?", "In che modo la tua mente ti aiuta a vedere con chiarezza, e quando invece ti allontana dal cuore?", "Ti racconti la verità sulle ragioni profonde delle tue scelte spirituali?", "Quale piccola disciplina quotidiana potrebbe rendere la tua pratica più stabile e lucida?"]
 notMeanings: ["Non significa che la spiritualità debba diventare fredda o puramente intellettuale.", "Non significa che devi giudicare il percorso degli altri.", "Non significa che le emozioni e l'intuizione non contino."]

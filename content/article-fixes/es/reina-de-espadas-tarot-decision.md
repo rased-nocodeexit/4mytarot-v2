@@ -1,5 +1,6 @@
 ---
 title: Reina de Espadas en el tarot: decisiones claras, sí o no
+modified: 2026-12-09
 metaDescription: Reina de Espadas en el tarot de decisiones: su respuesta de sí o no, su significado invertido y cómo decidir con claridad, honestidad y compasión.
 reflectionQuestions: ["¿Qué hechos conozco con certeza y qué estoy suponiendo por miedo o por deseo?", "¿Qué verdad sobre esta situación llevo tiempo evitando decir en voz alta?", "¿Estoy usando la lógica para decidir o para protegerme de sentir?", "¿Cómo puedo comunicar mi decisión con firmeza y, a la vez, con respeto?"]
 notMeanings: ["No significa que debas ignorar tus emociones al decidir.", "No es una invitación a ser fría, dura o cortante con los demás.", "No indica que tengas que decidirlo todo sin escuchar ningún consejo."]

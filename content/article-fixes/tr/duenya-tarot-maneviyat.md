@@ -1,5 +1,6 @@
 ---
 title: Dünya Tarot Kartı Manevi Anlamı: Bütünlük ve Tamamlanma
+modified: 2026-12-09
 metaDescription: Dünya tarot kartının manevi anlamı: ruhsal bütünlük, döngülerin kapanışı, ters Dünya ve günlük hayatta tamamlanma hissi üzerine düşünmen için bir rehber.
 ---
 # Dünya Tarot Kartı: Maneviyatın Zirvesi ve Ruhsal Bütünlük

@@ -1,5 +1,6 @@
 ---
 title: As de Bâtons tarot spiritualité : l'étincelle de l'éveil
+modified: 2026-12-09
 metaDescription: As de Bâtons au tarot en spiritualité : signification de l'éveil intérieur, symboles, pratique de méditation et sens de la carte à l'envers.
 reflectionQuestions: ["Quelle intuition ou quel élan intérieur ai-je ignoré ces derniers temps ?", "Où, dans ma vie spirituelle, est-ce que j'attends une permission que personne ne viendra me donner ?", "Quelle petite pratique quotidienne pourrait nourrir la flamme que je sens naître ?", "Qu'est-ce qui étouffe mon enthousiasme spirituel : la fatigue, le doute ou le regard des autres ?"]
 notMeanings: ["L'As de Bâtons ne promet pas une illumination instantanée et définitive.", "Il ne signifie pas que tu dois tout quitter pour suivre une voie spirituelle.", "Ce n'est pas une carte d'agitation : le feu dont il parle demande aussi d'être entretenu avec patience."]

@@ -1,5 +1,6 @@
 ---
 title: Sei di Denari nei tarocchi: sì o no nelle decisioni
+modified: 2026-12-09
 metaDescription: Sei di Denari nei tarocchi per le decisioni: sì o no, significato dritto e rovesciato, scelte su aiuto, soldi e accordi, e il consiglio.
 reflectionQuestions: ["In questa scelta sto dando più di quanto posso permettermi, o sto chiedendo meno di quanto merito?", "Quali aspettative silenziose accompagnano l'aiuto che sto per offrire o ricevere?", "Riesco ad accettare un sostegno senza sentirmi in debito o inferiore?", "Come sarebbe un accordo davvero equo per tutte le persone coinvolte in questa decisione?"]
 notMeanings: ["Non significa che devi dare tutto a tutti: la generosità del Sei di Denari è misurata.", "Non promette denaro in arrivo: parla di equilibrio negli scambi, non di guadagni certi.", "Non rende vergognoso chiedere aiuto: ricevere fa parte dello stesso flusso del dare."]

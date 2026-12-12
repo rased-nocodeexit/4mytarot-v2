@@ -1,5 +1,6 @@
 ---
 title: Quatre de Bâtons tarot amour : célébration, foyer et union
+modified: 2026-12-09
 metaDescription: Quatre de Bâtons au tarot en amour : signification pour les célibataires et les couples, sentiments de l'autre et sens de la carte à l'envers.
 reflectionQuestions: ["Qu'est-ce qui, dans ma relation, mérite d'être célébré aujourd'hui et que je tiens pour acquis ?", "À quoi ressemblerait pour moi un foyer amoureux où je me sens vraiment chez moi ?", "Est-ce que je désire un engagement pour moi-même ou pour répondre aux attentes des autres ?", "Quelle tension faudrait-il apaiser avant de pouvoir savourer pleinement la joie à deux ?"]
 notMeanings: ["Le Quatre de Bâtons ne garantit pas un mariage à une date précise.", "Il ne signifie pas que la relation est parfaite et n'a plus besoin d'attention.", "Ce n'est pas une invitation à afficher ton couple pour impressionner ton entourage."]

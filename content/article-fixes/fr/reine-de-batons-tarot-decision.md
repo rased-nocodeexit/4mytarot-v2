@@ -1,5 +1,6 @@
 ---
 title: Reine de Bâtons tarot décision : oui ou non et confiance
+modified: 2026-12-09
 metaDescription: Reine de Bâtons au tarot pour une décision : réponse oui ou non, signification à l'endroit et à l'envers, situations typiques et conseils.
 reflectionQuestions: ["Que choisirais-je si je ne craignais absolument pas le jugement des autres ?", "Quelle option me fait sentir plus vivant, plus chaleureux et plus moi-même ?", "Est-ce que mon hésitation vient d'un vrai risque ou d'un simple manque de confiance ?", "Ma décision est-elle motivée par mon désir profond ou par le besoin de prouver quelque chose ?"]
 notMeanings: ["La Reine de Bâtons ne signifie pas qu'il faut décider sur un coup de tête sans rien vérifier.", "Elle ne t'invite pas à imposer ton choix aux autres sans tenir compte d'eux.", "Ce n'est pas une garantie que tout se passera sans effort une fois la décision prise."]

@@ -1,5 +1,6 @@
 ---
 title: La Mort tarot travail : fin d'un cycle et renouveau pro
+modified: 2026-12-09
 metaDescription: La Mort au tarot dans le travail : signification d'une fin de cycle, d'une reconversion et de la carte à l'envers pour ta carrière et tes finances.
 reflectionQuestions: ["Quelle partie de mon travail actuel ai-je déjà quittée intérieurement, même si j'y suis encore chaque jour ?", "De quoi aurais-je besoin pour faire le deuil de mon ancien rôle sans me juger ?", "Quelle nouvelle version professionnelle de moi cherche à naître derrière cette fin ?", "Qu'est-ce que je retiens par peur, alors que cela me retient en retour ?"]
 notMeanings: ["La Mort ne signifie pas que tu vas forcément perdre ton emploi demain.", "Elle n'annonce ni maladie ni danger physique : au travail, elle parle d'une fin de cycle.", "Ce n'est pas une punition pour tes erreurs, mais une transition naturelle."]

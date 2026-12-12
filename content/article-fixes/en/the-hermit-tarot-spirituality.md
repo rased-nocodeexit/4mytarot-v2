@@ -1,5 +1,6 @@
 ---
 title: The Hermit Tarot and Spirituality: Finding Your Inner Light
+modified: 2026-12-09
 metaDescription: The spiritual meaning of The Hermit tarot card: solitude, meditation and inner guidance. Its symbolism, a lantern practice and the reversed meaning.
 reflectionQuestions: ["What truth have I been too busy or too distracted to hear?", "Where in my day could I create ten minutes of real silence?", "Is my current retreat a deliberate choice, or am I hiding from something?", "Which inner voice do I trust most when I am alone, and how do I recognize it?"]
 notMeanings: ["It does not mean you must cut yourself off from friends, family or community.", "It does not mean you are spiritually behind or doing something wrong.", "It does not mean you need a teacher or guru to tell you what is true for you."]

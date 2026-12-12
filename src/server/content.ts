@@ -2,6 +2,10 @@ import 'server-only'
 import { cacheLife, cacheTag } from 'next/cache'
 import { getDb } from '@/db/client'
 import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent, SocialLink } from '@/db/schemas/content'
+import { readFile, readdir } from 'node:fs/promises'
+import { join } from 'node:path'
+import { parseArticleFix, type ArticleFix } from '@core/utils/articleFixes'
+import { isIndexableArticle } from '@/features/tarot-content/articleOverrides'
 import type { Locale } from '@/routes/locales'
 
 /**
@@ -85,6 +89,64 @@ export async function lexiconSlugsByCard(cardId: number): Promise<Partial<Record
 
 // ---- Card × area articles ------------------------------------------------
 
+// ---- Reviewed article rewrites (content/article-fixes/<lang>/<slug>.md) ----------------
+// Read at render time, so a reviewed text is live with the next deploy without touching the
+// database; `npm run apply-article-fixes` can still copy them into it for the admin.
+
+const FIXES_ROOT = join(process.cwd(), 'content', 'article-fixes')
+
+/** Slugs that have a reviewed rewrite in one language. */
+export async function articleFixSlugs(locale: Locale): Promise<Set<string>> {
+  'use cache'
+  cacheLife('max')
+  try {
+    return new Set((await readdir(join(FIXES_ROOT, locale))).filter((f) => f.endsWith('.md')).map((f) => f.slice(0, -3)))
+  } catch {
+    return new Set()
+  }
+}
+
+/** slug → `modified` date of its rewrite (only rewrites that carry one). */
+export async function articleFixDates(locale: Locale): Promise<Record<string, string>> {
+  'use cache'
+  cacheLife('max')
+  const out: Record<string, string> = {}
+  for (const slug of await articleFixSlugs(locale)) {
+    const fix = await articleFix(locale, slug)
+    if (fix?.modified) out[slug] = fix.modified
+  }
+  return out
+}
+
+async function articleFix(locale: Locale, slug: string): Promise<ArticleFix | null> {
+  'use cache'
+  cacheLife('max')
+  if (!/^[a-z0-9-]+$/.test(slug)) return null
+  try {
+    return parseArticleFix(await readFile(join(FIXES_ROOT, locale, `${slug}.md`), 'utf8'))
+  } catch {
+    return null
+  }
+}
+
+/** Database row + the repo's decisions: reviewed rewrite (text, date) and indexing override. */
+function withOverrides(view: CardArticleView, fix: ArticleFix | null, withContent: boolean): CardArticleView {
+  const indexable = isIndexableArticle(view.lang, view.slug, view.indexable)
+  if (!fix) return { ...view, indexable }
+  const fixedAt = fix.modified ? new Date(`${fix.modified}T12:00:00Z`) : null
+  return {
+    ...view,
+    indexable,
+    title: fix.title,
+    metaDescription: fix.metaDescription || view.metaDescription,
+    content: withContent ? fix.content : view.content,
+    reflectionQuestions: fix.reflectionQuestions ?? view.reflectionQuestions,
+    notMeanings: fix.notMeanings ?? view.notMeanings,
+    lifeSituations: fix.lifeSituations ?? view.lifeSituations,
+    updatedAt: fixedAt && fixedAt > view.updatedAt ? fixedAt : view.updatedAt,
+  }
+}
+
 export async function listCardArticles(locale: Locale): Promise<CardArticleView[]> {
   'use cache'
   cacheLife('days')
@@ -95,7 +157,8 @@ export async function listCardArticles(locale: Locale): Promise<CardArticleView[
     .find({ lang: locale, isPublished: true }, { projection: { content: 0 } })
     .sort({ cardId: 1, context: 1 })
     .toArray()
-  return docs.map((d) => plain({ ...d, content: '' }))
+  const fixes = await articleFixSlugs(locale)
+  return Promise.all(docs.map(async (d) => withOverrides(plain({ ...d, content: '' }), fixes.has(d.slug) ? await articleFix(locale, d.slug) : null, false)))
 }
 
 export async function getCardArticle(locale: Locale, slug: string): Promise<CardArticleView | null> {
@@ -104,7 +167,7 @@ export async function getCardArticle(locale: Locale, slug: string): Promise<Card
   cacheTag(TAGS.cardArticles, TAGS.cardArticle(locale, slug))
   const db = await getDb()
   const doc = await db.collection<CardArticle>('cardArticles').findOne({ lang: locale, slug, isPublished: true })
-  return doc ? plain(doc) : null
+  return doc ? withOverrides(plain(doc), await articleFix(locale, slug), true) : null
 }
 
 /** Slugs of one card × context article in every locale where it is indexable (hreflang). */
@@ -122,7 +185,7 @@ export async function cardArticleSlugs(
     .toArray()
   return {
     slugs: Object.fromEntries(docs.map((d) => [d.lang, d.slug])),
-    indexable: docs.filter((d) => d.indexable).map((d) => d.lang),
+    indexable: docs.filter((d) => isIndexableArticle(d.lang, d.slug, d.indexable)).map((d) => d.lang),
   }
 }
 

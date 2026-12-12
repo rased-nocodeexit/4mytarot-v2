@@ -1,5 +1,6 @@
 ---
 title: Cavalier d'Épées tarot travail : action, ambition et vitesse
+modified: 2026-12-09
 metaDescription: Cavalier d'Épées au tarot dans le travail : signification pour ta carrière, ta recherche d'emploi, tes finances et la carte à l'envers au bureau.
 reflectionQuestions: ["Quelle action professionnelle est-ce que je repousse alors que le moment est venu d'agir ?", "Est-ce que je fonce par conviction ou pour fuir une frustration ?", "Quelles vérifications simples pourraient rendre mon élan plus efficace ?", "Comment mes collègues vivent-ils ma vitesse et ma franchise ?"]
 notMeanings: ["Le Cavalier d'Épées ne signifie pas qu'il faut tout faire seul sans écouter personne.", "Il ne garantit pas une promotion ou un succès immédiat.", "Ce n'est pas une invitation à être blessant sous prétexte d'être franc."]

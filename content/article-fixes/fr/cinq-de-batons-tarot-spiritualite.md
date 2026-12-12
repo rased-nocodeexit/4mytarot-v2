@@ -1,5 +1,6 @@
 ---
 title: Cinq de Bâtons tarot spiritualité : le conflit intérieur
+modified: 2026-12-09
 metaDescription: Cinq de Bâtons au tarot en spiritualité : conflits intérieurs, friction créatrice et croissance. Sens à l'endroit, à l'envers et rituel à pratiquer.
 reflectionQuestions: ["Quelles voix intérieures s'affrontent en toi en ce moment, et que veut chacune d'elles ?", "Quelle croyance spirituelle défends-tu surtout parce que tu as besoin d'avoir raison ?", "Quel conflit évites-tu alors qu'il pourrait t'apprendre quelque chose ?", "Comment pourrais-tu accueillir une contradiction en toi sans chercher à la supprimer ?"]
 notMeanings: ["Le Cinq de Bâtons ne signifie pas que ton chemin spirituel est un échec.", "Il n'annonce pas une guerre destructrice, mais une friction qui fait grandir.", "Il ne te demande pas de gagner le débat contre les autres."]

@@ -1,5 +1,6 @@
 ---
 title: Dieci di Spade nei tarocchi: spiritualità e rinascita
+modified: 2026-12-09
 metaDescription: Dieci di Spade nei tarocchi e nella spiritualità: la fine come soglia, la morte dell'ego, una pratica di rilascio e il significato rovesciato.
 reflectionQuestions: ["Quale vecchia convinzione su me stesso sta finendo, anche se una parte di me vuole trattenerla?", "Cosa ho imparato dal momento più basso che ho attraversato, che non avrei potuto imparare altrimenti?", "In quale ferita continuo a riaprire la stessa storia invece di lasciarla guarire?", "Chi sarei se smettessi di definirmi attraverso il tradimento o la perdita che ho vissuto?"]
 notMeanings: ["Non annuncia una disgrazia fisica o una morte reale: parla della fine di un vecchio modo di essere.", "Non significa che sei stato punito: la caduta è una tappa del percorso, non una colpa.", "Non chiede di negare il dolore per sembrare spirituale: lo riconosce come parte della trasformazione."]

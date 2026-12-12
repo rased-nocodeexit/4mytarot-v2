@@ -1,5 +1,6 @@
 ---
 title: The Devil Tarot Career Meaning: Golden Cage or Freedom
+modified: 2026-12-09
 metaDescription: The Devil tarot career meaning: a job that feels like a golden cage, workaholism and money ties. Upright and reversed at work, with clear advice.
 reflectionQuestions: ["What is really keeping me in my current job: the work itself, or fear of losing the money and status?", "Where am I trading my values for approval, a title or a bonus?", "Which work habits control me instead of me controlling them?", "If I knew I would be financially fine, what would I change about my career first?"]
 notMeanings: ["It does not mean you are a bad person or that your workplace is evil.", "It does not mean you must quit your job immediately without a plan.", "It does not mean ambition or wanting good pay is wrong in itself."]

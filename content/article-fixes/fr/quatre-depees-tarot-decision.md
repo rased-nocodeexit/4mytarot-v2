@@ -1,5 +1,6 @@
 ---
 title: Quatre d'Épées tarot décision : oui ou non, pause et recul
+modified: 2026-12-09
 metaDescription: Quatre d'Épées au tarot pour une décision : oui ou non ? Plutôt pas maintenant : repose-toi avant de trancher. Sens à l'endroit, à l'envers et conseils.
 reflectionQuestions: ["De quoi aurais-tu besoin pour te sentir assez reposé avant de décider ?", "Cette décision est-elle vraiment urgente, ou est-ce la pression qui le fait croire ?", "Quelles voix extérieures pourrais-tu mettre en sourdine quelques jours ?", "Que te dit ton intuition quand ton esprit est enfin calme ?"]
 notMeanings: ["Le Quatre d'Épées ne signifie pas que la réponse est un non définitif.", "Il ne t'encourage pas à fuir indéfiniment la décision.", "Il ne parle pas d'échec, mais d'une pause qui prépare la suite."]

@@ -1,5 +1,6 @@
 ---
 title: The Magician Tarot Decision: Yes or No and How to Choose
+modified: 2026-12-09
 metaDescription: In a tarot decision, The Magician leans clearly toward yes. Learn what the card says about your choice, upright and reversed, and how to act on it.
 reflectionQuestions: ["Which of my skills, contacts or resources am I overlooking while I wait to feel ready?", "If I trusted my own ability completely, which option would I pick today?", "Is my decision driven by a clear intention, or by a wish to control how others see me?", "What is the smallest concrete action that would turn this decision from an idea into something real?"]
 notMeanings: ["It does not mean success is guaranteed without effort; the card shows tools, not finished results.", "It does not mean you should decide alone and ignore good advice from others.", "It does not mean any choice will work out simply because you want it badly enough."]

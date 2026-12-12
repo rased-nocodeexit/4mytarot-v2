@@ -1,5 +1,6 @@
 ---
 title: La Tempérance tarot travail : équilibre et carrière durable
+modified: 2026-12-09
 metaDescription: La Tempérance au tarot dans le travail : patience, juste dosage et rythme durable. Sens à l'endroit et à l'envers pour ta carrière et ton argent.
 reflectionQuestions: ["Dans quelle partie de ton travail en fais-tu trop, et où n'en fais-tu pas assez ?", "Quel rythme de travail pourrais-tu tenir sereinement pendant les cinq prochaines années ?", "Quelle tension entre collègues pourrais-tu apaiser en jouant le rôle de passeur ?", "Quel projet professionnel demande plus de patience que tu ne lui en accordes aujourd'hui ?"]
 notMeanings: ["La Tempérance ne signifie pas que ta carrière stagne ou que rien ne bouge.", "Elle ne te demande pas de renoncer à ton ambition, seulement de la doser.", "Elle n'annonce ni un succès éclair ni une promotion immédiate."]

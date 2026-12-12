@@ -21,6 +21,8 @@ export interface ArticleFix {
   reflectionQuestions?: string[]
   notMeanings?: string[]
   lifeSituations?: string[]
+  /** Front matter `modified: YYYY-MM-DD`: when the rewrite last changed (lastmod / dateModified). */
+  modified?: string
 }
 
 const LIST_KEYS = ['reflectionQuestions', 'notMeanings', 'lifeSituations'] as const
@@ -41,6 +43,7 @@ export function parseArticleFix(raw: string): ArticleFix | null {
     metaDescription: (meta.metaDescription || '').replace(/^["']|["']$/g, ''),
     content,
   }
+  if (/^\d{4}-\d{2}-\d{2}$/.test(meta.modified ?? '')) fix.modified = meta.modified
   for (const key of LIST_KEYS) {
     if (!meta[key]?.startsWith('[')) continue
     try {

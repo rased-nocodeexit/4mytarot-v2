@@ -1,5 +1,6 @@
 ---
 title: Re di Bastoni nei tarocchi: lavoro, leadership e carriera
+modified: 2026-12-09
 metaDescription: Re di Bastoni nei tarocchi per il lavoro: leadership, visione, imprenditorialità, soldi e il significato rovesciato per la tua carriera.
 reflectionQuestions: ["Quale visione professionale mi accende davvero, al di là di ciò che gli altri si aspettano da me?", "Le persone con cui lavoro mi seguono perché si fidano o perché temono di contraddirmi?", "In quale situazione recente ho agito d'impulso quando avrei dovuto ascoltare prima?", "Quale passo concreto potrei fare questo mese per assumermi più responsabilità nel mio lavoro?"]
 notMeanings: ["Non significa che devi diventare capo per forza: la leadership può esprimersi anche senza un titolo.", "Non è un invito a decidere tutto da solo: un buon re ascolta il suo consiglio.", "Non garantisce il successo di un'impresa: indica le qualità per costruirlo, non il risultato."]

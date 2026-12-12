@@ -1,5 +1,6 @@
 ---
 title: Kupaların Şövalyesi Tarot Maneviyat Anlamı ve Kalp Yolu
+modified: 2026-12-09
 metaDescription: Kupaların Şövalyesi tarot maneviyat anlamı, kalpten gelen ruhsal yolculuk, sezgi, kalp meditasyonu ve ters Kupaların Şövalyesi yorumu.
 reflectionQuestions: ["Ruhsal yolumda kalbimi en son ne zaman gerçekten açık tuttum?", "Sezgilerim bana son zamanlarda hangi mesajları fısıldıyor?", "Hissettiğim şefkat, insanlara karşı davranışlarıma ne kadar yansıyor?", "Ruhsal hayallerimin hangisi gerçeklikle yüzleşmekten kaçmamın bir yolu olabilir?"]
 notMeanings: ["Kupaların Şövalyesi, ruhsallığın yalnızca güzel duygulardan ibaret olduğu anlamına gelmez.", "Her hissi ve rüyayı kesin bir ilahi işaret olarak yorumlaman gerektiği anlamına gelmez.", "Sana mucize vaat eden her öğretmene ya da öğretiye güvenmen gerektiği anlamına gelmez."]

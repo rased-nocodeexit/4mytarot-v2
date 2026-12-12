@@ -53,9 +53,11 @@ export function pageMetadata(seo: PageSeo): Metadata {
     const list = routeAlternates(seo.route, seo.slugsByLocale).filter(
       (a) => !seo.indexableLocales || seo.indexableLocales.includes(a.locale),
     )
-    // A DB page whose other translations are all noindex keeps a self entry + x-default,
-    // exactly as v1 did for the German-only love card articles.
-    if (list.length > 1 || (list.length === 1 && seo.indexableLocales)) {
+    // hreflang only when there is a real translation to point to. A page whose other
+    // translations are all noindex (the German-only love card articles) gets none — v1 printed
+    // a self entry + x-default there, which disagreed with the sitemap (no alternates for a
+    // single language) and tells Google nothing.
+    if (list.length > 1) {
       for (const a of list) languages[a.locale] = absoluteUrl(a.href)
       const xDefault = list.find((a) => a.locale === DEFAULT_LOCALE) ?? list[0]
       languages['x-default'] = absoluteUrl(xDefault.href)

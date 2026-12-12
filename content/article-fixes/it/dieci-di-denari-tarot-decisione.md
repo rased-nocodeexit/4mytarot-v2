@@ -1,5 +1,6 @@
 ---
 title: Dieci di Denari nei tarocchi: sì o no nelle decisioni
+modified: 2026-12-09
 metaDescription: Dieci di Denari nei tarocchi per le decisioni: un sì per le scelte a lungo termine, significato dritto e rovesciato, eredità e famiglia.
 reflectionQuestions: ["Questa decisione costruisce qualcosa che avrà ancora valore tra dieci anni?", "Quali tradizioni della mia famiglia voglio portare avanti e quali sento di poter lasciare?", "Sto scegliendo per sicurezza autentica o per paura di deludere chi è venuto prima di me?", "Che cosa vorrei lasciare, in termini di valori oltre che di beni, a chi verrà dopo di me?"]
 notMeanings: ["Non significa che diventerai ricco: parla di stabilità costruita nel tempo, non di guadagni garantiti.", "Non obbliga a seguire sempre la tradizione: chiede di scegliere consapevolmente cosa conservare.", "Non riguarda solo il denaro: l'eredità più importante della carta sono i valori e i legami."]

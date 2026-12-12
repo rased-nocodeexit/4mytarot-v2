@@ -1,5 +1,6 @@
 ---
 title: Deux d'Épées tarot travail : sortir de l'impasse
+modified: 2026-12-09
 metaDescription: Deux d'Épées au tarot dans le travail : signification d'une impasse et d'un choix de carrière difficile, la carte à l'envers et des conseils concrets.
 reflectionQuestions: ["Quelle information sur mon travail est-ce que je préfère ne pas regarder en face ?", "Si je devais choisir aujourd'hui entre mes deux options, laquelle me ferait le plus grandir ?", "Qu'est-ce que l'indécision me coûte déjà en énergie, en temps et en motivation ?", "Qui pourrait m'apporter un regard extérieur honnête sur ma situation professionnelle ?"]
 notMeanings: ["Le Deux d'Épées ne signifie pas que tes deux options sont mauvaises.", "Il n'annonce pas un conflit ouvert au travail, mais plutôt une tension intérieure.", "Ce n'est pas un signe que tu dois attendre indéfiniment la réponse parfaite."]

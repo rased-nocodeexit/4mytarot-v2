@@ -1,5 +1,6 @@
 ---
 title: Six de Coupes tarot décision : oui ou non et nostalgie
+modified: 2026-12-09
 metaDescription: Six de Coupes au tarot pour une décision : oui ou non ? Un oui doux quand ton choix honore ton passé sans t'y enfermer. Sens à l'endroit et à l'envers.
 reflectionQuestions: ["Qu'est-ce que l'enfant que tu étais penserait de ce choix ?", "Cette option t'attire-t-elle pour ce qu'elle est aujourd'hui, ou pour ce qu'elle te rappelle ?", "Quelle leçon de ton passé peut éclairer cette décision sans la dicter ?", "Quel geste généreux pourrait faire partie de la bonne réponse ?"]
 notMeanings: ["Le Six de Coupes ne signifie pas qu'il faut revenir en arrière à tout prix.", "Il ne dit pas que ta décision est naïve ou immature.", "Il ne garantit pas que le passé se rejouera à l'identique."]

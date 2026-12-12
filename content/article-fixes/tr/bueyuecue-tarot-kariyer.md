@@ -1,5 +1,6 @@
 ---
 title: Büyücü Tarot Kariyer Anlamı: Becerilerini Harekete Geçir
+modified: 2026-12-09
 metaDescription: Büyücü tarot kariyer anlamı: iş arama, mevcut iş, para ve ters Büyücü yorumu. Becerilerini nasıl kullanacağını ve hangi adımı atacağını keşfet.
 reflectionQuestions: ["Elimde olan ama henüz kullanmadığım hangi beceri kariyerimde fark yaratabilir?", "Bir projeye başlamak için hangi 'mükemmel anı' bekliyorum ve bu bekleyiş bana neye mal oluyor?", "Enerjimi şu an kaç farklı hedefe dağıtıyorum ve hangisi gerçekten önemli?", "İş yerinde ikna gücümü kimin yararına kullanıyorum?"]
 notMeanings: ["Hiç çaba göstermeden işlerin sihirli bir şekilde yoluna gireceği anlamına gelmez.", "Kesin bir terfi, zam ya da iş teklifi garantisi değildir.", "Hedefe ulaşmak için başkalarını manipüle etmenin uygun olduğu anlamına gelmez."]

@@ -1,5 +1,6 @@
 ---
 title: Death Tarot Decision: Yes or No to Endings and New Starts
+modified: 2026-12-09
 metaDescription: Death tarot in a decision means yes to change and no to holding on. Learn the yes or no answer, upright and reversed meanings, and how to let go well.
 reflectionQuestions: ["What part of this situation already feels finished, even if I have not admitted it yet?", "What am I afraid to lose if I close this chapter, and is that fear about the past or the future?", "Which version of myself am I protecting by not deciding?", "What would I want to take with me from this chapter into the next one?"]
 notMeanings: ["It does not mean physical death or that something terrible will happen to you.", "It does not mean every part of your life is about to fall apart at once.", "It does not mean you should end things abruptly without care for the people involved."]

@@ -1,5 +1,6 @@
 ---
 title: Caballero de Oros en el tarot: decisiones, sí o no y ritmo
+modified: 2026-12-09
 metaDescription: Caballero de Oros en el tarot de decisiones: su respuesta de sí o no, su significado invertido y cómo elegir con método, paciencia y constancia.
 reflectionQuestions: ["¿Qué opción podría sostener con esfuerzo constante durante los próximos años?", "¿Estoy siendo prudente o estoy usando la prudencia para no decidir?", "¿Qué pequeño paso concreto puedo dar esta semana hacia lo que elijo?", "¿Qué compromiso he asumido que merece que lo cumpla hasta el final?"]
 notMeanings: ["No significa que debas quedarte quieto para siempre por miedo al riesgo.", "No promete resultados rápidos ni ganancias garantizadas.", "No indica que la opción más aburrida sea siempre la correcta."]

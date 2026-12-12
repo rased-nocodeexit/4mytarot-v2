@@ -1,5 +1,6 @@
 ---
 title: As d'Épées tarot décision : oui ou non, clarté et vérité
+modified: 2026-12-09
 metaDescription: As d'Épées au tarot pour une décision : oui ou non ? Un oui net quand la clarté est là. Sens à l'endroit, à l'envers et conseils pour trancher.
 reflectionQuestions: ["Quelle vérité connais-tu déjà au fond de toi, sans oser la formuler ?", "Si tu devais résumer ton dilemme en une seule phrase, laquelle écrirais-tu ?", "Quels faits objectifs as-tu réellement, et quelles suppositions s'y mêlent ?", "Qu'est-ce que tu devrais couper pour que ta décision devienne simple ?"]
 notMeanings: ["L'As d'Épées ne signifie pas qu'il faut décider dans la précipitation.", "Il ne t'autorise pas à blesser les autres au nom de la franchise.", "Il ne garantit pas que la décision sera facile, seulement qu'elle peut être claire."]

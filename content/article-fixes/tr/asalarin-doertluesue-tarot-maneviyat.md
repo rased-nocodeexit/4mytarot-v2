@@ -1,5 +1,6 @@
 ---
 title: Asaların Dörtlüsü Tarot Maneviyat Anlamı: Ruhsal Kutlama
+modified: 2026-12-09
 metaDescription: Asaların Dörtlüsü tarot maneviyat anlamı: şükür, topluluk ve içsel yuva. Sembolizm, ters yorum ve sana uygun somut bir ruhsal pratik bu rehberde.
 reflectionQuestions: ["Ruhsal yolculuğumda hangi dönüm noktasını henüz fark edip kutlamadım?", "Kendimi ruhsal olarak en çok nerede ve kimlerle evimde hissediyorum?", "Minnettar olduğum şeyleri ne sıklıkla bilinçli olarak dile getiriyorum?", "Topluluğuma ne veriyorum ve onlardan ne almaya kendime izin veriyorum?"]
 notMeanings: ["Ruhsal çalışmanın bittiği ve artık hiçbir şey yapmana gerek olmadığı anlamına gelmez.", "Huzurun yalnızca kalabalık bir toplulukta bulunabileceği anlamına gelmez.", "Zorlukları görmezden gelip sürekli neşeli görünmen gerektiği anlamına gelmez."]

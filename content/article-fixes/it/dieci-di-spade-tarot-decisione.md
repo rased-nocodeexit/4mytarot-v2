@@ -1,5 +1,6 @@
 ---
 title: Dieci di Spade nei tarocchi: sì o no nelle decisioni
+modified: 2026-12-09
 metaDescription: Dieci di Spade nei tarocchi per le decisioni: risposta sì o no, significato dritto e rovesciato e come scegliere quando qualcosa è davvero finito.
 reflectionQuestions: ["Che cosa sai già essere finito, anche se non hai ancora avuto il coraggio di dirlo ad alta voce?", "Quanta energia stai spendendo per tenere in vita una situazione che non ti fa più bene?", "Quale parte di te ha bisogno di tempo per guarire prima di prendere una nuova strada?", "Se questo fosse solo la fine di un capitolo, quale titolo daresti al prossimo?"]
 notMeanings: ["Non significa che la tua vita sia rovinata o che non ci sia più via d'uscita.", "Non significa che devi prendere una decisione drastica in preda al dolore.", "Non significa che sei tu la causa di tutto ciò che è andato storto."]

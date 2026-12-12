@@ -1,5 +1,6 @@
 ---
 title: Page de Pentacles tarot travail : formation, emploi, argent
+modified: 2026-12-09
 metaDescription: Page de Pentacles au tarot pour le travail : formation, candidatures, collègues, argent et sens à l'envers. Conseils pour bâtir ta carrière pas à pas.
 reflectionQuestions: ["Quelle compétence, si je l'apprenais cette année, ferait la plus grande différence dans ma carrière ?", "Où est-ce que je rêve de réussite sans encore poser la première pierre concrète ?", "Quelle opportunité d'apprentissage ai-je laissée de côté par peur d'être débutant ?", "Comment pourrais-je mesurer mes progrès professionnels de façon simple et réaliste ?"]
 notMeanings: ["Le Page de Pentacles ne signifie pas une richesse rapide ou une promotion immédiate.", "Il ne signifie pas que tu manques de talent parce que tu es encore en phase d'apprentissage.", "Il ne signifie pas que tu dois tout miser sur une seule idée sans la tester."]

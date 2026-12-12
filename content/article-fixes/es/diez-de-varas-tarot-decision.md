@@ -1,5 +1,6 @@
 ---
 title: Diez de Varas en el tarot: decisiones, sí o no y cargas
+modified: 2026-12-09
 metaDescription: Diez de Varas en el tarot de decisiones: su respuesta de sí o no, qué significa al derecho e invertido y cómo decidir qué cargas soltar.
 reflectionQuestions: ["¿Cuáles de las cargas que llevo son realmente mías y cuáles he asumido por otros?", "¿Estoy decidiendo con la cabeza despejada o desde el agotamiento?", "¿Qué pasaría si dijera que no a un solo compromiso esta semana?", "¿Mi decisión me acerca a la meta o solo me hace caminar más despacio?"]
 notMeanings: ["No significa fracaso: a menudo llega al final de un gran esfuerzo.", "No te pide abandonarlo todo, sino elegir qué merece seguir en tus brazos.", "No indica que seas débil por necesitar ayuda o delegar."]

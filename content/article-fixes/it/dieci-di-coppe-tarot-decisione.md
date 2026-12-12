@@ -1,5 +1,6 @@
 ---
 title: Dieci di Coppe nei tarocchi: sì o no nelle decisioni
+modified: 2026-12-09
 metaDescription: Dieci di Coppe nei tarocchi per le decisioni: un sì deciso, il significato dritto e rovesciato, le scelte di casa e famiglia e il consiglio.
 reflectionQuestions: ["Questa scelta mi avvicina alle persone che amo o mi allontana da loro?", "Sto decidendo in base a ciò che mi rende sereno o all'immagine di felicità che gli altri si aspettano?", "Come immagino la mia casa e la mia vita quotidiana tra qualche anno, se dico sì?", "Quale conflitto familiare dovrei affrontare prima di prendere questa decisione?"]
 notMeanings: ["Non significa che tutto sarà perfetto: indica armonia, non assenza di difficoltà.", "Non obbliga a scegliere la famiglia tradizionale: parla delle persone che senti come casa.", "Non è un via libera a ignorare i dubbi concreti: la serenità va costruita anche con buon senso."]

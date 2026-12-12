@@ -1,5 +1,6 @@
 ---
 title: Dix de Coupes tarot décision : oui ou non pour ton bonheur
+modified: 2026-12-09
 metaDescription: Dix de Coupes au tarot pour une décision : réponse oui ou non, signification à l'endroit et à l'envers et conseils pour choisir selon tes valeurs.
 reflectionQuestions: ["Si je choisis cette option, comment est-ce que je me vois vivre dans cinq ans, entouré de qui ?", "Quelle décision renforcerait les liens qui comptent vraiment pour moi ?", "Est-ce que je poursuis un bonheur réel ou une image idéale de la famille parfaite ?", "Quels besoins, les miens comme ceux de mes proches, n'ont pas encore été exprimés à voix haute ?"]
 notMeanings: ["Le Dix de Coupes ne garantit pas que ta décision sera sans difficulté.", "Il ne signifie pas que tu dois sacrifier tes propres besoins pour satisfaire ta famille.", "Ce n'est pas une promesse de vie parfaite, mais une orientation vers ce qui nourrit le cœur."]

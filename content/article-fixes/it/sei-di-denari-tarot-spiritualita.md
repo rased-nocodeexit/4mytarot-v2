@@ -1,5 +1,6 @@
 ---
 title: Sei di Denari nei tarocchi: spiritualità, dare e ricevere
+modified: 2026-12-09
 metaDescription: Sei di Denari nei tarocchi e spiritualità: significato, simboli, carta rovesciata e una pratica di generosità consapevole tra dare e ricevere.
 reflectionQuestions: ["Ti viene più facile dare o ricevere, e che cosa racconta di te questa preferenza?", "Quando aiuti qualcuno, che cosa speri di ottenere in cambio, anche senza dirlo?", "Quale aiuto stai rifiutando per orgoglio o per paura di sentirti in debito?", "In che modo potresti condividere oggi qualcosa che non costa denaro: tempo, ascolto, conoscenza?"]
 notMeanings: ["Non significa che la spiritualità si misuri con quanto denaro doni.", "Non significa che devi dare sempre, fino a svuotarti.", "Non significa che chi riceve aiuto valga meno di chi lo offre."]

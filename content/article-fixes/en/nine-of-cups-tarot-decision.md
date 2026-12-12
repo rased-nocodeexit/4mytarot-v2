@@ -1,5 +1,6 @@
 ---
 title: Nine of Cups Tarot Decision: Yes or No for Your Wishes
+modified: 2026-12-09
 metaDescription: In a tarot decision, the Nine of Cups is a clear yes: the wish card favors the choice that brings real contentment. Upright, reversed and advice.
 reflectionQuestions: ["Which option would bring me genuine contentment rather than just something to show off?", "If nobody else's opinion mattered, what would I choose?", "What am I already grateful for, and how does that change how I see this decision?", "Have I let myself enjoy what I have already achieved?"]
 notMeanings: ["The Nine of Cups does not mean every wish will be granted without effort or conditions.", "It does not mean you should choose whatever looks most impressive from the outside.", "It does not mean that feeling satisfied is selfish or ungrateful."]

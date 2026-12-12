@@ -1,5 +1,6 @@
 ---
 title: Dieci di Coppe nei tarocchi: lavoro, carriera e famiglia
+modified: 2026-12-09
 metaDescription: Dieci di Coppe nei tarocchi per lavoro e carriera: significato dritto e rovesciato, colleghi, ricerca di impiego, finanze ed equilibrio con la famiglia.
 reflectionQuestions: ["Che cosa rende il tuo lavoro qualcosa che arricchisce anche la tua vita a casa?", "In quale momento della settimana senti che carriera e vita privata sono in equilibrio?", "Quali relazioni sul lavoro ti fanno sentire parte di una squadra, e quali ti pesano?", "Se il successo professionale includesse la tua serenità, che cosa cambieresti già da domani?"]
 notMeanings: ["Non significa che devi scegliere tra carriera e famiglia.", "Non significa che riceverai una promozione o un aumento garantito.", "Non significa che il lavoro ideale sia privo di sforzi o di momenti difficili."]

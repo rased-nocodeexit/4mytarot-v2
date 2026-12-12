@@ -1,5 +1,6 @@
 ---
 title: The Tower Tarot Decision: Yes or No in Times of Upheaval
+modified: 2026-12-09
 metaDescription: In a tarot decision, The Tower means no to propping up what is cracking and yes to honest change. See upright and reversed meanings plus practical advice.
 reflectionQuestions: ["Which part of my current situation have I known for a while is built on shaky ground?", "What truth have I recently seen that I am trying to unsee?", "If this structure fell tomorrow, what would I genuinely miss and what would I feel relieved to lose?", "What would a more solid foundation look like for me after this change?"]
 notMeanings: ["It does not mean a catastrophe is coming or that you are being punished.", "It does not mean every decision you make now will fail.", "It does not mean you should destroy things on purpose just to feel in control."]

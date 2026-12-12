@@ -1,5 +1,6 @@
 ---
 title: The Moon Tarot Decision: Yes or No When Things Are Unclear
+modified: 2026-12-09
 metaDescription: In a tarot decision, The Moon means wait: facts are hidden and fears loom large. Its yes or no answer, upright and reversed, and how to choose in the fog.
 reflectionQuestions: ["What do I actually know about this situation, and what am I only assuming?", "Which of my fears about this choice are based on facts, and which on old experiences?", "What has my gut been telling me that I keep explaining away?", "What information would I need before I could decide with a calm mind?"]
 notMeanings: ["The Moon does not mean someone is definitely lying to you.", "It does not mean your intuition is unreliable; it asks you to listen more carefully.", "It does not mean the decision is doomed, only that it is not yet clear."]

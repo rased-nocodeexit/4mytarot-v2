@@ -1,5 +1,6 @@
 ---
 title: The Emperor Tarot Decision: Yes or No and Clear Choices
+modified: 2026-12-09
 metaDescription: In a tarot decision, The Emperor leans toward yes when you plan, take responsibility and set boundaries. Read it upright, reversed and as advice.
 reflectionQuestions: ["Which part of this decision am I avoiding because it means taking full responsibility?", "What would a clear, written plan for this choice look like?", "Where am I trying to control something that actually needs flexibility?", "Which boundary would make this decision easier to keep?"]
 notMeanings: ["The Emperor does not mean you must decide alone and ignore everyone else's input.", "It does not mean the safest or strictest option is automatically the right one.", "It does not promise a guaranteed outcome just because you made a firm plan."]

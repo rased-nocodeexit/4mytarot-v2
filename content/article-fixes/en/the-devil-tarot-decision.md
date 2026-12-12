@@ -1,5 +1,6 @@
 ---
 title: The Devil Tarot Decision: Yes or No and Breaking Free
+modified: 2026-12-09
 metaDescription: In a tarot decision, The Devil usually means no, or not for these reasons. Spot what binds your choice, upright and reversed, and decide freely.
 reflectionQuestions: ["If fear, habit and other people's approval were removed, which option would I choose?", "What am I telling myself I cannot change, and is that really true?", "Which part of this decision feeds an old pattern rather than my real needs?", "What would one small step toward freedom look like this week?"]
 notMeanings: ["The Devil does not mean you are a bad person or that you are being punished.", "It does not mean you are truly trapped; the chains on the card are loose.", "It does not predict disaster; it points to a pattern you can recognize and change."]

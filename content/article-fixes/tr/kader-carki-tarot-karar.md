@@ -1,5 +1,6 @@
 ---
 title: Kader Çarkı Tarot Karar Anlamı: Evet mi Hayır mı?
+modified: 2026-12-09
 metaDescription: Kader Çarkı tarot karar anlamı: evet hayır yanıtı, düz ve ters Kader Çarkı yorumu ve dönüm noktalarında doğru zamanlamayı yakalaman için öneriler.
 reflectionQuestions: ["Bu kararda kontrol edebildiğim ve edemediğim şeyler neler?", "Benzer bir döngüyü daha önce yaşadım mı ve o zaman ne öğrendim?", "Değişime direnmemin asıl nedeni korku mu, yoksa gerçekten hazır olmamam mı?", "Çark dönmeye devam ederken hangi değerimi sabit tutmak istiyorum?"]
 notMeanings: ["Kararın tamamen şansa kaldığı ve senin hiçbir etkinin olmadığı anlamına gelmez.", "Her şeyin kesinlikle iyi sonuçlanacağına dair bir garanti değildir.", "Ters geldiğinde kalıcı bir talihsizlik ya da cezalandırılma anlamına gelmez."]

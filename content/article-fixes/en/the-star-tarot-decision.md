@@ -1,5 +1,6 @@
 ---
 title: The Star Tarot Decision: Yes or No Answer and Meaning
+modified: 2026-12-09
 metaDescription: In a tarot decision, The Star is a gentle yes based on hope and healing. See the yes or no answer, the upright and reversed meanings and advice.
 reflectionQuestions: ["Which option would let me sleep peacefully and feel at ease with myself?", "Am I choosing from hope, or from the exhaustion of a difficult period that is now ending?", "What would I choose if I trusted that things really are getting better?", "Which path would support my healing rather than reopen old wounds?"]
 notMeanings: ["It does not mean instant success or that results will show up overnight.", "It does not mean you can skip practical planning and rely only on faith.", "It does not mean every option is equally right just because the mood is hopeful."]

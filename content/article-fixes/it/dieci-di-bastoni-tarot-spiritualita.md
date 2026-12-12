@@ -1,5 +1,6 @@
 ---
 title: Dieci di Bastoni nei tarocchi: spiritualità e lasciar andare
+modified: 2026-12-09
 metaDescription: Dieci di Bastoni nei tarocchi e spiritualità: significato, simboli, carta rovesciata e una pratica concreta per alleggerire il tuo cammino interiore.
 reflectionQuestions: ["Quali pratiche spirituali stai portando avanti per dovere più che per desiderio?", "Di chi sono davvero le aspettative che senti pesare sulle tue spalle?", "Che cosa succederebbe se per una settimana smettessi di sforzarti di migliorare?", "Quale peso potresti affidare a qualcun altro, o semplicemente posare, già da oggi?"]
 notMeanings: ["Non significa che il tuo cammino spirituale sia sbagliato o fallito.", "Non significa che devi abbandonare ogni pratica e ogni impegno.", "Non significa che sei debole perché ti senti stanca o stanco."]

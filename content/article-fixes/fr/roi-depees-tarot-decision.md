@@ -1,5 +1,6 @@
 ---
 title: Roi d'Épées tarot décision : oui ou non, logique et vérité
+modified: 2026-12-09
 metaDescription: Roi d'Épées au tarot pour une décision : réponse oui ou non, sens à l'endroit et à l'envers, et conseils pour trancher avec clarté et justice.
 reflectionQuestions: ["Si j'observais ma situation comme un témoin neutre, quelle option me semblerait la plus juste ?", "Quels faits me manquent encore pour décider en toute lucidité ?", "Est-ce que je cherche la vérité ou est-ce que je cherche à avoir raison ?", "Comment puis-je annoncer ma décision avec clarté sans blesser inutilement ?"]
 notMeanings: ["Le Roi d'Épées ne signifie pas que tes émotions n'ont aucune valeur dans ce choix.", "Il ne signifie pas que tu dois décider seul sans jamais demander conseil.", "Il ne signifie pas qu'une décision dure ou froide est forcément la bonne."]

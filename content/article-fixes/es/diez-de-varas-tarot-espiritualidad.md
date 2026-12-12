@@ -1,5 +1,6 @@
 ---
 title: Diez de Varas en el tarot: espiritualidad y soltar cargas
+modified: 2026-12-09
 metaDescription: Diez de Varas en el tarot y la espiritualidad: las cargas que te impones, su significado invertido y una práctica para volver a un camino ligero.
 reflectionQuestions: ["¿Qué parte de mi práctica espiritual hago por amor y qué parte por obligación?", "¿De quién es la voz que me exige ser una persona espiritual perfecta?", "¿Qué práctica podría sostener con alegría durante un año entero?", "¿A quién estoy intentando salvar a costa de mi propia energía?"]
 notMeanings: ["No significa que tu camino espiritual esté equivocado.", "No te pide abandonar tus prácticas, sino simplificarlas.", "No indica falta de fe o de compromiso por sentirte cansado."]

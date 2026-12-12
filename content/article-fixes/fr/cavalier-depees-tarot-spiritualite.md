@@ -1,5 +1,6 @@
 ---
 title: Cavalier d'Épées tarot spiritualité : élan et vérité
+modified: 2026-12-09
 metaDescription: Cavalier d'Épées au tarot en spiritualité : une quête passionnée de vérité. Symbolisme, pratique concrète, sens à l'envers et conseils pour avancer.
 reflectionQuestions: ["Quelle vérité sur moi-même suis-je enfin prêt à regarder en face ?", "Est-ce que je confonds parfois vitesse et profondeur sur mon chemin spirituel ?", "Quelles croyances anciennes ai-je envie de trancher, et lesquelles mériteraient plutôt d'être examinées avec douceur ?", "Comment pourrais-je transformer mon élan en une pratique régulière plutôt qu'en sprints épuisants ?"]
 notMeanings: ["Le Cavalier d'Épées ne signifie pas que tu dois tout changer dans ta vie spirituelle du jour au lendemain.", "Il ne signifie pas que ta vérité est la seule valable et qu'il faut l'imposer aux autres.", "Il ne signifie pas que la méditation ou le calme sont une perte de temps pour toi."]

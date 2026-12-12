@@ -1,5 +1,6 @@
 ---
 title: Nine of Swords Tarot in Love: Easing Relationship Anxiety
+modified: 2026-12-09
 metaDescription: The Nine of Swords in love tarot: upright and reversed meanings for couples and singles, plus practical ways to ease relationship anxiety and sleepless nights.
 reflectionQuestions: ["Are your fears about your partner based on actual evidence, or are they projections of your own insecurities?","How much of your current relationship distress is caused by the situation itself versus the repetitive thoughts you have about it?","What would happen to your connection if you chose to share your nighttime anxieties with your partner instead of suffering in silence?","In what ways are you allowing 'worst-case scenario' thinking to prevent you from experiencing intimacy?"]
 notMeanings: ["It does not mean that your fears are a premonition of an actual breakup or betrayal.","It does not mean that your partner is intentionally causing you pain or gaslighting you.","It does not mean that the relationship is objectively doomed; it reflects your state of mind, not external fate."]

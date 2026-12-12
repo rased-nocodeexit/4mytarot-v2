@@ -1,5 +1,6 @@
 ---
 title: Eight of Swords Tarot Decision: Yes or No When Stuck
+modified: 2026-12-09
 metaDescription: In a tarot decision, the Eight of Swords means not yet, until fear loosens. See the yes or no answer, upright and reversed meanings and how to break free.
 reflectionQuestions: ["Which of the obstacles I see are confirmed facts, and which are assumptions I have never tested?", "What would I choose if I were not afraid of how others might react?", "Where am I waiting for someone else to rescue me from this decision?", "What is one small step that would prove to me I am freer than I feel?"]
 notMeanings: ["It does not mean you are truly trapped or have no options.", "It does not mean you are weak or to blame for feeling stuck.", "It does not mean you must make a huge leap immediately to prove you are free."]

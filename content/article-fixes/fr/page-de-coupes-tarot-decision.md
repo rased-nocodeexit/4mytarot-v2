@@ -1,5 +1,6 @@
 ---
 title: Page de Coupes tarot décision : oui ou non et intuition
+modified: 2026-12-09
 metaDescription: Page de Coupes au tarot pour une décision : oui ou non, sens à l'endroit et à l'envers, et conseils pour choisir en écoutant ton intuition.
 reflectionQuestions: ["Que me dit mon intuition quand j'imagine chacune des options, avant que ma tête ne prenne le relais ?", "Quel message, rêve ou coïncidence récente pourrait éclairer ce choix ?", "Est-ce que je décide par envie sincère ou pour fuir une émotion inconfortable ?", "Quelle option nourrirait ma créativité et ma sensibilité sur le long terme ?"]
 notMeanings: ["Le Page de Coupes ne signifie pas que tu dois décider sur un coup de tête sans rien vérifier.", "Il ne signifie pas que ta décision est naïve ou vouée à l'échec parce qu'elle vient du cœur.", "Il ne signifie pas que quelqu'un d'autre doit choisir à ta place."]

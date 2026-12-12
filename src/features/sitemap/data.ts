@@ -10,8 +10,10 @@ import { chineseHoroscope2027 } from '@core/data/chineseHoroscope2027'
 import { DAILY_CACHE_LIFE, SIGN_PROFILES_MODIFIED } from '@/features/astro/shared'
 import { LOCALES, type Locale } from '@/routes/locales'
 import { enumerateStaticRoutes, href, type Route } from '@/routes/registry'
-import { TAGS } from '@/server/content'
+import { isIndexableArticle } from '@/features/tarot-content/articleOverrides'
+import { TAGS, articleFixDates } from '@/server/content'
 import { absoluteUrl } from '@/seo/site'
+import { LONGFORM_MODIFIED, codeContentModified, newestDate } from './contentDates'
 import {
   blogEntries,
   dbEntries,
@@ -71,11 +73,13 @@ async function mainPart(): Promise<SitemapEntry[]> {
       .sort({ publishedAt: -1 })
       .toArray(),
   ])
+  // CMS edit date or the last content release in the code, whichever is newer (./contentDates).
   const statics = staticRouteEntries(ROUTES_BY_LOCALE, 'main', absoluteUrl, (route, locale) => {
     const pageKey = CMS_PAGE_KEY[route.key]
-    return pageKey ? dates[`${pageKey}:${locale}`] : undefined
+    return newestDate(pageKey ? dates[`${pageKey}:${locale}`] : undefined, codeContentModified(route, locale))
   })
-  return [...statics, ...guideEntries(guides, absoluteUrl), ...blogEntries(posts, absoluteUrl)]
+  const guideDate = (locale: Locale, updatedAt: Date | string) => newestDate(isoDate(updatedAt), LONGFORM_MODIFIED.guides[locale])!
+  return [...statics, ...guideEntries(guides, absoluteUrl, guideDate), ...blogEntries(posts, absoluteUrl)]
 }
 
 async function lexiconPart(): Promise<SitemapEntry[]> {
@@ -89,7 +93,15 @@ async function lexiconPart(): Promise<SitemapEntry[]> {
     .sort({ cardId: 1 })
     .toArray()
   return dbEntries(
-    docs.map((d) => ({ group: String(d.cardId), locale: d.lang, path: href(d.lang, { key: 'lexiconEntry', slug: d.slug }), isPublished: d.isPublished, indexable: d.indexable, updatedAt: d.updatedAt })),
+    docs.map((d) => ({
+      group: String(d.cardId),
+      locale: d.lang,
+      path: href(d.lang, { key: 'lexiconEntry', slug: d.slug }),
+      isPublished: d.isPublished,
+      indexable: d.indexable,
+      // The page also shows the card's Markdown deep dive (content/cards): its edits count too.
+      updatedAt: newestDate(isoDate(d.updatedAt), LONGFORM_MODIFIED.cards[d.lang])!,
+    })),
     absoluteUrl,
   )
 }
@@ -104,14 +116,16 @@ async function articlesPart(): Promise<SitemapEntry[]> {
     .find({}, { projection: { cardId: 1, context: 1, lang: 1, slug: 1, isPublished: 1, indexable: 1, updatedAt: 1 } })
     .sort({ cardId: 1, context: 1 })
     .toArray()
+  const fixDates = Object.fromEntries(await Promise.all(LOCALES.map(async (l) => [l, await articleFixDates(l)] as const))) as Record<Locale, Record<string, string>>
   return dbEntries(
     docs.map((d) => ({
       group: `${d.cardId}:${d.context}`,
       locale: d.lang,
       path: href(d.lang, { key: 'cardArticle', slug: d.slug }),
       isPublished: d.isPublished,
-      indexable: d.indexable,
-      updatedAt: d.updatedAt,
+      // The repo's indexing decisions and reviewed rewrites (src/features/tarot-content/articleOverrides.ts).
+      indexable: isIndexableArticle(d.lang, d.slug, d.indexable),
+      updatedAt: newestDate(isoDate(d.updatedAt), fixDates[d.lang]?.[d.slug])!,
     })),
     absoluteUrl,
   )
@@ -125,24 +139,30 @@ async function astroPart(): Promise<SitemapEntry[]> {
   // Sign profiles are static texts dated by SIGN_PROFILES_MODIFIED; daily pages change every day,
   // weekly and life-area texts with the week (v1 sitemap function); yearly and monthly horoscopes
   // carry the edit date of their texts.
-  return staticRouteEntries(routes, 'astro', absoluteUrl, (route, locale) => {
-    if (route.key === 'dailyHoroscopeSign') return day
-    if (route.key === 'weeklyHoroscopeSign' || route.key === 'lifeAreaHoroscope') return monday
+  return staticRouteEntries(routes, 'astro', absoluteUrl, (route, locale) => astroLastmod(route, locale, day, monday, year))
+}
+
+/** Dated pages keep their own rhythm; everything else gets its last content release (./contentDates). */
+function astroLastmod(route: Route, locale: Locale, day: string, monday: string, year: number): string | undefined {
+  if (route.key === 'dailyHoroscopeSign') return day
+  if (route.key === 'weeklyHoroscopeSign' || route.key === 'lifeAreaHoroscope') return monday
+  if (route.key === 'yearlyHoroscope' || route.key === 'yearlyHoroscopeSign') {
+    const modified = yearlyTextsModified(locale, route.year)
+    return modified ? isoDate(modified) : undefined
+  }
+  if (route.key === 'monthlyHoroscope' || route.key === 'monthlyHoroscopeSign') {
+    // The issue shown today (year-free URL): its last editorial change.
+    const issue = monthlyIssueAt(locale, new Date(`${day}T12:00:00Z`))
+    return issue ? isoDate(issue.modified) : undefined
+  }
+  const code = codeContentModified(route, locale)
+  if (route.key === 'chineseSign') {
     // German animal pages carry the 2027 texts (Year of the Fire Goat) from November 2026.
     const chinese2027 = year <= 2027 ? chineseHoroscope2027(locale)?.modified : undefined
-    if (route.key === 'chineseSign' && chinese2027 && chinese2027 > SIGN_PROFILES_MODIFIED) return isoDate(chinese2027)
-    if (route.key === 'westernSign' || route.key === 'chineseSign') return isoDate(SIGN_PROFILES_MODIFIED)
-    if (route.key === 'yearlyHoroscope' || route.key === 'yearlyHoroscopeSign') {
-      const modified = yearlyTextsModified(locale, route.year)
-      return modified ? isoDate(modified) : undefined
-    }
-    if (route.key === 'monthlyHoroscope' || route.key === 'monthlyHoroscopeSign') {
-      // The issue shown today (year-free URL): its last editorial change.
-      const issue = monthlyIssueAt(locale, new Date(`${day}T12:00:00Z`))
-      return issue ? isoDate(issue.modified) : undefined
-    }
-    return undefined
-  })
+    return newestDate(isoDate(SIGN_PROFILES_MODIFIED), chinese2027 ? isoDate(chinese2027) : undefined, code)
+  }
+  if (route.key === 'westernSign') return newestDate(isoDate(SIGN_PROFILES_MODIFIED), code)
+  return code
 }
 
 export function sitemapPart(part: SitemapPart): Promise<SitemapEntry[]> {

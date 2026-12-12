@@ -1,5 +1,6 @@
 ---
 title: Deux de Bâtons tarot travail : planifier ton expansion
+modified: 2026-12-09
 metaDescription: Deux de Bâtons au tarot dans le travail : vision, planification et expansion de carrière. Sens à l'endroit et à l'envers pour ton emploi et tes finances.
 reflectionQuestions: ["Où te vois-tu professionnellement dans trois ans, concrètement ?", "Quelle option de carrière écartes-tu par peur plutôt que par manque d'intérêt ?", "De quelles alliances ou de quel partenaire aurais-tu besoin pour passer à l'étape suivante ?", "Quelle petite action pourrait transformer ton plan en premier pas réel cette semaine ?"]
 notMeanings: ["Le Deux de Bâtons ne signifie pas que le succès est déjà acquis.", "Il n'oblige pas à tout quitter du jour au lendemain pour partir à l'étranger.", "Il ne parle pas d'indécision paralysante, mais d'un choix à préparer."]

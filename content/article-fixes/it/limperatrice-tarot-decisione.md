@@ -1,5 +1,6 @@
 ---
 title: L'Imperatrice nei tarocchi: sì o no nelle decisioni
+modified: 2026-12-09
 metaDescription: L'Imperatrice nei tarocchi per le decisioni: risposta sì o no, significato dritto e rovesciato e come scegliere ciò che può davvero crescere.
 reflectionQuestions: ["Quale delle opzioni che hai davanti ti fa sentire più viva e nutrita, e quale ti svuota?", "Che cosa stai già coltivando da tempo che questa scelta potrebbe finalmente far fiorire?", "Stai decidendo per paura di perdere qualcosa o per il desiderio di far crescere qualcosa?", "Di quanto tempo ha bisogno questa decisione per maturare, se smetti di metterle fretta?"]
 notMeanings: ["Non significa che la scelta giusta arriverà senza alcun impegno da parte tua.", "Non significa che devi decidere in base a ciò che è più comodo per gli altri.", "Non significa una promessa di guadagno o di successo garantito."]

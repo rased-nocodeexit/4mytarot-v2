@@ -1,5 +1,6 @@
 ---
 title: Quatre de Pentacles tarot travail : sécurité ou stagnation
+modified: 2026-12-09
 metaDescription: Quatre de Pentacles au tarot dans le travail : sécurité, contrôle et risque de stagnation. Sens à l'endroit et à l'envers pour ta carrière et ton argent.
 reflectionQuestions: ["Qu'est-ce que tu protèges vraiment dans ton travail : ta sécurité, ton statut ou ta peur du changement ?", "Quand as-tu appris quelque chose de nouveau au travail pour la dernière fois ?", "Quelle tâche pourrais-tu déléguer si tu faisais un peu plus confiance à ton équipe ?", "Quel risque mesuré pourrais-tu prendre sans mettre en danger ce que tu as construit ?"]
 notMeanings: ["Le Quatre de Pentacles ne signifie pas que tu es avare ou égoïste.", "Il n'annonce pas une perte d'emploi ou une ruine financière.", "Il ne te reproche pas de vouloir de la stabilité."]

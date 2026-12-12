@@ -1,5 +1,6 @@
 ---
 title: The Lovers Tarot Decision: Yes or No and Choosing by Values
+modified: 2026-12-09
 metaDescription: In a tarot decision, The Lovers marks a choice that tests your values. See the yes or no answer, upright and reversed meanings, and practical advice.
 reflectionQuestions: ["Which of my core values is really at stake in this decision?", "If nobody else had an opinion, which option would I choose?", "Where do my heart and my head agree, and where do they pull apart?", "What would I need to accept or give up to fully commit to one path?"]
 notMeanings: ["It does not mean your decision is only about romance; it covers any choice rooted in your values.", "It does not mean there is one perfect option with no trade-offs.", "It does not mean you should follow your feelings and ignore practical reasoning."]

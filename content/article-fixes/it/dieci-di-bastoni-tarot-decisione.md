@@ -1,5 +1,6 @@
 ---
 title: Dieci di Bastoni nei tarocchi: sì o no nelle decisioni
+modified: 2026-12-09
 metaDescription: Dieci di Bastoni nei tarocchi per le decisioni: sì o no, significato dritto e rovesciato, scelte tipiche e come alleggerire il carico.
 reflectionQuestions: ["Quale di questi pesi ho scelto davvero e quale porto solo per abitudine o senso del dovere?", "Se questa decisione aggiungesse un altro impegno, cosa dovrei togliere per non crollare?", "A chi potrei chiedere aiuto o delegare una parte del lavoro, e cosa mi trattiene dal farlo?", "Come cambierebbe la mia scelta se la prendessi da riposato invece che da esausto?"]
 notMeanings: ["Non significa che devi rinunciare a tutto: ti chiede di scegliere quali pesi portare.", "Non indica fallimento: l'obiettivo è vicino, è il modo di arrivarci che va rivisto.", "Non è un invito a stringere i denti a ogni costo: la resistenza ha un limite."]

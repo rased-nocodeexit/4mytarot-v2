@@ -1,5 +1,6 @@
 ---
 title: La Emperatriz en el tarot: decisiones, sí o no y consejo
+modified: 2026-12-09
 metaDescription: La Emperatriz en el tarot de decisiones: su tendencia de sí o no, qué indica al derecho e invertida y cómo elegir el camino que te deja crecer.
 reflectionQuestions: ["¿Cuál de mis opciones me da más vida cuando la imagino dentro de un año?", "¿Estoy decidiendo desde la sensación de abundancia o desde el miedo a que no haya suficiente?", "¿Qué necesito para cuidarme antes de dar este paso?", "¿Qué proyecto o vínculo merece el tiempo de gestación que todavía no le he dado?"]
 notMeanings: ["No significa que debas decir que sí a todo lo que te ofrecen.", "No indica una decisión impulsiva: la Emperatriz elige lo que puede crecer con calma.", "No habla solo de maternidad: su fertilidad incluye ideas, proyectos y vínculos."]

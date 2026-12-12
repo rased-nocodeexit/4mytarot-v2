@@ -1,5 +1,6 @@
 ---
 title: L'Imperatrice nei tarocchi: lavoro, carriera e significato
+modified: 2026-12-09
 metaDescription: L'Imperatrice nei tarocchi per il lavoro: progetti che maturano, creatività, colleghi, denaro e il significato rovesciato per la tua carriera.
 reflectionQuestions: ["Quale progetto professionale sto nutrendo davvero, e quale invece sto solo spingendo per impazienza?", "In che modo il mio lavoro potrebbe diventare più creativo e meno forzato nei prossimi mesi?", "Sto ricevendo per il mio lavoro un riconoscimento proporzionato a ciò che do?", "Di cosa avrei bisogno per sentirmi di nuovo fertile di idee in ufficio o nella mia attività?"]
 notMeanings: ["Non significa che il successo arriverà senza impegno: il raccolto richiede cura costante.", "Non indica per forza una gravidanza o un congedo: nel lavoro parla di progetti che crescono.", "Non promette un aumento o una cifra precisa: segnala un terreno favorevole, non una garanzia."]

@@ -1,5 +1,6 @@
 ---
 title: Asaların Şövalyesi Tarot Karar Anlamı – Evet mi Hayır mı?
+modified: 2026-12-09
 metaDescription: Asaların Şövalyesi tarot karar anlamı, evet mi hayır mı, tutku ve cesaretle verilen kararlar, dürtüsellik riski ve ters kart yorumu.
 reflectionQuestions: ["Bu seçenek beni gerçekten heyecanlandırıyor mu, yoksa sadece mevcut durumdan kaçmak mı istiyorum?", "Kararımı verdikten sonra atabileceğim ilk somut adım ne?", "Tutkumu kontrol altında tutmak için kendime hangi sınırları koyabilirim?", "Cesaret göstermekten beni alıkoyan asıl korku ne?"]
 notMeanings: ["Asaların Şövalyesi, hiç düşünmeden her şeye atılman gerektiği anlamına gelmez.", "Her kararın mutlaka başarıyla sonuçlanacağının garantisi değildir.", "Sabır ve planlama gerektiren işleri küçümsemen gerektiği anlamına gelmez."]

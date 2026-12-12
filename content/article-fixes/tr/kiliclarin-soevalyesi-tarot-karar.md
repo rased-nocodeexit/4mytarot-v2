@@ -1,5 +1,6 @@
 ---
 title: Kılıçların Şövalyesi Tarot Karar Anlamı – Evet mi Hayır mı?
+modified: 2026-12-09
 metaDescription: Kılıçların Şövalyesi tarot karar anlamı, evet mi hayır mı, hızlı ve kararlı eylem, acelecilik riski ve ters Kılıçların Şövalyesi yorumu.
 reflectionQuestions: ["Bu kararda gerçekten eksik olan bilgi ne, yoksa sadece cesaret mi eksik?", "Hedefimi tek bir cümleyle nasıl ifade ederim?", "Hızlı hareket ederken kimi ya da neyi gözden kaçırabilirim?", "Sözlerim ve tonum kararımı destekliyor mu, yoksa ona zarar mı veriyor?"]
 notMeanings: ["Kılıçların Şövalyesi, başkalarının duygularını tamamen yok sayman gerektiği anlamına gelmez.", "Hiç bilgi toplamadan körü körüne atılman gerektiği anlamına gelmez.", "Hızlı verilen her kararın mutlaka doğru çıkacağının garantisi değildir."]

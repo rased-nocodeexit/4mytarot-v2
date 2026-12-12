@@ -1,5 +1,6 @@
 ---
 title: Two of Wands Tarot Decision: Yes or No and Next Steps
+modified: 2026-12-09
 metaDescription: In a tarot decision, the Two of Wands leans toward yes when you plan and act. Learn the yes or no answer, upright and reversed meanings and how to choose.
 reflectionQuestions: ["Am I holding on to something only because it feels safe, even though it no longer excites me?", "Which goal both thrills and scares me, and what does that tell me?", "Have I gathered enough information to choose, or am I using research to avoid deciding?", "What is the smallest first step I could take this week toward the option I prefer?"]
 notMeanings: ["It does not mean you must make a reckless leap without any preparation.", "It does not mean you have to settle for the safe option just because it is familiar.", "It does not mean the decision is already made for you by fate."]

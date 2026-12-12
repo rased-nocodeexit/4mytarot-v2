@@ -1,5 +1,6 @@
 ---
 title: Ace of Wands Tarot Decision: Yes or No for a New Start
+modified: 2026-12-09
 metaDescription: In a tarot decision, the Ace of Wands is a strong yes to a fresh start. Read its upright and reversed meanings and how to act on the spark.
 reflectionQuestions: ["Which option makes me feel more energized when I picture myself starting it tomorrow?", "Is this a lasting passion or a short burst of excitement, and how can I tell the difference?", "What fear is telling me to wait, and is that fear based on real risk?", "What is one small step I could take within the next two days to test this idea?"]
 notMeanings: ["It does not mean your idea is already finished or guaranteed to succeed.", "It does not mean you should jump into everything that excites you without a plan.", "It does not mean you need to quit your current life overnight to follow the spark."]

@@ -1,5 +1,6 @@
 ---
 title: Kılıçların Dokuzlusu Tarot Aşk Anlamı: Kaygı ve Duygular
+modified: 2026-12-09
 metaDescription: Kılıçların Dokuzlusu tarot aşk anlamı: ilişkide kaygı, bekarlar için korkular, karşı tarafın duyguları ve ters yorum. Endişeyle baş etme önerileri burada.
 reflectionQuestions: ["İlişkimle ilgili en büyük korkumun somut bir kanıtı var mı, yoksa zihnimin kurduğu bir senaryo mu?", "Geceleri aklımı kurcalayan düşünceyi partnerimle ya da güvendiğim biriyle hiç paylaştım mı?", "Geçmiş bir ilişkiden kalan hangi yara bugünkü kaygılarımı besliyor?", "Kendimi sevilmeye değer hissetmek için başkasının onayına ne kadar ihtiyaç duyuyorum?"]
 notMeanings: ["İlişkinin kesinlikle biteceği ya da partnerinin seni aldattığı anlamına gelmez.", "Hissettiğin kaygının önemsiz olduğu veya yok sayılması gerektiği anlamına gelmez.", "Aşkta mutsuz olmaya mahkum olduğun anlamına gelmez."]

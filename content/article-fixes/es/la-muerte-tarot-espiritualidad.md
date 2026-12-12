@@ -1,5 +1,6 @@
 ---
 title: La Muerte en el tarot: espiritualidad y renacimiento
+modified: 2026-12-09
 metaDescription: La Muerte en el tarot y la espiritualidad: el final simbólico del ego, su significado invertido y una práctica para soltar lo que ya no te sostiene.
 reflectionQuestions: ["¿Qué creencia sobre mí mismo estoy defendiendo aunque ya no me represente?", "¿A qué identidad espiritual me aferro por miedo a quedarme sin suelo?", "¿Qué espacio quiero dejar libre cuando suelte este apego?", "¿Cómo trato a la parte de mí que tiene miedo al cambio?"]
 notMeanings: ["No anuncia una muerte física ni un peligro para tu salud.", "No es un castigo espiritual, sino una poda que prepara un nuevo crecimiento.", "No significa que tengas que renunciar a toda tu fe o práctica de golpe."]

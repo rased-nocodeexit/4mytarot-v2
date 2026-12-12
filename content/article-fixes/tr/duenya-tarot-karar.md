@@ -1,5 +1,6 @@
 ---
 title: Dünya Tarot Kartı Karar Anlamı: Tamamlanma ve Başarı
+modified: 2026-12-09
 metaDescription: Dünya tarot kartı bir karar sorusunda ne anlatır? Tamamlanma, başarı, ters Dünya ve iş ya da aşk kararları için düşünme soruları bu rehberde.
 ---
 # Dünya Tarot Kartı: Karar Süreçlerinde Zirveye Ulaşmak
