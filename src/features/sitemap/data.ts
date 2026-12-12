@@ -1,7 +1,7 @@
 import 'server-only'
 import { cacheLife, cacheTag } from 'next/cache'
 import { getCardImage } from '@core/data/tarotCardImages'
-import { monthlyIssueAt } from '@core/data/monthlyHoroscope'
+import { monthlyIssueAt, monthlyIssueShownModified } from '@core/data/monthlyHoroscope'
 import { yearlyTextsModified } from '@core/data/yearlyHoroscopeContent'
 import { getDb } from '@/db/client'
 import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent } from '@/db/schemas/content'
@@ -151,9 +151,9 @@ function astroLastmod(route: Route, locale: Locale, day: string, monday: string,
     return modified ? isoDate(modified) : undefined
   }
   if (route.key === 'monthlyHoroscope' || route.key === 'monthlyHoroscopeSign') {
-    // The issue shown today (year-free URL): its last editorial change.
+    // The issue shown today (year-free URL): its last editorial change, or the day it went live.
     const issue = monthlyIssueAt(locale, new Date(`${day}T12:00:00Z`))
-    return issue ? isoDate(issue.modified) : undefined
+    return issue ? isoDate(monthlyIssueShownModified(locale, issue)) : undefined
   }
   const code = codeContentModified(route, locale)
   if (route.key === 'chineseSign') {
