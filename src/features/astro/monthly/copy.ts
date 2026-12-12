@@ -77,8 +77,9 @@ const MONTHS_DE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli',
 const Y = yearlyCopy('de')!
 const inSign = (s: SignKey) => Y.inSign[s]
 const body = (b: SkyBody) => (b === 'sun' ? 'Sonne' : Y.planets[b])
-/** "in den Steinbock", "in die Jungfrau" (where a planet moves to). */
-const intoSign = (s: SignKey) => inSign(s).replace(/^im /, 'in den ').replace(/^in der /, 'in die ')
+/** "in den Steinbock", "in die Jungfrau", "in die Fische" (where a planet moves to). */
+const intoSign = (s: SignKey) =>
+  s === 'pisces' ? 'in die Fische' : s === 'gemini' ? 'in die Zwillinge' : inSign(s).replace(/^im /, 'in den ').replace(/^in der /, 'in die ')
 
 const DE: MonthlyCopy = {
   monthName: (m) => MONTHS_DE[m - 1],

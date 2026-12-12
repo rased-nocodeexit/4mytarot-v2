@@ -54,7 +54,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default async function MonthlyHoroscopeHubPage(props: Props) {
-  const { locale, copy, issue, current } = await resolve(props)
+  const { locale, copy, issue, modified, current } = await resolve(props)
   const [{ t }, sky] = await Promise.all([getTranslator(locale), getMonthSky(issue.year, issue.month)])
   const intl = intlLocale(locale)
   const url = href(locale, { key: 'monthlyHoroscope' })
@@ -165,7 +165,7 @@ export default async function MonthlyHoroscopeHubPage(props: Props) {
           description: copy.hubMetaDescription(issue.year, issue.month),
           inLanguage: locale,
           datePublished: issue.published.toISOString(),
-          dateModified: issue.modified.toISOString(),
+          dateModified: modified.toISOString(),
         }}
       />
     </Container>

@@ -5,7 +5,16 @@
  * market (keyword, informal address, no German left, the site's own sign names).
  */
 import { describe, expect, it } from 'vitest'
-import { monthKey, monthlyIssue, monthlyIssueAt, monthlyIssueKey, monthlyIssueKeys, zurichMonth, type MonthlyIssue } from '@core/data/monthlyHoroscope'
+import {
+  monthKey,
+  monthlyIssue,
+  monthlyIssueAt,
+  monthlyIssueKey,
+  monthlyIssueKeys,
+  monthlyIssueShownModified,
+  zurichMonth,
+  type MonthlyIssue,
+} from '@core/data/monthlyHoroscope'
 import { ZODIAC_ORDER } from '@core/lib/astroDay'
 import { WESTERN_SIGN_NAMES } from '@/routes/astro'
 import { MONTHLY_HOROSCOPE_SEGMENT } from '@/routes/monthly'
@@ -171,6 +180,35 @@ describe('issue selection', () => {
     const modified = (locale: Locale) => monthlyIssueAt(locale, new Date('2026-12-28T10:00:00Z'))!.modified.toISOString().slice(0, 10)
     expect(modified('de')).toBe('2026-12-09')
     for (const locale of LOCALES.filter((l) => l !== 'de')) expect(modified(locale), locale).toBe('2026-12-12')
+  })
+
+  it('switches every language to the February issue at midnight Swiss time on 1 February', () => {
+    for (const locale of LOCALES) {
+      expect(monthlyIssueAt(locale, new Date('2027-01-31T22:59:00Z'))?.key, locale).toBe('2027-01')
+      expect(monthlyIssueAt(locale, new Date('2027-01-31T23:00:00Z'))?.key, locale).toBe('2027-02')
+      expect(monthlyIssueAt(locale, new Date('2027-02-28T12:00:00Z'))?.key, locale).toBe('2027-02')
+    }
+  })
+
+  it('dates the shown content by the day it went live, not the day it was written (sitemap lastmod, dateModified)', () => {
+    const shown = (locale: Locale, iso: string) => {
+      const issue = monthlyIssueAt(locale, new Date(iso))!
+      return monthlyIssueShownModified(locale, issue).toISOString().slice(0, 10)
+    }
+    for (const locale of LOCALES) {
+      const january = monthlyIssue(locale, '2027-01')!
+      const february = monthlyIssue(locale, '2027-02')!
+      // Both issues were written in December; February goes live on 1 February.
+      expect(february.modified < new Date('2027-02-01T00:00:00Z'), locale).toBe(true)
+      // The first issue is shown (early) from the day it went online: its own date, also in December.
+      expect(shown(locale, '2026-12-28T10:00:00Z'), locale).toBe(january.modified.toISOString().slice(0, 10))
+      expect(shown(locale, '2027-01-31T22:59:00Z'), locale).toBe(january.modified.toISOString().slice(0, 10))
+      expect(shown(locale, '2027-01-31T23:00:00Z'), locale).toBe('2027-02-01')
+      expect(shown(locale, '2027-02-20T12:00:00Z'), locale).toBe('2027-02-01')
+      // A correction after the 1st moves the date on.
+      const corrected = { ...february, modified: new Date('2027-02-10T00:00:00Z') }
+      expect(monthlyIssueShownModified(locale, corrected).toISOString().slice(0, 10), locale).toBe('2027-02-10')
+    }
   })
 
   it('has monthly pages, copy and the same issues in all six languages', () => {
@@ -405,6 +443,57 @@ describe('page copy', () => {
       expect(c.monthName(1)).toBe(monthName(locale, 1))
     })
   }
+})
+
+describe('computed sky of February 2027', () => {
+  const sky = monthSky(2027, 2)
+
+  it('finds the phases, ingresses and stations (Zurich time), with "in die Fische"', () => {
+    expect(skyRows(sky, monthlyCopy('de')!, 'de-DE').map((r) => `${r.when} ${r.what}`)).toEqual([
+      '1. Februar, 02:26 Merkur wechselt in die Fische',
+      '3. Februar, 15:30 Venus wechselt in den Steinbock',
+      '6. Februar, 16:56 Neumond im Wassermann',
+      '8. Februar, 13:23 Uranus wird wieder direktläufig (1° Zwillinge)',
+      '9. Februar, 18:35 Merkur wird rückläufig (5° Fische)',
+      '14. Februar, 08:59 Zunehmender Halbmond im Stier',
+      '18. Februar, 13:17 Merkur wechselt in den Wassermann',
+      '18. Februar, 22:33 Sonne wechselt in die Fische',
+      '21. Februar, 00:24 Vollmond in der Jungfrau',
+      '21. Februar, 15:15 Mars wechselt in den Löwen',
+      '28. Februar, 06:17 Abnehmender Halbmond im Schützen',
+    ])
+    expect(monthlyCopy('de')!.ingress('uranus', 'gemini')).toBe('Uranus wechselt in die Zwillinge')
+    expect(skyRows(sky, monthlyCopy('en')!, 'en').map((r) => r.what)).toEqual([
+      'Mercury enters Pisces',
+      'Venus enters Capricorn',
+      'New Moon in Aquarius',
+      'Uranus turns direct (1° Gemini)',
+      'Mercury turns retrograde (5° Pisces)',
+      'First Quarter Moon in Taurus',
+      'Mercury enters Aquarius',
+      'Sun enters Pisces',
+      'Full Moon in Virgo',
+      'Mars enters Leo',
+      'Last Quarter Moon in Sagittarius',
+    ])
+  })
+
+  it('lists Mercury retrograde and the periods carried over from January', () => {
+    expect(backgroundRows(sky, monthlyCopy('de')!, 'de-DE')).toEqual([
+      { what: 'Merkur rückläufig im Wassermann', when: 'ab 9. Februar, bis 3. März' },
+      { what: 'Mars rückläufig in der Jungfrau', when: 'seit 10. Januar, bis 1. April' },
+      { what: 'Jupiter rückläufig im Löwen', when: 'seit 13. Dezember 2026, bis 13. April' },
+      { what: 'Saturn im Widder', when: null },
+      { what: 'Uranus rückläufig in den Zwillingen', when: 'seit 10. September 2026, bis 8. Februar' },
+      { what: 'Neptun im Widder', when: null },
+      { what: 'Pluto im Wassermann', when: null },
+    ])
+  })
+
+  it('knows the Moon in each sign', () => {
+    expect([...moonDaysIn(sky, 'aries')]).toEqual(['2027-02-10', '2027-02-11', '2027-02-12'])
+    expect([...moonDaysIn(sky, 'sagittarius')]).toEqual(['2027-02-01', '2027-02-02', '2027-02-27', '2027-02-28'])
+  })
 })
 
 describe('computed sky of January 2027', () => {

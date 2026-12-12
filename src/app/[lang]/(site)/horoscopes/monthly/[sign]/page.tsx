@@ -53,7 +53,7 @@ async function resolve(props: Props) {
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
-  const { locale, sign, title, text, issue } = await resolve(props)
+  const { locale, sign, title, text, issue, modified } = await resolve(props)
   return pageMetadata({
     locale,
     route: { key: 'monthlyHoroscopeSign', sign },
@@ -61,13 +61,13 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     description: text.description,
     type: 'article',
     publishedTime: issue.published,
-    modifiedTime: issue.modified,
+    modifiedTime: modified,
     image: astroOgImage('horoscope', title),
   })
 }
 
 export default async function MonthlyHoroscopeSignPage(props: Props) {
-  const { locale, sign, copy, t, signName, text, title, issue, current } = await resolve(props)
+  const { locale, sign, copy, t, signName, text, title, issue, modified, current } = await resolve(props)
   const data = signData(sign)
   const url = href(locale, { key: 'monthlyHoroscopeSign', sign })
   const hub = href(locale, { key: 'monthlyHoroscope' })
@@ -186,7 +186,7 @@ export default async function MonthlyHoroscopeSignPage(props: Props) {
             locale,
             image: astroOgImage('horoscope', title).url,
             datePublished: issue.published,
-            dateModified: issue.modified,
+            dateModified: modified,
             section: copy.hubTitle(issue.year, issue.month),
           }),
           about: { '@type': 'Thing', name: signName },
