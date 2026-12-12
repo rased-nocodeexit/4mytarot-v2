@@ -1,6 +1,6 @@
 /**
- * Monthly horoscope of one sign (/de/horoskope/monat/widder/): the current issue's overview,
- * love, career and money, wellbeing and the key days of the month for this sign. The URL has no
+ * Monthly horoscope of one sign (/de/horoskope/monat/widder/, /en/horoscopes/monthly/aries/, …):
+ * the current issue's overview, love, career and money, wellbeing and the key days of the month for this sign. The URL has no
  * month; the issue is the one of the current Zurich month (or the nearest written one, see
  * @core/data/monthlyHoroscope), read through currentMonthlyIssue() with a short cacheLife.
  */

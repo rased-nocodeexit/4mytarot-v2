@@ -260,7 +260,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
     { id: 'signs', title: l.signs, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'westernSign', sign: s }, sign(s))) },
     { id: 'daily', title: l.daily, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'dailyHoroscopeSign', sign: s }, `${l.daily} ${sign(s)}`)) },
     { id: 'weekly', title: l.weekly, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'weeklyHoroscopeSign', sign: s }, `${l.weekly} ${sign(s)}`)) },
-    // Monthly horoscope: year-free URLs, only in languages with written issues (German so far).
+    // Monthly horoscope: year-free URLs, in every language with written issues (all six).
     ...(() => {
       const mc = monthlyCopy(locale)
       const hub = hrefOrNull(locale, { key: 'monthlyHoroscope' })

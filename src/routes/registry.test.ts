@@ -52,7 +52,7 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     'moonCalendarYear', 'fullMoon',
     // Keyword research 2026-12, idea 8: the Lebenszahl calculator (German only).
     'lifePathNumber',
-    // Keyword research 2026-12, idea 6: the monthly horoscope (German, year-free URLs).
+    // Keyword research 2026-12, idea 6: the monthly horoscope (all six languages, year-free URLs).
     'monthlyHoroscope', 'monthlyHoroscopeSign',
   ])
 
@@ -355,12 +355,22 @@ describe('Lebenszahl calculator (new in v2, German only)', () => {
   })
 })
 
-describe('monthly horoscopes (new in v2, German only, year-free URLs)', () => {
-  it('builds /de/horoskope/monat/ and the sign pages, and rewrites them to the horoscopes/month folder', () => {
+describe('monthly horoscopes (new in v2, all six languages, year-free URLs)', () => {
+  const HUBS = {
+    de: '/de/horoskope/monat/',
+    en: '/en/horoscopes/monthly/',
+    fr: '/fr/horoscopes/mois/',
+    it: '/it/oroscopi/mese/',
+    es: '/es/horoscopos/mensual/',
+    tr: '/tr/burclar/aylik/',
+  } as const
+  const SAGITTARIUS = { de: 'schuetze', en: 'sagittarius', fr: 'sagittaire', it: 'sagittario', es: 'sagitario', tr: 'yay' } as const
+
+  it('builds /de/horoskope/monat/ and the sign pages, and rewrites them to the horoscopes/monthly folder', () => {
     expect(href('de', { key: 'monthlyHoroscope' })).toBe('/de/horoskope/monat/')
     expect(href('de', { key: 'monthlyHoroscopeSign', sign: 'leo' })).toBe('/de/horoskope/monat/loewe/')
-    expect(internalPath('de', { key: 'monthlyHoroscope' })).toBe('/de/horoscopes/month/')
-    expect(internalPath('de', { key: 'monthlyHoroscopeSign', sign: 'leo' })).toBe('/de/horoscopes/month/leo/')
+    expect(internalPath('de', { key: 'monthlyHoroscope' })).toBe('/de/horoscopes/monthly/')
+    expect(internalPath('de', { key: 'monthlyHoroscopeSign', sign: 'leo' })).toBe('/de/horoscopes/monthly/leo/')
     expect(resolvePath('/de/horoskope/monat/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'monthlyHoroscope' } })
     expect(resolvePath('/de/horoskope/monat/schuetze/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'monthlyHoroscopeSign', sign: 'sagittarius' } })
     expect(resolvePath('/de/horoskope/monat/sagittarius/')).toEqual({ kind: 'redirect', location: '/de/horoskope/monat/schuetze/' })
@@ -369,16 +379,61 @@ describe('monthly horoscopes (new in v2, German only, year-free URLs)', () => {
     expect(routes.filter((r) => r.key === 'monthlyHoroscopeSign')).toHaveLength(12)
   })
 
-  it('keeps the life-area pages and answers 404 for other languages, unknown signs and the internal folder', () => {
+  it('builds the localised hub and sign URLs in every language, with the site’s sign slugs', () => {
+    for (const locale of LOCALES) {
+      const hub = HUBS[locale]
+      const sign = `${hub}${SAGITTARIUS[locale]}/`
+      expect(href(locale, { key: 'monthlyHoroscope' })).toBe(hub)
+      expect(href(locale, { key: 'monthlyHoroscopeSign', sign: 'sagittarius' })).toBe(sign)
+      // Same hub folder and sign slug as the weekly and daily horoscopes of that language.
+      expect(sign.replace(/[^/]+\/[^/]+\/$/, '')).toBe(href(locale, { key: 'horoscopesOverview' }))
+      expect(href(locale, { key: 'weeklyHoroscopeSign', sign: 'sagittarius' }).endsWith(`/${SAGITTARIUS[locale]}/`)).toBe(true)
+      expect(internalPath(locale, { key: 'monthlyHoroscopeSign', sign: 'sagittarius' })).toBe(`/${locale}/horoscopes/monthly/sagittarius/`)
+      expect(resolvePath(hub)).toEqual({ kind: 'route', locale, route: { key: 'monthlyHoroscope' } })
+      expect(resolvePath(sign)).toEqual({ kind: 'route', locale, route: { key: 'monthlyHoroscopeSign', sign: 'sagittarius' } })
+      const routes = enumerateStaticRoutes(locale)
+      expect(routes).toContainEqual({ key: 'monthlyHoroscope' })
+      expect(routes.filter((r) => r.key === 'monthlyHoroscopeSign')).toHaveLength(12)
+    }
+    expect(href('tr', { key: 'monthlyHoroscopeSign', sign: 'aries' })).toBe('/tr/burclar/aylik/koc/')
+    expect(href('fr', { key: 'monthlyHoroscopeSign', sign: 'aries' })).toBe('/fr/horoscopes/mois/belier/')
+  })
+
+  it('takes no URL of another page: every monthly URL is new and unique in its language', () => {
+    for (const locale of LOCALES) {
+      const all = enumerateStaticRoutes(locale).map((r) => href(locale, r))
+      expect(new Set(all).size, locale).toBe(all.length)
+      const monthly = enumerateStaticRoutes(locale).filter((r) => r.key === 'monthlyHoroscope' || r.key === 'monthlyHoroscopeSign').map((r) => href(locale, r))
+      expect(new Set(monthly).size).toBe(13)
+      for (const url of monthly) expect(V1_URLS.some((v1) => v1 === url || v1 === url.replace(/\/$/, '')), url).toBe(false)
+    }
+  })
+
+  it('keeps the life-area and existing pages and answers 404 for unknown signs and the internal folder', () => {
     expect(resolvePath('/de/horoskope/karriere/widder/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'lifeAreaHoroscope', area: 'career', sign: 'aries' } })
+    expect(resolvePath('/en/horoscopes/career/aries/')).toEqual({ kind: 'route', locale: 'en', route: { key: 'lifeAreaHoroscope', area: 'career', sign: 'aries' } })
+    expect(resolvePath('/tr/burclar/ask/koc/')).toEqual({ kind: 'route', locale: 'tr', route: { key: 'lifeAreaHoroscope', area: 'love', sign: 'aries' } })
+    expect(resolvePath('/fr/horoscopes/semaine/belier/')).toEqual({ kind: 'route', locale: 'fr', route: { key: 'weeklyHoroscopeSign', sign: 'aries' } })
     expect(resolvePath('/de/horoskope/monat/unbekannt/').kind).toBe('not-found')
     expect(resolvePath('/de/horoskope/monat/widder/extra/').kind).toBe('not-found')
+    expect(resolvePath('/de/horoskope/monthly/widder/').kind).toBe('not-found')
     expect(resolvePath('/de/horoskope/month/widder/').kind).toBe('not-found')
     expect(resolvePath('/en/horoscopes/month/aries/').kind).toBe('not-found')
-    for (const locale of LOCALES.filter((l) => l !== 'de')) {
-      expect(hrefOrNull(locale, { key: 'monthlyHoroscope' })).toBeNull()
-      expect(enumerateStaticRoutes(locale).some((r) => r.key === 'monthlyHoroscope' || r.key === 'monthlyHoroscopeSign')).toBe(false)
-    }
-    expect(alternates({ key: 'monthlyHoroscopeSign', sign: 'aries' })).toEqual([{ locale: 'de', href: '/de/horoskope/monat/widder/' }])
+    expect(resolvePath('/fr/horoscopes/monthly/belier/').kind).toBe('not-found')
+    expect(resolvePath('/es/horoscopos/mensual/escorpion/').kind).toBe('not-found')
+  })
+
+  it('redirects a sign slug of another language to the localised one', () => {
+    expect(resolvePath('/de/horoskope/monat/sagittarius/')).toEqual({ kind: 'redirect', location: '/de/horoskope/monat/schuetze/' })
+    expect(resolvePath('/fr/horoscopes/mois/aries/')).toEqual({ kind: 'redirect', location: '/fr/horoscopes/mois/belier/' })
+  })
+
+  it('lists all six languages as hreflang alternates of each other', () => {
+    expect(alternates({ key: 'monthlyHoroscope' })).toEqual(LOCALES.map((locale) => ({ locale, href: HUBS[locale] })))
+    const aries = alternates({ key: 'monthlyHoroscopeSign', sign: 'aries' })
+    expect(aries.map((a) => a.locale)).toEqual([...LOCALES])
+    expect(aries.find((a) => a.locale === 'de')!.href).toBe('/de/horoskope/monat/widder/')
+    expect(aries.find((a) => a.locale === 'it')!.href).toBe('/it/oroscopi/mese/ariete/')
+    for (const locale of LOCALES) expect(hrefOrNull(locale, { key: 'monthlyHoroscopeSign', sign: 'aries' })).not.toBeNull()
   })
 })

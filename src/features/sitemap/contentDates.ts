@@ -51,6 +51,8 @@ export const CONTENT_RELEASES: readonly Release[] = [
   { date: '2026-12-09', locales: ['de'], keys: ['lifePathNumber'], note: 'feb06a9: new Lebenszahl calculator' },
   { date: '2026-12-09', locales: ['de'], keys: ['chineseHoroscope'], note: '448e302 / 3853ccd: Chinese New Year table, Year of the Fire Goat' },
   { date: '2026-12-09', locales: NON_GERMAN, keys: ['chineseHoroscope', 'chineseZodiacComparison'], note: '9cdf69e: Chinese zodiac result texts rewritten' },
+  // The monthly pages themselves are dated by their issue (MonthlyIssue.modified, see data.ts).
+  { date: '2026-12-12', locales: NON_GERMAN, keys: ['horoscopesOverview'], note: 'seo/monthly-i18n: monthly horoscope section on the horoscope hub' },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */
