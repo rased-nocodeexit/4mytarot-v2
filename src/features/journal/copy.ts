@@ -353,7 +353,7 @@ export const JOURNAL_COPY: Record<Locale, JournalCopy> = {
       loading: 'Chargement…',
       loadError: 'Le miroir n’a pas pu être chargé.',
       footnote: 'Un miroir, pas une prédiction : les cartes qui reviennent montrent ce qui t’occupe en ce moment.',
-      suitNames: { major: 'Arcanes majeurs', wands: 'Bâtons', cups: 'Coupes', swords: 'Épées', pentacles: 'Pentacles' },
+      suitNames: { major: 'Arcanes majeurs', wands: 'Bâtons', cups: 'Coupes', swords: 'Épées', pentacles: 'Deniers' },
     },
   },
   tr: {

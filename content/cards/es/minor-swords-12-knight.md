@@ -54,6 +54,6 @@ Mucha gente lo teme por la espada en alto y el galope. La carta no predice una s
 
 Es una de las cartas que más se asocian con la rapidez, y por eso la pregunta es habitual. Más que fijar una fecha, describe un ritmo: situaciones que se mueven deprisa y piden reaccionar. Si te encuentras ante una elección, conviene separar urgencia real de impaciencia. Encontrarás ideas para decidir sin precipitarte en [el Caballero de Espadas y las decisiones rápidas](/es/guia/cartas/caballero-de-espadas-tarot-decision/).
 
-### ¿Qué significa el Caballero de Espadas junto al Ocho de Varas?
+### ¿Qué significa el Caballero de Espadas junto al Ocho de Bastos?
 
-Las dos cartas comparten velocidad, así que juntas multiplican el impulso. El [Ocho de Varas](/es/lexico/ocho-de-bastos-tarot-lexikon/) habla de noticias y acontecimientos que se precipitan; el Caballero añade palabras directas y decisiones tomadas sobre la marcha. La combinación puede describir una semana intensa de mensajes, respuestas y cambios. El consejo es mantener una dirección clara para que tanta rapidez no se convierta en caos.
+Las dos cartas comparten velocidad, así que juntas multiplican el impulso. El [Ocho de Bastos](/es/lexico/ocho-de-bastos-tarot-lexikon/) habla de noticias y acontecimientos que se precipitan; el Caballero añade palabras directas y decisiones tomadas sobre la marcha. La combinación puede describir una semana intensa de mensajes, respuestas y cambios. El consejo es mantener una dirección clara para que tanta rapidez no se convierta en caos.

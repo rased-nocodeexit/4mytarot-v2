@@ -1,6 +1,6 @@
 ---
 title: Le Magicien en amour : oser, séduire et créer le lien
-modified: 2026-12-12
+modified: 2026-12-13
 metaDescription: Le Magicien au tarot en amour : charme et initiative pour les célibataires, nouvel élan pour le couple et pièges de la carte à l'envers.
 reflectionQuestions: ["Ce que je recherche en amour est-il vraiment clair pour moi ?", "Est-ce que j'utilise ma parole pour rapprocher ou pour convaincre à tout prix ?", "Quelles ressources, émotionnelles ou concrètes, ai-je déjà pour améliorer ma vie sentimentale ?", "Qu'est-ce qui m'empêche de faire le premier pas aujourd'hui ?"]
 notMeanings: ["Le Magicien ne signifie pas que tu peux contrôler les sentiments de quelqu'un.", "Il ne t'invite pas à jouer un personnage pour séduire.", "Le Magicien ne promet pas qu'il suffit de vouloir une relation pour l'obtenir."]
@@ -10,7 +10,7 @@ Premier arcane majeur après le Mat, le Magicien porte le numéro I. Là où le 
 
 ## Le symbolisme du Magicien
 
-Dans le tarot Rider-Waite, le Magicien se tient debout devant une table où sont posés les quatre symboles du tarot : un bâton, une coupe, une épée et un pentacle, c'est-à-dire le feu, l'eau, l'air et la terre. Une main lève une baguette vers le ciel, l'autre désigne le sol. Au-dessus de sa tête flotte le signe de l'infini, et des roses et des lys fleurissent à ses pieds.
+Dans le tarot Rider-Waite, le Magicien se tient debout devant une table où sont posés les quatre symboles du tarot : un bâton, une coupe, une épée et un denier, c'est-à-dire le feu, l'eau, l'air et la terre. Une main lève une baguette vers le ciel, l'autre désigne le sol. Au-dessus de sa tête flotte le signe de l'infini, et des roses et des lys fleurissent à ses pieds.
 
 Le geste est clair : ce qui est conçu en haut peut prendre forme en bas. Le Magicien est l'arcane du « faire ». Ses mots-clés sont l'intention, l'initiative, la concentration et l'habileté, notamment avec les mots. Dans un tirage amoureux, il indique que tu as la main : les cartes sont sur la table, reste à t'en servir.
 

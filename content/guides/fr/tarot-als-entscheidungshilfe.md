@@ -48,13 +48,13 @@ Quand tu hésites entre deux chemins, un tirage en cinq cartes permet de les met
 4. **À droite, en haut** : ce que l'option B t'apporterait.
 5. **À droite, en bas** : ce qu'elle te coûterait.
 
-Exemple : tu hésites entre rester dans ta ville ou déménager. Pour « rester », tu tires le Quatre de Pentacles (sécurité, mais aussi crispation) ; pour « partir », le Huit de Coupes (quitter quelque chose qui ne nourrit plus). Le tirage ne dit pas « pars ». Il te montre que l'option « rester » ressemble surtout à de la prudence, et te pousse à te demander si cette prudence te protège ou te retient.
+Exemple : tu hésites entre rester dans ta ville ou déménager. Pour « rester », tu tires le Quatre de Deniers (sécurité, mais aussi crispation) ; pour « partir », le Huit de Coupes (quitter quelque chose qui ne nourrit plus). Le tirage ne dit pas « pars ». Il te montre que l'option « rester » ressemble surtout à de la prudence, et te pousse à te demander si cette prudence te protège ou te retient.
 
 Si la même hésitation revient sans cesse, regarde aussi le [Sept de Coupes](/fr/lexique/sept-de-coupes-tarot-lexikon/) : il parle d'options trop nombreuses et de rêveries. Parfois, le vrai problème n'est pas le choix, mais l'absence de critères.
 
 ## Choix professionnel ou sentimental
 
-Pour un **choix professionnel**, garde des positions concrètes : compétences, conditions, perspectives. Les Pentacles (ou Deniers) et les Bâtons y prennent souvent de l'importance. Un Huit de Pentacles, par exemple, invite à regarder si tu as envie d'approfondir un savoir-faire ; un Trois de Bâtons parle d'élargir ton horizon. Complète toujours la lecture avec des faits : salaire, trajet, contrat.
+Pour un **choix professionnel**, garde des positions concrètes : compétences, conditions, perspectives. Les Deniers et les Bâtons y prennent souvent de l'importance. Un Huit de Deniers, par exemple, invite à regarder si tu as envie d'approfondir un savoir-faire ; un Trois de Bâtons parle d'élargir ton horizon. Complète toujours la lecture avec des faits : salaire, trajet, contrat.
 
 Pour un **choix sentimental**, la carte des [Amoureux](/fr/lexique/les-amoureux-tarot-lexikon/) est emblématique. Elle ne parle pas seulement d'amour, mais d'un choix aligné avec tes valeurs. Pose des questions qui te concernent (« Qu'est-ce que je veux vraiment dans cette relation ? ») plutôt que des questions sur les pensées de l'autre, que les cartes ne peuvent pas lire.
 

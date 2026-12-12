@@ -1,6 +1,6 @@
 ---
 title: Caballero de Copas en el amor: romance y conquistas
-modified: 2026-12-12
+modified: 2026-12-13
 metaDescription: Descubre el significado del Caballero de Copas en el tarot del amor. Interpretación detallada de romance, conquista y advertencias de esta carta emocional.
 ---
 Llega despacio, sobre un caballo blanco, con una copa en la mano como quien trae una ofrenda. **El Caballero de Copas en el amor** es el idealismo romántico hecho persona: declaraciones, propuestas, cortejo y esa sensación de vivir una historia digna de un cuento de hadas.
@@ -9,7 +9,7 @@ Al derecho anuncia romance y mensajes del corazón; invertido, advierte del enca
 
 ## Visión general de la carta: el caballero de la copa sagrada
 
-En el tarot de Rider-Waite, el Caballero de Copas se muestra montado en un caballo blanco, avanzando con calma y gracia. A diferencia del Caballero de Varas (energía pura) o el de Espadas (acción intelectual dominante), este joven no lleva su espada en alto ni cabalga velozmente hacia la batalla. En su lugar, sostiene una copa con delicadeza, como si llevara una ofrenda sagrada.
+En el tarot de Rider-Waite, el Caballero de Copas se muestra montado en un caballo blanco, avanzando con calma y gracia. A diferencia del Caballero de Bastos (energía pura) o el de Espadas (acción intelectual dominante), este joven no lleva su espada en alto ni cabalga velozmente hacia la batalla. En su lugar, sostiene una copa con delicadeza, como si llevara una ofrenda sagrada.
 
 Esta carta simboliza el elemento agua: las emociones, la intuición y el subconsciente. El caballero es el mediador entre el mundo de los sueños (la Sota de Copas) y la maestría emocional (el Rey de Copas). Es el eterno enamorado, el heraldo de las buenas noticias y el buscador de la belleza.
 

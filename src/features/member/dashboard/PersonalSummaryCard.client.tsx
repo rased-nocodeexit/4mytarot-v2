@@ -65,7 +65,7 @@ const SUIT_NAMES: Record<string, Record<string, string>> = {
     wands: 'Bâtons',
     cups: 'Coupes',
     swords: 'Épées',
-    pentacles: 'Pentacles',
+    pentacles: 'Deniers',
   },
   tr: {
     major: 'Büyük Arkana',

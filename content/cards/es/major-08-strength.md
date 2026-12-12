@@ -56,6 +56,6 @@ En el Tarot de Marsella, La Fuerza ocupa el número XI y La Justicia el VIII. Ar
 
 No exactamente. Más que falta de fuerza, la carta invertida suele hablar de fuerza mal repartida: o se gasta toda en aguantar, o se dirige contra ti en forma de autocrítica. Puede aparecer cuando dudas de tu capacidad justo después de haber superado algo difícil. La invitación es recordar lo que ya has resistido y volver a empezar con pasos pequeños.
 
-### ¿Qué significa La Fuerza junto al Cinco de Varas?
+### ¿Qué significa La Fuerza junto al Cinco de Bastos?
 
-El [Cinco de Varas](/es/lexico/cinco-de-bastos-tarot-lexikon/) habla de roces, competencia y discusiones en las que todos quieren tener razón a la vez. Junto a La Fuerza, la combinación sugiere que puedes atravesar ese conflicto sin entrar en la pelea: escuchando primero, bajando el tono y defendiendo tu postura con una firmeza tranquila. Encaja a menudo con equipos de trabajo tensos o con familias de muchas opiniones.
+El [Cinco de Bastos](/es/lexico/cinco-de-bastos-tarot-lexikon/) habla de roces, competencia y discusiones en las que todos quieren tener razón a la vez. Junto a La Fuerza, la combinación sugiere que puedes atravesar ese conflicto sin entrar en la pelea: escuchando primero, bajando el tono y defendiendo tu postura con una firmeza tranquila. Encaja a menudo con equipos de trabajo tensos o con familias de muchas opiniones.

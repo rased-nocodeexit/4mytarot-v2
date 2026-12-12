@@ -30,7 +30,7 @@ Los [Arcanos Mayores](/es/cartas-tarot/arcanos-mayores/) van de El Loco (0) a El
 
 Los [Arcanos Menores](/es/cartas-tarot/arcanos-menores/) se dividen en cuatro palos de catorce cartas, cada uno ligado a un elemento y a un ámbito de la vida:
 
-- **Bastos (también llamados Varas), fuego:** acción, proyectos, energía.
+- **Bastos, fuego:** acción, proyectos, energía.
 - **Copas, agua:** emociones, relaciones, intuición.
 - **Espadas, aire:** pensamiento, palabras, conflictos.
 - **Oros, tierra:** dinero, trabajo, cuerpo, cosas materiales.

@@ -57,9 +57,9 @@ Prenons un exemple. Question : « Comment puis-je retrouver de l'énergie dans m
 
 - **Situation** : le [Dix de Bâtons](/fr/lexique/dix-de-batons-tarot-lexikon/). Un personnage porte dix bâtons, le dos courbé. Tu as accepté trop de tâches, peut-être par habitude de tout porter seul.
 - **Obstacle** : le [Quatre de Coupes](/fr/lexique/quatre-de-coupes-tarot-lexikon/). Quelqu'un, assis sous un arbre, ignore la coupe qu'on lui tend. La lassitude t'empêche de voir les aides ou les opportunités déjà présentes.
-- **Prochain pas** : le [Page de Pentacles](/fr/lexique/valet-de-deniers-tarot-lexikon/). Un jeune homme qui contemple attentivement une pièce. L'idée : revenir à la curiosité, apprendre quelque chose de nouveau, commencer petit.
+- **Prochain pas** : le [Page de Deniers](/fr/lexique/valet-de-deniers-tarot-lexikon/). Un jeune homme qui contemple attentivement une pièce. L'idée : revenir à la curiosité, apprendre quelque chose de nouveau, commencer petit.
 
-Lues ensemble, les cartes racontent une histoire cohérente : surcharge, repli, puis envie d'apprendre. Le conseil qui s'en dégage n'est pas « change de travail », mais plutôt « délègue une partie de la charge et choisis un petit projet qui te donne envie ». Regarde aussi la tendance générale : ici, trois couleurs différentes (Bâtons, Coupes, Pentacles), donc une question qui touche à la fois à l'énergie, les émotions et le concret.
+Lues ensemble, les cartes racontent une histoire cohérente : surcharge, repli, puis envie d'apprendre. Le conseil qui s'en dégage n'est pas « change de travail », mais plutôt « délègue une partie de la charge et choisis un petit projet qui te donne envie ». Regarde aussi la tendance générale : ici, trois couleurs différentes (Bâtons, Coupes, Deniers), donc une question qui touche à la fois à l'énergie, les émotions et le concret.
 
 Une carte à l'envers ? Pour commencer, lis-la comme la même énergie, mais freinée ou tournée vers l'intérieur. Tu affineras avec la pratique, en t'aidant de notre article sur les [lectures intuitives et réflexives](/fr/guide/intuitiv-vs-reflektiv/).
 

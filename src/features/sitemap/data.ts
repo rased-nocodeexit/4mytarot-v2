@@ -13,7 +13,7 @@ import { enumerateStaticRoutes, href, type Route } from '@/routes/registry'
 import { isIndexableArticle } from '@/features/tarot-content/articleOverrides'
 import { TAGS, articleFixDates } from '@/server/content'
 import { absoluteUrl } from '@/seo/site'
-import { LONGFORM_MODIFIED, codeContentModified, newestDate } from './contentDates'
+import { LONGFORM_MODIFIED, articlePageModified, codeContentModified, guidePageModified, lexiconPageModified, newestDate } from './contentDates'
 import {
   blogEntries,
   dbEntries,
@@ -78,7 +78,8 @@ async function mainPart(): Promise<SitemapEntry[]> {
     const pageKey = CMS_PAGE_KEY[route.key]
     return newestDate(pageKey ? dates[`${pageKey}:${locale}`] : undefined, codeContentModified(route, locale))
   })
-  const guideDate = (locale: Locale, updatedAt: Date | string) => newestDate(isoDate(updatedAt), LONGFORM_MODIFIED.guides[locale])!
+  const guideDate = (locale: Locale, updatedAt: Date | string, slug: string) =>
+    newestDate(isoDate(updatedAt), LONGFORM_MODIFIED.guides[locale], guidePageModified(locale, slug))!
   return [...statics, ...guideEntries(guides, absoluteUrl, guideDate), ...blogEntries(posts, absoluteUrl)]
 }
 
@@ -100,7 +101,8 @@ async function lexiconPart(): Promise<SitemapEntry[]> {
       isPublished: d.isPublished,
       indexable: d.indexable,
       // The page also shows the card's Markdown deep dive (content/cards): its edits count too.
-      updatedAt: newestDate(isoDate(d.updatedAt), LONGFORM_MODIFIED.cards[d.lang])!,
+      // Single entries changed through the code (card name, deep dive): SUIT_NAME_PAGES.
+      updatedAt: newestDate(isoDate(d.updatedAt), LONGFORM_MODIFIED.cards[d.lang], lexiconPageModified(d.lang, d.cardId))!,
     })),
     absoluteUrl,
   )
@@ -125,7 +127,8 @@ async function articlesPart(): Promise<SitemapEntry[]> {
       isPublished: d.isPublished,
       // The repo's indexing decisions and reviewed rewrites (src/features/tarot-content/articleOverrides.ts).
       indexable: isIndexableArticle(d.lang, d.slug, d.indexable),
-      updatedAt: newestDate(isoDate(d.updatedAt), fixDates[d.lang]?.[d.slug])!,
+      // Card name changed through the code or the read-time suit-name normalisation: SUIT_NAME_PAGES.
+      updatedAt: newestDate(isoDate(d.updatedAt), fixDates[d.lang]?.[d.slug], articlePageModified(d.lang, d.cardId))!,
     })),
     absoluteUrl,
   )

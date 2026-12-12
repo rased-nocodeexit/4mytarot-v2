@@ -47,7 +47,7 @@ Un ejemplo completo: preguntas por tu carrera y en la posición «obstáculo» s
 
 Cuando hay varias cartas sobre la mesa, la intuición lee la tirada como una escena: ¿las figuras se miran o se dan la espalda? ¿Hay una carta que «abre» y otra que «cierra»? La reflexión, en cambio, cuenta y compara: si dominan las Espadas, el asunto pasa por la cabeza; si hay muchos Arcanos Mayores, se trata de un tema de fondo; si casi todo son Copas, de sentimientos.
 
-Juntas, las dos miradas dan una lectura más rica. El Diez de Varas, alguien que carga con diez palos pesados, seguido del Cuatro de Espadas, una figura que descansa tendida, cuenta una historia clara: la carga ha llegado a su límite y el descanso no es opcional. En nuestra guía de [combinaciones de cartas del tarot](/es/guia/combinaciones/) encontrarás más parejas comentadas.
+Juntas, las dos miradas dan una lectura más rica. El Diez de Bastos, alguien que carga con diez palos pesados, seguido del Cuatro de Espadas, una figura que descansa tendida, cuenta una historia clara: la carga ha llegado a su límite y el descanso no es opcional. En nuestra guía de [combinaciones de cartas del tarot](/es/guia/combinaciones/) encontrarás más parejas comentadas.
 
 ## Ejercicios para desarrollar la intuición
 

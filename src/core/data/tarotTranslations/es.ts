@@ -1149,7 +1149,7 @@ export const tarotES: TarotTranslations = {
 
   // Minor Arcana - Wands (22-35)
   22: {
-    name: "As de Varas",
+    name: "As de Bastos",
     keywords: ["inspiración", "nuevos comienzos", "potencial", "creatividad", "poder"],
     upright: [
       "Una chispa de inspiración enciende nuevas posibilidades. El potencial creativo está en su punto más alto.",
@@ -1201,7 +1201,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   23: {
-    name: "Dos de Varas",
+    name: "Dos de Bastos",
     keywords: ["planificación", "decisiones", "exploración", "progreso", "visión"],
     upright: [
       "Es tiempo de planificar tu próximo movimiento. El mundo te espera lleno de posibilidades.",
@@ -1253,7 +1253,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   24: {
-    name: "Tres de Varas",
+    name: "Tres de Bastos",
     keywords: ["expansión", "previsión", "liderazgo", "oportunidad", "colaboración"],
     upright: [
       "Tus esfuerzos comienzan a dar frutos visibles. La expansión y nuevas oportunidades llegan.",
@@ -1305,7 +1305,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   25: {
-    name: "Cuatro de Varas",
+    name: "Cuatro de Bastos",
     keywords: ["celebración", "hogar", "armonía", "comunidad", "estabilidad"],
     upright: [
       "Es tiempo de celebrar los logros y la estabilidad alcanzada. La armonía reina en tu vida.",
@@ -1357,7 +1357,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   26: {
-    name: "Cinco de Varas",
+    name: "Cinco de Bastos",
     keywords: ["conflicto", "competencia", "tensión", "desafío", "diversidad"],
     upright: [
       "La competencia o el conflicto pueden surgir. Navega estos desafíos con integridad.",
@@ -1409,7 +1409,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   27: {
-    name: "Seis de Varas",
+    name: "Seis de Bastos",
     keywords: ["victoria", "reconocimiento", "éxito", "confianza", "liderazgo"],
     upright: [
       "La victoria y el reconocimiento llegan por tus esfuerzos. Celebra el éxito merecido.",
@@ -1461,7 +1461,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   28: {
-    name: "Siete de Varas",
+    name: "Siete de Bastos",
     keywords: ["defensa", "persistencia", "coraje", "posición", "desafío"],
     upright: [
       "Defiende tu posición con coraje y determinación. Los desafíos prueban tu convicción.",
@@ -1513,7 +1513,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   29: {
-    name: "Ocho de Varas",
+    name: "Ocho de Bastos",
     keywords: ["movimiento", "velocidad", "acción", "progreso", "comunicación"],
     upright: [
       "Las cosas se mueven rápidamente. Prepárate para el progreso acelerado y la acción.",
@@ -1565,7 +1565,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   30: {
-    name: "Nueve de Varas",
+    name: "Nueve de Bastos",
     keywords: ["resistencia", "perseverancia", "determinación", "fuerza", "prueba final"],
     upright: [
       "Has llegado lejos a pesar de los desafíos. La perseverancia es tu mayor fortaleza.",
@@ -1617,7 +1617,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   31: {
-    name: "Diez de Varas",
+    name: "Diez de Bastos",
     keywords: ["responsabilidad", "carga", "presión", "compromiso", "resistencia"],
     upright: [
       "La carga de responsabilidades puede resultar pesada. Evalúa qué es realmente necesario.",
@@ -1669,7 +1669,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   32: {
-    name: "Sota de Varas",
+    name: "Sota de Bastos",
     keywords: ["entusiasmo", "exploración", "descubrimiento", "potencial", "inspiración"],
     upright: [
       "El entusiasmo juvenil por nuevas aventuras te impulsa. Abraza tu espíritu explorador.",
@@ -1721,7 +1721,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   33: {
-    name: "Caballero de Varas",
+    name: "Caballero de Bastos",
     keywords: ["acción", "aventura", "pasión", "impulsividad", "confianza"],
     upright: [
       "La acción audaz y la pasión impulsan tu camino. Avanza con confianza y energía.",
@@ -1773,7 +1773,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   34: {
-    name: "Reina de Varas",
+    name: "Reina de Bastos",
     keywords: ["carisma", "confianza", "determinación", "independencia", "calidez"],
     upright: [
       "Tu carisma y confianza brillan. Lidera con calidez y determinación auténtica.",
@@ -1825,7 +1825,7 @@ export const tarotES: TarotTranslations = {
     ]
   },
   35: {
-    name: "Rey de Varas",
+    name: "Rey de Bastos",
     keywords: ["liderazgo", "visión", "emprendimiento", "honor", "inspiración"],
     upright: [
       "El liderazgo visionario es tu llamado. Inspira a otros con tu visión clara.",

@@ -42,7 +42,7 @@ Les [56 arcanes mineurs](/fr/cartes-tarot/arcanes-mineurs/) se répartissent en 
 - **Bâtons** : énergie, projets, motivation (élément feu).
 - **Coupes** : émotions, relations, intuition (élément eau).
 - **Épées** : pensées, décisions, conflits (élément air).
-- **Deniers** (ou Pentacles) : argent, travail, corps, concret (élément terre).
+- **Deniers** : argent, travail, corps, concret (élément terre).
 
 ### Les nombres : une progression
 

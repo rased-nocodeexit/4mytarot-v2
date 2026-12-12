@@ -3339,21 +3339,21 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
 
   // Minor Arcana - Pentacles (64-77)
   64: {
-    name: "As de Pentacles",
+    name: "As de Deniers",
     keywords: ["prospérité", "nouveau départ", "opportunité", "abondance"],
     upright: [
       "Nouvelle opportunité matérielle, prospérité, début de manifestation.",
-      "Le pentacle brille dans la main divine – une semence de richesse t'est offerte.",
+      "Le denier brille dans la main divine – une semence de richesse t'est offerte.",
       "L'abondance matérielle commence. La terre fertile attend tes graines.",
-      "Le Pentacle doré descend du ciel dans la main ouverte du destin – la semence de l'abondance cosmique t'est offerte pour être plantée dans la terre de ta vie.",
+      "Le Denier doré descend du ciel dans la main ouverte du destin – la semence de l'abondance cosmique t'est offerte pour être plantée dans la terre de ta vie.",
       "Une opportunité financière ou matérielle se présente. Ne la laisse pas passer – pose les premières fondations maintenant. Commence petit, pense grand.",
       "Le moment est propice pour un nouveau départ matériel. Que ce soit un projet, un investissement ou un changement – la vie te soutient. Fais confiance."
     ],
     reversed: [
       "Opportunité manquée, manque de planification ou problèmes financiers.",
-      "Le pentacle glisse entre les doigts – l'opportunité non saisie se perd.",
+      "Le denier glisse entre les doigts – l'opportunité non saisie se perd.",
       "Les fondations matérielles vacillent. Réexamine ton approche de l'abondance.",
-      "Le Pentacle tombe dans la terre stérile – la semence de prospérité ne trouve aucun sol préparé par la discipline et l'intention.",
+      "Le Denier tombe dans la terre stérile – la semence de prospérité ne trouve aucun sol préparé par la discipline et l'intention.",
       "As-tu manqué une opportunité récemment ? Ne te flagelle pas – apprends et prépare-toi pour la prochaine. Elle viendra.",
       "Les difficultés financières sont stressantes, mais temporaires. Réorganise, priorise et demande de l'aide si nécessaire – tu trouveras une issue."
     ],
@@ -3361,7 +3361,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Saisis cette nouvelle opportunité matérielle. C'est maintenant que les fondations se posent.",
       "La graine de prospérité t'est offerte – plante-la avec soin et patience.",
       "Le commencement matériel est propice. Pose les premières pierres avec intention.",
-      "Le Pentacle sacré attend ta main – plante la graine de l'abondance dans le sol béni de l'intention et arrose-la avec la patience du jardinier cosmique.",
+      "Le Denier sacré attend ta main – plante la graine de l'abondance dans le sol béni de l'intention et arrose-la avec la patience du jardinier cosmique.",
       "Fais un plan concret : budget, échéances, étapes. Les rêves de prospérité se réalisent quand ils sont accompagnés d'actions méthodiques.",
       "Cette opportunité est un cadeau. Reçois-la avec gratitude et engage-toi pleinement – tes efforts seront récompensés au-delà de tes attentes."
     ],
@@ -3369,7 +3369,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Nouvelle relation stable ou amélioration de la sécurité relationnelle.",
       "L'amour prend racine dans le sol fertile de la stabilité partagée.",
       "Les fondations amoureuses se construisent sur la sécurité mutuelle.",
-      "Le Pentacle de l'amour naissant se plante dans la terre fertile du cœur – la relation trouve ses racines dans le sol sacré de la stabilité et de la confiance.",
+      "Le Denier de l'amour naissant se plante dans la terre fertile du cœur – la relation trouve ses racines dans le sol sacré de la stabilité et de la confiance.",
       "Si tu commences une nouvelle relation, construis-la sur des bases solides : honnêteté, respect, confiance. Le reste suivra naturellement.",
       "L'amour se nourrit aussi de sécurité. Créer un espace de confiance mutuelle est le plus beau cadeau que tu puisses offrir à ta relation."
     ],
@@ -3377,7 +3377,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Nouvelle opportunité de carrière prometteuse. Début de prospérité.",
       "Le projet professionnel commence à germer – cultive-le avec diligence.",
       "Une porte s'ouvre vers l'abondance professionnelle. Entre avec confiance.",
-      "Le Pentacle de la prospérité professionnelle brille dans la main du destin – le cosmos ouvre une porte dorée vers un avenir d'abondance méritée.",
+      "Le Denier de la prospérité professionnelle brille dans la main du destin – le cosmos ouvre une porte dorée vers un avenir d'abondance méritée.",
       "Saisis cette opportunité professionnelle. Prépare un plan solide et lance-toi – les meilleures carrières commencent par un premier pas courageux.",
       "Le début d'une nouvelle phase professionnelle est excitant. Investis-toi pleinement – ton engagement aujourd'hui détermine ta réussite demain."
     ],
@@ -3385,27 +3385,27 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Manifestation spirituelle dans le matériel. Connexion terre-esprit.",
       "Le sacré se manifeste dans le monde matériel – honore cette abondance.",
       "La spiritualité s'ancre dans le concret. Le ciel et la terre s'unissent.",
-      "Le Pentacle céleste descend dans la terre sacrée – l'esprit et la matière s'unissent dans l'acte de manifestation divine où le rêve devient réalité.",
+      "Le Denier céleste descend dans la terre sacrée – l'esprit et la matière s'unissent dans l'acte de manifestation divine où le rêve devient réalité.",
       "La spiritualité n'est pas déconnectée du matériel. Manifeste tes valeurs dans le concret – c'est la forme la plus pure de pratique spirituelle.",
       "L'abondance que tu reçois est une bénédiction. Accueille-la sans culpabilité – la prospérité au service du bien est un acte sacré."
     ]
   },
   65: {
-    name: "Deux de Pentacles",
+    name: "Deux de Deniers",
     keywords: ["équilibre", "adaptabilité", "gestion", "jonglage"],
     upright: [
       "Équilibre entre priorités, adaptabilité et gestion de multiples responsabilités.",
-      "Le jongleur danse avec ses pentacles – l'équilibre est un art en mouvement.",
+      "Le jongleur danse avec ses deniers – l'équilibre est un art en mouvement.",
       "Jongler avec la vie demande souplesse et attention constante.",
-      "Le danseur cosmique jongle avec les deux pentacles du destin – l'équilibre entre les mondes est un art que seules les âmes souples maîtrisent.",
+      "Le danseur cosmique jongle avec les deux deniers du destin – l'équilibre entre les mondes est un art que seules les âmes souples maîtrisent.",
       "Tu jongles avec beaucoup de choses en ce moment. C'est gérable si tu priorises – fais une liste et concentre-toi sur l'essentiel d'abord.",
       "La vie te demande de la flexibilité en ce moment. Tu gères mieux que tu ne le crois – fais confiance à ta capacité d'adaptation."
     ],
     reversed: [
       "Déséquilibre, surcharge ou mauvaise gestion des ressources.",
-      "Les pentacles tombent – trop de balles en l'air finissent par s'écraser.",
+      "Les deniers tombent – trop de balles en l'air finissent par s'écraser.",
       "Le jonglage a ses limites. Simplifie avant que tout ne s'écroule.",
-      "Les pentacles échappent aux mains fatiguées – le cosmos signale que l'âme surchargée doit apprendre l'art sacré de la simplification.",
+      "Les deniers échappent aux mains fatiguées – le cosmos signale que l'âme surchargée doit apprendre l'art sacré de la simplification.",
       "Tu en fais trop. Quelque chose doit être lâché ou délégué – tu ne peux pas tout porter. Identifie ce qui n'est pas essentiel et lâche-le.",
       "Le déséquilibre que tu ressens est un signal, pas un échec. Ton corps et ton esprit te demandent de simplifier – écoute-les."
     ],
@@ -3413,7 +3413,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Reste flexible face aux changements. L'équilibre est dynamique, pas statique.",
       "La danse de l'équilibre demande attention et légèreté – ajuste tes pas.",
       "Jongler est un art, mais savoir quand s'arrêter en est un autre.",
-      "Les deux pentacles du destin dansent dans tes mains – l'équilibre sacré se trouve dans le mouvement, jamais dans l'immobilité forcée.",
+      "Les deux deniers du destin dansent dans tes mains – l'équilibre sacré se trouve dans le mouvement, jamais dans l'immobilité forcée.",
       "L'équilibre parfait n'existe pas – c'est un ajustement constant. Accepte le mouvement et reste souple. Tu n'as pas besoin de tout contrôler.",
       "Si tu te sens débordé, respire et réorganise. Tu as déjà jonglé avec des situations complexes – tu sais faire."
     ],
@@ -3421,7 +3421,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Équilibre entre relation et autres responsabilités. Adaptabilité nécessaire.",
       "L'amour demande sa part d'attention dans la danse des priorités.",
       "La relation et la vie s'équilibrent quand les deux sont honorées.",
-      "Les deux pentacles de l'amour et de la vie quotidienne dansent ensemble – l'équilibre sacré du cœur demande que la relation ait sa place dans la danse.",
+      "Les deux deniers de l'amour et de la vie quotidienne dansent ensemble – l'équilibre sacré du cœur demande que la relation ait sa place dans la danse.",
       "Ta relation a besoin d'attention même quand la vie est chargée. Un petit geste quotidien suffit – un message, un câlin, cinq minutes de présence vraie.",
       "Jongler entre amour et responsabilités est un défi universel. Ne culpabilise pas – fais de ton mieux et communique quand tu es débordé."
     ],
@@ -3429,7 +3429,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Gestion de multiples projets. Adaptabilité professionnelle.",
       "Le jonglage professionnel réussit avec organisation et flexibilité.",
       "L'équilibre entre vie pro et vie perso demande des ajustements constants.",
-      "Les pentacles de la carrière et de la vie dansent dans les mains du jongleur professionnel – l'adaptabilité est la clé du succès dans le cirque du monde moderne.",
+      "Les deniers de la carrière et de la vie dansent dans les mains du jongleur professionnel – l'adaptabilité est la clé du succès dans le cirque du monde moderne.",
       "Trop de projets en même temps ? Priorise impitoyablement. Le multitâche est un mythe – concentre-toi sur une chose à la fois et tu seras plus efficace.",
       "L'adaptabilité est ta plus grande force professionnelle en ce moment. Les changements sont nombreux mais tu navigues bien – continue."
     ],
@@ -3437,13 +3437,13 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Équilibre entre matériel et spirituel. Intégration pratique.",
       "La vie spirituelle danse avec la vie matérielle – trouve l'harmonie.",
       "L'éveil s'intègre dans le quotidien. Le sacré et le profane s'équilibrent.",
-      "Les deux pentacles du ciel et de la terre dansent l'éternelle valse de l'équilibre – l'âme apprend que le sacré habite aussi dans la gestion du quotidien.",
+      "Les deux deniers du ciel et de la terre dansent l'éternelle valse de l'équilibre – l'âme apprend que le sacré habite aussi dans la gestion du quotidien.",
       "La spiritualité et la vie pratique ne sont pas en opposition. Intègre ta pratique dans ton quotidien – même cinq minutes de conscience suffisent.",
       "L'équilibre entre le spirituel et le matériel se trouve dans l'intention. Transforme chaque action quotidienne en acte conscient – c'est la voie du sage."
     ]
   },
   66: {
-    name: "Trois de Pentacles",
+    name: "Trois de Deniers",
     keywords: ["collaboration", "compétence", "construction", "planification"],
     upright: [
       "Travail d'équipe, compétence reconnue et construction collaborative.",
@@ -3465,7 +3465,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Collabore avec exigence. Ta compétence brille dans le travail d'équipe.",
       "L'œuvre commune demande que chacun donne le meilleur de lui-même – apporte ta part.",
       "La qualité naît de la collaboration entre experts. Trouve tes alliés.",
-      "Les trois pentacles de la maîtrise s'alignent quand les artisans du destin unissent leurs dons – cherche tes alliés et construisez le temple ensemble.",
+      "Les trois deniers de la maîtrise s'alignent quand les artisans du destin unissent leurs dons – cherche tes alliés et construisez le temple ensemble.",
       "Investis dans tes relations professionnelles. Réseau, mentorat, partenariats – les plus grandes réalisations sont toujours le fruit de collaborations.",
       "Ton talent individuel est précieux, mais il devient extraordinaire quand il s'associe à celui des autres. Ose collaborer – le résultat dépassera tes attentes."
     ],
@@ -3481,7 +3481,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Travail d'équipe professionnel réussi. Compétences reconnues.",
       "Ta contribution est valorisée – l'équipe construit quelque chose de grand.",
       "La collaboration professionnelle multiplie les talents individuels.",
-      "Les artisans du succès professionnel unissent leurs pentacles – la cathédrale de la réussite s'élève quand chaque talent trouve sa place dans l'œuvre commune.",
+      "Les artisans du succès professionnel unissent leurs deniers – la cathédrale de la réussite s'élève quand chaque talent trouve sa place dans l'œuvre commune.",
       "Le projet d'équipe avance bien. Continue à apporter ta contribution unique tout en valorisant celle des autres – c'est la recette du succès collectif.",
       "Ta compétence est reconnue par l'équipe. C'est gratifiant et mérité – utilise cette confiance pour proposer des idées encore plus ambitieuses."
     ],
@@ -3495,21 +3495,21 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
     ]
   },
   67: {
-    name: "Quatre de Pentacles",
+    name: "Quatre de Deniers",
     keywords: ["sécurité", "contrôle", "possession", "conservation"],
     upright: [
       "Sécurité matérielle, contrôle des ressources et conservation.",
-      "L'homme s'agrippe à ses pentacles – la sécurité peut devenir prison.",
+      "L'homme s'agrippe à ses deniers – la sécurité peut devenir prison.",
       "Protéger ce qu'on a est sage, mais s'y accrocher avec peur est limitant.",
-      "Le gardien des quatre pentacles s'accroche à ses trésors – les mains serrées sur l'or empêchent le cœur de recevoir les richesses plus grandes que le cosmos offre.",
+      "Le gardien des quatre deniers s'accroche à ses trésors – les mains serrées sur l'or empêchent le cœur de recevoir les richesses plus grandes que le cosmos offre.",
       "La sécurité financière est importante, mais attention à ne pas devenir l'esclave de tes possessions. L'argent est un outil, pas une identité.",
       "Ton besoin de sécurité est compréhensible. Mais demande-toi : est-ce que tu protèges ce qui compte, ou est-ce que la peur te contrôle ?"
     ],
     reversed: [
       "Générosité, lâcher-prise matériel ou insécurité financière.",
-      "Les mains s'ouvrent et les pentacles circulent – la liberté dans le détachement.",
+      "Les mains s'ouvrent et les deniers circulent – la liberté dans le détachement.",
       "L'insécurité pousse soit à l'avarice, soit au lâcher-prise.",
-      "Les pentacles s'échappent des mains qui les serraient trop fort – l'univers enseigne que la vraie richesse circule et que le détachement ouvre les portes de l'abondance.",
+      "Les deniers s'échappent des mains qui les serraient trop fort – l'univers enseigne que la vraie richesse circule et que le détachement ouvre les portes de l'abondance.",
       "Le lâcher-prise matériel peut être libérateur. Donne, partage, investis – l'argent qui circule revient multiplié.",
       "L'insécurité financière est angoissante. Rappelle-toi : tu as déjà traversé des moments difficiles et tu t'en es sorti. Tu le feras encore."
     ],
@@ -3517,7 +3517,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "La vraie sécurité n'est pas dans la possession mais dans la confiance.",
       "Tiens tes ressources avec sagesse, pas avec peur – l'abondance circule.",
       "Ce que tu protèges avec excès finit par te posséder.",
-      "Les quatre pentacles attendent d'être libérés – la vraie richesse n'est pas dans ce que les mains serrent mais dans ce que le cœur offre au monde.",
+      "Les quatre deniers attendent d'être libérés – la vraie richesse n'est pas dans ce que les mains serrent mais dans ce que le cœur offre au monde.",
       "Fais un audit de tes attachements matériels. Qu'est-ce que tu gardes par peur plutôt que par choix ? Libère ce qui ne te sert plus.",
       "La sécurité est un besoin légitime. Trouve le juste milieu entre prudence et générosité – les deux nourrissent une vie équilibrée."
     ],
@@ -3525,7 +3525,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Possessivité ou besoin de contrôle dans la relation. Sécurité excessive.",
       "L'amour s'étouffe quand on le serre trop fort – desserre tes mains.",
       "La sécurité émotionnelle véritable n'a pas besoin de contrôler l'autre.",
-      "Les quatre pentacles de la possessivité amoureuse enchaînent le cœur – l'amour véritable ne s'agrippe pas, il fait confiance et laisse l'autre être libre.",
+      "Les quatre deniers de la possessivité amoureuse enchaînent le cœur – l'amour véritable ne s'agrippe pas, il fait confiance et laisse l'autre être libre.",
       "La jalousie ou le contrôle étouffe l'amour. Si tu as peur de perdre, la solution n'est pas de serrer plus fort – c'est de construire la confiance.",
       "Le besoin de sécurité dans l'amour est normal. Mais la vraie sécurité vient de la confiance mutuelle, pas du contrôle. Lâche prise et fais confiance."
     ],
@@ -3533,7 +3533,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Stabilité financière mais possible stagnation. Résistance au changement.",
       "La sécurité d'emploi est précieuse, mais ne la laisse pas devenir prison.",
       "Protéger l'acquis professionnel sans bloquer la croissance.",
-      "Les quatre pentacles de la sécurité professionnelle pèsent dans les mains – la stabilité devient stagnation quand la peur du changement étouffe l'ambition.",
+      "Les quatre deniers de la sécurité professionnelle pèsent dans les mains – la stabilité devient stagnation quand la peur du changement étouffe l'ambition.",
       "Tu es en sécurité professionnellement, c'est bien. Mais est-ce que tu grandis encore ? La zone de confort est confortable mais limitante.",
       "La stabilité d'emploi est précieuse – ne la gâche pas en stagnant. Cherche des défis au sein de ta position actuelle pour continuer à évoluer."
     ],
@@ -3541,13 +3541,13 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Attachement matériel bloquant l'évolution spirituelle.",
       "L'âme ne peut s'élever si elle reste agrippée au terrestre.",
       "Le détachement libère. La vraie richesse n'est pas dans ce qu'on possède.",
-      "Les quatre pentacles terrestres ancrent l'âme trop profondément – le détachement sacré ouvre les ailes de l'esprit pour le vol vers les dimensions supérieures.",
+      "Les quatre deniers terrestres ancrent l'âme trop profondément – le détachement sacré ouvre les ailes de l'esprit pour le vol vers les dimensions supérieures.",
       "La croissance spirituelle demande un certain détachement matériel. Non pas le rejet de l'abondance, mais la liberté de ne pas en dépendre.",
       "Tes possessions ne définissent pas ta valeur. Le vrai trésor est intérieur – et il ne peut ni se perdre ni être volé."
     ]
   },
   68: {
-    name: "Cinq de Pentacles",
+    name: "Cinq de Deniers",
     keywords: ["difficulté", "manque", "exclusion", "épreuve"],
     upright: [
       "Difficultés matérielles, manque, exclusion et épreuve financière.",
@@ -3585,7 +3585,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Difficultés professionnelles ou financières. Période d'épreuve.",
       "La carrière traverse un hiver – mais le printemps reviendra.",
       "Les ressources professionnelles peuvent sembler épuisées, mais l'aide existe.",
-      "Les pentacles de la carrière gèlent dans le froid de l'épreuve – mais le vitrail professionnel brille d'opportunités cachées pour qui ose lever les yeux.",
+      "Les deniers de la carrière gèlent dans le froid de l'épreuve – mais le vitrail professionnel brille d'opportunités cachées pour qui ose lever les yeux.",
       "La situation professionnelle est difficile mais pas permanente. Mets à jour ton CV, élargis ton réseau, explore de nouvelles pistes – l'action combat le désespoir.",
       "Les difficultés financières sont accablantes. Fais une liste de tes ressources – même celles que tu as oubliées. Il y a plus de solutions que tu ne le penses."
     ],
@@ -3599,11 +3599,11 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
     ]
   },
   69: {
-    name: "Six de Pentacles",
+    name: "Six de Deniers",
     keywords: ["générosité", "charité", "équilibre", "réciprocité"],
     upright: [
       "Générosité, donner et recevoir, charité et équilibre dans les échanges.",
-      "Le riche distribue ses pentacles – l'abondance partagée multiplie la bénédiction.",
+      "Le riche distribue ses deniers – l'abondance partagée multiplie la bénédiction.",
       "Donner et recevoir sont deux faces de la même pièce d'abondance.",
       "Le maître de l'abondance pèse ses dons sur la balance sacrée – la générosité cosmique circule comme un fleuve d'or entre ceux qui donnent et ceux qui reçoivent.",
       "C'est le moment de donner ou de recevoir avec grâce. La générosité n'est pas qu'une question d'argent – le temps et l'attention comptent aussi.",
@@ -3637,7 +3637,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Partage de ressources ou de connaissances. Mentorat.",
       "L'équilibre professionnel entre donner et recevoir apporte le succès.",
       "La générosité avec les collègues revient multipliée.",
-      "Les pentacles du partage professionnel circulent dans l'équipe – le mentorat et la générosité créent un courant d'abondance qui élève toute l'équipe.",
+      "Les deniers du partage professionnel circulent dans l'équipe – le mentorat et la générosité créent un courant d'abondance qui élève toute l'équipe.",
       "Partage tes connaissances avec un collègue junior. Le mentorat est l'un des investissements professionnels les plus rentables – pour les deux parties.",
       "La générosité professionnelle n'est jamais perdue. Aide un collègue aujourd'hui et tu seras aidé demain – c'est la loi naturelle du monde du travail."
     ],
@@ -3651,13 +3651,13 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
     ]
   },
   70: {
-    name: "Sept de Pentacles",
+    name: "Sept de Deniers",
     keywords: ["patience", "évaluation", "investissement", "croissance"],
     upright: [
       "Patience, évaluation des progrès et investissement à long terme.",
       "Le jardinier contemple ses plantations – les fruits mûrissent à leur rythme.",
       "L'investissement de temps et d'effort porte lentement ses fruits.",
-      "Le jardinier du destin contemple les sept pentacles de sa récolte – le temps cosmique murmure que les fruits les plus précieux sont ceux qui mûrissent lentement.",
+      "Le jardinier du destin contemple les sept deniers de sa récolte – le temps cosmique murmure que les fruits les plus précieux sont ceux qui mûrissent lentement.",
       "Fais le point sur tes progrès. Tu as investi du temps et de l'énergie – les résultats arrivent, même s'ils sont plus lents que prévu. Patience.",
       "Tu as semé les graines – maintenant, laisse-les pousser. Le jardinier impatient qui arrache ses plants n'a jamais de récolte. Fais confiance au processus."
     ],
@@ -3673,7 +3673,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "La patience est une vertu d'investisseur. Les meilleures récoltes prennent du temps.",
       "Contemple le chemin parcouru – tes efforts portent des fruits, même si lentement.",
       "L'évaluation sage distingue ce qui mérite plus d'investissement de ce qui doit être abandonné.",
-      "Les sept pentacles de la patience cosmique murmurent – le jardinier sage sait que la plus belle rose est celle qui prend le temps de fleurir.",
+      "Les sept deniers de la patience cosmique murmurent – le jardinier sage sait que la plus belle rose est celle qui prend le temps de fleurir.",
       "Fais un bilan trimestriel de tes objectifs. Qu'est-ce qui fonctionne ? Qu'est-ce qui stagne ? Ajuste, mais ne renonce pas trop vite.",
       "Tes efforts comptent, même quand les résultats tardent. Continue à arroser ton jardin avec constance – la récolte viendra en son temps."
     ],
@@ -3681,7 +3681,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Évaluation de la relation. Patience dans la croissance amoureuse.",
       "L'amour mûrit avec le temps – n'arrache pas ce qui n'a pas encore fleuri.",
       "La relation demande une évaluation honnête : les efforts sont-ils réciproques ?",
-      "Les sept pentacles de l'amour patient attendent dans le jardin du cœur – la relation la plus belle est celle qui prend le temps de s'enraciner profondément.",
+      "Les sept deniers de l'amour patient attendent dans le jardin du cœur – la relation la plus belle est celle qui prend le temps de s'enraciner profondément.",
       "Évalue ta relation avec honnêteté : est-ce qu'elle grandit ? Est-ce que vous évoluez ensemble ? Si oui, patience. Si non, réfléchis.",
       "L'amour profond ne se construit pas en un jour. Chaque conversation, chaque moment partagé est un investissement qui portera ses fruits."
     ],
@@ -3689,7 +3689,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Évaluation des investissements professionnels. Patience requise.",
       "Le projet professionnel demande du temps – évalue s'il mérite ta patience.",
       "Les résultats de carrière arrivent. Continue de cultiver ou change de jardin.",
-      "Les sept pentacles de l'investissement professionnel mûrissent – le cosmos rappelle que les carrières les plus solides se construisent avec patience et persévérance.",
+      "Les sept deniers de l'investissement professionnel mûrissent – le cosmos rappelle que les carrières les plus solides se construisent avec patience et persévérance.",
       "Le retour sur investissement professionnel est parfois plus lent que prévu. Persévère si la direction est bonne – les résultats exponentiels arrivent souvent tard.",
       "Évalue tes investissements de temps et d'énergie au travail. Est-ce que tu cultives le bon jardin ? Parfois, un changement de direction s'impose."
     ],
@@ -3697,19 +3697,19 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Évaluation du chemin spirituel. Patience dans la croissance intérieure.",
       "L'éveil ne se force pas – les fruits spirituels mûrissent en leur temps.",
       "Contemple ta croissance spirituelle avec patience et gratitude.",
-      "Les sept pentacles de la croissance spirituelle murmurent dans le jardin de l'âme – l'éveil est une floraison qui ne se hâte pas mais arrive toujours à point.",
+      "Les sept deniers de la croissance spirituelle murmurent dans le jardin de l'âme – l'éveil est une floraison qui ne se hâte pas mais arrive toujours à point.",
       "Regarde le chemin parcouru, pas seulement la distance restante. Ta croissance spirituelle est réelle, même si elle semble lente parfois.",
       "La patience est la qualité la plus sous-estimée sur le chemin spirituel. Continue ta pratique avec constance – les transformations profondes prennent du temps."
     ]
   },
   71: {
-    name: "Huit de Pentacles",
+    name: "Huit de Deniers",
     keywords: ["artisanat", "compétence", "dévouement", "apprentissage"],
     upright: [
       "Maîtrise par le travail, apprentissage dévoué et développement des compétences.",
-      "L'artisan façonne son œuvre – chaque pentacle est meilleur que le précédent.",
+      "L'artisan façonne son œuvre – chaque denier est meilleur que le précédent.",
       "Le dévouement au métier forge la maîtrise. Pratique, répète, perfectionne.",
-      "L'artisan sacré façonne les pentacles de la maîtrise – chaque coup de marteau dans l'atelier du destin affine le chef-d'œuvre de l'âme en devenir.",
+      "L'artisan sacré façonne les deniers de la maîtrise – chaque coup de marteau dans l'atelier du destin affine le chef-d'œuvre de l'âme en devenir.",
       "C'est le moment de perfectionner tes compétences. Formation, pratique, mentorat – investis dans ton savoir-faire. C'est le meilleur placement que tu puisses faire.",
       "Ton dévouement à ton art est admirable. Continue de te perfectionner – chaque effort te rapproche de la maîtrise. Le monde a besoin de tes talents."
     ],
@@ -3717,7 +3717,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Travail bâclé, manque de concentration ou perfectionnisme excessif.",
       "L'artisan néglige son art ou s'y perd – l'équilibre se rompt.",
       "La compétence stagne ou le travail devient obsession.",
-      "L'artisan abandonne son œuvre ou s'y perd dans l'obsession – les pentacles inachevés s'accumulent dans l'atelier d'une âme qui a perdu sa direction.",
+      "L'artisan abandonne son œuvre ou s'y perd dans l'obsession – les deniers inachevés s'accumulent dans l'atelier d'une âme qui a perdu sa direction.",
       "Tu bâcles le travail ou tu es trop perfectionniste ? Les deux extrêmes sont problématiques. Trouve le juste milieu entre « suffisant » et « parfait ».",
       "Le manque de motivation pour apprendre est souvent un signe de fatigue, pas d'incompétence. Prends du recul, repose-toi, puis recommence avec des yeux neufs."
     ],
@@ -3725,7 +3725,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Consacre-toi à ton art avec diligence. La maîtrise vient de la pratique.",
       "Chaque répétition affine le geste – la patience construit l'excellence.",
       "L'apprentissage ne finit jamais pour qui cherche vraiment la maîtrise.",
-      "L'atelier du maître attend tes mains – façonne les pentacles de l'excellence avec le dévouement sacré de l'artisan qui sait que chaque œuvre le transforme.",
+      "L'atelier du maître attend tes mains – façonne les deniers de l'excellence avec le dévouement sacré de l'artisan qui sait que chaque œuvre le transforme.",
       "Consacre du temps chaque jour à pratiquer ton art, quel qu'il soit. 30 minutes par jour pendant un an te mèneront plus loin que des sprints occasionnels.",
       "La maîtrise est un voyage, pas une destination. Apprécie le processus d'apprentissage – chaque erreur est une leçon, chaque répétition une amélioration."
     ],
@@ -3741,7 +3741,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Développement professionnel par la pratique. Apprentissage continu.",
       "L'excellence professionnelle vient du travail dévoué et répété.",
       "Investis dans tes compétences – la maîtrise est ta meilleure assurance.",
-      "Les huit pentacles de la maîtrise professionnelle s'alignent – l'artisan de la carrière façonne son avenir avec chaque heure dédiée à l'excellence.",
+      "Les huit deniers de la maîtrise professionnelle s'alignent – l'artisan de la carrière façonne son avenir avec chaque heure dédiée à l'excellence.",
       "Inscris-toi à cette formation, lis ce livre technique, pratique cette compétence. Investir en toi-même reste le placement le plus rentable.",
       "Ton travail acharné sera reconnu. Continue à développer tes compétences avec passion – la maîtrise ouvre des portes que l'ambition seule ne peut pas ouvrir."
     ],
@@ -3749,19 +3749,19 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Pratique spirituelle dévouée. Artisanat de l'âme.",
       "La croissance spirituelle demande une pratique quotidienne – sois l'artisan de ton éveil.",
       "Chaque méditation, chaque prière façonne le temple intérieur.",
-      "L'artisan de l'âme façonne les pentacles de l'éveil dans l'atelier sacré – chaque méditation, chaque prière est un coup de marteau qui affine le temple intérieur.",
+      "L'artisan de l'âme façonne les deniers de l'éveil dans l'atelier sacré – chaque méditation, chaque prière est un coup de marteau qui affine le temple intérieur.",
       "La pratique spirituelle régulière est comme l'entraînement d'un artisan – la constance crée la maîtrise. Même 10 minutes par jour peuvent tout changer.",
       "Ton dévouement à ta croissance intérieure est beau. Chaque pratique, même imparfaite, contribue au chef-d'œuvre de ton éveil."
     ]
   },
   72: {
-    name: "Neuf de Pentacles",
+    name: "Neuf de Deniers",
     keywords: ["abondance", "indépendance", "luxe", "accomplissement"],
     upright: [
       "Abondance méritée, indépendance financière et accomplissement personnel.",
       "La dame dans son jardin luxuriant – les fruits de son travail l'entourent de beauté.",
       "L'indépendance et l'abondance couronnent les efforts passés.",
-      "La dame du jardin doré se tient parmi les neuf pentacles de l'accomplissement – l'abondance qui l'entoure est le fruit sacré d'une vie vécue avec intention.",
+      "La dame du jardin doré se tient parmi les neuf deniers de l'accomplissement – l'abondance qui l'entoure est le fruit sacré d'une vie vécue avec intention.",
       "Tu as construit quelque chose de beau. Prends le temps de l'apprécier – le jardin que tu as cultivé est luxuriant. Savoure cette réussite.",
       "L'indépendance que tu as gagnée est le résultat de tes efforts. Sois fier de toi – tu as créé ta propre abondance par ton travail et ta persévérance."
     ],
@@ -3777,7 +3777,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Savoure l'abondance que tu as créée. Tu l'as méritée.",
       "L'indépendance est un trésor – cultive-la et protège-la avec sagesse.",
       "Le luxe gagné par le travail nourrit l'âme. Celui qui est gratuit l'appauvrit.",
-      "Les neuf pentacles de l'accomplissement brillent dans ton jardin sacré – savoure l'abondance que tes mains ont créée avec la gratitude de l'âme comblée.",
+      "Les neuf deniers de l'accomplissement brillent dans ton jardin sacré – savoure l'abondance que tes mains ont créée avec la gratitude de l'âme comblée.",
       "Offre-toi quelque chose de beau aujourd'hui – tu l'as mérité. Le plaisir du luxe gagné par le travail est incomparable.",
       "L'abondance que tu vis est le fruit de tes choix. Sois reconnaissant, partage quand tu peux, et continue à cultiver ton jardin avec amour."
     ],
@@ -3793,7 +3793,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Réussite professionnelle et indépendance financière. Objectifs atteints.",
       "Le succès professionnel t'entoure – savoure le fruit de tes efforts.",
       "L'indépendance financière gagnée par le travail est la plus douce.",
-      "Les neuf pentacles de la réussite professionnelle brillent – l'indépendance financière couronne les années de dévouement et de discipline.",
+      "Les neuf deniers de la réussite professionnelle brillent – l'indépendance financière couronne les années de dévouement et de discipline.",
       "Tu as atteint un niveau de réussite professionnelle remarquable. Savoure-le – et utilise cette position pour aider d'autres personnes à progresser à leur tour.",
       "L'indépendance financière est le fruit de tes choix et de ton travail. Protège-la avec sagesse et continue à investir en toi-même."
     ],
@@ -3807,13 +3807,13 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
     ]
   },
   73: {
-    name: "Dix de Pentacles",
+    name: "Dix de Deniers",
     keywords: ["héritage", "famille", "richesse", "stabilité"],
     upright: [
       "Richesse familiale, héritage, stabilité générationnelle et accomplissement.",
       "Les générations se réunissent sous l'arche de l'abondance – l'héritage coule.",
       "La richesse qui traverse les générations. La famille prospère ensemble.",
-      "Les dix pentacles brillent dans l'arbre de la lignée – la richesse sacrée coule à travers les générations comme un fleuve d'or qui nourrit ceux qui l'honorent.",
+      "Les dix deniers brillent dans l'arbre de la lignée – la richesse sacrée coule à travers les générations comme un fleuve d'or qui nourrit ceux qui l'honorent.",
       "Pense à long terme : que veux-tu laisser derrière toi ? Un héritage ne se mesure pas qu'en argent – les valeurs, les souvenirs et l'amour comptent plus.",
       "La stabilité que tu as construite bénéficie à ceux que tu aimes. C'est la plus grande forme de réussite – une vie qui nourrit les générations."
     ],
@@ -3821,7 +3821,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Conflits d'héritage, problèmes familiaux ou perte de richesse.",
       "L'héritage divise plutôt qu'il n'unit – l'argent teste les liens familiaux.",
       "La stabilité générationnelle est menacée par les discordes.",
-      "L'arbre de la lignée tremble – les pentacles de l'héritage tombent dans la discorde familiale et la richesse qui devait unir devient poison qui divise.",
+      "L'arbre de la lignée tremble – les deniers de l'héritage tombent dans la discorde familiale et la richesse qui devait unir devient poison qui divise.",
       "Les tensions familiales autour de l'argent ou de l'héritage sont douloureuses. La communication directe et honnête est la seule issue – évite les intermédiaires.",
       "Les conflits familiaux liés aux biens matériels blessent profondément. Rappelle-toi : les relations valent plus que les possessions."
     ],
@@ -3829,7 +3829,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Construis pour les générations futures. La vraie richesse se transmet.",
       "L'héritage n'est pas seulement matériel – transmets aussi sagesse et amour.",
       "La famille est la plus grande richesse. Nourris ces liens avec soin.",
-      "Les dix pentacles de l'héritage sacré attendent d'être transmis – construis non seulement pour toi mais pour les générations qui marcheront dans tes pas.",
+      "Les dix deniers de l'héritage sacré attendent d'être transmis – construis non seulement pour toi mais pour les générations qui marcheront dans tes pas.",
       "Que ce soit un testament, une lettre de valeurs, ou simplement du temps partagé – commence à construire ton héritage aujourd'hui. Il n'est jamais trop tôt.",
       "La plus grande richesse que tu puisses transmettre est l'amour, les valeurs et la sagesse. Les biens matériels sont un bonus – pas l'essentiel."
     ],
@@ -3837,7 +3837,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Amour stable et familial. Engagement à long terme et création de foyer.",
       "L'amour construit des dynasties – l'union crée un héritage pour les générations.",
       "La relation mûrit vers la stabilité familiale et la création d'un héritage commun.",
-      "Les dix pentacles de l'amour dynastique brillent sur le foyer – l'union sacrée crée un héritage d'amour qui bénira les générations à venir.",
+      "Les dix deniers de l'amour dynastique brillent sur le foyer – l'union sacrée crée un héritage d'amour qui bénira les générations à venir.",
       "Ta relation a le potentiel de créer quelque chose de durable. Investissez ensemble dans votre avenir commun – projets, famille, valeurs partagées.",
       "L'amour que vous construisez ensemble est un héritage vivant. Chaque moment de bonheur partagé vous enrichit tous les deux, et aussi ceux qui vous entourent."
     ],
@@ -3845,7 +3845,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Entreprise familiale ou succès transmissible. Richesse durable.",
       "Ton travail crée un héritage – pense au-delà de toi-même.",
       "La carrière qui construit pour les générations futures est la plus satisfaisante.",
-      "Les dix pentacles de l'empire professionnel scintillent – la carrière qui bâtit un héritage transmissible est la couronne ultime du succès.",
+      "Les dix deniers de l'empire professionnel scintillent – la carrière qui bâtit un héritage transmissible est la couronne ultime du succès.",
       "Pense à la durabilité de ce que tu construis professionnellement. Une entreprise, un savoir-faire, une réputation – ce sont des héritages qui perdurent.",
       "Le succès professionnel le plus gratifiant est celui qui bénéficie à d'autres. Crée quelque chose qui durera au-delà de toi."
     ],
@@ -3853,19 +3853,19 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Héritage spirituel et sagesse ancestrale. Connexion aux racines.",
       "La lignée spirituelle te soutient – honore ceux qui t'ont précédé.",
       "L'arbre de vie spirituel s'enracine dans la sagesse des ancêtres.",
-      "Les dix pentacles de la lignée spirituelle brillent dans l'arbre de vie – les ancêtres de sagesse soutiennent ton chemin depuis les racines éternelles.",
+      "Les dix deniers de la lignée spirituelle brillent dans l'arbre de vie – les ancêtres de sagesse soutiennent ton chemin depuis les racines éternelles.",
       "Connecte-toi à ta lignée spirituelle, qu'elle soit familiale, culturelle ou choisie. Tu portes en toi la sagesse de ceux qui t'ont précédé.",
       "L'héritage spirituel que tu reçois et transmets est le plus précieux de tous. Honore la sagesse du passé tout en y ajoutant ta propre lumière."
     ]
   },
   74: {
-    name: "Page de Pentacles",
+    name: "Page de Deniers",
     keywords: ["apprentissage", "opportunité", "ambition", "étude"],
     upright: [
       "Apprentissage, nouvelle opportunité matérielle et ambition studieuse.",
-      "Le jeune étudiant contemple son pentacle – les possibilités s'ouvrent à l'esprit curieux.",
+      "Le jeune étudiant contemple son denier – les possibilités s'ouvrent à l'esprit curieux.",
       "L'opportunité d'apprendre et de grandir se présente. Saisis-la.",
-      "Le Page des terres contemple le pentacle doré de l'opportunité – les mystères de l'abondance s'ouvrent à l'apprenti qui étudie avec dévotion.",
+      "Le Page des terres contemple le denier doré de l'opportunité – les mystères de l'abondance s'ouvrent à l'apprenti qui étudie avec dévotion.",
       "Une opportunité d'apprentissage se présente – cours en ligne, stage, formation, livre. Saisis-la maintenant, elle ne sera peut-être pas là demain.",
       "Ta curiosité et ton ambition sont tes plus grands atouts. Continue à apprendre, à explorer, à grandir – chaque connaissance est un investissement pour l'avenir."
     ],
@@ -3873,15 +3873,15 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Manque de concentration, opportunité manquée ou plans irréalistes.",
       "L'étudiant se laisse distraire de ses études – l'opportunité glisse entre ses doigts.",
       "L'ambition sans travail n'est que rêverie.",
-      "Le pentacle tombe des mains distraites du Page – l'opportunité sacrée s'envole quand l'attention se disperse et les rêves restent sans fondation.",
+      "Le denier tombe des mains distraites du Page – l'opportunité sacrée s'envole quand l'attention se disperse et les rêves restent sans fondation.",
       "Tu te laisses distraire de tes objectifs. Recentre-toi – bloque les notifications, pose le téléphone et concentre-toi sur ce qui compte vraiment.",
       "Les rêves sans plan d'action restent des rêves. Si tu veux quelque chose, commence par la première étape concrète – même minuscule."
     ],
     advice: [
       "Sois studieux et attentif aux opportunités. L'apprentissage ouvre des portes.",
-      "Le pentacle des possibilités attend – étudie-le avec attention et ambition.",
-      "Chaque compétence apprise est un pentacle dans ta poche.",
-      "Le pentacle de l'apprentissage sacré attend dans tes mains – étudie les mystères de l'abondance avec la patience et l'attention du novice dévoué.",
+      "Le denier des possibilités attend – étudie-le avec attention et ambition.",
+      "Chaque compétence apprise est un denier dans ta poche.",
+      "Le denier de l'apprentissage sacré attend dans tes mains – étudie les mystères de l'abondance avec la patience et l'attention du novice dévoué.",
       "Investis dans ton éducation et tes compétences. Chaque heure d'apprentissage est un dépôt sur ton compte « avenir ». Le rendement sera exceptionnel.",
       "La curiosité et l'humilité sont tes meilleurs professeurs. Reste ouvert à l'apprentissage – les plus grandes découvertes viennent souvent d'endroits inattendus."
     ],
@@ -3889,7 +3889,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Nouvel apprentissage dans l'amour ou relation qui enseigne.",
       "Le jeune amour apprend en chemin – sois patient avec ses leçons.",
       "La curiosité amoureuse ouvre des portes vers une connexion plus profonde.",
-      "Le Page de l'amour contemple le pentacle du cœur naissant – chaque relation est un apprentissage sacré qui enseigne l'art d'aimer.",
+      "Le Page de l'amour contemple le denier du cœur naissant – chaque relation est un apprentissage sacré qui enseigne l'art d'aimer.",
       "Si tu débutes en amour, sois patient avec toi-même. Chaque relation t'apprend quelque chose – même celles qui ne durent pas.",
       "La curiosité envers ton partenaire garde la relation vivante. Pose des questions, découvre de nouvelles facettes – l'amour est un apprentissage constant."
     ],
@@ -3897,7 +3897,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Nouvelles études ou opportunité de formation. Début de carrière.",
       "L'apprentissage professionnel ouvre les portes du succès – investis en toi-même.",
       "L'opportunité de carrière demande préparation et étude.",
-      "Le pentacle de l'apprentissage professionnel brille – le cosmos ouvre les portes de la connaissance à l'apprenti qui étudie avec la passion du débutant.",
+      "Le denier de l'apprentissage professionnel brille – le cosmos ouvre les portes de la connaissance à l'apprenti qui étudie avec la passion du débutant.",
       "C'est le moment d'investir dans une formation ou une certification. L'argent et le temps consacrés à l'apprentissage finissent toujours par rapporter.",
       "Le début de carrière ou un changement de direction demande de l'humilité. Accepte d'être débutant – les experts d'aujourd'hui étaient tous des novices hier."
     ],
@@ -3905,13 +3905,13 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
       "Début d'études spirituelles. Apprenti sur le chemin sacré.",
       "Le novice spirituel découvre les premiers mystères – étudie avec révérence.",
       "La curiosité spirituelle est le premier pas vers la sagesse.",
-      "Le novice du temple intérieur contemple le premier pentacle de la sagesse – les portes des mystères s'ouvrent à celui qui approche avec humilité et émerveillement.",
+      "Le novice du temple intérieur contemple le premier denier de la sagesse – les portes des mystères s'ouvrent à celui qui approche avec humilité et émerveillement.",
       "Tu commences un nouveau chapitre spirituel. Approche-le avec l'émerveillement d'un enfant – les meilleurs chercheurs sont ceux qui osent ne rien savoir.",
       "Chaque tradition spirituelle a quelque chose à t'enseigner. Reste curieux et ouvert – la sagesse se cache parfois dans les endroits les plus inattendus."
     ]
   },
   75: {
-    name: "Cavalier de Pentacles",
+    name: "Cavalier de Deniers",
     keywords: ["travail", "fiabilité", "routine", "progression"],
     upright: [
       "Travail acharné, fiabilité, progression constante et méthode.",
@@ -3963,7 +3963,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
     ]
   },
   76: {
-    name: "Reine de Pentacles",
+    name: "Reine de Deniers",
     keywords: ["abondance", "nourriture", "pragmatisme", "générosité"],
     upright: [
       "Abondance généreuse, pragmatisme terrestre et soin maternel.",
@@ -4015,7 +4015,7 @@ export const frTarotTranslations: Record<number, TarotCardTranslation> = {
     ]
   },
   77: {
-    name: "Roi de Pentacles",
+    name: "Roi de Deniers",
     keywords: ["richesse", "sécurité", "leadership", "abondance"],
     upright: [
       "Richesse établie, sécurité, leadership matériel et abondance maîtrisée.",

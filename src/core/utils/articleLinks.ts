@@ -30,8 +30,9 @@ const QUOTES_CLOSE = '“”"«»‘’\''
 const escapeRegExp = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 /**
- * Suit names have common alternatives the generated texts use ("As de Bastos" for the
- * table's "As de Varas", "Huit de Deniers" for "Huit de Pentacles").
+ * Suit names have common alternatives the generated texts use ("As de Varas" for the
+ * table's "As de Bastos", "Huit de Pentacles" for "Huit de Deniers"). Spanish and French
+ * texts are normalised to Bastos/Deniers when read (suitNames.ts); the pairs stay for raw text.
  */
 const SUIT_SYNONYMS: string[][] = [
   ['Varas', 'Bastos'],

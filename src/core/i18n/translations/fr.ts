@@ -590,7 +590,7 @@ export const fr = {
   'guide.article.tarot.content.history':
     "L'histoire du tarot remonte à plusieurs siècles. Les premiers jeux de tarot attestés viennent du nord de l'Italie, au XVe siècle. Ce n'est qu'au XVIIIe siècle que des occultistes ont commencé à attribuer aux cartes des significations symboliques plus profondes. Aujourd'hui, le tarot est utilisé dans le monde entier comme outil d'introspection.",
   'guide.article.tarot.content.structure':
-    'Un jeu de tarot classique compte 78 cartes : 22 Arcanes majeurs, qui représentent les grands thèmes de la vie, et 56 Arcanes mineurs, qui reflètent les situations du quotidien. Les Arcanes mineurs se répartissent en quatre couleurs : Bâtons (Feu), Coupes (Eau), Épées (Air) et Pentacles (Terre).',
+    'Un jeu de tarot classique compte 78 cartes : 22 Arcanes majeurs, qui représentent les grands thèmes de la vie, et 56 Arcanes mineurs, qui reflètent les situations du quotidien. Les Arcanes mineurs se répartissent en quatre couleurs : Bâtons (Feu), Coupes (Eau), Épées (Air) et Deniers (Terre).',
   'guide.article.tarot.content.usage':
     "Sur 4mytarot.com, nous utilisons le tarot comme un miroir de tes pensées et de tes émotions. Les cartes offrent des images symboliques qui invitent à la réflexion, sans rien prédire de l'avenir. Chaque tirage est une invitation à regarder ta situation actuelle sous un nouvel angle.",
   'guide.article.tarot.content.conclusion':
@@ -717,7 +717,7 @@ export const fr = {
   'guide.article.beginners.content.whatIsTarot':
     "Avant d'apprendre à lire le tarot : qu'est-ce que le tarot, au juste ? C'est un jeu de 78 cartes à la symbolique riche, utilisé depuis des siècles pour l'introspection. Contrairement à une idée répandue, le tarot moderne ne sert pas à prédire, mais à repérer des schémas, des émotions et de nouvelles perspectives. Le tarot est un miroir de tes pensées intérieures.",
   'guide.article.beginners.content.deckStructure':
-    "Les cartes de tarot expliquées : les 78 cartes se répartissent en deux groupes. Les Arcanes majeurs (22 cartes) représentent les grands thèmes de la vie, comme « Le Mat » pour les nouveaux départs ou « La Mort » pour la transformation. Les Arcanes mineurs (56 cartes) reflètent les situations du quotidien et se divisent en quatre couleurs : Bâtons (énergie, action), Coupes (émotions, relations), Épées (pensées, communication) et Pentacles (vie matérielle, travail).",
+    "Les cartes de tarot expliquées : les 78 cartes se répartissent en deux groupes. Les Arcanes majeurs (22 cartes) représentent les grands thèmes de la vie, comme « Le Mat » pour les nouveaux départs ou « La Mort » pour la transformation. Les Arcanes mineurs (56 cartes) reflètent les situations du quotidien et se divisent en quatre couleurs : Bâtons (énergie, action), Coupes (émotions, relations), Épées (pensées, communication) et Deniers (vie matérielle, travail).",
   'guide.article.beginners.content.firstSteps':
     "Tes premiers pas pour lire les cartes de tarot : 1) Familiarise-toi avec ton jeu – regarde chaque carte tranquillement. 2) Commence par des questions simples sur ton quotidien. 3) Démarre avec la carte du jour en ligne – tire une carte chaque jour et note tes impressions. 4) Évite les questions fermées (oui/non) et préfère les questions ouvertes comme « À quoi devrais-je faire attention aujourd'hui ? ».",
   'guide.article.beginners.content.howToInterpret':
@@ -760,7 +760,7 @@ export const fr = {
   'gallery.wands': 'Bâtons',
   'gallery.cups': 'Coupes',
   'gallery.swords': 'Épées',
-  'gallery.pentacles': 'Pentacles',
+  'gallery.pentacles': 'Deniers',
   'gallery.majorDescription':
     'Les 22 Arcanes majeurs représentent les grands thèmes de la vie et des leçons spirituelles.',
   'gallery.wandsDescription':
@@ -770,7 +770,7 @@ export const fr = {
   'gallery.swordsDescription':
     "Les Épées représentent les pensées, la communication, les conflits et la clarté. Elles symbolisent l'esprit.",
   'gallery.pentaclesDescription':
-    'Les Pentacles symbolisent la vie matérielle, le travail, l’argent et la santé. Ils représentent le corps et le concret.',
+    'Les Deniers symbolisent la vie matérielle, le travail, l’argent et la santé. Ils représentent le corps et le concret.',
   'gallery.element.fire': 'Feu',
   'gallery.element.water': 'Eau',
   'gallery.element.air': 'Air',
@@ -1137,7 +1137,7 @@ export const fr = {
   'legung.suit.wands': 'Bâtons',
   'legung.suit.cups': 'Coupes',
   'legung.suit.swords': 'Épées',
-  'legung.suit.pentacles': 'Pentacles',
+  'legung.suit.pentacles': 'Deniers',
 
   // Suit distribution
   'legung.result.suitDistribution.title': 'Répartition des éléments',
@@ -3227,35 +3227,35 @@ export const fr = {
   ],
   'legung.result.closingImpulse.suitEnergy.pentacles': [
     // Direct (0-2)
-    'Les Pentacles ancrent ton tirage – un temps pour avancer concrètement. Construis sur des fondations solides et nourris ce qui dure.',
-    'La stabilité matérielle façonne ces cartes. Les Pentacles te rappellent la valeur de la patience et du travail constant.',
+    'Les Deniers ancrent ton tirage – un temps pour avancer concrètement. Construis sur des fondations solides et nourris ce qui dure.',
+    'La stabilité matérielle façonne ces cartes. Les Deniers te rappellent la valeur de la patience et du travail constant.',
     'La terre nourrit ce tirage. Le bien-être physique, la sécurité financière et la croissance constante sont tes thèmes.',
     // Fluide (3-5)
-    'Comme des graines dans un sol fertile, les Pentacles grandissent en silence et avec régularité. Fais confiance à ce qui est en train de naître.',
-    'Les Pentacles te relient à la force nourricière de la terre. Dans la lenteur réside la force, dans la constance réside la magie.',
-    'Le monde matériel et le corps demandent ton attention. Les Pentacles rappellent que le concret aussi peut être sacré.',
+    'Comme des graines dans un sol fertile, les Deniers grandissent en silence et avec régularité. Fais confiance à ce qui est en train de naître.',
+    'Les Deniers te relient à la force nourricière de la terre. Dans la lenteur réside la force, dans la constance réside la magie.',
+    'Le monde matériel et le corps demandent ton attention. Les Deniers rappellent que le concret aussi peut être sacré.',
     // Réflexif (6-8)
-    "Qu'est-ce qui te donne une vraie sécurité ? La présence marquée des Pentacles interroge ton rapport aux biens, au corps et au monde matériel.",
-    'Entre avoir et être – les Pentacles invitent à la réflexion. De quoi as-tu vraiment besoin pour te sentir ancré ?',
-    "La terre te porte, mais que lui demandes-tu en retour ? Les Pentacles interrogent l'équilibre entre prendre et donner.",
+    "Qu'est-ce qui te donne une vraie sécurité ? La présence marquée des Deniers interroge ton rapport aux biens, au corps et au monde matériel.",
+    'Entre avoir et être – les Deniers invitent à la réflexion. De quoi as-tu vraiment besoin pour te sentir ancré ?',
+    "La terre te porte, mais que lui demandes-tu en retour ? Les Deniers interrogent l'équilibre entre prendre et donner.",
     // Mystique (9-11)
-    'Les Pentacles sont la lumière cristallisée de la terre. En eux reposent la sagesse des millénaires et la patience des montagnes.',
-    'Gaïa elle-même parle à travers ce tirage. Les Pentacles te relient au battement de cœur de la planète et de tous les êtres qui y vivent.',
-    'Les Pentacles sont des portes vers la force élémentaire de la terre. Dans le silence de la pierre et la patience de la croissance, tu trouves la vérité éternelle.',
+    'Les Deniers sont la lumière cristallisée de la terre. En eux reposent la sagesse des millénaires et la patience des montagnes.',
+    'Gaïa elle-même parle à travers ce tirage. Les Deniers te relient au battement de cœur de la planète et de tous les êtres qui y vivent.',
+    'Les Deniers sont des portes vers la force élémentaire de la terre. Dans le silence de la pierre et la patience de la croissance, tu trouves la vérité éternelle.',
     // Zeitgenössisch (12-17)
-    "Beaucoup de Pentacles = cap sur le concret. Finances, santé, projets tangibles – c'est le moment de construire.",
-    "L'énergie des Pentacles est pragmatique. Qu'est-ce qui t'apporterait plus de stabilité maintenant ? Fais-le.",
-    'Les Pentacles te disent : investis en toi-même. Formation, santé, épargne – les bases comptent.',
-    "Conseil Pentacles : fais un plan concret. Les rêves sont beaux, mais les Pentacles demandent des actes.",
-    'La terre des Pentacles récompense la patience. Ce que tu plantes maintenant, tu le récolteras – donne-toi du temps.',
-    "L'ancrage est ta force en ce moment. Les Pentacles te rappellent de prendre soin de ton corps et de tes ressources.",
+    "Beaucoup de Deniers = cap sur le concret. Finances, santé, projets tangibles – c'est le moment de construire.",
+    "L'énergie des Deniers est pragmatique. Qu'est-ce qui t'apporterait plus de stabilité maintenant ? Fais-le.",
+    'Les Deniers te disent : investis en toi-même. Formation, santé, épargne – les bases comptent.',
+    "Conseil Deniers : fais un plan concret. Les rêves sont beaux, mais les Deniers demandent des actes.",
+    'La terre des Deniers récompense la patience. Ce que tu plantes maintenant, tu le récolteras – donne-toi du temps.',
+    "L'ancrage est ta force en ce moment. Les Deniers te rappellent de prendre soin de ton corps et de tes ressources.",
     // Empathisch (18-23)
-    "Les Pentacles te rappellent avec douceur : tu mérites la sécurité et le confort. Ce n'est pas du matérialisme – c'est de l'amour de soi.",
-    "Si tu t'inquiètes pour l'avenir matériel, c'est compréhensible. Les Pentacles te montrent que tu construis plus que tu ne le penses.",
-    "Ton corps est ton temple. Les Pentacles t'invitent à en prendre soin avec la même tendresse que celle que tu offres aux autres.",
-    'La patience que les Pentacles demandent peut être frustrante. Mais rappelle-toi : les plus beaux arbres ont mis des années à pousser.',
-    "Tu travailles dur, et cela mérite d'être reconnu. Les Pentacles célèbrent chacun de tes efforts constants.",
-    'Les Pentacles te rassurent : tu es sur des fondations solides. Même si tu ne le vois pas encore, la récolte viendra.',
+    "Les Deniers te rappellent avec douceur : tu mérites la sécurité et le confort. Ce n'est pas du matérialisme – c'est de l'amour de soi.",
+    "Si tu t'inquiètes pour l'avenir matériel, c'est compréhensible. Les Deniers te montrent que tu construis plus que tu ne le penses.",
+    "Ton corps est ton temple. Les Deniers t'invitent à en prendre soin avec la même tendresse que celle que tu offres aux autres.",
+    'La patience que les Deniers demandent peut être frustrante. Mais rappelle-toi : les plus beaux arbres ont mis des années à pousser.',
+    "Tu travailles dur, et cela mérite d'être reconnu. Les Deniers célèbrent chacun de tes efforts constants.",
+    'Les Deniers te rassurent : tu es sur des fondations solides. Même si tu ne le vois pas encore, la récolte viendra.',
   ],
 
   'legung.cardBack': 'Dos de carte de tarot',
@@ -3772,7 +3772,7 @@ export const fr = {
   'dashboard.statistics.suit.wands': 'Bâtons',
   'dashboard.statistics.suit.cups': 'Coupes',
   'dashboard.statistics.suit.swords': 'Épées',
-  'dashboard.statistics.suit.pentacles': 'Pentacles',
+  'dashboard.statistics.suit.pentacles': 'Deniers',
   'dashboard.statistics.premiumRequired':
     'Les statistiques complètes sont réservées aux utilisateurs Premium',
   'dashboard.statistics.unlockFull': 'Débloquer Premium',
@@ -4183,7 +4183,7 @@ export const fr = {
   'admin.lexikon.generatingCard': "Génération",
   'admin.lexikon.groupCups': "Coupes (36-49)",
   'admin.lexikon.groupMajor': "Arcanes majeurs (0-21)",
-  'admin.lexikon.groupPentacles': "Pentacles (64-77)",
+  'admin.lexikon.groupPentacles': "Deniers (64-77)",
   'admin.lexikon.groupSwords': "Épées (50-63)",
   'admin.lexikon.groupWands': "Bâtons (22-35)",
   'admin.lexikon.id': "ID",
@@ -4439,7 +4439,7 @@ export const fr = {
   'admin.tarotDebug.stylesTitle': "Comparaison des variantes de style",
   'admin.tarotDebug.suitCups': "Coupes",
   'admin.tarotDebug.suitMajor': "Arcanes majeurs",
-  'admin.tarotDebug.suitPentacles': "Pentacles",
+  'admin.tarotDebug.suitPentacles': "Deniers",
   'admin.tarotDebug.suitSwords': "Épées",
   'admin.tarotDebug.suitWands': "Bâtons",
   'admin.tarotDebug.title': "Débogage : variantes de texte du tarot",
@@ -4463,7 +4463,7 @@ export const fr = {
   'admin.tarotMatrix.legendPartial': "50-99 % – Partiellement complet",
   'admin.tarotMatrix.suitCups': "Coupes",
   'admin.tarotMatrix.suitMajor': "Arcanes majeurs",
-  'admin.tarotMatrix.suitPentacles': "Pentacles",
+  'admin.tarotMatrix.suitPentacles': "Deniers",
   'admin.tarotMatrix.suitSwords': "Épées",
   'admin.tarotMatrix.suitWands': "Bâtons",
   'admin.tarotMatrix.tableTitle': "Couverture par carte",
@@ -5237,7 +5237,7 @@ export const fr = {
   // SEO Meta - Phase 1: New dedicated meta tags
   'lexicon.meta.title': 'Signification des cartes du tarot : les 78 cartes | 4mytarot',
   'lexicon.meta.description':
-    "Le lexique complet du tarot : signification essentielle, pistes de réflexion et questions typiques pour les 78 cartes, du Mat au Roi de Pentacles. Gratuit.",
+    "Le lexique complet du tarot : signification essentielle, pistes de réflexion et questions typiques pour les 78 cartes, du Mat au Roi de Deniers. Gratuit.",
 
   'moonSignsPage.meta.title':
     'Signes lunaires : les 12 profils émotionnels | 4mytarot',
@@ -6993,7 +6993,7 @@ export const fr = {
   'tarot.suits.wands': 'Bâtons',
   'tarot.suits.cups': 'Coupes',
   'tarot.suits.swords': 'Épées',
-  'tarot.suits.pentacles': 'Pentacles',
+  'tarot.suits.pentacles': 'Deniers',
   'tarot.suits.major': 'Arcanes majeurs',
 
   // Personal Summary Teaser (Homepage)

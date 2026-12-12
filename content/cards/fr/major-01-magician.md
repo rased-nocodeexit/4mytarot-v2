@@ -4,7 +4,7 @@ metaDescription: Le Magicien penche vers le oui. Ce qu'il dit en sentiments, en 
 ---
 ## Symbolisme du Magicien
 
-Le Rider-Waite-Smith classique, publié en 1909 avec les dessins de Pamela Colman Smith, représente Le Magicien sous le numéro I. Debout derrière une table, il lève vers le ciel une baguette tenue de la main droite, tandis que sa main gauche pointe vers le sol. Au-dessus de sa tête flotte le signe de l'infini, une sorte de huit couché. Sur la table sont posés les quatre emblèmes des couleurs du tarot : une coupe, une épée, un pentacle et un bâton. Des roses rouges et des lys blancs encadrent la scène.
+Le Rider-Waite-Smith classique, publié en 1909 avec les dessins de Pamela Colman Smith, représente Le Magicien sous le numéro I. Debout derrière une table, il lève vers le ciel une baguette tenue de la main droite, tandis que sa main gauche pointe vers le sol. Au-dessus de sa tête flotte le signe de l'infini, une sorte de huit couché. Sur la table sont posés les quatre emblèmes des couleurs du tarot : une coupe, une épée, un denier et un bâton. Des roses rouges et des lys blancs encadrent la scène.
 
 Le geste vers le haut et vers le bas résume la carte : relier une idée à sa réalisation concrète, ce que la tradition formule par « ce qui est en haut est comme ce qui est en bas ». Les quatre objets montrent que tous les moyens sont déjà sur la table ; il reste à choisir lequel utiliser. Le signe de l'infini évoque une énergie qui se renouvelle lorsqu'elle est bien dirigée, et le duo des roses et des lys associe le désir à la clarté d'intention. Dans le Tarot de Marseille, la même carte s'appelle Le Bateleur.
 

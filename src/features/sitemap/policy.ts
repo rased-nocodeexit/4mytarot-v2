@@ -183,13 +183,13 @@ export function guideEntries(
   guides: { slug: string; isPublished: boolean; indexable: boolean; updatedAt: Date | string }[],
   abs: AbsoluteUrl,
   /** Optional: a newer date for one language (e.g. its Markdown text was edited). */
-  modifiedFor?: (locale: Locale, updatedAt: Date | string) => Date | string,
+  modifiedFor?: (locale: Locale, updatedAt: Date | string, slug: string) => Date | string,
 ): SitemapEntry[] {
   const docs: DbDoc[] = []
   for (const g of guides) {
     for (const locale of LOCALES) {
       const path = hrefOrNull(locale, { key: 'guideArticle', slug: g.slug })
-      if (path) docs.push({ group: g.slug, locale, path, isPublished: g.isPublished, indexable: g.indexable, updatedAt: modifiedFor ? modifiedFor(locale, g.updatedAt) : g.updatedAt })
+      if (path) docs.push({ group: g.slug, locale, path, isPublished: g.isPublished, indexable: g.indexable, updatedAt: modifiedFor ? modifiedFor(locale, g.updatedAt, g.slug) : g.updatedAt })
     }
   }
   return dbEntries(docs, abs)
