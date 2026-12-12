@@ -50,7 +50,7 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     'birthCard', 'loveTarot', 'yearlyHoroscope', 'yearlyHoroscopeSign',
     // Keyword research 2026-12: moon-calendar year pages and the next full moon.
     'moonCalendarYear', 'fullMoon',
-    // Keyword research 2026-12, idea 8: the Lebenszahl calculator (German only).
+    // Keyword research 2026-12, idea 8: the life path number calculator (German first, all six since 2026-12-12).
     'lifePathNumber',
     // Keyword research 2026-12, idea 6: the monthly horoscope (German, year-free URLs).
     'monthlyHoroscope', 'monthlyHoroscopeSign',
@@ -352,24 +352,46 @@ describe('yearly horoscopes (new in v2, German only)', () => {
   })
 })
 
-describe('Lebenszahl calculator (new in v2, German only)', () => {
-  it('lives at /de/lebenszahl-berechnen/ and rewrites to the life-path-number folder', () => {
-    expect(href('de', { key: 'lifePathNumber' })).toBe('/de/lebenszahl-berechnen/')
-    expect(resolvePath('/de/lebenszahl-berechnen/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'lifePathNumber' } })
-    expect(internalPath('de', { key: 'lifePathNumber' })).toBe('/de/life-path-number/')
-    expect(enumerateStaticRoutes('de')).toContainEqual({ key: 'lifePathNumber' })
-    expect(alternates({ key: 'lifePathNumber' })).toEqual([{ locale: 'de', href: '/de/lebenszahl-berechnen/' }])
+/** The life path number calculator: German first (2026-12-09), the other five languages on 2026-12-12. */
+const LIFE_PATH_URLS = {
+  de: '/de/lebenszahl-berechnen/',
+  en: '/en/life-path-number-calculator/',
+  es: '/es/calcular-numero-de-vida/',
+  it: '/it/calcolo-numero-del-destino/',
+  fr: '/fr/calcul-chemin-de-vie/',
+  tr: '/tr/yasam-yolu-sayisi-hesaplama/',
+} as const
+
+describe('life path number calculator (new in v2, all six languages)', () => {
+  it('lives at each market’s own slug and rewrites to the life-path-number-calculator folder (the English slug, as for every page)', () => {
+    for (const locale of LOCALES) {
+      expect(href(locale, { key: 'lifePathNumber' })).toBe(LIFE_PATH_URLS[locale])
+      expect(resolvePath(LIFE_PATH_URLS[locale])).toEqual({ kind: 'route', locale, route: { key: 'lifePathNumber' } })
+      expect(internalPath(locale, { key: 'lifePathNumber' })).toBe(`/${locale}/life-path-number-calculator/`)
+      expect(enumerateStaticRoutes(locale)).toContainEqual({ key: 'lifePathNumber' })
+      expect(LIFE_PATH_URLS[locale]).toMatch(/^\/[a-z]{2}\/[a-z0-9]+(-[a-z0-9]+)*\/$/)
+    }
   })
 
-  it('does not exist in other languages or under its folder name', () => {
-    expect(resolvePath('/de/life-path-number/').kind).toBe('not-found')
-    expect(resolvePath('/de/Lebenszahl-Berechnen').kind).toBe('redirect')
-    for (const locale of LOCALES.filter((l) => l !== 'de')) {
-      expect(hrefOrNull(locale, { key: 'lifePathNumber' })).toBeNull()
-      expect(resolvePath(`/${locale}/lebenszahl-berechnen/`).kind).toBe('not-found')
-      expect(resolvePath(`/${locale}/life-path-number/`).kind).toBe('not-found')
-      expect(enumerateStaticRoutes(locale).some((r) => r.key === 'lifePathNumber')).toBe(false)
+  it('links all six languages to each other with hreflang', () => {
+    expect(alternates({ key: 'lifePathNumber' })).toEqual(LOCALES.map((locale) => ({ locale, href: LIFE_PATH_URLS[locale] })))
+  })
+
+  it('uses slugs no other page of the language has, and no other language’s slug', () => {
+    for (const locale of LOCALES) {
+      const others = enumerateStaticRoutes(locale).filter((r) => r.key !== 'lifePathNumber').map((r) => href(locale, r))
+      expect(others).not.toContain(LIFE_PATH_URLS[locale])
+      for (const other of LOCALES.filter((l) => l !== locale)) {
+        expect(resolvePath(LIFE_PATH_URLS[other].replace(`/${other}/`, `/${locale}/`)).kind).toBe('not-found')
+      }
     }
+    expect(new Set(Object.values(LIFE_PATH_URLS).map((u) => u.split('/')[2])).size).toBe(6)
+  })
+
+  it('does not exist under its folder name in other languages; wrong case redirects', () => {
+    for (const locale of LOCALES.filter((l) => l !== 'en')) expect(resolvePath(`/${locale}/life-path-number-calculator/`).kind).toBe('not-found')
+    expect(resolvePath('/de/Lebenszahl-Berechnen').kind).toBe('redirect')
+    expect(resolvePath('/en/Life-Path-Number-Calculator')).toEqual({ kind: 'redirect', location: LIFE_PATH_URLS.en })
   })
 })
 

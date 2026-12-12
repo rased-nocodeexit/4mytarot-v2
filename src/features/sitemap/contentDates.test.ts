@@ -14,6 +14,7 @@ describe('lastmod of code-based pages', () => {
     expect(codeContentModified({ key: 'faq' }, 'de')).toBe(V2_LAUNCH)
     expect(codeContentModified({ key: 'moonCalendarMonth' }, 'de')).toBe('2026-12-08')
     expect(codeContentModified({ key: 'lifePathNumber' }, 'de')).toBe('2026-12-09')
+    for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'lifePathNumber' }, l)).toBe('2026-12-12')
   })
 
   it('has well-formed release dates in a plausible range', () => {

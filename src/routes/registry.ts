@@ -53,13 +53,27 @@ export type PartnerSection = (typeof PARTNER_SECTIONS)[number]
 export const BLOG_SEGMENT = 'blog'
 
 /**
- * Routes that exist only in some locales: the app/ folder name and the public slug per locale.
- * Everything else exists in all six.
+ * Routes with an app/ folder of their own and a public slug per locale, outside ROUTE_PATHS:
+ * pages that exist only in some locales (a locale without a slug has no page) and pages added
+ * later with slugs chosen per market. Everything else exists in all six via ROUTE_PATHS.
  */
 const LOCALE_ONLY_PATHS = {
   rauhnaechte: { folder: 'rauhnaechte', paths: { de: 'rauhnaechte' } },
-  /** New in v2 (keyword research 2026-12, idea 8): the Lebenszahl calculator. */
-  lifePathNumber: { folder: 'life-path-number', paths: { de: 'lebenszahl-berechnen' } },
+  /**
+   * New in v2 (keyword research 2026-12, idea 8): the life path number calculator, German first
+   * (2026-12-09), the other five on 2026-12-12 with each market's search term.
+   */
+  lifePathNumber: {
+    folder: 'life-path-number-calculator',
+    paths: {
+      de: 'lebenszahl-berechnen',
+      en: 'life-path-number-calculator',
+      es: 'calcular-numero-de-vida',
+      it: 'calcolo-numero-del-destino',
+      fr: 'calcul-chemin-de-vie',
+      tr: 'yasam-yolu-sayisi-hesaplama',
+    },
+  },
 } as const satisfies Record<string, { folder: string; paths: Partial<Record<Locale, string>> }>
 type LocaleOnlyKey = keyof typeof LOCALE_ONLY_PATHS
 const LOCALE_ONLY_KEYS = Object.keys(LOCALE_ONLY_PATHS) as LocaleOnlyKey[]
@@ -139,7 +153,8 @@ function buildPath(locale: Locale, structure: Locale, route: Route, internal = f
     case 'lifePathNumber': {
       const own = localeOnlyPath(route.key, locale)
       if (!own) return null
-      rest = structure === locale ? own : LOCALE_ONLY_PATHS[route.key].folder
+      // The app folder for the rewrite (also in English, where slug and folder differ).
+      rest = internal ? LOCALE_ONLY_PATHS[route.key].folder : own
       break
     }
     case 'lexiconEntry':

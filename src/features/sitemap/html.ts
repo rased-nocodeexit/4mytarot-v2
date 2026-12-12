@@ -14,7 +14,7 @@ import { COMBINATION_GROUPS, TAROT_GROUPS } from '@/routes/groups'
 import { COMBINATION_GROUPS_COPY } from '@/features/tarot-content/combinationGroups'
 import { monthlyCopy } from '@/features/astro/monthly/copy'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
-import { LIFE_PATH_COPY } from '@/features/numerology/content'
+import { lifePathContent } from '@/features/numerology/content'
 import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
 import type { Locale } from '@/routes/locales'
 import { href, hrefOrNull, type Route } from '@/routes/registry'
@@ -191,7 +191,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         route({ key: 'birthCard' }, NEW_PAGE_LABELS[locale].birthCard),
         route({ key: 'loveTarot' }, NEW_PAGE_LABELS[locale].loveTarot),
         ...optional({ key: 'rauhnaechte' }, 'Rauhnächte'),
-        ...optional({ key: 'lifePathNumber' }, LIFE_PATH_COPY.linkLabel),
+        route({ key: 'lifePathNumber' }, lifePathContent(locale).copy.linkLabel),
         route({ key: 'tarotSpreads' }, NEW_PAGE_LABELS[locale].spreads),
         ...SPREADS.map((s) => route({ key: 'spread', spread: s }, spreadName(locale, t, s))),
         route({ key: 'gallery' }, t('nav.gallery')),

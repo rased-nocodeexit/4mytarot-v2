@@ -1,10 +1,10 @@
 'use client'
 
 /**
- * Lebenszahl calculator: date of birth → life path number, with every step of the working and
+ * Life path number calculator (all six languages): date of birth → life path number, with every step of the working and
  * a jump link to the number's section. Same form and result pattern as the birth-card tool;
  * the twelve texts, the method and the FAQ are server-rendered around it
- * (app/[lang]/(site)/life-path-number). Calculation: src/core/utils/lifePath.ts.
+ * (app/[lang]/(site)/life-path-number-calculator). Calculation: src/core/utils/lifePath.ts.
  */
 import Link from 'next/link'
 import { useState } from 'react'
@@ -14,11 +14,11 @@ import { styles } from '@/features/reading/motion'
 import { field, keywordChip, overline } from '@/features/reading/ui'
 import { cn } from '@/ui/cn'
 import { buttonClass } from '@/ui/primitives'
-import { fillLifePath, lifePathAnchor, type LIFE_PATH_COPY } from './content'
+import { fillLifePath, lifePathAnchor, type LifePathContent, type LifePathCopy } from './content'
 
 const DAYS = Array.from({ length: 31 }, (_, i) => i + 1)
 const select = cn(field, 'cursor-pointer appearance-none pr-10 font-semibold')
-export type LifePathToolCopy = Pick<typeof LIFE_PATH_COPY, 'form' | 'result'>
+export type LifePathToolCopy = Pick<LifePathCopy, 'form' | 'result'> & Pick<LifePathContent, 'numberName' | 'colon' | 'anchor'>
 /** Theme and keywords of a number, for the result (the full texts stay in the HTML). */
 export type LifePathSummary = { name: string; keywords: readonly string[] }
 
@@ -105,7 +105,9 @@ export function LifePathTool({
           <div className="min-w-0">
             <p className={overline}>{copy.result.overline}</p>
             <h2 className="mt-2 hyphens-auto text-[2.1rem] font-[450] leading-[1.06] tracking-[-0.02em] text-ink sm:text-[2.6rem]">
-              Lebenszahl {number}: {text.name}
+              {fillLifePath(copy.numberName, { n: number })}
+              {copy.colon}
+              {text.name}
             </h2>
             {master ? <p className="mt-2 font-semibold text-accent">{fillLifePath(copy.result.master, { root })}</p> : null}
             <ul className="mt-4 flex flex-wrap justify-center gap-2 sm:justify-start">
@@ -131,12 +133,12 @@ export function LifePathTool({
         </div>
 
         <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-start">
-          <a href={`#${lifePathAnchor(number)}`} className={buttonClass('primary', 'md', 'group')}>
+          <a href={`#${lifePathAnchor(copy, number)}`} className={buttonClass('primary', 'md', 'group')}>
             {fillLifePath(copy.result.readMore, { n: number })}
             <ArrowDown className="size-4 transition group-hover:translate-y-0.5" aria-hidden />
           </a>
           {master ? (
-            <a href={`#${lifePathAnchor(root)}`} className={buttonClass('secondary', 'md', 'group')}>
+            <a href={`#${lifePathAnchor(copy, root)}`} className={buttonClass('secondary', 'md', 'group')}>
               {fillLifePath(copy.result.readRoot, { root })}
               <ArrowDown className="size-4 transition group-hover:translate-y-0.5" aria-hidden />
             </a>

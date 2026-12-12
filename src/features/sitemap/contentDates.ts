@@ -52,6 +52,7 @@ export const CONTENT_RELEASES: readonly Release[] = [
   { date: '2026-12-09', locales: ['de'], keys: ['chineseHoroscope'], note: '448e302 / 3853ccd: Chinese New Year table, Year of the Fire Goat' },
   { date: '2026-12-09', locales: NON_GERMAN, keys: ['chineseHoroscope', 'chineseZodiacComparison'], note: '9cdf69e: Chinese zodiac result texts rewritten' },
   { date: '2026-12-12', locales: ALL_LOCALES, keys: ['guideCombinations', 'guideCombinationsGroup'], note: 'combinations split into a hub and five group pages (page weight)' },
+  { date: '2026-12-12', locales: NON_GERMAN, keys: ['lifePathNumber'], note: 'life path number calculator in en, es, it, fr, tr' },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */
