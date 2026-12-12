@@ -17,6 +17,11 @@ describe('lastmod of code-based pages', () => {
     for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'lifePathNumber' }, l)).toBe('2026-12-12')
   })
 
+  it('dates the horoscope hub by its monthly section in the five newer monthly languages only', () => {
+    expect(codeContentModified({ key: 'horoscopesOverview' }, 'de')).toBe('2026-12-08')
+    for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'horoscopesOverview' }, l)).toBe('2026-12-12')
+  })
+
   it('has well-formed release dates in a plausible range', () => {
     for (const r of [...CONTENT_RELEASES.map((x) => x.date), ...Object.values(LONGFORM_MODIFIED.cards), ...Object.values(LONGFORM_MODIFIED.guides)]) {
       expect(r).toMatch(/^\d{4}-\d{2}-\d{2}$/)

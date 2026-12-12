@@ -277,7 +277,7 @@ const AREA_ICON = { love: Heart, career: Briefcase, finance: Coins, health: Acti
 /**
  * Items of the period switcher for one sign; `current` is 'day', 'week', 'month' or a life area
  * ('year': none of these, the yearly page adds its own item). The monthly tab appears only in
- * languages with monthly pages (German).
+ * languages with monthly pages (src/routes/monthly.ts).
  */
 export function periodItems(locale: Locale, sign: WesternSign, current: 'day' | 'week' | 'month' | 'year' | LifeArea, labels: { daily: string; weekly: string }) {
   const monthly = hrefOrNull(locale, { key: 'monthlyHoroscopeSign', sign })

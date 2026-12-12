@@ -66,7 +66,7 @@ const ASTRO_KEYS: ReadonlySet<Route['key']> = new Set<Route['key']>([
   // Yearly horoscopes (German only so far, see src/routes/yearly.ts).
   'yearlyHoroscope',
   'yearlyHoroscopeSign',
-  // Monthly horoscope (German only, year-free URLs, see src/routes/monthly.ts).
+  // Monthly horoscope (all six languages, year-free URLs, see src/routes/monthly.ts).
   'monthlyHoroscope',
   'monthlyHoroscopeSign',
 ])

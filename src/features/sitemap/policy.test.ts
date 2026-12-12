@@ -75,9 +75,9 @@ describe('static routes', () => {
     expect(main.map((e) => e.loc)).not.toContain(abs('/de/horoskope/heute/widder/'))
     // 12 signs × (profile + daily + weekly + 4 areas) + 12 Chinese signs, plus (new in v2) the moon
     // calendar, next full moon, retrograde and ascendant pages and, for each of the 12 calendar years
-    // (2024–2035), 12 months + 1 moon year + 1 retrograde year — × 6 locales,
-    // plus the German yearly horoscope 2027 (hub + 12 signs) and the German monthly horoscope (hub + 12 signs)
-    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14) * 6 + 13 + 13)
+    // (2024–2035), 12 months + 1 moon year + 1 retrograde year, and the year-free monthly horoscope
+    // (hub + 12 signs) — × 6 locales, plus the German yearly horoscope 2027 (hub + 12 signs)
+    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14 + 13) * 6 + 13)
     expect(new Set(all).size).toBe(all.length)
   })
 
@@ -90,8 +90,8 @@ describe('static routes', () => {
     for (const path of ['/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/en/moon-calendar/december-2035/', '/tr/ay-takvimi/aralik-2035/']) {
       expect(locs).not.toContain(abs(path))
     }
-    // Months of 5 years, moon and retrograde year pages of all 12 years; the yearly horoscope is not a calendar page.
-    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 12 + 12 * 2) * 6 + 13 + 13)
+    // Months of 5 years, moon and retrograde year pages of all 12 years, monthly horoscope (13) in every language; the yearly horoscope (13, German) is not a calendar page.
+    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 12 + 12 * 2 + 13) * 6 + 13)
     expect(isCalendarMonthIndexable(2025, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2029, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2024, 2026)).toBe(false)
@@ -110,14 +110,24 @@ describe('static routes', () => {
     expect(astro.find((e) => e.loc === abs('/de/horoskope/2027/'))!.alternates).toBeUndefined()
   })
 
-  it('lists the year-free monthly horoscope in German only, without hreflang', () => {
+  it('lists the year-free monthly horoscope in all six languages, cross-linked with hreflang', () => {
     const locs = astro.map((e) => e.loc)
-    expect(locs).toContain(abs('/de/horoskope/monat/'))
-    expect(locs).toContain(abs('/de/horoskope/monat/widder/'))
-    for (const locale of LOCALES.filter((l) => l !== 'de')) {
-      expect(ROUTES[locale].some((r) => r.key === 'monthlyHoroscope' || r.key === 'monthlyHoroscopeSign')).toBe(false)
+    const hubs = ['/de/horoskope/monat/', '/en/horoscopes/monthly/', '/fr/horoscopes/mois/', '/it/oroscopi/mese/', '/es/horoscopos/mensual/', '/tr/burclar/aylik/']
+    for (const hub of hubs) expect(locs).toContain(abs(hub))
+    const signs = ['/de/horoskope/monat/steinbock/', '/en/horoscopes/monthly/capricorn/', '/fr/horoscopes/mois/capricorne/', '/it/oroscopi/mese/capricorno/', '/es/horoscopos/mensual/capricornio/', '/tr/burclar/aylik/oglak/']
+    for (const sign of signs) expect(locs).toContain(abs(sign))
+    for (const locale of LOCALES) {
+      expect(ROUTES[locale].filter((r) => r.key === 'monthlyHoroscope' || r.key === 'monthlyHoroscopeSign')).toHaveLength(13)
     }
-    expect(astro.find((e) => e.loc === abs('/de/horoskope/monat/steinbock/'))!.alternates).toBeUndefined()
+    // Reciprocal: every language page lists all six (itself included) and x-default = German.
+    for (const sign of signs) {
+      const e = astro.find((x) => x.loc === abs(sign))!
+      expect(Object.keys(e.alternates!).sort()).toEqual([...LOCALES, 'x-default'].sort())
+      expect(Object.values(e.alternates!).filter((u) => u !== abs('/de/horoskope/monat/steinbock/')).sort()).toEqual(signs.slice(1).map(abs).sort())
+      expect(e.alternates!['x-default']).toBe(abs('/de/horoskope/monat/steinbock/'))
+    }
+    const hub = astro.find((x) => x.loc === abs('/tr/burclar/aylik/'))!
+    expect(Object.values(hub.alternates!)).toEqual(expect.arrayContaining(hubs.map(abs)))
   })
 
   it('cross-links translations with hreflang + x-default, but not single-locale pages', () => {

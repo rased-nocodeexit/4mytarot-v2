@@ -1,18 +1,27 @@
 /**
- * Written issues of the monthly horoscope (/de/horoskope/monat/…), one file per language and
- * month in this folder ("de-2027-01.ts"), keyed by "YYYY-MM". The URLs carry no month: each
- * page shows the issue of the current Zurich month, or, while that month has no issue, the
- * newest earlier one; before the first issue's month (the first issue goes live in late
- * December), the first issue. See monthlyIssueKey().
+ * Written issues of the monthly horoscope (/de/horoskope/monat/…, /en/horoscopes/monthly/… and
+ * the other languages of src/routes/monthly.ts), one file per language and month in this folder
+ * ("de-2027-01.ts", "en-2027-01.ts"), keyed by "YYYY-MM". The URLs carry no month: each page
+ * shows the issue of the current Zurich month, or, while that month has no issue, the newest
+ * earlier one; before the first issue's month (the first issue goes live in late December), the
+ * first issue. See monthlyIssueKey().
  *
- * New month: copy the previous file, rewrite every text against that month's computed sky
- * (src/features/astro/monthly/sky.ts) and add one line to ISSUES below. The tests in
- * src/features/astro/monthly/content.test.ts check sections, lengths, dates and distinctness
- * for every issue listed here.
+ * New month: write it in all six languages (the pages are linked to each other by hreflang, so
+ * no language should lag behind). Copy the previous files, rewrite every text against that
+ * month's computed sky (src/features/astro/monthly/sky.ts) and add one line per language to
+ * ISSUES below. The non-German issues are written natively for their market from the same sky
+ * and the same key days as the German one, not translated word for word. The tests in
+ * src/features/astro/monthly/content.test.ts check sections, lengths, dates, wording and
+ * distinctness for every issue listed here.
  */
 import type { Language } from '../../i18n/types'
 import type { ZodiacKey } from '../../lib/astroDay'
 import { DE_2027_01 } from './de-2027-01'
+import { EN_2027_01 } from './en-2027-01'
+import { ES_2027_01 } from './es-2027-01'
+import { FR_2027_01 } from './fr-2027-01'
+import { IT_2027_01 } from './it-2027-01'
+import { TR_2027_01 } from './tr-2027-01'
 
 export interface MonthlyKeyDay {
   /** Zurich day "YYYY-MM-DD" of a computed event of the month (checked by the tests). */
@@ -51,9 +60,12 @@ export interface MonthlyIssue {
 }
 
 const ISSUES: Partial<Record<Language, Record<string, MonthlyIssue>>> = {
-  de: {
-    '2027-01': DE_2027_01,
-  },
+  de: { '2027-01': DE_2027_01 },
+  en: { '2027-01': EN_2027_01 },
+  es: { '2027-01': ES_2027_01 },
+  it: { '2027-01': IT_2027_01 },
+  fr: { '2027-01': FR_2027_01 },
+  tr: { '2027-01': TR_2027_01 },
 }
 
 export const monthKey = (year: number, month: number) => `${year}-${String(month).padStart(2, '0')}`

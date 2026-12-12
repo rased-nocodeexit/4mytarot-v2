@@ -1,6 +1,6 @@
 /**
- * Monthly horoscope hub (/de/horoskope/monat/): the current issue for all 12 signs. The URL has
- * no month; the issue is the one of the current Zurich month (or the nearest written one, see
+ * Monthly horoscope hub (/de/horoskope/monat/, /en/horoscopes/monthly/ and the other languages
+ * of src/routes/monthly.ts): the current issue for all 12 signs. The URL has no month; the issue is the one of the current Zurich month (or the nearest written one, see
  * @core/data/monthlyHoroscope), read through currentMonthlyIssue() with a short cacheLife.
  * Shows the editorial reading of the month, the computed sky of the month, the twelve signs with
  * their teaser and the method note.
