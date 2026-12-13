@@ -54,8 +54,16 @@ export function enablePixel(pixelId: string) {
 }
 
 /** Consent withdrawn: no more pings, pixel cookies removed. Nothing happens if never loaded. */
+/** Consent withdrawn: the pixel stops measuring and its first-party cookies are deleted. */
 export function disablePixel() {
-  if (typeof window !== 'undefined' && window.oaiq) window.oaiq('consent', false)
+  if (typeof window === 'undefined') return
+  if (window.oaiq) window.oaiq('consent', false)
+  const host = window.location.hostname.replace(/^www\./, '')
+  for (const name of ['__oppref', '__obref']) {
+    for (const domain of ['', `; domain=${host}`, `; domain=.${host}`]) {
+      document.cookie = `${name}=; Max-Age=0; path=/${domain}`
+    }
+  }
 }
 
 function readCookie(name: string): string | null {
