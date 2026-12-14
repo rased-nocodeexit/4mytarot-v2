@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece el Tres de Bastos, la cart
 
 Invertida, la carta puede indicar que sus sentimientos están en pausa: le importas, pero tiene la cabeza en otro proyecto, en otra ciudad o en una decisión pendiente. Tómalo como una tendencia sobre la que reflexionar, no como una certeza; lo que alguien siente solo puede contártelo esa persona.
 
-## Tres de Bastos: ¿sí o no?
+## Tres de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Tres de Bastos da un sí con visión de largo plazo. La razón está en los barcos: lo que has puesto en marcha ya navega, y la carta apoya seguir adelante. Eso sí, es un sí que pide algo de paciencia, porque los resultados llegan desde lejos y no siempre de inmediato. Responde especialmente bien a preguntas sobre expansión: «¿Debo presentarme a ese puesto en otra ciudad?», «¿Es buen momento para ampliar mi negocio?» o «¿Merece la pena estudiar en el extranjero?». Invertido, el sí se mantiene, aunque con demora: revisa plazos y expectativas antes de comprometerte. Puedes plantear tu propia pregunta en el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
 

@@ -20,7 +20,7 @@ If you ask what someone feels for you and the Two of Cups appears, the answer us
 
 Reversed, the feelings may be real but out of balance: warm one day, cooler the next, or held back by something unresolved between you. Treat this as a prompt for reflection rather than a reading of their mind. The clearest answer still comes from them.
 
-## Two of Cups: yes or no?
+## Two of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Two of Cups says yes, most strongly when the question involves another person. Its whole image is about agreement, so it suits questions like "Should we move in together?", "Will this collaboration work?" or "Should I reach out and make peace?" The yes assumes the other side is willing too; the card describes something two people build, not something one can push through alone. Reversed, the answer remains yes but asks for repair first: clear up the misunderstanding or rebalance the effort before you commit further. For a quick one-card answer to your own question, use the [yes or no tarot](/en/yes-no-tarot/).
 

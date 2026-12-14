@@ -20,7 +20,7 @@ Asked "what do they feel for me?", the Ace of Swords tends to point to feelings 
 
 Reversed, the card can suggest someone whose thoughts about you are muddled, or who expresses feelings in a cool, critical way that hides how much they care. Use these as prompts to reflect on what you have actually seen and heard, since only the person themselves can tell you what is going on inside them.
 
-## Ace of Swords: yes or no?
+## Ace of Swords in yes-or-no questions: the full reading
 
 **Yes** – the Ace of Swords gives a clear, decisive yes. It is the yes of the moment when you suddenly see the answer and wonder why it took so long. The card is especially fitting for questions such as "Should I tell them the truth?", "Is this the right idea to pursue?" or "Should I apply for the course I keep reading about?" Reversed, it still leans towards yes, yet it adds a condition: get your facts straight and choose your words before you move. A rushed or confused yes can blunt the sword. To ask a question of your own, try the [one-card yes or no tarot](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Quand tu demandes ce que l'autre ressent pour toi, le Page d'Épées parle d'abo
 
 Inversée, la carte peut décrire de la méfiance, de la jalousie ou une curiosité qui tourne à la vérification. La personne peut aussi cacher ce qu'elle ressent derrière l'ironie. Prends ces pistes comme des tendances à examiner : seul un échange direct te dira ce qu'il en est vraiment.
 
-## Page d'Épées : oui ou non ?
+## Page d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Page d'Épées ne tranche pas, parce qu'il en est encore au stade de la collecte d'informations. Sa réponse revient à dire : il te manque une donnée. Il éclaire bien les questions du type « Est-ce que je m'inscris à cette formation ? » ou « Est-ce que cette rumeur est fondée ? », en t'invitant à vérifier avant de conclure. Inversée, la carte penche davantage vers l'attente : les informations disponibles sont incomplètes ou déformées, et décider maintenant reviendrait à parier. Pour une nouvelle question, essaie le [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

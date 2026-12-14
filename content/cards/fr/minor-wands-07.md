@@ -20,7 +20,7 @@ Si tu tires le Sept de Bâtons en te demandant « que ressent cette personne pou
 
 Inversé, le Sept montre plutôt une personne fatiguée de lutter : contre ses propres doutes, contre les obstacles autour de vous, ou contre une situation qui lui demande trop. Elle peut alors prendre du recul sans que ses sentiments aient disparu. Vois ces indications comme des tendances qui t'aident à réfléchir ; seul un dialogue sincère éclaire vraiment le cœur de quelqu'un.
 
-## Sept de Bâtons : oui ou non ?
+## Sept de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Sept de Bâtons ne tranche pas, parce que l'issue dépend de ta capacité à tenir ta position. La porte n'est pas fermée, mais rien ne s'obtiendra sans effort ni conviction. Il répond bien aux questions où tu dois t'affirmer : « Dois-je maintenir ma demande d'augmentation ? », « Ai-je raison de défendre ce projet malgré les critiques ? ». Si ta réponse intérieure est un vrai « oui, j'y crois », la balance penche du bon côté. Inversé, la carte invite plutôt à te demander si cette bataille vaut ton énergie. Tu peux interroger le [tarot oui ou non](/fr/tarot-oui-non/) avec une question précise.
 

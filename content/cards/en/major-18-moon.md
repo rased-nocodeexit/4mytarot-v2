@@ -20,7 +20,7 @@ Ask "what do they feel for me?" and draw The Moon, and the answer tends to be: s
 
 Reversed, The Moon suggests the haze around their feelings is thinning. They may be closer to saying what they want, or to admitting that it is not what you hoped for. Treat either reading as a tendency to reflect on, not as a view into someone else's head. Only an honest conversation can show you what they really feel.
 
-## The Moon: yes or no?
+## The Moon in yes-or-no questions: the full reading
 
 **No** – at least not for now. The Moon answers no because too much is still hidden: you are being asked to decide on the strength of impressions, hopes or worries rather than facts. The card is most useful for questions like "Should I sign this contract this week?" or "Should I confront them tonight?", because it tells you to gather information first. Reversed, it stays a no, but a softer one that often means "not yet": the picture is getting clearer, and a better moment to decide may be close. You can put your own question to the [yes or no tarot with one card](/en/yes-no-tarot/).
 

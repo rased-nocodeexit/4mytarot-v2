@@ -20,7 +20,7 @@ Interés estable y con vistas al futuro: esa es la tendencia que señala el Rey 
 
 Invertida, la carta puede indicar sentimientos mezclados con control o con cálculo: interés real, pero condicionado por la conveniencia o por el miedo a perder independencia. Entiéndelo como una tendencia, no como una lectura de su mente; solo la otra persona puede decirte lo que siente.
 
-## Rey de Oros: ¿sí o no?
+## Rey de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el Rey de Oros da uno de los síes más firmes del palo, porque habla de recursos, experiencia y capacidad para sostener lo que se decide. Responde especialmente bien a preguntas de negocio, inversión o responsabilidad: «¿Acepto el puesto de dirección?», «¿Firmo este contrato?», «¿Es buen momento para ampliar mi negocio?». Invertido, el sí se mantiene, pero te pide revisar si la decisión nace de la ambición sana o del deseo de controlar, y si los números están tan claros como parecen. Para tus propias dudas concretas tienes el [tarot sí o no](/es/tarot-si-o-no/).
 

@@ -20,7 +20,7 @@ Drawn for "what do they feel for me?", the Knight of Wands usually points to str
 
 Reversed, the card can hint at feelings that blow hot and cold: intense interest one week, distraction the next, or attraction mixed with a fear of being tied down. See this as a tendency and a prompt for reflection; the person's own words, and their actions over time, will tell you more than the card can.
 
-## Knight of Wands: yes or no?
+## Knight of Wands in yes-or-no questions: the full reading
 
 **Yes** – the Knight of Wands says yes, and it is a yes that wants to move quickly. The horse in the image is already in motion; the card supports action, travel, applications, a move or a bold first step. It answers questions like "Should I go on this trip?" or "Should I open the shop this spring?" especially clearly. Reversed, the answer remains yes, with one condition: look before you leap. Check the dates, the budget and the backup plan, because the reversed knight tends to rush. You can ask your own question with the [free yes or no tarot](/en/yes-no-tarot/). For a larger choice, read [the Knight of Wands in decisions](/en/guide/cards/knight-of-wands-tarot-decision/).
 

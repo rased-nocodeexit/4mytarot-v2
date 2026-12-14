@@ -20,7 +20,7 @@ Se la domanda è "cosa prova per me?", L'Imperatore indica sentimenti seri e ori
 
 Rovesciata, la carta può parlare di sentimenti trattenuti dietro un'apparente freddezza, o di un attaccamento che tende al possesso. Leggi questi segnali come una tendenza su cui riflettere e non come una verità sulla mente dell'altra persona: per saperlo davvero serve un dialogo diretto.
 
-## L'Imperatore: sì o no?
+## L'Imperatore nelle domande sì o no: l'interpretazione completa
 
 **Sì** – L'Imperatore risponde sì, ma è un sì che richiede organizzazione. La carta favorisce le domande legate a stabilità, responsabilità e scelte a lungo termine: firmare un contratto, accettare un ruolo di guida, comprare casa, mettere ordine nelle finanze. Il messaggio è che il terreno è solido, a patto che tu faccia la tua parte con metodo. Al rovescio non diventa un no: ti avverte però di non imporre i tuoi piani agli altri e di non irrigidirti su un'unica strada. Fai la tua domanda nel [consulto sì o no dei tarocchi](/it/tarocchi-si-o-no/).
 

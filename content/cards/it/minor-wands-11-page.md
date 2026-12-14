@@ -20,7 +20,7 @@ Se ti chiedi cosa provi l'altra persona e peschi il Fante di Bastoni, la carta d
 
 Rovesciata, la carta parla piuttosto di un interesse intermittente, che si accende e si spegne, o di segnali contraddittori: entusiasmo a parole e poca continuità nei fatti. Considerala una tendenza da osservare con calma; le intenzioni reali di qualcuno emergono soprattutto da ciò che fa nel tempo e da ciò che ti dice apertamente.
 
-## Fante di Bastoni: sì o no?
+## Fante di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Fante di Bastoni dà un sì vivace, soprattutto quando la domanda riguarda un inizio. "Mi iscrivo a quel corso?", "Mando il primo messaggio?", "Provo a proporre la mia idea?": sono il tipo di domande a cui la carta risponde meglio. Il sì premia la curiosità e il primo passo, non la garanzia di un risultato. Rovesciata, la risposta resta sì, ma in versione ridotta: prova in piccolo prima di impegnarti a fondo. Puoi fare la tua domanda con i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

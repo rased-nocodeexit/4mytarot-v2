@@ -20,7 +20,7 @@ Pour les célibataires, la lame inversée invite à regarder les anciennes batai
 
 Inversé, le Cinq d'Épées suggère plutôt un adoucissement : la personne regrette peut-être des mots trop durs et cherche une manière de revenir sans perdre la face. Prends ces lectures comme des pistes de réflexion ; ce qu'elle éprouve vraiment, seule une conversation sincère peut te le dire.
 
-## Cinq d'Épées : oui ou non ?
+## Cinq d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Cinq d'Épées penche vers le non, parce que la victoire qu'il montre laisse plus de dégâts que de gains. Si tu demandes « Dois-je insister pour qu'il ou elle reconnaisse ses torts ? » ou « Faut-il accepter ce poste obtenu en écrasant un collègue ? », la carte invite à mesurer le prix avant de foncer. Inversée, la réponse reste un non, mais elle s'ouvre sur une autre option : renoncer au combat pour trouver un accord. Elle répond bien aux questions de conflit, de négociation ou de rivalité. Pose ta propre question au [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

@@ -20,7 +20,7 @@ When you ask what someone feels for you and draw The World, the card points to f
 
 Reversed, The World can suggest feelings that are real but not fully integrated. They care, yet some part of their life, a past bond, their work or the distance between you, keeps them from committing completely. Take this as a tendency to reflect on, not as certain knowledge; a direct conversation tells you more than any card.
 
-## The World: yes or no?
+## The World in yes-or-no questions: the full reading
 
 **Yes** – The World gives one of the fullest yeses in the deck, because it speaks of things coming together. It answers questions about finishing and concluding especially well: "Should I submit the final version now?", "Is it time to wrap up this project and move on?", "Should I accept the position I have worked towards?" Reversed, the answer remains yes, with a reminder that one piece is still open, perhaps a last signature, a final conversation or a loose end you would rather skip. Try your own question in the [yes or no tarot](/en/yes-no-tarot/).
 

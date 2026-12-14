@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Tre di Spade, la carta tende a descri
 
 Rovesciata, la carta suggerisce che il dolore si sta attenuando: la persona forse sta elaborando, è più disponibile a chiarire, oppure è ancora chiusa, ma con la ferita meno aperta. Considera questa lettura una tendenza su cui riflettere: ciò che l'altro sente davvero puoi scoprirlo solo parlandone.
 
-## Tre di Spade: sì o no?
+## Tre di Spade nelle domande sì o no: l'interpretazione completa
 
 **No** – il Tre di Spade tende al no perché la situazione, in questo momento, porta con sé un dolore o una delusione che un sì non risolverebbe. Se chiedi "Torniamo insieme?" o "Devo accettare subito le sue scuse?", la carta suggerisce di non correre a coprire la ferita prima di averla guardata. Risponde bene alle domande in cui la fretta di stare meglio rischia di farti scegliere male. Rovesciata, il no si ammorbidisce senza diventare un sì: la guarigione è iniziata, ma la questione merita ancora tempo. Puoi porre una nuova domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

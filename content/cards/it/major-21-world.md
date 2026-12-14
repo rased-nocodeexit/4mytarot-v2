@@ -20,7 +20,7 @@ Alla domanda "cosa prova per me?", Il Mondo risponde con sentimenti maturi e sta
 
 Rovesciata, la carta può indicare un affetto sincero ma frenato da qualcosa di incompiuto dal suo lato, come una separazione non ancora definita o un capitolo personale da chiudere. Usa questa lettura come una tendenza da esplorare, non come una conoscenza certa: il modo più affidabile per capire cosa sente qualcuno resta chiederglielo.
 
-## Il Mondo: sì o no?
+## Il Mondo nelle domande sì o no: l'interpretazione completa
 
 **Sì** – Il Mondo è un sì pieno, quello che arriva quando i pezzi sono al loro posto. La figura nella ghirlanda non sta iniziando qualcosa: lo sta completando, e per questo la carta risponde bene a domande su conclusioni e traguardi, come "È il momento di chiudere questo capitolo?", "Accetto l'offerta all'estero?" o "Concludo la trattativa adesso?". Rovesciato, il sì resta, ma frenato da un ultimo dettaglio: un documento, un chiarimento, un saluto mai fatto. Prima di andare avanti, completa quello. Porta la tua domanda allo strumento dei [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

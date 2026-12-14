@@ -20,7 +20,7 @@ When the Page of Wands answers "what do they feel for me?", the feelings tend to
 
 Reversed, the card can show interest that is real but unsteady: attention that comes in bursts, or attraction paired with doubt about being ready for anything serious. Hold this lightly, as a tendency to reflect on. What the person truly feels is something you learn by asking, and by watching whether their actions stay consistent once the novelty settles.
 
-## Page of Wands: yes or no?
+## Page of Wands in yes-or-no questions: the full reading
 
 **Yes** – the Page of Wands backs trying something new. The figure in the image has nothing yet but an idea and the energy to follow it, and the card suggests that this is enough to begin. It answers well when your question is about a first step: "Should I sign up for the workshop?", "Should I pitch my idea?", "Should I message them first?" Reversed, it is still a yes, but a yes with homework: check that you will follow through once the novelty wears off, and give the plan some shape. Put your own question to the [yes or no tarot card](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Pour la question « que ressent-il ou que ressent-elle pour moi ? », le Quatre 
 
 Inversée, la carte suggère que l'intérêt revient : la personne redevient attentive, pose des questions, cherche à te revoir. Garde en tête que ce tirage reflète une tendance sur laquelle méditer, pas ce que quelqu'un pense en secret ; une vraie conversation reste la meilleure source.
 
-## Quatre de Coupes : oui ou non ?
+## Quatre de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Quatre de Coupes ne tranche pas, parce que la réponse dépend de ton regard. Une coupe est offerte, mais tu n'as pas encore décidé de la voir. La carte éclaire bien les questions où une proposition attend une réponse : « Dois-je accepter ce poste ? », « Faut-il redonner une chance à cette relation ? ». Elle demande alors si ton hésitation vient d'un vrai manque d'intérêt ou simplement de la lassitude. Inversée, elle penche davantage vers le oui, car les yeux s'ouvrent enfin sur l'occasion présente. Pour reformuler ta question, essaie le [tarot oui ou non](/fr/tarot-oui-non/).
 

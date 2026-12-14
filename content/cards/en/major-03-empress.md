@@ -20,7 +20,7 @@ When The Empress answers the question "what does this person feel for me?", she 
 
 Reversed, affection is probably still there, but the person may feel drained or overstretched, with too little energy left to show it. In some cases the card points to care that has become possessive. Take this as a reflection of possibilities, not as knowledge of anyone's inner life; the person themselves is the only one who can tell you.
 
-## The Empress: yes or no?
+## The Empress in yes-or-no questions: the full reading
 
 **Yes** – The Empress gives a generous yes, especially to questions about growing something: "Should I start this project?", "Is it a good time to move in together?", "Should I plant the garden I keep talking about?" Her yes tends to ripen rather than arrive overnight, so expect results that need tending. Reversed, the answer is still yes, but with a practical check: do you have the energy, time and support to nourish what you are starting, or will it draw on reserves you do not have right now? Ask about your own situation with the [yes or no tarot](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Pescato sulla domanda "cosa prova per me?", Il Mago tende a indicare un interess
 
 Se la carta è rovesciata, l'interesse può essere più strategico che sincero, oppure la persona prova qualcosa ma non riesce a tradurlo in azioni coerenti. Considera queste indicazioni una tendenza, non la lettura certa del cuore di qualcuno: ciò che un'altra persona prova lo sa solo lei, e solo lei può dirtelo.
 
-## Il Mago: sì o no?
+## Il Mago nelle domande sì o no: l'interpretazione completa
 
 **Sì** – Il Mago risponde con un sì deciso, a patto che tu voglia passare all'azione. La carta mostra qualcuno che ha in mano tutti gli strumenti: se la tua domanda riguarda qualcosa che dipende dalle tue capacità, come presentare un progetto, chiedere un aumento o avviare un'attività, il segnale è favorevole. Rovesciata, la risposta resta sì, ma ti chiede di controllare due cose: che il piano sia chiaro e che le intenzioni siano trasparenti. Risponde meno bene alle domande passive del tipo "Mi chiamerà?" e molto meglio a "Devo farmi avanti?". Prova con i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

@@ -20,7 +20,7 @@ Se ti chiedi "cosa prova per me?" e compare il Cinque di Bastoni, la carta tende
 
 Rovesciato, il clima tende a calmarsi: le difese si abbassano, oppure il confronto viene evitato e i sentimenti restano non detti. Considera tutto questo uno spunto per riflettere, perché nessuna carta può sapere al posto di un'altra persona quello che sente.
 
-## Cinque di Bastoni: sì o no?
+## Cinque di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **No** – il Cinque di Bastoni tende al no, almeno per ora. Nell'immagine nessuno vince: le forze si annullano a vicenda e la situazione resta aperta. Per questo la carta sconsiglia di forzare una risposta quando ci sono troppe voci, interessi o persone in gioco. È utile per domande come "Otterrò il posto senza difficoltà?" o "Questa trattativa si chiuderà in fretta?": il no segnala attrito, non un fallimento. Rovesciato, il no si attenua e diventa un "non ancora", perché il conflitto può sciogliersi se qualcuno propone un terreno comune. Prova a formulare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

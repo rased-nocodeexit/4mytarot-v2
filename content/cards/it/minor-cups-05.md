@@ -20,7 +20,7 @@ Quando chiedi «cosa prova per me?» e appare il Cinque di Coppe, la carta descr
 
 Rovesciata, la carta suggerisce che la persona sta cominciando a elaborare e a guardare avanti, forse con uno sguardo più indulgente verso di te o verso il passato. Prendila come una tendenza da esplorare: quello che qualcuno prova davvero lo sa soltanto quella persona, e la lettura serve più a capire te stesso che a leggere nella sua mente.
 
-## Cinque di Coppe: sì o no?
+## Cinque di Coppe nelle domande sì o no: l'interpretazione completa
 
 **No** – il Cinque di Coppe risponde con un no, o almeno con un «non adesso». La figura della carta è ancora concentrata su ciò che si è rovesciato, e decidere da quella posizione rischia di trasformare un dolore in un altro. La carta funziona bene per domande come «Devo riscrivere al mio ex stasera?» o «Rilancio subito il progetto che è fallito?», perché ti invita a lasciar decantare prima di agire. Rovesciata, il no si ammorbidisce: la risposta non cambia, ma indica che presto potresti vedere la situazione con più lucidità e rifare la domanda in modo diverso. Puoi farlo con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

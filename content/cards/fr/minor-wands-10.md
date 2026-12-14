@@ -20,7 +20,7 @@ Si tu te demandes ce que ressent l'autre et que le Dix de Bâtons sort, la répo
 
 Inversé, le tableau change : la personne commence à poser ses fardeaux. Elle peut se rendre plus disponible, ou au contraire renoncer à certains engagements, y compris affectifs. Lis cette carte comme une indication sur le contexte de ses sentiments, pas comme une lecture certaine de son cœur.
 
-## Dix de Bâtons : oui ou non ?
+## Dix de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Dix de Bâtons conseille de ne pas ajouter de poids à ce que tu portes déjà. Quand la question est « Dois-je accepter ce projet supplémentaire ? », « Est-ce que je reprends l'organisation de la fête de famille ? » ou « Faut-il signer pour plus d'heures ? », la carte répond non, du moins pas dans ces conditions. Inversée, la réponse reste un non, mais elle prend un sens libérateur : refuser quelque chose, c'est ici retrouver de l'air. Tu peux poser ta propre question au [tarot oui ou non](/fr/tarot-oui-non/).
 

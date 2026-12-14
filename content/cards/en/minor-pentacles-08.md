@@ -20,7 +20,7 @@ If you draw the Eight of Pentacles when asking what someone feels, the answer te
 
 Reversed, the card can suggest that their attention is elsewhere, often on work or a personal project, or that they feel they are trying hard without seeing results. Read this as one possible picture to reflect on. Their own words and actions will always say more.
 
-## Eight of Pentacles: yes or no?
+## Eight of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Eight of Pentacles gives a yes that you earn. The craftsman is already at work, and the card supports whatever you are willing to practice, study or build carefully. Questions like "Should I take the course?", "Will I pass if I prepare properly?" or "Is this apprenticeship a good idea?" get a clear nod. The yes has more to do with effort than with luck, so it rarely means "it will happen by itself". Reversed, the answer is still yes, with a condition attached: look at quality, avoid cutting corners and check that perfectionism is not stopping you from finishing. Try your own question in the [yes or no tarot](/en/yes-no-tarot/).
 

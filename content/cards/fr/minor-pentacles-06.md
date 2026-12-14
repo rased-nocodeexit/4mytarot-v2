@@ -20,7 +20,7 @@ Si tu demandes « qu'est-ce que cette personne ressent pour moi ? », le Six de 
 
 Inversée, la carte peut révéler un sentiment d'inégalité : la personne se sent redevable, ou pense donner plus qu'elle ne reçoit. C'est une hypothèse à vérifier en parlant avec elle, pas une certitude sur ce qu'elle vit.
 
-## Six de Deniers : oui ou non ?
+## Six de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Six de Deniers donne un oui fondé sur l'échange. Ce que tu demandes a de bonnes chances d'aboutir si chacun y trouve son compte : une aide offerte, une demande entendue, un accord jugé équitable. La carte répond particulièrement bien aux questions où il s'agit de demander ou d'offrir : « Puis-je solliciter cette bourse ? », « Dois-je prêter de l'argent à mon frère ? », « Est-ce le bon moment pour demander une augmentation ? ». Inversée, elle reste un oui, mais à clarifier : vérifie les conditions, les contreparties et ce qui n'est pas dit. Ta question trouve une première réponse dans le [tarot oui ou non](/fr/tarot-oui-non/).
 

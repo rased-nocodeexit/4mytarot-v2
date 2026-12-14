@@ -20,7 +20,7 @@ As an answer to "what are their feelings for me?", The Chariot points to purpose
 
 Reversed, the picture becomes restless. The person may feel pulled between you and other priorities, such as work, a move or an unfinished chapter, which can come across as hot-and-cold behavior. Consider this a possible reading of the situation rather than a certainty; only they can say what is really going on inside.
 
-## The Chariot: yes or no?
+## The Chariot in yes-or-no questions: the full reading
 
 **Yes** – but it is an active yes. The Chariot does not promise that something will fall into your lap; it says the way is open if you commit and keep going. That makes it a strong answer for questions about effort and initiative, like "Should I apply for the position?", "Should I take the driving test this month?" or "Is it time to launch my project?" Reversed, the answer remains yes, yet the card warns that your energy is split: settle the inner conflict first, then drive. Ask your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

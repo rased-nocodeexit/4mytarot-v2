@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Fante di Denari, la carta sugger
 
 Rovesciata, la carta può indicare un interesse frenato dall'insicurezza o da priorità diverse, come gli studi o la stabilità economica. Può anche descrivere qualcuno che non sa ancora cosa vuole. Considerala una tendenza su cui riflettere: i sentimenti di un'altra persona si scoprono solo parlando con lei.
 
-## Fante di Denari: sì o no?
+## Fante di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Fante di Denari risponde sì, ma è un sì da coltivare. Non indica un risultato immediato, piuttosto l'inizio giusto di qualcosa che darà frutti con il tempo e con l'impegno. Funziona molto bene per domande su studio e formazione: "Mi iscrivo a questo corso?", "Accetto il tirocinio?", "Comincio a mettere da parte dei soldi per quel progetto?". Rovesciata, la risposta resta affermativa, ma ti avverte che senza costanza l'occasione rischia di sfumare. Puoi formulare la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

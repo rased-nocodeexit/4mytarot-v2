@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece El Mundo, la carta habla de un
 
 Invertida, la carta sugiere que el afecto está ahí, pero esa persona tiene un capítulo sin cerrar que le impide entregarse del todo: una relación anterior, un cambio de ciudad pendiente o una etapa profesional que la absorbe. Úsalo como pista para tu propia reflexión; para saber dónde está esa persona de verdad, lo mejor sigue siendo preguntárselo.
 
-## El Mundo: ¿sí o no?
+## El Mundo en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Mundo da un sí de culminación. La carta representa el final logrado de un recorrido, así que apoya sobre todo las preguntas que tienen que ver con terminar, cerrar o dar el salto a una nueva etapa. Funciona muy bien con consultas como «¿Entrego ya el proyecto?» o «¿Acepto el trabajo en otro país?». Invertido, la respuesta sigue siendo sí, pero llega más despacio: falta rematar ese último tramo que siempre cuesta más. Puedes consultar tu propia pregunta en el [tarot sí o no gratis](/es/tarot-si-o-no/).
 

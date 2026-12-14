@@ -20,7 +20,7 @@ As an answer to "what are their feelings for me?", Temperance points to affectio
 
 Reversed, the card can suggest the person is unsure how much to invest, perhaps giving a lot one week and pulling back the next while they sort out their own balance. Take this as a gentle indication, not as a reading of their mind; asking them directly is still the most reliable way to know.
 
-## Temperance: yes or no?
+## Temperance in yes-or-no questions: the full reading
 
 **Yes** – Temperance supports what you have in mind, provided you go about it with patience and moderation. Its yes is quiet rather than triumphant: the plan can work, but probably not at the pace you would like, and not if you go all in at once. Reversed, the answer stays yes, with a clear condition to rebalance first, for example by not taking on a second commitment before the first one is stable. The card answers questions about compromise, recovery and gradual change especially well. Try your own question in the [yes or no tarot](/en/yes-no-tarot/).
 

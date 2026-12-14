@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Due di Spade, la carta tende a descri
 
 Rovesciata, la carta può indicare che le difese si allentano: i sentimenti trattenuti possono emergere, a volte all'improvviso, con una confessione o una presa di posizione chiara. In altri casi la confusione aumenta. Prendila come una tendenza da esplorare: solo un confronto diretto ti dirà che cosa sente davvero quella persona.
 
-## Due di Spade: sì o no?
+## Due di Spade nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Due di Spade mostra una decisione sospesa, e per questo non può dare una risposta netta. Il risultato dipende da informazioni che ancora non hai o che preferisci non guardare. La carta risponde bene alle domande in cui la scelta spetta a te, come "Accetto il trasferimento in un'altra città?": più che un sì o un no, ti dice "non ancora, finché non togli la benda". Rovesciata, il forse si mette in movimento: lo stallo si sblocca e la risposta diventa presto evidente, spesso perché le circostanze decidono al posto tuo. Prova a formulare una domanda più specifica con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

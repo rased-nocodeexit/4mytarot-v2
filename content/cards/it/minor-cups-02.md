@@ -20,7 +20,7 @@ Alla domanda «cosa prova per me?», il Due di Coppe dritto è una delle rispost
 
 Rovesciata, la carta suggerisce che i sentimenti ci sono ma non sono sincronizzati: forse la persona prova qualcosa e teme di non essere ricambiata, oppure si sente sbilanciata, come se stesse dando più di quanto riceve. Può indicare anche un malinteso rimasto in sospeso. Prendila come una tendenza su cui riflettere: i sentimenti di un'altra persona li conosce davvero solo lei, e il modo più semplice per saperli resta chiederlo.
 
-## Due di Coppe: sì o no?
+## Due di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Due di Coppe risponde con un sì che nasce dall'accordo. Le due coppe che si incontrano descrivono una situazione in cui entrambe le parti vogliono la stessa cosa, ed è per questo che la carta funziona benissimo per domande su relazioni, alleanze e riconciliazioni: «Ha senso proporre un chiarimento?», «Accetto di aprire l'attività con la mia amica?», «Firmo l'accordo con questo collaboratore?». Rovesciata, il sì diventa condizionato: verifica che l'interesse sia davvero reciproco e che nessuno stia cedendo solo per evitare il conflitto. Per domande che riguardano solo te, senza un'altra persona coinvolta, la carta è meno eloquente. Prova con i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

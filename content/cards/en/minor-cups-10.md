@@ -20,7 +20,7 @@ When the Ten of Cups answers "what do they feel for me?", it tends to describe s
 
 Reversed, the card can point to someone who longs for that sense of belonging but doubts that your lives would fit together, or who is attached to an ideal and not yet to you as you are. Read these as tendencies to think about. What another person really feels is theirs to tell.
 
-## Ten of Cups: yes or no?
+## Ten of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Ten of Cups is one of the warmest yes cards in the deck, because its scene is about something good that is shared and lasting. It answers questions about home and belonging especially well: "Should we move in together?", "Is it a good idea to host the family this year?" or "Should I reconnect with my sister?" Reversed, the answer remains yes, but ask whether you are saying yes to the people or only to the picture. You can try your own question with the [yes or no tarot](/en/yes-no-tarot/).
 

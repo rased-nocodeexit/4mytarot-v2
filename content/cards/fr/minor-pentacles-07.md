@@ -20,7 +20,7 @@ Avec le Sept de Deniers sur la question « quels sont ses sentiments pour moi ? 
 
 Inversée, la carte peut indiquer une personne qui s'impatiente, ou qui a l'impression de donner sans retour. Le tarot éclaire une tendance ; le cœur de l'autre, lui, se découvre en échangeant.
 
-## Sept de Deniers : oui ou non ?
+## Sept de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Sept de Deniers ne tranche pas, parce que la récolte n'est pas encore mûre. La réponse dépend de deux choses : le temps que tu acceptes de donner, et le bilan honnête de ce qui a déjà poussé. Si les premiers signes sont bons, la carte penche vers « oui, mais plus tard » ; si tu arroses depuis longtemps sans rien voir venir, elle suggère de revoir le plan. Elle convient bien aux questions de rythme : « Mon projet finira-t-il par payer ? », « Dois-je continuer cette formation ? ». Inversée, l'impatience brouille la réponse : attends d'y voir plus clair. Pose ta question au [tarot oui ou non](/fr/tarot-oui-non/).
 

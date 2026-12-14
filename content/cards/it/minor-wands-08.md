@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare l'Otto di Bastoni, la carta tende a
 
 Rovesciato, l'interesse può esserci ma restare bloccato da dubbi, impegni o timidezza, oppure accendersi e poi calare in fretta. Consideralo uno spunto per riflettere, non una certezza: quello che un'altra persona prova può dirtelo solo lei, possibilmente con parole chiare.
 
-## Otto di Bastoni: sì o no?
+## Otto di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – l'Otto di Bastoni dà un sì rapido. I bastoni sono già in volo e nulla sembra fermarli: la carta indica una situazione in movimento, in cui le risposte potrebbero arrivare prima del previsto. Funziona bene per domande sui tempi e sulle comunicazioni, come "Avrò presto notizie?", "Devo mandare quel messaggio adesso?" o "Il progetto partirà a breve?". Rovesciata, il sì resta, ma con un freno: possibili ritardi, malintesi o una fretta che rischia di mancare il bersaglio. Prima di agire, chiarisci che cosa vuoi dire. Prova a porre la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

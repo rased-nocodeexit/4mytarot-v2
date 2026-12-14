@@ -20,7 +20,7 @@ Pour les célibataires, la lame inversée met souvent en évidence une rupture q
 
 Inversé, la carte suggère que la personne se remet doucement et pourrait regarder le passé avec plus de recul. Ces lectures restent des pistes de réflexion ; ce que ressent l'autre, seule une parole franche peut l'éclairer.
 
-## Dix d'Épées : oui ou non ?
+## Dix d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Dix d'Épées répond clairement non, surtout si ta question porte sur la poursuite de quelque chose : « Est-ce que cette relation peut repartir comme avant ? », « Dois-je relancer ce projet abandonné ? ». La carte indique qu'un chapitre est clos et qu'insister risquerait de prolonger la douleur. Ce non n'est pas un verdict sur ton avenir ; il concerne ce qui est derrière toi. Inversé, il reste négatif, mais signale le début de la remontée. La carte répond bien aux questions de fin et de rupture. Interroge le [tarot oui ou non](/fr/tarot-oui-non/) pour ta propre question.
 

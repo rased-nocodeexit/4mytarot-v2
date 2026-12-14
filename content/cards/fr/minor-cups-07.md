@@ -20,7 +20,7 @@ Si tu demandes « que ressent cette personne pour moi ? », le Sept de Coupes su
 
 À l'envers, la carte évoque plutôt quelqu'un qui commence à y voir clair : soit l'attirance se précise et devient un choix, soit l'illusion retombe. Lis ces pistes comme des tendances à vérifier ; seule une conversation franche te dira ce que l'autre éprouve.
 
-## Sept de Coupes : oui ou non ?
+## Sept de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Sept de Coupes ne tranche pas, parce que la question elle-même manque souvent de contours. Quand plusieurs options semblent possibles à la fois, aucune réponse nette ne peut sortir du tirage. La carte répond donc mieux si tu reformules : au lieu de « vais-je trouver ma voie ? », demande « est-ce que je postule à ce poste précis ? ». Inversé, le peut-être se rapproche d'une décision, car le choix se clarifie, mais c'est à toi de le faire. Essaie une question resserrée avec le [tarot oui ou non en une carte](/fr/tarot-oui-non/), et approfondis la méthode avec [le Sept de Coupes face à une décision](/fr/guide/cartes/sept-de-coupes-tarot-decision/).
 

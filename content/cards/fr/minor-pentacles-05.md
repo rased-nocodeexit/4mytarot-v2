@@ -20,7 +20,7 @@ Sur la question « où en sont ses sentiments pour moi ? », le Cinq de Deniers 
 
 Inversée, la carte suggère que cette personne reprend confiance et revient vers toi, plus ouverte qu'avant. Ce sont des tendances à explorer avec elle, jamais une lecture certaine de son cœur.
 
-## Cinq de Deniers : oui ou non ?
+## Cinq de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Cinq de Deniers déconseille d'avancer tel quel. Le décor l'explique : le froid, la marche pénible et des ressources qui manquent ne forment pas le bon terrain pour un engagement ou une dépense importante. Souvent, la carte signale qu'il te faut d'abord du soutien, une réserve d'argent ou du repos avant de dire oui. Elle répond clairement aux questions du type « Est-ce le moment d'investir ? » ou « Dois-je emprunter pour ce projet ? ». Inversée, le non s'adoucit et ressemble à un « pas encore » : la situation s'améliore, sans être stabilisée. Tu peux formuler une autre question avec le [tarot oui ou non](/fr/tarot-oui-non/).
 

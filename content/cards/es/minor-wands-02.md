@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Dos de Bastos, la carta sue
 
 Invertida, la carta suele apuntar a dudas que frenan: miedo a perder independencia o estabilidad, o planes personales que esa persona todavía no sabe cómo combinar con una relación. El sentimiento puede existir, pero el paso queda en suspenso. Recuerda que la carta señala tendencias; el corazón de otra persona solo se conoce hablando con ella.
 
-## Dos de Bastos: ¿sí o no?
+## Dos de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Dos de Bastos dice sí, siempre que haya un plan detrás. La carta muestra a alguien que tiene el mundo literalmente en la mano: los recursos y la visión están, falta concretar el rumbo. Por eso responde especialmente bien a preguntas sobre expansión y cambios meditados, como «¿Pido el traslado a otra sede?» o «¿Me matriculo en el máster de otra ciudad?». Invertida, la respuesta sigue siendo afirmativa, pero señala que el plan necesita más realismo o que el miedo a lo desconocido lo está retrasando. Haz tu pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

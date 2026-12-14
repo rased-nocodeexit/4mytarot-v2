@@ -20,7 +20,7 @@ Quand tu poses la question « que ressent cette personne pour moi ? », le Cinq 
 
 Inversée, la carte évoque des tensions que la personne garde pour elle : elle évite la confrontation, préfère se taire plutôt que de risquer un conflit. Considère ces pistes comme une tendance à observer ; ce que quelqu'un éprouve réellement, seul un échange direct peut te l'apprendre.
 
-## Cinq de Bâtons : oui ou non ?
+## Cinq de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Cinq de Bâtons penche vers le non, du moins pour l'instant. Trop de forces tirent dans des directions différentes, et une réponse claire ne peut pas émerger de cette mêlée. Ce non ne signifie pas « jamais » ; il dit plutôt « pas comme ça » ou « pas tant que le désaccord n'est pas réglé ». Il répond bien aux questions où plusieurs personnes ont leur mot à dire : un projet de groupe, une décision familiale, une candidature très disputée. Inversé, le non s'adoucit, car la tension peut retomber. Pose ta question au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

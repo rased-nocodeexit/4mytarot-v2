@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi Il Matto, la carta tende a descrivere un
 
 Rovesciata, la carta può indicare sentimenti incerti: la persona è attratta, ma esita a impegnarsi o cambia tono da un giorno all'altro. Prendi queste letture come una tendenza su cui riflettere, non come una certezza su ciò che accade nella mente di un altro. Per sapere cosa prova davvero qualcuno, la via resta parlarne con quella persona.
 
-## Il Matto: sì o no?
+## Il Matto nelle domande sì o no: l'interpretazione completa
 
 **Sì** – Il Matto dà un sì aperto, soprattutto alle domande che riguardano un inizio. È la carta di chi parte, e la sua risposta incoraggia a provare: iscriverti a quel corso, accettare il trasferimento, scrivere tu il primo messaggio. Il sì però riguarda il movimento, non la garanzia del risultato. Quando la carta esce rovesciata il sì rimane, ma con una condizione: prepara almeno l'essenziale prima di saltare, perché l'entusiasmo da solo non basta. Funziona meglio con domande come "Devo cominciare?" che con "Andrà sicuramente bene?". Puoi porre la tua domanda nei [tarocchi sì o no con una sola carta](/it/tarocchi-si-o-no/).
 

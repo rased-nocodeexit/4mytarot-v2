@@ -20,7 +20,7 @@ Pescato sulla domanda "cosa prova per me?", l'Otto di Coppe descrive spesso sent
 
 Rovesciato, l'Otto di Coppe può indicare emozioni trattenute: la persona è combattuta tra il desiderio di andare e quello di restare, e non riesce a dirlo. Considera queste letture come tendenze su cui riflettere. Solo una conversazione sincera può dirti cosa l'altra persona prova davvero.
 
-## Otto di Coppe: sì o no?
+## Otto di Coppe nelle domande sì o no: l'interpretazione completa
 
 **No** – l'Otto di Coppe tende al no perché mostra qualcuno che lascia, non qualcuno che ottiene. Se chiedi "Questa situazione migliorerà se aspetto?", la carta suggerisce che restare fermi non porterà ciò che cerchi. Il no, però, riguarda spesso la strada attuale più che il tuo desiderio di fondo: ciò che vuoi potrebbe trovarsi altrove. Rovesciato, il no rimane, ma l'accento si sposta sui motivi per cui esiti. La carta risponde bene a domande come "Devo continuare a investire energie qui?". Per porre la tua domanda c'è lo strumento dei [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

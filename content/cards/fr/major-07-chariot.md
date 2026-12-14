@@ -20,7 +20,7 @@ Si tu tires Le Chariot en te demandant ce que l'autre ressent pour toi, la carte
 
 Inversé, Le Chariot suggère des élans contradictoires : envie de se rapprocher et envie de rester libre, avec une frustration qui peut se transformer en impatience. Ces pistes restent des tendances à méditer. Ce qu'une personne ressent vraiment, seule elle peut te le dire.
 
-## Le Chariot : oui ou non ?
+## Le Chariot dans les questions oui ou non : l'interprétation complète
 
 **Oui** – Le Chariot donne un oui dynamique, qui suppose de passer à l'action. La carte montre un conducteur en mouvement : la réussite est possible si tu prends les commandes au lieu d'attendre que la situation se décide toute seule. Elle répond très bien aux questions de progression, comme « Dois-je postuler à ce poste maintenant ? » ou « Est-ce le moment de lancer mon projet ? ». Inversé, le oui tient toujours, mais il demande de vérifier la direction : avancer vite ne sert à rien si tu vas au mauvais endroit. Pour tester ta question, utilise le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

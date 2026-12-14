@@ -20,7 +20,7 @@ Se chiedi «cosa prova per me?» e compare l'Asso di Coppe, la carta descrive di
 
 Rovesciata, la carta suggerisce sentimenti presenti ma trattenuti: la persona può provare qualcosa e non sapere come esprimerlo, oppure proteggersi dopo una ferita. Leggila come una tendenza su cui riflettere, non come una certezza: ciò che un altro prova davvero può dirtelo soltanto quella persona.
 
-## Asso di Coppe: sì o no?
+## Asso di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – l'Asso di Coppe è uno dei sì più limpidi del seme delle Coppe. La coppa che trabocca descrive un momento in cui le emozioni sostengono la tua intenzione, e la carta favorisce soprattutto le domande che nascono dal cuore: «Devo dichiararmi?», «È il momento di adottare un cane?», «Vale la pena iscrivermi al corso di ceramica che desidero da anni?». Rovesciata, la risposta resta un sì, ma più lento: prima di agire chiediti se hai davvero spazio per ricevere quello che chiedi, o se stai dicendo sì per colmare un vuoto. Funziona meno bene per questioni puramente tecniche o di soldi, dove conta più il calcolo che il sentimento. Puoi porre la tua domanda con i [tarocchi sì o no con una sola carta](/it/tarocchi-si-o-no/).
 

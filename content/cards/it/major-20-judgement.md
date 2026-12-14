@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi Il Giudizio, la carta descrive sentiment
 
 Rovesciato, Il Giudizio suggerisce sentimenti trattenuti dal senso di colpa o dalla paura di ripetere gli stessi errori. Leggilo come uno stimolo alla riflessione, non come una certezza su ciò che accade nel cuore di un altro: per saperlo serve un dialogo aperto.
 
-## Il Giudizio: sì o no?
+## Il Giudizio nelle domande sì o no: l'interpretazione completa
 
 **Sì** – Il Giudizio risponde in modo affermativo, soprattutto alle domande su seconde possibilità e cambi di rotta. Nell'immagine le figure rispondono al richiamo e si alzano: la carta sostiene chi sente di dover fare un passo atteso da tempo. Va bene per domande come "Devo riprendere gli studi?", "Ha senso riprovare con questo progetto?" o "È il momento di cambiare settore?". Rovesciato, la risposta resta sì, ma con una condizione: smetti di rimandare e di aspettare il permesso altrui. Prova a formulare la tua domanda nei [tarocchi del sì o no](/it/tarocchi-si-o-no/).
 

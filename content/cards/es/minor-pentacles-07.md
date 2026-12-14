@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Siete de Oros, la carta sue
 
 Invertida, la carta puede indicar que la persona se impacienta, duda de que merezca la pena o siente que ha invertido más de lo que recibe. Úsalo como una tendencia sobre la que reflexionar, no como una certeza: solo esa persona puede contarte lo que siente de verdad.
 
-## Siete de Oros: ¿sí o no?
+## Siete de Oros en preguntas de sí o no: la interpretación completa
 
 **Quizás** – el Siete de Oros no da un sí ni un no rotundos, porque los frutos aún no están maduros. La respuesta depende de lo que decidas hacer con lo que has sembrado: seguir cuidándolo, ajustar la estrategia o dejarlo ir. Funciona bien con preguntas de ritmo y continuidad, como «¿Sigo con este proyecto?» o «¿Merece la pena esperar a ese ascenso?». Invertido, el quizás se tiñe de duda y te pide cambiar algo antes de insistir. Puedes contrastar tu pregunta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

@@ -20,7 +20,7 @@ Si preguntas por los sentimientos de alguien y aparece La Muerte, no significa q
 
 Invertida, la carta sugiere sentimientos estancados: la persona se aferra a una emoción antigua, o evita mirar lo que ya cambió. Tómalo como una pista para tu reflexión, no como una lectura cierta de su interior; solo esa persona puede contarte qué siente.
 
-## La Muerte: ¿sí o no?
+## La Muerte en preguntas de sí o no: la interpretación completa
 
 **No**. La Muerte inclina la respuesta hacia el no porque lo que preguntas probablemente pertenece a una etapa que está terminando. Si quieres saber si una situación seguirá como hasta ahora, si vuelve algo del pasado o si debes insistir en un plan agotado, la carta indica que la energía va hacia otra parte. Invertida, el no se mantiene, pero con un matiz: muestra cuánto te cuesta aceptar ese cierre. Funciona mejor con preguntas como «¿Debo seguir esperando a que esto cambie solo?». Prueba con tu propia pregunta en el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
 

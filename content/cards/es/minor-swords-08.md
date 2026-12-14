@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Ocho de Espadas, la carta s
 
 Invertida, la carta puede indicar que esa persona empieza a soltar lo que la frenaba y se siente más capaz de acercarse. Tómalo como una tendencia que te ayuda a reflexionar; lo que alguien siente de verdad solo lo puede contar esa persona, y no es tu tarea quitarle la venda.
 
-## Ocho de Espadas: ¿sí o no?
+## Ocho de Espadas en preguntas de sí o no: la interpretación completa
 
 **No** – al menos no por ahora. El Ocho de Espadas indica que, tal como ves la situación, no tienes todavía las condiciones para avanzar, y a menudo el obstáculo es interno: miedo, falta de información o una idea fija. La carta responde bien a preguntas como «¿Estoy preparado para dejar este trabajo?» o «¿Debería aceptar estas condiciones?», donde el no invita a revisar primero tus opciones. Invertida, sigue siendo no, pero la salida está más cerca: empiezas a verla. Prueba con tu pregunta en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 

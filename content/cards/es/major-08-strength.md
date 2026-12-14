@@ -20,7 +20,7 @@ Ante la pregunta «¿qué siente por mí?», La Fuerza suele describir un cariñ
 
 Invertida, la carta apunta a emociones intensas que la persona no sabe bien cómo manejar: inseguridad, celos o miedo a mostrarse vulnerable, que pueden convertirse en frialdad o en reacciones desproporcionadas. Úsalo como punto de partida para reflexionar, no como certeza: los sentimientos ajenos se conocen hablando, no adivinando.
 
-## La Fuerza: ¿sí o no?
+## La Fuerza en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Fuerza responde que sí, con un matiz: es un sí que se consigue con constancia, no de golpe. Lo explica la imagen, porque el león se calma gracias a una perseverancia suave. Encaja bien con preguntas en las que tienes que sostener un esfuerzo o enfrentarte a un miedo: «¿Podré con este nuevo puesto?», «¿Es buena idea retomar la conversación con mi hermana?», «¿Me presento otra vez al examen?». Invertida, sigue siendo sí, pero antes conviene recuperar la confianza o descansar. Plantea tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

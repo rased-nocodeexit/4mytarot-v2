@@ -20,7 +20,7 @@ Tiré sur la question « que ressent l'autre pour moi ? », le Quatre de Deniers
 
 À l'envers, la carte suggère que cette personne commence à baisser sa garde, ou au contraire que son insécurité prend le dessus. Prends ces pistes comme des hypothèses : son ressenti réel ne se découvre que dans une conversation ouverte.
 
-## Quatre de Deniers : oui ou non ?
+## Quatre de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Quatre de Deniers ne ferme pas la porte, il la tient entrouverte. La réponse dépend de ce que tu acceptes de lâcher : tant que tu veux garder toutes tes sécurités et obtenir en même temps quelque chose de nouveau, la situation reste figée. La carte éclaire bien les questions d'argent et de conservation, comme « Dois-je garder cet appartement ? » ou « Vaut-il mieux rester dans mon poste actuel ? » : là, elle invite surtout à la prudence. Inversée, elle reste un peut-être, mais plus mobile : un changement devient possible si tu relâches un peu ton contrôle. Pose ta propre question au [tarot oui ou non](/fr/tarot-oui-non/).
 

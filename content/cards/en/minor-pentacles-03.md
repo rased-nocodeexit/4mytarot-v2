@@ -20,7 +20,7 @@ Asked "what do they feel for me?", the Three of Pentacles usually points to resp
 
 Reversed, the card may point to a feeling of not being valued, or a sense that you are not building towards the same thing. Read this as a reflection, not a verdict on someone else's heart; their own words will always tell you more.
 
-## Three of Pentacles: yes or no?
+## Three of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Three of Pentacles says yes, especially when the plan involves the right people and real skill. It answers questions about joining, learning and collaborating particularly well: "Should I accept a place on this team?", "Is it a good idea to do this training?", "Should we start the project together?" Reversed, the answer remains yes, but with a condition: agree on roles and standards first, or the effort may be wasted on misunderstandings. You can put your own question to the [yes or no tarot card](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Quand tu demandes « Que ressent cette personne pour moi ? » et que Les Amoureu
 
 Inversée, elle parle de sentiments réels mais tiraillés : la personne tient à toi, tout en ayant d'autres loyautés, une histoire pas tout à fait close ou des doutes sur la compatibilité de vos projets. Prends ces indications comme une tendance qui t'aide à réfléchir, pas comme une lecture des pensées d'autrui. Seule une conversation franche te dira ce qu'il en est vraiment.
 
-## Les Amoureux : oui ou non ?
+## Les Amoureux dans les questions oui ou non : l'interprétation complète
 
 **Oui** – Les Amoureux penchent nettement vers une réponse positive. L'image montre deux personnes accordées sous un ciel lumineux : ce que tu envisages peut fonctionner, à condition que cela corresponde à ce qui compte pour toi. La carte répond particulièrement bien aux questions d'engagement, comme « Est-ce le bon moment d'emménager ensemble ? » ou « Ce partenariat me correspond-il ? ». Inversée, elle reste un oui, mais un oui à vérifier : est-ce bien ton choix, ou celui que les autres attendent de toi ? Tu peux poser ta propre question dans le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 

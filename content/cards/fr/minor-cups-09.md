@@ -20,7 +20,7 @@ Pour les célibataires, l'inversion évoque volontiers une liste de critères de
 
 Inversée, la carte suggère une satisfaction plus superficielle : la personne apprécie ce que tu lui apportes, mais pourrait se demander si c'est vraiment ce qu'elle veut. Vois ces pistes comme des tendances, pas comme un savoir sur l'esprit de l'autre.
 
-## Neuf de Coupes : oui ou non ?
+## Neuf de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – c'est l'une des réponses les plus favorables du jeu. Le Neuf de Coupes dit que ce que tu souhaites est à portée de main, ou déjà là si tu prends le temps de le voir. Il répond particulièrement bien aux questions sur un désir personnel : « est-ce le bon moment pour m'offrir ce voyage ? », « ce projet va-t-il me satisfaire ? ». Inversé, le oui reste, avec une réserve : vérifie que ce vœu est vraiment le tien et non celui que les autres attendent de toi. Pose ta propre question au [tarot oui ou non](/fr/tarot-oui-non/).
 

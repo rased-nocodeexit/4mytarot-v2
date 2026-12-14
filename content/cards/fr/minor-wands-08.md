@@ -20,7 +20,7 @@ Interrogé sur « que ressent cette personne pour moi ? », le Huit de Bâtons �
 
 Quand il est inversé, le Huit signale plutôt un élan qui marque une pause : l'intérêt existe, mais la personne doute, se laisse distraire ou se sent dépassée par la vitesse des choses. Rien de tout cela n'est une certitude : pour savoir ce qu'elle ressent, le plus simple reste de le lui demander.
 
-## Huit de Bâtons : oui ou non ?
+## Huit de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Huit de Bâtons donne un oui, souvent accompagné d'une idée de rapidité. Les obstacles se lèvent et les choses avancent, parfois plus vite que prévu. Il convient particulièrement aux questions sur le temps et les nouvelles : « Vais-je recevoir une réponse bientôt ? », « Mon projet va-t-il démarrer ? », « Dois-je réserver ce billet ? ». Inversé, le oui reste valable, mais la carte signale des retards ou une précipitation à éviter : vérifie les détails avant d'appuyer sur « envoyer ». Pour ta question du moment, passe par le [tirage oui ou non](/fr/tarot-oui-non/).
 

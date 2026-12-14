@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare l'Otto di Denari, la carta tende a 
 
 Rovesciata, la carta può indicare qualcuno distratto dal lavoro, oppure stanco di una relazione vissuta come un dovere. Considerala una tendenza da esplorare: per conoscere i sentimenti dell'altra persona, serve una conversazione aperta.
 
-## Otto di Denari: sì o no?
+## Otto di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – l'Otto di Denari dice sì, ma è un sì che si costruisce con l'impegno. La carta favorisce tutto ciò che richiede pratica, studio e costanza: i risultati arrivano a chi è disposto a lavorarci. È particolarmente indicata per domande come "Supererò l'esame?", "Devo iscrivermi a questo corso?" o "Vale la pena perfezionare questa competenza?". Rovesciata, il sì resta, ma avverte di non cadere nel perfezionismo o, al contrario, nella fretta che abbassa la qualità. Per la tua domanda puoi usare i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece La Torre, la carta describe em
 
 Invertida, sugiere emociones reprimidas: algo intenso que la persona prefiere no reconocer, ni ante ti ni ante sí misma. Tómalo como una tendencia que te ayuda a reflexionar, no como una certeza sobre su interior; para saber de verdad qué siente, hace falta hablarlo.
 
-## La Torre: ¿sí o no?
+## La Torre en preguntas de sí o no: la interpretación completa
 
 **No**. La Torre se inclina por el no porque las bases de lo que preguntas no parecen sólidas en este momento. Puede faltar información, un acuerdo que no es firme o una expectativa que choca con la realidad. Es una carta útil para preguntas como «¿Sigo adelante con este plan tal como está?» o «¿Todo seguirá igual?»: en ambos casos invita a revisar antes de avanzar. Invertida, el no se mantiene, pero suena más bajo y apunta a tu propia resistencia al cambio. Formula tu pregunta en el [tarot de sí o no online](/es/tarot-si-o-no/).
 

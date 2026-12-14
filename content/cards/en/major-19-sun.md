@@ -20,7 +20,7 @@ As an answer to "how do they feel about me?", The Sun is among the warmest cards
 
 Reversed, The Sun may show feelings that are present but muted. They enjoy your company, yet something on their side, stress, tiredness or doubts about timing, keeps them from showing it fully. Take this as a tendency, not a certainty; the person themselves is the only reliable source.
 
-## The Sun: yes or no?
+## The Sun in yes-or-no questions: the full reading
 
 **Yes** – and usually a confident one. The Sun brings things into daylight, so it supports plans you can stand behind openly: "Should I apply for this role?", "Should I tell them how I feel?", "Is this the right time to share our news?" It works best for questions where honesty and visibility are part of the answer. Reversed, it is still a yes, but a slower or smaller one. The outcome may take longer or feel less dazzling than you imagined, or you may need to drop an over-optimistic detail of the plan. Ask your own question in the [one-card yes or no tarot](/en/yes-no-tarot/).
 

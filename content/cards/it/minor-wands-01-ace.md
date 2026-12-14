@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi l'Asso di Bastoni, la carta parla di att
 
 Rovesciato, l'Asso suggerisce un interesse presente ma esitante, oppure un entusiasmo esploso in fretta che ora si sta raffreddando. Considera tutto questo come una tendenza su cui riflettere, non come una certezza su ciò che accade nella mente di qualcun altro: potrai saperlo davvero solo da quella persona.
 
-## Asso di Bastoni: sì o no?
+## Asso di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – l'Asso di Bastoni dà un sì energico, che spinge all'azione. È la carta del via: dice che l'impulso c'è e che vale la pena seguirlo adesso, finché l'entusiasmo è caldo. Risponde particolarmente bene alle domande su ciò che comincia: "Apro il mio piccolo negozio online?", "Mi iscrivo al corso di teatro?", "Faccio io il primo passo?". Rovesciato, la risposta resta sì, ma con una condizione: prima di partire chiarisci perché lo vuoi fare, altrimenti rischi un altro inizio senza seguito. Rivolgi la tua domanda ai [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

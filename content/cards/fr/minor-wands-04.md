@@ -20,7 +20,7 @@ Dans une question du type « que ressent-elle ou que ressent-il pour moi ? », l
 
 Inversée, la carte suggère une tendresse bien réelle, mais inquiète : la personne tient à toi tout en doutant que votre histoire trouve sa place dans son entourage ou son quotidien. Garde cela comme une hypothèse à vérifier ensemble, jamais comme une certitude sur le cœur de quelqu'un d'autre.
 
-## Quatre de Bâtons : oui ou non ?
+## Quatre de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Quatre de Bâtons donne un oui chaleureux, celui d'un projet qui repose sur une base solide et qui mérite d'être fêté. Il répond particulièrement bien aux questions liées au foyer, à la famille et à la communauté : « Est-ce le bon moment pour emménager ensemble ? », « Dois-je organiser cette fête ? », « Vais-je me sentir bien dans ce nouveau groupe ? ». Inversé, il reste un oui, mais il demande d'abord d'apaiser une tension ou d'accepter un report. Pour poser ta question, utilise le [tarot oui ou non](/fr/tarot-oui-non/).
 

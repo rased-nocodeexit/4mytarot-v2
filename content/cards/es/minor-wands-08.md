@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale el Ocho de Bastos, la carta s
 
 Invertida, la carta puede indicar señales mezcladas: un día mucha intensidad y al siguiente silencio, o celos que nacen de no saber qué estás haciendo. Recuerda que la carta muestra un ambiente posible, no los pensamientos exactos de nadie; si la duda pesa, pregúntale directamente.
 
-## Ocho de Bastos: ¿sí o no?
+## Ocho de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Ocho de Bastos responde que sí, y además con prisa. Las varas ya están en el aire y el camino está despejado, así que la carta favorece actuar ahora en lugar de esperar al momento perfecto. Responde especialmente bien a preguntas sobre envíos, contactos y arranques: «¿Mando hoy la propuesta?», «¿Le escribo primero?» o «¿Reservo ya el viaje?». Invertido, el sí se mantiene, aunque con retrasos o malentendidos por el camino: revisa lo que escribes y confirma los detalles antes de darlo por hecho. Puedes lanzar tu pregunta en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 

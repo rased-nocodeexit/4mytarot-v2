@@ -20,7 +20,7 @@ Bekârsan ters Deli, flörtü bir oyun gibi yaşayıp iş ciddileşince geri çe
 
 Ters çıktığında duygular kararsız ya da dağınık olabilir: ilgi vardır, ama kişi kendini bağlamaktan çekinir ya da aynı anda başka seçenekleri de açık tutar. Bunu kesin bir bilgi saymadan, üzerine düşünülecek bir ihtimal olarak ele al. Birinin gerçekte ne hissettiğini en iyi o kişiyle yapılan açık bir konuşma gösterir.
 
-## Deli: evet mi hayır mı?
+## Deli evet-hayır sorularında: ayrıntılı yorum
 
 **Evet** – Deli, özellikle yeni bir şeye başlamakla ilgili sorularda açık bir evet verir. Sebep kartın sahnesindedir: gezgin adımını atmaya hazırdır ve her şeyin önceden netleşmesini beklemez. "Bu kursa yazılayım mı?" ya da "O şehre taşınmayı denesem mi?" gibi sorulara iyi cevap verir. Ters geldiğinde cevap yine evettir, ama bir şartla: önce zemini yokla. Tarihleri, parayı, sözleşmenin ayrıntılarını gözden geçirmeden atlama. Kendi sorunu [tek kartlık evet hayır tarot](/tr/evet-hayir-tarot/) ile sorabilirsin.
 

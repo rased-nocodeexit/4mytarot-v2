@@ -20,7 +20,7 @@ If you ask what someone feels for you and draw the Nine of Cups, the card usuall
 
 Reversed, the card can describe feelings that are more about the idea of you than the everyday reality, or a person busy with their own pleasures and slow to notice yours. Hold this as a tendency, not a certainty. Their own words remain the only real answer.
 
-## Nine of Cups: yes or no?
+## Nine of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Nine of Cups is often called the wish card, and in a yes/no reading it gives one of the friendliest answers in the suit. It works especially well for questions about something you have wanted for a while: "Should I book the trip I keep postponing?" or "Is this flat the right one for me?" Reversed, the yes stays, with a small asterisk: make sure the wish is truly your own and not one you picked up from others. To ask a question of your own, use the [yes or no tarot with one card](/en/yes-no-tarot/).
 

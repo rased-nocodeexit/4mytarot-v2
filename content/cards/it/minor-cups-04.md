@@ -20,7 +20,7 @@ Come risposta a «cosa prova per me?», il Quattro di Coppe dritto descrive spes
 
 Rovesciata, la carta suggerisce un risveglio: la persona potrebbe cominciare a guardare con occhi nuovi una relazione o una conoscenza che prima dava per scontata. Ricorda che si tratta di una tendenza su cui riflettere, non di una lettura certa della mente di qualcuno: solo la persona interessata può dirti che cosa prova davvero.
 
-## Quattro di Coppe: sì o no?
+## Quattro di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Quattro di Coppe sospende la risposta. La quarta coppa è lì, offerta, ma resta da vedere se verrà presa: per questo l'esito dipende meno dalle circostanze e più dalla tua disponibilità a guardare. La carta è utile soprattutto per domande come «Dovrei accettare questa proposta?» o «Ha senso riprovare con questa attività?», perché ti chiede prima se il tuo scarso entusiasmo nasce da una valutazione o dalla stanchezza. Rovesciata, resta un forse, ma più dinamico: la risposta comincia a dipendere da un primo passo concreto che puoi fare tu. Ripeti la domanda tra qualche giorno con i [tarocchi sì o no](/it/tarocchi-si-o-no/), magari formulandola in modo più preciso.
 

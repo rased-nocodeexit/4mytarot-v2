@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi Gli Amanti, la carta tende a descrivere 
 
 Rovesciata, la carta parla piuttosto di sentimenti divisi. L'interesse c'è, ma la persona potrebbe sentirsi tirata tra te e un altro impegno, oppure tra ciò che desidera e ciò che la famiglia o l'ambiente si aspettano. Prendilo come uno spunto di riflessione, non come una certezza: quello che qualcuno prova davvero lo scopri solo parlandone apertamente.
 
-## Gli Amanti: sì o no?
+## Gli Amanti nelle domande sì o no: l'interpretazione completa
 
 **Sì**, Gli Amanti rispondono in modo affermativo, a una condizione implicita: che la cosa su cui chiedi sia davvero in sintonia con i tuoi valori. È un sì che nasce dall'accordo tra cuore e testa, non dall'impulso del momento. Rovesciata, la carta resta un sì, ma ti chiede di controllare per chi stai scegliendo: per te o per non deludere qualcuno? Risponde bene a domande che implicano un impegno, come "Accetto la proposta di andare a convivere?" o "Mi iscrivo a questo corso che desidero da anni?". Puoi porre la tua domanda nei [tarocchi sì o no con una sola carta](/it/tarocchi-si-o-no/).
 

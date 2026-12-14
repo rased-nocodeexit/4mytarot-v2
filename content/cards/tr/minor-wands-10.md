@@ -20,7 +20,7 @@ Bekârlar için ters kart, aşka yer açamayacak kadar dolu bir hayatı göstere
 
 Ters gelirse kart, kişinin bu yükün farkına vardığını ve bir şeyleri bırakmak istediğini anlatabilir. Bu, ilişkiye daha çok alan açmak da olabilir, ilişkiden geri çekilmek de. Bunu bir eğilim olarak düşün; neyi bırakmak istediğini ancak o kişi söyleyebilir.
 
-## Asaların Onlusu: evet mi hayır mı?
+## Asaların Onlusu evet-hayır sorularında: ayrıntılı yorum
 
 **Hayır** – Asaların Onlusu, şu anki hâliyle bu planın sana fazla geldiğini düşündürür. Kartta adam hedefe yürüyor ama önünü göremiyor; yeni bir sorumluluğa evet demek o demete bir asa daha eklemek anlamına gelebilir. Ters geldiğinde cevap yine hayırdır, ama tonu yumuşar: Bir şeyi bırakırsan ya da paylaşırsan, ileride aynı soru başka bir cevap alabilir. Kart en iyi "Bu ek görevi almalı mıyım?", "Bir proje daha üstlenmeli miyim?" gibi sorulara cevap verir. Sorunu [evet hayır tarot](/tr/evet-hayir-tarot/) aracında tek kartla sorabilirsin.
 

@@ -20,7 +20,7 @@ Se ti chiedi "cosa prova per me?" e compare il Nove di Coppe, la carta parla in 
 
 Rovesciato, il Nove di Coppe può indicare un affetto più centrato su di sé, o una soddisfazione che la persona mostra ma non sente fino in fondo. Prendi queste indicazioni come spunti di riflessione e non come certezze sulla mente di qualcun altro: il modo più chiaro per saperlo è parlarne.
 
-## Nove di Coppe: sì o no?
+## Nove di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Nove di Coppe è uno dei sì più chiari di tutto il mazzo. La carta dei desideri dice che ciò che speri è in linea con quanto hai già costruito, e che hai buone basi per goderne. Risponde particolarmente bene a domande sul piacere e sulla soddisfazione personale, come "Mi troverò bene in questa nuova casa?" o "Vale la pena regalarmi questo viaggio?". Rovesciato, il sì resta, ma con una domanda in più: lo desideri davvero tu, o è un'aspettativa esterna? Vuoi provare con la tua domanda? Usa i [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

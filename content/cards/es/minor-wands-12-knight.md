@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Caballero de Bastos, la car
 
 Invertido, puede apuntar a una pasión que va y viene: mucha intensidad seguida de distancia, o impaciencia porque las cosas no avanzan al ritmo que esa persona quisiera. Considéralo una tendencia para reflexionar y no una certeza; lo que de verdad siente alguien solo puedes saberlo hablando con esa persona.
 
-## Caballero de Bastos: ¿sí o no?
+## Caballero de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Caballero de Bastos responde con un sí rápido y decidido. Su energía empuja hacia el movimiento, así que encaja con preguntas del tipo «¿Me presento a esa audición?», «¿Acepto el puesto que exige viajar?» o «¿Doy el paso y se lo propongo ya?». Es un sí que premia la iniciativa, aunque también pide que no te saltes los detalles importantes. Invertido, sigue siendo sí, pero con freno de mano: revisa fechas, costes y consecuencias antes de lanzarte, porque el riesgo no está en el objetivo, sino en la prisa. Haz tu consulta en el [tarot de sí o no gratis](/es/tarot-si-o-no/).
 

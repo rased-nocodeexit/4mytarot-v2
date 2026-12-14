@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi La Giustizia, la carta descrive sentimen
 
 Rovesciata, la carta può parlare di sentimenti offuscati da un senso di ingiustizia: la persona potrebbe sentirsi trattata in modo poco equo, oppure avere ancora conti in sospeso con il passato. Leggi queste indicazioni come una tendenza e uno spunto di riflessione, non come certezze. Solo un confronto onesto può dirti cosa prova davvero.
 
-## La Giustizia: sì o no?
+## La Giustizia nelle domande sì o no: l'interpretazione completa
 
 **Forse**. La Giustizia non pende da nessuna parte finché non metti qualcosa sui piatti della bilancia: la risposta dipende dai fatti e da ciò che fai tu. Se le condizioni sono eque e le informazioni complete, la bilancia tende al sì; se manca qualcosa, invita ad aspettare. Rovesciata, il forse si fa più prudente: c'è un dettaglio poco chiaro, una clausola o una promessa da verificare. Risponde bene a domande su accordi e responsabilità, come "Firmo questo contratto alle condizioni attuali?". Puoi fare la tua domanda nei [tarocchi sì o no online e gratuiti](/it/tarocchi-si-o-no/).
 

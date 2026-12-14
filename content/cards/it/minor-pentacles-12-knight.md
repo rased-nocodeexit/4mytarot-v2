@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Cavaliere di Denari, la carta de
 
 Rovesciata, la carta può indicare un interesse bloccato dall'eccesso di cautela o dalla difficoltà di uscire dalle proprie abitudini. Prendila come una tendenza su cui riflettere: ciò che prova davvero qualcuno lo scopri chiedendoglielo.
 
-## Cavaliere di Denari: sì o no?
+## Cavaliere di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Cavaliere di Denari dice sì, ma con i suoi tempi. Non è un via libera immediato: indica che l'esito è favorevole se procedi con metodo e non salti passaggi. Risponde bene a domande pratiche e di lungo periodo, come "Riuscirò a finire questo percorso di studi?", "Conviene ristrutturare casa adesso?" o "Questo lavoro mi darà stabilità?". Rovesciata, la risposta rimane affermativa, ma ti chiede di non confondere la prudenza con l'immobilismo: a un certo punto bisogna muoversi. Puoi provare con la tua domanda nei [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

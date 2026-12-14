@@ -20,7 +20,7 @@ Côté célibataires, elle met en garde contre la séduction par la maturité af
 
 Inversée, la carte laisse entendre des sentiments réels mais tenus à distance : la personne contrôle ce qu'elle ressent, peut-être par peur d'être débordée, et tu reçois des signaux contradictoires, chaleureux un jour, distants le lendemain. C'est une tendance à explorer, pas une lecture de pensée ; la seule source fiable reste une conversation honnête.
 
-## Roi de Coupes : oui ou non ?
+## Roi de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Roi de Coupes donne un oui posé, celui de quelqu'un qui a pesé le pour et le contre avant d'ouvrir les bras. Il favorise les démarches qui demandent du tact : une médiation familiale, une discussion délicate avec un associé, une proposition faite à quelqu'un qui hésite. Il convient bien aux questions comme « Est-ce le bon moment pour aborder ce sujet ? » ou « Puis-je accepter ce rôle de responsable ? ». Inversé, la réponse reste un oui, à condition de ne pas agir sur une émotion que tu refuses de regarder : d'abord reconnaître ce que tu ressens, ensuite décider. Ta question peut être posée au [tarot oui ou non](/fr/tarot-oui-non/).
 

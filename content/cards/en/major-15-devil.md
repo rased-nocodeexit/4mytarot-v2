@@ -20,7 +20,7 @@ Ask what someone feels for you and draw The Devil, and the card usually speaks o
 
 Reversed, The Devil can suggest the person is trying to step back from that pull, either because they sense it is not healthy or because they are guarding themselves. Treat this as a theme to reflect on rather than proof of what goes on inside them. What they really feel is theirs to say, and how you feel around them deserves equal attention.
 
-## The Devil: yes or no?
+## The Devil in yes-or-no questions: the full reading
 
 **No** – The Devil advises against the plan, or at least against your reasons for it. If you are asking "Should I text my ex again?" or "Should I take the job just for the money?", the card warns that the choice may come from craving, fear or habit rather than freedom. Reversed, the answer remains no, but the tone changes: you are beginning to see what has been steering you, which is the first step to choosing differently. The card is especially honest on questions of temptation and dependency. You can ask your own question with the [yes or no tarot card](/en/yes-no-tarot/).
 

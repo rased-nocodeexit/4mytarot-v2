@@ -20,7 +20,7 @@ Quand la question est « que ressent cette personne pour moi ? », le Neuf d'Ép
 
 Inversé, la carte suggère que ces angoisses s'apaisent : la personne commence à respirer, à relativiser, et pourrait se montrer plus disponible. Prends ces indications comme des pistes ; personne ne peut lire dans le cœur d'un autre, et une discussion calme vaudra toujours mieux que mille suppositions.
 
-## Neuf d'Épées : oui ou non ?
+## Neuf d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Neuf d'Épées penche vers le non, car la question semble posée depuis un état d'angoisse qui déforme la situation. Avant de répondre « oui » à un projet, une relation ou un engagement, la carte conseille d'attendre d'avoir les idées plus claires, au moins une bonne nuit. Elle répond très bien aux questions nées d'une inquiétude : « Ai-je tout gâché ? », « Va-t-il m'en vouloir ? ». Souvent, le non vise surtout le scénario du pire que tu imagines. Inversée, elle reste négative mais annonce un apaisement. Tu peux poser ta question au [tarot oui ou non](/fr/tarot-oui-non/).
 

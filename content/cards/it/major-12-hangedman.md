@@ -20,7 +20,7 @@ Se chiedi «cosa prova per me?» e compare L'Appeso, la carta tende a descrivere
 
 Rovesciata, la carta può indicare un'indecisione che si trascina o un senso di sacrificio non riconosciuto, come se l'altra persona sentisse di dare più di quanto riceve. Prendilo come una tendenza su cui riflettere, non come una lettura certa del suo cuore: per saperlo davvero serve una conversazione aperta.
 
-## L'Appeso: sì o no?
+## L'Appeso nelle domande sì o no: l'interpretazione completa
 
 **Forse** – L'Appeso non dice né sì né no, perché descrive un momento in cui la situazione non è ancora matura. Le informazioni decisive potrebbero mancare, oppure la risposta dipende da un cambio di prospettiva che non è ancora avvenuto. Rovesciato, il «forse» si sposta verso il ritardo: la risposta resta aperta, ma l'attesa rischia di diventare una scusa per non scegliere. La carta risponde bene a domande come «Devo aspettare prima di decidere?» o «Mi conviene guardare questa questione da un altro lato?». Puoi porre la tua domanda nei [tarocchi sì o no con una carta](/it/tarocchi-si-o-no/).
 

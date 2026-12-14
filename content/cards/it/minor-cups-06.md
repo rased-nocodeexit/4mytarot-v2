@@ -20,7 +20,7 @@ Se domandi «cosa prova per me?» e compare il Sei di Coppe, la carta indica un 
 
 Rovesciata, suggerisce un affetto rivolto più al passato che al presente: la persona potrebbe essere legata al ricordo di voi, o a una storia precedente, più che alla relazione di oggi. Prendila come uno spunto di riflessione e non come una certezza: ciò che un'altra persona prova può dirlo solo lei, con le sue parole.
 
-## Sei di Coppe: sì o no?
+## Sei di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Sei di Coppe risponde con un sì gentile e rassicurante. Il dono che passa da un bambino all'altro descrive una situazione in cui la buona volontà è reciproca, ed è per questo che la carta sostiene in particolare le domande legate a persone o luoghi del passato: «Ricontatto quella vecchia amica?», «Torno a passare le vacanze nel paese dei nonni?», «Riprendo a suonare il pianoforte?». Rovesciata, la risposta resta sì, ma con una domanda in più: stai scegliendo per il presente o per nostalgia di un tempo che non torna? Per decisioni del tutto nuove, la carta è meno esplicita. Prova a chiedere ai [tarocchi del sì o no](/it/tarocchi-si-o-no/).
 

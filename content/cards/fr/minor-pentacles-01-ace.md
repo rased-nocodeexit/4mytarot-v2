@@ -20,7 +20,7 @@ Si tu te demandes ce que la personne ressent pour toi, l'As de Deniers indique u
 
 Inversé, l'As de Deniers peut suggérer des sentiments sincères freinés par des préoccupations matérielles, comme une situation professionnelle instable ou un manque de temps, ou une hésitation à s'engager concrètement. Considère ces indications comme des pistes, et vérifie-les par une conversation honnête.
 
-## As de Deniers : oui ou non ?
+## As de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – l'As de Deniers est l'un des oui les plus concrets du tarot. Il soutient les questions qui portent sur un début tangible : « Dois-je accepter ce nouveau poste ? », « Est-ce le bon moment pour ouvrir ce compte épargne ? », « Faut-il lancer mon activité secondaire ? ». Ce oui vaut pour un commencement, pas pour un résultat garanti : c'est une porte qui s'ouvre, à toi de la franchir. Inversée, la carte reste un oui, mais elle demande de mieux préparer le terrain : budget, calendrier, conditions écrites. Tu peux soumettre une autre question au [tarot oui ou non](/fr/tarot-oui-non/).
 

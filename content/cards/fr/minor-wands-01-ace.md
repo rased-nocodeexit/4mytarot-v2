@@ -20,7 +20,7 @@ Côté célibataires, l'As inversé évoque volontiers les flirts qui s'éteigne
 
 Inversée, la carte suggère un intérêt présent mais hésitant : la personne est attirée, mais distraite par d'autres priorités, ou elle freine par prudence après une déception. Ces indications servent à réfléchir à la relation, pas à deviner à coup sûr ce qui se passe dans la tête de quelqu'un ; une invitation claire t'en apprendra davantage.
 
-## As de Bâtons : oui ou non ?
+## As de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – l'As de Bâtons donne un oui dynamique, celui du feu vert pour commencer. Le bâton qui bourgeonne indique une énergie disponible maintenant, prête à être utilisée. Inversé, la réponse reste oui, mais elle demande de rassembler tes forces : le moment est bon, l'élan l'est moins, et il faut parfois écarter un frein concret avant de se lancer, comme un manque de temps ou une peur de mal faire. La carte éclaire surtout les questions de départ : « Dois-je lancer ce projet ? », « Est-ce que je m'inscris à cet atelier de théâtre ? », « Est-ce que je fais le premier pas vers cette personne ? ». Pour obtenir ta propre réponse, passe par le [tarot oui ou non avec une carte](/fr/tarot-oui-non/).
 

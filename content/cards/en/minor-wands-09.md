@@ -20,7 +20,7 @@ If you ask what someone feels for you and the Nine of Wands appears, the answer 
 
 Reversed, the card can point to someone who is emotionally worn out: the feelings may be there, but not the energy to act on them right now, or their defences have hardened into distance. Read this as a tendency worth reflecting on. Only the person themselves can tell you what they actually feel.
 
-## Nine of Wands: yes or no?
+## Nine of Wands in yes-or-no questions: the full reading
 
 **Maybe** – the Nine of Wands neither opens nor closes the door. The man in the image has not won and has not lost; everything hinges on whether he can hold on for one more stretch, and whether that is worth it. So the answer depends on your reserves and on how much the goal still means to you. Reversed, the maybe tilts towards "not like this": exhaustion or stubbornness may be shaping the question itself. The card answers endurance questions well, such as "Should I keep applying for this programme?" or "Is it worth giving this project one more month?" To test a question of your own, try the [yes or no tarot with one card](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y sale la Sota de Espadas, la carta suel
 
 Invertida, el interés puede mezclarse con desconfianza o quedarse en la superficie: alguien que pregunta mucho y cuenta poco, o que comenta la relación con terceros antes que contigo. Tómalo como una tendencia para reflexionar, no como una lectura de la mente ajena; solo esa persona puede decirte lo que siente.
 
-## Sota de Espadas: ¿sí o no?
+## Sota de Espadas en preguntas de sí o no: la interpretación completa
 
 **Quizás** – la Sota de Espadas trae información, no conclusiones. Su quizás significa que te falta un dato para decidir: una respuesta que aún no ha llegado, un detalle que no has comprobado, una conversación pendiente. Responde bien a preguntas que se resuelven averiguando algo, como «¿Me fío de lo que me han contado?» o «¿Me apunto a este curso?». Invertida, el quizás se inclina a esperar hasta tener la información de primera mano. Puedes plantear tu pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 

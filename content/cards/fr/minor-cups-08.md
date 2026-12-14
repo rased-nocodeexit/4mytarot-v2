@@ -20,7 +20,7 @@ Quand tu demandes ce que l'autre ressent, le Huit de Coupes décrit souvent une 
 
 Inversée, la carte suggère des sentiments partagés : la personne hésite entre partir et rester, ou revient vers toi par nostalgie plus que par conviction. Prends ces indications comme une tendance à observer, non comme une certitude ; ce que quelqu'un éprouve vraiment, il faut le lui demander.
 
-## Huit de Coupes : oui ou non ?
+## Huit de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Huit de Coupes répond non à la plupart des questions, parce qu'il montre quelqu'un qui tourne le dos à ce qu'il a. Si tu demandes « cette relation va-t-elle durer ? » ou « dois-je rester dans ce poste ? », la carte suggère que ce qui est en jeu ne te comble plus. Ce non n'est pas un échec : c'est souvent un « pas ici » qui ouvre la porte à autre chose. Inversé, le non devient plus hésitant, sans se transformer en oui : la peur de partir n'est pas une raison de rester. Pour une question qui t'occupe, essaie le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

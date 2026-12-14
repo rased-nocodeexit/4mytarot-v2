@@ -20,7 +20,7 @@ Si tu demandes ce que l'autre ressent et que L'Empereur apparaît, la carte évo
 
 Inversée, la carte indique plutôt un besoin de contrôle mêlé aux sentiments : jalousie, attentes rigides, ou à l'inverse une froideur défensive. Prends ces lectures comme des tendances ; ce que l'autre éprouve vraiment se découvre dans le dialogue, pas dans une carte.
 
-## L'Empereur : oui ou non ?
+## L'Empereur dans les questions oui ou non : l'interprétation complète
 
 **Oui** – L'Empereur donne un oui ferme, à condition d'y mettre de la méthode. Il répond le mieux aux questions de stabilité et d'engagement : « Dois-je signer ce bail ? », « Est-ce le moment de demander une promotion ? », « Faut-il poser cette limite avec ma famille ? ». Son oui suppose un plan, un budget, un calendrier. Inversée, la carte garde le oui, mais met en garde contre la rigidité : avancer en force, ignorer l'avis des autres ou s'accrocher à un plan devenu inadapté. Pour ta propre question, passe par le [tirage oui ou non à une carte](/fr/tarot-oui-non/).
 

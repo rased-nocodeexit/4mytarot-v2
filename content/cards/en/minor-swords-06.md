@@ -20,7 +20,7 @@ Asked "what do they feel for me?", the Six of Swords tends to describe a calm, s
 
 Reversed, the feelings can look like hesitation: they want to come closer but keep looking back at an old situation, or they are not yet ready to let go of the shore they know. The card can sketch a mood, but only they can tell you what they actually feel.
 
-## Six of Swords: yes or no?
+## Six of Swords in yes-or-no questions: the full reading
 
 **Maybe** – the Six of Swords does not say yes or no on its own; it asks whether you are willing to make the crossing. The answer moves towards yes when your question is about leaving something difficult behind: "Should I take the new job in another city?" or "Is it time to end this lease?" It moves towards no when you hope the problem will disappear without any change on your part. Reversed, the maybe becomes "not yet": something still needs to be settled before you leave. You can test your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

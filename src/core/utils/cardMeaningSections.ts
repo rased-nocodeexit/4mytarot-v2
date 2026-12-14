@@ -78,6 +78,9 @@ const HEADINGS: Record<Language, (card: string) => Record<CardMeaningSection['id
   }),
 }
 
+/** The yes/no section heading ("The Star: yes or no?"). The card deep dives (content/cards) must not repeat it as their own h2. */
+export const yesNoHeading = (language: Language, card: string): string => HEADINGS[language](card).yesno
+
 /** Two distinct variants of a field (the tables hold up to six phrasings per field). */
 function pick(field: string | string[] | undefined, count: number): string[] {
   if (!field) return []

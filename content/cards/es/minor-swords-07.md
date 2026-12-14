@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece el Siete de Espadas, la ca
 
 Invertida, la carta puede apuntar a alguien que empieza a querer sincerarse y está buscando el momento. Recuerda que esto es una tendencia para reflexionar y no un dato sobre la mente ajena; si algo no te cuadra, preguntar con calma es más fiable que cualquier sospecha.
 
-## Siete de Espadas: ¿sí o no?
+## Siete de Espadas en preguntas de sí o no: la interpretación completa
 
 **No**. El Siete de Espadas tiende al no porque muestra un terreno en el que falta información o en el que alguien no juega limpio, quizá tú mismo. Si la pregunta es «¿Puedo fiarme de esta oferta?» o «¿Firmo sin leer la letra pequeña?», la carta pide pausa y comprobación. También responde bien a preguntas sobre atajos: «¿Me salto este paso?». Invertida, la respuesta sigue siendo no, aunque con un matiz útil: lo que estaba escondido tiende a aclararse, así que vuelve a preguntar cuando tengas todos los datos. Haz tu consulta en el [tarot sí o no](/es/tarot-si-o-no/).
 

@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y sale El Hierofante, la carta suele ind
 
 Invertida, la carta puede reflejar un afecto real que choca con lo que esa persona cree que debe sentir, por ejemplo por diferencias de cultura, edad o creencias, o por miedo a lo que diga su entorno. Tómalo como una tendencia que invita a reflexionar; nadie puede conocer con certeza lo que siente otra persona sin preguntárselo.
 
-## El Hierofante: ¿sí o no?
+## El Hierofante en preguntas de sí o no: la interpretación completa
 
 **Quizás**. El Hierofante no se inclina claramente hacia un lado, porque la respuesta depende de si lo que preguntas encaja con tus valores y con el marco en el que te mueves. Si sigues un camino probado, pides consejo y respetas los pasos, la balanza se acerca al sí; si buscas un atajo o algo que contradice lo que crees, se acerca al no. Responde bien a preguntas sobre formación, instituciones o compromisos: «¿Me matriculo en ese máster?», «¿Pido consejo antes de firmar?». Invertido, sugiere cuestionar la norma antes de decidir. Puedes volver a preguntar en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 

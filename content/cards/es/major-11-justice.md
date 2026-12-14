@@ -20,7 +20,7 @@ Si te preguntas qué siente alguien por ti y aparece La Justicia, la carta suele
 
 Invertida, la carta puede indicar sentimientos condicionados por algo no resuelto: un reproche pendiente, la impresión de que la relación es desigual o la duda de si ha habido sinceridad por ambas partes. Nada de esto es una certeza sobre su mundo interior; sirve como pregunta para ti y como invitación a hablarlo abiertamente con esa persona.
 
-## La Justicia: ¿sí o no?
+## La Justicia en preguntas de sí o no: la interpretación completa
 
 **Quizás**. La Justicia no inclina la balanza por adelantado; la respuesta depende de los hechos y de cómo actúes. Si tu pregunta se apoya en algo justo y bien preparado, el resultado tiende a reflejarlo; si falta información o algo no está claro, la carta lo saca a la luz. Encaja bien con preguntas sobre contratos, acuerdos o decisiones éticas: «¿Firmo este acuerdo?», «¿Pido una revisión de mi sueldo?». Invertida, el quizás se vuelve más prudente: revisa primero qué parte no es del todo honesta o equilibrada. Haz tu pregunta en la [consulta de sí o no con una carta del tarot](/es/tarot-si-o-no/).
 

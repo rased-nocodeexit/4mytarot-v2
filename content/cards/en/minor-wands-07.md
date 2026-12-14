@@ -20,7 +20,7 @@ If you draw the Seven of Wands for the question "what do they feel for me?", the
 
 Reversed, the card can suggest someone who feels overwhelmed, unsure whether the connection is worth the struggle, or tired of having to justify it. Read this as a possible direction, not as certain insight into another person's feelings. A calm, honest conversation will tell you more than any card can.
 
-## Seven of Wands: yes or no?
+## Seven of Wands in yes-or-no questions: the full reading
 
 **Maybe** – the Seven of Wands does not hand you a result; it hands you a position. Whether the answer becomes yes depends on how firmly you are willing to stand behind what you want, and whether the resistance is worth meeting. The card answers questions such as "Should I push back on this decision at work?" or "Is it worth defending my idea in the meeting?" quite clearly: yes, if it truly matters to you. Reversed, the maybe tilts towards stepping back, since the effort may cost more than it brings. Ask a follow-up with the [yes or no tarot](/en/yes-no-tarot/).
 

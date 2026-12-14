@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi la Regina di Coppe, la carta tende a des
 
 Rovesciata, la carta può indicare emozioni intense ma confuse: la persona tiene a te, ma forse cerca in te soprattutto qualcuno che la capisca, oppure si ritira quando si sente sopraffatta. Considera tutto questo una tendenza su cui riflettere e non una lettura nella mente altrui: ciò che l'altro prova davvero puoi saperlo solo dalla sua voce.
 
-## Regina di Coppe: sì o no?
+## Regina di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – la Regina di Coppe risponde con un sì caldo, che passa dal cuore più che dal calcolo. La carta sostiene soprattutto le domande in cui contano l'intuizione e la qualità di un legame: "Devo fidarmi di questa sensazione?", "È il momento di riavvicinarmi a mia sorella?", "Faccio bene a scegliere un lavoro a contatto con le persone?". Ti chiede però di verificare che il sì nasca da un sentire autentico e non dal bisogno di accontentare qualcuno. Rovesciata, la risposta resta positiva, ma con una condizione: prima di dare, assicurati di avere ancora qualcosa da dare. Puoi porre la tua domanda con l'[estrazione sì o no a una sola carta](/it/tarocchi-si-o-no/).
 

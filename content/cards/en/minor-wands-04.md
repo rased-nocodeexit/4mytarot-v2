@@ -20,7 +20,7 @@ Drawn for the question "how do they feel about me?", the Four of Wands usually d
 
 Reversed, the card can suggest affection mixed with uncertainty about where the two of you stand, or a sense that outside circumstances, such as family opinions or living situations, keep them from showing it openly. Take this as a direction to reflect on, not as knowledge of another person's inner life. The clearest answer always comes from asking them.
 
-## Four of Wands: yes or no?
+## Four of Wands in yes-or-no questions: the full reading
 
 **Yes**. The Four of Wands is one of the warmest yes cards in the suit. Its scene shows a foundation that holds and people gathered in front of it, so the card supports plans that bring stability and togetherness. It is especially good for questions such as "Should we move in together?", "Is this the right flat?" or "Should I host the gathering?" Reversed, the answer remains yes, but the celebration may be quieter or later than hoped, or one detail still needs settling first. Ask your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

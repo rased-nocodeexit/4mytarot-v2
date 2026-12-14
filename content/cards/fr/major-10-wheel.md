@@ -20,7 +20,7 @@ Quand La Roue de Fortune répond à la question « Que ressent cette personne po
 
 Inversée, la carte évoque des sentiments fluctuants : chaleureux un jour, distants le lendemain, selon les circonstances ou l'humeur. Cela ne dit pas que l'intérêt est faux, mais qu'il n'est pas encore stable. Utilise ces pistes pour réfléchir à ta propre position, sans les prendre pour une certitude sur ce que l'autre vit intérieurement.
 
-## La Roue de Fortune : oui ou non ?
+## La Roue de Fortune dans les questions oui ou non : l'interprétation complète
 
 **Oui** – La Roue de Fortune tourne en faveur de ta question. Elle signale un moment où les circonstances bougent, et ce mouvement peut ouvrir la porte à ce que tu souhaites. Elle répond surtout bien aux questions qui portent sur le moment : « Est-ce le bon moment pour relancer ce projet ? » ou « Dois-je saisir cette occasion qui se présente ? ». Inversée, la réponse reste oui, mais le rythme est plus lent, ou le résultat dépend de ta capacité à t'adapter plutôt qu'à attendre. Teste une question précise avec le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 

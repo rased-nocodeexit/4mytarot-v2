@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Re di Denari, la carta suggerisc
 
 Rovesciata, la carta può indicare un affetto reale ma espresso soprattutto in termini materiali, oppure mescolato al bisogno di controllare la relazione. Può anche segnalare qualcuno troppo assorbito dal lavoro per ascoltare davvero. Sono tendenze su cui riflettere: per sapere cosa sente qualcuno, l'unica strada è chiederglielo.
 
-## Re di Denari: sì o no?
+## Re di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Re di Denari risponde sì, ed è uno dei sì più solidi del mazzo nelle questioni pratiche. Indica esperienza, risorse e capacità di gestione: le condizioni per riuscire ci sono, se procedi con buon senso. È particolarmente adatto a domande su investimenti, acquisti importanti, contratti, ruoli di responsabilità: "Firmo il mutuo?", "Accetto la direzione del reparto?", "Avvio la mia attività?". Rovesciata, la risposta resta affermativa, ma ti chiede di verificare i conti e di non decidere per orgoglio o per avidità. Fai la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

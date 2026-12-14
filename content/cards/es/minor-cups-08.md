@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale el Ocho de Copas, la carta su
 
 Invertida, la carta apunta a sentimientos ambivalentes: alguien que piensa en irse y no se va, o que se fue y sigue mirando atrás. Tómalo como una tendencia para reflexionar; qué siente otra persona solo puede decírtelo ella, en una conversación sincera.
 
-## Ocho de Copas: ¿sí o no?
+## Ocho de Copas en preguntas de sí o no: la interpretación completa
 
 **No**. El Ocho de Copas se inclina hacia el no, porque su gesto es darse la vuelta. Si preguntas «¿Debo seguir insistiendo en esto?» o «¿Volverá a ser como antes?», la carta suele responder que esa etapa ya dio lo que tenía que dar. Es un no que libera más que uno que cierra puertas: te señala que tu energía quiere ir a otro sitio. Invertido, el no se vuelve menos firme y se mezcla con la duda, aunque no llega a convertirse en sí. Responde especialmente bien a preguntas sobre quedarse o marcharse. Plantea la tuya en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

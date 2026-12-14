@@ -20,7 +20,7 @@ If you ask "what do they feel for me?" and the Three of Swords appears, it usual
 
 Reversed, it can suggest that the pain is beginning to soften and that they are working through it, even if they are not ready to show much yet. Keep in mind that the card mirrors patterns and possibilities. It cannot tell you with certainty what is in someone else's heart, so let their own words count for more than the card.
 
-## Three of Swords: yes or no?
+## Three of Swords in yes-or-no questions: the full reading
 
 **No** – the Three of Swords leans towards no, because the situation behind your question carries a wound that has not been dealt with. Pushing ahead now could repeat the hurt rather than resolve it. The card answers questions like "Should I get back together with my ex?" or "Should I forgive and move on right away?" by asking you to slow down and feel what happened first. Reversed, the answer is still no for the moment, yet it is gentler: healing is underway, and a later question may land differently. You can ask about your situation with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

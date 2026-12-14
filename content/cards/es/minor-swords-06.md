@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Seis de Espadas, la carta s
 
 Invertida, puede señalar a alguien con un pie en el pasado: te aprecia, pero algo de una historia anterior le pesa o le impide comprometerse del todo. Lee esto como una tendencia que invita a reflexionar, nunca como certeza sobre lo que piensa otra persona; la conversación directa sigue siendo la mejor fuente.
 
-## Seis de Espadas: ¿sí o no?
+## Seis de Espadas en preguntas de sí o no: la interpretación completa
 
 **Quizás** – el Seis de Espadas no da una respuesta cerrada, porque muestra un proceso que está en marcha. La barca ya ha salido, pero todavía no ha llegado. Por eso el resultado depende de lo que hagas a continuación: si mantienes el rumbo, la situación tiende a mejorar; si te quedas mirando atrás, se estanca. Funciona muy bien con preguntas de transición, como «¿Es buen momento para cambiar de ciudad?» o «¿Saldremos de esta mala racha?». Invertido, el quizás se vuelve más incierto y pide revisar qué te ata a la orilla anterior. Consulta tu pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

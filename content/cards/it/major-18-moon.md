@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi La Luna, la carta descrive di solito sen
 
 Rovesciata, la carta suggerisce che questi sentimenti stiano diventando più chiari anche per chi li prova, e che una conversazione sincera sia più vicina. Prendi tutto questo come una tendenza su cui riflettere, non come una lettura del pensiero altrui: ciò che qualcuno prova davvero può dirtelo solo quella persona.
 
-## La Luna: sì o no?
+## La Luna nelle domande sì o no: l'interpretazione completa
 
 **No** – La Luna sconsiglia di procedere finché mancano informazioni importanti. Più che un rifiuto definitivo è un "non ancora": la carta mostra un sentiero illuminato a metà, e una decisione presa al buio rischia di poggiare su supposizioni. Rovesciata, la risposta resta no, ma più morbida: le cose si stanno chiarendo e presto potresti avere elementi migliori per decidere. Funziona bene per domande come "Posso fidarmi di questa offerta così com'è?" o "Devo firmare subito?". Puoi porre la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

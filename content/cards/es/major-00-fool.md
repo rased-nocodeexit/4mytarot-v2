@@ -20,7 +20,7 @@ Si preguntas «¿qué siente por mí?» y sale El Loco, la carta suele describir
 
 Invertido, El Loco apunta a sentimientos que van y vienen: interés real, pero también miedo a perder libertad, lo que puede traducirse en mensajes intensos seguidos de silencios. Tómalo como una tendencia para reflexionar, no como una lectura de la mente ajena. Lo que alguien siente solo te lo puede contar esa persona.
 
-## El Loco: ¿sí o no?
+## El Loco en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Loco da un sí abierto, el sí de quien todavía no sabe todo pero está dispuesto a descubrirlo. Funciona especialmente bien con preguntas sobre empezar algo: «¿Me apunto a ese curso?», «¿Acepto la invitación a ese viaje?», «¿Le escribo primero?». Invertido, la respuesta sigue siendo sí, aunque con una condición práctica: revisa lo básico antes de saltar, como el dinero, las fechas o lo que dejas a medias. Con preguntas que piden certezas a largo plazo, el sí del Loco es más una invitación a probar que una garantía. Puedes plantear tu propia pregunta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

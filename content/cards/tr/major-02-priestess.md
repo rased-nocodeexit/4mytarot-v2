@@ -20,7 +20,7 @@ Bekârsan ters Baş Rahibe, kendini kapatma eğilimini gösterebilir: biriyle ta
 
 Ters çıktığında, kişinin duygularını kendisinden bile sakladığını ya da bir karar vermekte zorlandığını düşündürebilir. Bunu kesin bir okuma değil, bir yön olarak gör; birinin kalbinden geçenleri ancak açık ve sabırlı bir konuşma ortaya koyabilir.
 
-## Baş Rahibe: evet mi hayır mı?
+## Baş Rahibe evet-hayır sorularında: ayrıntılı yorum
 
 **Belki** – Baş Rahibe, cevabın henüz ortaya çıkmadığı durumlarda gelir. Sahnesindeki perde bunu anlatır: bilgi var, ama tamamı henüz görünmüyor. Bu kart, "Hemen karar vermeli miyim?" sorusundan çok "Neyi henüz bilmiyorum?" sorusuna iyi cevap verir. Ters geldiğinde belki, bir bekleyişten çok bir kaçışa dönüşebilir: aslında cevabını içten içe bildiğin bir soruyu yeniden ve yeniden soruyor olabilirsin. Bir süre bekledikten sonra soruyu [evet hayır tarot aracında](/tr/evet-hayir-tarot/) yeniden sorabilirsin.
 

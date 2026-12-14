@@ -20,7 +20,7 @@ When Judgement answers "what do they feel for me?", the feelings tend to be seri
 
 Reversed, Judgement can suggest feelings held back by guilt or self-doubt. They may care for you but believe they do not deserve another chance, or they are still caught in an old resentment. Read this as a tendency, not as knowledge of their mind; only talking with them will tell you.
 
-## Judgement: yes or no?
+## Judgement in yes-or-no questions: the full reading
 
 **Yes** – Judgement answers yes, especially when your question is about responding to a call you have heard for a while. It is a strong card for questions such as "Should I go back to studying?", "Should we give our relationship another try?" or "Is it time to change direction?" The yes comes with a condition built into the image: you have to rise yourself, which means making the decision consciously instead of drifting into it. Reversed, the answer remains yes, but your own hesitation or self-criticism becomes the main obstacle to watch. Ask a question of your own with the [yes or no tarot](/en/yes-no-tarot/).
 

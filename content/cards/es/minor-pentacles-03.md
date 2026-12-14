@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y sale el Tres de Oros, la carta suele d
 
 Invertida, la carta puede indicar que la admiración existe, pero que la persona todavía no sabe si encajan fuera de ese marco, o que se contiene por miedo a estropear una colaboración que funciona. Tómalo como una tendencia para reflexionar; lo que alguien siente de verdad solo puede decírtelo esa persona.
 
-## Tres de Oros: ¿sí o no?
+## Tres de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el Tres de Oros da un sí que se apoya en la preparación. La carta respalda lo que se construye con buenos cimientos: un plan claro, las personas adecuadas y la disposición a aprender. Funciona especialmente bien para preguntas como «¿Acepto entrar en este equipo?», «¿Me matriculo en esa formación?» o «¿Empiezo la reforma con mi socio?». Invertido, el sí se mantiene, aunque llega con deberes: antes de comprometerte, aclara funciones, plazos y quién tiene la última palabra. Puedes plantear tu propia pregunta en el [tarot sí o no de una sola carta](/es/tarot-si-o-no/).
 

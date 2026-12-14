@@ -20,7 +20,7 @@ Tu te demandes ce que cette personne ressent ? Le Dix de Coupes répond par des 
 
 Inversée, la carte suggère que ces sentiments existent, mais qu'ils sont troublés par des attentes : la personne peut craindre de ne pas être à la hauteur d'un idéal, ou subir l'influence de sa famille. Prends ces lectures comme des tendances à méditer, et non comme une certitude sur le cœur de l'autre ; seule une conversation sincère t'éclairera vraiment.
 
-## Dix de Coupes : oui ou non ?
+## Dix de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – un oui chaleureux, celui d'une situation qui peut apporter un bonheur durable et partagé. Le Dix de Coupes répond particulièrement bien aux questions qui touchent la famille, le foyer ou l'engagement : « devons-nous emménager ensemble ? », « est-ce le bon moment pour réunir nos familles ? », « ce déménagement nous fera-t-il du bien ? ». Inversé, le oui reste présent, mais il demande d'accorder vos attentes : si chacun imagine un bonheur différent, parlez-en avant d'avancer. Pour une question précise, utilise le [tirage oui ou non](/fr/tarot-oui-non/).
 

@@ -20,7 +20,7 @@ Quando chiedi cosa prova l'altra persona e compare Il Carro, la carta parla di u
 
 Rovesciato, Il Carro descrive sentimenti che vanno a strappi: slancio un giorno, frenata il giorno dopo, come se la persona non sapesse decidere quanto spazio darti. Considera tutto questo una tendenza su cui riflettere; per sapere davvero cosa prova qualcuno, la strada resta una conversazione sincera.
 
-## Il Carro: sì o no?
+## Il Carro nelle domande sì o no: l'interpretazione completa
 
 **Sì** – e si tratta di un sì in movimento. Il Carro sostiene ciò che chiedi se ti impegni in prima persona: non promette che le cose arrivino da sole, ma dice che la strada è percorribile. Rovesciato, il sì rimane, ma con attrito: forse stai disperdendo energie in troppe direzioni o stai forzando un ritmo che non regge. Funziona molto bene con domande d'azione come "Mi candido per questa posizione?", "Parto adesso con il progetto?" o "Faccio io il primo passo?". Puoi metterlo alla prova con i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

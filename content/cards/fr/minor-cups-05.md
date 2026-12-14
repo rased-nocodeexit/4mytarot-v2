@@ -20,7 +20,7 @@ Si tu poses la question de ses sentiments et que le Cinq de Coupes apparaît, la
 
 À l'envers, le Cinq de Coupes suggère que la personne fait peu à peu la paix avec le passé et redevient disponible pour le présent. Ce sont des tendances à explorer, pas des certitudes sur son monde intérieur ; seul un échange sincère te dira où elle en est.
 
-## Cinq de Coupes : oui ou non ?
+## Cinq de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Cinq de Coupes répond non, du moins pour le moment. Tant que le regard reste fixé sur les coupes renversées, une décision prise maintenant risque d'être dictée par la douleur. La carte répond bien à des questions comme « Dois-je retenter ma chance avec mon ex ? » ou « Faut-il relancer ce projet qui a échoué ? », en demandant si tu cherches vraiment la chose elle-même ou un soulagement à ta peine. Inversée, le non s'adoucit et devient un « pas encore » : la guérison est en cours. Pour une nouvelle question, utilise le [tarot oui ou non en ligne](/fr/tarot-oui-non/).
 

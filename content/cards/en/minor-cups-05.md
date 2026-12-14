@@ -20,7 +20,7 @@ Drawn for "what does this person feel for me?", the Five of Cups usually describ
 
 Reversed, the regret starts to loosen. The person may be ready to see what still connects you, or ready to let go and move on. In both cases, treat the card as a mirror for your own reflection rather than proof of someone else's inner life. An honest conversation remains the only reliable way to know.
 
-## Five of Cups: yes or no?
+## Five of Cups in yes-or-no questions: the full reading
 
 **No** – the Five of Cups leans clearly towards no. Its figure is mourning what has already spilled, which makes it a poor sign for plans that depend on rescuing or repeating something: "Will they come back?", "Should I give this deal one more try?" The card is far more useful for questions about what to release. Reversed, the answer to the original question is still no, but a different question comes into view: the two cups behind you, the option you have not yet considered. Try rephrasing what you want to know with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

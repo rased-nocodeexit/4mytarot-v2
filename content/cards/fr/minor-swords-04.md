@@ -20,7 +20,7 @@ Si tu interroges la carte sur ce que l'autre ressent pour toi, le Quatre d'Épé
 
 Inversée, la carte suggère que cette personne sort de sa réserve : elle se sent de nouveau disponible, ou au contraire elle est trop agitée pour savoir ce qu'elle ressent. Garde en tête qu'il s'agit d'une piste de réflexion ; rien ne remplace une question posée simplement, au bon moment.
 
-## Quatre d'Épées : oui ou non ?
+## Quatre d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Quatre d'Épées ne dit ni oui ni non, il dit « pas tout de suite ». La réponse dépend d'un temps de pause que la carte juge nécessaire : récupérer, attendre une information, laisser retomber la tension. Elle répond très bien aux questions de calendrier, comme « Dois-je relancer cette personne maintenant ? » ou « Est-ce le moment de lancer mon projet ? », en suggérant d'attendre d'avoir repris des forces. Inversée, elle penche plutôt vers une reprise d'activité : le peut-être évolue peu à peu, à condition de ne pas repartir épuisé. Pour poser une question plus précise, utilise le [tarot oui ou non](/fr/tarot-oui-non/).
 

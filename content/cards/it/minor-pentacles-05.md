@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Cinque di Denari, la carta tende
 
 Rovesciata, la carta può indicare che la persona comincia ad aprirsi e ad accettare il tuo sostegno. Leggila come una tendenza: per sapere davvero cosa prova, serve una conversazione tranquilla e diretta.
 
-## Cinque di Denari: sì o no?
+## Cinque di Denari nelle domande sì o no: l'interpretazione completa
 
 **No** – il Cinque di Denari dice no, o almeno non in queste condizioni. Le figure camminano al freddo e senza risorse: non è il momento migliore per spese importanti, salti nel vuoto o richieste fatte in posizione di debolezza. La carta risponde con chiarezza a domande come "Devo fare questo investimento adesso?" o "Posso contare solo sulle mie forze?". Rovesciata, la risposta resta un no, ma più morbido: un "non ancora", mentre la situazione inizia lentamente a migliorare. Puoi formulare la tua domanda con i [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

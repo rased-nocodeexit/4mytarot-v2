@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece el Nueve de Espadas, la ca
 
 Invertida, la carta suele señalar que esa inquietud empieza a aflojar y que la persona se siente con más calma para expresarse. Úsalo como una tendencia para reflexionar, no como un diagnóstico de lo que pasa en otra cabeza; la manera más fiable de saberlo es preguntar sin presión.
 
-## Nueve de Espadas: ¿sí o no?
+## Nueve de Espadas en preguntas de sí o no: la interpretación completa
 
 **No**, y conviene entender por qué. El Nueve de Espadas no dice que lo que temes vaya a pasar; dice que, en el estado mental en el que estás, no es buen momento para decidir. Tomar una decisión importante desde el insomnio o el pánico suele dar malos resultados. La carta responde bien a preguntas como «¿Le envío este mensaje ahora?» o «¿Dimito mañana mismo?», y su respuesta es esperar a tener la cabeza más fría. Invertida, el no se suaviza: el miedo empieza a ceder y pronto podrás preguntar de nuevo. Haz tu pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

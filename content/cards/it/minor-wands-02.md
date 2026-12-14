@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e peschi il Due di Bastoni, la carta descrive
 
 Rovesciata, la carta indica più indecisione: la persona potrebbe esitare tra te e i propri piani, o temere di perdere la propria libertà. Prendi questa lettura come una tendenza su cui riflettere; ciò che qualcuno prova davvero può emergere solo da un dialogo diretto.
 
-## Due di Bastoni: sì o no?
+## Due di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Due di Bastoni dice sì, ma è un sì da progettare. La carta mostra qualcuno che ha già una base e guarda lontano: l'energia sostiene la tua intenzione, a patto di darle una direzione chiara. È adatta a domande su espansione e scelte a lungo termine, come "Mi trasferisco in un'altra città?", "Investo tempo in questo master?" o "Allargo la mia attività?". Rovesciata, la risposta resta sì, ma chiede prima di superare l'esitazione o di correggere aspettative irrealistiche. Per scegliere con metodo, leggi anche [il Due di Bastoni e il potere di scegliere](/it/guida/carte/due-di-bastoni-tarot-decisione/). La tua domanda puoi farla con i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

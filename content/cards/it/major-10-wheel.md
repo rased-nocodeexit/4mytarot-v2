@@ -20,7 +20,7 @@ Se chiedi cosa prova l'altra persona e compare La Ruota della Fortuna, la carta 
 
 Rovesciata, la carta descrive piuttosto un andamento a fasi: calore e distanza si alternano, la persona si avvicina e poi si allontana senza un motivo evidente. Considera queste indicazioni una tendenza da osservare, non una lettura certa del cuore altrui. Per capire davvero cosa prova qualcuno, serve parlarne con lui o con lei.
 
-## La Ruota della Fortuna: sì o no?
+## La Ruota della Fortuna nelle domande sì o no: l'interpretazione completa
 
 **Sì**. La Ruota della Fortuna indica che qualcosa si sta muovendo a tuo favore e che il momento è propizio per un cambiamento. È un sì legato al tempismo: le occasioni che porta vanno colte quando si presentano, perché la ruota non si ferma ad aspettare. Rovesciata, la risposta rimane positiva, ma suggerisce che i tempi potrebbero essere più lunghi o che il sì passa dall'abbandonare un vecchio schema. Funziona bene con domande come "È il momento di cambiare lavoro?" o "Accetto questa occasione inattesa?". Puoi porre la tua domanda nei [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

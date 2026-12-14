@@ -20,7 +20,7 @@ Para quien está sin pareja, la carta puede reflejar una vida social intensa que
 
 Invertida, la carta puede indicar sentimientos ligeros que evitan la profundidad: alguien a quien le encanta pasarlo bien contigo, pero que se escabulle cuando la conversación se pone seria. Léelo como una hipótesis que conviene contrastar, no como certeza; solo la propia persona puede decirte lo que siente.
 
-## Tres de Copas: ¿sí o no?
+## Tres de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Tres de Copas da un sí festivo: algo ha llegado a buen puerto y merece compartirse. Es especialmente claro en preguntas con una dimensión social, como «¿Organizo la fiesta sorpresa para mi madre?», «¿Me apunto al coro del barrio?» o «¿Montamos el proyecto entre las tres amigas?». Invertida, la respuesta sigue siendo afirmativa, pero con dos preguntas de control: ¿lo haces porque te apetece o por no quedar mal?, ¿y hay medida en lo que planeas? Para tus propias dudas puedes usar el [tarot de sí o no gratis](/es/tarot-si-o-no/).
 

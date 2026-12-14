@@ -20,7 +20,7 @@ Cuando preguntas «¿qué siente por mí?» y sale La Rueda de la Fortuna, la ca
 
 Invertida, sugiere sentimientos inestables: hoy mucho interés, mañana distancia, a menudo porque las circunstancias de esa persona, como el trabajo, los horarios o una relación anterior, le dificultan decidirse. Es una orientación para reflexionar y no una lectura segura de su interior; solo esa persona puede contarte lo que siente.
 
-## La Rueda de la Fortuna: ¿sí o no?
+## La Rueda de la Fortuna en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Rueda de la Fortuna da un sí ligado al momento oportuno: algo se mueve a tu favor y conviene aprovecharlo mientras dura. La imagen lo explica, porque la rueda está girando y Anubis va hacia arriba. Responde especialmente bien a preguntas de oportunidad: «¿Acepto esta propuesta que ha llegado de repente?», «¿Es buen momento para pedir el traslado?», «¿Vuelvo a intentarlo?». Invertida, la respuesta sigue siendo sí, pero más lenta: el giro llega cuando dejas de forzarlo o rompes un patrón repetido. Haz tu consulta en el [tarot sí o no online](/es/tarot-si-o-no/).
 

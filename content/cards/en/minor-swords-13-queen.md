@@ -20,7 +20,7 @@ If you ask how someone feels about you and the Queen of Swords appears, the answ
 
 Reversed, the card can point to guardedness, a past hurt that has made them cautious, or resentment they have not spoken out loud. These are tendencies to reflect on. What another person feels can only be confirmed by asking them.
 
-## Queen of Swords: yes or no?
+## Queen of Swords in yes-or-no questions: the full reading
 
 **Maybe** – the Queen of Swords does not decide on the basis of hope or fear; she waits for the facts. That is why she answers questions well when the information is there to be checked: "Is this offer fair?", "Should I accept these terms?", "Is it time to tell my friend what I really think?" Read the contract, ask the direct question, and the maybe often turns into a clear answer of your own. Reversed, her clarity is clouded by bias or old pain, so separate what you know from what you fear before you decide. For a quick sense of where a new question leans, try the [one-card yes or no tarot](/en/yes-no-tarot/).
 

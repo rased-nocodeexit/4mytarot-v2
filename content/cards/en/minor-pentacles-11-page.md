@@ -20,7 +20,7 @@ When you draw the Page of Pentacles for the question "what do they feel for me?"
 
 Reversed, the Page can suggest feelings that are present but unfocused. They like you, yet they are distracted by work, studies or their own insecurity, and they may not know what they want yet. Treat this as a possibility to reflect on, not as a reading of someone's private thoughts.
 
-## Page of Pentacles: yes or no?
+## Page of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Page of Pentacles says yes, though it is the yes of a beginning rather than a finished result. It supports questions about learning and first steps: "Should I sign up for the evening course?", "Is it worth applying for the traineeship?", "Should I start saving a fixed amount each month?" The answer rests on effort, so the card works best when you are prepared to practice. Reversed, it still leans yes but warns that the opportunity needs commitment; if you start, plan how you will keep going. You can ask your own question through the [one-card yes or no tarot](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Avec Le Pape en réponse à « que ressent cette personne pour moi ? », la cart
 
 Inversée, la carte parle de sentiments freinés par des attentes extérieures : la personne tient à toi, mais se demande ce qu'en diraient sa famille ou son entourage. Elle peut aussi être en train de remettre en question ses propres modèles. Garde ces pistes comme des hypothèses ; seul un échange honnête t'apprendra ce qu'elle ressent vraiment.
 
-## Le Pape : oui ou non ?
+## Le Pape dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – Le Pape ne dit ni oui ni non à lui seul : sa réponse dépend du cadre dans lequel s'inscrit ta question. Si ton projet respecte tes valeurs et passe par les bonnes étapes (demander conseil, suivre la procédure, te former), la tendance s'éclaircit. S'il va à l'encontre de tes convictions, la carte freine. Elle répond bien aux questions comme « Dois-je suivre cette formation ? » ou « Faut-il demander l'avis de quelqu'un d'expérimenté avant de décider ? ». Inversée, le peut-être demeure, mais il invite à vérifier si la règle à suivre est vraiment la tienne. Pose ta question sur le [tarot oui ou non](/fr/tarot-oui-non/).
 

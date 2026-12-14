@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Re di Coppe, la carta tende a descriv
 
 Rovesciata, la carta può indicare affetto reale ma trattenuto: emozioni che la persona tiene sotto controllo per paura di perdere l'equilibrio, oppure una calma di facciata che copre confusione o gelosia. Leggila come una tendenza su cui riflettere, non come una certezza su ciò che accade nel cuore di un altro: per saperlo serve una conversazione sincera con quella persona.
 
-## Re di Coppe: sì o no?
+## Re di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Re di Coppe dà un sì fondato sulla calma. Come lui resta stabile tra le onde, così la situazione su cui ti interroghi può essere affrontata senza farsi travolgere. La carta risponde bene alle domande che richiedono maturità, mediazione e pazienza: "Propongo a mio fratello un chiarimento?", "Accetto di guidare il gruppo di lavoro?", "È saggio parlare apertamente di ciò che mi pesa?". Rovesciata, la risposta resta un sì, ma ti invita a controllare se stai dicendo sì per mantenere il controllo o per evitare un'emozione scomoda. Puoi rivolgere la tua domanda ai [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

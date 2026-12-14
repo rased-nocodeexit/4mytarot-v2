@@ -20,7 +20,7 @@ Bekârlar için ters kart, iki kişi arasında gidip gelmeyi ya da "daha iyisi �
 
 Ters geldiğinde kart, karışık duyguları anlatır: İlgi vardır, ama kişi başka bir seçenekle, ailesinin beklentileriyle ya da kendi kararsızlığıyla boğuşuyor olabilir. Bunu bir eğilim olarak oku; birinin gerçekte ne hissettiğini en iyi açık bir konuşma gösterir.
 
-## Aşıklar: evet mi hayır mı?
+## Aşıklar evet-hayır sorularında: ayrıntılı yorum
 
 **Evet** – Aşıklar, evet/hayır sorularında olumlu bir eğilim verir. Bunun nedeni kartın uyumu ve kalpten verilen kararı anlatmasıdır: Sorduğun şey değerlerinle örtüşüyorsa kart bunu destekler. Ters geldiğinde cevap yine evettir, ancak bir şartla: Seçimi başkalarının baskısıyla değil, kendi isteğinle yaptığından emin ol. Kart özellikle iki kişiyi ya da iki yolu ilgilendiren sorularda iyi çalışır, örneğin "Bu ortaklık teklifini kabul etmeli miyim?" ya da "Bu ilişkiye bir şans vermeli miyim?". Kendi sorunu [tek kartlık evet hayır tarot](/tr/evet-hayir-tarot/) ile sorabilirsin.
 

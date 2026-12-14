@@ -20,7 +20,7 @@ Si sale la Reina de Espadas cuando preguntas qué siente alguien por ti, la cart
 
 Invertida, la carta apunta a distancia emocional, juicio o un resentimiento que aún no se ha resuelto; la persona puede sentir más de lo que muestra, pero se defiende con frialdad. Considéralo una hipótesis que te ayuda a mirar la situación, no un veredicto: lo que alguien siente de verdad solo lo confirma una conversación.
 
-## Reina de Espadas: ¿sí o no?
+## Reina de Espadas en preguntas de sí o no: la interpretación completa
 
 **Quizás** – la Reina de Espadas no responde con el corazón, sino con los hechos, y los hechos todavía no están completos. Su quizás se inclina hacia el sí si tus razones son claras y puedes decirlas en voz alta, y hacia la espera si decides desde la herida o el orgullo. Es una buena carta para preguntas que exigen honestidad contigo, como «¿Pongo fin a este acuerdo?» o «¿Le digo que no puedo seguir así?». Invertida, te pide revisar si el juicio está teñido por un dolor antiguo. Plantea tu propia pregunta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

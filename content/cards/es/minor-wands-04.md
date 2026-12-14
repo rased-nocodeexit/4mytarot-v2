@@ -20,7 +20,7 @@ Si te preguntas qué siente la otra persona y sale el Cuatro de Bastos, la carta
 
 Invertida, la carta sugiere afecto real acompañado de dudas sobre el encaje: quizá le cuesta imaginarte en su entorno o la presión de otras personas le hace ir más despacio. Considéralo una tendencia para reflexionar, no un dato seguro; para saber lo que alguien siente, lo más fiable sigue siendo hablarlo.
 
-## Cuatro de Bastos: ¿sí o no?
+## Cuatro de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Cuatro de Bastos da uno de los síes más alegres del palo. Su imagen muestra algo que ya tiene base firme y merece celebrarse, así que la carta apoya preguntas sobre compromisos, mudanzas, reuniones y proyectos que buscan echar raíces: «¿Es buen momento para irnos a vivir juntos?», «¿Organizo la fiesta?» o «¿Acepto quedarme en esta ciudad?». En la tradición de Waite, el significado de esta carta apenas cambia al salir invertida, y por eso aquí el sí se mantiene, aunque con un matiz: revisa si la celebración se está organizando por ti o para contentar a otros. Puedes consultar tu pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

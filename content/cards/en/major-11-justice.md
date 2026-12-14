@@ -20,7 +20,7 @@ If Justice comes up for "what do they feel for me?", the feelings are likely con
 
 Reversed, the scales may be heavy with resentment or guilt. The person might feel treated unfairly, or know that they have not been fully honest with you. Read this as a tendency to reflect on, not as a judgement of anyone. A frank, respectful conversation is the only fair way to learn where they really stand.
 
-## Justice: yes or no?
+## Justice in yes-or-no questions: the full reading
 
 **Maybe** – Justice does not lean either way on its own. It weighs. The answer depends on the facts of your situation and on whether the outcome you want is fair to everyone involved. That makes it ideal for questions like "Should I sign this contract?" or "Is it right to ask for a raise now?", where the card asks you to check the small print and your own motives first. Reversed, the maybe turns more cautious: something relevant is not yet on the table. You can try the [yes or no tarot](/en/yes-no-tarot/) for your own question.
 

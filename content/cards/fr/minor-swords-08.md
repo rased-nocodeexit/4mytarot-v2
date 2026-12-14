@@ -20,7 +20,7 @@ Si tu demandes « que ressent cette personne pour moi ? », le Huit d'Épées d�
 
 À l'envers, la carte suggère que ces freins se desserrent : la personne commence à voir qu'elle a plus de liberté qu'elle ne le croyait et pourrait oser un pas. Considère cela comme une tendance à méditer ; ses sentiments réels, elle seule peut te les confier.
 
-## Huit d'Épées : oui ou non ?
+## Huit d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Non** – pour l'instant, le Huit d'Épées répond non, parce que la question est posée depuis un sentiment d'enfermement. Tant que tu ne vois pas toutes tes options, le oui serait prématuré. Mais ce non a une particularité : il désigne souvent un obstacle intérieur plutôt qu'un refus du monde extérieur. La carte répond bien aux questions comme « Suis-je vraiment coincé dans ce travail ? » ou « Dois-je attendre que la situation change d'elle-même ? ». Inversé, le non s'adoucit, car tu commences à retirer le bandeau. Pose ta question au [tarot oui ou non en ligne](/fr/tarot-oui-non/).
 

@@ -20,7 +20,7 @@ Quando chiedi «cosa prova per me?» ed esce La Stella, la carta descrive di sol
 
 Rovesciata, La Stella può indicare che la persona prova qualcosa ma dubita: di sé, del momento, della possibilità che funzioni. A volte idealizza e poi si ritira. Prendi questa lettura come una tendenza su cui riflettere e non come una certezza: solo un dialogo aperto chiarisce che cosa c'è davvero tra voi.
 
-## La Stella: sì o no?
+## La Stella nelle domande sì o no: l'interpretazione completa
 
 **Sì** – La Stella è uno dei sì più rassicuranti degli Arcani Maggiori, perché indica una direzione favorevole e la forza per percorrerla. Non promette risultati immediati, ma suggerisce che il tuo intento è sostenuto e che vale la pena continuare. È particolarmente adatta a domande su una ripresa, un nuovo inizio o una speranza: «Ha senso riprovarci?», «Questo progetto può rinascere?». Rovesciata, il sì resta, ma è più fragile: la carta ti chiede di ritrovare fiducia e di non arrenderti troppo presto. Fai la tua domanda nei [tarocchi sì o no con una sola carta](/it/tarocchi-si-o-no/).
 

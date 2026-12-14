@@ -20,7 +20,7 @@ Pescato sulla domanda "cosa prova per me?", il Dieci di Coppe descrive sentiment
 
 Rovesciato, il Dieci di Coppe può parlare di un affetto sincero frenato da paure legate all'impegno o da esperienze familiari difficili. Considera tutto questo come una tendenza da esplorare: i sentimenti di un'altra persona si conoscono davvero solo nel dialogo.
 
-## Dieci di Coppe: sì o no?
+## Dieci di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Dieci di Coppe dà un sì caldo e ampio, soprattutto per le domande che riguardano casa, famiglia e relazioni durature. La scena mostra un cerchio completo: le emozioni hanno trovato una forma stabile. Domande come "È il momento giusto per andare a vivere insieme?" o "Questa riconciliazione in famiglia può funzionare?" trovano qui un segnale favorevole. Rovesciato, la risposta rimane sì, ma con un invito a sistemare i piccoli attriti prima di procedere e a lasciar andare l'idea di dover essere perfetti. Fai la tua domanda con i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

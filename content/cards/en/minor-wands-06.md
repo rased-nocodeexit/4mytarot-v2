@@ -20,7 +20,7 @@ Asked "what do they feel for me?", the Six of Wands tends to describe admiration
 
 Reversed, the card can point to admiration that is uneasy: they may feel they cannot keep up with you, or care more about how the relationship looks to others than about what it feels like inside. As always, this is a tendency for reflection, not certain knowledge of another person's heart. Ask them directly if you want to know.
 
-## Six of Wands: yes or no?
+## Six of Wands in yes-or-no questions: the full reading
 
 **Yes**. The Six of Wands is a confident yes, the kind that comes with applause. The card shows a result that others can see, so it answers questions about outcomes and recognition well: "Will my application be accepted?", "Should I put myself forward for the role?" or "Is it a good time to share my work publicly?" Reversed, the answer stays yes, but the recognition may arrive later than hoped, or quieter than you imagined. It is also worth checking whether you want the result itself or mainly the praise. Try your own question with the [yes or no tarot](/en/yes-no-tarot/).
 

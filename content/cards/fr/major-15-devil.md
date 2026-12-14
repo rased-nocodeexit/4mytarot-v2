@@ -20,7 +20,7 @@ Beaucoup de personnes qui tirent Le Diable sur la question « que ressent l'autr
 
 Inversée, la carte suggère que la personne prend du recul face à cette attirance, ou cherche à se libérer d'un lien qu'elle juge trop prenant. Garde ces lectures comme des hypothèses : ce que quelqu'un ressent, il est le seul à pouvoir le dire.
 
-## Le Diable : oui ou non ?
+## Le Diable dans les questions oui ou non : l'interprétation complète
 
 **Non** – Le Diable incline vers le non, car la question cache souvent une tentation ou une dépendance. Si tu demandes « Dois-je reprendre contact avec cette personne ? » ou « Faut-il accepter ce poste très bien payé mais épuisant ? », la carte t'invite à regarder ce qui te pousse vraiment : l'envie, ou la difficulté à dire non. Inversée, la réponse reste non, mais elle change de ton : tu es peut-être déjà en train de te détacher, et ce non devient une libération. Pose ta question au [tarot oui ou non](/fr/tarot-oui-non/) pour comparer.
 

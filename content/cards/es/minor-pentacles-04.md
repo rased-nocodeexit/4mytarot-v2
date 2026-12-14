@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece el Cuatro de Oros, la cart
 
 Invertida, la carta puede indicar que esa persona empieza a bajar la guardia y a mostrarse más, o bien que teme perderte y reacciona agarrándose con más fuerza. Tómalo como una tendencia que te ayuda a reflexionar, no como una lectura segura de la mente de otra persona.
 
-## Cuatro de Oros: ¿sí o no?
+## Cuatro de Oros en preguntas de sí o no: la interpretación completa
 
 **Quizás** – el Cuatro de Oros no se inclina con claridad hacia ningún lado. Su energía protege lo que ya existe y desconfía del cambio, así que la respuesta depende de qué estás dispuesto a mover. Ante preguntas como «¿Cambio de trabajo este año?» o «¿Presto este dinero?», la carta te pide revisar primero si tu duda nace de la prudencia o del miedo a soltar. Invertido, el quizás se abre un poco hacia el movimiento, aunque sigue pidiendo cautela. Si quieres sacar otra carta para una pregunta concreta, prueba el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 

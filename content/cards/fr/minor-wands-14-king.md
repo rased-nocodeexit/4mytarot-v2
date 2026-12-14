@@ -20,7 +20,7 @@ Lorsque tu te demandes ce que l'autre éprouve et que le Roi de Bâtons sort, la
 
 Inversé, le Roi suggère des sentiments réels mais freinés par l'orgueil, l'impatience ou le besoin de contrôle. La personne peut avoir du mal à montrer sa vulnérabilité. Retiens qu'il s'agit d'une tendance à explorer, non d'une certitude sur ce qu'elle ressent.
 
-## Roi de Bâtons : oui ou non ?
+## Roi de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Roi de Bâtons répond par un oui solide, celui d'une décision qu'on assume. Il soutient les questions de leadership et d'initiative : « Dois-je me mettre à mon compte ? », « Est-ce le moment de prendre la tête de ce projet ? », « Faut-il présenter ma vision au comité ? ». Son oui suppose que tu prennes les rênes et que tu portes la responsabilité qui va avec. Inversé, le oui tient toujours, à condition de ne forcer personne à suivre ton rythme. Pour une autre question, fais un tirage au [tarot oui ou non](/fr/tarot-oui-non/).
 

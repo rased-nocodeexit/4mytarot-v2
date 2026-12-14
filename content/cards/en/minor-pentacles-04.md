@@ -20,7 +20,7 @@ If your question is "what do they feel for me?", the Four of Pentacles usually d
 
 Reversed, the card can suggest that this guardedness is easing and the person is ready to share more of themselves. In another reading, it shows their fear of losing control pushing them to step back. Treat either as a possibility to reflect on; only they can tell you what they actually feel.
 
-## Four of Pentacles: yes or no?
+## Four of Pentacles in yes-or-no questions: the full reading
 
 **Maybe** – the Four of Pentacles holds the answer in its arms and does not release it yet. The card supports keeping what you have and resists anything that asks you to spend, risk or give up control. So "Should I keep my savings where they are?" leans towards yes, while "Should I quit my job to start a business tomorrow?" leans away until you have a safety net. Reversed, the maybe tilts towards change: something you have been clutching is ready to move. The card is most helpful for questions about money, commitment and boundaries. To ask your own question, try the [yes or no tarot with one card](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi l'Asso di Spade, la carta tende a descri
 
 Rovesciata, la carta può indicare pensieri confusi e ambivalenti: la persona forse si sta convincendo con ragionamenti di ciò che non sente davvero, o si nasconde dietro gli argomenti per non mostrarsi. Considera questa lettura uno spunto, non una certezza su un'altra mente: la risposta vera arriva da un dialogo aperto.
 
-## Asso di Spade: sì o no?
+## Asso di Spade nelle domande sì o no: l'interpretazione completa
 
 **Sì** – l'Asso di Spade dà un sì netto, soprattutto quando la domanda riguarda la verità, una decisione o un nuovo inizio che nasce da un'idea. La spada puntata verso l'alto non esita: è il momento di vedere le cose come stanno e agire di conseguenza. Risponde bene a domande come "Devo dire come la penso?", "Mi iscrivo a quel corso?", "Presento la mia proposta alla riunione?". Rovesciata, il sì resta, ma con una condizione: prima controlla le informazioni e chiediti se la tua intenzione è chiarire o colpire. Puoi formulare la tua domanda con i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

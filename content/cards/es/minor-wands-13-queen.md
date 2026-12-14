@@ -20,7 +20,7 @@ Cuando preguntas «¿qué siente por mí?» y sale la Reina de Bastos, la carta 
 
 Invertida, la carta puede apuntar a sentimientos teñidos de inseguridad: celos, comparación o un orgullo que impide reconocer cuánto le importas. Recuerda que esto es una tendencia para reflexionar y no un mapa de la mente ajena; lo que siente otra persona solo te lo puede decir ella.
 
-## Reina de Bastos: ¿sí o no?
+## Reina de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Reina de Bastos responde con un sí seguro y luminoso. Favorece las preguntas en las que tienes que dar la cara o tomar la iniciativa: «¿Pido el aumento?», «¿Organizo yo la cena de la asociación?» o «¿Me presento a la candidatura del comité?». Es un sí que confía en tus capacidades y te anima a ocupar tu sitio. Invertida, la respuesta sigue siendo sí, pero con una pregunta añadida: ¿lo haces porque te ilusiona o para demostrar algo a alguien? Si es lo segundo, ajusta el motivo antes de seguir. Prueba con tu propia consulta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

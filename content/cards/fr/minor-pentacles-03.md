@@ -20,7 +20,7 @@ Quand tu demandes « que ressent cette personne pour moi ? » et que le Trois de
 
 Inversée, la carte peut indiquer que la personne tient à toi sans savoir encore quelle place te donner, ou qu'elle se sent peu reconnue dans ce qu'elle apporte. Prends cela comme une piste de réflexion : seul un échange franc te dira ce qu'elle ressent vraiment.
 
-## Trois de Deniers : oui ou non ?
+## Trois de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Trois de Deniers répond par un oui de bâtisseur : ton projet tient la route, à condition de ne pas le porter seul. La carte montre des compétences qui se complètent et un plan que l'on discute avant de poser la première pierre. Elle soutient donc les questions où l'effort et la coopération comptent, comme « Dois-je accepter ce poste dans cette équipe ? », « Est-ce le bon moment pour lancer ce projet avec mon associé ? » ou « Faut-il entreprendre ces travaux ? ». Inversée, elle reste un oui, mais plus lent : un rôle mal défini ou un plan incomplet est à régler d'abord. Pour une question précise, tire une carte au [tarot oui ou non](/fr/tarot-oui-non/).
 

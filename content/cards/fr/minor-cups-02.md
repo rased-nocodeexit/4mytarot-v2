@@ -20,7 +20,7 @@ Lorsque tu cherches à savoir ce que l'autre éprouve et que le Deux de Coupes s
 
 Inversé, le Deux de Coupes suggère des sentiments réels mais désaccordés : la personne tient à toi, peut-être d'une autre manière ou à un autre rythme que toi. Prends cette lecture comme une tendance, pas comme un accès à ses pensées, et vérifie-la dans un échange franc.
 
-## Deux de Coupes : oui ou non ?
+## Deux de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Deux de Coupes répond par un oui, en particulier quand la question implique une autre personne. Deux coupes tendues l'une vers l'autre : la carte soutient l'accord, la réconciliation, l'association. Elle répond bien à des questions comme « Devons-nous emménager ensemble ? », « Faut-il signer avec ce partenaire ? » ou « Est-ce le moment de reprendre contact ? ». Inversée, elle reste du côté du oui, mais d'un oui qui passe par la discussion : rien ne se fera vraiment tant que les deux parties ne sont pas d'accord sur les termes. Pour une question rapide, consulte le [tarot oui ou non](/fr/tarot-oui-non/).
 

@@ -20,7 +20,7 @@ Seen as feelings, the King of Swords tends to describe someone who takes you ser
 
 Reversed, the same person may be weighing pros and cons so coolly that no feeling can get through, or using reason as a polite way to keep their distance. Treat this as one possible reading of the situation, not as certain knowledge. A direct, calm question usually tells you more than any card.
 
-## King of Swords: yes or no?
+## King of Swords in yes-or-no questions: the full reading
 
 **Maybe** – this is a judge's answer, and a judge rules only after the evidence is in. The King of Swords suits questions that can be decided by facts and principles: "Should I sign this agreement?", "Is it fair to ask for more responsibility?", "Should I report what I saw?" His maybe asks you to read every clause, check your reasons and then decide; for legal or financial questions, that may include asking a professional. Reversed, the answer is clouded by pride or by someone else's authority, so a second opinion is wise. The [yes or no tarot](/en/yes-no-tarot/) gives you a quick first read on your question.
 

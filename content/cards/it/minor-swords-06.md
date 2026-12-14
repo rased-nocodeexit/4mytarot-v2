@@ -20,7 +20,7 @@ Come risposta a "cosa prova per me?", il Sei di Spade descrive spesso sentimenti
 
 Rovesciato, la carta suggerisce che la persona sia ancora legata a ciò che ha vissuto prima: vorrebbe aprirsi, ma qualcosa del passato la trattiene. Considera entrambe le letture come tendenze su cui riflettere. Cosa provi tu e cosa prova l'altra persona si chiarisce solo parlandone.
 
-## Sei di Spade: sì o no?
+## Sei di Spade nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Sei di Spade non risponde né sì né no perché mostra una barca a metà del tragitto. La meta esiste, ma non è ancora raggiunta, e molto dipende dal fatto che tu continui a remare. Se chiedi "Le cose miglioreranno se cambio città?", la carta indica un miglioramento possibile ma graduale, a condizione di non aspettarti che il cambio di luogo risolva tutto da solo. Rovesciato, il forse pende verso il no: qualcosa blocca la partenza. Risponde bene a domande su transizioni, traslochi e periodi di recupero. Con i [tarocchi sì o no](/it/tarocchi-si-o-no/) puoi porre una domanda più mirata.
 

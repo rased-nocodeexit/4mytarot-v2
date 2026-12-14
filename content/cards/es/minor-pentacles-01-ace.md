@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el As de Oros, la carta suele 
 
 Invertido, puede señalar buenas intenciones que no se traducen en hechos, inseguridad por motivos económicos o laborales, o alguien que valora más la comodidad que el compromiso. Úsalo como orientación para observar, no como certeza sobre otra persona: lo que alguien siente, en última instancia, solo puede decirlo esa persona.
 
-## As de Oros: ¿sí o no?
+## As de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el As de Oros da un sí sólido y terrenal. La carta muestra una oportunidad real que se pone literalmente en tus manos, y por eso responde especialmente bien a preguntas prácticas: «¿Acepto este trabajo?», «¿Empiezo este proyecto propio?», «¿Es buen momento para mudarme?». Su sí, eso sí, viene con tarea: la moneda hay que sembrarla. Invertido, la respuesta sigue siendo sí, pero pide revisar las cifras, preparar el terreno y no precipitarse por miedo a perder la ocasión. Puedes plantear tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

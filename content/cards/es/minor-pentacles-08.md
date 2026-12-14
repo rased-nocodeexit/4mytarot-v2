@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale el Ocho de Oros, la carta sue
 
 Invertida, la carta puede indicar que la persona está absorbida por otras obligaciones, que la relación ha caído en piloto automático o que se exige tanto que no se permite mostrarse vulnerable. Tómalo como una tendencia que te ayuda a reflexionar; lo que siente alguien de verdad solo puede decírtelo esa persona.
 
-## Ocho de Oros: ¿sí o no?
+## Ocho de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el Ocho de Oros da un sí trabajado, que se apoya en la constancia más que en la suerte. La carta favorece lo que depende de practicar y aprender, así que responde especialmente bien a preguntas como «¿Me apunto a ese curso?», «¿Sigo preparando el examen?» o «¿Puedo convertir esta afición en un trabajo?». Invertido, el sí se mantiene, pero te pide revisar el método: repetir sin aprender, o pulir sin terminar, no lleva a ninguna parte. Si quieres preguntar algo concreto, usa el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 

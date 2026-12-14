@@ -20,7 +20,7 @@ Tirer le Monde à la question « que ressent cette personne pour moi ? » évoqu
 
 À l'envers, l'attachement existe, mais un élément inachevé l'empêche de s'engager pleinement : une histoire précédente, un projet ailleurs, une décision de vie encore en suspens. Ces lectures restent des tendances, à vérifier dans la réalité ; personne ne peut lire avec certitude dans le cœur d'un autre.
 
-## Le Monde : oui ou non ?
+## Le Monde dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Monde répond par un oui d'aboutissement. La couronne fermée montre qu'un cycle arrive à son terme : les efforts fournis ont préparé le terrain, et la réponse va dans ton sens. Inversée, la carte garde ce oui, mais elle signale qu'il reste la dernière ligne droite : une signature, une conversation finale, un dossier à boucler avant que tout se mette en place. Elle convient très bien aux questions de fin de parcours ou d'ouverture vers l'extérieur, par exemple « Est-ce le bon moment pour terminer ce projet ? » ou « Dois-je accepter ce poste à l'étranger ? ». Tu peux formuler la tienne sur le [tarot oui ou non](/fr/tarot-oui-non/).
 

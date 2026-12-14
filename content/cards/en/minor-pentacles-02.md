@@ -20,7 +20,7 @@ When you ask what someone feels for you, the Two of Pentacles often describes af
 
 Reversed, the card leans towards overload. They may want to give more than they can right now, which can come across as mixed signals or late replies. See this as a pattern to reflect on, not as a reading of their mind. The clearest answer will come from them, not from the card.
 
-## Two of Pentacles: yes or no?
+## Two of Pentacles in yes-or-no questions: the full reading
 
 **Maybe** – the Two of Pentacles literally holds two options in the air, so it rarely gives a firm verdict. It answers questions about capacity and timing especially well: "Can I take on this extra project?", "Is now the time to switch jobs?", "Can we afford this trip?" The real answer depends on whether something else can move to make room. Reversed, the card often tilts towards "not right now", because one more ball may be the one that drops. Draw a card for your own question in the [yes or no tarot](/en/yes-no-tarot/).
 

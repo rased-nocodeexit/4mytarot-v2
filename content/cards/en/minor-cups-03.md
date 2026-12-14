@@ -20,7 +20,7 @@ When you ask "what do they feel for me?" and draw the Three of Cups, the card te
 
 Reversed, the card can point to mixed feelings shaped by other people: they may care for you but hold back because of what their circle thinks, or because the connection started in a group and they do not want to risk it. Take this as a tendency to reflect on. What someone actually feels is something only they can tell you.
 
-## Three of Cups: yes or no?
+## Three of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Three of Cups gives a warm, open yes. The reason is in the scene itself: something has come to fruition and people are gathering around it. The card answers questions with a social side especially well, such as "Should I go to the reunion?", "Is it a good idea to start this project with friends?" or "Should I accept the invitation?" Reversed, the answer stays yes, but with a condition: check that you are not saying yes out of obligation or just to keep the peace, and keep an eye on excess. You can ask your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 
