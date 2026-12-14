@@ -2100,6 +2100,21 @@ export const en = {
   'legung.result.toYourTopic': 'For your topic',
   'legung.result.impulse': 'Advice',
   'legung.result.summary': 'Summary',
+  // Personal AI interpretation of a reading (src/features/reading/PersonalInterpretation.tsx).
+  'legung.result.personal.label': "Interpreted for you",
+  'legung.result.personal.reflection': "Reflection",
+  'legung.result.personal.generalMeaning': "General meaning of the card",
+  'legung.result.personal.loading': "Your personal interpretation is being written…",
+  'legung.result.personal.synthesisTitle': "Your personal synthesis",
+  'legung.result.personal.closingTitle': "A question to take with you",
+  'legung.result.personal.aiNote': "Written for you with AI, based on the card meanings: a prompt for self-reflection, not a prediction.",
+  'legung.result.personal.noticeTitle': "Please note",
+  'legung.result.personal.notice.health': "Your question touches on your health. Tarot can accompany your thoughts, but it can't replace medical or therapeutic advice. Please talk to a doctor or another professional you trust.",
+  'legung.result.personal.notice.legal': "Your question touches on legal matters. Tarot can help you sort through your feelings, but it is no substitute for legal advice. Please turn to a lawyer or an advice service.",
+  'legung.result.personal.notice.financial': "Your question touches on money. Tarot can mirror your thoughts, but it is not financial advice. Please make financial decisions with qualified support.",
+  'legung.result.personal.selfHarm.title': "You are not alone",
+  'legung.result.personal.selfHarm.text': "It sounds like you're going through something very hard right now. Please reach out to people who can listen and help: free, confidential and around the clock. The cards can wait.",
+  'legung.result.personal.selfHarm.resources': "UK & Ireland: Samaritans 116 123 · US: call or text 988 · In an emergency: 112, 999 or 911. Other countries: findahelpline.com",
   // Summary variants - 3 styles: Direct, Flowing, Reflective
   'legung.result.summaryIntro': [
     'The three cards show an arc from',

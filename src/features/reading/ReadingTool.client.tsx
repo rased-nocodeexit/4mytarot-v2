@@ -64,6 +64,7 @@ import {
   type Perspective,
   type TopicId,
 } from './logic'
+import { interpretationRequest, requestInterpretation } from './interpretationClient'
 import { Notice, useNotice } from './Notice'
 import type { DrawnCard, ReadingLinks } from './ReadingResult'
 import { styles } from './motion'
@@ -266,6 +267,8 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
     setRevealedCount(count)
     if (count === config.cardCount && topic && !trackedRef.current) {
       trackedRef.current = true
+      // Start the personal interpretation now: it is often ready when the result opens.
+      void requestInterpretation(interpretationRequest({ locale, topic, subtopic, question, layout: config.id, cards }))
       gtm.readingCompleted(topic, config.cardCount, config.isPremium)
       void accountApi.trackReadingSession({
         topic,
@@ -735,6 +738,7 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
               cards={cards}
               question={question}
               topic={topic}
+              subtopic={subtopic}
               topicLabel={topicLabel}
               subtopicLabel={subtopicLabel}
               sun={signs.sun}

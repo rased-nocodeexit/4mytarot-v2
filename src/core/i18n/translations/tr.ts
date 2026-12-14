@@ -2083,6 +2083,21 @@ export const tr = {
   'legung.result.toYourTopic': 'Konun hakkında',
   'legung.result.impulse': 'İpucu',
   'legung.result.summary': 'Özet',
+  // Personal AI interpretation of a reading (src/features/reading/PersonalInterpretation.tsx).
+  'legung.result.personal.label': "Sana özel yorum",
+  'legung.result.personal.reflection': "Düşünmen için",
+  'legung.result.personal.generalMeaning': "Kartın genel anlamı",
+  'legung.result.personal.loading': "Kişisel yorumun hazırlanıyor…",
+  'legung.result.personal.synthesisTitle': "Kişisel sentezin",
+  'legung.result.personal.closingTitle': "Yanında götürmen için bir soru",
+  'legung.result.personal.aiNote': "Kart anlamlarına dayanarak yapay zekâ ile senin için yazıldı: bir kehanet değil, kendini düşünmen için bir davet.",
+  'legung.result.personal.noticeTitle': "Küçük bir not",
+  'legung.result.personal.notice.health': "Sorduğun soru sağlığınla ilgili. Tarot düşüncelerine eşlik edebilir ama tıbbi ya da terapötik desteğin yerini tutmaz. Lütfen bir doktorla veya güvendiğin bir uzmanla konuş.",
+  'legung.result.personal.notice.legal': "Sorduğun soru hukuki konulara dokunuyor. Tarot duygularını netleştirmene yardımcı olabilir ama hukuki danışmanlığın yerini tutmaz. Lütfen bir avukata ya da bir danışma merkezine başvur.",
+  'legung.result.personal.notice.financial': "Sorduğun soru parayla ilgili. Tarot düşüncelerinin bir aynasıdır, finansal danışmanlık değildir. Mali kararlarını lütfen uzman desteğiyle ver.",
+  'legung.result.personal.selfHarm.title': "Yalnız değilsin",
+  'legung.result.personal.selfHarm.text': "Şu anda çok zor bir dönemden geçiyor gibisin. Lütfen hemen seni dinleyebilecek ve sana yardım edebilecek kişilere ulaş: ücretsiz, gizli ve günün her saatinde. Kartlar bekleyebilir.",
+  'legung.result.personal.selfHarm.resources': "Türkiye: Acil durumda 112 · ALO 183 Sosyal Destek Hattı. Diğer ülkeler: findahelpline.com",
   // Summary variants - 6 styles: Direct, Flowing, Reflective, Mystic, Contemporary, Empathic
   'legung.result.summaryIntro': [
     'Üç kart bir yay çiziyor: başlangıçta',

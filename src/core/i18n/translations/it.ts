@@ -2124,6 +2124,21 @@ export const it = {
   'legung.result.toYourTopic': 'Sul tuo tema',
   'legung.result.impulse': 'Spunto di riflessione',
   'legung.result.summary': 'Riepilogo',
+  // Personal AI interpretation of a reading (src/features/reading/PersonalInterpretation.tsx).
+  'legung.result.personal.label': "Interpretata per te",
+  'legung.result.personal.reflection': "Domanda di riflessione",
+  'legung.result.personal.generalMeaning': "Significato generale della carta",
+  'legung.result.personal.loading': "Stiamo preparando la tua interpretazione personale…",
+  'legung.result.personal.synthesisTitle': "La tua sintesi personale",
+  'legung.result.personal.closingTitle': "Una domanda da portare con te",
+  'legung.result.personal.aiNote': "Scritto per te con l'IA a partire dal significato delle carte: uno spunto di riflessione, non una previsione.",
+  'legung.result.personal.noticeTitle': "Una nota",
+  'legung.result.personal.notice.health': "La tua domanda riguarda la salute. I tarocchi possono accompagnare le tue riflessioni, ma non sostituiscono un parere medico o terapeutico. Parlane con un medico o con un professionista di cui ti fidi.",
+  'legung.result.personal.notice.legal': "La tua domanda riguarda questioni legali. I tarocchi possono aiutarti a fare chiarezza sulle tue emozioni, ma non sostituiscono una consulenza legale. Rivolgiti a un avvocato o a uno sportello di assistenza.",
+  'legung.result.personal.notice.financial': "La tua domanda riguarda il denaro. I tarocchi rispecchiano i tuoi pensieri, non sono una consulenza finanziaria. Prendi le decisioni economiche con il supporto di un professionista.",
+  'legung.result.personal.selfHarm.title': "C'è chi può aiutarti",
+  'legung.result.personal.selfHarm.text': "Sembra che tu stia attraversando un momento molto difficile. Per favore, rivolgiti subito a persone che possono ascoltarti e aiutarti: è gratuito, riservato e disponibile a qualsiasi ora. Le carte possono aspettare.",
+  'legung.result.personal.selfHarm.resources': "Italia: Telefono Amico 02 2327 2327 · Samaritans Onlus 06 77208977 · Svizzera: Telefono Amico 143 · Emergenze: 112. Altri paesi: findahelpline.com",
   // Summary variants - 6 styles: Direkt, Fließend, Reflektiv, Mystisch, Zeitgenössisch, Empathisch
   'legung.result.summaryIntro': [
     'Le tre carte mostrano un arco da',

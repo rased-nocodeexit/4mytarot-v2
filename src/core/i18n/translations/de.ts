@@ -2171,6 +2171,21 @@ export const de = {
   'legung.result.toYourTopic': 'Zu deinem Thema',
   'legung.result.impulse': 'Impuls',
   'legung.result.summary': 'Zusammenfassung',
+  // Personal AI interpretation of a reading (src/features/reading/PersonalInterpretation.tsx).
+  'legung.result.personal.label': "Für dich gedeutet",
+  'legung.result.personal.reflection': "Reflexionsfrage",
+  'legung.result.personal.generalMeaning': "Allgemeine Bedeutung der Karte",
+  'legung.result.personal.loading': "Deine persönliche Deutung entsteht …",
+  'legung.result.personal.synthesisTitle': "Deine persönliche Synthese",
+  'legung.result.personal.closingTitle': "Eine Frage zum Mitnehmen",
+  'legung.result.personal.aiNote': "Persönlich formuliert mit KI auf Grundlage der Kartenbedeutungen: ein Impuls zur Selbstreflexion, keine Vorhersage.",
+  'legung.result.personal.noticeTitle': "Ein Hinweis",
+  'legung.result.personal.notice.health': "Deine Frage berührt deine Gesundheit. Tarot kann dich beim Nachdenken begleiten, ersetzt aber keine ärztliche oder therapeutische Beratung. Bitte sprich mit einer Ärztin, einem Arzt oder einer Fachperson deines Vertrauens.",
+  'legung.result.personal.notice.legal': "Deine Frage berührt rechtliche Themen. Tarot kann dir helfen, deine Gefühle zu sortieren, ersetzt aber keine Rechtsberatung. Hol dir dafür bitte Rat bei einer Anwältin, einem Anwalt oder einer Beratungsstelle.",
+  'legung.result.personal.notice.financial': "Deine Frage berührt Geld und Finanzen. Tarot ist ein Spiegel für deine Gedanken, keine Finanzberatung. Triff finanzielle Entscheidungen bitte mit fachkundiger Unterstützung.",
+  'legung.result.personal.selfHarm.title': "Du bist nicht allein",
+  'legung.result.personal.selfHarm.text': "Es klingt, als ginge es dir gerade sehr schwer. Bitte wende dich jetzt an Menschen, die dir zuhören und helfen können: kostenlos, anonym und rund um die Uhr. Die Karten können warten.",
+  'legung.result.personal.selfHarm.resources': "Deutschland: TelefonSeelsorge 0800 111 0 111 oder 0800 111 0 222 · Österreich: Telefonseelsorge 142 · Schweiz: Die Dargebotene Hand 143 · In akuter Gefahr: Notruf 112. Weitere Länder: findahelpline.com",
   // Summary variants - 3 styles: Direct, Flowing, Reflective
   'legung.result.summaryIntro': [
     'Die drei Karten zeigen einen Bogen von der',

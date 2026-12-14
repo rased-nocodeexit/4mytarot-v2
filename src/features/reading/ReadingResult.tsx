@@ -66,7 +66,9 @@ import {
   type TopicId,
   type ZodiacKey,
 } from './logic'
+import { interpretationRequest } from './interpretationClient'
 import { Notice, useNotice } from './Notice'
+import { GeneralMeaning, PersonalCardText, PersonalSynthesis, SelfHarmSupport, SensitiveNotice, usePersonalInterpretation } from './PersonalInterpretation'
 import {
   AstroSynergySection,
   BlockHeader,
@@ -106,6 +108,8 @@ interface ResultProps {
   cards: DrawnCard[]
   question: string
   topic: TopicId
+  /** Subtopic id (for the personal interpretation). */
+  subtopic: string | null
   topicLabel: string
   subtopicLabel: string
   sun: ZodiacKey | null
@@ -185,6 +189,7 @@ function ResultView({
   cards,
   question,
   topic,
+  subtopic,
   topicLabel,
   subtopicLabel,
   sun,
@@ -233,6 +238,17 @@ function ResultView({
   )
 
   const label = (position: string) => t(positionLabelKey(position))
+
+  // Personal AI interpretation (per card text + reflection, synthesis); static texts without it.
+  const personalRequest = useMemo(
+    () => interpretationRequest({ locale, topic, subtopic, question, layout, cards }),
+    [locale, topic, subtopic, question, layout, cards],
+  )
+  const personal = usePersonalInterpretation(personalRequest)
+  const personalByPosition = useMemo(
+    () => new Map((personal.interpretation?.cards ?? []).map((c) => [c.position, c])),
+    [personal.interpretation],
+  )
 
   const summary = useMemo(() => {
     const five = cards.length > 3
@@ -295,6 +311,7 @@ function ResultView({
         cards: cards.map((c) => ({ cardId: c.id, reversed: c.reversed, position: c.position })),
         sunSign: sun,
         moonSign: moon,
+        interpretationId: personal.id,
       })
       setSavedId(id)
       gtm.readingSaved(id, topic)
@@ -431,6 +448,8 @@ function ResultView({
             <p className="relative mt-2 font-serif text-2xl leading-snug text-ink">{quoteText(locale, question)}</p>
           </section>
 
+          {personal.selfHarm ? <SelfHarmSupport /> : personal.notice ? <SensitiveNotice kind={personal.notice} /> : null}
+
           {context && sun ? (
             <section className={panel} aria-labelledby="zodiac-context">
               <BlockHeader icon={Sun} id="zodiac-context" title={t('zodiacContext.title')} subtitle={t('zodiacContext.subtitle')} />
@@ -454,6 +473,15 @@ function ResultView({
             {cards.map((card, index) => {
               const harmony = access.astroAnalysis ? calculateCombinedHarmony(card.id, sun, moon) : null
               const frame = mirror?.frames[card.position]
+              const own = personalByPosition.get(card.position) ?? null
+              // Under a personal text, or below the self-harm support panel, the general texts start collapsed.
+              const collapse = Boolean(own) || personal.selfHarm
+              const topicBox = (className: string) => (
+                <p className={cn('rounded-2xl p-4 text-sm leading-relaxed', className)}>
+                  <span className="font-bold text-ink">{t('legung.result.toYourTopic')}:</span>{' '}
+                  <span className="text-ink-muted">{contextualMeaning(card.text, topic, card.reversed)}</span>
+                </p>
+              )
               return (
                 <li key={card.position} id={`card-${card.position}`} className={cn(panel, 'scroll-mt-28')}>
                   <div className="grid gap-6 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-8">
@@ -503,12 +531,17 @@ function ResultView({
                           </li>
                         ))}
                       </ul>
-                      <p className="mt-4 leading-relaxed text-ink">{card.reversed ? card.text.reversed : card.text.upright}</p>
+                      <PersonalCardText locale={locale} loading={personal.loading} entry={own} />
+                      {collapse ? (
+                        <GeneralMeaning>
+                          <p className="leading-relaxed text-ink">{card.reversed ? card.text.reversed : card.text.upright}</p>
+                          {topicBox('mt-3 bg-surface-raised')}
+                        </GeneralMeaning>
+                      ) : (
+                        <p className="mt-4 leading-relaxed text-ink">{card.reversed ? card.text.reversed : card.text.upright}</p>
+                      )}
                       <div className="mt-5 space-y-2.5">
-                        <p className="rounded-2xl bg-surface-sunken p-4 text-sm leading-relaxed">
-                          <span className="font-bold text-ink">{t('legung.result.toYourTopic')}:</span>{' '}
-                          <span className="text-ink-muted">{contextualMeaning(card.text, topic, card.reversed)}</span>
-                        </p>
+                        {collapse ? null : topicBox('bg-surface-sunken')}
                         {frame ? <p className={cn('rounded-2xl p-4 text-sm italic leading-relaxed', TONE.success)}>{frame}</p> : null}
                         <p className="flex gap-3 rounded-2xl bg-accent-soft p-4 text-sm leading-relaxed text-ink">
                           <Lightbulb className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden />
@@ -533,6 +566,8 @@ function ResultView({
               </button>
             </p>
           ) : null}
+
+          <PersonalSynthesis locale={locale} state={personal} />
 
           <Locked
             locked={locked}
