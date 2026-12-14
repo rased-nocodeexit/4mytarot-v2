@@ -1,42 +1,71 @@
 /**
- * German texts of the Chinese horoscope 2027 (Year of the Fire Goat, from 6 February 2027):
- * the hub's New Year section and one section per animal on /de/chinesische-sternzeichen/<tier>/.
- * Each animal is read from its traditional relation to the Goat (Wei) in the earthly
- * branches (harmony, clash, harm, punishment, own year) and from its fixed element against
- * the year's Yin fire (Ding). Reflection prompts, no predictions. German only: the other
- * languages show nothing of this (chineseHoroscope2027() returns null).
+ * Chinese horoscope 2027 (Year of the Fire Goat, from 6 February 2027): the hub's New Year
+ * section and year table, and one section per animal on the animal pages, in all six
+ * languages. German lives here; en, es, fr, it, tr in ./chineseHoroscope2027/<lang>.ts, each
+ * written natively for its market (not a translation of the German).
  *
- * Pure module. chineseHoroscope2027.test.ts checks completeness, length and that no two
- * animals share sentences.
+ * Each animal is read from its traditional relation to the Goat (Wei) in the earthly
+ * branches (harmony, clash, harm, punishment, break, own year) and from its fixed element
+ * against the year's Yin fire (Ding). Reflection prompts, no predictions, no health or money
+ * advice.
+ *
+ * Pure module. chineseHoroscope2027.test.ts checks completeness, length, keywords, informal
+ * address and that no two animals share sentences.
  */
 import type { Language } from '../i18n/types'
 import type { CHINESE_SIGNS } from '@/routes/astro'
+import { formatDateDe } from './chineseNewYear'
+import { EN } from './chineseHoroscope2027/en'
+import { ES } from './chineseHoroscope2027/es'
+import { FR } from './chineseHoroscope2027/fr'
+import { IT } from './chineseHoroscope2027/it'
+import { TR } from './chineseHoroscope2027/tr'
 
-type ChineseSign = (typeof CHINESE_SIGNS)[number]
+export type ChineseSign = (typeof CHINESE_SIGNS)[number]
 
 export interface Chinese2027AnimalText {
   /** The traditional relation to the Goat, shown as a short label. */
   relation: string
   intro: string
   love: string
-  /** "Beruf und Geld". */
+  /** Work and career (German: "Beruf und Geld"); reflective, never financial advice. */
   career: string
-  /** "Familie und Freundschaft". */
+  /** Family and friendship. */
   family: string
-  /** "Wohlbefinden": reflective, never health advice. */
+  /** Wellbeing: reflective, never health advice. */
   wellbeing: string
+  /**
+   * Tradition and lucky signs in 2027: customs (red in the own year, Tai Sui), the animal's
+   * allies, its lucky colours and numbers as the page lists them. Framed as tradition. The
+   * German texts have none.
+   */
+  tradition?: string
   mantra: string
   question: string
 }
 
 export interface Chinese2027Texts {
   year: 2027
-  /** Last editorial change (Article JSON-LD and sitemap lastmod of the German pages). */
+  /** Last editorial change (Article JSON-LD and sitemap lastmod of the animal pages). */
   modified: Date
+  /** Hub <title> and meta description while 2027 is the year people look up. */
+  hubMeta: { title: string; description: string }
+  /** Hub H1 and the line below it. */
+  hubH1: string
+  hubIntro?: string
+  /**
+   * Animal pages: H1, <title> and meta description. Absent (German): the page keeps its
+   * generic heading (chineseSignH1) and CHINESE_SIGN_META.
+   */
+  animalH1?: (sign: ChineseSign, name: string) => string
+  animalMeta?: {
+    title: (sign: ChineseSign, name: string) => string
+    description: (sign: ChineseSign, name: string, years: string) => string
+  }
   /** Hub: the year banner (first h2) and its line below. */
   bannerTitle: string
   bannerText: string
-  /** Hub: "Chinesisches Neujahr 2027: Datum und Tier". */
+  /** Hub: "Chinese New Year 2027: date and animal". */
   newYearTitle: string
   newYear: string[]
   /** Hub: the year table section. */
@@ -48,8 +77,21 @@ export interface Chinese2027Texts {
   newYearFacts: { label: string; value: string }[]
   /** Hub: the list of the twelve animals with their relation to the Goat. */
   relationsTitle: string
-  /** Animal page: "<Tier> im Jahr der Feuer-Ziege 2027". */
-  animalTitle: (name: string) => string
+  /** Animal page: "<animal> in the Year of the Fire Goat 2027" (with the animal's own article). */
+  animalTitle: (sign: ChineseSign, name: string) => string
+  /** Dates in the table and the banner badge ("February 6, 2027", "6 de febrero de 2027"). */
+  formatDate: (iso: string, withYear?: boolean) => string
+  /** Fragment ids in the language of the page. */
+  anchors: {
+    /** A row of the year table ("year-1990"). */
+    year: (year: number) => string
+    /** The 2027 section of an animal page. */
+    animal: string
+    /** The hub's New Year section. */
+    newYear: string
+    /** The hub's year table. */
+    table: string
+  }
   labels: {
     newYearOn: string
     tableLink: string
@@ -63,6 +105,7 @@ export interface Chinese2027Texts {
     career: string
     family: string
     wellbeing: string
+    tradition?: string
     mantra: string
     question: string
     hubLink: string
@@ -73,6 +116,12 @@ export interface Chinese2027Texts {
 const DE: Chinese2027Texts = {
   year: 2027,
   modified: new Date('2026-12-09T00:00:00Z'),
+  hubMeta: {
+    title: 'Chinesisches Horoskop 2027: Jahr der Feuer-Ziege & Rechner',
+    description:
+      'Chinesisches Horoskop 2027: Am 6. Februar beginnt das Jahr der Feuer-Ziege. Tierzeichen nach Geburtsjahr berechnen, mit Element, Charakter und Partnern.',
+  },
+  hubH1: 'Chinesisches Horoskop 2027: Jahr der Feuer-Ziege',
   bannerTitle: '2027: Jahr der Feuer-Ziege (ab 6. Februar)',
   bannerText:
     'Mit dem Neumond vom 6. Februar 2027 beginnt das Jahr der Feuer-Ziege (Dīng Wèi, 丁未). Es dauert bis zum 25. Januar 2028 und folgt auf das Jahr des Feuer-Pferdes.',
@@ -94,7 +143,9 @@ const DE: Chinese2027Texts = {
     { label: 'Laternenfest', value: '20. Februar 2027' },
   ],
   relationsTitle: 'So stehen die zwölf Tiere zur Feuer-Ziege',
-  animalTitle: (name) => `${name} im Jahr der Feuer-Ziege 2027`,
+  animalTitle: (_sign, name) => `${name} im Jahr der Feuer-Ziege 2027`,
+  formatDate: formatDateDe,
+  anchors: { year: (y) => `jahr-${y}`, animal: 'horoskop-2027', newYear: 'neujahr-2027', table: 'jahre' },
   labels: {
     newYearOn: 'Neujahr',
     tableLink: 'Zur Jahrestabelle',
@@ -266,7 +317,7 @@ const DE: Chinese2027Texts = {
     dog: {
       relation: 'Bestrafung (Xíng) und Bruch (Pò) · Erde',
       intro:
-        'Hund und Ziege verbindet in der klassischen Lehre eine doppelte Spannung. Sie gehören zur sogenannten Bestrafung zwischen Büffel, Ziege und Hund (丑未戌, oft „Strafe der Undankbarkeit“ genannt), und sie bilden zusätzlich einen Bruch (Pò, 戌未破). Hinter den strengen Begriffen steckt ein einfaches Thema: Pflicht, Loyalität und fehlende Anerkennung. 2027 kann dich einladen, genauer hinzusehen, wo du viel gibst und wenig zurückbekommst, und ob du das eigentlich so willst. Dein Hund gehört zur Erde, und das Feuer des Jahres nährt sie.',
+        'Hund und Ziege verbindet in der klassischen Lehre eine doppelte Spannung. Sie gehören zur sogenannten Bestrafung zwischen Büffel, Ziege und Hund (丑未戌, in der Tradition „Strafe des Machtmissbrauchs“ genannt), und sie bilden zusätzlich einen Bruch (Pò, 戌未破). Hinter den strengen Begriffen steckt ein einfaches Thema: Pflicht, Loyalität und fehlende Anerkennung. 2027 kann dich einladen, genauer hinzusehen, wo du viel gibst und wenig zurückbekommst, und ob du das eigentlich so willst. Dein Hund gehört zur Erde, und das Feuer des Jahres nährt sie.',
       love:
         'Du bist treu und beschützend. Gerade deshalb kann es in einem Ziegenjahr kränken, wenn Zuneigung nicht so zurückkommt, wie du sie gibst. Statt still Buch zu führen, kann ein offenes Wort helfen: Was wünschst du dir konkret? Vielleicht merkst du dabei, dass dein Gegenüber Liebe einfach anders ausdrückt. Wenn du allein bist, darfst du dich fragen, ob du Menschen anziehst, die deine Fürsorge brauchen, statt solche, die sie erwidern.',
       career:
@@ -296,9 +347,9 @@ const DE: Chinese2027Texts = {
   },
 }
 
-const TEXTS: Partial<Record<Language, Chinese2027Texts>> = { de: DE }
+const TEXTS: Partial<Record<Language, Chinese2027Texts>> = { de: DE, en: EN, es: ES, fr: FR, it: IT, tr: TR }
 
-/** The 2027 texts of a language, or null where there are none (every language but German). */
+/** The 2027 texts of a language, or null where there are none. */
 export function chineseHoroscope2027(locale: Language): Chinese2027Texts | null {
   return TEXTS[locale] ?? null
 }

@@ -100,3 +100,19 @@ export function formatDateDe(iso: string, withYear = true): string {
   const [y, m, d] = iso.split('-').map(Number)
   return `${d}. ${MONTHS_DE[m - 1]}${withYear ? ` ${y}` : ''}`
 }
+
+/**
+ * Localized "6 de febrero de 2027" / "February 6, 2027" (Intl, UTC: the ISO day as written).
+ * French and Italian write the first of a month as an ordinal ("1er février", "1° febbraio").
+ */
+export function chineseDateFormatter(intl: string): (iso: string, withYear?: boolean) => string {
+  const long = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+  const short = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', timeZone: 'UTC' })
+  const lang = intl.slice(0, 2)
+  return (iso, withYear = true) => {
+    const text = (withYear ? long : short).format(new Date(`${iso}T12:00:00Z`))
+    if (lang === 'fr') return text.replace(/^1 /, '1er ')
+    if (lang === 'it') return text.replace(/^1 /, '1° ')
+    return text
+  }
+}
