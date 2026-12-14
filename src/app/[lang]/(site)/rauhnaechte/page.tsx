@@ -17,6 +17,7 @@ import { RauhnaechteTool } from '@/features/reading/RauhnaechteTool.client'
 import { cardDirectory, currentRauhnachtSeason } from '@/features/reading/server'
 import { EntertainmentDisclaimer, ToolCta, ToolExplainer, ToolLinks } from '@/features/reading/ToolContent'
 import { FaqBlock, ToolStage } from '@/features/reading/ui'
+import { SpreadLinks } from '@/features/spreads/SpreadLinks'
 import { I18nProvider } from '@/i18n/client'
 import { getTranslator, pickMessages } from '@/i18n/server'
 import { href } from '@/routes/registry'
@@ -238,6 +239,7 @@ export default async function RauhnaechtePage(props: Props) {
           </ButtonLink>
         </section>
 
+        <SpreadLinks locale={locale} tool="rauhnaechte" />
         <ToolLinks locale={locale} title={t('footer.platform')} />
         <ToolCta locale={locale} />
         <JsonLd

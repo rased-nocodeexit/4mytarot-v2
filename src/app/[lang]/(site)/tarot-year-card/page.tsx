@@ -25,6 +25,7 @@ import { cn } from '@/ui/cn'
 import { CardArt, CardFan, PageHeader, PageSection, SectionTitle, h2Class, liftClass, panelClass } from '@/ui/page'
 import { Container, buttonClass } from '@/ui/primitives'
 import { ContextLinks } from '@/features/links/ContextLinks'
+import { SpreadLinks } from '@/features/spreads/SpreadLinks'
 
 type Props = PageProps<'/[lang]/tarot-year-card'>
 
@@ -187,6 +188,7 @@ export default async function YearCardPage(props: Props) {
 
         <FaqBlock title={GROUP_PAGE_LABELS[locale].faq} items={faq} />
         <ContextLinks locale={locale} set="tools" exclude={['yearCard']} />
+        <SpreadLinks locale={locale} tool="yearCard" />
         <ToolLinks locale={locale} exclude="yearCard" title={t('footer.platform')} />
         <ToolCta locale={locale} />
         <JsonLd data={[webApplication({ url, name: fill(copy.h1), description: fill(copy.description), locale }), faqPage(faq)]} />

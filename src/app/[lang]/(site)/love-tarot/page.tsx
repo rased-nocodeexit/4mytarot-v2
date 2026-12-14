@@ -18,6 +18,7 @@ import { AGE_GATE_KEYS } from '@/features/reading/messages'
 import { cardDirectory } from '@/features/reading/server'
 import { EntertainmentDisclaimer, ToolLinks } from '@/features/reading/ToolContent'
 import { FaqBlock, ToolStage } from '@/features/reading/ui'
+import { SpreadLinks } from '@/features/spreads/SpreadLinks'
 import { I18nProvider } from '@/i18n/client'
 import { getTranslator, pickMessages } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
@@ -189,6 +190,7 @@ export default async function LoveTarotPage(props: Props) {
         </PageSection>
 
         <FaqBlock title={GROUP_PAGE_LABELS[locale].faq} items={faq} />
+        <SpreadLinks locale={locale} tool="loveTarot" />
         <ToolLinks locale={locale} exclude="loveTarot" title={t('footer.platform')} />
 
         <CtaPanel
