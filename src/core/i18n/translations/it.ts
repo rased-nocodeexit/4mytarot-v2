@@ -5343,8 +5343,7 @@ export const it = {
   'astroProfile.meta.description':
     'Crea il tuo profilo astrologico personale con segno solare e lunare e ricevi interpretazioni dei tarocchi su misura per te.',
 
-  'legal.imprint.meta.title':
-    'Note legali | 4mytarot.com – Piattaforma svizzera di tarocchi',
+  'legal.imprint.meta.title': 'Note legali: piattaforma svizzera di tarocchi | 4mytarot',
   'legal.imprint.meta.description':
     'Note legali e contatti di 4mytarot.com: gestore, responsabile e recapiti della piattaforma svizzera di tarocchi.',
 

@@ -5100,8 +5100,7 @@ export const tr = {
   'legal.imprint.meta.description':
     '4mytarot.com yasal bilgileri: İsviçre merkezli tarot platformunun işletmecisi, içerikten sorumlu kişi ve iletişim bilgileri.',
 
-  'legal.privacy.meta.title':
-    'Gizlilik Politikası | 4mytarot.com – Verilerini Nasıl Koruyoruz',
+  'legal.privacy.meta.title': 'Gizlilik Politikası: Verilerini Nasıl Koruyoruz | 4mytarot',
   'legal.privacy.meta.description':
     'Şeffaf gizlilik politikası: 4mytarot.com’un verilerini nasıl işlediğini öğren. GDPR uyumlu, kayıt olmadan anonim kullanım mümkün.',
 

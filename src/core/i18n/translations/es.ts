@@ -6204,8 +6204,7 @@ export const es = {
   'moonCompatibility.premium.feature3': 'Consejos personales para la relación',
 
   // Combined East-West Compatibility
-  'combinedCompatibility.meta.title':
-    'Compatibilidad Oriente-Occidente: astrología occidental y china',
+  'combinedCompatibility.meta.title': 'Compatibilidad Oriente-Occidente: astrología y signo chino',
   'combinedCompatibility.meta.description':
     'Análisis de compatibilidad integral: signos solares y lunares occidentales combinados con la astrología china. Descubre la conexión entre tú y tu pareja.',
   'combinedCompatibility.pageTitle': 'Análisis de compatibilidad Oriente-Occidente',

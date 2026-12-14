@@ -7371,8 +7371,7 @@ export const de = {
     'Bei der kostenlosen Nutzung ohne Anmeldung werden keine persönlichen Daten gespeichert. Kostenlos Tarot legen ist komplett anonym.',
 
   // Why Us Page - Warum 4mytarot.com
-  'whyUs.meta.title':
-    'Warum 4mytarot.com? | 22.500+ Varianten für einzigartige Legungen',
+  'whyUs.meta.title': 'Warum 4mytarot? 22.500+ Varianten pro Legung | 4mytarot',
   'whyUs.meta.description':
     'Entdecke, was unser Tarot-System einzigartig macht: 22.500+ Textvarianten, 6 Sprachen, 6 Stilrichtungen. Mehr Tiefe als menschliche Berater.',
   'whyUs.hero.badge': 'Mathematisch einzigartig',
