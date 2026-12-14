@@ -9,7 +9,6 @@ import {
   DIAGRAMS,
   NEW_YEAR_CARD_COUNT,
   SPREAD_ORDER,
-  isAddedSpread,
   isToolSpread,
   spreadAccess,
   spreadCardCount,
@@ -138,8 +137,8 @@ describe('spreads copy', () => {
     }
   })
 
-  it('writes the added spreads in full in German, English, Spanish and French (700+ words, background, tips, FAQ)', () => {
-    for (const locale of ['de', 'en', 'es', 'fr'] as const) {
+  it('writes the added spreads in full in every language (700+ words, background, tips, FAQ)', () => {
+    for (const locale of LOCALES) {
       for (const id of ADDED_SPREADS) {
         const s = SPREADS_COPY[locale].spreads[id]
         expect(s.draft, `${locale} ${id}`).toBeFalsy()
@@ -154,20 +153,26 @@ describe('spreads copy', () => {
     }
   })
 
-  it('keeps the added spreads as drafts in it and tr until their copy is written', () => {
-    for (const locale of ['it', 'tr'] as const) {
-      for (const id of ADDED_SPREADS) expect(SPREADS_COPY[locale].spreads[id].draft, `${locale} ${id}`).toBe(true)
-    }
-    // Only the added spreads can be drafts; the older pages are live everywhere.
-    for (const locale of LOCALES) for (const id of SPREAD_ORDER.filter((x) => !isAddedSpread(x))) expect(isSpreadLive(locale, id)).toBe(true)
-    expect(liveSpreadLocales('horseshoe')).toEqual(['de', 'en', 'es', 'fr'])
+  it('has every spread live in all six languages', () => {
+    for (const locale of LOCALES) for (const id of SPREAD_ORDER) expect(isSpreadLive(locale, id), `${locale} ${id}`).toBe(true)
+    expect(liveSpreadLocales('horseshoe')).toEqual([...LOCALES])
     expect(liveSpreadLocales('celticCross')).toEqual([...LOCALES])
   })
 
   it('never links a draft page: it opens the tool with the spread preselected instead', () => {
+    // No real page is a draft any more; mark one for the test and restore it afterwards.
+    const s = SPREADS_COPY.tr.spreads.horseshoe
+    s.draft = true
+    try {
+      expect(isSpreadLive('tr', 'horseshoe')).toBe(false)
+      expect(liveSpreadLocales('horseshoe')).toEqual(LOCALES.filter((l) => l !== 'tr'))
+      expect(spreadLink('tr', 'horseshoe')).toBe(`${href('tr', { key: 'reading' })}?layout=horseshoe`)
+      expect(spreadLink('it', 'horseshoe')).toBe(href('it', { key: 'spread', spread: 'horseshoe' }))
+    } finally {
+      delete s.draft
+    }
     expect(spreadLink('de', 'horseshoe')).toBe('/de/legesysteme/hufeisen-legung/')
-    expect(spreadLink('es', 'horseshoe')).toBe(href('es', { key: 'spread', spread: 'horseshoe' }))
-    expect(spreadLink('tr', 'horseshoe')).toBe(`${href('tr', { key: 'reading' })}?layout=horseshoe`)
+    expect(spreadLink('tr', 'horseshoe')).toBe(href('tr', { key: 'spread', spread: 'horseshoe' }))
     expect(spreadLink('es', 'celticCross')).toBe(href('es', { key: 'spread', spread: 'celticCross' }))
     expect(spreadLink('tr', 'newYear')).toBe(href('tr', { key: 'spread', spread: 'newYear' }))
   })

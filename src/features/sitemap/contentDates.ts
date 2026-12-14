@@ -96,8 +96,8 @@ export const CONTENT_RELEASES: readonly Release[] = [
     keys: ['westernSign'],
     note: 'seo/sign-profiles: long sign profiles (content/pages/<lang>/zodiac-<sign>.md), keyword H1, own title and description',
   },
-  // feature/new-spreads: eight new spreads. Their pages are live in German and English (the other
-  // languages are drafts: noindex, not in the sitemap; add a release here when their copy goes live).
+  // feature/new-spreads: eight new spreads, live in German and English on 2026-12-14 and in the other
+  // four languages on 2026-12-15 (a draft language is noindex and not in the sitemap until its release).
   {
     date: '2026-12-14',
     locales: ['de', 'en'],
@@ -111,6 +111,13 @@ export const CONTENT_RELEASES: readonly Release[] = [
     keys: ['spread'],
     spreads: ADDED_SPREAD_PAGES,
     note: 'content/spreads-es-fr: Spanish and French copy of the eight new spread pages, drafts go live',
+  },
+  {
+    date: '2026-12-15',
+    locales: ['it', 'tr'],
+    keys: ['spread'],
+    spreads: ADDED_SPREAD_PAGES,
+    note: 'content/spreads-it-tr: Italian and Turkish copy of the eight new spread pages, drafts go live',
   },
   {
     date: '2026-12-14',

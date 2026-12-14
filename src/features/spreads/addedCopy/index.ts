@@ -1,10 +1,10 @@
 /**
  * Page copy of the spreads added 2026-12-14 (fourElements … astroHouses), one file per language.
- * German and English are written in full; Spanish, Italian, French and Turkish start as drafts
- * (`draft: true`): their pages answer with `noindex, follow`, stay out of the sitemap, hreflang
- * and every link list, and the hub links the reading tool instead. To publish a language, write
- * every field of the SpreadText in that file (see de.ts for the full set: background, tips, FAQ,
- * situation, an example step per position) and delete the `draft` flag.
+ * All six languages are written in full (German and English live 2026-12-14, the others
+ * 2026-12-15). A spread marked `draft: true` in a language answers with `noindex, follow`, stays
+ * out of the sitemap, hreflang and every link list, and the hub links the reading tool instead;
+ * to publish it, write every field of the SpreadText (see de.ts for the full set: background,
+ * tips, FAQ, situation, an example step per position) and delete the flag.
  */
 import type { Locale } from '@/routes/locales'
 import type { SpreadText } from '../copy'
