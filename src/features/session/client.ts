@@ -135,6 +135,8 @@ export interface SaveReadingInput {
   cards: { cardId: number; reversed: boolean; position: string }[]
   sunSign: string | null
   moonSign: string | null
+  /** The personal interpretation shown with this reading, if any (InterpretationResponse.id). */
+  interpretationId?: string | null
 }
 
 export interface ReadingSessionInput {

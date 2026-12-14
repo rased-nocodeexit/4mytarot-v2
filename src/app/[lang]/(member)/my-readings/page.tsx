@@ -7,7 +7,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
-import { BookOpen, ChevronRight, Crown, Eye, Moon, RotateCcw, Sparkles } from 'lucide-react'
+import { BookOpen, ChevronRight, Crown, Eye, MessageCircleQuestion, Moon, RotateCcw, Sparkles } from 'lucide-react'
 import { getDb } from '@/db/client'
 import type { SavedReading } from '@/db/schemas/readings'
 import { loadCards } from '@/features/cards/server'
@@ -16,6 +16,7 @@ import { DeleteReadingButton } from '@/features/member/DeleteReadingButton.clien
 import { ReadingsFilter } from '@/features/member/ReadingsFilter.client'
 import { readingDto } from '@/features/member/readings'
 import { pickVariant } from '@/features/member/variant'
+import { positionLabelKey } from '@/features/reading/logic'
 import { AppPageHeader, EmptyState, formatDateTime, Notice, SkeletonBlock, StatusPill } from '@/features/member/ui'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
@@ -72,7 +73,7 @@ async function MyReadings(props: Props) {
   if (!isLocale(lang)) notFound()
   const locale = lang
   const user = await requireUserPage(locale, href(locale, { key: 'myReadings' }))
-  const [{ t }, cards, entitlements, rows] = await Promise.all([
+  const [{ t, has }, cards, entitlements, rows] = await Promise.all([
     getTranslator(locale),
     loadCards(locale),
     getEntitlements(user._id),
@@ -90,11 +91,8 @@ async function MyReadings(props: Props) {
   const topicCounts = new Map<string, number>()
   for (const r of readings) topicCounts.set(r.topic, (topicCounts.get(r.topic) ?? 0) + 1)
   const topics = [...topicCounts].map(([topic, count]) => ({ topic, count }))
-  const positions: Record<string, string> = {
-    past: t('legung.position.past'),
-    present: t('legung.position.present'),
-    future: t('legung.position.future'),
-  }
+  // Every layout's positions (the three-card ones live under legung.*, the rest under reading.*).
+  const positionName = (position: string) => (has(positionLabelKey(position)) ? t(positionLabelKey(position)) : position)
   const deleteLabels = {
     title: t('myReadings.deleteTitle'),
     confirm: t('myReadings.deleteConfirm'),
@@ -218,6 +216,8 @@ async function MyReadings(props: Props) {
                     {reading.cards.map((card, i) => {
                       const tr = cards.card(card.cardId)
                       const text = pickVariant(card.reversed ? tr.reversed : tr.upright, `${reading.id}-${card.cardId}-${card.position}-${card.reversed}`)
+                      // Personal interpretation saved with the reading (absent on older readings).
+                      const own = reading.interpretation?.cards.find((c) => c.position === card.position) ?? null
                       return (
                         <div key={i} className="flex items-start gap-4 rounded-2xl bg-surface-raised p-3 ring-1 ring-line">
                           <div className="w-14 shrink-0">
@@ -226,16 +226,48 @@ async function MyReadings(props: Props) {
                           <div className="min-w-0 flex-1">
                             <div className="mb-1 flex flex-wrap items-center gap-2">
                               <span className="text-[0.7rem] font-bold uppercase tracking-[0.16em] text-accent">
-                                {positions[card.position] ?? card.position}
+                                {positionName(card.position)}
                               </span>
                               {card.reversed ? <StatusPill status="neutral">{t('legung.result.reversed')}</StatusPill> : null}
                             </div>
                             <p className="font-serif text-lg text-ink">{tr.name}</p>
-                            <p className="mt-1 text-sm leading-relaxed text-ink-muted">{text}</p>
+                            {own ? (
+                              <>
+                                <p className="mt-1 text-sm leading-relaxed text-ink">{own.text}</p>
+                                <p className="mt-2.5 flex gap-2 border-l-2 border-accent pl-3 font-serif text-[0.95rem] italic leading-snug text-ink">
+                                  <MessageCircleQuestion className="mt-1 size-3.5 shrink-0 text-accent" aria-hidden />
+                                  <span>
+                                    <span className="sr-only">{t('legung.result.personal.reflection')}: </span>
+                                    {own.reflection}
+                                  </span>
+                                </p>
+                                <p className="mt-2.5 text-xs leading-relaxed text-ink-muted">
+                                  <span className="font-semibold">{t('legung.result.personal.generalMeaning')}:</span> {text}
+                                </p>
+                              </>
+                            ) : (
+                              <p className="mt-1 text-sm leading-relaxed text-ink-muted">{text}</p>
+                            )}
                           </div>
                         </div>
                       )
                     })}
+                    {reading.interpretation ? (
+                      <div className="rounded-2xl bg-surface-raised p-4 ring-1 ring-line">
+                        <p className="flex items-center gap-1.5 text-[0.7rem] font-bold uppercase tracking-[0.16em] text-accent">
+                          <Sparkles className="size-3.5" aria-hidden />
+                          {t('legung.result.personal.synthesisTitle')}
+                        </p>
+                        <p className="mt-2 text-sm leading-relaxed text-ink">{reading.interpretation.synthesis}</p>
+                        <p className="mt-3 border-l-2 border-accent pl-3 font-serif text-[0.95rem] italic leading-snug text-ink">
+                          <span className="sr-only">{t('legung.result.personal.closingTitle')}: </span>
+                          {reading.interpretation.closing}
+                        </p>
+                        {reading.interpretation.notice ? (
+                          <p className="mt-3 text-xs leading-relaxed text-ink-muted">{t(`legung.result.personal.notice.${reading.interpretation.notice}`)}</p>
+                        ) : null}
+                      </div>
+                    ) : null}
                     {reading.sunSign ? (
                       <p className="flex items-center gap-2 text-sm text-ink-muted">
                         <Sparkles className="size-4 text-accent" aria-hidden />
