@@ -336,4 +336,25 @@ describe('blog', () => {
     const withPosts = buildSiteMapSections({ ...base, blogPosts: [{ slug: 'a', title: 'A' }] }).find((s) => s.id === 'blog')!
     expect(withPosts.items.map((i) => i.href)).toEqual(['/de/blog/', '/de/blog/a/'])
   })
+
+  it('lists only indexable pages in the HTML site map (card articles, calendar window)', () => {
+    const sections = buildSiteMapSections({
+      locale: 'de',
+      t: (k: string) => k,
+      lexicon: [],
+      articles: [
+        { cardId: 0, context: 'love', href: '/de/ratgeber/karten/a/', indexable: true },
+        { cardId: 0, context: 'career', href: '/de/ratgeber/karten/b/', indexable: false },
+      ],
+      cardName: String,
+      guides: [],
+      currentYear: 2026,
+    })
+    const hrefs = sections.flatMap((s) => s.items.map((i) => i.href))
+    expect(hrefs).toContain('/de/ratgeber/karten/a/')
+    expect(hrefs).not.toContain('/de/ratgeber/karten/b/')
+    expect(sections.some((s) => s.id === 'articles-career')).toBe(false)
+    for (const path of ['/de/mondkalender/2025/', '/de/mondkalender/2028/', '/de/ruecklaeufige-planeten/2027/', '/de/mondkalender/dezember-2029/']) expect(hrefs).toContain(path)
+    for (const path of ['/de/mondkalender/2029/', '/de/ruecklaeufige-planeten/2024/', '/de/mondkalender/januar-2030/', '/de/mondkalender/dezember-2024/']) expect(hrefs).not.toContain(path)
+  })
 })

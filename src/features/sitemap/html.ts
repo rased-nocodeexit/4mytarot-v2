@@ -19,6 +19,7 @@ import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
 import type { Locale } from '@/routes/locales'
 import { href, hrefOrNull, type Route } from '@/routes/registry'
 import { yearlyHoroscopeYears } from '@/routes/yearly'
+import { inCalendarSitemapWindow } from './policy'
 
 /** Verbatim from v1 SiteMapPage (L). */
 export const SITE_MAP_LABELS: Record<
@@ -155,16 +156,23 @@ export interface SiteMapInput {
   t: (key: string) => string
   /** Published lexicon entries by card (DB slugs). */
   lexicon: { cardId: number; href: string; name: string }[]
-  /** Published card × context articles. */
-  articles: { cardId: number; context: CardContext; href: string }[]
+  /** Published card × context articles; only the indexable ones are listed. */
+  articles: { cardId: number; context: CardContext; href: string; indexable?: boolean }[]
   cardName: (cardId: number) => string
   guides: { slug: string; title: string }[]
   /** Published blog posts in this locale (none: no blog section). */
   blogPosts?: { slug: string; title: string }[]
   blogLabel?: string
+  /** Zurich year: calendar pages are listed only inside their indexing window (./policy.ts). */
+  currentYear?: number
 }
 
-export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, guides, blogPosts = [], blogLabel = 'Blog' }: SiteMapInput): SiteMapSection[] {
+/**
+ * The sections of the HTML site map. Like the XML sitemap it lists only indexable pages (SEO
+ * audit 2026-12-14, C2: it sent ~319 links per language to noindex pages): no noindex card
+ * articles, and calendar years and months only inside their window.
+ */
+export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, guides, blogPosts = [], blogLabel = 'Blog', currentYear }: SiteMapInput): SiteMapSection[] {
   const l = SITE_MAP_LABELS[locale]
   const C = CARD_LINK_LABELS[locale]
   const route = (r: Route, label: string): SiteMapItem => ({ href: href(locale, r), label })
@@ -209,7 +217,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
       title: `${C.allCardArticles}: ${CONTEXT_LABELS[locale][context]}`,
       columns: 3 as const,
       items: articles
-        .filter((a) => a.context === context)
+        .filter((a) => a.context === context && a.indexable !== false)
         .sort((a, b) => a.cardId - b.cardId)
         .map((a) => ({ href: a.href, label: C.inContext(cardName(a.cardId), context) })),
     })),
@@ -243,21 +251,25 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         route({ key: 'combinedCompatibility' }, t('nav.astrology.eastWestAnalysis')),
       ],
     },
-    // New in v2: every month of the moon calendar and every retrograde year in the sitemap.
+    // Moon calendar years and months and retrograde years inside their indexing window.
     {
       id: 'calendar',
       title: NEW_PAGE_LABELS[locale].moonCalendar,
       columns: 3,
-      items: calendarYears().flatMap((year) => [
-        route({ key: 'retrogradesYear', year }, `${NEW_PAGE_LABELS[locale].retrogrades} ${year}`),
-        route({ key: 'moonCalendarYear', year }, moonYearCopy(locale).yearLabel(year)),
-        ...Array.from({ length: 12 }, (_, i) =>
-          route(
-            { key: 'moonCalendarMonth', year, month: i + 1 },
-            `${NEW_PAGE_LABELS[locale].moonCalendar} ${new Intl.DateTimeFormat(locale, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(year, i, 15)))} ${year}`,
-          ),
-        ),
-      ]),
+      items: calendarYears().flatMap((year) => {
+        const listed = (r: Route, label: string): SiteMapItem[] =>
+          currentYear === undefined || inCalendarSitemapWindow(r, currentYear) ? [route(r, label)] : []
+        return [
+          ...listed({ key: 'retrogradesYear', year }, `${NEW_PAGE_LABELS[locale].retrogrades} ${year}`),
+          ...listed({ key: 'moonCalendarYear', year }, moonYearCopy(locale).yearLabel(year)),
+          ...Array.from({ length: 12 }, (_, i) =>
+            listed(
+              { key: 'moonCalendarMonth', year, month: i + 1 },
+              `${NEW_PAGE_LABELS[locale].moonCalendar} ${new Intl.DateTimeFormat(locale, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(year, i, 15)))} ${year}`,
+            ),
+          ).flat(),
+        ]
+      }),
     },
     { id: 'signs', title: l.signs, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'westernSign', sign: s }, sign(s))) },
     { id: 'daily', title: l.daily, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'dailyHoroscopeSign', sign: s }, `${l.daily} ${sign(s)}`)) },
