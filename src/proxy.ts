@@ -13,6 +13,7 @@ import { DEFAULT_LOCALE, LOCALE_COOKIE, isLocale, type Locale } from '@/routes/l
 import { href, internalPath, resolvePath, type Route } from '@/routes/registry'
 import { NOT_FOUND_LOCALE_HEADER } from '@/routes/notFound'
 import { STAFF_COOKIE, STAFF_COOKIE_MAX_AGE } from '@/routes/staffCookie'
+import { transliterate } from '@/server/legacySlug'
 import { checkSlug, storedRedirect } from '@/server/slugIndex'
 
 /**
@@ -88,6 +89,28 @@ function canonicalHostRedirect(request: NextRequest): NextResponse | null {
   return NextResponse.redirect(target, 301)
 }
 
+/**
+ * Early-v1 slugs with umlauts or accents ("/de/ratgeber/karten/könig-der-stäbe-…"): the last
+ * segment transliterated, when that names an existing page (or one the slug check maps to).
+ */
+async function repairedSlugPath(pathname: string): Promise<string | null> {
+  const parts = pathname.split('/').filter(Boolean)
+  const locale = parts[0]
+  const last = parts.at(-1)
+  if (!locale || !isLocale(locale) || !last || parts.length < 3) return null
+  const fixed = transliterate(locale, last)
+  if (!fixed || fixed === last) return null
+  const candidate = `/${[...parts.slice(0, -1), fixed].join('/')}/`
+  const next = resolvePath(candidate)
+  if (next.kind !== 'route' || !SLUG_ROUTE_KEYS.has(next.route.key) || !('slug' in next.route)) return null
+  const target = next.route
+  const check = await checkSlug(target.key as SlugRouteKey, next.locale, target.slug, (s) => href(next.locale, target.key === 'cardArticle' ? { key: 'cardArticle', slug: s } : { key: 'lexiconEntry', slug: s }))
+  return check.kind === 'ok' ? candidate : check.kind === 'redirect' ? check.location : null
+}
+
+const SLUG_ROUTE_KEYS = new Set(['lexiconEntry', 'cardArticle', 'guideArticle', 'blogPost'])
+type SlugRouteKey = 'lexiconEntry' | 'cardArticle' | 'guideArticle' | 'blogPost'
+
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
 
@@ -122,9 +145,25 @@ export async function proxy(request: NextRequest) {
   if (pathname.endsWith('/index.html')) return rewriteNotFound(request, pathname)
 
   const resolution = resolvePath(pathname)
-  if (resolution.kind === 'redirect') return permanentRedirect(request, resolution.location)
+  if (resolution.kind === 'redirect') {
+    // One hop: "/de/lexikon/der-narr" (no slash, old slug) goes straight to the final page,
+    // not first to "/de/lexikon/der-narr/" and from there on (GSC "redirect" reports).
+    const next = resolvePath(resolution.location)
+    if (next.kind === 'route' && SLUG_ROUTE_KEYS.has(next.route.key) && 'slug' in next.route) {
+      const target = next.route
+      const check = await checkSlug(target.key as SlugRouteKey, next.locale, target.slug, (s) => href(next.locale, target.key === 'cardArticle' ? { key: 'cardArticle', slug: s } : { key: 'lexiconEntry', slug: s }))
+      if (check.kind === 'redirect') return permanentRedirect(request, check.location)
+      if (check.kind === 'missing') {
+        const stored = (await storedRedirect(pathname)) ?? (await storedRedirect(resolution.location))
+        return stored ? permanentRedirect(request, stored) : rewriteNotFound(request, pathname)
+      }
+    }
+    return permanentRedirect(request, resolution.location)
+  }
 
   if (resolution.kind === 'not-found') {
+    const repaired = await repairedSlugPath(pathname)
+    if (repaired) return permanentRedirect(request, repaired)
     const stored = await storedRedirect(pathname)
     return stored ? permanentRedirect(request, stored) : rewriteNotFound(request, pathname)
   }
@@ -133,7 +172,7 @@ export async function proxy(request: NextRequest) {
   const { locale, route } = resolution
   if (route.key === 'lexiconEntry' || route.key === 'cardArticle' || route.key === 'guideArticle' || route.key === 'blogPost' || route.key === 'blog') {
     const slug = route.key === 'blog' ? '' : route.slug
-    const check = await checkSlug(route.key, locale, slug, (s) => href(locale, { key: 'lexiconEntry', slug: s }))
+    const check = await checkSlug(route.key, locale, slug, (s) => href(locale, route.key === 'cardArticle' ? { key: 'cardArticle', slug: s } : { key: 'lexiconEntry', slug: s }))
     if (check.kind === 'redirect') return permanentRedirect(request, check.location)
     if (check.kind === 'missing') {
       const stored = await storedRedirect(pathname)

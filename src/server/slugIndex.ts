@@ -7,6 +7,7 @@
  */
 import { getDb } from '@/db/connection'
 import type { Locale } from '@/routes/locales'
+import { matchLegacySlug } from './legacySlug'
 
 interface SlugIndex {
   lexicon: Map<string, Set<string>>
@@ -111,7 +112,8 @@ export async function checkSlug(
   key: 'lexiconEntry' | 'cardArticle' | 'guideArticle' | 'blogPost' | 'blog',
   locale: Locale,
   slug: string,
-  lexiconHref: (slug: string) => string,
+  /** URL of another slug of the same route (lexicon entry or card article). */
+  hrefFor: (slug: string) => string,
 ): Promise<SlugCheck> {
   const index = await getSlugIndex()
   if (!index) return { kind: 'ok' }
@@ -123,15 +125,18 @@ export async function checkSlug(
   if (set?.has(slug)) return { kind: 'ok' }
   // v1 also answered lexicon slugs without the "-tarot-lexikon" suffix.
   if (key === 'lexiconEntry' && set?.has(`${slug}-tarot-lexikon`)) {
-    return { kind: 'redirect', location: lexiconHref(`${slug}-tarot-lexikon`) }
+    return { kind: 'redirect', location: hrefFor(`${slug}-tarot-lexikon`) }
   }
   // A slug of another language under this one (Google found /it/lessico/der-magier/):
   // the same card's entry in this language.
   if (key === 'lexiconEntry') {
     const cardId = index.lexiconCard.get(slug) ?? index.lexiconCard.get(`${slug}-tarot-lexikon`)
     const own = cardId === undefined ? undefined : index.lexiconSlugByCard.get(`${locale}:${cardId}`)
-    if (own && own !== slug) return { kind: 'redirect', location: lexiconHref(own) }
+    if (own && own !== slug) return { kind: 'redirect', location: hrefFor(own) }
   }
+  // Early-v1 slugs (umlauts, renamed cards, dropped letters): the one current slug they mean.
+  const legacy = set ? matchLegacySlug(locale, slug, set, key === 'lexiconEntry' ? '-tarot-lexikon' : '') : null
+  if (legacy) return { kind: 'redirect', location: hrefFor(legacy) }
   return { kind: 'missing' }
 }
 
