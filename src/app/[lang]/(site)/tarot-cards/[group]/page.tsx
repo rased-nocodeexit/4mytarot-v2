@@ -53,7 +53,14 @@ async function resolveParams(props: Props): Promise<{ locale: Locale; group: Tar
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, group } = await resolveParams(props)
   const copy = TAROT_GROUP_COPY[locale][group]
-  return pageMetadata({ locale, route: { key: 'tarotGroup', group }, title: copy.title, description: copy.description })
+  // The group's own card as share image (the card OG route, as on the lexicon entries) instead of the default.
+  return pageMetadata({
+    locale,
+    route: { key: 'tarotGroup', group },
+    title: copy.title,
+    description: copy.description,
+    image: { url: `/og/card/${GROUP_CARD[group]}/`, width: 1200, height: 630, alt: copy.title },
+  })
 }
 
 /** Header art: three cards of the group (the Minor Arcana: three suits' aces). */

@@ -24,6 +24,7 @@ import { CtaPanel, PageHeader, PageSection, h3Class, panelClass } from '@/ui/pag
 import { ButtonLink, Container, Faq } from '@/ui/primitives'
 import Link from 'next/link'
 import { ContextLinks } from '@/features/links/ContextLinks'
+import { astroOgImage } from '@/features/astro/shared'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -48,7 +49,13 @@ async function resolveLocale(props: Props): Promise<Locale> {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const locale = await resolveLocale(props)
   const c = ASCENDANT_COPY[locale]
-  return pageMetadata({ locale, route: { key: 'ascendantCalculator' }, title: c.meta.title, description: c.meta.description })
+  return pageMetadata({
+    locale,
+    route: { key: 'ascendantCalculator' },
+    title: c.meta.title,
+    description: c.meta.description,
+    image: astroOgImage('western', c.title),
+  })
 }
 
 export default async function AscendantCalculatorPage(props: Props) {

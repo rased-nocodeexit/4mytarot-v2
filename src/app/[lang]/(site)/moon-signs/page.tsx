@@ -22,6 +22,7 @@ import { cn } from '@/ui/cn'
 import { CardFan, CtaPanel, PageHeader, PageSection, h3Class } from '@/ui/page'
 import { ButtonLink, Container } from '@/ui/primitives'
 import { ContextLinks } from '@/features/links/ContextLinks'
+import { astroOgImage } from '@/features/astro/shared'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -40,6 +41,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     route: { key: 'moonSigns' },
     title: v1Title(t('moonSignsPage.meta.title')),
     description: t('moonSignsPage.meta.description'),
+    image: astroOgImage('western', t('moonSignsPage.title')),
   })
 }
 
