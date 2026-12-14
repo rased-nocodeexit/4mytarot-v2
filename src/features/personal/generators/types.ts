@@ -46,6 +46,11 @@ export interface AiRequest {
   timeoutMs?: number
   /** Model for this request (v1 chose per edge function); GEMINI_MODEL in the env overrides it. */
   model?: string
+  /**
+   * Keep the model's thinking short (interactive requests with a tight timeout). Sent as
+   * reasoning_effort "low" to Google's Gemini endpoint only; other providers ignore it.
+   */
+  quick?: boolean
 }
 export interface AiResponse {
   content: string

@@ -104,6 +104,14 @@ function providerMessage(body: string): string {
   return body
 }
 
+const isGoogleEndpoint = (endpoint: string) => {
+  try {
+    return new URL(endpoint).hostname === 'generativelanguage.googleapis.com'
+  } catch {
+    return false
+  }
+}
+
 async function request(config: AiConfig, model: string, req: AiRequest): Promise<RawAnswer> {
   const res = await fetch(config.endpoint, {
     method: 'POST',
@@ -114,6 +122,8 @@ async function request(config: AiConfig, model: string, req: AiRequest): Promise
       ...(req.maxTokens ? { max_tokens: req.maxTokens } : {}),
       ...(req.temperature !== undefined ? { temperature: req.temperature } : {}),
       ...(req.json ? { response_format: { type: 'json_object' } } : {}),
+      // Gemini's OpenAI-compatible API maps this to a small thinking budget; other APIs may reject it.
+      ...(req.quick && isGoogleEndpoint(config.endpoint) ? { reasoning_effort: 'low' } : {}),
     }),
     signal: AbortSignal.timeout(req.timeoutMs ?? 60_000),
   })
