@@ -10,6 +10,7 @@
  * Dates come from the git history (commit date of the change that went live).
  */
 import type { Locale } from '@/routes/locales'
+import type { Spread } from '@/routes/calendar'
 import type { TarotGroup } from '@/routes/groups'
 import type { Route } from '@/routes/registry'
 
@@ -31,8 +32,13 @@ interface Release {
   keys: readonly Key[] | 'all'
   /** Only these groups of the group pages (tarotGroup, guideCombinationsGroup); omitted = every group. */
   groups?: readonly TarotGroup[]
+  /** Only these spread pages (key 'spread'); omitted = every spread. */
+  spreads?: readonly Spread[]
   note: string
 }
+
+/** The spreads added 2026-12-14 (src/features/spreads/logic.ts ADDED_SPREADS). */
+const ADDED_SPREAD_PAGES: readonly Spread[] = ['fourElements', 'dreamInterpretation', 'horseshoe', 'chakra', 'shadowWork', 'careerGuidance', 'treeOfLife', 'astroHouses']
 
 export const CONTENT_RELEASES: readonly Release[] = [
   {
@@ -90,6 +96,21 @@ export const CONTENT_RELEASES: readonly Release[] = [
     keys: ['westernSign'],
     note: 'seo/sign-profiles: long sign profiles (content/pages/<lang>/zodiac-<sign>.md), keyword H1, own title and description',
   },
+  // feature/new-spreads: eight new spreads. Their pages are live in German and English (the other
+  // languages are drafts: noindex, not in the sitemap; add a release here when their copy goes live).
+  {
+    date: '2026-12-14',
+    locales: ['de', 'en'],
+    keys: ['spread'],
+    spreads: ADDED_SPREAD_PAGES,
+    note: 'feature/new-spreads: new spread pages (four elements, dream, horseshoe, chakra, shadow work, career, tree of life, astrological houses)',
+  },
+  {
+    date: '2026-12-14',
+    locales: ALL_LOCALES,
+    keys: ['tarotSpreads'],
+    note: 'feature/new-spreads: overview of every spread and tarot tool with category filter, eight new spreads',
+  },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */
@@ -107,12 +128,13 @@ export function newestDate(...dates: (string | undefined | null)[]): string | un
 }
 
 /** Last significant change of a code-based page in one language (never earlier than the v2 launch). */
-export function codeContentModified(route: Pick<Route, 'key'> & { group?: TarotGroup }, locale: Locale): string {
+export function codeContentModified(route: Pick<Route, 'key'> & { group?: TarotGroup; spread?: Spread }, locale: Locale): string {
   let date = V2_LAUNCH
   for (const r of CONTENT_RELEASES) {
     if (!r.locales.includes(locale)) continue
     if (r.keys !== 'all' && !r.keys.includes(route.key)) continue
     if (r.groups && !(route.group && r.groups.includes(route.group))) continue
+    if (r.spreads && !(route.spread && r.spreads.includes(route.spread))) continue
     if (r.date > date) date = r.date
   }
   return date
