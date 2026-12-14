@@ -12,8 +12,7 @@ import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
 import { MoonYearPage, moonYearMetadata } from '@/features/calendar/MoonYearPage'
-import { getMoonMonth } from '@/features/calendar/server'
-import { astroToday } from '@/features/astro/horoscope/server'
+import { calendarNow, getMoonMonth } from '@/features/calendar/server'
 import { isCalendarMonthIndexable } from '@/features/sitemap/policy'
 import { MainPhases, MonthNav, MoonDisc, MoonTable, RelatedLinks, formatDateTime } from '@/features/calendar/ui'
 import { getTranslator } from '@/i18n/server'
@@ -25,6 +24,15 @@ import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { CtaPanel, PageHeader, PageSection, h3Class } from '@/ui/page'
 import { ButtonLink, Container } from '@/ui/primitives'
+
+/**
+ * The whole page must be static output (SEO audit 2026-12-14, H3): years outside
+ * generateStaticParams used to render per request on their first visit and went out as
+ * `private, no-store`, so nginx never cached them. With 'navigation' the first request for such a
+ * year waits for the static render, which is then cached and served with s-maxage like every
+ * prerendered page. Content and robots tag are unchanged.
+ */
+export const ensureStatic = 'navigation'
 
 type Props = { params: Promise<{ lang: string; month: string }> }
 
@@ -58,8 +66,8 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const c = calendarCopy(locale).moon
   const name = monthName(locale, month)
   // Same rule as the sitemap: months from last year to three years ahead are indexable, the
-  // others noindex, follow (astroToday is cached per day, so the robots tag moves with the year).
-  const { year: currentYear } = await astroToday()
+  // others noindex, follow (calendarNow is cached briefly, so the robots tag moves with the year).
+  const { year: currentYear } = await calendarNow()
   return pageMetadata({
     locale,
     route: { key: 'moonCalendarMonth', year, month },

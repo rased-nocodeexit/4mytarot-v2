@@ -10,7 +10,8 @@ import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { chipClass } from '@/features/astro/lumen'
 import { calendarCopy } from '@/features/calendar/copy'
-import { getRetrogrades } from '@/features/calendar/server'
+import { calendarNow, getRetrogrades } from '@/features/calendar/server'
+import { isCalendarYearIndexable } from '@/features/sitemap/policy'
 import { RelatedLinks, RetroPlanetList, RetroTimeline, YearLinks } from '@/features/calendar/ui'
 import { getTranslator } from '@/i18n/server'
 import { isCalendarYear, featuredCalendarYears } from '@/routes/calendar'
@@ -22,6 +23,15 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CardFan, CtaPanel, PageHeader, PageSection } from '@/ui/page'
 import { ButtonLink, Container } from '@/ui/primitives'
+
+/**
+ * The whole page must be static output (SEO audit 2026-12-14, H3): years outside
+ * generateStaticParams used to render per request on their first visit and went out as
+ * `private, no-store`, so nginx never cached them. With 'navigation' the first request for such a
+ * year waits for the static render, which is then cached and served with s-maxage like every
+ * prerendered page. Content and robots tag are unchanged.
+ */
+export const ensureStatic = 'navigation'
 
 type Props = { params: Promise<{ lang: string; year: string }> }
 
@@ -39,7 +49,15 @@ async function resolveParams(props: Props): Promise<{ locale: Locale; year: numb
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, year } = await resolveParams(props)
   const c = calendarCopy(locale).retro
-  return pageMetadata({ locale, route: { key: 'retrogradesYear', year }, title: c.yearMetaTitle(year), description: c.yearMetaDescription(year) })
+  // Indexable from last year to two years ahead, like the moon calendar years (src/features/sitemap/policy.ts).
+  const { year: currentYear } = await calendarNow()
+  return pageMetadata({
+    locale,
+    route: { key: 'retrogradesYear', year },
+    title: c.yearMetaTitle(year),
+    description: c.yearMetaDescription(year),
+    indexable: isCalendarYearIndexable(year, currentYear),
+  })
 }
 
 export default async function RetrogradesYearPage(props: Props) {

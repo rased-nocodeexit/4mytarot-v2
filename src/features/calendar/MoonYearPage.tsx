@@ -12,6 +12,7 @@ import type { Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { JsonLd, faqPage, webPage } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
+import { isCalendarYearIndexable } from '@/features/sitemap/policy'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { CtaPanel, PageHeader, PageSection } from '@/ui/page'
 import { ButtonLink, Container, Faq } from '@/ui/primitives'
@@ -19,13 +20,21 @@ import type { SignKey } from './astro'
 import { calendarCopy } from './copy'
 import { moonYearCopy, type YearFacts } from './moonYearCopy'
 import { PrintButton } from './PrintButton.client'
-import { getMoonYear } from './server'
+import { calendarNow, getMoonYear } from './server'
 import { MoonDisc, MonthLinks, RelatedLinks } from './ui'
 import { EclipseList, FullMoonTable, MoonYearLinks, NewMoonTable, PrintStyles, dayAndMonth, formatKm, zurichDate, zurichMonthName } from './yearUi'
 
-export function moonYearMetadata(locale: Locale, year: number): Metadata {
+/** Year pages are indexable from last year to two years ahead (src/features/sitemap/policy.ts), else noindex, follow. */
+export async function moonYearMetadata(locale: Locale, year: number): Promise<Metadata> {
   const c = moonYearCopy(locale).year
-  return pageMetadata({ locale, route: { key: 'moonCalendarYear', year }, title: c.metaTitle(year), description: c.metaDescription(year) })
+  const { year: currentYear } = await calendarNow()
+  return pageMetadata({
+    locale,
+    route: { key: 'moonCalendarYear', year },
+    title: c.metaTitle(year),
+    description: c.metaDescription(year),
+    indexable: isCalendarYearIndexable(year, currentYear),
+  })
 }
 
 export async function MoonYearPage({ locale, year }: { locale: Locale; year: number }) {
