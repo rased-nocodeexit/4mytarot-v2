@@ -65,6 +65,8 @@ export interface Collections {
   rateLimits: { _id: string; count: number; expiresAt: Date }
   /** Access decided for one drawn reading (_id = "<userId>:<key>", src/features/reading/unlock.ts). */
   readingUnlocks: { _id: string; userId: import('mongodb').ObjectId; fingerprint: string; access: import('@/features/reading/logic').Access | null; createdAt: Date; expiresAt: Date }
+  /** Personal AI interpretation of one drawn reading (_id = hash of its inputs, src/features/reading/interpretation.ts). */
+  readingInterpretations: import('@/features/reading/interpretation').InterpretationDoc
   /** Processed Stripe webhook events (_id = Stripe event id), so a redelivery is a no-op. */
   stripeEvents: { _id: string; type: string; receivedAt: Date; processedAt?: Date | null }
   /** One lock per cron job (_id = job name) so a job never runs twice at once. */
@@ -186,6 +188,7 @@ export const INDEXES: { [K in CollectionName]: IndexDescription[] } = {
   authTokens: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }, { key: { userId: 1, type: 1 } }],
   rateLimits: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }],
   readingUnlocks: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }],
+  readingInterpretations: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }],
   stripeEvents: [{ key: { receivedAt: -1 } }],
   jobLocks: [],
   jobRuns: [{ key: { job: 1, startedAt: -1 } }],

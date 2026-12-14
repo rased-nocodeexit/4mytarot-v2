@@ -4,7 +4,10 @@ import type { HoroscopeText } from '@/db/schemas/horoscopes'
 import { zurichToday } from '@/features/astro/fresh/job'
 import { HOROSCOPE_TEXT_SETTINGS_ID, resolveSwitches, type FreshSwitches, type HoroscopeTextSettingsDoc } from '@/features/astro/fresh/settings'
 import { addDays, mondayKeyOf } from '@/features/astro/fresh/sky'
+import { aiConfigured } from '@/features/personal/ai'
+import { READING_AI_SETTINGS_ID, resolveReadingAiSettings, type ReadingAiSettings, type ReadingAiSettingsDoc } from '@/features/reading/interpretationRules'
 import type { Locale } from '@/routes/locales'
+import { rateCount } from '@/server/rateLimit'
 import { hasEncryptionKey } from '../crypto'
 import { toPublicAi, type AiPublic, type AiSettings } from './settings'
 
@@ -23,6 +26,26 @@ export async function loadAiState(): Promise<AiState> {
     envFallback: !keySet && Boolean(process.env.GEMINI_API_KEY?.trim()),
     encryptionKey: hasEncryptionKey(),
   }
+}
+
+export interface ReadingAiState {
+  settings: ReadingAiSettings
+  /** An AI provider is set up (admin key or GEMINI_API_KEY). */
+  configured: boolean
+  /** Settings were saved at least once (before that: on exactly when configured). */
+  stored: boolean
+  updatedAt: string | null
+  /** New interpretations generated today (UTC day), for the cost overview. */
+  today: number
+}
+
+export async function loadReadingAiState(): Promise<ReadingAiState> {
+  const [doc, configured, today] = await Promise.all([
+    (await getDb()).collection<ReadingAiSettingsDoc>('settings').findOne({ _id: READING_AI_SETTINGS_ID }),
+    aiConfigured(),
+    rateCount('reading-ai:global', 24 * 3600),
+  ])
+  return { settings: resolveReadingAiSettings(doc, configured), configured, stored: Boolean(doc), updatedAt: doc?.updatedAt?.toISOString() ?? null, today }
 }
 
 export interface HoroscopeTextsState {

@@ -1,6 +1,7 @@
 import 'server-only'
 import { z } from 'zod'
 import type { SavedReading } from '@/db/schemas/readings'
+import { toInterpretationDto } from '@/features/reading/interpretationRules'
 import { WESTERN_SIGNS, type WesternSign } from '@/routes/astro'
 
 /** Saved readings (v1 saved_readings / useSavedReadings) — validation and browser shape. */
@@ -21,6 +22,8 @@ export const SaveReadingBody = z.object({
     .max(20),
   sunSign: signOrNull,
   moonSign: signOrNull,
+  /** Id of the personal interpretation shown with it (POST /api/readings/interpretation); the text is taken from the server's cache. */
+  interpretationId: z.string().regex(/^[a-f0-9]{64}$/).nullable().optional(),
 })
 
 export function readingDto(r: SavedReading) {
@@ -34,5 +37,6 @@ export function readingDto(r: SavedReading) {
     sunSign: r.sunSign,
     moonSign: r.moonSign,
     createdAt: r.createdAt.toISOString(),
+    interpretation: r.interpretation ? toInterpretationDto(r.interpretation) : null,
   }
 }

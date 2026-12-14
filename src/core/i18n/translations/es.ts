@@ -2116,6 +2116,21 @@ export const es = {
   'legung.result.toYourTopic': 'Sobre tu tema',
   'legung.result.impulse': 'Impulso',
   'legung.result.summary': 'Resumen',
+  // Personal AI interpretation of a reading (src/features/reading/PersonalInterpretation.tsx).
+  'legung.result.personal.label': "Interpretada para ti",
+  'legung.result.personal.reflection': "Para reflexionar",
+  'legung.result.personal.generalMeaning': "Significado general de la carta",
+  'legung.result.personal.loading': "Estamos preparando tu interpretación personal…",
+  'legung.result.personal.synthesisTitle': "Tu síntesis personal",
+  'legung.result.personal.closingTitle': "Una pregunta para llevarte",
+  'legung.result.personal.aiNote': "Redactado para ti con IA a partir del significado de las cartas: un impulso para la reflexión personal, no una predicción.",
+  'legung.result.personal.noticeTitle': "Una nota",
+  'legung.result.personal.notice.health': "Tu pregunta toca tu salud. El tarot puede acompañar tus reflexiones, pero no sustituye el consejo médico o terapéutico. Habla con un profesional de la salud de tu confianza.",
+  'legung.result.personal.notice.legal': "Tu pregunta toca temas legales. El tarot puede ayudarte a ordenar lo que sientes, pero no sustituye el asesoramiento jurídico. Consulta con un abogado o con un servicio de orientación jurídica.",
+  'legung.result.personal.notice.financial': "Tu pregunta toca el dinero. El tarot es un espejo de tus pensamientos, no un asesoramiento financiero. Toma tus decisiones económicas con apoyo profesional.",
+  'legung.result.personal.selfHarm.title': "No tienes que pasar por esto a solas",
+  'legung.result.personal.selfHarm.text': "Parece que estás pasando por un momento muy difícil. Por favor, habla ahora con personas que pueden escucharte y ayudarte: es gratuito, confidencial y está disponible a cualquier hora. Las cartas pueden esperar.",
+  'legung.result.personal.selfHarm.resources': "España: Línea 024 (atención a la conducta suicida) · Teléfono de la Esperanza 717 003 717 · Emergencias: 112. Otros países: findahelpline.com",
   // Summary variants - 3 styles: Direct, Flowing, Reflective
   // Summary variants - 6 styles: Direkt, Fließend, Reflektiv, Mystisch, Zeitgenössisch, Empathisch
   'legung.result.summaryIntro': [

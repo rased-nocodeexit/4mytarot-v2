@@ -73,6 +73,8 @@ export interface SavedReadingDto {
   sunSign: string | null
   moonSign: string | null
   createdAt: string
+  /** Personal AI interpretation saved with the reading (null for older readings). */
+  interpretation: import('@/features/reading/interpretationRules').PersonalInterpretationDto | null
 }
 
 let readingsCache: Promise<SavedReadingDto[]> | null = null

@@ -2,6 +2,23 @@
 import { z } from 'zod'
 import { drawnCard, legacyId, locale, objectId, timestamps, westernSign } from './common'
 
+/**
+ * Personal AI interpretation of a drawn reading (src/features/reading/interpretation*.ts):
+ * per card a text and a reflection question, a synthesis and a closing question. Stored in
+ * the interpretation cache and copied into a saved reading.
+ */
+export const INTERPRETATION_NOTICES = ['health', 'legal', 'financial'] as const
+export const personalInterpretationSchema = z.object({
+  cards: z.array(z.object({ position: z.string().max(40), text: z.string().max(900), reflection: z.string().max(300) })).max(20),
+  synthesis: z.string().max(1400),
+  closing: z.string().max(300),
+  /** Gentle "please also ask a professional" note shown with it. */
+  notice: z.enum(INTERPRETATION_NOTICES).nullable(),
+  lang: locale,
+  model: z.string().max(120),
+  createdAt: z.date(),
+})
+
 export const savedReadingSchema = z.object({
   _id: objectId,
   legacyId,
@@ -18,6 +35,8 @@ export const savedReadingSchema = z.object({
   note: z.string().max(2000).nullable().optional(),
   reflection: z.string().max(2000).nullable().optional(),
   noteUpdatedAt: z.date().nullable().optional(),
+  /** Personal AI interpretation shown when the reading was drawn (v2). Absent on older readings. */
+  interpretation: personalInterpretationSchema.nullable().optional(),
 })
 
 export const readingSessionSchema = z.object({
@@ -115,6 +134,7 @@ export const compatibilityAnalysisSchema = z.object({
 })
 
 export type SavedReading = z.infer<typeof savedReadingSchema>
+export type PersonalInterpretation = z.infer<typeof personalInterpretationSchema>
 export type ReadingSession = z.infer<typeof readingSessionSchema>
 export type PersonalContent = z.infer<typeof personalContentSchema>
 export type AstroChart = z.infer<typeof astroChartSchema>

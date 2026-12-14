@@ -2142,6 +2142,21 @@ export const fr = {
   'legung.result.toYourTopic': 'Sur ton thème',
   'legung.result.impulse': 'Piste de réflexion',
   'legung.result.summary': 'Résumé',
+  // Personal AI interpretation of a reading (src/features/reading/PersonalInterpretation.tsx).
+  'legung.result.personal.label': "Interprétée pour toi",
+  'legung.result.personal.reflection': "Question de réflexion",
+  'legung.result.personal.generalMeaning': "Signification générale de la carte",
+  'legung.result.personal.loading': "Ton interprétation personnelle est en cours de rédaction…",
+  'legung.result.personal.synthesisTitle': "Ta synthèse personnelle",
+  'legung.result.personal.closingTitle': "Une question à emporter",
+  'legung.result.personal.aiNote': "Rédigé pour toi avec l'IA à partir de la signification des cartes : une invitation à la réflexion, pas une prédiction.",
+  'legung.result.personal.noticeTitle': "À noter",
+  'legung.result.personal.notice.health': "Ta question touche à ta santé. Le tarot peut accompagner ta réflexion, mais il ne remplace pas un avis médical ou thérapeutique. Parles-en à un médecin ou à un professionnel de confiance.",
+  'legung.result.personal.notice.legal': "Ta question touche à des sujets juridiques. Le tarot peut t'aider à y voir plus clair dans tes émotions, mais il ne remplace pas un conseil juridique. Adresse-toi à un avocat ou à un service d'aide juridique.",
+  'legung.result.personal.notice.financial': "Ta question touche à l'argent. Le tarot reflète tes pensées, ce n'est pas un conseil financier. Prends tes décisions financières avec l'aide d'un professionnel.",
+  'legung.result.personal.selfHarm.title': "De l'aide existe pour toi",
+  'legung.result.personal.selfHarm.text': "On dirait que tu traverses un moment très difficile. S'il te plaît, parles-en dès maintenant à des personnes qui peuvent t'écouter et t'aider : c'est gratuit, confidentiel et accessible jour et nuit. Les cartes peuvent attendre.",
+  'legung.result.personal.selfHarm.resources': "France : 3114 (numéro national de prévention du suicide) · Belgique : 0800 32 123 · Suisse : La Main Tendue 143 · Urgences : 112. Autres pays : findahelpline.com",
   // Summary variants - 3 styles: Direct, Flowing, Reflective
   'legung.result.summaryIntro': [
     'Les trois cartes dessinent un arc qui part de',

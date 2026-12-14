@@ -2,6 +2,7 @@ import { ObjectId } from 'mongodb'
 import { getDb } from '@/db/client'
 import type { SavedReading } from '@/db/schemas/readings'
 import { readingDto, SaveReadingBody } from '@/features/member/readings'
+import { interpretationForSave } from '@/features/reading/interpretation'
 import { errorResponse, requireUser } from '@/server/auth/guards'
 import { assertSameOrigin, noStore, readJson } from '@/server/http'
 import { rateLimit } from '@/server/rateLimit'
@@ -19,7 +20,7 @@ export async function GET() {
   }
 }
 
-/** POST SaveReadingInput → { id } */
+/** POST SaveReadingInput → { id }; keeps the personal interpretation when its id matches the cards. */
 export async function POST(request: Request) {
   try {
     assertSameOrigin(request)
@@ -28,7 +29,9 @@ export async function POST(request: Request) {
     if (!(await rateLimit(`save-reading:${user._id.toHexString()}`, 60, 3600))) {
       return Response.json({ error: 'rate_limited' }, { status: 429, headers: noStore })
     }
-    const doc: SavedReading = { _id: new ObjectId(), userId: user._id, ...body, createdAt: new Date() }
+    const { interpretationId, ...reading } = body
+    const interpretation = await interpretationForSave(interpretationId, reading)
+    const doc: SavedReading = { _id: new ObjectId(), userId: user._id, ...reading, ...(interpretation ? { interpretation } : {}), createdAt: new Date() }
     await (await col()).insertOne(doc)
     return Response.json({ id: doc._id.toHexString() }, { status: 201, headers: noStore })
   } catch (error) {
