@@ -48,6 +48,7 @@ describe('seoMeta', () => {
       'The Fool Tarot Card Meaning: Reversed, Love & Yes or No'
     )
     expect(lexiconTitleFor('fr', 'Le Mat', 0, null)).toContain('signification')
+    expect(lexiconTitleFor('tr', 'Deli', 0, 'Deli Kartı: Ters Anlamı, Aşk, Duygular ve Evet/Hayır')).toBe('Deli (Joker) Tarot Kartı Anlamı: Ters, Aşk, Evet Hayır')
   })
 
   it('replaces German or too-short database text outside German', () => {

@@ -11,8 +11,7 @@ export const en = {
   'gallery.meta.title': 'Tarot Card Images: All 78 Cards of the Deck | 4mytarot',
   'gallery.meta.description': 'All 78 tarot card images in one gallery: the Major Arcana and the four suits of the Rider-Waite deck. Tap a card and read its meaning in the lexicon.',
   'guide.meta.title': 'Tarot Guide: Tutorials, Tips & Basics | 4mytarot',
-  'guide.meta.description':
-    'Understand tarot in 5 minutes: card meanings, spread techniques and tips for beginners. → Read the guide and start your first reading!',
+  'guide.meta.description': 'Learn tarot step by step: what the cards mean, how to lay and read them, which spreads to use and what tarot can and cannot do. Guides for beginners.',
   'dailyCard.meta.title': 'Tarot Card of the Day: Free Daily Tarot Reading | 4mytarot',
   'dailyCard.meta.description': 'Draw your free tarot card of the day: one card for today with its meaning and a question to reflect on. New every day, anonymous and with no sign-up.',
   'faqPage.meta.title': 'Tarot FAQ: Common Questions Answered | 4mytarot',
@@ -522,6 +521,7 @@ export const en = {
 
   // Guide Page
   'guide.title': 'Guide',
+  'guide.h1': 'Tarot Guide: Learn to Read the Cards',
   'guide.subtitle':
     'Essentials and background on tarot, astrology and self-reflection',
   'guide.featured': 'Featured',

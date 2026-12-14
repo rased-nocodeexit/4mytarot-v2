@@ -127,11 +127,13 @@ export const MEANING_WORD: Record<Language, string> = {
 
 /**
  * A hand-written title (the deep dive's front matter) is kept when it already has the meaning
- * word and fits; otherwise the template above is used.
+ * word (and the search alias of the card, if it has one) and fits; otherwise the template above is used.
  */
 export function lexiconTitleFor(language: Language, card: string, cardId: number, written?: string | null): string {
   const w = written?.replace(/\s+/g, ' ').trim()
-  if (w && w.length <= TITLE_MAX && w.toLowerCase().includes(MEANING_WORD[language].toLowerCase())) return w
+  const alias = CARD_ALIASES[language]?.[cardId]
+  const fits = !!w && w.length <= TITLE_MAX && w.toLowerCase().includes(MEANING_WORD[language].toLowerCase())
+  if (fits && (!alias || w.includes(alias))) return w
   return lexiconTitle(language, card, cardId)
 }
 

@@ -12,8 +12,7 @@ export const fr = {
   'gallery.meta.title': 'Galerie du tarot : les 78 cartes en images | 4mytarot',
   'gallery.meta.description': 'Les 78 cartes du tarot en images : les Arcanes majeurs et les quatre couleurs du jeu Rider-Waite. Touche une carte et lis sa signification au lexique.',
   'guide.meta.title': 'Guide du tarot : bases et conseils | 4mytarot',
-  'guide.meta.description':
-    'Comprendre le tarot en 5 minutes : signification des cartes, méthodes de tirage et conseils pratiques. → Lis le guide et lance ton premier tirage !',
+  'guide.meta.description': 'Apprendre le tarot pas à pas : ce que signifient les cartes, comment les tirer et les interpréter, quels tirages choisir et ce que le tarot peut faire ou non.',
   'dailyCard.meta.title': 'Carte du jour tarot gratuite : ton tirage du jour | 4mytarot',
   'dailyCard.meta.description': 'Tire gratuitement ta carte du jour : une carte pour aujourd’hui, avec sa signification et une question de réflexion. Nouvelle chaque jour, anonyme.',
   'faqPage.meta.title': 'FAQ tarot : questions fréquentes | 4mytarot',
@@ -541,6 +540,7 @@ export const fr = {
 
   // Guide Page
   'guide.title': 'Guide',
+  'guide.h1': 'Guide du tarot : apprendre à lire les cartes',
   'guide.subtitle':
     "Repères et contexte sur le tarot, l'astrologie et l'introspection",
   'guide.featured': 'À la une',

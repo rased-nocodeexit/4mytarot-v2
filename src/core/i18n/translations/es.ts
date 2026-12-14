@@ -12,8 +12,7 @@ export const es = {
   'gallery.meta.title': 'Imágenes de las cartas del tarot: las 78 cartas | 4mytarot',
   'gallery.meta.description': 'Las 78 cartas del tarot en imágenes: los Arcanos Mayores y los cuatro palos de la baraja Rider-Waite. Toca una carta y lee su significado en el léxico.',
   'guide.meta.title': 'Guía de tarot: aprende a leer las cartas | 4mytarot',
-  'guide.meta.description':
-    'Entiende el tarot en 5 minutos: significados, tipos de tirada y consejos prácticos. → Lee la guía y empieza tu primera lectura.',
+  'guide.meta.description': 'Aprende tarot paso a paso: qué significan las cartas, cómo echarlas e interpretarlas, qué tiradas usar y qué puede y qué no puede hacer el tarot.',
   'dailyCard.meta.title': 'Tarot del día gratis: tu carta del día de hoy | 4mytarot',
   'dailyCard.meta.description': 'Saca gratis tu carta del tarot del día: una carta para hoy con su significado y una pregunta para reflexionar. Nueva cada día, anónima y sin registro.',
   'faqPage.meta.title': 'Preguntas frecuentes sobre el tarot | 4mytarot',
@@ -528,6 +527,7 @@ export const es = {
 
   // Guide Page
   'guide.title': 'Guía',
+  'guide.h1': 'Guía de tarot: aprende a leer las cartas',
   'guide.subtitle':
     'Conocimientos y contexto sobre el tarot, la astrología y la autorreflexión',
   'guide.featured': 'Destacado',

@@ -81,7 +81,7 @@ export default async function GuidePage(props: Props) {
           ]}
         />
 
-        <PageHeader title={t('guide.title')} intro={<p>{t('guide.subtitle')}</p>} art={<CardFan ids={[2, 5, 9]} />} artOnMobile={false} />
+        <PageHeader title={t('guide.h1')} intro={<p>{t('guide.subtitle')}</p>} art={<CardFan ids={[2, 5, 9]} />} artOnMobile={false} />
 
         {/* Featured article: text left, its cards on a lilac stage right. */}
         <section

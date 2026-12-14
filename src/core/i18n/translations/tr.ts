@@ -12,8 +12,7 @@ export const tr = {
   'gallery.meta.title': 'Tarot Kartları Galerisi: 78 Kartın Resimleri | 4mytarot',
   'gallery.meta.description': '78 tarot kartının resimleri tek galeride: Rider-Waite destesinin Büyük Arkanası ve dört serisi. Bir karta dokun ve anlamını sözlükte oku.',
   'guide.meta.title': 'Tarot Rehberi: Temel Bilgiler ve İpuçları | 4mytarot',
-  'guide.meta.description':
-    'Tarotu 5 dakikada anla: kart anlamları, açılım teknikleri ve pratik ipuçları. → Rehberi oku ve ilk tarot okumana hemen başla!',
+  'guide.meta.description': 'Adım adım tarot öğren: kartların anlamı, nasıl açılır ve yorumlanır, hangi açılımlar kullanılır ve tarotun neyi yapıp neyi yapamayacağı.',
   'dailyCard.meta.title': 'Günün Tarot Kartı: Ücretsiz Günlük Tarot Falı | 4mytarot',
   'dailyCard.meta.description': 'Günün tarot kartını ücretsiz çek: bugün için bir kart, anlamı ve üzerine düşünebileceğin bir soru. Her gün yeni, anonim ve kayıt gerektirmez.',
   'faqPage.meta.title': 'Tarot SSS: Sık Sorulan Sorular | 4mytarot',
@@ -512,6 +511,7 @@ export const tr = {
 
   // Guide Page
   'guide.title': 'Rehber',
+  'guide.h1': 'Tarot Rehberi: Kartları Okumayı Öğren',
   'guide.subtitle':
     'Tarot, astroloji ve iç gözlem hakkında bilgiler ve arka plan',
   'guide.featured': 'Öne Çıkan',

@@ -12,8 +12,7 @@ export const it = {
   'gallery.meta.title': 'Galleria dei tarocchi: le 78 carte in immagini | 4mytarot',
   'gallery.meta.description': 'Le 78 carte dei tarocchi in immagini: gli Arcani Maggiori e i quattro semi del mazzo Rider-Waite. Tocca una carta e leggi il suo significato nel lessico.',
   'guide.meta.title': 'Guida ai tarocchi per principianti | 4mytarot',
-  'guide.meta.description':
-    'Capire i tarocchi in 5 minuti: significati delle carte, stese e consigli pratici. → Leggi la guida e inizia la tua prima lettura!',
+  'guide.meta.description': 'Impara i tarocchi passo dopo passo: cosa significano le carte, come disporle e interpretarle, quali stese usare e cosa i tarocchi possono fare e cosa no.',
   'dailyCard.meta.title':
     'Carta del giorno dei tarocchi: gratis e anonima | 4mytarot',
   'dailyCard.meta.description': 'Estrai gratis la tua carta del giorno: una carta per oggi con il suo significato e una domanda su cui riflettere. Nuova ogni giorno, senza registrazione.',
@@ -538,6 +537,7 @@ export const it = {
 
   // Guide Page
   'guide.title': 'Guida',
+  'guide.h1': 'Guida ai tarocchi: impara a leggere le carte',
   'guide.subtitle':
     'Conoscenze e approfondimenti su tarocchi, astrologia e autoriflessione',
   'guide.featured': 'In evidenza',

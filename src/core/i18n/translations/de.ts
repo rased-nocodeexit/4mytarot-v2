@@ -17,8 +17,7 @@ export const de = {
   // The hub; "Tarot für Anfänger" is the title of its own article.
   'guide.meta.title':
     'Tarot Ratgeber: Tarot lernen, legen & Karten deuten',
-  'guide.meta.description':
-    'Wie tarotkarten interpretieren? Tarotkarten auslegen lernen auf Deutsch. Kartenbedeutungen, Legetechniken & Tipps. → Jetzt lesen & starten!',
+  'guide.meta.description': 'Tarot lernen auf Deutsch: was die Karten bedeuten, wie du sie legst und deutest, welche Legesysteme es gibt und was Tarot leisten kann und was nicht.',
   'dailyCard.meta.title':
     'Tarot Tageskarte ziehen: kostenlos & täglich neu | 4mytarot',
   'dailyCard.meta.description':
@@ -586,6 +585,7 @@ export const de = {
 
   // Guide Page
   'guide.title': 'Ratgeber',
+  'guide.h1': 'Tarot Ratgeber: Tarot lernen und Karten deuten',
   'guide.subtitle':
     'Wissen und Hintergründe zu Tarot, Astrologie und Selbstreflexion',
   'guide.featured': 'Empfohlen',
