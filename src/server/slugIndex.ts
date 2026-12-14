@@ -10,6 +10,10 @@ import type { Locale } from '@/routes/locales'
 
 interface SlugIndex {
   lexicon: Map<string, Set<string>>
+  /** Lexicon slug → card id, over every language (a slug of one language used under another). */
+  lexiconCard: Map<string, number>
+  /** "lang:cardId" → that language's lexicon slug. */
+  lexiconSlugByCard: Map<string, string>
   cardArticles: Map<string, Set<string>>
   guides: Set<string>
   /** Published blog posts per language (a translation with a title and text counts). */
@@ -35,7 +39,7 @@ async function load(): Promise<SlugIndex> {
     }
     return map
   }
-  const [lexicon, cardArticles, guides, redirects, posts] = await Promise.all([
+  const [lexicon, cardArticles, guides, redirects, posts, lexiconRows] = await Promise.all([
     group('lexiconEntries'),
     group('cardArticles'),
     db.collection('guides').find({ isPublished: true }, { projection: { slug: 1 } }).toArray(),
@@ -44,13 +48,23 @@ async function load(): Promise<SlugIndex> {
       .collection<{ slug: string; translations: { lang: string; title: string; content: string | null }[] }>('blogPosts')
       .find({ isPublished: true }, { projection: { slug: 1, 'translations.lang': 1, 'translations.title': 1, 'translations.content': 1 } })
       .toArray(),
+    db.collection<{ lang: string; slug: string; cardId?: number }>('lexiconEntries').find({ isPublished: true }, { projection: { lang: 1, slug: 1, cardId: 1 } }).toArray(),
   ])
+  const lexiconCard = new Map<string, number>()
+  const lexiconSlugByCard = new Map<string, string>()
+  for (const r of lexiconRows) {
+    if (typeof r.cardId !== 'number') continue
+    if (!lexiconCard.has(r.slug)) lexiconCard.set(r.slug, r.cardId)
+    lexiconSlugByCard.set(`${r.lang}:${r.cardId}`, r.slug)
+  }
   const blog = new Map<string, Set<string>>()
   for (const post of posts)
     for (const tr of post.translations ?? [])
       if (tr.title?.trim() && tr.content?.trim()) blog.set(tr.lang, (blog.get(tr.lang) ?? new Set<string>()).add(post.slug))
   return {
     lexicon,
+    lexiconCard,
+    lexiconSlugByCard,
     cardArticles,
     guides: new Set(guides.map((g) => g.slug as string)),
     blog,
@@ -110,6 +124,13 @@ export async function checkSlug(
   // v1 also answered lexicon slugs without the "-tarot-lexikon" suffix.
   if (key === 'lexiconEntry' && set?.has(`${slug}-tarot-lexikon`)) {
     return { kind: 'redirect', location: lexiconHref(`${slug}-tarot-lexikon`) }
+  }
+  // A slug of another language under this one (Google found /it/lessico/der-magier/):
+  // the same card's entry in this language.
+  if (key === 'lexiconEntry') {
+    const cardId = index.lexiconCard.get(slug) ?? index.lexiconCard.get(`${slug}-tarot-lexikon`)
+    const own = cardId === undefined ? undefined : index.lexiconSlugByCard.get(`${locale}:${cardId}`)
+    if (own && own !== slug) return { kind: 'redirect', location: lexiconHref(own) }
   }
   return { kind: 'missing' }
 }
