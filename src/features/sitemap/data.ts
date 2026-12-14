@@ -179,7 +179,7 @@ function astroLastmod(route: Route, locale: Locale, day: string, monday: string,
   }
   const code = codeContentModified(route, locale)
   if (route.key === 'chineseSign') {
-    // German animal pages carry the 2027 texts (Year of the Fire Goat) from November 2026.
+    // The animal pages carry the 2027 texts (Year of the Fire Goat) from November 2026, dated per language.
     const chinese2027 = year <= 2027 ? chineseHoroscope2027(locale)?.modified : undefined
     return newestDate(isoDate(SIGN_PROFILES_MODIFIED), chinese2027 ? isoDate(chinese2027) : undefined, code)
   }
