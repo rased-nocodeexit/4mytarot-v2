@@ -397,28 +397,36 @@ describe('tomorrow horoscope entries', () => {
 
 describe('spread pages that are still drafts in a language', () => {
   const main = staticRouteEntries(ROUTES, 'main', abs, codeContentModified)
-  const horseshoe = { de: abs('/de/legesysteme/hufeisen-legung/'), en: abs('/en/tarot-spreads/horseshoe-spread/') }
+  const horseshoe = {
+    de: abs('/de/legesysteme/hufeisen-legung/'),
+    en: abs('/en/tarot-spreads/horseshoe-spread/'),
+    es: abs('/es/tiradas-de-tarot/tirada-de-herradura/'),
+    fr: abs('/fr/tirages-tarot/tirage-en-fer-a-cheval/'),
+  }
 
   it('are left out of the sitemap; the live versions list hreflang among themselves only', () => {
     const entries = main.filter((e) => /hufeisen-legung|horseshoe-spread|herradura|ferro-di-cavallo|fer-a-cheval|at-nali/.test(e.loc))
-    expect(entries.map((e) => e.loc)).toEqual([horseshoe.de, horseshoe.en])
+    expect(entries.map((e) => e.loc)).toEqual([horseshoe.de, horseshoe.en, horseshoe.es, horseshoe.fr])
     for (const e of entries) expect(e.alternates).toEqual({ ...horseshoe, 'x-default': horseshoe.de })
     // The registry still knows every route (the draft pages answer with noindex, follow).
-    expect(enumerateStaticRoutes('es').some((r) => r.key === 'spread' && r.spread === 'horseshoe')).toBe(true)
-    expect(ROUTES.es.some((r) => r.key === 'spread' && r.spread === 'horseshoe')).toBe(false)
+    expect(enumerateStaticRoutes('tr').some((r) => r.key === 'spread' && r.spread === 'horseshoe')).toBe(true)
+    expect(ROUTES.tr.some((r) => r.key === 'spread' && r.spread === 'horseshoe')).toBe(false)
   })
 
-  it('lists 8 new spread pages in German and English, the older spreads in all six languages', () => {
-    const spreads = main.filter((e) => /\/(legesysteme|tarot-spreads|tiradas-de-tarot|stese-dei-tarocchi|tirages-de-tarot|tarot-acilimlari)\/[^/]+\/$/.test(e.loc))
+  it('lists 8 new spread pages in German, English, Spanish and French, the older spreads in all six languages', () => {
+    const spreads = main.filter((e) => /\/(legesysteme|tarot-spreads|tiradas-de-tarot|stese-tarocchi|tirages-tarot|tarot-acilimlari)\/[^/]+\/$/.test(e.loc))
     for (const locale of LOCALES) {
       const count = ROUTES[locale].filter((r) => r.key === 'spread').length
-      expect(count, locale).toBe(locale === 'de' || locale === 'en' ? 14 : 6)
+      expect(count, locale).toBe(['de', 'en', 'es', 'fr'].includes(locale) ? 14 : 6)
     }
-    expect(spreads.length).toBeLessThanOrEqual(14 * 2 + 6 * 4)
+    expect(spreads.length).toBeLessThanOrEqual(14 * 4 + 6 * 2)
   })
 
   it('dates the new pages and the overview with the release of 2026-12-14', () => {
     expect(main.find((e) => e.loc === horseshoe.de)?.lastmod).toBe('2026-12-14')
+    // Spanish and French went live a day later with their own copy.
+    expect(main.find((e) => e.loc === horseshoe.es)?.lastmod).toBe('2026-12-15')
+    expect(main.find((e) => e.loc === horseshoe.fr)?.lastmod).toBe('2026-12-15')
     expect(codeContentModified({ key: 'spread', spread: 'celticCross' }, 'de')).toBe('2026-12-08')
     for (const locale of LOCALES) expect(codeContentModified({ key: 'tarotSpreads' }, locale), locale).toBe('2026-12-14')
   })
