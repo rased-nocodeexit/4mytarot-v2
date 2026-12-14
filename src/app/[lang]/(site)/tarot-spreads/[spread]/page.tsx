@@ -18,22 +18,23 @@ import { cardDirectory, currentYearCardYear } from '@/features/reading/server'
 import { EntertainmentDisclaimer } from '@/features/reading/ToolContent'
 import { ToolStage } from '@/features/reading/ui'
 import { AccessBadge } from '@/features/spreads/AccessBadge'
-import { SPREADS_COPY, quote, spreadName, type PageSpreadText, type SpreadsCopy } from '@/features/spreads/copy'
+import { SPREAD_CATEGORIES } from '@/features/spreads/catalog'
+import { SPREADS_COPY, isSpreadLive, quote, spreadName, type PageSpreadText, type SpreadsCopy } from '@/features/spreads/copy'
 import { SPREAD_ORDER, isToolSpread, spreadAccess, spreadCardCount, spreadFromParam, spreadParams, startHref } from '@/features/spreads/logic'
 import { NewYearDraw } from '@/features/spreads/NewYearDraw.client'
 import { NEW_YEAR_EXAMPLE_CARDS } from '@/features/spreads/newYearCopy'
+import { spreadPageMetadata } from '@/features/spreads/seo'
 import { SpreadDiagram } from '@/features/spreads/SpreadDiagram'
 import { I18nProvider } from '@/i18n/client'
 import { getTranslator, pickMessages } from '@/i18n/server'
 import type { Spread } from '@/routes/calendar'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href, hrefOrNull, type Route } from '@/routes/registry'
-import { JsonLd, webPage } from '@/seo/jsonld'
-import { pageMetadata } from '@/seo/metadata'
+import { JsonLd, faqPage, webPage } from '@/seo/jsonld'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CtaPanel, PageHeader, PageSection, h3Class, liftClass, overlineClass, panelClass } from '@/ui/page'
-import { ButtonLink, Container, LinkGrid } from '@/ui/primitives'
+import { ButtonLink, Container, Faq, LinkGrid } from '@/ui/primitives'
 
 type Props = { params: Promise<{ lang: string; spread: string }> }
 
@@ -56,7 +57,8 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const s = SPREADS_COPY[locale].spreads[spread]
   // The New Year spread's title names the coming year ("… 2027 …", from October on).
   const title = isToolSpread(spread) ? s.metaTitle : s.metaTitle.replace('{year}', String(await currentYearCardYear()))
-  return pageMetadata({ locale, route: { key: 'spread', spread }, title, description: s.metaDescription })
+  // A draft (copy not yet written in this language) answers noindex, follow; hreflang lists the live languages only.
+  return spreadPageMetadata(locale, spread, title)
 }
 
 export default async function SpreadPage(props: Props) {
@@ -72,9 +74,21 @@ export default async function SpreadPage(props: Props) {
   const pricesHref = href(locale, { key: 'prices' })
   const readingHref = href(locale, { key: 'reading' })
   const positions = isToolSpread(spread)
-    ? LAYOUTS[spread].positions.map((pos, i) => ({ key: pos, label: t(positionLabelKey(pos)), desc: t(positionDescKey(pos)), prompt: s.example.steps[i] ?? '' }))
+    ? LAYOUTS[spread].positions.map((pos, i) => ({
+        key: pos,
+        label: t(positionLabelKey(pos, spread)),
+        desc: t(positionDescKey(pos, spread)),
+        prompt: s.example.steps[i] ?? '',
+      }))
     : copy.spreads[spread].positions.map((p, i) => ({ key: String(i), label: p.label, desc: p.desc, prompt: s.example.steps[i] ?? '' }))
   const cardsLabel = page ? page.cardsLabel : copy.page.cards.replace('{count}', String(spreadCardCount(spread)))
+  // Other spreads live in this language: those sharing a category first (most shared first), then the rest.
+  const shared = (id: Spread) => SPREAD_CATEGORIES[id].filter((c) => SPREAD_CATEGORIES[spread].includes(c)).length
+  const others = SPREAD_ORDER.filter((id) => id !== spread && isSpreadLive(locale, id))
+    .map((id, i) => ({ id, i, score: shared(id) }))
+    .sort((a, b) => b.score - a.score || a.i - b.i)
+    .slice(0, 8)
+    .map(({ id }) => id)
   const accessText = access === 'free' ? copy.access.freeText : access === 'premium' ? copy.access.premiumText : copy.access.subscriptionText
   const startButton = (
     <ButtonLink href={isToolSpread(spread) ? startHref(readingHref, spread) : `#${DRAW_ID}`} size="lg">
@@ -147,6 +161,16 @@ export default async function SpreadPage(props: Props) {
         </ol>
       </PageSection>
 
+      {s.background ? (
+        <PageSection id="background" title={s.background.title} tone="tint">
+          <div className="grid max-w-4xl gap-5 text-lg leading-relaxed text-ink-muted">
+            {s.background.paragraphs.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
+        </PageSection>
+      ) : null}
+
       {page ? (
         <PageSection id="how" title={page.howTitle} tone="tint">
           <ol className="grid max-w-4xl gap-4">
@@ -162,29 +186,31 @@ export default async function SpreadPage(props: Props) {
         </PageSection>
       ) : null}
 
-      <PageSection id="when" title={copy.page.whenTitle}>
-        <div className="grid gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
-          <ul className="glass grid gap-3 rounded-3xl p-6 sm:p-8">
-            {s.whenToUse.map((item) => (
-              <li key={item} className="flex gap-3 leading-relaxed text-ink">
-                <Check className="mt-1 size-4 shrink-0 text-accent" aria-hidden />
-                {item}
-              </li>
-            ))}
-          </ul>
-          <div className="rounded-3xl bg-surface-sunken/60 p-6 ring-1 ring-inset ring-line sm:p-8">
-            <h3 className={cn(h3Class, 'flex items-center gap-2')}>
-              <Info className="size-5 shrink-0 text-accent" aria-hidden />
-              {copy.page.notForTitle}
-            </h3>
-            <p className="mt-3 leading-relaxed text-ink-muted">{s.notFor}</p>
+      {s.whenToUse.length ? (
+        <PageSection id="when" title={copy.page.whenTitle}>
+          <div className="grid gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+            <ul className="glass grid gap-3 rounded-3xl p-6 sm:p-8">
+              {s.whenToUse.map((item) => (
+                <li key={item} className="flex gap-3 leading-relaxed text-ink">
+                  <Check className="mt-1 size-4 shrink-0 text-accent" aria-hidden />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="rounded-3xl bg-surface-sunken/60 p-6 ring-1 ring-inset ring-line sm:p-8">
+              <h3 className={cn(h3Class, 'flex items-center gap-2')}>
+                <Info className="size-5 shrink-0 text-accent" aria-hidden />
+                {copy.page.notForTitle}
+              </h3>
+              <p className="mt-3 leading-relaxed text-ink-muted">{s.notFor}</p>
+            </div>
           </div>
-        </div>
-      </PageSection>
+        </PageSection>
+      ) : null}
 
       {page ? (
         <NewYearExample locale={locale} copy={copy} page={page} positions={positions} />
-      ) : (
+      ) : s.example.steps.length ? (
         <PageSection id="example" title={copy.page.exampleTitle} intro={copy.page.exampleIntro}>
           <div className="glass rounded-3xl p-6 sm:p-9">
             <p className={cn(overlineClass, 'text-accent')}>{copy.page.exampleQuestion}</p>
@@ -203,17 +229,38 @@ export default async function SpreadPage(props: Props) {
             <p className="mt-7 rounded-2xl bg-surface-sunken/70 p-4 text-sm leading-relaxed text-ink-muted ring-1 ring-line">{copy.page.exampleNote}</p>
           </div>
         </PageSection>
-      )}
+      ) : null}
 
-      <PageSection id="questions" title={copy.page.questionsTitle}>
-        <ul className="grid gap-3 md:grid-cols-2">
-          {s.questions.map((q) => (
-            <li key={q} className="rounded-3xl bg-surface-sunken/60 p-5 font-serif text-[1.2rem] leading-snug text-ink ring-1 ring-inset ring-line sm:p-6">
-              {q}
-            </li>
-          ))}
-        </ul>
-      </PageSection>
+      {s.tips ? (
+        <PageSection id="tips" title={s.tips.title} tone="tint">
+          <ul className="grid max-w-4xl gap-3">
+            {s.tips.items.map((item) => (
+              <li key={item} className="flex gap-3 text-lg leading-relaxed text-ink">
+                <Check className="mt-1.5 size-4 shrink-0 text-accent" aria-hidden />
+                {item}
+              </li>
+            ))}
+          </ul>
+        </PageSection>
+      ) : null}
+
+      {s.questions.length ? (
+        <PageSection id="questions" title={copy.page.questionsTitle}>
+          <ul className="grid gap-3 md:grid-cols-2">
+            {s.questions.map((q) => (
+              <li key={q} className="rounded-3xl bg-surface-sunken/60 p-5 font-serif text-[1.2rem] leading-snug text-ink ring-1 ring-inset ring-line sm:p-6">
+                {q}
+              </li>
+            ))}
+          </ul>
+        </PageSection>
+      ) : null}
+
+      {s.faq?.length ? (
+        <PageSection id="faq" title={copy.page.faqTitle}>
+          <Faq items={s.faq} />
+        </PageSection>
+      ) : null}
 
       {page ? (
         <>
@@ -258,7 +305,7 @@ export default async function SpreadPage(props: Props) {
       >
         <LinkGrid
           className="lg:grid-cols-2"
-          items={SPREAD_ORDER.filter((id) => id !== spread).map((id) => ({
+          items={others.map((id) => ({
             href: href(locale, { key: 'spread', spread: id }),
             title: spreadName(locale, t, id),
             description: copy.spreads[id].bestFor,
@@ -282,7 +329,7 @@ export default async function SpreadPage(props: Props) {
         <CtaPanel title={copy.page.ctaTitle} text={copy.page.ctaText} action={startButton} cards={[2, 1, 10]} />
       )}
 
-      <JsonLd data={webPage({ url, name: s.title, description: s.metaDescription, locale })} />
+      <JsonLd data={[webPage({ url, name: s.title, description: s.metaDescription, locale }), ...(s.faq?.length ? [faqPage(s.faq)] : [])]} />
     </Container>
   )
 }

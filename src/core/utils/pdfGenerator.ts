@@ -68,7 +68,10 @@ interface PdfGeneratorOptions {
   zodiacSignKey: string | null; // For zodiac-specific impulse
   moonSign: string | null;
   birthDate: string | null; // For Chinese zodiac calculation
-  layoutType: "basic" | "loveCross" | "celticCross" | "celticCross10" | "decisionMirror";
+  /** Reading tool layout id (LayoutType). */
+  layoutType: string;
+  /** A premium layout (isPremium and not subscription-only): adds the 3-month perspective and the Chinese zodiac page. */
+  premiumLayout: boolean;
   language: string;
   cardTranslations: Record<string, TarotCardTranslationResolved>;
   getPositionLabel: (pos: string) => string;
@@ -83,10 +86,6 @@ interface PdfGeneratorOptions {
   premiumContent?: DynamicPremiumContent | null;
 }
 
-// Check if layout is premium (5-card layouts)
-const isPremiumLayout = (layoutType: string): boolean => {
-  return layoutType === "loveCross" || layoutType === "celticCross" || layoutType === "celticCross10";
-}
 
 // Helper to load image as base64
 const loadImageAsBase64 = async (src: string): Promise<string | null> => {
@@ -143,7 +142,7 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
     zodiacSignKey,
     moonSign,
     birthDate,
-    layoutType,
+    premiumLayout,
     language,
     cardTranslations,
     getPositionLabel,
@@ -626,7 +625,7 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
 
   // Premium Sections (only for 5-card layouts)
   const dynamicContent = options.premiumContent;
-  if (isPremiumLayout(layoutType) && dynamicContent) {
+  if (premiumLayout && dynamicContent) {
 
     // Time Perspective Section
     checkPageBreak(75);
@@ -856,7 +855,7 @@ export async function generateTarotPdf(options: PdfGeneratorOptions): Promise<vo
   yPos += closingImpulseHeight + 5;
 
   // Premium East-West Harmony Deep Dive Page (only for premium layouts with birthDate)
-  if (isPremiumLayout(layoutType) && birthDate) {
+  if (premiumLayout && birthDate) {
     const birthDateObj = new Date(birthDate);
     if (!isNaN(birthDateObj.getTime())) {
       const chineseZodiac = getChineseZodiacByYear(birthDateObj.getFullYear());

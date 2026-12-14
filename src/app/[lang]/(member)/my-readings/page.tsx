@@ -17,6 +17,7 @@ import { ReadingsFilter } from '@/features/member/ReadingsFilter.client'
 import { readingDto } from '@/features/member/readings'
 import { pickVariant } from '@/features/member/variant'
 import { AppPageHeader, EmptyState, formatDateTime, Notice, SkeletonBlock, StatusPill } from '@/features/member/ui'
+import { positionLabelKey } from '@/features/reading/logic'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -72,7 +73,7 @@ async function MyReadings(props: Props) {
   if (!isLocale(lang)) notFound()
   const locale = lang
   const user = await requireUserPage(locale, href(locale, { key: 'myReadings' }))
-  const [{ t }, cards, entitlements, rows] = await Promise.all([
+  const [{ t, has }, cards, entitlements, rows] = await Promise.all([
     getTranslator(locale),
     loadCards(locale),
     getEntitlements(user._id),
@@ -90,10 +91,10 @@ async function MyReadings(props: Props) {
   const topicCounts = new Map<string, number>()
   for (const r of readings) topicCounts.set(r.topic, (topicCounts.get(r.topic) ?? 0) + 1)
   const topics = [...topicCounts].map(([topic, count]) => ({ topic, count }))
-  const positions: Record<string, string> = {
-    past: t('legung.position.past'),
-    present: t('legung.position.present'),
-    future: t('legung.position.future'),
+  // Position names of every layout (scoped per spread for the newer ones); an unknown key (v1 rows) shows as saved.
+  const positionName = (position: string, layout: string) => {
+    const key = positionLabelKey(position, layout)
+    return has(key) ? t(key) : position
   }
   const deleteLabels = {
     title: t('myReadings.deleteTitle'),
@@ -226,7 +227,7 @@ async function MyReadings(props: Props) {
                           <div className="min-w-0 flex-1">
                             <div className="mb-1 flex flex-wrap items-center gap-2">
                               <span className="text-[0.7rem] font-bold uppercase tracking-[0.16em] text-accent">
-                                {positions[card.position] ?? card.position}
+                                {positionName(card.position, reading.layout)}
                               </span>
                               {card.reversed ? <StatusPill status="neutral">{t('legung.result.reversed')}</StatusPill> : null}
                             </div>

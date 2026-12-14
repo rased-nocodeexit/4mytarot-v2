@@ -1,3 +1,5 @@
+import { spreadsTr } from './spreads/tr'
+
 export const tr = {
   'astroChart.generateAnalysis': 'Analizi Oluştur',
   // Meta - CTR-optimize (Phase 4 enhanced with CTAs)
@@ -7703,4 +7705,6 @@ export const tr = {
   'partner.account.wrongPassword': "Şifre doğru değil.",
   'partner.account.saveError': "Kaydedilemedi.",
   'partner.account.payoutHint': "Ödeme yapabilmemiz için bir IBAN veya PayPal e-postası ekle.",
+  // Spreads added 2026-12-14 (reading tool names and positions).
+  ...spreadsTr,
 } as const

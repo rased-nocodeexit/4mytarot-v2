@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto'
 import { z } from 'zod'
 import { LOCALES } from '@/routes/locales'
-import { DECK_SIZE, LAYOUTS, PERSPECTIVES, ZODIAC_KEYS, type Access, type LayoutType } from './logic'
+import { DECK_SIZE, LAYOUTS, MAX_CARD_COUNT, PERSPECTIVES, ZODIAC_KEYS, type Access, type LayoutType } from './logic'
 
 /** Input and access rules of POST /api/readings/unlock (pure; the server part is unlock.ts). */
 
@@ -15,7 +15,8 @@ export const UnlockBody = z
     cards: z
       .array(z.object({ id: z.number().int().min(0).max(DECK_SIZE - 1), reversed: z.boolean(), position: z.string().max(40) }))
       .min(1)
-      .max(10),
+      // The largest layout (astroHouses: 12); the refine below pins the exact count per layout.
+      .max(MAX_CARD_COUNT),
     sun: z.enum(ZODIAC_KEYS).nullable(),
     perspective: z.enum(PERSPECTIVES),
     seed: z.number().int().min(0).max(1_000_000_000),

@@ -9,7 +9,9 @@
 import type { Locale } from '@/routes/locales'
 import type { LayoutType } from '@/features/reading/logic'
 import type { Spread } from '@/routes/calendar'
-import { isToolSpread, type PageSpread } from './logic'
+import { href } from '@/routes/registry'
+import { ADDED_SPREADS_COPY } from './addedCopy'
+import { isToolSpread, startHref, type AddedSpread, type PageSpread } from './logic'
 import { NEW_YEAR_COPY } from './newYearCopy'
 
 export interface SpreadText {
@@ -29,6 +31,20 @@ export interface SpreadText {
   questions: string[]
   /** Worked example: one question and, per position (same order as the layout), how to reflect on it. */
   example: { question: string; steps: string[] }
+  /**
+   * Draft copy: the language's text is not written yet. The page answers but is noindex, follow,
+   * and stays out of the sitemap, hreflang and every link list (links go to the reading tool
+   * instead). Going live = writing the fields below in full and removing the flag.
+   */
+  draft?: boolean
+  /** Background: where the spread comes from, how it is built and read (spreads added 2026-12). */
+  background?: { title: string; paragraphs: string[] }
+  /** Practical tips for reading this spread. */
+  tips?: { title: string; items: string[] }
+  /** Questions and answers about the spread (4–6), with FAQPage JSON-LD. */
+  faq?: { question: string; answer: string }[]
+  /** One line for the hub's "Which spread fits your question?" list (spreads added 2026-12). */
+  situation?: string
 }
 
 /** A spread the reading tool does not lay: it names its own positions and is drawn on its page. */
@@ -57,8 +73,8 @@ export interface PageSpreadText extends SpreadText {
   cta: { title: string; text: string; button: string }
 }
 
-/** The locale tables below: texts of the reading tool's spreads. */
-type ToolSpreadsCopy = Omit<SpreadsCopy, 'spreads'> & { spreads: Record<LayoutType, SpreadText> }
+/** The locale tables below: texts of the reading tool's first spreads (the added ones: ./addedCopy). */
+type ToolSpreadsCopy = Omit<SpreadsCopy, 'spreads'> & { spreads: Record<Exclude<LayoutType, AddedSpread>, SpreadText> }
 
 export interface SpreadsCopy {
   /** Short menu label. */
@@ -104,6 +120,8 @@ export interface SpreadsCopy {
     startNote: string
     otherTitle: string
     allSpreads: string
+    /** Heading of a spread page's FAQ (spreads with SpreadText.faq). */
+    faqTitle: string
     ctaTitle: string
     ctaText: string
   }
@@ -201,6 +219,7 @@ const de: ToolSpreadsCopy = {
     startNote: 'Das Tool öffnet sich mit diesem Legesystem vorausgewählt.',
     otherTitle: 'Weitere Legesysteme',
     allSpreads: 'Alle Legesysteme',
+    faqTitle: 'Häufige Fragen',
     ctaTitle: 'Stell deine Frage an die Karten',
     ctaText: 'Wähle dein Thema, formuliere deine Frage – das Legesystem ist schon vorausgewählt.',
   },
@@ -463,6 +482,7 @@ const en: ToolSpreadsCopy = {
     startNote: 'The tool opens with this spread preselected.',
     otherTitle: 'More tarot spreads',
     allSpreads: 'All spreads',
+    faqTitle: 'Frequently asked questions',
     ctaTitle: 'Ask the cards your question',
     ctaText: 'Choose your topic, phrase your question – the spread is already preselected.',
   },
@@ -725,6 +745,7 @@ const es: ToolSpreadsCopy = {
     startNote: 'La herramienta se abre con esta tirada ya seleccionada.',
     otherTitle: 'Más tiradas de tarot',
     allSpreads: 'Todas las tiradas',
+    faqTitle: 'Preguntas frecuentes',
     ctaTitle: 'Haz tu pregunta a las cartas',
     ctaText: 'Elige tu tema y formula tu pregunta: la tirada ya está seleccionada.',
   },
@@ -987,6 +1008,7 @@ const it: ToolSpreadsCopy = {
     startNote: 'Lo strumento si apre con questa stesa già selezionata.',
     otherTitle: 'Altre stese dei tarocchi',
     allSpreads: 'Tutte le stese',
+    faqTitle: 'Domande frequenti',
     ctaTitle: 'Fai la tua domanda alle carte',
     ctaText: 'Scegli il tuo tema e formula la tua domanda: la stesa è già selezionata.',
   },
@@ -1250,6 +1272,7 @@ const fr: ToolSpreadsCopy = {
     startNote: 'L’outil s’ouvre avec ce tirage déjà sélectionné.',
     otherTitle: 'Autres tirages de tarot',
     allSpreads: 'Tous les tirages',
+    faqTitle: 'Questions fréquentes',
     ctaTitle: 'Pose ta question aux cartes',
     ctaText: 'Choisis ton thème, formule ta question : le tirage est déjà sélectionné.',
   },
@@ -1512,6 +1535,7 @@ const tr: ToolSpreadsCopy = {
     startNote: 'Araç, bu açılım önceden seçilmiş olarak açılır.',
     otherTitle: 'Diğer tarot açılımları',
     allSpreads: 'Tüm açılımlar',
+    faqTitle: 'Sık sorulan sorular',
     ctaTitle: 'Sorunu kartlara sor',
     ctaText: 'Konunu seç, sorunu yaz; açılım zaten seçili.',
   },
@@ -1692,7 +1716,7 @@ const tr: ToolSpreadsCopy = {
 
 const withPageSpreads = (locale: Locale, copy: ToolSpreadsCopy): SpreadsCopy => ({
   ...copy,
-  spreads: { ...copy.spreads, newYear: NEW_YEAR_COPY[locale] },
+  spreads: { ...copy.spreads, ...ADDED_SPREADS_COPY[locale], newYear: NEW_YEAR_COPY[locale] },
 })
 
 export const SPREADS_COPY: Record<Locale, SpreadsCopy> = {
@@ -1714,6 +1738,24 @@ export function spreadName(locale: Locale, t: Translate, id: Spread): string {
 /** One line about the spread for the hub cards. */
 export function spreadSummary(locale: Locale, t: Translate, id: Spread): string {
   return isToolSpread(id) ? t(`reading.layout.${id}Desc`) : SPREADS_COPY[locale].spreads[id].summary
+}
+
+/**
+ * Whether the spread's page is live in this language: written copy, indexable, in the sitemap,
+ * hreflang and link lists. A draft (SpreadText.draft) answers with noindex, follow only.
+ */
+export const isSpreadLive = (locale: Locale, id: Spread): boolean => !SPREADS_COPY[locale].spreads[id].draft
+
+/** The languages in which the spread's page is live (hreflang set). */
+export const liveSpreadLocales = (id: Spread): Locale[] => (Object.keys(SPREADS_COPY) as Locale[]).filter((l) => isSpreadLive(l, id))
+
+/**
+ * Where a link to a spread goes: its page when it is live in this language, else the reading tool
+ * with the spread preselected (the tool is translated everywhere; a draft page is never linked).
+ */
+export function spreadLink(locale: Locale, id: Spread): string {
+  if (isSpreadLive(locale, id) || !isToolSpread(id)) return href(locale, { key: 'spread', spread: id })
+  return startHref(href(locale, { key: 'reading' }), id)
 }
 
 /** Short menu labels for the orchestrator. */

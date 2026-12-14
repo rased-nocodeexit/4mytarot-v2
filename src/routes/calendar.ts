@@ -53,7 +53,23 @@ export function parseMonthSlug(locale: Locale, slug: string): { year: number; mo
  * The reading tool's layouts (src/features/reading/logic.ts LayoutType), each with a page, plus
  * spreads the tool does not lay (newYear: twelve month cards and a motto card, drawn on its page).
  */
-export const SPREADS = ['basic', 'loveCross', 'celticCross', 'celticCross10', 'decisionMirror', 'newYear'] as const
+export const SPREADS = [
+  'basic',
+  'loveCross',
+  'celticCross',
+  'celticCross10',
+  'decisionMirror',
+  'newYear',
+  // Added 2026-12-14 (pages written in de and en first; see src/features/spreads/addedCopy).
+  'fourElements',
+  'dreamInterpretation',
+  'horseshoe',
+  'chakra',
+  'shadowWork',
+  'careerGuidance',
+  'treeOfLife',
+  'astroHouses',
+] as const
 export type Spread = (typeof SPREADS)[number]
 
 export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
@@ -64,6 +80,14 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross10: 'keltisches-kreuz-10-karten',
     decisionMirror: 'entscheidungsspiegel',
     newYear: 'neujahrslegung',
+    fourElements: 'vier-elemente-legung',
+    dreamInterpretation: 'traumdeutung-tarot',
+    horseshoe: 'hufeisen-legung',
+    chakra: 'chakra-legung',
+    shadowWork: 'schattenarbeit-legung',
+    careerGuidance: 'karriere-legung',
+    treeOfLife: 'lebensbaum-legung',
+    astroHouses: 'astrologische-haeuser-legung',
   },
   en: {
     basic: 'three-card-spread',
@@ -72,6 +96,14 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross10: 'celtic-cross-10-cards',
     decisionMirror: 'decision-mirror',
     newYear: 'new-year-spread',
+    fourElements: 'four-elements-spread',
+    dreamInterpretation: 'dream-tarot-spread',
+    horseshoe: 'horseshoe-spread',
+    chakra: 'chakra-spread',
+    shadowWork: 'shadow-work-spread',
+    careerGuidance: 'career-spread',
+    treeOfLife: 'tree-of-life-spread',
+    astroHouses: 'astrological-houses-spread',
   },
   es: {
     basic: 'tres-cartas',
@@ -80,6 +112,14 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross10: 'cruz-celta-10-cartas',
     decisionMirror: 'espejo-de-decision',
     newYear: 'tirada-de-ano-nuevo',
+    fourElements: 'tirada-de-los-cuatro-elementos',
+    dreamInterpretation: 'interpretacion-de-suenos-tarot',
+    horseshoe: 'tirada-de-herradura',
+    chakra: 'tirada-de-chakras',
+    shadowWork: 'tirada-trabajo-de-sombra',
+    careerGuidance: 'tirada-del-trabajo',
+    treeOfLife: 'tirada-arbol-de-la-vida',
+    astroHouses: 'tirada-casas-astrologicas',
   },
   it: {
     basic: 'tre-carte',
@@ -88,6 +128,14 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross10: 'croce-celtica-10-carte',
     decisionMirror: 'specchio-della-decisione',
     newYear: 'stesa-di-capodanno',
+    fourElements: 'stesa-dei-quattro-elementi',
+    dreamInterpretation: 'interpretazione-dei-sogni-tarocchi',
+    horseshoe: 'stesa-a-ferro-di-cavallo',
+    chakra: 'stesa-dei-chakra',
+    shadowWork: 'stesa-lavoro-sull-ombra',
+    careerGuidance: 'stesa-del-lavoro',
+    treeOfLife: 'stesa-albero-della-vita',
+    astroHouses: 'stesa-case-astrologiche',
   },
   fr: {
     basic: 'trois-cartes',
@@ -96,6 +144,14 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross10: 'croix-celtique-10-cartes',
     decisionMirror: 'miroir-de-decision',
     newYear: 'tirage-du-nouvel-an',
+    fourElements: 'tirage-des-quatre-elements',
+    dreamInterpretation: 'interpretation-des-reves-tarot',
+    horseshoe: 'tirage-en-fer-a-cheval',
+    chakra: 'tirage-des-chakras',
+    shadowWork: 'tirage-travail-de-l-ombre',
+    careerGuidance: 'tirage-travail',
+    treeOfLife: 'tirage-arbre-de-vie',
+    astroHouses: 'tirage-maisons-astrologiques',
   },
   tr: {
     basic: 'uc-kart',
@@ -104,6 +160,14 @@ export const SPREAD_SLUGS: Record<Locale, Record<Spread, string>> = {
     celticCross10: 'kelt-haci-10-kart',
     decisionMirror: 'karar-aynasi',
     newYear: 'yilbasi-acilimi',
+    fourElements: 'dort-element-acilimi',
+    dreamInterpretation: 'tarot-ile-ruya-tabiri',
+    horseshoe: 'at-nali-acilimi',
+    chakra: 'cakra-acilimi',
+    shadowWork: 'golge-calismasi-acilimi',
+    careerGuidance: 'kariyer-acilimi',
+    treeOfLife: 'hayat-agaci-acilimi',
+    astroHouses: 'astrolojik-evler-acilimi',
   },
 }
 
