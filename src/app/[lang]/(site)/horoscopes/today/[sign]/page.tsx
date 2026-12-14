@@ -10,6 +10,9 @@ import { Lightbulb, Lock, Sun, Target } from 'lucide-react'
 import { DAILY_HOROSCOPE_TITLE } from '@core/data/astroSeoMeta'
 import { getDailyHoroscope } from '@core/data/horoscopeTexts'
 import { MOON_IN, moonSign } from '@core/lib/astroDay'
+import { freshCopy, longDate, teaser } from '@/features/astro/fresh/copy'
+import { generatedHoroscope } from '@/features/astro/fresh/server'
+import { GeneratedReading, SkyFacts, TomorrowTeaser } from '@/features/astro/fresh/ui'
 import { AstroDayPanel } from '@/features/astro/horoscope/AstroDayPanel'
 import { PERSONAL_MESSAGE_PREFIXES } from '@/features/astro/horoscope/messages'
 import { DailyPersonal } from '@/features/astro/horoscope/personal.client'
@@ -44,11 +47,16 @@ async function seo(locale: Locale, sign: WesternSign) {
   const [{ t }, today] = await Promise.all([getTranslator(locale), astroToday()])
   const signName = t(`zodiac.${sign}`)
   const shortDate = formatDay(today.day, locale, { day: 'numeric', month: 'long', year: 'numeric' })
+  // Today's generated text (src/features/astro/fresh), when it exists and the language is switched on.
+  const generated = await generatedHoroscope('daily', today.day, sign, locale)
   return {
     signName,
     today,
+    generated,
     title: DAILY_HOROSCOPE_TITLE[locale](signName),
-    description: `${t('horoscope.daily.meta')} ${signName} (${shortDate}). ${MOON_IN[locale](t(`zodiac.${moonSign(noonOf(today.day))}`))}`,
+    description: generated
+      ? `${shortDate}: ${teaser(generated.sections.overview, 150 - shortDate.length)}`
+      : `${t('horoscope.daily.meta')} ${signName} (${shortDate}). ${MOON_IN[locale](t(`zodiac.${moonSign(noonOf(today.day))}`))}`,
   }
 }
 
@@ -67,7 +75,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function DailyHoroscopePage(props: Props) {
   const { locale, sign } = await resolveParams(props)
-  const [{ t }, { title, description, signName, today }, messages] = await Promise.all([
+  const [{ t }, { title, description, signName, today, generated }, messages] = await Promise.all([
     getTranslator(locale),
     seo(locale, sign),
     pickMessages(locale, PERSONAL_MESSAGE_PREFIXES),
@@ -78,6 +86,8 @@ export default async function DailyHoroscopePage(props: Props) {
   const overview = href(locale, { key: 'horoscopesOverview' })
   const dailyLabel = t('nav.astrology.dailyHoroscope')
   const date = noonOf(today.day)
+  const fresh = freshCopy(locale)
+  const longToday = longDate(locale, today.day)
 
   return (
     <Container>
@@ -96,7 +106,7 @@ export default async function DailyHoroscopePage(props: Props) {
           sign={sign}
           eyebrow={dailyLabel}
           eyebrowIcon={<Sun aria-hidden />}
-          title={`${dailyLabel} ${signName}`}
+          title={fresh.dailyH1(signName, longToday)}
           date={<time dateTime={today.day}>{formatDay(today.day, intlLocale(locale), { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}</time>}
           elementLabel={t(`elements.${data.element}`)}
           strip={<WeekStrip monday={today.monday} active={today.day} intl={intlLocale(locale)} />}
@@ -107,6 +117,9 @@ export default async function DailyHoroscopePage(props: Props) {
         <div className="mt-6 grid gap-3 sm:gap-4 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:items-start">
           <I18nProvider locale={locale} messages={messages}>
             <DailyPersonal locale={locale} sign={sign}>
+              {generated ? (
+                <GeneratedReading locale={locale} view="daily" text={generated} title={t('horoscope.general.title')} />
+              ) : (
               <HoroscopePanel title={t('horoscope.general.title')}>
                 <TextBox tone="lead">
                   <p className="leading-relaxed text-ink/90">{general.theme}</p>
@@ -132,9 +145,13 @@ export default async function DailyHoroscopePage(props: Props) {
                   </TextBox>
                 </div>
               </HoroscopePanel>
+              )}
             </DailyPersonal>
 
-            <AstroDayPanel locale={locale} sign={sign} period="day" refKey={today.day} />
+            <div className="grid gap-3 sm:gap-4">
+              <AstroDayPanel locale={locale} sign={sign} period="day" refKey={today.day} />
+              {generated ? <SkyFacts locale={locale} view="daily" text={generated} date={longToday} /> : null}
+            </div>
 
             <PremiumTeaser
               className="lg:col-span-2"
@@ -147,6 +164,8 @@ export default async function DailyHoroscopePage(props: Props) {
             />
           </I18nProvider>
         </div>
+
+        <TomorrowTeaser locale={locale} sign={sign} signName={signName} className="mt-6 sm:mt-8" />
 
         <DailyHoroscopeSignup locale={locale} sign={sign} source="daily" className="mt-6 sm:mt-8" />
 

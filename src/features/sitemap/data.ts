@@ -6,6 +6,9 @@ import { yearlyTextsModified } from '@core/data/yearlyHoroscopeContent'
 import { getDb } from '@/db/client'
 import type { BlogPost, CardArticle, Guide, LexiconEntry, PageContent } from '@/db/schemas/content'
 import { astroToday } from '@/features/astro/horoscope/server'
+import { FRESH_TAGS, todayIndex, tomorrowIndex } from '@/features/astro/fresh/server'
+import { addDays } from '@/features/astro/fresh/sky'
+import type { WesternSign } from '@/routes/astro'
 import { chineseHoroscope2027 } from '@core/data/chineseHoroscope2027'
 import { DAILY_CACHE_LIFE, SIGN_PROFILES_MODIFIED } from '@/features/astro/shared'
 import { LOCALES, type Locale } from '@/routes/locales'
@@ -24,6 +27,8 @@ import {
   SITEMAP_PARTS,
   sitemapFile,
   staticRouteEntries,
+  TOMORROW_ROUTE_KEYS,
+  tomorrowEntries,
   type SitemapEntry,
   type SitemapPart,
 } from './policy'
@@ -137,12 +142,26 @@ async function articlesPart(): Promise<SitemapEntry[]> {
 async function astroPart(): Promise<SitemapEntry[]> {
   'use cache'
   cacheLife(DAILY_CACHE_LIFE)
+  cacheTag(FRESH_TAGS.texts, FRESH_TAGS.settings)
   const { day, monday, year } = await astroToday()
-  const routes = Object.fromEntries(LOCALES.map((l) => [l, ROUTES_BY_LOCALE[l].filter((r) => inCalendarSitemapWindow(r, year))])) as Record<Locale, Route[]>
+  const tomorrow = addDays(day, 1)
+  const [tomorrowTexts, todayTexts] = await Promise.all([tomorrowIndex(tomorrow), todayIndex(day)])
+  const routes = Object.fromEntries(
+    LOCALES.map((l) => [l, ROUTES_BY_LOCALE[l].filter((r) => inCalendarSitemapWindow(r, year) && !TOMORROW_ROUTE_KEYS.has(r.key))]),
+  ) as Record<Locale, Route[]>
   // Sign profiles are static texts dated by SIGN_PROFILES_MODIFIED; daily pages change every day,
   // weekly and life-area texts with the week (v1 sitemap function); yearly and monthly horoscopes
   // carry the edit date of their texts.
-  return staticRouteEntries(routes, 'astro', absoluteUrl, (route, locale) => astroLastmod(route, locale, day, monday, year))
+  // Life-area pages show today's generated text where it exists, so they change with the day there.
+  const statics = staticRouteEntries(routes, 'astro', absoluteUrl, (route, locale) =>
+    route.key === 'lifeAreaHoroscope' && todayTexts[locale].has(route.sign) ? day : astroLastmod(route, locale, day, monday, year),
+  )
+  const tomorrowPages = tomorrowEntries(
+    tomorrowTexts,
+    (locale, sign) => href(locale, sign ? { key: 'tomorrowHoroscopeSign', sign: sign as WesternSign } : { key: 'tomorrowHoroscope' }),
+    absoluteUrl,
+  )
+  return [...statics, ...tomorrowPages]
 }
 
 /** Dated pages keep their own rhythm; everything else gets its last content release (./contentDates). */

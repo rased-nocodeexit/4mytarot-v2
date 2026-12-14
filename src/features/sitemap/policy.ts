@@ -69,7 +69,13 @@ const ASTRO_KEYS: ReadonlySet<Route['key']> = new Set<Route['key']>([
   // Monthly horoscope (all six languages, year-free URLs, see src/routes/monthly.ts).
   'monthlyHoroscope',
   'monthlyHoroscopeSign',
+  // Tomorrow's generated horoscope (src/features/astro/fresh): listed per language only while its text exists.
+  'tomorrowHoroscope',
+  'tomorrowHoroscopeSign',
 ])
+
+/** Route keys whose sitemap entries depend on generated texts per language (see tomorrowEntries). */
+export const TOMORROW_ROUTE_KEYS: ReadonlySet<Route['key']> = new Set<Route['key']>(['tomorrowHoroscope', 'tomorrowHoroscopeSign'])
 
 export function isSitemapRoute(route: Route): boolean {
   return !PRIVATE_ROUTE_KEYS.has(route.key) && !NOINDEX_ROUTE_KEYS.has(route.key)
@@ -292,3 +298,24 @@ export function xmlResponse(xml: string): Response {
   })
 }
 
+
+/**
+ * Tomorrow pages: a sign's page is listed in a language only while tomorrow's text exists there
+ * and the language is switched on (otherwise the page is noindex); lastmod = the day the text was
+ * written. The hub is listed where at least one sign has a text, with the newest of those days.
+ * hreflang links only the languages that are listed.
+ */
+export function tomorrowEntries(
+  available: Record<Locale, Partial<Record<string, string>>>,
+  pathOf: (locale: Locale, sign: string | null) => string,
+  abs: AbsoluteUrl,
+): SitemapEntry[] {
+  const docs: DbDoc[] = []
+  for (const locale of LOCALES) {
+    const days = Object.entries(available[locale] ?? {}).filter((e): e is [string, string] => !!e[1])
+    if (!days.length) continue
+    docs.push({ group: 'hub', locale, path: pathOf(locale, null), isPublished: true, indexable: true, updatedAt: days.map((d) => d[1]).sort().at(-1)! })
+    for (const [sign, day] of days) docs.push({ group: sign, locale, path: pathOf(locale, sign), isPublished: true, indexable: true, updatedAt: day })
+  }
+  return dbEntries(docs, abs)
+}

@@ -102,6 +102,8 @@ export type Route =
   | { key: 'westernSign'; sign: WesternSign }
   | { key: 'dailyHoroscopeSign'; sign: WesternSign }
   | { key: 'weeklyHoroscopeSign'; sign: WesternSign }
+  /** New in v2: /de/horoskope/morgen/widder/ (tomorrow's generated daily horoscope; the hub is the static key tomorrowHoroscope). */
+  | { key: 'tomorrowHoroscopeSign'; sign: WesternSign }
   | { key: 'lifeAreaHoroscope'; area: LifeArea; sign: WesternSign }
   | { key: 'chineseSign'; sign: ChineseSign }
   | { key: 'partnerArea'; section: PartnerSection }
@@ -186,6 +188,9 @@ function buildPath(locale: Locale, structure: Locale, route: Route, internal = f
       break
     case 'weeklyHoroscopeSign':
       rest = join(p.weeklyHoroscope, westernSignSlug(structure, route.sign))
+      break
+    case 'tomorrowHoroscopeSign':
+      rest = join(p.tomorrowHoroscope, westernSignSlug(structure, route.sign))
       break
     case 'lifeAreaHoroscope':
       rest = join(p.horoscopesOverview, LIFE_AREA_SLUGS[structure][route.area], westernSignSlug(structure, route.sign))
@@ -338,6 +343,11 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
     const sign = resolveWesternSign(locale, seg[0])
     return sign ? canonical({ key: 'weeklyHoroscopeSign', sign }, rest) : null
   }
+  // Before the life areas: 'morgen/widder' has the same shape as '<area>/<sign>'.
+  if ((seg = stripPrefix(rest, p.tomorrowHoroscope)) && seg.length === 1) {
+    const sign = resolveWesternSign(locale, seg[0])
+    return sign ? canonical({ key: 'tomorrowHoroscopeSign', sign }, rest) : null
+  }
   if ((seg = stripPrefix(rest, p.horoscopesOverview)) && seg.length <= 2 && /^\d{4}$/.test(seg[0])) {
     const year = Number(seg[0])
     if (!isYearlyHoroscopeYear(locale, year)) return null
@@ -450,7 +460,7 @@ export function enumerateStaticRoutes(locale: Locale): Route[] {
   for (const group of TAROT_GROUPS) routes.push({ key: 'tarotGroup', group })
   for (const group of COMBINATION_GROUPS) routes.push({ key: 'guideCombinationsGroup', group })
   for (const sign of WESTERN_SIGNS) {
-    routes.push({ key: 'westernSign', sign }, { key: 'dailyHoroscopeSign', sign }, { key: 'weeklyHoroscopeSign', sign })
+    routes.push({ key: 'westernSign', sign }, { key: 'dailyHoroscopeSign', sign }, { key: 'weeklyHoroscopeSign', sign }, { key: 'tomorrowHoroscopeSign', sign })
     for (const area of LIFE_AREAS) routes.push({ key: 'lifeAreaHoroscope', area, sign })
   }
   for (const sign of CHINESE_SIGNS) routes.push({ key: 'chineseSign', sign })

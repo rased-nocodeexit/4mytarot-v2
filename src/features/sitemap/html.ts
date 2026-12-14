@@ -12,6 +12,7 @@ import { SPREADS, calendarYears } from '@/routes/calendar'
 import { spreadName } from '@/features/spreads/copy'
 import { COMBINATION_GROUPS, TAROT_GROUPS } from '@/routes/groups'
 import { COMBINATION_GROUPS_COPY } from '@/features/tarot-content/combinationGroups'
+import { freshCopy } from '@/features/astro/fresh/copy'
 import { monthlyCopy } from '@/features/astro/monthly/copy'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { lifePathContent } from '@/features/numerology/content'
@@ -262,6 +263,15 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
     { id: 'signs', title: l.signs, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'westernSign', sign: s }, sign(s))) },
     { id: 'daily', title: l.daily, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'dailyHoroscopeSign', sign: s }, `${l.daily} ${sign(s)}`)) },
     { id: 'weekly', title: l.weekly, columns: 3, items: WESTERN_SIGNS.map((s) => route({ key: 'weeklyHoroscopeSign', sign: s }, `${l.weekly} ${sign(s)}`)) },
+    {
+      id: 'tomorrow',
+      title: freshCopy(locale).tomorrowLabel,
+      columns: 3,
+      items: [
+        route({ key: 'tomorrowHoroscope' }, freshCopy(locale).tomorrowHubCta),
+        ...WESTERN_SIGNS.map((s) => route({ key: 'tomorrowHoroscopeSign', sign: s }, freshCopy(locale).toTomorrow(sign(s)))),
+      ],
+    },
     // Monthly horoscope: year-free URLs, in every language with written issues (all six).
     ...(() => {
       const mc = monthlyCopy(locale)

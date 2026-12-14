@@ -56,6 +56,8 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     'monthlyHoroscope', 'monthlyHoroscopeSign',
     // SEO audit 2026-12-12: the combinations hub split into five group pages (page weight).
     'guideCombinationsGroup',
+    // Fresh horoscopes 2026-12: tomorrow's generated daily horoscope (hub + one page per sign).
+    'tomorrowHoroscope', 'tomorrowHoroscopeSign',
   ])
 
   it('serves the card combinations of each group under the combinations hub', () => {
@@ -535,5 +537,45 @@ describe('monthly horoscopes (new in v2, all six languages, year-free URLs)', ()
     expect(aries.find((a) => a.locale === 'de')!.href).toBe('/de/horoskope/monat/widder/')
     expect(aries.find((a) => a.locale === 'it')!.href).toBe('/it/oroscopi/mese/ariete/')
     for (const locale of LOCALES) expect(hrefOrNull(locale, { key: 'monthlyHoroscopeSign', sign: 'aries' })).not.toBeNull()
+  })
+})
+
+describe('tomorrow horoscope pages', () => {
+  const HUBS = { de: '/de/horoskope/morgen/', en: '/en/horoscopes/tomorrow/', es: '/es/horoscopos/manana/', it: '/it/oroscopi/domani/', fr: '/fr/horoscopes/demain/', tr: '/tr/burclar/yarin/' } as const
+  const ARIES = { de: 'widder', en: 'aries', es: 'aries', it: 'ariete', fr: 'belier', tr: 'koc' } as const
+
+  it('builds, resolves and rewrites the localised URLs in all six languages', () => {
+    for (const locale of LOCALES) {
+      const hub = HUBS[locale]
+      const sign = `${hub}${ARIES[locale]}/`
+      expect(href(locale, { key: 'tomorrowHoroscope' })).toBe(hub)
+      expect(href(locale, { key: 'tomorrowHoroscopeSign', sign: 'aries' })).toBe(sign)
+      expect(resolvePath(hub)).toEqual({ kind: 'route', locale, route: { key: 'tomorrowHoroscope' } })
+      expect(resolvePath(sign)).toEqual({ kind: 'route', locale, route: { key: 'tomorrowHoroscopeSign', sign: 'aries' } })
+      expect(internalPath(locale, { key: 'tomorrowHoroscope' })).toBe(`/${locale}/horoscopes/tomorrow/`)
+      expect(internalPath(locale, { key: 'tomorrowHoroscopeSign', sign: 'aries' })).toBe(`/${locale}/horoscopes/tomorrow/aries/`)
+      // ASCII slugs only.
+      expect(hub).toMatch(/^[a-z/]+$/)
+      const routes = enumerateStaticRoutes(locale)
+      expect(routes).toContainEqual({ key: 'tomorrowHoroscope' })
+      expect(routes.filter((r) => r.key === 'tomorrowHoroscopeSign')).toHaveLength(12)
+    }
+  })
+
+  it('redirects the English key and old spellings of a sign to the localised slug', () => {
+    expect(resolvePath('/de/horoskope/morgen/aries/')).toEqual({ kind: 'redirect', location: '/de/horoskope/morgen/widder/' })
+    expect(resolvePath('/de/horoskope/morgen/nosign/').kind).toBe('not-found')
+  })
+
+  it('does not collide with the life areas, the monthly folder or the daily/weekly folders', () => {
+    expect(resolvePath('/de/horoskope/liebe/widder/')).toEqual({ kind: 'route', locale: 'de', route: { key: 'lifeAreaHoroscope', area: 'love', sign: 'aries' } })
+    expect(resolvePath('/es/horoscopos/manana/leo/')).toEqual({ kind: 'route', locale: 'es', route: { key: 'tomorrowHoroscopeSign', sign: 'leo' } })
+    const all = LOCALES.flatMap((l) => enumerateStaticRoutes(l).map((r) => href(l, r)))
+    expect(new Set(all).size).toBe(all.length)
+  })
+
+  it('has hreflang alternates in all six languages', () => {
+    expect(alternates({ key: 'tomorrowHoroscopeSign', sign: 'aries' })).toEqual(LOCALES.map((locale) => ({ locale, href: `${HUBS[locale]}${ARIES[locale]}/` })))
+    expect(alternates({ key: 'tomorrowHoroscope' })).toEqual(LOCALES.map((locale) => ({ locale, href: HUBS[locale] })))
   })
 })

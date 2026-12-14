@@ -3,6 +3,16 @@ import type { AreaMessages } from '.'
 /** AI settings page (de + en). */
 export const aiMessages: AreaMessages = {
   de: {
+    'adminv2.ai.horoscopes.title': 'Tages- und Wochenhoroskope (KI)',
+    'adminv2.ai.horoscopes.description': 'Täglich neue Horoskoptexte aus dem berechneten Himmel, pro Sprache einzeln einschaltbar. Ausgeschaltet zeigen die Seiten wieder die festen Texte.',
+    'adminv2.ai.horoscopes.language': 'Sprache',
+    'adminv2.ai.horoscopes.kind.daily': 'Tageshoroskop',
+    'adminv2.ai.horoscopes.kind.weekly': 'Wochenhoroskop',
+    'adminv2.ai.horoscopes.kind.tomorrow': 'Horoskop morgen',
+    'adminv2.ai.horoscopes.stored': 'Gespeichert (von 12)',
+    'adminv2.ai.horoscopes.counts': 'heute {today} · morgen {tomorrow} · Woche {week} · abgelehnt {failed}',
+    'adminv2.ai.horoscopes.help': 'Der Job „generate-horoscopes“ läuft nachts alle 30 Minuten und schreibt nur fehlende Texte: heute und morgen (ab 20 Uhr auch übermorgen) sowie samstags und sonntags die nächste Woche. „Horoskop morgen“ aus = die Morgen-Seiten zeigen einen Hinweis und stehen auf noindex. Neue Texte sind als „nicht geprüft“ markiert.',
+    'adminv2.ai.horoscopes.saved': 'Die Horoskop-Schalter gelten ab sofort.',
     'adminv2.nav.ai': 'KI-Einstellungen',
     'adminv2.ai.pageTitle': 'KI-Einstellungen',
     'adminv2.ai.pageDescription':
@@ -51,6 +61,16 @@ export const aiMessages: AreaMessages = {
       'Wochenhoroskop, Monatsbotschaft, Jahreslegung, Astro-Chart-Analyse sowie die Admin-Generatoren (Lexikon, SEO-Artikel, Artikel-Module, Karten-Varianten).',
   },
   en: {
+    'adminv2.ai.horoscopes.title': 'Daily and weekly horoscopes (AI)',
+    'adminv2.ai.horoscopes.description': 'Fresh horoscope texts every day from the calculated sky, switchable per language. Switched off, the pages show the fixed texts again.',
+    'adminv2.ai.horoscopes.language': 'Language',
+    'adminv2.ai.horoscopes.kind.daily': 'Daily',
+    'adminv2.ai.horoscopes.kind.weekly': 'Weekly',
+    'adminv2.ai.horoscopes.kind.tomorrow': 'Tomorrow',
+    'adminv2.ai.horoscopes.stored': 'Stored (of 12)',
+    'adminv2.ai.horoscopes.counts': 'today {today} · tomorrow {tomorrow} · week {week} · rejected {failed}',
+    'adminv2.ai.horoscopes.help': 'The job “generate-horoscopes” runs every 30 minutes at night and only writes missing texts: today and tomorrow (from 8 pm also the day after), and on Saturdays and Sundays next week. Tomorrow off = the tomorrow pages show a note and are noindex. New texts are marked as not reviewed.',
+    'adminv2.ai.horoscopes.saved': 'The horoscope switches apply right away.',
     'adminv2.nav.ai': 'AI settings',
     'adminv2.ai.pageTitle': 'AI settings',
     'adminv2.ai.pageDescription':
