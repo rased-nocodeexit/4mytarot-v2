@@ -276,7 +276,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         },
       ]
     })(),
-    // Yearly horoscopes: only languages and years with written texts (German 2027 so far).
+    // Yearly horoscopes: only languages and years with written texts (2027 in all six).
     ...yearlyHoroscopeYears(locale).flatMap((year) => {
       const yc = yearlyCopy(locale)
       if (!yc) return []

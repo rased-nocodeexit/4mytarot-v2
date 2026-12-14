@@ -63,7 +63,7 @@ const ASTRO_KEYS: ReadonlySet<Route['key']> = new Set<Route['key']>([
   'retrogradePlanets',
   'retrogradesYear',
   'ascendantCalculator',
-  // Yearly horoscopes (German only so far, see src/routes/yearly.ts).
+  // Yearly horoscopes (all six languages, see src/routes/yearly.ts).
   'yearlyHoroscope',
   'yearlyHoroscopeSign',
   // Monthly horoscope (all six languages, year-free URLs, see src/routes/monthly.ts).
