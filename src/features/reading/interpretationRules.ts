@@ -251,10 +251,10 @@ export function limitRules(caller: Caller, limits: ReadingAiLimits): LimitRule[]
 }
 
 /**
- * How long one request may take: about 15 s for small spreads, a little more for long ones
+ * How long one request may take: about 34 s for small spreads, up to 45 s for long ones
  * (the answer grows with every card). Past that the reading keeps its static texts.
  */
-export const timeoutFor = (cardCount: number) => Math.min(24_000, 12_000 + cardCount * 1_000)
+export const timeoutFor = (cardCount: number) => Math.min(45_000, 30_000 + cardCount * 1_250)
 
 /** Output budget: the JSON grows with every card. */
 export const maxTokensFor = (cardCount: number) => 900 + cardCount * 420

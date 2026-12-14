@@ -267,9 +267,9 @@ describe('switch and limits', () => {
     expect(limitRules({ kind: 'anonymous', ipHash: 'abc' }, limits)).toBe('blocked')
   })
   it('allows about 15 s for small spreads and a little more for long ones', () => {
-    expect(timeoutFor(3)).toBe(15_000)
-    expect(timeoutFor(12)).toBe(24_000)
-    expect(timeoutFor(40)).toBe(24_000)
+    expect(timeoutFor(3)).toBe(33_750)
+    expect(timeoutFor(12)).toBe(45_000)
+    expect(timeoutFor(40)).toBe(45_000)
   })
 })
 
@@ -327,7 +327,7 @@ describe('interpretation request path', () => {
     const d = deps()
     await runInterpretation(input(), 'id1', d)
     const req = vi.mocked(d.ai).mock.calls[0][0] as AiRequest
-    expect(req).toMatchObject({ json: true, quick: true, timeoutMs: 15_000 })
+    expect(req).toMatchObject({ json: true, quick: true, timeoutMs: 33_750 })
     expect(req.user).toContain('Wie kann ich mehr Nähe')
   })
 
@@ -357,7 +357,7 @@ describe('interpretation request path', () => {
     vi.useFakeTimers()
     const slow = deps({ ai: () => new Promise(() => undefined) })
     const pending = runInterpretation(input(), 'x', slow)
-    await vi.advanceTimersByTimeAsync(20_000)
+    await vi.advanceTimersByTimeAsync(50_000)
     expect(await pending).toMatchObject({ status: 'fallback', reason: 'timeout' })
   })
 

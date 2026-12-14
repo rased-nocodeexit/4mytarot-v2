@@ -41,7 +41,7 @@ export function interpretationRequest(reading: {
 }
 
 /** Longer than the server's own AI timeout, so the server decides; then the static texts. */
-const CLIENT_TIMEOUT_MS = 40_000
+const CLIENT_TIMEOUT_MS = 60_000
 const requests = new Map<string, Promise<InterpretationResponse>>()
 
 export const interpretationKey = (request: InterpretationRequest) => JSON.stringify(request)
