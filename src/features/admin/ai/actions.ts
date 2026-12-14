@@ -6,6 +6,8 @@ import { getDb } from '@/db/client'
 import { FRESH_TAGS } from '@/features/astro/fresh/server'
 import { HOROSCOPE_TEXT_SETTINGS_ID, freshSwitchesSchema, type HoroscopeTextSettingsDoc } from '@/features/astro/fresh/settings'
 import { probeAi, resetAiConfig, type AiProbeResult } from '@/features/personal/ai'
+import { resetReadingAiSettings } from '@/features/reading/interpretation'
+import { READING_AI_SETTINGS_ID, readingAiSettingsInput, type ReadingAiSettingsDoc } from '@/features/reading/interpretationRules'
 import { encryptSecret, hasEncryptionKey } from '../crypto'
 import { AdminError, adminAction } from '../server/action'
 import { aiInputSchema, buildAiDoc, type AiSettings } from './settings'
@@ -17,6 +19,7 @@ export const saveAiSettings = adminAction('ai.settings.save', aiInputSchema, asy
   const { doc, keyChanged } = buildAiDoc(existing, input, (plain) => encryptSecret(plain), new Date())
   await settings.replaceOne({ _id: 'ai' }, doc, { upsert: true })
   resetAiConfig()
+  resetReadingAiSettings()
   ctx.audit('settings:ai', {
     provider: doc.provider,
     baseUrl: doc.baseUrl,
@@ -56,5 +59,14 @@ export const saveHoroscopeTextSettings = adminAction('ai.horoscopes.save', z.obj
   // Pages, the tomorrow hub and the sitemap read the switches: refresh them at once.
   revalidateTag(FRESH_TAGS.settings, { expire: 0 })
   ctx.audit('settings:horoscopeTexts', input.enabled)
+  return null
+})
+
+/** Personal reading interpretations (src/features/reading/interpretation.ts): switch, languages, daily limits. */
+export const saveReadingAiSettings = adminAction('ai.reading.save', readingAiSettingsInput, async (input, ctx) => {
+  const doc: ReadingAiSettingsDoc = { _id: READING_AI_SETTINGS_ID, enabled: input.enabled, locales: input.locales, limits: input.limits, updatedAt: new Date() }
+  await (await getDb()).collection<ReadingAiSettingsDoc>('settings').replaceOne({ _id: READING_AI_SETTINGS_ID }, doc, { upsert: true })
+  resetReadingAiSettings()
+  ctx.audit('settings:readingAi', input)
   return null
 })
