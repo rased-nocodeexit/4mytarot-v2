@@ -5,13 +5,17 @@
  * analysis (premium island); the premium teaser; the other signs and the Git explainer.
  * Built on the page kit (docs/DESIGN.md): astrolabe header with the sign lit in the ring,
  * key facts as stat tiles, a sticky jump nav on desktop and the partners as a chord wheel.
+ * H1 = the market's search term (ZODIAC_PROFILE_H1). The long profile below (AstroExplainer,
+ * content/pages/<lang>/zodiac-<sign>.md) is an essay in German and a full profile in en/es/fr/it/tr
+ * (traits, woman and man, love, friendship, work, all 12 partners, tarot card, rising and moon, FAQ),
+ * whose front matter gives those languages their <title> and meta description.
  */
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { cacheLife } from 'next/cache'
 import { ArrowRight, Briefcase, Calendar, Gauge, Heart, Moon, Sparkles, Star, Sun, Users, Zap } from 'lucide-react'
-import { ZODIAC_PROFILE_META } from '@core/data/astroSeoMeta'
+import { ZODIAC_PROFILE_H1, ZODIAC_PROFILE_META } from '@core/data/astroSeoMeta'
 import { ZODIAC_SIGNS, getRulerSymbol, getZodiacSign } from '@core/data/zodiacSigns'
 import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { CompatWheel, CtaFeatures, FactTiles, Glyph, IconTile, Medallion, SignBadge, cardClass, chipClass, labelCapsClass } from '@/features/astro/lumen'
@@ -22,12 +26,14 @@ import { MonthlyHoroscopeLink } from '@/features/astro/monthly/ui'
 import { YearlyHoroscopeLink } from '@/features/astro/yearly/ui'
 import { SignNav } from '@/features/astro/zodiac/SignNav'
 import { WESTERN_TINTS } from '@/features/astro/zodiac/tints'
+import { codeContentModified, newestDate } from '@/features/sitemap/contentDates'
 import { getTranslator } from '@/i18n/server'
 import { WESTERN_SIGNS, type WesternSign } from '@/routes/astro'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { JsonLd, article } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
+import { readLongform } from '@/server/markdown'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CtaPanel, PageHeader, PageSection, SectionTitle } from '@/ui/page'
@@ -51,11 +57,16 @@ async function load(locale: Locale, sign: WesternSign) {
   const { t } = await getTranslator(locale)
   const name = t(`zodiac.${sign}`)
   const summary = t(`zodiac.profile.${sign}.summary`)
+  // en/es/fr/it/tr: the long profile (content/pages/<lang>/zodiac-<sign>.md) brings its own
+  // title and description. German keeps the template; its Markdown is an essay whose front
+  // matter describes the essay, not the page.
+  const profile = (await readLongform('pages', locale, `zodiac-${sign}`))?.meta
+  const own = profile?.seoTitle && profile.metaDescription ? profile : null
   return {
     name,
     summary,
-    title: ZODIAC_PROFILE_META[locale].title(name),
-    description: `${t('zodiac.meta.description')} ${name}: ${summary}. ${ZODIAC_PROFILE_META[locale].tail}`,
+    title: own?.seoTitle ?? ZODIAC_PROFILE_META[locale].title(name),
+    description: own?.metaDescription ?? `${t('zodiac.meta.description')} ${name}: ${summary}. ${ZODIAC_PROFILE_META[locale].tail}`,
   }
 }
 
@@ -120,8 +131,8 @@ export default async function ZodiacSignPage(props: Props) {
       <article className="pb-6">
         <PageHeader
           eyebrow={t('zodiac.overview.badge')}
-          title={locale === 'de' ? `Sternzeichen ${name}` : name}
-          titleClassName={locale === 'de' ? 'sm:text-[3.6rem] lg:text-[4.4rem]' : 'sm:text-[4.4rem] lg:text-[5.4rem]'}
+          title={ZODIAC_PROFILE_H1[locale](name)}
+          titleClassName={locale === 'de' ? 'sm:text-[3.6rem] lg:text-[4.4rem]' : 'text-[2.4rem] sm:text-[3.2rem] lg:text-[3.8rem]'}
           intro={<p className="font-serif text-[1.45rem] italic leading-snug text-ink-muted sm:text-[1.75rem]">{summary}</p>}
           actions={
             <>
@@ -315,7 +326,7 @@ export default async function ZodiacSignPage(props: Props) {
           locale,
           image: astroOgImage('western', name).url,
           datePublished: SIGN_PROFILES_PUBLISHED,
-          dateModified: SIGN_PROFILES_MODIFIED,
+          dateModified: new Date(newestDate(SIGN_PROFILES_MODIFIED.toISOString(), codeContentModified({ key: 'westernSign' }, locale))!),
           section: t('nav.astrology.westernSigns'),
         })}
       />

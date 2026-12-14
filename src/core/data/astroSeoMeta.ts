@@ -38,6 +38,21 @@ export const ZODIAC_PROFILE_META: Record<
   },
 }
 
+/**
+ * H1 of the western sign profile: the search term of each market ("koç burcu özellikleri",
+ * "aries traits", "características de aries", "caractéristiques bélier", "caratteristiche
+ * ariete"). German keeps "Sternzeichen Widder". The per-sign <title> and meta description of
+ * en/es/fr/it/tr come from the profile's Markdown front matter (content/pages/<lang>/zodiac-<sign>.md).
+ */
+export const ZODIAC_PROFILE_H1: Record<Language, (sign: string) => string> = {
+  de: (s) => `Sternzeichen ${s}`,
+  en: (s) => `${s}: Traits, Love & Compatibility`,
+  es: (s) => `${s}: características, amor y compatibilidad`,
+  fr: (s) => `${s} : caractéristiques, amour et compatibilité`,
+  it: (s) => `${s}: caratteristiche, amore e affinità`,
+  tr: (s) => `${s} Burcu Özellikleri: Kadını, Erkeği ve Uyumu`,
+}
+
 export const CHINESE_SIGN_META: Record<
   Language,
   { title: (animal: string) => string; description: (animal: string, years: string) => string }

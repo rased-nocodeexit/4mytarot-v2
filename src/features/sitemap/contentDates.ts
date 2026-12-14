@@ -75,6 +75,12 @@ export const CONTENT_RELEASES: readonly Release[] = [
   { date: SUIT_NAMES_DATE, locales: ['fr'], keys: ['tarotGroup', 'guideCombinationsGroup'], groups: ['pentacles', 'minor', 'court'], note: 'content/suit-names: Deniers cards and suit text' },
   { date: SUIT_NAMES_DATE, locales: ['es', 'fr'], keys: ['dailyCard'], note: 'content/suit-names: content/pages/<lang>/tageskarte.md' },
   { date: SUIT_NAMES_DATE, locales: ['fr'], keys: ['reading'], note: 'content/suit-names: content/pages/fr/legung.md' },
+  {
+    date: '2026-12-14',
+    locales: NON_GERMAN,
+    keys: ['westernSign'],
+    note: 'seo/sign-profiles: long sign profiles (content/pages/<lang>/zodiac-<sign>.md), keyword H1, own title and description',
+  },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */

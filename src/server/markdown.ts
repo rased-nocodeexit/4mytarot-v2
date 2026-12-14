@@ -2,6 +2,7 @@ import 'server-only'
 import { cacheLife } from 'next/cache'
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
+import { parseFrontMatter } from '@core/utils/frontMatter'
 import { markdownToHtml } from '@core/utils/markdownHtml'
 
 /**
@@ -16,17 +17,6 @@ export interface Longform {
 }
 
 const ROOT = join(process.cwd(), 'content')
-
-export function parseFrontMatter(source: string): { meta: Record<string, string>; body: string } {
-  const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/)
-  if (!match) return { meta: {}, body: source }
-  const meta: Record<string, string> = {}
-  for (const line of match[1].split(/\r?\n/)) {
-    const kv = line.match(/^(\w+):\s*(.*)$/)
-    if (kv) meta[kv[1]] = kv[2].replace(/^["']|["']$/g, '')
-  }
-  return { meta, body: source.slice(match[0].length) }
-}
 
 export async function readLongform(kind: 'cards' | 'guides' | 'pages' | 'article-fixes', locale: string, name: string): Promise<Longform | null> {
   'use cache'
