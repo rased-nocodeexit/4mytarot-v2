@@ -20,7 +20,7 @@ If you ask how someone feels about you and draw The Star, the card speaks of ten
 
 Reversed, The Star may point to someone who feels hopeful about you but doubts themselves, or whose old disappointments make it hard to believe something good could last. Read this as an emotional tendency, not as certain knowledge; the person's own words and actions remain the clearest answer.
 
-## The Star: yes or no?
+## The Star in yes-or-no questions: the full reading
 
 **Yes** – The Star gives a hopeful yes, the kind that grows over time rather than arriving with fireworks. It supports plans built on genuine wishes and a fresh start, especially after a setback. Questions like "Is it worth trying again?" or "Should I apply even though I failed last time?" are where this card shines. Reversed, the answer is still yes, but softer: the opportunity is there, and the obstacle is mostly your own doubt. You can pose your question in the [yes or no tarot](/en/yes-no-tarot/).
 

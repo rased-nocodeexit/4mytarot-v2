@@ -20,7 +20,7 @@ Tirée pour la question « que ressent cette personne pour moi ? », la Reine de
 
 Inversée, la lame suggère des émotions fortes mais embrouillées : la personne ressent peut-être beaucoup, tout en étant débordée par ses propres humeurs ou en craignant de se perdre dans le lien. Prends cela comme une piste de réflexion ; seule la personne concernée peut te dire ce qu'elle éprouve.
 
-## Reine de Coupes : oui ou non ?
+## Reine de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – la Reine de Coupes répond par un oui doux, qui vient du cœur plutôt que du calcul. Elle soutient les démarches où la bienveillance a sa place : renouer avec un proche, accueillir quelqu'un chez soi, commencer une formation dans l'accompagnement, dire enfin à quelqu'un ce que l'on ressent. Elle éclaire bien les questions comme « Puis-je me fier à mon ressenti ? » ou « Dois-je tendre la main à cette personne ? ». Inversée, le oui reste valable, mais il demande une vérification : réponds-tu oui pour toi, ou pour éviter de décevoir quelqu'un ? Pour poser ta propre question, essaie le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 

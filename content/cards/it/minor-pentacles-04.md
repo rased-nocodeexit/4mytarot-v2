@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e appare il Quattro di Denari, la carta tende
 
 Rovesciata, la carta può indicare qualcuno che sta imparando a fidarsi e ad allentare il controllo, oppure una persona confusa tra il desiderio di trattenerti e quello di lasciarti spazio. Leggila come una tendenza, non come una certezza: solo un dialogo sincero ti dirà cosa c'è davvero.
 
-## Quattro di Denari: sì o no?
+## Quattro di Denari nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Quattro di Denari non spinge né frena con decisione, perché tutto dipende da che cosa la domanda ti chiede di fare. Se si tratta di conservare, risparmiare o proteggere ciò che hai, la carta è dalla tua parte; se invece richiede di aprirti, rischiare o condividere, la sua chiusura pesa sul risultato. Funziona bene per domande come "Conviene tenere questo appartamento?" o "Devo aspettare prima di investire?". Rovesciata, il forse si sposta verso il lasciar andare. Puoi provare con la tua domanda nei [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Dieci di Bastoni, la carta descr
 
 Rovesciata, la carta parla piuttosto di qualcuno che si sta liberando di pesi: può essere sollievo e desiderio di un rapporto più semplice, oppure una ritirata dagli impegni che coinvolge anche te. Usala come spunto per una domanda diretta, non come una certezza su cosa accade nel cuore dell'altro.
 
-## Dieci di Bastoni: sì o no?
+## Dieci di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **No** – il Dieci di Bastoni sconsiglia di aggiungere altro a ciò che stai già portando. La domanda nascosta dietro la carta è semplice: "Riesco a reggere anche questo?". Se la risposta onesta è no, la carta lo conferma. Funziona molto bene con domande come "Devo accettare questo incarico in più?" o "Posso dire sì a tutti questi impegni?". Rovesciata resta un no, ma è un no che libera: può riguardare un peso che sei finalmente pronto a mollare. Prova con la tua domanda nei [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

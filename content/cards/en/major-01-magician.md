@@ -20,7 +20,7 @@ Drawn for the question "what do they feel for me?", The Magician suggests focuse
 
 Reversed, the interest may be more about the game than about you: enjoying the effect they have, or keeping you curious without committing. It can also describe someone who feels drawn to you but doubts they can follow through. Read all of this as a possibility to reflect on, since only the person themselves can tell you what they feel.
 
-## The Magician: yes or no?
+## The Magician in yes-or-no questions: the full reading
 
 **Yes** – The Magician gives a confident yes, with one condition built in: the outcome depends on you acting. It answers questions about your own ability especially well, such as "Can I pull this off?", "Should I pitch my idea?" or "Should I make the first move?" The card says you already have the skills and resources; now they need to be used. Reversed, the answer remains yes, but it asks two honest questions: are you using the tools you have, and are your intentions sincere? You can try a question of your own with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

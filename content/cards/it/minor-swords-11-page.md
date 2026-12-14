@@ -20,7 +20,7 @@ Quando chiedi cosa prova qualcuno per te e peschi il Fante di Spade, la carta de
 
 Rovesciata, la carta può indicare sentimenti mescolati a sospetto: la persona è interessata ma teme di essere presa in giro, oppure mette alla prova le tue parole invece di fidarsi. Considera questa lettura come una tendenza su cui riflettere; ciò che qualcuno prova davvero può dirtelo soltanto quella persona.
 
-## Fante di Spade: sì o no?
+## Fante di Spade nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Fante di Spade non chiude e non apre la porta: ti chiede di raccogliere informazioni. È la carta di chi non ha ancora tutti i dati, quindi risponde bene a domande in cui manca un pezzo: "Accetto quell'offerta?", "Mi fido di quello che mi hanno detto?", "Rispondo subito a quel messaggio?". Il forse diventa più chiaro dopo una verifica: una telefonata, una domanda esplicita, un documento letto per intero. Rovesciato, il forse pende verso la cautela, perché qualcosa potrebbe essere stato riferito in modo impreciso. Puoi porre la tua domanda nei [tarocchi sì o no con una sola carta](/it/tarocchi-si-o-no/).
 

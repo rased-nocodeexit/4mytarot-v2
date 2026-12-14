@@ -20,7 +20,7 @@ Pour savoir ce qu'une personne éprouve, le Six de Coupes à l'endroit dessine u
 
 Inversé, le Six de Coupes suggère des sentiments davantage tournés vers le souvenir que vers la relation actuelle : la personne aime peut-être ce que vous avez été plus que ce que vous êtes. Prends cette lecture comme un repère à vérifier, non comme une vérité sur son cœur.
 
-## Six de Coupes : oui ou non ?
+## Six de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Six de Coupes répond oui, avec douceur. La carte montre un don offert de bon cœur : elle soutient les démarches de réconciliation, de réconfort et de retour aux sources. Elle répond particulièrement bien aux questions liées au passé : « Dois-je reprendre contact avec cette amie perdue de vue ? », « Est-ce une bonne idée de retourner vivre dans ma région d'origine ? », « Faut-il me remettre au piano ? ». Inversée, la réponse reste un oui, à condition de ne pas vouloir recréer le passé à l'identique. Tu peux poser ta question au [tarot oui ou non sans inscription](/fr/tarot-oui-non/).
 

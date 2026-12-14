@@ -20,7 +20,7 @@ Si tu te demandes ce que l'autre ressent, le Page de Coupes décrit des sentimen
 
 Inversée, la carte peut décrire une personne qui ressent beaucoup mais se ferme par peur d'être blessée, ou dont les émotions changent vite d'un jour à l'autre. Garde ces lectures comme des pistes de réflexion ; la seule manière de connaître vraiment ses sentiments reste de lui en parler.
 
-## Page de Coupes : oui ou non ?
+## Page de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Page de Coupes répond par un oui doux, celui d'un début plutôt que d'un aboutissement. Il favorise les questions sur une première étape : « dois-je lui envoyer ce message ? », « puis-je me lancer dans ce cours de dessin ? », « faut-il répondre à cette invitation ? ». C'est le oui de la curiosité et de l'ouverture, à condition d'avancer avec sincérité. Inversé, la réponse reste un oui, mais elle demande plus de maturité : vérifie que tu n'agis pas sur un coup d'émotion. Pour poser ta propre question, utilise le [tarot oui ou non en ligne](/fr/tarot-oui-non/).
 

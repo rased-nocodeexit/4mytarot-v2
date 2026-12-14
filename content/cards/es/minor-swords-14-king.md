@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece el Rey de Espadas, la cart
 
 Invertido, puede señalar sentimientos que se racionalizan hasta quedar ocultos, distancia o una necesidad de tener el control del vínculo. Sirve como punto de partida para reflexionar, no como información segura sobre otra persona; lo que alguien siente solo puede contarlo esa persona.
 
-## Rey de Espadas: ¿sí o no?
+## Rey de Espadas en preguntas de sí o no: la interpretación completa
 
 **Quizás** – el Rey de Espadas no dicta sentencia hasta haber oído todos los argumentos. Su quizás significa: depende de lo que digan los hechos, no de lo que desees. Responde especialmente bien a preguntas en las que hay que valorar condiciones, como «¿Firmo este acuerdo?» o «¿Acepto la propuesta tal como está?». Si los términos son claros y justos, la balanza se inclina a favor; si hay letra pequeña sin leer, todavía no. Invertido, el quizás pide desconfiar de quien te presiona con autoridad. Haz tu consulta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 

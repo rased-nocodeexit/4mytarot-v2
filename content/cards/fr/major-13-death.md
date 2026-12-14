@@ -20,7 +20,7 @@ Quand La Mort sort à la question « que ressent-il ou elle pour moi ? », la r�
 
 Inversée, La Mort suggère plutôt des émotions figées : la personne s'accroche à une image ancienne de la relation, ou n'ose pas reconnaître que ses sentiments ont évolué. Vois cela comme une piste de réflexion et non comme une lecture de ses pensées. Seul un échange sincère peut te dire ce qu'elle ressent.
 
-## La Mort : oui ou non ?
+## La Mort dans les questions oui ou non : l'interprétation complète
 
 **Non** – La Mort penche vers le non, car elle décrit une étape qui se termine plutôt qu'une porte qui s'ouvre. Si tu demandes « Est-ce que ça va reprendre comme avant ? », la carte répond clairement que l'« avant » ne reviendra pas sous cette forme. Ce non n'a rien de menaçant : il invite à formuler une nouvelle question, tournée vers ce qui commence. Inversée, la réponse reste non, avec une nuance : c'est peut-être ta résistance qui retarde le changement. Pour poser ta propre question, utilise le [tarot oui ou non en ligne](/fr/tarot-oui-non/).
 

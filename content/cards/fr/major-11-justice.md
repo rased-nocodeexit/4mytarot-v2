@@ -20,7 +20,7 @@ Si tu poses la question « Que ressent cette personne pour moi ? » et que La Ju
 
 Inversée, la carte peut évoquer une personne qui se sent traitée injustement, garde une rancune ou hésite parce qu'elle a l'impression de donner plus qu'elle ne reçoit. Considère ces pistes comme une tendance qui t'aide à réfléchir, et non comme une lecture fiable de ce qui se passe chez l'autre. Une discussion honnête reste la meilleure source.
 
-## La Justice : oui ou non ?
+## La Justice dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – La Justice ne donne pas de réponse automatique, parce que tout dépend des faits. Sa balance est en équilibre : le résultat penchera du côté que tes actes et les circonstances réelles feront pencher. Elle répond bien aux questions où l'on peut vérifier quelque chose, comme « Ai-je tous les éléments pour signer ce contrat ? » ou « Ma demande est-elle raisonnable ? ». Inversée, la carte reste un peut-être, mais elle signale souvent une information manquante ou un point que tu évites de regarder. Formule une question claire et tire une carte dans le [tarot oui ou non](/fr/tarot-oui-non/).
 

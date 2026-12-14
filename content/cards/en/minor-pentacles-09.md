@@ -20,7 +20,7 @@ Drawn for "what do they feel for me?", the Nine of Pentacles often describes som
 
 Reversed, the card can suggest someone who is comfortable alone and unsure about making room for another person, or who feels they must prove their worth before they can commit. These are tendencies to consider, not conclusions about another person's inner life. If it matters to you, ask them how they see things.
 
-## Nine of Pentacles: yes or no?
+## Nine of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Nine of Pentacles answers with a confident yes. The woman in the vineyard has already built what she needed, so the card favors questions about investing in yourself, enjoying a reward, becoming more independent or trusting the results of past work. "Should I treat myself to this trip?", "Am I ready to work for myself?" or "Is it time to live on my own?" all fit it well. Reversed, the yes stays, but ask whether the choice truly serves your wellbeing or is mostly about appearances. Ask your own question in the [one-card yes or no tarot](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Siete de Bastos, la carta s
 
 Invertida, la carta puede indicar agotamiento: le importas, pero siente que la lucha por la relación le supera y se plantea si merece la pena. Interprétalo como una tendencia para reflexionar, no como una lectura segura de su mente; para conocer sus sentimientos, lo más claro es preguntarle.
 
-## Siete de Bastos: ¿sí o no?
+## Siete de Bastos en preguntas de sí o no: la interpretación completa
 
 **Quizás**. El Siete de Bastos no da una respuesta cerrada, porque el resultado depende de lo que tú hagas. La carta muestra una posición que puede mantenerse, pero solo si estás dispuesto a defenderla con esfuerzo. Si tu pregunta es «¿Debo seguir con esta idea aunque mi equipo no la apoye?» o «¿Puedo conservar este puesto?», la carta te devuelve otra pregunta: ¿cuánto estás dispuesto a sostener? Invertido, el quizás se inclina hacia el cansancio y te invita a pensar si esa batalla es tuya. Si quieres contrastar tu duda con otra tirada, prueba el [tarot sí o no](/es/tarot-si-o-no/).
 

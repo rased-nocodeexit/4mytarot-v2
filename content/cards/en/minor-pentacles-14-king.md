@@ -20,7 +20,7 @@ The King of Pentacles, drawn for "how do they feel about me?", usually describes
 
 Reversed, the card can suggest feelings filtered through control or insecurity: they care, yet they may measure the relationship in terms of what they give, or hold back emotionally because they fear losing what they have built. See this as a possibility to reflect on, not as a verdict on someone else's inner life.
 
-## King of Pentacles: yes or no?
+## King of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the King of Pentacles offers a confident, stable yes. It is especially strong for questions involving money, business, property or long-term responsibility: "Should I start my own company?", "Is this a good time to negotiate my salary?", "Should we buy rather than rent?" The yes rests on discipline and experience, so it favors plans backed by numbers and patience rather than hope. Reversed, the answer still leans yes, but the card asks you to check your motives and your calculations, especially if pride or fear of losing status is involved. You can put your own question to the [one-card yes or no tarot](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Tu te demandes ce que l'autre éprouve pour toi ? Le Page de Deniers parle d'un 
 
 À l'envers, cet intérêt peut se faire hésitant ou distrait, comme si la personne ne savait pas encore ce qu'elle veut ou avait peur de mal faire. Considère ces lignes comme une tendance, jamais comme une lecture certaine des pensées d'autrui.
 
-## Page de Deniers : oui ou non ?
+## Page de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Page de Deniers répond oui, mais un oui d'apprenti : favorable aux débuts, à condition d'y mettre du travail. Il convient très bien aux questions sur une formation, une candidature ou un premier projet concret : « Dois-je m'inscrire à ce cours du soir ? », « Est-ce que je postule à ce stage ? », « Puis-je commencer à épargner pour ce projet dès maintenant ? ». Il promet un départ, pas un résultat instantané. Inversé, il garde son oui mais signale un manque de préparation ou de suivi : renseigne-toi, fais un plan, puis lance-toi. Pour tester d'autres questions, essaie le [tarot oui ou non](/fr/tarot-oui-non/).
 

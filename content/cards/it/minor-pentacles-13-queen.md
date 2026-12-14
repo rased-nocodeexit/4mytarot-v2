@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare la Regina di Denari, la carta indic
 
 Rovesciata, la carta può indicare un affetto sincero ma soffocato dalla stanchezza o dalle preoccupazioni materiali, oppure un modo di amare che rischia di diventare controllo. Usala come spunto di riflessione: per conoscere davvero i sentimenti di qualcuno serve parlarne apertamente.
 
-## Regina di Denari: sì o no?
+## Regina di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – la Regina di Denari risponde sì con calore e senso pratico. Il suo è un sì di chi ha già le risorse per sostenere la scelta: tempo, competenza, mezzi. È particolarmente favorevole per domande che riguardano casa, famiglia, cura e gestione: "Prendo un animale domestico?", "Apriamo il bed and breakfast?", "Mi occupo io della ristrutturazione?". Rovesciata, la risposta resta affermativa, ma ti chiede di valutare se hai abbastanza energia per te prima di prenderti un nuovo carico. Prova a porre la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

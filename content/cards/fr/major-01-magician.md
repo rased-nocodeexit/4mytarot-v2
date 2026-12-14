@@ -20,7 +20,7 @@ Quand Le Magicien répond à la question « que ressent-on pour moi ? », il dé
 
 Inversée, la carte évoque des sentiments plus calculés ou plus confus : la personne joue peut-être un rôle, ou n'ose pas montrer ce qu'elle éprouve. Considère ces nuances comme des pistes de réflexion, pas comme une lecture de ses pensées ; le dialogue direct reste ta meilleure source.
 
-## Le Magicien : oui ou non ?
+## Le Magicien dans les questions oui ou non : l'interprétation complète
 
 **Oui** – Le Magicien donne un oui actif. Sa réponse suppose que tu fasses ta part : les ressources sont là, encore faut-il les mettre en mouvement. C'est une carte idéale pour les questions du type « Suis-je capable de mener ce projet ? », « Dois-je envoyer ma candidature ? » ou « Est-ce le bon moment pour présenter mon idée ? ». Inversée, elle maintient le oui mais signale un piège possible : un plan qui repose sur l'apparence, une compétence surestimée, un détail technique négligé. Vérifie tes outils avant de te lancer. Pose ta question dans le [tarot oui ou non avec une seule carte](/fr/tarot-oui-non/).
 

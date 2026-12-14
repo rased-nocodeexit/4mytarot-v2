@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Re di Bastoni, la carta suggeris
 
 Rovesciata, la carta può indicare un affetto mescolato al bisogno di controllo, oppure un interesse che si raffredda quando non si sente ammirata o seguita. Può anche descrivere impazienza: vorrebbe che le cose andassero più veloci. Tieni conto che si tratta di tendenze su cui riflettere; ciò che prova davvero qualcuno lo scopri solo chiedendoglielo.
 
-## Re di Bastoni: sì o no?
+## Re di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Re di Bastoni risponde sì, ma è un sì che ti mette al timone. Non promette che le cose si sistemeranno da sole: dice che hai la visione e l'energia per farle accadere, se ti prendi la responsabilità. Funziona molto bene con domande come "Accetto il ruolo di responsabile del team?" o "Mi propongo per guidare questo progetto?". Rovesciata la risposta resta affermativa, ma ti chiede di ascoltare chi lavora con te prima di partire. Fai la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

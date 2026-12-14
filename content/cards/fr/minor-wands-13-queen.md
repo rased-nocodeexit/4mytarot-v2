@@ -20,7 +20,7 @@ Quand tu poses la question « que ressent cette personne pour moi ? », la Reine
 
 Inversée, la carte peut indiquer des sentiments mêlés de jalousie, d'orgueil blessé ou d'insécurité : la personne tient à toi mais se sent menacée ou peu reconnue. Prends ces indications comme matière à réflexion, pas comme une connaissance sûre de ses pensées.
 
-## Reine de Bâtons : oui ou non ?
+## Reine de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – la Reine de Bâtons répond par un oui assuré, surtout lorsque la question demande de te montrer. « Dois-je me présenter pour ce poste à responsabilité ? », « Faut-il organiser cet événement moi-même ? », « Est-ce que je fais le premier pas ? » : la carte encourage à prendre ta place. Inversée, elle reste favorable, à une condition : agir parce que tu y crois, non pour obtenir l'approbation des autres. Tu peux tester une autre question avec le [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

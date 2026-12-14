@@ -20,7 +20,7 @@ Cuando la pregunta es «¿qué siente por mí?» y sale La Emperatriz, la carta 
 
 Invertida, la carta puede indicar un cariño que existe pero se mezcla con cansancio, o un deseo de cuidar que se vuelve posesivo. Léelo como una tendencia que te ayuda a reflexionar, no como certeza sobre otra mente; lo que alguien siente de verdad solo lo puede contar esa persona.
 
-## La Emperatriz: ¿sí o no?
+## La Emperatriz en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Emperatriz da un sí fértil: lo que preguntas tiene condiciones para crecer, siempre que le des tiempo y cuidado. Encaja especialmente con preguntas sobre proyectos creativos, hogar o vínculos: «¿Me mudo a una casa con jardín?», «¿Empiezo a vender lo que hago a mano?», «¿Damos el paso de vivir juntos?». Invertida, sigue siendo un sí, pero pide revisar si te estás cuidando lo suficiente para sostener lo que quieres empezar. No es la mejor carta para preguntas de plazos inmediatos: su sí madura despacio. Haz tu pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
 

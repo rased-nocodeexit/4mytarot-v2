@@ -20,7 +20,7 @@ Con el Cinco de Copas como respuesta a «¿qué siente por mí?», la carta suel
 
 Invertida, la carta apunta a sentimientos que empiezan a aclararse: el arrepentimiento puede transformarse en ganas de reparar, o la tristeza en una mirada más serena. Recuerda que esto es una lectura de tendencias para reflexionar; lo que alguien vive por dentro solo puede contarlo esa persona.
 
-## Cinco de Copas: ¿sí o no?
+## Cinco de Copas en preguntas de sí o no: la interpretación completa
 
 **No**. El Cinco de Copas tiende al no porque la escena gira en torno a lo que se ha derramado: la energía está puesta en una pérdida y no en un comienzo. Es una respuesta especialmente clara para preguntas que intentan recuperar algo tal como era, como «¿Vuelvo a intentarlo exactamente igual?» o «¿Insisto en este proyecto que ya fracasó dos veces?». Invertida, el no se suaviza: sigue sin apoyar lo que pierdes, pero señala que detrás de ti hay otras opciones que todavía no has mirado. Puedes consultar otra pregunta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

@@ -71,8 +71,8 @@ export function relatedCardIds(cardId: number, count = 4): number[] {
  * <title> of a lexicon entry. Built around the query people type ("Der Turm Tarot
  * Bedeutung") and the sections the page really has (see cardMeaningSections.ts).
  */
-export function lexiconPageTitle(language: Language, card: string): string {
-  return lexiconTitle(language, card)
+export function lexiconPageTitle(language: Language, card: string, cardId?: number): string {
+  return lexiconTitle(language, card, cardId)
 }
 
 // ── Localized labels ────────────────────────────────────────────────────────

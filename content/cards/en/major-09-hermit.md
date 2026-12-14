@@ -20,7 +20,7 @@ When The Hermit appears for "what do they feel for me?", the feelings are likely
 
 Reversed, the quiet can harden into withdrawal. The person might feel lonely even when close to you, or shut their feelings away because opening up feels risky. Hold this lightly, as one possible way of seeing things. Patience and a gentle, direct question will usually show you more than guessing at their silence.
 
-## The Hermit: yes or no?
+## The Hermit in yes-or-no questions: the full reading
 
 **Maybe** – The Hermit neither blocks nor pushes. Its lantern lights only a few steps ahead, and that is the honest answer to your question: right now, there is not enough clarity for a firm yes or no. The card works well for timing questions, such as "Is now the moment to change jobs?" or "Should I reply today?", and its advice is to step back, gather information and listen to yourself first. Reversed, the maybe remains, with a hint that you are either avoiding the question or overthinking it. Ask again later with the [yes or no tarot](/en/yes-no-tarot/).
 

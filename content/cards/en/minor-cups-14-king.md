@@ -20,7 +20,7 @@ If you draw the King of Cups when you ask "what do they feel for me?", the card 
 
 Reversed, the card often suggests feelings that are real but held back or tangled with self-protection: they care, yet they keep the conversation polite and the deeper material locked away. Take this as a mirror for your own observations, not as a report from inside someone else's head.
 
-## King of Cups: yes or no?
+## King of Cups in yes-or-no questions: the full reading
 
 **Yes** – the King of Cups gives a calm, grown-up yes. It favors questions where emotional judgement matters more than speed: "Should I offer to mediate between my friends?", "Is it a good time to talk to my partner about moving in together?", "Can I trust my sense that this job suits me?" The yes rests on maturity, so it works best when you act from a settled state rather than in the heat of a moment. Reversed, the answer leans the same way but asks you to check your motives first: are you agreeing to keep the peace, or because you truly want it? You can put your own question to the [one-card yes or no tarot](/en/yes-no-tarot/).
 

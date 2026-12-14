@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Nove di Denari, la carta tende a
 
 Rovesciata, la carta può indicare un affetto frenato dalla paura di perdere la propria libertà, oppure un interesse in cui contano più le apparenze che l'intimità. Ricorda però che si tratta di tendenze su cui riflettere: ciò che una persona prova davvero lo sai solo parlandole.
 
-## Nove di Denari: sì o no?
+## Nove di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Nove di Denari risponde sì, e lo fa con la sicurezza di chi ha già fatto la sua parte. È un sì costruito sul merito, non sulla fortuna: indica che le risorse, l'esperienza e la disciplina per ottenere ciò che chiedi ci sono già. Funziona bene con domande come "Posso permettermi di andare a vivere da solo?", "Mi concedo questo corso?" o "Accetto un lavoro più autonomo?". Rovesciata, la risposta resta affermativa, ma ti chiede di controllare che la scelta non nasca dal bisogno di dimostrare qualcosa a qualcuno. Puoi porre la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

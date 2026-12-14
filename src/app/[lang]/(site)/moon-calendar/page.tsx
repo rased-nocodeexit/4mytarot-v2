@@ -25,6 +25,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CtaPanel, PageHeader, PageSection } from '@/ui/page'
 import { ButtonLink, Container, Faq } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -193,6 +194,7 @@ export default async function MoonCalendarPage(props: Props) {
         <Faq items={c.faq} />
       </PageSection>
 
+      <ContextLinks locale={locale} set="tools" />
       <PageSection id="related" title={copy.related.title}>
         <RelatedLinks locale={locale} exclude="moonCalendar" />
       </PageSection>

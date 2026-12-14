@@ -20,7 +20,7 @@ When you ask "what do they feel for me?" and draw the Eight of Wands, the card p
 
 Reversed, the card can suggest that their feelings are there but scattered, perhaps because they are stretched thin, or that a strong initial rush is cooling down. Take this as a tendency to reflect on, not as a window into another person's mind. Talking openly is still the only reliable way to know.
 
-## Eight of Wands: yes or no?
+## Eight of Wands in yes-or-no questions: the full reading
 
 **Yes**. The Eight of Wands gives a quick yes. The staves are already in flight, so the matter behind your question is often moving faster than you think, and the card suits questions with a time element: "Will I hear back soon?", "Should I send the message now?" or "Is it the right moment to launch?" Reversed, the yes holds, but expect a delay, a misunderstanding or a need to refocus before things land. If you want to check a second question, use the [yes or no tarot with one card](/en/yes-no-tarot/).
 

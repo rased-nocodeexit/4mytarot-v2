@@ -20,7 +20,7 @@ When you ask what someone feels for you and draw the Six of Cups, the answer usu
 
 Reversed, those feelings may be tangled up with nostalgia that is more about an earlier time than about you now, or with old hurts that still color how they see you. Read this as a tendency to reflect on, not a fact about another person's heart; asking them is the only way to know for sure.
 
-## Six of Cups: yes or no?
+## Six of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Six of Cups leans towards yes, with a gentle and kind energy. It is especially encouraging for questions linked to your roots or your history: "Should I visit my hometown?", "Should I get in touch with my old school friend?", "Is it a good idea to go back to a hobby I loved?" Reversed, the yes remains, but check whether you want the thing itself or the memory of it. Going back works best when you do not expect everything to be as it was. For your own question, try the [yes or no tarot](/en/yes-no-tarot/).
 

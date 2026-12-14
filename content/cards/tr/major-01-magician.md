@@ -20,7 +20,7 @@ Bekârsan kart, kendini olduğundan farklı gösterdiğin tanışmalara işaret 
 
 Ters çıktığında tablo karışır. İlgi olabilir, ama bu kişi niyetini net göstermiyor, sözleri ile davranışları birbirini tutmuyor olabilir. Bunu bir hüküm olarak değil, gözlemlerin için bir ipucu olarak al. Bir başkasının iç dünyasını en iyi, onunla yapacağın dürüst bir konuşma aydınlatır.
 
-## Büyücü: evet mi hayır mı?
+## Büyücü evet-hayır sorularında: ayrıntılı yorum
 
 **Evet** – Büyücü, gereken araçların zaten elinde olduğu sorulara güçlü bir evet verir. Masadaki dört nesne bunu anlatır: başlamak için bir şeyin eksik değil, odaklanman yeter. "Bu sunumu ben mi yapmalıyım?" ya da "Kendi işimi kurmayı deneyeyim mi?" gibi, senin harekete geçmene bağlı sorulara özellikle iyi cevap verir. Ters geldiğinde de cevap evettir, ancak niyetini ve yöntemini gözden geçirmen istenir: Bu plan gerçekten senin mi, yoksa birini etkilemek için mi? Sorunu [evet hayır tarot](/tr/evet-hayir-tarot/) aracında tek kartla sorabilirsin.
 

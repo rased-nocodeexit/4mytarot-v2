@@ -20,7 +20,7 @@ Quando chiedi cosa prova qualcuno per te e peschi il Due di Denari, la carta des
 
 Rovesciata, la carta può indicare ambivalenza: la persona oscilla tra il desiderio di avvicinarsi e la paura di perdere libertà, oppure si sente sopraffatta e rimanda ogni scelta. Prendi questa lettura come una tendenza su cui riflettere; ciò che l'altro sente davvero puoi saperlo solo chiedendoglielo.
 
-## Due di Denari: sì o no?
+## Due di Denari nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Due di Denari tiene due monete in aria, e anche la risposta oscilla. Il forse dipende dalla tua capacità di fare spazio: se puoi aggiungere qualcosa senza far cadere il resto, tende al sì; se sei già al limite, chiede di rinunciare a qualcosa prima. Risponde bene a domande di gestione: "Riesco a seguire due progetti insieme?", "Accetto un secondo lavoro?", "Posso permettermi questa spesa adesso?". Rovesciato, il forse si fa più cauto, perché l'equilibrio è già fragile. Puoi porre la tua domanda nei [tarocchi sì o no con una carta](/it/tarocchi-si-o-no/).
 

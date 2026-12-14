@@ -20,7 +20,7 @@ Quand la question est « que ressent cette personne pour moi ? », la Reine d'É
 
 Inversée, la carte peut indiquer une personne qui se protège derrière la distance, peut-être parce qu'elle a été blessée, ou dont les sentiments sont mêlés de reproches non exprimés. Lis cela comme une piste de réflexion : ce que quelqu'un éprouve vraiment ne se découvre qu'en lui parlant.
 
-## Reine d'Épées : oui ou non ?
+## Reine d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – la Reine d'Épées ne répond pas sur la foi d'un espoir ; elle veut d'abord les faits. Sa réponse devient un oui si, après examen honnête, les éléments vont dans ce sens, et un non si tu te racontes une histoire. Elle convient bien aux questions où il faut séparer le cœur des faits : « Dois-je accepter cette offre malgré mes doutes ? », « Est-ce que je relance cette personne ? ». Inversée, elle avertit que la rancune ou l'orgueil biaisent ton jugement : mieux vaut attendre d'avoir l'esprit apaisé. Pour une autre question, utilise le [tarot oui ou non](/fr/tarot-oui-non/).
 

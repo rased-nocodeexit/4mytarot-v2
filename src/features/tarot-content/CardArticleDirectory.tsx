@@ -10,17 +10,25 @@ import { CardArt, PageSection, h3Class, panelClass } from '@/ui/page'
 import { QUIET_LINK, TABLE_HEAD } from './ui'
 
 /**
- * Every card × every life area as plain links, grouped by suit (v1 CardArticleDirectory):
- * the hub that makes all 312 card articles and 78 lexicon entries per language reachable
- * in one click. One collapsible table per suit (native <details>; the Major Arcana open), so
- * the page stays short while every link is in the HTML.
+ * Every card with its lexicon entry and its indexable life-area articles, grouped by suit (v1
+ * CardArticleDirectory). One collapsible table per suit (native <details>; the Major Arcana
+ * open), so the page stays short while every link is in the HTML.
+ *
+ * Only indexable articles are linked (SEO audit 2026-12-14, C2): the career, decision and
+ * spirituality articles are noindex in most languages, and this hub sent about 235 of its 312
+ * links to them. A life area gets a column only when at least one of its articles is
+ * indexable in this language; the other areas are named under the tables without links (each
+ * card's own page still links them).
  */
 export async function CardArticleDirectory({ locale }: { locale: Locale }) {
   const [lexicon, articles, cards] = await Promise.all([listLexicon(locale), listCardArticles(locale), loadCards(locale)])
   const L = CARD_LINK_LABELS[locale]
   const contexts = CONTEXT_LABELS[locale]
   const lexiconHref = new Map(lexicon.map((e) => [e.cardId, href(locale, { key: 'lexiconEntry', slug: e.slug })]))
-  const article = new Map(articles.map((a) => [`${a.cardId}:${a.context}`, { href: href(locale, { key: 'cardArticle', slug: a.slug }), title: a.title }]))
+  const indexable = articles.filter((a) => a.indexable)
+  const article = new Map(indexable.map((a) => [`${a.cardId}:${a.context}`, { href: href(locale, { key: 'cardArticle', slug: a.slug }), title: a.title }]))
+  const shown = CARD_CONTEXTS.filter((c) => indexable.some((a) => a.context === c))
+  const hidden = CARD_CONTEXTS.filter((c) => !shown.includes(c) && articles.some((a) => a.context === c))
 
   return (
     <PageSection id="card-directory" title={L.allCardArticles}>
@@ -45,13 +53,13 @@ export async function CardArticleDirectory({ locale }: { locale: Locale }) {
                 </span>
               </summary>
               <div className="overflow-x-auto border-t border-line">
-                <table className="w-full min-w-[44rem] text-sm">
+                <table className={cn('w-full text-sm', shown.length > 2 && 'min-w-[44rem]')}>
                   <thead>
                     <tr className={TABLE_HEAD}>
                       <th scope="col" className="px-5 py-3 font-bold sm:px-6">
                         {L.lexicon}
                       </th>
-                      {CARD_CONTEXTS.map((c) => (
+                      {shown.map((c) => (
                         <th key={c} scope="col" className="px-5 py-3 font-bold">
                           {contexts[c]}
                         </th>
@@ -73,7 +81,7 @@ export async function CardArticleDirectory({ locale }: { locale: Locale }) {
                               name
                             )}
                           </th>
-                          {CARD_CONTEXTS.map((c) => {
+                          {shown.map((c) => {
                             const hit = article.get(`${id}:${c}`)
                             return (
                               <td key={c} className="px-5 py-2.5">
@@ -95,6 +103,19 @@ export async function CardArticleDirectory({ locale }: { locale: Locale }) {
           )
         })}
       </div>
+      {hidden.length ? <p className="mt-5 text-sm leading-relaxed text-ink-muted">{OTHER_AREAS[locale](hidden.map((c) => contexts[c]))}</p> : null}
     </PageSection>
   )
+}
+
+const list = (items: string[], and: string) => (items.length > 1 ? `${items.slice(0, -1).join(', ')} ${and} ${items[items.length - 1]}` : items[0] ?? '')
+
+/** The life areas without an indexable article, named without links. */
+const OTHER_AREAS: Record<Locale, (areas: string[]) => string> = {
+  de: (a) => `${list(a, 'und')}: Diese Deutungen jeder Karte findest du auf ihrer Lexikon- und Liebesseite.`,
+  en: (a) => `${list(a, 'and')}: each card's lexicon and love page links these readings.`,
+  es: (a) => `${list(a, 'y')}: estas interpretaciones de cada carta están enlazadas desde su página del léxico y de amor.`,
+  it: (a) => `${list(a, 'e')}: queste interpretazioni di ogni carta sono collegate dalla sua pagina del lessico e dell’amore.`,
+  fr: (a) => `${list(a, 'et')} : ces interprétations de chaque carte sont reliées depuis sa page du lexique et sa page amour.`,
+  tr: (a) => `${list(a, 've')}: her kartın bu yorumlarına sözlük ve aşk sayfasından ulaşabilirsin.`,
 }

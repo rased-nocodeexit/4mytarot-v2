@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale el Seis de Bastos, la carta s
 
 Invertida, la carta puede indicar inseguridad: quizá teme no estar a tu altura o necesita más señales de tu interés de las que recibe. Tómalo como una tendencia que te ayude a reflexionar, no como una certeza; lo que alguien siente solo puede decírtelo esa persona.
 
-## Seis de Bastos: ¿sí o no?
+## Seis de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Seis de Bastos da un sí claro y con buena noticia incluida. Su imagen es literalmente la de alguien que vuelve con el premio, así que la carta apoya preguntas sobre resultados: «¿Aprobaré el examen si mantengo este ritmo?», «¿Tiene opciones mi candidatura?» o «¿Merece la pena presentar mi proyecto al concurso?». El sí descansa en el trabajo previo; la carta no regala la victoria, la reconoce. Invertido, la respuesta sigue siendo sí, pero el reconocimiento puede llegar más tarde o con menos fanfarria de la que esperas. Formula tu pregunta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

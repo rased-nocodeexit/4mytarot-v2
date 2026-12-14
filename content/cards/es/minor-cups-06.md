@@ -20,7 +20,7 @@ En una pregunta sobre lo que alguien siente por ti, el Seis de Copas habla de un
 
 Invertida, la carta sugiere que el sentimiento puede estar más ligado al recuerdo que al presente: alguien que añora cómo erais antes, o que todavía tiene la cabeza en otra historia anterior. Úsalo como punto de partida para observar, no como certeza; los sentimientos de otra persona solo los conoce ella.
 
-## Seis de Copas: ¿sí o no?
+## Seis de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Seis de Copas da un sí amable, de esos que llegan con sabor a hogar. Funciona especialmente bien en preguntas que tienen historia detrás: «¿Vuelvo a mi pueblo estas Navidades?», «¿Llamo a mi amiga del colegio después de tantos años?» o «¿Retomo el piano que dejé de niña?». Invertida, la respuesta sigue siendo sí, pero con una advertencia suave: comprueba que no estás idealizando, porque lo que vuelves a buscar quizás ya no existe tal y como lo recuerdas. Puedes plantear tu duda en el [tarot de sí o no](/es/tarot-si-o-no/).
 

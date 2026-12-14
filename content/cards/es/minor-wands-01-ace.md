@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece el As de Bastos, la carta 
 
 Invertida, la carta sugiere un interés real pero frenado: quizá por miedo a dar el primer paso, por un mal momento personal o porque el entusiasmo inicial se enfría con la misma rapidez con la que apareció. Tómalo como una tendencia para pensar, no como una certeza. Lo que otra persona siente solo lo sabes de verdad cuando te lo dice.
 
-## As de Bastos: ¿sí o no?
+## As de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El As de Bastos da un sí con impulso, el de quien tiene ganas de empezar ya. En la carta alguien te ofrece la vara: la oportunidad está a mano, pero solo funciona si la tomas. Por eso responde muy bien a preguntas sobre comienzos, como «¿Abro por fin mi tienda online?», «¿Me apunto al taller de cerámica?» o «¿Le escribo yo primero?». Invertida, la respuesta sigue siendo sí, pero con una pregunta añadida: ¿tienes ahora la energía y un mínimo de plan para sostenerlo? Si esperas demasiado, el entusiasmo se puede enfriar. Puedes plantear tu propia consulta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

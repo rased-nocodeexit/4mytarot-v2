@@ -20,7 +20,7 @@ Tu as tiré Le Pendu en te demandant ce que l'autre ressent pour toi ? La carte 
 
 Inversée, la carte évoque plutôt une indécision qui sert de refuge : la personne garde la relation en attente pour ne pas avoir à choisir. Prends cela comme une tendance à méditer, pas comme une certitude. Ce que quelqu'un ressent vraiment, seule une conversation franche peut te l'apprendre.
 
-## Le Pendu : oui ou non ?
+## Le Pendu dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – Le Pendu ne tranche pas, parce que la scène elle-même montre un temps d'arrêt. La réponse dépend souvent d'une condition que tu ne remplis pas encore, ou d'un point de vue que tu n'as pas encore envisagé. Inversé, le « peut-être » reste, mais il prend valeur d'avertissement : à force d'attendre une certitude, tu risques de laisser la décision se prendre sans toi. La carte répond bien aux questions qui portent sur le moment, comme « Est-ce le bon moment pour relancer ce projet ? », et invite à reformuler la question plutôt qu'à la répéter. Tu peux poser la tienne avec le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 

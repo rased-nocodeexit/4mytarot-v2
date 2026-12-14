@@ -20,7 +20,7 @@ If you ask "what do they feel for me?" and draw the Three of Wands, the card ten
 
 Reversed, the card can suggest feelings that are real but held at a distance: they may like you and still keep their options open, or be too focused on their own projects to invest much right now. Read this as a tendency to reflect on, not as knowledge of someone else's mind. Only an open conversation tells you what they actually feel.
 
-## Three of Wands: yes or no?
+## Three of Wands in yes-or-no questions: the full reading
 
 **Yes** – the Three of Wands answers with a yes that points forward. The ships are already sailing, so what you are asking about is usually backed by preparation you have done, even if the result is not visible yet. The card answers questions about growth and reach particularly well: "Should I apply for the job abroad?", "Is it time to expand my side business?" or "Should I enrol in the course?" Reversed, it stays a yes, but a slower one: expect delays, adjust the timeline and keep going. You can put your own question to the [yes or no tarot with one card](/en/yes-no-tarot/).
 

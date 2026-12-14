@@ -20,7 +20,7 @@ Se chiedi cosa prova l'altra persona e peschi La Forza, la carta descrive sentim
 
 Rovesciata, la carta può indicare emozioni che la persona fatica a gestire: insicurezza, paura di esporsi, oppure un nervosismo che esce nei momenti sbagliati. Leggilo come una tendenza e come spunto per riflettere, non come la verità sul cuore di qualcuno. Ciò che una persona sente davvero può dirtelo soltanto lei.
 
-## La Forza: sì o no?
+## La Forza nelle domande sì o no: l'interpretazione completa
 
 **Sì**, ma è un sì paziente. La Forza sostiene la tua domanda se accetti di arrivare al risultato con costanza e calma, senza strappi. Non indica una vittoria immediata, piuttosto qualcosa che si costruisce giorno dopo giorno. Rovesciata, la risposta resta affermativa, ma ti chiede prima di ritrovare fiducia o energia: forse dubiti di te più di quanto la situazione meriti. È adatta a domande di tenuta, come "Continuo questo percorso anche se è faticoso?" o "Affronto quella conversazione difficile?". Puoi fare la tua domanda con i [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

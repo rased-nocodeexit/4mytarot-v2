@@ -20,7 +20,7 @@ Cuando preguntas por los sentimientos de alguien y aparece El Emperador, la cart
 
 Invertida, la carta puede reflejar sentimientos mezclados con necesidad de control, o una rigidez emocional que impide mostrar ternura. Tómalo como una tendencia para reflexionar y no como certeza sobre lo que piensa otra persona; eso solo lo aclara una conversación abierta.
 
-## El Emperador: ¿sí o no?
+## El Emperador en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Emperador da un sí firme, siempre que haya un plan detrás. Su respuesta se apoya en la estructura: si tienes claros los pasos, los recursos y los límites, la carta respalda tu propósito. Responde muy bien a preguntas prácticas y de compromiso: «¿Firmo el contrato?», «¿Asumo la jefatura del proyecto?», «¿Formalizamos la relación?». Invertido, el sí se mantiene, pero con un aviso: revisa si estás imponiendo tu criterio o si alguien te lo está imponiendo a ti. Puedes consultar tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

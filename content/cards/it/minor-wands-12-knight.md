@@ -20,7 +20,7 @@ Alla domanda "cosa prova per me?" il Cavaliere di Bastoni risponde con un'immagi
 
 Rovesciata, la carta suggerisce sentimenti che passano dal caldo al freddo: interesse vivo un giorno, silenzio il giorno dopo, oppure paura di sentirsi legati. Leggila come una tendenza, non come una lettura del pensiero altrui; per sapere cosa prova davvero qualcuno, serve una conversazione sincera.
 
-## Cavaliere di Bastoni: sì o no?
+## Cavaliere di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Cavaliere di Bastoni dà un sì deciso e dinamico. È la risposta di chi dice "vai, adesso", e funziona bene con domande che riguardano movimento e iniziativa: "Parto per quel viaggio?", "Mi candido anche se non mi sento del tutto pronto?", "Faccio io il primo passo?". Rovesciata la risposta resta sì, ma con una condizione: assicurati di agire perché lo vuoi davvero e non solo per sfuggire alla noia. Puoi porre la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale el Seis de Oros, la carta sue
 
 Invertida, la carta puede indicar que la persona se siente en deuda contigo o en desventaja, o que confunde el cariño con la ayuda. Tómalo como una pista para reflexionar; lo que alguien siente de verdad solo puede contártelo esa persona.
 
-## Seis de Oros: ¿sí o no?
+## Seis de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el Seis de Oros da un sí generoso, sobre todo cuando la pregunta implica dar, pedir o compartir. La balanza indica que hay recursos y voluntad de repartirlos con criterio. Responde bien a preguntas como «¿Pido ayuda a mi familia con la mudanza?», «¿Acepto esa beca?» o «¿Me ofrezco como mentor de alguien nuevo en el equipo?». Invertido, el sí se mantiene, pero conviene revisar las condiciones: qué se espera a cambio y si el trato es justo para ambas partes. Plantea tu propia pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 

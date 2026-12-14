@@ -20,7 +20,7 @@ Bekârlar için ters kart, özgüvenin bir hayal kırıklığından sonra sarsı
 
 Ters geldiğinde kart, ilginin kıskançlıkla ya da kırılmış bir gururla karıştığını gösterebilir: Kişi seni önemsiyor ama bunu kabul etmek ona zor geliyor, belki de ilk adımı senden bekliyor. Bunu bir eğilim olarak oku; birinin kalbinden geçeni en iyi o kişi anlatabilir.
 
-## Asaların Kraliçesi: evet mi hayır mı?
+## Asaların Kraliçesi evet-hayır sorularında: ayrıntılı yorum
 
 **Evet** – Asaların Kraliçesi kendinden emin ve sıcak bir evet verir. Kartın mesajı, istediğin şeyin arkasında durmaya hazır olduğundur. Özellikle görünür olmayı gerektiren sorularda bu evet güçlüdür: "Bu sunumu ben mi yapmalıyım?", "Projede öne çıkmalı mıyım?", "Duygularımı söylemeli miyim?" Ters geldiğinde cevap evet olarak kalır, ama önce kendine sor: Bu kararı kendi isteğinle mi veriyorsun, yoksa birine kendini kanıtlamak için mi? Sorunu [evet hayır tarot aracında](/tr/evet-hayir-tarot/) kendin sorabilirsin.
 

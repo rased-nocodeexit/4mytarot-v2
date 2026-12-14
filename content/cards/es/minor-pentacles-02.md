@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale el Dos de Oros, la carta suel
 
 Invertido, puede señalar sobrecarga: la persona quisiera dar más, pero no llega, y eso le genera culpa o la lleva a desaparecer un tiempo. Míralo como una pista para observar el ritmo de la relación, no como un saber seguro; lo que siente otra persona solo te lo puede aclarar ella.
 
-## Dos de Oros: ¿sí o no?
+## Dos de Oros en preguntas de sí o no: la interpretación completa
 
 **Quizás** – en el Dos de Oros las monedas suben y bajan, y la respuesta también oscila. Su quizás depende sobre todo de una cosa: si tienes margen para sumar algo más sin que se te caiga lo que ya sostienes. Por eso responde muy bien a preguntas de capacidad, como «¿Acepto este segundo trabajo?» o «¿Puedo meterme en este curso además de todo lo demás?». Si puedes reorganizar, la tendencia es favorable; si ya vas al límite, lo prudente es esperar. Invertido, el quizás pide primero aligerar. Haz tu pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 

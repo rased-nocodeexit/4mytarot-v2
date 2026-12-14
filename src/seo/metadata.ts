@@ -3,7 +3,8 @@ import { DEFAULT_LOCALE, type Locale } from '@/routes/locales'
 import { alternates as routeAlternates, href, type Route } from '@/routes/registry'
 import { OG_LOCALE, SITE_NAME, absoluteUrl } from './site'
 
-const TITLE_MAX = 65
+/** Google shows about 60 characters of a title (SEO audit 2026-12-14, M3). */
+export const TITLE_MAX = 60
 const DESCRIPTION_MAX = 160
 
 export function clamp(text: string, max: number): string {
@@ -13,13 +14,20 @@ export function clamp(text: string, max: number): string {
   return `${cut.slice(0, Math.max(cut.lastIndexOf(' '), max - 20)).replace(/[\s,;:–-]+$/, '')}…`
 }
 
+/** Every form of the brand suffix a title may end with ("| 4mytarot", "| 4mytarot.com", "– 4mytarot"). */
+const BRAND_SUFFIX = /\s*[|–-]\s*4mytarot(\.com)?\s*$/i
+
 /**
- * v1 SEOHead rule: Google cuts titles after ~60–65 characters, so a longer title loses its
- * trailing "| 4mytarot.com" brand, but the words that rank are never cut.
+ * One rule for every title: the brand suffix always reads " | 4mytarot", and a title that would
+ * pass TITLE_MAX loses the suffix. The words that rank are never cut: a title that is still too
+ * long stays whole (the title templates keep that from happening; scripts check the sitemap).
  */
 export function pageTitle(text: string): string {
   const clean = text.replace(/\s+/g, ' ').trim()
-  return clean.length > TITLE_MAX ? clean.replace(/\s*[|–-]\s*4mytarot(\.com)?\s*$/i, '') : clean
+  if (!BRAND_SUFFIX.test(clean)) return clean
+  const bare = clean.replace(BRAND_SUFFIX, '')
+  const branded = `${bare} | 4mytarot`
+  return branded.length > TITLE_MAX ? bare : branded
 }
 
 export interface PageSeo {

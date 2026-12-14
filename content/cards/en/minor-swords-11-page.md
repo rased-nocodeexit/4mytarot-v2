@@ -20,7 +20,7 @@ When you ask what someone feels for you and draw the Page of Swords, the card te
 
 Reversed, the card can point to mixed signals: they are interested but defensive, or they hide their feelings behind jokes and critical remarks. Use this as a lens for reflection; the person's own words will always tell you more than any card.
 
-## Page of Swords: yes or no?
+## Page of Swords in yes-or-no questions: the full reading
 
 **Maybe** – the Page of Swords sits in the middle because it usually means you do not yet have enough information. The card is a messenger and a researcher; it asks you to find out more before you commit. It moves towards yes for questions about learning, writing, applying or asking: "Should I sign up for the course?" or "Should I ask my manager about the open role?" It moves towards no when you are about to act on rumors or a hasty assumption. Reversed, the maybe leans more towards "check your facts first". If you have a question waiting, the [yes or no tarot](/en/yes-no-tarot/) lets you draw one card for it.
 

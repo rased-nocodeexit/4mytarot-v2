@@ -20,7 +20,7 @@ Tiré pour la question « qu'est-ce que cette personne ressent pour moi ? », l'
 
 À l'envers, l'As de Coupes laisse entendre des émotions retenues : la personne éprouve peut-être quelque chose, mais hésite à le montrer, par peur d'être blessée ou parce que le moment lui paraît mal choisi. Garde cela comme une piste de réflexion et non comme une certitude sur son cœur ; elle seule peut te dire ce qu'elle ressent.
 
-## As de Coupes : oui ou non ?
+## As de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – l'As de Coupes donne l'un des oui les plus chaleureux du jeu, surtout quand ta question touche au cœur. La coupe déborde : quelque chose demande à être accueilli plutôt que débattu. La carte éclaire bien des questions comme « Dois-je lui avouer ce que je ressens ? », « Est-ce le bon moment pour adopter un animal ? » ou « Faut-il me lancer dans ce projet qui me tient à cœur ? ». Inversée, elle garde son oui, mais un oui qui dépend de toi : il faudra d'abord lever une réserve intérieure, une peur ou une vieille blessure. Pour poser ta propre question, essaie le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 

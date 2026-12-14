@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece El Ermitaño, la carta suele d
 
 Invertida, la carta puede apuntar a un repliegue más defensivo: alguien que siente algo, pero se aleja por miedo a depender de otra persona o a mostrarse. Recuerda que esto es una tendencia para pensar, no un dato sobre lo que ocurre en el interior de nadie; la única fuente fiable es esa persona.
 
-## El Ermitaño: ¿sí o no?
+## El Ermitaño en preguntas de sí o no: la interpretación completa
 
 **Quizás**. El Ermitaño no da una respuesta inmediata, y no por indecisión, sino porque te pide mirar dentro antes de actuar. Su farol alumbra un paso cada vez: la respuesta aparecerá cuando tengas más claridad. Funciona muy bien con preguntas sobre el momento oportuno, como «¿Es ahora cuando debo dejar este trabajo?» o «¿Vuelvo a escribirle?», y lo que suele decir es que todavía no lo sabes del todo. Invertido, el quizás se inclina hacia la espera: ni aislarte ni precipitarte te dará la claridad que buscas. Si quieres preguntar otra cosa, usa el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
 

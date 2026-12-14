@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Siete de Copas, la carta su
 
 Invertida, la carta apunta a alguien que empieza a ver con más claridad: puede acercarse con intenciones concretas o, al contrario, darse cuenta de que lo que sentía era más fantasía que vínculo. Tómalo como una pista para reflexionar; lo que siente otra persona solo puede contártelo ella.
 
-## Siete de Copas: ¿sí o no?
+## Siete de Copas en preguntas de sí o no: la interpretación completa
 
 **Quizás**. El Siete de Copas no da ni un sí ni un no, porque la pregunta aún no está bien definida. Con siete copas delante, «¿me irá bien?» no tiene una sola respuesta: depende de qué copa elijas. La carta te pide reformular: en lugar de «¿encontraré trabajo?», prueba con «¿me conviene aceptar esta oferta concreta?». Invertida, el quizás se inclina hacia la claridad, porque ya distingues qué opción es real, aunque la decisión siga siendo tuya. Responde bien a preguntas sobre alternativas. Puedes plantear tu pregunta, ya más afinada, en el [tarot del sí o no con una carta](/es/tarot-si-o-no/).
 

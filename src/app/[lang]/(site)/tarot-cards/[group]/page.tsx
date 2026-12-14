@@ -2,7 +2,7 @@
  * Card-group hub (v1 TarotGroupPage): /de/tarotkarten/kelche/, /de/tarotkarten/grosse-arkana/ …
  * Intro, facts and FAQ are hand-written (tarotGroupContent); every card's meaning, reversed
  * meaning, love text and yes/no answer come from the card tables. Each card links to its
- * lexicon entry and its four life-area articles, so the hub is both a page people search
+ * lexicon entry and its indexable life-area articles, so the hub is both a page people search
  * for ("kelche tarot bedeutung") and a link hub into the card pages.
  *
  * Layout (page kit): header with three of the group's cards → facts → the at-a-glance table
@@ -53,7 +53,14 @@ async function resolveParams(props: Props): Promise<{ locale: Locale; group: Tar
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, group } = await resolveParams(props)
   const copy = TAROT_GROUP_COPY[locale][group]
-  return pageMetadata({ locale, route: { key: 'tarotGroup', group }, title: copy.title, description: copy.description })
+  // The group's own card as share image (the card OG route, as on the lexicon entries) instead of the default.
+  return pageMetadata({
+    locale,
+    route: { key: 'tarotGroup', group },
+    title: copy.title,
+    description: copy.description,
+    image: { url: `/og/card/${GROUP_CARD[group]}/`, width: 1200, height: 630, alt: copy.title },
+  })
 }
 
 /** Header art: three cards of the group (the Minor Arcana: three suits' aces). */
@@ -239,7 +246,8 @@ export default async function TarotGroupPage(props: Props) {
               {detailIds.map((id) => {
                 const c = cards.card(id)
                 const lex = lexiconHref(id)
-                const contexts = CARD_CONTEXTS.map((ctx) => ({ ctx, hit: articleLink(index, id, ctx) })).filter((x) => x.hit)
+                // Only indexable life-area articles: the hubs sent ~1,800 links to noindex ones (SEO audit 2026-12-14, C2).
+                const contexts = CARD_CONTEXTS.map((ctx) => ({ ctx, hit: articleLink(index, id, ctx) })).filter((x) => x.hit?.indexable)
                 return (
                   <section key={id} id={`card-${id}`} className={cn(panelClass, 'scroll-mt-28 overflow-hidden')}>
                     <div className="flex items-start gap-5 p-5 sm:p-6">

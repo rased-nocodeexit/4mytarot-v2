@@ -20,7 +20,7 @@ Pescato sulla domanda "cosa prova per me?", l'Otto di Spade descrive spesso una 
 
 Rovesciato, la carta suggerisce che questa persona stia iniziando a liberarsi da quei limiti e potrebbe sentirsi più pronta a esprimersi. Tieni presente che si tratta di tendenze da esplorare, non di certezze su cosa accade nel cuore di un altro. Una domanda sincera, posta con delicatezza, ti dirà di più.
 
-## Otto di Spade: sì o no?
+## Otto di Spade nelle domande sì o no: l'interpretazione completa
 
 **No** – l'Otto di Spade tende al no, ma è un no particolare: nasce dal blocco più che dalla situazione in sé. Se chiedi "Riuscirò a cambiare lavoro?" mentre ti senti senza uscita, la carta segnala che, finché vedi solo ostacoli, la strada resta chiusa. Il no riguarda il presente, non le tue possibilità future. Rovesciato, la tendenza resta negativa, però la benda si allenta e una via d'uscita comincia a farsi visibile. La carta risponde bene a domande su limiti e paure personali. Per formulare la tua domanda c'è lo strumento dei [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

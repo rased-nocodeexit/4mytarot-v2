@@ -20,7 +20,7 @@ As the answer to "what do they feel for me?", the Wheel suggests feelings in mot
 
 Reversed, the feelings may swing. Interest comes and goes, plans are made and then postponed, and the person may be unsure whether the timing is right. View this as a pattern to observe over a few weeks rather than as fixed fact. Their own words, not the card, are the only real source for what they feel.
 
-## Wheel of Fortune: yes or no?
+## Wheel of Fortune in yes-or-no questions: the full reading
 
 **Yes** – the Wheel says yes because things are moving and the turn is in your favor. It answers questions about timing and opportunity particularly well, such as "Is this the right moment to make the move?" or "Should I take the chance that has just come up?" Upright, it suggests that what you hope for has momentum behind it. Reversed, the answer is still yes, but expect detours or delays, and check whether you are clinging to an old plan. You can ask your own question in the [yes or no tarot](/en/yes-no-tarot/).
 

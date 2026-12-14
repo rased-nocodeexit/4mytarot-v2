@@ -20,7 +20,7 @@ Se ti chiedi cosa prova una persona per te e compare il Tre di Coppe, la carta i
 
 Rovesciata, può indicare emozioni più ambivalenti: un interesse sincero ma frenato dal timore di rovinare un'amicizia, o la difficoltà di distinguere tra affetto e attrazione. Considerala una pista per la riflessione e non una lettura del pensiero altrui: per sapere che cosa prova davvero qualcuno, serve parlarne con quella persona.
 
-## Tre di Coppe: sì o no?
+## Tre di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Tre di Coppe dà una risposta festosa e affermativa. È la carta di qualcosa che è maturato e può essere condiviso, quindi sostiene con forza le domande che coinvolgono altre persone: «Organizzo la cena per il mio compleanno?», «Accetto l'invito al matrimonio della mia vecchia compagna di classe?», «Entro nel coro del quartiere?». Rovesciata, la risposta resta positiva ma con un avvertimento: controlla di non dire sì per paura di restare fuori, e fai attenzione agli eccessi di cibo, di impegni o di spese. Per le questioni che richiedono riservatezza o solitudine, la carta ha meno da dire. Fai la tua domanda con i [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

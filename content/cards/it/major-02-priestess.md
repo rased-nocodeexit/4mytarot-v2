@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare La Papessa, la carta descrive senti
 
 Rovesciata, la carta può indicare emozioni nascoste anche a sé stessi, o una riservatezza che sconfina nella freddezza. Leggi tutto questo come una tendenza su cui riflettere, non come una certezza: nessuna carta può sostituire una conversazione sincera con la persona che ti sta a cuore.
 
-## La Papessa: sì o no?
+## La Papessa nelle domande sì o no: l'interpretazione completa
 
 **Forse** – La Papessa non chiude e non apre la porta: dice che non hai ancora tutte le informazioni. Nella sua immagine il velo copre ciò che sta dietro e il rotolo è in parte nascosto; allo stesso modo, la risposta alla tua domanda dipende da qualcosa che non è ancora emerso. Rovesciata, il forse diventa un invito a guardare ciò che stai evitando di sapere. Funziona bene con domande come "È il momento di decidere?", a cui risponde "aspetta e osserva ancora". Puoi formulare la tua domanda nei [tarocchi del sì o no](/it/tarocchi-si-o-no/).
 

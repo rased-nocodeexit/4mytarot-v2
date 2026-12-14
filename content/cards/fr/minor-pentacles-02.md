@@ -20,7 +20,7 @@ Dans une question sur les sentiments de l'autre, le Deux de Deniers décrit souv
 
 Inversé, le Deux de Deniers peut indiquer une personne qui hésite, entre toi et une autre situation ou entre son besoin de liberté et l'envie de s'engager, et qui se sent débordée. Lis ces nuances comme des tendances : la disponibilité réelle de quelqu'un se mesure à ce qu'il ou elle te dit et te propose.
 
-## Deux de Deniers : oui ou non ?
+## Deux de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Deux de Deniers hésite, parce qu'il pèse deux options à la fois. Le oui dépend de ta marge : si tu peux ajouter cet engagement sans en lâcher un autre, la réponse s'ouvre ; si chaque heure est déjà prise, elle se ferme. Il répond bien aux questions d'arbitrage : « Puis-je accepter ce deuxième job ? », « Est-ce que je reprends des cours en plus de mon travail ? ». Inversée, la carte penche vers « pas maintenant » : simplifie d'abord, décide ensuite. Pour reformuler ta question autour d'une seule option, tire une carte au [tarot oui ou non](/fr/tarot-oui-non/).
 

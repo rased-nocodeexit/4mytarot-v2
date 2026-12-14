@@ -20,7 +20,7 @@ Si la question est « quels sentiments cette personne a-t-elle pour moi ? », La
 
 Quand elle sort inversée, La Tour indique plutôt des sentiments contenus, que la personne préfère étouffer pour ne pas tout remettre en jeu. Prends cette lecture comme une invitation à réfléchir, non comme une certitude : la seule façon de savoir ce que quelqu'un ressent, c'est de lui en parler.
 
-## La Tour : oui ou non ?
+## La Tour dans les questions oui ou non : l'interprétation complète
 
 **Non** – La Tour répond non, parce qu'elle montre une base qui ne tient pas. Si ta question est « Ce projet va-t-il marcher tel quel ? » ou « Est-ce que tout va rester comme avant ? », la carte signale qu'un élément essentiel manque ou qu'une illusion doit tomber d'abord. Ce non peut toutefois être utile, car il évite de construire plus haut sur un sol instable. Inversée, la réponse reste négative, mais plus sourde : le changement est déjà là, et c'est ton refus de le voir qui fait souffrir. Tu peux tester une autre question avec le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 

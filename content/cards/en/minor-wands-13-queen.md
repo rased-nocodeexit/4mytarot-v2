@@ -20,7 +20,7 @@ When you ask what someone feels and the Queen of Wands answers, the tendency is 
 
 Reversed, the feelings may still be present but tangled with insecurity or possessiveness. The person might compare themselves to you, feel jealous of your attention elsewhere or hide their interest out of pride. Take these as tendencies to reflect on, not certainties. Real clarity about another person's heart comes from talking with them.
 
-## Queen of Wands: yes or no?
+## Queen of Wands in yes-or-no questions: the full reading
 
 **Yes** – the Queen of Wands gives a warm, self-assured yes. She is seated, not charging, which makes this a yes that comes from knowing what you want rather than from impulse. It answers questions about stepping into visibility especially well: "Should I apply for the lead role?", "Should I show my work at the exhibition?", "Should I tell them how I feel?" Even reversed she does not withdraw her yes; she only asks you to check your motive. Are you acting from self-trust, or from a wish to prove something? Ask your own question with the [yes or no tarot reading](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y sale el Cinco de Oros, la carta habla 
 
 Invertida, la carta sugiere que la persona empieza a recuperar confianza y quizá quiera acercarse de nuevo. En ambos casos, se trata de una tendencia para reflexionar, no de un saber seguro; si te importa, preguntar con delicadeza suele aclarar más que suponer.
 
-## Cinco de Oros: ¿sí o no?
+## Cinco de Oros en preguntas de sí o no: la interpretación completa
 
 **No** – el Cinco de Oros responde que no, al menos en las condiciones actuales. La carta muestra recursos escasos y una base poco firme, y sugiere asegurar primero lo esencial antes de arriesgar. Encaja bien con preguntas como «¿Invierto mis ahorros en este negocio?» o «¿Dejo el trabajo sin tener otro?»: te pide ver qué falta antes de dar el paso. Invertido, el no se suaviza, porque la situación empieza a mejorar; vale la pena volver a preguntar cuando hayas dado algún paso concreto. Puedes consultar otra cuestión en el [tarot sí o no](/es/tarot-si-o-no/).
 

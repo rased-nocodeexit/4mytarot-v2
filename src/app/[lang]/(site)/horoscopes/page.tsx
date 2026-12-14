@@ -35,6 +35,7 @@ import { cn } from '@/ui/cn'
 import { OrbitArt } from '@/ui/decor'
 import { CardFan, CtaPanel, PageHeader, PageSection } from '@/ui/page'
 import { ButtonLink, Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -340,6 +341,7 @@ export default async function HoroscopesOverviewPage(props: Props) {
       <AstrologyBasics locale={locale} />
 
       <HideForPremium>
+        <ContextLinks locale={locale} set="tools" />
         <CtaPanel
           title={t('horoscope.premium.title')}
           text={t('horoscope.premium.description')}

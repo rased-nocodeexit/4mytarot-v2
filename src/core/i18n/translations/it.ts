@@ -2,24 +2,20 @@ export const it = {
   'astroChart.generateAnalysis': 'Genera analisi',
   // Meta - CTR-ottimizzato (Phase 4 enhanced with CTAs)
   'meta.title': 'Tarocchi gratis online: estrai le tue carte | 4mytarot',
-  'meta.description':
-    '→ Tarocchi gratis online: estrai le carte e ricevi subito un’interpretazione su amore, lavoro e decisioni. ✓ 78 carte ✓ Anonimo – Inizia ora!',
+  'meta.description': 'Tarocchi gratis online: estrai le carte su amore, lavoro o una decisione e leggi subito il significato. Tutte le 78 carte, anonimo e senza registrazione.',
 
   // Page-specific Meta - CTR-ottimizzato (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
     'Prezzi: inizia gratis, Premium da €1,99 | 4mytarot',
   'pricesPage.meta.description':
     'Inizia gratis o sblocca Premium: prova da €1,99. ✓ 7 giorni per provare ✓ Disdici quando vuoi → Confronta i prezzi!',
-  'gallery.meta.title': 'Significato dei tarocchi: le 78 carte | 4mytarot',
-  'gallery.meta.description':
-    'Il significato di tutte le 78 carte dei tarocchi: dritte e rovesciate, parole chiave e immagini. → Cerca una carta o inizia la tua lettura!',
+  'gallery.meta.title': 'Galleria dei tarocchi: le 78 carte in immagini | 4mytarot',
+  'gallery.meta.description': 'Le 78 carte dei tarocchi in immagini: gli Arcani Maggiori e i quattro semi del mazzo Rider-Waite. Tocca una carta e leggi il suo significato nel lessico.',
   'guide.meta.title': 'Guida ai tarocchi per principianti | 4mytarot',
-  'guide.meta.description':
-    'Capire i tarocchi in 5 minuti: significati delle carte, stese e consigli pratici. → Leggi la guida e inizia la tua prima lettura!',
+  'guide.meta.description': 'Impara i tarocchi passo dopo passo: cosa significano le carte, come disporle e interpretarle, quali stese usare e cosa i tarocchi possono fare e cosa no.',
   'dailyCard.meta.title':
     'Carta del giorno dei tarocchi: gratis e anonima | 4mytarot',
-  'dailyCard.meta.description':
-    'La tua carta del giorno ti aspetta! → Estraila ora e ricevi il tuo messaggio personale. ✓ Nuova ogni giorno ✓ Gratis ✓ Subito',
+  'dailyCard.meta.description': 'Estrai gratis la tua carta del giorno: una carta per oggi con il suo significato e una domanda su cui riflettere. Nuova ogni giorno, senza registrazione.',
   'faqPage.meta.title': 'Domande frequenti sui tarocchi (FAQ) | 4mytarot',
   'faqPage.meta.description':
     'Le risposte alle domande più frequenti su tarocchi, prezzi e privacy. ✓ Trasparenza ✓ Prova gratuita → Leggi le FAQ e inizia!',
@@ -30,10 +26,8 @@ export const it = {
   'contact.meta.title': 'Contatti: scrivici | 4mytarot.com',
   'contact.meta.description':
     'Hai domande? Scrivici! Ti rispondiamo entro 24 ore. ✓ Privacy tutelata ✓ Assistenza personale → Contattaci ora!',
-  'reading.meta.title':
-    'Lettura dei tarocchi gratis: estrai le carte | 4mytarot',
-  'reading.meta.description':
-    'Inizia ora la tua lettura dei tarocchi gratis! Scegli il tema, estrai 3 carte e ricevi subito l’interpretazione. ✓ 100% anonima ✓ Senza registrazione',
+  'reading.meta.title': 'Tarocchi gratis a 3 carte: amore, lavoro, scelte | 4mytarot',
+  'reading.meta.description': 'Tarocchi gratis a 3 carte: scegli amore, lavoro o una decisione, estrai tre carte e leggi subito l’interpretazione. Anonimo e senza registrazione.',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': 'Come funziona una lettura di tarocchi online?',
@@ -77,6 +71,7 @@ export const it = {
 
   // Daily Card Page
   'dailyCard.title': 'Carta del giorno',
+  'dailyCard.h1': 'Carta del giorno dei tarocchi gratis',
   'dailyCard.description': 'Estrai la tua ispirazione quotidiana dai tarocchi',
   'dailyCard.subtitle':
     'Estrai una carta per la tua ispirazione e riflessione quotidiana.',
@@ -120,6 +115,7 @@ export const it = {
 
   // Hero - Ottimizzato per conversione
   'hero.badge': 'Gratis e anonimo',
+  'hero.h1': 'Tarocchi gratis online',
   'hero.title': 'Hai una domanda.',
   'hero.titleHighlight': 'Estrai la tua carta.',
   'hero.subtitle':
@@ -541,6 +537,7 @@ export const it = {
 
   // Guide Page
   'guide.title': 'Guida',
+  'guide.h1': 'Guida ai tarocchi: impara a leggere le carte',
   'guide.subtitle':
     'Conoscenze e approfondimenti su tarocchi, astrologia e autoriflessione',
   'guide.featured': 'In evidenza',
@@ -747,8 +744,7 @@ export const it = {
 
   // Gallery Page
   'gallery.title': 'Galleria dei tarocchi',
-  'gallery.subtitle':
-    'Scopri tutte le 78 carte dei tarocchi. Clicca su una carta per conoscerne il significato e l’interpretazione completa.',
+  'gallery.subtitle': 'Le 78 carte dei tarocchi Rider-Waite in immagini, ordinate per Arcani Maggiori e per seme. Tocca una carta per una breve panoramica; il significato completo è nel lessico.',
   'gallery.all': 'Tutte',
   'gallery.major': 'Arcani Maggiori',
   'gallery.wands': 'Bastoni',
@@ -5304,6 +5300,7 @@ export const it = {
   'nav.lexicon': 'Lessico dei tarocchi',
   'nav.combinations': 'Combinazioni di carte',
   'lexicon.title': 'Lessico dei tarocchi',
+  'lexicon.h1': 'Significato delle carte dei tarocchi: tutte le 78',
   'lexicon.subtitle': 'Scopri il significato profondo delle 78 carte.',
   'lexicon.cardsAvailable': 'carte disponibili',
   'lexicon.searchPlaceholder': 'Cerca una carta...',
@@ -5346,8 +5343,7 @@ export const it = {
   'astroProfile.meta.description':
     'Crea il tuo profilo astrologico personale con segno solare e lunare e ricevi interpretazioni dei tarocchi su misura per te.',
 
-  'legal.imprint.meta.title':
-    'Note legali | 4mytarot.com – Piattaforma svizzera di tarocchi',
+  'legal.imprint.meta.title': 'Note legali: piattaforma svizzera di tarocchi | 4mytarot',
   'legal.imprint.meta.description':
     'Note legali e contatti di 4mytarot.com: gestore, responsabile e recapiti della piattaforma svizzera di tarocchi.',
 
@@ -5699,7 +5695,7 @@ export const it = {
   'combinedCompatibility.pdfTitle': 'Analisi di compatibilità Oriente-Occidente',
   'combinedCompatibility.pdfFooter':
     'Questa analisi ha scopo di intrattenimento e non sostituisce una consulenza professionale.',
-  'horoscope.overview.title': 'Oroscopi',
+  'horoscope.overview.title': 'Oroscopi dei 12 segni',
   'horoscope.overview.description':
     'Scopri le tue influenze cosmiche con gli oroscopi del tuo segno.',
   'horoscope.daily.teaser': 'Scopri cosa hanno in serbo le stelle per te oggi.',
@@ -7312,10 +7308,8 @@ export const it = {
   'digitalAnalysis.cta': "Inizia l'analisi digitale",
 
   // Horoscope SEO Meta-Tags (CTR-ottimizzato)
-  'horoscope.overview.meta.title':
-    'Oroscopo {year}: del giorno, settimanale, amore e lavoro | 4mytarot',
-  'horoscope.overview.meta.description':
-    'Oroscopo gratis per tutti i 12 segni: oroscopo di oggi, settimanale, amore, lavoro e salute, con la posizione attuale della Luna.',
+  'horoscope.overview.meta.title': 'Oroscopo di oggi, della settimana e del mese: 12 segni',
+  'horoscope.overview.meta.description': 'Oroscopo gratis per tutti i 12 segni: di oggi, della settimana e del mese, in amore, nel lavoro e nella salute, con la posizione attuale della Luna.',
   'horoscope.weekly.meta.title':
     'Oroscopo settimanale {sign}: la tua settimana | 4mytarot',
   'horoscope.weekly.meta.description':
@@ -7338,13 +7332,10 @@ export const it = {
     'Oroscopo della salute per {sign}: energia, vitalità e consigli di benessere ispirati alle stelle. Vivi in modo consapevole.',
 
   // Tarot Online Landing Page - SEO ottimizzato "Estrarre Carte dei Tarocchi", "Estrazione Tarocchi"
-  'tarotOnline.meta.title':
-    'Tarocchi online: estrai le carte e leggile subito | 4mytarot',
-  'tarotOnline.meta.description':
-    'Tarocchi online con tutte le 78 carte: scegli una stesa, estrai le carte e leggile subito, su amore, lavoro o una decisione. Anonimo e senza registrazione.',
-  'tarotOnline.h1': 'Estrarre le carte dei tarocchi online – gratis e subito',
-  'tarotOnline.intro.text':
-    "Estrai subito le tue carte dei tarocchi online, gratis! Le carte ti aiutano a fare chiarezza su amore, lavoro e grandi domande della vita. Su 4mytarot.com puoi estrarre le carte dei tarocchi senza registrazione e ricevere all'istante la tua interpretazione personale.",
+  'tarotOnline.meta.title': 'Tarocchi online: come funziona la lettura | 4mytarot',
+  'tarotOnline.meta.description': 'Come funziona una lettura dei tarocchi online: fai la tua domanda, scegli una stesa, estrai le carte e leggi l’interpretazione. Con tutte le 78 carte.',
+  'tarotOnline.h1': 'Come funziona una lettura dei tarocchi online',
+  'tarotOnline.intro.text': 'Come funziona una lettura dei tarocchi online? Formuli la tua domanda, scegli una stesa ed estrai le carte; l’interpretazione appare subito sullo schermo. Qui trovi ogni passaggio, le stese che puoi scegliere e cosa distingue una lettura online da una di persona.',
   'tarotOnline.cta.button': 'Estrai le carte dei tarocchi gratis',
   'tarotOnline.whyOnline.title': 'Perché estrarre le carte dei tarocchi online?',
   'tarotOnline.whyOnline.intro':
@@ -7492,9 +7483,8 @@ export const it = {
   'tarotFree.meta.title': 'Tarocchi gratis senza registrazione: cosa include | 4mytarot',
   'tarotFree.meta.description':
     'Cosa è gratis qui e cosa aggiunge Premium: la stesa di 3 carte e la carta del giorno restano gratuite, senza registrazione né costi nascosti.',
-  'tarotFree.h1': 'Tarocchi gratis – senza registrazione',
-  'tarotFree.intro.text':
-    'Estrai ora le tue carte dei tarocchi, completamente gratis e senza registrazione. Ricevi subito spunti personali sulla tua situazione attuale.',
+  'tarotFree.h1': 'Tarocchi gratis senza registrazione: cosa include',
+  'tarotFree.intro.text': 'La stesa di 3 carte e la carta del giorno sono gratuite su 4mytarot, senza registrazione e senza costi nascosti. Qui vedi esattamente cosa è gratis, cosa aggiunge Premium e come estrarre le carte in pochi passaggi.',
   'tarotFree.cta.button': 'Estrai le carte gratis',
   'tarotFree.cta.final': 'Inizia ora – 100% gratis',
 

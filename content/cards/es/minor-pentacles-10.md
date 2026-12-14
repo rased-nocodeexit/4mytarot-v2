@@ -20,7 +20,7 @@ Cuando el Diez de Oros responde a «¿qué siente por mí?», suele hablar de in
 
 Invertida, la carta puede reflejar un cariño condicionado por factores externos: opiniones familiares, diferencias económicas o el miedo a repetir los modelos de su propia casa. Considéralo una pista para reflexionar, no una certeza; solo una conversación directa te dirá qué siente realmente.
 
-## Diez de Oros: ¿sí o no?
+## Diez de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el Diez de Oros da un sí sólido, de los que se apoyan en bases duraderas. Es una carta completa: diez oros, tres generaciones, una casa y una ciudad detrás. Responde especialmente bien a preguntas de largo recorrido, como «¿Compramos esta vivienda?», «¿Acepto entrar en el negocio familiar?» o «¿Es buen momento para formalizar nuestra relación?». Con la carta invertida, la respuesta sigue siendo sí, pero conviene aclarar antes los papeles, los repartos o los acuerdos económicos, para que la decisión no cargue con conflictos pendientes. Plantea tu duda en el [tarot sí o no](/es/tarot-si-o-no/).
 

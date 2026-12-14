@@ -20,7 +20,7 @@ Si tu tires la Lune en te demandant « que ressent cette personne pour moi ? »,
 
 Inversée, la carte suggère que ce brouillard intérieur commence à se lever : la personne voit plus clair en elle-même, et une explication devient possible. Garde tout cela comme une piste à méditer ; seul un échange franc te dira ce que l'autre ressent vraiment.
 
-## La Lune : oui ou non ?
+## La Lune dans les questions oui ou non : l'interprétation complète
 
 **Non** – pour une question fermée, la Lune penche nettement vers le non. L'image l'explique : tant que le chemin se perd dans la pénombre, il manque des éléments pour dire oui en connaissance de cause. Souvent, une information clé reste cachée, ou une crainte colore ton jugement. Inversée, la réponse reste non, mais elle s'adoucit : la confusion diminue, et la situation mérite d'être réexaminée une fois les faits connus. La carte répond bien aux questions du type « Puis-je me fier à cette promesse ? » ou « Dois-je signer sans avoir tous les détails ? ». Pose ta propre question avec le [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

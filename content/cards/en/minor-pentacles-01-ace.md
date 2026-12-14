@@ -20,7 +20,7 @@ As an answer to "what do they feel for me?", the Ace of Pentacles points to inte
 
 Reversed, the card can suggest that the interest is there but the follow-through is not, perhaps because of worries about money, time or commitment. Treat this as a possibility, not a fact about another person's mind. A direct conversation is the only reliable way to know.
 
-## Ace of Pentacles: yes or no?
+## Ace of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Ace of Pentacles is one of the clearest yes cards in the Minor Arcana. It shows something concrete being offered and the ground ready to receive it. It answers practical questions especially well: "Should I apply for this job?", "Is it a good time to start saving for a flat?", "Should I sign up for the course?" Reversed, the answer stays yes, but it depends on preparation: check the budget, read the details, and be ready to tend what you start. Ask your own question with the [free yes or no tarot reading](/en/yes-no-tarot/).
 

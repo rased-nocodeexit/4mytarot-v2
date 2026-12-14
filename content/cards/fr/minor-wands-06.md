@@ -20,7 +20,7 @@ Quand le Six de Bâtons répond à « que ressent cette personne pour moi ? », 
 
 À l'envers, la carte peut décrire des sentiments retenus par l'orgueil ou l'insécurité : la personne a peur de ne pas être à la hauteur, ou une fierté blessée l'empêche de faire le premier pas. Ces pistes restent des hypothèses ; pour savoir ce qu'elle ressent, rien ne remplace une vraie conversation.
 
-## Six de Bâtons : oui ou non ?
+## Six de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Six de Bâtons est l'un des oui les plus nets de la couleur. Il montre un effort reconnu et un résultat visible, ce qui en fait une bonne réponse aux questions sur un examen, une candidature, une présentation ou une compétition : « Mon dossier sera-t-il retenu ? », « Dois-je me présenter à cette élection associative ? ». Inversé, la réponse reste positive, mais la reconnaissance peut tarder ou ne pas venir de là où tu l'attends ; la carte te demande aussi si tu cherches la réussite ou les applaudissements. Essaie le [tirage oui ou non](/fr/tarot-oui-non/) pour ta propre question.
 

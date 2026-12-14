@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece la Sota de Copas, la carta sue
 
 Invertida, la carta puede reflejar a alguien que siente, pero no sabe expresarlo, o cuyas señales van y vienen según su estado de ánimo. Tómalo como una tendencia para reflexionar, no como certeza; lo que de verdad siente otra persona solo puede contártelo ella.
 
-## Sota de Copas: ¿sí o no?
+## Sota de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Sota de Copas da un sí suave y esperanzado, el de algo que comienza. Responde muy bien a preguntas como «¿Le escribo primero?», «¿Me apunto a ese taller de pintura?» o «¿Comparto lo que he escrito?». Es el sí de quien se atreve a mostrar su sensibilidad sin garantías. Invertida, la respuesta sigue inclinándose al sí, pero conviene revisar si tu entusiasmo descansa en hechos o en lo que te gustaría que pasara, y dar el paso con algo más de calma. Puedes hacer tu pregunta en el [tarot del sí o no gratis](/es/tarot-si-o-no/).
 

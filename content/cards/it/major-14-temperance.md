@@ -20,7 +20,7 @@ Se chiedi che cosa prova per te una persona e compare La Temperanza, la carta de
 
 Rovesciata, la carta può indicare sentimenti in conflitto: attrazione da una parte, dubbi o impegni dall'altra, e un'oscillazione che rende il comportamento poco prevedibile. Considera questa lettura uno spunto di riflessione e verificala con un dialogo sincero.
 
-## La Temperanza: sì o no?
+## La Temperanza nelle domande sì o no: l'interpretazione completa
 
 **Sì** – La Temperanza sostiene la tua domanda, ma raramente promette risultati immediati. È un sì che si realizza con pazienza, accordi e piccoli aggiustamenti, come una trattativa che va in porto dopo qualche compromesso o una riconciliazione che prende forma lentamente. Rovesciata, la carta non trasforma il sì in un no: ti avverte che prima serve ritrovare la misura, magari rallentando o rinunciando a un eccesso. Risponde bene a domande su collaborazioni, accordi e tempi, per esempio «Riusciremo a trovare un compromesso?». Fai la tua domanda nei [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

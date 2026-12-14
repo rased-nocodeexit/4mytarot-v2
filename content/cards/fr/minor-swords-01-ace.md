@@ -20,7 +20,7 @@ Pour les célibataires, la lame inversée met en garde contre les jugements trop
 
 Inversé, l'As suggère des pensées brouillées : elle retourne la question dans sa tête, change d'avis, ou garde pour elle un ressenti qu'elle n'arrive pas à formuler. Vois-y une hypothèse ; les sentiments de quelqu'un ne se lisent jamais à sa place.
 
-## As d'Épées : oui ou non ?
+## As d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Oui** – l'As d'Épées donne un oui net, celui qui arrive quand les faits sont posés sur la table. Il appuie les questions où la vérité, la compétence ou une idée claire font la différence : « Dois-je présenter mon projet ? », « Est-ce le moment de dire ce que je pense ? », « Dois-je m'inscrire à cette formation ? ». Inversé, le oui tient toujours, mais il demande de vérifier une information avant d'agir : relire le contrat, demander une précision, éviter de répondre sous le coup de l'irritation. Sur les questions purement sentimentales, son oui ressemble plutôt à « oui, si tu dis les choses ». Tu peux tester ta question avec le [tarot oui ou non](/fr/tarot-oui-non/).
 

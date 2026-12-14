@@ -20,7 +20,7 @@ Davanti alla domanda "cosa prova per me?", Il Papa descrive sentimenti seri, ris
 
 Rovesciata, la carta può indicare sentimenti frenati da aspettative esterne, come il giudizio della famiglia o del gruppo di amici, oppure il desiderio di una relazione meno convenzionale. Considera queste indicazioni come una tendenza da esplorare: i sentimenti di un'altra persona si conoscono parlandone con lei, non solo osservando le carte.
 
-## Il Papa: sì o no?
+## Il Papa nelle domande sì o no: l'interpretazione completa
 
 **Forse** – Il Papa non dà un via libera immediato: la risposta dipende dalle regole del gioco. Se la tua domanda riguarda un percorso che passa da un'istituzione o da un'autorità, come un esame, una candidatura in un'azienda strutturata o una pratica burocratica, la carta suggerisce che l'esito è legato al rispetto delle procedure e all'aiuto di chi ne sa di più. Rovesciata, il forse invita a chiederti se vuoi davvero entrare in quel sistema. Funziona bene con domande come "Devo chiedere consiglio prima di decidere?". Prova lo [strumento tarocchi sì o no](/it/tarocchi-si-o-no/).
 

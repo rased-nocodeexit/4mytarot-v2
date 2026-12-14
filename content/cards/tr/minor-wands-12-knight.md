@@ -20,7 +20,7 @@ Ters Asaların Şövalyesi aşkta çoğu zaman hızın derinliğin önüne geçt
 
 Ters geldiğinde kart, sabırsız ya da dağınık bir tutkuya işaret edebilir: İlgi var ama yönü belirsiz, bazen de birkaç yere birden yönelmiş. Bu, kişinin seni önemsemediği anlamına gelmez; enerjisini henüz toparlayamadığını gösterebilir. Bunu bir eğilim olarak düşün ve kişinin davranışlarına, sözlerinden daha çok bak.
 
-## Asaların Şövalyesi: evet mi hayır mı?
+## Asaların Şövalyesi evet-hayır sorularında: ayrıntılı yorum
 
 **Evet** – Asaların Şövalyesi hızlı ve cesur bir evet verir. Kartın atı zaten koşmaya hazırdır; seyahat, taşınma, yeni bir girişim ya da birine açılmak gibi harekete dayalı sorularda kart adım atmayı destekler. Ters geldiğinde cevap hâlâ evettir ama bir fren notu taşır: Önce yolu kontrol et, sonuçları düşün, tek bir heyecan anında her şeyi riske atma. Kart "Şimdi mi, yoksa beklemeli miyim?" türünden zamanlama sorularına özellikle iyi cevap verir. Sorunu [ücretsiz evet hayır tarot](/tr/evet-hayir-tarot/) ile tek kartla sorabilirsin.
 

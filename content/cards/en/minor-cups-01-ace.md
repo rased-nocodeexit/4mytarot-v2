@@ -20,7 +20,7 @@ Drawn for the question "how does this person feel about me?", the Ace of Cups us
 
 Reversed, the card suggests feelings that exist but are kept under a lid, out of shyness, fear of rejection or a sense that the timing is wrong. Read this as a tendency worth reflecting on, not as a window into someone else's mind. Only the person can tell you what they really feel.
 
-## Ace of Cups: yes or no?
+## Ace of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Ace of Cups is one of the clearest yes cards in the suit of water. It shows an offer arriving, and it answers questions about openness especially well: "Should I tell them how I feel?", "Is it a good time to start dating again?", "Should I say yes to this creative project?" Reversed, the yes stays, but it turns inward: the door may be open, yet you might first need to set down an old hurt before you can walk through it. To ask your own question, try the [yes or no tarot with a single card](/en/yes-no-tarot/).
 

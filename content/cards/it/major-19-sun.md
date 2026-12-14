@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e la risposta è Il Sole, la carta parla di s
 
 Rovesciata, la carta suggerisce che l'affetto ci sia, ma offuscato da stanchezza, pressioni esterne o da un'attenzione rivolta più a sé che alla coppia. Considera questi spunti come tendenze su cui riflettere: i sentimenti di un'altra persona li conosci davvero solo quando è lei a raccontarteli.
 
-## Il Sole: sì o no?
+## Il Sole nelle domande sì o no: l'interpretazione completa
 
 **Sì** – Il Sole è tra le risposte affermative più nette dei tarocchi. L'immagine mostra un percorso aperto, senza ombre né ostacoli in vista, e invita ad andare avanti con fiducia. La carta risponde particolarmente bene a domande su visibilità e condivisione: "Devo candidarmi?", "È il momento di dire a tutti che stiamo insieme?", "Presento il mio progetto?". Rovesciato, il sì rimane, ma più lento o meno brillante del previsto: controlla che le aspettative siano realistiche e di non correre oltre le tue energie. Per una domanda tutta tua prova i [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

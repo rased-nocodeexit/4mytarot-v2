@@ -20,7 +20,7 @@ Drawn for the question "what do they feel for me?", the Knight of Swords usually
 
 Reversed, the picture is more restless: hot one week and cold the next, or frustration that comes out as impatience. Read it as a pattern worth noticing, not as proof. Only the person themselves can tell you what is going on inside them.
 
-## Knight of Swords: yes or no?
+## Knight of Swords in yes-or-no questions: the full reading
 
 **Maybe** – the Knight of Swords brings plenty of momentum, but momentum is not the same as a clear answer. A galloping horse can carry you straight to a yes or right past it. That is why the card answers timing questions well, such as "Should I send the application today?" or "Should I say it now?" If you are prepared, the speed works for you; if you are only reacting, it works against you. Reversed, the card leans towards waiting until the dust has settled. You can test a fresh question with the [yes or no tarot card reading](/en/yes-no-tarot/).
 

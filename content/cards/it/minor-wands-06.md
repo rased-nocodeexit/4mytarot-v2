@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e appare il Sei di Bastoni, la carta tende a 
 
 Rovesciato, l'ammirazione può mescolarsi a insicurezza o rivalità: forse ti stima ma teme di non essere all'altezza, oppure cerca la tua approvazione più del tuo affetto. Si tratta di tendenze da esplorare, non di certezze, perché ciò che un'altra persona prova lo sa davvero solo lei.
 
-## Sei di Bastoni: sì o no?
+## Sei di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Sei di Bastoni dà un sì da vincitore. La carta mostra lo sforzo che viene riconosciuto, quindi sostiene soprattutto ciò per cui hai già lavorato. È particolarmente adatta a domande su esiti e valutazioni, come "Il mio progetto verrà approvato?" o "Ha senso candidarmi per quel ruolo di responsabilità?". Qui il sì non nasce dal caso, ma dalla preparazione. Rovesciata, la risposta resta positiva ma meno trionfale: il risultato può arrivare in ritardo, in forma più modesta o senza gli applausi sperati, e la carta ti chiede se ti basta sapere di aver fatto bene. Puoi fare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

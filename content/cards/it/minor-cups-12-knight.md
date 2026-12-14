@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e compare il Cavaliere di Coppe, la carta des
 
 Rovesciato, il Cavaliere di Coppe può parlare di sentimenti intensi ma instabili, o di una persona più innamorata dell'innamoramento che di te. Usa queste indicazioni come spunti di riflessione: ciò che qualcuno prova davvero emerge solo con il tempo e nel dialogo diretto.
 
-## Cavaliere di Coppe: sì o no?
+## Cavaliere di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Cavaliere di Coppe dice sì, soprattutto quando la domanda riguarda inviti, proposte o passi guidati dal cuore. La carta mostra qualcuno che porta un'offerta con buone intenzioni, quindi risponde bene a domande come "Devo accettare questo invito?", "È il momento di dichiararmi?" o "Questa collaborazione creativa ne vale la pena?". Il sì è più solido se resti con i piedi per terra. Rovesciato, la risposta resta positiva, ma ti chiede di verificare che le promesse abbiano basi concrete. Puoi fare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

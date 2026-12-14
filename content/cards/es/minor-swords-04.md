@@ -20,7 +20,7 @@ La respuesta más honesta que da el Cuatro de Espadas a «¿qué siente por mí?
 
 Invertido, sugiere que esa persona empieza a salir de su retiro y podría estar lista para retomar el contacto, aunque sea poco a poco. Considera estas lecturas como pistas para reflexionar: solo la otra persona puede contarte lo que siente, y probablemente lo hará mejor cuando haya descansado.
 
-## Cuatro de Espadas: ¿sí o no?
+## Cuatro de Espadas en preguntas de sí o no: la interpretación completa
 
 **Quizás** – el Cuatro de Espadas responde quizás porque antes pide una pausa. No es un no, pero tampoco luz verde: indica que la pregunta llega en un momento de cansancio o que la situación todavía no está madura. Encaja bien con preguntas sobre el ritmo, como «¿Es el momento de lanzar este proyecto?» o «¿Le contesto ya?»: la respuesta se verá más clara después de descansar. Invertido, el quizás se mueve en una de dos direcciones: o es hora de volver a la acción, o el agotamiento está nublando tu juicio y conviene parar de verdad. Vuelve a preguntar en el [tarot sí o no de una carta](/es/tarot-si-o-no/) cuando lo hayas consultado con la almohada.
 

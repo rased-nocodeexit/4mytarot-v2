@@ -20,7 +20,7 @@ Quand tu tires le Soleil à la question « que ressent cette personne pour moi ?
 
 À l'envers, l'affection demeure, mais son expression se freine : un souci personnel, une période de fatigue ou la peur de trop en montrer peut atténuer l'enthousiasme. Vois cela comme une tendance qui t'aide à réfléchir, pas comme une lecture des pensées d'autrui ; la meilleure source reste ce que la personne te dit elle-même.
 
-## Le Soleil : oui ou non ?
+## Le Soleil dans les questions oui ou non : l'interprétation complète
 
 **Oui** – et c'est l'un des oui les plus nets du tarot. Dans l'image, rien n'est caché : la situation est lisible, l'énergie disponible et le moment favorable pour avancer à découvert. Inversé, le Soleil reste un oui, mais un oui plus modeste ou plus lent que prévu ; il t'invite à vérifier que tes attentes sont réalistes. La carte répond particulièrement bien aux questions où il s'agit de se montrer : « Dois-je présenter mon projet à l'équipe ? », « Est-ce le moment de dire ce que je ressens ? ». Tu peux tester ta question avec le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

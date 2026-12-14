@@ -20,7 +20,7 @@ Si tu demandes « que ressent-on pour moi ? » et que le Cavalier de Bâtons app
 
 À l'envers, la carte suggère un intérêt en dents de scie, chaud puis froid, ou une agitation qui empêche la personne de s'arrêter sur ce qu'elle ressent. Prends cette lecture comme une piste, pas comme une vérité sur le cœur de quelqu'un.
 
-## Cavalier de Bâtons : oui ou non ?
+## Cavalier de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Cavalier de Bâtons donne un oui rapide, presque pressé. Il soutient les questions qui appellent un mouvement : « Dois-je partir ce week-end ? », « Est-ce le moment de lancer le projet ? », « Faut-il accepter cette mission à l'extérieur ? ». La carte dit que l'énergie est là et qu'attendre trop longtemps risque de l'éteindre. Inversée, elle reste un oui, mais avec un frein à main : vérifie les détails avant de foncer. Pour une autre question, utilise le [tarot oui ou non](/fr/tarot-oui-non/).
 

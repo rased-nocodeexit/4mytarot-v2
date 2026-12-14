@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y sale el Caballero de Copas, la carta s
 
 Invertida, la carta puede indicar sentimientos intensos, pero inconstantes, que suben y bajan con el estado de ánimo, o a alguien más enamorado del enamoramiento que de la relación concreta. Tómalo como una tendencia para reflexionar; qué siente realmente otra persona solo puede contártelo ella misma.
 
-## Caballero de Copas: ¿sí o no?
+## Caballero de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Caballero de Copas responde con un sí ilusionado, el de una propuesta que llega con buena intención. Funciona especialmente bien en preguntas como «¿Debo declararme?», «¿Acepto esta invitación?» o «¿Presento mi proyecto creativo?». Su sí acompaña los pasos que nacen del corazón y se dan con delicadeza. Invertido, la respuesta sigue siendo sí, pero con una condición: comprueba que la oferta tiene fondo y que no te dejas llevar solo por el encanto del momento. Puedes plantear tu consulta en el [tarot sí o no online](/es/tarot-si-o-no/).
 

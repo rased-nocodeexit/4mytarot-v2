@@ -20,7 +20,7 @@ Se chiedi cosa prova una persona per te e compare La Torre, la carta tende a ind
 
 Rovesciata, La Torre suggerisce piuttosto emozioni trattenute, che la persona avverte ma non vuole far emergere. Interpreta tutto questo come una tendenza e una base per riflettere: che cosa prova davvero qualcuno si scopre solo parlandone apertamente.
 
-## La Torre: sì o no?
+## La Torre nelle domande sì o no: l'interpretazione completa
 
 **No** – La Torre indica che la situazione su cui ti interroghi poggia su basi instabili, quindi un sì adesso sarebbe prematuro. Può emergere un'informazione che cambia il quadro, un accordo può saltare, una previsione si rivela troppo ottimistica. Rovesciata, la risposta resta no, ma il crollo è più lento: la carta ti chiede di non ignorare le crepe che già vedi. Risponde bene a domande come «Posso fidarmi di questo piano così com'è?» o «Conviene firmare adesso?». Puoi porre la tua domanda nello strumento [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

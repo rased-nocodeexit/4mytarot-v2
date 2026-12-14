@@ -20,7 +20,7 @@ If you ask "what do they feel for me?" and draw the Five of Wands, the card poin
 
 Reversed, the card can mean they are tired of the back-and-forth and want peace more than intensity, or that they avoid showing feelings to escape a fight. Treat all of this as a tendency, not as a reading of another person's mind; what someone really feels, only they can tell you.
 
-## Five of Wands: yes or no?
+## Five of Wands in yes-or-no questions: the full reading
 
 **No** – the Five of Wands leans towards no, because the situation behind your question is still contested. Too many interests, opinions or obstacles pull in different directions for a clean result right now. The card is especially telling for questions like "Will the team agree to my proposal?" or "Should I enter this competition today?" where the answer depends on others. Reversed, it stays a no, but with a hint that the dispute is winding down and a better moment may come once the noise settles. To ask another question, try the [yes or no tarot](/en/yes-no-tarot/).
 

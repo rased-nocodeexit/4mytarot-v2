@@ -20,7 +20,7 @@ If you ask "how does this person feel about me?" and The Fool appears, the answe
 
 Reversed, the card hints at feelings held back by a fear of being tied down, or at someone who likes the freedom of the connection more than its depth. Treat this as a tendency worth exploring, not a reading of anyone's mind. The only reliable source for what someone feels is a conversation with them.
 
-## The Fool: yes or no?
+## The Fool in yes-or-no questions: the full reading
 
 **Yes** – The Fool says yes, and it says it most clearly to questions about starting: "Should I apply?", "Should I take the trip?", "Should I say hello first?" The card belongs to the open road, and its energy favors movement over endless preparation. What it does not promise is a smooth landing; it supports the step, not a guaranteed outcome. Reversed, the yes stays, but it comes with a check: have you packed what you truly need, and are you heading towards something rather than running away? To put your own question to a single card, try the [yes or no tarot](/en/yes-no-tarot/).
 

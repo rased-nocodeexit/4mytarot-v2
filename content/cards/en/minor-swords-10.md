@@ -20,7 +20,7 @@ If you ask what someone feels for you and draw the Ten of Swords, the card tends
 
 Reversed, it can suggest that they are slowly recovering and may look at the connection with fresh eyes once the pain has faded. How they really feel is theirs to say, in their own time.
 
-## Ten of Swords: yes or no?
+## Ten of Swords in yes-or-no questions: the full reading
 
 **No** – the Ten of Swords answers no, and it is one of the clearest noes in the deck. It usually means that the thing you are asking about has already run its course, or that pushing further would only add another sword. It answers questions such as "Should I give it one more try?" or "Can I still save this project?" with a calm suggestion to accept the ending and save your strength for what comes next. Reversed, the no remains, but the focus shifts to recovery. A single card for your own question is waiting in the [one-card yes or no tarot](/en/yes-no-tarot/).
 

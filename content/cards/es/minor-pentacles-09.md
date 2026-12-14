@@ -20,7 +20,7 @@ Si no tienes pareja, la carta invertida a veces refleja una lista de exigencias 
 
 Invertida, la carta puede apuntar a alguien que valora tanto su libertad que le cuesta dejarte entrar, o que se siente algo fuera de lugar a tu lado, como si tu autonomía le hiciera dudar de su papel. Son tendencias que invitan a pensar, no certezas: lo que otra persona siente de verdad solo lo sabrás hablando con ella.
 
-## Nueve de Oros: ¿sí o no?
+## Nueve de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el Nueve de Oros responde con un sí sereno, el de algo que depende sobre todo de ti y para lo que ya cuentas con recursos. La mujer que pasea por su propio jardín lo resume bien: no espera permiso de nadie. Por eso la carta funciona especialmente bien con preguntas sobre autonomía, como «¿Me independizo este año?», «¿Me doy este capricho que llevo tiempo aplazando?» o «¿Empiezo a trabajar por mi cuenta?». Invertido, el sí se mantiene con un matiz: revisa si buscas el resultado por ti o por la imagen que proyecta, y si el paso encaja con tus cuentas reales. Puedes plantear tu pregunta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

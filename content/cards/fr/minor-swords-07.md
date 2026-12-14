@@ -20,7 +20,7 @@ Avec la question « que ressent cette personne pour moi ? », le Sept d'Épées 
 
 Inversé, le Sept d'Épées suggère une envie de transparence : la personne pourrait être prête à dire ce qu'elle ressent, ou à reconnaître un double jeu. Ces pistes restent des tendances ; ce qu'elle vit vraiment, tu ne le sauras qu'en lui posant la question directement.
 
-## Sept d'Épées : oui ou non ?
+## Sept d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Sept d'Épées penche vers le non, car une partie de la situation n'est pas sur la table. Quand une information manque ou qu'un plan repose sur la discrétion, une réponse franche ne peut pas encore émerger. La carte répond particulièrement bien aux questions du type « Puis-je faire confiance à cette offre ? » ou « Est-ce que je peux m'en tirer sans en parler ? » : dans les deux cas, elle invite à la prudence. Inversée, le non demeure, mais il pousse vers la clarification. Formule ce qui te tracasse et tire une lame au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

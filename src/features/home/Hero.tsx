@@ -4,8 +4,8 @@
  * card floats on the right in front of a glowing core and turns to a new card every few
  * seconds, an armillary of gold rings turns around it, and a galaxy of smaller cards circles
  * through the whole scene. On the left, clear of the cards behind a veil of the page colour:
- * the gold overline, a very large serif h1 whose last line is italic in gold foil, one
- * sentence, the foil button and a quiet second button. (The trust line "100 % digital ·
+ * the gold overline, a very large serif h1 with the page's search term, the slogan line (CMS
+ * hero title, its last words italic in gold foil), one sentence, the foil button and a quiet second button. (The trust line "100 % digital ·
  * anonym · keine Wahrsagerei" was removed at the client's request, December 2026.) The site header is transparent over this scene.
  *
  * Performance: the h1 text is the LCP element. Until the 3D scene is ready (and without
@@ -55,10 +55,16 @@ export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; c
 
           <div className="text-center lg:text-left">
             <Overline className="mx-auto lg:mx-0">{t('hero.badge')}</Overline>
-            <h1 id="home-title" className="mt-7 hyphens-auto text-[3.1rem] leading-[0.97] tracking-[-0.02em] text-ink sm:text-[4.6rem] lg:text-[5.25rem] xl:text-[6.25rem]">
-              {cms.heroTitle ?? t('hero.title')} <span className="aura-text block italic">{t('hero.titleHighlight')}</span>
+            {/* The h1 carries the page's search term (hero.h1, fixed in code). The CMS hero title +
+                highlight (admin: Pages → Home) is the slogan line under it, so an admin edit can
+                never take the keyword out of the h1. */}
+            <h1 id="home-title" className="mt-7 hyphens-auto text-[2.75rem] leading-[1] tracking-[-0.02em] text-ink sm:text-[4rem] lg:text-[4.5rem] xl:text-[5.25rem]">
+              {t('hero.h1')}
             </h1>
-            <p className="mx-auto mt-7 max-w-xl whitespace-pre-line text-lg leading-relaxed text-ink-muted sm:text-[1.2rem] lg:mx-0">{cms.heroSubtitle ?? t('hero.subtitle')}</p>
+            <p className="mt-5 font-serif text-[1.6rem] leading-[1.15] text-ink sm:text-[2rem] lg:text-[2.25rem]">
+              {cms.heroTitle ?? t('hero.title')} <span className="aura-text italic">{t('hero.titleHighlight')}</span>
+            </p>
+            <p className="mx-auto mt-5 max-w-xl whitespace-pre-line text-lg leading-relaxed text-ink-muted sm:text-[1.2rem] lg:mx-0">{cms.heroSubtitle ?? t('hero.subtitle')}</p>
             <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
               <Cta href={href(locale, { key: 'firstCard' })}>{plain(t('hero.cta'))}</Cta>
               <ButtonLink href={href(locale, { key: 'reading' })} size="lg" variant="outline">

@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien y aparece el Caballero de Espadas, la respu
 
 Invertida, la carta puede hablar de un impulso que se apaga con la misma rapidez con la que llegó, o de frustración que sale en forma de reproche. Úsalo como pista para observar los hechos, no como certeza: lo que hay en el corazón de otra persona solo lo sabe ella.
 
-## Caballero de Espadas: ¿sí o no?
+## Caballero de Espadas en preguntas de sí o no: la interpretación completa
 
 **Quizás** – el Caballero de Espadas empuja hacia un sí inmediato, y justo por eso la carta se queda en quizás. Pregunta si la prisa es del asunto o solo tuya. Responde bien a cuestiones de ritmo, como «¿Se lo digo ya?» o «¿Presento hoy la propuesta?». Si tienes los argumentos preparados, el impulso juega a tu favor; si actúas para quitarte la inquietud de encima, conviene esperar un poco. Invertido, el quizás se inclina hacia la pausa. Puedes consultar tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

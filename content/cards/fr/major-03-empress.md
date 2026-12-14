@@ -20,7 +20,7 @@ Tirée sur la question « que ressent cette personne pour moi ? », L'Impératri
 
 Inversée, la carte peut signaler une affection présente mais étouffée : la personne est épuisée, ou donne déjà beaucoup ailleurs. Elle peut aussi indiquer un attachement possessif. Ce sont des tendances à méditer ; pour savoir ce que l'autre éprouve, rien ne remplace une discussion sincère.
 
-## L'Impératrice : oui ou non ?
+## L'Impératrice dans les questions oui ou non : l'interprétation complète
 
 **Oui** – L'Impératrice dit oui, avec patience. Son oui ressemble à une récolte : il arrive quand le terrain est préparé, rarement du jour au lendemain. Elle répond particulièrement bien aux questions de croissance et de création : « Ce projet peut-il se développer ? », « Faut-il consacrer du temps à ce livre ou à cette entreprise ? », « Est-ce le bon moment pour emménager ensemble ? ». Inversée, la réponse reste oui, mais elle t'avertit de ne pas tout donner au point de t'épuiser, ni d'attendre que les choses poussent sans soin. Tu peux tirer ta propre carte sur le [tarot oui ou non](/fr/tarot-oui-non/).
 

@@ -20,7 +20,7 @@ En réponse à « que ressent cette personne pour moi ? », La Tempérance décr
 
 À l'envers, la carte évoque des sentiments partagés ou fluctuants : la personne oscille entre l'envie de se rapprocher et le besoin de garder ses distances. Considère tout cela comme une tendance à explorer, jamais comme une certitude sur le cœur de quelqu'un. Lui demander directement reste le moyen le plus fiable de savoir.
 
-## La Tempérance : oui ou non ?
+## La Tempérance dans les questions oui ou non : l'interprétation complète
 
 **Oui** – La Tempérance donne une réponse favorable : un oui patient. L'ange ne renverse rien ; il ajuste. Ton projet a donc de bonnes chances d'aboutir si tu avances avec mesure, sans brûler les étapes ni tout miser d'un coup. La carte éclaire particulièrement les questions de compromis : « Puis-je concilier ce nouveau poste avec ma vie de famille ? », « Faut-il accepter cette proposition en négociant les conditions ? ». Inversée, elle garde le cap du oui, mais te demande d'abord de corriger un excès, de temps, d'argent ou d'énergie. Essaie avec ta propre question grâce au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

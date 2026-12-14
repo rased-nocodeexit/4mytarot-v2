@@ -20,7 +20,7 @@ If you ask "how do they feel about me?" and the Ten of Pentacles appears, the ca
 
 Reversed, the card can suggest feelings that are real but complicated by outside pressure, such as worry about how their family will react or doubts about financial security. Read this as a possibility worth exploring together, not as a window into another person's mind.
 
-## Ten of Pentacles: yes or no?
+## Ten of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Ten of Pentacles gives one of the most settled yeses among the Minor Arcana. It is a yes for things meant to last. It answers questions such as "Should we buy the flat together?", "Is it wise to join the family firm?" or "Should I host the family gathering this year?" especially well, because they involve commitment, shared resources and the long view. Reversed, the answer still leans yes, but the card asks you to clear up the practical side first: who pays, who decides, who inherits the obligations. You can ask your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

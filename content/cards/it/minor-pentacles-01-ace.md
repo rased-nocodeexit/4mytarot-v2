@@ -20,7 +20,7 @@ Se chiedi cosa prova qualcuno per te e peschi l'Asso di Denari, la carta indica 
 
 Rovesciata, la carta può suggerire un interesse ancora acerbo, frenato da insicurezze materiali o da timori sul futuro. Considera questa lettura come una tendenza da osservare; ciò che l'altra persona prova davvero può raccontartelo soltanto lei.
 
-## Asso di Denari: sì o no?
+## Asso di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – l'Asso di Denari è uno dei sì più concreti del mazzo. Indica che le condizioni materiali per ciò che chiedi ci sono, o stanno per esserci, e che vale la pena muoversi. Risponde particolarmente bene a domande pratiche: "Accetto questo lavoro?", "Apro un conto di risparmio per quel progetto?", "Comincio quel corso di formazione?". Il sì, però, non è una vincita: è un seme, e cresce solo se lo curi. Rovesciato, la risposta resta positiva ma si fa più lenta, e chiede di verificare i dettagli prima di firmare o investire. Fai la tua domanda nei [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale el Cinco de Espadas, la carta
 
 Invertida, la carta puede apuntar a alguien que empieza a arrepentirse y busca una forma de acercarse sin perder la cara. Tómalo como una tendencia para reflexionar, no como certeza sobre lo que pasa dentro de otra persona; eso solo lo sabes hablando con ella.
 
-## Cinco de Espadas: ¿sí o no?
+## Cinco de Espadas en preguntas de sí o no: la interpretación completa
 
 **No** – esta carta se inclina por el no, y el motivo está en la escena: aunque consiguieras lo que pides, el precio podría ser mayor que el premio. Responde especialmente bien a preguntas del tipo «¿Insisto hasta que me den la razón?», «¿Denuncio públicamente a mi compañero?» o «¿Acepto este ascenso aunque mi equipo se enfade?». Su no rara vez significa «imposible»; significa «así no». Invertida, la respuesta sigue siendo no, pero se suaviza: sugiere retirarte de la pelea, pedir disculpas o negociar antes de volver a preguntar. Puedes plantear tu propia duda en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

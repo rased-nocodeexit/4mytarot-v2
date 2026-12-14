@@ -24,7 +24,7 @@ export interface CardIndexCopy {
 export const CARD_INDEX_COPY: Record<Locale, CardIndexCopy> = {
   de: {
     badge: 'Liebe & Beziehung',
-    title: 'Tarotkarten Bedeutung in der Liebe',
+    title: 'Tarotkarten Deutung in der Liebe: alle 78 Karten',
     subtitle: 'Entdecke die tiefe Bedeutung aller 22 Major Arcana Karten für Liebesfragen, Beziehungen und Herzensangelegenheiten.',
     sectionTitle: 'Die Großen Arkana',
     sectionText:
@@ -35,13 +35,13 @@ export const CARD_INDEX_COPY: Record<Locale, CardIndexCopy> = {
     ctaText: 'Erhalte individuelle Einblicke in deine Liebesfragen mit einer personalisierten Tarot-Legung.',
     ctaButton: 'Legung starten',
     backToGuide: '← Zurück zum Ratgeber',
-    seoTitle: 'Tarotkarten Deutung: Liebe, Beruf & Spiritualität | Alle 78 Karten',
+    seoTitle: 'Tarotkarten Deutung in der Liebe: alle 78 Karten | 4mytarot',
     seoDescription:
-      'Alle 78 Tarotkarten in Liebe, Beruf, Spiritualität und bei Entscheidungen: 312 ausführliche Deutungen, sortiert nach Große Arkana, Stäbe, Kelche, Schwerter und Münzen.',
+      'Was jede der 78 Tarotkarten in der Liebe bedeutet, aufrecht und umgekehrt: ausführliche Deutungen, sortiert nach Großer Arkana, Stäben, Kelchen, Schwertern und Münzen.',
   },
   en: {
     badge: 'Love & Relationships',
-    title: 'Tarot Card Meanings in Love',
+    title: 'Tarot Card Meanings in Love: All 78 Cards',
     subtitle: 'Discover what all 22 Major Arcana cards mean for love, relationships and matters of the heart.',
     sectionTitle: 'The Major Arcana',
     sectionText:
@@ -52,9 +52,9 @@ export const CARD_INDEX_COPY: Record<Locale, CardIndexCopy> = {
     ctaText: 'Get personal insights into your love questions with a tarot reading of your own.',
     ctaButton: 'Start Reading',
     backToGuide: '← Back to Guide',
-    seoTitle: 'All 78 Tarot Card Meanings: Love, Career & Spirituality',
+    seoTitle: 'Tarot Card Meanings in Love: All 78 Cards | 4mytarot',
     seoDescription:
-      'All 78 tarot cards in love, career, spirituality and decisions: 312 in-depth interpretations, sorted by Major Arcana, Wands, Cups, Swords and Pentacles.',
+      'What each of the 78 tarot cards means in love, upright and reversed: in-depth readings sorted by Major Arcana, Wands, Cups, Swords and Pentacles.',
   },
   es: {
     badge: 'Amor y relaciones',
@@ -69,9 +69,9 @@ export const CARD_INDEX_COPY: Record<Locale, CardIndexCopy> = {
     ctaText: 'Lleva tus preguntas de amor a una lectura de tarot personalizada y descubre nuevas perspectivas.',
     ctaButton: 'Empezar lectura',
     backToGuide: '← Volver a la guía',
-    seoTitle: 'Significado de las 78 cartas del tarot: amor, trabajo y más',
+    seoTitle: 'Significado de las cartas del tarot en el amor | 4mytarot',
     seoDescription:
-      'Las 78 cartas del tarot en el amor, el trabajo, la espiritualidad y las decisiones: 312 interpretaciones detalladas, ordenadas en Arcanos Mayores, Bastos, Copas, Espadas y Oros.',
+      'Qué significa cada una de las 78 cartas del tarot en el amor, al derecho e invertida: interpretaciones ordenadas en Arcanos Mayores, Bastos, Copas, Espadas y Oros.',
   },
   it: {
     badge: 'Amore e relazioni',
@@ -86,9 +86,9 @@ export const CARD_INDEX_COPY: Record<Locale, CardIndexCopy> = {
     ctaText: "Trova nuovi spunti sulle tue domande d'amore con una lettura dei tarocchi personalizzata.",
     ctaButton: 'Inizia la lettura',
     backToGuide: '← Torna alla guida',
-    seoTitle: 'Significato delle 78 carte dei tarocchi: amore, lavoro e altro',
+    seoTitle: 'Significato delle carte dei tarocchi in amore | 4mytarot',
     seoDescription:
-      'Tutte le 78 carte dei tarocchi in amore, lavoro, spiritualità e decisioni: 312 interpretazioni dettagliate per Arcani Maggiori, Bastoni, Coppe, Spade e Denari.',
+      'Cosa significa ognuna delle 78 carte dei tarocchi in amore, dritta e rovesciata: interpretazioni per Arcani Maggiori, Bastoni, Coppe, Spade e Denari.',
   },
   fr: {
     badge: 'Amour et relations',
@@ -103,13 +103,13 @@ export const CARD_INDEX_COPY: Record<Locale, CardIndexCopy> = {
     ctaText: "Fais un tirage de tarot personnalisé pour y voir plus clair dans tes questions d'amour.",
     ctaButton: 'Commencer le tirage',
     backToGuide: '← Retour au guide',
-    seoTitle: 'Signification des 78 cartes du Tarot : amour, travail et plus',
+    seoTitle: 'Signification des cartes de tarot en amour | 4mytarot',
     seoDescription:
-      'Les 78 cartes du tarot en amour, au travail, en spiritualité et pour les décisions : 312 interprétations détaillées par Arcanes Majeurs, Bâtons, Coupes, Épées et Deniers.',
+      'Ce que signifie chacune des 78 cartes du tarot en amour, à l’endroit et à l’envers : interprétations par Arcanes Majeurs, Bâtons, Coupes, Épées et Deniers.',
   },
   tr: {
     badge: 'Aşk ve İlişkiler',
-    title: 'Tarot Kartlarının Aşktaki Anlamları',
+    title: 'Tarot Kartlarının Aşktaki Anlamları: 78 Kart',
     subtitle: 'Aşk ve ilişki soruların için 22 Büyük Arkana kartının anlamını derinlemesine keşfet.',
     sectionTitle: 'Büyük Arkana',
     sectionText:
@@ -120,9 +120,9 @@ export const CARD_INDEX_COPY: Record<Locale, CardIndexCopy> = {
     ctaText: 'Sana özel bir tarot açılımıyla aşk soruların için kişisel içgörüler edin.',
     ctaButton: 'Açılıma Başla',
     backToGuide: '← Rehbere Dön',
-    seoTitle: 'Tarot Kartları Anlamları: Aşk, Kariyer, Maneviyat | 78 Kart',
+    seoTitle: 'Tarot Kartlarının Aşktaki Anlamları: 78 Kart | 4mytarot',
     seoDescription:
-      '78 tarot kartının aşk, kariyer, maneviyat ve kararlardaki anlamı: Büyük Arkana, Asalar, Kupalar, Kılıçlar ve Tılsımlar için 312 ayrıntılı yorum.',
+      '78 tarot kartının aşktaki anlamı, düz ve ters: Büyük Arkana, Asalar, Kupalar, Kılıçlar ve Tılsımlar için ayrıntılı yorumlar.',
   },
 }
 

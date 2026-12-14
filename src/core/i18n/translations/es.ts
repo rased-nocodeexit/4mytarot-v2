@@ -1,24 +1,20 @@
 export const es = {
   'astroChart.generateAnalysis': 'Generar análisis',
   // Meta - CTR-optimizado (Phase 4 enhanced with CTAs)
-  'meta.title': 'Tirada de tarot gratis online | 4mytarot',
-  'meta.description':
-    '→ Tirada de tarot gratis con interpretación al instante para el amor, el trabajo y tus decisiones. ✓ 78 cartas ✓ Anónima – ¡Saca tu carta ahora!',
+  'meta.title': 'Tarot gratis online: tirada de cartas al instante | 4mytarot',
+  'meta.description': 'Tarot gratis online: saca tus cartas sobre amor, trabajo o una decisión y lee su significado al instante. Las 78 cartas, anónimo y sin registro.',
 
   // Page-specific Meta - CTR-optimizado (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
     'Precios del tarot: gratis o desde 1,99 € | 4mytarot',
   'pricesPage.meta.description':
     'Empieza gratis o desbloquea Premium con la prueba de 7 días por 1,99 €. ✓ Sin permanencia ✓ Cancela cuando quieras → ¡Compara los planes!',
-  'gallery.meta.title': 'Las 78 cartas del tarot y su significado | 4mytarot',
-  'gallery.meta.description':
-    'Significado de las 78 cartas del tarot, al derecho e invertidas, con palabras clave e imágenes. → ¡Busca cualquier carta o empieza tu lectura!',
+  'gallery.meta.title': 'Imágenes de las cartas del tarot: las 78 cartas | 4mytarot',
+  'gallery.meta.description': 'Las 78 cartas del tarot en imágenes: los Arcanos Mayores y los cuatro palos de la baraja Rider-Waite. Toca una carta y lee su significado en el léxico.',
   'guide.meta.title': 'Guía de tarot: aprende a leer las cartas | 4mytarot',
-  'guide.meta.description':
-    'Entiende el tarot en 5 minutos: significados, tipos de tirada y consejos prácticos. → Lee la guía y empieza tu primera lectura.',
-  'dailyCard.meta.title': 'Carta del día del tarot: gratis y anónima | 4mytarot',
-  'dailyCard.meta.description':
-    '¡Tu carta del día te espera! → Sácala ahora y recibe tu mensaje personal para hoy. ✓ Nueva cada día ✓ Gratis ✓ Al instante',
+  'guide.meta.description': 'Aprende tarot paso a paso: qué significan las cartas, cómo echarlas e interpretarlas, qué tiradas usar y qué puede y qué no puede hacer el tarot.',
+  'dailyCard.meta.title': 'Tarot del día gratis: tu carta del día de hoy | 4mytarot',
+  'dailyCard.meta.description': 'Saca gratis tu carta del tarot del día: una carta para hoy con su significado y una pregunta para reflexionar. Nueva cada día, anónima y sin registro.',
   'faqPage.meta.title': 'Preguntas frecuentes sobre el tarot | 4mytarot',
   'faqPage.meta.description':
     'Respuestas a tus preguntas sobre el tarot, los precios y la privacidad. ✓ Transparente ✓ Empieza gratis → Lee las preguntas frecuentes.',
@@ -28,9 +24,8 @@ export const es = {
   'contact.meta.title': 'Contacto: escríbenos | 4mytarot.com',
   'contact.meta.description':
     '¿Tienes preguntas? Escríbenos: respuesta garantizada en 24 h. ✓ Privacidad ✓ Atención personal → ¡Contáctanos ahora!',
-  'reading.meta.title': 'Tirada de cartas del tarot: lectura gratis | 4mytarot',
-  'reading.meta.description':
-    '¡Empieza ahora tu tirada de tarot gratis! Elige un tema, saca 3 cartas y recibe la interpretación al instante. ✓ 100% anónima ✓ Sin registro',
+  'reading.meta.title': 'Tarot gratis 3 cartas: amor, trabajo y decisiones | 4mytarot',
+  'reading.meta.description': 'Tarot gratis de 3 cartas: elige amor, trabajo o una decisión, saca tres cartas y lee su interpretación al instante. Anónimo y sin registro.',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': '¿Cómo funciona una tirada de tarot online?',
@@ -73,6 +68,7 @@ export const es = {
 
   // Daily Card Page
   'dailyCard.title': 'Carta del día',
+  'dailyCard.h1': 'Tarot del día gratis',
   'dailyCard.description': 'Saca tu inspiración diaria del tarot',
   'dailyCard.subtitle':
     'Saca una carta para tu inspiración y reflexión diaria.',
@@ -116,6 +112,7 @@ export const es = {
 
   // Hero - Optimizado para conversión
   'hero.badge': 'Gratis y anónimo',
+  'hero.h1': 'Tarot gratis online',
   'hero.title': 'Tienes una pregunta.',
   'hero.titleHighlight': 'Saca tu carta.',
   'hero.subtitle': 'Sin registro. Interpretación instantánea. Sin trucos.',
@@ -530,6 +527,7 @@ export const es = {
 
   // Guide Page
   'guide.title': 'Guía',
+  'guide.h1': 'Guía de tarot: aprende a leer las cartas',
   'guide.subtitle':
     'Conocimientos y contexto sobre el tarot, la astrología y la autorreflexión',
   'guide.featured': 'Destacado',
@@ -736,8 +734,7 @@ export const es = {
 
   // Gallery Page
   'gallery.title': 'Galería de tarot',
-  'gallery.subtitle':
-    'Descubre las 78 cartas del mazo de tarot. Haz clic en una carta para conocer su significado e interpretación completa.',
+  'gallery.subtitle': 'Las 78 cartas del tarot Rider-Waite en imágenes, ordenadas por Arcanos Mayores y los cuatro palos. Toca una carta para ver un resumen; el significado completo está en el léxico.',
   'gallery.all': 'Todas',
   'gallery.major': 'Arcanos Mayores',
   'gallery.wands': 'Bastos',
@@ -5229,6 +5226,7 @@ export const es = {
   'nav.lexicon': 'Significado de las cartas',
   'nav.combinations': 'Combinaciones de cartas',
   'lexicon.title': 'Significado de las cartas del tarot',
+  'lexicon.h1': 'Significado de las cartas del tarot: las 78 cartas',
   'lexicon.subtitle': 'Descubre el significado profundo de las 78 cartas.',
   'lexicon.cardsAvailable': 'cartas disponibles',
   'lexicon.searchPlaceholder': 'Buscar una carta...',
@@ -5623,7 +5621,7 @@ export const es = {
   'combinedCompatibility.pdfTitle': 'Análisis de compatibilidad Oriente-Occidente',
   'combinedCompatibility.pdfFooter':
     'Este análisis es para entretenimiento y no reemplaza el asesoramiento profesional.',
-  'horoscope.overview.title': 'Horóscopos',
+  'horoscope.overview.title': 'Horóscopos de los 12 signos',
   'horoscope.overview.description':
     'Descubre tus influencias cósmicas con los horóscopos de tu signo.',
   'horoscope.daily.teaser': 'Descubre lo que las estrellas te deparan hoy.',
@@ -6206,8 +6204,7 @@ export const es = {
   'moonCompatibility.premium.feature3': 'Consejos personales para la relación',
 
   // Combined East-West Compatibility
-  'combinedCompatibility.meta.title':
-    'Compatibilidad Oriente-Occidente: astrología occidental y china',
+  'combinedCompatibility.meta.title': 'Compatibilidad Oriente-Occidente: astrología y signo chino',
   'combinedCompatibility.meta.description':
     'Análisis de compatibilidad integral: signos solares y lunares occidentales combinados con la astrología china. Descubre la conexión entre tú y tu pareja.',
   'combinedCompatibility.pageTitle': 'Análisis de compatibilidad Oriente-Occidente',
@@ -7071,10 +7068,8 @@ export const es = {
   'digitalAnalysis.cta': 'Iniciar análisis digital',
 
   // Horoscope SEO Meta-Tags (CTR-optimizado)
-  'horoscope.overview.meta.title':
-    'Horóscopos {year}: diario, semanal y por áreas | 4mytarot',
-  'horoscope.overview.meta.description':
-    'Horóscopos gratis para los 12 signos: diario, semanal, amor, carrera y salud, con la posición actual de la Luna.',
+  'horoscope.overview.meta.title': 'Horóscopo de hoy, semanal y mensual: los 12 signos',
+  'horoscope.overview.meta.description': 'Horóscopo gratis para los 12 signos: hoy, esta semana y este mes, además de amor, trabajo y salud, con la posición actual de la Luna.',
   'horoscope.weekly.meta.title':
     'Horóscopo semanal de {sign}: esta semana | 4mytarot',
   'horoscope.weekly.meta.description':
@@ -7097,13 +7092,10 @@ export const es = {
     'Horóscopo de salud de {sign}: energía, vitalidad y consejos de bienestar inspirados en los astros. Vive con más conciencia.',
 
   // Tarot Online Landing Page - SEO optimizado para "Tirada de Cartas de Tarot", "Sacar Cartas de Tarot"
-  'tarotOnline.meta.title':
-    'Tarot online: saca tus cartas y léelas al momento | 4mytarot',
-  'tarotOnline.meta.description':
-    'Tarot online con las 78 cartas: elige una tirada, saca tus cartas y léelas al momento, sobre amor, trabajo o una decisión. Anónimo y sin registro.',
-  'tarotOnline.h1': 'Tirada de cartas de tarot online, gratis y al instante',
-  'tarotOnline.intro.text':
-    '¡Saca tus cartas de tarot online ahora, gratis y al instante! Una tirada de tarot es una forma directa de ganar claridad sobre el amor, el trabajo y las grandes preguntas de la vida. En 4mytarot.com puedes sacar las cartas sin registrarte y recibir al momento tu interpretación personal.',
+  'tarotOnline.meta.title': 'Cómo funciona el tarot online: paso a paso | 4mytarot',
+  'tarotOnline.meta.description': 'Cómo funciona una tirada de tarot online: haz tu pregunta, elige una tirada, saca tus cartas y lee la interpretación. Con las 78 cartas, anónimo.',
+  'tarotOnline.h1': 'Cómo funciona una tirada de tarot online',
+  'tarotOnline.intro.text': '¿Cómo funciona una tirada de tarot online? Formulas tu pregunta, eliges una tirada y sacas tus cartas; la interpretación aparece al momento en la pantalla. Aquí te explicamos cada paso, las tiradas que puedes elegir y en qué se diferencia una lectura online de una presencial.',
   'tarotOnline.cta.button': 'Sacar cartas de tarot gratis',
   'tarotOnline.whyOnline.title': '¿Por qué sacar las cartas del tarot online?',
   'tarotOnline.whyOnline.intro':
@@ -7250,9 +7242,8 @@ export const es = {
   'tarotFree.meta.title': 'Tarot gratis sin registro: qué incluye | 4mytarot',
   'tarotFree.meta.description':
     'Qué es gratis aquí y qué añade Premium: la tirada de 3 cartas y la carta del día siguen siendo gratis, sin registro ni costes ocultos.',
-  'tarotFree.h1': 'Sacar cartas de tarot gratis y sin registro',
-  'tarotFree.intro.text':
-    '¡Saca tus cartas de tarot ahora, gratis y sin registro! Nunca fue tan fácil: haz tu tirada y recibe al instante ideas personales.',
+  'tarotFree.h1': 'Tarot gratis sin registro: qué incluye',
+  'tarotFree.intro.text': 'La tirada de 3 cartas y la carta del día son gratis en 4mytarot, sin registro y sin costes ocultos. Aquí ves exactamente qué es gratis, qué añade Premium y cómo sacar tus cartas en pocos pasos.',
   'tarotFree.cta.button': 'Sacar cartas de tarot gratis',
   'tarotFree.cta.final': 'Empieza ahora, 100% gratis',
 

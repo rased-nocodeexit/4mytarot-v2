@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Tre di Denari, la carta tende a descr
 
 Rovesciata, la carta può indicare un interesse frenato da tempi e priorità diverse, oppure la sensazione di non essere trattati alla pari. Prendila come una tendenza su cui riflettere: ciò che l'altra persona sente davvero può dirtelo solo lei.
 
-## Tre di Denari: sì o no?
+## Tre di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Tre di Denari dà un sì costruttivo, di quelli che si guadagnano. Nella scena il lavoro è già cominciato e le persone giuste sono al loro posto: la carta favorisce ciò che poggia su competenze reali e su un buon accordo con gli altri. Risponde bene a domande come "Entro in questo progetto?", "È il momento di iscrivermi a quel corso?" o "Questa collaborazione può funzionare?". Rovesciata, la risposta resta sì, ma chiede prima di chiarire i ruoli, le scadenze o un punto del piano rimasto vago. Puoi porre la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

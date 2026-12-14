@@ -20,7 +20,7 @@ If you ask what someone feels for you and draw the Seven of Swords, the card ten
 
 Reversed, it can describe someone who feels uneasy about having held something back and wants to set it right. None of this is proof of what goes on in someone else's heart; it is material for your own reflection.
 
-## Seven of Swords: yes or no?
+## Seven of Swords in yes-or-no questions: the full reading
 
 **No** – the Seven of Swords answers with a no, because the situation behind your question probably has a missing piece. Something is not being said, either by someone else or by you, and a yes built on half the facts tends not to hold. The card answers questions about trust and strategy especially clearly: "Should I sign without reading the small print?" or "Can I get away with skipping this step?" Reversed, the no softens into "not like this": once the truth is on the table, ask again. Draw one card for a question of your own with the [yes or no tarot](/en/yes-no-tarot/).
 

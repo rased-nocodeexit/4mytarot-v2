@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Cinco de Bastos, la carta s
 
 Invertida, la carta sugiere cansancio de tanto tira y afloja: quizá esa persona busca paz o evita los temas delicados para no discutir. Úsalo como pista para observar la relación, no como un veredicto: nadie puede leer con certeza el corazón de otra persona.
 
-## Cinco de Bastos: ¿sí o no?
+## Cinco de Bastos en preguntas de sí o no: la interpretación completa
 
 **No**. El Cinco de Bastos responde que no, al menos por ahora. La imagen lo explica: cinco voces tiran en direcciones distintas y el asunto todavía no está decidido. Cuando tu pregunta depende de muchas personas, de un proceso de selección con varios candidatos o de un acuerdo que nadie termina de cerrar, la carta advierte que aún hay demasiado ruido. Invertido, el no se suaviza un poco, porque la disputa puede estar perdiendo fuerza, pero sigue sin ser una luz verde. Responde bien a preguntas como «¿Es buen momento para proponer este cambio al equipo?» o «¿Llegaremos a un acuerdo esta semana?». Puedes plantear la tuya en el [tarot sí o no](/es/tarot-si-o-no/).
 

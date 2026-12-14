@@ -20,7 +20,7 @@ Se chiedi cosa prova qualcuno per te e appare il Cavaliere di Spade, la carta su
 
 Rovesciata, la carta può indicare emozioni intense ma instabili: un'attrazione che si accende e si spegne, oppure un nervosismo che si traduce in frasi taglienti. Prendila come una tendenza da osservare; ciò che l'altra persona sente davvero lo sa solo lei.
 
-## Cavaliere di Spade: sì o no?
+## Cavaliere di Spade nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Cavaliere di Spade spinge verso l'azione, ma non garantisce che l'azione sia ben mirata. Per questo la risposta resta aperta: dipende da quanto hai riflettuto prima di partire. La carta funziona bene con domande sul momento giusto, come "Devo dirglielo adesso?" o "Invio la candidatura oggi stesso?". Se hai già i fatti chiari, il forse si avvicina a un sì; se stai reagendo d'impulso, è un invito a contare fino a dieci. Rovesciato, il forse si fa più prudente, perché la fretta potrebbe portarti fuori strada. Formula la tua domanda nei [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

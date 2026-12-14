@@ -2,30 +2,31 @@
 import type { Locale } from '@/routes/locales'
 
 /** v1 pages/ErsteKarte.tsx getMetaTitle / getMetaDescription. */
+/** One intent per URL (SEO audit 2026-12-14, H1): this page is "draw one card"; home = free tarot online, reading = 3 cards. */
 export const FIRST_CARD_META: Record<Locale, { title: string; description: string }> = {
   de: {
     title: 'Tarot Karte ziehen: kostenlos, anonym & sofort | 4mytarot',
     description: 'Tarot Karte ziehen: eine Karte, kostenlos und anonym, mit sofort sichtbarer Deutung. Ideal als erster Schritt ins Tarot, ohne Anmeldung.',
   },
   en: {
-    title: 'Draw Your First Tarot Card – Free & Anonymous | 4mytarot',
-    description: 'Draw your first tarot card and get a personal message with an instant interpretation. Free, anonymous and no sign-up – an easy first step into tarot.',
+    title: 'Pull a Tarot Card: Free One-Card Reading | 4mytarot',
+    description: 'Pull one tarot card for free and read its message instantly: a simple one-card reading for any question. Anonymous, no sign-up, an easy first step.',
   },
   es: {
-    title: 'Saca tu primera carta del tarot gratis | 4mytarot',
-    description: 'Saca ahora tu primera carta del tarot y recibe un mensaje personal: gratis, anónimo y con el resultado al instante.',
+    title: 'Tarot de 1 carta gratis: saca tu carta | 4mytarot',
+    description: 'Saca una carta del tarot gratis y lee su mensaje al instante: una lectura de 1 carta para cualquier pregunta. Anónima, sin registro, un primer paso fácil.',
   },
   fr: {
-    title: 'Tire ta première carte de tarot gratuite | 4mytarot',
-    description: "Tire ta première carte de tarot et reçois un message personnel. Gratuit, anonyme et sans inscription, avec l'interprétation affichée tout de suite.",
+    title: 'Tirer une carte de tarot gratuite : tirage 1 carte | 4mytarot',
+    description: 'Tire une carte de tarot gratuitement et lis aussitôt son message : un tirage à 1 carte pour toute question. Anonyme, sans inscription, un premier pas facile.',
   },
   it: {
-    title: 'Estrai la tua prima carta dei tarocchi gratis | 4mytarot',
-    description: 'Estrai ora la tua prima carta dei tarocchi e ricevi un messaggio personale: gratis, in forma anonima e subito visibile.',
+    title: 'Tarocchi a una carta gratis: estrai la tua carta | 4mytarot',
+    description: 'Estrai una carta dei tarocchi gratis e leggi subito il suo messaggio: una lettura a una carta per ogni domanda. Anonima e senza registrazione.',
   },
   tr: {
-    title: 'İlk Tarot Kartını Çek – Ücretsiz ve Anonim | 4mytarot',
-    description: 'İlk tarot kartını şimdi çek ve sana özel bir mesaj al: ücretsiz, anonim ve kayıt olmadan, yorumu anında ekranında. Tarota en kolay ilk adım.',
+    title: 'Tek Kart Tarot Falı: Ücretsiz Kart Çek | 4mytarot',
+    description: 'Ücretsiz tek kart çek ve mesajını hemen oku: her soru için tek kartlık bir tarot okuması. Anonim, kayıt gerektirmez; tarota en kolay ilk adım.',
   },
 }
 

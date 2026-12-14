@@ -20,7 +20,7 @@ Para quien está sin pareja, la carta invertida describe a menudo el cansancio d
 
 Invertido, sugiere que esa tensión interna está cerca de resolverse, en un sentido o en otro: la persona se acerca a una decisión. La carta refleja una tendencia, no el interior de nadie; si necesitas saberlo, pregúntale con claridad y sin presionar.
 
-## Dos de Espadas: ¿sí o no?
+## Dos de Espadas en preguntas de sí o no: la interpretación completa
 
 **Quizás** – el Dos de Espadas no inclina la balanza, y eso ya dice mucho. Muestra que tu pregunta está en suspenso: faltan datos, o todavía no tienes claro qué quieres de verdad. Funciona mejor con preguntas que dependen de ti, como «¿Acepto la oferta o me quedo donde estoy?» o «¿Le doy otra oportunidad?»; ahí te recuerda que esperar también es una forma de elegir. Invertido, el quizás se acerca a un desenlace: la información bloqueada empieza a salir y la respuesta será más clara pronto. Antes de volver a preguntar en el [tarot sí o no](/es/tarot-si-o-no/), escribe qué opción temes perder y por qué.
 

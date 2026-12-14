@@ -20,7 +20,7 @@ When the Two of Swords answers "what do they feel for me?", it often describes s
 
 Reversed, the card can show that this inner stalemate is breaking, so they may be close to showing what they feel, or to admitting they cannot go further. Either way, treat the card as a way to sort through your own impressions; it cannot see into another person's heart, and a direct conversation will tell you more.
 
-## Two of Swords: yes or no?
+## Two of Swords in yes-or-no questions: the full reading
 
 **Maybe** – the Two of Swords sits exactly between yes and no, because the answer is still held in the crossed swords. The outcome depends on information you have not yet taken in or a choice you have not yet made. The card suits questions like "Should I accept this offer?" or "Should we take a break?", where it gently points out that you may already know more than you admit. Reversed, it stays a maybe, but the balance is tipping and you will soon have enough to decide. To draw a card for a question of your own, use the [one-card yes or no tarot](/en/yes-no-tarot/).
 

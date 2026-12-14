@@ -20,7 +20,7 @@ La carte inversée a cependant une autre face. Elle peut signaler une peine qu'o
 
 Inversée, la lame indique souvent que cette douleur s'apaise : la personne prend du recul, comprend mieux ce qui s'est passé et peut devenir plus disponible pour un échange calme. Ce n'est jamais une certitude sur le cœur d'autrui ; prends-le comme une invitation à aborder le sujet avec délicatesse, si c'est possible pour toi.
 
-## Trois d'Épées : oui ou non ?
+## Trois d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Non** – le Trois d'Épées penche nettement vers le non, car il met en lumière ce qui ferait mal si tu avançais tel quel. Ce non n'a rien d'une condamnation : il demande surtout que la blessure soit prise en compte avant de décider. Il éclaire bien les questions du type « Dois-je revenir avec mon ex ? », « Puis-je refaire confiance à cette personne ? » ou « Dois-je accepter ce poste malgré mon malaise ? ». Inversé, la réponse reste un non pour l'instant, mais la porte n'est pas murée : la guérison est en route et la question pourra être reposée plus tard. Quand tu te sens prêt, formule-la au [tarot oui ou non](/fr/tarot-oui-non/).
 

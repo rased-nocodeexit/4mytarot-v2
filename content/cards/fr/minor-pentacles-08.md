@@ -20,7 +20,7 @@ Quand le Huit de Deniers répond à « est-ce que cette personne tient à moi ? 
 
 À l'envers, la carte suggère que ses sentiments existent, mais qu'elle n'y consacre pas l'attention nécessaire parce qu'elle est absorbée ailleurs, ou qu'elle veut tout faire parfaitement au point de se bloquer. Garde cela comme une lecture possible, à confirmer en lui parlant directement.
 
-## Huit de Deniers : oui ou non ?
+## Huit de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Huit de Deniers répond oui, avec une précision : ce oui se gagne par le travail. La carte montre un effort régulier qui porte ses fruits ; ce que tu vises est accessible si tu acceptes de pratiquer, de recommencer, de soigner les détails. Elle répond très bien aux questions d'apprentissage et de compétence : « Dois-je m'inscrire à cette formation ? », « Ai-je le niveau pour postuler ? », « Faut-il me lancer à mon compte dans mon métier ? ». Inversée, la réponse reste positive, mais demande d'abord de corriger quelque chose : un travail fait trop vite, ou un perfectionnisme qui retarde tout. Ta prochaine question peut passer par le [tarot oui ou non](/fr/tarot-oui-non/).
 

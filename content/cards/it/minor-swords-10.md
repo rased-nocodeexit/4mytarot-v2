@@ -20,7 +20,7 @@ Alla domanda "cosa prova per me?", il Dieci di Spade risponde spesso con sentime
 
 Rovesciato, il Dieci di Spade può suggerire che questa persona stia lentamente ritrovando forza e apertura, anche se la fiducia va ricostruita con pazienza. Sono indicazioni da prendere con delicatezza, non verità assolute. Ciò che l'altra persona prova si scopre parlandole, non interrogando le carte.
 
-## Dieci di Spade: sì o no?
+## Dieci di Spade nelle domande sì o no: l'interpretazione completa
 
 **No** – il Dieci di Spade tende al no perché descrive una conclusione, non un inizio. Se chiedi "Possiamo riprovarci come prima?" o "Questo progetto può ancora funzionare così com'è?", la carta suggerisce che quella forma è finita. Il no però non riguarda il tuo futuro in generale: indica che è il momento di smettere di insistere su una strada esaurita. Rovesciato, il no resta, ma l'accento si sposta sulla ripresa e su ciò che può nascere dopo. Se vuoi verificare un'altra questione, i [tarocchi sì o no](/it/tarocchi-si-o-no/) rispondono con una carta sola.
 

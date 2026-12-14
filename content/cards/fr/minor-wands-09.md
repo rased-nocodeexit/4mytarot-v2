@@ -20,7 +20,7 @@ Quand tu demandes « que ressent cette personne pour moi ? », le Neuf de Bâton
 
 À l'envers, la carte suggère plutôt une lassitude : la personne se sent à bout, se replie, voire soupçonne des intentions qui n'existent pas. Considère tout cela comme une tendance à méditer, jamais comme une certitude sur ce qui se passe dans la tête de quelqu'un d'autre.
 
-## Neuf de Bâtons : oui ou non ?
+## Neuf de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Neuf de Bâtons ne tranche pas, car la réponse dépend de tes réserves. Le chemin est presque parcouru, mais la dernière étape demande une énergie que toi seul peux évaluer. La carte répond bien aux questions d'endurance, du type « Dois-je terminer cette formation malgré la fatigue ? » ou « Est-ce que je continue à défendre ce dossier ? ». Inversé, ce peut-être devient plus prudent : avant de décider, reprends des forces. Pour une autre question, essaie le [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

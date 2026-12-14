@@ -20,7 +20,7 @@ Si tu demandes « que ressent cette personne pour moi ? » et que le Trois de B�
 
 À l'envers, le Trois de Bâtons suggère des sentiments freinés par l'incertitude : l'envie est là, mais la personne ne voit pas encore comment cette histoire trouverait sa place dans sa vie. Prends cela comme une piste de réflexion, pas comme une lecture de ses pensées ; seule une conversation ouverte te dira ce qu'elle ressent vraiment.
 
-## Trois de Bâtons : oui ou non ?
+## Trois de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Trois de Bâtons répond par un oui confiant, surtout quand ta question porte sur un projet déjà engagé. Les navires ont quitté le port : la carte confirme qu'un élan existe et qu'il mérite d'être suivi. Elle éclaire bien les questions d'ouverture, comme « Dois-je postuler à l'étranger ? », « Est-ce le bon moment pour élargir mon activité ? » ou « Ce voyage vaut-il la peine ? ». Inversée, la réponse reste un oui, mais un oui à plus long terme : il faudra sans doute patienter ou corriger le cap avant de voir le résultat. Tu peux poser ta propre question avec le [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

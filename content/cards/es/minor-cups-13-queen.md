@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece la Reina de Copas, la carta su
 
 Invertida, puede apuntar a emociones intensas pero desordenadas: alguien que siente mucho y no sabe qué hacer con ello, que se repliega cuando lo que siente le desborda o que confunde cuidar con depender. Tómalo como una tendencia sobre la que reflexionar, no como una lectura de la mente ajena; lo que alguien siente solo puede contártelo esa persona.
 
-## Reina de Copas: ¿sí o no?
+## Reina de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Reina de Copas da un sí cálido, sobre todo cuando la pregunta toca algo del corazón. Responde bien a consultas como «¿Le digo lo que siento?», «¿Me ofrezco a acompañar a mi amiga en este momento difícil?» o «¿Me fío de mi intuición con esta persona?». Su sí no es impulsivo: se basa en lo que ya percibes, aunque todavía no tengas pruebas. Invertida, la respuesta sigue siendo sí, pero con una condición: asegúrate de que no dices que sí para complacer a alguien o por miedo a decepcionar. Si tu respuesta solo protege a otra persona, revísala. Puedes plantear tu propia pregunta en el [tarot sí o no de una sola carta](/es/tarot-si-o-no/).
 

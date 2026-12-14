@@ -20,7 +20,7 @@ Quando chiedi "cosa prova questa persona per me?", il Sette di Spade descrive sp
 
 Rovesciato, il Sette di Spade suggerisce che quei sentimenti nascosti stiano cercando una via d'uscita: la persona potrebbe sentire il bisogno di essere più sincera con te. Prendi queste indicazioni come tendenze da osservare, non come la lettura certa della mente altrui. La chiarezza arriva solo da una conversazione onesta.
 
-## Sette di Spade: sì o no?
+## Sette di Spade nelle domande sì o no: l'interpretazione completa
 
 **No** – con il Sette di Spade quello che si vede non è tutto quello che c'è, e per questo la carta frena. Quando una situazione richiede di aggirare le regole, nascondere qualcosa o fidarsi di qualcuno che non mostra le carte, la risposta della carta è prudente. Domande come "Posso fidarmi di questa offerta?" o "Conviene firmare senza leggere tutto?" ricevono un no chiaro. Rovesciato, il no resta, ma l'accento si sposta sulla verità che sta emergendo: aspettare di sapere di più può cambiare la situazione. Prova i [tarocchi sì o no](/it/tarocchi-si-o-no/) per una domanda formulata con precisione.
 

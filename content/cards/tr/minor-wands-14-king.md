@@ -20,7 +20,7 @@ Bekârlar için ters kart, yüksek beklentileri ve bir tür "ya hep ya hiç" tav
 
 Ters geldiğinde ise kart, ilginin gururla ya da kontrol isteğiyle karıştığını gösterebilir. Kişi seni önemsiyor olabilir ama zayıf görünmekten çekindiği için duygularını açıkça göstermiyor ya da ilişkinin şartlarını tek başına belirlemek istiyor. Bunu bir eğilim olarak düşün; gerçek duyguları ancak açık bir konuşma ortaya koyar.
 
-## Asaların Kralı: evet mi hayır mı?
+## Asaların Kralı evet-hayır sorularında: ayrıntılı yorum
 
 **Evet** – Asaların Kralı, sorumluluk almaya hazırsan güçlü bir evet verir. Kartın enerjisi vizyon ve kararlılıktır; özellikle liderlik, girişim ve uzun vadeli hedeflerle ilgili sorularda destekleyicidir: "Bu ekibi yönetmeyi kabul etmeli miyim?", "Kendi şirketimi kurmalı mıyım?" Ters geldiğinde cevap evet olarak kalır, ama yanına bir soru ekler: Bu kararı bir vizyon için mi, yoksa sadece haklı çıkmak için mi veriyorsun? Kendi sorunu [tek kartlık evet hayır tarot](/tr/evet-hayir-tarot/) ile sorabilirsin.
 

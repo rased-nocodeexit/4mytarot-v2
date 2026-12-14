@@ -20,7 +20,7 @@ Cuando preguntas «¿qué siente por mí?» y aparecen Los Enamorados, la carta 
 
 Invertida, la carta apunta a sentimientos reales pero divididos: puede haber cariño y, al mismo tiempo, dudas por otra persona, otra prioridad o miedo a lo que supone elegir. Lee esto como una pista para reflexionar y no como un mapa de su corazón; solo una conversación directa puede confirmarlo.
 
-## Los Enamorados: ¿sí o no?
+## Los Enamorados en preguntas de sí o no: la interpretación completa
 
 **Sí**. Los Enamorados dan un sí cálido, sobre todo cuando la pregunta toca tus valores. La razón está en la escena: dos personas que se encuentran sin máscaras y bajo la mirada de algo más alto que ellas. Responden muy bien a preguntas como «¿Le digo lo que siento?», «¿Acepto el trabajo que encaja con lo que me importa?» o «¿Nos vamos a vivir juntos?». Si la carta sale invertida, la respuesta sigue siendo sí, pero con una condición: aclara primero si el deseo es tuyo o si eliges por presión, por costumbre o por miedo a la soledad. Formula tu propia pregunta en el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
 

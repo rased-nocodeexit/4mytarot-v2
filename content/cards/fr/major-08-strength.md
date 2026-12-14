@@ -20,7 +20,7 @@ Pour les célibataires, la carte inversée pointe plutôt le doute de soi. Tu re
 
 Inversée, la carte évoque plutôt une insécurité : la personne peut tenir à toi tout en se retenant par peur d'être rejetée, ou réagir avec irritation parce que ses émotions la débordent. Lis ces signes comme une tendance, un point de départ pour réfléchir. Les sentiments d'autrui ne se devinent pas avec certitude ; ils se découvrent en parlant.
 
-## La Force : oui ou non ?
+## La Force dans les questions oui ou non : l'interprétation complète
 
 **Oui** – La Force soutient ta demande, avec une nuance : c'est un oui qui se construit dans la durée. La femme n'a pas dompté le lion en une seconde ; la carte promet moins un succès rapide qu'une réussite par la persévérance et le sang-froid. Elle répond bien aux questions du type « Dois-je continuer à faire des efforts pour réparer cette amitié ? » ou « Suis-je capable de relever ce défi ? ». Inversée, la réponse reste oui, mais l'obstacle principal est ton propre doute. Pose ta question dans le [tirage oui ou non](/fr/tarot-oui-non/) pour une réponse en une carte.
 

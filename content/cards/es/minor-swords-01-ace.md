@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el As de Espadas, la carta sue
 
 Invertido, puede apuntar a alguien con pensamientos contradictorios sobre ti, que le da demasiadas vueltas a todo o que no encuentra las palabras adecuadas. Considéralo una tendencia y no una certeza sobre la mente de otra persona; para saber lo que siente, lo más fiable sigue siendo preguntárselo.
 
-## As de Espadas: ¿sí o no?
+## As de Espadas en preguntas de sí o no: la interpretación completa
 
 **Sí** – el As de Espadas da un sí nítido. Es la carta de la decisión tomada y de la idea que por fin encaja, por eso responde muy bien a preguntas como «¿Presento mi candidatura?», «¿Le cuento la verdad sobre lo que pasó?» o «¿Me apunto a esta formación?». Su sí viene con una exigencia: actuar con honestidad y con la información sobre la mesa. Invertido, la respuesta sigue siendo sí, pero pide primero aclarar los datos, despejar malentendidos o reformular la pregunta si está mal planteada. Pruébalo con tu propia consulta en el [tarot sí o no](/es/tarot-si-o-no/).
 

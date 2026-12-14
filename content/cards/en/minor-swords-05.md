@@ -20,7 +20,7 @@ When you ask "what do they feel for me?" and draw the Five of Swords, the card t
 
 Reversed, it can suggest that they are tired of the struggle and more open to making peace, or that they regret how something was handled. Read this as a reflection to weigh against what you know, because no card can confirm what is going on inside another person; only they can.
 
-## Five of Swords: yes or no?
+## Five of Swords in yes-or-no questions: the full reading
 
 **No** – the Five of Swords leans towards no, because even a "yes" here would likely come at a cost that outweighs the gain. The card fits questions such as "Should I push to win this argument?", "Should I take the promotion if it means stepping on a colleague?" or "Should I send that angry message?" Its answer is to look again at what you would really be winning. Reversed, the answer is still no for the plan as it stands, while the door to a different, fairer approach opens. You can ask about your own situation through the [one-card yes or no tarot](/en/yes-no-tarot/).
 

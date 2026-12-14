@@ -20,7 +20,7 @@ Bekârlar için ters kart, yeni biriyle tanışırken daha ilk buluşmada geçmi
 
 Ters geldiğinde kart, bu temkinin yorgunluğa dönüştüğüne işaret edebilir: kişi ya duvarlarını indirmeye hazır olduğunu hissediyor ya da artık uğraşacak gücü kendinde bulamıyor. İkisini ayırt etmenin yolu kart değil, açık bir konuşmadır. Bunu bir eğilim olarak oku; birinin içinden geçeni ancak o kişi sana söyleyebilir.
 
-## Asaların Dokuzlusu: evet mi hayır mı?
+## Asaların Dokuzlusu evet-hayır sorularında: ayrıntılı yorum
 
 **Belki** – Asaların Dokuzlusu, cevabın henüz tamamlanmamış bir çabaya bağlı olduğunu söyler. Kartta adam hâlâ ayakta, ama sargılı başıyla bedel ödediğini de gösteriyor. Yani hedef ulaşılabilir görünür, fakat ne kadar enerjin kaldığı ve son aşamayı nasıl yürüttüğün sonucu belirler. Ters geldiğinde bu belki daha zayıf bir belkiye döner: önce dinlenmen ya da yardım istemen gerekebilir. Kart özellikle "Bu işe devam etmeli miyim?", "Biraz daha beklesem değer mi?" gibi dayanma sorularına iyi cevap verir. Kendi sorunu [tek kartlık evet hayır tarot](/tr/evet-hayir-tarot/) ile sorabilirsin.
 

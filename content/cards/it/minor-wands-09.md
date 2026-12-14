@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Nove di Bastoni, la carta tende a des
 
 Rovesciata, la carta può parlare di sentimenti offuscati dalla stanchezza: interesse sincero, ma poca energia per investirlo, oppure un atteggiamento difensivo che tiene l'altro a distanza. Prendila come una tendenza su cui riflettere. Cosa sente davvero qualcuno puoi scoprirlo solo parlandone apertamente con quella persona.
 
-## Nove di Bastoni: sì o no?
+## Nove di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Nove di Bastoni non chiude la porta, ma nemmeno la spalanca. La risposta dipende da quanta forza ti resta per l'ultimo tratto: l'obiettivo è vicino, eppure arrivarci richiede ancora un impegno che solo tu puoi valutare. La carta risponde bene a domande di resistenza, come "Ha senso ripresentarmi all'esame?" o "Devo portare a termine questo progetto anche se sono esausto?". Rovesciata, il forse si sposta verso una pausa: prima di decidere, recupera energie. Puoi porre la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

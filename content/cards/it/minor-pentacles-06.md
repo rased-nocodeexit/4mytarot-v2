@@ -20,7 +20,7 @@ Quando chiedi "cosa prova per me?" e peschi il Sei di Denari, la carta tende a d
 
 Rovesciata, la carta può riflettere sentimenti mescolati a un senso di debito, o un interesse che arriva con delle condizioni. Prendila come uno spunto su cui riflettere: solo l'altra persona può dirti cosa prova davvero.
 
-## Sei di Denari: sì o no?
+## Sei di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Sei di Denari dà un sì generoso, soprattutto quando la domanda riguarda uno scambio. Le risorse circolano e la bilancia è in equilibrio: la carta favorisce chi chiede aiuto in modo onesto e chi lo offre senza secondi fini. Risponde bene a domande come "Posso chiedere un prestito a un familiare?", "Accetto questa offerta?" o "Devo aiutare quell'amico?". Rovesciata, il sì rimane, ma chiede di guardare le condizioni: chi dà, chi riceve, e se l'accordo è chiaro per tutti. Per una risposta rapida alla tua domanda puoi usare i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

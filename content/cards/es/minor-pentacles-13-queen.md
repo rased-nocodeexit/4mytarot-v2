@@ -20,7 +20,7 @@ Un cariño protector y muy concreto: eso suele describir la Reina de Oros cuando
 
 Invertida, la carta puede indicar a alguien que te quiere pero tiene la energía bajo mínimos y se siente poco valorado, o que muestra su interés de forma controladora. Sírvete de esto como punto de partida para reflexionar: los sentimientos de otra persona solo se conocen hablando con ella.
 
-## Reina de Oros: ¿sí o no?
+## Reina de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – la Reina de Oros responde sí con una condición tácita: que la decisión sea sostenible en la vida real. Es un sí de recursos disponibles, de terreno fértil. Encaja especialmente con preguntas sobre el hogar, el cuidado y la economía doméstica: «¿Adoptamos un perro?», «¿Me mudo a una casa con jardín?», «¿Reduzco mi jornada para tener más tiempo en casa?». Invertida, la respuesta sigue siendo sí, aunque te pide comprobar que no te estás sobrecargando y que no buscas seguridad material para tapar otra necesidad. Puedes plantear tu pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 

@@ -20,7 +20,7 @@ Quando chiedi «cosa prova per me?» ed esce Il Diavolo, la carta tende a descri
 
 Rovesciato, Il Diavolo può indicare che la persona sta cercando di prendere le distanze da questa intensità, o che si sta rendendo conto di un legame che non le fa bene. Considera questa lettura una tendenza da osservare, non la verità sui sentimenti altrui: solo il dialogo diretto chiarisce che cosa c'è davvero.
 
-## Il Diavolo: sì o no?
+## Il Diavolo nelle domande sì o no: l'interpretazione completa
 
 **No** – Il Diavolo sconsiglia di procedere, almeno nella forma che stai valutando. La carta mette in luce un prezzo nascosto: un'offerta di lavoro allettante che ti legherebbe a condizioni poco chiare, un acquisto che pesa più di quanto sembri, una relazione che riprenderesti solo per paura della solitudine. Rovesciato, il no si fa meno netto nel tono, ma resta: indica che ti stai liberando da una tentazione e che ora hai più margine per scegliere. La carta è particolarmente utile per domande come «Devo cedere a questa proposta?». Prova con la tua domanda nei [tarocchi sì o no online](/it/tarocchi-si-o-no/).
 

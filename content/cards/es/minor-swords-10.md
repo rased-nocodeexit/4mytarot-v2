@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Diez de Espadas, la carta s
 
 Invertida, la carta puede apuntar a que esa persona empieza a recuperarse y a mirar lo ocurrido con más distancia. Tómalo como una tendencia para reflexionar, no como certeza sobre otra mente. Lo que alguien siente de verdad solo puede contártelo esa persona, cuando esté lista.
 
-## Diez de Espadas: ¿sí o no?
+## Diez de Espadas en preguntas de sí o no: la interpretación completa
 
 **No** – el Diez de Espadas da uno de los noes más claros del mazo. Indica que esa situación, tal como la planteas, ha llegado a su fin. Si la pregunta es «¿Volveremos a estar juntos como antes?» o «¿Puedo salvar este proyecto?», la carta sugiere aceptar que esa versión ha terminado. Su no, sin embargo, no es una condena: libera energía para lo siguiente. Invertida, la respuesta sigue siendo no a lo antiguo, pero señala que la recuperación ya ha empezado. Plantea tu propia pregunta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

@@ -20,7 +20,7 @@ Drawn for "what do they feel for me?", the upright Two of Wands tends to show so
 
 Reversed, the card can suggest feelings restrained by fear of change: they like you, yet hesitate to leave a familiar situation or routine. Hold this as a tendency to reflect on; what someone actually feels, only they can tell you.
 
-## Two of Wands: yes or no?
+## Two of Wands in yes-or-no questions: the full reading
 
 **Yes** – the Two of Wands answers yes, with one condition attached: you have to choose. The card stands for vision and the courage to expand, so it supports questions like "Should I apply for a position in another city?", "Should I take my side project further?" or "Should we plan that big trip next year?" It is less suited to questions where you hope things will happen without your involvement. Reversed, the answer remains yes, but fear or over-planning becomes the brake, and you may be waiting for a certainty that only comes after you act. Put your own question to the [yes or no tarot](/en/yes-no-tarot/), or explore what to do next in [the Two of Wands in decisions](/en/guide/cards/two-of-wands-tarot-decision/).
 

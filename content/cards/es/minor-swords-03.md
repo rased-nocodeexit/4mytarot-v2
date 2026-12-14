@@ -20,7 +20,7 @@ En una pregunta sobre lo que siente otra persona, el Tres de Espadas suele descr
 
 Invertido, sugiere que lo más agudo del dolor empieza a quedar atrás y que esa persona podría estar más dispuesta a hablar, a entender o a perdonar. Son tendencias para reflexionar, no certezas: lo que alguien siente de verdad solo se aclara en una conversación honesta, cuando las dos partes estén preparadas para tenerla.
 
-## Tres de Espadas: ¿sí o no?
+## Tres de Espadas en preguntas de sí o no: la interpretación completa
 
 **No** – el Tres de Espadas se inclina hacia el no. La carta habla de una decepción o de una verdad que duele, y eso rara vez es buena base para un sí. No es un castigo ni una amenaza: muchas veces solo confirma algo que ya intuías. Responde con especial claridad a preguntas como «¿Vuelvo con mi ex?», «¿Hago como si no me hubiera dolido?» o «¿Sigo en un proyecto que me ha decepcionado?». Invertido, el no se suaviza: la herida empieza a sanar, pero todavía no es momento de grandes decisiones. Si quieres plantear otra pregunta, usa el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 

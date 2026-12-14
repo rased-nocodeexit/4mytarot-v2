@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece El Colgado, la carta suele
 
 Invertido, El Colgado puede indicar que esa indecisión se ha vuelto cómoda y que la persona se queda en el limbo porque no elegir le resulta más fácil. Tómalo como una tendencia sobre la que reflexionar, no como un dato sobre su corazón: lo que siente de verdad solo lo sabrás hablando con ella.
 
-## El Colgado: ¿sí o no?
+## El Colgado en preguntas de sí o no: la interpretación completa
 
 **Quizás**. El Colgado deja la respuesta en el aire porque la situación todavía no está madura. Suele faltar una pieza: información que llegará más tarde, la decisión de otra persona o un cambio de enfoque por tu parte. La carta responde especialmente bien a preguntas de tiempo y de actitud, como «¿Es buen momento para insistir?» o «¿Espero su respuesta antes de aceptar otra oferta?». Invertido, el quizás se inclina hacia la prudencia: revisa si estás esperando por miedo más que por estrategia. Puedes plantear tu pregunta en el [tarot sí o no con una carta](/es/tarot-si-o-no/).
 

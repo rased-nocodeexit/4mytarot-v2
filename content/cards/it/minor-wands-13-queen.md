@@ -20,7 +20,7 @@ Se peschi la Regina di Bastoni chiedendoti cosa prova qualcuno per te, la carta 
 
 Rovesciata, invece, la carta può suggerire un'insicurezza mascherata da sicurezza: la persona prova qualcosa, ma teme di perdere il controllo, e questo può emergere come possessività, orgoglio ferito o freddezza improvvisa. Prendi questa lettura come uno spunto per osservare, non come una verità sull'altro; solo la persona stessa può dirti cosa sente.
 
-## Regina di Bastoni: sì o no?
+## Regina di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – la Regina di Bastoni dà un sì pieno di fiducia. È la carta di chi si fa avanti e occupa il proprio spazio, quindi risponde particolarmente bene a domande di visibilità: "Mi candido per quella posizione?", "Presento il mio progetto alla riunione?", "Mi metto in gioco anche se gli altri hanno più esperienza?". Rovesciata il sì resta, ma chiede di controllare la motivazione: lo fai per te o per dimostrare qualcosa a qualcuno? Puoi formulare la tua domanda nei [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

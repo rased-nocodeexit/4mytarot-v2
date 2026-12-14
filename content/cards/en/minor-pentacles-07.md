@@ -20,7 +20,7 @@ When you ask about someone's feelings and draw the Seven of Pentacles, the card 
 
 Reversed, the card can hint at impatience or uncertainty: the person may feel the connection is not developing the way they hoped, or may be weighing whether to keep investing at all. Take this as a description of a possible inner process, not a fact about their heart. A calm, direct question will tell you more than any card.
 
-## Seven of Pentacles: yes or no?
+## Seven of Pentacles in yes-or-no questions: the full reading
 
 **Maybe** – the Seven of Pentacles answers "not decided yet". The plant is growing, but the harvest is not ready, so the outcome depends on time and on whether you keep tending what you started. For questions such as "Will this project pay off?" or "Should I stay on this course?", the card leans towards yes if you are willing to wait and adjust. For "Will it happen this week?", it leans away. Reversed, the maybe becomes a prompt to reassess: the approach may need changing before more effort goes in. Put your own question to the [yes or no tarot](/en/yes-no-tarot/).
 

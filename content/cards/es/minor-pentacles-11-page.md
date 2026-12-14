@@ -20,7 +20,7 @@ Esta sota, cuando responde a la pregunta por los sentimientos de alguien, tiende
 
 Invertida, puede señalar a alguien inseguro, que duda de estar a la altura o no sabe cómo dar el siguiente paso, y por eso se queda quieto. Úsalo como orientación y no como diagnóstico de su corazón: lo que la otra persona siente de verdad solo puede contártelo ella.
 
-## Sota de Oros: ¿sí o no?
+## Sota de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – la Sota de Oros da un sí de comienzo: la respuesta es favorable, pero el resultado dependerá de lo que trabajes a partir de ahora. Es la carta del primer paso concreto, de la semilla que ya tienes en la mano. Responde muy bien a preguntas sobre aprendizaje y proyectos incipientes: «¿Me apunto a ese curso?», «¿Acepto unas prácticas aunque empiecen desde abajo?», «¿Abro una cuenta de ahorro para el viaje?». Invertida, el sí se mantiene, aunque pide comprobar si de verdad vas a dedicar el tiempo necesario o si solo te atrae la idea. Haz tu consulta en el [tarot sí o no gratis](/es/tarot-si-o-no/).
 

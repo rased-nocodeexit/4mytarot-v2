@@ -20,7 +20,7 @@ Cuando la pregunta es qué siente alguien por ti y aparece El Diablo, la carta h
 
 Invertido, El Diablo sugiere que la persona quiere tomar distancia de ese enganche, o que está empezando a ver la relación con más claridad. Recuerda que la carta señala una tendencia para tu propia reflexión: lo que alguien siente solo lo puedes saber si esa persona te lo cuenta.
 
-## El Diablo: ¿sí o no?
+## El Diablo en preguntas de sí o no: la interpretación completa
 
 **No**. El Diablo responde no porque lo que deseas, tal como lo planteas ahora, puede estar ligado a un impulso, una tentación o una situación que te resta libertad. Es una carta muy clara ante preguntas como «¿Le escribo otra vez aunque siempre acabo mal?» o «¿Acepto ese dinero rápido aunque las condiciones no me convencen?». Invertido, la respuesta sigue siendo no, pero con una diferencia: indica que ya estás viendo la trampa y que tienes margen para elegir otra cosa. Para una respuesta rápida a tu propia pregunta, usa el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

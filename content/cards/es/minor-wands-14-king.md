@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y sale el Rey de Bastos, la carta tiende
 
 Invertido, puede apuntar a sentimientos intensos mezclados con necesidad de control, o a alguien que te quiere, pero a su manera y a su ritmo. Toma esta interpretación como una tendencia para reflexionar; lo que alguien siente de verdad solo lo descubrirás si hablas con esa persona.
 
-## Rey de Bastos: ¿sí o no?
+## Rey de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Rey de Bastos da un sí firme, el de quien ya tiene un plan. Responde especialmente bien a preguntas sobre asumir responsabilidad o lanzar algo propio: «¿Me hago cargo de la dirección del proyecto?», «¿Doy el paso de trabajar como autónomo?» o «¿Propongo mi idea a la junta directiva?». Su sí se apoya en la experiencia, no en la suerte. Invertido, sigue siendo sí, pero con dos condiciones: escucha a quienes se verán afectados por tu decisión y revisa si tus cifras son realistas o solo optimistas. Puedes consultar tu pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
 

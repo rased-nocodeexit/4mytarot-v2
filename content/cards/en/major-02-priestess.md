@@ -20,7 +20,7 @@ Asked "what does this person feel for me?", The High Priestess tends to describe
 
 Reversed, the card points to feelings the person has not yet admitted even to themselves, or to someone who has withdrawn emotionally and is hard to reach. Hold these readings lightly; they describe a possible tendency, and a calm, direct conversation will tell you far more than any card.
 
-## The High Priestess: yes or no?
+## The High Priestess in yes-or-no questions: the full reading
 
 **Maybe** – The High Priestess leaves the answer open because something important is not yet visible. Information is missing, the timing is not ripe, or your own instinct has not yet settled. She answers questions about timing well, for example "Should I tell them how I feel now?" or "Should I sign this week?", and her reply is usually: wait, watch, and listen to your first quiet impression. Reversed, the maybe remains, but it shifts the focus to you: you may already sense the answer and be avoiding it. To ask again with a single card, use the [yes or no tarot reading](/en/yes-no-tarot/).
 

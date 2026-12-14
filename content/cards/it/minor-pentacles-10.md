@@ -19,7 +19,7 @@ Quando chiedi "cosa prova per me?" e compare il Dieci di Denari, la carta tende 
 
 Rovesciata, la carta può indicare sentimenti sinceri ma condizionati da altri, per esempio dalle opinioni della famiglia o da preoccupazioni economiche. Prendila come una tendenza su cui riflettere: per sapere cosa prova davvero qualcuno, la strada è parlargli.
 
-## Dieci di Denari: sì o no?
+## Dieci di Denari nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Dieci di Denari dà un sì solido, di quelli che reggono nel tempo. La carta favorisce soprattutto le domande che guardano lontano: "Compriamo casa insieme?", "Entro nell'azienda di famiglia?", "Mi trasferisco vicino ai miei genitori?", "Facciamo un investimento a lungo termine?". Il suo sì premia la pazienza più della rapidità. Rovesciata, la risposta resta affermativa, ma chiede di chiarire prima gli aspetti pratici: chi paga cosa, chi decide, quali accordi mettere per iscritto. Prova a fare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

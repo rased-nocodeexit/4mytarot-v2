@@ -20,7 +20,7 @@ Quando chiedi cosa prova qualcuno per te e appare il Re di Spade, la carta descr
 
 Rovesciata, la carta può indicare emozioni tenute sotto chiave, oppure un interesse in cui il controllo pesa più dell'affetto. Prendi questa lettura come uno spunto per osservare, non come una certezza: solo la persona può dirti cosa sente davvero.
 
-## Re di Spade: sì o no?
+## Re di Spade nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Re di Spade non si sbilancia finché non ha pesato i fatti. Per lui la risposta giusta dipende dalle prove, non dalle speranze, e per questo la carta resta neutra. Funziona bene con domande che richiedono una valutazione oggettiva: "Firmo questo contratto?", "Questa decisione è equa per tutti?", "Ho abbastanza informazioni per scegliere?". Se hai fatto bene i conti, il forse si sposta verso il sì; se stai decidendo sull'onda di un'emozione, chiede di aspettare. Rovesciato, il forse diventa un invito alla prudenza, soprattutto se qualcuno ti mette fretta o pretende di avere ragione per principio. Prova a porre la tua domanda nei [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

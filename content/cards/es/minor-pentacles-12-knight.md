@@ -20,7 +20,7 @@ Ante la pregunta «¿qué siente por mí?», el Caballero de Oros tiende a descr
 
 Invertida, la carta puede apuntar a alguien que siente afecto pero no sabe expresarlo, o que vive el vínculo más como costumbre que como elección. Lo que muestra la carta es una tendencia sobre la que pensar; lo que alguien siente de verdad solo lo descubrirás hablando con esa persona.
 
-## Caballero de Oros: ¿sí o no?
+## Caballero de Oros en preguntas de sí o no: la interpretación completa
 
 **Sí** – el Caballero de Oros responde que sí, aunque a su ritmo. Es un sí que se gana con trabajo constante y que rara vez se cumple de la noche a la mañana. La carta favorece las preguntas en las que la perseverancia es decisiva: «¿Sigo con esta formación aunque me quede un año?», «¿Me conviene este empleo estable?» o «¿Mantengo el plan de ahorro para comprar casa?». Invertido, el sí sigue en pie, pero avisa de que el exceso de cautela o la rutina pueden retrasarlo; quizá necesitas acelerar un poco o cambiar de método. Comprueba tu propia pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

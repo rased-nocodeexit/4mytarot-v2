@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece La Luna, la carta suele de
 
 Invertida, la carta sugiere que esa niebla empieza a levantarse y que la persona está más cerca de entender lo que siente, o de decirlo. Tómalo como una tendencia para reflexionar, no como un dato: lo que otra persona siente solo lo sabes cuando te lo cuenta.
 
-## La Luna: ¿sí o no?
+## La Luna en preguntas de sí o no: la interpretación completa
 
 **No**. La Luna tiende al no, sobre todo cuando la pregunta pide una respuesta rápida. La razón está en la escena: el camino se ve solo a medias y falta información para decidir con seguridad. Más que un rechazo definitivo, es un «todavía no lo sabes». Invertida, la respuesta sigue siendo no, aunque más suave: la claridad se acerca y conviene esperar a que llegue antes de comprometerte. Responde bien a preguntas como «¿Firmo ya este contrato?» o «¿Me creo este rumor?». Puedes plantear tu propia consulta en el [tarot sí o no de una carta](/es/tarot-si-o-no/).
 

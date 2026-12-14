@@ -17,6 +17,7 @@ import { cn } from '@/ui/cn'
 import { CardArt, CardFan, CtaPanel, PageHeader, PageSection, h2Class, h3Class, overlineClass, panelClass } from '@/ui/page'
 import { Badge, ButtonLink, Container } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/tarot-reading-online'>
 
@@ -272,6 +273,7 @@ export default async function TarotOnlinePage(props: Props) {
           </div>
         </section>
 
+        <ContextLinks locale={locale} set="free" exclude={['tarotOnline']} />
         <FaqBlock title={t('tarotOnline.faq.title')} items={faq} />
 
         <CtaPanel

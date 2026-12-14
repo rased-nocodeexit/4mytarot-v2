@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Sette di Denari, la carta tende a des
 
 Rovesciata, la carta può indicare impazienza, dubbi su quanto si stia ricevendo in cambio o la sensazione di aver aspettato troppo. Leggila come una tendenza: il modo più semplice per sapere cosa prova l'altra persona è chiederlo, rispettando i suoi tempi.
 
-## Sette di Denari: sì o no?
+## Sette di Denari nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Sette di Denari risponde forse, perché il raccolto non è ancora pronto. La pianta è cresciuta e i frutti si vedono, ma decidere adesso sarebbe come raccogliere troppo presto. La carta è utile per domande come "Vale la pena continuare questo progetto?", "Devo aspettare prima di rispondere?" o "Questo investimento darà frutti?": la risposta dipende da una verifica onesta di ciò che hai fatto finora. Rovesciata, il forse si sposta verso una revisione della strategia. Prova a formulare la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

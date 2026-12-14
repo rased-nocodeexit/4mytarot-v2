@@ -20,7 +20,7 @@ Se peschi il Fante di Coppe chiedendo "cosa prova per me?", la carta parla in ge
 
 Rovesciato, il Fante di Coppe può indicare sentimenti confusi o altalenanti: la persona prova qualcosa ma reagisce con insicurezza, oppure idealizza la relazione più di quanto la viva. Prendi queste indicazioni come tendenze, non come certezze: per sapere cosa prova qualcuno serve un dialogo aperto.
 
-## Fante di Coppe: sì o no?
+## Fante di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Fante di Coppe dice sì, ma con dolcezza: è un sì agli inizi, alla curiosità, a ciò che nasce dal cuore. Funziona bene per domande come "Dovrei mandare io il primo messaggio?", "Vale la pena iscrivermi a questo corso di pittura?" o "Posso fidarmi di questa intuizione?". Non promette risultati rapidi, ma incoraggia ad avvicinarti alle cose con apertura. Rovesciato, il sì rimane, ma chiede di verificare se stai agendo sull'onda di un impulso passeggero. Per la tua domanda puoi usare i [tarocchi sì o no con una carta](/it/tarocchi-si-o-no/).
 

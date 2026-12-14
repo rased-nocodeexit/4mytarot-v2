@@ -20,7 +20,7 @@ Alla domanda «cosa prova per me?», La Morte tende a descrivere sentimenti in p
 
 Rovesciata, la carta indica più spesso emozioni bloccate: qualcuno che sente il bisogno di un cambiamento ma lo evita, o che resta legato al passato. Leggi tutto questo come una tendenza da esplorare, non come una certezza su ciò che accade nel cuore dell'altro.
 
-## La Morte: sì o no?
+## La Morte nelle domande sì o no: l'interpretazione completa
 
 **No** – nelle domande sì o no La Morte indica che la situazione, così come la immagini, è arrivata alla fine del suo ciclo. Se chiedi «Tornerà tutto come prima?» o «Questo progetto andrà avanti senza cambiamenti?», la carta risponde che la forma attuale non regge più. Rovesciata, il no resta, ma l'accento cade sulla resistenza: stai cercando di tenere in vita qualcosa che ti chiede di essere lasciato. La carta funziona bene per domande sulla continuità e sul ritorno al passato, meno per quelle su un inizio. Puoi provare con la tua domanda nei [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

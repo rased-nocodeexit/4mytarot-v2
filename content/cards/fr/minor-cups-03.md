@@ -20,7 +20,7 @@ Quand tu interroges les cartes sur les sentiments de quelqu'un, le Trois de Coup
 
 Inversé, le Trois de Coupes évoque une affection qui reste en surface : la personne profite des bons moments partagés mais esquive les conversations plus profondes. Lis cela comme une tendance à vérifier, jamais comme la certitude de ce qu'elle ressent.
 
-## Trois de Coupes : oui ou non ?
+## Trois de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Trois de Coupes donne un oui festif et généreux. Les coupes sont levées : quelque chose a abouti et mérite d'être partagé. La carte répond particulièrement bien aux questions qui touchent au collectif, comme « Est-ce une bonne idée d'organiser cette fête ? », « Dois-je rejoindre cette association ? » ou « Partir en vacances avec ces amis, est-ce un bon plan ? ». Inversée, la réponse reste positive, avec une réserve : assure-toi que tu dis oui par envie et non par peur de décevoir, et évite les excès. Tu peux tester ta question avec le [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

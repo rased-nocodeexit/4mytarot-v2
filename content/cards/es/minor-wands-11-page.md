@@ -20,7 +20,7 @@ Cuando preguntas «¿qué siente por mí?» y sale la Sota de Bastos, la carta s
 
 Invertida, la carta puede apuntar a un interés intermitente: mensajes intensos un día y silencio al siguiente, o una atracción real que se enfría en cuanto aparece la primera exigencia. Tómalo como una tendencia para pensar, no como un dato seguro; lo que alguien siente solo te lo puede contar esa persona.
 
-## Sota de Bastos: ¿sí o no?
+## Sota de Bastos en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Sota de Bastos dice que sí, con el gesto de quien levanta la mano para apuntarse. Responde especialmente bien a preguntas sobre empezar algo: «¿Me inscribo en el taller de cerámica?», «¿Le escribo yo primero?» o «¿Presento mi idea en la reunión del lunes?». Su sí es un permiso para probar, no una garantía de resultado, porque la carta habla del primer paso y no del último. Invertida, el sí se mantiene, aunque con una condición: comprueba que no te lanzas solo por aburrimiento y que tendrás tiempo para seguir cuando pase la emoción del arranque. Plantea tu propia pregunta en el [tarot sí o no online](/es/tarot-si-o-no/).
 

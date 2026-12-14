@@ -20,7 +20,7 @@ Upright, the Ace of Wands as feelings speaks of attraction with real energy behi
 
 Reversed, the Ace suggests interest that is held back or uncertain. They may be attracted but cautious, distracted by other parts of their life, or unsure whether to act on what they feel. Read this as a tendency to reflect on rather than as knowledge of their inner life. Asking them, kindly and directly, is the reliable way to find out where you stand.
 
-## Ace of Wands: yes or no?
+## Ace of Wands in yes-or-no questions: the full reading
 
 **Yes** – the Ace of Wands is one of the most energetic yes cards in the deck. It says yes to beginnings: "Should I start the course?", "Should I pitch my idea to the team?", "Should I ask them out?" Because the card is a seed, the yes refers to taking the first step, not to guaranteeing the result. Reversed, the answer stays yes, but the card advises you to check motivation and timing. Is the idea ready, and do you have the energy to follow it through once the first excitement has passed? Ask your own question with the [yes or no tarot](/en/yes-no-tarot/).
 

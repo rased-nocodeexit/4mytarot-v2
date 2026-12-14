@@ -20,7 +20,7 @@ If The Emperor appears when you ask "what are their feelings for me?", it usuall
 
 Reversed, the card can hint that the person wants control more than closeness, or that they hide their emotions behind duty and rarely let you see what they feel. As with any card drawn for another person, take this as a tendency to reflect on; what someone really feels is theirs to tell you.
 
-## The Emperor: yes or no?
+## The Emperor in yes-or-no questions: the full reading
 
 **Yes** – The Emperor gives a firm yes, as long as there is a plan behind it. He answers structured questions well: "Should I sign the contract?", "Is it time to make our relationship official?", "Should I take on the leadership role?" His yes rewards preparation, clear agreements and follow-through. Reversed, the answer stays yes, but he asks whether you are clinging too tightly to control or following a plan that someone else wrote for you. You can test your own question with a single card in the [yes or no tarot](/en/yes-no-tarot/).
 

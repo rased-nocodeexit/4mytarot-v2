@@ -20,7 +20,7 @@ Asked "what does this person feel for me?", the Knight of Pentacles points to fe
 
 Reversed, the card can suggest feelings that have stalled. They care, but caution, fear of change or sheer habit keeps things exactly where they are. See this as a pattern to observe and discuss, not as certain knowledge of what is going on inside them.
 
-## Knight of Pentacles: yes or no?
+## Knight of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Knight of Pentacles answers yes, but on its own timetable. It is a patient yes that tends to come through effort rather than luck. It suits questions such as "Will the training plan pay off if I stick to it?", "Should I accept the stable job over the exciting one?" or "Is it right to keep paying off this loan before I travel?" Reversed, the answer stays yes, yet the card asks whether you are moving at all or merely repeating yourself; a small change may be needed to get results. You can ask your own question in the [one-card yes or no tarot](/en/yes-no-tarot/).
 

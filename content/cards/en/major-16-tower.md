@@ -20,7 +20,7 @@ As feelings, The Tower suggests a strong, unsettled reaction. The person may hav
 
 Reversed, it often points to feelings the person is suppressing because acknowledging them would turn their plans upside down. See this as a direction to explore, not a fact about another person's mind. A direct, honest conversation will tell you more than any card.
 
-## The Tower: yes or no?
+## The Tower in yes-or-no questions: the full reading
 
 **No** – The Tower gives a no because the ground under your question is not stable enough yet. Something you are counting on may not hold: an assumption, a promise or a timeline. The card is not saying the wish is wrong, only that the current plan is likely to be shaken before it can work. Reversed, the answer is still no, and it points to a crisis you are trying to delay. It answers questions like "Is it safe to keep things as they are?" with particular clarity. Ask your own question with the [free yes or no tarot](/en/yes-no-tarot/).
 

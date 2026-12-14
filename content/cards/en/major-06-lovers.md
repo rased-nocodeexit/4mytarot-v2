@@ -20,7 +20,7 @@ If you draw The Lovers for the question "how do they feel about me?", it tends t
 
 Reversed, the attraction is usually still there, but it comes with an inner tug-of-war. The person may feel torn between you and another loyalty, or unsure whether the connection fits the life they had planned. Read this as a direction to explore, not a verdict on someone's heart; a calm, direct conversation will tell you more than any card.
 
-## The Lovers: yes or no?
+## The Lovers in yes-or-no questions: the full reading
 
 **Yes** – The Lovers answers with a clear yes, and the reason lies in the angel's blessing over the two figures: what you are asking about has the backing of both heart and conscience. It is especially telling for questions of commitment, such as "Should we move in together?", "Should I accept this partnership?" or "Is it right to say how I feel?" Reversed, the yes stays, but with a condition attached: make sure you are saying yes for your own reasons and not to please someone. You can put a question of your own to the [yes or no tarot with one card](/en/yes-no-tarot/).
 

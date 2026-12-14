@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y aparece el Diez de Copas, la carta sue
 
 Invertida, la carta puede indicar que esa persona desea esa estabilidad, pero tiene miedo de no estar a la altura, o que su idea de familia choca con la tuya. A veces hay sentimientos sinceros frenados por la presión del entorno. Tómalo como una pista para reflexionar y conversar; lo que alguien siente de verdad solo lo sabe esa persona.
 
-## Diez de Copas: ¿sí o no?
+## Diez de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Diez de Copas da un sí amplio, de los que incluyen a más gente que a ti. Responde especialmente bien a preguntas sobre convivencia, hogar o familia: «¿Nos vamos a vivir juntos?», «¿Es buena idea mudarme cerca de mis padres?», «¿Organizo yo la reunión familiar este año?». Su sí se apoya en la armonía: lo que preguntas tiende a sumar bienestar al grupo. Invertido, sigue siendo sí, pero pide revisar expectativas: quizá salga bien sin ser perfecto. Prueba con tu propia pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
 

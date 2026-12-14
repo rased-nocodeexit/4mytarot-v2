@@ -20,7 +20,7 @@ Si tu demandes « que ressent cette personne pour moi ? », le Deux d'Épées à
 
 Inversé, la carte suggère que ce barrage commence à céder : la personne se rapproche d'une décision, et ses sentiments risquent de devenir plus visibles, dans un sens ou dans l'autre. Garde ces lectures pour ce qu'elles sont, des pistes de réflexion ; ce qui se passe dans l'esprit de quelqu'un ne se devine pas avec certitude.
 
-## Deux d'Épées : oui ou non ?
+## Deux d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Deux d'Épées ne tranche pas, et c'est justement son message. La réponse n'est pas encore écrite parce qu'une décision, la tienne ou celle d'une autre personne, n'a pas été prise. Il éclaire surtout les questions où tu attends que la situation choisisse pour toi : « Dois-je accepter l'offre A ou attendre l'offre B ? », « Faut-il en parler maintenant ? ». Inversé, le peut-être se rapproche d'une réponse : les choses se débloquent, souvent parce qu'une information nouvelle arrive. Avant de tirer une autre carte, demande-toi quelle information te manque. Le [tarot oui ou non](/fr/tarot-oui-non/) peut t'aider à reformuler ta question de façon plus précise.
 

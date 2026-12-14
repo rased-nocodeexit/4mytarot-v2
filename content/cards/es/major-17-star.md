@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece La Estrella, la carta suel
 
 Invertida, La Estrella puede indicar ilusión con dudas: la persona siente algo bonito, pero teme decepcionarse o no se cree del todo merecedora. Úsalo como punto de partida para reflexionar, no como certeza; lo que alguien siente de verdad solo lo descubrirás hablando con esa persona.
 
-## La Estrella: ¿sí o no?
+## La Estrella en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Estrella responde sí, con un matiz de esperanza y de paciencia. Indica que lo que deseas tiene buenas perspectivas, sobre todo si se trata de recuperarte, empezar de nuevo o seguir una ilusión que te importa de verdad. Funciona muy bien con preguntas como «¿Vale la pena presentarme a esa convocatoria?» o «¿Puedo confiar en este nuevo comienzo?». Invertida, el sí sigue presente, pero más tímido: la carta te pide revisar si tus propias dudas están frenando lo que ya es posible. Lanza tu pregunta en el [tarot sí o no gratis con una carta](/es/tarot-si-o-no/).
 

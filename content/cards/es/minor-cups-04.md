@@ -20,7 +20,7 @@ Que salga el Cuatro de Copas cuando preguntas por los sentimientos de alguien in
 
 Invertida, la carta apunta a un interés que se reactiva: alguien que levanta la vista y empieza a valorar lo que tenía delante. Considéralo un indicio para observar con calma; lo que pasa por dentro de otra persona solo lo sabrás si te lo cuenta.
 
-## Cuatro de Copas: ¿sí o no?
+## Cuatro de Copas en preguntas de sí o no: la interpretación completa
 
 **Quizás**. La cuarta copa está ofrecida, pero todavía nadie la ha tomado; por eso la carta no da una señal clara y deja la respuesta en tus manos. Es especialmente útil cuando dudas de si de verdad quieres algo: «¿Acepto el puesto en otra ciudad?», «¿Le doy otra oportunidad a esta relación?», «¿Me apunto al viaje con mis primos?». Te pregunta si tu posible no nace de una evaluación serena o del puro hastío. Invertida, sigue siendo un quizás, aunque más despierto: tu disposición a mirar la oferta pesa más que la oferta misma. Haz tu pregunta en el [tarot sí o no](/es/tarot-si-o-no/).
 

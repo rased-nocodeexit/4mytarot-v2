@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e compare L'Eremita, la carta suggerisce sentimen
 
 Rovesciato, L'Eremita può indicare una chiusura più marcata: la persona potrebbe essere assorbita da questioni proprie e avere poca energia emotiva da offrire in questo momento. Prendila come una tendenza su cui riflettere, non come una diagnosi dei suoi sentimenti. Solo un dialogo diretto può dirti cosa prova davvero.
 
-## L'Eremita: sì o no?
+## L'Eremita nelle domande sì o no: l'interpretazione completa
 
 **Forse**: L'Eremita non dà un sì né un no, perché la risposta non è ancora pronta. Spesso segnala che ti manca un'informazione importante, oppure che la domanda stessa va ripensata con calma. Rovesciato, resta un forse, ma con un avvertimento: potresti rimandare la decisione per evitare di guardare cosa desideri davvero. La carta risponde bene a domande di maturazione, come "È il momento giusto per questo passo?", e invita a riformularle in modo aperto: "Cosa mi manca per fare questo passo con serenità?". Puoi provare con i [tarocchi sì o no con una carta](/it/tarocchi-si-o-no/).
 

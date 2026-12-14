@@ -20,7 +20,7 @@ Uscito in risposta alla domanda "cosa prova per me?", il Cinque di Spade lascia 
 
 Rovesciato, il Cinque di Spade può suggerire che il risentimento si stia sciogliendo e che l'altra persona sia stanca di tenere il punto. È una pista da verificare, non un verdetto: ciò che una persona sente lo sa solo lei, e una domanda posta senza accuse ti dirà molto di più della carta.
 
-## Cinque di Spade: sì o no?
+## Cinque di Spade nelle domande sì o no: l'interpretazione completa
 
 **No** – il Cinque di Spade tende al no perché mostra un risultato ottenuto a un prezzo che nessuno vorrebbe pagare. Anche quando la cosa che chiedi è tecnicamente raggiungibile, la carta domanda se ne valga la pena: "Devo insistere finché non ammette di avere torto?" è il tipo di domanda a cui risponde con più chiarezza. Rovesciato, il no si ammorbidisce in un invito a cercare un compromesso prima di decidere, ma non diventa un sì. Funziona bene per domande su dispute, trattative e rapporti incrinati. Hai un'altra questione aperta? Mettila alla prova con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

@@ -20,7 +20,7 @@ Cuando la pregunta es «¿qué siente por mí?» y sale el Rey de Copas, la cart
 
 Invertido, puede apuntar a alguien que siente más de lo que muestra y lo esconde tras una calma estudiada, o cuyas emociones cambian según le convenga. Recuerda que es una tendencia para reflexionar y no una certeza: la mejor fuente sobre los sentimientos de alguien sigue siendo una conversación sincera con esa persona.
 
-## Rey de Copas: ¿sí o no?
+## Rey de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Rey de Copas responde que sí, con un sí sereno y meditado. No es el entusiasmo de un comienzo, sino la confirmación de quien ya ha sopesado lo que siente y lo que conviene. Encaja muy bien con preguntas en las que hay que unir corazón y responsabilidad: «¿Me comprometo con esta relación?», «¿Acepto un puesto en el que tendría que cuidar de un equipo?», «¿Tiendo la mano para hacer las paces?». Invertido, el sí se mantiene, aunque pide revisar si decides desde la calma o desde las ganas de controlar la situación. Formula tu pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
 

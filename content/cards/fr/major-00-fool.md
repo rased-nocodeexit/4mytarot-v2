@@ -20,7 +20,7 @@ Si tu tires Le Mat en te demandant « que ressent cette personne pour moi ? », 
 
 Inversé, Le Mat suggère des émotions plus dispersées : de l'enthousiasme, puis du silence, une envie de liberté qui reprend le dessus. Prends ces pistes comme des tendances à observer ; ce que l'autre ressent vraiment, seule une conversation franche peut te l'apprendre.
 
-## Le Mat : oui ou non ?
+## Le Mat dans les questions oui ou non : l'interprétation complète
 
 **Oui** – Le Mat soutient l'élan dont parle ta question. Il répond surtout bien aux questions de commencement : « Dois-je m'inscrire à cette formation ? », « Est-ce le moment de partir quelques mois ? », « Puis-je accepter cette invitation inattendue ? ». Ce oui n'a rien d'une garantie ; il indique que l'envie est juste et qu'attendre une certitude complète risque de te bloquer. Inversée, la carte garde son oui, mais elle ajoute une condition : regarde le bord de la falaise avant de sauter, c'est-à-dire l'argent, le délai ou la personne à prévenir. Tu peux poser ta propre question au [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 

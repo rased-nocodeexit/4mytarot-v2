@@ -20,7 +20,7 @@ Si tu cherches à savoir ce que l'autre éprouve et que le Dix de Deniers appara
 
 Inversée, la carte peut évoquer des sentiments réels mais freinés par l'entourage, par une situation matérielle instable ou par la peur de s'engager « pour de bon ». Reste prudent avec ces lectures : elles indiquent une tendance, pas le contenu du cœur de quelqu'un d'autre.
 
-## Dix de Deniers : oui ou non ?
+## Dix de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Dix de Deniers répond par un oui solide, pensé pour durer. C'est la carte des projets qui engagent sur le long terme et qui concernent plusieurs personnes : « Devons-nous acheter cette maison ? », « Faut-il reprendre l'entreprise familiale ? », « Est-ce le moment d'emménager ensemble ? ». Elle répond moins bien aux questions d'impulsion ou de très court terme. À l'envers, le oui demeure, mais il demande des précautions : clarifier les contrats, parler d'argent avec ceux qui sont concernés, ne pas laisser un conflit de famille décider à ta place. Pour une autre question, utilise le [tarot oui ou non](/fr/tarot-oui-non/).
 

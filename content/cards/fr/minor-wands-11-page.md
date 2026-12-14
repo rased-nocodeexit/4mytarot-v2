@@ -20,7 +20,7 @@ Quand tu demandes ce que l'autre ressent et que le Page de Bâtons se présente,
 
 À l'envers, cet intérêt devient plus changeant : un jour très présent, le lendemain distrait, ou partagé entre l'envie et la nervosité. Garde à l'esprit que la carte décrit une tendance ; seule la personne peut dire ce qu'elle ressent vraiment.
 
-## Page de Bâtons : oui ou non ?
+## Page de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Page de Bâtons donne un oui enjoué, celui des débuts. Il soutient tout ce qui relève de l'essai et de l'exploration : « Est-ce que je m'inscris à cet atelier ? », « Dois-je envoyer ce premier message ? », « Faut-il proposer mon idée à l'équipe ? ». La carte ne garantit pas le résultat, elle encourage le premier pas. Inversée, elle reste un oui, mais un oui modeste : teste à petite échelle avant de t'engager pour de bon. Pose ta question au [tarot oui ou non](/fr/tarot-oui-non/) pour en explorer d'autres.
 

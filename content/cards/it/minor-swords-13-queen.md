@@ -20,7 +20,7 @@ Se ti chiedi cosa prova qualcuno per te e peschi la Regina di Spade, la carta de
 
 Rovesciata, la carta può indicare emozioni frenate da vecchie delusioni: la persona tiene a te, ma si protegge con distacco, ironia o critiche. Leggi questa indicazione come una tendenza su cui riflettere; ciò che l'altro sente davvero puoi scoprirlo solo parlando con lui o con lei.
 
-## Regina di Spade: sì o no?
+## Regina di Spade nelle domande sì o no: l'interpretazione completa
 
 **Forse** – la Regina di Spade non risponde per simpatia: vuole prima vedere i fatti. Il forse dipende da quanto la situazione regge a uno sguardo onesto. Se la tua domanda nasce da un desiderio che preferisci non mettere in discussione, la carta ti chiede di guardarla da fuori, senza illusioni. Risponde bene a domande come "Questa proposta è seria?", "Devo fidarmi di questa promessa?" o "È il momento di mettere un limite?". Rovesciata, il forse tende verso la cautela, perché il giudizio potrebbe essere offuscato dal risentimento. Puoi porre la tua domanda nei [tarocchi sì o no con una carta](/it/tarocchi-si-o-no/).
 

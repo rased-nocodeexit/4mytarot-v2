@@ -2,9 +2,9 @@
 
 /**
  * Headline, sentence and home link of the 404 page in the language of the URL (v1 showed
- * its 404 in the visitor's language). The page is one static document for every unknown
- * URL, so it is rendered in German and switches after mount when the path starts with
- * another language (/en/…, /fr/…).
+ * its 404 in the visitor's language). Server-rendered in `fallback` (the URL's language when
+ * the proxy passed it, else German); after mount it follows the path's language and sets
+ * <html lang> to it, since the 404 document's own tag is static.
  */
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
@@ -30,8 +30,7 @@ export function NotFoundContent({ texts, fallback }: { texts: Record<string, Not
     if (!x) return
     /* eslint-disable react-hooks/set-state-in-effect */
     if (path.startsWith(x.article.prefix)) setIsArticle(true)
-    if (first === fallback) return
-    setLang(first)
+    if (first !== fallback) setLang(first)
     /* eslint-enable react-hooks/set-state-in-effect */
     document.documentElement.lang = first
   }, [texts, fallback])

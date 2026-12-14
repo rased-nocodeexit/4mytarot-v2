@@ -20,7 +20,7 @@ Cuando preguntas «¿qué siente por mí?» y sale el Dos de Copas, la carta apu
 
 Invertida, puede indicar sentimientos que existen pero vienen con dudas: la persona quizás no está segura de que el interés sea mutuo, o siente que da más de lo que recibe y se repliega. La carta te ofrece una pista para reflexionar, no una ventana a la mente de nadie; para saber lo que siente alguien, la conversación sigue siendo el camino más fiable.
 
-## Dos de Copas: ¿sí o no?
+## Dos de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Dos de Copas da un sí compartido: las dos copas se encuentran, así que la respuesta favorable suele depender de que la otra parte quiera lo mismo. Por eso responde muy bien a preguntas en las que interviene alguien más, como «¿Le propongo vivir juntos?», «¿Me asocio con mi amiga para abrir la tienda?» o «¿Vale la pena retomar el contacto con mi hermano?». Invertida, la carta mantiene el sí, pero lo condiciona a una conversación previa: antes de avanzar, comprueba que ambas partes entienden el acuerdo de la misma manera. Si quieres plantear tu propia pregunta, prueba el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
 

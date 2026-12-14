@@ -20,7 +20,7 @@ Tirer L'Hermite en te demandant ce que l'autre ressent pour toi indique souvent 
 
 Inversé, L'Hermite évoque plutôt une personne repliée sur elle-même, difficile à atteindre en ce moment, ou absorbée par ses propres problèmes. Garde ces indications comme des pistes de réflexion, pas comme une certitude. Ce qu'une personne éprouve, tu ne le sauras qu'en échangeant directement avec elle.
 
-## L'Hermite : oui ou non ?
+## L'Hermite dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – L'Hermite ne tranche pas, et ce n'est pas un hasard. Sa lanterne n'éclaire qu'un pas à la fois : la carte suggère que tu n'as pas encore toutes les informations, ou que tu n'as pas pris le temps de savoir ce que tu veux. La réponse viendra souvent d'une période de réflexion plutôt que d'un tirage. Elle répond bien aux questions de maturité, comme « Est-ce le moment de reprendre une relation ? ». Inversée, la carte reste un peut-être, mais invite à vérifier si tu ne repousses pas une réponse que tu connais déjà. Pour une autre question, essaie le [tarot oui ou non en ligne](/fr/tarot-oui-non/).
 

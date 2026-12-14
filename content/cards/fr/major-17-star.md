@@ -20,7 +20,7 @@ Quand tu tires L'Étoile en te demandant ce que l'autre ressent, la carte évoqu
 
 Inversée, L'Étoile suggère des sentiments présents mais voilés par le doute : la personne n'ose pas y croire, ou craint d'être déçue. Ces indications restent des tendances à considérer, pas une lecture certaine de son cœur. Pour savoir ce qu'elle ressent vraiment, rien ne remplace une conversation ouverte.
 
-## L'Étoile : oui ou non ?
+## L'Étoile dans les questions oui ou non : l'interprétation complète
 
 **Oui** – L'Étoile répond favorablement, avec un oui calme plutôt qu'éclatant. Elle encourage les projets qui demandent de la confiance et de la patience : reprendre une formation, se lancer dans une activité créative, renouer avec quelqu'un après un éloignement. La carte répond particulièrement bien à des questions comme « Ai-je raison d'y croire encore ? ». Inversée, la tendance reste positive, mais elle dépend de toi : le oui est possible si tu cesses de douter de ta propre valeur. Pour une réponse sur ta situation, essaie le [tarot oui ou non](/fr/tarot-oui-non/).
 

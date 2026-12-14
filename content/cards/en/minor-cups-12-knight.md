@@ -20,7 +20,7 @@ Drawn as feelings, the Knight of Cups usually shows romantic interest. The perso
 
 Reversed, the card can point to infatuation that is strong but unsteady, mixed signals, or feelings that never quite turn into action. Treat this as a tendency to reflect on rather than a reading of their mind. Their behavior over time will tell you most.
 
-## Knight of Cups: yes or no?
+## Knight of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Knight of Cups gives a yes that arrives with an invitation attached. His cup is already held out, so the card supports questions about offers, gestures and creative ventures: "Should I accept the invitation to dinner?", "Should I show my writing to someone?" or "Is it a good idea to say how I feel?" Reversed, the answer stays yes, but check the substance behind the offer before you commit. You can put your own question to the [yes or no tarot](/en/yes-no-tarot/).
 

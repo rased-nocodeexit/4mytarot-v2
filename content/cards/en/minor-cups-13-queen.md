@@ -20,7 +20,7 @@ When the Queen of Cups answers "what do they feel for me?", it tends to point to
 
 Reversed, the card can describe someone overwhelmed by their own emotions, feelings they keep covered like the Queen's lidded cup, or care that is mixed with neediness. See this as a tendency, not a certainty about another person. A calm conversation will tell you more than any card.
 
-## Queen of Cups: yes or no?
+## Queen of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Queen of Cups gives a calm, heartfelt yes. She is especially good for questions where empathy and intuition matter: "Should I trust my gut about this flat?", "Should I reach out to a friend who has gone quiet?" or "Is it right to offer my help?" Reversed, the answer remains yes, provided you are not saying it at your own expense; check whether your own needs still have a place in the plan. You can draw a card for your question with the [yes or no tarot reading](/en/yes-no-tarot/).
 

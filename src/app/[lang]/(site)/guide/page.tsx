@@ -23,6 +23,7 @@ import { cn } from '@/ui/cn'
 import { OrbitArt } from '@/ui/decor'
 import { CardArt, CardFan, CtaPanel, PageHeader, PageSection, h2Class, h3Class, panelClass } from '@/ui/page'
 import { Badge, ButtonLink, Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/guide'>
 
@@ -80,7 +81,7 @@ export default async function GuidePage(props: Props) {
           ]}
         />
 
-        <PageHeader title={t('guide.title')} intro={<p>{t('guide.subtitle')}</p>} art={<CardFan ids={[2, 5, 9]} />} artOnMobile={false} />
+        <PageHeader title={t('guide.h1')} intro={<p>{t('guide.subtitle')}</p>} art={<CardFan ids={[2, 5, 9]} />} artOnMobile={false} />
 
         {/* Featured article: text left, its cards on a lilac stage right. */}
         <section
@@ -175,6 +176,7 @@ export default async function GuidePage(props: Props) {
           </ul>
         </PageSection>
 
+        <ContextLinks locale={locale} set="tools" />
         <CtaPanel
           title={t('guide.cta.title')}
           text={t('guide.cta.subtitle')}

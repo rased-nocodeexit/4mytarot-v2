@@ -20,7 +20,7 @@ Drawn for "what do they feel for me?", the Eight of Cups often describes someone
 
 Reversed, the card can show someone torn between going and staying, or someone who drifted away and now thinks about reaching back. Treat both readings as possibilities to reflect on. Only the person can tell you what they actually feel.
 
-## Eight of Cups: yes or no?
+## Eight of Cups in yes-or-no questions: the full reading
 
 **No** – the Eight of Cups leans towards no, because its figure is turning away from what is on the table. The card answers best when your question is about keeping something going as it is: "Will this job give me what I need if I stay another year?" or "Is this friendship still nourishing me?" Here the tendency is no. Reversed, the no softens into hesitation: you may be asking because you hope for permission to stay. If you want to check a related question, try the [free yes or no tarot reading](/en/yes-no-tarot/).
 

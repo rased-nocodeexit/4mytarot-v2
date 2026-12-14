@@ -20,7 +20,7 @@ As an answer to "what do they feel for me?", the Page of Cups often describes ne
 
 Reversed, the card can suggest someone who feels more than they dare to show, or a passing fascination that does not run deep. Take this as a gentle tendency, not a verdict on someone else's heart. Asking them kindly will tell you more.
 
-## Page of Cups: yes or no?
+## Page of Cups in yes-or-no questions: the full reading
 
 **Yes** – the Page of Cups gives a gentle, curious yes, the yes of someone trying something for the first time. It answers well when your question is about opening up or starting small: "Should I send the first message?", "Should I sign up for the drawing class?" or "Should I tell my friend how I feel?" Reversed, the answer stays yes, but the timing or the tone may need work, so perhaps not the long message at two in the morning. You can ask a question of your own with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

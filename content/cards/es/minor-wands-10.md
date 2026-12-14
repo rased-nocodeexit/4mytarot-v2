@@ -20,7 +20,7 @@ Cuando preguntas «¿qué siente por mí?» y sale el Diez de Bastos, la carta n
 
 Invertida, la carta puede apuntar a alguien que está aflojando el ritmo y empieza a tener más espacio emocional, o a quien prefiere soltar el vínculo antes que sostenerlo a medias. Tómalo como una tendencia para reflexionar, no como certeza: lo que siente otra persona solo lo sabrás preguntándoselo.
 
-## Diez de Bastos: ¿sí o no?
+## Diez de Bastos en preguntas de sí o no: la interpretación completa
 
 **No**. El Diez de Bastos se inclina hacia el no, sobre todo cuando la pregunta implica asumir algo más. Quien ya lleva diez varas no tiene manos libres para la undécima. Por eso responde con especial claridad a preguntas como «¿Acepto este encargo extra?», «¿Me ofrezco a organizar la boda de mi hermana?» o «¿Me apunto a otro curso este trimestre?». Invertida, sigue siendo un no al aumento de carga, pero se convierte en un sí implícito a soltar algo: la pregunta útil pasa a ser qué puedes dejar. Prueba tu propia pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
 

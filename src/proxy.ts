@@ -11,16 +11,26 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { DEFAULT_LOCALE, LOCALE_COOKIE, isLocale, type Locale } from '@/routes/locales'
 import { href, internalPath, resolvePath, type Route } from '@/routes/registry'
+import { NOT_FOUND_LOCALE_HEADER } from '@/routes/notFound'
 import { STAFF_COOKIE, STAFF_COOKIE_MAX_AGE } from '@/routes/staffCookie'
 import { checkSlug, storedRedirect } from '@/server/slugIndex'
 
 /**
- * Rewrite target for unknown URLs. It has a valid locale (so the [lang] layout
- * renders nothing of its own) and matches no page, so Next serves
- * app/global-not-found.tsx with status 404. Never add a top-level dynamic
- * segment under app/[lang]/, or this path would start matching it.
+ * Unknown URLs are rewritten to /<lang>/_404/: a valid locale (so the [lang] layout renders
+ * nothing of its own) and no page, so Next serves app/global-not-found.tsx with status 404.
+ * The request carries the URL's language (German when the path has none) in
+ * NOT_FOUND_LOCALE_HEADER, so the 404 text is rendered on the server in that language.
+ * Never add a top-level dynamic segment under app/[lang]/, or this path would start matching it.
  */
-const NOT_FOUND_PATH = '/de/_404/'
+function rewriteNotFound(request: NextRequest, pathname: string) {
+  const first = pathname.split('/')[1]?.toLowerCase() ?? ''
+  const locale = isLocale(first) ? first : DEFAULT_LOCALE
+  const target = request.nextUrl.clone()
+  target.pathname = `/${locale}/_404/`
+  const headers = new Headers(request.headers)
+  headers.set(NOT_FOUND_LOCALE_HEADER, locale)
+  return NextResponse.rewrite(target, { request: { headers } })
+}
 
 /**
  * Absolute redirect target that keeps the query string. Built with a plain URL:
@@ -107,12 +117,16 @@ export async function proxy(request: NextRequest) {
     return response
   }
 
+  // "…/index.html" is never a page (v1 had none). Without this, /en/lexicon/index.html reached the
+  // lexicon's [slug] folder directly and answered 200 + noindex (SEO audit 2026-12-14, L2).
+  if (pathname.endsWith('/index.html')) return rewriteNotFound(request, pathname)
+
   const resolution = resolvePath(pathname)
   if (resolution.kind === 'redirect') return permanentRedirect(request, resolution.location)
 
   if (resolution.kind === 'not-found') {
     const stored = await storedRedirect(pathname)
-    return stored ? permanentRedirect(request, stored) : rewrite(request, NOT_FOUND_PATH)
+    return stored ? permanentRedirect(request, stored) : rewriteNotFound(request, pathname)
   }
 
   // Routes addressed by a database slug: decide 200 / 301 / 404 before rendering.
@@ -123,7 +137,7 @@ export async function proxy(request: NextRequest) {
     if (check.kind === 'redirect') return permanentRedirect(request, check.location)
     if (check.kind === 'missing') {
       const stored = await storedRedirect(pathname)
-      return stored ? permanentRedirect(request, stored) : rewrite(request, NOT_FOUND_PATH)
+      return stored ? permanentRedirect(request, stored) : rewriteNotFound(request, pathname)
     }
   }
 
@@ -149,7 +163,7 @@ export async function proxy(request: NextRequest) {
 export const config = {
   matcher: [
     // Everything except Next internals, API routes, generated OG images and files with
-    // an extension (robots.txt, sitemaps, images, the IndexNow key).
-    '/((?!_next/|api/|og/|.*\\.[a-z0-9]+$).*)',
+    // an extension (robots.txt, sitemaps, images, the IndexNow key), but with …/index.html.
+    '/((?!_next/|api/|og/|(?!.*/index\\.html$).*\\.[a-z0-9]+$).*)',
   ],
 }

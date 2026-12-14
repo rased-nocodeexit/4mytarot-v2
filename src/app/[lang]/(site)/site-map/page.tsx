@@ -9,6 +9,7 @@ import { cacheLife, cacheTag } from 'next/cache'
 import { notFound } from 'next/navigation'
 import type { CardContext } from '@core/utils/cardLinks'
 import { getCardLinkIndex, loadCards } from '@/features/cards/server'
+import { calendarNow } from '@/features/calendar/server'
 import { buildSiteMapSections, SITE_MAP_LABELS } from '@/features/sitemap/html'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
@@ -65,7 +66,8 @@ async function resolveLocale(props: Props): Promise<Locale> {
   return lang
 }
 
-async function load(locale: Locale) {
+/** currentYear (Zurich) is an argument, so the cached map changes with the calendar window. */
+async function load(locale: Locale, currentYear: number) {
   'use cache'
   cacheLife('days')
   cacheTag(TAGS.lexicon, TAGS.cardArticles, TAGS.guides, TAGS.blogPosts)
@@ -82,12 +84,13 @@ async function load(locale: Locale) {
     lexicon: [...index.lexicon.entries()].map(([cardId, e]) => ({ cardId, href: e.href, name: e.name })),
     articles: [...index.articles.entries()].map(([key, a]) => {
       const [cardId, context] = key.split(':')
-      return { cardId: Number(cardId), context: context as CardContext, href: a.href }
+      return { cardId: Number(cardId), context: context as CardContext, href: a.href, indexable: a.indexable }
     }),
     cardName: (id) => cards.name(id),
     guides: guides.map((g) => ({ slug: g.slug, title: t(g.titleKey) })),
     blogPosts: posts.map((p) => ({ slug: p.slug, title: p.title })),
     blogLabel: BLOG_COPY[locale].title,
+    currentYear,
   })
 }
 
@@ -99,7 +102,8 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function SiteMapPage(props: Props) {
   const locale = await resolveLocale(props)
-  const [{ t }, sections] = await Promise.all([getTranslator(locale), load(locale)])
+  const { year } = await calendarNow()
+  const [{ t }, sections] = await Promise.all([getTranslator(locale), load(locale, year)])
   const l = SITE_MAP_LABELS[locale]
   const url = href(locale, { key: 'siteMap' })
 

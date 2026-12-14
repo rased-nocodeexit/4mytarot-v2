@@ -20,7 +20,7 @@ Draw the Four of Swords for "what do they feel for me?" and the card often says 
 
 Reversed, the card can suggest they are coming out of that withdrawn phase and may be more ready to reconnect, or that they are restless and avoiding stillness by staying busy. Treat this as a way to think about what you see. The card reflects possibilities, and the person's own words remain the best guide to what they feel.
 
-## Four of Swords: yes or no?
+## Four of Swords in yes-or-no questions: the full reading
 
 **Maybe** – the Four of Swords leans neither way, because it asks for a pause before an answer is possible. The honest response to many questions under this card is "not yet": you are too tired, or the situation is too fresh, to judge it well. It suits questions such as "Should I sign the new contract this week?" or "Should I message them again?", where waiting a little may show you more. Reversed, it remains a maybe, but the rest period is ending and a clearer answer may come soon. Ask your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Sette di Coppe, la risposta tende a p
 
 Rovesciato, il Sette di Coppe può suggerire che la nebbia si sta diradando: la persona inizia a capire che cosa sente davvero, nel bene o nel male. Prendi tutto questo come una tendenza su cui riflettere, non come una lettura della mente altrui. Per sapere cosa prova qualcuno, la strada più affidabile resta chiederglielo.
 
-## Sette di Coppe: sì o no?
+## Sette di Coppe nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Sette di Coppe non dà né un sì né un no, perché la carta stessa parla di scelte non ancora fatte. Davanti a sette coppe, la risposta dipende da quale prendi e da quanto la tua domanda è precisa. Se chiedi "Devo accettare una di queste offerte?", la carta suggerisce prima di restringere il campo. Rovesciato, il forse si avvicina a una risposta più netta: le illusioni cadono e diventa più facile vedere cosa è concreto. Funziona bene con domande del tipo "Questo progetto è realistico o è solo un desiderio?". Puoi riformulare la tua domanda e riprovare con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

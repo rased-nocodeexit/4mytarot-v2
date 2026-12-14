@@ -20,7 +20,7 @@ Drawn for "how do they feel about me?", the Five of Pentacles rarely describes i
 
 Reversed, the card can point to these feelings slowly thawing: the person is regaining confidence and may be more willing to reach out. Read this as a mood worth understanding, not as a verdict on what is in anyone's heart. The clearest answer still comes from asking them.
 
-## Five of Pentacles: yes or no?
+## Five of Pentacles in yes-or-no questions: the full reading
 
 **No** – the Five of Pentacles answers no for now. Its two figures are short on resources, warmth and support, so the card advises against pushing ahead with anything that would stretch you further: a large purchase, a move you cannot comfortably afford, or a plan that depends on help you have not yet asked for. This no is about timing and conditions, not about your worth. Reversed, it softens towards "not yet": things are improving, but the foundations still need work. It answers questions about money, support and belonging especially clearly. Ask your own question with the [free yes or no tarot](/en/yes-no-tarot/).
 

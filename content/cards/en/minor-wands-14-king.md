@@ -20,7 +20,7 @@ If you ask what someone feels and draw the King of Wands, the card tends to desc
 
 Reversed, the king can point to feelings mixed with a need for control, or to someone who likes you but puts their ambitions first and has little time left to show it. Consider this a tendency and a starting point for reflection; how a person really feels becomes clear through what they say and do over time.
 
-## King of Wands: yes or no?
+## King of Wands in yes-or-no questions: the full reading
 
 **Yes** – the King of Wands says yes with authority. The card supports decisions where you take the lead: starting a business, accepting a management role, committing to a long-term plan. Unlike the Knight's quick yes, the king's is considered; it assumes you have looked at the bigger picture and are ready to take responsibility for the outcome. If the king appears reversed, keep the yes but slow it down, and make sure you are not acting out of pride or pushing others along without their agreement. Try the [yes or no tarot](/en/yes-no-tarot/) with your own question.
 

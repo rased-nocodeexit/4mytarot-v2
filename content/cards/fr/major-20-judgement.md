@@ -20,7 +20,7 @@ Pour les célibataires, le Jugement inversé décrit volontiers une hésitation 
 
 Inversé, le Jugement montre plutôt une personne qui entend cet appel mais hésite à y répondre, par peur d'être jugée ou de reproduire les mêmes erreurs. Considère cette lecture comme une hypothèse à confronter à la réalité : ce qu'une autre personne ressent, elle seule peut te le dire.
 
-## Le Jugement : oui ou non ?
+## Le Jugement dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Jugement soutient ta question, surtout quand elle concerne une seconde chance ou un appel que tu sens depuis longtemps. L'image montre des personnes qui se lèvent au bon moment : l'heure est venue de répondre. Inversée, la carte reste favorable, mais elle signale que le doute de soi ou une vieille culpabilité te retient ; le oui suppose alors de régler d'abord ce qui traîne. Elle éclaire très bien des questions comme « Dois-je reprendre mes études ? » ou « Est-ce le moment de revenir dans ma ville natale ? ». Pour une réponse rapide à ta propre question, utilise le [tirage oui ou non](/fr/tarot-oui-non/).
 

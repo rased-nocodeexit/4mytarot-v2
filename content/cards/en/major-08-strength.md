@@ -20,7 +20,7 @@ Asked "what does this person feel for me?", Strength tends to describe tendernes
 
 Reversed, the same depth can turn into insecurity. The person might doubt whether they are good enough for you, or find their feelings stronger than they know how to handle and react by pulling back or overreacting. Treat this as a pattern worth noticing, never as a reading of their mind; the reliable answer comes from asking them.
 
-## Strength: yes or no?
+## Strength in yes-or-no questions: the full reading
 
 **Yes** – Strength says yes, though it is a yes for the long haul rather than a quick win. It fits questions where your stamina and calm matter more than speed: "Can I handle this new responsibility?", "Should I keep going with this course?" or "Should I raise this sensitive topic with my partner?" Reversed, the answer stays yes, but the card advises you not to force it; build your confidence first and the result will follow more easily. Try your own question with the [yes or no tarot](/en/yes-no-tarot/).
 

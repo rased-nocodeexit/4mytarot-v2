@@ -20,7 +20,7 @@ When you ask what someone feels for you and the Nine of Swords appears, the card
 
 Reversed, the card can suggest that their worries are beginning to settle and that they feel more able to show what is going on inside. A card cannot look into another person's mind, so let this guide your questions rather than your conclusions.
 
-## Nine of Swords: yes or no?
+## Nine of Swords in yes-or-no questions: the full reading
 
 **No** – while the Nine of Swords is in the picture, the card answers no. That is not a forecast of bad news; it means the question is being asked from inside a spiral of worry, and decisions made at 3 a.m. rarely look the same in daylight. It answers questions like "Should I send that message tonight?" or "Should I quit right now?" with a plain suggestion to wait until you are rested. Reversed, the no stays but becomes "not until you have perspective". You can draw a card for your own question in the [yes or no tarot](/en/yes-no-tarot/).
 

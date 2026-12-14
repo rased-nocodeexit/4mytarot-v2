@@ -20,7 +20,7 @@ Drawn for "how do they feel about me?", the Ten of Wands tends to describe feeli
 
 Reversed, the card can hint that they are starting to put some of that weight down, or that they are ready to talk about what has been too much. Treat this as a tendency to think about, not knowledge of their mind; an honest conversation tells you more than any card can.
 
-## Ten of Wands: yes or no?
+## Ten of Wands in yes-or-no questions: the full reading
 
 **No** – the Ten of Wands leans towards no, especially to anything that adds weight. Someone who already cannot see past their load should not accept another staff. That is why the card puts a clear brake on questions like "Should I take on the extra role?", "Should I host the family this year?" or "Can I start the course on top of everything else?" Reversed, it remains a no to the question as you asked it, though it hints that the picture could look different once something else is handed over. Put your own question to the [one-card yes or no reading](/en/yes-no-tarot/).
 

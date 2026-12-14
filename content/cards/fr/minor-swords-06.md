@@ -20,7 +20,7 @@ Quand tu demandes « que ressent cette personne pour moi ? », le Six d'Épées 
 
 Inversé, la lame suggère des sentiments freinés par le passé : une blessure ancienne ou un attachement qui n'est pas encore réglé l'empêche d'aller vers toi. Garde ces lectures comme des hypothèses ; seul un dialogue ouvert peut éclairer ce qu'elle vit.
 
-## Six d'Épées : oui ou non ?
+## Six d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Six d'Épées ne tranche pas, car la réponse dépend de la direction que tu choisis maintenant. La barque est déjà partie, mais elle n'a pas encore touché l'autre rive. Si ta question porte sur un changement, par exemple « Est-ce le bon moment pour quitter cette ville ? », la carte suggère que le mouvement va dans le bon sens, à condition d'accepter une transition lente. Inversée, le peut-être se fait plus hésitant : quelque chose te retient encore. Elle répond bien aux questions de départ, de voyage et de convalescence. Teste ta question au [tarot oui ou non](/fr/tarot-oui-non/).
 

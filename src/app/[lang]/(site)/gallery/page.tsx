@@ -153,7 +153,8 @@ export default async function GalleryPage(props: Props) {
                   prefetch={false}
                   className="group block h-full rounded-3xl no-underline"
                 >
-                  <CardTile cardId={id} name={name} keywords={cards.card(id).keywords.slice(0, 3).join(' · ')} />
+                  {/* Picture and name only: the keywords and meanings belong to the lexicon (the two hubs were 65–73 % alike). */}
+                  <CardTile cardId={id} name={name} />
                 </Link>
               </li>
             )

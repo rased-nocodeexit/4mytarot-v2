@@ -20,7 +20,7 @@ Lorsque tu interroges les sentiments de quelqu'un et que le Cavalier de Deniers 
 
 Inversée, la carte peut évoquer quelqu'un qui tient à toi mais reste bloqué dans ses habitudes, ou dont l'intérêt s'est mis en pause. Prends cela comme une hypothèse à vérifier : seule une conversation dira ce que l'autre éprouve vraiment.
 
-## Cavalier de Deniers : oui ou non ?
+## Cavalier de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Cavalier de Deniers dit oui, avec une nuance de patience : la réponse est favorable, mais elle se réalisera à pas mesurés. Il éclaire bien les questions qui demandent de la persévérance : « Dois-je continuer cette formation jusqu'au bout ? », « Mon plan d'épargne vaut-il l'effort ? », « Faut-il garder ce poste stable encore un an ? ». Il convient moins à ceux qui attendent un résultat pour la semaine prochaine. Inversé, le oui reste valable, mais la carte t'invite à vérifier si tu avances encore ou si tu tournes en rond par habitude. Pose une question précise au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

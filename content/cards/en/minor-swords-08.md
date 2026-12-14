@@ -20,7 +20,7 @@ In a "what do they feel for me?" reading, the Eight of Swords tends to describe 
 
 Reversed, the card can suggest that this paralysis is easing: they begin to see that they have more choice than they thought and may reach out. Whether that is true for this person is something you will only learn by watching what they do and asking them.
 
-## Eight of Swords: yes or no?
+## Eight of Swords in yes-or-no questions: the full reading
 
 **No** – the Eight of Swords gives a no, at least for the moment. The reason lies less in outer circumstances than in perception: if you ask while feeling cornered, your choice is likely to be driven by fear rather than by what you want. The card answers "Should I accept this because I have no other option?" with a clear invitation to check whether that is true. Reversed, the no starts to loosen: once you see your options, the question may deserve a different answer. You can ask again with the [yes or no tarot card](/en/yes-no-tarot/).
 

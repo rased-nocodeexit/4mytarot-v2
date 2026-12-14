@@ -20,7 +20,7 @@ Si preguntas qué siente alguien por ti y sale El Sol, la carta apunta a un cari
 
 Invertida, la carta sugiere que el afecto existe pero está a media luz: quizá la persona atraviesa una etapa de cansancio o se esfuerza tanto en parecer que todo va bien que no muestra lo que de verdad siente. La carta marca una inclinación, no una lectura de su mente: la confirmación llega cuando esa persona habla contigo.
 
-## El Sol: ¿sí o no?
+## El Sol en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Sol es una de las respuestas afirmativas más claras de la baraja. En su escena no queda nada a oscuras: lo que ves es lo que hay, y eso favorece decisiones tomadas con transparencia. Invertido, la respuesta sigue siendo sí, aunque más modesta: el resultado puede llegar más tarde o ser menor de lo que imaginabas, o depender de que sueltes la necesidad de que salga perfecto. Responde especialmente bien a preguntas como «¿Comparto ya la noticia con mi familia?» o «¿Me presento a esa prueba?». Haz tu propia pregunta en el [tarot sí o no con una sola carta](/es/tarot-si-o-no/).
 

@@ -15,7 +15,7 @@ import type { CardContext } from './cardLinks'
 import { looksGerman } from './looksGerman'
 
 /** Google shows roughly 60 characters of a title and 155–160 of a description. */
-export const TITLE_MAX = 65
+export const TITLE_MAX = 60
 export const DESCRIPTION_MAX = 160
 const DESCRIPTION_MIN = 90
 
@@ -51,44 +51,90 @@ export function clampText(text: string, max = DESCRIPTION_MAX): string {
 
 // ── Lexicon ─────────────────────────────────────────────────────────────────
 
+/**
+ * Lexicon title variants, longest first; the first that fits TITLE_MAX is used. Each one leads
+ * with the card and the word people type after it in that language (market research 2026-12-14:
+ * "meaning", "significado", "significato", "signification", "anlamı", "Bedeutung").
+ */
 const LEXICON_TITLES: Record<Language, ((card: string) => string)[]> = {
   de: [
     (c) => `${c} Tarot Bedeutung: aufrecht, umgekehrt, Liebe & Ja/Nein`,
-    (c) => `${c} Tarot Bedeutung: aufrecht, umgekehrt & Liebe`,
+    (c) => `${c} Tarot Bedeutung: umgekehrt, Liebe & Ja/Nein`,
+    (c) => `${c} Tarot Bedeutung: umgekehrt & Liebe`,
     (c) => `${c} Tarot Bedeutung`,
   ],
   en: [
-    (c) => `${c} Tarot Card Meaning: Upright, Reversed, Love & Yes/No`,
-    (c) => `${c} Tarot Meaning: Upright, Reversed & Love`,
+    (c) => `${c} Tarot Card Meaning: Reversed, Love & Yes or No`,
+    (c) => `${c} Tarot Meaning: Reversed, Love & Yes or No`,
+    (c) => `${c} Tarot Meaning: Reversed & Love`,
     (c) => `${c} Tarot Card Meaning`,
   ],
   es: [
-    (c) => `${c} en el tarot: significado al derecho e invertida, amor y sí o no`,
-    (c) => `${c} en el tarot: significado al derecho e invertida y amor`,
-    (c) => `${c}: significado en el tarot, amor y sí o no`,
-    (c) => `${c}: significado en el tarot`,
+    (c) => `${c} tarot: significado, invertida, amor y sí o no`,
+    (c) => `${c} tarot: significado, invertida y amor`,
+    (c) => `${c} tarot: significado`,
   ],
   it: [
-    (c) => `${c} nei tarocchi: significato, rovesciata, amore e sì o no`,
-    (c) => `${c} nei tarocchi: significato, rovesciata e amore`,
-    (c) => `${c}: significato nei tarocchi`,
+    (c) => `${c} tarocchi: significato, rovesciata, amore e sì o no`,
+    (c) => `${c} tarocchi: significato, amore e sì o no`,
+    (c) => `${c} tarocchi: significato e amore`,
+    (c) => `${c} tarocchi: significato`,
   ],
   fr: [
-    (c) => `${c} au tarot : signification, sens inversé, amour, oui/non`,
-    (c) => `${c} au tarot : signification, sens inversé et amour`,
-    (c) => `${c} : signification au tarot`,
+    (c) => `${c} tarot : signification, à l'envers, amour, oui ou non`,
+    (c) => `${c} tarot : signification, amour, oui ou non`,
+    (c) => `${c} tarot : signification et amour`,
+    (c) => `${c} tarot : signification`,
   ],
   tr: [
-    (c) => `${c} Tarot Kartı Anlamı: Düz, Ters, Aşk ve Evet/Hayır`,
-    (c) => `${c} Tarot Anlamı: Düz, Ters ve Aşk`,
+    (c) => `${c} Tarot Kartı Anlamı: Ters, Aşk, Evet Hayır`,
+    (c) => `${c} Tarot Anlamı: Ters, Aşk, Evet Hayır`,
+    (c) => `${c} Tarot Anlamı: Ters ve Aşk`,
     (c) => `${c} Tarot Kartı Anlamı`,
   ],
 }
 
-/** The longest lexicon title variant that fits TITLE_MAX. */
-export function lexiconTitle(language: Language, card: string): string {
-  const variants = LEXICON_TITLES[language].map((f) => f(card))
+/**
+ * The names people type for a card when the deck's name differs (market research TR, T1):
+ * "joker kartı anlamı", "azize tarot", "aziz tarot", "araba tarot". Keyed by card id.
+ */
+export const CARD_ALIASES: Partial<Record<Language, Partial<Record<number, string>>>> = {
+  tr: { 0: 'Joker', 2: 'Azize', 5: 'Aziz', 7: 'Araba' },
+}
+
+/** "Deli (Joker)" where people search for another name, else the card name. */
+export function cardWithAlias(language: Language, card: string, cardId?: number): string {
+  const alias = cardId === undefined ? undefined : CARD_ALIASES[language]?.[cardId]
+  return alias && !card.includes(alias) ? `${card} (${alias})` : card
+}
+
+/** The longest lexicon title variant that fits TITLE_MAX (with the search alias of the card, if any). */
+export function lexiconTitle(language: Language, card: string, cardId?: number): string {
+  const name = cardWithAlias(language, card, cardId)
+  const variants = [...LEXICON_TITLES[language].map((f) => f(name)), ...(name === card ? [] : LEXICON_TITLES[language].map((f) => f(card)))]
   return variants.find((v) => v.length <= TITLE_MAX) ?? variants[variants.length - 1]
+}
+
+/** The word people type after a card name, per language: a lexicon title must contain it. */
+export const MEANING_WORD: Record<Language, string> = {
+  de: 'Bedeutung',
+  en: 'Meaning',
+  es: 'significado',
+  it: 'significato',
+  fr: 'signification',
+  tr: 'Anlamı',
+}
+
+/**
+ * A hand-written title (the deep dive's front matter) is kept when it already has the meaning
+ * word (and the search alias of the card, if it has one) and fits; otherwise the template above is used.
+ */
+export function lexiconTitleFor(language: Language, card: string, cardId: number, written?: string | null): string {
+  const w = written?.replace(/\s+/g, ' ').trim()
+  const alias = CARD_ALIASES[language]?.[cardId]
+  const fits = !!w && w.length <= TITLE_MAX && w.toLowerCase().includes(MEANING_WORD[language].toLowerCase())
+  if (fits && (!alias || w.includes(alias))) return w
+  return lexiconTitle(language, card, cardId)
 }
 
 const LEXICON_DESCRIPTION_LEAD: Record<Language, (card: string) => string> = {
@@ -140,10 +186,10 @@ const ARTICLE_TITLES: Record<Language, Record<CardContext, ((card: string) => st
     decision: [(c) => `${c} Tarot in Decisions: Upright & Reversed Meaning`, (c) => `${c} Tarot Decision Meaning`],
   },
   es: {
-    love: [(c) => `${c} tarot: significado en el amor, también invertida`, (c) => `${c} tarot: significado en el amor`, (c) => `${c} tarot amor`],
-    career: [(c) => `${c} tarot: significado en el trabajo, también invertida`, (c) => `${c} tarot: significado en el trabajo`, (c) => `${c} tarot trabajo`],
-    spirituality: [(c) => `${c} tarot: significado espiritual, también invertida`, (c) => `${c} tarot: significado espiritual`],
-    decision: [(c) => `${c} tarot: significado en las decisiones, también invertida`, (c) => `${c} tarot: significado en las decisiones`, (c) => `${c} tarot decisiones`],
+    love: [(c) => `${c} tarot: significado en el amor, también invertida`, (c) => `${c} tarot: significado en el amor e invertida`, (c) => `${c} tarot: significado en el amor`, (c) => `${c} tarot amor`],
+    career: [(c) => `${c} tarot: significado en el trabajo, también invertida`, (c) => `${c} tarot: significado en el trabajo e invertida`, (c) => `${c} tarot: significado en el trabajo`, (c) => `${c} tarot trabajo`],
+    spirituality: [(c) => `${c} tarot: significado espiritual, también invertida`, (c) => `${c} tarot: significado espiritual e invertida`, (c) => `${c} tarot: significado espiritual`],
+    decision: [(c) => `${c} tarot: significado en las decisiones, también invertida`, (c) => `${c} tarot: significado en las decisiones e invertida`, (c) => `${c} tarot: significado en las decisiones`, (c) => `${c} tarot decisiones`],
   },
   it: {
     love: [(c) => `${c} nei tarocchi: significato in amore, dritta e rovesciata`, (c) => `${c} nei tarocchi: significato in amore`, (c) => `${c} tarocchi: significato in amore`, (c) => `${c} tarocchi amore`],

@@ -20,7 +20,7 @@ Alla domanda "cosa prova per me?", L'Imperatrice risponde con calore. La persona
 
 Rovesciata, la carta può indicare un affetto soffocante o, al contrario, sentimenti che non trovano nutrimento e si stanno raffreddando. Considera tutto questo come una tendenza da esplorare, non come una lettura certa: solo la persona interessata può dirti davvero cosa prova.
 
-## L'Imperatrice: sì o no?
+## L'Imperatrice nelle domande sì o no: l'interpretazione completa
 
 **Sì** – L'Imperatrice dà un sì generoso, il sì del raccolto. La carta favorisce soprattutto le domande che riguardano la crescita: far partire un progetto creativo, trasferirsi in una casa più grande, adottare un animale, dedicare tempo a un orto o a un'attività artigianale. Il sì però segue i tempi della natura: ciò che chiedi può maturare, non comparire domani. Anche al rovescio il segnale resta favorevole, ma ti chiede di controllare se stai trascurando te stesso mentre ti occupi d'altro. Prova a chiedere ai [tarocchi sì o no gratis](/it/tarocchi-si-o-no/).
 

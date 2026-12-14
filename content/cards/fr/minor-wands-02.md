@@ -20,7 +20,7 @@ Si tu demandes « que ressent cette personne pour moi ? » et que le Deux de Bâ
 
 À l'envers, la carte suggère une hésitation plus marquée : l'envie existe, mais la peur de l'inconnu ou le désir de garder plusieurs options ouvertes retient la personne. Ce tirage dessine une tendance à explorer avec recul ; pour savoir où elle en est vraiment, rien ne remplace une conversation sur vos projets respectifs.
 
-## Deux de Bâtons : oui ou non ?
+## Deux de Bâtons dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Deux de Bâtons donne un oui de bâtisseur. L'homme sur le rempart a déjà les moyens de partir : il dispose d'une base solide, d'une vision et de ressources. La réponse est favorable, surtout si tu as pris le temps de préparer ta décision. Inversée, la carte garde ce oui, mais elle t'avertit qu'attendre une certitude parfaite risque de te faire manquer le moment ; il faudra accepter une part d'inconnu. Elle répond bien aux questions de planification et d'expansion : « Dois-je postuler à cet emploi à l'étranger ? », « Est-ce le moment de réserver ce voyage ? », « Faut-il agrandir mon activité ? ». Pose ta question au [tarot oui ou non gratuit](/fr/tarot-oui-non/).
 

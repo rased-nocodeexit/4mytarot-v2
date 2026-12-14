@@ -12,6 +12,7 @@ import {
   hreflangMap,
   inCalendarSitemapWindow,
   isCalendarMonthIndexable,
+  isCalendarYearIndexable,
   isSitemapRoute,
   latestLastmod,
   sitemapIndexXml,
@@ -85,23 +86,30 @@ describe('static routes', () => {
     expect(new Set(all).size).toBe(all.length)
   })
 
-  it('keeps calendar pages of far years out of the XML sitemap (window: last year to three years ahead)', () => {
+  it('keeps calendar pages of far years out of the XML sitemap (months: last year to three years ahead; year pages: to two years ahead)', () => {
     const windowed = Object.fromEntries(LOCALES.map((l) => [l, ROUTES[l].filter((r) => inCalendarSitemapWindow(r, 2026))])) as Record<Locale, Route[]>
     const locs = staticRouteEntries(windowed, 'astro', abs, () => undefined).map((e) => e.loc)
-    for (const path of ['/de/mondkalender/2027/', '/de/mondkalender/januar-2025/', '/de/mondkalender/dezember-2029/', '/de/ruecklaeufige-planeten/2029/', '/de/vollmond/', '/de/mondkalender/', '/de/mondkalender/2024/', '/de/mondkalender/2035/', '/de/ruecklaeufige-planeten/2030/', '/en/retrograde-planets/2024/', '/tr/ay-takvimi/2033/']) {
+    for (const path of ['/de/mondkalender/2027/', '/de/mondkalender/januar-2025/', '/de/mondkalender/dezember-2029/', '/de/ruecklaeufige-planeten/2028/', '/de/vollmond/', '/de/mondkalender/', '/de/mondkalender/2025/', '/de/mondkalender/2028/', '/en/retrograde-planets/2025/', '/tr/ay-takvimi/2026/']) {
       expect(locs).toContain(abs(path))
     }
-    for (const path of ['/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/en/moon-calendar/december-2035/', '/tr/ay-takvimi/aralik-2035/']) {
+    for (const path of ['/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/en/moon-calendar/december-2035/', '/tr/ay-takvimi/aralik-2035/', '/de/mondkalender/2024/', '/de/mondkalender/2029/', '/de/mondkalender/2035/', '/de/ruecklaeufige-planeten/2029/', '/en/retrograde-planets/2024/', '/tr/ay-takvimi/2033/']) {
       expect(locs).not.toContain(abs(path))
     }
-    // Months of 5 years, moon and retrograde year pages of all 12 years, monthly, tomorrow and yearly horoscope in every language; the yearly horoscope is not a calendar page.
-    expect(locs).toHaveLength((12 * 8 + 12 + 4 + 5 * 12 + 12 * 2 + 13 + 1 + 13) * 6)
+    // Months of 5 years, moon and retrograde year pages of 4 years, monthly, tomorrow and yearly horoscope in every language; the yearly horoscope is not a calendar page.
+    expect(locs).toHaveLength((12 * 8 + 12 + 4 + 5 * 12 + 4 * 2 + 13 + 1 + 13) * 6)
     expect(isCalendarMonthIndexable(2025, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2029, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2024, 2026)).toBe(false)
     expect(isCalendarMonthIndexable(2030, 2026)).toBe(false)
     expect(isCalendarMonthIndexable(2030, 2027)).toBe(true)
     expect(inCalendarSitemapWindow({ key: 'faq' }, 2026)).toBe(true)
+    expect(isCalendarYearIndexable(2025, 2026)).toBe(true)
+    expect(isCalendarYearIndexable(2028, 2026)).toBe(true)
+    expect(isCalendarYearIndexable(2024, 2026)).toBe(false)
+    expect(isCalendarYearIndexable(2029, 2026)).toBe(false)
+    expect(isCalendarYearIndexable(2029, 2027)).toBe(true)
+    expect(inCalendarSitemapWindow({ key: 'retrogradesYear', year: 2030 }, 2026)).toBe(false)
+    expect(inCalendarSitemapWindow({ key: 'moonCalendarYear', year: 2027 }, 2026)).toBe(true)
   })
 
   it('lists the yearly horoscope 2027 in all six languages, cross-linked with hreflang', () => {
@@ -330,6 +338,27 @@ describe('blog', () => {
     expect(buildSiteMapSections(base).some((s) => s.id === 'blog')).toBe(false)
     const withPosts = buildSiteMapSections({ ...base, blogPosts: [{ slug: 'a', title: 'A' }] }).find((s) => s.id === 'blog')!
     expect(withPosts.items.map((i) => i.href)).toEqual(['/de/blog/', '/de/blog/a/'])
+  })
+
+  it('lists only indexable pages in the HTML site map (card articles, calendar window)', () => {
+    const sections = buildSiteMapSections({
+      locale: 'de',
+      t: (k: string) => k,
+      lexicon: [],
+      articles: [
+        { cardId: 0, context: 'love', href: '/de/ratgeber/karten/a/', indexable: true },
+        { cardId: 0, context: 'career', href: '/de/ratgeber/karten/b/', indexable: false },
+      ],
+      cardName: String,
+      guides: [],
+      currentYear: 2026,
+    })
+    const hrefs = sections.flatMap((s) => s.items.map((i) => i.href))
+    expect(hrefs).toContain('/de/ratgeber/karten/a/')
+    expect(hrefs).not.toContain('/de/ratgeber/karten/b/')
+    expect(sections.some((s) => s.id === 'articles-career')).toBe(false)
+    for (const path of ['/de/mondkalender/2025/', '/de/mondkalender/2028/', '/de/ruecklaeufige-planeten/2027/', '/de/mondkalender/dezember-2029/']) expect(hrefs).toContain(path)
+    for (const path of ['/de/mondkalender/2029/', '/de/ruecklaeufige-planeten/2024/', '/de/mondkalender/januar-2030/', '/de/mondkalender/dezember-2024/']) expect(hrefs).not.toContain(path)
   })
 })
 

@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Quattro di Spade, la carta tende a de
 
 Rovesciata, la carta può indicare che la persona sta uscendo dal suo ritiro e torna a cercare contatto, oppure, al contrario, che si tiene sempre occupata per non fermarsi a sentire. Prendi queste indicazioni come una tendenza su cui riflettere: ciò che l'altro prova davvero lo saprai solo da lui o da lei.
 
-## Quattro di Spade: sì o no?
+## Quattro di Spade nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Quattro di Spade non dice né sì né no, dice "non adesso". Prima di decidere serve una pausa che ti permetta di vedere la situazione con mente riposata. Se chiedi "Devo rispondere subito a questa offerta?" o "Le scrivo stasera?", la carta suggerisce di aspettare, dormirci sopra e poi scegliere. Risponde bene soprattutto alle domande sui tempi. Rovesciata, il forse si sposta verso l'azione: il periodo di riposo sta finendo e la risposta si avvicina. Oppure, se stai forzando da troppo tempo, ti chiede di fermarti prima di decidere. Puoi porre la tua domanda con i [tarocchi sì o no gratuiti](/it/tarocchi-si-o-no/).
 

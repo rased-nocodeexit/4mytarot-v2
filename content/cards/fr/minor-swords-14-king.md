@@ -20,7 +20,7 @@ Posée au Roi d'Épées, la question « qu'est-ce que cette personne ressent pou
 
 Inversé, le Roi d'Épées peut traduire une personne qui intellectualise ses émotions pour ne pas les sentir, ou qui garde le contrôle par peur d'être vulnérable. Prends cette lecture comme une tendance, non comme une certitude : la seule manière de connaître les sentiments d'autrui reste de les lui demander.
 
-## Roi d'Épées : oui ou non ?
+## Roi d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Roi d'Épées répond comme un juge qui n'a pas encore entendu toutes les parties. La réponse dépendra de faits que tu peux examiner : des chiffres, des conditions écrites, un engagement clair. Il éclaire bien les questions contractuelles ou stratégiques, comme « Dois-je signer ce bail ? » ou « Faut-il accepter cette contre-proposition ? ». Inversé, il met en garde contre une décision prise par orgueil ou sous la pression d'une autorité : la réponse penche alors vers la prudence. Le [tarot oui ou non](/fr/tarot-oui-non/) reste à ta disposition pour une question plus ciblée.
 

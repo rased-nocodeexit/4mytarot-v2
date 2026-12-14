@@ -20,7 +20,7 @@ Si preguntas «¿qué siente por mí?» y aparece el Nueve de Bastos, la carta s
 
 Invertida, la carta puede apuntar a alguien agotado emocionalmente, que siente algo pero no tiene fuerzas para sostenerlo ahora mismo. Toma todo esto como una tendencia para reflexionar: lo que otra persona siente solo lo sabrás hablando con ella.
 
-## Nueve de Bastos: ¿sí o no?
+## Nueve de Bastos en preguntas de sí o no: la interpretación completa
 
 **Quizás**. El Nueve de Bastos no cierra la puerta, pero tampoco la abre del todo. Su imagen es la de alguien que todavía no ha llegado a la meta: el resultado depende de si te quedan fuerzas y de cómo las administras. Funciona bien con preguntas como «¿Merece la pena aguantar un poco más en este proceso?» o «¿Debo volver a intentarlo después de este tropiezo?». Invertida, el quizás se inclina hacia la pausa: antes de decidir, conviene descansar o revisar si sigues defendiendo algo que ya no quieres. Haz tu propia pregunta en el [tarot de sí o no con una carta](/es/tarot-si-o-no/).
 

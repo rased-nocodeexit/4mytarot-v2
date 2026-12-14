@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?", il Nove di Spade descrive spesso emozioni carich
 
 Rovesciato, il Nove di Spade può suggerire che questa persona stia iniziando a fare pace con le sue paure e a guardare il rapporto in modo più sereno. Ricorda che sono tendenze da considerare con prudenza: solo un dialogo sincero può dirti davvero cosa prova qualcuno.
 
-## Nove di Spade: sì o no?
+## Nove di Spade nelle domande sì o no: l'interpretazione completa
 
 **No** – il Nove di Spade tende al no perché descrive una situazione vista attraverso la lente della paura. Se chiedi "Devo prendere questa decisione stasera?" o "Mi conviene rispondere subito a quel messaggio?", la carta suggerisce di aspettare: le scelte fatte nel pieno dell'ansia raramente rispecchiano ciò che vuoi davvero. Rovesciato, il no si fa più morbido, perché la paura sta perdendo forza, ma la prudenza resta. La carta è utile per domande in cui senti una forte pressione interiore. Quando vorrai riformulare la domanda, magari dopo una notte di sonno, trovi i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

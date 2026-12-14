@@ -20,7 +20,7 @@ Bekârlar için ters Ay, birini kafanda idealleştirdiğin bir dönemin kapandı
 
 Ters geldiğinde Ay, bu kişinin kafa karışıklığının azaldığını ve kendi hislerini daha iyi anlamaya başladığını gösterebilir. Bunu kesin bilgi değil, düşünmeye davet eden bir eğilim olarak al; birinin gerçekte ne hissettiğini ancak açık bir konuşma gösterir.
 
-## Ay: evet mi hayır mı?
+## Ay evet-hayır sorularında: ayrıntılı yorum
 
 **Hayır** – Ay, evet/hayır sorularında şu an için onay vermez. Sebep kartın ışığındadır: Ay ışığında yol seçilir ama ayrıntılar görünmez, eksik bilgiyle verilen bir "evet" de sonradan pahalıya gelebilir. Ters çıktığında cevap yine hayırdır, ancak sisin kalkmaya başladığını ve biraz beklemenin işe yarayacağını düşündürür. Kart, "Bu teklifi hemen kabul etmeli miyim?" ya da "Bu kişiye bu kadar erken güvenmeli miyim?" gibi acele içeren soruları iyi yanıtlar. Kendi sorunu [tek kartlık evet hayır tarot](/tr/evet-hayir-tarot/) ile sorabilirsin.
 

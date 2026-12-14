@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece el Nueve de Copas, la cart
 
 Invertida, la carta puede reflejar a alguien que disfruta de la relación sin implicarse del todo, o que se siente satisfecho con lo que hay y no ve necesidad de avanzar. Tómalo como una tendencia sobre la que reflexionar; para saber qué siente esa persona, lo mejor es preguntárselo.
 
-## Nueve de Copas: ¿sí o no?
+## Nueve de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Nueve de Copas es uno de los síes más claros del palo de Copas. Su escena es la de un deseo cumplido, y por eso responde bien a preguntas como «¿Conseguiré lo que estoy buscando?», «¿Es buen momento para darme este gusto?» o «¿Saldrá bien este plan que tanto me ilusiona?». Invertido, la respuesta sigue siendo sí, pero con una pregunta añadida: ¿lo que pides te hará feliz o solo te dará la imagen de serlo? Puedes formular tu consulta en la [tirada de sí o no con una sola carta](/es/tarot-si-o-no/).
 

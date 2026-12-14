@@ -20,7 +20,7 @@ Si preguntas «¿qué siente esa persona por mí?» y sale El Carro, la carta su
 
 Invertido, El Carro sugiere sentimientos que tiran en direcciones contrarias: atracción, pero también necesidad de controlar la situación o miedo a perder el rumbo propio. Eso puede traducirse en un acercamiento brusco seguido de distancia. Considéralo una tendencia sobre la que pensar; lo que alguien siente de verdad solo te lo puede decir esa persona.
 
-## El Carro: ¿sí o no?
+## El Carro en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Carro da un sí con impulso, el de quien ya ha decidido y solo necesita arrancar. Se lo debe a la imagen: un vehículo preparado, un conductor firme y un camino por delante. Responde especialmente bien a preguntas sobre avanzar o competir: «¿Me presento a ese proceso de selección?», «¿Sigo con el plan de mudarme?», «¿Defiendo mi propuesta en la reunión?». Invertido, la respuesta sigue siendo sí, pero pide revisar el rumbo antes de acelerar, porque el riesgo es ir muy rápido hacia el lugar equivocado. Puedes hacer tu pregunta en el [tarot de sí o no gratuito](/es/tarot-si-o-no/).
 

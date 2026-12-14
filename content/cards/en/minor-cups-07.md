@@ -20,7 +20,7 @@ If you ask what someone feels for you and draw the Seven of Cups, the answer is 
 
 Reversed, they may be getting clearer about what they feel, for better or worse. In both cases the card is a prompt to check your own projections too: are you drawn to the person, or to the story you have built around them? It shows tendencies, not certainties, and a direct question will tell you more than any card can.
 
-## Seven of Cups: yes or no?
+## Seven of Cups in yes-or-no questions: the full reading
 
 **Maybe** – the Seven of Cups does not give a straight answer, because the question itself may be blurred. Its seven floating cups say that several possibilities are mixed together and some of them are wishful thinking. The card works best once you narrow things down: instead of "Will I be happy if I change my whole life?", ask "Should I apply for this specific course?" Reversed, the answer stays maybe, but the situation becomes clearer and a real choice comes within reach. Try a sharper question with the [yes or no tarot card](/en/yes-no-tarot/).
 

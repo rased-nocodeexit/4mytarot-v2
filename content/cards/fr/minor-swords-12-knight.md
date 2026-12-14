@@ -20,7 +20,7 @@ Le Cavalier d'Épées tiré pour connaître les sentiments de quelqu'un décrit 
 
 Inversée, la carte peut suggérer des sentiments impulsifs, qui s'enflamment puis retombent, ou une personne qui se protège en restant dans la tête et la répartie. Garde cette lecture comme une hypothèse : les intentions de quelqu'un se vérifient dans la durée et dans la conversation, pas dans une carte.
 
-## Cavalier d'Épées : oui ou non ?
+## Cavalier d'Épées dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – le Cavalier d'Épées a l'énergie d'un oui, mais il ne garantit pas la direction. Sa réponse dépend de la préparation : si ton projet est réfléchi et que seule l'audace manque, la carte pousse vers l'avant ; si tu veux agir pour faire taire une impatience, elle met en garde. Elle répond bien à « Dois-je envoyer cette candidature aujourd'hui ? » ou « Est-ce le moment d'en parler ? ». Inversée, le peut-être se rapproche d'un « pas encore » : la hâte risque de coûter plus qu'elle ne rapporte. Pose ta propre question au [tarot oui ou non](/fr/tarot-oui-non/).
 

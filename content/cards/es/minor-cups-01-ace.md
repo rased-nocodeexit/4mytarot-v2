@@ -20,7 +20,7 @@ Si preguntas «¿qué siente por mí?» y aparece el As de Copas, la carta tiend
 
 Invertida, la carta puede apuntar a un cariño contenido: alguien que siente, pero se protege porque tiene miedo de volver a salir herido, o que expresa sus emociones a medias. Tómalo como una tendencia para reflexionar y no como lectura segura de otra mente; lo que alguien siente de verdad solo puede contártelo esa persona.
 
-## As de Copas: ¿sí o no?
+## As de Copas en preguntas de sí o no: la interpretación completa
 
 **Sí**. El As de Copas da uno de los síes más cálidos del palo: la copa rebosa y la carta apoya aquello que quieres empezar desde el corazón. Responde bien a preguntas sobre abrirse a algo nuevo, como «¿Le escribo yo primero?», «¿Me apunto a ese taller de cerámica que llevo meses mirando?» o «¿Acepto conocer a su familia?». Invertida, la respuesta sigue siendo sí, pero con una condición: revisa si estás de verdad disponible para recibir lo que pides, o si esperas que el otro dé el primer paso emocional por ti. Puedes plantear tu propia pregunta en el [tarot de sí o no](/es/tarot-si-o-no/).
 

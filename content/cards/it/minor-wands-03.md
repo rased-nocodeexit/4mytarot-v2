@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Tre di Bastoni, la carta tende a desc
 
 Rovesciato, il quadro si fa più incerto: interesse sì, ma frenato dalla distanza, dagli impegni o dal dubbio sul momento giusto. Prendilo come una tendenza su cui riflettere, non come una lettura nella mente altrui; quello che qualcuno prova davvero può dirtelo soltanto quella persona.
 
-## Tre di Bastoni: sì o no?
+## Tre di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Sì** – il Tre di Bastoni risponde con un sì lungimirante. La ragione sta nell'immagine: le navi sono già in mare, quindi il primo passo è stato fatto e la carta sostiene chi vuole proseguire. Funziona molto bene per domande che riguardano crescita e distanza, come "Devo candidarmi per quel lavoro all'estero?" o "È il momento di allargare la mia attività?". Il sì però non è immediato: chiede tempo perché i risultati maturino. Rovesciata, la risposta resta positiva ma con riserva: mettere in conto qualche ritardo e verificare che il piano sia davvero solido prima di partire. Puoi porre la tua domanda con i [tarocchi sì o no a una carta](/it/tarocchi-si-o-no/).
 

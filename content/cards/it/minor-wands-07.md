@@ -20,7 +20,7 @@ Se chiedi "cosa prova per me?" e peschi il Sette di Bastoni, la carta tende a de
 
 Rovesciato, può riflettere una persona stanca di lottare, indecisa se continuare a investire o lasciar perdere. Anche qui si tratta di una tendenza su cui riflettere: per sapere che cosa prova davvero qualcuno, la strada più affidabile resta una conversazione aperta.
 
-## Sette di Bastoni: sì o no?
+## Sette di Bastoni nelle domande sì o no: l'interpretazione completa
 
 **Forse** – il Sette di Bastoni non dà una risposta netta, perché l'esito dipende da quanto riesci a tenere la posizione. Nell'immagine lo scontro è in corso: il giovane ha il vantaggio dell'altura, ma niente è ancora deciso. La carta risponde bene a domande in cui c'è un'opposizione da affrontare, come "Riuscirò a far passare la mia proposta?" o "Vale la pena insistere con questa persona?": la bilancia pende dalla tua parte solo se hai buone ragioni e l'energia per sostenerle. Rovesciata, ti chiede di valutare i costi, perché a volte cedere è la scelta più saggia. Puoi esplorare la tua domanda con i [tarocchi sì o no](/it/tarocchi-si-o-no/).
 

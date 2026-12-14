@@ -20,7 +20,7 @@ When the Four of Cups answers "what does this person feel for me?", it often des
 
 Reversed, interest seems to be waking up, and they may be starting to notice what they had overlooked. Either way, use the card as a prompt for your own reflection rather than a verdict on their heart, and ask yourself how long you are willing to wait for someone to look up.
 
-## Four of Cups: yes or no?
+## Four of Cups in yes-or-no questions: the full reading
 
 **Maybe** – the Four of Cups neither blocks nor pushes. Its figure has an offer within reach and has not yet decided whether to take it, so the answer depends less on circumstance than on your genuine interest. If you ask "Should I take the new job?" and draw this card, the useful counter-question is whether you want that job or are simply tired of the old one. Reversed, it is still a maybe, but a more hopeful one, because the figure is turning towards the cup. The card is good at exposing questions asked out of restlessness. Put your own question to the [yes or no tarot](/en/yes-no-tarot/) and see how it lands.
 

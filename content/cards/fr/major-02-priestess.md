@@ -20,7 +20,7 @@ Si La Papesse répond à la question « que ressent cette personne pour moi ? »
 
 Inversée, la carte parle de sentiments tenus à distance, parfois même vis-à-vis de soi : la personne ne sait pas encore ce qu'elle veut, ou cache une partie de sa situation. Retiens ces indications comme des hypothèses ; seul l'échange direct permet de savoir ce qu'il en est vraiment.
 
-## La Papesse : oui ou non ?
+## La Papesse dans les questions oui ou non : l'interprétation complète
 
 **Peut-être** – La Papesse ne tranche pas, et ce n'est pas un hasard. Elle signale qu'une information manque encore, ou que ta propre intuition n'a pas fini de mûrir. La carte répond bien aux questions où attendre est une option raisonnable : « Dois-je répondre tout de suite à cette offre ? », « Faut-il en parler maintenant ou plus tard ? ». Dans ces cas, son peut-être ressemble à un « pas encore ». Inversée, elle reste sur peut-être, mais pointe un élément caché ou une voix intérieure que tu ignores. Pour reformuler ta question et tirer une carte, essaie le [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

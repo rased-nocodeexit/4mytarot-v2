@@ -20,7 +20,7 @@ If your question is "what do they feel for me?", the Queen of Pentacles tends to
 
 Reversed, the card can suggest affection mixed with worry or fatigue. They may care deeply but feel stretched by work, family or money, and have little left to give, or they may express love mainly through providing. Read this as a possibility to reflect on, never as certain knowledge of someone else's heart.
 
-## Queen of Pentacles: yes or no?
+## Queen of Pentacles in yes-or-no questions: the full reading
 
 **Yes** – the Queen of Pentacles gives a warm, grounded yes. She favors plans that make life more secure and more comfortable for you and the people close to you. Questions such as "Should we get a dog?", "Is it a good idea to move closer to my parents?" or "Should I invest in my own small business from home?" fit her well. Reversed, the answer remains yes, but the card asks whether you are taking on more care than you can sustain; plan for your own needs too. You can try your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

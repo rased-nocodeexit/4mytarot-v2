@@ -20,7 +20,7 @@ Drawn for "how does this person feel about me?", The Hierophant suggests that th
 
 Reversed, the card may show someone torn between what they feel and what is expected of them, perhaps by family, culture or their own beliefs. They might care for you and still hesitate. Treat this as a tendency to reflect on rather than a fact about another person; their own words are the only clear answer.
 
-## The Hierophant: yes or no?
+## The Hierophant in yes-or-no questions: the full reading
 
 **Maybe** – The Hierophant's answer depends on whether the plan fits the framework around it. If you follow proven steps, ask the right people and respect the rules that apply, the outlook improves; if you hope to skip them, it weakens. The card answers questions about formal steps well: "Should I enrol in this course?", "Should I apply through the official route?", "Should we have a traditional wedding?" Reversed, the maybe holds, but the question shifts to whose rules you are following. You can ask a question of your own in the [yes or no tarot](/en/yes-no-tarot/).
 

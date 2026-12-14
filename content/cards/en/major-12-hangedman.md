@@ -20,7 +20,7 @@ Drawn for "what do they feel for me?", The Hanged Man usually describes feelings
 
 Reversed, the card can suggest feelings that are stuck in indecision, where the person keeps the situation open because closing it either way feels too costly. Read this as a tendency, not as a window into someone else's heart. Their own words will always tell you more.
 
-## The Hanged Man: yes or no?
+## The Hanged Man in yes-or-no questions: the full reading
 
 **Maybe** – The Hanged Man does not give a clean yes or no because the situation itself is still suspended. Something has to be seen differently before the answer can settle, and often that something is your own expectation. Reversed, the maybe leans more towards "not like this": the plan may be fine, but your current approach keeps it frozen. The card answers timing questions well, such as "Should I decide this week?", where its reply is usually to wait for one missing piece of information. You can ask your own question with the [one-card yes or no tarot](/en/yes-no-tarot/).
 

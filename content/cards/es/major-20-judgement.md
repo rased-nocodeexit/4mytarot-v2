@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y aparece El Juicio, la carta suele 
 
 Invertida, la carta apunta a sentimientos mezclados con culpa, reproche o arrepentimiento: la persona siente algo, pero se juzga a sí misma o a la historia común con tanta dureza que no da el paso. Más que una certeza, es un punto de partida para pensar: lo que siente solo puede contarlo ella misma.
 
-## El Juicio: ¿sí o no?
+## El Juicio en preguntas de sí o no: la interpretación completa
 
 **Sí**. El Juicio responde que sí, aunque es un sí que pide algo de ti: contestar a la llamada. La carta apoya los planes que nacen de una revisión honesta de lo vivido y no de un impulso. Invertido, la respuesta se mantiene afirmativa, pero con condiciones: primero conviene cerrar un asunto pendiente o dejar de posponer lo que ya sabes que quieres. Va muy bien con preguntas sobre segundas oportunidades, como «¿Retomo los estudios que dejé?» o «¿Le doy otra oportunidad a esta amistad?». Plantea la tuya en el [tarot de sí o no](/es/tarot-si-o-no/).
 

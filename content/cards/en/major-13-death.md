@@ -20,7 +20,7 @@ If you ask what someone feels for you and draw Death, the card tends to say that
 
 Reversed, Death can suggest feelings the person is holding on to out of habit or fear of the gap that would follow. It is a tendency worth reflecting on, not a verdict on someone's heart. Only an honest conversation can tell you where they really stand.
 
-## Death: yes or no?
+## Death in yes-or-no questions: the full reading
 
 **No** – Death answers a yes or no question with a no, at least to the version of the plan you are asking about. Its message is that something has to end before anything new can begin, so asking "Will this go back to how it was?" usually gets a clear no. Reversed, the answer stays no, and the card adds that the resistance comes partly from you. It is especially helpful for questions about whether to hold on, renew or retry. You can put your own question to the [yes or no tarot with one card](/en/yes-no-tarot/).
 

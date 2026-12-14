@@ -20,7 +20,7 @@ Quand tu demandes « que ressent cette personne pour moi ? », le Neuf de Denier
 
 Inversée, la carte suggère une personne qui garde une distance prudente, attachée à son autonomie au point d'hésiter à te faire de la place. Prends cette lecture comme une piste de réflexion : seul un échange direct te dira ce que l'autre ressent réellement.
 
-## Neuf de Deniers : oui ou non ?
+## Neuf de Deniers dans les questions oui ou non : l'interprétation complète
 
 **Oui** – le Neuf de Deniers donne un oui serein, celui d'un effort qui porte ses fruits. Il soutient particulièrement les questions où ton travail passé compte : « Est-ce le bon moment pour me mettre à mon compte ? », « Puis-je m'offrir ce voyage que je prépare depuis des mois ? », « Ai-je raison de vivre seul pour un temps ? ». Inversée, la réponse reste un oui, mais elle t'invite à vérifier que tu décides par envie, et non pour prouver quelque chose aux autres ou par crainte de dépendre de quelqu'un. Tu peux poser ta propre question au [tarot oui ou non en une carte](/fr/tarot-oui-non/).
 

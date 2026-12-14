@@ -20,7 +20,7 @@ Si preguntas por los sentimientos de alguien y aparece La Sacerdotisa, la carta 
 
 Invertida, la carta puede reflejar emociones contenidas que confunden incluso a quien las siente, o una distancia deliberada para protegerse. Tómalo como una pista para reflexionar y no como un saber seguro: solo una conversación sincera aclara lo que alguien siente.
 
-## La Sacerdotisa: ¿sí o no?
+## La Sacerdotisa en preguntas de sí o no: la interpretación completa
 
 **Quizás**. La Sacerdotisa no da una respuesta clara porque todavía falta información, ya sea sobre la situación o sobre lo que tú realmente quieres. Su imagen lo deja claro: el velo sigue echado. En lugar de forzar un sí o un no, la carta te invita a esperar un poco y observar. Responde bien a preguntas del tipo «¿Debo actuar ya o esperar?» o «¿Hay algo que todavía no sé sobre esto?». Invertida, el quizás se inclina hacia la cautela: algo se te está escapando y conviene averiguarlo antes de decidir. Puedes volver a preguntar más adelante en el [tarot sí o no](/es/tarot-si-o-no/).
 

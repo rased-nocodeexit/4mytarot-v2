@@ -20,7 +20,7 @@ Cuando preguntas qué siente alguien por ti y sale La Templanza, la carta suele 
 
 Invertida, la carta puede indicar sentimientos desajustados: momentos de mucha cercanía seguidos de distancia, o la sensación de que esa persona no termina de encontrar su sitio en la relación. Recuerda que el tarot muestra tendencias para tu reflexión; lo que alguien siente de verdad se descubre en una conversación sincera.
 
-## La Templanza: ¿sí o no?
+## La Templanza en preguntas de sí o no: la interpretación completa
 
 **Sí**. La Templanza responde sí, aunque es un sí sin prisas. Indica que lo que preguntas puede salir bien si respetas los tiempos y combinas bien los elementos: el presupuesto con las ganas, tu deseo con las necesidades de los demás. Es una carta especialmente favorable para preguntas sobre reconciliaciones, colaboraciones o proyectos que exigen constancia. Invertida, el sí pierde firmeza: antes de avanzar, revisa si hay algún exceso o alguna urgencia que esté desequilibrando la situación. Si tienes una duda concreta, consúltala en el [tarot sí o no gratuito](/es/tarot-si-o-no/).
 

@@ -20,7 +20,7 @@ Quand tu demandes « que ressent cette personne pour moi ? », le Cavalier de Co
 
 Inversée, la carte suggère des sentiments réels mais instables : beaucoup d'émotion au début, puis des hésitations, ou un amour plus attaché à l'image qu'à la réalité de la relation. Considère ces indications comme une tendance à observer ; ce que l'autre ressent vraiment, ses actes et ses paroles te le diront mieux qu'une carte.
 
-## Cavalier de Coupes : oui ou non ?
+## Cavalier de Coupes dans les questions oui ou non : l'interprétation complète
 
 **Oui** – surtout pour les questions qui touchent le cœur ou la créativité. Le Cavalier de Coupes arrive avec une proposition, et sa coupe tendue invite à l'accepter : « dois-je accepter son invitation ? », « est-ce que je dis oui à ce rendez-vous ? », « ce projet artistique vaut-il la peine ? ». Son oui est celui de l'enthousiasme, qui gagne à être accompagné d'un peu de réalisme. Inversé, la réponse reste un oui, mais à vérifier : la proposition est-elle aussi solide qu'elle en a l'air ? Tu peux tester ta question avec le [tarot oui ou non à une carte](/fr/tarot-oui-non/).
 
