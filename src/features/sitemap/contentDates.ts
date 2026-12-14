@@ -106,6 +106,13 @@ export const CONTENT_RELEASES: readonly Release[] = [
     note: 'feature/new-spreads: new spread pages (four elements, dream, horseshoe, chakra, shadow work, career, tree of life, astrological houses)',
   },
   {
+    date: '2026-12-15',
+    locales: ['es', 'fr'],
+    keys: ['spread'],
+    spreads: ADDED_SPREAD_PAGES,
+    note: 'content/spreads-es-fr: Spanish and French copy of the eight new spread pages, drafts go live',
+  },
+  {
     date: '2026-12-14',
     locales: ALL_LOCALES,
     keys: ['tarotSpreads'],
