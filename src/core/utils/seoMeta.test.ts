@@ -11,6 +11,8 @@ import {
   guideTitle,
   lexiconDescription,
   lexiconTitle,
+  lexiconTitleFor,
+  MEANING_WORD,
   TITLE_MAX,
 } from './seoMeta'
 
@@ -19,21 +21,39 @@ describe('seoMeta', () => {
     await loadAllTarotTranslations()
   })
 
-  it('keeps every lexicon title within the limit', () => {
+  it('keeps every lexicon and card article title within 60 characters, with the meaning word', () => {
+    expect(TITLE_MAX).toBe(60)
     for (const lang of SUPPORTED_LANGUAGES)
       for (let id = 0; id < 78; id++) {
         const name = getCardTranslation(id, lang).name
-        const title = lexiconTitle(lang, name)
-        expect(title.startsWith(name) || title.includes(name)).toBe(true)
-        // Only the bare "{card} Tarot Bedeutung" fallback may run over, for very long names.
-        if (title.length > TITLE_MAX) expect(title.length).toBeLessThan(TITLE_MAX + 15)
+        const title = lexiconTitle(lang, name, id)
+        expect(title.startsWith(name), title).toBe(true)
+        expect(title.length, title).toBeLessThanOrEqual(TITLE_MAX)
+        expect(title.toLowerCase(), title).toContain(MEANING_WORD[lang].toLowerCase())
+        for (const c of CARD_CONTEXTS) expect(cardArticleTitle(lang, name, c).length, `${lang} ${name} ${c}`).toBeLessThanOrEqual(TITLE_MAX)
       }
+  })
+
+  it('names the card the way people search for it', () => {
+    expect(lexiconTitle('tr', 'Deli', 0)).toBe('Deli (Joker) Tarot Kartı Anlamı: Ters, Aşk, Evet Hayır')
+    expect(lexiconTitle('en', 'Three of Swords', 52)).toBe('Three of Swords Tarot Meaning: Reversed, Love & Yes or No')
+    expect(lexiconTitle('es', 'El Loco', 0)).toBe('El Loco tarot: significado, invertida, amor y sí o no')
+  })
+
+  it('keeps a written lexicon title only with the meaning word and within the limit', () => {
+    expect(lexiconTitleFor('de', 'Der Narr', 0, 'Der Narr Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein')).toBe(
+      'Der Narr Tarot Bedeutung: umgekehrt, Liebe & Ja oder Nein'
+    )
+    expect(lexiconTitleFor('en', 'The Fool', 0, 'The Fool Tarot: Reversed in Love, Feelings & Yes or No')).toBe(
+      'The Fool Tarot Card Meaning: Reversed, Love & Yes or No'
+    )
+    expect(lexiconTitleFor('fr', 'Le Mat', 0, null)).toContain('signification')
   })
 
   it('replaces German or too-short database text outside German', () => {
     const german = 'Erfahre die Bedeutung von Cuatro de Oros für Amor und was die Karte dir sagt'
     expect(cardArticleTitle('es', 'Cuatro de Oros', 'love')).toBe(
-      'Cuatro de Oros tarot: significado en el amor, también invertida'
+      'Cuatro de Oros tarot: significado en el amor e invertida'
     )
     const d = cardArticleDescription('es', 'Cuatro de Oros', 'love', german, '')
     expect(d).not.toContain('Erfahre')

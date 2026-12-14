@@ -20,9 +20,9 @@ import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { cardFileKey } from '@core/data/tarotCardKeys'
 import { buildCardMeaningSections, type CardMeaningSection } from '@core/utils/cardMeaningSections'
-import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, lexiconPageTitle, suitOf } from '@core/utils/cardLinks'
+import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, suitOf } from '@core/utils/cardLinks'
 import { looksGerman } from '@core/utils/looksGerman'
-import { lexiconDescription } from '@core/utils/seoMeta'
+import { cardWithAlias, lexiconDescription, lexiconTitleFor } from '@core/utils/seoMeta'
 import { CardRelatedLinks } from '@/features/cards/CardRelatedLinks'
 import { getCardLinkIndex, loadCards } from '@/features/cards/server'
 import { faqDetails } from '@/features/tarot-content/headings'
@@ -71,7 +71,8 @@ async function load(locale: Locale, slug: string) {
   const card = cards.card(entry.cardId)
   const cardName = card.name || entry.cardName
   const sections = buildCardMeaningSections(entry.cardId, locale, card)
-  const title = deepDive?.meta.title ?? lexiconPageTitle(locale, cardName)
+  // The deep dive's own title when it has the meaning word and fits 60 characters, else the template.
+  const title = lexiconTitleFor(locale, cardName, entry.cardId, deepDive?.meta.title)
   const description =
     deepDive?.meta.metaDescription ?? lexiconDescription(locale, cardName, entry.metaDescription, sections[0]?.paragraphs[0] ?? entry.coreMeaning)
   return { entry, card, cardName, sections, deepDive, slugs, title, description }
@@ -181,7 +182,7 @@ export default async function LexiconEntryPage(props: Props) {
             }
             title={
               <>
-                {cardName} – {L.lexiconTitleSuffix}
+                {cardWithAlias(locale, cardName, entry.cardId)} – {L.lexiconTitleSuffix}
               </>
             }
             intro={<p>{card.keywords?.join(' · ')}</p>}
