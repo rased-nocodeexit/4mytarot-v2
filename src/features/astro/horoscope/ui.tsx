@@ -6,7 +6,7 @@
  */
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { Activity, ArrowLeft, ArrowRight, Briefcase, Calendar, CalendarDays, Coins, Heart, Sparkles, Sun } from 'lucide-react'
+import { Activity, ArrowLeft, ArrowRight, Briefcase, Calendar, CalendarDays, Coins, Heart, Sparkles, Sun, Sunrise } from 'lucide-react'
 import { LIFE_AREAS as LIFE_AREA_LIST, getLifeAreaName } from '@core/data/lifeAreaHoroscopeTexts'
 import { ZODIAC_SIGNS, type ZodiacSign } from '@core/data/zodiacSigns'
 import type { LifeArea, WesternSign } from '@/routes/astro'
@@ -16,6 +16,7 @@ import { cn } from '@/ui/cn'
 import { CtaPanel, PageHeader, h2Class, h3Class, panelClass } from '@/ui/page'
 import { ButtonLink } from '@/ui/primitives'
 import { CtaFeatures, Medallion, MetaPill, SignBadge, SignChip } from '../lumen'
+import { freshCopy } from '../fresh/copy'
 import { monthlyCopy } from '../monthly/copy'
 import { WESTERN_TINTS } from '../zodiac/tints'
 import { HideForPremium } from './personal.client'
@@ -275,15 +276,16 @@ export function PeriodSwitcher({ label, items }: { label: string; items: { href:
 const AREA_ICON = { love: Heart, career: Briefcase, finance: Coins, health: Activity } as const
 
 /**
- * Items of the period switcher for one sign; `current` is 'day', 'week', 'month' or a life area
+ * Items of the period switcher for one sign; `current` is 'day', 'tomorrow', 'week', 'month' or a life area
  * ('year': none of these, the yearly page adds its own item). The monthly tab appears only in
  * languages with monthly pages (src/routes/monthly.ts).
  */
-export function periodItems(locale: Locale, sign: WesternSign, current: 'day' | 'week' | 'month' | 'year' | LifeArea, labels: { daily: string; weekly: string }) {
+export function periodItems(locale: Locale, sign: WesternSign, current: 'day' | 'tomorrow' | 'week' | 'month' | 'year' | LifeArea, labels: { daily: string; weekly: string }) {
   const monthly = hrefOrNull(locale, { key: 'monthlyHoroscopeSign', sign })
   const monthlyLabel = monthlyCopy(locale)?.tab
   return [
     { href: href(locale, { key: 'dailyHoroscopeSign', sign }), label: labels.daily, icon: <Sun />, current: current === 'day' },
+    { href: href(locale, { key: 'tomorrowHoroscopeSign', sign }), label: freshCopy(locale).tomorrowLabel, icon: <Sunrise />, current: current === 'tomorrow' },
     { href: href(locale, { key: 'weeklyHoroscopeSign', sign }), label: labels.weekly, icon: <Calendar />, current: current === 'week' },
     ...(monthly && monthlyLabel ? [{ href: monthly, label: monthlyLabel, icon: <CalendarDays />, current: current === 'month' }] : []),
     ...LIFE_AREA_LIST.map((a) => {

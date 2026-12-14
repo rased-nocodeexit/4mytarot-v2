@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { yearlyTextsModified } from '@core/data/yearlyHoroscopeContent'
 import { LOCALES, type Locale } from '@/routes/locales'
-import { enumerateStaticRoutes, type Route } from '@/routes/registry'
+import { enumerateStaticRoutes, href, type Route } from '@/routes/registry'
 import { codeContentModified } from './contentDates'
 import { buildSiteMapSections } from './html'
 import {
@@ -17,6 +17,8 @@ import {
   latestLastmod,
   sitemapIndexXml,
   staticRouteEntries,
+  TOMORROW_ROUTE_KEYS,
+  tomorrowEntries,
   urlsetXml,
   type DbDoc,
 } from './policy'
@@ -78,8 +80,9 @@ describe('static routes', () => {
     // 12 signs × (profile + daily + weekly + 4 areas) + 12 Chinese signs, plus (new in v2) the moon
     // calendar, next full moon, retrograde and ascendant pages and, for each of the 12 calendar years
     // (2024–2035), 12 months + 1 moon year + 1 retrograde year, and the year-free monthly horoscope
-    // (hub + 12 signs) and the yearly horoscope 2027 (hub + 12 signs) — × 6 locales
-    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14 + 13 + 13) * 6)
+    // (hub + 12 signs), the tomorrow horoscope (12 signs in the 12 × 8, + hub) and the yearly horoscope 2027
+    // (hub + 12 signs) — × 6 locales. (data.ts lists the tomorrow pages separately.)
+    expect(astro).toHaveLength((12 * 8 + 12 + 4 + 12 * 14 + 13 + 1 + 13) * 6)
     expect(new Set(all).size).toBe(all.length)
   })
 
@@ -92,8 +95,8 @@ describe('static routes', () => {
     for (const path of ['/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/en/moon-calendar/december-2035/', '/tr/ay-takvimi/aralik-2035/', '/de/mondkalender/2024/', '/de/mondkalender/2029/', '/de/mondkalender/2035/', '/de/ruecklaeufige-planeten/2029/', '/en/retrograde-planets/2024/', '/tr/ay-takvimi/2033/']) {
       expect(locs).not.toContain(abs(path))
     }
-    // Months of 5 years, moon and retrograde year pages of 4 years, monthly and yearly horoscope (13 each) in every language; the yearly horoscope is not a calendar page.
-    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 12 + 4 * 2 + 13 + 13) * 6)
+    // Months of 5 years, moon and retrograde year pages of 4 years, monthly, tomorrow and yearly horoscope in every language; the yearly horoscope is not a calendar page.
+    expect(locs).toHaveLength((12 * 8 + 12 + 4 + 5 * 12 + 4 * 2 + 13 + 1 + 13) * 6)
     expect(isCalendarMonthIndexable(2025, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2029, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2024, 2026)).toBe(false)
@@ -356,5 +359,36 @@ describe('blog', () => {
     expect(sections.some((s) => s.id === 'articles-career')).toBe(false)
     for (const path of ['/de/mondkalender/2025/', '/de/mondkalender/2028/', '/de/ruecklaeufige-planeten/2027/', '/de/mondkalender/dezember-2029/']) expect(hrefs).toContain(path)
     for (const path of ['/de/mondkalender/2029/', '/de/ruecklaeufige-planeten/2024/', '/de/mondkalender/januar-2030/', '/de/mondkalender/dezember-2024/']) expect(hrefs).not.toContain(path)
+  })
+})
+
+describe('tomorrow horoscope entries', () => {
+  const pathOf = (locale: Locale, sign: string | null) =>
+    href(locale, sign ? { key: 'tomorrowHoroscopeSign', sign: sign as 'aries' } : { key: 'tomorrowHoroscope' })
+  const none = Object.fromEntries(LOCALES.map((l) => [l, {}])) as Record<Locale, Record<string, string>>
+
+  it('lists a sign only in the languages where tomorrow\'s text exists, dated the day it was written', () => {
+    const entries = tomorrowEntries({ ...none, de: { aries: '2026-12-14', leo: '2026-12-15' }, en: { aries: '2026-12-14' } }, pathOf, abs)
+    const byLoc = Object.fromEntries(entries.map((e) => [e.loc, e]))
+    expect(Object.keys(byLoc).sort()).toEqual(
+      [abs('/de/horoskope/morgen/'), abs('/de/horoskope/morgen/widder/'), abs('/de/horoskope/morgen/loewe/'), abs('/en/horoscopes/tomorrow/'), abs('/en/horoscopes/tomorrow/aries/')].sort(),
+    )
+    expect(byLoc[abs('/de/horoskope/morgen/loewe/')].lastmod).toBe('2026-12-15')
+    // The hub carries the newest day of its language.
+    expect(byLoc[abs('/de/horoskope/morgen/')].lastmod).toBe('2026-12-15')
+    // hreflang only between listed languages; Leo exists in German only, so it has none.
+    expect(byLoc[abs('/de/horoskope/morgen/widder/')].alternates).toEqual({
+      de: abs('/de/horoskope/morgen/widder/'),
+      en: abs('/en/horoscopes/tomorrow/aries/'),
+      'x-default': abs('/de/horoskope/morgen/widder/'),
+    })
+    expect(byLoc[abs('/de/horoskope/morgen/loewe/')].alternates).toBeUndefined()
+  })
+
+  it('lists nothing while no text exists, and the tomorrow keys belong to the astro part', () => {
+    expect(tomorrowEntries(none, pathOf, abs)).toEqual([])
+    expect([...TOMORROW_ROUTE_KEYS]).toEqual(['tomorrowHoroscope', 'tomorrowHoroscopeSign'])
+    const astro = staticRouteEntries(ROUTES, 'astro', abs, () => undefined).map((e) => e.loc)
+    expect(astro).toContain(abs('/de/horoskope/morgen/widder/'))
   })
 })

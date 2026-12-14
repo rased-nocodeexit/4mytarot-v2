@@ -1,13 +1,14 @@
 /**
- * Server UI of the German Chinese horoscope 2027 (Year of the Fire Goat): the hub's New Year
- * section, the year table 1930–2031 (each row an anchor, #jahr-1979) and the 2027 section of
- * each animal page. Texts: @core/data/chineseHoroscope2027; dates: @core/data/chineseNewYear.
+ * Server UI of the Chinese horoscope 2027 (Year of the Fire Goat), all languages: the hub's
+ * New Year section, the year table 1930–2031 (each row an anchor in the page's language,
+ * #jahr-1979, #year-1979, #ano-1979 …) and the 2027 section of each animal page. Texts:
+ * @core/data/chineseHoroscope2027; dates: @core/data/chineseNewYear.
  */
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { ArrowRight, Briefcase, Flame, Heart, Leaf, Users } from 'lucide-react'
+import { ArrowRight, Briefcase, Flame, Heart, Leaf, Sparkles, Users } from 'lucide-react'
 import type { Chinese2027Texts } from '@core/data/chineseHoroscope2027'
-import { chineseYearTable, formatDateDe } from '@core/data/chineseNewYear'
+import { chineseYearTable } from '@core/data/chineseNewYear'
 import { getChineseZodiacSign, type ChineseElement } from '@core/data/chineseZodiacSigns'
 import type { ChineseSign } from '@/routes/astro'
 import { cn } from '@/ui/cn'
@@ -15,17 +16,9 @@ import { PageSection, SectionTitle } from '@/ui/page'
 import { IconTile, SignBadge, cardClass, labelCapsClass, type IconTone } from '../lumen'
 import { CHINESE_TINTS } from './tints'
 
-/** Anchor of a year row in the hub's year table. */
-export const yearAnchor = (year: number) => `jahr-${year}`
-/** Anchor of the 2027 section on an animal page. */
-export const ANIMAL_2027_ANCHOR = 'horoskop-2027'
-/** Anchors of the hub sections. */
-export const NEW_YEAR_2027_ANCHOR = 'neujahr-2027'
-export const YEAR_TABLE_ANCHOR = 'jahre'
-
 const prose = 'max-w-[68ch] text-[1.05rem] leading-[1.8] text-ink/90 sm:text-[1.1rem]'
 
-/** Hub: "Chinesisches Neujahr 2027: Datum und Tier" with key facts and the twelve relations. */
+/** Hub: "Chinese New Year 2027: date and animal" with key facts and the twelve relations. */
 export function NewYear2027Section({
   texts,
   names,
@@ -37,7 +30,7 @@ export function NewYear2027Section({
 }) {
   const goatYears = chineseYearTable().filter((r) => r.sign === 'goat')
   return (
-    <PageSection id={NEW_YEAR_2027_ANCHOR} title={texts.newYearTitle}>
+    <PageSection id={texts.anchors.newYear} title={texts.newYearTitle}>
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-12">
         <div className="space-y-5">
           {texts.newYear.map((p) => (
@@ -57,7 +50,7 @@ export function NewYear2027Section({
             <dt className={labelCapsClass}>{texts.labels.goatYears}</dt>
             <dd className="flex flex-wrap gap-x-3 gap-y-1">
               {goatYears.map((r) => (
-                <a key={r.year} href={`#${yearAnchor(r.year)}`} className="font-semibold tabular-nums text-accent underline-offset-4 hover:underline">
+                <a key={r.year} href={`#${texts.anchors.year(r.year)}`} className="font-semibold tabular-nums text-accent underline-offset-4 hover:underline">
                   {r.year}
                 </a>
               ))}
@@ -73,7 +66,7 @@ export function NewYear2027Section({
           return (
             <li key={key}>
               <Link
-                href={`${signHref(key)}#${ANIMAL_2027_ANCHOR}`}
+                href={`${signHref(key)}#${texts.anchors.animal}`}
                 className={cn(cardClass, 'group flex h-full items-center gap-3 p-3.5 no-underline transition hover:-translate-y-0.5 hover:ring-accent/40 motion-reduce:transform-none')}
               >
                 <SignBadge tint={CHINESE_TINTS[sign.element]} symbol={sign.emoji} emoji size="xs" className="size-10 shrink-0 shadow-none" />
@@ -112,7 +105,7 @@ export function ChineseYearTableSection({
   const l = texts.labels
   const cell = 'px-3 py-2.5 sm:px-4'
   return (
-    <PageSection id={YEAR_TABLE_ANCHOR} title={texts.tableTitle} intro={<p>{texts.tableIntro}</p>}>
+    <PageSection id={texts.anchors.table} title={texts.tableTitle} intro={<p>{texts.tableIntro}</p>}>
       <div className={cn(cardClass, 'overflow-hidden')}>
         <table className="w-full border-collapse text-left text-[0.95rem]">
           <caption className="sr-only">{texts.tableTitle}</caption>
@@ -140,7 +133,7 @@ export function ChineseYearTableSection({
               const sign = getChineseZodiacSign(r.sign)!
               const tint = CHINESE_TINTS[r.element]
               return (
-                <tr key={r.year} id={yearAnchor(r.year)} className={cn('scroll-mt-28 target:bg-accent-soft', r.year === 2027 && 'bg-accent-soft/60')}>
+                <tr key={r.year} id={texts.anchors.year(r.year)} className={cn('scroll-mt-28 target:bg-accent-soft', r.year === 2027 && 'bg-accent-soft/60')}>
                   <th scope="row" className={cn(cell, 'font-serif text-[1.1rem] font-normal tabular-nums text-ink')}>
                     {r.year}
                   </th>
@@ -158,10 +151,10 @@ export function ChineseYearTableSection({
                     <span className="text-ink-muted"> · {yinYang[r.yinYang]}</span>
                   </td>
                   <td className={cn(cell, 'tabular-nums text-ink')}>
-                    <time dateTime={r.start}>{formatDateDe(r.start)}</time>
+                    <time dateTime={r.start}>{texts.formatDate(r.start)}</time>
                   </td>
                   <td className={cn(cell, 'hidden tabular-nums text-ink-muted sm:table-cell')}>
-                    <time dateTime={r.end}>{formatDateDe(r.end)}</time>
+                    <time dateTime={r.end}>{texts.formatDate(r.end)}</time>
                   </td>
                 </tr>
               )
@@ -187,7 +180,7 @@ function Part({ icon, tone, title, children }: { icon: ReactNode; tone: IconTone
   )
 }
 
-/** Animal page: "<Tier> im Jahr der Feuer-Ziege 2027". */
+/** Animal page: "<animal> in the Year of the Fire Goat 2027". */
 export function Animal2027Section({
   texts,
   animal,
@@ -202,15 +195,15 @@ export function Animal2027Section({
   const a = texts.animals[animal]
   const l = texts.labels
   return (
-    <section id={ANIMAL_2027_ANCHOR} aria-labelledby={`${ANIMAL_2027_ANCHOR}-title`} className="scroll-mt-28 pb-10 sm:pb-14">
+    <section id={texts.anchors.animal} aria-labelledby={`${texts.anchors.animal}-title`} className="scroll-mt-28 pb-10 sm:pb-14">
       <SectionTitle
-        id={`${ANIMAL_2027_ANCHOR}-title`}
+        id={`${texts.anchors.animal}-title`}
         title={
           <span className="flex items-center gap-4">
             <IconTile tone="ember">
               <Flame aria-hidden />
             </IconTile>
-            {texts.animalTitle(name)}
+            {texts.animalTitle(animal, name)}
           </span>
         }
         intro={<p className="text-base font-semibold text-accent">{a.relation}</p>}
@@ -230,6 +223,13 @@ export function Animal2027Section({
         <Part icon={<Leaf aria-hidden />} tone="sage" title={l.wellbeing}>
           {a.wellbeing}
         </Part>
+        {a.tradition && l.tradition ? (
+          <div className="sm:col-span-2">
+            <Part icon={<Sparkles aria-hidden />} tone="accent" title={l.tradition}>
+              {a.tradition}
+            </Part>
+          </div>
+        ) : null}
       </div>
       <div className="mt-3 grid gap-3 rounded-3xl bg-surface-sunken p-5 ring-1 ring-line sm:grid-cols-2 sm:p-7">
         <div>
@@ -242,7 +242,7 @@ export function Animal2027Section({
         </div>
       </div>
       <p className="mt-5">
-        <Link href={`${hubHref}#${NEW_YEAR_2027_ANCHOR}`} className="inline-flex items-center gap-2 font-semibold text-accent underline-offset-4 hover:underline">
+        <Link href={`${hubHref}#${texts.anchors.newYear}`} className="inline-flex items-center gap-2 font-semibold text-accent underline-offset-4 hover:underline">
           {l.hubLink}
           <ArrowRight aria-hidden className="size-4" />
         </Link>

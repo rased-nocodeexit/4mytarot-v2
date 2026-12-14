@@ -1,7 +1,10 @@
 'use server'
 
+import { revalidateTag } from 'next/cache'
 import { z } from 'zod'
 import { getDb } from '@/db/client'
+import { FRESH_TAGS } from '@/features/astro/fresh/server'
+import { HOROSCOPE_TEXT_SETTINGS_ID, freshSwitchesSchema, type HoroscopeTextSettingsDoc } from '@/features/astro/fresh/settings'
 import { probeAi, resetAiConfig, type AiProbeResult } from '@/features/personal/ai'
 import { encryptSecret, hasEncryptionKey } from '../crypto'
 import { AdminError, adminAction } from '../server/action'
@@ -45,3 +48,13 @@ export const testAiSettings = adminAction(
   },
   { audit: false },
 )
+
+/** Generated public horoscopes: which languages and kinds are switched on (src/features/astro/fresh/settings.ts). */
+export const saveHoroscopeTextSettings = adminAction('ai.horoscopes.save', z.object({ enabled: freshSwitchesSchema }), async (input, ctx) => {
+  const doc: HoroscopeTextSettingsDoc = { _id: HOROSCOPE_TEXT_SETTINGS_ID, enabled: input.enabled, updatedAt: new Date() }
+  await (await getDb()).collection<HoroscopeTextSettingsDoc>('settings').replaceOne({ _id: HOROSCOPE_TEXT_SETTINGS_ID }, doc, { upsert: true })
+  // Pages, the tomorrow hub and the sitemap read the switches: refresh them at once.
+  revalidateTag(FRESH_TAGS.settings, { expire: 0 })
+  ctx.audit('settings:horoscopeTexts', input.enabled)
+  return null
+})

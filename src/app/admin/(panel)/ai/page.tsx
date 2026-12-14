@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { AiSettingsManager } from '@/features/admin/ai/AiSettingsManager'
-import { loadAiState } from '@/features/admin/ai/server'
+import { HoroscopeTextsPanel } from '@/features/admin/ai/HoroscopeTextsPanel'
+import { loadAiState, loadHoroscopeTextsState } from '@/features/admin/ai/server'
 import { requireAdminPage } from '@/features/admin/server/guard'
 import { PageSkeleton } from '@/features/admin/ui/server'
 
@@ -17,5 +18,11 @@ export default function AdminAiPage() {
 
 async function Content() {
   await requireAdminPage()
-  return <AiSettingsManager state={await loadAiState()} />
+  const [ai, horoscopes] = await Promise.all([loadAiState(), loadHoroscopeTextsState()])
+  return (
+    <>
+      <AiSettingsManager state={ai} />
+      <HoroscopeTextsPanel state={horoscopes} />
+    </>
+  )
 }

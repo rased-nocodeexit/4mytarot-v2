@@ -2,8 +2,8 @@
  * Chinese zodiac animal (v1 ChineseZodiacPage): element and yin/yang, the animal's years
  * (current one marked, from a daily cache), personality, lucky numbers and colours, best
  * and challenging partners, the ranked partner analysis (premium island), the other
- * animals and the Git explainer. In German, from November 2026, the animal's reading of the
- * Year of the Fire Goat 2027 follows the personality. Page kit composition: astrolabe header with the animal
+ * animals and the Git explainer. In every language, from November 2026, the animal's reading
+ * of the Year of the Fire Goat 2027 follows the personality, and the H1 names 2027. Page kit composition: astrolabe header with the animal
  * lit in the ring of twelve, key facts as stat tiles, a sticky years card on desktop.
  */
 import type { Metadata } from 'next'
@@ -11,7 +11,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { cacheLife } from 'next/cache'
 import { Calendar, Heart, Moon, Sparkles, Zap } from 'lucide-react'
-import { yearOfSign } from '@core/data/chineseSignGrammar'
+import { chineseSignH1, yearOfSign } from '@core/data/chineseSignGrammar'
 import { CHINESE_ZODIAC_SIGNS, getChineseZodiacSign } from '@core/data/chineseZodiacSigns'
 import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { FactTiles, IconTile, Medallion, SignBadge, cardClass, chipClass, labelCapsClass } from '@/features/astro/lumen'
@@ -126,8 +126,8 @@ export default async function ChineseZodiacAnimalPage(props: Props) {
               {t('nav.astrology.chineseHoroscope')}
             </>
           }
-          title={locale === 'de' ? `Chinesisches Sternzeichen ${name}` : name}
-          titleClassName={locale === 'de' ? 'sm:text-[3.4rem] lg:text-[4.2rem]' : 'sm:text-[4.4rem] lg:text-[5.4rem]'}
+          title={texts2027?.animalH1?.(animal, name) ?? chineseSignH1(locale, name)}
+          titleClassName="hyphens-auto sm:text-[3.4rem] lg:text-[4.2rem]"
           art={
             <Medallion
               tint={tint}
@@ -159,7 +159,7 @@ export default async function ChineseZodiacAnimalPage(props: Props) {
               <div aria-hidden className={cn('absolute -right-14 -top-14 -z-10 size-40 rounded-full opacity-60 blur-2xl dark:opacity-30', tint.orb)} />
               <h2 className={cn(labelCapsClass, 'flex items-center gap-2.5')}>
                 <Calendar className="size-4 text-accent" aria-hidden />
-                {yearOfSign(locale, animal, t('chineseZodiac.years.title'), name, true)}
+                {yearOfSign(locale, animal, name, true)}
               </h2>
               <ul className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-5 lg:grid-cols-2">
                 {years.map((year) => (

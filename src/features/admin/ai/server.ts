@@ -1,5 +1,10 @@
 import 'server-only'
 import { getDb } from '@/db/client'
+import type { HoroscopeText } from '@/db/schemas/horoscopes'
+import { zurichToday } from '@/features/astro/fresh/job'
+import { HOROSCOPE_TEXT_SETTINGS_ID, resolveSwitches, type FreshSwitches, type HoroscopeTextSettingsDoc } from '@/features/astro/fresh/settings'
+import { addDays, mondayKeyOf } from '@/features/astro/fresh/sky'
+import type { Locale } from '@/routes/locales'
 import { hasEncryptionKey } from '../crypto'
 import { toPublicAi, type AiPublic, type AiSettings } from './settings'
 
@@ -18,4 +23,36 @@ export async function loadAiState(): Promise<AiState> {
     envFallback: !keySet && Boolean(process.env.GEMINI_API_KEY?.trim()),
     encryptionKey: hasEncryptionKey(),
   }
+}
+
+export interface HoroscopeTextsState {
+  switches: FreshSwitches
+  updatedAt: string | null
+  today: string
+  /** Stored texts per language: today, tomorrow (daily) and this week (weekly), out of 12 each. */
+  counts: Record<string, { today: number; tomorrow: number; week: number; failed: number }>
+}
+
+export async function loadHoroscopeTextsState(): Promise<HoroscopeTextsState> {
+  const db = await getDb()
+  const doc = await db.collection<HoroscopeTextSettingsDoc>('settings').findOne({ _id: HOROSCOPE_TEXT_SETTINGS_ID })
+  const today = zurichToday(new Date())
+  const tomorrow = addDays(today, 1)
+  const monday = mondayKeyOf(today)
+  const rows = await db
+    .collection<HoroscopeText>('horoscopeTexts')
+    .aggregate<{ _id: { kind: string; period: string; lang: Locale; status: string }; n: number }>([
+      { $match: { $or: [{ kind: 'daily', period: { $in: [today, tomorrow] } }, { kind: 'weekly', period: monday }] } },
+      { $group: { _id: { kind: '$kind', period: '$period', lang: '$lang', status: '$status' }, n: { $sum: 1 } } },
+    ])
+    .toArray()
+  const counts: HoroscopeTextsState['counts'] = {}
+  for (const r of rows) {
+    const c = (counts[r._id.lang] ??= { today: 0, tomorrow: 0, week: 0, failed: 0 })
+    if (r._id.status !== 'ok') c.failed += r.n
+    else if (r._id.kind === 'weekly') c.week += r.n
+    else if (r._id.period === today) c.today += r.n
+    else c.tomorrow += r.n
+  }
+  return { switches: resolveSwitches(doc), updatedAt: doc?.updatedAt?.toISOString() ?? null, today, counts }
 }

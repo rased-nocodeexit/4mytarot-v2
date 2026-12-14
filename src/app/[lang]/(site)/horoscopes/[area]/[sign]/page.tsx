@@ -8,6 +8,8 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Activity, Briefcase, DollarSign, Heart, Lightbulb, Lock, Target } from 'lucide-react'
 import { getLifeAreaHoroscope, getLifeAreaName } from '@core/data/lifeAreaHoroscopeTexts'
+import { freshCopy, type SectionKey } from '@/features/astro/fresh/copy'
+import { generatedHoroscope } from '@/features/astro/fresh/server'
 import { AstroDayPanel } from '@/features/astro/horoscope/AstroDayPanel'
 import { PERSONAL_MESSAGE_PREFIXES } from '@/features/astro/horoscope/messages'
 import { LifeAreaPersonal } from '@/features/astro/horoscope/personal.client'
@@ -27,6 +29,9 @@ import { Container } from '@/ui/primitives'
 type Props = { params: Promise<{ lang: string; area: string; sign: string }> }
 
 const AREA_ICONS: Record<LifeArea, typeof Heart> = { love: Heart, career: Briefcase, finance: DollarSign, health: Activity }
+
+/** The section of today's generated daily text each area shows (health reads the wellbeing part: no health advice). */
+const AREA_SECTION: Record<LifeArea, SectionKey> = { love: 'love', career: 'career', finance: 'money', health: 'wellbeing' }
 
 export function generateStaticParams() {
   return LIFE_AREAS.flatMap((area) => WESTERN_SIGNS.map((sign) => ({ area, sign })))
@@ -52,6 +57,7 @@ async function seo(locale: Locale, area: LifeArea, sign: WesternSign) {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, area, sign } = await resolveParams(props)
   const [{ title, description }, today] = await Promise.all([seo(locale, area, sign), astroToday()])
+  const generated = await generatedHoroscope('daily', today.day, sign, locale)
   return pageMetadata({
     locale,
     route: { key: 'lifeAreaHoroscope', area, sign },
@@ -59,7 +65,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     description,
     type: 'article',
     publishedTime: noonOf(today.monday),
-    modifiedTime: noonOf(today.monday),
+    modifiedTime: noonOf(generated ? today.day : today.monday),
     image: astroOgImage('horoscope', title),
   })
 }
@@ -74,6 +80,9 @@ export default async function LifeAreaHoroscopePage(props: Props) {
   ])
   const data = signData(sign)
   const general = getLifeAreaHoroscope(area, sign, locale)
+  // Today's generated daily text: its section for this area replaces the static lead (fallback static).
+  const generated = await generatedHoroscope('daily', today.day, sign, locale)
+  const todayText = generated?.sections[AREA_SECTION[area]] ?? null
   const url = href(locale, { key: 'lifeAreaHoroscope', area, sign })
   const overview = href(locale, { key: 'horoscopesOverview' })
   const AreaIcon = AREA_ICONS[area]
@@ -114,12 +123,20 @@ export default async function LifeAreaHoroscopePage(props: Props) {
           <I18nProvider locale={locale} messages={messages}>
             <LifeAreaPersonal locale={locale} sign={sign} area={area} areaName={areaName} symbol={data.symbol}>
               <HoroscopePanel title={areaName}>
-                <TextBox tone="lead">
-                  <p className="leading-relaxed text-ink/90">{general.theme}</p>
-                </TextBox>
-                <TextBox>
-                  <p className="text-ink/90">{general.currentEnergy}</p>
-                </TextBox>
+                {todayText ? (
+                  <TextBox tone="lead" title={freshCopy(locale).sections[AREA_SECTION[area]]}>
+                    <p className="leading-relaxed text-ink/90">{todayText}</p>
+                  </TextBox>
+                ) : (
+                  <>
+                    <TextBox tone="lead">
+                      <p className="leading-relaxed text-ink/90">{general.theme}</p>
+                    </TextBox>
+                    <TextBox>
+                      <p className="text-ink/90">{general.currentEnergy}</p>
+                    </TextBox>
+                  </>
+                )}
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
                   <TextBox title={t('horoscope.sections.opportunities')} icon={<Heart aria-hidden />}>
                     <p className="text-sm text-ink-muted">{general.opportunities}</p>
@@ -166,7 +183,7 @@ export default async function LifeAreaHoroscopePage(props: Props) {
             locale,
             image: astroOgImage('horoscope', title).url,
             datePublished: monday,
-            dateModified: monday,
+            dateModified: todayText ? noonOf(today.day) : monday,
             section: LIFE_AREA_SECTION[area][locale],
           }),
           keywords: horoscopeKeywords(locale, 'lifeArea', signName, area),
