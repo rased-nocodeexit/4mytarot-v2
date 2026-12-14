@@ -2,23 +2,20 @@ export const fr = {
   'astroChart.generateAnalysis': "Générer l'analyse",
   // Meta - CTR-optimisé (Phase 4 enhanced with CTAs)
   'meta.title': 'Tirage tarot gratuit en ligne | 4mytarot',
-  'meta.description':
-    '→ Tirage tarot gratuit : interprétation immédiate pour l’amour, le travail et tes décisions. ✓ 78 cartes ✓ Anonyme – tire ta carte maintenant !',
+  'meta.description': 'Tirage de tarot gratuit en ligne : tire tes cartes pour l’amour, le travail ou une décision et lis aussitôt leur signification. 78 cartes, anonyme.',
 
   // Page-specific Meta - CTR-optimisé (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
     'Tarifs : commence gratuitement, Premium dès 1,99 € | 4mytarot',
   'pricesPage.meta.description':
     'Commence gratuitement ou débloque Premium : essai de 7 jours à 1,99 €. ✓ 7 jours pour tester ✓ Résiliable à tout moment → Compare les formules !',
-  'gallery.meta.title': 'Signification des 78 cartes du tarot | 4mytarot',
-  'gallery.meta.description':
-    'Les 78 cartes du tarot expliquées : signification à l’endroit et inversée, mots-clés et illustrations. → Consulte une carte ou lance ton tirage !',
+  'gallery.meta.title': 'Galerie du tarot : les 78 cartes en images | 4mytarot',
+  'gallery.meta.description': 'Les 78 cartes du tarot en images : les Arcanes majeurs et les quatre couleurs du jeu Rider-Waite. Touche une carte et lis sa signification au lexique.',
   'guide.meta.title': 'Guide du tarot : bases et conseils | 4mytarot',
   'guide.meta.description':
     'Comprendre le tarot en 5 minutes : signification des cartes, méthodes de tirage et conseils pratiques. → Lis le guide et lance ton premier tirage !',
-  'dailyCard.meta.title': 'Carte du jour tarot – gratuite et anonyme | 4mytarot',
-  'dailyCard.meta.description':
-    'Ta carte du jour t’attend ! → Tire-la maintenant et reçois ton message personnel. ✓ Nouvelle carte chaque jour ✓ Gratuit ✓ Résultat immédiat',
+  'dailyCard.meta.title': 'Carte du jour tarot gratuite : ton tirage du jour | 4mytarot',
+  'dailyCard.meta.description': 'Tire gratuitement ta carte du jour : une carte pour aujourd’hui, avec sa signification et une question de réflexion. Nouvelle chaque jour, anonyme.',
   'faqPage.meta.title': 'FAQ tarot : questions fréquentes | 4mytarot',
   'faqPage.meta.description':
     'Toutes les réponses sur le tarot, les tarifs et la confidentialité. ✓ Transparent ✓ Essai gratuit → Lis la FAQ et commence ton tirage !',
@@ -28,10 +25,8 @@ export const fr = {
   'contact.meta.title': 'Contact : écris-nous | 4mytarot.com',
   'contact.meta.description':
     'Une question ? Écris-nous ! Réponse garantie sous 24 h. ✓ Confidentialité ✓ Support personnel → Contacte-nous maintenant !',
-  'reading.meta.title':
-    'Tirage tarot gratuit : interprétation immédiate | 4mytarot',
-  'reading.meta.description':
-    'Lance ton tirage tarot gratuit maintenant ! Choisis ton thème, tire 3 cartes et reçois une interprétation immédiate. ✓ 100 % anonyme ✓ Sans inscription',
+  'reading.meta.title': 'Tirage tarot gratuit 3 cartes : amour et travail | 4mytarot',
+  'reading.meta.description': 'Tirage tarot gratuit en 3 cartes : choisis l’amour, le travail ou une décision, tire trois cartes et lis aussitôt leur interprétation. Sans inscription.',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': 'Comment fonctionne un tirage de tarot en ligne ?',
@@ -75,6 +70,7 @@ export const fr = {
 
   // Daily Card Page
   'dailyCard.title': 'Carte du jour',
+  'dailyCard.h1': 'Carte du jour du tarot gratuite',
   'dailyCard.description': 'Ton inspiration du jour avec le tarot',
   'dailyCard.subtitle':
     'Tire une carte pour nourrir ton inspiration et ta réflexion du jour.',
@@ -118,6 +114,7 @@ export const fr = {
 
   // Hero - Optimisé pour conversion
   'hero.badge': 'Gratuit et anonyme',
+  'hero.h1': 'Tirage de tarot gratuit en ligne',
   'hero.title': 'Tu as une question ?',
   'hero.titleHighlight': 'Tire ta carte.',
   'hero.subtitle':
@@ -752,9 +749,8 @@ export const fr = {
     "Oui, le tarot en ligne peut avoir tout autant de sens : ce qui compte, c'est la réflexion que la carte tirée t'inspire. L'avantage : tu peux faire un tirage à tout moment et où que tu sois, sans posséder de jeu.",
 
   // Gallery Page
-  'gallery.title': 'Les cartes du tarot',
-  'gallery.subtitle':
-    'Découvre les 78 cartes du tarot. Clique sur une carte pour connaître sa signification et son interprétation complète.',
+  'gallery.title': 'Galerie du tarot',
+  'gallery.subtitle': 'Les 78 cartes du tarot Rider-Waite en images, classées par Arcanes majeurs et par couleur. Touche une carte pour un bref aperçu ; la signification complète se trouve dans le lexique.',
   'gallery.all': 'Toutes',
   'gallery.major': 'Arcanes majeurs',
   'gallery.wands': 'Bâtons',
@@ -5207,6 +5203,7 @@ export const fr = {
   'nav.lexicon': 'Lexique du tarot',
   'nav.combinations': 'Combinaisons de cartes',
   'lexicon.title': 'Lexique du tarot',
+  'lexicon.h1': 'Signification des cartes du tarot : les 78 cartes',
   'lexicon.subtitle': 'Découvre la signification profonde des 78 cartes.',
   'lexicon.cardsAvailable': 'cartes disponibles',
   'lexicon.searchPlaceholder': 'Rechercher...',
@@ -5608,7 +5605,7 @@ export const fr = {
   'combinedCompatibility.pdfTitle': 'Analyse de compatibilité Est-Ouest',
   'combinedCompatibility.pdfFooter':
     'Cette analyse est proposée à titre de divertissement et ne remplace pas un conseil professionnel.',
-  'horoscope.overview.title': 'Horoscopes',
+  'horoscope.overview.title': 'Horoscopes des 12 signes',
   'horoscope.overview.description':
     'Découvre les influences astrales du moment avec les horoscopes de ton signe.',
   'horoscope.daily.teaser':
@@ -7056,10 +7053,8 @@ export const fr = {
   'digitalAnalysis.cta': "Commencer l'analyse numérique",
 
   // Horoscope SEO Meta-Tags (CTR-optimisé)
-  'horoscope.overview.meta.title':
-    'Horoscope {year} : du jour, de la semaine, amour | 4mytarot.com',
-  'horoscope.overview.meta.description':
-    'Horoscopes gratuits pour les 12 signes : horoscope du jour, de la semaine, amour, travail et santé, avec la position actuelle de la Lune.',
+  'horoscope.overview.meta.title': 'Horoscope du jour, de la semaine et du mois : 12 signes',
+  'horoscope.overview.meta.description': 'Horoscopes gratuits pour les 12 signes : du jour, de la semaine et du mois, en amour, au travail et en santé, avec la position actuelle de la Lune.',
   'horoscope.weekly.meta.title':
     'Horoscope de la semaine {sign} gratuit | 4mytarot.com',
   'horoscope.weekly.meta.description':
@@ -7082,13 +7077,10 @@ export const fr = {
     'Horoscope santé pour {sign} : énergie, vitalité et conseils bien-être inspirés par les astres. Pour vivre en pleine conscience.',
 
   // Tarot Online Landing Page - SEO optimisé "Tirage de Cartes de Tarot", "Tirer les Cartes"
-  'tarotOnline.meta.title':
-    'Tarot en ligne gratuit : tire et lis tes cartes | 4mytarot',
-  'tarotOnline.meta.description':
-    'Tarot en ligne avec les 78 cartes : choisis un tirage, tire tes cartes et lis aussitôt leur interprétation, pour l’amour, le travail ou une décision. Anonyme, sans inscription.',
-  'tarotOnline.h1': 'Tirage tarot en ligne – gratuit et immédiat',
-  'tarotOnline.intro.text':
-    "Tire tes cartes de tarot en ligne, gratuitement et tout de suite ! Un tirage de tarot est un moyen direct d'y voir plus clair sur l'amour, le travail et les grandes questions de ta vie. Sur 4mytarot.com, tu tires les cartes sans inscription et tu reçois aussitôt ton interprétation personnelle.",
+  'tarotOnline.meta.title': 'Tarot en ligne : comment se déroule un tirage | 4mytarot',
+  'tarotOnline.meta.description': 'Comment se déroule un tirage de tarot en ligne : pose ta question, choisis un tirage, tire tes cartes et lis l’interprétation. Avec les 78 cartes.',
+  'tarotOnline.h1': 'Comment fonctionne un tirage de tarot en ligne',
+  'tarotOnline.intro.text': 'Comment se déroule un tirage de tarot en ligne ? Tu formules ta question, tu choisis un tirage et tu tires tes cartes ; l’interprétation s’affiche aussitôt à l’écran. Cette page t’explique chaque étape, les tirages possibles et ce qui distingue un tirage en ligne d’une séance en personne.',
   'tarotOnline.cta.button': 'Tirer les cartes gratuitement',
   'tarotOnline.whyOnline.title': 'Pourquoi tirer les cartes en ligne ?',
   'tarotOnline.whyOnline.intro':
@@ -7239,9 +7231,8 @@ export const fr = {
   'tarotFree.meta.title': 'Tarot gratuit sans inscription : ce qui est inclus | 4mytarot',
   'tarotFree.meta.description':
     'Tirage tarot gratuit : ce qui est offert et ce que Premium ajoute. Le tirage à 3 cartes et la carte du jour restent gratuits, sans inscription ni frais cachés.',
-  'tarotFree.h1': 'Tirage tarot gratuit – sans inscription',
-  'tarotFree.intro.text':
-    'Tire tes cartes de tarot maintenant – entièrement gratuit et sans inscription. Reçois tout de suite des pistes de réflexion personnelles pour ta situation actuelle.',
+  'tarotFree.h1': 'Tarot gratuit sans inscription : ce qui est inclus',
+  'tarotFree.intro.text': 'Le tirage à 3 cartes et la carte du jour sont gratuits sur 4mytarot, sans inscription ni frais cachés. Tu vois ici exactement ce qui est gratuit, ce que Premium ajoute et comment tirer tes cartes en quelques étapes.',
   'tarotFree.cta.button': 'Tirer les cartes gratuitement',
   'tarotFree.cta.final': 'Commencer maintenant – 100 % gratuit',
 

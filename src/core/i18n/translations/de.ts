@@ -79,6 +79,7 @@ export const de = {
 
   // Daily Card Page - SEO optimiert für "tarot tageskarte online"
   'dailyCard.title': 'Tarot Tageskarte online',
+  'dailyCard.h1': 'Tarot Tageskarte kostenlos ziehen',
   'dailyCard.description':
     'Ziehe deine Tarot-Tageskarte online – kostenlos und täglich',
   'dailyCard.subtitle':
@@ -123,6 +124,7 @@ export const de = {
 
   // Hero - Conversion-optimiert
   'hero.badge': 'Gratis & Anonym',
+  'hero.h1': 'Tarot Karten legen – kostenlos online',
   'hero.title': 'Du hast eine Frage.',
   'hero.titleHighlight': 'Ziehe deine Karte.',
   'hero.subtitle': 'Keine Anmeldung. Sofortige Deutung. Kein Hokuspokus.',
@@ -790,8 +792,7 @@ export const de = {
 
   // Gallery Page
   'gallery.title': 'Tarot-Galerie',
-  'gallery.subtitle':
-    'Entdecke alle 78 Karten des Tarot-Decks. Klicke auf eine Karte, um ihre vollständige Bedeutung und Interpretation zu erfahren.',
+  'gallery.subtitle': 'Alle 78 Karten des Rider-Waite-Tarots als Bilder, geordnet nach Großer Arkana und den vier Farben. Tippe auf eine Karte für einen kurzen Überblick; die ausführliche Bedeutung steht im Lexikon.',
   'gallery.all': 'Alle',
   'gallery.major': 'Grosse Arkana',
   'gallery.wands': 'Stäbe',
@@ -5223,6 +5224,7 @@ export const de = {
   'nav.lexicon': 'Tarotkarten-Lexikon',
   'nav.combinations': 'Karten-Kombinationen',
   'lexicon.title': 'Tarotkarten-Lexikon',
+  'lexicon.h1': 'Tarot Karten Bedeutung: alle 78 Karten',
   'lexicon.subtitle':
     'Entdecke die tiefere Bedeutung aller 78 Tarotkarten – psychologisch fundiert und ohne esoterischen Ballast.',
   'lexicon.meta.title': 'Tarotkarten Bedeutung: Liste aller 78 Karten | 4mytarot',
@@ -5632,7 +5634,7 @@ export const de = {
     'Diese Analyse dient zur Unterhaltung und ersetzt keine professionelle Beratung.',
 
   // Horoscope Page Translations
-  'horoscope.overview.title': 'Horoskope',
+  'horoscope.overview.title': 'Horoskope für alle 12 Sternzeichen',
   'horoscope.overview.description':
     'Entdecke deine kosmischen Einflüsse mit Horoskopen für dein Sternzeichen.',
   'horoscope.daily.teaser':
@@ -7135,8 +7137,7 @@ export const de = {
   'tarotOnline.meta.description':
     'Tarot legen online, Schritt für Schritt: Frage formulieren, Legesystem wählen, Karten ziehen und die Deutung lesen. Mit allen 78 Karten, anonym.',
   'tarotOnline.h1': 'Tarot legen online: so funktioniert es',
-  'tarotOnline.intro.text':
-    'Tarot online lesen – kostenlos und sofort! Lege jetzt Tarot Karten online: Deine direkte Methode, um Klarheit bei Liebe, Beruf und Lebensfragen zu gewinnen. Auf 4mytarot.com kannst du ohne Anmeldung Tarotkarten legen und erhältst sofort deine persönliche Deutung auf Deutsch.',
+  'tarotOnline.intro.text': 'Wie läuft eine Tarot-Legung online ab? Du formulierst deine Frage, wählst ein Legesystem und ziehst deine Karten; die Deutung erscheint sofort auf dem Bildschirm. Hier erfährst du Schritt für Schritt, wie das funktioniert, welche Legesysteme es gibt und worin sich eine Online-Legung von einer Sitzung vor Ort unterscheidet.',
   'tarotOnline.cta.button': 'Jetzt Tarot Karten legen – kostenlos',
   'tarotOnline.whyOnline.title': 'Warum Tarotkarten legen online?',
   'tarotOnline.whyOnline.intro':
@@ -7305,9 +7306,8 @@ export const de = {
     'Kartenlegen online gratis: kostenlos mit Deutung | 4mytarot',
   'tarotFree.meta.description':
     'Kartenlegen online gratis und ohne Anmeldung: Tarotkarten ziehen und kostenlos mit Deutung lesen. Was gratis ist und was Premium zusätzlich bietet.',
-  'tarotFree.h1': 'Tarot Karten legen kostenlos – ohne Anmeldung',
-  'tarotFree.intro.text':
-    'Tarotkarten lesen gratis online – 100% kostenlos, keine versteckten Kosten. Tarot Karten legen kostenlos auf Deutsch war noch nie so einfach: Ziehe deine Karten und erhalte sofort persönliche Impulse. Tarotkarten deutung kostenlos für jeden.',
+  'tarotFree.h1': 'Kartenlegen gratis: was kostenlos ist und was Premium bietet',
+  'tarotFree.intro.text': 'Die 3-Karten-Legung und die Tageskarte sind bei 4mytarot dauerhaft kostenlos, ohne Anmeldung und ohne versteckte Kosten. Hier siehst du genau, was gratis ist, was Premium zusätzlich bietet und wie du deine Karten in wenigen Schritten ziehst.',
   'tarotFree.cta.button': 'Jetzt kostenlos Tarot legen',
   'tarotFree.cta.final': 'Starte jetzt – 100% kostenlos',
 

@@ -32,7 +32,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     route: { key: 'dailyCard' },
     title: t('dailyCard.meta.title'),
     description: t('dailyCard.meta.description'),
-    image: { url: '/og/tageskarte.jpg', width: 1200, height: 630, alt: t('dailyCard.title') },
+    image: { url: '/og/tageskarte.jpg', width: 1200, height: 630, alt: t('dailyCard.h1') },
   })
 }
 
@@ -55,7 +55,8 @@ export default async function DailyCardPage(props: Props) {
           {/* The Moon, The Sun, The Star: the day from morning to night. */}
           <PageHeader
             eyebrow={<DailyGreeting />}
-            title={t('dailyCard.title')}
+            // The h1 carries the search term ("Tarot Tageskarte kostenlos ziehen"); the short label stays in the breadcrumb.
+            title={t('dailyCard.h1')}
             intro={
               <>
                 <p>{t('dailyCard.subtitle')}</p>

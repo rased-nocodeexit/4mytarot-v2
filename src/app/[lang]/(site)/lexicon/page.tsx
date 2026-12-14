@@ -25,6 +25,7 @@ import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { CardArt, CardFan, CtaPanel, PageHeader } from '@/ui/page'
 import { Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/lexicon'>
 
@@ -82,7 +83,8 @@ export default async function LexiconPage(props: Props) {
               {entries.length} / {CARD_COUNT} {t('lexicon.cardsAvailable')}
             </>
           }
-          title={locale === 'de' ? 'Tarot Karten Bedeutung: alle 78 Karten' : t('lexicon.title')}
+          // Meanings-focused h1 (the gallery is the picture page): "Tarot Card Meanings: All 78 Cards".
+          title={t('lexicon.h1')}
           intro={<p>{t('lexicon.subtitle')}</p>}
           art={<CardFan ids={[1, 2, 9]} />}
         />
@@ -107,6 +109,7 @@ export default async function LexiconPage(props: Props) {
         />
 
         {/* About the lexicon + the card-group hubs (Major Arcana, suits, court cards) and the yes/no tarot. */}
+        <ContextLinks locale={locale} set="tools" exclude={['ascendant', 'lifePath', 'moonYear']} />
         <CtaPanel
           className="mt-16 sm:mt-24"
           title={t('lexicon.infoTitle')}

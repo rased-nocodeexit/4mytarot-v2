@@ -24,6 +24,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CardFan, PageHeader, PageSection, SectionTitle, h3Class, panelClass } from '@/ui/page'
 import { buttonClass, Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/life-path-number-calculator'>
 
@@ -256,6 +257,7 @@ export default async function LifePathNumberPage(props: Props) {
         </section>
 
         <FaqBlock title={copy.faqTitle} items={faq} />
+        <ContextLinks locale={locale} set="tools" exclude={['lifePath']} />
         <ToolLinks locale={locale} title={t('footer.platform')} />
         <ToolCta locale={locale} />
         <JsonLd data={[webApplication({ url, name: copy.h1, description: copy.description, locale }), faqPage(faq)]} />

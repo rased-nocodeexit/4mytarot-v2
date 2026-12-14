@@ -2,22 +2,19 @@ export const en = {
   'astroChart.generateAnalysis': 'Generate Analysis',
   // Meta - CTR-optimized (Phase 4 enhanced with CTAs)
   'meta.title': 'Free Tarot Reading Online – Draw Your Cards | 4mytarot',
-  'meta.description':
-    '→ Draw tarot cards for free: an instant reading for love, career & decisions. ✓ All 78 cards ✓ Anonymous ✓ No sign-up – draw your cards now!',
+  'meta.description': 'Free tarot reading online: draw cards for love, career or a decision and read the meaning instantly. All 78 cards, anonymous, no sign-up.',
 
   // Page-specific Meta - CTR-optimized (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title': 'Tarot Pricing: Start Free | From €1.99 | 4mytarot',
   'pricesPage.meta.description':
     'Start free or unlock Premium with a 7-day trial for €1.99. ✓ Full access to every feature ✓ Cancel anytime → Compare plans and prices now',
-  'gallery.meta.title': 'Tarot Card Meanings: All 78 Cards & Images | 4mytarot',
-  'gallery.meta.description':
-    'All 78 tarot cards explained: upright and reversed meanings, keywords and images. → Look up any card or start your own reading!',
+  'gallery.meta.title': 'Tarot Card Images: All 78 Cards of the Deck | 4mytarot',
+  'gallery.meta.description': 'All 78 tarot card images in one gallery: the Major Arcana and the four suits of the Rider-Waite deck. Tap a card and read its meaning in the lexicon.',
   'guide.meta.title': 'Tarot Guide: Tutorials, Tips & Basics | 4mytarot',
   'guide.meta.description':
     'Understand tarot in 5 minutes: card meanings, spread techniques and tips for beginners. → Read the guide and start your first reading!',
-  'dailyCard.meta.title': 'Tarot Card of the Day – Free & Anonymous | 4mytarot',
-  'dailyCard.meta.description':
-    'Your tarot card of the day is waiting! → Draw it now and get a personal message for today. ✓ New every day ✓ Free ✓ Instant',
+  'dailyCard.meta.title': 'Tarot Card of the Day: Free Daily Tarot Reading | 4mytarot',
+  'dailyCard.meta.description': 'Draw your free tarot card of the day: one card for today with its meaning and a question to reflect on. New every day, anonymous and with no sign-up.',
   'faqPage.meta.title': 'Tarot FAQ: Common Questions Answered | 4mytarot',
   'faqPage.meta.description':
     'Answers to your questions about tarot, pricing and privacy. ✓ Transparent ✓ Free to try → Read the FAQ and get started!',
@@ -27,9 +24,8 @@ export const en = {
   'contact.meta.title': 'Contact Us: Questions & Support | 4mytarot.com',
   'contact.meta.description':
     'Have a question? Write to us – we guarantee a reply within 24 hours. ✓ Privacy respected ✓ Personal support → Get in touch now',
-  'reading.meta.title': 'Draw Tarot Cards – Free Online Tarot Reading | 4mytarot',
-  'reading.meta.description':
-    'Start your free tarot reading now! Choose a topic, draw 3 cards and get an instant interpretation. ✓ 100% anonymous ✓ No sign-up',
+  'reading.meta.title': '3 Card Tarot Reading: Love, Career & Decisions | 4mytarot',
+  'reading.meta.description': 'Free 3-card tarot reading: choose love, career or a decision, draw three cards and read their interpretation instantly. Anonymous, no sign-up.',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': 'How does an online tarot reading work?',
@@ -72,6 +68,7 @@ export const en = {
 
   // Daily Card Page
   'dailyCard.title': 'Daily Card',
+  'dailyCard.h1': 'Free Tarot Card of the Day',
   'dailyCard.description': 'Draw your daily tarot inspiration',
   'dailyCard.subtitle':
     'Draw a card for your daily inspiration and reflection.',
@@ -114,6 +111,7 @@ export const en = {
 
   // Hero - Conversion-optimized
   'hero.badge': 'Free & Anonymous',
+  'hero.h1': 'Free Tarot Reading Online',
   'hero.title': 'You have a question.',
   'hero.titleHighlight': 'Draw your card.',
   'hero.subtitle': 'No sign-up. Instant reading. No nonsense.',
@@ -729,8 +727,7 @@ export const en = {
 
   // Gallery Page
   'gallery.title': 'Tarot Gallery',
-  'gallery.subtitle':
-    'Discover all 78 cards of the tarot deck. Click a card to learn its full meaning and interpretation.',
+  'gallery.subtitle': 'All 78 cards of the Rider-Waite tarot deck as pictures, sorted by the Major Arcana and the four suits. Tap a card for a short overview; the full meaning is in the lexicon.',
   'gallery.all': 'All',
   'gallery.major': 'Major Arcana',
   'gallery.wands': 'Wands',
@@ -5109,6 +5106,7 @@ export const en = {
   'nav.lexicon': 'Tarot Card Lexicon',
   'nav.combinations': 'Card Combinations',
   'lexicon.title': 'Tarot Card Lexicon',
+  'lexicon.h1': 'Tarot Card Meanings: All 78 Cards',
   'lexicon.subtitle':
     'Discover the deeper meaning of all 78 tarot cards – psychologically grounded and free of esoteric clutter.',
   'lexicon.meta.title': 'Tarot Card Meanings: List of All 78 Cards | 4mytarot',
@@ -5502,7 +5500,7 @@ export const en = {
     'This analysis is for entertainment purposes and does not replace professional advice.',
 
   // Horoscope Page Translations
-  'horoscope.overview.title': 'Horoscopes',
+  'horoscope.overview.title': 'Horoscopes for All 12 Zodiac Signs',
   'horoscope.overview.description':
     'Discover your cosmic influences with horoscopes for your zodiac sign.',
   'horoscope.daily.teaser':
@@ -6985,10 +6983,8 @@ export const en = {
   'digitalAnalysis.cta': 'Start Digital Analysis',
 
   // Horoscope SEO Meta-Tags (CTR-optimized)
-  'horoscope.overview.meta.title':
-    'Horoscopes {year}: Daily, Weekly & Life Areas | 4mytarot.com',
-  'horoscope.overview.meta.description':
-    'Free horoscopes for all 12 zodiac signs: daily, weekly, love, career & health, with the current position of the Moon.',
+  'horoscope.overview.meta.title': 'Horoscopes Today, This Week & Monthly: All 12 Signs',
+  'horoscope.overview.meta.description': 'Free horoscopes for all 12 zodiac signs: today, this week and this month, plus love, career and health, with the current position of the Moon.',
   'horoscope.weekly.meta.title':
     'Weekly Horoscope {sign} | This Week | 4mytarot.com',
   'horoscope.weekly.meta.description':
@@ -7011,13 +7007,10 @@ export const en = {
     'Health horoscope for {sign}. Energy, vitality & wellness tips based on the stars. Live mindfully.',
 
   // Tarot Online Landing Page - SEO optimized for "Draw Tarot Cards", "Tarot Card Reading Online"
-  'tarotOnline.meta.title':
-    'Online Tarot: Draw Cards & Read Them Instantly | 4mytarot',
-  'tarotOnline.meta.description':
-    'Online tarot with all 78 cards: pick a spread, draw your cards and read them instantly – on love, career or a decision. Anonymous, no sign-up.',
-  'tarotOnline.h1': 'Draw Tarot Cards Online – Free & Instant',
-  'tarotOnline.intro.text':
-    'Draw your tarot cards online now – free and instant! A tarot reading is a direct way to gain clarity on love, career and other life questions. At 4mytarot.com you can get a free tarot reading without signing up and receive your personal interpretation right away.',
+  'tarotOnline.meta.title': 'How an Online Tarot Reading Works: Step by Step | 4mytarot',
+  'tarotOnline.meta.description': 'How online tarot works, step by step: ask your question, choose a spread, draw your cards and read the interpretation. All 78 cards, anonymous.',
+  'tarotOnline.h1': 'How an Online Tarot Reading Works',
+  'tarotOnline.intro.text': 'How does a tarot reading work online? You ask your question, choose a spread and draw your cards; the interpretation appears on screen straight away. This page walks you through each step, the spreads you can choose and how an online reading differs from one in person.',
   'tarotOnline.cta.button': 'Draw Tarot Cards Now – Free',
   'tarotOnline.whyOnline.title': 'Why Draw Tarot Cards Online?',
   'tarotOnline.whyOnline.intro':
@@ -7162,9 +7155,8 @@ export const en = {
     "Free Tarot Without Sign-Up: What's Included | 4mytarot",
   'tarotFree.meta.description':
     'Free tarot reading with no sign-up: the 3-card reading and the daily card stay free, with no hidden costs. See what Premium adds if you want more.',
-  'tarotFree.h1': 'Draw Tarot Cards for Free – No Sign-Up',
-  'tarotFree.intro.text':
-    'Draw your tarot cards now – completely free, no sign-up needed! A free tarot reading has never been easier: draw your cards and get instant, personal insights.',
+  'tarotFree.h1': 'Free Tarot: What\'s Included Without Sign-Up',
+  'tarotFree.intro.text': 'The 3-card reading and the daily card are free on 4mytarot, with no sign-up and no hidden costs. This page shows exactly what is free, what Premium adds and how to draw your cards in a few steps.',
   'tarotFree.cta.button': 'Draw Tarot Cards for Free',
   'tarotFree.cta.final': 'Start Now – 100% Free',
 

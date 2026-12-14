@@ -23,6 +23,7 @@ import { cn } from '@/ui/cn'
 import { OrbitArt } from '@/ui/decor'
 import { CardArt, CardFan, CtaPanel, PageHeader, PageSection, h2Class, h3Class, panelClass } from '@/ui/page'
 import { Badge, ButtonLink, Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/guide'>
 
@@ -175,6 +176,7 @@ export default async function GuidePage(props: Props) {
           </ul>
         </PageSection>
 
+        <ContextLinks locale={locale} set="tools" />
         <CtaPanel
           title={t('guide.cta.title')}
           text={t('guide.cta.subtitle')}

@@ -17,6 +17,7 @@ import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { CardFan, PageHeader } from '@/ui/page'
 import { Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/first-card'>
 
@@ -64,6 +65,7 @@ export default async function FirstCardPage(props: Props) {
           </I18nProvider>
         </ToolStage>
 
+        <ContextLinks locale={locale} set="free" exclude={['firstCard']} />
         <ToolExplainer locale={locale} page="erste-karte" />
         <ToolLinks locale={locale} exclude="firstCard" title={t('footer.platform')} />
         <ToolCta locale={locale} />

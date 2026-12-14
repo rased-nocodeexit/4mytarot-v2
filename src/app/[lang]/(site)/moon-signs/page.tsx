@@ -21,6 +21,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CardFan, CtaPanel, PageHeader, PageSection, h3Class } from '@/ui/page'
 import { ButtonLink, Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -140,6 +141,7 @@ export default async function MoonSignsPage(props: Props) {
         </ul>
       </PageSection>
 
+      <ContextLinks locale={locale} set="tools" />
       <CtaPanel
         title={t('moonSignsPage.ctaTitle')}
         text={t('moonSignsPage.ctaText')}

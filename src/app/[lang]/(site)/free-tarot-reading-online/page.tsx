@@ -15,6 +15,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CardArt, CardFan, CtaPanel, PageHeader, PageSection, SectionTitle, h3Class, panelClass } from '@/ui/page'
 import { ButtonLink, Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/free-tarot-reading-online'>
 
@@ -197,6 +198,7 @@ export default async function TarotFreePage(props: Props) {
           <Steps steps={steps} connector />
         </PageSection>
 
+        <ContextLinks locale={locale} set="free" exclude={['tarotFree']} />
         <FaqBlock title={t('tarotFree.faq.title')} items={faq} />
 
         <CtaPanel

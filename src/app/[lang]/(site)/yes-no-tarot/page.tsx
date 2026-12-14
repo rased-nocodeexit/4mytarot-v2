@@ -20,6 +20,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { CardFan, CtaPanel, PageHeader, PageSection, SectionTitle, h3Class, panelClass } from '@/ui/page'
 import { ButtonLink, Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/yes-no-tarot'>
 
@@ -159,6 +160,7 @@ export default async function YesNoPage(props: Props) {
         </div>
 
         <FaqBlock title={GROUP_PAGE_LABELS[locale].faq} items={faq} />
+        <ContextLinks locale={locale} set="tools" exclude={['yesNo']} />
         <ToolLinks locale={locale} exclude="yesNo" title={t('footer.platform')} />
 
         <CtaPanel

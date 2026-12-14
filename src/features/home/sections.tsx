@@ -13,12 +13,13 @@ import { href, hrefOrNull } from '@/routes/registry'
 import { NEW_PAGE_LABELS } from '@/shell/newPageLabels'
 import { cn } from '@/ui/cn'
 import { CtaPanel } from '@/ui/page'
-import { ButtonLink } from '@/ui/primitives'
+import { ButtonLink, LinkGrid } from '@/ui/primitives'
 import { DISCOVERY, TOOLS, type ToolKey } from './content'
 import { plain } from './Hero'
 import { SCENES, sceneNo } from './scenes'
 import type { HomeData } from './server'
 import { card, CardArt, Chevron, Cta, Display, h2Class, Heading, meta, Scene, Tick } from './ui'
+import { contextLinks, contextLinksTitle } from '@/features/links/ContextLinks'
 
 type T = Translator['t']
 interface SectionProps {
@@ -411,6 +412,14 @@ export function Knowledge({ t, locale, featured, cms }: SectionProps & { feature
           </li>
         ))}
       </ul>
+
+      {/* Contextual links: the other free-tarot pages by intent, then the calculators (SEO audit 2026-12-14). */}
+      {(['free', 'tools'] as const).map((set) => (
+        <div key={set}>
+          <h3 className={cn(meta, 'scene-in mb-6 mt-14 font-sans text-accent')}>{contextLinksTitle(locale, set)}</h3>
+          <LinkGrid className="scene-in" items={contextLinks(locale, set, ['home'])} />
+        </div>
+      ))}
 
       <CtaPanel
         titleId="cta-heading"

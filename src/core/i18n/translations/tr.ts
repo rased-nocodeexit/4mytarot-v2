@@ -1,24 +1,21 @@
 export const tr = {
   'astroChart.generateAnalysis': 'Analizi Oluştur',
   // Meta - CTR-optimize (Phase 4 enhanced with CTAs)
-  'meta.title': 'Ücretsiz Tarot Falı Online – Kartını Çek | 4mytarot',
-  'meta.description':
-    'Ücretsiz online tarot: Aşk, kariyer ve kararların için kartını çek, yorumunu anında al. ✓ 78 kart ✓ Anonim ✓ Kayıt yok – hemen başla!',
+  'meta.title': 'Ücretsiz Tarot Falı Bak: Tek Kart veya 3 Kart | 4mytarot',
+  'meta.description': 'Ücretsiz online tarot falı: aşk, kariyer ya da bir karar için kartını çek, anlamını hemen oku. 78 kartın tamamı, anonim ve kayıt gerektirmez.',
 
   // Page-specific Meta - CTR-optimize (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
     "Tarot Fiyatları: Ücretsiz Başla, Premium €1,99'dan | 4mytarot",
   'pricesPage.meta.description':
     "Ücretsiz başla ya da Premium'u 7 gün boyunca €1,99'a dene. ✓ Taahhüt yok ✓ İstediğin zaman iptal et → Paketleri karşılaştır!",
-  'gallery.meta.title': 'Tarot Kartları Anlamları: 78 Kartın Tamamı | 4mytarot',
-  'gallery.meta.description':
-    '78 tarot kartının anlamları: düz ve ters anlamlar, anahtar kelimeler ve görseller. → Aradığın kartı bul ya da hemen okumana başla!',
+  'gallery.meta.title': 'Tarot Kartları Galerisi: 78 Kartın Resimleri | 4mytarot',
+  'gallery.meta.description': '78 tarot kartının resimleri tek galeride: Rider-Waite destesinin Büyük Arkanası ve dört serisi. Bir karta dokun ve anlamını sözlükte oku.',
   'guide.meta.title': 'Tarot Rehberi: Temel Bilgiler ve İpuçları | 4mytarot',
   'guide.meta.description':
     'Tarotu 5 dakikada anla: kart anlamları, açılım teknikleri ve pratik ipuçları. → Rehberi oku ve ilk tarot okumana hemen başla!',
-  'dailyCard.meta.title': 'Günün Kartı: Ücretsiz Günlük Tarot | 4mytarot',
-  'dailyCard.meta.description':
-    'Günün kartı seni bekliyor! → Bir kart çek ve bugün için kişisel mesajını hemen oku. ✓ Her gün yeni ✓ Ücretsiz ✓ Kayıt yok',
+  'dailyCard.meta.title': 'Günün Tarot Kartı: Ücretsiz Günlük Tarot Falı | 4mytarot',
+  'dailyCard.meta.description': 'Günün tarot kartını ücretsiz çek: bugün için bir kart, anlamı ve üzerine düşünebileceğin bir soru. Her gün yeni, anonim ve kayıt gerektirmez.',
   'faqPage.meta.title': 'Tarot SSS: Sık Sorulan Sorular | 4mytarot',
   'faqPage.meta.description':
     "Tarot, fiyatlar ve gizlilik hakkında merak ettiğin her şey. ✓ Şeffaf ✓ Ücretsiz dene → Sık sorulan soruları oku ve başla!",
@@ -28,9 +25,8 @@ export const tr = {
   'contact.meta.title': 'İletişim: Bize Yaz | 4mytarot.com',
   'contact.meta.description':
     'Soruların mı var? Bize yaz! 24 saat içinde yanıt garantisi. ✓ Gizlilik ✓ Kişisel destek → Hemen iletişime geç!',
-  'reading.meta.title': 'Ücretsiz Tarot Okuması: Online Kart Çek | 4mytarot',
-  'reading.meta.description':
-    'Ücretsiz tarot okumana hemen başla! Konunu seç, 3 kart çek, yorumunu anında al. ✓ %100 anonim ✓ Kayıt gerekmez',
+  'reading.meta.title': '3 Kart Tarot Falı: Aşk, Kariyer ve Kararlar | 4mytarot',
+  'reading.meta.description': 'Ücretsiz 3 kartlık tarot falı: aşk, kariyer ya da bir karar seç, üç kart çek ve yorumunu anında oku. Anonim ve kayıt gerektirmez.',
 
   // Reading Page FAQ for Rich Snippets
   'reading.faq.howWorks.q': 'Online tarot okuması nasıl çalışır?',
@@ -73,6 +69,7 @@ export const tr = {
 
   // Daily Card Page
   'dailyCard.title': 'Günün Kartı',
+  'dailyCard.h1': 'Günün Tarot Kartı: Ücretsiz Kart Çek',
   'dailyCard.description': 'Günlük tarot ilhamını çek',
   'dailyCard.subtitle': 'Günün ilhamı için bir kart çek ve üzerine düşün.',
   'dailyCard.greetingMorning': 'Günaydın',
@@ -114,6 +111,7 @@ export const tr = {
 
   // Hero - Dönüşüm için optimize
   'hero.badge': 'Ücretsiz & Anonim',
+  'hero.h1': 'Ücretsiz Online Tarot Falı',
   'hero.title': 'Aklında bir soru mu var?',
   'hero.titleHighlight': 'Kartını çek.',
   'hero.subtitle': 'Kayıt yok. Anında yorum. Gizli şart yok.',
@@ -720,8 +718,7 @@ export const tr = {
 
   // Gallery Page
   'gallery.title': 'Tarot Galerisi',
-  'gallery.subtitle':
-    'Tarot destesinin 78 kartını keşfet. Anlamını ve yorumunu öğrenmek için bir karta tıkla.',
+  'gallery.subtitle': 'Rider-Waite tarot destesinin 78 kartı resimlerle, Büyük Arkana ve dört seriye göre sıralı. Kısa bir özet için bir karta dokun; ayrıntılı anlamı sözlükte.',
   'gallery.all': 'Tümü',
   'gallery.major': 'Büyük Arkana',
   'gallery.wands': 'Asalar',
@@ -5056,6 +5053,7 @@ export const tr = {
   'nav.lexicon': 'Tarot Sözlüğü',
   'nav.combinations': 'Kart Kombinasyonları',
   'lexicon.title': 'Tarot Sözlüğü',
+  'lexicon.h1': 'Tarot Kartları Anlamları: 78 Kart',
   'lexicon.subtitle': '78 tarot kartının derin anlamlarını keşfet.',
   'lexicon.cardsAvailable': 'kart mevcut',
   'lexicon.searchPlaceholder': 'Kart ara...',
@@ -5439,7 +5437,7 @@ export const tr = {
   'combinedCompatibility.pdfTitle': 'Doğu-Batı Uyum Analizi',
   'combinedCompatibility.pdfFooter':
     'Bu analiz eğlence amaçlıdır ve profesyonel danışmanlığın yerini almaz.',
-  'horoscope.overview.title': 'Burç Yorumları',
+  'horoscope.overview.title': '12 Burç İçin Burç Yorumları',
   'horoscope.overview.description':
     'Burcuna özel yorumlarla seni etkileyen kozmik enerjileri keşfet.',
   'horoscope.daily.teaser':
@@ -6865,10 +6863,8 @@ export const tr = {
   'digitalAnalysis.cta': 'Dijital analizi başlat',
 
   // Horoscope SEO Meta-Tags (CTR-optimize)
-  'horoscope.overview.meta.title':
-    'Burç Yorumları {year}: Günlük, Haftalık, Aşk ve Kariyer | 4mytarot',
-  'horoscope.overview.meta.description':
-    '12 burcun tamamı için ücretsiz burç yorumları: günlük ve haftalık burç yorumu, aşk, kariyer ve sağlık – güncel Ay konumuyla birlikte.',
+  'horoscope.overview.meta.title': 'Burç Yorumları: Günlük, Haftalık, Aylık ve Aşk | 4mytarot',
+  'horoscope.overview.meta.description': '12 burcun tamamı için ücretsiz burç yorumları: günlük, haftalık ve aylık yorum, aşk, kariyer ve sağlık, güncel Ay konumuyla birlikte.',
   'horoscope.weekly.meta.title':
     '{sign} Burcu Haftalık Yorum: Bu Hafta Seni Neler Bekliyor | 4mytarot',
   'horoscope.weekly.meta.description':
@@ -6891,13 +6887,10 @@ export const tr = {
     '{sign} burcu için sağlık yorumu: yıldızlardan ilham alan enerji, canlılık ve iyi yaşam ipuçları. Kendine iyi bak.',
 
   // Tarot Online Landing Page - SEO optimize edilmiş "Tarot Kartları Çekme", "Online Tarot Falı"
-  'tarotOnline.meta.title':
-    'Online Tarot: Kart Çek ve Hemen Yorumla | 4mytarot',
-  'tarotOnline.meta.description':
-    'Tüm 78 kartla online tarot: bir açılım seç, kartlarını çek ve hemen yorumla; aşk, kariyer ya da bir karar için. Anonim ve kayıt gerektirmez.',
-  'tarotOnline.h1': 'Online Tarot Kartı Çek – Ücretsiz ve Anında',
-  'tarotOnline.intro.text':
-    "Tarot kartlarını şimdi online çek – ücretsiz ve anında! Tarot kartı çekmek; aşk, kariyer ve hayatla ilgili sorularında netlik kazanmanın en doğrudan yolu. 4mytarot.com'da kayıt olmadan tarot kartı çekebilir ve kişisel yorumunu hemen alabilirsin.",
+  'tarotOnline.meta.title': 'Online Tarot Falı Nasıl Bakılır? Adım Adım | 4mytarot',
+  'tarotOnline.meta.description': 'Online tarot falı adım adım: sorunu belirle, bir açılım seç, kartlarını çek ve yorumu oku. 78 kartın tamamıyla, anonim ve kayıt gerektirmez.',
+  'tarotOnline.h1': 'Online Tarot Falı Nasıl Bakılır?',
+  'tarotOnline.intro.text': 'Online tarot falı nasıl bakılır? Sorunu belirler, bir açılım seçer ve kartlarını çekersin; yorum hemen ekranda belirir. Bu sayfada her adımı, seçebileceğin açılımları ve online bir okumanın yüz yüze bir seanstan farkını bulacaksın.',
   'tarotOnline.cta.button': 'Tarot Kartlarını Çek – Ücretsiz',
   'tarotOnline.whyOnline.title': 'Tarot Kartları Neden Online Çekilmeli?',
   'tarotOnline.whyOnline.intro':
@@ -7040,9 +7033,8 @@ export const tr = {
   'tarotFree.meta.title': 'Ücretsiz Tarot, Kayıt Olmadan: Neler Dahil? | 4mytarot',
   'tarotFree.meta.description':
     'Ücretsiz tarot: 3 kartlık açılım ve günün kartı her zaman ücretsiz, kayıt yok, gizli ücret yok. Premium ile gelen ekstraları da şeffafça gör.',
-  'tarotFree.h1': 'Ücretsiz Tarot – Kayıt Gerektirmez',
-  'tarotFree.intro.text':
-    'Tarot kartlarını şimdi çek – tamamen ücretsiz ve kayıt olmadan. Şu anki durumun için anında kişisel içgörüler edin.',
+  'tarotFree.h1': 'Ücretsiz Tarot: Kayıt Olmadan Neler Dahil?',
+  'tarotFree.intro.text': '3 kartlık açılım ve günün kartı 4mytarot\'ta ücretsiz; kayıt yok, gizli ücret yok. Burada neyin ücretsiz olduğunu, Premium\'un neler eklediğini ve kartlarını birkaç adımda nasıl çekeceğini tam olarak görürsün.',
   'tarotFree.cta.button': 'Ücretsiz Kart Çek',
   'tarotFree.cta.final': 'Hemen Başla – %100 Ücretsiz',
 

@@ -22,6 +22,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { PageHeader, PageSection } from '@/ui/page'
 import { Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -129,6 +130,7 @@ export default async function ZodiacOverviewPage(props: Props) {
 
       <AstroExplainer locale={locale} page="zodiac-overview" aside={<ZodiacWheel signs={signs.map((s) => ({ key: s.key, symbol: s.symbol, tint: WESTERN_TINTS[s.element] }))} />} />
 
+      <ContextLinks locale={locale} set="tools" />
       <JsonLd
         data={itemList({
           url,

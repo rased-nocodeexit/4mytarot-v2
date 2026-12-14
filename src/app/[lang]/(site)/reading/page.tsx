@@ -21,6 +21,7 @@ import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { CardFan, PageHeader } from '@/ui/page'
 import { Container } from '@/ui/primitives'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/reading'>
 
@@ -78,6 +79,7 @@ export default async function ReadingPage(props: Props) {
         </ToolStage>
 
         <FaqBlock title={GROUP_PAGE_LABELS[locale].faq} items={faq} className="pt-16 sm:pt-20" />
+        <ContextLinks locale={locale} set="free" exclude={['reading']} />
         <ToolExplainer locale={locale} page="legung" />
         <ToolLinks locale={locale} exclude="reading" title={t('footer.platform')} />
         <ToolCta locale={locale} to="premium" />

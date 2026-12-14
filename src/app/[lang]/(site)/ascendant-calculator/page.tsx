@@ -23,6 +23,7 @@ import { cn } from '@/ui/cn'
 import { CtaPanel, PageHeader, PageSection, h3Class, panelClass } from '@/ui/page'
 import { ButtonLink, Container, Faq } from '@/ui/primitives'
 import Link from 'next/link'
+import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -180,6 +181,7 @@ export default async function AscendantCalculatorPage(props: Props) {
         <Faq items={c.faq.items} />
       </PageSection>
 
+      <ContextLinks locale={locale} set="tools" exclude={['ascendant']} />
       <CtaPanel
         title={c.cta.title}
         text={c.cta.text}
