@@ -39,6 +39,12 @@ describe('lastmod of code-based pages', () => {
     for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'horoscopesOverview' }, l)).toBe('2026-12-14')
   })
 
+  it('dates the western sign profiles by the long profiles in the five non-German languages only', () => {
+    expect(codeContentModified({ key: 'westernSign' }, 'de')).toBe('2026-12-09')
+    for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'westernSign' }, l)).toBe('2026-12-14')
+    expect(codeContentModified({ key: 'westernSigns' }, 'en')).toBe('2026-12-09')
+  })
+
   it('has well-formed release dates in a plausible range', () => {
     for (const r of [...CONTENT_RELEASES.map((x) => x.date), ...Object.values(LONGFORM_MODIFIED.cards), ...Object.values(LONGFORM_MODIFIED.guides)]) {
       expect(r).toMatch(/^\d{4}-\d{2}-\d{2}$/)
