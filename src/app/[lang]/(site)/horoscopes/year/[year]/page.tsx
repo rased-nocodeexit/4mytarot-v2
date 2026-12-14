@@ -1,5 +1,5 @@
 /**
- * Yearly horoscope hub (/de/horoskope/2027/): the year's sky computed from the planets
+ * Yearly horoscope hub (/de/horoskope/2027/, /en/horoscopes/2027/, …): the year's sky computed from the planets
  * (src/features/astro/yearly), the editorial reading of the year as a whole, the twelve signs
  * with their one-sentence teaser and the method note. The year is a route parameter; a year
  * exists in a language only when src/routes/yearly.ts lists it and its texts are written.

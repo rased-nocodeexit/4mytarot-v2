@@ -62,6 +62,8 @@ export const CONTENT_RELEASES: readonly Release[] = [
   { date: '2026-12-13', locales: ALL_LOCALES, keys: ['privacy', 'terms', 'disclaimer', 'imprint'], note: 'complete legal documents in all six languages (privacy: providers incl. GA4 via GTM and OpenAI pixel / Conversions API; terms: place of jurisdiction)' },
   // The monthly pages themselves are dated by their issue (MonthlyIssue.modified, see data.ts).
   { date: '2026-12-12', locales: NON_GERMAN, keys: ['horoscopesOverview'], note: 'seo/monthly-i18n: monthly horoscope section on the horoscope hub' },
+  // The yearly pages themselves are dated by their texts (YearlyTexts.modified, see data.ts).
+  { date: '2026-12-14', locales: NON_GERMAN, keys: ['horoscopesOverview'], note: 'seo/yearly-2027-i18n: yearly horoscope 2027 section on the horoscope hub' },
   // content/suit-names: one suit name per language ("Bastos" in Spanish, "Deniers" in French). Only the
   // pages whose main content lists the renamed cards or explains the suit; the card pages themselves
   // (lexicon entries, card articles, guides) are dated in SUIT_NAME_PAGES below.

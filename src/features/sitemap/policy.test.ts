@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { yearlyTextsModified } from '@core/data/yearlyHoroscopeContent'
 import { LOCALES, type Locale } from '@/routes/locales'
 import { enumerateStaticRoutes, type Route } from '@/routes/registry'
 import { codeContentModified } from './contentDates'
@@ -76,8 +77,8 @@ describe('static routes', () => {
     // 12 signs × (profile + daily + weekly + 4 areas) + 12 Chinese signs, plus (new in v2) the moon
     // calendar, next full moon, retrograde and ascendant pages and, for each of the 12 calendar years
     // (2024–2035), 12 months + 1 moon year + 1 retrograde year, and the year-free monthly horoscope
-    // (hub + 12 signs) — × 6 locales, plus the German yearly horoscope 2027 (hub + 12 signs)
-    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14 + 13) * 6 + 13)
+    // (hub + 12 signs) and the yearly horoscope 2027 (hub + 12 signs) — × 6 locales
+    expect(astro).toHaveLength((12 * 7 + 12 + 4 + 12 * 14 + 13 + 13) * 6)
     expect(new Set(all).size).toBe(all.length)
   })
 
@@ -90,8 +91,8 @@ describe('static routes', () => {
     for (const path of ['/de/mondkalender/dezember-2024/', '/de/mondkalender/januar-2030/', '/en/moon-calendar/december-2035/', '/tr/ay-takvimi/aralik-2035/']) {
       expect(locs).not.toContain(abs(path))
     }
-    // Months of 5 years, moon and retrograde year pages of all 12 years, monthly horoscope (13) in every language; the yearly horoscope (13, German) is not a calendar page.
-    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 12 + 12 * 2 + 13) * 6 + 13)
+    // Months of 5 years, moon and retrograde year pages of all 12 years, monthly and yearly horoscope (13 each) in every language; the yearly horoscope is not a calendar page.
+    expect(locs).toHaveLength((12 * 7 + 12 + 4 + 5 * 12 + 12 * 2 + 13 + 13) * 6)
     expect(isCalendarMonthIndexable(2025, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2029, 2026)).toBe(true)
     expect(isCalendarMonthIndexable(2024, 2026)).toBe(false)
@@ -100,14 +101,42 @@ describe('static routes', () => {
     expect(inCalendarSitemapWindow({ key: 'faq' }, 2026)).toBe(true)
   })
 
-  it('lists the yearly horoscope in German only, without hreflang', () => {
+  it('lists the yearly horoscope 2027 in all six languages, cross-linked with hreflang', () => {
     const locs = astro.map((e) => e.loc)
-    expect(locs).toContain(abs('/de/horoskope/2027/'))
-    expect(locs).toContain(abs('/de/horoskope/2027/loewe/'))
-    for (const locale of LOCALES.filter((l) => l !== 'de')) {
-      expect(ROUTES[locale].some((r) => r.key === 'yearlyHoroscope' || r.key === 'yearlyHoroscopeSign')).toBe(false)
+    const hubs = ['/de/horoskope/2027/', '/en/horoscopes/2027/', '/fr/horoscopes/2027/', '/it/oroscopi/2027/', '/es/horoscopos/2027/', '/tr/burclar/2027/']
+    const signs = ['/de/horoskope/2027/loewe/', '/en/horoscopes/2027/leo/', '/fr/horoscopes/2027/lion/', '/it/oroscopi/2027/leone/', '/es/horoscopos/2027/leo/', '/tr/burclar/2027/aslan/']
+    for (const url of [...hubs, ...signs]) expect(locs).toContain(abs(url))
+    for (const locale of LOCALES) {
+      expect(ROUTES[locale].filter((r) => r.key === 'yearlyHoroscope' || r.key === 'yearlyHoroscopeSign')).toHaveLength(13)
     }
-    expect(astro.find((e) => e.loc === abs('/de/horoskope/2027/'))!.alternates).toBeUndefined()
+    // Reciprocal: every language page lists all six (itself included) and x-default = German.
+    for (const list of [hubs, signs]) {
+      for (const url of list) {
+        const e = astro.find((x) => x.loc === abs(url))!
+        expect(Object.keys(e.alternates!).sort()).toEqual([...LOCALES, 'x-default'].sort())
+        expect(Object.values(e.alternates!).filter((u) => u !== abs(list[0])).sort()).toEqual(list.slice(1).map(abs).sort())
+        expect(e.alternates!['x-default']).toBe(abs(list[0]))
+      }
+    }
+  })
+
+  it('dates the yearly pages by their texts: German 2026-12-08, the other five 2026-12-14', () => {
+    // Same rule as astroLastmod in ./data.ts: the texts' own `modified`, never the build date.
+    const dated = staticRouteEntries(ROUTES, 'astro', abs, (route, locale) =>
+      route.key === 'yearlyHoroscope' || route.key === 'yearlyHoroscopeSign' ? yearlyTextsModified(locale, route.year)?.toISOString().slice(0, 10) : undefined,
+    )
+    const yearly = dated.filter((e) => /\/(?:horoskope|horoscopes|oroscopi|horoscopos|burclar)\/2027\//.test(e.loc))
+    expect(yearly).toHaveLength(13 * 6)
+    for (const e of yearly) expect(e.lastmod, e.loc).toBe(e.loc.includes('/de/') ? '2026-12-08' : '2026-12-14')
+  })
+
+  it('lists the yearly horoscope in the HTML sitemap of every language, with local link texts', () => {
+    const labels = { de: 'Jahreshoroskop 2027 für zodiac.leo', en: 'zodiac.leo Horoscope 2027', fr: 'Horoscope zodiac.leo 2027', it: 'Oroscopo zodiac.leo 2027', es: 'Horóscopo zodiac.leo 2027', tr: 'zodiac.leo burcu 2027 yorumu' } as const
+    for (const locale of LOCALES) {
+      const section = buildSiteMapSections({ locale, t: (k) => k, lexicon: [], articles: [], cardName: String, guides: [] }).find((s) => s.id === 'yearly-2027')!
+      expect(section.items, locale).toHaveLength(13)
+      expect(section.items.map((i) => i.label), locale).toContain(labels[locale])
+    }
   })
 
   it('lists the year-free monthly horoscope in all six languages, cross-linked with hreflang', () => {

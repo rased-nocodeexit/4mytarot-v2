@@ -1,5 +1,5 @@
 /**
- * Yearly horoscope of one sign (/de/horoskope/2027/widder/): the year in three sentences, love,
+ * Yearly horoscope of one sign (/de/horoskope/2027/widder/, /en/horoscopes/2027/aries/, …): the year in three sentences, love,
  * career and money, the two half-years (written per sign from the computed transits), the key
  * periods computed for this sign (Jupiter and Saturn by solar house, retrogrades, Venus and
  * Mars in the sign, eclipses in or opposite it) and the method note.

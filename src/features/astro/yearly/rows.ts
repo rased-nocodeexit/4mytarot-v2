@@ -74,14 +74,20 @@ export function periodRow(p: KeyPeriod, copy: YearlyCopy, fmt: (iso: string) => 
   }
 }
 
+/** The page's date format, with the language's touch-up ("1er avril", "1° aprile"). */
+const localDates = (copy: YearlyCopy, intl: string, year: number) => {
+  const fmt = dateFormatter(intl, year)
+  return (iso: string) => copy.day(fmt(iso))
+}
+
 export function signRows(sky: YearSky, sign: SignKey, copy: YearlyCopy, intl: string): PeriodRow[] {
-  const fmt = dateFormatter(intl, sky.year)
+  const fmt = localDates(copy, intl, sky.year)
   return keyPeriodsForSign(sky, sign).map((p) => periodRow(p, copy, fmt))
 }
 
 /** The hub's overview of the year: one line of facts per planet group. */
 export function skyFacts(sky: YearSky, copy: YearlyCopy, intl: string): { label: string; text: string }[] {
-  const fmt = dateFormatter(intl, sky.year)
+  const fmt = localDates(copy, intl, sky.year)
   const stays = (planet: 'jupiter' | 'saturn') =>
     sky.stays[planet].map((s) => `${copy.inSign[s.sign]} ${span(copy, fmt, s.start, s.end)}`).join(', ')
   const retros = (planet: 'mercury' | 'mars' | 'jupiter' | 'saturn') =>
