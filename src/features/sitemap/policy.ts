@@ -148,9 +148,13 @@ export function staticRouteEntries(
       seen.set(routeId(route), route)
     }
   }
+  // A route listed for only some locales (e.g. a spread page that is still a draft elsewhere) gets
+  // entries and hreflang only there.
+  const listed = Object.fromEntries(LOCALES.map((l) => [l, new Set(routesByLocale[l].map(routeId))])) as Record<Locale, Set<string>>
   const entries: SitemapEntry[] = []
   for (const route of seen.values()) {
-    const paths = Object.fromEntries(routeAlternates(route).map((a) => [a.locale, a.href])) as Partial<Record<Locale, string>>
+    const id = routeId(route)
+    const paths = Object.fromEntries(routeAlternates(route).filter((a) => listed[a.locale].has(id)).map((a) => [a.locale, a.href])) as Partial<Record<Locale, string>>
     const alternates = hreflangMap(paths, abs)
     for (const locale of LOCALES) {
       const path = paths[locale]

@@ -16,8 +16,8 @@ import { DeleteReadingButton } from '@/features/member/DeleteReadingButton.clien
 import { ReadingsFilter } from '@/features/member/ReadingsFilter.client'
 import { readingDto } from '@/features/member/readings'
 import { pickVariant } from '@/features/member/variant'
-import { positionLabelKey } from '@/features/reading/logic'
 import { AppPageHeader, EmptyState, formatDateTime, Notice, SkeletonBlock, StatusPill } from '@/features/member/ui'
+import { positionLabelKey } from '@/features/reading/logic'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -91,8 +91,11 @@ async function MyReadings(props: Props) {
   const topicCounts = new Map<string, number>()
   for (const r of readings) topicCounts.set(r.topic, (topicCounts.get(r.topic) ?? 0) + 1)
   const topics = [...topicCounts].map(([topic, count]) => ({ topic, count }))
-  // Every layout's positions (the three-card ones live under legung.*, the rest under reading.*).
-  const positionName = (position: string) => (has(positionLabelKey(position)) ? t(positionLabelKey(position)) : position)
+  // Position names of every layout (scoped per spread for the newer ones); an unknown key (v1 rows) shows as saved.
+  const positionName = (position: string, layout: string) => {
+    const key = positionLabelKey(position, layout)
+    return has(key) ? t(key) : position
+  }
   const deleteLabels = {
     title: t('myReadings.deleteTitle'),
     confirm: t('myReadings.deleteConfirm'),
@@ -226,7 +229,7 @@ async function MyReadings(props: Props) {
                           <div className="min-w-0 flex-1">
                             <div className="mb-1 flex flex-wrap items-center gap-2">
                               <span className="text-[0.7rem] font-bold uppercase tracking-[0.16em] text-accent">
-                                {positionName(card.position)}
+                                {positionName(card.position, reading.layout)}
                               </span>
                               {card.reversed ? <StatusPill status="neutral">{t('legung.result.reversed')}</StatusPill> : null}
                             </div>

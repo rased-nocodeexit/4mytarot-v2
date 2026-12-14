@@ -1,3 +1,5 @@
+import { spreadsFr } from './spreads/fr'
+
 export const fr = {
   'astroChart.generateAnalysis': "Générer l'analyse",
   // Meta - CTR-optimisé (Phase 4 enhanced with CTAs)
@@ -7942,4 +7944,6 @@ export const fr = {
   'partner.account.wrongPassword': "Le mot de passe est incorrect.",
   'partner.account.saveError': "Enregistrement impossible.",
   'partner.account.payoutHint': "Renseigne un IBAN ou une adresse e-mail PayPal pour que nous puissions te verser tes commissions.",
+  // Spreads added 2026-12-14 (reading tool names and positions).
+  ...spreadsFr,
 } as const

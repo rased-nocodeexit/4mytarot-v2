@@ -12,7 +12,7 @@ import type { WesternSign } from '@/routes/astro'
 import { chineseHoroscope2027 } from '@core/data/chineseHoroscope2027'
 import { DAILY_CACHE_LIFE, SIGN_PROFILES_MODIFIED } from '@/features/astro/shared'
 import { LOCALES, type Locale } from '@/routes/locales'
-import { enumerateStaticRoutes, href, type Route } from '@/routes/registry'
+import { href, type Route } from '@/routes/registry'
 import { isIndexableArticle } from '@/features/tarot-content/articleOverrides'
 import { TAGS, articleFixDates } from '@/server/content'
 import { absoluteUrl } from '@/seo/site'
@@ -32,6 +32,7 @@ import {
   type SitemapEntry,
   type SitemapPart,
 } from './policy'
+import { publishedStaticRoutes } from './routes'
 
 /**
  * Sitemap data, read from MongoDB inside 'use cache' functions (tagged like the pages, so
@@ -39,7 +40,8 @@ import {
  * so it has the short horoscope cacheLife.
  */
 
-const ROUTES_BY_LOCALE = Object.fromEntries(LOCALES.map((l) => [l, enumerateStaticRoutes(l)])) as Record<Locale, Route[]>
+// Spread pages that are drafts in a language are left out there (./routes).
+const ROUTES_BY_LOCALE = Object.fromEntries(LOCALES.map((l) => [l, publishedStaticRoutes(l)])) as Record<Locale, Route[]>
 
 /** Static pages whose text lives in the CMS (pageContents.pageKey): their lastmod is the CMS edit date. */
 const CMS_PAGE_KEY: Partial<Record<Route['key'], string>> = {

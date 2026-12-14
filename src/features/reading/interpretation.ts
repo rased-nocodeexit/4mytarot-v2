@@ -97,8 +97,8 @@ async function promptInput(input: InterpretationInput): Promise<PromptInput> {
   const theme = topicTheme(input.topic)
   const promptCards: PromptCard[] = input.cards.map((c) => {
     const card = cards.card(c.id)
-    const labelKey = positionLabelKey(c.position)
-    const descKey = positionDescKey(c.position)
+    const labelKey = positionLabelKey(c.position, input.layout)
+    const descKey = positionDescKey(c.position, input.layout)
     const context =
       theme === 'love' ? card.loveContext : theme === 'career' ? card.careerContext : theme === 'spirituality' ? card.spiritualContext : card.advice
     return {

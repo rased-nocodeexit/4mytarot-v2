@@ -237,7 +237,7 @@ function ResultView({
     [cards],
   )
 
-  const label = (position: string) => t(positionLabelKey(position))
+  const label = (position: string) => t(positionLabelKey(position, layout))
 
   // Personal AI interpretation (per card text + reflection, synthesis); static texts without it.
   const personalRequest = useMemo(
@@ -342,6 +342,7 @@ function ResultView({
         moonSign: moonName,
         birthDate,
         layoutType: layout,
+        premiumLayout: config.isPremium && !config.isSubscriptionOnly,
         language: locale,
         cardTranslations: translations,
         getPositionLabel: label,
@@ -371,13 +372,13 @@ function ResultView({
         <ul aria-hidden className="mb-8 flex items-end justify-center">
           {cards.map((card, i) => {
             const mid = (cards.length - 1) / 2
-            // Ten cards (Celtic Cross) fan tighter so the row fits a phone.
+            // Larger spreads (7–12 cards) fan tighter so the row fits a phone.
             const many = cards.length > 5
-            const step = many ? 3.5 : 6
+            const step = many ? (cards.length > 10 ? 2.5 : 3.5) : 6
             return (
               <li
                 key={card.position}
-                className={many ? '-mx-1.5 w-11 sm:-mx-2.5 sm:w-16' : '-mx-2 w-16 sm:-mx-3 sm:w-20'}
+                className={many ? (cards.length > 10 ? '-mx-1.5 w-9 sm:-mx-2.5 sm:w-14' : '-mx-1.5 w-11 sm:-mx-2.5 sm:w-16') : '-mx-2 w-16 sm:-mx-3 sm:w-20'}
                 style={{ transform: `rotate(${(i - mid) * step}deg) translateY(${Math.abs(i - mid) * (many ? 3 : 6)}px)`, zIndex: 10 - Math.abs(i - mid) }}
               >
                 <TarotCardImage cardId={card.id} alt="" reversed={card.reversed} sizes="80px" className="rounded-xl ring-2 ring-surface-raised" />
@@ -516,7 +517,7 @@ function ResultView({
                       <p className="flex flex-wrap items-baseline gap-x-2 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-ink-muted">
                         <span className="text-accent">{String(index + 1).padStart(2, '0')}</span>
                         <span className="text-ink">{label(card.position)}</span>
-                        <span className="font-semibold normal-case tracking-normal">– {t(positionDescKey(card.position))}</span>
+                        <span className="font-semibold normal-case tracking-normal">– {t(positionDescKey(card.position, layout))}</span>
                       </p>
                       <h3 className="mt-2 hyphens-auto font-serif text-3xl font-[450] leading-tight tracking-[-0.015em] text-ink">
                         {card.text.name}

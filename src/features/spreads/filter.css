@@ -1,0 +1,50 @@
+/*
+ * Category filter of the spreads overview (SpreadCatalog). Every tile is server-rendered; the
+ * filter only hides tiles, so crawlers always see all of them and no filtered URL exists.
+ *   Without JavaScript: the filter links set the URL fragment (#filter-love …) and :target hides
+ *   the tiles of other categories.
+ *   With JavaScript: CatalogFilter sets data-filter on the root (data-js switches the :target
+ *   rules off, since history.replaceState does not update :target).
+ * Global classes with the sf- prefix (same convention as reading.css).
+ */
+.sf-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: 7rem;
+}
+
+/* No JavaScript: the fragment decides. */
+.sf-root:not([data-js]):has(#filter-love:target) .sf-tile:not([data-cat~='love']),
+.sf-root:not([data-js]):has(#filter-career:target) .sf-tile:not([data-cat~='career']),
+.sf-root:not([data-js]):has(#filter-decision:target) .sf-tile:not([data-cat~='decision']),
+.sf-root:not([data-js]):has(#filter-personal:target) .sf-tile:not([data-cat~='personal']),
+.sf-root:not([data-js]):has(#filter-spiritual:target) .sf-tile:not([data-cat~='spiritual']),
+.sf-root:not([data-js]):has(#filter-annual:target) .sf-tile:not([data-cat~='annual']) {
+  display: none;
+}
+
+.sf-root:not([data-js]):has(#filter-love:target) .sf-link[data-for='love'],
+.sf-root:not([data-js]):has(#filter-career:target) .sf-link[data-for='career'],
+.sf-root:not([data-js]):has(#filter-decision:target) .sf-link[data-for='decision'],
+.sf-root:not([data-js]):has(#filter-personal:target) .sf-link[data-for='personal'],
+.sf-root:not([data-js]):has(#filter-spiritual:target) .sf-link[data-for='spiritual'],
+.sf-root:not([data-js]):has(#filter-annual:target) .sf-link[data-for='annual'] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+
+/* JavaScript: the pressed button decides. */
+.sf-root[data-filter='love'] .sf-tile:not([data-cat~='love']),
+.sf-root[data-filter='career'] .sf-tile:not([data-cat~='career']),
+.sf-root[data-filter='decision'] .sf-tile:not([data-cat~='decision']),
+.sf-root[data-filter='personal'] .sf-tile:not([data-cat~='personal']),
+.sf-root[data-filter='spiritual'] .sf-tile:not([data-cat~='spiritual']),
+.sf-root[data-filter='annual'] .sf-tile:not([data-cat~='annual']) {
+  display: none;
+}
+
+/* No JavaScript and no category in the fragment: "All" is the active link. */
+.sf-root:not([data-js]):not(:has(.sf-anchor:target)) .sf-link[data-for='all'] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}

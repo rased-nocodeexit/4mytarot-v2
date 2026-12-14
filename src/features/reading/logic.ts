@@ -33,15 +33,37 @@ export type TopicId = (typeof TOPICS)[number]['id']
 export const topicKey = (topic: TopicId) => `reading.topic.${topic}`
 export const subtopicKey = (topic: TopicId, subtopic: string) => `reading.subtopic.${topic}.${subtopic}`
 
-export type LayoutType = 'basic' | 'loveCross' | 'celticCross' | 'celticCross10' | 'decisionMirror'
+export type LayoutType =
+  | 'basic'
+  | 'loveCross'
+  | 'celticCross'
+  | 'celticCross10'
+  | 'decisionMirror'
+  | 'fourElements'
+  | 'dreamInterpretation'
+  | 'horseshoe'
+  | 'chakra'
+  | 'shadowWork'
+  | 'careerGuidance'
+  | 'treeOfLife'
+  | 'astroHouses'
+
+/** Card counts of the layouts (the draw, the card board, the unlock check and the PDF follow it). */
+export type CardCount = 3 | 4 | 5 | 7 | 10 | 12
 
 export interface LayoutConfig {
   id: LayoutType
-  cardCount: 3 | 5 | 10
+  cardCount: CardCount
   isPremium: boolean
   /** Only an active subscription unlocks it (no single purchase). */
   isSubscriptionOnly: boolean
   positions: readonly string[]
+  /**
+   * Position names and meanings live under reading.position.<id>.<position> (layouts added in
+   * 2026-12), so a key like `past` keeps its own description per spread. The older layouts share
+   * reading.position.<position> / legung.position.<position>.
+   */
+  scopedPositions?: boolean
 }
 
 export const LAYOUTS: Record<LayoutType, LayoutConfig> = {
@@ -78,7 +100,127 @@ export const LAYOUTS: Record<LayoutType, LayoutConfig> = {
     isSubscriptionOnly: true,
     positions: ['chance', 'risk', 'blockade'],
   },
+  // Spreads added 2026-12-14: two free, six premium (the same rule as the 5- and 10-card layouts).
+  fourElements: {
+    id: 'fourElements',
+    cardCount: 4,
+    isPremium: false,
+    isSubscriptionOnly: false,
+    positions: ['fire', 'water', 'air', 'earth'],
+    scopedPositions: true,
+  },
+  dreamInterpretation: {
+    id: 'dreamInterpretation',
+    cardCount: 3,
+    isPremium: false,
+    isSubscriptionOnly: false,
+    positions: ['dreamMessage', 'hiddenFeeling', 'wakingLife'],
+    scopedPositions: true,
+  },
+  horseshoe: {
+    id: 'horseshoe',
+    cardCount: 7,
+    isPremium: true,
+    isSubscriptionOnly: false,
+    positions: ['past', 'present', 'hiddenInfluences', 'obstacles', 'environment', 'advice', 'outcome'],
+    scopedPositions: true,
+  },
+  /** From the root chakra up to the crown. */
+  chakra: {
+    id: 'chakra',
+    cardCount: 7,
+    isPremium: true,
+    isSubscriptionOnly: false,
+    positions: ['root', 'sacral', 'solarPlexus', 'heart', 'throat', 'thirdEye', 'crown'],
+    scopedPositions: true,
+  },
+  shadowWork: {
+    id: 'shadowWork',
+    cardCount: 5,
+    isPremium: true,
+    isSubscriptionOnly: false,
+    positions: ['shadow', 'origin', 'trigger', 'hiddenGift', 'integration'],
+    scopedPositions: true,
+  },
+  careerGuidance: {
+    id: 'careerGuidance',
+    cardCount: 5,
+    isPremium: true,
+    isSubscriptionOnly: false,
+    positions: ['currentPosition', 'strengths', 'careerObstacles', 'opportunities', 'nextStep'],
+    scopedPositions: true,
+  },
+  /** The ten sephiroth from the crown (Keter) down to the kingdom (Malkuth). */
+  treeOfLife: {
+    id: 'treeOfLife',
+    cardCount: 10,
+    isPremium: true,
+    isSubscriptionOnly: false,
+    positions: ['keter', 'chokmah', 'binah', 'chesed', 'geburah', 'tiphareth', 'netzach', 'hod', 'yesod', 'malkuth'],
+    scopedPositions: true,
+  },
+  /** One card per astrological house, from the first house (the ascendant) on. */
+  astroHouses: {
+    id: 'astroHouses',
+    cardCount: 12,
+    isPremium: true,
+    isSubscriptionOnly: false,
+    positions: ['house1', 'house2', 'house3', 'house4', 'house5', 'house6', 'house7', 'house8', 'house9', 'house10', 'house11', 'house12'],
+    scopedPositions: true,
+  },
 }
+
+/**
+ * The order of the layout step and of the spreads library: the free spreads first, then premium
+ * from the compact to the large spreads, the subscription-only Decision Mirror last.
+ */
+export const LAYOUT_ORDER: readonly LayoutType[] = [
+  'basic',
+  'fourElements',
+  'dreamInterpretation',
+  'loveCross',
+  'celticCross',
+  'careerGuidance',
+  'shadowWork',
+  'horseshoe',
+  'chakra',
+  'celticCross10',
+  'treeOfLife',
+  'astroHouses',
+  'decisionMirror',
+]
+
+/** The most cards any layout draws (limit of the unlock request). */
+export const MAX_CARD_COUNT: number = Math.max(...Object.values(LAYOUTS).map((l) => l.cardCount))
+
+/** Free, premium (subscription or a single purchase) or subscription only. */
+export type LayoutAccessLevel = 'free' | 'premium' | 'subscription'
+
+export function layoutAccessLevel(id: LayoutType): LayoutAccessLevel {
+  const cfg = LAYOUTS[id]
+  if (cfg.isSubscriptionOnly) return 'subscription'
+  return cfg.isPremium ? 'premium' : 'free'
+}
+
+/** Whether this access opens the layout in the tool (the rule the layout step applies). */
+export function canUseLayout(id: LayoutType, access: Pick<Access, 'premiumLayout' | 'subscriptionOnly'>): boolean {
+  const level = layoutAccessLevel(id)
+  if (level === 'subscription') return access.subscriptionOnly
+  if (level === 'premium') return access.premiumLayout
+  return true
+}
+
+/**
+ * The layout the tool suggests for a topic: marked in the layout step and preselected when the
+ * visitor may use it. Only where one spread clearly fits the topic better than three cards.
+ */
+const TOPIC_LAYOUT: Partial<Record<TopicId, LayoutType>> = {
+  love: 'loveCross',
+  career: 'careerGuidance',
+  personal: 'shadowWork',
+}
+
+export const suggestedLayout = (topic: TopicId | null | undefined): LayoutType | null => (topic ? (TOPIC_LAYOUT[topic] ?? null) : null)
 
 export const isLayoutType = (value: unknown): value is LayoutType => typeof value === 'string' && Object.prototype.hasOwnProperty.call(LAYOUTS, value)
 
@@ -107,13 +249,18 @@ export const DECK_SIZE = 78
 
 const THREE_CARD_POSITIONS = new Set(['past', 'present', 'future'])
 
-/** Label key of a position (3-card positions live under legung.*, the rest under reading.*). */
-export function positionLabelKey(position: string): string {
+/**
+ * Label key of a position. Layouts with scoped positions: reading.position.<layout>.<position>;
+ * the older ones: 3-card positions under legung.*, the rest under reading.*. Without a layout
+ * (or an unknown one, e.g. a saved v1 reading) the shared keys are used.
+ */
+export function positionLabelKey(position: string, layout?: string | null): string {
+  if (layout && isLayoutType(layout) && LAYOUTS[layout].scopedPositions) return `reading.position.${layout}.${position}`
   return THREE_CARD_POSITIONS.has(position) ? `legung.position.${position}` : `reading.position.${position}`
 }
 
-export function positionDescKey(position: string): string {
-  return `${positionLabelKey(position)}Desc`
+export function positionDescKey(position: string, layout?: string | null): string {
+  return `${positionLabelKey(position, layout)}Desc`
 }
 
 // ---------------------------------------------------------------------------

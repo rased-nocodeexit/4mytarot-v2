@@ -55,6 +55,24 @@ describe('reading unlock input', () => {
   })
 })
 
+describe('unlock input of the larger spreads', () => {
+  const laid = (layout: keyof typeof LAYOUTS) => LAYOUTS[layout].positions.map((position, i) => ({ id: i, reversed: i % 2 === 0, position }))
+
+  it('accepts every layout with its own positions, up to the twelve houses', () => {
+    for (const layout of Object.keys(LAYOUTS) as (keyof typeof LAYOUTS)[]) {
+      expect(UnlockBody.safeParse(body({ layout, cards: laid(layout) })).success, layout).toBe(true)
+    }
+    expect(laid('astroHouses')).toHaveLength(12)
+  })
+
+  it('refuses a thirteenth card and positions of another spread', () => {
+    const thirteen = [...laid('astroHouses'), { id: 40, reversed: false, position: 'house13' }]
+    expect(UnlockBody.safeParse(body({ layout: 'astroHouses', cards: thirteen })).success).toBe(false)
+    // Same count (7), other positions: the horseshoe's cards do not unlock the chakra spread.
+    expect(UnlockBody.safeParse(body({ layout: 'chakra', cards: laid('horseshoe') })).success).toBe(false)
+  })
+})
+
 describe('which results open', () => {
   it('free accounts open nothing, also on a premium layout chosen by hand', () => {
     for (const layout of Object.keys(LAYOUTS) as (keyof typeof LAYOUTS)[]) expect(isUnlocked(layout, NO_ACCESS)).toBe(false)

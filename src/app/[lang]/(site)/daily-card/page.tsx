@@ -6,6 +6,7 @@ import { DailyCardTool, DailyGreeting } from '@/features/reading/DailyCardTool.c
 import { DAILY_CARD_KEYS } from '@/features/reading/messages'
 import { EntertainmentDisclaimer, ToolCta, ToolExplainer, ToolLinks } from '@/features/reading/ToolContent'
 import { ToolStage } from '@/features/reading/ui'
+import { SpreadLinks } from '@/features/spreads/SpreadLinks'
 import { I18nProvider } from '@/i18n/client'
 import { getTranslator, pickMessages } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
@@ -81,6 +82,7 @@ export default async function DailyCardPage(props: Props) {
         </I18nProvider>
 
         <ToolExplainer locale={locale} page="tageskarte" />
+        <SpreadLinks locale={locale} tool="dailyCard" />
         <ToolLinks locale={locale} exclude="dailyCard" title={t('footer.platform')} />
         <ToolCta locale={locale} />
         <JsonLd data={webApplication({ url, name: t('dailyCard.title'), description: t('dailyCard.meta.description'), locale })} />

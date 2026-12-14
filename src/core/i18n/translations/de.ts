@@ -1,3 +1,5 @@
+import { spreadsDe } from './spreads/de'
+
 export const de = {
   'astroChart.generateAnalysis': 'Analyse generieren',
   // Meta - CTR-optimiert (Phase 4 enhanced with CTAs)
@@ -7975,6 +7977,8 @@ export const de = {
   'partner.account.wrongPassword': "Das Passwort ist nicht korrekt.",
   'partner.account.saveError': "Speichern fehlgeschlagen.",
   'partner.account.payoutHint': "Gib eine IBAN oder eine PayPal-E-Mail an, damit wir auszahlen können.",
+  // Spreads added 2026-12-14 (reading tool names and positions).
+  ...spreadsDe,
 }
 
 export type DETranslations = typeof de

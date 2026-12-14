@@ -8,7 +8,7 @@
  */
 import dynamic from 'next/dynamic'
 import Link from 'next/link'
-import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import {
   ArrowLeft,
   ArrowRight,
@@ -40,25 +40,32 @@ import { cn } from '@/ui/cn'
 import { CardArt } from '@/ui/page'
 import { buttonClass } from '@/ui/primitives'
 import { CardBack } from '@/ui/TarotCardImage'
+import { DIAGRAMS } from '@/features/spreads/logic'
 import { AgeGateProvider, AgeGateRequired, useAgeGate } from './AgeGate.client'
 import { BirthDateInput } from './BirthDateInput'
 import { gtm, loadCardTexts, useHydrated, useLazyMessages } from './client-utils'
 import { FlipCard } from './FlipCard'
+import { ARC_OFFSETS_REM, TREE_CELLS, TREE_ROWS, boardKind, type BoardKind } from './board'
+import { LAYOUT_ICON } from './layoutIcons'
 import {
   LAYOUTS,
+  LAYOUT_ORDER,
   MAX_QUESTION_LENGTH,
   MIN_QUESTION_LENGTH,
   PERSPECTIVES,
   REVERSED_CHANCE,
   TOPICS,
   accessFrom,
+  canUseLayout,
   drawCardIds,
+  layoutAccessLevel,
   layoutFromSearch,
   randomSeed,
   positionLabelKey,
   resolveCardVariants,
   resolveSigns,
   subtopicKey,
+  suggestedLayout,
   topicKey,
   type LayoutType,
   type Perspective,
@@ -91,7 +98,41 @@ const PERSPECTIVE_STYLE: Record<Perspective, { icon: LucideIcon; tone: Tone }> =
   nextStep: { icon: TrendingUp, tone: 'success' },
 }
 
-const LAYOUT_ICON: Record<LayoutType, LucideIcon> = { basic: Sparkles, loveCross: Heart, celticCross: Moon, celticCross10: Star, decisionMirror: Compass }
+/** The layout step in three groups: free, premium (subscription or single purchase), subscription only. */
+const LAYOUT_GROUPS = (['free', 'premium', 'subscription'] as const).map((level) => ({
+  level,
+  ids: LAYOUT_ORDER.filter((id) => layoutAccessLevel(id) === level),
+}))
+const GROUP_LABEL = { free: 'reading.layout.basicFree', premium: 'reading.layout.premium', subscription: 'reading.layout.subscriptionOnly' } as const
+
+/** The card board of step 7 per layout shape (./board.ts): list and item classes. */
+const BOARD_LIST: Record<BoardKind, string> = {
+  row: 'flex flex-wrap justify-center gap-x-3 gap-y-8 sm:gap-x-6',
+  grid4: 'flex flex-wrap justify-center gap-x-3 gap-y-8 sm:gap-x-6',
+  arc: 'flex flex-wrap justify-center gap-x-3 gap-y-8 md:flex-nowrap md:items-start',
+  houses: 'flex flex-wrap justify-center gap-x-3 gap-y-8 sm:gap-x-6',
+  column: 'mx-auto flex max-w-lg flex-col-reverse gap-3',
+  tree: 'mx-auto grid max-w-2xl grid-cols-3 gap-x-3 sm:gap-x-6',
+}
+const BOARD_ITEM: Record<BoardKind, string> = {
+  row: 'flex w-[calc((100%-1.5rem)/3)] max-w-[11.5rem] flex-col items-center transition duration-300',
+  grid4: 'flex w-[calc((100%-0.75rem)/2)] max-w-[11.5rem] flex-col items-center transition duration-300 sm:w-[calc((100%-4.5rem)/4)]',
+  arc: 'flex w-[calc((100%-1.5rem)/3)] max-w-[11.5rem] flex-col items-center transition duration-300 md:mt-[var(--arc)] md:w-[calc((100%-4.5rem)/7)]',
+  houses:
+    'flex w-[calc((100%-1.5rem)/3)] max-w-[11.5rem] flex-col items-center transition duration-300 md:w-[calc((100%-4.5rem)/4)] lg:w-[calc((100%-7.5rem)/6)]',
+  column: 'flex items-center gap-4 rounded-2xl bg-surface-raised/70 p-3 ring-1 ring-line transition duration-300',
+  tree: 'flex flex-col items-center pb-4 transition duration-300',
+}
+
+/** Inline position of one card: the arc's drop (from md) and the tree's grid cell. */
+function boardItemStyle(board: BoardKind, index: number): CSSProperties | undefined {
+  if (board === 'arc') return { '--arc': `${ARC_OFFSETS_REM[index] ?? 0}rem` } as CSSProperties
+  if (board === 'tree') {
+    const [column, row] = TREE_CELLS[index] ?? [2, 1]
+    return { gridColumn: column, gridRow: `${row} / span 2` }
+  }
+  return undefined
+}
 
 const STEPS = [1, 2, 3, 4, 5, 6, 7, 8] as const
 const SHUFFLE_MS = 2000
@@ -117,6 +158,9 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
   const trackedRef = useRef(false)
   /** A `?layout=` preselection (links from the spreads library) is offered once, on reaching the layout step. */
   const layoutParamRef = useRef(false)
+  /** The topic whose suggested layout was applied; a layout picked by hand is never overridden. */
+  const suggestedForRef = useRef<TopicId | null>(null)
+  const pickedLayoutRef = useRef(false)
 
   const [step, setStep] = useState(1)
   const [topic, setTopic] = useState<TopicId | null>(null)
@@ -190,13 +234,30 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
       void import('./ReadingResult')
       void result.load()
     }
+    let preselectedNow = false
     if (step === 5 && !layoutParamRef.current && account.status !== 'loading') {
       layoutParamRef.current = true
       const preselected = layoutFromSearch(window.location.search)
       // Same path as a click on that option: a locked layout only shows the upgrade notice.
-      if (preselected && preselected !== layout) selectLayout(preselected)
+      if (preselected) {
+        preselectedNow = true
+        pickedLayoutRef.current = true
+        if (preselected !== layout) selectLayout(preselected)
+      }
+    }
+    // The topic's spread (career → Career Spread, personal → Shadow Work …) is preselected when the
+    // visitor may use it and has not chosen a layout yet; otherwise the layout step only marks it.
+    const suggestion = suggestedLayout(topic)
+    if (step === 5 && !preselectedNow && !pickedLayoutRef.current && topic && suggestedForRef.current !== topic && account.status !== 'loading') {
+      suggestedForRef.current = topic
+      setLayout(suggestion && canUseLayout(suggestion, access) ? suggestion : 'basic')
     }
     goTo(step + 1)
+  }
+
+  const pickLayout = (id: LayoutType) => {
+    pickedLayoutRef.current = true
+    selectLayout(id)
   }
 
   const selectLayout = (id: LayoutType) => {
@@ -282,6 +343,8 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
 
   const startNew = () => {
     trackedRef.current = false
+    pickedLayoutRef.current = false
+    suggestedForRef.current = null
     setTopic(null)
     setSubtopic(null)
     setLayout('basic')
@@ -552,17 +615,27 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
       {step === 6 ? (
         <section className={cn(styles.stepIn, 'mx-auto max-w-5xl')} aria-labelledby="step-title">
           <StepHeader title={t('reading.layoutTitle')} subtitle={t('reading.layoutSubtitle')} />
-          {/* Five spreads: 3 + 2 on desktop, the second row centred. */}
-          <div className="grid gap-x-4 gap-y-7 pt-3 sm:grid-cols-2 lg:grid-cols-6">
-            {(Object.keys(LAYOUTS) as LayoutType[]).map((id, i) => (
-              <div key={id} className={cn('flex lg:col-span-2 [&>button]:w-full', i === 3 && 'lg:col-start-2')}>
-                <LayoutOption
-                  id={id}
-                  selected={layout === id}
-                  locked={LAYOUTS[id].isSubscriptionOnly ? !access.subscriptionOnly : LAYOUTS[id].isPremium && !access.premiumLayout}
-                  onSelect={() => selectLayout(id)}
-                />
-              </div>
+          {/* Free, premium and subscription spreads in groups; three per row on desktop, a short last row centred. */}
+          <div className="grid gap-10">
+            {LAYOUT_GROUPS.map(({ level, ids }) => (
+              <section key={level} aria-labelledby={`layout-group-${level}`}>
+                <h3 id={`layout-group-${level}`} className={cn(overline, 'mb-2 text-center')}>
+                  {t(GROUP_LABEL[level])}
+                </h3>
+                <div className="flex flex-wrap justify-center gap-x-4 gap-y-7 pt-3">
+                  {ids.map((id) => (
+                    <div key={id} className="flex w-full sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] [&>button]:w-full">
+                      <LayoutOption
+                        id={id}
+                        selected={layout === id}
+                        suggested={suggestedLayout(topic) === id}
+                        locked={!canUseLayout(id, access)}
+                        onSelect={() => pickLayout(id)}
+                      />
+                    </div>
+                  ))}
+                </div>
+              </section>
             ))}
           </div>
         </section>
@@ -578,7 +651,15 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
                 {t('reading.ready')}
               </h2>
               <p className="mt-3 leading-relaxed text-ink-muted">
-                {config.cardCount === 10 ? t('reading.readySubtitle10') : config.cardCount === 5 ? t('reading.readySubtitle5') : t('reading.readySubtitle')}
+                {layout === 'basic'
+                  ? t('reading.readySubtitle')
+                  : config.scopedPositions
+                    ? t('reading.readySubtitleCount', { count: config.cardCount })
+                    : config.cardCount === 10
+                      ? t('reading.readySubtitle10')
+                      : config.cardCount === 5
+                        ? t('reading.readySubtitle5')
+                        : t('reading.readySubtitleCount', { count: config.cardCount })}
               </p>
               <div className="relative mt-6 overflow-hidden rounded-2xl bg-surface-raised p-4 pl-5 text-left shadow-[var(--shadow-card)] ring-1 ring-line">
                 <span
@@ -659,65 +740,82 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
               aria-hidden
               className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-72 w-[40rem] max-w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,hsl(42_80%_61%/0.18),transparent)] blur-2xl"
             />
-            <ol className="flex flex-wrap justify-center gap-x-3 gap-y-8 sm:gap-x-6">
-              {cards.map((card, index) => {
-                const locked = index > revealedCount && !card.revealed
-                const next = index === revealedCount && !card.revealed
-                const positionLabel = t(positionLabelKey(card.position))
-                const name = `${card.text.name}${card.reversed ? ` (${t('legung.result.reversed')})` : ''}`
-                return (
-                  <li
-                    key={card.position}
-                    className={cn(
-                      'flex w-[calc((100%-1.5rem)/3)] max-w-[11.5rem] flex-col items-center transition duration-300',
-                      config.cardCount >= 5 && 'md:w-[calc((100%-6rem)/5)]',
-                      locked && 'pointer-events-none',
-                    )}
-                  >
-                    <p className="mb-3 min-h-8 text-center text-[0.68rem] font-bold uppercase leading-tight tracking-[0.12em] text-ink-muted sm:text-[0.72rem]">
-                      <span className="text-accent">{String(index + 1).padStart(2, '0')}</span> · {positionLabel}
-                    </p>
-                    <div
-                      className={cn(
-                        'w-full rounded-2xl transition',
-                        locked && 'opacity-50 saturate-50',
-                        next && 'ring-4 ring-accent/25 ring-offset-4 ring-offset-surface-sunken',
-                      )}
-                    >
-                      <FlipCard
-                        cardId={card.revealed ? card.id : null}
-                        revealed={card.revealed}
-                        reversed={card.reversed}
-                        frontAlt={name}
-                        backAlt={t('legung.cardBack')}
-                        onClick={() => reveal(index)}
-                        ariaLabel={card.revealed ? name : `${positionLabel} – ${t('reading.clickToReveal')}`}
-                        overlay={
-                          <>
-                            <span className="block font-serif text-xs leading-tight text-white sm:text-sm">{card.text.name}</span>
-                            <span className="mt-0.5 hidden text-[10px] text-white/80 sm:block">{card.text.keywords.slice(0, 2).join(' • ')}</span>
-                          </>
-                        }
-                      />
-                    </div>
-                    <div className="mt-3 min-h-[3.25rem] w-full text-center">
-                      {card.revealed ? (
-                        <div className={styles.stepIn}>
-                          <p className="font-serif text-base leading-tight text-ink sm:text-lg">{card.text.name}</p>
-                          {card.reversed ? (
-                            <span className={cn('mt-1.5 inline-flex rounded-full px-2 py-0.5 text-[11px] font-bold', TONE.ink)}>
-                              {t('legung.result.reversed')}
-                            </span>
-                          ) : null}
+            {(() => {
+              const board = boardKind(layout)
+              const horizontal = board === 'column'
+              return (
+                <ol className={BOARD_LIST[board]} style={board === 'tree' ? { gridTemplateRows: `repeat(${TREE_ROWS}, auto)` } : undefined}>
+                  {cards.map((card, index) => {
+                    const locked = index > revealedCount && !card.revealed
+                    const next = index === revealedCount && !card.revealed
+                    const positionLabel = t(positionLabelKey(card.position, layout))
+                    const name = `${card.text.name}${card.reversed ? ` (${t('legung.result.reversed')})` : ''}`
+                    const label = (
+                      <p
+                        className={cn(
+                          'text-[0.68rem] font-bold uppercase leading-tight tracking-[0.12em] text-ink-muted sm:text-[0.72rem]',
+                          horizontal ? 'mb-1' : 'mb-3 min-h-8 text-center',
+                        )}
+                      >
+                        <span className="text-accent">{String(index + 1).padStart(2, '0')}</span> · {positionLabel}
+                      </p>
+                    )
+                    const status = card.revealed ? (
+                      <div className={styles.stepIn}>
+                        <p className="font-serif text-base leading-tight text-ink sm:text-lg">{card.text.name}</p>
+                        {card.reversed ? (
+                          <span className={cn('mt-1.5 inline-flex rounded-full px-2 py-0.5 text-[11px] font-bold', TONE.ink)}>{t('legung.result.reversed')}</span>
+                        ) : null}
+                      </div>
+                    ) : locked ? (
+                      <p className="text-xs leading-snug text-ink-muted">{t('reading.revealPrevious')}</p>
+                    ) : null
+                    return (
+                      <li
+                        key={card.position}
+                        className={cn(BOARD_ITEM[board], config.cardCount >= 5 && board === 'row' && 'md:w-[calc((100%-6rem)/5)]', locked && 'pointer-events-none')}
+                        style={boardItemStyle(board, index)}
+                      >
+                        {horizontal ? null : label}
+                        <div
+                          className={cn(
+                            'w-full rounded-2xl transition',
+                            board === 'tree' && 'max-w-[8.5rem]',
+                            horizontal && 'w-20 shrink-0 sm:w-24',
+                            locked && 'opacity-50 saturate-50',
+                            next && 'ring-4 ring-accent/25 ring-offset-4 ring-offset-surface-sunken',
+                          )}
+                        >
+                          <FlipCard
+                            cardId={card.revealed ? card.id : null}
+                            revealed={card.revealed}
+                            reversed={card.reversed}
+                            frontAlt={name}
+                            backAlt={t('legung.cardBack')}
+                            onClick={() => reveal(index)}
+                            ariaLabel={card.revealed ? name : `${positionLabel} – ${t('reading.clickToReveal')}`}
+                            overlay={
+                              <>
+                                <span className="block font-serif text-xs leading-tight text-white sm:text-sm">{card.text.name}</span>
+                                <span className="mt-0.5 hidden text-[10px] text-white/80 sm:block">{card.text.keywords.slice(0, 2).join(' • ')}</span>
+                              </>
+                            }
+                          />
                         </div>
-                      ) : locked ? (
-                        <p className="text-xs leading-snug text-ink-muted">{t('reading.revealPrevious')}</p>
-                      ) : null}
-                    </div>
-                  </li>
-                )
-              })}
-            </ol>
+                        {horizontal ? (
+                          <div className="min-w-0 flex-1">
+                            {label}
+                            <div className="min-h-[2.75rem]">{status}</div>
+                          </div>
+                        ) : (
+                          <div className="mt-3 min-h-[3.25rem] w-full text-center">{status}</div>
+                        )}
+                      </li>
+                    )
+                  })}
+                </ol>
+              )
+            })()}
           </div>
           {allRevealed ? (
             <div className="mt-8 text-center">
@@ -908,77 +1006,50 @@ function PerspectivePreview({ perspective }: { perspective: Perspective }) {
   )
 }
 
-/** Mini diagram of a spread: card slots drawn in CSS. */
+/**
+ * Mini diagram of a spread: the card slots of the spreads library's diagram (DIAGRAMS), without
+ * numbers, scaled into a fixed-height thumbnail.
+ */
 function SpreadDiagram({ id, selected }: { id: LayoutType; selected: boolean }) {
-  const slot = cn(
-    'absolute h-10 w-7 rounded-[5px] transition duration-300',
-    selected ? 'bg-[linear-gradient(160deg,var(--color-uv-400),var(--color-uv-700))] shadow-[var(--shadow-card)]' : 'bg-surface-raised ring-1 ring-ink/15',
-  )
-  /** Smaller cards for the ten-card spread. */
-  const small = 'h-7 w-5 rounded-[4px]'
-  const pos = {
-    c: 'left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2',
-    t: 'left-1/2 top-1 -translate-x-1/2',
-    b: 'left-1/2 bottom-1 -translate-x-1/2',
-    l: 'left-[calc(50%-3.5rem)] top-1/2 -translate-y-1/2',
-    r: 'left-[calc(50%+1.75rem)] top-1/2 -translate-y-1/2',
-  }
+  const { width, height, card, slots } = DIAGRAMS[id]
   return (
-    <span aria-hidden className="relative block h-32 overflow-hidden rounded-2xl bg-surface-sunken ring-1 ring-line/60">
+    <span aria-hidden className="relative flex h-32 items-center justify-center overflow-hidden rounded-2xl bg-surface-sunken p-2.5 ring-1 ring-line/60">
       <span className="lumen-dots absolute inset-0 opacity-60" />
-      {id === 'basic' ? (
-        <>
-          <span className={cn(slot, 'left-[calc(50%-3.25rem)] top-1/2 -translate-y-1/2 -rotate-6')} />
-          <span className={cn(slot, pos.c)} />
-          <span className={cn(slot, 'left-[calc(50%+1.5rem)] top-1/2 -translate-y-1/2 rotate-6')} />
-        </>
-      ) : null}
-      {id === 'decisionMirror' ? (
-        <>
-          <span className={cn(slot, 'left-[calc(50%-3.25rem)] top-[55%] -translate-y-1/2')} />
-          <span className={cn(slot, 'left-1/2 top-[42%] -translate-x-1/2 -translate-y-1/2')} />
-          <span className={cn(slot, 'left-[calc(50%+1.5rem)] top-[55%] -translate-y-1/2')} />
-        </>
-      ) : null}
-      {id === 'loveCross' ? (
-        <>
-          <span className={cn(slot, pos.c, 'z-10')} />
-          <span className={cn(slot, pos.t, 'scale-90')} />
-          <span className={cn(slot, pos.b, 'scale-90')} />
-          <span className={cn(slot, pos.l, '-rotate-6 scale-90')} />
-          <span className={cn(slot, pos.r, 'rotate-6 scale-90')} />
-        </>
-      ) : null}
-      {id === 'celticCross' ? (
-        <>
-          <span className={cn(slot, 'left-[calc(50%-1.5rem)] top-1/2 -translate-x-1/2 -translate-y-1/2')} />
-          <span className={cn(slot, 'left-[calc(50%-1.5rem)] top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rotate-90 opacity-90')} />
-          <span className={cn(slot, 'left-[calc(50%-1.5rem)] top-1 -translate-x-1/2 scale-90')} />
-          <span className={cn(slot, 'bottom-1 left-[calc(50%-1.5rem)] -translate-x-1/2 scale-90')} />
-          <span className={cn(slot, 'left-[calc(50%+1.75rem)] top-1/2 -translate-y-1/2 scale-90')} />
-        </>
-      ) : null}
-      {id === 'celticCross10' ? (
-        <>
-          <span className={cn(slot, small, 'left-[calc(50%-2.25rem)] top-1/2 -translate-x-1/2 -translate-y-1/2')} />
-          <span className={cn(slot, small, 'left-[calc(50%-2.25rem)] top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rotate-90 opacity-90')} />
-          <span className={cn(slot, small, 'left-[calc(50%-2.25rem)] top-2 -translate-x-1/2')} />
-          <span className={cn(slot, small, 'bottom-2 left-[calc(50%-2.25rem)] -translate-x-1/2')} />
-          <span className={cn(slot, small, 'left-[calc(50%-4.75rem)] top-1/2 -translate-y-1/2')} />
-          <span className={cn(slot, small, 'left-[calc(50%-0.5rem)] top-1/2 -translate-y-1/2')} />
-          {['top-[0.3rem]', 'top-[2.2rem]', 'top-[4.1rem]', 'top-[6rem]'].map((top) => (
-            <span key={top} className={cn(slot, small, 'left-[calc(50%+2.5rem)]', top)} />
-          ))}
-        </>
-      ) : null}
+      <span className="relative block h-full max-w-full" style={{ aspectRatio: `${width} / ${height}` }}>
+        {slots.map((slot, i) => (
+          <span
+            key={i}
+            className={cn(
+              'absolute block aspect-[2/3] -translate-x-1/2 -translate-y-1/2 rounded-[12%] transition duration-300',
+              selected ? 'bg-[linear-gradient(160deg,var(--color-uv-400),var(--color-uv-700))] shadow-[var(--shadow-card)]' : 'bg-surface-raised ring-1 ring-ink/15',
+              slot.crossing && 'z-10 opacity-90',
+            )}
+            style={{ left: `${(slot.x / width) * 100}%`, top: `${(slot.y / height) * 100}%`, width: `${(card / width) * 100}%`, rotate: slot.crossing ? '90deg' : undefined }}
+          />
+        ))}
+      </span>
     </span>
   )
 }
 
-function LayoutOption({ id, selected, locked, onSelect }: { id: LayoutType; selected: boolean; locked: boolean; onSelect: () => void }) {
+function LayoutOption({
+  id,
+  selected,
+  suggested,
+  locked,
+  onSelect,
+}: {
+  id: LayoutType
+  selected: boolean
+  suggested: boolean
+  locked: boolean
+  onSelect: () => void
+}) {
   const { t } = useI18n()
   const Icon = LAYOUT_ICON[id]
-  const badgeTone: Tone = id === 'basic' ? 'success' : id === 'decisionMirror' ? 'warning' : 'accent'
+  const level = layoutAccessLevel(id)
+  const badgeTone: Tone = level === 'free' ? 'success' : level === 'subscription' ? 'warning' : 'accent'
+  const { cardCount, positions } = LAYOUTS[id]
   return (
     <button
       type="button"
@@ -991,14 +1062,17 @@ function LayoutOption({ id, selected, locked, onSelect }: { id: LayoutType; sele
           : 'bg-surface-raised ring-line hover:-translate-y-0.5 hover:shadow-[var(--shadow-card)] hover:ring-accent/40',
       )}
     >
-      <span
-        className={cn(
-          'absolute -top-3 left-5 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold shadow-[var(--shadow-card)]',
-          TONE[badgeTone],
-        )}
-      >
-        {locked ? <Lock className="size-3" aria-hidden /> : null}
-        {id === 'basic' ? t('reading.layout.basicFree') : id === 'decisionMirror' ? t('reading.layout.subscriptionOnly') : t('reading.layout.premium')}
+      <span className="absolute -top-3 left-5 flex flex-wrap gap-1.5">
+        <span className={cn('inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold shadow-[var(--shadow-card)]', TONE[badgeTone])}>
+          {locked ? <Lock className="size-3" aria-hidden /> : null}
+          {level === 'free' ? t('reading.layout.basicFree') : level === 'subscription' ? t('reading.layout.subscriptionOnly') : t('reading.layout.premium')}
+        </span>
+        {suggested ? (
+          <span className="inline-flex items-center gap-1 rounded-full bg-surface-raised px-2.5 py-1 text-xs font-bold text-ink shadow-[var(--shadow-card)] ring-1 ring-accent/40">
+            <Star className="size-3 text-accent" aria-hidden />
+            {t('reading.layout.suggested')}
+          </span>
+        ) : null}
       </span>
       <CheckDot active={selected} className="absolute right-4 top-4 z-10" />
       <SpreadDiagram id={id} selected={selected} />
@@ -1008,22 +1082,22 @@ function LayoutOption({ id, selected, locked, onSelect }: { id: LayoutType; sele
       </span>
       <span className="mt-1.5 block text-sm leading-relaxed text-ink-muted">{t(`reading.layout.${id}Desc`)}</span>
 
-      {id === 'basic' || id === 'decisionMirror' ? (
+      {cardCount <= 4 ? (
         <span className="mt-4 flex flex-wrap gap-1.5">
-          {LAYOUTS[id].positions.map((p) => (
+          {positions.map((p) => (
             <span key={p} className="rounded-full bg-surface-sunken px-2.5 py-1 text-xs font-semibold text-ink-muted ring-1 ring-line/60">
-              {t(`legung.position.${p}`)}
+              {t(positionLabelKey(p, id))}
             </span>
           ))}
         </span>
       ) : null}
-      {id === 'loveCross' || id === 'celticCross' || id === 'celticCross10' ? (
+      {level === 'premium' ? (
         <span className="mt-4 flex items-center gap-1.5 text-xs font-semibold text-accent">
           <Sparkles className="size-3.5" aria-hidden />
           {t('reading.layout.premiumHint')}
         </span>
       ) : null}
-      {id === 'decisionMirror' ? (
+      {level === 'subscription' ? (
         <span className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-accent">
           <Crown className="size-3.5" aria-hidden />
           {t('reading.layout.subscriptionHint')}

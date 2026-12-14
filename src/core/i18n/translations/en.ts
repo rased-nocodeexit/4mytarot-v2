@@ -1,3 +1,5 @@
+import { spreadsEn } from './spreads/en'
+
 export const en = {
   'astroChart.generateAnalysis': 'Generate Analysis',
   // Meta - CTR-optimized (Phase 4 enhanced with CTAs)
@@ -7852,4 +7854,6 @@ export const en = {
   'partner.account.wrongPassword': "Incorrect password.",
   'partner.account.saveError': "Could not save.",
   'partner.account.payoutHint': "Add an IBAN or a PayPal email so we can pay you.",
+  // Spreads added 2026-12-14 (reading tool names and positions).
+  ...spreadsEn,
 } as const
