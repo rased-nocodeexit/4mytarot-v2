@@ -49,6 +49,8 @@ export const ROUTE_PATHS = {
     horoscopesOverview: 'horoskope',
     dailyHoroscope: 'horoskope/heute',
     weeklyHoroscope: 'horoskope/woche',
+    // New in v2 (fresh horoscopes 2026-12): tomorrow's generated daily horoscope, hub + one page per sign.
+    tomorrowHoroscope: 'horoskope/morgen',
     chineseHoroscope: 'chinesisches-horoskop',
     westernSigns: 'sternzeichen',
     chineseSigns: 'chinesische-sternzeichen',
@@ -106,6 +108,8 @@ export const ROUTE_PATHS = {
     horoscopesOverview: 'horoscopes',
     dailyHoroscope: 'horoscopes/today',
     weeklyHoroscope: 'horoscopes/week',
+    // New in v2 (fresh horoscopes 2026-12): tomorrow's generated daily horoscope, hub + one page per sign.
+    tomorrowHoroscope: 'horoscopes/tomorrow',
     chineseHoroscope: 'chinese-horoscope',
     westernSigns: 'zodiac-signs',
     chineseSigns: 'chinese-zodiac',
@@ -162,6 +166,8 @@ export const ROUTE_PATHS = {
     horoscopesOverview: 'horoscopos',
     dailyHoroscope: 'horoscopos/hoy',
     weeklyHoroscope: 'horoscopos/semana',
+    // New in v2 (fresh horoscopes 2026-12): tomorrow's generated daily horoscope, hub + one page per sign.
+    tomorrowHoroscope: 'horoscopos/manana',
     chineseHoroscope: 'horoscopo-chino',
     westernSigns: 'signos-zodiacales',
     chineseSigns: 'zodiaco-chino',
@@ -218,6 +224,8 @@ export const ROUTE_PATHS = {
     horoscopesOverview: 'oroscopi',
     dailyHoroscope: 'oroscopi/oggi',
     weeklyHoroscope: 'oroscopi/settimana',
+    // New in v2 (fresh horoscopes 2026-12): tomorrow's generated daily horoscope, hub + one page per sign.
+    tomorrowHoroscope: 'oroscopi/domani',
     chineseHoroscope: 'oroscopo-cinese',
     westernSigns: 'segni-zodiacali',
     chineseSigns: 'zodiaco-cinese',
@@ -274,6 +282,8 @@ export const ROUTE_PATHS = {
     horoscopesOverview: 'horoscopes',
     dailyHoroscope: 'horoscopes/aujourdhui',
     weeklyHoroscope: 'horoscopes/semaine',
+    // New in v2 (fresh horoscopes 2026-12): tomorrow's generated daily horoscope, hub + one page per sign.
+    tomorrowHoroscope: 'horoscopes/demain',
     chineseHoroscope: 'horoscope-chinois',
     westernSigns: 'signes-zodiacaux',
     chineseSigns: 'zodiaque-chinois',
@@ -330,6 +340,8 @@ export const ROUTE_PATHS = {
     horoscopesOverview: 'burclar',
     dailyHoroscope: 'burclar/bugun',
     weeklyHoroscope: 'burclar/hafta',
+    // New in v2 (fresh horoscopes 2026-12): tomorrow's generated daily horoscope, hub + one page per sign.
+    tomorrowHoroscope: 'burclar/yarin',
     chineseHoroscope: 'cin-burclari',
     westernSigns: 'burc-isaretleri',
     chineseSigns: 'cin-zodyak',

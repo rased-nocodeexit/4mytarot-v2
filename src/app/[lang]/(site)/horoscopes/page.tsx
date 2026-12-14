@@ -13,6 +13,7 @@ import { Activity, ArrowRight, Briefcase, Calendar, Coins, Heart, Moon, Sun } fr
 import { CHINESE_ZODIAC_SIGNS } from '@core/data/chineseZodiacSigns'
 import { ZODIAC_SIGNS } from '@core/data/zodiacSigns'
 import { AstroExplainer } from '@/features/astro/AstroExplainer'
+import { TomorrowTeaser } from '@/features/astro/fresh/ui'
 import { AstrologyBasics } from '@/features/astro/horoscope/AstrologyBasics'
 import { HideForPremium } from '@/features/astro/horoscope/personal.client'
 import { astroToday, formatDay, horoscopeKeywords } from '@/features/astro/horoscope/server'
@@ -246,6 +247,8 @@ export default async function HoroscopesOverviewPage(props: Props) {
           </ul>
         </EntryCard>
       </div>
+
+      <TomorrowTeaser locale={locale} className="mt-3 sm:mt-4" />
 
       {monthly ? (
         <PageSection

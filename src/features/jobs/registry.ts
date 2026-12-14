@@ -3,6 +3,7 @@ import { getDb } from '@/db/client'
 import { convertTrialSubscriptions, sendPaymentFailedEmails } from '@/features/billing/jobs'
 import { billingDeps } from '@/features/billing/stripe'
 import { releaseDueCommissions, runAffiliateSettlement } from '@/features/affiliate/server'
+import { runHoroscopeJob } from '@/features/astro/fresh/server'
 import { sendDailyHoroscopeEmails } from '@/features/newsletter/job'
 import { sendMonthlyMessageEmails, sendNewMoonEmails, sendWeeklyImpulseEmails } from './mailJobs'
 import { TAGS, revalidateContent } from '@/server/revalidate'
@@ -24,6 +25,8 @@ export const JOBS: Record<string, (input: JobInput) => Promise<unknown>> = {
   'send-monthly-message-emails': async () => sendMonthlyMessageEmails(await getDb()),
   'send-new-moon-emails': async () => sendNewMoonEmails(await getDb()),
   'send-daily-horoscope-emails': async () => sendDailyHoroscopeEmails(await getDb()),
+  // Generated daily / weekly horoscope texts (src/features/astro/fresh/job.ts): fills gaps, idempotent.
+  'generate-horoscopes': async (input) => runHoroscopeJob({ dryRun: input.dryRun }),
   'convert-trial-subscriptions': async (input) => convertTrialSubscriptions(await billingDeps(), { dryRun: input.dryRun }),
   'send-payment-failed-emails': async () => sendPaymentFailedEmails(await billingDeps()),
   'release-affiliate-commissions': async () => releaseDueCommissions(),

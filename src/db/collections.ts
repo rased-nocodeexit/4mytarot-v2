@@ -7,6 +7,7 @@ import type { Coupon, CouponRedemption, Purchase, Subscription } from './schemas
 import type { AdTag, BlogPost, CardArticle, Guide, LanguageSetting, LexiconEntry, Media, PageContent, Redirect, SocialLink } from './schemas/content'
 import type { Commission, CommissionStatement, Partner, PartnerReferral } from './schemas/partners'
 import type { AstroChart, CompatibilityAnalysis, PersonalContent, ReadingSession, SavedReading } from './schemas/readings'
+import type { HoroscopeText } from './schemas/horoscopes'
 import type { DailyCardDraw } from './schemas/journal'
 import type { NewsletterSubscriber } from './schemas/newsletter'
 import type { Counter, EmailLog, SmtpSettings } from './schemas/system'
@@ -24,6 +25,8 @@ export interface Collections {
   /** Reading journal: one daily-card draw per user and Zurich day (streak, monthly mirror). */
   dailyCardDraws: DailyCardDraw
   personalContent: PersonalContent
+  /** Generated public daily / weekly horoscopes per period, sign and language (src/features/astro/fresh). */
+  horoscopeTexts: HoroscopeText
   astroCharts: AstroChart
   compatibilityAnalyses: CompatibilityAnalysis
   lexiconEntries: LexiconEntry
@@ -120,6 +123,8 @@ export const INDEXES: { [K in CollectionName]: IndexDescription[] } = {
     // Archive pages (weekly impulses, monthly messages), newest first.
     { key: { userId: 1, type: 1, lang: 1, periodKey: -1 } },
   ],
+  // One text per kind, period, sign and language (the job's idempotency key); the hub and sitemap read a period per language.
+  horoscopeTexts: [{ key: { kind: 1, period: 1, sign: 1, lang: 1 }, unique: true }, { key: { kind: 1, period: 1, lang: 1, status: 1 } }],
   // v1 cache key: one analysis per user, sign combination and language.
   astroCharts: [legacy, { key: { userId: 1, sunSign: 1, moonSign: 1, risingSign: 1, lang: 1 }, unique: true }, uniqueWhenSet('shareId')],
   compatibilityAnalyses: [legacy, { key: { userId: 1, createdAt: -1 } }, uniqueWhenSet('shareId')],
