@@ -138,8 +138,8 @@ describe('spreads copy', () => {
     }
   })
 
-  it('writes the added spreads in full in German and English (700+ words, background, tips, FAQ)', () => {
-    for (const locale of ['de', 'en'] as const) {
+  it('writes the added spreads in full in German, English, Spanish and French (700+ words, background, tips, FAQ)', () => {
+    for (const locale of ['de', 'en', 'es', 'fr'] as const) {
       for (const id of ADDED_SPREADS) {
         const s = SPREADS_COPY[locale].spreads[id]
         expect(s.draft, `${locale} ${id}`).toBeFalsy()
@@ -154,19 +154,20 @@ describe('spreads copy', () => {
     }
   })
 
-  it('keeps the added spreads as drafts in es, it, fr and tr until their copy is written', () => {
-    for (const locale of ['es', 'it', 'fr', 'tr'] as const) {
+  it('keeps the added spreads as drafts in it and tr until their copy is written', () => {
+    for (const locale of ['it', 'tr'] as const) {
       for (const id of ADDED_SPREADS) expect(SPREADS_COPY[locale].spreads[id].draft, `${locale} ${id}`).toBe(true)
     }
     // Only the added spreads can be drafts; the older pages are live everywhere.
     for (const locale of LOCALES) for (const id of SPREAD_ORDER.filter((x) => !isAddedSpread(x))) expect(isSpreadLive(locale, id)).toBe(true)
-    expect(liveSpreadLocales('horseshoe')).toEqual(['de', 'en'])
+    expect(liveSpreadLocales('horseshoe')).toEqual(['de', 'en', 'es', 'fr'])
     expect(liveSpreadLocales('celticCross')).toEqual([...LOCALES])
   })
 
   it('never links a draft page: it opens the tool with the spread preselected instead', () => {
     expect(spreadLink('de', 'horseshoe')).toBe('/de/legesysteme/hufeisen-legung/')
-    expect(spreadLink('es', 'horseshoe')).toBe(`${href('es', { key: 'reading' })}?layout=horseshoe`)
+    expect(spreadLink('es', 'horseshoe')).toBe(href('es', { key: 'spread', spread: 'horseshoe' }))
+    expect(spreadLink('tr', 'horseshoe')).toBe(`${href('tr', { key: 'reading' })}?layout=horseshoe`)
     expect(spreadLink('es', 'celticCross')).toBe(href('es', { key: 'spread', spread: 'celticCross' }))
     expect(spreadLink('tr', 'newYear')).toBe(href('tr', { key: 'spread', spread: 'newYear' }))
   })
