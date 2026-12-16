@@ -21,7 +21,7 @@ import { ROOT, arg, pool } from './lib'
 
 const OUT = join(ROOT, 'docs', 'seo')
 const LIVE = 'https://4mytarot.com'
-const UA = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+const UA = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html) 4mytarot-audit'
 const BASE = arg('base', LIVE)!.replace(/\/$/, '')
 const SITEMAPS = arg('sitemaps', BASE)!.replace(/\/$/, '')
 const CONCURRENCY = Number(arg('concurrency', BASE === LIVE ? '6' : '16'))

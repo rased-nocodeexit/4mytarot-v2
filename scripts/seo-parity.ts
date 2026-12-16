@@ -48,7 +48,7 @@ const pathOf = (u: string | null, base: string) => {
 }
 
 async function snapshot(base: string, path: string): Promise<Snapshot> {
-  const res = await fetch(base + path, { redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' } })
+  const res = await fetch(base + path, { redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html) 4mytarot-audit' } })
   const html = res.headers.get('content-type')?.includes('html') ? await res.text() : ''
   const attr = (re: RegExp) => decode(html.match(re)?.[1] ?? '') || null
   const canonical = attr(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/i) ?? attr(/<link[^>]+href="([^"]+)"[^>]+rel="canonical"/i)

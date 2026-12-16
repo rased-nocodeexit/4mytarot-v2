@@ -30,7 +30,7 @@ const ORIGINS = new Set([...SITES, BASE].map((s) => new URL(s).origin))
 const LIMIT = Number(arg('limit', '0'))
 const CONCURRENCY = Number(arg('concurrency', '8'))
 const PRODUCTION = process.argv.includes('--production')
-const UA = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+const UA = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html) 4mytarot-audit'
 
 type Level = 'error' | 'warn'
 interface Issue {
