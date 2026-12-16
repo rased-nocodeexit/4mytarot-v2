@@ -3,8 +3,8 @@ import { spreadsTr } from './spreads/tr'
 export const tr = {
   'astroChart.generateAnalysis': 'Analizi Oluştur',
   // Meta - CTR-optimize (Phase 4 enhanced with CTAs)
-  'meta.title': 'Ücretsiz Tarot Falı Bak: Tek Kart veya 3 Kart | 4mytarot',
-  'meta.description': 'Ücretsiz online tarot falı: aşk, kariyer ya da bir karar için kartını çek, anlamını hemen oku. 78 kartın tamamı, anonim ve kayıt gerektirmez.',
+  'meta.title': 'Tarot, Günün Kartı ve Burç Yorumları | 4mytarot',
+  'meta.description': 'Tarot, günün kartı ve burç yorumları tek yerde: kart çek, 78 kartın anlamını oku, yıl kartını ve yükselen burcunu hesapla. Anonim, kayıt gerektirmez.',
 
   // Page-specific Meta - CTR-optimize (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
@@ -112,7 +112,7 @@ export const tr = {
 
   // Hero - Dönüşüm için optimize
   'hero.badge': 'Ücretsiz & Anonim',
-  'hero.h1': 'Ücretsiz Online Tarot Falı',
+  'hero.h1': 'Tarot, Günün Kartı ve Burç Yorumları',
   'hero.title': 'Aklında bir soru mu var?',
   'hero.titleHighlight': 'Kartını çek.',
   'hero.subtitle': 'Kayıt yok. Anında yorum. Gizli şart yok.',
@@ -6903,11 +6903,10 @@ export const tr = {
     '{sign} burcu için sağlık yorumu: yıldızlardan ilham alan enerji, canlılık ve iyi yaşam ipuçları. Kendine iyi bak.',
 
   // Tarot Online Landing Page - SEO optimize edilmiş "Tarot Kartları Çekme", "Online Tarot Falı"
-  'tarotOnline.meta.title': 'Online Tarot Falı Nasıl Bakılır? Adım Adım | 4mytarot',
-  'tarotOnline.meta.description': 'Online tarot falı adım adım: sorunu belirle, bir açılım seç, kartlarını çek ve yorumu oku. 78 kartın tamamıyla, anonim ve kayıt gerektirmez.',
-  'tarotOnline.h1': 'Online Tarot Falı Nasıl Bakılır?',
-  'tarotOnline.intro.text': 'Online tarot falı nasıl bakılır? Sorunu belirler, bir açılım seçer ve kartlarını çekersin; yorum hemen ekranda belirir. Bu sayfada her adımı, seçebileceğin açılımları ve online bir okumanın yüz yüze bir seanstan farkını bulacaksın.',
-  'tarotOnline.cta.button': 'Tarot Kartlarını Çek – Ücretsiz',
+  'tarotOnline.meta.title': 'Ücretsiz Online Tarot Falı Bak: Kartlarını Çek | 4mytarot',
+  'tarotOnline.meta.description': 'Ücretsiz online tarot falı bak, kayıt olmadan: bu sayfada üç kart çek ve anlamlarını hemen oku. 78 tarot kartının tamamıyla.',
+  'tarotOnline.h1': 'Ücretsiz Online Tarot Falı Bak',
+  'tarotOnline.intro.text': 'Sorunu düşün ve üç kart çek. Ne anlama geldiklerini hemen görürsün: ücretsiz ve kayıt olmadan.',
   'tarotOnline.whyOnline.title': 'Tarot Kartları Neden Online Çekilmeli?',
   'tarotOnline.whyOnline.intro':
     'Online tarot kartı çekmek sana hızlıca netlik verir – tam ihtiyaç duyduğun anda. Bekleme yok, randevu yok; her şey kendi hızında.',
@@ -6923,7 +6922,7 @@ export const tr = {
   'tarotOnline.whatIsTarot.subtitle': 'Kısaca tarot',
   'tarotOnline.whatIsTarot.text':
     'Tarot, yüzyıllardır iç gözlem için kullanılan 78 sembolik karttan oluşan bir sistemdir. Görseller ve arketipler, şu anki durumunu daha net görmene yardımcı olur. Tarot okumayı öğrenmek istiyorsan platformumuz harika bir başlangıç noktası.',
-  'tarotOnline.howItWorks.title': 'Online Tarot Nasıl Çalışır?',
+  'tarotOnline.howItWorks.title': 'Online tarot falı nasıl bakılır?',
   'tarotOnline.howItWorks.step1.title': 'Bir açılım seç',
   'tarotOnline.howItWorks.step1.description':
     'Örneğin günün kartı, aşk ya da evet-hayır',
@@ -6937,16 +6936,18 @@ export const tr = {
   'tarotOnline.whyUs.text':
     "4mytarot.com'da açık ve anlaşılır tarot okumaları alırsın – gizemli laflar yok. Kayıt olmadan hemen başlayabilir ve sana gerçekten yardımcı olan sezgisel ipuçları edinebilirsin.",
   'tarotOnline.faq.title': 'Online Tarot Hakkında Sık Sorulan Sorular',
-  'tarotOnline.faq.serious.question': 'Online tarot ciddi mi?',
-  'tarotOnline.faq.serious.answer':
-    'Online tarot bir iç gözlem aracıdır ve yeni bakış açıları kazanmana yardımcı olabilir.',
-  'tarotOnline.faq.frequency.question':
-    'Ne sıklıkla tarot kartı çekebilirim?',
-  'tarotOnline.faq.frequency.answer':
-    'İstediğin kadar – önemli olan, yorum üzerine düşünmeye zaman ayırmak.',
+  'tarotOnline.faq.free.question': 'Online tarot falı gerçekten ücretsiz mi?',
+  'tarotOnline.faq.free.answer': 'Evet. Bu sayfada üç kart çekmek, kendi sorun için 3 kartlık açılım ve günün kartı ücretsizdir. Yalnızca Kelt Haçı gibi diğer açılımlar ve ek analizler ücretlidir; bu da her zaman önceden belirtilir.',
+  'tarotOnline.faq.signup.question': 'Kayıt olmadan tarot kartı çekebilir miyim?',
+  'tarotOnline.faq.signup.answer': 'Evet. Hesaba ya da e-posta adresine ihtiyacın yok. Yalnızca bir kez en az 18 yaşında olduğunu onaylarsın. Yalnızca okumalarını kaydetmek istersen (Premium) bir hesap gerekir.',
+  'tarotOnline.faq.count.question': 'Kaç tarot kartı çekmeliyim?',
+  'tarotOnline.faq.count.answer': 'Başlangıç için üç kart yeterlidir: geçmiş, şimdi ve gelecek. Kısa bir günlük ipucu için tek kart, çok yönlü bir soru için beş ya da on kart uygundur; örneğin Kelt Haçı. Daha çok kart, okumayı daha doğru değil, daha uzun yapar.',
+  'tarotOnline.faq.serious.question': 'Online tarot doğru çıkar mı?',
+  'tarotOnline.faq.serious.answer': 'Kartlar rastgele çekilir; online da olsa elle karıştırılan destede de olsa bu böyledir. Geleceği bildirmezler ve bunu yapabildiklerine dair bilimsel bir kanıt yoktur. Yapabildikleri şey, sana üzerinde düşüneceğin bir görüntü ve bir soru vermektir. Bir yorumun sana uyup uymadığına sen karar verirsin.',
+  'tarotOnline.faq.frequency.question': 'Ne sıklıkla tarot falı bakabilirim?',
+  'tarotOnline.faq.frequency.answer': 'İstediğin kadar, bir sınır yok. Ama aynı soru için birkaç gün beklemekte fayda var: hemen yeniden kart çeken kişi çoğu zaman yalnızca daha hoş bir cevap arar. Her gün için günün kartı var.',
   'tarotOnline.faq.benefit.question': 'Tarot bana ne kazandırır?',
-  'tarotOnline.faq.benefit.answer':
-    'Tarot sana netlik, yön ve yeni ilhamlar verebilir.',
+  'tarotOnline.faq.benefit.answer': 'Bir açılım, aşk, iş ya da bir karar söz konusu olduğunda düşüncelerini toparlamana ve duruma başka bir açıdan bakmana yardımcı olabilir.',
   'tarotOnline.finalCta.text':
     'Bir dönüm noktasında mısın ya da netlik mi arıyorsun? Tarot kartlarını şimdi çek – basit, ücretsiz ve doğrudan.',
   'tarotOnline.finalCta.button': 'Online Tarota Başla',
@@ -7013,7 +7014,7 @@ export const tr = {
   'tarotOnline.whatIsTarot.minorArcanaDesc': 'Gündelik Durumlar',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'Sadece 4 Basit Adımda',
+  'tarotOnline.howItWorks.intro': 'Yukarıda kartlarını doğrudan bu sayfada çekersin. Ayrıntılı okumada ayrıca sorunu yazar ve bir açılım seçersin; yorum orada da hemen ekranda belirir.',
 
   // Tarot Online - Comparison Section
   'tarotOnline.comparison.title': 'Online Tarot vs. Geleneksel',

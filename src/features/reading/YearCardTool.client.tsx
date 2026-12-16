@@ -4,7 +4,7 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import { ArrowRight, ChevronDown, RefreshCcw, Sparkles } from 'lucide-react'
-import { yearCard } from '@core/utils/yearCard'
+import { yearCard, yearCardSteps } from '@core/utils/yearCard'
 import { cn } from '@/ui/cn'
 import { buttonClass } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
@@ -52,6 +52,7 @@ export function YearCardTool({
         <div className="min-w-0">
           <p className={overline}>{fill(copy.result, { year })}</p>
           <h2 className="mt-3 hyphens-auto text-[2.4rem] font-[450] leading-[1.04] tracking-[-0.02em] text-ink sm:text-5xl">{name}</h2>
+          <p className="mt-3 text-sm font-semibold text-ink-muted tabular-nums">{yearCardSteps(Math.min(day, daysInMonth), month, year)}</p>
           <p className="relative mt-5 rounded-3xl bg-surface-sunken p-5 text-left font-serif text-xl leading-snug text-ink ring-1 ring-line">
             {themes[cardId]}
           </p>
@@ -83,7 +84,9 @@ export function YearCardTool({
         setCardId(yearCard(Math.min(day, daysInMonth), month, year))
       }}
     >
-      <Deck className="w-28 sm:w-44" />
+      <div className="hidden md:block">
+        <Deck className="w-44" />
+      </div>
       <div className="flex flex-col items-center gap-6 md:items-start">
         <div className="grid w-full grid-cols-[0.8fr_1.4fr] gap-3 rounded-3xl bg-surface-sunken p-3 ring-1 ring-line sm:grid-cols-[0.8fr_1.4fr_1fr]">
           <label className="flex flex-col gap-1.5 text-left">

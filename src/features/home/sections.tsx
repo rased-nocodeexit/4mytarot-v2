@@ -36,6 +36,7 @@ const textLink = 'group inline-flex min-h-11 items-center gap-1.5 text-[0.95rem]
 /** Each tool shows the Major Arcana card that fits it (the site's own artwork). */
 const TOOL_CARDS: Record<ToolKey, number> = {
   reading: 1,
+  tarotOnline: 2,
   firstCard: 0,
   dailyCard: 19,
   yesNo: 11,
@@ -52,6 +53,8 @@ const TOOL_CARDS: Record<ToolKey, number> = {
 export function ToolHub({ t, locale }: SectionProps) {
   const T = TOOLS[locale]
   const tools: { key: ToolKey; href: string; title: string }[] = [
+    // The page for "tarot online legen" / "free online tarot reading": linked with its own words.
+    { key: 'tarotOnline', href: href(locale, { key: 'tarotOnline' }), title: t('tarotOnline.h1') },
     { key: 'firstCard', href: href(locale, { key: 'firstCard' }), title: T.firstCard },
     { key: 'dailyCard', href: href(locale, { key: 'dailyCard' }), title: t('nav.dailyCard') },
     { key: 'yesNo', href: href(locale, { key: 'yesNo' }), title: t('nav.yesNo') },
@@ -357,7 +360,7 @@ export function PricingWhy({ t, locale }: SectionProps) {
 // Scene 7 · Knowledge (lexicon cards + guides) and the closing panel with the intro
 // ---------------------------------------------------------------------------
 
-export function Knowledge({ t, locale, featured, cms }: SectionProps & { featured: HomeData['featured']; cms: HomeData['cms'] }) {
+export async function Knowledge({ t, locale, featured, cms }: SectionProps & { featured: HomeData['featured']; cms: HomeData['cms'] }) {
   const D = DISCOVERY[locale]
   const guide = (slug: string) => href(locale, { key: 'guideArticle', slug })
   const guides = [
@@ -374,6 +377,7 @@ export function Knowledge({ t, locale, featured, cms }: SectionProps & { feature
       <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" strokeWidth={1.75} aria-hidden />
     </Link>
   )
+  const links = await Promise.all((['free', 'tools'] as const).map(async (set) => ({ set, items: await contextLinks(locale, set, ['home']) })))
   return (
     <Scene id="knowledge" index={sceneNo('knowledge')} total={SCENES} labelledBy="discover-heading" className="pb-8 sm:pb-10">
       <h2 id="discover-heading" className={cn(h2Class, 'scene-in')}>
@@ -414,10 +418,10 @@ export function Knowledge({ t, locale, featured, cms }: SectionProps & { feature
       </ul>
 
       {/* Contextual links: the other free-tarot pages by intent, then the calculators (SEO audit 2026-12-14). */}
-      {(['free', 'tools'] as const).map((set) => (
+      {links.map(({ set, items }) => (
         <div key={set}>
           <h3 className={cn(meta, 'scene-in mb-6 mt-14 font-sans text-accent')}>{contextLinksTitle(locale, set)}</h3>
-          <LinkGrid className="scene-in" items={contextLinks(locale, set, ['home'])} />
+          <LinkGrid className="scene-in" items={items} />
         </div>
       ))}
 

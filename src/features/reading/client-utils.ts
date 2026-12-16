@@ -9,9 +9,9 @@ import { useCallback, useState, useSyncExternalStore } from 'react'
 import type { Locale } from '@/routes/locales'
 import { track } from '@/shell/Analytics'
 import { callAction } from '@/ui/staleDeployment'
-import { fetchCardTexts, fetchToolMessages } from './actions'
+import { drawQuickCards, fetchCardTexts, fetchToolMessages } from './actions'
 import type { MessageGroup } from './messages'
-import type { CardText } from './server'
+import type { CardText, QuickCard } from './server'
 
 type Messages = Record<string, string | readonly string[]>
 
@@ -103,6 +103,11 @@ export function useLazyMessages(locale: Locale, group: MessageGroup) {
 
 export function loadCardTexts(locale: Locale, ids: number[]): Promise<CardText[]> {
   return callAction(() => fetchCardTexts(locale, ids))
+}
+
+/** Three cards for the instant draw, drawn and worded on the server. */
+export function loadQuickDraw(locale: Locale): Promise<QuickCard[]> {
+  return callAction(() => drawQuickCards(locale))
 }
 
 // ---- GTM events (v1 names) -----------------------------------------------------

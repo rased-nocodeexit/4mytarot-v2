@@ -3,9 +3,8 @@ import { spreadsDe } from './spreads/de'
 export const de = {
   'astroChart.generateAnalysis': 'Analyse generieren',
   // Meta - CTR-optimiert (Phase 4 enhanced with CTAs)
-  'meta.title': 'Tarot online gratis: Karten legen kostenlos | 4mytarot',
-  'meta.description':
-    'Tarot online gratis: Karten legen kostenlos und mit sofortiger Deutung zu Liebe, Beruf und Entscheidungen. Alle 78 Karten, anonym, ohne Anmeldung.',
+  'meta.title': 'Tarot, Tageskarte & Horoskop – klar gedeutet | 4mytarot',
+  'meta.description': 'Tarot, Tageskarte und Horoskop an einem Ort: Karten ziehen, alle 78 Bedeutungen nachlesen, Jahreskarte und Aszendent berechnen. Anonym und ohne Anmeldung.',
 
   // Page-specific Meta - CTR-optimiert (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title': 'Tarot-Preise: Gratis starten | Ab €1,99 | 4mytarot',
@@ -125,7 +124,7 @@ export const de = {
 
   // Hero - Conversion-optimiert
   'hero.badge': 'Gratis & Anonym',
-  'hero.h1': 'Tarot Karten legen – kostenlos online',
+  'hero.h1': 'Tarot, Tageskarte und Horoskop',
   'hero.title': 'Du hast eine Frage.',
   'hero.titleHighlight': 'Ziehe deine Karte.',
   'hero.subtitle': 'Keine Anmeldung. Sofortige Deutung. Kein Hokuspokus.',
@@ -7149,13 +7148,10 @@ export const de = {
   // Tarot Online Landing Page - SEO optimiert für "Tarot Karten legen", "Tarotkarten legen"
   // "How it works" intent: home, /tarot-legen-online-kostenlos/, /erste-karte/ and /legung/
   // already chase "Tarot kostenlos legen / ziehen" (keyword research 2026-12, row 4).
-  'tarotOnline.meta.title':
-    'Tarot legen online: so funktioniert deine Legung | 4mytarot',
-  'tarotOnline.meta.description':
-    'Tarot legen online, Schritt für Schritt: Frage formulieren, Legesystem wählen, Karten ziehen und die Deutung lesen. Mit allen 78 Karten, anonym.',
-  'tarotOnline.h1': 'Tarot legen online: so funktioniert es',
-  'tarotOnline.intro.text': 'Wie läuft eine Tarot-Legung online ab? Du formulierst deine Frage, wählst ein Legesystem und ziehst deine Karten; die Deutung erscheint sofort auf dem Bildschirm. Hier erfährst du Schritt für Schritt, wie das funktioniert, welche Legesysteme es gibt und worin sich eine Online-Legung von einer Sitzung vor Ort unterscheidet.',
-  'tarotOnline.cta.button': 'Jetzt Tarot Karten legen – kostenlos',
+  'tarotOnline.meta.title': 'Tarot online legen: kostenlos & ohne Anmeldung | 4mytarot',
+  'tarotOnline.meta.description': 'Tarotkarten online legen, kostenlos und ohne Anmeldung: Zieh direkt auf der Seite drei Karten und lies sofort ihre Bedeutung. Mit allen 78 Karten.',
+  'tarotOnline.h1': 'Tarotkarten online legen – kostenlos',
+  'tarotOnline.intro.text': 'Denk an deine Frage und zieh drei Karten. Du siehst sofort, was sie bedeuten: kostenlos und ohne Anmeldung.',
   'tarotOnline.whyOnline.title': 'Warum Tarotkarten legen online?',
   'tarotOnline.whyOnline.intro':
     'Tarot Karten legen online ermöglicht dir schnelle Klarheit – genau dann, wenn du sie brauchst. Tarotkarten legen online funktioniert ohne Wartezeiten, ohne Termine und ganz in deinem eigenen Tempo.',
@@ -7164,11 +7160,10 @@ export const de = {
   'tarotOnline.whyOnline.anonymous': 'Anonym & privat',
   'tarotOnline.whyOnline.direct': 'Direkte Antworten zu Liebe, Beruf & Zukunft',
   'tarotOnline.whyOnline.free': 'Kostenlos Tarot legen, optional vertiefen',
-  'tarotOnline.whatIsTarot.title': 'Tarot Karten legen – Was ist Tarot?',
-  'tarotOnline.whatIsTarot.subtitle': 'Die Kunst des Tarotkarten legen',
-  'tarotOnline.whatIsTarot.text':
-    'Tarot Karten legen ist eine alte Praxis der Selbstreflexion, die heute online möglich ist. Mit 78 Symbolkarten bietet das Tarotkarten legen Archetypen und Bilder, die dir helfen, deine aktuelle Lebenssituation klarer zu sehen. Ob du Tarot Karten legen zum ersten Mal ausprobierst oder bereits Erfahrung hast – unsere Plattform ist der perfekte Einstieg.',
-  'tarotOnline.howItWorks.title': 'So funktioniert Tarot Karten legen online',
+  'tarotOnline.whatIsTarot.title': 'Was ist Tarot?',
+  'tarotOnline.whatIsTarot.subtitle': '78 Karten, viele Bilder, deine Frage',
+  'tarotOnline.whatIsTarot.text': 'Tarot ist ein Kartendeck mit 78 Symbolkarten, das heute vor allem der Selbstreflexion dient. Die Bilder und Archetypen helfen dir, deine Situation aus einem anderen Blickwinkel zu sehen. Ob du zum ersten Mal Karten legst oder schon Erfahrung hast: Jede Karte wird dir verständlich erklärt.',
+  'tarotOnline.howItWorks.title': 'So funktioniert eine Tarot-Legung online',
   'tarotOnline.howItWorks.step1.title': 'Wähle eine Legung',
   'tarotOnline.howItWorks.step1.description':
     'Tageskarte online, Tarot Liebe online oder Ja-Nein',
@@ -7180,20 +7175,21 @@ export const de = {
   'tarotOnline.howItWorks.step4.title': 'Erhalte deine Deutung',
   'tarotOnline.howItWorks.step4.description':
     'Sofort deine persönliche Tarot-Erklärung',
-  'tarotOnline.whyUs.title': 'Warum Tarot Karten legen bei 4mytarot.com?',
-  'tarotOnline.whyUs.text':
-    'Bei 4mytarot.com erhältst du klare Tarot-Deutungen – ohne Geheimniskrämerei. Du kannst sofort kostenlos Tarot Karten legen, ganz ohne Anmeldung. Ideal, wenn du Tarotkarten legen zum ersten Mal ausprobieren möchtest.',
-  'tarotOnline.faq.title': 'Häufige Fragen zum Tarot Karten legen online',
-  'tarotOnline.faq.serious.question': 'Ist Tarot Karten legen online seriös?',
-  'tarotOnline.faq.serious.answer':
-    'Ja, Tarot Karten legen online ist modern und genauso wirksam wie klassische Legungen. Es dient der Selbstreflexion und kann helfen, neue Blickwinkel zu gewinnen.',
-  'tarotOnline.faq.frequency.question': 'Wie oft kann ich Tarot Karten legen?',
-  'tarotOnline.faq.frequency.answer':
-    'So oft du möchtest – wichtig ist, dir Zeit für die Deutung zu nehmen. Tarotkarten legen ist ein Prozess der Selbstreflexion.',
-  'tarotOnline.faq.benefit.question':
-    'Was bringt mir Tarot Karten legen online?',
-  'tarotOnline.faq.benefit.answer':
-    'Tarot Karten legen kann dir Klarheit, Orientierung und neue Impulse geben – ob für Liebe, Beruf oder Lebensentscheidungen.',
+  'tarotOnline.whyUs.title': 'Warum 4mytarot?',
+  'tarotOnline.whyUs.text': 'Bei 4mytarot bekommst du klare Deutungen ohne Geheimniskrämerei. Du kannst sofort anfangen, ganz ohne Anmeldung, und jede Karte in Ruhe im Lexikon nachlesen.',
+  'tarotOnline.faq.title': 'Häufige Fragen zum Kartenlegen online',
+  'tarotOnline.faq.free.question': 'Ist das Kartenlegen hier wirklich kostenlos?',
+  'tarotOnline.faq.free.answer': 'Ja. Das Ziehen der drei Karten auf dieser Seite, die 3-Karten-Legung zu deiner Frage und die Tageskarte kosten nichts. Bezahlt sind nur weitere Legesysteme wie das Keltische Kreuz und zusätzliche Auswertungen, und das steht immer vorher dabei.',
+  'tarotOnline.faq.signup.question': 'Kann ich ohne Anmeldung Karten legen?',
+  'tarotOnline.faq.signup.answer': 'Ja. Du brauchst kein Konto und keine E-Mail-Adresse. Du bestätigst nur einmal, dass du mindestens 18 Jahre alt bist. Ein Konto brauchst du erst, wenn du deine Legungen speichern möchtest (Premium).',
+  'tarotOnline.faq.count.question': 'Wie viele Karten soll ich ziehen?',
+  'tarotOnline.faq.count.answer': 'Für den Anfang reichen drei: Vergangenheit, Gegenwart und Zukunft. Für einen kurzen Tagesimpuls genügt eine Karte, für eine vielschichtige Frage passen fünf oder zehn Karten, zum Beispiel das Keltische Kreuz. Mehr Karten machen eine Deutung nicht genauer, nur ausführlicher.',
+  'tarotOnline.faq.serious.question': 'Können Tarotkarten online stimmen?',
+  'tarotOnline.faq.serious.answer': 'Die Karten werden zufällig gezogen, online genauso wie beim Mischen von Hand. Sie sagen die Zukunft nicht voraus, und dafür gibt es auch keinen wissenschaftlichen Beleg. Was sie können: dir ein Bild und eine Frage geben, über die du nachdenkst. Ob eine Deutung passt, entscheidest du selbst.',
+  'tarotOnline.faq.frequency.question': 'Wie oft kann ich die Karten legen?',
+  'tarotOnline.faq.frequency.answer': 'So oft du möchtest, es gibt kein Limit. Zur selben Frage lohnt es sich aber, ein paar Tage zu warten: Wer gleich neu zieht, sucht meist nur nach einer angenehmeren Antwort. Für jeden Tag gibt es die Tageskarte.',
+  'tarotOnline.faq.benefit.question': 'Was bringt mir eine Legung?',
+  'tarotOnline.faq.benefit.answer': 'Eine Legung kann dir helfen, Gedanken zu ordnen und eine Situation von einer anderen Seite zu betrachten, ob es um Liebe, Beruf oder eine Entscheidung geht.',
   'tarotOnline.finalCta.text':
     'Du stehst an einem Wendepunkt oder suchst Klarheit? Jetzt kostenlos Tarot Karten legen – einfach und direkt.',
   'tarotOnline.finalCta.button': 'Jetzt Tarot Karten legen',
@@ -7206,9 +7202,8 @@ export const de = {
   'tarotOnline.cardPreview.exploreAll': 'Alle Karten entdecken',
 
   // Tarot Online - Benefits Grid - SEO optimiert für "Tarot Karten legen", "Tarotkarten legen"
-  'tarotOnline.benefits.title': 'Warum Tarot Karten legen online?',
-  'tarotOnline.benefits.subtitle':
-    'Alle Vorteile von Tarotkarten legen online auf einen Blick',
+  'tarotOnline.benefits.title': 'Warum Tarotkarten online legen?',
+  'tarotOnline.benefits.subtitle': 'Die Vorteile auf einen Blick',
   'tarotOnline.benefits.available.title': 'Jederzeit verfügbar',
   'tarotOnline.benefits.available.desc':
     'Tarot Karten legen, wann immer du Klarheit brauchst – 24/7 ohne Wartezeit',
@@ -7263,7 +7258,7 @@ export const de = {
   'tarotOnline.whatIsTarot.minorArcanaDesc': 'Alltagssituationen',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'In nur 4 einfachen Schritten',
+  'tarotOnline.howItWorks.intro': 'Oben ziehst du deine Karten direkt auf dieser Seite. In der ausführlichen Legung formulierst du zusätzlich deine Frage und wählst ein Legesystem; die Deutung erscheint ebenfalls sofort auf dem Bildschirm.',
 
   // Tarot Online - Comparison Section
   'tarotOnline.comparison.title': 'Online-Tarot vs. Traditionell',
@@ -7319,10 +7314,8 @@ export const de = {
     'Ja, du kannst an eine andere Person denken, während du die Karten ziehst. Wichtig ist, dass du eine klare Frage formulierst und respektvoll mit den Informationen umgehst.',
 
   // Tarot Free Page (Kostenlos-fokussiert) - SEO optimiert für "kostenlos Tarot Karten legen", "Tarotkarten legen kostenlos"
-  'tarotFree.meta.title':
-    'Kartenlegen online gratis: kostenlos mit Deutung | 4mytarot',
-  'tarotFree.meta.description':
-    'Kartenlegen online gratis und ohne Anmeldung: Tarotkarten ziehen und kostenlos mit Deutung lesen. Was gratis ist und was Premium zusätzlich bietet.',
+  'tarotFree.meta.title': 'Kartenlegen gratis: Was kostet nichts, was schon? | 4mytarot',
+  'tarotFree.meta.description': 'Was ist beim Kartenlegen auf 4mytarot gratis und was nicht? Alle kostenlosen Legungen im Überblick, dazu der ehrliche Vergleich mit Premium.',
   'tarotFree.h1': 'Kartenlegen gratis: was kostenlos ist und was Premium bietet',
   'tarotFree.intro.text': 'Die 3-Karten-Legung und die Tageskarte sind bei 4mytarot dauerhaft kostenlos, ohne Anmeldung und ohne versteckte Kosten. Hier siehst du genau, was gratis ist, was Premium zusätzlich bietet und wie du deine Karten in wenigen Schritten ziehst.',
   'tarotFree.cta.button': 'Jetzt kostenlos Tarot legen',

@@ -45,7 +45,7 @@ export interface YearlyCopy {
   method: string[]
   otherSigns: (year: number) => string
   relatedTitle: string
-  related: { retrogrades: (year: number) => [string, string]; moonCalendar: [string, string]; daily: [string, string]; profile: (sign: string) => [string, string] }
+  related: { retrogrades: (year: number) => [string, string]; moonCalendar: [string, string]; daily: [string, string]; yearCard: (year: number) => [string, string]; profile: (sign: string) => [string, string] }
   backToHub: (year: number) => string
   hubCta: (year: number) => string
   planets: Record<YearPlanet | OuterPlanet, string>
@@ -130,6 +130,7 @@ const DE: YearlyCopy = {
     retrogrades: (y) => [`Rückläufige Planeten ${y}`, 'Alle Rückläufigkeiten mit Uhrzeit und Grad.'],
     moonCalendar: ['Mondkalender', 'Vollmond, Neumond und Mondzeichen jedes Tages.'],
     daily: ['Horoskop heute', 'Dein Tageshoroskop mit Mondstand.'],
+    yearCard: (y) => [`Tarot-Jahreskarte ${y} berechnen`, 'Die Tarotkarte für dein Jahr, aus deinem Geburtstag.'],
     profile: (s) => [`Sternzeichen ${s}`, 'Eigenschaften, Liebe und Beruf.'],
   },
   backToHub: (y) => `Alle Sternzeichen ${y}`,
@@ -237,6 +238,7 @@ const EN: YearlyCopy = {
     retrogrades: (y) => [`Retrograde planets ${y}`, 'Every retrograde with its time and degree.'],
     moonCalendar: ['Moon calendar', 'Full moon, new moon and the Moon’s sign for every day.'],
     daily: ['Horoscope today', 'Your daily horoscope with the position of the Moon.'],
+    yearCard: (y) => [`Tarot year card ${y} calculator`, 'The tarot card for your year, worked out from your birthday.'],
     profile: (s) => [`${s} zodiac sign`, 'Traits, love and career.'],
   },
   backToHub: (y) => `All signs in ${y}`,
@@ -314,6 +316,7 @@ const FR: YearlyCopy = {
     retrogrades: (y) => [`Planètes rétrogrades ${y}`, 'Toutes les rétrogradations avec l’heure et le degré.'],
     moonCalendar: ['Calendrier lunaire', 'Pleine lune, nouvelle lune et signe de la Lune pour chaque jour.'],
     daily: ['Horoscope du jour', 'Ton horoscope quotidien avec la position de la Lune.'],
+    yearCard: (y) => [`Carte de l’année ${y} au tarot`, 'La carte de tarot de ton année, calculée d’après ton anniversaire.'],
     profile: (s) => [`Signe ${s}`, 'Caractère, amour et travail.'],
   },
   backToHub: (y) => `Tous les signes en ${y}`,
@@ -395,6 +398,7 @@ const IT: YearlyCopy = {
     retrogrades: (y) => [`Pianeti retrogradi ${y}`, 'Tutte le retrogradazioni con ora e grado.'],
     moonCalendar: ['Calendario lunare', 'Luna piena, luna nuova e segno della Luna per ogni giorno.'],
     daily: ['Oroscopo di oggi', 'Il tuo oroscopo del giorno con la posizione della Luna.'],
+    yearCard: (y) => [`Carta dell’anno dei tarocchi ${y}`, 'La carta dei tarocchi per il tuo anno, calcolata dal compleanno.'],
     profile: (s) => [`Segno ${s}`, 'Carattere, amore e lavoro.'],
   },
   backToHub: (y) => `Tutti i segni nel ${y}`,
@@ -473,6 +477,7 @@ const ES: YearlyCopy = {
     retrogrades: (y) => [`Planetas retrógrados ${y}`, 'Todas las retrogradaciones con hora y grado.'],
     moonCalendar: ['Calendario lunar', 'Luna llena, luna nueva y el signo de la Luna de cada día.'],
     daily: ['Horóscopo de hoy', 'Tu horóscopo diario con la posición de la Luna.'],
+    yearCard: (y) => [`Carta del año del tarot ${y}`, 'La carta del tarot para tu año, calculada con tu cumpleaños.'],
     profile: (s) => [`Signo ${s}`, 'Carácter, amor y trabajo.'],
   },
   backToHub: (y) => `Todos los signos en ${y}`,
@@ -552,6 +557,7 @@ const TR: YearlyCopy = {
     retrogrades: (y) => [`Retro gezegenler ${y}`, 'Tüm retrolar saati ve derecesiyle.'],
     moonCalendar: ['Ay takvimi', 'Dolunay, yeni ay ve her günün Ay burcu.'],
     daily: ['Günlük burç yorumu', 'Ay’ın konumuyla günlük burç yorumun.'],
+    yearCard: (y) => [`Tarot yıl kartı ${y} hesaplama`, 'Doğum gününden hesaplanan, yılına eşlik eden tarot kartı.'],
     profile: (s) => [`${s} burcu`, 'Özellikler, aşk ve kariyer.'],
   },
   backToHub: (y) => `${y} yılında tüm burçlar`,

@@ -3,8 +3,8 @@ import { spreadsIt } from './spreads/it'
 export const it = {
   'astroChart.generateAnalysis': 'Genera analisi',
   // Meta - CTR-ottimizzato (Phase 4 enhanced with CTAs)
-  'meta.title': 'Tarocchi gratis online: estrai le tue carte | 4mytarot',
-  'meta.description': 'Tarocchi gratis online: estrai le carte su amore, lavoro o una decisione e leggi subito il significato. Tutte le 78 carte, anonimo e senza registrazione.',
+  'meta.title': 'Tarocchi, carta del giorno e oroscopo | 4mytarot',
+  'meta.description': 'Tarocchi, carta del giorno e oroscopo in un solo posto: estrai le carte, leggi i 78 significati, calcola la carta dell’anno e l’ascendente. Anonimo.',
 
   // Page-specific Meta - CTR-ottimizzato (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
@@ -117,7 +117,7 @@ export const it = {
 
   // Hero - Ottimizzato per conversione
   'hero.badge': 'Gratis e anonimo',
-  'hero.h1': 'Tarocchi gratis online',
+  'hero.h1': 'Tarocchi, carta del giorno e oroscopo',
   'hero.title': 'Hai una domanda.',
   'hero.titleHighlight': 'Estrai la tua carta.',
   'hero.subtitle':
@@ -7349,11 +7349,10 @@ export const it = {
     'Oroscopo della salute per {sign}: energia, vitalità e consigli di benessere ispirati alle stelle. Vivi in modo consapevole.',
 
   // Tarot Online Landing Page - SEO ottimizzato "Estrarre Carte dei Tarocchi", "Estrazione Tarocchi"
-  'tarotOnline.meta.title': 'Tarocchi online: come funziona la lettura | 4mytarot',
-  'tarotOnline.meta.description': 'Come funziona una lettura dei tarocchi online: fai la tua domanda, scegli una stesa, estrai le carte e leggi l’interpretazione. Con tutte le 78 carte.',
-  'tarotOnline.h1': 'Come funziona una lettura dei tarocchi online',
-  'tarotOnline.intro.text': 'Come funziona una lettura dei tarocchi online? Formuli la tua domanda, scegli una stesa ed estrai le carte; l’interpretazione appare subito sullo schermo. Qui trovi ogni passaggio, le stese che puoi scegliere e cosa distingue una lettura online da una di persona.',
-  'tarotOnline.cta.button': 'Estrai le carte dei tarocchi gratis',
+  'tarotOnline.meta.title': 'Lettura tarocchi online gratis: estrai le carte | 4mytarot',
+  'tarotOnline.meta.description': 'Lettura tarocchi online gratis e senza registrazione: estrai tre carte direttamente in questa pagina e leggi subito il significato. Con tutte le 78 carte.',
+  'tarotOnline.h1': 'Lettura tarocchi online gratis',
+  'tarotOnline.intro.text': 'Pensa alla tua domanda ed estrai tre carte. Vedi subito che cosa significano: gratis e senza registrazione.',
   'tarotOnline.whyOnline.title': 'Perché estrarre le carte dei tarocchi online?',
   'tarotOnline.whyOnline.intro':
     'Estrarre le carte dei tarocchi online ti dà chiarezza in poco tempo, proprio quando ne hai bisogno. Una lettura senza attese, senza appuntamenti e al tuo ritmo.',
@@ -7366,7 +7365,7 @@ export const it = {
   'tarotOnline.whatIsTarot.subtitle': 'Una breve spiegazione dei tarocchi',
   'tarotOnline.whatIsTarot.text':
     "I tarocchi sono un mazzo di 78 carte simboliche, usato da secoli anche per la riflessione personale. Le loro immagini e i loro archetipi ti aiutano a vedere la tua situazione con più chiarezza. Se vuoi imparare a leggere i tarocchi, la nostra piattaforma è il punto di partenza ideale.",
-  'tarotOnline.howItWorks.title': 'Come funzionano i tarocchi online',
+  'tarotOnline.howItWorks.title': 'Come funziona una lettura dei tarocchi online',
   'tarotOnline.howItWorks.step1.title': 'Scegli una stesa',
   'tarotOnline.howItWorks.step1.description':
     'Ad esempio carta del giorno, amore o sì o no',
@@ -7382,16 +7381,18 @@ export const it = {
   'tarotOnline.whyUs.text':
     'Su 4mytarot.com ricevi letture dei tarocchi chiare e comprensibili, senza misteri. Puoi iniziare subito, senza registrazione, e ricevere spunti intuitivi che ti aiutano davvero.',
   'tarotOnline.faq.title': 'Domande frequenti sui tarocchi online',
-  'tarotOnline.faq.serious.question': 'I tarocchi online sono affidabili?',
-  'tarotOnline.faq.serious.answer':
-    "I tarocchi online servono per l'autoriflessione e possono aiutarti a trovare nuove prospettive.",
-  'tarotOnline.faq.frequency.question':
-    'Quanto spesso posso fare una lettura dei tarocchi?',
-  'tarotOnline.faq.frequency.answer':
-    "Tutte le volte che vuoi: l'importante è prendersi il tempo per l'interpretazione.",
+  'tarotOnline.faq.free.question': 'La lettura dei tarocchi online è davvero gratis?',
+  'tarotOnline.faq.free.answer': 'Sì. Estrarre tre carte in questa pagina, la lettura a 3 carte per la tua domanda e la carta del giorno non costano nulla. Sono a pagamento solo altre stese, come la Croce Celtica, e le analisi aggiuntive, ed è sempre indicato prima.',
+  'tarotOnline.faq.signup.question': 'Posso estrarre le carte senza registrazione?',
+  'tarotOnline.faq.signup.answer': 'Sì. Non servono né un account né un indirizzo e-mail. Confermi solo una volta di avere almeno 18 anni. Un account serve solo se vuoi salvare le tue letture (Premium).',
+  'tarotOnline.faq.count.question': 'Quante carte dei tarocchi devo estrarre?',
+  'tarotOnline.faq.count.answer': 'Per iniziare ne bastano tre: passato, presente e futuro. Una sola carta va bene per un breve spunto del giorno, cinque o dieci per una domanda con molti aspetti, per esempio la Croce Celtica. Più carte rendono la lettura più lunga, non più precisa.',
+  'tarotOnline.faq.serious.question': 'I tarocchi online sono attendibili?',
+  'tarotOnline.faq.serious.answer': 'Le carte vengono estratte a caso, online come da un mazzo mescolato a mano. Non predicono il futuro, e non ci sono prove scientifiche che possano farlo. Possono però darti un’immagine e una domanda su cui riflettere. Se una lettura ti rispecchia, lo decidi tu.',
+  'tarotOnline.faq.frequency.question': 'Quanto spesso posso fare una lettura dei tarocchi?',
+  'tarotOnline.faq.frequency.answer': 'Tutte le volte che vuoi, non c’è limite. Per la stessa domanda conviene però aspettare qualche giorno: chi estrae di nuovo subito di solito cerca solo una risposta più gradita. Per ogni giorno c’è la carta del giorno.',
   'tarotOnline.faq.benefit.question': 'A cosa serve una lettura dei tarocchi?',
-  'tarotOnline.faq.benefit.answer':
-    'I tarocchi possono darti chiarezza, orientamento e nuovi impulsi.',
+  'tarotOnline.faq.benefit.answer': 'Una lettura può aiutarti a mettere ordine nei pensieri e a guardare una situazione da un altro lato, che si tratti di amore, lavoro o di una decisione.',
   'tarotOnline.finalCta.text':
     'Sei a un punto di svolta o cerchi chiarezza? Estrai ora le tue carte dei tarocchi: semplice, gratis e immediato.',
   'tarotOnline.finalCta.button': 'Inizia la lettura dei tarocchi online',
@@ -7460,7 +7461,7 @@ export const it = {
   'tarotOnline.whatIsTarot.minorArcanaDesc': 'Situazioni quotidiane',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'In soli 4 semplici passi',
+  'tarotOnline.howItWorks.intro': 'In alto estrai le carte direttamente in questa pagina. Nella lettura completa scrivi anche la tua domanda e scegli una stesa; l’interpretazione appare anche lì subito sullo schermo.',
 
   // Tarot Online - Comparison Section
   'tarotOnline.comparison.title': 'Tarocchi online o tradizionali?',

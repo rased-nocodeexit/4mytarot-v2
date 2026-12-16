@@ -7,7 +7,7 @@
 import { isLocale } from '@/routes/locales'
 import { DECK_SIZE } from './logic'
 import { isMessageGroup, type MessageGroup } from './messages'
-import { cardTexts, toolMessages, type CardText } from './server'
+import { cardTexts, quickCards, toolMessages, type CardText, type QuickCard } from './server'
 
 export async function fetchToolMessages(locale: string, group: MessageGroup) {
   if (!isLocale(locale) || !isMessageGroup(group)) throw new Error('Bad request')
@@ -23,4 +23,10 @@ export async function fetchCardTexts(locale: string, ids: number[]): Promise<Car
     ids.every((id) => Number.isInteger(id) && id >= 0 && id < DECK_SIZE)
   if (!isLocale(locale) || !valid) throw new Error('Bad request')
   return cardTexts(locale, ids)
+}
+
+/** The instant three-card draw of the "tarot online" page. */
+export async function drawQuickCards(locale: string): Promise<QuickCard[]> {
+  if (!isLocale(locale)) throw new Error('Bad request')
+  return quickCards(locale)
 }

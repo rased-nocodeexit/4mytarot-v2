@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { defaultYearCardYear, universalYearCard, yearCard } from './yearCard'
+import { defaultYearCardYear, possibleYearCards, universalYearCard, yearCard, yearCardSteps } from './yearCard'
 
 describe('yearCard', () => {
   it('adds day, month and year, then takes the digit sum', () => {
@@ -38,6 +38,34 @@ describe('yearCard', () => {
     expect(() => yearCard(5, 13, 2027)).toThrow(RangeError)
     expect(() => yearCard(1.5, 1, 2027)).toThrow(RangeError)
     expect(() => yearCard(1, 1, 0)).toThrow(RangeError)
+  })
+})
+
+describe('yearCardSteps', () => {
+  it('writes out the calculation of yearCard()', () => {
+    expect(yearCardSteps(14, 3, 2027)).toBe('14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10')
+    expect(yearCardSteps(2, 1, 1975)).toBe('2 + 1 + 1975 = 1978 → 1 + 9 + 7 + 8 = 25 → 2 + 5 = 7')
+  })
+})
+
+describe('possibleYearCards', () => {
+  it('lists exactly the cards that some birthday gives in that year, with all its day + month sums', () => {
+    for (const year of [2026, 2027, 2028, 2029]) {
+      const expected = new Map<number, Set<number>>()
+      for (let month = 1; month <= 12; month++)
+        for (let day = 1; day <= 31; day++) {
+          if (new Date(Date.UTC(2000, month - 1, day)).getUTCMonth() !== month - 1) continue
+          const id = yearCard(day, month, year)
+          expected.set(id, (expected.get(id) ?? new Set()).add(day + month))
+        }
+      const got = possibleYearCards(year)
+      expect([...got.keys()].sort((a, b) => a - b)).toEqual([...expected.keys()].sort((a, b) => a - b))
+      for (const [id, sums] of got) expect(sums).toEqual([...expected.get(id)!].sort((a, b) => a - b))
+    }
+  })
+
+  it('gives the thirteen cards 5 to 17 in 2027', () => {
+    expect([...possibleYearCards(2027).keys()].sort((a, b) => a - b)).toEqual([5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17])
   })
 })
 

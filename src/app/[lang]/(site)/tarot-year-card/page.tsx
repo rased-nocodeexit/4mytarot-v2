@@ -10,7 +10,7 @@ import { notFound } from 'next/navigation'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { YEAR_CARD_COPY, fillYearCard } from '@core/data/yearCardContent'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
-import { universalYearCard } from '@core/utils/yearCard'
+import { possibleYearCards, universalYearCard, yearCard, yearCardSteps } from '@core/utils/yearCard'
 import { cardDirectory, currentYearCardYear } from '@/features/reading/server'
 import { EntertainmentDisclaimer, ToolCta, ToolLinks } from '@/features/reading/ToolContent'
 import { FaqBlock, ToolStage } from '@/features/reading/ui'
@@ -60,8 +60,22 @@ export default async function YearCardPage(props: Props) {
   const copy = YEAR_CARD_COPY[locale]
   const fill = (text: string, card?: string) => fillYearCard(text, { year, card })
   const universal = universalYearCard(year)
+  const possible = possibleYearCards(year)
+  // The worked example (birthday on 14 March) and the facts of the year, all computed.
+  const facts = {
+    year,
+    steps: yearCardSteps(14, 3, year),
+    card: names[yearCard(14, 3, year)],
+    count: possible.size,
+    cards: new Intl.ListFormat(locale, { type: 'conjunction' }).format([...possible.keys()].sort((a, b) => a - b).map((id) => names[id])),
+    min: year + 2,
+    max: year + 43,
+  }
+  const anyOf = new Intl.ListFormat(locale, { type: 'disjunction' })
   const url = href(locale, { key: 'yearCard' })
-  const faq = copy.faq.map((f) => ({ question: fill(f.q), answer: fill(f.a) }))
+  /** "Jahreskarte 16: Der Turm"; The Fool is the 22 of the calculation and the 0 of the deck. */
+  const cardHeading = (id: number) => fillYearCard(copy.cardHeading, { year, n: id === 0 ? '22 (0)' : id, card: names[id] })
+  const faq = copy.faq.map((f) => ({ question: fillYearCard(f.q, facts), answer: fillYearCard(f.a, facts) }))
 
   return (
     <div className="overflow-x-clip">
@@ -73,9 +87,9 @@ export default async function YearCardPage(props: Props) {
           ]}
         />
         {/* The Hermit, The Wheel of Fortune, The World: a year turning full circle. */}
-        <PageHeader title={fill(copy.h1)} intro={copy.lead} art={<CardFan ids={[9, 10, 21]} />} artOnMobile={false} className="pb-8 sm:pb-12" />
+        <PageHeader title={fill(copy.h1)} intro={fill(copy.lead)} art={<CardFan ids={[9, 10, 21]} />} artOnMobile={false} className="min-h-0 pb-5 pt-3 sm:pb-10 sm:pt-8" />
 
-        <ToolStage aria-label={fill(copy.h1)} footer={<EntertainmentDisclaimer locale={locale} />}>
+        <ToolStage bodyClassName="px-4 py-5 sm:px-10 sm:py-10" aria-label={fill(copy.h1)} footer={<EntertainmentDisclaimer locale={locale} />}>
           <YearCardTool
             defaultYear={year}
             names={MAJOR_IDS.map((id) => names[id])}
@@ -98,7 +112,7 @@ export default async function YearCardPage(props: Props) {
               <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-xl bg-surface-raised text-accent shadow-[var(--shadow-card)]">
                 <Calculator className="size-5" />
               </span>
-              <span className="pt-1.5">{copy.example}</span>
+              <span className="pt-1.5">{fillYearCard(copy.example, facts)}</span>
             </p>
           </div>
         </section>
@@ -131,13 +145,23 @@ export default async function YearCardPage(props: Props) {
           </div>
         </section>
 
-        <PageSection id="year-card-themes" title={copy.listTitle} intro={copy.listIntro}>
+        <PageSection
+          id="year-card-themes"
+          title={copy.listTitle}
+          intro={
+            <>
+              <p>{copy.listIntro}</p>
+              <p className="mt-3">{fillYearCard(copy.listYear, facts)}</p>
+            </>
+          }
+        >
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {MAJOR_IDS.map((id) => (
               <li
                 key={id}
+                id={`${id}`}
                 className={cn(
-                  'group relative flex gap-4 rounded-3xl bg-surface-raised p-3 pr-5 shadow-[var(--shadow-card)] ring-1 ring-line',
+                  'group relative flex scroll-mt-28 gap-4 rounded-3xl bg-surface-raised p-3 pr-5 shadow-[var(--shadow-card)] ring-1 ring-line',
                   liftClass,
                   id === universal && 'bg-accent-soft/60 ring-2 ring-accent',
                   // 22 tiles: the last one sits centred under the three columns.
@@ -151,13 +175,16 @@ export default async function YearCardPage(props: Props) {
                   <h3 className="mb-1 font-serif text-[1.15rem] font-[450] leading-tight text-ink">
                     {lexicon[id] ? (
                       <Link href={lexicon[id]!} className="text-ink no-underline after:absolute after:inset-0 after:rounded-3xl group-hover:text-accent">
-                        {names[id]}
+                        {cardHeading(id)}
                       </Link>
                     ) : (
-                      names[id]
+                      cardHeading(id)
                     )}
                   </h3>
                   <p className="text-sm leading-relaxed text-ink-muted">{copy.themes[id]}</p>
+                  <p className={cn('mt-1.5 text-xs font-semibold leading-relaxed', possible.has(id) ? 'text-accent' : 'text-ink-muted')}>
+                    {possible.has(id) ? fillYearCard(copy.sums, { year, sums: anyOf.format(possible.get(id)!.map(String)) }) : fill(copy.notInYear)}
+                  </p>
                 </span>
               </li>
             ))}

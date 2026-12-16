@@ -70,7 +70,8 @@ export default async function HomePage(props: Props) {
 
   return (
     <I18nProvider locale={locale} messages={messages}>
-      <style href="home-keyframes" precedence="default">
+      {/* React de-duplicates by href and writes it into the HTML: a URN, so crawlers do not take it for a relative URL. */}
+      <style href="urn:4mytarot:home-keyframes" precedence="default">
         {KEYFRAMES}
       </style>
 

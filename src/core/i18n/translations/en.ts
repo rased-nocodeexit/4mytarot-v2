@@ -3,8 +3,8 @@ import { spreadsEn } from './spreads/en'
 export const en = {
   'astroChart.generateAnalysis': 'Generate Analysis',
   // Meta - CTR-optimized (Phase 4 enhanced with CTAs)
-  'meta.title': 'Free Tarot Reading Online – Draw Your Cards | 4mytarot',
-  'meta.description': 'Free tarot reading online: draw cards for love, career or a decision and read the meaning instantly. All 78 cards, anonymous, no sign-up.',
+  'meta.title': 'Tarot, Card of the Day & Horoscopes | 4mytarot',
+  'meta.description': 'Tarot, card of the day and horoscopes in one place: draw cards, look up all 78 meanings, work out your year card and rising sign. Anonymous, no sign-up.',
 
   // Page-specific Meta - CTR-optimized (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title': 'Tarot Pricing: Start Free | From €1.99 | 4mytarot',
@@ -112,7 +112,7 @@ export const en = {
 
   // Hero - Conversion-optimized
   'hero.badge': 'Free & Anonymous',
-  'hero.h1': 'Free Tarot Reading Online',
+  'hero.h1': 'Tarot, Card of the Day and Horoscopes',
   'hero.title': 'You have a question.',
   'hero.titleHighlight': 'Draw your card.',
   'hero.subtitle': 'No sign-up. Instant reading. No nonsense.',
@@ -7024,11 +7024,10 @@ export const en = {
     'Health horoscope for {sign}. Energy, vitality & wellness tips based on the stars. Live mindfully.',
 
   // Tarot Online Landing Page - SEO optimized for "Draw Tarot Cards", "Tarot Card Reading Online"
-  'tarotOnline.meta.title': 'How an Online Tarot Reading Works: Step by Step | 4mytarot',
-  'tarotOnline.meta.description': 'How online tarot works, step by step: ask your question, choose a spread, draw your cards and read the interpretation. All 78 cards, anonymous.',
-  'tarotOnline.h1': 'How an Online Tarot Reading Works',
-  'tarotOnline.intro.text': 'How does a tarot reading work online? You ask your question, choose a spread and draw your cards; the interpretation appears on screen straight away. This page walks you through each step, the spreads you can choose and how an online reading differs from one in person.',
-  'tarotOnline.cta.button': 'Draw Tarot Cards Now – Free',
+  'tarotOnline.meta.title': 'Free Online Tarot Reading: Draw Your Cards | 4mytarot',
+  'tarotOnline.meta.description': 'Free online tarot reading with no sign-up: draw three tarot cards right on the page and read what they mean straight away. With all 78 cards.',
+  'tarotOnline.h1': 'Free Online Tarot Reading',
+  'tarotOnline.intro.text': 'Think of your question and draw three tarot cards. You see what they mean right away: free and with no sign-up.',
   'tarotOnline.whyOnline.title': 'Why Draw Tarot Cards Online?',
   'tarotOnline.whyOnline.intro':
     'Drawing tarot cards online gives you quick clarity – exactly when you need it. Get a tarot card reading with no waiting and no appointment, at your own pace.',
@@ -7041,7 +7040,7 @@ export const en = {
   'tarotOnline.whatIsTarot.subtitle': 'A brief tarot explanation',
   'tarotOnline.whatIsTarot.text':
     'Tarot is a card system with 78 symbolic cards that has been used for self-reflection for centuries. Its images and archetypes help you see your current life situation more clearly. If you want to learn to read tarot, our platform is the perfect place to start.',
-  'tarotOnline.howItWorks.title': 'How Your Online Tarot Works',
+  'tarotOnline.howItWorks.title': 'How an online tarot reading works',
   'tarotOnline.howItWorks.step1.title': 'Choose a spread',
   'tarotOnline.howItWorks.step1.description':
     'e.g. daily card, love or yes or no',
@@ -7055,16 +7054,19 @@ export const en = {
   'tarotOnline.whyUs.title': 'Why Tarot Online at 4mytarot.com?',
   'tarotOnline.whyUs.text':
     'At 4mytarot.com you get clear, easy-to-understand tarot readings – no hocus-pocus. You can start right away, without signing up, and get intuitive insights that genuinely help.',
-  'tarotOnline.faq.title': 'Common Questions About Online Tarot',
-  'tarotOnline.faq.serious.question': 'Is online tarot legitimate?',
-  'tarotOnline.faq.serious.answer':
-    'Online tarot is a tool for self-reflection and can help you gain new perspectives.',
+  'tarotOnline.faq.title': 'Common questions about online tarot',
+  'tarotOnline.faq.free.question': 'Is the online tarot reading really free?',
+  'tarotOnline.faq.free.answer': 'Yes. Drawing three cards on this page, the 3-card reading for your own question and the card of the day cost nothing. Only further spreads such as the Celtic Cross and extra analysis are paid, and that is always stated beforehand.',
+  'tarotOnline.faq.signup.question': 'Can I draw tarot cards without signing up?',
+  'tarotOnline.faq.signup.answer': 'Yes. You need no account and no email address. You only confirm once that you are at least 18. You only need an account if you want to save your readings (Premium).',
+  'tarotOnline.faq.count.question': 'How many tarot cards should I draw?',
+  'tarotOnline.faq.count.answer': 'Three are enough to start with: past, present and future. One card is fine for a short daily prompt, and five or ten cards suit a question with many sides, for example the Celtic Cross. More cards make a reading longer, not more accurate.',
+  'tarotOnline.faq.serious.question': 'Can online tarot cards be accurate?',
+  'tarotOnline.faq.serious.answer': 'The cards are drawn at random, online just as with a shuffled deck. They do not predict the future, and there is no scientific evidence that they could. What they can do is give you an image and a question to think about. Whether a reading fits is for you to decide.',
   'tarotOnline.faq.frequency.question': 'How often can I do a tarot reading?',
-  'tarotOnline.faq.frequency.answer':
-    'As often as you like – the important thing is to take time for the interpretation.',
+  'tarotOnline.faq.frequency.answer': 'As often as you like, there is no limit. For the same question it is worth waiting a few days, though: drawing again at once usually means looking for a nicer answer. For every day there is the card of the day.',
   'tarotOnline.faq.benefit.question': 'What can a tarot reading do for me?',
-  'tarotOnline.faq.benefit.answer':
-    'Tarot can give you clarity, guidance and fresh inspiration.',
+  'tarotOnline.faq.benefit.answer': 'A reading can help you sort your thoughts and look at a situation from another side, whether it is about love, work or a decision.',
   'tarotOnline.finalCta.text':
     'Are you at a turning point or seeking clarity? Draw your tarot cards now – simple, free and direct.',
   'tarotOnline.finalCta.button': 'Start Tarot Reading Online',
@@ -7134,7 +7136,7 @@ export const en = {
   'tarotOnline.whatIsTarot.minorArcanaDesc': 'Everyday Situations',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'In Just 4 Simple Steps',
+  'tarotOnline.howItWorks.intro': 'At the top you draw your cards right on this page. In the full reading you also write down your question and choose a spread; the interpretation appears on screen straight away too.',
 
   // Tarot Online - Comparison Section
   'tarotOnline.comparison.title': 'Online Tarot vs. Traditional',
