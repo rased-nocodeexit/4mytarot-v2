@@ -56,7 +56,7 @@ Observed in Google autocomplete on 2026-11-04 (`hl=de`, mostly `gl=ch`). **Volum
 | mondkalender 2027 schweiz, vollmond 2027 schweiz | Reference | `/de/mondkalender/2027/` (new) | Not built | P2 |
 | liebestarot, tarot liebe single, tarot liebe ja nein | Tool | `/de/liebestarot/` (new) | Built, not deployed; framed as reflection, no predictions | P2 |
 
-To avoid cannibalization, each page keeps one intent: home `/de/` = free reading; `/de/tarot-legen-online/` = how online tarot works; `/de/tarot-legen-online-kostenlos/` = what is free versus Premium. The other five languages now follow the same split.
+To avoid cannibalization, each page keeps one intent (changed 2026-12-16 after Search Console showed Google prefers it for the head queries): `/de/tarot-legen-online/` = draw cards online for free (has the instant draw); home `/de/` = brand and breadth (tarot, card of the day, horoscope); `/de/legung/` = 3-card reading; `/de/tarot-legen-online-kostenlos/` = what is free versus Premium. The other five languages follow the same split.
 
 Traps: plain "jahreskarte 2027" means theme parks and transit passes, and plain "keltisches kreuz" means jewellery and tattoos. Always keep the word "tarot".
 
