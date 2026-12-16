@@ -6,12 +6,17 @@ German is the main language (https://4mytarot.com/de/). Every page has hreflang 
 
 ## Tarot tools
 
+- [Draw tarot cards online](https://4mytarot.com/de/tarot-legen-online/): pick three face-down cards and see their meaning at once, free, no sign-up ([English](https://4mytarot.com/en/tarot-reading-online/), [French](https://4mytarot.com/fr/tirage-tarot-en-ligne/), [Turkish](https://4mytarot.com/tr/online-tarot-fali/))
 - [Tarot reading by topic](https://4mytarot.com/de/legung/): three-card reading for love, career or a decision
 - [Daily tarot card](https://4mytarot.com/de/tageskarte/): one card for today, free, no sign-up
 - [Yes/no tarot](https://4mytarot.com/de/ja-nein-tarot/): one card with a yes, no or maybe tendency and the yes/no table of all 78 cards
 - [Tarot year card calculator](https://4mytarot.com/de/tarot-jahreskarte/): the year card from day and month of birth
 - [Rauhnächte](https://4mytarot.com/de/rauhnaechte/): one card and one question for each of the twelve nights around New Year (German only)
 - [Free first card](https://4mytarot.com/de/erste-karte/)
+
+- [Tarot spreads](https://4mytarot.com/de/legesysteme/): all layouts with positions, including Celtic Cross, horseshoe, chakra, Tree of Life and twelve houses
+- [New Year spread](https://4mytarot.com/de/legesysteme/neujahrslegung/): twelve cards for the months of the new year plus one for the theme ([Spanish](https://4mytarot.com/es/tiradas-de-tarot/tirada-de-ano-nuevo/), [French](https://4mytarot.com/fr/tirages-tarot/tirage-du-nouvel-an/), [Italian](https://4mytarot.com/it/stese-tarocchi/stesa-di-capodanno/), [English](https://4mytarot.com/en/tarot-spreads/new-year-spread/))
+- [Love tarot](https://4mytarot.com/de/liebestarot/)
 
 ## Card meanings
 
@@ -23,7 +28,10 @@ German is the main language (https://4mytarot.com/de/). Every page has hreflang 
 
 ## Astrology
 
-- [Horoscopes](https://4mytarot.com/de/horoskope/): daily, weekly and life-area horoscopes for the 12 signs
+- [Horoscopes](https://4mytarot.com/de/horoskope/): daily, tomorrow, weekly, monthly and life-area horoscopes for the 12 signs
+- [Yearly horoscope 2027](https://4mytarot.com/de/horoskope/2027/): every sign, from the computed positions of the planets
+- [Ascendant calculator](https://4mytarot.com/de/aszendent-berechnen/) ([French](https://4mytarot.com/fr/calcul-ascendant/))
+- [Moon calendar 2027](https://4mytarot.com/de/mondkalender/2027/) and [retrograde planets](https://4mytarot.com/de/ruecklaeufige-planeten/)
 - [Zodiac signs](https://4mytarot.com/de/sternzeichen/) and [moon signs](https://4mytarot.com/de/mondzeichen/)
 - [Chinese zodiac](https://4mytarot.com/de/chinesische-sternzeichen/) and [Chinese horoscope](https://4mytarot.com/de/chinesisches-horoskop/)
 - [Zodiac compatibility](https://4mytarot.com/de/sternzeichen-vergleich/)
