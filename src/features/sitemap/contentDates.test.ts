@@ -7,6 +7,7 @@ import { parseArticleFix } from '@core/utils/articleFixes'
 import { INDEXABLE_ARTICLE_OVERRIDES, isIndexableArticle } from '@/features/tarot-content/articleOverrides'
 import {
   CONTENT_RELEASES,
+  LEXICON_LONGTAIL_DATE,
   LONGFORM_MODIFIED,
   PENTACLES_IDS,
   SUIT_NAMES_DATE,
@@ -16,6 +17,7 @@ import {
   articlePageModified,
   codeContentModified,
   guidePageModified,
+  lexiconEntryModified,
   lexiconPageModified,
   newestDate,
 } from './contentDates'
@@ -56,6 +58,19 @@ describe('lastmod of code-based pages', () => {
   it('newestDate ignores missing values and compares by day', () => {
     expect(newestDate(undefined, '2026-02-14', null, '2026-12-09T10:00:00Z')).toBe('2026-12-09')
     expect(newestDate(undefined)).toBeUndefined()
+  })
+})
+
+describe('lexicon entries', () => {
+  it('dates every entry by the release with the new texts, unless the database row is newer', () => {
+    expect(LEXICON_LONGTAIL_DATE).toBe('2026-12-16')
+    for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) {
+      expect(lexiconEntryModified(l, 0, '2026-10-18')).toBe('2026-12-16')
+      expect(lexiconEntryModified(l, 77)).toBe('2026-12-16')
+      expect(lexiconEntryModified(l, 39, '2027-01-03T08:00:00Z')).toBe('2027-01-03')
+      // The overview and the card articles did not change with it.
+      expect(codeContentModified({ key: 'lexicon' }, l) < LEXICON_LONGTAIL_DATE).toBe(true)
+    }
   })
 })
 

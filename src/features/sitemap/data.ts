@@ -16,7 +16,7 @@ import { href, type Route } from '@/routes/registry'
 import { isIndexableArticle } from '@/features/tarot-content/articleOverrides'
 import { TAGS, articleFixDates } from '@/server/content'
 import { absoluteUrl } from '@/seo/site'
-import { LONGFORM_MODIFIED, articlePageModified, codeContentModified, guidePageModified, lexiconPageModified, newestDate } from './contentDates'
+import { LONGFORM_MODIFIED, articlePageModified, codeContentModified, guidePageModified, lexiconEntryModified, newestDate } from './contentDates'
 import {
   blogEntries,
   dbEntries,
@@ -107,9 +107,8 @@ async function lexiconPart(): Promise<SitemapEntry[]> {
       path: href(d.lang, { key: 'lexiconEntry', slug: d.slug }),
       isPublished: d.isPublished,
       indexable: d.indexable,
-      // The page also shows the card's Markdown deep dive (content/cards): its edits count too.
-      // Single entries changed through the code (card name, deep dive): SUIT_NAME_PAGES.
-      updatedAt: newestDate(isoDate(d.updatedAt), LONGFORM_MODIFIED.cards[d.lang], lexiconPageModified(d.lang, d.cardId))!,
+      // The page also shows texts from the code (deep dive, card tables): their releases count too.
+      updatedAt: lexiconEntryModified(d.lang, d.cardId, isoDate(d.updatedAt)),
     })),
     absoluteUrl,
   )
