@@ -437,7 +437,8 @@ export function AdminFrame({ email, locale, banner, children }: { email: string;
   return (
     <ConfirmProvider>
       <Tooltip.Provider delayDuration={150}>
-        <style href="admin-keyframes" precedence="default">
+        {/* A URN, so the value in the HTML does not look like a relative URL. */}
+        <style href="urn:4mytarot:admin-keyframes" precedence="default">
           {`@keyframes admin-expand{from{height:0}to{height:var(--radix-collapsible-content-height)}}@keyframes admin-collapse{from{height:var(--radix-collapsible-content-height)}to{height:0}}`}
         </style>
         <a
