@@ -22,6 +22,7 @@ export const DISCOVERY: Record<Locale, { title: string; lexiconTitle: string; gu
 
 export type ToolKey =
   | 'reading'
+  | 'tarotOnline'
   | 'firstCard'
   | 'dailyCard'
   | 'yesNo'
@@ -50,6 +51,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     rauhnaechte: 'Rauhnächte',
     desc: {
       reading: 'Wähle Lebensbereich und Legesystem und erhalte eine ausführliche Deutung.',
+      tarotOnline: 'Drei Karten direkt ziehen und sofort ihre Bedeutung lesen, ohne Anmeldung.',
       firstCard: 'Ziehe eine Karte zu deiner Frage – kostenlos und ohne Anmeldung.',
       dailyCard: 'Deine Karte für heute als Impuls für den Tag.',
       yesNo: 'Eine klare Tendenz zu deiner Ja-Nein-Frage.',
@@ -70,6 +72,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     rauhnaechte: 'The Twelve Nights (Rauhnächte)',
     desc: {
       reading: 'Choose a life area and a spread and get a detailed interpretation.',
+      tarotOnline: 'Draw three cards straight away and read what they mean, no sign-up.',
       firstCard: 'Draw one card for your question – free, no sign-up.',
       dailyCard: 'Your card for today – something to reflect on as your day unfolds.',
       yesNo: 'A clear leaning toward yes or no for your question.',
@@ -90,6 +93,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     rauhnaechte: 'Las doce noches (Rauhnächte)',
     desc: {
       reading: 'Elige un ámbito de tu vida y una tirada, y recibe una interpretación detallada.',
+      tarotOnline: 'Saca tres cartas directamente y lee al momento su significado, sin registro.',
       firstCard: 'Saca una carta para tu pregunta: gratis y sin registro.',
       dailyCard: 'Tu carta de hoy, una inspiración para tu día.',
       yesNo: 'Una tendencia clara para tu pregunta de sí o no.',
@@ -110,6 +114,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     rauhnaechte: 'Le dodici notti (Rauhnächte)',
     desc: {
       reading: 'Scegli un ambito di vita e una stesa e ricevi un’interpretazione dettagliata.',
+      tarotOnline: 'Estrai subito tre carte e leggi il loro significato, senza registrazione.',
       firstCard: 'Pesca una carta per la tua domanda: gratis e senza registrazione.',
       dailyCard: 'La tua carta di oggi come spunto per la giornata.',
       yesNo: 'Una tendenza chiara per la tua domanda sì o no.',
@@ -130,6 +135,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     rauhnaechte: 'Les douze nuits (Rauhnächte)',
     desc: {
       reading: 'Choisis un domaine de ta vie et un tirage, puis reçois une interprétation détaillée.',
+      tarotOnline: 'Tire trois cartes directement et lis aussitôt leur signification, sans inscription.',
       firstCard: 'Tire une carte pour ta question – gratuit et sans inscription.',
       dailyCard: 'Ta carte du jour, une inspiration pour bien commencer la journée.',
       yesNo: 'Une tendance claire pour ta question fermée : oui ou non.',
@@ -150,6 +156,7 @@ export const TOOLS: Record<Locale, ToolTexts> = {
     rauhnaechte: 'On İki Gece (Rauhnächte)',
     desc: {
       reading: 'Bir yaşam alanı ve açılım seç, ayrıntılı bir yorum al.',
+      tarotOnline: 'Hemen üç kart çek ve anlamlarını oku, kayıt olmadan.',
       firstCard: 'Sorduğun soru için bir kart çek – ücretsiz, üye olmadan.',
       dailyCard: 'Güne ilhamla başlaman için günün kartı.',
       yesNo: 'Evet ya da hayır sorularına net bir eğilim.',

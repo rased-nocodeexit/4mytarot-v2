@@ -3,8 +3,8 @@ import { spreadsFr } from './spreads/fr'
 export const fr = {
   'astroChart.generateAnalysis': "Générer l'analyse",
   // Meta - CTR-optimisé (Phase 4 enhanced with CTAs)
-  'meta.title': 'Tirage tarot gratuit en ligne | 4mytarot',
-  'meta.description': 'Tirage de tarot gratuit en ligne : tire tes cartes pour l’amour, le travail ou une décision et lis aussitôt leur signification. 78 cartes, anonyme.',
+  'meta.title': 'Tarot, carte du jour et horoscope | 4mytarot',
+  'meta.description': 'Tarot, carte du jour et horoscope au même endroit : tire des cartes, lis les 78 significations, calcule ta carte de l’année et ton ascendant. Anonyme.',
 
   // Page-specific Meta - CTR-optimisé (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
@@ -115,7 +115,7 @@ export const fr = {
 
   // Hero - Optimisé pour conversion
   'hero.badge': 'Gratuit et anonyme',
-  'hero.h1': 'Tirage de tarot gratuit en ligne',
+  'hero.h1': 'Tarot, carte du jour et horoscope',
   'hero.title': 'Tu as une question ?',
   'hero.titleHighlight': 'Tire ta carte.',
   'hero.subtitle':
@@ -7094,11 +7094,10 @@ export const fr = {
     'Horoscope santé pour {sign} : énergie, vitalité et conseils bien-être inspirés par les astres. Pour vivre en pleine conscience.',
 
   // Tarot Online Landing Page - SEO optimisé "Tirage de Cartes de Tarot", "Tirer les Cartes"
-  'tarotOnline.meta.title': 'Tarot en ligne : comment se déroule un tirage | 4mytarot',
-  'tarotOnline.meta.description': 'Comment se déroule un tirage de tarot en ligne : pose ta question, choisis un tirage, tire tes cartes et lis l’interprétation. Avec les 78 cartes.',
-  'tarotOnline.h1': 'Comment fonctionne un tirage de tarot en ligne',
-  'tarotOnline.intro.text': 'Comment se déroule un tirage de tarot en ligne ? Tu formules ta question, tu choisis un tirage et tu tires tes cartes ; l’interprétation s’affiche aussitôt à l’écran. Cette page t’explique chaque étape, les tirages possibles et ce qui distingue un tirage en ligne d’une séance en personne.',
-  'tarotOnline.cta.button': 'Tirer les cartes gratuitement',
+  'tarotOnline.meta.title': 'Tirage tarot gratuit en ligne : tire tes cartes | 4mytarot',
+  'tarotOnline.meta.description': 'Tirage tarot gratuit en ligne et sans inscription : tire trois cartes directement sur la page et lis aussitôt leur signification. Avec les 78 cartes.',
+  'tarotOnline.h1': 'Tirage tarot gratuit en ligne',
+  'tarotOnline.intro.text': 'Pense à ta question et tire trois cartes. Tu vois aussitôt ce qu’elles signifient : c’est gratuit et sans inscription.',
   'tarotOnline.whyOnline.title': 'Pourquoi tirer les cartes en ligne ?',
   'tarotOnline.whyOnline.intro':
     "Tirer les cartes en ligne t'apporte rapidement de la clarté, au moment précis où tu en as besoin. Sans attente, sans rendez-vous, à ton rythme.",
@@ -7115,7 +7114,7 @@ export const fr = {
   'tarotOnline.whatIsTarot.subtitle': 'Le tarot en quelques mots',
   'tarotOnline.whatIsTarot.text':
     "Le tarot est un jeu de 78 cartes symboliques utilisé depuis des siècles pour l'introspection. Ses images et ses archétypes t'aident à voir ta situation plus clairement. Si tu veux apprendre à lire le tarot, notre plateforme est le point de départ idéal.",
-  'tarotOnline.howItWorks.title': 'Comment fonctionne ton tarot en ligne',
+  'tarotOnline.howItWorks.title': 'Comment fonctionne un tirage de tarot en ligne',
   'tarotOnline.howItWorks.step1.title': 'Choisis un tirage',
   'tarotOnline.howItWorks.step1.description':
     'Par exemple carte du jour, amour ou oui ou non',
@@ -7131,16 +7130,18 @@ export const fr = {
   'tarotOnline.whyUs.text':
     "Chez 4mytarot.com, tu obtiens des interprétations de tarot claires et compréhensibles, sans mystère inutile. Tu peux commencer tout de suite, sans inscription, et recevoir des pistes de réflexion qui t'aident vraiment.",
   'tarotOnline.faq.title': 'Questions fréquentes sur le tarot en ligne',
-  'tarotOnline.faq.serious.question': 'Le tarot en ligne est-il sérieux ?',
-  'tarotOnline.faq.serious.answer':
-    "Le tarot en ligne sert à l'introspection et peut t'aider à découvrir de nouvelles perspectives.",
-  'tarotOnline.faq.frequency.question':
-    'Combien de fois puis-je faire un tirage de tarot ?',
-  'tarotOnline.faq.frequency.answer':
-    "Aussi souvent que tu le souhaites – l'important est de prendre le temps de l'interprétation.",
+  'tarotOnline.faq.free.question': 'Le tirage de tarot en ligne est-il vraiment gratuit ?',
+  'tarotOnline.faq.free.answer': 'Oui. Tirer trois cartes sur cette page, le tirage à 3 cartes pour ta question et la carte du jour ne coûtent rien. Seuls d’autres tirages, comme la croix celtique, et les analyses supplémentaires sont payants, et c’est toujours indiqué avant.',
+  'tarotOnline.faq.signup.question': 'Puis-je tirer les cartes sans inscription ?',
+  'tarotOnline.faq.signup.answer': 'Oui. Tu n’as besoin ni de compte ni d’adresse e-mail. Tu confirmes seulement une fois que tu as au moins 18 ans. Un compte n’est nécessaire que si tu veux enregistrer tes tirages (Premium).',
+  'tarotOnline.faq.count.question': 'Combien de cartes faut-il tirer ?',
+  'tarotOnline.faq.count.answer': 'Pour commencer, trois suffisent : passé, présent et futur. Une seule carte convient pour une courte idée du jour, et cinq ou dix cartes pour une question à plusieurs facettes, par exemple la croix celtique. Plus de cartes rendent le tirage plus long, pas plus juste.',
+  'tarotOnline.faq.serious.question': 'Un tirage de tarot en ligne est-il fiable ?',
+  'tarotOnline.faq.serious.answer': 'Les cartes sont tirées au hasard, en ligne comme avec un jeu mélangé à la main. Elles ne prédisent pas l’avenir, et aucune preuve scientifique ne montre qu’elles le pourraient. Elles peuvent en revanche te donner une image et une question à laquelle réfléchir. C’est à toi de voir si une interprétation te parle.',
+  'tarotOnline.faq.frequency.question': 'Combien de fois puis-je faire un tirage de tarot ?',
+  'tarotOnline.faq.frequency.answer': 'Aussi souvent que tu veux, il n’y a pas de limite. Pour la même question, mieux vaut attendre quelques jours : retirer tout de suite revient souvent à chercher une réponse plus agréable. Pour chaque jour, il y a la carte du jour.',
   'tarotOnline.faq.benefit.question': "Que m'apporte un tirage de tarot ?",
-  'tarotOnline.faq.benefit.answer':
-    "Le tarot peut t'apporter de la clarté, une orientation et de nouvelles pistes de réflexion.",
+  'tarotOnline.faq.benefit.answer': 'Un tirage peut t’aider à mettre de l’ordre dans tes pensées et à regarder une situation sous un autre angle, qu’il s’agisse d’amour, de travail ou d’une décision.',
   'tarotOnline.finalCta.text':
     'Tu es à un tournant ou tu cherches à y voir plus clair ? Tire tes cartes de tarot maintenant – simple, gratuit et direct.',
   'tarotOnline.finalCta.button': 'Commencer mon tirage en ligne',
@@ -7210,7 +7211,7 @@ export const fr = {
   'tarotOnline.whatIsTarot.minorArcanaDesc': 'Les situations du quotidien',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'En 4 étapes simples',
+  'tarotOnline.howItWorks.intro': 'En haut, tu tires tes cartes directement sur cette page. Dans le tirage complet, tu formules aussi ta question et tu choisis un type de tirage ; l’interprétation s’affiche là aussi aussitôt à l’écran.',
 
   // Tarot Online - Comparison Section
   'tarotOnline.comparison.title': 'Tarot en ligne ou tirage traditionnel ?',

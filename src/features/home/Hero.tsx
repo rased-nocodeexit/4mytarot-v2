@@ -4,7 +4,7 @@
  * card floats on the right in front of a glowing core and turns to a new card every few
  * seconds, an armillary of gold rings turns around it, and a galaxy of smaller cards circles
  * through the whole scene. On the left, clear of the cards behind a veil of the page colour:
- * the gold overline, a very large serif h1 with the page's search term, the slogan line (CMS
+ * the gold overline, a very large serif h1 that names the site's breadth, the slogan line (CMS
  * hero title, its last words italic in gold foil), one sentence, the foil button and a quiet second button. (The trust line "100 % digital ·
  * anonym · keine Wahrsagerei" was removed at the client's request, December 2026.) The site header is transparent over this scene.
  *
@@ -55,9 +55,10 @@ export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; c
 
           <div className="text-center lg:text-left">
             <Overline className="mx-auto lg:mx-0">{t('hero.badge')}</Overline>
-            {/* The h1 carries the page's search term (hero.h1, fixed in code). The CMS hero title +
-                highlight (admin: Pages → Home) is the slogan line under it, so an admin edit can
-                never take the keyword out of the h1. */}
+            {/* The h1 names what the site offers (hero.h1, fixed in code): tarot, card of the day,
+                horoscopes. "Free online tarot reading" belongs to the tarotOnline page. The CMS hero
+                title + highlight (admin: Pages → Home) is the slogan line under it, so an admin
+                edit can never take the keywords out of the h1. */}
             <h1 id="home-title" className="mt-7 hyphens-auto text-[2.75rem] leading-[1] tracking-[-0.02em] text-ink sm:text-[4rem] lg:text-[4.5rem] xl:text-[5.25rem]">
               {t('hero.h1')}
             </h1>
@@ -67,8 +68,9 @@ export function Hero({ t, locale, cms }: { t: Translator['t']; locale: Locale; c
             <p className="mx-auto mt-5 max-w-xl whitespace-pre-line text-lg leading-relaxed text-ink-muted sm:text-[1.2rem] lg:mx-0">{cms.heroSubtitle ?? t('hero.subtitle')}</p>
             <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
               <Cta href={href(locale, { key: 'firstCard' })}>{plain(t('hero.cta'))}</Cta>
-              <ButtonLink href={href(locale, { key: 'reading' })} size="lg" variant="outline">
-                {t('nav.reading')}
+              {/* The page for the head searches, linked with its own words ("Tarotkarten online legen – kostenlos"). */}
+              <ButtonLink href={href(locale, { key: 'tarotOnline' })} size="lg" variant="outline" className="h-auto min-h-12 py-2.5 text-center leading-snug">
+                {t('tarotOnline.h1')}
               </ButtonLink>
             </div>
           </div>

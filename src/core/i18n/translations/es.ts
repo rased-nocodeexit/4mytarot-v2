@@ -3,8 +3,8 @@ import { spreadsEs } from './spreads/es'
 export const es = {
   'astroChart.generateAnalysis': 'Generar análisis',
   // Meta - CTR-optimizado (Phase 4 enhanced with CTAs)
-  'meta.title': 'Tarot gratis online: tirada de cartas al instante | 4mytarot',
-  'meta.description': 'Tarot gratis online: saca tus cartas sobre amor, trabajo o una decisión y lee su significado al instante. Las 78 cartas, anónimo y sin registro.',
+  'meta.title': 'Tarot, carta del día y horóscopo | 4mytarot',
+  'meta.description': 'Tarot, carta del día y horóscopo en un solo lugar: saca cartas, consulta los 78 significados y calcula tu carta del año y tu ascendente. Sin registro.',
 
   // Page-specific Meta - CTR-optimizado (Phase 4 enhanced with CTAs)
   'pricesPage.meta.title':
@@ -114,7 +114,7 @@ export const es = {
 
   // Hero - Optimizado para conversión
   'hero.badge': 'Gratis y anónimo',
-  'hero.h1': 'Tarot gratis online',
+  'hero.h1': 'Tarot, carta del día y horóscopo',
   'hero.title': 'Tienes una pregunta.',
   'hero.titleHighlight': 'Saca tu carta.',
   'hero.subtitle': 'Sin registro. Interpretación instantánea. Sin trucos.',
@@ -7109,11 +7109,10 @@ export const es = {
     'Horóscopo de salud de {sign}: energía, vitalidad y consejos de bienestar inspirados en los astros. Vive con más conciencia.',
 
   // Tarot Online Landing Page - SEO optimizado para "Tirada de Cartas de Tarot", "Sacar Cartas de Tarot"
-  'tarotOnline.meta.title': 'Cómo funciona el tarot online: paso a paso | 4mytarot',
-  'tarotOnline.meta.description': 'Cómo funciona una tirada de tarot online: haz tu pregunta, elige una tirada, saca tus cartas y lee la interpretación. Con las 78 cartas, anónimo.',
-  'tarotOnline.h1': 'Cómo funciona una tirada de tarot online',
-  'tarotOnline.intro.text': '¿Cómo funciona una tirada de tarot online? Formulas tu pregunta, eliges una tirada y sacas tus cartas; la interpretación aparece al momento en la pantalla. Aquí te explicamos cada paso, las tiradas que puedes elegir y en qué se diferencia una lectura online de una presencial.',
-  'tarotOnline.cta.button': 'Sacar cartas de tarot gratis',
+  'tarotOnline.meta.title': 'Tirada de tarot gratis online: saca tus cartas | 4mytarot',
+  'tarotOnline.meta.description': 'Tirada de tarot gratis online y sin registro: saca tres cartas en esta misma página y lee al momento lo que significan. Con las 78 cartas del tarot.',
+  'tarotOnline.h1': 'Tirada de tarot gratis online',
+  'tarotOnline.intro.text': 'Piensa en tu pregunta y saca tres cartas. Verás al momento lo que significan: gratis y sin registro.',
   'tarotOnline.whyOnline.title': '¿Por qué sacar las cartas del tarot online?',
   'tarotOnline.whyOnline.intro':
     'Sacar las cartas del tarot online te da claridad rápidamente, justo cuando la necesitas. Sin esperas, sin citas y a tu ritmo.',
@@ -7127,7 +7126,7 @@ export const es = {
   'tarotOnline.whatIsTarot.subtitle': 'Una breve explicación del tarot',
   'tarotOnline.whatIsTarot.text':
     'El tarot es un sistema de 78 cartas simbólicas que se usa desde hace siglos para la autorreflexión. Sus imágenes y arquetipos te ayudan a ver tu situación con más claridad. Si quieres aprender a leer el tarot, nuestra plataforma es el punto de partida perfecto.',
-  'tarotOnline.howItWorks.title': 'Cómo funciona tu tarot online',
+  'tarotOnline.howItWorks.title': 'Cómo funciona una tirada de tarot online',
   'tarotOnline.howItWorks.step1.title': 'Elige una tirada',
   'tarotOnline.howItWorks.step1.description':
     'Por ejemplo, la carta del día, el amor o sí o no',
@@ -7142,16 +7141,18 @@ export const es = {
   'tarotOnline.whyUs.text':
     'En 4mytarot.com obtienes lecturas de tarot claras y comprensibles, sin misterios. Puedes empezar al momento, sin registrarte, y recibir ideas intuitivas que de verdad te ayudan.',
   'tarotOnline.faq.title': 'Preguntas frecuentes sobre el tarot online',
-  'tarotOnline.faq.serious.question': '¿El tarot online es fiable?',
-  'tarotOnline.faq.serious.answer':
-    'El tarot online sirve para la autorreflexión y puede ayudarte a ver las cosas desde nuevas perspectivas.',
-  'tarotOnline.faq.frequency.question':
-    '¿Con qué frecuencia puedo hacer una tirada de tarot?',
-  'tarotOnline.faq.frequency.answer':
-    'Tantas veces como quieras; lo importante es que te tomes tiempo para la interpretación.',
+  'tarotOnline.faq.free.question': '¿La tirada de tarot online es gratis de verdad?',
+  'tarotOnline.faq.free.answer': 'Sí. Sacar tres cartas en esta página, la tirada de 3 cartas para tu pregunta y la carta del día no cuestan nada. Solo son de pago otras tiradas, como la Cruz Celta, y los análisis adicionales, y siempre se indica antes.',
+  'tarotOnline.faq.signup.question': '¿Puedo tirar las cartas sin registrarme?',
+  'tarotOnline.faq.signup.answer': 'Sí. No necesitas cuenta ni correo electrónico. Solo confirmas una vez que tienes al menos 18 años. Solo necesitas una cuenta si quieres guardar tus lecturas (Premium).',
+  'tarotOnline.faq.count.question': '¿Cuántas cartas del tarot debo sacar?',
+  'tarotOnline.faq.count.answer': 'Para empezar bastan tres: pasado, presente y futuro. Una sola carta va bien para una idea breve del día, y cinco o diez encajan con una pregunta con muchos matices, por ejemplo la Cruz Celta. Más cartas hacen la lectura más larga, no más exacta.',
+  'tarotOnline.faq.serious.question': '¿El tarot online acierta?',
+  'tarotOnline.faq.serious.answer': 'Las cartas salen al azar, igual online que al barajar a mano. No predicen el futuro, y no hay pruebas científicas de que puedan hacerlo. Lo que sí pueden hacer es darte una imagen y una pregunta sobre la que pensar. Si una lectura encaja contigo, lo decides tú.',
+  'tarotOnline.faq.frequency.question': '¿Con qué frecuencia puedo hacer una tirada de tarot?',
+  'tarotOnline.faq.frequency.answer': 'Tantas veces como quieras, no hay límite. Para la misma pregunta conviene esperar unos días: quien repite enseguida suele buscar solo una respuesta más agradable. Para cada día tienes la carta del día.',
   'tarotOnline.faq.benefit.question': '¿Qué me aporta una tirada de tarot?',
-  'tarotOnline.faq.benefit.answer':
-    'El tarot puede darte claridad, orientación e ideas nuevas.',
+  'tarotOnline.faq.benefit.answer': 'Una tirada puede ayudarte a ordenar tus ideas y a mirar una situación desde otro lado, ya sea sobre el amor, el trabajo o una decisión.',
   'tarotOnline.finalCta.text':
     '¿Estás en un momento decisivo o buscas claridad? Saca tus cartas de tarot ahora: fácil, gratis y directo.',
   'tarotOnline.finalCta.button': 'Iniciar tirada de tarot online',
@@ -7221,7 +7222,7 @@ export const es = {
   'tarotOnline.whatIsTarot.minorArcanaDesc': 'Situaciones cotidianas',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'En solo 4 sencillos pasos',
+  'tarotOnline.howItWorks.intro': 'Arriba sacas tus cartas en esta misma página. En la lectura completa también escribes tu pregunta y eliges una tirada; la interpretación aparece igualmente al momento en la pantalla.',
 
   // Tarot Online - Comparison Section
   'tarotOnline.comparison.title': 'Tarot online frente a tradicional',

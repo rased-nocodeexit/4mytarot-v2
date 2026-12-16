@@ -1,27 +1,36 @@
-/** Landing page "Tarot legen online" (v1 pages/TarotLegenOnline.tsx), fully server-rendered. */
+/**
+ * Landing page for the head searches ("tarot online legen", "free online tarot reading" …): the
+ * instant three-card draw at the top (./QuickDrawTool.client), everything else server-rendered
+ * (v1 pages/TarotLegenOnline.tsx).
+ */
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Check, Clock, Crown, Gift, Shield, Smartphone, Sparkles, X, Zap, type LucideIcon } from 'lucide-react'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { loadCards } from '@/features/cards/server'
 import { CardPreview, Steps, howToSchema } from '@/features/reading/Landing'
+import { QUICK_DRAW_KEYS } from '@/features/reading/messages'
+import { QUICK_DRAW_COPY } from '@/features/reading/quickDrawCopy'
+import { QuickDrawTool } from '@/features/reading/QuickDrawTool.client'
 import { withoutBrand } from '@/features/reading/server'
-import { FaqBlock, TONE, type Tone } from '@/features/reading/ui'
-import { getTranslator } from '@/i18n/server'
+import { EntertainmentDisclaimer } from '@/features/reading/ToolContent'
+import { FaqBlock, TONE, ToolStage, type Tone } from '@/features/reading/ui'
+import { I18nProvider } from '@/i18n/client'
+import { getTranslator, pickMessages } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { JsonLd, faqPage, webApplication } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
-import { CardArt, CardFan, CtaPanel, PageHeader, PageSection, h2Class, h3Class, overlineClass, panelClass } from '@/ui/page'
+import { CardArt, CtaPanel, PageHeader, PageSection, h2Class, h3Class, overlineClass, panelClass } from '@/ui/page'
 import { Badge, ButtonLink, Container } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
 import { ContextLinks } from '@/features/links/ContextLinks'
 
 type Props = PageProps<'/[lang]/tarot-reading-online'>
 
-const FAQ = ['serious', 'frequency', 'benefit', 'spreads', 'experience', 'others'] as const
+const FAQ = ['free', 'signup', 'count', 'serious', 'frequency', 'benefit', 'spreads', 'experience', 'others'] as const
 const BENEFITS: { key: string; icon: LucideIcon; tone: Tone }[] = [
   { key: 'available', icon: Clock, tone: 'accent' },
   { key: 'device', icon: Smartphone, tone: 'accent' },
@@ -53,7 +62,8 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function TarotOnlinePage(props: Props) {
   const locale = await resolveLocale(props)
-  const [{ t }, cards] = await Promise.all([getTranslator(locale), loadCards(locale)])
+  const [{ t }, cards, messages] = await Promise.all([getTranslator(locale), loadCards(locale), pickMessages(locale, QUICK_DRAW_KEYS)])
+  const draw = QUICK_DRAW_COPY[locale]
   const url = href(locale, { key: 'tarotOnline' })
   const reading = href(locale, { key: 'reading' })
   const premium = href(locale, { key: 'premium' })
@@ -76,20 +86,28 @@ export default async function TarotOnlinePage(props: Props) {
           ]}
         />
 
-        {/* The Hermit, The High Priestess, The Hierophant: the teachers of the deck. */}
+        {/* Compact, without artwork: the cards to draw belong on the first screen, also on a phone. */}
         <PageHeader
           title={t('tarotOnline.h1')}
           intro={t('tarotOnline.intro.text')}
-          actions={
-            <ButtonLink href={reading} size="lg">
-              <Sparkles className="size-5" aria-hidden />
-              {t('tarotOnline.cta.button')}
-            </ButtonLink>
-          }
-          art={<CardFan ids={[9, 2, 5]} />}
+          align="center"
+          className="min-h-0 border-b-0 pb-5 pt-3 sm:pb-8 sm:pt-8"
+          titleClassName="text-balance text-[2.1rem] leading-[1.04] sm:text-[3.4rem] lg:text-[4rem]"
         />
 
-        <PageSection id="benefits" title={t('tarotOnline.benefits.title')} intro={t('tarotOnline.benefits.subtitle')} className="pt-4 sm:pt-6">
+        <ToolStage aria-label={draw.label} bodyClassName="px-3 py-5 sm:px-10 sm:py-9" footer={<EntertainmentDisclaimer locale={locale} />}>
+          <I18nProvider locale={locale} messages={messages}>
+            {/* No <Suspense> around it: React would stream the fan into a hidden block at the end of the
+                HTML and swap it in by script, so it would not be in place on the first paint. */}
+            <QuickDrawTool locale={locale} copy={draw} readingHref={reading} />
+          </I18nProvider>
+        </ToolStage>
+
+        <PageSection id="how-it-works" title={t('tarotOnline.howItWorks.title')} intro={t('tarotOnline.howItWorks.intro')}>
+          <Steps steps={steps} connector />
+        </PageSection>
+
+        <PageSection id="benefits" title={t('tarotOnline.benefits.title')} intro={t('tarotOnline.benefits.subtitle')}>
           <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {BENEFITS.map(({ key, icon: Icon, tone }, i) => (
               <li
@@ -220,10 +238,6 @@ export default async function TarotOnlinePage(props: Props) {
           </dl>
           <p className="mt-8 max-w-2xl font-serif text-xl leading-snug text-ink">{t('tarotOnline.stats.tagline')}</p>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-muted">{t('tarotOnline.stats.stylesNote')}</p>
-        </PageSection>
-
-        <PageSection id="how-it-works" title={t('tarotOnline.howItWorks.title')} intro={t('tarotOnline.howItWorks.intro')}>
-          <Steps steps={steps} connector />
         </PageSection>
 
         <PageSection id="comparison" title={t('tarotOnline.comparison.title')} intro={t('tarotOnline.comparison.subtitle')} className="pt-0 sm:pt-2">

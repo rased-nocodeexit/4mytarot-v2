@@ -10,7 +10,7 @@ describe('pageTitle', () => {
 
   it('drops the suffix when the title would pass 60 characters, and never cuts words', () => {
     expect(TITLE_MAX).toBe(60)
-    const fits = 'Tarot online gratis: Karten legen kostenlos | 4mytarot'
+    const fits = 'Tarot online legen: kostenlos & ohne Anmeldung | 4mytarot'
     expect(pageTitle(fits)).toBe(fits)
     // The longer .com suffix pushed this one over; the short form fits.
     expect(pageTitle('Horoscope argent Bélier : finances et prospérité | 4mytarot.com')).toBe('Horoscope argent Bélier : finances et prospérité | 4mytarot')

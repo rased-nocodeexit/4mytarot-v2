@@ -1,13 +1,14 @@
 /**
  * Contextual internal links with descriptive anchors (SEO audit 2026-12-14, H1 and H2):
  *   - "free": the five pages around free tarot, each with its own intent, so they point at each
- *     other with words that say which question each answers (home = free tarot online,
- *     reading = 3 cards, first card = one card, tarot online = how it works, tarot free = what
- *     is free) instead of all chasing "free tarot reading";
+ *     other with words that say which question each answers (tarot online = the head term "free
+ *     online tarot reading" with the instant draw, reading = 3 cards on your topic, first card =
+ *     one card, tarot free = what is free, home = the whole site) instead of all chasing one query;
  *   - "tools": the calculators and tools that had almost no in-content links (ascendant, life
  *     path number, moon calendar of the year, yes/no tarot, birth card, year card).
  * Server-rendered, all six languages; one section per set, the current page left out.
  */
+import { currentYearCardYear } from '@/features/reading/server'
 import { CALENDAR_YEAR_MAX, CALENDAR_YEAR_MIN } from '@/routes/calendar'
 import type { Locale } from '@/routes/locales'
 import { hrefOrNull, type Route } from '@/routes/registry'
@@ -27,15 +28,18 @@ interface Copy {
   tools: Record<ToolKey, Entry>
 }
 
-/** {year} in an anchor is the year the site currently features (the newest yearly horoscope). */
+/**
+ * {year} in an anchor: for the moon calendar the year the site currently features (the newest
+ * yearly horoscope), for the year card the year that page is about (currentYearCardYear).
+ */
 const COPY: Record<Locale, Copy> = {
   de: {
     freeTitle: 'Kostenlos Tarot legen: welche Seite passt zu deiner Frage?',
     free: {
-      home: ['Tarot Karten legen – kostenlos online', 'Der Einstieg: Thema wählen, Karten ziehen, Deutung lesen.'],
+      home: ['Tarot, Tageskarte und Horoskop', 'Die Startseite mit allen Tarot- und Astro-Tools.'],
       reading: ['Tarot mit 3 Karten legen', 'Die Legung zu Liebe, Beruf oder einer Entscheidung.'],
       firstCard: ['Eine Tarot Karte ziehen', 'Eine Karte, eine Botschaft: der schnellste Start.'],
-      tarotOnline: ['So funktioniert Tarot legen online', 'Ablauf, Legesysteme und der Unterschied zur Sitzung vor Ort.'],
+      tarotOnline: ['Tarotkarten online legen – kostenlos', 'Drei Karten ziehen und sofort die Bedeutung lesen, ohne Anmeldung.'],
       tarotFree: ['Was beim Kartenlegen gratis ist', 'Das kostenlose Angebot und Premium im Vergleich.'],
     },
     toolsTitle: 'Tarot- und Astro-Rechner',
@@ -45,16 +49,16 @@ const COPY: Record<Locale, Copy> = {
       moonYear: ['Mondkalender {year}', 'Alle Vollmonde, Neumonde und Finsternisse des Jahres.'],
       yesNo: ['Ja-Nein-Tarot', 'Eine Karte als Tendenz zu deiner Ja-Nein-Frage.'],
       birthCard: ['Tarot-Geburtskarte berechnen', 'Persönlichkeits- und Seelenkarte aus deinem Geburtsdatum.'],
-      yearCard: ['Tarot-Jahreskarte berechnen', 'Die Karte, die dein Jahr begleitet, aus deinem Geburtstag.'],
+      yearCard: ['Tarot-Jahreskarte {year} berechnen', 'Die Karte, die dein Jahr begleitet, aus deinem Geburtstag.'],
     },
   },
   en: {
     freeTitle: 'Free tarot: which page fits your question?',
     free: {
-      home: ['Free tarot reading online', 'The starting point: pick a topic, draw your cards, read the meaning.'],
+      home: ['Tarot, card of the day and horoscopes', 'The home page with every tarot and astrology tool.'],
       reading: ['3 card tarot reading', 'A spread for love, career or a decision.'],
       firstCard: ['Pull one tarot card', 'One card, one message: the quickest start.'],
-      tarotOnline: ['How an online tarot reading works', 'The steps, the spreads and how it differs from a reading in person.'],
+      tarotOnline: ['Free online tarot reading', 'Draw three cards and read their meaning right away, no sign-up.'],
       tarotFree: ['What is free on 4mytarot', 'The free readings and what Premium adds.'],
     },
     toolsTitle: 'Tarot and astrology calculators',
@@ -64,16 +68,16 @@ const COPY: Record<Locale, Copy> = {
       moonYear: ['Moon calendar {year}', 'Every full moon, new moon and eclipse of the year.'],
       yesNo: ['Yes or no tarot', 'One card as a leaning for your yes-or-no question.'],
       birthCard: ['Tarot birth card calculator', 'Your personality and soul card from your birth date.'],
-      yearCard: ['Tarot year card calculator', 'The card that accompanies your year, from your birthday.'],
+      yearCard: ['Tarot year card {year} calculator', 'The card that accompanies your year, from your birthday.'],
     },
   },
   es: {
     freeTitle: 'Tarot gratis: ¿qué página encaja con tu pregunta?',
     free: {
-      home: ['Tarot gratis online', 'El punto de partida: elige un tema, saca tus cartas y lee su significado.'],
+      home: ['Tarot, carta del día y horóscopo', 'La página de inicio con todas las herramientas de tarot y astrología.'],
       reading: ['Tarot gratis de 3 cartas', 'Una tirada para el amor, el trabajo o una decisión.'],
       firstCard: ['Sacar una carta del tarot', 'Una carta, un mensaje: el comienzo más rápido.'],
-      tarotOnline: ['Cómo funciona el tarot online', 'Los pasos, las tiradas y la diferencia con una lectura presencial.'],
+      tarotOnline: ['Tirada de tarot gratis online', 'Saca tres cartas y lee al momento su significado, sin registro.'],
       tarotFree: ['Qué es gratis en 4mytarot', 'Las lecturas gratuitas y lo que añade Premium.'],
     },
     toolsTitle: 'Calculadoras de tarot y astrología',
@@ -83,16 +87,16 @@ const COPY: Record<Locale, Copy> = {
       moonYear: ['Calendario lunar {year}', 'Todas las lunas llenas, lunas nuevas y eclipses del año.'],
       yesNo: ['Tarot sí o no', 'Una carta como tendencia para tu pregunta de sí o no.'],
       birthCard: ['Carta de nacimiento del tarot', 'Tu carta de personalidad y de alma según tu fecha de nacimiento.'],
-      yearCard: ['Carta del año del tarot', 'La carta que acompaña tu año, calculada con tu cumpleaños.'],
+      yearCard: ['Carta del año del tarot {year}', 'La carta que acompaña tu año, calculada con tu cumpleaños.'],
     },
   },
   fr: {
     freeTitle: 'Tarot gratuit : quelle page pour ta question ?',
     free: {
-      home: ['Tirage de tarot gratuit en ligne', 'Le point de départ : choisis un thème, tire tes cartes, lis leur signification.'],
+      home: ['Tarot, carte du jour et horoscope', 'La page d’accueil avec tous les outils de tarot et d’astrologie.'],
       reading: ['Tirage tarot gratuit en 3 cartes', 'Un tirage pour l’amour, le travail ou une décision.'],
       firstCard: ['Tirer une carte de tarot', 'Une carte, un message : le départ le plus rapide.'],
-      tarotOnline: ['Comment fonctionne le tarot en ligne', 'Les étapes, les tirages et la différence avec une séance en personne.'],
+      tarotOnline: ['Tirage tarot gratuit en ligne', 'Tire trois cartes et lis aussitôt leur signification, sans inscription.'],
       tarotFree: ['Ce qui est gratuit sur 4mytarot', 'Les tirages gratuits et ce que Premium ajoute.'],
     },
     toolsTitle: 'Calculateurs de tarot et d’astrologie',
@@ -102,16 +106,16 @@ const COPY: Record<Locale, Copy> = {
       moonYear: ['Calendrier lunaire {year}', 'Toutes les pleines lunes, nouvelles lunes et éclipses de l’année.'],
       yesNo: ['Tarot oui ou non', 'Une carte comme tendance pour ta question oui ou non.'],
       birthCard: ['Carte de naissance du tarot', 'Ta carte de personnalité et d’âme selon ta date de naissance.'],
-      yearCard: ['Carte de l’année au tarot', 'La carte qui accompagne ton année, d’après ton anniversaire.'],
+      yearCard: ['Carte de l’année {year} au tarot', 'La carte qui accompagne ton année, d’après ton anniversaire.'],
     },
   },
   it: {
     freeTitle: 'Tarocchi gratis: quale pagina fa per la tua domanda?',
     free: {
-      home: ['Tarocchi gratis online', 'Il punto di partenza: scegli un tema, estrai le carte, leggi il significato.'],
+      home: ['Tarocchi, carta del giorno e oroscopo', 'La pagina iniziale con tutti gli strumenti di tarocchi e astrologia.'],
       reading: ['Tarocchi gratis a 3 carte', 'Una stesa per amore, lavoro o una decisione.'],
       firstCard: ['Estrarre una carta dei tarocchi', 'Una carta, un messaggio: il modo più rapido per iniziare.'],
-      tarotOnline: ['Come funzionano i tarocchi online', 'I passaggi, le stese e la differenza con una lettura di persona.'],
+      tarotOnline: ['Lettura tarocchi online gratis', 'Estrai tre carte e leggi subito il significato, senza registrazione.'],
       tarotFree: ['Cosa è gratis su 4mytarot', 'Le letture gratuite e cosa aggiunge Premium.'],
     },
     toolsTitle: 'Calcolatori di tarocchi e astrologia',
@@ -121,16 +125,16 @@ const COPY: Record<Locale, Copy> = {
       moonYear: ['Calendario lunare {year}', 'Tutte le lune piene, le lune nuove e le eclissi dell’anno.'],
       yesNo: ['Tarocchi sì o no', 'Una carta come tendenza per la tua domanda sì o no.'],
       birthCard: ['Carta di nascita dei tarocchi', 'La tua carta della personalità e dell’anima dalla data di nascita.'],
-      yearCard: ['Carta dell’anno dei tarocchi', 'La carta che accompagna il tuo anno, dal tuo compleanno.'],
+      yearCard: ['Carta dell’anno dei tarocchi {year}', 'La carta che accompagna il tuo anno, dal tuo compleanno.'],
     },
   },
   tr: {
     freeTitle: 'Ücretsiz tarot: sorun için hangi sayfa uygun?',
     free: {
-      home: ['Ücretsiz online tarot falı', 'Başlangıç noktası: bir konu seç, kartlarını çek, anlamını oku.'],
+      home: ['Tarot, günün kartı ve burç yorumları', 'Tüm tarot ve astroloji araçlarının bulunduğu ana sayfa.'],
       reading: ['3 kart tarot falı', 'Aşk, kariyer ya da bir karar için açılım.'],
       firstCard: ['Tek kart tarot çek', 'Bir kart, bir mesaj: en hızlı başlangıç.'],
-      tarotOnline: ['Online tarot falı nasıl bakılır?', 'Adımlar, açılımlar ve yüz yüze okumadan farkı.'],
+      tarotOnline: ['Ücretsiz online tarot falı bak', 'Üç kart çek ve anlamlarını hemen oku, kayıt olmadan.'],
       tarotFree: ["4mytarot'ta neler ücretsiz?", "Ücretsiz okumalar ve Premium'un ekledikleri."],
     },
     toolsTitle: 'Tarot ve astroloji hesaplayıcıları',
@@ -140,12 +144,12 @@ const COPY: Record<Locale, Copy> = {
       moonYear: ['Ay takvimi {year}', 'Yılın tüm dolunayları, yeni ayları ve tutulmaları.'],
       yesNo: ['Evet hayır tarot', 'Evet-hayır sorun için eğilimi gösteren tek kart.'],
       birthCard: ['Tarot doğum kartı hesaplama', 'Doğum tarihinden kişilik ve ruh kartın.'],
-      yearCard: ['Tarot yıl kartı hesaplama', 'Doğum gününden yılına eşlik eden kart.'],
+      yearCard: ['Tarot yıl kartı {year} hesaplama', 'Doğum gününden yılına eşlik eden kart.'],
     },
   },
 }
 
-const FREE_KEYS: FreeKey[] = ['home', 'reading', 'firstCard', 'tarotOnline', 'tarotFree']
+const FREE_KEYS: FreeKey[] = ['tarotOnline', 'reading', 'firstCard', 'tarotFree', 'home']
 const TOOL_KEYS: ToolKey[] = ['ascendant', 'lifePath', 'moonYear', 'yesNo', 'birthCard', 'yearCard']
 
 /** The year the links feature: the newest yearly horoscope (2027 from December 2026), within the calendar range. */
@@ -175,9 +179,10 @@ export interface ContextLink {
 }
 
 /** The links of one set in `locale`, without the excluded keys and without routes the language lacks. */
-export function contextLinks(locale: Locale, set: 'free' | 'tools', exclude: (FreeKey | ToolKey)[] = []): ContextLink[] {
+export async function contextLinks(locale: Locale, set: 'free' | 'tools', exclude: (FreeKey | ToolKey)[] = []): Promise<ContextLink[]> {
   const copy = COPY[locale]
   const year = featuredYear(locale)
+  const yearCardYear = await currentYearCardYear()
   const keys: (FreeKey | ToolKey)[] = set === 'free' ? FREE_KEYS : TOOL_KEYS
   const texts = (set === 'free' ? copy.free : copy.tools) as Record<string, Entry>
   return keys
@@ -186,7 +191,7 @@ export function contextLinks(locale: Locale, set: 'free' | 'tools', exclude: (Fr
       const to = hrefOrNull(locale, route(key, year))
       if (!to) return []
       const [anchor, description] = texts[key]
-      return [{ key, href: to, title: anchor.replace('{year}', String(year)), description }]
+      return [{ key, href: to, title: anchor.replace('{year}', String(key === 'yearCard' ? yearCardYear : year)), description }]
     })
 }
 
@@ -195,7 +200,7 @@ export function contextLinksTitle(locale: Locale, set: 'free' | 'tools'): string
 }
 
 /** One section of contextual links (page kit: PageSection + LinkGrid). */
-export function ContextLinks({
+export async function ContextLinks({
   locale,
   set,
   exclude,
@@ -208,7 +213,7 @@ export function ContextLinks({
   id?: string
   className?: string
 }) {
-  const items = contextLinks(locale, set, exclude)
+  const items = await contextLinks(locale, set, exclude)
   if (!items.length) return null
   return (
     <PageSection id={id ?? `${set === 'free' ? 'free-tarot' : 'tools'}-links`} title={contextLinksTitle(locale, set)} className={className}>
