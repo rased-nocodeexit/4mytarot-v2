@@ -22,9 +22,15 @@ import {
 
 describe('lastmod of code-based pages', () => {
   it('dates the homepages by their last content release, not by the old CMS date', () => {
-    expect(codeContentModified({ key: 'home' }, 'de')).toBe('2026-12-08')
-    for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'home' }, l)).toBe('2026-12-09')
-    expect(newestDate('2026-07-27', codeContentModified({ key: 'home' }, 'de'))).toBe('2026-12-08')
+    for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'home' }, l)).toBe('2026-12-16')
+    expect(newestDate('2026-07-27', codeContentModified({ key: 'home' }, 'de'))).toBe('2026-12-16')
+  })
+
+  it('dates the head-term release: the tarot online and year card pages everywhere, the free-tarot page in German only', () => {
+    for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const)
+      for (const key of ['tarotOnline', 'yearCard'] as const) expect(codeContentModified({ key }, l)).toBe('2026-12-16')
+    expect(codeContentModified({ key: 'tarotFree' }, 'de')).toBe('2026-12-16')
+    expect(codeContentModified({ key: 'tarotFree' }, 'en')).toBe('2026-12-09')
   })
 
   it('never goes below the v2 launch and is not "today" for untouched pages', () => {
