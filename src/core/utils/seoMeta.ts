@@ -12,6 +12,7 @@
  */
 import type { Language } from '../i18n/types'
 import type { CardContext } from './cardLinks'
+import { cardNumeral } from './cardNumerals'
 import { looksGerman } from './looksGerman'
 
 /** Google shows roughly 60 characters of a title and 155–160 of a description. */
@@ -108,8 +109,27 @@ export function cardWithAlias(language: Language, card: string, cardId?: number)
   return alias && !card.includes(alias) ? `${card} (${alias})` : card
 }
 
-/** The longest lexicon title variant that fits TITLE_MAX (with the search alias of the card, if any). */
+/**
+ * Titles of the cards Two to Ten: always the name, its digit form and the meaning word, then as
+ * much of the promise as fits ("Vier der Kelche (4 Kelche) Tarot Bedeutung: umgekehrt, Liebe").
+ */
+const NUMERAL_TITLES: Record<Language, { base: string; tails: string[] }> = {
+  de: { base: ' Tarot Bedeutung', tails: [': umgekehrt & Liebe', ': umgekehrt, Liebe', ': umgekehrt', ''] },
+  en: { base: ' Tarot Meaning', tails: [': Reversed & Love', ': Reversed, Love', ': Reversed', ''] },
+  es: { base: ' tarot: significado', tails: [', invertida y amor', ' e invertida', ' y amor', ''] },
+  it: { base: ' tarocchi: significato', tails: [', rovesciata e amore', ' e amore', ''] },
+  fr: { base: ' tarot : signification', tails: [", à l'envers, amour", ' et amour', ''] },
+  tr: { base: ' Tarot Anlamı', tails: [': Ters ve Aşk', ': Ters, Aşk', ': Ters', ''] },
+}
+
+/** The longest lexicon title variant that fits TITLE_MAX (with the digit form or the search alias of the card, if any). */
 export function lexiconTitle(language: Language, card: string, cardId?: number): string {
+  const numeral = cardId === undefined ? null : cardNumeral(language, cardId)
+  if (numeral) {
+    const { base, tails } = NUMERAL_TITLES[language]
+    const title = tails.map((tail) => `${card} (${numeral})${base}${tail}`).find((v) => v.length <= TITLE_MAX)
+    if (title) return title
+  }
   const name = cardWithAlias(language, card, cardId)
   const variants = [...LEXICON_TITLES[language].map((f) => f(name)), ...(name === card ? [] : LEXICON_TITLES[language].map((f) => f(card)))]
   return variants.find((v) => v.length <= TITLE_MAX) ?? variants[variants.length - 1]
@@ -127,11 +147,12 @@ export const MEANING_WORD: Record<Language, string> = {
 
 /**
  * A hand-written title (the deep dive's front matter) is kept when it already has the meaning
- * word (and the search alias of the card, if it has one) and fits; otherwise the template above is used.
+ * word (and the digit form or the search alias of the card, if it has one) and fits; otherwise the
+ * template above is used.
  */
 export function lexiconTitleFor(language: Language, card: string, cardId: number, written?: string | null): string {
   const w = written?.replace(/\s+/g, ' ').trim()
-  const alias = CARD_ALIASES[language]?.[cardId]
+  const alias = cardNumeral(language, cardId) ?? CARD_ALIASES[language]?.[cardId]
   const fits = !!w && w.length <= TITLE_MAX && w.toLowerCase().includes(MEANING_WORD[language].toLowerCase())
   if (fits && (!alias || w.includes(alias))) return w
   return lexiconTitle(language, card, cardId)

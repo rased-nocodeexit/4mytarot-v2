@@ -36,7 +36,8 @@ describe('seoMeta', () => {
 
   it('names the card the way people search for it', () => {
     expect(lexiconTitle('tr', 'Deli', 0)).toBe('Deli (Joker) Tarot Kartı Anlamı: Ters, Aşk, Evet Hayır')
-    expect(lexiconTitle('en', 'Three of Swords', 52)).toBe('Three of Swords Tarot Meaning: Reversed, Love & Yes or No')
+    expect(lexiconTitle('en', 'Three of Swords', 52)).toBe('Three of Swords (3 of Swords) Tarot Meaning: Reversed & Love')
+    expect(lexiconTitle('en', 'King of Pentacles', 77)).toBe('King of Pentacles Tarot Meaning: Reversed, Love & Yes or No')
     expect(lexiconTitle('es', 'El Loco', 0)).toBe('El Loco tarot: significado, invertida, amor y sí o no')
   })
 
@@ -48,6 +49,8 @@ describe('seoMeta', () => {
       'The Fool Tarot Card Meaning: Reversed, Love & Yes or No'
     )
     expect(lexiconTitleFor('fr', 'Le Mat', 0, null)).toContain('signification')
+    // Two to Ten: a written title without the digit form gives way to the template.
+    expect(lexiconTitleFor('de', 'Vier der Kelche', 39, 'Vier der Kelche Tarot Bedeutung: umgekehrt & Liebe')).toBe('Vier der Kelche (4 Kelche) Tarot Bedeutung: umgekehrt, Liebe')
     expect(lexiconTitleFor('tr', 'Deli', 0, 'Deli Kartı: Ters Anlamı, Aşk, Duygular ve Evet/Hayır')).toBe('Deli (Joker) Tarot Kartı Anlamı: Ters, Aşk, Evet Hayır')
   })
 
