@@ -103,22 +103,23 @@ export function CookieConsent({ privacyHref }: { privacyHref: string }) {
       aria-modal="false"
       aria-labelledby="consent-title"
       className={cn(
-        'fixed inset-x-3 bottom-3 isolate z-50 mx-auto max-h-[calc(100dvh-1.5rem)] max-w-xl overflow-y-auto rounded-3xl bg-surface-raised/95 p-5 shadow-[var(--shadow-float)] ring-1 ring-line backdrop-blur-xl sm:inset-x-6 sm:bottom-6 sm:p-6',
+        'fixed inset-x-3 bottom-3 isolate z-50 mx-auto max-h-[calc(100dvh-1.5rem)] max-w-xl overflow-y-auto rounded-3xl bg-surface-raised/95 p-4 shadow-[var(--shadow-float)] ring-1 ring-line backdrop-blur-xl sm:inset-x-6 sm:bottom-6 sm:p-6',
         open === null && 'hidden [[data-consent=none]_&]:block',
       )}
     >
       <div aria-hidden className="lumen-aurora pointer-events-none absolute inset-x-0 top-0 -z-10 h-28 opacity-40 blur-2xl" />
       <div className="flex items-start gap-4">
-        <span aria-hidden className="grid size-11 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent">
+        <span aria-hidden className="hidden size-11 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent sm:grid">
           <Cookie className="size-5" strokeWidth={1.9} />
         </span>
         <div className="min-w-0">
-          <p id="consent-title" className="font-serif text-[1.45rem] font-[450] leading-tight tracking-[-0.01em] text-ink">
+          <p id="consent-title" className="font-serif text-[1.15rem] font-[450] leading-tight tracking-[-0.01em] text-ink sm:text-[1.45rem]">
             {t('cookies.title')}
           </p>
-          {/* v1's subtitle under the title. */}
-          <p className="mt-0.5 text-[0.8rem] font-medium text-accent">{t('cookies.subtitle')}</p>
-          <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
+          {/* v1's subtitle under the title. Phones get the compact banner (no icon, no subtitle), so it
+              leaves the card draw of the landing pages in view. */}
+          <p className="mt-0.5 hidden text-[0.8rem] font-medium text-accent sm:block">{t('cookies.subtitle')}</p>
+          <p className="mt-1 text-[0.8rem] leading-snug text-ink-muted sm:mt-1.5 sm:text-sm sm:leading-relaxed">
             {t('cookies.description')}{' '}
             <Link href={privacyHref} className="font-semibold text-link underline decoration-accent/40 underline-offset-2 hover:decoration-accent">
               {t('cookies.privacyLink')}
@@ -164,7 +165,7 @@ export function CookieConsent({ privacyHref }: { privacyHref: string }) {
           </label>
         </fieldset>
       ) : null}
-      <div className="mt-5 grid gap-2 sm:flex sm:flex-wrap sm:items-center">
+      <div className="mt-3 grid grid-cols-2 gap-2 sm:mt-5 sm:flex sm:flex-wrap sm:items-center">
         <button type="button" className={buttonClass('primary', 'md', 'sm:order-1')} onClick={() => decide(true, true)}>
           {t('cookies.acceptAll')}
         </button>
@@ -172,11 +173,11 @@ export function CookieConsent({ privacyHref }: { privacyHref: string }) {
           {t('cookies.rejectAll')}
         </button>
         {custom ? (
-          <button type="button" className={buttonClass('ghost', 'md', 'sm:order-3 sm:ml-auto')} onClick={() => decide(analytics, marketing)}>
+          <button type="button" className={buttonClass('ghost', 'md', 'col-span-2 max-sm:min-h-9 max-sm:py-1 sm:order-3 sm:ml-auto')} onClick={() => decide(analytics, marketing)}>
             {t('cookies.saveSelection')}
           </button>
         ) : (
-          <button type="button" className={buttonClass('ghost', 'md', 'sm:order-3 sm:ml-auto')} onClick={() => setCustom(true)}>
+          <button type="button" className={buttonClass('ghost', 'md', 'col-span-2 max-sm:min-h-9 max-sm:py-1 sm:order-3 sm:ml-auto')} onClick={() => setCustom(true)}>
             {t('cookies.customize')}
           </button>
         )}
