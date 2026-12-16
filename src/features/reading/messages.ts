@@ -56,6 +56,17 @@ export const DAILY_CARD_KEYS = [
   ...AGE_GATE_KEYS,
 ]
 
+export const QUICK_DRAW_KEYS = [
+  'legung.position.past',
+  'legung.position.present',
+  'legung.position.future',
+  'legung.cardBack',
+  'legung.result.reversed',
+  'common.retry',
+  'common.error',
+  ...AGE_GATE_KEYS,
+]
+
 /** Lazily fetched groups (see actions.ts). */
 export const MESSAGE_GROUPS = {
   readingResult: [

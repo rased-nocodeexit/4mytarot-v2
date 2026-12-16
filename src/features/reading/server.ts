@@ -7,7 +7,7 @@ import { getCardLinkIndex, loadCards } from '@/features/cards/server'
 import { pickMessages } from '@/i18n/server'
 import type { Locale } from '@/routes/locales'
 import { TAGS } from '@/server/content'
-import { DECK_SIZE, suitOf, type Suit } from './logic'
+import { DECK_SIZE, REVERSED_CHANCE, drawCardIds, resolveCardVariants, suitOf, type Suit } from './logic'
 import { isPremiumResultKey, MESSAGE_GROUPS, PREMIUM_RESULT_PREFIXES, type MessageGroup } from './messages'
 
 /** A lazily loaded message group (whole result text set for one language, paid texts excluded). */
@@ -54,6 +54,27 @@ export async function cardDirectory(locale: Locale): Promise<{ names: string[]; 
     names: ids.map((id) => cards.name(id)),
     lexicon: ids.map((id) => index.lexicon.get(id)?.href ?? null),
   }
+}
+
+/** One card of the instant draw: only what the result shows. */
+export interface QuickCard {
+  id: number
+  reversed: boolean
+  name: string
+  keywords: string[]
+  meaning: string
+  /** Lexicon entry; null when it is missing in this language. */
+  href: string | null
+}
+
+/** Three random cards, one text variant each. Never cached: every call is a new draw. */
+export async function quickCards(locale: Locale): Promise<QuickCard[]> {
+  const [cards, { lexicon }] = await Promise.all([loadCards(locale), cardDirectory(locale)])
+  return drawCardIds(3).map((id) => {
+    const reversed = Math.random() < REVERSED_CHANCE
+    const text = resolveCardVariants(cards.card(id))
+    return { id, reversed, name: text.name, keywords: text.keywords.slice(0, 3), meaning: reversed ? text.reversed : text.upright, href: lexicon[id] }
+  })
 }
 
 /** Today's date in Zurich as a local Date (v1 computed these in the visitor's browser). */
