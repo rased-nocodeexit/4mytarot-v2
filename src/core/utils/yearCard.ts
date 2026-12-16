@@ -28,6 +28,32 @@ export function yearCard(day: number, month: number, year: number): number {
   return n === MAJOR_ARCANA ? 0 : n
 }
 
+/** The calculation written out: "14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10". */
+export function yearCardSteps(day: number, month: number, year: number): string {
+  let n = day + month + year
+  const steps = [`${day} + ${month} + ${year} = ${n}`]
+  while (n > MAJOR_ARCANA) {
+    const next = digitSum(n)
+    steps.push(`${String(n).split('').join(' + ')} = ${next}`)
+    n = next
+  }
+  return steps.join(' → ')
+}
+
+/**
+ * The year cards that can come up in `year`, with the sums of day and month (2–43) that lead to
+ * each: day and month only move the total by 41, so a year never uses all 22 cards.
+ */
+export function possibleYearCards(year: number): Map<number, number[]> {
+  const cards = new Map<number, number[]>()
+  for (let sum = 2; sum <= 43; sum++) {
+    // Any real birthday with this sum stands for all of them (the 1st–31st of January, then December).
+    const id = sum <= 32 ? yearCard(sum - 1, 1, year) : yearCard(sum - 12, 12, year)
+    cards.set(id, [...(cards.get(id) ?? []), sum])
+  }
+  return cards
+}
+
 /** The year card of a year as a whole (digit sum of the year), e.g. 2027 → 11 Justice. */
 export function universalYearCard(year: number): number {
   if (!Number.isInteger(year) || year < 1) throw new RangeError(`not a valid year: ${year}`)

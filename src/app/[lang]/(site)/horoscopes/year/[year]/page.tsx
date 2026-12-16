@@ -133,8 +133,9 @@ export default async function YearlyHoroscopeHubPage(props: Props) {
 
       <PageSection id="related" title={copy.relatedTitle}>
         <LinkGrid
-          className="lg:grid-cols-3"
+          className="lg:grid-cols-2"
           items={[
+            { href: href(locale, { key: 'yearCard' }), title: copy.related.yearCard(year)[0], description: copy.related.yearCard(year)[1] },
             { href: href(locale, { key: 'retrogradesYear', year }), title: copy.related.retrogrades(year)[0], description: copy.related.retrogrades(year)[1] },
             { href: href(locale, { key: 'moonCalendar' }), title: copy.related.moonCalendar[0], description: copy.related.moonCalendar[1] },
             { href: href(locale, { key: 'horoscopesOverview' }), title: copy.related.daily[0], description: copy.related.daily[1] },

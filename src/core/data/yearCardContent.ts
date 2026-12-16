@@ -1,6 +1,6 @@
 /**
- * Copy of the tarot year card page (src/pages/YearCard.tsx), per language. `{year}` and
- * `{card}` are filled in at render time, so the page rolls over to the next year by itself
+ * Copy of the tarot year card page, per language. `{year}`, `{card}` and the worked example are
+ * filled in at render time, so the page rolls over to the next year by itself
  * (see defaultYearCardYear in src/utils/yearCard.ts).
  */
 import type { Language } from '../i18n/types'
@@ -18,13 +18,23 @@ export interface YearCardCopy {
   universalText: string
   howTitle: string
   how: string[]
+  /** Worked example for a birthday on 14 March. {year}, {steps} (yearCardSteps), {card}. */
   example: string
   listTitle: string
   listIntro: string
+  /** Which of the 22 cards can come up in the year (possibleYearCards). {year}, {count}. */
+  listYear: string
+  /** Heading of one card: people search "year card 16". {n}, {card}. */
+  cardHeading: string
+  /** The sums of day and month that lead to the card in the year. {year}, {sums}. */
+  sums: string
+  /** A card that cannot come up in the year. {year}. */
+  notInYear: string
   /** One sentence per Major Arcana card (index = card id 0-21): the theme of a year under it. */
   themes: string[]
   workTitle: string
   work: string[]
+  /** {year}; the first two also use {steps}, {card}, {count}, {cards}, {min} and {max}. */
   faq: { q: string; a: string }[]
 }
 
@@ -34,7 +44,7 @@ const de: YearCardCopy = {
     'Berechne deine Tarot-Jahreskarte {year} aus deinem Geburtstag: kostenlos, ohne Anmeldung. Mit Bedeutung aller 22 Jahreskarten und der Karte des Jahres {year}.',
   h1: 'Tarot-Jahreskarte {year} berechnen',
   lead:
-    'Deine Jahreskarte ist eine der 22 Großen Arkana und steht für das Thema, das dich durch das Jahr begleitet. Gib deinen Geburtstag ein – die Karte wird nicht gezogen, sondern berechnet.',
+    'Deine Jahreskarte {year} ist eine der 22 Großen Arkana und steht für das Thema, das dich durch das Jahr begleitet. Gib deinen Geburtstag ein – die Karte wird nicht gezogen, sondern berechnet.',
   form: { day: 'Tag', month: 'Monat', year: 'Jahr', submit: 'Jahreskarte berechnen' },
   result: 'Deine Jahreskarte {year}',
   again: 'Andere Person berechnen',
@@ -47,11 +57,14 @@ const de: YearCardCopy = {
     'Addiere deinen Geburtstag (Tag und Monat) zur Jahreszahl des Jahres, das dich interessiert. Das Geburtsjahr spielt keine Rolle.',
     'Bilde von der Summe die Quersumme und wiederhole das, bis die Zahl 22 oder kleiner ist. Die Zahl entspricht der Nummer einer Karte der Großen Arkana im Rider-Waite-Smith-Tarot; die 22 steht für den Narren (0).',
   ],
-  example:
-    'Beispiel: Geburtstag am 14. März, Jahr 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Das Rad des Schicksals.',
+  example: 'Beispiel für {year}: Geburtstag am 14. März → {steps} → {card}.',
   listTitle: 'Alle 22 Jahreskarten und ihr Thema',
   listIntro:
     'Jede Jahreskarte setzt einen Schwerpunkt. Sie sagt nicht voraus, was passiert, sondern lädt dich ein, ein Thema bewusst durch das Jahr zu tragen.',
+  listYear: '{year} können {count} der 22 Karten vorkommen. Bei jeder steht, welche Summe aus Tag und Monat deines Geburtstags zu ihr führt: Der 14. März ergibt zum Beispiel 14 + 3 = 17.',
+  cardHeading: 'Jahreskarte {n}: {card}',
+  sums: '{year}: Tag + Monat = {sums}',
+  notInYear: 'Kommt {year} nicht vor',
   themes: [
     'Ein Jahr des Aufbruchs: Neues ausprobieren, ohne schon alles zu wissen.',
     'Ein Jahr der Umsetzung: Du hast mehr Werkzeuge, als du denkst – jetzt kommt es darauf an, sie zu nutzen.',
@@ -84,6 +97,8 @@ const de: YearCardCopy = {
     'Ziehe zusätzlich eine Tageskarte, wenn du im Alltag einen konkreten Impuls suchst.',
   ],
   faq: [
+    { q: 'Welche Jahreskarte habe ich {year}?', a: 'Das hängt nur von Tag und Monat deines Geburtstags ab. Zähle beides zu {year} hinzu und bilde die Quersumme, bis die Zahl höchstens 22 ist. Bei einem Geburtstag am 14. März: {steps}, also {card}. Der Rechner oben zeigt dir deine Karte mit einem Klick.' },
+    { q: 'Welche Jahreskarten sind {year} möglich?', a: '{year} kommen {count} der 22 Karten vor: {cards}. Der Grund: Tag und Monat ergeben zusammen höchstens 43, die Rechnung startet also immer mit einer Zahl zwischen {min} und {max}.' },
     {
       q: 'Ist die Jahreskarte eine Vorhersage?',
       a: 'Nein. Die Jahreskarte beschreibt ein Thema, mit dem du dich im Jahr beschäftigen kannst. Was daraus wird, hängt von deinen Entscheidungen ab. Viele nutzen sie als Leitbild für das Jahr, ähnlich wie einen Vorsatz.',
@@ -107,9 +122,9 @@ const en: YearCardCopy = {
   title: 'Tarot Year Card {year} Calculator – Free & Instant',
   description:
     'Calculate your tarot year card for {year} from your birthday – free, no sign-up. With the meaning of all 22 year cards and the card of the year {year}.',
-  h1: 'Calculate your tarot year card for {year}',
+  h1: 'Tarot Year Card {year}: Calculate Yours',
   lead:
-    'Your year card is one of the 22 Major Arcana and names the theme that travels with you through the year. Enter your birthday – the card is not drawn, it is calculated.',
+    'Your {year} year card is one of the 22 Major Arcana and names the theme that travels with you through the year. Enter your birthday – the card is not drawn, it is calculated.',
   form: { day: 'Day', month: 'Month', year: 'Year', submit: 'Calculate year card' },
   result: 'Your year card for {year}',
   again: 'Calculate for someone else',
@@ -122,11 +137,14 @@ const en: YearCardCopy = {
     'Add your birthday (day and month) to the number of the year you are curious about. Your birth year does not count.',
     'Add up the digits of the result and repeat until the number is 22 or less. The result is the number of a Major Arcana card in the Rider-Waite-Smith tarot; 22 stands for The Fool (0).',
   ],
-  example:
-    'Example: birthday on 14 March, year 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Wheel of Fortune.',
+  example: 'Example for {year}: birthday on 14 March → {steps} → {card}.',
   listTitle: 'All 22 year cards and their themes',
   listIntro:
     'Each year card sets a focus. It does not predict what will happen; it invites you to carry one theme consciously through the year.',
+  listYear: 'In {year}, {count} of the 22 cards can come up. Each one shows which sum of the day and month of your birthday leads to it: 14 March, for example, gives 14 + 3 = 17.',
+  cardHeading: 'Year card {n}: {card}',
+  sums: '{year}: day + month = {sums}',
+  notInYear: 'Does not come up in {year}',
   themes: [
     'A year of setting out: trying new things before you know everything.',
     'A year of making things happen: you have more tools than you think – now use them.',
@@ -159,6 +177,8 @@ const en: YearCardCopy = {
     'Draw a card of the day as well when you want a concrete prompt for everyday life.',
   ],
   faq: [
+    { q: 'What is my tarot year card for {year}?', a: 'It depends only on the day and month of your birthday. Add both to {year}, then add up the digits until the number is 22 or less. For a birthday on 14 March: {steps}, so {card}. The calculator above shows your card in one click.' },
+    { q: 'Which year cards are possible in {year}?', a: 'In {year}, {count} of the 22 cards can come up: {cards}. The reason: day and month add up to 43 at most, so the calculation always starts with a number between {min} and {max}.' },
     {
       q: 'Is the year card a prediction?',
       a: 'No. The year card describes a theme you can work with during the year. What comes of it depends on your choices. Many people use it as a guiding theme for the year, much like a resolution.',
@@ -184,7 +204,7 @@ const es: YearCardCopy = {
     'Calcula gratis tu carta del año del tarot {year} con tu cumpleaños, sin registro. Con el significado de las 22 cartas del año y la carta general de {year}.',
   h1: 'Calcula tu carta del año del tarot {year}',
   lead:
-    'Tu carta del año es uno de los 22 Arcanos Mayores y representa el tema que te acompaña durante todo el año. Introduce tu cumpleaños: la carta no se saca al azar, se calcula.',
+    'Tu carta del año {year} es uno de los 22 Arcanos Mayores y representa el tema que te acompaña durante todo el año. Introduce tu cumpleaños: la carta no se saca al azar, se calcula.',
   form: { day: 'Día', month: 'Mes', year: 'Año', submit: 'Calcular carta del año' },
   result: 'Tu carta del año {year}',
   again: 'Calcular para otra persona',
@@ -197,11 +217,14 @@ const es: YearCardCopy = {
     'Suma tu cumpleaños (día y mes) al número del año que te interesa. Tu año de nacimiento no cuenta.',
     'Suma las cifras del resultado y repite hasta que el número sea 22 o menor. Ese número corresponde a un Arcano Mayor del tarot Rider-Waite-Smith; el 22 representa a El Loco (0).',
   ],
-  example:
-    'Ejemplo: cumpleaños el 14 de marzo, año 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → La Rueda de la Fortuna.',
+  example: 'Ejemplo para {year}: cumpleaños el 14 de marzo → {steps} → {card}.',
   listTitle: 'Las 22 cartas del año y su tema',
   listIntro:
     'Cada carta del año marca un enfoque. No predice lo que va a pasar: te invita a llevar un tema de forma consciente a lo largo del año.',
+  listYear: 'En {year} pueden salir {count} de las 22 cartas. En cada una ves qué suma del día y el mes de tu cumpleaños lleva a ella: el 14 de marzo, por ejemplo, da 14 + 3 = 17.',
+  cardHeading: 'Carta del año {n}: {card}',
+  sums: '{year}: día + mes = {sums}',
+  notInYear: 'No sale en {year}',
   themes: [
     'Un año de comienzos: probar cosas nuevas sin saberlo todo de antemano.',
     'Un año para pasar a la acción: tienes más herramientas de las que crees; ahora toca usarlas.',
@@ -234,6 +257,8 @@ const es: YearCardCopy = {
     'Saca además una carta del día cuando busques un impulso concreto para el día a día.',
   ],
   faq: [
+    { q: '¿Cuál es mi carta del año {year}?', a: 'Depende solo del día y el mes de tu cumpleaños. Suma los dos a {year} y después suma las cifras hasta que el número sea 22 o menos. Para un cumpleaños el 14 de marzo: {steps}, es decir, {card}. La calculadora de arriba te muestra tu carta con un clic.' },
+    { q: '¿Qué cartas del año son posibles en {year}?', a: 'En {year} pueden salir {count} de las 22 cartas: {cards}. El motivo: el día y el mes suman como máximo 43, así que el cálculo empieza siempre con un número entre {min} y {max}.' },
     {
       q: '¿La carta del año es una predicción?',
       a: 'No. La carta del año describe un tema con el que puedes trabajar durante el año. Lo que salga de ello depende de tus decisiones. Mucha gente la usa como hilo conductor del año, parecido a un propósito de Año Nuevo.',
@@ -259,7 +284,7 @@ const it: YearCardCopy = {
     'Calcola gratis la tua carta dell’anno dei tarocchi {year} dal compleanno, senza registrazione. Con il significato delle 22 carte dell’anno e la carta del {year}.',
   h1: 'Calcola la tua carta dell’anno dei tarocchi {year}',
   lead:
-    'La tua carta dell’anno è uno dei 22 Arcani Maggiori e indica il tema che ti accompagna per tutto l’anno. Inserisci il tuo compleanno: la carta non viene estratta, viene calcolata.',
+    'La tua carta dell’anno {year} è uno dei 22 Arcani Maggiori e indica il tema che ti accompagna per tutto l’anno. Inserisci il tuo compleanno: la carta non viene estratta, viene calcolata.',
   form: { day: 'Giorno', month: 'Mese', year: 'Anno', submit: 'Calcola la carta dell’anno' },
   result: 'La tua carta dell’anno {year}',
   again: 'Calcola per un’altra persona',
@@ -272,11 +297,14 @@ const it: YearCardCopy = {
     'Somma il tuo compleanno (giorno e mese) al numero dell’anno che ti interessa. L’anno di nascita non conta.',
     'Somma le cifre del risultato e ripeti finché il numero è 22 o inferiore. Quel numero corrisponde a un Arcano Maggiore dei tarocchi Rider-Waite-Smith; il 22 indica Il Matto (0).',
   ],
-  example:
-    'Esempio: compleanno il 14 marzo, anno 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → La Ruota della Fortuna.',
+  example: 'Esempio per il {year}: compleanno il 14 marzo → {steps} → {card}.',
   listTitle: 'Tutte le 22 carte dell’anno e il loro tema',
   listIntro:
     'Ogni carta dell’anno mette l’accento su un tema. Non prevede cosa succederà: ti invita a portarlo con te, in modo consapevole, per tutto l’anno.',
+  listYear: 'Nel {year} possono uscire {count} delle 22 carte. Per ognuna vedi quale somma di giorno e mese del tuo compleanno porta a lei: il 14 marzo, per esempio, dà 14 + 3 = 17.',
+  cardHeading: 'Carta dell’anno {n}: {card}',
+  sums: '{year}: giorno + mese = {sums}',
+  notInYear: 'Non esce nel {year}',
   themes: [
     'Un anno di partenze: provare cose nuove senza sapere già tutto.',
     'Un anno di realizzazione: hai più strumenti di quanto pensi, ora si tratta di usarli.',
@@ -309,6 +337,8 @@ const it: YearCardCopy = {
     'Pesca anche una carta del giorno quando cerchi uno spunto concreto per la vita di tutti i giorni.',
   ],
   faq: [
+    { q: 'Qual è la mia carta dell’anno {year}?', a: 'Dipende solo dal giorno e dal mese del tuo compleanno. Somma entrambi a {year}, poi somma le cifre finché il numero è 22 o meno. Per un compleanno il 14 marzo: {steps}, quindi {card}. Il calcolatore in alto ti mostra la tua carta con un clic.' },
+    { q: 'Quali carte dell’anno sono possibili nel {year}?', a: 'Nel {year} possono uscire {count} delle 22 carte: {cards}. Il motivo: giorno e mese sommati danno al massimo 43, quindi il calcolo parte sempre da un numero tra {min} e {max}.' },
     {
       q: 'La carta dell’anno è una previsione?',
       a: 'No. La carta dell’anno descrive un tema su cui puoi lavorare durante l’anno. Cosa ne nasce dipende dalle tue scelte. Molte persone la usano come filo conduttore dell’anno, un po’ come un buon proposito.',
@@ -334,7 +364,7 @@ const fr: YearCardCopy = {
     'Calcule gratuitement ta carte de l’année au tarot pour {year} à partir de ton anniversaire, sans inscription. Avec le sens des 22 cartes et la carte de {year}.',
   h1: 'Calcule ta carte de l’année {year} au tarot',
   lead:
-    'Ta carte de l’année est l’un des 22 Arcanes Majeurs et représente le thème qui t’accompagne tout au long de l’année. Indique ton anniversaire : la carte n’est pas tirée, elle est calculée.',
+    'Ta carte de l’année {year} est l’un des 22 Arcanes Majeurs et représente le thème qui t’accompagne tout au long de l’année. Indique ton anniversaire : la carte n’est pas tirée, elle est calculée.',
   form: { day: 'Jour', month: 'Mois', year: 'Année', submit: 'Calculer ma carte de l’année' },
   result: 'Ta carte de l’année {year}',
   again: 'Calculer pour une autre personne',
@@ -347,11 +377,14 @@ const fr: YearCardCopy = {
     'Additionne le jour et le mois de ton anniversaire au nombre de l’année qui t’intéresse. Ton année de naissance ne compte pas.',
     'Additionne les chiffres du résultat et recommence jusqu’à obtenir 22 ou moins. Ce nombre correspond au numéro d’un Arcane Majeur du tarot Rider-Waite-Smith ; le 22 représente Le Mat (0).',
   ],
-  example:
-    'Exemple : anniversaire le 14 mars, année 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → La Roue de Fortune.',
+  example: 'Exemple pour {year} : anniversaire le 14 mars → {steps} → {card}.',
   listTitle: 'Les 22 cartes de l’année et leur thème',
   listIntro:
     'Chaque carte de l’année met l’accent sur un thème. Elle ne prédit pas ce qui va arriver : elle t’invite à vivre ce thème en conscience tout au long de l’année.',
+  listYear: 'En {year}, {count} des 22 cartes peuvent sortir. Pour chacune, tu vois quelle somme du jour et du mois de ton anniversaire y mène : le 14 mars, par exemple, donne 14 + 3 = 17.',
+  cardHeading: 'Carte de l’année {n} : {card}',
+  sums: '{year} : jour + mois = {sums}',
+  notInYear: 'Ne sort pas en {year}',
   themes: [
     'Une année de départ : essayer du nouveau sans tout savoir d’avance.',
     'Une année de concrétisation : tu as plus d’outils que tu ne le crois, c’est le moment de t’en servir.',
@@ -384,6 +417,8 @@ const fr: YearCardCopy = {
     'Tire en plus une carte du jour quand tu cherches une piste concrète pour ta journée.',
   ],
   faq: [
+    { q: 'Quelle est ma carte de l’année {year} ?', a: 'Elle dépend seulement du jour et du mois de ton anniversaire. Ajoute-les à {year}, puis additionne les chiffres jusqu’à obtenir 22 ou moins. Pour un anniversaire le 14 mars : {steps}, donc {card}. Le calculateur en haut de la page te montre ta carte en un clic.' },
+    { q: 'Quelles cartes de l’année sont possibles en {year} ?', a: 'En {year}, {count} des 22 cartes peuvent sortir : {cards}. La raison : le jour et le mois font ensemble 43 au maximum, le calcul part donc toujours d’un nombre entre {min} et {max}.' },
     {
       q: 'La carte de l’année est-elle une prédiction ?',
       a: 'Non. La carte de l’année décrit un thème avec lequel tu peux travailler pendant l’année. Ce qui en ressort dépend de tes choix. Beaucoup l’utilisent comme fil conducteur de l’année, un peu comme une bonne résolution.',
@@ -407,9 +442,9 @@ const tr: YearCardCopy = {
   title: 'Tarot Yıl Kartı {year} Hesaplama – Ücretsiz ve Anında',
   description:
     'Doğum gününe göre {year} tarot yıl kartını ücretsiz ve üye olmadan hesapla. 22 yıl kartının anlamlarını ve {year} yılının kartını da bu sayfada bulabilirsin.',
-  h1: '{year} için tarot yıl kartını hesapla',
+  h1: 'Tarot yıl kartı {year}: kartını hesapla',
   lead:
-    'Yıl kartın 22 Büyük Arkana kartından biridir ve yıl boyunca sana eşlik eden temayı gösterir. Doğum gününü gir: kart çekilmez, hesaplanır.',
+    '{year} yıl kartın 22 Büyük Arkana kartından biridir ve yıl boyunca sana eşlik eden temayı gösterir. Doğum gününü gir: kart çekilmez, hesaplanır.',
   form: { day: 'Gün', month: 'Ay', year: 'Yıl', submit: 'Yıl kartını hesapla' },
   result: '{year} yıl kartın',
   again: 'Başka biri için hesapla',
@@ -422,11 +457,14 @@ const tr: YearCardCopy = {
     'Doğum gününü (gün ve ay) merak ettiğin yılın sayısına ekle. Doğum yılın hesaba katılmaz.',
     'Çıkan sonucun rakamlarını topla ve sayı 22 ya da daha küçük olana kadar bunu tekrarla. Bu sayı, Rider-Waite-Smith tarotundaki bir Büyük Arkana kartının numarasına karşılık gelir; 22 ise Deli (0) kartını temsil eder.',
   ],
-  example:
-    'Örnek: doğum günü 14 Mart, yıl 2027 → 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Kader Çarkı.',
+  example: '{year} için örnek: doğum günü 14 Mart → {steps} → {card}.',
   listTitle: '22 yıl kartı ve temaları',
   listIntro:
     'Her yıl kartı bir odak noktası belirler. Ne olacağını önceden söylemez; seni bir temayı yıl boyunca bilinçli olarak aklında tutmaya davet eder.',
+  listYear: '{year} yılında 22 karttan {count} tanesi çıkabilir. Her kartta, doğum gününün gün ve ay toplamı kaç olduğunda o kartın çıktığını görürsün: örneğin 14 Mart, 14 + 3 = 17 eder.',
+  cardHeading: 'Yıl kartı {n}: {card}',
+  sums: '{year}: gün + ay = {sums}',
+  notInYear: '{year} yılında çıkmaz',
   themes: [
     'Yola çıkış yılı: her şeyi bilmeden yeni şeyler denemek.',
     'Harekete geçme yılı: sandığından fazla aracın var, şimdi onları kullanma zamanı.',
@@ -459,6 +497,8 @@ const tr: YearCardCopy = {
     'Gündelik hayatta somut bir ipucu aradığında ayrıca günün kartını çek.',
   ],
   faq: [
+    { q: '{year} yıl kartım hangisi?', a: 'Bu yalnızca doğum gününün gün ve ayına bağlıdır. İkisini {year} ile topla, sonra sayı 22 ya da daha küçük olana kadar rakamlarını topla. 14 Mart doğumlu biri için: {steps}, yani {card}. Yukarıdaki hesaplayıcı kartını tek tıkla gösterir.' },
+    { q: '{year} yılında hangi yıl kartları çıkabilir?', a: '{year} yılında 22 karttan {count} tanesi çıkabilir: {cards}. Nedeni şu: gün ve ay toplamı en fazla 43 eder, bu yüzden hesap her zaman {min} ile {max} arasında bir sayıyla başlar.' },
     {
       q: 'Yıl kartı bir kehanet mi?',
       a: 'Hayır. Yıl kartı, yıl boyunca üzerinde çalışabileceğin bir temayı anlatır. Bundan ne çıkacağı senin kararlarına bağlıdır. Pek çok kişi onu, bir yeni yıl kararı gibi, yılın yol gösterici teması olarak kullanır.',
@@ -480,9 +520,9 @@ const tr: YearCardCopy = {
 
 export const YEAR_CARD_COPY: Record<Language, YearCardCopy> = { de, en, es, it, fr, tr }
 
-/** Replaces {year} and {card} in a copy string. */
-export function fillYearCard(text: string, vars: { year: number; card?: string }): string {
-  return text.replace(/\{year\}/g, String(vars.year)).replace(/\{card\}/g, vars.card ?? '')
+/** Replaces the {placeholders} in a copy string; a placeholder without a value becomes empty. */
+export function fillYearCard(text: string, vars: { year: number } & Record<string, string | number | undefined>): string {
+  return text.replace(/\{(\w+)\}/g, (_, key: string) => String(vars[key] ?? ''))
 }
 
 /** Link text pointing to the year card page from other pages. */
