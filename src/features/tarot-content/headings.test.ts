@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { faqDetails, withHeadingIds } from './headings'
+import { faqDetails, faqItems, withHeadingIds } from './headings'
 
 describe('withHeadingIds', () => {
   it('adds ids to h2s without changing their text and lists them', () => {
@@ -29,5 +29,16 @@ describe('faqDetails', () => {
 
   it('handles a question at the very end', () => {
     expect(faqDetails('<h3>¿Qué?</h3>\n<p>Sí.</p>\n')).toBe('<details class="kd-faq"><summary><h3>¿Qué?</h3></summary><div><p>Sí.</p></div></details>')
+  })
+})
+
+describe('faqItems', () => {
+  it('returns the question rows of a long-form text as plain text, other h3 headings left out', () => {
+    const html = '<h2>FAQ</h2>\n<h3>Is it a &quot;no&quot;?</h3>\n<p>Often. See <a href="/en/x/">this</a>.</p>\n<p>Not always.</p>\n<h3>A note</h3>\n<p>Text.</p>\n<h3>And reversed?</h3>\n<p>Yes.</p>'
+    expect(faqItems(html)).toEqual([
+      { question: 'Is it a "no"?', answer: 'Often. See this. Not always.' },
+      { question: 'And reversed?', answer: 'Yes.' },
+    ])
+    expect(faqItems('<p>No questions.</p>')).toEqual([])
   })
 })

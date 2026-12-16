@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowLeft, ArrowRight, BookOpen, Briefcase, Heart, HelpCircle, Layers, Link2, Sparkles } from 'lucide-react'
+import { ArrowLeft, ArrowRight, BookOpen, Briefcase, Combine, Heart, HelpCircle, Layers, Link2, Sparkles } from 'lucide-react'
 import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, relatedCardIds, suitOf, type CardContext } from '@core/utils/cardLinks'
 import { groupOfCard } from '@core/data/tarotGroups'
 import type { Locale } from '@/routes/locales'
@@ -12,7 +12,8 @@ import { CARD_CONTEXTS, articleLink, getCardLinkIndex, loadCards } from './serve
 
 /**
  * Internal link graph around one card (ported from v1 CardRelatedLinks): the same card in
- * the other life areas, its lexicon entry, cards of the same suit and the neighbours.
+ * the other life areas, its lexicon entry (or, on the entry itself, its combinations with other
+ * cards), cards of the same suit and the neighbours.
  * Server-rendered, so every link is in the HTML.
  */
 export async function CardRelatedLinks({ locale, cardId, context }: { locale: Locale; cardId: number; context?: CardContext }) {
@@ -24,7 +25,12 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
   const contextLinks = CARD_CONTEXTS.filter((c) => c !== context)
     .map((c) => ({ c, hit: articleLink(index, cardId, c) }))
     .filter((x): x is { c: CardContext; hit: NonNullable<typeof x.hit> } => x.hit !== null)
-  const lexiconHref = context ? index.lexicon.get(cardId)?.href : null
+  const lexiconHref = index.lexicon.get(cardId)?.href
+  const footLink = !context
+    ? { href: `${href(locale, { key: 'guideCombinationsGroup', group: suitOf(cardId) })}#card-${cardId}`, label: L.combinations(cardName), Icon: Combine }
+    : lexiconHref
+      ? { href: lexiconHref, label: L.lexiconEntry(cardName), Icon: BookOpen }
+      : null
   const { prev, next } = adjacentCardIds(cardId)
   const prevHref = sibling(prev)
   const nextHref = sibling(next)
@@ -35,7 +41,7 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
 
   return (
     <div className="grid gap-4 py-10 sm:py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
-      {contextLinks.length > 0 || lexiconHref ? (
+      {contextLinks.length > 0 || footLink ? (
         <section className={PANEL}>
           <h2 className={cn(h3Class, 'flex items-center gap-3.5 text-[1.5rem] sm:text-[1.75rem]')}>
             <IconTile>
@@ -68,13 +74,13 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
               )
             })}
           </ul>
-          {lexiconHref ? (
+          {footLink ? (
             <Link
-              href={lexiconHref}
+              href={footLink.href}
               className="group mt-4 flex min-h-12 items-center gap-3 rounded-2xl bg-accent-soft px-4 py-3 font-semibold text-accent no-underline ring-1 ring-accent/15 transition hover:ring-accent/40"
             >
-              <BookOpen className="size-4 shrink-0" aria-hidden />
-              <span className="flex-1">{L.lexiconEntry(cardName)}</span>
+              <footLink.Icon className="size-4 shrink-0" aria-hidden />
+              <span className="flex-1">{footLink.label}</span>
               <ArrowRight className="size-4 shrink-0 transition group-hover:translate-x-0.5" aria-hidden />
             </Link>
           ) : null}

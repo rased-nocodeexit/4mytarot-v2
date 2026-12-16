@@ -102,6 +102,8 @@ export interface CardLinkLabels {
   inContext: (card: string, context: CardContext) => string
   /** "{card} – meaning in the tarot lexicon" */
   lexiconEntry: (card: string) => string
+  /** "{card} combined with other cards" — link to the card on its combinations page */
+  combinations: (card: string) => string
   /** "More {suit} cards" */
   sameSuit: (suit: string) => string
   previous: string
@@ -122,6 +124,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     inContext: (c, ctx) =>
       ({ love: `${c} in der Liebe`, career: `${c} im Beruf`, spirituality: `${c} spirituell`, decision: `${c} bei Entscheidungen` })[ctx],
     lexiconEntry: (c) => `${c}: Bedeutung im Tarot-Lexikon`,
+    combinations: (c) => `${c} in Kombination mit anderen Karten`,
     sameSuit: (s) => `Weitere Karten: ${s}`,
     previous: 'Vorherige Karte',
     next: 'Nächste Karte',
@@ -137,6 +140,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     inContext: (c, ctx) =>
       ({ love: `${c} in love`, career: `${c} for career`, spirituality: `${c} spiritual meaning`, decision: `${c} in decisions` })[ctx],
     lexiconEntry: (c) => `${c}: meaning in the tarot lexicon`,
+    combinations: (c) => `${c} combined with other cards`,
     sameSuit: (s) => `More cards: ${s}`,
     previous: 'Previous card',
     next: 'Next card',
@@ -152,6 +156,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     inContext: (c, ctx) =>
       ({ love: `${c} en el amor`, career: `${c} en el trabajo`, spirituality: `${c} en lo espiritual`, decision: `${c} en las decisiones` })[ctx],
     lexiconEntry: (c) => `${c}: significado en el léxico del tarot`,
+    combinations: (c) => `${c} en combinación con otras cartas`,
     sameSuit: (s) => `Más cartas: ${s}`,
     previous: 'Carta anterior',
     next: 'Carta siguiente',
@@ -167,6 +172,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     inContext: (c, ctx) =>
       ({ love: `${c} in amore`, career: `${c} nel lavoro`, spirituality: `${c} nella spiritualità`, decision: `${c} nelle decisioni` })[ctx],
     lexiconEntry: (c) => `${c}: significato nel lessico dei tarocchi`,
+    combinations: (c) => `${c} in combinazione con altre carte`,
     sameSuit: (s) => `Altre carte: ${s}`,
     previous: 'Carta precedente',
     next: 'Carta successiva',
@@ -182,6 +188,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     inContext: (c, ctx) =>
       ({ love: `${c} en amour`, career: `${c} au travail`, spirituality: `${c} et spiritualité`, decision: `${c} et décisions` })[ctx],
     lexiconEntry: (c) => `${c} : signification dans le lexique du tarot`,
+    combinations: (c) => `${c} en combinaison avec d'autres cartes`,
     sameSuit: (s) => `Autres cartes : ${s}`,
     previous: 'Carte précédente',
     next: 'Carte suivante',
@@ -197,6 +204,7 @@ export const CARD_LINK_LABELS: Record<Language, CardLinkLabels> = {
     inContext: (c, ctx) =>
       ({ love: `${c} aşkta`, career: `${c} kariyerde`, spirituality: `${c} maneviyatta`, decision: `${c} kararlarda` })[ctx],
     lexiconEntry: (c) => `${c}: tarot sözlüğündeki anlamı`,
+    combinations: (c) => `${c} ile kart kombinasyonları`,
     sameSuit: (s) => `Diğer kartlar: ${s}`,
     previous: 'Önceki kart',
     next: 'Sonraki kart',

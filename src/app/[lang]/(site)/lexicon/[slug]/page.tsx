@@ -4,28 +4,33 @@
  * only to real translations, JSON-LD next to the visible content, every section and link
  * in the server HTML, Git long-form overriding title/description when present.
  *
- * Layout (page kit): header with the card as art → "at a glance" (upright / reversed, facts,
- * life areas) → reading layout with a sticky table of contents: core meaning as a pull quote,
- * the meaning sections as a two-column grid of panels, the reflection layers, the long-form
- * deep dive (its FAQ as <details> rows) → the card's link graph → closing CTA.
+ * Layout (page kit): header with the card as art and its digit form ("4 Kelche") → "at a glance"
+ * (upright / reversed keywords and text, yes/no, element, number, life areas) → reading layout with
+ * a sticky table of contents: core meaning as a pull quote, the meaning sections as a two-column
+ * grid of panels with the card "as feelings", the reflection layers, the long-form deep dive (its
+ * FAQ as <details> rows) → the card's link graph → closing CTA.
  */
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { cacheLife } from 'next/cache'
 import { notFound, permanentRedirect } from 'next/navigation'
-import type { ReactNode } from 'react'
-import { AlertTriangle, ArrowLeft, ArrowRight, BookOpen, Brain, Briefcase, Clock, Compass, Heart, HelpCircle, RotateCcw, Star, Sun } from 'lucide-react'
+import { Fragment, type ReactNode } from 'react'
+import { AlertTriangle, ArrowLeft, ArrowRight, BookOpen, Brain, Briefcase, Clock, Compass, Heart, HelpCircle, MessageCircleHeart, RotateCcw, Star, Sun } from 'lucide-react'
+import { FEELINGS_LABELS, shortFeelings, splitFeelings } from '@core/data/cardFeelings'
+import { reversedKeywords } from '@core/data/reversedKeywords'
 import { getLocalizedSuitElement } from '@core/data/tarotDeck'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { cardFileKey } from '@core/data/tarotCardKeys'
 import { buildCardMeaningSections, type CardMeaningSection } from '@core/utils/cardMeaningSections'
 import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, suitOf } from '@core/utils/cardLinks'
+import { cardNumber, otherNamesLine } from '@core/utils/cardNumerals'
 import { looksGerman } from '@core/utils/looksGerman'
 import { cardWithAlias, lexiconDescription, lexiconTitleFor } from '@core/utils/seoMeta'
 import { CardRelatedLinks } from '@/features/cards/CardRelatedLinks'
 import { getCardLinkIndex, loadCards } from '@/features/cards/server'
-import { faqDetails } from '@/features/tarot-content/headings'
+import { lexiconEntryModified } from '@/features/sitemap/contentDates'
+import { faqDetails, faqItems } from '@/features/tarot-content/headings'
 import {
   ANSWER_TONE,
   ARTICLE_PROSE,
@@ -41,8 +46,8 @@ import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { getLexiconEntry, lexiconSlugsByCard, listLexicon } from '@/server/content'
-import { readLongform } from '@/server/markdown'
-import { JsonLd, article } from '@/seo/jsonld'
+import { readLongform, renderMarkdown } from '@/server/markdown'
+import { JsonLd, article, faqPage } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
@@ -63,19 +68,26 @@ async function load(locale: Locale, slug: string) {
   cacheLife('days')
   const entry = await getLexiconEntry(locale, slug)
   if (!entry) return null
-  const [cards, deepDive, slugs] = await Promise.all([
+  const [cards, englishCards, longform, slugs] = await Promise.all([
     loadCards(locale),
+    loadCards('en'),
     readLongform('cards', locale, cardFileKey(entry.cardId)),
     lexiconSlugsByCard(entry.cardId),
   ])
   const card = cards.card(entry.cardId)
   const cardName = card.name || entry.cardName
   const sections = buildCardMeaningSections(entry.cardId, locale, card)
+  // "<Card> as feelings" has its own section near the top, so it leaves the deep dive.
+  const split = longform ? splitFeelings(locale, longform.markdown) : null
+  const feelings = split?.feelings ?? shortFeelings(locale, entry.cardId, cardName)
+  const deepDive = longform && split ? { meta: longform.meta, html: renderMarkdown(split.rest) } : null
+  const otherNames = otherNamesLine(locale, entry.cardId, englishCards.name(entry.cardId))
+  const modified = new Date(lexiconEntryModified(locale, entry.cardId, entry.updatedAt.toISOString()))
   // The deep dive's own title when it has the meaning word and fits 60 characters, else the template.
   const title = lexiconTitleFor(locale, cardName, entry.cardId, deepDive?.meta.title)
   const description =
     deepDive?.meta.metaDescription ?? lexiconDescription(locale, cardName, entry.metaDescription, sections[0]?.paragraphs[0] ?? entry.coreMeaning)
-  return { entry, card, cardName, sections, deepDive, slugs, title, description }
+  return { entry, card, cardName, otherNames, sections, feelings, deepDive, slugs, title, description, modified }
 }
 
 async function resolveParams(props: Props) {
@@ -102,10 +114,13 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     indexable: data.entry.indexable,
     slugsByLocale: data.slugs,
     type: 'article',
-    modifiedTime: data.entry.updatedAt,
+    modifiedTime: data.modified,
     image: { url: `/og/card/${data.entry.cardId}/`, width: 1200, height: 630, alt: data.cardName },
   })
 }
+
+/** Label of the card's number in the quick facts. */
+const NUMBER_LABEL: Record<Locale, string> = { de: 'Zahl', en: 'Number', es: 'Número', it: 'Numero', fr: 'Numéro', tr: 'Sayı' }
 
 /** Icon of each meaning section (decorative). */
 const SECTION_ICONS: Record<CardMeaningSection['id'], typeof Sun> = {
@@ -126,7 +141,7 @@ export default async function LexiconEntryPage(props: Props) {
     if (target) permanentRedirect(target)
     notFound()
   }
-  const { entry, card, cardName, sections, deepDive, title, description } = data
+  const { entry, card, cardName, otherNames, sections, feelings, deepDive, title, description, modified } = data
   const [{ t }, index, cards] = await Promise.all([getTranslator(locale), getCardLinkIndex(locale), loadCards(locale)])
   const L = CARD_LINK_LABELS[locale]
   const G = GROUP_PAGE_LABELS[locale]
@@ -139,7 +154,10 @@ export default async function LexiconEntryPage(props: Props) {
 
   const toc = [
     show(entry.coreMeaning) && { id: 'core', label: L.layers.core },
-    ...sections.map((s) => ({ id: s.id, label: s.heading })),
+    ...sections.flatMap((s) => [
+      { id: s.id as string, label: s.heading },
+      ...(s.id === 'reversed' && feelings ? [{ id: 'feelings', label: feelings.heading }] : []),
+    ]),
     show(entry.reflectionMeaning) && { id: 'reflection', label: L.layers.reflection },
     show(entry.typicalQuestions.join(' ')) && { id: 'questions', label: L.layers.questions },
     show(entry.delimitation) && { id: 'delimitation', label: L.layers.delimitation },
@@ -155,6 +173,8 @@ export default async function LexiconEntryPage(props: Props) {
   const suit = suitOf(entry.cardId)
   const section = (id: string) => sections.find((s) => s.id === id)
   const glance = { upright: section('upright'), reversed: section('reversed') }
+  const number = cardNumber(entry.cardId)
+  const faq = deepDive ? faqItems(deepDive.html) : []
   const LIFE_ICONS: Record<string, ReactNode> = { love: <Heart />, career: <Briefcase />, spirituality: <Star /> }
   const lifeAreas = sections
     .filter((s) => s.id in LIFE_ICONS && s.paragraphs[0])
@@ -185,11 +205,16 @@ export default async function LexiconEntryPage(props: Props) {
                 {cardWithAlias(locale, cardName, entry.cardId)} – {L.lexiconTitleSuffix}
               </>
             }
-            intro={<p>{card.keywords?.join(' · ')}</p>}
+            intro={
+              <>
+                <p>{card.keywords?.join(' · ')}</p>
+                {otherNames ? <p className="mt-2 text-base">{otherNames}</p> : null}
+              </>
+            }
             meta={
               <p className="inline-flex items-center gap-2 rounded-full bg-surface-raised/80 px-3 py-1.5 text-xs font-semibold text-ink-muted ring-1 ring-line">
                 <Clock className="size-3.5 text-accent" aria-hidden />
-                {t('common.asOf')} <time dateTime={entry.updatedAt.toISOString()}>{entry.updatedAt.toLocaleDateString(locale)}</time>
+                {t('common.asOf')} <time dateTime={modified.toISOString().slice(0, 10)}>{modified.toLocaleDateString(locale, { timeZone: 'UTC' })}</time>
               </p>
             }
             art={
@@ -210,11 +235,12 @@ export default async function LexiconEntryPage(props: Props) {
           <div className="space-y-3">
             {glance.upright?.paragraphs[0] && glance.reversed?.paragraphs[0] ? (
               <AtAGlance
-                upright={{ label: G.upright, text: glance.upright.paragraphs[0], href: '#upright' }}
-                reversed={{ label: G.reversed, text: glance.reversed.paragraphs[0], href: '#reversed' }}
+                upright={{ label: G.upright, text: glance.upright.paragraphs[0], href: '#upright', keywords: card.keywords }}
+                reversed={{ label: G.reversed, text: glance.reversed.paragraphs[0], href: '#reversed', keywords: reversedKeywords(locale, entry.cardId) }}
                 facts={[
-                  { label: t('common.element'), value: getLocalizedSuitElement(suit, locale) },
                   { label: G.answer, value: answerBadge },
+                  { label: t('common.element'), value: getLocalizedSuitElement(suit, locale) },
+                  ...(number === null ? [] : [{ label: NUMBER_LABEL[locale], value: number }]),
                 ]}
               />
             ) : null}
@@ -252,7 +278,7 @@ export default async function LexiconEntryPage(props: Props) {
                 {sections.map((s, i) => {
                   const Icon = SECTION_ICONS[s.id]
                   const wide = i === sections.length - 1 && sections.length % 2 === 1
-                  return (
+                  const panel = (
                     <section key={s.id} id={s.id} className={cn(panelClass, 'scroll-mt-28 p-6 sm:p-7', wide && 'md:col-span-2')}>
                       <div className="flex items-start justify-between gap-4">
                         <IconTile className={cn('size-10', s.id === 'upright' && 'bg-accent text-accent-ink')}>
@@ -267,6 +293,29 @@ export default async function LexiconEntryPage(props: Props) {
                         ))}
                       </div>
                     </section>
+                  )
+                  // After the pair upright / reversed, across both columns.
+                  return s.id === 'reversed' && feelings ? (
+                    <Fragment key={s.id}>
+                      {panel}
+                      <section id="feelings" className={cn(panelClass, 'scroll-mt-28 p-6 sm:p-7 md:col-span-2')}>
+                        <IconTile className="size-10">
+                          <MessageCircleHeart />
+                        </IconTile>
+                        <h2 className={cn(h3Class, 'mt-5')}>{feelings.heading}</h2>
+                        <div className="mt-3 grid gap-x-8 gap-y-5 md:grid-cols-2">
+                          {(['upright', 'reversed'] as const).map((side) => (
+                            <div key={side}>
+                              <h3 className="font-sans text-sm font-bold tracking-normal text-accent">{FEELINGS_LABELS[locale][side]}</h3>
+                              <p className="mt-2 text-[1rem] leading-[1.75] text-ink/85">{feelings[side]}</p>
+                            </div>
+                          ))}
+                        </div>
+                        {feelings.note ? <p className="mt-5 text-sm leading-relaxed text-ink-muted">{feelings.note}</p> : null}
+                      </section>
+                    </Fragment>
+                  ) : (
+                    panel
                   )
                 })}
               </div>
@@ -374,16 +423,19 @@ export default async function LexiconEntryPage(props: Props) {
         />
 
         <JsonLd
-          data={article({
-            url,
-            headline: title,
-            description,
-            locale,
-            image: `/cards/${cardFileKey(entry.cardId)}.jpg`,
-            datePublished: entry.createdAt,
-            dateModified: entry.updatedAt,
-            section: L.lexicon,
-          })}
+          data={[
+            article({
+              url,
+              headline: title,
+              description,
+              locale,
+              image: `/cards/${cardFileKey(entry.cardId)}.jpg`,
+              datePublished: entry.createdAt,
+              dateModified: modified,
+              section: L.lexicon,
+            }),
+            ...(faq.length ? [faqPage(faq)] : []),
+          ]}
         />
       </Container>
     </div>

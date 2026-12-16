@@ -22,6 +22,9 @@ export const SUIT_NAMES_DATE = '2026-12-13'
 /** v2 went live (Next.js rewrite): every page in the code has had its current text since then at the latest. */
 export const V2_LAUNCH = '2026-12-07'
 
+/** Lexicon entries: reversed keywords, digit forms of the names, feelings section near the top. */
+export const LEXICON_LONGTAIL_DATE = '2026-12-16'
+
 const ALL_LOCALES: readonly Locale[] = ['de', 'en', 'es', 'it', 'fr', 'tr']
 const NON_GERMAN: readonly Locale[] = ['en', 'es', 'it', 'fr', 'tr']
 
@@ -125,6 +128,12 @@ export const CONTENT_RELEASES: readonly Release[] = [
     keys: ['tarotSpreads'],
     note: 'feature/new-spreads: overview of every spread and tarot tool with category filter, eight new spreads',
   },
+  {
+    date: LEXICON_LONGTAIL_DATE,
+    locales: ALL_LOCALES,
+    keys: ['lexiconEntry'],
+    note: 'seo/card-longtail: reversed keywords on every entry, digit and other names, feelings section (new texts: 67 Turkish, 2 French)',
+  },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */
@@ -205,6 +214,13 @@ function pageModified(locale: Locale, hit: (r: PageRelease) => boolean | undefin
 
 /** Last code-side change of one lexicon entry, if any. */
 export const lexiconPageModified = (locale: Locale, cardId: number) => pageModified(locale, (r) => r.lexicon?.includes(cardId))
+/**
+ * Last change of one lexicon entry's page: the database row, the card's deep dive, the content
+ * releases of the entry pages and single-card changes. Used by the sitemap and by the page itself
+ * (visible date, JSON-LD), so both say the same.
+ */
+export const lexiconEntryModified = (locale: Locale, cardId: number, dbUpdated?: string): string =>
+  newestDate(dbUpdated, LONGFORM_MODIFIED.cards[locale], codeContentModified({ key: 'lexiconEntry' }, locale), lexiconPageModified(locale, cardId))!
 /** Last code-side change of one card's four articles, if any. */
 export const articlePageModified = (locale: Locale, cardId: number) => pageModified(locale, (r) => r.articles?.includes(cardId))
 /** Last code-side change of one guide, if any. */

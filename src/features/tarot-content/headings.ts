@@ -41,3 +41,10 @@ export function faqDetails(html: string): string {
     return `<details class="kd-faq"><summary><h3${attrs ?? ''}>${inner}</h3></summary><div>${body.trim()}</div></details>`
   })
 }
+
+/** The same question rows as plain text, for FAQPage data next to the visible questions. */
+export function faqItems(html: string): { question: string; answer: string }[] {
+  return [...html.matchAll(/<h3(?:\s[^>]*)?>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h[23][\s>]|$)/g)]
+    .map((m) => ({ question: plainText(m[1]), answer: plainText(m[2].replace(/<\/(?:p|li)>/g, ' ')).replace(/\s+/g, ' ') }))
+    .filter((i) => /[?？]$/.test(i.question) && i.answer)
+}

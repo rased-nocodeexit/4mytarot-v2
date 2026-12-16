@@ -443,6 +443,14 @@ function TocDetails({ label, items }: { label: string; items: TocItem[] }) {
   )
 }
 
+interface GlanceSide {
+  label: string
+  text: string
+  href?: string
+  /** Short keywords of this position, shown above the text. */
+  keywords?: string[]
+}
+
 /**
  * "At a glance": upright (Sun) and reversed (RotateCcw) side by side, each with a short excerpt
  * of the card's existing text (and a jump to its section), then keywords and a fact row.
@@ -454,13 +462,13 @@ export function AtAGlance({
   keywords,
   className,
 }: {
-  upright: { label: string; text: string; href?: string }
-  reversed: { label: string; text: string; href?: string }
+  upright: GlanceSide
+  reversed: GlanceSide
   facts: { label: string; value: ReactNode }[]
   keywords?: { label: string; items: string[] }
   className?: string
 }) {
-  const side = (s: { label: string; text: string; href?: string }, Icon: typeof Sun, first: boolean) => {
+  const side = (s: GlanceSide, Icon: typeof Sun, first: boolean) => {
     const body = (
       <>
         <span className="flex items-center gap-3">
@@ -478,7 +486,8 @@ export function AtAGlance({
             <ArrowRight className="ml-auto size-4 shrink-0 text-ink-muted transition group-hover:translate-x-0.5 group-hover:text-accent" aria-hidden />
           ) : null}
         </span>
-        <span className="mt-4 line-clamp-4 text-[1.02rem] leading-relaxed text-ink/80">{s.text}</span>
+        {s.keywords?.length ? <span className="mt-4 block font-semibold leading-snug text-ink">{s.keywords.join(' · ')}</span> : null}
+        <span className={cn('line-clamp-4 text-[1.02rem] leading-relaxed text-ink/80', s.keywords?.length ? 'mt-2' : 'mt-4')}>{s.text}</span>
       </>
     )
     const cls = cn(

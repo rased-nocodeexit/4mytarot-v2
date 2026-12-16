@@ -60,7 +60,7 @@ const HEADINGS: Record<Language, (card: string) => Record<CardMeaningSection['id
   }),
   fr: (c) => ({
     upright: `${c} à l'endroit : signification`,
-    reversed: `${c} en position inversée : signification`,
+    reversed: `${c} à l'envers : signification`,
     advice: `Le conseil de la carte`,
     love: `${c} en amour`,
     career: `${c} au travail et côté argent`,
