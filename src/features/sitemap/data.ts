@@ -22,6 +22,7 @@ import {
   dbEntries,
   guideEntries,
   inCalendarSitemapWindow,
+  inCrawlFocus,
   isoDate,
   latestLastmod,
   SITEMAP_PARTS,
@@ -148,7 +149,7 @@ async function astroPart(): Promise<SitemapEntry[]> {
   const tomorrow = addDays(day, 1)
   const [tomorrowTexts, todayTexts] = await Promise.all([tomorrowIndex(tomorrow), todayIndex(day)])
   const routes = Object.fromEntries(
-    LOCALES.map((l) => [l, ROUTES_BY_LOCALE[l].filter((r) => inCalendarSitemapWindow(r, year) && !TOMORROW_ROUTE_KEYS.has(r.key))]),
+    LOCALES.map((l) => [l, ROUTES_BY_LOCALE[l].filter((r) => inCalendarSitemapWindow(r, year) && inCrawlFocus(r, day) && !TOMORROW_ROUTE_KEYS.has(r.key))]),
   ) as Record<Locale, Route[]>
   // Sign profiles are static texts dated by SIGN_PROFILES_MODIFIED; daily pages change every day,
   // weekly and life-area texts with the week (v1 sitemap function); yearly and monthly horoscopes

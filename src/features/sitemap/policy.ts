@@ -111,6 +111,27 @@ export function inCalendarSitemapWindow(route: Route, currentYear: number): bool
   return true
 }
 
+/**
+ * Crawl focus (since 2026-12-16): Googlebot fetches about 70 URLs a day and had never seen two
+ * thirds of the sitemap, while 97 % of what it did crawl after the relaunch was indexed. So the
+ * sitemap names the pages with search demand first and leaves these out for now:
+ *   - life-area horoscopes (288 URLs, 151 impressions in 2026, nearly all beyond position 30);
+ *   - moon-calendar months other than last month to twelve months ahead.
+ * They stay indexable, linked and unchanged: this only concerns what the sitemap asks for.
+ * To end it, set CRAWL_FOCUS to false once "Discovered – currently not indexed" has cleared.
+ */
+export const CRAWL_FOCUS: boolean = true
+
+export function inCrawlFocus(route: Route, today: string, enabled: boolean = CRAWL_FOCUS): boolean {
+  if (!enabled) return true
+  if (route.key === 'lifeAreaHoroscope') return false
+  if (route.key === 'moonCalendarMonth') {
+    const ahead = (route.year - Number(today.slice(0, 4))) * 12 + route.month - Number(today.slice(5, 7))
+    return ahead >= -1 && ahead <= 12
+  }
+  return true
+}
+
 export function partOfStaticRoute(route: Route): 'main' | 'astro' {
   return ASTRO_KEYS.has(route.key) ? 'astro' : 'main'
 }

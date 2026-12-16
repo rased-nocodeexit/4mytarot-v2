@@ -13,6 +13,7 @@ import {
   guideEntries,
   hreflangMap,
   inCalendarSitemapWindow,
+  inCrawlFocus,
   isCalendarMonthIndexable,
   isCalendarYearIndexable,
   isSitemapRoute,
@@ -445,5 +446,22 @@ describe('spread pages in the sitemap (drafts left out)', () => {
     for (const locale of ['es', 'it', 'fr', 'tr'] as const) expect(main.find((e) => e.loc === horseshoe[locale])?.lastmod, locale).toBe('2026-12-15')
     expect(codeContentModified({ key: 'spread', spread: 'celticCross' }, 'de')).toBe('2026-12-08')
     for (const locale of LOCALES) expect(codeContentModified({ key: 'tarotSpreads' }, locale), locale).toBe('2026-12-14')
+  })
+})
+
+describe('crawl focus', () => {
+  it('leaves life-area horoscopes and distant moon months out, keeps everything else', () => {
+    const today = '2026-12-16'
+    const months = ROUTES.de.filter((r) => r.key === 'moonCalendarMonth' && inCrawlFocus(r, today, true))
+    expect(months).toHaveLength(14)
+    expect(inCrawlFocus({ key: 'moonCalendarMonth', year: 2026, month: 11 }, today, true)).toBe(true)
+    expect(inCrawlFocus({ key: 'moonCalendarMonth', year: 2026, month: 10 }, today, true)).toBe(false)
+    expect(inCrawlFocus({ key: 'moonCalendarMonth', year: 2027, month: 12 }, today, true)).toBe(true)
+    expect(inCrawlFocus({ key: 'moonCalendarMonth', year: 2028, month: 1 }, today, true)).toBe(false)
+    const rest = ROUTES.de.filter((r) => r.key !== 'moonCalendarMonth' && !inCrawlFocus(r, today, true))
+    expect(new Set(rest.map((r) => r.key))).toEqual(new Set(['lifeAreaHoroscope']))
+  })
+  it('can be switched off', () => {
+    expect(ROUTES.de.every((r) => inCrawlFocus(r, '2026-12-16', false))).toBe(true)
   })
 })
