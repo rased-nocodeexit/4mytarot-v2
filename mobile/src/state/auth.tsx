@@ -177,13 +177,20 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signInWithGoogle = useCallback(async () => {
     if (!GOOGLE_SIGN_IN_ENABLED) return false;
     // Loaded only when configured: the native module is not part of Expo Go or the web build.
-    const { GoogleSignin, isSuccessResponse } = await import('@react-native-google-signin/google-signin');
+    const { GoogleSignin, isSuccessResponse, isErrorWithCode, statusCodes } = await import('@react-native-google-signin/google-signin');
+    // webClientId makes the ID token's audience our server's client (GOOGLE_CLIENT_ID); Android
+    // needs its own OAuth client registered for the package and signing key, iOS passes its id.
     GoogleSignin.configure({ webClientId: GOOGLE_WEB_CLIENT_ID ?? undefined, iosClientId: GOOGLE_IOS_CLIENT_ID ?? undefined });
-    await GoogleSignin.hasPlayServices();
-    const response = await GoogleSignin.signIn();
-    if (!isSuccessResponse(response) || !response.data.idToken) return false;
-    await accept(await api.native({ provider: 'google', idToken: response.data.idToken, locale: lang }));
-    return true;
+    try {
+      await GoogleSignin.hasPlayServices({ showPlayServicesUpdateDialog: true });
+      const response = await GoogleSignin.signIn();
+      if (!isSuccessResponse(response) || !response.data.idToken) return false;
+      await accept(await api.native({ provider: 'google', idToken: response.data.idToken, locale: lang }));
+      return true;
+    } catch (e) {
+      if (isErrorWithCode(e) && (e.code === statusCodes.SIGN_IN_CANCELLED || e.code === statusCodes.IN_PROGRESS)) return false;
+      throw e;
+    }
   }, [accept, lang]);
 
   const signOut = useCallback(async () => {
@@ -192,6 +199,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       await api.logout();
     } catch {
       // Offline: the token is dropped locally anyway; the server session expires on its own.
+    }
+    if (GOOGLE_SIGN_IN_ENABLED) {
+      // So the next Google sign-in shows the account picker again.
+      await import('@react-native-google-signin/google-signin').then((m) => m.GoogleSignin.signOut()).catch(() => undefined);
     }
     await clear();
   }, [clear]);
