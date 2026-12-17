@@ -4,3 +4,7 @@
 *.webp binary
 *.ico binary
 *.woff2 binary
+
+# The native app (mobile/) is built with EAS, never on the web server: keep it out of the
+# release archive CI sends there (git archive, .github/workflows/ci.yml).
+/mobile export-ignore
