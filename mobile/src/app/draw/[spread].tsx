@@ -4,14 +4,17 @@ import { Alert, Platform, StyleSheet, useWindowDimensions, View } from 'react-na
 
 import { api, isApiError, type ApiErrorCode } from '@/api';
 import { TOPIC_IDS, type InterpretationResponse, type PersonalInterpretationDto, type TopicId } from '@/api/types';
+import { AiConsentNotice } from '@/features/AiConsentNotice';
 import { FanStage } from '@/features/draw/FanStage';
 import { ResultCard } from '@/features/draw/ResultCard';
 import { ShuffleStage } from '@/features/draw/ShuffleStage';
 import { PURCHASES_ENABLED } from '@/config';
 import { useCardText } from '@/features/cardText';
 import { spreadAccess, unlockKey } from '@/lib/access';
+import { interpretationGate } from '@/lib/aiConsent';
 import { drawnCards, pick, reshuffle, shuffleDeck, startDraw, type DrawState } from '@/lib/draw';
 import { haptics } from '@/lib/haptics';
+import { useAiConsent } from '@/state/aiConsent';
 import { useAuth } from '@/state/auth';
 import { useContent } from '@/state/content';
 import { useJournal } from '@/state/journal';
@@ -29,6 +32,10 @@ import { space } from '@/ui/theme';
 type Phase = 'intro' | 'shuffle' | 'pick' | 'reveal';
 type Personal =
   | { state: 'idle' }
+  /** The AI consent notice is open (nothing sent yet). */
+  | { state: 'consent' }
+  /** Consent declined: only the static card texts. */
+  | { state: 'declined' }
   | { state: 'loading' }
   | { state: 'ok'; id: string; interpretation: PersonalInterpretationDto }
   | { state: 'fallback' }
@@ -42,6 +49,7 @@ export default function DrawSpread() {
   const { status, entitlements, refreshMe } = useAuth();
   const { spread: findSpread, card } = useContent();
   const journal = useJournal();
+  const { consent, setConsent } = useAiConsent();
   const cardText = useCardText();
   const { width } = useWindowDimensions();
   const spread = findSpread(spreadId);
@@ -124,6 +132,14 @@ export default function DrawSpread() {
     } catch (e) {
       setPersonal({ state: 'error', code: isApiError(e) ? e.code : 'unknown' });
     }
+  };
+
+  /** Sends the reading only with consent; otherwise the notice opens first. */
+  const askPersonal = () => {
+    const gate = interpretationGate(status === 'signedIn', consent);
+    if (gate === 'request') void requestPersonal();
+    else if (gate === 'ask') setPersonal({ state: 'consent' });
+    else router.push('/account');
   };
 
   const save = async () => {
@@ -357,10 +373,28 @@ export default function DrawSpread() {
                   <>
                     <AppText variant="small">{status === 'signedIn' ? t('draw.personalText') : t('draw.personalSignIn')}</AppText>
                     {status === 'signedIn' ? (
-                      <Button label={t('draw.personalButton')} onPress={requestPersonal} />
+                      <Button label={t('draw.personalButton')} onPress={askPersonal} />
                     ) : (
                       <Button kind="secondary" label={t('account.signIn')} onPress={() => router.push('/account')} />
                     )}
+                  </>
+                )}
+                {personal.state === 'consent' && (
+                  <AiConsentNotice
+                    onAgree={async () => {
+                      await setConsent(true);
+                      void requestPersonal();
+                    }}
+                    onDecline={async () => {
+                      setPersonal({ state: 'declined' });
+                      await setConsent(false);
+                    }}
+                  />
+                )}
+                {personal.state === 'declined' && (
+                  <>
+                    <AppText variant="small">{t('consent.declined')}</AppText>
+                    <Button kind="secondary" label={t('draw.personalButton')} onPress={askPersonal} />
                   </>
                 )}
                 {personal.state === 'loading' && <Button label={t('draw.personalLoading')} busy onPress={() => undefined} />}

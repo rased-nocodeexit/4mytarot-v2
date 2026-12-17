@@ -13,6 +13,7 @@ import { PURCHASES_ENABLED } from '@/config';
 import { routeForUrl } from '@/notifications/links';
 import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
 import { purchases } from '@/purchases/client';
+import { AiConsentProvider } from '@/state/aiConsent';
 import { AuthProvider, useAuth } from '@/state/auth';
 import { ContentProvider } from '@/state/content';
 import { JournalProvider } from '@/state/journal';
@@ -41,12 +42,14 @@ export default function RootLayout() {
       <ThemeProvider value={navTheme}>
         <SettingsProvider>
           <AuthProvider>
-            <ContentProvider>
-              <JournalProvider>
-                <StatusBar style="light" />
-                <RootStack fontsReady={fontsLoaded || !!fontError} />
-              </JournalProvider>
-            </ContentProvider>
+            <AiConsentProvider>
+              <ContentProvider>
+                <JournalProvider>
+                  <StatusBar style="light" />
+                  <RootStack fontsReady={fontsLoaded || !!fontError} />
+                </JournalProvider>
+              </ContentProvider>
+            </AiConsentProvider>
           </AuthProvider>
         </SettingsProvider>
       </ThemeProvider>

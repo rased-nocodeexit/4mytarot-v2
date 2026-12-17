@@ -6,11 +6,13 @@ import { AppState, Linking, Platform, Pressable, StyleSheet, Switch, View } from
 
 import { APP_VERSION, PURCHASES_ENABLED } from '@/config';
 import { LANGS } from '@/content/types';
+import { AiConsentFacts } from '@/features/AiConsentNotice';
 import { homeUrl, legalUrl } from '@/i18n/links';
 import { LANGUAGE_NAMES } from '@/i18n/translate';
 import { DEFAULT_REMINDER_TIME, shiftTime } from '@/notifications/links';
 import { ensurePermission, permissionState } from '@/notifications/reminder';
 import { purchases } from '@/purchases/client';
+import { useAiConsent } from '@/state/aiConsent';
 import { useAuth } from '@/state/auth';
 import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
@@ -29,6 +31,7 @@ export default function Settings() {
   const [denied, setDenied] = useState(false);
   const [lastTime, setLastTime] = useState(settings.reminderTime ?? DEFAULT_REMINDER_TIME);
   const [signingOut, setSigningOut] = useState(false);
+  const { consent, setConsent } = useAiConsent();
   const reminderOn = settings.reminderTime !== null;
 
   // The reminder is on but notifications were turned off in the system settings: explain it.
@@ -119,6 +122,16 @@ export default function Settings() {
         </Section>
       )}
 
+      {status === 'signedIn' && (
+        <Section title={t('consent.settingsTitle')}>
+          <SwitchRow label={t('consent.settingsSwitch')} value={consent === 'granted'} onChange={(on) => void setConsent(on)} />
+          <AppText variant="small" muted>
+            {consent === 'granted' ? t('consent.settingsOn') : t('consent.settingsOff')}
+          </AppText>
+          <AiConsentFacts />
+        </Section>
+      )}
+
       <Section title={t('settings.language')}>
         <View style={styles.chips}>
           {LANGS.map((code) => (
@@ -183,6 +196,23 @@ function Section({ title, children }: { title: string; children: React.ReactNode
       </AppText>
       {children}
     </Panel>
+  );
+}
+
+function SwitchRow({ label, value, onChange }: { label: string; value: boolean; onChange: (on: boolean) => void }) {
+  return (
+    <View style={styles.switchRow}>
+      <AppText style={styles.switchLabel}>{label}</AppText>
+      <Switch
+        accessibilityLabel={label}
+        value={value}
+        onValueChange={onChange}
+        trackColor={{ false: colors.surfaceSunken, true: colors.accent }}
+        thumbColor={colors.ink}
+        ios_backgroundColor={colors.surfaceSunken}
+        {...(Platform.OS === 'web' ? ({ activeThumbColor: colors.ink } as object) : {})}
+      />
+    </View>
   );
 }
 

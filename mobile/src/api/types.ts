@@ -38,6 +38,8 @@ export interface NativeAuthBody {
   nonce?: string;
   fullName?: { given?: string; family?: string };
   locale: Lang;
+  /** Apple only: lets the server revoke the Apple tokens when the account is deleted. */
+  authorizationCode?: string;
 }
 
 export interface RegisterBody {

@@ -110,7 +110,8 @@ Native Google / Apple sign-in.
   "idToken": "<identityToken from expo-apple-authentication>",
   "nonce": "<raw nonce>",
   "fullName": { "given": "Lena", "family": "Muster" },
-  "locale": "de"
+  "locale": "de",
+  "authorizationCode": "<authorizationCode from expo-apple-authentication, Apple only>"
 }
 ```
 
@@ -126,6 +127,13 @@ was made by this request (show onboarding).
   **Google:** send exactly the nonce that is in the token (if you set one). `nonce` is
   optional for both.
 - `fullName`: Apple gives the name to the app only on the very first sign-in; send it then.
+- `authorizationCode` (optional, Apple only; send it on every Apple sign-in): after the answer
+  is sent, the server exchanges it at `https://appleid.apple.com/auth/token` (client id = the
+  token's audience, i.e. `APPLE_BUNDLE_ID`; client secret = ES256 JWT from `APPLE_TEAM_ID` /
+  `APPLE_KEY_ID` / `APPLE_PRIVATE_KEY`) and keeps the refresh token AES-256-GCM encrypted
+  (`SETTINGS_ENCRYPTION_KEY`) in `appleTokens`, only to revoke it when the account is deleted.
+  The code is valid 5 minutes and single use. A failed exchange never affects the sign-in (logged
+  `[apple-tokens]`). The website's Apple sign-in stores its refresh token the same way.
 - Account matching is the website's: by provider subject, else by verified e-mail (the
   provider is linked to that account), else a new account (verified, no password).
 - Audiences: Google tokens must be issued for `GOOGLE_IOS_CLIENT_ID`,
@@ -150,7 +158,12 @@ getting reminders.
   `premium` is true for Stripe, admin-granted **and App Store / Google Play** subscriptions.
 - `DELETE /api/me` `{ "password": "…" }` (password only for accounts with `hasPassword`) →
   `200 { "ok": true, "storeSubscription": "app_store" | "play_store" | null }`. Deletes all
-  personal data, every session (web and app) and every push device. `storeSubscription`
+  personal data, every session (web and app) and every push device. Before that, best effort
+  (logged, never blocking the deletion): every stored Sign in with Apple refresh token is
+  revoked at `https://appleid.apple.com/auth/revoke` (`token_type_hint=refresh_token`), and with
+  `REVENUECAT_SECRET_API_KEY` set the RevenueCat customer is deleted
+  (`DELETE https://api.revenuecat.com/v1/subscribers/{user id}`; 404 = never bought in the app).
+  The admin's "delete account" does the same. `storeSubscription`
   names a still-renewing in-app subscription: we cannot cancel it, so tell the user to cancel
   it in the App Store / Google Play settings. Errors: `400 invalid_password`, `429 rate_limited`.
 - `POST /api/me/password` `{ "currentPassword", "newPassword" }` → `{ "ok": true }`: all other
@@ -323,9 +336,11 @@ subscriptions are cancelled by the subscriber in the store).
 |---|---|
 | `GOOGLE_IOS_CLIENT_ID`, `GOOGLE_ANDROID_CLIENT_ID` (+ existing `GOOGLE_CLIENT_ID`) | native Google sign-in |
 | `APPLE_BUNDLE_ID` (+ existing `APPLE_CLIENT_ID`) | native Apple sign-in |
+| `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY`, `SETTINGS_ENCRYPTION_KEY` | Apple token exchange and revocation on account deletion (without them sign-in works, nothing is stored or revoked) |
+| `REVENUECAT_SECRET_API_KEY` | optional: delete the RevenueCat customer with the account |
 | `REVENUECAT_WEBHOOK_SECRET` | RevenueCat webhook (unset = off) |
 | `REVENUECAT_PRODUCT_TIERS` | optional, extra store product ids: `id=monthly,id=yearly` |
 | `EXPO_ACCESS_TOKEN` | optional, only with Expo enhanced push security |
 
 Also listed in `.env.example` and `docs/OPERATIONS.md`. After deploying run `npm run db:indexes`
-(new collections `pushDevices`, `revenuecatEvents`).
+(new collections `pushDevices`, `revenuecatEvents`, `appleTokens`).
