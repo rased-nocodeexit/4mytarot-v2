@@ -26,3 +26,10 @@ export async function appTranslator(lang: Locale): Promise<(key: string) => stri
   const fallback = lang === 'de' ? table : ((await TABLES.de()) as Record<string, TranslationValue>)
   return (key: string) => firstVariant(table[key]) ?? firstVariant(fallback[key]) ?? ''
 }
+
+/** Raw lookup (string or variant list) of the language with German fallback, like getTranslator().raw. */
+export async function appRaw(lang: Locale): Promise<(key: string) => TranslationValue | undefined> {
+  const table = (await TABLES[lang]()) as Record<string, TranslationValue>
+  const fallback = lang === 'de' ? table : ((await TABLES.de()) as Record<string, TranslationValue>)
+  return (key: string) => table[key] ?? fallback[key]
+}

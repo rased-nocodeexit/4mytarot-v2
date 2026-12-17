@@ -7,7 +7,7 @@
  * re-render never swaps a sentence (v1 picked at random on every render).
  */
 import Link from 'next/link'
-import { useCallback, useMemo, type ReactNode } from 'react'
+import { useMemo, type ReactNode } from 'react'
 import {
   Calendar,
   CircleDot,
@@ -33,27 +33,31 @@ import { getSynergyProfile, signElements, type SynergyProfile } from '@core/data
 import { getChineseZodiacByYear, type ChineseElement } from '@core/data/chineseZodiacSigns'
 import { ZODIAC_SIGNS, type ZodiacElement } from '@core/data/zodiacSigns'
 import type { SuitDistribution } from '@core/utils/cardEnergyAnalysis'
-import { getSuitFromId } from '@core/utils/cardEnergyAnalysis'
 import type { HarmonyType } from '@core/utils/elementHarmony'
 import { getZodiacSignFromDate } from '@core/utils/zodiacCalculator'
 import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
 import { buttonClass } from '@/ui/primitives'
-import { hashSeed, parseIsoDate, pickVariant, SUIT_ICONS, type Suit } from './logic'
+import { parseIsoDate, SUIT_ICONS, type Suit } from './logic'
+import {
+  cardElementSynergy,
+  EAST_WEST_SYMBOL,
+  ELEMENT_CYCLE,
+  eastWestHarmony,
+  seededPicker,
+  SUIT_ORDER,
+  SYNERGY_SYMBOL,
+  WESTERN_TO_CHINESE,
+  type CardSynergy,
+  type EastWest,
+} from './resultLogic'
 import { styles } from './motion'
 import { CHINESE_ELEMENT_TONE, TONE, TONE_TEXT, WESTERN_ELEMENT_TONE, type Tone } from './ui'
 
 /** `pick(key)`: one variant of a list key, stable for this reading's seed. */
 export function useSeededText(seed: number) {
   const { raw } = useI18n()
-  return useCallback(
-    (key: string, salt = '') => {
-      const value = raw(key)
-      if (value === undefined) return key
-      return pickVariant(value as string | readonly string[], hashSeed(`${seed}:${key}:${salt}`))
-    },
-    [raw, seed],
-  )
+  return useMemo(() => seededPicker(raw, seed), [raw, seed])
 }
 
 export { panel } from './ui'
@@ -351,69 +355,22 @@ function SignChip({ icon: Icon, label, name, tone }: { icon: LucideIcon; label: 
 // Chinese zodiac (v1 ChineseZodiacSection)
 // ---------------------------------------------------------------------------
 
-const SUIT_TO_CHINESE: Partial<Record<Suit, ChineseElement>> = { wands: 'fire', cups: 'water', swords: 'metal', pentacles: 'earth' }
 const CHINESE_ICONS: Record<ChineseElement, LucideIcon> = { fire: Flame, water: Droplets, wood: Wind, metal: Coins, earth: Mountain }
-export const ELEMENT_CYCLE: Record<ChineseElement, { supports: ChineseElement; weakens: ChineseElement }> = {
-  wood: { supports: 'fire', weakens: 'earth' },
-  fire: { supports: 'earth', weakens: 'metal' },
-  earth: { supports: 'metal', weakens: 'water' },
-  metal: { supports: 'water', weakens: 'wood' },
-  water: { supports: 'wood', weakens: 'fire' },
-}
-const WESTERN_TO_CHINESE: Record<ZodiacElement, ChineseElement> = { fire: 'fire', earth: 'earth', air: 'metal', water: 'water' }
-
-type EastWest = 'identical' | 'productive' | 'neutral' | 'conflicting'
-type CardSynergy = 'same' | 'supports' | 'supported' | 'weakens' | 'weakened'
-
-export function eastWestHarmony(western: ZodiacElement, chinese: ChineseElement): EastWest {
-  const mapped = WESTERN_TO_CHINESE[western]
-  if (mapped === chinese) return 'identical'
-  if (ELEMENT_CYCLE[mapped].supports === chinese || ELEMENT_CYCLE[chinese].supports === mapped) return 'productive'
-  if (ELEMENT_CYCLE[mapped].weakens === chinese || ELEMENT_CYCLE[chinese].weakens === mapped) return 'conflicting'
-  return 'neutral'
-}
-
-/** Dominant card element (≥ 40 % of the minor arcana) and how it relates to the sign's element. */
-export function cardElementSynergy(userElement: ChineseElement, cardIds: number[]): { dominant: ChineseElement | null; synergy: CardSynergy | null } {
-  const counts: Record<ChineseElement, number> = { fire: 0, water: 0, wood: 0, metal: 0, earth: 0 }
-  for (const id of cardIds) {
-    const element = SUIT_TO_CHINESE[(getSuitFromId(id) ?? 'major') as Suit]
-    if (element) counts[element]++
-  }
-  let dominant: ChineseElement | null = null
-  let max = 0
-  for (const [element, count] of Object.entries(counts) as [ChineseElement, number][]) {
-    if (count > max) {
-      max = count
-      dominant = element
-    }
-  }
-  const total = Object.values(counts).reduce((a, b) => a + b, 0)
-  if (total === 0 || max < total * 0.4) dominant = null
-  let synergy: CardSynergy | null = null
-  if (dominant) {
-    if (dominant === userElement) synergy = 'same'
-    else if (ELEMENT_CYCLE[userElement].supports === dominant) synergy = 'supports'
-    else if (ELEMENT_CYCLE[dominant].supports === userElement) synergy = 'supported'
-    else if (ELEMENT_CYCLE[userElement].weakens === dominant) synergy = 'weakens'
-    else if (ELEMENT_CYCLE[dominant].weakens === userElement) synergy = 'weakened'
-  }
-  return { dominant, synergy }
-}
+export { ELEMENT_CYCLE, cardElementSynergy, eastWestHarmony }
 
 const EAST_WEST_STYLE: Record<EastWest, { tone: Tone; symbol: string }> = {
-  identical: { tone: 'accent', symbol: '☯' },
-  productive: { tone: 'success', symbol: '⇄' },
-  conflicting: { tone: 'danger', symbol: '⊘' },
-  neutral: { tone: 'neutral', symbol: '○' },
+  identical: { tone: 'accent', symbol: EAST_WEST_SYMBOL.identical },
+  productive: { tone: 'success', symbol: EAST_WEST_SYMBOL.productive },
+  conflicting: { tone: 'danger', symbol: EAST_WEST_SYMBOL.conflicting },
+  neutral: { tone: 'neutral', symbol: EAST_WEST_SYMBOL.neutral },
 }
 
 const SYNERGY_MESSAGE: Record<CardSynergy, { tone: Tone; symbol: string }> = {
-  same: { tone: 'success', symbol: '=' },
-  supports: { tone: 'accent', symbol: '→' },
-  supported: { tone: 'accent', symbol: '←' },
-  weakens: { tone: 'warning', symbol: '⊗' },
-  weakened: { tone: 'danger', symbol: '⊘' },
+  same: { tone: 'success', symbol: SYNERGY_SYMBOL.same },
+  supports: { tone: 'accent', symbol: SYNERGY_SYMBOL.supports },
+  supported: { tone: 'accent', symbol: SYNERGY_SYMBOL.supported },
+  weakens: { tone: 'warning', symbol: SYNERGY_SYMBOL.weakens },
+  weakened: { tone: 'danger', symbol: SYNERGY_SYMBOL.weakened },
 }
 
 export function ChineseZodiacSection({ birthDate, cardIds, pick }: { birthDate: string; cardIds: number[]; pick: (key: string) => string }) {
@@ -535,7 +492,6 @@ export function ChineseZodiacSection({ birthDate, cardIds, pick }: { birthDate: 
 // Suit distribution (v1 SuitDistributionPieChart + bars), inline SVG
 // ---------------------------------------------------------------------------
 
-const SUIT_ORDER: Suit[] = ['major', 'wands', 'cups', 'swords', 'pentacles']
 /** Chart colours from the Lumen palette (CSS variables, both themes). */
 const SUIT_FILL: Record<Suit, string> = {
   major: 'var(--color-uv-600)',

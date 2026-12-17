@@ -18,8 +18,27 @@ import { tarotDeck } from '@core/data/tarotDeck'
 import { getAllTranslations, loadTarotTranslations } from '@core/data/tarotTranslations'
 import { TAROT_YES_NO, type YesNo } from '@core/data/tarotYesNo'
 import { reversedKeywords } from '@core/data/reversedKeywords'
-import { LAYOUTS, LAYOUT_ORDER, layoutAccessLevel, positionDescKey, positionLabelKey } from '@/features/reading/logic'
+import { boardKind, type BoardKind } from '@/features/reading/board'
+import {
+  LAYOUTS,
+  LAYOUT_ORDER,
+  MAX_QUESTION_LENGTH,
+  MIN_QUESTION_LENGTH,
+  PERSPECTIVES,
+  REVERSED_CHANCE,
+  TOPICS,
+  layoutAccessLevel,
+  positionDescKey,
+  positionLabelKey,
+  subtopicKey,
+  suggestedLayout,
+  topicKey,
+  type LayoutType,
+} from '@/features/reading/logic'
 import { SPREAD_CATEGORIES } from '@/features/spreads/catalog'
+import { SPREADS_COPY, type SpreadText } from '@/features/spreads/copy'
+import { DIAGRAMS, NEW_YEAR_CARD_COUNT, type Diagram } from '@/features/spreads/logic'
+import { NEW_YEAR_EXAMPLE_CARDS } from '@/features/spreads/newYearCopy'
 import type { Locale } from '@/routes/locales'
 
 /** Bumped when the shape changes (the app can refuse a snapshot it does not understand). */
@@ -56,6 +75,100 @@ export interface AppSpread {
   subscriptionOnly: boolean
   categories: string[]
   positions: { label: string; description: string }[]
+  /** Milestone 4: the spread page's copy (tarot-spreads/<slug>). */
+  detail: AppSpreadDetail
+  /** Milestone 4: the spread page's diagram. */
+  diagram: AppDiagram
+  /** Milestone 4: how the tool's card board lays the cards (src/features/reading/board.ts). */
+  board: BoardKind
+}
+
+/** The copy of a spread page (src/features/spreads/copy.ts), meta fields left out. */
+export interface AppSpreadDetail {
+  title: string
+  bestFor: string
+  purpose: string
+  whenToUse: string[]
+  notFor: string
+  questions: string[]
+  /** Worked example: a question and one reflection prompt per position. */
+  example: { question: string; steps: string[] }
+  background: { title: string; paragraphs: string[] } | null
+  tips: { title: string; items: string[] } | null
+  faq: { question: string; answer: string }[]
+  /** The hub's "which spread fits" line (added spreads), else null. */
+  situation: string | null
+}
+
+/**
+ * Diagram geometry (src/features/spreads/logic.ts DIAGRAMS): a width × height box, card centres
+ * in box units from the top left, card width `card` (cards are 2:3), slots in position order.
+ */
+export interface AppDiagram {
+  width: number
+  height: number
+  card: number
+  slots: { x: number; y: number; rotation: 0 | 90; optional: boolean; labelDx: number; labelDy: number }[]
+}
+
+/** The New Year spread (12 months + optional motto), drawn on its own page, free. */
+export interface AppNewYearSpread {
+  id: 'newYear'
+  name: string
+  summary: string
+  cardsLabel: string
+  cardCount: number
+  access: 'free'
+  categories: string[]
+  positionsIntro: string
+  /** 13: January … December, then the motto card (optional). */
+  positions: { label: string; description: string; optional: boolean }[]
+  howTitle: string
+  howSteps: string[]
+  draw: { title: string; intro: string; drawMonths: string; drawMotto: string; mottoLabel: string; optional: string; reset: string }
+  start: string
+  startNote: string
+  exampleIntro: string
+  /** Card ids of the worked example, one per position. */
+  exampleCards: number[]
+  limitsTitle: string
+  limits: string[]
+  related: { title: string; yearCard: { title: string; text: string }; rauhnaechte: { title: string; text: string } | null }
+  cta: { title: string; text: string; button: string }
+  detail: AppSpreadDetail
+  diagram: AppDiagram
+}
+
+/** Labels of the spread pages and the library (src/features/spreads/copy.ts). */
+export interface AppSpreadsCopy {
+  nav: string
+  hub: {
+    title: string
+    intro: string
+    compareTitle: string
+    compareIntro: string
+    howTitle: string
+    howParagraphs: string[]
+    chooseTitle: string
+    choose: { situation: string; spread: string }[]
+    faqTitle: string
+    faq: { question: string; answer: string }[]
+    ctaTitle: string
+    ctaText: string
+    ctaButton: string
+  }
+  /** Page headings ("{count}" in `cards` is a placeholder). */
+  page: Record<string, string>
+  access: { free: string; premium: string; subscription: string; freeText: string; premiumText: string; subscriptionText: string; prices: string }
+}
+
+/** The reading tool's steps: topics, subtopics, time perspectives and its UI texts. */
+export interface AppReadingFlow {
+  topics: { id: string; label: string; suggestedLayout: string | null; subtopics: { id: string; label: string }[] }[]
+  perspectives: { id: string; label: string; description: string; question: string; snapshot: string }[]
+  rules: { minQuestionLength: number; maxQuestionLength: number; reversedChance: number }
+  /** UI texts of the steps, keyed by the website key without "reading." (e.g. "layout.basicFree"). */
+  copy: Record<string, string>
 }
 
 export interface AppContent {
@@ -64,6 +177,10 @@ export interface AppContent {
   lang: Locale
   cards: AppCard[]
   spreads: AppSpread[]
+  /** Milestone 4. */
+  newYearSpread: AppNewYearSpread
+  spreadsCopy: AppSpreadsCopy
+  reading: AppReadingFlow
 }
 
 const UI_TABLES: Record<Locale, () => Promise<TranslationTable>> = {
@@ -116,9 +233,121 @@ async function buildCards(lang: Locale): Promise<AppCard[]> {
   })
 }
 
+function appDiagram(diagram: Diagram): AppDiagram {
+  return {
+    width: diagram.width,
+    height: diagram.height,
+    card: diagram.card,
+    slots: diagram.slots.map((s) => ({ x: s.x, y: s.y, rotation: s.crossing ? 90 : 0, optional: Boolean(s.optional), labelDx: s.labelDx ?? 0, labelDy: s.labelDy ?? 0 })),
+  }
+}
+
+function spreadDetail(s: SpreadText): AppSpreadDetail {
+  return {
+    title: s.title,
+    bestFor: s.bestFor,
+    purpose: s.purpose,
+    whenToUse: [...s.whenToUse],
+    notFor: s.notFor,
+    questions: [...s.questions],
+    example: { question: s.example.question, steps: [...s.example.steps] },
+    background: s.background ? { title: s.background.title, paragraphs: [...s.background.paragraphs] } : null,
+    tips: s.tips ? { title: s.tips.title, items: [...s.tips.items] } : null,
+    faq: (s.faq ?? []).map((f) => ({ question: f.question, answer: f.answer })),
+    situation: s.situation ?? null,
+  }
+}
+
+function buildNewYear(lang: Locale): AppNewYearSpread {
+  const s = SPREADS_COPY[lang].spreads.newYear
+  return {
+    id: 'newYear',
+    name: s.name,
+    summary: s.summary,
+    cardsLabel: s.cardsLabel,
+    cardCount: NEW_YEAR_CARD_COUNT,
+    access: 'free',
+    categories: [...SPREAD_CATEGORIES.newYear],
+    positionsIntro: s.positionsIntro,
+    positions: s.positions.map((p, i) => ({ label: p.label, description: p.desc, optional: Boolean(DIAGRAMS.newYear.slots[i]?.optional) })),
+    howTitle: s.howTitle,
+    howSteps: [...s.howSteps],
+    draw: { title: s.draw.title, intro: s.draw.intro, drawMonths: s.draw.drawMonths, drawMotto: s.draw.drawMotto, mottoLabel: s.draw.mottoLabel, optional: s.draw.optional, reset: s.draw.reset },
+    start: s.start,
+    startNote: s.startNote,
+    exampleIntro: s.exampleIntro,
+    exampleCards: [...NEW_YEAR_EXAMPLE_CARDS],
+    limitsTitle: s.limitsTitle,
+    limits: [...s.limits],
+    related: { title: s.related.title, yearCard: { ...s.related.yearCard }, rauhnaechte: s.related.rauhnaechte ? { ...s.related.rauhnaechte } : null },
+    cta: { ...s.cta },
+    detail: spreadDetail(s),
+    diagram: appDiagram(DIAGRAMS.newYear),
+  }
+}
+
+function buildSpreadsCopy(lang: Locale): AppSpreadsCopy {
+  const c = SPREADS_COPY[lang]
+  const h = c.hub
+  return {
+    nav: c.navSpreads,
+    hub: {
+      title: h.title,
+      intro: h.intro,
+      compareTitle: h.compareTitle,
+      compareIntro: h.compareIntro,
+      howTitle: h.howTitle,
+      howParagraphs: [...h.howParagraphs],
+      chooseTitle: h.chooseTitle,
+      choose: h.choose.map((x) => ({ situation: x.situation, spread: x.spread })),
+      faqTitle: h.faqTitle,
+      faq: h.faq.map((f) => ({ question: f.question, answer: f.answer })),
+      ctaTitle: h.ctaTitle,
+      ctaText: h.ctaText,
+      ctaButton: h.ctaButton,
+    },
+    page: { ...c.page },
+    access: { ...c.access },
+  }
+}
+
+/** Keys of the reading tool's step texts (ReadingTool.client.tsx), without the "reading." prefix. */
+export const READING_FLOW_COPY_KEYS = [
+  'chooseTheme', 'themeSubtitle', 'chooseSubtopic', 'yourQuestion', 'questionSubtitle', 'theme', 'questionPlaceholder', 'minChars',
+  'personalization', 'personalizationSubtitle', 'profileSigns', 'useProfileSigns', 'useBirthdate', 'editAstroProfile', 'birthdate',
+  'yourSign', 'yourMoonSign', 'birthdateNote', 'noProfileSigns', 'createAstroProfile',
+  'perspective', 'perspectiveSubtitle', 'perspectiveNote',
+  'layoutTitle', 'layoutSubtitle', 'layout.basicFree', 'layout.premium', 'layout.subscriptionOnly', 'layout.suggested', 'layout.premiumHint',
+  'layout.subscriptionHint', 'premiumRequired', 'premiumLayoutHint', 'upgradeToPremium', 'subscriptionRequired', 'subscriptionLayoutHint',
+  'upgradeToSubscription', 'ready', 'readySubtitle', 'readySubtitle5', 'readySubtitle10', 'readySubtitleCount', 'yourQuestionLabel',
+  'cardCount', 'drawCards', 'shuffling', 'shufflingSubtitle', 'yourCards', 'allRevealed', 'clickToRevealSequential', 'revealPrevious',
+  'clickToReveal', 'showInterpretation', 'back', 'next',
+] as const
+
+async function buildReadingFlow(lang: Locale): Promise<AppReadingFlow> {
+  const t = await uiTranslator(lang)
+  return {
+    topics: TOPICS.map((topic) => ({
+      id: topic.id,
+      label: t(topicKey(topic.id)),
+      suggestedLayout: suggestedLayout(topic.id),
+      subtopics: topic.subtopics.map((id) => ({ id, label: t(subtopicKey(topic.id, id)) })),
+    })),
+    perspectives: PERSPECTIVES.map((id) => ({
+      id,
+      label: t(`reading.perspective.${id}`),
+      description: t(`reading.perspective.${id}Desc`),
+      question: t(`reading.perspective.${id}Question`),
+      snapshot: t(`reading.perspective.${id}Snapshot`),
+    })),
+    rules: { minQuestionLength: MIN_QUESTION_LENGTH, maxQuestionLength: MAX_QUESTION_LENGTH, reversedChance: REVERSED_CHANCE },
+    copy: Object.fromEntries(READING_FLOW_COPY_KEYS.map((key) => [key, t(`reading.${key}`)])),
+  }
+}
+
 async function buildSpreads(lang: Locale): Promise<AppSpread[]> {
   const t = await uiTranslator(lang)
-  return LAYOUT_ORDER.map((id): AppSpread => {
+  return LAYOUT_ORDER.map((id: LayoutType): AppSpread => {
     const layout = LAYOUTS[id]
     const level = layoutAccessLevel(id)
     return {
@@ -130,6 +359,9 @@ async function buildSpreads(lang: Locale): Promise<AppSpread[]> {
       subscriptionOnly: level === 'subscription',
       categories: [...SPREAD_CATEGORIES[id]],
       positions: layout.positions.map((position) => ({ label: t(positionLabelKey(position, id)), description: t(positionDescKey(position, id)) })),
+      detail: spreadDetail(SPREADS_COPY[lang].spreads[id]),
+      diagram: appDiagram(DIAGRAMS[id]),
+      board: boardKind(id),
     }
   })
 }
@@ -140,8 +372,8 @@ export function contentVersion(value: unknown): string {
 }
 
 export async function buildAppContent(lang: Locale): Promise<AppContent> {
-  const [cards, spreads] = await Promise.all([buildCards(lang), buildSpreads(lang)])
+  const [cards, spreads, reading] = await Promise.all([buildCards(lang), buildSpreads(lang), buildReadingFlow(lang)])
   if (cards.length !== CARD_COUNT) throw new Error(`app content: ${cards.length} cards for ${lang}, expected ${CARD_COUNT}`)
-  const body = { schema: APP_CONTENT_SCHEMA, lang, cards, spreads }
+  const body = { schema: APP_CONTENT_SCHEMA, lang, cards, spreads, newYearSpread: buildNewYear(lang), spreadsCopy: buildSpreadsCopy(lang), reading }
   return { version: contentVersion(body), ...body }
 }
