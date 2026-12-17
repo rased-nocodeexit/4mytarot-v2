@@ -5,7 +5,8 @@ import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, w
 
 import { CARD_BACK, cardImage } from '@/content/cardImages';
 
-import { CARD_ASPECT, colors, radius } from './theme';
+import { makeStyles } from './ThemeProvider';
+import { CARD_ASPECT, radius } from './theme';
 
 const cardRadius = (width: number) => Math.max(6, Math.round(width * 0.06));
 
@@ -23,6 +24,7 @@ export function CardImage({
   label?: string;
   style?: StyleProp<ViewStyle>;
 }) {
+  const styles = useStyles();
   const height = width / CARD_ASPECT;
   return (
     <View
@@ -57,6 +59,7 @@ export interface FlipCardProps {
 /** A card that turns over (rotateY) on tap; with reduced motion it simply appears. */
 export function FlipCard({ cardKey, reversed, revealed, width, onReveal, hiddenLabel, hiddenHint, revealedLabel }: FlipCardProps) {
   const reduceMotion = useReducedMotion();
+  const styles = useStyles();
   const turn = useSharedValue(revealed ? 180 : 0);
 
   useEffect(() => {
@@ -96,14 +99,14 @@ export function FlipCard({ cardKey, reversed, revealed, width, onReveal, hiddenL
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   frame: {
     overflow: 'hidden',
-    backgroundColor: colors.surfaceSunken,
+    backgroundColor: c.surfaceSunken,
     borderWidth: 1,
-    borderColor: 'rgba(240, 216, 150, 0.35)',
+    borderColor: c.cardFrame,
   },
   image: { width: '100%', height: '100%' },
   reversed: { transform: [{ rotate: '180deg' }] },
   side: { backfaceVisibility: 'hidden', borderRadius: radius.control },
-});
+}));

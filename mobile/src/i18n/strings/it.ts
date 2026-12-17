@@ -1,4 +1,5 @@
 import type { Strings } from '../types';
+import { featureStrings } from './features';
 
 export const it: Strings = {
   common: {
@@ -24,6 +25,7 @@ export const it: Strings = {
     maybe: 'Forse',
   },
   tabs: {
+    forYou: 'Per te',
     explore: 'Esplora',
     today: 'Oggi',
     draw: 'Stendi',
@@ -597,4 +599,5 @@ export const it: Strings = {
     addSign: 'Inserisci la data di nascita per il tuo oroscopo del giorno.',
     moreAstro: 'Altro in Esplora',
   },
+  ...featureStrings('it'),
 };

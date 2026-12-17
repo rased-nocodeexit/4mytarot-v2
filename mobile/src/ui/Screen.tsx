@@ -1,54 +1,77 @@
 import { LinearGradient } from 'expo-linear-gradient';
-import type { ReactNode } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import { BottomTabBarHeightContext } from 'expo-router/tabs';
+import { useContext, type ReactNode } from 'react';
+import { KeyboardAvoidingView, Platform, RefreshControl, ScrollView, View, type StyleProp, type ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { colors, space } from './theme';
+import { makeStyles, useTheme } from './ThemeProvider';
+import { MAX_WIDTH, space, WIDE_WIDTH } from './theme';
 
-/** Content width on tablets and the web preview: a phone column. */
-export const MAX_WIDTH = 560;
+export { MAX_WIDTH, WIDE_WIDTH };
 
 export interface ScreenProps {
   children: ReactNode;
   /** Scrolls by default; the card ritual lays out its own stage. */
   scroll?: boolean;
-  /** Below a native header: no top inset. */
+  /** Below a native header: no top inset, no aura. */
   underHeader?: boolean;
   contentStyle?: StyleProp<ViewStyle>;
   footer?: ReactNode;
+  /** Pull to refresh. */
+  onRefresh?: () => void;
+  refreshing?: boolean;
+  /** Wider column on tablets (two-column layouts); phones are unaffected. */
+  wide?: boolean;
+  /** Pinned above the scrolling content (e.g. a segmented control). */
+  header?: ReactNode;
 }
 
-/** A screen on the night canvas with a faint gold aura at the top (the website's scene). */
-export function Screen({ children, scroll = true, underHeader, contentStyle, footer }: ScreenProps) {
+/** A screen on the night (or ivory) canvas with a faint gold aura at the top (the website's scene). */
+export function Screen({ children, scroll = true, underHeader, contentStyle, footer, onRefresh, refreshing = false, wide, header }: ScreenProps) {
   const insets = useSafeAreaInsets();
-  const padTop = underHeader ? space.lg : insets.top + space.lg;
+  const styles = useStyles();
+  const { colors } = useTheme();
+  // Inside a tab: the (translucent on iOS) tab bar covers the bottom; else the home indicator.
+  const tabBarHeight = useContext(BottomTabBarHeightContext);
+  const tabBar = Platform.OS === 'ios' ? tabBarHeight : tabBarHeight === undefined ? undefined : 0;
+  const bottom = tabBar ?? insets.bottom;
+  const padTop = underHeader || header ? space.lg : insets.top + space.lg;
+  const column = [styles.content, { maxWidth: wide ? WIDE_WIDTH : MAX_WIDTH }];
   const body = scroll ? (
     <ScrollView
-      contentContainerStyle={[styles.content, { paddingTop: padTop, paddingBottom: space.xxxl }, contentStyle]}
+      contentContainerStyle={[column, { paddingTop: padTop, paddingBottom: space.xxxl + (footer ? 0 : bottom) }, contentStyle]}
       keyboardShouldPersistTaps="handled"
+      keyboardDismissMode="on-drag"
       contentInsetAdjustmentBehavior="never"
+      scrollIndicatorInsets={{ bottom: tabBar ?? 0 }}
+      refreshControl={
+        onRefresh ? (
+          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent} colors={[colors.accent]} progressBackgroundColor={colors.surfaceFloat} />
+        ) : undefined
+      }
     >
       {children}
     </ScrollView>
   ) : (
-    <View style={[styles.content, styles.fill, { paddingTop: padTop }, contentStyle]}>{children}</View>
+    <View style={[column, styles.fill, { paddingTop: padTop, paddingBottom: tabBar ?? 0 }, contentStyle]}>{children}</View>
   );
   return (
     <View style={styles.root}>
-      {underHeader ? null : (
-        <LinearGradient pointerEvents="none" colors={['rgba(224, 179, 82, 0.13)', 'rgba(224, 179, 82, 0.03)', 'rgba(7, 7, 6, 0)']} locations={[0, 0.45, 1]} style={styles.aura} />
-      )}
+      {underHeader ? null : <LinearGradient pointerEvents="none" colors={colors.aura} locations={[0, 0.45, 1]} style={styles.aura} />}
+      {header ? <View style={[styles.header, { paddingTop: underHeader ? 0 : insets.top }]}>{header}</View> : null}
       <KeyboardAvoidingView style={styles.fill} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         {body}
-        {footer ? <View style={{ paddingBottom: insets.bottom }}>{footer}</View> : null}
+        {footer ? <View style={[styles.footer, { paddingBottom: Math.max(insets.bottom, space.sm) }]}>{footer}</View> : null}
       </KeyboardAvoidingView>
     </View>
   );
 }
 
-const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: colors.surface },
+const useStyles = makeStyles((c) => ({
+  root: { flex: 1, backgroundColor: c.surface },
   fill: { flex: 1 },
-  aura: { position: 'absolute', top: 0, left: 0, right: 0, height: 360 },
-  content: { paddingHorizontal: space.xl, gap: space.lg, width: '100%', maxWidth: MAX_WIDTH, alignSelf: 'center' },
-});
+  aura: { position: 'absolute', top: 0, left: 0, right: 0, height: 380 },
+  header: { zIndex: 2 },
+  content: { paddingHorizontal: space.xl - 4, gap: space.lg, width: '100%', alignSelf: 'center' },
+  footer: { borderTopWidth: 1, borderTopColor: c.line, backgroundColor: c.surface },
+}));

@@ -95,11 +95,15 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   // URL schemes must start with a letter, so `4mytarot://` is not a valid scheme. Links from
   // notifications are routed by their path inside the app (src/notifications/links.ts).
   scheme: 'fourmytarot',
-  userInterfaceStyle: 'dark',
+  // Night (default) or ivory, chosen in Settings → Appearance; "system" follows the device.
+  userInterfaceStyle: 'automatic',
   backgroundColor: '#070706',
   ios: {
     bundleIdentifier: BUNDLE_ID,
-    supportsTablet: false,
+    // iPad: the same app in a centred column (two columns where a screen has room).
+    supportsTablet: true,
+    // Portrait only, so iPad multitasking (which needs every orientation) is declined.
+    requireFullScreen: true,
     usesAppleSignIn: true,
     config: { usesNonExemptEncryption: false },
     infoPlist: { CFBundleAllowMixedLocalizations: true },

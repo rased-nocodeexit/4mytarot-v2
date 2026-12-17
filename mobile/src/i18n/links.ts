@@ -1,6 +1,8 @@
 import { API_BASE } from '@/config';
 import type { Lang } from '@/content/types';
 
+import { SITE_PATHS, type SitePage } from './sitePaths';
+
 /**
  * Legal pages of the website per language (ROUTE_PATHS in src/routes/paths.ts of the website;
  * keep in sync if a slug ever changes there).
@@ -19,3 +21,9 @@ export type LegalPage = 'privacy' | 'terms' | 'imprint' | 'accountDeletion';
 
 export const legalUrl = (lang: Lang, page: LegalPage) => `${API_BASE}/${lang}/${LEGAL[lang][page]}/`;
 export const homeUrl = (lang: Lang) => `${API_BASE}/${lang}/`;
+
+/** A website page in the language (share links, pages the app does not have). */
+export const siteUrl = (lang: Lang, page: SitePage, suffix = '') => {
+  const path = SITE_PATHS[lang][page];
+  return `${API_BASE}/${lang}/${path ? `${path}/` : ''}${suffix ? `${suffix.replace(/^\/+/, '')}` : ''}`;
+};
