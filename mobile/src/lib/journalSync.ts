@@ -13,8 +13,11 @@ import type { JournalPatch, ReadingNoteDto, SaveReadingBody, SavedReadingDto } f
 
 import { cleanNote, isMood, type JournalReading, type Mood } from './journal';
 
+/** A journal change: note, mood and the later reflection (PATCH /api/readings/[id]). */
+export type SyncPatch = JournalPatch & { reflection?: string | null };
+
 /** Changes not yet confirmed by the server, per account reading id. */
-export type Pending = Record<string, JournalPatch>;
+export type Pending = Record<string, SyncPatch>;
 
 /** Errors after which a change is kept and sent again later (no connection, server trouble). */
 const RETRYABLE = new Set<ApiErrorCode>(['offline', 'timeout', 'network', 'server_error', 'rate_limited', 'unknown']);
@@ -30,28 +33,34 @@ export function fromDto(dto: SavedReadingDto, pending: Pending = {}): JournalRea
     createdAt: dto.createdAt,
     layout: dto.layout,
     topic: dto.topic,
+    subtopic: dto.subtopic ?? null,
     question: dto.question,
     cards: dto.cards,
+    sunSign: dto.sunSign ?? null,
+    moonSign: dto.moonSign ?? null,
     note: change.note !== undefined ? change.note : (dto.note ?? null),
+    reflection: change.reflection !== undefined ? change.reflection : (dto.reflection ?? null),
     mood: change.mood !== undefined ? change.mood : serverMood,
     interpretation: dto.interpretation,
   };
 }
 
 /** Adds a change to the pending ones (a later change of the same field wins). */
-export function addPending(pending: Pending, id: string, patch: JournalPatch): Pending {
-  const next: JournalPatch = { ...pending[id] };
+export function addPending(pending: Pending, id: string, patch: SyncPatch): Pending {
+  const next: SyncPatch = { ...pending[id] };
   if (patch.note !== undefined) next.note = cleanNote(patch.note);
+  if (patch.reflection !== undefined) next.reflection = cleanNote(patch.reflection);
   if (patch.mood !== undefined) next.mood = patch.mood;
   return { ...pending, [id]: next };
 }
 
 /** Removes what the server confirmed, unless that field changed again meanwhile. */
-export function confirmPending(pending: Pending, id: string, sent: JournalPatch): Pending {
+export function confirmPending(pending: Pending, id: string, sent: SyncPatch): Pending {
   const current = pending[id];
   if (!current) return pending;
-  const rest: JournalPatch = { ...current };
+  const rest: SyncPatch = { ...current };
   if (sent.note !== undefined && rest.note === sent.note) delete rest.note;
+  if (sent.reflection !== undefined && rest.reflection === sent.reflection) delete rest.reflection;
   if (sent.mood !== undefined && rest.mood === sent.mood) delete rest.mood;
   const { [id]: _done, ...others } = pending;
   return Object.keys(rest).length ? { ...others, [id]: rest } : others;
@@ -78,7 +87,7 @@ export interface FlushResult {
 export async function flushPending(
   pending: Pending,
   knownIds: ReadonlySet<string>,
-  patch: (id: string, body: JournalPatch) => Promise<ReadingNoteDto>,
+  patch: (id: string, body: SyncPatch) => Promise<ReadingNoteDto>,
   errorCode: (e: unknown) => ApiErrorCode,
 ): Promise<FlushResult> {
   let next = pending;
@@ -106,9 +115,12 @@ export async function flushPending(
 export function uploadBody(reading: JournalReading & { interpretationId?: string | null }): SaveReadingBody {
   return {
     topic: reading.topic,
+    ...(reading.subtopic ? { subtopic: reading.subtopic } : {}),
     question: reading.question,
     layout: reading.layout,
     cards: reading.cards,
+    // The reading flow's signs (POST /api/readings accepts them like the website's save body).
+    ...(reading.sunSign || reading.moonSign ? ({ sunSign: reading.sunSign ?? null, moonSign: reading.moonSign ?? null } as object) : {}),
     interpretationId: reading.interpretationId ?? null,
     note: cleanNote(reading.note),
     mood: reading.mood,

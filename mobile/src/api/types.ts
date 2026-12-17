@@ -11,6 +11,8 @@ export interface ApiUser {
   displayName: string | null;
   preferredLanguage?: string | null;
   emailVerified?: boolean;
+  /** 18+ confirmed for the account (website age gate; POST /api/me/age-verified). */
+  ageVerified?: boolean;
   /** False for Google/Apple-only accounts: deleting the account needs no password then. */
   hasPassword?: boolean;
   /** Birth data of the astro profile (website and app share it). */
@@ -73,6 +75,9 @@ export interface SaveReadingBody {
   note?: string | null;
   mood?: Mood | null;
   createdAt?: string | null;
+  /** The reading's signs (reading/result save body). */
+  sunSign?: string | null;
+  moonSign?: string | null;
 }
 
 export interface PersonalInterpretationDto {
@@ -113,6 +118,8 @@ export interface ReadingNoteDto {
 /** PATCH /api/readings/[id]: any of the journal fields. */
 export interface JournalPatch {
   note?: string | null;
+  /** "How did it turn out?" (the website's reflection, same field). */
+  reflection?: string | null;
   mood?: Mood | null;
 }
 

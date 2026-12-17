@@ -19,9 +19,16 @@ export interface JournalReading {
   /** Spread id (the website's layout id). */
   layout: string;
   topic: string;
+  /** The website's subtopic id or label (readings from the reading flow), else absent. */
+  subtopic?: string | null;
   question: string | null;
   cards: DrawnCardBody[];
+  /** The reading's sun and moon sign (reading flow), else absent. */
+  sunSign?: string | null;
+  moonSign?: string | null;
   note: string | null;
+  /** "How did it turn out?": written later, the same field as on the website. */
+  reflection?: string | null;
   mood: Mood | null;
   interpretation: PersonalInterpretationDto | null;
   /** Id of that interpretation on the server (device readings): sent when the reading is uploaded. */
