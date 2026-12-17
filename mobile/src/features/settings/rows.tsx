@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Platform, Pressable, Switch, View } from 'react-native';
+import { Platform, Pressable, Switch, View, StyleSheet } from 'react-native';
 
 import { haptics } from '@/lib/haptics';
 import { Icon, type IconName } from '@/ui/Icon';
@@ -20,7 +20,8 @@ export function SettingsGroup({ title, footer, children }: { title?: string; foo
       ) : null}
       <View style={styles.card}>
         {items.map((child, i) => (
-          <View key={i} style={i > 0 ? styles.divider : undefined}>
+          <View key={i}>
+            {i > 0 ? <View style={styles.divider} /> : null}
             {child}
           </View>
         ))}
@@ -177,7 +178,7 @@ const useStyles = makeStyles((c) => ({
   group: { gap: space.sm },
   groupTitle: { marginLeft: space.xs },
   card: { borderRadius: radius.card, borderWidth: 1, borderColor: c.line, backgroundColor: c.surfaceRaised, overflow: 'hidden' },
-  divider: { borderTopWidth: 1, borderTopColor: c.line, marginLeft: space.lg },
+  divider: { height: StyleSheet.hairlineWidth, backgroundColor: c.lineStrong, marginLeft: space.lg },
   footer: { marginHorizontal: space.xs },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: HIT + 12, paddingVertical: space.md, paddingHorizontal: space.lg },
   pressed: { backgroundColor: c.surfaceSunken },

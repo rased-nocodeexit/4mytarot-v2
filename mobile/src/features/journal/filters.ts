@@ -3,6 +3,8 @@
  * search over question, note, spread name and card names.
  */
 import { TOPIC_IDS, type TopicId } from '@/api/types';
+import { bundledContent } from '@/content/bundled';
+import { LANGS } from '@/content/types';
 import type { JournalReading } from '@/lib/journal';
 
 /**
@@ -13,7 +15,19 @@ import type { JournalReading } from '@/lib/journal';
 export function topicId(topic: string, labels: readonly { id: string; label: string }[]): TopicId | null {
   if ((TOPIC_IDS as readonly string[]).includes(topic)) return topic as TopicId;
   const hit = labels.find((l) => l.label === topic || l.id === topic);
-  return hit && (TOPIC_IDS as readonly string[]).includes(hit.id) ? (hit.id as TopicId) : null;
+  if (hit && (TOPIC_IDS as readonly string[]).includes(hit.id)) return hit.id as TopicId;
+  // Saved on the website in another language: the topic labels of all six languages.
+  const any = allTopicLabels().get(topic);
+  return any && (TOPIC_IDS as readonly string[]).includes(any) ? (any as TopicId) : null;
+}
+
+let cache: Map<string, string> | null = null;
+/** Label → topic id over every language's reading tool (bundled snapshots), built once. */
+function allTopicLabels(): Map<string, string> {
+  if (cache) return cache;
+  cache = new Map();
+  for (const lang of LANGS) for (const topic of bundledContent(lang).reading?.topics ?? []) cache.set(topic.label, topic.id);
+  return cache;
 }
 
 export interface JournalFilter {

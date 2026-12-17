@@ -50,7 +50,8 @@ export function HubCard({ type, access, isNew, refresh, hero }: { type: Personal
   return (
     <Panel
       tone={hero ? 'feature' : 'raised'}
-      onPress={() => open(type)}
+      // Life areas hold their own chips (nested buttons are invalid on the web).
+      onPress={openItem && type === 'life-area-horoscope' ? undefined : () => open(type)}
       accessibilityLabel={`${t(item.title)}${fresh ? `, ${t('ui.new')}` : ''}${openItem ? '' : `, ${t('ui.premium.locked')}`}`}
       style={styles.card}
     >

@@ -205,16 +205,10 @@ export default function Today() {
             <Panel tone="feature" style={styles.stagePanel}>
               {cardStage}
             </Panel>
-            <TodayAstro />
+            {details ? <TodayAstro /> : null}
           </View>
-          <View style={styles.right}>
-            {details ?? (
-              <Panel tone="sunken">
-                <AppText variant="heading">{t('today.eyebrow')}</AppText>
-                <AppText muted>{t('today.tapToReveal')}</AppText>
-              </Panel>
-            )}
-          </View>
+          {/* Before the reveal the sky fills the second column; afterwards the card's meaning. */}
+          <View style={styles.right}>{details ?? <TodayAstro />}</View>
         </View>
       ) : (
         <>

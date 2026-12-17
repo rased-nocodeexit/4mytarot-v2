@@ -331,7 +331,7 @@ function OptionCard({ icon, title, text, selected, onPress, wide }: { icon: Icon
       <View style={[styles.optionIcon, selected && styles.optionIconOn]}>
         <Icon name={icon} size={22} color={selected ? colors.accentInk : colors.accent} />
       </View>
-      <View style={styles.flex}>
+      <View style={wide ? styles.flex : styles.optionBody}>
         <AppText variant="bodyStrong">{title}</AppText>
         {text ? (
           <AppText variant="small" muted numberOfLines={wide ? undefined : 3}>
@@ -339,7 +339,11 @@ function OptionCard({ icon, title, text, selected, onPress, wide }: { icon: Icon
           </AppText>
         ) : null}
       </View>
-      {selected ? <Icon name="checkmark-circle" size={22} /> : null}
+      {selected ? (
+        <View style={wide ? undefined : styles.optionCheck}>
+          <Icon name="checkmark-circle" size={22} />
+        </View>
+      ) : null}
     </Pressable>
   );
 }
@@ -416,10 +420,11 @@ const useStyles = makeStyles((c) => ({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   gridItem: { flexGrow: 1, flexBasis: '46%' },
   list: { gap: space.sm },
+  // Grid tiles stack icon over text (long topic names in German / Turkish need the full width).
   option: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: space.md,
+    flexDirection: 'column',
+    alignItems: 'flex-start',
+    gap: space.sm,
     minHeight: HIT + 24,
     padding: space.md,
     borderRadius: radius.card,
@@ -428,8 +433,10 @@ const useStyles = makeStyles((c) => ({
     backgroundColor: c.surfaceRaised,
     height: '100%',
   },
-  optionWide: { height: undefined },
+  optionWide: { height: undefined, flexDirection: 'row', alignItems: 'center', gap: space.md },
+  optionCheck: { position: 'absolute', top: space.md, right: space.md },
   optionOn: { borderColor: c.accent, backgroundColor: c.accentSoft },
+  optionBody: { alignSelf: 'stretch', gap: 2 },
   optionIcon: { width: 40, height: 40, borderRadius: 12, backgroundColor: c.accentSoft, alignItems: 'center', justifyContent: 'center' },
   optionIconOn: { backgroundColor: c.accent },
   pressed: { opacity: 0.85, transform: [{ scale: 0.99 }] },

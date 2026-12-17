@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Pressable, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 
 import { haptics } from '@/lib/haptics';
 
@@ -70,7 +70,8 @@ export function RowGroup({ children }: { children: ReactNode }) {
   return (
     <View style={styles.group}>
       {items.map((child, i) => (
-        <View key={i} style={i > 0 ? styles.divider : undefined}>
+        <View key={i}>
+          {i > 0 ? <View style={styles.divider} /> : null}
           {child}
         </View>
       ))}
@@ -94,5 +95,5 @@ const useStyles = makeStyles((c) => ({
   glyph: { fontSize: 20, lineHeight: 24, color: c.accent },
   body: { flex: 1, gap: 2 },
   group: { borderRadius: radius.card, borderWidth: 1, borderColor: c.line, backgroundColor: c.surfaceRaised, overflow: 'hidden' },
-  divider: { borderTopWidth: 1, borderTopColor: c.line, marginLeft: space.lg },
+  divider: { height: StyleSheet.hairlineWidth, backgroundColor: c.lineStrong, marginLeft: space.lg },
 }));
