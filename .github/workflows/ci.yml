@@ -50,10 +50,12 @@ jobs:
           install -m 700 -d ~/.ssh
           printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
           printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
-          # The connection itself sometimes fails (ssh exit 255 within seconds, three times in
-          # December 2026). Retry only those quick failures: a drop after the build started
-          # must not start a second deploy.
-          for attempt in 1 2 3; do
+          # The connection itself sometimes fails (ssh exit 255 within seconds, several times in
+          # December 2026; once three quick retries 30 s apart all failed and the server saw no
+          # connection at all). Retry only those quick failures, with growing pauses (30 s, 1, 2,
+          # 4 min): a drop after the build started must not start a second deploy.
+          pause=30
+          for attempt in 1 2 3 4 5; do
             start=$(date +%s)
             set +e
             git archive --format=tar.gz HEAD | ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes \
@@ -63,7 +65,9 @@ jobs:
             set -e
             if [ "$rc" -eq 0 ]; then exit 0; fi
             if [ "$rc" -ne 255 ] || [ $(( $(date +%s) - start )) -gt 90 ]; then exit "$rc"; fi
-            echo "::warning::ssh connection failed (attempt $attempt), retrying in 30 s"
-            sleep 30
+            [ "$attempt" -eq 5 ] && break
+            echo "::warning::ssh connection failed (attempt $attempt), retrying in $pause s"
+            sleep "$pause"
+            pause=$(( pause * 2 ))
           done
           exit 255
