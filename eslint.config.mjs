@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Local, git-ignored data and one-off helper scripts.
     ".data/**",
+    // The native app has its own package, lint and TypeScript setup (mobile/README.md).
+    "mobile/**",
   ]),
 ]);
 
