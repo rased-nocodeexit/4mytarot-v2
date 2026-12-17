@@ -5,7 +5,7 @@ import { Alert, View } from 'react-native';
 import { haptics } from '@/lib/haptics';
 import { useT } from '@/state/settings';
 import { AppText } from '@/ui/Text';
-import { makeStyles } from '@/ui/ThemeProvider';
+import { makeStyles, ThemeOverride } from '@/ui/ThemeProvider';
 import { darkPalette, fonts, radius, space } from '@/ui/theme';
 
 import { shareImage, shareText, type SharePayload } from './share';
@@ -25,7 +25,9 @@ export function ShareFrame({ children, url, frameRef, width = 360 }: { children:
       <AppText style={styles.brand} maxFontSizeMultiplier={1}>
         4MYTAROT
       </AppText>
-      <View style={styles.body}>{children}</View>
+      <View style={styles.body}>
+        <ThemeOverride scheme="dark">{children}</ThemeOverride>
+      </View>
       <View style={styles.rule} />
       <AppText style={styles.url} maxFontSizeMultiplier={1} numberOfLines={1}>
         {url.replace(/^https?:\/\//, '')}

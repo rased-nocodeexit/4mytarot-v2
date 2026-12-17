@@ -1,3 +1,4 @@
+import { useId } from 'react';
 import { View } from 'react-native';
 import Svg, { Circle, Defs, LinearGradient as SvgGradient, Stop } from 'react-native-svg';
 
@@ -11,6 +12,7 @@ const clamp = (n: number) => Math.max(0, Math.min(100, Math.round(n)));
 export function ScoreRing({ value, size = 112, label, caption }: { value: number; size?: number; label: string; caption?: string }) {
   const { colors } = useTheme();
   const styles = useStyles();
+  const gradientId = `foil${useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   const v = clamp(value);
   const stroke = Math.max(6, Math.round(size * 0.075));
   const r = (size - stroke) / 2;
@@ -20,7 +22,7 @@ export function ScoreRing({ value, size = 112, label, caption }: { value: number
       <View style={{ width: size, height: size }}>
         <Svg width={size} height={size}>
           <Defs>
-            <SvgGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+            <SvgGradient id={gradientId} x1="0" y1="0" x2="1" y2="1">
               <Stop offset="0" stopColor={colors.foil[0]} />
               <Stop offset="0.5" stopColor={colors.foil[1]} />
               <Stop offset="1" stopColor={colors.foil[3]} />
@@ -31,7 +33,7 @@ export function ScoreRing({ value, size = 112, label, caption }: { value: number
             cx={size / 2}
             cy={size / 2}
             r={r}
-            stroke="url(#foil)"
+            stroke={`url(#${gradientId})`}
             strokeWidth={stroke}
             strokeLinecap="round"
             fill="none"

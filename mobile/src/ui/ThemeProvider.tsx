@@ -41,6 +41,14 @@ export function AppThemeProvider({ children }: { children: ReactNode }) {
 }
 
 export const useTheme = (): Theme => useContext(ThemeContext);
+
+/** Renders its children in one palette whatever the app theme is (shared pictures stay in the night palette). */
+export function ThemeOverride({ scheme, children }: { scheme: 'dark' | 'light'; children: ReactNode }) {
+  const parent = useContext(ThemeContext);
+  const colors = scheme === 'light' ? lightPalette : darkPalette;
+  const value = useMemo<Theme>(() => ({ ...parent, colors, scheme }), [parent, colors, scheme]);
+  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
+}
 export const useColors = (): Palette => useContext(ThemeContext).colors;
 
 type StyleInput = Parameters<typeof StyleSheet.create>[0];
