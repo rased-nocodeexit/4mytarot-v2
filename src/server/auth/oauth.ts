@@ -167,12 +167,17 @@ export async function exchangeCode(s: OAuthState, code: string, appleUser?: stri
  * provider account is linked to it), else a new account (e-mail verified, no password).
  */
 export async function upsertOAuthUser(provider: Provider, profile: OAuthProfile, locale: Locale): Promise<User> {
+  return (await findOrCreateOAuthUser(provider, profile, locale)).user
+}
+
+/** upsertOAuthUser, also telling whether the account was created now (the apps show onboarding). */
+export async function findOrCreateOAuthUser(provider: Provider, profile: OAuthProfile, locale: Locale): Promise<{ user: User; created: boolean }> {
   const col = await usersCol()
   const field = `oauth.${provider}` as const
   const now = new Date()
 
   const linked = await col.findOne({ [field]: profile.subject })
-  if (linked) return linked
+  if (linked) return { user: linked, created: false }
 
   if (!profile.email || !profile.emailVerified) throw new OAuthError('email_unverified')
 
@@ -189,7 +194,7 @@ export async function upsertOAuthUser(provider: Provider, profile: OAuthProfile,
     if (!byEmail.displayName && profile.name) update.displayName = profile.name
     await col.updateOne({ _id: byEmail._id }, { $set: update })
     if (!byEmail.emailVerified) await destroyAllSessions(byEmail._id)
-    return { ...byEmail, ...update } as User
+    return { user: { ...byEmail, ...update } as User, created: false }
   }
 
   const user: User = {
@@ -213,7 +218,7 @@ export async function upsertOAuthUser(provider: Provider, profile: OAuthProfile,
     updatedAt: now,
   }
   await col.insertOne(user)
-  return user
+  return { user, created: true }
 }
 
 /** Only same-site paths are allowed as the post-login target (shared with the login form). */

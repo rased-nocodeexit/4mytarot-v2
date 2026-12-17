@@ -36,7 +36,8 @@ export interface AdminContext {
 /** Session + MFA state, once per request. */
 const loadAdminState = cache(async () => {
   const session = await getSessionUser()
-  if (!session) return null
+  // The admin is a browser area: an app (bearer) session never counts as an admin session.
+  if (!session || session.client === 'app') return null
   const { sessions, mfa } = await adminCollections()
   const [sessionDoc, mfaDoc] = await Promise.all([
     sessions.findOne({ _id: session.sessionId }, { projection: { mfaVerifiedAt: 1 } }),

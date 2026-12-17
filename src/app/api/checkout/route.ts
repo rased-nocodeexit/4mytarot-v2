@@ -5,6 +5,7 @@ import { LAST_CHECKOUT_COOKIE, billingErrorResponse, requestOrigin } from '@/fea
 import { billingDeps } from '@/features/billing/stripe'
 import { LOCALES } from '@/routes/locales'
 import { href } from '@/routes/registry'
+import { hasBearer } from '@/server/auth/bearer'
 import { requireUser } from '@/server/auth/guards'
 import { assertSameOrigin, noStore, readJson } from '@/server/http'
 import { rateLimit } from '@/server/rateLimit'
@@ -31,6 +32,9 @@ function cookieValue(request: Request, name: string): string | null {
 export async function POST(request: Request) {
   try {
     assertSameOrigin(request)
+    // The mobile apps sell through the App Store / Google Play (RevenueCat, docs/app/API.md);
+    // store rules forbid sending app users to a web checkout, and this route sets a web cookie.
+    if (hasBearer(request.headers)) return Response.json({ error: 'in_app_purchase_only' }, { status: 403, headers: noStore })
     const user = await requireUser()
     const body = Body.parse(await readJson(request))
     if (!(await rateLimit(`checkout:${user._id.toHexString()}`, 10, 600))) {
