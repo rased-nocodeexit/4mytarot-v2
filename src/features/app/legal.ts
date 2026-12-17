@@ -155,7 +155,7 @@ function adsDisclaimer(t: T): LegalSection[] {
 }
 
 function affiliateTerms(lang: Locale, t: T, ctx: LinkContext): LegalSection[] {
-  const k = (key: string) => t(`legal.affiliateTerms.${key}`)
+  const k = (field: string) => t(`legal.affiliateTerms.${field}`)
   const imprintLabel = t('footer.imprint')
   const imprintPath = href(lang, { key: 'imprint' })
   return [

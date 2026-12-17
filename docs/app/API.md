@@ -210,6 +210,8 @@ and on deploy), `Cache-Control: public, max-age=3600`, `ETag: "<version>"`; send
   `free | premium`; `subscriptionOnly: true` marks premium spreads a single-reading credit
   does not open (Decision Mirror).
 - `version` is a hash of the content; `schema` changes only if the shape changes.
+- Milestone 4 adds `spreads[].detail/diagram/board`, `newYearSpread`, `spreadsCopy` and `reading`
+  (topics, subtopics, perspectives, step texts): see "Milestone 4" below.
 - Snapshot for offline use: `npm run app:content` writes the same JSON to
   `mobile/assets/content/<lang>.json` (built by `scripts/app/export-content.ts` from
   `src/features/app/content.ts`). Re-run and commit after card or spread text changes.
@@ -316,7 +318,7 @@ Public, cached, `ETag: "<version>"` (send `If-None-Match` → `304`), `max-age=3
 `dates` are the usual sun-sign dates (`MM-DD`, inclusive; Capricorn runs `12-22`–`01-19`). A
 person's Chinese animal: the row of `chineseYears` (1930–2031) with `start ≤ birth date ≤ end`
 (the year starts at the Chinese New Year, not on 1 January). The website's long sign essays
-(`content/pages/<lang>/zodiac-<sign>.md`) are not part of this bundle.
+(`content/pages/<lang>/zodiac-<sign>.md`) are not part of this bundle: `GET /api/app/v1/signs/{lang}/{sign}` (milestone 4).
 
 ### GET /api/app/v1/astro/ascendant
 
@@ -607,3 +609,500 @@ subscriptions are cancelled by the subscriber in the store).
 
 Also listed in `.env.example` and `docs/OPERATIONS.md`. After deploying run `npm run db:indexes`
 (new collections `pushDevices`, `revenuecatEvents`).
+
+## Milestone 4: feature parity with the website
+
+Everything below follows the rules of milestone 3. Public bundles answer unknown languages with
+`404 { "error": "unknown_language" }`, carry `ETag: "<version>"` (send `If-None-Match` → `304`) and
+`Cache-Control: public, max-age=3600` (articles `900`). Texts are plain strings from the website's
+own data (nothing written for the app). App routes that take a body use `assertNotCrossSite`:
+no `Origin` needed, a stated foreign `Origin` is refused (`403 cross_origin`). **Bearer optional**
+means: without `Authorization` the request is anonymous; a `Bearer` header with an invalid or
+expired token answers `401 unauthorized` (sign in again). App routes never read the web cookie.
+
+### Long-form blocks (`AppBlock`)
+
+Essays, articles and legal texts come as blocks (`src/features/app/blocks.ts`), never HTML:
+
+```json
+[
+  { "type": "heading", "level": 2, "text": "Was ist Tarot?" },
+  { "type": "paragraph", "text": "Der Narr und das Keltische Kreuz …\nZweite Zeile", "links": [
+    { "text": "Narr", "url": "https://4mytarot.com/de/lexikon/der-narr/", "app": { "screen": "lexicon", "cardId": 0 } },
+    { "text": "Keltische Kreuz", "url": "https://4mytarot.com/de/legesysteme/keltisches-kreuz/", "app": { "screen": "spread", "id": "celticCross" } }
+  ] },
+  { "type": "list", "ordered": false, "items": ["eins Ja-Nein", "zwei"], "links": [ … ] },
+  { "type": "quote", "text": "…" },
+  { "type": "image", "url": "https://4mytarot.com/og/ratgeber.jpg", "alt": "…" },
+  { "type": "definitions", "items": [{ "term": "Zahlungen – Stripe …", "text": "…" }] }
+]
+```
+
+- `\n` inside a paragraph is a line break. Bold/italic markers are removed.
+- `links` (optional) lists the block's links in order; `text` is the label as it appears in the
+  block's text (underline that occurrence). `url` is the absolute website URL (or `mailto:`).
+- `app` is the app screen for a website link where one exists, else `null` (open `url` in the
+  browser). Screens: `{ screen: "lexicon", cardId }`, `{ screen: "article", kind: "guide"|"card"|"blog", slug }`,
+  `{ screen: "spread", id }`, `{ screen: "horoscope", sign, period, year? }`, `{ screen: "sign", sign }`,
+  `{ screen: "chineseSign", sign }`, `{ screen: "moon", year?, month? }`, `{ screen: "retrogrades", year? }`,
+  `{ screen: "combinations", group? }`, `{ screen: "legal", page }`, and plain screens
+  `reading dailyCard yesNo loveTarot birthCard yearCard lifePath rauhnaechte lexicon spreads articles
+  signs chineseSigns moonSigns moon fullMoon ascendant horoscopes compatibility contact premium journal account`.
+  Treat a screen the app does not have like `null`. A lexicon link has `app: null` when the
+  language has no lexicon row for that slug.
+
+### POST /api/app/v1/reading/result (bearer optional)
+
+The result of one drawn reading: every section of the website's result view
+(`src/features/reading/ReadingResult.tsx`), resolved in the language (`src/features/app/readingResult.ts`).
+
+```json
+{
+  "key": "9f0c2a5be17d43aa01ff",
+  "lang": "de",
+  "layout": "loveCross",
+  "cards": [{ "id": 5, "reversed": false, "position": "you" }, { "id": 14, "reversed": true, "position": "partner" }, "…"],
+  "topic": "love",
+  "subtopic": "existing",
+  "question": "Wie geht es mit uns weiter?",
+  "sun": "leo",
+  "moon": "pisces",
+  "birthDate": "1990-06-15",
+  "perspective": "nextWeeks",
+  "seed": 4242
+}
+```
+
+- Draw like the website: `cardCount` distinct ids 0–77 (Fisher–Yates), each reversed with
+  probability `content.reading.rules.reversedChance` (0.3); `cards` in the layout's position order
+  (`content.spreads[].positions`; the position ids are in `src/features/reading/logic.ts`
+  `LAYOUTS`). `topic`/`subtopic` from `content.reading.topics`; `question` 10–500 characters;
+  `sun`/`moon` the reading's signs (the website takes the profile's signs, else calculates them
+  from the birth date of step 4) or null; `birthDate` for the Chinese zodiac section, or null;
+  `perspective` `current | nextWeeks | nextStep`; `seed` a random integer 0…10⁹ fixed per result.
+- `key` (16–64 of `A–Z a–z 0–9 _ -`): random per shown result, kept for retries. **Signed in**,
+  the website's unlock (`/api/readings/unlock`, `readingUnlocks`) decides the access for
+  (user, key): the first request uses a single-reading credit when the access comes from one;
+  the same key and cards again never uses another; the same key with other cards answers
+  `409 reading_changed` (`409 unlock_pending` while a parallel first request decides: retry).
+- Text variants: the website picks the card texts' variants at random when drawing; here they
+  follow `seed` (same seed → same texts). Every other variant rule is the website's.
+
+`200` (shortened):
+
+```json
+{
+  "lang": "de", "layout": "loveCross", "topic": "love", "subtopic": "existing",
+  "access": { "premiumLayout": true, "extendedFeatures": true, "astroAnalysis": true, "subscriptionOnly": true },
+  "unlocked": true,
+  "locked": [],
+  "header": { "title": "Deine Legung", "topicLabel": "Tarot Liebe online – persönliche Deutungen", "subtopicLabel": "Tarot Liebe online – Bestehende Beziehung",
+    "sun": { "label": "Personalisiert für", "sign": "leo", "name": "Löwe" },
+    "moon": { "label": "Mondzeichen", "sign": "pisces", "name": "Fische", "tooltip": "…" } },
+  "question": { "title": "Deine Frage", "text": "Wie geht es mit uns weiter?", "quoted": "„Wie geht es mit uns weiter?“" },
+  "zodiacContext": { "title": "…", "subtitle": "…", "topic": { "label": "…", "text": "…" }, "decision": { "label": "…", "text": "…" } },
+  "astroSynergy": { "title": "Astro-Synergie", "subtitle": "…",
+    "sun": { "label": "Sonne", "sign": "leo", "name": "Löwe", "element": "fire" }, "moon": { "label": "Mond", "sign": "pisces", "name": "Fische", "element": "water" },
+    "dynamic": { "key": "challenging", "label": "Deine innere Dynamik", "name": "Herausfordernde Balance", "text": "…" },
+    "elements": [{ "key": "fire", "name": "Feuer-Energie", "text": "…" }], "tarotInfluence": { "label": "…", "text": "…" } },
+  "chineseZodiac": { "title": "Dein Chinesisches Tierkreiszeichen", "subtitle": "…", "yinYang": { "key": "yang", "name": "Yang" },
+    "sign": { "key": "horse", "name": "Pferd", "emoji": "🐎", "label": "Dein Zeichen" }, "element": { "key": "fire", "name": "Feuer", "label": "Element" },
+    "impulse": { "label": "…", "text": "…" },
+    "eastWest": { "title": "…", "type": "conflicting", "typeName": "Kreative Spannung", "symbol": "⊘", "text": "…",
+      "western": { "sign": "gemini", "name": "Zwillinge", "symbol": "♊", "element": { "key": "metal", "name": "Metall" } },
+      "chinese": { "sign": "horse", "name": "Pferd", "emoji": "🐎", "element": { "key": "fire", "name": "Feuer" } } },
+    "elementSynergy": { "title": "…", "type": "supports", "symbol": "→", "user": { "key": "fire", "name": "Feuer" }, "dominant": { "key": "earth", "name": "Erde" }, "text": "…" } },
+  "cards": [{
+    "index": 1, "position": "you", "label": "Du", "description": "Deine aktuelle Position und Gefühle",
+    "cardId": 5, "name": "Der Hierophant", "image": "/cards/major-05-hierophant.jpg", "reversed": false,
+    "suit": "major", "suitName": "Grosse Arkana", "element": "Spirituell", "keywords": ["Tradition", "Lehre"],
+    "meaning": "…", "topic": { "label": "Zu deinem Thema", "text": "…" }, "frame": null,
+    "impulse": { "label": "Impuls", "text": "…" },
+    "harmony": { "type": "supportive", "percentage": 75, "label": "Unterstützende Energie", "description": "…" }
+  }],
+  "summary": { "title": "Zusammenfassung",
+    "text": "Die fünf Karten offenbaren ein vielschichtiges Bild, beginnend mit Der Hierophant (Du) über Die Mässigkeit (Umgekehrt) (Partner/Gegenüber) zu Zwei der Stäbe (Verbindung).",
+    "conclusion": "… Reflektiere über „Tarot Liebe online – persönliche Deutungen“.",
+    "parts": { "intro": "…", "middle": "über", "end": "zu", "conclusion": "…" },
+    "cards": [{ "cardId": 5, "name": "Der Hierophant", "reversed": false, "label": "Du" }] },
+  "decisionMirror": null,
+  "suitDistribution": { "title": "Elementare Zusammensetzung", "hint": "…", "total": 5, "dominant": "major",
+    "items": [{ "suit": "major", "name": "Grosse Arkana", "icon": "✦", "count": 2, "percent": 40 }] },
+  "timePerspective": { "title": "3-Monats-Zeitperspektive", "intro": "…", "months": [{ "label": "Monat 1", "text": "…" }] },
+  "actionSteps": { "title": "Konkrete Handlungsempfehlungen", "intro": "…",
+    "decisionStyle": { "label": "Dein Entscheidungsstil", "zodiacName": "Löwe", "decisionStyle": "…", "applicationTip": "…" },
+    "items": [{ "title": "…", "text": "…" }] },
+  "moonImpulse": { "title": "…", "text": "…" },
+  "closingImpulse": { "title": "Dein Impuls", "impulse": "„…“",
+    "energy": { "type": "positive", "title": "Energie dieser Legung", "text": "…" },
+    "suitEnergy": { "type": "wands", "emoji": "🔥", "title": "Elementare Energie", "text": "…" },
+    "zodiac": { "title": "Dein Sternzeichen-Impuls", "text": "…" }, "reminder": "Diese Karten sind ein Spiegel, kein Schicksal." },
+  "disclaimer": { "title": "…", "text": "…" },
+  "teaser": { "title": "…", "description": "…", "features": ["…", "…", "…"], "cta": "…", "note": "…", "locked": "…", "lockedReason": "…" },
+  "save": { "topic": "Tarot Liebe online – persönliche Deutungen", "subtopic": "Tarot Liebe online – Bestehende Beziehung", "question": "…",
+    "layout": "loveCross", "cards": [{ "cardId": 5, "reversed": false, "position": "you" }], "sunSign": "leo", "moonSign": "pisces" }
+}
+```
+
+The website's rules, applied here:
+
+| Section | Shown when | Paid |
+|---|---|---|
+| `question`, `cards[]` (meaning, topic, impulse), `zodiacContext` (needs `sun`), `disclaimer` | always | free |
+| `cards[].frame` | Decision Mirror | free |
+| `summary` (other layouts) / `decisionMirror` (Decision Mirror) | | `unlocked` |
+| `suitDistribution`, `closingImpulse`, `moonImpulse` (needs `moon`) | | `unlocked` |
+| `astroSynergy` (needs `sun` + `moon`), `chineseZodiac` (needs `birthDate`), `cards[].harmony` (`elementHarmony`) | | `access.astroAnalysis` (subscription or a *premium* credit; the website hides these silently) |
+| `timePerspective`, `actionSteps` | premium layouts | `unlocked` and `access.astroAnalysis` (else the website shows the premium teaser) |
+
+`unlocked` = subscription, or a credit used for this reading (website `isUnlocked`; Decision
+Mirror only with a subscription). Anonymous callers get `access` all false, `unlocked: false`.
+Every paid section left out is named in `locked` (`summary decisionMirror suitDistribution
+timePerspective actionSteps moonImpulse closingImpulse astroSynergy chineseZodiac elementHarmony`):
+show the website's lock or `teaser` there. The website lets free members pick free layouts
+only; this endpoint answers any layout (paid sections locked).
+
+- Save with `POST /api/readings` (bearer): body = `save`, plus `interpretationId` (below) if any.
+- Errors: `400 invalid_input` (`cards_do_not_match_layout`, `unknown_subtopic`, `invalid_date`),
+  `401`, `403 cross_origin`, `409`, `429 rate_limited` (120 / h per user or IP). `no-store`.
+
+### POST /api/app/v1/reading/interpretation (bearer optional)
+
+The website's personal AI interpretation (`/api/readings/interpretation`: same body and answer,
+same AI limits and cache) for app requests without Origin:
+`{ locale, topic, subtopic, question, layout, cards: [{ id, reversed, position }] }` →
+`{ status: "ok", id, interpretation: { cards: [{ position, … }], … } }` (the website's
+`PersonalInterpretationDto`, src/features/reading/interpretationRules.ts), `{ status: "safety", notice: "selfHarm" }`
+(show help resources instead of a reading) or `{ status: "fallback", reason, notice }` (static texts only). `id` is the `interpretationId` for saving. 120 requests / h per IP.
+
+### GET /api/app/v1/content/{lang}: additions
+
+Additive (schema stays 1); `mobile/assets/content/<lang>.json` is regenerated (`npm run app:content`).
+
+- `spreads[].detail`, the spread page's copy (`src/features/spreads/copy.ts`):
+  `{ title, bestFor, purpose, whenToUse[], notFor, questions[], example: { question, steps[] (one per position) }, background: { title, paragraphs[] } | null, tips: { title, items[] } | null, faq: [{ question, answer }], situation | null }`.
+- `spreads[].diagram`, the spread page's diagram (`DIAGRAMS`, `src/features/spreads/logic.ts`):
+  `{ width: 100, height, card, slots: [{ x, y, rotation: 0 | 90, optional, labelDx, labelDy }] }`.
+  Box units; `x`/`y` = card **centre** from the top left; `card` = card width (cards are 2:3,
+  height = 1.5 × card); slots in position order; `rotation: 90` = laid across (Celtic Cross 2);
+  the number badge sits at `x + labelDx, y + labelDy`.
+- `spreads[].board`: the tool's card board (`row grid4 arc column tree houses`, `src/features/reading/board.ts`).
+- `newYearSpread`, the New Year spread (free, drawn on its own page, not a tool layout):
+  `{ id: "newYear", name, summary, cardsLabel, cardCount: 13, access: "free", categories, positionsIntro,
+  positions: [{ label, description, optional }] (January … December, then the optional motto), howTitle, howSteps[],
+  draw: { title, intro, drawMonths, drawMotto, mottoLabel, optional, reset }, start, startNote, exampleIntro,
+  exampleCards: [13 card ids], limitsTitle, limits[], related: { title, yearCard: { title, text }, rauhnaechte | null (de only) },
+  cta: { title, text, button }, detail, diagram }`. The website draws 12 distinct cards for the
+  months and, on request, one more distinct card as the motto; **upright only**; it shows names
+  only (no texts).
+- `spreadsCopy`: `{ nav, hub: { title, intro, compareTitle, compareIntro, howTitle, howParagraphs[], chooseTitle, choose: [{ situation, spread }], faqTitle, faq[], ctaTitle, ctaText, ctaButton }, page: { cards ("{count} …"), diagramTitle, diagramNote, positionsTitle, positionsIntro, whenTitle, notForTitle, questionsTitle, exampleTitle, exampleIntro, exampleQuestion, exampleNote, accessTitle, start, startNote, otherTitle, allSpreads, faqTitle, ctaTitle, ctaText }, access: { free, premium, subscription, freeText, premiumText, subscriptionText, prices } }`.
+- `reading`, the reading tool's steps:
+  `{ topics: [{ id, label, suggestedLayout | null, subtopics: [{ id, label }] }] (7 topics, 36 subtopics), perspectives: [{ id, label, description, question, snapshot }] (3), rules: { minQuestionLength: 10, maxQuestionLength: 500, reversedChance: 0.3 }, copy: { "chooseTheme": "…", "layout.basicFree": "…", "readySubtitleCount": "… {count} …", … } }`
+  (`copy` keys are the website keys without `reading.`; `{count}` is a placeholder). The website
+  preselects `suggestedLayout` when the member may use it.
+
+### GET /api/app/v1/tools/{lang}: additions
+
+- `lifePath` (all languages, `/life-path-number-calculator`):
+  `{ yearMin: 1900, numbers: [1…9, 11, 22, 33], masterNumbers: [11, 22, 33], numberName ("Lebenszahl {n}"), colon, heading ("{n}"), copy: { h1, lead, form, result: { overline, calc, day, month, year, sum, masterKept, master ("{root}"), readMore, readRoot, again, birthCard }, howTitle, how[], example, methodTitle, method, overviewTitle, numbersTitle, numbersIntro, mastersTitle, mastersIntro, labels: { essence, strengths, shadows, love, work, question, master, root }, difference, limits, tarot, faqTitle, faq[] }, texts: [{ number, name, keywords[3], essence, strengths, shadows, love, work, question }] (12) }`.
+  **Calculation** (`src/core/utils/lifePath.ts`): reduce day, month and year each by digit sums
+  to one digit, keeping 11/22/33 at every step; add the three; reduce the sum the same way. Root
+  of a master number = `((n − 1) % 9) + 1` (11 → 2, 22 → 4, 33 → 6). Impossible dates are
+  refused; years 1900 … current. Example: 15.6.1990 → 6 + 6 + 1 (1990 → 19 → 10 → 1) = 13 → 4.
+- `rauhnaechte` (**German only**; left out in other languages, the page exists only in German):
+  `{ season: 2026, seasonLabel: "2026/27", title, lead, nights: [{ night: 1, label: "24./25. Dezember", start: "2026-12-24", month: "Januar", question }] (12), copy: { standsFor ("Steht für den {month}"), night ("{n}. Nacht: {date}"), draw, reset }, counts: [{ label, first, last, firstEvening, nights, note }] (3), guide: { start, wishes (sheetTitle filled in), switzerland, faqTitle, faq[], newYear }, explainer: AppBlock[] }`.
+  `season` is the website's for the day the bundle was built (a new season from 7 January,
+  Zurich date; the server bundle is rebuilt daily). Draw: one card per night from one shared
+  78-card deck (no repeats), upright; only the card's name is shown.
+
+### GET /api/app/v1/signs/{lang}: additions, and GET /api/app/v1/signs/{lang}/{sign}
+
+- `moonSigns` (the moon signs page): `{ title, subtitle, symbolicNote, symbolicTooltip, introTitle, introText, sunSignTitle, sunSignDesc, moonSignTitle, moonSignDesc, allSignsTitle, cta: { title, text, button }, signs: [{ key, name, symbol, element: { key, name }, emotional, keywords[] }] }`.
+- `chineseYearTexts`, the written Chinese year texts (today 2027, Year of the Fire Goat):
+  `[{ year: 2027, showFrom: "2026-11-01", showUntil: "2027-10-31", hubH1, hubIntro | null, bannerTitle, bannerText, newYearTitle, newYear[], newYearFacts: [{ label, value }], tableTitle, tableIntro, calculatorNote, relationsTitle, labels, animals: [{ sign, name, title, h1 | null, relation, intro, love, career, family, wellbeing, tradition | null, mantra, question }] }]`.
+  The website shows a year's texts from November of the year before until October.
+- **Essays:** `GET /api/app/v1/signs/{lang}/{sign}` (`aries` … or a Chinese animal `rat` …) →
+  `{ version, schema, lang, sign, kind: "western" | "chinese", name, title | null, blocks: AppBlock[] }`
+  from `content/pages/<lang>/zodiac-<sign>.md` / `chinese-<animal>.md` (German essays have a
+  `title`, the others start with the text). Kept out of the bundle (60–95 KB per language).
+  ETag, `404 unknown_sign`.
+
+### GET /api/app/v1/compat/{lang}
+
+The comparison tools' data (no AI anywhere):
+`{ version, schema, lang, western: [{ key, name, element }], chinese: [{ key, name, element }], ratingMin: { veryGood: 80, good: 65 }, sun: [144], moon: [144], chineseTable: [144], texts, names }`.
+
+- `sun[]`: `{ a, b, scores: { overall, love, communication, trust, values }, dynamics: "harmonious"|"creative_tension"|"challenging"|"transformative", rating: "veryGood"|"good"|"challenging", tip: "zodiac.compatibility.tips.aries_leo" | null }`
+  (symmetric; label `texts["zodiac.compatibility.dynamics." + dynamics]`). **Tips are premium**:
+  show `texts[tip]` only with `entitlements.premium`, else the `zodiacComparison.premium.*`
+  teaser. The website looks tips up by the alphabetically sorted pair, so only 7 of the 12 written
+  tips are reachable; `tip` is set exactly where the website shows one.
+- `moon[]`: `{ a, b, scores: { overall, emotional, intuition, comfort }, dynamics, dynamicsKey }`
+  (the moon tool: free overall + dynamics; premium the three sub-scores,
+  `moonCompatibility.elementInfluence.<element>` and `moonCompatibility.insight.<dynamics>`).
+- `chineseTable[]`: `{ a, b, scores: { overall, love, friendship, business, communication }, dynamics: "soulmates"|"harmonious"|"neutral"|"challenging"|"conflicting", trineGroup }`.
+  **Ordered pairs**: the website's variance depends on the order; look up with person 1 as `a`.
+- `texts`: every key under `zodiac.compatibility. moonCompatibility. combinedCompatibility. eastWest. zodiacComparison. zodiacQuiz. chineseComparison. chineseQuiz. chineseZodiac.compatibility.` (first variant); `names`: sign, animal, element, quality and ruler names.
+- Ranked partner lists (sign pages): sort `sun` by `overall`; free top 3, premium top 6 / all 11.
+
+### POST /api/app/v1/compat/analysis (bearer optional)
+
+The East-West quiz (`EastWestQuiz.client.tsx`) for two birth dates:
+
+```json
+{ "lang": "de", "person1": { "name": "Lena", "birthDate": "1990-06-15", "birthTime": "14:30" }, "person2": { "birthDate": "1985-01-20" } }
+```
+
+`200`:
+
+```json
+{
+  "lang": "de",
+  "person1": { "name": "Lena", "birthDate": "1990-06-15", "birthTime": "14:30", "sun": { "sign": "gemini", "name": "Zwillinge" },
+    "moon": { "sign": "pisces", "name": "Fische", "exact": true, "nearBoundary": false, "boundarySign": null }, "chinese": { "sign": "horse", "name": "Pferd" } },
+  "person2": { "name": null, "birthDate": "1985-01-20", "birthTime": null, "sun": { "sign": "aquarius", "name": "Wassermann" }, "moon": { "…": "…" }, "chinese": { "sign": "ox", "name": "Büffel" } },
+  "western": { "scores": { "overall": 91, "love": 94, "communication": 89, "trust": 89, "values": 92 }, "dynamics": "harmonious", "dynamicsLabel": "Harmonische Verbindung" },
+  "moon": { "scores": { "…": 0 }, "dynamics": "harmonious", "dynamicsLabel": "…" },
+  "chinese": { "scores": { "overall": 85, "love": 88, "friendship": 81, "business": 88, "communication": 83 }, "dynamics": "harmonious", "dynamicsLabel": "Harmonisch", "trineGroup": false },
+  "combinedScore": 89,
+  "premium": true,
+  "insights": { "title": "Premium-Synthese", "synthesis": "…", "strengthsTitle": "Stärken", "strength": "…", "challengesTitle": "Herausforderungen", "challenge": "…" },
+  "locked": [],
+  "save": { "person1": { "name": "Lena", "birthDate": "1990-06-15", "birthTime": "14:30", "sunSign": "gemini", "moonSign": "pisces", "chineseSign": "horse" }, "person2": { "…": "…" },
+    "westernScore": 91, "moonScore": 89, "chineseScore": 85, "combinedScore": 89,
+    "analysisData": { "westernDynamics": "harmonious", "chineseDynamics": "harmonious", "moonDynamics": "harmonious" } }
+}
+```
+
+- The website's computation: sun sign from the date, moon sign by `calculateMoonSign` (exact
+  with a birth time), Chinese animal by the **Gregorian** birth year (the website ignores the
+  Chinese New Year here), the moon pair scored with the sun-sign table, combined = 40 % sun +
+  30 % moon + 30 % Chinese (60/0/30 without a moon).
+- `insights` only for premium members (`entitlements.premium`), else `null` and `locked: ["insights"]`.
+- Save (signed-in members): `POST /api/compatibility-analyses` with body = `save` → `201 { "id" }`.
+- Errors: `400 invalid_input` (impossible dates), `401`, `429` (120 / h).
+
+### GET /api/app/v1/moon/{lang}/year?year=YYYY
+
+The next twelve full moons from today (the full-moon page), the year's moon data (the moon
+calendar's year page) and its retrograde periods (the retrograde page). Years 2024–2035,
+default the current Zurich year, else `400 { "error": "invalid_input", "range": { "min": 2024, "max": 2035 } }`.
+`max-age=3600`.
+
+```json
+{
+  "lang": "de", "year": 2027, "timeZone": "Europe/Zurich", "today": "2026-12-17",
+  "next": [{ "time": "2026-12-24T01:28:45.040Z", "date": "2026-12-24", "monthName": "Dezember", "zone": "MEZ", "sign": "cancer", "signName": "Krebs",
+    "distanceKm": 356729, "supermoon": true, "blueMoon": false, "lunarEclipse": null, "daysUntil": 7 }],
+  "fullMoons": [{ "time": "…", "date": "2027-01-22", "monthName": "Januar", "zone": "MEZ", "sign": "leo", "signName": "Löwe", "distanceKm": 0, "supermoon": false, "blueMoon": false, "lunarEclipse": null }],
+  "newMoons": [{ "time": "…", "date": "2027-01-07", "sign": "capricorn", "signName": "Steinbock" }],
+  "lunarEclipses": [{ "kind": "penumbral", "name": "Halbschatten-Mondfinsternis", "peak": "2027-02-20T23:12:44.142Z", "start": "…", "end": "…",
+    "umbralPercent": 0, "visibility": "visible", "visibilityText": "In der Schweiz sichtbar: …" }],
+  "solarEclipses": [{ "kind": "annular", "name": "Ringförmige Sonnenfinsternis", "peak": "…", "local": null }],
+  "retrogrades": [{ "planet": "uranus", "planetName": "Uranus", "note": "…",
+    "start": { "time": "2026-09-10T18:40:43.689Z", "sign": "gemini", "signName": "Zwillinge", "degree": 5, "minute": 41 },
+    "end": { "time": "2027-02-08T12:23:10.979Z", "sign": "gemini", "signName": "Zwillinge", "degree": 1, "minute": 40 } }],
+  "copy": {
+    "fullMoon": { "title": "…", "listTitle": "…", "listCaption": "…", "after": "…", "whatTitle": "…", "whatText": ["…"], "zoneTitle": "…", "zoneText": "…",
+      "supermoon": "Supermond", "supermoonDefinition": "…", "blueMoon": "…", "km": "km", "th": { "date": "Datum", "…": "…" } },
+    "year": { "title": "…", "intro": "…", "fullTitle": "…", "fullIntro": "…", "newTitle": "…", "newIntro": "…", "eclipsesTitle": "…", "eclipsesIntro": "…",
+      "lunarTitle": "…", "solarTitle": "…", "solarSafety": "…", "penumbralNote": "…", "methodTitle": "…", "methodText": "…" },
+    "retrogrades": { "title": "…", "intro": "…", "hubTitle": "…", "hubIntro": "…", "whatTitle": "…", "whatText": ["…"], "planetsTitle": "…", "th": {},
+      "stationRetrograde": "…", "stationDirect": "…", "none": "…", "nowTitle": "…", "nowNone": "…", "until": "…", "faqTitle": "…", "faq": [] },
+    "timeNote": "Alle Zeiten in Schweizer Zeit (MEZ/MESZ), astronomisch berechnet."
+  }
+}
+```
+
+- Supermoon = closer than 360 000 km (`supermoonDefinition`); blue moon = second full moon of a
+  Zurich month; `lunarEclipse` = a lunar eclipse within 24 h of the full moon. Solar eclipses:
+  `local` = as seen from Zurich, null when not visible there. Retrograde periods overlap the year
+  (start = retrograde station, end = direct station), sorted by start.
+- **Full moon names:** the website gives full moons no traditional names; the name it shows is
+  the month (`monthName`). The full-moon page's hero sentence and the year page's FAQ are
+  formatted inside the pages and not part of this answer: show `date`, the time in
+  Europe/Zurich and `zone`.
+
+### GET /api/app/v1/combinations/{lang}
+
+The card combinations guide (`/guide/combinations/` and its five group pages), from the card articles:
+
+```json
+{
+  "version": "…", "lang": "de",
+  "copy": { "heading": "Tarotkarten Kombinationen", "subheading": "…", "combinedWith": "kombiniert mit", "viewArticle": "Zur Deutung", "noData": "…", "cardsFound": "…",
+    "hubIntro": "…", "groupsHeading": "…", "otherGroups": "…" },
+  "groups": [{ "key": "major", "title": "…", "h1": "…", "intro": "…" }],
+  "cards": [{ "cardId": 0, "cardName": "Der Narr", "group": "major", "articleSlug": "der-narr-tarot-liebe", "context": "love",
+    "combinations": [{ "cardId": 1, "cardName": "Der Magier", "description": "…" }] }]
+}
+```
+
+`group` = `major` or the suit. Outside German, a card whose combination texts are still German
+is left out (website rule). Open the article with `articles/{lang}/card/{articleSlug}`.
+Refreshed with card-article edits. No per-card endpoint: the bundle is small (≈ 690 combinations).
+
+### GET /api/app/v1/articles/{lang} and /api/app/v1/articles/{lang}/{kind}/{slug}
+
+List (`max-age=900`):
+
+```json
+{
+  "version": "…", "lang": "de",
+  "labels": { "guide": "Ratgeber", "cardArticles": "Alle Tarotkarten-Bedeutungen", "blog": "Tarot-Blog", "readTime": "Min. Lesezeit",
+    "contexts": { "love": "Liebe", "career": "Beruf", "spirituality": "Spiritualität", "decision": "Entscheidung" } },
+  "guides": [{ "kind": "guide", "slug": "was-ist-tarot", "title": "Was ist Tarot?", "summary": "…", "category": "Grundlagen", "image": null,
+    "cardId": null, "context": null, "cards": [0, 1, 2], "readMinutes": 5, "date": "2026-12-17T18:51:43.763Z",
+    "url": "https://4mytarot.com/de/ratgeber/was-ist-tarot/", "indexable": true }],
+  "blog": [{ "kind": "blog", "slug": "…", "title": "…", "summary": "…", "category": "news", "image": "https://4mytarot.com/…", "readMinutes": 3, "date": "…" }],
+  "cards": [{ "kind": "card", "slug": "der-narr-tarot-liebe", "title": "…", "summary": "…", "category": "Liebe",
+    "image": "https://4mytarot.com/cards/major-00-fool.jpg", "cardId": 0, "context": "love", "cards": [0], "readMinutes": null, "date": "…", "indexable": true }],
+  "featured": ["der-narr-tarot-liebe"]
+}
+```
+
+- Sources (the pages' own functions): guides = Mongo `guides` + `content/guides/<lang>/<slug>.md`
+  (slugs are German in every language); blog = Mongo `blogPosts` (complete translations only;
+  empty where a language has no posts); card articles = Mongo `cardArticles` with the reviewed
+  rewrites in `content/article-fixes` (78 cards × 4 life areas per language).
+- `featured`: the 22 Major Arcana love articles the website lists first; its directory below
+  lists only `indexable` card articles.
+
+Detail = the list item plus:
+
+```json
+{
+  "version": "…",
+  "blocks": [{ "type": "heading", "level": 2, "text": "…" }],
+  "faq": [{ "question": "…", "answer": "…" }],
+  "modules": { "reflectionQuestions": { "title": "…", "items": ["…"] }, "notMeanings": null, "lifeSituations": null,
+    "combinations": { "title": "…", "items": [{ "cardId": 1, "cardName": "…", "description": "…" }] } },
+  "cta": { "title": "…", "text": "…", "button": "…" }
+}
+```
+
+- Guides: the long-form text (its FAQ is part of `blocks` and also listed in `faq`; the beginner
+  guide adds its five extra questions); without a file, the record's content keys as paragraphs.
+- Card articles: the text with the website's in-text links to the other cards' articles (max 6);
+  `summary` = the intro (empty outside German while still German); `modules` as on the page
+  (lists still in German hidden outside German). `modules` is null for guides and posts.
+- Blog: the CMS (TipTap) HTML as blocks (h1 → level 2, images as absolute URLs).
+- `404 not_found` for an unknown kind or slug.
+
+### GET /api/app/v1/legal/{lang}/{page}
+
+`page` = `privacy terms imprint disclaimer ads-disclaimer affiliate-terms` (the website's legal
+pages). Same source as the page: the CMS text when an admin published one after 2026-12-13
+(affiliate terms: any CMS text; sections then follow its h2 headings), else the texts in the code
+in the page's sections and order. ETag, refreshed with CMS edits.
+
+```json
+{
+  "version": "…", "lang": "de", "page": "terms", "title": "Allgemeine Geschäftsbedingungen", "intro": null,
+  "asOf": "Stand: Dezember 2026", "source": "code",
+  "sections": [
+    { "id": "section1", "title": "1. Geltungsbereich", "blocks": [{ "type": "paragraph", "text": "…" }] },
+    { "id": "section7", "title": "7. Widerrufsrecht", "blocks": [{ "type": "paragraph", "text": "Für digitale Inhalte, die sofort nach der Bestellung bereitgestellt werden, besteht kein Widerrufsrecht. …" }] }
+  ]
+}
+```
+
+- Withdrawal/cancellation is §7 of the terms (`id: "section7"`); cookies are section 6 of the
+  privacy policy (`section-6`); data subject rights incl. deletion are privacy section 9. The
+  website has no separate withdrawal or cookie page. Account deletion itself: `DELETE /api/me`.
+- `404 not_found` for other pages.
+
+### POST /api/app/v1/contact, /api/app/v1/newsletter, /api/app/v1/auth/resend-verification
+
+The website's handlers (`/api/contact`, `/api/newsletter/subscribe`,
+`/api/auth/resend-verification`) as shared code; only the Origin check differs (anonymous app
+requests carry neither Origin nor token). Same validation, honeypot, rate limits and mails.
+
+- Contact: `{ "name": "Lena" (1–100), "email": "…", "subject": "…" (1–200), "message": "…" (10–5000), "language": "de", "website": "" }` →
+  `200 { ok: true }`; `400 { ok: false, error: "invalid", fields: ["email", …] }` (also for a foreign Origin);
+  `429 { ok: false, error: "rate_limited" }` (3 / h per IP, 20 / h overall); `500 { ok: false, error: "send_failed" }`.
+  `website` is the honeypot: always send `""`.
+- Newsletter (free daily horoscope by e-mail, double opt-in):
+  `{ "email": "…", "sign": "leo", "locale": "tr", "consent": true, "website": "", "source": "daily" | "overview" }` →
+  always `200 { ok: true }` for valid input (new, pending or confirmed: no enumeration); the
+  confirmation link opens the website. `400 invalid` (`consent` must be `true`), `403` for a
+  foreign Origin, `429` (5 / h per IP). Members switch it with
+  `PATCH /api/me/profile { emailOptIns: { dailyHoroscope } }`.
+- Resend verification: `{ "email": "…", "locale": "de" }` → always `200 { ok: true }` (3 mails / h
+  per address). A pending `signupToken` from `register` stays valid.
+
+### Daily card: GET/POST /api/journal/daily-card (bearer)
+
+- `GET` → `{ "streak": { "current": 1, "best": 1, "drawnToday": true }, "day": "2026-12-17", "today": { "cardId": 17, "reversed": false } }`
+  (`day` and `today` are new, additive; `today: null` before the first draw): the card already
+  drawn this **Zurich** day on the web or in the app. Show it instead of offering a new draw.
+- `POST { "cardId": 17, "reversed": false }` (strict body) →
+  `{ "recorded": true, "day": "2026-12-17", "card": { "cardId": 17, "reversed": false }, "streak": { … } }`.
+  One record per user and Zurich day: a later POST the same day answers `recorded: false` with
+  the **stored** card (the first draw wins, wherever it happened). 30 / h.
+
+### Personal premium content (bearer)
+
+`GET /api/app/v1/personal/{type}?lang=&area=&sign=&generate=0` or
+`POST /api/app/v1/personal/{type}` `{ lang?, generate?, regenerate?, area?, sign?, …extras }` →
+
+```json
+{ "type": "morningImpulse", "isNew": false,
+  "content": { "date": "2026-12-17", "sunSign": "aries", "moonSign": "pisces", "message": "…", "focusWord": "Klarheit", "affirmation": "…",
+    "id": "6b242dfa5eedc0ffee804ac6", "language": "de", "createdAt": "2026-12-17T18:46:18.982Z", "seenAt": null } }
+```
+
+`content` is the website's `/api/personal/*` row with **camelCase keys** (recursively; values
+unchanged), or `null`. Same access rules, one text per period, same AI budget (20 generations / h,
+60 / day) as the website: a stored text comes back without AI; only a missing one is generated,
+and `generate=0` / `generate: false` only reads.
+
+| `type` | Period | Access | `content` fields (besides `id language createdAt seenAt`) |
+|---|---|---|---|
+| `daily-horoscope` | day | premium | `date sunSign moonSign theme challenges opportunities advice` |
+| `weekly-horoscope` | ISO week | premium | `weekStart sunSign moonSign theme challenges opportunities advice luckyDays focusAreas` |
+| `life-area-horoscope` (`area=love\|career\|finance\|health`, required) | day | premium | `date lifeArea sunSign moonSign theme currentEnergy opportunities challenges advice` |
+| `daily-tarot-astro-fusion` (POST extras `sunSign`, `moonSign`) | day | premium | `date cardId cardReversed fusionNarrative elementHarmony energyScore advice isNewMoon moonPhase sunSign moonSign` |
+| `morning-impulse` | day | premium | `date message focusWord affirmation sunSign moonSign` |
+| `weekly-energy` | ISO week | premium | `weekStart overview actionDays restDays focusArea dailyScores focusCardId focusCardReversed focusCardMessage sunSign moonSign` |
+| `weekly-impulse` | ISO week | premium | `weekStart cardId cardReversed message advice theme sunSign moonSign` |
+| `monthly-message` | month | premium | `monthStart focusCardId focusCardReversed challengeCardId challengeCardReversed message focusAdvice challengeAdvice theme sunSign moonSign` |
+| `monthly-outlook` | month | premium | `monthStart overview keyDates dailyEnergies challenges opportunities advice sunSign moonSign` |
+| `annual-reading` | year | **yearly** subscription | `year cards messages overallTheme overallAdvice sunSign moonSign` |
+| `personal-summary` | day | premium | `narrative focusPoints reflectionQuestion`; GET only reads, generate with POST `{ summaryData, regenerate? }` (the website's `summaryInputSchema`) |
+
+- The horoscopes use the member's own signs (overrides, else calculated), whatever `sign` says.
+- `GET /api/app/v1/personal/archive?type=weekly-impulse|monthly-message&lang=&page=0` →
+  `{ items: [content…] (newest first; 10 / 6 per page), hasMore }`.
+- `GET /api/app/v1/personal/new` → `{ hasNewWeeklyImpulse, hasNewMonthlyMessage, hasAnyNew }`;
+  `POST /api/app/v1/personal/seen { "types": ["weeklyImpulse", "monthlyMessage"] }` → `{ ok: true }`.
+- Astro chart AI analysis: the website's `GET /api/personal/astro-chart?sun=&moon=&rising=&lang=`
+  (`{ analysis | null }`) and `POST /api/personal/astro-chart { sunSign, moonSign, risingSign?, language? }`
+  (premium) work with the bearer unchanged and already answer camelCase
+  (`{ personalityAnalysis, strengths: [{ title, description }], weaknesses: [{ title, description, growth }], careerGuidance, relationshipInsights, cached }`).
+- Errors: `401 unauthorized`, `403 { error, code: "SUBSCRIPTION_REQUIRED" | "YEARLY_REQUIRED" }`,
+  `400 invalid_area / invalid_input`, `404 not_found` (unknown type), `429 { code: "RATE_LIMITED" | "AI_RATE_LIMIT" }`,
+  `402 AI_PAYMENT_REQUIRED`, `502 AI_ERROR | AI_PARSE_ERROR`, `503 AI_UNAVAILABLE`.
+
+### Account settings (bearer)
+
+Checked with app tokens; none of these relies on the cookie:
+
+- `GET /api/app/v1/account/settings` (new) → what `/api/me` leaves out:
+  `{ "user": { …publicUser }, "emailOptIns": { "weeklyImpulse": true, "monthlyMessage": true, "lunarEvents": false, "annualReading": true, "dailyHoroscope": false }, "weeklyImpulseTheme": "love", "effectiveSigns": { "sun": "aries", "moon": "pisces", "rising": null } }`
+  (`effectiveSigns` = the signs the personal texts use: overrides, else calculated).
+- `PATCH /api/me/profile`, every field optional, `null` clears:
+  `{ displayName?: string ≤ 80, preferredLanguage?: "de"…, emailOptIns?: { weeklyImpulse?, monthlyMessage?, lunarEvents?, annualReading?, dailyHoroscope? }, weeklyImpulseTheme?: "general"|"love"|"career"|"spirituality"|null, birth?: { date?, time?, place? }, signs?: { sun?, moon?, rising? } }`
+  → `{ ok: true, user }`.
+- `PATCH /api/me/astro` `{ birth?: { date: "1990-06-15", time: "14:30", place: "Zürich" }, signs?: { sun?, moon?, rising? } }` → `{ ok: true }`
+  (signs are manual overrides, `null` = calculate from the birth data; `/api/me` `user.signs` shows the overrides).
+- `POST /api/me/password` `{ currentPassword, newPassword }` → `{ ok: true }` (other sessions end,
+  this token stays valid); `400 invalid_password` (also for Google/Apple-only accounts), `429` (10 / 15 min).
+- `GET /api/me/payments` → `{ payments: [{ id, amount, currency, status, created_at, used_at, productKey }], unusedPurchases: [{ id, type: "single"|"premium", createdAt }], subscription: { tier, status, active, currentPeriodEnd, cancelAtPeriodEnd, source } | null }`.
+
+### Not provided in milestone 4
+
+- **Account deletion page:** the website's `delete-account` page (`src/features/legal/accountDeletion.ts`)
+  is on `main` but not on this branch; add it to `legal/{lang}/{page}` once the branches meet.
+- The full-moon hero sentence and the moon-year FAQ (formatted inside the pages, see above).
+- Traditional full moon names (the website has none).
