@@ -81,12 +81,7 @@ async function MyReadings(props: Props) {
   ])
   const readings = rows.map(readingDto)
   // Reading journal: the private note and reflection of each reading (owner's rows only).
-  const notes = new Map(
-    rows.map((r) => [
-      r._id.toHexString(),
-      { note: r.note ?? null, reflection: r.reflection ?? null, noteUpdatedAt: r.noteUpdatedAt ? r.noteUpdatedAt.toISOString() : null },
-    ]),
-  )
+  const notes = new Map(readings.map((r) => [r.id, { note: r.note, reflection: r.reflection, mood: r.mood, noteUpdatedAt: r.noteUpdatedAt }]))
   const readingHref = href(locale, { key: 'reading' })
   const topicCounts = new Map<string, number>()
   for (const r of readings) topicCounts.set(r.topic, (topicCounts.get(r.topic) ?? 0) + 1)
@@ -288,7 +283,7 @@ async function MyReadings(props: Props) {
                     ) : null}
                   </div>
                 </details>
-                <ReadingNote id={reading.id} locale={locale} initial={notes.get(reading.id) ?? { note: null, reflection: null, noteUpdatedAt: null }} />
+                <ReadingNote id={reading.id} locale={locale} initial={notes.get(reading.id) ?? { note: null, reflection: null, mood: null, noteUpdatedAt: null }} />
               </li>
             ))}
           </ul>

@@ -43,6 +43,8 @@ export function validateContent(raw: unknown, lang: Lang): AppContent | null {
   for (const spread of c.spreads) {
     if (!spread || typeof spread.id !== 'string' || typeof spread.name !== 'string' || !Array.isArray(spread.positions)) return null;
     if (spread.positions.length !== spread.cardCount) return null;
+    // Position ids are what the API expects (snapshots before them are not used).
+    if (spread.positions.some((p) => !p || typeof p.id !== 'string' || !p.id)) return null;
   }
   // Card order by id, so content.cards[id] is the card.
   const cards = [...c.cards].sort((x, y) => x.id - y.id);

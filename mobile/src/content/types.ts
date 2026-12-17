@@ -31,8 +31,8 @@ export interface ContentCard {
 }
 
 export interface ContentPosition {
-  /** The layout's position id (e.g. "past"); not in the snapshot today, see positions.ts. */
-  id?: string;
+  /** The layout's position id (e.g. "past"): what the reading, interpretation and save APIs expect. */
+  id: string;
   label: string;
   description: string;
 }

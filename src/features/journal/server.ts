@@ -8,6 +8,7 @@ import { loadCards } from '@/features/cards/server'
 import { dayKey, monthKey } from '@/features/personal/period'
 import type { Locale } from '@/routes/locales'
 import { computeStreak, journalMonths, mirrorStats, topSuit, type MirrorStats, type Streak } from './stats'
+import { noteFields, noteUpdate, type NoteInput } from './noteRules'
 import type { DailyDrawResult, MirrorCard, MirrorDto, MirrorPeriod, ReadingNoteDto } from './types'
 
 /**
@@ -15,37 +16,19 @@ import type { DailyDrawResult, MirrorCard, MirrorDto, MirrorPeriod, ReadingNoteD
  * streak and the monthly mirror. Every query is scoped to the signed-in user's id.
  */
 
-export const NOTE_MAX = 2000
-// Control characters other than tab / line feed / carriage return never belong in a note.
-const CONTROL = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g
-
-const noteText = z
-  .string()
-  .max(NOTE_MAX * 2)
-  .nullable()
-  .transform((v) => (v === null ? null : v.replace(CONTROL, '').replace(/\r\n?/g, '\n').trim() || null))
-  .refine((v) => v === null || v.length <= NOTE_MAX, { message: 'too_long' })
-
-/** PATCH /api/readings/:id body: either field or both; null / "" clears it. */
-export const NoteBody = z
-  .strictObject({ note: noteText.optional(), reflection: noteText.optional() })
-  .refine((b) => b.note !== undefined || b.reflection !== undefined, { message: 'empty' })
+export { NOTE_MAX, NoteBody } from './noteRules'
 
 export const DailyDrawBody = z.strictObject({ cardId: z.number().int().min(0).max(77), reversed: z.boolean() })
 
-export async function updateReadingNote(userId: ObjectId, id: string, body: z.infer<typeof NoteBody>): Promise<ReadingNoteDto | null> {
+/** Note, reflection and/or mood of the owner's saved reading; null when it is not theirs (or gone). */
+export async function updateReadingNote(userId: ObjectId, id: string, body: NoteInput): Promise<ReadingNoteDto | null> {
   if (!ObjectId.isValid(id)) return null
-  const now = new Date()
-  const set: { note?: string | null; reflection?: string | null; noteUpdatedAt: Date } = { noteUpdatedAt: now }
-  if (body.note !== undefined) set.note = body.note
-  if (body.reflection !== undefined) set.reflection = body.reflection
   const doc = await collection(await getDb(), 'savedReadings').findOneAndUpdate(
     { _id: new ObjectId(id), userId },
-    { $set: set },
-    { returnDocument: 'after', projection: { note: 1, reflection: 1, noteUpdatedAt: 1 } },
+    { $set: noteUpdate(body, new Date()) },
+    { returnDocument: 'after', projection: { note: 1, reflection: 1, mood: 1, noteUpdatedAt: 1 } },
   )
-  if (!doc) return null
-  return { note: doc.note ?? null, reflection: doc.reflection ?? null, noteUpdatedAt: doc.noteUpdatedAt ? doc.noteUpdatedAt.toISOString() : null }
+  return doc ? noteFields(doc) : null
 }
 
 const draws = async () => collection(await getDb(), 'dailyCardDraws')

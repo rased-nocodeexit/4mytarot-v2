@@ -4,7 +4,7 @@ import * as Crypto from 'expo-crypto';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 
 import { api, getToken, isApiError, onUnauthorized, setToken } from '@/api';
-import type { ApiUser, AuthResponse } from '@/api/types';
+import type { ApiUser, AuthResponse, Entitlements, MeResponse } from '@/api/types';
 import { GOOGLE_IOS_CLIENT_ID, GOOGLE_SIGN_IN_ENABLED, GOOGLE_WEB_CLIENT_ID } from '@/config';
 import { unregisterPush } from '@/notifications/reminder';
 
@@ -15,6 +15,10 @@ type Status = 'loading' | 'signedIn' | 'signedOut';
 interface AuthContextValue {
   status: Status;
   user: ApiUser | null;
+  /** What the account may open (GET /api/me); null while unknown (signed out, or not loaded yet). */
+  entitlements: Entitlements | null;
+  /** Re-reads /api/me (after a purchase, on focus); null when offline or signed out. */
+  refreshMe: () => Promise<MeResponse | null>;
   signIn: (email: string, password: string) => Promise<void>;
   register: (input: { email: string; password: string; name?: string }) => Promise<void>;
   verifyCode: (email: string, code: string) => Promise<void>;
@@ -28,28 +32,60 @@ interface AuthContextValue {
 }
 
 const USER_KEY = 'auth.user.v1';
+const ENTITLEMENTS_KEY = 'auth.entitlements.v1';
 const AuthContext = createContext<AuthContextValue | null>(null);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const { lang } = useSettings();
   const [status, setStatus] = useState<Status>('loading');
   const [user, setUser] = useState<ApiUser | null>(null);
+  const [entitlements, setEntitlements] = useState<Entitlements | null>(null);
   // The register answer's signupToken binds the chosen password to this install until the code is entered.
   const signup = useRef<{ email: string; token: string } | null>(null);
 
   const clear = useCallback(async () => {
     await setToken(null);
-    await AsyncStorage.removeItem(USER_KEY);
+    await AsyncStorage.multiRemove([USER_KEY, ENTITLEMENTS_KEY]);
     setUser(null);
+    setEntitlements(null);
     setStatus('signedOut');
   }, []);
 
-  const accept = useCallback(async (res: AuthResponse) => {
-    await setToken(res.token);
-    await AsyncStorage.setItem(USER_KEY, JSON.stringify(res.user));
-    setUser(res.user);
+  /** Takes over an authenticated /api/me answer (user and entitlements, cached for offline starts). */
+  const applyMe = useCallback(async (me: Extract<MeResponse, { status: 'authenticated' }>) => {
+    setUser(me.user);
+    setEntitlements(me.entitlements);
     setStatus('signedIn');
+    await AsyncStorage.multiSet([
+      [USER_KEY, JSON.stringify(me.user)],
+      [ENTITLEMENTS_KEY, JSON.stringify(me.entitlements)],
+    ]);
   }, []);
+
+  const refreshMe = useCallback(async (): Promise<MeResponse | null> => {
+    if (!(await getToken())) return null;
+    try {
+      const me = await api.me();
+      if (me.status === 'authenticated') await applyMe(me);
+      else await clear();
+      return me;
+    } catch {
+      return null;
+    }
+  }, [applyMe, clear]);
+
+  const accept = useCallback(
+    async (res: AuthResponse) => {
+      await setToken(res.token);
+      await AsyncStorage.setItem(USER_KEY, JSON.stringify(res.user));
+      setUser(res.user);
+      setEntitlements(null);
+      setStatus('signedIn');
+      // The sign-in answers carry no entitlements: /api/me has them (premium from the website or a store).
+      void refreshMe();
+    },
+    [refreshMe],
+  );
 
   // Start: a stored token signs in at once (offline too); /api/me then confirms it.
   useEffect(() => {
@@ -61,18 +97,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         return;
       }
       const cached = await AsyncStorage.getItem(USER_KEY);
+      const cachedEntitlements = await AsyncStorage.getItem(ENTITLEMENTS_KEY);
       if (alive && cached) {
         setUser(JSON.parse(cached) as ApiUser);
+        if (cachedEntitlements) setEntitlements(JSON.parse(cachedEntitlements) as Entitlements);
         setStatus('signedIn');
       }
       try {
         const me = await api.me();
         if (!alive) return;
-        if (me.status === 'authenticated') {
-          setUser(me.user);
-          setStatus('signedIn');
-          await AsyncStorage.setItem(USER_KEY, JSON.stringify(me.user));
-        } else await clear();
+        if (me.status === 'authenticated') await applyMe(me);
+        else await clear();
       } catch (e) {
         // Offline or server trouble: stay signed in with the cached user (401 clears via onUnauthorized).
         if (alive && !cached && !(isApiError(e) && e.code === 'unauthorized')) setStatus('signedIn');
@@ -81,7 +116,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => {
       alive = false;
     };
-  }, [clear]);
+  }, [clear, applyMe]);
 
   useEffect(() => {
     onUnauthorized(() => void clear());
@@ -142,13 +177,20 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signInWithGoogle = useCallback(async () => {
     if (!GOOGLE_SIGN_IN_ENABLED) return false;
     // Loaded only when configured: the native module is not part of Expo Go or the web build.
-    const { GoogleSignin, isSuccessResponse } = await import('@react-native-google-signin/google-signin');
+    const { GoogleSignin, isSuccessResponse, isErrorWithCode, statusCodes } = await import('@react-native-google-signin/google-signin');
+    // webClientId makes the ID token's audience our server's client (GOOGLE_CLIENT_ID); Android
+    // needs its own OAuth client registered for the package and signing key, iOS passes its id.
     GoogleSignin.configure({ webClientId: GOOGLE_WEB_CLIENT_ID ?? undefined, iosClientId: GOOGLE_IOS_CLIENT_ID ?? undefined });
-    await GoogleSignin.hasPlayServices();
-    const response = await GoogleSignin.signIn();
-    if (!isSuccessResponse(response) || !response.data.idToken) return false;
-    await accept(await api.native({ provider: 'google', idToken: response.data.idToken, locale: lang }));
-    return true;
+    try {
+      await GoogleSignin.hasPlayServices({ showPlayServicesUpdateDialog: true });
+      const response = await GoogleSignin.signIn();
+      if (!isSuccessResponse(response) || !response.data.idToken) return false;
+      await accept(await api.native({ provider: 'google', idToken: response.data.idToken, locale: lang }));
+      return true;
+    } catch (e) {
+      if (isErrorWithCode(e) && (e.code === statusCodes.SIGN_IN_CANCELLED || e.code === statusCodes.IN_PROGRESS)) return false;
+      throw e;
+    }
   }, [accept, lang]);
 
   const signOut = useCallback(async () => {
@@ -157,6 +199,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       await api.logout();
     } catch {
       // Offline: the token is dropped locally anyway; the server session expires on its own.
+    }
+    if (GOOGLE_SIGN_IN_ENABLED) {
+      // So the next Google sign-in shows the account picker again.
+      await import('@react-native-google-signin/google-signin').then((m) => m.GoogleSignin.signOut()).catch(() => undefined);
     }
     await clear();
   }, [clear]);
@@ -171,8 +217,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo(
-    () => ({ status, user, signIn, register, verifyCode, forgot, signInWithApple, signInWithGoogle, signOut, deleteAccount }),
-    [status, user, signIn, register, verifyCode, forgot, signInWithApple, signInWithGoogle, signOut, deleteAccount],
+    () => ({ status, user, entitlements, refreshMe, signIn, register, verifyCode, forgot, signInWithApple, signInWithGoogle, signOut, deleteAccount }),
+    [status, user, entitlements, refreshMe, signIn, register, verifyCode, forgot, signInWithApple, signInWithGoogle, signOut, deleteAccount],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

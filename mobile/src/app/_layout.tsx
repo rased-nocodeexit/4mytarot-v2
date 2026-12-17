@@ -5,12 +5,14 @@ import * as Notifications from 'expo-notifications';
 import { DarkTheme, router, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { useEffect } from 'react';
-import { Platform } from 'react-native';
+import { useEffect, useState } from 'react';
+import { AppState, Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
+import { PURCHASES_ENABLED } from '@/config';
 import { routeForUrl } from '@/notifications/links';
 import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
+import { purchases } from '@/purchases/client';
 import { AuthProvider, useAuth } from '@/state/auth';
 import { ContentProvider } from '@/state/content';
 import { JournalProvider } from '@/state/journal';
@@ -62,6 +64,7 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
 
   useNotificationLinks(appReady && settings.onboarded);
   useReminderSync(appReady);
+  usePurchasesIdentity();
 
   if (!appReady) return null;
 
@@ -85,6 +88,7 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="account/verify" options={{ title: t('account.verifyTitle') }} />
         <Stack.Screen name="account/forgot" options={{ title: t('account.forgotTitle') }} />
         <Stack.Screen name="account/delete" options={{ title: t('account.deleteTitle') }} />
+        <Stack.Screen name="paywall" options={{ headerShown: false, presentation: 'modal' }} />
         <Stack.Screen name="daily-card" options={{ headerShown: false }} />
       </Stack.Protected>
       <Stack.Protected guard={!settings.onboarded}>
@@ -112,11 +116,21 @@ function useNotificationLinks(enabled: boolean) {
 /**
  * Keeps the daily reminder at the chosen time and in the UI language: registered with the
  * server when signed in (it pushes at that time), else scheduled locally (offline, no account).
+ * Never asks for permission (that happens only when the user turns the reminder on); without
+ * it, nothing is scheduled and the server is told the device has no reminder.
  */
 function useReminderSync(enabled: boolean) {
   const { settings, lang, t } = useSettings();
   const { status } = useAuth();
   const time = settings.reminderTime;
+  // Back from the system settings (permission may have changed): sync again.
+  const [resumed, setResumed] = useState(0);
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (state) => {
+      if (state === 'active') setResumed((n) => n + 1);
+    });
+    return () => sub.remove();
+  }, []);
   useEffect(() => {
     if (!enabled || Platform.OS === 'web') return;
     (async () => {
@@ -125,5 +139,18 @@ function useReminderSync(enabled: boolean) {
       if (time && !byServer) await scheduleDailyReminder(time, { title: t('settings.notificationTitle'), body: t('settings.notificationBody') });
       else await cancelDailyReminder();
     })().catch(() => undefined);
-  }, [enabled, time, lang, status, t]);
+  }, [enabled, time, lang, status, t, resumed]);
+}
+
+/**
+ * RevenueCat's app user id is our account id: purchases belong to the signed-in account and
+ * the server's webhook grants premium to it. Signed out, the store identity is reset.
+ */
+function usePurchasesIdentity() {
+  const { status, user } = useAuth();
+  const userId = status === 'signedIn' ? (user?.id ?? null) : null;
+  useEffect(() => {
+    if (!PURCHASES_ENABLED || status === 'loading') return;
+    purchases.identify(userId).catch(() => undefined);
+  }, [status, userId]);
 }

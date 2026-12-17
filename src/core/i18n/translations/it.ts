@@ -98,6 +98,7 @@ export const it = {
   'footer.legal': 'Informazioni legali',
   'footer.imprint': 'Note legali',
   'footer.privacy': 'Privacy',
+  'footer.accountDeletion': 'Elimina account',
   'footer.terms': 'Condizioni',
   'footer.disclaimer': 'Disclaimer',
   'footer.adsDisclaimer': 'Avviso pubblicitario',

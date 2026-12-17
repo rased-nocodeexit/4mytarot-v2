@@ -1,5 +1,5 @@
 {
-  "version": "1fe66468b20db1ab",
+  "version": "3565c05a05cd1cf5",
   "schema": 1,
   "lang": "tr",
   "cards": [
@@ -2360,14 +2360,17 @@
       ],
       "positions": [
         {
+          "id": "past",
           "label": "Geçmiş",
           "description": "Seni buraya getiren"
         },
         {
+          "id": "present",
           "label": "Şimdi",
           "description": "Şu an nerede duruyorsun"
         },
         {
+          "id": "future",
           "label": "Gelecek",
           "description": "Enerjinin nereye doğru aktığı"
         }
@@ -2386,18 +2389,22 @@
       ],
       "positions": [
         {
+          "id": "fire",
           "label": "Ateş",
           "description": "İtici gücün, tutkun ve cesaretin. Kart, şu sıralar seni neyin heyecanlandırdığını – ya da enerjinin nerede azaldığını gösterir."
         },
         {
+          "id": "water",
           "label": "Su",
           "description": "Duyguların, ilişkilerin ve sezgin. Burada kalbini neyin harekete geçirdiği ve kalbinin neye ihtiyaç duyduğu görünür."
         },
         {
+          "id": "air",
           "label": "Hava",
           "description": "Düşüncelerin, inançların ve iletişim kurma biçimin. Kart, neyin sana berraklık verdiğini ya da neyin seni düşüncelerinin içinde sıkıştırdığını gösterir."
         },
         {
+          "id": "earth",
           "label": "Toprak",
           "description": "Gündelik hayatın, işin, bedeninle ilişkin ve güvenlik duygun. Bu konum, seni neyin topraklandırdığını ve somut olarak neyin yapılması gerektiğini anlatır."
         }
@@ -2416,14 +2423,17 @@
       ],
       "positions": [
         {
+          "id": "dreamMessage",
           "label": "Rüyanın mesajı",
           "description": "Rüyandaki merkezi imge ya da tema. Kart, gördüğün rüyaya bir başlık koyar."
         },
         {
+          "id": "hiddenFeeling",
           "label": "Gizli duygu",
           "description": "Rüyanın yüzeyinin altındaki duygu. Gün içinde görmezden gelsen bile içinde dikkat isteyen şeyi gösterir."
         },
         {
+          "id": "wakingLife",
           "label": "Gündelik hayatla bağlantısı",
           "description": "Rüyanın temasının uyanık hayatında nerede karşına çıktığı. Kart, bununla nasıl başa çıkabileceğine dair bir ipucu verir."
         }
@@ -2441,22 +2451,27 @@
       ],
       "positions": [
         {
+          "id": "you",
           "label": "Sen",
           "description": "Şu anki konumun ve duyguların"
         },
         {
+          "id": "partner",
           "label": "Partner/Diğeri",
           "description": "Karşındakinin enerjisi"
         },
         {
+          "id": "connection",
           "label": "Bağ",
           "description": "Sizi birbirinize bağlayan şey"
         },
         {
+          "id": "challenge",
           "label": "Zorluk",
           "description": "Aşılması gereken"
         },
         {
+          "id": "outcome",
           "label": "Sonuç",
           "description": "Olası gelişim"
         }
@@ -2475,22 +2490,27 @@
       ],
       "positions": [
         {
+          "id": "situation",
           "label": "Durum",
           "description": "Şu anki durumun"
         },
         {
+          "id": "obstacle",
           "label": "Engel",
           "description": "Yoluna çıkan engel"
         },
         {
+          "id": "foundation",
           "label": "Temel",
           "description": "Durumun temeli"
         },
         {
+          "id": "recentPast",
           "label": "Yakın Geçmiş",
           "description": "Son zamanlarda etkili olan"
         },
         {
+          "id": "potential",
           "label": "Potansiyel",
           "description": "Olası gelişme"
         }
@@ -2509,22 +2529,27 @@
       ],
       "positions": [
         {
+          "id": "currentPosition",
           "label": "Mesleki durumun",
           "description": "İş hayatında şu an nerede durduğun. Kart, işini düşünürken içinde bulunduğun ruh hâlini anlatır."
         },
         {
+          "id": "strengths",
           "label": "Güçlü yanların",
           "description": "Yanında getirdiklerin. Burada, kendin hafife alsan bile üzerine inşa edebileceğin beceriler ve nitelikler görünür."
         },
         {
+          "id": "careerObstacles",
           "label": "Kariyer engelleri",
           "description": "Seni yavaşlatan şeyler. Kart, şu anda yoluna çıkan dış koşulları ya da iç şüpheleri gösterir."
         },
         {
+          "id": "opportunities",
           "label": "Fırsatlar",
           "description": "Önünde açılan olanaklar. Şimdiye kadar gözden kaçırdığın açık bir kapı olup olmadığına dikkat et."
         },
         {
+          "id": "nextStep",
           "label": "Bir sonraki adım",
           "description": "Bundan sonra atabileceğin somut bir adım. Yakında hayata geçirebileceğin kadar küçük."
         }
@@ -2542,22 +2567,27 @@
       ],
       "positions": [
         {
+          "id": "shadow",
           "label": "Gölgen",
           "description": "Bastırdığın ya da reddettiğin bir yanın. Kart onu yargılamadan gösterir, böylece onu tanıyabilirsin."
         },
         {
+          "id": "origin",
           "label": "Köken",
           "description": "Bu gölgenin nereden geldiği. Kökü çoğu zaman, onun seni koruduğu eski deneyimlerde yatar."
         },
         {
+          "id": "trigger",
           "label": "Tetikleyici",
           "description": "Gölgeyi bugün neyin uyandırdığı. Kart, özellikle sert tepki verdiğin durumları ya da insanları gösterir."
         },
         {
+          "id": "hiddenGift",
           "label": "Gizli armağan",
           "description": "Gölgenin içinde saklı olan güç. Reddettiğin şey çoğu zaman işine çok yarayabilecek bir yetenek taşır."
         },
         {
+          "id": "integration",
           "label": "Bütünleşme",
           "description": "Bu yanını nasıl kabul edebileceğin. Kart, onun da sana ait olabilmesi için nazik bir sonraki adım önerir."
         }
@@ -2577,30 +2607,37 @@
       ],
       "positions": [
         {
+          "id": "past",
           "label": "Geçmiş",
           "description": "Durumu şekillendiren şeyler. Kart, bugün hâlâ etkisini sürdüren deneyimleri ve kararları gösterir."
         },
         {
+          "id": "present",
           "label": "Şimdi",
           "description": "Şu an nerede durduğun. Burada, sorunu sorduğun andaki ruh hâlin ve koşulların görünür."
         },
         {
+          "id": "hiddenInfluences",
           "label": "Gizli etkiler",
           "description": "Sen fark etmeden arka planda etkili olan şeyler. Çoğu zaman bunlar dile getirilmemiş beklentiler, eski kalıplar ya da henüz göremediğin koşullardır."
         },
         {
+          "id": "obstacles",
           "label": "Engeller",
           "description": "Yoluna çıkan şeyler. Kart, engelin daha çok dışarıda mı yoksa kendi tutumunda mı olduğunu gösterir."
         },
         {
+          "id": "environment",
           "label": "Çevre",
           "description": "Etrafındaki insanlar ve etkiler. Burada seni kimin ya da neyin desteklediğini, kimin de kendi çıkarının peşinde olduğunu görürsün."
         },
         {
+          "id": "advice",
           "label": "Tavsiye",
           "description": "Şu anda sana en çok yardımcı olacak tutum ya da adım. Bu kartı bir talimat olarak değil, bir davet olarak oku."
         },
         {
+          "id": "outcome",
           "label": "Gidişat",
           "description": "Tavsiyeyi dikkate alırsan durumun nereye doğru gelişebileceği. Kesin bir kehanet değil, olası bir yol."
         }
@@ -2619,30 +2656,37 @@
       ],
       "positions": [
         {
+          "id": "root",
           "label": "Kök çakra",
           "description": "Güvenlik, dayanak ve hayata güven. Kart, şu sıralar kendini ne kadar köklenmiş ve desteklenmiş hissettiğini gösterir."
         },
         {
+          "id": "sacral",
           "label": "Sakral çakra",
           "description": "Yaşam sevinci, yaratıcılık ve duygular. Burada hayattan keyif alıp alamadığın ve kendini canlı hissedip hissetmediğin görünür."
         },
         {
+          "id": "solarPlexus",
           "label": "Solar pleksus çakrası",
           "description": "Öz değer, irade gücü ve kararlar. Kart, kendine ve iradene ne kadar alan tanıdığını gösterir."
         },
         {
+          "id": "heart",
           "label": "Kalp çakrası",
           "description": "Sevgi, şefkat ve bağ kurma. Burada kendine ve başkalarına ne kadar açık olduğun önemlidir."
         },
         {
+          "id": "throat",
           "label": "Boğaz çakrası",
           "description": "İfade ve içtenlik. Kart, söylenmek isteyen şeyi ve belki de kendini nerede geri tuttuğunu gösterir."
         },
         {
+          "id": "thirdEye",
           "label": "Üçüncü göz çakrası",
           "description": "Sezgi, berraklık ve iç imgeler. Burada şu sıralar iç sesini ne kadar dinlediğin görünür."
         },
         {
+          "id": "crown",
           "label": "Taç çakra",
           "description": "Anlam, maneviyat ve büyük resim. Kart, seni kendinden daha büyük bir şeye neyin bağladığını sorar."
         }
@@ -2662,42 +2706,52 @@
       ],
       "positions": [
         {
+          "id": "situation",
           "label": "Durum",
           "description": "Şu anki durumun"
         },
         {
+          "id": "obstacle",
           "label": "Engel",
           "description": "Yoluna çıkan engel"
         },
         {
+          "id": "foundation",
           "label": "Temel",
           "description": "Durumun temeli"
         },
         {
+          "id": "recentPast",
           "label": "Yakın Geçmiş",
           "description": "Son zamanlarda etkili olan"
         },
         {
+          "id": "potential",
           "label": "Potansiyel",
           "description": "Olası gelişme"
         },
         {
+          "id": "nearFuture",
           "label": "Yakın gelecek",
           "description": "Sırada ne var"
         },
         {
+          "id": "self",
           "label": "Sen",
           "description": "Tutumun ve rolün"
         },
         {
+          "id": "environment",
           "label": "Çevre",
           "description": "Dış etkiler"
         },
         {
+          "id": "hopesFears",
           "label": "Umutlar ve korkular",
           "description": "Dileklerin – ve korkuların"
         },
         {
+          "id": "finalOutcome",
           "label": "Sonuç",
           "description": "Yolun nereye varabileceği"
         }
@@ -2716,42 +2770,52 @@
       ],
       "positions": [
         {
+          "id": "keter",
           "label": "Keter – Taç",
           "description": "En yüksek hedefin ve en derindeki itici gücün. Kart, şu anda hayatında özünde neyin söz konusu olduğunu gösterir."
         },
         {
+          "id": "chokmah",
           "label": "Chokmah – Bilgelik",
           "description": "Yaratıcı kıvılcım. Burada içinde hangi fikrin ya da ilhamın yükselmek istediği görünür."
         },
         {
+          "id": "binah",
           "label": "Binah – Anlayış",
           "description": "Bir fikre biçim veren form. Kart, şu anda ihtiyaç duyduğun yapıları, sınırları ve içgörüleri gösterir."
         },
         {
+          "id": "chesed",
           "label": "Chesed – Merhamet",
           "description": "Cömertlik ve büyüme. Burada ne verdiğin, ne aldığın ve nerede genişleyebileceğin önemlidir."
         },
         {
+          "id": "geburah",
           "label": "Geburah – Kuvvet",
           "description": "Cesaret, disiplin ve net sınırlar. Kart, nerede hayır diyebileceğini ya da fazlalık olan neyi bırakabileceğini gösterir."
         },
         {
+          "id": "tiphareth",
           "label": "Tiphareth – Güzellik",
           "description": "Ağacın merkezi: uyum ve gerçek benliğin. Burada seni neyin yeniden dengeye getirdiği görünür."
         },
         {
+          "id": "netzach",
           "label": "Netzach – Zafer",
           "description": "Duygular, arzular ve dayanıklılık. Kart, kalbinin ne için attığını ve seni neyin yolda tuttuğunu gösterir."
         },
         {
+          "id": "hod",
           "label": "Hod – İhtişam",
           "description": "Akıl, dil ve düzen. Burada nasıl düşündüğün, nasıl plan yaptığın ve kendini nasıl ifade ettiğin önemlidir."
         },
         {
+          "id": "yesod",
           "label": "Yesod – Temel",
           "description": "Bilinçaltı, rüyaların ve alışkanlıkların. Kart, yüzeyin altında seni neyin taşıdığını ya da neyin engellediğini gösterir."
         },
         {
+          "id": "malkuth",
           "label": "Malkuth – Krallık",
           "description": "Somut dünya: beden, gündelik hayat ve sonuçlar. Burada konunun somut hayatına nasıl yansıdığı görünür."
         }
@@ -2770,50 +2834,62 @@
       ],
       "positions": [
         {
+          "id": "house1",
           "label": "1. Ev – Benlik",
           "description": "Kişiliğin ve başkalarına nasıl göründüğün. Kart, şu sıralar hayata hangi tutumla yaklaştığını gösterir."
         },
         {
+          "id": "house2",
           "label": "2. Ev – Değerler",
           "description": "Maddi ve manevi olarak senin için değerli olan şeyler. Burada öz değerin ve sahip olduklarınla nasıl ilgilendiğin önemlidir."
         },
         {
+          "id": "house3",
           "label": "3. Ev – İletişim",
           "description": "Paylaşım, öğrenme ve yakın çevren. Kart, nasıl konuştuğunu, nasıl dinlediğini ve yeni şeyleri nasıl öğrendiğini gösterir."
         },
         {
+          "id": "house4",
           "label": "4. Ev – Yuva",
           "description": "Aile, köklerin ve sığınağın. Burada kendini nerede güvende hissettiğin ve seni neyin şekillendirdiği görünür."
         },
         {
+          "id": "house5",
           "label": "5. Ev – Neşe",
           "description": "Yaratıcılık, oyun ve romantizm. Kart, sana neyin keyif verdiğini ve kendini nerede ifade edebileceğini gösterir."
         },
         {
+          "id": "house6",
           "label": "6. Ev – Gündelik hayat",
           "description": "İş rutinleri, alışkanlıklar ve iyi oluşun. Burada seni güçlendiren ya da yoran alışkanlıklar önemlidir."
         },
         {
+          "id": "house7",
           "label": "7. Ev – Ortaklık",
           "description": "Aşkta da işte de eşit düzeydeki ilişkiler. Kart, bir bağda ne aradığını ve ne verdiğini gösterir."
         },
         {
+          "id": "house8",
           "label": "8. Ev – Dönüşüm",
           "description": "Yakınlık, güven ve derin değişim. Burada yeni bir şeyin doğabilmesi için neyin sona erebileceği görünür."
         },
         {
+          "id": "house9",
           "label": "9. Ev – Ufuklar",
           "description": "Seyahatler, eğitim ve dünya görüşün. Kart, seni nelerin cezbettiğini ve hayatına neyin anlam kattığını gösterir."
         },
         {
+          "id": "house10",
           "label": "10. Ev – Misyon",
           "description": "Meslek, hedefler ve dünyadaki yerin. Burada neyi temsil etmek ve neyi başarmak istediğin önemlidir."
         },
         {
+          "id": "house11",
           "label": "11. Ev – Topluluk",
           "description": "Arkadaşlıklar, sosyal çevre ve gelecek hayalleri. Kart, umutlarını kiminle paylaştığını gösterir."
         },
         {
+          "id": "house12",
           "label": "12. Ev – İç dünya",
           "description": "İnzivaya çekilme, bilinçdışı ve bırakma. Burada sessizce etki eden şeyler ve nerede dinlenmeye ihtiyaç duyduğun görünür."
         }
@@ -2832,14 +2908,17 @@
       ],
       "positions": [
         {
+          "id": "chance",
           "label": "Fırsat",
           "description": "Bu adımın LEHİNE ne var?"
         },
         {
+          "id": "risk",
           "label": "Risk",
           "description": "Seni ne durdurabilir?"
         },
         {
+          "id": "blockade",
           "label": "İç Çekirdek",
           "description": "Kararının ardındaki asıl mesele ne?"
         }

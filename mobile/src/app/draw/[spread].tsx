@@ -4,11 +4,12 @@ import { Alert, Platform, StyleSheet, useWindowDimensions, View } from 'react-na
 
 import { api, isApiError, type ApiErrorCode } from '@/api';
 import { TOPIC_IDS, type InterpretationResponse, type PersonalInterpretationDto, type TopicId } from '@/api/types';
-import { isKnownLayout, positionId } from '@/content/positions';
 import { FanStage } from '@/features/draw/FanStage';
 import { ResultCard } from '@/features/draw/ResultCard';
 import { ShuffleStage } from '@/features/draw/ShuffleStage';
+import { PURCHASES_ENABLED } from '@/config';
 import { useCardText } from '@/features/cardText';
+import { spreadAccess, unlockKey } from '@/lib/access';
 import { drawnCards, pick, reshuffle, shuffleDeck, startDraw, type DrawState } from '@/lib/draw';
 import { haptics } from '@/lib/haptics';
 import { useAuth } from '@/state/auth';
@@ -38,7 +39,7 @@ type Personal =
 export default function DrawSpread() {
   const { spread: spreadId } = useLocalSearchParams<{ spread: string }>();
   const { lang, t } = useSettings();
-  const { status } = useAuth();
+  const { status, entitlements, refreshMe } = useAuth();
   const { spread: findSpread, card } = useContent();
   const journal = useJournal();
   const cardText = useCardText();
@@ -56,11 +57,17 @@ export default function DrawSpread() {
   const [saved, setSaved] = useState<null | 'account' | 'local'>(null);
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState<ApiErrorCode | null>(null);
+  // Premium spread on a single-reading credit: the server opens (and uses up) the credit once per drawn reading.
+  const [credit, setCredit] = useState<'idle' | 'opening' | 'open' | 'refused' | 'failed'>('idle');
+  // Once a reading is under way it stays open, even when its credit is used up meanwhile (as on the website).
+  const [started, setStarted] = useState(false);
+  // One key per drawn reading: a retry after a lost answer gets the same access without using another credit.
+  const [readingKey, setReadingKey] = useState(() => unlockKey());
 
   const needed = spread?.cardCount ?? 0;
   const cards = useMemo(() => drawnCards(draw), [draw]);
   const allRevealed = phase === 'reveal' && revealed.length === needed && revealed.every(Boolean);
-  const positions = useMemo(() => (spread ? spread.positions.map((p, i) => positionId(spread.id, i, p.id)) : []), [spread]);
+  const positions = useMemo(() => (spread ? spread.positions.map((p) => p.id) : []), [spread]);
 
   // Leaving mid-ritual asks first (native; the web preview has no blocking dialogs).
   const inProgress = phase !== 'intro' && !saved;
@@ -71,14 +78,26 @@ export default function DrawSpread() {
     ]);
   });
 
-  if (!spread || spread.access !== 'free') {
+  const access = spread ? spreadAccess(spread, entitlements) : null;
+  if (!spread || !access || (!access.open && !started)) {
     return (
       <Screen underHeader>
         <Stack.Screen options={{ title: spread?.name ?? '' }} />
-        <Notice text={spread ? t('spreads.lockedText') : t('errors.not_found')} />
+        {!spread ? (
+          <Notice text={t('errors.not_found')} />
+        ) : PURCHASES_ENABLED ? (
+          <Panel tone="accent">
+            <AppText variant="bodyStrong">{t('spreads.premiumTitle')}</AppText>
+            <AppText variant="small">{spread.subscriptionOnly ? t('spreads.subscriptionText') : t('spreads.premiumText')}</AppText>
+            <Button label={t('spreads.unlockButton')} onPress={() => router.push({ pathname: '/paywall', params: { spread: spread.id } })} />
+          </Panel>
+        ) : (
+          <Notice text={t('spreads.lockedText')} />
+        )}
       </Screen>
     );
   }
+  const viaCredit = access.open && access.via === 'credit';
 
   const cols = needed <= 3 ? needed : needed === 4 ? 2 : 3;
   const column = Math.min(width, MAX_WIDTH) - space.xl * 2;
@@ -128,7 +147,41 @@ export default function DrawSpread() {
     }
   };
 
+  const reveal = () => {
+    setRevealed(Array.from({ length: needed }, () => false));
+    setPhase('reveal');
+  };
+
+  /** Opens a premium reading on a credit (POST /api/readings/unlock), then turns to the cards. */
+  const openWithCredit = async () => {
+    setCredit('opening');
+    try {
+      const res = await api.unlockReading({
+        key: readingKey,
+        locale: lang,
+        layout: spread.id,
+        cards: cards.map((c, i) => ({ id: c.id, reversed: c.reversed, position: positions[i] })),
+        sun: null,
+        perspective: 'current',
+        seed: 0,
+      });
+      void refreshMe();
+      if (!res.unlocked) {
+        setCredit('refused');
+        return;
+      }
+      setCredit('open');
+      reveal();
+    } catch {
+      setCredit('failed');
+    }
+  };
+
   const restart = () => {
+    // A new reading needs access of its own (a credit is used per reading).
+    setStarted(access.open);
+    setCredit('idle');
+    setReadingKey(unlockKey());
     setDraw(startDraw(shuffleDeck()));
     setShuffles(0);
     setRevealed([]);
@@ -151,13 +204,20 @@ export default function DrawSpread() {
           </View>
         ) : phase === 'pick' ? (
           <View style={styles.footer}>
+            {credit === 'failed' && <Notice tone="error" text={t('draw.creditFailed')} />}
+            {credit === 'refused' && (
+              <>
+                <Notice tone="error" text={t('draw.creditFailed')} />
+                {PURCHASES_ENABLED && (
+                  <Button kind="secondary" label={t('spreads.unlockButton')} onPress={() => router.push({ pathname: '/paywall', params: { spread: spread.id } })} />
+                )}
+              </>
+            )}
             <Button
-              label={t('draw.revealTitle')}
+              label={credit === 'opening' ? t('draw.creditOpening') : t('draw.revealTitle')}
+              busy={credit === 'opening'}
               disabled={draw.picked.length < needed}
-              onPress={() => {
-                setRevealed(Array.from({ length: needed }, () => false));
-                setPhase('reveal');
-              }}
+              onPress={() => (viaCredit && credit !== 'open' ? void openWithCredit() : reveal())}
             />
           </View>
         ) : null
@@ -199,7 +259,14 @@ export default function DrawSpread() {
             maxLength={500}
             multiline
           />
-          <Button label={t('draw.beginShuffle')} onPress={() => setPhase('shuffle')} />
+          {viaCredit && <Notice text={t('draw.creditNote', { count: entitlements?.singleReadings ?? 0 })} />}
+          <Button
+            label={t('draw.beginShuffle')}
+            onPress={() => {
+              setStarted(true);
+              setPhase('shuffle');
+            }}
+          />
         </>
       )}
 
@@ -284,38 +351,36 @@ export default function DrawSpread() {
                 ) : null;
               })}
 
-              {isKnownLayout(spread.id) && (
-                <Panel tone="accent">
-                  <AppText variant="heading">{t('draw.personalTitle')}</AppText>
-                  {personal.state === 'idle' && (
-                    <>
-                      <AppText variant="small">{status === 'signedIn' ? t('draw.personalText') : t('draw.personalSignIn')}</AppText>
-                      {status === 'signedIn' ? (
-                        <Button label={t('draw.personalButton')} onPress={requestPersonal} />
-                      ) : (
-                        <Button kind="secondary" label={t('account.signIn')} onPress={() => router.push('/account')} />
-                      )}
-                    </>
-                  )}
-                  {personal.state === 'loading' && <Button label={t('draw.personalLoading')} busy onPress={() => undefined} />}
-                  {personal.state === 'ok' && (
-                    <>
-                      <AppText variant="eyebrow">{t('draw.synthesis')}</AppText>
-                      <AppText>{personal.interpretation.synthesis}</AppText>
-                      <AppText variant="eyebrow">{t('draw.closing')}</AppText>
-                      <AppText style={styles.italic}>{personal.interpretation.closing}</AppText>
-                    </>
-                  )}
-                  {personal.state === 'fallback' && <Notice text={t('draw.personalFallback')} />}
-                  {personal.state === 'safety' && <Notice tone="error" text={t('draw.personalSafety')} />}
-                  {personal.state === 'error' && (
-                    <>
-                      <Notice tone="error" text={t(`errors.${personal.code}`)} />
-                      <Button kind="secondary" label={t('common.retry')} onPress={requestPersonal} />
-                    </>
-                  )}
-                </Panel>
-              )}
+              <Panel tone="accent">
+                <AppText variant="heading">{t('draw.personalTitle')}</AppText>
+                {personal.state === 'idle' && (
+                  <>
+                    <AppText variant="small">{status === 'signedIn' ? t('draw.personalText') : t('draw.personalSignIn')}</AppText>
+                    {status === 'signedIn' ? (
+                      <Button label={t('draw.personalButton')} onPress={requestPersonal} />
+                    ) : (
+                      <Button kind="secondary" label={t('account.signIn')} onPress={() => router.push('/account')} />
+                    )}
+                  </>
+                )}
+                {personal.state === 'loading' && <Button label={t('draw.personalLoading')} busy onPress={() => undefined} />}
+                {personal.state === 'ok' && (
+                  <>
+                    <AppText variant="eyebrow">{t('draw.synthesis')}</AppText>
+                    <AppText>{personal.interpretation.synthesis}</AppText>
+                    <AppText variant="eyebrow">{t('draw.closing')}</AppText>
+                    <AppText style={styles.italic}>{personal.interpretation.closing}</AppText>
+                  </>
+                )}
+                {personal.state === 'fallback' && <Notice text={t('draw.personalFallback')} />}
+                {personal.state === 'safety' && <Notice tone="error" text={t('draw.personalSafety')} />}
+                {personal.state === 'error' && (
+                  <>
+                    <Notice tone="error" text={t(`errors.${personal.code}`)} />
+                    <Button kind="secondary" label={t('common.retry')} onPress={requestPersonal} />
+                  </>
+                )}
+              </Panel>
 
               {saveError && <Notice tone="error" text={t(`errors.${saveError}`)} />}
               {saved ? (

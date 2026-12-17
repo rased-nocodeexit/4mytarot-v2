@@ -1,6 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Pressable, StyleSheet, View } from 'react-native';
 
+import { PURCHASES_ENABLED } from '@/config';
 import type { ContentSpread } from '@/content/types';
 import { useT } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
@@ -8,18 +9,19 @@ import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
 import { colors, radius, space } from '@/ui/theme';
 
-/** One spread in a list: name, short description, card count and Free/Premium. */
-export function SpreadRow({ spread, onPress, expanded }: { spread: ContentSpread; onPress: () => void; expanded?: boolean }) {
+/** One spread in a list: name, short description, card count and Free/Premium (a lock while it is closed for this account). */
+export function SpreadRow({ spread, onPress, expanded, locked }: { spread: ContentSpread; onPress: () => void; expanded?: boolean; locked: boolean }) {
   const t = useT();
   const premium = spread.access === 'premium';
+  const accessLabel = !premium ? t('common.free') : !locked ? t('spreads.unlockedA11y') : PURCHASES_ENABLED ? t('spreads.lockedA11yPremium') : t('spreads.lockedA11y');
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${spread.name}, ${t('common.cards', { count: spread.cardCount })}, ${premium ? t('spreads.lockedA11y') : t('common.free')}`}
+      accessibilityLabel={`${spread.name}, ${t('common.cards', { count: spread.cardCount })}, ${accessLabel}`}
       accessibilityHint={spread.description}
-      accessibilityState={premium ? { expanded: !!expanded } : undefined}
+      accessibilityState={locked ? { expanded: !!expanded } : undefined}
       onPress={onPress}
-      style={({ pressed }) => [styles.row, premium && styles.locked, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.row, locked && styles.locked, pressed && styles.pressed]}
     >
       <View style={styles.stack} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
         <CardImage cardKey={null} width={34} style={styles.back2} />
@@ -30,7 +32,7 @@ export function SpreadRow({ spread, onPress, expanded }: { spread: ContentSpread
           <AppText variant="bodyStrong" style={styles.name}>
             {spread.name}
           </AppText>
-          {premium ? <Ionicons name="lock-closed" size={16} color={colors.accent} /> : null}
+          {locked ? <Ionicons name="lock-closed" size={16} color={colors.accent} /> : null}
         </View>
         <AppText variant="small" muted numberOfLines={3}>
           {spread.description}

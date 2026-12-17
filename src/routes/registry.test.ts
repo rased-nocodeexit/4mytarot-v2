@@ -58,6 +58,8 @@ describe('route registry reproduces every v1 URL (Phase 0 gate)', () => {
     'guideCombinationsGroup',
     // Fresh horoscopes 2026-12: tomorrow's generated daily horoscope (hub + one page per sign).
     'tomorrowHoroscope', 'tomorrowHoroscopeSign',
+    // App release 2026-12: how to delete the account and its data (Google Play requirement).
+    'accountDeletion',
   ])
 
   it('serves the card combinations of each group under the combinations hub', () => {
@@ -153,6 +155,24 @@ describe('moon-calendar year and next full moon (new in v2)', () => {
       expect(enumerateStaticRoutes(locale)).toContainEqual({ key: 'fullMoon' })
     }
     expect(resolvePath('/en/vollmond/').kind).toBe('not-found')
+  })
+})
+
+describe('account deletion page (new in v2 with the apps)', () => {
+  // The apps and the store listings link to these URLs: do not change them without a 301.
+  const SLUGS = { de: 'konto-loeschen', en: 'delete-account', es: 'eliminar-cuenta', it: 'elimina-account', fr: 'supprimer-compte', tr: 'hesap-silme' } as const
+
+  it('resolves the localised slugs in all six languages and rewrites them to the delete-account folder', () => {
+    for (const locale of LOCALES) {
+      const url = `/${locale}/${SLUGS[locale]}/`
+      expect(href(locale, { key: 'accountDeletion' })).toBe(url)
+      expect(resolvePath(url)).toEqual({ kind: 'route', locale, route: { key: 'accountDeletion' } })
+      expect(internalPath(locale, { key: 'accountDeletion' })).toBe(`/${locale}/delete-account/`)
+      expect(enumerateStaticRoutes(locale)).toContainEqual({ key: 'accountDeletion' })
+    }
+    expect(alternates({ key: 'accountDeletion' })).toHaveLength(6)
+    expect(resolvePath('/de/konto-loeschen')).toEqual({ kind: 'redirect', location: '/de/konto-loeschen/' })
+    expect(resolvePath('/en/konto-loeschen/').kind).toBe('not-found')
   })
 })
 

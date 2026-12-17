@@ -1,5 +1,5 @@
 {
-  "version": "cde1dc36b44d2a9a",
+  "version": "389cca632d0d3557",
   "schema": 1,
   "lang": "it",
   "cards": [
@@ -2437,14 +2437,17 @@
       ],
       "positions": [
         {
+          "id": "past",
           "label": "Passato",
           "description": "Cosa ti ha portato qui"
         },
         {
+          "id": "present",
           "label": "Presente",
           "description": "Dove ti trovi ora"
         },
         {
+          "id": "future",
           "label": "Futuro",
           "description": "Verso dove si muove l'energia"
         }
@@ -2463,18 +2466,22 @@
       ],
       "positions": [
         {
+          "id": "fire",
           "label": "Fuoco",
           "description": "La tua spinta, la tua passione e il tuo coraggio. La carta mostra per cosa ardi in questo momento – o dove la tua energia si sta esaurendo."
         },
         {
+          "id": "water",
           "label": "Acqua",
           "description": "I tuoi sentimenti, le tue relazioni e la tua intuizione. Qui si vede cosa muove il tuo cuore e di cosa ha bisogno."
         },
         {
+          "id": "air",
           "label": "Aria",
           "description": "I tuoi pensieri, le tue convinzioni e il tuo modo di comunicare. La carta mostra cosa ti dà chiarezza o cosa ti fa girare a vuoto nei pensieri."
         },
         {
+          "id": "earth",
           "label": "Terra",
           "description": "La tua quotidianità, il tuo lavoro, il rapporto con il tuo corpo e la tua sicurezza. Qui si tratta di cosa ti radica e di cosa c'è da fare concretamente."
         }
@@ -2493,14 +2500,17 @@
       ],
       "positions": [
         {
+          "id": "dreamMessage",
           "label": "Messaggio del sogno",
           "description": "L'immagine o il tema centrale del tuo sogno. La carta dà un titolo a ciò che hai sognato."
         },
         {
+          "id": "hiddenFeeling",
           "label": "Emozione nascosta",
           "description": "L'emozione sotto la superficie del sogno. Mostra ciò che dentro di te chiede attenzione, anche se di giorno lo metti da parte."
         },
         {
+          "id": "wakingLife",
           "label": "Legame con la vita quotidiana",
           "description": "Dove il tema del sogno compare nella tua vita di tutti i giorni. La carta ti offre uno spunto su come affrontarlo."
         }
@@ -2518,22 +2528,27 @@
       ],
       "positions": [
         {
+          "id": "you",
           "label": "Tu",
           "description": "La tua posizione e i tuoi sentimenti attuali"
         },
         {
+          "id": "partner",
           "label": "Partner / l’altra persona",
           "description": "L'energia dell'altro"
         },
         {
+          "id": "connection",
           "label": "Legame",
           "description": "Ciò che vi collega"
         },
         {
+          "id": "challenge",
           "label": "Sfida",
           "description": "Ciò che va superato"
         },
         {
+          "id": "outcome",
           "label": "Esito",
           "description": "Sviluppo possibile"
         }
@@ -2552,22 +2567,27 @@
       ],
       "positions": [
         {
+          "id": "situation",
           "label": "Situazione",
           "description": "Il tuo stato attuale"
         },
         {
+          "id": "obstacle",
           "label": "Ostacolo",
           "description": "Ciò che ti frena"
         },
         {
+          "id": "foundation",
           "label": "Fondamento",
           "description": "La base della situazione"
         },
         {
+          "id": "recentPast",
           "label": "Passato recente",
           "description": "Ciò che ha influito di recente"
         },
         {
+          "id": "potential",
           "label": "Potenziale",
           "description": "Futuro possibile"
         }
@@ -2586,22 +2606,27 @@
       ],
       "positions": [
         {
+          "id": "currentPosition",
           "label": "La tua situazione lavorativa",
           "description": "Dove ti trovi ora sul piano professionale. La carta descrive lo stato d'animo con cui pensi al tuo lavoro."
         },
         {
+          "id": "strengths",
           "label": "I tuoi punti di forza",
           "description": "Ciò che porti con te. Qui emergono capacità e qualità su cui puoi contare, anche se tendi a sottovalutarle."
         },
         {
+          "id": "careerObstacles",
           "label": "Ostacoli professionali",
           "description": "Ciò che ti frena. La carta mostra circostanze esterne o dubbi interiori che in questo momento ostacolano il tuo cammino."
         },
         {
+          "id": "opportunities",
           "label": "Opportunità",
           "description": "Le possibilità che ti si aprono. Fai attenzione a una porta aperta che finora non hai notato."
         },
         {
+          "id": "nextStep",
           "label": "Prossimo passo",
           "description": "Un passo concreto che puoi compiere subito dopo. Abbastanza piccolo da realizzarlo a breve."
         }
@@ -2619,22 +2644,27 @@
       ],
       "positions": [
         {
+          "id": "shadow",
           "label": "La tua ombra",
           "description": "Una parte di te che reprimi o rifiuti. La carta la mostra senza giudizio, perché tu possa conoscerla."
         },
         {
+          "id": "origin",
           "label": "Origine",
           "description": "Da dove viene quest'ombra. Spesso la radice sta in esperienze passate in cui ti faceva da protezione."
         },
         {
+          "id": "trigger",
           "label": "Fattore scatenante",
           "description": "Ciò che risveglia l'ombra oggi. La carta mostra situazioni o persone di fronte alle quali reagisci con particolare forza."
         },
         {
+          "id": "hiddenGift",
           "label": "Dono nascosto",
           "description": "La forza racchiusa nell'ombra. Ciò che rifiuti spesso porta con sé una capacità che ti può essere molto utile."
         },
         {
+          "id": "integration",
           "label": "Integrazione",
           "description": "Come puoi accogliere questa parte di te. La carta suggerisce un prossimo passo delicato, perché possa appartenerti."
         }
@@ -2654,30 +2684,37 @@
       ],
       "positions": [
         {
+          "id": "past",
           "label": "Passato",
           "description": "Ciò che ha plasmato la situazione. La carta mostra esperienze e decisioni che fanno sentire il loro effetto ancora oggi."
         },
         {
+          "id": "present",
           "label": "Presente",
           "description": "Dove ti trovi adesso. Qui emergono l'atmosfera e la situazione in cui poni la tua domanda."
         },
         {
+          "id": "hiddenInfluences",
           "label": "Influenze nascoste",
           "description": "Ciò che agisce dietro le quinte senza che tu te ne accorga. Spesso si tratta di aspettative non dette, vecchi schemi o circostanze che ancora non vedi."
         },
         {
+          "id": "obstacles",
           "label": "Ostacoli",
           "description": "Ciò che ti sbarra la strada. La carta mostra se l'ostacolo si trova più all'esterno o nel tuo stesso atteggiamento."
         },
         {
+          "id": "environment",
           "label": "Ambiente",
           "description": "Le persone e le influenze intorno a te. Qui vedi chi o cosa ti sostiene e chi persegue i propri interessi."
         },
         {
+          "id": "advice",
           "label": "Consiglio",
           "description": "L'atteggiamento o il passo che ti aiuta di più adesso. Leggi questa carta come un invito, non come un ordine."
         },
         {
+          "id": "outcome",
           "label": "Prospettiva",
           "description": "Dove può evolvere la situazione se fai tesoro del consiglio. Una strada possibile, non una previsione fissa."
         }
@@ -2696,30 +2733,37 @@
       ],
       "positions": [
         {
+          "id": "root",
           "label": "Chakra della radice",
           "description": "Sicurezza, stabilità e fiducia nella vita. La carta mostra quanto radicamento e sostegno senti in questo momento."
         },
         {
+          "id": "sacral",
           "label": "Chakra sacrale",
           "description": "Gioia di vivere, creatività ed emozioni. Qui si vede se riesci a goderti la vita e a sentirne la vitalità."
         },
         {
+          "id": "solarPlexus",
           "label": "Chakra del plesso solare",
           "description": "Autostima, forza di volontà e decisioni. La carta mostra quanto spazio concedi a te e alla tua volontà."
         },
         {
+          "id": "heart",
           "label": "Chakra del cuore",
           "description": "Amore, compassione e connessione. Qui si tratta della tua apertura verso te e verso gli altri."
         },
         {
+          "id": "throat",
           "label": "Chakra della gola",
           "description": "Espressione e autenticità. La carta mostra ciò che vuole essere detto e dove forse ti stai trattenendo."
         },
         {
+          "id": "thirdEye",
           "label": "Chakra del terzo occhio",
           "description": "Intuizione, chiarezza e immagini interiori. Qui si vede quanto ascolti la tua voce interiore in questo momento."
         },
         {
+          "id": "crown",
           "label": "Chakra della corona",
           "description": "Senso, spiritualità e visione d'insieme. La carta chiede che cosa ti unisce a qualcosa di più grande di te."
         }
@@ -2739,42 +2783,52 @@
       ],
       "positions": [
         {
+          "id": "situation",
           "label": "Situazione",
           "description": "Il tuo stato attuale"
         },
         {
+          "id": "obstacle",
           "label": "Ostacolo",
           "description": "Ciò che ti frena"
         },
         {
+          "id": "foundation",
           "label": "Fondamento",
           "description": "La base della situazione"
         },
         {
+          "id": "recentPast",
           "label": "Passato recente",
           "description": "Ciò che ha influito di recente"
         },
         {
+          "id": "potential",
           "label": "Potenziale",
           "description": "Futuro possibile"
         },
         {
+          "id": "nearFuture",
           "label": "Futuro prossimo",
           "description": "Ciò che si presenta a breve"
         },
         {
+          "id": "self",
           "label": "Te stesso",
           "description": "Il tuo atteggiamento e il tuo ruolo"
         },
         {
+          "id": "environment",
           "label": "Ambiente",
           "description": "Influenze esterne"
         },
         {
+          "id": "hopesFears",
           "label": "Speranze e paure",
           "description": "Ciò che desideri – e che temi"
         },
         {
+          "id": "finalOutcome",
           "label": "Esito",
           "description": "Dove può condurre il cammino"
         }
@@ -2793,42 +2847,52 @@
       ],
       "positions": [
         {
+          "id": "keter",
           "label": "Keter – Corona",
           "description": "La tua meta più alta e la tua spinta più profonda. La carta mostra qual è il nucleo della tua vita in questo momento."
         },
         {
+          "id": "chokmah",
           "label": "Chokmah – Saggezza",
           "description": "La scintilla creativa. Qui si vede quale idea o ispirazione vuole sorgere in te."
         },
         {
+          "id": "binah",
           "label": "Binah – Intelligenza",
           "description": "La forma che dà corpo a un'idea. La carta mostra le strutture, i limiti e le consapevolezze di cui hai bisogno adesso."
         },
         {
+          "id": "chesed",
           "label": "Chesed – Misericordia",
           "description": "Generosità e crescita. Qui si tratta di ciò che dai, di ciò che ricevi e di dove puoi espanderti."
         },
         {
+          "id": "geburah",
           "label": "Geburah – Rigore",
           "description": "Coraggio, disciplina e confini chiari. La carta mostra dove puoi dire di no o lasciar andare qualcosa di superfluo."
         },
         {
+          "id": "tiphareth",
           "label": "Tiphareth – Bellezza",
           "description": "Il centro dell'albero: l'armonia e il tuo vero sé. Qui si vede cosa ti riporta in equilibrio."
         },
         {
+          "id": "netzach",
           "label": "Netzach – Vittoria",
           "description": "Sentimenti, desideri e perseveranza. La carta mostra per cosa batte il tuo cuore e cosa ti fa andare avanti."
         },
         {
+          "id": "hod",
           "label": "Hod – Splendore",
           "description": "Intelletto, linguaggio e ordine. Qui si tratta di come pensi, pianifichi e ti esprimi."
         },
         {
+          "id": "yesod",
           "label": "Yesod – Fondamento",
           "description": "Il subconscio, i tuoi sogni e le tue abitudini. La carta mostra ciò che sotto la superficie ti sostiene o ti frena."
         },
         {
+          "id": "malkuth",
           "label": "Malkuth – Regno",
           "description": "Il mondo tangibile: il corpo, la quotidianità e i risultati. Qui si vede come il tema arriva nella tua vita concreta."
         }
@@ -2847,50 +2911,62 @@
       ],
       "positions": [
         {
+          "id": "house1",
           "label": "Casa 1 – Io",
           "description": "La tua personalità e come ti vedono gli altri. La carta mostra con quale atteggiamento affronti la vita in questo momento."
         },
         {
+          "id": "house2",
           "label": "Casa 2 – Valori",
           "description": "Ciò che per te ha valore, sul piano materiale e interiore. Qui si tratta della tua autostima e di come gestisci ciò che hai."
         },
         {
+          "id": "house3",
           "label": "Casa 3 – Comunicazione",
           "description": "Lo scambio, l'apprendimento e il tuo ambiente vicino. La carta mostra come parli, ascolti e accogli le novità."
         },
         {
+          "id": "house4",
           "label": "Casa 4 – Radici",
           "description": "La famiglia, le origini e il tuo rifugio. Qui si vede dove ti senti al sicuro e cosa ha segnato la tua storia."
         },
         {
+          "id": "house5",
           "label": "Casa 5 – Gioia",
           "description": "Creatività, gioco e romanticismo. La carta mostra cosa ti dà gioia e dove puoi esprimerti."
         },
         {
+          "id": "house6",
           "label": "Casa 6 – Quotidianità",
           "description": "Routine lavorative, abitudini e il tuo benessere. Qui si tratta delle abitudini che ti rafforzano o ti prosciugano."
         },
         {
+          "id": "house7",
           "label": "Casa 7 – Rapporti",
           "description": "Relazioni alla pari, in amore come nel lavoro. La carta mostra cosa cerchi e cosa dai in un legame."
         },
         {
+          "id": "house8",
           "label": "Casa 8 – Trasformazione",
           "description": "Intimità, fiducia e cambiamenti profondi. Qui si vede cosa può finire perché nasca qualcosa di nuovo."
         },
         {
+          "id": "house9",
           "label": "Casa 9 – Orizzonti",
           "description": "Viaggi, studi e la tua visione del mondo. La carta mostra cosa ti chiama lontano e cosa dà senso alla tua vita."
         },
         {
+          "id": "house10",
           "label": "Casa 10 – Vocazione",
           "description": "Professione, obiettivi e il tuo posto nel mondo. Qui si tratta di ciò che vuoi rappresentare e raggiungere."
         },
         {
+          "id": "house11",
           "label": "Casa 11 – Comunità",
           "description": "Amicizie, reti e sogni per il futuro. La carta mostra con chi condividi le tue speranze."
         },
         {
+          "id": "house12",
           "label": "Casa 12 – Mondo interiore",
           "description": "Ritiro, inconscio e lasciar andare. Qui si vede ciò che agisce in silenzio e dove hai bisogno di quiete."
         }
@@ -2909,14 +2985,17 @@
       ],
       "positions": [
         {
+          "id": "chance",
           "label": "Opportunità",
           "description": "Cosa parla A FAVORE di questo passo?"
         },
         {
+          "id": "risk",
           "label": "Rischio",
           "description": "Cosa potrebbe frenarti?"
         },
         {
+          "id": "blockade",
           "label": "Il nucleo interiore",
           "description": "Qual è la vera questione dietro la tua decisione?"
         }

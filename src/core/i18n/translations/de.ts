@@ -105,6 +105,7 @@ export const de = {
   'footer.legal': 'Rechtliches',
   'footer.imprint': 'Impressum',
   'footer.privacy': 'Datenschutz',
+  'footer.accountDeletion': 'Konto löschen',
   'footer.terms': 'AGB',
   'footer.disclaimer': 'Haftungsausschluss',
   'footer.adsDisclaimer': 'Werbe-Hinweis',

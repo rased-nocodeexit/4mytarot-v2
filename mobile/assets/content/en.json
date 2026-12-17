@@ -1,5 +1,5 @@
 {
-  "version": "4cc9a591cf4b09b4",
+  "version": "a630f09fb72aef75",
   "schema": 1,
   "lang": "en",
   "cards": [
@@ -2359,14 +2359,17 @@
       ],
       "positions": [
         {
+          "id": "past",
           "label": "Past",
           "description": "What brought you here"
         },
         {
+          "id": "present",
           "label": "Present",
           "description": "Where you stand now"
         },
         {
+          "id": "future",
           "label": "Future",
           "description": "Where the energy is moving"
         }
@@ -2385,18 +2388,22 @@
       ],
       "positions": [
         {
+          "id": "fire",
           "label": "Fire",
           "description": "Your drive, passion and courage. The card shows what you are burning for – or where your energy is running low."
         },
         {
+          "id": "water",
           "label": "Water",
           "description": "Your feelings, relationships and intuition. This is where you see what moves your heart and what it needs."
         },
         {
+          "id": "air",
           "label": "Air",
           "description": "Your thoughts, beliefs and the way you communicate. The card shows what gives you clarity or keeps you stuck in your head."
         },
         {
+          "id": "earth",
           "label": "Earth",
           "description": "Your everyday life, work, body and sense of security. This is about what grounds you and what needs to be done in practice."
         }
@@ -2415,14 +2422,17 @@
       ],
       "positions": [
         {
+          "id": "dreamMessage",
           "label": "The dream’s message",
           "description": "The central image or theme of your dream. The card gives what you dreamt a headline."
         },
         {
+          "id": "hiddenFeeling",
           "label": "Hidden feeling",
           "description": "The emotion beneath the surface of the dream. It shows what inside you is asking for attention, even if you push it aside during the day."
         },
         {
+          "id": "wakingLife",
           "label": "Your waking life",
           "description": "Where the dream’s theme turns up in your waking life. The card offers an impulse for how to work with it."
         }
@@ -2440,22 +2450,27 @@
       ],
       "positions": [
         {
+          "id": "you",
           "label": "You",
           "description": "Your current position and feelings"
         },
         {
+          "id": "partner",
           "label": "Partner/Other",
           "description": "The other person’s energy"
         },
         {
+          "id": "connection",
           "label": "Connection",
           "description": "What connects you"
         },
         {
+          "id": "challenge",
           "label": "Challenge",
           "description": "What needs to be overcome"
         },
         {
+          "id": "outcome",
           "label": "Outcome",
           "description": "Possible development"
         }
@@ -2474,22 +2489,27 @@
       ],
       "positions": [
         {
+          "id": "situation",
           "label": "Situation",
           "description": "Your current state"
         },
         {
+          "id": "obstacle",
           "label": "Obstacle",
           "description": "What stands in the way"
         },
         {
+          "id": "foundation",
           "label": "Foundation",
           "description": "The basis of the situation"
         },
         {
+          "id": "recentPast",
           "label": "Recent Past",
           "description": "What has shaped things recently"
         },
         {
+          "id": "potential",
           "label": "Potential",
           "description": "Possible future"
         }
@@ -2508,22 +2528,27 @@
       ],
       "positions": [
         {
+          "id": "currentPosition",
           "label": "Where you stand",
           "description": "Your current situation at work. The card describes the mood in which you are thinking about your career."
         },
         {
+          "id": "strengths",
           "label": "Your strengths",
           "description": "What you bring with you. This shows skills and qualities you can build on, even if you underestimate them yourself."
         },
         {
+          "id": "careerObstacles",
           "label": "Career obstacles",
           "description": "What is slowing you down. The card shows outside circumstances or inner doubts that stand in your way right now."
         },
         {
+          "id": "opportunities",
           "label": "Opportunities",
           "description": "The possibilities open to you. Look out for a door that is open but that you have overlooked so far."
         },
         {
+          "id": "nextStep",
           "label": "Next step",
           "description": "One concrete step you can take next. Small enough to put into practice soon."
         }
@@ -2541,22 +2566,27 @@
       ],
       "positions": [
         {
+          "id": "shadow",
           "label": "Your shadow",
           "description": "A part of you that you push away or reject. The card shows it without judgement, so that you can get to know it."
         },
         {
+          "id": "origin",
           "label": "Origin",
           "description": "Where this shadow comes from. Its roots often lie in earlier experiences in which it protected you."
         },
         {
+          "id": "trigger",
           "label": "Trigger",
           "description": "What awakens the shadow today. The card points to situations or people that make you react especially strongly."
         },
         {
+          "id": "hiddenGift",
           "label": "Hidden gift",
           "description": "The strength hidden in the shadow. What you reject often carries an ability you could put to good use."
         },
         {
+          "id": "integration",
           "label": "Integration",
           "description": "How you can accept this part of yourself. The card suggests a gentle next step, so that it is allowed to belong to you."
         }
@@ -2576,30 +2606,37 @@
       ],
       "positions": [
         {
+          "id": "past",
           "label": "Past",
           "description": "What shaped the situation. The card shows experiences and decisions that still have an effect today."
         },
         {
+          "id": "present",
           "label": "Present",
           "description": "Where you stand now. This card reflects the mood and the circumstances in which you ask your question."
         },
         {
+          "id": "hiddenInfluences",
           "label": "Hidden influences",
           "description": "What works in the background without you noticing. Often these are unspoken expectations, old patterns or circumstances you cannot see yet."
         },
         {
+          "id": "obstacles",
           "label": "Obstacles",
           "description": "What stands in your way. The card shows whether the obstacle lies outside you or in your own attitude."
         },
         {
+          "id": "environment",
           "label": "Surroundings",
           "description": "The people and influences around you. This is where you see who or what supports you and who follows their own interests."
         },
         {
+          "id": "advice",
           "label": "Advice",
           "description": "The attitude or step that helps you most right now. Read this card as an invitation, not as an instruction."
         },
         {
+          "id": "outcome",
           "label": "Outlook",
           "description": "Where the situation can lead if you take the advice to heart. A possible path, not a fixed prediction."
         }
@@ -2618,30 +2655,37 @@
       ],
       "positions": [
         {
+          "id": "root",
           "label": "Root chakra",
           "description": "Safety, stability and trust in life. The card shows how grounded and supported you feel at the moment."
         },
         {
+          "id": "sacral",
           "label": "Sacral chakra",
           "description": "Joy, creativity and emotions. This is where you see whether you can enjoy life and feel alive."
         },
         {
+          "id": "solarPlexus",
           "label": "Solar plexus chakra",
           "description": "Self-worth, willpower and decisions. The card shows how much room you give yourself and your will."
         },
         {
+          "id": "heart",
           "label": "Heart chakra",
           "description": "Love, compassion and connection. This is about how open you are to yourself and to others."
         },
         {
+          "id": "throat",
           "label": "Throat chakra",
           "description": "Expression and truthfulness. The card shows what wants to be said and where you may be holding back."
         },
         {
+          "id": "thirdEye",
           "label": "Third eye chakra",
           "description": "Intuition, clarity and inner images. This is where you see how well you are listening to your inner voice."
         },
         {
+          "id": "crown",
           "label": "Crown chakra",
           "description": "Meaning, spirituality and the bigger picture. The card asks what connects you to something greater than yourself."
         }
@@ -2661,42 +2705,52 @@
       ],
       "positions": [
         {
+          "id": "situation",
           "label": "Situation",
           "description": "Your current state"
         },
         {
+          "id": "obstacle",
           "label": "Obstacle",
           "description": "What stands in the way"
         },
         {
+          "id": "foundation",
           "label": "Foundation",
           "description": "The basis of the situation"
         },
         {
+          "id": "recentPast",
           "label": "Recent Past",
           "description": "What has shaped things recently"
         },
         {
+          "id": "potential",
           "label": "Potential",
           "description": "Possible future"
         },
         {
+          "id": "nearFuture",
           "label": "Near future",
           "description": "What comes next"
         },
         {
+          "id": "self",
           "label": "Yourself",
           "description": "Your attitude and your role"
         },
         {
+          "id": "environment",
           "label": "Environment",
           "description": "Outside influences"
         },
         {
+          "id": "hopesFears",
           "label": "Hopes & fears",
           "description": "What you wish for – and fear"
         },
         {
+          "id": "finalOutcome",
           "label": "Outcome",
           "description": "Where the path can lead"
         }
@@ -2715,42 +2769,52 @@
       ],
       "positions": [
         {
+          "id": "keter",
           "label": "Keter – Crown",
           "description": "Your highest aim and deepest motivation. The card shows what your life is really about right now."
         },
         {
+          "id": "chokmah",
           "label": "Chokmah – Wisdom",
           "description": "The creative spark. This is where you see which idea or inspiration wants to rise in you."
         },
         {
+          "id": "binah",
           "label": "Binah – Understanding",
           "description": "The form that shapes an idea. The card shows structures, limits and insights you need right now."
         },
         {
+          "id": "chesed",
           "label": "Chesed – Mercy",
           "description": "Generosity and growth. This is about what you give, what you receive and where you can expand."
         },
         {
+          "id": "geburah",
           "label": "Geburah – Severity",
           "description": "Courage, discipline and clear boundaries. The card shows where you can say no or let go of something you no longer need."
         },
         {
+          "id": "tiphareth",
           "label": "Tiphareth – Beauty",
           "description": "The centre of the tree: harmony and your true self. This shows what brings you back into balance."
         },
         {
+          "id": "netzach",
           "label": "Netzach – Victory",
           "description": "Feelings, desires and endurance. The card shows what your heart beats for and what keeps you going."
         },
         {
+          "id": "hod",
           "label": "Hod – Splendour",
           "description": "Intellect, language and order. This is about how you think, plan and express yourself."
         },
         {
+          "id": "yesod",
           "label": "Yesod – Foundation",
           "description": "The subconscious, your dreams and habits. The card shows what carries you or holds you back beneath the surface."
         },
         {
+          "id": "malkuth",
           "label": "Malkuth – Kingdom",
           "description": "The tangible world: body, daily life and results. This shows how the theme arrives in your concrete life."
         }
@@ -2769,50 +2833,62 @@
       ],
       "positions": [
         {
+          "id": "house1",
           "label": "1st house – Self",
           "description": "Your personality and how others see you. The card shows the attitude you are bringing to life right now."
         },
         {
+          "id": "house2",
           "label": "2nd house – Values",
           "description": "What is valuable to you, materially and inwardly. This is about your self-worth and how you handle what you have."
         },
         {
+          "id": "house3",
           "label": "3rd house – Communication",
           "description": "Exchange, learning and your close surroundings. The card shows how you speak, listen and take in new things."
         },
         {
+          "id": "house4",
           "label": "4th house – Home",
           "description": "Family, roots and your place of retreat. This shows where you feel safe and what has shaped you."
         },
         {
+          "id": "house5",
           "label": "5th house – Joy",
           "description": "Creativity, play and romance. The card shows what brings you joy and where you can express yourself."
         },
         {
+          "id": "house6",
           "label": "6th house – Daily life",
           "description": "Work routines, habits and your well-being. This is about the habits that strengthen or drain you."
         },
         {
+          "id": "house7",
           "label": "7th house – Partnership",
           "description": "Relationships between equals, in love and at work. The card shows what you look for and what you give in a connection."
         },
         {
+          "id": "house8",
           "label": "8th house – Transformation",
           "description": "Intimacy, trust and deep change. This shows what may end so that something new can begin."
         },
         {
+          "id": "house9",
           "label": "9th house – Horizons",
           "description": "Travel, learning and your view of the world. The card shows where you feel drawn and what gives your life meaning."
         },
         {
+          "id": "house10",
           "label": "10th house – Calling",
           "description": "Career, goals and your place in the world. This is about what you want to stand for and achieve."
         },
         {
+          "id": "house11",
           "label": "11th house – Community",
           "description": "Friendships, networks and hopes for the future. The card shows who you share your dreams with."
         },
         {
+          "id": "house12",
           "label": "12th house – Inner world",
           "description": "Retreat, the unconscious and letting go. This shows what works quietly in you and where you need rest."
         }
@@ -2831,14 +2907,17 @@
       ],
       "positions": [
         {
+          "id": "chance",
           "label": "Opportunity",
           "description": "What speaks in FAVOR of this step?"
         },
         {
+          "id": "risk",
           "label": "Risk",
           "description": "What could hold you back?"
         },
         {
+          "id": "blockade",
           "label": "The Inner Core",
           "description": "What is the real issue behind your decision?"
         }

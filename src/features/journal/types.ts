@@ -1,4 +1,5 @@
 /** Browser shapes of the reading journal API (shared by the route handlers and the client islands). */
+import type { ReadingMood } from '@/db/schemas/readings'
 import type { Streak, Suit } from './stats'
 
 export type { Streak, Suit }
@@ -6,6 +7,8 @@ export type { Streak, Suit }
 export interface ReadingNoteDto {
   note: string | null
   reflection: string | null
+  /** Set in the app's journal; the website keeps it unchanged. */
+  mood: ReadingMood | null
   noteUpdatedAt: string | null
 }
 

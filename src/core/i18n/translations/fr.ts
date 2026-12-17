@@ -96,6 +96,7 @@ export const fr = {
   'footer.legal': 'Légal',
   'footer.imprint': 'Mentions légales',
   'footer.privacy': 'Confidentialité',
+  'footer.accountDeletion': 'Supprimer le compte',
   'footer.terms': 'Conditions',
   'footer.disclaimer': 'Avertissement',
   'footer.adsDisclaimer': 'Mention publicitaire',

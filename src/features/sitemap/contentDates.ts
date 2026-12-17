@@ -141,6 +141,7 @@ export const CONTENT_RELEASES: readonly Release[] = [
     note: 'seo/head-term-draw: instant three-card draw, title, h1, intro and FAQ for the head searches (tarotOnline); title and h1 for the breadth of the site (home); numbered cards, worked example and possible cards of the year (yearCard)',
   },
   { date: '2026-12-16', locales: ['de'], keys: ['tarotFree'], note: 'seo/head-term-draw: title and description ask what is free (no longer "Kartenlegen online gratis")' },
+  { date: '2026-12-17', locales: ALL_LOCALES, keys: ['accountDeletion'], note: 'feature/app-m2: new page on deleting the account and its data (Google Play requirement)' },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */

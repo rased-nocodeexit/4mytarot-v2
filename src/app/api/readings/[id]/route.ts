@@ -6,7 +6,7 @@ import { errorResponse, requireUser } from '@/server/auth/guards'
 import { assertSameOrigin, noStore, readJson } from '@/server/http'
 import { rateLimit } from '@/server/rateLimit'
 
-/** PATCH { note?, reflection? } (≤ 2,000 chars each, null/"" clears) → ReadingNoteDto; only the owner's reading (404 otherwise). */
+/** PATCH { note?, reflection?, mood? } (texts ≤ 2,000 chars, null/"" clears; mood one of READING_MOODS or null) → ReadingNoteDto; only the owner's reading (404 otherwise). */
 export async function PATCH(request: Request, ctx: RouteContext<'/api/readings/[id]'>) {
   try {
     assertSameOrigin(request)

@@ -156,6 +156,23 @@ getting reminders.
 - `POST /api/me/password` `{ "currentPassword", "newPassword" }` → `{ "ok": true }`: all other
   sessions end, **this app token stays valid**.
 
+## Journal (saved readings)
+
+The website's endpoints, shared with the app. Note, reflection and mood are the same fields
+on both sides (the website shows note and reflection; mood is set in the app).
+
+- `GET /api/readings` → `{ "readings": [SavedReading] }`, newest first. Each reading now
+  carries `note`, `reflection`, `mood` and `noteUpdatedAt` (all `null` when unset; additive).
+  `mood` is `calm | hopeful | curious | unsure | heavy | null`.
+- `POST /api/readings` `{ topic, subtopic?, question?, layout, cards: [{ cardId, reversed, position }], interpretationId?, note?, mood?, createdAt? }`
+  → `201 { "id": "…" }`. `note`, `mood` and `createdAt` (ISO time the reading was drawn) are
+  for readings the app kept on the device while signed out and uploads after sign-in;
+  `createdAt` is used only if it lies within the last five years and not in the future.
+- `PATCH /api/readings/{id}` `{ note?, reflection?, mood? }` (at least one; `null` / `""`
+  clears a text, `null` clears the mood; texts ≤ 2,000 chars) →
+  `{ note, reflection, mood, noteUpdatedAt }`. `404 not_found` for readings of other accounts.
+- `DELETE /api/readings/{id}` → `{ "ok": true }`.
+
 ## Content (offline data)
 
 ### GET /api/app/v1/content/{lang}
@@ -195,7 +212,7 @@ and on deploy), `Cache-Control: public, max-age=3600`, `ETag: "<version>"`; send
       "access": "premium",
       "subscriptionOnly": true,
       "categories": ["decision", "career"],
-      "positions": [{ "label": "Fırsat", "description": "Bu adımın LEHİNE ne var?" }]
+      "positions": [{ "id": "chance", "label": "Fırsat", "description": "Bu adımın LEHİNE ne var?" }]
     }
   ]
 }
