@@ -12,6 +12,8 @@ L=/var/log/4mytarot-cron.log
 */5 5-9 * * *    tarot  $J send-daily-horoscope-emails  >>$L 2>&1
 10 5 * * *       tarot  $J convert-trial-subscriptions  >>$L 2>&1
 */5 8 * * *      tarot  $J send-payment-failed-emails   >>$L 2>&1
+# Daily-card reminder of the mobile apps: every device at its own local time (src/features/push/schedule.ts).
+*/5 * * * *      tarot  $J send-daily-card-push         >>$L 2>&1
 20 6 * * *       tarot  $J release-affiliate-commissions >>$L 2>&1
 0 7 25 * *       tarot  $J run-affiliate-settlement     >>$L 2>&1
 # Generated daily / weekly horoscopes: fills gaps only (idempotent), so it simply runs every

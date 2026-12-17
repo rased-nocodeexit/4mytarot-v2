@@ -9,6 +9,7 @@ import { STRIPE_PLANS } from './catalog'
 import { convertTrialSubscriptions, sendTrialConversionEmail } from './jobs'
 import { requireStripePort } from './ports'
 import { get, str } from './shapes'
+import { isStripeSubscription } from './sources'
 import { billingDeps, stripeClient } from './stripe'
 import { checkSubscription, type SubscriptionStatus } from './subscription'
 
@@ -188,15 +189,18 @@ export async function grantPremiumCredit(userId: ObjectId, kind: 'premium' | 'si
   return toPayment(doc)
 }
 
-/** Admin cancel (v1 cancel-subscription): cancels in Stripe unless it is a manual grant. */
+/**
+ * Admin cancel (v1 cancel-subscription): cancels the Stripe subscriptions in Stripe; admin
+ * grants and app-store rows end here only. A store subscription cannot be cancelled by us (the
+ * subscriber does that in the App Store / Google Play): its next renewal event grants access again.
+ */
 export async function cancelUserSubscription(userId: ObjectId): Promise<boolean> {
   const { db } = await billingDeps()
-  const sub = await db.collection<Subscription>('subscriptions').findOne({ userId, status: { $in: ['active', 'trialing'] } })
-  if (!sub) return false
-  if (!sub.stripeSubscriptionId.startsWith('manual_grant_')) {
-    if (!stripeClient()) throw new Error('STRIPE_SECRET_KEY not configured')
-    await cancelStripeSubscription(sub.stripeSubscriptionId)
-  }
+  const active = await db.collection<Subscription>('subscriptions').find({ userId, status: { $in: ['active', 'trialing'] } }).toArray()
+  if (active.length === 0) return false
+  const inStripe = active.filter(isStripeSubscription)
+  if (inStripe.length > 0 && !stripeClient()) throw new Error('STRIPE_SECRET_KEY not configured')
+  for (const sub of inStripe) await cancelStripeSubscription(sub.stripeSubscriptionId)
   await db
     .collection<Subscription>('subscriptions')
     .updateMany({ userId, status: { $in: ['active', 'trialing'] } }, { $set: { status: 'canceled', updatedAt: new Date() } })

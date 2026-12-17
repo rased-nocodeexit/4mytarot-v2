@@ -4,6 +4,7 @@ import { getDb } from '@/db/client'
 import type { Purchase, Subscription } from '@/db/schemas/commerce'
 import type { User } from '@/db/schemas/users'
 import { maskEmail } from '@/features/affiliate/calc'
+import { subscriptionSource } from '@/features/billing/sources'
 import { stripeClient } from '@/features/billing/stripe'
 import { classifyProduct } from '@/server/entitlements'
 
@@ -70,7 +71,8 @@ export async function subscriptionSummary(userId: ObjectId) {
       active: ['active', 'trialing'].includes(status),
       currentPeriodEnd: sub.currentPeriodEnd ? sub.currentPeriodEnd.toISOString() : null,
       cancelAtPeriodEnd: sub.cancelAtPeriodEnd,
-      source: sub.stripeSubscriptionId.startsWith('manual_grant_') ? ('manual_grant' as const) : ('stripe' as const),
+      // Only 'stripe' shows the Stripe portal button; store subscriptions are managed in the store.
+      source: subscriptionSource(sub),
     },
     unusedPurchases,
   }
@@ -113,6 +115,8 @@ export async function deleteAccountData(user: User): Promise<void> {
     db.collection('subscriptions').deleteMany({ userId }),
     db.collection('couponRedemptions').deleteMany({ userId }),
     db.collection('authTokens').deleteMany({ userId }),
+    // The apps' phones (push tokens); app sessions go with all sessions below.
+    db.collection('pushDevices').deleteMany({ userId }),
     db.collection('readingSessions').updateMany({ userId }, { $set: { userId: null } }),
     // Mail log rows carry the address; they only served delivery checks and limits.
     db.collection('emailLogs').deleteMany({ $or: [{ userId }, { recipient: user.email }] }),

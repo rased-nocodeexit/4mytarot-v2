@@ -16,6 +16,7 @@ import {
   syncSubscriptionFromStripe,
 } from '@/features/billing/server'
 import { StripeUnavailableError } from '@/features/billing/ports'
+import { isStripeSubscription } from '@/features/billing/sources'
 import { stripeClient } from '@/features/billing/stripe'
 import { destroyAllSessions } from '@/server/auth/session'
 import { AdminError, adminAction, zObjectId } from '../server/action'
@@ -85,7 +86,7 @@ export const setUserBlocked = adminAction(
 )
 
 /** Per-user collections removed with the account (v1 PER_USER_CONTENT_TABLES + the rest). */
-const USER_OWNED = ['savedReadings', 'personalContent', 'astroCharts', 'compatibilityAnalyses', 'purchases', 'subscriptions', 'authTokens', 'sessions'] as const
+const USER_OWNED = ['savedReadings', 'personalContent', 'astroCharts', 'compatibilityAnalyses', 'purchases', 'subscriptions', 'authTokens', 'sessions', 'pushDevices'] as const
 
 export const deleteUser = adminAction('users.delete', z.object({ userId: zObjectId }), async ({ userId }, ctx) => {
   ctx.audit(`user:${userId}`)
@@ -97,12 +98,13 @@ export const deleteUser = adminAction('users.delete', z.object({ userId: zObject
     throw new AdminError('last_admin')
   }
 
-  // v1: cancel the active Stripe subscription first (best effort).
+  // v1: cancel the active Stripe subscription first (best effort). Admin grants and app-store
+  // rows are not in Stripe (store subscriptions are cancelled by the subscriber in the store).
   const sub = await db
     .collection<Subscription>('subscriptions')
-    .findOne({ userId: user._id, status: { $in: ['active', 'trialing'] } }, { projection: { stripeSubscriptionId: 1 } })
+    .findOne({ userId: user._id, status: { $in: ['active', 'trialing'] } }, { projection: { stripeSubscriptionId: 1, source: 1 } })
   const stripe = stripeClient()
-  if (sub && !sub.stripeSubscriptionId.startsWith('manual_grant_') && stripe) {
+  if (sub && isStripeSubscription(sub) && stripe) {
     try {
       await stripe.subscriptions.cancel(sub.stripeSubscriptionId)
     } catch (error) {
