@@ -1,39 +1,51 @@
-import { Ionicons } from '@expo/vector-icons';
-import { router, useFocusEffect } from 'expo-router';
-import * as WebBrowser from 'expo-web-browser';
+import { router, Stack, useFocusEffect, type Href } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { AppState, Linking, Platform, Pressable, StyleSheet, Switch, View } from 'react-native';
+import { Alert, AppState, Linking, Platform, View } from 'react-native';
 
+import { api } from '@/api';
 import { APP_VERSION, PURCHASES_ENABLED } from '@/config';
 import { LANGS } from '@/content/types';
 import { AiConsentFacts } from '@/features/AiConsentNotice';
-import { homeUrl, legalUrl } from '@/i18n/links';
+import { ChoiceRow, SettingsGroup, SettingsRow, SwitchRow } from '@/features/settings/rows';
+import { initials } from '@/features/TabHeader';
+import { homeUrl } from '@/i18n/links';
 import { LANGUAGE_NAMES } from '@/i18n/translate';
+import { openExternal } from '@/lib/external';
+import { haptics } from '@/lib/haptics';
 import { DEFAULT_REMINDER_TIME, shiftTime } from '@/notifications/links';
 import { ensurePermission, permissionState } from '@/notifications/reminder';
-import { purchases } from '@/purchases/client';
 import { useAiConsent } from '@/state/aiConsent';
 import { useAuth } from '@/state/auth';
 import { useBirth } from '@/state/birth';
-import { useSettings } from '@/state/settings';
+import { APPEARANCES, useSettings, type Appearance } from '@/state/settings';
+import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
-import { Chip } from '@/ui/Chip';
+import { Icon } from '@/ui/Icon';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
+import { Segmented } from '@/ui/Segmented';
 import { AppText } from '@/ui/Text';
+import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { TimeStepper } from '@/ui/TimeStepper';
-import { colors, HIT, space } from '@/ui/theme';
+import { fonts, space } from '@/ui/theme';
 
-/** Settings: account, premium, language, daily reminder, disclaimer, legal pages, version. */
+/**
+ * Settings, opened from the avatar on every tab: account (profile, premium, security), app
+ * preferences (appearance, language, birth data, reminder), e-mail notifications, privacy and
+ * AI, help and legal texts (native screens), sign out and account deletion.
+ */
 export default function Settings() {
   const { lang, settings, update, t } = useSettings();
   const { status, user, entitlements, refreshMe, signOut } = useAuth();
+  const { consent, setConsent } = useAiConsent();
+  const { birth, sign } = useBirth();
+  const styles = useStyles();
+  const { tablet } = useLayout();
   const [denied, setDenied] = useState(false);
   const [lastTime, setLastTime] = useState(settings.reminderTime ?? DEFAULT_REMINDER_TIME);
   const [signingOut, setSigningOut] = useState(false);
-  const { consent, setConsent } = useAiConsent();
-  const { birth, sign } = useBirth();
+  const signedIn = status === 'signedIn' && !!user;
   const reminderOn = settings.reminderTime !== null;
 
   // The reminder is on but notifications were turned off in the system settings: explain it.
@@ -49,7 +61,7 @@ export default function Settings() {
     return () => sub.remove();
   }, [checkPermission]);
 
-  // Premium bought on the website meanwhile shows up when the tab opens.
+  // Premium bought on the website meanwhile shows up when the screen opens.
   useFocusEffect(
     useCallback(() => {
       if (status === 'signedIn') void refreshMe();
@@ -75,168 +87,244 @@ export default function Settings() {
     void update({ reminderTime: next });
   };
 
-  const open = (url: string) => WebBrowser.openBrowserAsync(url).catch(() => Linking.openURL(url));
+  /** The app language; signed in, the account's language follows (e-mails, website). */
+  const changeLanguage = async (code: (typeof LANGS)[number]) => {
+    if (code === lang) return;
+    haptics.select();
+    await update({ lang: code });
+    if (signedIn) {
+      api
+        .updateProfile({ preferredLanguage: code })
+        .then(() => refreshMe())
+        .catch(() => undefined);
+    }
+  };
 
-  return (
-    <Screen>
-      <AppText variant="display">{t('settings.title')}</AppText>
+  const confirmSignOut = () => {
+    const run = async () => {
+      setSigningOut(true);
+      await signOut();
+      setSigningOut(false);
+    };
+    if (Platform.OS === 'web') {
+      void run();
+      return;
+    }
+    Alert.alert(t('profile.settings.signOutTitle'), t('profile.settings.signOutText'), [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: t('account.signOut'), style: 'destructive', onPress: () => void run() },
+    ]);
+  };
 
-      <Section title={t('settings.account')}>
-        {status === 'signedIn' && user ? (
-          <>
-            <AppText>{t('account.signedInAs', { email: user.email })}</AppText>
-            <Button
-              kind="secondary"
-              label={t('account.signOut')}
-              busy={signingOut}
-              onPress={async () => {
-                setSigningOut(true);
-                await signOut();
-                setSigningOut(false);
-              }}
-            />
-            <Button kind="ghost" label={t('account.deleteTitle')} onPress={() => router.push('/account/delete')} />
-          </>
-        ) : (
-          <Button label={t('settings.signInPrompt')} onPress={() => router.push('/account')} />
-        )}
-        <LinkRow label={t('settings.deleteInfo')} onPress={() => open(legalUrl(lang, 'accountDeletion'))} />
-      </Section>
+  const go = (href: string) => router.push(href as Href);
+  const birthText = birth.date
+    ? `${new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${birth.date}T12:00:00Z`))}${sign ? ` · ${t(`signNames.${sign}`)}` : ''}`
+    : t('profile.settings.birthNone');
 
-      {(PURCHASES_ENABLED || entitlements?.premium) && (
-        <Section title={t('settings.premium')}>
-          {entitlements?.subscription ? (
-            <>
-              <AppText>{t('settings.premiumActive')}</AppText>
-              {PURCHASES_ENABLED && <Button kind="secondary" label={t('settings.premiumManage')} onPress={() => purchases.manage()} />}
-              <AppText variant="caption">{t('settings.premiumWebNote')}</AppText>
-            </>
-          ) : (
-            <>
-              {entitlements && entitlements.singleReadings > 0 ? (
-                <AppText>{t('settings.premiumCredits', { count: entitlements.singleReadings })}</AppText>
-              ) : (
-                <AppText variant="small">{t('settings.premiumNone')}</AppText>
-              )}
-              {PURCHASES_ENABLED && <Button label={t('settings.premiumDiscover')} onPress={() => router.push('/paywall')} />}
-            </>
-          )}
-        </Section>
-      )}
-
-      {status === 'signedIn' && (
-        <Section title={t('consent.settingsTitle')}>
-          <SwitchRow label={t('consent.settingsSwitch')} value={consent === 'granted'} onChange={(on) => void setConsent(on)} />
-          <AppText variant="small" muted>
-            {consent === 'granted' ? t('consent.settingsOn') : t('consent.settingsOff')}
+  const accountCard = signedIn ? (
+    <Panel tone="feature" onPress={() => go('/settings/account')} accessibilityLabel={`${user.displayName ?? user.email}. ${t('profile.settings.profileTitle')}`}>
+      <View style={styles.accountRow}>
+        <View style={styles.avatar}>
+          <AppText style={styles.initials} maxFontSizeMultiplier={1.3}>
+            {initials(user.displayName, user.email)}
           </AppText>
-          <AiConsentFacts />
-        </Section>
-      )}
-
-      <Section title={t('birth.settingsRow')}>
-        <AppText>{birth.date ? `${new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${birth.date}T12:00:00Z`))}${sign ? ` · ${t(`signNames.${sign}`)}` : ''}` : t('birth.settingsNone')}</AppText>
-        <Button kind="secondary" label={t('birth.title')} onPress={() => router.push('/profile/birth')} />
-      </Section>
-
-      <Section title={t('settings.language')}>
-        <View style={styles.chips}>
-          {LANGS.map((code) => (
-            <Chip key={code} label={LANGUAGE_NAMES[code]} selected={code === lang} onPress={() => update({ lang: code })} />
-          ))}
         </View>
-      </Section>
-
-      <Section title={t('settings.reminder')}>
-        <View style={styles.switchRow}>
-          <AppText style={styles.switchLabel} nativeID="reminder-label">
-            {t('settings.reminderSwitch')}
+        <View style={styles.accountText}>
+          <AppText variant="heading" numberOfLines={1}>
+            {user.displayName?.trim() || user.email.split('@')[0]}
           </AppText>
-          <Switch
-            accessibilityLabel={t('settings.reminderSwitch')}
-            value={settings.reminderTime !== null}
-            onValueChange={toggleReminder}
-            trackColor={{ false: colors.surfaceSunken, true: colors.accent }}
-            thumbColor={colors.ink}
-            ios_backgroundColor={colors.surfaceSunken}
-            // react-native-web colours the active thumb separately.
-            {...(Platform.OS === 'web' ? ({ activeThumbColor: colors.ink } as object) : {})}
+          <AppText variant="small" muted numberOfLines={1}>
+            {user.email}
+          </AppText>
+        </View>
+        <Icon name="chevron-forward" size={18} />
+      </View>
+      <View style={styles.badges}>
+        {entitlements?.premium ? <Badge label={t('common.premium')} tone="premium" icon="diamond" /> : <Badge label={t('common.free')} />}
+        {user.emailVerified === false ? (
+          <Badge label={t('profile.settings.notVerifiedBadge')} tone="danger" icon="alert-circle-outline" />
+        ) : (
+          <Badge label={t('profile.settings.verifiedBadge')} tone="success" icon="checkmark-circle-outline" />
+        )}
+      </View>
+    </Panel>
+  ) : (
+    <Panel tone="feature">
+      <View style={styles.accountRow}>
+        <View style={styles.avatar}>
+          <Icon name="person-outline" size={24} />
+        </View>
+        <View style={styles.accountText}>
+          <AppText variant="heading">{t('profile.settings.signedOutTitle')}</AppText>
+        </View>
+      </View>
+      <AppText variant="small" muted>
+        {t('profile.settings.signedOutText')}
+      </AppText>
+      <Button label={t('account.signIn')} icon="log-in-outline" onPress={() => router.push('/account')} />
+      <Button kind="ghost" label={t('account.createAccount')} onPress={() => router.push('/account/register')} />
+    </Panel>
+  );
+
+  const premiumGroup =
+    signedIn || PURCHASES_ENABLED ? (
+      <SettingsGroup title={t('profile.settings.sections.premium')}>
+        {signedIn ? (
+          <SettingsRow
+            icon="diamond-outline"
+            title={t('profile.subscription.title')}
+            value={
+              entitlements?.subscription
+                ? t('profile.subscription.active')
+                : entitlements && entitlements.singleReadings > 0
+                  ? t('settings.premiumCredits', { count: entitlements.singleReadings })
+                  : t('profile.subscription.none')
+            }
+            onPress={() => go('/settings/subscription')}
+          />
+        ) : null}
+        {PURCHASES_ENABLED && !entitlements?.subscription ? (
+          <SettingsRow icon="sparkles-outline" tone="accent" title={t('settings.premiumDiscover')} text={t('settings.premiumNone')} onPress={() => router.push('/paywall')} />
+        ) : null}
+      </SettingsGroup>
+    ) : null;
+
+  const preferences = (
+    <>
+      <SettingsGroup title={t('ui.appearance.title')} footer={t('ui.appearance.hint')}>
+        <View style={styles.padded}>
+          <Segmented<Appearance>
+            label={t('ui.appearance.title')}
+            value={settings.appearance}
+            onChange={(appearance) => void update({ appearance })}
+            options={APPEARANCES.map((a) => ({ value: a, label: t(`ui.appearance.${a}`) }))}
           />
         </View>
-        {settings.reminderTime !== null && (
+      </SettingsGroup>
+
+      <SettingsGroup title={t('settings.language')} footer={signedIn ? t('profile.settings.languageHint') : undefined}>
+        {LANGS.map((code) => (
+          <ChoiceRow key={code} title={LANGUAGE_NAMES[code]} selected={code === lang} onPress={() => void changeLanguage(code)} />
+        ))}
+      </SettingsGroup>
+
+      <SettingsGroup title={t('birth.settingsRow')}>
+        <SettingsRow icon="planet-outline" title={t('birth.title')} text={birthText} onPress={() => router.push('/profile/birth')} />
+      </SettingsGroup>
+
+      <SettingsGroup title={t('settings.reminder')}>
+        <SwitchRow icon="notifications-outline" title={t('settings.reminderSwitch')} value={reminderOn} onChange={(on) => void toggleReminder(on)} />
+        {reminderOn ? (
           <TimeStepper
-            value={settings.reminderTime}
+            value={settings.reminderTime!}
             label={t('settings.reminderTime')}
             earlierLabel={t('settings.earlier')}
             laterLabel={t('settings.later')}
             onChange={changeTime}
           />
-        )}
-        {denied && (
-          <>
+        ) : null}
+        {denied ? (
+          <View style={styles.padded}>
             <Notice tone="error" text={t('settings.permissionDenied')} />
-            <Button kind="secondary" label={t('settings.openSystemSettings')} onPress={() => Linking.openSettings()} />
-          </>
+            <Button kind="secondary" small label={t('settings.openSystemSettings')} onPress={() => Linking.openSettings()} />
+          </View>
+        ) : null}
+      </SettingsGroup>
+
+      <SettingsGroup title={t('profile.settings.sections.notifications')}>
+        {signedIn ? (
+          <SettingsRow icon="mail-outline" title={t('profile.settings.emails.title')} text={t('profile.settings.emails.intro')} onPress={() => go('/settings/notifications')} />
+        ) : (
+          <SettingsRow icon="mail-outline" title={t('profile.settings.newsletter')} text={t('profile.settings.newsletterText')} onPress={() => go('/newsletter')} />
         )}
-      </Section>
+      </SettingsGroup>
 
-      <Section title={t('disclaimer.title')}>
-        <AppText variant="small">{t('disclaimer.text')}</AppText>
-      </Section>
+      <SettingsGroup title={t('profile.settings.sections.privacy')}>
+        <SwitchRow
+          icon="sparkles-outline"
+          title={t('consent.settingsSwitch')}
+          text={consent === 'granted' ? t('consent.settingsOn') : t('consent.settingsOff')}
+          value={consent === 'granted'}
+          onChange={(on) => void setConsent(on)}
+        />
+        <View style={styles.padded}>
+          <AiConsentFacts />
+        </View>
+      </SettingsGroup>
+    </>
+  );
 
-      <Section title={t('settings.about')}>
-        {(['privacy', 'terms', 'imprint'] as const).map((page) => (
-          <LinkRow key={page} label={t(`settings.${page}`)} onPress={() => open(legalUrl(lang, page))} />
-        ))}
-        <LinkRow label={t('settings.website')} onPress={() => open(homeUrl(lang))} />
-        <AppText variant="caption">{t('settings.version', { version: APP_VERSION })}</AppText>
-      </Section>
+  const help = (
+    <>
+      <SettingsGroup title={t('profile.settings.sections.help')}>
+        <SettingsRow icon="chatbubble-ellipses-outline" title={t('profile.settings.contact')} text={t('profile.settings.contactText')} onPress={() => go('/contact')} />
+        <SettingsRow icon="shield-checkmark-outline" title={t('settings.privacy')} onPress={() => go('/legal/privacy')} />
+        <SettingsRow icon="document-text-outline" title={t('settings.terms')} onPress={() => go('/legal/terms')} />
+        <SettingsRow icon="business-outline" title={t('settings.imprint')} onPress={() => go('/legal/imprint')} />
+        <SettingsRow icon="information-circle-outline" title={t('profile.settings.disclaimer')} onPress={() => go('/legal/disclaimer')} />
+        <SettingsRow icon="trash-bin-outline" title={t('profile.settings.deleteAccountInfo')} onPress={() => go('/legal/delete-account')} />
+        <SettingsRow icon="globe-outline" title={t('settings.website')} external onPress={() => void openExternal(homeUrl(lang))} />
+      </SettingsGroup>
+
+      {signedIn ? (
+        <SettingsGroup>
+          <SettingsRow icon="log-out-outline" title={signingOut ? t('common.loading') : t('account.signOut')} onPress={signingOut ? undefined : confirmSignOut} />
+          <SettingsRow icon="trash-outline" tone="danger" title={t('account.deleteTitle')} onPress={() => router.push('/account/delete')} />
+        </SettingsGroup>
+      ) : null}
+
+      <View style={styles.about}>
+        <AppText variant="caption" center>
+          {t('disclaimer.text')}
+        </AppText>
+        <AppText variant="caption" center>
+          {t('settings.version', { version: APP_VERSION })}
+        </AppText>
+      </View>
+    </>
+  );
+
+  return (
+    <Screen underHeader wide>
+      <Stack.Screen options={{ title: t('settings.title') }} />
+      {tablet ? (
+        <View style={styles.columns}>
+          <View style={styles.column}>
+            {accountCard}
+            {premiumGroup}
+            {help}
+          </View>
+          <View style={styles.column}>{preferences}</View>
+        </View>
+      ) : (
+        <>
+          {accountCard}
+          {premiumGroup}
+          {preferences}
+          {help}
+        </>
+      )}
     </Screen>
   );
 }
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <Panel>
-      <AppText variant="eyebrow" accessibilityRole="header">
-        {title}
-      </AppText>
-      {children}
-    </Panel>
-  );
-}
-
-function SwitchRow({ label, value, onChange }: { label: string; value: boolean; onChange: (on: boolean) => void }) {
-  return (
-    <View style={styles.switchRow}>
-      <AppText style={styles.switchLabel}>{label}</AppText>
-      <Switch
-        accessibilityLabel={label}
-        value={value}
-        onValueChange={onChange}
-        trackColor={{ false: colors.surfaceSunken, true: colors.accent }}
-        thumbColor={colors.ink}
-        ios_backgroundColor={colors.surfaceSunken}
-        {...(Platform.OS === 'web' ? ({ activeThumbColor: colors.ink } as object) : {})}
-      />
-    </View>
-  );
-}
-
-function LinkRow({ label, onPress }: { label: string; onPress: () => void }) {
-  return (
-    <Pressable accessibilityRole="link" accessibilityLabel={label} onPress={onPress} style={({ pressed }) => [styles.link, pressed && styles.pressed]}>
-      <AppText style={styles.linkText}>{label}</AppText>
-      <Ionicons name="open-outline" size={18} color={colors.accent} />
-    </Pressable>
-  );
-}
-
-const styles = StyleSheet.create({
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  switchRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: HIT },
-  switchLabel: { flex: 1 },
-  link: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', minHeight: HIT, borderBottomWidth: 1, borderBottomColor: colors.line },
-  linkText: { color: colors.link },
-  pressed: { opacity: 0.7 },
-});
+const useStyles = makeStyles((c) => ({
+  accountRow: { flexDirection: 'row', alignItems: 'center', gap: space.md },
+  avatar: {
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: c.accentSoft,
+    borderWidth: 1,
+    borderColor: c.lineStrong,
+  },
+  initials: { fontFamily: fonts.display, fontSize: 24, lineHeight: 28, color: c.accent },
+  accountText: { flex: 1, gap: 2 },
+  badges: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  padded: { padding: space.lg, gap: space.md },
+  about: { gap: space.sm, paddingTop: space.md, paddingHorizontal: space.md },
+  columns: { flexDirection: 'row', gap: space.xl, alignItems: 'flex-start' },
+  column: { flex: 1, gap: space.lg },
+}));
