@@ -27,6 +27,8 @@ export default function ReadingDetail() {
 
   const [note, setNoteText] = useState(reading?.note ?? '');
   const [noteState, setNoteState] = useState<'idle' | 'saving' | 'saved'>('idle');
+  // A change of an account reading made offline is sent later (journalSync.ts).
+  const [queued, setQueued] = useState(false);
   const [error, setError] = useState<ApiErrorCode | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [deleting, setDeleting] = useState(false);
@@ -47,7 +49,7 @@ export default function ReadingDetail() {
     setNoteState('saving');
     setError(null);
     try {
-      await setNote(reading.id, note);
+      setQueued((await setNote(reading.id, note)) === 'queued');
       setNoteState('saved');
     } catch (e) {
       setNoteState('idle');
@@ -91,7 +93,12 @@ export default function ReadingDetail() {
               key={m}
               label={t(`journal.moods.${m}`)}
               selected={reading.mood === m}
-              onPress={() => setMood(reading.id, reading.mood === m ? null : m).catch(fail)}
+              onPress={() => {
+                setError(null);
+                setMood(reading.id, reading.mood === m ? null : m)
+                  .then((r) => setQueued(r === 'queued'))
+                  .catch(fail);
+              }}
             />
           ))}
         </View>
@@ -116,6 +123,7 @@ export default function ReadingDetail() {
         disabled={noteState === 'saved'}
         onPress={saveNote}
       />
+      {queued && <Notice text={t('journal.syncQueued')} />}
       {error && <Notice tone="error" text={t(`errors.${error}`)} />}
 
       {reading.cards.map((c, i) => {

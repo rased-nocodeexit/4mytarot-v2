@@ -3,6 +3,7 @@
  * repository root (me, readings, journal); app endpoints: /api/app/v1/** (feature/app-api).
  */
 import type { Lang } from '@/content/types';
+import type { Mood } from '@/lib/journal';
 
 export interface ApiUser {
   id: string;
@@ -62,6 +63,10 @@ export interface SaveReadingBody {
   layout: string;
   cards: DrawnCardBody[];
   interpretationId?: string | null;
+  /** Upload of a reading kept on the device: its note, mood and the time it was drawn. */
+  note?: string | null;
+  mood?: Mood | null;
+  createdAt?: string | null;
 }
 
 export interface PersonalInterpretationDto {
@@ -85,14 +90,24 @@ export interface SavedReadingDto {
   moonSign: string | null;
   createdAt: string;
   interpretation: PersonalInterpretationDto | null;
-  /** Journal note; returned by PATCH /api/readings/[id] (and by GET once the API adds it). */
+  /** Journal: the same note and mood as on the website (null when unset; absent on old servers). */
   note?: string | null;
+  reflection?: string | null;
+  mood?: Mood | null;
+  noteUpdatedAt?: string | null;
 }
 
 export interface ReadingNoteDto {
   note: string | null;
   reflection: string | null;
+  mood?: Mood | null;
   noteUpdatedAt: string | null;
+}
+
+/** PATCH /api/readings/[id]: any of the journal fields. */
+export interface JournalPatch {
+  note?: string | null;
+  mood?: Mood | null;
 }
 
 /** POST /api/readings/interpretation (InterpretationBody in src/features/reading/interpretationRules.ts). */

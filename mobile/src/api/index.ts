@@ -9,6 +9,7 @@ import type {
   AuthResponse,
   InterpretationBody,
   InterpretationResponse,
+  JournalPatch,
   MeResponse,
   NativeAuthBody,
   PushRegistrationBody,
@@ -74,7 +75,7 @@ export const api = {
   readings: () => client.request<{ readings: SavedReadingDto[] }>('/api/readings'),
   saveReading: (body: SaveReadingBody) => json<{ id: string }>('/api/readings', 'POST', body),
   deleteReading: (id: string) => json<{ ok: true }>(`/api/readings/${encodeURIComponent(id)}`, 'DELETE'),
-  updateNote: (id: string, note: string | null) => json<ReadingNoteDto>(`/api/readings/${encodeURIComponent(id)}`, 'PATCH', { note }),
+  updateJournal: (id: string, patch: JournalPatch) => json<ReadingNoteDto>(`/api/readings/${encodeURIComponent(id)}`, 'PATCH', patch),
   // The server may take up to 45 s for a large spread (timeoutFor in interpretationRules.ts).
   interpretation: (body: InterpretationBody) => json<InterpretationResponse>('/api/readings/interpretation', 'POST', body, 55_000),
   recordDailyCard: (cardId: number, reversed: boolean) => json<unknown>('/api/journal/daily-card', 'POST', { cardId, reversed }),

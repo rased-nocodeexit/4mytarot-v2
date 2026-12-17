@@ -170,6 +170,13 @@ export const it: Strings = {
     loadError: 'Non è stato possibile caricare le tue stese salvate.',
     notFound: 'Questa stesa non esiste più.',
     dailyCard: 'Carta del giorno',
+    syncQueued: 'Salvato su questo dispositivo. Verrà sincronizzato con il tuo account appena sarai online.',
+    uploadTitle: 'Letture su questo dispositivo',
+    uploadText: 'Letture salvate solo su questo dispositivo: {count}. Vuoi spostarle nel tuo account, così restano al sicuro e compaiono anche su 4mytarot.com?',
+    uploadButton: 'Sposta nel mio account',
+    uploadKeep: 'Lasciale su questo dispositivo',
+    uploadDone: 'Spostate nel tuo account: {count}.',
+    uploadFailed: 'Non spostate: {count}. Riprova più tardi.',
   },
   account: {
     title: 'Account',

@@ -1,5 +1,5 @@
 import { router, useFocusEffect } from 'expo-router';
-import { useCallback } from 'react';
+import { useCallback, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 
 import { ReadingRow } from '@/features/ReadingRow';
@@ -20,7 +20,15 @@ export default function Journal() {
   const t = useT();
   const { status } = useAuth();
   const { card } = useContent();
-  const { readings, recurring, accountState, accountError, refresh } = useJournal();
+  const { readings, recurring, accountState, accountError, refresh, uploadOffer, uploadLocal, dismissUpload } = useJournal();
+  const [uploading, setUploading] = useState(false);
+  const [uploadResult, setUploadResult] = useState<{ uploaded: number; failed: number } | null>(null);
+
+  const upload = async () => {
+    setUploading(true);
+    setUploadResult(await uploadLocal());
+    setUploading(false);
+  };
 
   // Readings saved on the website meanwhile show up when the tab opens.
   useFocusEffect(
@@ -42,6 +50,17 @@ export default function Journal() {
           <Button kind="secondary" label={t('settings.signInPrompt')} onPress={() => router.push('/account')} />
         </Panel>
       )}
+
+      {uploadOffer > 0 && (
+        <Panel tone="accent">
+          <AppText variant="bodyStrong">{t('journal.uploadTitle')}</AppText>
+          <AppText variant="small">{t('journal.uploadText', { count: uploadOffer })}</AppText>
+          <Button label={t('journal.uploadButton')} busy={uploading} onPress={upload} />
+          {!uploading && <Button kind="ghost" label={t('journal.uploadKeep')} onPress={dismissUpload} />}
+        </Panel>
+      )}
+      {uploadResult && uploadResult.uploaded > 0 && <Notice tone="success" text={t('journal.uploadDone', { count: uploadResult.uploaded })} />}
+      {uploadResult && uploadResult.failed > 0 && <Notice tone="error" text={t('journal.uploadFailed', { count: uploadResult.failed })} />}
 
       <Panel>
         <AppText variant="heading">{t('journal.recurringTitle')}</AppText>

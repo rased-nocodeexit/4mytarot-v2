@@ -1,7 +1,7 @@
 /**
  * The tarot journal: readings saved on the device (signed out) or in the account (signed in),
  * each with a note and a mood, plus the daily cards. Pure helpers; storage is in
- * src/state/journal.ts.
+ * src/state/journal.tsx, account sync in journalSync.ts.
  */
 import type { DrawnCardBody, PersonalInterpretationDto } from '@/api/types';
 
@@ -24,6 +24,8 @@ export interface JournalReading {
   note: string | null;
   mood: Mood | null;
   interpretation: PersonalInterpretationDto | null;
+  /** Id of that interpretation on the server (device readings): sent when the reading is uploaded. */
+  interpretationId?: string | null;
 }
 
 export interface RecurringCard {

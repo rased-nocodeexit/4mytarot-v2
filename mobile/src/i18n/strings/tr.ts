@@ -170,6 +170,13 @@ export const tr: Strings = {
     loadError: 'Kayıtlı açılımların yüklenemedi.',
     notFound: 'Bu açılım artık mevcut değil.',
     dailyCard: 'Günün kartı',
+    syncQueued: 'Bu cihaza kaydedildi. Çevrimiçi olduğunda hesabınla eşitlenecek.',
+    uploadTitle: 'Bu cihazdaki açılımlar',
+    uploadText: 'Yalnızca bu cihazda kayıtlı açılımlar: {count}. Güvende kalmaları ve 4mytarot.com’da da görünmeleri için hesabına taşımak ister misin?',
+    uploadButton: 'Hesabıma taşı',
+    uploadKeep: 'Bu cihazda kalsın',
+    uploadDone: 'Hesabına taşınan: {count}.',
+    uploadFailed: 'Taşınamayan: {count}. Lütfen daha sonra tekrar dene.',
   },
   account: {
     title: 'Hesap',

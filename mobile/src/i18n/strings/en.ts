@@ -173,6 +173,13 @@ export const en = {
     loadError: 'Your saved readings could not be loaded.',
     notFound: 'This reading no longer exists.',
     dailyCard: 'Daily card',
+    syncQueued: 'Saved on this device. It will be synced with your account as soon as you are online.',
+    uploadTitle: 'Readings on this device',
+    uploadText: 'Readings saved only on this device: {count}. Move them to your account so they are kept safe and also appear on 4mytarot.com?',
+    uploadButton: 'Move to my account',
+    uploadKeep: 'Keep them on this device',
+    uploadDone: 'Moved to your account: {count}.',
+    uploadFailed: 'Could not be moved: {count}. Please try again later.',
   },
   account: {
     title: 'Account',

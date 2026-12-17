@@ -170,6 +170,13 @@ export const de: Strings = {
     loadError: 'Deine gespeicherten Legungen konnten nicht geladen werden.',
     notFound: 'Diese Legung gibt es nicht mehr.',
     dailyCard: 'Tageskarte',
+    syncQueued: 'Auf diesem Gerät gespeichert. Es wird mit deinem Konto abgeglichen, sobald du online bist.',
+    uploadTitle: 'Legungen auf diesem Gerät',
+    uploadText: 'Nur auf diesem Gerät gespeicherte Legungen: {count}. Möchtest du sie in dein Konto übernehmen, damit sie sicher sind und auch auf 4mytarot.com erscheinen?',
+    uploadButton: 'In mein Konto übernehmen',
+    uploadKeep: 'Auf diesem Gerät lassen',
+    uploadDone: 'In dein Konto übernommen: {count}.',
+    uploadFailed: 'Nicht übernommen: {count}. Bitte versuch es später noch einmal.',
   },
   account: {
     title: 'Konto',

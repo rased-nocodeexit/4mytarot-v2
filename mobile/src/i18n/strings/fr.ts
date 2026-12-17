@@ -170,6 +170,13 @@ export const fr: Strings = {
     loadError: "Tes tirages enregistrés n'ont pas pu être chargés.",
     notFound: "Ce tirage n'existe plus.",
     dailyCard: 'Carte du jour',
+    syncQueued: 'Enregistré sur cet appareil. La synchronisation avec ton compte se fera dès que tu seras en ligne.',
+    uploadTitle: 'Tirages sur cet appareil',
+    uploadText: 'Tirages enregistrés uniquement sur cet appareil : {count}. Veux-tu les transférer dans ton compte pour les garder en sécurité et les retrouver aussi sur 4mytarot.com ?',
+    uploadButton: 'Transférer dans mon compte',
+    uploadKeep: 'Les garder sur cet appareil',
+    uploadDone: 'Transférés dans ton compte : {count}.',
+    uploadFailed: 'Non transférés : {count}. Réessaie plus tard.',
   },
   account: {
     title: 'Compte',

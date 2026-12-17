@@ -170,6 +170,13 @@ export const es: Strings = {
     loadError: 'No se han podido cargar tus tiradas guardadas.',
     notFound: 'Esta tirada ya no existe.',
     dailyCard: 'Carta del día',
+    syncQueued: 'Guardado en este dispositivo. Se sincronizará con tu cuenta en cuanto tengas conexión.',
+    uploadTitle: 'Tiradas en este dispositivo',
+    uploadText: 'Tiradas guardadas solo en este dispositivo: {count}. ¿Quieres pasarlas a tu cuenta para que estén seguras y aparezcan también en 4mytarot.com?',
+    uploadButton: 'Pasar a mi cuenta',
+    uploadKeep: 'Dejarlas en este dispositivo',
+    uploadDone: 'Pasadas a tu cuenta: {count}.',
+    uploadFailed: 'No se han podido pasar: {count}. Inténtalo de nuevo más tarde.',
   },
   account: {
     title: 'Cuenta',
