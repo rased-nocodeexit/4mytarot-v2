@@ -95,6 +95,7 @@ export const es = {
   'footer.legal': 'Legal',
   'footer.imprint': 'Aviso legal',
   'footer.privacy': 'Privacidad',
+  'footer.accountDeletion': 'Eliminar cuenta',
   'footer.terms': 'Términos',
   'footer.disclaimer': 'Exención de responsabilidad',
   'footer.adsDisclaimer': 'Aviso publicitario',

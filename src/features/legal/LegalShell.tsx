@@ -11,11 +11,12 @@ import { overlineClass, PageHeader, panelClass } from '@/ui/page'
 import { Container, Prose } from '@/ui/primitives'
 import type { TocItem } from './toc'
 
-type LegalKey = 'imprint' | 'privacy' | 'terms' | 'affiliateTerms' | 'disclaimer' | 'adsDisclaimer'
+type LegalKey = 'imprint' | 'privacy' | 'accountDeletion' | 'terms' | 'affiliateTerms' | 'disclaimer' | 'adsDisclaimer'
 
 const LEGAL_LINKS: { key: LegalKey; label: string }[] = [
   { key: 'imprint', label: 'footer.imprint' },
   { key: 'privacy', label: 'footer.privacy' },
+  { key: 'accountDeletion', label: 'footer.accountDeletion' },
   { key: 'terms', label: 'footer.terms' },
   { key: 'affiliateTerms', label: 'legal.affiliateTerms.footerLink' },
   { key: 'disclaimer', label: 'footer.disclaimer' },

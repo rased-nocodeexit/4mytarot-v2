@@ -1,0 +1,70 @@
+# Store pack: App Store and Google Play
+
+Everything needed to fill in App Store Connect and Google Play Console for the first release (version 1.0, milestone 2: journal sync with moods, RevenueCat subscriptions, Apple/Google/email sign-in). Written from the code in this repository and the milestone 2 facts; every statement about data is traceable to a file listed in the "Sources" sections.
+
+## Files
+
+| File | Use it for |
+|---|---|
+| [`listing.de.md`](listing.de.md), [`listing.en.md`](listing.en.md), [`listing.es.md`](listing.es.md), [`listing.fr.md`](listing.fr.md), [`listing.it.md`](listing.it.md), [`listing.tr.md`](listing.tr.md) | Store texts per language: name, subtitle, short description, keywords, promotional text, full description, release notes. Each field has its character count. |
+| [`app-review-notes.md`](app-review-notes.md) | App Store "App Review Information → Notes" (paste-ready), Google Play "App access", and quick answers for Play's other App content declarations. |
+| [`privacy-apple.md`](privacy-apple.md) | App Store Connect → App Privacy (nutrition label), with reasoning. |
+| [`data-safety-google.md`](data-safety-google.md) | Google Play → Data safety form, including the account deletion section. |
+| [`age-rating.md`](age-rating.md) | Apple's 2025 age rating questionnaire and Google Play's IARC questionnaire, with the recommended ratings. |
+| [`screenshots.md`](screenshots.md) | Screenshot sizes, shot list, captions per language, feature graphic, icon. |
+
+## How to use it
+
+1. Settle the **open items** below (client) and the **developer items** (before the store build).
+2. App Store Connect: App Information (name, subtitle, category, age rating from `age-rating.md`, privacy policy URL per language) → App Privacy (`privacy-apple.md`) → Subscriptions (products `premium_monthly`, `premium_yearly` in one group) → version page per language (description, keywords, promotional text, support/marketing URL, screenshots) → App Review Information (`app-review-notes.md`).
+3. Play Console: Store settings (category, contact email) → Main store listing per language (title, short and full description, graphics) → App content (privacy policy, app access, ads, content rating, target audience 18+, data safety, …) → Monetize → Subscriptions → release with the release notes.
+4. Copy texts from the ```text blocks only. Counts were made with Node (`[...text].length`, i.e. Unicode code points; keywords also in UTF-8 bytes, because Apple counts **bytes** there). Re-count after any edit.
+5. Never state prices in texts or screenshots: the stores show localized prices.
+
+## Character counts (all within limits)
+
+| Lang | Name ≤30 | Subtitle ≤30 | Short desc. ≤80 | Keywords ≤100 bytes | Promo ≤170 | Full desc. ≤4000 | Release notes ≤500 |
+|---|---|---|---|---|---|---|---|
+| de | 28 | 30 | 68 | 98 | 163 | 3180 | 344 |
+| en | 28 | 29 | 77 | 97 | 161 | 2911 | 312 |
+| es | 24 | 30 | 77 | 98 chars / 100 bytes | 150 | 3073 | 352 |
+| fr | 27 | 28 | 78 | 98 chars / 99 bytes | 166 | 3286 | 347 |
+| it | 27 | 30 | 80 | 100 | 166 | 3167 | 341 |
+| tr | 25 | 26 | 73 | 84 chars / 91 bytes | 127 | 2810 | 305 |
+
+App Store "What's New" is not shown for an app's first version, so the release notes are for Google Play now and for the first App Store update later.
+
+## Open items for the client: TODO(client)
+
+1. **Demo accounts.** Create `DEMO_EMAIL` / `DEMO_PASSWORD` (Premium granted in the website admin, or via a sandbox purchase) and ideally a free `DEMO_FREE_EMAIL` / `DEMO_FREE_PASSWORD`; fill some journal entries. Keep them alive for every future review. Details in `app-review-notes.md`.
+2. **Prices and subscription setup** in App Store Connect and Play Console: prices per country, a free trial or not, subscription group name and localized display names/descriptions (e.g. "Premium monthly" / "Premium yearly"), Play base plans (`premium_yearly:annual` etc.).
+3. **Support URL** per language. It "must lead to actual contact information (legal address, email address, telephone number), as may be required by local law" (Apple). Suggested: the contact pages `https://4mytarot.com/de/kontakt/`, `/en/contact/`, `/es/contacto/`, `/fr/contact/`, `/it/contatto/`, `/tr/iletisim/`, provided they show or link the legal address (imprint) and support@4mytarot.com.
+4. **Marketing URL** per language (optional), e.g. `https://4mytarot.com/<lang>/`.
+5. **Final icon, splash and screenshots** (`screenshots.md`). Today the icon comes from the website favicon.
+6. **Card artwork:** many of the 78 card images show garbled AI-generated titles or numbers (e.g. "THE LAGIIAR", "HIGHPRIESTSS", "WYTE OF COMOS", "GUIGEMENT", "015"). Check and fix all of them before release (`screenshots.md`). Also confirm that you hold the rights to the artwork (App Store Connect "Content Rights" question: answer "No third-party content" only if so).
+7. **Privacy policy** must cover the app before submission: RevenueCat, Expo push, Sign in with Apple / Google sign-in in the app, the on-device journal, AI interpretation for app readings (`privacy-apple.md`).
+8. **Gemini on a paid tier.** If the API key is on the free tier, Google may use the questions to improve its products, and Play's Data safety must then declare *sharing* (`data-safety-google.md`).
+9. **Terms / EULA.** Confirm the website Terms (minimum age 18, §3.1) apply to the app and cover App Store / Google Play subscriptions; otherwise use Apple's standard EULA. The descriptions link the Terms as "Terms of use", which Apple requires for auto-renewable subscriptions.
+10. **Age:** accept the 18+ override and Play target audience 18+ (`age-rating.md`), and decide about an 18+ confirmation in onboarding and the US age-signal laws.
+11. **Category:** suggested App Store primary **Lifestyle**, secondary **Entertainment**; Google Play **Lifestyle** (or Entertainment). Avoid "Health & Fitness" and "Medical".
+12. **Bundle id / package** `com.fourmytarot.app` (`app.config.ts`) and the copyright line (e.g. "© 2026 <legal entity>").
+13. **EU trader status (DSA)** in App Store Connect and the developer contact details in Play Console: the address, email and phone shown publicly.
+14. **Turkish keyword "fal"** (fortune-telling): keep or remove (`listing.tr.md`).
+15. Smaller judgement calls: listed in `privacy-apple.md` (time zone), `data-safety-google.md` (daily-card draws, Paywalls), `age-rating.md` (Health/Wellness, Unrestricted Web Access, Realistic Violence).
+
+## Developer items before the store build: TODO(dev)
+
+1. **AI consent (Apple 5.1.2(i)):** a one-time notice and consent before the first personal interpretation that the question, topic and cards go to Google Gemini. Until it ships, drop the "[AI consent]" sentence from the review notes.
+2. **Subscription warning before deletion:** Apple asks apps to "notify them that billing will continue through Apple and ask them to cancel their subscription before continuing". Today the app shows the store message *after* deleting; show it before the final confirmation when the account has an App Store / Play subscription.
+3. **Sign in with Apple token revocation:** Apple: "Apps that support Sign in with Apple should use the Sign in with Apple REST API to revoke user tokens" when an account is deleted. The server only verifies the identity token today; exchanging the authorization code and revoking on deletion closes this gap.
+4. **RevenueCat customer on deletion:** delete it through the RevenueCat API, or name it under "what is kept" on the deletion page and in the privacy policy.
+5. **Paywall:** price, period, auto-renewal terms, Restore Purchases, Terms and Privacy links; confirm the path written in the review notes. Configure RevenueCat only for signed-in users, or adjust the privacy answers.
+6. **Privacy manifest and privacy report** for iOS (`privacy-apple.md`); check Android's merged manifest for `AD_ID` (`app-review-notes.md`).
+7. Recommended: a "Report this text" link under the AI interpretation; a debug-only daily-card override for reproducible screenshots.
+
+## Sources (overview)
+
+- Apple: [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), [app information](https://developer.apple.com/help/app-store-connect/reference/app-information/app-information), [platform version information](https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information), [screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications), [app privacy details](https://developer.apple.com/app-store/app-privacy-details/), [age ratings](https://developer.apple.com/help/app-store-connect/reference/age-ratings), [offering account deletion](https://developer.apple.com/support/offering-account-deletion-in-your-app/)
+- Google Play: [data safety](https://support.google.com/googleplay/android-developer/answer/10787469), [account deletion](https://support.google.com/googleplay/android-developer/answer/13327111), [preview assets](https://support.google.com/googleplay/android-developer/answer/9866151), [content ratings](https://support.google.com/googleplay/android-developer/answer/9859655)
+- RevenueCat: [Apple App Privacy](https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy), [Google Play data safety](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety)
+- Google: [Gemini API terms](https://aistudio.google.com/docs/terms)
