@@ -1,9 +1,10 @@
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 
 import { barMax } from '@/lib/insights';
 import { useT } from '@/state/settings';
 import { AppText } from '@/ui/Text';
-import { colors, space } from '@/ui/theme';
+import { makeStyles } from '@/ui/ThemeProvider';
+import { radius, space } from '@/ui/theme';
 
 export interface Bar {
   key: string;
@@ -19,6 +20,7 @@ export interface Bar {
  */
 export function BarList({ bars, max }: { bars: Bar[]; max?: number }) {
   const t = useT();
+  const styles = useStyles();
   const top = max ?? barMax(bars.map((b) => b.value));
   return (
     <View style={styles.list}>
@@ -41,12 +43,12 @@ export function BarList({ bars, max }: { bars: Bar[]; max?: number }) {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   list: { gap: space.md },
   row: { gap: space.xs },
   head: { flexDirection: 'row', justifyContent: 'space-between', gap: space.sm },
   label: { flex: 1 },
-  value: { fontVariant: ['tabular-nums'], color: colors.ink },
-  track: { height: 8, borderRadius: 4, backgroundColor: colors.surfaceSunken, overflow: 'hidden' },
-  fill: { height: 8, borderRadius: 4, backgroundColor: colors.accent },
-});
+  value: { fontVariant: ['tabular-nums'], color: c.ink },
+  track: { height: 8, borderRadius: radius.pill, backgroundColor: c.surfaceSunken, overflow: 'hidden' },
+  fill: { height: 8, borderRadius: radius.pill, backgroundColor: c.accent },
+}));
