@@ -1023,8 +1023,10 @@ Detail = the list item plus:
 
 ### GET /api/app/v1/legal/{lang}/{page}
 
-`page` = `privacy terms imprint disclaimer ads-disclaimer affiliate-terms` (the website's legal
-pages). Same source as the page: the CMS text when an admin published one after 2026-12-13
+`page` = `privacy terms imprint disclaimer ads-disclaimer affiliate-terms delete-account` (the website's legal
+pages; `delete-account` is the account deletion page, always from the code: src/features/legal/accountDeletion.ts,
+sections `delete-app delete-web delete-email delete-deleted delete-kept delete-subscriptions delete-privacy`,
+the website button labels filled in as text, the privacy link as an app target, the address as `mailto:`). Same source as the page: the CMS text when an admin published one after 2026-12-13
 (affiliate terms: any CMS text; sections then follow its h2 headings), else the texts in the code
 in the page's sections and order. ETag, refreshed with CMS edits.
 
@@ -1041,7 +1043,8 @@ in the page's sections and order. ETag, refreshed with CMS edits.
 
 - Withdrawal/cancellation is §7 of the terms (`id: "section7"`); cookies are section 6 of the
   privacy policy (`section-6`); data subject rights incl. deletion are privacy section 9. The
-  website has no separate withdrawal or cookie page. Account deletion itself: `DELETE /api/me`.
+  website has no separate withdrawal or cookie page. Account deletion itself: `DELETE /api/me`; how to do it
+  (in the app, on the website, by e-mail): `legal/{lang}/delete-account`.
 - `404 not_found` for other pages.
 
 ### POST /api/app/v1/contact, /api/app/v1/newsletter, /api/app/v1/auth/resend-verification
@@ -1134,7 +1137,5 @@ Checked with app tokens; none of these relies on the cookie:
 
 ### Not provided in milestone 4
 
-- **Account deletion page:** the website's `delete-account` page (`src/features/legal/accountDeletion.ts`)
-  is on `main` but not on this branch; add it to `legal/{lang}/{page}` once the branches meet.
 - The full-moon hero sentence and the moon-year FAQ (formatted inside the pages, see above).
 - Traditional full moon names (the website has none).
