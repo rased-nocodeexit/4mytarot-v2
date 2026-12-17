@@ -75,6 +75,11 @@ export interface SavedReadingDto {
   createdAt: string
   /** Personal AI interpretation saved with the reading (null for older readings). */
   interpretation: import('@/features/reading/interpretationRules').PersonalInterpretationDto | null
+  /** Journal (same fields in the app): private note, later reflection, mood. */
+  note: string | null
+  reflection: string | null
+  mood: import('@/db/schemas/readings').ReadingMood | null
+  noteUpdatedAt: string | null
 }
 
 let readingsCache: Promise<SavedReadingDto[]> | null = null

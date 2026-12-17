@@ -19,6 +19,10 @@ export const personalInterpretationSchema = z.object({
   createdAt: z.date(),
 })
 
+/** Mood of a saved reading, picked in the app's journal (website shows no mood UI yet). */
+export const READING_MOODS = ['calm', 'hopeful', 'curious', 'unsure', 'heavy'] as const
+export type ReadingMood = (typeof READING_MOODS)[number]
+
 export const savedReadingSchema = z.object({
   _id: objectId,
   legacyId,
@@ -34,6 +38,8 @@ export const savedReadingSchema = z.object({
   /** Reading journal (v2): private note, later reflection ("how did it turn out?"). Absent on migrated v1 rows. */
   note: z.string().max(2000).nullable().optional(),
   reflection: z.string().max(2000).nullable().optional(),
+  /** How the reading felt (app journal); absent until set. */
+  mood: z.enum(READING_MOODS).nullable().optional(),
   noteUpdatedAt: z.date().nullable().optional(),
   /** Personal AI interpretation shown when the reading was drawn (v2). Absent on older readings. */
   interpretation: personalInterpretationSchema.nullable().optional(),

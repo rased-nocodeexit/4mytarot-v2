@@ -1,6 +1,7 @@
 import 'server-only'
 import { z } from 'zod'
 import type { SavedReading } from '@/db/schemas/readings'
+import { moodValue, noteFields, noteText } from '@/features/journal/noteRules'
 import { toInterpretationDto } from '@/features/reading/interpretationRules'
 import { WESTERN_SIGNS, type WesternSign } from '@/routes/astro'
 
@@ -24,6 +25,11 @@ export const SaveReadingBody = z.object({
   moonSign: signOrNull,
   /** Id of the personal interpretation shown with it (POST /api/readings/interpretation); the text is taken from the server's cache. */
   interpretationId: z.string().regex(/^[a-f0-9]{64}$/).nullable().optional(),
+  /** Journal fields sent along when the app uploads a reading from its device journal. */
+  note: noteText.optional(),
+  mood: moodValue.optional(),
+  /** When the reading was drawn (device journal upload); see readingCreatedAt. */
+  createdAt: z.iso.datetime({ offset: true }).nullable().optional(),
 })
 
 export function readingDto(r: SavedReading) {
@@ -38,5 +44,7 @@ export function readingDto(r: SavedReading) {
     moonSign: r.moonSign,
     createdAt: r.createdAt.toISOString(),
     interpretation: r.interpretation ? toInterpretationDto(r.interpretation) : null,
+    // Journal: the same note and mood in the app and on the website.
+    ...noteFields(r),
   }
 }
