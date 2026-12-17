@@ -17,6 +17,8 @@ import type {
   RegisterBody,
   SaveReadingBody,
   SavedReadingDto,
+  UnlockBody,
+  UnlockResponse,
 } from './types';
 
 export { ApiError, isApiError, type ApiErrorCode } from './client';
@@ -78,6 +80,8 @@ export const api = {
   updateJournal: (id: string, patch: JournalPatch) => json<ReadingNoteDto>(`/api/readings/${encodeURIComponent(id)}`, 'PATCH', patch),
   // The server may take up to 45 s for a large spread (timeoutFor in interpretationRules.ts).
   interpretation: (body: InterpretationBody) => json<InterpretationResponse>('/api/readings/interpretation', 'POST', body, 55_000),
+  // A premium spread opened with a single-reading credit (the server uses the credit up once per key).
+  unlockReading: (body: UnlockBody) => json<UnlockResponse>('/api/readings/unlock', 'POST', body),
   recordDailyCard: (cardId: number, reversed: boolean) => json<unknown>('/api/journal/daily-card', 'POST', { cardId, reversed }),
 
   // Push (bearer required). Sign-out: unregister first, then logout.

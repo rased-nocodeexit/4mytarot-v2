@@ -137,3 +137,20 @@ export interface PushRegistrationBody {
   /** "HH:MM" or null (no daily reminder). */
   dailyCardTime: string | null;
 }
+
+/** POST /api/readings/unlock (UnlockBody in src/features/reading/unlockRules.ts): uses a single-reading credit once per key. */
+export interface UnlockBody {
+  key: string;
+  locale: Lang;
+  layout: string;
+  cards: { id: number; reversed: boolean; position: string }[];
+  sun: null;
+  perspective: 'current';
+  seed: number;
+}
+
+export interface UnlockResponse {
+  access: { premiumLayout: boolean; extendedFeatures: boolean; astroAnalysis: boolean; subscriptionOnly: boolean };
+  /** True when this reading's paid part is open (the app opens the premium spread then). */
+  unlocked: boolean;
+}
