@@ -13,6 +13,7 @@ import { PURCHASES_ENABLED } from '@/config';
 import { routeForUrl } from '@/notifications/links';
 import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
 import { purchases } from '@/purchases/client';
+import { AiConsentProvider } from '@/state/aiConsent';
 import { AuthProvider, useAuth } from '@/state/auth';
 import { ContentProvider } from '@/state/content';
 import { JournalProvider } from '@/state/journal';
@@ -41,12 +42,14 @@ export default function RootLayout() {
       <ThemeProvider value={navTheme}>
         <SettingsProvider>
           <AuthProvider>
-            <ContentProvider>
-              <JournalProvider>
-                <StatusBar style="light" />
-                <RootStack fontsReady={fontsLoaded || !!fontError} />
-              </JournalProvider>
-            </ContentProvider>
+            <AiConsentProvider>
+              <ContentProvider>
+                <JournalProvider>
+                  <StatusBar style="light" />
+                  <RootStack fontsReady={fontsLoaded || !!fontError} />
+                </JournalProvider>
+              </ContentProvider>
+            </AiConsentProvider>
           </AuthProvider>
         </SettingsProvider>
       </ThemeProvider>
@@ -90,6 +93,18 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="account/delete" options={{ title: t('account.deleteTitle') }} />
         <Stack.Screen name="paywall" options={{ headerShown: false, presentation: 'modal' }} />
         <Stack.Screen name="daily-card" options={{ headerShown: false }} />
+        <Stack.Screen name="horoscope/[sign]" options={{ title: t('horoscope.title') }} />
+        <Stack.Screen name="signs" options={{ title: t('signs.title') }} />
+        <Stack.Screen name="moon" options={{ title: t('moon.title') }} />
+        <Stack.Screen name="ascendant" options={{ title: t('ascendant.title') }} />
+        <Stack.Screen name="tools/yes-no" options={{ title: t('explore.yesNo') }} />
+        <Stack.Screen name="tools/love" options={{ title: t('explore.love') }} />
+        <Stack.Screen name="tools/birth-card" options={{ title: t('explore.birthCard') }} />
+        <Stack.Screen name="tools/year-card" options={{ title: t('explore.yearCard') }} />
+        <Stack.Screen name="lexicon/index" options={{ title: t('lexicon.title') }} />
+        <Stack.Screen name="card/[id]" options={{ title: '' }} />
+        <Stack.Screen name="insights" options={{ title: t('insights.title') }} />
+        <Stack.Screen name="profile/birth" options={{ title: t('birth.title') }} />
       </Stack.Protected>
       <Stack.Protected guard={!settings.onboarded}>
         <Stack.Screen name="onboarding" options={{ headerShown: false }} />

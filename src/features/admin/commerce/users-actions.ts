@@ -16,8 +16,10 @@ import {
   syncSubscriptionFromStripe,
 } from '@/features/billing/server'
 import { StripeUnavailableError } from '@/features/billing/ports'
+import { deleteRevenueCatCustomer } from '@/features/billing/revenuecatCustomer'
 import { isStripeSubscription } from '@/features/billing/sources'
 import { stripeClient } from '@/features/billing/stripe'
+import { revokeAppleTokens } from '@/server/auth/appleTokens'
 import { destroyAllSessions } from '@/server/auth/session'
 import { AdminError, adminAction, zObjectId } from '../server/action'
 import { nextRoles, selfActionError } from './users-logic'
@@ -112,6 +114,8 @@ export const deleteUser = adminAction('users.delete', z.object({ userId: zObject
     }
   }
 
+  // Best effort, never throw: Sign in with Apple tokens revoked, RevenueCat customer deleted.
+  await Promise.all([revokeAppleTokens(user._id), deleteRevenueCatCustomer(user._id.toHexString())])
   for (const name of USER_OWNED) await db.collection(name).deleteMany({ userId: user._id })
   await db.collection('readingSessions').updateMany({ userId: user._id }, { $set: { userId: null } })
   await db.collection('adminMfa').deleteOne({ _id: user._id })

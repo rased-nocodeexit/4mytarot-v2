@@ -5,7 +5,9 @@ import type { Purchase, Subscription } from '@/db/schemas/commerce'
 import type { User } from '@/db/schemas/users'
 import { maskEmail } from '@/features/affiliate/calc'
 import { subscriptionSource } from '@/features/billing/sources'
+import { deleteRevenueCatCustomer } from '@/features/billing/revenuecatCustomer'
 import { stripeClient } from '@/features/billing/stripe'
+import { revokeAppleTokens } from '@/server/auth/appleTokens'
 import { classifyProduct } from '@/server/entitlements'
 
 /**
@@ -82,6 +84,8 @@ export async function subscriptionSummary(userId: ObjectId) {
  * Port of v1 supabase/functions/delete-account: cancel active/trialing Stripe
  * subscriptions (best effort, when STRIPE_SECRET_KEY is set), then delete every piece of
  * personal data. Reading-session statistics are kept anonymised (userId → null).
+ * Also best effort and never blocking: Sign in with Apple tokens are revoked (appleTokens.ts)
+ * and the RevenueCat customer is deleted (revenuecatCustomer.ts, when REVENUECAT_SECRET_API_KEY is set).
  */
 export async function deleteAccountData(user: User): Promise<void> {
   const stripe = stripeClient()
@@ -103,6 +107,8 @@ export async function deleteAccountData(user: User): Promise<void> {
       console.error('[delete-account] Stripe cancellation failed (continuing)', error)
     }
   }
+  // Both never throw (failures are logged).
+  await Promise.all([revokeAppleTokens(user._id), deleteRevenueCatCustomer(user._id.toHexString())])
   const db = await getDb()
   const userId = user._id
   await Promise.all([

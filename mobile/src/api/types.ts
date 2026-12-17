@@ -13,6 +13,10 @@ export interface ApiUser {
   emailVerified?: boolean;
   /** False for Google/Apple-only accounts: deleting the account needs no password then. */
   hasPassword?: boolean;
+  /** Birth data of the astro profile (website and app share it). */
+  birth?: { date: string | null; time: string | null; place: string | null };
+  /** Signs the website keeps (manual overrides or computed); null when unknown. */
+  signs?: { sun: string | null; moon: string | null; rising: string | null };
 }
 
 export interface Entitlements {
@@ -38,6 +42,8 @@ export interface NativeAuthBody {
   nonce?: string;
   fullName?: { given?: string; family?: string };
   locale: Lang;
+  /** Apple only: lets the server revoke the Apple tokens when the account is deleted. */
+  authorizationCode?: string;
 }
 
 export interface RegisterBody {

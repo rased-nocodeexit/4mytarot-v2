@@ -10,7 +10,7 @@ English only: App Review and Play review read English. Replace every `DEMO_EMAIL
   2. Or leave it free and let App Review buy in the sandbox (sandbox purchases are applied by the RevenueCat webhook, see `docs/app/API.md`).
   Recommended: option 1 for one demo account **plus** a second, free demo account so the reviewer can see the paywall and buy. Both credentials go into the notes below.
 - **TODO(dev):** confirm the paywall path written below (Spreads tab → a premium spread) matches the milestone 2 build, and that "Restore purchases", the price, period, auto-renew text, Terms of Use (EULA) and privacy links are on the paywall (guideline 3.1.2(c), Schedule 2).
-- **TODO(dev):** guideline 5.1.2(i) requires that apps "clearly disclose where personal data will be shared with third parties, including with third-party AI, and obtain explicit permission before doing so". The personal interpretation sends the optional question, the topic and the cards to Google Gemini. Add a one-time notice with consent before the first interpretation (e.g. "Your question, topic and cards are sent to Google Gemini to write this text. Your name and email are not sent.") Keep the sentence marked **[AI consent]** below only once this ships.
+- Guideline 5.1.2(i) ("clearly disclose where personal data will be shared with third parties, including with third-party AI, and obtain explicit permission before doing so"): done in milestone 3. Before the first personal interpretation the app shows a notice (what is sent, to whom, no advertising, can be turned off) with "Agree and continue" / "Not now"; nothing is sent before "Agree". The decision is kept per device and account and can be withdrawn in Settings → Personal interpretation (AI) (`mobile/src/features/AiConsentNotice.tsx`, `mobile/src/lib/aiConsent.ts`).
 - In App Store Connect → App Review Information: tick **Sign-in required**, put `DEMO_EMAIL` / `DEMO_PASSWORD` into the user name / password fields, and paste the block below into **Notes**.
 
 ## App Store Connect → App Review Information → Notes (max 4000)
@@ -43,7 +43,7 @@ The app has no links, buttons or text pointing to purchases outside the App Stor
 Multiplatform (3.1.3(b)): users who subscribed on 4mytarot.com get the same Premium in the app after signing in. The same Premium is available as In-App Purchase in the app.
 
 PERSONAL INTERPRETATION (AI)
-Signed-in users can request a personal interpretation of a reading. Our server writes it with Google Gemini from the cards, the topic and the optional question; name and email are not sent. [AI consent] The app asks for consent before the first interpretation. Questions about self-harm are not interpreted; the app shows a help message instead.
+Signed-in users can request a personal interpretation of a reading. Our server writes it with Google Gemini from the cards, the topic and the optional question; name and email are not sent. The app asks for explicit consent before the first interpretation (what is sent, to whom; Settings → Personal interpretation (AI) withdraws it). Questions about self-harm are not interpreted; the app shows a help message instead.
 
 ACCOUNT DELETION (5.1.1(v))
 Settings > Account > Delete account. Accounts with a password confirm it; Apple/Google accounts confirm without one. All personal data is deleted at once. If an App Store subscription is still active, the app tells the user to cancel it in the App Store settings. Web page: https://4mytarot.com/en/delete-account/

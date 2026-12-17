@@ -73,7 +73,7 @@ Precise location; address, phone number, race/ethnicity, political or religious 
 
 - **In the app:** Settings → Account → Delete account → confirm with the password (Google/Apple accounts confirm without one) → "Delete my account permanently" → confirm again.
 - **On the web (no app needed):** https://4mytarot.com/en/delete-account/ and the localized pages above. The page names the app ("4mytarot"), explains deletion in the app, on the website and by email to datenschutz@4mytarot.com, what is deleted and what is kept (anonymised reading statistics, accounting records 10 years, server logs 14 days, store purchase records at Apple/Google), and that store subscriptions must be cancelled in the store.
-- **TODO(dev):** account deletion removes our data but not the **RevenueCat customer** (purchase history keyed by the deleted account id). Either delete it through the RevenueCat REST API (`DELETE /v1/subscribers/{app_user_id}`) in `deleteAccountData`, or add "purchase records at RevenueCat" to the "what is kept" list of the deletion page and the privacy policy. RevenueCat's Play guidance says the deletion answer "Yes" assumes you can delete customers there.
+- Account deletion also deletes the **RevenueCat customer** (`DELETE /v1/subscribers/{app_user_id}`, best effort) once `REVENUECAT_SECRET_API_KEY` is set on the server (milestone 3, `src/features/billing/revenuecatCustomer.ts`). **TODO(dev, deploy):** set that key; without it, name "purchase records at RevenueCat" under "what is kept" on the deletion page.
 
 ## Sources
 

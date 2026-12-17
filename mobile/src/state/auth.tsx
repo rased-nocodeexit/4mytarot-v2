@@ -165,6 +165,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           ? { given: credential.fullName.givenName ?? undefined, family: credential.fullName.familyName ?? undefined }
           : undefined,
         locale: lang,
+        // Exchanged by the server for a refresh token it revokes when the account is deleted (Apple rule).
+        ...(credential.authorizationCode ? { authorizationCode: credential.authorizationCode } : {}),
       });
       await accept(res);
       return true;

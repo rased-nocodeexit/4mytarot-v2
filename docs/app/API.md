@@ -110,7 +110,8 @@ Native Google / Apple sign-in.
   "idToken": "<identityToken from expo-apple-authentication>",
   "nonce": "<raw nonce>",
   "fullName": { "given": "Lena", "family": "Muster" },
-  "locale": "de"
+  "locale": "de",
+  "authorizationCode": "<authorizationCode from expo-apple-authentication, Apple only>"
 }
 ```
 
@@ -126,6 +127,13 @@ was made by this request (show onboarding).
   **Google:** send exactly the nonce that is in the token (if you set one). `nonce` is
   optional for both.
 - `fullName`: Apple gives the name to the app only on the very first sign-in; send it then.
+- `authorizationCode` (optional, Apple only; send it on every Apple sign-in): after the answer
+  is sent, the server exchanges it at `https://appleid.apple.com/auth/token` (client id = the
+  token's audience, i.e. `APPLE_BUNDLE_ID`; client secret = ES256 JWT from `APPLE_TEAM_ID` /
+  `APPLE_KEY_ID` / `APPLE_PRIVATE_KEY`) and keeps the refresh token AES-256-GCM encrypted
+  (`SETTINGS_ENCRYPTION_KEY`) in `appleTokens`, only to revoke it when the account is deleted.
+  The code is valid 5 minutes and single use. A failed exchange never affects the sign-in (logged
+  `[apple-tokens]`). The website's Apple sign-in stores its refresh token the same way.
 - Account matching is the website's: by provider subject, else by verified e-mail (the
   provider is linked to that account), else a new account (verified, no password).
 - Audiences: Google tokens must be issued for `GOOGLE_IOS_CLIENT_ID`,
@@ -150,7 +158,12 @@ getting reminders.
   `premium` is true for Stripe, admin-granted **and App Store / Google Play** subscriptions.
 - `DELETE /api/me` `{ "password": "…" }` (password only for accounts with `hasPassword`) →
   `200 { "ok": true, "storeSubscription": "app_store" | "play_store" | null }`. Deletes all
-  personal data, every session (web and app) and every push device. `storeSubscription`
+  personal data, every session (web and app) and every push device. Before that, best effort
+  (logged, never blocking the deletion): every stored Sign in with Apple refresh token is
+  revoked at `https://appleid.apple.com/auth/revoke` (`token_type_hint=refresh_token`), and with
+  `REVENUECAT_SECRET_API_KEY` set the RevenueCat customer is deleted
+  (`DELETE https://api.revenuecat.com/v1/subscribers/{user id}`; 404 = never bought in the app).
+  The admin's "delete account" does the same. `storeSubscription`
   names a still-renewing in-app subscription: we cannot cancel it, so tell the user to cancel
   it in the App Store / Google Play settings. Errors: `400 invalid_password`, `429 rate_limited`.
 - `POST /api/me/password` `{ "currentPassword", "newPassword" }` → `{ "ok": true }`: all other
@@ -230,6 +243,301 @@ and on deploy), `Cache-Control: public, max-age=3600`, `ETag: "<version>"`; send
 - Snapshot for offline use: `npm run app:content` writes the same JSON to
   `mobile/assets/content/<lang>.json` (built by `scripts/app/export-content.ts` from
   `src/features/app/content.ts`). Re-run and commit after card or spread text changes.
+
+## Astrology, moon, tools, lexicon, insights (milestone 3)
+
+All public endpoints below need no token, answer unknown languages with
+`404 { "error": "unknown_language" }` and bad query values with `400 { "error": "invalid_input", … }`.
+`lang` is `de | en | es | it | fr | tr`; signs are the English keys
+`aries taurus gemini cancer leo virgo libra scorpio sagittarius capricorn aquarius pisces`.
+Every text comes from the website's own data (nothing is written for the app). Dates are Zurich
+days `YYYY-MM-DD`; instants are ISO strings in UTC (the website shows them in Europe/Zurich time).
+Texts are plain strings: render them as text, never as HTML.
+
+### GET /api/app/v1/horoscope/{lang}/{sign}?period=day|tomorrow|week|month|year
+
+`period` defaults to `day`. `&year=YYYY` is allowed with `period=year` only. Unknown sign:
+`404 unknown_sign`; a period the language has no text for (e.g. `year=2030`): `404 not_available`.
+`Cache-Control: public, max-age=300` (day, tomorrow, week), `900` (month), `3600` (year); the
+server cache follows the pages (the day flips at midnight Europe/Zurich for everybody).
+
+| period | days (`from`–`to`) | text source (same as the website page) |
+|---|---|---|
+| `day` | today (Zurich) | the generated text of the day (AI from the computed sky, Mongo `horoscopeTexts`, nightly job) while it exists and the admin switch for the language is on, else the static day text |
+| `tomorrow` | today + 1 | tomorrow's generated text, else `source: "pending"` with `note` and no sections (the website shows the same note) |
+| `week` | Monday–Sunday of this week | the week's generated text, else the static week text |
+| `month` | the shown issue's month | the written monthly issue: the current Zurich month's, else the newest earlier one, before the first issue the first one (`note` then says "published early" / "this is the … issue") |
+| `year` | 1 Jan–31 Dec | the written yearly texts and the computed key periods. Default year: the current one if written, else the next written one (today: 2027), else the newest |
+
+```json
+{
+  "lang": "tr",
+  "sign": "aries",
+  "signName": "Koç",
+  "period": "day",
+  "from": "2026-12-17",
+  "to": "2026-12-17",
+  "title": "Koç burcu günlük yorumu, 17 Aralık 2026",
+  "source": "generated",
+  "sections": [
+    { "key": "overview", "title": "Günün enerjisi", "paragraphs": ["…"] },
+    { "key": "love", "title": "Aşk", "paragraphs": ["…"] }
+  ],
+  "note": null,
+  "method": ["Gökyüzü verileri astronomik olarak hesaplanır; …"],
+  "sky": { "title": "Bugünün gökyüzü", "lines": ["Ay Balık burcunda (12. ev: …), 15:34 itibarıyla Koç burcunda (1. ev: …)", "Ay evresi: büyüyen şişkin ay (%52 aydınlık)"], "note": "Orta Avrupa saatine göre hesaplandı; …" },
+  "moon": {
+    "kind": "day", "title": "Bugün Ay", "sign": "pisces", "signName": "Balık",
+    "phase": "firstQuarter", "phaseLabel": "ilk dördün", "phaseMeaning": "…", "aspect": "minor",
+    "lines": ["Bugün Ay Balık burcunda. Ay evresi: ilk dördün", "Ay, Koç ile yalnızca hafif bir açı yapıyor. …"]
+  },
+  "card": { "title": "Koç için günün tarot kartı", "id": 32, "name": "Asaların Prensi", "text": "Maceraya atıl, keşfet.", "advice": "…" },
+  "keyDays": null,
+  "keyPeriods": null,
+  "issue": null,
+  "updatedAt": "2026-12-17T04:12:09.000Z"
+}
+```
+
+- `source`: `generated` | `static` | `written` (month, year) | `pending` (tomorrow not written yet).
+- `sections[].key` (for icons): generated `overview love career money wellbeing tip`; static day
+  `theme challenges opportunities focus advice`; static week `overview opportunities challenges advice`;
+  month `overview love career wellbeing`; year `summary love career firstHalf secondHalf`.
+  Empty sections are left out; `title` is the website's heading in the language.
+- `sky` only for generated texts (the computed sky the text was written from).
+- `moon` and `card` for `day` (`moon.kind: "day"`) and `week` (`moon.kind: "week"`,
+  `runs: [{ sign, signName, from, to, phase, phaseLabel }]`), as on the pages; not for tomorrow.
+  The card is drawn deterministically per sign and period.
+- Month: `keyDays: { title, intro, items: [{ date, title, text }] }`, `issue: { year, month }`.
+- Year: `keyPeriods: { title, intro, columns: { when, what, forYou }, items: [{ start, when, what, forYou, strong }] }`
+  (`when` is already formatted in the language; `strong` = highlight), `issue: { year, month: null }`.
+- Premium members' personal horoscopes stay on `/api/personal/*` (bearer works there unchanged).
+  The life-area pages (love/career/finance/health) are not a separate period: their text is the
+  matching section of the generated day text (`love`, `career`, `money`, `wellbeing`).
+
+### GET /api/app/v1/signs/{lang}
+
+Public, cached, `ETag: "<version>"` (send `If-None-Match` → `304`), `max-age=3600`.
+
+```json
+{
+  "version": "0ca7f1d3b4aa4b04",
+  "schema": 1,
+  "lang": "tr",
+  "western": [{
+    "key": "aries", "name": "Koç", "symbol": "♈", "dates": { "from": "03-21", "to": "04-19" },
+    "element": { "key": "fire", "name": "Ateş" }, "modality": { "key": "cardinal", "name": "Kardinal" },
+    "ruler": { "key": "mars", "name": "Mars", "symbol": "♂" },
+    "summary": "Zodyağın cesur öncüsü",
+    "profile": { "personality": "…", "strengths": "…", "challenges": "…", "love": "…", "career": "…", "compatibility": "…" },
+    "compatibility": { "best": ["leo", "sagittarius"], "good": ["gemini", "aquarius"], "challenging": ["cancer", "capricorn"] }
+  }],
+  "chinese": [{
+    "key": "rat", "name": "Fare", "emoji": "🐀", "element": { "key": "water", "name": "Su" },
+    "yinYang": { "key": "yang", "name": "Yang" }, "personality": "…",
+    "luckyNumbers": [2, 3], "luckyColors": [{ "key": "blue", "name": "Mavi" }],
+    "compatible": ["dragon", "monkey", "ox"], "incompatible": ["horse", "goat", "rabbit"]
+  }],
+  "chineseYears": [{ "year": 2027, "sign": "goat", "element": "fire", "yinYang": "yin", "start": "2027-02-06", "end": "2028-01-25" }],
+  "labels": { "personality": "…", "strengths": "…", "challenges": "…", "love": "…", "career": "…", "best": "…", "good": "…", "challenging": "…", "element": "…", "modality": "…", "ruler": "…" }
+}
+```
+
+`dates` are the usual sun-sign dates (`MM-DD`, inclusive; Capricorn runs `12-22`–`01-19`). A
+person's Chinese animal: the row of `chineseYears` (1930–2031) with `start ≤ birth date ≤ end`
+(the year starts at the Chinese New Year, not on 1 January). The website's long sign essays
+(`content/pages/<lang>/zodiac-<sign>.md`) are not part of this bundle.
+
+### GET /api/app/v1/astro/ascendant
+
+`?date=1990-06-15&time=14:30&tz=Europe/Zurich&lat=47.3769&lon=8.5417&lang=tr`
+
+`date` YYYY-MM-DD (1800–2200), `time` local HH:MM at the birth place, `tz` IANA zone of the
+birth place (historical summer time is applied), `lat` −90…90, `lon` −180…180, `lang` optional
+(adds names and the website's interpretation text). Public; `Cache-Control: public, max-age=86400`.
+
+```json
+{
+  "ascendant": { "sign": "libra", "name": "Terazi", "degree": 7.1, "text": "Yükselen Terazi ile …" },
+  "sun": { "sign": "gemini", "name": "İkizler" },
+  "moon": { "sign": "pisces", "name": "Balık", "nearBoundary": false },
+  "chinese": { "sign": "horse", "year": 1990 },
+  "utc": { "date": "1990-06-15", "time": "12:30", "offsetMinutes": 120, "offset": "UTC+02:00" },
+  "zoneMismatch": false
+}
+```
+
+- Same computation as the website's ascendant calculator (`src/features/ascendant/logic.ts`).
+- `moon.nearBoundary: true` → the Moon was close to a sign change; with `lang` a `moon.note`
+  explains it. `zoneMismatch: true` → the zone is > 3 h from the place's solar time (probably the
+  wrong zone); with `lang` a `zoneMismatchNote` says so. `chinese` is null outside 1930–2031.
+- Errors: `400 invalid_input` (with zod `issues`), `422 not_computable` (e.g. polar latitudes).
+- **Places:** the server has no place list or geocoder. The website geocodes the typed place in
+  the browser with OpenStreetMap Nominatim (`nominatim.openstreetmap.org/search?format=json&q=…&limit=1`,
+  `src/core/utils/ascendantCalculator.ts`) and lets the user choose the time zone. Do the same on
+  the phone (Nominatim per its usage policy, or the OS geocoder via `expo-location`), then send
+  `lat`/`lon` and the chosen zone. There is no `astro/places` endpoint.
+
+### GET /api/app/v1/moon/{lang}?year=YYYY&month=M
+
+Without `year` and `month`: the current Zurich month. Years 2024–2035 (the website's calendar);
+outside, or only one of the two given: `400 { "error": "invalid_input", "range": { "min": "2024-01", "max": "2035-12" } }`.
+Public, `max-age=3600`.
+
+```json
+{
+  "lang": "de", "year": 2027, "month": 3, "monthName": "März", "timeZone": "Europe/Zurich",
+  "timeNote": "Alle Zeiten in Schweizer Zeit (MEZ/MESZ), astronomisch berechnet.",
+  "days": [{
+    "date": "2027-03-01", "phase": "waningCrescent", "phaseName": "Abnehmende Sichel",
+    "illumination": 38, "elongation": 283.6, "sign": "sagittarius", "signName": "Schütze",
+    "quarter": null,
+    "ingress": { "sign": "capricorn", "signName": "Steinbock", "time": "2027-03-01T22:35:23.767Z" },
+    "void": { "start": "2027-03-01T16:19:05.105Z", "end": "2027-03-01T22:35:23.767Z" }
+  }],
+  "mainPhases": [{ "phase": "newMoon", "time": "2027-03-08T09:30:07.391Z", "sign": "pisces", "title": "Neumond im Zeichen Fische", "text": "…", "question": "…" }],
+  "voids": [{ "start": "…", "end": "…", "sign": "capricorn" }],
+  "retrogrades": [{ "planet": "mercury", "planetName": "Merkur", "note": "…", "start": { "time": "2027-02-09T…Z", "sign": "…", "degree": 0 }, "end": { "time": "2027-03-03T…Z", "sign": "…", "degree": 0 } }],
+  "labels": { "phase": "…", "sign": "…", "illumination": "…", "enters": "…", "voidFrom": "…", "voidTitle": "…", "voidText": "…", "question": "…", "retrograde": "…", "direct": "…" },
+  "phases": { "newMoon": { "name": "Neumond", "text": "…", "question": "…" } },
+  "range": { "min": "2024-01", "max": "2035-12" }
+}
+```
+
+- `phase`: `newMoon waxingCrescent firstQuarter waxingGibbous fullMoon waningGibbous lastQuarter waningCrescent`
+  (at 12:00 Zurich; on a day with an exact main phase that phase, see `quarter`). `sign` is the
+  sign at 00:00 Zurich; `ingress` a sign change during the day. `elongation` (0 = new, 180 = full)
+  draws the disc. `void` = void-of-course Moon starting that day (it may end on a later day).
+- `retrogrades`: planets retrograde at some time during the month (start = retrograde station,
+  end = direct station; either can lie outside the month).
+
+### GET /api/app/v1/tools/{lang}
+
+The offline data of the yes/no, love, birth-card and year-card tools: one cacheable JSON per
+language, like `content/{lang}` (`ETag`/`304`, `max-age=3600`, `version` = content hash,
+`schema: 1`). Snapshot: `npm run app:tools` writes `mobile/assets/content/tools-<lang>.json`
+(`scripts/app/export-tools.ts`, from `src/features/app/tools.ts`); re-run and commit after text
+changes.
+
+```json
+{
+  "version": "fc7835a191673383", "schema": 1, "lang": "tr",
+  "names": ["Deli", "Büyücü", "…78 names, index = card id"],
+  "yesNo": {
+    "labels": { "yes": "Evet", "no": "Hayır", "maybe": "Belki", "heading": "Evet mi hayır mı?" },
+    "copy": { "questionPlaceholder": "…", "draw": "…", "again": "…", "yourCard": "…", "reversedTitle": "…", "reversedText": "…", "limitsTitle": "…", "limitsText": "…" },
+    "cards": [{ "id": 16, "answer": "no", "text": "Evet/hayır sorusunda Kule hayıra yakındır: …" }]
+  },
+  "love": {
+    "copy": { "prompt": "…", "one": "…", "three": "…", "again": "…", "single": "…", "positions": ["…", "…", "…"], "reflect": "…", "questions": ["…", "…", "…"], "singleQuestion": "…", "limitsTitle": "…", "limitsText": "…" },
+    "cards": [{ "id": 6, "texts": ["variant 1", "variant 2", "…"] }]
+  },
+  "birthCard": {
+    "yearMin": 1900,
+    "copy": { "form": { "day": "…", "month": "…", "year": "…", "submit": "…" }, "result": { "overline": "…", "personality": "…", "soul": "…", "both": "…", "middle": "…", "calc": "…", "again": "…" }, "how": ["…"] },
+    "cards": [{ "id": 4, "text": "…" }]
+  },
+  "yearCard": {
+    "copy": { "form": { "…": "…" }, "result": "{year} yıl kartın", "again": "…", "universalTitle": "{year} yılının kartı: {card}", "universalText": "…{year}…{card}…", "how": ["…"] },
+    "cards": [{ "id": 10, "theme": "…" }]
+  }
+}
+```
+
+- `yesNo.cards`: 78, index = card id. The website draws one card, **upright only**, uniformly at
+  random from 78. `love.cards`: 78; draw 1 or 3 distinct cards (upright), show one random variant
+  of `texts`, positions/questions from `copy` (three cards: you, the connection, a next step).
+- `birthCard.cards`, `yearCard.cards`: 22 (Major Arcana ids 0–21). `{year}` / `{card}` in the
+  year-card copy are placeholders to fill in.
+- **Birth cards** (`src/core/utils/birthCard.ts`): `n = day + month + birthYear`; while `n > 22`
+  replace `n` by its digit sum. `n` is the personality number (22 → card 0, The Fool; else card
+  `n`). Then keep taking digit sums while `n > 9`: the last number is the soul card. Path of
+  three numbers (only 19 → 10 → 1): the middle card is The Wheel of Fortune (10). One number
+  (1–9): personality and soul card are the same (`copy.result.both`). The website offers birth
+  years 1900 … current year and rejects impossible dates (29 Feb outside leap years).
+  Test vectors: 14.3.1985 → 2002 → 4 (4/4); 6.5.1969 → 1980 → 18 → 9; 1.1.1997 → 1999 → 28 → 10 → 1
+  (10/1); 1.1.1988 → 1990 → 19 → 10 → 1 (19, middle 10, soul 1); 1.1.1991 → 1993 → 22 → 4 (The Fool, soul 4).
+- **Year card** (`src/core/utils/yearCard.ts`): `n = day + month + yearInQuestion`; while
+  `n > 22` digit sum; 22 → card 0. The birthday is checked against a leap year (29 Feb is valid
+  in every year). Default year: the coming year from October on, else the current one. The
+  year's own card ("universal") = digit sum of the year alone, same rule.
+  Test vectors: 14.3. in 2027 → 2044 → 10; 29.2. in 2027 → 2058 → 15; 1.1. in 1991 → 1993 → 22 → 0.
+
+### GET /api/app/v1/lexicon/{lang}/{cardId}
+
+`cardId` 0–77 (else `404 unknown_card`). One card's long lexicon text as the website's lexicon
+page builds it, for an offline-first card lexicon: the short data (name, keywords, short
+meanings, love/career/advice) is already in `content/{lang}`; fetch this on opening a card and
+keep it. Public, cached (refreshed with lexicon edits), `ETag`/`304`, `max-age=3600`.
+
+```json
+{
+  "version": "…", "schema": 1, "lang": "de", "cardId": 0, "key": "major-00-fool",
+  "name": "Der Narr", "otherNames": "Auf Englisch: The Fool.",
+  "arcana": "major", "suit": null, "image": "/cards/major-00-fool.jpg", "element": "…",
+  "yesNo": { "answer": "yes", "label": "Ja" },
+  "keywords": { "upright": ["…"], "reversed": ["…"] },
+  "sections": [{ "id": "upright", "heading": "Der Narr aufrecht – Bedeutung", "paragraphs": ["…", "…"] }],
+  "feelings": { "heading": "…", "upright": "…", "reversed": "…" },
+  "layers": {
+    "core": { "title": "Kernbedeutung", "text": "…" },
+    "reflection": { "title": "Reflexion", "text": "…" },
+    "questions": { "title": "Typische Fragen", "items": ["…"] },
+    "delimitation": { "title": "Abgrenzung", "text": "…" }
+  },
+  "deepDive": {
+    "title": "Der Narr – Tarot Bedeutung",
+    "blocks": [
+      { "type": "heading", "level": 2, "text": "…" },
+      { "type": "paragraph", "text": "…" },
+      { "type": "list", "ordered": false, "items": ["…"] }
+    ]
+  },
+  "path": "/de/…/<slug>/"
+}
+```
+
+- `sections[].id`: `upright reversed love career spirituality advice yesno` (empty ones left out).
+- `feelings`, `layers`, `deepDive` can be null: `layers` needs a published lexicon row
+  (database), `deepDive` a long-form file (`content/cards/<lang>/<card>.md`: de/en/es/it 78 cards,
+  fr 76, tr 11 today). Empty layers are left out; outside German, layers still in German are hidden
+  (as on the website). `path` is null without a lexicon row.
+- `deepDive.blocks` are plain text: links keep only their label, bold/italic markers are removed,
+  `\n` inside a paragraph is a line break. Includes the FAQ of the deep dive as headings and paragraphs.
+
+### GET /api/app/v1/insights?month=YYYY-MM&lang=de
+
+Bearer required (`401 unauthorized` without or with an invalid token). Personal statistics of the
+signed-in member's own saved readings (`/api/readings`) and daily cards
+(`/api/journal/daily-card`) for one Zurich month (default: the current one). `lang` is optional and
+adds card names. `400 invalid_input` for a bad month/lang, `429 rate_limited` (120 / h),
+`Cache-Control: no-store`. **Free for every signed-in member** (the journal's mirror
+`/api/journal/mirror` keeps its premium gate; whether insights become premium is still an open
+client decision — the endpoint has no gate today).
+
+```json
+{
+  "month": "2026-12",
+  "months": ["2026-12", "2026-11", "2026-10"],
+  "readings": 5, "dailyCards": 0, "totalCards": 19, "activeDays": 5,
+  "topCards": [{ "cardId": 6, "count": 2, "reversed": 0, "name": "Die Liebenden" }],
+  "recurringCards": [{ "cardId": 6, "count": 2, "reversed": 0, "name": "Die Liebenden" }],
+  "suits": { "major": 8, "wands": 1, "cups": 7, "swords": 2, "pentacles": 1 },
+  "majorShare": 0.421, "reversedShare": 0.316,
+  "topics": [{ "topic": "Tarot Liebe online – persönliche Deutungen", "count": 2 }],
+  "layouts": [{ "layout": "basic", "count": 2 }, { "layout": "celticCross", "count": 1 }],
+  "streak": { "current": 0, "best": 3, "drawnToday": false },
+  "allTime": { "readings": 31, "dailyCards": 0, "totalCards": 120, "topCards": [{ "cardId": 18, "count": 6, "reversed": 2 }] }
+}
+```
+
+- Cards of readings and daily cards count together; `topCards` = 5 most frequent (ties by id),
+  `recurringCards` = every card drawn at least twice this month. Shares are 0–1, 3 decimals.
+- `topics` are the readings' `topic` as stored: free text from the website's topic picker,
+  older readings carry v1's localized labels, so show them as they are. `layouts` are the
+  spread ids of `content/{lang}.spreads`.
+- `streak` is the daily-card streak today over all time (same as `/api/journal/*`). `months`:
+  months with data plus the current one, newest first (max 24).
 
 ## Push notifications
 
@@ -323,9 +631,11 @@ subscriptions are cancelled by the subscriber in the store).
 |---|---|
 | `GOOGLE_IOS_CLIENT_ID`, `GOOGLE_ANDROID_CLIENT_ID` (+ existing `GOOGLE_CLIENT_ID`) | native Google sign-in |
 | `APPLE_BUNDLE_ID` (+ existing `APPLE_CLIENT_ID`) | native Apple sign-in |
+| `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY`, `SETTINGS_ENCRYPTION_KEY` | Apple token exchange and revocation on account deletion (without them sign-in works, nothing is stored or revoked) |
+| `REVENUECAT_SECRET_API_KEY` | optional: delete the RevenueCat customer with the account |
 | `REVENUECAT_WEBHOOK_SECRET` | RevenueCat webhook (unset = off) |
 | `REVENUECAT_PRODUCT_TIERS` | optional, extra store product ids: `id=monthly,id=yearly` |
 | `EXPO_ACCESS_TOKEN` | optional, only with Expo enhanced push security |
 
 Also listed in `.env.example` and `docs/OPERATIONS.md`. After deploying run `npm run db:indexes`
-(new collections `pushDevices`, `revenuecatEvents`).
+(new collections `pushDevices`, `revenuecatEvents`, `appleTokens`).

@@ -1,0 +1,1603 @@
+{
+  "version": "05510642317fdc03",
+  "schema": 1,
+  "lang": "es",
+  "names": [
+    "El Loco",
+    "El Mago",
+    "La Sacerdotisa",
+    "La Emperatriz",
+    "El Emperador",
+    "El Hierofante",
+    "Los Enamorados",
+    "El Carro",
+    "La Fuerza",
+    "El Ermitaño",
+    "La Rueda de la Fortuna",
+    "La Justicia",
+    "El Colgado",
+    "La Muerte",
+    "La Templanza",
+    "El Diablo",
+    "La Torre",
+    "La Estrella",
+    "La Luna",
+    "El Sol",
+    "El Juicio",
+    "El Mundo",
+    "As de Bastos",
+    "Dos de Bastos",
+    "Tres de Bastos",
+    "Cuatro de Bastos",
+    "Cinco de Bastos",
+    "Seis de Bastos",
+    "Siete de Bastos",
+    "Ocho de Bastos",
+    "Nueve de Bastos",
+    "Diez de Bastos",
+    "Sota de Bastos",
+    "Caballero de Bastos",
+    "Reina de Bastos",
+    "Rey de Bastos",
+    "As de Copas",
+    "Dos de Copas",
+    "Tres de Copas",
+    "Cuatro de Copas",
+    "Cinco de Copas",
+    "Seis de Copas",
+    "Siete de Copas",
+    "Ocho de Copas",
+    "Nueve de Copas",
+    "Diez de Copas",
+    "Sota de Copas",
+    "Caballero de Copas",
+    "Reina de Copas",
+    "Rey de Copas",
+    "As de Espadas",
+    "Dos de Espadas",
+    "Tres de Espadas",
+    "Cuatro de Espadas",
+    "Cinco de Espadas",
+    "Seis de Espadas",
+    "Siete de Espadas",
+    "Ocho de Espadas",
+    "Nueve de Espadas",
+    "Diez de Espadas",
+    "Sota de Espadas",
+    "Caballero de Espadas",
+    "Reina de Espadas",
+    "Rey de Espadas",
+    "As de Oros",
+    "Dos de Oros",
+    "Tres de Oros",
+    "Cuatro de Oros",
+    "Cinco de Oros",
+    "Seis de Oros",
+    "Siete de Oros",
+    "Ocho de Oros",
+    "Nueve de Oros",
+    "Diez de Oros",
+    "Sota de Oros",
+    "Caballero de Oros",
+    "Reina de Oros",
+    "Rey de Oros"
+  ],
+  "yesNo": {
+    "labels": {
+      "yes": "Sí",
+      "no": "No",
+      "maybe": "Quizás",
+      "heading": "¿Sí o no?"
+    },
+    "copy": {
+      "questionPlaceholder": "Tu pregunta (opcional)…",
+      "draw": "Sacar una carta",
+      "again": "Hacer otra pregunta",
+      "yourCard": "Tu carta",
+      "reversedTitle": "Cartas invertidas en preguntas de sí o no",
+      "reversedText": "Aquí solo sacamos cartas al derecho. Si lees con cartas invertidas, la inversión suele suavizar la respuesta: el sí se convierte en «sí, pero todavía no».",
+      "limitsTitle": "Límites del tarot sí o no",
+      "limitsText": "El tarot no sustituye el asesoramiento médico, legal o financiero ni predice el futuro. Usa la respuesta como impulso para reflexionar."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, El Loco significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 1,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, El Mago significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 2,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, La Sacerdotisa no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 3,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, La Emperatriz significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 4,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, El Emperador significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 5,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, El Hierofante no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 6,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Los Enamorados significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 7,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, El Carro significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 8,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, La Fuerza significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 9,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, El Ermitaño no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 10,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, La Rueda de la Fortuna significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 11,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, La Justicia no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 12,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, El Colgado no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 13,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, La Muerte tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 14,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, La Templanza significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 15,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, El Diablo tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 16,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, La Torre tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 17,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, La Estrella significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 18,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, La Luna tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 19,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, El Sol significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 20,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, El Juicio significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 21,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, El Mundo significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 22,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, As de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 23,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Dos de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 24,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Tres de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 25,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Cuatro de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 26,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Cinco de Bastos tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 27,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Seis de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 28,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Siete de Bastos no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 29,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Ocho de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 30,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Nueve de Bastos no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 31,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Diez de Bastos tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 32,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Sota de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 33,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Caballero de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 34,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Reina de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 35,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Rey de Bastos significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 36,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, As de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 37,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Dos de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 38,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Tres de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 39,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Cuatro de Copas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 40,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Cinco de Copas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 41,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Seis de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 42,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Siete de Copas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 43,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Ocho de Copas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 44,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Nueve de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 45,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Diez de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 46,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Sota de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 47,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Caballero de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 48,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Reina de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 49,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Rey de Copas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 50,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, As de Espadas significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 51,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Dos de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 52,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Tres de Espadas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 53,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Cuatro de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 54,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Cinco de Espadas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 55,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Seis de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 56,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Siete de Espadas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 57,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Ocho de Espadas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 58,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Nueve de Espadas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 59,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Diez de Espadas tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 60,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Sota de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 61,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Caballero de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 62,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Reina de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 63,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Rey de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 64,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, As de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 65,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Dos de Oros no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 66,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Tres de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 67,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Cuatro de Oros no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 68,
+        "answer": "no",
+        "text": "En una pregunta de sí o no, Cinco de Oros tiende al no: observa qué te frena o te advierte."
+      },
+      {
+        "id": 69,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Seis de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 70,
+        "answer": "maybe",
+        "text": "En una pregunta de sí o no, Siete de Oros no da una señal clara: la respuesta depende de tu próximo paso."
+      },
+      {
+        "id": 71,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Ocho de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 72,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Nueve de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 73,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Diez de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 74,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Sota de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 75,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Caballero de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 76,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Reina de Oros significa sí: la energía de la carta apoya tu propósito."
+      },
+      {
+        "id": 77,
+        "answer": "yes",
+        "text": "En una pregunta de sí o no, Rey de Oros significa sí: la energía de la carta apoya tu propósito."
+      }
+    ]
+  },
+  "love": {
+    "copy": {
+      "prompt": "Piensa en tu pregunta sobre el amor y elige cuántas cartas quieres sacar.",
+      "one": "Sacar una carta",
+      "three": "Sacar tres cartas",
+      "again": "Volver a sacar",
+      "single": "Tu carta del amor",
+      "positions": [
+        "Tú",
+        "El vínculo",
+        "Siguiente paso"
+      ],
+      "reflect": "Para pensar",
+      "questions": [
+        "¿Qué parte de esto reconoces en ti y cuál preferirías no ver?",
+        "¿Dónde se nota esto en tu relación o entre tú y la persona en la que piensas?",
+        "¿Qué parte de esto puedes hacer tú, sin esperar a nadie más?"
+      ],
+      "singleQuestion": "¿Qué te provoca esta carta: acuerdo, rechazo o alivio?",
+      "limitsTitle": "Lo que el tarot del amor no puede hacer",
+      "limitsText": "Las cartas no predicen si alguien va a volver, a escribirte o a quedarse, y no sustituyen una conversación ni una terapia. Toma lo que saques como una imagen para pensar. La decisión es tuya."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "texts": [
+          "Un nuevo romance puede estar a la vuelta de la esquina. Mantén el corazón abierto a conexiones inesperadas.",
+          "El amor te invita a bailar sin conocer los pasos. Deja que la espontaneidad guíe tu corazón hacia nuevas aventuras.",
+          "En asuntos del corazón, la inocencia no es debilidad sino la puerta a conexiones auténticas y transformadoras.",
+          "Si no tienes pareja, sal y ábrete a conocer a alguien muy distinto de tu tipo habitual. Si estás en pareja, prueba algo nuevo juntos.",
+          "Tu corazón está listo para algo nuevo, incluso si tu mente aún no se ha puesto al día. Confía en que la vulnerabilidad es fortaleza.",
+          "El amor tiene la costumbre de aparecer cuando menos lo esperas. Conserva las ganas de jugar y la curiosidad, y deja que tu corazón te guíe."
+        ]
+      },
+      {
+        "id": 1,
+        "texts": [
+          "Tienes el encanto y las habilidades para crear la conexión que deseas. Comunica tus intenciones con claridad.",
+          "El amor responde a tu capacidad de manifestar. Visualiza la relación que deseas y actúa para crearla.",
+          "Tu magnetismo personal está en su punto más alto. Usa esta energía para atraer y cultivar el amor verdadero.",
+          "En el amor, tienes más poder del que crees. Ten claro lo que quieres, dilo sin rodeos y observa cómo sucede la magia.",
+          "Tu capacidad de crear vínculos auténticos es un regalo precioso. No la subestimes — entrégate con todo tu corazón.",
+          "El amor es la más alta forma de alquimia — transforma a dos personas separadas en algo completamente nuevo. Tú tienes la chispa para iniciar esa transformación."
+        ]
+      },
+      {
+        "id": 2,
+        "texts": [
+          "Presta atención a lo que no se dice en tu relación. Tu intuición percibe verdades más profundas.",
+          "El amor tiene capas ocultas esperando ser descubiertas. Escucha con el corazón, no solo con los oídos.",
+          "Los misterios del otro se revelan a quien tiene paciencia. No apresures las revelaciones del corazón.",
+          "¿Hay algo en tu relación que no te encaja aunque «sobre el papel» todo esté bien? Confía en esa sensación. Tu intuición romántica rara vez se equivoca.",
+          "Los vínculos más profundos nacen cuando ambos se atreven a mostrar sus misterios. Crea un espacio seguro donde la vulnerabilidad sea bienvenida.",
+          "El amor verdadero es un misterio que se revela lentamente, capa a capa. Ten paciencia con el proceso de conocer a otro ser humano."
+        ]
+      },
+      {
+        "id": 3,
+        "texts": [
+          "El amor florece en un ambiente de cuidado mutuo. Esta carta favorece el romance y la expansión del corazón.",
+          "La sensualidad y la ternura enriquecen tu vida amorosa. Permite que el amor crezca como un jardín cultivado.",
+          "El momento es fértil para el amor en todas sus expresiones. Abre tu corazón a la abundancia afectiva.",
+          "El romance necesita cuidados constantes — cenas a la luz de las velas, mensajes cariñosos, tiempo de calidad. Invierte en los pequeños gestos.",
+          "Tu capacidad de amar con generosidad y calidez es uno de tus mayores dones. Las personas se sienten seguras y amadas a tu lado.",
+          "El amor, como un jardín exuberante, florece cuando le dedicas atención amorosa y constante. Cada gesto tierno es una semilla de abundancia."
+        ]
+      },
+      {
+        "id": 4,
+        "texts": [
+          "La estabilidad y el compromiso son temas centrales. Las relaciones necesitan estructura para florecer.",
+          "Un enfoque maduro hacia el amor trae seguridad. Construye la relación sobre bases sólidas de respeto.",
+          "La protección y el cuidado fortalecen los vínculos. Sé confiable en tus promesas y acciones.",
+          "El amor necesita tanto pasión como estructura. Establece acuerdos claros con tu pareja y construye sobre la confianza.",
+          "La seguridad emocional que ofreces a tu pareja es un regalo inmenso. Ser alguien con quien se puede contar es una forma poderosa de amor.",
+          "Las relaciones más duraderas son aquellas construidas sobre cimientos de respeto mutuo, comunicación honesta y compromisos cumplidos."
+        ]
+      },
+      {
+        "id": 5,
+        "texts": [
+          "Las relaciones formales y los compromisos tradicionales están favorecidos. El matrimonio puede ser tema.",
+          "Buscar consejo de parejas con más experiencia puede iluminar tu camino amoroso.",
+          "Los rituales compartidos y las tradiciones fortalecen el vínculo. Crea ceremonias significativas juntos.",
+          "¿Estás pensando en un compromiso formal? El matrimonio o cualquier ritual que formalice la relación puede ser justo lo que necesitan los dos.",
+          "Las parejas que crean tradiciones propias construyen un lenguaje de amor que solo ellos entienden. Crea ese mundo compartido.",
+          "El amor sagrado se nutre de rituales y promesas cumplidas. Formalizar el vínculo le da una profundidad nueva."
+        ]
+      },
+      {
+        "id": 6,
+        "texts": [
+          "Una conexión profunda y significativa está presente o en camino. Celebra el amor verdadero.",
+          "La compatibilidad de almas se manifiesta en tu vida. Reconoce y honra este regalo.",
+          "El romance florece cuando te permites ser vulnerable y auténtico. Abre tu corazón completamente.",
+          "Si sientes una conexión profunda con alguien, no la ignores ni la racionalices. El amor real no siempre tiene sentido lógico.",
+          "La conexión que compartes con esta persona es especial y merece tu atención plena. No dejes que el miedo te robe esta oportunidad.",
+          "El amor verdadero es la unión de dos almas que se reconocen. Cuando lo encuentras, todo lo demás se vuelve pequeño ante su grandeza."
+        ]
+      },
+      {
+        "id": 7,
+        "texts": [
+          "Avanza con confianza en asuntos del corazón. Si buscas amor, sal a buscarlo de forma activa.",
+          "La relación avanza hacia nuevas metas cuando ambos toman las riendas juntos.",
+          "Tu determinación en el amor atrae resultados. Ten claro lo que deseas y ve por ello.",
+          "Si quieres esa relación, lánzate. Propón una cita, ten esa conversación difícil, da el siguiente paso.",
+          "Tu determinación en el amor es hermosa — solo asegúrate de que sea compartida. El amor avanza cuando ambos toman las riendas.",
+          "El amor también requiere valentía y acción. Avanza hacia el amor con el corazón abierto y la voluntad firme."
+        ]
+      },
+      {
+        "id": 8,
+        "texts": [
+          "La paciencia y la comprensión fortalecen tu relación. Aborda los conflictos con amor.",
+          "El amor incondicional tiene el poder de sanar heridas profundas. Ofrece y recibe esta fuerza.",
+          "La ternura en el amor no es debilidad. Es la forma más elevada de fortaleza en una relación.",
+          "En el amor, ganar una discusión es perder la conexión. Elige entender antes de ser entendido.",
+          "Tu capacidad de amar con paciencia y comprensión es extraordinaria. Las personas que aman así crean relaciones que sanan.",
+          "El amor más poderoso no es el que conquista sino el que abraza — con todas sus imperfecciones y vulnerabilidades."
+        ]
+      },
+      {
+        "id": 9,
+        "texts": [
+          "Un tiempo de reflexión sobre lo que realmente deseas en el amor puede ser necesario.",
+          "La soledad temporal trae claridad sobre tus necesidades emocionales. No temas el retiro.",
+          "Conocerte profundamente mejora todas tus relaciones. Invierte en tu mundo interior.",
+          "Antes de buscar a alguien que te complete, complétate a ti mismo. La claridad sobre quién eres es más valiosa que cualquier cita.",
+          "Tomarte tiempo para reflexionar sobre tus patrones amorosos no es huir del amor — es prepararte para recibirlo mejor.",
+          "Las relaciones más profundas nacen cuando ambas personas se han tomado el tiempo de conocerse a sí mismas."
+        ]
+      },
+      {
+        "id": 10,
+        "texts": [
+          "Los ciclos del amor traen nuevas oportunidades. Si estás en un momento difícil, esto también pasará.",
+          "El destino puede traer encuentros significativos. Mantente abierto a las sorpresas del amor.",
+          "Las relaciones pasan por fases naturales. Confía en el ciclo y en lo que trae cada estación.",
+          "El amor tiene sus propias estaciones. Si estás en un invierno amoroso, confía: la primavera viene en camino.",
+          "Las conexiones más significativas a menudo llegan en los momentos más inesperados. Mantén tu corazón abierto.",
+          "El amor, como la rueda, gira y evoluciona constantemente. Cada fase es parte del hermoso ciclo de amar."
+        ]
+      },
+      {
+        "id": 11,
+        "texts": [
+          "El equilibrio y la justicia son necesarios en tu relación. Da y recibe en igual medida.",
+          "Las relaciones justas se basan en el respeto mutuo. Examina si hay desequilibrios que corregir.",
+          "La honestidad total fortalece los vínculos. La verdad, aunque difícil, sana más que las mentiras.",
+          "¿Tu relación tiene un equilibrio justo de dar y recibir? Si no, es hora de hablar. Las relaciones duraderas se construyen sobre la equidad.",
+          "La honestidad en el amor — incluso cuando es difícil — construye una confianza indestructible.",
+          "El amor justo no lleva cuentas pero sí honra el equilibrio. Cuando ambos dan y reciben con consciencia, la relación se convierte en un santuario."
+        ]
+      },
+      {
+        "id": 12,
+        "texts": [
+          "Puede ser necesario hacer sacrificios por el amor o ver tu relación desde una perspectiva diferente.",
+          "La pausa en el romance puede traer claridad. No todo progreso es hacia adelante.",
+          "Soltar expectativas sobre cómo debería ser el amor puede abrir puertas inesperadas.",
+          "¿Y si miraras tu relación completamente al revés? Lo que consideras un problema podría ser un regalo disfrazado.",
+          "A veces el amor necesita una pausa — no porque algo esté mal, sino porque ambos necesitan espacio para ganar claridad.",
+          "El amor más profundo requiere soltar el control y las expectativas. Cuando dejas de forzar, descubres algo mucho más hermoso."
+        ]
+      },
+      {
+        "id": 13,
+        "texts": [
+          "Una relación puede estar terminando o transformándose profundamente. Acepta lo que debe cambiar.",
+          "El amor que muere puede renacer de otra forma. O el espacio que deja abre la puerta a un amor nuevo.",
+          "Los patrones viejos en el amor deben morir para que puedas amar de maneras más saludables.",
+          "El amor atraviesa un umbral místico: lo que no sobrevive a esta prueba nunca fue verdadero. Lo que permanece se vuelve inquebrantable.",
+          "Si una relación termina, no fue un fracaso — fue una lección. Recoge la sabiduría y abre tu corazón a lo que viene.",
+          "Este momento de cambio puede doler profundamente. Honra lo que fue, pero no te aferres. Tu corazón merece renacer."
+        ]
+      },
+      {
+        "id": 14,
+        "texts": [
+          "El equilibrio y la comunicación armoniosa fortalecen tu relación. Practica la paciencia.",
+          "El compromiso saludable no es sacrificio sino integración de necesidades mutuas.",
+          "El amor florece cuando hay espacio para ambos. Encuentra el equilibrio entre dar y recibir.",
+          "El amor verdadero es alquimia: dos elementos distintos que al unirse crean algo sagrado e irrepetible.",
+          "Revisa si das más de lo que recibes o viceversa. Una relación sana necesita reciprocidad práctica.",
+          "No necesitas ser perfecto en el amor. Busca el equilibrio con suavidad, aceptando los altibajos naturales."
+        ]
+      },
+      {
+        "id": 15,
+        "texts": [
+          "Examina patrones tóxicos o dependencias en tu relación. La pasión no debe confundirse con obsesión.",
+          "Las relaciones sanas requieren libertad, no control. Suelta lo que ata de manera poco saludable.",
+          "Enfrenta tus propios demonios antes de culpar al otro. La sanación empieza por uno mismo.",
+          "El amor que encadena no es amor sino posesión disfrazada. La verdadera unión nace cuando dos seres libres eligen estar juntos.",
+          "¿Tu relación te empodera o te limita? Sé honesto contigo mismo. El amor sano no requiere sacrificar tu identidad.",
+          "Si sientes que estás atrapado en un patrón dañino, mereces apoyo. No tienes que resolver esto solo."
+        ]
+      },
+      {
+        "id": 16,
+        "texts": [
+          "Una revelación puede sacudir tu relación. La verdad libera y permite reconstruir sobre bases honestas.",
+          "Las ilusiones sobre el amor se desmoronan. Lo que queda después de la tormenta es lo real.",
+          "A veces las relaciones deben derrumbarse para que ambos puedan crecer. No temas el cambio.",
+          "El amor que sobrevive a la torre es indestructible. Las ilusiones caen, pero la conexión genuina permanece como oro purificado.",
+          "Si una relación se tambalea, pregúntate: ¿se puede reconstruir con honestidad? Si sí, hazlo. Si no, suelta con dignidad.",
+          "Las revelaciones dolorosas en el amor no son el fin. Pueden ser el comienzo de algo más auténtico, si ambos están dispuestos."
+        ]
+      },
+      {
+        "id": 17,
+        "texts": [
+          "La esperanza regresa al amor. Nuevas posibilidades románticas o renovación de lo existente están en el aire.",
+          "El amor verdadero trae paz y serenidad, no drama constante. Busca conexiones que te eleven.",
+          "Tu luz atrae amor auténtico. Brilla sin disculparte y verás quién responde a tu resplandor.",
+          "El amor que mereces brilla como una estrella fija en el cielo. Confía en que la persona adecuada reconocerá tu luz.",
+          "Después de decepciones amorosas, es hora de sanar y renovar tu fe en el amor. No te cierres.",
+          "Tu corazón está listo para recibir amor genuino. Confía en el proceso y permítete ser vulnerable."
+        ]
+      },
+      {
+        "id": 18,
+        "texts": [
+          "Las emociones pueden estar confusas o los secretos nublar la relación. Busca claridad interior.",
+          "Los miedos subconscientes pueden afectar tu capacidad de amar. Enfréntalos con compasión.",
+          "La intuición sobre el amor puede ser más precisa que el análisis. Escucha lo que sientes.",
+          "Bajo la luna del amor, las sombras y los deseos se entremezclan. Distingue entre fantasía y conexión genuina.",
+          "Si algo no te encaja en tu relación, no lo ignores. Tu instinto rara vez se equivoca en el amor.",
+          "La confusión emocional es normal. No te presiones a tener todo claro. El amor también necesita tiempo para revelarse."
+        ]
+      },
+      {
+        "id": 19,
+        "texts": [
+          "El amor brilla con fuerza y claridad. Las relaciones florecen bajo esta luz cálida.",
+          "La alegría compartida fortalece los vínculos. Disfruta los momentos luminosos con tu pareja.",
+          "El romance florece con optimismo y diversión. Deja que el amor sea ligero y gozoso.",
+          "El amor bajo el sol es transparente, cálido y libre de sombras. Disfruta esta fase dorada de conexión auténtica.",
+          "Planea algo divertido con tu pareja o sal a conocer gente. La energía está a tu favor para el amor.",
+          "Permítete disfrutar del amor sin analizarlo demasiado. A veces la felicidad más pura es simplemente estar juntos."
+        ]
+      },
+      {
+        "id": 20,
+        "texts": [
+          "Las relaciones pasan por un juicio o renovación. Lo que sobrevive se fortalece.",
+          "El llamado al amor auténtico puede requerir cambios significativos. Responde con valentía.",
+          "El perdón en las relaciones libera el pasado y abre el futuro. Suelta los resentimientos.",
+          "El amor renace de sus cenizas cuando ambos responden al llamado de la autenticidad. Solo lo verdadero sobrevive al juicio.",
+          "Evalúa tu relación sin sentimentalismo: ¿te hace crecer? ¿Te sientes libre? Las respuestas honestas guían el camino.",
+          "Si cargas resentimientos en el amor, este es el momento de soltar. El perdón no es para el otro — es tu propia liberación."
+        ]
+      },
+      {
+        "id": 21,
+        "texts": [
+          "Las relaciones alcanzan plenitud y satisfacción. El amor maduro y completo es posible ahora.",
+          "El viaje del amor ha traído lecciones valiosas. Intégralas en una conexión más profunda.",
+          "El mundo del amor se abre ante ti. Has crecido lo suficiente para recibir lo que mereces.",
+          "El amor ha completado un gran ciclo de maduración. La unión que tienes o que viene es fruto de todo tu crecimiento interior.",
+          "Si buscas pareja, estás listo. Si ya la tienes, disfruta del nivel de conexión que los dos han construido.",
+          "El amor completo no significa perfecto. Significa integrado: con sus luces, sombras y todo lo compartido."
+        ]
+      },
+      {
+        "id": 22,
+        "texts": [
+          "Una nueva pasión enciende el romance. La atracción física y emocional arde brillante.",
+          "El fuego del amor nuevo trae emoción y aventura. Deja que la pasión te guíe.",
+          "La chispa romántica puede reavivarse o comenzar de nuevo. El deseo busca expresión.",
+          "El fuego de Eros prende con la fuerza de un nuevo amanecer. Esta pasión tiene raíces en lo más profundo de tu alma.",
+          "Si no tienes pareja, sal y conoce gente. Si la tienes, sorpréndela. La pasión necesita acción.",
+          "La emoción que sientes es hermosa. Permítete vivir este momento sin analizarlo demasiado."
+        ]
+      },
+      {
+        "id": 23,
+        "texts": [
+          "Las decisiones sobre el futuro de la relación requieren reflexión cuidadosa.",
+          "Planificar juntos hacia dónde quieren ir fortalece el vínculo romántico.",
+          "La exploración de nuevos territorios emocionales puede enriquecer el amor.",
+          "Dos almas contemplan juntas el horizonte del amor. La visión compartida del futuro es el lazo invisible que une corazones.",
+          "Habla con honestidad con tu pareja sobre hacia dónde va la relación. Los planes compartidos fortalecen la conexión.",
+          "Si no sabes qué quieres en el amor, está bien. Explora con honestidad y el camino se revelará."
+        ]
+      },
+      {
+        "id": 24,
+        "texts": [
+          "La relación está lista para expandirse a nuevos niveles. Es momento de planificar juntos el futuro.",
+          "Mirar hacia el horizonte juntos fortalece el compromiso a largo plazo.",
+          "El amor puede traer oportunidades inesperadas de crecimiento y expansión.",
+          "El amor expande sus velas hacia aguas más profundas. La aventura compartida fortalece la unión de las almas.",
+          "Planea algo con tu pareja: un viaje, un proyecto, una meta común. La expansión compartida fortalece el vínculo.",
+          "Ver crecer el amor da una alegría especial. Disfruta este momento de expansión en pareja."
+        ]
+      },
+      {
+        "id": 25,
+        "texts": [
+          "El amor encuentra un hogar seguro. La estabilidad y la armonía caracterizan la relación.",
+          "Las celebraciones románticas como bodas o aniversarios están favorecidas.",
+          "El compromiso y la vida en pareja traen alegría y plenitud.",
+          "El amor construye un hogar sagrado donde dos almas pueden florecer juntas. La celebración de la unión bendice todo lo que toca.",
+          "Celebra con tu pareja: un aniversario, un logro compartido o simplemente el hecho de estar juntos. Estos momentos crean recuerdos dorados.",
+          "La sensación de hogar que sientes con esa persona es un tesoro. Cuídala con actos cotidianos de amor."
+        ]
+      },
+      {
+        "id": 26,
+        "texts": [
+          "Los desacuerdos en la pareja pueden generar tensión. Comunica con respeto.",
+          "La competencia por atención puede crear conflictos. Equilibra tus necesidades y las del otro.",
+          "Los desafíos en el amor pueden fortalecer la relación si se manejan bien.",
+          "Las chispas del desacuerdo pueden encender el fuego de una comprensión más profunda. El amor madura a través de los desafíos.",
+          "Las parejas que discuten bien — con respeto y escucha — construyen relaciones más fuertes. Practica el desacuerdo constructivo.",
+          "Es normal que haya tensión en el amor. Lo que importa no es evitarla sino atravesarla juntos con cariño."
+        ]
+      },
+      {
+        "id": 27,
+        "texts": [
+          "El éxito en el amor trae reconocimiento. Tu relación puede ser admirada por otros.",
+          "La confianza en ti mismo atrae el amor. Brilla con tu luz natural.",
+          "Las victorias compartidas fortalecen el vínculo. Celebra los logros con tu pareja.",
+          "Tu amor triunfa como un estandarte que ondea orgulloso. La victoria romántica es dulce cuando se comparte con alma generosa.",
+          "Si tu relación atraviesa un buen momento, reconócelo y celébralo activamente. No des por sentado lo bueno.",
+          "Ver cómo el amor prospera es una de las mejores victorias. Comparte esa alegría con tu pareja."
+        ]
+      },
+      {
+        "id": 28,
+        "texts": [
+          "Defiende tu relación de influencias negativas externas. Protege lo que valoras.",
+          "La persistencia en el amor supera los desafíos temporales. No te rindas.",
+          "Mantén tu posición en los desacuerdos pero permanece abierto al diálogo.",
+          "El amor que vale la pena defender se fortalece en la batalla. Los lazos probados por el fuego se vuelven inquebrantables.",
+          "Si personas externas interfieren en tu relación, establece límites claros. Protege lo que es valioso para ti.",
+          "Defender tu relación no significa pelear — significa elegir activamente al otro cada día, sobre todo en los días difíciles."
+        ]
+      },
+      {
+        "id": 29,
+        "texts": [
+          "El romance puede acelerarse rápidamente. Disfruta la emoción pero mantén el equilibrio.",
+          "Las comunicaciones románticas fluyen. Es momento de expresar tus sentimientos.",
+          "La relación avanza con buen ritmo. Los obstáculos se superan rápidamente.",
+          "El amor vuela como una flecha hacia su destino. Los mensajes del corazón viajan a la velocidad de la luz.",
+          "Si sientes la conexión, exprésala ahora. No esperes al momento perfecto — la espontaneidad tiene su propia magia.",
+          "Es bonito sentir que el amor avanza con buen ritmo. Disfruta cada mensaje, cada gesto, cada paso adelante."
+        ]
+      },
+      {
+        "id": 30,
+        "texts": [
+          "La relación ha superado pruebas. La resistencia compartida fortalece el vínculo.",
+          "No te rindas en el amor aunque el camino haya sido difícil. La meta está cerca.",
+          "La perseverancia en resolver problemas de pareja puede traer la curación.",
+          "El amor que ha resistido nueve pruebas merece la corona de la persistencia. Lo que no destruye a un amor lo fortalece.",
+          "Si la relación ha sido difícil, pregúntate: ¿vale la pena seguir luchando? Si la respuesta es sí, da un paso más.",
+          "Aguantar juntos los momentos difíciles crea un vínculo que los tiempos fáciles no pueden igualar."
+        ]
+      },
+      {
+        "id": 31,
+        "texts": [
+          "Las responsabilidades pueden estar afectando la relación. Busca equilibrio.",
+          "Compartir las cargas con tu pareja fortalece el vínculo. No cargues solo.",
+          "El exceso de compromisos puede hacer que descuides el romance. Prioriza la conexión.",
+          "El amor se ahoga bajo el peso de las responsabilidades no compartidas. Hace falta tender un puente de ayuda mutua.",
+          "Habla con tu pareja sobre la distribución de responsabilidades. Las cargas compartidas pesan menos.",
+          "Si sientes que no tienes tiempo para el amor por las responsabilidades, es señal de que algo debe cambiar."
+        ]
+      },
+      {
+        "id": 32,
+        "texts": [
+          "Un nuevo interés romántico puede aparecer con energía fresca y emocionante.",
+          "El entusiasmo en el amor trae alegría y aventura. Disfruta el descubrimiento.",
+          "La exploración de nuevas formas de conectar enriquece la relación.",
+          "El amor joven trae la frescura de un amanecer que nunca envejece. Cada encuentro es un descubrimiento del otro.",
+          "Sorprende a tu pareja con algo inesperado, o sal a conocer gente nueva con mente abierta. La novedad reaviva la chispa.",
+          "La ilusión de conocer a alguien o redescubrir a tu pareja es una energía preciosa. Cuídala y disfrútala."
+        ]
+      },
+      {
+        "id": 33,
+        "texts": [
+          "La pasión arde brillante en el romance. La aventura amorosa llama.",
+          "El caballero apasionado puede representar un pretendiente o una nueva faceta tuya.",
+          "El romance necesita acción, no solo palabras. Demuestra tu amor con hechos.",
+          "El amor cabalga con la fuerza de un destino que no acepta tímidos. La pasión romántica exige audacia del corazón.",
+          "Organiza una cita sorpresa, declara tus sentimientos, da el primer paso. En el amor, los hechos dicen más que las palabras.",
+          "La pasión que sientes es hermosa y poderosa. Exprésala sin miedo — el amor necesita valentía."
+        ]
+      },
+      {
+        "id": 34,
+        "texts": [
+          "La confianza y el carisma atraen el amor. Brilla con tu luz natural.",
+          "La independencia dentro de la relación fortalece a ambos. Mantén tu identidad.",
+          "La calidez y la pasión equilibradas crean un romance vibrante.",
+          "La reina del amor no busca — atrae. Su confianza y calidez crean un campo magnético al que el amor genuino no puede resistirse.",
+          "Muéstrate tal como eres en el amor. La persona adecuada se enamorará de tu autenticidad, no de una versión recortada.",
+          "Tu capacidad de amar con fuerza y al mismo tiempo mantener tu independencia es extraordinaria. No renuncies a ella."
+        ]
+      },
+      {
+        "id": 35,
+        "texts": [
+          "El liderazgo en el amor significa proteger y elevar a tu pareja.",
+          "La visión compartida del futuro fortalece el compromiso romántico.",
+          "El honor en el amor significa mantener tus promesas y actuar con integridad.",
+          "El rey del amor protege y eleva a su amado con la nobleza de quien sabe que el verdadero poder está en el servicio.",
+          "Sé la persona que toma la iniciativa en construir el futuro de la relación. Lidera con actos, no solo con palabras.",
+          "El amor maduro requiere integridad: cumple tus promesas, sé constante y protege lo que valoras."
+        ]
+      },
+      {
+        "id": 36,
+        "texts": [
+          "El amor nuevo y puro llega a tu vida. Prepárate para el romance.",
+          "Los sentimientos profundos emergen en la relación existente. Cuida esta conexión.",
+          "La apertura emocional atrae el amor que mereces. Sé vulnerable.",
+          "El cáliz del amor nuevo rebosa con néctar divino. Esta copa se ofrece una vez — bébela con reverencia y alegría.",
+          "Déjate sorprender por el amor. No pongas condiciones previas — solo abre el corazón y mira quién responde.",
+          "El amor que se acerca merece ser recibido sin miedo. Tu corazón es más fuerte de lo que crees."
+        ]
+      },
+      {
+        "id": 37,
+        "texts": [
+          "La conexión romántica profunda está presente o en camino. El amor mutuo florece.",
+          "La asociación de almas trae plenitud. Esta relación tiene potencial especial.",
+          "El equilibrio entre dar y recibir amor fortalece el vínculo.",
+          "Dos corazones se encuentran en el punto exacto donde el destino tejió su encuentro. Esta unión tiene raíces más allá del tiempo.",
+          "Si sientes una conexión especial con alguien, invierte en ella. Las relaciones excepcionales necesitan atención excepcional.",
+          "El amor equilibrado y recíproco es un tesoro raro. Si lo tienes, cuídalo como se cuida lo más preciado."
+        ]
+      },
+      {
+        "id": 38,
+        "texts": [
+          "El amor se celebra en comunidad. Los amigos apoyan tu romance.",
+          "La alegría y la diversión fortalecen la relación. No todo tiene que ser serio.",
+          "Las conexiones románticas pueden surgir en contextos sociales alegres.",
+          "El amor flota en un mar de celebración. Los amigos bendicen la unión y la alegría colectiva nutre el romance.",
+          "Sal con amigos, celebra en pareja y deja que la diversión forme parte de la relación.",
+          "El amor no solo vive en la intimidad — también florece cuando se comparte la alegría con otros."
+        ]
+      },
+      {
+        "id": 39,
+        "texts": [
+          "El descontento romántico necesita examinarse. ¿Qué falta realmente?",
+          "La apatía en la relación puede ser señal de problemas más profundos.",
+          "Contempla qué tipo de amor realmente deseas y mereces.",
+          "El alma contempla el misterio del amor no reconocido. La copa ofrecida por lo divino espera ser vista.",
+          "Si tu relación se ha vuelto monótona, no significa que sea mala. Quizás necesitas cambiar la perspectiva, no la pareja.",
+          "Es normal sentir que el amor pierde brillo a veces. Date espacio para redescubrir qué hace latir tu corazón."
+        ]
+      },
+      {
+        "id": 40,
+        "texts": [
+          "El duelo por una relación o expectativa perdida necesita su tiempo.",
+          "No permitas que decepciones pasadas cierren tu corazón al amor futuro.",
+          "La curación de heridas románticas abre espacio para nuevo amor.",
+          "Las copas derramadas del amor pasado fertilizan el jardín donde florecerán nuevas conexiones sagradas.",
+          "Una ruptura o decepción amorosa no define tu futuro romántico. Es solo un capítulo, no la historia completa.",
+          "Trata con cariño a tu corazón herido. El amor que perdiste te enseñó algo valioso que llevarás contigo."
+        ]
+      },
+      {
+        "id": 41,
+        "texts": [
+          "Reencuentros con amores del pasado o conexiones nostálgicas son posibles.",
+          "La inocencia en el amor trae frescura a la relación. Juega y disfruta.",
+          "La generosidad emocional fortalece los vínculos románticos.",
+          "Los cálices del amor pasado brillan con luz dorada. Un reencuentro significativo puede traer sanación y nuevas posibilidades.",
+          "Lleva esa energía de «primera cita» a tu relación actual. La inocencia y la curiosidad pueden reavivar la chispa.",
+          "Los buenos recuerdos amorosos no son solo nostalgia; son prueba de que sabes amar y ser amado. Eso no se pierde."
+        ]
+      },
+      {
+        "id": 42,
+        "texts": [
+          "Las fantasías románticas pueden no coincidir con la realidad. Sé realista.",
+          "Múltiples opciones románticas pueden crear confusión. Escucha tu corazón.",
+          "La ilusión sobre un amor puede impedir ver la verdad. Abre los ojos.",
+          "Las copas del amor ilusorio brillan con promesas que el viento disuelve. Busca el amor que tiene raíces, no solo alas.",
+          "¿Estás enamorado de la persona real o de la idea que tienes de ella? Esa pregunta vale la pena hacérsela con honestidad.",
+          "Entiendo que es tentador idealizar el amor. Pero la conexión real, con sus imperfecciones, es mucho más satisfactoria que cualquier fantasía."
+        ]
+      },
+      {
+        "id": 43,
+        "texts": [
+          "Dejar una relación que ya no satisface puede ser necesario para tu crecimiento.",
+          "La búsqueda de un amor más profundo puede requerir soltar lo actual.",
+          "El viaje emocional interno puede alejarte temporalmente de las relaciones.",
+          "Las copas del amor pasado quedan atrás mientras el corazón peregrino busca la fuente de amor eterno. El viaje es necesario.",
+          "Si sientes tu relación vacía a pesar de tus esfuerzos, quizás es momento de preguntarte si es el lugar correcto para ti.",
+          "Soltar un amor que ya no crece no es fracaso. Es honrar lo que ambos merecen: algo que de verdad alimente a los dos."
+        ]
+      },
+      {
+        "id": 44,
+        "texts": [
+          "La satisfacción romántica es alta. Disfruta este período de plenitud amorosa.",
+          "Los deseos del corazón se manifiestan. El amor que anhelabas está aquí.",
+          "La abundancia emocional en la relación trae alegría y conexión profunda.",
+          "Las nueve copas del amor rebosan de néctar divino. El romance que soñaste se materializa en un abrazo real.",
+          "Si estás en una buena relación, deja de buscar problemas donde no los hay. Disfruta lo que tienes, es valioso.",
+          "El amor que tienes ahora merece ser celebrado cada día. No esperes a perderlo para valorarlo."
+        ]
+      },
+      {
+        "id": 45,
+        "texts": [
+          "El amor romántico alcanza plenitud en compromiso y familia. El sueño se cumple.",
+          "La relación evoluciona hacia formas más profundas de compromiso y felicidad.",
+          "La armonía en la pareja se refleja en todas las áreas de la vida.",
+          "Diez copas de amor eterno brillan en el altar del compromiso sagrado. El romance se transforma en hogar del alma.",
+          "El amor verdadero no siempre es apasionado; a veces es simplemente sentirse completamente seguro con alguien. Y eso es hermoso.",
+          "La relación que tienes es un regalo. Cuídala con la misma dedicación con la que la construiste."
+        ]
+      },
+      {
+        "id": 46,
+        "texts": [
+          "Un nuevo amor puede aparecer, trayendo frescura y emoción.",
+          "Los mensajes románticos o declaraciones de amor son posibles.",
+          "La apertura emocional juvenil atrae experiencias románticas nuevas.",
+          "El mensajero del amor se acerca con un cáliz lleno de promesas tiernas. Un nuevo romance o renovación emocional está en el horizonte.",
+          "Si alguien nuevo aparece en tu vida, date la oportunidad de conocerlo sin proyectar experiencias pasadas.",
+          "Esas mariposas en el estómago son reales. Permítete la ilusión de algo nuevo sin miedo."
+        ]
+      },
+      {
+        "id": 47,
+        "texts": [
+          "El romance caballeresco y apasionado entra en escena. Disfruta el cortejo.",
+          "Un admirador encantador puede aparecer, o tú puedes ser ese admirador.",
+          "Las proposiciones románticas significativas son posibles ahora.",
+          "El caballero del amor eterno se acerca portando la copa sagrada de la devoción. Un cortejo significativo está en el horizonte.",
+          "Disfruta esta fase de romance y cortejo. No la apresures; las mejores historias de amor se construyen con paciencia.",
+          "Si alguien se esfuerza por conquistarte, reconoce ese gesto. Y si eres tú quien siente algo, atrévete a dar el primer paso."
+        ]
+      },
+      {
+        "id": 48,
+        "texts": [
+          "El amor profundo y compasivo caracteriza tu experiencia romántica.",
+          "La intuición sobre las relaciones es muy aguda ahora. Confía en ella.",
+          "La sanación emocional en el amor puede ocurrir cuando abres el corazón.",
+          "La reina del amor incondicional bendice tu camino romántico con la profundidad del océano emocional. El amor que das regresa multiplicado.",
+          "Tu pareja necesita saber que te importa, no solo intuirlo. Exprésalo con palabras y acciones.",
+          "Tu capacidad de amar profundamente es un regalo para quien la recibe. Pero asegúrate de que te correspondan con la misma entrega."
+        ]
+      },
+      {
+        "id": 49,
+        "texts": [
+          "El amor maduro y equilibrado es posible. La sabiduría emocional guía la relación.",
+          "La capacidad de manejar emociones intensas fortalece el vínculo.",
+          "La compasión profunda caracteriza tu forma de amar.",
+          "El rey del amor sabio ofrece un cáliz de devoción madura y equilibrada. El romance se eleva cuando ambos gobiernan sus emociones con gracia.",
+          "El amor maduro no siempre es emocionante, pero es profundo y estable. Eso vale más que cualquier montaña rusa emocional.",
+          "Tu capacidad de estar emocionalmente presente para tu pareja, incluso en momentos difíciles, es la base de un amor duradero."
+        ]
+      },
+      {
+        "id": 50,
+        "texts": [
+          "La claridad sobre los sentimientos es posible ahora. La verdad en el amor prevalece.",
+          "Las comunicaciones claras y honestas fortalecen la relación.",
+          "Un nuevo entendimiento sobre el amor puede emerger. Escucha también a la razón.",
+          "La espada de la verdad amorosa atraviesa las ilusiones románticas para revelar el amor auténtico que permanece.",
+          "Di lo que sientes con claridad y respeto. Las conversaciones honestas, aunque difíciles, fortalecen cualquier relación.",
+          "A veces necesitas pensar con la cabeza en asuntos del corazón. No son enemigos; juntos toman mejores decisiones."
+        ]
+      },
+      {
+        "id": 51,
+        "texts": [
+          "La indecisión romántica puede crear tensión. Tarde o temprano tendrás que elegir.",
+          "La paz tensa en la relación no es sostenible. Enfrenta los problemas.",
+          "Sopesa las opciones amorosas con cuidado, pero no indefinidamente.",
+          "Las espadas del corazón dividido pesan igualmente en la balanza del amor. Solo tu verdad interior puede romper el equilibrio.",
+          "Si estás entre dos personas o dos decisiones románticas, recuerda que no elegir también es una elección con consecuencias.",
+          "La tensión que sientes en tu relación no se resolverá sola. Una conversación honesta, aunque difícil, es el primer paso."
+        ]
+      },
+      {
+        "id": 52,
+        "texts": [
+          "Un desengaño amoroso puede parecer el fin del mundo. Pero no lo es.",
+          "La traición en el amor deja heridas profundas. La sanación es posible pero requiere tiempo.",
+          "El dolor romántico actual es una etapa. El amor volverá de formas nuevas.",
+          "El corazón roto es el corazón que ha amado con todo su ser. Honra ese coraje.",
+          "Si una relación te causa dolor constante, mereces plantearte si de verdad te hace bien.",
+          "Tu corazón herido merece compasión, no juicio. Date tiempo para sanar antes de abrir nuevas puertas."
+        ]
+      },
+      {
+        "id": 53,
+        "texts": [
+          "Un período de reflexión sobre el amor puede ser beneficioso. No fuerces las cosas.",
+          "El descanso de la búsqueda romántica puede traer claridad sobre lo que realmente quieres.",
+          "La meditación sobre tus patrones amorosos puede revelar caminos más saludables.",
+          "En el retiro sagrado del corazón, los verdaderos deseos románticos se revelan sin el ruido del mundo.",
+          "Darte un respiro en la búsqueda del amor puede ayudarte a reconectar contigo mismo.",
+          "No te presiones con plazos románticos. Tu corazón sabe cuándo estará listo."
+        ]
+      },
+      {
+        "id": 54,
+        "texts": [
+          "Los conflictos en la pareja pueden descontrolarse. Busca la paz.",
+          "Ganar una discusión a costa de la relación no es ninguna victoria. Elige sabiamente.",
+          "La reconciliación después del conflicto es posible con humildad de ambos.",
+          "En la arena del amor, las espadas del orgullo hieren más que las del enemigo exterior.",
+          "Las peleas constantes erosionan el amor. Busca patrones de comunicación más sanos.",
+          "Ambos merecen sentirse escuchados. El conflicto puede resolverse con empatía y voluntad."
+        ]
+      },
+      {
+        "id": 55,
+        "texts": [
+          "La relación puede estar en transición hacia un lugar más saludable.",
+          "Dejar atrás patrones dolorosos en el amor trae alivio gradual.",
+          "El viaje hacia el amor sano puede requerir dejar atrás lo que no funcionó.",
+          "La barca del corazón navega hacia puertos de amor más serenos y verdaderos.",
+          "Salir de una relación tóxica o de patrones dañinos es un acto de amor propio.",
+          "La transición emocional lleva tiempo. No te apresures a entrar en algo nuevo hasta estar listo."
+        ]
+      },
+      {
+        "id": 56,
+        "texts": [
+          "El engaño o los secretos pueden estar afectando la relación. Busca la verdad.",
+          "La independencia excesiva puede crear distancia. Encuentra el equilibrio.",
+          "Las estrategias manipuladoras en el amor nunca funcionan a largo plazo.",
+          "En el jardín del amor, las espadas ocultas del secreto envenenan las raíces más profundas.",
+          "Los secretos en una relación crean distancia emocional. La honestidad fortalece los vínculos.",
+          "Si algo te incomoda en la relación, hablarlo es más sano que guardarlo. Mereces transparencia."
+        ]
+      },
+      {
+        "id": 57,
+        "texts": [
+          "Las restricciones en el amor pueden ser más mentales que reales. Libérate.",
+          "La sensación de estar atrapado en la relación te pide mirar hacia dentro.",
+          "Las creencias limitantes sobre el amor afectan tu experiencia. Cuestiónalas.",
+          "El corazón atado por las espadas del miedo puede liberarse cuando reconoce que las cadenas son de humo.",
+          "Tus creencias sobre lo que mereces en el amor pueden estar limitándote. Cuestiona esos patrones.",
+          "Mereces amor libre y auténtico. No dejes que miedos pasados dicten tu futuro romántico."
+        ]
+      },
+      {
+        "id": 58,
+        "texts": [
+          "Las preocupaciones sobre la relación pueden estar exageradas. Habla y compruébalo.",
+          "La ansiedad romántica puede necesitar atención. No la enfrentes solo.",
+          "Los miedos sobre el amor pueden no ser tan reales como parecen.",
+          "Las nueve espadas del miedo romántico tejen pesadillas que el amanecer del diálogo puede disipar.",
+          "Si la ansiedad sobre tu relación te quita el sueño, es momento de tener una conversación honesta.",
+          "Tus miedos sobre el amor son comprensibles, pero no tienen que definir tu realidad. Habla de ellos."
+        ]
+      },
+      {
+        "id": 59,
+        "texts": [
+          "El final de una relación o etapa puede resultar devastador. Pero sobrevivirás.",
+          "La traición profunda en el amor duele inmensamente. El tiempo sanará.",
+          "El renacimiento romántico viene después del final total. No pierdas la esperanza.",
+          "En el campo de las diez espadas románticas, el corazón roto germina las semillas del amor más auténtico.",
+          "Este final doloroso en el amor abre espacio para algo realmente mejor. Dale tiempo.",
+          "Tu corazón es más fuerte de lo que crees. Has sobrevivido esto y podrás amar de nuevo."
+        ]
+      },
+      {
+        "id": 60,
+        "texts": [
+          "Pueden surgir nuevas perspectivas sobre el amor. Mantente abierto.",
+          "Las comunicaciones románticas pueden traer información importante.",
+          "La curiosidad sobre el otro profundiza la conexión. Haz preguntas.",
+          "El mensajero del amor trae palabras frescas que iluminan rincones desconocidos del corazón.",
+          "Una conversación honesta puede revelar aspectos de tu pareja o de ti mismo que no conocías.",
+          "Acércate al amor con curiosidad sincera. Preguntar y escuchar fortalece cualquier relación."
+        ]
+      },
+      {
+        "id": 61,
+        "texts": [
+          "La comunicación directa sobre sentimientos puede ser necesaria. Sé valiente.",
+          "La prisa en el romance puede asustar al otro. Encuentra el ritmo adecuado.",
+          "La determinación en perseguir el amor es admirable pero respeta los límites.",
+          "El caballero del corazón cabalga con la verdad en los labios: el amor directo conquista murallas que la estrategia no puede.",
+          "Si tienes algo importante que decir a tu pareja, dilo. La honestidad directa puede profundizar la conexión.",
+          "Tu intensidad emocional es un regalo, pero asegúrate de que el otro pueda recibirla al ritmo adecuado."
+        ]
+      },
+      {
+        "id": 62,
+        "texts": [
+          "Ahora tienes claro lo que quieres en el amor. Comunícalo con honestidad.",
+          "La independencia dentro de la relación fortalece a ambos.",
+          "El dolor pasado no debe cerrar tu corazón al amor futuro.",
+          "La reina del amor claro ve más allá de las máscaras románticas: su corazón sabio elige con los ojos abiertos.",
+          "Sabes lo que quieres y lo que no en una relación. Esa claridad es un regalo para ti y tu pareja.",
+          "No tienes que protegerte tanto. Dejar entrar al amor no significa perder tu independencia."
+        ]
+      },
+      {
+        "id": 63,
+        "texts": [
+          "Ves el amor con claridad mental. Es buen momento para tomar decisiones.",
+          "El amor necesita corazón además de cabeza. No lo analices todo.",
+          "La justicia en el amor significa equidad y respeto mutuo.",
+          "El rey del amor claro gobierna su corazón con la espada de la verdad y el cetro de la compasión unidos.",
+          "Tu pareja necesita sentirse amada, no solo comprendida intelectualmente. Muestra más corazón.",
+          "El equilibrio entre razón y emoción en el amor crea relaciones profundas y duraderas."
+        ]
+      },
+      {
+        "id": 64,
+        "texts": [
+          "El amor puede manifestarse de formas tangibles. Las acciones hablan.",
+          "La estabilidad material puede beneficiar la relación. Construir algo en común refuerza el vínculo.",
+          "Las expresiones físicas del amor fortalecen el vínculo. Muestra tu cariño.",
+          "La moneda del amor toma forma en el mundo tangible: cada gesto concreto es una semilla de devoción plantada.",
+          "El amor se demuestra con acciones, no solo palabras. Busca formas tangibles de mostrar tu cariño.",
+          "Una nueva etapa de estabilidad y compromiso puede estar comenzando. Recíbela con el corazón abierto."
+        ]
+      },
+      {
+        "id": 65,
+        "texts": [
+          "El equilibrio entre el amor y otras responsabilidades necesita atención.",
+          "La flexibilidad en la relación ayuda a afrontar los cambios.",
+          "Manejar múltiples aspectos de la vida amorosa requiere adaptabilidad.",
+          "Las dos monedas del corazón piden equilibrio: entre dar y recibir, entre libertad y compromiso.",
+          "Tu relación necesita tiempo y atención. No dejes que otras responsabilidades la desplacen.",
+          "Comunicar tus necesidades de equilibrio a tu pareja fortalece la relación."
+        ]
+      },
+      {
+        "id": 66,
+        "texts": [
+          "La relación se construye entre los dos, como un equipo. Colabora con tu pareja.",
+          "La planificación del futuro en pareja fortalece el compromiso.",
+          "Las habilidades para la relación pueden aprenderse y mejorarse.",
+          "Los tres pilares del amor se alzan: comunicación, compromiso y crecimiento compartido forman el templo de la unión.",
+          "Planificar proyectos juntos como pareja fortalece la conexión y el sentido de propósito compartido.",
+          "Aprender juntos habilidades de comunicación puede transformar completamente la relación."
+        ]
+      },
+      {
+        "id": 67,
+        "texts": [
+          "La posesividad en el amor puede asfixiar. Da espacio para crecer.",
+          "La seguridad en la relación no viene del control sino de la confianza.",
+          "Aferrarse demasiado puede alejar lo que amas. Ama con las manos abiertas.",
+          "Las cuatro monedas del corazón posesivo sellan lo que debería fluir: el amor verdadero no se encierra, se libera.",
+          "La confianza en tu pareja es más valiosa que cualquier control. Practica el arte de soltar.",
+          "Tu pareja necesita libertad para elegirte cada día. Eso es más poderoso que cualquier control."
+        ]
+      },
+      {
+        "id": 68,
+        "texts": [
+          "Las dificultades pueden poner a prueba la relación. El apoyo mutuo es clave.",
+          "El aislamiento emocional aumenta el sufrimiento. Abre tu corazón.",
+          "El amor verdadero persiste a través de las dificultades materiales.",
+          "En el frío del invierno emocional, dos corazones juntos generan el calor que ninguna moneda puede comprar.",
+          "Las dificultades económicas pueden tensionar la relación. Comunícate abiertamente con tu pareja.",
+          "El amor que sobrevive tiempos difíciles se fortalece. Apoyarse sin culparse es la clave."
+        ]
+      },
+      {
+        "id": 69,
+        "texts": [
+          "El amor generoso fluye en ambas direcciones. Da y recibe libremente.",
+          "El equilibrio en el intercambio emocional fortalece la relación.",
+          "Compartir los recursos con tu pareja demuestra compromiso y confianza.",
+          "Las seis monedas del amor equilibrado crean el puente dorado entre dos corazones que dan y reciben sin medida.",
+          "Una relación sana tiene equilibrio en el dar y recibir. ¿Ambos están contribuyendo?",
+          "Tu generosidad emocional es un regalo. Asegúrate de que sea recíproca."
+        ]
+      },
+      {
+        "id": 70,
+        "texts": [
+          "Las relaciones necesitan tiempo para madurar. Sé paciente con el crecimiento.",
+          "Evalúa si la inversión en la relación está dando los frutos esperados.",
+          "El amor profundo crece lentamente. No esperes resultados instantáneos.",
+          "Las siete monedas del amor plantado crecen en el jardín de la paciencia: cada estación revela nuevos pétalos.",
+          "Las relaciones más fuertes se construyen con el tiempo. No te apresures a juzgar.",
+          "Si has invertido en la relación, date tiempo para ver los frutos. El amor profundo no se apresura."
+        ]
+      },
+      {
+        "id": 71,
+        "texts": [
+          "Trabajar en las habilidades relacionales mejora el amor. Practica y aprende.",
+          "La dedicación a la relación produce una conexión más profunda.",
+          "Los pequeños detalles de cuidado construyen un amor duradero.",
+          "Las ocho monedas del amor artesanal se pulen con cada gesto de cariño: la maestría romántica nace de la práctica diaria.",
+          "Los pequeños gestos de amor cotidianos construyen una relación extraordinaria con el tiempo.",
+          "Dedicar tiempo y atención a tu relación muestra cuánto la valoras. No dejes de hacerlo."
+        ]
+      },
+      {
+        "id": 72,
+        "texts": [
+          "La independencia personal fortalece las relaciones saludables.",
+          "El amor florece cuando no depende de la necesidad sino de la elección.",
+          "Compartir tu abundancia con quien amas enriquece a ambos.",
+          "Las nueve monedas del amor autosuficiente brillan: el corazón libre elige amar desde la plenitud, no desde la carencia.",
+          "Tu independencia te convierte en mejor pareja. Amas por elección, no por necesidad.",
+          "Compartir tu vida con alguien desde la abundancia personal crea la relación más hermosa."
+        ]
+      },
+      {
+        "id": 73,
+        "texts": [
+          "El amor que construye una familia y un hogar deja un legado.",
+          "Las tradiciones familiares en la pareja fortalecen el vínculo.",
+          "El compromiso a largo plazo crea seguridad generacional.",
+          "Las diez monedas del amor ancestral brillan en el altar familiar: cada generación añade una nueva luz al linaje.",
+          "Construir tradiciones propias como pareja crea un sentido de pertenencia y continuidad.",
+          "El amor que se transmite de generación en generación es el legado más hermoso."
+        ]
+      },
+      {
+        "id": 74,
+        "texts": [
+          "Aprender las habilidades del amor fortalece las relaciones.",
+          "Las nuevas oportunidades románticas pueden requerir un enfoque práctico.",
+          "El amor joven puede estar desarrollándose. Cuídalo con atención.",
+          "La moneda del joven corazón aprendiz brilla con la promesa del primer amor verdadero y maduro.",
+          "El amor también se aprende. Cada relación te enseña algo valioso sobre ti mismo.",
+          "Un nuevo comienzo romántico puede estar gestándose. Acéptalo con la frescura del aprendiz."
+        ]
+      },
+      {
+        "id": 75,
+        "texts": [
+          "La estabilidad y la confiabilidad fortalecen el amor. Sé constante.",
+          "El compromiso a largo plazo requiere trabajo constante. Invierte en la relación.",
+          "La paciencia en el amor construye vínculos duraderos.",
+          "El caballero del amor constante cabalga sin prisa pero sin pausa: su fidelidad es la moneda más valiosa del corazón.",
+          "La constancia en el amor es más valiosa que los grandes gestos esporádicos. Está presente cada día.",
+          "Tu fiabilidad como pareja crea la seguridad emocional que toda relación necesita."
+        ]
+      },
+      {
+        "id": 76,
+        "texts": [
+          "El amor se expresa a través del cuidado práctico y cotidiano.",
+          "La seguridad en la relación viene de la constancia y la generosidad.",
+          "Crea un hogar amoroso y acogedor para quienes amas.",
+          "La reina del amor terrenal teje con hilos de oro un nido donde el corazón encuentra su refugio más cálido.",
+          "Tu forma de amar a través de gestos prácticos y cuidado cotidiano es profundamente valiosa.",
+          "Crear un espacio seguro y acogedor para tu pareja es una de las expresiones más hermosas del amor."
+        ]
+      },
+      {
+        "id": 77,
+        "texts": [
+          "La estabilidad y la seguridad que aportas fortalecen el amor.",
+          "El compromiso práctico y confiable es la base de una relación duradera.",
+          "La generosidad material es expresión de amor cuando viene del corazón.",
+          "El rey del amor estable sostiene la corona del compromiso con manos firmes y corazón generoso.",
+          "Tu capacidad de proporcionar seguridad y estabilidad es un regalo para tu pareja.",
+          "El amor maduro y comprometido que ofreces es de los más valiosos. No lo subestimes."
+        ]
+      }
+    ]
+  },
+  "birthCard": {
+    "yearMin": 1900,
+    "copy": {
+      "form": {
+        "day": "Día",
+        "month": "Mes",
+        "year": "Año de nacimiento",
+        "submit": "Calcular mi carta"
+      },
+      "result": {
+        "overline": "Tus cartas de nacimiento",
+        "personality": "Carta de personalidad",
+        "soul": "Carta del alma",
+        "both": "Carta de personalidad y del alma",
+        "middle": "Carta de enlace",
+        "calc": "La cuenta",
+        "again": "Calcular otra fecha"
+      },
+      "how": [
+        "Suma el día, el mes y el año de tu nacimiento como números enteros. El 6 de mayo de 1969 da 6 + 5 + 1969 = 1980.",
+        "Suma las cifras de ese número. Si el resultado es mayor que 22, vuelve a sumar sus cifras. El número que queda es el de tu carta de personalidad entre los Arcanos Mayores del tarot Rider-Waite-Smith. El 22 corresponde a la carta El Loco, que en el mazo lleva el número 0.",
+        "Para la carta del alma, suma las cifras del número de la carta de personalidad hasta que quede una sola cifra. Si el primer resultado ya tiene una sola cifra, la carta de personalidad y la del alma son la misma.",
+        "Hay un caso especial: el 19 se convierte primero en 10 y luego en 1. Quien tiene el 19 tiene por eso tres cartas: El Sol, La Rueda de la Fortuna y El Mago.",
+        "Este método lo difundieron en los años ochenta las autoras estadounidenses Angeles Arrien y Mary K. Greer. A las cartas de nacimiento también se las llama cartas de vida."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "text": "Como carta de nacimiento sale del 22, el único resultado de dos cifras que no tiene número propio en el mazo. Describe a personas que prefieren ponerse en marcha antes que planear mucho, y a las que un final abierto asusta menos que uno ya decidido. Tu punto fuerte es la mirada sin prejuicios: preguntas lo que otros dan por resuelto. Lo que toca aprender es seguir adelante cuando se pasa el encanto del comienzo. La acompaña como carta del alma El Emperador, que recuerda que la libertad necesita un suelo donde aterrizar."
+      },
+      {
+        "id": 1,
+        "text": "Con las fechas de nacimiento actuales esta carta nunca es la de personalidad: es la carta del alma que acompaña a La Rueda de la Fortuna y a El Sol. Representa la capacidad de hacer algo con lo que hay: sobre la mesa están la vara, la copa, la espada y la moneda, y no falta nada. Como carta del alma pregunta menos por el talento que por el rumbo: ¿a qué le das tu atención? Quienes la tienen suelen aprender que las cosas surten efecto cuando la palabra y el acto coinciden. Su sombra es el deslumbramiento: lucirse sin querer decir nada."
+      },
+      {
+        "id": 2,
+        "text": "Es la carta de quienes primero escuchan y después hablan. Como carta de nacimiento describe una percepción fina de los ambientes y de lo que se calla. Necesitas retirarte para saber qué piensas, y las decisiones con prisa te sientan peor que las que han podido madurar. Lo que toca aprender es fiarte de lo que sabes y decirlo, en vez de guardártelo. Como carta del alma acompaña a La Justicia y a El Juicio, y a las dos les deja la misma pregunta: ¿qué dice la voz interior antes de juzgar?"
+      },
+      {
+        "id": 3,
+        "text": "Esta carta habla del crecimiento al que se le da tiempo. Como carta de nacimiento describe a personas que saben hacer prosperar las cosas: un proyecto, un jardín, una casa, otras personas. Percibes el mundo sobre todo por los sentidos y estás a gusto donde hay abundancia y belleza. Lo que toca aprender es la medida del cuidado: dar sin olvidarte de ti y soltar lo que ya ha crecido. Como carta del alma acompaña a El Colgado y a El Mundo y a las dos les aporta paciencia. Hay cosas que no se pueden acelerar, solo alimentar."
+      },
+      {
+        "id": 4,
+        "text": "Es la carta del orden que sostiene. Como carta de nacimiento describe a personas que asumen responsabilidades, crean estructuras y cumplen su palabra. Piensas en términos de quién se ocupa de qué y dónde están los límites, y con eso das seguridad a los demás, a veces más de la que piden. Lo que toca aprender es distinguir entre dirigir y controlar: la norma está para las personas y no al revés. Como carta del alma acompaña a La Muerte y a El Loco. A una le da fuerza para reconstruir después de un final; a la otra, un punto firme desde el que partir."
+      },
+      {
+        "id": 5,
+        "text": "Esta carta representa el saber que se transmite. Como carta de nacimiento describe a personas para quienes los valores, los rituales y la pertenencia son importantes, y a las que les gusta enseñar, acompañar o mediar. Preguntas para qué sirve una norma y te sientes en casa donde un grupo sostiene algo en común. Lo que toca aprender es examinar lo heredado en vez de aceptarlo o rechazarlo sin más, y dar con la convicción que queda cuando nadie mira. Como carta del alma acompaña a La Templanza y le da una vara interior para medir la mezcla justa."
+      },
+      {
+        "id": 6,
+        "text": "Esta carta trata menos del romance que de la elección. Como carta de nacimiento describe a personas que se entienden a sí mismas a través del vínculo: en la conversación, frente al otro, al sopesar dos posibilidades. Notas enseguida si algo va contigo y lo pasas mal cuando tienes que actuar contra tus valores. Lo que toca aprender es la decisión entera: decir sí y dejar ir de verdad lo que ese sí descarta. Como carta del alma acompaña a El Diablo, y ahí muestra que detrás de todo lazo que se ha vuelto una atadura hubo una elección libre."
+      },
+      {
+        "id": 7,
+        "text": "Es la carta de la dirección. Como carta de nacimiento describe a personas de voluntad fuerte que necesitan una meta y se inquietan cuando nada avanza. Las dos esfinges que tiran del carro miran hacia lados distintos, y tu arte consiste en mantener juntos impulsos contrarios sin acallar ninguno. Lo que toca aprender es que la velocidad no es lo mismo que el avance y que no toda resistencia es un adversario. Como carta del alma acompaña a La Torre y le da la capacidad de retomar el rumbo después de una ruptura."
+      },
+      {
+        "id": 8,
+        "text": "La carta muestra a una mujer que cierra con calma las fauces de un león, sin arma alguna. Como carta de nacimiento describe a personas cuya fuerza es silenciosa: paciencia, calidez, aguante. Sabes tratar con emociones intensas, las tuyas y las ajenas, sin aplastarlas. Lo que toca aprender es no domar la rabia y el deseo hasta que no quede nada, sino usarlos como impulso. Como carta del alma acompaña a La Estrella, porque la esperanza necesita constancia para ser algo más que un pensamiento agradable."
+      },
+      {
+        "id": 9,
+        "text": "La figura de esta carta lleva su propio farol. Como carta de nacimiento describe a personas que van al fondo de las cosas y necesitan distancia para hacerlo. Aprendes mejor a solas y a tu ritmo, y las respuestas superficiales rara vez te bastan. Muchas personas con esta carta acaban siendo consejeras muy buscadas precisamente porque no se imponen. Lo que toca aprender es usar el retiro como fuente y no como escondite, y compartir lo encontrado. Como carta del alma acompaña a La Luna y le presta una luz para los tramos confusos."
+      },
+      {
+        "id": 10,
+        "text": "Como carta de personalidad describe a personas que notan pronto los cambios y saben adaptarse a una situación nueva. Piensas en ciclos: lo que está arriba no se queda arriba y lo que está abajo no se queda abajo, y eso te mantiene más tranquilo que a otros cuando algo gira. Lo que toca aprender es distinguir lo que puedes influir de aquello con lo que solo cabe acompasarse. Tu carta del alma es entonces El Mago: donde la rueda trae el cambio, ella pregunta qué haces con él. En el trío del 19, esta carta queda además entre El Sol y El Mago."
+      },
+      {
+        "id": 11,
+        "text": "La figura sostiene una balanza y una espada: sopesar y decidir. Como carta de personalidad describe a personas con un sentido muy marcado de lo justo, que relacionan causa y consecuencia y responden de sus decisiones. Llevas mal lo que no cuadra y quieres saber cómo fue algo en realidad. Lo que toca aprender es ser justo sin volverte duro, también contigo. La carta del alma que la acompaña es La Sacerdotisa. Añade al juicio claro lo que no se puede demostrar y recuerda que lo no dicho también forma parte de la verdad."
+      },
+      {
+        "id": 12,
+        "text": "La figura cuelga por voluntad propia: tiene el rostro sereno y un halo alrededor de la cabeza. Como carta de personalidad describe a personas que ven las cosas de un modo distinto al de la mayoría y saben esperar a que una respuesta madure. A menudo encuentras la solución justo cuando dejas de forzarla. Lo que toca aprender es distinguir la entrega del estancamiento y no sacrificarte por los demás cuando hace falta un no claro. La carta del alma que la acompaña es La Emperatriz, que convierte la pausa en un tiempo en el que algo crece."
+      },
+      {
+        "id": 13,
+        "text": "En el tarot esta carta representa el final de una etapa, no la muerte física, y lo mismo vale para la carta de nacimiento. Como carta de personalidad describe a personas que conocen bien las transiciones: notas pronto cuándo algo se ha acabado y sabes soltar donde otros aún se aferran. Con frecuencia acompañas a otros en sus cambios. Lo que toca aprender es no cerrar antes de tiempo y despedir como es debido lo que termina. La carta del alma que la acompaña es El Emperador: una vez despejado el terreno, vuelve a construir y da al cambio una forma firme."
+      },
+      {
+        "id": 14,
+        "text": "La carta muestra a un ángel que trasvasa agua entre dos copas. Como carta de personalidad describe a personas que unen contrarios: haces de puente, mezclas y das con la dosis adecuada. Los extremos no van contigo, y alcanzas tus metas más por constancia que por golpes de fuerza. Lo que toca aprender es no confundir el equilibrio con el miedo al conflicto, porque a veces una mezcla necesita un ingrediente bien definido. La carta del alma que la acompaña es El Hierofante. Le da a tu sentido de la medida una convicción por la que guiarte."
+      },
+      {
+        "id": 15,
+        "text": "Esta carta pone nombre a aquello a lo que nos apegamos. Como carta de personalidad describe a personas con mucho apetito de vida, humor y una mirada precisa para el poder, el deseo y la dependencia, en sí mismas y en los demás. Los tabúes te impresionan poco y dices lo que suele callarse. Las cadenas de la imagen cuelgan flojas del cuello. Lo que toca aprender es reconocer qué te ata y decidir si lo quieres. La carta del alma que la acompaña es Los Enamorados, que recuerda que todo lazo sigue siendo una elección que se puede renovar o deshacer."
+      },
+      {
+        "id": 16,
+        "text": "La carta muestra el momento en que se derrumba algo insostenible. Como carta de personalidad describe a personas que soportan mal las falsas seguridades: dices la verdad incómoda y pones en movimiento situaciones atascadas, no siempre para alegría de todos. Las crisis te asustan menos que a otros porque sabes que después llega la claridad. Lo que toca aprender es no derribar lo que solo necesitaba un arreglo. La carta del alma que la acompaña es El Carro, que da a esa energía liberadora una dirección para que tras la sacudida empiece un camino."
+      },
+      {
+        "id": 17,
+        "text": "En el mazo esta carta viene después de la torre que cae: luego se vuelve a ver el cielo. Como carta de personalidad describe a personas que dan confianza a los demás sin maquillar nada. Tienes olfato para lo que sería posible y sigues fiel a tus ideales incluso en épocas grises. La mujer de la imagen vierte agua en la tierra y en el estanque, porque dar y reponer van juntos. Lo que toca aprender es convertir la visión en un primer paso. Ahí ayuda la carta del alma La Fuerza, con paciencia y aguante."
+      },
+      {
+        "id": 18,
+        "text": "La luz de esta carta alumbra solo a medias: se ven los contornos, no los detalles. Como carta de personalidad describe a personas con mucha imaginación, sueños vívidos y una gran sensibilidad para los ambientes. Percibes lo que hay bajo la superficie y a menudo tienes talento creativo o don de gentes. Lo que toca aprender es separar la intuición del temor, porque no todo sentimiento es un hecho. En eso ayuda la carta del alma El Ermitaño. Representa una luz propia con la que compruebas paso a paso qué hay de verdad."
+      },
+      {
+        "id": 19,
+        "text": "Es la única carta de personalidad con dos acompañantes: el 19 se vuelve 10 y el 10 se vuelve 1. Describe a personas que irradian calidez, a las que les gusta dejarse ver y que contagian su alegría de vivir. Sales al mundo con franqueza y muestras lo que sabes hacer. Lo que toca aprender es aceptar también los días en que no brillas y dejar que otros brillen a tu lado. La carta La Rueda de la Fortuna aporta la certeza de que todo va por fases. La carta del alma El Mago pregunta hacia dónde quieres dirigir tu energía."
+      },
+      {
+        "id": 20,
+        "text": "En la imagen, unas personas se levantan porque las llaman. Como carta de personalidad describe a quienes revisan su vida una y otra vez y son capaces de un nuevo comienzo que es más que un cambio de lugar. Sabes hacer balance, perdonar y cerrar a conciencia una etapa antigua. A menudo sientes con claridad a qué te sientes llamado. Lo que toca aprender es juzgarte a ti y a los demás con suavidad y no esperar la gran llamada. La carta del alma La Sacerdotisa te ayuda a oír esa llamada en voz baja y desde dentro."
+      },
+      {
+        "id": 21,
+        "text": "Con esta carta terminan los Arcanos Mayores: se cierra un círculo. Como carta de personalidad describe a personas que tienen presente el conjunto, llevan las cosas hasta el final y se mueven con soltura en muchos ambientes. Unes lo que va junto y quedas en paz cuando algo sale redondo. Lo que toca aprender viene después del cierre: no quedarte en lo acabado, sino empezar el círculo siguiente y tolerar lo que está a medias. La carta del alma La Emperatriz se encarga de que el gusto por crecer pese más que el resultado terminado."
+      }
+    ]
+  },
+  "yearCard": {
+    "copy": {
+      "form": {
+        "day": "Día",
+        "month": "Mes",
+        "year": "Año",
+        "submit": "Calcular carta del año"
+      },
+      "result": "Tu carta del año {year}",
+      "again": "Calcular para otra persona",
+      "universalTitle": "La carta del año {year}: {card}",
+      "universalText": "Al margen de los cumpleaños, cada año tiene también su propia carta: basta con sumar las cifras del año. Para {year} el resultado es {card}. Describe el ambiente que todos compartimos, mientras que tu carta del año personal muestra cómo lo vives tú.",
+      "how": [
+        "Suma tu cumpleaños (día y mes) al número del año que te interesa. Tu año de nacimiento no cuenta.",
+        "Suma las cifras del resultado y repite hasta que el número sea 22 o menor. Ese número corresponde a un Arcano Mayor del tarot Rider-Waite-Smith; el 22 representa a El Loco (0)."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "theme": "Un año de comienzos: probar cosas nuevas sin saberlo todo de antemano."
+      },
+      {
+        "id": 1,
+        "theme": "Un año para pasar a la acción: tienes más herramientas de las que crees; ahora toca usarlas."
+      },
+      {
+        "id": 2,
+        "theme": "Un año de comprensión silenciosa: intuición, recogimiento y lo que se dice entre líneas."
+      },
+      {
+        "id": 3,
+        "theme": "Un año de crecimiento: abundancia, creatividad y cuidado de ti y de los demás."
+      },
+      {
+        "id": 4,
+        "theme": "Un año de estructura: decisiones claras, responsabilidad y una base estable."
+      },
+      {
+        "id": 5,
+        "theme": "Un año de aprendizaje: revisar valores, profundizar conocimientos, encontrar buenos maestros… o serlo."
+      },
+      {
+        "id": 6,
+        "theme": "Un año de elecciones: relaciones y decisiones con las que te comprometes de todo corazón."
+      },
+      {
+        "id": 7,
+        "theme": "Un año de rumbo: perseguir metas y unir las fuerzas que tiran en direcciones distintas."
+      },
+      {
+        "id": 8,
+        "theme": "Un año de fuerza interior: paciencia, valor y tratarte con cariño."
+      },
+      {
+        "id": 9,
+        "theme": "Un año de introspección: menos ruido y más claridad sobre lo que de verdad te importa."
+      },
+      {
+        "id": 10,
+        "theme": "Un año de puntos de inflexión: unos ciclos se cierran y otros empiezan; la flexibilidad ayuda."
+      },
+      {
+        "id": 11,
+        "theme": "Un año de equilibrio: honestidad, decisiones justas y las consecuencias de tus propios actos."
+      },
+      {
+        "id": 12,
+        "theme": "Un año de cambio de perspectiva: detenerte, soltar y ver las cosas de otra manera."
+      },
+      {
+        "id": 13,
+        "theme": "Un año de transformación: despedirte de lo viejo para dejar espacio a lo nuevo."
+      },
+      {
+        "id": 14,
+        "theme": "Un año de moderación: encontrar la medida justa y unir los opuestos con paciencia."
+      },
+      {
+        "id": 15,
+        "theme": "Un año de sinceridad contigo: reconocer los patrones que te atan y aflojarlos."
+      },
+      {
+        "id": 16,
+        "theme": "Un año de sacudidas: lo que no se sostiene sale a la luz y deja sitio a lo auténtico."
+      },
+      {
+        "id": 17,
+        "theme": "Un año de esperanza: sanación, confianza y una meta que te guía."
+      },
+      {
+        "id": 18,
+        "theme": "Un año de sueños e intuiciones: convivir con la incertidumbre y dar espacio a lo que sientes."
+      },
+      {
+        "id": 19,
+        "theme": "Un año de alegría de vivir: claridad, éxito y una calidez que puedes compartir."
+      },
+      {
+        "id": 20,
+        "theme": "Un año de despertar: hacer balance y seguir una llamada interior."
+      },
+      {
+        "id": 21,
+        "theme": "Un año de cierre: un capítulo se completa y ves todo el camino que has recorrido."
+      }
+    ]
+  }
+}

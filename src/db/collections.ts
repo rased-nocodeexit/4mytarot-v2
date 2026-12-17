@@ -66,6 +66,8 @@ export interface Collections {
   }
   /** Phones of the mobile apps for push notifications (src/features/push). */
   pushDevices: PushDevice
+  /** Sign in with Apple refresh tokens (encrypted), only to revoke them on account deletion (src/server/auth/appleTokens.ts). */
+  appleTokens: import('@/server/auth/appleTokens').AppleTokenDoc
   /** Processed RevenueCat webhook events (_id = event id), so a redelivery is a no-op. */
   revenuecatEvents: { _id: string; type: string; receivedAt: Date }
   authTokens: { _id: string; userId: import('mongodb').ObjectId; type: string; codeHash: string | null; attempts: number; createdAt: Date; expiresAt: Date }
@@ -201,6 +203,7 @@ export const INDEXES: { [K in CollectionName]: IndexDescription[] } = {
   pushDevices: [{ key: { expoPushToken: 1 }, unique: true }, { key: { userId: 1, updatedAt: -1 } }, { key: { timeZone: 1, dailyCardTime: 1 } }],
   // Event ids are only needed while RevenueCat may still redeliver (it retries for days).
   revenuecatEvents: [{ key: { receivedAt: 1 }, expireAfterSeconds: 90 * 24 * 3600 }],
+  appleTokens: [{ key: { userId: 1 } }],
   jobLocks: [],
   jobRuns: [{ key: { job: 1, startedAt: -1 } }],
   adminAudit: [{ key: { at: -1 } }, { key: { actorId: 1, at: -1 } }, { key: { action: 1, at: -1 } }, { key: { ok: 1, at: -1 } }],

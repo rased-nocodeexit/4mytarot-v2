@@ -35,6 +35,50 @@ function googleIosUrlScheme(): string | undefined {
 }
 const googleScheme = googleIosUrlScheme();
 
+/** One collected data type of the privacy manifest: always linked to the account, never tracking. */
+const collected = (type: string, purposes: string[]) => ({
+  NSPrivacyCollectedDataType: `NSPrivacyCollectedDataType${type}`,
+  NSPrivacyCollectedDataTypeLinked: true,
+  NSPrivacyCollectedDataTypeTracking: false,
+  NSPrivacyCollectedDataTypePurposes: purposes.map((p) => `NSPrivacyCollectedDataTypePurpose${p}`),
+});
+
+/**
+ * iOS privacy manifest (PrivacyInfo.xcprivacy of the app target).
+ *
+ * Required-reason APIs: Expo modules and React Native ship their own PrivacyInfo files, but Apple
+ * does not reliably read them from static CocoaPods libraries (Expo docs, "Privacy manifests"),
+ * so the app repeats every reason those libraries declare (checked in mobile/node_modules/*\/ios/
+ * PrivacyInfo.xcprivacy, SDK 58): UserDefaults CA92.1 (React Native, expo-constants,
+ * expo-localization, expo-notifications, expo-system-ui, expo-eas-client); file timestamps
+ * C617.1 (React Native, AsyncStorage, expo-application), 0A2A.1 / 3B52.1 (expo-file-system);
+ * system boot time 35F9.1 (React Native timing, expo-device); disk space E174.1 / 85F4.1
+ * (expo-file-system). Our own JS uses none directly beyond AsyncStorage / SecureStore (Keychain,
+ * no required reason). Re-check after adding a native library, and compare with Xcode's
+ * "Generate Privacy Report" of the release archive.
+ *
+ * Collected data: the same types and purposes as the App Store privacy label
+ * (docs/app/store/privacy-apple.md). No tracking, no tracking domains.
+ */
+const PRIVACY_MANIFEST = {
+  NSPrivacyTracking: false,
+  NSPrivacyTrackingDomains: [] as string[],
+  NSPrivacyAccessedAPITypes: [
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryUserDefaults', NSPrivacyAccessedAPITypeReasons: ['CA92.1'] },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryFileTimestamp', NSPrivacyAccessedAPITypeReasons: ['C617.1', '0A2A.1', '3B52.1'] },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategorySystemBootTime', NSPrivacyAccessedAPITypeReasons: ['35F9.1'] },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryDiskSpace', NSPrivacyAccessedAPITypeReasons: ['E174.1', '85F4.1'] },
+  ],
+  NSPrivacyCollectedDataTypes: [
+    collected('EmailAddress', ['AppFunctionality']),
+    collected('Name', ['AppFunctionality']),
+    collected('OtherUserContent', ['AppFunctionality']),
+    collected('UserID', ['AppFunctionality', 'Analytics']),
+    collected('DeviceID', ['AppFunctionality']),
+    collected('PurchaseHistory', ['AppFunctionality', 'Analytics']),
+  ],
+};
+
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: '4mytarot',
@@ -59,6 +103,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     usesAppleSignIn: true,
     config: { usesNonExemptEncryption: false },
     infoPlist: { CFBundleAllowMixedLocalizations: true },
+    privacyManifests: PRIVACY_MANIFEST,
   },
   android: {
     package: ANDROID_PACKAGE,
