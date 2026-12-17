@@ -1,28 +1,32 @@
-import { Ionicons } from '@expo/vector-icons';
-import * as WebBrowser from 'expo-web-browser';
-import { Linking, Pressable, StyleSheet, View } from 'react-native';
+import { router } from 'expo-router';
+import { Pressable, View } from 'react-native';
 
-import { legalUrl } from '@/i18n/links';
+import { haptics } from '@/lib/haptics';
 import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
+import { Icon } from '@/ui/Icon';
 import { AppText } from '@/ui/Text';
-import { colors, HIT, space } from '@/ui/theme';
+import { makeStyles, useTheme } from '@/ui/ThemeProvider';
+import { HIT, space } from '@/ui/theme';
 
 /** The four facts of the consent: what is sent, to whom, no advertising, can be turned off. */
 export function AiConsentFacts() {
-  const { lang, t } = useSettings();
+  const { t } = useSettings();
+  const styles = useStyles();
+  const { colors } = useTheme();
   const facts = [
     { icon: 'document-text-outline', text: t('consent.what') },
     { icon: 'server-outline', text: t('consent.who') },
     { icon: 'ban-outline', text: t('consent.noAds') },
     { icon: 'toggle-outline', text: t('consent.withdraw') },
   ] as const;
-  const privacy = legalUrl(lang, 'privacy');
   return (
     <View style={styles.facts}>
       {facts.map((f) => (
         <View key={f.icon} style={styles.fact}>
-          <Ionicons name={f.icon} size={20} color={colors.accent} style={styles.icon} importantForAccessibility="no" />
+          <View style={styles.icon}>
+            <Icon name={f.icon} size={20} />
+          </View>
           <AppText variant="small" style={styles.factText}>
             {f.text}
           </AppText>
@@ -31,13 +35,16 @@ export function AiConsentFacts() {
       <Pressable
         accessibilityRole="link"
         accessibilityLabel={t('consent.privacyLink')}
-        onPress={() => WebBrowser.openBrowserAsync(privacy).catch(() => Linking.openURL(privacy))}
+        onPress={() => {
+          haptics.tap();
+          router.push('/legal/privacy');
+        }}
         style={({ pressed }) => [styles.link, pressed && styles.pressed]}
       >
         <AppText variant="small" style={styles.linkText}>
           {t('consent.privacyLink')}
         </AppText>
-        <Ionicons name="open-outline" size={16} color={colors.link} importantForAccessibility="no" />
+        <Icon name="chevron-forward" size={16} color={colors.link} />
       </Pressable>
     </View>
   );
@@ -49,6 +56,7 @@ export function AiConsentFacts() {
  */
 export function AiConsentNotice({ onAgree, onDecline, busy }: { onAgree: () => void; onDecline: () => void; busy?: boolean }) {
   const { t } = useSettings();
+  const styles = useStyles();
   return (
     <View style={styles.notice} accessibilityLiveRegion="polite">
       <AppText variant="bodyStrong" accessibilityRole="header">
@@ -62,13 +70,13 @@ export function AiConsentNotice({ onAgree, onDecline, busy }: { onAgree: () => v
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   notice: { gap: space.md },
   facts: { gap: space.sm },
   fact: { flexDirection: 'row', gap: space.sm, alignItems: 'flex-start' },
   icon: { marginTop: 1 },
   factText: { flex: 1 },
   link: { flexDirection: 'row', alignItems: 'center', gap: space.xs, minHeight: HIT },
-  linkText: { color: colors.link, textDecorationLine: 'underline' },
+  linkText: { color: c.link, textDecorationLine: 'underline' },
   pressed: { opacity: 0.7 },
-});
+}));
