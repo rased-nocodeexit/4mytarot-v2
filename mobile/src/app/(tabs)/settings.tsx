@@ -14,6 +14,7 @@ import { ensurePermission, permissionState } from '@/notifications/reminder';
 import { purchases } from '@/purchases/client';
 import { useAiConsent } from '@/state/aiConsent';
 import { useAuth } from '@/state/auth';
+import { useBirth } from '@/state/birth';
 import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
@@ -32,6 +33,7 @@ export default function Settings() {
   const [lastTime, setLastTime] = useState(settings.reminderTime ?? DEFAULT_REMINDER_TIME);
   const [signingOut, setSigningOut] = useState(false);
   const { consent, setConsent } = useAiConsent();
+  const { birth, sign } = useBirth();
   const reminderOn = settings.reminderTime !== null;
 
   // The reminder is on but notifications were turned off in the system settings: explain it.
@@ -131,6 +133,11 @@ export default function Settings() {
           <AiConsentFacts />
         </Section>
       )}
+
+      <Section title={t('birth.settingsRow')}>
+        <AppText>{birth.date ? `${new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${birth.date}T12:00:00Z`))}${sign ? ` · ${t(`signNames.${sign}`)}` : ''}` : t('birth.settingsNone')}</AppText>
+        <Button kind="secondary" label={t('birth.title')} onPress={() => router.push('/profile/birth')} />
+      </Section>
 
       <Section title={t('settings.language')}>
         <View style={styles.chips}>

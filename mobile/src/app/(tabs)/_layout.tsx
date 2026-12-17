@@ -35,7 +35,7 @@ export default function TabsLayout() {
     >
       <Tabs.Screen name="index" options={{ title: t('tabs.today'), tabBarIcon: icon('sunny', 'sunny-outline') }} />
       <Tabs.Screen name="draw" options={{ title: t('tabs.draw'), tabBarIcon: icon('layers', 'layers-outline') }} />
-      <Tabs.Screen name="spreads" options={{ title: t('tabs.spreads'), tabBarIcon: icon('grid', 'grid-outline') }} />
+      <Tabs.Screen name="explore" options={{ title: t('tabs.explore'), tabBarIcon: icon('compass', 'compass-outline') }} />
       <Tabs.Screen name="journal" options={{ title: t('tabs.journal'), tabBarIcon: icon('book', 'book-outline') }} />
       <Tabs.Screen name="settings" options={{ title: t('tabs.settings'), tabBarIcon: icon('settings', 'settings-outline') }} />
     </Tabs>

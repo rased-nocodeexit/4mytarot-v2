@@ -48,7 +48,7 @@ App Store "What's New" is not shown for an app's first version, so the release n
    - **Sign in with Apple tokens:** on Apple sign-in a refresh token is stored encrypted, only to revoke it at Apple when the account is deleted.
    - **RevenueCat:** purchases in the app, app user id = account id, purchase history; deleted with the account (when the server key is set).
    - **Expo push service** (push token, language, time zone, reminder time) and **storage on the device** (signed-out journal, settings, the consent decision).
-   - The app's **astrology features** (birth date, optional time and place for the sign and ascendant) once they ship (milestone 3).
+   - The app's **astrology features** (milestone 3): birth date, optional time and place saved in the account's astro profile when signed in (on the device otherwise); for the rising sign the typed place name goes from the phone to OpenStreetMap Nominatim (as on the website) and date, time and coordinates go to our server only for the calculation (not stored); horoscopes, moon calendar and lexicon are fetched without an account.
 8. **Gemini on a paid tier.** If the API key is on the free tier, Google may use the questions to improve its products, and Play's Data safety must then declare *sharing* (`data-safety-google.md`).
 9. **Terms / EULA.** Confirm the website Terms (minimum age 18, §3.1) apply to the app and cover App Store / Google Play subscriptions; otherwise use Apple's standard EULA. The descriptions link the Terms as "Terms of use", which Apple requires for auto-renewable subscriptions.
 10. **Age:** accept the 18+ override and Play target audience 18+ (`age-rating.md`), and decide about an 18+ confirmation in onboarding and the US age-signal laws.

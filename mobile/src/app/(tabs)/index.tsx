@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 
+import { TodayAstro } from '@/features/astro/TodayAstro';
 import { useCardText } from '@/features/cardText';
 import { haptics } from '@/lib/haptics';
 import { localDay, todaysCard } from '@/lib/daily';
@@ -128,6 +129,8 @@ export default function Today() {
           <Button label={t('today.layReading')} kind="secondary" onPress={() => router.navigate('/draw')} />
         </>
       )}
+
+      <TodayAstro />
     </Screen>
   );
 }

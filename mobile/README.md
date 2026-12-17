@@ -143,7 +143,7 @@ client id are set. Apple sign-in is always offered on iOS (rule 4.8).
 
 ## How it is put together
 
-- `src/app/` routes (expo-router): onboarding, tabs (today, draw, spreads, journal, settings),
+- `src/app/` routes (expo-router): onboarding, tabs (today, draw, explore, journal, settings),
   `draw/[spread]` (the ritual), `reading/[id]`, `account/*`, `daily-card` (deep link).
 - `src/content/` the card and spread texts. `assets/content/<lang>.json` is the offline
   snapshot written by `npm run app:content` in the repository root (same shape as
@@ -204,9 +204,39 @@ client id are set. Apple sign-in is always offered on iOS (rule 4.8).
 - Store texts, privacy answers, review notes and screenshot plan: `docs/app/store/`
   (open items marked TODO(client) there).
 
+## Astrology, tools, lexicon, insights (milestone 3)
+
+**Navigation (five tabs):** Today · Draw · Explore · Journal · Settings. *Draw* holds the quick
+tools (yes/no, love tarot) and all spreads with the category filter (the former Spreads tab;
+`4mytarot://spreads` opens it). *Explore* gathers the sign, horoscopes, Moon, signs, ascendant,
+the card tools, the lexicon and the insights.
+
+| Screen | Route / deep link | Data | Offline |
+|---|---|---|---|
+| Today: Moon + sign teaser | `/` | moon month, day horoscope | Moon computed on the device (`src/lib/astro.ts`), teaser from the last copy |
+| Horoscope (today … year, sign picker) | `/horoscope/<sign>`, `fourmytarot://horoscope/leo` | `GET /api/app/v1/horoscope` | last copy per sign and period, with its time |
+| Zodiac signs | `/signs` | `GET /api/app/v1/signs` | after the first visit (kept a week) |
+| Moon calendar (grid, main phases, days, retrogrades) | `/moon`, `fourmytarot://moon` | `GET /api/app/v1/moon` | months visited before; otherwise today's Moon computed |
+| Rising sign | `/ascendant` | Nominatim (place, on the device) + `GET /api/app/v1/astro/ascendant` | needs a connection (says so) |
+| Yes/No, Love tarot, Birth card, Year card | `/tools/*` | `assets/content/tools-<lang>.json` (+ newer copy from `/tools/<lang>`) | fully offline |
+| Card lexicon (search, suit filter) | `/lexicon`, `/card/<0–77>`, `fourmytarot://card/16` | card content; long text `GET /api/app/v1/lexicon` | short texts always, long text after one online visit |
+| Insights (month, bars, streak) | `/insights` | signed in: `GET /api/app/v1/insights`; otherwise computed from the device's readings and daily cards (`src/lib/insights.ts`) | device computation |
+| Birth data | `/profile/birth` | signed in: the account's astro profile (`PATCH /api/me/astro`, shared with the website); signed out: the device | yes |
+
+- Online data goes through `src/lib/remote.ts` (`useRemote`): the last answer per key is kept in
+  AsyncStorage, shown at once and refreshed when stale.
+- Birth card and year card are calculated on the device (`src/lib/tarotNumbers.ts`, the
+  website's method; the documented test vectors are in `m3logic.test.ts`).
+- Place search: OpenStreetMap Nominatim with an app User-Agent, only when the user taps "Find
+  place", at most one request per second; only the place name is sent. The time zone is the
+  device's, with one-tap choices and a free field (checked with `Intl`); the server says when
+  the zone does not fit the place.
+- Personal AI interpretation: a consent notice before the first one (what is sent, to whom, no
+  advertising, can be turned off), stored per device and account, withdrawable in Settings
+  (`src/lib/aiConsent.ts`, `src/features/AiConsentNotice.tsx`).
+
 ## Later
 
-- Astrology linked to readings (sun / moon sign in the profile and in the interpretation).
-- Consent screen before the personal interpretation sends the question to the AI provider
-  (App Review 5.1.2(i), see `docs/app/store/README.md`), and before any analytics SDK (none today).
-- New Year spread and the single-purpose tools (yes/no, love tarot, year card) in the app.
+- Astrology in the interpretation itself (sun / moon sign passed to the personal reading).
+- Analytics consent, should an analytics SDK ever be added (none today).
+- New Year spread; Chinese signs and the compatibility check in the app.

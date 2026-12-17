@@ -3,6 +3,7 @@ import NetInfo from '@react-native-community/netinfo';
 import { API_BASE } from '@/config';
 import type { Lang } from '@/content/types';
 
+import type { AscendantResult, Horoscope, InsightsResponse, LexiconEntry, MoonMonth, Period, SignsBundle, ToolsBundle } from './astroTypes';
 import { createApiClient } from './client';
 import { getToken, setToken } from './token';
 import type {
@@ -83,6 +84,24 @@ export const api = {
   // A premium spread opened with a single-reading credit (the server uses the credit up once per key).
   unlockReading: (body: UnlockBody) => json<UnlockResponse>('/api/readings/unlock', 'POST', body),
   recordDailyCard: (cardId: number, reversed: boolean) => json<unknown>('/api/journal/daily-card', 'POST', { cardId, reversed }),
+
+  // Profile: birth data (website endpoint; null clears a field).
+  updateBirth: (birth: { date: string | null; time: string | null; place: string | null }) => json<{ ok: true }>('/api/me/astro', 'PATCH', { birth }),
+
+  // Astrology, moon, tools, lexicon, insights (milestone 3; public unless noted).
+  horoscope: (lang: Lang, sign: string, period: Period) =>
+    client.request<Horoscope>(`/api/app/v1/horoscope/${lang}/${encodeURIComponent(sign)}?period=${period}`, { auth: false }),
+  signs: (lang: Lang) => client.request<SignsBundle>(`/api/app/v1/signs/${lang}`, { auth: false }),
+  ascendant: (q: { date: string; time: string; tz: string; lat: number; lon: number; lang: Lang }) =>
+    client.request<AscendantResult>(
+      `/api/app/v1/astro/ascendant?${new URLSearchParams({ date: q.date, time: q.time, tz: q.tz, lat: String(q.lat), lon: String(q.lon), lang: q.lang }).toString()}`,
+      { auth: false },
+    ),
+  moon: (lang: Lang, year: number, month: number) => client.request<MoonMonth>(`/api/app/v1/moon/${lang}?year=${year}&month=${month}`, { auth: false }),
+  tools: (lang: Lang) => client.request<ToolsBundle>(`/api/app/v1/tools/${lang}`, { auth: false }),
+  lexicon: (lang: Lang, cardId: number) => client.request<LexiconEntry>(`/api/app/v1/lexicon/${lang}/${cardId}`, { auth: false }),
+  // Bearer required.
+  insights: (month: string, lang: Lang) => client.request<InsightsResponse>(`/api/app/v1/insights?month=${month}&lang=${lang}`),
 
   // Push (bearer required). Sign-out: unregister first, then logout.
   registerPush: (body: PushRegistrationBody) => json<{ ok: true }>('/api/app/v1/push', 'POST', body),
