@@ -88,7 +88,7 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="account/verify" options={{ title: t('account.verifyTitle') }} />
         <Stack.Screen name="account/forgot" options={{ title: t('account.forgotTitle') }} />
         <Stack.Screen name="account/delete" options={{ title: t('account.deleteTitle') }} />
-        <Stack.Screen name="paywall" options={{ title: t('paywall.title'), presentation: 'modal' }} />
+        <Stack.Screen name="paywall" options={{ headerShown: false, presentation: 'modal' }} />
         <Stack.Screen name="daily-card" options={{ headerShown: false }} />
       </Stack.Protected>
       <Stack.Protected guard={!settings.onboarded}>

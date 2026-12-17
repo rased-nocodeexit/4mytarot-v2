@@ -134,8 +134,23 @@ export default function Paywall() {
   const chosen = plans.find((p) => p.id === selected) ?? null;
 
   return (
-    <Screen underHeader>
-      <Stack.Screen options={{ title: t('paywall.title') }} />
+    <Screen>
+      <Stack.Screen options={{ headerShown: false }} />
+      {/* A modal with its own top bar: always a visible way out, no purchase needed to leave. */}
+      <View style={styles.topBar}>
+        <AppText variant="eyebrow" accessibilityRole="header">
+          {t('paywall.title')}
+        </AppText>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('common.close')}
+          hitSlop={8}
+          onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+          style={({ pressed }) => [styles.close, pressed && styles.pressed]}
+        >
+          <Ionicons name="close" size={26} color={colors.accent} />
+        </Pressable>
+      </View>
 
       <View style={styles.head}>
         <AppText variant="display">{t('paywall.headline')}</AppText>
@@ -295,6 +310,8 @@ function PlanOption({ plan, selected, onPress }: { plan: Plan; selected: boolean
 
 const styles = StyleSheet.create({
   head: { gap: space.sm },
+  topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', minHeight: HIT },
+  close: { minWidth: HIT, minHeight: HIT, alignItems: 'center', justifyContent: 'center', marginRight: -space.sm },
   benefit: { flexDirection: 'row', gap: space.md, alignItems: 'flex-start' },
   benefitText: { flex: 1 },
   plans: { gap: space.md },
