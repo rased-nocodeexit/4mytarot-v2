@@ -15,6 +15,7 @@
     "seed:verify": "tsx --conditions=react-server scripts/seed/verify.ts",
     "check": "npm run typecheck && npm run lint && npm run test",
     "db:local": "node scripts/local-mongo.mjs",
+    "app:content": "tsx scripts/app/export-content.ts",
     "e2e:mocks": "node scripts/e2e/mocks.mjs",
     "e2e:server": "node scripts/e2e/start-server.mjs 4811",
     "e2e:smoke": "tsx scripts/e2e/smoke.ts --base=http://localhost:4811",
