@@ -55,20 +55,27 @@ export default function Paywall() {
   // Already open for this account (e.g. premium from the website): nothing to sell.
   const alreadyOpen = target ? spreadAccess(target, entitlements).open : Boolean(entitlements?.subscription);
 
-  const loadPlans = useCallback(async () => {
-    setPhase({ step: 'loading' });
-    try {
-      const plans = await purchases.plans();
-      setPhase({ step: 'plans', plans });
-      setSelected((current) => current ?? plans[0]?.id ?? null);
-    } catch {
-      setPhase({ step: 'error' });
-    }
+  const applyPlans = useCallback((plans: Plan[]) => {
+    setPhase({ step: 'plans', plans });
+    setSelected((current) => current ?? plans[0]?.id ?? null);
   }, []);
 
+  const loadPlans = () => {
+    setPhase({ step: 'loading' });
+    purchases.plans().then(applyPlans, () => setPhase({ step: 'error' }));
+  };
+
   useEffect(() => {
-    if (PURCHASES_ENABLED && signedIn && !alreadyOpen) void loadPlans();
-  }, [signedIn, alreadyOpen, loadPlans]);
+    if (!PURCHASES_ENABLED || !signedIn || alreadyOpen) return;
+    let alive = true;
+    purchases.plans().then(
+      (plans) => alive && applyPlans(plans),
+      () => alive && setPhase({ step: 'error' }),
+    );
+    return () => {
+      alive = false;
+    };
+  }, [signedIn, alreadyOpen, applyPlans]);
 
   const premiumNames = useMemo(
     () =>

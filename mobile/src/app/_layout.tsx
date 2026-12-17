@@ -9,8 +9,10 @@ import { useEffect } from 'react';
 import { Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
+import { PURCHASES_ENABLED } from '@/config';
 import { routeForUrl } from '@/notifications/links';
 import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
+import { purchases } from '@/purchases/client';
 import { AuthProvider, useAuth } from '@/state/auth';
 import { ContentProvider } from '@/state/content';
 import { JournalProvider } from '@/state/journal';
@@ -62,6 +64,7 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
 
   useNotificationLinks(appReady && settings.onboarded);
   useReminderSync(appReady);
+  usePurchasesIdentity();
 
   if (!appReady) return null;
 
@@ -85,6 +88,7 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="account/verify" options={{ title: t('account.verifyTitle') }} />
         <Stack.Screen name="account/forgot" options={{ title: t('account.forgotTitle') }} />
         <Stack.Screen name="account/delete" options={{ title: t('account.deleteTitle') }} />
+        <Stack.Screen name="paywall" options={{ title: t('paywall.title'), presentation: 'modal' }} />
         <Stack.Screen name="daily-card" options={{ headerShown: false }} />
       </Stack.Protected>
       <Stack.Protected guard={!settings.onboarded}>
@@ -126,4 +130,17 @@ function useReminderSync(enabled: boolean) {
       else await cancelDailyReminder();
     })().catch(() => undefined);
   }, [enabled, time, lang, status, t]);
+}
+
+/**
+ * RevenueCat's app user id is our account id: purchases belong to the signed-in account and
+ * the server's webhook grants premium to it. Signed out, the store identity is reset.
+ */
+function usePurchasesIdentity() {
+  const { status, user } = useAuth();
+  const userId = status === 'signedIn' ? (user?.id ?? null) : null;
+  useEffect(() => {
+    if (!PURCHASES_ENABLED || status === 'loading') return;
+    purchases.identify(userId).catch(() => undefined);
+  }, [status, userId]);
 }
