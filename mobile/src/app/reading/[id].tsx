@@ -120,7 +120,7 @@ export default function ReadingDetail() {
 
       {reading.cards.map((c, i) => {
         const info = card(c.cardId);
-        const position = spread?.positions[i] ?? { label: c.position, description: '' };
+        const position = spread?.positions[i] ?? { id: c.position, label: c.position, description: '' };
         const personal = reading.interpretation?.cards.find((p) => p.position === c.position) ?? null;
         return info ? <ResultCard key={i} index={i} position={position} card={info} reversed={c.reversed} personal={personal} /> : null;
       })}

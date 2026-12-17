@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { LAYOUTS, type LayoutType } from '@/features/reading/logic'
 import { LOCALES } from '@/routes/locales'
 import { buildAppContent, contentVersion } from './content'
 
@@ -23,6 +24,8 @@ describe('app content', () => {
       expect(spread.name, spread.id).not.toBe('')
       expect(spread.positions).toHaveLength(spread.cardCount)
       for (const p of spread.positions) expect(p.label, `${spread.id} position`).not.toBe('')
+      // The ids the reading, interpretation and save APIs use, in the layout's order.
+      expect(spread.positions.map((p) => p.id)).toEqual([...LAYOUTS[spread.id as LayoutType].positions])
     }
     expect(content.spreads.find((s) => s.id === 'basic')?.access).toBe('free')
   }, 60_000)

@@ -195,7 +195,7 @@ and on deploy), `Cache-Control: public, max-age=3600`, `ETag: "<version>"`; send
       "access": "premium",
       "subscriptionOnly": true,
       "categories": ["decision", "career"],
-      "positions": [{ "label": "Fırsat", "description": "Bu adımın LEHİNE ne var?" }]
+      "positions": [{ "id": "chance", "label": "Fırsat", "description": "Bu adımın LEHİNE ne var?" }]
     }
   ]
 }

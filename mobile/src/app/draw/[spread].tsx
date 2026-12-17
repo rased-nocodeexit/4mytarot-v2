@@ -4,7 +4,6 @@ import { Alert, Platform, StyleSheet, useWindowDimensions, View } from 'react-na
 
 import { api, isApiError, type ApiErrorCode } from '@/api';
 import { TOPIC_IDS, type InterpretationResponse, type PersonalInterpretationDto, type TopicId } from '@/api/types';
-import { isKnownLayout, positionId } from '@/content/positions';
 import { FanStage } from '@/features/draw/FanStage';
 import { ResultCard } from '@/features/draw/ResultCard';
 import { ShuffleStage } from '@/features/draw/ShuffleStage';
@@ -60,7 +59,7 @@ export default function DrawSpread() {
   const needed = spread?.cardCount ?? 0;
   const cards = useMemo(() => drawnCards(draw), [draw]);
   const allRevealed = phase === 'reveal' && revealed.length === needed && revealed.every(Boolean);
-  const positions = useMemo(() => (spread ? spread.positions.map((p, i) => positionId(spread.id, i, p.id)) : []), [spread]);
+  const positions = useMemo(() => (spread ? spread.positions.map((p) => p.id) : []), [spread]);
 
   // Leaving mid-ritual asks first (native; the web preview has no blocking dialogs).
   const inProgress = phase !== 'intro' && !saved;
@@ -284,38 +283,36 @@ export default function DrawSpread() {
                 ) : null;
               })}
 
-              {isKnownLayout(spread.id) && (
-                <Panel tone="accent">
-                  <AppText variant="heading">{t('draw.personalTitle')}</AppText>
-                  {personal.state === 'idle' && (
-                    <>
-                      <AppText variant="small">{status === 'signedIn' ? t('draw.personalText') : t('draw.personalSignIn')}</AppText>
-                      {status === 'signedIn' ? (
-                        <Button label={t('draw.personalButton')} onPress={requestPersonal} />
-                      ) : (
-                        <Button kind="secondary" label={t('account.signIn')} onPress={() => router.push('/account')} />
-                      )}
-                    </>
-                  )}
-                  {personal.state === 'loading' && <Button label={t('draw.personalLoading')} busy onPress={() => undefined} />}
-                  {personal.state === 'ok' && (
-                    <>
-                      <AppText variant="eyebrow">{t('draw.synthesis')}</AppText>
-                      <AppText>{personal.interpretation.synthesis}</AppText>
-                      <AppText variant="eyebrow">{t('draw.closing')}</AppText>
-                      <AppText style={styles.italic}>{personal.interpretation.closing}</AppText>
-                    </>
-                  )}
-                  {personal.state === 'fallback' && <Notice text={t('draw.personalFallback')} />}
-                  {personal.state === 'safety' && <Notice tone="error" text={t('draw.personalSafety')} />}
-                  {personal.state === 'error' && (
-                    <>
-                      <Notice tone="error" text={t(`errors.${personal.code}`)} />
-                      <Button kind="secondary" label={t('common.retry')} onPress={requestPersonal} />
-                    </>
-                  )}
-                </Panel>
-              )}
+              <Panel tone="accent">
+                <AppText variant="heading">{t('draw.personalTitle')}</AppText>
+                {personal.state === 'idle' && (
+                  <>
+                    <AppText variant="small">{status === 'signedIn' ? t('draw.personalText') : t('draw.personalSignIn')}</AppText>
+                    {status === 'signedIn' ? (
+                      <Button label={t('draw.personalButton')} onPress={requestPersonal} />
+                    ) : (
+                      <Button kind="secondary" label={t('account.signIn')} onPress={() => router.push('/account')} />
+                    )}
+                  </>
+                )}
+                {personal.state === 'loading' && <Button label={t('draw.personalLoading')} busy onPress={() => undefined} />}
+                {personal.state === 'ok' && (
+                  <>
+                    <AppText variant="eyebrow">{t('draw.synthesis')}</AppText>
+                    <AppText>{personal.interpretation.synthesis}</AppText>
+                    <AppText variant="eyebrow">{t('draw.closing')}</AppText>
+                    <AppText style={styles.italic}>{personal.interpretation.closing}</AppText>
+                  </>
+                )}
+                {personal.state === 'fallback' && <Notice text={t('draw.personalFallback')} />}
+                {personal.state === 'safety' && <Notice tone="error" text={t('draw.personalSafety')} />}
+                {personal.state === 'error' && (
+                  <>
+                    <Notice tone="error" text={t(`errors.${personal.code}`)} />
+                    <Button kind="secondary" label={t('common.retry')} onPress={requestPersonal} />
+                  </>
+                )}
+              </Panel>
 
               {saveError && <Notice tone="error" text={t(`errors.${saveError}`)} />}
               {saved ? (

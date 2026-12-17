@@ -55,7 +55,8 @@ export interface AppSpread {
   /** Premium that only a subscription opens (no single-reading credit). */
   subscriptionOnly: boolean
   categories: string[]
-  positions: { label: string; description: string }[]
+  /** `id` is the layout's position id, as the reading, interpretation and save APIs expect it. */
+  positions: { id: string; label: string; description: string }[]
 }
 
 export interface AppContent {
@@ -129,7 +130,7 @@ async function buildSpreads(lang: Locale): Promise<AppSpread[]> {
       access: level === 'free' ? 'free' : 'premium',
       subscriptionOnly: level === 'subscription',
       categories: [...SPREAD_CATEGORIES[id]],
-      positions: layout.positions.map((position) => ({ label: t(positionLabelKey(position, id)), description: t(positionDescKey(position, id)) })),
+      positions: layout.positions.map((position) => ({ id: position, label: t(positionLabelKey(position, id)), description: t(positionDescKey(position, id)) })),
     }
   })
 }
