@@ -253,7 +253,7 @@ export interface PaymentsDto {
     active: boolean
     currentPeriodEnd: string | null
     cancelAtPeriodEnd: boolean
-    source: 'stripe' | 'manual_grant'
+    source: 'stripe' | 'manual_grant' | 'app_store' | 'play_store'
   } | null
 }
 

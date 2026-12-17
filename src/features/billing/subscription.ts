@@ -12,11 +12,12 @@ import { classifyProduct } from '@/server/entitlements'
 import type { BillingDeps } from './ports'
 import { setStripeCustomerId, upsertSubscription } from './records'
 import { get, metadata, num, readPeriod, readSubscriptionPrice, str } from './shapes'
+import { NOT_STRIPE_ID, STORE_SOURCES, subscriptionSource, type StoreSource } from './sources'
 
 const ENTITLEMENT_TIERS = new Set(['single', 'premium'])
 const TIER_WEIGHT: Record<string, number> = { yearly: 3, monthly: 2, trial: 1 }
 
-export type AccessSource = 'stripe' | 'manual_grant' | 'purchase' | null
+export type AccessSource = 'stripe' | 'manual_grant' | StoreSource | 'purchase' | null
 
 export interface UnusedPurchase {
   id: string
@@ -58,9 +59,16 @@ async function mirrored(db: Db, userId: ObjectId, now: Date) {
   return db
     .collection<Subscription>('subscriptions')
     .findOne(
-      { userId, status: { $in: ['active', 'trialing'] }, stripeSubscriptionId: { $not: /^manual_grant_/ }, currentPeriodEnd: { $gt: now } },
+      { userId, status: { $in: ['active', 'trialing'] }, stripeSubscriptionId: { $not: NOT_STRIPE_ID }, currentPeriodEnd: { $gt: now } },
       { sort: { currentPeriodEnd: -1 } },
     )
+}
+
+/** An in-app subscription from the App Store / Google Play (mirrored from RevenueCat, ./revenuecat.ts). */
+async function storeSubscription(db: Db, userId: ObjectId, now: Date) {
+  return db
+    .collection<Subscription>('subscriptions')
+    .findOne({ userId, status: { $in: ['active', 'trialing'] }, source: { $in: [...STORE_SOURCES] }, currentPeriodEnd: { $gt: now } }, { sort: { currentPeriodEnd: -1 } })
 }
 
 function fromPurchases(unused: UnusedPurchase[]): Partial<SubscriptionStatus> {
@@ -201,6 +209,20 @@ export async function checkSubscription(deps: BillingDeps, user: Pick<User, '_id
         // Manual grants do not auto-renew.
         cancelAtPeriodEnd: grant.cancelAtPeriodEnd ?? true,
         subscriptionStatus: 'active',
+      })
+    }
+  }
+
+  if (!result.hasSubscription) {
+    const store = await storeSubscription(db, user._id, now)
+    if (store) {
+      Object.assign(result, {
+        hasSubscription: true,
+        accessSource: subscriptionSource(store),
+        subscriptionTier: tierOf(store.stripeProductId),
+        subscriptionEnd: store.currentPeriodEnd?.toISOString() ?? null,
+        cancelAtPeriodEnd: store.cancelAtPeriodEnd ?? false,
+        subscriptionStatus: store.status,
       })
     }
   }

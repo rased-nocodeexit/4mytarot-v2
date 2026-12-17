@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import { errorResponse, requireUser } from '@/server/auth/guards'
 import { hashPassword, PASSWORD_MIN, verifyPassword } from '@/server/auth/password'
-import { createSession, destroyAllSessions } from '@/server/auth/session'
+import { restartSessions } from '@/server/auth/session'
 import { usersCol } from '@/server/auth/users'
 import { assertSameOrigin, noStore, readJson } from '@/server/http'
 import { rateLimit } from '@/server/rateLimit'
@@ -23,8 +23,8 @@ export async function POST(request: Request) {
       { _id: user._id },
       { $set: { passwordHash: await hashPassword(body.newPassword), passwordAlgo: 'scrypt', updatedAt: new Date() } },
     )
-    await destroyAllSessions(user._id)
-    await createSession(user._id)
+    // Web: fresh cookie session; app: keeps its bearer session (all other sessions end either way).
+    await restartSessions(user._id)
     return Response.json({ ok: true }, { headers: noStore })
   } catch (error) {
     return errorResponse(error)

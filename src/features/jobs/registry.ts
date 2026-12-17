@@ -5,6 +5,7 @@ import { billingDeps } from '@/features/billing/stripe'
 import { releaseDueCommissions, runAffiliateSettlement } from '@/features/affiliate/server'
 import { runHoroscopeJob } from '@/features/astro/fresh/server'
 import { sendDailyHoroscopeEmails } from '@/features/newsletter/job'
+import { sendDailyCardPush } from '@/features/push/job'
 import { sendMonthlyMessageEmails, sendNewMoonEmails, sendWeeklyImpulseEmails } from './mailJobs'
 import { TAGS, revalidateContent } from '@/server/revalidate'
 import { sitemapHealthCheck, submitIndexNow, submitSitemapToSearchConsole } from './search'
@@ -29,6 +30,8 @@ export const JOBS: Record<string, (input: JobInput) => Promise<unknown>> = {
   'generate-horoscopes': async (input) => runHoroscopeJob({ dryRun: input.dryRun }),
   'convert-trial-subscriptions': async (input) => convertTrialSubscriptions(await billingDeps(), { dryRun: input.dryRun }),
   'send-payment-failed-emails': async () => sendPaymentFailedEmails(await billingDeps()),
+  // Daily-card reminder of the mobile apps (src/features/push): every 5 minutes, per device time zone.
+  'send-daily-card-push': async (input) => sendDailyCardPush(await getDb(), { dryRun: input.dryRun }),
   'release-affiliate-commissions': async () => releaseDueCommissions(),
   'run-affiliate-settlement': async (input) => runAffiliateSettlement({ dryRun: input.dryRun }),
   'sitemap-health-check': async () => sitemapHealthCheck(),

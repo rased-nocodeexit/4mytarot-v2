@@ -10,6 +10,7 @@ import { subscriptionTypeFor } from './catalog'
 import { asLocale, conversionEmail, dashboardUrl, paymentFailedEmail } from './emails'
 import { isResourceMissing, requireStripePort, type BillingDeps } from './ports'
 import { get, num, purchaseKeyForInvoice, readPeriod, shouldSendConversionEmail, str, toDate } from './shapes'
+import { NOT_STRIPE_ID } from './sources'
 
 const log = (msg: string, details?: unknown) => console.log(`[BILLING-JOBS] ${msg}${details ? ` - ${JSON.stringify(details)}` : ''}`)
 
@@ -84,7 +85,8 @@ async function recordSubscriptionInvoices(deps: BillingDeps, sub: Subscription, 
 export async function convertTrialSubscriptions(deps: BillingDeps, opts: { dryRun?: boolean } = {}) {
   const dryRun = opts.dryRun === true
   const stripe = requireStripePort(deps)
-  const subs = await deps.db.collection<Subscription>('subscriptions').find({ stripeSubscriptionId: { $not: /^manual_grant_/ } }).toArray()
+  // Admin grants and app-store rows (RevenueCat) are not in Stripe: never reconcile (or cancel) them.
+  const subs = await deps.db.collection<Subscription>('subscriptions').find({ stripeSubscriptionId: { $not: NOT_STRIPE_ID } }).toArray()
   let converted = 0
   let errors = 0
   let emailsSent = 0

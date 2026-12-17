@@ -13,7 +13,12 @@ export async function findUserByEmail(email: string): Promise<User | null> {
   return (await usersCol()).findOne({ email: email.trim().toLowerCase() })
 }
 
-export async function createUser(email: string, password: string, locale: Locale, opts: { ageVerified?: boolean } = {}): Promise<User> {
+export async function createUser(
+  email: string,
+  password: string,
+  locale: Locale,
+  opts: { ageVerified?: boolean; displayName?: string | null } = {},
+): Promise<User> {
   const now = new Date()
   const user: User = {
     _id: new ObjectId(),
@@ -23,7 +28,7 @@ export async function createUser(email: string, password: string, locale: Locale
     passwordAlgo: 'scrypt',
     roles: ['user'],
     isBlocked: false,
-    displayName: null,
+    displayName: opts.displayName?.trim().slice(0, 80) || null,
     preferredLanguage: locale,
     ageVerified: opts.ageVerified ?? false,
     birth: { date: null, time: null, place: null },

@@ -1,0 +1,2926 @@
+{
+  "version": "cde1dc36b44d2a9a",
+  "schema": 1,
+  "lang": "it",
+  "cards": [
+    {
+      "id": 0,
+      "key": "major-00-fool",
+      "name": "Il Matto",
+      "arcana": "major",
+      "suit": null,
+      "number": 0,
+      "image": "/cards/major-00-fool.jpg",
+      "keywords": {
+        "upright": [
+          "nuovi inizi",
+          "innocenza",
+          "avventura",
+          "spontaneità",
+          "libertà"
+        ],
+        "reversed": [
+          "Esitazione",
+          "Imprudenza",
+          "Paura del salto"
+        ]
+      },
+      "meaning": {
+        "upright": "Un nuovo inizio emozionante ti attende. Fidati del tuo istinto e osa fare il salto verso l'ignoto con coraggio.",
+        "reversed": "Forse stai esitando troppo o rischiando senza riflettere. Trova l'equilibrio tra cautela e azione."
+      },
+      "yesNo": "yes",
+      "love": "Una nuova storia d'amore potrebbe essere dietro l'angolo. Mantieni il cuore aperto a connessioni inaspettate.",
+      "career": "Opportunità professionali inaspettate potrebbero presentarsi. Mantieni la mente aperta a percorsi non convenzionali.",
+      "advice": "Fai quel primo passo che stai rimandando. L'universo sostiene chi osa iniziare."
+    },
+    {
+      "id": 1,
+      "key": "major-01-magician",
+      "name": "Il Mago",
+      "arcana": "major",
+      "suit": null,
+      "number": 1,
+      "image": "/cards/major-01-magician.jpg",
+      "keywords": {
+        "upright": [
+          "manifestazione",
+          "potere personale",
+          "abilità",
+          "concentrazione",
+          "azione"
+        ],
+        "reversed": [
+          "Talenti dispersi",
+          "Manipolazione",
+          "Potenziale inespresso"
+        ]
+      },
+      "meaning": {
+        "upright": "Hai tutti gli strumenti necessari per creare la tua realtà. Canalizza la tua volontà con focus e determinazione.",
+        "reversed": "I tuoi talenti potrebbero essere dispersi o mal utilizzati. Concentra la tua energia su ciò che conta davvero."
+      },
+      "yesNo": "yes",
+      "love": "Hai il fascino e le abilità per creare la connessione che desideri. Comunica le tue intenzioni con chiarezza.",
+      "career": "È il momento di prendere l'iniziativa professionale. Hai tutte le risorse necessarie per il successo.",
+      "advice": "Riconosci il tuo potere interiore e usalo con saggezza. Sei capace di molto più di quanto credi."
+    },
+    {
+      "id": 2,
+      "key": "major-02-priestess",
+      "name": "La Papessa",
+      "arcana": "major",
+      "suit": null,
+      "number": 2,
+      "image": "/cards/major-02-priestess.jpg",
+      "keywords": {
+        "upright": [
+          "intuizione",
+          "mistero",
+          "saggezza interiore",
+          "subconscio",
+          "pazienza"
+        ],
+        "reversed": [
+          "Intuizione ignorata",
+          "Segreti",
+          "Distacco da sé"
+        ]
+      },
+      "meaning": {
+        "upright": "La tua intuizione ti guida verso verità profonde. Silenzia il rumore esterno e ascolta la voce della tua saggezza interiore.",
+        "reversed": "Stai ignorando la tua intuizione o nascondendo segreti che hanno bisogno di luce. Riconnettiti con la tua saggezza interiore."
+      },
+      "yesNo": "maybe",
+      "love": "Presta attenzione a ciò che non viene detto nella tua relazione. La tua intuizione percepisce verità più profonde.",
+      "career": "Non affrettarti nelle decisioni importanti. Raccogli informazioni e fidati dei tuoi istinti prima di agire.",
+      "advice": "Prenditi tempo per l'introspezione e la meditazione. Le risposte arriveranno quando smetterai di cercarle attivamente."
+    },
+    {
+      "id": 3,
+      "key": "major-03-empress",
+      "name": "L'Imperatrice",
+      "arcana": "major",
+      "suit": null,
+      "number": 3,
+      "image": "/cards/major-03-empress.jpg",
+      "keywords": {
+        "upright": [
+          "abbondanza",
+          "fertilità",
+          "natura",
+          "nutrimento",
+          "creatività"
+        ],
+        "reversed": [
+          "Blocco creativo",
+          "Scarsa cura di sé",
+          "Esaurimento"
+        ]
+      },
+      "meaning": {
+        "upright": "L'abbondanza fluisce verso di te in tutte le sue forme. È tempo di crescita, creatività e connessione con la natura.",
+        "reversed": "Potrebbe esserci un blocco creativo o trascuratezza nella cura di te stesso. Riconnettiti con ciò che nutre il tuo spirito."
+      },
+      "yesNo": "yes",
+      "love": "L'amore fiorisce in un ambiente di cura reciproca. Questa carta favorisce il romanticismo e l'espansione del cuore.",
+      "career": "I tuoi progetti creativi sono pronti a dare frutti. La pazienza e la cura portano abbondanza.",
+      "advice": "Connettiti con la natura e nutri i tuoi progetti con pazienza. L'abbondanza viene quando ti apri a ricevere."
+    },
+    {
+      "id": 4,
+      "key": "major-04-emperor",
+      "name": "L'Imperatore",
+      "arcana": "major",
+      "suit": null,
+      "number": 4,
+      "image": "/cards/major-04-emperor.jpg",
+      "keywords": {
+        "upright": [
+          "autorità",
+          "struttura",
+          "stabilità",
+          "leadership",
+          "protezione"
+        ],
+        "reversed": [
+          "Rigidità",
+          "Autoritarismo",
+          "Poca flessibilità"
+        ]
+      },
+      "meaning": {
+        "upright": "È tempo di stabilire ordine e struttura nella tua vita. La tua capacità di leadership può creare sicurezza per te e per gli altri.",
+        "reversed": "Attento alla rigidità eccessiva o all'autoritarismo. La vera forza include la flessibilità."
+      },
+      "yesNo": "yes",
+      "love": "La stabilità e l'impegno sono temi centrali. Le relazioni hanno bisogno di struttura per fiorire.",
+      "career": "La leadership e la pianificazione strategica ti porteranno al successo. Assumiti più responsabilità.",
+      "advice": "Stabilisci confini chiari e mantieni la disciplina necessaria. Il vero potere viene con la responsabilità."
+    },
+    {
+      "id": 5,
+      "key": "major-05-hierophant",
+      "name": "Il Papa",
+      "arcana": "major",
+      "suit": null,
+      "number": 5,
+      "image": "/cards/major-05-hierophant.jpg",
+      "keywords": {
+        "upright": [
+          "tradizione",
+          "insegnamento",
+          "istituzioni",
+          "conformità",
+          "spiritualità"
+        ],
+        "reversed": [
+          "Tradizioni in discussione",
+          "Strada propria",
+          "Credenze ereditate"
+        ]
+      },
+      "meaning": {
+        "upright": "La saggezza tradizionale ha valore per te ora. Cerca guida da maestri o sistemi provati dal tempo.",
+        "reversed": "È il momento di mettere in discussione le credenze ereditate. Non tutte le tradizioni servono alla tua crescita attuale."
+      },
+      "yesNo": "maybe",
+      "love": "Le relazioni formali e gli impegni tradizionali sono favoriti. Il matrimonio potrebbe essere un tema.",
+      "career": "Lavorare all'interno di sistemi consolidati o cercare un mentore può accelerare il tuo progresso.",
+      "advice": "Trova l'equilibrio tra rispettare la saggezza ancestrale e forgiare il tuo percorso."
+    },
+    {
+      "id": 6,
+      "key": "major-06-lovers",
+      "name": "Gli Amanti",
+      "arcana": "major",
+      "suit": null,
+      "number": 6,
+      "image": "/cards/major-06-lovers.jpg",
+      "keywords": {
+        "upright": [
+          "amore",
+          "unione",
+          "scelta",
+          "valori",
+          "armonia"
+        ],
+        "reversed": [
+          "Squilibrio",
+          "Valori in conflitto",
+          "Tensione nella coppia"
+        ]
+      },
+      "meaning": {
+        "upright": "L'amore vero e le scelte del cuore prendono il centro della scena. Segui i tuoi valori più profondi.",
+        "reversed": "Lo squilibrio nelle relazioni o i valori in conflitto creano tensione. Cerca chiarezza interiore."
+      },
+      "yesNo": "yes",
+      "love": "Una connessione profonda e significativa è presente o in arrivo. Celebra l'amore vero.",
+      "career": "Le collaborazioni professionali importanti richiedono che tu segua la tua passione. Scegli lavori che ami.",
+      "advice": "Prendi decisioni basate sull'amore e sui tuoi valori più profondi. L'armonia viene dall'autenticità."
+    },
+    {
+      "id": 7,
+      "key": "major-07-chariot",
+      "name": "Il Carro",
+      "arcana": "major",
+      "suit": null,
+      "number": 7,
+      "image": "/cards/major-07-chariot.jpg",
+      "keywords": {
+        "upright": [
+          "determinazione",
+          "vittoria",
+          "volontà",
+          "controllo",
+          "avanzamento"
+        ],
+        "reversed": [
+          "Mancanza di direzione",
+          "Perdita di controllo",
+          "Ostacoli"
+        ]
+      },
+      "meaning": {
+        "upright": "La vittoria è alla tua portata attraverso la determinazione. Prendi le redini e avanza con fiducia.",
+        "reversed": "La mancanza di direzione o la perdita di controllo creano ostacoli. Ricalibra la tua rotta."
+      },
+      "yesNo": "yes",
+      "love": "Avanza con fiducia nelle questioni di cuore. Se cerchi l'amore, esci e vai a cercarlo.",
+      "career": "Il successo professionale è alla tua portata. Mantieni la rotta e supera gli ostacoli con determinazione.",
+      "advice": "Mantieni il focus e la disciplina mentre avanzi. La vittoria richiede di equilibrare forze opposte."
+    },
+    {
+      "id": 8,
+      "key": "major-08-strength",
+      "name": "La Forza",
+      "arcana": "major",
+      "suit": null,
+      "number": 8,
+      "image": "/cards/major-08-strength.jpg",
+      "keywords": {
+        "upright": [
+          "coraggio",
+          "pazienza",
+          "compassione",
+          "autocontrollo",
+          "influenza gentile"
+        ],
+        "reversed": [
+          "Dubbi su di sé",
+          "Insicurezza",
+          "Forza dimenticata"
+        ]
+      },
+      "meaning": {
+        "upright": "La vera forza viene dalla gentilezza e dall'autocontrollo. La tua pazienza doma ciò che la forza bruta non può.",
+        "reversed": "I dubbi su te stesso potrebbero indebolirti. Ricorda la forza che hai già dimostrato."
+      },
+      "yesNo": "yes",
+      "love": "La pazienza e la comprensione rafforzano la tua relazione. Affronta i conflitti con amore.",
+      "career": "La leadership gentile ma ferma ti porta lontano. Ispira gli altri con il tuo esempio di integrità.",
+      "advice": "Affronta le sfide con grazia e compassione, anche verso te stesso. La tua forza interiore è immensa."
+    },
+    {
+      "id": 9,
+      "key": "major-09-hermit",
+      "name": "L'Eremita",
+      "arcana": "major",
+      "suit": null,
+      "number": 9,
+      "image": "/cards/major-09-hermit.jpg",
+      "keywords": {
+        "upright": [
+          "introspezione",
+          "solitudine",
+          "guida interiore",
+          "saggezza",
+          "ricerca"
+        ],
+        "reversed": [
+          "Isolamento eccessivo",
+          "Solitudine",
+          "Chiusura"
+        ]
+      },
+      "meaning": {
+        "upright": "Il ritiro dal mondo esterno ti permette di trovare risposte dentro. È tempo di riflessione profonda.",
+        "reversed": "L'isolamento eccessivo potrebbe non essere salutare. Trova l'equilibrio tra solitudine e connessione."
+      },
+      "yesNo": "maybe",
+      "love": "Un tempo di riflessione su ciò che realmente desideri in amore potrebbe essere necessario.",
+      "career": "Rifletti sulla tua vera vocazione. Potrebbe essere il momento di cercare o diventare un mentore.",
+      "advice": "Prenditi tempo per stare da solo con i tuoi pensieri. Le risposte verranno nel silenzio."
+    },
+    {
+      "id": 10,
+      "key": "major-10-wheel",
+      "name": "La Ruota della Fortuna",
+      "arcana": "major",
+      "suit": null,
+      "number": 10,
+      "image": "/cards/major-10-wheel.jpg",
+      "keywords": {
+        "upright": [
+          "destino",
+          "cambiamento",
+          "cicli",
+          "karma",
+          "opportunità"
+        ],
+        "reversed": [
+          "Resistenza al cambiamento",
+          "Attaccamento",
+          "Periodo sfavorevole"
+        ]
+      },
+      "meaning": {
+        "upright": "I cicli della vita portano cambiamenti inevitabili. Abbraccia il flusso del destino con apertura.",
+        "reversed": "La resistenza al cambiamento potrebbe causarti sofferenza. Lascia andare ciò che non serve più."
+      },
+      "yesNo": "yes",
+      "love": "I cicli dell'amore portano nuove opportunità. Se sei in un momento difficile, anche questo passerà.",
+      "career": "Cambiamenti professionali importanti sono all'orizzonte. Resta flessibile e preparato.",
+      "advice": "Accetta che il cambiamento sia l'unica costante. Approfitta dei momenti favorevoli con gratitudine."
+    },
+    {
+      "id": 11,
+      "key": "major-11-justice",
+      "name": "La Giustizia",
+      "arcana": "major",
+      "suit": null,
+      "number": 11,
+      "image": "/cards/major-11-justice.jpg",
+      "keywords": {
+        "upright": [
+          "equilibrio",
+          "verità",
+          "legge",
+          "causa ed effetto",
+          "imparzialità"
+        ],
+        "reversed": [
+          "Ingiustizia",
+          "Disonestà",
+          "Squilibrio"
+        ]
+      },
+      "meaning": {
+        "upright": "L'equilibrio e la verità prevalgono. È tempo di prendere decisioni basate sulla logica e l'etica.",
+        "reversed": "L'ingiustizia o la disonestà potrebbero essere presenti. Cerca di ristabilire l'equilibrio con la verità."
+      },
+      "yesNo": "maybe",
+      "love": "L'equilibrio e la giustizia sono necessari nella tua relazione. Dai e ricevi in ugual misura.",
+      "career": "Le questioni legali o contrattuali sono favorite se agisci con onestà.",
+      "advice": "Agisci con integrità e accetta le conseguenze delle tue decisioni. La verità viene sempre a galla."
+    },
+    {
+      "id": 12,
+      "key": "major-12-hangedman",
+      "name": "L'Appeso",
+      "arcana": "major",
+      "suit": null,
+      "number": 12,
+      "image": "/cards/major-12-hangedman.jpg",
+      "keywords": {
+        "upright": [
+          "sacrificio",
+          "prospettiva",
+          "attesa",
+          "resa",
+          "illuminazione"
+        ],
+        "reversed": [
+          "Difficoltà a lasciar andare",
+          "Stagnazione",
+          "Attesa inutile"
+        ]
+      },
+      "meaning": {
+        "upright": "A volte dobbiamo lasciare andare il controllo e vedere le cose da un angolo nuovo. La pausa porta prospettiva.",
+        "reversed": "La resistenza a lasciar andare prolunga la sofferenza. Esamina cosa ti lega a posizioni obsolete."
+      },
+      "yesNo": "maybe",
+      "love": "Potrebbe essere necessario fare sacrifici per l'amore o vedere la tua relazione da una prospettiva diversa.",
+      "career": "Una pausa nella tua carriera può portare intuizioni preziose. A volte fare un passo indietro è necessario per andare avanti.",
+      "advice": "A volte l'azione più potente è la non-azione. Permetti che le cose si sviluppino naturalmente."
+    },
+    {
+      "id": 13,
+      "key": "major-13-death",
+      "name": "La Morte",
+      "arcana": "major",
+      "suit": null,
+      "number": 13,
+      "image": "/cards/major-13-death.jpg",
+      "keywords": {
+        "upright": [
+          "trasformazione",
+          "chiusure",
+          "cambiamento",
+          "transizione",
+          "rinascita"
+        ],
+        "reversed": [
+          "Resistenza al cambiamento",
+          "Attaccamento al passato",
+          "Fine rimandata"
+        ]
+      },
+      "meaning": {
+        "upright": "Un ciclo finisce perché un altro possa iniziare. Non temere questo cambiamento profondo; è rinascita.",
+        "reversed": "La resistenza al cambiamento necessario prolunga la sofferenza. Ciò che deve finire, finirà."
+      },
+      "yesNo": "no",
+      "love": "Una relazione forse sta finendo o si sta trasformando profondamente. Accetta ciò che deve cambiare.",
+      "career": "Una fase della tua carriera sta arrivando al termine. Preparati a reinventarti professionalmente.",
+      "advice": "Abbraccia il cambiamento come parte naturale della vita. Ciò che muore fa spazio al nuovo."
+    },
+    {
+      "id": 14,
+      "key": "major-14-temperance",
+      "name": "La Temperanza",
+      "arcana": "major",
+      "suit": null,
+      "number": 14,
+      "image": "/cards/major-14-temperance.jpg",
+      "keywords": {
+        "upright": [
+          "equilibrio",
+          "moderazione",
+          "pazienza",
+          "armonia",
+          "scopo"
+        ],
+        "reversed": [
+          "Squilibrio",
+          "Eccessi",
+          "Armonia perduta"
+        ]
+      },
+      "meaning": {
+        "upright": "L'equilibrio e la moderazione ti porteranno lontano. Mescola gli opposti con pazienza e grazia.",
+        "reversed": "Lo squilibrio o gli eccessi creano problemi. Cerca di ristabilire l'armonia perduta."
+      },
+      "yesNo": "yes",
+      "love": "L'equilibrio e la comunicazione armoniosa rafforzano la tua relazione. Pratica la pazienza.",
+      "career": "La collaborazione e il lavoro di squadra portano risultati migliori. Cerca l'equilibrio tra lavoro e vita privata.",
+      "advice": "Cerca la via di mezzo in tutte le cose. L'armonia viene dall'integrare gli opposti."
+    },
+    {
+      "id": 15,
+      "key": "major-15-devil",
+      "name": "Il Diavolo",
+      "arcana": "major",
+      "suit": null,
+      "number": 15,
+      "image": "/cards/major-15-devil.jpg",
+      "keywords": {
+        "upright": [
+          "legame",
+          "dipendenza",
+          "materialismo",
+          "ombra",
+          "tentazione"
+        ],
+        "reversed": [
+          "Liberazione",
+          "Catene spezzate",
+          "Uscita da una dipendenza"
+        ]
+      },
+      "meaning": {
+        "upright": "Esamina quali catene ti legano: dipendenze, paure, materialismo. Riconoscerle è il primo passo verso la libertà.",
+        "reversed": "La liberazione dalle vecchie catene è in corso. Celebra ogni passo verso la libertà."
+      },
+      "yesNo": "no",
+      "love": "Esamina schemi tossici o dipendenze nella tua relazione. La passione non deve essere confusa con l'ossessione.",
+      "career": "Attento all'ambizione sfrenata o ai compromessi etici discutibili. Il successo vuoto non soddisfa.",
+      "advice": "Esamina onestamente ciò che ti tiene incatenato. Le catene sono più allentate di quanto credi."
+    },
+    {
+      "id": 16,
+      "key": "major-16-tower",
+      "name": "La Torre",
+      "arcana": "major",
+      "suit": null,
+      "number": 16,
+      "image": "/cards/major-16-tower.jpg",
+      "keywords": {
+        "upright": [
+          "distruzione",
+          "rivelazione",
+          "risveglio",
+          "cambiamento improvviso",
+          "liberazione"
+        ],
+        "reversed": [
+          "Cambiamento rimandato",
+          "Resistenza",
+          "Paura del crollo"
+        ]
+      },
+      "meaning": {
+        "upright": "Le strutture false crollano per rivelare la verità. Sebbene doloroso, questo cambiamento è liberatorio.",
+        "reversed": "La resistenza a un cambiamento inevitabile prolunga la sofferenza. Lascia cadere ciò che deve cadere."
+      },
+      "yesNo": "no",
+      "love": "Una rivelazione può scuotere la tua relazione. La verità libera e permette di ricostruire su basi oneste.",
+      "career": "Cambiamenti lavorativi drastici possono scuoterti. Usa lo scossone come occasione per reinventarti.",
+      "advice": "Quando tutto crolla, ricorda che solo ciò che è falso può essere distrutto. Fidati della ricostruzione."
+    },
+    {
+      "id": 17,
+      "key": "major-17-star",
+      "name": "La Stella",
+      "arcana": "major",
+      "suit": null,
+      "number": 17,
+      "image": "/cards/major-17-star.jpg",
+      "keywords": {
+        "upright": [
+          "speranza",
+          "ispirazione",
+          "rinnovamento",
+          "serenità",
+          "scopo"
+        ],
+        "reversed": [
+          "Speranza lontana",
+          "Sfiducia",
+          "Scoraggiamento"
+        ]
+      },
+      "meaning": {
+        "upright": "La speranza brilla dopo la tempesta. È tempo di guarigione, ispirazione e riconnessione con il tuo scopo.",
+        "reversed": "La speranza può sembrare lontana, ma continua a brillare. Cerca la luce anche se è piccola."
+      },
+      "yesNo": "yes",
+      "love": "La speranza ritorna nell'amore. Nuove possibilità romantiche o rinnovamento di ciò che esiste sono nell'aria.",
+      "career": "I tuoi sogni professionali sono raggiungibili. Mantieni la fede e continua a lavorare verso i tuoi obiettivi.",
+      "advice": "Mantieni la fede nei momenti difficili. Dopo ogni notte buia viene l'alba."
+    },
+    {
+      "id": 18,
+      "key": "major-18-moon",
+      "name": "La Luna",
+      "arcana": "major",
+      "suit": null,
+      "number": 18,
+      "image": "/cards/major-18-moon.jpg",
+      "keywords": {
+        "upright": [
+          "illusione",
+          "intuizione",
+          "sogni",
+          "subconscio",
+          "mistero"
+        ],
+        "reversed": [
+          "Confusione che svanisce",
+          "Verità che emerge",
+          "Paura superata"
+        ]
+      },
+      "meaning": {
+        "upright": "Il mondo dei sogni e dell'intuizione ti chiama. Presta attenzione a ciò che emerge dal tuo subconscio.",
+        "reversed": "La confusione inizia a dissiparsi. La verità emerge dalle ombre gradualmente."
+      },
+      "yesNo": "no",
+      "love": "Le emozioni potrebbero essere confuse o i segreti offuscare la relazione. Cerca chiarezza interiore.",
+      "career": "La situazione professionale potrebbe non essere ciò che sembra. Indaga prima di agire.",
+      "advice": "Fidati della tua intuizione anche se la logica non la supporta. I sogni hanno messaggi importanti."
+    },
+    {
+      "id": 19,
+      "key": "major-19-sun",
+      "name": "Il Sole",
+      "arcana": "major",
+      "suit": null,
+      "number": 19,
+      "image": "/cards/major-19-sun.jpg",
+      "keywords": {
+        "upright": [
+          "gioia",
+          "successo",
+          "vitalità",
+          "chiarezza",
+          "ottimismo"
+        ],
+        "reversed": [
+          "Gioia offuscata",
+          "Ritardi",
+          "Ottimismo spento"
+        ]
+      },
+      "meaning": {
+        "upright": "La gioia e la vitalità brillano nella tua vita. Il successo è alla tua portata con chiarezza e ottimismo.",
+        "reversed": "La gioia potrebbe essere temporaneamente offuscata. Cerca la luce anche nei momenti difficili."
+      },
+      "yesNo": "yes",
+      "love": "L'amore brilla con forza e chiarezza. Le relazioni fioriscono sotto questa luce calda.",
+      "career": "Il successo professionale sta brillando. Il tuo lavoro è riconosciuto e apprezzato.",
+      "advice": "Celebra i tuoi successi e condividi la tua gioia. La tua luce illumina il cammino per te e per altri."
+    },
+    {
+      "id": 20,
+      "key": "major-20-judgement",
+      "name": "Il Giudizio",
+      "arcana": "major",
+      "suit": null,
+      "number": 20,
+      "image": "/cards/major-20-judgement.jpg",
+      "keywords": {
+        "upright": [
+          "rinascita",
+          "chiamata",
+          "valutazione",
+          "risveglio",
+          "assoluzione"
+        ],
+        "reversed": [
+          "Chiamata ignorata",
+          "Autocritica",
+          "Dubbi"
+        ]
+      },
+      "meaning": {
+        "upright": "Una chiamata superiore ti risveglia a una nuova fase della vita. Rispondi con tutto il tuo essere.",
+        "reversed": "Forse stai ignorando una chiamata importante. Ascolta la voce che ti chiede di risvegliarti."
+      },
+      "yesNo": "yes",
+      "love": "Le relazioni passano attraverso un giudizio o rinnovamento. Ciò che sopravvive si rafforza.",
+      "career": "Una chiamata vocazionale può cambiare la tua direzione professionale. Ascolta la tua vera passione.",
+      "advice": "Rispondi alla chiamata della tua anima. Questo è un momento di rinascita e trasformazione profonda."
+    },
+    {
+      "id": 21,
+      "key": "major-21-world",
+      "name": "Il Mondo",
+      "arcana": "major",
+      "suit": null,
+      "number": 21,
+      "image": "/cards/major-21-world.jpg",
+      "keywords": {
+        "upright": [
+          "compimento",
+          "integrazione",
+          "realizzazione",
+          "pienezza",
+          "viaggio"
+        ],
+        "reversed": [
+          "Ciclo incompiuto",
+          "Senso di incompletezza",
+          "Ultimo passo mancante"
+        ]
+      },
+      "meaning": {
+        "upright": "Hai raggiunto un punto di compimento e pienezza. Celebra questo traguardo prima del prossimo ciclo.",
+        "reversed": "La sensazione di incompletezza potrebbe persistere. Esamina cosa manca per chiudere questo ciclo."
+      },
+      "yesNo": "yes",
+      "love": "Le relazioni raggiungono pienezza e soddisfazione. L'amore maturo e completo è possibile ora.",
+      "career": "I traguardi professionali portano soddisfazione. Hai raggiunto un livello di maestria nel tuo campo.",
+      "advice": "Celebra quanto lontano sei arrivato. Ogni passo del viaggio ti ha portato a questo momento di pienezza."
+    },
+    {
+      "id": 22,
+      "key": "minor-wands-01-ace",
+      "name": "Asso di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 1,
+      "image": "/cards/minor-wands-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "ispirazione",
+          "nuovi inizi",
+          "potenziale",
+          "creatività",
+          "potere"
+        ],
+        "reversed": [
+          "Energia bloccata",
+          "Ispirazione assente",
+          "Ritardo"
+        ]
+      },
+      "meaning": {
+        "upright": "Una scintilla di ispirazione accende nuove possibilità. Il potenziale creativo è al massimo.",
+        "reversed": "L'energia creativa potrebbe essere bloccata. Cerca cosa ostacola la tua ispirazione."
+      },
+      "yesNo": "yes",
+      "love": "Una nuova passione accende il romanticismo. L'attrazione fisica ed emotiva arde luminosa.",
+      "career": "Nuove opportunità professionali appaiono con forza. L'iniziativa è la chiave.",
+      "advice": "Approfitta di questa ondata di ispirazione. Il momento di iniziare nuovi progetti è adesso."
+    },
+    {
+      "id": 23,
+      "key": "minor-wands-02",
+      "name": "Due di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 2,
+      "image": "/cards/minor-wands-02.jpg",
+      "keywords": {
+        "upright": [
+          "pianificazione",
+          "decisioni",
+          "esplorazione",
+          "progresso",
+          "visione"
+        ],
+        "reversed": [
+          "Mancanza di pianificazione",
+          "Indecisione",
+          "Visione poco chiara"
+        ]
+      },
+      "meaning": {
+        "upright": "È tempo di pianificare la tua prossima mossa. Il mondo ti attende, pieno di possibilità.",
+        "reversed": "La mancanza di pianificazione può creare ostacoli. Prenditi tempo per definire la tua visione."
+      },
+      "yesNo": "yes",
+      "love": "Le decisioni sul futuro della relazione richiedono riflessione attenta.",
+      "career": "Pianifica la tua carriera con visione a lungo termine. Le opportunità richiedono preparazione.",
+      "advice": "Prenditi il tempo per pianificare saggiamente. Le decisioni ben ponderate portano risultati migliori."
+    },
+    {
+      "id": 24,
+      "key": "minor-wands-03",
+      "name": "Tre di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 3,
+      "image": "/cards/minor-wands-03.jpg",
+      "keywords": {
+        "upright": [
+          "espansione",
+          "lungimiranza",
+          "leadership",
+          "opportunità",
+          "collaborazione"
+        ],
+        "reversed": [
+          "Ritardi",
+          "Ostacoli",
+          "Espansione frenata"
+        ]
+      },
+      "meaning": {
+        "upright": "I tuoi sforzi iniziano a dare frutti visibili. L'espansione e nuove opportunità arrivano.",
+        "reversed": "I ritardi o gli ostacoli possono frustrare l'espansione. Mantieni la pazienza."
+      },
+      "yesNo": "yes",
+      "love": "La relazione è pronta per espandersi a nuovi livelli. Pianificate insieme il futuro.",
+      "career": "Il successo professionale si espande. Nuove opportunità e mercati si aprono davanti a te.",
+      "advice": "Pensa in grande e pianifica l'espansione. Il momento di crescere è arrivato."
+    },
+    {
+      "id": 25,
+      "key": "minor-wands-04",
+      "name": "Quattro di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 4,
+      "image": "/cards/minor-wands-04.jpg",
+      "keywords": {
+        "upright": [
+          "celebrazione",
+          "casa",
+          "armonia",
+          "comunità",
+          "stabilità"
+        ],
+        "reversed": [
+          "Armonia disturbata",
+          "Tensioni in casa",
+          "Festa rimandata"
+        ]
+      },
+      "meaning": {
+        "upright": "È tempo di celebrare i traguardi e la stabilità raggiunta. L'armonia regna nella tua vita.",
+        "reversed": "L'armonia domestica potrebbe essere disturbata. Lavora per ristabilire l'equilibrio."
+      },
+      "yesNo": "yes",
+      "love": "L'amore trova una casa sicura. La stabilità e l'armonia caratterizzano la relazione.",
+      "career": "Il riconoscimento professionale merita celebrazione. Hai costruito qualcosa di valore.",
+      "advice": "Celebra i tuoi traguardi, grandi e piccoli. La gratitudine moltiplica le benedizioni."
+    },
+    {
+      "id": 26,
+      "key": "minor-wands-05",
+      "name": "Cinque di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 5,
+      "image": "/cards/minor-wands-05.jpg",
+      "keywords": {
+        "upright": [
+          "conflitto",
+          "competizione",
+          "tensione",
+          "sfida",
+          "diversità"
+        ],
+        "reversed": [
+          "Conflitto evitato",
+          "Tregua",
+          "Tensione interiore"
+        ]
+      },
+      "meaning": {
+        "upright": "La competizione o il conflitto possono emergere. Affronta queste sfide con integrità.",
+        "reversed": "I conflitti potrebbero risolversi oppure essere evitati. Cerca la pace."
+      },
+      "yesNo": "no",
+      "love": "I disaccordi nella coppia possono generare tensione. Comunica con rispetto.",
+      "career": "La competizione professionale è intensa. Distinguiti per merito, non per aggressività.",
+      "advice": "Affronta le sfide con coraggio ma senza aggressività. Il conflitto può essere costruttivo."
+    },
+    {
+      "id": 27,
+      "key": "minor-wands-06",
+      "name": "Sei di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 6,
+      "image": "/cards/minor-wands-06.jpg",
+      "keywords": {
+        "upright": [
+          "vittoria",
+          "riconoscimento",
+          "successo",
+          "fiducia",
+          "leadership"
+        ],
+        "reversed": [
+          "Riconoscimento tardivo",
+          "Sfiducia",
+          "Successo rimandato"
+        ]
+      },
+      "meaning": {
+        "upright": "La vittoria e il riconoscimento arrivano per i tuoi sforzi. Celebra il successo meritato.",
+        "reversed": "Il riconoscimento potrebbe tardare o essere insufficiente. Non perdere la fede nel tuo valore."
+      },
+      "yesNo": "yes",
+      "love": "Il successo in amore porta riconoscimento. La tua relazione potrebbe essere ammirata da altri.",
+      "career": "Il riconoscimento professionale è tuo. Promozioni o premi potrebbero arrivare.",
+      "advice": "Accetta il riconoscimento con grazia e umiltà. Hai lavorato duro per questo momento."
+    },
+    {
+      "id": 28,
+      "key": "minor-wands-07",
+      "name": "Sette di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 7,
+      "image": "/cards/minor-wands-07.jpg",
+      "keywords": {
+        "upright": [
+          "difesa",
+          "persistenza",
+          "coraggio",
+          "posizione",
+          "sfida"
+        ],
+        "reversed": [
+          "Sfinimento",
+          "Difesa eccessiva",
+          "Voglia di arrendersi"
+        ]
+      },
+      "meaning": {
+        "upright": "Difendi la tua posizione con coraggio e determinazione. Le sfide provano la tua convinzione.",
+        "reversed": "La difesa eccessiva può esaurirti. Scegli le tue battaglie saggiamente."
+      },
+      "yesNo": "maybe",
+      "love": "Difendi la tua relazione da influenze negative esterne. Proteggi ciò a cui tieni.",
+      "career": "Difendi la tua posizione professionale con fiducia. Le tue idee hanno valore.",
+      "advice": "Difendi ciò in cui credi con convinzione ma senza aggressività. La tua posizione ha valore."
+    },
+    {
+      "id": 29,
+      "key": "minor-wands-08",
+      "name": "Otto di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 8,
+      "image": "/cards/minor-wands-08.jpg",
+      "keywords": {
+        "upright": [
+          "movimento",
+          "velocità",
+          "azione",
+          "progresso",
+          "comunicazione"
+        ],
+        "reversed": [
+          "Ritardi",
+          "Attese",
+          "Frustrazione"
+        ]
+      },
+      "meaning": {
+        "upright": "Le cose si muovono rapidamente. Preparati a un progresso rapido e all'azione.",
+        "reversed": "I ritardi e le attese possono frustrarti. Mantieni la pazienza."
+      },
+      "yesNo": "yes",
+      "love": "Il romanticismo può accelerare rapidamente. Goditi l'emozione ma mantieni l'equilibrio.",
+      "career": "I progetti avanzano con velocità. Preparati per un ritmo intenso.",
+      "advice": "Sfrutta lo slancio attuale. Le opportunità passano velocemente; agisci quando appaiono."
+    },
+    {
+      "id": 30,
+      "key": "minor-wands-09",
+      "name": "Nove di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 9,
+      "image": "/cards/minor-wands-09.jpg",
+      "keywords": {
+        "upright": [
+          "resistenza",
+          "perseveranza",
+          "determinazione",
+          "forza",
+          "prova finale"
+        ],
+        "reversed": [
+          "Stanchezza",
+          "Diffidenza",
+          "Bisogno di riposo"
+        ]
+      },
+      "meaning": {
+        "upright": "Sei arrivato lontano nonostante le sfide. La perseveranza è la tua più grande forza.",
+        "reversed": "Forse la stanchezza ti sta condizionando. Riposati prima di continuare."
+      },
+      "yesNo": "maybe",
+      "love": "La relazione ha superato prove. La resistenza condivisa rafforza il legame.",
+      "career": "Il progetto è nella sua fase finale di sfida. Persevera fino alla fine.",
+      "advice": "Persevera ancora un po'. Il successo è più vicino di quanto credi."
+    },
+    {
+      "id": 31,
+      "key": "minor-wands-10",
+      "name": "Dieci di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 10,
+      "image": "/cards/minor-wands-10.jpg",
+      "keywords": {
+        "upright": [
+          "responsabilità",
+          "peso",
+          "pressione",
+          "impegno",
+          "resistenza"
+        ],
+        "reversed": [
+          "Sollievo",
+          "Delegare",
+          "Lasciare i pesi"
+        ]
+      },
+      "meaning": {
+        "upright": "Il carico delle responsabilità può sembrarti eccessivo. Valuta cosa è veramente necessario.",
+        "reversed": "Il sollievo dai pesi è all'orizzonte. Impara a delegare e lasciar andare."
+      },
+      "yesNo": "no",
+      "love": "Le responsabilità potrebbero pesare sulla relazione. Cerca equilibrio.",
+      "career": "Il carico di lavoro potrebbe essere eccessivo. Delega dove possibile.",
+      "advice": "Esamina quali pesi sono veramente tuoi e quali puoi lasciar andare o delegare."
+    },
+    {
+      "id": 32,
+      "key": "minor-wands-11-page",
+      "name": "Fante di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 11,
+      "image": "/cards/minor-wands-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "entusiasmo",
+          "esplorazione",
+          "scoperta",
+          "potenziale",
+          "ispirazione"
+        ],
+        "reversed": [
+          "Entusiasmo passeggero",
+          "Superficialità",
+          "Poco impegno"
+        ]
+      },
+      "meaning": {
+        "upright": "L'entusiasmo giovanile per nuove avventure ti spinge. Abbraccia il tuo spirito esploratore.",
+        "reversed": "L'entusiasmo potrebbe essere superficiale o passeggero. Cerca impegni più profondi."
+      },
+      "yesNo": "yes",
+      "love": "Un nuovo interesse romantico può apparire con energia fresca ed emozionante.",
+      "career": "Nuove opportunità professionali emozionanti potrebbero presentarsi.",
+      "advice": "Coltiva il tuo entusiasmo naturale ma canalizzalo verso obiettivi concreti."
+    },
+    {
+      "id": 33,
+      "key": "minor-wands-12-knight",
+      "name": "Cavaliere di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 12,
+      "image": "/cards/minor-wands-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "azione",
+          "avventura",
+          "passione",
+          "impulsività",
+          "fiducia"
+        ],
+        "reversed": [
+          "Impulsività",
+          "Fretta",
+          "Energia dispersa"
+        ]
+      },
+      "meaning": {
+        "upright": "L'azione audace e la passione guidano il tuo cammino. Avanza con fiducia ed energia.",
+        "reversed": "L'impulsività può causare problemi. Pensa prima di buttarti."
+      },
+      "yesNo": "yes",
+      "love": "La passione arde luminosa nel romanticismo. L'avventura amorosa chiama.",
+      "career": "L'azione decisa può cambiare la tua carriera. Prendi l'iniziativa con fiducia.",
+      "advice": "Agisci con passione ma non dimenticare di pensare strategicamente."
+    },
+    {
+      "id": 34,
+      "key": "minor-wands-13-queen",
+      "name": "Regina di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 13,
+      "image": "/cards/minor-wands-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "carisma",
+          "fiducia",
+          "determinazione",
+          "indipendenza",
+          "calore"
+        ],
+        "reversed": [
+          "Dominio",
+          "Insicurezza",
+          "Gelosia"
+        ]
+      },
+      "meaning": {
+        "upright": "Il tuo carisma e la tua fiducia brillano. Guida con calore e determinazione autentica.",
+        "reversed": "La fiducia può diventare dominio. Cerca l'equilibrio tra guidare e ascoltare."
+      },
+      "yesNo": "yes",
+      "love": "La fiducia e il carisma attraggono l'amore. Brilla con la tua luce naturale.",
+      "career": "La leadership carismatica ti distingue professionalmente. Fidati della tua visione.",
+      "advice": "Guida con il cuore aperto e la mente chiara. Il tuo carisma è un dono."
+    },
+    {
+      "id": 35,
+      "key": "minor-wands-14-king",
+      "name": "Re di Bastoni",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 14,
+      "image": "/cards/minor-wands-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "leadership",
+          "visione",
+          "imprenditorialità",
+          "onore",
+          "ispirazione"
+        ],
+        "reversed": [
+          "Tirannia",
+          "Mancanza di ascolto",
+          "Arroganza"
+        ]
+      },
+      "meaning": {
+        "upright": "La leadership visionaria è la tua chiamata. Ispira gli altri con la tua visione chiara.",
+        "reversed": "La leadership può diventare tirannica. Esamina se stai ascoltando gli altri."
+      },
+      "yesNo": "yes",
+      "love": "La leadership in amore significa proteggere ed elevare il tuo partner.",
+      "career": "La leadership esecutiva o imprenditoriale può essere il tuo percorso.",
+      "advice": "Guida con visione chiara e cuore aperto. Il tuo esempio ispira molti."
+    },
+    {
+      "id": 36,
+      "key": "minor-cups-01-ace",
+      "name": "Asso di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 1,
+      "image": "/cards/minor-cups-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "amore",
+          "nuovi sentimenti",
+          "intuizione",
+          "compassione",
+          "creatività emotiva"
+        ],
+        "reversed": [
+          "Blocco emotivo",
+          "Cuore chiuso",
+          "Amore non accolto"
+        ]
+      },
+      "meaning": {
+        "upright": "L'amore nella sua forma più pura si offre a te. Apri il tuo cuore per ricevere.",
+        "reversed": "Il blocco emotivo può impedirti di ricevere amore. Esamina cosa ti chiude."
+      },
+      "yesNo": "yes",
+      "love": "L'amore nuovo e puro arriva nella tua vita. Preparati per il romanticismo.",
+      "career": "La creatività emotiva può arricchire il tuo lavoro. Segui la tua passione.",
+      "advice": "Apri il tuo cuore alle possibilità dell'amore in tutte le sue forme."
+    },
+    {
+      "id": 37,
+      "key": "minor-cups-02",
+      "name": "Due di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 2,
+      "image": "/cards/minor-cups-02.jpg",
+      "keywords": {
+        "upright": [
+          "unione",
+          "intesa",
+          "attrazione",
+          "connessione",
+          "equilibrio"
+        ],
+        "reversed": [
+          "Squilibrio nella coppia",
+          "Distanza",
+          "Armonia da ritrovare"
+        ]
+      },
+      "meaning": {
+        "upright": "Una connessione significativa si rafforza. L'unione dei cuori porta armonia.",
+        "reversed": "Lo squilibrio nella relazione ha bisogno di attenzione. Ristabilisci l'armonia."
+      },
+      "yesNo": "yes",
+      "love": "La connessione romantica profonda è presente o in arrivo. L'amore reciproco fiorisce.",
+      "career": "Nascono collaborazioni professionali vantaggiose. La collaborazione porta successo.",
+      "advice": "Coltiva le connessioni che ti elevano. I legami sani sono inestimabili."
+    },
+    {
+      "id": 38,
+      "key": "minor-cups-03",
+      "name": "Tre di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 3,
+      "image": "/cards/minor-cups-03.jpg",
+      "keywords": {
+        "upright": [
+          "celebrazione",
+          "amicizia",
+          "comunità",
+          "gioia",
+          "creatività collettiva"
+        ],
+        "reversed": [
+          "Tensioni nel gruppo",
+          "Esclusione",
+          "Eccessi"
+        ]
+      },
+      "meaning": {
+        "upright": "La celebrazione e la gioia condivisa arricchiscono la tua vita. Goditi i tuoi cari.",
+        "reversed": "Le dinamiche di gruppo possono essere problematiche. Cerca armonia o distanza."
+      },
+      "yesNo": "yes",
+      "love": "L'amore si celebra in comunità. Gli amici supportano il tuo romanticismo.",
+      "career": "Il lavoro di squadra porta successo e soddisfazione. Celebra i traguardi collettivi.",
+      "advice": "Celebra la vita con chi ami. La gioia condivisa si moltiplica."
+    },
+    {
+      "id": 39,
+      "key": "minor-cups-04",
+      "name": "Quattro di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 4,
+      "image": "/cards/minor-cups-04.jpg",
+      "keywords": {
+        "upright": [
+          "contemplazione",
+          "apatia",
+          "rivalutazione",
+          "meditazione",
+          "scontento"
+        ],
+        "reversed": [
+          "Apatia prolungata",
+          "Ritorno alla vita",
+          "Nuove opportunità"
+        ]
+      },
+      "meaning": {
+        "upright": "La contemplazione profonda è necessaria. Prenditi tempo per rivalutare ciò che desideri veramente.",
+        "reversed": "L'apatia prolungata non serve. È tempo di tornare a impegnarti con la vita."
+      },
+      "yesNo": "maybe",
+      "love": "Lo scontento romantico ha bisogno di essere esaminato. Cosa manca veramente?",
+      "career": "L'insoddisfazione professionale invita alla riflessione. Cosa vuoi veramente?",
+      "advice": "La contemplazione ha il suo posto, ma non perderti in essa indefinitamente."
+    },
+    {
+      "id": 40,
+      "key": "minor-cups-05",
+      "name": "Cinque di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 5,
+      "image": "/cards/minor-cups-05.jpg",
+      "keywords": {
+        "upright": [
+          "lutto",
+          "perdita",
+          "delusione",
+          "rimpianto",
+          "lasciare andare"
+        ],
+        "reversed": [
+          "Guarigione",
+          "Andare avanti",
+          "Dolore che trattiene"
+        ]
+      },
+      "meaning": {
+        "upright": "Dolore per una perdita o una delusione. Il Cinque di Coppe parla di tristezza, ma mostra anche le coppe ancora in piedi: la speranza non è perduta.",
+        "reversed": "La guarigione comincia, oppure resti bloccato nel dolore. È tempo di andare avanti."
+      },
+      "yesNo": "no",
+      "love": "Tristezza per una separazione o una delusione. La guarigione arriva lentamente.",
+      "career": "Superare una battuta d'arresto professionale e imparare dagli errori.",
+      "advice": "Concediti di soffrire, ma guarda anche ciò che ti è rimasto. La guarigione arriverà."
+    },
+    {
+      "id": 41,
+      "key": "minor-cups-06",
+      "name": "Sei di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 6,
+      "image": "/cards/minor-cups-06.jpg",
+      "keywords": {
+        "upright": [
+          "nostalgia",
+          "innocenza",
+          "infanzia",
+          "ricordi",
+          "doni"
+        ],
+        "reversed": [
+          "Prigionia nel passato",
+          "Ferite d’infanzia",
+          "Nostalgia"
+        ]
+      },
+      "meaning": {
+        "upright": "Dolci ricordi e innocenza. Il Sei di Coppe parla di nostalgia, di infanzia e di doni affettuosi che arrivano dal passato.",
+        "reversed": "Prigioniero del passato o di ferite dell'infanzia. È tempo di guardare avanti."
+      },
+      "yesNo": "yes",
+      "love": "Una vecchia fiamma ritorna, oppure un romanticismo pieno di nostalgia.",
+      "career": "Vecchi colleghi o mentori. Far fruttare le esperienze passate.",
+      "advice": "Custodisci i bei ricordi, ma vivi nel presente. Il passato è un maestro, non una casa."
+    },
+    {
+      "id": 42,
+      "key": "minor-cups-07",
+      "name": "Sette di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 7,
+      "image": "/cards/minor-cups-07.jpg",
+      "keywords": {
+        "upright": [
+          "sogni",
+          "illusione",
+          "scelte",
+          "fantasia",
+          "tentazione"
+        ],
+        "reversed": [
+          "Chiarezza",
+          "Scelta realistica",
+          "Fuga nei sogni"
+        ]
+      },
+      "meaning": {
+        "upright": "Tante possibilità, ma quali sono reali? Il Sette di Coppe parla di sogni e fantasie: è il momento di distinguere i desideri dalle illusioni.",
+        "reversed": "Chiarezza sui tuoi desideri, oppure fuga nei sogni ad occhi aperti."
+      },
+      "yesNo": "maybe",
+      "love": "Fantasie romantiche o aspettative irrealistiche da mettere alla prova.",
+      "career": "Tante opzioni, ma non tutte sono realizzabili. Scegli con chiarezza.",
+      "advice": "I sogni sono importanti, ma verifica quali sono realistici. Concentrati."
+    },
+    {
+      "id": 43,
+      "key": "minor-cups-08",
+      "name": "Otto di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 8,
+      "image": "/cards/minor-cups-08.jpg",
+      "keywords": {
+        "upright": [
+          "partenza",
+          "transizione",
+          "ricerca",
+          "abbandono",
+          "profondità"
+        ],
+        "reversed": [
+          "Paura di partire",
+          "Indecisione",
+          "Restare per abitudine"
+        ]
+      },
+      "meaning": {
+        "upright": "Il momento di partire è arrivato. Ciò che era non soddisfa più la tua anima in crescita.",
+        "reversed": "La paura di partire può trattenerti in situazioni che non ti servono più."
+      },
+      "yesNo": "no",
+      "love": "Lasciare una relazione che non soddisfa più può essere necessario per la tua crescita.",
+      "career": "Lasciare un lavoro o una carriera che non ti soddisfa più può essere necessario.",
+      "advice": "Quando qualcosa non soddisfa più la tua anima, è legittimo partire in cerca di più."
+    },
+    {
+      "id": 44,
+      "key": "minor-cups-09",
+      "name": "Nove di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 9,
+      "image": "/cards/minor-cups-09.jpg",
+      "keywords": {
+        "upright": [
+          "soddisfazione",
+          "desiderio realizzato",
+          "gratitudine",
+          "benessere",
+          "abbondanza emotiva"
+        ],
+        "reversed": [
+          "Soddisfazione superficiale",
+          "Vuoto interiore",
+          "Desideri inappagati"
+        ]
+      },
+      "meaning": {
+        "upright": "I desideri del cuore si realizzano. Questo è un momento di profonda soddisfazione.",
+        "reversed": "La soddisfazione superficiale non riempie il vuoto interiore. Cerca più in profondità."
+      },
+      "yesNo": "yes",
+      "love": "La soddisfazione romantica è alta. Goditi questo periodo di pienezza amorosa.",
+      "career": "I traguardi professionali portano soddisfazione meritata. Celebra il tuo successo.",
+      "advice": "Goditi pienamente ciò che hai raggiunto. La gratitudine moltiplica le benedizioni."
+    },
+    {
+      "id": 45,
+      "key": "minor-cups-10",
+      "name": "Dieci di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 10,
+      "image": "/cards/minor-cups-10.jpg",
+      "keywords": {
+        "upright": [
+          "armonia",
+          "famiglia",
+          "pienezza",
+          "felicità duratura",
+          "casa"
+        ],
+        "reversed": [
+          "Armonia familiare disturbata",
+          "Legami da ricucire",
+          "Ideali delusi"
+        ]
+      },
+      "meaning": {
+        "upright": "L'armonia familiare e la pienezza emotiva ti circondano. Questo è il sogno realizzato.",
+        "reversed": "L'armonia familiare potrebbe essere disturbata. Lavora per ristabilire i legami."
+      },
+      "yesNo": "yes",
+      "love": "L'amore romantico trova pienezza nell'impegno e nella famiglia. Il sogno si realizza.",
+      "career": "L'equilibrio tra lavoro e vita familiare è essenziale e raggiungibile.",
+      "advice": "Coltiva l'armonia nella tua casa e famiglia. Questa è la vera ricchezza."
+    },
+    {
+      "id": 46,
+      "key": "minor-cups-11-page",
+      "name": "Fante di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 11,
+      "image": "/cards/minor-cups-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "sensibilità",
+          "creatività",
+          "intuizione giovanile",
+          "messaggi",
+          "nuovo amore"
+        ],
+        "reversed": [
+          "Sensibilità estrema",
+          "Immaturità emotiva",
+          "Blocco creativo"
+        ]
+      },
+      "meaning": {
+        "upright": "La sensibilità emotiva è un dono, non una debolezza. Abbracciala con orgoglio.",
+        "reversed": "La sensibilità estrema può causare dolore inutile. Sviluppa la resilienza."
+      },
+      "yesNo": "yes",
+      "love": "Un nuovo amore può apparire, portando freschezza ed emozione.",
+      "career": "La creatività emotiva arricchisce il lavoro, specialmente nelle arti.",
+      "advice": "Onora la tua sensibilità mentre sviluppi la forza per proteggerla."
+    },
+    {
+      "id": 47,
+      "key": "minor-cups-12-knight",
+      "name": "Cavaliere di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 12,
+      "image": "/cards/minor-cups-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "romanticismo",
+          "fascino",
+          "immaginazione",
+          "idealismo",
+          "proposte"
+        ],
+        "reversed": [
+          "Fascino superficiale",
+          "Manipolazione",
+          "Promesse vuote"
+        ]
+      },
+      "meaning": {
+        "upright": "Il romanticismo e il fascino entrano nella tua vita. Emerge un ammiratore, o un lato romantico di te.",
+        "reversed": "Il fascino può essere superficiale o manipolatore. Guarda oltre le apparenze."
+      },
+      "yesNo": "yes",
+      "love": "Il romanticismo cavalleresco e appassionato entra in scena. Goditi il corteggiamento.",
+      "career": "La creatività e il fascino possono aprire porte professionali.",
+      "advice": "Segui il tuo cuore ma mantieni gli occhi aperti. Il romanticismo è bello ma richiede discernimento."
+    },
+    {
+      "id": 48,
+      "key": "minor-cups-13-queen",
+      "name": "Regina di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 13,
+      "image": "/cards/minor-cups-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "compassione",
+          "intuizione",
+          "guarigione emotiva",
+          "sensibilità",
+          "amore incondizionato"
+        ],
+        "reversed": [
+          "Compassione che sfinisce",
+          "Confini assenti",
+          "Dipendenza emotiva"
+        ]
+      },
+      "meaning": {
+        "upright": "La compassione e l'intuizione profonda sono i tuoi doni. Usali per guarire e nutrire.",
+        "reversed": "La compassione mal indirizzata può esaurire. Prenditi cura dei tuoi bisogni emotivi."
+      },
+      "yesNo": "yes",
+      "love": "L'amore profondo e compassionevole caratterizza la tua esperienza romantica.",
+      "career": "Le carriere di guarigione, consulenza o cura sono favorite.",
+      "advice": "La tua profondità emotiva è un tesoro. Condividila con saggezza e confini sani."
+    },
+    {
+      "id": 49,
+      "key": "minor-cups-14-king",
+      "name": "Re di Coppe",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 14,
+      "image": "/cards/minor-cups-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "equilibrio emotivo",
+          "compassione",
+          "diplomazia",
+          "saggezza del cuore",
+          "controllo"
+        ],
+        "reversed": [
+          "Emozioni represse",
+          "Freddezza",
+          "Manipolazione emotiva"
+        ]
+      },
+      "meaning": {
+        "upright": "Il dominio delle emozioni, unito alla compassione, è la tua forza. Guidi con la saggezza del cuore.",
+        "reversed": "Le emozioni represse possono causare problemi. Permetti che fluiscano in modo sano."
+      },
+      "yesNo": "yes",
+      "love": "L'amore maturo ed equilibrato è possibile. La saggezza emotiva guida la relazione.",
+      "career": "La leadership compassionevole guadagna rispetto e lealtà. Guida con il cuore.",
+      "advice": "Guida con il cuore saggio che bilancia sentimento e ragione."
+    },
+    {
+      "id": 50,
+      "key": "minor-swords-01-ace",
+      "name": "Asso di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 1,
+      "image": "/cards/minor-swords-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "chiarezza",
+          "verità",
+          "nuovo pensiero",
+          "giustizia",
+          "trionfo mentale"
+        ],
+        "reversed": [
+          "Confusione mentale",
+          "Giudizio offuscato",
+          "Parole dure"
+        ]
+      },
+      "meaning": {
+        "upright": "La chiarezza mentale fende la confusione. La verità si rivela con precisione.",
+        "reversed": "La confusione mentale può offuscare il giudizio. Cerca chiarezza prima di agire."
+      },
+      "yesNo": "yes",
+      "love": "La chiarezza sui sentimenti è possibile ora. La verità in amore prevale.",
+      "career": "Le idee chiare e la comunicazione precisa favoriscono il successo professionale.",
+      "advice": "Usa il potere della tua mente con integrità. La chiarezza è un'arma a doppio taglio."
+    },
+    {
+      "id": 51,
+      "key": "minor-swords-02",
+      "name": "Due di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 2,
+      "image": "/cards/minor-swords-02.jpg",
+      "keywords": {
+        "upright": [
+          "indecisione",
+          "equilibrio",
+          "stallo",
+          "opzioni",
+          "pace tesa"
+        ],
+        "reversed": [
+          "Indecisione prolungata",
+          "Blocco",
+          "Scelta rimandata"
+        ]
+      },
+      "meaning": {
+        "upright": "L'indecisione o lo stallo richiedono pazienza. Non affrettarti.",
+        "reversed": "L'indecisione prolungata causa più danni di una cattiva decisione. Scegli."
+      },
+      "yesNo": "maybe",
+      "love": "L'indecisione romantica può creare tensione. Alla fine dovrai scegliere.",
+      "career": "Le decisioni professionali difficili richiedono riflessione, non paralisi.",
+      "advice": "A volte l'indecisione è saggezza travestita. Ma non prolungarla all'infinito."
+    },
+    {
+      "id": 52,
+      "key": "minor-swords-03",
+      "name": "Tre di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 3,
+      "image": "/cards/minor-swords-03.jpg",
+      "keywords": {
+        "upright": [
+          "dolore",
+          "cuore spezzato",
+          "tristezza",
+          "tradimento",
+          "liberazione"
+        ],
+        "reversed": [
+          "Cuore che guarisce",
+          "Ripresa",
+          "Perdono"
+        ]
+      },
+      "meaning": {
+        "upright": "Il dolore del cuore è reale e merita riconoscimento. Permetti che le lacrime fluiscano.",
+        "reversed": "La ripresa dal dolore inizia. Il cuore inizia a guarire."
+      },
+      "yesNo": "no",
+      "love": "Il cuore spezzato o il tradimento potrebbero essere presenti. Concediti il lutto necessario.",
+      "career": "Le delusioni professionali possono fare male. Impara e vai avanti.",
+      "advice": "Il dolore fa parte dell'esperienza umana. Non negarlo, ma non annegarci dentro."
+    },
+    {
+      "id": 53,
+      "key": "minor-swords-04",
+      "name": "Quattro di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 4,
+      "image": "/cards/minor-swords-04.jpg",
+      "keywords": {
+        "upright": [
+          "riposo",
+          "recupero",
+          "contemplazione",
+          "ritiro",
+          "pace mentale"
+        ],
+        "reversed": [
+          "Ritorno all’attività",
+          "Irrequietezza",
+          "Riposo concluso"
+        ]
+      },
+      "meaning": {
+        "upright": "Il riposo e il recupero sono essenziali ora. Ritirati per guarire.",
+        "reversed": "Il riposo è stato sufficiente. È il momento di tornare all'attività."
+      },
+      "yesNo": "maybe",
+      "love": "Un tempo di riflessione sulla relazione può essere benefico.",
+      "career": "Il riposo dal lavoro è necessario per mantenere la produttività.",
+      "advice": "Il riposo non è pigrizia. È preparazione per ciò che viene."
+    },
+    {
+      "id": 54,
+      "key": "minor-swords-05",
+      "name": "Cinque di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 5,
+      "image": "/cards/minor-swords-05.jpg",
+      "keywords": {
+        "upright": [
+          "conflitto",
+          "sconfitta",
+          "vittoria vuota",
+          "tensione",
+          "resa"
+        ],
+        "reversed": [
+          "Riconciliazione",
+          "Pace possibile",
+          "Rinuncia all’orgoglio"
+        ]
+      },
+      "meaning": {
+        "upright": "Il conflitto può portare alla vittoria, ma a quale prezzo? Valuta se ne vale la pena.",
+        "reversed": "Il desiderio di riconciliazione emerge. La pace è possibile se entrambi la cercano."
+      },
+      "yesNo": "no",
+      "love": "I conflitti nella coppia possono sfuggire di mano. Cerca la pace.",
+      "career": "I conflitti professionali possono fare più danni che benefici.",
+      "advice": "Non tutte le battaglie meritano di essere combattute. A volte ritirarsi è vincere."
+    },
+    {
+      "id": 55,
+      "key": "minor-swords-06",
+      "name": "Sei di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 6,
+      "image": "/cards/minor-swords-06.jpg",
+      "keywords": {
+        "upright": [
+          "transizione",
+          "movimento",
+          "guarigione graduale",
+          "viaggio",
+          "sollievo"
+        ],
+        "reversed": [
+          "Transizione bloccata",
+          "Resistenza",
+          "Questioni in sospeso"
+        ]
+      },
+      "meaning": {
+        "upright": "La transizione verso acque più calme è in corso. Il sollievo viene gradualmente.",
+        "reversed": "La transizione potrebbe essere bloccata o ostacolata. Esamina cosa ti trattiene."
+      },
+      "yesNo": "maybe",
+      "love": "La relazione potrebbe essere in transizione verso un luogo più sano.",
+      "career": "La transizione professionale verso condizioni migliori è in corso.",
+      "advice": "Il viaggio verso la pace può essere lento ma è costante. Mantieni la rotta."
+    },
+    {
+      "id": 56,
+      "key": "minor-swords-07",
+      "name": "Sette di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 7,
+      "image": "/cards/minor-swords-07.jpg",
+      "keywords": {
+        "upright": [
+          "strategia",
+          "astuzia",
+          "inganno",
+          "indipendenza",
+          "evasione"
+        ],
+        "reversed": [
+          "Inganno scoperto",
+          "Verità alla luce",
+          "Rimorso"
+        ]
+      },
+      "meaning": {
+        "upright": "La strategia e l'astuzia possono essere necessarie. Ma esamina la tua integrità.",
+        "reversed": "Gli inganni possono essere scoperti. La verità viene alla luce."
+      },
+      "yesNo": "no",
+      "love": "Inganni o segreti potrebbero pesare sulla relazione. Cerca la verità.",
+      "career": "L'astuzia professionale può essere necessaria ma mantieni l'etica.",
+      "advice": "L'astuzia ha il suo posto ma non a scapito dell'integrità."
+    },
+    {
+      "id": 57,
+      "key": "minor-swords-08",
+      "name": "Otto di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 8,
+      "image": "/cards/minor-swords-08.jpg",
+      "keywords": {
+        "upright": [
+          "restrizione",
+          "confusione",
+          "impotenza",
+          "autocensura",
+          "legame mentale"
+        ],
+        "reversed": [
+          "Liberazione",
+          "Nuove possibilità",
+          "Fine del blocco mentale"
+        ]
+      },
+      "meaning": {
+        "upright": "Le restrizioni che senti possono essere più mentali che reali. Esaminale.",
+        "reversed": "La liberazione dai legami mentali inizia. Vedi nuove possibilità."
+      },
+      "yesNo": "no",
+      "love": "Le restrizioni in amore possono essere più mentali che reali. Liberati.",
+      "career": "Ti senti intrappolato professionalmente ma potrebbe essere solo una percezione. Esplora le opzioni.",
+      "advice": "Le prigioni più forti sono quelle che costruiamo nella nostra mente."
+    },
+    {
+      "id": 58,
+      "key": "minor-swords-09",
+      "name": "Nove di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 9,
+      "image": "/cards/minor-swords-09.jpg",
+      "keywords": {
+        "upright": [
+          "ansia",
+          "preoccupazione",
+          "incubi",
+          "disperazione",
+          "sofferenza mentale"
+        ],
+        "reversed": [
+          "Ansia che si allevia",
+          "Speranza",
+          "Ritorno della calma"
+        ]
+      },
+      "meaning": {
+        "upright": "L'ansia e le preoccupazioni forse ti stanno sopraffacendo. Cerca sollievo.",
+        "reversed": "Il sollievo dall'ansia è all'orizzonte. La speranza ritorna."
+      },
+      "yesNo": "no",
+      "love": "Le preoccupazioni sulla relazione potrebbero essere esagerate. Parla e verifica.",
+      "career": "L'ansia legata al lavoro forse ti sta facendo vedere la realtà distorta. Cerca una prospettiva più ampia.",
+      "advice": "La mente può creare sofferenza che non corrisponde alla realtà. Verifica le tue paure."
+    },
+    {
+      "id": 59,
+      "key": "minor-swords-10",
+      "name": "Dieci di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 10,
+      "image": "/cards/minor-swords-10.jpg",
+      "keywords": {
+        "upright": [
+          "fine",
+          "perdita totale",
+          "tradimento profondo",
+          "rinascita",
+          "punto più basso"
+        ],
+        "reversed": [
+          "Ripresa",
+          "Fine del peggio",
+          "Ripartenza"
+        ]
+      },
+      "meaning": {
+        "upright": "La fine è arrivata. Il peggio è passato e rimane solo la rinascita.",
+        "reversed": "Comincia la ripresa dopo la devastazione. Il momento peggiore è già passato."
+      },
+      "yesNo": "no",
+      "love": "La fine di una relazione o di una fase può sembrare devastante. Ma sopravviverai.",
+      "career": "La fine di una carriera o di un lavoro può sembrare catastrofica. È un nuovo inizio.",
+      "advice": "La fine drammatica è anche un inizio. Ogni morte porta rinascita."
+    },
+    {
+      "id": 60,
+      "key": "minor-swords-11-page",
+      "name": "Fante di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 11,
+      "image": "/cards/minor-swords-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "curiosità",
+          "nuove idee",
+          "vigilanza",
+          "messaggi",
+          "verità giovanile"
+        ],
+        "reversed": [
+          "Idee acerbe",
+          "Pensiero superficiale",
+          "Pettegolezzi"
+        ]
+      },
+      "meaning": {
+        "upright": "La curiosità mentale è sveglia. Nuove idee e prospettive emergono.",
+        "reversed": "Le idee potrebbero essere poco sviluppate o il pensiero superficiale."
+      },
+      "yesNo": "maybe",
+      "love": "Nuove prospettive sull'amore possono emergere. Resta aperto.",
+      "career": "Le nuove idee professionali meritano esplorazione. Sii curioso.",
+      "advice": "Mantieni la mente aperta alle nuove idee ma verifica le informazioni."
+    },
+    {
+      "id": 61,
+      "key": "minor-swords-12-knight",
+      "name": "Cavaliere di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 12,
+      "image": "/cards/minor-swords-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "azione rapida",
+          "ambizione",
+          "determinazione",
+          "comunicazione diretta",
+          "impazienza"
+        ],
+        "reversed": [
+          "Fretta",
+          "Errori d’impulso",
+          "Aggressività"
+        ]
+      },
+      "meaning": {
+        "upright": "L'azione rapida e decisa è necessaria. Avanza con determinazione.",
+        "reversed": "La fretta eccessiva può causare errori. Modera la velocità."
+      },
+      "yesNo": "maybe",
+      "love": "La comunicazione diretta sui sentimenti può essere necessaria. Sii coraggioso.",
+      "career": "Agire rapidamente sul lavoro può portare risultati. Ma evita gli errori dovuti alla fretta.",
+      "advice": "L'azione decisa ha il suo momento. Assicurati che questo sia quel momento."
+    },
+    {
+      "id": 62,
+      "key": "minor-swords-13-queen",
+      "name": "Regina di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 13,
+      "image": "/cards/minor-swords-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "chiarezza",
+          "indipendenza",
+          "percezione acuta",
+          "onestà",
+          "esperienza"
+        ],
+        "reversed": [
+          "Freddezza emotiva",
+          "Critica eccessiva",
+          "Distacco"
+        ]
+      },
+      "meaning": {
+        "upright": "La chiarezza mentale e la percezione acuta sono i tuoi punti di forza. Vedi oltre le illusioni.",
+        "reversed": "La freddezza emotiva potrebbe pesare sulle tue relazioni. Trova l'equilibrio."
+      },
+      "yesNo": "maybe",
+      "love": "Hai le idee chiare su ciò che vuoi in amore. Comunicalo con onestà.",
+      "career": "La percezione acuta ti dà un vantaggio professionale. Vedi ciò che altri non vedono.",
+      "advice": "La chiarezza mentale è un dono. Usala con compassione, non come arma."
+    },
+    {
+      "id": 63,
+      "key": "minor-swords-14-king",
+      "name": "Re di Spade",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 14,
+      "image": "/cards/minor-swords-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "autorità intellettuale",
+          "verità",
+          "giudizio giusto",
+          "disciplina mentale",
+          "leadership chiara"
+        ],
+        "reversed": [
+          "Manipolazione",
+          "Abuso di potere",
+          "Mancanza di empatia"
+        ]
+      },
+      "meaning": {
+        "upright": "L'autorità intellettuale e il giudizio giusto sono i tuoi strumenti. Guida con chiarezza.",
+        "reversed": "Il potere intellettuale può essere usato per manipolare. Esamina le tue intenzioni."
+      },
+      "yesNo": "maybe",
+      "love": "Hai le idee chiare in amore. È il momento di prendere decisioni.",
+      "career": "La leadership intellettuale ti distingue professionalmente.",
+      "advice": "Guida con la mente chiara ma non dimenticare il cuore."
+    },
+    {
+      "id": 64,
+      "key": "minor-pentacles-01-ace",
+      "name": "Asso di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 1,
+      "image": "/cards/minor-pentacles-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "opportunità materiale",
+          "prosperità",
+          "nuovo inizio",
+          "manifestazione",
+          "abbondanza"
+        ],
+        "reversed": [
+          "Opportunità sprecata",
+          "Scarsa pianificazione",
+          "Insicurezza economica"
+        ]
+      },
+      "meaning": {
+        "upright": "Un'opportunità materiale significativa si presenta. Coglila con entrambe le mani.",
+        "reversed": "Le opportunità materiali possono passare inosservate o essere sprecate."
+      },
+      "yesNo": "yes",
+      "love": "L'amore può manifestarsi in forme tangibili. Le azioni parlano.",
+      "career": "Un'opportunità professionale preziosa si presenta. Non lasciarla sfuggire.",
+      "advice": "Riconosci le opportunità materiali quando si presentano. Sono reali."
+    },
+    {
+      "id": 65,
+      "key": "minor-pentacles-02",
+      "name": "Due di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 2,
+      "image": "/cards/minor-pentacles-02.jpg",
+      "keywords": {
+        "upright": [
+          "equilibrio",
+          "adattabilità",
+          "giocoleria",
+          "flessibilità",
+          "gestione"
+        ],
+        "reversed": [
+          "Squilibrio",
+          "Stress",
+          "Troppi impegni"
+        ]
+      },
+      "meaning": {
+        "upright": "L'equilibrio tra più responsabilità è possibile. Adattati e segui il flusso.",
+        "reversed": "Lo squilibrio potrebbe causarti stress. Qualcosa deve cedere."
+      },
+      "yesNo": "maybe",
+      "love": "L'equilibrio tra l'amore e altre responsabilità ha bisogno di attenzione.",
+      "career": "L'equilibrio tra più progetti o lavori è impegnativo ma possibile.",
+      "advice": "La vita è un atto di equilibrio costante. Accetta il flusso."
+    },
+    {
+      "id": 66,
+      "key": "minor-pentacles-03",
+      "name": "Tre di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 3,
+      "image": "/cards/minor-pentacles-03.jpg",
+      "keywords": {
+        "upright": [
+          "lavoro di squadra",
+          "collaborazione",
+          "abilità",
+          "apprendimento",
+          "pianificazione"
+        ],
+        "reversed": [
+          "Conflitti nel team",
+          "Scarsa armonia",
+          "Progresso frenato"
+        ]
+      },
+      "meaning": {
+        "upright": "Il lavoro di squadra e la collaborazione producono eccellenza. Unisci le forze.",
+        "reversed": "I conflitti nel team possono ostacolare il progresso. Cerca armonia."
+      },
+      "yesNo": "yes",
+      "love": "La relazione si costruisce insieme, come una squadra. Lavora in collaborazione.",
+      "career": "Il lavoro di squadra produce risultati superiori. Collabora efficacemente.",
+      "advice": "La collaborazione eleva la qualità del lavoro. Non agire da solo quando la squadra può aiutarti."
+    },
+    {
+      "id": 67,
+      "key": "minor-pentacles-04",
+      "name": "Quattro di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 4,
+      "image": "/cards/minor-pentacles-04.jpg",
+      "keywords": {
+        "upright": [
+          "sicurezza",
+          "possessività",
+          "conservazione",
+          "controllo",
+          "stabilità"
+        ],
+        "reversed": [
+          "Generosità",
+          "Lasciare il controllo",
+          "Paura di perdere"
+        ]
+      },
+      "meaning": {
+        "upright": "La sicurezza materiale è stabilita. Ma a quale prezzo per la tua flessibilità?",
+        "reversed": "La generosità sostituisce l'avidità. Lasciar andare porta più che aggrapparsi."
+      },
+      "yesNo": "maybe",
+      "love": "La possessività in amore può soffocare. Dai spazio per crescere.",
+      "career": "La sicurezza professionale va bene, ma non limitare le opportunità.",
+      "advice": "La sicurezza è preziosa ma non deve diventare una prigione."
+    },
+    {
+      "id": 68,
+      "key": "minor-pentacles-05",
+      "name": "Cinque di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 5,
+      "image": "/cards/minor-pentacles-05.jpg",
+      "keywords": {
+        "upright": [
+          "difficoltà",
+          "perdita",
+          "isolamento",
+          "preoccupazione materiale",
+          "esclusione"
+        ],
+        "reversed": [
+          "Ripresa",
+          "Speranza",
+          "Fine delle difficoltà"
+        ]
+      },
+      "meaning": {
+        "upright": "Le difficoltà materiali possono sembrare travolgenti. Ma l'aiuto è disponibile.",
+        "reversed": "La ripresa dalle difficoltà inizia. La speranza ritorna."
+      },
+      "yesNo": "no",
+      "love": "Le difficoltà possono mettere alla prova la relazione. Supportatevi a vicenda.",
+      "career": "Le difficoltà professionali sono temporanee. Cerca alternative e supporto.",
+      "advice": "In tempi difficili, cercare aiuto è saggezza, non debolezza."
+    },
+    {
+      "id": 69,
+      "key": "minor-pentacles-06",
+      "name": "Sei di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 6,
+      "image": "/cards/minor-pentacles-06.jpg",
+      "keywords": {
+        "upright": [
+          "generosità",
+          "dare e ricevere",
+          "carità",
+          "equilibrio",
+          "condivisione"
+        ],
+        "reversed": [
+          "Dare e ricevere in squilibrio",
+          "Debiti",
+          "Generosità interessata"
+        ]
+      },
+      "meaning": {
+        "upright": "Il flusso del dare e ricevere è equilibrato. La generosità circola.",
+        "reversed": "Lo squilibrio nel dare e ricevere ha bisogno di attenzione. Dai troppo o troppo poco?"
+      },
+      "yesNo": "yes",
+      "love": "L'amore generoso fluisce in entrambe le direzioni. Dai e ricevi liberamente.",
+      "career": "La generosità professionale, come fare da mentore, ritorna moltiplicata.",
+      "advice": "La generosità genuina non si aspetta nulla in cambio. Dai con il cuore."
+    },
+    {
+      "id": 70,
+      "key": "minor-pentacles-07",
+      "name": "Sette di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 7,
+      "image": "/cards/minor-pentacles-07.jpg",
+      "keywords": {
+        "upright": [
+          "valutazione",
+          "pazienza",
+          "investimento",
+          "ricompensa",
+          "crescita"
+        ],
+        "reversed": [
+          "Impazienza",
+          "Abbandono prematuro",
+          "Frustrazione"
+        ]
+      },
+      "meaning": {
+        "upright": "È tempo di valutare il progresso dei tuoi investimenti. I frutti maturano lentamente.",
+        "reversed": "L'impazienza può portarti ad abbandonare prima del raccolto. Persevera."
+      },
+      "yesNo": "maybe",
+      "love": "Le relazioni richiedono tempo per maturare. Sii paziente con la crescita.",
+      "career": "Il duro lavoro alla fine produce risultati. Mantieni lo sforzo.",
+      "advice": "Il successo raramente è istantaneo. Continua a lavorare con pazienza."
+    },
+    {
+      "id": 71,
+      "key": "minor-pentacles-08",
+      "name": "Otto di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 8,
+      "image": "/cards/minor-pentacles-08.jpg",
+      "keywords": {
+        "upright": [
+          "maestria",
+          "abilità",
+          "artigianato",
+          "dedizione",
+          "perfezionamento"
+        ],
+        "reversed": [
+          "Perfezionismo",
+          "Demotivazione",
+          "Lavoro trascurato"
+        ]
+      },
+      "meaning": {
+        "upright": "La dedizione alla tua arte produce maestria. Il lavoro accurato dà frutti.",
+        "reversed": "Il perfezionismo può diventare un ostacolo. Sappi quando è abbastanza."
+      },
+      "yesNo": "yes",
+      "love": "Lavorare sulle abilità relazionali migliora l'amore. Pratica e impara.",
+      "career": "La dedizione al tuo mestiere ti porta verso la maestria professionale.",
+      "advice": "La maestria viene dalla pratica dedicata. Non ci sono scorciatoie verso la padronanza."
+    },
+    {
+      "id": 72,
+      "key": "minor-pentacles-09",
+      "name": "Nove di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 9,
+      "image": "/cards/minor-pentacles-09.jpg",
+      "keywords": {
+        "upright": [
+          "abbondanza",
+          "lusso",
+          "autosufficienza",
+          "disciplina",
+          "raffinatezza"
+        ],
+        "reversed": [
+          "Dipendenza materiale",
+          "Successo vuoto",
+          "Insicurezza"
+        ]
+      },
+      "meaning": {
+        "upright": "L'abbondanza materiale e l'autosufficienza sono tue. Goditi il lusso guadagnato.",
+        "reversed": "La dipendenza da altri per la sicurezza materiale può essere limitante."
+      },
+      "yesNo": "yes",
+      "love": "L'indipendenza personale rafforza le relazioni sane.",
+      "career": "Il successo professionale porta ricompense meritate. Goditele.",
+      "advice": "Goditi i frutti del tuo lavoro con gratitudine e grazia."
+    },
+    {
+      "id": 73,
+      "key": "minor-pentacles-10",
+      "name": "Dieci di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 10,
+      "image": "/cards/minor-pentacles-10.jpg",
+      "keywords": {
+        "upright": [
+          "eredità",
+          "patrimonio",
+          "ricchezza generazionale",
+          "tradizione",
+          "famiglia"
+        ],
+        "reversed": [
+          "Conflitti per denaro",
+          "Liti per l’eredità",
+          "Tensioni familiari"
+        ]
+      },
+      "meaning": {
+        "upright": "L'eredità materiale e spirituale si costruisce per le generazioni future.",
+        "reversed": "I conflitti familiari per eredità o denaro possono emergere."
+      },
+      "yesNo": "yes",
+      "love": "L'amore che costruisce una famiglia e una casa lascia un'eredità.",
+      "career": "Il successo professionale può creare un'eredità duratura.",
+      "advice": "Costruisci qualcosa che duri oltre la tua vita. L'eredità conta."
+    },
+    {
+      "id": 74,
+      "key": "minor-pentacles-11-page",
+      "name": "Fante di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 11,
+      "image": "/cards/minor-pentacles-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "apprendimento",
+          "opportunità",
+          "manifestazione",
+          "diligenza",
+          "nuovi inizi materiali"
+        ],
+        "reversed": [
+          "Mancanza di concentrazione",
+          "Opportunità persa",
+          "Inazione"
+        ]
+      },
+      "meaning": {
+        "upright": "Le opportunità di apprendimento e crescita materiale si presentano.",
+        "reversed": "Le opportunità possono essere sprecate per mancanza di azione o focus."
+      },
+      "yesNo": "yes",
+      "love": "Imparare le abilità dell'amore rafforza le relazioni.",
+      "career": "Le opportunità di apprendimento professionale sono preziose. Coglile.",
+      "advice": "Impara nuove abilità pratiche. La conoscenza applicabile è potere."
+    },
+    {
+      "id": 75,
+      "key": "minor-pentacles-12-knight",
+      "name": "Cavaliere di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 12,
+      "image": "/cards/minor-pentacles-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "duro lavoro",
+          "responsabilità",
+          "metodo",
+          "persistenza",
+          "affidabilità"
+        ],
+        "reversed": [
+          "Stagnazione",
+          "Lentezza",
+          "Noia"
+        ]
+      },
+      "meaning": {
+        "upright": "Il lavoro duro e metodico produce risultati solidi. Continua con persistenza.",
+        "reversed": "La lentezza eccessiva può diventare stagnazione. Accelera quando necessario."
+      },
+      "yesNo": "yes",
+      "love": "La stabilità e l'affidabilità rafforzano l'amore. Sii costante.",
+      "career": "Il lavoro metodico produce risultati professionali affidabili.",
+      "advice": "La persistenza metodica è il tuo miglior alleato. Continua passo dopo passo."
+    },
+    {
+      "id": 76,
+      "key": "minor-pentacles-13-queen",
+      "name": "Regina di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 13,
+      "image": "/cards/minor-pentacles-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "abbondanza",
+          "sicurezza",
+          "praticità",
+          "nutrimento",
+          "generosità terrena"
+        ],
+        "reversed": [
+          "Materialismo",
+          "Scarsa cura di sé",
+          "Distacco dall’essenziale"
+        ]
+      },
+      "meaning": {
+        "upright": "L'abbondanza fluisce attraverso di te verso gli altri. La tua generosità nutre.",
+        "reversed": "Il materialismo eccessivo può disconnetterti dall'essenziale."
+      },
+      "yesNo": "yes",
+      "love": "L'amore si esprime attraverso la cura pratica e il nutrimento.",
+      "career": "L'abbondanza professionale è possibile quando ti concentri sul valore reale.",
+      "advice": "Condividi la tua abbondanza con generosità ma prenditi cura anche di te."
+    },
+    {
+      "id": 77,
+      "key": "minor-pentacles-14-king",
+      "name": "Re di Denari",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 14,
+      "image": "/cards/minor-pentacles-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "successo materiale",
+          "abbondanza",
+          "sicurezza",
+          "leadership pratica",
+          "generosità"
+        ],
+        "reversed": [
+          "Avidità",
+          "Materialismo",
+          "Valori dimenticati"
+        ]
+      },
+      "meaning": {
+        "upright": "Il successo materiale e l'abbondanza sono sotto il tuo dominio. Hai costruito qualcosa di solido.",
+        "reversed": "Il materialismo o l'avidità possono oscurare valori più importanti."
+      },
+      "yesNo": "yes",
+      "love": "La stabilità e la sicurezza che garantisci rafforzano l'amore.",
+      "career": "Il successo professionale e l'abbondanza sono tuoi. Sei arrivato lontano.",
+      "advice": "Usa il tuo successo materiale per elevare gli altri. La vera ricchezza si condivide."
+    }
+  ],
+  "spreads": [
+    {
+      "id": "basic",
+      "name": "Stesa a 3 carte",
+      "description": "Passato, presente, futuro: ideale per orientarti in fretta.",
+      "cardCount": 3,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "love",
+        "career",
+        "decision"
+      ],
+      "positions": [
+        {
+          "label": "Passato",
+          "description": "Cosa ti ha portato qui"
+        },
+        {
+          "label": "Presente",
+          "description": "Dove ti trovi ora"
+        },
+        {
+          "label": "Futuro",
+          "description": "Verso dove si muove l'energia"
+        }
+      ]
+    },
+    {
+      "id": "fourElements",
+      "name": "Stesa dei Quattro Elementi",
+      "description": "4 carte per fuoco, acqua, aria e terra: dove sei in equilibrio e cosa ti manca in questo momento.",
+      "cardCount": 4,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal",
+        "spiritual"
+      ],
+      "positions": [
+        {
+          "label": "Fuoco",
+          "description": "La tua spinta, la tua passione e il tuo coraggio. La carta mostra per cosa ardi in questo momento – o dove la tua energia si sta esaurendo."
+        },
+        {
+          "label": "Acqua",
+          "description": "I tuoi sentimenti, le tue relazioni e la tua intuizione. Qui si vede cosa muove il tuo cuore e di cosa ha bisogno."
+        },
+        {
+          "label": "Aria",
+          "description": "I tuoi pensieri, le tue convinzioni e il tuo modo di comunicare. La carta mostra cosa ti dà chiarezza o cosa ti fa girare a vuoto nei pensieri."
+        },
+        {
+          "label": "Terra",
+          "description": "La tua quotidianità, il tuo lavoro, il rapporto con il tuo corpo e la tua sicurezza. Qui si tratta di cosa ti radica e di cosa c'è da fare concretamente."
+        }
+      ]
+    },
+    {
+      "id": "dreamInterpretation",
+      "name": "Interpretazione dei sogni con i tarocchi",
+      "description": "3 carte per un sogno: il suo messaggio, l'emozione che c'è dietro e cosa ha a che fare con la tua vita quotidiana.",
+      "cardCount": 3,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Messaggio del sogno",
+          "description": "L'immagine o il tema centrale del tuo sogno. La carta dà un titolo a ciò che hai sognato."
+        },
+        {
+          "label": "Emozione nascosta",
+          "description": "L'emozione sotto la superficie del sogno. Mostra ciò che dentro di te chiede attenzione, anche se di giorno lo metti da parte."
+        },
+        {
+          "label": "Legame con la vita quotidiana",
+          "description": "Dove il tema del sogno compare nella tua vita di tutti i giorni. La carta ti offre uno spunto su come affrontarlo."
+        }
+      ]
+    },
+    {
+      "id": "loveCross",
+      "name": "Croce dell'Amore",
+      "description": "5 carte per domande sulla relazione: tu, il partner, il legame, la sfida, l’esito.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "love"
+      ],
+      "positions": [
+        {
+          "label": "Tu",
+          "description": "La tua posizione e i tuoi sentimenti attuali"
+        },
+        {
+          "label": "Partner / l’altra persona",
+          "description": "L'energia dell'altro"
+        },
+        {
+          "label": "Legame",
+          "description": "Ciò che vi collega"
+        },
+        {
+          "label": "Sfida",
+          "description": "Ciò che va superato"
+        },
+        {
+          "label": "Esito",
+          "description": "Sviluppo possibile"
+        }
+      ]
+    },
+    {
+      "id": "celticCross",
+      "name": "Croce Celtica",
+      "description": "5 carte per domande complesse: situazione, sfida, fondamento, passato, futuro.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "decision",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Situazione",
+          "description": "Il tuo stato attuale"
+        },
+        {
+          "label": "Ostacolo",
+          "description": "Ciò che ti frena"
+        },
+        {
+          "label": "Fondamento",
+          "description": "La base della situazione"
+        },
+        {
+          "label": "Passato recente",
+          "description": "Ciò che ha influito di recente"
+        },
+        {
+          "label": "Potenziale",
+          "description": "Futuro possibile"
+        }
+      ]
+    },
+    {
+      "id": "careerGuidance",
+      "name": "Stesa del Lavoro",
+      "description": "5 carte per la tua vita professionale: dove ti trovi, i tuoi punti di forza, ostacoli, opportunità e il tuo prossimo passo.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "career",
+        "decision"
+      ],
+      "positions": [
+        {
+          "label": "La tua situazione lavorativa",
+          "description": "Dove ti trovi ora sul piano professionale. La carta descrive lo stato d'animo con cui pensi al tuo lavoro."
+        },
+        {
+          "label": "I tuoi punti di forza",
+          "description": "Ciò che porti con te. Qui emergono capacità e qualità su cui puoi contare, anche se tendi a sottovalutarle."
+        },
+        {
+          "label": "Ostacoli professionali",
+          "description": "Ciò che ti frena. La carta mostra circostanze esterne o dubbi interiori che in questo momento ostacolano il tuo cammino."
+        },
+        {
+          "label": "Opportunità",
+          "description": "Le possibilità che ti si aprono. Fai attenzione a una porta aperta che finora non hai notato."
+        },
+        {
+          "label": "Prossimo passo",
+          "description": "Un passo concreto che puoi compiere subito dopo. Abbastanza piccolo da realizzarlo a breve."
+        }
+      ]
+    },
+    {
+      "id": "shadowWork",
+      "name": "Stesa del Lavoro sull'Ombra",
+      "description": "5 carte per i lati di te che preferiresti non guardare: origine, fattore scatenante, dono nascosto e integrazione.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "La tua ombra",
+          "description": "Una parte di te che reprimi o rifiuti. La carta la mostra senza giudizio, perché tu possa conoscerla."
+        },
+        {
+          "label": "Origine",
+          "description": "Da dove viene quest'ombra. Spesso la radice sta in esperienze passate in cui ti faceva da protezione."
+        },
+        {
+          "label": "Fattore scatenante",
+          "description": "Ciò che risveglia l'ombra oggi. La carta mostra situazioni o persone di fronte alle quali reagisci con particolare forza."
+        },
+        {
+          "label": "Dono nascosto",
+          "description": "La forza racchiusa nell'ombra. Ciò che rifiuti spesso porta con sé una capacità che ti può essere molto utile."
+        },
+        {
+          "label": "Integrazione",
+          "description": "Come puoi accogliere questa parte di te. La carta suggerisce un prossimo passo delicato, perché possa appartenerti."
+        }
+      ]
+    },
+    {
+      "id": "horseshoe",
+      "name": "Stesa a Ferro di Cavallo",
+      "description": "7 carte ad arco: passato, presente, influenze nascoste, ostacoli, ambiente, consiglio e prospettiva.",
+      "cardCount": 7,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "decision",
+        "love",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Passato",
+          "description": "Ciò che ha plasmato la situazione. La carta mostra esperienze e decisioni che fanno sentire il loro effetto ancora oggi."
+        },
+        {
+          "label": "Presente",
+          "description": "Dove ti trovi adesso. Qui emergono l'atmosfera e la situazione in cui poni la tua domanda."
+        },
+        {
+          "label": "Influenze nascoste",
+          "description": "Ciò che agisce dietro le quinte senza che tu te ne accorga. Spesso si tratta di aspettative non dette, vecchi schemi o circostanze che ancora non vedi."
+        },
+        {
+          "label": "Ostacoli",
+          "description": "Ciò che ti sbarra la strada. La carta mostra se l'ostacolo si trova più all'esterno o nel tuo stesso atteggiamento."
+        },
+        {
+          "label": "Ambiente",
+          "description": "Le persone e le influenze intorno a te. Qui vedi chi o cosa ti sostiene e chi persegue i propri interessi."
+        },
+        {
+          "label": "Consiglio",
+          "description": "L'atteggiamento o il passo che ti aiuta di più adesso. Leggi questa carta come un invito, non come un ordine."
+        },
+        {
+          "label": "Prospettiva",
+          "description": "Dove può evolvere la situazione se fai tesoro del consiglio. Una strada possibile, non una previsione fissa."
+        }
+      ]
+    },
+    {
+      "id": "chakra",
+      "name": "Stesa dei Chakra",
+      "description": "7 carte dalla radice alla corona: dove la tua energia scorre e dove in questo momento si blocca.",
+      "cardCount": 7,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Chakra della radice",
+          "description": "Sicurezza, stabilità e fiducia nella vita. La carta mostra quanto radicamento e sostegno senti in questo momento."
+        },
+        {
+          "label": "Chakra sacrale",
+          "description": "Gioia di vivere, creatività ed emozioni. Qui si vede se riesci a goderti la vita e a sentirne la vitalità."
+        },
+        {
+          "label": "Chakra del plesso solare",
+          "description": "Autostima, forza di volontà e decisioni. La carta mostra quanto spazio concedi a te e alla tua volontà."
+        },
+        {
+          "label": "Chakra del cuore",
+          "description": "Amore, compassione e connessione. Qui si tratta della tua apertura verso te e verso gli altri."
+        },
+        {
+          "label": "Chakra della gola",
+          "description": "Espressione e autenticità. La carta mostra ciò che vuole essere detto e dove forse ti stai trattenendo."
+        },
+        {
+          "label": "Chakra del terzo occhio",
+          "description": "Intuizione, chiarezza e immagini interiori. Qui si vede quanto ascolti la tua voce interiore in questo momento."
+        },
+        {
+          "label": "Chakra della corona",
+          "description": "Senso, spiritualità e visione d'insieme. La carta chiede che cosa ti unisce a qualcosa di più grande di te."
+        }
+      ]
+    },
+    {
+      "id": "celticCross10",
+      "name": "Croce Celtica (10 carte)",
+      "description": "10 carte per l'analisi più profonda: situazione, ostacolo, fondamento, passato, potenziale, futuro prossimo, te stesso, ambiente, speranze e paure, esito.",
+      "cardCount": 10,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal",
+        "decision",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Situazione",
+          "description": "Il tuo stato attuale"
+        },
+        {
+          "label": "Ostacolo",
+          "description": "Ciò che ti frena"
+        },
+        {
+          "label": "Fondamento",
+          "description": "La base della situazione"
+        },
+        {
+          "label": "Passato recente",
+          "description": "Ciò che ha influito di recente"
+        },
+        {
+          "label": "Potenziale",
+          "description": "Futuro possibile"
+        },
+        {
+          "label": "Futuro prossimo",
+          "description": "Ciò che si presenta a breve"
+        },
+        {
+          "label": "Te stesso",
+          "description": "Il tuo atteggiamento e il tuo ruolo"
+        },
+        {
+          "label": "Ambiente",
+          "description": "Influenze esterne"
+        },
+        {
+          "label": "Speranze e paure",
+          "description": "Ciò che desideri – e che temi"
+        },
+        {
+          "label": "Esito",
+          "description": "Dove può condurre il cammino"
+        }
+      ]
+    },
+    {
+      "id": "treeOfLife",
+      "name": "Stesa dell'Albero della Vita",
+      "description": "10 carte sulle sephiroth dell'Albero della Vita cabalistico: dalla tua meta più alta fino alla vita quotidiana.",
+      "cardCount": 10,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Keter – Corona",
+          "description": "La tua meta più alta e la tua spinta più profonda. La carta mostra qual è il nucleo della tua vita in questo momento."
+        },
+        {
+          "label": "Chokmah – Saggezza",
+          "description": "La scintilla creativa. Qui si vede quale idea o ispirazione vuole sorgere in te."
+        },
+        {
+          "label": "Binah – Intelligenza",
+          "description": "La forma che dà corpo a un'idea. La carta mostra le strutture, i limiti e le consapevolezze di cui hai bisogno adesso."
+        },
+        {
+          "label": "Chesed – Misericordia",
+          "description": "Generosità e crescita. Qui si tratta di ciò che dai, di ciò che ricevi e di dove puoi espanderti."
+        },
+        {
+          "label": "Geburah – Rigore",
+          "description": "Coraggio, disciplina e confini chiari. La carta mostra dove puoi dire di no o lasciar andare qualcosa di superfluo."
+        },
+        {
+          "label": "Tiphareth – Bellezza",
+          "description": "Il centro dell'albero: l'armonia e il tuo vero sé. Qui si vede cosa ti riporta in equilibrio."
+        },
+        {
+          "label": "Netzach – Vittoria",
+          "description": "Sentimenti, desideri e perseveranza. La carta mostra per cosa batte il tuo cuore e cosa ti fa andare avanti."
+        },
+        {
+          "label": "Hod – Splendore",
+          "description": "Intelletto, linguaggio e ordine. Qui si tratta di come pensi, pianifichi e ti esprimi."
+        },
+        {
+          "label": "Yesod – Fondamento",
+          "description": "Il subconscio, i tuoi sogni e le tue abitudini. La carta mostra ciò che sotto la superficie ti sostiene o ti frena."
+        },
+        {
+          "label": "Malkuth – Regno",
+          "description": "Il mondo tangibile: il corpo, la quotidianità e i risultati. Qui si vede come il tema arriva nella tua vita concreta."
+        }
+      ]
+    },
+    {
+      "id": "astroHouses",
+      "name": "Stesa delle Case Astrologiche",
+      "description": "12 carte per le dodici case dell'oroscopo: uno sguardo d'insieme su tutti gli ambiti della tua vita.",
+      "cardCount": 12,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "annual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Casa 1 – Io",
+          "description": "La tua personalità e come ti vedono gli altri. La carta mostra con quale atteggiamento affronti la vita in questo momento."
+        },
+        {
+          "label": "Casa 2 – Valori",
+          "description": "Ciò che per te ha valore, sul piano materiale e interiore. Qui si tratta della tua autostima e di come gestisci ciò che hai."
+        },
+        {
+          "label": "Casa 3 – Comunicazione",
+          "description": "Lo scambio, l'apprendimento e il tuo ambiente vicino. La carta mostra come parli, ascolti e accogli le novità."
+        },
+        {
+          "label": "Casa 4 – Radici",
+          "description": "La famiglia, le origini e il tuo rifugio. Qui si vede dove ti senti al sicuro e cosa ha segnato la tua storia."
+        },
+        {
+          "label": "Casa 5 – Gioia",
+          "description": "Creatività, gioco e romanticismo. La carta mostra cosa ti dà gioia e dove puoi esprimerti."
+        },
+        {
+          "label": "Casa 6 – Quotidianità",
+          "description": "Routine lavorative, abitudini e il tuo benessere. Qui si tratta delle abitudini che ti rafforzano o ti prosciugano."
+        },
+        {
+          "label": "Casa 7 – Rapporti",
+          "description": "Relazioni alla pari, in amore come nel lavoro. La carta mostra cosa cerchi e cosa dai in un legame."
+        },
+        {
+          "label": "Casa 8 – Trasformazione",
+          "description": "Intimità, fiducia e cambiamenti profondi. Qui si vede cosa può finire perché nasca qualcosa di nuovo."
+        },
+        {
+          "label": "Casa 9 – Orizzonti",
+          "description": "Viaggi, studi e la tua visione del mondo. La carta mostra cosa ti chiama lontano e cosa dà senso alla tua vita."
+        },
+        {
+          "label": "Casa 10 – Vocazione",
+          "description": "Professione, obiettivi e il tuo posto nel mondo. Qui si tratta di ciò che vuoi rappresentare e raggiungere."
+        },
+        {
+          "label": "Casa 11 – Comunità",
+          "description": "Amicizie, reti e sogni per il futuro. La carta mostra con chi condividi le tue speranze."
+        },
+        {
+          "label": "Casa 12 – Mondo interiore",
+          "description": "Ritiro, inconscio e lasciar andare. Qui si vede ciò che agisce in silenzio e dove hai bisogno di quiete."
+        }
+      ]
+    },
+    {
+      "id": "decisionMirror",
+      "name": "Specchio delle Decisioni",
+      "description": "Analisi strutturata per decisioni importanti: niente risposte sì o no, ma prospettive.",
+      "cardCount": 3,
+      "access": "premium",
+      "subscriptionOnly": true,
+      "categories": [
+        "decision",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Opportunità",
+          "description": "Cosa parla A FAVORE di questo passo?"
+        },
+        {
+          "label": "Rischio",
+          "description": "Cosa potrebbe frenarti?"
+        },
+        {
+          "label": "Il nucleo interiore",
+          "description": "Qual è la vera questione dietro la tua decisione?"
+        }
+      ]
+    }
+  ]
+}

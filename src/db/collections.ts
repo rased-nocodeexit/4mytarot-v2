@@ -10,6 +10,7 @@ import type { AstroChart, CompatibilityAnalysis, PersonalContent, ReadingSession
 import type { HoroscopeText } from './schemas/horoscopes'
 import type { DailyCardDraw } from './schemas/journal'
 import type { NewsletterSubscriber } from './schemas/newsletter'
+import type { PushDevice } from './schemas/push'
 import type { Counter, EmailLog, SmtpSettings } from './schemas/system'
 import type { User } from './schemas/users'
 import type { VisitCounter, Visitor, VisitorDay } from './schemas/visitors'
@@ -60,7 +61,13 @@ export interface Collections {
     userAgent: string | null
     /** Set once an admin passed the 2FA step in this session. */
     mfaVerifiedAt?: Date | null
+    /** 'app' for the bearer sessions of the mobile apps (src/server/auth/session.ts). */
+    client?: 'web' | 'app'
   }
+  /** Phones of the mobile apps for push notifications (src/features/push). */
+  pushDevices: PushDevice
+  /** Processed RevenueCat webhook events (_id = event id), so a redelivery is a no-op. */
+  revenuecatEvents: { _id: string; type: string; receivedAt: Date }
   authTokens: { _id: string; userId: import('mongodb').ObjectId; type: string; codeHash: string | null; attempts: number; createdAt: Date; expiresAt: Date }
   rateLimits: { _id: string; count: number; expiresAt: Date }
   /** Access decided for one drawn reading (_id = "<userId>:<key>", src/features/reading/unlock.ts). */
@@ -190,6 +197,10 @@ export const INDEXES: { [K in CollectionName]: IndexDescription[] } = {
   readingUnlocks: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }],
   readingInterpretations: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }],
   stripeEvents: [{ key: { receivedAt: -1 } }],
+  // One row per Expo token; the daily-card job queries by zone and reminder time.
+  pushDevices: [{ key: { expoPushToken: 1 }, unique: true }, { key: { userId: 1, updatedAt: -1 } }, { key: { timeZone: 1, dailyCardTime: 1 } }],
+  // Event ids are only needed while RevenueCat may still redeliver (it retries for days).
+  revenuecatEvents: [{ key: { receivedAt: 1 }, expireAfterSeconds: 90 * 24 * 3600 }],
   jobLocks: [],
   jobRuns: [{ key: { job: 1, startedAt: -1 } }],
   adminAudit: [{ key: { at: -1 } }, { key: { actorId: 1, at: -1 } }, { key: { action: 1, at: -1 } }, { key: { ok: 1, at: -1 } }],

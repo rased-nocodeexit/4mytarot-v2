@@ -16,6 +16,21 @@ export const subscriptionSchema = z.object({
   currentPeriodStart: z.date().nullable(),
   currentPeriodEnd: z.date().nullable(),
   cancelAtPeriodEnd: z.boolean(),
+  /**
+   * Absent on Stripe rows and admin grants (told apart by the id prefix, src/features/billing/sources.ts).
+   * App purchases mirrored from RevenueCat carry their store and the fields below.
+   */
+  source: z.enum(['stripe', 'manual_grant', 'app_store', 'play_store']).optional(),
+  /** Store rows: the store's product id (stripeProductId holds the matching Stripe tier product). */
+  storeProductId: z.string().optional(),
+  /** Store rows: PRODUCTION or SANDBOX (TestFlight, App Review, test tracks). */
+  storeEnvironment: z.string().optional(),
+  /** Store rows: the product the subscriber switches to at the next renewal. */
+  pendingProductId: z.string().nullable().optional(),
+  /** Store rows: the store could not charge; access runs on in the store's grace period. */
+  billingIssue: z.boolean().optional(),
+  /** Store rows: time of the newest RevenueCat event applied (older, late deliveries are skipped). */
+  lastEventAt: z.date().optional(),
   ...timestamps,
 })
 

@@ -1,0 +1,2849 @@
+{
+  "version": "1fe66468b20db1ab",
+  "schema": 1,
+  "lang": "tr",
+  "cards": [
+    {
+      "id": 0,
+      "key": "major-00-fool",
+      "name": "Deli",
+      "arcana": "major",
+      "suit": null,
+      "number": 0,
+      "image": "/cards/major-00-fool.jpg",
+      "keywords": {
+        "upright": [
+          "yeni başlangıçlar",
+          "masumiyet",
+          "kendiliğindenlik",
+          "özgür ruh"
+        ],
+        "reversed": [
+          "Tereddüt",
+          "Pervasızlık",
+          "Dengesizlik"
+        ]
+      },
+      "meaning": {
+        "upright": "Önünde yeni bir başlangıç duruyor. İçgüdülerine güven ve bilinmeyene doğru adım at.",
+        "reversed": "Belki fazla tereddüt ediyorsun ya da pervasızca riskler alıyorsun. Dengeyi bul."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta yeni ve heyecan verici bir dönem başlıyor. Kalbini aç.",
+      "career": "Kariyerinde cesur bir adım atmanın zamanı geldi.",
+      "advice": "Korkularını bir kenara bırak ve yeni deneyimlere açık ol."
+    },
+    {
+      "id": 1,
+      "key": "major-01-magician",
+      "name": "Büyücü",
+      "arcana": "major",
+      "suit": null,
+      "number": 1,
+      "image": "/cards/major-01-magician.jpg",
+      "keywords": {
+        "upright": [
+          "irade gücü",
+          "yaratıcılık",
+          "beceri",
+          "odaklanma"
+        ],
+        "reversed": [
+          "Kullanılmayan potansiyel",
+          "Güvensizlik",
+          "Dağınık irade"
+        ]
+      },
+      "meaning": {
+        "upright": "Hayallerini gerçekleştirmek için gereken tüm araçlara sahipsin.",
+        "reversed": "Potansiyelini tam olarak kullanmıyorsun. Yeteneklerine güven."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde aktif rol al ve istediğin değişimleri sen başlat.",
+      "career": "Mesleki hedeflerine ulaşmak için bütün becerilerini kullan.",
+      "advice": "Sahip olduğun kaynaklara bak ve onları en iyi şekilde kullan."
+    },
+    {
+      "id": 2,
+      "key": "major-02-priestess",
+      "name": "Baş Rahibe",
+      "arcana": "major",
+      "suit": null,
+      "number": 2,
+      "image": "/cards/major-02-priestess.jpg",
+      "keywords": {
+        "upright": [
+          "sezgi",
+          "gizem",
+          "içsel bilgi",
+          "bilinçaltı"
+        ],
+        "reversed": [
+          "Göz ardı edilen sezgi",
+          "Bastırılmış iç ses",
+          "Kopukluk"
+        ]
+      },
+      "meaning": {
+        "upright": "İç sesini dinle; sana doğru yolu gösterecek.",
+        "reversed": "Sezgilerini görmezden geliyorsun. İç sesine kulak ver."
+      },
+      "yesNo": "maybe",
+      "love": "Aşkta gizli duygular yüzeye çıkmak üzere.",
+      "career": "İş yerinde sezgilerin sana avantaj sağlayabilir.",
+      "advice": "Cevapları sessizlikte bulacaksın. Meditasyon yap."
+    },
+    {
+      "id": 3,
+      "key": "major-03-empress",
+      "name": "İmparatoriçe",
+      "arcana": "major",
+      "suit": null,
+      "number": 3,
+      "image": "/cards/major-03-empress.jpg",
+      "keywords": {
+        "upright": [
+          "bereket",
+          "doğurganlık",
+          "doğa",
+          "bolluk"
+        ],
+        "reversed": [
+          "Kendini ihmal",
+          "Yaratıcı tıkanıklık",
+          "Tükenme"
+        ]
+      },
+      "meaning": {
+        "upright": "Hayatına bolluk ve bereket akıyor. Bu döngüyü kucakla.",
+        "reversed": "Kendine yeterince özen göstermiyorsun. Önce kendi bardağını doldur."
+      },
+      "yesNo": "yes",
+      "love": "Aşk hayatında verimli ve tutkulu bir dönem başlıyor.",
+      "career": "Projelerin meyve veriyor. Hasat zamanı yaklaşıyor.",
+      "advice": "Bedenini ve ruhunu besle. Öz bakım şu an çok önemli."
+    },
+    {
+      "id": 4,
+      "key": "major-04-emperor",
+      "name": "İmparator",
+      "arcana": "major",
+      "suit": null,
+      "number": 4,
+      "image": "/cards/major-04-emperor.jpg",
+      "keywords": {
+        "upright": [
+          "otorite",
+          "yapı",
+          "kontrol",
+          "liderlik"
+        ],
+        "reversed": [
+          "Kontrol kaybı",
+          "Katılık",
+          "Esneklik eksikliği"
+        ]
+      },
+      "meaning": {
+        "upright": "Düzen ve disiplin başarıya giden yolunu aydınlatıyor.",
+        "reversed": "Kontrolü kaybetmiş gibi hissedebilirsin. Esnek olmayı öğren."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde güven ve istikrar ön planda.",
+      "career": "İş hayatında otorite kazanıyorsun.",
+      "advice": "Hayatına daha fazla yapı ve düzen getir."
+    },
+    {
+      "id": 5,
+      "key": "major-05-hierophant",
+      "name": "Başrahip",
+      "arcana": "major",
+      "suit": null,
+      "number": 5,
+      "image": "/cards/major-05-hierophant.jpg",
+      "keywords": {
+        "upright": [
+          "gelenek",
+          "uyum",
+          "ahlak",
+          "manevi rehberlik"
+        ],
+        "reversed": [
+          "Geleneği sorgulama",
+          "Kendi yolunu arama",
+          "Dar kurallar"
+        ]
+      },
+      "meaning": {
+        "upright": "Geleneksel değerler ve kurumlar sana rehberlik ediyor.",
+        "reversed": "Gelenekleri sorgulamanın zamanı. Her kural senin için doğru olmayabilir."
+      },
+      "yesNo": "maybe",
+      "love": "Geleneksel bir ilişki ya da evlilik gündemde olabilir.",
+      "career": "Kurumsal bir yapı içinde yükselme fırsatları.",
+      "advice": "Bir öğretmen ya da rehber ara. Bilgelik paylaşıldıkça çoğalır."
+    },
+    {
+      "id": 6,
+      "key": "major-06-lovers",
+      "name": "Aşıklar",
+      "arcana": "major",
+      "suit": null,
+      "number": 6,
+      "image": "/cards/major-06-lovers.jpg",
+      "keywords": {
+        "upright": [
+          "aşk",
+          "uyum",
+          "ilişkiler",
+          "değerler",
+          "seçimler"
+        ],
+        "reversed": [
+          "İç çatışma",
+          "Uyumsuzluk",
+          "Değer karmaşası"
+        ]
+      },
+      "meaning": {
+        "upright": "Önemli bir karar anındasın. Kalbinin sesini dinle.",
+        "reversed": "İçinde bir çatışma yaşıyorsun. Gerçek değerlerini sorgula."
+      },
+      "yesNo": "yes",
+      "love": "Romantik bir ilişki önemli bir dönüm noktasına geliyor.",
+      "career": "İş ortaklıkları ya da iş birlikleri gündeme geliyor.",
+      "advice": "Seçimlerinde hem aklını hem kalbini kullan."
+    },
+    {
+      "id": 7,
+      "key": "major-07-chariot",
+      "name": "Savaş Arabası",
+      "arcana": "major",
+      "suit": null,
+      "number": 7,
+      "image": "/cards/major-07-chariot.jpg",
+      "keywords": {
+        "upright": [
+          "irade",
+          "zafer",
+          "kararlılık",
+          "kontrol"
+        ],
+        "reversed": [
+          "Yön eksikliği",
+          "Kontrol kaybı",
+          "Dağınıklık"
+        ]
+      },
+      "meaning": {
+        "upright": "Zafer yaklaşıyor! Kararlılığın seni hedefe taşıyacak.",
+        "reversed": "Kontrolü kaybetmiş gibi hissediyorsun. Bir yön belirlemen gerekiyor."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde etkin ve kararlı bir yaklaşım gerekiyor.",
+      "career": "Mesleki hedeflerine hızla ilerliyorsun.",
+      "advice": "Hedefine odaklan ve hiçbir engelin seni yıldırmasına izin verme."
+    },
+    {
+      "id": 8,
+      "key": "major-08-strength",
+      "name": "Güç",
+      "arcana": "major",
+      "suit": null,
+      "number": 8,
+      "image": "/cards/major-08-strength.jpg",
+      "keywords": {
+        "upright": [
+          "cesaret",
+          "sabır",
+          "şefkat",
+          "iç güç"
+        ],
+        "reversed": [
+          "Sarsılan özgüven",
+          "Kendinden şüphe",
+          "Güçsüz hissetme"
+        ]
+      },
+      "meaning": {
+        "upright": "İç gücün ve şefkatin en büyük silahın.",
+        "reversed": "Kendine olan güvenin sarsılmış olabilir."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde sabır ve anlayış mucizeler yaratabilir.",
+      "career": "Zor durumları sakinlik ve kararlılıkla yönet.",
+      "advice": "Nazik ama kararlı ol. Gerçek güç şefkatte saklıdır."
+    },
+    {
+      "id": 9,
+      "key": "major-09-hermit",
+      "name": "Ermiş",
+      "arcana": "major",
+      "suit": null,
+      "number": 9,
+      "image": "/cards/major-09-hermit.jpg",
+      "keywords": {
+        "upright": [
+          "içe bakış",
+          "arayış",
+          "yalnızlık",
+          "rehberlik"
+        ],
+        "reversed": [
+          "Aşırı yalnızlık",
+          "Kendini soyutlama",
+          "Kopukluk"
+        ]
+      },
+      "meaning": {
+        "upright": "Cevapları dışarıda değil, kendi içinde ara.",
+        "reversed": "Kendini fazla soyutlamak sana zarar veriyor olabilir."
+      },
+      "yesNo": "maybe",
+      "love": "Bir ilişkide kişisel alan ve bağımsızlık önemli.",
+      "career": "Kariyer hedeflerini yeniden değerlendirme zamanı.",
+      "advice": "Bir adım geri çekil ve büyük resmi gör."
+    },
+    {
+      "id": 10,
+      "key": "major-10-wheel",
+      "name": "Kader Çarkı",
+      "arcana": "major",
+      "suit": null,
+      "number": 10,
+      "image": "/cards/major-10-wheel.jpg",
+      "keywords": {
+        "upright": [
+          "değişim",
+          "döngüler",
+          "kader",
+          "dönüm noktası"
+        ],
+        "reversed": [
+          "Değişime direnme",
+          "Şanssız dönem",
+          "Tekrar"
+        ]
+      },
+      "meaning": {
+        "upright": "Hayatında önemli bir değişim rüzgârı esiyor.",
+        "reversed": "Değişime direniyorsun ama akış durdurulamaz."
+      },
+      "yesNo": "yes",
+      "love": "Aşk hayatında beklenmedik gelişmeler olabilir.",
+      "career": "Kariyer fırsatları beklenmedik biçimde ortaya çıkabilir.",
+      "advice": "Değişimi kucakla; direnmek acıyı artırır."
+    },
+    {
+      "id": 11,
+      "key": "major-11-justice",
+      "name": "Adalet",
+      "arcana": "major",
+      "suit": null,
+      "number": 11,
+      "image": "/cards/major-11-justice.jpg",
+      "keywords": {
+        "upright": [
+          "denge",
+          "dürüstlük",
+          "hukuk",
+          "gerçek"
+        ],
+        "reversed": [
+          "Adaletsizlik",
+          "Dengesizlik",
+          "Dürüst olmama"
+        ]
+      },
+      "meaning": {
+        "upright": "Adalet yerini bulmak üzere. Dürüstlüğünün karşılığını görebilirsin.",
+        "reversed": "Bir adaletsizlik ya da dengesizlik yaşanıyor olabilir."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkinde dürüstlük ve şeffaflık önemli.",
+      "career": "Hukuki konular ya da sözleşmeler gündeme gelebilir.",
+      "advice": "Bütün tarafları dinle ve adil bir karar ver."
+    },
+    {
+      "id": 12,
+      "key": "major-12-hangedman",
+      "name": "Asılan Adam",
+      "arcana": "major",
+      "suit": null,
+      "number": 12,
+      "image": "/cards/major-12-hangedman.jpg",
+      "keywords": {
+        "upright": [
+          "fedakârlık",
+          "bekleyiş",
+          "farklı bakış açısı",
+          "teslimiyet"
+        ],
+        "reversed": [
+          "Gereksiz fedakârlık",
+          "Tıkanma",
+          "Boşuna bekleyiş"
+        ]
+      },
+      "meaning": {
+        "upright": "Olaylara farklı bir açıdan bakmak yeni kapılar açabilir.",
+        "reversed": "Gereksiz fedakârlıklar yapıyor olabilirsin."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkinde fedakârlık gerekebilir.",
+      "career": "Kariyer planlarında bir duraklama yaşanabilir.",
+      "advice": "Durumu farklı bir açıdan değerlendir."
+    },
+    {
+      "id": 13,
+      "key": "major-13-death",
+      "name": "Ölüm",
+      "arcana": "major",
+      "suit": null,
+      "number": 13,
+      "image": "/cards/major-13-death.jpg",
+      "keywords": {
+        "upright": [
+          "dönüşüm",
+          "son",
+          "değişim",
+          "geçiş"
+        ],
+        "reversed": [
+          "Ertelenen son",
+          "Değişime direnme",
+          "Bırakamama"
+        ]
+      },
+      "meaning": {
+        "upright": "Eski olan ölüyor ki yeni olan doğabilsin. Bu dönüşümü kucakla.",
+        "reversed": "Kaçınılmaz bir sonu erteliyorsun. Bırakmanın zamanı geldi."
+      },
+      "yesNo": "no",
+      "love": "Bir ilişki sona eriyor ya da köklü bir dönüşüm geçiriyor.",
+      "career": "Kariyer değişikliği ya da bir işin sona ermesi gündemde olabilir.",
+      "advice": "Eskiyi bırak, yeniye yer aç."
+    },
+    {
+      "id": 14,
+      "key": "major-14-temperance",
+      "name": "Denge",
+      "arcana": "major",
+      "suit": null,
+      "number": 14,
+      "image": "/cards/major-14-temperance.jpg",
+      "keywords": {
+        "upright": [
+          "denge",
+          "sabır",
+          "ölçülülük",
+          "uyum"
+        ],
+        "reversed": [
+          "Dengesizlik",
+          "Aşırılık",
+          "Sabırsızlık"
+        ]
+      },
+      "meaning": {
+        "upright": "Hayatında denge ve uyum zamanı. Orta yolu bul.",
+        "reversed": "Dengesizlik ve aşırılıklar hayatını etkiliyor."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde denge ve uyum yerine oturuyor.",
+      "career": "İş-yaşam dengesi şu an çok önemli.",
+      "advice": "Her şeyde ölçülü ol. Aşırılıklardan kaçın."
+    },
+    {
+      "id": 15,
+      "key": "major-15-devil",
+      "name": "Şeytan",
+      "arcana": "major",
+      "suit": null,
+      "number": 15,
+      "image": "/cards/major-15-devil.jpg",
+      "keywords": {
+        "upright": [
+          "bağımlılık",
+          "tutku",
+          "gölge",
+          "kısıtlama"
+        ],
+        "reversed": [
+          "Bağımlılıktan kurtulma",
+          "Özgürleşme",
+          "Kırılan zincirler"
+        ]
+      },
+      "meaning": {
+        "upright": "Bağımlılıklar ya da olumsuz kalıplar farkındalık istiyor.",
+        "reversed": "Bağımlılıklardan kurtulmak mümkün. Zincirleri kır."
+      },
+      "yesNo": "no",
+      "love": "İlişkinde sağlıksız bağımlılıklar olabilir.",
+      "career": "İşkoliklik ya da para hırsı sorgulanmalı.",
+      "advice": "Hangi zincirler seni bağlıyor? Onları tanı."
+    },
+    {
+      "id": 16,
+      "key": "major-16-tower",
+      "name": "Kule",
+      "arcana": "major",
+      "suit": null,
+      "number": 16,
+      "image": "/cards/major-16-tower.jpg",
+      "keywords": {
+        "upright": [
+          "ani değişim",
+          "yıkım",
+          "uyanış",
+          "sarsıntı"
+        ],
+        "reversed": [
+          "Ertelenen değişim",
+          "Direnç",
+          "Yıkım korkusu"
+        ]
+      },
+      "meaning": {
+        "upright": "Ani ve beklenmedik değişimler kapıda. Hazırlıklı ol.",
+        "reversed": "Kaçınılmaz bir değişimi erteliyorsun."
+      },
+      "yesNo": "no",
+      "love": "İlişkinde beklenmedik bir gelişme yaşanabilir.",
+      "career": "İş hayatında ani değişiklikler olabilir.",
+      "advice": "Yıkımdan korkma; yenilenmeye yer açılıyor."
+    },
+    {
+      "id": 17,
+      "key": "major-17-star",
+      "name": "Yıldız",
+      "arcana": "major",
+      "suit": null,
+      "number": 17,
+      "image": "/cards/major-17-star.jpg",
+      "keywords": {
+        "upright": [
+          "umut",
+          "ilham",
+          "huzur",
+          "yenilenme"
+        ],
+        "reversed": [
+          "Umutsuzluk",
+          "Şüphe",
+          "Yorgun inanç"
+        ]
+      },
+      "meaning": {
+        "upright": "Umut ışığı parlıyor. Fırtınadan sonra huzur geliyor.",
+        "reversed": "Umudunu kaybetmiş gibi hissedebilirsin ama ışık hep orada."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta umut ve yenilenme zamanı.",
+      "career": "Kariyer hedeflerin gerçekleşebilir. İnancını koru.",
+      "advice": "Hayallerini canlı tut; onlar gerçekleşebilir."
+    },
+    {
+      "id": 18,
+      "key": "major-18-moon",
+      "name": "Ay",
+      "arcana": "major",
+      "suit": null,
+      "number": 18,
+      "image": "/cards/major-18-moon.jpg",
+      "keywords": {
+        "upright": [
+          "yanılsama",
+          "korku",
+          "bilinçaltı",
+          "gizem"
+        ],
+        "reversed": [
+          "Dağılan korku",
+          "Çözülen yanılsama",
+          "Artan netlik"
+        ]
+      },
+      "meaning": {
+        "upright": "Görünenin ötesinde başka bir gerçek var. Sezgilerine güven.",
+        "reversed": "Korkular ve yanılsamalar aydınlanıyor."
+      },
+      "yesNo": "no",
+      "love": "İlişkinde belirsizlik ya da gizli duygular var.",
+      "career": "İş ortamında belirsizlik ya da gizli gündemler.",
+      "advice": "Her şey göründüğü gibi olmayabilir. Dikkatli ol."
+    },
+    {
+      "id": 19,
+      "key": "major-19-sun",
+      "name": "Güneş",
+      "arcana": "major",
+      "suit": null,
+      "number": 19,
+      "image": "/cards/major-19-sun.jpg",
+      "keywords": {
+        "upright": [
+          "mutluluk",
+          "başarı",
+          "canlılık",
+          "iyimserlik"
+        ],
+        "reversed": [
+          "Gölgelenen neşe",
+          "Geciken mutluluk",
+          "Geçici durgunluk"
+        ]
+      },
+      "meaning": {
+        "upright": "Mutluluk ve başarı döneminin tadını çıkar!",
+        "reversed": "İç ışığın geçici olarak gölgede kalıyor."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta mutlu ve parlak bir dönem başlıyor.",
+      "career": "Kariyerde başarı ve takdir görme zamanı.",
+      "advice": "Olumlu enerjini çevrenle paylaş."
+    },
+    {
+      "id": 20,
+      "key": "major-20-judgement",
+      "name": "Mahkeme",
+      "arcana": "major",
+      "suit": null,
+      "number": 20,
+      "image": "/cards/major-20-judgement.jpg",
+      "keywords": {
+        "upright": [
+          "yeniden doğuş",
+          "içsel çağrı",
+          "hesaplaşma",
+          "uyanış"
+        ],
+        "reversed": [
+          "Duyulmayan çağrı",
+          "Kendinden şüphe",
+          "Eski hatalar"
+        ]
+      },
+      "meaning": {
+        "upright": "İçsel bir çağrı seni daha yüksek bir amaca yönlendiriyor.",
+        "reversed": "İçsel çağrını görmezden geliyorsun."
+      },
+      "yesNo": "yes",
+      "love": "Bir ilişkiyi ya da aşk hayatını gözden geçirme zamanı.",
+      "career": "Kariyer seçimlerini gözden geçir.",
+      "advice": "Hayatını dürüstçe değerlendir ve değişime açık ol."
+    },
+    {
+      "id": 21,
+      "key": "major-21-world",
+      "name": "Dünya",
+      "arcana": "major",
+      "suit": null,
+      "number": 21,
+      "image": "/cards/major-21-world.jpg",
+      "keywords": {
+        "upright": [
+          "tamamlanma",
+          "bütünlük",
+          "başarı",
+          "döngü"
+        ],
+        "reversed": [
+          "Tamamlanmamış işler",
+          "Geciken doyum",
+          "Kapanmayan döngü"
+        ]
+      },
+      "meaning": {
+        "upright": "Büyük bir döngü tamamlanıyor. Başarını kutla!",
+        "reversed": "Tamamlanmamış işler ilgi bekliyor."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde bütünlük ve uyum hissediyorsun.",
+      "career": "Kariyer hedeflerine ulaştın. Bunu kutla!",
+      "advice": "Başardıklarının kıymetini bil ve onları kutla."
+    },
+    {
+      "id": 22,
+      "key": "minor-wands-01-ace",
+      "name": "Asaların Ası",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 1,
+      "image": "/cards/minor-wands-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "ilham",
+          "yeni başlangıç",
+          "potansiyel",
+          "yaratıcılık"
+        ],
+        "reversed": [
+          "Yaratıcı tıkanıklık",
+          "Erteleme",
+          "Motivasyon eksikliği"
+        ]
+      },
+      "meaning": {
+        "upright": "Yeni bir fikir ya da proje için harika bir başlangıç zamanı.",
+        "reversed": "Yaratıcı tıkanıklık ya da erteleme söz konusu."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta yeni ve heyecan verici bir başlangıç.",
+      "career": "Yeni bir iş fırsatı ya da proje başlatma zamanı.",
+      "advice": "İlham geldiğinde hemen harekete geç."
+    },
+    {
+      "id": 23,
+      "key": "minor-wands-02",
+      "name": "Asaların İkisi",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 2,
+      "image": "/cards/minor-wands-02.jpg",
+      "keywords": {
+        "upright": [
+          "planlama",
+          "karar",
+          "keşif",
+          "ilerleme"
+        ],
+        "reversed": [
+          "Kararsızlık",
+          "Plansızlık",
+          "Gelecek korkusu"
+        ]
+      },
+      "meaning": {
+        "upright": "Büyük planlarını hayata geçirme zamanı.",
+        "reversed": "Planlamada sorunlar ya da kararsızlık."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde yeni deneyimler ve keşifler.",
+      "career": "İşte büyüme ya da yeni pazarlara açılma.",
+      "advice": "Hedeflerini netleştir ve bir plan yap."
+    },
+    {
+      "id": 24,
+      "key": "minor-wands-03",
+      "name": "Asaların Üçü",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 3,
+      "image": "/cards/minor-wands-03.jpg",
+      "keywords": {
+        "upright": [
+          "genişleme",
+          "vizyon",
+          "liderlik",
+          "fırsat"
+        ],
+        "reversed": [
+          "Gecikme",
+          "Engel",
+          "Hayal kırıklığı"
+        ]
+      },
+      "meaning": {
+        "upright": "Çabaların meyve veriyor. Ufkun genişliyor.",
+        "reversed": "Gecikmeler ya da engeller yaşanıyor."
+      },
+      "yesNo": "yes",
+      "love": "İlişkin yeni ve olumlu yönlere doğru genişliyor.",
+      "career": "Kariyerde büyüme ve yeni fırsatlar.",
+      "advice": "Uzun vadeli düşün ve sabırlı ol."
+    },
+    {
+      "id": 25,
+      "key": "minor-wands-04",
+      "name": "Asaların Dörtlüsü",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 4,
+      "image": "/cards/minor-wands-04.jpg",
+      "keywords": {
+        "upright": [
+          "kutlama",
+          "uyum",
+          "ev",
+          "topluluk"
+        ],
+        "reversed": [
+          "Evde gerginlik",
+          "Uyumsuzluk",
+          "Ertelenen kutlama"
+        ]
+      },
+      "meaning": {
+        "upright": "Kutlama zamanı! Başarılarının tadını çıkar.",
+        "reversed": "Ev içinde gerginlik ya da uyumsuzluk."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde mutlu ve uyumlu bir dönem.",
+      "career": "İşteki başarıyı ekiple kutlama zamanı.",
+      "advice": "Sevdiklerinle kaliteli vakit geçir."
+    },
+    {
+      "id": 26,
+      "key": "minor-wands-05",
+      "name": "Asaların Beşlisi",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 5,
+      "image": "/cards/minor-wands-05.jpg",
+      "keywords": {
+        "upright": [
+          "çatışma",
+          "rekabet",
+          "tartışma",
+          "gerilim"
+        ],
+        "reversed": [
+          "Çatışmadan kaçma",
+          "Bastırılmış öfke",
+          "İç gerilim"
+        ]
+      },
+      "meaning": {
+        "upright": "Bir çatışma ya da rekabet söz konusu. Diplomatik ol.",
+        "reversed": "Çatışmadan kaçma ya da onu bastırma."
+      },
+      "yesNo": "no",
+      "love": "İlişkinde tartışmalar ya da uyumsuzluk.",
+      "career": "İş yerinde rekabet ya da çatışma.",
+      "advice": "Çatışmadan kaçmak yerine onu yapıcı bir şekilde çöz."
+    },
+    {
+      "id": 27,
+      "key": "minor-wands-06",
+      "name": "Asaların Altısı",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 6,
+      "image": "/cards/minor-wands-06.jpg",
+      "keywords": {
+        "upright": [
+          "zafer",
+          "başarı",
+          "takdir",
+          "ilerleme"
+        ],
+        "reversed": [
+          "Geciken başarı",
+          "Görülmeyen emek",
+          "Kırılan gurur"
+        ]
+      },
+      "meaning": {
+        "upright": "Zafer ve başarı! Çabaların karşılık bulabilir.",
+        "reversed": "Başarı gecikiyor ya da görülmüyor."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde güzel bir başarı ya da dönüm noktası.",
+      "career": "Kariyerde başarı ve tanınma.",
+      "advice": "Başarını alçakgönüllülükle kabul et."
+    },
+    {
+      "id": 28,
+      "key": "minor-wands-07",
+      "name": "Asaların Yedilisi",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 7,
+      "image": "/cards/minor-wands-07.jpg",
+      "keywords": {
+        "upright": [
+          "savunma",
+          "azim",
+          "mücadele",
+          "direnç"
+        ],
+        "reversed": [
+          "Tükenmişlik",
+          "Gevşeyen savunma",
+          "Vazgeçme isteği"
+        ]
+      },
+      "meaning": {
+        "upright": "Duruşunu savun. Değerlerin için mücadele et.",
+        "reversed": "Savunmada gevşeme ya da tükenmişlik."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkini korumak için mücadele etmen gerekebilir.",
+      "career": "İşteki konumunu ya da fikirlerini savun.",
+      "advice": "Savaşlarını akıllıca seç."
+    },
+    {
+      "id": 29,
+      "key": "minor-wands-08",
+      "name": "Asaların Sekizlisi",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 8,
+      "image": "/cards/minor-wands-08.jpg",
+      "keywords": {
+        "upright": [
+          "hız",
+          "ilerleme",
+          "hareket",
+          "haber"
+        ],
+        "reversed": [
+          "Gecikme",
+          "Aksaklık",
+          "Dağınık enerji"
+        ]
+      },
+      "meaning": {
+        "upright": "İşler hızla ilerliyor. Akışa ayak uydur.",
+        "reversed": "Gecikmeler ya da aksaklıklar."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta işler hızlı gelişebilir.",
+      "career": "İş hayatında hızlı değişimler.",
+      "advice": "Hızlı hareket et ama dikkatli ol."
+    },
+    {
+      "id": 30,
+      "key": "minor-wands-09",
+      "name": "Asaların Dokuzlusu",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 9,
+      "image": "/cards/minor-wands-09.jpg",
+      "keywords": {
+        "upright": [
+          "dayanıklılık",
+          "azim",
+          "sınır",
+          "savunma"
+        ],
+        "reversed": [
+          "Tükenmişlik",
+          "Aşırı şüphe",
+          "İnat"
+        ]
+      },
+      "meaning": {
+        "upright": "Yorgun olsan da vazgeçme. Hedefe çok yakınsın.",
+        "reversed": "Tükenmişlik ya da aşırı şüphecilik belirtileri."
+      },
+      "yesNo": "maybe",
+      "love": "Geçmişteki yaralar ilişkini etkiliyor olabilir.",
+      "career": "İş stresi artmış olabilir. Mola ver.",
+      "advice": "Kendini koru ama aşırıya kaçma."
+    },
+    {
+      "id": 31,
+      "key": "minor-wands-10",
+      "name": "Asaların Onlusu",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 10,
+      "image": "/cards/minor-wands-10.jpg",
+      "keywords": {
+        "upright": [
+          "yük",
+          "sorumluluk",
+          "stres",
+          "baskı"
+        ],
+        "reversed": [
+          "Yükü bırakma",
+          "Hafifleme",
+          "Yardım isteme"
+        ]
+      },
+      "meaning": {
+        "upright": "Çok fazla yük taşıyorsun. İşleri paylaştırmayı öğren.",
+        "reversed": "Yüklerini bırakmayı öğreniyorsun."
+      },
+      "yesNo": "no",
+      "love": "İlişkideki sorumluluklar ağırlaşmış olabilir.",
+      "career": "İş yükü dayanılmaz hâle gelmiş olabilir.",
+      "advice": "Her şeyi tek başına yapmak zorunda değilsin."
+    },
+    {
+      "id": 32,
+      "key": "minor-wands-11-page",
+      "name": "Asaların Prensi",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 11,
+      "image": "/cards/minor-wands-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "keşif",
+          "heves",
+          "özgür ruh",
+          "macera"
+        ],
+        "reversed": [
+          "Yönsüz enerji",
+          "Dağınıklık",
+          "Yarım kalan hevesler"
+        ]
+      },
+      "meaning": {
+        "upright": "Yeni fikirlere ve deneyimlere açık ol.",
+        "reversed": "Yönsüz enerji ya da dağınıklık."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta yeni ve heyecan verici gelişmeler.",
+      "career": "Yeni kariyer fırsatlarını keşfet.",
+      "advice": "Merakının peşinden git ama odaklanmayı unutma."
+    },
+    {
+      "id": 33,
+      "key": "minor-wands-12-knight",
+      "name": "Asaların Şövalyesi",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 12,
+      "image": "/cards/minor-wands-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "tutku",
+          "macera",
+          "cesaret",
+          "dürtüsellik"
+        ],
+        "reversed": [
+          "Dürtüsellik",
+          "Acelecilik",
+          "Yönsüzlük"
+        ]
+      },
+      "meaning": {
+        "upright": "Tutkuyla ve cesurca ilerliyorsun.",
+        "reversed": "Dürtüsellik sorun yaratabilir."
+      },
+      "yesNo": "yes",
+      "love": "Tutkulu ve heyecanlı bir romantizm.",
+      "career": "Kariyer değişikliği ya da yeni bir girişim.",
+      "advice": "Tutkularının peşinden git ama sonuçlarını da düşün."
+    },
+    {
+      "id": 34,
+      "key": "minor-wands-13-queen",
+      "name": "Asaların Kraliçesi",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 13,
+      "image": "/cards/minor-wands-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "özgüven",
+          "karizma",
+          "bağımsızlık",
+          "yaratıcılık"
+        ],
+        "reversed": [
+          "Özgüven eksikliği",
+          "Baskınlık",
+          "Kıskançlık"
+        ]
+      },
+      "meaning": {
+        "upright": "Özgüvenli ve karizmatik bir enerji yayıyorsun.",
+        "reversed": "Özgüven eksikliği ya da aşırı baskınlık."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta özgüvenli ve çekici enerjin dikkat çekiyor.",
+      "career": "Kariyerinde liderlik ve yaratıcılık ön planda.",
+      "advice": "İç ışığını parlak tut."
+    },
+    {
+      "id": 35,
+      "key": "minor-wands-14-king",
+      "name": "Asaların Kralı",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 14,
+      "image": "/cards/minor-wands-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "liderlik",
+          "vizyon",
+          "girişimcilik",
+          "cesaret"
+        ],
+        "reversed": [
+          "Zorbalık",
+          "Liderlik sorunu",
+          "Kibir"
+        ]
+      },
+      "meaning": {
+        "upright": "Vizyoner liderlik yeteneklerin parlıyor.",
+        "reversed": "Liderlik sorunları ya da zorbalık eğilimi."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde lider ve koruyucu rolü.",
+      "career": "Üst düzey liderlik ya da yöneticilik.",
+      "advice": "Vizyonunu başkalarıyla paylaş ve onları motive et."
+    },
+    {
+      "id": 36,
+      "key": "minor-cups-01-ace",
+      "name": "Kupaların Ası",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 1,
+      "image": "/cards/minor-cups-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "yeni duygular",
+          "aşk",
+          "sezgi",
+          "şefkat"
+        ],
+        "reversed": [
+          "Duygusal engel",
+          "Bastırılmış duygular",
+          "Kapalı kalp"
+        ]
+      },
+      "meaning": {
+        "upright": "Yeni duygusal başlangıçlar kapıda.",
+        "reversed": "Duygusal engeller ya da bastırılmış duygular."
+      },
+      "yesNo": "yes",
+      "love": "Yeni bir aşkın ya da ilişkinin başlangıcı.",
+      "career": "İşine duygusal tatmin kat.",
+      "advice": "Kalbini yeni deneyimlere aç."
+    },
+    {
+      "id": 37,
+      "key": "minor-cups-02",
+      "name": "Kupaların İkisi",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 2,
+      "image": "/cards/minor-cups-02.jpg",
+      "keywords": {
+        "upright": [
+          "ortaklık",
+          "bağ",
+          "karşılıklılık",
+          "uyum"
+        ],
+        "reversed": [
+          "Dengesizlik",
+          "Uyumsuzluk",
+          "Mesafe"
+        ]
+      },
+      "meaning": {
+        "upright": "Karşılıklı sevgi ve saygı üzerine kurulu bir bağ.",
+        "reversed": "İlişkide dengesizlik ya da uyumsuzluk."
+      },
+      "yesNo": "yes",
+      "love": "Romantik bir bağ derinleşiyor.",
+      "career": "İş ortaklıkları verimli geçiyor.",
+      "advice": "Karşılıklı verip aldığın bir ilişki kur."
+    },
+    {
+      "id": 38,
+      "key": "minor-cups-03",
+      "name": "Kupaların Üçü",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 3,
+      "image": "/cards/minor-cups-03.jpg",
+      "keywords": {
+        "upright": [
+          "kutlama",
+          "arkadaşlık",
+          "topluluk",
+          "neşe"
+        ],
+        "reversed": [
+          "Yalnızlık",
+          "Dışlanma",
+          "Aşırıya kaçma"
+        ]
+      },
+      "meaning": {
+        "upright": "Kutlama ve neşe zamanı!",
+        "reversed": "Sosyal yalıtılmışlık ya da yalnızlık."
+      },
+      "yesNo": "yes",
+      "love": "İlişkini arkadaşlarınla ve ailenle paylaş.",
+      "career": "Ekibin başarısını kutla.",
+      "advice": "Başarılarını paylaş ve kutla."
+    },
+    {
+      "id": 39,
+      "key": "minor-cups-04",
+      "name": "Kupaların Dörtlüsü",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 4,
+      "image": "/cards/minor-cups-04.jpg",
+      "keywords": {
+        "upright": [
+          "içe kapanma",
+          "hoşnutsuzluk",
+          "kaçırılan fırsatlar",
+          "ilgisizlik"
+        ],
+        "reversed": [
+          "Yeni fırsatlar",
+          "Canlanan ilgi",
+          "İsteksizliğin sonu"
+        ]
+      },
+      "meaning": {
+        "upright": "Dışarıdaki fırsatlara gözlerini aç.",
+        "reversed": "Fırsatları görmeye ve değerlendirmeye başlıyorsun."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkinde sıkılma ya da hoşnutsuzluk.",
+      "career": "İş tekliflerini ya da fırsatları değerlendir.",
+      "advice": "Kendini dış dünyaya aç."
+    },
+    {
+      "id": 40,
+      "key": "minor-cups-05",
+      "name": "Kupaların Beşlisi",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 5,
+      "image": "/cards/minor-cups-05.jpg",
+      "keywords": {
+        "upright": [
+          "kayıp",
+          "üzüntü",
+          "hayal kırıklığı",
+          "pişmanlık"
+        ],
+        "reversed": [
+          "Azalan acı",
+          "İyileşme",
+          "Yoluna devam etme"
+        ]
+      },
+      "meaning": {
+        "upright": "Bir kaybın ya da hayal kırıklığının acısını yaşıyorsun.",
+        "reversed": "Acı azalıyor, iyileşme başlıyor."
+      },
+      "yesNo": "no",
+      "love": "Aşkta hayal kırıklığı ya da ayrılık acısı.",
+      "career": "İş kaybı ya da hayal kırıklığı.",
+      "advice": "Yasını yaşa ama orada takılıp kalma."
+    },
+    {
+      "id": 41,
+      "key": "minor-cups-06",
+      "name": "Kupaların Altısı",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 6,
+      "image": "/cards/minor-cups-06.jpg",
+      "keywords": {
+        "upright": [
+          "nostalji",
+          "anılar",
+          "geçmiş",
+          "masumiyet"
+        ],
+        "reversed": [
+          "Geçmişe takılma",
+          "İdealleştirilen anılar",
+          "Eski yaralar"
+        ]
+      },
+      "meaning": {
+        "upright": "Güzel anılar ve nostalji dönemi.",
+        "reversed": "Geçmişe takılıp kalmak ilerlemeni engelliyor."
+      },
+      "yesNo": "yes",
+      "love": "Eski bir aşk ya da tanıdık biri yeniden karşına çıkabilir.",
+      "career": "Geçmişteki başarılar sana ilham verebilir.",
+      "advice": "Güzel anıların kıymetini bil ama şimdiki anı yaşa."
+    },
+    {
+      "id": 42,
+      "key": "minor-cups-07",
+      "name": "Kupaların Yedilisi",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 7,
+      "image": "/cards/minor-cups-07.jpg",
+      "keywords": {
+        "upright": [
+          "hayaller",
+          "seçenekler",
+          "yanılsama",
+          "fantezi"
+        ],
+        "reversed": [
+          "Hayalden uyanış",
+          "Netlik",
+          "Gerçekçi seçim"
+        ]
+      },
+      "meaning": {
+        "upright": "Önünde birçok seçenek ve olasılık var.",
+        "reversed": "Gerçekçi olmayan hayallerden uyanış."
+      },
+      "yesNo": "maybe",
+      "love": "Aşkta birden fazla seçenek ya da kararsızlık.",
+      "career": "Önünde birden fazla kariyer seçeneği var.",
+      "advice": "Hayallerini gerçekçi bir gözle değerlendir."
+    },
+    {
+      "id": 43,
+      "key": "minor-cups-08",
+      "name": "Kupaların Sekizlisi",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 8,
+      "image": "/cards/minor-cups-08.jpg",
+      "keywords": {
+        "upright": [
+          "geride bırakma",
+          "hayal kırıklığı",
+          "arayış",
+          "geçiş"
+        ],
+        "reversed": [
+          "Bırakma korkusu",
+          "Takılıp kalma",
+          "İkilem"
+        ]
+      },
+      "meaning": {
+        "upright": "Artık işe yaramayanı geride bırakma zamanı.",
+        "reversed": "Bırakmaktan korkma ya da takılıp kalma."
+      },
+      "yesNo": "no",
+      "love": "Bir ilişkiden ayrılma ya da uzaklaşma.",
+      "career": "Artık tatmin etmeyen bir işi bırakmak.",
+      "advice": "Cesaretini topla ve yoluna devam et."
+    },
+    {
+      "id": 44,
+      "key": "minor-cups-09",
+      "name": "Kupaların Dokuzlusu",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 9,
+      "image": "/cards/minor-cups-09.jpg",
+      "keywords": {
+        "upright": [
+          "dileklerin gerçekleşmesi",
+          "tatmin",
+          "mutluluk",
+          "bolluk"
+        ],
+        "reversed": [
+          "Ruhsal boşluk",
+          "Yüzeysel doyum",
+          "Gerçekleşmeyen dilek"
+        ]
+      },
+      "meaning": {
+        "upright": "Dileklerin gerçekleşiyor! Tatmin ve mutluluk.",
+        "reversed": "Maddi doyum ruhsal boşluğu doldurmaz."
+      },
+      "yesNo": "yes",
+      "love": "Aşkta mutluluk ve tatmin.",
+      "career": "Kariyer hedeflerine ulaştın.",
+      "advice": "Şükretmeyi alışkanlık hâline getir."
+    },
+    {
+      "id": 45,
+      "key": "minor-cups-10",
+      "name": "Kupaların Onlusu",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 10,
+      "image": "/cards/minor-cups-10.jpg",
+      "keywords": {
+        "upright": [
+          "mutluluk",
+          "aile",
+          "uyum",
+          "duygusal doyum"
+        ],
+        "reversed": [
+          "Aile sorunları",
+          "Uyumsuzluk",
+          "Kırılan beklentiler"
+        ]
+      },
+      "meaning": {
+        "upright": "Ailede ve ilişkilerde derin bir mutluluk.",
+        "reversed": "Aile sorunları ya da uyumsuzluk."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde derin mutluluk ve uyum.",
+      "career": "İş ile aile arasında güzel bir denge.",
+      "advice": "Sevdiklerine ne kadar minnettar olduğunu göster."
+    },
+    {
+      "id": 46,
+      "key": "minor-cups-11-page",
+      "name": "Kupaların Prensi",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 11,
+      "image": "/cards/minor-cups-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "yaratıcılık",
+          "hassasiyet",
+          "hayal gücü",
+          "duygusal mesajlar"
+        ],
+        "reversed": [
+          "Duygusal olgunluk eksikliği",
+          "Alınganlık",
+          "Yaratıcı tıkanıklık"
+        ]
+      },
+      "meaning": {
+        "upright": "Yaratıcı ilham ve duygusal hassasiyet.",
+        "reversed": "Duygusal olgunluk eksikliği."
+      },
+      "yesNo": "yes",
+      "love": "Romantik mesajlar ya da jestler.",
+      "career": "Yaratıcı projeler ve fikirler.",
+      "advice": "Yaratıcılığını ifade et."
+    },
+    {
+      "id": 47,
+      "key": "minor-cups-12-knight",
+      "name": "Kupaların Şövalyesi",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 12,
+      "image": "/cards/minor-cups-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "romantizm",
+          "çekicilik",
+          "yaratıcılık",
+          "düşler"
+        ],
+        "reversed": [
+          "Gerçeklikten kopuk romantizm",
+          "Boş vaatler",
+          "Kararsız duygular"
+        ]
+      },
+      "meaning": {
+        "upright": "Romantik ve çekici bir enerji yayıyorsun.",
+        "reversed": "Gerçeklikten kopuk romantizm."
+      },
+      "yesNo": "yes",
+      "love": "Romantik bir teklif ya da jest.",
+      "career": "Sanatsal ya da yaratıcı kariyer fırsatları.",
+      "advice": "Kalbinin sesini dinle ama gerçekçi kal."
+    },
+    {
+      "id": 48,
+      "key": "minor-cups-13-queen",
+      "name": "Kupaların Kraliçesi",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 13,
+      "image": "/cards/minor-cups-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "şefkat",
+          "sezgi",
+          "duygusal zekâ",
+          "empati"
+        ],
+        "reversed": [
+          "Duygusal bağımlılık",
+          "Aşırı hassasiyet",
+          "Sınır eksikliği"
+        ]
+      },
+      "meaning": {
+        "upright": "Derin şefkat ve duygusal bilgelik.",
+        "reversed": "Duygusal bağımlılık ya da aşırı hassasiyet."
+      },
+      "yesNo": "yes",
+      "love": "Derin, şefkatli ve besleyici bir aşk.",
+      "career": "Bakım, sağlık ya da danışmanlık alanlarında başarı.",
+      "advice": "Önce kendine şefkat göster."
+    },
+    {
+      "id": 49,
+      "key": "minor-cups-14-king",
+      "name": "Kupaların Kralı",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 14,
+      "image": "/cards/minor-cups-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "duygusal denge",
+          "diplomasi",
+          "bilgelik",
+          "sakinlik"
+        ],
+        "reversed": [
+          "Duygusal manipülasyon",
+          "Baskı",
+          "Soğukluk"
+        ]
+      },
+      "meaning": {
+        "upright": "Duygusal olgunluk ve denge.",
+        "reversed": "Duygusal manipülasyon ya da baskı."
+      },
+      "yesNo": "yes",
+      "love": "Olgun ve dengeli bir partner.",
+      "career": "Duygusal zekâyla liderlik.",
+      "advice": "Duygularını bilgelikle yönet."
+    },
+    {
+      "id": 50,
+      "key": "minor-swords-01-ace",
+      "name": "Kılıçların Ası",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 1,
+      "image": "/cards/minor-swords-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "netlik",
+          "gerçek",
+          "zekâ",
+          "yeni fikirler"
+        ],
+        "reversed": [
+          "Kafa karışıklığı",
+          "Yanlış bilgi",
+          "Sert sözler"
+        ]
+      },
+      "meaning": {
+        "upright": "Zihinsel netlik ve keskin içgörü.",
+        "reversed": "Kafa karışıklığı ya da yanlış bilgi."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde dürüst iletişim şart.",
+      "career": "Yeni fikirler ve stratejiler.",
+      "advice": "Gerçeği ara ve kabul et."
+    },
+    {
+      "id": 51,
+      "key": "minor-swords-02",
+      "name": "Kılıçların İkisi",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 2,
+      "image": "/cards/minor-swords-02.jpg",
+      "keywords": {
+        "upright": [
+          "kararsızlık",
+          "denge",
+          "çatışma",
+          "bekleme"
+        ],
+        "reversed": [
+          "Kararsızlığın sonu",
+          "Ortaya çıkan gerçek",
+          "Kaçınılmaz seçim"
+        ]
+      },
+      "meaning": {
+        "upright": "Zor bir karardan önce düşünme zamanı.",
+        "reversed": "Kararsızlıktan çıkma zamanı."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide bir yol ayrımı ya da verilmesi gereken bir karar.",
+      "career": "İş kararlarında bekleme dönemi.",
+      "advice": "Sabırla bekle, netlik gelecek."
+    },
+    {
+      "id": 52,
+      "key": "minor-swords-03",
+      "name": "Kılıçların Üçü",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 3,
+      "image": "/cards/minor-swords-03.jpg",
+      "keywords": {
+        "upright": [
+          "kalp kırıklığı",
+          "acı",
+          "üzüntü",
+          "yüzleşme"
+        ],
+        "reversed": [
+          "İyileşen kalp",
+          "Azalan acı",
+          "Affetme"
+        ]
+      },
+      "meaning": {
+        "upright": "Kalp kırıklığı ya da duygusal bir acı yaşanıyor.",
+        "reversed": "Acıdan iyileşme süreci başlıyor."
+      },
+      "yesNo": "no",
+      "love": "İlişkide ihanet, ayrılık ya da derin bir hayal kırıklığı.",
+      "career": "İş yerinde hayal kırıklığı ya da ayrılık.",
+      "advice": "Acını bastırma; onu yaşa ve bırak."
+    },
+    {
+      "id": 53,
+      "key": "minor-swords-04",
+      "name": "Kılıçların Dörtlüsü",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 4,
+      "image": "/cards/minor-swords-04.jpg",
+      "keywords": {
+        "upright": [
+          "dinlenme",
+          "yenilenme",
+          "meditasyon",
+          "içe çekilme"
+        ],
+        "reversed": [
+          "Tükenmişlik",
+          "Aşırı yalnızlaşma",
+          "Huzursuzluk"
+        ]
+      },
+      "meaning": {
+        "upright": "Dinlenme ve yenilenme zamanı.",
+        "reversed": "Tükenmişlik ya da aşırı yalnızlaşma."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide bir mola ya da düşünme dönemi.",
+      "career": "İş stresinden uzaklaşma zamanı.",
+      "advice": "Kendine mola ver."
+    },
+    {
+      "id": 54,
+      "key": "minor-swords-05",
+      "name": "Kılıçların Beşlisi",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 5,
+      "image": "/cards/minor-swords-05.jpg",
+      "keywords": {
+        "upright": [
+          "çatışma",
+          "yenilgi",
+          "tartışma",
+          "uyumsuzluk"
+        ],
+        "reversed": [
+          "Çözülen çatışma",
+          "Barışma",
+          "Yüzleşmeden kaçma"
+        ]
+      },
+      "meaning": {
+        "upright": "Çatışma ya da uyumsuzluk yaşanıyor.",
+        "reversed": "Çatışma çözülüyor ya da ondan kaçınılıyor."
+      },
+      "yesNo": "no",
+      "love": "İlişkide sert tartışmalar ya da anlaşmazlıklar.",
+      "career": "İş yerinde çatışma ya da rekabet.",
+      "advice": "Savaşlarını akıllıca seç."
+    },
+    {
+      "id": 55,
+      "key": "minor-swords-06",
+      "name": "Kılıçların Altısı",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 6,
+      "image": "/cards/minor-swords-06.jpg",
+      "keywords": {
+        "upright": [
+          "geçiş",
+          "yolculuk",
+          "iyileşme",
+          "uzaklaşma"
+        ],
+        "reversed": [
+          "Takılıp kalma",
+          "Zor geçiş",
+          "Yarım kalan mesele"
+        ]
+      },
+      "meaning": {
+        "upright": "Zor bir dönemden çıkış yolculuğu.",
+        "reversed": "Geçiş sürecinde takılıp kalma."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide yeni bir sayfa açılıyor.",
+      "career": "İş değişikliği ya da taşınma.",
+      "advice": "Bazı şeyleri geride bırakmanın zamanı."
+    },
+    {
+      "id": 56,
+      "key": "minor-swords-07",
+      "name": "Kılıçların Yedilisi",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 7,
+      "image": "/cards/minor-swords-07.jpg",
+      "keywords": {
+        "upright": [
+          "strateji",
+          "aldatma",
+          "gizlilik",
+          "dikkat"
+        ],
+        "reversed": [
+          "Ortaya çıkan sır",
+          "Açığa çıkan plan",
+          "Pişmanlık"
+        ]
+      },
+      "meaning": {
+        "upright": "Stratejik düşünmek ve dikkatli olmak gerekiyor.",
+        "reversed": "Gizli planlar ortaya çıkıyor."
+      },
+      "yesNo": "no",
+      "love": "İlişkide güven sorunları ya da gizlilik.",
+      "career": "İş yerinde dikkatli ol, gizli niyetler olabilir.",
+      "advice": "Dikkatli ve stratejik hareket et."
+    },
+    {
+      "id": 57,
+      "key": "minor-swords-08",
+      "name": "Kılıçların Sekizlisi",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 8,
+      "image": "/cards/minor-swords-08.jpg",
+      "keywords": {
+        "upright": [
+          "kısıtlanmışlık",
+          "korku",
+          "çaresizlik",
+          "zihinsel hapishane"
+        ],
+        "reversed": [
+          "Kısıtlardan kurtulma",
+          "Yeni seçenekler",
+          "Özgürleşme"
+        ]
+      },
+      "meaning": {
+        "upright": "Kendi zihninin hapishanesinde sıkışmış hissediyorsun.",
+        "reversed": "Kısıtlamalardan kurtulma başlıyor."
+      },
+      "yesNo": "no",
+      "love": "İlişkide sıkışmış ya da kapana kısılmış hissediyorsun.",
+      "career": "İşte sıkışmış ya da çaresiz hissediyorsun.",
+      "advice": "Seni kısıtlayan inançları sorgula."
+    },
+    {
+      "id": 58,
+      "key": "minor-swords-09",
+      "name": "Kılıçların Dokuzlusu",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 9,
+      "image": "/cards/minor-swords-09.jpg",
+      "keywords": {
+        "upright": [
+          "kaygı",
+          "uykusuzluk",
+          "endişe",
+          "korku"
+        ],
+        "reversed": [
+          "Azalan kaygı",
+          "Umut",
+          "Rahatlama"
+        ]
+      },
+      "meaning": {
+        "upright": "Kaygı ve endişe zihnini ele geçirmiş.",
+        "reversed": "Kaygılardan yavaş yavaş kurtulma."
+      },
+      "yesNo": "no",
+      "love": "Aşk konusunda aşırı endişe ya da kuruntu.",
+      "career": "İş stresi uykularını kaçırıyor.",
+      "advice": "Endişelerini gerçeklerle sına."
+    },
+    {
+      "id": 59,
+      "key": "minor-swords-10",
+      "name": "Kılıçların Onlusu",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 10,
+      "image": "/cards/minor-swords-10.jpg",
+      "keywords": {
+        "upright": [
+          "son",
+          "ihanet",
+          "çöküş",
+          "acı bir kapanış"
+        ],
+        "reversed": [
+          "Geride kalan kriz",
+          "İyileşme",
+          "Yeniden ayağa kalkma"
+        ]
+      },
+      "meaning": {
+        "upright": "Acı verici bir son ya da çöküş.",
+        "reversed": "En kötüsü geride kaldı, iyileşme başlıyor."
+      },
+      "yesNo": "no",
+      "love": "İlişkide acı verici bir son ya da ihanet.",
+      "career": "Kariyerde çöküş ya da işten çıkarılma.",
+      "advice": "Bu acı geçici; hayat devam ediyor."
+    },
+    {
+      "id": 60,
+      "key": "minor-swords-11-page",
+      "name": "Kılıçların Prensi",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 11,
+      "image": "/cards/minor-swords-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "merak",
+          "zekâ",
+          "uyanıklık",
+          "yeni fikirler"
+        ],
+        "reversed": [
+          "Dedikodu",
+          "Manipülasyon",
+          "Dağınık düşünce"
+        ]
+      },
+      "meaning": {
+        "upright": "Meraklı ve keskin bir zekâ.",
+        "reversed": "Dedikodu veya manipülasyon."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide merak ve keşif.",
+      "career": "Yeni beceriler öğrenme zamanı.",
+      "advice": "Merakını olumlu yönde kullan."
+    },
+    {
+      "id": 61,
+      "key": "minor-swords-12-knight",
+      "name": "Kılıçların Şövalyesi",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 12,
+      "image": "/cards/minor-swords-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "hız",
+          "hırs",
+          "kararlılık",
+          "doğrudan eylem"
+        ],
+        "reversed": [
+          "Acelecilik",
+          "Saldırganlık",
+          "Düşüncesiz hareket"
+        ]
+      },
+      "meaning": {
+        "upright": "Hızlı ve kararlı davranma zamanı.",
+        "reversed": "Acelecilik veya saldırganlık."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide doğrudan ve dürüst iletişim.",
+      "career": "Kariyer hedeflerine hızla ilerlemek.",
+      "advice": "Kararlı ol ama pervasız olma."
+    },
+    {
+      "id": 62,
+      "key": "minor-swords-13-queen",
+      "name": "Kılıçların Kraliçesi",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 13,
+      "image": "/cards/minor-swords-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "bağımsızlık",
+          "netlik",
+          "nesnellik",
+          "dürüstlük"
+        ],
+        "reversed": [
+          "Duygusal soğukluk",
+          "Kırıcılık",
+          "Katı yargı"
+        ]
+      },
+      "meaning": {
+        "upright": "Bağımsız düşünce ve net yargı.",
+        "reversed": "Duygusal soğukluk veya kırıcılık."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide bağımsızlık ve dürüstlük.",
+      "career": "Mesleki başarı için nesnel bir yaklaşım.",
+      "advice": "Dürüstlüğünü şefkatle dengele."
+    },
+    {
+      "id": 63,
+      "key": "minor-swords-14-king",
+      "name": "Kılıçların Kralı",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 14,
+      "image": "/cards/minor-swords-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "otorite",
+          "zekâ",
+          "adalet",
+          "analitik düşünce"
+        ],
+        "reversed": [
+          "Zihinsel baskı",
+          "Manipülasyon",
+          "Empati eksikliği"
+        ]
+      },
+      "meaning": {
+        "upright": "Zihinsel ustalık ve entelektüel otorite.",
+        "reversed": "Zihinsel baskı veya manipülasyon."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide mantıklı ve adil bir partner.",
+      "career": "Üst düzey liderlik veya uzmanlık.",
+      "advice": "Zihinsel gücünü adil kullan."
+    },
+    {
+      "id": 64,
+      "key": "minor-pentacles-01-ace",
+      "name": "Tılsımların Ası",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 1,
+      "image": "/cards/minor-pentacles-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "yeni fırsat",
+          "bolluk",
+          "somutlaşma",
+          "potansiyel"
+        ],
+        "reversed": [
+          "Kaçırılan fırsat",
+          "Gecikme",
+          "Maddi belirsizlik"
+        ]
+      },
+      "meaning": {
+        "upright": "Yeni bir maddi fırsat kapıda.",
+        "reversed": "Kaçırılan fırsatlar veya gecikmeler."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde maddi ya da fiziksel yeni başlangıçlar.",
+      "career": "Yeni bir iş fırsatı veya gelir kaynağı.",
+      "advice": "Fırsatları değerlendir, harekete geç."
+    },
+    {
+      "id": 65,
+      "key": "minor-pentacles-02",
+      "name": "Tılsımların İkisi",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 2,
+      "image": "/cards/minor-pentacles-02.jpg",
+      "keywords": {
+        "upright": [
+          "denge",
+          "uyum",
+          "esneklik",
+          "zaman yönetimi"
+        ],
+        "reversed": [
+          "Dengesizlik",
+          "Aşırı yüklenme",
+          "Karışan öncelikler"
+        ]
+      },
+      "meaning": {
+        "upright": "Birden fazla öncelik arasında denge kuruyorsun.",
+        "reversed": "Dengesizlik veya aşırı yüklenme."
+      },
+      "yesNo": "maybe",
+      "love": "İlişki ile diğer sorumluluklar arasında denge.",
+      "career": "İş ve özel hayat dengesi.",
+      "advice": "Önceliklerini gözden geçir."
+    },
+    {
+      "id": 66,
+      "key": "minor-pentacles-03",
+      "name": "Tılsımların Üçü",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 3,
+      "image": "/cards/minor-pentacles-03.jpg",
+      "keywords": {
+        "upright": [
+          "ustalık",
+          "ekip çalışması",
+          "beceri",
+          "planlama"
+        ],
+        "reversed": [
+          "Ekipte uyumsuzluk",
+          "İletişim sorunu",
+          "Özensiz iş"
+        ]
+      },
+      "meaning": {
+        "upright": "Becerilerin fark ediliyor ve değer görüyor.",
+        "reversed": "Ekip içinde uyumsuzluk veya iletişim sorunları."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinizi birlikte inşa ediyorsunuz.",
+      "career": "Mesleki becerilerin fark edilmesi.",
+      "advice": "Becerilerini geliştirmeye devam et."
+    },
+    {
+      "id": 67,
+      "key": "minor-pentacles-04",
+      "name": "Tılsımların Dörtlüsü",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 4,
+      "image": "/cards/minor-pentacles-04.jpg",
+      "keywords": {
+        "upright": [
+          "güvenlik",
+          "tutumluluk",
+          "kontrol",
+          "istikrar"
+        ],
+        "reversed": [
+          "Cimrilik",
+          "Maddiyata bağımlılık",
+          "Kaybetme korkusu"
+        ]
+      },
+      "meaning": {
+        "upright": "Maddi güvenlik ve istikrar dönemi.",
+        "reversed": "Aşırı cimrilik veya maddiyata bağımlılık."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkide güven ve istikrar arayışı.",
+      "career": "Maddi güvenlik ve istikrar.",
+      "advice": "Tasarruf et ama aşırıya kaçma."
+    },
+    {
+      "id": 68,
+      "key": "minor-pentacles-05",
+      "name": "Tılsımların Beşlisi",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 5,
+      "image": "/cards/minor-pentacles-05.jpg",
+      "keywords": {
+        "upright": [
+          "zorluk",
+          "yoksunluk",
+          "dışlanmışlık",
+          "sıkıntı"
+        ],
+        "reversed": [
+          "Zor dönemden çıkış",
+          "Toparlanma",
+          "Gelen destek"
+        ]
+      },
+      "meaning": {
+        "upright": "Maddi zorluklar ya da sağlık sorunları gündemde.",
+        "reversed": "Zor dönemden çıkış başlıyor."
+      },
+      "yesNo": "no",
+      "love": "İlişkide maddi ya da sağlıkla ilgili stres.",
+      "career": "Maddi sıkıntılar veya iş kaybı.",
+      "advice": "Yardım istemekten utanma."
+    },
+    {
+      "id": 69,
+      "key": "minor-pentacles-06",
+      "name": "Tılsımların Altısı",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 6,
+      "image": "/cards/minor-pentacles-06.jpg",
+      "keywords": {
+        "upright": [
+          "cömertlik",
+          "paylaşma",
+          "hayırseverlik",
+          "denge"
+        ],
+        "reversed": [
+          "Tek taraflı verme",
+          "Dengesizlik",
+          "Karşılık beklentisi"
+        ]
+      },
+      "meaning": {
+        "upright": "Cömertlik ve paylaşma zamanı.",
+        "reversed": "Tek taraflı bir verme ya da alma."
+      },
+      "yesNo": "yes",
+      "love": "İlişkide cömertlik ve destek.",
+      "career": "İş yerinde cömertlik ve iş birliği.",
+      "advice": "İmkânın varsa paylaş."
+    },
+    {
+      "id": 70,
+      "key": "minor-pentacles-07",
+      "name": "Tılsımların Yedilisi",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 7,
+      "image": "/cards/minor-pentacles-07.jpg",
+      "keywords": {
+        "upright": [
+          "sabır",
+          "değerlendirme",
+          "yatırım",
+          "uzun vadeli düşünce"
+        ],
+        "reversed": [
+          "Sabırsızlık",
+          "Yetersiz planlama",
+          "Boşa giden emek"
+        ]
+      },
+      "meaning": {
+        "upright": "Sabır ve uzun vadeli düşünce karşılığını verir.",
+        "reversed": "Sabırsızlık veya yetersiz planlama."
+      },
+      "yesNo": "maybe",
+      "love": "İlişkinizde sabır ve gelişim.",
+      "career": "Kariyer gelişimi zaman alıyor.",
+      "advice": "Sabırlı ol, iyi şeyler zaman alır."
+    },
+    {
+      "id": 71,
+      "key": "minor-pentacles-08",
+      "name": "Tılsımların Sekizlisi",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 8,
+      "image": "/cards/minor-pentacles-08.jpg",
+      "keywords": {
+        "upright": [
+          "çalışkanlık",
+          "ustalık",
+          "beceri geliştirme",
+          "adanmışlık"
+        ],
+        "reversed": [
+          "İşkoliklik",
+          "Mükemmeliyetçilik",
+          "Kaybolan heves"
+        ]
+      },
+      "meaning": {
+        "upright": "Çalışkanlık ve adanmışlık ustalığa götürür.",
+        "reversed": "İşkoliklik veya mükemmeliyetçilik."
+      },
+      "yesNo": "yes",
+      "love": "İlişkine emek ve özen veriyorsun.",
+      "career": "Mesleki gelişim ve ustalık.",
+      "advice": "Zanaatına odaklan ve ustalaş."
+    },
+    {
+      "id": 72,
+      "key": "minor-pentacles-09",
+      "name": "Tılsımların Dokuzlusu",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 9,
+      "image": "/cards/minor-pentacles-09.jpg",
+      "keywords": {
+        "upright": [
+          "bağımsızlık",
+          "lüks",
+          "kendine yetme",
+          "başarı"
+        ],
+        "reversed": [
+          "Maddi kaygı",
+          "İçi boş başarı",
+          "Güvence arayışı"
+        ]
+      },
+      "meaning": {
+        "upright": "Maddi bağımsızlık ve başarı.",
+        "reversed": "Maddi güvenceyle ilgili endişeler."
+      },
+      "yesNo": "yes",
+      "love": "İlişkide bağımsızlık önemli.",
+      "career": "Kariyer başarısı ve maddi refah.",
+      "advice": "Başarılarının tadını çıkar."
+    },
+    {
+      "id": 73,
+      "key": "minor-pentacles-10",
+      "name": "Tılsımların Onlusu",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 10,
+      "image": "/cards/minor-pentacles-10.jpg",
+      "keywords": {
+        "upright": [
+          "aile",
+          "miras",
+          "refah",
+          "nesiller"
+        ],
+        "reversed": [
+          "Aile içi para anlaşmazlığı",
+          "Miras sorunu",
+          "Sarsılan güven"
+        ]
+      },
+      "meaning": {
+        "upright": "Ailede refah ve nesiller boyu süren bolluk.",
+        "reversed": "Aile içinde parayla ilgili anlaşmazlıklar."
+      },
+      "yesNo": "yes",
+      "love": "İlişkinde aile ve güven ön planda.",
+      "career": "Kariyer başarısı aileye yansıyor.",
+      "advice": "Aile birliğini maddi konuların üstünde tut."
+    },
+    {
+      "id": 74,
+      "key": "minor-pentacles-11-page",
+      "name": "Tılsımların Prensi",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 11,
+      "image": "/cards/minor-pentacles-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "öğrenme",
+          "fırsat",
+          "pratiklik",
+          "yeni beceriler"
+        ],
+        "reversed": [
+          "Kaçırılan fırsat",
+          "Dikkatsizlik",
+          "Odak eksikliği"
+        ]
+      },
+      "meaning": {
+        "upright": "Yeni beceriler öğrenme ve pratik yapma zamanı.",
+        "reversed": "Fırsatları kaçırma veya dikkatsizlik."
+      },
+      "yesNo": "yes",
+      "love": "İlişkide yeni şeyler öğrenmek ve birlikte büyümek.",
+      "career": "Kariyere başlangıç veya yeni bir alan.",
+      "advice": "Öğrenmeye açık ol."
+    },
+    {
+      "id": 75,
+      "key": "minor-pentacles-12-knight",
+      "name": "Tılsımların Şövalyesi",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 12,
+      "image": "/cards/minor-pentacles-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "güvenilirlik",
+          "çalışkanlık",
+          "sorumluluk",
+          "yöntemlilik"
+        ],
+        "reversed": [
+          "Aşırı rutin",
+          "Sıkılma",
+          "Durgunluk"
+        ]
+      },
+      "meaning": {
+        "upright": "Güvenilir ve çalışkan bir enerji.",
+        "reversed": "Aşırı rutin ya da sıkılmışlık."
+      },
+      "yesNo": "yes",
+      "love": "İlişkide güvenilirlik ve tutarlılık.",
+      "career": "Kariyerde güvenilirlik ve sorumluluk.",
+      "advice": "Güvenilir ve tutarlı ol."
+    },
+    {
+      "id": 76,
+      "key": "minor-pentacles-13-queen",
+      "name": "Tılsımların Kraliçesi",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 13,
+      "image": "/cards/minor-pentacles-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "bolluk",
+          "şefkatli bakım",
+          "pratik bilgelik",
+          "güvenlik"
+        ],
+        "reversed": [
+          "Aşırı maddiyatçılık",
+          "Kendini ihmal",
+          "Yorgunluk"
+        ]
+      },
+      "meaning": {
+        "upright": "Etrafına bolluk ve güven yayıyorsun.",
+        "reversed": "Aşırı maddiyatçılık."
+      },
+      "yesNo": "yes",
+      "love": "İlişkide şefkatli bakım ve güven.",
+      "career": "Kariyerde bolluk ve başarı.",
+      "advice": "Bolluk bilincini benimse."
+    },
+    {
+      "id": 77,
+      "key": "minor-pentacles-14-king",
+      "name": "Tılsımların Kralı",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 14,
+      "image": "/cards/minor-pentacles-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "zenginlik",
+          "iş",
+          "liderlik",
+          "güvenlik"
+        ],
+        "reversed": [
+          "Maddiyat takıntısı",
+          "Açgözlülük",
+          "Kontrol hırsı"
+        ]
+      },
+      "meaning": {
+        "upright": "Maddi başarı ve zenginlik.",
+        "reversed": "Maddiyat takıntısı veya açgözlülük."
+      },
+      "yesNo": "yes",
+      "love": "İlişkide güven ve istikrar sağlayan biri.",
+      "career": "Kariyerin zirvesi ve maddi başarı.",
+      "advice": "Zenginliği bilgelikle yönet."
+    }
+  ],
+  "spreads": [
+    {
+      "id": "basic",
+      "name": "3 Kartlık Açılım",
+      "description": "Geçmiş, Bugün, Gelecek – hızlıca yön bulmak için ideal.",
+      "cardCount": 3,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "love",
+        "career",
+        "decision"
+      ],
+      "positions": [
+        {
+          "label": "Geçmiş",
+          "description": "Seni buraya getiren"
+        },
+        {
+          "label": "Şimdi",
+          "description": "Şu an nerede duruyorsun"
+        },
+        {
+          "label": "Gelecek",
+          "description": "Enerjinin nereye doğru aktığı"
+        }
+      ]
+    },
+    {
+      "id": "fourElements",
+      "name": "Dört Element Açılımı",
+      "description": "Ateş, su, hava ve toprak için 4 kart: nerede dengede olduğun ve şu an neyin eksik kaldığı.",
+      "cardCount": 4,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal",
+        "spiritual"
+      ],
+      "positions": [
+        {
+          "label": "Ateş",
+          "description": "İtici gücün, tutkun ve cesaretin. Kart, şu sıralar seni neyin heyecanlandırdığını – ya da enerjinin nerede azaldığını gösterir."
+        },
+        {
+          "label": "Su",
+          "description": "Duyguların, ilişkilerin ve sezgin. Burada kalbini neyin harekete geçirdiği ve kalbinin neye ihtiyaç duyduğu görünür."
+        },
+        {
+          "label": "Hava",
+          "description": "Düşüncelerin, inançların ve iletişim kurma biçimin. Kart, neyin sana berraklık verdiğini ya da neyin seni düşüncelerinin içinde sıkıştırdığını gösterir."
+        },
+        {
+          "label": "Toprak",
+          "description": "Gündelik hayatın, işin, bedeninle ilişkin ve güvenlik duygun. Bu konum, seni neyin topraklandırdığını ve somut olarak neyin yapılması gerektiğini anlatır."
+        }
+      ]
+    },
+    {
+      "id": "dreamInterpretation",
+      "name": "Tarotla Rüya Tabiri",
+      "description": "Bir rüya için 3 kart: mesajı, ardındaki duygu ve gündelik hayatınla bağlantısı.",
+      "cardCount": 3,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Rüyanın mesajı",
+          "description": "Rüyandaki merkezi imge ya da tema. Kart, gördüğün rüyaya bir başlık koyar."
+        },
+        {
+          "label": "Gizli duygu",
+          "description": "Rüyanın yüzeyinin altındaki duygu. Gün içinde görmezden gelsen bile içinde dikkat isteyen şeyi gösterir."
+        },
+        {
+          "label": "Gündelik hayatla bağlantısı",
+          "description": "Rüyanın temasının uyanık hayatında nerede karşına çıktığı. Kart, bununla nasıl başa çıkabileceğine dair bir ipucu verir."
+        }
+      ]
+    },
+    {
+      "id": "loveCross",
+      "name": "Aşk Haçı",
+      "description": "İlişki soruları için 5 kart: Sen, Partner, Bağ, Zorluk, Sonuç.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "love"
+      ],
+      "positions": [
+        {
+          "label": "Sen",
+          "description": "Şu anki konumun ve duyguların"
+        },
+        {
+          "label": "Partner/Diğeri",
+          "description": "Karşındakinin enerjisi"
+        },
+        {
+          "label": "Bağ",
+          "description": "Sizi birbirinize bağlayan şey"
+        },
+        {
+          "label": "Zorluk",
+          "description": "Aşılması gereken"
+        },
+        {
+          "label": "Sonuç",
+          "description": "Olası gelişim"
+        }
+      ]
+    },
+    {
+      "id": "celticCross",
+      "name": "Kelt Haçı",
+      "description": "Karmaşık sorular için 5 kart: Durum, Zorluk, Temel, Geçmiş, Gelecek.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "decision",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Durum",
+          "description": "Şu anki durumun"
+        },
+        {
+          "label": "Engel",
+          "description": "Yoluna çıkan engel"
+        },
+        {
+          "label": "Temel",
+          "description": "Durumun temeli"
+        },
+        {
+          "label": "Yakın Geçmiş",
+          "description": "Son zamanlarda etkili olan"
+        },
+        {
+          "label": "Potansiyel",
+          "description": "Olası gelişme"
+        }
+      ]
+    },
+    {
+      "id": "careerGuidance",
+      "name": "Kariyer Açılımı",
+      "description": "İş hayatın için 5 kart: nerede durduğun, güçlü yanların, engeller, fırsatlar ve bir sonraki adımın.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "career",
+        "decision"
+      ],
+      "positions": [
+        {
+          "label": "Mesleki durumun",
+          "description": "İş hayatında şu an nerede durduğun. Kart, işini düşünürken içinde bulunduğun ruh hâlini anlatır."
+        },
+        {
+          "label": "Güçlü yanların",
+          "description": "Yanında getirdiklerin. Burada, kendin hafife alsan bile üzerine inşa edebileceğin beceriler ve nitelikler görünür."
+        },
+        {
+          "label": "Kariyer engelleri",
+          "description": "Seni yavaşlatan şeyler. Kart, şu anda yoluna çıkan dış koşulları ya da iç şüpheleri gösterir."
+        },
+        {
+          "label": "Fırsatlar",
+          "description": "Önünde açılan olanaklar. Şimdiye kadar gözden kaçırdığın açık bir kapı olup olmadığına dikkat et."
+        },
+        {
+          "label": "Bir sonraki adım",
+          "description": "Bundan sonra atabileceğin somut bir adım. Yakında hayata geçirebileceğin kadar küçük."
+        }
+      ]
+    },
+    {
+      "id": "shadowWork",
+      "name": "Gölge Çalışması Açılımı",
+      "description": "Kendinde bakmamayı tercih ettiğin yönler için 5 kart: köken, tetikleyici, gizli armağan ve bütünleşme.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Gölgen",
+          "description": "Bastırdığın ya da reddettiğin bir yanın. Kart onu yargılamadan gösterir, böylece onu tanıyabilirsin."
+        },
+        {
+          "label": "Köken",
+          "description": "Bu gölgenin nereden geldiği. Kökü çoğu zaman, onun seni koruduğu eski deneyimlerde yatar."
+        },
+        {
+          "label": "Tetikleyici",
+          "description": "Gölgeyi bugün neyin uyandırdığı. Kart, özellikle sert tepki verdiğin durumları ya da insanları gösterir."
+        },
+        {
+          "label": "Gizli armağan",
+          "description": "Gölgenin içinde saklı olan güç. Reddettiğin şey çoğu zaman işine çok yarayabilecek bir yetenek taşır."
+        },
+        {
+          "label": "Bütünleşme",
+          "description": "Bu yanını nasıl kabul edebileceğin. Kart, onun da sana ait olabilmesi için nazik bir sonraki adım önerir."
+        }
+      ]
+    },
+    {
+      "id": "horseshoe",
+      "name": "At Nalı Açılımı",
+      "description": "Yay biçiminde 7 kart: geçmiş, şimdi, gizli etkiler, engeller, çevre, tavsiye ve gidişat.",
+      "cardCount": 7,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "decision",
+        "love",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Geçmiş",
+          "description": "Durumu şekillendiren şeyler. Kart, bugün hâlâ etkisini sürdüren deneyimleri ve kararları gösterir."
+        },
+        {
+          "label": "Şimdi",
+          "description": "Şu an nerede durduğun. Burada, sorunu sorduğun andaki ruh hâlin ve koşulların görünür."
+        },
+        {
+          "label": "Gizli etkiler",
+          "description": "Sen fark etmeden arka planda etkili olan şeyler. Çoğu zaman bunlar dile getirilmemiş beklentiler, eski kalıplar ya da henüz göremediğin koşullardır."
+        },
+        {
+          "label": "Engeller",
+          "description": "Yoluna çıkan şeyler. Kart, engelin daha çok dışarıda mı yoksa kendi tutumunda mı olduğunu gösterir."
+        },
+        {
+          "label": "Çevre",
+          "description": "Etrafındaki insanlar ve etkiler. Burada seni kimin ya da neyin desteklediğini, kimin de kendi çıkarının peşinde olduğunu görürsün."
+        },
+        {
+          "label": "Tavsiye",
+          "description": "Şu anda sana en çok yardımcı olacak tutum ya da adım. Bu kartı bir talimat olarak değil, bir davet olarak oku."
+        },
+        {
+          "label": "Gidişat",
+          "description": "Tavsiyeyi dikkate alırsan durumun nereye doğru gelişebileceği. Kesin bir kehanet değil, olası bir yol."
+        }
+      ]
+    },
+    {
+      "id": "chakra",
+      "name": "Çakra Açılımı",
+      "description": "Kökten taça 7 kart: enerjinin nerede aktığı ve şu an nerede tıkandığı.",
+      "cardCount": 7,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Kök çakra",
+          "description": "Güvenlik, dayanak ve hayata güven. Kart, şu sıralar kendini ne kadar köklenmiş ve desteklenmiş hissettiğini gösterir."
+        },
+        {
+          "label": "Sakral çakra",
+          "description": "Yaşam sevinci, yaratıcılık ve duygular. Burada hayattan keyif alıp alamadığın ve kendini canlı hissedip hissetmediğin görünür."
+        },
+        {
+          "label": "Solar pleksus çakrası",
+          "description": "Öz değer, irade gücü ve kararlar. Kart, kendine ve iradene ne kadar alan tanıdığını gösterir."
+        },
+        {
+          "label": "Kalp çakrası",
+          "description": "Sevgi, şefkat ve bağ kurma. Burada kendine ve başkalarına ne kadar açık olduğun önemlidir."
+        },
+        {
+          "label": "Boğaz çakrası",
+          "description": "İfade ve içtenlik. Kart, söylenmek isteyen şeyi ve belki de kendini nerede geri tuttuğunu gösterir."
+        },
+        {
+          "label": "Üçüncü göz çakrası",
+          "description": "Sezgi, berraklık ve iç imgeler. Burada şu sıralar iç sesini ne kadar dinlediğin görünür."
+        },
+        {
+          "label": "Taç çakra",
+          "description": "Anlam, maneviyat ve büyük resim. Kart, seni kendinden daha büyük bir şeye neyin bağladığını sorar."
+        }
+      ]
+    },
+    {
+      "id": "celticCross10",
+      "name": "Kelt Haçı (10 kart)",
+      "description": "En derin analiz için 10 kart: durum, engel, temel, geçmiş, potansiyel, yakın gelecek, sen, çevre, umutlar ve korkular, sonuç.",
+      "cardCount": 10,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal",
+        "decision",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Durum",
+          "description": "Şu anki durumun"
+        },
+        {
+          "label": "Engel",
+          "description": "Yoluna çıkan engel"
+        },
+        {
+          "label": "Temel",
+          "description": "Durumun temeli"
+        },
+        {
+          "label": "Yakın Geçmiş",
+          "description": "Son zamanlarda etkili olan"
+        },
+        {
+          "label": "Potansiyel",
+          "description": "Olası gelişme"
+        },
+        {
+          "label": "Yakın gelecek",
+          "description": "Sırada ne var"
+        },
+        {
+          "label": "Sen",
+          "description": "Tutumun ve rolün"
+        },
+        {
+          "label": "Çevre",
+          "description": "Dış etkiler"
+        },
+        {
+          "label": "Umutlar ve korkular",
+          "description": "Dileklerin – ve korkuların"
+        },
+        {
+          "label": "Sonuç",
+          "description": "Yolun nereye varabileceği"
+        }
+      ]
+    },
+    {
+      "id": "treeOfLife",
+      "name": "Hayat Ağacı Açılımı",
+      "description": "Kabala'daki Hayat Ağacı'nın sefirotları üzerinde 10 kart: en yüksek hedefinden gündelik hayattaki karşılığına kadar.",
+      "cardCount": 10,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Keter – Taç",
+          "description": "En yüksek hedefin ve en derindeki itici gücün. Kart, şu anda hayatında özünde neyin söz konusu olduğunu gösterir."
+        },
+        {
+          "label": "Chokmah – Bilgelik",
+          "description": "Yaratıcı kıvılcım. Burada içinde hangi fikrin ya da ilhamın yükselmek istediği görünür."
+        },
+        {
+          "label": "Binah – Anlayış",
+          "description": "Bir fikre biçim veren form. Kart, şu anda ihtiyaç duyduğun yapıları, sınırları ve içgörüleri gösterir."
+        },
+        {
+          "label": "Chesed – Merhamet",
+          "description": "Cömertlik ve büyüme. Burada ne verdiğin, ne aldığın ve nerede genişleyebileceğin önemlidir."
+        },
+        {
+          "label": "Geburah – Kuvvet",
+          "description": "Cesaret, disiplin ve net sınırlar. Kart, nerede hayır diyebileceğini ya da fazlalık olan neyi bırakabileceğini gösterir."
+        },
+        {
+          "label": "Tiphareth – Güzellik",
+          "description": "Ağacın merkezi: uyum ve gerçek benliğin. Burada seni neyin yeniden dengeye getirdiği görünür."
+        },
+        {
+          "label": "Netzach – Zafer",
+          "description": "Duygular, arzular ve dayanıklılık. Kart, kalbinin ne için attığını ve seni neyin yolda tuttuğunu gösterir."
+        },
+        {
+          "label": "Hod – İhtişam",
+          "description": "Akıl, dil ve düzen. Burada nasıl düşündüğün, nasıl plan yaptığın ve kendini nasıl ifade ettiğin önemlidir."
+        },
+        {
+          "label": "Yesod – Temel",
+          "description": "Bilinçaltı, rüyaların ve alışkanlıkların. Kart, yüzeyin altında seni neyin taşıdığını ya da neyin engellediğini gösterir."
+        },
+        {
+          "label": "Malkuth – Krallık",
+          "description": "Somut dünya: beden, gündelik hayat ve sonuçlar. Burada konunun somut hayatına nasıl yansıdığı görünür."
+        }
+      ]
+    },
+    {
+      "id": "astroHouses",
+      "name": "Astrolojik Evler Açılımı",
+      "description": "Astrolojik haritanın on iki evi için 12 kart: hayatının tüm alanlarına genel bir bakış.",
+      "cardCount": 12,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "annual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "1. Ev – Benlik",
+          "description": "Kişiliğin ve başkalarına nasıl göründüğün. Kart, şu sıralar hayata hangi tutumla yaklaştığını gösterir."
+        },
+        {
+          "label": "2. Ev – Değerler",
+          "description": "Maddi ve manevi olarak senin için değerli olan şeyler. Burada öz değerin ve sahip olduklarınla nasıl ilgilendiğin önemlidir."
+        },
+        {
+          "label": "3. Ev – İletişim",
+          "description": "Paylaşım, öğrenme ve yakın çevren. Kart, nasıl konuştuğunu, nasıl dinlediğini ve yeni şeyleri nasıl öğrendiğini gösterir."
+        },
+        {
+          "label": "4. Ev – Yuva",
+          "description": "Aile, köklerin ve sığınağın. Burada kendini nerede güvende hissettiğin ve seni neyin şekillendirdiği görünür."
+        },
+        {
+          "label": "5. Ev – Neşe",
+          "description": "Yaratıcılık, oyun ve romantizm. Kart, sana neyin keyif verdiğini ve kendini nerede ifade edebileceğini gösterir."
+        },
+        {
+          "label": "6. Ev – Gündelik hayat",
+          "description": "İş rutinleri, alışkanlıklar ve iyi oluşun. Burada seni güçlendiren ya da yoran alışkanlıklar önemlidir."
+        },
+        {
+          "label": "7. Ev – Ortaklık",
+          "description": "Aşkta da işte de eşit düzeydeki ilişkiler. Kart, bir bağda ne aradığını ve ne verdiğini gösterir."
+        },
+        {
+          "label": "8. Ev – Dönüşüm",
+          "description": "Yakınlık, güven ve derin değişim. Burada yeni bir şeyin doğabilmesi için neyin sona erebileceği görünür."
+        },
+        {
+          "label": "9. Ev – Ufuklar",
+          "description": "Seyahatler, eğitim ve dünya görüşün. Kart, seni nelerin cezbettiğini ve hayatına neyin anlam kattığını gösterir."
+        },
+        {
+          "label": "10. Ev – Misyon",
+          "description": "Meslek, hedefler ve dünyadaki yerin. Burada neyi temsil etmek ve neyi başarmak istediğin önemlidir."
+        },
+        {
+          "label": "11. Ev – Topluluk",
+          "description": "Arkadaşlıklar, sosyal çevre ve gelecek hayalleri. Kart, umutlarını kiminle paylaştığını gösterir."
+        },
+        {
+          "label": "12. Ev – İç dünya",
+          "description": "İnzivaya çekilme, bilinçdışı ve bırakma. Burada sessizce etki eden şeyler ve nerede dinlenmeye ihtiyaç duyduğun görünür."
+        }
+      ]
+    },
+    {
+      "id": "decisionMirror",
+      "name": "Karar Aynası",
+      "description": "Önemli kararlar için yapılandırılmış analiz – evet/hayır cevabı değil, bakış açıları.",
+      "cardCount": 3,
+      "access": "premium",
+      "subscriptionOnly": true,
+      "categories": [
+        "decision",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Fırsat",
+          "description": "Bu adımın LEHİNE ne var?"
+        },
+        {
+          "label": "Risk",
+          "description": "Seni ne durdurabilir?"
+        },
+        {
+          "label": "İç Çekirdek",
+          "description": "Kararının ardındaki asıl mesele ne?"
+        }
+      ]
+    }
+  ]
+}

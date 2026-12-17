@@ -3,6 +3,7 @@ import { getDb } from '@/db/client'
 import type { Subscription } from '@/db/schemas/commerce'
 import type { User } from '@/db/schemas/users'
 import { rateLimit } from '@/server/rateLimit'
+import { NOT_STRIPE_ID } from './sources'
 import { billingDeps } from './stripe'
 import { checkSubscription } from './subscription'
 
@@ -19,7 +20,8 @@ export async function refreshLapsedSubscription(user: Pick<User, '_id' | 'email'
     userId: user._id,
     status: { $in: ['active', 'trialing'] },
     currentPeriodEnd: { $lte: new Date() },
-    stripeSubscriptionId: { $not: /^manual_grant_/ },
+    // Admin grants and app-store rows (RevenueCat) are not in Stripe.
+    stripeSubscriptionId: { $not: NOT_STRIPE_ID },
   })
   if (!lapsed) return false
   if (!(await rateLimit(`subsync:${user._id.toHexString()}`, 1, 600))) return false

@@ -1,0 +1,2848 @@
+{
+  "version": "8a12a6860efbc30c",
+  "schema": 1,
+  "lang": "de",
+  "cards": [
+    {
+      "id": 0,
+      "key": "major-00-fool",
+      "name": "Der Narr",
+      "arcana": "major",
+      "suit": null,
+      "number": 0,
+      "image": "/cards/major-00-fool.jpg",
+      "keywords": {
+        "upright": [
+          "Neuanfang",
+          "Spontanität",
+          "Unschuld",
+          "Freiheit"
+        ],
+        "reversed": [
+          "Zögern",
+          "Leichtsinn",
+          "Angst vor dem Sprung"
+        ]
+      },
+      "meaning": {
+        "upright": "Ein aufregender Neuanfang liegt vor dir. Vertraue auf deinen Instinkt und wage den Sprung ins Unbekannte. Der Narr erinnert dich daran, dass jede Reise mit einem ersten Schritt beginnt – unbelastet von Ängsten und Zweifeln.",
+        "reversed": "Möglicherweise zögerst du zu sehr oder gehst unüberlegt Risiken ein. Finde die Balance zwischen Vorsicht und Spontanität."
+      },
+      "yesNo": "yes",
+      "love": "Eine neue Beziehung oder ein frischer Wind in bestehender Partnerschaft. Sei offen für das Unerwartete.",
+      "career": "Neue Karrieremöglichkeiten oder ein kompletter Neuanfang. Vertraue auf deine Fähigkeiten.",
+      "advice": "Sei offen für neue Erfahrungen und lass dich nicht von Ängsten zurückhalten. Manchmal ist der mutige Sprung der richtige Weg."
+    },
+    {
+      "id": 1,
+      "key": "major-01-magician",
+      "name": "Der Magier",
+      "arcana": "major",
+      "suit": null,
+      "number": 1,
+      "image": "/cards/major-01-magician.jpg",
+      "keywords": {
+        "upright": [
+          "Manifestation",
+          "Willenskraft",
+          "Geschick",
+          "Konzentration"
+        ],
+        "reversed": [
+          "Ungenutztes Potenzial",
+          "Manipulation",
+          "Selbstblockade"
+        ]
+      },
+      "meaning": {
+        "upright": "Du hast alle Werkzeuge, die du brauchst, um deine Ziele zu erreichen. Der Magier symbolisiert die Fähigkeit, Ideen in die Realität umzusetzen. Nutze deine Talente und dein Wissen mit Bewusstsein.",
+        "reversed": "Ungenutztes Potenzial oder Manipulation. Prüfe, ob du deine Fähigkeiten konstruktiv einsetzt."
+      },
+      "yesNo": "yes",
+      "love": "Aktiv auf den Partner zugehen. Kommunikation und Initiative sind jetzt wichtig.",
+      "career": "Nutze all deine Fähigkeiten. Du hast alles, was du brauchst, um erfolgreich zu sein.",
+      "advice": "Fokussiere deine Energie und setze deine Talente gezielt ein. Du bist mächtiger als du denkst."
+    },
+    {
+      "id": 2,
+      "key": "major-02-priestess",
+      "name": "Die Hohepriesterin",
+      "arcana": "major",
+      "suit": null,
+      "number": 2,
+      "image": "/cards/major-02-priestess.jpg",
+      "keywords": {
+        "upright": [
+          "Intuition",
+          "Geheimnisse",
+          "Innere Weisheit",
+          "Unbewusstes"
+        ],
+        "reversed": [
+          "Unterdrückte Intuition",
+          "Grübeln",
+          "Selbstentfremdung"
+        ]
+      },
+      "meaning": {
+        "upright": "Höre auf deine Intuition – die Antworten liegen bereits in dir. Die Hohepriesterin lädt dich ein, in die Stille zu gehen und auf deine innere Stimme zu vertrauen. Nicht alles muss sofort verstanden werden.",
+        "reversed": "Unterdrückte Intuition oder übermässiges Grübeln. Erlaube dir, deinen Gefühlen zu vertrauen."
+      },
+      "yesNo": "maybe",
+      "love": "Vertraue deinem Bauchgefühl in Beziehungsfragen. Geheimnisse könnten eine Rolle spielen.",
+      "career": "Beobachte und sammle Informationen, bevor du handelst. Timing ist wichtig.",
+      "advice": "Nimm dir Zeit für Stille und Reflexion. Die wichtigsten Erkenntnisse kommen von innen."
+    },
+    {
+      "id": 3,
+      "key": "major-03-empress",
+      "name": "Die Herrscherin",
+      "arcana": "major",
+      "suit": null,
+      "number": 3,
+      "image": "/cards/major-03-empress.jpg",
+      "keywords": {
+        "upright": [
+          "Fülle",
+          "Fruchtbarkeit",
+          "Natur",
+          "Kreativität"
+        ],
+        "reversed": [
+          "Vernachlässigte Selbstfürsorge",
+          "Kreative Blockade",
+          "Erschöpfung"
+        ]
+      },
+      "meaning": {
+        "upright": "Eine Zeit der Fülle, Kreativität und des Wachstums. Die Herrscherin repräsentiert nährende Energie und die Kraft, Neues zu erschaffen. Verbinde dich mit der Natur und deiner kreativen Seite.",
+        "reversed": "Vernachlässigung der Selbstfürsorge oder kreative Blockaden. Nähre dich selbst."
+      },
+      "yesNo": "yes",
+      "love": "Tiefe emotionale Verbindung und Wärme. Eine fruchtbare Zeit für Beziehungen.",
+      "career": "Kreative Projekte gedeihen. Netzwerken und Zusammenarbeit sind begünstigt.",
+      "advice": "Pflege das, was dir wichtig ist. Kreativität und Fürsorge bringen jetzt Erfüllung."
+    },
+    {
+      "id": 4,
+      "key": "major-04-emperor",
+      "name": "Der Herrscher",
+      "arcana": "major",
+      "suit": null,
+      "number": 4,
+      "image": "/cards/major-04-emperor.jpg",
+      "keywords": {
+        "upright": [
+          "Autorität",
+          "Struktur",
+          "Stabilität",
+          "Kontrolle"
+        ],
+        "reversed": [
+          "Übertriebene Kontrolle",
+          "Fehlende Struktur",
+          "Starrheit"
+        ]
+      },
+      "meaning": {
+        "upright": "Struktur und Stabilität sind jetzt wichtig. Der Herrscher ruft dich auf, Verantwortung zu übernehmen und klare Grenzen zu setzen. Ordnung und Disziplin führen zum Erfolg.",
+        "reversed": "Übermässige Kontrolle oder fehlende Struktur. Finde die Balance zwischen Führung und Flexibilität."
+      },
+      "yesNo": "yes",
+      "love": "Stabilität und Verlässlichkeit in der Beziehung. Klare Kommunikation ist wichtig.",
+      "career": "Führungsqualitäten sind gefragt. Setze klare Ziele und verfolge sie konsequent.",
+      "advice": "Übernimm Verantwortung und handle mit Entschlossenheit. Struktur bringt Sicherheit."
+    },
+    {
+      "id": 5,
+      "key": "major-05-hierophant",
+      "name": "Der Hierophant",
+      "arcana": "major",
+      "suit": null,
+      "number": 5,
+      "image": "/cards/major-05-hierophant.jpg",
+      "keywords": {
+        "upright": [
+          "Tradition",
+          "Lehre",
+          "Spiritualität",
+          "Konformität"
+        ],
+        "reversed": [
+          "Zweifel an Traditionen",
+          "Eigener Weg",
+          "Enge Regeln"
+        ]
+      },
+      "meaning": {
+        "upright": "Traditionelle Werte und überlieferte Weisheit können dir jetzt Orientierung geben. Der Hierophant weist auf Lehrer, Mentoren oder spirituelle Führung hin. Suche nach bewährten Methoden.",
+        "reversed": "Hinterfragen von Traditionen oder Suche nach einem eigenen Weg. Nicht alle Regeln passen für dich."
+      },
+      "yesNo": "maybe",
+      "love": "Traditionelle Werte in der Beziehung. Möglicherweise Heirat oder offizielle Bindung.",
+      "career": "Etablierte Wege zum Erfolg. Weiterbildung oder Mentoring könnten hilfreich sein.",
+      "advice": "Suche nach bewährten Methoden oder vertrauenswürdigen Ratgebern. Tradition hat Wert."
+    },
+    {
+      "id": 6,
+      "key": "major-06-lovers",
+      "name": "Die Liebenden",
+      "arcana": "major",
+      "suit": null,
+      "number": 6,
+      "image": "/cards/major-06-lovers.jpg",
+      "keywords": {
+        "upright": [
+          "Liebe",
+          "Partnerschaft",
+          "Wahl",
+          "Harmonie"
+        ],
+        "reversed": [
+          "Disharmonie",
+          "Schwierige Entscheidung",
+          "Wertekonflikt"
+        ]
+      },
+      "meaning": {
+        "upright": "Eine wichtige Entscheidung im Bereich Beziehungen oder persönlicher Werte steht an. Die Liebenden symbolisieren nicht nur romantische Liebe, sondern auch Harmonie und bewusste Entscheidungen.",
+        "reversed": "Disharmonie oder schwierige Entscheidungen. Prüfe, ob du authentisch zu deinen Werten stehst."
+      },
+      "yesNo": "yes",
+      "love": "Tiefe Verbindung und mögliche Seelenpartner. Wichtige Beziehungsentscheidungen.",
+      "career": "Partnerschaften und Zusammenarbeit. Wähle weise, mit wem du zusammenarbeitest.",
+      "advice": "Folge deinem Herzen, aber prüfe auch mit dem Verstand. Authentizität führt zur richtigen Wahl."
+    },
+    {
+      "id": 7,
+      "key": "major-07-chariot",
+      "name": "Der Wagen",
+      "arcana": "major",
+      "suit": null,
+      "number": 7,
+      "image": "/cards/major-07-chariot.jpg",
+      "keywords": {
+        "upright": [
+          "Willenskraft",
+          "Sieg",
+          "Entschlossenheit",
+          "Kontrolle"
+        ],
+        "reversed": [
+          "Fehlende Richtung",
+          "Innerer Konflikt",
+          "Stillstand"
+        ]
+      },
+      "meaning": {
+        "upright": "Du hast die Kraft, Hindernisse zu überwinden. Der Wagen zeigt Triumph durch Willenskraft und fokussierte Energie. Bleib auf Kurs und lass dich nicht von deinem Ziel abbringen.",
+        "reversed": "Mangelnde Richtung oder innere Konflikte. Verschiedene Kräfte ziehen in unterschiedliche Richtungen."
+      },
+      "yesNo": "yes",
+      "love": "Aktives Verfolgen romantischer Ziele. Bewegung und Veränderung in der Beziehung.",
+      "career": "Erfolg durch Entschlossenheit. Überwinde Hindernisse mit Willenskraft.",
+      "advice": "Vereinige gegensätzliche Kräfte und bewege dich zielstrebig vorwärts. Erfolg ist möglich."
+    },
+    {
+      "id": 8,
+      "key": "major-08-strength",
+      "name": "Die Kraft",
+      "arcana": "major",
+      "suit": null,
+      "number": 8,
+      "image": "/cards/major-08-strength.jpg",
+      "keywords": {
+        "upright": [
+          "Mut",
+          "Sanftmut",
+          "Geduld",
+          "Innere Stärke"
+        ],
+        "reversed": [
+          "Selbstzweifel",
+          "Unterdrückte Gefühle",
+          "Überforderung"
+        ]
+      },
+      "meaning": {
+        "upright": "Wahre Stärke kommt von innen. Diese Karte zeigt, dass Sanftmut und Geduld mächtiger sind als rohe Gewalt. Du bist stärker als du denkst, besonders wenn du mit Mitgefühl handelst.",
+        "reversed": "Selbstzweifel oder unterdrückte Emotionen. Erkenne deine innere Kraft an."
+      },
+      "yesNo": "yes",
+      "love": "Geduld und Verständnis in der Beziehung. Sanfte Stärke wirkt Wunder.",
+      "career": "Ausdauer führt zum Erfolg. Bleib ruhig unter Druck.",
+      "advice": "Begegne Herausforderungen mit Sanftmut und Ausdauer. Innere Stärke trägt dich."
+    },
+    {
+      "id": 9,
+      "key": "major-09-hermit",
+      "name": "Der Eremit",
+      "arcana": "major",
+      "suit": null,
+      "number": 9,
+      "image": "/cards/major-09-hermit.jpg",
+      "keywords": {
+        "upright": [
+          "Innenschau",
+          "Weisheit",
+          "Einsamkeit",
+          "Führung"
+        ],
+        "reversed": [
+          "Isolation",
+          "Einsamkeit",
+          "Flucht vor der Stille"
+        ]
+      },
+      "meaning": {
+        "upright": "Eine Zeit der Innenschau und Reflexion. Der Eremit lädt dich ein, dich zurückzuziehen und nach Weisheit in der Stille zu suchen. Manchmal braucht es Abstand, um Klarheit zu finden.",
+        "reversed": "Zu viel Isolation oder Vermeidung von Einsamkeit. Finde die richtige Balance."
+      },
+      "yesNo": "maybe",
+      "love": "Zeit für Selbstreflexion in Beziehungen. Möglicherweise Bedürfnis nach Raum.",
+      "career": "Überdenke deine beruflichen Ziele. Strategisches Nachdenken ist hilfreich.",
+      "advice": "Ziehe dich zurück und reflektiere über deinen Weg. Weisheit liegt in der Stille."
+    },
+    {
+      "id": 10,
+      "key": "major-10-wheel",
+      "name": "Das Rad des Schicksals",
+      "arcana": "major",
+      "suit": null,
+      "number": 10,
+      "image": "/cards/major-10-wheel.jpg",
+      "keywords": {
+        "upright": [
+          "Wandel",
+          "Zyklen",
+          "Schicksal",
+          "Wendepunkt"
+        ],
+        "reversed": [
+          "Widerstand gegen Veränderung",
+          "Unglückliche Wendung",
+          "Wiederholung"
+        ]
+      },
+      "meaning": {
+        "upright": "Veränderung ist die einzige Konstante. Das Rad dreht sich, und ein neuer Zyklus beginnt. Akzeptiere die Wendungen des Lebens – sowohl Höhen als auch Tiefen sind Teil des Weges.",
+        "reversed": "Widerstand gegen Veränderung oder unglückliche Wendungen. Erinnere dich: Das Rad dreht sich weiter."
+      },
+      "yesNo": "yes",
+      "love": "Schicksalhafte Begegnungen oder Veränderungen in der Beziehung.",
+      "career": "Karrierewenden und neue Möglichkeiten. Glück kann eine Rolle spielen.",
+      "advice": "Sei bereit für Wendungen und nutze neue Chancen. Der Wandel bringt Möglichkeiten."
+    },
+    {
+      "id": 11,
+      "key": "major-11-justice",
+      "name": "Die Gerechtigkeit",
+      "arcana": "major",
+      "suit": null,
+      "number": 11,
+      "image": "/cards/major-11-justice.jpg",
+      "keywords": {
+        "upright": [
+          "Fairness",
+          "Wahrheit",
+          "Gesetz",
+          "Konsequenz"
+        ],
+        "reversed": [
+          "Ungerechtigkeit",
+          "Unehrlichkeit",
+          "Verdrängte Verantwortung"
+        ]
+      },
+      "meaning": {
+        "upright": "Gerechtigkeit und Ausgleich sind gefragt. Diese Karte ruft zur Ehrlichkeit und zur Übernahme von Verantwortung auf. Entscheidungen sollten fair und wohlüberlegt getroffen werden.",
+        "reversed": "Ungerechtigkeit oder Unehrlichkeit. Prüfe, ob du oder andere fair handeln."
+      },
+      "yesNo": "maybe",
+      "love": "Fairness und Gleichgewicht in der Beziehung. Ehrliche Kommunikation ist essenziell.",
+      "career": "Rechtliche Angelegenheiten oder faire Verhandlungen. Ehrlichkeit zahlt sich aus.",
+      "advice": "Handle mit Integrität und strebe nach Gleichgewicht. Die Wahrheit wird ans Licht kommen."
+    },
+    {
+      "id": 12,
+      "key": "major-12-hangedman",
+      "name": "Der Gehängte",
+      "arcana": "major",
+      "suit": null,
+      "number": 12,
+      "image": "/cards/major-12-hangedman.jpg",
+      "keywords": {
+        "upright": [
+          "Aufgabe",
+          "Perspektivwechsel",
+          "Geduld",
+          "Loslassen"
+        ],
+        "reversed": [
+          "Festhalten",
+          "Stagnation",
+          "Vergebliches Warten"
+        ]
+      },
+      "meaning": {
+        "upright": "Eine neue Perspektive kann Klarheit bringen. Der Gehängte lädt dich ein, innezuhalten und die Dinge aus einem anderen Winkel zu betrachten. Manchmal ist Nicht-Handeln die beste Aktion.",
+        "reversed": "Unnötiges Festhalten oder Stagnation. Prüfe, was du loslassen musst."
+      },
+      "yesNo": "maybe",
+      "love": "Neue Sichtweise auf die Beziehung. Opfer oder Kompromisse könnten nötig sein.",
+      "career": "Warte ab und sammle neue Perspektiven, bevor du handelst.",
+      "advice": "Akzeptiere eine Pause und betrachte die Dinge aus einem anderen Blickwinkel."
+    },
+    {
+      "id": 13,
+      "key": "major-13-death",
+      "name": "Der Tod",
+      "arcana": "major",
+      "suit": null,
+      "number": 13,
+      "image": "/cards/major-13-death.jpg",
+      "keywords": {
+        "upright": [
+          "Transformation",
+          "Ende",
+          "Neuanfang",
+          "Loslassen"
+        ],
+        "reversed": [
+          "Widerstand gegen das Ende",
+          "Festhalten",
+          "Aufgeschobener Wandel"
+        ]
+      },
+      "meaning": {
+        "upright": "Ein Kapitel endet, ein neues beginnt. Der Tod symbolisiert tiefgreifende Transformation – nicht physisches Ende, sondern notwendigen Wandel. Lass das Alte los, um Raum für Neues zu schaffen.",
+        "reversed": "Widerstand gegen notwendige Veränderung. Festhalten an dem, was nicht mehr dient."
+      },
+      "yesNo": "no",
+      "love": "Ende einer Phase oder tiefe Transformation in der Beziehung.",
+      "career": "Berufliche Veränderung oder Ende eines Projekts. Raum für Neues.",
+      "advice": "Lass das Alte los, um Raum für Neues zu schaffen. Transformation ist Wachstum."
+    },
+    {
+      "id": 14,
+      "key": "major-14-temperance",
+      "name": "Die Mässigkeit",
+      "arcana": "major",
+      "suit": null,
+      "number": 14,
+      "image": "/cards/major-14-temperance.jpg",
+      "keywords": {
+        "upright": [
+          "Balance",
+          "Geduld",
+          "Heilung",
+          "Integration"
+        ],
+        "reversed": [
+          "Ungleichgewicht",
+          "Übertreibung",
+          "Ungeduld"
+        ]
+      },
+      "meaning": {
+        "upright": "Balance und Geduld führen zum Ziel. Die Mässigkeit mahnt zur goldenen Mitte – integriere Gegensätze und gehe behutsam vor. Heilung geschieht durch harmonischen Ausgleich.",
+        "reversed": "Ungleichgewicht oder Übermaß. Finde zurück zur Mitte."
+      },
+      "yesNo": "yes",
+      "love": "Harmonie und Balance in der Beziehung. Kompromisse finden.",
+      "career": "Ausgewogener Ansatz führt zum Erfolg. Geduld zahlt sich aus.",
+      "advice": "Integriere Gegensätze und gehe behutsam vor. Die goldene Mitte bringt Frieden."
+    },
+    {
+      "id": 15,
+      "key": "major-15-devil",
+      "name": "Der Teufel",
+      "arcana": "major",
+      "suit": null,
+      "number": 15,
+      "image": "/cards/major-15-devil.jpg",
+      "keywords": {
+        "upright": [
+          "Bindung",
+          "Abhängigkeit",
+          "Schatten",
+          "Materialismus"
+        ],
+        "reversed": [
+          "Befreiung",
+          "Gelöste Abhängigkeit",
+          "Verleugneter Schatten"
+        ]
+      },
+      "meaning": {
+        "upright": "Erkenne, was dich bindet. Der Teufel zeigt Abhängigkeiten, Süchte oder einschränkende Muster. Die gute Nachricht: Die Ketten sind oft lockerer als gedacht – Befreiung ist möglich.",
+        "reversed": "Befreiung von Abhängigkeiten oder Leugnung innerer Schatten."
+      },
+      "yesNo": "no",
+      "love": "Toxische Muster oder intensive Leidenschaft. Prüfe, was dich bindet.",
+      "career": "Arbeit könnte zur Fessel werden. Materielle Abhängigkeiten hinterfragen.",
+      "advice": "Hinterfrage Abhängigkeiten und übernimm die Kontrolle zurück. Freiheit ist möglich."
+    },
+    {
+      "id": 16,
+      "key": "major-16-tower",
+      "name": "Der Turm",
+      "arcana": "major",
+      "suit": null,
+      "number": 16,
+      "image": "/cards/major-16-tower.jpg",
+      "keywords": {
+        "upright": [
+          "Umbruch",
+          "Chaos",
+          "Befreiung",
+          "Erkenntnis"
+        ],
+        "reversed": [
+          "Aufgeschobener Umbruch",
+          "Angst vor Veränderung",
+          "Festhalten"
+        ]
+      },
+      "meaning": {
+        "upright": "Unerwartete Veränderung erschüttert alte Strukturen. Der Turm bringt Chaos, aber auch Befreiung. Aus den Trümmern kann Stabileres entstehen – wenn du bereit bist, loszulassen.",
+        "reversed": "Widerstand gegen notwendige Veränderung oder verzögerter Zusammenbruch."
+      },
+      "yesNo": "no",
+      "love": "Plötzliche Veränderung oder Enthüllung in der Beziehung.",
+      "career": "Unerwartete berufliche Umwälzungen. Aus Krisen entstehen Chancen.",
+      "advice": "Lass alte Strukturen los und baue auf stabileren Fundamenten auf."
+    },
+    {
+      "id": 17,
+      "key": "major-17-star",
+      "name": "Der Stern",
+      "arcana": "major",
+      "suit": null,
+      "number": 17,
+      "image": "/cards/major-17-star.jpg",
+      "keywords": {
+        "upright": [
+          "Hoffnung",
+          "Inspiration",
+          "Heilung",
+          "Frieden"
+        ],
+        "reversed": [
+          "Hoffnungslosigkeit",
+          "Zweifel",
+          "Entmutigung"
+        ]
+      },
+      "meaning": {
+        "upright": "Hoffnung und Inspiration leuchten am Horizont. Nach dem Sturm kommt der Stern – ein Zeichen für Heilung, Ruhe und erneuten Glauben. Vertraue auf die Zukunft und lass dich inspirieren.",
+        "reversed": "Verlust der Hoffnung oder Zweifel. Erinnere dich an das Licht in dir."
+      },
+      "yesNo": "yes",
+      "love": "Hoffnung und Heilung in Beziehungen. Vertrauen wird erneuert.",
+      "career": "Inspiration für neue Projekte. Langfristige Visionen verfolgen.",
+      "advice": "Halte an deinen Träumen fest und lass dich von deiner Vision leiten."
+    },
+    {
+      "id": 18,
+      "key": "major-18-moon",
+      "name": "Der Mond",
+      "arcana": "major",
+      "suit": null,
+      "number": 18,
+      "image": "/cards/major-18-moon.jpg",
+      "keywords": {
+        "upright": [
+          "Illusion",
+          "Intuition",
+          "Angst",
+          "Unbewusstes"
+        ],
+        "reversed": [
+          "Überwundene Angst",
+          "Verwirrung",
+          "Wachsende Klarheit"
+        ]
+      },
+      "meaning": {
+        "upright": "Nicht alles ist so, wie es scheint. Der Mond zeigt Illusionen, Ängste und verborgene Wahrheiten. Vertraue deiner Intuition, um durch die Dunkelheit zu navigieren, aber hüte dich vor Selbsttäuschung.",
+        "reversed": "Überwindung von Ängsten oder verstärkte Verwirrung."
+      },
+      "yesNo": "no",
+      "love": "Verborgene Gefühle oder Unsicherheiten. Klarheit suchen.",
+      "career": "Unklare Situationen. Warte auf mehr Information, bevor du entscheidest.",
+      "advice": "Navigiere durch Unsicherheit mit Geduld und Achtsamkeit. Höre auf deine Intuition."
+    },
+    {
+      "id": 19,
+      "key": "major-19-sun",
+      "name": "Die Sonne",
+      "arcana": "major",
+      "suit": null,
+      "number": 19,
+      "image": "/cards/major-19-sun.jpg",
+      "keywords": {
+        "upright": [
+          "Freude",
+          "Erfolg",
+          "Vitalität",
+          "Klarheit"
+        ],
+        "reversed": [
+          "Gedämpfte Freude",
+          "Zu viel Optimismus",
+          "Verzögertes Glück"
+        ]
+      },
+      "meaning": {
+        "upright": "Freude, Erfolg und Vitalität strahlen. Die Sonne bringt Wärme, Klarheit und positives Momentum. Eine Phase des Gelingens und der Lebensfreude beginnt – geniesse das Licht!",
+        "reversed": "Gedämpfte Freude oder übermässiger Optimismus. Das Licht ist noch da."
+      },
+      "yesNo": "yes",
+      "love": "Glückliche, erfüllte Beziehung. Freude und Vitalität in der Liebe.",
+      "career": "Erfolg und Anerkennung. Deine Arbeit wird geschätzt.",
+      "advice": "Geniesse das Licht und teile deine Wärme mit anderen. Erfolg ist greifbar."
+    },
+    {
+      "id": 20,
+      "key": "major-20-judgement",
+      "name": "Das Gericht",
+      "arcana": "major",
+      "suit": null,
+      "number": 20,
+      "image": "/cards/major-20-judgement.jpg",
+      "keywords": {
+        "upright": [
+          "Erwachen",
+          "Berufung",
+          "Absolution",
+          "Wiedergeburt"
+        ],
+        "reversed": [
+          "Selbstzweifel",
+          "Schuldgefühle",
+          "Alte Fehler"
+        ]
+      },
+      "meaning": {
+        "upright": "Ein Ruf zur Transformation und zum Erwachen. Das Gericht fordert dich auf, dein Leben zu reflektieren, Vergangenes zu heilen und deine wahre Berufung zu erkennen. Erhebe dich zu neuen Höhen.",
+        "reversed": "Selbstzweifel oder Unfähigkeit, vergangene Fehler loszulassen."
+      },
+      "yesNo": "yes",
+      "love": "Neubewertung der Beziehung. Vergebung und Neuanfang.",
+      "career": "Ruf zur wahren Berufung. Zeit für grundlegende Veränderungen.",
+      "advice": "Höre auf deinen inneren Ruf und erhebe dich zu neuen Höhen."
+    },
+    {
+      "id": 21,
+      "key": "major-21-world",
+      "name": "Die Welt",
+      "arcana": "major",
+      "suit": null,
+      "number": 21,
+      "image": "/cards/major-21-world.jpg",
+      "keywords": {
+        "upright": [
+          "Vollendung",
+          "Integration",
+          "Erfüllung",
+          "Ganzheit"
+        ],
+        "reversed": [
+          "Unvollendetes",
+          "Verzögerte Erfüllung",
+          "Fehlender Abschluss"
+        ]
+      },
+      "meaning": {
+        "upright": "Vollendung und Erfüllung. Die Welt zeigt den erfolgreichen Abschluss eines Zyklus. Du hast viel erreicht und gelernt – feiere deine Errungenschaften, bevor ein neues Kapitel beginnt.",
+        "reversed": "Unvollendetes oder verzögerte Erfüllung. Der Abschluss ist nah."
+      },
+      "yesNo": "yes",
+      "love": "Erfüllte, vollständige Beziehung. Harmonie und Zufriedenheit.",
+      "career": "Erfolgreicher Abschluss. Anerkennung für geleistete Arbeit.",
+      "advice": "Feiere deine Errungenschaften und bereite dich auf neue Abenteuer vor."
+    },
+    {
+      "id": 22,
+      "key": "minor-wands-01-ace",
+      "name": "Ass der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 1,
+      "image": "/cards/minor-wands-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "Inspiration",
+          "Neuanfang",
+          "Potenzial",
+          "Kreativität"
+        ],
+        "reversed": [
+          "Verzögerung",
+          "Fehlende Motivation",
+          "Blockierte Ideen"
+        ]
+      },
+      "meaning": {
+        "upright": "Ein Funke der Inspiration entzündet sich. Das Ass der Stäbe bringt neue kreative Energie und den Beginn aufregender Unternehmungen. Ergreife die Initiative!",
+        "reversed": "Verzögerung oder mangelnde Motivation. Der Funke wartet darauf, entzündet zu werden."
+      },
+      "yesNo": "yes",
+      "love": "Neue leidenschaftliche Verbindung oder Erneuerung der Flamme.",
+      "career": "Neue Karrierechancen und kreative Projekte am Horizont.",
+      "advice": "Folge deiner Begeisterung und starte das Projekt, das dich ruft."
+    },
+    {
+      "id": 23,
+      "key": "minor-wands-02",
+      "name": "Zwei der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 2,
+      "image": "/cards/minor-wands-02.jpg",
+      "keywords": {
+        "upright": [
+          "Planung",
+          "Entscheidung",
+          "Expansion",
+          "Vision"
+        ],
+        "reversed": [
+          "Zukunftsangst",
+          "Unentschlossenheit",
+          "Fehlende Planung"
+        ]
+      },
+      "meaning": {
+        "upright": "Du stehst am Scheideweg und planst deine nächsten Schritte. Die Welt liegt vor dir – es ist Zeit, Entscheidungen zu treffen und in die Zukunft zu blicken.",
+        "reversed": "Angst vor der Zukunft oder mangelnde Planung. Trau dich zu träumen."
+      },
+      "yesNo": "yes",
+      "love": "Überlegungen zur Zukunft der Beziehung. Gemeinsame Pläne schmieden.",
+      "career": "Strategische Karriereplanung. Zeit, grösser zu denken.",
+      "advice": "Plane voraus und sei mutig in deinen Visionen. Die Möglichkeiten sind endlos."
+    },
+    {
+      "id": 24,
+      "key": "minor-wands-03",
+      "name": "Drei der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 3,
+      "image": "/cards/minor-wands-03.jpg",
+      "keywords": {
+        "upright": [
+          "Expansion",
+          "Fortschritt",
+          "Weitsicht",
+          "Unternehmergeist"
+        ],
+        "reversed": [
+          "Verzögerung",
+          "Rückschlag",
+          "Enttäuschte Erwartung"
+        ]
+      },
+      "meaning": {
+        "upright": "Deine Pläne nehmen Gestalt an. Du blickst auf den Horizont und siehst die Früchte deiner Arbeit nahen. Expansion und Wachstum sind begünstigt.",
+        "reversed": "Verzögerungen oder Rückschläge bei Plänen. Geduld ist gefragt."
+      },
+      "yesNo": "yes",
+      "love": "Beziehung wächst und entwickelt sich. Langfristige Perspektiven.",
+      "career": "Projekte entwickeln sich positiv. Zeit für Expansion.",
+      "advice": "Bleib deiner Vision treu – der Erfolg kommt, wenn du weiter ausschaust."
+    },
+    {
+      "id": 25,
+      "key": "minor-wands-04",
+      "name": "Vier der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 4,
+      "image": "/cards/minor-wands-04.jpg",
+      "keywords": {
+        "upright": [
+          "Feier",
+          "Harmonie",
+          "Heimat",
+          "Meilenstein"
+        ],
+        "reversed": [
+          "Gestörte Harmonie",
+          "Verschobenes Fest",
+          "Fehlende Zugehörigkeit"
+        ]
+      },
+      "meaning": {
+        "upright": "Zeit zu feiern! Die Vier der Stäbe markiert einen freudigen Meilenstein – sei es ein Zuhause, eine Hochzeit oder ein erfolgreiches Projekt. Gemeinschaft und Harmonie umgeben dich.",
+        "reversed": "Gestörte Harmonie oder verzögerte Feierlichkeiten. Die Freude kommt noch."
+      },
+      "yesNo": "yes",
+      "love": "Feierliche Momente in der Beziehung. Möglicherweise Verlobung oder Zusammenziehen.",
+      "career": "Erfolge anerkennen und feiern. Teamgeist wird belohnt.",
+      "advice": "Feiere deine Erfolge und schätze deine Gemeinschaft. Du hast es verdient."
+    },
+    {
+      "id": 26,
+      "key": "minor-wands-05",
+      "name": "Fünf der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 5,
+      "image": "/cards/minor-wands-05.jpg",
+      "keywords": {
+        "upright": [
+          "Konflikt",
+          "Wettbewerb",
+          "Herausforderung",
+          "Spannung"
+        ],
+        "reversed": [
+          "Konfliktvermeidung",
+          "Dauerkampf",
+          "Erschöpfung"
+        ]
+      },
+      "meaning": {
+        "upright": "Wettbewerb und Konflikte fordern dich heraus. Die Fünf der Stäbe zeigt Rivalität oder unterschiedliche Meinungen. Nutze diese Energie konstruktiv.",
+        "reversed": "Vermeidung von Konflikten oder Erschöpfung durch ständigen Kampf."
+      },
+      "yesNo": "no",
+      "love": "Kleinere Konflikte oder Missverständnisse. Offene Kommunikation hilft.",
+      "career": "Wettbewerb im Beruf. Zeig, was du kannst.",
+      "advice": "Sieh Wettbewerb als Chance zum Wachstum. Bleib fair, aber entschlossen."
+    },
+    {
+      "id": 27,
+      "key": "minor-wands-06",
+      "name": "Sechs der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 6,
+      "image": "/cards/minor-wands-06.jpg",
+      "keywords": {
+        "upright": [
+          "Sieg",
+          "Anerkennung",
+          "Erfolg",
+          "Stolz"
+        ],
+        "reversed": [
+          "Fehlende Anerkennung",
+          "Stolz",
+          "Verzögerter Erfolg"
+        ]
+      },
+      "meaning": {
+        "upright": "Triumphaler Erfolg und öffentliche Anerkennung! Die Sechs der Stäbe zeigt, dass deine Bemühungen gewürdigt werden. Geniesse den Moment des Sieges.",
+        "reversed": "Mangelnde Anerkennung oder Stolz vor dem Fall. Bleib bescheiden."
+      },
+      "yesNo": "yes",
+      "love": "Stolz auf die Beziehung. Öffentliche Anerkennung der Partnerschaft.",
+      "career": "Beruflicher Triumph. Beförderung oder besondere Würdigung möglich.",
+      "advice": "Nimm den verdienten Applaus an und inspiriere andere mit deinem Erfolg."
+    },
+    {
+      "id": 28,
+      "key": "minor-wands-07",
+      "name": "Sieben der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 7,
+      "image": "/cards/minor-wands-07.jpg",
+      "keywords": {
+        "upright": [
+          "Verteidigung",
+          "Standhaftigkeit",
+          "Ausdauer",
+          "Mut"
+        ],
+        "reversed": [
+          "Überforderung",
+          "Aufgeben",
+          "Aufreibende Verteidigung"
+        ]
+      },
+      "meaning": {
+        "upright": "Du stehst deinen Mann oder deine Frau gegen Widerstand. Die Sieben der Stäbe zeigt Durchhaltevermögen – verteidige deine Position mit Mut.",
+        "reversed": "Überforderung oder Aufgabe. Wäge ab, welche Kämpfe sich lohnen."
+      },
+      "yesNo": "maybe",
+      "love": "Beziehung verteidigen oder für sie kämpfen. Standhaftigkeit gefragt.",
+      "career": "Position gegen Konkurrenz verteidigen. Zeig Rückgrat.",
+      "advice": "Bleib standhaft bei dem, was dir wichtig ist. Du hast die Stärke durchzuhalten."
+    },
+    {
+      "id": 29,
+      "key": "minor-wands-08",
+      "name": "Acht der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 8,
+      "image": "/cards/minor-wands-08.jpg",
+      "keywords": {
+        "upright": [
+          "Geschwindigkeit",
+          "Fortschritt",
+          "Reise",
+          "Momentum"
+        ],
+        "reversed": [
+          "Verzögerung",
+          "Überstürztes Handeln",
+          "Verstreute Energie"
+        ]
+      },
+      "meaning": {
+        "upright": "Schneller Fortschritt und Bewegung! Die Acht der Stäbe zeigt rasante Entwicklungen – Nachrichten, Reisen oder Projekte nehmen Fahrt auf.",
+        "reversed": "Verzögerungen oder überstürzte Handlungen. Tempo überprüfen."
+      },
+      "yesNo": "yes",
+      "love": "Rasche Entwicklung in der Liebe. Nachrichten vom Partner.",
+      "career": "Schnelle Karrierefortschritte. Geschäftsreisen möglich.",
+      "advice": "Nutze das Momentum und handle schnell. Die Zeit ist reif."
+    },
+    {
+      "id": 30,
+      "key": "minor-wands-09",
+      "name": "Neun der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 9,
+      "image": "/cards/minor-wands-09.jpg",
+      "keywords": {
+        "upright": [
+          "Ausdauer",
+          "Wachsamkeit",
+          "Resilienz",
+          "Letzte Prüfung"
+        ],
+        "reversed": [
+          "Erschöpfung",
+          "Misstrauen",
+          "Pausenlose Abwehr"
+        ]
+      },
+      "meaning": {
+        "upright": "Du bist erschöpft, aber nah am Ziel. Die Neun der Stäbe zeigt Resilienz nach vielen Kämpfen. Eine letzte Anstrengung ist nötig – gib nicht auf.",
+        "reversed": "Erschöpfung oder Paranoia. Zeit für eine Pause oder Hilfe annehmen."
+      },
+      "yesNo": "maybe",
+      "love": "Beziehung hat Herausforderungen überstanden. Noch ein wenig durchhalten.",
+      "career": "Nahe am Ziel, aber müde. Ein letzter Kraftakt ist nötig.",
+      "advice": "Halte durch – der letzte Schritt ist oft der schwerste, aber du schaffst das."
+    },
+    {
+      "id": 31,
+      "key": "minor-wands-10",
+      "name": "Zehn der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 10,
+      "image": "/cards/minor-wands-10.jpg",
+      "keywords": {
+        "upright": [
+          "Last",
+          "Verantwortung",
+          "Burnout",
+          "Durchhalten"
+        ],
+        "reversed": [
+          "Lasten abgeben",
+          "Delegieren",
+          "Zusammenbruch unter Druck"
+        ]
+      },
+      "meaning": {
+        "upright": "Du trägst eine schwere Last. Die Zehn der Stäbe zeigt Überarbeitung und zu viel Verantwortung. Das Ziel ist nah, aber delegiere, wenn möglich.",
+        "reversed": "Lasten abgeben oder zusammenbrechen unter dem Druck."
+      },
+      "yesNo": "no",
+      "love": "Beziehung fühlt sich belastend an. Gemeinsam Lasten teilen.",
+      "career": "Überlastung im Job. Grenzen setzen und delegieren.",
+      "advice": "Prüfe, was du wirklich tragen musst. Es ist okay, um Hilfe zu bitten."
+    },
+    {
+      "id": 32,
+      "key": "minor-wands-11-page",
+      "name": "Page der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 11,
+      "image": "/cards/minor-wands-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "Enthusiasmus",
+          "Entdeckung",
+          "Potenzial",
+          "Neugier"
+        ],
+        "reversed": [
+          "Unreife",
+          "Fehlende Richtung",
+          "Zerstreutheit"
+        ]
+      },
+      "meaning": {
+        "upright": "Jugendliche Begeisterung und Entdeckungsfreude! Der Page der Stäbe bringt gute Nachrichten und den Mut, Neues zu erkunden. Folge deiner Neugier.",
+        "reversed": "Unreife oder mangelnde Richtung. Fokussiere deine Energie."
+      },
+      "yesNo": "yes",
+      "love": "Spielerische, aufregende Energie in der Liebe. Neues ausprobieren.",
+      "career": "Neue Ideen und Möglichkeiten erkunden. Lernchancen ergreifen.",
+      "advice": "Bleib neugierig und offen. Neue Ideen warten darauf, entdeckt zu werden."
+    },
+    {
+      "id": 33,
+      "key": "minor-wands-12-knight",
+      "name": "Ritter der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 12,
+      "image": "/cards/minor-wands-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "Abenteuer",
+          "Energie",
+          "Impulsivität",
+          "Leidenschaft"
+        ],
+        "reversed": [
+          "Impulsivität",
+          "Ziellosigkeit",
+          "Hast"
+        ]
+      },
+      "meaning": {
+        "upright": "Voller Energie und bereit für Abenteuer! Der Ritter der Stäbe verkörpert Leidenschaft und Tatendrang. Handle mutig, aber nicht überstürzt.",
+        "reversed": "Übermässige Impulsivität oder mangelnde Richtung. Zähme das Feuer."
+      },
+      "yesNo": "yes",
+      "love": "Leidenschaftliche Romantik oder neue aufregende Begegnung.",
+      "career": "Mutiges Voranschreiten in der Karriere. Neue Wege gehen.",
+      "advice": "Folge deiner Leidenschaft mit Mut, aber behalte die Richtung im Blick."
+    },
+    {
+      "id": 34,
+      "key": "minor-wands-13-queen",
+      "name": "Königin der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 13,
+      "image": "/cards/minor-wands-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "Lebensfreude",
+          "Selbstvertrauen",
+          "Wärme",
+          "Unabhängigkeit"
+        ],
+        "reversed": [
+          "Unsicherheit",
+          "Dominanz",
+          "Eifersucht"
+        ]
+      },
+      "meaning": {
+        "upright": "Strahlende Präsenz und magnetisches Selbstvertrauen! Die Königin der Stäbe vereint Wärme mit Unabhängigkeit. Steh zu dir selbst und inspiriere andere.",
+        "reversed": "Unsicherheit oder Dominanz. Finde die Balance zwischen Stärke und Einfühlsamkeit."
+      },
+      "yesNo": "yes",
+      "love": "Selbstbewusste, warme Präsenz in der Liebe. Authentisch sein.",
+      "career": "Führung mit Charisma. Deine Begeisterung steckt an.",
+      "advice": "Strahle von innen heraus und lass dein Licht nicht unter den Scheffel stellen."
+    },
+    {
+      "id": 35,
+      "key": "minor-wands-14-king",
+      "name": "König der Stäbe",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 14,
+      "image": "/cards/minor-wands-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "Führung",
+          "Vision",
+          "Unternehmertum",
+          "Charisma"
+        ],
+        "reversed": [
+          "Tyrannei",
+          "Arroganz",
+          "Fehlende Führung"
+        ]
+      },
+      "meaning": {
+        "upright": "Visionäre Führung und unternehmerischer Geist! Der König der Stäbe verkörpert Mut, Inspiration und die Fähigkeit, andere mitzureissen.",
+        "reversed": "Tyrannei oder mangelnde Führung. Nutze Macht verantwortungsvoll."
+      },
+      "yesNo": "yes",
+      "love": "Leidenschaftliche, grosszügige Präsenz in der Beziehung.",
+      "career": "Führungsposition oder unternehmerischer Erfolg. Gross denken.",
+      "advice": "Führe mit Vision und Integrität. Deine Inspiration kann Berge versetzen."
+    },
+    {
+      "id": 36,
+      "key": "minor-cups-01-ace",
+      "name": "Ass der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 1,
+      "image": "/cards/minor-cups-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "Neue Liebe",
+          "Emotionen",
+          "Intuition",
+          "Überfluss"
+        ],
+        "reversed": [
+          "Blockierte Gefühle",
+          "Verschlossenes Herz",
+          "Enttäuschung"
+        ]
+      },
+      "meaning": {
+        "upright": "Ein Überfluss an Gefühlen und neue emotionale Anfänge! Das Ass der Kelche bringt Liebe, Kreativität und spirituelle Erfüllung.",
+        "reversed": "Blockierte Emotionen oder emotionale Verschwendung. Öffne dein Herz."
+      },
+      "yesNo": "yes",
+      "love": "Neue Liebe oder tiefe emotionale Erneuerung in bestehender Beziehung.",
+      "career": "Erfüllung und Kreativität im Beruf. Herzprojekte beginnen.",
+      "advice": "Öffne dich für die Liebe in all ihren Formen. Dein Herz ist bereit zu empfangen."
+    },
+    {
+      "id": 37,
+      "key": "minor-cups-02",
+      "name": "Zwei der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 2,
+      "image": "/cards/minor-cups-02.jpg",
+      "keywords": {
+        "upright": [
+          "Partnerschaft",
+          "Verbindung",
+          "Anziehung",
+          "Einheit"
+        ],
+        "reversed": [
+          "Ungleichgewicht",
+          "Gestörte Verbindung",
+          "Distanz"
+        ]
+      },
+      "meaning": {
+        "upright": "Tiefe Verbindung und harmonische Partnerschaft! Die Zwei der Kelche zeigt gegenseitige Anziehung und gleichwertige Verbindung.",
+        "reversed": "Ungleichgewicht in Beziehungen oder gebrochene Verbindung."
+      },
+      "yesNo": "yes",
+      "love": "Seelenverwandtschaft oder Versöhnung. Tiefe romantische Verbindung.",
+      "career": "Erfolgreiche Partnerschaften und Zusammenarbeit.",
+      "advice": "Pflege deine wichtigsten Beziehungen. Wahre Verbindung ist ein Geschenk."
+    },
+    {
+      "id": 38,
+      "key": "minor-cups-03",
+      "name": "Drei der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 3,
+      "image": "/cards/minor-cups-03.jpg",
+      "keywords": {
+        "upright": [
+          "Freude",
+          "Freundschaft",
+          "Feier",
+          "Gemeinschaft"
+        ],
+        "reversed": [
+          "Isolation",
+          "Oberflächliche Kontakte",
+          "Streit im Freundeskreis"
+        ]
+      },
+      "meaning": {
+        "upright": "Zeit zu feiern mit lieben Menschen! Die Drei der Kelche zeigt Freundschaft, Freude und gemeinschaftliche Feste.",
+        "reversed": "Isolation oder oberflächliche Beziehungen. Suche echte Verbindung."
+      },
+      "yesNo": "yes",
+      "love": "Freudige Zeiten in der Liebe. Möglicherweise Verlobung oder Hochzeit.",
+      "career": "Teamerfolge feiern. Gute Zusammenarbeit mit Kollegen.",
+      "advice": "Feiere das Leben mit denen, die du liebst. Gemeinschaft nährt die Seele."
+    },
+    {
+      "id": 39,
+      "key": "minor-cups-04",
+      "name": "Vier der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 4,
+      "image": "/cards/minor-cups-04.jpg",
+      "keywords": {
+        "upright": [
+          "Apathie",
+          "Kontemplation",
+          "Überdruss",
+          "Neue Chancen"
+        ],
+        "reversed": [
+          "Neue Motivation",
+          "Neue Möglichkeiten",
+          "Ende der Gleichgültigkeit"
+        ]
+      },
+      "meaning": {
+        "upright": "Emotionale Stagnation oder tiefe Kontemplation. Die Vier der Kelche zeigt Überdruss, aber auch neue Möglichkeiten, die übersehen werden.",
+        "reversed": "Motivation kehrt zurück oder neue Möglichkeiten werden erkannt."
+      },
+      "yesNo": "maybe",
+      "love": "Emotionale Distanz oder Langeweile. Neue Perspektiven suchen.",
+      "career": "Unzufriedenheit im Job. Neue Angebote prüfen.",
+      "advice": "Schau genau hin – vielleicht übersiehst du eine Chance direkt vor dir."
+    },
+    {
+      "id": 40,
+      "key": "minor-cups-05",
+      "name": "Fünf der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 5,
+      "image": "/cards/minor-cups-05.jpg",
+      "keywords": {
+        "upright": [
+          "Trauer",
+          "Verlust",
+          "Enttäuschung",
+          "Loslassen"
+        ],
+        "reversed": [
+          "Beginnende Heilung",
+          "Blick nach vorn",
+          "Verharren im Schmerz"
+        ]
+      },
+      "meaning": {
+        "upright": "Schmerz über Verlust oder Enttäuschung. Die Fünf der Kelche zeigt Trauer, aber auch die Kelche, die noch stehen – es gibt noch Hoffnung.",
+        "reversed": "Heilung beginnt oder Verharren im Schmerz. Zeit weiterzugehen."
+      },
+      "yesNo": "no",
+      "love": "Trauer über Trennung oder Enttäuschung. Langsame Heilung.",
+      "career": "Berufliche Rückschläge verkraften. Aus Fehlern lernen.",
+      "advice": "Erlaube dir zu trauern, aber sieh auch, was dir noch bleibt. Heilung kommt."
+    },
+    {
+      "id": 41,
+      "key": "minor-cups-06",
+      "name": "Sechs der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 6,
+      "image": "/cards/minor-cups-06.jpg",
+      "keywords": {
+        "upright": [
+          "Nostalgie",
+          "Unschuld",
+          "Kindheit",
+          "Geschenke"
+        ],
+        "reversed": [
+          "Gefangen in der Vergangenheit",
+          "Verklärte Erinnerung",
+          "Kindheitswunden"
+        ]
+      },
+      "meaning": {
+        "upright": "Süsse Erinnerungen und Unschuld. Die Sechs der Kelche zeigt Nostalgie, Kindheit und liebevolle Geschenke aus der Vergangenheit.",
+        "reversed": "In der Vergangenheit gefangen oder Kindheitswunden. Vorwärts schauen."
+      },
+      "yesNo": "yes",
+      "love": "Alte Flamme kehrt zurück oder nostalgische Romantik.",
+      "career": "Alte Kollegen oder Mentoren. Vergangene Erfahrungen nutzen.",
+      "advice": "Schätze die schönen Erinnerungen, aber lebe im Heute. Die Vergangenheit lehrt."
+    },
+    {
+      "id": 42,
+      "key": "minor-cups-07",
+      "name": "Sieben der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 7,
+      "image": "/cards/minor-cups-07.jpg",
+      "keywords": {
+        "upright": [
+          "Träume",
+          "Illusion",
+          "Wahl",
+          "Fantasie"
+        ],
+        "reversed": [
+          "Klarheit",
+          "Realistische Wahl",
+          "Flucht in Tagträume"
+        ]
+      },
+      "meaning": {
+        "upright": "Viele Möglichkeiten, aber welche sind real? Die Sieben der Kelche zeigt Träume und Fantasien – Zeit, Wünsche von Illusionen zu unterscheiden.",
+        "reversed": "Klarheit über Wünsche oder Flucht in Tagträume."
+      },
+      "yesNo": "maybe",
+      "love": "Romantische Fantasien oder unrealistische Erwartungen prüfen.",
+      "career": "Viele Optionen, aber nicht alle sind machbar. Klar wählen.",
+      "advice": "Träume sind wichtig, aber prüfe, welche realistisch sind. Fokussiere dich."
+    },
+    {
+      "id": 43,
+      "key": "minor-cups-08",
+      "name": "Acht der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 8,
+      "image": "/cards/minor-cups-08.jpg",
+      "keywords": {
+        "upright": [
+          "Abschied",
+          "Weitergehen",
+          "Suche",
+          "Loslassen"
+        ],
+        "reversed": [
+          "Angst zu gehen",
+          "Überstürzter Abschied",
+          "Zweifel"
+        ]
+      },
+      "meaning": {
+        "upright": "Zeit, weiterzuziehen und etwas hinter sich zu lassen. Die Acht der Kelche zeigt den mutigen Schritt, Vertrautes zu verlassen auf der Suche nach mehr.",
+        "reversed": "Zögern zu gehen oder fluchtartiges Verlassen."
+      },
+      "yesNo": "no",
+      "love": "Beziehung hinter sich lassen oder emotionalen Rückzug.",
+      "career": "Job oder Projekt verlassen. Neue Wege suchen.",
+      "advice": "Wenn etwas nicht mehr nährt, ist es okay zu gehen. Die Suche führt zu Tieferem."
+    },
+    {
+      "id": 44,
+      "key": "minor-cups-09",
+      "name": "Neun der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 9,
+      "image": "/cards/minor-cups-09.jpg",
+      "keywords": {
+        "upright": [
+          "Erfüllung",
+          "Wunscherfüllung",
+          "Zufriedenheit",
+          "Genuss"
+        ],
+        "reversed": [
+          "Unerfüllte Wünsche",
+          "Oberflächliche Zufriedenheit",
+          "Innere Leere"
+        ]
+      },
+      "meaning": {
+        "upright": "Die Wunschkarte! Die Neun der Kelche zeigt emotionale Erfüllung und Zufriedenheit. Deine Wünsche werden wahr.",
+        "reversed": "Oberflächliche Zufriedenheit oder unerfüllte Wünsche. Tiefer schauen."
+      },
+      "yesNo": "yes",
+      "love": "Romantische Wünsche werden erfüllt. Glückliche Beziehung.",
+      "career": "Berufliche Zufriedenheit. Erfolg wird gefeiert.",
+      "advice": "Geniesse den Moment der Erfüllung. Dankbarkeit verstärkt das Glück."
+    },
+    {
+      "id": 45,
+      "key": "minor-cups-10",
+      "name": "Zehn der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 10,
+      "image": "/cards/minor-cups-10.jpg",
+      "keywords": {
+        "upright": [
+          "Harmonie",
+          "Familie",
+          "Glückseligkeit",
+          "Erfüllung"
+        ],
+        "reversed": [
+          "Familienstreit",
+          "Gestörte Harmonie",
+          "Unrealistische Erwartungen"
+        ]
+      },
+      "meaning": {
+        "upright": "Vollkommene emotionale Erfüllung und Familienglück! Die Zehn der Kelche zeigt bleibende Harmonie und tiefe Zufriedenheit.",
+        "reversed": "Gestörte Harmonie oder unrealistische Erwartungen ans Glück."
+      },
+      "yesNo": "yes",
+      "love": "Familiäres Glück und dauerhafte Harmonie in der Beziehung.",
+      "career": "Perfekte Work-Life-Balance. Karriere unterstützt das Familienleben.",
+      "advice": "Schätze das Glück in deinem Leben. Wahre Erfüllung kommt von Liebe."
+    },
+    {
+      "id": 46,
+      "key": "minor-cups-11-page",
+      "name": "Page der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 11,
+      "image": "/cards/minor-cups-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "Kreativität",
+          "Intuition",
+          "Botschaft",
+          "Sensibilität"
+        ],
+        "reversed": [
+          "Emotionale Unreife",
+          "Blockierte Kreativität",
+          "Überempfindlichkeit"
+        ]
+      },
+      "meaning": {
+        "upright": "Sanfte kreative Energie und emotionale Botschaften! Der Page der Kelche bringt intuitive Einsichten und künstlerische Inspiration.",
+        "reversed": "Emotionale Unreife oder blockierte Kreativität."
+      },
+      "yesNo": "yes",
+      "love": "Zarte neue Liebe oder romantische Gesten. Träumerisch.",
+      "career": "Kreative Ideen und emotionale Intelligenz nutzen.",
+      "advice": "Folge deiner Intuition und drücke deine Gefühle kreativ aus."
+    },
+    {
+      "id": 47,
+      "key": "minor-cups-12-knight",
+      "name": "Ritter der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 12,
+      "image": "/cards/minor-cups-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "Romantik",
+          "Charme",
+          "Idealismus",
+          "Imagination"
+        ],
+        "reversed": [
+          "Unrealistische Erwartungen",
+          "Launenhaftigkeit",
+          "Leere Versprechen"
+        ]
+      },
+      "meaning": {
+        "upright": "Der romantische Träumer! Der Ritter der Kelche bringt Angebote der Liebe, künstlerische Bestrebungen und idealistisches Streben.",
+        "reversed": "Unrealistische Erwartungen oder emotionale Launenhaftigkeit."
+      },
+      "yesNo": "yes",
+      "love": "Romantisches Angebot oder idealisierte Liebe.",
+      "career": "Kreativen Berufungen folgen. Idealismus in die Arbeit bringen.",
+      "advice": "Verfolge deine Träume, aber bleib geerdet. Romantik braucht auch Realismus."
+    },
+    {
+      "id": 48,
+      "key": "minor-cups-13-queen",
+      "name": "Königin der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 13,
+      "image": "/cards/minor-cups-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "Einfühlsamkeit",
+          "Fürsorge",
+          "Intuition",
+          "Emotionale Reife"
+        ],
+        "reversed": [
+          "Emotionale Überwältigung",
+          "Co-Abhängigkeit",
+          "Fehlende Grenzen"
+        ]
+      },
+      "meaning": {
+        "upright": "Tiefe emotionale Weisheit und fürsorgliche Präsenz! Die Königin der Kelche verkörpert Empathie, Heilung und intuitive Stärke.",
+        "reversed": "Emotionale Überwältigung oder Co-Abhängigkeit."
+      },
+      "yesNo": "yes",
+      "love": "Fürsorgliche, unterstützende Liebe. Emotionale Tiefe.",
+      "career": "Empathische Führung. Beratende oder heilende Rollen.",
+      "advice": "Höre auf deine tiefe Intuition und pflege andere mit Weisheit."
+    },
+    {
+      "id": 49,
+      "key": "minor-cups-14-king",
+      "name": "König der Kelche",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 14,
+      "image": "/cards/minor-cups-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "Emotionale Balance",
+          "Diplomatie",
+          "Mitgefühl",
+          "Weisheit"
+        ],
+        "reversed": [
+          "Unterdrückte Gefühle",
+          "Emotionale Manipulation",
+          "Gefühlskälte"
+        ]
+      },
+      "meaning": {
+        "upright": "Meisterschaft über Emotionen mit Weisheit! Der König der Kelche balanciert Herz und Verstand in harmonischer Führung.",
+        "reversed": "Emotionale Manipulation oder unterdrückte Gefühle."
+      },
+      "yesNo": "yes",
+      "love": "Emotional reifer Partner. Weise Liebe und Unterstützung.",
+      "career": "Führung mit Empathie. Diplomatische Konfliktlösung.",
+      "advice": "Führe mit emotionaler Intelligenz und Mitgefühl. Balance ist der Schlüssel."
+    },
+    {
+      "id": 50,
+      "key": "minor-swords-01-ace",
+      "name": "Ass der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 1,
+      "image": "/cards/minor-swords-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "Klarheit",
+          "Durchbruch",
+          "Wahrheit",
+          "Neuer Gedanke"
+        ],
+        "reversed": [
+          "Verwirrung",
+          "Verzerrte Wahrheit",
+          "Harte Worte"
+        ]
+      },
+      "meaning": {
+        "upright": "Mentale Klarheit und Durchbruch! Das Ass der Schwerter bringt neue Ideen, Wahrheit und die Kraft, Hindernisse zu durchschneiden.",
+        "reversed": "Verwirrung, destruktive Gedanken oder Wahrheit wird verzerrt."
+      },
+      "yesNo": "yes",
+      "love": "Klare Kommunikation in der Beziehung. Ehrlichkeit ist gefragt.",
+      "career": "Neue Ideen und geistige Durchbrüche. Klare Entscheidungen.",
+      "advice": "Nutze deinen klaren Verstand, um Probleme zu lösen. Die Wahrheit befreit."
+    },
+    {
+      "id": 51,
+      "key": "minor-swords-02",
+      "name": "Zwei der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 2,
+      "image": "/cards/minor-swords-02.jpg",
+      "keywords": {
+        "upright": [
+          "Entscheidung",
+          "Blockade",
+          "Kompromiss",
+          "Stillstand"
+        ],
+        "reversed": [
+          "Erzwungene Entscheidung",
+          "Ende der Blockade",
+          "Endlich Klarheit"
+        ]
+      },
+      "meaning": {
+        "upright": "Eine schwierige Entscheidung steht an. Die Zwei der Schwerter zeigt ein Patt – du wägst ab, aber die Wahl ist schwer. Vertraue auch deiner Intuition.",
+        "reversed": "Entscheidung wird erzwungen oder überstürzt. Oder endlich Klarheit."
+      },
+      "yesNo": "maybe",
+      "love": "Beziehungsentscheidung steht an. Herz und Kopf im Widerstreit.",
+      "career": "Berufliche Weggabelung. Vor- und Nachteile sorgfältig abwägen.",
+      "advice": "Sammle alle Informationen, aber entscheide irgendwann. Nicht-Entscheiden ist auch eine Wahl."
+    },
+    {
+      "id": 52,
+      "key": "minor-swords-03",
+      "name": "Drei der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 3,
+      "image": "/cards/minor-swords-03.jpg",
+      "keywords": {
+        "upright": [
+          "Herzschmerz",
+          "Trauer",
+          "Schmerz",
+          "Trennung"
+        ],
+        "reversed": [
+          "Beginnende Heilung",
+          "Verdrängter Schmerz",
+          "Vergebung"
+        ]
+      },
+      "meaning": {
+        "upright": "Schmerz und Herzschmerz. Die Drei der Schwerter zeigt emotionale Verletzung – aber auch die Notwendigkeit, den Schmerz zu fühlen, um zu heilen.",
+        "reversed": "Heilung beginnt oder Schmerz wird verdrängt."
+      },
+      "yesNo": "no",
+      "love": "Trennung, Verrat oder Herzschmerz. Heilung braucht Zeit.",
+      "career": "Enttäuschung im Beruf. Kritik tut weh, kann aber lehren.",
+      "advice": "Erlaube dir zu fühlen. Schmerz ist Teil des Lebens und führt zu Wachstum."
+    },
+    {
+      "id": 53,
+      "key": "minor-swords-04",
+      "name": "Vier der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 4,
+      "image": "/cards/minor-swords-04.jpg",
+      "keywords": {
+        "upright": [
+          "Ruhe",
+          "Erholung",
+          "Rückzug",
+          "Meditation"
+        ],
+        "reversed": [
+          "Rastlosigkeit",
+          "Zu wenig Erholung",
+          "Rückkehr in den Alltag"
+        ]
+      },
+      "meaning": {
+        "upright": "Zeit für Ruhe und Erholung. Die Vier der Schwerter zeigt die Notwendigkeit, sich zurückzuziehen und Kraft zu sammeln. Erlaube dir eine Pause.",
+        "reversed": "Rastlosigkeit oder zu viel Isolation. Balance finden."
+      },
+      "yesNo": "maybe",
+      "love": "Pause in der Beziehung oder Zeit für sich selbst.",
+      "career": "Burnout-Prävention. Pause einlegen, um produktiver zu werden.",
+      "advice": "Ruhe dich aus und sammle deine Kräfte. Erholung ist keine Schwäche."
+    },
+    {
+      "id": 54,
+      "key": "minor-swords-05",
+      "name": "Fünf der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 5,
+      "image": "/cards/minor-swords-05.jpg",
+      "keywords": {
+        "upright": [
+          "Konflikt",
+          "Niederlage",
+          "Sieg um jeden Preis",
+          "Verrat"
+        ],
+        "reversed": [
+          "Versöhnung",
+          "Anhaltende Feindschaft",
+          "Verzicht aufs Rechthaben"
+        ]
+      },
+      "meaning": {
+        "upright": "Konflikte und leere Siege. Die Fünf der Schwerter zeigt Situationen, wo gewinnen sich wie verlieren anfühlt. War es den Kampf wert?",
+        "reversed": "Versöhnung möglich oder anhaltende Feindschaft."
+      },
+      "yesNo": "no",
+      "love": "Streit und Konflikte. Ist dieser Kampf den Beziehungsstress wert?",
+      "career": "Büropolitik und Machtkämpfe. Weise wählen, wo du kämpfst.",
+      "advice": "Überlege, welche Kämpfe sich wirklich lohnen. Manchmal ist Loslassen der wahre Sieg."
+    },
+    {
+      "id": 55,
+      "key": "minor-swords-06",
+      "name": "Sechs der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 6,
+      "image": "/cards/minor-swords-06.jpg",
+      "keywords": {
+        "upright": [
+          "Übergang",
+          "Weitergehen",
+          "Heilung",
+          "Reise"
+        ],
+        "reversed": [
+          "Festhalten an der Vergangenheit",
+          "Schwieriger Übergang",
+          "Feststecken"
+        ]
+      },
+      "meaning": {
+        "upright": "Eine Übergangsphase zu ruhigeren Gewässern. Die Sechs der Schwerter zeigt das Verlassen schwieriger Zeiten – es geht aufwärts, auch wenn der Schmerz noch da ist.",
+        "reversed": "Festhalten an der Vergangenheit oder schwierige Übergänge."
+      },
+      "yesNo": "maybe",
+      "love": "Weitergehen nach Trennung oder gemeinsamer Neuanfang.",
+      "career": "Wechsel in ruhigere berufliche Gewässer. Veränderung zum Besseren.",
+      "advice": "Lass die stürmischen Gewässer hinter dir. Die Reise zur Heilung hat begonnen."
+    },
+    {
+      "id": 56,
+      "key": "minor-swords-07",
+      "name": "Sieben der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 7,
+      "image": "/cards/minor-swords-07.jpg",
+      "keywords": {
+        "upright": [
+          "List",
+          "Strategie",
+          "Heimlichkeit",
+          "Täuschung"
+        ],
+        "reversed": [
+          "Aufgedeckte Täuschung",
+          "Reue",
+          "Ehrlichkeit"
+        ]
+      },
+      "meaning": {
+        "upright": "Strategie und möglicherweise Täuschung. Die Sieben der Schwerter zeigt listige Manöver – manchmal notwendig, manchmal fragwürdig. Prüfe die Motive.",
+        "reversed": "Täuschung wird aufgedeckt oder Reue über unehrliches Handeln."
+      },
+      "yesNo": "no",
+      "love": "Geheimnisse oder Untreue möglich. Ehrlichkeit prüfen.",
+      "career": "Vorsicht vor Bürointerigen. Strategisch handeln, aber ehrlich bleiben.",
+      "advice": "Strategie ist gut, aber prüfe deine Integrität. Sind deine Mittel gerechtfertigt?"
+    },
+    {
+      "id": 57,
+      "key": "minor-swords-08",
+      "name": "Acht der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 8,
+      "image": "/cards/minor-swords-08.jpg",
+      "keywords": {
+        "upright": [
+          "Gefangenschaft",
+          "Hilflosigkeit",
+          "Selbstbeschränkung",
+          "Opferrolle"
+        ],
+        "reversed": [
+          "Befreiung",
+          "Neue Auswege",
+          "Gelöste Selbstbeschränkung"
+        ]
+      },
+      "meaning": {
+        "upright": "Du fühlst dich gefangen, aber die Fesseln sind lockerer als gedacht. Die Acht der Schwerter zeigt selbstauferlegte Begrenzungen – Befreiung ist möglich.",
+        "reversed": "Befreiung aus Selbstbeschränkung oder tiefere Verstrickung."
+      },
+      "yesNo": "no",
+      "love": "Gefühl der Gefangenschaft in der Beziehung. Eigene Optionen erkennen.",
+      "career": "Sich beruflich eingesperrt fühlen. Neue Perspektiven suchen.",
+      "advice": "Erkenne, dass viele deiner Begrenzungen selbst erschaffen sind. Nimm die Augenbinde ab."
+    },
+    {
+      "id": 58,
+      "key": "minor-swords-09",
+      "name": "Neun der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 9,
+      "image": "/cards/minor-swords-09.jpg",
+      "keywords": {
+        "upright": [
+          "Angst",
+          "Sorgen",
+          "Schlaflosigkeit",
+          "Albträume"
+        ],
+        "reversed": [
+          "Nachlassende Angst",
+          "Neue Hoffnung",
+          "Sorgen loslassen"
+        ]
+      },
+      "meaning": {
+        "upright": "Nächtliche Ängste und Sorgen. Die Neun der Schwerter zeigt mentale Qual – oft sind die Ängste grösser als die reale Bedrohung.",
+        "reversed": "Ängste loslassen oder sich den Sorgen stellen."
+      },
+      "yesNo": "no",
+      "love": "Sorgen um die Beziehung halten wach. Reden hilft.",
+      "career": "Berufliche Ängste und Stress. Perspektive gewinnen.",
+      "advice": "Teile deine Sorgen mit jemandem. Die Nacht ist am dunkelsten vor der Morgendämmerung."
+    },
+    {
+      "id": 59,
+      "key": "minor-swords-10",
+      "name": "Zehn der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 10,
+      "image": "/cards/minor-swords-10.jpg",
+      "keywords": {
+        "upright": [
+          "Ende",
+          "Tiefpunkt",
+          "Neuanfang",
+          "Opfer"
+        ],
+        "reversed": [
+          "Langsame Erholung",
+          "Ende des Tiefpunkts",
+          "Verweigerter Abschluss"
+        ]
+      },
+      "meaning": {
+        "upright": "Der Tiefpunkt ist erreicht – aber das bedeutet auch: es kann nur besser werden. Die Zehn der Schwerter zeigt ein endgültiges Ende, das Platz für Neues schafft.",
+        "reversed": "Langsame Erholung oder Weigerung, loszulassen."
+      },
+      "yesNo": "no",
+      "love": "Ende einer Beziehung. Vollständiger Abschluss ermöglicht Neues.",
+      "career": "Berufliches Ende oder totales Scheitern. Raum für Neuanfang.",
+      "advice": "Wenn du am Boden liegst, kann es nur aufwärtsgehen. Der Neuanfang wartet."
+    },
+    {
+      "id": 60,
+      "key": "minor-swords-11-page",
+      "name": "Page der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 11,
+      "image": "/cards/minor-swords-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "Neugier",
+          "Wachsamkeit",
+          "Nachrichten",
+          "Lernen"
+        ],
+        "reversed": [
+          "Klatsch",
+          "Spitze Zunge",
+          "Fehlende Konzentration"
+        ]
+      },
+      "meaning": {
+        "upright": "Geistige Neugier und wache Aufmerksamkeit! Der Page der Schwerter bringt Nachrichten und den Drang, zu lernen und zu verstehen.",
+        "reversed": "Klatsch, spitze Zunge oder mangelnde Konzentration."
+      },
+      "yesNo": "maybe",
+      "love": "Offene Kommunikation suchen. Vielleicht zu analytisch in der Liebe.",
+      "career": "Lernen und Forschen. Neue Informationen sammeln.",
+      "advice": "Bleib neugierig und lernbereit, aber sprich weise."
+    },
+    {
+      "id": 61,
+      "key": "minor-swords-12-knight",
+      "name": "Ritter der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 12,
+      "image": "/cards/minor-swords-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "Eile",
+          "Direktheit",
+          "Ehrgeiz",
+          "Konflikt"
+        ],
+        "reversed": [
+          "Überstürzung",
+          "Aggression",
+          "Unüberlegtheit"
+        ]
+      },
+      "meaning": {
+        "upright": "Schnelles Handeln und direkte Kommunikation! Der Ritter der Schwerter stürmt voran – mutig, aber manchmal zu schnell.",
+        "reversed": "Überstürzung oder Aggression. Bremsen anziehen."
+      },
+      "yesNo": "maybe",
+      "love": "Direkte Konfrontation in der Liebe. Schnelle Entwicklungen.",
+      "career": "Schnelle Karriereschritte. Entschlossenes Handeln gefragt.",
+      "advice": "Handle entschlossen, aber überlege vorher. Schnelligkeit ist nicht alles."
+    },
+    {
+      "id": 62,
+      "key": "minor-swords-13-queen",
+      "name": "Königin der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 13,
+      "image": "/cards/minor-swords-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "Klarheit",
+          "Unabhängigkeit",
+          "Wahrheit",
+          "Objektivität"
+        ],
+        "reversed": [
+          "Kälte",
+          "Übertriebene Kritik",
+          "Emotionale Distanz"
+        ]
+      },
+      "meaning": {
+        "upright": "Scharfer Verstand und unerschütterliche Klarheit! Die Königin der Schwerter sieht die Wahrheit und spricht sie aus.",
+        "reversed": "Kälte, übermässige Kritik oder emotionale Distanzierung."
+      },
+      "yesNo": "maybe",
+      "love": "Unabhängigkeit in der Liebe. Braucht emotionale Offenheit.",
+      "career": "Analytische Stärke und Führung. Klare Entscheidungen treffen.",
+      "advice": "Nutze deinen klaren Verstand, aber vergiss das Herz nicht."
+    },
+    {
+      "id": 63,
+      "key": "minor-swords-14-king",
+      "name": "König der Schwerter",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 14,
+      "image": "/cards/minor-swords-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "Autorität",
+          "Wahrheit",
+          "Logik",
+          "Ethik"
+        ],
+        "reversed": [
+          "Tyrannei",
+          "Manipulation",
+          "Verdrehte Wahrheit"
+        ]
+      },
+      "meaning": {
+        "upright": "Intellektuelle Autorität und ethische Führung! Der König der Schwerter verkörpert klares Denken und gerechtes Urteilen.",
+        "reversed": "Tyrannei, Manipulation oder verdrehte Wahrheit."
+      },
+      "yesNo": "maybe",
+      "love": "Rationale Herangehensweise an die Liebe. Ehrlichkeit gefragt.",
+      "career": "Führungsposition durch Kompetenz. Gerechte Entscheidungen.",
+      "advice": "Führe mit Verstand und Gerechtigkeit. Dein Wort hat Gewicht."
+    },
+    {
+      "id": 64,
+      "key": "minor-pentacles-01-ace",
+      "name": "Ass der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 1,
+      "image": "/cards/minor-pentacles-01-ace.jpg",
+      "keywords": {
+        "upright": [
+          "Neue Chance",
+          "Wohlstand",
+          "Manifestation",
+          "Sicherheit"
+        ],
+        "reversed": [
+          "Verpasste Gelegenheit",
+          "Materielle Unsicherheit",
+          "Schlechte Planung"
+        ]
+      },
+      "meaning": {
+        "upright": "Eine neue finanzielle oder materielle Chance! Das Ass der Münzen bringt den Samen für zukünftigen Wohlstand und Stabilität.",
+        "reversed": "Verpasste Gelegenheit oder materielle Unsicherheit."
+      },
+      "yesNo": "yes",
+      "love": "Stabile, sichere Grundlage für die Beziehung.",
+      "career": "Neue Karrierechance oder finanzieller Gewinn. Nutze sie.",
+      "advice": "Ergreife die materielle Chance vor dir. Säe jetzt für die Ernte morgen."
+    },
+    {
+      "id": 65,
+      "key": "minor-pentacles-02",
+      "name": "Zwei der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 2,
+      "image": "/cards/minor-pentacles-02.jpg",
+      "keywords": {
+        "upright": [
+          "Balance",
+          "Anpassung",
+          "Jonglieren",
+          "Flexibilität"
+        ],
+        "reversed": [
+          "Überforderung",
+          "Ungleichgewicht",
+          "Falsche Prioritäten"
+        ]
+      },
+      "meaning": {
+        "upright": "Jonglieren mit mehreren Verpflichtungen. Die Zwei der Münzen zeigt die Notwendigkeit, flexibel zu bleiben und Balance zu halten.",
+        "reversed": "Überforderung oder Ungleichgewicht. Prioritäten setzen."
+      },
+      "yesNo": "maybe",
+      "love": "Balance zwischen Beziehung und anderen Verpflichtungen finden.",
+      "career": "Mehrere Projekte jonglieren. Zeitmanagement wichtig.",
+      "advice": "Bleib flexibel und priorisiere weise. Du kannst nicht alles gleichzeitig perfekt machen."
+    },
+    {
+      "id": 66,
+      "key": "minor-pentacles-03",
+      "name": "Drei der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 3,
+      "image": "/cards/minor-pentacles-03.jpg",
+      "keywords": {
+        "upright": [
+          "Teamarbeit",
+          "Handwerk",
+          "Kompetenz",
+          "Zusammenarbeit"
+        ],
+        "reversed": [
+          "Schlechte Zusammenarbeit",
+          "Fehlende Wertschätzung",
+          "Nachlässigkeit"
+        ]
+      },
+      "meaning": {
+        "upright": "Erfolgreiche Zusammenarbeit und anerkannte Kompetenz! Die Drei der Münzen zeigt Teamwork und qualitativ hochwertige Arbeit.",
+        "reversed": "Mangelnde Zusammenarbeit oder nicht gewürdigte Arbeit."
+      },
+      "yesNo": "yes",
+      "love": "Gemeinsam an der Beziehung arbeiten. Zusammenarbeit stärkt.",
+      "career": "Teamarbeit und Anerkennung der Expertise. Weiterbildung lohnt sich.",
+      "advice": "Arbeite mit anderen zusammen und teile dein Wissen. Gemeinsam erreicht ihr mehr."
+    },
+    {
+      "id": 67,
+      "key": "minor-pentacles-04",
+      "name": "Vier der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 4,
+      "image": "/cards/minor-pentacles-04.jpg",
+      "keywords": {
+        "upright": [
+          "Sicherheit",
+          "Kontrolle",
+          "Geiz",
+          "Festhalten"
+        ],
+        "reversed": [
+          "Loslassen",
+          "Geldverlust",
+          "Mehr Offenheit"
+        ]
+      },
+      "meaning": {
+        "upright": "Materielle Sicherheit, aber auch Festhalten. Die Vier der Münzen zeigt den Wunsch nach Kontrolle – manchmal zu viel.",
+        "reversed": "Loslassen oder Geldverlust. Grosszügigkeit lernen."
+      },
+      "yesNo": "maybe",
+      "love": "Emotionales Festhalten oder materielle Sicherheit in Beziehung.",
+      "career": "Finanzielle Vorsicht gut, aber nicht übertreiben.",
+      "advice": "Sicherheit ist gut, aber halte nicht zu fest. Teilen bringt mehr als Horten."
+    },
+    {
+      "id": 68,
+      "key": "minor-pentacles-05",
+      "name": "Fünf der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 5,
+      "image": "/cards/minor-pentacles-05.jpg",
+      "keywords": {
+        "upright": [
+          "Mangel",
+          "Armut",
+          "Isolation",
+          "Hilfe suchen"
+        ],
+        "reversed": [
+          "Ende der harten Zeit",
+          "Neue Unterstützung",
+          "Tiefere Isolation"
+        ]
+      },
+      "meaning": {
+        "upright": "Finanzielle oder emotionale Not. Die Fünf der Münzen zeigt harte Zeiten – aber auch, dass Hilfe verfügbar ist, wenn du danach suchst.",
+        "reversed": "Ende der harten Zeiten oder tiefere Isolation."
+      },
+      "yesNo": "no",
+      "love": "Gefühl der Einsamkeit in der Beziehung. Unterstützung suchen.",
+      "career": "Finanzielle Schwierigkeiten. Hilfe annehmen, nicht aufgeben.",
+      "advice": "Schau dich um – Hilfe ist näher als du denkst. Du musst nicht allein kämpfen."
+    },
+    {
+      "id": 69,
+      "key": "minor-pentacles-06",
+      "name": "Sechs der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 6,
+      "image": "/cards/minor-pentacles-06.jpg",
+      "keywords": {
+        "upright": [
+          "Grosszügigkeit",
+          "Geben und Nehmen",
+          "Wohltätigkeit",
+          "Balance"
+        ],
+        "reversed": [
+          "Ungleiches Geben",
+          "Machtgefälle",
+          "Schulden"
+        ]
+      },
+      "meaning": {
+        "upright": "Grosszügiges Geben und dankbares Empfangen. Die Sechs der Münzen zeigt faire Verteilung und Hilfsbereitschaft.",
+        "reversed": "Ungleiche Machtverteilung oder Schulden."
+      },
+      "yesNo": "yes",
+      "love": "Gleichgewicht im Geben und Nehmen in der Beziehung.",
+      "career": "Faire Bezahlung oder grosszügige Förderung.",
+      "advice": "Gib, wenn du kannst, und nimm dankbar an, wenn du brauchst. Balance im Austausch."
+    },
+    {
+      "id": 70,
+      "key": "minor-pentacles-07",
+      "name": "Sieben der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 7,
+      "image": "/cards/minor-pentacles-07.jpg",
+      "keywords": {
+        "upright": [
+          "Geduld",
+          "Investition",
+          "Wachstum",
+          "Überprüfung"
+        ],
+        "reversed": [
+          "Ungeduld",
+          "Schlechte Investition",
+          "Frust"
+        ]
+      },
+      "meaning": {
+        "upright": "Die Früchte deiner Arbeit reifen. Die Sieben der Münzen zeigt eine Phase des Wartens und der Überprüfung – Geduld ist gefragt.",
+        "reversed": "Ungeduld oder schlechte Investition. Strategie überdenken."
+      },
+      "yesNo": "maybe",
+      "love": "Beziehung entwickelt sich langsam. Geduld haben.",
+      "career": "Langfristige Karriereplanung. Die Saat geht auf.",
+      "advice": "Hab Geduld – gute Dinge brauchen Zeit. Überprüfe, ob du auf dem richtigen Weg bist."
+    },
+    {
+      "id": 71,
+      "key": "minor-pentacles-08",
+      "name": "Acht der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 8,
+      "image": "/cards/minor-pentacles-08.jpg",
+      "keywords": {
+        "upright": [
+          "Handwerk",
+          "Fleiss",
+          "Perfektion",
+          "Ausbildung"
+        ],
+        "reversed": [
+          "Fehlende Motivation",
+          "Perfektionismus",
+          "Nachlässige Arbeit"
+        ]
+      },
+      "meaning": {
+        "upright": "Meisterschaft durch Übung. Die Acht der Münzen zeigt fleissige Arbeit und ständige Verbesserung. Hingabe an dein Handwerk zahlt sich aus.",
+        "reversed": "Mangelnde Motivation oder Perfektionismus."
+      },
+      "yesNo": "yes",
+      "love": "An der Beziehung arbeiten. Aufmerksam und fleissig.",
+      "career": "Weiterbildung und Verbesserung der Fähigkeiten. Fleiss zahlt sich aus.",
+      "advice": "Übe, lerne und verbessere dich stetig. Meisterschaft kommt durch Hingabe."
+    },
+    {
+      "id": 72,
+      "key": "minor-pentacles-09",
+      "name": "Neun der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 9,
+      "image": "/cards/minor-pentacles-09.jpg",
+      "keywords": {
+        "upright": [
+          "Luxus",
+          "Selbstgenügsamkeit",
+          "Erfolg",
+          "Unabhängigkeit"
+        ],
+        "reversed": [
+          "Finanzieller Rückschlag",
+          "Materialismus",
+          "Hohler Erfolg"
+        ]
+      },
+      "meaning": {
+        "upright": "Verdienter Luxus und Unabhängigkeit! Die Neun der Münzen zeigt die Früchte harter Arbeit – geniesse deinen Erfolg.",
+        "reversed": "Finanzielle Rückschläge oder zu viel Materialismus."
+      },
+      "yesNo": "yes",
+      "love": "Selbstgenügsamkeit in der Liebe. Unabhängigkeit schätzen.",
+      "career": "Finanzieller Erfolg und Unabhängigkeit erreicht.",
+      "advice": "Geniesse die Früchte deiner Arbeit. Du hast dir diesen Erfolg verdient."
+    },
+    {
+      "id": 73,
+      "key": "minor-pentacles-10",
+      "name": "Zehn der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 10,
+      "image": "/cards/minor-pentacles-10.jpg",
+      "keywords": {
+        "upright": [
+          "Vermächtnis",
+          "Familie",
+          "Erbe",
+          "Dauerhafter Erfolg"
+        ],
+        "reversed": [
+          "Familienstreit um Geld",
+          "Instabiles Fundament",
+          "Erbkonflikt"
+        ]
+      },
+      "meaning": {
+        "upright": "Dauerhafter Wohlstand und Familienerbe. Die Zehn der Münzen zeigt generationenübergreifenden Erfolg und stabile Grundlagen.",
+        "reversed": "Familienstreit um Geld oder instabile Fundamente."
+      },
+      "yesNo": "yes",
+      "love": "Langfristige Familienplanung und gemeinsamer Wohlstand.",
+      "career": "Dauerhafter beruflicher Erfolg. Vermächtnis aufbauen.",
+      "advice": "Baue etwas Dauerhaftes. Denke an das Vermächtnis, das du hinterlässt."
+    },
+    {
+      "id": 74,
+      "key": "minor-pentacles-11-page",
+      "name": "Page der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 11,
+      "image": "/cards/minor-pentacles-11-page.jpg",
+      "keywords": {
+        "upright": [
+          "Lernbereitschaft",
+          "Neue Fähigkeiten",
+          "Möglichkeiten",
+          "Fleiss"
+        ],
+        "reversed": [
+          "Fehlende Konzentration",
+          "Verpasste Chance",
+          "Unrealistische Pläne"
+        ]
+      },
+      "meaning": {
+        "upright": "Ein fleissiger Anfänger mit grossen Möglichkeiten! Der Page der Münzen bringt Chancen zum Lernen und erste Schritte zum Erfolg.",
+        "reversed": "Mangelnde Konzentration oder verpasste Chancen."
+      },
+      "yesNo": "yes",
+      "love": "Langsamer, stetiger Beziehungsaufbau. Praktische Liebe.",
+      "career": "Neue berufliche Lernchancen. Ausbildung beginnen.",
+      "advice": "Lerne fleissig und ergreife die Möglichkeiten, die sich dir bieten."
+    },
+    {
+      "id": 75,
+      "key": "minor-pentacles-12-knight",
+      "name": "Ritter der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 12,
+      "image": "/cards/minor-pentacles-12-knight.jpg",
+      "keywords": {
+        "upright": [
+          "Zuverlässigkeit",
+          "Beständigkeit",
+          "Routine",
+          "Effizienz"
+        ],
+        "reversed": [
+          "Sturheit",
+          "Langeweile",
+          "Fehlender Fortschritt"
+        ]
+      },
+      "meaning": {
+        "upright": "Zuverlässig und methodisch arbeitet der Ritter der Münzen auf sein Ziel hin. Langsam, aber sicher – Erfolg durch Beständigkeit.",
+        "reversed": "Sturheit, Langeweile oder fehlender Fortschritt."
+      },
+      "yesNo": "yes",
+      "love": "Verlässlicher, treuer Partner. Stabilität in der Liebe.",
+      "career": "Methodische Karriereentwicklung. Zuverlässigkeit wird geschätzt.",
+      "advice": "Bleib auf Kurs und arbeite stetig. Langsam und sicher gewinnt das Rennen."
+    },
+    {
+      "id": 76,
+      "key": "minor-pentacles-13-queen",
+      "name": "Königin der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 13,
+      "image": "/cards/minor-pentacles-13-queen.jpg",
+      "keywords": {
+        "upright": [
+          "Fürsorge",
+          "Praktikabilität",
+          "Wohlstand",
+          "Naturverbundenheit"
+        ],
+        "reversed": [
+          "Vernachlässigtes Zuhause",
+          "Materielle Unsicherheit",
+          "Überlastung"
+        ]
+      },
+      "meaning": {
+        "upright": "Fürsorgliche Fülle und praktische Weisheit! Die Königin der Münzen nährt und schafft ein komfortables, sicheres Umfeld.",
+        "reversed": "Vernachlässigung des Heims oder materielle Unsicherheit."
+      },
+      "yesNo": "yes",
+      "love": "Fürsorgliche, stabile Liebe. Häuslichkeit und Komfort.",
+      "career": "Praktische Erfolge. Finanzielle Weisheit.",
+      "advice": "Pflege deinen Garten – im wörtlichen und übertragenen Sinn. Fürsorge bringt Fülle."
+    },
+    {
+      "id": 77,
+      "key": "minor-pentacles-14-king",
+      "name": "König der Münzen",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 14,
+      "image": "/cards/minor-pentacles-14-king.jpg",
+      "keywords": {
+        "upright": [
+          "Wohlstand",
+          "Sicherheit",
+          "Geschäftssinn",
+          "Führung"
+        ],
+        "reversed": [
+          "Gier",
+          "Materielle Besessenheit",
+          "Schlechter Umgang mit Geld"
+        ]
+      },
+      "meaning": {
+        "upright": "Meisterschaft im materiellen Bereich! Der König der Münzen verkörpert finanziellen Erfolg, Stabilität und verantwortungsvolle Führung.",
+        "reversed": "Gier, materielle Besessenheit oder finanzielle Inkompetenz."
+      },
+      "yesNo": "yes",
+      "love": "Grosszügiger, verlässlicher Partner. Materielle Sicherheit.",
+      "career": "Höchster beruflicher Erfolg. Unternehmerische Meisterschaft.",
+      "advice": "Führe mit Stabilität und Weisheit. Dein materieller Erfolg kann anderen dienen."
+    }
+  ],
+  "spreads": [
+    {
+      "id": "basic",
+      "name": "3-Karten-Legung",
+      "description": "Vergangenheit, Gegenwart, Zukunft – ideal für schnelle Orientierung.",
+      "cardCount": 3,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "love",
+        "career",
+        "decision"
+      ],
+      "positions": [
+        {
+          "label": "Vergangenheit",
+          "description": "Was dich hierher geführt hat"
+        },
+        {
+          "label": "Gegenwart",
+          "description": "Wo du jetzt stehst"
+        },
+        {
+          "label": "Zukunft",
+          "description": "Wohin sich die Energie bewegt"
+        }
+      ]
+    },
+    {
+      "id": "fourElements",
+      "name": "Vier-Elemente-Legung",
+      "description": "4 Karten für Feuer, Wasser, Luft und Erde: wo du in Balance bist und was dir gerade fehlt.",
+      "cardCount": 4,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal",
+        "spiritual"
+      ],
+      "positions": [
+        {
+          "label": "Feuer",
+          "description": "Dein Antrieb, deine Leidenschaft und dein Mut. Die Karte zeigt, wofür du gerade brennst – oder wo dir die Energie ausgeht."
+        },
+        {
+          "label": "Wasser",
+          "description": "Deine Gefühle, Beziehungen und deine Intuition. Hier zeigt sich, was dein Herz bewegt und was es braucht."
+        },
+        {
+          "label": "Luft",
+          "description": "Deine Gedanken, Überzeugungen und die Art, wie du kommunizierst. Die Karte zeigt, was dir Klarheit gibt oder dich im Kopf festhält."
+        },
+        {
+          "label": "Erde",
+          "description": "Dein Alltag, deine Arbeit, dein Körpergefühl und deine Sicherheit. Hier geht es darum, was dich erdet und was konkret zu tun ist."
+        }
+      ]
+    },
+    {
+      "id": "dreamInterpretation",
+      "name": "Traumdeutung mit Tarot",
+      "description": "3 Karten zu einem Traum: seine Botschaft, das Gefühl dahinter und was er mit deinem Alltag zu tun hat.",
+      "cardCount": 3,
+      "access": "free",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Botschaft des Traums",
+          "description": "Das zentrale Bild oder Thema deines Traums. Die Karte gibt dem, was du geträumt hast, eine Überschrift."
+        },
+        {
+          "label": "Verborgenes Gefühl",
+          "description": "Die Emotion unter der Oberfläche des Traums. Sie zeigt, was in dir nach Aufmerksamkeit ruft, auch wenn du es tagsüber übergehst."
+        },
+        {
+          "label": "Bezug zum Alltag",
+          "description": "Wo das Thema des Traums in deinem wachen Leben auftaucht. Die Karte gibt dir einen Impuls, wie du damit umgehen kannst."
+        }
+      ]
+    },
+    {
+      "id": "loveCross",
+      "name": "Liebeskreuz",
+      "description": "5 Karten für Beziehungsfragen: Du, Partner, Verbindung, Herausforderung, Zukunft.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "love"
+      ],
+      "positions": [
+        {
+          "label": "Du",
+          "description": "Deine aktuelle Position und Gefühle"
+        },
+        {
+          "label": "Partner/Gegenüber",
+          "description": "Die Energie des Anderen"
+        },
+        {
+          "label": "Verbindung",
+          "description": "Was euch verbindet"
+        },
+        {
+          "label": "Herausforderung",
+          "description": "Was zu überwinden ist"
+        },
+        {
+          "label": "Ausgang",
+          "description": "Mögliche Entwicklung"
+        }
+      ]
+    },
+    {
+      "id": "celticCross",
+      "name": "Keltisches Kreuz",
+      "description": "5 Karten für komplexe Fragen: Situation, Herausforderung, Fundament, Vergangenheit, Zukunft.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "decision",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Situation",
+          "description": "Deine aktuelle Lage"
+        },
+        {
+          "label": "Hindernis",
+          "description": "Was im Weg steht"
+        },
+        {
+          "label": "Fundament",
+          "description": "Die Basis der Situation"
+        },
+        {
+          "label": "Nahe Vergangenheit",
+          "description": "Was kürzlich Einfluss hatte"
+        },
+        {
+          "label": "Potenzial",
+          "description": "Mögliche Zukunft"
+        }
+      ]
+    },
+    {
+      "id": "careerGuidance",
+      "name": "Karriere-Legung",
+      "description": "5 Karten für deinen Beruf: wo du stehst, deine Stärken, Hürden, Chancen und dein nächster Schritt.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "career",
+        "decision"
+      ],
+      "positions": [
+        {
+          "label": "Deine berufliche Lage",
+          "description": "Wo du beruflich gerade stehst. Die Karte beschreibt die Stimmung, in der du über deine Arbeit nachdenkst."
+        },
+        {
+          "label": "Deine Stärken",
+          "description": "Was du mitbringst. Hier zeigen sich Fähigkeiten und Qualitäten, auf die du bauen kannst, auch wenn du sie selbst unterschätzt."
+        },
+        {
+          "label": "Berufliche Hürden",
+          "description": "Was dich bremst. Die Karte zeigt äußere Umstände oder innere Zweifel, die deinem Weg gerade im Weg stehen."
+        },
+        {
+          "label": "Chancen",
+          "description": "Welche Möglichkeiten sich dir bieten. Achte darauf, wo eine Tür offen steht, die du bisher übersehen hast."
+        },
+        {
+          "label": "Nächster Schritt",
+          "description": "Ein konkreter Schritt, den du als Nächstes gehen kannst. Klein genug, um ihn bald umzusetzen."
+        }
+      ]
+    },
+    {
+      "id": "shadowWork",
+      "name": "Schattenarbeit-Legung",
+      "description": "5 Karten für die Seiten an dir, die du lieber nicht ansiehst: Ursprung, Auslöser, verborgene Gabe und Integration.",
+      "cardCount": 5,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Dein Schatten",
+          "description": "Ein Teil von dir, den du verdrängst oder ablehnst. Die Karte zeigt ihn ohne Urteil, damit du ihn kennenlernen kannst."
+        },
+        {
+          "label": "Ursprung",
+          "description": "Woher dieser Schatten kommt. Oft liegt die Wurzel in früheren Erfahrungen, in denen er dich geschützt hat."
+        },
+        {
+          "label": "Auslöser",
+          "description": "Was den Schatten heute weckt. Die Karte zeigt Situationen oder Menschen, bei denen du besonders heftig reagierst."
+        },
+        {
+          "label": "Verborgene Gabe",
+          "description": "Die Stärke, die im Schatten steckt. Was du ablehnst, trägt oft eine Fähigkeit in sich, die du gut gebrauchen kannst."
+        },
+        {
+          "label": "Integration",
+          "description": "Wie du diesen Teil annehmen kannst. Die Karte schlägt einen behutsamen nächsten Schritt vor, damit er zu dir gehören darf."
+        }
+      ]
+    },
+    {
+      "id": "horseshoe",
+      "name": "Hufeisen-Legung",
+      "description": "7 Karten im Bogen: Vergangenheit, Gegenwart, verborgene Einflüsse, Hindernisse, Umfeld, Rat und Ausblick.",
+      "cardCount": 7,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "decision",
+        "love",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Vergangenheit",
+          "description": "Was die Situation geprägt hat. Die Karte zeigt Erfahrungen und Entscheidungen, die bis heute nachwirken."
+        },
+        {
+          "label": "Gegenwart",
+          "description": "Wo du jetzt stehst. Hier zeigt sich die Stimmung und die Lage, in der du deine Frage stellst."
+        },
+        {
+          "label": "Verborgene Einflüsse",
+          "description": "Was im Hintergrund wirkt, ohne dass du es bemerkst. Oft sind es unausgesprochene Erwartungen, alte Muster oder Umstände, die du noch nicht siehst."
+        },
+        {
+          "label": "Hindernisse",
+          "description": "Was dir im Weg steht. Die Karte zeigt, ob das Hindernis eher außen liegt oder in deiner eigenen Haltung."
+        },
+        {
+          "label": "Umfeld",
+          "description": "Die Menschen und Einflüsse um dich herum. Hier siehst du, wer oder was dich unterstützt und wer eigene Interessen verfolgt."
+        },
+        {
+          "label": "Rat",
+          "description": "Die Haltung oder der Schritt, der dir jetzt am meisten hilft. Lies diese Karte als Einladung, nicht als Anweisung."
+        },
+        {
+          "label": "Ausblick",
+          "description": "Wohin sich die Situation entwickeln kann, wenn du den Rat beherzigst. Ein möglicher Weg, keine feste Vorhersage."
+        }
+      ]
+    },
+    {
+      "id": "chakra",
+      "name": "Chakra-Legung",
+      "description": "7 Karten von der Wurzel bis zur Krone: wo deine Energie fließt und wo sie gerade stockt.",
+      "cardCount": 7,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Wurzelchakra",
+          "description": "Sicherheit, Halt und Vertrauen ins Leben. Die Karte zeigt, wie geerdet und getragen du dich gerade fühlst."
+        },
+        {
+          "label": "Sakralchakra",
+          "description": "Lebensfreude, Kreativität und Gefühle. Hier zeigt sich, ob du genießen und dich lebendig fühlen kannst."
+        },
+        {
+          "label": "Solarplexus",
+          "description": "Selbstwert, Willenskraft und Entscheidungen. Die Karte zeigt, wie viel Raum du dir selbst und deinem Willen gibst."
+        },
+        {
+          "label": "Herzchakra",
+          "description": "Liebe, Mitgefühl und Verbundenheit. Hier geht es darum, wie offen du für dich selbst und für andere bist."
+        },
+        {
+          "label": "Halschakra",
+          "description": "Ausdruck und Wahrhaftigkeit. Die Karte zeigt, was gesagt werden will und wo du dich vielleicht zurückhältst."
+        },
+        {
+          "label": "Stirnchakra",
+          "description": "Intuition, Klarheit und innere Bilder. Hier zeigt sich, wie gut du deiner inneren Stimme gerade zuhörst."
+        },
+        {
+          "label": "Kronenchakra",
+          "description": "Sinn, Spiritualität und das große Ganze. Die Karte fragt, was dich mit etwas verbindet, das größer ist als du."
+        }
+      ]
+    },
+    {
+      "id": "celticCross10",
+      "name": "Keltisches Kreuz (10 Karten)",
+      "description": "10 Karten für die tiefste Analyse: Situation, Hindernis, Fundament, Vergangenheit, Potenzial, nahe Zukunft, du selbst, Umfeld, Hoffnungen & Ängste, Ergebnis.",
+      "cardCount": 10,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "personal",
+        "decision",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Situation",
+          "description": "Deine aktuelle Lage"
+        },
+        {
+          "label": "Hindernis",
+          "description": "Was im Weg steht"
+        },
+        {
+          "label": "Fundament",
+          "description": "Die Basis der Situation"
+        },
+        {
+          "label": "Nahe Vergangenheit",
+          "description": "Was kürzlich Einfluss hatte"
+        },
+        {
+          "label": "Potenzial",
+          "description": "Mögliche Zukunft"
+        },
+        {
+          "label": "Nahe Zukunft",
+          "description": "Was sich als Nächstes zeigt"
+        },
+        {
+          "label": "Du selbst",
+          "description": "Deine Haltung und deine Rolle"
+        },
+        {
+          "label": "Umfeld",
+          "description": "Einflüsse von außen"
+        },
+        {
+          "label": "Hoffnungen & Ängste",
+          "description": "Was du dir wünschst – und befürchtest"
+        },
+        {
+          "label": "Ergebnis",
+          "description": "Wohin der Weg führen kann"
+        }
+      ]
+    },
+    {
+      "id": "treeOfLife",
+      "name": "Lebensbaum-Legung",
+      "description": "10 Karten auf den Sephiroth des kabbalistischen Lebensbaums: von deinem höchsten Ziel bis zur Umsetzung im Alltag.",
+      "cardCount": 10,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "spiritual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "Keter – Krone",
+          "description": "Dein höchstes Ziel und dein innerster Antrieb. Die Karte zeigt, worum es in deinem Leben gerade im Kern geht."
+        },
+        {
+          "label": "Chokmah – Weisheit",
+          "description": "Der schöpferische Funke. Hier zeigt sich, welche Idee oder Inspiration in dir aufsteigen will."
+        },
+        {
+          "label": "Binah – Verstehen",
+          "description": "Die Form, die einer Idee Gestalt gibt. Die Karte zeigt Strukturen, Grenzen und Einsichten, die du gerade brauchst."
+        },
+        {
+          "label": "Chesed – Gnade",
+          "description": "Großzügigkeit und Wachstum. Hier geht es darum, was du gibst, was du empfängst und wo du dich ausdehnen darfst."
+        },
+        {
+          "label": "Geburah – Strenge",
+          "description": "Mut, Disziplin und klare Grenzen. Die Karte zeigt, wo du Nein sagen oder etwas Überflüssiges loslassen darfst."
+        },
+        {
+          "label": "Tiphareth – Schönheit",
+          "description": "Die Mitte des Baums: Harmonie und dein wahres Selbst. Hier zeigt sich, was dich ins Gleichgewicht bringt."
+        },
+        {
+          "label": "Netzach – Sieg",
+          "description": "Gefühle, Wünsche und Ausdauer. Die Karte zeigt, wofür dein Herz schlägt und was dich dranbleiben lässt."
+        },
+        {
+          "label": "Hod – Glanz",
+          "description": "Verstand, Sprache und Ordnung. Hier geht es darum, wie du denkst, planst und dich ausdrückst."
+        },
+        {
+          "label": "Yesod – Fundament",
+          "description": "Das Unterbewusste, deine Träume und Gewohnheiten. Die Karte zeigt, was unter der Oberfläche trägt oder hemmt."
+        },
+        {
+          "label": "Malkuth – Königreich",
+          "description": "Die greifbare Welt: Körper, Alltag und Ergebnisse. Hier zeigt sich, wie das Thema in deinem konkreten Leben ankommt."
+        }
+      ]
+    },
+    {
+      "id": "astroHouses",
+      "name": "Astrologische-Häuser-Legung",
+      "description": "12 Karten für die zwölf Häuser des Horoskops: ein Rundblick über alle Lebensbereiche.",
+      "cardCount": 12,
+      "access": "premium",
+      "subscriptionOnly": false,
+      "categories": [
+        "annual",
+        "personal"
+      ],
+      "positions": [
+        {
+          "label": "1. Haus – Ich",
+          "description": "Deine Persönlichkeit und wie du auf andere wirkst. Die Karte zeigt, mit welcher Haltung du gerade ins Leben gehst."
+        },
+        {
+          "label": "2. Haus – Werte",
+          "description": "Was dir wertvoll ist, materiell wie innerlich. Hier geht es um deinen Selbstwert und deinen Umgang mit dem, was du hast."
+        },
+        {
+          "label": "3. Haus – Kommunikation",
+          "description": "Austausch, Lernen und dein nahes Umfeld. Die Karte zeigt, wie du sprichst, zuhörst und Neues aufnimmst."
+        },
+        {
+          "label": "4. Haus – Zuhause",
+          "description": "Familie, Herkunft und dein Rückzugsort. Hier zeigt sich, wo du dich geborgen fühlst und was dich geprägt hat."
+        },
+        {
+          "label": "5. Haus – Freude",
+          "description": "Kreativität, Spiel und Romantik. Die Karte zeigt, was dir Freude macht und wo du dich ausdrücken darfst."
+        },
+        {
+          "label": "6. Haus – Alltag",
+          "description": "Arbeitsalltag, Routinen und dein Wohlbefinden. Hier geht es um Gewohnheiten, die dich stärken oder auslaugen."
+        },
+        {
+          "label": "7. Haus – Partnerschaft",
+          "description": "Beziehungen auf Augenhöhe, in der Liebe wie im Beruf. Die Karte zeigt, was du in einer Verbindung suchst und gibst."
+        },
+        {
+          "label": "8. Haus – Wandlung",
+          "description": "Nähe, Vertrauen und tiefe Veränderung. Hier zeigt sich, was enden darf, damit etwas Neues entstehen kann."
+        },
+        {
+          "label": "9. Haus – Horizont",
+          "description": "Reisen, Bildung und deine Weltanschauung. Die Karte zeigt, wohin es dich zieht und was deinem Leben Sinn gibt."
+        },
+        {
+          "label": "10. Haus – Berufung",
+          "description": "Beruf, Ziele und dein Platz in der Welt. Hier geht es darum, wofür du stehen und was du erreichen möchtest."
+        },
+        {
+          "label": "11. Haus – Gemeinschaft",
+          "description": "Freundschaften, Netzwerke und Zukunftsträume. Die Karte zeigt, mit wem du deine Hoffnungen teilst."
+        },
+        {
+          "label": "12. Haus – Innenwelt",
+          "description": "Rückzug, Unbewusstes und Loslassen. Hier zeigt sich, was im Stillen wirkt und wo du Ruhe brauchst."
+        }
+      ]
+    },
+    {
+      "id": "decisionMirror",
+      "name": "Entscheidungs-Spiegel",
+      "description": "Strukturierte Analyse für wichtige Entscheidungen – keine Ja/Nein-Antworten, sondern Perspektiven.",
+      "cardCount": 3,
+      "access": "premium",
+      "subscriptionOnly": true,
+      "categories": [
+        "decision",
+        "career"
+      ],
+      "positions": [
+        {
+          "label": "Chance",
+          "description": "Was spricht FÜR diesen Schritt?"
+        },
+        {
+          "label": "Risiko",
+          "description": "Was könnte dich zurückhalten?"
+        },
+        {
+          "label": "Der innere Kern",
+          "description": "Was ist das eigentliche Thema hinter deiner Entscheidung?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,13 +1,11 @@
 import 'server-only'
 import { HttpError } from '@/server/auth/guards'
+import { hasBearer } from '@/server/auth/bearer'
 
-/**
- * CSRF defence for state-changing requests: the Origin (or Referer) must be this site.
- * Session cookies are SameSite=Lax as a second layer.
- */
-export function assertSameOrigin(request: Request): void {
+/** A stated Origin (or Referer) must be this site. Returns false when none is stated. */
+function checkStatedOrigin(request: Request): boolean {
   const origin = request.headers.get('origin') ?? request.headers.get('referer')
-  if (!origin) throw new HttpError(403, 'origin_required')
+  if (!origin) return false
   const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host')
   try {
     if (new URL(origin).host !== host) throw new HttpError(403, 'cross_origin')
@@ -15,6 +13,31 @@ export function assertSameOrigin(request: Request): void {
     if (error instanceof HttpError) throw error
     throw new HttpError(403, 'bad_origin')
   }
+  return true
+}
+
+/**
+ * CSRF defence for state-changing requests: the Origin (or Referer) must be this site.
+ * Session cookies are SameSite=Lax as a second layer.
+ *
+ * App requests (Authorization: Bearer, src/server/auth/bearer.ts) need no Origin: native apps
+ * send none, and a bearer request is never authenticated by a cookie (getSessionUser ignores
+ * the cookie then), so a forged cross-site request gains nothing — and a web page cannot set
+ * that header cross-site without a CORS preflight this site never allows. A stated foreign
+ * Origin is still refused, bearer or not.
+ */
+export function assertSameOrigin(request: Request): void {
+  if (checkStatedOrigin(request)) return
+  if (!hasBearer(request.headers)) throw new HttpError(403, 'origin_required')
+}
+
+/**
+ * For the app endpoints that sign in (no session yet, no cookie set or read): requests
+ * without Origin pass (native apps), a stated foreign Origin is refused, so a web page cannot
+ * drive them from a visitor's browser.
+ */
+export function assertNotCrossSite(request: Request): void {
+  checkStatedOrigin(request)
 }
 
 /**

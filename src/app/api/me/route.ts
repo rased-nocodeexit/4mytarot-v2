@@ -1,5 +1,8 @@
 import { z } from 'zod'
+import { getDb } from '@/db/client'
+import type { Subscription } from '@/db/schemas/commerce'
 import { refreshLapsedSubscription } from '@/features/billing/refresh'
+import { STORE_SOURCES } from '@/features/billing/sources'
 import { deleteAccountData } from '@/features/member/account'
 import { errorResponse, requireUser } from '@/server/auth/guards'
 import { verifyPassword } from '@/server/auth/password'
@@ -31,8 +34,10 @@ export async function GET() {
 }
 
 /**
- * DELETE { password? } → { ok: true }. Account deletion (v1 delete-account): password
- * confirmation (not for accounts without a password), Stripe cancellation, all personal data removed, session cookie cleared.
+ * DELETE { password? } → { ok: true, storeSubscription }. Account deletion (v1 delete-account): password
+ * confirmation (not for accounts without a password), Stripe cancellation, all personal data removed, session cookie
+ * (or the app's bearer session) ended. `storeSubscription` ('app_store' | 'play_store' | null) names a still-running
+ * in-app subscription: only the subscriber can cancel it in the store, so the app points there.
  */
 export async function DELETE(request: Request) {
   try {
@@ -50,9 +55,12 @@ export async function DELETE(request: Request) {
         ? await verifyPassword(password!, user.passwordHash, user.passwordAlgo)
         : false
     if (!valid) return Response.json({ error: 'invalid_password' }, { status: 400, headers: noStore })
+    const store = await (await getDb())
+      .collection<Subscription>('subscriptions')
+      .findOne({ userId: user._id, status: { $in: ['active', 'trialing'] }, cancelAtPeriodEnd: false, source: { $in: [...STORE_SOURCES] } }, { projection: { source: 1 } })
     await deleteAccountData(user)
     await destroySession()
-    return Response.json({ ok: true }, { headers: noStore })
+    return Response.json({ ok: true, storeSubscription: store?.source ?? null }, { headers: noStore })
   } catch (error) {
     return errorResponse(error)
   }
