@@ -58,8 +58,8 @@ App Store "What's New" is not shown for an app's first version, so the release n
 2. ~~**Subscription warning before deletion**~~ done in milestone 2: the delete screen shows the store-cancellation note *before* deletion whenever the account has a subscription (and the store-specific message after it).
 3. **Sign in with Apple token revocation:** Apple: "Apps that support Sign in with Apple should use the Sign in with Apple REST API to revoke user tokens" when an account is deleted. The server only verifies the identity token today; exchanging the authorization code and revoking on deletion closes this gap.
 4. **RevenueCat customer on deletion:** delete it through the RevenueCat API, or name it under "what is kept" on the deletion page and in the privacy policy.
-5. **Paywall:** built in milestone 2 (): store price and period, introductory offer as reported by the store, auto-renewal terms, Restore Purchases, Terms and Privacy links, sign-in first. RevenueCat is configured only once an account is signed in (app user id = account id). Paths: Spreads → a locked premium spread → "Discover Premium", or Settings → Premium → "Discover Premium". Confirm on a sandbox build.
-6. **Privacy manifest and privacy report** for iOS (). Android:  is listed in  (app.config.ts); still check the merged manifest of the first build.
+5. **Paywall:** built in milestone 2 (`mobile/src/app/paywall.tsx`): store price and period, introductory offer as reported by the store, auto-renewal terms, Restore Purchases, Terms and Privacy links, sign-in first. RevenueCat is configured only once an account is signed in (app user id = account id). Paths: Spreads → a locked premium spread → "Discover Premium", or Settings → Premium → "Discover Premium". Confirm on a sandbox build.
+6. **Privacy manifest and privacy report** for iOS (`privacy-apple.md`). Android: `com.google.android.gms.permission.AD_ID` is listed in `blockedPermissions` (`mobile/app.config.ts`); still check the merged manifest of the first build.
 7. Recommended: a "Report this text" link under the AI interpretation; a debug-only daily-card override for reproducible screenshots.
 
 ## Sources (overview)
