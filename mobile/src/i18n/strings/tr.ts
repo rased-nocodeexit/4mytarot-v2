@@ -276,9 +276,7 @@ export const tr: Strings = {
     premiumDiscover: 'Premium’u keşfet',
     premiumManage: 'Aboneliği yönet',
     premiumWebNote: '4mytarot.com’da başlatılan bir abonelik, web sitesindeki hesabından yönetilir.',
-    restore: 'Satın alımları geri yükle',
     deleteInfo: 'Hesabını ve verilerini nasıl silersin',
-    permissionChecking: 'Bildirim izni kontrol ediliyor …',
   },
   paywall: {
     title: 'Premium',

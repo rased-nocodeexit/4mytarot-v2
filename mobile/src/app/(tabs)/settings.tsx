@@ -1,15 +1,16 @@
 import { Ionicons } from '@expo/vector-icons';
-import { router } from 'expo-router';
+import { router, useFocusEffect } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
-import { useState } from 'react';
-import { Linking, Platform, Pressable, StyleSheet, Switch, View } from 'react-native';
+import { useCallback, useEffect, useState } from 'react';
+import { AppState, Linking, Platform, Pressable, StyleSheet, Switch, View } from 'react-native';
 
-import { APP_VERSION } from '@/config';
+import { APP_VERSION, PURCHASES_ENABLED } from '@/config';
 import { LANGS } from '@/content/types';
-import { homeUrl, legalUrl, type LegalPage } from '@/i18n/links';
+import { homeUrl, legalUrl } from '@/i18n/links';
 import { LANGUAGE_NAMES } from '@/i18n/translate';
 import { DEFAULT_REMINDER_TIME, shiftTime } from '@/notifications/links';
-import { ensurePermission } from '@/notifications/reminder';
+import { ensurePermission, permissionState } from '@/notifications/reminder';
+import { purchases } from '@/purchases/client';
 import { useAuth } from '@/state/auth';
 import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
@@ -21,13 +22,34 @@ import { AppText } from '@/ui/Text';
 import { TimeStepper } from '@/ui/TimeStepper';
 import { colors, HIT, space } from '@/ui/theme';
 
-/** Settings: account, language, daily reminder, disclaimer, legal pages, version. */
+/** Settings: account, premium, language, daily reminder, disclaimer, legal pages, version. */
 export default function Settings() {
   const { lang, settings, update, t } = useSettings();
-  const { status, user, signOut } = useAuth();
+  const { status, user, entitlements, refreshMe, signOut } = useAuth();
   const [denied, setDenied] = useState(false);
   const [lastTime, setLastTime] = useState(settings.reminderTime ?? DEFAULT_REMINDER_TIME);
   const [signingOut, setSigningOut] = useState(false);
+  const reminderOn = settings.reminderTime !== null;
+
+  // The reminder is on but notifications were turned off in the system settings: explain it.
+  const checkPermission = useCallback(() => {
+    if (!reminderOn || Platform.OS === 'web') return;
+    permissionState()
+      .then((state) => setDenied(state !== 'granted'))
+      .catch(() => undefined);
+  }, [reminderOn]);
+  useFocusEffect(checkPermission);
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (state) => state === 'active' && checkPermission());
+    return () => sub.remove();
+  }, [checkPermission]);
+
+  // Premium bought on the website meanwhile shows up when the tab opens.
+  useFocusEffect(
+    useCallback(() => {
+      if (status === 'signedIn') void refreshMe();
+    }, [status, refreshMe]),
+  );
 
   const toggleReminder = async (on: boolean) => {
     setDenied(false);
@@ -73,7 +95,29 @@ export default function Settings() {
         ) : (
           <Button label={t('settings.signInPrompt')} onPress={() => router.push('/account')} />
         )}
+        <LinkRow label={t('settings.deleteInfo')} onPress={() => open(legalUrl(lang, 'accountDeletion'))} />
       </Section>
+
+      {(PURCHASES_ENABLED || entitlements?.premium) && (
+        <Section title={t('settings.premium')}>
+          {entitlements?.subscription ? (
+            <>
+              <AppText>{t('settings.premiumActive')}</AppText>
+              {PURCHASES_ENABLED && <Button kind="secondary" label={t('settings.premiumManage')} onPress={() => purchases.manage()} />}
+              <AppText variant="caption">{t('settings.premiumWebNote')}</AppText>
+            </>
+          ) : (
+            <>
+              {entitlements && entitlements.singleReadings > 0 ? (
+                <AppText>{t('settings.premiumCredits', { count: entitlements.singleReadings })}</AppText>
+              ) : (
+                <AppText variant="small">{t('settings.premiumNone')}</AppText>
+              )}
+              {PURCHASES_ENABLED && <Button label={t('settings.premiumDiscover')} onPress={() => router.push('/paywall')} />}
+            </>
+          )}
+        </Section>
+      )}
 
       <Section title={t('settings.language')}>
         <View style={styles.chips}>
@@ -121,7 +165,7 @@ export default function Settings() {
       </Section>
 
       <Section title={t('settings.about')}>
-        {(['privacy', 'terms', 'imprint'] as LegalPage[]).map((page) => (
+        {(['privacy', 'terms', 'imprint'] as const).map((page) => (
           <LinkRow key={page} label={t(`settings.${page}`)} onPress={() => open(legalUrl(lang, page))} />
         ))}
         <LinkRow label={t('settings.website')} onPress={() => open(homeUrl(lang))} />

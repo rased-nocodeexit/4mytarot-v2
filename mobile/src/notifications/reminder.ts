@@ -27,15 +27,32 @@ export function configureNotifications() {
   });
 }
 
-/** Asks once; true when notifications may be shown. */
+/** Android 13+ asks for permission only once a channel exists. */
+async function prepareChannel() {
+  if (Platform.OS !== 'android') return;
+  await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
+    name: 'Daily card',
+    importance: AndroidImportance.DEFAULT,
+  });
+}
+
+export type PermissionState = 'granted' | 'undetermined' | 'denied' | 'unsupported';
+
+/** The permission as it is now, without asking. */
+export async function permissionState(): Promise<PermissionState> {
+  if (!supported) return 'unsupported';
+  const current = await Notifications.getPermissionsAsync();
+  if (current.granted) return 'granted';
+  return current.canAskAgain ? 'undetermined' : 'denied';
+}
+
+/**
+ * Asks for permission. Only call this when the user turns the reminder on (onboarding or
+ * settings), never at start-up. True when notifications may be shown.
+ */
 export async function ensurePermission(): Promise<boolean> {
   if (!supported) return false;
-  if (Platform.OS === 'android') {
-    await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
-      name: 'Daily card',
-      importance: AndroidImportance.DEFAULT,
-    });
-  }
+  await prepareChannel();
   const current = await Notifications.getPermissionsAsync();
   if (current.granted) return true;
   if (!current.canAskAgain) return false;
@@ -51,7 +68,9 @@ export async function cancelDailyReminder(): Promise<void> {
 export async function scheduleDailyReminder(time: string, texts: { title: string; body: string }): Promise<boolean> {
   const t = parseTime(time);
   if (!supported || !t) return false;
-  if (!(await ensurePermission())) return false;
+  // Never asks here (this runs on every start): the user granted it when turning the reminder on.
+  await prepareChannel();
+  if ((await permissionState()) !== 'granted') return false;
   await cancelDailyReminder();
   await Notifications.scheduleNotificationAsync({
     identifier: REMINDER_ID,

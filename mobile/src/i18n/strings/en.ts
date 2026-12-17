@@ -279,9 +279,7 @@ export const en = {
     premiumDiscover: 'Discover Premium',
     premiumManage: 'Manage subscription',
     premiumWebNote: 'A subscription taken out on 4mytarot.com is managed in your account on the website.',
-    restore: 'Restore purchases',
     deleteInfo: 'How to delete your account and data',
-    permissionChecking: 'Checking notification permission …',
   },
   paywall: {
     title: 'Premium',

@@ -276,9 +276,7 @@ export const de: Strings = {
     premiumDiscover: 'Premium entdecken',
     premiumManage: 'Abo verwalten',
     premiumWebNote: 'Ein auf 4mytarot.com abgeschlossenes Abo verwaltest du in deinem Konto auf der Website.',
-    restore: 'Käufe wiederherstellen',
     deleteInfo: 'So löschst du dein Konto und deine Daten',
-    permissionChecking: 'Mitteilungsberechtigung wird geprüft …',
   },
   paywall: {
     title: 'Premium',

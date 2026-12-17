@@ -5,8 +5,8 @@ import * as Notifications from 'expo-notifications';
 import { DarkTheme, router, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { useEffect } from 'react';
-import { Platform } from 'react-native';
+import { useEffect, useState } from 'react';
+import { AppState, Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { PURCHASES_ENABLED } from '@/config';
@@ -116,11 +116,21 @@ function useNotificationLinks(enabled: boolean) {
 /**
  * Keeps the daily reminder at the chosen time and in the UI language: registered with the
  * server when signed in (it pushes at that time), else scheduled locally (offline, no account).
+ * Never asks for permission (that happens only when the user turns the reminder on); without
+ * it, nothing is scheduled and the server is told the device has no reminder.
  */
 function useReminderSync(enabled: boolean) {
   const { settings, lang, t } = useSettings();
   const { status } = useAuth();
   const time = settings.reminderTime;
+  // Back from the system settings (permission may have changed): sync again.
+  const [resumed, setResumed] = useState(0);
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (state) => {
+      if (state === 'active') setResumed((n) => n + 1);
+    });
+    return () => sub.remove();
+  }, []);
   useEffect(() => {
     if (!enabled || Platform.OS === 'web') return;
     (async () => {
@@ -129,7 +139,7 @@ function useReminderSync(enabled: boolean) {
       if (time && !byServer) await scheduleDailyReminder(time, { title: t('settings.notificationTitle'), body: t('settings.notificationBody') });
       else await cancelDailyReminder();
     })().catch(() => undefined);
-  }, [enabled, time, lang, status, t]);
+  }, [enabled, time, lang, status, t, resumed]);
 }
 
 /**

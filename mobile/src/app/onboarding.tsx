@@ -1,14 +1,16 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { Linking, Platform, StyleSheet, View } from 'react-native';
 
 import { LANGS } from '@/content/types';
 import { LANGUAGE_NAMES } from '@/i18n/translate';
 import { DEFAULT_REMINDER_TIME, shiftTime } from '@/notifications/links';
+import { ensurePermission } from '@/notifications/reminder';
 import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
+import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
 import { CardImage } from '@/ui/TarotCard';
@@ -23,10 +25,22 @@ export default function Onboarding() {
   const { lang, t, update } = useSettings();
   const [step, setStep] = useState(0);
   const [time, setTime] = useState(DEFAULT_REMINDER_TIME);
+  const [denied, setDenied] = useState(false);
+  const [asking, setAsking] = useState(false);
 
   const finish = async (reminderTime: string | null) => {
     await update({ onboarded: true, reminderTime });
     router.replace('/');
+  };
+
+  // The system asks for notification permission only here, when the user chose a reminder.
+  const remind = async () => {
+    if (Platform.OS === 'web') return finish(time);
+    setAsking(true);
+    const granted = await ensurePermission().catch(() => false);
+    setAsking(false);
+    if (granted) await finish(time);
+    else setDenied(true);
   };
 
   return (
@@ -38,8 +52,17 @@ export default function Onboarding() {
           {step === 2 && <Button label={t('onboarding.accept')} onPress={() => setStep(3)} />}
           {step === 3 && (
             <>
-              <Button label={t('onboarding.reminderAt', { time })} onPress={() => finish(time)} />
-              <Button kind="ghost" label={t('onboarding.notNow')} onPress={() => finish(null)} />
+              {denied ? (
+                <>
+                  <Button kind="secondary" label={t('settings.openSystemSettings')} onPress={() => Linking.openSettings()} />
+                  <Button label={t('common.continue')} onPress={() => finish(null)} />
+                </>
+              ) : (
+                <>
+                  <Button label={t('onboarding.reminderAt', { time })} busy={asking} onPress={remind} />
+                  <Button kind="ghost" label={t('onboarding.notNow')} onPress={() => finish(null)} />
+                </>
+              )}
             </>
           )}
         </View>
@@ -101,6 +124,7 @@ export default function Onboarding() {
             laterLabel={t('settings.later')}
             onChange={(delta) => setTime((v) => shiftTime(v, delta))}
           />
+          {denied && <Notice tone="error" text={t('onboarding.reminderDenied')} />}
         </>
       )}
     </Screen>
