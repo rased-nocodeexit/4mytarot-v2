@@ -40,7 +40,7 @@ Device frames are optional. Recommended layout: dark "Noir & Or" background from
 | 5 | **Personal interpretation** | Signed in with the demo account, after "Get personal interpretation" | Interpretation text, the reflection question, the disclaimer line under the reading |
 | 6 | **Journal** | Journal tab with 6–10 saved readings (demo account) | Mood chips (calm, hopeful …), a note, the "Recurring cards" row |
 | 7 | **Spreads list** | Spreads tab, "All" | Free spreads and spreads with the **Premium** badge (Celtic Cross, Horseshoe, Decision Mirror). Apple 2.3.2: screenshots must show clearly which items need a purchase, so the badge must stay readable. |
-| 8 | **Settings → Daily reminder** | Settings tab, reminder on, time set | The reminder switch and time, ideally with the notification banner composited on top |
+| 8 | **Settings → Daily reminder** | Settings (account button at the top right), reminder on, time set | The reminder switch and time, ideally with the notification banner composited on top |
 
 The paywall itself is not shown; showing a price would date the screenshots and differ per country.
 
