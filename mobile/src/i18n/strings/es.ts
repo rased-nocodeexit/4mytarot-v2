@@ -217,6 +217,7 @@ export const es: Strings = {
     signOut: 'Cerrar sesión',
     deleteTitle: 'Eliminar cuenta',
     deleteText: 'Esto elimina de forma permanente tu cuenta, tus tiradas guardadas y tu diario. Una suscripción contratada en la web se cancela.',
+    deleteStoreNote: '¿Te suscribiste en App Store o Google Play? Cancela primero la suscripción allí: eliminar tu cuenta no detiene los cobros de la tienda.',
     deletePassword: 'Confirma con tu contraseña',
     deleteButton: 'Eliminar mi cuenta para siempre',
     deleteFinalTitle: '¿Seguro que quieres continuar?',

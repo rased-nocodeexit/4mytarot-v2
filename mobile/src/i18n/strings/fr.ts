@@ -217,6 +217,7 @@ export const fr: Strings = {
     signOut: 'Se déconnecter',
     deleteTitle: 'Supprimer le compte',
     deleteText: 'Cela supprime définitivement ton compte, tes tirages enregistrés et ton journal. Un abonnement souscrit sur le site est résilié.',
+    deleteStoreNote: 'Tu t’es abonné(e) via l’App Store ou Google Play ? Résilie d’abord l’abonnement là-bas : supprimer ton compte n’arrête pas la facturation par le store.',
     deletePassword: 'Confirme avec ton mot de passe',
     deleteButton: 'Supprimer définitivement mon compte',
     deleteFinalTitle: 'Vraiment supprimer ?',

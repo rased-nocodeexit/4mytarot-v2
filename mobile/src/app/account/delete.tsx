@@ -19,7 +19,7 @@ const STORE_NAMES = { app_store: 'App Store', play_store: 'Google Play' } as con
  */
 export default function DeleteAccount() {
   const t = useT();
-  const { status, user, deleteAccount } = useAuth();
+  const { status, user, entitlements, deleteAccount } = useAuth();
   const [password, setPassword] = useState('');
   const [confirming, setConfirming] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -62,6 +62,8 @@ export default function DeleteAccount() {
   return (
     <Screen underHeader>
       <AppText>{t('account.deleteText')}</AppText>
+      {/* Before deleting (Apple): billing of a store subscription goes on until it is cancelled in the store. */}
+      {entitlements?.subscription && <Notice text={t('account.deleteStoreNote')} />}
       {needsPassword && (
         <Field
           label={t('account.deletePassword')}

@@ -217,6 +217,7 @@ export const tr: Strings = {
     signOut: 'Çıkış yap',
     deleteTitle: 'Hesabı sil',
     deleteText: 'Bu işlem hesabını, kayıtlı açılımlarını ve günlüğünü kalıcı olarak siler. Web sitesinde alınmış bir abonelik iptal edilir.',
+    deleteStoreNote: 'App Store veya Google Play üzerinden abone oldun mu? Lütfen önce aboneliği orada iptal et: hesabını silmek mağazanın ücret almasını durdurmaz.',
     deletePassword: 'Şifrenle onayla',
     deleteButton: 'Hesabımı kalıcı olarak sil',
     deleteFinalTitle: 'Emin misin?',

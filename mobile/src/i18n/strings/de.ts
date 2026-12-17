@@ -217,6 +217,7 @@ export const de: Strings = {
     signOut: 'Abmelden',
     deleteTitle: 'Konto löschen',
     deleteText: 'Damit werden dein Konto, deine gespeicherten Legungen und dein Tagebuch endgültig gelöscht. Ein auf der Website abgeschlossenes Abo wird gekündigt.',
+    deleteStoreNote: 'Du hast im App Store oder bei Google Play abonniert? Bitte kündige das Abo zuerst dort: Das Löschen deines Kontos beendet die Abrechnung durch den Store nicht.',
     deletePassword: 'Mit deinem Passwort bestätigen',
     deleteButton: 'Mein Konto endgültig löschen',
     deleteFinalTitle: 'Bist du sicher?',

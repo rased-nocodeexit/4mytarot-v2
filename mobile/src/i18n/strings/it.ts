@@ -217,6 +217,7 @@ export const it: Strings = {
     signOut: 'Esci',
     deleteTitle: 'Elimina account',
     deleteText: 'In questo modo eliminerai definitivamente il tuo account, le stese salvate e il tuo diario. Un abbonamento sottoscritto sul sito viene disdetto.',
+    deleteStoreNote: 'Hai un abbonamento tramite App Store o Google Play? Disdicilo prima lì: eliminare l’account non interrompe gli addebiti dello store.',
     deletePassword: 'Conferma con la tua password',
     deleteButton: 'Elimina definitivamente il mio account',
     deleteFinalTitle: 'Vuoi davvero procedere?',

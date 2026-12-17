@@ -220,6 +220,7 @@ export const en = {
     signOut: 'Sign out',
     deleteTitle: 'Delete account',
     deleteText: 'This permanently deletes your account, your saved readings and your journal. A subscription purchased on the website is cancelled.',
+    deleteStoreNote: 'Subscribed in the App Store or on Google Play? Please cancel the subscription there first: deleting your account does not stop the store from billing you.',
     deletePassword: 'Confirm with your password',
     deleteButton: 'Delete my account permanently',
     deleteFinalTitle: 'Are you sure?',
