@@ -96,6 +96,14 @@ export async function loadCombinations(locale: Locale): Promise<CardWithCombinat
 
 // ---- Guide long-form FAQ ------------------------------------------------------------
 
+/**
+ * v1 gave the beginner guide five more questions (translation keys <key>.q / <key>.a). They
+ * follow the long-form FAQ, which is the last section of every language's text.
+ */
+export const GUIDE_EXTRA_FAQ: Record<string, string[]> = {
+  'tarot-fuer-anfaenger': ['interpret', 'deck', 'reversed', 'daily', 'online'].map((id) => `guide.article.beginners.faq.${id}`),
+}
+
 /** The heading every guide in content/guides uses for its FAQ block. */
 const FAQ_HEADINGS: Record<Locale, string> = {
   de: 'häufige fragen',

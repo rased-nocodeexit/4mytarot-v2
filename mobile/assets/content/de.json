@@ -1,5 +1,5 @@
 {
-  "version": "8a12a6860efbc30c",
+  "version": "839fb29a7e63dd9e",
   "schema": 1,
   "lang": "de",
   "cards": [
@@ -2370,7 +2370,69 @@
           "label": "Zukunft",
           "description": "Wohin sich die Energie bewegt"
         }
-      ]
+      ],
+      "detail": {
+        "title": "3-Karten-Legung: Vergangenheit, Gegenwart, Zukunft",
+        "bestFor": "Schneller Überblick, Einstieg, klare Fragen",
+        "purpose": "Die 3-Karten-Legung ist das klassische Einstiegs-Legesystem. Drei Karten zeigen den Bogen deines Themas: was dich hierher geführt hat, wo du jetzt stehst und wohin sich die Energie bewegt. Sie ist schnell gelegt, leicht zu lesen und trotzdem erstaunlich aufschlussreich.",
+        "whenToUse": [
+          "Du legst zum ersten Mal Tarot oder hast wenig Zeit.",
+          "Du hast eine klare, überschaubare Frage.",
+          "Du möchtest sehen, wie sich ein Thema entwickelt hat.",
+          "Du suchst einen Impuls für den Tag oder die Woche."
+        ],
+        "notFor": "Geht es um eine Beziehung zwischen zwei Menschen, zeigt das Liebeskreuz beide Seiten. Für verwickelte Situationen mit vielen Einflüssen bietet das Keltische Kreuz mehr Blickwinkel.",
+        "questions": [
+          "Was hilft mir, mit der aktuellen Situation im Job gelassener umzugehen?",
+          "Worauf darf ich in dieser Woche achten?",
+          "Wie hat sich meine Freundschaft zu … entwickelt?",
+          "Was brauche ich gerade, um wieder Klarheit zu finden?"
+        ],
+        "example": {
+          "question": "Wie kann ich mit meinem Wunsch nach beruflicher Veränderung umgehen?",
+          "steps": [
+            "Welche Erfahrungen, Erwartungen oder Entscheidungen haben den Wunsch nach Veränderung entstehen lassen?",
+            "Wie fühlt sich deine Lage heute an – was gibt dir Kraft, was zehrt an dir?",
+            "In welche Richtung zeigt die Entwicklung, wenn du so weitermachst wie bisher – und gefällt dir diese Richtung?"
+          ]
+        },
+        "background": null,
+        "tips": null,
+        "faq": [],
+        "situation": null
+      },
+      "diagram": {
+        "width": 100,
+        "height": 44,
+        "card": 20,
+        "slots": [
+          {
+            "x": 26,
+            "y": 22,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 22,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 22,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
     },
     {
       "id": "fourElements",
@@ -2400,7 +2462,118 @@
           "label": "Erde",
           "description": "Dein Alltag, deine Arbeit, dein Körpergefühl und deine Sicherheit. Hier geht es darum, was dich erdet und was konkret zu tun ist."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Vier-Elemente-Legung: Tarot für Feuer, Wasser, Luft und Erde",
+        "bestFor": "Innere Balance, Energiecheck, Lebensbereiche",
+        "purpose": "Die Vier-Elemente-Legung ist ein Energiecheck in vier Karten. Feuer steht für deinen Antrieb, Wasser für deine Gefühle, Luft für deine Gedanken und Erde für deinen Alltag und deine Sicherheit. Zusammen zeigen sie, wo du gerade in Balance bist und welcher Bereich zu kurz kommt. Die Vier Elemente Tarot Legung braucht keine komplizierte Frage: Oft genügt „Wie geht es mir gerade wirklich?“. Sie ist kostenlos und ohne Anmeldung verfügbar.",
+        "whenToUse": [
+          "Du fühlst dich aus dem Gleichgewicht, kannst aber nicht genau sagen, woran es liegt.",
+          "Du möchtest regelmäßig, etwa zum Monatsanfang, eine kurze Bestandsaufnahme machen.",
+          "Du merkst, dass du viel nachdenkst, aber wenig umsetzt – oder umgekehrt.",
+          "Du willst nach einer anstrengenden Phase herausfinden, was dir jetzt Kraft gibt.",
+          "Du suchst einen ruhigen Einstieg ins Tarot, auch ohne konkrete Frage."
+        ],
+        "notFor": "Hast du eine klare Frage mit Verlauf, zeigt die 3-Karten-Legung die Entwicklung deutlicher. Geht es um einen bestimmten Menschen, passt das Liebeskreuz. Und wenn du deine Balance nicht nach Elementen, sondern nach Lebensthemen von Sicherheit bis Sinn ordnen möchtest, geht die Chakra-Legung mit sieben Karten mehr in die Tiefe.",
+        "questions": [
+          "Wo bin ich gerade im Gleichgewicht, und wo fehlt mir etwas?",
+          "Welches Element kommt in meinem Alltag zu kurz?",
+          "Was gibt mir in dieser anstrengenden Phase Kraft?",
+          "Wie bringe ich Kopf und Bauch bei meinem Vorhaben besser zusammen?",
+          "Was brauche ich, um nach dem Urlaub gut in den Alltag zurückzufinden?",
+          "Wie kann ich mehr Leichtigkeit in meine Woche bringen?"
+        ],
+        "example": {
+          "question": "Warum fühle ich mich trotz voller Tage so leer?",
+          "steps": [
+            "Wofür brennst du in deinen vollen Tagen eigentlich noch? Prüfe, ob die Karte von echter Begeisterung erzählt oder von Energie, die nur noch aus Pflichtgefühl kommt.",
+            "Welche Gefühle haben in deinem Kalender keinen Platz? Frag dich, wem oder was du zuletzt wirklich nahe warst.",
+            "Welche Gedanken kreisen am häufigsten in deinem Kopf? Achte darauf, ob die Karte Klarheit bringt oder eher auf Grübeln und innere Antreiber hinweist.",
+            "Was ist ganz konkret zu tun, damit deine Tage dich wieder tragen? Vielleicht ist die Antwort weniger, nicht mehr."
+          ]
+        },
+        "background": {
+          "title": "Woher die Vier-Elemente-Legung kommt",
+          "paragraphs": [
+            "Die Lehre von den vier Elementen ist viel älter als das Tarot. Schon antike Philosophen beschrieben die Welt als Zusammenspiel von Feuer, Wasser, Luft und Erde, und die Astrologie ordnet bis heute jedem Tierkreiszeichen eines dieser Elemente zu. Im modernen Tarot sind die Elemente mit den vier Farben der Kleinen Arkana verbunden: Stäbe mit Feuer, Kelche mit Wasser, Schwerter mit Luft und Münzen mit Erde. Diese Zuordnung ist heute in den meisten Decks und Büchern üblich, auch wenn einzelne Traditionen Stäbe und Schwerter anders verteilen.",
+            "Die Vier-Elemente-Legung baut direkt auf dieser Verbindung auf. Sie ist eine einfache Legung der modernen Tarot-Praxis: vier Karten, eine für jedes Element, oft wie eine Raute gelegt, mit dem Feuer oben und der Erde unten. Jede Position fragt nach einem Bereich deines Lebens – Antrieb, Gefühl, Denken, Alltag –, und die Karte, die dort liegt, beschreibt, wie es in diesem Bereich gerade aussieht.",
+            "Gelesen wird die Legung zuerst Karte für Karte, dann als Ganzes. Spannend wird es, wenn die Farbe einer Karte zu ihrer Position passt oder ihr widerspricht: Ein Kelch auf der Feuer-Position kann zeigen, dass dein Antrieb gerade aus Gefühlen kommt, ein Schwert auf der Erde, dass du dein Leben eher durchdenkst als lebst. Achte auch darauf, welche Karte dich am meisten anspricht und welche du am liebsten übergehen würdest. Das Element, das sich am schwächsten anfühlt, ist meist der Bereich, in dem ein kleiner Schritt am meisten verändert."
+          ]
+        },
+        "tips": {
+          "title": "Tipps zum Lesen der Vier-Elemente-Legung",
+          "items": [
+            "Achte auf die Farben: Liegt eine Karte auf „ihrem“ Element, etwa ein Kelch auf Wasser, wirkt dieser Bereich oft besonders deutlich. Fremde Farben zeigen, was sich gerade mischt.",
+            "Zähle die Großen Arkana. Liegen zwei oder mehr in der Legung, berührt dein Thema mehr als nur die Tagesform.",
+            "Lies Feuer und Wasser sowie Luft und Erde als Paare: Antrieb und Gefühl, Denken und Tun. Wo ein Paar auseinanderdriftet, entsteht häufig die Unruhe.",
+            "Schreib für das schwächste Element einen einzigen, kleinen Schritt auf, den du in dieser Woche gehen kannst.",
+            "Wiederhole die Legung nach einigen Wochen und vergleiche: So siehst du, ob sich deine Balance verschoben hat."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Welche Tarotfarbe gehört zu welchem Element?",
+            "answer": "In der heute verbreiteten Zuordnung stehen die Stäbe für Feuer, die Kelche für Wasser, die Schwerter für Luft und die Münzen für Erde. In der Vier-Elemente-Legung kannst du diese Verbindung nutzen: Passt die Farbe einer Karte zu ihrer Position, wirkt das Element klar und ungebrochen. Liegt eine andere Farbe dort, zeigt sie, welche Kraft diesen Bereich gerade färbt."
+          },
+          {
+            "question": "Brauche ich für die Vier Elemente Tarot Legung eine konkrete Frage?",
+            "answer": "Nein. Die Legung funktioniert gut als offene Bestandsaufnahme, etwa mit dem Satz „Wie geht es mir gerade in allen vier Bereichen?“. Wenn du ein Thema hast, kannst du es trotzdem einbringen: Dann zeigen die vier Karten, wie Antrieb, Gefühl, Denken und Alltag in genau dieser Situation zusammenspielen."
+          },
+          {
+            "question": "Was bedeutet es, wenn ein Element schwierig aussieht?",
+            "answer": "Eine herausfordernde Karte auf einer Position heißt nicht, dass in diesem Bereich etwas schiefläuft. Sie zeigt, wo gerade Spannung liegt oder Aufmerksamkeit fehlt. Frag dich, was dieser Bereich von dir braucht, und such einen kleinen Ausgleich, statt alles auf einmal ändern zu wollen. Oft hilft dir dabei die Karte des Elements, das sich am stärksten anfühlt."
+          },
+          {
+            "question": "Wie unterscheidet sich die Vier-Elemente-Legung von der Chakra-Legung?",
+            "answer": "Beide betrachten deine Balance, aber aus verschiedenen Blickwinkeln. Die Vier-Elemente-Legung ist kompakt und ordnet dein Leben nach Antrieb, Gefühl, Denken und Alltag. Die Chakra-Legung nimmt sich sieben Themen vor, von Sicherheit über Selbstwert bis zum Sinn, und ist damit ausführlicher. Für einen schnellen Check eignen sich die Elemente, für eine längere Reise durch deine Themen die Chakren."
+          },
+          {
+            "question": "Ist die Vier-Elemente-Legung kostenlos?",
+            "answer": "Ja. Du kannst die Legung in unserem Tarot-Tool kostenlos und ohne Anmeldung legen. Wähle dein Thema, formuliere deine Frage oder lass sie offen und zieh vier Karten. Danach liest du zu jeder Position eine Deutung, die Karte und Element zusammenbringt. Wenn du später mehr Tiefe suchst, findest du in Premium größere Legungen wie die Chakra-Legung."
+          }
+        ],
+        "situation": "Du fühlst dich aus dem Gleichgewicht und willst sehen, welcher Lebensbereich gerade zu kurz kommt."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 84,
+        "card": 16,
+        "slots": [
+          {
+            "x": 50,
+            "y": 14,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 26,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 70,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "grid4"
     },
     {
       "id": "dreamInterpretation",
@@ -2426,7 +2599,109 @@
           "label": "Bezug zum Alltag",
           "description": "Wo das Thema des Traums in deinem wachen Leben auftaucht. Die Karte gibt dir einen Impuls, wie du damit umgehen kannst."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Traumdeutung mit Tarot: Träume deuten mit 3 Karten",
+        "bestFor": "Eindrückliche oder wiederkehrende Träume verstehen",
+        "purpose": "Manche Träume lassen dich nicht los. Die Traumdeutung mit Tarot gibt dir drei Karten, um so einen Traum zu sortieren: Die erste fasst seine Botschaft in ein Bild, die zweite zeigt das Gefühl, das darunter liegt, und die dritte fragt, wo das Thema in deinem wachen Leben auftaucht. Die Karten erklären deinen Traum nicht von außen. Sie helfen dir, deine eigenen Bilder zu lesen. Die Legung ist kostenlos und ohne Anmeldung verfügbar.",
+        "whenToUse": [
+          "Ein Traum beschäftigt dich noch Stunden oder Tage später.",
+          "Du träumst immer wieder dasselbe Motiv oder von demselben Ort.",
+          "Du bist mit einem starken Gefühl aufgewacht und weißt nicht, woher es kommt.",
+          "Du führst ein Traumtagebuch und möchtest einzelne Träume vertiefen.",
+          "Ein Traum hat dir etwas gezeigt, das du tagsüber gern übersiehst."
+        ],
+        "notFor": "Für allgemeine Fragen ohne Traum ist die 3-Karten-Legung die bessere Wahl. Wenn dein Traum ein altes, schmerzliches Muster berührt, lohnt sich die Schattenarbeit-Legung mit fünf Karten. Albträume, die dich über lange Zeit belasten oder dir den Schlaf rauben, gehören in ein Gespräch mit einer Fachperson und nicht allein in eine Legung.",
+        "questions": [
+          "Was will mir der Traum von letzter Nacht sagen?",
+          "Welches Gefühl steckt hinter meinem wiederkehrenden Traum vom Zuspätkommen?",
+          "Warum taucht mein altes Elternhaus immer wieder in meinen Träumen auf?",
+          "Was hat der Traum von der Prüfung mit meiner jetzigen Lage zu tun?",
+          "Welche Seite von mir zeigt sich in der fremden Person aus meinem Traum?",
+          "Wie kann ich mit der Stimmung umgehen, mit der ich heute aufgewacht bin?"
+        ],
+        "example": {
+          "question": "Was will mir mein wiederkehrender Traum sagen, in dem ich einen Zug verpasse?",
+          "steps": [
+            "Welche Überschrift gibt die Karte deinem Traum? Vergleiche ihr Bild mit dem verpassten Zug: Geht es um Tempo, um Anschluss oder um eine Gelegenheit?",
+            "Welches Gefühl liegt unter der Hektik des Traums – Angst, etwas zu versäumen, heimliche Erleichterung oder vielleicht Trotz? Lass dir von der Karte helfen, es zu benennen.",
+            "Wo fühlst du dich im Alltag gerade so, als würdest du hinterherlaufen? Die Karte gibt dir einen Impuls, wie du diesem Gefühl tagsüber begegnen kannst."
+          ]
+        },
+        "background": {
+          "title": "Wie Tarot und Traumdeutung zusammenpassen",
+          "paragraphs": [
+            "Träume und Tarot sprechen eine ähnliche Sprache: Beide arbeiten mit Bildern, Symbolen und Stimmungen statt mit klaren Sätzen. Deshalb nutzen viele Menschen ihre Karten, um Träume besser zu verstehen. Die Traumdeutung mit Tarot ist dabei keine alte Überlieferung, sondern eine Methode der heutigen Tarot-Praxis, die an das Führen eines Traumtagebuchs anknüpft. Die Karten liefern keine feste Übersetzung nach dem Muster „Wasser bedeutet immer …“, sondern zusätzliche Bilder, an denen du deine eigenen Eindrücke prüfen kannst.",
+            "Die Legung besteht aus drei Karten in einem flachen Bogen. Die Botschaft des Traums steht am Anfang und gibt dem Geträumten eine Überschrift. Das verborgene Gefühl in der Mitte zeigt, was unter der Handlung liegt, und ist oft die wichtigste Karte der Legung. Der Bezug zum Alltag am Ende schlägt die Brücke zu deinem wachen Leben und lädt dich ein, das Thema tagsüber bewusst anzuschauen.",
+            "Am besten liest du die Legung, solange der Traum noch frisch ist. Schreib ihn zuerst in ein paar Sätzen auf, mit allen Details, die dir einfallen, und zieh erst dann die Karten. Lies jede Karte zunächst für sich und vergleiche dann: Wo erinnert ein Kartenbild an ein Traumbild? Wo stimmt die Stimmung der Karte mit deinem Gefühl beim Aufwachen überein? Deine eigenen Assoziationen haben dabei immer Vorrang vor jeder Lehrbuchbedeutung, denn niemand kennt die Sprache deiner Träume so gut wie du."
+          ]
+        },
+        "tips": {
+          "title": "Tipps für die Traumdeutung mit Tarot",
+          "items": [
+            "Leg Notizbuch und Stift neben das Bett und schreib den Traum direkt nach dem Aufwachen auf, bevor du die Karten ziehst.",
+            "Formuliere deine Frage mit einem konkreten Traumbild, etwa „Was bedeutet der verschlossene Raum in meinem Traum?“, statt nur „Was bedeutet mein Traum?“.",
+            "Achte auf Kelche: Sie stehen für Gefühle und das Unbewusste. Liegen mehrere in der Legung, verarbeitet dein Traum vermutlich vor allem etwas Emotionales.",
+            "Nimm Kartenbilder ruhig wörtlich: Erinnert ein Motiv direkt an deinen Traum, etwa Wasser, ein Turm oder ein Weg, schenk dieser Verbindung besondere Aufmerksamkeit.",
+            "Bei wiederkehrenden Träumen lohnt es sich, die Legungen zu sammeln und nach einigen Wochen nebeneinanderzulegen."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Kann man Träume mit Tarot wirklich deuten?",
+            "answer": "Tarot erklärt Träume nicht im Sinne einer festen Wahrheit. Die Karten geben dir aber neue Bilder und Fragen, mit denen du deine eigene Deutung findest. Träume deuten mit Tarot heißt also: Du nutzt die Symbolik der Karten als Spiegel für die Symbolik deines Traums. Die Antwort entsteht in dir, die Karten helfen dir nur, sie in Worte zu fassen."
+          },
+          {
+            "question": "Wann ist der beste Zeitpunkt für die Legung?",
+            "answer": "Möglichst bald nach dem Aufwachen, solange Bilder und Gefühle noch lebendig sind. Wenn das morgens nicht klappt, schreib den Traum zumindest auf und leg die Karten später in Ruhe. Bei wiederkehrenden Träumen kannst du auch warten, bis der Traum das nächste Mal auftaucht, und die Legung dann mit frischen Eindrücken machen."
+          },
+          {
+            "question": "Was mache ich, wenn ich mich nur an Bruchstücke erinnere?",
+            "answer": "Das reicht völlig. Oft bleibt nur ein Bild, ein Ort oder ein Gefühl hängen, und genau das kannst du zur Frage machen. Die Karte auf der Position „Verborgenes Gefühl“ ist dann besonders hilfreich, weil sie nicht von der Handlung abhängt. Manchmal tauchen beim Betrachten der Karten sogar weitere Erinnerungen an den Traum auf."
+          },
+          {
+            "question": "Eignet sich die Legung auch für Albträume?",
+            "answer": "Für einzelne Albträume, die dich beschäftigen, kann die Legung hilfreich sein, weil sie den Blick vom Schrecken auf das Gefühl dahinter lenkt. Geh dabei behutsam vor und lies die Karten erst, wenn du dich wieder sicher und wach fühlst. Wenn Albträume dich über längere Zeit belasten, sprich bitte mit einer Fachperson darüber."
+          },
+          {
+            "question": "Ist die Traumdeutung mit Tarot kostenlos?",
+            "answer": "Ja. Die Legung ist in unserem Tarot-Tool kostenlos und ohne Anmeldung verfügbar. Du beschreibst kurz deinen Traum oder stellst eine Frage dazu, ziehst drei Karten und bekommst zu jeder Position eine Deutung. So kannst du einen besonderen Traum festhalten und verstehen, ohne ein Konto anlegen zu müssen."
+          }
+        ],
+        "situation": "Ein Traum lässt dich nicht los und du möchtest verstehen, was er mit deinem Leben zu tun hat."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 50,
+        "card": 18,
+        "slots": [
+          {
+            "x": 26,
+            "y": 28,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 22,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 28,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
     },
     {
       "id": "loveCross",
@@ -2459,7 +2734,87 @@
           "label": "Ausgang",
           "description": "Mögliche Entwicklung"
         }
-      ]
+      ],
+      "detail": {
+        "title": "Liebeskreuz: das Tarot-Legesystem für Beziehungen",
+        "bestFor": "Beziehungen, Dating, Verbindung zu einem Menschen",
+        "purpose": "Das Liebeskreuz richtet den Blick auf eine Verbindung zwischen zwei Menschen. Es zeigt deine Seite, die Energie deines Gegenübers, was euch verbindet, was zwischen euch steht und wohin sich die Beziehung entwickeln kann. Es eignet sich für Partnerschaften genauso wie für ein Kennenlernen, eine Freundschaft oder eine Familienbeziehung.",
+        "whenToUse": [
+          "Du möchtest eine Partnerschaft oder ein Kennenlernen besser verstehen.",
+          "Ihr steckt in einem wiederkehrenden Konflikt.",
+          "Du fragst dich, was eine Verbindung trägt – und was sie belastet.",
+          "Du willst deine eigene Rolle in einer Beziehung reflektieren."
+        ],
+        "notFor": "Für Fragen, die nur dich betreffen (etwa Selbstliebe oder berufliche Entscheidungen), eignen sich die 3-Karten-Legung oder der Entscheidungs-Spiegel besser. Das Liebeskreuz liest keine Gedanken: Die Position deines Gegenübers zeigt eine Energie, keine Gewissheit über seine Gefühle.",
+        "questions": [
+          "Was braucht unsere Beziehung gerade, um wieder näher zusammenzufinden?",
+          "Wie kann ich die Verbindung zu der Person, die ich kennengelernt habe, besser verstehen?",
+          "Was steht zwischen mir und meiner Schwester – und was verbindet uns trotzdem?",
+          "Welche Rolle spiele ich in unseren wiederkehrenden Streits?"
+        ],
+        "example": {
+          "question": "Was braucht unsere Beziehung, damit wir uns wieder näher fühlen?",
+          "steps": [
+            "Wie stehst du selbst gerade in der Beziehung – was fühlst du, was wünschst du dir?",
+            "Welche Energie bringt dein Gegenüber mit? Lies die Karte als Einladung zum Perspektivwechsel, nicht als Urteil.",
+            "Was trägt euch: gemeinsame Werte, Erinnerungen, Gewohnheiten?",
+            "Was gilt es zu überwinden – und welcher Teil davon liegt bei dir?",
+            "Wohin kann sich die Verbindung entwickeln, wenn ihr mit dem arbeitet, was die anderen Karten zeigen?"
+          ]
+        },
+        "background": null,
+        "tips": null,
+        "faq": [],
+        "situation": null
+      },
+      "diagram": {
+        "width": 100,
+        "height": 84,
+        "card": 16,
+        "slots": [
+          {
+            "x": 31,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 69,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 69,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 15,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
     },
     {
       "id": "celticCross",
@@ -2493,7 +2848,87 @@
           "label": "Potenzial",
           "description": "Mögliche Zukunft"
         }
-      ]
+      ],
+      "detail": {
+        "title": "Keltisches Kreuz mit 5 Karten: kompakt und tief",
+        "bestFor": "Komplexe Situationen, Ursachen und Hindernisse",
+        "purpose": "Das Keltische Kreuz in der Fünf-Karten-Form ist die kompakte Version des bekanntesten Tarot-Legesystems. Im Zentrum liegt deine Situation, gekreuzt vom Hindernis. Darum herum zeigen Fundament, nahe Vergangenheit und Potenzial, worauf die Lage beruht, was zuletzt gewirkt hat und welche Möglichkeit in ihr steckt.",
+        "whenToUse": [
+          "Eine Situation fühlt sich festgefahren an und du willst verstehen, warum.",
+          "Du möchtest Ursachen und Hintergründe sehen, nicht nur eine Richtung.",
+          "Du hast eine vielschichtige Frage, aber nicht die Zeit für zehn Karten.",
+          "Du willst wissen, was dich gerade am meisten bremst."
+        ],
+        "notFor": "Für schnelle Tagesimpulse ist die 3-Karten-Legung leichter. Wenn du auch dein Umfeld, deine Haltung sowie Hoffnungen und Ängste einbeziehen möchtest, wähle das Keltische Kreuz mit 10 Karten.",
+        "questions": [
+          "Warum komme ich bei meinem Projekt gerade nicht weiter?",
+          "Was steckt hinter der Unruhe, die ich in letzter Zeit spüre?",
+          "Was blockiert die Zusammenarbeit in meinem Team?",
+          "Welches Potenzial liegt in meiner aktuellen Lebensphase?"
+        ],
+        "example": {
+          "question": "Warum komme ich mit meinem Herzensprojekt nicht voran?",
+          "steps": [
+            "Wie würdest du deine Lage in einem Satz beschreiben – und was zeigt die Karte zusätzlich?",
+            "Was steht im Weg? Achte darauf, ob das Hindernis außen liegt oder in dir.",
+            "Worauf baut das Projekt auf: Motivation, Fähigkeiten, alte Überzeugungen?",
+            "Was hat in letzter Zeit Einfluss genommen und wirkt vielleicht noch nach?",
+            "Welche Möglichkeit steckt in der Situation, wenn du das Hindernis bewusst angehst?"
+          ]
+        },
+        "background": null,
+        "tips": null,
+        "faq": [],
+        "situation": null
+      },
+      "diagram": {
+        "width": 100,
+        "height": 84,
+        "card": 16,
+        "slots": [
+          {
+            "x": 56,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": -9
+          },
+          {
+            "x": 56,
+            "y": 42,
+            "rotation": 90,
+            "optional": false,
+            "labelDx": 8,
+            "labelDy": 0
+          },
+          {
+            "x": 56,
+            "y": 69,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 32,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 56,
+            "y": 15,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
     },
     {
       "id": "careerGuidance",
@@ -2527,7 +2962,127 @@
           "label": "Nächster Schritt",
           "description": "Ein konkreter Schritt, den du als Nächstes gehen kannst. Klein genug, um ihn bald umzusetzen."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Karriere-Legung: Tarot für Beruf und nächste Schritte",
+        "bestFor": "Berufliche Orientierung, Stärken, nächster Schritt",
+        "purpose": "Die Karriere-Legung richtet den Blick auf deine Arbeit und deinen beruflichen Weg. Fünf Karten zeigen, wo du gerade stehst, welche Stärken du mitbringst, was dich bremst, welche Chancen sich bieten und welcher nächste Schritt naheliegt. Tarot zur Karriere ersetzt keine Berufsberatung und keine finanzielle Planung. Die Legung hilft dir aber, deine Gedanken zu sortieren, bevor du ein wichtiges Gespräch führst, eine Bewerbung schreibst oder eine Weiterbildung planst.",
+        "whenToUse": [
+          "Du fühlst dich in deinem Job festgefahren und weißt nicht, in welche Richtung es gehen soll.",
+          "Ein Mitarbeitergespräch oder eine Bewerbung steht an und du willst dich innerlich vorbereiten.",
+          "Du überlegst, dich weiterzubilden, und möchtest wissen, welche Fähigkeiten du ausbauen willst.",
+          "Du kehrst nach einer Pause, etwa nach der Elternzeit, in den Beruf zurück.",
+          "Du willst deine Stärken klarer sehen, weil du sie selbst oft unterschätzt."
+        ],
+        "notFor": "Stehst du zwischen zwei konkreten Jobangeboten, hilft der Entscheidungs-Spiegel gezielter beim Abwägen. Geht es vor allem um Spannungen mit Kolleginnen und Kollegen, zeigt die Hufeisen-Legung das Umfeld deutlicher. Für Fragen zu Gehalt, Verträgen oder den finanziellen Seiten einer Selbstständigkeit hol dir bitte fachkundigen Rat, etwa bei einer Beratungsstelle.",
+        "questions": [
+          "Was hilft mir, im Job wieder mehr Freude zu finden?",
+          "Welche meiner Stärken nutze ich beruflich noch zu wenig?",
+          "Was hält mich davon ab, mich auf die neue Stelle zu bewerben?",
+          "Wie kann ich mich gut auf das Gespräch mit meiner Vorgesetzten vorbereiten?",
+          "Welche Richtung passt zu mir, wenn ich nach der Elternzeit zurückkehre?",
+          "Wo liegen berufliche Chancen, die ich bisher übersehen habe?"
+        ],
+        "example": {
+          "question": "Wie finde ich nach acht Jahren im selben Job wieder eine Perspektive?",
+          "steps": [
+            "Mit welcher Stimmung denkst du an deine Arbeit? Vergleiche dein Gefühl mit dem Bild der Karte: Langeweile, Erschöpfung oder eher Unruhe vor einer Veränderung?",
+            "Was hast du in acht Jahren gelernt, das du selbst kaum noch bemerkst? Die Karte kann auf eine Fähigkeit zeigen, die andere längst an dir schätzen.",
+            "Was bremst dich: äußere Umstände wie starre Strukturen oder innere Zweifel wie die Sorge, noch einmal neu anzufangen?",
+            "Wo steht eine Tür offen, die du bisher übersehen hast, etwa ein neues Aufgabenfeld, ein Netzwerk oder ein Projekt im eigenen Haus?",
+            "Welcher konkrete Schritt ist klein genug, um ihn in den nächsten zwei Wochen zu gehen? Schreib ihn auf und gib ihm ein Datum."
+          ]
+        },
+        "background": {
+          "title": "Wie die Karriere-Legung aufgebaut ist",
+          "paragraphs": [
+            "Fragen zu Arbeit und Beruf gehören zu den häufigsten Themen beim Tarot. Die Karriere-Legung ist eine moderne Legung für genau diese Fragen: kein historisches System, sondern eine klare Struktur, wie sie auch in Coaching und Selbstreflexion üblich ist. Sie verbindet einen ehrlichen Blick auf die Gegenwart mit deinen Ressourcen, den Hindernissen und den Möglichkeiten, die sich gerade zeigen, und endet bei einem einzigen, umsetzbaren Schritt.",
+            "Die fünf Karten liegen wie eine ansteigende Treppe, und ihre Positionen folgen einer einfachen Logik. Deine berufliche Lage ist der Ausgangspunkt. Stärken und Hürden stehen sich gegenüber wie zwei Waagschalen: Was trägt dich, was hält dich auf? Die Chancen richten den Blick nach außen, auf Türen, die offen stehen. Der nächste Schritt auf der obersten Stufe fasst alles zusammen und fragt, was du konkret tun kannst. So bleibt die Legung nicht bei der Analyse stehen.",
+            "Beim Lesen lohnt es sich, auf die Farben zu achten. Münzen stehen im Tarot für das Greifbare, für Arbeit, Handwerk und Sicherheit, Stäbe für Antrieb, Ehrgeiz und Projekte. Schwerter zeigen Denken, Entscheidungen und manchmal Konflikte, Kelche die Frage, ob dich deine Arbeit innerlich erfüllt. Viele Kelche in einer Karriere-Legung können ein Hinweis sein, dass es dir weniger um Status als um Sinn geht. Lies den nächsten Schritt immer im Licht deiner Stärken, denn ein Schritt, der zu dem passt, was du gut kannst, fällt dir leichter."
+          ]
+        },
+        "tips": {
+          "title": "Tipps zum Lesen der Karriere-Legung",
+          "items": [
+            "Formuliere deine Frage offen und auf dich bezogen, etwa „Was hilft mir …?“ statt „Bekomme ich die Stelle?“. Die Karten zeigen Haltungen und Möglichkeiten, keine Zusagen.",
+            "Lies Stärken und Hürden als Paar: Oft ist eine Hürde die Kehrseite einer Stärke, etwa Gründlichkeit, die zu Perfektionismus wird.",
+            "Liegt auf der Position „Chancen“ eine Hofkarte, denk an konkrete Menschen: Wer könnte dir eine Tür öffnen oder einen Rat geben?",
+            "Mach den nächsten Schritt so konkret, dass er in deinen Kalender passt: eine E-Mail, ein Gespräch, eine Stunde Recherche.",
+            "Schau dir die Legung nach einem Monat noch einmal an und prüfe, welche Chance du genutzt hast und welche noch offen ist."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Kann Tarot mir sagen, ob ich den Job bekomme?",
+            "answer": "Nein. Tarot zur Karriere beantwortet keine Ja-Nein-Fragen und sagt keine Entscheidungen anderer voraus. Die Karriere-Legung zeigt dir stattdessen, mit welcher Haltung du in eine Bewerbung gehst, welche Stärken du betonen kannst und was dich vielleicht zurückhält. So kannst du dich gut vorbereiten, egal wie die Entscheidung am Ende ausfällt."
+          },
+          {
+            "question": "Wie formuliere ich eine gute Frage für eine Tarot-Legung zum Beruf?",
+            "answer": "Stell eine offene Frage, die bei dir bleibt, zum Beispiel „Was hilft mir, beruflich wieder mehr Freude zu finden?“ oder „Welche Richtung passt zu meinen Stärken?“. Vermeide Fragen, die nur ein Ja oder Nein zulassen oder sich um die Gedanken anderer drehen. Je klarer du dein Anliegen fasst, desto leichter findest du in den fünf Karten einen roten Faden."
+          },
+          {
+            "question": "Gibt die Karriere-Legung finanzielle Ratschläge?",
+            "answer": "Nein. Die Legung hilft dir, deine Wünsche, Stärken und Zweifel zu sortieren. Fragen zu Gehalt, Verträgen, Kündigungsfristen oder dem Schritt in die Selbstständigkeit brauchen fachkundigen Rat, etwa von einer Berufs-, Steuer- oder Rechtsberatung. Die Karten können dir helfen, solche Gespräche vorzubereiten, indem sie zeigen, was dir wirklich wichtig ist."
+          },
+          {
+            "question": "Was bedeuten viele Münzen in einer Legung zum Beruf?",
+            "answer": "Münzen stehen für das Konkrete: Arbeit, Handwerk, Sicherheit und das, was du aufbaust. Viele Münzen zeigen oft, dass es in deiner Frage um Stabilität, Verlässlichkeit oder den praktischen Rahmen deiner Arbeit geht. Achte darauf, auf welchen Positionen sie liegen: Bei den Stärken deuten sie auf Ausdauer und Sorgfalt, bei den Hürden vielleicht auf zu viel Sicherheitsdenken."
+          },
+          {
+            "question": "Ist die Karriere-Legung kostenlos?",
+            "answer": "Die Karriere-Legung gehört zu Premium. Du schaltest sie mit einer Einzel-Legung frei, etwa vor einem wichtigen Gespräch, oder nutzt sie mit dem Abo, wenn du deinen beruflichen Weg regelmäßig reflektieren möchtest. Für einen ersten Eindruck kannst du kostenlos die 3-Karten-Legung mit einer Frage zu deinem Job legen."
+          }
+        ],
+        "situation": "Es geht um deinen Beruf: wo du stehst, was du kannst und welcher Schritt jetzt sinnvoll ist."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 60,
+        "card": 14,
+        "slots": [
+          {
+            "x": 14,
+            "y": 44,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 32,
+            "y": 38,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 32,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 68,
+            "y": 26,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 86,
+            "y": 18,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
     },
     {
       "id": "shadowWork",
@@ -2560,7 +3115,127 @@
           "label": "Integration",
           "description": "Wie du diesen Teil annehmen kannst. Die Karte schlägt einen behutsamen nächsten Schritt vor, damit er zu dir gehören darf."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Schattenarbeit-Legung: Schattenarbeit mit Tarot in 5 Karten",
+        "bestFor": "Wiederkehrende Muster und abgelehnte Seiten verstehen",
+        "purpose": "Jeder Mensch hat Seiten, die er lieber nicht ansieht: Neid, Wut, Bedürftigkeit oder auch eine Stärke, die früher nicht erwünscht war. Die Schattenarbeit-Legung holt einen dieser Anteile behutsam ans Licht. Fünf Karten zeigen deinen Schatten, seinen Ursprung, was ihn heute auslöst, welche Gabe in ihm steckt und wie du ihn integrieren kannst. Schattenarbeit mit Tarot ist keine Therapie, sondern eine freundliche Selbstbefragung ohne Urteil.",
+        "whenToUse": [
+          "Du reagierst in bestimmten Situationen heftiger, als dir lieb ist, und willst verstehen, warum.",
+          "Ein Muster wiederholt sich, in Beziehungen, im Job oder in Freundschaften.",
+          "Dich stören an anderen Menschen Eigenschaften, die dich auffällig stark beschäftigen.",
+          "Du möchtest eine Seite an dir kennenlernen, die du bisher eher versteckt hast.",
+          "Du nimmst dir bewusst Zeit für eine ehrliche, ruhige Auseinandersetzung mit dir selbst."
+        ],
+        "notFor": "Wenn du gerade sehr erschöpft bist oder eine akute Krise durchlebst, ist nicht der richtige Moment für Schattenarbeit: Eine sanfte 3-Karten-Legung oder die Vier-Elemente-Legung tun dann besser. Tiefe Wunden und belastende Erfahrungen gehören in die Begleitung einer Therapeutin oder eines Therapeuten. Für Fragen zu einer konkreten Beziehung passt das Liebeskreuz besser.",
+        "questions": [
+          "Welcher Teil von mir meldet sich, wenn ich mich übergangen fühle?",
+          "Was verberge ich vor anderen, weil ich fürchte, nicht gemocht zu werden?",
+          "Warum ärgert mich die Selbstsicherheit meiner Kollegin so sehr?",
+          "Welche Stärke steckt in meiner Ungeduld?",
+          "Was hat mich früher geschützt und hält mich heute zurück?",
+          "Wie kann ich freundlicher mit meiner eigenen Eifersucht umgehen?"
+        ],
+        "example": {
+          "question": "Warum werde ich so wütend, wenn andere mich nicht ernst nehmen?",
+          "steps": [
+            "Welchen Teil von dir zeigt die Karte? Schau ihn neugierig an, ohne ihn sofort zu bewerten oder wegzuerklären.",
+            "Wann hast du zum ersten Mal erlebt, dass deine Stimme nicht zählte? Frag dich, wie dich deine Wut damals vielleicht geschützt hat.",
+            "In welchen Momenten und bei welchen Menschen kocht das Gefühl heute hoch? Achte darauf, was die Karte über das gemeinsame Muster verrät.",
+            "Welche Kraft steckt in deiner Wut, etwa Klarheit, Gerechtigkeitssinn oder die Fähigkeit, für dich einzustehen?",
+            "Welcher kleine, behutsame Schritt hilft dir, diese Kraft bewusst zu nutzen, statt von ihr überrollt zu werden?"
+          ]
+        },
+        "background": {
+          "title": "Woher die Idee der Schattenarbeit kommt",
+          "paragraphs": [
+            "Der Begriff „Schatten“ geht auf den Schweizer Psychiater Carl Gustav Jung zurück. Er beschrieb damit die Anteile der Persönlichkeit, die wir nicht wahrhaben wollen und deshalb ins Unbewusste verdrängen. Jung interessierte sich auch für Symbole, Mythen und Archetypen, und viele Menschen erkennen in den Bildern der Großen Arkana solche Archetypen wieder. Schattenarbeit mit Tarot greift diese Idee auf, ist aber eine Methode der heutigen spirituellen Selbstreflexion und keine psychologische Behandlung.",
+            "Die Legung folgt einem Weg in fünf Schritten. In der Mitte liegt die Karte „Dein Schatten“ und zeigt, um welchen Anteil es geht. Links und rechts daneben fragen Ursprung und Auslöser, woher er kommt und was ihn heute weckt. Die verborgene Gabe darüber dreht den Blick um: Was du ablehnst, trägt oft eine Fähigkeit in sich, die dir fehlt, solange du sie versteckst. Die Integration darunter schlägt einen behutsamen Schritt vor, wie dieser Teil wieder zu dir gehören darf.",
+            "Lies die Legung langsam und mit Pausen. Es geht nicht darum, einen Fehler an dir zu finden, sondern einen Teil kennenzulernen, der lange keinen Platz hatte. Achte besonders auf das Verhältnis zwischen der ersten und der vierten Karte, denn Schatten und Gabe sind oft zwei Seiten derselben Medaille. Wenn dich eine Karte stark aufwühlt, leg die Legung zur Seite und komm später zurück. Schattenarbeit braucht Geduld, keine schnellen Ergebnisse, und manchmal zeigt sich erst nach Tagen, was eine Karte in dir angestoßen hat."
+          ]
+        },
+        "tips": {
+          "title": "Tipps für die Schattenarbeit mit Tarot",
+          "items": [
+            "Sorg für einen ruhigen, geschützten Rahmen: genug Zeit, kein Druck, vielleicht eine Tasse Tee und ein Notizbuch.",
+            "Schreib zu jeder Karte zuerst deine spontane Reaktion auf, auch Abwehr oder Ärger. Gerade diese Reaktion verrät oft, wo der Schatten sitzt.",
+            "Lies Schatten und verborgene Gabe nebeneinander und formuliere einen Satz, der beide verbindet, zum Beispiel „Meine Ungeduld ist auch meine Tatkraft“.",
+            "Halte den Schritt der Integration klein und konkret. Ein ehrliches Gespräch oder ein bewusstes Nein ist mehr wert als ein großer Vorsatz.",
+            "Sei freundlich mit dir. Wenn ein Thema zu schwer wird, hol dir Unterstützung bei einem Menschen, dem du vertraust, oder bei einer Fachperson."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Was ist Schattenarbeit im Tarot?",
+            "answer": "Schattenarbeit im Tarot bedeutet, mit den Karten die Seiten an dir anzuschauen, die du verdrängst oder ablehnst. Die Kartenbilder geben diesen Anteilen eine Gestalt, sodass du mit etwas Abstand über sie nachdenken kannst. Ziel ist nicht, den Schatten loszuwerden, sondern ihn zu verstehen und anzunehmen, damit er dich weniger unbewusst steuert."
+          },
+          {
+            "question": "Ersetzt die Schattenarbeit-Legung eine Therapie?",
+            "answer": "Nein. Die Legung ist ein Werkzeug zur Selbstreflexion und kann dir helfen, Muster zu erkennen. Tiefe Wunden, belastende Erlebnisse aus der Kindheit oder anhaltende seelische Not gehören in eine professionelle Begleitung bei einer Therapeutin oder einem Therapeuten. Die Karten können ein solches Gespräch ergänzen, etwa als Anstoß, aber sie ersetzen es nicht."
+          },
+          {
+            "question": "Was mache ich, wenn mich eine Karte sehr aufwühlt?",
+            "answer": "Atme durch und gönn dir eine Pause. Du musst nicht alles in einer Sitzung verstehen. Schreib auf, was dich bewegt, und komm am nächsten Tag zurück. Oft wirkt eine Karte mit etwas Abstand weniger bedrohlich und zeigt eher eine Einladung als ein Urteil. Bleibt das Gefühl schwer, sprich mit jemandem darüber, dem du vertraust."
+          },
+          {
+            "question": "Warum gibt es die Position „Verborgene Gabe“?",
+            "answer": "Weil ein Schatten selten nur eine Schwäche ist. Was du an dir ablehnst, trägt oft eine Stärke in sich, die du gerade deshalb nicht nutzen kannst. Hinter Sturheit kann Standfestigkeit stecken, hinter Neid ein klarer Wunsch. Die vierte Karte hilft dir, diesen Wert zu sehen, und macht die Schattenarbeit-Legung zu einer Legung der Annahme statt der Selbstkritik."
+          },
+          {
+            "question": "Wie oft sollte ich Schattenarbeit mit Tarot machen?",
+            "answer": "Lieber selten und gründlich als oft und hastig. Arbeite mit einer Legung über mehrere Tage oder Wochen und beobachte, wo dir ihre Themen begegnen. Eine neue Schattenarbeit-Legung lohnt sich, wenn du mit dem ersten Thema ein Stück weitergekommen bist. Die Legung gehört zu Premium und lässt sich mit einer Einzel-Legung oder mit dem Abo freischalten."
+          }
+        ],
+        "situation": "Ein Muster wiederholt sich und du möchtest die Seite an dir verstehen, die dahintersteckt."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 84,
+        "card": 16,
+        "slots": [
+          {
+            "x": 50,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 26,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 14,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 70,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
     },
     {
       "id": "horseshoe",
@@ -2603,7 +3278,145 @@
           "label": "Ausblick",
           "description": "Wohin sich die Situation entwickeln kann, wenn du den Rat beherzigst. Ein möglicher Weg, keine feste Vorhersage."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Hufeisen-Legung: das Tarot-Legesystem mit 7 Karten",
+        "bestFor": "Situationen mit Vorgeschichte, Umfeld und Hürden",
+        "purpose": "Die Hufeisen-Legung ist ein Klassiker unter den Tarot-Legesystemen. Sieben Karten liegen in einem offenen Bogen, der an ein Hufeisen erinnert, und führen dich von der Vergangenheit über die Gegenwart zu verborgenen Einflüssen, Hindernissen und deinem Umfeld. Am Ende stehen ein Rat und ein Ausblick auf eine mögliche Richtung. Die Hufeisen-Legung im Tarot eignet sich, wenn du eine Situation mit allem Drumherum verstehen willst, ohne gleich zehn Karten zu legen.",
+        "whenToUse": [
+          "Eine Situation hat eine Vorgeschichte, die du in deine Frage einbeziehen möchtest.",
+          "Du ahnst, dass im Hintergrund etwas wirkt, das du noch nicht greifen kannst.",
+          "Andere Menschen spielen eine Rolle, etwa im Team, in der Familie oder im Freundeskreis.",
+          "Du suchst nicht nur eine Einschätzung, sondern einen konkreten Rat.",
+          "Die 3-Karten-Legung ist dir zu knapp, das Keltische Kreuz mit 10 Karten zu umfangreich."
+        ],
+        "notFor": "Für eine schnelle Tagesfrage sind sieben Karten zu viel, dafür reicht die 3-Karten-Legung. Wenn du zwischen zwei Möglichkeiten wählen musst, hilft der Entscheidungs-Spiegel gezielter. Und wenn es vor allem um die Beziehung zu einem einzelnen Menschen geht, zeigt das Liebeskreuz beide Seiten klarer, als es die Position „Umfeld“ kann.",
+        "questions": [
+          "Wie kann ich mit dem Konflikt in meinem Freundeskreis besser umgehen?",
+          "Was steckt hinter dem Stillstand bei meinem Umzugsplan?",
+          "Welche Einflüsse prägen meine Situation im neuen Team?",
+          "Was hilft mir, nach der Trennung wieder Boden unter die Füße zu bekommen?",
+          "Worauf darf ich achten, wenn ich mein liegengebliebenes Projekt wieder aufnehme?",
+          "Wie kann ich die Spannungen in meiner Familie vor den Feiertagen verstehen?"
+        ],
+        "example": {
+          "question": "Wie gehe ich mit den Spannungen in meinem Team um?",
+          "steps": [
+            "Was ist im Team passiert, bevor die Spannungen spürbar wurden? Denk an Veränderungen, Entscheidungen oder Enttäuschungen, die bis heute nachwirken.",
+            "Wie erlebst du die Stimmung jetzt, und wie geht es dir selbst damit, wenn du morgens zur Arbeit gehst?",
+            "Was könnte im Hintergrund wirken, worüber niemand spricht? Unausgesprochene Erwartungen oder alte Rollen sind hier häufige Spuren.",
+            "Was steht einer Klärung im Weg? Prüfe ehrlich, ob die Karte eher auf äußere Umstände oder auf deine eigene Haltung zeigt.",
+            "Wer im Team oder außerhalb unterstützt dich, und wer verfolgt eigene Ziele? Lies die Karte als Hinweis auf Dynamiken, nicht als Urteil über einzelne Kolleginnen und Kollegen.",
+            "Welche Haltung oder welcher Schritt hilft dir jetzt am meisten? Nimm die Karte als Einladung, nicht als Anweisung.",
+            "Wohin kann sich die Zusammenarbeit entwickeln, wenn du den Rat aufgreifst? Betrachte die Karte als mögliche Richtung, die du mitgestalten kannst."
+          ]
+        },
+        "background": {
+          "title": "Woher die Hufeisen-Legung kommt",
+          "paragraphs": [
+            "Die Hufeisen-Legung gehört zu den Klassikern der modernen Tarot-Praxis. Du findest sie in vielen Tarot-Büchern und Kursen, oft in leicht unterschiedlichen Varianten: Mal heißen die Positionen etwas anders, mal ist ihre Reihenfolge vertauscht. Einen einzelnen Erfinder gibt es nicht. Ihren Namen hat die Legung von ihrer Form, denn die sieben Karten liegen in einem nach oben geöffneten Bogen. Das Hufeisen gilt in vielen Kulturen als Glückssymbol, für die Deutung spielt das aber keine Rolle.",
+            "Aufgebaut ist die Legung wie eine kleine Erzählung. Die ersten beiden Karten, Vergangenheit und Gegenwart, beschreiben, wie es zu deiner Lage gekommen ist. Die verborgenen Einflüsse zeigen, was unbemerkt mitspielt. Am tiefsten Punkt des Bogens liegen die Hindernisse, oft der Dreh- und Angelpunkt der ganzen Legung. Danach steigt der Bogen wieder an: Das Umfeld zeigt die Menschen um dich herum, Rat und Ausblick richten den Blick nach vorn. So bilden die beiden Schenkel des Hufeisens ein Gegenüber: links das, was war und verborgen wirkt, rechts das, was dich umgibt und weiterführt.",
+            "Lies die Legung zuerst entlang des Bogens, von der ersten bis zur siebten Karte, als zusammenhängende Geschichte. Danach lohnt sich ein Blick auf Paare: Vergangenheit und Ausblick zeigen, woher du kommst und wohin es gehen kann; verborgene Einflüsse und Rat verraten oft, was du übersehen hast und wie du damit umgehen kannst. Der Ausblick ist dabei keine feste Vorhersage, sondern eine mögliche Richtung, die sich mit deinem Handeln verändert."
+          ]
+        },
+        "tips": {
+          "title": "Tipps zum Lesen der Hufeisen-Legung",
+          "items": [
+            "Lies den Rat erst, nachdem du Hindernisse und Umfeld verstanden hast. Er wirkt stärker, wenn du weißt, worauf er antwortet.",
+            "Vergleiche Vergangenheit und Ausblick: Wiederholt sich ein Thema, lohnt sich die Frage, welches Muster du durchbrechen möchtest.",
+            "Achte darauf, ob auf der Position „Umfeld“ eine Hofkarte liegt. Sie steht oft für einen konkreten Menschen oder für eine Rolle, die jemand in deiner Situation einnimmt.",
+            "Ist die Karte der verborgenen Einflüsse schwer zu deuten, schreib drei Dinge auf, über die in deiner Situation nicht gesprochen wird. Oft passt eines davon.",
+            "Formuliere den Ausblick in deinen Notizen als Möglichkeit („kann sich entwickeln zu …“), damit du offen für andere Wege bleibst."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Warum heißt sie Hufeisen-Legung?",
+            "answer": "Wegen ihrer Form: Die sieben Karten liegen in einem offenen Bogen, der an ein Hufeisen erinnert. Der Bogen hat auch eine inhaltliche Logik, denn er führt von der Vergangenheit über die Gegenwart und die Hintergründe bis zu Rat und Ausblick. Das Hufeisen als Glückssymbol ist eine schöne Assoziation, aber kein Versprechen auf einen guten Ausgang."
+          },
+          {
+            "question": "Wie unterscheidet sich das Tarot-Hufeisen vom Keltischen Kreuz?",
+            "answer": "Beide zeigen eine Situation mit Vorgeschichte und Hintergründen. Das Keltische Kreuz mit 10 Karten geht ausführlicher auf deine innere Haltung, deine Hoffnungen und Ängste ein. Das Tarot-Hufeisen ist mit sieben Karten kompakter und legt mehr Gewicht auf dein Umfeld und einen konkreten Rat. Es eignet sich gut, wenn du eine praktische Antwort auf die Frage suchst, wie du weitermachen kannst."
+          },
+          {
+            "question": "Was zeigt die Position „Verborgene Einflüsse“?",
+            "answer": "Sie zeigt, was im Hintergrund wirkt, ohne dass du es bewusst bemerkst: unausgesprochene Erwartungen, alte Muster oder Umstände, die du noch nicht siehst. Diese Karte ist oft der Schlüssel der Legung. Nimm dir für sie mehr Zeit als für die anderen und frag dich, ob sie etwas benennt, das du ahnst, aber bisher nicht aussprechen wolltest."
+          },
+          {
+            "question": "Ist der Ausblick in der Hufeisen-Legung eine Vorhersage?",
+            "answer": "Nein. Der Ausblick beschreibt, wohin sich die Situation entwickeln kann, wenn du den Rat der sechsten Karte beherzigst. Er ist eine mögliche Richtung, keine feste Zukunft. Gefällt dir der Ausblick nicht, ist das wertvoll: Dann lohnt es sich, Rat und Hindernisse noch einmal anzuschauen und zu überlegen, was du anders machen möchtest."
+          },
+          {
+            "question": "Ist die Hufeisen-Legung kostenlos?",
+            "answer": "Die Hufeisen-Legung gehört zu Premium. Du schaltest sie mit einer Einzel-Legung frei, wenn du sie nur für eine bestimmte Frage brauchst, oder nutzt sie mit dem Abo zusammen mit den anderen großen Legungen. Wenn du Tarot erst einmal ausprobieren möchtest, beginnst du kostenlos mit der 3-Karten-Legung oder der Vier-Elemente-Legung."
+          }
+        ],
+        "situation": "Eine Situation hat eine Vorgeschichte und mehrere Beteiligte, und du suchst einen konkreten Rat."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 64,
+        "card": 11,
+        "slots": [
+          {
+            "x": 8,
+            "y": 12,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 22,
+            "y": 28,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 36,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 50,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 64,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 78,
+            "y": 28,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 92,
+            "y": 12,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "arc"
     },
     {
       "id": "chakra",
@@ -2645,7 +3458,145 @@
           "label": "Kronenchakra",
           "description": "Sinn, Spiritualität und das große Ganze. Die Karte fragt, was dich mit etwas verbindet, das größer ist als du."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Chakra-Legung: Tarot mit 7 Karten von der Wurzel bis zur Krone",
+        "bestFor": "Lebensthemen von Halt bis Sinn ganzheitlich sehen",
+        "purpose": "Die Chakra-Legung nutzt die sieben Chakren als symbolische Landkarte deiner Lebensthemen. Jede der sieben Karten liegt auf einem Chakra, vom Wurzelchakra für Halt und Sicherheit bis zum Kronenchakra für Sinn und das große Ganze. So siehst du, wo deine Energie gerade fließt und wo sie stockt. Die Chakra Tarot Legung ist kein Gesundheitscheck, sondern eine Einladung, dich Schicht für Schicht selbst zu befragen: Was trägt mich, was bewegt mich, was will gesagt werden?",
+        "whenToUse": [
+          "Du willst dein Leben einmal ganzheitlich betrachten, von den Grundlagen bis zu deinen Sinnfragen.",
+          "Du spürst eine diffuse Unruhe und möchtest herausfinden, welches Thema dahinterliegt.",
+          "Du beschäftigst dich mit Yoga oder Meditation und möchtest die Chakren-Symbolik in deine Reflexion holen.",
+          "Du stehst vor einem Neuanfang und willst wissen, wo du gut aufgestellt bist.",
+          "Du nimmst dir bewusst Zeit für eine ruhige, ausführliche Legung."
+        ],
+        "notFor": "Für einen schnellen Blick auf deine Balance genügt die Vier-Elemente-Legung mit vier Karten. Wenn dich eine konkrete Situation mit anderen Menschen beschäftigt, passt die Hufeisen-Legung besser. Die Chakra-Legung ersetzt keine ärztliche oder therapeutische Begleitung: Bei körperlichen oder seelischen Beschwerden wende dich bitte an Fachleute.",
+        "questions": [
+          "Wo fließt meine Energie gerade, und wo stockt sie?",
+          "Was gibt mir in dieser unruhigen Zeit Halt?",
+          "Welches Lebensthema braucht gerade meine Aufmerksamkeit?",
+          "Wo halte ich mich zurück, obwohl etwas gesagt werden will?",
+          "Wie kann ich mich in meinem Alltag wieder lebendiger fühlen?",
+          "Was verbindet mich mit etwas, das größer ist als ich?"
+        ],
+        "example": {
+          "question": "Wo stehe ich mir gerade selbst im Weg?",
+          "steps": [
+            "Wie sicher und getragen fühlst du dich im Moment? Achte darauf, ob die Karte von festem Boden spricht oder davon, dass dir gerade Halt fehlt.",
+            "Wann hast du zuletzt etwas einfach aus Freude getan? Die Karte zeigt, wie viel Raum Genuss und Kreativität in deinem Leben haben.",
+            "Wo traust du deinem eigenen Willen, und wo gibst du ihn ab? Prüfe, ob die Karte von Selbstvertrauen oder von Zögern erzählt.",
+            "Wie freundlich gehst du gerade mit dir selbst um? Frag dich auch, wem gegenüber dein Herz offen ist und wem gegenüber eher verschlossen.",
+            "Was liegt dir auf der Zunge, ohne ausgesprochen zu werden? Die Karte kann zeigen, wo dein Schweigen dich selbst bremst.",
+            "Was sagt dir deine innere Stimme, wenn du ihr ehrlich zuhörst? Vergleiche das mit dem, was du dir sonst einredest.",
+            "Welcher größere Sinn steht hinter deinem Thema? Die Karte lädt dich ein, deine Frage aus etwas Abstand zu betrachten."
+          ]
+        },
+        "background": {
+          "title": "Woher die Chakra-Legung kommt",
+          "paragraphs": [
+            "Die Chakren stammen aus indischen Traditionen, vor allem aus dem Tantra und dem Yoga. Das Sanskrit-Wort „Chakra“ bedeutet Rad oder Kreis. Das heute im Westen bekannte Modell mit sieben Chakren entlang der Wirbelsäule, jedes mit eigener Farbe und eigenen Themen, ist eine moderne Zusammenfassung, die sich im 20. Jahrhundert über Yoga-Bücher und spirituelle Bewegungen verbreitet hat. In der Chakra-Legung dient dieses Modell als Bild für Lebensthemen, nicht als Aussage über deinen Körper.",
+            "Das Tarot selbst kennt ursprünglich keine Chakren. Die Chakra-Legung verbindet beide Systeme und gehört zur modernen spirituellen Praxis: Sieben Karten liegen übereinander, von unten nach oben, so wie die Chakren vom Becken bis zum Scheitel angeordnet sind. Die Reihenfolge erzählt einen Weg vom Grundlegenden zum Feinen. Halt, Lebensfreude und Selbstwert bilden das Fundament, das Herzchakra verbindet die unteren mit den oberen Themen, darüber folgen Ausdruck, Intuition und Sinn.",
+            "Beim Lesen lohnt sich zuerst ein Blick auf das Ganze: Wo liegen Karten, die leicht und offen wirken, wo schwere oder unruhige? Häufig zeigt sich ein Schwerpunkt, etwa in den unteren drei Positionen, wenn es um Sicherheit und Selbstbehauptung geht, oder in den oberen drei, wenn Sinnfragen anstehen. Danach liest du jede Karte einzeln. Die Karte im Herzchakra ist oft der Schlüssel, weil sie zwischen den beiden Hälften vermittelt. Lies die sieben Karten am Ende noch einmal als Ganzes, wie eine Linie, die vom Boden zum Himmel führt."
+          ]
+        },
+        "tips": {
+          "title": "Tipps zum Lesen der Chakra-Legung",
+          "items": [
+            "Leg die Karten von unten nach oben und lies sie in derselben Richtung. So folgst du dem Weg vom Fundament zum Sinn.",
+            "Teile die Legung in drei Bereiche: die unteren drei Chakren für Halt und Selbstbehauptung, das Herzchakra als Mitte und die oberen drei für Ausdruck und Sinn. Wo liegen die meisten schwierigen Karten?",
+            "Nimm die Karte, die dich am meisten irritiert, als Ausgangspunkt für eine Woche Aufmerksamkeit: Notiere jeden Abend kurz, wo dir ihr Thema begegnet ist.",
+            "Achte auf Große Arkana: Liegt eine Trumpfkarte auf einem Chakra, spielt dieses Thema gerade eine größere Rolle in deinem Leben.",
+            "Verbinde die Legung gern mit einem Ritual, das dir guttut, etwa einem Spaziergang oder ein paar ruhigen Minuten, aber erwarte von den Karten keine Wirkung auf deinen Körper."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Was zeigt eine Chakra-Legung im Tarot?",
+            "answer": "Sie zeigt, wie es gerade um sieben Lebensthemen steht: Halt, Lebensfreude, Selbstwert, Liebe, Ausdruck, Intuition und Sinn. Jede Karte beschreibt die Stimmung eines Themas, sodass du siehst, wo deine Energie im übertragenen Sinn fließt und wo sie stockt. Die Legung ist ein Spiegel für Selbstreflexion und keine Aussage über deinen Körper oder deine Gesundheit."
+          },
+          {
+            "question": "Muss ich mich mit Chakren auskennen?",
+            "answer": "Nein. Die Position jeder Karte bringt ihre Bedeutung mit: Beim Wurzelchakra geht es um Sicherheit, beim Halschakra um Ausdruck und so weiter. Das genügt, um die Legung zu lesen. Wenn du dich mit Yoga oder Meditation beschäftigst, kannst du dein Wissen einbringen, etwa die Farben der Chakren, aber es ist keine Voraussetzung."
+          },
+          {
+            "question": "Kann die Chakra-Legung blockierte Chakren heilen?",
+            "answer": "Nein, und das verspricht sie auch nicht. Wir verstehen die Chakren in dieser Legung als symbolische Landkarte für Lebensthemen, nicht als medizinisches Modell. Eine Karte, die auf eine Blockade hindeutet, lädt dich ein, über ein Thema nachzudenken, etwa über deinen Selbstwert. Bei körperlichen oder seelischen Beschwerden sind Ärztinnen und Ärzte oder Therapeutinnen und Therapeuten die richtigen Ansprechpartner."
+          },
+          {
+            "question": "In welcher Reihenfolge lese ich die Karten der Chakra-Legung?",
+            "answer": "Am natürlichsten von unten nach oben, vom Wurzelchakra bis zum Kronenchakra. So folgst du einem Weg vom Fundament deines Alltags bis zu deinen Sinnfragen. Manche lesen nach dem ersten Durchgang auch von oben nach unten, um zu sehen, wie eine Einsicht im Alltag ankommen kann. Beide Richtungen sind möglich, wichtig ist, dass du am Ende das Ganze betrachtest."
+          },
+          {
+            "question": "Ist die Chakra-Legung Teil von Premium?",
+            "answer": "Ja. Die Chakra-Legung mit sieben Karten gehört zu Premium. Du kannst sie mit einer Einzel-Legung für eine bestimmte Frage freischalten oder mit dem Abo nutzen, so oft du möchtest. Wenn du erst einmal einen kurzen Blick auf deine Balance werfen willst, ist die Vier-Elemente-Legung eine kostenlose Alternative mit vier Karten."
+          }
+        ],
+        "situation": "Du möchtest dein Leben als Ganzes betrachten, von dem, was dich trägt, bis zu deinen Sinnfragen."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 84,
+        "card": 12,
+        "slots": [
+          {
+            "x": 40,
+            "y": 72,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 60,
+            "y": 62,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 40,
+            "y": 52,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 60,
+            "y": 42,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 40,
+            "y": 32,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 60,
+            "y": 22,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 40,
+            "y": 12,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "column"
     },
     {
       "id": "celticCross10",
@@ -2700,7 +3651,132 @@
           "label": "Ergebnis",
           "description": "Wohin der Weg führen kann"
         }
-      ]
+      ],
+      "detail": {
+        "title": "Keltisches Kreuz mit 10 Karten: die große Legung",
+        "bestFor": "Große Lebensthemen, ausführliche Analyse",
+        "purpose": "Das klassische Keltische Kreuz ist das bekannteste und ausführlichste Tarot-Legesystem. Die ersten sechs Karten bilden das Kreuz: deine Situation, das Hindernis, das Fundament, die nahe Vergangenheit, das Potenzial und die nahe Zukunft. Die vier Karten des „Stabs“ daneben zeigen deine Haltung, dein Umfeld, deine Hoffnungen und Ängste und das mögliche Ergebnis.",
+        "whenToUse": [
+          "Du stehst an einem Wendepunkt in Liebe, Beruf oder Lebensplanung.",
+          "Du möchtest ein Thema von allen Seiten betrachten – innen wie außen.",
+          "Du hast Zeit und Ruhe für eine ausführliche Legung.",
+          "Du willst verstehen, wie deine Erwartungen eine Situation färben."
+        ],
+        "notFor": "Für einfache Ja-Nein-Fragen oder kurze Impulse sind zehn Karten zu viel – nimm dann die 3-Karten-Legung. Wenn du zwischen zwei Möglichkeiten abwägst, hilft der Entscheidungs-Spiegel gezielter.",
+        "questions": [
+          "Was hilft mir, meinen Weg nach der Trennung zu finden?",
+          "Wie kann ich mit dem Umbruch in meinem Leben gerade umgehen?",
+          "Was zeigt mir ein ausführlicher Blick auf meine berufliche Situation?",
+          "Welche Hoffnungen und Ängste prägen meinen Wunsch nach einem Neuanfang?"
+        ],
+        "example": {
+          "question": "Wie finde ich nach einem Umzug in eine neue Stadt meinen Platz?",
+          "steps": [
+            "Wie erlebst du deine Situation gerade – was ist neu, was fehlt dir?",
+            "Was steht dir im Weg: Umstände, Gewohnheiten, Erwartungen?",
+            "Welche Erfahrungen und Werte tragen dich, auch wenn alles neu ist?",
+            "Was hat dich in den letzten Wochen beschäftigt und wirkt noch nach?",
+            "Welche Möglichkeit liegt in diesem Neuanfang?",
+            "Was zeigt sich als Nächstes – welcher kleine Schritt liegt nahe?",
+            "Wie stehst du selbst zu der Veränderung, ehrlich betrachtet?",
+            "Welche Menschen und Einflüsse in deinem Umfeld spielen eine Rolle?",
+            "Was erhoffst du dir – und wovor hast du Angst? Oft liegen beide nah beieinander.",
+            "Wohin kann der Weg führen, wenn du die Impulse der anderen Karten aufgreifst?"
+          ]
+        },
+        "background": null,
+        "tips": null,
+        "faq": [],
+        "situation": null
+      },
+      "diagram": {
+        "width": 100,
+        "height": 85,
+        "card": 12,
+        "slots": [
+          {
+            "x": 38,
+            "y": 42.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": -7
+          },
+          {
+            "x": 38,
+            "y": 42.5,
+            "rotation": 90,
+            "optional": false,
+            "labelDx": 6,
+            "labelDy": 0
+          },
+          {
+            "x": 38,
+            "y": 63.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 20,
+            "y": 42.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 38,
+            "y": 21.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 56,
+            "y": 42.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 82,
+            "y": 72.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 82,
+            "y": 52.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 82,
+            "y": 32.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 82,
+            "y": 12.5,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
     },
     {
       "id": "treeOfLife",
@@ -2754,7 +3830,172 @@
           "label": "Malkuth – Königreich",
           "description": "Die greifbare Welt: Körper, Alltag und Ergebnisse. Hier zeigt sich, wie das Thema in deinem konkreten Leben ankommt."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Lebensbaum-Legung: Tarot nach dem Lebensbaum der Kabbala",
+        "bestFor": "Große Lebensfragen, vom Ziel bis zur Umsetzung",
+        "purpose": "Die Lebensbaum-Legung ist eine der tiefsten Legungen im Tarot. Zehn Karten liegen auf den zehn Sephiroth des kabbalistischen Lebensbaums, von Keter, der Krone, bis Malkuth, dem Königreich. Sie führen dich von deinem innersten Antrieb über Ideen, Grenzen, Gefühle und Gedanken bis zu dem, was in deinem Alltag ankommt. Die Lebensbaum-Legung nach der Kabbala eignet sich für große Lebensfragen, für die du dir Zeit und Ruhe nehmen möchtest.",
+        "whenToUse": [
+          "Du stehst an einem Punkt, an dem du dein Leben neu ausrichten möchtest.",
+          "Du hast ein großes Ziel und willst sehen, wie es vom Wunsch bis zur Umsetzung trägt.",
+          "Dich interessieren die spirituellen Wurzeln des Tarot und die Symbolik der Kabbala.",
+          "Du möchtest verstehen, wie Gefühl und Verstand, Großzügigkeit und Strenge in dir zusammenspielen.",
+          "Du hast einen ruhigen Abend und Lust auf eine ausführliche, vielschichtige Legung."
+        ],
+        "notFor": "Für konkrete Alltagsfragen ist der Lebensbaum zu groß: Die 3-Karten-Legung oder das Keltische Kreuz mit 5 Karten bringen dich schneller zum Punkt. Suchst du einen Rundblick über alle Lebensbereiche statt eines Weges vom Ziel zur Umsetzung, ist die Astrologische-Häuser-Legung die passendere große Legung. Für die Beziehung zu einem Menschen wähle das Liebeskreuz.",
+        "questions": [
+          "Worum geht es in meinem Leben gerade im Kern?",
+          "Wie kann ich meine Vision für die nächsten Jahre im Alltag verankern?",
+          "Was bringt mich in dieser Umbruchphase ins Gleichgewicht?",
+          "Wo darf ich großzügiger sein, und wo brauche ich klarere Grenzen?",
+          "Welche Gewohnheiten tragen mich, und welche halten mich zurück?",
+          "Wie finde ich nach einem Neuanfang zu meiner Mitte?"
+        ],
+        "example": {
+          "question": "Wie kann ich meinem Wunsch nach einem kreativeren Leben eine Form geben?",
+          "steps": [
+            "Worum geht es dir im Kern, wenn du dir ein kreativeres Leben wünschst? Die Karte zeigt deinen innersten Antrieb, noch bevor er Gestalt annimmt.",
+            "Welche Idee oder Inspiration will in dir aufsteigen? Lass dich vom Bild der Karte zu einem ersten, noch unfertigen Einfall anregen.",
+            "Welche Form, welcher Rahmen würde deiner Idee guttun? Frag dich auch, welche Grenze du ehrlich anerkennen solltest.",
+            "Wo darfst du großzügig mit dir sein, etwa mit Zeit, Erlaubnis oder Neugier? Und was kannst du von anderen annehmen?",
+            "Wozu brauchst du ein klares Nein, damit dein Vorhaben Platz bekommt? Die Karte zeigt, was du loslassen oder begrenzen darfst.",
+            "Was bringt dich in deine Mitte, wenn du an dein kreatives Leben denkst? Diese Karte verbindet alle anderen, lies sie deshalb besonders aufmerksam.",
+            "Wofür schlägt dein Herz, und was lässt dich auch an zähen Tagen dranbleiben?",
+            "Wie kannst du deinen Plan durchdenken und in Worte fassen? Achte darauf, ob die Karte zu mehr Struktur rät oder vor zu viel Grübeln warnt.",
+            "Welche Gewohnheiten und unbewussten Überzeugungen tragen dein Vorhaben, und welche untergraben es heimlich?",
+            "Wie sieht ein erstes, greifbares Ergebnis in deinem Alltag aus? Die Karte zeigt, wo dein Wunsch konkret ankommen kann."
+          ]
+        },
+        "background": {
+          "title": "Der Lebensbaum: Kabbala und Tarot",
+          "paragraphs": [
+            "Der Lebensbaum, hebräisch Etz Chaim, ist ein zentrales Symbol der jüdischen Mystik, der Kabbala. Er besteht aus zehn Sephiroth, die als Ausstrahlungen oder Stufen des Göttlichen verstanden werden, und aus Pfaden, die sie verbinden. Im 19. Jahrhundert brachten europäische Okkultisten den Lebensbaum mit dem Tarot in Verbindung, und der Hermetic Order of the Golden Dawn machte daraus einen Grundpfeiler seiner Lehre: Die 22 Großen Arkana wurden den 22 Pfaden zwischen den Sephiroth zugeordnet. Die Lebensbaum-Legung stammt aus dieser hermetischen Tarot-Tradition, nicht aus der jüdischen Kabbala selbst.",
+            "In der Legung liegt auf jeder Sephira eine Karte. Ganz oben steht Keter, die Krone, als Ursprung. Darunter folgen auf zwei Seiten die Gegensatzpaare: Chokmah und Binah, Chesed und Geburah, Netzach und Hod, also Inspiration und Form, Großzügigkeit und Strenge, Gefühl und Verstand. In der Mitte des Baums liegt Tiphareth als Ort des Ausgleichs, darunter Yesod als Fundament des Unbewussten und ganz unten Malkuth, die greifbare Welt.",
+            "Du kannst den Baum in drei Richtungen lesen. Von oben nach unten zeigt er, wie ein Anliegen vom inneren Impuls bis in den Alltag gelangt. Die beiden äußeren Säulen zeigen dein Gleichgewicht: Rechts liegen die ausdehnenden Kräfte, links die begrenzenden. Die mittlere Säule mit Keter, Tiphareth, Yesod und Malkuth beschreibt deine Achse. Du musst die Kabbala nicht studiert haben, um die Legung zu nutzen, denn jede Position trägt ihre Bedeutung in sich."
+          ]
+        },
+        "tips": {
+          "title": "Tipps zum Lesen der Lebensbaum-Legung",
+          "items": [
+            "Nimm dir mindestens eine Stunde Zeit. Lies zuerst nur Keter, Tiphareth und Malkuth, also Krone, Mitte und Wurzel des Baums, als kurze Zusammenfassung.",
+            "Vergleiche die Paare nebeneinander: Chokmah und Binah, Chesed und Geburah, Netzach und Hod. Wirkt eine Seite deutlich schwerer, zeigt das, wo dir der Ausgleich fehlt.",
+            "Achte auf Große Arkana. In der hermetischen Tradition gehören sie zu den Pfaden zwischen den Sephiroth; liegen viele davon in der Legung, berührt deine Frage grundlegende Themen.",
+            "Lies Yesod und Malkuth zusammen: Was im Unbewussten trägt, zeigt sich oft direkt in dem, was im Alltag gelingt oder stockt.",
+            "Halte zu jeder Sephira einen Satz fest und lies am Ende alle zehn Sätze von oben nach unten wie einen Weg."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Was ist die Lebensbaum-Legung im Tarot?",
+            "answer": "Die Lebensbaum-Legung ist ein Tarot-Legesystem mit zehn Karten, die auf den zehn Sephiroth des kabbalistischen Lebensbaums liegen. Jede Position steht für eine Kraft, etwa Weisheit, Strenge oder Schönheit. Zusammen zeigen die Karten, wie ein Lebensthema vom innersten Antrieb bis in den Alltag wirkt. Lebensbaum-Tarot eignet sich deshalb vor allem für große, grundlegende Fragen."
+          },
+          {
+            "question": "Muss ich mich mit der Kabbala auskennen?",
+            "answer": "Nein. Jede Position hat einen Namen und eine kurze Bedeutung, mit denen du die Karten auch ohne Vorwissen lesen kannst. Wer sich für die Hintergründe interessiert, findet in der Symbolik der Sephiroth und ihrer Verbindung zu den Großen Arkana allerdings viel Stoff zum Vertiefen. Die Legung kann so ein behutsamer Einstieg in diese Tradition sein."
+          },
+          {
+            "question": "Hat die Lebensbaum-Legung etwas mit Religion zu tun?",
+            "answer": "Der Lebensbaum stammt aus der jüdischen Mystik, die Legung selbst aber aus der westlichen, hermetischen Tarot-Tradition, die das Symbol im 19. Jahrhundert übernommen und neu gedeutet hat. In der Legung dient der Baum als Bild für Kräfte in deinem Leben. Du brauchst keinen bestimmten Glauben, um mit ihr zu arbeiten, und sie ist keine religiöse Praxis."
+          },
+          {
+            "question": "Warum ist Tiphareth so wichtig?",
+            "answer": "Tiphareth liegt in der Mitte des Baums und ist mit fast allen anderen Sephiroth verbunden. In der Legung steht die Karte für Harmonie und dein wahres Selbst. Sie zeigt, was dich ins Gleichgewicht bringt, und hilft dir, die übrigen Karten einzuordnen. Wenn du nicht weißt, wo du mit dem Lesen anfangen sollst, beginne bei Tiphareth."
+          },
+          {
+            "question": "Ist die Lebensbaum-Legung kostenlos?",
+            "answer": "Die Lebensbaum-Legung gehört zu Premium. Mit einer Einzel-Legung schaltest du sie für eine große Frage frei, mit dem Abo kannst du sie immer wieder nutzen, etwa zu Beginn einer neuen Lebensphase. Weil sie zehn Karten hat, lohnt es sich, Notizen zu machen und nach einigen Tagen noch einmal auf die Legung zurückzukommen."
+          }
+        ],
+        "situation": "Du stellst dir eine große Lebensfrage und willst sehen, wie dein Ziel bis in den Alltag wirkt."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 100,
+        "card": 10,
+        "slots": [
+          {
+            "x": 50,
+            "y": 8,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 23,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 26,
+            "y": 23,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 41,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 26,
+            "y": 41,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 52,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 63,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 26,
+            "y": 63,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 75,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 92,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "tree"
     },
     {
       "id": "astroHouses",
@@ -2816,7 +4057,190 @@
           "label": "12. Haus – Innenwelt",
           "description": "Rückzug, Unbewusstes und Loslassen. Hier zeigt sich, was im Stillen wirkt und wo du Ruhe brauchst."
         }
-      ]
+      ],
+      "detail": {
+        "title": "Astrologische-Häuser-Legung: Tarot für alle 12 Lebensbereiche",
+        "bestFor": "Rundblick über alle Lebensbereiche, etwa zum Geburtstag",
+        "purpose": "Die Astrologische-Häuser-Legung überträgt die zwölf Häuser des Horoskops auf das Tarot. Jede der zwölf Karten liegt in einem Haus und steht für einen Lebensbereich: dein Ich, deine Werte, Kommunikation, Zuhause, Freude, Alltag, Partnerschaft, Wandlung, Horizont, Berufung, Gemeinschaft und Innenwelt. So entsteht ein Rundblick über dein ganzes Leben. Für die Tarot-Legung der astrologischen Häuser brauchst du weder ein Geburtshoroskop noch astrologische Vorkenntnisse.",
+        "whenToUse": [
+          "Du hast Geburtstag und möchtest dein neues Lebensjahr mit einem Rundblick beginnen.",
+          "Du willst wissen, welche Lebensbereiche gerade Aufmerksamkeit brauchen und welche gut laufen.",
+          "Du interessierst dich für Astrologie und möchtest sie mit deinen Tarotkarten verbinden.",
+          "Nach einer bewegten Phase möchtest du sortieren, was sich in welchem Bereich verändert hat.",
+          "Du hast keine einzelne Frage, sondern suchst eine Bestandsaufnahme deines ganzen Lebens."
+        ],
+        "notFor": "Für eine einzelne, klar umrissene Frage sind zwölf Karten zu viel: Nimm dann die 3-Karten-Legung oder das Keltische Kreuz mit 5 Karten. Wenn du einen Ausblick auf die zwölf Monate des kommenden Jahres suchst, ist die Neujahrslegung die richtige Wahl. Und für einen Weg vom großen Ziel bis zur Umsetzung passt die Lebensbaum-Legung besser.",
+        "questions": [
+          "Wie steht es gerade um die verschiedenen Bereiche meines Lebens?",
+          "Worauf möchte ich in meinem neuen Lebensjahr achten?",
+          "Welcher Lebensbereich braucht gerade mehr Aufmerksamkeit von mir?",
+          "Wo bin ich im Gleichgewicht, und wo habe ich etwas vernachlässigt?",
+          "Was hat sich nach meinem Umzug in den einzelnen Lebensbereichen verändert?",
+          "Wie kann ich die Themen meines Horoskops mit den Tarotkarten vertiefen?"
+        ],
+        "example": {
+          "question": "Worauf möchte ich in meinem neuen Lebensjahr achten?",
+          "steps": [
+            "Mit welcher Haltung gehst du in dein neues Lebensjahr? Achte darauf, wie die Karte deine Ausstrahlung beschreibt und ob du dich darin wiedererkennst.",
+            "Was ist dir wirklich wertvoll geworden, materiell wie innerlich? Frag dich auch, wie es gerade um deinen Selbstwert steht.",
+            "Wie sprichst du mit den Menschen in deiner Nähe, und was möchtest du in diesem Jahr Neues lernen?",
+            "Wo fühlst du dich geborgen? Die Karte zeigt, was dein Rückzugsort gerade braucht und welche Prägungen aus deiner Familie mitschwingen.",
+            "Was macht dir Freude, und wie viel Platz gibst du ihr? Lies die Karte als Erinnerung an Spiel, Kreativität und Romantik.",
+            "Welche Routinen stärken dich, und welche laugen dich aus? Überlege, welche kleine Gewohnheit dein Wohlbefinden im Alltag verbessern könnte.",
+            "Was suchst und gibst du in Beziehungen auf Augenhöhe, in der Liebe wie im Beruf?",
+            "Was darf in diesem Jahr enden, damit Neues entstehen kann? Die Karte zeigt, wo Vertrauen und tiefe Veränderung gefragt sind.",
+            "Wohin zieht es dich, auf Reisen, beim Lernen oder in deinen Überzeugungen? Frag dich, was deinem Leben gerade Sinn gibt.",
+            "Wofür möchtest du stehen, und was willst du in deinem Beruf oder deiner Lebensaufgabe erreichen?",
+            "Mit wem teilst du deine Hoffnungen? Die Karte zeigt, welche Freundschaften und Netzwerke dich tragen.",
+            "Was wirkt im Stillen, und wo brauchst du Rückzug? Lies diese Karte zum Schluss und lass sie nachklingen."
+          ]
+        },
+        "background": {
+          "title": "Wie die Häuser des Horoskops ins Tarot kommen",
+          "paragraphs": [
+            "In der Astrologie wird das Horoskop in zwölf Häuser eingeteilt. Jedes Haus steht für einen Lebensbereich, vom eigenen Auftreten im ersten Haus bis zu Rückzug und Unbewusstem im zwölften. Die Häuser sind dabei nicht dasselbe wie die zwölf Tierkreiszeichen: Die Zeichen beschreiben eher, wie sich etwas zeigt, die Häuser, wo im Leben es geschieht. Diese Einteilung gehört seit der Antike zur westlichen Astrologie. Zusammen bilden die zwölf Häuser einen Kreis, der alle wichtigen Bereiche eines Lebens umfasst, vom Persönlichen bis zum Gemeinschaftlichen.",
+            "Die Astrologische-Häuser-Legung überträgt dieses Prinzip auf das Tarot. Sie ist eine Legung der modernen Tarot-Praxis, in der Tarot und Astrologie oft zusammen genutzt werden. Statt nach Planeten zu schauen, ziehst du für jedes Haus eine Karte. Die zwölf Karten liegen im Kreis wie auf einer Horoskopgrafik: Das erste Haus beginnt links, knapp unterhalb des Aszendenten, und die weiteren Häuser folgen gegen den Uhrzeigersinn, sodass das zehnte Haus oben liegt.",
+            "Gelesen wird die Legung am besten in zwei Durchgängen. Zuerst gehst du Haus für Haus vor und notierst zu jeder Karte einen Satz. Dann betrachtest du das Ganze: In welchen Häusern liegen Große Arkana, wo häufen sich bestimmte Farben? Viele Kelche deuten auf Gefühlsthemen, viele Münzen auf praktische Fragen. Auch gegenüberliegende Häuser bilden Paare, etwa das erste und das siebte Haus, Ich und Du, oder das vierte und das zehnte, Zuhause und Berufung."
+          ]
+        },
+        "tips": {
+          "title": "Tipps zum Lesen der Häuser-Legung",
+          "items": [
+            "Plane genug Zeit ein: Zwölf Karten wollen nicht in zehn Minuten gelesen werden. Du kannst die Deutung auch auf zwei Abende verteilen.",
+            "Lies die gegenüberliegenden Häuser als Achsen: 1 und 7 (Ich und Partnerschaft), 2 und 8 (Eigenes und Geteiltes), 4 und 10 (Zuhause und Berufung), 6 und 12 (Alltag und Rückzug).",
+            "Markiere die zwei oder drei Häuser mit den stärksten Karten. Sie zeigen, wo gerade am meisten Energie liegt, im Guten wie im Schwierigen.",
+            "Kennst du dein Geburtshoroskop, vergleiche die Karten mit den Planeten in deinen Häusern. Ohne Horoskop funktioniert die Legung genauso gut.",
+            "Nimm das sechste Haus als Anstoß für deine Routinen und dein Wohlbefinden im Alltag, nicht als Aussage über deine Gesundheit."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Was ist eine 12-Häuser-Legung im Tarot?",
+            "answer": "Eine 12-Häuser-Legung verbindet Tarot mit den zwölf Häusern der Astrologie. Für jedes Haus ziehst du eine Karte, die zeigt, wie es gerade um diesen Lebensbereich steht, etwa um Werte, Zuhause, Partnerschaft oder Beruf. So entsteht ein Rundblick über dein ganzes Leben, der dir zeigt, wo Ruhe herrscht und wo gerade Bewegung ist."
+          },
+          {
+            "question": "Brauche ich mein Geburtshoroskop für die Legung?",
+            "answer": "Nein. Die Legung nutzt nur die Bedeutung der zwölf Häuser, nicht die Stellung der Planeten bei deiner Geburt. Wenn du dein Horoskop kennst, kannst du es aber ergänzend einbeziehen: Steht etwa die Sonne in deinem zehnten Haus, liest du die Karte auf dieser Position vielleicht mit besonderem Gewicht für deinen Beruf und deine Ziele."
+          },
+          {
+            "question": "Was ist der Unterschied zur Neujahrslegung?",
+            "answer": "Beide Legungen haben zwölf Karten, aber eine andere Ordnung. Die Neujahrslegung ordnet jede Karte einem Monat zu und blickt durch das kommende Jahr. Die Astrologische-Häuser-Legung ordnet jede Karte einem Lebensbereich zu und zeigt eine Momentaufnahme deines ganzen Lebens. Sie passt deshalb zu jedem Zeitpunkt im Jahr, besonders gut zum Geburtstag."
+          },
+          {
+            "question": "Sagt das sechste Haus etwas über meine Gesundheit?",
+            "answer": "Nein. In der Legung steht das sechste Haus für deinen Arbeitsalltag, deine Routinen und dein Wohlbefinden. Die Karte dort kann zeigen, welche Gewohnheiten dich stärken oder auslaugen, aber sie stellt keine Diagnose. Bei gesundheitlichen Fragen ist eine Ärztin oder ein Arzt die richtige Adresse, nicht die Karten."
+          },
+          {
+            "question": "Ist die Tarot-Legung der astrologischen Häuser kostenlos?",
+            "answer": "Die Astrologische-Häuser-Legung gehört zu Premium. Du schaltest sie mit einer Einzel-Legung frei, etwa zu deinem Geburtstag, oder nutzt sie mit dem Abo, wenn du regelmäßig einen Rundblick über deine Lebensbereiche machen möchtest. Kostenlos kannst du mit der 3-Karten-Legung oder der Vier-Elemente-Legung beginnen."
+          }
+        ],
+        "situation": "Du willst einen Rundblick über alle Lebensbereiche, etwa zum Geburtstag oder nach einer bewegten Zeit."
+      },
+      "diagram": {
+        "width": 100,
+        "height": 100,
+        "card": 11,
+        "slots": [
+          {
+            "x": 13.3,
+            "y": 59.8,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 23.1,
+            "y": 76.9,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 40.2,
+            "y": 86.7,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 59.8,
+            "y": 86.7,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 76.9,
+            "y": 76.9,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 86.7,
+            "y": 59.8,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 86.7,
+            "y": 40.2,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 76.9,
+            "y": 23.1,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 59.8,
+            "y": 13.3,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 40.2,
+            "y": 13.3,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 23.1,
+            "y": 23.1,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 13.3,
+            "y": 40.2,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "houses"
     },
     {
       "id": "decisionMirror",
@@ -2842,7 +4266,741 @@
           "label": "Der innere Kern",
           "description": "Was ist das eigentliche Thema hinter deiner Entscheidung?"
         }
+      ],
+      "detail": {
+        "title": "Entscheidungs-Spiegel: Tarot für wichtige Entscheidungen",
+        "bestFor": "Wichtige Entscheidungen, Abwägen, eigene Motive",
+        "purpose": "Der Entscheidungs-Spiegel gibt dir keine Ja-Nein-Antwort. Er sortiert deine Gedanken: Die erste Karte zeigt, was für einen Schritt spricht, die zweite, was dich zurückhalten könnte, und die dritte das eigentliche Thema hinter deiner Entscheidung – das, worum es dir im Kern geht.",
+        "whenToUse": [
+          "Du stehst vor einer wichtigen Entscheidung und drehst dich im Kreis.",
+          "Du willst Chancen und Risiken bewusst gegeneinander abwägen.",
+          "Du ahnst, dass hinter der Entscheidung ein tieferes Bedürfnis steckt.",
+          "Du möchtest eine Entscheidung vorbereiten, nicht abgeben."
+        ],
+        "notFor": "Für Beziehungsfragen mit zwei Seiten passt das Liebeskreuz besser. Der Entscheidungs-Spiegel ersetzt keine fachliche Beratung – bei rechtlichen, gesundheitlichen oder finanziellen Entscheidungen hol dir bitte fachkundigen Rat.",
+        "questions": [
+          "Was spricht für den Wechsel in eine neue Stadt – und was hält mich?",
+          "Was ist mir wirklich wichtig, wenn ich über eine Weiterbildung nachdenke?",
+          "Soll ich das Gespräch suchen – welche Chancen und Risiken sehe ich?",
+          "Was steckt hinter meinem Zögern, mich zu entscheiden?"
+        ],
+        "example": {
+          "question": "Sollte ich die angebotene Teamleitung übernehmen?",
+          "steps": [
+            "Was spricht für diesen Schritt? Welche Seiten von dir könnten sich entfalten?",
+            "Was könnte dich zurückhalten – äußere Umstände oder innere Zweifel?",
+            "Worum geht es dir im Kern: Anerkennung, Sicherheit, Gestaltungsfreiheit, Zugehörigkeit?"
+          ]
+        },
+        "background": null,
+        "tips": null,
+        "faq": [],
+        "situation": null
+      },
+      "diagram": {
+        "width": 100,
+        "height": 52,
+        "card": 20,
+        "slots": [
+          {
+            "x": 26,
+            "y": 32,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 74,
+            "y": 32,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          },
+          {
+            "x": 50,
+            "y": 20,
+            "rotation": 0,
+            "optional": false,
+            "labelDx": 0,
+            "labelDy": 0
+          }
+        ]
+      },
+      "board": "row"
+    }
+  ],
+  "newYearSpread": {
+    "id": "newYear",
+    "name": "Neujahrslegung",
+    "summary": "Zwölf Karten im Kreis, eine für jeden Monat, dazu auf Wunsch eine Motto-Karte in der Mitte.",
+    "cardsLabel": "12 + 1 Karten",
+    "cardCount": 13,
+    "access": "free",
+    "categories": [
+      "annual",
+      "personal"
+    ],
+    "positionsIntro": "Jede Karte steht für einen Monat. Die Themen sind unsere Vorschläge, keine feste Überlieferung: Du kannst jede Karte auch einfach als „das Thema dieses Monats“ lesen.",
+    "positions": [
+      {
+        "label": "Januar",
+        "description": "Der Auftakt. Womit beginnst du das Jahr, und welche Haltung nimmst du in die ersten Wochen mit?",
+        "optional": false
+      },
+      {
+        "label": "Februar",
+        "description": "Die stille Zeit. Wo brauchst du Geduld, Ruhe oder einen längeren Atem?",
+        "optional": false
+      },
+      {
+        "label": "März",
+        "description": "Der Aufbruch. Was willst du anpacken, sobald die Tage wieder länger werden?",
+        "optional": false
+      },
+      {
+        "label": "April",
+        "description": "Das Wachsen. Was ist schon gesät und braucht jetzt Pflege statt neuer Pläne?",
+        "optional": false
+      },
+      {
+        "label": "Mai",
+        "description": "Die Begegnungen. Welche Menschen und Beziehungen bekommen in diesem Monat Raum?",
+        "optional": false
+      },
+      {
+        "label": "Juni",
+        "description": "Die Fülle. Woraus schöpfst du Kraft, und wo darfst du dich zeigen?",
+        "optional": false
+      },
+      {
+        "label": "Juli",
+        "description": "Die Pause. Was tut dir gut, wenn der Alltag leiser wird?",
+        "optional": false
+      },
+      {
+        "label": "August",
+        "description": "Die eigene Stärke. Was kannst du, worauf du dich öfter verlassen solltest?",
+        "optional": false
+      },
+      {
+        "label": "September",
+        "description": "Das Ordnen. Was willst du nach dem Sommer neu sortieren, lernen oder abschließen?",
+        "optional": false
+      },
+      {
+        "label": "Oktober",
+        "description": "Die Ernte. Was hat sich gelohnt, und was lässt du auf dem Feld?",
+        "optional": false
+      },
+      {
+        "label": "November",
+        "description": "Das Loslassen. Wovon darfst du dich verabschieden, um leichter ins Jahresende zu gehen?",
+        "optional": false
+      },
+      {
+        "label": "Dezember",
+        "description": "Der Rückblick. Was soll am Ende dieses Jahres stimmen, und wofür möchtest du dankbar sein können?",
+        "optional": false
+      },
+      {
+        "label": "Motto des Jahres (optional)",
+        "description": "Die Überschrift über allem. Sie liegt in der Mitte und färbt jede Monatskarte: Lies sie zuerst oder zuletzt, aber nie getrennt vom Rest.",
+        "optional": true
+      }
+    ],
+    "howTitle": "So legst du die Neujahrslegung",
+    "howSteps": [
+      "Nimm dir eine ruhige Stunde, zum Beispiel am Neujahrsmorgen oder in einer der Rauhnächte, und schreib deine Frage oder dein Jahresthema auf.",
+      "Misch das Deck und lege zwölf Karten im Kreis wie die Stunden einer Uhr: die erste rechts oben für den Januar, die zwölfte ganz oben für den Dezember. Manche legen drei Reihen zu vier Karten; die Reihenfolge bleibt dieselbe.",
+      "Möchtest du ein Motto, ziehst du eine dreizehnte Karte und legst sie verdeckt in die Mitte. Deck sie zuerst oder zuletzt auf.",
+      "Lies die Karten nacheinander und notier zu jeder einen Satz. Schau danach auf das Ganze: Welche Farbe kommt oft vor, in welchen Monaten liegen Große Arkana?",
+      "Bewahr deine Notizen auf. Lies am Anfang jedes Monats die passende Karte noch einmal und vergleiche sie mit dem, was du tatsächlich erlebst."
+    ],
+    "draw": {
+      "title": "Neujahrslegung online legen",
+      "intro": "Zieh zwölf Karten für die zwölf Monate und, wenn du möchtest, eine Motto-Karte. Jede Karte kommt nur einmal vor. Deine Karten bleiben in diesem Browser gespeichert, ohne Anmeldung.",
+      "drawMonths": "12 Monatskarten ziehen",
+      "drawMotto": "Motto-Karte ziehen",
+      "mottoLabel": "Motto des Jahres",
+      "optional": "optional",
+      "reset": "Karten zurücklegen"
+    },
+    "start": "Jetzt Karten ziehen",
+    "startNote": "Kostenlos auf dieser Seite, ohne Anmeldung.",
+    "exampleIntro": "Eine erfundene Ziehung zum Mitlesen: So kann eine Neujahrslegung aussehen, wenn du jede Karte mit dem Thema ihres Monats verbindest.",
+    "exampleCards": [
+      22,
+      53,
+      33,
+      70,
+      37,
+      19,
+      43,
+      8,
+      71,
+      54,
+      13,
+      45,
+      17
+    ],
+    "limitsTitle": "Was die Neujahrslegung nicht kann",
+    "limits": [
+      "Sie sagt keine Ereignisse voraus. Eine schwierige Karte im Mai heißt nicht, dass im Mai etwas Schlimmes passiert; sie zeigt ein Thema, das du dir für diese Zeit anschauen kannst.",
+      "Sie ersetzt keine Planung und keinen Rat. Bei Fragen zu Gesundheit, Geld oder Recht frag Fachleute, nicht die Karten.",
+      "Zwölf Monate sind lang. Nimm die Karten als Ausgangspunkt, nicht als Fahrplan, und lass zu, dass sich Pläne ändern.",
+      "Die Zuordnung von Karten zu Monaten ist eine moderne Methode, keine alte Überlieferung."
+    ],
+    "related": {
+      "title": "Passt dazu",
+      "yearCard": {
+        "title": "Tarot-Jahreskarte",
+        "text": "Eine Karte als Leitbild für das ganze Jahr, berechnet aus deinem Geburtsdatum."
+      },
+      "rauhnaechte": {
+        "title": "Rauhnächte",
+        "text": "Zwölf Nächte zwischen den Jahren: Ziehe die Monatskarten Nacht für Nacht, mit einer Frage für jede Nacht und dem Ritual der 13 Wünsche."
+      }
+    },
+    "cta": {
+      "title": "Eine konkrete Frage fürs neue Jahr?",
+      "text": "Für einzelne Fragen, etwa zum Beruf oder zu einer Beziehung, eignet sich eine Legung mit drei Karten besser als der große Jahresausblick.",
+      "button": "Legung starten"
+    },
+    "detail": {
+      "title": "Tarot Neujahrslegung: 12 Karten für das neue Jahr",
+      "bestFor": "Jahresausblick zu Silvester, Neujahr oder in den Rauhnächten",
+      "purpose": "Die Neujahrslegung ist ein Jahresausblick in Kartenform: Zwölf Karten liegen im Kreis wie auf einem Zifferblatt, jede steht für einen Monat des kommenden Jahres. Wenn du magst, ziehst du eine dreizehnte Karte für die Mitte, als Motto des Jahres. Die Legung sagt dir nicht, was passieren wird. Sie gibt dir für jeden Monat ein Bild, an dem du deine Pläne, Wünsche und Sorgen prüfen kannst.",
+      "whenToUse": [
+        "Zwischen Weihnachten und dem 6. Januar, an Silvester oder am Neujahrstag.",
+        "Du willst Vorsätze nicht nur aufschreiben, sondern Monat für Monat durchdenken.",
+        "Dein persönliches Jahr beginnt neu, etwa an deinem Geburtstag.",
+        "Du möchtest einen Begleiter fürs Jahr: Am Monatsanfang schaust du die passende Karte wieder an."
+      ],
+      "notFor": "Für eine einzelne, konkrete Frage ist die Legung zu groß: Dafür reicht die 3-Karten-Legung. Wenn du nur eine Karte als Leitbild für das ganze Jahr suchst, berechne deine Tarot-Jahreskarte aus dem Geburtsdatum.",
+      "questions": [
+        "Was will ich im neuen Jahr für mich wichtig nehmen?",
+        "Worauf lohnt es sich in den einzelnen Monaten zu achten?",
+        "Wie gehe ich mein großes Vorhaben für dieses Jahr Schritt für Schritt an?",
+        "Wo brauche ich in diesem Jahr Mut und wo Geduld?",
+        "Welche Seite von mir möchte ich in diesem Jahr stärken?",
+        "Was soll in einem Jahr anders sein als heute?"
+      ],
+      "example": {
+        "question": "Was will ich im neuen Jahr für mich wichtig nehmen?",
+        "steps": [
+          "Ein Funke für den Anfang: Welches Vorhaben willst du nicht wieder auf später schieben? Die Karte lädt ein, im Januar den ersten kleinen Schritt zu machen.",
+          "Ruhe statt Tempo: Plane im Februar bewusst Pausen ein. Was erholt dich wirklich, und was nur scheinbar?",
+          "Bewegung und Ungeduld: ein guter Monat, um etwas anzustoßen. Die Frage ist, ob du danach auch dranbleibst.",
+          "Zwischenbilanz: Was du begonnen hast, wächst langsamer als gedacht. Prüf, ob du weiter investieren willst, statt sofort Ergebnisse zu verlangen.",
+          "Begegnung auf Augenhöhe: Welche Beziehung, ob Freundschaft, Partnerschaft oder Zusammenarbeit, möchtest du im Mai pflegen?",
+          "Leichtigkeit und Sichtbarkeit: Wo darfst du dich zeigen, ohne alles perfekt zu machen?",
+          "Weitergehen: Gibt es etwas, das dich nicht mehr erfüllt, obwohl es von außen gut aussieht? Der Sommer gibt Raum für eine ehrliche Antwort.",
+          "Sanfte Stärke: Geduld mit dir selbst statt Druck. Wo hilft dir Freundlichkeit mehr als Disziplin?",
+          "Üben und lernen: ein Monat für Handwerk, Weiterbildung und Wiederholung. Was willst du wirklich können?",
+          "Streit um Recht und Unrecht: Wo lohnt sich ein Konflikt, und wo gewinnst du zwar, verlierst aber mehr? Ein Hinweis, Auseinandersetzungen fair zu führen.",
+          "Ein Ende, kein Unglück: Etwas darf abgeschlossen werden, damit Neues Platz hat. Was räumst du im November auf?",
+          "Zugehörigkeit: Mit wem willst du das Jahr beenden, und was macht für dich ein gutes Zuhause aus?",
+          "Hoffnung als Überschrift: Das Jahr muss nicht spektakulär werden, aber es darf heilen. Lies die schwierigeren Monatskarten im Licht dieser Karte."
+        ]
+      },
+      "background": null,
+      "tips": null,
+      "faq": [],
+      "situation": null
+    },
+    "diagram": {
+      "width": 100,
+      "height": 100,
+      "card": 11,
+      "slots": [
+        {
+          "x": 69,
+          "y": 17.1,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 82.9,
+          "y": 31,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 88,
+          "y": 50,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 82.9,
+          "y": 69,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 69,
+          "y": 82.9,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 31,
+          "y": 82.9,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 17.1,
+          "y": 69,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 12,
+          "y": 50,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 17.1,
+          "y": 31,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 31,
+          "y": 17.1,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 50,
+          "y": 12,
+          "rotation": 0,
+          "optional": false,
+          "labelDx": 0,
+          "labelDy": 0
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "rotation": 0,
+          "optional": true,
+          "labelDx": 0,
+          "labelDy": 0
+        }
       ]
     }
-  ]
+  },
+  "spreadsCopy": {
+    "nav": "Legesysteme",
+    "hub": {
+      "title": "Tarot Legesysteme",
+      "intro": "Jedes Legesystem gibt deinen Karten einen festen Platz mit eigener Bedeutung. Hier findest du alle Legungen unseres Tarot-Tools und die Neujahrslegung im Vergleich – mit Positionen, passenden Fragen und einem Beispiel, wie du sie liest.",
+      "compareTitle": "Alle Legesysteme im Vergleich",
+      "compareIntro": "Anzahl der Karten, wofür sich die Legung eignet und ob sie kostenlos oder Teil von Premium ist.",
+      "howTitle": "Wie ein Legesystem funktioniert",
+      "howParagraphs": [
+        "Ein Legesystem ist eine feste Anordnung von Karten. Jede Position stellt eine Frage an die Karte, die dort liegt – etwa „Was steht im Weg?“ oder „Was verbindet euch?“. So entsteht aus einzelnen Karten ein Gespräch über dein Thema.",
+        "Je mehr Karten eine Legung hat, desto mehr Blickwinkel öffnet sie – und desto mehr Zeit braucht das Lesen. Für eine klare, einfache Frage reichen oft drei Karten; vielschichtige Situationen profitieren von einem größeren Bild.",
+        "Die Karten sagen nicht voraus, was passieren wird. Sie sind ein Spiegel: Sie lenken deinen Blick auf Aspekte, die du vielleicht übersehen hast, und helfen dir, deine eigene Antwort zu finden."
+      ],
+      "chooseTitle": "Welches Legesystem passt zu deiner Frage?",
+      "choose": [
+        {
+          "situation": "Du willst dir schnell einen Überblick verschaffen oder legst zum ersten Mal.",
+          "spread": "basic"
+        },
+        {
+          "situation": "Es geht um eine Beziehung, ein Date oder eine Verbindung zu einem Menschen.",
+          "spread": "loveCross"
+        },
+        {
+          "situation": "Eine Situation ist verzwickt und du möchtest Ursachen und Hindernisse verstehen.",
+          "spread": "celticCross"
+        },
+        {
+          "situation": "Du möchtest ein Lebensthema ausführlich und von allen Seiten betrachten.",
+          "spread": "celticCross10"
+        },
+        {
+          "situation": "Du stehst vor einer Entscheidung und willst Chancen, Risiken und dein eigentliches Motiv sortieren.",
+          "spread": "decisionMirror"
+        },
+        {
+          "situation": "Das Jahr wechselt und du möchtest einen Ausblick auf alle zwölf Monate, mit einer Karte für jeden Monat.",
+          "spread": "newYear"
+        }
+      ],
+      "faqTitle": "Häufige Fragen zu Legesystemen",
+      "faq": [
+        {
+          "question": "Welches Tarot-Legesystem ist das beste für Anfänger?",
+          "answer": "Die 3-Karten-Legung. Sie ist übersichtlich, schnell gelegt und zeigt trotzdem eine Entwicklung: Vergangenheit, Gegenwart und Zukunft. Bei uns ist sie kostenlos."
+        },
+        {
+          "question": "Wie viele Karten sollte eine Legung haben?",
+          "answer": "So viele, wie deine Frage braucht. Drei Karten genügen für eine klare Frage. Fünf Karten zeigen Beziehungen oder Hintergründe, zehn Karten eignen sich für große, vielschichtige Themen."
+        },
+        {
+          "question": "Kann ich dieselbe Frage mehrmals legen?",
+          "answer": "Du kannst, aber es hilft selten. Nimm dir lieber Zeit für die erste Legung und notiere, was dich anspricht. Wenn sich deine Situation verändert hat, ist eine neue Legung sinnvoll."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen dem Keltischen Kreuz mit 5 und mit 10 Karten?",
+          "answer": "Die Fünf-Karten-Variante konzentriert sich auf das Kreuz: Situation, Hindernis, Fundament, nahe Vergangenheit und Potenzial. Die klassische Zehn-Karten-Legung ergänzt den „Stab“ mit nächster Entwicklung, deiner Haltung, deinem Umfeld, Hoffnungen und Ängsten sowie dem möglichen Ergebnis."
+        },
+        {
+          "question": "Sagen die Karten meine Zukunft voraus?",
+          "answer": "Nein. Wir verstehen Tarot als Werkzeug zur Selbstreflexion. Positionen wie „Zukunft“ oder „Ergebnis“ beschreiben eine mögliche Richtung, wenn alles so weiterläuft – du entscheidest selbst, was du daraus machst."
+        }
+      ],
+      "ctaTitle": "Bereit für deine Legung?",
+      "ctaText": "Wähle dein Thema, formuliere deine Frage und entscheide dich im Tool für ein Legesystem. Die 3-Karten-Legung ist kostenlos.",
+      "ctaButton": "Legung starten"
+    },
+    "page": {
+      "cards": "{count} Karten",
+      "diagramTitle": "Die Anordnung",
+      "diagramNote": "Die Zahlen zeigen die Reihenfolge, in der die Karten gelegt und gelesen werden.",
+      "positionsTitle": "Die Positionen und ihre Bedeutung",
+      "positionsIntro": "Jede Position stellt eine eigene Frage an die Karte, die dort liegt.",
+      "whenTitle": "Wann sich diese Legung eignet",
+      "notForTitle": "Wann eine andere Legung besser passt",
+      "questionsTitle": "Fragen, die gut passen",
+      "exampleTitle": "Beispiel: so liest du die Legung",
+      "exampleIntro": "Ein Beispiel ohne konkrete Karten – es zeigt, welche Frage du dir an jeder Position stellen kannst.",
+      "exampleQuestion": "Beispielfrage",
+      "exampleNote": "Lies zuerst jede Karte für sich, dann im Zusammenhang: Welche Karten wiederholen ein Thema, welche widersprechen sich? Notiere, was dich berührt.",
+      "accessTitle": "Kostenlos oder Premium?",
+      "start": "Diese Legung starten",
+      "startNote": "Das Tool öffnet sich mit diesem Legesystem vorausgewählt.",
+      "otherTitle": "Weitere Legesysteme",
+      "allSpreads": "Alle Legesysteme",
+      "faqTitle": "Häufige Fragen",
+      "ctaTitle": "Stell deine Frage an die Karten",
+      "ctaText": "Wähle dein Thema, formuliere deine Frage – das Legesystem ist schon vorausgewählt."
+    },
+    "access": {
+      "free": "Kostenlos",
+      "premium": "Premium",
+      "subscription": "Nur im Abo",
+      "freeText": "Diese Legung ist kostenlos und ohne Anmeldung verfügbar.",
+      "premiumText": "Diese Legung gehört zu Premium: Du schaltest sie mit einer Einzel-Legung oder mit dem Abo frei.",
+      "subscriptionText": "Diese Legung ist exklusiv für Abonnenten verfügbar.",
+      "prices": "Preise ansehen"
+    }
+  },
+  "reading": {
+    "topics": [
+      {
+        "id": "love",
+        "label": "Tarot Liebe online – persönliche Deutungen",
+        "suggestedLayout": "loveCross",
+        "subtopics": [
+          {
+            "id": "newLove",
+            "label": "Neue Liebe online per Tarot erforschen"
+          },
+          {
+            "id": "existing",
+            "label": "Tarot Liebe online – Bestehende Beziehung"
+          },
+          {
+            "id": "separation",
+            "label": "Trennung online per Tarot deuten"
+          },
+          {
+            "id": "trust",
+            "label": "Vertrauen & Eifersucht – Tarot online legen"
+          },
+          {
+            "id": "distance",
+            "label": "Fernbeziehung"
+          },
+          {
+            "id": "selfLove",
+            "label": "Selbstliebe"
+          }
+        ]
+      },
+      {
+        "id": "career",
+        "label": "Tarot Beruf online – Karriere & Finanzen",
+        "suggestedLayout": "careerGuidance",
+        "subtopics": [
+          {
+            "id": "change",
+            "label": "Jobwechsel online per Tarot erforschen"
+          },
+          {
+            "id": "development",
+            "label": "Karriereentwicklung – Tarot online deuten"
+          },
+          {
+            "id": "climate",
+            "label": "Arbeitsklima – Tarot online legen"
+          },
+          {
+            "id": "selfEmployed",
+            "label": "Selbstständigkeit – Tarot beruf online"
+          },
+          {
+            "id": "finance",
+            "label": "Finanzielle Entscheidung – Online Tarot lesen"
+          },
+          {
+            "id": "balance",
+            "label": "Work-Life-Balance – Tarot online deuten"
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Entscheidung & Lebensweg – Tarot legen online",
+        "suggestedLayout": null,
+        "subtopics": [
+          {
+            "id": "important",
+            "label": "Wichtige Entscheidung – Tarot online legen"
+          },
+          {
+            "id": "change",
+            "label": "Lebensveränderung – Tarot online deuten"
+          },
+          {
+            "id": "move",
+            "label": "Umzug & Neuanfang – Tarot entscheidung online"
+          },
+          {
+            "id": "priorities",
+            "label": "Prioritäten setzen – Tarot online lesen"
+          },
+          {
+            "id": "past",
+            "label": "Vergangenheit abschliessen – Tarot online deuten"
+          }
+        ]
+      },
+      {
+        "id": "personal",
+        "label": "Persönliche Entwicklung – Tarot online deuten",
+        "suggestedLayout": "shadowWork",
+        "subtopics": [
+          {
+            "id": "identity",
+            "label": "Selbstfindung – Tarot online deuten lernen"
+          },
+          {
+            "id": "blocks",
+            "label": "Blockaden lösen – Tarot online legen"
+          },
+          {
+            "id": "strengths",
+            "label": "Stärken erkennen – Tarot online lesen"
+          },
+          {
+            "id": "fears",
+            "label": "Ängste überwinden – Tarot online deuten"
+          },
+          {
+            "id": "goals",
+            "label": "Ziele definieren – Tarot online legen"
+          }
+        ]
+      },
+      {
+        "id": "family",
+        "label": "Familie & Umfeld",
+        "suggestedLayout": null,
+        "subtopics": [
+          {
+            "id": "conflicts",
+            "label": "Familienkonflikte"
+          },
+          {
+            "id": "parentChild",
+            "label": "Eltern-Kind-Beziehung"
+          },
+          {
+            "id": "friendships",
+            "label": "Freundschaften"
+          },
+          {
+            "id": "boundaries",
+            "label": "Grenzen setzen"
+          },
+          {
+            "id": "reconciliation",
+            "label": "Versöhnung"
+          }
+        ]
+      },
+      {
+        "id": "spiritual",
+        "label": "Spiritueller Weg & Sinn",
+        "suggestedLayout": null,
+        "subtopics": [
+          {
+            "id": "meaning",
+            "label": "Lebenssinn finden"
+          },
+          {
+            "id": "development",
+            "label": "Spirituelle Entwicklung"
+          },
+          {
+            "id": "intuition",
+            "label": "Intuition stärken"
+          },
+          {
+            "id": "letGo",
+            "label": "Loslassen lernen"
+          },
+          {
+            "id": "peace",
+            "label": "Innere Ruhe"
+          }
+        ]
+      },
+      {
+        "id": "general",
+        "label": "Offene / Allgemeine Frage",
+        "suggestedLayout": null,
+        "subtopics": [
+          {
+            "id": "orientation",
+            "label": "Allgemeine Orientierung"
+          },
+          {
+            "id": "daily",
+            "label": "Tagesimpuls"
+          },
+          {
+            "id": "weekly",
+            "label": "Wochenvorschau"
+          },
+          {
+            "id": "free",
+            "label": "Freie Frage"
+          }
+        ]
+      }
+    ],
+    "perspectives": [
+      {
+        "id": "current",
+        "label": "Aktuelle Situation",
+        "description": "Was zeigt sich jetzt in meinem Leben?",
+        "question": "Was zeigt sich jetzt?",
+        "snapshot": "Deine Momentaufnahme"
+      },
+      {
+        "id": "nextWeeks",
+        "label": "Nächste Wochen",
+        "description": "Welche Energien sind präsent?",
+        "question": "Welche Energien sind präsent?",
+        "snapshot": "3-Wochen-Perspektive"
+      },
+      {
+        "id": "nextStep",
+        "label": "Nächster Entwicklungsschritt",
+        "description": "Wohin führt der Weg?",
+        "question": "Wohin führt der Weg?",
+        "snapshot": "Dein Wachstumspfad"
+      }
+    ],
+    "rules": {
+      "minQuestionLength": 10,
+      "maxQuestionLength": 500,
+      "reversedChance": 0.3
+    },
+    "copy": {
+      "chooseTheme": "Wähle dein Thema",
+      "themeSubtitle": "In welchem Lebensbereich suchst du Orientierung?",
+      "chooseSubtopic": "Wähle ein Unterthema für eine genauere Analyse",
+      "yourQuestion": "Deine Frage",
+      "questionSubtitle": "Formuliere deine Frage in eigenen Worten",
+      "theme": "Thema",
+      "questionPlaceholder": "Was beschäftigt dich? Was möchtest du wissen? (mind. 10 Zeichen)",
+      "minChars": "Zeichen (Minimum)",
+      "personalization": "Personalisierung",
+      "personalizationSubtitle": "Optional: Ergänze dein Geburtsdatum für astrologische Impulse",
+      "profileSigns": "Deine Astro-Profil-Zeichen",
+      "useProfileSigns": "Profil verwenden",
+      "useBirthdate": "Geburtsdatum nutzen",
+      "editAstroProfile": "Zeichen im Astro-Profil bearbeiten",
+      "birthdate": "Geburtsdatum (optional)",
+      "yourSign": "Dein Sternzeichen:",
+      "yourMoonSign": "Dein Mondzeichen:",
+      "birthdateNote": "Diese Angabe ist freiwillig und dient nur der Personalisierung deiner Legung.",
+      "noProfileSigns": "Du hast noch keine Zeichen in deinem Astro-Profil gespeichert.",
+      "createAstroProfile": "Astro-Profil anlegen",
+      "perspective": "Zeitliche Perspektive",
+      "perspectiveSubtitle": "Wähle den Fokus für deine Reflexion",
+      "perspectiveNote": "Die Perspektive beeinflusst, wie die Karten interpretiert werden – ohne Zukunftsversprechen, nur als Reflexionsrahmen.",
+      "layoutTitle": "Wähle dein Legungs-Layout",
+      "layoutSubtitle": "Standard oder Premium für tiefere Einblicke",
+      "layout.basicFree": "Kostenlos",
+      "layout.premium": "Premium",
+      "layout.subscriptionOnly": "Nur im Abo",
+      "layout.suggested": "Passt zu deinem Thema",
+      "layout.premiumHint": "Erweiterte Analyse",
+      "layout.subscriptionHint": "Exklusiv für Abonnenten",
+      "premiumRequired": "Premium erforderlich",
+      "premiumLayoutHint": "Dieses Layout ist nur mit Premium oder Abo verfügbar.",
+      "upgradeToPremium": "Upgraden",
+      "subscriptionRequired": "Abo erforderlich",
+      "subscriptionLayoutHint": "Dieses exklusive Layout ist nur für Abonnenten verfügbar.",
+      "upgradeToSubscription": "Zum Abo",
+      "ready": "Bereit für deine Legung",
+      "readySubtitle": "Konzentriere dich auf deine Frage und ziehe drei Karten für Vergangenheit, Gegenwart und Zukunft.",
+      "readySubtitle5": "Konzentriere dich auf deine Frage und ziehe fünf Karten für eine tiefere Analyse.",
+      "readySubtitle10": "Konzentriere dich auf deine Frage und ziehe zehn Karten für die umfassendste Analyse.",
+      "readySubtitleCount": "Konzentriere dich auf deine Frage und ziehe {count} Karten für diese Legung.",
+      "yourQuestionLabel": "Deine Frage:",
+      "cardCount": "Karten",
+      "drawCards": "Karten ziehen",
+      "shuffling": "Karten werden gemischt...",
+      "shufflingSubtitle": "Die Karten werden für dich gemischt...",
+      "yourCards": "Deine Karten",
+      "allRevealed": "Alle Karten wurden aufgedeckt",
+      "clickToRevealSequential": "Klicke auf die Karten, um sie nacheinander aufzudecken",
+      "revealPrevious": "Vorherige Karte erst aufdecken",
+      "clickToReveal": "Klicke auf eine Karte, um sie aufzudecken",
+      "showInterpretation": "Deutung anzeigen",
+      "back": "Zurück",
+      "next": "Weiter"
+    }
+  }
 }

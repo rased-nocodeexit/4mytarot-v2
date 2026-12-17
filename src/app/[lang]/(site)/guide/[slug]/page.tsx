@@ -12,7 +12,7 @@ import { ArrowLeft, ArrowRight, Calendar, Clock } from 'lucide-react'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { escapeHtml } from '@core/utils/markdownHtml'
 import { clampText, guideTitle } from '@core/utils/seoMeta'
-import { extractFaq } from '@/features/tarot-content/data'
+import { GUIDE_EXTRA_FAQ, extractFaq } from '@/features/tarot-content/data'
 import { faqDetails, withHeadingIds } from '@/features/tarot-content/headings'
 import { RelatedContent } from '@/features/tarot-content/RelatedContent'
 import { ARTICLE_PROSE, CtaSpread, LEAD_PROSE, ReadingLayout } from '@/features/tarot-content/ui'
@@ -85,7 +85,7 @@ export default async function GuideArticlePage(props: Props) {
 
   // v1 gave the beginner guide five more questions (translation keys). They follow the
   // long-form FAQ, which is the last section of every language's text, in the same rows.
-  const extraFaq = (EXTRA_FAQ[slug] ?? []).map((key) => ({ question: t(`${key}.q`), answer: t(`${key}.a`) }))
+  const extraFaq = (GUIDE_EXTRA_FAQ[slug] ?? []).map((key) => ({ question: t(`${key}.q`), answer: t(`${key}.a`) }))
   const extraHtml = extraFaq.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join('')
 
   // Section ids for the table of contents (only an id is added to each h2), FAQ rows as <details>.
@@ -183,9 +183,6 @@ export default async function GuideArticlePage(props: Props) {
 }
 
 /** v1's extra FAQ per guide (ArticleFaqSchema beginnerArticleFaqs): key prefixes with .q / .a. */
-const EXTRA_FAQ: Record<string, string[]> = {
-  'tarot-fuer-anfaenger': ['interpret', 'deck', 'reversed', 'daily', 'online'].map((id) => `guide.article.beginners.faq.${id}`),
-}
 
 /** Header art when the guide has fewer than three related cards: the High Priestess, Hierophant and Hermit (knowledge). */
 const FALLBACK_FAN: [number, number, number] = [2, 5, 9]

@@ -166,7 +166,12 @@ function zurichToday(now = new Date()): Date {
 
 function buildLifePath(lang: Locale): AppLifePath {
   const content = lifePathContent(lang)
-  const { title: _title, description: _description, linkLabel: _linkLabel, home: _home, ...copy } = content.copy
+  // The page's meta title/description, link label and breadcrumb are left out.
+  const copy: Partial<LifePathCopy> = { ...content.copy }
+  delete copy.title
+  delete copy.description
+  delete copy.linkLabel
+  delete copy.home
   return {
     yearMin: LIFE_PATH_YEAR_MIN,
     numbers: [...LIFE_PATH_NUMBERS],

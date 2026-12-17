@@ -68,3 +68,9 @@ export function asOfLine(html: string, label: string): string | null {
   const line = paragraphs.reverse().find((p) => p.toLowerCase().startsWith(label.toLowerCase()) && p.length < 80)
   return line ?? null
 }
+
+/** "Stand: Dezember 2026": the as-of line of the legal texts in the code (revised on LEGAL_TEXTS_MODIFIED, 2026-12-13). */
+export function codeTextsAsOf(locale: string, label: string): string {
+  const month = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date('2026-12-13T12:00:00Z'))
+  return `${label} ${month}`
+}

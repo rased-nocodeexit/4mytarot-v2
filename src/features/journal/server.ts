@@ -64,6 +64,13 @@ export async function getStreak(userId: ObjectId, now = new Date()): Promise<Str
   )
 }
 
+/** Today's (Zurich) daily card of the user, wherever it was drawn (website or app), or null. */
+export async function getTodaysDraw(userId: ObjectId, now = new Date()): Promise<{ day: string; card: { cardId: number; reversed: boolean } | null }> {
+  const day = dayKey(now)
+  const stored = (await (await draws()).findOne({ userId, day }, { projection: { cardId: 1, reversed: 1 } })) as Pick<DailyCardDraw, 'cardId' | 'reversed'> | null
+  return { day, card: stored ? { cardId: stored.cardId, reversed: stored.reversed } : null }
+}
+
 /** Logs today's daily card once per Zurich day; a second draw on the same day keeps the first card. */
 export async function recordDailyDraw(userId: ObjectId, card: z.infer<typeof DailyDrawBody>, now = new Date()): Promise<DailyDrawResult> {
   const col = await draws()

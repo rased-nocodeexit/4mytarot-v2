@@ -44,6 +44,8 @@ export type AppBlock =
   | { type: 'list'; ordered: boolean; items: string[]; links?: AppLink[] }
   | { type: 'quote'; text: string; links?: AppLink[] }
   | { type: 'image'; url: string; alt: string }
+  /** Term and text pairs (legal pages: service providers, cookie categories). */
+  | { type: 'definitions'; items: { term: string; text: string }[] }
 
 export interface LinkContext {
   /** Lexicon slug → card id of the language (DB index); without it lexicon links get no app target. */

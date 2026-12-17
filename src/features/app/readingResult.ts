@@ -435,7 +435,7 @@ export function buildReadingResult(input: ReadingResultInput, deps: ResultDeps):
             text: `${parts.intro} ${used[0].inline} ${parts.middle} ${used[1].inline} ${parts.end} ${used[2].inline}.`,
             conclusion: `${parts.conclusion} ${quoteText(locale, topicLabel)}.`,
             parts,
-            cards: used.filter((c) => c.cardId >= 0).map(({ inline: _inline, ...c }) => c),
+            cards: used.filter((c) => c.cardId >= 0).map((c) => ({ cardId: c.cardId, name: c.name, reversed: c.reversed, label: c.label })),
           }
         })
 
