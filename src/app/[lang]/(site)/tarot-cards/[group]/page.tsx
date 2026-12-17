@@ -14,6 +14,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowRight, RotateCcw } from 'lucide-react'
 import { GROUP_PAGE_LABELS, TAROT_GROUP_COPY, TAROT_GROUP_NAMES } from '@core/data/tarotGroupContent'
+import { ogCardImage } from '@core/data/tarotCardImages'
 import { TAROT_GROUPS, TAROT_GROUP_SLUGS, cardIdsOfGroup, groupFromSlug, type TarotGroup } from '@core/data/tarotGroups'
 import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { YEAR_CARD_LINK } from '@core/data/yearCardContent'
@@ -59,7 +60,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     route: { key: 'tarotGroup', group },
     title: copy.title,
     description: copy.description,
-    image: { url: `/og/card/${GROUP_CARD[group]}/`, width: 1200, height: 630, alt: copy.title },
+    image: { url: ogCardImage(GROUP_CARD[group]), width: 1200, height: 630, alt: copy.title },
   })
 }
 

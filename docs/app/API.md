@@ -177,7 +177,7 @@ and on deploy), `Cache-Control: public, max-age=3600`, `ETag: "<version>"`; send
       "arcana": "major",
       "suit": null,
       "number": 16,
-      "image": "/cards/major-16-tower.jpg",
+      "image": "/cards/rws/major-16-tower.jpg",
       "keywords": { "upright": ["ani değişim", "yıkım"], "reversed": ["Ertelenen değişim", "Direnç"] },
       "meaning": { "upright": "…", "reversed": "…" },
       "yesNo": "no",

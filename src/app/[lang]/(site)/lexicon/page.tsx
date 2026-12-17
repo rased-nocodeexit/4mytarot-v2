@@ -14,6 +14,7 @@ import { TAROT_GROUPS } from '@core/data/tarotGroups'
 import { YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { loadCards } from '@/features/cards/server'
+import { DeckCredit } from '@/features/tarot-content/DeckCredit'
 import { LexiconBrowser, type LexiconItem } from '@/features/tarot-content/LexiconBrowser.client'
 import { GROUP_CARD } from '@/features/tarot-content/ui'
 import { getTranslator } from '@/i18n/server'
@@ -107,6 +108,7 @@ export default async function LexiconPage(props: Props) {
             filter: t('lexicon.title'),
           }}
         />
+        <DeckCredit locale={locale} className="mt-8" />
 
         {/* About the lexicon + the card-group hubs (Major Arcana, suits, court cards) and the yes/no tarot. */}
         <ContextLinks locale={locale} set="tools" exclude={['ascendant', 'lifePath', 'moonYear']} />

@@ -1,5 +1,5 @@
 {
-  "version": "cde1dc36b44d2a9a",
+  "version": "fd6a5063cef50383",
   "schema": 1,
   "lang": "it",
   "cards": [
@@ -10,7 +10,7 @@
       "arcana": "major",
       "suit": null,
       "number": 0,
-      "image": "/cards/major-00-fool.jpg",
+      "image": "/cards/rws/major-00-fool.jpg",
       "keywords": {
         "upright": [
           "nuovi inizi",
@@ -41,7 +41,7 @@
       "arcana": "major",
       "suit": null,
       "number": 1,
-      "image": "/cards/major-01-magician.jpg",
+      "image": "/cards/rws/major-01-magician.jpg",
       "keywords": {
         "upright": [
           "manifestazione",
@@ -72,7 +72,7 @@
       "arcana": "major",
       "suit": null,
       "number": 2,
-      "image": "/cards/major-02-priestess.jpg",
+      "image": "/cards/rws/major-02-priestess.jpg",
       "keywords": {
         "upright": [
           "intuizione",
@@ -103,7 +103,7 @@
       "arcana": "major",
       "suit": null,
       "number": 3,
-      "image": "/cards/major-03-empress.jpg",
+      "image": "/cards/rws/major-03-empress.jpg",
       "keywords": {
         "upright": [
           "abbondanza",
@@ -134,7 +134,7 @@
       "arcana": "major",
       "suit": null,
       "number": 4,
-      "image": "/cards/major-04-emperor.jpg",
+      "image": "/cards/rws/major-04-emperor.jpg",
       "keywords": {
         "upright": [
           "autorità",
@@ -165,7 +165,7 @@
       "arcana": "major",
       "suit": null,
       "number": 5,
-      "image": "/cards/major-05-hierophant.jpg",
+      "image": "/cards/rws/major-05-hierophant.jpg",
       "keywords": {
         "upright": [
           "tradizione",
@@ -196,7 +196,7 @@
       "arcana": "major",
       "suit": null,
       "number": 6,
-      "image": "/cards/major-06-lovers.jpg",
+      "image": "/cards/rws/major-06-lovers.jpg",
       "keywords": {
         "upright": [
           "amore",
@@ -227,7 +227,7 @@
       "arcana": "major",
       "suit": null,
       "number": 7,
-      "image": "/cards/major-07-chariot.jpg",
+      "image": "/cards/rws/major-07-chariot.jpg",
       "keywords": {
         "upright": [
           "determinazione",
@@ -258,7 +258,7 @@
       "arcana": "major",
       "suit": null,
       "number": 8,
-      "image": "/cards/major-08-strength.jpg",
+      "image": "/cards/rws/major-08-strength.jpg",
       "keywords": {
         "upright": [
           "coraggio",
@@ -289,7 +289,7 @@
       "arcana": "major",
       "suit": null,
       "number": 9,
-      "image": "/cards/major-09-hermit.jpg",
+      "image": "/cards/rws/major-09-hermit.jpg",
       "keywords": {
         "upright": [
           "introspezione",
@@ -320,7 +320,7 @@
       "arcana": "major",
       "suit": null,
       "number": 10,
-      "image": "/cards/major-10-wheel.jpg",
+      "image": "/cards/rws/major-10-wheel.jpg",
       "keywords": {
         "upright": [
           "destino",
@@ -351,7 +351,7 @@
       "arcana": "major",
       "suit": null,
       "number": 11,
-      "image": "/cards/major-11-justice.jpg",
+      "image": "/cards/rws/major-11-justice.jpg",
       "keywords": {
         "upright": [
           "equilibrio",
@@ -382,7 +382,7 @@
       "arcana": "major",
       "suit": null,
       "number": 12,
-      "image": "/cards/major-12-hangedman.jpg",
+      "image": "/cards/rws/major-12-hangedman.jpg",
       "keywords": {
         "upright": [
           "sacrificio",
@@ -413,7 +413,7 @@
       "arcana": "major",
       "suit": null,
       "number": 13,
-      "image": "/cards/major-13-death.jpg",
+      "image": "/cards/rws/major-13-death.jpg",
       "keywords": {
         "upright": [
           "trasformazione",
@@ -444,7 +444,7 @@
       "arcana": "major",
       "suit": null,
       "number": 14,
-      "image": "/cards/major-14-temperance.jpg",
+      "image": "/cards/rws/major-14-temperance.jpg",
       "keywords": {
         "upright": [
           "equilibrio",
@@ -475,7 +475,7 @@
       "arcana": "major",
       "suit": null,
       "number": 15,
-      "image": "/cards/major-15-devil.jpg",
+      "image": "/cards/rws/major-15-devil.jpg",
       "keywords": {
         "upright": [
           "legame",
@@ -506,7 +506,7 @@
       "arcana": "major",
       "suit": null,
       "number": 16,
-      "image": "/cards/major-16-tower.jpg",
+      "image": "/cards/rws/major-16-tower.jpg",
       "keywords": {
         "upright": [
           "distruzione",
@@ -537,7 +537,7 @@
       "arcana": "major",
       "suit": null,
       "number": 17,
-      "image": "/cards/major-17-star.jpg",
+      "image": "/cards/rws/major-17-star.jpg",
       "keywords": {
         "upright": [
           "speranza",
@@ -568,7 +568,7 @@
       "arcana": "major",
       "suit": null,
       "number": 18,
-      "image": "/cards/major-18-moon.jpg",
+      "image": "/cards/rws/major-18-moon.jpg",
       "keywords": {
         "upright": [
           "illusione",
@@ -599,7 +599,7 @@
       "arcana": "major",
       "suit": null,
       "number": 19,
-      "image": "/cards/major-19-sun.jpg",
+      "image": "/cards/rws/major-19-sun.jpg",
       "keywords": {
         "upright": [
           "gioia",
@@ -630,7 +630,7 @@
       "arcana": "major",
       "suit": null,
       "number": 20,
-      "image": "/cards/major-20-judgement.jpg",
+      "image": "/cards/rws/major-20-judgement.jpg",
       "keywords": {
         "upright": [
           "rinascita",
@@ -661,7 +661,7 @@
       "arcana": "major",
       "suit": null,
       "number": 21,
-      "image": "/cards/major-21-world.jpg",
+      "image": "/cards/rws/major-21-world.jpg",
       "keywords": {
         "upright": [
           "compimento",
@@ -692,7 +692,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 1,
-      "image": "/cards/minor-wands-01-ace.jpg",
+      "image": "/cards/rws/minor-wands-01-ace.jpg",
       "keywords": {
         "upright": [
           "ispirazione",
@@ -723,7 +723,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 2,
-      "image": "/cards/minor-wands-02.jpg",
+      "image": "/cards/rws/minor-wands-02.jpg",
       "keywords": {
         "upright": [
           "pianificazione",
@@ -754,7 +754,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 3,
-      "image": "/cards/minor-wands-03.jpg",
+      "image": "/cards/rws/minor-wands-03.jpg",
       "keywords": {
         "upright": [
           "espansione",
@@ -785,7 +785,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 4,
-      "image": "/cards/minor-wands-04.jpg",
+      "image": "/cards/rws/minor-wands-04.jpg",
       "keywords": {
         "upright": [
           "celebrazione",
@@ -816,7 +816,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 5,
-      "image": "/cards/minor-wands-05.jpg",
+      "image": "/cards/rws/minor-wands-05.jpg",
       "keywords": {
         "upright": [
           "conflitto",
@@ -847,7 +847,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 6,
-      "image": "/cards/minor-wands-06.jpg",
+      "image": "/cards/rws/minor-wands-06.jpg",
       "keywords": {
         "upright": [
           "vittoria",
@@ -878,7 +878,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 7,
-      "image": "/cards/minor-wands-07.jpg",
+      "image": "/cards/rws/minor-wands-07.jpg",
       "keywords": {
         "upright": [
           "difesa",
@@ -909,7 +909,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 8,
-      "image": "/cards/minor-wands-08.jpg",
+      "image": "/cards/rws/minor-wands-08.jpg",
       "keywords": {
         "upright": [
           "movimento",
@@ -940,7 +940,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 9,
-      "image": "/cards/minor-wands-09.jpg",
+      "image": "/cards/rws/minor-wands-09.jpg",
       "keywords": {
         "upright": [
           "resistenza",
@@ -971,7 +971,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 10,
-      "image": "/cards/minor-wands-10.jpg",
+      "image": "/cards/rws/minor-wands-10.jpg",
       "keywords": {
         "upright": [
           "responsabilità",
@@ -1002,7 +1002,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 11,
-      "image": "/cards/minor-wands-11-page.jpg",
+      "image": "/cards/rws/minor-wands-11-page.jpg",
       "keywords": {
         "upright": [
           "entusiasmo",
@@ -1033,7 +1033,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 12,
-      "image": "/cards/minor-wands-12-knight.jpg",
+      "image": "/cards/rws/minor-wands-12-knight.jpg",
       "keywords": {
         "upright": [
           "azione",
@@ -1064,7 +1064,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 13,
-      "image": "/cards/minor-wands-13-queen.jpg",
+      "image": "/cards/rws/minor-wands-13-queen.jpg",
       "keywords": {
         "upright": [
           "carisma",
@@ -1095,7 +1095,7 @@
       "arcana": "minor",
       "suit": "wands",
       "number": 14,
-      "image": "/cards/minor-wands-14-king.jpg",
+      "image": "/cards/rws/minor-wands-14-king.jpg",
       "keywords": {
         "upright": [
           "leadership",
@@ -1126,7 +1126,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 1,
-      "image": "/cards/minor-cups-01-ace.jpg",
+      "image": "/cards/rws/minor-cups-01-ace.jpg",
       "keywords": {
         "upright": [
           "amore",
@@ -1157,7 +1157,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 2,
-      "image": "/cards/minor-cups-02.jpg",
+      "image": "/cards/rws/minor-cups-02.jpg",
       "keywords": {
         "upright": [
           "unione",
@@ -1188,7 +1188,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 3,
-      "image": "/cards/minor-cups-03.jpg",
+      "image": "/cards/rws/minor-cups-03.jpg",
       "keywords": {
         "upright": [
           "celebrazione",
@@ -1219,7 +1219,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 4,
-      "image": "/cards/minor-cups-04.jpg",
+      "image": "/cards/rws/minor-cups-04.jpg",
       "keywords": {
         "upright": [
           "contemplazione",
@@ -1250,7 +1250,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 5,
-      "image": "/cards/minor-cups-05.jpg",
+      "image": "/cards/rws/minor-cups-05.jpg",
       "keywords": {
         "upright": [
           "lutto",
@@ -1281,7 +1281,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 6,
-      "image": "/cards/minor-cups-06.jpg",
+      "image": "/cards/rws/minor-cups-06.jpg",
       "keywords": {
         "upright": [
           "nostalgia",
@@ -1312,7 +1312,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 7,
-      "image": "/cards/minor-cups-07.jpg",
+      "image": "/cards/rws/minor-cups-07.jpg",
       "keywords": {
         "upright": [
           "sogni",
@@ -1343,7 +1343,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 8,
-      "image": "/cards/minor-cups-08.jpg",
+      "image": "/cards/rws/minor-cups-08.jpg",
       "keywords": {
         "upright": [
           "partenza",
@@ -1374,7 +1374,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 9,
-      "image": "/cards/minor-cups-09.jpg",
+      "image": "/cards/rws/minor-cups-09.jpg",
       "keywords": {
         "upright": [
           "soddisfazione",
@@ -1405,7 +1405,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 10,
-      "image": "/cards/minor-cups-10.jpg",
+      "image": "/cards/rws/minor-cups-10.jpg",
       "keywords": {
         "upright": [
           "armonia",
@@ -1436,7 +1436,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 11,
-      "image": "/cards/minor-cups-11-page.jpg",
+      "image": "/cards/rws/minor-cups-11-page.jpg",
       "keywords": {
         "upright": [
           "sensibilità",
@@ -1467,7 +1467,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 12,
-      "image": "/cards/minor-cups-12-knight.jpg",
+      "image": "/cards/rws/minor-cups-12-knight.jpg",
       "keywords": {
         "upright": [
           "romanticismo",
@@ -1498,7 +1498,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 13,
-      "image": "/cards/minor-cups-13-queen.jpg",
+      "image": "/cards/rws/minor-cups-13-queen.jpg",
       "keywords": {
         "upright": [
           "compassione",
@@ -1529,7 +1529,7 @@
       "arcana": "minor",
       "suit": "cups",
       "number": 14,
-      "image": "/cards/minor-cups-14-king.jpg",
+      "image": "/cards/rws/minor-cups-14-king.jpg",
       "keywords": {
         "upright": [
           "equilibrio emotivo",
@@ -1560,7 +1560,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 1,
-      "image": "/cards/minor-swords-01-ace.jpg",
+      "image": "/cards/rws/minor-swords-01-ace.jpg",
       "keywords": {
         "upright": [
           "chiarezza",
@@ -1591,7 +1591,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 2,
-      "image": "/cards/minor-swords-02.jpg",
+      "image": "/cards/rws/minor-swords-02.jpg",
       "keywords": {
         "upright": [
           "indecisione",
@@ -1622,7 +1622,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 3,
-      "image": "/cards/minor-swords-03.jpg",
+      "image": "/cards/rws/minor-swords-03.jpg",
       "keywords": {
         "upright": [
           "dolore",
@@ -1653,7 +1653,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 4,
-      "image": "/cards/minor-swords-04.jpg",
+      "image": "/cards/rws/minor-swords-04.jpg",
       "keywords": {
         "upright": [
           "riposo",
@@ -1684,7 +1684,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 5,
-      "image": "/cards/minor-swords-05.jpg",
+      "image": "/cards/rws/minor-swords-05.jpg",
       "keywords": {
         "upright": [
           "conflitto",
@@ -1715,7 +1715,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 6,
-      "image": "/cards/minor-swords-06.jpg",
+      "image": "/cards/rws/minor-swords-06.jpg",
       "keywords": {
         "upright": [
           "transizione",
@@ -1746,7 +1746,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 7,
-      "image": "/cards/minor-swords-07.jpg",
+      "image": "/cards/rws/minor-swords-07.jpg",
       "keywords": {
         "upright": [
           "strategia",
@@ -1777,7 +1777,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 8,
-      "image": "/cards/minor-swords-08.jpg",
+      "image": "/cards/rws/minor-swords-08.jpg",
       "keywords": {
         "upright": [
           "restrizione",
@@ -1808,7 +1808,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 9,
-      "image": "/cards/minor-swords-09.jpg",
+      "image": "/cards/rws/minor-swords-09.jpg",
       "keywords": {
         "upright": [
           "ansia",
@@ -1839,7 +1839,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 10,
-      "image": "/cards/minor-swords-10.jpg",
+      "image": "/cards/rws/minor-swords-10.jpg",
       "keywords": {
         "upright": [
           "fine",
@@ -1870,7 +1870,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 11,
-      "image": "/cards/minor-swords-11-page.jpg",
+      "image": "/cards/rws/minor-swords-11-page.jpg",
       "keywords": {
         "upright": [
           "curiosità",
@@ -1901,7 +1901,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 12,
-      "image": "/cards/minor-swords-12-knight.jpg",
+      "image": "/cards/rws/minor-swords-12-knight.jpg",
       "keywords": {
         "upright": [
           "azione rapida",
@@ -1932,7 +1932,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 13,
-      "image": "/cards/minor-swords-13-queen.jpg",
+      "image": "/cards/rws/minor-swords-13-queen.jpg",
       "keywords": {
         "upright": [
           "chiarezza",
@@ -1963,7 +1963,7 @@
       "arcana": "minor",
       "suit": "swords",
       "number": 14,
-      "image": "/cards/minor-swords-14-king.jpg",
+      "image": "/cards/rws/minor-swords-14-king.jpg",
       "keywords": {
         "upright": [
           "autorità intellettuale",
@@ -1994,7 +1994,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 1,
-      "image": "/cards/minor-pentacles-01-ace.jpg",
+      "image": "/cards/rws/minor-pentacles-01-ace.jpg",
       "keywords": {
         "upright": [
           "opportunità materiale",
@@ -2025,7 +2025,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 2,
-      "image": "/cards/minor-pentacles-02.jpg",
+      "image": "/cards/rws/minor-pentacles-02.jpg",
       "keywords": {
         "upright": [
           "equilibrio",
@@ -2056,7 +2056,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 3,
-      "image": "/cards/minor-pentacles-03.jpg",
+      "image": "/cards/rws/minor-pentacles-03.jpg",
       "keywords": {
         "upright": [
           "lavoro di squadra",
@@ -2087,7 +2087,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 4,
-      "image": "/cards/minor-pentacles-04.jpg",
+      "image": "/cards/rws/minor-pentacles-04.jpg",
       "keywords": {
         "upright": [
           "sicurezza",
@@ -2118,7 +2118,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 5,
-      "image": "/cards/minor-pentacles-05.jpg",
+      "image": "/cards/rws/minor-pentacles-05.jpg",
       "keywords": {
         "upright": [
           "difficoltà",
@@ -2149,7 +2149,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 6,
-      "image": "/cards/minor-pentacles-06.jpg",
+      "image": "/cards/rws/minor-pentacles-06.jpg",
       "keywords": {
         "upright": [
           "generosità",
@@ -2180,7 +2180,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 7,
-      "image": "/cards/minor-pentacles-07.jpg",
+      "image": "/cards/rws/minor-pentacles-07.jpg",
       "keywords": {
         "upright": [
           "valutazione",
@@ -2211,7 +2211,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 8,
-      "image": "/cards/minor-pentacles-08.jpg",
+      "image": "/cards/rws/minor-pentacles-08.jpg",
       "keywords": {
         "upright": [
           "maestria",
@@ -2242,7 +2242,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 9,
-      "image": "/cards/minor-pentacles-09.jpg",
+      "image": "/cards/rws/minor-pentacles-09.jpg",
       "keywords": {
         "upright": [
           "abbondanza",
@@ -2273,7 +2273,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 10,
-      "image": "/cards/minor-pentacles-10.jpg",
+      "image": "/cards/rws/minor-pentacles-10.jpg",
       "keywords": {
         "upright": [
           "eredità",
@@ -2304,7 +2304,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 11,
-      "image": "/cards/minor-pentacles-11-page.jpg",
+      "image": "/cards/rws/minor-pentacles-11-page.jpg",
       "keywords": {
         "upright": [
           "apprendimento",
@@ -2335,7 +2335,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 12,
-      "image": "/cards/minor-pentacles-12-knight.jpg",
+      "image": "/cards/rws/minor-pentacles-12-knight.jpg",
       "keywords": {
         "upright": [
           "duro lavoro",
@@ -2366,7 +2366,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 13,
-      "image": "/cards/minor-pentacles-13-queen.jpg",
+      "image": "/cards/rws/minor-pentacles-13-queen.jpg",
       "keywords": {
         "upright": [
           "abbondanza",
@@ -2397,7 +2397,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "number": 14,
-      "image": "/cards/minor-pentacles-14-king.jpg",
+      "image": "/cards/rws/minor-pentacles-14-king.jpg",
       "keywords": {
         "upright": [
           "successo materiale",

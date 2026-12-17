@@ -1,6 +1,6 @@
 # 4mytarot.com
 
-> Free online tarot and astrology for self-reflection, in German, English, Spanish, Italian, French and Turkish. Operated by Aare Beratung, Selzach, Switzerland. Readings are automated (no human readers); card meanings follow the Rider-Waite-Smith tradition. Tarot and astrology are presented as tools for reflection, not prediction.
+> Free online tarot and astrology for self-reflection, in German, English, Spanish, Italian, French and Turkish. Operated by Aare Beratung, Selzach, Switzerland. Readings are automated (no human readers); card meanings follow the Rider-Waite-Smith tradition, and the card images are the original 1909 Rider-Waite-Smith deck drawn by Pamela Colman Smith (public domain). Tarot and astrology are presented as tools for reflection, not prediction.
 
 German is the main language (https://4mytarot.com/de/). Every page has hreflang alternates for the other five languages.
 

@@ -720,7 +720,7 @@ export const es = {
   'guide.article.beginners.faq.deck.q':
     '¿Qué mazo de tarot es mejor para principiantes?',
   'guide.article.beginners.faq.deck.a':
-    'El tarot Rider-Waite-Smith es la elección clásica para principiantes. Sus símbolos visuales claros son fáciles de interpretar y la mayoría de las guías se basan en él. Las lecturas online como esta suelen usar versiones estilizadas de este mazo tradicional.',
+    'El tarot Rider-Waite-Smith es la elección clásica para principiantes. Sus símbolos visuales claros son fáciles de interpretar y la mayoría de las guías se basan en él. Las imágenes de las cartas en 4mytarot son las originales de 1909, dibujadas por Pamela Colman Smith.',
   'guide.article.beginners.faq.reversed.q':
     '¿Qué significan las cartas de tarot invertidas?',
   'guide.article.beginners.faq.reversed.a':
@@ -7161,7 +7161,7 @@ export const es = {
   // Tarot Online - Card Preview Banner
   'tarotOnline.cardPreview.title': '78 cartas te esperan',
   'tarotOnline.cardPreview.subtitle':
-    'Descubre el clásico tarot Rider-Waite con ilustraciones únicas',
+    'Descubre el clásico tarot Rider-Waite-Smith con las ilustraciones originales de Pamela Colman Smith (1909)',
   'tarotOnline.cardPreview.exploreAll': 'Explorar todas las cartas',
 
   // Tarot Online - Benefits Grid - SEO optimizado para "Tirada de Cartas de Tarot", "Sacar Cartas de Tarot"

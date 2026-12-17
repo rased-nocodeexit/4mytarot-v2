@@ -13,8 +13,8 @@ describe('app content', () => {
       expect(card.meaning.upright, `card ${card.id} upright`).not.toBe('')
       expect(card.meaning.reversed, `card ${card.id} reversed`).not.toBe('')
       expect(card.keywords.upright.length, `card ${card.id} keywords`).toBeGreaterThan(0)
-      expect(card.image).toMatch(/^\/cards\/[a-z0-9-]+\.jpg$/)
-      expect(card.image).toBe(`/cards/${card.key}.jpg`)
+      expect(card.image).toMatch(/^\/cards\/rws\/[a-z0-9-]+\.jpg$/)
+      expect(card.image).toBe(`/cards/rws/${card.key}.jpg`)
       expect(card.arcana === 'major' ? card.suit === null : card.suit !== null).toBe(true)
     }
     expect(content.cards.filter((c) => c.arcana === 'major')).toHaveLength(22)

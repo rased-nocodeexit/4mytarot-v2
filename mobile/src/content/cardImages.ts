@@ -1,7 +1,9 @@
 /**
- * THE one place that maps cards to image files. To switch the deck (e.g. to 1909 Rider-Waite
- * scans), replace the files in assets/cards (same names, 2:3) or point the requires below at
- * the new set. Metro needs static require() calls, so the list is spelled out.
+ * THE one place that maps cards to image files. The faces are the 1909 Rider-Waite-Smith deck
+ * by Pamela Colman Smith (public domain), copied from the website's public/cards/rws by
+ * scripts/copy-card-images.mjs (same names, 512×768, 2:3); the back is the site's back.jpg.
+ * To switch the deck, replace the files in assets/cards or point the requires below at the new
+ * set. Metro needs static require() calls, so the list is spelled out.
  * Generated from the content snapshot (card id → key); ids 0–77, see src/content/types.ts.
  */
 export const CARD_BACK: number = require('@/assets/cards/back.jpg');

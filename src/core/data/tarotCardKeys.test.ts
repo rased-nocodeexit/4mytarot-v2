@@ -2,11 +2,12 @@ import { describe, expect, it } from 'vitest'
 import * as fs from 'node:fs'
 import * as path from 'node:path'
 import { CARD_COUNT, cardFileKey } from './tarotCardKeys'
+import { CARD_IMAGE_DIR } from './tarotCardImages'
 
 describe('cardFileKey', () => {
   it('matches the card image file names one to one', () => {
     const images = fs
-      .readdirSync(path.resolve(__dirname, '../../../public/cards'))
+      .readdirSync(path.resolve(__dirname, '../../../public', `.${CARD_IMAGE_DIR}`))
       .filter((f) => /^(major|minor)-.*\.jpg$/.test(f))
       .map((f) => f.slice(0, -4))
       .sort()

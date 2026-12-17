@@ -736,7 +736,7 @@ export const fr = {
   'guide.article.beginners.faq.deck.q':
     'Quel jeu de tarot choisir quand on débute ?',
   'guide.article.beginners.faq.deck.a':
-    "Le tarot Rider-Waite-Smith est le choix classique pour débuter. Ses symboles visuels clairs sont faciles à interpréter et la plupart des guides s'y réfèrent. Les tirages en ligne comme celui-ci utilisent souvent des versions stylisées de ce jeu traditionnel.",
+    "Le tarot Rider-Waite-Smith est le choix classique pour débuter. Ses symboles visuels clairs sont faciles à interpréter et la plupart des guides s'y réfèrent. Les images des cartes sur 4mytarot sont les originaux de 1909, dessinés par Pamela Colman Smith.",
   'guide.article.beginners.faq.reversed.q':
     'Que signifient les cartes de tarot inversées ?',
   'guide.article.beginners.faq.reversed.a':
@@ -7150,7 +7150,7 @@ export const fr = {
   // Tarot Online - Card Preview Banner
   'tarotOnline.cardPreview.title': '78 cartes t’attendent',
   'tarotOnline.cardPreview.subtitle':
-    'Découvre le jeu classique Rider-Waite et ses illustrations uniques',
+    'Découvre le jeu classique Rider-Waite-Smith dans les illustrations originales de Pamela Colman Smith (1909)',
   'tarotOnline.cardPreview.exploreAll': 'Explorer toutes les cartes',
 
   // Tarot Online - Benefits Grid - SEO optimisé pour "Tirer les Cartes de Tarot", "Tirage de Cartes"
