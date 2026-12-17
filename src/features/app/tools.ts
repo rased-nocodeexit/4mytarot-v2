@@ -26,7 +26,14 @@ import { TAROT_YES_NO, YES_NO_LABELS, yesNoExplanation, type YesNo } from '@core
 import { YES_NO_COPY } from '@core/data/yesNoContent'
 import { YEAR_CARD_COPY } from '@core/data/yearCardContent'
 import { BIRTH_YEAR_MIN } from '@core/utils/birthCard'
+import { LIFE_PATH_NUMBERS, LIFE_PATH_YEAR_MIN, MASTER_NUMBERS } from '@core/utils/lifePath'
+import { NIGHT_COUNT, nightLabel, rauhnachtSeason, seasonLabel } from '@core/utils/rauhnaechte'
+import { lifePathContent, type LifePathCopy, type LifePathText } from '@/features/numerology/content'
+import { RAUHNAECHTE_COPY } from '@/features/reading/content'
+import { RAUHNACHT_MONTHS, RAUHNACHT_TOOL_COPY, RAUHNAECHTE_GUIDE, nightCounts, type NightCount } from '@/features/reading/rauhnaechteGuide'
 import type { Locale } from '@/routes/locales'
+import { markdownAppBlocks, type AppBlock } from './blocks'
+import { readLongformSource } from './longform'
 
 export const APP_TOOLS_SCHEMA = 1
 export const MAJOR_ARCANA_COUNT = 22
@@ -87,12 +94,152 @@ export interface AppTools {
     /** 22 entries, index = Major Arcana card id 0–21: the theme of a year under the card. */
     cards: { id: number; theme: string }[]
   }
+  /** Milestone 4: life path number calculator (/life-path-number-calculator). */
+  lifePath: AppLifePath
+  /** Milestone 4, German only (the page exists only in German): the Rauhnächte. Left out in other languages. */
+  rauhnaechte?: AppRauhnaechte
+}
+
+export interface AppLifePath {
+  /** Earliest birth year the form offers (the latest is the current year). */
+  yearMin: number
+  numbers: number[]
+  masterNumbers: number[]
+  /** "Lebenszahl {n}" / "Life Path Number {n}". */
+  numberName: string
+  /** Between number and theme in headings (": ", French " : "). */
+  colon: string
+  /** Heading of a number's section ("{n}"). */
+  heading: string
+  copy: Omit<LifePathCopy, 'title' | 'description' | 'linkLabel' | 'home'>
+  /** 12 entries: 1–9, 11, 22, 33. */
+  texts: LifePathText[]
+}
+
+export interface AppRauhnaechte {
+  /** The season the website shows today (2026 = 2026/27; a new one from 7 January). */
+  season: number
+  seasonLabel: string
+  title: string
+  lead: string
+  /** The twelve nights, counted from 24/25 December. `start` = the evening the night begins. */
+  nights: { night: number; label: string; start: string; month: string; question: string }[]
+  /** "{month}", "{n}", "{date}" are placeholders. */
+  copy: { standsFor: string; night: string; draw: string; reset: string }
+  counts: NightCount[]
+  guide: {
+    start: { title: string; lead: string; firstEvening: string; nights: string; from: string; to: string; paragraphs: string[] }
+    wishes: {
+      title: string
+      lead: string
+      needTitle: string
+      need: string[]
+      stepsTitle: string
+      steps: string[]
+      troubleTitle: string
+      trouble: string[]
+      honestTitle: string
+      honest: string
+      printTitle: string
+      printIntro: string
+      sheetTitle: string
+      sheetNote: string
+    }
+    switzerland: { title: string; paragraphs: string[] }
+    faqTitle: string
+    faq: { question: string; answer: string }[]
+    newYear: { title: string; text: string; link: string }
+  }
+  /** The page's explainer (content/pages/de/rauhnaechte.md). */
+  explainer: AppBlock[]
+}
+
+/** Today's date in Zurich as a local Date at noon (the website's season rule reads local fields). */
+function zurichToday(now = new Date()): Date {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich', year: 'numeric', month: '2-digit', day: '2-digit' })
+      .formatToParts(now)
+      .map((p) => [p.type, p.value]),
+  )
+  return new Date(Number(parts.year), Number(parts.month) - 1, Number(parts.day), 12)
+}
+
+function buildLifePath(lang: Locale): AppLifePath {
+  const content = lifePathContent(lang)
+  // The page's meta title/description, link label and breadcrumb are left out.
+  const copy: Partial<LifePathCopy> = { ...content.copy }
+  delete copy.title
+  delete copy.description
+  delete copy.linkLabel
+  delete copy.home
+  return {
+    yearMin: LIFE_PATH_YEAR_MIN,
+    numbers: [...LIFE_PATH_NUMBERS],
+    masterNumbers: [...MASTER_NUMBERS],
+    numberName: content.numberName,
+    colon: content.colon,
+    heading: content.heading,
+    copy: JSON.parse(JSON.stringify(copy)) as AppLifePath['copy'],
+    texts: content.texts.map((t) => ({ ...t, keywords: [...t.keywords] as unknown as LifePathText['keywords'] })),
+  }
+}
+
+/** The ISO date of 24 December + `days` in `season` (night 0 starts on the evening of 24 December). */
+function nightStart(season: number, night: number): string {
+  const d = new Date(Date.UTC(season, 11, 24 + night))
+  return d.toISOString().slice(0, 10)
+}
+
+export async function buildRauhnaechte(season: number): Promise<AppRauhnaechte> {
+  const label = seasonLabel(season)
+  const g = RAUHNAECHTE_GUIDE
+  const explainer = await readLongformSource('pages', 'de', 'rauhnaechte')
+  return {
+    season,
+    seasonLabel: label,
+    title: RAUHNAECHTE_COPY.h1(label),
+    lead: RAUHNAECHTE_COPY.lead,
+    nights: Array.from({ length: NIGHT_COUNT }, (_, night) => ({
+      night: night + 1,
+      label: nightLabel(night),
+      start: nightStart(season, night),
+      month: RAUHNACHT_MONTHS[night].month,
+      question: RAUHNACHT_MONTHS[night].question,
+    })),
+    copy: { ...RAUHNACHT_TOOL_COPY },
+    counts: nightCounts(season),
+    guide: {
+      start: { ...g.start, paragraphs: [...g.start.paragraphs] },
+      wishes: {
+        title: g.wishes.title,
+        lead: g.wishes.lead,
+        needTitle: g.wishes.needTitle,
+        need: [...g.wishes.need],
+        stepsTitle: g.wishes.stepsTitle,
+        steps: [...g.wishes.steps],
+        troubleTitle: g.wishes.troubleTitle,
+        trouble: [...g.wishes.trouble],
+        honestTitle: g.wishes.honestTitle,
+        honest: g.wishes.honest,
+        printTitle: g.wishes.printTitle,
+        printIntro: g.wishes.printIntro,
+        sheetTitle: g.wishes.sheetTitle(season + 1),
+        sheetNote: g.wishes.sheetNote,
+      },
+      switzerland: { title: g.switzerland.title, paragraphs: [...g.switzerland.paragraphs] },
+      faqTitle: g.faqTitle,
+      faq: g.faq.map((f) => ({ question: f.question, answer: f.answer })),
+      newYear: { ...g.newYear },
+    },
+    explainer: explainer ? markdownAppBlocks(explainer.markdown) : [],
+  }
 }
 
 const trimmed = (list: readonly string[]) => list.map((s) => s.trim())
 const variants = (value: string | readonly string[] | undefined) => (Array.isArray(value) ? [...value] : value ? [value as string] : []).map((s) => s.trim()).filter(Boolean)
 
-export async function buildAppTools(lang: Locale): Promise<AppTools> {
+/** `season`: the Rauhnächte season to show (default: the website's, from today's Zurich date). */
+export async function buildAppTools(lang: Locale, season: number = rauhnachtSeason(zurichToday())): Promise<AppTools> {
   await loadTarotTranslations(lang)
   const table = getAllTranslations(lang)
   const names = tarotDeck.map((card) => table[card.id].name.trim())
@@ -167,6 +314,8 @@ export async function buildAppTools(lang: Locale): Promise<AppTools> {
       },
       cards: majors.map((id) => ({ id, theme: (year.themes[id] ?? '').trim() })),
     },
+    lifePath: buildLifePath(lang),
+    ...(lang === 'de' ? { rauhnaechte: await buildRauhnaechte(season) } : {}),
   } satisfies Omit<AppTools, 'version'>
   return { version: createHash('sha256').update(JSON.stringify(body)).digest('hex').slice(0, 16), ...body }
 }

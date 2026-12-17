@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { LOCALES } from '@/routes/locales'
-import { buildAppSigns, parseDateRange } from './signs'
+import { buildAppSigns, buildSignEssay, parseDateRange } from './signs'
+import { badStrings } from './testing'
 
 describe('app signs', () => {
   it('parses the date ranges', () => {
@@ -20,4 +21,21 @@ describe('app signs', () => {
     expect(s.chineseYears.find((y) => y.year === 2027)).toMatchObject({ sign: 'goat', start: '2027-02-06' })
     expect(s.version).toMatch(/^[0-9a-f]{16}$/)
   })
+})
+
+describe('app signs, milestone 4', () => {
+  it.each(LOCALES)('has the moon signs, the 2027 texts and every essay in %s', async (lang) => {
+    const s = await buildAppSigns(lang)
+    expect(s.moonSigns.signs).toHaveLength(12)
+    for (const m of s.moonSigns.signs) expect(m.keywords.length, m.key).toBeGreaterThanOrEqual(3)
+    expect(s.chineseYearTexts).toHaveLength(1)
+    expect(s.chineseYearTexts[0].animals).toHaveLength(12)
+    expect(badStrings({ moonSigns: s.moonSigns, chineseYearTexts: s.chineseYearTexts })).toEqual([])
+    for (const sign of [...s.western.map((w) => w.key), ...s.chinese.map((c) => c.key)]) {
+      const essay = await buildSignEssay(lang, sign)
+      expect(essay?.blocks.length, `${lang} ${sign}`).toBeGreaterThan(5)
+      expect(badStrings(essay)).toEqual([])
+    }
+    expect(await buildSignEssay(lang, 'nope')).toBeNull()
+  }, 60_000)
 })

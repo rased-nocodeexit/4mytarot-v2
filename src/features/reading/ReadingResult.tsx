@@ -53,8 +53,6 @@ import {
   LAYOUTS,
   NO_ACCESS,
   contextualMeaning,
-  hashSeed,
-  pickVariant,
   positionDescKey,
   positionLabelKey,
   topicTheme,
@@ -67,6 +65,7 @@ import {
   type ZodiacKey,
 } from './logic'
 import { interpretationRequest } from './interpretationClient'
+import { DECISION_MIRROR_FRAME_KEYS, decisionMirrorTexts, moonBadgeLabel, SUIT_ENERGY_EMOJI, summaryParts } from './resultLogic'
 import { Notice, useNotice } from './Notice'
 import { GeneralMeaning, PersonalCardText, PersonalSynthesis, SelfHarmSupport, SensitiveNotice, usePersonalInterpretation } from './PersonalInterpretation'
 import {
@@ -250,36 +249,23 @@ function ResultView({
     [personal.interpretation],
   )
 
-  const summary = useMemo(() => {
-    const five = cards.length > 3
-    const lists = [
-      raw(five ? 'legung.result.summaryIntro5Card' : 'legung.result.summaryIntro'),
-      raw('legung.result.summaryMiddle'),
-      raw('legung.result.summaryEnd'),
-      raw(five ? 'legung.result.summaryConclusions5Card' : 'legung.result.summaryConclusions'),
-    ].map((v) => (Array.isArray(v) ? (v as readonly string[]) : [String(v ?? '')]))
-    // All four parts from the same style index, like v1.
-    const index = hashSeed(`${seed}:summary`) % Math.max(...lists.map((l) => l.length))
-    const [intro, middle, end, conclusion] = lists.map((l) => l[index] ?? l[0] ?? '')
-    return { intro, middle, end, conclusion }
-  }, [cards.length, raw, seed])
+  // All four parts from the same style index, like v1.
+  const summary = useMemo(() => summaryParts(raw, cards.length, seed), [cards.length, raw, seed])
 
   // Decision Mirror: variants by the sum of the card ids, exactly like v1.
   const mirror = useMemo(() => {
     if (layout !== 'decisionMirror') return null
-    const sum = cards.reduce((s, c) => s + c.id, 0)
-    const at = (key: string, offset: number) => pickVariant(raw(key) as string | readonly string[] | undefined, sum + offset)
+    const texts = decisionMirrorTexts(
+      raw,
+      cards.map((c) => c.id),
+    )
     return {
       title: t('legung.result.decisionMirror.synthesis.title'),
-      intro: at('legung.result.decisionMirror.synthesis.intro', 0),
-      conclusion: at('legung.result.decisionMirror.synthesis.conclusion', 1),
+      intro: texts.intro,
+      conclusion: texts.conclusion,
       reflectionTitle: t('legung.result.decisionMirror.reflectionQuestion.title'),
-      reflectionQuestion: at('legung.result.decisionMirror.reflectionQuestions', 2),
-      frames: {
-        chance: pick('reading.decisionMirror.chanceFrame'),
-        risk: pick('reading.decisionMirror.riskFrame'),
-        blockade: pick('reading.decisionMirror.coreFrame'),
-      } as Record<string, string>,
+      reflectionQuestion: texts.reflectionQuestion,
+      frames: Object.fromEntries(Object.entries(DECISION_MIRROR_FRAME_KEYS).map(([position, key]) => [position, pick(key)])) as Record<string, string>,
     }
   }, [layout, cards, raw, t, pick])
 
@@ -364,7 +350,7 @@ function ResultView({
     }
   }
 
-  const moonLabel = t('legung.result.moonSign').replace(/\s*\((symbolisch|symbolic|simbólico|symbolique|simbolico|sembolik)\)/, '')
+  const moonLabel = moonBadgeLabel(t('legung.result.moonSign'))
 
   return (
     <article className={cn(styles.stepIn, 'mx-auto max-w-6xl')} aria-labelledby="result-title">
@@ -729,7 +715,7 @@ function ResultView({
                 {suitEnergy ? (
                   <div className={cn('rounded-2xl bg-white/[0.06] p-5 ring-1 ring-white/10', !zodiacImpulse && 'sm:col-span-2')}>
                     <h4 className="mb-2 flex items-center gap-2 text-sm font-bold text-white">
-                      <span aria-hidden>{{ cups: '💧', wands: '🔥', swords: '⚔️', pentacles: '🌿' }[suitEnergy.suitEnergyType as 'cups']}</span>
+                      <span aria-hidden>{SUIT_ENERGY_EMOJI[suitEnergy.suitEnergyType as 'cups']}</span>
                       {t('legung.result.closingImpulse.suitEnergyTitle')}
                     </h4>
                     <p className="leading-relaxed text-white/85">{suitEnergy.suitEnergyImpulseText}</p>

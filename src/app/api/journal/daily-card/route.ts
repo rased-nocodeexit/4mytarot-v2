@@ -1,13 +1,18 @@
-import { DailyDrawBody, getStreak, recordDailyDraw } from '@/features/journal/server'
+import { DailyDrawBody, getStreak, getTodaysDraw, recordDailyDraw } from '@/features/journal/server'
 import { errorResponse, requireUser } from '@/server/auth/guards'
 import { assertSameOrigin, noStore, readJson } from '@/server/http'
 import { rateLimit } from '@/server/rateLimit'
 
-/** GET → { streak: Streak } of the signed-in user. */
+/**
+ * GET → { streak: Streak, day: 'YYYY-MM-DD', today: { cardId, reversed } | null } of the signed-in
+ * user: `today` is the card already drawn this Zurich day (website or app), so the app can show
+ * it instead of drawing again.
+ */
 export async function GET() {
   try {
     const user = await requireUser()
-    return Response.json({ streak: await getStreak(user._id) }, { headers: noStore })
+    const [streak, today] = await Promise.all([getStreak(user._id), getTodaysDraw(user._id)])
+    return Response.json({ streak, day: today.day, today: today.card }, { headers: noStore })
   } catch (error) {
     return errorResponse(error)
   }

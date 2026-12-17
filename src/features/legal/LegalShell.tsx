@@ -9,7 +9,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { overlineClass, PageHeader, panelClass } from '@/ui/page'
 import { Container, Prose } from '@/ui/primitives'
-import type { TocItem } from './toc'
+import { codeTextsAsOf, type TocItem } from './toc'
 
 type LegalKey = 'imprint' | 'privacy' | 'accountDeletion' | 'terms' | 'affiliateTerms' | 'disclaimer' | 'adsDisclaimer'
 
@@ -27,8 +27,7 @@ const LEGAL_LINKS: { key: LegalKey; label: string }[] = [
 export async function fallbackAsOf(locale: Locale) {
   const { t } = await getTranslator(locale)
   // The legal texts in the code were last revised on LEGAL_TEXTS_MODIFIED (Dec 2026).
-  const month = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date('2026-12-13T12:00:00Z'))
-  return `${t('common.asOf')} ${month}`
+  return codeTextsAsOf(locale, t('common.asOf'))
 }
 
 /**
