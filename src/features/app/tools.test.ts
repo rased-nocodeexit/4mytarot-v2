@@ -64,3 +64,26 @@ describe('tool algorithms the app re-implements (test vectors for docs/app/API.m
     expect(() => yearCard(31, 4, 2027)).toThrow(RangeError)
   })
 })
+
+describe('app tools bundle, milestone 4', () => {
+  it.each(LOCALES)('has the 12 life path texts in %s; Rauhnächte only in German', async (lang) => {
+    const tools = await buildAppTools(lang, 2026)
+    expect(tools.lifePath.texts.map((t) => t.number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33])
+    expect(tools.lifePath.masterNumbers).toEqual([11, 22, 33])
+    for (const t of tools.lifePath.texts) expect(t.keywords).toHaveLength(3)
+    expect(tools.lifePath.copy.faq.length).toBeGreaterThan(0)
+    expect(tools.rauhnaechte !== undefined).toBe(lang === 'de')
+  }, 60_000)
+
+  it('dates the twelve nights of the season and fills the sheet title', async () => {
+    const r = (await buildAppTools('de', 2026)).rauhnaechte!
+    expect(r.seasonLabel).toBe('2026/27')
+    expect(r.nights).toHaveLength(12)
+    expect(r.nights[0]).toMatchObject({ night: 1, label: '24./25. Dezember', start: '2026-12-24', month: 'Januar' })
+    expect(r.nights[7]).toMatchObject({ label: '31. Dezember/1. Januar', start: '2026-12-31' })
+    expect(r.nights[11]).toMatchObject({ label: '4./5. Januar', start: '2027-01-04', month: 'Dezember' })
+    expect(r.guide.wishes.sheetTitle).toBe('Meine 13 Wünsche für 2027')
+    expect(r.counts).toHaveLength(3)
+    expect(r.explainer.length).toBeGreaterThan(0)
+  })
+})

@@ -33,3 +33,21 @@ export async function appRaw(lang: Locale): Promise<(key: string) => Translation
   const fallback = lang === 'de' ? table : ((await TABLES.de()) as Record<string, TranslationValue>)
   return (key: string) => table[key] ?? fallback[key]
 }
+
+/**
+ * Every text under the given key prefixes (German first, then the language on top, like
+ * pickMessages), first variant, empty ones left out.
+ */
+export async function appMessages(lang: Locale, prefixes: readonly string[]): Promise<Record<string, string>> {
+  const table = (await TABLES[lang]()) as Record<string, TranslationValue>
+  const fallback = lang === 'de' ? table : ((await TABLES.de()) as Record<string, TranslationValue>)
+  const out: Record<string, string> = {}
+  for (const source of [fallback, table]) {
+    for (const [key, value] of Object.entries(source)) {
+      if (!prefixes.some((p) => key === p || key.startsWith(p))) continue
+      const text = firstVariant(value)
+      if (text) out[key] = text
+    }
+  }
+  return Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)))
+}

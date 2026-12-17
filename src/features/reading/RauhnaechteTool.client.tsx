@@ -14,23 +14,8 @@ import { cn } from '@/ui/cn'
 import { AgeGateProvider, useAgeGate } from './AgeGate.client'
 import { useStoredValue, writeStorage } from './client-utils'
 import { DECK_SIZE } from './logic'
+import { RAUHNACHT_MONTHS, RAUHNACHT_TOOL_COPY } from './rauhnaechteGuide'
 import { styles } from './motion'
-
-/** v1 copy: the month each night stands for and its question. */
-export const RAUHNACHT_MONTHS: { month: string; question: string }[] = [
-  { month: 'Januar', question: 'Was möchte ich im neuen Jahr beginnen?' },
-  { month: 'Februar', question: 'Was braucht in meinem Alltag mehr Geduld?' },
-  { month: 'März', question: 'Wo möchte ich mutiger sein?' },
-  { month: 'April', question: 'Was darf wachsen, wenn ich es in Ruhe lasse?' },
-  { month: 'Mai', question: 'Wen oder was möchte ich näher an mich heranlassen?' },
-  { month: 'Juni', question: 'Was gibt mir gerade die meiste Energie?' },
-  { month: 'Juli', question: 'Worauf freue ich mich wirklich?' },
-  { month: 'August', question: 'Was mache ich gut, ohne es zu bemerken?' },
-  { month: 'September', question: 'Was möchte ich ordnen oder abschließen?' },
-  { month: 'Oktober', question: 'Was möchte ich ernten, was liegen lassen?' },
-  { month: 'November', question: 'Wovon möchte ich mich verabschieden?' },
-  { month: 'Dezember', question: 'Wofür bin ich am Ende des Jahres dankbar?' },
-]
 
 type Drawn = Record<number, number>
 
@@ -86,10 +71,10 @@ function Nights({ season, names, lexicon }: { season: number; names: string[]; l
               <div className="flex min-w-0 flex-1 flex-col">
                 <p className="mb-3 inline-flex w-fit items-center gap-1.5 rounded-full bg-accent-soft px-2.5 py-1 text-xs font-bold text-accent">
                   <Moon className="size-3" aria-hidden />
-                  Steht für den {month}
+                  {RAUHNACHT_TOOL_COPY.standsFor.replace('{month}', month)}
                 </p>
                 <h2 className="mb-1.5 hyphens-auto font-serif text-[1.2rem] font-[450] leading-tight tracking-[-0.01em] text-ink">
-                  {night + 1}. Nacht: {nightLabel(night)}
+                  {RAUHNACHT_TOOL_COPY.night.replace('{n}', String(night + 1)).replace('{date}', nightLabel(night))}
                 </h2>
                 <p className="mb-4 text-sm leading-relaxed text-ink-muted">{question}</p>
                 <div className="mt-auto">
@@ -108,7 +93,7 @@ function Nights({ season, names, lexicon }: { season: number; names: string[]; l
                   ) : (
                     <button type="button" onClick={() => void draw(night)} className={buttonClass('secondary', 'md')}>
                       <Sparkles className="size-4 text-accent" aria-hidden />
-                      Karte ziehen
+                      {RAUHNACHT_TOOL_COPY.draw}
                     </button>
                   )}
                 </div>
@@ -136,7 +121,7 @@ function Nights({ season, names, lexicon }: { season: number; names: string[]; l
         <p className="mt-8 text-center">
           <button type="button" onClick={() => writeStorage(storageKey, null)} className={buttonClass('ghost', 'md')}>
             <RotateCcw className="size-4" aria-hidden />
-            Alle Karten zurücklegen
+            {RAUHNACHT_TOOL_COPY.reset}
           </button>
         </p>
       ) : null}
