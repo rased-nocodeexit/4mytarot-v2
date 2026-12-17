@@ -19,6 +19,10 @@ beforeAll(async () => {
   server = await MongoMemoryServer.create()
   client = await new MongoClient(server.getUri()).connect()
   db = client.db('apple-tokens-test')
+  // In the full suite the module mock above is not always the getDb appleTokens.ts ends up
+  // with; point the shared connection at the same in-memory db as well (as webhook.test.ts does).
+  process.env.MONGODB_URI = server.getUri()
+  process.env.MONGODB_DB = 'apple-tokens-test'
 }, 120_000)
 
 afterAll(async () => {
