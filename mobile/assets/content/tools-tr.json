@@ -1,0 +1,1603 @@
+{
+  "version": "fc7835a191673383",
+  "schema": 1,
+  "lang": "tr",
+  "names": [
+    "Deli",
+    "Büyücü",
+    "Baş Rahibe",
+    "İmparatoriçe",
+    "İmparator",
+    "Başrahip",
+    "Aşıklar",
+    "Savaş Arabası",
+    "Güç",
+    "Ermiş",
+    "Kader Çarkı",
+    "Adalet",
+    "Asılan Adam",
+    "Ölüm",
+    "Denge",
+    "Şeytan",
+    "Kule",
+    "Yıldız",
+    "Ay",
+    "Güneş",
+    "Mahkeme",
+    "Dünya",
+    "Asaların Ası",
+    "Asaların İkisi",
+    "Asaların Üçü",
+    "Asaların Dörtlüsü",
+    "Asaların Beşlisi",
+    "Asaların Altısı",
+    "Asaların Yedilisi",
+    "Asaların Sekizlisi",
+    "Asaların Dokuzlusu",
+    "Asaların Onlusu",
+    "Asaların Prensi",
+    "Asaların Şövalyesi",
+    "Asaların Kraliçesi",
+    "Asaların Kralı",
+    "Kupaların Ası",
+    "Kupaların İkisi",
+    "Kupaların Üçü",
+    "Kupaların Dörtlüsü",
+    "Kupaların Beşlisi",
+    "Kupaların Altısı",
+    "Kupaların Yedilisi",
+    "Kupaların Sekizlisi",
+    "Kupaların Dokuzlusu",
+    "Kupaların Onlusu",
+    "Kupaların Prensi",
+    "Kupaların Şövalyesi",
+    "Kupaların Kraliçesi",
+    "Kupaların Kralı",
+    "Kılıçların Ası",
+    "Kılıçların İkisi",
+    "Kılıçların Üçü",
+    "Kılıçların Dörtlüsü",
+    "Kılıçların Beşlisi",
+    "Kılıçların Altısı",
+    "Kılıçların Yedilisi",
+    "Kılıçların Sekizlisi",
+    "Kılıçların Dokuzlusu",
+    "Kılıçların Onlusu",
+    "Kılıçların Prensi",
+    "Kılıçların Şövalyesi",
+    "Kılıçların Kraliçesi",
+    "Kılıçların Kralı",
+    "Tılsımların Ası",
+    "Tılsımların İkisi",
+    "Tılsımların Üçü",
+    "Tılsımların Dörtlüsü",
+    "Tılsımların Beşlisi",
+    "Tılsımların Altısı",
+    "Tılsımların Yedilisi",
+    "Tılsımların Sekizlisi",
+    "Tılsımların Dokuzlusu",
+    "Tılsımların Onlusu",
+    "Tılsımların Prensi",
+    "Tılsımların Şövalyesi",
+    "Tılsımların Kraliçesi",
+    "Tılsımların Kralı"
+  ],
+  "yesNo": {
+    "labels": {
+      "yes": "Evet",
+      "no": "Hayır",
+      "maybe": "Belki",
+      "heading": "Evet mi hayır mı?"
+    },
+    "copy": {
+      "questionPlaceholder": "Sorun (isteğe bağlı) …",
+      "draw": "Kart çek",
+      "again": "Yeni soru sor",
+      "yourCard": "Kartın",
+      "reversedTitle": "Evet/hayır sorularında ters kartlar",
+      "reversedText": "Burada yalnızca düz kart çekiyoruz. Ters kartlarla okursan ters konum cevabı genellikle yumuşatır: evet “evet, ama henüz değil” olur.",
+      "limitsTitle": "Evet hayır tarotunun sınırları",
+      "limitsText": "Tarot tıbbi, hukuki veya finansal danışmanlığın yerini tutmaz ve geleceği öngörmez. Cevabı, üzerine düşünmek için bir başlangıç noktası olarak kullan."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Deli evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 1,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Büyücü evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 2,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Baş Rahibe net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 3,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda İmparatoriçe evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 4,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda İmparator evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 5,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Başrahip net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 6,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Aşıklar evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 7,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Savaş Arabası evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 8,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Güç evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 9,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Ermiş net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 10,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kader Çarkı evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 11,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Adalet net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 12,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Asılan Adam net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 13,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Ölüm hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 14,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Denge evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 15,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Şeytan hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 16,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kule hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 17,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Yıldız evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 18,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Ay hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 19,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Güneş evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 20,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Mahkeme evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 21,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Dünya evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 22,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 23,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların İkisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 24,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Üçü evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 25,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Dörtlüsü evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 26,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Asaların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 27,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Altısı evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 28,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Asaların Yedilisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 29,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Sekizlisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 30,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Asaların Dokuzlusu net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 31,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Asaların Onlusu hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 32,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Prensi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 33,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Şövalyesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 34,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Kraliçesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 35,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Asaların Kralı evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 36,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 37,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların İkisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 38,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Üçü evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 39,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kupaların Dörtlüsü net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 40,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kupaların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 41,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Altısı evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 42,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kupaların Yedilisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 43,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kupaların Sekizlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 44,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Dokuzlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 45,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Onlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 46,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Prensi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 47,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Şövalyesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 48,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Kraliçesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 49,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kupaların Kralı evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 50,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Kılıçların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 51,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kılıçların İkisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 52,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kılıçların Üçü hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 53,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kılıçların Dörtlüsü net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 54,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kılıçların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 55,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kılıçların Altısı net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 56,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kılıçların Yedilisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 57,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kılıçların Sekizlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 58,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kılıçların Dokuzlusu hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 59,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Kılıçların Onlusu hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 60,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kılıçların Prensi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 61,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kılıçların Şövalyesi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 62,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kılıçların Kraliçesi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 63,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Kılıçların Kralı net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 64,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 65,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Tılsımların İkisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 66,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Üçü evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 67,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Tılsımların Dörtlüsü net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 68,
+        "answer": "no",
+        "text": "Evet/hayır sorusunda Tılsımların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+      },
+      {
+        "id": 69,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Altısı evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 70,
+        "answer": "maybe",
+        "text": "Evet/hayır sorusunda Tılsımların Yedilisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+      },
+      {
+        "id": 71,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Sekizlisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 72,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Dokuzlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 73,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Onlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 74,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Prensi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 75,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Şövalyesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 76,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Kraliçesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+      },
+      {
+        "id": 77,
+        "answer": "yes",
+        "text": "Evet/hayır sorusunda Tılsımların Kralı evet anlamına gelir: kartın enerjisi niyetini destekler."
+      }
+    ]
+  },
+  "love": {
+    "copy": {
+      "prompt": "Aşkla ilgili sorunu düşün ve kaç kart çekeceğini seç.",
+      "one": "Bir kart çek",
+      "three": "Üç kart çek",
+      "again": "Yeniden çek",
+      "single": "Aşk kartın",
+      "positions": [
+        "Sen",
+        "Aranızdaki bağ",
+        "Sonraki adım"
+      ],
+      "reflect": "Düşünmek için",
+      "questions": [
+        "Bunun hangi yanını kendinde tanıyorsun, hangisini görmemeyi yeğlerdin?",
+        "Bu, aranızda ya da seninle aklındaki kişi arasında nerede kendini gösteriyor?",
+        "Bunun hangi kısmını başka birini beklemeden kendin yapabilirsin?"
+      ],
+      "singleQuestion": "Bu kart sende ne uyandırıyor: onay mı, itiraz mı, rahatlama mı?",
+      "limitsTitle": "Aşk tarotu neyi yapamaz?",
+      "limitsText": "Kartlar birinin geri dönüp dönmeyeceğini, arayıp aramayacağını ya da kalıp kalmayacağını önceden söylemez; bir konuşmanın ya da terapinin yerini de tutmaz. Çektiğin kartı üzerine düşüneceğin bir imge olarak al. Karar senindir."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "texts": [
+          "Aşkta yeni ve heyecan verici bir dönem başlıyor. Kalbini aç.",
+          "Romantizm hiç beklemediğin bir anda kapını çalabilir. Hazırlıklı ol.",
+          "İlişkinde kendiliğinden gelişen anların tadını çıkar, mükemmeli arama.",
+          "Aşkın kozmik dansında yeni bir melodi başlıyor; ruh eşin yakınlarda olabilir.",
+          "Yeni biriyle tanışmak ya da ilişkine taze bir soluk getirmek için harika bir zaman.",
+          "Kalbini korumak yerine açmayı dene. Kırılgan olmayı göze almak gerçek bir bağı mümkün kılar."
+        ]
+      },
+      {
+        "id": 1,
+        "texts": [
+          "İlişkinde aktif rol al ve istediğin değişimleri sen başlat.",
+          "Çekiciliğin ve karizman doruklarda. Bu enerjiyi olumlu kullan.",
+          "Aşk hayatında yaratıcı yaklaşımlar mucizeler yaratabilir.",
+          "Aşkın simyası elinde; iki kalbi birleştiren formülü keşfet.",
+          "İlişkine biraz yaratıcılık katmak her şeyi değiştirebilir.",
+          "Sevdiğin kişiye hislerini açmaktan çekinme. Açık olmak bağı güçlendirir."
+        ]
+      },
+      {
+        "id": 2,
+        "texts": [
+          "Aşkta gizli duygular yüzeye çıkmak üzere.",
+          "Partnerinin söylemediklerini de dinlemeyi öğren.",
+          "Romantik bir bağ beklenmedik bir derinlik kazanabilir.",
+          "Aşkın en derin gizemleri yüzeye çıkmaya hazırlanıyor.",
+          "İlişkinde söylenmeyenler, söylenenlerden daha önemli olabilir.",
+          "Partnerinin ihtiyaçlarını sezgiyle anlama yeteneğin güçlü. Buna güven."
+        ]
+      },
+      {
+        "id": 3,
+        "texts": [
+          "Aşk hayatında verimli ve tutkulu bir dönem başlıyor.",
+          "İlişkin derinleşiyor; belki aileye yeni bir üye katılması gündemde.",
+          "Şefkat ve sevgi verdikçe daha fazlasını alabilirsin.",
+          "Aşkın tohumları ekildi; sabırla sula, zamanı gelince çiçek açar.",
+          "İlişkine daha fazla fiziksel yakınlık ve sıcaklık kat.",
+          "Partnerine olan sevgini küçük jestlerle göster. Bu onun için çok şey ifade eder."
+        ]
+      },
+      {
+        "id": 4,
+        "texts": [
+          "İlişkinde güven ve istikrar ön planda.",
+          "Partnerinle sınırları ve beklentileri netleştir.",
+          "Koruyan ve destekleyen bir partner ol.",
+          "Aşkta sağlam bir kale kuruyor, duvarlarını sevgiyle örüyorsun.",
+          "İlişkinde net sınırlar koymak sevgiyi zayıflatmaz, güçlendirir.",
+          "Partnerin için güvenli bir liman ol. İstikrar en büyük armağandır."
+        ]
+      },
+      {
+        "id": 5,
+        "texts": [
+          "Geleneksel bir ilişki ya da evlilik gündemde olabilir.",
+          "Ortak değerler üzerine kurulu bir bağ güçleniyor.",
+          "Ailelerin onayı ya da desteği önem kazanıyor.",
+          "Aşkın kadim ritüelleri seni çağırıyor; kutsal bir birliktelik mümkün.",
+          "Ortak değerler üzerine kurulan ilişkiler daha dayanıklı olur.",
+          "Ailenin görüşleri önemli olsa da kalbinin sesini de dinle."
+        ]
+      },
+      {
+        "id": 6,
+        "texts": [
+          "Romantik bir ilişki önemli bir dönüm noktasına geliyor.",
+          "Ruh eşinle karşılaşma ihtimali güçlü.",
+          "Mevcut ilişkinde tutkuyu yeniden keşfedebilirsin.",
+          "İki ruhun birleşimi yıldızlarda yazılı; kozmik aşk kapında.",
+          "İlişkin yeni bir aşamaya geçebilir – buna hazır ol.",
+          "Aşk bazen korkutucu olabilir ama kalbini açmaya değer."
+        ]
+      },
+      {
+        "id": 7,
+        "texts": [
+          "İlişkinde etkin ve kararlı bir yaklaşım gerekiyor.",
+          "Sevdiğin kişi için mücadele etmekten çekinme.",
+          "Ego savaşlarından uzak dur, birlikte ilerlemeye odaklan.",
+          "Aşk savaşında zafer, kalplerin birleşmesiyle kazanılır.",
+          "İlişkin için çaba göster – güzel şeyler emek ister.",
+          "Birlikte mücadele ettiğinizde bağınız güçlenir. Bir takım olun."
+        ]
+      },
+      {
+        "id": 8,
+        "texts": [
+          "İlişkinde sabır ve anlayış mucizeler yaratabilir.",
+          "Partnerini olduğu gibi kabul etmeyi öğren.",
+          "Sevgi bütün engelleri aşacak güce sahip.",
+          "Aşkın aslanı sevgiyle evcilleştirilir; sabrın meyvesini verecek.",
+          "İlişkide sabır göstermek bazen en zor ama en değerli şeydir.",
+          "Partnerini yargılamak yerine anlamaya çalış. Bu, ilişkiyi dönüştürür."
+        ]
+      },
+      {
+        "id": 9,
+        "texts": [
+          "Bir ilişkide kişisel alan ve bağımsızlık önemli.",
+          "Belki bir süre yalnız kalıp kendini tanıman gerekiyor.",
+          "Gerçek sevgi önce kendini sevmekle başlar.",
+          "Aşkta Ermiş önce kendi kalbini keşfeder; iç yolculuğa çık.",
+          "İlişkinizde iki tarafın da kişisel alana ihtiyacı var.",
+          "Kendini tanımadan bir başkasıyla derin bir bağ kurmak zor. Önce kendine dön."
+        ]
+      },
+      {
+        "id": 10,
+        "texts": [
+          "Aşk hayatında beklenmedik gelişmeler olabilir.",
+          "Bir ilişki yeni bir evreye geçiyor.",
+          "Kader seni doğru kişiyle buluşturuyor olabilir.",
+          "Aşkın çarkı dönüyor; kaderin sana hazırladığı sürprize hazır ol.",
+          "İlişkinde yeni bir dönem başlıyor – onu heyecanla karşıla.",
+          "Aşkta hayal kırıklığı yaşadıysan, hayatın sana daha iyisini getirebileceğini unutma."
+        ]
+      },
+      {
+        "id": 11,
+        "texts": [
+          "İlişkinde dürüstlük ve şeffaflık önemli.",
+          "Adil ve dengeli bir ortaklık kur.",
+          "Geçmişin yaralarını iyileştirmek için gerçeklerle yüzleş.",
+          "Aşkta adalet, karşılıklı saygı ve dürüstlükle sağlanır.",
+          "İlişkinizde eşit söz hakkı ve karşılıklı saygı temel olmalı.",
+          "Geçmiş kırgınlıkları affetmek hem seni hem ilişkini özgürleştirir."
+        ]
+      },
+      {
+        "id": 12,
+        "texts": [
+          "İlişkinde fedakârlık gerekebilir.",
+          "Partnerinin bakış açısını anlamaya çalış.",
+          "Beklemek, ilişkin için şu an en doğru adım olabilir.",
+          "Aşkta teslimiyet, kalbin en cesur hareketi olabilir.",
+          "Partnerinin bakış açısını anlamak ilişkiyi derinleştirir.",
+          "İlişkin için gösterdiğin sabır gerçekten takdire değer. Bu emek karşılıksız kalmayabilir."
+        ]
+      },
+      {
+        "id": 13,
+        "texts": [
+          "Bir ilişki sona eriyor ya da köklü bir dönüşüm geçiriyor.",
+          "Eski kalıpları bıraktığında yeni bir aşk mümkün.",
+          "İlişkin yeniden doğabilir, ama önce eskinin ölmesi gerekir.",
+          "Aşkta ölüm ve yeniden doğuş; kalpten kalbe bir dönüşüm yaşanıyor.",
+          "Eski ilişki dinamikleri artık işlemiyor. İlişkiyi yeniden tanımlama zamanı.",
+          "Bir ilişkinin bitmesi dünyanın sonu değil. Daha güzelini hak ediyorsun."
+        ]
+      },
+      {
+        "id": 14,
+        "texts": [
+          "İlişkinde denge ve uyum yerine oturuyor.",
+          "Alma ve verme dengesini koru.",
+          "Sabırlı ol; ilişkin olgunlaşıyor.",
+          "Aşkın simyası iki kalbi kusursuz bir dengede tutuyor.",
+          "İlişkinizde iki tarafın ihtiyaçları da dengelenmeli.",
+          "İlişkin olgunlaşıyor. Bu sürece güven ve sabırlı ol."
+        ]
+      },
+      {
+        "id": 15,
+        "texts": [
+          "İlişkinde sağlıksız bağımlılıklar olabilir.",
+          "Tutku ile saplantı arasındaki farkı gör.",
+          "Özgür bir aşk için önce kendini özgürleştir.",
+          "Aşkın gölgesinde tutkuyla saplantı arasındaki ince çizgiyi gör.",
+          "Sağlıksız ilişki dinamiklerini tanı ve değiştir.",
+          "İlişkindeki sağlıksız kalıpları fark etmek cesaret ister. Bu adımı çoktan attın bile."
+        ]
+      },
+      {
+        "id": 16,
+        "texts": [
+          "İlişkinde beklenmedik bir gelişme yaşanabilir.",
+          "Yalan üzerine kurulu bağlar çözülüyor.",
+          "Bu sarsıntı daha sağlıklı bir ilişkinin habercisi olabilir.",
+          "Aşkın kulesi yıkılıyor; ama enkazın içinden daha güçlü bir bağ doğabilir.",
+          "İlişkindeki sorunları artık görmezden gelme.",
+          "Bu kriz ilişkinizi bitirebilir de güçlendirebilir de. Seçim ikinizin elinde."
+        ]
+      },
+      {
+        "id": 17,
+        "texts": [
+          "Aşkta umut ve yenilenme zamanı.",
+          "İdeal aşk mümkün; hayallerinden vazgeçme.",
+          "İlişkin iyileşiyor ve güzelleşiyor.",
+          "Aşkın yıldızı parlıyor; ideallerine inan, gerçek olabilirler.",
+          "İlişkinde yeni bir sayfa açmanın tam zamanı.",
+          "Aşk hayatın güzelleşiyor. Bu sürece güven ve açık ol."
+        ]
+      },
+      {
+        "id": 18,
+        "texts": [
+          "İlişkinde belirsizlik ya da gizli duygular var.",
+          "Partnerinin ya da kendi duygularının ne kadar gerçek olduğunu sorgula.",
+          "Romantik yanılsamalara dikkat et.",
+          "Aşkın gölgesinde saklanan duygular yüzeye çıkmak istiyor.",
+          "İlişkinde açık konuşma zamanı gelmiş olabilir.",
+          "Belirsizlik ilişkide stres yaratıyor. Duygularını paylaşmak seni rahatlatır."
+        ]
+      },
+      {
+        "id": 19,
+        "texts": [
+          "Aşkta mutlu ve parlak bir dönem başlıyor.",
+          "İlişkin neşe ve sıcaklıkla doluyor.",
+          "Yeni bir aşk çok yakında olabilir ya da mevcut aşkın parlıyor.",
+          "Aşkın güneşi tepede; ilişkin altın çağını yaşıyor.",
+          "İlişkine neşe ve eğlence katmanın tam zamanı.",
+          "Aşk hayatın güzelleşiyor. Bu mutluluğu birlikte kutlayın."
+        ]
+      },
+      {
+        "id": 20,
+        "texts": [
+          "Bir ilişkiyi ya da aşk hayatını gözden geçirme zamanı.",
+          "Affetme ve yenilenme fırsatı önünde.",
+          "Hayatına girebilecek kişiye hazır ol.",
+          "Aşkın son mahkemesinde kalpler tartılıyor; dürüstlük kurtaracak.",
+          "İlişkini dürüstçe değerlendir – ne işliyor, ne işlemiyor?",
+          "Affetmek hem seni hem ilişkini özgürleştirir."
+        ]
+      },
+      {
+        "id": 21,
+        "texts": [
+          "İlişkinde bütünlük ve uyum hissediyorsun.",
+          "Aşk yolculuğunda önemli bir dönüm noktasına ulaştın.",
+          "Evlilik ya da uzun vadeli bir bağlılık gündemde olabilir.",
+          "Aşkın kozmik dansında kusursuz bir uyum yakalandı; kutla.",
+          "İlişkin güzel bir noktaya geldi. Bu anın tadını çıkar.",
+          "İlişkinde derin bir doyum hissediyorsan, bu birlikte gösterdiğiniz çabanın sonucu."
+        ]
+      },
+      {
+        "id": 22,
+        "texts": [
+          "Aşkta yeni ve heyecan verici bir başlangıç.",
+          "Tutku ve çekim artıyor.",
+          "İlişkine yeni bir enerji kat.",
+          "Aşkın kutsal alevi yeniden tutuşuyor; ruhlar arasındaki bağ derinleşiyor.",
+          "Yeni biriyle tanışma ya da ilişkine taze bir heyecan katma fırsatı.",
+          "Kalbindeki sıcaklığı paylaşmaktan çekinme. Sevgi verildikçe büyür."
+        ]
+      },
+      {
+        "id": 23,
+        "texts": [
+          "İlişkinde yeni deneyimler ve keşifler.",
+          "Geleceği birlikte planlama zamanı.",
+          "Belki birlikte çıkılacak bir yolculuk romantizmi artırır.",
+          "İki ruhun yol haritası bir buluşma noktasına yaklaşıyor; aradaki çekim güçleniyor.",
+          "Partnerinle birlikte bir tatil ya da ortak bir proje planla.",
+          "İlişkinin nereye gittiğini düşünmek seni kaygılandırıyorsa, bunu birlikte konuşun."
+        ]
+      },
+      {
+        "id": 24,
+        "texts": [
+          "İlişkin yeni ve olumlu yönlere doğru genişliyor.",
+          "Birlikte bir gelecek kurma vizyonu güçleniyor.",
+          "Uzak mesafe ilişkisi ya da seyahat gündemde olabilir.",
+          "Aşkın ufukları genişliyor; ruh eşinle birlikte yeni dünyalar keşfedebilirsin.",
+          "İlişkinizi bir sonraki aşamaya taşımak için birlikte planlar yapın.",
+          "Sevgi büyüdükçe ilişkin de büyüyor. Bu güzel sürece güven."
+        ]
+      },
+      {
+        "id": 25,
+        "texts": [
+          "İlişkinde mutlu ve uyumlu bir dönem.",
+          "Evlilik, birlikte yaşama ya da ev alma gündemde olabilir.",
+          "Ailenin onayı ya da desteği önem kazanıyor.",
+          "Aşkın kutsal çatısı altında iki ruh dans ediyor; birlikteliğin bayramı yakın.",
+          "Partnerine özel bir akşam yemeği ya da sürpriz planla.",
+          "İlişkinizdeki uyum ikinizi de güçlendiriyor. Bu mutluluğu birlikte yaşayın."
+        ]
+      },
+      {
+        "id": 26,
+        "texts": [
+          "İlişkinde tartışmalar ya da uyumsuzluk.",
+          "Ego savaşlarından uzak dur.",
+          "Sağlıklı iletişim çatışmayı çözebilir.",
+          "Aşkın arenasında ego savaşları ruhları yaralar; silahları bırakıp kucaklaşın.",
+          "İlişkinizde aynı tartışmalar tekrar edip duruyorsa, çift terapisini düşünebilirsiniz.",
+          "Tartışmalar ilişkinin sonu değil, büyüme fırsatıdır. Birbirinizi dinleyin."
+        ]
+      },
+      {
+        "id": 27,
+        "texts": [
+          "İlişkinde güzel bir başarı ya da dönüm noktası.",
+          "Çift olarak birlikte elde ettiğiniz başarı kutlanıyor.",
+          "Sevgi ve destek seni zafere taşıyor.",
+          "Aşkın zafer bayrakları dalgalanıyor; birlikte kazanılan zafer en tatlısıdır.",
+          "Partnerinle birlikte bir başarıyı kutla; birlikte daha güçlüsünüz.",
+          "İlişkinizdeki uyum ve destek en büyük zaferiniz. Bunun kıymetini bilin."
+        ]
+      },
+      {
+        "id": 28,
+        "texts": [
+          "İlişkini korumak için mücadele etmen gerekebilir.",
+          "Dış baskılara karşı birlikte durun.",
+          "Savunmaya geçmek yerine açık iletişimi seç.",
+          "Aşkın kalesi saldırı altında ama onu birlikte savunduğunuzda yenilmezsiniz.",
+          "İlişkinize dışarıdan baskı varsa, partnerinle birlikte sınır koyun.",
+          "İlişkin için mücadele ediyorsan, bu sevginin gücünü gösterir."
+        ]
+      },
+      {
+        "id": 29,
+        "texts": [
+          "Aşkta işler hızlı gelişebilir.",
+          "Bir mesaj ya da haber bekleniyor.",
+          "Uzaktan gelen romantik bir ilgi.",
+          "Aşkın okları gökyüzünden yağıyor; beklenmedik bir mesaj kalbini hızlandırabilir.",
+          "DM'den ya da hiç beklemediğin bir yerden romantik bir ilgi gelebilir.",
+          "Aşkta işler hızla ilerliyorsa heyecanını paylaş ama ayakların yere bassın."
+        ]
+      },
+      {
+        "id": 30,
+        "texts": [
+          "Geçmişteki yaralar ilişkini etkiliyor olabilir.",
+          "Güven oluşması zaman alabilir.",
+          "Savunma duvarlarını yavaş yavaş indir.",
+          "Aşkın yaralı kalbi şifa arıyor; geçmişin gölgelerini ışıkla aydınlat.",
+          "Geçmiş ilişkilerin izleri seni korkutuyor olabilir. Yeni başlangıçlara şans ver.",
+          "Güven kurmak zaman alır ve bunda bir sorun yok. Kendi temponda ilerle."
+        ]
+      },
+      {
+        "id": 31,
+        "texts": [
+          "İlişkideki sorumluluklar ağırlaşmış olabilir.",
+          "Yükleri paylaşın, birlikte taşıyın.",
+          "Aşırı fedakârlık ilişkiye zarar verebilir.",
+          "Aşkın yükü iki omuzda daha hafiftir; birlikte taşıyın ya da bir kısmını bırakın.",
+          "Sorumlulukları partnerinle eşit paylaşmak ilişkinizi güçlendirir.",
+          "Kendini ilişkide tükenmiş hissediyorsan, ihtiyaçlarını dile getir."
+        ]
+      },
+      {
+        "id": 32,
+        "texts": [
+          "Aşkta yeni ve heyecan verici gelişmeler.",
+          "Genç ve enerjik bir bağ.",
+          "Flört ve eğlence zamanı.",
+          "Aşkın genç kıvılcımı dans ediyor; taze ve heyecanlı bir bağ kapıda olabilir.",
+          "Yeni tanışmalar ya da ilişkine taze bir soluk katma fırsatı.",
+          "Aşkta kendiliğinden ol. Bazen en güzel anlar planlanmamış olanlardır."
+        ]
+      },
+      {
+        "id": 33,
+        "texts": [
+          "Tutkulu ve heyecanlı bir romantizm.",
+          "Hızlı gelişen bir ilişki.",
+          "Beklenmedik romantik maceralar.",
+          "Aşkın ateşten atı dörtnala koşuyor; tutkulu ve heyecanlı bir romantizm kapıda olabilir.",
+          "Kendiliğinden bir buluşma ya da romantik bir jest ilişkine ateş katabilir.",
+          "Tutkulu duyguların çok güzel ama partnerinin temposuna da saygı göster."
+        ]
+      },
+      {
+        "id": 34,
+        "texts": [
+          "Aşkta özgüvenli ve çekici enerjin dikkat çekiyor.",
+          "İlişkinde bağımsızlığını koru.",
+          "Tutkulu ve sadık bir partner olabilirsin.",
+          "Aşkın ateş kraliçesi çekiciliğiyle büyülüyor; özgüvenin en güçlü cazibe kaynağın.",
+          "İlişkinde kendin ol. Doğru kişi seni olduğun gibi sever.",
+          "Bağımsızlığını korurken sevgiyi de kucaklayabilirsin. İkisi birbirini dışlamaz."
+        ]
+      },
+      {
+        "id": 35,
+        "texts": [
+          "İlişkinde lider ve koruyucu rolü.",
+          "Tutkulu ve kararlı bir partner.",
+          "Birlikte büyük hayaller kurun.",
+          "Aşkın kralı sadık ve tutkulu; birlikte bir imparatorluk kurabilirsiniz.",
+          "Partnerinle birlikte büyük hedefler belirleyin ve onlara birlikte yürüyün.",
+          "İlişkinizde güç dengesine dikkat et. Eşitlik en sağlıklı temeldir."
+        ]
+      },
+      {
+        "id": 36,
+        "texts": [
+          "Yeni bir aşkın ya da ilişkinin başlangıcı.",
+          "Duygusal yenilenme ve derinleşme.",
+          "Kalpten kalbe bağ güçleniyor.",
+          "Aşkın kutsal kadehi dolup taşıyor; ruhların buluşması yakın.",
+          "Yeni bir romantik bağ kuruluyor ya da ilişkinde taze bir sayfa açılıyor.",
+          "Sevgiyi hak ediyorsun. Kalbini açmaktan korkma."
+        ]
+      },
+      {
+        "id": 37,
+        "texts": [
+          "Romantik bir bağ derinleşiyor.",
+          "Karşılıklı aşk ve uyum.",
+          "İlişkin yeni bir aşamaya geçiyor.",
+          "Aşkın kutsal birliği dans ediyor; iki kalp aynı ritimde atıyor.",
+          "Partnerinle özel bir an paylaş; bu, bağınızı güçlendirir.",
+          "İlişkinizdeki uyum seni besliyor. Bu sevginin kıymetini bil."
+        ]
+      },
+      {
+        "id": 38,
+        "texts": [
+          "İlişkini arkadaşlarınla ve ailenle paylaş.",
+          "Mutlu anları birlikte kutlayın.",
+          "Sosyal çevren ilişkini destekliyor.",
+          "Aşkın neşesi üç kupada dans ediyor; birlikteliğiniz kutlanıyor.",
+          "Çiftlerle bir akşam ya da arkadaş buluşması planla.",
+          "Sevdiklerinin ilişkinize verdiği destek çok değerli."
+        ]
+      },
+      {
+        "id": 39,
+        "texts": [
+          "İlişkinde sıkılma ya da hoşnutsuzluk.",
+          "Yeni romantik fırsatları görmezden geliyor olabilirsin.",
+          "Mevcut ilişkine farklı bir gözle bak.",
+          "Aşkın dördüncü kupası seni bekliyor ama henüz fark etmedin; gözlerini aç.",
+          "İlişkine taze bir bakış açısı getir; sürpriz bir etkinlik planla.",
+          "Aşkta hoşnutsuzluk hissediyorsan, neyin eksik olduğunu dürüstçe sorgula."
+        ]
+      },
+      {
+        "id": 40,
+        "texts": [
+          "Aşkta hayal kırıklığı ya da ayrılık acısı.",
+          "Geçmiş ilişkilerin yasını tutmak.",
+          "İyileşmek için kendine zaman tanı.",
+          "Aşkın beş kupasından bazıları döküldü; ama kalan damlalar yeni bir başlangıç için yeterli.",
+          "Ayrılık acısı doğal. Kendine iyileşmek için zaman tanı.",
+          "Kalp kırıklığı sonsuza kadar sürmez. Sevgiye yeniden yer açabilirsin."
+        ]
+      },
+      {
+        "id": 41,
+        "texts": [
+          "Eski bir aşk ya da tanıdık biri yeniden karşına çıkabilir.",
+          "İlişkinizdeki nostaljik anıları paylaşın.",
+          "Romantizmin masum yanlarını yeniden canlandır.",
+          "Aşkın nostalji kupası taşıyor; eski bir sevgili ya da bir anı yeniden canlanabilir.",
+          "Partnerinle 'ilk'lerinizi hatırlayın; bu bağınızı güçlendirir.",
+          "Geçmiş ilişkilerden öğrendiklerin bugünkü sevgini daha da güçlü kılıyor."
+        ]
+      },
+      {
+        "id": 42,
+        "texts": [
+          "Aşkta birden fazla seçenek ya da kararsızlık.",
+          "Romantik yanılsamalara dikkat.",
+          "Gerçek aşkı fanteziden ayırt et.",
+          "Aşkın yedi hayali sisle sarılı; gerçek sevgiyi yanılsamadan ayır.",
+          "Birden fazla kişiyle ilgileniyorsan, ne istediğini netleştir.",
+          "Romantik fanteziler güzel ama gerçek bir bağ çok daha değerli."
+        ]
+      },
+      {
+        "id": 43,
+        "texts": [
+          "Bir ilişkiden ayrılma ya da uzaklaşma.",
+          "Duygusal olarak daha fazlasını arıyorsun.",
+          "Kırık bir kalbi arkanda bırakıp yürüme cesareti.",
+          "Aşkın sekiz kupası geride kalıyor; kalbin daha derin bir bağ arıyor.",
+          "Zehirli ya da seni tatmin etmeyen bir ilişkiden ayrılma cesaretini göster.",
+          "Ayrılık kararı vermek acı verir ama bazen kendine verebileceğin en büyük hediyedir."
+        ]
+      },
+      {
+        "id": 44,
+        "texts": [
+          "Aşkta mutluluk ve tatmin.",
+          "İlişkiyle ilgili dileklerin gerçekleşiyor.",
+          "Romantik hayaller gerçek oluyor.",
+          "Aşkın dokuz kupası neşeyle dolup taşıyor; romantik dileklerin gerçeğe dönüşüyor.",
+          "İlişkinde çok güzel bir dönemden geçiyorsun. Bu anların kıymetini bil.",
+          "Sevgin karşılık buluyor. Bu mutluluğu hak ediyorsun."
+        ]
+      },
+      {
+        "id": 45,
+        "texts": [
+          "İlişkinde derin mutluluk ve uyum.",
+          "Aile kurma ya da aileyi büyütme zamanı.",
+          "Koşulsuz sevgi ve destek.",
+          "Aşkın on kupası gökkuşağıyla dans ediyor; kalıcı bir bağın zamanı gelmiş olabilir.",
+          "İlişkin çok güzel bir noktada. Geleceğe birlikte bakın.",
+          "Koşulsuz sevgi en büyük hediyedir. Onu hem ver hem de kabul et."
+        ]
+      },
+      {
+        "id": 46,
+        "texts": [
+          "Romantik mesajlar ya da jestler.",
+          "Genç ve taze bir aşk enerjisi.",
+          "Duygusal açıklık ve hassasiyet.",
+          "Aşkın genç habercisi tatlı bir mesaj taşıyor; romantik bir sürpriz kapıda olabilir.",
+          "Duygularını bir mektupla ya da mesajla ifade et.",
+          "Aşkta kırılganlığını göstermek cesaret ister ama gerçek bir bağı mümkün kılar."
+        ]
+      },
+      {
+        "id": 47,
+        "texts": [
+          "Romantik bir teklif ya da jest.",
+          "İdeal âşık enerjisi yaklaşıyor.",
+          "Duygusal bağlar derinleşiyor.",
+          "Aşkın beyaz şövalyesi geliyor; kalbini çalabilecek biri ufukta görünebilir.",
+          "Partnerine romantik bir sürpriz yap.",
+          "Aşkta yeni bir derinlik yaşamaya hazırsın."
+        ]
+      },
+      {
+        "id": 48,
+        "texts": [
+          "Derin, şefkatli ve besleyici bir aşk.",
+          "Duygusal olarak destek olan bir partner.",
+          "İlişkinde sezgiye dayalı bir anlayış.",
+          "Aşkın su kraliçesi derin bir şefkatle seviyor; koşulsuz sevginin zamanı.",
+          "İlişkinde derin bir duygusal bağ kuruluyor.",
+          "Sevdiklerine koşulsuz destek olmak en güzel hediyedir."
+        ]
+      },
+      {
+        "id": 49,
+        "texts": [
+          "Olgun ve dengeli bir partner.",
+          "İlişkide duygusal güven.",
+          "Anlayışlı ve destekleyici bir aşk.",
+          "Aşkın bilge kralı sakin ve güvenli bir liman sunuyor; olgun bir sevginin zamanı.",
+          "İlişkinde duygusal güven ve istikrar ön planda.",
+          "Partnerine güvenli bir alan sunmak aşkın en derin ifadesidir."
+        ]
+      },
+      {
+        "id": 50,
+        "texts": [
+          "İlişkinde dürüst iletişim şart.",
+          "Gerçekler ortaya çıkıyor; hazır ol.",
+          "Netlik ilişkiyi güçlendirir.",
+          "Aşkın gerçeği kalbin derinliklerinde saklı; onu bulmak için cesaretle bak.",
+          "İlişkinde açık ve net konuşma zamanı. Söylenmeyenler birikmesin.",
+          "Dürüstlük bazen zor olabilir ama ilişkini güçlendirecek olan da odur."
+        ]
+      },
+      {
+        "id": 51,
+        "texts": [
+          "İlişkide bir yol ayrımı ya da verilmesi gereken bir karar.",
+          "Duygular ve mantık çatışıyor.",
+          "İletişime kısa bir ara vermek iyi gelebilir.",
+          "İki kalp arasında terazi sallanıyor; ruhunun sesini dinle.",
+          "İlişkinde bir konuda karar vermen gerekiyor ama acele etme.",
+          "Hem kalbinin hem aklının söylediklerini dinle – ikisi de değerli."
+        ]
+      },
+      {
+        "id": 52,
+        "texts": [
+          "İlişkide ihanet, ayrılık ya da derin bir hayal kırıklığı.",
+          "Kalp kırıklığı zamanla iyileşir.",
+          "Kırık bir kalp yeni bir aşka kapı açabilir.",
+          "Aşkın kılıçları kalbi delmiş; ama bu yaradan bilgelik doğabilir.",
+          "Bir ilişki canını yakıyorsa, sınırlarını gözden geçirmenin zamanı gelmiş olabilir.",
+          "Kalp kırıklığı çok acı verir – ama zamanla iyileşeceksin, buna inan."
+        ]
+      },
+      {
+        "id": 53,
+        "texts": [
+          "İlişkide bir mola ya da düşünme dönemi.",
+          "Kendi ihtiyaçlarına odaklan.",
+          "Dinlenmek ilişkiyi yenileyebilir.",
+          "Aşkın tapınağında sessizlik hüküm sürüyor; bu mola ilişkiyi tazeleyebilir.",
+          "İlişkinde biraz kişisel alan istemek sağlıklı bir adımdır.",
+          "Hem kendine hem partnerine nefes alacak alan bırak – bu ilişkiyi güçlendirir."
+        ]
+      },
+      {
+        "id": 54,
+        "texts": [
+          "İlişkide sert tartışmalar ya da anlaşmazlıklar.",
+          "Tartışmayı kazanmak ilişkiyi zedeler.",
+          "Empati ve anlayış çözüm getirir.",
+          "Aşk bir savaş alanı olmamalı; kılıçları indirip kalpten konuşun.",
+          "İlişkinde sürekli tekrarlanan tartışmalar varsa, bu döngüyü kırmayı dene.",
+          "Partnerinle kavga etmek yerine birlikte soruna karşı durun."
+        ]
+      },
+      {
+        "id": 55,
+        "texts": [
+          "İlişkide yeni bir sayfa açılıyor.",
+          "Birlikte bir yolculuk ya da taşınma.",
+          "Geçmiş sorunları geride bırakmak.",
+          "Aşkın kayığı ikinizi yeni kıyılara taşıyor; geçmişi bırakın, geleceğe bakın.",
+          "İlişkinde yeni bir başlangıç için eski yükleri bırak.",
+          "Birlikte ilerlemek için geçmişi affetmek gerekiyor – bunu başarabilirsin."
+        ]
+      },
+      {
+        "id": 56,
+        "texts": [
+          "İlişkide güven sorunları ya da gizlilik.",
+          "Partnerine karşı açık ol.",
+          "Aldatmaktan ya da bir şeyler saklamaktan kaçın.",
+          "Aşkın gölgesinde gizli niyetler kıpırdanıyor; güveninin sınandığı bir dönemdesin.",
+          "İlişkinde şeffaflık eksikse, bunu konuşmanın zamanı geldi.",
+          "Güven ilişkinin temelidir – onu korumak için açık iletişim şart."
+        ]
+      },
+      {
+        "id": 57,
+        "texts": [
+          "İlişkide sıkışmış ya da kapana kısılmış hissediyorsun.",
+          "Korkudan beslenen kalıpları kır.",
+          "Kendi seçimlerinin farkına var.",
+          "Aşkın zincirlerinde sıkışmış hissediyorsun; ama kurtulma gücü içinde.",
+          "İlişkinde kendini kaybettiysen, sınırlarını yeniden çizme zamanı.",
+          "Mutsuz bir ilişkide kalmak zorunda değilsin – seçeneklerin var."
+        ]
+      },
+      {
+        "id": 58,
+        "texts": [
+          "Aşk konusunda aşırı endişe ya da kuruntu.",
+          "Korkuların ilişkiyi zehirleyebilir.",
+          "Partnerinle açıkça konuş.",
+          "Aşkın karanlık gecesinde dokuz kılıç – endişeler gerçeği gölgeliyor.",
+          "İlişkiyle ilgili kaygılar seni yiyip bitiriyorsa, partnerinle açıkça konuş.",
+          "Korkuların gerçek mi, yoksa zihninin kurduğu senaryolar mı? Kendine dürüst ol."
+        ]
+      },
+      {
+        "id": 59,
+        "texts": [
+          "İlişkide acı verici bir son ya da ihanet.",
+          "Dipten yukarı doğru tırmanış başlıyor.",
+          "Bu deneyim seni daha güçlü kılabilir.",
+          "Aşkın on kılıcı kalbi delmiş; ama bu yaradan daha derin bir sevgi doğabilir.",
+          "Bir ilişkinin bitmesi dünyanın sonu değil – kendini yeniden keşfedeceksin.",
+          "Bu acı çok derin ama zamanla iyileşecek. Kendine zaman ve şefkat tanı."
+        ]
+      },
+      {
+        "id": 60,
+        "texts": [
+          "İlişkide merak ve keşif.",
+          "Esprili bir flört ve canlı bir iletişim.",
+          "Partnerini anlamaya çalış.",
+          "Aşkın genç elçisi kalpleri merakla keşfediyor; anahtar iletişim.",
+          "Partnerine merakla sorular sor – onu gerçekten tanımak ilişkiyi derinleştirir.",
+          "İletişimde nazik ama dürüst ol – partnerin bunu takdir edecektir."
+        ]
+      },
+      {
+        "id": 61,
+        "texts": [
+          "İlişkide doğrudan ve dürüst iletişim.",
+          "Hızla gelişen bir romantizm.",
+          "Keskin sözlere dikkat et.",
+          "Aşkın şövalyesi tutkuyla ilerliyor; ama kalbe kılıçla değil, sevgiyle dokun.",
+          "Hızla gelişen bir romantizm heyecan verici olabilir ama temelini sağlam at.",
+          "Dürüstlük önemli ama sözlerini seçerken partnerinin duygularını da düşün."
+        ]
+      },
+      {
+        "id": 62,
+        "texts": [
+          "İlişkide bağımsızlık ve dürüstlük.",
+          "Duygulardan biraz uzaklaşıp bakmak gerekebilir.",
+          "Net sınırlar koy.",
+          "Aşkın kraliçesi kılıcıyla sınırları çiziyor; dürüstlük ilişkiyi güçlendirir.",
+          "İlişkinde net sınırlar koymak sağlıklıdır – bunu yapmaktan çekinme.",
+          "Partnerine karşı dürüst ol ama sözlerini şefkatle seç."
+        ]
+      },
+      {
+        "id": 63,
+        "texts": [
+          "İlişkide mantıklı ve adil bir partner.",
+          "Duygusal yakınlığa alan aç.",
+          "İletişimde net ve dürüst ol.",
+          "Aşkın kralı kılıcıyla adaleti sağlıyor; ama kalbe de yer aç.",
+          "İlişkinde mantıkla duygu arasında denge kurmaya çalış.",
+          "Partnerine karşı hem güçlü hem şefkatli olabilirsin."
+        ]
+      },
+      {
+        "id": 64,
+        "texts": [
+          "İlişkinde maddi ya da fiziksel yeni başlangıçlar.",
+          "Güvenli ve istikrarlı bir bağ kurma olasılığı.",
+          "Sevgi somut jestlerle ifade ediliyor.",
+          "Aşkın altın tohumları toprakta; yeni ve sağlam bir bağın temelleri atılıyor.",
+          "İlişkinde somut adımlar atmanın zamanı – birlikte planlar yapın.",
+          "Sevgini küçük ama anlamlı jestlerle göster – bunlar büyük fark yaratır."
+        ]
+      },
+      {
+        "id": 65,
+        "texts": [
+          "İlişki ile diğer sorumluluklar arasında denge.",
+          "Zamanı nasıl yönettiğin ilişkini etkiliyor.",
+          "Esneklik ve anlayış gerekli.",
+          "Aşkın dengesinde iki tılsım; ilişkiyle hayatın geri kalanı arasında uyum ara.",
+          "Partnerine yeterince zaman ayıramıyorsan bunu birlikte konuşun.",
+          "İlişkin de dahil, hayatındaki dengeyi gözden geçir."
+        ]
+      },
+      {
+        "id": 66,
+        "texts": [
+          "İlişkinizi birlikte inşa ediyorsunuz.",
+          "Ortak projeler veya hedefler bağı güçlendiriyor.",
+          "Becerilerini ilişkine katkı sağlamak için kullan.",
+          "Aşkın üç tılsımı birlikte inşa ediyor; ortak hayaller bağı güçlendirir.",
+          "Partnerinle birlikte bir projeye ya da hobiye başlamak ilişkinizi canlandırır.",
+          "Birlikte bir şeyler inşa etmek, en güçlü bağlardan birini yaratır."
+        ]
+      },
+      {
+        "id": 67,
+        "texts": [
+          "İlişkide güven ve istikrar arayışı.",
+          "Duygusal ya da maddi cimrilik sorun olabilir.",
+          "Açık yüreklilik ve paylaşım gerekli.",
+          "Aşkın dört tılsımı güvenlik arıyor; ama kalbini açman da gerekiyor.",
+          "İlişkindeki kontrol ihtiyacını fark et – partnerine alan tanı.",
+          "Güvenlik önemli ama sevgiyi paylaşmak ilişkiyi zenginleştirir."
+        ]
+      },
+      {
+        "id": 68,
+        "texts": [
+          "İlişkide maddi ya da sağlıkla ilgili stres.",
+          "Zor dönemlerde birbirinize destek olun.",
+          "Zorlukların içinden birlikte güçlenerek çıkabilirsiniz.",
+          "Aşkın beş tılsımı fırtınada sınanıyor; birbirinize sıkıca tutunun.",
+          "Maddi sıkıntılar ilişkiyi yıpratabilir – birlikte çözüm arayın.",
+          "Zor zamanlarda birbirinize destek olmak ilişkiyi güçlendirir."
+        ]
+      },
+      {
+        "id": 69,
+        "texts": [
+          "İlişkide cömertlik ve destek.",
+          "Karşılıklı verip almak ilişkiyi güçlendirir.",
+          "Birlikte daha güçlüsünüz.",
+          "Aşkın altı tılsımı cömertlikle parlıyor; vermekle almak arasındaki dengeyi koruyun.",
+          "İlişkinizde iki taraf da eşit ölçüde verebilmeli ve alabilmeli.",
+          "Partnerine küçük jestlerle sevgini göstermek büyük fark yaratır."
+        ]
+      },
+      {
+        "id": 70,
+        "texts": [
+          "İlişkinizde sabır ve gelişim.",
+          "Birlikte inşa ettiğiniz şey zaman istiyor.",
+          "Uzun vadeli bağlılık meyvesini verebilir.",
+          "Aşkın yedi tılsımı sabırla büyüyor; ilişkinizin bahçesine özen göstermeye devam edin.",
+          "İlişkiniz gelişiyor ama sabır gerekiyor – acele etme.",
+          "Birlikte geçirdiğiniz her gün, ilişkinize yapılmış bir yatırımdır."
+        ]
+      },
+      {
+        "id": 71,
+        "texts": [
+          "İlişkine emek ve özen veriyorsun.",
+          "İş ile aşk arasındaki denge önemli.",
+          "Birlikte kaliteli zaman geçirmeye odaklan.",
+          "Aşkın sekiz tılsımı özenle işleniyor; ilişkine verdiğin emek karşılık bulabilir.",
+          "İş yüzünden ilişkini ihmal etme – birlikte kaliteli zaman ayırın.",
+          "İlişkine gösterdiğin özen, yapabileceğin en güzel yatırımdır."
+        ]
+      },
+      {
+        "id": 72,
+        "texts": [
+          "İlişkide bağımsızlık önemli.",
+          "Kendi ayaklarının üzerinde dur.",
+          "Konforu ve güzel anları paylaş.",
+          "Aşkın dokuz tılsımı bağımsızlıkla parlıyor; ama sevgiyi paylaşmak zenginliği çoğaltır.",
+          "İlişkinde bağımsızlığını korurken yakınlığı da sürdür.",
+          "Başarını partnerinle paylaşmak ilişkinizi güçlendirir."
+        ]
+      },
+      {
+        "id": 73,
+        "texts": [
+          "İlişkinde aile ve güven ön planda.",
+          "Uzun vadeli bağlılık ve ortaklık.",
+          "Birlikte bir miras inşa ediyorsunuz.",
+          "Aşkın on tılsımı nesillere uzanan bir miras; birlikte kalıcı bir şey inşa ediyorsunuz.",
+          "Aile kurmak ya da aileyi büyütmek için güzel bir dönemdesiniz.",
+          "Partnerinle birlikte kurduğunuz hayat, en güzel mirasınız."
+        ]
+      },
+      {
+        "id": 74,
+        "texts": [
+          "İlişkide yeni şeyler öğrenmek ve birlikte büyümek.",
+          "Genç ve taze bir bağ.",
+          "Birlikte yeni deneyimler keşfedin.",
+          "Aşkın genç tılsımı merakla parlıyor; ilişkinizde yeni şeyler deneyin.",
+          "Partnerinle birlikte yeni bir hobi ya da etkinlik keşfetmek bağınızı tazeler.",
+          "İlişkinizde öğrenmeye ve büyümeye devam edin – bu onu canlı tutar."
+        ]
+      },
+      {
+        "id": 75,
+        "texts": [
+          "İlişkide güvenilirlik ve tutarlılık.",
+          "İstikrarlı ve sadık bir partner.",
+          "Romantizme biraz da gerçekçi bir bakış kat.",
+          "Aşkın şövalyesi sadakatle ilerliyor; güvenilirlik ilişkinin temel taşıdır.",
+          "Partnerine güvenilir olduğunu göster – sözlerini tut.",
+          "Romantizm önemli ama güvenilirlik daha kalıcıdır."
+        ]
+      },
+      {
+        "id": 76,
+        "texts": [
+          "İlişkide şefkatli bakım ve güven.",
+          "Sıcak ve davetkâr bir partner.",
+          "Sevgini somut yollarla göster.",
+          "Aşkın kraliçesi bolluğuyla sevgiyi besliyor; sıcak ve güvenli bir bağ kuruyorsun.",
+          "Partnerine güven ve sıcaklık hissettirmek ilişkiyi derinleştirir.",
+          "Sevgini yemek pişirerek, küçük hediyelerle ya da dokunarak göster."
+        ]
+      },
+      {
+        "id": 77,
+        "texts": [
+          "İlişkide güven ve istikrar sağlayan biri.",
+          "Maddi destek ve koruma.",
+          "Duygusal bağı ihmal etme.",
+          "Aşkın kralı güven ve bolluk sunuyor; ama kalbini açık tutmayı unutma.",
+          "İlişkinde maddi güvence sağlıyorsun ama duygusal yakınlığı da koru.",
+          "Partnerine sadece maddi değil, duygusal güven de ver."
+        ]
+      }
+    ]
+  },
+  "birthCard": {
+    "yearMin": 1900,
+    "copy": {
+      "form": {
+        "day": "Gün",
+        "month": "Ay",
+        "year": "Doğum yılı",
+        "submit": "Doğum kartımı hesapla"
+      },
+      "result": {
+        "overline": "Doğum kartların",
+        "personality": "Kişilik kartı",
+        "soul": "Ruh kartı",
+        "both": "Kişilik ve ruh kartı",
+        "middle": "Bağlayan kart",
+        "calc": "Hesap",
+        "again": "Başka bir tarih hesapla"
+      },
+      "how": [
+        "Doğduğun günü, ayı ve yılı tam sayı olarak topla. 6 Mayıs 1969 için 6 + 5 + 1969 = 1980 eder.",
+        "Bu sayının rakamlarını topla. Sonuç 22’den büyükse rakamlarını bir kez daha topla. Elde ettiğin sayı, Rider-Waite-Smith destesinin Büyük Arkana’sında kişilik kartının numarasıdır. 22, destede 0 numarayı taşıyan Deli kartına karşılık gelir.",
+        "Ruh kartı için kişilik kartının sayısındaki rakamları tek haneli bir sayı kalana kadar topla. İlk sonuç zaten tek haneliyse kişilik kartın ile ruh kartın aynı karttır.",
+        "Bir sayı özeldir: 19 önce 10’a, sonra 1’e iner. Bu yüzden 19 çıkan kişinin üç kartı olur: Güneş, Kader Çarkı ve Büyücü.",
+        "Bu yöntemi 1980’lerde Amerikalı tarot yazarları Angeles Arrien ve Mary K. Greer yaygınlaştırdı. Doğum kartına yaşam kartı dendiği de olur."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "text": "Doğum kartı olarak 22’den gelir; destede kendi numarası olmayan tek iki haneli sonuçtur. Uzun uzun plan yapmaktansa yola çıkmayı seçen, ucu açık bir sondan kesinleşmiş bir sondan daha az korkan insanları anlatır. Güçlü yanın önyargısız bakışındır: herkesin çözülmüş saydığı soruyu sen sorarsın. Öğrenilecek şey, başlangıcın heyecanı geçtiğinde de devam edebilmektir. Ona eşlik eden ruh kartı İmparator kartıdır ve özgürlüğün inebileceği bir zemine ihtiyacı olduğunu hatırlatır."
+      },
+      {
+        "id": 1,
+        "text": "Bugünkü doğum tarihlerinde bu kart hiçbir zaman kişilik kartı olmaz; Kader Çarkı ve Güneş kartlarının ardındaki ruh kartıdır. Eldekiyle bir şey ortaya koyma becerisini simgeler: masada asa, kupa, kılıç ve tılsım durur, eksik bir şey yoktur. Ruh kartı olarak yetenekten çok yönü sorar: dikkatini neye veriyorsun? Bu karta sahip olanlar çoğu zaman şunu öğrenir: söz ile eylem örtüştüğünde iş karşılık bulur. Gölge yanı gösteriştir; arkasında bir niyet olmayan parlak bir görüntü."
+      },
+      {
+        "id": 2,
+        "text": "Önce dinleyip sonra konuşanların kartıdır. Doğum kartı olarak ortamdaki havayı ve söylenmeyeni ince ince sezmeyi anlatır. Ne düşündüğünü bilmek için geri çekilmeye ihtiyaç duyarsın; aceleyle verilen kararlar sana olgunlaşmasına izin verilenler kadar iyi gelmez. Öğrenilecek şey, bildiğine güvenmek ve onu kendine saklamak yerine dile getirmektir. Ruh kartı olarak Adalet ve Mahkeme kartlarına eşlik eder ve ikisine de aynı soruyu bırakır: hüküm vermeden önce iç ses ne diyor?"
+      },
+      {
+        "id": 3,
+        "text": "Bu kart, zaman tanınan büyümeyi anlatır. Doğum kartı olarak bir şeyi yeşertmeyi bilen insanları tarif eder: bir işi, bir bahçeyi, bir evi, başka insanları. Dünyayı en çok duyularınla algılarsın ve bolluğun, güzelliğin olduğu yerde rahat edersin. Öğrenilecek şey özenin ölçüsüdür: kendini ihmal etmeden vermek ve büyümüş olanı bırakabilmek. Ruh kartı olarak Asılan Adam ve Dünya kartlarına eşlik eder, ikisine de sabır katar. Bazı şeyler hızlandırılamaz, yalnızca beslenir."
+      },
+      {
+        "id": 4,
+        "text": "Taşıyan düzenin kartıdır. Doğum kartı olarak sorumluluk alan, yapı kuran ve sözünde duran insanları anlatır. Kimin neden sorumlu olduğunu ve sınırların nerede durduğunu düşünürsün; bu, başkalarına bazen istediklerinden de fazla güven verir. Öğrenilecek şey, yön vermek ile denetlemek arasındaki farktır: kural insanlar içindir, insanlar kural için değil. Ruh kartı olarak Ölüm ve Deli kartlarına eşlik eder. Birine bir bitişten sonra yeniden kurma gücü, ötekine yola çıkılacak sabit bir nokta verir."
+      },
+      {
+        "id": 5,
+        "text": "Bu kart, aktarılan bilgiyi simgeler. Doğum kartı olarak değerlere, törenlere ve aidiyete önem veren; öğretmeyi, eşlik etmeyi ya da arabuluculuk yapmayı seven insanları anlatır. Bir kuralın neye yaradığını sorarsın ve bir topluluğun ortak bir şeyi birlikte taşıdığı yerde kendini evinde hissedersin. Öğrenilecek şey, devraldığını olduğu gibi kabul etmek ya da toptan reddetmek yerine sınamak ve kimse bakmazken de ayakta kalan inancını bulmaktır. Ruh kartı olarak Denge kartına eşlik eder ve ona doğru karışım için içsel bir ölçü verir."
+      },
+      {
+        "id": 6,
+        "text": "Bu kart romantizmden çok seçimle ilgilidir. Doğum kartı olarak kendini ilişki içinde anlayan insanları tarif eder: sohbette, karşısındakinin yüzünde, iki olasılığı tartarken. Bir şeyin sana uyup uymadığını çabuk sezersin ve değerlerine aykırı davranman gerektiğinde zorlanırsın. Öğrenilecek şey kararın bütünüdür: evet demek ve o evetin dışarıda bıraktığını gerçekten bırakmak. Ruh kartı olarak Şeytan kartına eşlik eder; orada, daralmış her bağın ardında bir zamanlar özgür bir seçim olduğunu gösterir."
+      },
+      {
+        "id": 7,
+        "text": "Yönün kartıdır. Doğum kartı olarak iradesi güçlü, bir hedefe ihtiyaç duyan ve hiçbir şey ilerlemediğinde huzursuzlanan insanları anlatır. Arabanın önündeki iki sfenks ayrı yönlere bakar; senin ustalığın, birbirine zıt dürtüleri hiçbirini susturmadan bir arada tutmaktır. Öğrenilecek şey, hızın ilerleme demek olmadığı ve her direncin bir rakip olmadığıdır. Ruh kartı olarak Kule kartına eşlik eder ve ona bir kırılmadan sonra yeniden rota bulma becerisi verir."
+      },
+      {
+        "id": 8,
+        "text": "Kartta bir kadın, elinde hiçbir silah olmadan bir aslanın ağzını sakince kapatır. Doğum kartı olarak gücü sessiz olan insanları anlatır: sabır, sıcaklık, uzun soluk. Yoğun duygularla, kendininkilerle de başkalarınınkilerle de onları ezmeden baş edebilirsin. Öğrenilecek şey, öfkeyi ve arzuyu geriye hiçbir şey kalmayana dek ehlileştirmek değil, onları itici güç olarak kullanmaktır. Ruh kartı olarak Yıldız kartına eşlik eder; çünkü umut, güzel bir düşünceden öteye geçmek için dayanıklılık ister."
+      },
+      {
+        "id": 9,
+        "text": "Bu karttaki kişi fenerini kendi taşır. Doğum kartı olarak işin özüne inen ve bunun için mesafeye ihtiyaç duyan insanları anlatır. En iyi tek başına ve kendi hızında öğrenirsin; yüzeysel cevaplar sana nadiren yeter. Bu karta sahip birçok kişi, tam da kendini öne sürmediği için fikrine başvurulan biri olur. Öğrenilecek şey, yalnızlığı saklanılacak bir yer değil bir kaynak olarak kullanmak ve bulduğunu paylaşmaktır. Ruh kartı olarak Ay kartına eşlik eder ve ona belirsiz yollar için bir ışık verir."
+      },
+      {
+        "id": 10,
+        "text": "Kişilik kartı olarak değişimi erken fark eden ve yeni bir duruma uyum sağlayabilen insanları anlatır. Döngülerle düşünürsün: yukarıda olan yukarıda kalmaz, aşağıda olan aşağıda kalmaz. Bu da bir şeyler döndüğünde seni çoğu kişiden daha sakin tutar. Öğrenilecek şey, etkileyebileceğin şey ile yalnızca akışına uyabileceğin şeyi ayırt etmektir. Ruh kartın Büyücü kartıdır: çark değişimi getirir, o da bununla ne yaptığını sorar. 19 sayısının üçlüsünde bu kart ayrıca Güneş ile Büyücü kartları arasında durur."
+      },
+      {
+        "id": 11,
+        "text": "Karttaki kişi terazi ve kılıç tutar: tartmak ve karar vermek. Kişilik kartı olarak hakkaniyet duygusu güçlü, neden ile sonucu birlikte düşünen ve kararlarının arkasında duran insanları anlatır. Yerine oturmayan şeylere katlanmakta zorlanırsın; bir şeyin gerçekte nasıl olduğunu bilmek istersin. Öğrenilecek şey, katılaşmadan adil olmaktır; kendine karşı da. Ona eşlik eden ruh kartı Baş Rahibe kartıdır. Net hükme kanıtlanamayanı ekler ve söylenmeyenin de gerçeğin parçası olduğunu hatırlatır."
+      },
+      {
+        "id": 12,
+        "text": "Karttaki kişi kendi isteğiyle asılıdır: yüzü sakindir, başının çevresinde bir ışık halkası vardır. Kişilik kartı olarak olaylara çoğunluktan farklı bakan ve bir cevabın olgunlaşmasını bekleyebilen insanları anlatır. Çözümü çoğu zaman tam da zorlamayı bıraktığın anda bulursun. Öğrenilecek şey, teslimiyet ile yerinde saymayı ayırt etmek ve açık bir hayırın gerektiği yerde kendini başkaları için feda etmemektir. Ona eşlik eden ruh kartı İmparatoriçe kartıdır; duraklamayı bir şeyin büyüdüğü bir zamana çevirir."
+      },
+      {
+        "id": 13,
+        "text": "Tarotta bu kart bedensel ölümü değil, bir dönemin bitişini anlatır; doğum kartı için de böyledir. Kişilik kartı olarak geçişleri iyi tanıyan insanları tarif eder: bir şeyin bittiğini erken fark edersin ve başkaları hâlâ tutunurken bırakabilirsin. Çoğu zaman başkalarına değişim dönemlerinde eşlik edersin. Öğrenilecek şey, aceleyle kapatmamak ve bitene hakkıyla veda etmektir. Ona eşlik eden ruh kartı İmparator kartıdır: ortalık toplandıktan sonra yeniden kurar ve değişime sağlam bir biçim verir."
+      },
+      {
+        "id": 14,
+        "text": "Kartta bir melek iki kupa arasında su aktarır. Kişilik kartı olarak zıtları birleştiren insanları anlatır: arabuluculuk eder, karıştırır, uygun dozu bulursun. Uçlar sana göre değildir; hedeflerine güç gösterisinden çok istikrarla ulaşırsın. Öğrenilecek şey, dengeyi çatışmadan kaçmakla karıştırmamaktır; çünkü bir karışım bazen belirgin bir malzeme ister. Ona eşlik eden ruh kartı Başrahip kartıdır. Doğru ölçüye dair sezgine, yönünü belirleyebileceğin bir inanç kazandırır."
+      },
+      {
+        "id": 15,
+        "text": "Bu kart, neye bağlandığımızın adını koyar. Kişilik kartı olarak yaşama iştahı büyük, mizah sahibi; güce, arzuya ve bağımlılığa, hem kendinde hem başkalarında, keskin bir gözle bakan insanları anlatır. Tabular seni pek etkilemez, genelde susulan şeyi sen söylersin. Resimdeki zincirler boyunda gevşek durur. Öğrenilecek şey, seni neyin bağladığını görmek ve bunu isteyip istemediğine karar vermektir. Ona eşlik eden ruh kartı Aşıklar kartıdır; her bağın yenilenebilecek ya da çözülebilecek bir seçim olarak kaldığını hatırlatır."
+      },
+      {
+        "id": 16,
+        "text": "Kart, ayakta tutulamayan bir şeyin çöktüğü anı gösterir. Kişilik kartı olarak sahte güvenliğe katlanamayan insanları anlatır: rahatsız eden gerçeği söyler, tıkanmış durumları harekete geçirirsin; bu herkesi sevindirmez. Krizler seni başkalarından daha az korkutur, çünkü ardından netliğin geldiğini bilirsin. Öğrenilecek şey, yalnızca onarım isteyen bir şeyi yıkmamaktır. Ona eşlik eden ruh kartı Savaş Arabası kartıdır; bu özgürleştirici enerjiye bir yön verir ki sarsıntıdan sonra bir yol başlasın."
+      },
+      {
+        "id": 17,
+        "text": "Destede bu kart yıkılan kuleden sonra gelir: ardından gökyüzü yeniden görünür. Kişilik kartı olarak hiçbir şeyi süslemeden başkalarına güven veren insanları anlatır. Nelerin mümkün olabileceğini sezersin ve sade zamanlarda da ideallerine bağlı kalırsın. Resimdeki kadın suyu hem toprağa hem göle döker; çünkü vermek ile yeniden doldurmak birbirine bağlıdır. Öğrenilecek şey, hayali ilk adıma çevirmektir. Burada ruh kartı Güç sabır ve dayanıklılıkla yardımcı olur."
+      },
+      {
+        "id": 18,
+        "text": "Bu karttaki ışık yalnızca yarı yarıya aydınlatır: hatlar görünür, ayrıntılar görünmez. Kişilik kartı olarak hayal gücü kuvvetli, rüyaları canlı ve ortamın havasını ince sezen insanları anlatır. Yüzeyin altında olanı fark edersin; çoğu zaman yaratıcı ya da insanlarla ilişkide yeteneklisindir. Öğrenilecek şey, sezgi ile kaygıyı birbirinden ayırmaktır; çünkü her duygu bir olgu değildir. Burada ruh kartı Ermiş sana yardım eder: neyin gerçekten orada olduğunu adım adım sınadığın kendi ışığını simgeler."
+      },
+      {
+        "id": 19,
+        "text": "İki eşlikçisi olan tek kişilik kartıdır: 19, 10 olur; 10 da 1 olur. Sıcaklık yayan, görünür olmayı seven ve yaşama sevincini başkalarına bulaştıran insanları anlatır. Dünyaya açık yüreklilikle yaklaşır, neler yapabildiğini gösterirsin. Öğrenilecek şey, parlamadığın günleri de kabul etmek ve yanındakilerin de parlamasına izin vermektir. Kader Çarkı kartı her şeyin evreler hâlinde ilerlediği bilgisini getirir. Ruh kartı Büyücü ise enerjini neye yöneltmek istediğini sorar."
+      },
+      {
+        "id": 20,
+        "text": "Resimde insanlar çağrıldıkları için doğrulur. Kişilik kartı olarak hayatını tekrar tekrar gözden geçiren ve adres değiştirmekten öte bir yeni başlangıcı başarabilen insanları anlatır. Hesabını çıkarabilir, affedebilir ve eski bir dönemi bilerek kapatabilirsin. Çoğu zaman neye çağrıldığını açıkça hissedersin. Öğrenilecek şey, kendin ve başkaları hakkındaki hükmü yumuşak tutmak ve büyük uyanış çağrısını beklememektir. Ruh kartı Baş Rahibe, o çağrıyı alçak sesle ve içeriden duymana yardım eder."
+      },
+      {
+        "id": 21,
+        "text": "Büyük Arkana bu kartla biter: bir çember kapanır. Kişilik kartı olarak bütünü gözden kaçırmayan, işleri sonuna kadar götüren ve pek çok yerde yolunu bulan insanları anlatır. Birbirine ait olanı birleştirirsin ve bir şey tam oturduğunda huzur duyarsın. Öğrenilecek şey bitişten sonra gelir: tamamlanmışlıkta durup kalmamak, bir sonraki çembere başlamak ve yarım kalana katlanmak. Ruh kartı İmparatoriçe, büyümenin keyfinin bitmiş sonuçtan daha önemli kalmasını sağlar."
+      }
+    ]
+  },
+  "yearCard": {
+    "copy": {
+      "form": {
+        "day": "Gün",
+        "month": "Ay",
+        "year": "Yıl",
+        "submit": "Yıl kartını hesapla"
+      },
+      "result": "{year} yıl kartın",
+      "again": "Başka biri için hesapla",
+      "universalTitle": "{year} yılının kartı: {card}",
+      "universalText": "Doğum gününden bağımsız olarak her yılın da kendi kartı vardır: yılın rakamlarını toplarsın. {year} yılı için bu, {card} kartıdır. Bu kart herkesin paylaştığı genel havayı anlatır; kişisel yıl kartın ise bu havayı nasıl yaşadığını gösterir.",
+      "how": [
+        "Doğum gününü (gün ve ay) merak ettiğin yılın sayısına ekle. Doğum yılın hesaba katılmaz.",
+        "Çıkan sonucun rakamlarını topla ve sayı 22 ya da daha küçük olana kadar bunu tekrarla. Bu sayı, Rider-Waite-Smith tarotundaki bir Büyük Arkana kartının numarasına karşılık gelir; 22 ise Deli (0) kartını temsil eder."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "theme": "Yola çıkış yılı: her şeyi bilmeden yeni şeyler denemek."
+      },
+      {
+        "id": 1,
+        "theme": "Harekete geçme yılı: sandığından fazla aracın var, şimdi onları kullanma zamanı."
+      },
+      {
+        "id": 2,
+        "theme": "Sessiz farkındalık yılı: sezgi, içe çekilme ve satır aralarında söylenenler."
+      },
+      {
+        "id": 3,
+        "theme": "Büyüme yılı: bolluk, yaratıcılık ve kendine de başkalarına da gösterdiğin özen."
+      },
+      {
+        "id": 4,
+        "theme": "Düzen yılı: net kararlar, sorumluluk ve sağlam bir temel."
+      },
+      {
+        "id": 5,
+        "theme": "Öğrenme yılı: değerleri sorgulamak, bilgiyi derinleştirmek, iyi öğretmenler bulmak ya da iyi bir öğretmen olmak."
+      },
+      {
+        "id": 6,
+        "theme": "Seçim yılı: tüm kalbinle arkasında durabileceğin ilişkiler ve kararlar."
+      },
+      {
+        "id": 7,
+        "theme": "Yön bulma yılı: hedeflerinin peşinden gitmek ve farklı yönlere çeken güçleri bir araya getirmek."
+      },
+      {
+        "id": 8,
+        "theme": "İç güç yılı: sabır, cesaret ve kendine şefkatle yaklaşmak."
+      },
+      {
+        "id": 9,
+        "theme": "İçe bakış yılı: daha az gürültü, senin için gerçekten önemli olan şeylere dair daha fazla netlik."
+      },
+      {
+        "id": 10,
+        "theme": "Dönüm noktaları yılı: döngüler kapanır, yenileri başlar; esnek olmak işini kolaylaştırır."
+      },
+      {
+        "id": 11,
+        "theme": "Hakkaniyet yılı: dürüstlük, adil kararlar ve kendi eylemlerinin sonuçları."
+      },
+      {
+        "id": 12,
+        "theme": "Bakış açısı değişikliği yılı: durmak, bırakmak ve olaylara farklı bir gözle bakmak."
+      },
+      {
+        "id": 13,
+        "theme": "Dönüşüm yılı: yeniye yer açmak için eskiye veda etmek."
+      },
+      {
+        "id": 14,
+        "theme": "Ölçülülük yılı: doğru ölçüyü bulmak ve zıtlıkları sabırla bir araya getirmek."
+      },
+      {
+        "id": 15,
+        "theme": "Kendinle dürüst olma yılı: seni tutan kalıpları fark etmek ve gevşetmek."
+      },
+      {
+        "id": 16,
+        "theme": "Sarsılma yılı: ayakta duramayan ortaya çıkar ve gerçek olana yer açar."
+      },
+      {
+        "id": 17,
+        "theme": "Umut yılı: iyileşme, güven ve sana yol gösteren bir hedef."
+      },
+      {
+        "id": 18,
+        "theme": "Düşler ve önseziler yılı: belirsizlikle yaşamayı öğrenmek ve hislerine alan tanımak."
+      },
+      {
+        "id": 19,
+        "theme": "Yaşam sevinci yılı: netlik, başarı ve paylaşabileceğin bir sıcaklık."
+      },
+      {
+        "id": 20,
+        "theme": "Uyanış yılı: geriye dönüp değerlendirme yapmak ve içsel bir çağrının peşinden gitmek."
+      },
+      {
+        "id": 21,
+        "theme": "Tamamlanma yılı: bir bölüm kapanır ve ne kadar yol kat ettiğini görürsün."
+      }
+    ]
+  }
+}
