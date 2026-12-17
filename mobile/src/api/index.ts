@@ -1,0 +1,87 @@
+import NetInfo from '@react-native-community/netinfo';
+
+import { API_BASE } from '@/config';
+import type { Lang } from '@/content/types';
+
+import { createApiClient } from './client';
+import { getToken, setToken } from './token';
+import type {
+  AuthResponse,
+  InterpretationBody,
+  InterpretationResponse,
+  MeResponse,
+  NativeAuthBody,
+  PushRegistrationBody,
+  ReadingNoteDto,
+  RegisterBody,
+  SaveReadingBody,
+  SavedReadingDto,
+} from './types';
+
+export { ApiError, isApiError, type ApiErrorCode } from './client';
+
+let unauthorizedListener: (() => void) | null = null;
+let currentLocale: Lang = 'de';
+
+/** The auth state subscribes here: a 401 on a signed-in request signs the app out. */
+export function onUnauthorized(listener: (() => void) | null) {
+  unauthorizedListener = listener;
+}
+
+export function setApiLocale(lang: Lang) {
+  currentLocale = lang;
+}
+
+const client = createApiClient({
+  baseUrl: API_BASE,
+  fetch: (...args) => fetch(...args),
+  getToken,
+  isOnline: async () => {
+    const state = await NetInfo.fetch();
+    // null = unknown (e.g. still probing): try the request.
+    return state.isConnected !== false && state.isInternetReachable !== false;
+  },
+  onUnauthorized: () => {
+    void setToken(null);
+    unauthorizedListener?.();
+  },
+  getLocale: () => currentLocale,
+});
+
+const json = <T>(path: string, method: 'POST' | 'PATCH' | 'DELETE', body?: unknown, timeoutMs?: number) =>
+  client.request<T>(path, { method, body, timeoutMs });
+
+export const api = {
+  // Content
+  content: (lang: Lang) => client.request<unknown>(`/api/app/v1/content/${lang}`, { auth: false }),
+
+  // Auth (app endpoints)
+  login: (email: string, password: string) => json<AuthResponse>('/api/app/v1/auth/login', 'POST', { email, password }),
+  register: (body: RegisterBody) => json<{ ok: true; verification: 'code'; signupToken?: string }>('/api/app/v1/auth/register', 'POST', body),
+  // Without the signupToken of the register answer the account ends up without a password.
+  verifyCode: (email: string, code: string, signupToken: string | null) =>
+    json<AuthResponse>('/api/app/v1/auth/verify-code', 'POST', signupToken ? { email, code, signupToken } : { email, code }),
+  forgot: (email: string, locale: Lang) => json<{ ok: true }>('/api/app/v1/auth/forgot', 'POST', { email, locale }),
+  native: (body: NativeAuthBody) => json<AuthResponse & { created: boolean }>('/api/app/v1/auth/native', 'POST', body),
+  logout: () => json<{ ok: true }>('/api/app/v1/auth/logout', 'POST', {}),
+
+  // Account (website endpoints with the bearer token)
+  me: () => client.request<MeResponse>('/api/me'),
+  deleteAccount: (password?: string) =>
+    json<{ ok: true; storeSubscription?: 'app_store' | 'play_store' | null }>('/api/me', 'DELETE', password ? { password } : {}),
+
+  // Readings and journal
+  readings: () => client.request<{ readings: SavedReadingDto[] }>('/api/readings'),
+  saveReading: (body: SaveReadingBody) => json<{ id: string }>('/api/readings', 'POST', body),
+  deleteReading: (id: string) => json<{ ok: true }>(`/api/readings/${encodeURIComponent(id)}`, 'DELETE'),
+  updateNote: (id: string, note: string | null) => json<ReadingNoteDto>(`/api/readings/${encodeURIComponent(id)}`, 'PATCH', { note }),
+  // The server may take up to 45 s for a large spread (timeoutFor in interpretationRules.ts).
+  interpretation: (body: InterpretationBody) => json<InterpretationResponse>('/api/readings/interpretation', 'POST', body, 55_000),
+  recordDailyCard: (cardId: number, reversed: boolean) => json<unknown>('/api/journal/daily-card', 'POST', { cardId, reversed }),
+
+  // Push (bearer required). Sign-out: unregister first, then logout.
+  registerPush: (body: PushRegistrationBody) => json<{ ok: true }>('/api/app/v1/push', 'POST', body),
+  unregisterPush: (expoPushToken: string) => json<{ ok: true }>('/api/app/v1/push', 'DELETE', { expoPushToken }),
+};
+
+export { getToken, setToken };

@@ -1,0 +1,129 @@
+import { InstrumentSerif_400Regular, InstrumentSerif_400Regular_Italic } from '@expo-google-fonts/instrument-serif';
+import { Geist_400Regular, Geist_500Medium, Geist_600SemiBold } from '@expo-google-fonts/geist';
+import { useFonts } from 'expo-font';
+import * as Notifications from 'expo-notifications';
+import { DarkTheme, router, Stack, ThemeProvider } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
+import { StatusBar } from 'expo-status-bar';
+import { useEffect } from 'react';
+import { Platform } from 'react-native';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+
+import { routeForUrl } from '@/notifications/links';
+import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
+import { AuthProvider, useAuth } from '@/state/auth';
+import { ContentProvider } from '@/state/content';
+import { JournalProvider } from '@/state/journal';
+import { SettingsProvider, useSettings } from '@/state/settings';
+import { colors, fonts } from '@/ui/theme';
+
+void SplashScreen.preventAutoHideAsync();
+configureNotifications();
+
+const navTheme = {
+  ...DarkTheme,
+  colors: { ...DarkTheme.colors, background: colors.surface, card: colors.surface, text: colors.ink, border: colors.line, primary: colors.accent },
+};
+
+export default function RootLayout() {
+  const [fontsLoaded, fontError] = useFonts({
+    InstrumentSerif_400Regular,
+    InstrumentSerif_400Regular_Italic,
+    Geist_400Regular,
+    Geist_500Medium,
+    Geist_600SemiBold,
+  });
+
+  return (
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: colors.surface }}>
+      <ThemeProvider value={navTheme}>
+        <SettingsProvider>
+          <AuthProvider>
+            <ContentProvider>
+              <JournalProvider>
+                <StatusBar style="light" />
+                <RootStack fontsReady={fontsLoaded || !!fontError} />
+              </JournalProvider>
+            </ContentProvider>
+          </AuthProvider>
+        </SettingsProvider>
+      </ThemeProvider>
+    </GestureHandlerRootView>
+  );
+}
+
+function RootStack({ fontsReady }: { fontsReady: boolean }) {
+  const { ready, settings, t } = useSettings();
+  const appReady = ready && fontsReady;
+
+  useEffect(() => {
+    if (appReady) void SplashScreen.hideAsync();
+  }, [appReady]);
+
+  useNotificationLinks(appReady && settings.onboarded);
+  useReminderSync(appReady);
+
+  if (!appReady) return null;
+
+  return (
+    <Stack
+      screenOptions={{
+        headerStyle: { backgroundColor: colors.surface },
+        headerTintColor: colors.accent,
+        headerTitleStyle: { fontFamily: fonts.display, fontSize: 22, color: colors.ink },
+        headerShadowVisible: false,
+        headerBackButtonDisplayMode: 'minimal',
+        contentStyle: { backgroundColor: colors.surface },
+      }}
+    >
+      <Stack.Protected guard={settings.onboarded}>
+        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="draw/[spread]" options={{ title: '', gestureEnabled: false }} />
+        <Stack.Screen name="reading/[id]" options={{ title: t('journal.title') }} />
+        <Stack.Screen name="account/index" options={{ title: t('account.signInTitle') }} />
+        <Stack.Screen name="account/register" options={{ title: t('account.registerTitle') }} />
+        <Stack.Screen name="account/verify" options={{ title: t('account.verifyTitle') }} />
+        <Stack.Screen name="account/forgot" options={{ title: t('account.forgotTitle') }} />
+        <Stack.Screen name="account/delete" options={{ title: t('account.deleteTitle') }} />
+        <Stack.Screen name="daily-card" options={{ headerShown: false }} />
+      </Stack.Protected>
+      <Stack.Protected guard={!settings.onboarded}>
+        <Stack.Screen name="onboarding" options={{ headerShown: false }} />
+      </Stack.Protected>
+    </Stack>
+  );
+}
+
+/** A tapped daily-card notification opens today's card (cold start and running app). */
+function useNotificationLinks(enabled: boolean) {
+  useEffect(() => {
+    if (!enabled || Platform.OS === 'web') return;
+    const open = (response: Notifications.NotificationResponse | null) => {
+      const url = response?.notification.request.content.data?.url;
+      const route = routeForUrl(typeof url === 'string' ? url : null);
+      if (route) router.navigate(route);
+    };
+    Notifications.getLastNotificationResponseAsync().then(open).catch(() => undefined);
+    const sub = Notifications.addNotificationResponseReceivedListener(open);
+    return () => sub.remove();
+  }, [enabled]);
+}
+
+/**
+ * Keeps the daily reminder at the chosen time and in the UI language: registered with the
+ * server when signed in (it pushes at that time), else scheduled locally (offline, no account).
+ */
+function useReminderSync(enabled: boolean) {
+  const { settings, lang, t } = useSettings();
+  const { status } = useAuth();
+  const time = settings.reminderTime;
+  useEffect(() => {
+    if (!enabled || Platform.OS === 'web') return;
+    (async () => {
+      // Signed in, the server sends the reminder (push); otherwise, or if that fails, a local one.
+      const byServer = status === 'signedIn' ? await registerPush(lang, time).catch(() => false) : false;
+      if (time && !byServer) await scheduleDailyReminder(time, { title: t('settings.notificationTitle'), body: t('settings.notificationBody') });
+      else await cancelDailyReminder();
+    })().catch(() => undefined);
+  }, [enabled, time, lang, status, t]);
+}

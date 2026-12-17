@@ -46,3 +46,11 @@ next-env.d.ts
 /.data/
 
 /.next-*/
+
+# native app (mobile/): own dependencies, Expo caches and build outputs
+/mobile/node_modules/
+/mobile/.expo/
+/mobile/dist/
+/mobile/web-build/
+/mobile/ios/
+/mobile/android/

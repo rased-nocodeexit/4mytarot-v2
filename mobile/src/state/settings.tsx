@@ -1,0 +1,103 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { getLocales } from 'expo-localization';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+
+import { setApiLocale } from '@/api';
+import { isLang, type Lang } from '@/content/types';
+import { languageFromLocales, translate } from '@/i18n/translate';
+import type { Params, StringKey } from '@/i18n/types';
+import { randomId } from '@/lib/random';
+
+/** Preferences kept on the device. */
+export interface Settings {
+  /** Chosen language; null follows the device language. */
+  lang: Lang | null;
+  onboarded: boolean;
+  /** Daily reminder "HH:MM", or null when off. */
+  reminderTime: string | null;
+  /** Random id of this installation (keys the daily card when nobody is signed in). */
+  installId: string;
+}
+
+const KEY = 'settings.v1';
+
+const deviceLanguage = (): Lang => languageFromLocales(getLocales().map((l) => l.languageTag));
+
+function parse(raw: string | null): Settings | null {
+  if (!raw) return null;
+  try {
+    const value = JSON.parse(raw) as Partial<Settings>;
+    if (typeof value.installId !== 'string') return null;
+    return {
+      lang: isLang(value.lang) ? value.lang : null,
+      onboarded: value.onboarded === true,
+      reminderTime: typeof value.reminderTime === 'string' && /^\d{2}:\d{2}$/.test(value.reminderTime) ? value.reminderTime : null,
+      installId: value.installId,
+    };
+  } catch {
+    return null;
+  }
+}
+
+interface SettingsContextValue {
+  ready: boolean;
+  settings: Settings;
+  /** The language the UI shows. */
+  lang: Lang;
+  update: (patch: Partial<Settings>) => Promise<void>;
+  t: (key: StringKey, params?: Params) => string;
+}
+
+const SettingsContext = createContext<SettingsContextValue | null>(null);
+
+export function SettingsProvider({ children }: { children: ReactNode }) {
+  const [ready, setReady] = useState(false);
+  const [settings, setSettings] = useState<Settings>(() => ({ lang: null, onboarded: false, reminderTime: null, installId: randomId() }));
+  // The latest settings for update() (state updates are asynchronous).
+  const current = useRef(settings);
+
+  useEffect(() => {
+    let alive = true;
+    AsyncStorage.getItem(KEY)
+      .then(async (raw) => {
+        const stored = parse(raw);
+        if (!alive) return;
+        if (stored) {
+          current.current = stored;
+          setSettings(stored);
+        } else await AsyncStorage.setItem(KEY, JSON.stringify(current.current));
+      })
+      .catch(() => undefined)
+      .finally(() => alive && setReady(true));
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  const update = useCallback(async (patch: Partial<Settings>) => {
+    const next = { ...current.current, ...patch };
+    current.current = next;
+    setSettings(next);
+    await AsyncStorage.setItem(KEY, JSON.stringify(next));
+  }, []);
+
+  const lang = settings.lang ?? deviceLanguage();
+  useEffect(() => setApiLocale(lang), [lang]);
+
+  const t = useCallback((key: StringKey, params?: Params) => translate(lang, key, params), [lang]);
+
+  const value = useMemo(() => ({ ready, settings, lang, update, t }), [ready, settings, lang, update, t]);
+  return <SettingsContext.Provider value={value}>{children}</SettingsContext.Provider>;
+}
+
+export function useSettings(): SettingsContextValue {
+  const value = useContext(SettingsContext);
+  if (!value) throw new Error('useSettings outside SettingsProvider');
+  return value;
+}
+
+/** The UI language, or English outside the provider (shared UI parts). */
+export const useLang = (): Lang => useContext(SettingsContext)?.lang ?? 'en';
+
+/** Shorthand for components that only need texts. */
+export const useT = () => useSettings().t;
