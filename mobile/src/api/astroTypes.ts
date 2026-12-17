@@ -177,7 +177,13 @@ export interface MoonMonth {
   days: MoonDay[];
   mainPhases: { phase: Phase; time: string; sign: Sign; title: string; text: string; question: string }[];
   voids: { start: string; end: string; sign: Sign }[];
-  retrogrades: { planet: string; planetName: string; note: string; start: { time: string; sign: Sign; degree: number }; end: { time: string; sign: Sign; degree: number } }[];
+  retrogrades: {
+    planet: string;
+    planetName: string;
+    note: string;
+    start: { time: string; sign: Sign; degree: number };
+    end: { time: string; sign: Sign; degree: number };
+  }[];
   labels: Record<string, string>;
   phases: Partial<Record<Phase, { name: string; text: string; question: string }>>;
   range: { min: string; max: string };
@@ -190,7 +196,16 @@ export interface ToolsBundle {
   names: string[];
   yesNo: {
     labels: Record<YesNo, string> & { heading: string };
-    copy: { questionPlaceholder: string; draw: string; again: string; yourCard: string; reversedTitle: string; reversedText: string; limitsTitle: string; limitsText: string };
+    copy: {
+      questionPlaceholder: string;
+      draw: string;
+      again: string;
+      yourCard: string;
+      reversedTitle: string;
+      reversedText: string;
+      limitsTitle: string;
+      limitsText: string;
+    };
     cards: { id: number; answer: YesNo; text: string }[];
   };
   love: {
@@ -247,7 +262,20 @@ export interface LifePathBundle {
     h1: string;
     lead: string;
     form: { day: string; month: string; year: string; submit: string };
-    result: { overline: string; calc: string; day: string; month: string; year: string; sum: string; masterKept: string; master: string; readMore: string; readRoot: string; again: string; birthCard: string };
+    result: {
+      overline: string;
+      calc: string;
+      day: string;
+      month: string;
+      year: string;
+      sum: string;
+      masterKept: string;
+      master: string;
+      readMore: string;
+      readRoot: string;
+      again: string;
+      birthCard: string;
+    };
     howTitle: string;
     how: string[];
     example: string;
@@ -265,7 +293,17 @@ export interface LifePathBundle {
     faqTitle: string;
     faq: { question: string; answer: string }[];
   };
-  texts: { number: number; name: string; keywords: string[]; essence: string; strengths: string; shadows: string; love: string; work: string; question: string }[];
+  texts: {
+    number: number;
+    name: string;
+    keywords: string[];
+    essence: string;
+    strengths: string;
+    shadows: string;
+    love: string;
+    work: string;
+    question: string;
+  }[];
 }
 
 export interface RauhnaechteBundle {
@@ -304,9 +342,7 @@ export interface RauhnaechteBundle {
 }
 
 export type LexiconBlock =
-  | { type: 'heading'; level: number; text: string }
-  | { type: 'paragraph'; text: string }
-  | { type: 'list'; ordered: boolean; items: string[] };
+  { type: 'heading'; level: number; text: string } | { type: 'paragraph'; text: string } | { type: 'list'; ordered: boolean; items: string[] };
 
 export interface LexiconEntry {
   version: string;
