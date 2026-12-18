@@ -14,6 +14,32 @@ const RENAMES: Partial<Record<Locale, Record<string, string>>> = {
   it: { papa: 'ierofante' },
 }
 
+/**
+ * Whole old slugs too far from any current one for the rules below (other card names such as
+ * "la-tour" → "la-maison-dieu", or letters lost in more places than one). Taken from the
+ * Search Console 404 report of 18 Dec 2026; each target was checked live (HTTP 200).
+ */
+const EXACT: Partial<Record<Locale, Record<string, string>>> = {
+  fr: {
+    'quatre-d-p-es': 'quatre-d-epees-tarot-lexikon',
+    'cinq-d-p-es': 'cinq-d-epees-tarot-lexikon',
+    'sept-d-p-es': 'sept-d-epees-tarot-lexikon',
+    'neuf-d-p-es': 'neuf-d-epees-tarot-lexikon',
+    'deux-de-pentacles': 'deux-de-deniers-tarot-lexikon',
+    'page-de-coupes': 'valet-de-coupes-tarot-lexikon',
+    'page-de-pentacles': 'valet-de-deniers-tarot-lexikon',
+    'la-tour': 'la-maison-dieu-tarot-lexikon',
+    'le-pape': 'le-hierophante-tarot-lexikon',
+  },
+  tr: {
+    't-ls-mlar-n-alt-s': 't-ls-mlar-alt-l-s-tarot-lexikon',
+    // The live page is headed "Tılsımların Prensi" (the page of pentacles).
+    't-ls-mlar-n-prensi': 't-ls-mlar-usag-tarot-lexikon',
+    'k-l-lar-n-be-lisi': 'k-l-clar-beslisi-tarot-lexikon',
+    'asalar-n-onlusu': 'degnekler-onlusu-tarot-lexikon',
+  },
+}
+
 const GERMAN: Record<string, string> = { ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' }
 const TURKISH: Record<string, string> = { ı: 'i', ş: 's', ğ: 'g', ç: 'c', ö: 'o', ü: 'u' }
 
@@ -68,6 +94,8 @@ const compact = (s: string) => s.replace(/-/g, '')
  * transliteration and renames) only counts when it is the single closest slug.
  */
 export function matchLegacySlug(locale: Locale, slug: string, current: ReadonlySet<string>, suffix = ''): string | null {
+  const exact = EXACT[locale]?.[transliterate(locale, slug)]
+  if (exact && exact !== slug && current.has(exact)) return exact
   const base = rename(locale, transliterate(locale, slug))
   if (!base) return null
   for (const candidate of [base, `${base}${suffix}`]) if (candidate !== slug && current.has(candidate)) return candidate
