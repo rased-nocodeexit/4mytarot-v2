@@ -1,37 +1,65 @@
-import { Pressable, StyleSheet } from 'react-native';
+import { Pressable } from 'react-native';
 
+import { haptics } from '@/lib/haptics';
+
+import { Icon, type IconName } from './Icon';
 import { AppText } from './Text';
-import { colors, fonts, HIT, radius, space } from './theme';
+import { makeStyles, useTheme } from './ThemeProvider';
+import { fonts, HIT, radius, space } from './theme';
 
 /** Selectable pill: filters, topics, moods. */
-export function Chip({ label, selected, onPress, accessibilityLabel }: { label: string; selected: boolean; onPress: () => void; accessibilityLabel?: string }) {
+export function Chip({
+  label,
+  selected,
+  onPress,
+  accessibilityLabel,
+  icon,
+  small,
+}: {
+  label: string;
+  selected: boolean;
+  onPress: () => void;
+  accessibilityLabel?: string;
+  icon?: IconName;
+  small?: boolean;
+}) {
+  const styles = useStyles();
+  const { colors } = useTheme();
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={accessibilityLabel ?? label}
       accessibilityState={{ selected }}
-      onPress={onPress}
+      onPress={() => {
+        haptics.select();
+        onPress();
+      }}
       hitSlop={4}
-      style={({ pressed }) => [styles.chip, selected && styles.selected, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.chip, small && styles.small, selected && styles.selected, pressed && styles.pressed]}
     >
-      <AppText style={[styles.label, selected && styles.labelSelected]}>{label}</AppText>
+      {icon ? <Icon name={icon} size={15} color={selected ? colors.accentInk : colors.accent} /> : null}
+      <AppText style={[styles.label, small && styles.labelSmall, selected && styles.labelSelected]}>{label}</AppText>
     </Pressable>
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   chip: {
     minHeight: HIT - 4,
     paddingHorizontal: space.lg,
     paddingVertical: space.sm,
     borderRadius: radius.pill,
     borderWidth: 1,
-    borderColor: colors.line,
-    backgroundColor: colors.surfaceRaised,
-    justifyContent: 'center',
+    borderColor: c.line,
+    backgroundColor: c.surfaceRaised,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space.xs + 2,
   },
-  selected: { backgroundColor: colors.accent, borderColor: colors.accent },
+  small: { minHeight: 34, paddingHorizontal: space.md, paddingVertical: space.xs },
+  selected: { backgroundColor: c.accent, borderColor: c.accent },
   pressed: { opacity: 0.8 },
-  label: { fontFamily: fonts.bodyMedium, fontSize: 14, lineHeight: 18, color: colors.ink },
-  labelSelected: { color: colors.accentInk },
-});
+  label: { fontFamily: fonts.bodyMedium, fontSize: 14, lineHeight: 18, color: c.ink },
+  labelSmall: { fontSize: 13 },
+  labelSelected: { color: c.accentInk },
+}));

@@ -1,38 +1,116 @@
 import type { ConfigContext, ExpoConfig } from 'expo/config';
 
 /**
- * App configuration. Values that differ per build come from EXPO_PUBLIC_* / build env
- * variables (see README.md); nothing secret belongs here, the file ships with the repository.
- *
- * TODO(client): confirm the bundle identifier / package name before the first store build.
- * `com.fourmytarot.app` is a placeholder (identifiers cannot start with a digit).
+ * App configuration. Everything that differs per build or per client account comes from the
+ * environment (EAS environment variables or a local `.env`, see README.md "Build and release");
+ * nothing secret belongs here: the file ships with the repository, and EXPO_PUBLIC_* values end
+ * up in the app bundle (RevenueCat and Google client ids are public identifiers).
  */
-const BUNDLE_ID = 'com.fourmytarot.app';
+const env = (name: string): string | undefined => process.env[name]?.trim() || undefined;
 
-/** Google sign-in needs the iOS URL scheme of the OAuth client; without it the feature stays off. */
-const googleIosUrlScheme = process.env.EXPO_PUBLIC_GOOGLE_IOS_URL_SCHEME;
+/**
+ * TODO(client): confirm before the first store build. Identifiers cannot start with a digit,
+ * hence `com.fourmytarot.app` as the default; APP_BUNDLE_ID / APP_ANDROID_PACKAGE override it.
+ */
+const BUNDLE_ID = env('APP_BUNDLE_ID') ?? 'com.fourmytarot.app';
+const ANDROID_PACKAGE = env('APP_ANDROID_PACKAGE') ?? BUNDLE_ID;
+
+/** User-facing version (App Store "version", Play "versionName"). Build numbers are managed by EAS (remote, autoIncrement). */
+const VERSION = '1.0.0';
+
+/** EAS project (push tokens, builds, updates); set after `eas init`. */
+const EAS_PROJECT_ID = env('EAS_PROJECT_ID');
+
+/**
+ * Google sign-in on iOS needs the reversed iOS client id as URL scheme
+ * (`com.googleusercontent.apps.<id>`); derived from EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID unless
+ * given explicitly. Without it the config plugin stays off (the button is hidden as well).
+ */
+function googleIosUrlScheme(): string | undefined {
+  const explicit = env('EXPO_PUBLIC_GOOGLE_IOS_URL_SCHEME');
+  if (explicit) return explicit;
+  const clientId = env('EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID');
+  const match = clientId ? /^(.+)\.apps\.googleusercontent\.com$/.exec(clientId) : null;
+  return match ? `com.googleusercontent.apps.${match[1]}` : undefined;
+}
+const googleScheme = googleIosUrlScheme();
+
+/** One collected data type of the privacy manifest: always linked to the account, never tracking. */
+const collected = (type: string, purposes: string[]) => ({
+  NSPrivacyCollectedDataType: `NSPrivacyCollectedDataType${type}`,
+  NSPrivacyCollectedDataTypeLinked: true,
+  NSPrivacyCollectedDataTypeTracking: false,
+  NSPrivacyCollectedDataTypePurposes: purposes.map((p) => `NSPrivacyCollectedDataTypePurpose${p}`),
+});
+
+/**
+ * iOS privacy manifest (PrivacyInfo.xcprivacy of the app target).
+ *
+ * Required-reason APIs: Expo modules and React Native ship their own PrivacyInfo files, but Apple
+ * does not reliably read them from static CocoaPods libraries (Expo docs, "Privacy manifests"),
+ * so the app repeats every reason those libraries declare (checked in mobile/node_modules/*\/ios/
+ * PrivacyInfo.xcprivacy, SDK 58): UserDefaults CA92.1 (React Native, expo-constants,
+ * expo-localization, expo-notifications, expo-system-ui, expo-eas-client); file timestamps
+ * C617.1 (React Native, AsyncStorage, expo-application), 0A2A.1 / 3B52.1 (expo-file-system);
+ * system boot time 35F9.1 (React Native timing, expo-device); disk space E174.1 / 85F4.1
+ * (expo-file-system). Our own JS uses none directly beyond AsyncStorage / SecureStore (Keychain,
+ * no required reason). Re-check after adding a native library, and compare with Xcode's
+ * "Generate Privacy Report" of the release archive.
+ *
+ * Collected data: the same types and purposes as the App Store privacy label
+ * (docs/app/store/privacy-apple.md). No tracking, no tracking domains.
+ */
+const PRIVACY_MANIFEST = {
+  NSPrivacyTracking: false,
+  NSPrivacyTrackingDomains: [] as string[],
+  NSPrivacyAccessedAPITypes: [
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryUserDefaults', NSPrivacyAccessedAPITypeReasons: ['CA92.1'] },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryFileTimestamp', NSPrivacyAccessedAPITypeReasons: ['C617.1', '0A2A.1', '3B52.1'] },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategorySystemBootTime', NSPrivacyAccessedAPITypeReasons: ['35F9.1'] },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryDiskSpace', NSPrivacyAccessedAPITypeReasons: ['E174.1', '85F4.1'] },
+  ],
+  NSPrivacyCollectedDataTypes: [
+    collected('EmailAddress', ['AppFunctionality']),
+    collected('Name', ['AppFunctionality']),
+    collected('OtherUserContent', ['AppFunctionality']),
+    collected('UserID', ['AppFunctionality', 'Analytics']),
+    collected('DeviceID', ['AppFunctionality']),
+    collected('PurchaseHistory', ['AppFunctionality', 'Analytics']),
+  ],
+};
 
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: '4mytarot',
   slug: '4mytarot',
-  version: '0.1.0',
+  ...(env('EXPO_OWNER') ? { owner: env('EXPO_OWNER') } : {}),
+  version: VERSION,
+  // Over-the-air updates only reach builds of the same app version: a change of native code
+  // (new library, permission, SDK) needs a new store build and a new VERSION.
+  runtimeVersion: { policy: 'appVersion' },
+  // expo-updates is active only with an EAS project; until then the app runs its embedded bundle.
+  updates: EAS_PROJECT_ID ? { url: `https://u.expo.dev/${EAS_PROJECT_ID}`, enabled: true, checkAutomatically: 'ON_LOAD', fallbackToCacheTimeout: 0 } : { enabled: false },
   orientation: 'portrait',
   icon: './assets/images/icon.png',
   // URL schemes must start with a letter, so `4mytarot://` is not a valid scheme. Links from
   // notifications are routed by their path inside the app (src/notifications/links.ts).
   scheme: 'fourmytarot',
-  userInterfaceStyle: 'dark',
+  // Night (default) or ivory, chosen in Settings → Appearance; "system" follows the device.
+  userInterfaceStyle: 'automatic',
   backgroundColor: '#070706',
   ios: {
     bundleIdentifier: BUNDLE_ID,
-    supportsTablet: false,
+    // iPad: the same app in a centred column (two columns where a screen has room).
+    supportsTablet: true,
+    // Portrait only, so iPad multitasking (which needs every orientation) is declined.
+    requireFullScreen: true,
     usesAppleSignIn: true,
     config: { usesNonExemptEncryption: false },
     infoPlist: { CFBundleAllowMixedLocalizations: true },
+    privacyManifests: PRIVACY_MANIFEST,
   },
   android: {
-    package: BUNDLE_ID,
+    package: ANDROID_PACKAGE,
     adaptiveIcon: {
       backgroundColor: '#070706',
       foregroundImage: './assets/images/android-icon-foreground.png',
@@ -40,8 +118,10 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       monochromeImage: './assets/images/android-icon-monochrome.png',
     },
     predictiveBackGestureEnabled: false,
-    // Daily reminder at the chosen time; no other permissions are requested.
+    // Daily reminder at the chosen time. In-app purchases add com.android.vending.BILLING
+    // through react-native-purchases; no advertising id is used.
     permissions: ['android.permission.POST_NOTIFICATIONS'],
+    blockedPermissions: ['com.google.android.gms.permission.AD_ID'],
   },
   web: {
     output: 'single',
@@ -68,19 +148,20 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       },
     ],
     'expo-font',
-    ...(googleIosUrlScheme
-      ? ([['@react-native-google-signin/google-signin', { iosUrlScheme: googleIosUrlScheme }]] as [string, object][])
-      : []),
+    ...(googleScheme ? ([['@react-native-google-signin/google-signin', { iosUrlScheme: googleScheme }]] as [string, object][]) : []),
   ],
   experiments: {
     typedRoutes: true,
     reactCompiler: true,
   },
   extra: {
-    apiBase: process.env.EXPO_PUBLIC_API_BASE ?? 'https://4mytarot.com',
-    googleWebClientId: process.env.EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID ?? null,
-    googleIosClientId: process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID ?? null,
+    apiBase: env('EXPO_PUBLIC_API_BASE') ?? 'https://4mytarot.com',
+    googleWebClientId: env('EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID') ?? null,
+    googleIosClientId: env('EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID') ?? null,
+    googleAndroidClientId: env('EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID') ?? null,
+    revenueCatIosKey: env('EXPO_PUBLIC_REVENUECAT_IOS_KEY') ?? null,
+    revenueCatAndroidKey: env('EXPO_PUBLIC_REVENUECAT_ANDROID_KEY') ?? null,
     // EAS project id (push tokens need it); set after `eas init`.
-    eas: process.env.EAS_PROJECT_ID ? { projectId: process.env.EAS_PROJECT_ID } : undefined,
+    eas: EAS_PROJECT_ID ? { projectId: EAS_PROJECT_ID } : undefined,
   },
 });

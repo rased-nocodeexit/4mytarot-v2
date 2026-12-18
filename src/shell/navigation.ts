@@ -220,6 +220,7 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
     legal: [
       link({ key: 'imprint' }, t('footer.imprint')),
       link({ key: 'privacy' }, t('footer.privacy')),
+      link({ key: 'accountDeletion' }, t('footer.accountDeletion')),
       link({ key: 'terms' }, t('footer.terms')),
       link({ key: 'affiliateTerms' }, EXTRA[locale].affiliateTerms),
       link({ key: 'disclaimer' }, t('footer.disclaimer')),

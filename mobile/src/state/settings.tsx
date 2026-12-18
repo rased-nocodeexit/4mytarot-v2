@@ -17,6 +17,32 @@ export interface Settings {
   reminderTime: string | null;
   /** Random id of this installation (keys the daily card when nobody is signed in). */
   installId: string;
+  /** Birth data kept on the device (signed out; signed in it lives in the account). */
+  birth: Birth;
+  /** Colour scheme: the website's choices (dark is its default). */
+  appearance: Appearance;
+  /** 18+ confirmed on this device (the website's age gate before a reading; signed in, the account's flag counts too). */
+  ageConfirmed: boolean;
+}
+
+export type Appearance = 'system' | 'dark' | 'light';
+export const APPEARANCES: readonly Appearance[] = ['system', 'dark', 'light'];
+
+export interface Birth {
+  /** YYYY-MM-DD */
+  date: string | null;
+  /** HH:MM local time at the birth place */
+  time: string | null;
+  place: string | null;
+}
+
+export const EMPTY_BIRTH: Birth = { date: null, time: null, place: null };
+
+function parseBirth(value: unknown): Birth {
+  if (!value || typeof value !== 'object') return EMPTY_BIRTH;
+  const b = value as Partial<Birth>;
+  const str = (v: unknown, re?: RegExp) => (typeof v === 'string' && v && (!re || re.test(v)) ? v : null);
+  return { date: str(b.date, /^\d{4}-\d{2}-\d{2}$/), time: str(b.time, /^\d{2}:\d{2}$/), place: str(b.place)?.slice(0, 200) ?? null };
 }
 
 const KEY = 'settings.v1';
@@ -33,6 +59,9 @@ function parse(raw: string | null): Settings | null {
       onboarded: value.onboarded === true,
       reminderTime: typeof value.reminderTime === 'string' && /^\d{2}:\d{2}$/.test(value.reminderTime) ? value.reminderTime : null,
       installId: value.installId,
+      birth: parseBirth(value.birth),
+      appearance: value.appearance === 'light' || value.appearance === 'system' ? value.appearance : 'dark',
+      ageConfirmed: value.ageConfirmed === true,
     };
   } catch {
     return null;
@@ -52,7 +81,7 @@ const SettingsContext = createContext<SettingsContextValue | null>(null);
 
 export function SettingsProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
-  const [settings, setSettings] = useState<Settings>(() => ({ lang: null, onboarded: false, reminderTime: null, installId: randomId() }));
+  const [settings, setSettings] = useState<Settings>(() => ({ lang: null, onboarded: false, reminderTime: null, installId: randomId(), birth: EMPTY_BIRTH, appearance: 'dark', ageConfirmed: false }));
   // The latest settings for update() (state updates are asynchronous).
   const current = useRef(settings);
 

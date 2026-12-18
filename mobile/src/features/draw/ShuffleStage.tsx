@@ -1,11 +1,12 @@
 import { useMemo } from 'react';
-import { PanResponder, StyleSheet, View } from 'react-native';
+import { PanResponder, View } from 'react-native';
 import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withTiming, type SharedValue } from 'react-native-reanimated';
 
 import { haptics } from '@/lib/haptics';
 import { useT } from '@/state/settings';
 import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
+import { makeStyles } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
 
 const LAYERS = 7;
@@ -17,6 +18,7 @@ const CARD_W = 150;
  */
 export function ShuffleStage({ count, onShuffle }: { count: number; onShuffle: () => void }) {
   const t = useT();
+  const styles = useStyles();
   const reduceMotion = useReducedMotion();
   const split = useSharedValue(0);
   const direction = useSharedValue(1);
@@ -71,6 +73,7 @@ export function ShuffleStage({ count, onShuffle }: { count: number; onShuffle: (
 
 function Layer({ index, split, direction }: { index: number; split: SharedValue<number>; direction: SharedValue<number> }) {
   // Alternate layers go to the two hands; the top ones travel furthest.
+  const styles = useStyles();
   const side = index % 2 === 0 ? -1 : 1;
   const reach = 30 + index * 9;
   const style = useAnimatedStyle(() => ({
@@ -87,8 +90,8 @@ function Layer({ index, split, direction }: { index: number; split: SharedValue<
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles(() => ({
   stage: { alignItems: 'center', gap: space.lg, paddingVertical: space.xl },
   deck: { width: CARD_W + 120, height: (CARD_W * 3) / 2 + 30, alignItems: 'center', justifyContent: 'center' },
   layer: { position: 'absolute' },
-});
+}));

@@ -1,9 +1,10 @@
 import 'server-only'
-import { createHash, createPrivateKey, randomBytes, sign } from 'node:crypto'
+import { createHash, randomBytes } from 'node:crypto'
 import { ObjectId } from 'mongodb'
 import { DEFAULT_EMAIL_OPT_INS, type User } from '@/db/schemas/users'
 import type { Locale } from '@/routes/locales'
 import { absoluteUrl } from '@/seo/site'
+import { appleClientSecret } from './appleTokens'
 import { destroyAllSessions } from './session'
 import { usersCol } from './users'
 
@@ -87,17 +88,6 @@ export function authorizationUrl(s: OAuthState): string {
   return url.toString()
 }
 
-/** Apple's client secret: an ES256 JWT signed with the team's private key (valid 5 minutes). */
-function appleClientSecret(): string {
-  const now = Math.floor(Date.now() / 1000)
-  const header = { alg: 'ES256', kid: process.env.APPLE_KEY_ID! }
-  const payload = { iss: process.env.APPLE_TEAM_ID!, iat: now, exp: now + 300, aud: 'https://appleid.apple.com', sub: process.env.APPLE_CLIENT_ID! }
-  const input = `${b64url(Buffer.from(JSON.stringify(header)))}.${b64url(Buffer.from(JSON.stringify(payload)))}`
-  const key = createPrivateKey(process.env.APPLE_PRIVATE_KEY!.replace(/\\n/g, '\n'))
-  const signature = sign('sha256', Buffer.from(input), { key, dsaEncoding: 'ieee-p1363' })
-  return `${input}.${b64url(signature)}`
-}
-
 export interface OAuthProfile {
   subject: string
   email: string | null
@@ -113,15 +103,19 @@ function decodeJwtPayload(jwt: string): Record<string, unknown> {
   return JSON.parse(Buffer.from(part, 'base64url').toString('utf8')) as Record<string, unknown>
 }
 
-/** Exchanges the code at the token endpoint and returns the verified identity. */
-export async function exchangeCode(s: OAuthState, code: string, appleUser?: string | null): Promise<OAuthProfile> {
+/**
+ * Exchanges the code at the token endpoint and returns the verified identity; for Apple also
+ * the refresh token (`appleRefreshToken`), kept encrypted only to revoke it when the account
+ * is deleted (appleTokens.ts).
+ */
+export async function exchangeCode(s: OAuthState, code: string, appleUser?: string | null): Promise<OAuthProfile & { appleRefreshToken?: string }> {
   const google = s.provider === 'google'
   const body = new URLSearchParams({
     grant_type: 'authorization_code',
     code,
     redirect_uri: redirectUri(s.provider),
     client_id: google ? process.env.GOOGLE_CLIENT_ID! : process.env.APPLE_CLIENT_ID!,
-    client_secret: google ? process.env.GOOGLE_CLIENT_SECRET! : appleClientSecret(),
+    client_secret: google ? process.env.GOOGLE_CLIENT_SECRET! : appleClientSecret(process.env.APPLE_CLIENT_ID!),
     ...(google ? { code_verifier: s.verifier } : {}),
   })
   const res = await fetch(google ? 'https://oauth2.googleapis.com/token' : 'https://appleid.apple.com/auth/token', {
@@ -131,7 +125,7 @@ export async function exchangeCode(s: OAuthState, code: string, appleUser?: stri
     signal: AbortSignal.timeout(10_000),
   })
   if (!res.ok) throw new OAuthError('token_exchange_failed')
-  const tokens = (await res.json()) as { id_token?: string }
+  const tokens = (await res.json()) as { id_token?: string; refresh_token?: string }
   if (!tokens.id_token) throw new OAuthError('no_id_token')
   const claims = decodeJwtPayload(tokens.id_token)
 
@@ -159,6 +153,7 @@ export async function exchangeCode(s: OAuthState, code: string, appleUser?: stri
     email: typeof claims.email === 'string' ? claims.email.toLowerCase() : null,
     emailVerified: claims.email_verified === true || claims.email_verified === 'true',
     name: name ? name.slice(0, 80) : null,
+    ...(!google && typeof tokens.refresh_token === 'string' && tokens.refresh_token ? { appleRefreshToken: tokens.refresh_token } : {}),
   }
 }
 

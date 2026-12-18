@@ -7,14 +7,17 @@
  * the stored titles' own numbers are ignored.
  */
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Archive, Cookie, Database, Globe, RefreshCw, Scale, Share2, User, UserCheck } from 'lucide-react'
 import { Bullets, CmsPanel, fallbackAsOf, LegalSection, LegalShell, SubHeading } from '@/features/legal/LegalShell'
 import { LEGAL_TEXTS_MODIFIED, cmsHtml, metadataFromKeys } from '@/features/legal/server'
+import { ACCOUNT_DELETION } from '@/features/legal/accountDeletion'
 import { PRIVACY_EXTRA } from '@/features/legal/privacy'
 import { asOfLine, withToc } from '@/features/legal/toc'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
+import { href } from '@/routes/registry'
 
 type Props = PageProps<'/[lang]/privacy-policy'>
 
@@ -57,6 +60,16 @@ export default async function PrivacyPage(props: Props) {
   ]
   const sections = titles.map((title, i) => ({ id: `section-${i + 1}`, title: `${i + 1}. ${title}` }))
   const s = (n: number) => sections[n - 1]
+  // How to delete the account (the page Google Play requires), shown with the rights in both versions.
+  const deletion = ACCOUNT_DELETION[lang]
+  const [hintBefore, hintAfter] = deletion.privacyHint.split('{link}')
+  const deletionHint = (
+    <p>
+      {hintBefore}
+      <Link href={href(lang, { key: 'accountDeletion' })}>{deletion.title}</Link>
+      {hintAfter}
+    </p>
+  )
 
   return (
     <LegalShell
@@ -70,7 +83,10 @@ export default async function PrivacyPage(props: Props) {
       toc={cms ? cms.toc : sections}
     >
       {html ? (
-        <CmsPanel html={html} />
+        <div className="space-y-6">
+          <CmsPanel html={html} />
+          <div className="text-[1.02rem] leading-[1.8] text-ink/80 [&_a]:font-semibold [&_a]:text-link">{deletionHint}</div>
+        </div>
       ) : (
         <div className="space-y-6">
           <LegalSection tone="accent" icon={<User className="size-5" />} id={s(1).id} title={s(1).title}>
@@ -166,6 +182,7 @@ export default async function PrivacyPage(props: Props) {
             <p>{t('legal.privacy.section6_intro')}</p>
             <Bullets items={[...items('section6', 6), x.complaintRight]} />
             <p>{t('legal.privacy.section6_outro')}</p>
+            {deletionHint}
           </LegalSection>
 
           <div className="grid gap-6 md:grid-cols-2">

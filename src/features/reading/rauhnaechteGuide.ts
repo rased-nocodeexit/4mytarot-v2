@@ -60,6 +60,30 @@ export function nightCounts(season: number): NightCount[] {
   ]
 }
 
+/** v1 copy: the month each night stands for and its question. */
+export const RAUHNACHT_MONTHS: { month: string; question: string }[] = [
+  { month: 'Januar', question: 'Was möchte ich im neuen Jahr beginnen?' },
+  { month: 'Februar', question: 'Was braucht in meinem Alltag mehr Geduld?' },
+  { month: 'März', question: 'Wo möchte ich mutiger sein?' },
+  { month: 'April', question: 'Was darf wachsen, wenn ich es in Ruhe lasse?' },
+  { month: 'Mai', question: 'Wen oder was möchte ich näher an mich heranlassen?' },
+  { month: 'Juni', question: 'Was gibt mir gerade die meiste Energie?' },
+  { month: 'Juli', question: 'Worauf freue ich mich wirklich?' },
+  { month: 'August', question: 'Was mache ich gut, ohne es zu bemerken?' },
+  { month: 'September', question: 'Was möchte ich ordnen oder abschließen?' },
+  { month: 'Oktober', question: 'Was möchte ich ernten, was liegen lassen?' },
+  { month: 'November', question: 'Wovon möchte ich mich verabschieden?' },
+  { month: 'Dezember', question: 'Wofür bin ich am Ende des Jahres dankbar?' },
+]
+
+/** The card list's labels ({month}, {n}, {date} are filled in). */
+export const RAUHNACHT_TOOL_COPY = {
+  standsFor: 'Steht für den {month}',
+  night: '{n}. Nacht: {date}',
+  draw: 'Karte ziehen',
+  reset: 'Alle Karten zurücklegen',
+} as const
+
 export const RAUHNAECHTE_GUIDE = {
   start: {
     title: 'Wann beginnen die Rauhnächte? 21., 24. oder 25. Dezember',

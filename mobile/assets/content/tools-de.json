@@ -1,0 +1,2218 @@
+{
+  "version": "5cf8e0590ba31f22",
+  "schema": 1,
+  "lang": "de",
+  "names": [
+    "Der Narr",
+    "Der Magier",
+    "Die Hohepriesterin",
+    "Die Herrscherin",
+    "Der Herrscher",
+    "Der Hierophant",
+    "Die Liebenden",
+    "Der Wagen",
+    "Die Kraft",
+    "Der Eremit",
+    "Das Rad des Schicksals",
+    "Die Gerechtigkeit",
+    "Der Gehängte",
+    "Der Tod",
+    "Die Mässigkeit",
+    "Der Teufel",
+    "Der Turm",
+    "Der Stern",
+    "Der Mond",
+    "Die Sonne",
+    "Das Gericht",
+    "Die Welt",
+    "Ass der Stäbe",
+    "Zwei der Stäbe",
+    "Drei der Stäbe",
+    "Vier der Stäbe",
+    "Fünf der Stäbe",
+    "Sechs der Stäbe",
+    "Sieben der Stäbe",
+    "Acht der Stäbe",
+    "Neun der Stäbe",
+    "Zehn der Stäbe",
+    "Page der Stäbe",
+    "Ritter der Stäbe",
+    "Königin der Stäbe",
+    "König der Stäbe",
+    "Ass der Kelche",
+    "Zwei der Kelche",
+    "Drei der Kelche",
+    "Vier der Kelche",
+    "Fünf der Kelche",
+    "Sechs der Kelche",
+    "Sieben der Kelche",
+    "Acht der Kelche",
+    "Neun der Kelche",
+    "Zehn der Kelche",
+    "Page der Kelche",
+    "Ritter der Kelche",
+    "Königin der Kelche",
+    "König der Kelche",
+    "Ass der Schwerter",
+    "Zwei der Schwerter",
+    "Drei der Schwerter",
+    "Vier der Schwerter",
+    "Fünf der Schwerter",
+    "Sechs der Schwerter",
+    "Sieben der Schwerter",
+    "Acht der Schwerter",
+    "Neun der Schwerter",
+    "Zehn der Schwerter",
+    "Page der Schwerter",
+    "Ritter der Schwerter",
+    "Königin der Schwerter",
+    "König der Schwerter",
+    "Ass der Münzen",
+    "Zwei der Münzen",
+    "Drei der Münzen",
+    "Vier der Münzen",
+    "Fünf der Münzen",
+    "Sechs der Münzen",
+    "Sieben der Münzen",
+    "Acht der Münzen",
+    "Neun der Münzen",
+    "Zehn der Münzen",
+    "Page der Münzen",
+    "Ritter der Münzen",
+    "Königin der Münzen",
+    "König der Münzen"
+  ],
+  "yesNo": {
+    "labels": {
+      "yes": "Ja",
+      "no": "Nein",
+      "maybe": "Vielleicht",
+      "heading": "Ja oder Nein?"
+    },
+    "copy": {
+      "questionPlaceholder": "Deine Frage (optional) …",
+      "draw": "Karte ziehen",
+      "again": "Neue Frage stellen",
+      "yourCard": "Deine Karte",
+      "reversedTitle": "Umgekehrte Karten bei Ja-Nein-Fragen",
+      "reversedText": "Wir ziehen beim Ja-Nein-Tarot nur aufrechte Karten, damit die Antwort eindeutig bleibt. Legst du selbst mit umgekehrten Karten, schwächt eine umgekehrte Lage die Antwort meist ab: Aus einem Ja wird „ja, aber noch nicht“, aus einem Nein „nein, solange sich nichts ändert“.",
+      "limitsTitle": "Grenzen des Ja-Nein-Tarots",
+      "limitsText": "Tarot ersetzt keine ärztliche, rechtliche oder finanzielle Beratung und sagt die Zukunft nicht voraus. Nutze die Antwort als Impuls zur Reflexion: Wie fühlst du dich mit dem Ja oder Nein? Oft zeigt genau diese Reaktion, was du dir eigentlich wünschst."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "answer": "yes",
+        "text": "Der Narr steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 1,
+        "answer": "yes",
+        "text": "Der Magier steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 2,
+        "answer": "maybe",
+        "text": "Die Hohepriesterin gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 3,
+        "answer": "yes",
+        "text": "Die Herrscherin steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 4,
+        "answer": "yes",
+        "text": "Der Herrscher steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 5,
+        "answer": "maybe",
+        "text": "Der Hierophant gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 6,
+        "answer": "yes",
+        "text": "Die Liebenden steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 7,
+        "answer": "yes",
+        "text": "Der Wagen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 8,
+        "answer": "yes",
+        "text": "Die Kraft steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 9,
+        "answer": "maybe",
+        "text": "Der Eremit gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 10,
+        "answer": "yes",
+        "text": "Das Rad des Schicksals steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 11,
+        "answer": "maybe",
+        "text": "Die Gerechtigkeit gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 12,
+        "answer": "maybe",
+        "text": "Der Gehängte gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 13,
+        "answer": "no",
+        "text": "Der Tod steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 14,
+        "answer": "yes",
+        "text": "Die Mässigkeit steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 15,
+        "answer": "no",
+        "text": "Der Teufel steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 16,
+        "answer": "no",
+        "text": "Der Turm steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 17,
+        "answer": "yes",
+        "text": "Der Stern steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 18,
+        "answer": "no",
+        "text": "Der Mond steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 19,
+        "answer": "yes",
+        "text": "Die Sonne steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 20,
+        "answer": "yes",
+        "text": "Das Gericht steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 21,
+        "answer": "yes",
+        "text": "Die Welt steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 22,
+        "answer": "yes",
+        "text": "Ass der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 23,
+        "answer": "yes",
+        "text": "Zwei der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 24,
+        "answer": "yes",
+        "text": "Drei der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 25,
+        "answer": "yes",
+        "text": "Vier der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 26,
+        "answer": "no",
+        "text": "Fünf der Stäbe steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 27,
+        "answer": "yes",
+        "text": "Sechs der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 28,
+        "answer": "maybe",
+        "text": "Sieben der Stäbe gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 29,
+        "answer": "yes",
+        "text": "Acht der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 30,
+        "answer": "maybe",
+        "text": "Neun der Stäbe gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 31,
+        "answer": "no",
+        "text": "Zehn der Stäbe steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 32,
+        "answer": "yes",
+        "text": "Page der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 33,
+        "answer": "yes",
+        "text": "Ritter der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 34,
+        "answer": "yes",
+        "text": "Königin der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 35,
+        "answer": "yes",
+        "text": "König der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 36,
+        "answer": "yes",
+        "text": "Ass der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 37,
+        "answer": "yes",
+        "text": "Zwei der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 38,
+        "answer": "yes",
+        "text": "Drei der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 39,
+        "answer": "maybe",
+        "text": "Vier der Kelche gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 40,
+        "answer": "no",
+        "text": "Fünf der Kelche steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 41,
+        "answer": "yes",
+        "text": "Sechs der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 42,
+        "answer": "maybe",
+        "text": "Sieben der Kelche gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 43,
+        "answer": "no",
+        "text": "Acht der Kelche steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 44,
+        "answer": "yes",
+        "text": "Neun der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 45,
+        "answer": "yes",
+        "text": "Zehn der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 46,
+        "answer": "yes",
+        "text": "Page der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 47,
+        "answer": "yes",
+        "text": "Ritter der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 48,
+        "answer": "yes",
+        "text": "Königin der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 49,
+        "answer": "yes",
+        "text": "König der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 50,
+        "answer": "yes",
+        "text": "Ass der Schwerter steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 51,
+        "answer": "maybe",
+        "text": "Zwei der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 52,
+        "answer": "no",
+        "text": "Drei der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 53,
+        "answer": "maybe",
+        "text": "Vier der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 54,
+        "answer": "no",
+        "text": "Fünf der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 55,
+        "answer": "maybe",
+        "text": "Sechs der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 56,
+        "answer": "no",
+        "text": "Sieben der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 57,
+        "answer": "no",
+        "text": "Acht der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 58,
+        "answer": "no",
+        "text": "Neun der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 59,
+        "answer": "no",
+        "text": "Zehn der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 60,
+        "answer": "maybe",
+        "text": "Page der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 61,
+        "answer": "maybe",
+        "text": "Ritter der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 62,
+        "answer": "maybe",
+        "text": "Königin der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 63,
+        "answer": "maybe",
+        "text": "König der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 64,
+        "answer": "yes",
+        "text": "Ass der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 65,
+        "answer": "maybe",
+        "text": "Zwei der Münzen gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 66,
+        "answer": "yes",
+        "text": "Drei der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 67,
+        "answer": "maybe",
+        "text": "Vier der Münzen gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 68,
+        "answer": "no",
+        "text": "Fünf der Münzen steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+      },
+      {
+        "id": 69,
+        "answer": "yes",
+        "text": "Sechs der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 70,
+        "answer": "maybe",
+        "text": "Sieben der Münzen gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+      },
+      {
+        "id": 71,
+        "answer": "yes",
+        "text": "Acht der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 72,
+        "answer": "yes",
+        "text": "Neun der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 73,
+        "answer": "yes",
+        "text": "Zehn der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 74,
+        "answer": "yes",
+        "text": "Page der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 75,
+        "answer": "yes",
+        "text": "Ritter der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 76,
+        "answer": "yes",
+        "text": "Königin der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      },
+      {
+        "id": 77,
+        "answer": "yes",
+        "text": "König der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+      }
+    ]
+  },
+  "love": {
+    "copy": {
+      "prompt": "Denk an deine Frage zur Liebe und wähle, wie viele Karten du ziehen möchtest.",
+      "one": "Eine Karte ziehen",
+      "three": "Drei Karten ziehen",
+      "again": "Neu ziehen",
+      "single": "Deine Liebeskarte",
+      "positions": [
+        "Du",
+        "Die Verbindung",
+        "Nächster Schritt"
+      ],
+      "reflect": "Zum Nachdenken",
+      "questions": [
+        "Was davon erkennst du bei dir wieder, und was würdest du lieber nicht sehen?",
+        "Wo zeigt sich das zwischen euch oder zwischen dir und dem Menschen, an den du denkst?",
+        "Was davon kannst du selbst tun, ohne auf jemand anderen zu warten?"
+      ],
+      "singleQuestion": "Was löst diese Karte in dir aus: Zustimmung, Widerspruch oder Erleichterung?",
+      "limitsTitle": "Was Liebestarot nicht kann",
+      "limitsText": "Die Karten sagen nicht voraus, ob jemand zurückkommt, sich meldet oder bleibt, und sie ersetzen weder ein Gespräch noch eine Beratung. Nimm das, was du ziehst, als Bild zum Nachdenken. Die Entscheidung liegt bei dir."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "texts": [
+          "Eine neue Beziehung oder ein frischer Wind in bestehender Partnerschaft. Sei offen für das Unerwartete.",
+          "Die Liebe klopft an mit dem Versprechen eines Neubeginns. Lass alte Verletzungen nicht die Freude über neue Möglichkeiten überschatten.",
+          "In der Liebe wie im Leben: Wer mit dem Herzen eines Kindes liebt, erfährt die tiefste Verbundenheit.",
+          "Der Narr in der Liebe ist der heilige Tor, der sich ohne Rüstung in die Flammen der Leidenschaft stürzt – und darin nicht verbrennt, sondern verwandelt wird.",
+          "Ob erstes Date oder langjährige Beziehung: Trau dich, mal wieder spontan zu sein. Ein unerwarteter Liebesbeweis kann mehr bewirken als tausend Routinen.",
+          "Wenn du in der Liebe verletzt wurdest, ist es mutig, dein Herz trotzdem offen zu halten. Du darfst vorsichtig sein UND gleichzeitig hoffen."
+        ]
+      },
+      {
+        "id": 1,
+        "texts": [
+          "Aktiv auf den Partner zugehen. Kommunikation und Initiative sind jetzt wichtig.",
+          "In der Liebe bist du kein passiver Empfänger, sondern aktiver Gestalter. Zeige deine Gefühle mit Mut und Kreativität.",
+          "Die Alchemie der Liebe beginnt mit bewusster Intention. Was für eine Beziehung möchtest du erschaffen?",
+          "Der Magier in der Liebe webt einen Zauber aus Worten, Gesten und unausgesprochener Sehnsucht. Jede bewusste Berührung wird zum Ritual der Verbindung.",
+          "Sag, was du fühlst. Plane das Date. Mach den ersten Schritt. In der Liebe warten bringt selten Ergebnisse – Handeln schon.",
+          "Wenn du dich in der Liebe unsicher fühlst, erinnere dich: Du bist es wert, geliebt zu werden. Zeig dich, wie du bist – das ist die stärkste Magie."
+        ]
+      },
+      {
+        "id": 2,
+        "texts": [
+          "Vertraue deinem Bauchgefühl in Beziehungsfragen. Geheimnisse könnten eine Rolle spielen.",
+          "In der Liebe spricht oft das Ungesagte lauter als Worte. Höre auf das, was zwischen den Zeilen schwingt.",
+          "Manche Aspekte der Beziehung entziehen sich noch deinem Bewusstsein. Geduld bringt Klarheit.",
+          "Die Hohepriesterin der Liebe kennt die verborgenen Strömungen zwischen zwei Seelen. Was unausgesprochen bleibt, formt die Beziehung stärker als tausend Worte.",
+          "Bevor du das Beziehungsgespräch suchst, höre erstmal in dich hinein: Was willst du wirklich? Was fühlst du wirklich? Klarheit bei dir selbst kommt zuerst.",
+          "Nicht alles in einer Beziehung muss sofort besprochen werden. Manchmal ist es heilsam, erstmal bei sich selbst anzukommen und dann mit mehr Klarheit aufeinander zuzugehen."
+        ]
+      },
+      {
+        "id": 3,
+        "texts": [
+          "Tiefe emotionale Verbindung und Wärme. Eine fruchtbare Zeit für Beziehungen.",
+          "Die Liebe blüht wie ein Garten im Frühling. Nähre sie mit Aufmerksamkeit und Zärtlichkeit.",
+          "Sinnlichkeit und emotionale Tiefe prägen diese Zeit. Öffne dich für die Freuden der Verbundenheit.",
+          "In der Liebe ist die Herrscherin die Göttin der bedingungslosen Hingabe. Ihre Umarmung ist der sichere Hafen, in dem verwundete Herzen heilen und neue Liebe keimt.",
+          "Zeig deinem Partner, dass du ihn schätzt – nicht mit grossen Gesten, sondern mit echter Aufmerksamkeit. Frag, wie der Tag war, und hör wirklich zu.",
+          "Du verdienst eine Liebe, die dich nährt, nicht eine, die dich erschöpft. Wenn du mehr gibst als du bekommst, darfst du das ansprechen. Deine Bedürfnisse zählen."
+        ]
+      },
+      {
+        "id": 4,
+        "texts": [
+          "Stabilität und Verlässlichkeit in der Beziehung. Klare Kommunikation ist wichtig.",
+          "Die Liebe braucht auch Struktur, um zu gedeihen. Welche Vereinbarungen geben eurer Beziehung Halt?",
+          "Beschützerinstinkt ist gut, Kontrollzwang ist schädlich. Finde die gesunde Balance.",
+          "Der Herrscher in der Liebe baut ein Reich der Sicherheit für die, die er liebt. Doch wahre Liebe braucht auch Räume der Freiheit innerhalb fester Mauern.",
+          "Redet über Erwartungen, Grenzen und Wünsche. Eine gute Beziehung braucht klare Absprachen – nicht als Einschränkung, sondern als Fundament.",
+          "Wenn du in der Beziehung immer der Starke sein musst, darfst du auch mal Schwäche zeigen. Wahre Stärke liegt darin, sich verletzlich zu machen – bei jemandem, dem du vertraust."
+        ]
+      },
+      {
+        "id": 5,
+        "texts": [
+          "Traditionelle Werte in der Beziehung. Möglicherweise Heirat oder offizielle Bindung.",
+          "Die Liebe sucht nach anerkannten Formen des Ausdrucks. Zeremonien und Rituale können die Bindung vertiefen.",
+          "Gemeinsame Werte und Überzeugungen bilden das Fundament dauerhafter Partnerschaft.",
+          "Der Hierophant segnet die heilige Vereinigung zweier Seelen. In der rituellen Verbindung – ob Trauung, Versprechen oder stilles Gelöbnis – findet die Liebe ihre sakrale Dimension.",
+          "Gemeinsame Werte sind wichtiger als gemeinsame Hobbys. Sprecht darüber, was euch wirklich wichtig ist im Leben – das stärkt jede Beziehung.",
+          "Wenn du dir mehr Verbindlichkeit in der Beziehung wünschst, darfst du das aussprechen. Dein Bedürfnis nach Sicherheit ist berechtigt und verdient Gehör."
+        ]
+      },
+      {
+        "id": 6,
+        "texts": [
+          "Tiefe Verbindung und mögliche Seelenpartner. Wichtige Beziehungsentscheidungen.",
+          "Ein Wendepunkt in der Liebe ist erreicht. Die Wahl, die du jetzt triffst, wird dein Herz lange begleiten.",
+          "Körper, Geist und Seele streben nach Vereinigung. Öffne dich für die transformative Kraft wahrer Liebe.",
+          "Im Garten Eden der Liebenden blüht die Urrose der kosmischen Anziehung. Zwei Flammen, getrennt am Anbeginn, finden zurück zur einen Quelle des Lichts.",
+          "Ob du gerade datest oder in einer festen Beziehung bist – jetzt ist der Moment, ehrlich zu klären: Passt das wirklich? Stimmen die Werte überein?",
+          "Du verdienst eine Liebe, die sich leicht und richtig anfühlt. Wenn du Zweifel hast, ist das kein Zeichen von Schwäche – sondern von Selbstachtung."
+        ]
+      },
+      {
+        "id": 7,
+        "texts": [
+          "Aktives Verfolgen romantischer Ziele. Bewegung und Veränderung in der Beziehung.",
+          "In der Liebe gilt es jetzt, Initiative zu ergreifen. Warte nicht passiv – forme dein Schicksal.",
+          "Die Beziehung braucht gemeinsame Richtung. Wohin steuert ihr euren Wagen?",
+          "Der Wagen der Liebe rast durch die Sternennacht – gelenkt von der Kraft zweier Herzen, die im gleichen Takt schlagen. Gemeinsam seid ihr unaufhaltsam.",
+          "In der Liebe heißt es jetzt: Zeig Initiative. Warte nicht darauf, dass der andere den ersten Schritt macht. Plane das Date, sprich das Thema an.",
+          "Es ist okay, in einer Beziehung auch mal Gas zu geben und klar zu sagen, was du dir wünschst. Deine Bedürfnisse sind wichtig."
+        ]
+      },
+      {
+        "id": 8,
+        "texts": [
+          "Geduld und Verständnis in der Beziehung. Sanfte Stärke wirkt Wunder.",
+          "Die Liebe wächst nicht durch Druck, sondern durch geduldige Zuwendung. Sei wie die Hand, die den Löwen streichelt.",
+          "In Beziehungskonflikten gewinnt nicht, wer lauter schreit, sondern wer liebevoller versteht.",
+          "In der Liebe ist die Kraft das heilige Band zwischen Löwe und Jungfrau – die mystische Vereinigung von Leidenschaft und Reinheit, die alle Wunden heilt.",
+          "Beziehungsprobleme löst man nicht durch Machtkämpfe. Hör zu, zeig Verständnis, und sprich ruhig aus, was du brauchst.",
+          "Liebe braucht Geduld – mit dem Partner und mit dir selbst. Ihr lernt beide noch, und das ist völlig in Ordnung."
+        ]
+      },
+      {
+        "id": 9,
+        "texts": [
+          "Zeit für Selbstreflexion in Beziehungen. Möglicherweise Bedürfnis nach Raum.",
+          "Die Liebe braucht auch Räume der Einsamkeit. Wer sich selbst gut kennt, kann auch andere besser lieben.",
+          "Eine Phase des Rückzugs kann der Beziehung dienen – nutze sie zur Klärung, nicht zur Flucht.",
+          "Der Eremit der Liebe sucht die eine wahre Flamme in der Laterne seines Herzens. Erst wer sich selbst im Spiegel der Einsamkeit erkannt hat, kann einen anderen wahrhaft sehen.",
+          "Brauchst du gerade Abstand? Das ist okay – sag es deinem Partner ehrlich. ‚Ich brauche Zeit für mich' ist kein Liebesentzug, sondern Selbstfürsorge.",
+          "Wenn du Single bist und dich fragst, ob du jemals die richtige Person findest – nutze diese Zeit, um dich selbst besser kennenzulernen. Das ist das beste Fundament für jede Beziehung."
+        ]
+      },
+      {
+        "id": 10,
+        "texts": [
+          "Schicksalhafte Begegnungen oder Veränderungen in der Beziehung.",
+          "Das Rad der Liebe dreht sich. Neue Menschen treten ein, alte Muster lösen sich.",
+          "Eine karmische Verbindung könnte auftauchen. Sei offen für die Lektionen, die sie bringt.",
+          "Das Schicksalsrad der Liebe webt die roten Fäden der Seelen – karmische Begegnungen, die in den Sternen vorgezeichnet sind, entfalten sich im göttlichen Timing der kosmischen Uhr.",
+          "Beziehungen verändern sich – das ist normal. Ein neues Kapitel muss kein Ende bedeuten. Vielleicht ist es der Anfang von etwas noch Besserem.",
+          "Ob du jemanden triffst oder dich trennst – vertrau darauf, dass das Leben dich genau dorthin führt, wo du sein sollst. Auch wenn es sich gerade nicht so anfühlt."
+        ]
+      },
+      {
+        "id": 11,
+        "texts": [
+          "Fairness und Gleichgewicht in der Beziehung. Ehrliche Kommunikation ist essenziell.",
+          "Liebe gedeiht in Gerechtigkeit. Sind die Lasten und Freuden gleich verteilt?",
+          "Alte Verletzungen brauchen Anerkennung und Wiedergutmachung, bevor wahre Heilung möglich ist.",
+          "In der Liebe hält die Gerechtigkeit die goldene Waage des Herzens – jede Träne wird gewogen, jede Freude gezählt, bis das kosmische Gleichgewicht der Seelen wiederhergestellt ist.",
+          "Geben und Nehmen muss stimmen – in jeder Beziehung. Wenn du immer nur gibst, wird die Balance irgendwann kippen. Sprich darüber.",
+          "Du verdienst eine Beziehung, in der du fair behandelt wirst. Wenn das nicht der Fall ist, ist es okay, das zu benennen – liebevoll, aber klar."
+        ]
+      },
+      {
+        "id": 12,
+        "texts": [
+          "Neue Sichtweise auf die Beziehung. Opfer oder Kompromisse könnten nötig sein.",
+          "Die Liebe verlangt manchmal, das Ego aufzugeben. Was bist du bereit loszulassen?",
+          "Ein Perspektivwechsel kann festgefahrene Beziehungsmuster aufbrechen.",
+          "In der Liebe ist der Gehängte der mystische Liebende, der alles aufgibt, um alles zu gewinnen – das heilige Paradox der Hingabe, in der Verlust zu höchstem Gewinn wird.",
+          "Versuch mal, die Situation aus der Perspektive deines Partners zu sehen. Nicht um Recht zu geben, sondern um zu verstehen. Das kann alles verändern.",
+          "Wenn du in der Liebe feststeckst, liegt es vielleicht nicht am Partner, sondern an alten Mustern. Sei offen dafür, dich selbst zu hinterfragen – das ist ein Zeichen von Reife."
+        ]
+      },
+      {
+        "id": 13,
+        "texts": [
+          "Ende einer Phase oder tiefe Transformation in der Beziehung.",
+          "Eine Beziehung in ihrer alten Form stirbt – doch daraus kann etwas Stärkeres entstehen.",
+          "Loslassen alter Liebesbindungen öffnet Raum für neue, tiefere Verbindungen.",
+          "Der Tod in der Liebe ist die mystische Hochzeit von Ende und Anfang – die Seelen sterben füreinander, um in einer höheren Form der Verbindung wiedergeboren zu werden.",
+          "Eine Beziehungsphase endet. Das muss nicht heißen, dass die Liebe stirbt – vielleicht transformiert sie sich nur. Aber sei ehrlich: Ist es Wandlung oder Festklammern?",
+          "Trennungen und Veränderungen in der Liebe sind schmerzhaft. Erlaube dir die Trauer, aber erlaube dir auch die Hoffnung auf das, was danach kommt."
+        ]
+      },
+      {
+        "id": 14,
+        "texts": [
+          "Harmonie und Balance in der Beziehung. Kompromisse finden.",
+          "Die Liebe gedeiht, wo beide Partner geben und nehmen in ausgewogenem Mass.",
+          "Heilung alter Wunden geschieht durch geduldige, liebevolle Zuwendung.",
+          "In der Liebe ist die Mässigkeit die Priesterin des heiligen Ausgleichs – sie gießt das Wasser der Emotion und das Feuer der Leidenschaft zu einem goldenen Strom der Harmonie zusammen.",
+          "In jeder Beziehung gibt es Unterschiede. Die Kunst liegt nicht darin, sie zu beseitigen, sondern einen gesunden Umgang damit zu finden.",
+          "Ihr müsst nicht in allem einer Meinung sein. Wichtig ist, dass ihr beide gehört werdet und Kompromisse findet, mit denen ihr leben könnt."
+        ]
+      },
+      {
+        "id": 15,
+        "texts": [
+          "Toxische Muster oder intensive Leidenschaft. Prüfe, was dich bindet.",
+          "Ist es Liebe oder Abhängigkeit? Die Antwort ist wichtig für deine Freiheit.",
+          "Leidenschaft kann befreien oder fesseln. Erkenne den Unterschied in deiner Beziehung.",
+          "In der Liebe ist der Teufel der dunkle Verführer, der die Ketten der Leidenschaft schmiedet – doch wer die Illusion durchschaut, findet hinter dem Schatten die wahre, befreiende Liebe.",
+          "On-Off-Beziehung, Eifersucht, Co-Abhängigkeit – klingt nach Leidenschaft, ist aber oft nur Drama. Frag dich ehrlich: Macht diese Beziehung mich frei oder unfrei?",
+          "Du verdienst eine Liebe, die dich nicht einengt. Wenn eine Beziehung sich wie ein Käfig anfühlt, ist es okay, die Tür zu öffnen – für dich selbst."
+        ]
+      },
+      {
+        "id": 16,
+        "texts": [
+          "Plötzliche Veränderung oder Enthüllung in der Beziehung.",
+          "Erschütterungen können zerstören – oder reinigen. Welche Art von Beziehung bleibt nach dem Sturm?",
+          "Lügen werden enthüllt, falsche Fundamente brechen. Wahrheit, auch wenn sie schmerzt, befreit.",
+          "Der Turm der Liebe stürzt, wenn das Fundament aus Lügen gemauert war – doch aus den Trümmern der alten Illusion erhebt sich die nackte, strahlende Wahrheit einer authentischen Verbindung.",
+          "Streit, Offenbarung, Krise – das kann die Beziehung zerstören oder reinigen. Entscheidend ist, ob beide bereit sind, ehrlich hinzuschauen.",
+          "Beziehungskrisen fühlen sich wie das Ende der Welt an. Aber manchmal ist genau diese Erschütterung nötig, um ehrlich miteinander zu werden. Ihr könnt das schaffen."
+        ]
+      },
+      {
+        "id": 17,
+        "texts": [
+          "Hoffnung und Heilung in Beziehungen. Vertrauen wird erneuert.",
+          "Nach Stürmen der Liebe kommt Zeit der Heilung. Offenheit und Verletzlichkeit führen zur Erneuerung.",
+          "Ein Stern der Hoffnung leuchtet über deinem Liebesleben. Glaube an die Möglichkeit wahrer Verbindung.",
+          "Der Stern der Liebe gießt sein silbernes Licht auf die verwundeten Herzen – die kosmische Heilerin wäscht die Tränen der Vergangenheit mit dem Wasser der ewigen Hoffnung.",
+          "Nach einer schwierigen Phase in der Liebe kehrt langsam Vertrauen zurück. Gib euch Zeit. Heilung lässt sich nicht beschleunigen.",
+          "Du verdienst Liebe, die sich wie Heilung anfühlt. Wenn du gerade verletzt bist – es wird wieder jemand kommen, der dein Herz sanft berührt."
+        ]
+      },
+      {
+        "id": 18,
+        "texts": [
+          "Verborgene Gefühle oder Unsicherheiten. Klarheit suchen.",
+          "Im Mondlicht der Liebe erscheinen Dinge anders als bei Tag. Was ist Projektion, was ist real?",
+          "Emotionale Tiefen wollen erkundet werden. Hab Geduld mit den Schatten – deinen eigenen und denen des Partners.",
+          "Der Mond der Liebe beleuchtet die verborgenen Gewässer des Herzens – wo Krebse der Angst und Fische der Sehnsucht im Silberlicht der Illusion ihren ewigen Tanz vollführen.",
+          "Unsicherheit in der Liebe? Frag nach, statt zu spekulieren. Fantasien – gute wie schlechte – sind oft weit von der Realität entfernt.",
+          "Wenn du in der Liebe gerade nicht klar siehst, ist das okay. Dränge dich nicht zu Entscheidungen. Klarheit kommt, wenn du bereit bist."
+        ]
+      },
+      {
+        "id": 19,
+        "texts": [
+          "Glückliche, erfüllte Beziehung. Freude und Vitalität in der Liebe.",
+          "Die Sonne bescheint dein Liebesleben. Freude, Wärme und echte Verbindung sind möglich.",
+          "Kindliche Freude und unbefangene Zuneigung prägen diese Zeit der Liebe.",
+          "Die Sonne der Liebe bescheint den Garten Eden des Herzens – wo zwei Seelen im goldenen Licht der bedingungslosen Freude tanzen und das Paradies auf Erden erschaffen.",
+          "Date-Nights, gemeinsames Lachen, spontane Abenteuer – jetzt ist die Zeit für Leichtigkeit in der Liebe. Genießt es!",
+          "Liebe darf sich leicht und schön anfühlen. Wenn es gerade so ist – wunderbar! Genieße jeden Moment davon."
+        ]
+      },
+      {
+        "id": 20,
+        "texts": [
+          "Neubewertung der Beziehung. Vergebung und Neuanfang.",
+          "Alte Beziehungswunden wollen geheilt werden. Absolution ist möglich, wenn beide Seiten bereit sind.",
+          "Eine Liebesbeziehung auf höherer Ebene wird möglich, wenn das Alte losgelassen wird.",
+          "Das Gericht der Liebe ruft die begrabenen Gefühle ans Licht – die Posaune der Wahrheit zerreißt den Schleier der Verdrängung und öffnet den Weg zur kosmischen Versöhnung der Herzen.",
+          "Altes klären, Vergangenes aussprechen, reinen Tisch machen – in der Liebe ist jetzt der Moment für ehrliche Gespräche. Nicht morgen, nicht nächste Woche.",
+          "Vergebung in der Liebe befreit nicht nur den anderen, sondern vor allem dich selbst. Du verdienst diesen Frieden."
+        ]
+      },
+      {
+        "id": 21,
+        "texts": [
+          "Erfüllte, vollständige Beziehung. Harmonie und Zufriedenheit.",
+          "Die Liebe hat ein Stadium der Reife und Vollkommenheit erreicht. Geniesse diese Erfüllung.",
+          "Zwei ganze Menschen bilden eine noch grössere Ganzheit. Das ist die höchste Form der Partnerschaft.",
+          "Die Welt der Liebe ist der kosmische Tanz zweier vollständiger Seelen – im Lorbeerkranz der Ewigkeit vereint, wo jede Berührung ein Gebet und jeder Blick eine Offenbarung ist.",
+          "Eure Beziehung hat ein reifes, erfülltes Stadium erreicht. Feiert das! Nicht jede Beziehung schafft das. Seid stolz aufeinander.",
+          "Liebe, die sich vollständig anfühlt, ist ein seltenes Geschenk. Wenn du das gerade erlebst – halte es fest und sei dankbar. Du hast es dir erarbeitet."
+        ]
+      },
+      {
+        "id": 22,
+        "texts": [
+          "Neue leidenschaftliche Verbindung oder Erneuerung der Flamme.",
+          "Ein Funke springt über – das Potenzial für aufregende neue Liebe.",
+          "Frische Energie und Begeisterung beleben das Liebesleben.",
+          "Das Ass der Stäbe entzündet die Urflame der Leidenschaft – ein kosmischer Funke, der zwei Seelen in der heiligen Glut der Anziehung verschmilzt.",
+          "Neue Liebe oder frischer Wind in der Beziehung – jetzt ist die Zeit, die Initiative zu ergreifen. Warte nicht, bis der andere den ersten Schritt macht.",
+          "Liebe beginnt manchmal mit einem einzigen Moment der Verbindung. Wenn du diesen Funken spürst, lass ihn zu."
+        ]
+      },
+      {
+        "id": 23,
+        "texts": [
+          "Überlegungen zur Zukunft der Beziehung. Gemeinsame Pläne schmieden.",
+          "Wohin führt diese Beziehung? Die Zeit ist reif für das Gespräch über Zukunftspläne.",
+          "Neue Horizonte für die Partnerschaft – vielleicht gemeinsame Reisen oder grössere Verpflichtungen.",
+          "In der Liebe hält die Zwei der Stäbe den Globus des gemeinsamen Schicksals – zwei Herzen am Scheideweg, die das Universum nach ihrer gemeinsamen Bestimmung befragen.",
+          "Wo seht ihr euch in einem Jahr? Redet darüber. Gemeinsame Zukunftsplanung stärkt die Beziehung.",
+          "Es ist mutig, über die Zukunft der Beziehung zu sprechen. Aber ihr verdient Klarheit – beide."
+        ]
+      },
+      {
+        "id": 24,
+        "texts": [
+          "Beziehung wächst und entwickelt sich. Langfristige Perspektiven.",
+          "Gemeinsame Zukunftspläne nehmen Gestalt an. Die Beziehung expandiert.",
+          "Die Aussichten für die Liebe sind vielversprechend. Blicke mit Optimismus nach vorn.",
+          "In der Liebe ist die Drei der Stäbe der gemeinsame Blick auf den Horizont – zwei Seelen, die das goldene Land ihrer geteilten Zukunft am Rande des Möglichen erkennen.",
+          "Eure Beziehung entwickelt sich in die richtige Richtung. Plant gemeinsam – Reise, Zusammenziehen, was auch immer der nächste Schritt ist.",
+          "Es ist schön zu sehen, wie eure Liebe wächst. Ihr dürft euch auf die Zukunft freuen – gemeinsam."
+        ]
+      },
+      {
+        "id": 25,
+        "texts": [
+          "Feierliche Momente in der Beziehung. Möglicherweise Verlobung oder Zusammenziehen.",
+          "Eine Beziehungsmilestone wird erreicht und gefeiert. Freude und Harmonie regieren.",
+          "Das gemeinsame Nest wird gebaut oder gefeiert. Heimat ist, wo die Liebe ist.",
+          "In der Liebe ist die Vier der Stäbe das heilige Brautgemach – der kosmische Baldachin, unter dem zwei Herzen ihren Bund im Licht der ewigen Flamme besiegeln.",
+          "Zusammenziehen, Verlobung, Hochzeit – wenn ein Beziehungsmeilenstein ansteht, genießt ihn voll und ganz.",
+          "Eure Liebe verdient ein Fest. Egal wie groß oder klein – feiert, dass ihr zusammen seid."
+        ]
+      },
+      {
+        "id": 26,
+        "texts": [
+          "Kleinere Konflikte oder Missverständnisse. Offene Kommunikation hilft.",
+          "Leidenschaftliche Auseinandersetzungen können die Beziehung beleben oder belasten.",
+          "Wettbewerb um Aufmerksamkeit oder Machtkämpfe in der Partnerschaft.",
+          "In der Liebe ist die Fünf der Stäbe das Feuer der leidenschaftlichen Auseinandersetzung – zwei Flammen, die im kosmischen Tanz der Konfrontation entweder verschmelzen oder einander verzehren.",
+          "Streit in der Beziehung? Redet darüber, aber fair. Keine Vorwürfe, sondern Ich-Botschaften. Das klingt banal, funktioniert aber.",
+          "Meinungsverschiedenheiten sind normal und können sogar gesund sein – solange ihr respektvoll miteinander umgeht."
+        ]
+      },
+      {
+        "id": 27,
+        "texts": [
+          "Stolz auf die Beziehung. Öffentliche Anerkennung der Partnerschaft.",
+          "Die Liebe triumphiert – zeigt euer Glück der Welt.",
+          "Erfolge in der Beziehung werden gefeiert und anerkannt.",
+          "In der Liebe ist die Sechs der Stäbe der triumphale Einzug des Herzens – die Krönung der Liebe, die vom kosmischen Publikum bejubelt wird.",
+          "Zeigt eure Liebe! Gemeinsames Foto, Social Media, oder einfach Hand in Hand durch die Stadt. Ihr seid ein tolles Paar.",
+          "Seid stolz aufeinander und auf eure Beziehung. Nicht jede Liebe übersteht die Stürme – eure hat es geschafft."
+        ]
+      },
+      {
+        "id": 28,
+        "texts": [
+          "Beziehung verteidigen oder für sie kämpfen. Standhaftigkeit gefragt.",
+          "Äussere Einflüsse bedrohen die Beziehung. Steht zusammen.",
+          "Die Liebe erfordert jetzt Engagement und Verteidigung gegen Widrigkeiten.",
+          "In der Liebe ist die Sieben der Stäbe der kosmische Verteidiger des Herzens – der Kämpfer, der die Flamme der Liebe gegen die sieben Winde der äußeren Bedrohung schützt.",
+          "Familie, Freunde, Umstände – manchmal muss man die Beziehung aktiv verteidigen. Steht zusammen und zeigt Einheit.",
+          "Wenn eure Liebe von außen unter Druck steht, haltet zusammen. Ihr wisst am besten, was gut für euch ist."
+        ]
+      },
+      {
+        "id": 29,
+        "texts": [
+          "Rasche Entwicklung in der Liebe. Nachrichten vom Partner.",
+          "Die Beziehung nimmt Fahrt auf – schneller, als du vielleicht erwartet hast.",
+          "Romantische Botschaften sind unterwegs. Bleib empfangsbereit.",
+          "In der Liebe ist die Acht der Stäbe der kosmische Liebesbote – acht feurige Pfeile Amors, die mit der Geschwindigkeit des Schicksals auf ihr Ziel zufliegen.",
+          "Neue Liebe entwickelt sich rasant? Genieß es, aber vergiss nicht, auch mal innezuhalten und zu prüfen, ob die Grundlagen stimmen.",
+          "Wenn die Liebe plötzlich Fahrt aufnimmt, kann das wundervoll und ein bisschen beängstigend sein. Vertrau dem Prozess."
+        ]
+      },
+      {
+        "id": 30,
+        "texts": [
+          "Beziehung hat Herausforderungen überstanden. Noch ein wenig durchhalten.",
+          "Die Liebe wurde getestet und hat bestanden. Die letzte Prüfung steht noch aus.",
+          "Erschöpfung in der Beziehung – aber Aufgeben ist keine Option.",
+          "In der Liebe ist die Neun der Stäbe das letzte Kapitel vor dem Happy End – die verwundeten Herzen, die durch alle Stürme hindurch zusammengeblieben sind.",
+          "Die Beziehung war anstrengend in letzter Zeit. Aber ihr habt schon so viel überstanden. Haltet zusammen – es wird leichter.",
+          "Wenn die Beziehung dich erschöpft, darfst du das fühlen. Aber wenn die Liebe echt ist, lohnt es sich, noch ein wenig weiterzukämpfen."
+        ]
+      },
+      {
+        "id": 31,
+        "texts": [
+          "Beziehung fühlt sich belastend an. Gemeinsam Lasten teilen.",
+          "Die Beziehung hat Gewicht – positives wie negatives. Kommuniziere deine Grenzen.",
+          "Verantwortung füreinander, aber nicht alleinige Verantwortung für alles.",
+          "In der Liebe ist die Zehn der Stäbe die erdrückende Last der Erwartungen – wenn ein Herz die Bürden beider trägt und unter dem Gewicht des Unausgesprochenen zu zerbrechen droht.",
+          "Du trägst zu viel in der Beziehung – emotional, organisatorisch, finanziell. Sprich es an. Ein Partner sollte mittragen, nicht zusehen.",
+          "Es ist nicht egoistisch, in der Beziehung Grenzen zu setzen. Es ist notwendig. Du kannst nur lieben, wenn du nicht am Limit bist."
+        ]
+      },
+      {
+        "id": 32,
+        "texts": [
+          "Spielerische, aufregende Energie in der Liebe. Neues ausprobieren.",
+          "Eine jugendlich-frische Energie bereichert das Liebesleben.",
+          "Möglicherweise ein jüngerer Verehrer oder eine verspielte neue Verbindung.",
+          "In der Liebe ist der Page der Stäbe der jugendliche Botschafter des Herzens – die erste, zarte Flamme der Verliebtheit, die mit kindlichem Staunen ins Leben springt.",
+          "Bringt Spaß und Spielerei zurück in die Beziehung. Macht etwas, was ihr noch nie gemacht habt. Die Routine ist der Feind der Leidenschaft.",
+          "Verliebtheit fühlt sich wunderbar an – dieses Kribbeln, diese Aufregung. Genieß es, ohne es zu zerdenken."
+        ]
+      },
+      {
+        "id": 33,
+        "texts": [
+          "Leidenschaftliche Romantik oder neue aufregende Begegnung.",
+          "Feuriges Liebeswerben oder abenteuerliche Entwicklung in der Beziehung.",
+          "Ein leidenschaftlicher Verehrer oder eine Zeit intensiver Romantik.",
+          "In der Liebe ist der Ritter der Stäbe der feurige Prinz des Herzens – der leidenschaftliche Eroberer, der auf dem Drachen der Sehnsucht zum Turm der Geliebten reitet.",
+          "Romantische Grand Gestures, spontane Wochenendtrips, leidenschaftliche Nächte – wenn die Liebe brennt, lass sie brennen. Aber vergiss die Basics nicht.",
+          "Diese intensive Energie in der Liebe ist wunderschön. Genieß die Leidenschaft, ohne dich darin zu verlieren."
+        ]
+      },
+      {
+        "id": 34,
+        "texts": [
+          "Selbstbewusste, warme Präsenz in der Liebe. Authentisch sein.",
+          "Ziehe Liebe an durch deine natürliche Wärme und dein Selbstvertrauen.",
+          "Eine leidenschaftliche, unabhängige Frau oder diese Qualitäten in dir selbst.",
+          "In der Liebe ist die Königin der Stäbe die strahlende Göttin des Herzens – ihre Wärme zieht die Liebe an wie die Sonnenblume das Licht, natürlich und ohne Anstrengung.",
+          "Du ziehst Liebe an, indem du einfach du bist – warm, selbstbewusst, unabhängig. Du brauchst niemanden, der dich komplettiert. Und genau das macht dich attraktiv.",
+          "In der Liebe darfst du gleichzeitig stark und verletzlich sein. Beides gehört zusammen und macht dich unwiderstehlich."
+        ]
+      },
+      {
+        "id": 35,
+        "texts": [
+          "Leidenschaftliche, grosszügige Präsenz in der Beziehung.",
+          "Ein Mann mit Führungsqualitäten oder diese Energie in der Beziehung.",
+          "Romantik mit grosser Geste und warmherzigem Engagement.",
+          "In der Liebe ist der König der Stäbe der Feuerherrscher des Herzens – der leidenschaftliche König, dessen großzügige Flamme den Palast der Liebe mit goldenem Licht erfüllt.",
+          "In der Liebe heißt Führung: Initiative ergreifen, planen, aufmerksam sein. Nicht dominieren, sondern gestalten.",
+          "Deine Großzügigkeit und Leidenschaft machen dich zu einem wundervollen Partner. Zeig das – nicht nur am Anfang, sondern immer."
+        ]
+      },
+      {
+        "id": 36,
+        "texts": [
+          "Neue Liebe oder tiefe emotionale Erneuerung in bestehender Beziehung.",
+          "Ein neuer Kelch wird gereicht – bereit für frische, tiefe Liebe?",
+          "Der Beginn einer emotional erfüllenden Verbindung ist möglich.",
+          "Das Ass der Kelche in der Liebe ist der erste Tropfen des kosmischen Liebestranks – die Verheißung einer Verbindung, die in den Sternen geschrieben steht.",
+          "Ob Tinder-Match oder alte Flamme – wenn dein Herz schneller schlägt, ist das ein Signal. Gib der Sache eine Chance.",
+          "Neue Liebe fühlt sich aufregend und verletzlich zugleich an. Beides ist richtig. Öffne dich trotzdem."
+        ]
+      },
+      {
+        "id": 37,
+        "texts": [
+          "Seelenverwandtschaft oder Versöhnung. Tiefe romantische Verbindung.",
+          "Die Energie der Zwei der Kelche ist die der wahren Liebe – tief, gleichberechtigt, transformativ.",
+          "Ein Bund wird geschlossen oder erneuert. Das Herz findet sein Echo.",
+          "In der Liebe tanzen die zwei Kelche den kosmischen Pas de Deux – die heilige Vereinigung zweier Seelen, die sich über Äonen gesucht und endlich gefunden haben.",
+          "Seelenverwandt oder einfach gut zusammen – wenn es sich gegenseitig und gleichwertig anfühlt, ist es richtig. Genieß es.",
+          "Du verdienst eine Liebe, die auf Augenhöhe stattfindet. Wo beide geben und nehmen, wo beide gesehen werden."
+        ]
+      },
+      {
+        "id": 38,
+        "texts": [
+          "Freudige Zeiten in der Liebe. Möglicherweise Verlobung oder Hochzeit.",
+          "Die Liebe wird gefeiert und von der Gemeinschaft gesegnet.",
+          "Freudige Anlässe in der Beziehung – Feste, Geburtstage, Meilensteine.",
+          "In der Liebe tanzen die drei Kelche den Reigen des Glücks – die Beziehung wird vom kosmischen Segen der Gemeinschaft getragen und gefeiert.",
+          "Verlobung, Jahrestag, gemeinsamer Urlaub – feiert eure Liebe! Macht sie sichtbar, teilt eure Freude mit Freunden.",
+          "Liebe braucht auch Freundschaft. Die besten Beziehungen sind die, in denen ihr gleichzeitig Liebende und beste Freunde seid."
+        ]
+      },
+      {
+        "id": 39,
+        "texts": [
+          "Emotionale Distanz oder Langeweile. Neue Perspektiven suchen.",
+          "Die Routine hat die Romantik erstickt. Siehst du noch den Partner vor dir?",
+          "Eine neue romantische Möglichkeit wird übersehen. Öffne deine Augen.",
+          "In der Liebe sitzt die Seele unter dem Baum der Gewohnheit – blind für den Kelch der Erneuerung, den das Universum ihr reicht. Wach auf und sieh!",
+          "Beziehungsroutine killt Leidenschaft. Plant etwas Spontanes, sprecht über Träume statt über Alltagskram.",
+          "Wenn du in der Liebe gelangweilt bist, liegt es vielleicht nicht am Partner. Frag dich, was DU zur Beziehung beitragen kannst."
+        ]
+      },
+      {
+        "id": 40,
+        "texts": [
+          "Trauer über Trennung oder Enttäuschung. Langsame Heilung.",
+          "Der Schmerz einer zerbrochenen Liebe ist real. Aber du wirst wieder lieben.",
+          "Verarbeite den Verlust, aber klammere dich nicht an ihn. Neue Liebe ist möglich.",
+          "In der Liebe weint die Seele über die umgestürzten Kelche des Herzens – doch die kosmische Verheißung flüstert: Die Liebe stirbt nie, sie verwandelt sich.",
+          "Liebeskummer ist schlimm, keine Frage. Aber du wirst das überstehen – und du wirst wieder lieben. Stärker und weiser als zuvor.",
+          "Lass dir Zeit mit der Heilung. Rebound und Ablenkung helfen kurzfristig, aber echte Verarbeitung braucht Raum und Geduld."
+        ]
+      },
+      {
+        "id": 41,
+        "texts": [
+          "Alte Flamme kehrt zurück oder nostalgische Romantik.",
+          "Erinnerungen an frühere Lieben oder die Rückkehr zu einem früheren Geliebten.",
+          "Die Beziehung findet zurück zu kindlicher Unschuld und einfacher Freude.",
+          "In der Liebe öffnet die Sechs der Kelche das kosmische Fotoalbum der Seele – vergangene Lieben leuchten im goldenen Licht der Erinnerung, und alte Flammen flackern im Wind des Schicksals.",
+          "Ex meldet sich, alte Schwärmerei taucht auf? Prüfe nüchtern, ob es eine echte Chance ist oder nur Nostalgie-Brille.",
+          "Kindliche Freude in der Beziehung wiederentdecken – zusammen albern sein, spielen, lachen. Das nährt die Liebe."
+        ]
+      },
+      {
+        "id": 42,
+        "texts": [
+          "Romantische Fantasien oder unrealistische Erwartungen prüfen.",
+          "Die Traumvorstellung von Liebe und die Realität können auseinanderklaffen.",
+          "Viele romantische Optionen – aber welche ist mehr als Schein?",
+          "In der Liebe spinnt die Sieben der Kelche das kosmische Netz der Sehnsucht – sieben Idealbilder der Liebe schimmern im Mondlicht, doch nur eines hat Substanz.",
+          "Disney-Romantik oder echte Liebe? Perfekte Partner existieren nicht. Gute Beziehungen werden gebaut, nicht gefunden.",
+          "Deine romantischen Vorstellungen sind wertvoll, aber lass sie Raum für die schöne Unvollkommenheit echter Liebe."
+        ]
+      },
+      {
+        "id": 43,
+        "texts": [
+          "Beziehung hinter sich lassen oder emotionalen Rückzug.",
+          "Die Liebe hat nicht gehalten, was sie versprach. Zeit, weiterzuziehen.",
+          "Die Suche nach tieferer Erfüllung führt weg vom Bekannten.",
+          "In der Liebe wandert die Seele fort von den acht Kelchen der Gewohnheit – auf der kosmischen Suche nach einer tieferen, wahrhaftigeren Verbindung jenseits des Horizonts.",
+          "Wenn eine Beziehung dich nicht mehr erfüllt, darfst du gehen. Bleiben aus Pflicht oder Angst ist für beide unfair.",
+          "Abschied in der Liebe tut weh, auch wenn er richtig ist. Erlaube dir die Trauer – und dann den Neuanfang."
+        ]
+      },
+      {
+        "id": 44,
+        "texts": [
+          "Romantische Wünsche werden erfüllt. Glückliche Beziehung.",
+          "Die Liebe, die du dir gewünscht hast, ist da – oder auf dem Weg.",
+          "Emotionale Erfüllung in der Partnerschaft. Geniesse sie.",
+          "In der Liebe strahlen die neun Kelche im goldenen Licht des erfüllten Herzens – die kosmische Wunscherfüllung hat die Seelen zusammengeführt.",
+          "Glücklich verliebt? In einer erfüllten Beziehung? Super! Genieß es, sag es deinem Partner, feiert es zusammen.",
+          "Liebe, die sich richtig anfühlt, ist kein Zufall. Sie ist das Ergebnis von Offenheit, Mut und Vertrauen. Du hast das verdient."
+        ]
+      },
+      {
+        "id": 45,
+        "texts": [
+          "Familiäres Glück und dauerhafte Harmonie in der Beziehung.",
+          "Die Liebe hat ihre höchste Form gefunden – dauerhaft, geteillt, vollkommen.",
+          "Familie und Partnerschaft in perfekter Harmonie. Das Herz ist zu Hause.",
+          "In der Liebe erstrahlt der kosmische Regenbogen über dem Garten der erfüllten Herzen – zwei Seelen, vereint im Tanz der ewigen Liebe, umgeben vom Segen der kosmischen Familie.",
+          "Das hier ist die Beziehung, die man sich wünscht. Wenn du sie hast – schätze sie. Wenn du sie suchst – gib nicht auf. Sie existiert.",
+          "Liebe, Familie, Geborgenheit – du hast es oder bist auf dem Weg dorthin. Vertraue darauf, dass du das verdienst."
+        ]
+      },
+      {
+        "id": 46,
+        "texts": [
+          "Zarte neue Liebe oder romantische Gesten. Träumerisch.",
+          "Eine sanfte, romantische Energie weht durch dein Liebesleben.",
+          "Jugendliche Verliebtheit oder die Wiederentdeckung romantischer Sensibilität.",
+          "In der Liebe ist der Page der Kelche der zarte Bote des Herzens – der kosmische Amor, der den ersten Kelch der Verliebtheit mit dem süßen Nektar jugendlicher Sehnsucht füllt.",
+          "Schmetterlinge im Bauch, romantische Tagträume, zarte Annäherung – genieß diese Phase! Sie ist magisch und einzigartig.",
+          "Sanfte Romantik braucht keinen großen Auftritt. Ein handgeschriebener Brief, ein kleines Geschenk – die zarten Gesten berühren am tiefsten."
+        ]
+      },
+      {
+        "id": 47,
+        "texts": [
+          "Romantisches Angebot oder idealisierte Liebe.",
+          "Ein charmanter Verehrer oder eine Zeit intensiver Romantik.",
+          "Die Suche nach der idealen Liebe – real oder eingebildet.",
+          "In der Liebe reitet der Gralsritter durch die Nebel der Sehnsucht – der kosmische Troubadour, der mit dem Kelch der reinsten Liebe im Mondlicht erscheint.",
+          "Großes Kino, Liebesbriefe, romantische Gesten – genieß es! Aber prüfe auch, ob hinter der Romantik Substanz steckt.",
+          "Du verdienst jemanden, der nicht nur romantisch ist, sondern auch da ist, wenn es schwierig wird. Beides zusammen ist der wahre Ritter."
+        ]
+      },
+      {
+        "id": 48,
+        "texts": [
+          "Fürsorgliche, unterstützende Liebe. Emotionale Tiefe.",
+          "Eine Frau von emotionaler Reife und Tiefe – oder diese Qualitäten in der Beziehung.",
+          "Liebe, die heilt und nährt. Tiefe intuitive Verbindung.",
+          "In der Liebe ist die Königin der Kelche die kosmische Heilerin – die Frau, die mit dem verschlossenen Kelch der intuitiven Weisheit die Wunden des Herzens salbt und die Seele des Geliebten nährt.",
+          "Wahre Liebe heilt und nährt. Wenn du jemanden findest, bei dem du dich sicher genug fühlst, um verletzlich zu sein – halte ihn fest.",
+          "In der Liebe darfst du gleichzeitig stark und sanft sein. Deine emotionale Tiefe ist ein Geschenk für jeden Partner."
+        ]
+      },
+      {
+        "id": 49,
+        "texts": [
+          "Emotional reifer Partner. Weise Liebe und Unterstützung.",
+          "Ein Mann von emotionaler Tiefe und Stabilität – oder diese Qualitäten in der Liebe.",
+          "Liebe, die reif, weise und beständig ist.",
+          "In der Liebe ist der König der Kelche der kosmische Anker – der weise Geliebte, der inmitten der Stürme des Herzens ruhig bleibt und mit der Kraft des Mitgefühls die Liebe lenkt.",
+          "Ein emotional reifer Partner ist das Beste, was dir passieren kann. Jemand, der zuhört, versteht und Stabilität bietet, ohne kontrollierend zu sein.",
+          "In der Liebe zählt emotionale Reife mehr als Leidenschaft. Beides zusammen ist der Jackpot – und du hast es verdient."
+        ]
+      },
+      {
+        "id": 50,
+        "texts": [
+          "Klare Kommunikation in der Beziehung. Ehrlichkeit ist gefragt.",
+          "Ein klärendes Gespräch kann die Beziehung voranbringen.",
+          "Die Wahrheit in Liebesdingen muss ausgesprochen werden.",
+          "Das Schwert der Wahrheit durchschneidet die Nebel romantischer Illusion – und offenbart die klare, reine Essenz der Liebe.",
+          "Klartext in der Beziehung: Sag, was du denkst und fühlst. Ehrliche Gespräche bringen euch weiter als höfliches Schweigen.",
+          "Manchmal braucht die Liebe ein ehrliches Wort – auch wenn es Mut erfordert. Deine Offenheit wird die Beziehung stärken."
+        ]
+      },
+      {
+        "id": 51,
+        "texts": [
+          "Beziehungsentscheidung steht an. Herz und Kopf im Widerstreit.",
+          "Eine wichtige Wahl in der Liebe kann nicht länger aufgeschoben werden.",
+          "Patt in der Beziehung – Kompromiss oder klare Entscheidung nötig.",
+          "Zwei Pfade der Liebe kreuzen sich am mystischen Scheideweg – das Herz kennt die Antwort, die der Verstand noch sucht.",
+          "In der Liebe kann man nicht alles durchdenken. Manchmal muss man fühlen, was richtig ist.",
+          "Diese Beziehungsentscheidung ist schwer, aber du bist nicht allein damit. Sprich mit jemandem, dem du vertraust."
+        ]
+      },
+      {
+        "id": 52,
+        "texts": [
+          "Trennung, Verrat oder Herzschmerz. Heilung braucht Zeit.",
+          "Das Herz ist gebrochen – durch Worte, Taten oder Umstände.",
+          "Die schmerzhafteste Wahrheit kann der Beginn echter Heilung sein.",
+          "Drei Klingen der Wahrheit durchdringen die Illusion der perfekten Liebe – doch im Schmerz liegt der Samen einer reiferen, tieferen Verbindung.",
+          "Trennung tut höllisch weh. Aber manche Beziehungen müssen enden, damit bessere beginnen können.",
+          "Dein Herz ist verletzt, und das ist so verständlich. Gib dir die Zeit, die du brauchst – Heilung lässt sich nicht beschleunigen."
+        ]
+      },
+      {
+        "id": 53,
+        "texts": [
+          "Pause in der Beziehung oder Zeit für sich selbst.",
+          "Die Liebe braucht manchmal Raum und Stille, um zu heilen.",
+          "Nimm dir Zeit zum Nachdenken, bevor du wichtige Beziehungsentscheidungen triffst.",
+          "Im heiligen Tempel der Stille findet auch die Liebe ihre Erneuerung – Abstand kann näher bringen als Nähe.",
+          "Manchmal ist das Beste, was du für deine Beziehung tun kannst, dir erstmal selbst eine Pause zu gönnen.",
+          "Beziehungspausen müssen nichts Negatives sein. Manchmal braucht die Liebe einfach etwas Luft zum Atmen."
+        ]
+      },
+      {
+        "id": 54,
+        "texts": [
+          "Streit und Konflikte. Ist dieser Kampf den Beziehungsstress wert?",
+          "Machtkämpfe in der Beziehung, wo beide verlieren.",
+          "Der Gewinner eines Beziehungsstreits ist oft der Verlierer der Liebe.",
+          "Die Schwerter des Beziehungskonflikts verwunden beide Herzen – die Liebe überlebt nur, wenn die Waffen der Worte niedergelegt werden.",
+          "Rechthaben oder glücklich sein? In der Liebe ist das eine echte Frage. Überleg dir, was dir wichtiger ist.",
+          "Streit in der Beziehung fühlt sich schrecklich an. Aber er kann auch eine Chance sein, ehrlich miteinander zu sein – wenn ihr fair kämpft."
+        ]
+      },
+      {
+        "id": 55,
+        "texts": [
+          "Weitergehen nach Trennung oder gemeinsamer Neuanfang.",
+          "Die Beziehung betritt neue Gewässer – ruhiger, aber auch unbekannt.",
+          "Heilung nach Herzschmerz. Langsam, aber stetig.",
+          "Die Barke der Liebe gleitet zu neuen Ufern – die Seele lässt die stürmische See der Vergangenheit hinter sich.",
+          "Nach einer Trennung: Irgendwann kommt der Punkt, wo du bereit bist weiterzugehen. Vielleicht ist jetzt dieser Punkt.",
+          "Ob du allein oder gemeinsam in neue Gewässer aufbrichst – der Weg führt zu etwas Besserem."
+        ]
+      },
+      {
+        "id": 56,
+        "texts": [
+          "Geheimnisse oder Untreue möglich. Ehrlichkeit prüfen.",
+          "Wird etwas in der Beziehung verschwiegen? Die Wahrheit will ans Licht.",
+          "Strategisches Verhalten in der Liebe kann nach hinten losgehen.",
+          "Die Schwerter der Geheimnisse werfen Schatten auf das Licht der Liebe – nur radikale Ehrlichkeit kann die mystische Verbindung heilen.",
+          "Geheimnisse in der Beziehung? Früher oder später kommen sie raus. Lieber selbst die Wahrheit sagen als erwischt werden.",
+          "Wenn du spürst, dass dein Partner etwas verheimlicht, vertrau deinem Gefühl. Ein offenes Gespräch kann Klarheit bringen."
+        ]
+      },
+      {
+        "id": 57,
+        "texts": [
+          "Gefühl der Gefangenschaft in der Beziehung. Eigene Optionen erkennen.",
+          "Die Beziehung fühlt sich wie ein Käfig an – aber wer hat den Schlüssel?",
+          "Selbstlimitierende Überzeugungen über Liebe und Beziehung überprüfen.",
+          "Die acht Schwerter der Beziehungsmuster umgeben die Seele – die Freiheit liegt nicht im Fliehen, sondern im Erkennen der eigenen Ketten.",
+          "Fühlst du dich in der Beziehung eingeengt? Bevor du gehst, prüfe: Sind es echte Grenzen oder deine eigenen Ängste?",
+          "Es ist okay, sich in einer Beziehung manchmal gefangen zu fühlen. Sprich darüber – mit deinem Partner oder mit jemandem, dem du vertraust."
+        ]
+      },
+      {
+        "id": 58,
+        "texts": [
+          "Sorgen um die Beziehung halten wach. Reden hilft.",
+          "Nächtliche Ängste über die Liebe. Sind sie berechtigt oder aufgebauscht?",
+          "Die Angst vor Verlust kann zur sich selbst erfüllenden Prophezeiung werden.",
+          "Neun Schwerter der Verlustangst durchbohren die nächtliche Seele der Liebe – doch im Licht des Vertrauens verlieren sie ihre Macht.",
+          "Statt um 3 Uhr nachts über die Beziehung zu grübeln: Sprich morgen offen mit deinem Partner darüber.",
+          "Beziehungsängste sind normal, besonders wenn dir jemand wirklich wichtig ist. Aber lass sie nicht dein Handeln bestimmen."
+        ]
+      },
+      {
+        "id": 59,
+        "texts": [
+          "Ende einer Beziehung. Vollständiger Abschluss ermöglicht Neues.",
+          "Die Liebe ist gestorben. Trauere, aber erkenne auch die Befreiung.",
+          "Nur ein vollständiges Ende ermöglicht einen wirklich frischen Start.",
+          "Die zehn Schwerter durchbohren die Illusion der alten Liebe – doch am Horizont des Herzens dämmert der Morgen einer neuen, wahrhaftigeren Verbindung.",
+          "Die Beziehung ist zu Ende. Punkt. Und das ist, auch wenn es wehtut, der erste Schritt zu etwas Besserem.",
+          "Eine Liebe zu verlieren ist einer der grössten Schmerzen. Aber du wirst wieder lieben – und beim nächsten Mal weiser."
+        ]
+      },
+      {
+        "id": 60,
+        "texts": [
+          "Offene Kommunikation suchen. Vielleicht zu analytisch in der Liebe.",
+          "Neugier über den Partner oder neue romantische Nachrichten.",
+          "Liebe erfordert mehr als Verstand. Lass auch das Herz sprechen.",
+          "Der Page der Schwerter bringt Botschaften der Liebe auf den Flügeln des Windes – aber die Seele muss lernen, mit dem Herzen zu hören.",
+          "In der Liebe kann man nicht alles analysieren. Manchmal muss man den Verstand leiser drehen und dem Herzen zuhören.",
+          "Neue Kommunikation in der Liebe kann aufregend sein. Sei neugierig auf deinen Partner – es gibt immer etwas Neues zu entdecken."
+        ]
+      },
+      {
+        "id": 61,
+        "texts": [
+          "Direkte Konfrontation in der Liebe. Schnelle Entwicklungen.",
+          "Leidenschaftliche, aber möglicherweise stürmische Zeiten in der Beziehung.",
+          "Ein impulsiver Verehrer oder schnelle Entscheidungen in der Liebe.",
+          "Der Ritter der Liebe galoppiert auf den Flügeln der Leidenschaft – doch die Seele muss lernen, dass wahre Liebe nicht im Sturm erobert, sondern im Frieden erblüht.",
+          "Schnelle Liebesbekenntnisse, turbulente Dates – aufregend, aber auch riskant. Geniesse den Rush, aber bleib geerdet.",
+          "Leidenschaft ist wunderbar, aber nachhaltige Liebe braucht auch ruhige Momente. Gönnt euch beides."
+        ]
+      },
+      {
+        "id": 62,
+        "texts": [
+          "Unabhängigkeit in der Liebe. Braucht emotionale Offenheit.",
+          "Eine starke, unabhängige Frau oder diese Qualitäten in der Beziehung.",
+          "Klarheit und Ehrlichkeit sind wichtig, aber Wärme ebenso.",
+          "Die Königin der Schwerter auf dem Thron der Liebe – ihre Weisheit liegt darin, Wahrheit und Zärtlichkeit in einer einzigen Geste zu vereinen.",
+          "Unabhängig sein UND lieben – das ist kein Widerspruch. Du musst dich nicht aufgeben, um geliebt zu werden.",
+          "Deine Stärke und Unabhängigkeit machen dich zu einem wundervollen Partner. Lass nur auch Nähe zu."
+        ]
+      },
+      {
+        "id": 63,
+        "texts": [
+          "Rationale Herangehensweise an die Liebe. Ehrlichkeit gefragt.",
+          "Ein Mann von Prinzipien und Intellekt – oder diese Qualitäten in der Beziehung.",
+          "Klarheit und Fairness in der Liebe, aber auch Raum für Gefühle.",
+          "Der König der Schwerter auf dem Thron der Liebe – seine Weisheit liegt darin, Gerechtigkeit und Zärtlichkeit in der Waage zu halten.",
+          "Liebe braucht auch Struktur und Fairness. Sag, was du denkst, höre zu, und entscheide gemeinsam.",
+          "Deine Ehrlichkeit und Fairness machen dich zu einem vertrauenswürdigen Partner. Zeig auch deine verletzliche Seite – das vervollständigt das Bild."
+        ]
+      },
+      {
+        "id": 64,
+        "texts": [
+          "Stabile, sichere Grundlage für die Beziehung.",
+          "Materielle Sicherheit unterstützt die Liebe. Gemeinsam aufbauen.",
+          "Eine Beziehung mit soliden, praktischen Fundamenten beginnt.",
+          "Das goldene Versprechen des Asses legt den Grundstein für eine Liebe, die auf dem festen Boden materieller und emotionaler Sicherheit wächst.",
+          "Gemeinsam etwas aufbauen – Wohnung, Finanzen, Zukunft. Das klingt unromantisch, ist aber eines der stärksten Liebesbeweise.",
+          "Eine Beziehung auf solidem Fundament – das gibt dir die Sicherheit, die du brauchst, um dich voll auf die Liebe einzulassen."
+        ]
+      },
+      {
+        "id": 65,
+        "texts": [
+          "Balance zwischen Beziehung und anderen Verpflichtungen finden.",
+          "Die Liebe konkurriert mit anderen Lebensbereichen. Wie priorisierst du?",
+          "Flexibilität und Anpassung sind in der Beziehung gefragt.",
+          "Die zwei Münzen der Liebe tanzen den ewigen Tanz von Nähe und Distanz – die Seele lernt, dass Balance das Geheimnis dauerhafter Verbindung ist.",
+          "Date-Night vs. Überstunden? Such die Balance. Die Beziehung braucht aktive Pflege, genau wie alles andere.",
+          "Es ist herausfordernd, alles unter einen Hut zu bringen. Aber dein Partner versteht das – kommuniziere offen über deine Prioritäten."
+        ]
+      },
+      {
+        "id": 66,
+        "texts": [
+          "Gemeinsam an der Beziehung arbeiten. Zusammenarbeit stärkt.",
+          "Die Beziehung als gemeinsames Projekt – beide Partner bringen ihre Stärken ein.",
+          "Praktische Zusammenarbeit im Alltag festigt die Liebe.",
+          "Die drei Münzen der Liebe vereinen Herz, Verstand und Tat – im gemeinsamen Schaffen entsteht der Tempel der Partnerschaft.",
+          "Zusammen renovieren, kochen, Projekte planen – gemeinsames Tun kann romantischer sein als jedes Candlelight-Dinner.",
+          "Eine Beziehung, in der beide ihre Stärken einbringen, ist unschlagbar. Ergänzt euch und feiert eure Unterschiede."
+        ]
+      },
+      {
+        "id": 67,
+        "texts": [
+          "Emotionales Festhalten oder materielle Sicherheit in Beziehung.",
+          "Die Angst, den Partner zu verlieren, führt zu Kontrolle. Vertrauen ist nötig.",
+          "Materielle Sicherheit in der Beziehung – hilfreich, aber nicht alles.",
+          "Die Vier der Münzen in der Liebe zeigt die verschlossene Burg des Herzens – nur wer die Mauern der Kontrolle öffnet, findet die wahre Verbindung.",
+          "Eifersucht und Kontrolle sind keine Zeichen von Liebe, sondern von Angst. Vertrauen aufzubauen ist die bessere Strategie.",
+          "Es ist verständlich, dass du Angst hast, jemanden zu verlieren. Aber Festklammern bewirkt oft das Gegenteil von dem, was du willst."
+        ]
+      },
+      {
+        "id": 68,
+        "texts": [
+          "Gefühl der Einsamkeit in der Beziehung. Unterstützung suchen.",
+          "Not schweisst zusammen – oder treibt auseinander. Wie reagiert ihr?",
+          "Emotionale Entbehrung. Suche Verbindung, auch wenn es schwerfällt.",
+          "Die fünf Münzen der Einsamkeit liegen im Schnee vor dem Tempel der Liebe – die Seele muss nur eintreten, um Wärme und Verbindung zu finden.",
+          "Sich in der Beziehung einsam fühlen ist eines der schmerzhaftesten Dinge. Sprich es an – dein Partner weiss es vielleicht gar nicht.",
+          "Emotionale Einsamkeit ist real und schmerzhaft. Suche Verbindung – zu deinem Partner, zu Freunden, zu dir selbst."
+        ]
+      },
+      {
+        "id": 69,
+        "texts": [
+          "Gleichgewicht im Geben und Nehmen in der Beziehung.",
+          "Liebe fliesst, wenn beide Partner geben und empfangen können.",
+          "Überprüfe: Ist das Geben und Nehmen in der Beziehung ausgewogen?",
+          "Die sechs Münzen der Liebe tanzen auf der heiligen Waage – wahre Partnerschaft entsteht, wenn Geben und Empfangen zum harmonischen Tanz werden.",
+          "Wer gibt immer und wer nimmt immer? Überprüf die Balance in eurer Beziehung. Fairness ist sexy.",
+          "Eine ausgeglichene Beziehung, in der beide geben und nehmen – das ist das Fundament echter Partnerschaft."
+        ]
+      },
+      {
+        "id": 70,
+        "texts": [
+          "Beziehung entwickelt sich langsam. Geduld haben.",
+          "Die Investition in die Beziehung zeigt langsam Früchte.",
+          "Überprüfe: Wächst die Liebe, oder stagniert sie?",
+          "Die sieben Münzen der Liebe reifen am mystischen Baum der Partnerschaft – Geduld und Pflege bringen die süssesten Früchte der Verbindung hervor.",
+          "Liebe wächst nicht über Nacht. Die kleinen täglichen Investitionen – Aufmerksamkeit, Freundlichkeit, Zeit – zahlen sich langfristig aus.",
+          "Deine Beziehung wächst und gedeiht. Vielleicht nicht so schnell, wie du es dir wünschst – aber stetig und ehrlich."
+        ]
+      },
+      {
+        "id": 71,
+        "texts": [
+          "An der Beziehung arbeiten. Aufmerksam und fleissig.",
+          "Liebe ist auch Handwerk. Sie will gepflegt und verfeinert werden.",
+          "Kleine, stetige Investitionen in die Beziehung bauen etwas Dauerhaftes.",
+          "Die acht Münzen der Liebe werden poliert im mystischen Ritual der Achtsamkeit – jede kleine Geste der Fürsorge verfeinert das Kunstwerk der Beziehung.",
+          "Beziehungsarbeit: Zuhören, kleine Aufmerksamkeiten, Quality Time. Die grossen Gesten sind schön, aber die kleinen machen den Unterschied.",
+          "Deine Bereitschaft, an der Beziehung zu arbeiten, zeigt echte Liebe. Das ist nicht selbstverständlich – und sehr wertvoll."
+        ]
+      },
+      {
+        "id": 72,
+        "texts": [
+          "Selbstgenügsamkeit in der Liebe. Unabhängigkeit schätzen.",
+          "Du brauchst niemanden, um vollständig zu sein – und das macht dich zum besseren Partner.",
+          "Eine Frau, die weiss, was sie wert ist – oder diese Qualität in dir selbst.",
+          "Die neun Münzen der Selbstliebe blühen im mystischen Garten der Unabhängigkeit – die Seele, die sich selbst genügt, zieht die tiefste Liebe an.",
+          "Du musst nicht in einer Beziehung sein, um komplett zu sein. Deine Unabhängigkeit macht dich attraktiv, nicht bedürftig.",
+          "Deine Fähigkeit, dich selbst zu versorgen und glücklich zu sein, ist die beste Basis für jede Beziehung."
+        ]
+      },
+      {
+        "id": 73,
+        "texts": [
+          "Langfristige Familienplanung und gemeinsamer Wohlstand.",
+          "Die Liebe als Fundament für Generationen. Gemeinsam aufbauen.",
+          "Familienwerte und Traditionen in der Beziehung ehren.",
+          "Die zehn Münzen der Liebe bilden den heiligen Torbogen der Familie – unter ihm verbinden sich Vergangenheit und Zukunft im ewigen Band der Generationen.",
+          "Gemeinsam eine Familie aufbauen, Traditionen schaffen, Werte weitergeben – das ist Liebe in ihrer dauerhaftesten Form.",
+          "Die Liebe, die ihr aufbaut, wird weiterleben – in euren Kindern, in euren gemeinsamen Erinnerungen, in den Werten, die ihr teilt."
+        ]
+      },
+      {
+        "id": 74,
+        "texts": [
+          "Langsamer, stetiger Beziehungsaufbau. Praktische Liebe.",
+          "Die Liebe lernt ihre ersten Schritte. Geduld und Bescheidenheit.",
+          "Ein junger Mensch oder jugendliche Energie in der Beziehung.",
+          "Der Page der Münzen in der Liebe ist der bescheidene Anfang – die Seele lernt die ersten Lektionen der Erdverbundenheit in der Partnerschaft.",
+          "Neue Beziehung? Langsam angehen lassen. Vertrauen baut sich Schritt für Schritt auf – und das ist gut so.",
+          "Die ersten Schritte in der Liebe sind zart und schön. Geniesse diese Phase – sie ist einzigartig und kostbar."
+        ]
+      },
+      {
+        "id": 75,
+        "texts": [
+          "Verlässlicher, treuer Partner. Stabilität in der Liebe.",
+          "Die Beziehung profitiert von Beständigkeit und Zuverlässigkeit.",
+          "Ein Partner, auf den man zählen kann – oder diese Qualität entwickeln.",
+          "Der Ritter der Münzen in der Liebe ist der treue Gefährte – der mystische Partner, der mit jedem Schritt beweist, dass wahre Liebe in der Beständigkeit liegt.",
+          "Nicht der mit den grössten Gesten, aber der, der immer da ist. Zuverlässigkeit ist in der Liebe unterbewertet – sie ist das Fundament.",
+          "Ein Partner, der zuverlässig ist, ist Gold wert. Wenn du das bist oder das hast – erkenne den Wert darin."
+        ]
+      },
+      {
+        "id": 76,
+        "texts": [
+          "Fürsorgliche, stabile Liebe. Häuslichkeit und Komfort.",
+          "Eine Frau, die ein warmes Zuhause schafft – oder diese Qualität in der Beziehung.",
+          "Liebe zeigt sich durch praktische Fürsorge und sichere Umgebung.",
+          "Die Königin der Münzen in der Liebe ist die heilige Gärtnerin der Beziehung – ihre nährende Energie lässt die Blumen der Partnerschaft in ewiger Fülle erblühen.",
+          "Liebe zeigt sich oft in kleinen Dingen: ein gekochtes Essen, ein warmes Zuhause, eine Umarmung zur richtigen Zeit.",
+          "Deine Art zu lieben – praktisch, fürsorglich, erdverbunden – schafft ein Fundament, auf dem jede Beziehung gedeihen kann."
+        ]
+      },
+      {
+        "id": 77,
+        "texts": [
+          "Grosszügiger, verlässlicher Partner. Materielle Sicherheit.",
+          "Ein Mann, der für seine Familie sorgt – oder diese Qualität in der Beziehung.",
+          "Liebe, die auch auf solidem materiellem Fundament steht.",
+          "Der König der Münzen in der Liebe ist der mystische Versorger – sein Geschenk an die Partnerschaft ist das sichere Fundament, auf dem die Liebe frei erblühen kann.",
+          "Ein Partner, der Sicherheit bietet und gleichzeitig grosszügig ist – das ist eine starke Grundlage für die Liebe.",
+          "Materielle Sicherheit in der Beziehung ist nicht alles, aber sie gibt dir die Freiheit, dich ganz auf die Liebe zu konzentrieren."
+        ]
+      }
+    ]
+  },
+  "birthCard": {
+    "yearMin": 1900,
+    "copy": {
+      "form": {
+        "day": "Tag",
+        "month": "Monat",
+        "year": "Geburtsjahr",
+        "submit": "Geburtskarte berechnen"
+      },
+      "result": {
+        "overline": "Deine Geburtskarten",
+        "personality": "Persönlichkeitskarte",
+        "soul": "Seelenkarte",
+        "both": "Persönlichkeits- und Seelenkarte",
+        "middle": "Verbindende Karte",
+        "calc": "Rechenweg",
+        "again": "Anderes Datum berechnen"
+      },
+      "how": [
+        "Addiere Tag, Monat und Jahr deiner Geburt als ganze Zahlen. Aus dem 6. Mai 1969 wird 6 + 5 + 1969 = 1980.",
+        "Bilde die Quersumme dieser Zahl. Ist sie größer als 22, bildest du die Quersumme noch einmal. Die Zahl, die dann dasteht, ist die Nummer deiner Persönlichkeitskarte in den Großen Arkana des Rider-Waite-Smith-Tarots. Die 22 steht für die Karte Der Narr, die im Deck die Nummer 0 trägt.",
+        "Für die Seelenkarte bildest du aus der Zahl der Persönlichkeitskarte erneut die Quersumme, bis eine einstellige Zahl übrig bleibt. Ist schon die erste Zahl einstellig, sind Persönlichkeits- und Seelenkarte dieselbe Karte.",
+        "Eine Besonderheit ist die 19: Sie wird erst zur 10 und dann zur 1. Wer die 19 hat, bekommt deshalb drei Karten: Die Sonne, Das Rad des Schicksals und Der Magier.",
+        "Bekannt gemacht haben diese Rechnung in den 1980er-Jahren die US-amerikanischen Tarot-Autorinnen Angeles Arrien und Mary K. Greer. Im deutschen Sprachraum heißt die Seelenkarte oft auch Wesenskarte."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "text": "Als Geburtskarte entsteht diese Karte aus der 22, der einzigen zweistelligen Zahl, die im Deck keine eigene Nummer hat. Sie beschreibt Menschen, die lieber losgehen als lange planen und denen ein offener Ausgang weniger Angst macht als ein festgelegter. Deine Stärke ist der unverstellte Blick: Du fragst nach, wo andere etwas für geklärt halten. Die Lernaufgabe liegt im Dranbleiben, wenn der Reiz des Anfangs verflogen ist. Dazu gehört die Seelenkarte Der Herrscher. Sie erinnert daran, dass Freiheit einen Boden braucht, auf dem sie landen kann."
+      },
+      {
+        "id": 1,
+        "text": "Diese Karte ist bei heutigen Geburtsdaten nie die Persönlichkeitskarte, sondern die Seelenkarte zu den Karten Das Rad des Schicksals und Die Sonne. Sie steht für die Fähigkeit, aus dem Vorhandenen etwas zu machen: Auf dem Tisch liegen Stab, Kelch, Schwert und Münze – alles Nötige ist schon da. Als Seelenkarte fragt sie weniger nach Talent als nach Ausrichtung: Wofür setzt du deine Aufmerksamkeit ein? Menschen mit dieser Karte lernen oft, dass Wirkung dort entsteht, wo Wort und Handlung übereinstimmen. Die Schattenseite ist das Blenden: gekonnt auftreten, ohne etwas zu meinen."
+      },
+      {
+        "id": 2,
+        "text": "Das ist die Karte derer, die erst zuhören und dann sprechen. Als Geburtskarte beschreibt sie eine feine Wahrnehmung für Stimmungen und für das, was unausgesprochen bleibt. Du brauchst Rückzug, um zu wissen, was du denkst; Entscheidungen unter Zeitdruck liegen dir weniger als solche, die reifen durften. Die Lernaufgabe: dem eigenen Wissen trauen und es aussprechen, statt es für dich zu behalten. Als Seelenkarte gehört sie zu den Karten Die Gerechtigkeit und Das Gericht. Beiden gibt sie die Frage mit, was die innere Stimme sagt, bevor geurteilt wird."
+      },
+      {
+        "id": 3,
+        "text": "Diese Karte steht für Wachstum, das Zeit bekommt. Als Geburtskarte beschreibt sie Menschen, die Dinge gedeihen lassen können: ein Vorhaben, einen Garten, ein Zuhause, andere Menschen. Du nimmst die Welt stark über die Sinne wahr und fühlst dich wohl, wo es Fülle und Schönheit gibt. Die Lernaufgabe liegt im Maß der Fürsorge: geben, ohne dich selbst zu übergehen, und loslassen, was erwachsen geworden ist. Als Seelenkarte gehört sie zu den Karten Der Gehängte und Die Welt und bringt beiden Geduld mit. Manches lässt sich nicht beschleunigen, nur nähren."
+      },
+      {
+        "id": 4,
+        "text": "Das ist die Karte der Ordnung, die trägt. Als Geburtskarte beschreibt sie Menschen, die Verantwortung übernehmen, Strukturen schaffen und zu ihrem Wort stehen. Du denkst in Zuständigkeiten und Grenzen und gibst anderen damit Halt, manchmal mehr, als sie wollen. Die Lernaufgabe ist die Unterscheidung zwischen Führung und Kontrolle: Eine Regel ist für die Menschen da, nicht umgekehrt. Als Seelenkarte gehört sie zu den Karten Der Tod und Der Narr. Der einen gibt sie die Kraft zum Neuaufbau nach einem Ende, der anderen einen festen Punkt, von dem aus sich aufbrechen lässt."
+      },
+      {
+        "id": 5,
+        "text": "Diese Karte steht für Wissen, das weitergegeben wird. Als Geburtskarte beschreibt sie Menschen, denen Werte, Rituale und Zugehörigkeit wichtig sind und die gern lehren, begleiten oder vermitteln. Du fragst nach dem Sinn hinter einer Regel und fühlst dich dort zu Hause, wo eine Gemeinschaft etwas gemeinsam trägt. Die Lernaufgabe: Überliefertes prüfen, statt es nur zu übernehmen oder nur abzulehnen, und die Überzeugung finden, die bleibt, wenn niemand zusieht. Als Seelenkarte gehört sie zur Karte Die Mässigkeit und gibt ihr einen inneren Maßstab für das richtige Mischungsverhältnis."
+      },
+      {
+        "id": 6,
+        "text": "Diese Karte handelt weniger von Romantik als von der Wahl. Als Geburtskarte beschreibt sie Menschen, die sich über Beziehungen verstehen: im Gespräch, im Gegenüber, im Abwägen zweier Möglichkeiten. Du spürst schnell, ob etwas zu dir passt, und leidest, wenn du gegen deine Werte handeln sollst. Die Lernaufgabe ist die ganze Entscheidung: Ja sagen und das, was damit ausgeschlossen ist, wirklich gehen lassen. Als Seelenkarte gehört sie zur Karte Der Teufel. Dort zeigt sie, dass hinter jeder Bindung, die eng geworden ist, einmal eine freie Wahl stand."
+      },
+      {
+        "id": 7,
+        "text": "Das ist die Karte der Richtung. Als Geburtskarte beschreibt sie Menschen mit starkem Willen, die ein Ziel brauchen und unruhig werden, wenn nichts vorangeht. Die beiden Sphinxen vor dem Wagen blicken in verschiedene Richtungen. Deine Kunst besteht darin, widersprüchliche Antriebe zusammenzuhalten, ohne einen davon zu unterdrücken. Die Lernaufgabe: Tempo ist nicht dasselbe wie Fortschritt, und nicht jeder Widerstand ist ein Gegner. Als Seelenkarte gehört sie zur Karte Der Turm und gibt ihr die Fähigkeit, nach einem Bruch wieder Kurs aufzunehmen."
+      },
+      {
+        "id": 8,
+        "text": "Die Karte zeigt eine Frau, die einem Löwen ruhig das Maul schließt, ganz ohne Waffe. Als Geburtskarte beschreibt sie Menschen, deren Stärke leise ist: Geduld, Herzlichkeit, ein langer Atem. Du kannst mit heftigen Gefühlen umgehen, den eigenen und denen anderer, ohne sie niederzukämpfen. Die Lernaufgabe liegt darin, Wut und Lust nicht so lange zu zähmen, bis nichts mehr übrig ist, sondern sie als Antrieb zu nutzen. Als Seelenkarte gehört sie zur Karte Der Stern: Hoffnung braucht Ausdauer, damit sie mehr ist als ein schöner Gedanke."
+      },
+      {
+        "id": 9,
+        "text": "Die Gestalt auf dieser Karte trägt ihre Laterne selbst. Als Geburtskarte beschreibt sie Menschen, die den Dingen auf den Grund gehen und dafür Abstand brauchen. Du lernst am besten allein und in deinem eigenen Tempo, und oberflächliche Antworten genügen dir selten. Viele mit dieser Karte werden zu gefragten Ratgebern, gerade weil sie sich nicht aufdrängen. Die Lernaufgabe: Rückzug als Quelle nutzen, nicht als Versteck, und das Gefundene mit anderen teilen. Als Seelenkarte gehört sie zur Karte Der Mond und gibt ihr ein Licht für unklare Wegstrecken."
+      },
+      {
+        "id": 10,
+        "text": "Als Persönlichkeitskarte beschreibt diese Karte Menschen, die Veränderung früh bemerken und sich auf neue Lagen einstellen können. Du denkst in Zyklen: Was oben ist, bleibt nicht oben, was unten ist, nicht unten. Das macht dich gelassener als andere, wenn sich etwas dreht. Die Lernaufgabe liegt darin, zu unterscheiden, was du beeinflussen kannst und wo nur Mitgehen bleibt. Deine Seelenkarte ist dann die Karte Der Magier: Wo das Rad den Wandel bringt, fragt sie, was du daraus machst. In der Dreierkonstellation zur 19 steht das Rad außerdem zwischen den Karten Die Sonne und Der Magier."
+      },
+      {
+        "id": 11,
+        "text": "Die Figur hält Waage und Schwert: abwägen und entscheiden. Als Persönlichkeitskarte beschreibt diese Karte Menschen mit ausgeprägtem Sinn für Fairness, die Ursache und Wirkung zusammendenken und für ihre Entscheidungen geradestehen. Du erträgst Ungereimtes schlecht und willst wissen, wie etwas wirklich war. Die Lernaufgabe: gerecht sein, ohne hart zu werden, auch dir selbst gegenüber. Die Seelenkarte dazu ist die Karte Die Hohepriesterin. Sie ergänzt das klare Urteil um das, was sich nicht beweisen lässt, und erinnert daran, dass zur Wahrheit auch das Unausgesprochene gehört."
+      },
+      {
+        "id": 12,
+        "text": "Die Figur hängt freiwillig: Ihr Gesicht ist ruhig, um den Kopf liegt ein Lichtkranz. Als Persönlichkeitskarte beschreibt diese Karte Menschen, die Dinge anders sehen als die Mehrheit und warten können, bis eine Antwort reif ist. Du findest oft gerade dann eine Lösung, wenn du aufhörst, sie zu erzwingen. Die Lernaufgabe: Hingabe von Stillstand unterscheiden und dich nicht für andere aufopfern, wo ein klares Nein nötig wäre. Die Seelenkarte dazu ist die Karte Die Herrscherin; sie macht aus der Pause eine Zeit, in der etwas heranwächst."
+      },
+      {
+        "id": 13,
+        "text": "Im Tarot steht diese Karte für das Ende eines Abschnitts, nicht für körperliches Sterben. Das gilt auch für die Geburtskarte. Als Persönlichkeitskarte beschreibt sie Menschen, die Übergänge gut kennen: Du merkst früh, wenn etwas vorbei ist, und kannst loslassen, wo andere noch festhalten. Oft begleitest du andere durch Veränderungen. Die Lernaufgabe liegt darin, nicht vorschnell abzuschließen und dem, was endet, einen Abschied zu geben. Die Seelenkarte dazu ist die Karte Der Herrscher: Nach dem Aufräumen baut sie neu auf und gibt dem Wandel eine tragfähige Form."
+      },
+      {
+        "id": 14,
+        "text": "Die Karte zeigt einen Engel, der Wasser zwischen zwei Kelchen hin- und hergießt. Als Persönlichkeitskarte beschreibt sie Menschen, die Gegensätze verbinden: Du vermittelst, mischst und findest die Dosis, die passt. Extreme liegen dir wenig; du erreichst Ziele eher durch Stetigkeit als durch Kraftakte. Die Lernaufgabe: Ausgleich nicht mit Konfliktscheu verwechseln, denn manchmal braucht eine Mischung auch eine deutliche Zutat. Die Seelenkarte dazu ist die Karte Der Hierophant. Sie gibt deinem Gespür für das richtige Maß eine Überzeugung, an der du dich ausrichten kannst."
+      },
+      {
+        "id": 15,
+        "text": "Diese Karte benennt, woran wir hängen. Als Persönlichkeitskarte beschreibt sie Menschen mit viel Lebenshunger, Humor und einem genauen Blick für Macht, Begehren und Abhängigkeit, bei sich und bei anderen. Du lässt dich von Tabus wenig beeindrucken und sprichst aus, was sonst verschwiegen wird. Die Ketten auf dem Bild liegen locker um den Hals. Die Lernaufgabe ist zu erkennen, was dich bindet, und zu entscheiden, ob du es willst. Die Seelenkarte dazu ist die Karte Die Liebenden. Sie erinnert daran, dass jede Bindung eine Wahl bleibt, die sich erneuern oder lösen lässt."
+      },
+      {
+        "id": 16,
+        "text": "Die Karte zeigt den Moment, in dem etwas Unhaltbares einstürzt. Als Persönlichkeitskarte beschreibt sie Menschen, die falsche Sicherheiten schlecht ertragen: Du sagst die unbequeme Wahrheit und bringst Bewegung in festgefahrene Situationen, nicht immer zur Freude aller. Krisen machen dir weniger Angst als anderen, weil du weißt, dass danach Klarheit herrscht. Die Lernaufgabe: nicht alles einreißen, was nur eine Reparatur bräuchte. Die Seelenkarte dazu ist die Karte Der Wagen; sie gibt der befreienden Energie eine Richtung, damit nach dem Umbruch ein Weg beginnt."
+      },
+      {
+        "id": 17,
+        "text": "Im Deck folgt diese Karte auf den einstürzenden Turm: Danach ist der Himmel wieder zu sehen. Als Persönlichkeitskarte beschreibt sie Menschen, die anderen Zuversicht geben, ohne etwas zu beschönigen. Du hast ein Gespür für das, was möglich wäre, und bleibst deinen Idealen auch in nüchternen Zeiten treu. Die Frau auf dem Bild gießt Wasser auf das Land und in den Teich: Geben und Auffüllen gehören zusammen. Die Lernaufgabe: aus der Vision einen ersten Schritt machen. Dabei hilft die Seelenkarte Die Kraft mit Geduld und Ausdauer."
+      },
+      {
+        "id": 18,
+        "text": "Das Licht auf dieser Karte beleuchtet nur halb: Umrisse sind zu sehen, Einzelheiten nicht. Als Persönlichkeitskarte beschreibt sie Menschen mit starker Vorstellungskraft, lebhaften Träumen und feinem Gespür für Stimmungen. Du nimmst wahr, was unter der Oberfläche liegt, und bist oft kreativ oder im Umgang mit Menschen begabt. Die Lernaufgabe ist, Ahnung und Befürchtung auseinanderzuhalten: Nicht jedes Gefühl ist eine Tatsache. Dabei hilft die Seelenkarte Der Eremit. Sie steht für das eigene Licht, mit dem du im Unklaren Schritt für Schritt prüfst, was wirklich da ist."
+      },
+      {
+        "id": 19,
+        "text": "Das ist die einzige Persönlichkeitskarte mit zwei Begleitern: Aus 19 wird 10, aus 10 wird 1. Sie beschreibt Menschen, die Wärme ausstrahlen, gern sichtbar sind und andere mit ihrer Lebensfreude anstecken. Du gehst offen auf die Welt zu und zeigst, was du kannst. Die Lernaufgabe: auch die Tage gelten lassen, an denen du nicht strahlst, und andere neben dir leuchten lassen. Die Karte Das Rad des Schicksals bringt das Wissen mit, dass alles in Phasen verläuft. Die Seelenkarte Der Magier fragt, wofür du deine Energie gezielt einsetzt."
+      },
+      {
+        "id": 20,
+        "text": "Auf dem Bild richten sich Menschen auf, weil sie gerufen werden. Als Persönlichkeitskarte beschreibt diese Karte Menschen, die ihr Leben immer wieder überprüfen und zu einem Neuanfang fähig sind, der mehr ist als ein Ortswechsel. Du kannst Bilanz ziehen, verzeihen und einen alten Abschnitt bewusst abschließen. Oft spürst du deutlich, wozu du dich berufen fühlst. Die Lernaufgabe: das Urteil über dich und andere milde halten und nicht auf den großen Weckruf warten. Die Seelenkarte Die Hohepriesterin hilft dir, den Ruf leise und von innen zu hören."
+      },
+      {
+        "id": 21,
+        "text": "Mit dieser Karte enden die Großen Arkana: Ein Kreis schließt sich. Als Persönlichkeitskarte beschreibt sie Menschen, die das Ganze im Blick haben, Dinge zu Ende bringen und sich an vielen Orten zurechtfinden. Du verbindest, was zusammengehört, und bist zufrieden, wenn etwas rund wird. Die Lernaufgabe liegt nach dem Abschluss: nicht in der Vollendung stehen bleiben, sondern den nächsten Kreis beginnen und Unfertiges aushalten. Die Seelenkarte Die Herrscherin sorgt dafür, dass dabei die Freude am Wachsen wichtiger bleibt als das fertige Ergebnis."
+      }
+    ]
+  },
+  "yearCard": {
+    "copy": {
+      "form": {
+        "day": "Tag",
+        "month": "Monat",
+        "year": "Jahr",
+        "submit": "Jahreskarte berechnen"
+      },
+      "result": "Deine Jahreskarte {year}",
+      "again": "Andere Person berechnen",
+      "universalTitle": "Die Karte des Jahres {year}: {card}",
+      "universalText": "Unabhängig vom Geburtstag hat auch jedes Jahr selbst eine Karte: Du bildest die Quersumme der Jahreszahl. Für {year} ergibt sich {card}. Sie beschreibt die Stimmung, die alle teilen, während deine persönliche Jahreskarte zeigt, wie du sie erlebst.",
+      "how": [
+        "Addiere deinen Geburtstag (Tag und Monat) zur Jahreszahl des Jahres, das dich interessiert. Das Geburtsjahr spielt keine Rolle.",
+        "Bilde von der Summe die Quersumme und wiederhole das, bis die Zahl 22 oder kleiner ist. Die Zahl entspricht der Nummer einer Karte der Großen Arkana im Rider-Waite-Smith-Tarot; die 22 steht für den Narren (0)."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "theme": "Ein Jahr des Aufbruchs: Neues ausprobieren, ohne schon alles zu wissen."
+      },
+      {
+        "id": 1,
+        "theme": "Ein Jahr der Umsetzung: Du hast mehr Werkzeuge, als du denkst – jetzt kommt es darauf an, sie zu nutzen."
+      },
+      {
+        "id": 2,
+        "theme": "Ein Jahr der leisen Erkenntnis: Intuition, Rückzug und das, was zwischen den Zeilen steht."
+      },
+      {
+        "id": 3,
+        "theme": "Ein Jahr des Wachstums: Fülle, Kreativität und Fürsorge für dich und andere."
+      },
+      {
+        "id": 4,
+        "theme": "Ein Jahr der Struktur: klare Entscheidungen, Verantwortung und ein stabiles Fundament."
+      },
+      {
+        "id": 5,
+        "theme": "Ein Jahr des Lernens: Werte prüfen, Wissen vertiefen, gute Lehrer finden – oder einer sein."
+      },
+      {
+        "id": 6,
+        "theme": "Ein Jahr der Wahl: Beziehungen und Entscheidungen, hinter denen du mit ganzem Herzen stehst."
+      },
+      {
+        "id": 7,
+        "theme": "Ein Jahr der Richtung: Ziele verfolgen und die Kräfte bündeln, die in verschiedene Richtungen ziehen."
+      },
+      {
+        "id": 8,
+        "theme": "Ein Jahr der inneren Stärke: Geduld, Mut und ein liebevoller Umgang mit dir selbst."
+      },
+      {
+        "id": 9,
+        "theme": "Ein Jahr der Besinnung: weniger Lärm, mehr Klarheit darüber, was dir wirklich wichtig ist."
+      },
+      {
+        "id": 10,
+        "theme": "Ein Jahr der Wendepunkte: Zyklen schließen sich, neue beginnen – Beweglichkeit hilft."
+      },
+      {
+        "id": 11,
+        "theme": "Ein Jahr des Ausgleichs: Ehrlichkeit, faire Entscheidungen und die Folgen eigenen Handelns."
+      },
+      {
+        "id": 12,
+        "theme": "Ein Jahr des Perspektivwechsels: innehalten, loslassen und Dinge neu sehen."
+      },
+      {
+        "id": 13,
+        "theme": "Ein Jahr der Verwandlung: Abschied von Altem, damit Platz für Neues entsteht."
+      },
+      {
+        "id": 14,
+        "theme": "Ein Jahr der Balance: das richtige Maß finden und Gegensätze geduldig verbinden."
+      },
+      {
+        "id": 15,
+        "theme": "Ein Jahr der Ehrlichkeit mit dir selbst: Muster erkennen, die dich festhalten, und sie lockern."
+      },
+      {
+        "id": 16,
+        "theme": "Ein Jahr der Umbrüche: Was nicht trägt, zeigt sich – und macht Platz für Echtes."
+      },
+      {
+        "id": 17,
+        "theme": "Ein Jahr der Hoffnung: Heilung, Vertrauen und ein Ziel, das dich leitet."
+      },
+      {
+        "id": 18,
+        "theme": "Ein Jahr der Träume und Ahnungen: Unsicherheit aushalten und dem Gefühl Raum geben."
+      },
+      {
+        "id": 19,
+        "theme": "Ein Jahr der Lebensfreude: Klarheit, Erfolg und Wärme, die du teilen kannst."
+      },
+      {
+        "id": 20,
+        "theme": "Ein Jahr des Erwachens: Bilanz ziehen und einem inneren Ruf folgen."
+      },
+      {
+        "id": 21,
+        "theme": "Ein Jahr des Abschlusses: Ein Kapitel rundet sich, und du siehst, wie weit du gekommen bist."
+      }
+    ]
+  },
+  "lifePath": {
+    "yearMin": 1900,
+    "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      22,
+      33
+    ],
+    "masterNumbers": [
+      11,
+      22,
+      33
+    ],
+    "numberName": "Lebenszahl {n}",
+    "colon": ": ",
+    "heading": "Lebenszahl {n}: Bedeutung",
+    "copy": {
+      "h1": "Lebenszahl berechnen",
+      "lead": "Deine Lebenszahl ergibt sich aus deinem Geburtsdatum. Gib Tag, Monat und Jahr ein: Der Rechner zeigt dir jeden Schritt der Rechnung, das Ergebnis und die Bedeutung – für die Zahlen 1 bis 9 und die Meisterzahlen 11, 22 und 33.",
+      "form": {
+        "day": "Tag",
+        "month": "Monat",
+        "year": "Geburtsjahr",
+        "submit": "Lebenszahl berechnen"
+      },
+      "result": {
+        "overline": "Deine Lebenszahl",
+        "calc": "Rechenweg",
+        "day": "Tag",
+        "month": "Monat",
+        "year": "Jahr",
+        "sum": "Summe",
+        "masterKept": "Meisterzahl, bleibt stehen",
+        "master": "Meisterzahl mit der Grundzahl {root}",
+        "readMore": "Bedeutung der Lebenszahl {n} lesen",
+        "readRoot": "Grundzahl {root} lesen",
+        "again": "Anderes Datum berechnen",
+        "birthCard": "Passende Tarot-Geburtskarte berechnen"
+      },
+      "howTitle": "So wird die Lebenszahl berechnet",
+      "how": [
+        "Reduziere den Tag deiner Geburt auf eine Ziffer: Bilde die Quersumme, bis eine einstellige Zahl übrig bleibt. Aus dem 17. wird 1 + 7 = 8.",
+        "Mach dasselbe mit dem Monat und dem Geburtsjahr. Der Dezember (12) wird zu 1 + 2 = 3, das Jahr 1992 zu 1 + 9 + 9 + 2 = 21 und daraus 2 + 1 = 3.",
+        "Addiere die drei Ergebnisse und bilde wieder die Quersumme, bis eine einstellige Zahl entsteht: 8 + 3 + 3 = 14, 1 + 4 = 5. Das ist die Lebenszahl.",
+        "Ergibt sich unterwegs 11, 22 oder 33, bleibt die Zahl stehen. Das sind die Meisterzahlen. Sie werden nicht weiter reduziert, ihre Grundzahl (11 → 2, 22 → 4, 33 → 6) liest man aber mit."
+      ],
+      "example": "Beispiel mit Schalttag: 29. Februar 1996 → Tag 2 + 9 = 11 (Meisterzahl, bleibt stehen), Monat 2, Jahr 1 + 9 + 9 + 6 = 25 → 2 + 5 = 7 → 11 + 2 + 7 = 20 → 2 + 0 = 2. Lebenszahl 2.",
+      "methodTitle": "Warum andere Rechner manchmal etwas anderes zeigen",
+      "method": "Es gibt zwei verbreitete Rechenwege. Dieser Rechner reduziert Tag, Monat und Jahr zuerst einzeln, wie es die meisten deutschsprachigen Anleitungen zeigen. Manche addieren stattdessen alle acht Ziffern des Datums auf einmal. Für die Zahlen 1 bis 9 kommt dabei immer dasselbe heraus; nur bei den Meisterzahlen können die Wege abweichen. Der 25. Dezember 1985 ergibt einzeln gerechnet 7 + 3 + 5 = 15 → 6, mit allen Ziffern zusammen 33. Die Grundzahl ist in beiden Fällen die 6.",
+      "overviewTitle": "Alle Lebenszahlen im Überblick",
+      "numbersTitle": "Die Lebenszahlen 1 bis 9 und ihre Bedeutung",
+      "numbersIntro": "Jede Zahl beschreibt Anlagen, Lernfelder und typische Spannungen – keine Eigenschaften, die feststehen. Lies die Texte als Anregung, dich selbst zu beobachten, und nimm mit, was sich für dich stimmig anfühlt.",
+      "mastersTitle": "Die Meisterzahlen 11, 22 und 33",
+      "mastersIntro": "Ergibt deine Rechnung 11, 22 oder 33, sprechen Numerologen von einer Meisterzahl. Sie gilt als verdichtete Form ihrer Grundzahl: mehr Potenzial, aber auch mehr Spannung. Lies deshalb auch den Text zur Grundzahl – viele Menschen mit einer Meisterzahl erkennen sich dort mindestens ebenso wieder.",
+      "labels": {
+        "essence": "Wesen",
+        "strengths": "Stärken",
+        "shadows": "Schattenseiten",
+        "love": "Liebe & Beziehungen",
+        "work": "Beruf",
+        "question": "Frage zum Nachdenken",
+        "master": "Meisterzahl · Grundzahl {root}",
+        "root": "Grundzahl {root} lesen"
+      },
+      "difference": {
+        "title": "Lebenszahl und Schicksalszahl: der Unterschied",
+        "paragraphs": [
+          "Im Deutschen werden die Begriffe uneinheitlich verwendet. Viele Ratgeber und Rechner sagen „Schicksalszahl“, „Lebensweg-Zahl“ oder „Lebenspfadzahl“ und meinen damit genau die Zahl, die du hier aus dem Geburtsdatum berechnest. Suchst du deine Schicksalszahl und soll sie aus dem Geburtsdatum kommen, bist du hier also richtig.",
+          "In der pythagoreischen Numerologie bezeichnet die Schicksalszahl (englisch „Destiny Number“ oder „Expression Number“) aber meist etwas anderes: eine Zahl aus deinem vollständigen Geburtsnamen. Dabei bekommt jeder Buchstabe einen Wert von 1 bis 9 – A, J und S stehen für 1, B, K und T für 2 und so weiter –, und die Summe wird wie beim Geburtsdatum reduziert.",
+          "Die beiden Zahlen beantworten verschiedene Fragen: Die Lebenszahl aus dem Geburtsdatum beschreibt in der Numerologie den Weg und die Lernaufgaben, die Zahl aus dem Namen eher Talente und die Art, wie du dich ausdrückst. Dieser Rechner berechnet nur die Lebenszahl. Achte bei anderen Quellen darauf, welche Zahl gemeint ist, sonst vergleichst du zwei verschiedene Dinge."
+        ]
+      },
+      "limits": {
+        "title": "Grenzen der Numerologie",
+        "paragraphs": [
+          "Numerologie ist ein symbolisches System, keine Wissenschaft. Keine Studie belegt, dass die Quersumme eines Geburtsdatums etwas über Charakter, Beziehungen oder beruflichen Erfolg aussagt. Die Bedeutungen der Zahlen beruhen auf Überlieferung und Deutung, nicht auf Messung.",
+          "Schon der Rechenweg ist eine Konvention: Ob man Tag, Monat und Jahr einzeln reduziert oder alle Ziffern zusammenzählt und ob man die 33 als Meisterzahl gelten lässt, ist von Schule zu Schule verschieden. Eine „richtige“ Lebenszahl im naturwissenschaftlichen Sinn gibt es nicht.",
+          "Nützlich kann die Lebenszahl trotzdem sein – als Spiegel. Die Texte bieten Begriffe an, mit denen du über dich nachdenken kannst: Wo erkenne ich mich wieder, wo widerspreche ich? Gerade der Widerspruch sagt oft viel. Die Zahl sagt nichts über deine Zukunft voraus, und sie ersetzt bei wichtigen Entscheidungen weder dein eigenes Urteil noch fachlichen Rat zu Gesundheit, Geld oder Recht."
+        ]
+      },
+      "tarot": {
+        "title": "Zahlen im Tarot: Geburtskarte und Jahreskarte",
+        "text": "Auch im Tarot spielt das Geburtsdatum eine Rolle. Für die Tarot-Geburtskarte werden Tag, Monat und Jahr addiert und so lange reduziert, bis eine der 22 Großen Arkana erreicht ist. Die Seelenkarte, die dabei am Schluss steht, trägt immer dieselbe Zahl wie die Grundzahl deiner Lebenszahl: Mit der Lebenszahl 7 ist sie „Der Wagen“ (VII), mit der 11 „Die Hohepriesterin“ (II). Die Tarot-Jahreskarte rechnet mit dem Jahr, das dich interessiert, statt mit dem Geburtsjahr und zeigt ein Thema für diese zwölf Monate.",
+        "birthCard": "Tarot-Geburtskarte berechnen",
+        "yearCard": "Tarot-Jahreskarte berechnen"
+      },
+      "faqTitle": "Häufige Fragen zur Lebenszahl",
+      "faq": [
+        {
+          "question": "Wie berechne ich meine Lebenszahl?",
+          "answer": "Reduziere Tag, Monat und Geburtsjahr jeweils auf ihre Quersumme, addiere die drei Ergebnisse und bilde erneut die Quersumme, bis eine Zahl von 1 bis 9 übrig bleibt. 11, 22 und 33 bleiben als Meisterzahlen stehen. Der Rechner oben zeigt dir jeden Schritt."
+        },
+        {
+          "question": "Welche Lebenszahl ist die beste?",
+          "answer": "Keine. Jede Zahl hat Stärken und Schattenseiten, und auch Meisterzahlen sind kein Rang, sondern eine andere Färbung. Hilfreicher als ein Vergleich ist die Frage, was dir der Text über dich zu denken gibt."
+        },
+        {
+          "question": "Was ist eine Meisterzahl?",
+          "answer": "11, 22 und 33 werden in der Numerologie nicht weiter reduziert. Sie gelten als gesteigerte Form ihrer Grundzahlen 2, 4 und 6 – mit größerem Potenzial und größerer Spannung. Ob unterwegs eine Meisterzahl entsteht, hängt auch vom Rechenweg ab."
+        },
+        {
+          "question": "Warum zeigt ein anderer Rechner eine andere Lebenszahl?",
+          "answer": "Meist, weil er alle Ziffern des Datums auf einmal addiert, statt Tag, Monat und Jahr einzeln zu reduzieren. Bei den Zahlen 1 bis 9 stimmen beide Wege immer überein; Unterschiede gibt es nur bei den Meisterzahlen. Die Grundzahl bleibt dieselbe."
+        },
+        {
+          "question": "Ändert sich die Lebenszahl im Laufe des Lebens?",
+          "answer": "Nein, sie hängt nur vom Geburtsdatum ab. Jedes Jahr neu ist dagegen die persönliche Jahreszahl, die mit dem laufenden Jahr statt dem Geburtsjahr rechnet. Im Tarot entspricht ihr die Jahreskarte."
+        },
+        {
+          "question": "Ist die Lebenszahl dasselbe wie die Schicksalszahl?",
+          "answer": "Oft ja: Viele deutschsprachige Ratgeber verwenden beide Wörter für die Zahl aus dem Geburtsdatum. In der pythagoreischen Numerologie ist die Schicksalszahl dagegen meist die Zahl aus dem Geburtsnamen. Mehr dazu im Abschnitt „Lebenszahl und Schicksalszahl“."
+        },
+        {
+          "question": "Wie rechne ich, wenn ich am 29. Februar geboren bin?",
+          "answer": "Ganz normal mit Tag 29 und Monat 2. Die 29 ergibt 2 + 9 = 11, eine Meisterzahl, die beim Tag stehen bleibt. Ein Beispiel mit diesem Datum steht oben im Abschnitt zum Rechenweg."
+        }
+      ]
+    },
+    "texts": [
+      {
+        "number": 1,
+        "name": "Aufbruch und Eigenständigkeit",
+        "keywords": [
+          "Mut",
+          "Wille",
+          "Neubeginn"
+        ],
+        "essence": "Die 1 ist die Zahl des Anfangs. Mit der Lebenszahl 1 suchst du deinen eigenen Weg und tust dich schwer damit, einfach mitzulaufen. Viele Menschen mit dieser Zahl erleben früh, dass sie Entscheidungen selbst treffen wollen – auch dann, wenn ein bewährter Weg bequemer wäre. Die Numerologie verbindet die 1 mit Willenskraft, Mut und dem Impuls, etwas in Gang zu setzen.",
+        "strengths": "Du kannst dich entscheiden, während andere noch abwägen. Du übernimmst Verantwortung, ohne lange um Erlaubnis zu fragen, und gibst Projekten den ersten Schub. Rückschläge nimmst du oft als Ansporn, es beim nächsten Mal anders zu versuchen.",
+        "shadows": "Die Kehrseite der Eigenständigkeit ist Ungeduld. Hilfe anzunehmen kann sich wie Schwäche anfühlen, und wer anders denkt, wirkt schnell wie ein Bremsklotz. Manchmal steckt hinter dem Alleingang auch die Angst, von jemandem abhängig zu sein.",
+        "love": "In Beziehungen brauchst du Raum für eigene Pläne und ein Gegenüber, das selbst Profil hat. Nähe entsteht für dich eher über gemeinsame Vorhaben als über ständiges Abstimmen. Dein Lernfeld: zuhören, bevor du die Lösung schon zu kennen glaubst.",
+        "work": "Selbstständigkeit, Gründen, Führungsrollen oder Aufgaben, in denen du Neues aufbauen darfst, liegen der 1 nahe. Starre Hierarchien ohne Gestaltungsspielraum zehren dagegen an deiner Energie.",
+        "question": "Wo gehst du gerade allein, obwohl dir ein Mitstreiter guttun würde?"
+      },
+      {
+        "number": 2,
+        "name": "Verbindung und Feingefühl",
+        "keywords": [
+          "Empathie",
+          "Ausgleich",
+          "Zusammenarbeit"
+        ],
+        "essence": "Die 2 steht für das Paar, den Dialog und das Gleichgewicht zwischen zwei Polen. Mit der Lebenszahl 2 nimmst du Stimmungen wahr, bevor jemand sie ausspricht, und spürst, was eine Gruppe gerade braucht. Du wirkst oft im Hintergrund – dort aber mit erstaunlichem Einfluss, weil Menschen dir vertrauen und sich bei dir gehört fühlen.",
+        "strengths": "Takt, Geduld und diplomatisches Geschick. Du kannst vermitteln, Gegensätze zusammenbringen und Details sehen, die anderen entgehen. Kooperation ist für dich keine Pflicht, sondern ein Talent, das ganze Teams trägt.",
+        "shadows": "Weil du Harmonie schätzt, schluckst du Ärger leicht herunter und sagst Ja, wo du Nein meinst. Kritik trifft dich tief, und eigene Bedürfnisse rutschen nach hinten, bis die Erschöpfung sie zurückholt.",
+        "love": "Partnerschaft ist für die 2 ein zentrales Lebensthema. Du gibst viel Zuwendung und wünschst dir Verlässlichkeit und Zärtlichkeit zurück. Wachsen kannst du, wenn du Konflikte nicht als Gefahr für die Beziehung siehst, sondern als Teil echter Nähe.",
+        "work": "Beratung, Pflege und Begleitung, Teamarbeit, Assistenz, Mediation oder Musik: Überall, wo Zusammenspiel zählt, kommt deine Stärke zur Geltung. Ellenbogenkulturen kosten dich dagegen viel Kraft, und du merkst oft erst spät, wie sehr.",
+        "question": "Welches Nein schiebst du gerade auf, um den Frieden zu wahren?"
+      },
+      {
+        "number": 3,
+        "name": "Ausdruck und Lebensfreude",
+        "keywords": [
+          "Kreativität",
+          "Sprache",
+          "Leichtigkeit"
+        ],
+        "essence": "Die 3 ist die Zahl des Ausdrucks. Mit der Lebenszahl 3 willst du mitteilen, was in dir vorgeht – in Worten, Bildern, Musik oder einfach im Gespräch am Küchentisch. Du bringst Leichtigkeit in Räume und findest oft einen humorvollen Blick auf Dinge, die andere bedrücken.",
+        "strengths": "Kreativität, Sprachgefühl und Begeisterungsfähigkeit. Du kannst Menschen für eine Idee gewinnen und Kontakte knüpfen, ohne dich zu verbiegen. Optimismus ist für dich eine Haltung, keine Pose.",
+        "shadows": "Die 3 verzettelt sich leicht: zu viele Ideen, zu wenig Abschluss. Wo es schwer wird, lenkst du mit einem Witz ab oder ziehst zum nächsten Thema weiter. Auch die Abhängigkeit von Applaus kann zur Falle werden.",
+        "love": "Du verliebst dich gern und zeigst Zuneigung offen. Eine Beziehung blüht für dich, wenn gelacht, geredet und gemeinsam erlebt wird. Herausfordernd sind Phasen der Routine – und der Mut, auch über Verletzlichkeit zu sprechen statt nur über die schönen Momente.",
+        "work": "Schreiben, Gestalten, Unterrichten, Marketing, Bühne oder alles mit viel Publikumskontakt passt zur 3. Gut tut dir ein Rahmen, der dir hilft, deine Ideen auch zu Ende zu bringen – etwa feste Abgabetermine oder ein Gegenüber, das nachfragt.",
+        "question": "Welches angefangene Projekt verdient es, dass du es diesmal fertigstellst?"
+      },
+      {
+        "number": 4,
+        "name": "Struktur und Beständigkeit",
+        "keywords": [
+          "Verlässlichkeit",
+          "Ordnung",
+          "Ausdauer"
+        ],
+        "essence": "Die 4 erinnert an die vier Ecken eines Fundaments. Mit der Lebenszahl 4 willst du etwas bauen, das hält. Du schätzt klare Abläufe, verlässliche Zusagen und Ergebnisse, die man anfassen kann. Wo andere träumen, fragst du nach dem nächsten konkreten Schritt – und gehst ihn dann auch.",
+        "strengths": "Ausdauer, Ordnung und Gründlichkeit. Du hältst durch, wenn die erste Begeisterung verflogen ist, und bist die Person, auf die man sich verlassen kann. Komplexes zerlegst du in machbare Teile.",
+        "shadows": "Sicherheit kann zur Starrheit werden. Veränderungen lösen bei dir eher Widerstand als Neugier aus, und der Anspruch an dich selbst kippt leicht in Perfektionismus. Pausen fühlen sich dann wie verlorene Zeit an.",
+        "love": "Du zeigst Liebe durch Taten: da sein, Dinge regeln, ein Zuhause schaffen. Treue und Verbindlichkeit sind dir wichtig. Dein Lernfeld ist, auch Gefühle in Worte zu fassen und Spontaneität zuzulassen, ohne dass alles geplant sein muss.",
+        "work": "Handwerk, Technik, Verwaltung, Finanzen, Bau, Logistik oder Qualitätssicherung entsprechen der 4. Du blühst auf, wo Sorgfalt geschätzt wird, Ergebnisse sichtbar sind und niemand von dir verlangt, ständig zu improvisieren.",
+        "question": "Welche Regel, die du dir selbst gesetzt hast, dient dir heute nicht mehr?"
+      },
+      {
+        "number": 5,
+        "name": "Freiheit und Wandel",
+        "keywords": [
+          "Neugier",
+          "Bewegung",
+          "Abenteuer"
+        ],
+        "essence": "Die 5 steht in der Mitte der Zahlen von 1 bis 9 und gilt als Zahl der Bewegung. Mit der Lebenszahl 5 bist du neugierig auf alles, was du noch nicht kennst: Orte, Menschen, Ideen. Stillstand macht dich unruhig, Abwechslung dagegen lebendig. Du lernst am liebsten, indem du ausprobierst.",
+        "strengths": "Anpassungsfähigkeit, Mut zum Risiko und ein wacher Geist. Du findest dich schnell in neuen Situationen zurecht, kommst mit den unterschiedlichsten Menschen ins Gespräch und erkennst Chancen früh.",
+        "shadows": "Freiheit kann zur Flucht werden: vor Verpflichtungen, vor Langeweile, vor unbequemen Gefühlen. Rastlosigkeit und der Hang zum Übermaß – beim Feiern, Einkaufen oder Arbeiten – sind die typischen Stolpersteine der 5.",
+        "love": "Du brauchst eine Beziehung, die atmen kann. Eifersucht und Kontrolle ersticken deine Zuneigung, gemeinsames Entdecken nährt sie. Eine Lernaufgabe ist, Bindung nicht als Käfig zu erleben, sondern als sicheren Ort, von dem aus du losziehen kannst.",
+        "work": "Reisen, Verkauf, Medien, Journalismus, Events, Sprachen oder projektbasierte Arbeit passen zur 5. Ein Job ohne Spielraum fühlt sich für dich schnell zu eng an. Gut tut dir eine Aufgabe, bei der kein Tag dem anderen gleicht, die dich aber an ein klares Ziel bindet.",
+        "question": "Wovor läufst du davon, wenn du dich nach Abwechslung sehnst?"
+      },
+      {
+        "number": 6,
+        "name": "Verantwortung und Fürsorge",
+        "keywords": [
+          "Fürsorge",
+          "Harmonie",
+          "Gerechtigkeit"
+        ],
+        "essence": "Die 6 ist die Zahl der Fürsorge und der Harmonie im Zusammenleben. Mit der Lebenszahl 6 fühlst du dich für das Wohl anderer zuständig – für Familie, Freundeskreis, Team oder Nachbarschaft. Schönheit, Gerechtigkeit und ein stimmiges Zuhause sind dir wichtiger, als du vielleicht zugibst.",
+        "strengths": "Hilfsbereitschaft, Verlässlichkeit und ein Sinn für Ausgleich. Menschen kommen mit ihren Sorgen zu dir, weil du zuhörst und Lösungen anbietest. Du hast außerdem ein feines Gespür für Ästhetik und Atmosphäre.",
+        "shadows": "Fürsorge kann übergriffig werden: Du weißt manchmal besser, was andere brauchen, als diese selbst. Hohe Ideale führen zu Enttäuschungen, und wer immer gibt, fühlt sich irgendwann ausgenutzt, ohne es auszusprechen.",
+        "love": "Die 6 sucht eine tiefe, verbindliche Partnerschaft und investiert viel in Familie und ein gemeinsames Heim. Wachsen kannst du, wenn du Liebe annimmst, ohne sie dir verdienen zu müssen, und dem anderen zutraust, eigene Fehler zu machen.",
+        "work": "Pädagogik, Gesundheitswesen, Sozialarbeit, Gastronomie, Innenarchitektur oder Beratung liegen der 6 nahe. Wichtig ist dir, dass deine Arbeit Menschen spürbar etwas bringt. Achte darauf, dass du dabei nicht alle Lücken füllst, die andere offen lassen.",
+        "question": "Wem nimmst du gerade etwas ab, das er oder sie selbst tragen könnte?"
+      },
+      {
+        "number": 7,
+        "name": "Erkenntnis und Innenschau",
+        "keywords": [
+          "Tiefgang",
+          "Analyse",
+          "Rückzug"
+        ],
+        "essence": "Die 7 gilt als Zahl der Suche nach dem, was hinter den Dingen liegt. Mit der Lebenszahl 7 gibst du dich selten mit der ersten Antwort zufrieden. Du denkst nach, beobachtest, liest, forschst – und brauchst Zeiten des Rückzugs, um deine Gedanken zu ordnen. Stille ist für dich keine Leere, sondern eine Quelle.",
+        "strengths": "Analytische Schärfe, Tiefgang und eine Intuition, die sich auf Wissen stützt. Du erkennst Muster, stellst die richtigen Fragen und lässt dich von Moden wenig beeindrucken. Deine Meinung hat Gewicht, weil sie durchdacht ist.",
+        "shadows": "Der Rückzug kann zur Isolation werden, kritisches Denken zu Misstrauen. Gefühle zerdenkst du lieber, als sie zu zeigen, und auf andere wirkst du dann distanziert oder unnahbar.",
+        "love": "Du öffnest dich langsam und nur Menschen, denen du vertraust. Eine Beziehung braucht für dich gute Gespräche und das Recht auf Alleinsein. Dein Lernfeld: Nähe zuzulassen, bevor du alles verstanden hast.",
+        "work": "Forschung, Wissenschaft, Informatik, Analyse, Psychologie, Philosophie oder spezialisiertes Handwerk passen zur 7. Du arbeitest am besten mit Ruhe, Freiraum und einem Thema, in das du tief eintauchen kannst.",
+        "question": "Welche Frage stellst du dir seit Langem – und wem könntest du sie einmal laut stellen?"
+      },
+      {
+        "number": 8,
+        "name": "Kraft und Gestaltung",
+        "keywords": [
+          "Durchsetzung",
+          "Erfolg",
+          "Verantwortung"
+        ],
+        "essence": "Die 8 verbindet die Welt der Ideen mit der Welt der Ergebnisse. Mit der Lebenszahl 8 willst du etwas bewirken, das sichtbar ist und Bestand hat. Themen wie Erfolg, Einfluss, Geld und Anerkennung begleiten dich – nicht unbedingt, weil du sie suchst, sondern weil du lernst, verantwortungsvoll mit ihnen umzugehen.",
+        "strengths": "Durchsetzungsvermögen, Organisationstalent und ein realistischer Blick auf Möglichkeiten. Du kannst Ressourcen bündeln, Menschen führen und Projekte durch schwierige Phasen tragen. Druck macht dich eher klarer als nervös.",
+        "shadows": "Die 8 misst sich leicht an Leistung und Status. Kontrolle wird dann wichtiger als Vertrauen, Arbeit wichtiger als Erholung. Rückschläge können dein Selbstwertgefühl stärker treffen, als du nach außen zeigst.",
+        "love": "In der Liebe bist du loyal und beschützend und willst einer Partnerschaft Sicherheit bieten. Achte darauf, dass die Beziehung kein weiteres Projekt wird, das du managst. Nähe wächst, wenn du auch Schwäche zeigen darfst und dein Gegenüber dich einmal ohne Rüstung erlebt.",
+        "work": "Unternehmertum, Management, Recht, Finanzwesen, Immobilien oder Politik entsprechen der 8. Du brauchst Verantwortung und Entscheidungsspielraum – und ein Ziel, das größer ist als der Gewinn allein. Fairness gegenüber den Menschen, die mit dir arbeiten, ist dabei dein eigentlicher Prüfstein.",
+        "question": "Woran misst du deinen Wert, wenn niemand deine Ergebnisse sieht?"
+      },
+      {
+        "number": 9,
+        "name": "Mitgefühl und Weite",
+        "keywords": [
+          "Großzügigkeit",
+          "Idealismus",
+          "Loslassen"
+        ],
+        "essence": "Die 9 schließt den Kreis der einstelligen Zahlen und trägt etwas von allen in sich. Mit der Lebenszahl 9 denkst du über den eigenen Tellerrand hinaus: Gerechtigkeit, andere Kulturen und das größere Ganze beschäftigen dich. Viele Menschen mit der 9 erleben ihr Leben als Abfolge von Abschlüssen, aus denen etwas Neues wachsen darf.",
+        "strengths": "Großzügigkeit, Toleranz und ein weites Herz. Du kannst Menschen inspirieren, deinen Idealen folgen und loslassen, wo andere festhalten. Kunst und Spiritualität sprechen dich oft besonders an.",
+        "shadows": "Das große Ganze kann das Naheliegende verdrängen: Du kümmerst dich um die Welt und vergisst dich selbst. Enttäuschte Ideale machen bitter, und Abschiede fallen dir schwerer, als es von außen wirkt.",
+        "love": "Du liebst großherzig und verzeihst viel. Manchmal suchst du in einer Beziehung eine Mission oder willst jemanden retten, statt dem Menschen auf Augenhöhe zu begegnen. Erfüllend wird Partnerschaft, wenn auch du nehmen darfst.",
+        "work": "Soziale und humanitäre Arbeit, Kunst, Lehre, Medizin, internationale Organisationen oder Nachhaltigkeit passen zur 9. Sinn ist für dich mindestens so wichtig wie der Lohn. Wo du spürst, dass deine Arbeit über dich hinaus wirkt, findest du erstaunlich viel Ausdauer.",
+        "question": "Was darfst du abschließen, damit Platz für Neues entsteht?"
+      },
+      {
+        "number": 11,
+        "name": "Intuition und Inspiration",
+        "keywords": [
+          "Eingebung",
+          "Sensibilität",
+          "Vision"
+        ],
+        "essence": "Die 11 ist die erste Meisterzahl. Sie trägt die doppelte 1 in sich – Eigenwille und Aufbruch – und reduziert sich zur 2, der Zahl des Feingefühls. Mit der Lebenszahl 11 nimmst du viel wahr, oft mehr, als dir lieb ist. Numerologen beschreiben die 11 als Zahl der Eingebung: Ideen kommen dir manchmal wie aus dem Nichts, und andere spüren, dass du etwas ansprichst, das über das Alltägliche hinausgeht.",
+        "strengths": "Intuition, Inspirationskraft und Empathie. Du kannst Menschen ermutigen und Visionen formulieren, die anderen Orientierung geben. Oft verstehst du Zusammenhänge, bevor du sie erklären kannst.",
+        "shadows": "Die hohe Empfindsamkeit kostet Kraft. Nervosität, Selbstzweifel und das Gefühl, den eigenen Ansprüchen nie zu genügen, gehören zu den typischen Themen. Viele Menschen mit der 11 leben lange vor allem die 2 – und das ist kein Mangel, sondern ein Weg.",
+        "love": "Du suchst Seelenverwandtschaft und tiefen Austausch. Ein Gegenüber, das deine Sensibilität nicht belächelt und dir Ruhe schenkt, ist für dich wertvoller als jede Aufregung.",
+        "work": "Beratung, Coaching, Kunst, Lehre, Gesundheitsberufe, Seelsorge oder alles, was Menschen inspiriert, entspricht der 11. Wichtig sind Rückzugsorte, damit die Reizflut nicht überhandnimmt.",
+        "question": "Welcher leisen Ahnung hast du zuletzt nicht getraut – und was wäre, wenn sie stimmt?"
+      },
+      {
+        "number": 22,
+        "name": "Visionen in die Welt bringen",
+        "keywords": [
+          "Weitblick",
+          "Aufbau",
+          "Wirkung"
+        ],
+        "essence": "Die 22 gilt als die stärkste der drei Meisterzahlen und wird oft „Baumeisterzahl“ genannt. Sie verbindet die Intuition der 11 mit der Bodenhaftung der 4, auf die sie sich reduziert. Mit der Lebenszahl 22 hast du nicht nur große Ideen, sondern auch das Zeug, sie Stein für Stein umzusetzen. Es geht dabei weniger um persönlichen Ruhm als um etwas, das vielen Menschen dient.",
+        "strengths": "Weitblick, Planungsgeschick und Ausdauer. Du kannst Visionen in Strukturen übersetzen, Teams zusammenführen und in Jahrzehnten statt in Quartalen denken.",
+        "shadows": "Der Anspruch, Großes zu leisten, kann lähmen. Manche mit der 22 fühlen sich überfordert und ziehen sich ins Sichere der 4 zurück, andere arbeiten bis zur Erschöpfung. Kontrolle abzugeben fällt dir schwer, und Fehler anderer nimmst du schnell persönlich.",
+        "love": "Du suchst eine Partnerschaft, die trägt und mitwächst – ein Team, das gemeinsam etwas aufbaut. Achte darauf, dass neben den großen Plänen genug Zeit für Zärtlichkeit, Spiel und Leichtigkeit bleibt.",
+        "work": "Architektur, Ingenieurwesen, Unternehmensgründung, Stiftungen, Politik oder Organisationen mit gesellschaftlichem Auftrag liegen der 22 nahe. Du brauchst Projekte, deren Wirkung du in Jahren misst, und Menschen, denen du Verantwortung anvertrauen kannst.",
+        "question": "Welcher kleine, konkrete Schritt würde deine große Idee heute ein Stück wirklicher machen?"
+      },
+      {
+        "number": 33,
+        "name": "Hingabe, die trägt",
+        "keywords": [
+          "Hingabe",
+          "Lehren",
+          "Heilsame Zuwendung"
+        ],
+        "essence": "Die 33 ist die seltenste Meisterzahl: Mit diesem Rechenweg ergibt sie sich für weniger als ein Prozent der Geburtsdaten seit 1900. Sie reduziert sich zur 6, der Zahl der Fürsorge, und trägt die Kreativität der 3 in doppelter Form. Numerologen nennen sie die Zahl des Lehrers oder der bedingungslosen Zuwendung. Mit der Lebenszahl 33 spürst du ein starkes Bedürfnis, für andere da zu sein und Leid zu lindern – oft schon in jungen Jahren.",
+        "strengths": "Mitgefühl, Geduld, Kreativität und die Fähigkeit, Menschen in schweren Zeiten Halt zu geben. Du kannst Wissen warmherzig weitergeben und Gemeinschaften zusammenhalten.",
+        "shadows": "Die Gefahr der 33 ist Selbstaufopferung: Du stellst eigene Bedürfnisse so lange zurück, bis Körper oder Seele Grenzen setzen. Hohe Ideale können in Schuldgefühle kippen, wenn du nicht allen helfen kannst.",
+        "love": "Du liebst hingebungsvoll und mit großem Verständnis. Gesund bleibt eine Beziehung, wenn sie nicht zur Rettungsmission wird und du dich selbst ebenso umsorgen lässt, wie du andere umsorgst.",
+        "work": "Lehre, Pädagogik, Pflege, Therapie, Seelsorge, soziale Projekte und künstlerische Arbeit, die Menschen berührt, entsprechen der 33. Klare Arbeitszeiten und eigene Rituale der Erholung sind für dich kein Luxus, sondern Voraussetzung.",
+        "question": "Wer kümmert sich um dich, wenn du dich um alle anderen kümmerst?"
+      }
+    ]
+  },
+  "rauhnaechte": {
+    "season": 2026,
+    "seasonLabel": "2026/27",
+    "title": "Rauhnächte 2026/27",
+    "lead": "Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht eine Tarotkarte und nimm dir die Frage dazu mit. Deine Karten bleiben in diesem Browser gespeichert, ganz ohne Anmeldung.",
+    "nights": [
+      {
+        "night": 1,
+        "label": "24./25. Dezember",
+        "start": "2026-12-24",
+        "month": "Januar",
+        "question": "Was möchte ich im neuen Jahr beginnen?"
+      },
+      {
+        "night": 2,
+        "label": "25./26. Dezember",
+        "start": "2026-12-25",
+        "month": "Februar",
+        "question": "Was braucht in meinem Alltag mehr Geduld?"
+      },
+      {
+        "night": 3,
+        "label": "26./27. Dezember",
+        "start": "2026-12-26",
+        "month": "März",
+        "question": "Wo möchte ich mutiger sein?"
+      },
+      {
+        "night": 4,
+        "label": "27./28. Dezember",
+        "start": "2026-12-27",
+        "month": "April",
+        "question": "Was darf wachsen, wenn ich es in Ruhe lasse?"
+      },
+      {
+        "night": 5,
+        "label": "28./29. Dezember",
+        "start": "2026-12-28",
+        "month": "Mai",
+        "question": "Wen oder was möchte ich näher an mich heranlassen?"
+      },
+      {
+        "night": 6,
+        "label": "29./30. Dezember",
+        "start": "2026-12-29",
+        "month": "Juni",
+        "question": "Was gibt mir gerade die meiste Energie?"
+      },
+      {
+        "night": 7,
+        "label": "30./31. Dezember",
+        "start": "2026-12-30",
+        "month": "Juli",
+        "question": "Worauf freue ich mich wirklich?"
+      },
+      {
+        "night": 8,
+        "label": "31. Dezember/1. Januar",
+        "start": "2026-12-31",
+        "month": "August",
+        "question": "Was mache ich gut, ohne es zu bemerken?"
+      },
+      {
+        "night": 9,
+        "label": "1./2. Januar",
+        "start": "2027-01-01",
+        "month": "September",
+        "question": "Was möchte ich ordnen oder abschließen?"
+      },
+      {
+        "night": 10,
+        "label": "2./3. Januar",
+        "start": "2027-01-02",
+        "month": "Oktober",
+        "question": "Was möchte ich ernten, was liegen lassen?"
+      },
+      {
+        "night": 11,
+        "label": "3./4. Januar",
+        "start": "2027-01-03",
+        "month": "November",
+        "question": "Wovon möchte ich mich verabschieden?"
+      },
+      {
+        "night": 12,
+        "label": "4./5. Januar",
+        "start": "2027-01-04",
+        "month": "Dezember",
+        "question": "Wofür bin ich am Ende des Jahres dankbar?"
+      }
+    ],
+    "copy": {
+      "standsFor": "Steht für den {month}",
+      "night": "{n}. Nacht: {date}",
+      "draw": "Karte ziehen",
+      "reset": "Alle Karten zurücklegen"
+    },
+    "counts": [
+      {
+        "label": "Ab der Heiligen Nacht",
+        "first": "24./25. Dezember 2026",
+        "last": "4./5. Januar 2027",
+        "firstEvening": "Donnerstag",
+        "nights": 12,
+        "note": "So zählen wir auf dieser Seite: Die Heilige Nacht ist die erste der zwölf."
+      },
+      {
+        "label": "Ab dem ersten Weihnachtstag",
+        "first": "25./26. Dezember 2026",
+        "last": "5./6. Januar 2027",
+        "firstEvening": "Freitag",
+        "nights": 12,
+        "note": "Endet mit der Nacht vor dem Dreikönigstag. Viele Ratgeber und Kalender zählen so."
+      },
+      {
+        "label": "Ab der Thomasnacht",
+        "first": "20./21. Dezember 2026",
+        "last": "5./6. Januar 2027",
+        "firstEvening": "Sonntag",
+        "nights": 17,
+        "note": "Mehr als zwölf Nächte. In dieser Zählung gelten oft nur einige davon als die eigentlichen Rauhnächte."
+      }
+    ],
+    "guide": {
+      "start": {
+        "title": "Wann beginnen die Rauhnächte? 21., 24. oder 25. Dezember",
+        "lead": "Einen offiziellen Beginn gibt es nicht. Die meisten Anleitungen beginnen mit der Nacht vom 24. auf den 25. Dezember oder mit der vom 25. auf den 26. Dezember, manche schon mit der Thomasnacht um den 21. Dezember. Alle drei Zählungen sind verbreitet, keine ist die einzig richtige.",
+        "firstEvening": "Erster Abend",
+        "nights": "Nächte",
+        "from": "Erste Nacht",
+        "to": "Letzte Nacht",
+        "paragraphs": [
+          "Die Zahl zwölf kommt aus dem Kirchenjahr. Die zwölf Tage von Weihnachten bis zum Dreikönigstag am 6. Januar gelten seit dem frühen Mittelalter als zusammenhängende Festzeit; ein Konzil in Tours hat sie im Jahr 567 als solche bestätigt. Im Volksmund heißen sie bis heute oft „die Zwölften“.",
+          "Der Unterschied zwischen dem 24. und dem 25. Dezember entsteht beim Zählen. Im kirchlichen Kalender beginnt ein hoher Festtag schon am Vorabend, die Heilige Nacht gehört also zum Weihnachtstag. Wer sie als erste Rauhnacht nimmt, kommt nach zwölf Nächten bei der Nacht vom 4. auf den 5. Januar an. Wer erst mit der Nacht nach dem ersten Weihnachtstag beginnt, endet mit der Nacht vor Dreikönig. Beide Male sind es zwölf Nächte, nur um einen Abend verschoben.",
+          "Die Thomasnacht vom 20. auf den 21. Dezember liegt um die Wintersonnenwende, in der Zeit der längsten Nächte des Jahres. In manchen Gegenden gilt sie als erste Rauhnacht, in anderen zählt sie nicht dazu. Als besonders wichtig nennen viele Quellen vier Nächte: die Thomasnacht, die Heilige Nacht, die Silvesternacht und die Nacht vor Dreikönig.",
+          "Für dich heißt das: Nimm die Zählung, die dir vertraut ist oder nach der deine Anleitung aufgebaut ist. Die zwölf Karten oben folgen der Zählung ab der Heiligen Nacht. Zählst du lieber ab dem 25. Dezember, ziehst du jede Karte einfach einen Abend später."
+        ]
+      },
+      "wishes": {
+        "title": "Das Ritual der 13 Wünsche: Anleitung",
+        "lead": "Das Ritual der dreizehn Wünsche ist heute der bekannteste Brauch rund um die Rauhnächte. Alt ist es nicht: Einen historischen Beleg gibt es nicht, es hat sich vor allem in den letzten Jahrzehnten über Bücher, Kurse und das Internet verbreitet. Als Übung zum Jahreswechsel kann es trotzdem gut tun.",
+        "needTitle": "Was du brauchst",
+        "need": [
+          "dreizehn gleich große Zettel und einen Stift",
+          "einen Umschlag, eine Schachtel oder eine Schale für die Zettel",
+          "eine feuerfeste Schale und Streichhölzer, wenn du die Zettel verbrennen willst"
+        ],
+        "stepsTitle": "Schritt für Schritt",
+        "steps": [
+          "Vor der ersten Nacht schreibst du dreizehn Wünsche für das neue Jahr auf, jeden auf einen eigenen Zettel. Formuliere sie so, als wären sie schon wahr, und so, dass sie dich selbst betreffen: „Ich nehme mir jede Woche einen Abend nur für mich“ statt „Mein Chef soll netter sein“.",
+          "Falte alle Zettel gleich, sodass du sie nicht mehr unterscheiden kannst, und leg sie in den Umschlag oder die Schale.",
+          "In jeder der zwölf Nächte ziehst du einen Zettel, ohne ihn zu lesen, und verbrennst ihn. Die Idee dahinter: Diesen Wunsch gibst du ab und trägst ihn nicht länger selbst mit dir herum.",
+          "Wenn du magst, ziehst du danach die Tarotkarte der Nacht oben auf dieser Seite und schreibst einen Satz dazu auf.",
+          "Nach der zwölften Nacht bleibt ein Zettel übrig. Den öffnest du und liest ihn: Um diesen Wunsch kümmerst du dich im neuen Jahr selbst."
+        ],
+        "troubleTitle": "Wenn etwas dazwischenkommt",
+        "trouble": [
+          "Eine Nacht verpasst? Verbrenn am nächsten Abend zwei Zettel. Es geht ums Loslassen, nicht um Pünktlichkeit.",
+          "Kein offenes Feuer möglich? Zerreiß den Zettel oder lös ihn in einem Glas Wasser auf. Wenn du verbrennst: feuerfeste Unterlage, Fenster auf, nie unbeaufsichtigt, Kinder und Haustiere fern.",
+          "Dir fallen keine dreizehn Wünsche ein? Dann schreib auf, was du dir für einzelne Bereiche wünschst: Gesundheit, Arbeit, Beziehungen, Zuhause, Zeit für dich."
+        ],
+        "honestTitle": "Was das Ritual kann und was nicht",
+        "honest": "Das Ritual bringt dich dazu, deine Wünsche aufzuschreiben, und am Ende bleibt einer übrig, für den du selbst Verantwortung übernimmst. Darin liegt sein Wert. Dass verbrannte Wünsche sich von selbst erfüllen, ist eine schöne Vorstellung, aber keine belegbare Wirkung. Wünsche, die dir wirklich wichtig sind, solltest du deshalb nicht nur dem Feuer überlassen.",
+        "printTitle": "Wunschzettel zum Ausdrucken",
+        "printIntro": "Die Vorlage passt auf eine A4-Seite. Druck sie aus, schreib deine Wünsche in die Zeilen und schneide sie entlang der Linien auseinander.",
+        "sheetTitle": "Meine 13 Wünsche für 2027",
+        "sheetNote": "Ausschneiden, gleich falten, mischen. In jeder Rauhnacht einen Zettel ungelesen verbrennen. Den letzten liest du am Ende selbst."
+      },
+      "switzerland": {
+        "title": "Rauhnächte in der Schweiz",
+        "paragraphs": [
+          "Die Daten sind in der Schweiz dieselben wie in Deutschland und Österreich, die zwölf Nächte oben gelten also unverändert. Das Wort Rauhnächte selbst ist vor allem aus Bayern und Österreich bekannt. In der Schweiz hat die Zeit zwischen den Jahren eigene Bräuche, die oft mit den Rauhnächten in einen Topf geworfen werden, aber ihre eigene Geschichte haben.",
+          "Der bekannteste ist das Silvesterchlausen in Appenzell Ausserrhoden. Gruppen von Chläusen, die Schuppel, ziehen mit Schellen von Hof zu Hof und singen Zäuerli. Gefeiert wird zweimal: am 31. Dezember und am 13. Januar, dem alten Silvester nach dem julianischen Kalender. Dass der Brauch auf vorchristliche Winterrituale zurückgeht, liest man häufig; belegt ist das nicht.",
+          "Der 2. Januar, der Berchtoldstag, ist in vielen Kantonen ein Feiertag. Er fällt mitten in die Rauhnächte und ist ein guter, ruhiger Tag, um die Karten und Notizen der ersten Nächte noch einmal anzusehen."
+        ]
+      },
+      "faqTitle": "Häufige Fragen",
+      "faq": [
+        {
+          "question": "Muss ich jede Nacht eine Karte ziehen?",
+          "answer": "Nein. Du kannst alle zwölf Karten an einem Abend ziehen oder eine verpasste Nacht nachholen. Die Karten bleiben in deinem Browser gespeichert, bis du sie zurücklegst."
+        },
+        {
+          "question": "Darf man in den Rauhnächten Wäsche waschen?",
+          "answer": "Nach altem Volksglauben sollte zwischen den Jahren keine weiße Wäsche draußen hängen: Die Wilde Jagd könne sich darin verfangen oder sie mitnehmen und später als Leichentuch zurückbringen. Das ist Aberglaube. Waschen kannst du ganz normal; wer den Brauch mag, lässt die Wäscheleine draußen ein paar Tage leer."
+        },
+        {
+          "question": "Kann ich die Rauhnächte auch mit meinen eigenen Tarotkarten machen?",
+          "answer": "Ja. Misch dein Deck jeden Abend, zieh eine Karte und leg sie beiseite, damit sie nicht noch einmal kommt. So machen wir es auch hier: Alle zwölf Karten stammen aus demselben Deck, keine kann doppelt fallen."
+        },
+        {
+          "question": "Was ist der Unterschied zur Neujahrslegung?",
+          "answer": "Bei den Rauhnächten ziehst du zwölf Karten über zwölf Abende, jede mit einer eigenen Frage. Die Neujahrslegung legst du an einem einzigen Abend, etwa an Silvester: zwölf Monatskarten im Kreis und auf Wunsch eine Karte als Motto des Jahres."
+        }
+      ],
+      "newYear": {
+        "title": "Lieber alles an einem Abend?",
+        "text": "Die Neujahrslegung zeigt dir zwölf Monatskarten und ein Motto für das ganze Jahr, gelegt in einer Sitzung.",
+        "link": "Zur Tarot-Neujahrslegung"
+      }
+    },
+    "explainer": [
+      {
+        "type": "paragraph",
+        "text": "Die Rauhnächte sind die Nächte um den Jahreswechsel, die im Volksglauben als besondere Schwellenzeit galten. Heute nutzen viele sie für einen Rückblick auf das alte und einen Ausblick auf das neue Jahr. Auf dieser Seite findest du dafür zwölf Karten und zwölf Fragen, und unten steht, was über den Brauch tatsächlich bekannt ist und was eher moderne Praxis ist."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Woher kommt der Name?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Herkunft des Wortes ist umstritten. Eine Erklärung führt es auf das mittelhochdeutsche Wort für „haarig“ zurück und deutet es als Anspielung auf pelzverkleidete Gestalten. Eine andere verbindet es mit dem Ausräuchern von Haus und Stall, das für diese Tage bereits aus dem 16. Jahrhundert überliefert ist. Darum liest du auch beide Schreibweisen, Rauhnacht und Raunacht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oft wird erklärt, die Zeit stamme aus der Differenz zwischen Mondjahr und Sonnenjahr: Zwölf Mondmonate ergeben rund 354 Tage, das Sonnenjahr hat 365. Die fehlenden elf bis zwölf Tage standen demnach als „tote Tage“ außerhalb der Zeit. Das gilt als wahrscheinliche Herkunft, sicher belegt ist es nicht. Auch vorchristliche Ursprünge werden oft behauptet, die meisten Belege stammen jedoch aus christlicher Zeit."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Überlieferte Bräuche und neuere Rituale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zu den überlieferten Bräuchen gehören das Räuchern, das Orakeln zum Jahreswechsel und Sagen wie die von der Wilden Jagd. Dass manche in diesen Tagen keine Wäsche aufhängen, kennst du vielleicht noch von den Großeltern."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vieles, was heute unter dem Stichwort Rauhnächte kursiert, ist dagegen jünger oder in seinem Alter kaum zu belegen. Dazu gehört auch die Zuordnung je einer Nacht zu einem Monat des neuen Jahres, die wir hier verwenden, und das beliebte Ritual mit dreizehn Wunschzetteln, zu dem du weiter unten eine Anleitung findest. Das macht sie nicht wertlos, nur solltest du sie nicht für uralte Überlieferung halten. Tarotkarten gehörten nicht zum alten Brauch, sie sind eine moderne Ergänzung."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "So nutzt du die zwölf Karten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zieh jeden Abend eine Karte oder alle zwölf auf einmal, wenn dir das besser passt. Dann hilft ein einfacher Ablauf:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Lies die Frage der Nacht und schreib deine erste Antwort auf, bevor du die Karte ansiehst.",
+          "Zieh die Karte und schau sie dir in Ruhe an: Was fällt dir zuerst auf?",
+          "Lies im Tarot-Lexikon nach, was die Karte traditionell bedeutet, und vergleiche es mit deiner Antwort.",
+          "Notiere einen Satz für den jeweiligen Monat und lies ihn beim Monatswechsel noch einmal."
+        ],
+        "links": [
+          {
+            "text": "Tarot-Lexikon",
+            "url": "https://4mytarot.com/de/lexikon/",
+            "app": {
+              "screen": "lexicon"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Kein Datum im Kalender entscheidet, was du im kommenden Jahr erlebst. Die Karten sagen nichts über die Zukunft voraus; sie geben dir einen Anlass, über deine Fragen nachzudenken. Bei wichtigen Entscheidungen, etwa zu Gesundheit oder Geld, ersetzen sie keinen fachlichen Rat."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Passt auch dazu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn dir eine Karte für das ganze Jahr lieber ist, berechne deine Tarot-Jahreskarte. Willst du alle zwölf Monate an einem Abend legen, etwa an Silvester, nimm die Tarot-Neujahrslegung. Für den Alltag danach gibt es die Tageskarte, und für eine konkrete Frage eignet sich eine Legung zu deinem Thema.",
+        "links": [
+          {
+            "text": "Tarot-Jahreskarte",
+            "url": "https://4mytarot.com/de/tarot-jahreskarte/",
+            "app": {
+              "screen": "yearCard"
+            }
+          },
+          {
+            "text": "Tarot-Neujahrslegung",
+            "url": "https://4mytarot.com/de/legesysteme/neujahrslegung/",
+            "app": {
+              "screen": "spread",
+              "id": "newYear"
+            }
+          },
+          {
+            "text": "Tageskarte",
+            "url": "https://4mytarot.com/de/tageskarte/",
+            "app": {
+              "screen": "dailyCard"
+            }
+          },
+          {
+            "text": "Legung zu deinem Thema",
+            "url": "https://4mytarot.com/de/legung/",
+            "app": {
+              "screen": "reading"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

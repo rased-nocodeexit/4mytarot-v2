@@ -74,12 +74,14 @@ describe('oauth', () => {
     vi.stubEnv('APPLE_KEY_ID', 'KEY')
     vi.stubEnv('APPLE_PRIVATE_KEY', privateKey.export({ type: 'pkcs8', format: 'pem' }).toString())
     const fetchMock = vi.fn().mockResolvedValue(
-      Response.json({ id_token: jwt({ iss: 'https://appleid.apple.com', aud: 'com.4mytarot.web', exp: Date.now() / 1000 + 60, nonce: 'n1', sub: 'apple-1', email: 'x@privaterelay.appleid.com', email_verified: 'true' }) }),
+      Response.json({ id_token: jwt({ iss: 'https://appleid.apple.com', aud: 'com.4mytarot.web', exp: Date.now() / 1000 + 60, nonce: 'n1', sub: 'apple-1', email: 'x@privaterelay.appleid.com', email_verified: 'true' }), refresh_token: 'apple-refresh' }),
     )
     vi.stubGlobal('fetch', fetchMock)
     const profile = await exchangeCode({ ...state, provider: 'apple' }, 'code', JSON.stringify({ name: { firstName: 'Lena', lastName: 'H' } }))
     expect(profile.name).toBe('Lena H')
     expect(profile.emailVerified).toBe(true)
+    // Kept to revoke it when the account is deleted (appleTokens.ts).
+    expect(profile.appleRefreshToken).toBe('apple-refresh')
     const secret = (fetchMock.mock.calls[0][1].body as URLSearchParams).get('client_secret')!
     const [h, p, sig] = secret.split('.')
     const ok = createVerify('sha256').update(`${h}.${p}`).verify({ key: publicKey, dsaEncoding: 'ieee-p1363' }, Buffer.from(sig, 'base64url'))

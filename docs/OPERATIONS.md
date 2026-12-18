@@ -146,9 +146,10 @@ Writes are recorded under `--by=<admin email>`, else the first admin, else "main
 
 | `TRUSTED_IP_HEADER` | rate limits, visitor statistics | leave empty behind Coolify's proxy (Traefik or Caddy) or nginx: the last `x-forwarded-for` entry is used. Set it only when another header carries the client IP (`cf-connecting-ip` behind Cloudflare, `x-real-ip`) |
 | `GOOGLE_IOS_CLIENT_ID`, `GOOGLE_ANDROID_CLIENT_ID` | app sign-in with Google (`/api/app/v1/auth/native`) | OAuth client ids of the iOS / Android app; `GOOGLE_CLIENT_ID` is accepted as audience too. None set = native Google sign-in answers 404 |
-| `APPLE_BUNDLE_ID` | app sign-in with Apple | the iOS bundle id (audience of native Apple ID tokens); `APPLE_CLIENT_ID` is accepted too |
+| `APPLE_BUNDLE_ID` | app sign-in with Apple | the iOS bundle id (audience of native Apple ID tokens); `APPLE_CLIENT_ID` is accepted too. Token revocation on account deletion (App Review 5.1.1(v)) also needs `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (a key with Sign in with Apple enabled for the App ID) and `SETTINGS_ENCRYPTION_KEY` (refresh tokens are stored encrypted in `appleTokens`) |
 | `REVENUECAT_WEBHOOK_SECRET` | `/api/app/v1/billing/revenuecat` | the exact Authorization header value set in RevenueCat → Integrations → Webhooks (e.g. `Bearer <long random>`); unset = endpoint answers 404 |
 | `REVENUECAT_PRODUCT_TIERS` | RevenueCat webhook | optional `id=monthly,id=yearly` for store products beyond the built-in `premium_monthly` / `premium_yearly` |
+| `REVENUECAT_SECRET_API_KEY` | account deletion | optional RevenueCat v1 secret key (`sk_…`): the account's RevenueCat customer is deleted with the account (best effort); unset = skipped |
 | `EXPO_ACCESS_TOKEN` | `send-daily-card-push` | optional; only when enhanced push security is on for the Expo project |
 | `ADMIN_MFA_OPTIONAL` | admin | leave unset in production: admins must enrol two-factor authentication before anything but the security page works. `1` only for local e2e runs with throwaway admins |
 

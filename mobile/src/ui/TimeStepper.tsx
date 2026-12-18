@@ -1,8 +1,11 @@
-import { Ionicons } from '@expo/vector-icons';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
+import { haptics } from '@/lib/haptics';
+
+import { Icon } from './Icon';
 import { AppText } from './Text';
-import { colors, fonts, HIT, radius, space } from './theme';
+import { makeStyles } from './ThemeProvider';
+import { fonts, HIT, radius, space } from './theme';
 
 const STEP = 15;
 
@@ -23,6 +26,7 @@ export function TimeStepper({
   laterLabel: string;
   onChange: (deltaMinutes: number) => void;
 }) {
+  const styles = useStyles();
   return (
     <View
       style={styles.row}
@@ -41,30 +45,34 @@ export function TimeStepper({
 }
 
 function StepButton({ icon, label, onPress }: { icon: 'add' | 'remove'; label: string; onPress: () => void }) {
+  const styles = useStyles();
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
-      onPress={onPress}
+      onPress={() => {
+        haptics.select();
+        onPress();
+      }}
       style={({ pressed }) => [styles.step, pressed && styles.pressed]}
     >
-      <Ionicons name={icon} size={24} color={colors.accent} />
+      <Icon name={icon} size={24} />
     </Pressable>
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.xl, paddingVertical: space.md },
-  time: { fontFamily: fonts.display, fontSize: 48, lineHeight: 56, minWidth: 140, textAlign: 'center', color: colors.ink },
+  time: { fontFamily: fonts.display, fontSize: 48, lineHeight: 56, minWidth: 140, textAlign: 'center', color: c.ink, fontVariant: ['tabular-nums'] },
   step: {
     width: HIT + 8,
     height: HIT + 8,
     borderRadius: radius.pill,
     borderWidth: 1,
-    borderColor: colors.lineStrong,
-    backgroundColor: colors.accentSoft,
+    borderColor: c.lineStrong,
+    backgroundColor: c.accentSoft,
     alignItems: 'center',
     justifyContent: 'center',
   },
   pressed: { opacity: 0.75 },
-});
+}));

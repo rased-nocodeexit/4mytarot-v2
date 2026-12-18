@@ -93,6 +93,7 @@ export const tr = {
   'footer.legal': 'Yasal',
   'footer.imprint': 'Yasal Bilgi',
   'footer.privacy': 'Gizlilik',
+  'footer.accountDeletion': 'Hesap Silme',
   'footer.terms': 'Koşullar',
   'footer.disclaimer': 'Sorumluluk Reddi',
   'footer.adsDisclaimer': 'Reklam Bildirimi',

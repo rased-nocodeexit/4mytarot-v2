@@ -30,6 +30,29 @@ describe('matchLegacySlug', () => {
     expect(matchLegacySlug('tr', 'gue', tr, LEX)).toBe('guc-tarot-lexikon')
   })
 
+  it('maps the 13 lexicon URLs from the Search Console 404 report (18 Dec 2026)', () => {
+    const cases: ['fr' | 'tr', string, string][] = [
+      ['fr', 'quatre-d-p-es', 'quatre-d-epees-tarot-lexikon'],
+      ['fr', 'deux-de-pentacles', 'deux-de-deniers-tarot-lexikon'],
+      ['fr', 'page-de-coupes', 'valet-de-coupes-tarot-lexikon'],
+      ['fr', 'cinq-d-p-es', 'cinq-d-epees-tarot-lexikon'],
+      ['fr', 'sept-d-p-es', 'sept-d-epees-tarot-lexikon'],
+      ['fr', 'la-tour', 'la-maison-dieu-tarot-lexikon'],
+      ['fr', 'page-de-pentacles', 'valet-de-deniers-tarot-lexikon'],
+      ['fr', 'le-pape', 'le-hierophante-tarot-lexikon'],
+      ['fr', 'neuf-d-p-es', 'neuf-d-epees-tarot-lexikon'],
+      ['tr', 't-ls-mlar-n-alt-s', 't-ls-mlar-alt-l-s-tarot-lexikon'],
+      ['tr', 't-ls-mlar-n-prensi', 't-ls-mlar-usag-tarot-lexikon'],
+      ['tr', 'k-l-lar-n-be-lisi', 'k-l-clar-beslisi-tarot-lexikon'],
+      ['tr', 'asalar-n-onlusu', 'degnekler-onlusu-tarot-lexikon'],
+    ]
+    const lexicon = { fr: new Set(cases.filter((c) => c[0] === 'fr').map((c) => c[2])), tr: new Set(cases.filter((c) => c[0] === 'tr').map((c) => c[2])) }
+    for (const [lang, old, target] of cases) expect(matchLegacySlug(lang, old, lexicon[lang], LEX), old).toBe(target)
+    // Only when the target page exists; never across languages.
+    expect(matchLegacySlug('fr', 'la-tour', new Set(['la-tour-tarot-lexikon']), LEX)).toBe('la-tour-tarot-lexikon')
+    expect(matchLegacySlug('de', 'le-pape', lexicon.fr, LEX)).toBeNull()
+  })
+
   it('refuses unknown, ambiguous or too short slugs', () => {
     expect(matchLegacySlug('de', 'nope-xyz', de, LEX)).toBeNull()
     expect(matchLegacySlug('tr', 'a', tr, LEX)).toBeNull()

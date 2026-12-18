@@ -1,8 +1,9 @@
 import { timingSafeEqual } from 'node:crypto'
 import { cookies } from 'next/headers'
-import { NextResponse, type NextRequest } from 'next/server'
+import { after, NextResponse, type NextRequest } from 'next/server'
 import { href } from '@/routes/registry'
 import { absoluteUrl } from '@/seo/site'
+import { storeAppleRefreshToken } from '@/server/auth/appleTokens'
 import { exchangeCode, isProvider, OAUTH_COOKIE, OAuthError, providerEnabled, upsertOAuthUser, type OAuthState } from '@/server/auth/oauth'
 import { readText } from '@/server/http'
 import { createSession } from '@/server/auth/session'
@@ -43,6 +44,11 @@ async function handle(request: NextRequest, provider: string, params: URLSearchP
     const profile = await exchangeCode(saved, code, params.get('user'))
     const user = await upsertOAuthUser(provider, profile, locale)
     if (user.isBlocked) return fail('blocked')
+    // Kept (encrypted) only to revoke it when the account is deleted; never delays the sign-in.
+    const appleRefreshToken = profile.appleRefreshToken
+    if (provider === 'apple' && appleRefreshToken) {
+      after(() => storeAppleRefreshToken(user._id, process.env.APPLE_CLIENT_ID!, appleRefreshToken).catch((e) => console.warn('[oauth] apple token not stored', e)))
+    }
     await createSession(user._id)
     return NextResponse.redirect(absoluteUrl(saved.next ?? href(locale, { key: 'home' })), 303)
   } catch (error) {

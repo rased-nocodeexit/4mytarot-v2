@@ -2,7 +2,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import { bundledContent } from '@/content/bundled';
 import { CARD_IMAGE_KEYS } from '@/content/cardImages';
-import { isKnownLayout, positionId } from '@/content/positions';
 import { initialContent, loadContent, pickContent, validateContent } from '@/content/store';
 import { LANGS, type AppContent } from '@/content/types';
 
@@ -24,8 +23,10 @@ describe('content snapshot', () => {
     expect(c.spreads.length).toBeGreaterThan(0);
     expect(c.spreads.filter((s) => s.access === 'free').length).toBeGreaterThan(0);
     for (const s of c.spreads) {
-      expect(isKnownLayout(s.id)).toBe(true);
-      s.positions.forEach((p, i) => expect(positionId(s.id, i, p.id)).not.toMatch(/^pos\d/));
+      // Position ids (the API's) are unique per spread and never empty.
+      const ids = s.positions.map((p) => p.id);
+      expect(ids.every((id) => typeof id === 'string' && id.length > 0)).toBe(true);
+      expect(new Set(ids).size).toBe(ids.length);
     }
   });
 
@@ -36,6 +37,9 @@ describe('content snapshot', () => {
     expect(validateContent({ ...de, cards: de.cards.slice(1) }, 'de')).toBeNull();
     expect(validateContent({ ...de, schema: 99 }, 'de')).toBeNull();
     expect(validateContent({ ...de, version: '' }, 'de')).toBeNull();
+    // A snapshot from before position ids (an older download) is not used.
+    const noIds = { ...de, spreads: de.spreads.map((s) => ({ ...s, positions: s.positions.map(({ label, description }) => ({ label, description })) })) };
+    expect(validateContent(noIds, 'de')).toBeNull();
   });
 
   it('uses a stored copy only on top of the same bundle', () => {

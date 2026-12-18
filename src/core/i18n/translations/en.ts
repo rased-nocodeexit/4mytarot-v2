@@ -93,6 +93,7 @@ export const en = {
   'footer.legal': 'Legal',
   'footer.imprint': 'Legal Notice',
   'footer.privacy': 'Privacy Policy',
+  'footer.accountDeletion': 'Delete Account',
   'footer.terms': 'Terms',
   'footer.disclaimer': 'Disclaimer',
   'footer.adsDisclaimer': 'Advertising Notice',

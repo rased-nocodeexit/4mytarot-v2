@@ -337,6 +337,7 @@ export function buildSiteMapSections({ locale, t, lexicon, articles, cardName, g
         route({ key: 'partner' }, t('nav.partner')),
         route({ key: 'imprint' }, t('footer.imprint')),
         route({ key: 'privacy' }, t('footer.privacy')),
+        route({ key: 'accountDeletion' }, t('footer.accountDeletion')),
         route({ key: 'terms' }, t('footer.terms')),
         route({ key: 'affiliateTerms' }, `${t('nav.partner')} – ${t('footer.terms')}`),
         route({ key: 'disclaimer' }, t('footer.disclaimer')),

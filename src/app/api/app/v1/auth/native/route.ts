@@ -1,6 +1,8 @@
+import { after } from 'next/server'
 import { z } from 'zod'
 import { LOCALES } from '@/routes/locales'
 import { appError, appSignedIn } from '@/server/auth/appAuth'
+import { rememberAppleAuthorization } from '@/server/auth/appleTokens'
 import { errorResponse } from '@/server/auth/guards'
 import { IdTokenError, nativeAudiences, profileFromClaims, verifyIdToken } from '@/server/auth/idToken'
 import { OAuthError, findOrCreateOAuthUser } from '@/server/auth/oauth'
@@ -16,6 +18,8 @@ const Body = z.object({
   /** Apple sends the name only to the app, only on the first sign-in. */
   fullName: z.object({ given: Name, family: Name }).nullish(),
   locale: z.enum(LOCALES),
+  /** Apple only: the sheet's authorizationCode, exchanged for a refresh token that is revoked on account deletion. */
+  authorizationCode: z.string().min(1).max(2048).nullish(),
 })
 
 /**
@@ -49,6 +53,14 @@ export async function POST(request: Request) {
       throw error
     }
     if (result.user.isBlocked) return appError(403, 'blocked')
+    // Apple: keep a refresh token (encrypted) so it can be revoked when the account is deleted.
+    // Exchanged after the answer is sent; a failure never affects the sign-in.
+    const code = body.authorizationCode
+    if (body.provider === 'apple' && code) {
+      const clientId = typeof claims.aud === 'string' && audiences.includes(claims.aud) ? claims.aud : audiences[0]
+      const userId = result.user._id
+      after(() => rememberAppleAuthorization(userId, code, clientId))
+    }
     return appSignedIn(result.user, { created: result.created })
   } catch (error) {
     return errorResponse(error)

@@ -27,35 +27,126 @@ Expo Go is enough for most screens. Apple / Google sign-in and push need a devel
 ```bash
 npm run typecheck   # tsc --noEmit
 npm run lint        # expo lint
-npm test            # jest-expo: daily card, draw, content, API client, i18n, journal
+npm test            # jest-expo: daily card, draw, content, API client, i18n, journal sync, premium rules, paywall,
+                    # reading flow + result gating, For you gating, compatibility, Rauhnaechte, life path, share payloads, library
 npx expo-doctor
 npx expo export --platform android   # / ios / web: bundles without a device
 ```
 
 ## Build and release (EAS)
 
-1. `npx eas-cli@latest login`, then `npx eas-cli init` (creates the EAS project; set its id as
-   `EAS_PROJECT_ID`, push tokens need it).
-2. `npx eas-cli build --platform ios|android --profile production` (add an `eas.json` with the
-   profiles first: `npx eas-cli build:configure`).
-3. `npx eas-cli submit`. Store listings, screenshots and privacy labels are not prepared yet.
+`eas.json` has three build profiles:
+
+| Profile | What it is | Distribution | EAS environment / update channel |
+|---|---|---|---|
+| `development` | dev client (`expo-dev-client`) for a real device: Apple / Google sign-in, purchases, push | internal (ad hoc / APK) | `development` |
+| `development-simulator` | the same for the iOS simulator | internal | `development` |
+| `preview` | release build for testers (TestFlight-free ad hoc on iOS, APK on Android) | internal | `preview` |
+| `production` | store build (AAB / IPA); build numbers are kept by EAS (`appVersionSource: remote`, `autoIncrement`) | store | `production` |
+
+Values come from **EAS environment variables** (each profile names its `environment`), never
+from files in the repository. Everything prefixed `EXPO_PUBLIC_` ends up in the app bundle;
+only public identifiers belong there (RevenueCat public SDK keys and OAuth client ids are public).
+
+**Over-the-air updates.** `expo-updates` is included with `runtimeVersion: { policy: 'appVersion' }`:
+an update published with `eas update` reaches only builds of the same `version` (1.0.0), so a JS
+or text fix ships in minutes, while anything native (new library, permission, SDK upgrade) needs
+a new store build with a new `version` in `app.config.ts`. Updates are switched on only when
+`EAS_PROJECT_ID` is set (until then the app runs the bundle it was built with). We chose
+`appVersion` over `fingerprint` because it is predictable for a small team and works the same
+on Windows; remember to bump `version` with every native change.
+
+### First iOS and Android build and submission (exact sequence)
+
+Needs: the client's Apple Developer account (App Store Connect app record) and Google Play
+Console account, and access to the Expo account that will own the project. Run everything in
+`mobile/`.
+
+```bash
+# 0. once: tools and login (Expo account of the client or the agency)
+npx eas-cli@latest login
+
+# 1. create the EAS project and note its id (it is printed and stored on expo.dev)
+npx eas-cli@latest init --non-interactive --force   # or interactively: npx eas-cli@latest init
+#    → add it as EAS_PROJECT_ID to all three environments (step 2)
+
+# 2. environment variables (repeat per environment: development, preview, production)
+npx eas-cli@latest env:create --environment production --name EAS_PROJECT_ID --value <project-id> --visibility plaintext
+npx eas-cli@latest env:create --environment production --name APP_BUNDLE_ID --value com.fourmytarot.app --visibility plaintext   # TODO(client): final id
+npx eas-cli@latest env:create --environment production --name EXPO_PUBLIC_REVENUECAT_IOS_KEY --value appl_xxx --visibility plaintext
+npx eas-cli@latest env:create --environment production --name EXPO_PUBLIC_REVENUECAT_ANDROID_KEY --value goog_xxx --visibility plaintext
+npx eas-cli@latest env:create --environment production --name EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID --value <web>.apps.googleusercontent.com --visibility plaintext
+npx eas-cli@latest env:create --environment production --name EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID --value <ios>.apps.googleusercontent.com --visibility plaintext
+npx eas-cli@latest env:create --environment production --name EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID --value <android>.apps.googleusercontent.com --visibility plaintext
+npx eas-cli@latest env:list --environment production   # check
+
+# 3. credentials: let EAS create and keep them (distribution certificate, provisioning
+#    profile, push key on iOS; upload keystore on Android). Sign in with the client's Apple ID
+#    when asked. Then copy the Android SHA-1 (eas credentials → Android → Keystore) into the
+#    Google Cloud Android OAuth client, and the Play App Signing SHA-1 after the first upload.
+npx eas-cli@latest credentials --platform ios
+npx eas-cli@latest credentials --platform android
+
+# 4. a development build on a phone first (sign-in, purchases with sandbox testers, push)
+npx eas-cli@latest build --profile development --platform all
+npx expo start --dev-client
+
+# 5. store builds
+npx eas-cli@latest build --profile production --platform ios
+npx eas-cli@latest build --profile production --platform android
+
+# 6. submission
+npx eas-cli@latest submit --profile production --platform ios --latest       # asks for the App Store Connect app (ascAppId) the first time → TestFlight
+npx eas-cli@latest submit --profile production --platform android --latest   # Play "internal" track as a draft (eas.json); the very first
+#    Android upload must be done once by hand in the Play Console (create the app, upload the AAB from step 5),
+#    and EAS needs a Google service account key: eas credentials → Android → Google Service Account
+```
+
+Then in the stores (texts, privacy answers, review notes: `docs/app/store/`):
+
+- **App Store Connect:** in-app purchase subscriptions `premium_monthly`, `premium_yearly` in one
+  subscription group; listing, screenshots, App Privacy, age rating, review notes with the demo
+  account; submit the TestFlight build for review.
+- **Play Console:** subscriptions with the same ids, store listing, Data safety, content rating
+  (IARC), target audience 18+, the account deletion URL, app access (demo account); promote
+  internal → closed testing (new personal developer accounts need 12 testers for 14 days) → production.
+- **RevenueCat:** project with both apps (App Store Connect shared secret / in-app purchase key,
+  Play service account), entitlement `premium` with both products, an offering marked current
+  with monthly and annual packages; webhook to `https://4mytarot.com/api/app/v1/billing/revenuecat`
+  with `REVENUECAT_WEBHOOK_SECRET` (server env, docs/app/API.md).
+- **Server env:** `GOOGLE_IOS_CLIENT_ID`, `GOOGLE_ANDROID_CLIENT_ID`, `APPLE_BUNDLE_ID` (= the
+  bundle id), `REVENUECAT_WEBHOOK_SECRET`; `npm run db:indexes` after deploying.
+
+Later releases: bump `version` for native changes and run steps 5–6; for JS/text fixes on the
+same version: `npx eas-cli@latest update --channel production --message "…"`.
 
 ## Environment
 
-Read at build time by `app.config.ts` (nothing secret; the file ships with the repository):
+Read by `app.config.ts` at build time (EAS environment variables, or a local `.env` for
+`npx expo start`). Nothing secret: the file ships with the repository.
 
 | Variable | Purpose | Default |
 |---|---|---|
 | `EXPO_PUBLIC_API_BASE` | Website / API origin | `https://4mytarot.com` |
-| `EAS_PROJECT_ID` | EAS project, needed for Expo push tokens | unset: server push off, local reminder only |
-| `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` | Google sign-in (server client id); shows the Google button | unset: hidden |
-| `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID` | Google sign-in on iOS | unset |
-| `EXPO_PUBLIC_GOOGLE_IOS_URL_SCHEME` | adds the Google config plugin (`com.googleusercontent.apps.…`) | unset: plugin off |
+| `APP_BUNDLE_ID` | iOS bundle id (and Android package unless `APP_ANDROID_PACKAGE`) | `com.fourmytarot.app` (placeholder) |
+| `APP_ANDROID_PACKAGE` | Android package name | = `APP_BUNDLE_ID` |
+| `EAS_PROJECT_ID` | EAS project: push tokens, builds, OTA updates | unset: server push and updates off, local reminder only |
+| `EXPO_OWNER` | Expo account that owns the project | unset |
+| `EXPO_PUBLIC_REVENUECAT_IOS_KEY` / `EXPO_PUBLIC_REVENUECAT_ANDROID_KEY` | RevenueCat public SDK key per platform: turns in-app purchases on (paywall, "Discover Premium") | unset: purchases off, locked spreads show "coming soon" |
+| `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` | Google sign-in: server audience (`GOOGLE_CLIENT_ID` of the website) | unset: Google hidden |
+| `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID` | Google sign-in on iOS (also gives the config plugin's URL scheme) | unset: hidden on iOS |
+| `EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID` | Google sign-in on Android (the OAuth client registered with package + SHA-1; only checked for presence) | unset: hidden on Android |
+| `EXPO_PUBLIC_GOOGLE_IOS_URL_SCHEME` | explicit `com.googleusercontent.apps.…` scheme (normally derived) | derived |
+| `EXPO_PUBLIC_PAYWALL_PREVIEW` | `1`: web preview only, paywall with a made-up offering (screenshots); ignored on iOS / Android | unset |
+
+Google sign-in is shown on a platform only when the web client id **and** that platform's
+client id are set. Apple sign-in is always offered on iOS (rule 4.8).
 
 ## How it is put together
 
-- `src/app/` routes (expo-router): onboarding, tabs (today, draw, spreads, journal, settings),
-  `draw/[spread]` (the ritual), `reading/[id]`, `account/*`, `daily-card` (deep link).
+- `src/app/` routes (expo-router): onboarding, tabs (today, draw, foryou, explore, journal),
+  `reading/new` (the reading wizard), `draw/[spread]` (the ritual and result), `reading/[id]`,
+  `settings/*`, `account/*` and the screens listed under milestone 4 below.
 - `src/content/` the card and spread texts. `assets/content/<lang>.json` is the offline
   snapshot written by `npm run app:content` in the repository root (same shape as
   `GET /api/app/v1/content/[lang]`); the app shows it at once and swaps in a newer server copy
@@ -65,40 +156,150 @@ Read at build time by `app.config.ts` (nothing secret; the file ships with the r
   replace those files or that module.
 - `src/api/` typed client (bearer token in expo-secure-store, timeouts, offline detection,
   error codes → `errors.*` texts). Contract: `docs/app/API.md` (server branch).
-- `src/i18n/strings/<lang>.ts` all UI texts; English defines the shape, TypeScript and
-  `i18n.test.ts` enforce completeness and placeholders.
+- `src/i18n/strings/<lang>.ts` the core UI texts, `src/i18n/strings/features/<feature>.ts` the
+  texts of each feature in all six languages (merged as namespaces: `t('forYou.title')`);
+  English defines the shape, TypeScript and `i18n.test.ts` enforce completeness and placeholders.
 - `src/lib/` pure logic: daily card (deterministic per account or install and day), draw
   (Fisher–Yates, 30 % reversed, no duplicates), journal (recurring cards).
 - `src/notifications/` daily reminder: registered with the server when signed in (the server
   pushes at the chosen time), otherwise a local daily notification. Both open the daily card.
-- Design: the website's "Noir & Or" tokens (`src/ui/theme.ts`), Instrument Serif + Geist.
-  Dark only. Reduced motion turns the flip / shuffle animations off; every control has a
-  screen-reader label; text scales with the system font size.
+- Design: the website's "Noir & Or" tokens (`src/ui/theme.ts`), Instrument Serif + Geist, in
+  both of the website's themes: night (default, like the website) and ivory, or "system"
+  (Settings → Appearance). Components read the palette through `useTheme()` / `makeStyles()`
+  (`src/ui/ThemeProvider.tsx`). Shared kit in `src/ui`: Screen (safe areas, pull to refresh,
+  centred column / two columns on tablets), Panel, NavRow/RowGroup, Button/IconButton, Chip,
+  Segmented, Badge, Notice, skeletons, empty and error states with retry, RemoteView, offline
+  banner, score ring/bars, staggered entrances (`Appear`). Reduced motion turns movement off;
+  every control has a screen-reader label; text scales with the system font size (up to 2.2×).
 - `metro.config.js` keeps Metro inside `mobile/` (the website's `node_modules` one level up is
   blocked), so React / React Native always come from `mobile/node_modules`.
 
+## Premium, purchases and the journal (milestone 2)
+
+- **Who opens what** (`src/lib/access.ts`, the website's rules): free spreads for everyone;
+  premium spreads with a subscription (website / Stripe, App Store, Google Play, admin grant) or
+  an unused single-reading credit from the website; subscription-only spreads (Decision Mirror)
+  only with a subscription. A credit is used up by the server once per drawn reading
+  (`POST /api/readings/unlock`, a stable key per reading, so a retry never costs a second credit).
+  Entitlements come from `GET /api/me` (cached for offline starts, re-read when Settings opens).
+- **Purchases** (`src/purchases/`): RevenueCat, on only with the platform's public SDK key.
+  The SDK is configured with our account id (`appUserID` / `Purchases.logIn(user.id)`) and
+  reset on sign-out. Paywall (`src/app/paywall.tsx`): store price and period, introductory
+  offers as the store reports them, auto-renew terms, restore, terms and privacy links; sign-in
+  first (premium belongs to the account and also works on the website); no link to the
+  website's checkout. After a purchase the app polls `/api/me` every 2 s for up to 60 s until
+  `entitlements.premium` is true (the webhook), else it explains the delay and offers to check
+  again. Entries: locked premium spreads and Settings → Premium.
+- **Journal sync** (`src/lib/journalSync.ts`): note and mood of account readings live on the
+  server (same as the website). A change is kept on the device as pending until the server
+  confirms it, so it survives being offline; moods kept on the device by app 0.1 are sent once.
+  Readings drawn signed out stay on the device; after sign-in the journal offers to move them
+  into the account (with note, mood and the time they were drawn).
+- **Notifications:** permission is asked only when the user picks a reminder (onboarding) or
+  turns it on (Settings); denied → explanation and a button to the system settings. Start-up
+  sync never prompts. Signed in, the device registers with `POST /api/app/v1/push` (the server
+  pushes at the chosen time); otherwise a local daily notification.
+
 ## Placeholders (to confirm before the first store build)
 
-- Bundle id / package `com.fourmytarot.app` (`app.config.ts`, TODO): the client must confirm.
+- Bundle id / package `com.fourmytarot.app` (`APP_BUNDLE_ID`): the client must confirm.
 - App icon, adaptive icon and splash: generated from the website favicon (`assets/images`).
 - URL scheme `fourmytarot://` (a scheme cannot start with a digit; the server's
   `4mytarot://daily-card` link is routed by its path inside the app).
-- Google sign-in client ids (button hidden until set); Apple sign-in needs the capability
-  on the App ID (`usesAppleSignIn` is set) and `APPLE_BUNDLE_ID` on the server.
-- No `eas.json`, no EAS project, no store accounts yet.
-- RevenueCat / in-app purchases: not included. Premium spreads show "coming soon in the app";
-  the app never links to the website checkout.
+- Google OAuth clients (iOS, Android, web), Apple sign-in capability on the App ID
+  (`usesAppleSignIn` is set) and `APPLE_BUNDLE_ID` on the server.
+- EAS project, store accounts, RevenueCat project and keys, store products.
+- Store texts, privacy answers, review notes and screenshot plan: `docs/app/store/`
+  (open items marked TODO(client) there).
 
-## Milestone 2
+## Astrology, tools, lexicon, insights (milestone 3)
 
-- In-app purchases with RevenueCat (`react-native-purchases`): paywall, `Purchases.logIn(user.id)`
-  after sign-in, re-read `/api/me` after a purchase, unlock premium spreads (and
-  `subscriptionOnly` ones only with a subscription), restore purchases.
-- Astrology linked to readings (sun / moon sign in the profile and in the interpretation).
-- Store assets: final icon and splash, screenshots, privacy nutrition labels / data safety,
-  review notes (demo account).
-- Consent screen before any analytics / tracking SDK (none is included today).
-- Journal: moods for account readings are kept on the device only (the API has no mood
-  field yet); notes of account readings are sent with `PATCH /api/readings/[id]`, but
-  `GET /api/readings` does not return them yet, so a note written on the website is not shown.
-- New Year spread and the single-purpose tools (yes/no, love tarot, year card) in the app.
+**Navigation:** see milestone 4 (Settings moved behind the account button; insights are in *For you*).
+
+| Screen | Route / deep link | Data | Offline |
+|---|---|---|---|
+| Today: Moon + sign teaser | `/` | moon month, day horoscope | Moon computed on the device (`src/lib/astro.ts`), teaser from the last copy |
+| Horoscope (today … year, sign picker) | `/horoscope/<sign>`, `fourmytarot://horoscope/leo` | `GET /api/app/v1/horoscope` | last copy per sign and period, with its time |
+| Zodiac signs | `/signs` | `GET /api/app/v1/signs` | after the first visit (kept a week) |
+| Moon calendar (grid, main phases, days, retrogrades) | `/moon`, `fourmytarot://moon` | `GET /api/app/v1/moon` | months visited before; otherwise today's Moon computed |
+| Rising sign | `/ascendant` | Nominatim (place, on the device) + `GET /api/app/v1/astro/ascendant` | needs a connection (says so) |
+| Yes/No, Love tarot, Birth card, Year card | `/tools/*` | `assets/content/tools-<lang>.json` (+ newer copy from `/tools/<lang>`) | fully offline |
+| Card lexicon (search, suit filter) | `/lexicon`, `/card/<0–77>`, `fourmytarot://card/16` | card content; long text `GET /api/app/v1/lexicon` | short texts always, long text after one online visit |
+| Insights (month, bars, streak) | `/insights` | signed in: `GET /api/app/v1/insights`; otherwise computed from the device's readings and daily cards (`src/lib/insights.ts`) | device computation |
+| Birth data | `/profile/birth` | signed in: the account's astro profile (`PATCH /api/me/astro`, shared with the website); signed out: the device | yes |
+
+- Online data goes through `src/lib/remote.ts` (`useRemote`): the last answer per key is kept in
+  AsyncStorage, shown at once and refreshed when stale.
+- Birth card and year card are calculated on the device (`src/lib/tarotNumbers.ts`, the
+  website's method; the documented test vectors are in `m3logic.test.ts`).
+- Place search: OpenStreetMap Nominatim with an app User-Agent, only when the user taps "Find
+  place", at most one request per second; only the place name is sent. The time zone is the
+  device's, with one-tap choices and a free field (checked with `Intl`); the server says when
+  the zone does not fit the place.
+- Personal AI interpretation: a consent notice before the first one (what is sent, to whom, no
+  advertising, can be turned off), stored per device and account, withdrawable in Settings
+  (`src/lib/aiConsent.ts`, `src/features/AiConsentNotice.tsx`).
+
+## Feature parity with the website (milestone 4)
+
+**Navigation (five tabs):** Today · Draw · For you · Explore · Journal. Account and settings open
+from the round account button at the top right of every tab (initials when signed in, a gem for
+premium). Why: the five tabs are the five things people come back for (the day's card, a reading,
+their personal texts, the sky and tools, their journal); settings are rarely used and belong to
+the account, as in most iOS/Android apps. The website's account-deletion page describes this path.
+
+| Tab | What it holds |
+|---|---|
+| Today | the account's daily card (`GET /api/journal/daily-card` `today`: the same card as on the website; device card when signed out or offline), streak badge, share as image, Moon and sign of the day |
+| Draw | "Start your reading" (the wizard), quick answers (yes/no, love), New Year spread, Rauhnächte (German, in season), all spreads by category with their pages |
+| For you | the personal premium texts (`/api/app/v1/personal/*`): morning impulse, daily / weekly / life-area horoscopes, tarot-astro fusion, weekly energy (chart), weekly impulse + archive, monthly message + archive, monthly outlook (heatmap), annual reading (yearly plan), synthesis, new badges; astro profile and insights. Free and signed-out users see each item's real structure and the premium entry |
+| Explore | my sign, horoscopes (with a year picker), astro profile, signs and their essays, moon signs, moon calendar, full moon & retrograde year, ascendant (saved to the profile), compatibility, Chinese horoscope, tarot tools (yes/no, love, birth card, year card, life path, combinations), lexicon, articles |
+| Journal | readings with search and filters by topic and spread, recurring cards, insights |
+
+| Screen | Route | Data |
+|---|---|---|
+| Reading wizard: topic → subtopic → question → sun/moon sign → time perspective → spread | `/reading/new` (`?spread=` preselects) | `content.reading` (bundled + server) |
+| Ritual and result: shuffle, fan, reveal on the spread's own board (diagram geometry: Celtic cross with the crossing card, horseshoe, tree …), every result section; paid sections locked with the website's texts; AI interpretation (also signed out, with consent); save, share image, PDF / print | `/draw/[spread]` | `POST /api/app/v1/reading/result`, `/reading/interpretation`, `POST /api/readings` |
+| Spread page (copy, diagram, positions, example, FAQ) | `/spread/[id]` | `content.spreads[].detail/diagram` |
+| New Year spread (12 + motto, upright, names) | `/new-year` | `content.newYearSpread` |
+| Saved reading (board, note, mood, reflection, share, PDF) | `/reading/[id]` | `/api/readings` |
+| Personal texts, archives | `/personal/[type]`, `/personal/archive` | `/api/app/v1/personal/*` |
+| Astro profile (sun/moon/rising, element balance, sun–moon synergy, AI analysis, share) | `/astro` | `/api/app/v1/account/settings`, `/api/personal/astro-chart` |
+| Compatibility hub, sun/moon, 12×12 table, Chinese, East-West analysis, saved analyses | `/compat`, `/compat/{western,table,chinese,analysis,saved}` | `/api/app/v1/compat/*`, `/api/compatibility-analyses` |
+| Chinese horoscope (animals, year calculator, year texts, essays) | `/chinese`, `/chinese/[sign]` | signs bundle, `signs/{lang}/{animal}` |
+| Sign page with essay, moon signs | `/sign/[sign]`, `/moon-signs` | `signs/{lang}/{sign}`, signs bundle |
+| Full moons, moon year, retrogrades (countdown, supermoons, eclipses) | `/moon/year` (`?year=`, `?tab=retrogrades`) | `/api/app/v1/moon/{lang}/year` |
+| Life path number | `/tools/life-path` | tools bundle `lifePath` |
+| Rauhnächte (German; teaser from 17 Dec, open 24 Dec–6 Jan; one card per night per season, kept on the device) | `/rauhnaechte` | tools bundle `rauhnaechte` |
+| Articles (guides, card meanings, blog) and the native reader | `/articles`, `/articles/[kind]/[slug]` | `/api/app/v1/articles/*` |
+| Card combinations | `/combinations` | `/api/app/v1/combinations/{lang}` |
+| Legal pages (privacy, terms, imprint, disclaimer, account deletion …) | `/legal`, `/legal/[page]` | `/api/app/v1/legal/{lang}/{page}` |
+| Contact form, daily horoscope by e-mail (double opt-in) | `/contact`, `/newsletter` | `/api/app/v1/contact`, `/newsletter` |
+| Settings: account (name, language synced with the app), subscription and payments, e-mail opt-ins + weekly theme, password, appearance, reminder, AI consent, legal | `/settings`, `/settings/{account,subscription,notifications,password}` | `/api/app/v1/account/settings`, `/api/me/*` |
+
+- **Strictly native:** no WebView anywhere (`react-native-webview` is not installed; a test scans
+  the sources). Legal texts, articles, essays and the explainer pages are rendered from blocks
+  (`src/features/blocks`), in-text links open app screens (`src/lib/appLinks.ts`). The system
+  browser is used only for genuinely external sites (`src/lib/external.ts`) and the stores'
+  subscription management.
+- **Sharing:** daily card, reading, astro profile and compatibility results are shared as a
+  rendered picture (react-native-view-shot, always in the night palette) with the website link;
+  readings also as a brand-styled PDF or print (expo-print + expo-sharing).
+- **Age gate (18+):** before the first reading on a device (the website's texts); signed in, the
+  account's flag counts and is kept in step (`POST /api/me/age-verified`).
+- **Premium rules:** unchanged from milestone 2 (`src/lib/access.ts`); personal texts need
+  `entitlements.premium`, the annual reading a yearly subscription (`src/features/premium`).
+  Store subscriptions are managed in App Store / Google Play, website subscriptions on the
+  website (text only, no checkout link in the app).
+
+### Still needs the store accounts
+
+Unchanged from the release checklist above: EAS project, bundle id, Apple / Google OAuth
+clients, RevenueCat keys and products (until then purchases are off and locked places explain
+that premium from 4mytarot.com already works in the app), store listings and screenshots.
+Native-only behaviour that the web preview cannot show (haptics, the share sheet with a picture,
+PDF sharing, notifications, Apple / Google sign-in) needs a development build on a device.
+
+## Later
+
+- Analytics consent, should an analytics SDK ever be added (none today).

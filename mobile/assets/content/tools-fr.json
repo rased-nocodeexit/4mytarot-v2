@@ -1,0 +1,1912 @@
+{
+  "version": "a4210a98722f5699",
+  "schema": 1,
+  "lang": "fr",
+  "names": [
+    "Le Mat",
+    "Le Magicien",
+    "La Papesse",
+    "L'Impératrice",
+    "L'Empereur",
+    "Le Pape",
+    "Les Amoureux",
+    "Le Chariot",
+    "La Force",
+    "L'Hermite",
+    "La Roue de Fortune",
+    "La Justice",
+    "Le Pendu",
+    "La Mort",
+    "La Tempérance",
+    "Le Diable",
+    "La Tour",
+    "L'Étoile",
+    "La Lune",
+    "Le Soleil",
+    "Le Jugement",
+    "Le Monde",
+    "As de Bâtons",
+    "Deux de Bâtons",
+    "Trois de Bâtons",
+    "Quatre de Bâtons",
+    "Cinq de Bâtons",
+    "Six de Bâtons",
+    "Sept de Bâtons",
+    "Huit de Bâtons",
+    "Neuf de Bâtons",
+    "Dix de Bâtons",
+    "Page de Bâtons",
+    "Cavalier de Bâtons",
+    "Reine de Bâtons",
+    "Roi de Bâtons",
+    "As de Coupes",
+    "Deux de Coupes",
+    "Trois de Coupes",
+    "Quatre de Coupes",
+    "Cinq de Coupes",
+    "Six de Coupes",
+    "Sept de Coupes",
+    "Huit de Coupes",
+    "Neuf de Coupes",
+    "Dix de Coupes",
+    "Page de Coupes",
+    "Cavalier de Coupes",
+    "Reine de Coupes",
+    "Roi de Coupes",
+    "As d'Épées",
+    "Deux d'Épées",
+    "Trois d'Épées",
+    "Quatre d'Épées",
+    "Cinq d'Épées",
+    "Six d'Épées",
+    "Sept d'Épées",
+    "Huit d'Épées",
+    "Neuf d'Épées",
+    "Dix d'Épées",
+    "Page d'Épées",
+    "Cavalier d'Épées",
+    "Reine d'Épées",
+    "Roi d'Épées",
+    "As de Deniers",
+    "Deux de Deniers",
+    "Trois de Deniers",
+    "Quatre de Deniers",
+    "Cinq de Deniers",
+    "Six de Deniers",
+    "Sept de Deniers",
+    "Huit de Deniers",
+    "Neuf de Deniers",
+    "Dix de Deniers",
+    "Page de Deniers",
+    "Cavalier de Deniers",
+    "Reine de Deniers",
+    "Roi de Deniers"
+  ],
+  "yesNo": {
+    "labels": {
+      "yes": "Oui",
+      "no": "Non",
+      "maybe": "Peut-être",
+      "heading": "Oui ou non ?"
+    },
+    "copy": {
+      "questionPlaceholder": "Ta question (facultatif) …",
+      "draw": "Tirer une carte",
+      "again": "Poser une nouvelle question",
+      "yourCard": "Ta carte",
+      "reversedTitle": "Cartes inversées et questions oui/non",
+      "reversedText": "Ici, nous ne tirons que des cartes à l’endroit. Si tu tires toi-même avec des cartes inversées, l’inversion nuance généralement la réponse : le oui devient « oui, mais pas encore ».",
+      "limitsTitle": "Les limites du tarot oui ou non",
+      "limitsText": "Le tarot ne remplace pas un conseil médical, juridique ou financier et ne prédit pas l’avenir. Utilise la réponse comme point de départ d’une réflexion."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Le Mat signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 1,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Le Magicien signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 2,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, La Papesse ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 3,
+        "answer": "yes",
+        "text": "Pour une question oui/non, L'Impératrice signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 4,
+        "answer": "yes",
+        "text": "Pour une question oui/non, L'Empereur signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 5,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Le Pape ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 6,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Les Amoureux signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 7,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Le Chariot signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 8,
+        "answer": "yes",
+        "text": "Pour une question oui/non, La Force signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 9,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, L'Hermite ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 10,
+        "answer": "yes",
+        "text": "Pour une question oui/non, La Roue de Fortune signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 11,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, La Justice ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 12,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Le Pendu ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 13,
+        "answer": "no",
+        "text": "Pour une question oui/non, La Mort penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 14,
+        "answer": "yes",
+        "text": "Pour une question oui/non, La Tempérance signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 15,
+        "answer": "no",
+        "text": "Pour une question oui/non, Le Diable penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 16,
+        "answer": "no",
+        "text": "Pour une question oui/non, La Tour penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 17,
+        "answer": "yes",
+        "text": "Pour une question oui/non, L'Étoile signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 18,
+        "answer": "no",
+        "text": "Pour une question oui/non, La Lune penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 19,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Le Soleil signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 20,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Le Jugement signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 21,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Le Monde signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 22,
+        "answer": "yes",
+        "text": "Pour une question oui/non, As de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 23,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Deux de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 24,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Trois de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 25,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Quatre de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 26,
+        "answer": "no",
+        "text": "Pour une question oui/non, Cinq de Bâtons penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 27,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Six de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 28,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Sept de Bâtons ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 29,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Huit de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 30,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Neuf de Bâtons ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 31,
+        "answer": "no",
+        "text": "Pour une question oui/non, Dix de Bâtons penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 32,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Page de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 33,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Cavalier de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 34,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Reine de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 35,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Roi de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 36,
+        "answer": "yes",
+        "text": "Pour une question oui/non, As de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 37,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Deux de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 38,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Trois de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 39,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Quatre de Coupes ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 40,
+        "answer": "no",
+        "text": "Pour une question oui/non, Cinq de Coupes penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 41,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Six de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 42,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Sept de Coupes ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 43,
+        "answer": "no",
+        "text": "Pour une question oui/non, Huit de Coupes penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 44,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Neuf de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 45,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Dix de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 46,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Page de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 47,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Cavalier de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 48,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Reine de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 49,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Roi de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 50,
+        "answer": "yes",
+        "text": "Pour une question oui/non, As d'Épées signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 51,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Deux d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 52,
+        "answer": "no",
+        "text": "Pour une question oui/non, Trois d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 53,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Quatre d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 54,
+        "answer": "no",
+        "text": "Pour une question oui/non, Cinq d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 55,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Six d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 56,
+        "answer": "no",
+        "text": "Pour une question oui/non, Sept d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 57,
+        "answer": "no",
+        "text": "Pour une question oui/non, Huit d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 58,
+        "answer": "no",
+        "text": "Pour une question oui/non, Neuf d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 59,
+        "answer": "no",
+        "text": "Pour une question oui/non, Dix d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 60,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Page d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 61,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Cavalier d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 62,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Reine d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 63,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Roi d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 64,
+        "answer": "yes",
+        "text": "Pour une question oui/non, As de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 65,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Deux de Deniers ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 66,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Trois de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 67,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Quatre de Deniers ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 68,
+        "answer": "no",
+        "text": "Pour une question oui/non, Cinq de Deniers penche vers le non : regarde ce qui te freine ou te met en garde."
+      },
+      {
+        "id": 69,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Six de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 70,
+        "answer": "maybe",
+        "text": "Pour une question oui/non, Sept de Deniers ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+      },
+      {
+        "id": 71,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Huit de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 72,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Neuf de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 73,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Dix de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 74,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Page de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 75,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Cavalier de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 76,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Reine de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      },
+      {
+        "id": 77,
+        "answer": "yes",
+        "text": "Pour une question oui/non, Roi de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+      }
+    ]
+  },
+  "love": {
+    "copy": {
+      "prompt": "Pense à ta question sur l’amour et choisis le nombre de cartes à tirer.",
+      "one": "Tirer une carte",
+      "three": "Tirer trois cartes",
+      "again": "Tirer à nouveau",
+      "single": "Ta carte de l’amour",
+      "positions": [
+        "Toi",
+        "Le lien",
+        "Prochain pas"
+      ],
+      "reflect": "Pour réfléchir",
+      "questions": [
+        "Qu’est-ce que tu reconnais là de toi, et qu’est-ce que tu préférerais ne pas voir ?",
+        "Où cela se voit-il entre vous, ou entre toi et la personne à qui tu penses ?",
+        "Qu’est-ce que tu peux faire toi-même là-dedans, sans attendre quelqu’un d’autre ?"
+      ],
+      "singleQuestion": "Que provoque cette carte en toi : accord, refus ou soulagement ?",
+      "limitsTitle": "Ce que le tarot de l’amour ne peut pas faire",
+      "limitsText": "Les cartes ne prédisent pas si quelqu’un reviendra, donnera des nouvelles ou restera, et elles ne remplacent ni une conversation ni une thérapie. Prends ce que tu tires comme une image pour réfléchir. La décision t’appartient."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "texts": [
+          "Une nouvelle relation passionnante ou un nouveau souffle dans ta relation actuelle se profile. Sois ouvert aux rencontres inattendues.",
+          "L'amour frappe à ta porte déguisé en aventure – ouvre ton cœur aux surprises du destin.",
+          "Les plus belles histoires d'amour commencent quand on accepte de ne pas tout contrôler.",
+          "Les vents du destin amoureux soufflent sur les âmes qui osent aimer sans filet – laisse le cosmos tisser ta romance.",
+          "Sois ouvert aux rencontres spontanées. L'amour arrive souvent quand on ne le cherche pas activement.",
+          "Ton cœur mérite cette légèreté. Permets-toi d'espérer et de croire en la beauté des nouvelles connexions."
+        ]
+      },
+      {
+        "id": 1,
+        "texts": [
+          "Tu as le pouvoir de créer la relation que tu désires. Exprime clairement tes souhaits.",
+          "Ton charme magnétique attire ce que tu projettes – que ton cœur parle avec authenticité.",
+          "L'amour répond à l'intention claire. Manifeste consciemment la connexion que tu désires.",
+          "L'alchimie de l'amour obéit à celui qui mêle intention et sincérité – que ta magie soit pure.",
+          "Exprime clairement ce que tu veux dans ta relation. La communication honnête crée des miracles.",
+          "Ton charme naturel est ta force. Sois authentique et les bonnes connexions viendront à toi."
+        ]
+      },
+      {
+        "id": 2,
+        "texts": [
+          "Fais confiance à ton intuition au sujet de ton partenaire. Tous les secrets n'ont pas besoin d'être révélés.",
+          "Ton cœur sait des vérités que ta raison ignore – laisse l'intuition guider ton amour.",
+          "Les mystères de l'amour se révèlent à ceux qui savent attendre dans la confiance silencieuse.",
+          "Le voile entre les cœurs se lève pour qui sait regarder avec les yeux de l'âme – tes mystères amoureux se dévoilent.",
+          "Ne force pas les réponses en amour. Observe, ressens et laisse la relation révéler sa vérité naturellement.",
+          "Ton intuition amoureuse est juste. Fais-toi confiance et laisse-toi guider par ce que tu ressens au plus profond."
+        ]
+      },
+      {
+        "id": 3,
+        "texts": [
+          "L'amour s'épanouit par l'attention et le soin. Crée un environnement nourricier pour ta relation.",
+          "Ton cœur est un jardin où l'amour peut fleurir – arrose-le de tendresse et de patience.",
+          "La relation grandit quand deux âmes se nourrissent mutuellement. Offre et reçois avec grâce.",
+          "Le jardin d'Éden amoureux s'éveille – la Déesse bénit l'union qui honore la beauté sacrée du cœur.",
+          "Crée un environnement chaleureux pour ta relation. Les petits gestes de tendresse font les grandes histoires d'amour.",
+          "Ton amour est nourrissant et guérisseur. Ne sous-estime jamais le pouvoir de ta tendresse."
+        ]
+      },
+      {
+        "id": 4,
+        "texts": [
+          "La stabilité et la sécurité comptent particulièrement en ce moment. Construis une base solide.",
+          "L'amour a besoin de fondations solides – offre la sécurité qui permet à l'intimité de fleurir.",
+          "La protection que tu offres crée l'espace sacré où l'amour peut grandir en confiance.",
+          "Le château fort de l'amour a besoin de murs solides et de portes ouvertes – bâtis avec force et accueille avec douceur.",
+          "Offre de la stabilité à ta relation. Les engagements concrets renforcent les liens émotionnels.",
+          "Ton partenaire a besoin de se sentir en sécurité avec toi. Ta constance est le plus beau cadeau que tu puisses offrir."
+        ]
+      },
+      {
+        "id": 5,
+        "texts": [
+          "Des valeurs et des croyances partagées renforcent la relation. Pense à l'engagement.",
+          "L'amour sacré unit les âmes dans une vision commune – trouvez votre temple ensemble.",
+          "Les rituels partagés et les valeurs communes tissent le fil invisible qui unit les cœurs.",
+          "L'union sacrée attend ceux qui partagent la même flamme – les âmes alignées dans la foi s'unissent éternellement.",
+          "Parle de tes valeurs avec ton partenaire. Les couples qui partagent une vision commune construisent un avenir solide.",
+          "L'amour profond se nourrit de respect mutuel et de valeurs partagées. Chéris ce terrain commun."
+        ]
+      },
+      {
+        "id": 6,
+        "texts": [
+          "Une connexion profonde est possible. Sois authentique et ouvert à l'amour.",
+          "L'âme sœur se reconnaît dans le miroir de la vulnérabilité partagée – ose montrer qui tu es vraiment.",
+          "L'amour véritable fleurit quand deux personnes choisissent de se voir telles qu'elles sont.",
+          "Les flammes jumelles se reconnaissent au-delà du temps – l'union cosmique attend les âmes prêtes à se dévoiler.",
+          "Montre ta vulnérabilité. Les connexions les plus profondes naissent quand on ose être authentique.",
+          "Tu mérites un amour qui te voit et t'accepte entièrement. Ne te contente pas de moins."
+        ]
+      },
+      {
+        "id": 7,
+        "texts": [
+          "Poursuis activement tes objectifs amoureux. La persévérance mène au succès.",
+          "L'amour se conquiert par la détermination et le courage – avance vers ce que ton cœur désire.",
+          "Le chemin vers l'amour demande que tu conduises ton cœur avec sagesse et ardeur.",
+          "Le char de l'amour triomphe des obstacles quand le cœur et la volonté chevauchent ensemble vers la même étoile.",
+          "Prends l'initiative en amour. Un geste déterminé vaut mille hésitations.",
+          "Ta persévérance en amour sera récompensée. Continue à montrer ta dévotion authentique."
+        ]
+      },
+      {
+        "id": 8,
+        "texts": [
+          "La patience et la compréhension renforcent la relation. Sois doux mais persévérant.",
+          "L'amour grandit dans la patience qui apprivoise – offre ta tendresse aux épines comme aux roses.",
+          "La force d'aimer, c'est rester doux face à ce qui nous blesse, et patient face à ce qui résiste.",
+          "Le lion de l'amour s'apprivoise par la caresse de l'âme – ta tendresse cosmique guérit les blessures les plus anciennes.",
+          "La patience en amour construit des fondations inébranlables. Continue à montrer ta compassion.",
+          "Ton amour patient et doux est un baume. Ne sous-estime jamais le pouvoir guérisseur de ta présence tendre."
+        ]
+      },
+      {
+        "id": 9,
+        "texts": [
+          "Prends le temps de réfléchir à ce que tu veux vraiment en amour. La clarté naît du calme.",
+          "L'amour de soi précède l'amour de l'autre – dans la solitude, découvre ce que ton cœur désire vraiment.",
+          "Parfois, il faut s'éloigner pour mieux voir. La distance révèle ce que la proximité obscurcit.",
+          "Le sage de l'amour sait que la solitude sacrée prépare le cœur aux rencontres les plus profondes.",
+          "Clarifie ce que tu veux vraiment en amour. La réflexion honnête prépare le terrain pour de meilleures relations.",
+          "Prendre du temps pour toi n'est pas égoïste – c'est un acte d'amour envers toi-même et tes futures relations."
+        ]
+      },
+      {
+        "id": 10,
+        "texts": [
+          "Un tournant s'annonce dans ta vie amoureuse. Sois ouvert aux changements inattendus.",
+          "Le destin brasse les cartes de l'amour – reste ouvert à la surprise que la roue apporte.",
+          "Les cycles de l'amour évoluent. Ce qui change peut être une bénédiction déguisée.",
+          "Les engrenages du destin amoureux s'activent – la grande horloge cosmique sonne l'heure d'un nouveau chapitre sentimental.",
+          "L'amour évolue par cycles. Accepte la phase actuelle et fais confiance à ce qui vient ensuite.",
+          "Les changements en amour peuvent être déroutants, mais ils mènent souvent à quelque chose de plus authentique."
+        ]
+      },
+      {
+        "id": 11,
+        "texts": [
+          "L'équité et l'honnêteté sont essentielles dans la relation. Corrige les déséquilibres.",
+          "L'amour équitable donne et reçoit en harmonie – examine si la balance est juste.",
+          "Les relations saines exigent la vérité, même quand elle est inconfortable.",
+          "La balance de l'amour divin pèse chaque geste – l'harmonie naît quand donner et recevoir dansent en équilibre sacré.",
+          "Examine si ta relation est équitable. L'amour sain repose sur un échange mutuel et respectueux.",
+          "L'honnêteté en amour peut être difficile, mais elle est toujours le fondement d'une connexion véritable."
+        ]
+      },
+      {
+        "id": 12,
+        "texts": [
+          "Regarde ta relation sous un nouvel angle. Le lâcher-prise peut apporter la liberté.",
+          "Lâche tes attentes et regarde l'amour tel qu'il est, non tel que tu voudrais qu'il soit.",
+          "Le sacrifice en amour n'est pas une perte, mais une transformation de ce que tu donnes.",
+          "L'amour suspendu entre les mondes révèle sa vraie nature – lâche tes illusions et vois le cœur tel qu'il est.",
+          "Essaie de voir ta relation depuis la perspective de l'autre. Ce changement d'angle peut résoudre beaucoup de tensions.",
+          "L'amour demande parfois de la patience. Ce que tu traverses maintenant prépare quelque chose de plus profond."
+        ]
+      },
+      {
+        "id": 13,
+        "texts": [
+          "Une phase de la relation se termine. Une transformation ou un nouveau départ est possible.",
+          "L'amour doit mourir à ses vieilles formes pour renaître plus fort et plus vrai.",
+          "Ce qui meurt entre vous n'est peut-être que l'illusion de ce que vous pensiez être.",
+          "Le phénix de l'amour renaît des cendres de l'ancien – ce qui meurt entre vous fait place à une connexion plus profonde.",
+          "Si une relation change ou se termine, c'est peut-être l'espace nécessaire pour un amour plus authentique.",
+          "Les transformations en amour sont douloureuses mais nécessaires. Aie confiance – ce qui est vrai survit à tout."
+        ]
+      },
+      {
+        "id": 14,
+        "texts": [
+          "Harmonie et équilibre dans la relation. Donnez-vous mutuellement de l'espace.",
+          "L'amour mûr est un alliage parfait – deux métaux distincts formant un tout plus fort.",
+          "L'harmonie amoureuse naît du respect des rythmes de chacun.",
+          "L'élixir de l'amour alchimique se prépare avec patience – chaque ingrédient du cœur doit être dosé avec sagesse divine.",
+          "Donne à ta relation l'espace de respirer. L'amour sain est un équilibre entre proximité et liberté.",
+          "L'harmonie en amour vient du respect mutuel. Chéris les différences autant que les points communs."
+        ]
+      },
+      {
+        "id": 15,
+        "texts": [
+          "Des schémas malsains ou des attachements pèsent sur la relation. L'honnêteté libère.",
+          "L'amour qui enchaîne n'est pas l'amour – examine si ta passion nourrit ou consume.",
+          "Les liens toxiques se déguisent en passion. Distingue le désir de l'attachement.",
+          "Les chaînes du cœur enchanté vibrent dans les ténèbres – seule la lumière de la vérité peut les dissoudre.",
+          "Si ta relation te pèse plus qu'elle ne t'élève, il est temps d'avoir une conversation honnête.",
+          "Tu mérites un amour qui te libère, pas un amour qui t'emprisonne. Écoute ce que ton cœur te dit vraiment."
+        ]
+      },
+      {
+        "id": 16,
+        "texts": [
+          "Des révélations ou des ruptures soudaines sont possibles. La vérité éclate au grand jour.",
+          "L'amour qui survit à la tempête est purifié – ce qui tombe n'était pas solide.",
+          "La tour qui s'écroule révèle si l'amour était bâti sur le roc ou le sable.",
+          "La foudre amoureuse déchire les voiles des illusions – l'amour nu se révèle dans les décombres du masque.",
+          "Une révélation peut secouer ta relation. Même douloureuse, la vérité est toujours préférable au mensonge confortable.",
+          "Si quelque chose s'effondre dans ta vie amoureuse, sache que c'est pour faire place à un amour plus vrai."
+        ]
+      },
+      {
+        "id": 17,
+        "texts": [
+          "Espoir et guérison en amour. Une belle connexion est possible.",
+          "L'amour se renouvelle sous la lumière des étoiles – espère et ouvre ton cœur.",
+          "La guérison amoureuse vient avec la sérénité. Fais confiance au processus.",
+          "L'eau de la grâce amoureuse coule entre les amants bénis – les étoiles tissent le fil de votre destin partagé.",
+          "Si tu as été blessé en amour, sache que la guérison est en cours. Le meilleur reste à venir.",
+          "Ton cœur se renouvelle doucement. Laisse entrer la lumière et ose croire à nouveau en l'amour."
+        ]
+      },
+      {
+        "id": 18,
+        "texts": [
+          "Des secrets ou des malentendus sont possibles. Fie-toi à ton instinct.",
+          "L'amour sous la lune porte des mystères – sois patient avec ce qui n'est pas encore clair.",
+          "Les émotions fluctuent comme les marées. Attends la lumière pour voir clairement.",
+          "Les eaux de l'amour lunaire portent les reflets déformés des désirs – discerne le vrai du rêve dans le miroir du cœur.",
+          "Des non-dits ou des malentendus flottent dans l'air. Une conversation ouverte ferait du bien.",
+          "Les émotions sont intenses et parfois confuses en ce moment. Accorde-toi, ainsi qu'à l'autre, un espace de patience."
+        ]
+      },
+      {
+        "id": 19,
+        "texts": [
+          "Bonheur et harmonie dans l'amour. Une relation joyeuse et épanouissante.",
+          "L'amour s'épanouit dans la lumière de la joie partagée – célèbre votre union.",
+          "Le soleil de l'amour brille sur toi. Profite de cette chaleur et partage-la.",
+          "L'astre doré baigne les amants dans sa gloire – l'amour resplendit de joie pure et de vitalité partagée.",
+          "Ta vie amoureuse entre dans une phase lumineuse. Profite de cette harmonie et nourris-la.",
+          "L'amour que tu vis ou qui arrive te fait du bien. Tu mérites cette chaleur et cette joie."
+        ]
+      },
+      {
+        "id": 20,
+        "texts": [
+          "Réévaluation de la relation. Pardon et nouveau départ possibles.",
+          "L'amour renaît quand le pardon ouvre les tombeaux du passé.",
+          "L'appel à une nouvelle phase amoureuse résonne. Écoute ce que ton cœur te dit.",
+          "La trompette de la renaissance amoureuse appelle les cœurs endormis – le pardon ouvre les portes de l'amour renouvelé.",
+          "C'est le moment de réévaluer ta relation. Qu'est-ce qui fonctionne ? Qu'est-ce qui doit évoluer ?",
+          "Le pardon – envers toi-même et envers l'autre – peut transformer ta vie amoureuse. Ose cette guérison."
+        ]
+      },
+      {
+        "id": 21,
+        "texts": [
+          "Amour épanouissant et relations harmonieuses. Un sentiment de plénitude.",
+          "L'amour atteint sa plénitude – deux âmes unies dans la danse cosmique.",
+          "La relation a atteint un état de grâce. Célèbre cette harmonie accomplie.",
+          "Les âmes dansent dans le cercle sacré de l'amour accompli – l'union atteint sa plénitude cosmique.",
+          "Ta vie amoureuse entre dans une phase d'harmonie et d'accomplissement. Profite de cette connexion profonde.",
+          "L'amour que vous avez construit ensemble est magnifique. Célébrez cette union qui vous rend complets."
+        ]
+      },
+      {
+        "id": 22,
+        "texts": [
+          "Nouvelle passion ou renouveau dans la relation. Un amour plein de fougue.",
+          "La flamme de la passion s'allume – un nouveau chapitre romantique s'ouvre.",
+          "L'énergie nouvelle insuffle vie et enthousiasme dans tes liens amoureux.",
+          "Le feu sacré de la passion s'éveille dans le temple du cœur – une flamme nouvelle illumine le chemin des amants.",
+          "Une attirance nouvelle ou un regain de passion se manifeste. Laisse-toi surprendre.",
+          "Ton cœur s'ouvre à une énergie amoureuse fraîche et vivifiante. Savoure cette renaissance romantique."
+        ]
+      },
+      {
+        "id": 23,
+        "texts": [
+          "Des projets d'avenir à deux. Élargissez ensemble vos horizons.",
+          "L'avenir amoureux s'ouvre devant vous – planifiez ensemble vos conquêtes.",
+          "La décision relationnelle demande de voir loin. Quelle vision partagez-vous ?",
+          "Les chemins des cœurs se croisent au carrefour du destin – ensemble, choisissez l'horizon de votre amour.",
+          "Discutez de vos projets communs. Où vous voyez-vous dans un an, cinq ans ? La vision partagée renforce le lien.",
+          "Votre relation a le potentiel de grandir encore. Osez rêver ensemble et transformer ces rêves en plans."
+        ]
+      },
+      {
+        "id": 24,
+        "texts": [
+          "Relation qui grandit ou liens à distance. Élargis ton horizon.",
+          "L'amour voyage au-delà des frontières – la relation grandit vers de nouveaux territoires.",
+          "Les efforts investis dans l'amour commencent à porter leurs fruits. Continue à les nourrir.",
+          "L'amour s'étend au-delà des rivages connus – les cœurs voyageurs se retrouvent sous les étoiles lointaines.",
+          "Votre relation est en expansion. De nouveaux horizons se dessinent ensemble.",
+          "L'amour que tu as investi revient vers toi. Continue à nourrir cette belle connexion."
+        ]
+      },
+      {
+        "id": 25,
+        "texts": [
+          "Célébration amoureuse, peut-être mariage ou emménagement. Bonheur partagé.",
+          "L'amour se célèbre – peut-être un engagement ou une union plus profonde approche.",
+          "Le foyer amoureux s'établit. Ensemble, vous créez un sanctuaire de joie.",
+          "Le portail sacré de l'union s'ouvre – les cœurs dansent sous la guirlande de la célébration amoureuse.",
+          "Un jalon important dans votre relation approche. Emménagement, fiançailles ou simplement un moment de joie intense.",
+          "Votre amour est un refuge chaleureux. Célébrez ensemble ce bonheur que vous avez construit."
+        ]
+      },
+      {
+        "id": 26,
+        "texts": [
+          "Désaccords ou rivalités possibles. Communiquez ouvertement.",
+          "Les bâtons croisés dans l'amour – les conflits résolus avec respect renforcent le lien.",
+          "La passion inclut parfois le désaccord. Transforme la friction en étincelle créatrice.",
+          "L'arène amoureuse s'embrase – les flammes du désaccord purifient ou consument selon la sagesse des cœurs.",
+          "Une dispute n'est pas la fin du monde. Parlez ouvertement de ce qui vous divise et trouvez un terrain d'entente.",
+          "Les couples qui apprennent à gérer les conflits ensemble deviennent plus forts. Voyez cela comme une opportunité de croissance."
+        ]
+      },
+      {
+        "id": 27,
+        "texts": [
+          "Une relation qui s'épanouit ou la reconnaissance de ton partenaire. Célébrez ensemble.",
+          "L'amour triomphe – ta relation est célébrée et reconnue.",
+          "Le couple avance victorieux ensemble. L'union est couronnée de succès.",
+          "Le cortège triomphal de l'amour avance – les cœurs victorieux rayonnent dans la lumière de la reconnaissance mutuelle.",
+          "Votre relation est admirée. Profitez de cette phase positive et continuez à investir l'un dans l'autre.",
+          "L'amour que vous partagez est reconnu et célébré. C'est beau – vous pouvez en être fiers."
+        ]
+      },
+      {
+        "id": 28,
+        "texts": [
+          "Défendez votre relation contre les influences extérieures. Restez unis.",
+          "L'amour vaut la peine d'être défendu – protège ce qui est précieux à ton cœur.",
+          "Les défis externes testent votre union. Tenez bon ensemble.",
+          "Le gardien du cœur veille sur l'amour sacré – défends la flamme de l'union contre les vents de l'adversité.",
+          "Des influences extérieures tentent de déstabiliser votre couple. Faites front ensemble et protégez ce qui compte.",
+          "Votre amour a de la valeur. Protégez-le avec détermination mais aussi avec tendresse."
+        ]
+      },
+      {
+        "id": 29,
+        "texts": [
+          "Développements rapides en amour. Messages ou voyages romantiques.",
+          "L'amour arrive à grande vitesse – ouvre ton cœur aux surprises rapides.",
+          "Les communications amoureuses s'accélèrent. De bonnes nouvelles approchent vite.",
+          "Les flèches de Cupidon volent à la vitesse de l'éclair – l'amour arrive comme un tourbillon de passion céleste.",
+          "Un message romantique, une déclaration spontanée ou un voyage en couple se profile. Reste ouvert.",
+          "L'amour s'accélère joyeusement. Profite de cette énergie dynamique et laisse-toi emporter."
+        ]
+      },
+      {
+        "id": 30,
+        "texts": [
+          "Période difficile en amour mais la persévérance paiera. Ne renonce pas.",
+          "L'amour a ses épreuves – ta résilience montre la profondeur de ton engagement.",
+          "Les défis relationnels testent mais ne brisent pas. Tiens bon ensemble.",
+          "L'amour forgé dans les flammes de l'épreuve devient indestructible – les liens sacrés résistent aux tempêtes.",
+          "Les moments difficiles dans une relation ne définissent pas sa valeur. Communique et persévère – ça vaut le coup.",
+          "Chaque couple traverse des phases de doute. Ta persévérance montre la profondeur de ton amour."
+        ]
+      },
+      {
+        "id": 31,
+        "texts": [
+          "Des responsabilités pèsent sur la relation. Partagez le fardeau.",
+          "L'amour ne devrait pas être un fardeau – examine ce qui pèse sur l'union.",
+          "Partager les responsabilités allège le couple. Avancez main dans la main.",
+          "Le poids des responsabilités partagées forge les unions sacrées – portez ensemble ce que nul ne peut porter seul.",
+          "Parlez ouvertement de la répartition des tâches dans votre relation. L'équité renforce l'amour au quotidien.",
+          "Tu portes peut-être plus que ta part dans cette relation. Communique tes besoins – ton partenaire veut t'aider."
+        ]
+      },
+      {
+        "id": 32,
+        "texts": [
+          "Nouvelles amoureuses réjouissantes ou début d'une aventure romantique.",
+          "L'amour arrive avec l'énergie du neuf – un message ou une rencontre stimulante.",
+          "La curiosité romantique s'éveille. Explore avec le cœur ouvert.",
+          "Le messager du feu amoureux porte des nouvelles de l'au-delà du cœur – l'aventure romantique attend son héros.",
+          "Un message, un regard, une rencontre inattendue – reste attentif aux petits signes de l'amour qui s'annonce.",
+          "Ton cœur mérite ce frisson. Permets-toi d'être enthousiaste face aux nouvelles possibilités amoureuses."
+        ]
+      },
+      {
+        "id": 33,
+        "texts": [
+          "Passion intense ou nouvelle aventure amoureuse. Énergie romantique élevée.",
+          "L'amour arrive au galop – une passion ardente enflamme ton cœur.",
+          "La romance s'embrase d'énergie. Vis intensément mais ne brûle pas trop vite.",
+          "Le Cavalier de flamme emporte les cœurs dans sa course cosmique – l'amour passionné embrase les âmes qui osent.",
+          "L'attraction est forte et l'énergie romantique est palpable. Profite de ce moment – mais garde les pieds sur terre.",
+          "Ton cœur bat fort pour quelqu'un ? C'est beau. Permets-toi de vivre cette passion avec intensité et authenticité."
+        ]
+      },
+      {
+        "id": 34,
+        "texts": [
+          "Confiance et chaleur en amour. Un charme magnétique et une belle assurance dans le couple.",
+          "L'amour s'épanouit sous ta chaleur bienveillante – sois la flamme qui réchauffe.",
+          "Ta confiance attire l'amour. Sois authentiquement toi-même.",
+          "La Reine de flamme attire l'amour comme le soleil attire les planètes – ton charisme cosmique crée des orbites d'adoration.",
+          "Ta chaleur rend ta relation vivante. Continue d'investir dans la connexion – ton énergie positive fait toute la différence.",
+          "Tu mérites un amour qui célèbre ta lumière, pas qui l'éteint. Reste fidèle à ce que tu vaux."
+        ]
+      },
+      {
+        "id": 35,
+        "texts": [
+          "Un pilier dans la relation, entre passion et protection. Partenaire dévoué.",
+          "L'amour royal offre protection et passion – mène avec le cœur.",
+          "Ta force relationnelle inspire. Sois le leader bienveillant de l'union.",
+          "Le Roi de flamme protège son royaume amoureux avec la ferveur du dragon sacré – l'amour royal est un feu éternel.",
+          "Dans la relation, être un leader ne signifie pas dominer. C'est inspirer, protéger et construire ensemble avec respect mutuel.",
+          "Ta stabilité et ta force sont un refuge pour ton partenaire. Continue de montrer ton amour par des actes concrets et constants."
+        ]
+      },
+      {
+        "id": 36,
+        "texts": [
+          "Nouvel amour ou approfondissement émotionnel. Cœur ouvert aux possibilités.",
+          "L'amour nouveau naît comme une source fraîche – laisse-le remplir ton cœur.",
+          "L'émotion pure s'offre à toi. Accueille l'amour avec gratitude.",
+          "Les eaux sacrées de l'amour cosmique coulent vers toi – le calice du cœur se remplit d'une tendresse venue de l'au-delà.",
+          "Un nouveau chapitre amoureux s'ouvre. Sois présent et authentique – c'est tout ce qu'il faut pour que l'amour fleurisse.",
+          "Ton cœur mérite d'être rempli de tendresse. Ouvre-toi à ce qui vient – l'amour sincère n'a pas besoin d'être parfait."
+        ]
+      },
+      {
+        "id": 37,
+        "texts": [
+          "Histoire d'amour importante ou union qui s'approfondit. Attraction mutuelle.",
+          "L'amour réciproque fleurit – deux âmes se reconnaissent et s'unissent.",
+          "Le partenariat amoureux atteint un nouveau niveau d'intimité.",
+          "Les flammes jumelles se reconnaissent dans le miroir de l'âme – l'amour sacré transcende le temps et l'espace.",
+          "C'est le moment de dire ce que tu ressens. L'attraction est mutuelle et la connexion est vraie – fais le pas.",
+          "L'amour que tu vis ou qui arrive est spécial. Deux personnes qui se choisissent mutuellement – c'est beau et ça vaut la peine."
+        ]
+      },
+      {
+        "id": 38,
+        "texts": [
+          "L'amour fêté entre amis, ou des fiançailles. Joie partagée.",
+          "L'amour est célébré par la communauté – votre bonheur rayonne.",
+          "Les amitiés bénissent la relation. L'amour s'épanouit entouré d'affection.",
+          "Les trois grâces bénissent l'union – l'amour célébré par la communauté cosmique reçoit la protection des étoiles.",
+          "Partagez votre bonheur avec vos proches. Fêter à deux, c'est bien ; avec ceux que vous aimez, c'est encore mieux.",
+          "L'amour que vous vivez inspire les autres. Permettez à vos amis de se réjouir avec vous – ça renforce tout le monde."
+        ]
+      },
+      {
+        "id": 39,
+        "texts": [
+          "Apathie amoureuse ou besoin de réfléchir à ce que tu veux vraiment.",
+          "L'amour est-il devenu routinier ? Regarde avec des yeux neufs ce qui t'est offert.",
+          "La contemplation amoureuse révèle ce que tu désires vraiment.",
+          "L'amour frappe à la porte de l'âme endormie – la coupe offerte contient le nectar d'une romance que seuls les éveillés peuvent goûter.",
+          "La routine tue parfois la passion. Surprends ton partenaire ou toi-même – un petit geste inattendu peut tout changer.",
+          "Si tu te sens déconnecté en amour, c'est peut-être le moment de te reconnecter à toi-même d'abord. L'amour suit l'authenticité."
+        ]
+      },
+      {
+        "id": 40,
+        "texts": [
+          "Perte amoureuse ou déception. Prends le temps de guérir avant d'avancer.",
+          "Le cœur pleure ce qui fut – mais l'amour peut renaître de la guérison.",
+          "La déception relationnelle fait partie du chemin. Guéris et reste ouvert.",
+          "Les larmes du cœur arrosent les graines d'un amour nouveau – la perte d'hier nourrit la floraison de demain dans le jardin de l'âme.",
+          "Le chagrin amoureux prend du temps. Ne te presse pas – mais sache que ton cœur guérira et sera prêt à aimer de nouveau.",
+          "Cette déception ne définit pas ta valeur amoureuse. Tu es digne d'amour – la bonne personne reconnaîtra ce que tu apportes."
+        ]
+      },
+      {
+        "id": 41,
+        "texts": [
+          "Retour d'un amour passé ou sentiments nostalgiques. Innocence amoureuse.",
+          "L'amour pur de l'enfance inspire la relation – retrouve cette simplicité.",
+          "Un lien ancien resurgit ou l'innocence revient dans l'amour présent.",
+          "L'amour de l'enfance éternelle revient sous la forme d'un sentiment pur – les coupes du passé offrent les fleurs de la tendresse à l'amour présent.",
+          "Un ancien amour ou une vieille amitié pourrait refaire surface. Regarde-le avec les yeux du présent – le passé n'est pas toujours ce qu'on croit.",
+          "Retrouver la simplicité dans l'amour, c'est retrouver sa puissance. Offrez-vous des moments de tendresse pure, sans complication."
+        ]
+      },
+      {
+        "id": 42,
+        "texts": [
+          "Fantasmes amoureux ou confusion sur tes désirs. Clarifie ce que tu veux vraiment.",
+          "L'amour rêvé et l'amour réel ne sont pas toujours les mêmes – sache les distinguer.",
+          "Les possibilités romantiques s'offrent – mais certaines sont des illusions.",
+          "Les sept visages de l'amour se reflètent dans les eaux du désir – seul le cœur sage distingue l'amour véritable du mirage enchanté.",
+          "Tu fantasmes sur l'amour parfait ? Reviens à la réalité : qu'est-ce qui compte vraiment pour toi dans une relation ?",
+          "Il est beau de rêver d'amour, mais ne laisse pas l'idéal te faire manquer le réel. Quelqu'un de merveilleux est peut-être déjà là."
+        ]
+      },
+      {
+        "id": 43,
+        "texts": [
+          "Départ d'une relation insatisfaisante ou recherche d'un amour plus profond.",
+          "L'amour qui ne nourrit plus mérite d'être laissé – pour trouver celui qui te comblera.",
+          "Le cœur sait quand il est temps de partir. Aie le courage de l'écouter.",
+          "Le pèlerin amoureux quitte les rivages du confort pour naviguer vers l'île de l'amour véritable – les coupes laissées sont le prix du voyage sacré.",
+          "Si la relation ne te comble plus malgré tes efforts, il est peut-être temps d'avoir une conversation honnête – avec toi-même d'abord.",
+          "Quitter quelque chose de familier pour l'inconnu fait peur. Mais ton cœur mérite un amour qui te fait grandir, pas stagner."
+        ]
+      },
+      {
+        "id": 44,
+        "texts": [
+          "Satisfaction amoureuse et vœux romantiques exaucés. Contentement relationnel.",
+          "L'amour que tu désirais est là – savoure la réalisation de tes vœux du cœur.",
+          "Le contentement amoureux rayonne. Le bonheur partagé se manifeste.",
+          "Les neuf coupes de l'amour s'alignent dans la voûte du cœur – le vœu le plus profond de l'âme amoureuse se réalise sous les étoiles bienveillantes.",
+          "L'amour que tu vis est exactement ce que tu espérais. Profite de ce moment – dis à ton partenaire ce qu'il représente pour toi.",
+          "Le bonheur amoureux que tu ressens est mérité. Savoure-le sans culpabilité – l'amour épanoui est le plus beau cadeau de la vie."
+        ]
+      },
+      {
+        "id": 45,
+        "texts": [
+          "Amour familial parfait et bonheur durable. Relation bénie et harmonieuse.",
+          "L'amour atteint sa plénitude dans l'union familiale – le rêve se réalise.",
+          "Le foyer amoureux rayonne de joie. La bénédiction entoure l'union.",
+          "L'arc-en-ciel nuptial des dix coupes bénit l'union sacrée – l'amour atteint son apogée dans l'harmonie du foyer où chaque cœur trouve sa place.",
+          "Ta relation est dans une belle phase. Profite de cette harmonie pour construire des projets ensemble – un voyage, un engagement, un rêve partagé.",
+          "L'amour que tu partages est un vrai trésor. Si tu le ressens, dis-le – la reconnaissance mutuelle est le ciment d'un couple heureux."
+        ]
+      },
+      {
+        "id": 46,
+        "texts": [
+          "Message d'amour ou nouvelle connexion romantique naissante.",
+          "L'amour envoie ses premiers signes – le Page porte la nouvelle d'un sentiment nouveau.",
+          "La romance naissante s'exprime avec l'innocence du premier amour.",
+          "Le messager de Vénus porte dans sa coupe le premier bourgeon de l'amour – les eaux mystiques frémissent d'une promesse romantique.",
+          "Un message inattendu pourrait éveiller des sentiments. Reste réceptif – l'amour se présente parfois sous des formes surprenantes.",
+          "Quelque chose de tendre se développe. Laisse-toi porter par cette émotion naissante sans trop analyser – le cœur sait."
+        ]
+      },
+      {
+        "id": 47,
+        "texts": [
+          "Romance idéaliste ou proposition amoureuse. Charme et séduction.",
+          "Le prince charmant – ou la princesse – arrive : l'amour romanesque t'appelle.",
+          "Une proposition romantique s'annonce. L'invitation du cœur se présente.",
+          "Le Cavalier de l'amour traverse les brumes enchantées portant le calice de la promesse – la romance arcane s'éveille sous les étoiles du destin.",
+          "Une invitation romantique ou une déclaration pourrait arriver. Si c'est toi qui ressens l'élan, n'hésite pas à exprimer tes sentiments.",
+          "L'amour te tend la main avec charme et douceur. Accueille cette énergie romantique – ton cœur sait reconnaître ce qui est authentique."
+        ]
+      },
+      {
+        "id": 48,
+        "texts": [
+          "Amour profond et nourrissant. Partenaire empathique et intuitif.",
+          "L'amour maternel de la Reine embrasse tout – offre cette tendresse à ton union.",
+          "La connexion émotionnelle profonde définit la relation. Cœur à cœur.",
+          "La Reine des Coupes offre son calice d'amour inconditionnel – la relation baigne dans les eaux sacrées de la compassion et de la compréhension mutuelle.",
+          "Ta relation bénéficie de ton empathie naturelle. Assure-toi simplement que la communication émotionnelle va dans les deux sens.",
+          "L'amour profond que tu offres est un cadeau rare. La personne qui le reçoit a de la chance – et tu mérites la même profondeur en retour."
+        ]
+      },
+      {
+        "id": 49,
+        "texts": [
+          "Partenaire émotionnellement mature et sage. Amour équilibré et profond.",
+          "L'amour du Roi est stable comme l'océan et profond comme ses abysses.",
+          "La maturité émotionnelle élève la relation à sa plus haute expression.",
+          "Le Roi des profondeurs amoureuses offre un amour stable comme l'océan et profond comme ses abysses – la sagesse émotionnelle couronne l'union de grâce.",
+          "Un amour mature et stable est à ta portée. Communique avec honnêteté et écoute avec attention – la profondeur vient de là.",
+          "La relation que tu construis repose sur des fondations solides. Ta maturité émotionnelle est le pilier qui soutient tout – continue ainsi."
+        ]
+      },
+      {
+        "id": 50,
+        "texts": [
+          "Clarté dans les relations. Vérité qui doit être dite ou entendue.",
+          "L'amour demande honnêteté – l'épée de vérité révèle ce qui doit être vu.",
+          "Une percée de compréhension éclaire la relation.",
+          "L'Épée de la vérité amoureuse tranche les voiles – la clarté dans le cœur révèle ce que les illusions romantiques cachaient aux yeux de l'âme.",
+          "Si tu as besoin de parler franchement dans ta relation, c'est le moment. La vérité dite avec amour renforce le lien.",
+          "La clarté sur tes sentiments arrive. Accueille-la avec courage – savoir ce que tu veux vraiment est le premier pas vers le bonheur."
+        ]
+      },
+      {
+        "id": 51,
+        "texts": [
+          "Décision relationnelle difficile. Refus de voir la réalité de la situation.",
+          "Le cœur est partagé – mais le choix ne peut être évité indéfiniment.",
+          "L'amour demande parfois de choisir. L'évitement ne résout rien.",
+          "Les deux lames de l'amour et de la raison se croisent devant le cœur – l'âme hésite entre deux chemins aussi attirants que terrifiants.",
+          "Tu ne peux pas rester dans cette zone grise relationnelle éternellement. Pose-toi la question : qu'est-ce que tu veux vraiment ?",
+          "L'hésitation amoureuse est naturelle, mais elle fait aussi souffrir. Accorde-toi le droit de choisir ce qui te rend vraiment heureux."
+        ]
+      },
+      {
+        "id": 52,
+        "texts": [
+          "Chagrin d'amour ou trahison. Période de douleur mais aussi de croissance.",
+          "L'amour a blessé – laisse les larmes couler pour que le cœur puisse guérir.",
+          "La peine de cœur enseigne ce que les mots ne peuvent dire.",
+          "Les trois lames de la trahison amoureuse percent le cœur – mais de cette blessure sacrée jaillira la fontaine d'un amour plus profond et plus sage.",
+          "Le chagrin d'amour fait mal, mais il ne te brise pas. Tu apprendras de cette expérience et tu aimeras à nouveau – différemment, plus sagement.",
+          "Ton cœur a le droit de saigner. La peine de cœur prouve la profondeur de tes sentiments – et cette même profondeur te permettra d'aimer encore."
+        ]
+      },
+      {
+        "id": 53,
+        "texts": [
+          "Besoin de temps seul dans la relation. Récupération émotionnelle.",
+          "L'amour aussi a besoin de pauses – le retrait temporaire renforce le lien.",
+          "La relation bénéficie de l'espace que le repos apporte à chacun.",
+          "Les quatre épées du repos amoureux protègent l'espace sacré du cœur – la relation se renforce dans le silence partagé et le respect de la solitude.",
+          "Dis à ton partenaire que tu as besoin d'un moment pour toi. Ce n'est pas un rejet – c'est du respect de soi qui vous fera du bien à tous les deux.",
+          "Prendre de l'espace dans une relation n'est pas un signe de faiblesse. C'est un acte de maturité qui permet à l'amour de respirer."
+        ]
+      },
+      {
+        "id": 54,
+        "texts": [
+          "Conflit relationnel ou victoire qui blesse les deux parties.",
+          "L'amour ne se gagne pas par la défaite de l'autre – cherche la réconciliation.",
+          "Les disputes où l'ego gagne sont des défaites pour l'amour.",
+          "Les épées du conflit amoureux laissent les deux guerriers blessés – l'ego a gagné la bataille mais l'amour a perdu la guerre sacrée du cœur.",
+          "Dans un couple, il n'y a pas de gagnant quand il y a une dispute. Cherche la solution ensemble – vous êtes dans la même équipe.",
+          "La dispute vous a tous les deux blessés. Mets ton orgueil de côté et fais le premier pas vers la réconciliation – ton cœur t'en sera reconnaissant."
+        ]
+      },
+      {
+        "id": 55,
+        "texts": [
+          "Transition relationnelle vers une meilleure situation. Guérison après conflit.",
+          "L'amour navigue vers des eaux plus sereines – laisse le passage se faire.",
+          "La relation traverse une transition nécessaire vers l'harmonie.",
+          "La barque de l'amour traverse les eaux de la réconciliation – le couple blessé navigue ensemble vers les rivages de la guérison émotionnelle.",
+          "La relation évolue vers quelque chose de meilleur, même si la transition est inconfortable. Reste patient – vous êtes sur le bon chemin.",
+          "Que ce soit la guérison après un conflit ou le passage à une nouvelle étape, l'amour grandit à travers les transitions. Naviguez ensemble."
+        ]
+      },
+      {
+        "id": 56,
+        "texts": [
+          "Secrets ou tromperie dans la relation. Besoin d'honnêteté.",
+          "L'amour ne supporte pas bien les secrets – examine ce que tu caches.",
+          "La relation souffre de ce qui n'est pas dit. La vérité libère.",
+          "Les sept ombres du secret amoureux planent sur la relation – les épées cachées sous le lit conjugal blessent l'amour qui demande la vérité.",
+          "Les secrets dans un couple sont des bombes à retardement. Si tu caches quelque chose, trouve le courage d'en parler – la confiance se construit sur l'honnêteté.",
+          "Si tu sens que ton partenaire te cache quelque chose, aborde le sujet avec calme et sans accusation. Le dialogue résout plus de choses que l'enquête."
+        ]
+      },
+      {
+        "id": 57,
+        "texts": [
+          "Sentiment d'être piégé dans une relation. Limitations auto-imposées.",
+          "L'amour ne devrait pas être une prison – examine ce qui te retient vraiment.",
+          "La peur t'enchaîne à une situation qui pourrait changer si tu le choisissais.",
+          "Les huit épées de la prison amoureuse entourent le cœur bandé – les chaînes de la peur et du doute retiennent un amour qui pourrait s'envoler libre.",
+          "Te sens-tu piégé dans ta relation ? Examine si c'est la situation ou tes peurs qui te retiennent. La conversation honnête est la clé.",
+          "Le sentiment d'enfermement amoureux est douloureux. Tu as des choix, même s'ils semblent invisibles en ce moment. Prends le temps de les voir."
+        ]
+      },
+      {
+        "id": 58,
+        "texts": [
+          "Anxiété relationnelle ou inquiétudes amoureuses. Peur excessive.",
+          "Les peurs de l'amour tourmentent la nuit – mais sont-elles fondées ?",
+          "L'inquiétude pour la relation vole la joie du présent. Respire.",
+          "Les neuf épées de l'anxiété amoureuse percent la nuit du cœur – les peurs non dites grossissent dans l'obscurité du doute et de l'insécurité.",
+          "Tes inquiétudes amoureuses sont-elles basées sur des faits ou sur des scénarios imaginaires ? Distinguer les deux changera ta perspective.",
+          "L'anxiété dans l'amour est courante, surtout quand on tient profondément à quelqu'un. Partage tes peurs avec ton partenaire – la vulnérabilité renforce le lien."
+        ]
+      },
+      {
+        "id": 59,
+        "texts": [
+          "Fin d'une relation ou trahison profonde. Douleur mais aussi libération.",
+          "L'amour meurt pour renaître autrement – accepte la fin pour trouver le renouveau.",
+          "La trahison ou la fin brutale ouvre paradoxalement la porte à un nouvel amour.",
+          "Les dix épées de la fin amoureuse transpercent le cœur – mais l'aube dorée se lève sur les ruines d'un amour mort, promettant la renaissance sacrée du cœur.",
+          "Cette fin amoureuse est brutale, mais elle te libère pour quelque chose de mieux. Ne reste pas dans les ruines – avance vers le nouveau.",
+          "La douleur de cette séparation est immense. Pleure, ressens, guéris – mais sache que ton cœur aimera à nouveau, et cette fois avec plus de sagesse."
+        ]
+      },
+      {
+        "id": 60,
+        "texts": [
+          "Communication directe en amour. Messages importants à venir.",
+          "La curiosité sur l'autre approfondit la connexion – pose des questions.",
+          "L'honnêteté intellectuelle renforce les liens amoureux.",
+          "Le Page porte un message d'amour sur les ailes du vent – l'esprit curieux découvre de nouvelles facettes de l'être aimé en posant les bonnes questions.",
+          "Pose des questions à ton partenaire – pas des interrogatoires, mais des questions sincères. Tu seras surpris de ce que tu découvriras, même après des années.",
+          "La communication ouverte et curieuse est le secret des couples qui durent. Montre ton intérêt – l'autre se sentira vu et apprécié."
+        ]
+      },
+      {
+        "id": 61,
+        "texts": [
+          "Poursuite amoureuse audacieuse ou communication directe. Passion.",
+          "L'amour charge à l'attaque – mais parfois la douceur conquiert mieux.",
+          "La détermination romantique impressionne, mais attention à ne pas écraser.",
+          "Le Cavalier de l'amour galope vers sa conquête avec l'épée de la passion – la détermination romantique impressionne mais risque d'écraser la délicatesse du cœur.",
+          "Si tu veux quelqu'un, montre-le. Mais avec respect et attention – la poursuite agressive fait fuir. L'audace avec douceur est irrésistible.",
+          "Ton intensité amoureuse est séduisante. Vérifie juste que l'autre est prêt à recevoir cette énergie – l'amour est un duo, pas un solo."
+        ]
+      },
+      {
+        "id": 62,
+        "texts": [
+          "Communication claire et honnête en amour. Indépendance dans la relation.",
+          "L'amour mature parle vrai – ton honnêteté renforce le lien.",
+          "L'indépendance émotionnelle enrichit plutôt qu'elle n'isole.",
+          "La Reine de l'amour lucide brandit l'épée de la vérité relationnelle – l'indépendance émotionnelle n'est pas froideur mais sagesse du cœur éclairé.",
+          "L'honnêteté dans le couple est essentielle, mais la manière compte autant que le message. Dis ce que tu penses avec amour.",
+          "Ton indépendance n'est pas un obstacle à l'amour – c'est ta force. La bonne personne admirera ta clarté et ton intégrité."
+        ]
+      },
+      {
+        "id": 63,
+        "texts": [
+          "Communication rationnelle en amour. Besoin d'équilibre cœur-esprit.",
+          "L'amour guidé par l'intellect seul manque de chaleur – équilibre raison et sentiment.",
+          "La relation bénéficie de la clarté mais a aussi besoin de compassion.",
+          "Le Roi de l'amour raisonné cherche l'équilibre entre le cœur et l'esprit – la sagesse amoureuse demande que l'épée de la raison serve le cœur, non le contrôle.",
+          "L'amour a besoin de ta tête ET de ton cœur. Si tu es trop dans l'analyse, lâche le contrôle et laisse-toi ressentir – la vulnérabilité n'est pas une faiblesse.",
+          "Ta stabilité émotionnelle est un ancrage pour ta relation. Continue d'offrir cette présence rassurante tout en laissant aussi de la place à la spontanéité."
+        ]
+      },
+      {
+        "id": 64,
+        "texts": [
+          "Nouvelle relation stable ou amélioration de la sécurité relationnelle.",
+          "L'amour prend racine dans le sol fertile de la stabilité partagée.",
+          "Les fondations amoureuses se construisent sur la sécurité mutuelle.",
+          "Le Denier de l'amour naissant se plante dans la terre fertile du cœur – la relation trouve ses racines dans le sol sacré de la stabilité et de la confiance.",
+          "Si tu commences une nouvelle relation, construis-la sur des bases solides : honnêteté, respect, confiance. Le reste suivra naturellement.",
+          "L'amour se nourrit aussi de sécurité. Créer un espace de confiance mutuelle est le plus beau cadeau que tu puisses offrir à ta relation."
+        ]
+      },
+      {
+        "id": 65,
+        "texts": [
+          "Équilibre entre relation et autres responsabilités. Adaptabilité nécessaire.",
+          "L'amour demande sa part d'attention dans la danse des priorités.",
+          "La relation et la vie s'équilibrent quand les deux sont honorées.",
+          "Les deux deniers de l'amour et de la vie quotidienne dansent ensemble – l'équilibre sacré du cœur demande que la relation ait sa place dans la danse.",
+          "Ta relation a besoin d'attention même quand la vie est chargée. Un petit geste quotidien suffit – un message, un câlin, cinq minutes de présence vraie.",
+          "Jongler entre amour et responsabilités est un défi universel. Ne culpabilise pas – fais de ton mieux et communique quand tu es débordé."
+        ]
+      },
+      {
+        "id": 66,
+        "texts": [
+          "Une relation qui se construit à deux. Planification commune de l'avenir.",
+          "L'amour se construit brique par brique, avec des efforts partagés.",
+          "Le partenariat demande que chacun apporte ses compétences uniques.",
+          "Les trois pierres de la construction amoureuse s'empilent avec soin – le couple bâtit ensemble le temple de son avenir commun, pierre par pierre.",
+          "Planifiez ensemble : un voyage, un projet de vie, un simple week-end. Construire à deux renforce le lien et crée des souvenirs partagés.",
+          "Chaque partenaire apporte quelque chose d'unique à la relation. Reconnais et célèbre les forces de l'autre – c'est ainsi qu'on construit un couple solide."
+        ]
+      },
+      {
+        "id": 67,
+        "texts": [
+          "Possessivité ou besoin de contrôle dans la relation. Sécurité excessive.",
+          "L'amour s'étouffe quand on le serre trop fort – desserre tes mains.",
+          "La sécurité émotionnelle véritable n'a pas besoin de contrôler l'autre.",
+          "Les quatre deniers de la possessivité amoureuse enchaînent le cœur – l'amour véritable ne s'agrippe pas, il fait confiance et laisse l'autre être libre.",
+          "La jalousie ou le contrôle étouffe l'amour. Si tu as peur de perdre, la solution n'est pas de serrer plus fort – c'est de construire la confiance.",
+          "Le besoin de sécurité dans l'amour est normal. Mais la vraie sécurité vient de la confiance mutuelle, pas du contrôle. Lâche prise et fais confiance."
+        ]
+      },
+      {
+        "id": 68,
+        "texts": [
+          "Difficultés relationnelles ou sentiment d'exclusion amoureuse.",
+          "L'amour traverse une épreuve – mais le soutien existe si tu le cherches.",
+          "Les temps difficiles testent l'amour – ceux qui restent prouvent leur valeur.",
+          "Les deux cœurs errent dans le froid de l'épreuve – mais la flamme de l'amour attend derrière la porte si les deux osent l'ouvrir ensemble.",
+          "La relation traverse un moment difficile. Appuyez-vous l'un sur l'autre plutôt que de vous isoler – l'épreuve peut renforcer le lien si vous la traversez ensemble.",
+          "Te sentir exclu ou rejeté en amour fait très mal. Mais cette souffrance te guide vers ce que tu veux vraiment – et vers quelqu'un qui te verra pleinement."
+        ]
+      },
+      {
+        "id": 69,
+        "texts": [
+          "Équilibre entre donner et recevoir en amour. Générosité mutuelle.",
+          "L'amour prospère dans la réciprocité – les deux partenaires nourrissent l'union.",
+          "La générosité amoureuse crée l'abondance relationnelle.",
+          "La balance de l'amour pèse les dons du cœur – la réciprocité sacrée nourrit l'union quand les deux partenaires donnent et reçoivent avec la même grâce.",
+          "L'amour équilibré est celui où chacun donne et reçoit. Vérifie : donnes-tu autant que tu reçois ? Reçois-tu autant que tu donnes ?",
+          "La générosité dans l'amour crée un cycle vertueux. Un petit geste d'attention, un mot tendre – ces dons quotidiens sont le ciment du couple."
+        ]
+      },
+      {
+        "id": 70,
+        "texts": [
+          "Évaluation de la relation. Patience dans la croissance amoureuse.",
+          "L'amour mûrit avec le temps – n'arrache pas ce qui n'a pas encore fleuri.",
+          "La relation demande une évaluation honnête : les efforts sont-ils réciproques ?",
+          "Les sept deniers de l'amour patient attendent dans le jardin du cœur – la relation la plus belle est celle qui prend le temps de s'enraciner profondément.",
+          "Évalue ta relation avec honnêteté : est-ce qu'elle grandit ? Est-ce que vous évoluez ensemble ? Si oui, patience. Si non, réfléchis.",
+          "L'amour profond ne se construit pas en un jour. Chaque conversation, chaque moment partagé est un investissement qui portera ses fruits."
+        ]
+      },
+      {
+        "id": 71,
+        "texts": [
+          "Travail sur la relation. Développement des compétences relationnelles.",
+          "L'amour s'améliore par l'effort conscient – travaille ton art d'aimer.",
+          "La relation demande le même dévouement qu'un artisan à son œuvre.",
+          "L'artisan de l'amour façonne la relation avec la patience et le soin du maître – chaque geste d'attention polit le joyau de l'union.",
+          "L'amour est une compétence qui se travaille. Lis un livre sur la communication de couple, essaie une nouvelle façon d'exprimer ta tendresse.",
+          "Investir dans ta relation comme un artisan dans son œuvre, c'est la plus belle preuve d'amour. Chaque petit effort quotidien compte."
+        ]
+      },
+      {
+        "id": 72,
+        "texts": [
+          "Indépendance dans l'amour. Relation qui enrichit sans créer de dépendance.",
+          "L'amour de soi précède l'amour de l'autre – ta plénitude attire la plénitude.",
+          "La relation prospère quand les deux partenaires sont complets en eux-mêmes.",
+          "La dame de l'amour indépendant trône dans son jardin de roses – l'union qui enrichit sans enchaîner est le plus noble des amours.",
+          "Ton indépendance est attirante. La bonne personne sera celle qui admirera ta force plutôt que d'essayer de la diminuer.",
+          "L'amour le plus sain est celui entre deux personnes qui n'ont pas besoin l'une de l'autre mais qui se choisissent chaque jour. C'est ce que tu mérites."
+        ]
+      },
+      {
+        "id": 73,
+        "texts": [
+          "Amour stable et familial. Engagement à long terme et création de foyer.",
+          "L'amour construit des dynasties – l'union crée un héritage pour les générations.",
+          "La relation mûrit vers la stabilité familiale et la création d'un héritage commun.",
+          "Les dix deniers de l'amour dynastique brillent sur le foyer – l'union sacrée crée un héritage d'amour qui bénira les générations à venir.",
+          "Ta relation a le potentiel de créer quelque chose de durable. Investissez ensemble dans votre avenir commun – projets, famille, valeurs partagées.",
+          "L'amour que vous construisez ensemble est un héritage vivant. Chaque moment de bonheur partagé vous enrichit tous les deux, et aussi ceux qui vous entourent."
+        ]
+      },
+      {
+        "id": 74,
+        "texts": [
+          "Nouvel apprentissage dans l'amour ou relation qui enseigne.",
+          "Le jeune amour apprend en chemin – sois patient avec ses leçons.",
+          "La curiosité amoureuse ouvre des portes vers une connexion plus profonde.",
+          "Le Page de l'amour contemple le denier du cœur naissant – chaque relation est un apprentissage sacré qui enseigne l'art d'aimer.",
+          "Si tu débutes en amour, sois patient avec toi-même. Chaque relation t'apprend quelque chose – même celles qui ne durent pas.",
+          "La curiosité envers ton partenaire garde la relation vivante. Pose des questions, découvre de nouvelles facettes – l'amour est un apprentissage constant."
+        ]
+      },
+      {
+        "id": 75,
+        "texts": [
+          "Relation stable et fiable. Progression lente mais sûre.",
+          "L'amour se construit par la constance et la fiabilité quotidienne.",
+          "La relation progresse à son rythme – la patience est ton alliée.",
+          "Le Cavalier de l'amour stable avance avec la constance du soleil – chaque jour de fidélité ajoute une pierre au château de l'union durable.",
+          "L'amour romantique est excitant, mais c'est l'amour quotidien qui dure. Les petits gestes constants valent plus que les grands gestes occasionnels.",
+          "Ta fiabilité dans la relation est un cadeau précieux. La constance rassure et approfondit le lien – continue à être cette présence stable."
+        ]
+      },
+      {
+        "id": 76,
+        "texts": [
+          "Amour nourrissant et abondant. Partenaire généreux et stable.",
+          "L'amour de la Reine enveloppe et nourrit – offre cette sécurité à ton union.",
+          "La relation prospère dans l'atmosphère d'abondance et de soin mutuel.",
+          "La Reine de l'amour abondant enveloppe son union dans le manteau de la tendresse – le foyer qu'elle crée est un sanctuaire de chaleur et de sécurité.",
+          "Montre ton amour par des actes concrets : un repas préparé avec soin, un espace bien tenu, une présence constante. L'amour se vit aussi dans le quotidien.",
+          "L'amour que tu offres est chaleureux et nourrissant. Ton partenaire se sent en sécurité grâce à toi – c'est le plus beau des cadeaux."
+        ]
+      },
+      {
+        "id": 77,
+        "texts": [
+          "Partenaire stable et généreux. Relation matériellement sécurisante.",
+          "L'amour royal offre sécurité et protection – sois le roi bienveillant de ton foyer.",
+          "La relation prospère sur les fondations solides de la stabilité partagée.",
+          "Le Roi de l'amour prospère offre son trône en partage – la relation royale repose sur les fondations d'or de la stabilité, de la générosité et de la protection mutuelle.",
+          "La sécurité matérielle est un cadeau pour ta relation, mais ne laisse pas le travail prendre toute la place. Ta présence compte plus que ton portefeuille.",
+          "Ton amour stable et protecteur est un ancrage pour ta famille. Continue à offrir cette sécurité tout en restant émotionnellement présent et accessible."
+        ]
+      }
+    ]
+  },
+  "birthCard": {
+    "yearMin": 1900,
+    "copy": {
+      "form": {
+        "day": "Jour",
+        "month": "Mois",
+        "year": "Année de naissance",
+        "submit": "Calculer ma carte"
+      },
+      "result": {
+        "overline": "Tes cartes de naissance",
+        "personality": "Carte de personnalité",
+        "soul": "Carte de l’âme",
+        "both": "Carte de personnalité et de l’âme",
+        "middle": "Carte de liaison",
+        "calc": "Le calcul",
+        "again": "Calculer une autre date"
+      },
+      "how": [
+        "Additionne le jour, le mois et l’année de ta naissance comme des nombres entiers. Le 6 mai 1969 donne 6 + 5 + 1969 = 1980.",
+        "Additionne les chiffres de ce nombre. Si le résultat dépasse 22, additionne encore ses chiffres. Le nombre obtenu est celui de ta carte de personnalité parmi les Arcanes Majeurs du tarot Rider-Waite-Smith. Le 22 correspond à la carte Le Mat, qui porte le numéro 0 dans le jeu.",
+        "Pour la carte de l’âme, additionne les chiffres du nombre de la carte de personnalité jusqu’à ce qu’il ne reste qu’un chiffre. Si le premier résultat n’a déjà qu’un chiffre, la carte de personnalité et la carte de l’âme sont la même carte.",
+        "Un cas est particulier : le 19 devient d’abord 10, puis 1. Avec le 19, on a donc trois cartes : Le Soleil, La Roue de Fortune et Le Magicien.",
+        "Cette méthode a été diffusée dans les années 1980 par les autrices américaines Angeles Arrien et Mary K. Greer. On parle aussi de carte de vie ou d’arcane de naissance."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "text": "Comme carte de naissance, elle vient du 22, le seul résultat à deux chiffres qui n’a pas de numéro à lui dans le jeu. Elle décrit des personnes qui préfèrent partir plutôt que planifier longtemps, et qu’une issue ouverte effraie moins qu’une issue arrêtée. Ta force est un regard sans a priori : tu poses la question que les autres croient réglée. Ce qu’il y a à apprendre, c’est de tenir quand le charme du début est passé. La carte de l’âme qui l’accompagne est L'Empereur : elle rappelle que la liberté a besoin d’un sol où se poser."
+      },
+      {
+        "id": 1,
+        "text": "Avec les dates de naissance actuelles, cette carte n’est jamais la carte de personnalité : c’est la carte de l’âme qui accompagne La Roue de Fortune et Le Soleil. Elle représente la capacité de faire quelque chose de ce qui est là : sur la table se trouvent le bâton, la coupe, l’épée et le pentacle, et rien ne manque. Comme carte de l’âme, elle interroge moins le talent que la visée : à quoi donnes-tu ton attention ? Ceux qui l’ont apprennent souvent que les choses portent quand la parole et l’acte s’accordent. Sa part d’ombre, c’est l’esbroufe : briller sans rien vouloir dire."
+      },
+      {
+        "id": 2,
+        "text": "C’est la carte de ceux qui écoutent d’abord et parlent ensuite. Comme carte de naissance, elle décrit une perception fine des ambiances et de ce qui reste non dit. Tu as besoin de retrait pour savoir ce que tu penses, et les décisions prises dans l’urgence te conviennent moins que celles qui ont pu mûrir. Ce qu’il y a à apprendre : te fier à ce que tu sais et le dire, au lieu de le garder pour toi. Comme carte de l’âme, elle accompagne La Justice et Le Jugement, et leur laisse la même question : que dit la voix intérieure avant de juger ?"
+      },
+      {
+        "id": 3,
+        "text": "Cette carte parle d’une croissance à laquelle on laisse du temps. Comme carte de naissance, elle décrit des personnes qui savent faire prospérer les choses : un projet, un jardin, un foyer, d’autres personnes. Tu perçois le monde surtout par les sens et tu te sens bien là où il y a de l’abondance et de la beauté. Ce qu’il y a à apprendre, c’est la mesure du soin : donner sans t’oublier, et laisser partir ce qui a grandi. Comme carte de l’âme, elle accompagne Le Pendu et Le Monde et leur apporte la patience. Certaines choses ne s’accélèrent pas, elles se nourrissent."
+      },
+      {
+        "id": 4,
+        "text": "C’est la carte de l’ordre qui porte. Comme carte de naissance, elle décrit des personnes qui prennent des responsabilités, bâtissent des structures et tiennent parole. Tu penses en termes de rôles et de limites, et tu donnes ainsi un appui aux autres, parfois plus qu’ils n’en demandent. Ce qu’il y a à apprendre, c’est la différence entre diriger et contrôler : la règle est faite pour les gens, non l’inverse. Comme carte de l’âme, elle accompagne La Mort et Le Mat. À l’une elle donne la force de rebâtir après une fin, à l’autre un point fixe d’où partir."
+      },
+      {
+        "id": 5,
+        "text": "Cette carte représente le savoir qui se transmet. Comme carte de naissance, elle décrit des personnes pour qui les valeurs, les rites et l’appartenance comptent, et qui aiment enseigner, accompagner ou servir d’intermédiaire. Tu demandes à quoi sert une règle, et tu te sens chez toi là où un groupe porte quelque chose en commun. Ce qu’il y a à apprendre : examiner ce qui t’a été transmis au lieu de l’accepter ou de le rejeter en bloc, et trouver la conviction qui reste quand personne ne regarde. Comme carte de l’âme, elle accompagne La Tempérance et lui donne un étalon intérieur pour le bon dosage."
+      },
+      {
+        "id": 6,
+        "text": "Cette carte parle moins de romance que de choix. Comme carte de naissance, elle décrit des personnes qui se comprennent à travers la relation : dans l’échange, face à l’autre, en pesant deux possibilités. Tu sens vite si une chose te correspond, et tu souffres quand il faut agir contre tes valeurs. Ce qu’il y a à apprendre, c’est la décision entière : dire oui et laisser vraiment partir ce que ce oui écarte. Comme carte de l’âme, elle accompagne Le Diable, où elle montre que derrière tout lien devenu étroit il y a eu un choix libre."
+      },
+      {
+        "id": 7,
+        "text": "C’est la carte de la direction. Comme carte de naissance, elle décrit des personnes à la volonté forte, qui ont besoin d’un but et s’agitent quand rien n’avance. Les deux sphinx devant le char regardent dans des sens différents, et ton art consiste à tenir ensemble des élans contraires sans en faire taire aucun. Ce qu’il y a à apprendre : la vitesse n’est pas le progrès, et toute résistance n’est pas un adversaire. Comme carte de l’âme, elle accompagne La Tour et lui donne la capacité de retrouver un cap après une rupture."
+      },
+      {
+        "id": 8,
+        "text": "La carte montre une femme qui referme calmement la gueule d’un lion, sans aucune arme. Comme carte de naissance, elle décrit des personnes dont la force est discrète : patience, chaleur, endurance. Tu sais faire avec les émotions violentes, les tiennes et celles des autres, sans les écraser. Ce qu’il y a à apprendre : ne pas dompter la colère et le désir jusqu’à ce qu’il n’en reste rien, mais t’en servir comme d’un moteur. Comme carte de l’âme, elle accompagne L'Étoile, car l’espoir a besoin de ténacité pour être plus qu’une jolie pensée."
+      },
+      {
+        "id": 9,
+        "text": "Le personnage de cette carte porte lui-même sa lanterne. Comme carte de naissance, elle décrit des personnes qui vont au fond des choses et ont besoin de distance pour cela. Tu apprends mieux seul et à ton rythme, et les réponses de surface te suffisent rarement. Beaucoup de personnes qui ont cette carte deviennent des conseillers recherchés, justement parce qu’elles ne s’imposent pas. Ce qu’il y a à apprendre : faire du retrait une source et non une cachette, et partager ce que tu trouves. Comme carte de l’âme, elle accompagne La Lune et lui prête une lumière pour les passages flous."
+      },
+      {
+        "id": 10,
+        "text": "Comme carte de personnalité, elle décrit des personnes qui remarquent tôt le changement et savent s’ajuster à une situation nouvelle. Tu penses en cycles : ce qui est en haut n’y reste pas, ce qui est en bas non plus, et cela te garde plus calme que d’autres quand les choses tournent. Ce qu’il y a à apprendre : distinguer ce que tu peux influencer de ce qu’on ne peut qu’accompagner. Ta carte de l’âme est alors Le Magicien : là où la roue amène le changement, elle demande ce que tu en fais. Dans le trio du 19, cette carte se place aussi entre Le Soleil et Le Magicien."
+      },
+      {
+        "id": 11,
+        "text": "Le personnage tient une balance et une épée : peser et trancher. Comme carte de personnalité, elle décrit des personnes au sens aigu de l’équité, qui pensent ensemble la cause et l’effet et répondent de leurs décisions. Tu supportes mal ce qui ne colle pas et tu veux savoir comment les choses se sont vraiment passées. Ce qu’il y a à apprendre : être juste sans devenir dur, y compris envers toi. La carte de l’âme qui l’accompagne est La Papesse. Elle ajoute au jugement net ce qui ne se prouve pas, et rappelle que le non-dit fait aussi partie de la vérité."
+      },
+      {
+        "id": 12,
+        "text": "Le personnage est suspendu de son plein gré : le visage est paisible, une auréole entoure la tête. Comme carte de personnalité, elle décrit des personnes qui voient les choses autrement que la majorité et savent attendre qu’une réponse soit mûre. Tu trouves souvent la solution au moment précis où tu cesses de la forcer. Ce qu’il y a à apprendre : distinguer le lâcher-prise de l’immobilité, et ne pas te sacrifier pour les autres là où il faudrait un non clair. La carte de l’âme qui l’accompagne est L'Impératrice : elle fait de la pause un temps où quelque chose pousse."
+      },
+      {
+        "id": 13,
+        "text": "Au tarot, cette carte désigne la fin d’une étape et non la mort physique ; cela vaut aussi pour la carte de naissance. Comme carte de personnalité, elle décrit des personnes qui connaissent bien les passages : tu sens tôt quand une chose est finie et tu sais lâcher là où d’autres s’accrochent encore. Souvent, tu accompagnes les autres dans leurs changements. Ce qu’il y a à apprendre : ne pas clore trop vite, et dire vraiment adieu à ce qui s’achève. La carte de l’âme qui l’accompagne est L'Empereur : une fois le terrain dégagé, elle rebâtit et donne au changement une forme solide."
+      },
+      {
+        "id": 14,
+        "text": "La carte montre un ange qui fait passer de l’eau d’une coupe à l’autre. Comme carte de personnalité, elle décrit des personnes qui relient les contraires : tu fais le médiateur, tu mélanges, tu trouves la dose qui convient. Les extrêmes ne te ressemblent pas, et tu atteins tes buts par la constance plus que par les coups de force. Ce qu’il y a à apprendre : ne pas confondre l’équilibre avec la peur du conflit, car un mélange a parfois besoin d’un ingrédient franc. La carte de l’âme qui l’accompagne est Le Pape. Elle donne à ton sens de la mesure une conviction sur laquelle te régler."
+      },
+      {
+        "id": 15,
+        "text": "Cette carte nomme ce à quoi nous tenons trop. Comme carte de personnalité, elle décrit des personnes qui ont un grand appétit de vivre, de l’humour et un œil précis pour le pouvoir, le désir et la dépendance, chez elles comme chez les autres. Les tabous t’impressionnent peu et tu dis ce qu’on tait d’habitude. Sur l’image, les chaînes pendent, lâches, autour du cou. Ce qu’il y a à apprendre : voir ce qui t’attache et décider si tu le veux. La carte de l’âme qui l’accompagne est Les Amoureux : elle rappelle que tout lien reste un choix, qu’on peut renouveler ou défaire."
+      },
+      {
+        "id": 16,
+        "text": "La carte montre l’instant où quelque chose d’intenable s’effondre. Comme carte de personnalité, elle décrit des personnes qui supportent mal les fausses sécurités : tu dis la vérité qui dérange et tu remets en mouvement les situations bloquées, pas toujours pour le plaisir de tous. Les crises t’effraient moins que d’autres, parce que tu sais que la clarté vient après. Ce qu’il y a à apprendre : ne pas abattre ce qui n’avait besoin que d’une réparation. La carte de l’âme qui l’accompagne est Le Chariot : elle donne à cette énergie libératrice une direction, pour qu’un chemin commence après la secousse."
+      },
+      {
+        "id": 17,
+        "text": "Dans le jeu, cette carte suit la tour qui tombe : ensuite, on revoit le ciel. Comme carte de personnalité, elle décrit des personnes qui donnent confiance aux autres sans rien enjoliver. Tu as du flair pour ce qui serait possible et tu restes fidèle à tes idéaux même quand le quotidien est plus terne. La femme de l’image verse de l’eau sur la terre et dans le bassin, car donner et remplir vont ensemble. Ce qu’il y a à apprendre : faire de la vision un premier pas. La carte de l’âme La Force y aide, avec patience et endurance."
+      },
+      {
+        "id": 18,
+        "text": "La lumière de cette carte n’éclaire qu’à moitié : on voit les contours, pas les détails. Comme carte de personnalité, elle décrit des personnes à l’imagination forte, aux rêves vifs et au sens fin des ambiances. Tu perçois ce qui se trouve sous la surface, et tu as souvent un talent créatif ou le don du contact. Ce qu’il y a à apprendre : séparer le pressentiment de la crainte, car toute sensation n’est pas un fait. La carte de l’âme L'Hermite y aide. Elle représente ta propre lumière, avec laquelle tu vérifies pas à pas ce qui est vraiment là."
+      },
+      {
+        "id": 19,
+        "text": "C’est la seule carte de personnalité à deux compagnes : le 19 devient 10, et le 10 devient 1. Elle décrit des personnes qui dégagent de la chaleur, aiment être vues et communiquent leur joie de vivre. Tu vas vers le monde ouvertement et tu montres ce que tu sais faire. Ce qu’il y a à apprendre : accepter aussi les jours où tu ne rayonnes pas, et laisser les autres briller à côté de toi. La carte La Roue de Fortune rappelle que tout avance par cycles. La carte de l’âme Le Magicien demande vers quoi tu veux diriger ton énergie."
+      },
+      {
+        "id": 20,
+        "text": "Sur l’image, des personnes se lèvent parce qu’on les appelle. Comme carte de personnalité, elle décrit ceux qui réexaminent leur vie encore et encore et sont capables d’un nouveau départ qui est plus qu’un changement d’adresse. Tu sais faire un bilan, pardonner et clore en conscience une étape ancienne. Souvent, tu sens nettement à quoi tu es appelé. Ce qu’il y a à apprendre : garder un jugement doux sur toi et sur les autres, et ne pas attendre le grand appel. La carte de l’âme La Papesse t’aide à entendre cet appel à voix basse, de l’intérieur."
+      },
+      {
+        "id": 21,
+        "text": "Les Arcanes Majeurs s’achèvent avec cette carte : un cercle se ferme. Comme carte de personnalité, elle décrit des personnes qui gardent l’ensemble en vue, mènent les choses à leur terme et se sentent chez elles dans bien des milieux. Tu relies ce qui va ensemble et tu es en paix quand une chose tombe juste. Ce qu’il y a à apprendre vient après la fin : ne pas t’installer dans l’accompli, mais commencer le cercle suivant, et supporter l’inachevé. La carte de l’âme L'Impératrice veille à ce que le plaisir de grandir compte plus que le résultat fini."
+      }
+    ]
+  },
+  "yearCard": {
+    "copy": {
+      "form": {
+        "day": "Jour",
+        "month": "Mois",
+        "year": "Année",
+        "submit": "Calculer ma carte de l’année"
+      },
+      "result": "Ta carte de l’année {year}",
+      "again": "Calculer pour une autre personne",
+      "universalTitle": "La carte de l’année {year} : {card}",
+      "universalText": "Indépendamment des anniversaires, chaque année a aussi sa propre carte : il suffit d’additionner les chiffres de l’année. Pour {year}, on obtient {card}. Elle décrit l’ambiance que tout le monde partage, tandis que ta carte de l’année personnelle montre comment tu la vis.",
+      "how": [
+        "Additionne le jour et le mois de ton anniversaire au nombre de l’année qui t’intéresse. Ton année de naissance ne compte pas.",
+        "Additionne les chiffres du résultat et recommence jusqu’à obtenir 22 ou moins. Ce nombre correspond au numéro d’un Arcane Majeur du tarot Rider-Waite-Smith ; le 22 représente Le Mat (0)."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "theme": "Une année de départ : essayer du nouveau sans tout savoir d’avance."
+      },
+      {
+        "id": 1,
+        "theme": "Une année de concrétisation : tu as plus d’outils que tu ne le crois, c’est le moment de t’en servir."
+      },
+      {
+        "id": 2,
+        "theme": "Une année de compréhension silencieuse : intuition, retrait et ce qui se lit entre les lignes."
+      },
+      {
+        "id": 3,
+        "theme": "Une année de croissance : abondance, créativité et soin de toi comme des autres."
+      },
+      {
+        "id": 4,
+        "theme": "Une année de structure : des décisions claires, des responsabilités et des bases solides."
+      },
+      {
+        "id": 5,
+        "theme": "Une année d’apprentissage : remettre en question tes valeurs, approfondir tes connaissances, trouver de bons maîtres… ou en être un."
+      },
+      {
+        "id": 6,
+        "theme": "Une année de choix : des relations et des décisions que tu assumes de tout cœur."
+      },
+      {
+        "id": 7,
+        "theme": "Une année de direction : poursuivre tes objectifs et rassembler les forces qui tirent dans des sens différents."
+      },
+      {
+        "id": 8,
+        "theme": "Une année de force intérieure : patience, courage et bienveillance envers toi-même."
+      },
+      {
+        "id": 9,
+        "theme": "Une année de recueillement : moins de bruit, plus de clarté sur ce qui compte vraiment pour toi."
+      },
+      {
+        "id": 10,
+        "theme": "Une année de tournants : des cycles se ferment, d’autres commencent ; la souplesse aide."
+      },
+      {
+        "id": 11,
+        "theme": "Une année d’équilibre : honnêteté, décisions justes et conséquences de tes propres actes."
+      },
+      {
+        "id": 12,
+        "theme": "Une année de changement de regard : faire une pause, lâcher prise et voir les choses autrement."
+      },
+      {
+        "id": 13,
+        "theme": "Une année de transformation : dire adieu à l’ancien pour faire place au nouveau."
+      },
+      {
+        "id": 14,
+        "theme": "Une année de modération : trouver la juste mesure et réunir patiemment les contraires."
+      },
+      {
+        "id": 15,
+        "theme": "Une année d’honnêteté envers toi-même : repérer les schémas qui te retiennent et les desserrer."
+      },
+      {
+        "id": 16,
+        "theme": "Une année de bouleversements : ce qui ne tient pas se révèle et laisse place à ce qui est vrai."
+      },
+      {
+        "id": 17,
+        "theme": "Une année d’espoir : guérison, confiance et un but qui te guide."
+      },
+      {
+        "id": 18,
+        "theme": "Une année de rêves et de pressentiments : accepter l’incertitude et laisser de la place à tes ressentis."
+      },
+      {
+        "id": 19,
+        "theme": "Une année de joie de vivre : clarté, réussite et une chaleur à partager."
+      },
+      {
+        "id": 20,
+        "theme": "Une année d’éveil : faire le bilan et suivre un appel intérieur."
+      },
+      {
+        "id": 21,
+        "theme": "Une année d’accomplissement : un chapitre se referme et tu mesures le chemin parcouru."
+      }
+    ]
+  },
+  "lifePath": {
+    "yearMin": 1900,
+    "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      22,
+      33
+    ],
+    "masterNumbers": [
+      11,
+      22,
+      33
+    ],
+    "numberName": "Chemin de vie {n}",
+    "colon": " : ",
+    "heading": "Chemin de vie {n} : signification",
+    "copy": {
+      "h1": "Calcul du chemin de vie",
+      "lead": "Ton chemin de vie se calcule à partir de ta date de naissance. Indique le jour, le mois et l’année : le calculateur te montre chaque étape, le résultat et sa signification, pour les nombres 1 à 9 et les nombres maîtres 11, 22 et 33.",
+      "form": {
+        "day": "Jour",
+        "month": "Mois",
+        "year": "Année de naissance",
+        "submit": "Calculer mon chemin de vie"
+      },
+      "result": {
+        "overline": "Ton chemin de vie",
+        "calc": "Le calcul",
+        "day": "Jour",
+        "month": "Mois",
+        "year": "Année",
+        "sum": "Somme",
+        "masterKept": "Nombre maître, conservé",
+        "master": "Nombre maître, nombre de base {root}",
+        "readMore": "Lire la signification du chemin de vie {n}",
+        "readRoot": "Lire le chemin de vie {root}",
+        "again": "Calculer une autre date",
+        "birthCard": "Calculer la carte de naissance au tarot correspondante"
+      },
+      "howTitle": "Comment se calcule le chemin de vie",
+      "how": [
+        "Réduis le jour de ta naissance à un seul chiffre : additionne ses chiffres jusqu’à obtenir un nombre de 1 à 9. Le 17 devient 1 + 7 = 8.",
+        "Fais de même avec le mois et l’année de naissance. Décembre (12) devient 1 + 2 = 3, l’année 1992 donne 1 + 9 + 9 + 2 = 21, puis 2 + 1 = 3.",
+        "Additionne les trois résultats et réduis à nouveau jusqu’à obtenir un seul chiffre : 8 + 3 + 3 = 14, 1 + 4 = 5. C’est ton chemin de vie.",
+        "Si tu tombes en route sur 11, 22 ou 33, tu t’arrêtes là. Ce sont les nombres maîtres. On ne les réduit pas davantage, mais on lit aussi leur nombre de base (11 → 2, 22 → 4, 33 → 6)."
+      ],
+      "example": "Exemple avec un 29 février : 29 février 1996 → jour 2 + 9 = 11 (nombre maître, conservé), mois 2, année 1 + 9 + 9 + 6 = 25 → 2 + 5 = 7 → 11 + 2 + 7 = 20 → 2 + 0 = 2. Chemin de vie 2.",
+      "methodTitle": "Pourquoi d’autres calculateurs affichent parfois un autre résultat",
+      "method": "Il existe deux méthodes répandues. Ce calculateur réduit d’abord séparément le jour, le mois et l’année. Beaucoup de sites français additionnent plutôt les huit chiffres de la date en une seule fois. Pour les nombres 1 à 9, le résultat est toujours le même ; seuls les nombres maîtres peuvent différer. Le 25 décembre 1985 donne, en calculant séparément, 7 + 3 + 5 = 15 → 6, et 33 en additionnant tous les chiffres d’un coup. Le nombre de base est 6 dans les deux cas.",
+      "overviewTitle": "Tous les chemins de vie en un coup d’œil",
+      "numbersTitle": "Les chemins de vie 1 à 9 et leur signification",
+      "numbersIntro": "Chaque nombre décrit des dispositions, des leçons et des tensions typiques, pas des traits figés. Lis ces textes comme une invitation à t’observer toi-même, et garde ce qui sonne juste pour toi.",
+      "mastersTitle": "Les nombres maîtres 11, 22 et 33",
+      "mastersIntro": "Si ton calcul donne 11, 22 ou 33, les numérologues parlent de nombre maître. On le considère comme une forme concentrée de son nombre de base : plus de potentiel, mais aussi plus de tension. Lis donc aussi le texte de ton nombre de base, car beaucoup de personnes avec un nombre maître s’y reconnaissent au moins autant.",
+      "labels": {
+        "essence": "Essence",
+        "strengths": "Forces",
+        "shadows": "Zones d’ombre",
+        "love": "Amour et relations",
+        "work": "Vie professionnelle",
+        "question": "Question pour réfléchir",
+        "master": "Nombre maître · base {root}",
+        "root": "Lire le chemin de vie {root}"
+      },
+      "difference": {
+        "title": "Chemin de vie et nombre d’expression : la différence",
+        "paragraphs": [
+          "En français, les noms des nombres varient d’un auteur à l’autre. Certains sites parlent de « nombre de destinée » ou de « chemin de destinée » pour désigner exactement le nombre que tu calcules ici à partir de ta date de naissance. Si c’est ce nombre-là que tu cherches, tu es donc au bon endroit.",
+          "Dans la numérologie pythagoricienne, le nombre d’expression (parfois aussi appelé nombre de destinée) se calcule en revanche à partir de ton nom de naissance complet. Chaque lettre reçoit une valeur de 1 à 9 – A, J et S valent 1, B, K et T valent 2, et ainsi de suite –, puis la somme est réduite comme pour la date de naissance.",
+          "Les deux nombres répondent à des questions différentes : le chemin de vie, tiré de la date, décrit en numérologie la route et les leçons de ta vie ; le nombre tiré du nom parle plutôt de tes talents et de ta manière de t’exprimer. Ce calculateur ne donne que le chemin de vie. Vérifie toujours de quel nombre parle une autre source, sinon tu compares deux choses différentes."
+        ]
+      },
+      "limits": {
+        "title": "Les limites de la numérologie",
+        "paragraphs": [
+          "La numérologie est un système symbolique, pas une science. Aucune étude ne montre que la somme des chiffres d’une date de naissance dise quoi que ce soit du caractère, des relations ou de la réussite professionnelle. La signification des nombres repose sur la tradition et l’interprétation, pas sur la mesure.",
+          "La méthode de calcul elle-même est une convention : réduire le jour, le mois et l’année séparément ou additionner tous les chiffres, compter ou non le 33 comme nombre maître, tout cela varie d’une école à l’autre. Il n’existe pas de « vrai » chemin de vie au sens scientifique du terme.",
+          "Le chemin de vie peut pourtant être utile, comme un miroir. Les textes te proposent des mots pour réfléchir à toi-même : où est-ce que je me reconnais, où est-ce que je ne suis pas d’accord ? Le désaccord en dit souvent long. Ce nombre ne prédit pas ton avenir et ne remplace ni ton propre jugement ni l’avis d’un professionnel sur la santé, l’argent ou le droit lors de décisions importantes."
+        ]
+      },
+      "tarot": {
+        "title": "Les nombres dans le tarot : carte de naissance et carte de l’année",
+        "text": "Dans le tarot aussi, la date de naissance joue un rôle. Pour la carte de naissance, on additionne le jour, le mois et l’année, puis on réduit jusqu’à tomber sur l’un des 22 Arcanes Majeurs. La carte de l’âme, qui vient en dernier, porte toujours le même nombre que la base de ton chemin de vie : avec un chemin de vie 7, c’est « Le Chariot » (VII), avec le 11, « La Papesse » (II). La carte de l’année, elle, utilise l’année qui t’intéresse au lieu de l’année de naissance et indique un thème pour ces douze mois.",
+        "birthCard": "Calculer sa carte de naissance au tarot",
+        "yearCard": "Calculer la carte de l’année"
+      },
+      "faqTitle": "Questions fréquentes sur le chemin de vie",
+      "faq": [
+        {
+          "question": "Comment calculer mon chemin de vie ?",
+          "answer": "Réduis séparément le jour, le mois et l’année de naissance en additionnant leurs chiffres, additionne les trois résultats, puis réduis encore jusqu’à obtenir un nombre de 1 à 9. 11, 22 et 33 restent tels quels, ce sont les nombres maîtres. Le calculateur ci-dessus te montre chaque étape."
+        },
+        {
+          "question": "Quel est le meilleur chemin de vie ?",
+          "answer": "Aucun. Chaque nombre a ses forces et ses zones d’ombre, et les nombres maîtres ne sont pas un rang supérieur, juste une autre nuance. Plutôt que de comparer, demande-toi ce que le texte te donne à penser sur toi."
+        },
+        {
+          "question": "Qu’est-ce qu’un nombre maître ?",
+          "answer": "En numérologie, 11, 22 et 33 ne sont pas réduits davantage. On les considère comme une forme intensifiée de leurs nombres de base 2, 4 et 6, avec plus de potentiel et plus de tension. L’apparition d’un nombre maître en cours de calcul dépend aussi de la méthode utilisée."
+        },
+        {
+          "question": "Pourquoi un autre calculateur me donne-t-il un autre chemin de vie ?",
+          "answer": "Le plus souvent parce qu’il additionne tous les chiffres de la date d’un coup au lieu de réduire séparément le jour, le mois et l’année. Pour les nombres 1 à 9, les deux méthodes concordent toujours ; les écarts ne concernent que les nombres maîtres. Le nombre de base reste le même."
+        },
+        {
+          "question": "Le chemin de vie change-t-il au cours de la vie ?",
+          "answer": "Non, il dépend uniquement de la date de naissance. Ce qui change chaque année, c’est l’année personnelle, qui se calcule avec l’année en cours au lieu de l’année de naissance. Dans le tarot, elle correspond à la carte de l’année."
+        },
+        {
+          "question": "Le chemin de vie est-il la même chose que le nombre de destinée ?",
+          "answer": "Cela dépend de la source : certains sites emploient « nombre de destinée » pour le nombre tiré de la date de naissance. En numérologie pythagoricienne, il désigne en revanche le plus souvent le nombre tiré du nom de naissance, aussi appelé nombre d’expression. Plus de détails dans la partie « Chemin de vie et nombre d’expression »."
+        },
+        {
+          "question": "Comment faire si je suis né un 29 février ?",
+          "answer": "Tout simplement avec le jour 29 et le mois 2. Le 29 donne 2 + 9 = 11, un nombre maître qui reste tel quel pour le jour. Un exemple avec cette date figure plus haut, dans la partie sur le calcul."
+        }
+      ]
+    },
+    "texts": [
+      {
+        "number": 1,
+        "name": "Élan et indépendance",
+        "keywords": [
+          "Courage",
+          "Volonté",
+          "Commencement"
+        ],
+        "essence": "Le 1 est le nombre du commencement. Avec un chemin de vie 1, tu cherches ta propre voie et tu as du mal à suivre le mouvement sans réfléchir. Beaucoup de personnes qui portent ce nombre découvrent tôt qu’elles veulent décider par elles-mêmes, même quand une route toute tracée serait plus confortable. La numérologie associe le 1 à la volonté, au courage et à l’envie de mettre les choses en marche.",
+        "strengths": "Tu sais trancher pendant que les autres hésitent encore. Tu prends des responsabilités sans attendre qu’on te donne la permission, et tu offres aux projets leur premier élan. Un échec devient souvent pour toi une raison de recommencer autrement.",
+        "shadows": "Le revers de l’indépendance, c’est l’impatience. Accepter de l’aide peut te sembler un aveu de faiblesse, et celui qui pense autrement passe vite pour un frein. Derrière le goût du cavalier seul se cache parfois la peur de dépendre de quelqu’un.",
+        "love": "En couple, tu as besoin d’espace pour tes propres projets et d’un partenaire qui a lui aussi du caractère. La complicité naît pour toi de projets communs plutôt que d’une concertation permanente. Ton terrain d’apprentissage : écouter avant de croire que tu connais déjà la solution.",
+        "work": "L’entrepreneuriat, la création d’entreprise, les postes de direction ou les missions où tu bâtis quelque chose de neuf conviennent au 1. Les hiérarchies rigides, sans marge de manœuvre, épuisent au contraire ton énergie.",
+        "question": "Sur quel chemin avances-tu seul alors qu’un allié te ferait du bien ?"
+      },
+      {
+        "number": 2,
+        "name": "Lien et sensibilité",
+        "keywords": [
+          "Empathie",
+          "Équilibre",
+          "Coopération"
+        ],
+        "essence": "Le 2 représente le duo, le dialogue et l’équilibre entre deux pôles. Avec un chemin de vie 2, tu perçois les ambiances avant que quelqu’un ne les exprime et tu sens ce dont un groupe a besoin. Tu agis souvent en coulisses, mais avec une influence étonnante, parce que les gens te font confiance et se sentent écoutés à tes côtés.",
+        "strengths": "Le tact, la patience et le sens de la diplomatie. Tu sais faire le lien, rapprocher les contraires et remarquer les détails qui échappent aux autres. La coopération n’est pas une obligation pour toi, c’est un talent qui porte des équipes entières.",
+        "shadows": "Comme tu tiens à l’harmonie, tu ravales facilement ta colère et tu dis oui quand tu penses non. Les critiques te touchent profondément, et tes propres besoins passent au second plan jusqu’à ce que la fatigue te les rappelle.",
+        "love": "Le couple est un thème central pour le 2. Tu donnes beaucoup d’attention et tu espères en retour de la fiabilité et de la tendresse. Tu grandis quand tu cesses de voir les conflits comme une menace pour la relation et que tu les acceptes comme une part de la vraie intimité.",
+        "work": "Le conseil, le soin et l’accompagnement, le travail d’équipe, l’assistanat, la médiation ou la musique : partout où le jeu collectif compte, ta force se révèle. Les ambiances où il faut jouer des coudes te coûtent beaucoup, et tu mesures souvent tard à quel point.",
+        "question": "Quel non repousses-tu en ce moment pour préserver la paix ?"
+      },
+      {
+        "number": 3,
+        "name": "Expression et joie de vivre",
+        "keywords": [
+          "Créativité",
+          "Parole",
+          "Légèreté"
+        ],
+        "essence": "Le 3 est le nombre de l’expression. Avec un chemin de vie 3, tu as besoin de partager ce qui se passe en toi : par les mots, les images, la musique ou simplement autour d’une table entre amis. Tu apportes de la légèreté là où tu passes et tu trouves souvent un regard plein d’humour sur ce qui pèse aux autres.",
+        "strengths": "La créativité, le sens des mots et l’enthousiasme. Tu sais rallier les gens à une idée et créer des liens sans te travestir. L’optimisme est pour toi une attitude, pas une posture.",
+        "shadows": "Le 3 se disperse facilement : trop d’idées, trop peu de projets menés à terme. Quand les choses deviennent lourdes, tu détournes l’attention par une plaisanterie ou tu passes au sujet suivant. Le besoin d’applaudissements peut, lui aussi, devenir un piège.",
+        "love": "Tu tombes volontiers amoureux et tu montres ton affection ouvertement. Une relation s’épanouit pour toi quand on rit, qu’on parle et qu’on vit des choses ensemble. Les périodes de routine sont plus délicates, tout comme le courage de parler de ta vulnérabilité et pas seulement des beaux moments.",
+        "work": "L’écriture, le graphisme, l’enseignement, le marketing, la scène ou tout métier au contact du public correspondent au 3. Un cadre t’aide à aller au bout de tes idées : des échéances fixes, par exemple, ou quelqu’un qui te demande où tu en es.",
+        "question": "Quel projet commencé mérite que tu le termines cette fois-ci ?"
+      },
+      {
+        "number": 4,
+        "name": "Structure et constance",
+        "keywords": [
+          "Fiabilité",
+          "Ordre",
+          "Persévérance"
+        ],
+        "essence": "Le 4 évoque les quatre angles d’une fondation. Avec un chemin de vie 4, tu veux construire quelque chose de solide. Tu apprécies les méthodes claires, les engagements tenus et les résultats concrets. Là où d’autres rêvent, tu demandes quelle est la prochaine étape, puis tu la franchis.",
+        "strengths": "La persévérance, l’ordre et la rigueur. Tu tiens bon quand l’enthousiasme du début est retombé, et tu es la personne sur qui l’on peut compter. Tu sais découper ce qui est complexe en parties réalisables.",
+        "shadows": "Le besoin de sécurité peut tourner à la rigidité. Le changement éveille chez toi plus de résistance que de curiosité, et l’exigence envers toi-même glisse vite vers le perfectionnisme. Les pauses ressemblent alors à du temps perdu.",
+        "love": "Tu montres ton amour par des actes : être là, régler les problèmes, créer un foyer. La fidélité et l’engagement comptent beaucoup pour toi. Ton terrain d’apprentissage consiste à mettre aussi tes sentiments en mots et à laisser place à la spontanéité, sans que tout soit planifié.",
+        "work": "L’artisanat, la technique, l’administration, la finance, le bâtiment, la logistique ou le contrôle qualité correspondent au 4. Tu t’épanouis là où le soin est reconnu, où les résultats se voient et où personne n’exige que tu improvises sans cesse.",
+        "question": "Quelle règle que tu t’es fixée ne te sert plus aujourd’hui ?"
+      },
+      {
+        "number": 5,
+        "name": "Liberté et changement",
+        "keywords": [
+          "Curiosité",
+          "Mouvement",
+          "Aventure"
+        ],
+        "essence": "Le 5 se trouve au milieu des nombres de 1 à 9 et passe pour le nombre du mouvement. Avec un chemin de vie 5, tu es curieux de tout ce que tu ne connais pas encore : des lieux, des gens, des idées. L’immobilité te rend nerveux, la variété te rend vivant. Tu apprends de préférence en essayant.",
+        "strengths": "La capacité d’adaptation, le goût du risque et un esprit vif. Tu prends rapidement tes repères dans une situation nouvelle, tu engages la conversation avec les personnes les plus diverses et tu repères les occasions avant les autres.",
+        "shadows": "La liberté peut devenir une fuite : devant les obligations, devant l’ennui, devant les émotions inconfortables. L’agitation et le penchant pour l’excès, que ce soit en faisant la fête, en achetant ou en travaillant, sont les pièges typiques du 5.",
+        "love": "Il te faut une relation qui respire. La jalousie et le contrôle étouffent ton affection, les découvertes à deux la nourrissent. L’une de tes leçons est de vivre l’attachement non comme une cage, mais comme un port sûr d’où tu peux repartir.",
+        "work": "Les voyages, la vente, les médias, le journalisme, l’événementiel, les langues ou le travail en mode projet conviennent au 5. Un poste sans marge de liberté te paraît vite trop étroit. Ce qui te réussit, c’est une mission où aucun jour ne ressemble au précédent, mais qui te relie à un objectif clair.",
+        "question": "Qu’est-ce que tu fuis quand tu as soif de changement ?"
+      },
+      {
+        "number": 6,
+        "name": "Responsabilité et bienveillance",
+        "keywords": [
+          "Soin",
+          "Harmonie",
+          "Justice"
+        ],
+        "essence": "Le 6 est le nombre du soin et de l’harmonie dans la vie commune. Avec un chemin de vie 6, tu te sens responsable du bien-être des autres : ta famille, tes amis, ton équipe ou ton voisinage. La beauté, la justice et un intérieur harmonieux comptent davantage pour toi que tu ne l’avoues peut-être.",
+        "strengths": "Le sens du service, la fiabilité et le goût de l’équilibre. On vient te confier ses soucis parce que tu écoutes et que tu proposes des solutions. Tu as aussi un sens aigu de l’esthétique et de l’atmosphère d’un lieu.",
+        "shadows": "La bienveillance peut devenir envahissante : il t’arrive de savoir mieux que les autres ce dont ils ont besoin. Des idéaux élevés mènent à des déceptions, et celui qui donne toujours finit par se sentir exploité, sans le dire.",
+        "love": "Le 6 recherche une relation profonde et engagée, et investit beaucoup dans la famille et dans un foyer commun. Tu grandis quand tu acceptes l’amour sans avoir à le mériter et que tu laisses l’autre libre de faire ses propres erreurs.",
+        "work": "L’éducation, la santé, le travail social, la restauration, la décoration d’intérieur ou le conseil sont proches du 6. Il t’importe que ton travail apporte quelque chose de tangible aux gens. Veille simplement à ne pas combler tous les vides que les autres laissent derrière eux.",
+        "question": "Que portes-tu en ce moment à la place de quelqu’un qui pourrait le porter lui-même ?"
+      },
+      {
+        "number": 7,
+        "name": "Connaissance et introspection",
+        "keywords": [
+          "Profondeur",
+          "Analyse",
+          "Retrait"
+        ],
+        "essence": "Le 7 passe pour le nombre de la quête de ce qui se cache derrière les apparences. Avec un chemin de vie 7, tu te contentes rarement de la première réponse. Tu réfléchis, tu observes, tu lis, tu cherches, et tu as besoin de moments de retrait pour mettre de l’ordre dans tes pensées. Le silence n’est pas un vide pour toi, c’est une source.",
+        "strengths": "L’acuité d’analyse, la profondeur et une intuition qui s’appuie sur le savoir. Tu repères les schémas, tu poses les bonnes questions et les modes ne t’impressionnent guère. Ton avis a du poids parce qu’il est mûrement réfléchi.",
+        "shadows": "Le retrait peut devenir isolement, et l’esprit critique méfiance. Tu préfères analyser tes émotions plutôt que les montrer, et tu peux alors sembler distant ou inaccessible.",
+        "love": "Tu t’ouvres lentement, et seulement aux personnes en qui tu as confiance. Une relation a besoin pour toi de vraies conversations et du droit d’être seul. Ton terrain d’apprentissage : accepter la proximité avant d’avoir tout compris.",
+        "work": "La recherche, les sciences, l’informatique, l’analyse, la psychologie, la philosophie ou un artisanat très spécialisé conviennent au 7. Tu travailles au mieux dans le calme, avec de l’autonomie et un sujet dans lequel tu peux plonger en profondeur.",
+        "question": "Quelle question te poses-tu depuis longtemps, et à qui pourrais-tu la poser à voix haute ?"
+      },
+      {
+        "number": 8,
+        "name": "Force et réalisation",
+        "keywords": [
+          "Détermination",
+          "Réussite",
+          "Responsabilité"
+        ],
+        "essence": "Le 8 relie le monde des idées à celui des résultats. Avec un chemin de vie 8, tu veux produire un effet visible et durable. La réussite, l’influence, l’argent et la reconnaissance t’accompagnent, pas forcément parce que tu les recherches, mais parce que tu apprends à les manier de façon responsable.",
+        "strengths": "La détermination, le sens de l’organisation et un regard réaliste sur les possibilités. Tu sais rassembler les ressources, diriger des personnes et porter des projets à travers les périodes difficiles. La pression te rend plus lucide que nerveux.",
+        "shadows": "Le 8 se mesure facilement à la performance et au statut. Le contrôle compte alors plus que la confiance, le travail plus que le repos. Les revers peuvent atteindre ton estime de toi bien plus que tu ne le montres.",
+        "love": "En amour, tu es loyal et protecteur, et tu veux offrir de la sécurité à ton couple. Fais attention à ce que la relation ne devienne pas un projet de plus à gérer. L’intimité grandit quand tu t’autorises à montrer tes faiblesses et que l’autre peut te voir sans armure.",
+        "work": "L’entrepreneuriat, le management, le droit, la finance, l’immobilier ou la politique correspondent au 8. Il te faut des responsabilités et une vraie marge de décision, ainsi qu’un but plus grand que le seul profit. Ta loyauté envers les personnes qui travaillent avec toi est ta véritable pierre de touche.",
+        "question": "À quoi mesures-tu ta valeur quand personne ne voit tes résultats ?"
+      },
+      {
+        "number": 9,
+        "name": "Compassion et ouverture",
+        "keywords": [
+          "Générosité",
+          "Idéalisme",
+          "Lâcher-prise"
+        ],
+        "essence": "Le 9 referme le cercle des nombres à un chiffre et contient un peu de chacun d’eux. Avec un chemin de vie 9, ton regard porte au-delà de ton propre horizon : la justice, les autres cultures et le monde dans son ensemble te préoccupent. Beaucoup de personnes avec le 9 vivent leur existence comme une suite de fins dont quelque chose de neuf peut naître.",
+        "strengths": "La générosité, la tolérance et un grand cœur. Tu sais inspirer les autres, suivre tes idéaux et lâcher prise là où d’autres s’accrochent. L’art et la spiritualité te parlent souvent tout particulièrement.",
+        "shadows": "Le monde peut te faire oublier ce qui est tout proche : tu prends soin de la planète et tu t’oublies toi-même. Les idéaux déçus rendent amer, et les adieux te coûtent plus qu’il n’y paraît de l’extérieur.",
+        "love": "Tu aimes avec générosité et tu pardonnes beaucoup. Il t’arrive de chercher dans une relation une mission, ou de vouloir sauver quelqu’un au lieu de le rencontrer d’égal à égal. Le couple devient épanouissant quand toi aussi tu t’autorises à recevoir.",
+        "work": "Le travail social et humanitaire, l’art, l’enseignement, la médecine, les organisations internationales ou le développement durable conviennent au 9. Le sens compte au moins autant pour toi que le salaire. Quand tu sens que ton travail agit au-delà de toi, tu trouves une endurance étonnante.",
+        "question": "Que peux-tu clore pour laisser de la place à quelque chose de nouveau ?"
+      },
+      {
+        "number": 11,
+        "name": "Intuition et inspiration",
+        "keywords": [
+          "Inspiration",
+          "Sensibilité",
+          "Vision"
+        ],
+        "essence": "Le 11 est le premier nombre maître. Il contient le 1 en double, volonté propre et élan, et se réduit à 2, le nombre de la sensibilité. Avec un chemin de vie 11, tu perçois beaucoup de choses, souvent plus que tu ne le voudrais. Les numérologues décrivent le 11 comme le nombre de l’inspiration : des idées te viennent parfois comme de nulle part, et les autres sentent que tu touches à quelque chose qui dépasse le quotidien.",
+        "strengths": "L’intuition, la force d’inspiration et l’empathie. Tu sais encourager les gens et formuler des visions qui donnent un cap aux autres. Tu comprends souvent les liens entre les choses avant de pouvoir les expliquer.",
+        "shadows": "Ta grande sensibilité demande beaucoup d’énergie. La nervosité, le doute de soi et l’impression de ne jamais être à la hauteur de tes propres exigences font partie des thèmes typiques. Beaucoup de personnes avec le 11 vivent longtemps surtout le 2, et ce n’est pas un manque, c’est un chemin.",
+        "love": "Tu cherches une âme sœur et des échanges profonds. Un partenaire qui ne se moque pas de ta sensibilité et t’apporte du calme compte davantage pour toi que n’importe quelle effervescence.",
+        "work": "Le conseil, le coaching, l’art, l’enseignement, les métiers de la santé, l’accompagnement spirituel ou tout ce qui inspire les gens correspond au 11. Des refuges sont essentiels pour que le flot de stimulations ne te submerge pas.",
+        "question": "Quel pressentiment discret as-tu ignoré récemment, et que se passerait-il s’il était juste ?"
+      },
+      {
+        "number": 22,
+        "name": "Faire exister les visions",
+        "keywords": [
+          "Clairvoyance",
+          "Construction",
+          "Impact"
+        ],
+        "essence": "Le 22 passe pour le plus puissant des trois nombres maîtres et on l’appelle souvent « le nombre du bâtisseur ». Il unit l’intuition du 11 aux pieds sur terre du 4, auquel il se réduit. Avec un chemin de vie 22, tu n’as pas seulement de grandes idées : tu as aussi ce qu’il faut pour les réaliser pierre après pierre. Il s’agit moins de gloire personnelle que d’une œuvre utile à beaucoup de monde.",
+        "strengths": "La vision à long terme, le sens de la planification et l’endurance. Tu sais traduire des visions en structures, rassembler des équipes et penser en décennies plutôt qu’en trimestres.",
+        "shadows": "L’exigence d’accomplir de grandes choses peut paralyser. Certaines personnes avec le 22 se sentent dépassées et se replient dans la sécurité du 4, d’autres travaillent jusqu’à l’épuisement. Déléguer te coûte, et tu prends vite personnellement les erreurs des autres.",
+        "love": "Tu cherches une relation solide qui grandit avec toi, une équipe qui construit quelque chose ensemble. Veille à ce qu’il reste, à côté des grands projets, assez de temps pour la tendresse, le jeu et la légèreté.",
+        "work": "L’architecture, l’ingénierie, la création d’entreprise, les fondations, la politique ou les organisations à vocation sociale sont proches du 22. Il te faut des projets dont l’impact se mesure en années, et des personnes à qui tu peux confier des responsabilités.",
+        "question": "Quel petit pas concret rendrait ta grande idée un peu plus réelle dès aujourd’hui ?"
+      },
+      {
+        "number": 33,
+        "name": "Un dévouement qui porte",
+        "keywords": [
+          "Dévouement",
+          "Transmission",
+          "Bienveillance"
+        ],
+        "essence": "Le 33 est le plus rare des nombres maîtres : avec cette méthode de calcul, il concerne moins d’un pour cent des dates de naissance depuis 1900. Il se réduit à 6, le nombre du soin, et porte la créativité du 3 sous une forme doublée. Les numérologues l’appellent le nombre du maître enseignant ou de l’amour inconditionnel. Avec un chemin de vie 33, tu ressens un fort besoin d’être là pour les autres et de soulager leur peine, souvent dès ton plus jeune âge.",
+        "strengths": "La compassion, la patience, la créativité et la capacité à soutenir les gens dans les moments difficiles. Tu sais transmettre ton savoir avec chaleur et maintenir la cohésion d’une communauté.",
+        "shadows": "Le danger du 33, c’est le sacrifice de soi : tu mets tes propres besoins de côté jusqu’à ce que ton corps ou ton moral fixent des limites. Des idéaux élevés peuvent se transformer en culpabilité quand tu ne peux pas aider tout le monde.",
+        "love": "Tu aimes avec dévouement et une grande compréhension. Une relation reste saine quand elle ne devient pas une mission de sauvetage et que tu te laisses chouchouter autant que tu chouchoutes les autres.",
+        "work": "L’enseignement, la pédagogie, les soins, la thérapie, l’accompagnement spirituel, les projets sociaux et un travail artistique qui touche les gens correspondent au 33. Des horaires clairs et tes propres rituels de récupération ne sont pas un luxe pour toi, mais une nécessité.",
+        "question": "Qui prend soin de toi pendant que tu prends soin de tous les autres ?"
+      }
+    ]
+  }
+}

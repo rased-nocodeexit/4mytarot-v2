@@ -1,0 +1,1912 @@
+{
+  "version": "6aa8d79a36c9e6ae",
+  "schema": 1,
+  "lang": "it",
+  "names": [
+    "Il Matto",
+    "Il Mago",
+    "La Papessa",
+    "L'Imperatrice",
+    "L'Imperatore",
+    "Il Papa",
+    "Gli Amanti",
+    "Il Carro",
+    "La Forza",
+    "L'Eremita",
+    "La Ruota della Fortuna",
+    "La Giustizia",
+    "L'Appeso",
+    "La Morte",
+    "La Temperanza",
+    "Il Diavolo",
+    "La Torre",
+    "La Stella",
+    "La Luna",
+    "Il Sole",
+    "Il Giudizio",
+    "Il Mondo",
+    "Asso di Bastoni",
+    "Due di Bastoni",
+    "Tre di Bastoni",
+    "Quattro di Bastoni",
+    "Cinque di Bastoni",
+    "Sei di Bastoni",
+    "Sette di Bastoni",
+    "Otto di Bastoni",
+    "Nove di Bastoni",
+    "Dieci di Bastoni",
+    "Fante di Bastoni",
+    "Cavaliere di Bastoni",
+    "Regina di Bastoni",
+    "Re di Bastoni",
+    "Asso di Coppe",
+    "Due di Coppe",
+    "Tre di Coppe",
+    "Quattro di Coppe",
+    "Cinque di Coppe",
+    "Sei di Coppe",
+    "Sette di Coppe",
+    "Otto di Coppe",
+    "Nove di Coppe",
+    "Dieci di Coppe",
+    "Fante di Coppe",
+    "Cavaliere di Coppe",
+    "Regina di Coppe",
+    "Re di Coppe",
+    "Asso di Spade",
+    "Due di Spade",
+    "Tre di Spade",
+    "Quattro di Spade",
+    "Cinque di Spade",
+    "Sei di Spade",
+    "Sette di Spade",
+    "Otto di Spade",
+    "Nove di Spade",
+    "Dieci di Spade",
+    "Fante di Spade",
+    "Cavaliere di Spade",
+    "Regina di Spade",
+    "Re di Spade",
+    "Asso di Denari",
+    "Due di Denari",
+    "Tre di Denari",
+    "Quattro di Denari",
+    "Cinque di Denari",
+    "Sei di Denari",
+    "Sette di Denari",
+    "Otto di Denari",
+    "Nove di Denari",
+    "Dieci di Denari",
+    "Fante di Denari",
+    "Cavaliere di Denari",
+    "Regina di Denari",
+    "Re di Denari"
+  ],
+  "yesNo": {
+    "labels": {
+      "yes": "Sì",
+      "no": "No",
+      "maybe": "Forse",
+      "heading": "Sì o no?"
+    },
+    "copy": {
+      "questionPlaceholder": "La tua domanda (facoltativa) …",
+      "draw": "Pesca una carta",
+      "again": "Fai una nuova domanda",
+      "yourCard": "La tua carta",
+      "reversedTitle": "Carte rovesciate nelle domande sì o no",
+      "reversedText": "Qui peschiamo solo carte dritte. Se leggi con le rovesciate, la posizione rovesciata di solito attenua la risposta: il sì diventa «sì, ma non ancora».",
+      "limitsTitle": "I limiti dei tarocchi sì o no",
+      "limitsText": "I tarocchi non sostituiscono consulenze mediche, legali o finanziarie e non prevedono il futuro. Usa la risposta come spunto di riflessione."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Il Matto indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 1,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Il Mago indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 2,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, La Papessa non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 3,
+        "answer": "yes",
+        "text": "In una domanda sì o no, L'Imperatrice indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 4,
+        "answer": "yes",
+        "text": "In una domanda sì o no, L'Imperatore indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 5,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Il Papa non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 6,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Gli Amanti indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 7,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Il Carro indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 8,
+        "answer": "yes",
+        "text": "In una domanda sì o no, La Forza indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 9,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, L'Eremita non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 10,
+        "answer": "yes",
+        "text": "In una domanda sì o no, La Ruota della Fortuna indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 11,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, La Giustizia non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 12,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, L'Appeso non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 13,
+        "answer": "no",
+        "text": "In una domanda sì o no, La Morte tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 14,
+        "answer": "yes",
+        "text": "In una domanda sì o no, La Temperanza indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 15,
+        "answer": "no",
+        "text": "In una domanda sì o no, Il Diavolo tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 16,
+        "answer": "no",
+        "text": "In una domanda sì o no, La Torre tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 17,
+        "answer": "yes",
+        "text": "In una domanda sì o no, La Stella indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 18,
+        "answer": "no",
+        "text": "In una domanda sì o no, La Luna tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 19,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Il Sole indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 20,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Il Giudizio indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 21,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Il Mondo indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 22,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Asso di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 23,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Due di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 24,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Tre di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 25,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Quattro di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 26,
+        "answer": "no",
+        "text": "In una domanda sì o no, Cinque di Bastoni tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 27,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Sei di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 28,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Sette di Bastoni non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 29,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Otto di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 30,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Nove di Bastoni non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 31,
+        "answer": "no",
+        "text": "In una domanda sì o no, Dieci di Bastoni tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 32,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Fante di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 33,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Cavaliere di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 34,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Regina di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 35,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Re di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 36,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Asso di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 37,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Due di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 38,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Tre di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 39,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Quattro di Coppe non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 40,
+        "answer": "no",
+        "text": "In una domanda sì o no, Cinque di Coppe tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 41,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Sei di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 42,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Sette di Coppe non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 43,
+        "answer": "no",
+        "text": "In una domanda sì o no, Otto di Coppe tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 44,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Nove di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 45,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Dieci di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 46,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Fante di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 47,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Cavaliere di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 48,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Regina di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 49,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Re di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 50,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Asso di Spade indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 51,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Due di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 52,
+        "answer": "no",
+        "text": "In una domanda sì o no, Tre di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 53,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Quattro di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 54,
+        "answer": "no",
+        "text": "In una domanda sì o no, Cinque di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 55,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Sei di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 56,
+        "answer": "no",
+        "text": "In una domanda sì o no, Sette di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 57,
+        "answer": "no",
+        "text": "In una domanda sì o no, Otto di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 58,
+        "answer": "no",
+        "text": "In una domanda sì o no, Nove di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 59,
+        "answer": "no",
+        "text": "In una domanda sì o no, Dieci di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 60,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Fante di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 61,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Cavaliere di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 62,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Regina di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 63,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Re di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 64,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Asso di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 65,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Due di Denari non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 66,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Tre di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 67,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Quattro di Denari non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 68,
+        "answer": "no",
+        "text": "In una domanda sì o no, Cinque di Denari tende al no: osserva cosa ti frena o ti mette in guardia."
+      },
+      {
+        "id": 69,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Sei di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 70,
+        "answer": "maybe",
+        "text": "In una domanda sì o no, Sette di Denari non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+      },
+      {
+        "id": 71,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Otto di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 72,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Nove di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 73,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Dieci di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 74,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Fante di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 75,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Cavaliere di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 76,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Regina di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      },
+      {
+        "id": 77,
+        "answer": "yes",
+        "text": "In una domanda sì o no, Re di Denari indica sì: l'energia della carta sostiene il tuo intento."
+      }
+    ]
+  },
+  "love": {
+    "copy": {
+      "prompt": "Pensa alla tua domanda sull’amore e scegli quante carte estrarre.",
+      "one": "Estrai una carta",
+      "three": "Estrai tre carte",
+      "again": "Estrai di nuovo",
+      "single": "La tua carta dell’amore",
+      "positions": [
+        "Tu",
+        "Il legame",
+        "Prossimo passo"
+      ],
+      "reflect": "Per riflettere",
+      "questions": [
+        "Che cosa di tutto questo riconosci in te, e che cosa preferiresti non vedere?",
+        "Dove si vede questo tra voi, o tra te e la persona a cui pensi?",
+        "Che cosa di tutto questo puoi fare tu, senza aspettare nessun altro?"
+      ],
+      "singleQuestion": "Che cosa ti suscita questa carta: accordo, rifiuto o sollievo?",
+      "limitsTitle": "Che cosa i tarocchi dell’amore non possono fare",
+      "limitsText": "Le carte non prevedono se qualcuno tornerà, si farà sentire o resterà, e non sostituiscono né un dialogo né una terapia. Prendi ciò che estrai come un’immagine su cui riflettere. La decisione spetta a te."
+    },
+    "cards": [
+      {
+        "id": 0,
+        "texts": [
+          "Una nuova storia d'amore potrebbe essere dietro l'angolo. Mantieni il cuore aperto a connessioni inaspettate.",
+          "L'amore ti invita a ballare senza conoscere i passi. Lascia che la spontaneità guidi il tuo cuore verso nuove avventure.",
+          "Nelle questioni di cuore, l'innocenza non è debolezza ma la porta verso connessioni autentiche e trasformative.",
+          "L'amore arriva come un soffio tra i mondi – non cercarlo, lascia che ti trovi con la sua magia misteriosa.",
+          "L'amore non segue un copione. Sii autentico, aperto e pronto a sorprenderti di chi incontrerai.",
+          "Il tuo cuore è pronto per qualcosa di nuovo, anche se la mente esita. Concediti la libertà di amare senza condizioni."
+        ]
+      },
+      {
+        "id": 1,
+        "texts": [
+          "Hai il fascino e le abilità per creare la connessione che desideri. Comunica le tue intenzioni con chiarezza.",
+          "L'amore risponde alla tua capacità di manifestare. Visualizza la relazione che desideri e agisci per crearla.",
+          "Il tuo magnetismo personale è al massimo. Usa questa energia per attrarre e coltivare l'amore vero.",
+          "L'amore si manifesta quando il cuore e la volontà si allineano. Sei un mago dell'intimità quando apri il tuo essere.",
+          "Sii proattivo in amore. Non aspettare che le cose accadano – crea le connessioni che desideri con autenticità.",
+          "Il tuo carisma naturale risplende ora. Usa questa energia con cura per costruire qualcosa di genuino e profondo."
+        ]
+      },
+      {
+        "id": 2,
+        "texts": [
+          "Presta attenzione a ciò che non viene detto nella tua relazione. La tua intuizione percepisce verità più profonde.",
+          "L'amore ha strati nascosti che aspettano di essere scoperti. Ascolta con il cuore, non solo con le orecchie.",
+          "I misteri dell'altro si rivelano a chi ha pazienza. Non affrettare le rivelazioni del cuore.",
+          "L'amore nasconde i suoi tesori più preziosi nelle profondità del non-detto. Ascolta il silenzio tra le parole.",
+          "C'è qualcosa che il tuo partner non dice, o che tu non dici. L'intuizione ti mostrerà cosa manca.",
+          "Il tuo cuore sa cose che la mente non ha ancora compreso. Datti tempo per ascoltare quei segnali sottili in amore."
+        ]
+      },
+      {
+        "id": 3,
+        "texts": [
+          "L'amore fiorisce in un ambiente di cura reciproca. Questa carta favorisce il romanticismo e l'espansione del cuore.",
+          "La sensualità e la tenerezza arricchiscono la tua vita amorosa. Permetti all'amore di crescere come un giardino coltivato.",
+          "Il momento è fertile per l'amore in tutte le sue espressioni. Apri il tuo cuore all'abbondanza affettiva.",
+          "L'amore si nutre come un giardino incantato, dove ogni gesto di cura fa sbocciare nuovi petali di gioia.",
+          "L'amore ha bisogno di nutrimento quotidiano. Piccoli gesti, parole gentili, presenza – sono il fertilizzante delle relazioni.",
+          "Il tuo cuore ha una capacità immensa di amare. Non trattenerti – esprimi i tuoi sentimenti con generosità."
+        ]
+      },
+      {
+        "id": 4,
+        "texts": [
+          "La stabilità e l'impegno sono temi centrali. Le relazioni hanno bisogno di struttura per fiorire.",
+          "Un approccio maturo verso l'amore porta sicurezza. Costruisci la relazione su basi solide di rispetto.",
+          "La protezione e la cura rafforzano i legami. Sii affidabile nelle tue promesse e azioni.",
+          "L'amore costruisce il suo castello con le pietre della fedeltà e le torri della protezione reciproca.",
+          "Le relazioni solide si basano su accordi chiari e rispetto reciproco. Definite insieme le vostre fondamenta.",
+          "Il tuo partner ha bisogno di sentirsi sicuro con te, e tu con lui/lei. Lavorate insieme su quella base di fiducia."
+        ]
+      },
+      {
+        "id": 5,
+        "texts": [
+          "Le relazioni formali e gli impegni tradizionali sono favoriti. Il matrimonio potrebbe essere un tema.",
+          "Cercare consiglio da coppie con più esperienza può illuminare il tuo cammino amoroso.",
+          "I rituali condivisi e le tradizioni rafforzano il legame. Create cerimonie significative insieme.",
+          "L'amore sacro si celebra con rituali che legano le anime attraverso il tempo. Le benedizioni ancestrali ti accompagnano.",
+          "Le coppie che creano le proprie tradizioni costruiscono legami più profondi. Trovate i vostri rituali insieme.",
+          "Se stai pensando a un impegno serio, il momento è favorevole. L'amore maturo e consapevole è un dono prezioso."
+        ]
+      },
+      {
+        "id": 6,
+        "texts": [
+          "Una connessione profonda e significativa è presente o in arrivo. Celebra l'amore vero.",
+          "La compatibilità delle anime si manifesta nella tua vita. Riconosci e onora questo dono.",
+          "Il romanticismo fiorisce quando ti permetti di essere vulnerabile e autentico. Apri il tuo cuore completamente.",
+          "Le fiamme gemelle si riconoscono nell'eternità di uno sguardo. L'unione di cui parla l'anima si manifesta ora.",
+          "L'amore autentico non è perfetto – è reale. Celebra le imperfezioni che rendono la vostra connessione unica.",
+          "Se senti una connessione profonda con qualcuno, onorala. Queste cose non capitano tutti i giorni."
+        ]
+      },
+      {
+        "id": 7,
+        "texts": [
+          "Avanza con fiducia nelle questioni di cuore. Se cerchi l'amore, esci e vai a cercarlo.",
+          "La relazione avanza verso nuovi traguardi quando entrambi prendete le redini insieme.",
+          "La tua determinazione in amore attira risultati. Sii chiaro su ciò che desideri e perseguilo.",
+          "L'amore cavalca il carro della passione verso nuovi orizzonti. Prendi le redini della tua storia d'amore con coraggio.",
+          "Non aspettare che l'amore venga da te. Sii proattivo, mettiti in gioco e crea le opportunità che desideri.",
+          "La tua relazione ha bisogno di direzione e impegno da entrambe le parti. Guidate insieme verso il futuro."
+        ]
+      },
+      {
+        "id": 8,
+        "texts": [
+          "La pazienza e la comprensione rafforzano la tua relazione. Affronta i conflitti con amore.",
+          "L'amore incondizionato ha il potere di guarire ferite profonde. Offri e ricevi questa forza.",
+          "La gentilezza in amore non è debolezza. È la forma più elevata di forza relazionale.",
+          "L'amore diventa invincibile quando è nutrito dalla compassione. Il cuore forte è quello che sa essere tenero.",
+          "I conflitti in amore si risolvono meglio con empatia che con ragione. Ascolta prima di rispondere.",
+          "Il tuo partner ha bisogno della tua pazienza ora. E tu hai bisogno della sua. Sostenetevi a vicenda con dolcezza."
+        ]
+      },
+      {
+        "id": 9,
+        "texts": [
+          "Un tempo di riflessione su ciò che realmente desideri in amore potrebbe essere necessario.",
+          "La solitudine temporanea porta chiarezza sui tuoi bisogni emotivi. Non temere il ritiro.",
+          "Conoscere te stesso profondamente migliora tutte le tue relazioni. Investi nel tuo mondo interiore.",
+          "L'amore ha bisogno di radici profonde nella conoscenza di sé. Nella solitudine il cuore impara cosa cerca veramente.",
+          "Prima di cercare l'altro, trova te stesso. Le relazioni migliori nascono da persone che stanno bene anche da sole.",
+          "A volte la solitudine in amore è un invito a conoscere meglio i tuoi bisogni. Onora questo tempo."
+        ]
+      },
+      {
+        "id": 10,
+        "texts": [
+          "I cicli dell'amore portano nuove opportunità. Se sei in un momento difficile, anche questo passerà.",
+          "Il destino potrebbe portare incontri significativi. Resta aperto alle sorprese dell'amore.",
+          "Le relazioni attraversano fasi naturali. Confida nel ciclo e in ciò che porta ogni stagione.",
+          "La ruota dell'amore gira tra le stelle, portando incontri del destino e separazioni che sono solo nuovi inizi.",
+          "L'amore ha le sue stagioni. Non giudicare la relazione da un singolo momento – guarda il quadro completo.",
+          "Se l'amore sembra lontano, sappi che la ruota sta già girando verso nuove possibilità. Resta aperto."
+        ]
+      },
+      {
+        "id": 11,
+        "texts": [
+          "L'equilibrio e la giustizia sono necessari nella tua relazione. Dai e ricevi in ugual misura.",
+          "Le relazioni giuste si basano sul rispetto reciproco. Esamina se ci sono squilibri da correggere.",
+          "L'onestà totale rafforza i legami. La verità, anche se difficile, guarisce più delle bugie.",
+          "L'amore pesa sulla bilancia della verità. Solo le relazioni basate sull'equità resistono alla prova del tempo.",
+          "Il dare e il ricevere devono essere bilanciati nella relazione. Se senti squilibrio, parlane apertamente.",
+          "L'onestà è la base di ogni relazione sana. Anche le verità scomode, dette con amore, rafforzano il legame."
+        ]
+      },
+      {
+        "id": 12,
+        "texts": [
+          "Potrebbe essere necessario fare sacrifici per l'amore o vedere la tua relazione da una prospettiva diversa.",
+          "La pausa nel romanticismo può portare chiarezza. Non tutto il progresso è in avanti.",
+          "Lasciare andare le aspettative su come dovrebbe essere l'amore può aprire porte inaspettate.",
+          "L'amore a volte chiede la resa dell'ego. Nel sacrificio consapevole del controllo, il cuore scopre libertà inattese.",
+          "Forse stai guardando la tua relazione con le lenti sbagliate. Cambia prospettiva e vedrai cose nuove.",
+          "L'amore richiede vulnerabilità. Lasciare andare il controllo in una relazione può sembrare rischioso, ma è la strada verso l'intimità vera."
+        ]
+      },
+      {
+        "id": 13,
+        "texts": [
+          "Una relazione forse sta finendo o si sta trasformando profondamente. Accetta ciò che deve cambiare.",
+          "L'amore che muore può rinascere in forma diversa. Oppure lo spazio che lascia fa posto a un nuovo amore.",
+          "I vecchi schemi in amore devono morire perché tu possa amare in modi più sani.",
+          "L'amore attraversa la porta della trasformazione. Ciò che muore nella relazione fa spazio a una connessione più profonda.",
+          "Se una relazione è finita, onora ciò che è stato e apri lo spazio per ciò che verrà. Non restare nel limbo.",
+          "I cambiamenti in amore fanno paura, ma sono necessari per la crescita. Fidati che l'amore troverà la sua forma giusta."
+        ]
+      },
+      {
+        "id": 14,
+        "texts": [
+          "L'equilibrio e la comunicazione armoniosa rafforzano la tua relazione. Pratica la pazienza.",
+          "Il compromesso sano non è sacrificio ma incontro tra i bisogni di entrambi.",
+          "L'amore fiorisce quando c'è spazio per entrambi. Trova l'equilibrio tra dare e ricevere.",
+          "L'amore si raffina attraverso l'alchimia della pazienza e della comprensione. Due essenze diverse creano un elisir unico.",
+          "Le relazioni migliori sono quelle dove entrambi i partner trovano il proprio equilibrio. Lavorate sull'armonia insieme.",
+          "La comunicazione pacata e rispettosa è la chiave per superare qualsiasi incomprensione. Parlate con gentilezza."
+        ]
+      },
+      {
+        "id": 15,
+        "texts": [
+          "Esamina schemi tossici o dipendenze nella tua relazione. La passione non deve essere confusa con l'ossessione.",
+          "Le relazioni sane richiedono libertà, non controllo. Lascia andare ciò che lega in modo malsano.",
+          "Affronta i tuoi demoni prima di incolpare l'altro. La guarigione inizia da se stessi.",
+          "L'amore oscuro lega con catene di dipendenza. Riconosci la differenza tra passione e ossessione nel tuo cuore.",
+          "Se una relazione ti toglie energia invece di dartene, è tempo di esaminare gli schemi che si ripetono. L'amore vero non imprigiona.",
+          "Le relazioni tossiche si rompono quando una delle due persone decide di guarire. Puoi essere tu quella persona."
+        ]
+      },
+      {
+        "id": 16,
+        "texts": [
+          "Una rivelazione può scuotere la tua relazione. La verità libera e permette di ricostruire su basi oneste.",
+          "Le illusioni sull'amore crollano. Ciò che rimane dopo la tempesta è il reale.",
+          "A volte le relazioni devono crollare perché entrambi possiate crescere. Non temere il cambiamento.",
+          "Il fulmine dell'amore distrugge le mura dell'ego. Nella vulnerabilità della caduta si trova la connessione più autentica.",
+          "Se la relazione sopravvive a questa crisi, sarà più forte di prima. La verità è il cemento più resistente.",
+          "Le crisi nelle relazioni possono sembrare devastanti, ma spesso sono il preludio a una connessione più profonda e autentica."
+        ]
+      },
+      {
+        "id": 17,
+        "texts": [
+          "La speranza ritorna nell'amore. Nuove possibilità romantiche o rinnovamento di ciò che esiste sono nell'aria.",
+          "L'amore vero porta pace e serenità, non dramma costante. Cerca connessioni che ti elevino.",
+          "La tua luce attrae amore autentico. Brilla senza scusarti e vedrai chi risponde al tuo splendore.",
+          "Le stelle dell'amore si allineano in configurazioni di speranza. Il cuore si rinnova come una sorgente dopo la pioggia.",
+          "L'amore autentico è sereno, non drammatico. Se una connessione ti porta pace, è un buon segno.",
+          "Meriti un amore che ti faccia sentire al sicuro e ispirato. Non accontentarti di meno."
+        ]
+      },
+      {
+        "id": 18,
+        "texts": [
+          "Le emozioni potrebbero essere confuse o i segreti offuscare la relazione. Cerca chiarezza interiore.",
+          "Le paure subconsce potrebbero influenzare la tua capacità di amare. Affrontale con compassione.",
+          "L'intuizione sull'amore può essere più precisa dell'analisi. Ascolta ciò che senti.",
+          "L'amore attraversa le acque oscure del subconscio. Le paure nascoste proiettano ombre sulla relazione che vanno illuminate.",
+          "Le insicurezze in amore spesso vengono dal passato, non dal presente. Distingui tra paure reali e fantasmi.",
+          "Se senti confusione nella relazione, parlane apertamente. Spesso le cose che immaginiamo sono peggiori della realtà."
+        ]
+      },
+      {
+        "id": 19,
+        "texts": [
+          "L'amore brilla con forza e chiarezza. Le relazioni fioriscono sotto questa luce calda.",
+          "La gioia condivisa rafforza i legami. Goditi i momenti luminosi con il tuo partner.",
+          "Il romanticismo fiorisce con ottimismo e divertimento. Lascia che l'amore sia leggero e gioioso.",
+          "L'amore splende come il sole di mezzogiorno, senza ombre e senza dubbi. La felicità condivisa moltiplica la gioia.",
+          "L'amore dovrebbe essere anche divertimento. Fate cose insieme che vi fanno ridere e sentire vivi.",
+          "La tua relazione è in un momento luminoso. Nutrite questa gioia insieme e create ricordi felici."
+        ]
+      },
+      {
+        "id": 20,
+        "texts": [
+          "Le relazioni passano attraverso un giudizio o rinnovamento. Ciò che sopravvive si rafforza.",
+          "La chiamata all'amore autentico può richiedere cambiamenti significativi. Rispondi con coraggio.",
+          "Il perdono nelle relazioni libera il passato e apre il futuro. Lascia andare i risentimenti.",
+          "L'amore karmico chiama le anime al cospetto del giudizio finale del cuore. Solo l'amore autentico supera la prova del fuoco sacro.",
+          "Se una relazione non funziona più, è meglio affrontare la realtà che mantenere un'illusione. La verità libera.",
+          "Le ferite d'amore meritano di essere guarite con compassione. Il perdono non è dimenticare — è scegliere di andare avanti."
+        ]
+      },
+      {
+        "id": 21,
+        "texts": [
+          "Le relazioni raggiungono pienezza e soddisfazione. L'amore maturo e completo è possibile ora.",
+          "Il viaggio dell'amore ha portato lezioni preziose. Integrale in una connessione più profonda.",
+          "Il mondo dell'amore si apre davanti a te. Sei cresciuto abbastanza per ricevere ciò che meriti.",
+          "L'amore ha percorso il suo ciclo sacro e ora risplende nella sua forma più completa e luminosa.",
+          "La relazione ha raggiunto una maturità che permette una vera intimità e un rapporto alla pari.",
+          "Senti quanto amore hai dato e ricevuto lungo il cammino. Questa pienezza è il frutto del tuo coraggio emotivo."
+        ]
+      },
+      {
+        "id": 22,
+        "texts": [
+          "Una nuova passione accende il romanticismo. L'attrazione fisica ed emotiva arde luminosa.",
+          "Il fuoco del nuovo amore porta emozione e avventura. Lascia che la passione ti guidi.",
+          "La scintilla romantica può ravvivarsi o iniziare di nuovo. Il desiderio cerca espressione.",
+          "L'amore si presenta come una fiamma sacra che illumina l'anima e risveglia il desiderio profondo.",
+          "Che si tratti di un nuovo incontro o di ravvivare una relazione, l'energia romantica è palpabile.",
+          "Senti come il tuo cuore si apre a nuove possibilità d'amore. Questa vulnerabilità è la tua forza."
+        ]
+      },
+      {
+        "id": 23,
+        "texts": [
+          "Le decisioni sul futuro della relazione richiedono riflessione attenta.",
+          "Pianificare insieme dove volete andare rafforza il legame romantico.",
+          "L'esplorazione di nuovi territori emotivi può arricchire l'amore.",
+          "L'amore si trova al bivio tra due cammini, entrambi illuminati dalla luce del cuore.",
+          "Dove vi vedete tra un anno? Parlarne apertamente può rafforzare enormemente la relazione.",
+          "È naturale avere dubbi su dove sta andando la relazione. L'importante è affrontarli insieme."
+        ]
+      },
+      {
+        "id": 24,
+        "texts": [
+          "La relazione è pronta per espandersi a nuovi livelli. Pianificate insieme il futuro.",
+          "Guardare all'orizzonte insieme rafforza l'impegno a lungo termine.",
+          "L'amore può portare opportunità inaspettate di crescita ed espansione.",
+          "L'amore guarda oltre l'orizzonte, vedendo un futuro luminoso scritto nelle stelle.",
+          "Parlate dei vostri sogni e progetti futuri — allineare le visioni rafforza il legame.",
+          "La vostra relazione sta crescendo in modi bellissimi. Godetevi questa espansione insieme."
+        ]
+      },
+      {
+        "id": 25,
+        "texts": [
+          "L'amore trova una casa sicura. La stabilità e l'armonia caratterizzano la relazione.",
+          "Le celebrazioni romantiche come matrimoni o anniversari sono favorite.",
+          "L'impegno e la vita di coppia portano gioia e pienezza.",
+          "L'amore ha trovato il suo santuario. Nelle mura del cuore condiviso, ogni giorno è celebrazione.",
+          "La fase di stabilità nella relazione non è noiosa — è la base per avventure ancora più grandi.",
+          "Sentirsi al sicuro con qualcuno è un traguardo da non dare per scontato. Celebratelo."
+        ]
+      },
+      {
+        "id": 26,
+        "texts": [
+          "I disaccordi nella coppia possono generare tensione. Comunica con rispetto.",
+          "La competizione per l'attenzione può creare conflitti. Bilancia i tuoi bisogni e quelli dell'altro.",
+          "Le sfide in amore possono rafforzare la relazione se gestite bene.",
+          "L'amore attraversa il fuoco della prova. Ciò che sopravvive diventa indistruttibile.",
+          "I litigi in coppia non sono la fine del mondo — spesso rivelano bisogni inespressi.",
+          "Discutere fa parte di ogni relazione sana. L'importante è farlo con rispetto e voglia di capirsi."
+        ]
+      },
+      {
+        "id": 27,
+        "texts": [
+          "Il successo in amore porta riconoscimento. La tua relazione potrebbe essere ammirata da altri.",
+          "La fiducia in te stesso attrae l'amore. Brilla con la tua luce naturale.",
+          "Le vittorie condivise rafforzano il legame. Celebrate insieme i traguardi.",
+          "L'amore vittorioso si mostra al mondo senza vergogna. La tua luce romantica ispira altri.",
+          "Quando la relazione funziona bene, non avere paura di mostrarlo — l'amore genuino ispira.",
+          "Il successo nella relazione è il risultato del vostro impegno reciproco. Riconoscetelo insieme."
+        ]
+      },
+      {
+        "id": 28,
+        "texts": [
+          "Difendi la tua relazione da influenze negative esterne. Proteggi ciò a cui tieni.",
+          "La persistenza in amore supera le sfide temporanee. Non arrenderti.",
+          "Mantieni la tua posizione nei disaccordi ma resta aperto al dialogo.",
+          "L'amore che vale la pena di essere difeso brilla più luminoso nelle tempeste che lo mettono alla prova.",
+          "Se la relazione è sotto pressione esterna, fate fronte comune. Siete una squadra.",
+          "Difendere il tuo bisogno di essere amato e rispettato non è egoismo — è salute emotiva."
+        ]
+      },
+      {
+        "id": 29,
+        "texts": [
+          "Il romanticismo può accelerare rapidamente. Goditi l'emozione ma mantieni l'equilibrio.",
+          "Le comunicazioni romantiche fluiscono. È il momento di esprimere i tuoi sentimenti.",
+          "La relazione avanza con buon slancio. Gli ostacoli si superano rapidamente.",
+          "L'amore viaggia su ali di fuoco, portando messaggi dal cuore alla velocità della passione.",
+          "Se c'è qualcosa che vuoi dire alla persona amata, questo è il momento perfetto per farlo.",
+          "L'emozione di una relazione che avanza velocemente è meravigliosa. Goditela!"
+        ]
+      },
+      {
+        "id": 30,
+        "texts": [
+          "La relazione ha superato prove. La resistenza condivisa rafforza il legame.",
+          "Non arrenderti in amore anche se il cammino è stato difficile. La meta è vicina.",
+          "La perseveranza nel risolvere problemi di coppia può portare guarigione.",
+          "L'amore temprato dal fuoco delle prove diventa indistruttibile come il diamante.",
+          "Se la relazione sta attraversando un momento difficile, resisti — le cose miglioreranno.",
+          "Avete superato tanto insieme. Questa forza condivisa è la prova che il vostro amore è reale."
+        ]
+      },
+      {
+        "id": 31,
+        "texts": [
+          "Le responsabilità potrebbero pesare sulla relazione. Cerca equilibrio.",
+          "Condividere i pesi con il tuo partner rafforza il legame. Non portare tutto da solo.",
+          "Con troppi impegni rischi di trascurare il romanticismo. Dai priorità alla connessione.",
+          "L'amore soffre sotto il peso di responsabilità non condivise. Apri le braccia e il cuore.",
+          "Se il lavoro sta consumando il tempo per la relazione, è ora di riequilibrare le priorità.",
+          "Il tuo partner vuole aiutarti — lascialo fare. La vulnerabilità rafforza il legame."
+        ]
+      },
+      {
+        "id": 32,
+        "texts": [
+          "Un nuovo interesse romantico può apparire con energia fresca ed emozionante.",
+          "L'entusiasmo in amore porta gioia e avventura. Goditi la scoperta.",
+          "L'esplorazione di nuovi modi di connettersi arricchisce la relazione.",
+          "L'amore giovane e fresco porta il dono della meraviglia. Ogni giorno è una nuova scoperta.",
+          "Se sei single, questa energia attraente può portare incontri interessanti. Esci e socializza!",
+          "Porta freschezza nella relazione — proponi qualcosa di nuovo e inaspettato al tuo partner."
+        ]
+      },
+      {
+        "id": 33,
+        "texts": [
+          "La passione arde luminosa nel romanticismo. L'avventura amorosa chiama.",
+          "Il cavaliere appassionato può rappresentare un pretendente o una nuova sfaccettatura di te.",
+          "Il romanticismo ha bisogno di azione, non solo di parole. Dimostra il tuo amore con i fatti.",
+          "L'amante di fuoco irrompe nella scena con una passione che non conosce mezze misure.",
+          "Fai qualcosa di audace e romantico. La routine è il nemico della passione.",
+          "L'intensità emotiva che provi è bellissima. Condividila con chi la merita."
+        ]
+      },
+      {
+        "id": 34,
+        "texts": [
+          "La fiducia e il carisma attraggono l'amore. Brilla con la tua luce naturale.",
+          "L'indipendenza all'interno della relazione rafforza entrambi. Mantieni la tua identità.",
+          "Il calore e la passione equilibrati creano un romanticismo vibrante.",
+          "La regina dell'amore governa con passione e saggezza, creando un regno dove il cuore fiorisce.",
+          "Essere se stessi autenticamente è la cosa più attraente che puoi fare in una relazione.",
+          "Il tuo calore emotivo crea uno spazio sicuro dove l'amore può crescere. Questo è un dono raro."
+        ]
+      },
+      {
+        "id": 35,
+        "texts": [
+          "La leadership in amore significa proteggere ed elevare il tuo partner.",
+          "La visione condivisa del futuro rafforza l'impegno romantico.",
+          "L'onore in amore significa mantenere le tue promesse e agire con integrità.",
+          "Il re dell'amore protegge il sacro fuoco della relazione con onore e devozione incrollabile.",
+          "Essere un partner presente e affidabile è la forma più alta di leadership in amore.",
+          "La tua forza nella relazione non è dominare, ma sostenere. Questo è il vero potere dell'amore."
+        ]
+      },
+      {
+        "id": 36,
+        "texts": [
+          "L'amore nuovo e puro arriva nella tua vita. Preparati per il romanticismo.",
+          "Sentimenti profondi emergono nella relazione esistente. Nutri questa connessione.",
+          "L'apertura emotiva attrae l'amore che meriti. Sii vulnerabile.",
+          "La coppa dell'amore sacro si offre colma di promesse. Il romanticismo divino bussa al cuore.",
+          "Un nuovo capitolo romantico potrebbe iniziare. Sii presente e disponibile.",
+          "L'amore che arriva ora è genuino e profondo. Lasciati travolgere dalla sua dolcezza."
+        ]
+      },
+      {
+        "id": 37,
+        "texts": [
+          "La connessione romantica profonda è presente o in arrivo. L'amore reciproco fiorisce.",
+          "L'incontro tra anime affini porta pienezza. Questa relazione ha un potenziale speciale.",
+          "L'equilibrio tra dare e ricevere amore rafforza il legame.",
+          "Due anime si specchiano l'una nell'altra nel calice dell'amore eterno. La danza romantica inizia.",
+          "Questa relazione ha il potenziale per essere qualcosa di davvero speciale. Nutrila con cura.",
+          "L'amore reciproco è la forma più bella di connessione umana. Celebralo ogni giorno."
+        ]
+      },
+      {
+        "id": 38,
+        "texts": [
+          "L'amore si celebra in comunità. Gli amici supportano il tuo romanticismo.",
+          "La gioia e il divertimento rafforzano la relazione. Non tutto deve essere serio.",
+          "Le connessioni romantiche possono emergere in contesti sociali gioiosi.",
+          "L'amore danza nel cerchio della comunità. La celebrazione romantica è benedetta dagli amici.",
+          "Uscire con gli amici come coppia può rafforzare il vostro legame e portare leggerezza.",
+          "L'amore che è supportato e celebrato dalla comunità cresce più forte."
+        ]
+      },
+      {
+        "id": 39,
+        "texts": [
+          "Lo scontento romantico ha bisogno di essere esaminato. Cosa manca veramente?",
+          "L'apatia nella relazione può essere segno di problemi più profondi.",
+          "Contempla che tipo di amore desideri e meriti veramente.",
+          "Il cuore medita sotto l'albero dell'amore, cercando risposte che solo il silenzio può dare.",
+          "Se la relazione ti lascia insoddisfatto, è il momento di parlarne apertamente con il partner.",
+          "L'insoddisfazione romantica non è la fine — è un invito a ridefinire cosa vuoi dall'amore."
+        ]
+      },
+      {
+        "id": 40,
+        "texts": [
+          "Tristezza per una separazione o una delusione. La guarigione arriva lentamente.",
+          "Il dolore di un amore finito è reale. Ma tornerai ad amare.",
+          "Elabora la perdita, ma non aggrapparti a essa. Un nuovo amore è possibile.",
+          "In amore l'anima piange sulle coppe rovesciate del cuore, ma la promessa cosmica sussurra: l'amore non muore mai, si trasforma.",
+          "Il mal d'amore è pesante, non c'è dubbio. Ma lo supererai e tornerai ad amare, più forte e più saggio di prima.",
+          "Prenditi il tempo per guarire. Le storie di ripiego e le distrazioni aiutano per poco: elaborare davvero richiede spazio e pazienza."
+        ]
+      },
+      {
+        "id": 41,
+        "texts": [
+          "Una vecchia fiamma ritorna, oppure un romanticismo pieno di nostalgia.",
+          "Ricordi di amori passati o il ritorno di una persona amata un tempo.",
+          "La relazione ritrova l'innocenza e la gioia semplice dei primi tempi.",
+          "In amore il Sei di Coppe apre l'album fotografico cosmico dell'anima: gli amori passati brillano nella luce dorata del ricordo e le vecchie fiamme tremolano nel vento del destino.",
+          "Si rifà vivo un ex, ricompare una vecchia cotta? Valuta con lucidità se è una vera occasione o solo l'effetto nostalgia.",
+          "Riscoprite la gioia giocosa nella coppia: fare gli sciocchi insieme, giocare, ridere. È nutrimento per l'amore."
+        ]
+      },
+      {
+        "id": 42,
+        "texts": [
+          "Fantasie romantiche o aspettative irrealistiche da mettere alla prova.",
+          "L'amore immaginato e l'amore reale possono essere molto distanti.",
+          "Tante opzioni romantiche, ma quale è più di una semplice apparenza?",
+          "In amore il Sette di Coppe tesse la rete cosmica del desiderio: sette immagini ideali dell'amore brillano al chiaro di luna, ma solo una ha sostanza.",
+          "Romanticismo da favola o amore vero? Il partner perfetto non esiste. Le belle relazioni si costruiscono, non si trovano.",
+          "I tuoi sogni romantici sono preziosi, ma lascia spazio alla bella imperfezione dell'amore vero."
+        ]
+      },
+      {
+        "id": 43,
+        "texts": [
+          "Lasciare una relazione che non soddisfa più può essere necessario per la tua crescita.",
+          "La ricerca di un amore più profondo può richiedere di lasciar andare l'attuale.",
+          "Il viaggio emotivo interno può allontanarti temporaneamente dalle relazioni.",
+          "L'anima cerca acque più profonde dove l'amore autentico possa finalmente fiorire.",
+          "Se la relazione si è svuotata, è il momento di chiederti: posso riempirla o devo cercare altrove?",
+          "La tua ricerca di un amore più autentico è legittima. Non accontentarti di meno di ciò che meriti."
+        ]
+      },
+      {
+        "id": 44,
+        "texts": [
+          "La soddisfazione romantica è alta. Goditi questo periodo di pienezza amorosa.",
+          "I desideri del cuore si manifestano. L'amore che desideravi è qui.",
+          "L'abbondanza emotiva nella relazione porta gioia e connessione profonda.",
+          "Il calice dell'amore trabocca di miele dorato. Ogni desiderio romantico trova la sua risposta.",
+          "La relazione ti sta dando ciò di cui hai bisogno. Riconoscilo e celebralo.",
+          "L'amore nella tua vita — in tutte le sue forme — è una benedizione. Apprezzalo profondamente."
+        ]
+      },
+      {
+        "id": 45,
+        "texts": [
+          "L'amore romantico trova pienezza nell'impegno e nella famiglia. Il sogno si realizza.",
+          "La relazione evolve verso forme più profonde di impegno e felicità.",
+          "L'armonia nella coppia si riflette in tutte le aree della vita.",
+          "L'amore ha trovato la sua dimora eterna. La coppia diventa famiglia sotto l'arcobaleno della grazia.",
+          "La relazione è in un punto bellissimo. Non dare per scontato ciò che avete costruito insieme.",
+          "L'amore che condividi con il tuo partner è il fondamento della tua felicità. Nutrilo ogni giorno."
+        ]
+      },
+      {
+        "id": 46,
+        "texts": [
+          "Un nuovo amore può apparire, portando freschezza ed emozione.",
+          "Messaggi romantici o dichiarazioni d'amore sono possibili.",
+          "L'apertura emotiva giovanile attrae esperienze romantiche nuove.",
+          "L'amore giovane sussurra dalla coppa incantata. Un nuovo romanticismo danza all'orizzonte.",
+          "Potresti ricevere un messaggio o un gesto romantico che ti sorprenderà dolcemente.",
+          "Sii aperto ai nuovi sentimenti che emergono. Ogni emozione è un messaggio del tuo cuore."
+        ]
+      },
+      {
+        "id": 47,
+        "texts": [
+          "Il romanticismo cavalleresco e appassionato entra in scena. Goditi il corteggiamento.",
+          "Un ammiratore affascinante può apparire, o tu potresti essere quell'ammiratore.",
+          "Proposte romantiche significative sono possibili ora.",
+          "Il cavaliere dell'amore si inginocchia con il calice delle promesse eterne. Il cuore trema di gioia.",
+          "Un invito romantico, una dichiarazione o un gesto inaspettato possono cambiare tutto.",
+          "L'amore romantico che arriva ora ha il potenziale per essere profondo e significativo."
+        ]
+      },
+      {
+        "id": 48,
+        "texts": [
+          "L'amore profondo e compassionevole caratterizza la tua esperienza romantica.",
+          "L'intuizione sulle relazioni è molto acuta ora. Fidati di essa.",
+          "La guarigione emotiva in amore può avvenire quando apri il cuore.",
+          "La regina dell'amore versa dal suo calice il nettare della compassione infinita nel cuore dell'amato.",
+          "L'amore che offri è profondo e nutriente. Il partner giusto lo riconoscerà e lo ricambierà.",
+          "Se senti che qualcosa nella relazione non va, fidati della tua intuizione. Raramente sbaglia."
+        ]
+      },
+      {
+        "id": 49,
+        "texts": [
+          "L'amore maturo ed equilibrato è possibile. La saggezza emotiva guida la relazione.",
+          "La capacità di gestire emozioni intense rafforza il legame.",
+          "La compassione profonda caratterizza il tuo modo di amare.",
+          "Il re dell'amore naviga le acque profonde della relazione con la bussola della saggezza del cuore.",
+          "Il tuo equilibrio emotivo è la base su cui la relazione può crescere in sicurezza.",
+          "Amare con maturità significa accettare l'imperfezione — tua e dell'altro — con compassione."
+        ]
+      },
+      {
+        "id": 50,
+        "texts": [
+          "La chiarezza sui sentimenti è possibile ora. La verità in amore prevale.",
+          "Le comunicazioni chiare e oneste rafforzano la relazione.",
+          "Una nuova comprensione sull'amore può emergere. Ascolta anche la ragione.",
+          "La spada dell'amore taglia i nodi dell'incomprensione. La verità del cuore chiede di essere detta.",
+          "Se c'è qualcosa che devi dire al partner, questo è il momento della chiarezza.",
+          "La verità in amore può fare male inizialmente, ma alla fine rafforza la relazione."
+        ]
+      },
+      {
+        "id": 51,
+        "texts": [
+          "L'indecisione romantica può creare tensione. Alla fine dovrai scegliere.",
+          "La pace tesa nella relazione non è sostenibile. Affronta i problemi.",
+          "Pondera le opzioni amorose con attenzione, ma non indefinitamente.",
+          "Due cuori attendono una risposta nel silenzio della notte. La bilancia dell'amore cerca il suo peso.",
+          "Se sei indeciso tra due persone o tra restare e partire, la risposta è nel tuo corpo — non nella testa.",
+          "L'incertezza romantica è dolorosa. Ma la risposta arriverà se ti dai il permesso di sentire."
+        ]
+      },
+      {
+        "id": 52,
+        "texts": [
+          "Il cuore spezzato o il tradimento potrebbero essere presenti. Concediti il lutto necessario.",
+          "La tristezza in amore ha bisogno di espressione. Non trattenere il dolore.",
+          "La guarigione del cuore è possibile, ma richiede tempo e pazienza.",
+          "Il cuore trafitto dall'amore perduto sanguina la verità delle emozioni più profonde.",
+          "Se il cuore è spezzato, datti il permesso di piangere. Poi, quando sei pronto, ricostruisci.",
+          "Il tradimento fa malissimo. Ma non lasciare che una persona ti chiuda all'amore per sempre."
+        ]
+      },
+      {
+        "id": 53,
+        "texts": [
+          "Un tempo di riflessione sulla relazione può essere benefico.",
+          "Lo spazio personale rafforza la connessione a lungo termine. Prenditi tempo.",
+          "La pace mentale personale migliora tutte le relazioni.",
+          "L'amore riposa nel santuario del silenzio condiviso. A volte stare insieme in quiete è intimità.",
+          "Se hai bisogno di spazio nella relazione, comunicalo con amore. Non è rifiuto, è cura di sé.",
+          "Un po' di distanza temporanea può far bene alla relazione. La nostalgia ravviva l'amore."
+        ]
+      },
+      {
+        "id": 54,
+        "texts": [
+          "I conflitti nella coppia possono sfuggire di mano. Cerca la pace.",
+          "Vincere una discussione a scapito della relazione non è vittoria. Scegli saggiamente.",
+          "La riconciliazione dopo il conflitto è possibile con umiltà da entrambe le parti.",
+          "Le spade dell'orgoglio feriscono l'amore più profondamente di qualsiasi nemico esterno.",
+          "In amore, 'avere ragione' è meno importante di 'avere la relazione'. Scegli con il cuore.",
+          "Dopo una lite, il primo a fare pace non è il più debole — è il più coraggioso."
+        ]
+      },
+      {
+        "id": 55,
+        "texts": [
+          "La relazione potrebbe essere in transizione verso un luogo più sano.",
+          "Lasciarti alle spalle schemi dolorosi in amore porta un sollievo graduale.",
+          "Il viaggio verso l'amore sano può richiedere di lasciare indietro ciò che non ha funzionato.",
+          "La barca dell'amore naviga verso acque più serene. Il cuore guarisce nel movimento.",
+          "Se stai uscendo da una relazione dolorosa, sappi che la pace ti aspetta dall'altra parte.",
+          "La transizione romantica è sempre scomoda, ma ti sta portando verso qualcosa di meglio."
+        ]
+      },
+      {
+        "id": 56,
+        "texts": [
+          "Inganni o segreti potrebbero pesare sulla relazione. Cerca la verità.",
+          "L'indipendenza eccessiva può creare distanza. Trova l'equilibrio.",
+          "Le strategie manipolative in amore non funzionano mai a lungo termine.",
+          "L'ombra dei segreti oscura il giardino dell'amore. La verità è il sole che fa rifiorire tutto.",
+          "Se stai nascondendo qualcosa al partner, chiediti: 'Come mi sentirei se lo scoprisse da solo?'",
+          "La fiducia è il fondamento dell'amore. Proteggila con la trasparenza."
+        ]
+      },
+      {
+        "id": 57,
+        "texts": [
+          "Le restrizioni in amore possono essere più mentali che reali. Liberati.",
+          "La sensazione di essere intrappolato nella relazione merita un esame interiore.",
+          "Le credenze limitanti sull'amore influenzano la tua esperienza. Mettile in discussione.",
+          "L'amore è imprigionato dalle bende delle paure passate. Rimuovile e il cuore vedrà chiaramente.",
+          "Se ti senti intrappolato in amore, chiediti: è la relazione o sono le mie paure a limitarmi?",
+          "Le credenze su ciò che 'meriti' in amore possono limitarti. Mettile in discussione con coraggio."
+        ]
+      },
+      {
+        "id": 58,
+        "texts": [
+          "Le preoccupazioni sulla relazione potrebbero essere esagerate. Parla e verifica.",
+          "L'ansia romantica potrebbe aver bisogno di attenzione. Non affrontarla da solo.",
+          "Le paure sull'amore potrebbero non essere così reali come sembrano.",
+          "Le spade dell'ansia romantica trafiggono il sonno dell'amante. Ma l'amore reale è più forte della paura.",
+          "Se l'ansia sulla relazione ti tormenta, parla con il partner. Spesso le paure sono infondate.",
+          "Le insicurezze in amore sono normali. Ma non lasciarle governare le tue decisioni."
+        ]
+      },
+      {
+        "id": 59,
+        "texts": [
+          "La fine di una relazione o di una fase può sembrare devastante. Ma sopravviverai.",
+          "Il tradimento profondo in amore fa immensamente male. Il tempo guarirà.",
+          "La rinascita romantica viene dopo la fine totale. Non perdere la speranza.",
+          "Il cuore trafitto da dieci lame sanguina l'ultimo dolore. Ma dalla ferita nascerà un amore nuovo.",
+          "La fine di un amore fa malissimo. Ma stai facendo spazio per qualcosa di più autentico.",
+          "Il dolore che senti ora è la prova di quanto profondamente hai amato. E amerai di nuovo."
+        ]
+      },
+      {
+        "id": 60,
+        "texts": [
+          "Nuove prospettive sull'amore possono emergere. Resta aperto.",
+          "Le comunicazioni romantiche potrebbero portare informazioni importanti.",
+          "La curiosità sull'altro approfondisce la connessione. Fai domande.",
+          "Il messaggero dell'amore porta nuove verità al cuore. Ascolta con curiosità le parole dell'anima gemella.",
+          "Una conversazione onesta e curiosa può rivelare nuove dimensioni nella tua relazione.",
+          "L'apertura mentale verso il partner crea spazio per una connessione più profonda."
+        ]
+      },
+      {
+        "id": 61,
+        "texts": [
+          "La comunicazione diretta sui sentimenti può essere necessaria. Sii coraggioso.",
+          "La fretta nel romanticismo può spaventare l'altro. Trova il ritmo adeguato.",
+          "La determinazione nel perseguire l'amore è ammirevole ma rispetta i limiti.",
+          "Il cavaliere dell'amore impetuoso deve imparare che il cuore ha i suoi tempi sacri.",
+          "Vuoi risposte chiare nella relazione? Chiedi direttamente, ma con gentilezza e rispetto per i tempi dell'altro.",
+          "Il tuo coraggio nel dichiarare i tuoi sentimenti è bellissimo. Assicurati di ascoltare anche l'altro."
+        ]
+      },
+      {
+        "id": 62,
+        "texts": [
+          "Hai le idee chiare su ciò che vuoi in amore. Comunicalo con onestà.",
+          "L'indipendenza all'interno della relazione rafforza entrambi.",
+          "Il dolore passato non deve chiudere il tuo cuore all'amore futuro.",
+          "La Regina dell'Amore lucido vede nel cuore dell'altro con chiarezza cristallina. L'amore vero non teme la verità.",
+          "Sai esattamente cosa vuoi in una relazione. Questa chiarezza è il tuo punto di forza nelle questioni di cuore.",
+          "Il cuore e la mente non devono essere in conflitto. Puoi amare profondamente e, allo stesso tempo, pensare con lucidità."
+        ]
+      },
+      {
+        "id": 63,
+        "texts": [
+          "Hai le idee chiare in amore. È il momento di prendere decisioni.",
+          "L'amore ha bisogno del cuore oltre che della testa. Non analizzare tutto.",
+          "La giustizia in amore significa equità e rispetto reciproco.",
+          "Il Re dell'Amore lucido governa il cuore con saggezza. L'amore vero è giusto e chiaro come la luce.",
+          "Non tutto in amore si può razionalizzare. A volte devi semplicemente sentire e fidarti.",
+          "La tua capacità di essere giusto e chiaro nella relazione è preziosa. Il partner si sente sicuro con te."
+        ]
+      },
+      {
+        "id": 64,
+        "texts": [
+          "L'amore può manifestarsi in forme tangibili. Le azioni parlano.",
+          "La stabilità materiale può giovare alla relazione. Costruite insieme.",
+          "Le espressioni fisiche dell'amore rafforzano il legame. Mostra il tuo affetto.",
+          "L'amore si incarna nel gesto concreto, nel dono sacro della presenza terrena.",
+          "Un gesto pratico d'amore vale più di mille parole. Mostra il tuo affetto in modo tangibile.",
+          "Senti il desiderio di costruire qualcosa di solido con chi ami. Questo impulso è prezioso."
+        ]
+      },
+      {
+        "id": 65,
+        "texts": [
+          "L'equilibrio tra l'amore e altre responsabilità ha bisogno di attenzione.",
+          "La flessibilità nella relazione aiuta ad affrontare i cambiamenti.",
+          "Gestire più aspetti della vita amorosa richiede adattabilità.",
+          "Il sacro equilibrio tra dare e ricevere amore danza nel ritmo universale del cuore.",
+          "Trovare tempo per la relazione quando si è impegnati richiede una pianificazione consapevole.",
+          "È naturale sentirsi divisi tra amore e doveri. Comunica apertamente con il partner."
+        ]
+      },
+      {
+        "id": 66,
+        "texts": [
+          "La relazione si costruisce insieme, come una squadra. Lavora in collaborazione.",
+          "La pianificazione del futuro in coppia rafforza l'impegno.",
+          "Le abilità per la relazione possono essere apprese e migliorate.",
+          "L'amore è l'opera d'arte suprema, creata da due artigiani dell'anima in sacra collaborazione.",
+          "Progettare insieme il futuro rafforza la coppia. Parlate di obiettivi concreti.",
+          "Ogni relazione ha bisogno di manutenzione. Lavorare insieme su di essa è un atto d'amore."
+        ]
+      },
+      {
+        "id": 67,
+        "texts": [
+          "La possessività in amore può soffocare. Dai spazio per crescere.",
+          "La sicurezza nella relazione non viene dal controllo ma dalla fiducia.",
+          "Aggrapparsi troppo può allontanare ciò che ami. Ama con mani aperte.",
+          "Il cuore che si chiude per paura perde il dono dell'amore aperto. Sciogli le catene interiori.",
+          "La fiducia nel partner si costruisce con azioni, non con il controllo. Lascia spazio.",
+          "Il tuo bisogno di sicurezza in amore è legittimo. Comunicalo apertamente invece di controllare."
+        ]
+      },
+      {
+        "id": 68,
+        "texts": [
+          "Le difficoltà possono mettere alla prova la relazione. Supportatevi a vicenda.",
+          "L'isolamento emotivo aumenta la sofferenza. Apri il tuo cuore.",
+          "L'amore vero persiste attraverso le difficoltà materiali.",
+          "Nell'inverno dell'amore, due cuori uniti generano il calore che scioglie il ghiaccio della mancanza.",
+          "Le difficoltà economiche mettono pressione sulla coppia. Comunicare apertamente sulle finanze è essenziale.",
+          "L'amore che attraversa i momenti difficili diventa più forte. Non vergognarti di chiedere supporto insieme."
+        ]
+      },
+      {
+        "id": 69,
+        "texts": [
+          "L'amore generoso fluisce in entrambe le direzioni. Dai e ricevi liberamente.",
+          "L'equilibrio nello scambio emotivo rafforza la relazione.",
+          "Condividere le risorse con il tuo partner dimostra impegno e fiducia.",
+          "L'amore è il dono supremo che fluisce tra due cuori aperti. Il dare e il ricevere diventano uno.",
+          "In una relazione sana, entrambi i partner si sentono supportati. Verificate il vostro equilibrio.",
+          "Il tuo desiderio di dare in amore è meraviglioso. Assicurati di ricevere altrettanto."
+        ]
+      },
+      {
+        "id": 70,
+        "texts": [
+          "Le relazioni richiedono tempo per maturare. Sii paziente con la crescita.",
+          "Valuta se l'investimento nella relazione sta dando i frutti attesi.",
+          "L'amore profondo cresce lentamente. Non aspettarti risultati istantanei.",
+          "L'amore è il giardino dell'anima dove i fiori più belli richiedono le cure più pazienti.",
+          "Ogni relazione ha stagioni. Se state attraversando un periodo di stasi, è normale e temporaneo.",
+          "Il tuo investimento emotivo nella relazione è prezioso. I frutti arriveranno al momento giusto."
+        ]
+      },
+      {
+        "id": 71,
+        "texts": [
+          "Lavorare sulle abilità relazionali migliora l'amore. Pratica e impara.",
+          "La dedizione alla relazione produce una connessione più profonda.",
+          "I piccoli dettagli di cura costruiscono un amore duraturo.",
+          "L'amore si perfeziona come un'opera d'arte sacra. Ogni gesto di cura è un capolavoro del cuore.",
+          "Le piccole attenzioni quotidiane mantengono viva la relazione più di grandi gesti occasionali.",
+          "Il tuo impegno nel curare la relazione nei dettagli è ciò che la rende speciale."
+        ]
+      },
+      {
+        "id": 72,
+        "texts": [
+          "L'indipendenza personale rafforza le relazioni sane.",
+          "L'amore fiorisce quando non dipende dal bisogno ma dalla scelta.",
+          "Condividere la tua abbondanza con chi ami arricchisce entrambi.",
+          "L'amore che nasce dalla pienezza interiore è il più puro. Il cuore autosufficiente ama liberamente.",
+          "Quando sei appagato dentro, ami per scelta, non per bisogno. Questo è il fondamento di una relazione sana.",
+          "Condividere la tua abbondanza con chi ami è uno dei piaceri più profondi della vita."
+        ]
+      },
+      {
+        "id": 73,
+        "texts": [
+          "L'amore che costruisce una famiglia e una casa lascia un'eredità.",
+          "Le tradizioni familiari nella coppia rafforzano il legame.",
+          "L'impegno a lungo termine crea sicurezza generazionale.",
+          "L'amore che trascende il tempo unisce le generazioni in un filo d'oro eterno.",
+          "Creare tradizioni di coppia dà stabilità e senso di appartenenza alla relazione.",
+          "L'amore che costruite insieme è l'eredità più bella per le generazioni future."
+        ]
+      },
+      {
+        "id": 74,
+        "texts": [
+          "Imparare le abilità dell'amore rafforza le relazioni.",
+          "Le nuove opportunità romantiche possono richiedere un approccio pratico.",
+          "Forse un amore giovane sta sbocciando. Curalo con attenzione.",
+          "Il cuore apprendista scopre i segreti dell'amore con occhi freschi. Ogni gesto è scoperta sacra.",
+          "Se la relazione è appena iniziata, goditi la fase dell'esplorazione. Non avere fretta di definire tutto.",
+          "L'amore si impara giorno dopo giorno. Sii curioso e aperto nel conoscere il tuo partner."
+        ]
+      },
+      {
+        "id": 75,
+        "texts": [
+          "La stabilità e l'affidabilità rafforzano l'amore. Sii costante.",
+          "L'impegno a lungo termine richiede lavoro costante. Investi nella relazione.",
+          "La pazienza in amore costruisce legami duraturi.",
+          "Il cavaliere dell'amore terreno costruisce la casa del cuore mattone dopo mattone con devozione eterna.",
+          "L'amore duraturo si costruisce con gesti quotidiani di cura e presenza. Sii costante.",
+          "La tua costanza in amore è il fondamento su cui la relazione può crescere in sicurezza."
+        ]
+      },
+      {
+        "id": 76,
+        "texts": [
+          "L'amore si esprime attraverso la cura pratica e il nutrimento.",
+          "La sicurezza nella relazione viene dalla costanza e dalla generosità.",
+          "Crea una casa amorevole e accogliente per chi ami.",
+          "La Regina dell'Amore terreno crea il nido sacro dove i cuori trovano riparo e nutrimento eterno.",
+          "L'amore si dimostra anche nei gesti pratici quotidiani: un pasto cucinato con amore, una casa accogliente.",
+          "La sicurezza emotiva che offri al tuo partner è il fondamento su cui l'amore fiorisce."
+        ]
+      },
+      {
+        "id": 77,
+        "texts": [
+          "La stabilità e la sicurezza che garantisci rafforzano l'amore.",
+          "L'impegno pratico e affidabile è la base di una relazione duratura.",
+          "La generosità materiale è espressione d'amore quando viene dal cuore.",
+          "Il Re dell'Amore terreno offre il suo regno al cuore amato. La protezione è atto d'amore supremo.",
+          "La stabilità che offri nella relazione è un regalo prezioso. Ma ricorda di essere anche emotivamente presente.",
+          "Il tuo desiderio di proteggere e provvedere nasce dall'amore. Assicurati di esprimerlo anche a parole."
+        ]
+      }
+    ]
+  },
+  "birthCard": {
+    "yearMin": 1900,
+    "copy": {
+      "form": {
+        "day": "Giorno",
+        "month": "Mese",
+        "year": "Anno di nascita",
+        "submit": "Calcola la mia carta"
+      },
+      "result": {
+        "overline": "Le tue carte di nascita",
+        "personality": "Carta della personalità",
+        "soul": "Carta dell’anima",
+        "both": "Carta della personalità e dell’anima",
+        "middle": "Carta di collegamento",
+        "calc": "Il conto",
+        "again": "Calcola un’altra data"
+      },
+      "how": [
+        "Somma giorno, mese e anno della tua nascita come numeri interi. Il 6 maggio 1969 dà 6 + 5 + 1969 = 1980.",
+        "Somma le cifre di quel numero. Se il risultato è maggiore di 22, somma di nuovo le sue cifre. Il numero che rimane è quello della tua carta della personalità tra gli Arcani Maggiori dei tarocchi Rider-Waite-Smith. Il 22 corrisponde alla carta Il Matto, che nel mazzo porta il numero 0.",
+        "Per la carta dell’anima, somma le cifre del numero della carta della personalità finché resta una cifra sola. Se il primo risultato ha già una cifra sola, la carta della personalità e quella dell’anima coincidono.",
+        "C’è un caso particolare: il 19 diventa prima 10 e poi 1. Chi ha il 19 ha quindi tre carte: Il Sole, La Ruota della Fortuna e Il Mago.",
+        "Questo metodo è stato diffuso negli anni Ottanta dalle autrici statunitensi Angeles Arrien e Mary K. Greer. Le carte di nascita vengono chiamate anche carte della vita."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "text": "Come carta di nascita viene dal 22, l’unico risultato a due cifre che nel mazzo non ha un numero suo. Descrive persone che preferiscono partire piuttosto che pianificare a lungo, e che temono meno un finale aperto di uno già deciso. Il tuo punto di forza è lo sguardo senza difese: fai la domanda che gli altri danno per risolta. Da imparare c’è il restare, quando il fascino dell’inizio è passato. La accompagna come carta dell’anima L'Imperatore, che ricorda come la libertà abbia bisogno di un terreno su cui atterrare."
+      },
+      {
+        "id": 1,
+        "text": "Con le date di nascita di oggi questa carta non è mai quella della personalità: è la carta dell’anima che accompagna La Ruota della Fortuna e Il Sole. Rappresenta la capacità di fare qualcosa con ciò che c’è: sul tavolo ci sono bastone, coppa, spada e denaro, e non manca niente. Come carta dell’anima chiede meno del talento e più della direzione: a che cosa dai la tua attenzione? Chi ha questa carta impara spesso che le cose hanno effetto quando parola e gesto coincidono. La sua ombra è l’abbaglio: la bella figura dietro cui non c’è niente."
+      },
+      {
+        "id": 2,
+        "text": "È la carta di chi prima ascolta e poi parla. Come carta di nascita descrive una percezione fine degli umori e di ciò che resta non detto. Hai bisogno di ritirarti per sapere che cosa pensi, e le decisioni prese di corsa ti riescono peggio di quelle lasciate maturare. Da imparare c’è il fidarti di quello che sai e il dirlo, invece di tenerlo per te. Come carta dell’anima accompagna La Giustizia e Il Giudizio, e a entrambe lascia la stessa domanda: che cosa dice la voce interiore prima del giudizio?"
+      },
+      {
+        "id": 3,
+        "text": "Questa carta parla di una crescita a cui si dà tempo. Come carta di nascita descrive persone che sanno far prosperare le cose: un progetto, un giardino, una casa, altre persone. Conosci il mondo soprattutto attraverso i sensi e stai bene dove ci sono abbondanza e bellezza. Da imparare c’è la misura della cura: dare senza trascurarti e lasciar andare ciò che è diventato grande. Come carta dell’anima accompagna L'Appeso e Il Mondo e porta a entrambe la pazienza. Certe cose non si possono affrettare, solo nutrire."
+      },
+      {
+        "id": 4,
+        "text": "È la carta dell’ordine che regge. Come carta di nascita descrive persone che si assumono responsabilità, costruiscono strutture e mantengono la parola. Ragioni in termini di competenze e confini, e così dai sicurezza agli altri, a volte più di quanta ne chiedano. Da imparare c’è la differenza tra guidare e controllare: la regola esiste per le persone, non il contrario. Come carta dell’anima accompagna La Morte e Il Matto. All’una dà la forza di ricostruire dopo una fine, all’altra un punto fermo da cui partire."
+      },
+      {
+        "id": 5,
+        "text": "Questa carta rappresenta il sapere che si tramanda. Come carta di nascita descrive persone per cui contano i valori, i riti e l’appartenenza, e a cui piace insegnare, accompagnare o fare da tramite. Ti chiedi a che cosa serva una regola e ti senti a casa dove un gruppo porta avanti qualcosa insieme. Da imparare c’è il mettere alla prova ciò che hai ricevuto, invece di accettarlo o rifiutarlo in blocco, e trovare la convinzione che resta quando nessuno guarda. Come carta dell’anima accompagna La Temperanza e le dà un metro interiore per la giusta miscela."
+      },
+      {
+        "id": 6,
+        "text": "Questa carta riguarda meno il romanticismo e più la scelta. Come carta di nascita descrive persone che si capiscono attraverso la relazione: nel dialogo, di fronte all’altro, nel soppesare due possibilità. Senti subito se una cosa fa per te e soffri quando devi agire contro i tuoi valori. Da imparare c’è la decisione intera: dire sì e lasciar andare davvero ciò che quel sì esclude. Come carta dell’anima accompagna Il Diavolo, e lì mostra che dietro ogni legame diventato stretto c’è stata una scelta libera."
+      },
+      {
+        "id": 7,
+        "text": "È la carta della direzione. Come carta di nascita descrive persone dalla volontà forte, che hanno bisogno di una meta e si agitano quando niente si muove. Le due sfingi davanti al carro guardano da parti diverse, e la tua arte sta nel tenere insieme spinte opposte senza zittirne nessuna. Da imparare c’è che la velocità non è la stessa cosa del progresso e che non tutte le resistenze sono avversari. Come carta dell’anima accompagna La Torre e le dà la capacità di ritrovare la rotta dopo una rottura."
+      },
+      {
+        "id": 8,
+        "text": "La carta mostra una donna che chiude con calma le fauci di un leone, senza alcuna arma. Come carta di nascita descrive persone dalla forza silenziosa: pazienza, calore, resistenza. Sai stare con le emozioni violente, tue e degli altri, senza schiacciarle. Da imparare c’è il non domare rabbia e desiderio finché non ne resta nulla, ma usarli come spinta. Come carta dell’anima accompagna La Stella, perché la speranza ha bisogno di tenacia per essere più di un bel pensiero."
+      },
+      {
+        "id": 9,
+        "text": "La figura di questa carta porta da sé la propria lanterna. Come carta di nascita descrive persone che vanno in fondo alle cose e per farlo hanno bisogno di distanza. Impari meglio da solo e con i tuoi tempi, e le risposte superficiali ti bastano di rado. Molte persone con questa carta diventano consiglieri ricercati proprio perché non si impongono. Da imparare c’è l’usare il ritiro come sorgente e non come nascondiglio, e il condividere ciò che trovi. Come carta dell’anima accompagna La Luna e le presta una luce per i tratti poco chiari."
+      },
+      {
+        "id": 10,
+        "text": "Come carta della personalità descrive persone che si accorgono presto dei cambiamenti e sanno adattarsi a una situazione nuova. Ragioni per cicli: ciò che sta in alto non resta in alto e ciò che sta in basso non resta in basso, e questo ti tiene più calmo di altri quando qualcosa gira. Da imparare c’è il distinguere ciò su cui puoi influire da ciò che si può solo assecondare. La tua carta dell’anima è allora Il Mago: dove la ruota porta il cambiamento, lei chiede che cosa ne fai. Nel terzetto del 19 questa carta sta inoltre tra Il Sole e Il Mago."
+      },
+      {
+        "id": 11,
+        "text": "La figura tiene una bilancia e una spada: soppesare e decidere. Come carta della personalità descrive persone con un forte senso dell’equità, che pensano insieme causa ed effetto e rispondono delle proprie decisioni. Sopporti male ciò che non torna e vuoi sapere com’è andata davvero. Da imparare c’è l’essere giusti senza diventare duri, anche con te stesso. La carta dell’anima che la accompagna è La Papessa. Aggiunge al giudizio chiaro ciò che non si può dimostrare e ricorda che anche il non detto fa parte della verità."
+      },
+      {
+        "id": 12,
+        "text": "La figura è appesa per scelta: il volto è sereno e intorno al capo c’è un’aureola. Come carta della personalità descrive persone che vedono le cose in modo diverso dalla maggioranza e sanno aspettare che una risposta maturi. Spesso trovi la soluzione proprio quando smetti di forzarla. Da imparare c’è il distinguere l’abbandono fiducioso dallo stallo, e il non sacrificarti per gli altri dove serve un no chiaro. La carta dell’anima che la accompagna è L'Imperatrice, che trasforma la pausa in un tempo in cui qualcosa cresce."
+      },
+      {
+        "id": 13,
+        "text": "Nei tarocchi questa carta indica la fine di una fase, non la morte fisica, e lo stesso vale per la carta di nascita. Come carta della personalità descrive persone che conoscono bene i passaggi: ti accorgi presto quando qualcosa è finito e sai lasciar andare dove altri si aggrappano ancora. Spesso accompagni gli altri nei loro cambiamenti. Da imparare c’è il non chiudere troppo in fretta e il dare a ciò che finisce un vero congedo. La carta dell’anima che la accompagna è L'Imperatore: sgombrato il terreno, ricostruisce e dà al cambiamento una forma solida."
+      },
+      {
+        "id": 14,
+        "text": "La carta mostra un angelo che travasa acqua tra due coppe. Come carta della personalità descrive persone che uniscono gli opposti: fai da mediatore, mescoli, trovi la dose giusta. Gli estremi non fanno per te, e raggiungi gli obiettivi più con la costanza che con le prove di forza. Da imparare c’è il non confondere l’equilibrio con la paura del conflitto, perché a volte una miscela ha bisogno di un ingrediente deciso. La carta dell’anima che la accompagna è Il Papa. Dà al tuo senso della misura una convinzione su cui orientarti."
+      },
+      {
+        "id": 15,
+        "text": "Questa carta dà un nome a ciò a cui siamo attaccati. Come carta della personalità descrive persone con molta fame di vita, senso dell’umorismo e un occhio preciso per il potere, il desiderio e la dipendenza, in sé e negli altri. I tabù ti impressionano poco e dici quello che di solito si tace. Le catene dell’immagine pendono larghe intorno al collo. Da imparare c’è il riconoscere che cosa ti lega e decidere se lo vuoi. La carta dell’anima che la accompagna è Gli Amanti, che ricorda come ogni legame resti una scelta che si può rinnovare o sciogliere."
+      },
+      {
+        "id": 16,
+        "text": "La carta mostra il momento in cui crolla qualcosa di insostenibile. Come carta della personalità descrive persone che sopportano male le false sicurezze: dici la verità scomoda e rimetti in moto le situazioni bloccate, non sempre con la gioia di tutti. Le crisi ti spaventano meno che ad altri, perché sai che dopo arriva la chiarezza. Da imparare c’è il non abbattere ciò che aveva solo bisogno di una riparazione. La carta dell’anima che la accompagna è Il Carro, che dà a quell’energia liberatoria una direzione, così che dopo lo scossone cominci una strada."
+      },
+      {
+        "id": 17,
+        "text": "Nel mazzo questa carta viene dopo la torre che cade: poi si rivede il cielo. Come carta della personalità descrive persone che danno fiducia agli altri senza abbellire niente. Hai fiuto per ciò che sarebbe possibile e resti fedele ai tuoi ideali anche nei tempi asciutti. La donna dell’immagine versa acqua sulla terra e nello stagno, perché dare e riempire vanno insieme. Da imparare c’è il trasformare la visione in un primo passo. In questo aiuta la carta dell’anima La Forza, con pazienza e tenacia."
+      },
+      {
+        "id": 18,
+        "text": "La luce di questa carta illumina solo a metà: si vedono i contorni, non i dettagli. Come carta della personalità descrive persone con molta immaginazione, sogni vividi e un senso fine per le atmosfere. Cogli ciò che sta sotto la superficie e spesso hai talento creativo o facilità con le persone. Da imparare c’è il tenere separati intuizione e timore, perché non tutte le sensazioni sono fatti. In questo aiuta la carta dell’anima L'Eremita. Rappresenta una luce tua, con cui controlli passo dopo passo che cosa c’è davvero."
+      },
+      {
+        "id": 19,
+        "text": "È l’unica carta della personalità con due compagne: il 19 diventa 10 e il 10 diventa 1. Descrive persone che emanano calore, amano farsi vedere e contagiano gli altri con la loro gioia di vivere. Vai incontro al mondo apertamente e mostri quello che sai fare. Da imparare c’è l’accettare anche i giorni in cui non brilli e il lasciare che altri brillino accanto a te. La carta La Ruota della Fortuna porta la consapevolezza che tutto procede per fasi. La carta dell’anima Il Mago chiede verso che cosa vuoi dirigere la tua energia."
+      },
+      {
+        "id": 20,
+        "text": "Nell’immagine delle persone si alzano perché vengono chiamate. Come carta della personalità descrive chi rivede la propria vita più e più volte ed è capace di un nuovo inizio che è più di un cambio di indirizzo. Sai fare un bilancio, perdonare e chiudere con cura una fase passata. Spesso senti con chiarezza a che cosa sei chiamato. Da imparare c’è il giudicare te e gli altri con mitezza e il non aspettare la grande chiamata. La carta dell’anima La Papessa ti aiuta a sentire quel richiamo a bassa voce e da dentro."
+      },
+      {
+        "id": 21,
+        "text": "Con questa carta finiscono gli Arcani Maggiori: un cerchio si chiude. Come carta della personalità descrive persone che tengono d’occhio l’insieme, portano le cose a termine e si orientano in molti luoghi. Unisci ciò che va insieme e sei in pace quando qualcosa riesce davvero fino in fondo. Da imparare c’è ciò che viene dopo la chiusura: non fermarsi nel compiuto ma cominciare il cerchio successivo, e sopportare l’incompiuto. La carta dell’anima L'Imperatrice fa sì che il gusto di crescere conti più del risultato finito."
+      }
+    ]
+  },
+  "yearCard": {
+    "copy": {
+      "form": {
+        "day": "Giorno",
+        "month": "Mese",
+        "year": "Anno",
+        "submit": "Calcola la carta dell’anno"
+      },
+      "result": "La tua carta dell’anno {year}",
+      "again": "Calcola per un’altra persona",
+      "universalTitle": "La carta del {year}: {card}",
+      "universalText": "Indipendentemente dal compleanno, anche ogni anno ha una sua carta: basta sommare le cifre dell’anno. Per il {year} risulta {card}. Descrive il clima che tutti condividono, mentre la tua carta dell’anno personale mostra come lo vivi tu.",
+      "how": [
+        "Somma il tuo compleanno (giorno e mese) al numero dell’anno che ti interessa. L’anno di nascita non conta.",
+        "Somma le cifre del risultato e ripeti finché il numero è 22 o inferiore. Quel numero corrisponde a un Arcano Maggiore dei tarocchi Rider-Waite-Smith; il 22 indica Il Matto (0)."
+      ]
+    },
+    "cards": [
+      {
+        "id": 0,
+        "theme": "Un anno di partenze: provare cose nuove senza sapere già tutto."
+      },
+      {
+        "id": 1,
+        "theme": "Un anno di realizzazione: hai più strumenti di quanto pensi, ora si tratta di usarli."
+      },
+      {
+        "id": 2,
+        "theme": "Un anno di comprensione silenziosa: intuizione, ritiro e ciò che si legge tra le righe."
+      },
+      {
+        "id": 3,
+        "theme": "Un anno di crescita: abbondanza, creatività e cura di te e degli altri."
+      },
+      {
+        "id": 4,
+        "theme": "Un anno di struttura: decisioni chiare, responsabilità e basi solide."
+      },
+      {
+        "id": 5,
+        "theme": "Un anno di apprendimento: rivedere i valori, approfondire le conoscenze, trovare buoni maestri, o esserlo."
+      },
+      {
+        "id": 6,
+        "theme": "Un anno di scelte: relazioni e decisioni in cui credi con tutto il cuore."
+      },
+      {
+        "id": 7,
+        "theme": "Un anno di direzione: inseguire obiettivi e riunire le forze che tirano in direzioni diverse."
+      },
+      {
+        "id": 8,
+        "theme": "Un anno di forza interiore: pazienza, coraggio e gentilezza verso di te."
+      },
+      {
+        "id": 9,
+        "theme": "Un anno di raccoglimento: meno rumore, più chiarezza su ciò che conta davvero per te."
+      },
+      {
+        "id": 10,
+        "theme": "Un anno di svolte: alcuni cicli si chiudono, altri iniziano; essere flessibili aiuta."
+      },
+      {
+        "id": 11,
+        "theme": "Un anno di equilibrio: onestà, decisioni giuste e le conseguenze delle tue azioni."
+      },
+      {
+        "id": 12,
+        "theme": "Un anno di nuove prospettive: fermarsi, lasciar andare e vedere le cose in modo diverso."
+      },
+      {
+        "id": 13,
+        "theme": "Un anno di trasformazione: congedarsi dal vecchio per fare spazio al nuovo."
+      },
+      {
+        "id": 14,
+        "theme": "Un anno di moderazione: trovare la giusta misura e unire con pazienza gli opposti."
+      },
+      {
+        "id": 15,
+        "theme": "Un anno di sincerità verso di te: riconoscere gli schemi che ti trattengono e allentarli."
+      },
+      {
+        "id": 16,
+        "theme": "Un anno di sconvolgimenti: ciò che non regge viene a galla e fa spazio a ciò che è autentico."
+      },
+      {
+        "id": 17,
+        "theme": "Un anno di speranza: guarigione, fiducia e una meta che ti guida."
+      },
+      {
+        "id": 18,
+        "theme": "Un anno di sogni e presentimenti: convivere con l’incertezza e dare spazio a ciò che senti."
+      },
+      {
+        "id": 19,
+        "theme": "Un anno di gioia di vivere: chiarezza, successo e un calore da condividere."
+      },
+      {
+        "id": 20,
+        "theme": "Un anno di risveglio: fare un bilancio e seguire una chiamata interiore."
+      },
+      {
+        "id": 21,
+        "theme": "Un anno di compimento: un capitolo si chiude e vedi quanta strada hai fatto."
+      }
+    ]
+  },
+  "lifePath": {
+    "yearMin": 1900,
+    "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      22,
+      33
+    ],
+    "masterNumbers": [
+      11,
+      22,
+      33
+    ],
+    "numberName": "Numero del destino {n}",
+    "colon": ": ",
+    "heading": "Numero del destino {n}: significato",
+    "copy": {
+      "h1": "Calcolo del numero del destino",
+      "lead": "Il numero del destino, chiamato anche numero del sentiero di vita, si ricava dalla tua data di nascita. Inserisci giorno, mese e anno: il calcolatore ti mostra ogni passaggio del calcolo, il risultato e il significato, per i numeri da 1 a 9 e per i numeri maestri 11, 22 e 33.",
+      "form": {
+        "day": "Giorno",
+        "month": "Mese",
+        "year": "Anno di nascita",
+        "submit": "Calcola il numero del destino"
+      },
+      "result": {
+        "overline": "Il tuo numero del destino",
+        "calc": "Il calcolo",
+        "day": "Giorno",
+        "month": "Mese",
+        "year": "Anno",
+        "sum": "Somma",
+        "masterKept": "Numero maestro, non si riduce",
+        "master": "Numero maestro con base {root}",
+        "readMore": "Leggi il significato del numero del destino {n}",
+        "readRoot": "Leggi il numero base {root}",
+        "again": "Calcola un’altra data",
+        "birthCard": "Calcola la tua carta di nascita dei tarocchi"
+      },
+      "howTitle": "Come si calcola il numero del destino",
+      "how": [
+        "Riduci il giorno di nascita a una sola cifra: somma le sue cifre finché resta un numero da 1 a 9. Il 17 diventa 1 + 7 = 8.",
+        "Fai lo stesso con il mese e con l’anno di nascita. Dicembre (12) diventa 1 + 2 = 3, l’anno 1992 diventa 1 + 9 + 9 + 2 = 21 e poi 2 + 1 = 3.",
+        "Somma i tre risultati e riduci ancora, finché ottieni una sola cifra: 8 + 3 + 3 = 14, 1 + 4 = 5. Nato il 17 dicembre 1992? Il tuo numero del destino è il 5.",
+        "Se lungo il calcolo compare 11, 22 o 33, il numero resta così: sono i numeri maestri. Non si riducono oltre, ma si legge anche il loro numero base (11 → 2, 22 → 4, 33 → 6)."
+      ],
+      "example": "Esempio con il giorno bisestile: 29 febbraio 1996 → giorno 2 + 9 = 11 (numero maestro, resta così), mese 2, anno 1 + 9 + 9 + 6 = 25 → 2 + 5 = 7 → 11 + 2 + 7 = 20 → 2 + 0 = 2. Numero del destino 2.",
+      "methodTitle": "Perché altri calcolatori a volte danno un risultato diverso",
+      "method": "Esistono due metodi diffusi. Questo calcolatore riduce prima giorno, mese e anno separatamente; molti siti italiani, invece, sommano in un colpo solo tutte e otto le cifre della data. Per i numeri da 1 a 9 il risultato è sempre lo stesso; solo con i numeri maestri i due metodi possono divergere. Il 25 dicembre 1985, calcolato per parti, dà 7 + 3 + 5 = 15 → 6; sommando tutte le cifre insieme dà 33. Il numero base, in entrambi i casi, è il 6.",
+      "overviewTitle": "Tutti i numeri del destino in sintesi",
+      "numbersTitle": "I numeri del destino da 1 a 9 e il loro significato",
+      "numbersIntro": "Ogni numero descrive inclinazioni, campi di crescita e tensioni tipiche, non caratteristiche fissate una volta per tutte. Leggi i testi come uno spunto per osservarti e tieni ciò che senti vicino a te.",
+      "mastersTitle": "I numeri maestri 11, 22 e 33",
+      "mastersIntro": "Se il tuo calcolo dà 11, 22 o 33, i numerologi parlano di numero maestro. È considerato una forma concentrata del suo numero base: più potenziale, ma anche più tensione. Per questo vale la pena leggere anche il testo del numero base, in cui molte persone con un numero maestro si riconoscono almeno altrettanto.",
+      "labels": {
+        "essence": "Essenza",
+        "strengths": "Punti di forza",
+        "shadows": "Lati d’ombra",
+        "love": "Amore e relazioni",
+        "work": "Lavoro",
+        "question": "Una domanda su cui riflettere",
+        "master": "Numero maestro · base {root}",
+        "root": "Leggi il numero base {root}"
+      },
+      "difference": {
+        "title": "Numero del destino, sentiero di vita e numero dell’espressione",
+        "paragraphs": [
+          "In italiano i nomi non sono uniformi. La maggior parte dei siti e dei manuali chiama «numero del destino» il numero che si ricava dalla data di nascita; altri parlano di «sentiero di vita», «numero del sentiero di vita» o «via di vita». Si tratta sempre dello stesso numero che calcoli qui: se cerchi il tuo sentiero di vita a partire dalla data di nascita, sei nel posto giusto.",
+          "Nella numerologia pitagorica diffusa nel mondo anglosassone, però, il cosiddetto «destiny number» indica un’altra cosa: il numero che si ricava dal nome completo di nascita, che in italiano si chiama di solito numero dell’espressione. A ogni lettera si assegna un valore da 1 a 9 (A, J e S valgono 1, B, K e T valgono 2 e così via) e la somma si riduce come per la data.",
+          "I due numeri rispondono a domande diverse: quello della data di nascita descrive in numerologia il percorso e le lezioni da imparare, quello del nome piuttosto i talenti e il modo in cui ti esprimi. Questo calcolatore calcola solo il numero della data di nascita. Quando consulti altre fonti, controlla di quale numero parlano, altrimenti rischi di confrontare due cose diverse."
+        ]
+      },
+      "limits": {
+        "title": "I limiti della numerologia",
+        "paragraphs": [
+          "La numerologia è un sistema simbolico, non una scienza. Nessuno studio dimostra che la somma delle cifre di una data di nascita dica qualcosa sul carattere, sulle relazioni o sul successo professionale. I significati dei numeri si basano sulla tradizione e sull’interpretazione, non su misurazioni.",
+          "Già il metodo di calcolo è una convenzione: ridurre separatamente giorno, mese e anno o sommare tutte le cifre insieme, considerare o no il 33 un numero maestro, cambia da una scuola all’altra. Un numero del destino «giusto» in senso scientifico non esiste.",
+          "Il numero del destino può comunque essere utile, come uno specchio. I testi offrono parole con cui riflettere su di te: dove mi riconosco, dove non sono d’accordo? Proprio il disaccordo spesso dice molto. Il numero non predice il tuo futuro e, nelle decisioni importanti, non sostituisce né il tuo giudizio né il parere di un professionista su salute, denaro o questioni legali."
+        ]
+      },
+      "tarot": {
+        "title": "I numeri nei tarocchi: carta di nascita e carta dell’anno",
+        "text": "Anche nei tarocchi la data di nascita ha un ruolo. Per la carta di nascita si sommano giorno, mese e anno e si riduce il risultato finché si arriva a uno dei 22 Arcani Maggiori. La carta dell’anima, l’ultima di questo calcolo, porta sempre lo stesso numero della base del tuo numero del destino: con il 7 è «Il Carro» (VII), con l’11 «La Papessa» (II). La carta dell’anno usa l’anno che ti interessa al posto dell’anno di nascita e indica un tema per quei dodici mesi.",
+        "birthCard": "Calcola la carta di nascita dei tarocchi",
+        "yearCard": "Calcola la carta dell’anno"
+      },
+      "faqTitle": "Domande frequenti sul numero del destino",
+      "faq": [
+        {
+          "question": "Come si calcola il numero del destino?",
+          "answer": "Riduci giorno, mese e anno di nascita alla somma delle loro cifre, somma i tre risultati e riduci di nuovo finché resta un numero da 1 a 9. 11, 22 e 33 restano invariati come numeri maestri. Il calcolatore qui sopra ti mostra ogni passaggio."
+        },
+        {
+          "question": "Qual è il numero del destino migliore?",
+          "answer": "Nessuno. Ogni numero ha punti di forza e lati d’ombra, e anche i numeri maestri non sono un grado più alto, ma una sfumatura diversa. Più utile di un confronto è chiederti che cosa il testo ti fa pensare di te."
+        },
+        {
+          "question": "Che cos’è un numero maestro?",
+          "answer": "In numerologia 11, 22 e 33 non si riducono oltre. Sono considerati una forma intensificata dei loro numeri base 2, 4 e 6, con più potenziale e più tensione. Se durante il calcolo compare un numero maestro dipende anche dal metodo usato."
+        },
+        {
+          "question": "Perché un altro calcolatore mi dà un numero del destino diverso?",
+          "answer": "Di solito perché somma tutte le cifre della data in un colpo solo, invece di ridurre separatamente giorno, mese e anno. Per i numeri da 1 a 9 i due metodi coincidono sempre; le differenze riguardano solo i numeri maestri. Il numero base resta lo stesso."
+        },
+        {
+          "question": "Il numero del destino cambia nel corso della vita?",
+          "answer": "No, dipende solo dalla data di nascita. Cambia ogni anno, invece, il numero dell’anno personale, che si calcola con l’anno in corso al posto dell’anno di nascita. Nei tarocchi gli corrisponde la carta dell’anno."
+        },
+        {
+          "question": "Numero del destino e sentiero di vita sono la stessa cosa?",
+          "answer": "Sì, nella maggior parte dei siti italiani indicano entrambi il numero che si ricava dalla data di nascita. Non va confuso con il numero dell’espressione, che si calcola dalle lettere del nome completo. Trovi i dettagli nella sezione «Numero del destino, sentiero di vita e numero dell’espressione»."
+        },
+        {
+          "question": "Come faccio il calcolo se sono nato il 29 febbraio?",
+          "answer": "Normalmente, con giorno 29 e mese 2. Il 29 dà 2 + 9 = 11, un numero maestro che resta tale nel giorno. Trovi un esempio con questa data più in alto, nella sezione sul metodo di calcolo."
+        }
+      ]
+    },
+    "texts": [
+      {
+        "number": 1,
+        "name": "Iniziativa e indipendenza",
+        "keywords": [
+          "Coraggio",
+          "Volontà",
+          "Nuovi inizi"
+        ],
+        "essence": "L’1 è il numero dell’inizio. Con il numero del destino 1 cerchi una strada tutta tua e fai fatica ad accodarti agli altri. Molte persone con questo numero scoprono presto di voler decidere da sole, anche quando un percorso già battuto sarebbe più comodo. La numerologia associa l’1 alla forza di volontà, al coraggio e allo slancio di avviare qualcosa di nuovo.",
+        "strengths": "Sai scegliere mentre gli altri stanno ancora soppesando i pro e i contro. Ti prendi responsabilità senza chiedere il permesso e dai ai progetti la spinta iniziale. Spesso vivi una battuta d’arresto come uno stimolo a fare meglio la volta successiva.",
+        "shadows": "Il rovescio dell’indipendenza è l’impazienza. Accettare un aiuto può sembrarti una debolezza, e chi la pensa diversamente rischia di apparirti come un freno. A volte dietro il voler fare tutto da solo si nasconde la paura di dipendere da qualcuno.",
+        "love": "In coppia hai bisogno di spazio per i tuoi progetti e di una persona che abbia una personalità definita. Per te l’intimità nasce più da obiettivi condivisi che da continui accordi. Il tuo campo di crescita: ascoltare prima di essere sicuro di conoscere già la soluzione.",
+        "work": "Il lavoro in proprio, l’avvio di un’impresa, i ruoli di guida o i compiti in cui puoi costruire da zero sono vicini all’1. Le gerarchie rigide, senza margini di iniziativa, ti tolgono invece energia.",
+        "question": "In quale situazione stai camminando da solo, quando un compagno di strada ti farebbe bene?"
+      },
+      {
+        "number": 2,
+        "name": "Legami e sensibilità",
+        "keywords": [
+          "Empatia",
+          "Equilibrio",
+          "Collaborazione"
+        ],
+        "essence": "Il 2 rappresenta la coppia, il dialogo e l’equilibrio tra due poli. Con il numero del destino 2 percepisci gli stati d’animo prima che qualcuno li esprima e intuisci di cosa ha bisogno un gruppo in quel momento. Agisci spesso dietro le quinte, ma con un’influenza sorprendente, perché le persone si fidano di te e con te si sentono ascoltate.",
+        "strengths": "Tatto, pazienza e abilità diplomatica. Sai fare da mediatore, avvicinare posizioni opposte e notare dettagli che agli altri sfuggono. Per te la cooperazione non è un dovere, ma un talento capace di sostenere un’intera squadra.",
+        "shadows": "Poiché tieni molto all’armonia, tendi a ingoiare la rabbia e a dire sì quando vorresti dire no. Le critiche ti feriscono in profondità, e i tuoi bisogni scivolano in fondo alla lista finché la stanchezza non li riporta a galla.",
+        "love": "Per il 2 la relazione di coppia è un tema centrale della vita. Dai molte attenzioni e desideri in cambio affidabilità e tenerezza. Puoi crescere quando smetti di vedere i conflitti come una minaccia per il rapporto e li accogli come parte di una vicinanza autentica.",
+        "work": "Consulenza, cura e accompagnamento delle persone, lavoro di squadra, assistenza, mediazione o musica: ovunque conti l’intesa, la tua forza emerge. Gli ambienti molto competitivi, al contrario, ti consumano, e spesso te ne accorgi tardi.",
+        "question": "Quale no stai rimandando pur di mantenere la pace?"
+      },
+      {
+        "number": 3,
+        "name": "Espressione e gioia di vivere",
+        "keywords": [
+          "Creatività",
+          "Parola",
+          "Leggerezza"
+        ],
+        "essence": "Il 3 è il numero dell’espressione. Con il numero del destino 3 senti il bisogno di comunicare quello che ti passa dentro: con le parole, le immagini, la musica o semplicemente chiacchierando attorno a un tavolo. Porti leggerezza negli ambienti e trovi spesso uno sguardo ironico su ciò che appesantisce gli altri.",
+        "strengths": "Creatività, senso della lingua ed entusiasmo contagioso. Sai conquistare le persone a un’idea e creare contatti senza snaturarti. Per te l’ottimismo è un atteggiamento profondo, non una posa.",
+        "shadows": "Il 3 si disperde facilmente: troppe idee, poche portate a termine. Quando le cose si fanno pesanti, sdrammatizzi con una battuta o passi all’argomento successivo. Anche il bisogno di applausi può trasformarsi in una trappola.",
+        "love": "Ti innamori volentieri e mostri l’affetto apertamente. Una relazione fiorisce, per te, quando si ride, si parla e si vivono esperienze insieme. Le fasi di routine sono la vera prova, così come il coraggio di parlare anche delle tue fragilità e non solo dei momenti belli.",
+        "work": "Scrittura, grafica e design, insegnamento, marketing, palcoscenico o qualsiasi attività a stretto contatto con il pubblico si addicono al 3. Ti aiuta una cornice che ti spinga a concludere ciò che inizi, come scadenze precise o qualcuno che ti chieda a che punto sei.",
+        "question": "Quale progetto lasciato a metà merita che, questa volta, tu lo porti a termine?"
+      },
+      {
+        "number": 4,
+        "name": "Struttura e stabilità",
+        "keywords": [
+          "Affidabilità",
+          "Ordine",
+          "Costanza"
+        ],
+        "essence": "Il 4 ricorda i quattro angoli di una fondazione. Con il numero del destino 4 vuoi costruire qualcosa che duri. Apprezzi procedure chiare, impegni mantenuti e risultati concreti, che si possono toccare con mano. Dove altri sognano, tu chiedi qual è il prossimo passo pratico, e poi lo fai davvero.",
+        "strengths": "Perseveranza, ordine e scrupolo. Tieni duro quando il primo entusiasmo è svanito e sei la persona su cui tutti sanno di poter contare. Le questioni complicate le scomponi in parti gestibili.",
+        "shadows": "Il bisogno di sicurezza può diventare rigidità. I cambiamenti ti suscitano più resistenza che curiosità, e l’esigenza verso te stesso scivola facilmente nel perfezionismo. A quel punto le pause ti sembrano tempo perso.",
+        "love": "Dimostri amore con i fatti: esserci, sistemare le cose, creare una casa. Fedeltà e serietà negli impegni contano molto per te. Il tuo campo di crescita è dare parole ai sentimenti e concederti un po’ di spontaneità, senza che tutto debba essere pianificato.",
+        "work": "Artigianato, tecnica, amministrazione, finanza, edilizia, logistica o controllo qualità corrispondono al 4. Dai il meglio dove la cura viene apprezzata, i risultati si vedono e nessuno ti chiede di improvvisare in continuazione.",
+        "question": "Quale regola che ti sei dato da solo oggi non ti serve più?"
+      },
+      {
+        "number": 5,
+        "name": "Libertà e cambiamento",
+        "keywords": [
+          "Curiosità",
+          "Movimento",
+          "Avventura"
+        ],
+        "essence": "Il 5 sta al centro dei numeri da 1 a 9 ed è considerato il numero del movimento. Con il numero del destino 5 sei curioso di tutto ciò che non conosci ancora: luoghi, persone, idee. L’immobilità ti rende inquieto, la varietà invece ti fa sentire vivo. Impari soprattutto provando sulla tua pelle.",
+        "strengths": "Capacità di adattamento, gusto per il rischio e mente sveglia. Ti orienti in fretta nelle situazioni nuove, attacchi discorso con le persone più diverse e cogli le occasioni prima degli altri.",
+        "shadows": "La libertà può diventare fuga: dagli impegni, dalla noia, dalle emozioni scomode. L’irrequietezza e la tendenza agli eccessi, che si tratti di feste, acquisti o lavoro, sono gli inciampi tipici del 5.",
+        "love": "Hai bisogno di una relazione che lasci respirare. Gelosia e controllo soffocano il tuo affetto, mentre scoprire il mondo insieme lo nutre. Una lezione da imparare è vivere il legame non come una gabbia, ma come un porto sicuro da cui ripartire.",
+        "work": "Viaggi, vendita, media, giornalismo, eventi, lingue o lavoro per progetti si sposano con il 5. Un impiego senza margini di manovra ti va presto stretto. Ti fa bene un compito in cui ogni giorno è diverso dall’altro, ma che ti lega a un obiettivo chiaro.",
+        "question": "Da che cosa stai scappando quando senti il bisogno di cambiare aria?"
+      },
+      {
+        "number": 6,
+        "name": "Responsabilità e cura",
+        "keywords": [
+          "Premura",
+          "Armonia",
+          "Giustizia"
+        ],
+        "essence": "Il 6 è il numero della cura e dell’armonia nella vita insieme agli altri. Con il numero del destino 6 ti senti responsabile del benessere di chi ti sta intorno: famiglia, amici, colleghi o vicini di casa. La bellezza, la giustizia e una casa accogliente contano per te più di quanto forse ammetti.",
+        "strengths": "Disponibilità, affidabilità e senso dell’equilibrio. Le persone vengono da te con le loro preoccupazioni perché sai ascoltare e proponi soluzioni. Hai inoltre un gusto raffinato per l’estetica e per l’atmosfera.",
+        "shadows": "La premura può diventare invadenza: a volte credi di sapere meglio degli altri di che cosa abbiano bisogno. Gli ideali elevati portano a delusioni, e chi dà sempre finisce prima o poi per sentirsi sfruttato, senza dirlo.",
+        "love": "Il 6 cerca un legame profondo e stabile e investe molto nella famiglia e in una casa comune. Puoi crescere quando accetti l’amore senza sentire di doverlo guadagnare e lasci all’altra persona la libertà di commettere i propri errori.",
+        "work": "Educazione, sanità, lavoro sociale, ristorazione, arredamento d’interni o consulenza sono vicini al 6. Per te è importante che il tuo lavoro porti qualcosa di tangibile alle persone. Fai attenzione a non colmare tutti i vuoti che gli altri lasciano aperti.",
+        "question": "Di chi stai portando un peso che potrebbe sostenere da solo?"
+      },
+      {
+        "number": 7,
+        "name": "Conoscenza e introspezione",
+        "keywords": [
+          "Profondità",
+          "Analisi",
+          "Raccoglimento"
+        ],
+        "essence": "Il 7 è considerato il numero della ricerca di ciò che sta dietro le cose. Con il numero del destino 7 di rado ti accontenti della prima risposta. Rifletti, osservi, leggi, indaghi, e hai bisogno di momenti di ritiro per mettere ordine nei pensieri. Il silenzio, per te, non è un vuoto ma una sorgente.",
+        "strengths": "Acutezza analitica, profondità e un’intuizione che poggia sulla conoscenza. Riconosci gli schemi, fai le domande giuste e ti lasci influenzare poco dalle mode. La tua opinione ha peso perché è ponderata.",
+        "shadows": "Il ritiro può trasformarsi in isolamento, il pensiero critico in diffidenza. Preferisci analizzare i sentimenti fino allo sfinimento piuttosto che mostrarli, e agli altri finisci per sembrare distante o inavvicinabile.",
+        "love": "Ti apri lentamente e solo con chi ti ispira fiducia. In una relazione ti servono conversazioni vere e il diritto di stare da solo. Il tuo campo di crescita: lasciarti avvicinare prima di aver capito tutto.",
+        "work": "Ricerca, scienza, informatica, analisi dei dati, psicologia, filosofia o un artigianato altamente specializzato si addicono al 7. Lavori al meglio con calma, autonomia e un argomento in cui immergerti a fondo.",
+        "question": "Quale domanda ti porti dentro da tempo, e a chi potresti porla ad alta voce?"
+      },
+      {
+        "number": 8,
+        "name": "Forza e capacità di realizzare",
+        "keywords": [
+          "Determinazione",
+          "Successo",
+          "Responsabilità"
+        ],
+        "essence": "L’8 unisce il mondo delle idee con quello dei risultati. Con il numero del destino 8 vuoi ottenere qualcosa di visibile e duraturo. Successo, influenza, denaro e riconoscimento ti accompagnano: non necessariamente perché li cerchi, ma perché stai imparando a gestirli con senso di responsabilità.",
+        "strengths": "Determinazione, talento organizzativo e uno sguardo realistico sulle possibilità. Sai concentrare le risorse, guidare le persone e portare i progetti oltre le fasi difficili. La pressione ti rende più lucido, non più nervoso.",
+        "shadows": "L’8 tende a misurarsi in base a prestazioni e status. Il controllo diventa allora più importante della fiducia, il lavoro più importante del riposo. Le sconfitte possono colpire la tua autostima più di quanto lasci vedere all’esterno.",
+        "love": "In amore sei leale e protettivo e vuoi offrire sicurezza alla coppia. Fai attenzione che la relazione non diventi l’ennesimo progetto da gestire. La vicinanza cresce quando ti permetti di mostrare anche le tue debolezze e l’altra persona ti vede, per una volta, senza armatura.",
+        "work": "Imprenditoria, management, diritto, finanza, immobiliare o politica corrispondono all’8. Hai bisogno di responsabilità e di margine decisionale, e di un obiettivo che vada oltre il solo guadagno. La correttezza verso chi lavora con te è il vero banco di prova.",
+        "question": "Su che cosa misuri il tuo valore quando nessuno vede i tuoi risultati?"
+      },
+      {
+        "number": 9,
+        "name": "Compassione e apertura",
+        "keywords": [
+          "Generosità",
+          "Idealismo",
+          "Lasciare andare"
+        ],
+        "essence": "Il 9 chiude il cerchio dei numeri a una cifra e porta in sé qualcosa di tutti gli altri. Con il numero del destino 9 guardi oltre il tuo orticello: la giustizia, le altre culture e il quadro più ampio ti stanno a cuore. Molte persone con il 9 vivono la propria esistenza come una serie di chiusure da cui può nascere qualcosa di nuovo.",
+        "strengths": "Generosità, tolleranza e un cuore grande. Sai ispirare gli altri, seguire i tuoi ideali e lasciare andare là dove altri si aggrappano. L’arte e la spiritualità ti parlano spesso in modo particolare.",
+        "shadows": "Il quadro generale può farti trascurare ciò che hai sotto gli occhi: ti occupi del mondo e dimentichi te stesso. Gli ideali traditi rendono amari, e gli addii ti costano più di quanto appaia da fuori.",
+        "love": "Ami con generosità e perdoni molto. A volte in una relazione cerchi una missione o vuoi salvare qualcuno, invece di incontrare l’altra persona alla pari. La coppia diventa appagante quando anche tu ti concedi di ricevere.",
+        "work": "Lavoro sociale e umanitario, arte, insegnamento, medicina, organizzazioni internazionali o sostenibilità si addicono al 9. Il senso di ciò che fai conta per te almeno quanto lo stipendio. Quando senti che il tuo lavoro ha effetto oltre te stesso, trovi una resistenza sorprendente.",
+        "question": "Che cosa puoi chiudere per fare spazio al nuovo?"
+      },
+      {
+        "number": 11,
+        "name": "Intuizione e ispirazione",
+        "keywords": [
+          "Intuito",
+          "Sensibilità",
+          "Visione"
+        ],
+        "essence": "L’11 è il primo numero maestro. Contiene il doppio 1, cioè volontà propria e slancio, e si riduce al 2, il numero della sensibilità. Con il numero del destino 11 percepisci moltissimo, spesso più di quanto vorresti. I numerologi descrivono l’11 come il numero dell’ispirazione: a volte le idee ti arrivano come dal nulla, e gli altri sentono che tocchi qualcosa che va oltre il quotidiano.",
+        "strengths": "Intuito, capacità di ispirare ed empatia. Sai incoraggiare le persone e formulare visioni che danno agli altri un orientamento. Spesso comprendi i nessi prima ancora di riuscire a spiegarli.",
+        "shadows": "Un’ipersensibilità così forte costa energia. Nervosismo, dubbi su di sé e la sensazione di non essere mai all’altezza delle proprie aspettative sono temi tipici. Molte persone con l’11 vivono a lungo soprattutto il 2, e non è una mancanza, ma un percorso.",
+        "love": "Cerchi un’affinità d’anima e uno scambio profondo. Una persona che non sminuisce la tua sensibilità e ti regala tranquillità vale per te più di qualsiasi emozione forte.",
+        "work": "Consulenza, coaching, arte, insegnamento, professioni sanitarie, accompagnamento spirituale o qualsiasi attività che ispiri gli altri corrispondono all’11. Ti servono luoghi in cui ritirarti, perché il flusso di stimoli non prenda il sopravvento.",
+        "question": "Di quale intuizione silenziosa non ti sei fidato di recente, e se invece fosse giusta?"
+      },
+      {
+        "number": 22,
+        "name": "Dare forma alle visioni",
+        "keywords": [
+          "Lungimiranza",
+          "Costruzione",
+          "Impatto"
+        ],
+        "essence": "Il 22 è considerato il più potente dei tre numeri maestri e viene spesso chiamato «il costruttore». Unisce l’intuito dell’11 alla concretezza del 4, a cui si riduce. Con il numero del destino 22 non hai solo grandi idee, ma anche la stoffa per realizzarle mattone dopo mattone. Più che la gloria personale, conta qualcosa che sia utile a molte persone.",
+        "strengths": "Lungimiranza, capacità di pianificare e tenacia. Sai tradurre le visioni in strutture, riunire le squadre e ragionare in decenni anziché in trimestri.",
+        "shadows": "L’aspettativa di compiere grandi cose può paralizzare. Alcune persone con il 22 si sentono sopraffatte e si rifugiano nella sicurezza del 4, altre lavorano fino allo sfinimento. Delegare ti riesce difficile, e prendi sul personale gli errori degli altri.",
+        "love": "Cerchi un legame che regga e cresca con te: una squadra che costruisce qualcosa insieme. Fai in modo che accanto ai grandi progetti resti abbastanza tempo per la tenerezza, il gioco e la leggerezza.",
+        "work": "Architettura, ingegneria, creazione d’impresa, fondazioni, politica o organizzazioni con una missione sociale sono vicine al 22. Ti servono progetti il cui impatto si misura in anni e persone a cui affidare responsabilità con fiducia.",
+        "question": "Quale piccolo passo concreto renderebbe oggi la tua grande idea un po’ più reale?"
+      },
+      {
+        "number": 33,
+        "name": "Dedizione che sostiene",
+        "keywords": [
+          "Dedizione",
+          "Insegnamento",
+          "Cura che guarisce"
+        ],
+        "essence": "Il 33 è il numero maestro più raro: con questo metodo di calcolo compare in meno dell’uno per cento delle date di nascita dal 1900 in poi. Si riduce al 6, il numero della cura, e porta in forma doppia la creatività del 3. I numerologi lo chiamano il numero del maestro o della dedizione incondizionata. Con il numero del destino 33 senti un forte bisogno di esserci per gli altri e di alleviare la sofferenza, spesso già da giovane.",
+        "strengths": "Compassione, pazienza, creatività e la capacità di offrire sostegno nei momenti difficili. Sai trasmettere il sapere con calore e tenere unite le comunità.",
+        "shadows": "Il rischio del 33 è il sacrificio di sé: metti da parte i tuoi bisogni finché il corpo o l’anima non impongono un limite. Gli ideali alti possono trasformarsi in sensi di colpa quando non riesci ad aiutare tutti.",
+        "love": "Ami con dedizione e grande comprensione. Una relazione resta sana se non diventa una missione di salvataggio e se ti lasci accudire tanto quanto accudisci gli altri.",
+        "work": "Insegnamento, pedagogia, assistenza, terapia, accompagnamento spirituale, progetti sociali e lavoro artistico che tocca le persone corrispondono al 33. Orari chiari e rituali personali di recupero non sono per te un lusso, ma una condizione necessaria.",
+        "question": "Chi si prende cura di te, mentre tu ti prendi cura di tutti gli altri?"
+      }
+    ]
+  }
+}

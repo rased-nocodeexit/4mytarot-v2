@@ -3,6 +3,7 @@
  * repository root (me, readings, journal); app endpoints: /api/app/v1/** (feature/app-api).
  */
 import type { Lang } from '@/content/types';
+import type { Mood } from '@/lib/journal';
 
 export interface ApiUser {
   id: string;
@@ -10,8 +11,14 @@ export interface ApiUser {
   displayName: string | null;
   preferredLanguage?: string | null;
   emailVerified?: boolean;
+  /** 18+ confirmed for the account (website age gate; POST /api/me/age-verified). */
+  ageVerified?: boolean;
   /** False for Google/Apple-only accounts: deleting the account needs no password then. */
   hasPassword?: boolean;
+  /** Birth data of the astro profile (website and app share it). */
+  birth?: { date: string | null; time: string | null; place: string | null };
+  /** Signs the website keeps (manual overrides or computed); null when unknown. */
+  signs?: { sun: string | null; moon: string | null; rising: string | null };
 }
 
 export interface Entitlements {
@@ -37,6 +44,8 @@ export interface NativeAuthBody {
   nonce?: string;
   fullName?: { given?: string; family?: string };
   locale: Lang;
+  /** Apple only: lets the server revoke the Apple tokens when the account is deleted. */
+  authorizationCode?: string;
 }
 
 export interface RegisterBody {
@@ -62,6 +71,13 @@ export interface SaveReadingBody {
   layout: string;
   cards: DrawnCardBody[];
   interpretationId?: string | null;
+  /** Upload of a reading kept on the device: its note, mood and the time it was drawn. */
+  note?: string | null;
+  mood?: Mood | null;
+  createdAt?: string | null;
+  /** The reading's signs (reading/result save body). */
+  sunSign?: string | null;
+  moonSign?: string | null;
 }
 
 export interface PersonalInterpretationDto {
@@ -85,14 +101,26 @@ export interface SavedReadingDto {
   moonSign: string | null;
   createdAt: string;
   interpretation: PersonalInterpretationDto | null;
-  /** Journal note; returned by PATCH /api/readings/[id] (and by GET once the API adds it). */
+  /** Journal: the same note and mood as on the website (null when unset; absent on old servers). */
   note?: string | null;
+  reflection?: string | null;
+  mood?: Mood | null;
+  noteUpdatedAt?: string | null;
 }
 
 export interface ReadingNoteDto {
   note: string | null;
   reflection: string | null;
+  mood?: Mood | null;
   noteUpdatedAt: string | null;
+}
+
+/** PATCH /api/readings/[id]: any of the journal fields. */
+export interface JournalPatch {
+  note?: string | null;
+  /** "How did it turn out?" (the website's reflection, same field). */
+  reflection?: string | null;
+  mood?: Mood | null;
 }
 
 /** POST /api/readings/interpretation (InterpretationBody in src/features/reading/interpretationRules.ts). */
@@ -121,4 +149,21 @@ export interface PushRegistrationBody {
   timeZone: string;
   /** "HH:MM" or null (no daily reminder). */
   dailyCardTime: string | null;
+}
+
+/** POST /api/readings/unlock (UnlockBody in src/features/reading/unlockRules.ts): uses a single-reading credit once per key. */
+export interface UnlockBody {
+  key: string;
+  locale: Lang;
+  layout: string;
+  cards: { id: number; reversed: boolean; position: string }[];
+  sun: null;
+  perspective: 'current';
+  seed: number;
+}
+
+export interface UnlockResponse {
+  access: { premiumLayout: boolean; extendedFeatures: boolean; astroAnalysis: boolean; subscriptionOnly: boolean };
+  /** True when this reading's paid part is open (the app opens the premium spread then). */
+  unlocked: boolean;
 }

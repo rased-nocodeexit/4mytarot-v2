@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Pressable, useWindowDimensions, View } from 'react-native';
 import Animated, {
   FadeInDown,
   scrollTo,
@@ -18,7 +18,8 @@ import { useT } from '@/state/settings';
 import { MAX_WIDTH } from '@/ui/Screen';
 import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
-import { CARD_ASPECT, colors, space } from '@/ui/theme';
+import { makeStyles } from '@/ui/ThemeProvider';
+import { CARD_ASPECT, space } from '@/ui/theme';
 
 const CARD_W = 72;
 const CARD_H = CARD_W / CARD_ASPECT;
@@ -48,6 +49,7 @@ export function FanStage({
   onPick: (fanIndex: number) => void;
 }) {
   const t = useT();
+  const styles = useStyles();
   const { width } = useWindowDimensions();
   const reduceMotion = useReducedMotion();
   const ref = useAnimatedRef<Animated.ScrollView>();
@@ -162,6 +164,7 @@ function FanCard({
   hint: string;
   onPress: () => void;
 }) {
+  const styles = useStyles();
   const style = useAnimatedStyle(() => {
     if (flat) return { transform: [{ translateY: LIFT }] };
     const centre = left + CARD_W / 2 - scrollX.value;
@@ -188,7 +191,7 @@ function FanCard({
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   stage: { gap: space.md },
   scroller: { alignSelf: 'center', flexGrow: 0 },
   fanCard: { position: 'absolute', top: 0, transformOrigin: 'center bottom' },
@@ -198,8 +201,8 @@ const styles = StyleSheet.create({
     borderRadius: 6,
     borderWidth: 1,
     borderStyle: 'dashed',
-    borderColor: colors.lineStrong,
+    borderColor: c.lineStrong,
     alignItems: 'center',
     justifyContent: 'center',
   },
-});
+}));
