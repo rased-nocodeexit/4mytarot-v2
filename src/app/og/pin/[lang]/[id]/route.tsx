@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { ImageResponse } from 'next/og'
 import { reversedKeywords } from '@core/data/reversedKeywords'
-import { cardFileKey } from '@core/data/tarotCardKeys'
+import { getCardImage } from '@core/data/tarotCardImages'
 import { getCardTranslation, loadTarotTranslations } from '@core/data/tarotTranslations'
 import { PIN_COPY } from '@/features/feeds/pins'
 import { isLocale } from '@/routes/locales'
@@ -24,7 +24,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ lan
   const copy = PIN_COPY[lang]
   const file = (...path: string[]) => readFile(join(process.cwd(), 'public', ...path))
   const [art, regular, bold] = await Promise.all([
-    file('cards', `${cardFileKey(cardId)}.jpg`),
+    file(getCardImage(cardId)!),
     file('fonts', 'NotoSans-Regular.ttf'),
     file('fonts', 'NotoSans-Bold.ttf'),
   ])

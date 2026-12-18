@@ -1,6 +1,7 @@
 /** /feeds/pinterest-<lang>.xml: card pins for Pinterest's RSS auto-publish (src/features/feeds/pins.ts). */
 import { connection } from 'next/server'
 import { reversedKeywords } from '@core/data/reversedKeywords'
+import { pinCardImage } from '@core/data/tarotCardImages'
 import { getCardTranslation, loadTarotTranslations } from '@core/data/tarotTranslations'
 import { zurichToday } from '@/features/astro/fresh/job'
 import { PIN_COPY, fillPin, pinFeedXml, releasedPins, type PinItem } from '@/features/feeds/pins'
@@ -27,7 +28,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ fil
         title: fillPin(copy.title, values),
         description: fillPin(copy.text, values),
         link: absoluteUrl(href(lang, { key: 'lexiconEntry', slug })),
-        image: absoluteUrl(`/og/pin/${lang}/${cardId}`),
+        image: absoluteUrl(pinCardImage(lang, cardId)),
         date,
       },
     ]

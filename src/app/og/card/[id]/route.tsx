@@ -1,14 +1,15 @@
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { ImageResponse } from 'next/og'
-import { cardFileKey } from '@core/data/tarotCardKeys'
+import { getCardImage } from '@core/data/tarotCardImages'
 import { getCardTranslation, loadTarotTranslations } from '@core/data/tarotTranslations'
 
 /**
  * 1200×630 Open Graph image for a card page, in the Lumen look: porcelain paper with a soft
  * ultraviolet / ember / sun aurora, the original 4mytarot logo, the German card name in ink
- * and the card art in a white frame over an ultraviolet card back. Cached by the CDN for a
- * year (cards never change). Colours are literal here: ImageResponse cannot read CSS tokens.
+ * and the card face (tarotCardImages.ts) in a white frame over an ultraviolet card back. Cached
+ * for a year: pages link it as ogCardImage(id), whose version query changes with the deck.
+ * Colours are literal here: ImageResponse cannot read CSS tokens.
  */
 const PAPER = '#f8f6f2'
 const INK = '#16121f'
@@ -34,7 +35,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
   await loadTarotTranslations('de')
   const name = getCardTranslation(cardId, 'de').name
   const [art, logo] = await Promise.all([
-    readFile(join(process.cwd(), 'public', 'cards', `${cardFileKey(cardId)}.jpg`)),
+    readFile(join(process.cwd(), 'public', getCardImage(cardId)!)),
     readFile(join(process.cwd(), 'public', 'img', 'logo.png')).catch(() => null),
   ])
   const src = `data:image/jpeg;base64,${art.toString('base64')}`

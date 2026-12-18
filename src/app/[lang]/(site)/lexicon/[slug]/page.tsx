@@ -22,6 +22,7 @@ import { getLocalizedSuitElement } from '@core/data/tarotDeck'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { cardFileKey } from '@core/data/tarotCardKeys'
+import { cardImageAlt, getCardImage, ogCardImage } from '@core/data/tarotCardImages'
 import { buildCardMeaningSections, type CardMeaningSection } from '@core/utils/cardMeaningSections'
 import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, suitOf } from '@core/utils/cardLinks'
 import { cardNumber, otherNamesLine } from '@core/utils/cardNumerals'
@@ -42,6 +43,7 @@ import {
   ReadingLayout,
   type Neighbour,
 } from '@/features/tarot-content/ui'
+import { DeckCredit } from '@/features/tarot-content/DeckCredit'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -115,7 +117,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     slugsByLocale: data.slugs,
     type: 'article',
     modifiedTime: data.modified,
-    image: { url: `/og/card/${data.entry.cardId}/`, width: 1200, height: 630, alt: data.cardName },
+    image: { url: ogCardImage(data.entry.cardId), width: 1200, height: 630, alt: data.cardName },
   })
 }
 
@@ -218,7 +220,7 @@ export default async function LexiconEntryPage(props: Props) {
               </p>
             }
             art={
-              <CardPortrait cardId={entry.cardId} alt={`${cardName} – Rider-Waite Tarot`} prev={neighbour(prev, L.previous)} next={neighbour(next, L.next)} />
+              <CardPortrait cardId={entry.cardId} alt={cardImageAlt(cardName)} prev={neighbour(prev, L.previous)} next={neighbour(next, L.next)} />
             }
           >
             {entry.keywords.length ? (
@@ -399,6 +401,7 @@ export default async function LexiconEntryPage(props: Props) {
                   {t('lexicon.backToOverview')}
                 </Link>
               </p>
+              <DeckCredit locale={locale} />
             </div>
           </ReadingLayout>
         </article>
@@ -429,7 +432,7 @@ export default async function LexiconEntryPage(props: Props) {
               headline: title,
               description,
               locale,
-              image: `/cards/${cardFileKey(entry.cardId)}.jpg`,
+              image: getCardImage(entry.cardId),
               datePublished: entry.createdAt,
               dateModified: modified,
               section: L.lexicon,

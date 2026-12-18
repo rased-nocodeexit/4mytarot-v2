@@ -10,11 +10,12 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Coins, Droplets, Flame, Sparkles, Swords } from 'lucide-react'
 import { getCardContentLink, getCardElement, getElementTranslationKey, topicDisplayKeys } from '@core/data/contentLinks'
-import { cardFileKey } from '@core/data/tarotCardKeys'
+import { getCardImage } from '@core/data/tarotCardImages'
 import { getLocalizedSuitElement, getLocalizedSuitName, type TarotSuit } from '@core/data/tarotDeck'
 import { CARD_LINK_LABELS, cardIdsOfSuit } from '@core/utils/cardLinks'
 import { getCardLinkIndex, loadCards } from '@/features/cards/server'
 import { CardDialogs, type GalleryCard } from '@/features/tarot-content/CardDialogs.client'
+import { DeckCredit } from '@/features/tarot-content/DeckCredit'
 import { firstVariant } from '@/features/tarot-content/copy'
 import { Tabs } from '@/features/tarot-content/Tabs.client'
 import { ToolCta } from '@/features/reading/ToolContent'
@@ -208,6 +209,7 @@ export default async function GalleryPage(props: Props) {
             }))}
             panels={panels}
           />
+          <DeckCredit locale={locale} className="mt-8" />
         </div>
 
         <CardDialogs
@@ -241,7 +243,7 @@ export default async function GalleryPage(props: Props) {
             items: details.map((c) => ({
               name: c.name,
               href: c.lexicon?.href ?? url,
-              image: `/cards/${cardFileKey(c.cardId)}.jpg`,
+              image: getCardImage(c.cardId),
             })),
           })}
         />

@@ -731,7 +731,7 @@ export const it = {
   'guide.article.beginners.faq.deck.q':
     'Qual è il mazzo di tarocchi migliore per i principianti?',
   'guide.article.beginners.faq.deck.a':
-    'I tarocchi Rider-Waite-Smith sono la scelta classica per i principianti. I loro simboli chiari sono facili da interpretare e la maggior parte delle guide fa riferimento a questo mazzo. Le letture online come questa usano spesso versioni stilizzate di questo mazzo tradizionale.',
+    'I tarocchi Rider-Waite-Smith sono la scelta classica per i principianti. I loro simboli chiari sono facili da interpretare e la maggior parte delle guide fa riferimento a questo mazzo. Le immagini delle carte su 4mytarot sono gli originali del 1909, disegnati da Pamela Colman Smith.',
   'guide.article.beginners.faq.reversed.q':
     'Cosa significano le carte dei tarocchi rovesciate?',
   'guide.article.beginners.faq.reversed.a':
@@ -7402,7 +7402,7 @@ export const it = {
   // Tarot Online - Card Preview Banner
   'tarotOnline.cardPreview.title': '78 carte ti aspettano',
   'tarotOnline.cardPreview.subtitle':
-    'Scopri il classico mazzo Rider-Waite con illustrazioni uniche',
+    'Scopri il classico mazzo Rider-Waite-Smith nelle illustrazioni originali di Pamela Colman Smith (1909)',
   'tarotOnline.cardPreview.exploreAll': 'Esplora tutte le carte',
 
   // Tarot Online - Benefits Grid - SEO ottimizzato per "Estrarre Carte dei Tarocchi", "Lettura Carte"

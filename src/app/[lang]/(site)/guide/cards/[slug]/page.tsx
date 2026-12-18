@@ -12,7 +12,7 @@ import Link from 'next/link'
 import { cacheLife, cacheTag } from 'next/cache'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, Briefcase, Calendar, Heart, HelpCircle, Sparkles } from 'lucide-react'
-import { cardFileKey } from '@core/data/tarotCardKeys'
+import { cardImageAlt, getCardImage, ogCardImage } from '@core/data/tarotCardImages'
 import { getLocalizedSuitElement } from '@core/data/tarotDeck'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
@@ -105,7 +105,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     type: 'article',
     publishedTime: data.article.createdAt,
     modifiedTime: data.article.updatedAt,
-    image: { url: `/og/card/${data.article.cardId}/`, width: 1200, height: 630, alt: data.cardName },
+    image: { url: ogCardImage(data.article.cardId), width: 1200, height: 630, alt: data.cardName },
   })
 }
 
@@ -181,7 +181,7 @@ export default async function CardArticlePage(props: Props) {
                 </span>
               </>
             }
-            art={<CardPortrait cardId={article.cardId} alt={cardName} prev={neighbour(prev, L.previous)} next={neighbour(next, L.next)} />}
+            art={<CardPortrait cardId={article.cardId} alt={cardImageAlt(cardName)} prev={neighbour(prev, L.previous)} next={neighbour(next, L.next)} />}
           >
             {article.keywords.length ? (
               <ul className="mt-6 flex flex-wrap gap-2" aria-label={t('readingPreview.keywords')}>
@@ -264,7 +264,7 @@ export default async function CardArticlePage(props: Props) {
               headline: article.title,
               description,
               locale,
-              image: `/cards/${cardFileKey(article.cardId)}.jpg`,
+              image: getCardImage(article.cardId),
               datePublished: article.createdAt,
               dateModified: article.updatedAt,
               section: L.allCardArticles,

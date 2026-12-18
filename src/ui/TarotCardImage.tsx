@@ -7,7 +7,7 @@ import { cn } from './cn'
 const FRAME = 'aspect-[2/3] h-auto w-full rounded-xl shadow-[0_24px_50px_-24px_hsl(40_8%_2%/0.9)] ring-1 ring-white/15'
 
 /**
- * A tarot card image (Rider-Waite, 2:3). `priority` for the one LCP card on a page.
+ * A tarot card face (1909 Rider-Waite-Smith deck, 2:3; paths in tarotCardImages.ts). `priority` for the one LCP card on a page.
  * `sizes` keeps the responsive download small; reversed cards are rotated with CSS.
  * `cardId === null` renders the card back (warm black, bronze frame, star), drawn with CSS
  * and inline SVG (no image request, same 2:3 box, so no shift).

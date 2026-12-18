@@ -55,7 +55,7 @@ export interface AppCard {
   suit: Suit | null
   /** Major: 0–21; minor: 1 (ace) … 10, 11 page, 12 knight, 13 queen, 14 king. */
   number: number
-  /** Site path of the 512×768 JPEG, e.g. "/cards/major-16-tower.jpg". */
+  /** Site path of the 512×768 JPEG, e.g. "/cards/rws/major-16-tower.jpg" (src/core/data/tarotCardImages.ts). */
   image: string
   keywords: { upright: string[]; reversed: string[] }
   meaning: { upright: string; reversed: string }

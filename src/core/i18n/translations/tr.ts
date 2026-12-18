@@ -705,7 +705,7 @@ export const tr = {
   'guide.article.beginners.faq.deck.q':
     'Yeni başlayanlar için hangi tarot destesi en iyisidir?',
   'guide.article.beginners.faq.deck.a':
-    'Rider-Waite-Smith destesi yeni başlayanlar için klasik tercihtir. Net görsel sembollerini yorumlamak kolaydır ve çoğu rehber bu desteyi temel alır. Buradaki gibi online okumalar da genellikle bu geleneksel destenin stilize edilmiş versiyonlarını kullanır.',
+    'Rider-Waite-Smith destesi yeni başlayanlar için klasik tercihtir. Net görsel sembollerini yorumlamak kolaydır ve çoğu rehber bu desteyi temel alır. 4mytarot’taki kart görselleri, Pamela Colman Smith’in çizdiği 1909 tarihli orijinallerdir.',
   'guide.article.beginners.faq.reversed.q':
     'Ters tarot kartları ne anlama gelir?',
   'guide.article.beginners.faq.reversed.a':
@@ -6957,7 +6957,7 @@ export const tr = {
   // Tarot Online - Card Preview Banner
   'tarotOnline.cardPreview.title': '78 Kart Seni Bekliyor',
   'tarotOnline.cardPreview.subtitle':
-    'Klasik Rider-Waite destesini özgün çizimlerle keşfet',
+    'Klasik Rider-Waite-Smith destesini Pamela Colman Smith’in 1909 tarihli orijinal çizimleriyle keşfet',
   'tarotOnline.cardPreview.exploreAll': 'Tüm kartları keşfet',
 
   // Tarot Online - Benefits Grid - SEO optimize edilmiş "Tarot Kartları Çekme", "Kart Çekme"

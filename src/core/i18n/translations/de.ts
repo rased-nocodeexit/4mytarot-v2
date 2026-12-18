@@ -778,7 +778,7 @@ export const de = {
   'guide.article.beginners.faq.deck.q':
     'Welches Tarot-Deck eignet sich für Anfänger?',
   'guide.article.beginners.faq.deck.a':
-    'Das Rider-Waite-Smith Tarot ist der Klassiker für Einsteiger. Seine klaren Bildsymbole sind leicht zu deuten und die meisten Lehrbücher beziehen sich darauf. Online-Lesungen wie hier nutzen oft stilisierte Versionen dieses traditionellen Decks.',
+    'Das Rider-Waite-Smith Tarot ist der Klassiker für Einsteiger. Seine klaren Bildsymbole sind leicht zu deuten und die meisten Lehrbücher beziehen sich darauf. Die Kartenbilder auf 4mytarot sind die Originale von 1909, gezeichnet von Pamela Colman Smith.',
   'guide.article.beginners.faq.reversed.q':
     'Was bedeuten umgekehrte Tarotkarten?',
   'guide.article.beginners.faq.reversed.a':
@@ -7199,7 +7199,7 @@ export const de = {
   // Tarot Online - Card Preview Banner
   'tarotOnline.cardPreview.title': '78 Karten warten auf dich',
   'tarotOnline.cardPreview.subtitle':
-    'Entdecke das klassische Rider-Waite-Deck mit einzigartigen Illustrationen',
+    'Entdecke das klassische Rider-Waite-Smith-Deck in den Original-Illustrationen von Pamela Colman Smith (1909)',
   'tarotOnline.cardPreview.exploreAll': 'Alle Karten entdecken',
 
   // Tarot Online - Benefits Grid - SEO optimiert für "Tarot Karten legen", "Tarotkarten legen"

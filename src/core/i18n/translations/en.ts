@@ -714,7 +714,7 @@ export const en = {
   'guide.article.beginners.faq.deck.q':
     'Which tarot deck is best for beginners?',
   'guide.article.beginners.faq.deck.a':
-    'The Rider-Waite-Smith Tarot is the classic choice for beginners. Its clear visual symbols are easy to interpret and most guidebooks reference it. Online readings like this one often use stylized versions of this traditional deck.',
+    'The Rider-Waite-Smith Tarot is the classic choice for beginners. Its clear visual symbols are easy to interpret and most guidebooks reference it. The card images on 4mytarot are the 1909 originals, drawn by Pamela Colman Smith.',
   'guide.article.beginners.faq.reversed.q':
     'What do reversed tarot cards mean?',
   'guide.article.beginners.faq.reversed.a':
@@ -7076,7 +7076,7 @@ export const en = {
   // Tarot Online - Card Preview Banner
   'tarotOnline.cardPreview.title': '78 Cards Await You',
   'tarotOnline.cardPreview.subtitle':
-    'Discover the classic Rider-Waite deck with unique illustrations',
+    'Discover the classic Rider-Waite-Smith deck in Pamela Colman Smith’s original 1909 illustrations',
   'tarotOnline.cardPreview.exploreAll': 'Explore all cards',
 
   // Tarot Online - Benefits Grid - SEO optimized for "Draw Tarot Cards", "Tarot Card Reading"
