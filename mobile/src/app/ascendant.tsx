@@ -1,29 +1,37 @@
+import { router, type Href } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { ScrollView, View } from 'react-native';
 
 import { api, isApiError } from '@/api';
 import type { AscendantResult } from '@/api/astroTypes';
+import { SignGlyph } from '@/features/astro/SignGlyph';
+import { writeDeviceRising } from '@/features/astro/rising';
 import { DateFields, isoOf, numbersOf, partsOf, type DateParts } from '@/features/DateFields';
-import { parseDate, SIGN_GLYPHS } from '@/lib/astro';
+import { haptics } from '@/lib/haptics';
+import { parseDate } from '@/lib/astro';
 import { COMMON_ZONES, deviceTimeZone, isValidTimeZone, searchPlace, type Place } from '@/lib/geocode';
+import { useAuth } from '@/state/auth';
 import { useBirth } from '@/state/birth';
 import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
 import { Field } from '@/ui/Field';
+import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
 import { AppText } from '@/ui/Text';
-import { colors, space } from '@/ui/theme';
+import { makeStyles, useLayout } from '@/ui/ThemeProvider';
+import { fonts, space } from '@/ui/theme';
 
 type Errors = Partial<Record<'date' | 'time' | 'place' | 'timeZone' | 'form', string>>;
 
 /**
  * Rising sign calculator: date, time and place of birth + the place's time zone → ascendant,
  * sun and moon sign (GET /api/app/v1/astro/ascendant, the website's computation). The place
- * is looked up on the device (OpenStreetMap, src/lib/geocode.ts). Needs a connection; nothing
- * is stored unless the user saves the data in "Your birth data".
+ * is looked up on the device (OpenStreetMap, src/lib/geocode.ts). The result can be saved to the
+ * astro profile: signed in in the account (PATCH /api/me/astro, birth data + rising sign, as the
+ * website's calculator does), otherwise on this device.
  */
 export default function AscendantScreen() {
   const { birth } = useBirth();
@@ -33,7 +41,10 @@ export default function AscendantScreen() {
 
 function AscendantScreenForm() {
   const { lang, t } = useSettings();
-  const { birth } = useBirth();
+  const styles = useStyles();
+  const { tablet } = useLayout();
+  const { status, refreshMe } = useAuth();
+  const { birth, save: saveBirth } = useBirth();
   const device = deviceTimeZone();
   const [date, setDate] = useState<DateParts>(() => partsOf(birth.date));
   const [time, setTime] = useState(birth.time ?? '');
@@ -42,8 +53,10 @@ function AscendantScreenForm() {
   const [zone, setZone] = useState(device ?? 'Europe/Zurich');
   const [otherZone, setOtherZone] = useState('');
   const [errors, setErrors] = useState<Errors>({});
-  const [busy, setBusy] = useState<'place' | 'calc' | null>(null);
-  const [result, setResult] = useState<AscendantResult | null>(null);
+  const [busy, setBusy] = useState<'place' | 'calc' | 'save' | null>(null);
+  const [result, setResult] = useState<{ data: AscendantResult; date: string; time: string; place: string } | null>(null);
+  const [saved, setSaved] = useState<'account' | 'device' | null>(null);
+  const [saveError, setSaveError] = useState<string | null>(null);
 
   const zones = useMemo(() => [...new Set([device, ...COMMON_ZONES].filter((z): z is string => !!z))], [device]);
   const tz = otherZone.trim() || zone;
@@ -57,6 +70,7 @@ function AscendantScreenForm() {
     try {
       const hit = await searchPlace(placeText, lang);
       setPlace(hit);
+      if (hit) haptics.select();
       setErrors((e) => ({ ...e, place: hit ? undefined : t('ascendant.errors.geocoding') }));
       return hit;
     } catch {
@@ -76,118 +90,236 @@ function AscendantScreenForm() {
     if (!isValidTimeZone(tz)) next.timeZone = t('ascendant.errors.timeZone');
     setErrors(next);
     setResult(null);
-    if (Object.keys(next).length) return;
+    setSaved(null);
+    setSaveError(null);
+    if (Object.keys(next).length) {
+      haptics.warning();
+      return;
+    }
     const where = place ?? (await findPlace());
     if (!where) return;
     setBusy('calc');
     try {
-      setResult(await api.ascendant({ date: iso, time: time.trim(), tz, lat: where.lat, lon: where.lon, lang }));
+      const data = await api.ascendant({ date: iso, time: time.trim(), tz, lat: where.lat, lon: where.lon, lang });
+      haptics.success();
+      setResult({ data, date: iso, time: time.trim(), place: placeText.trim() });
     } catch (e) {
       const server = isApiError(e) ? e.serverCode : null;
       const offline = isApiError(e) && (e.code === 'offline' || e.code === 'network' || e.code === 'timeout');
-      setErrors({ form: server === 'not_computable' ? t('ascendant.errors.notComputable') : offline ? t('ascendant.errors.offline') : t('ascendant.errors.failed') });
+      haptics.error();
+      setErrors({
+        form: server === 'not_computable' ? t('ascendant.errors.notComputable') : offline ? t('ascendant.errors.offline') : t('ascendant.errors.failed'),
+      });
     } finally {
       setBusy(null);
     }
   };
 
-  return (
-    <Screen underHeader>
-      <AppText muted>{t('ascendant.intro')}</AppText>
+  /** Saves birth data and rising sign: in the account when signed in, else on this device. */
+  const saveToProfile = async () => {
+    if (!result) return;
+    setBusy('save');
+    setSaveError(null);
+    const nextBirth = { date: result.date, time: result.time, place: result.place || null };
+    try {
+      if (status === 'signedIn') {
+        await api.updateAstro({ birth: nextBirth, signs: { rising: result.data.ascendant.sign } });
+        await refreshMe();
+        setSaved('account');
+      } else {
+        await saveBirth(nextBirth);
+        await writeDeviceRising({ sign: result.data.ascendant.sign, ...nextBirth });
+        setSaved('device');
+      }
+      haptics.success();
+    } catch (e) {
+      setSaveError(t(`errors.${isApiError(e) ? e.code : 'unknown'}`));
+    } finally {
+      setBusy(null);
+    }
+  };
 
-      <DateFields
-        label={t('ascendant.date')}
-        value={date}
-        onChange={setDate}
-        labels={{ day: t('birth.day'), month: t('birth.month'), year: t('birth.year') }}
-        error={errors.date}
-      />
-      <Field
-        label={t('ascendant.time')}
-        hint={t('ascendant.timeHint')}
-        value={time}
-        onChangeText={(v) => setTime(v.replace(/[^\d:]/g, '').slice(0, 5))}
-        placeholder={t('birth.timePlaceholder')}
-        keyboardType="numbers-and-punctuation"
-        error={errors.time}
-      />
-      <Field
-        label={t('ascendant.place')}
-        hint={place ? t('ascendant.placeFound', { name: place.name }) : t('ascendant.placeHint')}
-        value={placeText}
-        onChangeText={(v) => {
-          setPlaceText(v);
-          setPlace(null);
-        }}
-        autoCorrect={false}
-        error={errors.place}
-        returnKeyType="search"
-        onSubmitEditing={() => void findPlace()}
-      />
-      <Button kind="secondary" label={busy === 'place' ? t('ascendant.searching') : t('ascendant.search')} busy={busy === 'place'} onPress={() => void findPlace()} />
-
-      <View style={styles.block}>
-        <AppText variant="small" style={styles.label}>
-          {t('ascendant.timeZone')}
-        </AppText>
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.bar} contentContainerStyle={styles.chips}>
-          {zones.map((z) => (
-            <Chip
-              key={z}
-              label={z.replace(/_/g, ' ')}
-              selected={!otherZone.trim() && z === zone}
-              onPress={() => {
-                setZone(z);
-                setOtherZone('');
-              }}
-            />
-          ))}
-        </ScrollView>
-        <Field label={t('ascendant.otherZone')} value={otherZone} onChangeText={setOtherZone} autoCapitalize="none" autoCorrect={false} hint={t('ascendant.timeZoneHint')} error={errors.timeZone} />
-      </View>
-
+  const form = (
+    <View style={styles.stack}>
+      <Panel>
+        <DateFields
+          label={t('ascendant.date')}
+          value={date}
+          onChange={setDate}
+          labels={{ day: t('birth.day'), month: t('birth.month'), year: t('birth.year') }}
+          error={errors.date}
+        />
+        <Field
+          label={t('ascendant.time')}
+          hint={t('ascendant.timeHint')}
+          value={time}
+          onChangeText={(v) => setTime(v.replace(/[^\d:]/g, '').slice(0, 5))}
+          placeholder={t('birth.timePlaceholder')}
+          keyboardType="numbers-and-punctuation"
+          error={errors.time}
+        />
+      </Panel>
+      <Panel>
+        <Field
+          label={t('ascendant.place')}
+          hint={place ? t('ascendant.placeFound', { name: place.name }) : t('ascendant.placeHint')}
+          value={placeText}
+          onChangeText={(v) => {
+            setPlaceText(v);
+            setPlace(null);
+          }}
+          autoCorrect={false}
+          error={errors.place}
+          returnKeyType="search"
+          onSubmitEditing={() => void findPlace()}
+        />
+        <Button
+          kind="secondary"
+          small
+          icon={place ? 'checkmark-circle' : 'search'}
+          label={busy === 'place' ? t('ascendant.searching') : t('ascendant.search')}
+          busy={busy === 'place'}
+          onPress={() => void findPlace()}
+        />
+        <View style={styles.block}>
+          <AppText variant="small" style={styles.label}>
+            {t('ascendant.timeZone')}
+          </AppText>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.bar} contentContainerStyle={styles.chips}>
+            {zones.map((z) => (
+              <Chip
+                key={z}
+                small
+                label={z.replace(/_/g, ' ')}
+                selected={!otherZone.trim() && z === zone}
+                onPress={() => {
+                  setZone(z);
+                  setOtherZone('');
+                }}
+              />
+            ))}
+          </ScrollView>
+          <Field
+            label={t('ascendant.otherZone')}
+            value={otherZone}
+            onChangeText={setOtherZone}
+            autoCapitalize="none"
+            autoCorrect={false}
+            hint={t('ascendant.timeZoneHint')}
+            error={errors.timeZone}
+          />
+        </View>
+      </Panel>
       <AppText variant="caption">{t('ascendant.privacy')}</AppText>
-      {errors.form && <Notice tone="error" text={errors.form} />}
-      <Button label={busy === 'calc' ? t('ascendant.calculating') : t('ascendant.submit')} busy={busy === 'calc'} onPress={() => void calculate()} />
+      {errors.form ? <Notice tone="error" text={errors.form} /> : null}
+      <Button
+        icon="sparkles"
+        label={busy === 'calc' ? t('ascendant.calculating') : t('ascendant.submit')}
+        busy={busy === 'calc'}
+        onPress={() => void calculate()}
+      />
+    </View>
+  );
 
-      {result && (
-        <Panel tone="accent">
-          <AppText variant="eyebrow" accessibilityRole="header">
-            {t('ascendant.result')}
-          </AppText>
-          <View style={styles.resultRow}>
-            <AppText style={styles.glyph} importantForAccessibility="no">
-              {SIGN_GLYPHS[result.ascendant.sign]}
-            </AppText>
-            <AppText variant="title">{result.ascendant.name ?? t(`signNames.${result.ascendant.sign}`)}</AppText>
-          </View>
-          <AppText variant="small" muted>
-            {t('ascendant.degree', { degree: result.ascendant.degree.toFixed(1), sign: result.ascendant.name ?? t(`signNames.${result.ascendant.sign}`) })}
-          </AppText>
-          {result.ascendant.text ? <AppText>{result.ascendant.text}</AppText> : null}
-          <View style={styles.facts}>
-            <AppText>
-              {t('ascendant.sun')}: {result.sun.name ?? t(`signNames.${result.sun.sign}`)}
-            </AppText>
-            <AppText>
-              {t('ascendant.moon')}: {result.moon.name ?? t(`signNames.${result.moon.sign}`)}
+  const output = result ? (
+    <Appear>
+      <Panel tone="feature" elevated>
+        <AppText variant="eyebrow" accessibilityRole="header">
+          {t('ascendant.result')}
+        </AppText>
+        <View style={styles.resultRow}>
+          <SignGlyph sign={result.data.ascendant.sign} size={72} solid />
+          <View style={styles.flex}>
+            <AppText variant="display">{result.data.ascendant.name ?? t(`signNames.${result.data.ascendant.sign}`)}</AppText>
+            <AppText variant="small" muted>
+              {t('ascendant.degree', {
+                degree: result.data.ascendant.degree.toFixed(1),
+                sign: result.data.ascendant.name ?? t(`signNames.${result.data.ascendant.sign}`),
+              })}
             </AppText>
           </View>
-          {result.moon.note ? <Notice text={result.moon.note} /> : null}
-          {result.zoneMismatch && result.zoneMismatchNote ? <Notice tone="error" text={result.zoneMismatchNote} /> : null}
-          <AppText variant="caption">{t('ascendant.utc', { date: result.utc.date, time: result.utc.time, offset: result.utc.offset })}</AppText>
-        </Panel>
+        </View>
+        {result.data.ascendant.text ? <AppText>{result.data.ascendant.text}</AppText> : null}
+        <View style={styles.trio}>
+          <Trio label={t('ascendant.sun')} value={result.data.sun.name ?? t(`signNames.${result.data.sun.sign}`)} glyph="☉" />
+          <Trio label={t('ascendant.moon')} value={result.data.moon.name ?? t(`signNames.${result.data.moon.sign}`)} glyph="☽" />
+        </View>
+        {result.data.moon.note ? <Notice text={result.data.moon.note} /> : null}
+        {result.data.zoneMismatch && result.data.zoneMismatchNote ? <Notice tone="error" text={result.data.zoneMismatchNote} /> : null}
+        <AppText variant="caption">{t('ascendant.utc', { date: result.data.utc.date, time: result.data.utc.time, offset: result.data.utc.offset })}</AppText>
+        {saved ? (
+          <>
+            <Notice tone="success" text={saved === 'account' ? t('cosmos.ascendant.savedAccount') : t('cosmos.ascendant.savedDevice')} />
+            <Button
+              kind="secondary"
+              small
+              trailingIcon="arrow-forward"
+              label={t('cosmos.ascendant.openProfile')}
+              onPress={() => router.push('/astro' as Href)}
+            />
+          </>
+        ) : (
+          <Button icon="bookmark-outline" label={t('cosmos.ascendant.save')} busy={busy === 'save'} onPress={() => void saveToProfile()} />
+        )}
+        {saveError ? <Notice tone="error" text={saveError} /> : null}
+      </Panel>
+    </Appear>
+  ) : null;
+
+  return (
+    <Screen underHeader wide={tablet}>
+      <AppText muted>{t('ascendant.intro')}</AppText>
+      {tablet ? (
+        <View style={styles.columns}>
+          <View style={styles.flex}>{form}</View>
+          <View style={styles.flex}>{output}</View>
+        </View>
+      ) : (
+        <>
+          {form}
+          {output}
+        </>
       )}
     </Screen>
   );
 }
 
-const styles = StyleSheet.create({
+function Trio({ label, value, glyph }: { label: string; value: string; glyph: string }) {
+  const styles = useStyles();
+  return (
+    <View style={styles.trioCell} accessible accessibilityLabel={`${label}: ${value}`}>
+      <AppText style={styles.trioGlyph} importantForAccessibility="no">
+        {glyph}
+      </AppText>
+      <View style={styles.flex}>
+        <AppText variant="caption">{label}</AppText>
+        <AppText variant="bodyStrong">{value}</AppText>
+      </View>
+    </View>
+  );
+}
+
+const useStyles = makeStyles((c) => ({
+  stack: { gap: space.lg },
+  columns: { flexDirection: 'row', gap: space.lg, alignItems: 'flex-start' },
+  flex: { flex: 1, gap: 2 },
   block: { gap: space.sm },
-  label: { fontWeight: '500' },
-  bar: { marginHorizontal: -space.xl, flexGrow: 0 },
-  chips: { gap: space.sm, paddingHorizontal: space.xl },
-  resultRow: { flexDirection: 'row', alignItems: 'center', gap: space.md },
-  glyph: { fontSize: 36, lineHeight: 42, color: colors.accent },
-  facts: { gap: space.xs },
-});
+  label: { fontFamily: fonts.bodyMedium },
+  bar: { marginHorizontal: -space.lg, flexGrow: 0 },
+  chips: { gap: space.sm, paddingHorizontal: space.lg },
+  resultRow: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
+  trio: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  trioCell: {
+    flex: 1,
+    minWidth: 130,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space.sm,
+    padding: space.md,
+    borderRadius: 12,
+    backgroundColor: c.surfaceSunken,
+    borderWidth: 1,
+    borderColor: c.line,
+  },
+  trioGlyph: { fontSize: 22, lineHeight: 26, color: c.accent },
+}));

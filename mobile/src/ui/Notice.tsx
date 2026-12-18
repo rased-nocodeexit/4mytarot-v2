@@ -1,27 +1,44 @@
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 
+import { Icon } from './Icon';
 import { AppText } from './Text';
-import { colors, radius, space } from './theme';
+import { makeStyles, useTheme } from './ThemeProvider';
+import { radius, space } from './theme';
 
 /** Inline message (errors, confirmations), announced by screen readers. */
-export function Notice({ text, tone = 'info' }: { text: string; tone?: 'info' | 'error' | 'success' }) {
+export function Notice({ text, tone = 'info', title }: { text: string; tone?: 'info' | 'error' | 'success'; title?: string }) {
+  const styles = useStyles();
+  const { colors } = useTheme();
+  const color = tone === 'error' ? colors.danger : tone === 'success' ? colors.success : colors.accent;
   return (
     <View
       accessibilityRole={tone === 'error' ? 'alert' : 'text'}
       accessibilityLiveRegion="polite"
       style={[styles.box, tone === 'error' && styles.error, tone === 'success' && styles.success]}
     >
-      <AppText variant="small" style={tone === 'error' ? styles.errorText : tone === 'success' ? styles.successText : undefined}>
-        {text}
-      </AppText>
+      <Icon name={tone === 'error' ? 'alert-circle-outline' : tone === 'success' ? 'checkmark-circle-outline' : 'information-circle-outline'} size={20} color={color} />
+      <View style={styles.body}>
+        {title ? <AppText variant="smallStrong" style={tone !== 'info' ? { color } : undefined}>{title}</AppText> : null}
+        <AppText variant="small" style={tone !== 'info' ? { color } : undefined}>
+          {text}
+        </AppText>
+      </View>
     </View>
   );
 }
 
-const styles = StyleSheet.create({
-  box: { borderRadius: radius.control, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.surfaceSunken, padding: space.md },
-  error: { borderColor: 'rgba(242, 160, 143, 0.45)', backgroundColor: colors.dangerSoft },
-  success: { borderColor: 'rgba(169, 216, 160, 0.45)', backgroundColor: 'rgba(169, 216, 160, 0.08)' },
-  errorText: { color: colors.danger },
-  successText: { color: colors.success },
-});
+const useStyles = makeStyles((c) => ({
+  box: {
+    flexDirection: 'row',
+    gap: space.sm + 2,
+    alignItems: 'flex-start',
+    borderRadius: radius.control,
+    borderWidth: 1,
+    borderColor: c.line,
+    backgroundColor: c.surfaceSunken,
+    padding: space.md,
+  },
+  body: { flex: 1, gap: 2 },
+  error: { borderColor: c.dangerLine, backgroundColor: c.dangerSoft },
+  success: { borderColor: c.successLine, backgroundColor: c.successSoft },
+}));

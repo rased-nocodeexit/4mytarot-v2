@@ -2,18 +2,38 @@ import { useMemo } from 'react';
 
 import { api } from '@/api';
 import type { Horoscope, MoonMonth, Period, SignsBundle } from '@/api/astroTypes';
+import type { MoonYear, SignEssay } from '@/api/cosmosTypes';
 import { localDay } from '@/lib/daily';
 import { moonAt, type Phase, type Sign } from '@/lib/astro';
 import { useRemote } from '@/lib/remote';
 import { useSettings } from '@/state/settings';
 
+import { yearlyHoroscope } from './publicApi';
+
 const HOUR = 60 * 60_000;
 
 /** One horoscope (kept on the device for offline reading; day texts refresh after 30 min). */
-export function useHoroscope(sign: Sign | null, period: Period) {
+export function useHoroscope(sign: Sign | null, period: Period, year: number | null = null) {
   const { lang } = useSettings();
-  const key = sign ? `horoscope.${lang}.${sign}.${period}.${period === 'day' || period === 'tomorrow' ? localDay() : period === 'week' ? weekKey() : ''}` : null;
-  return useRemote<Horoscope>(key, () => api.horoscope(lang, sign!, period), period === 'year' || period === 'month' ? 6 * HOUR : 30 * 60_000);
+  const stamp = period === 'day' || period === 'tomorrow' ? localDay() : period === 'week' ? weekKey() : period === 'year' && year ? String(year) : '';
+  const key = sign ? `horoscope.${lang}.${sign}.${period}.${stamp}` : null;
+  return useRemote<Horoscope>(
+    key,
+    () => (period === 'year' && year ? yearlyHoroscope(lang, sign!, year) : api.horoscope(lang, sign!, period)),
+    period === 'year' || period === 'month' ? 6 * HOUR : 30 * 60_000,
+  );
+}
+
+/** The moon year: next full moons, eclipses, retrogrades (kept a day; the outlook moves daily). */
+export function useMoonYear(year: number) {
+  const { lang } = useSettings();
+  return useRemote<MoonYear>(`moonYear.${lang}.${year}`, () => api.moonYear(lang, year), 6 * HOUR);
+}
+
+/** The long essay of a sign (western or Chinese animal), kept a week for offline reading. */
+export function useSignEssay(sign: string | null) {
+  const { lang } = useSettings();
+  return useRemote<SignEssay>(sign ? `signEssay.${lang}.${sign}` : null, () => api.signEssay(lang, sign!), 7 * 24 * HOUR);
 }
 
 /** The sign profiles of the language (kept a week on the device). */
@@ -46,7 +66,16 @@ export function useTodayMoon(): TodayMoon {
   const today = localDay(now);
   return useMemo(() => {
     const day = month.data?.days.find((d) => d.date === today);
-    if (day) return { phase: day.phase, phaseName: day.phaseName, sign: day.sign, signName: day.signName, illumination: day.illumination, elongation: day.elongation, approximate: false };
+    if (day)
+      return {
+        phase: day.phase,
+        phaseName: day.phaseName,
+        sign: day.sign,
+        signName: day.signName,
+        illumination: day.illumination,
+        elongation: day.elongation,
+        approximate: false,
+      };
     const m = moonAt(new Date());
     return { phase: m.phase, phaseName: null, sign: m.sign, signName: null, illumination: m.illumination, elongation: m.elongation, approximate: true };
   }, [month.data, today]);

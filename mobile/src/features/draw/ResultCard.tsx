@@ -1,4 +1,4 @@
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 
 import type { ContentCard, ContentPosition } from '@/content/types';
 import { useT } from '@/state/settings';
@@ -6,7 +6,8 @@ import { Badge } from '@/ui/Badge';
 import { Panel } from '@/ui/Panel';
 import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
-import { colors, space } from '@/ui/theme';
+import { makeStyles } from '@/ui/ThemeProvider';
+import { space } from '@/ui/theme';
 
 /** One position of a reading: where it sits in the spread, the card and its meaning there. */
 export function ResultCard({
@@ -24,6 +25,7 @@ export function ResultCard({
   personal?: { text: string; reflection: string } | null;
 }) {
   const t = useT();
+  const styles = useStyles();
   return (
     <Panel>
       <View style={styles.head}>
@@ -60,12 +62,12 @@ export function ResultCard({
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   head: { flexDirection: 'row', gap: space.lg },
   headText: { flex: 1, gap: space.xs },
-  divider: { height: 1, backgroundColor: colors.line },
+  divider: { height: 1, backgroundColor: c.line },
   nameRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexWrap: 'wrap' },
   name: { flexShrink: 1 },
-  personal: { gap: space.xs, paddingTop: space.sm, borderTopWidth: 1, borderTopColor: colors.line },
+  personal: { gap: space.xs, paddingTop: space.sm, borderTopWidth: 1, borderTopColor: c.line },
   reflection: { fontStyle: 'italic' },
-});
+}));

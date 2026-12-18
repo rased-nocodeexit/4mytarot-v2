@@ -2,10 +2,10 @@ import { InstrumentSerif_400Regular, InstrumentSerif_400Regular_Italic } from '@
 import { Geist_400Regular, Geist_500Medium, Geist_600SemiBold } from '@expo-google-fonts/geist';
 import { useFonts } from 'expo-font';
 import * as Notifications from 'expo-notifications';
-import { DarkTheme, router, Stack, ThemeProvider } from 'expo-router';
+import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { AppState, Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
@@ -18,15 +18,12 @@ import { AuthProvider, useAuth } from '@/state/auth';
 import { ContentProvider } from '@/state/content';
 import { JournalProvider } from '@/state/journal';
 import { SettingsProvider, useSettings } from '@/state/settings';
-import { colors, fonts } from '@/ui/theme';
+import { OfflineBanner } from '@/ui/OfflineBanner';
+import { AppThemeProvider, useTheme } from '@/ui/ThemeProvider';
+import { darkPalette, fonts } from '@/ui/theme';
 
 void SplashScreen.preventAutoHideAsync();
 configureNotifications();
-
-const navTheme = {
-  ...DarkTheme,
-  colors: { ...DarkTheme.colors, background: colors.surface, card: colors.surface, text: colors.ink, border: colors.line, primary: colors.accent },
-};
 
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
@@ -38,27 +35,48 @@ export default function RootLayout() {
   });
 
   return (
-    <GestureHandlerRootView style={{ flex: 1, backgroundColor: colors.surface }}>
-      <ThemeProvider value={navTheme}>
-        <SettingsProvider>
-          <AuthProvider>
-            <AiConsentProvider>
-              <ContentProvider>
-                <JournalProvider>
-                  <StatusBar style="light" />
-                  <RootStack fontsReady={fontsLoaded || !!fontError} />
-                </JournalProvider>
-              </ContentProvider>
-            </AiConsentProvider>
-          </AuthProvider>
-        </SettingsProvider>
-      </ThemeProvider>
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: darkPalette.surface }}>
+      <SettingsProvider>
+        <AppThemeProvider>
+          <NavigationTheme>
+            <AuthProvider>
+              <AiConsentProvider>
+                <ContentProvider>
+                  <JournalProvider>
+                    <RootStack fontsReady={fontsLoaded || !!fontError} />
+                  </JournalProvider>
+                </ContentProvider>
+              </AiConsentProvider>
+            </AuthProvider>
+          </NavigationTheme>
+        </AppThemeProvider>
+      </SettingsProvider>
     </GestureHandlerRootView>
+  );
+}
+
+/** React Navigation's theme and the status bar follow the app palette (night or ivory). */
+function NavigationTheme({ children }: { children: ReactNode }) {
+  const { colors, scheme } = useTheme();
+  const value = useMemo(() => {
+    const base = scheme === 'dark' ? DarkTheme : DefaultTheme;
+    return {
+      ...base,
+      dark: scheme === 'dark',
+      colors: { ...base.colors, background: colors.surface, card: colors.surface, text: colors.ink, border: colors.line, primary: colors.accent, notification: colors.accent },
+    };
+  }, [colors, scheme]);
+  return (
+    <ThemeProvider value={value}>
+      <StatusBar style={scheme === 'dark' ? 'light' : 'dark'} />
+      {children}
+    </ThemeProvider>
   );
 }
 
 function RootStack({ fontsReady }: { fontsReady: boolean }) {
   const { ready, settings, t } = useSettings();
+  const { colors } = useTheme();
   const appReady = ready && fontsReady;
 
   useEffect(() => {
@@ -72,44 +90,49 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
   if (!appReady) return null;
 
   return (
-    <Stack
-      screenOptions={{
-        headerStyle: { backgroundColor: colors.surface },
-        headerTintColor: colors.accent,
-        headerTitleStyle: { fontFamily: fonts.display, fontSize: 22, color: colors.ink },
-        headerShadowVisible: false,
-        headerBackButtonDisplayMode: 'minimal',
-        contentStyle: { backgroundColor: colors.surface },
-      }}
-    >
-      <Stack.Protected guard={settings.onboarded}>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="draw/[spread]" options={{ title: '', gestureEnabled: false }} />
-        <Stack.Screen name="reading/[id]" options={{ title: t('journal.title') }} />
-        <Stack.Screen name="account/index" options={{ title: t('account.signInTitle') }} />
-        <Stack.Screen name="account/register" options={{ title: t('account.registerTitle') }} />
-        <Stack.Screen name="account/verify" options={{ title: t('account.verifyTitle') }} />
-        <Stack.Screen name="account/forgot" options={{ title: t('account.forgotTitle') }} />
-        <Stack.Screen name="account/delete" options={{ title: t('account.deleteTitle') }} />
-        <Stack.Screen name="paywall" options={{ headerShown: false, presentation: 'modal' }} />
-        <Stack.Screen name="daily-card" options={{ headerShown: false }} />
-        <Stack.Screen name="horoscope/[sign]" options={{ title: t('horoscope.title') }} />
-        <Stack.Screen name="signs" options={{ title: t('signs.title') }} />
-        <Stack.Screen name="moon" options={{ title: t('moon.title') }} />
-        <Stack.Screen name="ascendant" options={{ title: t('ascendant.title') }} />
-        <Stack.Screen name="tools/yes-no" options={{ title: t('explore.yesNo') }} />
-        <Stack.Screen name="tools/love" options={{ title: t('explore.love') }} />
-        <Stack.Screen name="tools/birth-card" options={{ title: t('explore.birthCard') }} />
-        <Stack.Screen name="tools/year-card" options={{ title: t('explore.yearCard') }} />
-        <Stack.Screen name="lexicon/index" options={{ title: t('lexicon.title') }} />
-        <Stack.Screen name="card/[id]" options={{ title: '' }} />
-        <Stack.Screen name="insights" options={{ title: t('insights.title') }} />
-        <Stack.Screen name="profile/birth" options={{ title: t('birth.title') }} />
-      </Stack.Protected>
-      <Stack.Protected guard={!settings.onboarded}>
-        <Stack.Screen name="onboarding" options={{ headerShown: false }} />
-      </Stack.Protected>
-    </Stack>
+    <>
+      <Stack
+        screenOptions={{
+          headerStyle: { backgroundColor: colors.surface },
+          headerTintColor: colors.accent,
+          headerTitleStyle: { fontFamily: fonts.display, fontSize: 21, color: colors.ink },
+          headerShadowVisible: false,
+          headerBackButtonDisplayMode: 'minimal',
+          contentStyle: { backgroundColor: colors.surface },
+          animation: 'default',
+        }}
+      >
+        <Stack.Protected guard={settings.onboarded}>
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen name="draw/[spread]" options={{ title: '', gestureEnabled: false }} />
+          <Stack.Screen name="reading/[id]" options={{ title: t('journal.title') }} />
+          <Stack.Screen name="account/index" options={{ title: t('account.signInTitle') }} />
+          <Stack.Screen name="account/register" options={{ title: t('account.registerTitle') }} />
+          <Stack.Screen name="account/verify" options={{ title: t('account.verifyTitle') }} />
+          <Stack.Screen name="account/forgot" options={{ title: t('account.forgotTitle') }} />
+          <Stack.Screen name="account/delete" options={{ title: t('account.deleteTitle') }} />
+          <Stack.Screen name="paywall" options={{ headerShown: false, presentation: 'modal' }} />
+          <Stack.Screen name="daily-card" options={{ headerShown: false }} />
+          <Stack.Screen name="horoscope/[sign]" options={{ title: t('horoscope.title') }} />
+          <Stack.Screen name="signs" options={{ title: t('signs.title') }} />
+          <Stack.Screen name="moon" options={{ title: t('moon.title') }} />
+          <Stack.Screen name="ascendant" options={{ title: t('ascendant.title') }} />
+          <Stack.Screen name="tools/yes-no" options={{ title: t('explore.yesNo') }} />
+          <Stack.Screen name="tools/love" options={{ title: t('explore.love') }} />
+          <Stack.Screen name="tools/birth-card" options={{ title: t('explore.birthCard') }} />
+          <Stack.Screen name="tools/year-card" options={{ title: t('explore.yearCard') }} />
+          <Stack.Screen name="lexicon/index" options={{ title: t('lexicon.title') }} />
+          <Stack.Screen name="card/[id]" options={{ title: '' }} />
+          <Stack.Screen name="insights" options={{ title: t('insights.title') }} />
+          <Stack.Screen name="profile/birth" options={{ title: t('birth.title') }} />
+          <Stack.Screen name="settings/index" options={{ title: t('tabs.settings') }} />
+        </Stack.Protected>
+        <Stack.Protected guard={!settings.onboarded}>
+          <Stack.Screen name="onboarding" options={{ headerShown: false }} />
+        </Stack.Protected>
+      </Stack>
+      <OfflineBanner />
+    </>
   );
 }
 

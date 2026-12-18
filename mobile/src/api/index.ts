@@ -4,9 +4,16 @@ import { API_BASE } from '@/config';
 import type { Lang } from '@/content/types';
 
 import type { AscendantResult, Horoscope, InsightsResponse, LexiconEntry, MoonMonth, Period, SignsBundle, ToolsBundle } from './astroTypes';
+import type { AccountSettings, DailyCardRecord, DailyCardState, PaymentsResponse, ProfilePatch } from './accountTypes';
 import { createApiClient } from './client';
+import type { CompatAnalysis, CompatAnalysisBody, CompatBundle, SavedCompatAnalysis } from './compatTypes';
+import type { MoonYear, SignEssay } from './cosmosTypes';
+import type { Article, ArticleKind, ArticleList, Combinations, ContactBody, LegalDoc, LegalPageId, NewsletterBody } from './libraryTypes';
+import type { AstroChartAnalysis, LifeArea, PersonalArchive, PersonalNew, PersonalResponse, PersonalType } from './personalTypes';
+import type { ReadingInterpretationBody, ReadingResult, ReadingResultBody } from './readingTypes';
 import { getToken, setToken } from './token';
 import type {
+  ApiUser,
   AuthResponse,
   InterpretationBody,
   InterpretationResponse,
@@ -102,6 +109,58 @@ export const api = {
   lexicon: (lang: Lang, cardId: number) => client.request<LexiconEntry>(`/api/app/v1/lexicon/${lang}/${cardId}`, { auth: false }),
   // Bearer required.
   insights: (month: string, lang: Lang) => client.request<InsightsResponse>(`/api/app/v1/insights?month=${month}&lang=${lang}`),
+
+  // ---- Milestone 4 (docs/app/API.md "Milestone 4") ----
+  // Reading: the result of a drawn reading (bearer optional: signed in, the unlock decides) and the AI interpretation.
+  readingResult: (body: ReadingResultBody) => json<ReadingResult>('/api/app/v1/reading/result', 'POST', body, 30_000),
+  readingInterpretation: (body: ReadingInterpretationBody) => json<InterpretationResponse>('/api/app/v1/reading/interpretation', 'POST', body, 55_000),
+  // Signs: long essays per sign (western or Chinese animal).
+  signEssay: (lang: Lang, sign: string) => client.request<SignEssay>(`/api/app/v1/signs/${lang}/${encodeURIComponent(sign)}`, { auth: false }),
+  // Compatibility (no AI).
+  compat: (lang: Lang) => client.request<CompatBundle>(`/api/app/v1/compat/${lang}`, { auth: false }),
+  compatAnalysis: (body: CompatAnalysisBody) => json<CompatAnalysis>('/api/app/v1/compat/analysis', 'POST', body),
+  compatSaved: () => client.request<{ analyses: SavedCompatAnalysis[] }>('/api/compatibility-analyses'),
+  compatSave: (save: unknown) => json<{ id: string }>('/api/compatibility-analyses', 'POST', save),
+  compatDelete: (id: string) => json<{ ok: true }>(`/api/compatibility-analyses/${encodeURIComponent(id)}`, 'DELETE'),
+  // Moon year: next full moons, eclipses, retrogrades.
+  moonYear: (lang: Lang, year?: number) => client.request<MoonYear>(`/api/app/v1/moon/${lang}/year${year ? `?year=${year}` : ''}`, { auth: false }),
+  // Library.
+  combinations: (lang: Lang) => client.request<Combinations>(`/api/app/v1/combinations/${lang}`, { auth: false }),
+  articles: (lang: Lang) => client.request<ArticleList>(`/api/app/v1/articles/${lang}`, { auth: false }),
+  article: (lang: Lang, kind: ArticleKind, slug: string) =>
+    client.request<Article>(`/api/app/v1/articles/${lang}/${kind}/${encodeURIComponent(slug)}`, { auth: false }),
+  legal: (lang: Lang, page: LegalPageId) => client.request<LegalDoc>(`/api/app/v1/legal/${lang}/${page}`, { auth: false }),
+  contact: (body: ContactBody) => client.request<{ ok: boolean; error?: string; fields?: string[] }>('/api/app/v1/contact', { method: 'POST', body, auth: false }),
+  newsletter: (body: NewsletterBody) => client.request<{ ok: boolean }>('/api/app/v1/newsletter', { method: 'POST', body, auth: false }),
+  resendVerification: (email: string, locale: Lang) => client.request<{ ok: true }>('/api/app/v1/auth/resend-verification', { method: 'POST', body: { email, locale }, auth: false }),
+  // Daily card shared with the website (bearer): today's card and the streak.
+  dailyCard: () => client.request<DailyCardState>('/api/journal/daily-card'),
+  recordDaily: (cardId: number, reversed: boolean) => json<DailyCardRecord>('/api/journal/daily-card', 'POST', { cardId, reversed }),
+  // Personal premium content (bearer). generate=false only reads a stored text.
+  personal: (type: PersonalType, q: { lang: Lang; area?: LifeArea; generate?: boolean }) =>
+    client.request<PersonalResponse>(
+      `/api/app/v1/personal/${type}?${new URLSearchParams({ lang: q.lang, ...(q.area ? { area: q.area } : {}), ...(q.generate === false ? { generate: '0' } : {}) }).toString()}`,
+      { timeoutMs: 60_000 },
+    ),
+  personalPost: (type: PersonalType, body: Record<string, unknown>) => json<PersonalResponse>(`/api/app/v1/personal/${type}`, 'POST', body, 60_000),
+  personalArchive: (type: 'weekly-impulse' | 'monthly-message', lang: Lang, page = 0) =>
+    client.request<PersonalArchive>(`/api/app/v1/personal/archive?type=${type}&lang=${lang}&page=${page}`),
+  personalNew: () => client.request<PersonalNew>('/api/app/v1/personal/new'),
+  personalSeen: (types: ('weeklyImpulse' | 'monthlyMessage')[]) => json<{ ok: true }>('/api/app/v1/personal/seen', 'POST', { types }),
+  astroChart: (q: { sun: string; moon: string; rising?: string | null; lang: Lang }) =>
+    client.request<{ analysis: AstroChartAnalysis | null }>(
+      `/api/personal/astro-chart?${new URLSearchParams({ sun: q.sun, moon: q.moon, lang: q.lang, ...(q.rising ? { rising: q.rising } : {}) }).toString()}`,
+    ),
+  astroChartGenerate: (body: { sunSign: string; moonSign: string; risingSign?: string | null; language: Lang }) =>
+    json<AstroChartAnalysis>('/api/personal/astro-chart', 'POST', body, 60_000),
+  // Account settings (bearer).
+  accountSettings: () => client.request<AccountSettings>('/api/app/v1/account/settings'),
+  updateProfile: (patch: ProfilePatch) => json<{ ok: true; user: ApiUser }>('/api/me/profile', 'PATCH', patch),
+  updateAstro: (body: { birth?: { date: string | null; time: string | null; place: string | null }; signs?: { sun?: string | null; moon?: string | null; rising?: string | null } }) =>
+    json<{ ok: true }>('/api/me/astro', 'PATCH', body),
+  changePassword: (currentPassword: string, newPassword: string) => json<{ ok: true }>('/api/me/password', 'POST', { currentPassword, newPassword }),
+  payments: () => client.request<PaymentsResponse>('/api/me/payments'),
+  ageVerified: () => json<{ ok: true }>('/api/me/age-verified', 'POST', {}),
 
   // Push (bearer required). Sign-out: unregister first, then logout.
   registerPush: (body: PushRegistrationBody) => json<{ ok: true }>('/api/app/v1/push', 'POST', body),

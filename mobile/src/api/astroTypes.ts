@@ -5,6 +5,8 @@
  */
 import type { Lang, YesNo } from '@/content/types';
 import type { Phase, Sign } from '@/lib/astro';
+
+import type { AppBlock } from './blocks';
 import type { Insights } from '@/lib/insights';
 
 export const PERIODS = ['day', 'tomorrow', 'week', 'month', 'year'] as const;
@@ -71,6 +73,76 @@ export interface SignsBundle {
   lang: Lang;
   western: SignInfo[];
   labels: Record<string, string>;
+  /** The twelve Chinese animals. */
+  chinese?: ChineseSignInfo[];
+  /** Chinese years 1930–2031: a date belongs to the year whose start ≤ date ≤ end. */
+  chineseYears?: { year: number; sign: string; element: string; yinYang: 'yin' | 'yang'; start: string; end: string }[];
+  /** Milestone 4: the moon signs page. */
+  moonSigns?: MoonSignsPage;
+  /** Milestone 4: written Chinese year texts (shown from showFrom to showUntil, Zurich dates). */
+  chineseYearTexts?: ChineseYearText[];
+}
+
+export interface ChineseSignInfo {
+  key: string;
+  name: string;
+  emoji: string;
+  element: { key: string; name: string };
+  yinYang: { key: 'yin' | 'yang'; name: string };
+  personality: string;
+  luckyNumbers: number[];
+  luckyColors: { key: string; name: string }[];
+  compatible: string[];
+  incompatible: string[];
+}
+
+export interface MoonSignsPage {
+  title: string;
+  subtitle: string;
+  symbolicNote: string;
+  symbolicTooltip: string;
+  introTitle: string;
+  introText: string;
+  sunSignTitle: string;
+  sunSignDesc: string;
+  moonSignTitle: string;
+  moonSignDesc: string;
+  allSignsTitle: string;
+  cta: { title: string; text: string; button: string };
+  signs: { key: Sign; name: string; symbol: string; element: { key: string; name: string }; emotional: string; keywords: string[] }[];
+}
+
+export interface ChineseYearText {
+  year: number;
+  showFrom: string;
+  showUntil: string;
+  hubH1: string;
+  hubIntro: string | null;
+  bannerTitle: string;
+  bannerText: string;
+  newYearTitle: string;
+  newYear: string[];
+  newYearFacts: { label: string; value: string }[];
+  tableTitle: string;
+  tableIntro: string;
+  calculatorNote: string;
+  relationsTitle: string;
+  labels: Record<string, string>;
+  animals: {
+    sign: string;
+    name: string;
+    title: string;
+    h1: string | null;
+    relation: string;
+    intro: string;
+    love: string;
+    career: string;
+    family: string;
+    wellbeing: string;
+    tradition: string | null;
+    mantra: string;
+    question: string;
+  }[];
 }
 
 export interface AscendantResult {
@@ -105,7 +177,13 @@ export interface MoonMonth {
   days: MoonDay[];
   mainPhases: { phase: Phase; time: string; sign: Sign; title: string; text: string; question: string }[];
   voids: { start: string; end: string; sign: Sign }[];
-  retrogrades: { planet: string; planetName: string; note: string; start: { time: string; sign: Sign; degree: number }; end: { time: string; sign: Sign; degree: number } }[];
+  retrogrades: {
+    planet: string;
+    planetName: string;
+    note: string;
+    start: { time: string; sign: Sign; degree: number };
+    end: { time: string; sign: Sign; degree: number };
+  }[];
   labels: Record<string, string>;
   phases: Partial<Record<Phase, { name: string; text: string; question: string }>>;
   range: { min: string; max: string };
@@ -118,7 +196,16 @@ export interface ToolsBundle {
   names: string[];
   yesNo: {
     labels: Record<YesNo, string> & { heading: string };
-    copy: { questionPlaceholder: string; draw: string; again: string; yourCard: string; reversedTitle: string; reversedText: string; limitsTitle: string; limitsText: string };
+    copy: {
+      questionPlaceholder: string;
+      draw: string;
+      again: string;
+      yourCard: string;
+      reversedTitle: string;
+      reversedText: string;
+      limitsTitle: string;
+      limitsText: string;
+    };
     cards: { id: number; answer: YesNo; text: string }[];
   };
   love: {
@@ -157,12 +244,105 @@ export interface ToolsBundle {
     };
     cards: { id: number; theme: string }[];
   };
+  /** Milestone 4: the life path number tool (all languages). */
+  lifePath?: LifePathBundle;
+  /** Milestone 4: the Rauhnächte (German only; the season the server built the bundle for). */
+  rauhnaechte?: RauhnaechteBundle;
+}
+
+export interface LifePathBundle {
+  yearMin: number;
+  numbers: number[];
+  masterNumbers: number[];
+  /** "Lebenszahl {n}". */
+  numberName: string;
+  colon: string;
+  heading: string;
+  copy: {
+    h1: string;
+    lead: string;
+    form: { day: string; month: string; year: string; submit: string };
+    result: {
+      overline: string;
+      calc: string;
+      day: string;
+      month: string;
+      year: string;
+      sum: string;
+      masterKept: string;
+      master: string;
+      readMore: string;
+      readRoot: string;
+      again: string;
+      birthCard: string;
+    };
+    howTitle: string;
+    how: string[];
+    example: string;
+    methodTitle: string;
+    method: string;
+    overviewTitle: string;
+    numbersTitle: string;
+    numbersIntro: string;
+    mastersTitle: string;
+    mastersIntro: string;
+    labels: { essence: string; strengths: string; shadows: string; love: string; work: string; question: string; master: string; root: string };
+    difference: { title: string; paragraphs: string[] };
+    limits: { title: string; paragraphs: string[] };
+    tarot: { title: string; text: string; birthCard: string; yearCard: string };
+    faqTitle: string;
+    faq: { question: string; answer: string }[];
+  };
+  texts: {
+    number: number;
+    name: string;
+    keywords: string[];
+    essence: string;
+    strengths: string;
+    shadows: string;
+    love: string;
+    work: string;
+    question: string;
+  }[];
+}
+
+export interface RauhnaechteBundle {
+  season: number;
+  seasonLabel: string;
+  title: string;
+  lead: string;
+  nights: { night: number; label: string; start: string; month: string; question: string }[];
+  /** "{month}", "{n}", "{date}" are placeholders. */
+  copy: { standsFor: string; night: string; draw: string; reset: string };
+  counts: { label: string; first: string; last: string; firstEvening: string; nights: number; note: string }[];
+  guide: {
+    start: { title: string; lead: string; firstEvening: string; nights: string; from: string; to: string; paragraphs: string[] };
+    wishes: {
+      title: string;
+      lead: string;
+      needTitle: string;
+      need: string[];
+      stepsTitle: string;
+      steps: string[];
+      troubleTitle: string;
+      trouble: string[];
+      honestTitle: string;
+      honest: string;
+      printTitle: string;
+      printIntro: string;
+      sheetTitle: string;
+      sheetNote: string;
+    };
+    switzerland: { title: string; paragraphs: string[] };
+    faqTitle: string;
+    faq: { question: string; answer: string }[];
+    newYear: { title: string; text: string; link: string };
+  };
+  explainer: AppBlock[];
 }
 
 export type LexiconBlock =
-  | { type: 'heading'; level: number; text: string }
-  | { type: 'paragraph'; text: string }
-  | { type: 'list'; ordered: boolean; items: string[] };
+  { type: 'heading'; level: number; text: string } | { type: 'paragraph'; text: string } | { type: 'list'; ordered: boolean; items: string[] };
 
 export interface LexiconEntry {
   version: string;

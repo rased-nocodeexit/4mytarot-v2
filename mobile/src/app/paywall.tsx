@@ -1,11 +1,9 @@
-import { Ionicons } from '@expo/vector-icons';
-import { router, Stack, useLocalSearchParams } from 'expo-router';
-import * as WebBrowser from 'expo-web-browser';
+import { LinearGradient } from 'expo-linear-gradient';
+import { router, Stack, useLocalSearchParams, type Href } from 'expo-router';
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Linking, Platform, Pressable, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, View } from 'react-native';
 
 import { PURCHASES_ENABLED } from '@/config';
-import { legalUrl } from '@/i18n/links';
 import type { StringKey } from '@/i18n/types';
 import { spreadAccess } from '@/lib/access';
 import { haptics } from '@/lib/haptics';
@@ -14,12 +12,18 @@ import { waitForPremium, type Plan, type PlanPeriod } from '@/purchases/plans';
 import { useAuth } from '@/state/auth';
 import { useContent } from '@/state/content';
 import { useSettings } from '@/state/settings';
-import { Button } from '@/ui/Button';
+import { Badge } from '@/ui/Badge';
+import { Button, IconButton } from '@/ui/Button';
+import { Icon, type IconName } from '@/ui/Icon';
+import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
-import { MAX_WIDTH, Screen } from '@/ui/Screen';
+import { Screen } from '@/ui/Screen';
+import { SkeletonList } from '@/ui/states';
+import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
-import { colors, HIT, radius, space } from '@/ui/theme';
+import { makeStyles, useTheme } from '@/ui/ThemeProvider';
+import { HIT, radius, space } from '@/ui/theme';
 
 type Phase =
   | { step: 'loading' }
@@ -38,8 +42,9 @@ const STORE: StringKey = Platform.OS === 'android' ? 'paywall.storeAndroid' : 'p
  * checkout. Premium belongs to the account, so signing in comes first.
  */
 export default function Paywall() {
+  const styles = useStyles();
   const { spread: spreadId } = useLocalSearchParams<{ spread?: string }>();
-  const { lang, t } = useSettings();
+  const { t } = useSettings();
   const { status, entitlements, refreshMe } = useAuth();
   const { content, spread: findSpread } = useContent();
   const target = spreadId ? findSpread(spreadId) : undefined;
@@ -124,7 +129,7 @@ export default function Paywall() {
     }
   };
 
-  const open = (url: string) => WebBrowser.openBrowserAsync(url).catch(() => Linking.openURL(url));
+  const openLegal = (page: 'terms' | 'privacy') => router.push(`/legal/${page}` as Href);
   const done = () => {
     if (target) router.replace({ pathname: '/draw/[spread]', params: { spread: target.id } });
     else router.back();
@@ -132,36 +137,49 @@ export default function Paywall() {
 
   const plans = phase.step === 'plans' ? phase.plans : [];
   const chosen = plans.find((p) => p.id === selected) ?? null;
+  const benefits: [IconName, string][] = [
+    ['layers-outline', t('paywall.benefitSpreads', { names: premiumNames })],
+    ['sunny-outline', t('forYou.paywall.personal')],
+    ['calendar-outline', t('forYou.paywall.monthly')],
+    ['sparkles-outline', t('forYou.paywall.results')],
+    ['globe-outline', t('paywall.benefitWebsite')],
+    ['refresh-circle-outline', t('paywall.benefitCancel', { store })],
+  ];
 
   return (
     <Screen>
       <Stack.Screen options={{ headerShown: false }} />
       {/* A modal with its own top bar: always a visible way out, no purchase needed to leave. */}
       <View style={styles.topBar}>
-        <AppText variant="eyebrow" accessibilityRole="header">
-          {t('paywall.title')}
-        </AppText>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={t('common.close')}
-          hitSlop={8}
-          onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
-          style={({ pressed }) => [styles.close, pressed && styles.pressed]}
-        >
-          <Ionicons name="close" size={26} color={colors.accent} />
-        </Pressable>
+        <Badge label={t('forYou.paywall.badge')} tone="premium" icon="diamond" />
+        <IconButton icon="close" tone="soft" label={t('common.close')} onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
       </View>
 
-      <View style={styles.head}>
-        <AppText variant="display">{t('paywall.headline')}</AppText>
-        <AppText muted>{t('paywall.intro')}</AppText>
-      </View>
+      <Appear>
+        <Hero />
+      </Appear>
 
-      <Panel>
-        <Benefit text={t('paywall.benefitSpreads', { names: premiumNames })} />
-        <Benefit text={t('paywall.benefitWebsite')} />
-        <Benefit text={t('paywall.benefitCancel', { store })} />
-      </Panel>
+      <Appear index={1}>
+        <View style={styles.head}>
+          <AppText variant="eyebrow" center accessibilityRole="header">
+            {t('paywall.title')}
+          </AppText>
+          <AppText variant="display" center>
+            {t('paywall.headline')}
+          </AppText>
+          <AppText muted center>
+            {t('paywall.intro')}
+          </AppText>
+        </View>
+      </Appear>
+
+      <Appear index={2}>
+        <Panel tone="feature">
+          {benefits.map(([icon, text]) => (
+            <Benefit key={icon} icon={icon} text={text} />
+          ))}
+        </Panel>
+      </Appear>
 
       {target?.subscriptionOnly ? <Notice text={t('paywall.needsSubscription', { name: target.name })} /> : null}
 
@@ -171,7 +189,7 @@ export default function Paywall() {
         <Panel tone="accent">
           <AppText variant="bodyStrong">{t('paywall.signInTitle')}</AppText>
           <AppText variant="small">{t('paywall.signInText')}</AppText>
-          <Button label={t('settings.signInPrompt')} onPress={() => router.push('/account')} />
+          <Button icon="person-circle-outline" label={t('settings.signInPrompt')} onPress={() => router.push('/account')} />
         </Panel>
       ) : phase.step === 'active' || alreadyOpen ? (
         <>
@@ -186,11 +204,11 @@ export default function Paywall() {
           <Button label={t('paywall.checkAgain')} onPress={activate} />
         </>
       ) : phase.step === 'loading' ? (
-        <AppText muted>{t('common.loading')}</AppText>
+        <SkeletonList count={2} lines={1} />
       ) : phase.step === 'error' ? (
         <>
           <Notice tone="error" text={t('paywall.loadError')} />
-          <Button kind="secondary" label={t('common.retry')} onPress={loadPlans} />
+          <Button kind="secondary" icon="refresh" label={t('common.retry')} onPress={loadPlans} />
         </>
       ) : plans.length === 0 ? (
         <Notice text={t('paywall.unavailable')} />
@@ -205,6 +223,7 @@ export default function Paywall() {
             ))}
           </View>
           <Button
+            icon="diamond-outline"
             label={chosen?.intro?.free ? t('paywall.startTrial') : t('paywall.subscribe')}
             busy={busy === 'buy'}
             disabled={!chosen || busy !== null}
@@ -222,12 +241,12 @@ export default function Paywall() {
       )}
 
       <View style={styles.links}>
-        <Pressable accessibilityRole="link" onPress={() => open(legalUrl(lang, 'terms'))} hitSlop={8} style={styles.link}>
+        <Pressable accessibilityRole="link" onPress={() => openLegal('terms')} hitSlop={8} style={styles.link}>
           <AppText variant="small" style={styles.linkText}>
             {t('settings.terms')}
           </AppText>
         </Pressable>
-        <Pressable accessibilityRole="link" onPress={() => open(legalUrl(lang, 'privacy'))} hitSlop={8} style={styles.link}>
+        <Pressable accessibilityRole="link" onPress={() => openLegal('privacy')} hitSlop={8} style={styles.link}>
           <AppText variant="small" style={styles.linkText}>
             {t('settings.privacy')}
           </AppText>
@@ -240,10 +259,32 @@ export default function Paywall() {
   );
 }
 
-function Benefit({ text }: { text: string }) {
+/** Three face-down cards fanned over a gold glow: the brand's ritual, no promise in pictures. */
+function Hero() {
+  const styles = useStyles();
+  const { colors } = useTheme();
+  return (
+    <View style={styles.hero} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+      <LinearGradient colors={[colors.accentSoft, 'transparent']} style={styles.glow} start={{ x: 0.5, y: 0 }} end={{ x: 0.5, y: 1 }} />
+      {[-14, 0, 14].map((deg, i) => (
+        <View key={deg} style={[styles.heroCard, { transform: [{ translateX: (i - 1) * 46 }, { translateY: i === 1 ? -8 : 6 }, { rotate: `${deg}deg` }], zIndex: i === 1 ? 2 : 1 }]}>
+          <CardImage cardKey={null} width={86} />
+        </View>
+      ))}
+      <View style={styles.diamond}>
+        <Icon name="diamond" size={22} color={colors.accentInk} />
+      </View>
+    </View>
+  );
+}
+
+function Benefit({ icon, text }: { icon: IconName; text: string }) {
+  const styles = useStyles();
   return (
     <View style={styles.benefit}>
-      <Ionicons name="sparkles-outline" size={18} color={colors.accent} accessibilityElementsHidden importantForAccessibility="no" />
+      <View style={styles.benefitIcon}>
+        <Icon name={icon} size={17} />
+      </View>
       <AppText style={styles.benefitText}>{text}</AppText>
     </View>
   );
@@ -276,6 +317,8 @@ const LENGTH: Record<PlanPeriod, StringKey> = {
 
 function PlanOption({ plan, selected, onPress }: { plan: Plan; selected: boolean; onPress: () => void }) {
   const { t } = useSettings();
+  const styles = useStyles();
+  const { colors } = useTheme();
   const price = t(PRICE_PER[plan.period], { price: plan.price });
   const length = plan.intro ? `${plan.intro.count > 1 ? `${plan.intro.count} × ` : ''}${t(LENGTH[plan.intro.period])}` : '';
   const intro = plan.intro
@@ -291,28 +334,48 @@ function PlanOption({ plan, selected, onPress }: { plan: Plan; selected: boolean
       accessibilityRole="radio"
       accessibilityState={{ checked: selected }}
       accessibilityLabel={label}
-      onPress={onPress}
+      onPress={() => {
+        haptics.select();
+        onPress();
+      }}
       style={({ pressed }) => [styles.plan, selected && styles.planSelected, pressed && styles.pressed]}
     >
-      <Ionicons name={selected ? 'radio-button-on' : 'radio-button-off'} size={22} color={selected ? colors.accent : colors.inkMuted} />
+      <Icon name={selected ? 'radio-button-on' : 'radio-button-off'} size={22} color={selected ? colors.accent : colors.inkMuted} />
       <View style={styles.planBody}>
-        <AppText variant="bodyStrong">{t(PERIOD_NAME[plan.period])}</AppText>
-        <AppText>{intro ?? price}</AppText>
+        <AppText variant="subheading">{t(PERIOD_NAME[plan.period])}</AppText>
+        <AppText variant="bodyStrong">{intro ?? price}</AppText>
         {plan.pricePerMonth ? (
           <AppText variant="small" muted>
             {t('paywall.equalsMonthly', { price: plan.pricePerMonth })}
           </AppText>
         ) : null}
       </View>
+      {plan.period === 'year' ? <Icon name="star" size={18} /> : null}
     </Pressable>
   );
 }
 
-const styles = StyleSheet.create({
-  head: { gap: space.sm },
+const useStyles = makeStyles((c) => ({
+  head: { gap: space.sm, alignItems: 'center' },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', minHeight: HIT },
-  close: { minWidth: HIT, minHeight: HIT, alignItems: 'center', justifyContent: 'center', marginRight: -space.sm },
+  hero: { height: 190, alignItems: 'center', justifyContent: 'center' },
+  glow: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, borderRadius: radius.sheet },
+  heroCard: { position: 'absolute' },
+  diamond: {
+    position: 'absolute',
+    bottom: 8,
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: c.accent,
+    alignItems: 'center',
+    justifyContent: 'center',
+    zIndex: 3,
+    borderWidth: 3,
+    borderColor: c.surface,
+  },
   benefit: { flexDirection: 'row', gap: space.md, alignItems: 'flex-start' },
+  benefitIcon: { width: 30, height: 30, borderRadius: 10, backgroundColor: c.accentSoft, alignItems: 'center', justifyContent: 'center' },
   benefitText: { flex: 1 },
   plans: { gap: space.md },
   plan: {
@@ -323,15 +386,14 @@ const styles = StyleSheet.create({
     padding: space.lg,
     borderRadius: radius.card,
     borderWidth: 1,
-    borderColor: colors.line,
-    backgroundColor: colors.surfaceRaised,
+    borderColor: c.line,
+    backgroundColor: c.surfaceRaised,
     width: '100%',
-    maxWidth: MAX_WIDTH,
   },
-  planSelected: { borderColor: colors.accent, backgroundColor: colors.accentSoft },
+  planSelected: { borderColor: c.accent, borderWidth: 2, backgroundColor: c.accentSoft },
   planBody: { flex: 1, gap: 2 },
   pressed: { opacity: 0.85 },
   links: { flexDirection: 'row', justifyContent: 'center', gap: space.xl },
   link: { minHeight: HIT, justifyContent: 'center' },
-  linkText: { color: colors.link, textDecorationLine: 'underline' },
-});
+  linkText: { color: c.link, textDecorationLine: 'underline' },
+}));

@@ -4,16 +4,19 @@
  * advertising-disclaimer,affiliate-terms}/page.tsx): the CMS text when an admin published one
  * after LEGAL_TEXTS_MODIFIED (affiliate terms: any CMS text), else the texts in the code
  * (translation tables + src/features/legal/privacy), in the same sections and order as the pages.
+ * `delete-account` is the account deletion page (src/app/[lang]/(site)/delete-account), from
+ * ACCOUNT_DELETION; its placeholders are filled with the website labels as plain text.
  *
  * Pure: the caller passes the translator and the CMS HTML (null when none counts).
  */
+import { ACCOUNT_DELETION, PRIVACY_EMAIL } from '@/features/legal/accountDeletion'
 import { codeTextsAsOf, asOfLine } from '@/features/legal/toc'
 import { PRIVACY_EXTRA } from '@/features/legal/privacy'
 import type { Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { appLink, htmlAppBlocks, type AppBlock, type AppLink, type LinkContext } from './blocks'
 
-export const LEGAL_PAGES = ['privacy', 'terms', 'imprint', 'disclaimer', 'ads-disclaimer', 'affiliate-terms'] as const
+export const LEGAL_PAGES = ['privacy', 'terms', 'imprint', 'disclaimer', 'ads-disclaimer', 'affiliate-terms', 'delete-account'] as const
 export type LegalPage = (typeof LEGAL_PAGES)[number]
 export const isLegalPage = (value: string): value is LegalPage => (LEGAL_PAGES as readonly string[]).includes(value)
 
@@ -25,6 +28,8 @@ export const LEGAL_CMS_KEYS: Record<LegalPage, string | null> = {
   disclaimer: 'disclaimer',
   'ads-disclaimer': null,
   'affiliate-terms': 'affiliate-terms',
+  // Copy in the code only (src/features/legal/accountDeletion.ts), never from the CMS.
+  'delete-account': null,
 }
 
 export interface LegalSection {
@@ -168,6 +173,56 @@ function affiliateTerms(lang: Locale, t: T, ctx: LinkContext): LegalSection[] {
   ]
 }
 
+/** Fills "{name}" placeholders with plain text; `links` collects a link for each filled token that has one. */
+function fillTokens(text: string, tokens: Record<string, { text: string; link?: AppLink }>): { text: string; links: AppLink[] } {
+  const links: AppLink[] = []
+  const out = text.replace(/\{(\w+)\}/g, (match, name: string) => {
+    const token = tokens[name]
+    if (!token) return match
+    if (token.link) links.push(token.link)
+    return token.text
+  })
+  return { text: out, links }
+}
+
+/** The account deletion page: in the app, on the website, by e-mail; what is deleted, kept; subscriptions. */
+function accountDeletion(lang: Locale, t: T, ctx: LinkContext): LegalSection[] {
+  const c = ACCOUNT_DELETION[lang]
+  const ol = (items: readonly string[], links?: AppLink[]): AppBlock =>
+    links?.length ? { type: 'list', ordered: true, items: [...items], links } : { type: 'list', ordered: true, items: [...items] }
+  const webTokens = {
+    profile: { text: c.web.profileLink, link: appLink(c.web.profileLink, href(lang, { key: 'profile' }), ctx) },
+    dangerZone: { text: t('dashboard.dangerZone') },
+    deleteButton: { text: t('dashboard.deleteAccount') },
+    confirmButton: { text: t('dashboard.confirmDelete') },
+  }
+  const web = c.web.steps.map((step) => fillTokens(step, webTokens))
+  const email = fillTokens(c.email.text, {
+    email: { text: PRIVACY_EMAIL, link: { text: PRIVACY_EMAIL, url: `mailto:${PRIVACY_EMAIL}?subject=${encodeURIComponent(c.email.subject)}`, app: null } },
+  })
+  const privacyNote = fillTokens(c.privacy, { privacy: { text: c.privacyLink, link: appLink(c.privacyLink, href(lang, { key: 'privacy' }), ctx) } })
+  return [
+    { id: 'delete-app', title: c.app.title, blocks: [ol(c.app.steps), p(c.app.noPassword)] },
+    { id: 'delete-web', title: c.web.title, blocks: [ol(web.map((w) => w.text), web.flatMap((w) => w.links))] },
+    { id: 'delete-email', title: c.email.title, blocks: [p(email.text, email.links)] },
+    { id: 'delete-deleted', title: c.deleted.title, blocks: [p(c.deleted.intro), ul(c.deleted.items)] },
+    { id: 'delete-kept', title: c.kept.title, blocks: [ul(c.kept.items)] },
+    {
+      id: 'delete-subscriptions',
+      title: c.subscriptions.title,
+      blocks: [
+        p(c.subscriptions.web),
+        p(c.subscriptions.store),
+        defs([
+          { name: c.subscriptions.ios.label, text: c.subscriptions.ios.path },
+          { name: c.subscriptions.android.label, text: c.subscriptions.android.path },
+        ]),
+      ],
+    },
+    { id: 'delete-privacy', title: null, blocks: [p(privacyNote.text, privacyNote.links)] },
+  ]
+}
+
 /** Sections of CMS HTML: split at its h2 headings (the website builds its table of contents the same way). */
 export function cmsSections(html: string, ctx: LinkContext = {}): LegalSection[] {
   const sections: LegalSection[] = []
@@ -190,6 +245,7 @@ export function buildLegalDoc(lang: Locale, page: LegalPage, t: T, cms: string |
     disclaimer: { title: t('legal.disclaimer.title'), intro: null },
     'ads-disclaimer': { title: t('adsDisclaimer.title'), intro: t('adsDisclaimer.subtitle') },
     'affiliate-terms': { title: t('legal.affiliateTerms.title'), intro: null },
+    'delete-account': { title: ACCOUNT_DELETION[lang].title, intro: ACCOUNT_DELETION[lang].intro },
   }[page]
   const codeAsOf = page === 'affiliate-terms' ? t('legal.affiliateTerms.version') : codeTextsAsOf(lang, t('common.asOf'))
   if (cms && LEGAL_CMS_KEYS[page]) {
@@ -207,6 +263,8 @@ export function buildLegalDoc(lang: Locale, page: LegalPage, t: T, cms: string |
             ? disclaimer(t)
             : page === 'ads-disclaimer'
               ? adsDisclaimer(t)
-              : affiliateTerms(lang, t, ctx)
+              : page === 'delete-account'
+                ? accountDeletion(lang, t, ctx)
+                : affiliateTerms(lang, t, ctx)
   return { lang, page, ...head, asOf: codeAsOf, source: 'code', sections }
 }

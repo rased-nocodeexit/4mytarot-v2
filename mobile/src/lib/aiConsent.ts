@@ -40,9 +40,12 @@ export function parseAiConsent(raw: string | null | undefined): AiConsentState {
 
 /**
  * What tapping "Get personal interpretation" does: send the reading only with consent,
- * otherwise show the notice first (also after a withdrawal: the user asked again).
+ * otherwise show the notice first (also after a withdrawal: the user asked again). Signed out,
+ * the interpretation is available too (POST /api/app/v1/reading/interpretation, bearer
+ * optional) and the decision is kept for the device (AiConsentProvider). `agreedHere`: this
+ * screen already has the user's agreement. `signedIn` is kept for callers; the rule is the same.
  */
-export function interpretationGate(signedIn: boolean, consent: AiConsentState): 'signIn' | 'request' | 'ask' {
-  if (!signedIn) return 'signIn';
+export function interpretationGate(signedIn: boolean, consent: AiConsentState, agreedHere = false): 'request' | 'ask' {
+  if (agreedHere) return 'request';
   return consent === 'granted' ? 'request' : 'ask';
 }

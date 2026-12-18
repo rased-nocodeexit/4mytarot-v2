@@ -1,15 +1,29 @@
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 
 import { haptics } from '@/lib/haptics';
 import { useContent } from '@/state/content';
 import { useT } from '@/state/settings';
 import { FlipCard } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
+import { makeStyles } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
 
 /** A drawn tool card: face down until tapped (the ritual of the spreads), then its name. */
-export function ToolCard({ cardId, revealed, onReveal, width, caption }: { cardId: number; revealed: boolean; onReveal: () => void; width: number; caption?: string }) {
+export function ToolCard({
+  cardId,
+  revealed,
+  onReveal,
+  width,
+  caption,
+}: {
+  cardId: number;
+  revealed: boolean;
+  onReveal: () => void;
+  width: number;
+  caption?: string;
+}) {
   const t = useT();
+  const styles = useStyles();
   const { card } = useContent();
   const info = card(cardId);
   if (!info) return null;
@@ -42,6 +56,6 @@ export function ToolCard({ cardId, revealed, onReveal, width, caption }: { cardI
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles(() => ({
   slot: { alignItems: 'center', gap: space.xs },
-});
+}));

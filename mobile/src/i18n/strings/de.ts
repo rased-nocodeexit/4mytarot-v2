@@ -1,4 +1,5 @@
 import type { Strings } from '../types';
+import { featureStrings } from './features';
 
 export const de: Strings = {
   common: {
@@ -24,6 +25,7 @@ export const de: Strings = {
     maybe: 'Vielleicht',
   },
   tabs: {
+    forYou: 'Für dich',
     explore: 'Entdecken',
     today: 'Heute',
     draw: 'Legen',
@@ -597,4 +599,5 @@ export const de: Strings = {
     addSign: 'Gib dein Geburtsdatum ein für dein Tageshoroskop.',
     moreAstro: 'Mehr unter Entdecken',
   },
+  ...featureStrings('de'),
 };

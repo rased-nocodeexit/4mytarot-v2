@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 
 import { useTools } from '@/content/tools';
 import { DateFields, numbersOf, partsOf, type DateParts } from '@/features/DateFields';
@@ -9,17 +9,20 @@ import { useBirth } from '@/state/birth';
 import { useContent } from '@/state/content';
 import { useT } from '@/state/settings';
 import { Button } from '@/ui/Button';
+import { Appear } from '@/ui/motion';
 import { Chip } from '@/ui/Chip';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
 import { AppText } from '@/ui/Text';
-import { space } from '@/ui/theme';
+import { makeStyles } from '@/ui/ThemeProvider';
+import { fonts, space } from '@/ui/theme';
 
 const fill = (s: string, values: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (m, k: string) => (k in values ? String(values[k]) : m));
 
 /** Tarot Year Card: birthday + a year → the card of that year, and the year's own card. Offline. */
 export default function YearCardScreen() {
   const t = useT();
+  const styles = useStyles();
   const tools = useTools();
   const { card } = useContent();
   const { birth } = useBirth();
@@ -50,20 +53,22 @@ export default function YearCardScreen() {
             </AppText>
             <View style={styles.chips}>
               {[thisYear - 1, thisYear, thisYear + 1, thisYear + 2].map((y) => (
-                <Chip key={y} label={String(y)} selected={y === year} onPress={() => setYear(y)} />
+                <Chip key={y} small label={String(y)} selected={y === year} onPress={() => setYear(y)} />
               ))}
             </View>
           </View>
-          <Button label={copy.form.submit} onPress={calculate} />
+          <Button icon="sparkles" label={copy.form.submit} onPress={calculate} />
         </>
       ) : (
         <>
-          <MajorCard tone="accent" label={fill(copy.result, { year: result.year })} cardId={result.id} text={tools.yearCard.cards[result.id]?.theme ?? ''} />
+          <Appear>
+            <MajorCard tone="feature" label={fill(copy.result, { year: result.year })} cardId={result.id} text={tools.yearCard.cards[result.id]?.theme ?? ''} />
+          </Appear>
           <Panel>
             <AppText variant="eyebrow">{tools.birthCard.copy.result.calc}</AppText>
             <AppText>{result.steps}</AppText>
           </Panel>
-          <Button kind="secondary" label={copy.again} onPress={() => setResult(null)} />
+          <Button kind="secondary" icon="refresh" label={copy.again} onPress={() => setResult(null)} />
         </>
       )}
       <Panel>
@@ -72,7 +77,7 @@ export default function YearCardScreen() {
         </AppText>
         <AppText variant="small">{fill(copy.universalText, { year: result?.year ?? year, card: card(universal)?.name ?? '' })}</AppText>
       </Panel>
-      <Panel>
+      <Panel tone="sunken">
         <AppText variant="eyebrow">{t('tools.howTitle')}</AppText>
         <View style={styles.how}>
           {copy.how.map((h, i) => (
@@ -86,9 +91,9 @@ export default function YearCardScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles(() => ({
   block: { gap: space.sm },
-  label: { fontWeight: '500' },
+  label: { fontFamily: fonts.bodyMedium },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   how: { gap: space.sm },
-});
+}));

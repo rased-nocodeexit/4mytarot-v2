@@ -1,6 +1,8 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 
+import { AuthHero } from '@/features/auth/AuthHero';
+
 import { isApiError, type ApiErrorCode } from '@/api';
 import { useAuth } from '@/state/auth';
 import { useT } from '@/state/settings';
@@ -8,6 +10,7 @@ import { Button } from '@/ui/Button';
 import { Field } from '@/ui/Field';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
+import { haptics } from '@/lib/haptics';
 import { Screen } from '@/ui/Screen';
 import { AppText } from '@/ui/Text';
 
@@ -29,6 +32,7 @@ export default function DeleteAccount() {
   if (done) {
     return (
       <Screen underHeader>
+        <AuthHero icon="checkmark-circle-outline" />
         <Notice tone="success" text={done.store ? t('account.storeSubscription', { store: STORE_NAMES[done.store] }) : t('account.deleted')} />
         <Button label={t('common.close')} onPress={() => router.dismissAll()} />
       </Screen>
@@ -50,6 +54,7 @@ export default function DeleteAccount() {
     setError(null);
     try {
       const store = await deleteAccount(needsPassword ? password : undefined);
+      haptics.success();
       setDone({ store });
     } catch (e) {
       setConfirming(false);
@@ -61,7 +66,7 @@ export default function DeleteAccount() {
 
   return (
     <Screen underHeader>
-      <AppText>{t('account.deleteText')}</AppText>
+      <AuthHero icon="trash-outline" text={t('account.deleteText')} />
       {/* Before deleting (Apple): billing of a store subscription goes on until it is cancelled in the store. */}
       {entitlements?.subscription && <Notice text={t('account.deleteStoreNote')} />}
       {needsPassword && (

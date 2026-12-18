@@ -24,7 +24,7 @@ WHAT THE APP IS
 DEMO ACCOUNTS
 Premium (already unlocked): DEMO_EMAIL / DEMO_PASSWORD
 Free (to test the purchase): DEMO_FREE_EMAIL / DEMO_FREE_PASSWORD
-Sign in: Settings tab > Account > Sign in. Most features also work without an account.
+Sign in: tap the round account button at the top right of any tab > Sign in. Most features also work without an account.
 
 NATIVE FEATURES BEYOND OUR WEBSITE (4.2, 4.3(b))
 The app is not a wrapper of 4mytarot.com; it is built in React Native and adds:
@@ -77,7 +77,7 @@ Select **All or some functionality in my app is restricted**, then add instructi
 Add a second instruction **Demo account (free)** with `DEMO_FREE_EMAIL` / `DEMO_FREE_PASSWORD` if you created one.
 
 ```text
-Open the Settings tab > Account > Sign in, and sign in with the email and password above (no 2-step verification, no code needed). The account is 18+ confirmed and has Premium, so all spreads are unlocked. Without signing in, the daily card, the free spreads, the journal on the device and the reminder work too. Premium is sold only through Google Play Billing (subscriptions premium_monthly and premium_yearly); Settings > Account > Delete account deletes the account in the app. Web deletion page: https://4mytarot.com/en/delete-account/
+Tap the round account button at the top right of any tab (Settings) > Sign in, and sign in with the email and password above (no 2-step verification, no code needed). The account is 18+ confirmed and has Premium, so all spreads are unlocked. Without signing in, the daily card, the free spreads, the journal on the device and the reminder work too. Premium is sold only through Google Play Billing (subscriptions premium_monthly and premium_yearly); Account button (Settings) > Account > Delete account deletes the account in the app. Web deletion page: https://4mytarot.com/en/delete-account/
 ```
 
 Characters: 540

@@ -1,4 +1,5 @@
 import type { Strings } from '../types';
+import { featureStrings } from './features';
 
 export const tr: Strings = {
   common: {
@@ -24,6 +25,7 @@ export const tr: Strings = {
     maybe: 'Belki',
   },
   tabs: {
+    forYou: 'Sana özel',
     explore: 'Keşfet',
     today: 'Bugün',
     draw: 'Kart çek',
@@ -597,4 +599,5 @@ export const tr: Strings = {
     addSign: 'Günlük burç yorumun için doğum tarihini gir.',
     moreAstro: "Daha fazlası Keşfet'te",
   },
+  ...featureStrings('tr'),
 };

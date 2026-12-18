@@ -1,62 +1,119 @@
-import { router } from 'expo-router';
+import { router, type Href } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { ScrollView, View } from 'react-native';
 
-import { PURCHASES_ENABLED } from '@/config';
+import { useTools } from '@/content/tools';
+import { useReadingContent } from '@/features/reading/content';
+import { rauhnaechteInSeason } from '@/features/reading/logic';
+import { SpreadBoard } from '@/features/reading/SpreadBoard';
 import { SpreadRow } from '@/features/SpreadRow';
+import { TabHeader } from '@/features/TabHeader';
 import type { StringKey } from '@/i18n/types';
 import { spreadAccess } from '@/lib/access';
 import { useAuth } from '@/state/auth';
 import { useContent } from '@/state/content';
-import { useT } from '@/state/settings';
-import { Chip } from '@/ui/Chip';
-import { NavRow } from '@/ui/NavRow';
+import { useSettings } from '@/state/settings';
+import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { Chip } from '@/ui/Chip';
+import { Icon } from '@/ui/Icon';
+import { Appear } from '@/ui/motion';
+import { NavRow, RowGroup } from '@/ui/NavRow';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
+import { SectionHeader } from '@/ui/SectionHeader';
+import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
+import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
 
 const CATEGORY_ORDER = ['love', 'career', 'decision', 'personal', 'spiritual', 'annual'];
 
 /**
- * Draw: the quick card tools (yes/no, love tarot) and all spreads with a category filter. Premium spreads open for accounts with premium (from the
- * website or a store); otherwise they show what Premium is and lead to the paywall, or, while
- * in-app purchases are off, the "coming soon in the app" note.
+ * Draw: start a reading (the website's reading tool), quick answers, the New Year spread (and the
+ * Rauhnächte in season) and every spread with its page.
  */
 export default function Draw() {
-  const t = useT();
+  const { lang, t } = useSettings();
+  const styles = useStyles();
   const { content } = useContent();
+  const { spreadsCopy, newYear } = useReadingContent();
+  const tools = useTools();
   const { entitlements } = useAuth();
+  const { tablet } = useLayout();
   const [category, setCategory] = useState<string | null>(null);
-  const [openLocked, setOpenLocked] = useState<string | null>(null);
 
   const categories = useMemo(() => {
     const present = new Set(content.spreads.flatMap((s) => s.categories));
     return CATEGORY_ORDER.filter((c) => present.has(c));
   }, [content.spreads]);
-
   const list = category ? content.spreads.filter((s) => s.categories.includes(category)) : content.spreads;
+  const rauh = rauhnaechteInSeason(lang) ? tools.rauhnaechte : undefined;
 
   return (
-    <Screen>
-      <View style={styles.head}>
-        <AppText variant="display">{t('draw.title')}</AppText>
-        <AppText muted>{t('draw.intro')}</AppText>
-      </View>
+    <Screen wide>
+      <TabHeader eyebrow={t('readingFlow.hub.eyebrow')} title={t('draw.title')} />
 
-      <View style={styles.item}>
-        <NavRow icon="help-circle-outline" title={t('explore.yesNo')} text={t('explore.yesNoText')} onPress={() => router.push('/tools/yes-no')} />
-        <NavRow icon="heart-outline" title={t('explore.love')} text={t('explore.loveText')} onPress={() => router.push('/tools/love')} />
-      </View>
+      <Appear>
+        <Panel tone="feature" elevated style={styles.hero}>
+          <View style={styles.fan} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+            <CardImage cardKey={null} width={54} style={styles.fanLeft} />
+            <CardImage cardKey={null} width={54} style={styles.fanRight} />
+            <CardImage cardKey={null} width={58} style={styles.fanMid} />
+          </View>
+          <AppText variant="title">{spreadsCopy.page.ctaTitle}</AppText>
+          <AppText muted>{t('readingFlow.hub.startText')}</AppText>
+          <Button icon="sparkles" label={t('readingFlow.start')} onPress={() => router.push('/reading/new')} />
+        </Panel>
+      </Appear>
 
-      <AppText variant="eyebrow" accessibilityRole="header">
-        {t('spreads.title')}
-      </AppText>
-      <AppText variant="small" muted>
-        {t('spreads.intro')}
-      </AppText>
+      <Appear index={1}>
+        <SectionHeader title={t('readingFlow.hub.quick')} />
+      </Appear>
+      <Appear index={2}>
+        <RowGroup>
+          <NavRow grouped icon="help-circle-outline" title={t('explore.yesNo')} text={t('explore.yesNoText')} onPress={() => router.push('/tools/yes-no')} />
+          <NavRow grouped icon="heart-outline" title={t('explore.love')} text={t('explore.loveText')} onPress={() => router.push('/tools/love')} />
+        </RowGroup>
+      </Appear>
 
+      {rauh ? (
+        <Appear index={3}>
+          <Panel tone="accent" onPress={() => router.push('/rauhnaechte' as Href)} accessibilityLabel={`${rauh.title}. ${rauh.lead}`}>
+            <View style={styles.row}>
+              <Icon name="snow-outline" size={22} />
+              <Badge label={t('readingFlow.hub.seasonEyebrow')} tone="new" />
+            </View>
+            <AppText variant="heading">{rauh.title}</AppText>
+            <AppText variant="small" muted numberOfLines={3}>
+              {rauh.lead}
+            </AppText>
+          </Panel>
+        </Appear>
+      ) : null}
+
+      <Appear index={4}>
+        <Panel onPress={() => router.push('/new-year' as Href)} accessibilityLabel={`${newYear.name}. ${newYear.summary}`}>
+          <View style={styles.newYear}>
+            <View style={styles.flex}>
+              <AppText variant="eyebrow">{t('readingFlow.hub.newYearEyebrow')}</AppText>
+              <AppText variant="heading">{newYear.name}</AppText>
+              <AppText variant="small" muted numberOfLines={3}>
+                {newYear.summary}
+              </AppText>
+              <View style={styles.row}>
+                <Badge label={t('common.free')} />
+                <AppText variant="caption">{newYear.cardsLabel}</AppText>
+              </View>
+            </View>
+            <View importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+              <SpreadBoard diagram={newYear.diagram} width={96} label="" />
+            </View>
+          </View>
+        </Panel>
+      </Appear>
+
+      <SectionHeader title={spreadsCopy.hub.title} text={spreadsCopy.hub.intro} />
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.filters} style={styles.filterBar}>
         <Chip label={t('spreads.all')} selected={category === null} onPress={() => setCategory(null)} />
         {categories.map((c) => (
@@ -64,46 +121,57 @@ export default function Draw() {
         ))}
       </ScrollView>
 
-      {list.map((spread) => {
-        const access = spreadAccess(spread, entitlements);
-        return (
-          <View key={spread.id} style={styles.item}>
-            <SpreadRow
-              spread={spread}
-              locked={!access.open}
-              expanded={openLocked === spread.id}
-              onPress={() =>
-                access.open
-                  ? router.push({ pathname: '/draw/[spread]', params: { spread: spread.id } })
-                  : setOpenLocked(openLocked === spread.id ? null : spread.id)
-              }
-            />
-            {openLocked === spread.id && !access.open && (
-              <Panel tone="accent">
-                {PURCHASES_ENABLED ? (
-                  <>
-                    <AppText variant="bodyStrong">{t('spreads.premiumTitle')}</AppText>
-                    <AppText variant="small">{access.needs === 'subscription' ? t('spreads.subscriptionText') : t('spreads.premiumText')}</AppText>
-                    <Button label={t('spreads.unlockButton')} onPress={() => router.push({ pathname: '/paywall', params: { spread: spread.id } })} />
-                  </>
-                ) : (
-                  <>
-                    <AppText variant="bodyStrong">{t('spreads.lockedTitle')}</AppText>
-                    <AppText variant="small">{t('spreads.lockedText')}</AppText>
-                  </>
-                )}
-              </Panel>
-            )}
-          </View>
-        );
-      })}
+      <View style={[styles.grid, tablet && styles.gridWide]}>
+        {list.map((spread, i) => {
+          const access = spreadAccess(spread, entitlements);
+          return (
+            <Appear key={spread.id} index={i} style={tablet ? styles.gridItem : undefined}>
+              <SpreadRow
+                spread={spread}
+                locked={!access.open}
+                badgeLabel={spread.access === 'free' ? spreadsCopy.access.free : spread.subscriptionOnly ? spreadsCopy.access.subscription : spreadsCopy.access.premium}
+                onPress={() => router.push({ pathname: '/spread/[id]', params: { id: spread.id } })}
+              />
+            </Appear>
+          );
+        })}
+      </View>
+
+      {spreadsCopy.hub.choose.length ? (
+        <>
+          <SectionHeader title={spreadsCopy.hub.chooseTitle} />
+          <RowGroup>
+            {spreadsCopy.hub.choose.map((c, i) => {
+              const target = content.spreads.find((s) => s.name === c.spread);
+              return (
+                <NavRow
+                  key={i}
+                  grouped
+                  title={c.spread}
+                  text={c.situation}
+                  onPress={() => (target ? router.push({ pathname: '/spread/[id]', params: { id: target.id } }) : router.push('/reading/new'))}
+                />
+              );
+            })}
+          </RowGroup>
+        </>
+      ) : null}
     </Screen>
   );
 }
 
-const styles = StyleSheet.create({
-  head: { gap: space.sm },
+const useStyles = makeStyles(() => ({
+  hero: { paddingTop: space.xl, gap: space.md },
+  fan: { height: 92, marginBottom: space.xs },
+  fanLeft: { position: 'absolute', left: 0, top: 10, transform: [{ rotate: '-12deg' }] },
+  fanRight: { position: 'absolute', left: 56, top: 10, transform: [{ rotate: '12deg' }] },
+  fanMid: { position: 'absolute', left: 26, top: 0 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  newYear: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
+  flex: { flex: 1, gap: space.xs },
   filterBar: { marginHorizontal: -space.xl, flexGrow: 0 },
   filters: { gap: space.sm, paddingHorizontal: space.xl },
-  item: { gap: space.sm },
-});
+  grid: { gap: space.md },
+  gridWide: { flexDirection: 'row', flexWrap: 'wrap' },
+  gridItem: { flexBasis: '48%', flexGrow: 1 },
+}));

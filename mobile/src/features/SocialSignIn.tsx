@@ -1,7 +1,7 @@
 import * as AppleAuthentication from 'expo-apple-authentication';
 import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 
 import { isApiError, type ApiErrorCode } from '@/api';
 import { APPLE_SIGN_IN_ENABLED, GOOGLE_SIGN_IN_ENABLED } from '@/config';
@@ -10,7 +10,8 @@ import { useT } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { Notice } from '@/ui/Notice';
 import { AppText } from '@/ui/Text';
-import { colors, HIT, space } from '@/ui/theme';
+import { makeStyles, useTheme } from '@/ui/ThemeProvider';
+import { HIT, space } from '@/ui/theme';
 
 /**
  * Sign in with Apple (iOS) and Google (once its client ids exist). Apple is always offered on
@@ -19,6 +20,8 @@ import { colors, HIT, space } from '@/ui/theme';
 export function SocialSignIn() {
   const t = useT();
   const { signInWithApple, signInWithGoogle } = useAuth();
+  const styles = useStyles();
+  const { scheme } = useTheme();
   const [appleAvailable, setAppleAvailable] = useState(false);
   const [error, setError] = useState<ApiErrorCode | null>(null);
   const [busy, setBusy] = useState(false);
@@ -46,13 +49,13 @@ export function SocialSignIn() {
       {appleAvailable && (
         <AppleAuthentication.AppleAuthenticationButton
           buttonType={AppleAuthentication.AppleAuthenticationButtonType.SIGN_IN}
-          buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.WHITE}
+          buttonStyle={scheme === 'dark' ? AppleAuthentication.AppleAuthenticationButtonStyle.WHITE : AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
           cornerRadius={HIT}
           style={styles.apple}
           onPress={() => run(signInWithApple)}
         />
       )}
-      {GOOGLE_SIGN_IN_ENABLED && <Button kind="secondary" label={t('account.google')} busy={busy} onPress={() => run(signInWithGoogle)} />}
+      {GOOGLE_SIGN_IN_ENABLED && <Button kind="secondary" icon="logo-google" label={t('account.google')} busy={busy} onPress={() => run(signInWithGoogle)} />}
       {error && <Notice tone="error" text={t(`errors.${error}`)} />}
       <View style={styles.or}>
         <View style={styles.line} />
@@ -63,9 +66,9 @@ export function SocialSignIn() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   wrap: { gap: space.md },
   apple: { height: HIT + 4, width: '100%' },
   or: { flexDirection: 'row', alignItems: 'center', gap: space.md },
-  line: { flex: 1, height: 1, backgroundColor: colors.line },
-});
+  line: { flex: 1, height: 1, backgroundColor: c.line },
+}));

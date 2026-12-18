@@ -1,8 +1,9 @@
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 
 import { Field } from '@/ui/Field';
 import { AppText } from '@/ui/Text';
-import { colors, fonts, space } from '@/ui/theme';
+import { makeStyles } from '@/ui/ThemeProvider';
+import { fonts, space } from '@/ui/theme';
 
 export interface DateParts {
   day: string;
@@ -44,6 +45,7 @@ export function DateFields({
   withYear?: boolean;
   error?: string | null;
 }) {
+  const styles = useStyles();
   return (
     <View style={styles.wrap} accessibilityRole="none">
       <AppText variant="small" style={styles.label}>
@@ -71,11 +73,11 @@ export function DateFields({
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   wrap: { gap: space.xs + 2 },
-  label: { fontFamily: fonts.bodyMedium, color: colors.ink },
+  label: { fontFamily: fonts.bodyMedium, color: c.ink },
   row: { flexDirection: 'row', gap: space.sm },
   small: { flex: 1 },
   large: { flex: 1.4 },
-  error: { color: colors.danger },
-});
+  error: { color: c.danger },
+}));

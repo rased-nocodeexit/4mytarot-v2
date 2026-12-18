@@ -27,7 +27,8 @@ Expo Go is enough for most screens. Apple / Google sign-in and push need a devel
 ```bash
 npm run typecheck   # tsc --noEmit
 npm run lint        # expo lint
-npm test            # jest-expo: daily card, draw, content, API client, i18n, journal sync, premium rules, paywall
+npm test            # jest-expo: daily card, draw, content, API client, i18n, journal sync, premium rules, paywall,
+                    # reading flow + result gating, For you gating, compatibility, Rauhnaechte, life path, share payloads, library
 npx expo-doctor
 npx expo export --platform android   # / ios / web: bundles without a device
 ```
@@ -143,8 +144,9 @@ client id are set. Apple sign-in is always offered on iOS (rule 4.8).
 
 ## How it is put together
 
-- `src/app/` routes (expo-router): onboarding, tabs (today, draw, explore, journal, settings),
-  `draw/[spread]` (the ritual), `reading/[id]`, `account/*`, `daily-card` (deep link).
+- `src/app/` routes (expo-router): onboarding, tabs (today, draw, foryou, explore, journal),
+  `reading/new` (the reading wizard), `draw/[spread]` (the ritual and result), `reading/[id]`,
+  `settings/*`, `account/*` and the screens listed under milestone 4 below.
 - `src/content/` the card and spread texts. `assets/content/<lang>.json` is the offline
   snapshot written by `npm run app:content` in the repository root (same shape as
   `GET /api/app/v1/content/[lang]`); the app shows it at once and swaps in a newer server copy
@@ -154,15 +156,21 @@ client id are set. Apple sign-in is always offered on iOS (rule 4.8).
   replace those files or that module.
 - `src/api/` typed client (bearer token in expo-secure-store, timeouts, offline detection,
   error codes → `errors.*` texts). Contract: `docs/app/API.md` (server branch).
-- `src/i18n/strings/<lang>.ts` all UI texts; English defines the shape, TypeScript and
-  `i18n.test.ts` enforce completeness and placeholders.
+- `src/i18n/strings/<lang>.ts` the core UI texts, `src/i18n/strings/features/<feature>.ts` the
+  texts of each feature in all six languages (merged as namespaces: `t('forYou.title')`);
+  English defines the shape, TypeScript and `i18n.test.ts` enforce completeness and placeholders.
 - `src/lib/` pure logic: daily card (deterministic per account or install and day), draw
   (Fisher–Yates, 30 % reversed, no duplicates), journal (recurring cards).
 - `src/notifications/` daily reminder: registered with the server when signed in (the server
   pushes at the chosen time), otherwise a local daily notification. Both open the daily card.
-- Design: the website's "Noir & Or" tokens (`src/ui/theme.ts`), Instrument Serif + Geist.
-  Dark only. Reduced motion turns the flip / shuffle animations off; every control has a
-  screen-reader label; text scales with the system font size.
+- Design: the website's "Noir & Or" tokens (`src/ui/theme.ts`), Instrument Serif + Geist, in
+  both of the website's themes: night (default, like the website) and ivory, or "system"
+  (Settings → Appearance). Components read the palette through `useTheme()` / `makeStyles()`
+  (`src/ui/ThemeProvider.tsx`). Shared kit in `src/ui`: Screen (safe areas, pull to refresh,
+  centred column / two columns on tablets), Panel, NavRow/RowGroup, Button/IconButton, Chip,
+  Segmented, Badge, Notice, skeletons, empty and error states with retry, RemoteView, offline
+  banner, score ring/bars, staggered entrances (`Appear`). Reduced motion turns movement off;
+  every control has a screen-reader label; text scales with the system font size (up to 2.2×).
 - `metro.config.js` keeps Metro inside `mobile/` (the website's `node_modules` one level up is
   blocked), so React / React Native always come from `mobile/node_modules`.
 
@@ -173,7 +181,7 @@ client id are set. Apple sign-in is always offered on iOS (rule 4.8).
   an unused single-reading credit from the website; subscription-only spreads (Decision Mirror)
   only with a subscription. A credit is used up by the server once per drawn reading
   (`POST /api/readings/unlock`, a stable key per reading, so a retry never costs a second credit).
-  Entitlements come from `GET /api/me` (cached for offline starts, re-read on the Settings tab).
+  Entitlements come from `GET /api/me` (cached for offline starts, re-read when Settings opens).
 - **Purchases** (`src/purchases/`): RevenueCat, on only with the platform's public SDK key.
   The SDK is configured with our account id (`appUserID` / `Purchases.logIn(user.id)`) and
   reset on sign-out. Paywall (`src/app/paywall.tsx`): store price and period, introductory
@@ -206,10 +214,7 @@ client id are set. Apple sign-in is always offered on iOS (rule 4.8).
 
 ## Astrology, tools, lexicon, insights (milestone 3)
 
-**Navigation (five tabs):** Today · Draw · Explore · Journal · Settings. *Draw* holds the quick
-tools (yes/no, love tarot) and all spreads with the category filter (the former Spreads tab;
-`4mytarot://spreads` opens it). *Explore* gathers the sign, horoscopes, Moon, signs, ascendant,
-the card tools, the lexicon and the insights.
+**Navigation:** see milestone 4 (Settings moved behind the account button; insights are in *For you*).
 
 | Screen | Route / deep link | Data | Offline |
 |---|---|---|---|
@@ -235,8 +240,66 @@ the card tools, the lexicon and the insights.
   advertising, can be turned off), stored per device and account, withdrawable in Settings
   (`src/lib/aiConsent.ts`, `src/features/AiConsentNotice.tsx`).
 
+## Feature parity with the website (milestone 4)
+
+**Navigation (five tabs):** Today · Draw · For you · Explore · Journal. Account and settings open
+from the round account button at the top right of every tab (initials when signed in, a gem for
+premium). Why: the five tabs are the five things people come back for (the day's card, a reading,
+their personal texts, the sky and tools, their journal); settings are rarely used and belong to
+the account, as in most iOS/Android apps. The website's account-deletion page describes this path.
+
+| Tab | What it holds |
+|---|---|
+| Today | the account's daily card (`GET /api/journal/daily-card` `today`: the same card as on the website; device card when signed out or offline), streak badge, share as image, Moon and sign of the day |
+| Draw | "Start your reading" (the wizard), quick answers (yes/no, love), New Year spread, Rauhnächte (German, in season), all spreads by category with their pages |
+| For you | the personal premium texts (`/api/app/v1/personal/*`): morning impulse, daily / weekly / life-area horoscopes, tarot-astro fusion, weekly energy (chart), weekly impulse + archive, monthly message + archive, monthly outlook (heatmap), annual reading (yearly plan), synthesis, new badges; astro profile and insights. Free and signed-out users see each item's real structure and the premium entry |
+| Explore | my sign, horoscopes (with a year picker), astro profile, signs and their essays, moon signs, moon calendar, full moon & retrograde year, ascendant (saved to the profile), compatibility, Chinese horoscope, tarot tools (yes/no, love, birth card, year card, life path, combinations), lexicon, articles |
+| Journal | readings with search and filters by topic and spread, recurring cards, insights |
+
+| Screen | Route | Data |
+|---|---|---|
+| Reading wizard: topic → subtopic → question → sun/moon sign → time perspective → spread | `/reading/new` (`?spread=` preselects) | `content.reading` (bundled + server) |
+| Ritual and result: shuffle, fan, reveal on the spread's own board (diagram geometry: Celtic cross with the crossing card, horseshoe, tree …), every result section; paid sections locked with the website's texts; AI interpretation (also signed out, with consent); save, share image, PDF / print | `/draw/[spread]` | `POST /api/app/v1/reading/result`, `/reading/interpretation`, `POST /api/readings` |
+| Spread page (copy, diagram, positions, example, FAQ) | `/spread/[id]` | `content.spreads[].detail/diagram` |
+| New Year spread (12 + motto, upright, names) | `/new-year` | `content.newYearSpread` |
+| Saved reading (board, note, mood, reflection, share, PDF) | `/reading/[id]` | `/api/readings` |
+| Personal texts, archives | `/personal/[type]`, `/personal/archive` | `/api/app/v1/personal/*` |
+| Astro profile (sun/moon/rising, element balance, sun–moon synergy, AI analysis, share) | `/astro` | `/api/app/v1/account/settings`, `/api/personal/astro-chart` |
+| Compatibility hub, sun/moon, 12×12 table, Chinese, East-West analysis, saved analyses | `/compat`, `/compat/{western,table,chinese,analysis,saved}` | `/api/app/v1/compat/*`, `/api/compatibility-analyses` |
+| Chinese horoscope (animals, year calculator, year texts, essays) | `/chinese`, `/chinese/[sign]` | signs bundle, `signs/{lang}/{animal}` |
+| Sign page with essay, moon signs | `/sign/[sign]`, `/moon-signs` | `signs/{lang}/{sign}`, signs bundle |
+| Full moons, moon year, retrogrades (countdown, supermoons, eclipses) | `/moon/year` (`?year=`, `?tab=retrogrades`) | `/api/app/v1/moon/{lang}/year` |
+| Life path number | `/tools/life-path` | tools bundle `lifePath` |
+| Rauhnächte (German; teaser from 17 Dec, open 24 Dec–6 Jan; one card per night per season, kept on the device) | `/rauhnaechte` | tools bundle `rauhnaechte` |
+| Articles (guides, card meanings, blog) and the native reader | `/articles`, `/articles/[kind]/[slug]` | `/api/app/v1/articles/*` |
+| Card combinations | `/combinations` | `/api/app/v1/combinations/{lang}` |
+| Legal pages (privacy, terms, imprint, disclaimer, account deletion …) | `/legal`, `/legal/[page]` | `/api/app/v1/legal/{lang}/{page}` |
+| Contact form, daily horoscope by e-mail (double opt-in) | `/contact`, `/newsletter` | `/api/app/v1/contact`, `/newsletter` |
+| Settings: account (name, language synced with the app), subscription and payments, e-mail opt-ins + weekly theme, password, appearance, reminder, AI consent, legal | `/settings`, `/settings/{account,subscription,notifications,password}` | `/api/app/v1/account/settings`, `/api/me/*` |
+
+- **Strictly native:** no WebView anywhere (`react-native-webview` is not installed; a test scans
+  the sources). Legal texts, articles, essays and the explainer pages are rendered from blocks
+  (`src/features/blocks`), in-text links open app screens (`src/lib/appLinks.ts`). The system
+  browser is used only for genuinely external sites (`src/lib/external.ts`) and the stores'
+  subscription management.
+- **Sharing:** daily card, reading, astro profile and compatibility results are shared as a
+  rendered picture (react-native-view-shot, always in the night palette) with the website link;
+  readings also as a brand-styled PDF or print (expo-print + expo-sharing).
+- **Age gate (18+):** before the first reading on a device (the website's texts); signed in, the
+  account's flag counts and is kept in step (`POST /api/me/age-verified`).
+- **Premium rules:** unchanged from milestone 2 (`src/lib/access.ts`); personal texts need
+  `entitlements.premium`, the annual reading a yearly subscription (`src/features/premium`).
+  Store subscriptions are managed in App Store / Google Play, website subscriptions on the
+  website (text only, no checkout link in the app).
+
+### Still needs the store accounts
+
+Unchanged from the release checklist above: EAS project, bundle id, Apple / Google OAuth
+clients, RevenueCat keys and products (until then purchases are off and locked places explain
+that premium from 4mytarot.com already works in the app), store listings and screenshots.
+Native-only behaviour that the web preview cannot show (haptics, the share sheet with a picture,
+PDF sharing, notifications, Apple / Google sign-in) needs a development build on a device.
+
 ## Later
 
-- Astrology in the interpretation itself (sun / moon sign passed to the personal reading).
 - Analytics consent, should an analytics SDK ever be added (none today).
-- New Year spread; Chinese signs and the compatibility check in the app.

@@ -2,10 +2,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 
 import { api, type ApiErrorCode, isApiError } from '@/api';
-import type { JournalPatch, SaveReadingBody, SavedReadingDto } from '@/api/types';
+import type { SaveReadingBody, SavedReadingDto } from '@/api/types';
 import type { DailyCard } from '@/lib/daily';
 import { cleanNote, recurringCards, sortReadings, type JournalReading, type Mood, type RecurringCard } from '@/lib/journal';
-import { addPending, applyNote, confirmPending, flushPending, fromDto, isRetryable, legacyMoods, uploadBody, type Pending } from '@/lib/journalSync';
+import { addPending, applyNote, confirmPending, flushPending, fromDto, isRetryable, legacyMoods, uploadBody, type Pending, type SyncPatch } from '@/lib/journalSync';
 import { randomId } from '@/lib/random';
 
 import { useAuth } from './auth';
@@ -30,18 +30,24 @@ interface JournalContextValue {
   recurring: RecurringCard[];
   refresh: () => Promise<void>;
   /** Saves to the account when signed in, else on the device. Returns the journal id. */
-  save: (body: SaveReadingBody & { interpretation?: JournalReading['interpretation'] }) => Promise<{ id: string; source: JournalReading['source'] }>;
+  save: (body: SaveBody) => Promise<{ id: string; source: JournalReading['source'] }>;
   /** 'synced' when the server has it (or a device reading), 'queued' when it is sent later (offline). */
   setNote: (id: string, note: string | null) => Promise<'synced' | 'queued'>;
   setMood: (id: string, mood: Mood | null) => Promise<'synced' | 'queued'>;
+  /** The later reflection ("How did it turn out?"), same field as on the website. */
+  setReflection: (id: string, reflection: string | null) => Promise<'synced' | 'queued'>;
   remove: (id: string) => Promise<void>;
-  logDaily: (card: DailyCard) => Promise<void>;
+  /** Keeps the day's card on the device; signed in it is also recorded in the account unless `record` is false (the caller already did). */
+  logDaily: (card: DailyCard, options?: { record?: boolean }) => Promise<void>;
   /** Number of device readings to offer for upload (signed in, offer not dismissed for this account). */
   uploadOffer: number;
   /** Moves the device readings into the account; resolves with how many went through. */
   uploadLocal: () => Promise<{ uploaded: number; failed: number }>;
   dismissUpload: () => Promise<void>;
 }
+
+/** What a reading is saved with: the save body of the result (with its signs) and the personal interpretation. */
+export type SaveBody = SaveReadingBody & { sunSign?: string | null; moonSign?: string | null; interpretation?: JournalReading['interpretation'] };
 
 const JournalContext = createContext<JournalContextValue | null>(null);
 
@@ -154,7 +160,7 @@ export function JournalProvider({ children }: { children: ReactNode }) {
     async (body) => {
       const { interpretation, ...rest } = body;
       if (status === 'signedIn') {
-        const { id } = await api.saveReading(rest);
+        const { id } = await api.saveReading(rest as SaveReadingBody);
         await refresh();
         return { id, source: 'account' };
       }
@@ -164,9 +170,13 @@ export function JournalProvider({ children }: { children: ReactNode }) {
         createdAt: new Date().toISOString(),
         layout: rest.layout,
         topic: rest.topic,
+        subtopic: rest.subtopic ?? null,
         question: rest.question ?? null,
         cards: rest.cards,
+        sunSign: rest.sunSign ?? null,
+        moonSign: rest.moonSign ?? null,
         note: null,
+        reflection: null,
         mood: null,
         interpretation: interpretation ?? null,
         interpretationId: rest.interpretationId ?? null,
@@ -179,7 +189,7 @@ export function JournalProvider({ children }: { children: ReactNode }) {
 
   /** Account reading: kept as pending and sent at once; stays pending ('queued') while offline. */
   const syncAccount = useCallback(
-    async (id: string, patch: JournalPatch): Promise<'synced' | 'queued'> => {
+    async (id: string, patch: SyncPatch): Promise<'synced' | 'queued'> => {
       await writePending(addPending(store.current.pending, id, patch));
       const sent = store.current.pending[id];
       try {
@@ -220,6 +230,18 @@ export function JournalProvider({ children }: { children: ReactNode }) {
     [writeLocal, syncAccount],
   );
 
+  const setReflection = useCallback(
+    async (id: string, value: string | null) => {
+      const reflection = cleanNote(value);
+      if (id.startsWith('local:')) {
+        await writeLocal(store.current.local.map((r) => (r.id === id ? { ...r, reflection } : r)));
+        return 'synced' as const;
+      }
+      return syncAccount(id, { reflection });
+    },
+    [writeLocal, syncAccount],
+  );
+
   const remove = useCallback(
     async (id: string) => {
       if (id.startsWith('local:')) {
@@ -240,7 +262,9 @@ export function JournalProvider({ children }: { children: ReactNode }) {
     // Oldest first, so the account keeps the order they were drawn in.
     for (const reading of [...store.current.local].reverse()) {
       try {
-        await api.saveReading(uploadBody(reading));
+        const { id } = await api.saveReading(uploadBody(reading));
+        // The reflection is not part of the save body: sent right after (best effort).
+        if (reading.reflection) await api.updateJournal(id, { reflection: reading.reflection } as SyncPatch).catch(() => undefined);
         await writeLocal(store.current.local.filter((r) => r.id !== reading.id));
         uploaded += 1;
       } catch {
@@ -261,14 +285,14 @@ export function JournalProvider({ children }: { children: ReactNode }) {
   const uploadOffer = userId && !dismissed.includes(userId) ? local.length : 0;
 
   const logDaily = useCallback(
-    async (card: DailyCard) => {
+    async (card: DailyCard, options?: { record?: boolean }) => {
       if (store.current.dailyCards.some((d) => d.day === card.day)) return;
       const next = [card, ...store.current.dailyCards].slice(0, DAILY_KEEP);
       store.current.dailyCards = next;
       setDailyCards(next);
       await AsyncStorage.setItem(DAILY_KEY, JSON.stringify(next));
       // The account's daily-card log (streak, monthly mirror on the website); best effort.
-      if (status === 'signedIn') api.recordDailyCard(card.cardId, card.reversed).catch(() => undefined);
+      if (status === 'signedIn' && options?.record !== false) api.recordDailyCard(card.cardId, card.reversed).catch(() => undefined);
     },
     [status],
   );
@@ -286,13 +310,14 @@ export function JournalProvider({ children }: { children: ReactNode }) {
       save,
       setNote,
       setMood,
+      setReflection,
       remove,
       logDaily,
       uploadOffer,
       uploadLocal,
       dismissUpload,
     }),
-    [readings, accountState, accountError, dailyCards, recurring, refresh, save, setNote, setMood, remove, logDaily, uploadOffer, uploadLocal, dismissUpload],
+    [readings, accountState, accountError, dailyCards, recurring, refresh, save, setNote, setMood, setReflection, remove, logDaily, uploadOffer, uploadLocal, dismissUpload],
   );
   return <JournalContext.Provider value={value}>{children}</JournalContext.Provider>;
 }

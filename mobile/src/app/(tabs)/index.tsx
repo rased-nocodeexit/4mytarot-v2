@@ -1,144 +1,263 @@
 import { router } from 'expo-router';
-import { StyleSheet, useWindowDimensions, View } from 'react-native';
+import { useCallback, useState } from 'react';
+import { View } from 'react-native';
 
 import { TodayAstro } from '@/features/astro/TodayAstro';
 import { useCardText } from '@/features/cardText';
+import { shareMessage } from '@/features/share/share';
+import { ShareFrame, useShareImage } from '@/features/share/ShareFrame';
+import { useLanguageSync } from '@/features/settings/useLanguageSync';
+import { TabHeader } from '@/features/TabHeader';
+import { StreakBadge } from '@/features/today/StreakBadge';
+import { useDailyCard } from '@/features/today/useDailyCard';
+import { siteUrl } from '@/i18n/links';
 import { haptics } from '@/lib/haptics';
-import { localDay, todaysCard } from '@/lib/daily';
 import { useAuth } from '@/state/auth';
 import { useContent } from '@/state/content';
-import { useJournal } from '@/state/journal';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { Icon } from '@/ui/Icon';
+import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
-import { FlipCard } from '@/ui/TarotCard';
+import { CardImage, FlipCard } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
-import { space } from '@/ui/theme';
+import { makeStyles, useLayout } from '@/ui/ThemeProvider';
+import { darkPalette, fonts, radius, space } from '@/ui/theme';
 
-/** Today: the daily card (offline, the same all day), turned over by touch, with its meaning. */
+/** Greeting by the hour of the day. */
+function greetingKey(hour: number) {
+  if (hour >= 5 && hour < 11) return 'profile.today.greetingMorning' as const;
+  if (hour >= 18 || hour < 5) return 'profile.today.greetingEvening' as const;
+  return 'profile.today.greetingDay' as const;
+}
+
+/**
+ * Today: the daily card (the same as on the website when signed in, offline on the device
+ * otherwise), turned over by touch, with its meaning; the daily-card streak; Moon and sign.
+ */
 export default function Today() {
-  const { lang, settings, t } = useSettings();
-  const { user } = useAuth();
+  const { lang, t } = useSettings();
+  const { user, status } = useAuth();
   const { card } = useContent();
-  const { dailyCards, logDaily } = useJournal();
-  const { width } = useWindowDimensions();
   const cardText = useCardText();
+  const styles = useStyles();
+  const { width, tablet } = useLayout();
+  const daily = useDailyCard();
+  // The account's language (e-mails, website) follows the app language.
+  useLanguageSync();
+  const shot = useShareImage();
+  const [refreshing, setRefreshing] = useState(false);
 
-  const today = localDay();
-  const logged = dailyCards.find((d) => d.day === today) ?? null;
-  const daily = todaysCard(user?.id ?? settings.installId, today, logged);
-  const revealed = logged !== null;
-  const info = card(daily.cardId);
-  const cardWidth = Math.min(Math.round(width * 0.56), 240);
-  const date = new Intl.DateTimeFormat(lang, { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
+  const info = card(daily.card.cardId);
+  const revealed = daily.revealed;
+  const reversed = daily.card.reversed;
+  const cardWidth = tablet ? 260 : Math.min(Math.round(width * 0.56), 240);
+  const now = new Date();
+  const date = new Intl.DateTimeFormat(lang, { weekday: 'long', day: 'numeric', month: 'long' }).format(now);
+  const name = status === 'signedIn' ? user?.displayName?.trim().split(/\s+/)[0] : null;
+  const greeting = t(greetingKey(now.getHours()));
+
+  const onRefresh = useCallback(async () => {
+    setRefreshing(true);
+    await daily.refresh();
+    setRefreshing(false);
+  }, [daily]);
 
   const reveal = () => {
     haptics.flip();
-    void logDaily(daily);
+    void daily.reveal();
   };
 
-  return (
-    <Screen>
-      <View style={styles.head}>
-        <AppText variant="eyebrow">{t('today.eyebrow')}</AppText>
-        <AppText variant="title">{date}</AppText>
-      </View>
+  const share = () => {
+    if (!info) return;
+    const url = siteUrl(lang, 'dailyCard');
+    void shot.share({ title: t('profile.today.share'), message: shareMessage(t('profile.today.shareLine', { card: cardText.label(info.id, reversed) }), url), url });
+  };
 
-      <View style={styles.stage}>
-        {info && (
-          <FlipCard
-            cardKey={info.key}
-            reversed={daily.reversed}
-            revealed={revealed}
-            width={cardWidth}
-            onReveal={reveal}
-            hiddenLabel={t('today.revealA11y')}
-            hiddenHint={t('today.revealHint')}
-            revealedLabel={cardText.label(daily.cardId, daily.reversed)}
-          />
-        )}
-        {!revealed && (
-          <AppText muted center>
+  const cardStage = info ? (
+    <View style={styles.stage}>
+      <FlipCard
+        cardKey={info.key}
+        reversed={reversed}
+        revealed={revealed}
+        width={cardWidth}
+        onReveal={daily.revealing ? undefined : reveal}
+        hiddenLabel={t('today.revealA11y')}
+        hiddenHint={t('today.revealHint')}
+        revealedLabel={cardText.label(daily.card.cardId, reversed)}
+      />
+      {!revealed ? (
+        <View style={styles.hint}>
+          <Icon name="hand-left-outline" size={16} />
+          <AppText variant="small" muted center>
             {t('today.tapToReveal')}
           </AppText>
-        )}
-      </View>
+        </View>
+      ) : null}
+    </View>
+  ) : null;
 
-      {revealed && info && (
-        <>
-          <View style={styles.titleRow}>
-            <AppText variant="display" center accessibilityRole="header">
-              {info.name}
-            </AppText>
-            <View style={styles.badges}>
-              <Badge label={daily.reversed ? t('common.reversed') : t('common.upright')} tone="neutral" />
-            </View>
+  const details =
+    revealed && info ? (
+      <View style={styles.details}>
+        <Appear index={0} style={styles.titleBlock}>
+          <AppText variant="eyebrow" center={!tablet}>
+            {t('today.eyebrow')}
+          </AppText>
+          <AppText variant="display" center={!tablet} accessibilityRole="header">
+            {info.name}
+          </AppText>
+          <View style={[styles.badges, !tablet && styles.center]}>
+            <Badge label={reversed ? t('common.reversed') : t('common.upright')} tone="neutral" icon={reversed ? 'arrow-down' : 'arrow-up'} />
+            {daily.source === 'server' ? <Badge label={t('profile.today.sameAsWeb')} icon="globe-outline" /> : null}
           </View>
+        </Appear>
 
-          <Panel>
-            <AppText variant="eyebrow">{t('today.keywords')}</AppText>
-            <AppText>{(daily.reversed ? info.keywords.reversed : info.keywords.upright).join(' · ')}</AppText>
-          </Panel>
+        <Appear index={1}>
+          <View style={[styles.keywords, !tablet && styles.center]}>
+            {(reversed ? info.keywords.reversed : info.keywords.upright).map((k) => (
+              <View key={k} style={styles.keyword}>
+                <AppText variant="small">{k}</AppText>
+              </View>
+            ))}
+          </View>
+        </Appear>
 
+        <Appear index={2}>
           <Panel>
             <AppText variant="eyebrow">{t('today.meaning')}</AppText>
-            <AppText>{daily.reversed ? info.meaning.reversed : info.meaning.upright}</AppText>
+            <AppText>{reversed ? info.meaning.reversed : info.meaning.upright}</AppText>
           </Panel>
+        </Appear>
 
-          {!daily.reversed && (info.love || info.career) ? (
+        {!reversed && (info.love || info.career) ? (
+          <Appear index={3}>
             <Panel>
               {info.love ? (
                 <View style={styles.section}>
-                  <AppText variant="eyebrow">{t('today.love')}</AppText>
+                  <View style={styles.sectionHead}>
+                    <Icon name="heart-outline" size={16} />
+                    <AppText variant="eyebrow">{t('today.love')}</AppText>
+                  </View>
                   <AppText>{info.love}</AppText>
                 </View>
               ) : null}
+              {info.love && info.career ? <View style={styles.rule} /> : null}
               {info.career ? (
                 <View style={styles.section}>
-                  <AppText variant="eyebrow">{t('today.career')}</AppText>
+                  <View style={styles.sectionHead}>
+                    <Icon name="briefcase-outline" size={16} />
+                    <AppText variant="eyebrow">{t('today.career')}</AppText>
+                  </View>
                   <AppText>{info.career}</AppText>
                 </View>
               ) : null}
             </Panel>
-          ) : null}
+          </Appear>
+        ) : null}
 
+        <Appear index={4} style={styles.pair}>
           {info.advice ? (
-            <Panel>
+            <Panel style={styles.pairItem}>
               <AppText variant="eyebrow">{t('today.advice')}</AppText>
               <AppText>{info.advice}</AppText>
             </Panel>
           ) : null}
-
-          {info.yesNo && (
-            <Panel>
+          {info.yesNo ? (
+            <Panel tone="sunken" style={styles.yesNo}>
               <AppText variant="eyebrow">{t('today.yesNo')}</AppText>
-              <AppText variant="heading">{t(`common.${info.yesNo}`)}</AppText>
+              <AppText variant="title">{t(`common.${info.yesNo}`)}</AppText>
             </Panel>
-          )}
+          ) : null}
+        </Appear>
 
-          <Panel tone="accent">
+        <Appear index={5}>
+          <Panel tone="feature">
             <AppText variant="eyebrow">{t('today.reflectionTitle')}</AppText>
-            <AppText>{t('today.reflection')}</AppText>
+            <AppText variant="subheading" italic>
+              {t('today.reflection')}
+            </AppText>
           </Panel>
+        </Appear>
 
-          <AppText muted center>
-            {t('today.tomorrow')}
-          </AppText>
-          <Button label={t('today.layReading')} kind="secondary" onPress={() => router.navigate('/draw')} />
+        <Appear index={6} style={styles.actions}>
+          <Button kind="secondary" icon="share-outline" label={t('profile.today.share')} busy={shot.busy} onPress={share} style={styles.action} />
+          <Button kind="ghost" icon="book-outline" label={t('profile.today.openCard')} onPress={() => router.push({ pathname: '/card/[id]', params: { id: String(info.id) } })} style={styles.action} />
+        </Appear>
+        <AppText variant="small" muted center>
+          {t('today.tomorrow')}
+        </AppText>
+        <Button label={t('today.layReading')} icon="layers-outline" onPress={() => router.navigate('/draw')} />
+      </View>
+    ) : null;
+
+  return (
+    <Screen wide onRefresh={onRefresh} refreshing={refreshing}>
+      <TabHeader eyebrow={date} title={name ? `${greeting}, ${name}` : greeting} />
+
+      {daily.streak ? <StreakBadge current={daily.streak.current} best={daily.streak.best} drawnToday={revealed} /> : null}
+
+      {tablet ? (
+        <View style={styles.columns}>
+          <View style={styles.left}>
+            <Panel tone="feature" style={styles.stagePanel}>
+              {cardStage}
+            </Panel>
+            {details ? <TodayAstro /> : null}
+          </View>
+          {/* Before the reveal the sky fills the second column; afterwards the card's meaning. */}
+          <View style={styles.right}>{details ?? <TodayAstro />}</View>
+        </View>
+      ) : (
+        <>
+          <Panel tone="feature" style={styles.stagePanel}>
+            {cardStage}
+          </Panel>
+          {details}
+          <TodayAstro />
         </>
       )}
 
-      <TodayAstro />
+      {/* The picture that is shared (off screen). */}
+      {info && revealed ? (
+        <View style={styles.offscreen} pointerEvents="none" importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+          <ShareFrame frameRef={shot.ref} url={siteUrl(lang, 'dailyCard')}>
+            <AppText style={styles.shareEyebrow}>{t('today.eyebrow')}</AppText>
+            <CardImage cardKey={info.key} reversed={reversed} width={200} />
+            <AppText style={styles.shareName}>{info.name}</AppText>
+            <AppText style={styles.shareKeywords}>{(reversed ? info.keywords.reversed : info.keywords.upright).slice(0, 3).join(' · ')}</AppText>
+          </ShareFrame>
+        </View>
+      ) : null}
     </Screen>
   );
 }
 
-const styles = StyleSheet.create({
-  head: { gap: space.xs },
-  stage: { alignItems: 'center', gap: space.lg, paddingVertical: space.md },
-  titleRow: { alignItems: 'center', gap: space.sm },
-  badges: { flexDirection: 'row', gap: space.sm },
+const useStyles = makeStyles((c) => ({
+  stagePanel: { alignItems: 'center', paddingVertical: space.xl },
+  stage: { alignItems: 'center', gap: space.lg },
+  hint: { flexDirection: 'row', alignItems: 'center', gap: space.xs },
+  details: { gap: space.lg },
+  titleBlock: { gap: space.sm },
+  badges: { flexDirection: 'row', gap: space.sm, flexWrap: 'wrap' },
+  center: { justifyContent: 'center' },
+  keywords: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  keyword: { paddingHorizontal: space.md, paddingVertical: space.xs + 2, borderRadius: radius.pill, backgroundColor: c.accentSoft, borderWidth: 1, borderColor: c.line },
   section: { gap: space.xs },
-});
+  sectionHead: { flexDirection: 'row', alignItems: 'center', gap: space.xs + 2 },
+  rule: { height: 1, backgroundColor: c.line },
+  pair: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md },
+  pairItem: { flexGrow: 1, flexBasis: 220 },
+  yesNo: { flexGrow: 1, flexBasis: 140, alignItems: 'flex-start' },
+  actions: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  action: { flexGrow: 1, flexBasis: 160 },
+  columns: { flexDirection: 'row', gap: space.xl, alignItems: 'flex-start' },
+  left: { width: 340, gap: space.lg },
+  right: { flex: 1, gap: space.lg },
+  offscreen: { position: 'absolute', left: -10000, top: 0 },
+  shareEyebrow: { color: darkPalette.accent, fontFamily: fonts.bodyMedium, fontSize: 12, letterSpacing: 1.6, textAlign: 'center' },
+  shareName: { fontFamily: fonts.display, fontSize: 34, lineHeight: 38, color: darkPalette.ink, textAlign: 'center' },
+  shareKeywords: { fontFamily: fonts.body, fontSize: 14, lineHeight: 20, color: darkPalette.inkMuted, textAlign: 'center' },
+}));

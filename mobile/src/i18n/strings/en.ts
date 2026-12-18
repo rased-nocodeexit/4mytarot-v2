@@ -3,6 +3,8 @@
  * (src/i18n/types.ts); i18n.test.ts checks completeness and placeholders.
  * Tone: tarot as a mirror for reflection, never a prediction (as on 4mytarot.com).
  */
+import { featureStrings } from './features';
+
 export const en = {
   common: {
     appName: '4mytarot',
@@ -27,6 +29,7 @@ export const en = {
     maybe: 'Maybe',
   },
   tabs: {
+    forYou: 'For you',
     explore: 'Explore',
     today: 'Today',
     draw: 'Draw',
@@ -600,4 +603,5 @@ export const en = {
     addSign: 'Add your date of birth for your daily horoscope.',
     moreAstro: 'More in Explore',
   },
+  ...featureStrings('en'),
 };

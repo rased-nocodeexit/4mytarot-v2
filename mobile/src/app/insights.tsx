@@ -1,7 +1,7 @@
-import { Ionicons } from '@expo/vector-icons';
-import { router } from 'expo-router';
+import { router, type Href } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
+import Svg, { Circle } from 'react-native-svg';
 
 import { api } from '@/api';
 import type { InsightsResponse } from '@/api/astroTypes';
@@ -14,11 +14,17 @@ import { useAuth } from '@/state/auth';
 import { useContent } from '@/state/content';
 import { useJournal } from '@/state/journal';
 import { useSettings } from '@/state/settings';
-import { Notice } from '@/ui/Notice';
+import { Button, IconButton } from '@/ui/Button';
+import { Icon } from '@/ui/Icon';
+import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
+import { SectionHeader } from '@/ui/SectionHeader';
+import { EmptyState, Skeleton } from '@/ui/states';
+import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
-import { colors, HIT, space } from '@/ui/theme';
+import { makeStyles, useLayout, useTheme } from '@/ui/ThemeProvider';
+import { radius, space } from '@/ui/theme';
 
 const percent = (share: number) => Math.round(share * 100);
 
@@ -29,9 +35,11 @@ const percent = (share: number) => Math.round(share * 100);
  */
 export default function InsightsScreen() {
   const { lang, t } = useSettings();
+  const styles = useStyles();
   const { status, user } = useAuth();
   const { card, spread } = useContent();
   const journal = useJournal();
+  const { tablet } = useLayout();
   const today = localDay();
   const [month, setMonth] = useState(today.slice(0, 7));
   const signedIn = status === 'signedIn' && !!user;
@@ -50,139 +58,201 @@ export default function InsightsScreen() {
   const topicLabel = (topic: string) => ((TOPIC_IDS as readonly string[]).includes(topic) ? t(`topics.${topic as TopicId}`) : topic);
   const months = data.months;
   const oldest = months[months.length - 1] ?? month;
+  const top = data.topCards[0];
+  const topInfo = top ? card(top.cardId) : undefined;
 
   return (
-    <Screen underHeader>
+    <Screen underHeader wide onRefresh={signedIn ? remote.reload : undefined} refreshing={false}>
       <AppText muted>{t('insights.intro')}</AppText>
+
       <View style={styles.nav}>
-        <MonthButton icon="chevron-back" label={t('insights.prevMonth')} disabled={month <= oldest} onPress={() => setMonth(shiftMonth(month, -1))} />
+        <IconButton icon="chevron-back" tone="soft" label={t('insights.prevMonth')} disabled={month <= oldest} onPress={() => setMonth(shiftMonth(month, -1))} />
         <AppText variant="heading" center style={styles.flex} accessibilityRole="header">
           {monthTitle}
         </AppText>
-        <MonthButton icon="chevron-forward" label={t('insights.nextMonth')} disabled={month >= today.slice(0, 7)} onPress={() => setMonth(shiftMonth(month, 1))} />
+        <IconButton icon="chevron-forward" tone="soft" label={t('insights.nextMonth')} disabled={month >= today.slice(0, 7)} onPress={() => setMonth(shiftMonth(month, 1))} />
       </View>
 
-      <AppText variant="caption">
-        {source === 'account' ? t('insights.accountNote') : source === 'offline' ? t('insights.offline') : t('insights.localNote')}
-      </AppText>
-      {loading && <AppText muted>{t('common.loading')}</AppText>}
+      <View style={styles.source}>
+        <Icon name={source === 'account' ? 'cloud-done-outline' : source === 'offline' ? 'cloud-offline-outline' : 'phone-portrait-outline'} size={15} />
+        <AppText variant="caption" style={styles.flex}>
+          {source === 'account' ? t('insights.accountNote') : source === 'offline' ? t('insights.offline') : t('insights.localNote')}
+        </AppText>
+      </View>
 
       <View style={styles.stats}>
-        <Stat label={t('insights.readings')} value={data.readings} />
-        <Stat label={t('insights.dailyCards')} value={data.dailyCards} />
-        <Stat label={t('insights.totalCards')} value={data.totalCards} />
-        <Stat label={t('insights.activeDays')} value={data.activeDays} />
+        {(
+          [
+            ['albums-outline', t('insights.readings'), data.readings],
+            ['sunny-outline', t('insights.dailyCards'), data.dailyCards],
+            ['layers-outline', t('insights.totalCards'), data.totalCards],
+            ['calendar-outline', t('insights.activeDays'), data.activeDays],
+          ] as const
+        ).map(([icon, label, value], i) => (
+          <Appear key={label} index={i} style={styles.statWrap}>
+            <View style={styles.stat} accessible accessibilityLabel={`${label}: ${value}`}>
+              <Icon name={icon} size={16} />
+              {loading ? <Skeleton width={40} height={30} /> : <AppText variant="number">{value}</AppText>}
+              <AppText variant="caption" numberOfLines={2}>
+                {label}
+              </AppText>
+            </View>
+          </Appear>
+        ))}
       </View>
 
-      <Panel tone="accent">
-        <AppText variant="eyebrow">{t('insights.streak')}</AppText>
-        <AppText variant="title">{t('insights.streakValue', { count: data.streak.current })}</AppText>
-        <AppText variant="small" muted>
-          {t('insights.streakBest', { count: data.streak.best })}
-        </AppText>
-      </Panel>
+      <Appear index={4}>
+        <Panel tone="feature">
+          <View style={styles.streak}>
+            <StreakRing current={data.streak.current} best={data.streak.best} />
+            <View style={styles.flex}>
+              <AppText variant="eyebrow">{t('insights.streak')}</AppText>
+              <AppText variant="title">{t('insights.streakValue', { count: data.streak.current })}</AppText>
+              <AppText variant="small" muted>
+                {t('insights.streakBest', { count: data.streak.best })}
+              </AppText>
+            </View>
+          </View>
+        </Panel>
+      </Appear>
 
       {data.totalCards === 0 ? (
-        <Notice text={t('insights.empty')} />
+        <EmptyState icon="stats-chart-outline" title={t('ui.emptyTitle')} text={t('insights.empty')} action={t('tabs.draw')} onAction={() => router.navigate('/draw')} />
       ) : (
-        <>
-          <Panel>
-            <AppText variant="eyebrow" accessibilityRole="header">
-              {t('insights.topCards')}
-            </AppText>
+        <View style={[styles.cols, tablet && styles.colsTablet]}>
+          <Panel style={tablet ? styles.col : undefined}>
+            <SectionHeader title={t('insights.topCards')} />
+            {topInfo ? (
+              <View style={styles.topCard}>
+                <CardImage cardKey={topInfo.key} width={64} label={topInfo.name} />
+                <View style={styles.flex}>
+                  <AppText variant="subheading">{topInfo.name}</AppText>
+                  <AppText variant="small" muted>
+                    {t('insights.cardCount', { count: top!.count })}
+                  </AppText>
+                  <Button kind="ghost" small compact icon="book-outline" label={t('tools.openLexicon')} onPress={() => router.push(`/card/${top!.cardId}` as Href)} />
+                </View>
+              </View>
+            ) : null}
             <BarList bars={data.topCards.map((c) => ({ key: String(c.cardId), label: card(c.cardId)?.name ?? String(c.cardId), value: c.count, display: t('insights.cardCount', { count: c.count }) }))} />
-            {data.topCards[0] && (
-              <Pressable accessibilityRole="link" onPress={() => router.push(`/card/${data.topCards[0].cardId}`)} style={styles.link}>
-                <AppText style={styles.linkText}>{t('tools.openLexicon')}: {card(data.topCards[0].cardId)?.name}</AppText>
-              </Pressable>
-            )}
           </Panel>
 
-          <Panel>
-            <AppText variant="eyebrow" accessibilityRole="header">
-              {t('insights.suits')}
-            </AppText>
+          <Panel style={tablet ? styles.col : undefined}>
+            <SectionHeader title={t('insights.suits')} />
             <BarList bars={SUITS.map((s) => ({ key: s, label: t(`lexicon.suits.${s}`), value: data.suits[s] }))} />
-          </Panel>
-
-          <Panel>
-            <AppText variant="eyebrow" accessibilityRole="header">
-              {t('insights.shares')}
-            </AppText>
-            <BarList
-              max={100}
-              bars={[
-                { key: 'major', label: t('insights.majorShare'), value: percent(data.majorShare), display: t('insights.share', { percent: percent(data.majorShare) }) },
-                { key: 'reversed', label: t('insights.reversedShare'), value: percent(data.reversedShare), display: t('insights.share', { percent: percent(data.reversedShare) }) },
-              ]}
-            />
+            <View style={styles.rule} />
+            <SectionHeader title={t('insights.shares')} />
+            <View style={styles.donuts}>
+              <Donut value={percent(data.majorShare)} label={t('insights.majorShare')} />
+              <Donut value={percent(data.reversedShare)} label={t('insights.reversedShare')} />
+            </View>
           </Panel>
 
           {data.topics.length > 0 && (
-            <Panel>
-              <AppText variant="eyebrow" accessibilityRole="header">
-                {t('insights.topics')}
-              </AppText>
+            <Panel style={tablet ? styles.col : undefined}>
+              <SectionHeader title={t('insights.topics')} />
               <BarList bars={data.topics.map((x) => ({ key: x.topic, label: topicLabel(x.topic), value: x.count }))} />
             </Panel>
           )}
           {data.layouts.length > 0 && (
-            <Panel>
-              <AppText variant="eyebrow" accessibilityRole="header">
-                {t('insights.layouts')}
-              </AppText>
+            <Panel style={tablet ? styles.col : undefined}>
+              <SectionHeader title={t('insights.layouts')} />
               <BarList bars={data.layouts.map((x) => ({ key: x.layout, label: spread(x.layout)?.name ?? x.layout, value: x.count }))} />
             </Panel>
           )}
-        </>
+        </View>
       )}
-      <AppText variant="caption">{t('insights.allTime', { readings: data.allTime.readings, cards: data.allTime.totalCards })}</AppText>
+      <AppText variant="caption" center>
+        {t('insights.allTime', { readings: data.allTime.readings, cards: data.allTime.totalCards })}
+      </AppText>
     </Screen>
   );
 }
 
-function Stat({ label, value }: { label: string; value: number }) {
+/** The streak as a ring: the current run against the best one. */
+function StreakRing({ current, best }: { current: number; best: number }) {
+  const { colors } = useTheme();
+  const styles = useStyles();
+  const size = 72;
+  const stroke = 7;
+  const r = (size - stroke) / 2;
+  const c = 2 * Math.PI * r;
+  const share = best > 0 ? Math.min(1, current / best) : 0;
   return (
-    <View style={styles.stat} accessible accessibilityLabel={`${label}: ${value}`}>
-      <AppText variant="title">{value}</AppText>
-      <AppText variant="caption">{label}</AppText>
+    <View style={{ width: size, height: size }} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+      <Svg width={size} height={size}>
+        <Circle cx={size / 2} cy={size / 2} r={r} stroke={colors.surfaceSunken} strokeWidth={stroke} fill="none" />
+        <Circle
+          cx={size / 2}
+          cy={size / 2}
+          r={r}
+          stroke={colors.accent}
+          strokeWidth={stroke}
+          strokeLinecap="round"
+          fill="none"
+          strokeDasharray={`${c * share} ${c}`}
+          transform={`rotate(-90 ${size / 2} ${size / 2})`}
+        />
+      </Svg>
+      <View style={styles.center}>
+        <Icon name="flame" size={26} />
+      </View>
     </View>
   );
 }
 
-function MonthButton({ icon, label, disabled, onPress }: { icon: 'chevron-back' | 'chevron-forward'; label: string; disabled: boolean; onPress: () => void }) {
+/** A share in percent as a small ring with the number inside. */
+function Donut({ value, label }: { value: number; label: string }) {
+  const { colors } = useTheme();
+  const styles = useStyles();
+  const size = 84;
+  const stroke = 8;
+  const r = (size - stroke) / 2;
+  const c = 2 * Math.PI * r;
   return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      accessibilityState={{ disabled }}
-      disabled={disabled}
-      onPress={onPress}
-      hitSlop={6}
-      style={({ pressed }) => [styles.monthButton, disabled && styles.disabled, pressed && styles.pressed]}
-    >
-      <Ionicons name={icon} size={22} color={colors.accent} />
-    </Pressable>
+    <View style={styles.donut} accessible accessibilityLabel={`${label}: ${value} %`}>
+      <View style={{ width: size, height: size }}>
+        <Svg width={size} height={size}>
+          <Circle cx={size / 2} cy={size / 2} r={r} stroke={colors.surfaceSunken} strokeWidth={stroke} fill="none" />
+          <Circle
+            cx={size / 2}
+            cy={size / 2}
+            r={r}
+            stroke={colors.accent}
+            strokeWidth={stroke}
+            strokeLinecap="round"
+            fill="none"
+            strokeDasharray={`${(c * Math.max(0, Math.min(100, value))) / 100} ${c}`}
+            transform={`rotate(-90 ${size / 2} ${size / 2})`}
+          />
+        </Svg>
+        <View style={styles.center}>
+          <AppText variant="smallStrong" maxFontSizeMultiplier={1.2}>
+            {value} %
+          </AppText>
+        </View>
+      </View>
+      <AppText variant="caption" center>
+        {label}
+      </AppText>
+    </View>
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = makeStyles((c) => ({
   nav: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   flex: { flex: 1 },
-  monthButton: { width: HIT, height: HIT, borderRadius: HIT / 2, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.line },
-  disabled: { opacity: 0.35 },
-  pressed: { opacity: 0.7 },
+  source: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   stats: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  stat: {
-    flexGrow: 1,
-    flexBasis: '45%',
-    padding: space.md,
-    borderRadius: 16,
-    borderWidth: 1,
-    borderColor: colors.line,
-    backgroundColor: colors.surfaceRaised,
-    gap: 2,
-  },
-  link: { minHeight: HIT, justifyContent: 'center' },
-  linkText: { color: colors.link },
-});
+  statWrap: { flexGrow: 1, flexBasis: '45%' },
+  stat: { padding: space.md + 2, borderRadius: radius.card, borderWidth: 1, borderColor: c.line, backgroundColor: c.surfaceRaised, gap: 4 },
+  streak: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
+  cols: { gap: space.lg },
+  colsTablet: { flexDirection: 'row', flexWrap: 'wrap' },
+  col: { flexBasis: '48%', flexGrow: 1 },
+  topCard: { flexDirection: 'row', gap: space.md, alignItems: 'center' },
+  rule: { height: 1, backgroundColor: c.line },
+  donuts: { flexDirection: 'row', justifyContent: 'space-around', gap: space.md },
+  donut: { alignItems: 'center', gap: space.xs, flex: 1 },
+  center: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
+}));

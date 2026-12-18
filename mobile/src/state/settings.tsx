@@ -19,7 +19,14 @@ export interface Settings {
   installId: string;
   /** Birth data kept on the device (signed out; signed in it lives in the account). */
   birth: Birth;
+  /** Colour scheme: the website's choices (dark is its default). */
+  appearance: Appearance;
+  /** 18+ confirmed on this device (the website's age gate before a reading; signed in, the account's flag counts too). */
+  ageConfirmed: boolean;
 }
+
+export type Appearance = 'system' | 'dark' | 'light';
+export const APPEARANCES: readonly Appearance[] = ['system', 'dark', 'light'];
 
 export interface Birth {
   /** YYYY-MM-DD */
@@ -53,6 +60,8 @@ function parse(raw: string | null): Settings | null {
       reminderTime: typeof value.reminderTime === 'string' && /^\d{2}:\d{2}$/.test(value.reminderTime) ? value.reminderTime : null,
       installId: value.installId,
       birth: parseBirth(value.birth),
+      appearance: value.appearance === 'light' || value.appearance === 'system' ? value.appearance : 'dark',
+      ageConfirmed: value.ageConfirmed === true,
     };
   } catch {
     return null;
@@ -72,7 +81,7 @@ const SettingsContext = createContext<SettingsContextValue | null>(null);
 
 export function SettingsProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
-  const [settings, setSettings] = useState<Settings>(() => ({ lang: null, onboarded: false, reminderTime: null, installId: randomId(), birth: EMPTY_BIRTH }));
+  const [settings, setSettings] = useState<Settings>(() => ({ lang: null, onboarded: false, reminderTime: null, installId: randomId(), birth: EMPTY_BIRTH, appearance: 'dark', ageConfirmed: false }));
   // The latest settings for update() (state updates are asynchronous).
   const current = useRef(settings);
 

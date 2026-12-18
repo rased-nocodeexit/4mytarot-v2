@@ -9,9 +9,12 @@ describe('AI consent', () => {
     expect(interpretationGate(true, 'granted')).toBe('request');
   });
 
-  it('asks signed-out users to sign in, whatever is stored', () => {
-    expect(interpretationGate(false, 'granted')).toBe('signIn');
-    expect(interpretationGate(false, 'unknown')).toBe('signIn');
+  it('lets signed-out users ask too, always after the notice (nothing is stored without an account)', () => {
+    expect(interpretationGate(false, 'granted')).toBe('request');
+    expect(interpretationGate(false, 'unknown')).toBe('ask');
+    // Agreed on this screen a moment ago: no second notice for the retry.
+    expect(interpretationGate(false, 'unknown', true)).toBe('request');
+    expect(interpretationGate(true, 'declined', true)).toBe('request');
   });
 
   it('stores the decision per account', () => {

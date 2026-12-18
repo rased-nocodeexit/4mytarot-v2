@@ -143,3 +143,17 @@ export function moonAt(date: Date): MoonNow {
     sign: signOfLongitude(moon),
   };
 }
+
+/**
+ * Moon sign of a birth (approximate, on the device): the Moon's longitude at the birth time
+ * (local time read as Central European time when no zone is known), else at noon. The Moon
+ * moves about 13° a day, so without a time the sign may be off near a boundary: `exact` says
+ * whether a time was given.
+ */
+export function moonSignOf(birthDate: string | null | undefined, birthTime?: string | null): { sign: Sign; exact: boolean } | null {
+  const d = parseDate(birthDate);
+  if (!d) return null;
+  const m = birthTime ? /^(\d{2}):(\d{2})$/.exec(birthTime) : null;
+  const hour = m ? Number(m[1]) + Number(m[2]) / 60 - 1 : 12;
+  return { sign: signOfLongitude(moonLongitude(julianDay(d.year, d.month, d.day, hour))), exact: !!m };
+}

@@ -6,7 +6,7 @@
  * Keep every statement true to the code:
  *   - what is deleted / kept: deleteAccountData() in src/features/member/account.ts
  *   - password confirmation: DELETE /api/me (src/app/api/me/route.ts)
- *   - app labels: mobile/src/i18n/strings/<lang>.ts (tabs.settings, settings.account,
+ *   - app labels: mobile/src/i18n/strings/<lang>.ts (features/ui.ts ui.account, settings.account,
  *     account.deleteTitle, account.deleteButton); the website labels are read from the
  *     translation tables at render time ({dangerZone}, {deleteButton}, {confirmButton})
  *   - retention periods: the privacy policy (src/features/legal/privacy/<lang>.ts)
@@ -56,7 +56,7 @@ export const ACCOUNT_DELETION: Record<Locale, AccountDeletionCopy> = {
     app: {
       title: 'In der App löschen',
       steps: [
-        'Öffne die 4mytarot-App und tippe auf den Tab „Einstellungen“.',
+        'Öffne die 4mytarot-App und tippe oben rechts auf den runden Knopf „Konto und Einstellungen“.',
         'Tippe im Bereich „Konto“ auf „Konto löschen“.',
         'Gib dein Passwort ein, tippe auf „Mein Konto endgültig löschen“ und bestätige noch einmal.',
       ],
@@ -125,7 +125,7 @@ export const ACCOUNT_DELETION: Record<Locale, AccountDeletionCopy> = {
     app: {
       title: 'Delete in the app',
       steps: [
-        'Open the 4mytarot app and tap the “Settings” tab.',
+        'Open the 4mytarot app and tap the round “Account and settings” button at the top right.',
         'Under “Account”, tap “Delete account”.',
         'Enter your password, tap “Delete my account permanently” and confirm once more.',
       ],
@@ -194,7 +194,7 @@ export const ACCOUNT_DELETION: Record<Locale, AccountDeletionCopy> = {
     app: {
       title: 'Eliminarla en la app',
       steps: [
-        'Abre la app de 4mytarot y toca la pestaña «Ajustes».',
+        'Abre la app de 4mytarot y toca el botón redondo «Cuenta y ajustes», arriba a la derecha.',
         'En «Cuenta», toca «Eliminar cuenta».',
         'Escribe tu contraseña, toca «Eliminar mi cuenta para siempre» y confirma una vez más.',
       ],
@@ -263,7 +263,7 @@ export const ACCOUNT_DELETION: Record<Locale, AccountDeletionCopy> = {
     app: {
       title: 'Eliminarlo nell’app',
       steps: [
-        'Apri l’app 4mytarot e tocca la scheda «Impostazioni».',
+        'Apri l’app 4mytarot e tocca il pulsante rotondo «Account e impostazioni» in alto a destra.',
         'Nella sezione «Account», tocca «Elimina account».',
         'Inserisci la password, tocca «Elimina definitivamente il mio account» e conferma ancora una volta.',
       ],
@@ -332,7 +332,7 @@ export const ACCOUNT_DELETION: Record<Locale, AccountDeletionCopy> = {
     app: {
       title: 'Le supprimer dans l’app',
       steps: [
-        'Ouvre l’app 4mytarot et touche l’onglet « Réglages ».',
+        'Ouvre l’app 4mytarot et touche le bouton rond « Compte et réglages » en haut à droite.',
         'Dans « Compte », touche « Supprimer le compte ».',
         'Saisis ton mot de passe, touche « Supprimer définitivement mon compte » et confirme encore une fois.',
       ],
@@ -401,7 +401,7 @@ export const ACCOUNT_DELETION: Record<Locale, AccountDeletionCopy> = {
     app: {
       title: 'Uygulamada silme',
       steps: [
-        '4mytarot uygulamasını aç ve “Ayarlar” sekmesine dokun.',
+        '4mytarot uygulamasını aç ve sağ üstteki yuvarlak “Hesap ve ayarlar” düğmesine dokun.',
         '“Hesap” bölümünde “Hesabı sil” seçeneğine dokun.',
         'Şifreni gir, “Hesabımı kalıcı olarak sil” düğmesine dokun ve bir kez daha onayla.',
       ],
