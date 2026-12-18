@@ -38,7 +38,7 @@ export default function CompatHub() {
       ) : (
         <>
           <Appear>
-            <Panel tone="feature" elevated onPress={() => router.push('/compat/analysis')} accessibilityLabel={`${bt('eastWest.cardTitle') || t('compat.title')}. ${bt('eastWest.cardDescription')}`}>
+            <Panel tone="feature" elevated>
               <View style={styles.featureHead}>
                 {bt('eastWest.badge') ? <Badge label={bt('eastWest.badge')} tone="premium" icon="sparkles" /> : null}
               </View>
