@@ -3,6 +3,7 @@ import { Geist_400Regular, Geist_500Medium, Geist_600SemiBold } from '@expo-goog
 import { useFonts } from 'expo-font';
 import * as Notifications from 'expo-notifications';
 import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from 'expo-router';
+import { getFocusedRouteNameFromRoute } from 'expo-router/react-navigation';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
@@ -10,6 +11,7 @@ import { AppState, Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { PURCHASES_ENABLED } from '@/config';
+import type { StringKey } from '@/i18n/types';
 import { routeForUrl } from '@/notifications/links';
 import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
 import { purchases } from '@/purchases/client';
@@ -74,6 +76,9 @@ function NavigationTheme({ children }: { children: ReactNode }) {
   );
 }
 
+/** Tab route → its title (the tabs layout uses the same keys). */
+const TAB_TITLES: Record<string, StringKey> = { index: 'tabs.today', draw: 'tabs.draw', foryou: 'tabs.forYou', explore: 'tabs.explore', journal: 'tabs.journal' };
+
 function RootStack({ fontsReady }: { fontsReady: boolean }) {
   const { ready, settings, t } = useSettings();
   const { colors } = useTheme();
@@ -104,7 +109,8 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
       >
         {/* A blocked screen goes to the other group (without redirectTo the router falls back to an arbitrary screen: a fresh install opened the astro profile). */}
         <Stack.Protected guard={settings.onboarded} redirectTo="onboarding">
-          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          {/* The title names the open tab: a pushed screen's back button is announced with it (it said "(tabs), back"). */}
+          <Stack.Screen name="(tabs)" options={({ route }) => ({ headerShown: false, title: t(TAB_TITLES[getFocusedRouteNameFromRoute(route) ?? 'index'] ?? 'tabs.today') })} />
           <Stack.Screen name="draw/[spread]" options={{ title: '', gestureEnabled: false }} />
           <Stack.Screen name="reading/[id]" options={{ title: t('journal.title') }} />
           <Stack.Screen name="account/index" options={{ title: t('account.signInTitle') }} />
