@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest'
+import { BIRTH_CARD_COPY } from '@core/data/birthCardContent'
+import { LOVE_TAROT_COPY } from '@core/data/loveTarotContent'
+import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
+import { YEAR_CARD_COPY } from '@core/data/yearCardContent'
+import { YES_NO_COPY } from '@core/data/yesNoContent'
 import { birthCards } from '@core/utils/birthCard'
 import { yearCard } from '@core/utils/yearCard'
+import { QUICK_DRAW_COPY } from '@/features/reading/quickDrawCopy'
 import { LOCALES } from '@/routes/locales'
 import { buildAppTools } from './tools'
 
@@ -85,5 +91,34 @@ describe('app tools bundle, milestone 4', () => {
     expect(r.guide.wishes.sheetTitle).toBe('Meine 13 Wünsche für 2027')
     expect(r.counts).toHaveLength(3)
     expect(r.explainer.length).toBeGreaterThan(0)
+  })
+})
+
+describe('app tools bundle, milestone 5 (the rest of the tool pages)', () => {
+  it.each(LOCALES)('carries the tables, lists and FAQs of the tool pages in %s, from the page copy', async (lang) => {
+    const tools = await buildAppTools(lang, 2026)
+    const yn = YES_NO_COPY[lang]
+    expect(tools.yesNo.table).toEqual({ title: yn.tableTitle, intro: yn.tableIntro })
+    expect(tools.yesNo.faq.title).toBe(GROUP_PAGE_LABELS[lang].faq)
+    expect(tools.yesNo.faq.items.map((f) => f.question)).toEqual(yn.faq.map((f) => f.q.trim()))
+    expect(tools.love.faq.items).toHaveLength(LOVE_TAROT_COPY[lang].faq.length)
+    expect(tools.birthCard.faq.items).toHaveLength(BIRTH_CARD_COPY[lang].faq.length)
+    expect(tools.yearCard.faq.items).toHaveLength(YEAR_CARD_COPY[lang].faq.length)
+    // Card placeholders are filled; the year-card templates keep theirs for the app.
+    for (const part of [tools.love.faq, tools.birthCard.faq, tools.birthCard.table, tools.birthCard.list]) {
+      expect(strings(part).filter(([, s]) => /\{c\d+\}/.test(s))).toEqual([])
+    }
+    expect(tools.yearCard.list.heading).toContain('{card}')
+    expect(tools.yearCard.list.sums).toContain('{sums}')
+    expect(tools.yearCard.faq.items.some((f) => f.answer.includes('{year}'))).toBe(true)
+    expect(tools.quickDraw).toEqual(QUICK_DRAW_COPY[lang])
+  }, 60_000)
+
+  it('lists every birth-card number 2–22 with its cards, as the page table does', async () => {
+    const { rows } = (await buildAppTools('en', 2026)).birthCard.table
+    expect(rows.map((r) => r.number)).toEqual(Array.from({ length: 21 }, (_, i) => i + 2))
+    expect(rows.find((r) => r.number === 19)).toEqual({ number: 19, path: [19, 10, 1], personality: 19, middle: 10, soul: 1 })
+    expect(rows.find((r) => r.number === 22)).toEqual({ number: 22, path: [22, 4], personality: 0, middle: null, soul: 4 })
+    expect(rows.find((r) => r.number === 7)).toEqual({ number: 7, path: [7], personality: 7, middle: null, soul: 7 })
   })
 })

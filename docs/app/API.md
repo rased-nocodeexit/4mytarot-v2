@@ -256,9 +256,10 @@ Every text comes from the website's own data (nothing is written for the app). D
 days `YYYY-MM-DD`; instants are ISO strings in UTC (the website shows them in Europe/Zurich time).
 Texts are plain strings: render them as text, never as HTML.
 
-### GET /api/app/v1/horoscope/{lang}/{sign}?period=day|tomorrow|week|month|year
+### GET /api/app/v1/horoscope/{lang}/{sign}?period=day|tomorrow|week|month|year[&area=love|career|finance|health]
 
-`period` defaults to `day`. `&year=YYYY` is allowed with `period=year` only. Unknown sign:
+`period` defaults to `day`. `&year=YYYY` is allowed with `period=year` only; `&area=` with `period=day`
+(or no period) only (see "Life areas" below); otherwise `400 invalid_input` with `field` `period`, `year` or `area`. Unknown sign:
 `404 unknown_sign`; a period the language has no text for (e.g. `year=2030`): `404 not_available`.
 `Cache-Control: public, max-age=300` (day, tomorrow, week), `900` (month), `3600` (year); the
 server cache follows the pages (the day flips at midnight Europe/Zurich for everybody).
@@ -313,9 +314,28 @@ server cache follows the pages (the day flips at midnight Europe/Zurich for ever
 - Month: `keyDays: { title, intro, items: [{ date, title, text }] }`, `issue: { year, month }`.
 - Year: `keyPeriods: { title, intro, columns: { when, what, forYou }, items: [{ start, when, what, forYou, strong }] }`
   (`when` is already formatted in the language; `strong` = highlight), `issue: { year, month: null }`.
-- Premium members' personal horoscopes stay on `/api/personal/*` (bearer works there unchanged).
-  The life-area pages (love/career/finance/health) are not a separate period: their text is the
-  matching section of the generated day text (`love`, `career`, `money`, `wellbeing`).
+- `area` / `areaName`: the life area and its name in the language for an area horoscope, else `null`.
+- Premium members' personal horoscopes stay on `/api/personal/*` and `/api/app/v1/personal/*` (bearer).
+
+**Life areas** (`?area=love|career|finance|health`, the website's `/horoscopes/<area>/<sign>` page,
+route key `lifeAreaHoroscope`). The website has exactly one page per area and sign, so there is no other
+period: `period: "day"`, `from` = `to` = today; `title` is the page's h1 ("Widder – Liebe").
+
+| part | source (same as the page) |
+|---|---|
+| first section | the area's section of today's generated daily text (love → `love`, career → `career`, finance → `money`, health → `wellbeing`; `source: "generated"`, `updatedAt` set) while it exists; else the static area text of the sign, theme and current energy as two paragraphs (`key: "theme"`, titled with the area name, `source: "static"`) |
+| `opportunities`, `challenges`, `advice` | always the static area text of the sign (@core/data/lifeAreaHoroscopeTexts) |
+| `moon` | this week's Moon (`kind: "week"`) |
+| `card` | the card of the week, its text read for the area (love: love context, career/finance: career context, health: spiritual context) |
+
+`method`, `sky`, `keyDays`, `keyPeriods`, `issue` are empty, as on the page. Cached like `day`.
+
+```
+GET /api/app/v1/horoscope/de/aries?area=love
+→ { "period": "day", "area": "love", "areaName": "Liebe", "title": "Widder – Liebe", "source": "static",
+    "sections": [{ "key": "theme", "title": "Liebe", "paragraphs": ["…", "…"] }, { "key": "opportunities", … }, …],
+    "moon": { "kind": "week", … }, "card": { "title": "Tarotkarte der Woche für Widder", … }, … }
+```
 
 ### GET /api/app/v1/signs/{lang}
 
@@ -709,7 +729,7 @@ Essays, articles and legal texts come as blocks (`src/features/app/blocks.ts`), 
   block's text (underline that occurrence). `url` is the absolute website URL (or `mailto:`).
 - `app` is the app screen for a website link where one exists, else `null` (open `url` in the
   browser). Screens: `{ screen: "lexicon", cardId }`, `{ screen: "article", kind: "guide"|"card"|"blog", slug }`,
-  `{ screen: "spread", id }`, `{ screen: "horoscope", sign, period, year? }`, `{ screen: "sign", sign }`,
+  `{ screen: "spread", id }`, `{ screen: "horoscope", sign, period, year?, area? }` (`area` for a life-area page, period `day`), `{ screen: "sign", sign }`,
   `{ screen: "chineseSign", sign }`, `{ screen: "moon", year?, month? }`, `{ screen: "retrogrades", year? }`,
   `{ screen: "combinations", group? }`, `{ screen: "legal", page }`, and plain screens
   `reading dailyCard yesNo loveTarot birthCard yearCard lifePath rauhnaechte lexicon spreads articles
@@ -1173,3 +1193,65 @@ Checked with app tokens; none of these relies on the cookie:
 
 - The full-moon hero sentence and the moon-year FAQ (formatted inside the pages, see above).
 - Traditional full moon names (the website has none).
+
+## Milestone 5: tool pages, quick draw, About / FAQ / Why
+
+### GET /api/app/v1/tools/{lang}: additions (milestone 5)
+
+Additive (schema stays `1`; the app treats every field as optional for older bundles). From the
+same copy the website's tool pages render (src/features/app/tools.ts):
+
+- `yesNo.table` `{ title, intro }`: heading of the page's table of all 78 cards (group them by
+  `yesNo.cards[].answer`: yes, maybe, no). `yesNo.faq`, `love.faq`, `birthCard.faq`, `yearCard.faq`:
+  `{ title ("Häufige Fragen"), items: [{ question, answer }] }`, card names filled in.
+- `birthCard.table` `{ title, intro, head: { number, personality, soul }, note, rows: [{ number, path, personality, middle, soul }] }`:
+  every number a date of birth can give (21 rows, 2–22), card ids, `middle` = 10 only for 19
+  (`path` [19, 10, 1]); 22 → personality 0 (The Fool), soul 4. `birthCard.list` `{ title, intro }`:
+  heading of the overview of the 22 texts (`birthCard.cards`).
+- `yearCard.list` `{ title, intro, year, heading, sums, notInYear }` and `yearCard.faq`: **templates**
+  the app fills for the year it shows (the page does the same with fillYearCard):
+  `{year}`; `{count}` = how many of the 22 cards the year can give; `heading` `{n}` ("22 (0)" for
+  The Fool) and `{card}`; `sums` `{sums}` = the day + month sums (2–43) that lead to the card, an
+  "or" list; FAQ also `{steps}` and `{card}` of the worked example (birthday 14 March:
+  `yearCardSteps(14, 3, year)`), `{cards}` (an "and" list of the possible cards), `{min}` = year + 2,
+  `{max}` = year + 43. Possible cards: for each sum 2–43, `yearCard(sum − 1, 1, year)` (sums ≤ 32)
+  or `yearCard(sum − 12, 12, year)`. Test vector: 2027 → 14 March gives 10, every sum 2–43 belongs
+  to exactly one card.
+- `quickDraw` `{ label, pick ("{position}"), faceDown ("{n}", "{total}"), auto, resultTitle, meaning ("{card}"), readingText, reading, again }`:
+  the labels of the website's instant three-card draw (`/tarot-reading-online`,
+  src/features/reading/quickDrawCopy.ts). The draw itself is on the device: three distinct cards,
+  each reversed with 30 %, positions = spread `basic` of the content bundle (past, present,
+  future); per card the first three upright keywords and the upright or reversed meaning.
+- `rauhnaechte.guide.wishes.printButton`: the label of the wish sheet's print button.
+
+### GET /api/app/v1/pages/{lang}/{page}
+
+`page` = `about faq why-us`: the website's About, FAQ and "Why 4mytarot" pages as sections of
+blocks, like the legal pages (src/features/app/pages.ts). Public, ETag, cached for days and
+refreshed with CMS edits (tag `pages`).
+
+```json
+{
+  "version": "…", "lang": "en", "page": "faq", "eyebrow": "Help & Support", "title": "Frequently Asked Questions",
+  "intro": "…", "source": "code",
+  "sections": [
+    { "id": "general", "title": "General", "eyebrow": null, "blocks": [], "faq": [{ "question": "…", "answer": "…" }] }
+  ],
+  "cta": { "title": "Still have questions?", "text": "…" }
+}
+```
+
+- `about`: the CMS text "about/content" when an admin published one (`source: "cms"`, sections
+  from its h2 headings, ids `cms-section-N`), else the page's own sections (`platform-profile`,
+  `vision`, `offer`, `not`, `philosophy`, `author`); then the long-form explainer
+  (content/pages/{lang}/ueber-uns.md) split at its headings (`about-explainer-intro`,
+  `about-explainer-N`). `cta: null`.
+- `faq`: the five categories of the page (src/features/marketing/faqCategories.ts, ids `general`,
+  `astroTarot`, `pricing`, `features`, `privacy`), the questions in `faq`; `cta` = "still have
+  questions" (the app offers its contact form and a free reading).
+- `why-us`: every section of the page in order (`why-stats`, `why-math`, `why-contexts`,
+  `why-styles`, `why-fusion`, `why-elements`, `why-eastwest`, `why-synthesis`, `why-compare`,
+  `why-human`), `eyebrow` = the section badge; the hero's clarification is the second paragraph of
+  `intro`; `cta` = the page's final call to action (the app links a free reading and Premium).
+- Every text key of the page is in the document (server test); pictures and icons are left out.
+- `404 not_found` for other pages, `404 unknown_language` for other languages.

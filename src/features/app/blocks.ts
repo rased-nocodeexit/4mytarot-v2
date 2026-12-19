@@ -21,7 +21,7 @@ export type AppTarget =
   | { screen: 'lexicon'; cardId: number }
   | { screen: 'article'; kind: 'guide' | 'card' | 'blog'; slug: string }
   | { screen: 'spread'; id: string }
-  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number }
+  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number; area?: 'love' | 'career' | 'finance' | 'health' }
   | { screen: 'sign'; sign: string }
   | { screen: 'chineseSign'; sign: string }
   | { screen: 'moon'; year?: number; month?: number }
@@ -132,6 +132,8 @@ export function appTarget(route: Route, ctx: LinkContext = {}): AppTarget | null
       return { screen: 'horoscope', sign: route.sign, period: 'month' }
     case 'yearlyHoroscopeSign':
       return { screen: 'horoscope', sign: route.sign, period: 'year', year: route.year }
+    case 'lifeAreaHoroscope':
+      return { screen: 'horoscope', sign: route.sign, period: 'day', area: route.area }
     case 'chineseSign':
       return { screen: 'chineseSign', sign: route.sign }
     case 'moonCalendarMonth':

@@ -6,6 +6,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowRight, CreditCard, HelpCircle, MessageCircle, Shield, Sparkles, Stars, type LucideIcon } from 'lucide-react'
 import { seoTitle } from '@/features/legal/server'
+import { FAQ_CATEGORIES, type FaqCategory } from '@/features/marketing/faqCategories'
 import { getTranslator } from '@/i18n/server'
 import { isLocale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -18,68 +19,14 @@ import { ButtonLink, Container, Faq } from '@/ui/primitives'
 
 type Props = PageProps<'/[lang]/faq'>
 
-const CATEGORIES: { id: string; titleKey: string; Icon: LucideIcon; questions: [q: string, a: string][] }[] = [
-  {
-    id: 'general',
-    titleKey: 'faqPage.category.general',
-    Icon: HelpCircle,
-    questions: [
-      ['faqPage.general.what.q', 'faqPage.general.what.a'],
-      ['faqPage.general.how.q', 'faqPage.general.how.a'],
-      ['faqPage.general.accurate.q', 'faqPage.general.accurate.a'],
-    ],
-  },
-  {
-    id: 'astroTarot',
-    titleKey: 'faqPage.category.astroTarot',
-    Icon: Stars,
-    questions: [
-      ['faqPage.astro.sunMoon.q', 'faqPage.astro.sunMoon.a'],
-      ['faqPage.astro.elements.q', 'faqPage.astro.elements.a'],
-      ['faqPage.astro.tarotAstro.q', 'faqPage.astro.tarotAstro.a'],
-      ['faqPage.astro.majorArcana.q', 'faqPage.astro.majorArcana.a'],
-      ['faqPage.astro.reversed.q', 'faqPage.astro.reversed.a'],
-      ['faqPage.astro.prediction.q', 'faqPage.astro.prediction.a'],
-      ['faqPage.interpret.q', 'faqPage.interpret.a'],
-      ['faqPage.meaningLove.q', 'faqPage.meaningLove.a'],
-      ['faqPage.layout.q', 'faqPage.layout.a'],
-      ['faqPage.combinations.q', 'faqPage.combinations.a'],
-    ],
-  },
-  {
-    id: 'pricing',
-    titleKey: 'faqPage.category.pricing',
-    Icon: CreditCard,
-    questions: [
-      ['pricesPage.faq.payment.q', 'pricesPage.faq.payment.a'],
-      ['pricesPage.faq.trial.q', 'pricesPage.faq.trial.a'],
-      ['pricesPage.faq.trialDetails.q', 'pricesPage.faq.trialDetails.a'],
-      ['pricesPage.faq.cancel.q', 'pricesPage.faq.cancel.a'],
-      ['faqPage.pricing.refund.q', 'faqPage.pricing.refund.a'],
-    ],
-  },
-  {
-    id: 'features',
-    titleKey: 'faqPage.category.features',
-    Icon: Sparkles,
-    questions: [
-      ['faqPage.features.layouts.q', 'faqPage.features.layouts.a'],
-      ['pricesPage.faq.astro.q', 'pricesPage.faq.astro.a'],
-      ['faqPage.features.pdf.q', 'faqPage.features.pdf.a'],
-      ['faqPage.features.save.q', 'faqPage.features.save.a'],
-    ],
-  },
-  {
-    id: 'privacy',
-    titleKey: 'faqPage.category.privacy',
-    Icon: Shield,
-    questions: [
-      ['pricesPage.faq.data.q', 'pricesPage.faq.data.a'],
-      ['faqPage.privacy.anonymous.q', 'faqPage.privacy.anonymous.a'],
-      ['faqPage.privacy.delete.q', 'faqPage.privacy.delete.a'],
-    ],
-  },
-]
+/** The icon of each category (the questions: src/features/marketing/faqCategories.ts). */
+const ICONS: Record<FaqCategory['id'], LucideIcon> = {
+  general: HelpCircle,
+  astroTarot: Stars,
+  pricing: CreditCard,
+  features: Sparkles,
+  privacy: Shield,
+}
 
 async function locale(props: Props) {
   const { lang } = await props.params
@@ -104,8 +51,9 @@ export default async function FaqPage(props: Props) {
   const lang = await locale(props)
   const { t } = await getTranslator(lang)
   const url = href(lang, { key: 'faq' })
-  const categories = CATEGORIES.map((c) => ({
+  const categories = FAQ_CATEGORIES.map((c) => ({
     ...c,
+    Icon: ICONS[c.id],
     title: t(c.titleKey),
     items: c.questions.map(([q, a]) => ({ question: t(q), answer: t(a) })),
   }))

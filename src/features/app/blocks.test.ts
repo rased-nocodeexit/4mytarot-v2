@@ -24,6 +24,8 @@ describe('app blocks', () => {
     expect(appLink('x', '/en/guide/was-ist-tarot/').app).toEqual({ screen: 'article', kind: 'guide', slug: 'was-ist-tarot' })
     expect(appLink('x', 'https://4mytarot.com/de/impressum/').app).toEqual({ screen: 'legal', page: 'imprint' })
     expect(appLink('x', '/de/horoskope/heute/widder/').app).toEqual({ screen: 'horoscope', sign: 'aries', period: 'day' })
+    expect(appLink('x', '/de/horoskope/liebe/widder/').app).toEqual({ screen: 'horoscope', sign: 'aries', period: 'day', area: 'love' })
+    expect(appLink('x', 'https://4mytarot.com/tr/burclar/saglik/aslan/').app).toEqual({ screen: 'horoscope', sign: 'leo', period: 'day', area: 'health' })
     expect(appLink('x', 'https://example.com/a')).toEqual({ text: 'x', url: 'https://example.com/a', app: null })
     expect(appLink('x', '/de/gibt-es-nicht/').app).toBeNull()
   })

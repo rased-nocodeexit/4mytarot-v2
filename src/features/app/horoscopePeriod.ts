@@ -10,14 +10,42 @@
  *             month, or the nearest written issue: @core/data/monthlyHoroscope monthlyIssueKey)
  *   year      1 Jan … 31 Dec of the shown year   (/horoscopes/<year>/<sign>)
  *
+ *   area      ?area=love|career|finance|health: the life-area page (/horoscopes/<area>/<sign>),
+ *             today's text with this week's Moon and card. The website has no other period
+ *             for an area, so `area` goes with period=day (the default) only.
+ *
  * Pure module (day keys in, day keys out), covered by horoscopePeriod.test.ts.
  */
 import { addDays, mondayKeyOf } from '@/features/astro/fresh/sky'
+import { LIFE_AREAS, type LifeArea } from '@/routes/astro'
 
 export const APP_HOROSCOPE_PERIODS = ['day', 'tomorrow', 'week', 'month', 'year'] as const
 export type AppHoroscopePeriod = (typeof APP_HOROSCOPE_PERIODS)[number]
 
 export const isAppHoroscopePeriod = (value: string): value is AppHoroscopePeriod => (APP_HOROSCOPE_PERIODS as readonly string[]).includes(value)
+
+export interface AppHoroscopeQuery {
+  period: AppHoroscopePeriod
+  /** period=year only: the year asked for (null = the default year). */
+  year: number | null
+  /** A life area (period=day only); null = the general horoscope. */
+  area: LifeArea | null
+}
+
+/**
+ * The query of the horoscope endpoint, or the field that is wrong: `period` (unknown, or not
+ * `day` together with an area), `year` (without period=year, or not four digits), `area` (unknown).
+ */
+export function parseHoroscopeQuery(params: URLSearchParams): AppHoroscopeQuery | { error: 'period' | 'year' | 'area' } {
+  const period = params.get('period') ?? 'day'
+  if (!isAppHoroscopePeriod(period)) return { error: 'period' }
+  const rawYear = params.get('year')
+  if (rawYear !== null && (period !== 'year' || !/^\d{4}$/.test(rawYear))) return { error: 'year' }
+  const rawArea = params.get('area')
+  if (rawArea !== null && !(LIFE_AREAS as readonly string[]).includes(rawArea)) return { error: 'area' }
+  if (rawArea !== null && period !== 'day') return { error: 'period' }
+  return { period, year: rawYear === null ? null : Number(rawYear), area: rawArea as LifeArea | null }
+}
 
 export interface DayRange {
   /** First and last Zurich day of the period, YYYY-MM-DD, both inclusive. */
