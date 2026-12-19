@@ -17,11 +17,11 @@
       "nested": false
     },
     "tarotOnline": {
-      "app": "/reading/new",
+      "app": "/quick-draw",
       "nested": false
     },
     "tarotFree": {
-      "app": "/reading/new",
+      "app": "/quick-draw",
       "nested": false
     },
     "tarotSpreads": {
@@ -140,6 +140,18 @@
       "app": "/contact",
       "nested": false
     },
+    "about": {
+      "app": "/pages/about",
+      "nested": false
+    },
+    "faq": {
+      "app": "/pages/faq",
+      "nested": false
+    },
+    "whyUs": {
+      "app": "/pages/why-us",
+      "nested": false
+    },
     "privacy": {
       "app": "/legal/privacy",
       "nested": false
@@ -206,6 +218,9 @@
       "dashboard": "mein-bereich",
       "profile": "profil",
       "contact": "kontakt",
+      "about": "ueber-uns",
+      "faq": "faq",
+      "whyUs": "warum-4mytarot",
       "privacy": "datenschutz",
       "terms": "agb",
       "imprint": "impressum",
@@ -249,6 +264,9 @@
       "dashboard": "my-account",
       "profile": "profile",
       "contact": "contact",
+      "about": "about",
+      "faq": "faq",
+      "whyUs": "why-4mytarot",
       "privacy": "privacy-policy",
       "terms": "terms",
       "imprint": "imprint",
@@ -292,6 +310,9 @@
       "dashboard": "mi-cuenta",
       "profile": "perfil",
       "contact": "contacto",
+      "about": "nosotros",
+      "faq": "preguntas-frecuentes",
+      "whyUs": "por-que-4mytarot",
       "privacy": "privacidad",
       "terms": "terminos",
       "imprint": "aviso-legal",
@@ -335,6 +356,9 @@
       "dashboard": "mio-account",
       "profile": "profilo",
       "contact": "contatto",
+      "about": "chi-siamo",
+      "faq": "domande-frequenti",
+      "whyUs": "perche-4mytarot",
       "privacy": "privacy",
       "terms": "termini",
       "imprint": "note-legali",
@@ -378,6 +402,9 @@
       "dashboard": "mon-compte",
       "profile": "profil",
       "contact": "contact",
+      "about": "a-propos",
+      "faq": "faq",
+      "whyUs": "pourquoi-4mytarot",
       "privacy": "confidentialite",
       "terms": "conditions",
       "imprint": "mentions-legales",
@@ -421,6 +448,9 @@
       "dashboard": "hesabim",
       "profile": "profil",
       "contact": "iletisim",
+      "about": "hakkimizda",
+      "faq": "sss",
+      "whyUs": "neden-4mytarot",
       "privacy": "gizlilik",
       "terms": "kosullar",
       "imprint": "yasal",
