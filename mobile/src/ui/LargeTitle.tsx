@@ -76,8 +76,7 @@ export function FadingHeaderTitle({ title, scrollY, threshold }: { title: string
       numberOfLines={1}
       maxFontSizeMultiplier={1.3}
       // The page shows the same title as a heading; screen readers read that one.
-      accessibilityElementsHidden
-      importantForAccessibility="no-hide-descendants"
+      aria-hidden
       style={[{ fontFamily: fonts.display, fontSize: 21, color: colors.ink, maxWidth: width - 136 }, style]}
     >
       {title}

@@ -32,6 +32,7 @@ import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { radius, space } from '@/ui/theme';
 
 import { EnergyCalendar, EnergyCurve } from './charts';
+import { keyDateLabel } from './hub';
 
 /** An eyebrow label and its text. */
 export function Section({ label, text, icon, children }: { label: string; text?: string | null; icon?: IconName; children?: ReactNode }) {
@@ -400,7 +401,7 @@ function MonthlyMessageView({ row }: { row: MonthlyMessageRow }) {
 }
 
 function MonthlyOutlookView({ row }: { row: MonthlyOutlookRow }) {
-  const { t } = useSettings();
+  const { lang, t } = useSettings();
   const styles = useStyles();
   return (
     <>
@@ -433,7 +434,7 @@ function MonthlyOutlookView({ row }: { row: MonthlyOutlookRow }) {
                   <View key={i} style={styles.dateRow}>
                     <View style={styles.datePill}>
                       <AppText variant="smallStrong" accent>
-                        {d.date}
+                        {keyDateLabel(d.date, row.monthStart, lang)}
                       </AppText>
                     </View>
                     <AppText variant="small" style={styles.flex}>

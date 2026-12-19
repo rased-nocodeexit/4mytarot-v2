@@ -1,4 +1,5 @@
 import { recurringCards, cleanNote, sortReadings } from '@/lib/journal';
+import { frenchSpacing } from '@/lib/typography';
 import { routeForUrl, shiftTime } from '@/notifications/links';
 
 describe('notification links', () => {
@@ -37,5 +38,13 @@ describe('journal', () => {
     expect(cleanNote('  ')).toBeNull();
     expect(cleanNote('a\r\nb ')).toBe('a\nb');
     expect(cleanNote('x'.repeat(3000))).toHaveLength(2000);
+  });
+});
+
+describe('French spacing', () => {
+  it('keeps ? ! : ; and » with the word before them', () => {
+    expect(frenchSpacing('Quel petit pas te semble juste ?', 'fr')).toBe('Quel petit pas te semble juste ?');
+    expect(frenchSpacing('« Tarot » : oui !', 'fr')).toBe('« Tarot » : oui !');
+    expect(frenchSpacing('What now ?', 'en')).toBe('What now ?');
   });
 });

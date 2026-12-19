@@ -210,6 +210,7 @@ function ElementBalance({ signs }: { signs: ProfileSigns }) {
 }
 
 function Synergy({ sun, moon }: { sun: Sign; moon: Sign }) {
+  const { tablet } = useLayout();
   const { t } = useSettings();
   const styles = useStyles();
   const { colors } = useTheme();
@@ -257,11 +258,11 @@ function Synergy({ sun, moon }: { sun: Sign; moon: Sign }) {
       <Section label={t(w('astroProfile.compatibility.tarotTip'))} text={t(w(`astroSynergy.tarotInfluence.${dynamic}`))} icon="albums-outline" />
       <View style={styles.trio}>
         {(['strength', 'challenge', 'advice'] as const).map((k) => (
-          <View key={k} style={styles.trioItem}>
-            <AppText variant="caption" center>
+          <View key={k} style={[styles.trioItem, tablet ? styles.trioThird : styles.trioFull]}>
+            <AppText variant="caption" center={tablet}>
               {t(w(`astroProfile.compatibility.${k}Label`))}
             </AppText>
-            <AppText variant="smallStrong" center>
+            <AppText variant="smallStrong" center={tablet}>
               {t(w(`astroProfile.compatibility.${k}.${dynamic}`))}
             </AppText>
           </View>
@@ -406,7 +407,10 @@ const useStyles = makeStyles((c) => ({
   synergyHead: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
   influence: { flexDirection: 'row', gap: space.sm, alignItems: 'flex-start' },
   trio: { flexDirection: 'row', gap: space.sm, flexWrap: 'wrap' },
-  trioItem: { flexGrow: 1, flexBasis: 90, gap: 2, padding: space.sm + 2, borderRadius: radius.control, backgroundColor: c.surfaceSunken },
+  trioThird: { flexBasis: 90 },
+  trioFull: { flexBasis: '100%' },
+  // Three short phrases side by side on tablets; stacked on phones, where three columns broke words apart.
+  trioItem: { flexGrow: 1, gap: 2, padding: space.sm + 2, borderRadius: radius.control, backgroundColor: c.surfaceSunken },
   analysis: { gap: space.lg },
   center: { alignItems: 'center', paddingVertical: space.xl },
   item: { gap: 2 },

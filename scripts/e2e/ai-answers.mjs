@@ -255,10 +255,14 @@ function weeklyEnergy(lang) {
   ].join('\n')
 }
 
-function monthlyOutlook(lang) {
+const GERMAN_MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
+
+function monthlyOutlook(lang, prompt) {
+  // The prompt names the month in German ("5. Dezember: …"); the stand-in answers in kind.
+  const month = GERMAN_MONTHS.find((m) => new RegExp(`\\d\\. ${m}\\b`).test(prompt)) ?? GERMAN_MONTHS.find((m) => prompt.includes(m)) ?? 'Januar'
   return [
     `ÜBERBLICK: ${say(lang, 0, 3)}`,
-    `SCHLÜSSELDATEN:\n- 5. Januar: ${say(lang, 3, 1)}\n- 13. Januar: ${say(lang, 5, 1)}\n- 21. Januar: ${say(lang, 8, 1)}`,
+    `SCHLÜSSELDATEN:\n- 5. ${month}: ${say(lang, 3, 1)}\n- 13. ${month}: ${say(lang, 5, 1)}\n- 21. ${month}: ${say(lang, 8, 1)}`,
     `HERAUSFORDERUNGEN: ${say(lang, 2, 2)}`,
     `CHANCEN: ${say(lang, 5, 2)}`,
     `RATSCHLAG: ${say(lang, 9, 2)}`,
@@ -304,7 +308,7 @@ export function answerFor(system, user) {
     return `BOTSCHAFT: ${say(lang, 1, 3)}\n\n${say(lang, 6, 2)}\nFOKUS_IMPULS: ${say(lang, 4, 2)}\nHERAUSFORDERUNGS_IMPULS: ${say(lang, 7, 2)}`
   }
   if (prompt.includes('(BOTSCHAFT:, IMPULS:)') || prompt.includes('weekly impulse')) return `BOTSCHAFT: ${say(lang, 2, 3)}\nIMPULS: ${say(lang, 10, 1)}`
-  if (prompt.includes('SCHLÜSSELDATEN:')) return monthlyOutlook(lang)
+  if (prompt.includes('SCHLÜSSELDATEN:')) return monthlyOutlook(lang, prompt)
   if (prompt.includes('TAGESWERTE:')) return weeklyEnergy(lang)
   if (Object.values(ANNUAL_LABELS).some((l) => prompt.includes(`${l[12]}:`))) return annualReading(lang)
   if (prompt.includes('personalized weekly horoscope')) return weeklyHoroscope(lang)

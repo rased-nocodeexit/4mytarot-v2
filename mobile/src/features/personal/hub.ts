@@ -244,3 +244,19 @@ export const PREVIEW_SECTIONS: Record<PersonalType, readonly string[]> = {
   'annual-reading': ['annualReading.cardOverview', 'annualReading.overallTheme', 'annualReading.overallAdvice'],
   'personal-summary': ['dashboard.personalSummary.synthesisTitle', 'dashboard.personalSummary.focusPoints', 'dashboard.personalSummary.astroProfile', 'dashboard.personalSummary.frequentCards'],
 };
+
+/**
+ * A key date of the monthly outlook in the reader's language. The server asks the model for
+ * "5. Dezember" (German month names in every language); with the day number and the month the
+ * outlook belongs to, the app writes it as a localized date ("5 décembre"). Anything else is
+ * shown as the model wrote it.
+ */
+export function keyDateLabel(date: string, monthStart: string | null | undefined, lang: string): string {
+  const day = /^\s*(\d{1,2})\./.exec(date);
+  const month = /^(\d{4})-(\d{2})/.exec(monthStart ?? '');
+  if (!day || !month) return date;
+  const d = Number(day[1]);
+  const at = new Date(Date.UTC(Number(month[1]), Number(month[2]) - 1, d, 12));
+  if (d < 1 || at.getUTCDate() !== d) return date;
+  return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(at);
+}
