@@ -102,7 +102,8 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
           animation: 'default',
         }}
       >
-        <Stack.Protected guard={settings.onboarded}>
+        {/* A blocked screen goes to the other group (without redirectTo the router falls back to an arbitrary screen: a fresh install opened the astro profile). */}
+        <Stack.Protected guard={settings.onboarded} redirectTo="onboarding">
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="draw/[spread]" options={{ title: '', gestureEnabled: false }} />
           <Stack.Screen name="reading/[id]" options={{ title: t('journal.title') }} />
@@ -127,7 +128,7 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="profile/birth" options={{ title: t('birth.title') }} />
           <Stack.Screen name="settings/index" options={{ title: t('tabs.settings') }} />
         </Stack.Protected>
-        <Stack.Protected guard={!settings.onboarded}>
+        <Stack.Protected guard={!settings.onboarded} redirectTo="(tabs)">
           <Stack.Screen name="onboarding" options={{ headerShown: false }} />
         </Stack.Protected>
       </Stack>
