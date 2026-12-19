@@ -116,7 +116,8 @@ const useStyles = makeStyles((c) => ({
     justifyContent: 'center',
   },
   segmentTight: { paddingHorizontal: space.sm + 2 },
-  segmentFit: { flexBasis: 0, paddingHorizontal: space.sm, paddingVertical: 4 },
+  // Content width first, shrinking (and wrapping) only when the row is too narrow.
+  segmentFit: { flexShrink: 1, paddingHorizontal: space.md, paddingVertical: 4 },
   selected: { backgroundColor: c.accent },
   pressed: { opacity: 0.7 },
   label: { fontFamily: fonts.bodyMedium, fontSize: 14, lineHeight: 18, color: c.inkMuted },
