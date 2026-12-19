@@ -56,6 +56,10 @@ store size. The status bar (9:41) is drawn by the frame. Consequences to keep ho
 - Shot 1 shows the daily card face down ("tap the card to turn it over"), as a user sees it first.
 - Shot 8 is the Settings screen with the reminder row; the notification banner suggested in the
   plan is not composited.
+- The cards in shots 4 and 5 are whatever the demo draw produced (the English board shows The Devil,
+  which the content rules below advise against); the journal (shot 6) shows the demo account's
+  saved readings, whose questions are German in every language. **TODO(client):** retake those
+  per language with suitable demo data if that matters for the listing.
 - To redo them: see the milestone 5 report (scripts `store-raw.cjs`, `flow2.cjs`, `compose.cjs`
   were kept outside the repository); or capture on simulators / devices with the same captions.
 
