@@ -374,7 +374,8 @@ export default function Ritual() {
             </AppText>
             {phase === 'reveal' && !allRevealed ? (
               <AppText muted center>
-                {copy.clickToReveal || t('draw.revealHint')}
+                {/* The website's line says 'click'; the app's says 'tap'. */}
+                {t('draw.revealHint')}
               </AppText>
             ) : null}
             {phase === 'result' && result.status === 'ok' ? (
