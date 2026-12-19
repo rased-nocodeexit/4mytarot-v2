@@ -426,6 +426,7 @@ export const en = {
     keyDays: 'Key days',
     keyPeriods: 'Key periods',
     pending: "Tomorrow's horoscope is not written yet. Please look again later.",
+    toToday: 'Read today’s horoscope',
     offline: 'You are offline. This is the copy from {time}.',
     unavailable: 'This horoscope cannot be loaded right now. Please check your connection and try again.',
     teaserTitle: '{sign} today',

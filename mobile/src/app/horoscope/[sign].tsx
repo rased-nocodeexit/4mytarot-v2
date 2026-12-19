@@ -19,6 +19,7 @@ import { useBirth } from '@/state/birth';
 import { useContent } from '@/state/content';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
+import { Button } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
 import { Icon } from '@/ui/Icon';
 import { Appear } from '@/ui/motion';
@@ -86,6 +87,8 @@ export default function HoroscopeScreen() {
   const publicBody = data ? (
     <>
       {data.source === 'pending' ? <Notice text={data.note ?? t('horoscope.pending')} /> : data.note ? <Notice text={data.note} /> : null}
+      {/* Tomorrow not written yet: the note promises today's text, so offer it (the website links to today). */}
+      {data.source === 'pending' ? <Button kind="secondary" icon="sunny-outline" label={t('horoscope.toToday')} onPress={() => setPeriod('day')} /> : null}
       {data.sections.map((s, i) => (
         <Appear key={s.key} index={i}>
           <Panel tone={i === 0 ? 'feature' : 'raised'}>

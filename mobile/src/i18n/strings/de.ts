@@ -422,6 +422,7 @@ export const de: Strings = {
     keyDays: 'Wichtige Tage',
     keyPeriods: 'Wichtige Phasen',
     pending: 'Das Horoskop für morgen ist noch nicht geschrieben. Schau später noch einmal vorbei.',
+    toToday: 'Zum Horoskop für heute',
     offline: 'Du bist offline. Das ist die Fassung von {time}.',
     unavailable: 'Dieses Horoskop lässt sich gerade nicht laden. Prüfe deine Verbindung und versuche es noch einmal.',
     teaserTitle: '{sign} heute',

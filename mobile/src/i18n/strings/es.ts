@@ -422,6 +422,7 @@ export const es: Strings = {
     keyDays: 'Días clave',
     keyPeriods: 'Periodos clave',
     pending: 'El horóscopo de mañana aún no está escrito. Vuelve a mirar más tarde.',
+    toToday: 'Ver el horóscopo de hoy',
     offline: 'Estás sin conexión. Esta es la versión de {time}.',
     unavailable: 'Ahora no se puede cargar este horóscopo. Revisa tu conexión e inténtalo de nuevo.',
     teaserTitle: '{sign} hoy',

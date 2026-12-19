@@ -422,6 +422,7 @@ export const fr: Strings = {
     keyDays: 'Jours clés',
     keyPeriods: 'Périodes clés',
     pending: 'L’horoscope de demain n’est pas encore écrit. Reviens plus tard.',
+    toToday: 'Lire l’horoscope du jour',
     offline: 'Tu es hors ligne. Voici la version de {time}.',
     unavailable: 'Impossible de charger cet horoscope pour le moment. Vérifie ta connexion et réessaie.',
     teaserTitle: '{sign} aujourd’hui',

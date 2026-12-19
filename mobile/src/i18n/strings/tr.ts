@@ -422,6 +422,7 @@ export const tr: Strings = {
     keyDays: 'Önemli günler',
     keyPeriods: 'Önemli dönemler',
     pending: 'Yarının burç yorumu henüz yazılmadı. Lütfen daha sonra tekrar bak.',
+    toToday: 'Bugünün burç yorumunu oku',
     offline: 'Çevrimdışısın. Bu, {time} tarihli kopya.',
     unavailable: 'Bu burç yorumu şu anda yüklenemiyor. Bağlantını kontrol edip tekrar dene.',
     teaserTitle: 'Bugün {sign}',
