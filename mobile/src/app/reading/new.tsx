@@ -277,19 +277,21 @@ export default function NewReading() {
                       selected={state.spread === s.id}
                       onPress={() => dispatch({ type: 'spread', id: s.id })}
                     />
+                    {/* Right under the chosen locked spread: at the end of the list it was off screen, next to a disabled button. */}
+                    {state.spread === s.id && !access.open ? (
+                      <View style={styles.inlineLock}>
+                        <Locked
+                          title={s.subscriptionOnly ? copy.subscriptionRequired : copy.premiumRequired}
+                          text={s.subscriptionOnly ? copy.subscriptionLayoutHint : copy.premiumLayoutHint}
+                          compact
+                        />
+                      </View>
+                    ) : null}
                   </Appear>
                 );
               })}
             </View>
           )}
-
-          {state.step === 'spread' && chosenSpread && chosenAccess && !chosenAccess.open ? (
-            <Locked
-              title={chosenSpread.subscriptionOnly ? copy.subscriptionRequired : copy.premiumRequired}
-              text={chosenSpread.subscriptionOnly ? copy.subscriptionLayoutHint : copy.premiumLayoutHint}
-              compact
-            />
-          ) : null}
 
           {last && chosenSpread && chosenAccess?.open && chosenAccess.via === 'credit' ? (
             <Notice text={t('draw.creditNote', { count: entitlements?.singleReadings ?? 0 })} />
@@ -462,5 +464,6 @@ const useStyles = makeStyles((c) => ({
   flex: { flex: 1 },
   spread: { gap: space.sm, padding: space.lg, borderRadius: radius.card, borderWidth: 1, borderColor: c.line, backgroundColor: c.surfaceRaised },
   spreadLocked: { backgroundColor: c.surface },
+  inlineLock: { marginTop: space.sm },
   spreadHead: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
 }));
