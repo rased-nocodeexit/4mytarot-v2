@@ -92,7 +92,7 @@ const SCREEN_ROUTES: Record<string, string> = {
   myReadings: 'journal',
   dashboard: 'account',
   profile: 'account',
-  astroProfile: 'account',
+  astroProfile: 'astroProfile',
 }
 
 const LEGAL_ROUTES: Record<string, string> = {
@@ -102,6 +102,7 @@ const LEGAL_ROUTES: Record<string, string> = {
   disclaimer: 'disclaimer',
   adsDisclaimer: 'ads-disclaimer',
   affiliateTerms: 'affiliate-terms',
+  accountDeletion: 'delete-account',
 }
 
 /** The app screen of a website route, or null when the app has none. */

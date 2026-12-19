@@ -30,6 +30,7 @@ const PLAIN: Record<string, string> = {
   premium: '/paywall',
   journal: '/journal',
   account: '/settings',
+  astroProfile: '/astro',
   combinations: '/combinations',
 };
 

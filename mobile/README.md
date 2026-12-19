@@ -137,6 +137,7 @@ Read by `app.config.ts` at build time (EAS environment variables, or a local `.e
 | `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID` | Google sign-in on iOS (also gives the config plugin's URL scheme) | unset: hidden on iOS |
 | `EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID` | Google sign-in on Android (the OAuth client registered with package + SHA-1; only checked for presence) | unset: hidden on Android |
 | `EXPO_PUBLIC_GOOGLE_IOS_URL_SCHEME` | explicit `com.googleusercontent.apps.…` scheme (normally derived) | derived |
+| `APP_LINK_DOMAINS` | Universal links / Android App Links: website pages open the app (`4mytarot.com`, comma separated). Turn it on once the website serves its association files (server: `APPLE_TEAM_ID` + `APPLE_BUNDLE_ID`, `ANDROID_PACKAGE` + `ANDROID_CERT_SHA256`) | unset: off |
 | `EXPO_PUBLIC_PAYWALL_PREVIEW` | `1`: web preview only, paywall with a made-up offering (screenshots); ignored on iOS / Android | unset |
 
 Google sign-in is shown on a platform only when the web client id **and** that platform's
@@ -299,6 +300,24 @@ clients, RevenueCat keys and products (until then purchases are off and locked p
 that premium from 4mytarot.com already works in the app), store listings and screenshots.
 Native-only behaviour that the web preview cannot show (haptics, the share sheet with a picture,
 PDF sharing, notifications, Apple / Google sign-in) needs a development build on a device.
+
+## Universal links and Android App Links (milestone 5)
+
+With `APP_LINK_DOMAINS=4mytarot.com` (EAS environment) the iOS build gets `applinks:` and
+`webcredentials:` associated domains and the Android build one verified intent filter with the
+claimed pages of all six languages (`app.config.ts`, from `src/lib/webRoutes.json`).
+
+- Every incoming URL passes `src/app/+native-intent.tsx`: a claimed page opens its screen at once
+  (`src/lib/webLinks.ts`, offline too); a page below a claimed folder (a card, a sign, an article)
+  is resolved by `GET /api/app/v1/link` (old slugs and the site's 301s included), with the folder's
+  screen when offline; a page the app has no screen for opens in the system browser. The app's own
+  scheme (`fourmytarot://card/16`) and notification links are unchanged.
+- Articles open in the page's language (`/articles/<kind>/<slug>?lang=fr`); the app's language stays.
+- The table comes from the website (`npm run app:web-routes` in the repository root; a website
+  test fails when the copy is stale). Server side: docs/app/API.md "Universal links".
+- To check on a device: iOS Notes / Messages with a link (long-press shows "Open in 4mytarot");
+  Android `adb shell pm get-app-links com.fourmytarot.app` (state `verified`) and
+  `adb shell am start -a android.intent.action.VIEW -d https://4mytarot.com/de/lexikon/`.
 
 ## Later
 

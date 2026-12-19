@@ -130,3 +130,9 @@ export const useLang = (): Lang => useContext(SettingsContext)?.lang ?? 'en';
 
 /** Shorthand for components that only need texts. */
 export const useT = () => useSettings().t;
+
+/** The UI language outside React (e.g. while routing an incoming link): stored choice, else the device's. */
+export async function storedLanguage(): Promise<Lang> {
+  const stored = parse(await AsyncStorage.getItem(KEY).catch(() => null));
+  return stored?.lang ?? deviceLanguage();
+}

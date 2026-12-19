@@ -4,6 +4,7 @@ import { useMemo } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 
 import type { Article, ArticleKind } from '@/api/libraryTypes';
+import { isLang, type Lang } from '@/content/types';
 import { Blocks } from '@/features/blocks/Blocks';
 import { otherAreas } from '@/features/library/articles';
 import { articleHref, useArticleMeta, useCardKey } from '@/features/library/ArticleTile';
@@ -33,8 +34,12 @@ const KINDS: readonly ArticleKind[] = ['guide', 'card', 'blog'];
 
 /** The native article reader: hero, long-form text, the page's modules, FAQ, related cards, CTA. */
 export default function ArticleScreen() {
-  const { kind, slug } = useLocalSearchParams<{ kind: string; slug: string }>();
-  const { lang, t } = useSettings();
+  const params = useLocalSearchParams<{ kind: string; slug: string; lang?: string }>();
+  const { kind, slug } = params;
+  const settings = useSettings();
+  const { t } = settings;
+  // Articles exist per language: a website link to another language's article opens it in that one.
+  const lang = isLang(params.lang) ? params.lang : settings.lang;
   const valid = KINDS.includes(kind as ArticleKind);
   const state = useArticle(lang, (valid ? kind : 'guide') as ArticleKind, valid ? decodeURIComponent(slug ?? '') : '');
   const title = state.data?.title ?? '';
@@ -58,7 +63,7 @@ export default function ArticleScreen() {
         <ErrorState code="not_found" />
       ) : (
         <RemoteView state={state} skeleton={<ReaderSkeleton />}>
-          {(article) => <Reader article={article} />}
+          {(article) => <Reader article={article} lang={lang} />}
         </RemoteView>
       )}
     </Screen>
@@ -78,8 +83,8 @@ function ReaderSkeleton() {
   );
 }
 
-function Reader({ article }: { article: Article }) {
-  const { lang, t } = useSettings();
+function Reader({ article, lang }: { article: Article; lang: Lang }) {
+  const { t } = useSettings();
   const styles = useStyles();
   const list = useArticles(lang);
   const labels = list.data?.labels;

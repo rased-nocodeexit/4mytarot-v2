@@ -2,6 +2,7 @@ import NetInfo from '@react-native-community/netinfo';
 
 import { API_BASE } from '@/config';
 import type { Lang } from '@/content/types';
+import type { ResolvedWebLink } from '@/lib/webLinks';
 
 import type { AscendantResult, Horoscope, InsightsResponse, LexiconEntry, MoonMonth, Period, SignsBundle, ToolsBundle } from './astroTypes';
 import type { AccountSettings, DailyCardRecord, DailyCardState, PaymentsResponse, ProfilePatch } from './accountTypes';
@@ -130,6 +131,8 @@ export const api = {
   article: (lang: Lang, kind: ArticleKind, slug: string) =>
     client.request<Article>(`/api/app/v1/articles/${lang}/${kind}/${encodeURIComponent(slug)}`, { auth: false }),
   legal: (lang: Lang, page: LegalPageId) => client.request<LegalDoc>(`/api/app/v1/legal/${lang}/${page}`, { auth: false }),
+  /** The app screen of a website page (universal links below a claimed folder, src/lib/webLinks.ts). */
+  resolveLink: (url: string) => client.request<ResolvedWebLink>(`/api/app/v1/link?url=${encodeURIComponent(url)}`, { auth: false, timeoutMs: 4000 }),
   contact: (body: ContactBody) => client.request<{ ok: boolean; error?: string; fields?: string[] }>('/api/app/v1/contact', { method: 'POST', body, auth: false }),
   newsletter: (body: NewsletterBody) => client.request<{ ok: boolean }>('/api/app/v1/newsletter', { method: 'POST', body, auth: false }),
   resendVerification: (email: string, locale: Lang) => client.request<{ ok: true }>('/api/app/v1/auth/resend-verification', { method: 'POST', body: { email, locale }, auth: false }),

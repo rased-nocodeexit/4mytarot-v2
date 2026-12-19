@@ -638,9 +638,43 @@ subscriptions are cancelled by the subscriber in the store).
 | `REVENUECAT_WEBHOOK_SECRET` | RevenueCat webhook (unset = off) |
 | `REVENUECAT_PRODUCT_TIERS` | optional, extra store product ids: `id=monthly,id=yearly` |
 | `EXPO_ACCESS_TOKEN` | optional, only with Expo enhanced push security |
+| `APPLE_TEAM_ID` + `APPLE_BUNDLE_ID` | universal links: `/.well-known/apple-app-site-association` (unset = 404) |
+| `ANDROID_PACKAGE`, `ANDROID_CERT_SHA256` | Android App Links: `/.well-known/assetlinks.json` (fingerprints comma separated; unset = 404) |
 
 Also listed in `.env.example` and `docs/OPERATIONS.md`. After deploying run `npm run db:indexes`
 (new collections `pushDevices`, `revenuecatEvents`, `appleTokens`).
+
+## Universal links and Android App Links (milestone 5)
+
+Website pages the app has a screen for open the app when it is installed: the home page, daily
+card, reading, spreads (and each spread page), tools, lexicon (and each card), guide, card
+meanings, combinations, blog, horoscopes (every sign and period), signs, Chinese horoscope and
+animals, moon signs, moon calendar, full moon, retrogrades, ascendant, astro profile,
+compatibility, journal, my area, profile, contact, the legal pages and the account deletion page,
+in all six languages. Everything else (prices and checkout, login and password links from mails,
+partner area, admin) stays in the browser.
+
+- The table is `APP_LINK_ROUTES` in `src/features/app/universalLinks.ts`; the app keeps a copy with
+  every language's path in `mobile/src/lib/webRoutes.json` (`npm run app:web-routes`; a test fails
+  when they differ). After changing a slug in `src/routes/paths.ts`, regenerate it and ship an app
+  update (OTA is enough for the app side; Android's intent filters need a store build).
+- `GET /.well-known/apple-app-site-association` → `{ applinks: { details: [{ appIDs, components }] }, webcredentials }`
+  with `APPLE_TEAM_ID.APPLE_BUNDLE_ID`; `GET /.well-known/assetlinks.json` → the Digital Asset Links
+  statement for `ANDROID_PACKAGE` and `ANDROID_CERT_SHA256`. Both `application/json`, no redirect,
+  404 while their variables are unset.
+
+### GET /api/app/v1/link?url={website URL}
+
+The app screen of a page below a claimed folder (a lexicon card, a sign, an article; slugs live in
+the database), after the site's own redirects (old slugs, stored 301s, missing slash), as the
+proxy would answer a browser:
+
+```json
+{ "url": "https://4mytarot.com/fr/lexique/quatre-d-epees-tarot-lexikon/", "lang": "fr", "app": { "screen": "lexicon", "cardId": 53 } }
+```
+
+`app` is an `AppTarget` (see Long-form blocks) or `null` when the app has no screen (the app then
+opens `url` in the browser). 400 `invalid` for other hosts. Public, cached 10 minutes.
 
 ## Milestone 4: feature parity with the website
 
