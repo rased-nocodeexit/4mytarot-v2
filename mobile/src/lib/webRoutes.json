@@ -144,6 +144,10 @@
       "app": "/contact",
       "nested": false
     },
+    "partner": {
+      "app": "/partner",
+      "nested": false
+    },
     "about": {
       "app": "/pages/about",
       "nested": false
@@ -223,6 +227,7 @@
       "profile": "profil",
       "resetPassword": "passwort-zuruecksetzen",
       "contact": "kontakt",
+      "partner": "partner",
       "about": "ueber-uns",
       "faq": "faq",
       "whyUs": "warum-4mytarot",
@@ -270,6 +275,7 @@
       "profile": "profile",
       "resetPassword": "reset-password",
       "contact": "contact",
+      "partner": "partner",
       "about": "about",
       "faq": "faq",
       "whyUs": "why-4mytarot",
@@ -317,6 +323,7 @@
       "profile": "perfil",
       "resetPassword": "restablecer-contrasena",
       "contact": "contacto",
+      "partner": "partner",
       "about": "nosotros",
       "faq": "preguntas-frecuentes",
       "whyUs": "por-que-4mytarot",
@@ -364,6 +371,7 @@
       "profile": "profilo",
       "resetPassword": "reimposta-password",
       "contact": "contatto",
+      "partner": "partner",
       "about": "chi-siamo",
       "faq": "domande-frequenti",
       "whyUs": "perche-4mytarot",
@@ -411,6 +419,7 @@
       "profile": "profil",
       "resetPassword": "reinitialiser-mot-de-passe",
       "contact": "contact",
+      "partner": "partner",
       "about": "a-propos",
       "faq": "faq",
       "whyUs": "pourquoi-4mytarot",
@@ -458,6 +467,7 @@
       "profile": "profil",
       "resetPassword": "sifre-sifirla",
       "contact": "iletisim",
+      "partner": "partner",
       "about": "hakkimizda",
       "faq": "sss",
       "whyUs": "neden-4mytarot",

@@ -64,6 +64,8 @@ export const APP_LINK_ROUTES = {
   // The token in ?token= stays in the app's memory (mobile/src/lib/webLinks.ts, never a route param).
   resetPassword: { app: '/account/reset', nested: false },
   contact: { app: '/contact', nested: false },
+  // The programme page only; the partner dashboard links and set-password (one-time token) stay on the website.
+  partner: { app: '/partner', nested: false },
   about: { app: '/pages/about', nested: false },
   faq: { app: '/pages/faq', nested: false },
   whyUs: { app: '/pages/why-us', nested: false },
