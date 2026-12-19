@@ -49,6 +49,13 @@ export default function Draw() {
   }, [content.spreads]);
   const list = category ? content.spreads.filter((s) => s.categories.includes(category)) : content.spreads;
   const rauh = rauhnaechteInSeason(lang) ? tools.rauhnaechte : undefined;
+  // "Which spread fits": the written rows (they name a spread by its id), then one per spread whose
+  // page adds its own situation, as on the website's spreads hub.
+  const choose = useMemo(() => {
+    const rows = spreadsCopy.hub.choose;
+    const added = content.spreads.flatMap((s) => (s.detail?.situation && !rows.some((r) => r.spread === s.id) ? [{ situation: s.detail.situation, spread: s.id }] : []));
+    return [...rows, ...added];
+  }, [spreadsCopy.hub.choose, content.spreads]);
 
   return (
     <Screen wide>
@@ -155,19 +162,21 @@ export default function Draw() {
         })}
       </View>
 
-      {spreadsCopy.hub.choose.length ? (
+      {choose.length ? (
         <>
           <SectionHeader title={spreadsCopy.hub.chooseTitle} />
           <RowGroup>
-            {spreadsCopy.hub.choose.map((c, i) => {
-              const target = content.spreads.find((s) => s.name === c.spread);
+            {choose.map((c) => {
+              const target = content.spreads.find((s) => s.id === c.spread);
+              const isNewYear = c.spread === newYear.id;
+              if (!target && !isNewYear) return null;
               return (
                 <NavRow
-                  key={i}
+                  key={c.spread}
                   grouped
-                  title={c.spread}
+                  title={target ? target.name : newYear.name}
                   text={c.situation}
-                  onPress={() => (target ? router.push({ pathname: '/spread/[id]', params: { id: target.id } }) : router.push('/reading/new'))}
+                  onPress={() => (target ? router.push({ pathname: '/spread/[id]', params: { id: target.id } }) : router.push('/new-year' as Href))}
                 />
               );
             })}
