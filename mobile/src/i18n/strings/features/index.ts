@@ -6,11 +6,14 @@ import { cosmos } from './cosmos';
 import { extras } from './extras';
 import { forYou } from './forYou';
 import { library } from './library';
+import { partner } from './partner';
+import { passwordReset } from './passwordReset';
 import { profile } from './profile';
 import { readingFlow } from './readingFlow';
+import { sharing } from './sharing';
 import { ui } from './ui';
 
-const TABLES = { ui, readingFlow, forYou, compat, cosmos, library, profile, astroPlus, extras };
+const TABLES = { ui, readingFlow, forYou, compat, cosmos, library, profile, astroPlus, extras, partner, sharing, passwordReset };
 
 type English = { [K in keyof typeof TABLES]: (typeof TABLES)[K]['en'] };
 

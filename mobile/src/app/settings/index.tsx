@@ -12,6 +12,7 @@ import { initials } from '@/features/TabHeader';
 import { homeUrl } from '@/i18n/links';
 import { LANGUAGE_NAMES } from '@/i18n/translate';
 import { openExternal } from '@/lib/external';
+import { isPartnerUser } from '@/lib/partner';
 import { haptics } from '@/lib/haptics';
 import { DEFAULT_REMINDER_TIME, shiftTime } from '@/notifications/links';
 import { ensurePermission, permissionState } from '@/notifications/reminder';
@@ -192,6 +193,14 @@ export default function Settings() {
       </SettingsGroup>
     ) : null;
 
+  // Partners only: their area (code, numbers, credit notes). Everyone else finds the programme under help.
+  const partnerGroup =
+    signedIn && isPartnerUser(user) ? (
+      <SettingsGroup title={t('partner.app.programmeRow')}>
+        <SettingsRow icon="people-outline" tone="accent" title={t('partner.app.settingsRow')} text={t('partner.app.settingsRowText')} onPress={() => go('/partner')} />
+      </SettingsGroup>
+    ) : null;
+
   const preferences = (
     <>
       <SettingsGroup title={t('ui.appearance.title')} footer={t('ui.appearance.hint')}>
@@ -269,6 +278,9 @@ export default function Settings() {
         <SettingsRow icon="business-outline" title={t('settings.imprint')} onPress={() => go('/legal/imprint')} />
         <SettingsRow icon="information-circle-outline" title={t('profile.settings.disclaimer')} onPress={() => go('/legal/disclaimer')} />
         <SettingsRow icon="megaphone-outline" title={t('extras.legal.adsDisclaimer')} onPress={() => go('/legal/ads-disclaimer')} />
+        {!isPartnerUser(user) ? (
+          <SettingsRow icon="people-outline" title={t('partner.app.programmeRow')} text={t('partner.app.programmeRowText')} onPress={() => go('/partner')} />
+        ) : null}
         <SettingsRow icon="people-circle-outline" title={t('extras.legal.affiliateTerms')} onPress={() => go('/legal/affiliate-terms')} />
         <SettingsRow icon="trash-bin-outline" title={t('profile.settings.deleteAccountInfo')} onPress={() => go('/legal/delete-account')} />
         <SettingsRow icon="globe-outline" title={t('settings.website')} external onPress={() => void openExternal(homeUrl(lang))} />
@@ -300,6 +312,7 @@ export default function Settings() {
           <View style={styles.column}>
             {accountCard}
             {premiumGroup}
+            {partnerGroup}
             {help}
           </View>
           <View style={styles.column}>{preferences}</View>
@@ -308,6 +321,7 @@ export default function Settings() {
         <>
           {accountCard}
           {premiumGroup}
+          {partnerGroup}
           {preferences}
           {help}
         </>

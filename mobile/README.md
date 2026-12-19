@@ -344,18 +344,61 @@ All printed documents share one frame (`src/features/share/pdfDoc.ts` on `brandD
 buttons (`src/features/share/PdfActions.tsx`: save as PDF through the share sheet, print).
 Every text is escaped; card images are the website's (absolute URLs), other images are refused.
 
+### Partner area (milestone 5)
+
+The website's partner portal, native. Partners (role `partner` in `/api/me`) find it in Settings
+(own group "Partner programme"); everyone else finds "Partner programme" under help, which explains
+the programme and offers the application.
+
+| Screen | Route | Data |
+|---|---|---|
+| Dashboard: pending / paid out, commission per month (12 columns), code and personal link (copy, share), redemptions, new customers, next payout, conversion mix, latest commissions; gate (pending, rejected, no code yet) and paused notice as on the website | `/partner` | `GET /api/app/v1/partner?lang=` (bearer) |
+| Referrals (masked, commissioned or not) · commissions (type and status filters, total, release dates) · credit notes (paid / open totals, PDF: Quick Look or the share sheet) | `/partner/{referrals,commissions,statements}` | same answer; PDF `GET /api/partners/statements/{id}/pdf` with the bearer (expo-file-system download into the cache, `File.preview()` / expo-sharing) |
+| Link & code: code and link, the share kit (posts and HTML embeds in the app language, copy or share), link builder (home, daily card, reading, horoscopes × six languages), programme terms | `/partner/promote` | `promote` of the same answer |
+| Profile & payout, read only (payout method masked) + "Open on 4mytarot.com" | `/partner/account` | same answer, `web.account` |
+| Application: the website's fields, checks (same order), affiliate terms (`/legal/affiliate-terms`), success and duplicate / existing-account messages | `/partner/signup` | `POST /api/app/v1/partner/register` |
+
+- Copy uses `expo-clipboard`, files `expo-file-system` (both added in milestone 5: a new
+  development / store build is needed).
+- The partner answer stays in memory for a minute (`src/features/partner/usePartnerArea.ts`) and
+  is never written to the device (earnings and customer lines), unlike the offline copies of
+  `useRemote`. A credit-note PDF is kept in the cache folder only until the next one is opened.
+- Left to the website, opened in the system browser: changing the profile or the payout method
+  (needs the password and an e-mail confirmation; the app never receives the IBAN in clear) and
+  setting the password from the approval mail (a one-time token that signs in with a cookie session).
+- No purchase links: the link builder leaves out the pricing and premium pages.
+
 ## Universal links and Android App Links (milestone 5)
 
 With `APP_LINK_DOMAINS=4mytarot.com` (EAS environment) the iOS build gets `applinks:` and
 `webcredentials:` associated domains and the Android build one verified intent filter with the
 claimed pages of all six languages (`app.config.ts`, from `src/lib/webRoutes.json`).
 
-- Every incoming URL passes `src/app/+native-intent.tsx`: a claimed page opens its screen at once
+- Every incoming URL passes `src/app/+native-intent.tsx` (rules in `src/lib/incomingLinks.ts`): a claimed page opens its screen at once
   (`src/lib/webLinks.ts`, offline too); a page below a claimed folder (a card, a sign, an article)
   is resolved by `GET /api/app/v1/link` (old slugs and the site's 301s included), with the folder's
   screen when offline; a page the app has no screen for opens in the system browser. The app's own
   scheme (`fourmytarot://card/16`) and notification links are unchanged.
 - Articles open in the page's language (`/articles/<kind>/<slug>?lang=fr`); the app's language stays.
+- Shared analyses (`/de/astro-profil/<id>/`, `/de/kompatibilitaet-analyse/<id>/` in every language)
+  open their native viewers `/shared/astro/<id>` and `/shared/compat/<id>` at once (matched in the
+  app, no server round trip; the server's `/api/app/v1/link` knows them too). The data comes from
+  `GET /api/app/v1/share/{kind}/{id}`, never cached on the device; unknown or withdrawn links show
+  "Analysis not found". Sharing from the astro profile (premium analysis stored) and the East-West
+  result (saved first if needed) offers "Share link" (`POST /api/share` with the bearer, then the
+  system share sheet with the URL; "Disable link" withdraws it) next to "Share as image".
+- Password reset: the reset mail links to the website's reset page with `?token=`; the app claims
+  that page and opens `/account/reset` (new password twice, 8+ characters, then signed in via
+  `POST /api/app/v1/auth/reset`). The token goes from the URL straight into memory
+  (`src/lib/resetToken.ts`): never into a route or its params (a token arriving as a param, e.g.
+  through the app's own scheme, is removed from the params at once), storage, logs or analytics, and
+  only to that endpoint. Without the app the website's form works as before. Partner set-password
+  links stay on the website.
+- iOS opens universal links only when tapped (mail, Messages, Notes …): a link typed or pasted into
+  Safari, or tapped on a 4mytarot.com page, stays in Safari (long-press → "Open in 4mytarot" works).
+  Some mail apps open links in their own in-app browser first; the link then loads the website.
+- If `GET /api/app/v1/link` is missing (an older server: 404) or unreachable, any page below a
+  claimed folder opens the folder's own screen (`src/lib/incomingLinks.ts`, tested).
 - The table comes from the website (`npm run app:web-routes` in the repository root; a website
   test fails when the copy is stale). Server side: docs/app/API.md "Universal links".
 - To check on a device: iOS Notes / Messages with a link (long-press shows "Open in 4mytarot");
