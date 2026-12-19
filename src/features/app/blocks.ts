@@ -69,6 +69,8 @@ const SCREEN_ROUTES: Record<string, string> = {
   lifePathNumber: 'lifePath',
   rauhnaechte: 'rauhnaechte',
   lexicon: 'lexicon',
+  gallery: 'lexicon',
+  tarotGroup: 'lexicon',
   tarotSpreads: 'spreads',
   guide: 'articles',
   guideCards: 'articles',

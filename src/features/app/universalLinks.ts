@@ -41,6 +41,7 @@ export const APP_LINK_ROUTES = {
   lifePathNumber: { app: '/tools/life-path', nested: false },
   rauhnaechte: { app: '/rauhnaechte', nested: false },
   lexicon: { app: '/lexicon', nested: true },
+  gallery: { app: '/lexicon', nested: false },
   guide: { app: '/articles', nested: true },
   guideCards: { app: '/articles', nested: true },
   guideCombinations: { app: '/combinations', nested: true },

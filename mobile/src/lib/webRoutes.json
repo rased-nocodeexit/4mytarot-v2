@@ -56,6 +56,10 @@
       "app": "/lexicon",
       "nested": true
     },
+    "gallery": {
+      "app": "/lexicon",
+      "nested": false
+    },
     "guide": {
       "app": "/articles",
       "nested": true
@@ -205,6 +209,7 @@
       "lifePathNumber": "lebenszahl-berechnen",
       "rauhnaechte": "rauhnaechte",
       "lexicon": "lexikon",
+      "gallery": "galerie",
       "guide": "ratgeber",
       "guideCards": "ratgeber/karten",
       "guideCombinations": "ratgeber/kombinationen",
@@ -253,6 +258,7 @@
       "yearCard": "tarot-year-card",
       "lifePathNumber": "life-path-number-calculator",
       "lexicon": "lexicon",
+      "gallery": "gallery",
       "guide": "guide",
       "guideCards": "guide/cards",
       "guideCombinations": "guide/combinations",
@@ -301,6 +307,7 @@
       "yearCard": "carta-del-ano-tarot",
       "lifePathNumber": "calcular-numero-de-vida",
       "lexicon": "lexico",
+      "gallery": "galeria",
       "guide": "guia",
       "guideCards": "guia/cartas",
       "guideCombinations": "guia/combinaciones",
@@ -349,6 +356,7 @@
       "yearCard": "carta-dell-anno-tarocchi",
       "lifePathNumber": "calcolo-numero-del-destino",
       "lexicon": "lessico",
+      "gallery": "galleria",
       "guide": "guida",
       "guideCards": "guida/carte",
       "guideCombinations": "guida/combinazioni",
@@ -397,6 +405,7 @@
       "yearCard": "carte-de-l-annee-tarot",
       "lifePathNumber": "calcul-chemin-de-vie",
       "lexicon": "lexique",
+      "gallery": "galerie",
       "guide": "guide",
       "guideCards": "guide/cartes",
       "guideCombinations": "guide/combinaisons",
@@ -445,6 +454,7 @@
       "yearCard": "tarot-yil-karti",
       "lifePathNumber": "yasam-yolu-sayisi-hesaplama",
       "lexicon": "sozluk",
+      "gallery": "galeri",
       "guide": "rehber",
       "guideCards": "rehber/kartlar",
       "guideCombinations": "rehber/kombinasyonlar",
