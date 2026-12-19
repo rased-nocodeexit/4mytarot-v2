@@ -17,6 +17,7 @@ import { Badge } from '@/ui/Badge';
 import { Button, IconButton } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
 import { Icon } from '@/ui/Icon';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { RemoteView } from '@/ui/RemoteView';
@@ -95,7 +96,9 @@ function Reader({ article }: { article: Article }) {
     <>
       <Appear style={styles.hero}>
         {meta ? <AppText variant="eyebrow">{meta}</AppText> : null}
-        <AppText variant="display">{article.title}</AppText>
+        <HeaderTitleAnchor title={article.title}>
+          <AppText variant="display">{article.title}</AppText>
+        </HeaderTitleAnchor>
         {article.summary ? (
           <AppText muted style={styles.lead}>
             {article.summary}

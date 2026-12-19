@@ -13,6 +13,7 @@ import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { RemoteView } from '@/ui/RemoteView';
@@ -69,9 +70,11 @@ function Animal({ data, info }: { data: SignsBundle; info: ChineseSignInfo }) {
           <AppText style={styles.emoji} importantForAccessibility="no">
             {isChineseSign(info.key) ? CHINESE_EMOJI[info.key] : info.emoji}
           </AppText>
-          <AppText variant="display" center>
-            {info.name}
-          </AppText>
+          <HeaderTitleAnchor title={info.name}>
+            <AppText variant="display" center>
+              {info.name}
+            </AppText>
+          </HeaderTitleAnchor>
           <View style={styles.badges}>
             <Badge label={info.element.name} tone="free" />
             <Badge label={info.yinYang.name} tone="neutral" />

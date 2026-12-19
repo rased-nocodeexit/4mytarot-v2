@@ -27,6 +27,7 @@ import { useJournal } from '@/state/journal';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
@@ -313,9 +314,11 @@ export default function Ritual() {
             <AppText variant="eyebrow" center>
               {copy.ready}
             </AppText>
-            <AppText variant="display" center>
-              {spread.name}
-            </AppText>
+            <HeaderTitleAnchor title={spread.name}>
+              <AppText variant="display" center>
+                {spread.name}
+              </AppText>
+            </HeaderTitleAnchor>
             <AppText muted center>
               {copyText(copy, 'readySubtitleCount', { count: spread.cardCount })}
             </AppText>

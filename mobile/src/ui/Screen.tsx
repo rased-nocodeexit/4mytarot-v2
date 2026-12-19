@@ -1,9 +1,11 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { BottomTabBarHeightContext } from 'expo-router/tabs';
 import { useContext, type ReactNode } from 'react';
-import { KeyboardAvoidingView, Platform, RefreshControl, ScrollView, View, type StyleProp, type ViewStyle } from 'react-native';
+import { KeyboardAvoidingView, Platform, RefreshControl, View, type StyleProp, type ViewStyle } from 'react-native';
+import Animated from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { LargeTitleProvider, useLargeTitleScroll } from './LargeTitle';
 import { makeStyles, useTheme } from './ThemeProvider';
 import { MAX_WIDTH, space, WIDE_WIDTH } from './theme';
 
@@ -31,6 +33,8 @@ export function Screen({ children, scroll = true, underHeader, contentStyle, foo
   const insets = useSafeAreaInsets();
   const styles = useStyles();
   const { colors } = useTheme();
+  // Scroll position for the large title → header title hand-over (LargeTitle.tsx).
+  const { value: largeTitle, onScroll, setHost } = useLargeTitleScroll();
   // Inside a tab: the (translucent on iOS) tab bar covers the bottom; else the home indicator.
   const tabBarHeight = useContext(BottomTabBarHeightContext);
   const tabBar = Platform.OS === 'ios' ? tabBarHeight : tabBarHeight === undefined ? undefined : 0;
@@ -38,7 +42,10 @@ export function Screen({ children, scroll = true, underHeader, contentStyle, foo
   const padTop = underHeader || header ? space.lg : insets.top + space.lg;
   const column = [styles.content, { maxWidth: wide ? WIDE_WIDTH : MAX_WIDTH }];
   const body = scroll ? (
-    <ScrollView
+    <Animated.ScrollView
+      ref={setHost}
+      onScroll={onScroll}
+      scrollEventThrottle={16}
       contentContainerStyle={[column, { paddingTop: padTop, paddingBottom: space.xxxl + (footer ? 0 : bottom) }, contentStyle]}
       keyboardShouldPersistTaps="handled"
       keyboardDismissMode="on-drag"
@@ -50,8 +57,8 @@ export function Screen({ children, scroll = true, underHeader, contentStyle, foo
         ) : undefined
       }
     >
-      {children}
-    </ScrollView>
+      <LargeTitleProvider value={largeTitle}>{children}</LargeTitleProvider>
+    </Animated.ScrollView>
   ) : (
     <View style={[column, styles.fill, { paddingTop: padTop, paddingBottom: tabBar ?? 0 }, contentStyle]}>{children}</View>
   );

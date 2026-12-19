@@ -11,6 +11,7 @@ import { useContent } from '@/state/content';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Icon } from '@/ui/Icon';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { NavRow } from '@/ui/NavRow';
 import { Notice } from '@/ui/Notice';
@@ -70,9 +71,11 @@ export default function CardScreen() {
         </View>
       </Appear>
       <View style={styles.titleBlock}>
-        <AppText variant="display" center>
-          {info.name}
-        </AppText>
+        <HeaderTitleAnchor title={info.name}>
+          <AppText variant="display" center>
+            {info.name}
+          </AppText>
+        </HeaderTitleAnchor>
         {entry?.otherNames ? (
           <AppText variant="small" muted center>
             {entry.otherNames}

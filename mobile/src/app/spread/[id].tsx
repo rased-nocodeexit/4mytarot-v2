@@ -13,6 +13,7 @@ import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
 import { Icon } from '@/ui/Icon';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
@@ -67,7 +68,9 @@ export default function SpreadPage() {
           <Badge label={accessLabel} tone={spread.access === 'premium' ? 'premium' : 'free'} />
           <Badge label={copyText({ c: page.cards }, 'c', { count: spread.cardCount })} tone="neutral" />
         </View>
-        <AppText variant="display">{detail?.title ?? spread.name}</AppText>
+        <HeaderTitleAnchor title={spread.name}>
+          <AppText variant="display">{detail?.title ?? spread.name}</AppText>
+        </HeaderTitleAnchor>
         <AppText muted>{spread.description}</AppText>
       </Appear>
 
