@@ -10,8 +10,10 @@ import { createApiClient } from './client';
 import type { CompatAnalysis, CompatAnalysisBody, CompatBundle, SavedCompatAnalysis } from './compatTypes';
 import type { MoonYear, SignEssay } from './cosmosTypes';
 import type { AppPageDoc, AppPageId, Article, ArticleKind, ArticleList, Combinations, ContactBody, LegalDoc, LegalPageId, NewsletterBody } from './libraryTypes';
+import type { PartnerRegisterBody, PartnerResponse } from './partnerTypes';
 import type { AstroChartAnalysis, LifeArea, PersonalArchive, PersonalNew, PersonalResponse, PersonalType } from './personalTypes';
 import type { ReadingInterpretationBody, ReadingResult, ReadingResultBody } from './readingTypes';
+import type { SharedAstro, SharedCompatibility, SharedKind, ShareLinkRequest } from './shareTypes';
 import { getToken, setToken } from './token';
 import type {
   ApiUser,
@@ -74,6 +76,9 @@ export const api = {
   verifyCode: (email: string, code: string, signupToken: string | null) =>
     json<AuthResponse>('/api/app/v1/auth/verify-code', 'POST', signupToken ? { email, code, signupToken } : { email, code }),
   forgot: (email: string, locale: Lang) => json<{ ok: true }>('/api/app/v1/auth/forgot', 'POST', { email, locale }),
+  // The reset mail's token (universal link to the reset page): only ever in this body, never a URL; no bearer.
+  resetPassword: (token: string, password: string) =>
+    client.request<AuthResponse>('/api/app/v1/auth/reset', { method: 'POST', body: { token, password }, auth: false }),
   native: (body: NativeAuthBody) => json<AuthResponse & { created: boolean }>('/api/app/v1/auth/native', 'POST', body),
   logout: () => json<{ ok: true }>('/api/app/v1/auth/logout', 'POST', {}),
 
@@ -124,6 +129,11 @@ export const api = {
   compatSaved: () => client.request<{ analyses: SavedCompatAnalysis[] }>('/api/compatibility-analyses'),
   compatSave: (save: unknown) => json<{ id: string }>('/api/compatibility-analyses', 'POST', save),
   compatDelete: (id: string) => json<{ ok: true }>(`/api/compatibility-analyses/${encodeURIComponent(id)}`, 'DELETE'),
+  // Public share links (website endpoint with the bearer token) and the shared analyses (public).
+  shareLink: (body: ShareLinkRequest) => json<{ url: string }>('/api/share', 'POST', body),
+  unshareLink: (body: ShareLinkRequest) => json<{ ok: true }>('/api/share', 'DELETE', body),
+  shared: <K extends SharedKind>(kind: K, shareId: string, lang: Lang) =>
+    client.request<K extends 'astro' ? SharedAstro : SharedCompatibility>(`/api/app/v1/share/${kind}/${encodeURIComponent(shareId)}?lang=${lang}`, { auth: false }),
   // Moon year: next full moons, eclipses, retrogrades.
   moonYear: (lang: Lang, year?: number) => client.request<MoonYear>(`/api/app/v1/moon/${lang}/year${year ? `?year=${year}` : ''}`, { auth: false }),
   // Library.
@@ -167,6 +177,11 @@ export const api = {
   changePassword: (currentPassword: string, newPassword: string) => json<{ ok: true }>('/api/me/password', 'POST', { currentPassword, newPassword }),
   payments: () => client.request<PaymentsResponse>('/api/me/payments'),
   ageVerified: () => json<{ ok: true }>('/api/me/age-verified', 'POST', {}),
+
+  // Partner area (bearer; docs/app/API.md "Partner area"). The application needs no account.
+  partner: (lang: Lang) => client.request<PartnerResponse>(`/api/app/v1/partner?lang=${lang}`),
+  partnerRegister: (body: PartnerRegisterBody) =>
+    client.request<{ success: true }>('/api/app/v1/partner/register', { method: 'POST', body, auth: false }),
 
   // Push (bearer required). Sign-out: unregister first, then logout.
   registerPush: (body: PushRegistrationBody) => json<{ ok: true }>('/api/app/v1/push', 'POST', body),

@@ -28,6 +28,10 @@ describe('app blocks', () => {
     expect(appLink('x', 'https://4mytarot.com/tr/burclar/saglik/aslan/').app).toEqual({ screen: 'horoscope', sign: 'leo', period: 'day', area: 'health' })
     expect(appLink('x', 'https://example.com/a')).toEqual({ text: 'x', url: 'https://example.com/a', app: null })
     expect(appLink('x', '/de/gibt-es-nicht/').app).toBeNull()
+    // Shared analyses below the astro profile and the compatibility folders.
+    expect(appLink('x', '/de/astro-profil/0123456789abcdef01234567/').app).toEqual({ screen: 'sharedAstro', shareId: '0123456789abcdef01234567' })
+    expect(appLink('x', '/fr/analyse-compatibilite/0123456789abcdef01234567/').app).toEqual({ screen: 'sharedCompatibility', shareId: '0123456789abcdef01234567' })
+    expect(appLink('x', '/de/astro-profil/not-a-share-id/').app).toBeNull()
   })
 
   it('turns CMS HTML into blocks without markup', () => {

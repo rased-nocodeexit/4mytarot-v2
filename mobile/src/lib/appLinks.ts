@@ -38,6 +38,9 @@ const PLAIN: Record<string, string> = {
   combinations: '/combinations',
 };
 
+/** A public share id (96 random bits, lowercase hex; website SHARE_ID_RE). */
+export const SHARE_ID = /^[0-9a-f]{24}$/;
+
 const q = (params: Record<string, string | number | undefined>) => {
   const entries = Object.entries(params).filter(([, v]) => v !== undefined && v !== '') as [string, string | number][];
   return entries.length ? `?${entries.map(([k, v]) => `${k}=${encodeURIComponent(String(v))}`).join('&')}` : '';
@@ -68,6 +71,10 @@ export function hrefForTarget(target: AppTarget | null | undefined): string | nu
       return `/combinations${q({ group: t.group as string | undefined })}`;
     case 'legal':
       return typeof t.page === 'string' ? `/legal/${t.page}` : null;
+    case 'sharedAstro':
+      return typeof t.shareId === 'string' && SHARE_ID.test(t.shareId) ? `/shared/astro/${t.shareId}` : '/astro';
+    case 'sharedCompatibility':
+      return typeof t.shareId === 'string' && SHARE_ID.test(t.shareId) ? `/shared/compat/${t.shareId}` : '/compat/analysis';
     default:
       return PLAIN[t.screen] ?? null;
   }

@@ -1,9 +1,10 @@
 import { router, Stack, type Href } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 
 import { api } from '@/api';
 import type { AstroChartAnalysis } from '@/api/personalTypes';
+import type { ShareLinkRequest } from '@/api/shareTypes';
 import { astroProfilePdfHtml } from '@/features/astroProfile/pdf';
 import { DYNAMIC_SCORE, elementDistribution, profileSigns, sortedElements, sunMoonDynamic, astroSharePayload, type ProfileSigns, type SignOrigin } from '@/features/astroProfile/calc';
 import { ZodiacWheel } from '@/features/astroProfile/ZodiacWheel';
@@ -12,6 +13,7 @@ import { useAccountSettings } from '@/features/personal/hooks';
 import { Section } from '@/features/personal/views';
 import { Locked, usePremium } from '@/features/premium/Locked';
 import { PdfActions } from '@/features/share/PdfActions';
+import { chooseShare, ShareActions, useShareLink, type ShareLinkSpec } from '@/features/share/ShareActions';
 import { ShareFrame, useShareImage } from '@/features/share/ShareFrame';
 import { siteUrl } from '@/i18n/links';
 import type { StringKey } from '@/i18n/types';
@@ -52,22 +54,28 @@ export default function AstroProfile() {
   const settings = useAccountSettings();
   const { tablet } = useLayout();
   const share = useShareImage();
+  const links = useShareLink();
+  // Set by the premium analysis once one is stored: only then the website can make a public link.
+  const [linkRequest, setLinkRequest] = useState<ShareLinkRequest | null>(null);
   const account = status === 'signedIn' ? (settings.data?.effectiveSigns ?? null) : null;
   const signs = profileSigns(account, birth, chosen);
   const name = (s: Sign | null) => (s ? t(`signNames.${s}`) : '–');
   const url = siteUrl(lang, 'astroProfile');
 
+  const payload = (shareUrl: string) =>
+    astroSharePayload({
+      title: t('forYou.astro.shareTitle'),
+      line: t('forYou.astro.shareLine', { sun: name(signs.sun), moon: name(signs.moon) }),
+      rising: signs.rising ? t('forYou.astro.shareRising', { rising: name(signs.rising) }) : null,
+      url: shareUrl,
+    });
   const doShare = () => {
     if (!signs.sun || !signs.moon) return;
-    void share.share(
-      astroSharePayload({
-        title: t('forYou.astro.shareTitle'),
-        line: t('forYou.astro.shareLine', { sun: name(signs.sun), moon: name(signs.moon) }),
-        rising: signs.rising ? t('forYou.astro.shareRising', { rising: name(signs.rising) }) : null,
-        url,
-      }),
-    );
+    void share.share(payload(url));
   };
+  // The public link of the stored analysis (website astroChart.share): the sheet gets its URL.
+  const link: ShareLinkSpec | null =
+    linkRequest && signs.sun && signs.moon ? { request: async () => linkRequest, payload } : null;
 
   const title = t(w('astroProfile.title'));
   return (
@@ -75,7 +83,17 @@ export default function AstroProfile() {
       <Stack.Screen
         options={{
           title,
-          headerRight: signs.sun && signs.moon ? () => <IconButton icon="share-outline" label={t('ui.share')} onPress={doShare} disabled={share.busy} /> : undefined,
+          headerRight:
+            signs.sun && signs.moon
+              ? () => (
+                  <IconButton
+                    icon="share-outline"
+                    label={t('ui.share')}
+                    onPress={() => chooseShare(t, { link: link ? () => void links.share(link) : null, image: doShare })}
+                    disabled={share.busy || links.busy !== null}
+                  />
+                )
+              : undefined,
         }}
       />
       {status === 'signedIn' && settings.status === 'loading' ? (
@@ -109,8 +127,8 @@ export default function AstroProfile() {
               </Appear>
             ) : null}
           </View>
-          {signs.moon ? <Analysis sun={signs.sun} moon={signs.moon} rising={signs.rising} /> : null}
-          {signs.moon ? <Button kind="secondary" icon="share-outline" label={t('ui.shareImage')} busy={share.busy} onPress={doShare} /> : null}
+          {signs.moon ? <Analysis sun={signs.sun} moon={signs.moon} rising={signs.rising} onLinkable={setLinkRequest} /> : null}
+          {signs.moon ? <ShareActions links={links} link={link} image={{ onPress: doShare, busy: share.busy }} /> : null}
 
           {/* The picture that is shared (always the night palette), kept out of sight. */}
           {signs.moon ? (
@@ -309,7 +327,7 @@ function Synergy({ sun, moon }: { sun: Sign; moon: Sign }) {
 }
 
 /** The premium AI personality analysis (website astro chart), stored per sign combination. */
-function Analysis({ sun, moon, rising }: { sun: Sign; moon: Sign; rising: Sign | null }) {
+function Analysis({ sun, moon, rising, onLinkable }: { sun: Sign; moon: Sign; rising: Sign | null; onLinkable: (request: ShareLinkRequest | null) => void }) {
   const { lang, t } = useSettings();
   const styles = useStyles();
   const { user } = useAuth();
@@ -320,6 +338,11 @@ function Analysis({ sun, moon, rising }: { sun: Sign; moon: Sign; rising: Sign |
   const [error, setError] = useState<StringKey | null>(null);
   const [generated, setGenerated] = useState<AstroChartAnalysis | null>(null);
   const title = t('forYou.astro.analysisTitle');
+  const stored = premium && (generated ?? remote.data?.analysis) ? true : false;
+  useEffect(() => {
+    onLinkable(stored ? { kind: 'astroChart', sunSign: sun, moonSign: moon, risingSign: rising, lang } : null);
+    return () => onLinkable(null);
+  }, [stored, sun, moon, rising, lang, onLinkable]);
 
   if (!premium) {
     return (

@@ -12,7 +12,8 @@
 import type { AppTarget } from '@/api/blocks';
 import type { Lang } from '@/content/types';
 
-import { hrefForTarget } from './appLinks';
+import { hrefForTarget, SHARE_ID } from './appLinks';
+import { LINK_TOKEN } from './resetToken';
 import WEB_ROUTES from './webRoutes.json';
 
 type RouteKey = keyof typeof WEB_ROUTES.routes;
@@ -20,6 +21,11 @@ type RouteKey = keyof typeof WEB_ROUTES.routes;
 export type WebLinkMatch =
   /** Open this app route. */
   | { kind: 'app'; href: string }
+  /**
+   * The reset page of a password mail: the token (null when missing or malformed) goes to the
+   * reset screen in memory only (src/lib/resetToken.ts), never into a route or its params.
+   */
+  | { kind: 'reset'; token: string | null }
   /** Ask the server which screen it is; `fallback` when it cannot say. */
   | { kind: 'resolve'; url: string; fallback: string }
   /** A page of the site the app has no screen for. */
@@ -37,24 +43,48 @@ function appRoute(key: RouteKey): string {
 }
 
 /** Path segments after the language of a website URL, or null when it is not one. */
-function parse(input: string): { url: string; lang: Lang | null; rest: string } | null {
-  const m = /^https?:\/\/([^/?#]+)(\/[^?#]*)?/i.exec(input.trim());
+function parse(input: string): { url: string; lang: Lang | null; rest: string; query: string } | null {
+  const m = /^https?:\/\/([^/?#]+)(\/[^?#]*)?(\?[^#]*)?/i.exec(input.trim());
   if (!m || !HOSTS.has(m[1].toLowerCase())) return null;
   const segments = (m[2] ?? '/').toLowerCase().split('/').filter(Boolean);
   const lang = (LANGS as string[]).includes(segments[0] ?? '') ? (segments[0] as Lang) : null;
-  return { url: input.trim(), lang, rest: segments.slice(1).join('/') };
+  return { url: input.trim(), lang, rest: segments.slice(1).join('/'), query: m[3] ?? '' };
 }
+
+/** The token of a reset link's query (?token=…), null when there is none or it cannot be one. */
+export function resetTokenOf(query: string): string | null {
+  for (const part of query.replace(/^\?/, '').split('&')) {
+    const [name, ...value] = part.split('=');
+    if (name !== 'token') continue;
+    let token: string;
+    try {
+      token = decodeURIComponent(value.join('='));
+    } catch {
+      return null;
+    }
+    return LINK_TOKEN.test(token) ? token : null;
+  }
+  return null;
+}
+
+/** Shared analyses (/<lang>/astro-profil/<id>/ …): their viewer at once, offline too; the server knows them as well. */
+const SHARED: Partial<Record<RouteKey, string>> = { astroProfile: '/shared/astro/', combinedCompatibility: '/shared/compat/' };
 
 /** Where a website URL goes in the app (no network). */
 export function matchWebUrl(input: string): WebLinkMatch {
   const parsed = parse(input);
   if (!parsed) return { kind: 'none' };
-  const { url, lang, rest } = parsed;
+  const { url, lang, rest, query } = parsed;
   if (!lang) return { kind: 'browser', url };
   const paths = WEB_ROUTES.paths[lang] as Partial<Record<RouteKey, string>>;
   let folder: { key: RouteKey; length: number } | null = null;
   for (const [key, path] of Object.entries(paths) as [RouteKey, string][]) {
-    if (path === rest) return { kind: 'app', href: appRoute(key) };
+    if (path === rest) return key === 'resetPassword' ? { kind: 'reset', token: resetTokenOf(query) } : { kind: 'app', href: appRoute(key) };
+    const shared = SHARED[key];
+    if (shared && path && rest.startsWith(`${path}/`)) {
+      const id = rest.slice(path.length + 1);
+      if (SHARE_ID.test(id)) return { kind: 'app', href: `${shared}${id}` };
+    }
     if (path && WEB_ROUTES.routes[key].nested && rest.startsWith(`${path}/`) && path.length > (folder?.length ?? -1)) folder = { key, length: path.length };
   }
   if (folder) return { kind: 'resolve', url, fallback: appRoute(folder.key) };

@@ -136,6 +136,10 @@
       "app": "/settings/account",
       "nested": false
     },
+    "resetPassword": {
+      "app": "/account/reset",
+      "nested": false
+    },
     "contact": {
       "app": "/contact",
       "nested": false
@@ -217,6 +221,7 @@
       "myReadings": "meine-legungen",
       "dashboard": "mein-bereich",
       "profile": "profil",
+      "resetPassword": "passwort-zuruecksetzen",
       "contact": "kontakt",
       "about": "ueber-uns",
       "faq": "faq",
@@ -263,6 +268,7 @@
       "myReadings": "my-readings",
       "dashboard": "my-account",
       "profile": "profile",
+      "resetPassword": "reset-password",
       "contact": "contact",
       "about": "about",
       "faq": "faq",
@@ -309,6 +315,7 @@
       "myReadings": "mis-lecturas",
       "dashboard": "mi-cuenta",
       "profile": "perfil",
+      "resetPassword": "restablecer-contrasena",
       "contact": "contacto",
       "about": "nosotros",
       "faq": "preguntas-frecuentes",
@@ -355,6 +362,7 @@
       "myReadings": "mie-letture",
       "dashboard": "mio-account",
       "profile": "profilo",
+      "resetPassword": "reimposta-password",
       "contact": "contatto",
       "about": "chi-siamo",
       "faq": "domande-frequenti",
@@ -401,6 +409,7 @@
       "myReadings": "mes-lectures",
       "dashboard": "mon-compte",
       "profile": "profil",
+      "resetPassword": "reinitialiser-mot-de-passe",
       "contact": "contact",
       "about": "a-propos",
       "faq": "faq",
@@ -447,6 +456,7 @@
       "myReadings": "fallarim",
       "dashboard": "hesabim",
       "profile": "profil",
+      "resetPassword": "sifre-sifirla",
       "contact": "iletisim",
       "about": "hakkimizda",
       "faq": "sss",

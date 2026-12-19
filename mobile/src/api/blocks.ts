@@ -15,6 +15,9 @@ export type AppTarget =
   | { screen: 'retrogrades'; year?: number }
   | { screen: 'combinations'; group?: string }
   | { screen: 'legal'; page: string }
+  /** Shared analyses (public links below the astro profile and compatibility folders). */
+  | { screen: 'sharedAstro'; shareId: string }
+  | { screen: 'sharedCompatibility'; shareId: string }
   | { screen: string };
 
 export interface AppLink {

@@ -7,7 +7,10 @@
  *
  * Without their variables the files answer 404 (no app is claimed). Only pages the app has a
  * screen for are claimed, in all six languages; everything else (checkout, login, partner area,
- * password links from mails …) keeps opening in the browser. The app keeps the same table in
+ * partner password links …) keeps opening in the browser. The password reset page is claimed:
+ * the reset mail links to it with ?token= (src/server/auth/emails.ts), the app sets the new
+ * password natively (POST /api/app/v1/auth/reset); without the app the proxy moves the token
+ * into a cookie before any HTML, as before. The app keeps the same table in
  * mobile/src/lib/webRoutes.json (checked against this one by universalLinks.test.ts) and asks
  * GET /api/app/v1/link for pages below a claimed folder (a card of the lexicon, a sign …).
  */
@@ -58,6 +61,8 @@ export const APP_LINK_ROUTES = {
   myReadings: { app: '/journal', nested: false },
   dashboard: { app: '/foryou', nested: false },
   profile: { app: '/settings/account', nested: false },
+  // The token in ?token= stays in the app's memory (mobile/src/lib/webLinks.ts, never a route param).
+  resetPassword: { app: '/account/reset', nested: false },
   contact: { app: '/contact', nested: false },
   about: { app: '/pages/about', nested: false },
   faq: { app: '/pages/faq', nested: false },

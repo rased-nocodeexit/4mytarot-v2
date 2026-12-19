@@ -28,6 +28,9 @@ export type AppTarget =
   | { screen: 'retrogrades'; year?: number }
   | { screen: 'combinations'; group?: string }
   | { screen: 'legal'; page: string }
+  /** A shared analysis (public links /<lang>/astro-profil/<id>/ and /<lang>/kompatibilitaet-analyse/<id>/). */
+  | { screen: 'sharedAstro'; shareId: string }
+  | { screen: 'sharedCompatibility'; shareId: string }
   | { screen: string }
 
 export interface AppLink {
@@ -147,6 +150,10 @@ export function appTarget(route: Route, ctx: LinkContext = {}): AppTarget | null
       return { screen: 'retrogrades', year: route.year }
     case 'guideCombinationsGroup':
       return { screen: 'combinations', group: route.group }
+    case 'sharedAstroChart':
+      return { screen: 'sharedAstro', shareId: route.shareId }
+    case 'sharedCompatibility':
+      return { screen: 'sharedCompatibility', shareId: route.shareId }
     default: {
       if (LEGAL_ROUTES[route.key]) return { screen: 'legal', page: LEGAL_ROUTES[route.key] }
       const screen = SCREEN_ROUTES[route.key]

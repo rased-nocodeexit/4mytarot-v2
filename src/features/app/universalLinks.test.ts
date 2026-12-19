@@ -23,8 +23,12 @@ describe('association files', () => {
     for (const p of ['/de/', '/de/lexikon/*', '/fr/lexique/*', '/tr/sozluk/*', '/en/delete-account/', '/de/konto-loeschen/', '/es/horoscopos/*', '/it/lettura/', '/de/rauhnaechte/']) {
       expect(paths).toContain(p)
     }
+    // Shared analyses sit below claimed folders; the reset page (link of the reset mail) in every language.
+    for (const p of ['/de/astro-profil/*', '/fr/analyse-compatibilite/*', '/de/passwort-zuruecksetzen/', '/en/reset-password/', '/es/restablecer-contrasena/', '/fr/reinitialiser-mot-de-passe/', '/it/reimposta-password/', '/tr/sifre-sifirla/']) {
+      expect(paths).toContain(p)
+    }
     // Pages the app has no screen for stay in the browser.
-    for (const p of ['/de/preise/', '/en/login/', '/en/reset-password/', '/de/partner/*', '/en/checkout/success/', '/admin/*', '/en/rauhnaechte/']) {
+    for (const p of ['/de/preise/', '/en/login/', '/en/reset-password/*', '/de/partner/*', '/de/partner/set-password/', '/en/checkout/success/', '/admin/*', '/en/rauhnaechte/']) {
       expect(paths).not.toContain(p)
     }
   })

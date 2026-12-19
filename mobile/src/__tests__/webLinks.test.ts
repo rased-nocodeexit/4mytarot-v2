@@ -36,7 +36,7 @@ describe('website links → app screens', () => {
 
   it('leaves other pages to the browser and other URLs to the router', () => {
     expect(matchWebUrl('https://4mytarot.com/de/preise/')).toEqual({ kind: 'browser', url: 'https://4mytarot.com/de/preise/' });
-    expect(matchWebUrl('https://4mytarot.com/en/reset-password/?token=x')).toMatchObject({ kind: 'browser' });
+    expect(matchWebUrl('https://4mytarot.com/de/partner/set-password/?token=abcdefghijklmnopqrstuvwxyz')).toMatchObject({ kind: 'browser' });
     expect(matchWebUrl('https://4mytarot.com/admin/')).toMatchObject({ kind: 'browser' });
     // Not a page folder: only exact pages, not "anything starting with".
     expect(matchWebUrl('https://4mytarot.com/de/legung/extra/')).toMatchObject({ kind: 'browser' });

@@ -98,7 +98,24 @@ Errors: `400 invalid_code` (wrong, expired, or more than 5 tries for this code),
 ```
 
 `200 { "ok": true }` always (also for unknown addresses). The reset mail links to the
-website, where the new password is set; then the app signs in with it.
+website's reset page (`/{lang}/passwort-zuruecksetzen/?token=…` …), which the app claims
+(universal links): with the app installed the link opens its reset screen
+(`POST /api/app/v1/auth/reset`), otherwise the website's form as before.
+
+### POST /api/app/v1/auth/reset
+
+```json
+{ "token": "<the ?token= of the reset link>", "password": "ein-neues-Passwort" }
+```
+
+The new password of a reset link opened in the app. Same rules as the website's form
+(`POST /api/auth/reset`, shared `resetPasswordWithToken`): the token is single-use and valid for
+an hour, the password needs 8+ characters, every session of the account ends, a working link
+counts as proof of the address. Answers like the sign-in: `200 { "token", "user" }` (a new bearer
+session). Errors: `400 invalid_token` (unknown, used or expired link), `400 invalid_input`
+(password too short), `403 blocked` (password set, no session), `403 cross_origin` for a stated
+foreign Origin, `429 rate_limited` (20 tries per hour and address). The token only ever travels in
+this body over HTTPS; the server never logs it. No bearer is sent.
 
 ### POST /api/app/v1/auth/native
 
@@ -671,8 +688,18 @@ card, reading, spreads (and each spread page), tools, lexicon (and each card), g
 meanings, combinations, blog, horoscopes (every sign and period), signs, Chinese horoscope and
 animals, moon signs, moon calendar, full moon, retrogrades, ascendant, astro profile,
 compatibility, journal, my area, profile, contact, the legal pages and the account deletion page,
-in all six languages. Everything else (prices and checkout, login and password links from mails,
-partner area, admin) stays in the browser.
+shared analyses (below the astro profile and compatibility folders) and the password reset page
+(the link of the reset mail), in all six languages. Everything else (prices and checkout, login,
+partner area and its set-password link, admin) stays in the browser.
+
+- iOS opens universal links only when they are tapped (mail, Messages, Notes, another app); a
+  link typed or pasted into Safari's address bar, or opened from the same domain's pages, loads
+  the website. Android verified App Links open the app from the browser too.
+- Reset links: the mail links to `/{lang}/<reset page>/?token=…` (`resetMailPath`,
+  src/server/auth/linkToken.ts). The app takes the token from the URL into memory and never into a
+  route; in a browser the proxy moves it into the httpOnly link cookie via `/api/auth/link/` before
+  any HTML (unchanged). Mails sent before this change link to `/api/auth/link/` and keep opening
+  the website.
 
 - The table is `APP_LINK_ROUTES` in `src/features/app/universalLinks.ts`; the app keeps a copy with
   every language's path in `mobile/src/lib/webRoutes.json` (`npm run app:web-routes`; a test fails
@@ -694,7 +721,48 @@ proxy would answer a browser:
 ```
 
 `app` is an `AppTarget` (see Long-form blocks) or `null` when the app has no screen (the app then
-opens `url` in the browser). 400 `invalid` for other hosts. Public, cached 10 minutes.
+opens `url` in the browser). 400 `invalid` for other hosts. Public, cached 10 minutes. Shared
+analyses answer `{ "screen": "sharedAstro", "shareId" }` and `{ "screen": "sharedCompatibility",
+"shareId" }` (the app also recognises those URLs without asking). The app treats any failure here
+(offline, timeout, a server without this endpoint: 404) as "no answer" and opens the claimed
+folder's own screen.
+
+### Share links: POST / DELETE /api/share (bearer) and GET /api/app/v1/share/{kind}/{shareId}
+
+The website's endpoint, unchanged, works with the app's bearer token: `requireUser()` reads the
+bearer, and `assertSameOrigin` lets bearer requests without Origin pass while cookie requests
+still need this site's Origin (and a stated foreign Origin is refused either way; server tests in
+src/features/app/shareRoutes.test.ts).
+
+- `POST { kind: "compatibility", id, lang }` (a saved East-West analysis) or
+  `POST { kind: "astroChart", sunSign, moonSign, risingSign|null, lang }` (the stored premium
+  analysis of that sign combination and language) → `200 { "url": "https://4mytarot.com/de/kompatibilitaet-analyse/<shareId>/" }`.
+  The id is created on first use and stays until withdrawn. `404 not_found` when it is not the
+  user's analysis, `401`, `403 origin_required | cross_origin`.
+- `DELETE` (same body) → `{ ok: true }`: the link is withdrawn; sharing again makes a new id.
+
+`GET /api/app/v1/share/astro/<shareId>?lang=de` and `/api/app/v1/share/compatibility/<shareId>?lang=de`
+(public, like the pages; `Cache-Control: private, no-store` so a withdrawn link stops at once):
+
+```json
+{ "kind": "astroChart", "shareId": "…", "url": "https://4mytarot.com/en/astro-profile/…/", "textLang": "en",
+  "createdAt": "…", "sun": { "sign": "aries", "name": "Widder" }, "moon": { … }, "rising": { … } | null,
+  "analysis": { "personality": "…", "strengths": [{ "title", "description" }],
+                "weaknesses": [{ "title", "description", "growth" }], "relationships": "…", "career": "…" } }
+```
+
+```json
+{ "kind": "compatibility", "shareId": "…", "url": "…", "createdAt": "…", "combined": 68,
+  "people": [{ "label": "Lena", "sun": { "sign", "name" }, "moon": { … } | null, "chinese": { "sign", "name" } }, { … }],
+  "systems": [{ "key": "western" | "moon" | "chinese", "title": "Western Sun Signs", "score": 78,
+                "pair": "Aries × Libra", "label": "Harmonious Connection" | null, "detail": "…" | null }] }
+```
+
+Exactly what the public pages show (src/features/app/share.ts): sign names and labels in `lang`,
+the astro text in the language it was written in (`textLang`), never birth dates or times. The
+moon system is left out when a moon sign or its score is missing. `404 not_found` for an unknown
+kind, a malformed id, an unknown id or a withdrawn link (links do not expire otherwise, as on the
+website).
 
 ## Milestone 4: feature parity with the website
 
@@ -731,7 +799,8 @@ Essays, articles and legal texts come as blocks (`src/features/app/blocks.ts`), 
   browser). Screens: `{ screen: "lexicon", cardId }`, `{ screen: "article", kind: "guide"|"card"|"blog", slug }`,
   `{ screen: "spread", id }`, `{ screen: "horoscope", sign, period, year?, area? }` (`area` for a life-area page, period `day`), `{ screen: "sign", sign }`,
   `{ screen: "chineseSign", sign }`, `{ screen: "moon", year?, month? }`, `{ screen: "retrogrades", year? }`,
-  `{ screen: "combinations", group? }`, `{ screen: "legal", page }`, and plain screens
+  `{ screen: "combinations", group? }`, `{ screen: "legal", page }`, `{ screen: "sharedAstro", shareId }`,
+  `{ screen: "sharedCompatibility", shareId }`, and plain screens
   `reading dailyCard yesNo loveTarot birthCard yearCard lifePath rauhnaechte lexicon spreads articles
   signs chineseSigns moonSigns moon fullMoon ascendant horoscopes compatibility contact premium journal account`.
   Treat a screen the app does not have like `null`. A lexicon link has `app: null` when the
@@ -1255,3 +1324,78 @@ refreshed with CMS edits (tag `pages`).
   `intro`; `cta` = the page's final call to action (the app links a free reading and Premium).
 - Every text key of the page is in the document (server test); pictures and icons are left out.
 - `404 not_found` for other pages, `404 unknown_language` for other languages.
+
+## Partner area (milestone 5)
+
+The website's partner portal and partner application for the app. Same data, rules and texts;
+server code: `src/features/app/partner.ts` (tested), `src/features/partner/registerHandler.ts`.
+
+### GET /api/app/v1/partner?lang={lang} (bearer)
+
+`401` without a valid bearer (the web cookie is never used), `400 invalid_input` for an unknown
+`lang`, `429` over 120 / h per member. A member without the `partner` role (also every rejected
+ex-partner) gets `200 { "isPartner": false }`: the app shows the programme and the application.
+Partners get the portal (`getPartnerPortalData`, the same numbers as `/api/partners/portal`):
+
+```json
+{
+  "isPartner": true,
+  "partner": { "status": "approved", "firstName": "Luna", "lastName": "Fischer", "company": "…", "country": "Deutschland",
+    "email": "partner@…", "discountCode": "LUNA20", "createdAt": "…", "approvedAt": "…", "pausedAt": null,
+    "payout": { "iban": "DE89 •••• 3000", "paypal": null } },
+  "gate": null, "paused": false,
+  "code": "LUNA20", "link": "https://4mytarot.com/?code=LUNA20",
+  "stats": { "trials": 3, "monthly": 3, "annual": 3, "upgrades": 1, "pending": 10248, "paidOut": 3392, "lifetime": 13640,
+    "redemptions": 8, "newCustomers": 8, "nextPayout": "2026-12-25" },
+  "monthly": [{ "month": "2026-01", "value": 0 }],
+  "referrals": [{ "id": "…", "customer": "da•••@…", "discountCode": "LUNA20", "createdAt": "…", "converted": true }],
+  "commissions": [{ "id": "…", "type": "trial", "status": "pending", "customer": "da•••@…", "gross": 159, "commission": 76,
+    "paymentDate": "…", "releaseDate": "…", "statementId": null }],
+  "statements": [{ "id": "…", "period": "2026-10", "creditNoteNumber": "KG-2026-000001", "conversionCount": 3, "total": 3392,
+    "status": "paid", "payoutDate": "…", "paymentReference": "…", "pdfPath": "/api/partners/statements/{id}/pdf" }],
+  "promote": { "discount": "20% off", "discountNote": "Your code gives your audience 20% off.",
+    "posts": { "short": "…", "long": "…", "bio": "…" }, "embeds": { "textLink": "<a …>", "button": "<a …>", "banner": "<a …>" },
+    "links": [{ "target": "home", "lang": "de", "url": "https://4mytarot.com/de/?code=LUNA20" }] },
+  "web": { "account": "https://4mytarot.com/en/partner/dashboard/account/", "dashboard": "https://4mytarot.com/en/partner/dashboard/" }
+}
+```
+
+- Money in EUR cents; dates ISO. `stats`, `monthly` (12 months, oldest first), `pending`/`paidOut`
+  as the website dashboard computes them (`computePartnerStats`, `monthlyCommissions`,
+  `nextPayoutDate`). Customer addresses are masked as on the website.
+- `gate` = `pending | rejected | noCode` (the website's PartnerGate): then `code`, `link`, `stats`,
+  `promote` are `null` and the lists empty. `paused: true` keeps the numbers (a notice on the website).
+- Not sent: admin notes, the address, the decrypted IBAN / PayPal address (masked only). Changing
+  the profile or the payout method stays on the website (`web.account`): a payout change needs the
+  password and is confirmed by e-mail, and the app keeps nothing of this answer on the device.
+- `promote`: the share kit in `lang` (website `partner.share.*` texts, `buildPosts` / `buildEmbeds`,
+  embeds with `rel="sponsored noopener"`), and the link builder's links for every language, only to
+  pages that sell nothing (home, daily card, reading, horoscopes); the website's builder also offers
+  the pricing and premium pages, the app does not (App Store rule 3.1.1).
+- Not cached (`no-store`).
+
+### GET /api/partners/statements/{id}/pdf (bearer)
+
+The website's endpoint, unchanged: it already authenticates the bearer (`requireRole('partner')`
+through the session layer) and checks that the credit note belongs to the caller. `200
+application/pdf` · `401` · `403` (no partner role) · `404 not_found` (not theirs, or no PDF stored
+yet: `pdfPath` is then `null`). The app downloads it to its cache and opens Quick Look / the
+share sheet.
+
+### POST /api/app/v1/partner/register
+
+The website's application (`/api/partners/register`) for app requests, which carry no Origin and
+no session (applicants have no account yet). Same handler: body
+`{ firstName, lastName, company|null, address, country, email, iban|null, paypalEmail|null,
+socialMediaLink|null, termsAccepted: true, taxConfirmed: true, locale }` → `200 { success: true }`
+· `400 { error: "invalid_fields", fields } | payout_method_required | invalid_paypal_email |
+confirmations_required` · `403 forbidden` for a stated foreign Origin · `409 already_registered |
+email_exists` · `429 rate_limited` (5 / h per IP) · `500 registration_failed`. The website route
+still requires its own Origin (cookie requests are not weakened; server test).
+
+### Left to the website
+
+- **Set password** from the approval mail (`/{lang}/partner/set-password?token=…`): the endpoint
+  consumes a one-time token and signs in with a cookie session; the page stays on the website (it
+  must not be claimed as a universal link). Afterwards the partner signs in in the app.
+- **Profile and payout details** (`/{lang}/partner/dashboard/account/`): see above.
