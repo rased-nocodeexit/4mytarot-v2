@@ -38,7 +38,7 @@ All three sets exist in all six languages, 8 images each, in the shot order belo
 | iPad 13" | 2064 × 2752 | `mobile/store/screenshots/ipad/<lang>/` |
 | Android phone | 1080 × 2400 (ratio 2.22, within Play's 2.3) | `mobile/store/screenshots/android/<lang>/` |
 
-Files: `01-today.png` … `08-reminder.png`, PNG without alpha channel. `mobile/` is not part of the
+Files: `01-today.jpg` … `08-reminder.jpg`, JPEG (quality 90, no alpha channel; both stores accept JPEG). `mobile/` is not part of the
 website's deploy archive. Each image is the caption (Instrument Serif, gold, from the table below;
 item 7 with its Premium line) above a plain device frame on the night background with the gold aura.
 
