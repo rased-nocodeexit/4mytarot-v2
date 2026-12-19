@@ -29,6 +29,7 @@ import { EmptyState } from '@/ui/states';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
+import { quoteText } from '@/i18n/quotes';
 
 type SaveState = 'idle' | 'saving' | 'saved';
 
@@ -148,7 +149,7 @@ export default function ReadingDetail() {
         <Panel tone="sunken">
           <AppText variant="eyebrow">{t('journal.question')}</AppText>
           <AppText variant="subheading" italic>
-            „{reading.question}“
+            {quoteText(lang, reading.question)}
           </AppText>
         </Panel>
       ) : null}

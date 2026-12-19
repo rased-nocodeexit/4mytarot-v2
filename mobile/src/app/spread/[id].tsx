@@ -22,11 +22,12 @@ import { ErrorState } from '@/ui/states';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { radius, space } from '@/ui/theme';
+import { quoteText } from '@/i18n/quotes';
 
 /** A spread's page (website /tarot-spreads/<slug>): what it is for, its layout, positions, example, FAQ, then start. */
 export default function SpreadPage() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { t } = useSettings();
+  const { lang, t } = useSettings();
   const styles = useStyles();
   const { content, spread: findSpread } = useContent();
   const { spreadsCopy } = useReadingContent();
@@ -140,7 +141,7 @@ export default function SpreadPage() {
                 {detail.questions.map((q, i) => (
                   <View key={i} style={styles.question}>
                     <AppText variant="small" italic>
-                      „{q}“
+                      {quoteText(lang, q)}
                     </AppText>
                   </View>
                 ))}
@@ -152,7 +153,7 @@ export default function SpreadPage() {
           <Panel>
             <AppText variant="eyebrow">{page.exampleQuestion}</AppText>
             <AppText variant="subheading" italic>
-              „{detail.example.question}“
+              {quoteText(lang, detail.example.question)}
             </AppText>
             {detail.example.steps.map((step, i) => (
               <View key={i} style={styles.position}>

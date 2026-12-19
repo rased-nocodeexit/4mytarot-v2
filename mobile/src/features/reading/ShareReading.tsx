@@ -11,6 +11,7 @@ import { Button } from '@/ui/Button';
 import { AppText } from '@/ui/Text';
 import { makeStyles } from '@/ui/ThemeProvider';
 import { darkPalette, space } from '@/ui/theme';
+import { quoteText } from '@/i18n/quotes';
 
 import { readingShareLine } from './logic';
 import { SpreadBoard } from './SpreadBoard';
@@ -35,7 +36,7 @@ export function ShareReading({ reading }: { reading: ShareableReading }) {
   const [pdfBusy, setPdfBusy] = useState<'pdf' | 'print' | null>(null);
   const url = siteUrl(lang, 'reading');
   const names = reading.cards.map((c) => c.name);
-  const payload = { title: t('readingFlow.shareTitle'), message: shareMessage(readingShareLine({ spread: reading.spreadName, question: reading.question, cards: names }), url), url };
+  const payload = { title: t('readingFlow.shareTitle'), message: shareMessage(readingShareLine(lang, { spread: reading.spreadName, question: reading.question, cards: names }), url), url };
 
   const runPdf = async (mode: 'pdf' | 'print') => {
     setPdfBusy(mode);
@@ -61,7 +62,7 @@ export function ShareReading({ reading }: { reading: ShareableReading }) {
           </AppText>
           {reading.question ? (
             <AppText style={styles.question} maxFontSizeMultiplier={1}>
-              „{reading.question}“
+              {quoteText(lang, reading.question)}
             </AppText>
           ) : null}
           {reading.diagram ? (

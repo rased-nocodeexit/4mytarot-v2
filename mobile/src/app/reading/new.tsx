@@ -25,6 +25,7 @@ import { Screen } from '@/ui/Screen';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useTheme } from '@/ui/ThemeProvider';
 import { HIT, radius, space } from '@/ui/theme';
+import { quoteText } from '@/i18n/quotes';
 
 const TOPIC_ICONS: Record<string, IconName> = {
   love: 'heart-outline',
@@ -44,7 +45,7 @@ const PERSPECTIVE_ICONS: Record<string, IconName> = { current: 'radio-button-on-
  */
 export default function NewReading() {
   const { spread: spreadParam } = useLocalSearchParams<{ spread?: string }>();
-  const { t } = useSettings();
+  const { lang, t } = useSettings();
   const styles = useStyles();
   const { status, user, entitlements } = useAuth();
   const { birth } = useBirth();
@@ -305,7 +306,7 @@ export default function NewReading() {
                 {copyText(copy, 'readySubtitleCount', { count: chosenSpread.cardCount })}
               </AppText>
               <AppText variant="small" italic>
-                „{state.question.trim()}“
+                {quoteText(lang, state.question.trim())}
               </AppText>
             </Panel>
           ) : null}
