@@ -3,7 +3,6 @@ import { useState } from 'react';
 import { View } from 'react-native';
 
 import { isApiError, type ApiErrorCode } from '@/api';
-import { TOPIC_IDS } from '@/api/types';
 import { useCardText } from '@/features/cardText';
 import { ResultCard } from '@/features/draw/ResultCard';
 import { boardWidth } from '@/features/reading/logic';
@@ -13,6 +12,7 @@ import { SpreadBoard } from '@/features/reading/SpreadBoard';
 import { isSign } from '@/lib/astro';
 import { haptics } from '@/lib/haptics';
 import { MOODS, NOTE_MAX } from '@/lib/journal';
+import { topicId } from '@/features/journal/filters';
 import { useContent } from '@/state/content';
 import { useJournal } from '@/state/journal';
 import { useSettings } from '@/state/settings';
@@ -37,7 +37,7 @@ export default function ReadingDetail() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { lang, t } = useSettings();
   const styles = useStyles();
-  const { spread: findSpread, card } = useContent();
+  const { spread: findSpread, card, content } = useContent();
   const cardText = useCardText();
   const { readings, setNote, setMood, setReflection, remove } = useJournal();
   const { width, tablet } = useLayout();
@@ -65,7 +65,9 @@ export default function ReadingDetail() {
   const spread = findSpread(reading.layout);
   const date = new Intl.DateTimeFormat(lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(reading.createdAt));
   const fail = (e: unknown) => setError(isApiError(e) ? e.code : 'unknown');
-  const topicLabel = (TOPIC_IDS as readonly string[]).includes(reading.topic) ? t(`topics.${reading.topic}` as never) : reading.topic;
+  // Saved on the website the topic is that page's title in its language ("Tarot Liebe online – …"): shown as the app's topic name.
+  const knownTopic = topicId(reading.topic, content.reading?.topics ?? []);
+  const topicLabel = knownTopic ? t(`topics.${knownTopic}` as never) : reading.topic.split(' – ')[0];
 
   const saveText = async (kind: 'note' | 'reflection') => {
     const set = kind === 'note' ? setNoteState : setReflectionState;
