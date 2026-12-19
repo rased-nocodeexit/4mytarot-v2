@@ -301,6 +301,19 @@ that premium from 4mytarot.com already works in the app), store listings and scr
 Native-only behaviour that the web preview cannot show (haptics, the share sheet with a picture,
 PDF sharing, notifications, Apple / Google sign-in) needs a development build on a device.
 
+## Milestone 5: polish, AI texts, links, performance
+
+- **Large titles:** a pushed screen shows its title once, large, at the top of its content; the
+  native header keeps the back button and fades its own title in only once that large title has
+  scrolled under it (`src/ui/LargeTitle.tsx`: `PageTitle` does it by itself, hero titles wrap
+  `HeaderTitleAnchor`; reduced motion switches without the fade).
+- **Long lists** (lexicon, journal, articles) are virtualized: `ScreenList` in `src/ui/Screen.tsx`.
+- **AI texts** checked end to end against the local AI stand-in (`scripts/e2e/ai-answers.mjs`):
+  reading interpretation, synthesis, astro analysis, all personal texts; key dates of the monthly
+  outlook are shown as localized dates; French text keeps ? ! : ; with the word before them.
+- **Icon set** regenerated from the brand motif (`scripts/make-icons.mjs`), store screenshots in
+  `store/screenshots/` (`docs/app/store/screenshots.md`).
+
 ## Universal links and Android App Links (milestone 5)
 
 With `APP_LINK_DOMAINS=4mytarot.com` (EAS environment) the iOS build gets `applinks:` and

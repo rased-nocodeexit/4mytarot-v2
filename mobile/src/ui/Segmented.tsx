@@ -1,4 +1,5 @@
-import { Pressable, ScrollView, View } from 'react-native';
+import { useEffect, useRef, type ComponentRef } from 'react';
+import { Pressable, ScrollView, View, type LayoutChangeEvent } from 'react-native';
 
 import { haptics } from '@/lib/haptics';
 
@@ -29,8 +30,25 @@ export function Segmented<V extends string>({
   label?: string;
 }) {
   const styles = useStyles();
+  // When the options scroll, the selected one is kept in view (a cut-off "Year" looked absent).
+  const scroller = useRef<ComponentRef<typeof ScrollView>>(null);
+  const spots = useRef(new Map<string, { x: number; width: number }>());
+  const viewport = useRef(0);
+  const reveal = (v: string, animated: boolean) => {
+    const spot = spots.current.get(v);
+    if (!spot || !viewport.current) return;
+    scroller.current?.scrollTo({ x: Math.max(0, spot.x + spot.width / 2 - viewport.current / 2), animated });
+  };
+  useEffect(() => reveal(value, true), [value]);
+  // Five or more options: a little less padding, so more of them fit without scrolling.
+  const many = options.length >= 5;
   return (
     <ScrollView
+      ref={scroller}
+      onLayout={(e: LayoutChangeEvent) => {
+        viewport.current = e.nativeEvent.layout.width;
+        reveal(value, false);
+      }}
       horizontal
       showsHorizontalScrollIndicator={false}
       contentContainerStyle={styles.scroll}
@@ -51,7 +69,11 @@ export function Segmented<V extends string>({
                 haptics.select();
                 onChange(o.value);
               }}
-              style={({ pressed }) => [styles.segment, selected && styles.selected, pressed && !selected && styles.pressed]}
+              onLayout={(e: LayoutChangeEvent) => {
+                spots.current.set(o.value, { x: e.nativeEvent.layout.x, width: e.nativeEvent.layout.width });
+                if (selected) reveal(o.value, false);
+              }}
+              style={({ pressed }) => [styles.segment, many && styles.segmentTight, selected && styles.selected, pressed && !selected && styles.pressed]}
             >
               <AppText style={[styles.label, selected && styles.labelSelected]} numberOfLines={1}>
                 {o.label}
@@ -84,6 +106,7 @@ const useStyles = makeStyles((c) => ({
     alignItems: 'center',
     justifyContent: 'center',
   },
+  segmentTight: { paddingHorizontal: space.sm + 2 },
   selected: { backgroundColor: c.accent },
   pressed: { opacity: 0.7 },
   label: { fontFamily: fonts.bodyMedium, fontSize: 14, lineHeight: 18, color: c.inkMuted },
