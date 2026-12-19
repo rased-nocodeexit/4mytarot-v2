@@ -8,6 +8,8 @@ import type { RauhnaechteBundle } from '@/api/astroTypes';
 import { useTools } from '@/content/tools';
 import { Blocks } from '@/features/blocks/Blocks';
 import { Faq } from '@/features/lifePath/Faq';
+import { WISH_COUNT, wishSheetHtml } from '@/features/rauhnaechte/pdf';
+import { PdfActions } from '@/features/share/PdfActions';
 import { haptics } from '@/lib/haptics';
 import { currentNight, daysUntilStart, drawNightCard, NIGHT_COUNT, parseDrawn, rauhnachtSeason, rauhnaechtePhase, storageKey } from '@/lib/rauhnaechte';
 import { useAuth } from '@/state/auth';
@@ -68,7 +70,7 @@ export default function Rauhnaechte() {
 }
 
 function Ritual({ bundle, open }: { bundle: RauhnaechteBundle; open: boolean }) {
-  const { settings, update, t } = useSettings();
+  const { settings, update, t, lang } = useSettings();
   const { status, user } = useAuth();
   const { card } = useContent();
   const tools = useTools();
@@ -255,6 +257,31 @@ function Ritual({ bundle, open }: { bundle: RauhnaechteBundle; open: boolean }) 
       </Panel>
 
       <Panel>
+        <AppText variant="subheading">{g.wishes.printTitle}</AppText>
+        <AppText variant="small" muted>
+          {g.wishes.printIntro}
+        </AppText>
+        <View style={styles.sheet} accessible accessibilityLabel={`${g.wishes.sheetTitle}. ${g.wishes.sheetNote}`}>
+          <AppText style={styles.sheetTitle}>{g.wishes.sheetTitle}</AppText>
+          <AppText variant="caption">{g.wishes.sheetNote}</AppText>
+          <View style={styles.sheetLines}>
+            {Array.from({ length: WISH_COUNT }, (_, i) => (
+              <View key={i} style={styles.sheetLine}>
+                <AppText variant="smallStrong" accent>
+                  {i + 1}.
+                </AppText>
+              </View>
+            ))}
+          </View>
+        </View>
+        <PdfActions
+          title={g.wishes.sheetTitle}
+          printLabel={g.wishes.printButton}
+          html={() => wishSheetHtml(g.wishes, lang, `${t('disclaimer.text')} · 4mytarot.com`)}
+        />
+      </Panel>
+
+      <Panel>
         <AppText variant="subheading">{g.switzerland.title}</AppText>
         {g.switzerland.paragraphs.map((p, i) => (
           <AppText key={i} variant="small">
@@ -334,4 +361,8 @@ const useStyles = makeStyles((c) => ({
   countWide: { flex: 1 },
   bullet: { flexDirection: 'row', gap: space.sm },
   marker: { color: c.accent, minWidth: 18 },
+  sheet: { gap: space.xs, padding: space.lg, borderRadius: radius.card, borderWidth: 1, borderColor: c.line, backgroundColor: c.surfaceSunken },
+  sheetTitle: { fontFamily: fonts.display, fontSize: 24, lineHeight: 28, color: c.ink },
+  sheetLines: { flexDirection: 'row', flexWrap: 'wrap', columnGap: space.lg, marginTop: space.sm },
+  sheetLine: { width: '46%', flexGrow: 1, minHeight: 34, justifyContent: 'flex-end', borderBottomWidth: 1, borderStyle: 'dashed', borderBottomColor: c.lineStrong, paddingBottom: 2 },
 }));

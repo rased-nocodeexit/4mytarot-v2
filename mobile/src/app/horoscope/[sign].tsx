@@ -3,11 +3,17 @@ import { useState } from 'react';
 import { View } from 'react-native';
 
 import { isPeriod, PERIODS, type Period } from '@/api/astroTypes';
+import { isLifeArea, LIFE_AREAS, type LifeArea } from '@/api/personalTypes';
 import { useHoroscope } from '@/features/astro/hooks';
+import { PersonalHoroscope } from '@/features/astro/PersonalHoroscope';
 import { SignGlyph } from '@/features/astro/SignGlyph';
 import { SignPicker } from '@/features/astro/SignPicker';
+import { usePersonal } from '@/features/personal/hooks';
+import { Locked, usePremium } from '@/features/premium/Locked';
+import type { StringKey } from '@/i18n/types';
 import { isSign, type Sign } from '@/lib/astro';
 import { horoscopeYears } from '@/lib/cosmos';
+import { personalFitsSign, personalTypeFor } from '@/lib/horoscopeView';
 import { useAuth } from '@/state/auth';
 import { useBirth } from '@/state/birth';
 import { useContent } from '@/state/content';
@@ -28,13 +34,18 @@ import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
 
+type AreaChoice = LifeArea | 'all';
+
 /**
- * Horoscope of one sign (deep link fourmytarot://horoscope/<sign>?period=&year=): today,
- * tomorrow, week, month and year (with a year picker), the day's Moon and tarot card. Online;
- * the last copy of each period is kept and shown offline with its time.
+ * Horoscope of one sign (deep link fourmytarot://horoscope/<sign>?period=&year=&area=): today,
+ * tomorrow, week, month and year (with a year picker), the day's Moon and tarot card, and the
+ * life areas love, career, finance and health (the website's area pages: today's text with this
+ * week's Moon and card). Online; the last copy of each period and area is kept and shown offline
+ * with its time. On their own sign, premium members read their personal text of the day, the
+ * week or the area first (the website's horoscope pages), the general one a tap away.
  */
 export default function HoroscopeScreen() {
-  const params = useLocalSearchParams<{ sign: string; period?: string; year?: string }>();
+  const params = useLocalSearchParams<{ sign: string; period?: string; year?: string; area?: string }>();
   const { t } = useSettings();
   const styles = useStyles();
   const { tablet } = useLayout();
@@ -47,16 +58,32 @@ export default function HoroscopeScreen() {
   const askedYear = Number(params.year);
   // null = the website's choice (this year when written, else the next one).
   const [year, setYear] = useState<number | null>(Number.isInteger(askedYear) && askedYear > 2000 ? askedYear : null);
-  const h = useHoroscope(sign, period, period === 'year' ? year : null);
-  const data = h.data && h.data.sign === sign && h.data.period === period ? h.data : null;
-  const shownYear = period === 'year' && data ? Number(data.from.slice(0, 4)) : null;
+  const [areaChoice, setAreaChoice] = useState<AreaChoice>(isLifeArea(params.area) ? params.area : 'all');
+  const area = areaChoice === 'all' ? null : areaChoice;
+  const h = useHoroscope(sign, period, period === 'year' ? year : null, area);
+  const data = h.data && h.data.sign === sign && (area ? h.data.area === area : h.data.period === period && !h.data.area) ? h.data : null;
+
+  // Premium on the member's own sign: the personal text first, the general one a tap away.
+  const { premium } = usePremium();
+  const personalType = personalTypeFor(period, area);
+  const ownSign = mySign === sign;
+  const personal = usePersonal(personalType ?? 'daily-horoscope', { area: area ?? undefined, enabled: premium && ownSign && !!personalType });
+  const personalRow = personal.content;
+  const offerPersonal = premium && ownSign && !!personalType && (!personalRow || personalFitsSign(personalType, personalRow.sunSign, sign));
+  const [view, setView] = useState<'personal' | 'general'>('personal');
+  const showPersonal = offerPersonal && view === 'personal';
+  const refresh = () => {
+    h.reload();
+    if (offerPersonal) personal.remote.reload();
+  };
+  const shownYear = !area && period === 'year' && data ? Number(data.from.slice(0, 4)) : null;
   // The year the website shows by default (remembered for the 'not written yet' state).
   const [defaultYear, setDefaultYear] = useState<number | null>(null);
   if (year === null && shownYear && shownYear !== defaultYear) setDefaultYear(shownYear);
-  const missingYear = period === 'year' && year !== null && h.status === 'error' && h.error === 'not_found';
+  const missingYear = !area && period === 'year' && year !== null && h.status === 'error' && h.error === 'not_found';
   const tarot = data?.card ? card(data.card.id) : undefined;
 
-  const body = data ? (
+  const publicBody = data ? (
     <>
       {data.source === 'pending' ? <Notice text={data.note ?? t('horoscope.pending')} /> : data.note ? <Notice text={data.note} /> : null}
       {data.sections.map((s, i) => (
@@ -75,6 +102,20 @@ export default function HoroscopeScreen() {
       ))}
     </>
   ) : null;
+
+  const premiumHint =
+    personalType && !premium ? (
+      <Locked compact title={t('astroPlus.web.premium.title')} text={t('astroPlus.web.premium.description')} />
+    ) : null;
+
+  const body = showPersonal ? (
+    <PersonalHoroscope type={personalType!} personal={personal} />
+  ) : (
+    <>
+      {publicBody}
+      {data ? premiumHint : null}
+    </>
+  );
 
   const side = data ? (
     <>
@@ -183,7 +224,7 @@ export default function HoroscopeScreen() {
   ) : null;
 
   return (
-    <Screen underHeader wide={tablet} onRefresh={h.reload}>
+    <Screen underHeader wide={tablet} onRefresh={refresh}>
       <Stack.Screen options={{ title: t(`signNames.${sign}`) }} />
       <SignPicker
         value={sign}
@@ -193,12 +234,27 @@ export default function HoroscopeScreen() {
         }}
       />
       <Segmented
-        label={t('horoscope.title')}
-        value={period}
-        onChange={setPeriod}
-        options={PERIODS.map((p) => ({ value: p, label: t(`horoscope.periods.${p}`) }))}
+        label={t('forYou.web.horoscope.lifeAreas.title')}
+        value={areaChoice}
+        onChange={setAreaChoice}
+        options={[
+          { value: 'all' as AreaChoice, label: t('astroPlus.horoscope.allAreas') },
+          ...LIFE_AREAS.map((a) => ({ value: a as AreaChoice, label: t(`forYou.web.horoscope.lifeAreas.${a}` as StringKey) })),
+        ]}
       />
-      {period === 'year' ? (
+      {area ? (
+        <AppText variant="small" muted>
+          {t('astroPlus.horoscope.areaNote')}
+        </AppText>
+      ) : (
+        <Segmented
+          label={t('horoscope.title')}
+          value={period}
+          onChange={setPeriod}
+          options={PERIODS.map((p) => ({ value: p, label: t(`horoscope.periods.${p}`) }))}
+        />
+      )}
+      {!area && period === 'year' ? (
         <View style={styles.years} accessibilityLabel={t('cosmos.horoscope.year')}>
           {horoscopeYears(current).map((y) => (
             <Chip key={y} small label={String(y)} selected={(year ?? shownYear) === y} onPress={() => setYear(y)} />
@@ -214,8 +270,20 @@ export default function HoroscopeScreen() {
         </View>
       </View>
 
+      {offerPersonal ? (
+        <Segmented
+          label={t('astroPlus.horoscope.viewLabel')}
+          value={view}
+          onChange={setView}
+          options={[
+            { value: 'personal', label: t('astroPlus.horoscope.personal') },
+            { value: 'general', label: t('astroPlus.horoscope.general') },
+          ]}
+        />
+      ) : null}
+
       {h.error && h.cachedAt ? <StaleNote at={h.cachedAt} onRetry={h.reload} /> : null}
-      {h.status === 'loading' && !data ? <SkeletonList count={3} lines={4} /> : null}
+      {h.status === 'loading' && !data && !showPersonal ? <SkeletonList count={3} lines={4} /> : null}
       {missingYear ? (
         <EmptyState
           icon="calendar-outline"
@@ -224,11 +292,11 @@ export default function HoroscopeScreen() {
           action={defaultYear ? t('cosmos.horoscope.showYear', { year: defaultYear }) : t('horoscope.readMore')}
           onAction={() => setYear(null)}
         />
-      ) : h.status === 'error' ? (
+      ) : h.status === 'error' && !showPersonal ? (
         <ErrorState code={h.error} onRetry={h.reload} />
       ) : null}
 
-      {tablet && data ? (
+      {tablet && (data || showPersonal) ? (
         <View style={styles.columns}>
           <View style={[styles.flex, styles.stack]}>{body}</View>
           <View style={[styles.flex, styles.stack]}>{side}</View>

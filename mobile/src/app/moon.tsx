@@ -6,6 +6,8 @@ import { dateTimeOf, dayLabel, timeOf } from '@/features/astro/format';
 import { useMoonMonth, useTodayMoon } from '@/features/astro/hooks';
 import { MoonDisc } from '@/features/astro/MoonDisc';
 import { MoonGrid } from '@/features/astro/MoonGrid';
+import { moonMonthPdfHtml } from '@/features/astro/pdf';
+import { PdfActions } from '@/features/share/PdfActions';
 import { localDay } from '@/lib/daily';
 import { haptics } from '@/lib/haptics';
 import { useSettings } from '@/state/settings';
@@ -189,6 +191,7 @@ export default function MoonScreen() {
         text={t('cosmos.rows.moonYearText')}
         onPress={() => router.push(`/moon/year?year=${year}` as Href)}
       />
+      {data ? <PdfActions title={title} html={() => moonMonthPdfHtml(data, { lang, t })} /> : null}
       {data ? <AppText variant="caption">{t('moon.timeNote')}</AppText> : null}
     </Screen>
   );

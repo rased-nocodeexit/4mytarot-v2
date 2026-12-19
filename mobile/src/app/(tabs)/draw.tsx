@@ -22,7 +22,7 @@ import { NavRow, RowGroup } from '@/ui/NavRow';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
 import { SectionHeader } from '@/ui/SectionHeader';
-import { CardImage } from '@/ui/TarotCard';
+import { CardHalo, CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
@@ -56,13 +56,24 @@ export default function Draw() {
 
       <Appear>
         <Panel tone="feature" elevated style={styles.hero}>
+          {/* A small spread on the table: two cards still face down, the middle one turned over (a 1909 face). */}
           <View style={styles.fan} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
-            <CardImage cardKey={null} width={54} style={styles.fanLeft} />
-            <CardImage cardKey={null} width={54} style={styles.fanRight} />
-            <CardImage cardKey={null} width={58} style={styles.fanMid} />
+            <CardHalo width={74} style={styles.fanLeft}>
+              <CardImage cardKey={null} width={74} />
+            </CardHalo>
+            <CardHalo width={74} style={styles.fanRight}>
+              <CardImage cardKey={null} width={74} />
+            </CardHalo>
+            <CardHalo width={82} style={styles.fanMid}>
+              <CardImage cardKey="major-19-sun" width={82} />
+            </CardHalo>
           </View>
-          <AppText variant="title">{spreadsCopy.page.ctaTitle}</AppText>
-          <AppText muted>{t('readingFlow.hub.startText')}</AppText>
+          <AppText variant="title" center>
+            {spreadsCopy.page.ctaTitle}
+          </AppText>
+          <AppText muted center>
+            {t('readingFlow.hub.startText')}
+          </AppText>
           <Button icon="sparkles" label={t('readingFlow.start')} onPress={() => router.push('/reading/new')} />
         </Panel>
       </Appear>
@@ -72,6 +83,13 @@ export default function Draw() {
       </Appear>
       <Appear index={2}>
         <RowGroup>
+          <NavRow
+            grouped
+            icon="flash-outline"
+            title={tools.quickDraw?.label ?? t('extras.quickDraw.title')}
+            text={t('extras.quickDraw.intro')}
+            onPress={() => router.push('/quick-draw' as Href)}
+          />
           <NavRow grouped icon="help-circle-outline" title={t('explore.yesNo')} text={t('explore.yesNoText')} onPress={() => router.push('/tools/yes-no')} />
           <NavRow grouped icon="heart-outline" title={t('explore.love')} text={t('explore.loveText')} onPress={() => router.push('/tools/love')} />
         </RowGroup>
@@ -162,10 +180,10 @@ export default function Draw() {
 
 const useStyles = makeStyles(() => ({
   hero: { paddingTop: space.xl, gap: space.md },
-  fan: { height: 92, marginBottom: space.xs },
-  fanLeft: { position: 'absolute', left: 0, top: 10, transform: [{ rotate: '-12deg' }] },
-  fanRight: { position: 'absolute', left: 56, top: 10, transform: [{ rotate: '12deg' }] },
-  fanMid: { position: 'absolute', left: 26, top: 0 },
+  fan: { width: 190, height: 140, alignSelf: 'center', marginBottom: space.sm },
+  fanLeft: { position: 'absolute', left: 6, top: 18, transform: [{ rotate: '-14deg' }] },
+  fanRight: { position: 'absolute', right: 6, top: 18, transform: [{ rotate: '14deg' }] },
+  fanMid: { position: 'absolute', left: 54, top: 0 },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   newYear: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
   flex: { flex: 1, gap: space.xs },

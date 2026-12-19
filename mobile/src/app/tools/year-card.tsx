@@ -3,11 +3,14 @@ import { View } from 'react-native';
 
 import { useTools } from '@/content/tools';
 import { DateFields, numbersOf, partsOf, type DateParts } from '@/features/DateFields';
+import { Faq } from '@/features/lifePath/Faq';
 import { MajorCard } from '@/features/tools/MajorCard';
+import { YearCardThemes } from '@/features/tools/PageExtras';
+import { yearCardFaq } from '@/features/tools/pageText';
 import { defaultYearCardYear, universalYearCard, yearCard, yearCardSteps } from '@/lib/tarotNumbers';
 import { useBirth } from '@/state/birth';
 import { useContent } from '@/state/content';
-import { useT } from '@/state/settings';
+import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { Appear } from '@/ui/motion';
 import { Chip } from '@/ui/Chip';
@@ -21,7 +24,7 @@ const fill = (s: string, values: Record<string, string | number>) => s.replace(/
 
 /** Tarot Year Card: birthday + a year → the card of that year, and the year's own card. Offline. */
 export default function YearCardScreen() {
-  const t = useT();
+  const { lang, t } = useSettings();
   const styles = useStyles();
   const tools = useTools();
   const { card } = useContent();
@@ -87,6 +90,8 @@ export default function YearCardScreen() {
           ))}
         </View>
       </Panel>
+      <YearCardThemes tools={tools} year={result?.year ?? year} />
+      {tools.yearCard.faq ? <Faq title={tools.yearCard.faq.title} items={yearCardFaq(tools, result?.year ?? year, lang)} /> : null}
     </Screen>
   );
 }

@@ -1,14 +1,16 @@
 import type { Lang } from '@/content/types';
 
+import { astroPlus } from './astroPlus';
 import { compat } from './compat';
 import { cosmos } from './cosmos';
+import { extras } from './extras';
 import { forYou } from './forYou';
 import { library } from './library';
 import { profile } from './profile';
 import { readingFlow } from './readingFlow';
 import { ui } from './ui';
 
-const TABLES = { ui, readingFlow, forYou, compat, cosmos, library, profile };
+const TABLES = { ui, readingFlow, forYou, compat, cosmos, library, profile, astroPlus, extras };
 
 type English = { [K in keyof typeof TABLES]: (typeof TABLES)[K]['en'] };
 

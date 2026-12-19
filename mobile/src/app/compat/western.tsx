@@ -3,11 +3,13 @@ import { useMemo, useState } from 'react';
 import { View } from 'react-native';
 
 import type { CompatBundle, MoonPair, SunPair } from '@/api/compatTypes';
+import { compatPdfHtml } from '@/features/compat/pdf';
 import { CompatShareCard } from '@/features/compat/ShareCard';
 import { PairPicker, type PickOption } from '@/features/compat/PairPicker';
 import { ScoreBars, ScoreHeadline } from '@/features/compat/ScoreBlock';
 import { useBundleText, useCompatBundle } from '@/features/compat/hooks';
 import { Locked, usePremium } from '@/features/premium/Locked';
+import { PdfActions } from '@/features/share/PdfActions';
 import { useShareImage } from '@/features/share/ShareFrame';
 import { siteUrl } from '@/i18n/links';
 import { isSign, SIGN_GLYPHS } from '@/lib/astro';
@@ -62,6 +64,35 @@ export default function WesternCompat() {
           const url = siteUrl(lang, 'zodiacComparison');
           const shareScore = mode === 'sun' ? sun?.scores.overall : moon?.scores.overall;
           const shareDynamics = mode === 'sun' && sun ? bt(`zodiac.compatibility.dynamics.${sun.dynamics}`) : moon ? bt(moon.dynamicsKey) : '';
+          // The result as a PDF: what the result panels show (free for everyone, as on the website).
+          const pdfHtml = () => {
+            if (!a || !b) return '';
+            const people = [`${mode === 'sun' ? bt('combinedCompatibility.sunSign') : bt('combinedCompatibility.moonSign')}: ${nameOf(a)} & ${nameOf(b)}`];
+            if (mode === 'sun' && sun) {
+              const tip = tipView(sun, data.texts, premium);
+              const rating = ratingFor(sun.scores.overall, data.ratingMin);
+              return compatPdfHtml({
+                lang,
+                t,
+                title,
+                people,
+                overall: { label: bt('zodiacComparison.overallCompatibility'), value: sun.scores.overall, dynamics: shareDynamics, rating: bt(`zodiacComparison.table.rating.${rating}`) },
+                scores: [{ label: bt('zodiacComparison.detailedAnalysis'), items: (['love', 'communication', 'trust', 'values'] as const).map((k) => ({ label: bt(`zodiac.compatibility.score.${k}`), value: sun.scores[k] })) }],
+                texts: tip.kind === 'tip' ? [{ label: bt('zodiac.compatibility.relationshipTip'), text: tip.text, quote: true }] : [],
+              });
+            }
+            if (!moon) return '';
+            const view = moonView(moon, data.texts, premium, elementOf);
+            return compatPdfHtml({
+              lang,
+              t,
+              title,
+              people,
+              overall: { label: bt('moonCompatibility.overallScore'), value: view.overall, dynamics: view.dynamics },
+              scores: view.details ? [{ label: bt('moonCompatibility.detailedScores'), items: (['emotional', 'intuition', 'comfort'] as const).map((k) => ({ label: bt(`moonCompatibility.score.${k}`), value: view.details!.scores[k] })) }] : [],
+              texts: view.details ? [{ label: bt('moonCompatibility.emotionalInsight'), text: [view.details.elementInfluence, view.details.insight].filter(Boolean).join('\n\n') }] : [],
+            });
+          };
           const result =
             a && b ? (
               mode === 'sun' && sun ? (
@@ -112,6 +143,7 @@ export default function WesternCompat() {
                           share.share(compatSharePayload({ title, first: nameOf(a), second: nameOf(b), score: shareScore, url }))
                         }
                       />
+                      <PdfActions title={title} html={pdfHtml} />
                       <Button kind="ghost" icon="grid-outline" label={t('compat.tableOpen')} onPress={() => router.push('/compat/table')} />
                     </View>
                     <CompatShareCard

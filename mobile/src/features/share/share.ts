@@ -70,9 +70,9 @@ export const escapeHtml = (s: string) =>
 /**
  * The brand frame of a printed document: ivory paper, Instrument-Serif-like headings (Georgia
  * fallback in print engines), gold hairlines, a footer with the website. `body` is trusted HTML
- * built with escapeHtml.
+ * built with escapeHtml; `css` adds rules for the body's own elements (trusted, see pdfDoc.ts).
  */
-export function brandDocument({ lang, title, subtitle, body, footer }: { lang: string; title: string; subtitle?: string; body: string; footer: string }): string {
+export function brandDocument({ lang, title, subtitle, body, footer, css }: { lang: string; title: string; subtitle?: string; body: string; footer: string; css?: string }): string {
   return `<!doctype html><html lang="${escapeHtml(lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @page { margin: 18mm 16mm; }
@@ -90,6 +90,7 @@ h3 { font-size: 11pt; margin: 10pt 0 2pt; text-transform: uppercase; letter-spac
 .row { display: flex; gap: 10pt; align-items: flex-start; }
 .row img { width: 52pt; border-radius: 4pt; border: 1px solid #cfc5b0; }
 .footer { margin-top: 22pt; padding-top: 8pt; border-top: 1px solid #e3ddd0; color: #5d5a52; font-size: 9pt; }
+${css ?? ''}
 </style></head><body>
 <div class="brand">4mytarot</div>
 <h1>${escapeHtml(title)}</h1>

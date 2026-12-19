@@ -6,6 +6,7 @@ import { setApiLocale } from '@/api';
 import { isLang, type Lang } from '@/content/types';
 import { languageFromLocales, translate } from '@/i18n/translate';
 import type { Params, StringKey } from '@/i18n/types';
+import { isSign, type Sign } from '@/lib/astro';
 import { randomId } from '@/lib/random';
 
 /** Preferences kept on the device. */
@@ -19,6 +20,8 @@ export interface Settings {
   installId: string;
   /** Birth data kept on the device (signed out; signed in it lives in the account). */
   birth: Birth;
+  /** Signs chosen by hand on the device (signed out; signed in they are the account's sign overrides). */
+  signs: ChosenSigns;
   /** Colour scheme: the website's choices (dark is its default). */
   appearance: Appearance;
   /** 18+ confirmed on this device (the website's age gate before a reading; signed in, the account's flag counts too). */
@@ -37,6 +40,21 @@ export interface Birth {
 }
 
 export const EMPTY_BIRTH: Birth = { date: null, time: null, place: null };
+
+/** Sun, moon and rising sign picked by hand (the website's manual mode); null = not chosen. */
+export interface ChosenSigns {
+  sun: Sign | null;
+  moon: Sign | null;
+  rising: Sign | null;
+}
+
+export const NO_SIGNS: ChosenSigns = { sun: null, moon: null, rising: null };
+
+function parseSigns(value: unknown): ChosenSigns {
+  if (!value || typeof value !== 'object') return NO_SIGNS;
+  const v = value as Record<string, unknown>;
+  return { sun: isSign(v.sun) ? v.sun : null, moon: isSign(v.moon) ? v.moon : null, rising: isSign(v.rising) ? v.rising : null };
+}
 
 function parseBirth(value: unknown): Birth {
   if (!value || typeof value !== 'object') return EMPTY_BIRTH;
@@ -60,6 +78,7 @@ function parse(raw: string | null): Settings | null {
       reminderTime: typeof value.reminderTime === 'string' && /^\d{2}:\d{2}$/.test(value.reminderTime) ? value.reminderTime : null,
       installId: value.installId,
       birth: parseBirth(value.birth),
+      signs: parseSigns(value.signs),
       appearance: value.appearance === 'light' || value.appearance === 'system' ? value.appearance : 'dark',
       ageConfirmed: value.ageConfirmed === true,
     };
@@ -81,7 +100,7 @@ const SettingsContext = createContext<SettingsContextValue | null>(null);
 
 export function SettingsProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
-  const [settings, setSettings] = useState<Settings>(() => ({ lang: null, onboarded: false, reminderTime: null, installId: randomId(), birth: EMPTY_BIRTH, appearance: 'dark', ageConfirmed: false }));
+  const [settings, setSettings] = useState<Settings>(() => ({ lang: null, onboarded: false, reminderTime: null, installId: randomId(), birth: EMPTY_BIRTH, signs: NO_SIGNS, appearance: 'dark', ageConfirmed: false }));
   // The latest settings for update() (state updates are asynchronous).
   const current = useRef(settings);
 

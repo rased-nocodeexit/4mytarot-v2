@@ -6,8 +6,10 @@ import type { ChinesePair, CompatBundle } from '@/api/compatTypes';
 import { useBundleText, useCompatBundle } from '@/features/compat/hooks';
 import { PairPicker, type PickOption } from '@/features/compat/PairPicker';
 import { ScoreBars, ScoreHeadline } from '@/features/compat/ScoreBlock';
+import { compatPdfHtml } from '@/features/compat/pdf';
 import { CompatShareCard } from '@/features/compat/ShareCard';
 import { Locked, usePremium } from '@/features/premium/Locked';
+import { PdfActions } from '@/features/share/PdfActions';
 import { useShareImage } from '@/features/share/ShareFrame';
 import { siteUrl } from '@/i18n/links';
 import { animalOfYear, CHINESE_EMOJI, isChineseSign } from '@/lib/chinese';
@@ -137,6 +139,26 @@ export default function ChineseCompat() {
                       label={t('ui.share')}
                       busy={share.busy}
                       onPress={() => share.share(compatSharePayload({ title, first: nameOf(a), second: nameOf(b), score: pair.scores.overall, url }))}
+                    />
+                    <PdfActions
+                      title={title}
+                      html={() => {
+                        const element = (key: string) => {
+                          const el = data.chinese.find((s) => s.key === key)?.element;
+                          return el ? ` · ${bt('chineseComparison.element')}: ${bt(`chineseElement.${el}`)}` : '';
+                        };
+                        return compatPdfHtml({
+                          lang,
+                          t,
+                          title,
+                          people: [pair.a, pair.b].map((key) => `${nameOf(key)}${element(key)}`),
+                          overall: { label: bt('chineseComparison.overallCompatibility'), value: pair.scores.overall, dynamics: bt(`chineseZodiac.compatibility.dynamics.${pair.dynamics}`) },
+                          scores: premium
+                            ? [{ label: bt('chineseComparison.detailedAnalysis'), items: (['love', 'friendship', 'business', 'communication'] as const).map((k) => ({ label: bt(`chineseZodiac.compatibility.score.${k}`), value: pair.scores[k] })) }]
+                            : [],
+                          texts: pair.trineGroup ? [{ text: bt('chineseZodiac.compatibility.trineBonus') }] : [],
+                        });
+                      }}
                     />
                     <Button kind="ghost" icon="book-outline" label={t('compat.chinese.title')} onPress={() => router.push(`/chinese/${a}` as Href)} />
                     <CompatShareCard

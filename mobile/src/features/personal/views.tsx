@@ -31,6 +31,7 @@ import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { radius, space } from '@/ui/theme';
 
+import { AnnualEnergyChart } from './AnnualEnergyChart';
 import { EnergyCalendar, EnergyCurve } from './charts';
 import { keyDateLabel } from './hub';
 
@@ -508,7 +509,14 @@ function AnnualView({ row }: { row: AnnualReadingRow }) {
           ) : null}
         </Panel>
       </Appear>
-      <Appear index={2}>
+      {row.cards?.length ? (
+        <Appear index={2}>
+          <Panel>
+            <AnnualEnergyChart cards={row.cards} year={row.year} selected={open} onSelect={setOpen} />
+          </Panel>
+        </Appear>
+      ) : null}
+      <Appear index={3}>
         <Panel tone="accent">
           <Section label={t(w('annualReading.overallAdvice'))} icon="leaf-outline">
             <AppText italic style={styles.quote}>

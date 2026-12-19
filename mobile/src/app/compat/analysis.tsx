@@ -7,8 +7,10 @@ import type { CompatAnalysis, CompatAnalysisPerson } from '@/api/compatTypes';
 import { useBundleText, useCompatBundle } from '@/features/compat/hooks';
 import { emptyPerson, personFrom, PersonFields, type PersonDraft } from '@/features/compat/PersonFields';
 import { ScoreBars, ScoreHeadline } from '@/features/compat/ScoreBlock';
+import { compatPdfHtml } from '@/features/compat/pdf';
 import { CompatShareCard } from '@/features/compat/ShareCard';
 import { Locked } from '@/features/premium/Locked';
+import { PdfActions } from '@/features/share/PdfActions';
 import { useShareImage } from '@/features/share/ShareFrame';
 import { siteUrl } from '@/i18n/links';
 import { isSign, SIGN_GLYPHS } from '@/lib/astro';
@@ -125,6 +127,41 @@ export default function CompatAnalysisScreen() {
   const url = siteUrl(lang, 'combinedCompatibility');
   const personName = (p: CompatAnalysisPerson, fallback: string) => p.name || fallback;
 
+  /** The analysis as a PDF (the website's East-West PDF): people, the three layers, the combined score, the premium synthesis. */
+  const pdfHtml = (r: CompatAnalysis) => {
+    const sub = (scores: Record<string, number>, keys: readonly string[], prefix: string) =>
+      keys.filter((k) => typeof scores[k] === 'number').map((k) => ({ label: bt(`${prefix}.${k}`), value: scores[k] }));
+    const person = (p: CompatAnalysisPerson, fallback: string) =>
+      `${personName(p, fallback)}: ☉ ${p.sun.name} · ☽ ${p.moon ? `${p.moon.name}${p.moon.exact ? '' : ' ~'}` : '–'} · ${p.chinese.name}`;
+    return compatPdfHtml({
+      lang,
+      t,
+      title,
+      subtitle: t('extras.pdf.compatTitle'),
+      people: [person(r.person1, bt('combinedCompatibility.person1')), person(r.person2, bt('combinedCompatibility.person2'))],
+      overall: { label: bt('combinedCompatibility.overallScore'), value: r.combinedScore, dynamics: r.western.dynamicsLabel },
+      scores: [
+        { label: bt('combinedCompatibility.westernComparison'), items: [{ label: bt('zodiacComparison.overallCompatibility'), value: r.western.scores.overall ?? 0 }, ...sub(r.western.scores, ['love', 'communication', 'trust', 'values'], 'zodiac.compatibility.score')] },
+        ...(r.moon ? [{ label: bt('combinedCompatibility.moonSigns'), items: [{ label: bt('moonCompatibility.overallScore'), value: r.moon.scores.overall ?? 0 }] }] : []),
+        {
+          label: bt('combinedCompatibility.chineseComparison'),
+          items: [{ label: bt('chineseComparison.overallCompatibility'), value: r.chinese.scores.overall ?? 0 }, ...sub(r.chinese.scores, ['love', 'friendship', 'business', 'communication'], 'chineseZodiac.compatibility.score')],
+        },
+      ],
+      texts: [
+        { label: bt('combinedCompatibility.moonSigns'), text: r.moon ? r.moon.dynamicsLabel : bt('moonCompatibility.needBothMoons') },
+        { label: bt('combinedCompatibility.chineseComparison'), text: [r.chinese.dynamicsLabel, r.chinese.trineGroup ? bt('combinedCompatibility.trineBonus') : ''].filter(Boolean).join(' · ') },
+        ...(r.insights
+          ? [
+              { label: r.insights.title, text: r.insights.synthesis },
+              { label: r.insights.strengthsTitle, text: r.insights.strength },
+              { label: r.insights.challengesTitle, text: r.insights.challenge },
+            ]
+          : []),
+      ],
+    });
+  };
+
   if (bundle.status === 'loading') {
     return (
       <Screen underHeader>
@@ -218,6 +255,7 @@ export default function CompatAnalysisScreen() {
                   )
                 }
               />
+              <PdfActions title={title} html={() => pdfHtml(result)} />
               {status === 'signedIn' ? <Button kind="ghost" icon="bookmarks-outline" label={t('compat.savedTitle')} onPress={() => router.push('/compat/saved')} /> : null}
               <Button
                 kind="ghost"

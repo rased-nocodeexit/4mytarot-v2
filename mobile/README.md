@@ -314,6 +314,36 @@ PDF sharing, notifications, Apple / Google sign-in) needs a development build on
 - **Icon set** regenerated from the brand motif (`scripts/make-icons.mjs`), store screenshots in
   `store/screenshots/` (`docs/app/store/screenshots.md`).
 
+### Astrology parity with the website (milestone 5)
+
+| What | Where | Data |
+|---|---|---|
+| Life-area horoscopes (love, career, finance, health): an area switch above the periods; an area is today's text with this week's Moon and card, as on the website's area pages; kept offline per area and day | `/horoscope/[sign]?area=` (website links to an area page open it) | `GET /api/app/v1/horoscope/{lang}/{sign}?area=` |
+| Personal horoscope on the horoscope screen: on their own sign, premium members read their personal daily, weekly or area text first ("Personal / General"), write it when missing, refresh it; others see the public text with a premium hint | `/horoscope/[sign]` | `/api/app/v1/personal/{daily,weekly,life-area}-horoscope` |
+| Signs chosen by hand (the website's manual mode): sun, moon, rising without birth data; the astro profile marks each sign "from your birth data" or "chosen by you". Saving birth data in automatic mode lets sun and moon follow the birth data again | `/profile/birth?mode=manual`, `/astro` | signed in `PATCH /api/me/astro` `signs` (the account's overrides), signed out on the device (`settings.signs`) |
+| Zodiac wheel (sun, moon, rising lit, tap a sign) and the annual reading's energy chart (the website's card energy scores) in react-native-svg | `/astro`, `/personal/annual-reading` | `src/lib/chartLogic.ts` (tested) |
+
+Pictures are hidden from screen readers (the wrapping View carries the accessibility props, never
+the Svg) and read out as text; they size to their panel on phones and tablets.
+
+### PDFs, quick draw, tool pages, About / FAQ / Why (milestone 5)
+
+| What | Where | Data |
+|---|---|---|
+| PDF and print of every personal text (the website's PDF on each personal card): title, period, signs, the screen's sections from the same row, the cards with images, the website PDF's closing line | `/personal/[type]` (an open, written text) | `src/features/personal/pdf.ts` |
+| PDF of the astro profile's AI analysis (website astro chart PDF) | `/astro` | `src/features/astroProfile/pdf.ts` |
+| PDF of a compatibility result (free, as on the website) | `/compat/western`, `/compat/chinese`, `/compat/analysis` | `src/features/compat/pdf.ts` |
+| Rauhnächte wish sheet (preview, print, PDF; 13 lines), moon calendar month, moon year | `/rauhnaechte`, `/moon`, `/moon/year` (year tab) | `src/features/rauhnaechte/pdf.ts`, `src/features/astro/pdf.ts` |
+| Instant three-card draw (website "tarot reading online"): nine face-down cards, past / present / future turn over in place, then keywords, meaning, lexicon link, the way into the personal reading; age gate as in the other draws; offline | `/quick-draw` (entries: Draw tab "quick", Today after the card) | content bundle (spread `basic`, cards), `tools.quickDraw` |
+| Yes/no table of all 78 cards and FAQ; love FAQ; birth-card table (2–22) with the 22 texts and FAQ; year-card list of the 22 themes for the chosen year (sums, the year's own card marked) and FAQ | `/tools/{yes-no,love,birth-card,year-card}` | tools bundle (`table`, `list`, `faq`), `src/lib/tarotNumbers.ts` (`possibleYearCards`, `yearCardFacts`) |
+| About, FAQ, "Why 4mytarot" as native pages (table of contents, FAQ accordions, closing call to action) | `/pages/{about,faq,why-us}` (Settings → help, Explore → learn) | `GET /api/app/v1/pages/{lang}/{page}` |
+| Advertising notice and affiliate terms in the legal menu and Settings | `/legal/ads-disclaimer`, `/legal/affiliate-terms` | `GET /api/app/v1/legal/{lang}/{page}` |
+
+All printed documents share one frame (`src/features/share/pdfDoc.ts` on `brandDocument` in
+`share.ts`, the reading PDF's ivory paper, serif headings and gold hairline) and one pair of
+buttons (`src/features/share/PdfActions.tsx`: save as PDF through the share sheet, print).
+Every text is escaped; card images are the website's (absolute URLs), other images are refused.
+
 ## Universal links and Android App Links (milestone 5)
 
 With `APP_LINK_DOMAINS=4mytarot.com` (EAS environment) the iOS build gets `applinks:` and

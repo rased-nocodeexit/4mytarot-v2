@@ -51,7 +51,7 @@ export function hrefForTarget(target: AppTarget | null | undefined): string | nu
     case 'spread':
       return typeof t.id === 'string' ? (t.id === 'newYear' ? '/new-year' : `/spread/${t.id}`) : '/draw';
     case 'horoscope':
-      return typeof t.sign === 'string' ? `/horoscope/${t.sign}${q({ period: t.period as string | undefined, year: t.year as number | undefined })}` : '/horoscope/aries';
+      return typeof t.sign === 'string' ? `/horoscope/${t.sign}${q({ period: t.period as string | undefined, year: t.year as number | undefined, area: t.area as string | undefined })}` : '/horoscope/aries';
     case 'sign':
       return typeof t.sign === 'string' ? `/sign/${t.sign}` : '/signs';
     case 'chineseSign':

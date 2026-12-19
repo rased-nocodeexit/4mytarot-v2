@@ -8,7 +8,7 @@ export type AppTarget =
   | { screen: 'lexicon'; cardId: number }
   | { screen: 'article'; kind: 'guide' | 'card' | 'blog'; slug: string }
   | { screen: 'spread'; id: string }
-  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number }
+  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number; area?: 'love' | 'career' | 'finance' | 'health' }
   | { screen: 'sign'; sign: string }
   | { screen: 'chineseSign'; sign: string }
   | { screen: 'moon'; year?: number; month?: number }

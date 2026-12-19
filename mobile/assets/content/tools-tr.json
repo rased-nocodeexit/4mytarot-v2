@@ -1,5 +1,5 @@
 {
-  "version": "af7e22ab049d115d",
+  "version": "77b9ab2dd214b303",
   "schema": 1,
   "lang": "tr",
   "names": [
@@ -490,7 +490,24 @@
         "answer": "yes",
         "text": "Evet/hayır sorusunda Tılsımların Kralı evet anlamına gelir: kartın enerjisi niyetini destekler."
       }
-    ]
+    ],
+    "table": {
+      "title": "Evet, hayır ve belki kartları: 78 kartın tamamı",
+      "intro": "Tablo her kartın düz konumdaki eğilimini gösterir. Ayrıntılı anlam için karta tıkla."
+    },
+    "faq": {
+      "title": "Sık sorulan sorular",
+      "items": [
+        {
+          "question": "Hangi kartlar evet anlamına gelir?",
+          "answer": "Özellikle olumlu, açık enerjili kartlar: Güneş, Yıldız, Dünya, Kader Çarkı, Aslar ve pek çok Kupa ve Tılsım kartı."
+        },
+        {
+          "question": "Ücretsiz mi?",
+          "answer": "Evet, 4mytarot’taki evet hayır tarot ücretsizdir ve kayıt gerektirmez."
+        }
+      ]
+    }
   },
   "love": {
     "copy": {
@@ -1373,7 +1390,36 @@
           "Partnerine sadece maddi değil, duygusal güven de ver."
         ]
       }
-    ]
+    ],
+    "faq": {
+      "title": "Sık sorulan sorular",
+      "items": [
+        {
+          "question": "Aşk tarotu gerçekten ücretsiz mi?",
+          "answer": "Evet. Burada üye olmadan ve ücret ödemeden bir ya da üç kart çekebilirsin. Yalnızca beş kartlı Aşk Haçı gibi ayrıntılı premium açılımlar ücretlidir."
+        },
+        {
+          "question": "Tarot onun beni sevip sevmediğini söyleyebilir mi?",
+          "answer": "Hayır. Hiçbir kart başka birinin duygularını bilemez. Aşk tarotu kendi duygularını, isteklerini ve korkularını daha net görmene yardım eder. Karşındaki kişinin ne hissettiğini sana ancak o söyleyebilir."
+        },
+        {
+          "question": "Eski sevgilim geri dönecek mi, tarot bunu yanıtlar mı?",
+          "answer": "Hayır; bunu vaat eden bir site de güvenilir değildir. Kartlar o ilişkide ne aradığını ve şimdi neye ihtiyacın olduğunu gösterebilir. Birinin geri dönmesi bir karta değil, iki insana bağlıdır."
+        },
+        {
+          "question": "Aşkla ilgili evet hayır sorusu sorabilir miyim?",
+          "answer": "Evet, tek kartlı evet hayır tarot bunun içindir. En iyi, kendi davranışınla ilgili sorularda işe yarar; örneğin “Konuşmayı ben mi açmalıyım?”. Başkasının iç dünyasına dair sorular için uygun değildir."
+        },
+        {
+          "question": "Hangi tarot kartları aşkı simgeler?",
+          "answer": "En başta Aşıklar, Kupaların İkisi, Kupaların Ası, Kupaların Onlusu ve İmparatoriçe. Ama 78 kartın her birinin aşkta bir anlamı vardır; Kılıçların Üçü gibi zor kartların da. Onlar da ilişkilerin parçasıdır."
+        },
+        {
+          "question": "Aynı soru için kaç kez kart çekmeliyim?",
+          "answer": "Bir kez. Umduğun kart çıkana kadar çekersen yeni bir şey öğrenmezsin. Kartı birkaç gün aklında tutmak ve ancak durum değiştiğinde yeniden sormak daha iyidir."
+        }
+      ]
+    }
   },
   "birthCard": {
     "yearMin": 1900,
@@ -1490,7 +1536,255 @@
         "id": 21,
         "text": "Büyük Arkana bu kartla biter: bir çember kapanır. Kişilik kartı olarak bütünü gözden kaçırmayan, işleri sonuna kadar götüren ve pek çok yerde yolunu bulan insanları anlatır. Birbirine ait olanı birleştirirsin ve bir şey tam oturduğunda huzur duyarsın. Öğrenilecek şey bitişten sonra gelir: tamamlanmışlıkta durup kalmamak, bir sonraki çembere başlamak ve yarım kalana katlanmak. Ruh kartı İmparatoriçe, büyümenin keyfinin bitmiş sonuçtan daha önemli kalmasını sağlar."
       }
-    ]
+    ],
+    "table": {
+      "title": "Tüm doğum kartları: sayı, kişilik kartı, ruh kartı",
+      "intro": "Tablo hangi sayıya hangi kartların denk geldiğini gösterir. Böylece sonucunu elle kontrol edebilirsin.",
+      "head": {
+        "number": "Sayı",
+        "personality": "Kişilik kartı",
+        "soul": "Ruh kartı"
+      },
+      "note": "Tabloda 1 yok, çünkü ilk sayı olarak hiç çıkmaz. 1900 ile 2100 arasındaki doğum tarihlerinde gün, ay ve yılın toplamı 1902 ile 2143 arasındadır ve bu sayılardan hiçbirinin rakamları toplamı 1 etmez. Bu yüzden Büyücü kartı yalnızca 10 ve 19 sayılarının ruh kartı olarak görünür.",
+      "rows": [
+        {
+          "number": 2,
+          "path": [
+            2
+          ],
+          "personality": 2,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 3,
+          "path": [
+            3
+          ],
+          "personality": 3,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 4,
+          "path": [
+            4
+          ],
+          "personality": 4,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 5,
+          "path": [
+            5
+          ],
+          "personality": 5,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 6,
+          "path": [
+            6
+          ],
+          "personality": 6,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 7,
+          "path": [
+            7
+          ],
+          "personality": 7,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 8,
+          "path": [
+            8
+          ],
+          "personality": 8,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 9,
+          "path": [
+            9
+          ],
+          "personality": 9,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 10,
+          "path": [
+            10,
+            1
+          ],
+          "personality": 10,
+          "middle": null,
+          "soul": 1
+        },
+        {
+          "number": 11,
+          "path": [
+            11,
+            2
+          ],
+          "personality": 11,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 12,
+          "path": [
+            12,
+            3
+          ],
+          "personality": 12,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 13,
+          "path": [
+            13,
+            4
+          ],
+          "personality": 13,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 14,
+          "path": [
+            14,
+            5
+          ],
+          "personality": 14,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 15,
+          "path": [
+            15,
+            6
+          ],
+          "personality": 15,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 16,
+          "path": [
+            16,
+            7
+          ],
+          "personality": 16,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 17,
+          "path": [
+            17,
+            8
+          ],
+          "personality": 17,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 18,
+          "path": [
+            18,
+            9
+          ],
+          "personality": 18,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 19,
+          "path": [
+            19,
+            10,
+            1
+          ],
+          "personality": 19,
+          "middle": 10,
+          "soul": 1
+        },
+        {
+          "number": 20,
+          "path": [
+            20,
+            2
+          ],
+          "personality": 20,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 21,
+          "path": [
+            21,
+            3
+          ],
+          "personality": 21,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 22,
+          "path": [
+            22,
+            4
+          ],
+          "personality": 0,
+          "middle": null,
+          "soul": 4
+        }
+      ]
+    },
+    "list": {
+      "title": "Doğum kartı olarak 22 Büyük Arkana",
+      "intro": "Her kart bir yatkınlığı ve öğrenilecek bir şeyi anlatır, değişmez bir kaderi değil. Kişilik kartının ve ruh kartının metnini birlikte oku; resim ancak ikisi yan yana gelince ortaya çıkar."
+    },
+    "faq": {
+      "title": "Sık sorulan sorular",
+      "items": [
+        {
+          "question": "Kişilik kartı ile ruh kartı arasındaki fark nedir?",
+          "answer": "Kişilik kartı 22’ye kadar olan ilk sayıya aittir; dışarıdan nasıl göründüğünü ve nasıl davrandığını anlatır. Ruh kartı o sayıdan elde edilen tek haneli sayıya aittir; bunu yaparken seni neyin harekete geçirdiğini anlatır. İkisine birlikte doğum kartları ya da yaşam kartları denir."
+        },
+        {
+          "question": "Neden yalnızca bir doğum kartım var?",
+          "answer": "İlk rakam toplamı zaten tek haneliyse, örneğin 2002 → 4, indirgenecek bir şey kalmaz. O zaman kişilik kartın ile ruh kartın aynı karttır ve o kartın konusu sende özellikle belirgindir."
+        },
+        {
+          "question": "Neden üç kartım var?",
+          "answer": "Bu yalnızca 19’da olur. 19’un rakamları toplamı 10, 10’un rakamları toplamı 1 eder. Bu yüzden kişilik kartı Güneş yanına bağlayan kart olarak Kader Çarkı, ruh kartı olarak da Büyücü gelir."
+        },
+        {
+          "question": "Tarot doğum kartını hesaplamanın başka yolları var mı?",
+          "answer": "Evet. Kimileri önce gün, ay ve yılı toplamak yerine tarihin bütün rakamlarını tek tek toplar. Ruh kartı iki yolda da aynıdır; kişilik kartı değişebilir. Numaralama da önemlidir: Rider-Waite-Smith destesinde Güç 8, Adalet 11 numaradır; Marsilya Tarotu’nda bunun tersi geçerlidir. Bu sayfa Arrien ve Greer’in yöntemini Rider-Waite-Smith numaralamasıyla kullanır."
+        },
+        {
+          "question": "Doğum kartım geleceğim hakkında bir şey söyler mi?",
+          "answer": "Hayır. Doğum kartı kendin üzerine düşünmene yarayan bir imgedir; bir kehanet ya da kişilik testi değildir. Psikolojik, tıbbi ya da hukuki danışmanlığın yerini tutmaz."
+        },
+        {
+          "question": "Tarot yıl kartından farkı nedir?",
+          "answer": "Doğum kartı doğum yılınla hesaplanır ve hiç değişmez. Yıl kartı söz konusu yılla hesaplanır, bu yüzden her yıl değişir. Birçok kişi yıl kartını doğum kartlarının zemininde okur."
+        }
+      ]
+    }
   },
   "yearCard": {
     "copy": {
@@ -1598,7 +1892,55 @@
         "id": 21,
         "theme": "Tamamlanma yılı: bir bölüm kapanır ve ne kadar yol kat ettiğini görürsün."
       }
-    ]
+    ],
+    "list": {
+      "title": "22 yıl kartı ve temaları",
+      "intro": "Her yıl kartı bir odak noktası belirler. Ne olacağını önceden söylemez; seni bir temayı yıl boyunca bilinçli olarak aklında tutmaya davet eder.",
+      "year": "{year} yılında 22 karttan {count} tanesi çıkabilir. Her kartta, doğum gününün gün ve ay toplamı kaç olduğunda o kartın çıktığını görürsün: örneğin 14 Mart, 14 + 3 = 17 eder.",
+      "heading": "Yıl kartı {n}: {card}",
+      "sums": "{year}: gün + ay = {sums}",
+      "notInYear": "{year} yılında çıkmaz"
+    },
+    "faq": {
+      "title": "Sık sorulan sorular",
+      "items": [
+        {
+          "question": "{year} yıl kartım hangisi?",
+          "answer": "Bu yalnızca doğum gününün gün ve ayına bağlıdır. İkisini {year} ile topla, sonra sayı 22 ya da daha küçük olana kadar rakamlarını topla. 14 Mart doğumlu biri için: {steps}, yani {card}. Yukarıdaki hesaplayıcı kartını tek tıkla gösterir."
+        },
+        {
+          "question": "{year} yılında hangi yıl kartları çıkabilir?",
+          "answer": "{year} yılında 22 karttan {count} tanesi çıkabilir: {cards}. Nedeni şu: gün ve ay toplamı en fazla 43 eder, bu yüzden hesap her zaman {min} ile {max} arasında bir sayıyla başlar."
+        },
+        {
+          "question": "Yıl kartı bir kehanet mi?",
+          "answer": "Hayır. Yıl kartı, yıl boyunca üzerinde çalışabileceğin bir temayı anlatır. Bundan ne çıkacağı senin kararlarına bağlıdır. Pek çok kişi onu, bir yeni yıl kararı gibi, yılın yol gösterici teması olarak kullanır."
+        },
+        {
+          "question": "Doğum yılım neden hesaba katılmıyor?",
+          "answer": "Yıl kartı belirli bir takvim yılıyla ilgilidir; bu yüzden doğum gününü (gün ve ay) o yılın sayısıyla toplarsın. Doğum yılın ise doğum kartlarının, yani kişilik kartının ve ruh kartının hesabında kullanılır."
+        },
+        {
+          "question": "Yıl kartı yılbaşında mı yoksa doğum günümde mi başlar?",
+          "answer": "İki yaklaşım da yaygındır. Pek çok kişi kartı 1 Ocak’tan itibaren sayar, bazıları ise kendi doğum gününden itibaren. Sana daha anlamlı gelen yaklaşımı seç ve ona bağlı kal."
+        },
+        {
+          "question": "Yıl kartını başkası için de hesaplayabilir miyim?",
+          "answer": "Evet, o kişinin doğum gününün yalnızca gün ve ayı yeterlidir. Hesaplama herkes için aynı ve ücretsizdir; girdiğin hiçbir veriyi kaydetmiyoruz."
+        }
+      ]
+    }
+  },
+  "quickDraw": {
+    "label": "Üç tarot kartı çek",
+    "pick": "Bir karta dokun: {position}",
+    "faceDown": "Kapalı kartı çek: {n} / {total}",
+    "auto": "Üç kartı birden çek",
+    "resultTitle": "Üç kartın",
+    "meaning": "{card}: tüm anlamı",
+    "readingText": "Daha derine inmek ister misin? Kişisel okumada bir konu seçer, sorunu yazar ve ayrıntılı bir yorum alırsın.",
+    "reading": "Kişisel okumayı başlat",
+    "again": "Yeniden çek"
   },
   "lifePath": {
     "yearMin": 1900,

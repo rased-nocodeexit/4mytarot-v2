@@ -6,6 +6,7 @@ import { api } from '@/api';
 import { APP_VERSION, PURCHASES_ENABLED } from '@/config';
 import { LANGS } from '@/content/types';
 import { AiConsentFacts } from '@/features/AiConsentNotice';
+import { APP_PAGE_IDS, PAGE_ICONS, pageTitleKey } from '@/features/library/pages';
 import { ChoiceRow, SettingsGroup, SettingsRow, SwitchRow } from '@/features/settings/rows';
 import { initials } from '@/features/TabHeader';
 import { homeUrl } from '@/i18n/links';
@@ -119,7 +120,9 @@ export default function Settings() {
   const go = (href: string) => router.push(href as Href);
   const birthText = birth.date
     ? `${new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${birth.date}T12:00:00Z`))}${sign ? ` · ${t(`signNames.${sign}`)}` : ''}`
-    : t('profile.settings.birthNone');
+    : sign
+      ? `${t(`signNames.${sign}`)} · ${t('astroPlus.signs.chosen')}`
+      : t('profile.settings.birthNone');
 
   const accountCard = signedIn ? (
     <Panel tone="feature" onPress={() => go('/settings/account')} accessibilityLabel={`${user.displayName ?? user.email}. ${t('profile.settings.profileTitle')}`}>
@@ -258,10 +261,15 @@ export default function Settings() {
     <>
       <SettingsGroup title={t('profile.settings.sections.help')}>
         <SettingsRow icon="chatbubble-ellipses-outline" title={t('profile.settings.contact')} text={t('profile.settings.contactText')} onPress={() => go('/contact')} />
+        {APP_PAGE_IDS.map((page) => (
+          <SettingsRow key={page} icon={PAGE_ICONS[page]} title={t(pageTitleKey(page))} onPress={() => go(`/pages/${page}`)} />
+        ))}
         <SettingsRow icon="shield-checkmark-outline" title={t('settings.privacy')} onPress={() => go('/legal/privacy')} />
         <SettingsRow icon="document-text-outline" title={t('settings.terms')} onPress={() => go('/legal/terms')} />
         <SettingsRow icon="business-outline" title={t('settings.imprint')} onPress={() => go('/legal/imprint')} />
         <SettingsRow icon="information-circle-outline" title={t('profile.settings.disclaimer')} onPress={() => go('/legal/disclaimer')} />
+        <SettingsRow icon="megaphone-outline" title={t('extras.legal.adsDisclaimer')} onPress={() => go('/legal/ads-disclaimer')} />
+        <SettingsRow icon="people-circle-outline" title={t('extras.legal.affiliateTerms')} onPress={() => go('/legal/affiliate-terms')} />
         <SettingsRow icon="trash-bin-outline" title={t('profile.settings.deleteAccountInfo')} onPress={() => go('/legal/delete-account')} />
         <SettingsRow icon="globe-outline" title={t('settings.website')} external onPress={() => void openExternal(homeUrl(lang))} />
       </SettingsGroup>

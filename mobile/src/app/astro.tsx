@@ -1,14 +1,17 @@
-import { router, Stack } from 'expo-router';
+import { router, Stack, type Href } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 
 import { api } from '@/api';
 import type { AstroChartAnalysis } from '@/api/personalTypes';
-import { DYNAMIC_SCORE, elementDistribution, profileSigns, sortedElements, sunMoonDynamic, astroSharePayload, type ProfileSigns } from '@/features/astroProfile/calc';
+import { astroProfilePdfHtml } from '@/features/astroProfile/pdf';
+import { DYNAMIC_SCORE, elementDistribution, profileSigns, sortedElements, sunMoonDynamic, astroSharePayload, type ProfileSigns, type SignOrigin } from '@/features/astroProfile/calc';
+import { ZodiacWheel } from '@/features/astroProfile/ZodiacWheel';
 import { personalErrorKey } from '@/features/personal/hub';
 import { useAccountSettings } from '@/features/personal/hooks';
 import { Section } from '@/features/personal/views';
 import { Locked, usePremium } from '@/features/premium/Locked';
+import { PdfActions } from '@/features/share/PdfActions';
 import { ShareFrame, useShareImage } from '@/features/share/ShareFrame';
 import { siteUrl } from '@/i18n/links';
 import type { StringKey } from '@/i18n/types';
@@ -34,6 +37,9 @@ import { darkPalette, fonts, radius, space } from '@/ui/theme';
 
 const w = (key: string) => `forYou.web.${key}` as StringKey;
 
+/** The birth data screen in its manual mode (signs chosen by hand). */
+const MANUAL_HREF = '/profile/birth?mode=manual' as Href;
+
 /**
  * The astro profile (website /astro-profile): sun, moon and rising sign, the elemental balance,
  * the sun–moon synergy, the premium AI personality analysis, and sharing as an image.
@@ -42,12 +48,12 @@ export default function AstroProfile() {
   const { lang, t } = useSettings();
   const styles = useStyles();
   const { status } = useAuth();
-  const { birth } = useBirth();
+  const { birth, chosen } = useBirth();
   const settings = useAccountSettings();
   const { tablet } = useLayout();
   const share = useShareImage();
   const account = status === 'signedIn' ? (settings.data?.effectiveSigns ?? null) : null;
-  const signs = profileSigns(account, birth);
+  const signs = profileSigns(account, birth, chosen);
   const name = (s: Sign | null) => (s ? t(`signNames.${s}`) : '–');
   const url = siteUrl(lang, 'astroProfile');
 
@@ -75,10 +81,24 @@ export default function AstroProfile() {
       {status === 'signedIn' && settings.status === 'loading' ? (
         <SkeletonCard lines={2} />
       ) : !signs.sun ? (
-        <EmptyState icon="planet-outline" title={title} text={t('forYou.astro.birthMissing')} action={t('forYou.addBirth')} onAction={() => router.push('/profile/birth')} />
+        <EmptyState
+          icon="planet-outline"
+          title={title}
+          text={t('astroPlus.signs.emptyText')}
+          action={t('forYou.addBirth')}
+          onAction={() => router.push('/profile/birth')}
+          secondary={t('astroPlus.signs.chooseTitle')}
+          onSecondary={() => router.push(MANUAL_HREF)}
+        />
       ) : (
         <>
           <SignsHero signs={signs} />
+          <Appear index={1}>
+            <Panel>
+              <SectionHeader title={t('astroPlus.wheel.title')} text={t('astroPlus.wheel.text')} />
+              <ZodiacWheel sun={signs.sun} moon={signs.moon} rising={signs.rising} />
+            </Panel>
+          </Appear>
           <View style={[styles.cols, tablet && styles.colsTablet]}>
             <Appear index={1} style={tablet ? styles.col : undefined}>
               <ElementBalance signs={signs} />
@@ -129,10 +149,11 @@ function SignsHero({ signs }: { signs: ProfileSigns }) {
   const { t } = useSettings();
   const styles = useStyles();
   const { colors } = useTheme();
-  const tiles: { icon: 'sunny' | 'moon' | 'arrow-up-circle'; label: string; sign: Sign | null; hint?: string }[] = [
-    { icon: 'sunny', label: t(w('astroChart.sunSign')), sign: signs.sun },
-    { icon: 'moon', label: t(w('astroChart.moonSign')), sign: signs.moon, hint: signs.moonApprox ? t(w('astroProfile.precisionApprox')) : undefined },
-    { icon: 'arrow-up-circle', label: t(w('astroChart.risingSign')), sign: signs.rising },
+  const originLabel = (o: SignOrigin | null) => (o === 'chosen' ? t('astroPlus.signs.chosen') : o === 'birth' ? t('astroPlus.signs.fromBirth') : null);
+  const tiles: { icon: 'sunny' | 'moon' | 'arrow-up-circle'; label: string; sign: Sign | null; hint?: string; origin: SignOrigin | null }[] = [
+    { icon: 'sunny', label: t(w('astroChart.sunSign')), sign: signs.sun, origin: signs.origin.sun },
+    { icon: 'moon', label: t(w('astroChart.moonSign')), sign: signs.moon, hint: signs.moonApprox ? t(w('astroProfile.precisionApprox')) : undefined, origin: signs.origin.moon },
+    { icon: 'arrow-up-circle', label: t(w('astroChart.risingSign')), sign: signs.rising, origin: signs.origin.rising },
   ];
   return (
     <Appear>
@@ -143,7 +164,7 @@ function SignsHero({ signs }: { signs: ProfileSigns }) {
               key={tile.icon}
               style={styles.tile}
               accessible
-              accessibilityLabel={`${tile.label}: ${tile.sign ? t(`signNames.${tile.sign}`) : t('forYou.astro.risingMissing')}${tile.hint ? `, ${tile.hint}` : ''}`}
+              accessibilityLabel={[`${tile.label}: ${tile.sign ? t(`signNames.${tile.sign}`) : t('forYou.astro.risingMissing')}`, originLabel(tile.origin), tile.hint].filter(Boolean).join(', ')}
             >
               <View style={styles.tileHead}>
                 <Icon name={tile.icon} size={14} />
@@ -162,12 +183,24 @@ function SignsHero({ signs }: { signs: ProfileSigns }) {
               ) : (
                 <AppText style={[styles.glyph, styles.unknown]}>?</AppText>
               )}
+              {tile.origin ? (
+                <View style={[styles.origin, tile.origin === 'chosen' && styles.originChosen]}>
+                  <Icon name={tile.origin === 'chosen' ? 'hand-left-outline' : 'calendar-outline'} size={11} />
+                  <AppText variant="caption" center style={[styles.originText, tile.origin === 'chosen' && styles.originChosenText]} maxFontSizeMultiplier={1.4}>
+                    {originLabel(tile.origin)}
+                  </AppText>
+                </View>
+              ) : null}
               {tile.hint ? <Badge label={tile.hint} tone="neutral" /> : null}
             </View>
           ))}
         </View>
         <AppText variant="caption" center>
-          {signs.source === 'account' ? t('forYou.astro.fromAccount') : t('forYou.astro.fromDevice')}
+          {signs.source === 'account'
+            ? t('forYou.astro.fromAccount')
+            : Object.values(signs.origin).includes('chosen')
+              ? t('birth.local')
+              : t('forYou.astro.fromDevice')}
         </AppText>
         {!signs.rising ? (
           <>
@@ -177,7 +210,10 @@ function SignsHero({ signs }: { signs: ProfileSigns }) {
             <Button kind="secondary" small icon="arrow-up-circle-outline" label={t('forYou.astro.calcRising')} onPress={() => router.push('/ascendant')} />
           </>
         ) : null}
-        <Button kind="ghost" small icon="create-outline" label={t('forYou.astro.editBirth')} onPress={() => router.push('/profile/birth')} />
+        <View style={styles.editRow}>
+          <Button kind="ghost" small compact icon="create-outline" label={t('forYou.astro.editBirth')} onPress={() => router.push('/profile/birth')} />
+          <Button kind="ghost" small compact icon="hand-left-outline" label={t('astroPlus.signs.edit')} onPress={() => router.push(MANUAL_HREF)} />
+        </View>
       </Panel>
     </Appear>
   );
@@ -382,6 +418,7 @@ function Analysis({ sun, moon, rising }: { sun: Sign; moon: Sign; rising: Sign |
               <Section label={t(w('astroChart.career'))} text={analysis.careerGuidance} icon="briefcase-outline" />
             </Panel>
           </Appear>
+          <PdfActions title={t('extras.pdf.astroTitle')} html={() => astroProfilePdfHtml({ lang, t, sun, moon, rising, analysis })} />
           <Button kind="ghost" icon="refresh" label={t(w('astroChart.regenerate'))} busy={busy} onPress={generate} />
         </>
       )}
@@ -402,6 +439,11 @@ const useStyles = makeStyles((c) => ({
   tileHead: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   glyph: { fontSize: 38, lineHeight: 46 },
   unknown: { color: c.inkFaint, fontFamily: fonts.display },
+  origin: { flexDirection: 'row', alignItems: 'center', gap: 3, paddingHorizontal: space.xs + 2, paddingVertical: 2, borderRadius: radius.pill, borderWidth: 1, borderColor: c.line },
+  originChosen: { backgroundColor: c.accentSoft, borderColor: c.lineStrong },
+  originText: { flexShrink: 1, fontSize: 11, lineHeight: 14 },
+  originChosenText: { color: c.accent },
+  editRow: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: space.sm },
   stack: { flexDirection: 'row', height: 12, borderRadius: radius.pill, overflow: 'hidden', backgroundColor: c.surfaceSunken },
   note: { gap: space.xs, padding: space.md, borderRadius: radius.control, backgroundColor: c.surfaceSunken },
   synergyHead: { flexDirection: 'row', alignItems: 'center', gap: space.lg },

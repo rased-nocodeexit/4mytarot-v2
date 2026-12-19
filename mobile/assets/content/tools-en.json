@@ -1,5 +1,5 @@
 {
-  "version": "e7d400a6f6e5c9b1",
+  "version": "3283ad91e6a9ce44",
   "schema": 1,
   "lang": "en",
   "names": [
@@ -490,7 +490,36 @@
         "answer": "yes",
         "text": "In a yes/no question, King of Pentacles stands for yes: the card's energy supports what you have in mind."
       }
-    ]
+    ],
+    "table": {
+      "title": "Yes, no and maybe cards: all 78 at a glance",
+      "intro": "This table shows the yes/no leaning of every tarot card in the upright position. Click a card to read its full meaning."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How accurate is yes or no tarot?",
+          "answer": "Yes/no tarot is not a prediction but a prompt. Its strength is giving you a clear direction and making your own reaction to it visible."
+        },
+        {
+          "question": "How often can I ask the same question?",
+          "answer": "Ideally once. Repeating a question until you get the answer you want mostly tells you what you wish for – a useful insight, but not a new answer."
+        },
+        {
+          "question": "Which cards mean yes?",
+          "answer": "Mainly cards with open, expansive energy: The Sun, The Star, The World, Wheel of Fortune, the Aces and many Cups and Pentacles cards."
+        },
+        {
+          "question": "Is the Death card a no?",
+          "answer": "In yes/no readings Death usually counts as no in the sense of “not like this”: something has to end before something new can begin."
+        },
+        {
+          "question": "Is the yes or no tarot free?",
+          "answer": "Yes. The yes or no tarot on 4mytarot is free and needs no sign-up."
+        }
+      ]
+    }
   },
   "love": {
     "copy": {
@@ -1373,7 +1402,36 @@
           "Love flourishes in the garden of security. When material concerns are wisely managed, the heart is free to open fully, creating a partnership that is both prosperous and profoundly intimate."
         ]
       }
-    ]
+    ],
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Is the love tarot reading really free?",
+          "answer": "Yes. You can draw one card or three here without signing up and without paying. Only the detailed premium spreads cost something, such as the five-card Love Cross."
+        },
+        {
+          "question": "Can tarot tell me whether he or she loves me?",
+          "answer": "No. No card knows another person’s feelings. Love tarot helps you see your own feelings, wishes and fears more clearly. What the other person feels, only they can tell you."
+        },
+        {
+          "question": "Will my ex come back – can tarot answer that?",
+          "answer": "No, and a site that promises it is not being straight with you. The cards can show what you were looking for in the relationship and what you need now. Whether someone comes back depends on two people, not on a card."
+        },
+        {
+          "question": "Can I ask a yes or no question about love?",
+          "answer": "Yes, that is what the yes or no tarot with a single card is for. It works best for questions about your own actions, such as “Should I ask for a conversation?”, not for questions about what goes on inside someone else."
+        },
+        {
+          "question": "Which tarot cards stand for love?",
+          "answer": "Above all The Lovers, the Two of Cups, the Ace of Cups, the Ten of Cups and The Empress. But every one of the 78 cards has a meaning in love, including hard ones like the Three of Swords: they are part of relationships too."
+        },
+        {
+          "question": "How often should I draw cards for the same question?",
+          "answer": "Once. If you keep drawing until the card you hoped for appears, you learn nothing new. It is better to live with the card for a few days and ask again only when the situation has changed."
+        }
+      ]
+    }
   },
   "birthCard": {
     "yearMin": 1900,
@@ -1490,7 +1548,255 @@
         "id": 21,
         "text": "The Major Arcana end with this card: a circle closes. As a personality card it describes people who keep the whole in view, bring things to a finish and feel at home in many places. You join what belongs together and are content when something comes full circle. The thing to learn comes after the finish: not to stand still in completion but to begin the next circle, and to put up with the unfinished. The soul card The Empress makes sure the pleasure of growing stays more important than the finished result."
       }
-    ]
+    ],
+    "table": {
+      "title": "All birth cards: number, personality card, soul card",
+      "intro": "The table shows which cards belong to which number, so you can check your result by hand.",
+      "head": {
+        "number": "Number",
+        "personality": "Personality card",
+        "soul": "Soul card"
+      },
+      "note": "There is no row for 1 because it never comes up as the first number. For dates of birth from 1900 to 2100, day plus month plus year lies between 1902 and 2143, and none of those numbers has digits that add up to 1. The Magician therefore only appears as the soul card for 10 and 19.",
+      "rows": [
+        {
+          "number": 2,
+          "path": [
+            2
+          ],
+          "personality": 2,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 3,
+          "path": [
+            3
+          ],
+          "personality": 3,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 4,
+          "path": [
+            4
+          ],
+          "personality": 4,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 5,
+          "path": [
+            5
+          ],
+          "personality": 5,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 6,
+          "path": [
+            6
+          ],
+          "personality": 6,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 7,
+          "path": [
+            7
+          ],
+          "personality": 7,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 8,
+          "path": [
+            8
+          ],
+          "personality": 8,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 9,
+          "path": [
+            9
+          ],
+          "personality": 9,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 10,
+          "path": [
+            10,
+            1
+          ],
+          "personality": 10,
+          "middle": null,
+          "soul": 1
+        },
+        {
+          "number": 11,
+          "path": [
+            11,
+            2
+          ],
+          "personality": 11,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 12,
+          "path": [
+            12,
+            3
+          ],
+          "personality": 12,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 13,
+          "path": [
+            13,
+            4
+          ],
+          "personality": 13,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 14,
+          "path": [
+            14,
+            5
+          ],
+          "personality": 14,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 15,
+          "path": [
+            15,
+            6
+          ],
+          "personality": 15,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 16,
+          "path": [
+            16,
+            7
+          ],
+          "personality": 16,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 17,
+          "path": [
+            17,
+            8
+          ],
+          "personality": 17,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 18,
+          "path": [
+            18,
+            9
+          ],
+          "personality": 18,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 19,
+          "path": [
+            19,
+            10,
+            1
+          ],
+          "personality": 19,
+          "middle": 10,
+          "soul": 1
+        },
+        {
+          "number": 20,
+          "path": [
+            20,
+            2
+          ],
+          "personality": 20,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 21,
+          "path": [
+            21,
+            3
+          ],
+          "personality": 21,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 22,
+          "path": [
+            22,
+            4
+          ],
+          "personality": 0,
+          "middle": null,
+          "soul": 4
+        }
+      ]
+    },
+    "list": {
+      "title": "The 22 Major Arcana as birth cards",
+      "intro": "Each card describes a disposition and something to learn, not a fixed fate. Read the text for your personality card and the one for your soul card; the full picture only emerges when you read them together."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is the difference between the personality card and the soul card?",
+          "answer": "The personality card belongs to the first number up to 22 and describes how you come across and act. The soul card belongs to the single digit you get from that number and describes what drives you while you do it. Together they are called birth cards or life cards."
+        },
+        {
+          "question": "Why do I have only one birth card?",
+          "answer": "When the first digit sum is already a single digit, for example 2002 → 4, there is nothing left to reduce. Your personality card and soul card are then the same card, and its theme shows in you especially clearly."
+        },
+        {
+          "question": "Why do I have three cards?",
+          "answer": "That only happens with 19. Its digits add up to 10, and the digits of 10 add up to 1. So the personality card The Sun comes with Wheel of Fortune as a linking card and The Magician as the soul card."
+        },
+        {
+          "question": "Are there other ways to calculate a tarot birth card?",
+          "answer": "Yes. Some people add every digit of the date separately instead of adding day, month and year first. The soul card is the same either way; the personality card can differ. Numbering matters too: in the Rider-Waite-Smith deck Strength is 8 and Justice is 11, in the Tarot de Marseille it is the other way round. This page follows Arrien and Greer and uses the Rider-Waite-Smith numbering."
+        },
+        {
+          "question": "Does my birth card say anything about my future?",
+          "answer": "No. A birth card is an image to think about yourself with, not a prediction and not a personality test. It is no substitute for psychological, medical or legal advice."
+        },
+        {
+          "question": "How is it different from the tarot year card?",
+          "answer": "The birth card is worked out with your year of birth and never changes. The year card is worked out with the year in question, so it changes every year. Many people read their year card against the background of their birth cards."
+        }
+      ]
+    }
   },
   "yearCard": {
     "copy": {
@@ -1598,7 +1904,55 @@
         "id": 21,
         "theme": "A year of completion: a chapter comes full circle and you see how far you have come."
       }
-    ]
+    ],
+    "list": {
+      "title": "All 22 year cards and their themes",
+      "intro": "Each year card sets a focus. It does not predict what will happen; it invites you to carry one theme consciously through the year.",
+      "year": "In {year}, {count} of the 22 cards can come up. Each one shows which sum of the day and month of your birthday leads to it: 14 March, for example, gives 14 + 3 = 17.",
+      "heading": "Year card {n}: {card}",
+      "sums": "{year}: day + month = {sums}",
+      "notInYear": "Does not come up in {year}"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is my tarot year card for {year}?",
+          "answer": "It depends only on the day and month of your birthday. Add both to {year}, then add up the digits until the number is 22 or less. For a birthday on 14 March: {steps}, so {card}. The calculator above shows your card in one click."
+        },
+        {
+          "question": "Which year cards are possible in {year}?",
+          "answer": "In {year}, {count} of the 22 cards can come up: {cards}. The reason: day and month add up to 43 at most, so the calculation always starts with a number between {min} and {max}."
+        },
+        {
+          "question": "Is the year card a prediction?",
+          "answer": "No. The year card describes a theme you can work with during the year. What comes of it depends on your choices. Many people use it as a guiding theme for the year, much like a resolution."
+        },
+        {
+          "question": "Why doesn’t my birth year count?",
+          "answer": "The year card is about one particular calendar year, so you add your birthday (day and month) to the number of that year. Your birth year is used for different cards: your birth cards (personality and soul card)."
+        },
+        {
+          "question": "Does the year card start on New Year’s Day or on my birthday?",
+          "answer": "Both views are common. Many people start the card on 1 January, others on their birthday. Choose the one that feels right to you and stick with it."
+        },
+        {
+          "question": "Can I calculate the year card for someone else?",
+          "answer": "Yes, you only need the day and month of their birthday. The calculation is the same for everyone and free; we do not store anything you enter."
+        }
+      ]
+    }
+  },
+  "quickDraw": {
+    "label": "Draw three tarot cards",
+    "pick": "Tap a card for: {position}",
+    "faceDown": "Draw face-down card {n} of {total}",
+    "auto": "Draw all three cards",
+    "resultTitle": "Your three cards",
+    "meaning": "{card}: full meaning",
+    "readingText": "Want to go deeper? In the personal reading you choose a topic, write down your question and get a detailed interpretation for it.",
+    "reading": "Start your personal reading",
+    "again": "Draw again"
   },
   "lifePath": {
     "yearMin": 1900,

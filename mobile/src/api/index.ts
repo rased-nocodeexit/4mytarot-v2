@@ -9,7 +9,7 @@ import type { AccountSettings, DailyCardRecord, DailyCardState, PaymentsResponse
 import { createApiClient } from './client';
 import type { CompatAnalysis, CompatAnalysisBody, CompatBundle, SavedCompatAnalysis } from './compatTypes';
 import type { MoonYear, SignEssay } from './cosmosTypes';
-import type { Article, ArticleKind, ArticleList, Combinations, ContactBody, LegalDoc, LegalPageId, NewsletterBody } from './libraryTypes';
+import type { AppPageDoc, AppPageId, Article, ArticleKind, ArticleList, Combinations, ContactBody, LegalDoc, LegalPageId, NewsletterBody } from './libraryTypes';
 import type { AstroChartAnalysis, LifeArea, PersonalArchive, PersonalNew, PersonalResponse, PersonalType } from './personalTypes';
 import type { ReadingInterpretationBody, ReadingResult, ReadingResultBody } from './readingTypes';
 import { getToken, setToken } from './token';
@@ -97,8 +97,9 @@ export const api = {
   updateBirth: (birth: { date: string | null; time: string | null; place: string | null }) => json<{ ok: true }>('/api/me/astro', 'PATCH', { birth }),
 
   // Astrology, moon, tools, lexicon, insights (milestone 3; public unless noted).
-  horoscope: (lang: Lang, sign: string, period: Period) =>
-    client.request<Horoscope>(`/api/app/v1/horoscope/${lang}/${encodeURIComponent(sign)}?period=${period}`, { auth: false }),
+  // area (period day only): the sign's life-area horoscope.
+  horoscope: (lang: Lang, sign: string, period: Period, area?: LifeArea | null) =>
+    client.request<Horoscope>(`/api/app/v1/horoscope/${lang}/${encodeURIComponent(sign)}?period=${period}${area ? `&area=${area}` : ''}`, { auth: false }),
   signs: (lang: Lang) => client.request<SignsBundle>(`/api/app/v1/signs/${lang}`, { auth: false }),
   ascendant: (q: { date: string; time: string; tz: string; lat: number; lon: number; lang: Lang }) =>
     client.request<AscendantResult>(
@@ -131,6 +132,8 @@ export const api = {
   article: (lang: Lang, kind: ArticleKind, slug: string) =>
     client.request<Article>(`/api/app/v1/articles/${lang}/${kind}/${encodeURIComponent(slug)}`, { auth: false }),
   legal: (lang: Lang, page: LegalPageId) => client.request<LegalDoc>(`/api/app/v1/legal/${lang}/${page}`, { auth: false }),
+  /** About, FAQ, "Why 4mytarot" (Milestone 5). */
+  page: (lang: Lang, page: AppPageId) => client.request<AppPageDoc>(`/api/app/v1/pages/${lang}/${page}`, { auth: false }),
   /** The app screen of a website page (universal links below a claimed folder, src/lib/webLinks.ts). */
   resolveLink: (url: string) => client.request<ResolvedWebLink>(`/api/app/v1/link?url=${encodeURIComponent(url)}`, { auth: false, timeoutMs: 4000 }),
   contact: (body: ContactBody) => client.request<{ ok: boolean; error?: string; fields?: string[] }>('/api/app/v1/contact', { method: 'POST', body, auth: false }),
