@@ -12,7 +12,7 @@ import { Chip } from '@/ui/Chip';
 import { Field } from '@/ui/Field';
 import { Icon } from '@/ui/Icon';
 import { NavRow } from '@/ui/NavRow';
-import { Screen } from '@/ui/Screen';
+import { ScreenList } from '@/ui/Screen';
 import { EmptyState } from '@/ui/states';
 import { CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
@@ -29,47 +29,48 @@ export default function LexiconScreen() {
   const [suit, setSuit] = useState<Suit | null>(null);
   const list = useMemo(() => filterCards(content.cards, query, suit, lang), [content.cards, query, suit, lang]);
   const cols = tablet ? 2 : 1;
-  const rows = Array.from({ length: Math.ceil(list.length / cols) }, (_, r) => list.slice(r * cols, r * cols + cols));
 
   return (
-    <Screen underHeader wide={tablet}>
-      <AppText muted>{t('lexicon.intro')}</AppText>
-      <Field
-        label={t('lexicon.search')}
-        placeholder={t('lexicon.searchPlaceholder')}
-        value={query}
-        onChangeText={setQuery}
-        autoCorrect={false}
-        returnKeyType="search"
-        clearButtonMode="while-editing"
-      />
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.bar} contentContainerStyle={styles.chips}>
-        <Chip small label={t('lexicon.all')} selected={suit === null} onPress={() => setSuit(null)} />
-        {SUITS.map((s) => (
-          <Chip key={s} small label={t(`lexicon.suits.${s}`)} selected={suit === s} onPress={() => setSuit(s)} />
-        ))}
-      </ScrollView>
-      <AppText variant="caption" accessibilityLiveRegion="polite">
-        {list.length ? t('lexicon.results', { count: list.length }) : ''}
-      </AppText>
-      {list.length === 0 ? <EmptyState icon="search-outline" title={t('lexicon.none')} /> : null}
-      <View style={styles.list}>
-        {rows.map((row, r) => (
-          <View key={r} style={styles.row}>
-            {row.map((c) => (
-              <CardRow key={c.id} card={c} />
+    <ScreenList
+      underHeader
+      wide={tablet}
+      data={list}
+      columns={cols}
+      keyExtractor={(c) => String(c.id)}
+      renderItem={(c) => <CardRow card={c} />}
+      top={
+        <>
+          <AppText muted>{t('lexicon.intro')}</AppText>
+          <Field
+            label={t('lexicon.search')}
+            placeholder={t('lexicon.searchPlaceholder')}
+            value={query}
+            onChangeText={setQuery}
+            autoCorrect={false}
+            returnKeyType="search"
+            clearButtonMode="while-editing"
+          />
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.bar} contentContainerStyle={styles.chips}>
+            <Chip small label={t('lexicon.all')} selected={suit === null} onPress={() => setSuit(null)} />
+            {SUITS.map((s) => (
+              <Chip key={s} small label={t(`lexicon.suits.${s}`)} selected={suit === s} onPress={() => setSuit(s)} />
             ))}
-            {row.length < cols ? <View style={styles.flex} /> : null}
-          </View>
-        ))}
-      </View>
-      <NavRow
-        icon="git-compare-outline"
-        title={t('cosmos.lexicon.combinations')}
-        text={t('cosmos.rows.combinationsText')}
-        onPress={() => router.push('/combinations' as Href)}
-      />
-    </Screen>
+          </ScrollView>
+          <AppText variant="caption" accessibilityLiveRegion="polite">
+            {list.length ? t('lexicon.results', { count: list.length }) : ''}
+          </AppText>
+        </>
+      }
+      empty={<EmptyState icon="search-outline" title={t('lexicon.none')} />}
+      bottomContent={
+        <NavRow
+          icon="git-compare-outline"
+          title={t('cosmos.lexicon.combinations')}
+          text={t('cosmos.rows.combinationsText')}
+          onPress={() => router.push('/combinations' as Href)}
+        />
+      }
+    />
   );
 }
 
@@ -102,8 +103,6 @@ function CardRow({ card }: { card: ContentCard }) {
 const useStyles = makeStyles((c) => ({
   bar: { marginHorizontal: -(space.xl - 4), flexGrow: 0 },
   chips: { gap: space.sm, paddingHorizontal: space.xl - 4 },
-  list: { gap: space.sm },
-  row: { flexDirection: 'row', gap: space.sm },
   flex: { flex: 1, gap: 2 },
   card: {
     flex: 1,

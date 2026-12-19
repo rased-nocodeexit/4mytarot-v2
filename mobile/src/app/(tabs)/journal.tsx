@@ -16,7 +16,7 @@ import { Appear } from '@/ui/motion';
 import { NavRow } from '@/ui/NavRow';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
-import { Screen } from '@/ui/Screen';
+import { ScreenList } from '@/ui/Screen';
 import { SectionHeader } from '@/ui/SectionHeader';
 import { EmptyState, ErrorState, SkeletonList } from '@/ui/states';
 import { CardImage } from '@/ui/TarotCard';
@@ -112,7 +112,7 @@ export default function Journal() {
     </Panel>
   );
 
-  const list = (
+  const listTop = (
     <View style={styles.list}>
       <SectionHeader title={t('journal.readings')} text={readings.length ? t('profile.journal.count', { count: shown.length }) : undefined} />
 
@@ -159,81 +159,94 @@ export default function Journal() {
         </>
       ) : null}
 
-      {accountState === 'error' && readings.length === 0 ? (
-        <ErrorState code={accountError} onRetry={refresh} compact />
-      ) : accountState === 'error' ? (
+      {accountState === 'error' && readings.length > 0 ? (
         <Notice tone="error" text={`${t('journal.loadError')} ${accountError ? t(`errors.${accountError}`) : ''}`} />
       ) : null}
-
-      {accountState === 'loading' && readings.length === 0 ? (
-        <SkeletonList count={3} lines={2} />
-      ) : readings.length === 0 && accountState !== 'error' ? (
-        <EmptyState icon="book-outline" title={t('profile.journal.emptyTitle')} text={t('journal.empty')} action={t('profile.journal.startReading')} onAction={() => router.navigate('/draw')} />
-      ) : shown.length === 0 && filtered ? (
-        <EmptyState
-          icon="funnel-outline"
-          title={t('profile.journal.noMatchTitle')}
-          text={t('profile.journal.noMatch')}
-          action={t('profile.journal.clearFilters')}
-          onAction={() => setFilter(NO_FILTER)}
-        />
-      ) : (
-        shown.map((r, i) => (
-          <Appear key={r.id} index={i}>
-            <ReadingRow
-              reading={r}
-              topicLabel={topicLabel(topicKey(r, labels))}
-              onPress={() => router.push({ pathname: '/reading/[id]', params: { id: r.id } })}
-            />
-          </Appear>
-        ))
-      )}
     </View>
   );
 
+  // Shown instead of the rows when there are none to show.
+  const empty =
+    accountState === 'error' && readings.length === 0 ? (
+      <ErrorState code={accountError} onRetry={refresh} compact />
+    ) : accountState === 'loading' && readings.length === 0 ? (
+      <SkeletonList count={3} lines={2} />
+    ) : readings.length === 0 ? (
+      <EmptyState icon="book-outline" title={t('profile.journal.emptyTitle')} text={t('journal.empty')} action={t('profile.journal.startReading')} onAction={() => router.navigate('/draw')} />
+    ) : filtered ? (
+      <EmptyState
+        icon="funnel-outline"
+        title={t('profile.journal.noMatchTitle')}
+        text={t('profile.journal.noMatch')}
+        action={t('profile.journal.clearFilters')}
+        onAction={() => setFilter(NO_FILTER)}
+      />
+    ) : null;
+
+  const insightsRow = <NavRow icon="stats-chart-outline" title={t('profile.journal.insights')} text={t('profile.journal.insightsText')} onPress={() => router.push('/insights')} />;
+
+  // The readings are a virtualized list (hundreds of entries cost what a screenful costs);
+  // everything above them scrolls with it. Tablets: insights and recurring cards side by side,
+  // the readings in two columns.
   return (
-    <Screen wide onRefresh={status === 'signedIn' ? onRefresh : undefined} refreshing={refreshing}>
-      <TabHeader title={t('journal.title')} lead={t('journal.intro')} />
-
-      {status !== 'signedIn' && (
-        <Panel tone="accent">
-          <View style={styles.inline}>
-            <Icon name="phone-portrait-outline" size={20} />
-            <AppText variant="small" style={styles.flex}>
-              {t('journal.signedOutHint')}
-            </AppText>
-          </View>
-          <Button kind="secondary" small label={t('settings.signInPrompt')} onPress={() => router.push('/account')} />
-        </Panel>
-      )}
-
-      {uploadOffer > 0 && (
-        <Panel tone="feature">
-          <AppText variant="bodyStrong">{t('journal.uploadTitle')}</AppText>
-          <AppText variant="small">{t('journal.uploadText', { count: uploadOffer })}</AppText>
-          <Button label={t('journal.uploadButton')} icon="cloud-upload-outline" busy={uploading} onPress={upload} />
-          {!uploading && <Button kind="ghost" label={t('journal.uploadKeep')} onPress={dismissUpload} />}
-        </Panel>
-      )}
-      {uploadResult && uploadResult.uploaded > 0 && <Notice tone="success" text={t('journal.uploadDone', { count: uploadResult.uploaded })} />}
-      {uploadResult && uploadResult.failed > 0 && <Notice tone="error" text={t('journal.uploadFailed', { count: uploadResult.failed })} />}
-
-      {tablet ? (
-        <View style={styles.columns}>
-          <View style={styles.side}>
-            <NavRow icon="stats-chart-outline" title={t('profile.journal.insights')} text={t('profile.journal.insightsText')} onPress={() => router.push('/insights')} />
-            {recurringPanel}
-          </View>
-          <View style={styles.main}>{list}</View>
-        </View>
-      ) : (
+    <ScreenList
+      wide
+      onRefresh={status === 'signedIn' ? onRefresh : undefined}
+      refreshing={refreshing}
+      data={shown}
+      columns={tablet ? 2 : 1}
+      rowGap={space.md}
+      keyExtractor={(r) => r.id}
+      renderItem={(r, i) => {
+        const row = (
+          <ReadingRow reading={r} topicLabel={topicLabel(topicKey(r, labels))} onPress={() => router.push({ pathname: '/reading/[id]', params: { id: r.id } })} />
+        );
+        // Only the first screenful makes an entrance; rows mounted while scrolling just appear.
+        return i < 8 ? <Appear index={i}>{row}</Appear> : row;
+      }}
+      empty={empty}
+      top={
         <>
-          <NavRow icon="stats-chart-outline" title={t('profile.journal.insights')} text={t('profile.journal.insightsText')} onPress={() => router.push('/insights')} />
-          {recurringPanel}
-          {list}
+          <TabHeader title={t('journal.title')} lead={t('journal.intro')} />
+
+          {status !== 'signedIn' && (
+            <Panel tone="accent">
+              <View style={styles.inline}>
+                <Icon name="phone-portrait-outline" size={20} />
+                <AppText variant="small" style={styles.flex}>
+                  {t('journal.signedOutHint')}
+                </AppText>
+              </View>
+              <Button kind="secondary" small label={t('settings.signInPrompt')} onPress={() => router.push('/account')} />
+            </Panel>
+          )}
+
+          {uploadOffer > 0 && (
+            <Panel tone="feature">
+              <AppText variant="bodyStrong">{t('journal.uploadTitle')}</AppText>
+              <AppText variant="small">{t('journal.uploadText', { count: uploadOffer })}</AppText>
+              <Button label={t('journal.uploadButton')} icon="cloud-upload-outline" busy={uploading} onPress={upload} />
+              {!uploading && <Button kind="ghost" label={t('journal.uploadKeep')} onPress={dismissUpload} />}
+            </Panel>
+          )}
+          {uploadResult && uploadResult.uploaded > 0 && <Notice tone="success" text={t('journal.uploadDone', { count: uploadResult.uploaded })} />}
+          {uploadResult && uploadResult.failed > 0 && <Notice tone="error" text={t('journal.uploadFailed', { count: uploadResult.failed })} />}
+
+          {tablet ? (
+            <View style={styles.columns}>
+              <View style={styles.side}>{insightsRow}</View>
+              <View style={styles.main}>{recurringPanel}</View>
+            </View>
+          ) : (
+            <>
+              {insightsRow}
+              {recurringPanel}
+            </>
+          )}
+          {listTop}
         </>
-      )}
-    </Screen>
+      }
+    />
   );
 }
 
