@@ -1,11 +1,11 @@
 import { Image } from 'expo-image';
-import { useEffect } from 'react';
+import { useEffect, type ReactNode } from 'react';
 import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 
 import { CARD_BACK, cardImage } from '@/content/cardImages';
 
-import { makeStyles } from './ThemeProvider';
+import { makeStyles, useTheme } from './ThemeProvider';
 import { CARD_ASPECT, radius } from './theme';
 
 const cardRadius = (width: number) => Math.max(6, Math.round(width * 0.06));
@@ -42,6 +42,20 @@ export function CardImage({
       />
     </View>
   );
+}
+
+/**
+ * Showcase frame for a large card (the day's card, the lexicon hero, the ritual's revealed
+ * cards): a soft gold halo and a deep drop shadow, so the paper-toned 1909 scans sit on the
+ * night canvas like a card on a table rather than a flat picture. Ivory: a quieter shadow.
+ */
+export function CardHalo({ width, children, style }: { width: number; children: ReactNode; style?: StyleProp<ViewStyle> }) {
+  const { scheme } = useTheme();
+  const glow =
+    scheme === 'dark'
+      ? `0 0 ${Math.round(width * 0.28)}px ${Math.round(width * 0.02)}px rgba(234, 200, 113, 0.20), 0 ${Math.round(width * 0.08)}px ${Math.round(width * 0.22)}px rgba(0, 0, 0, 0.6)`
+      : `0 ${Math.round(width * 0.06)}px ${Math.round(width * 0.18)}px rgba(92, 66, 16, 0.22)`;
+  return <View style={[{ borderRadius: cardRadius(width), boxShadow: glow }, style]}>{children}</View>;
 }
 
 export interface FlipCardProps {
@@ -87,7 +101,7 @@ export function FlipCard({ cardKey, reversed, revealed, width, onReveal, hiddenL
       accessibilityHint={revealed ? undefined : hiddenHint}
       disabled={revealed || !onReveal}
       onPress={onReveal}
-      style={{ width, height }}
+      style={({ pressed }) => [{ width, height }, pressed && !revealed && { transform: [{ scale: 0.98 }] }]}
     >
       <Animated.View style={[StyleSheet.absoluteFill, styles.side, backStyle]}>
         <CardImage cardKey={null} width={width} />

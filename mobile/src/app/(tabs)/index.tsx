@@ -21,7 +21,7 @@ import { Icon } from '@/ui/Icon';
 import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
-import { CardImage, FlipCard } from '@/ui/TarotCard';
+import { CardHalo, CardImage, FlipCard } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { darkPalette, fonts, radius, space } from '@/ui/theme';
@@ -78,16 +78,18 @@ export default function Today() {
 
   const cardStage = info ? (
     <View style={styles.stage}>
-      <FlipCard
-        cardKey={info.key}
-        reversed={reversed}
-        revealed={revealed}
-        width={cardWidth}
-        onReveal={daily.revealing ? undefined : reveal}
-        hiddenLabel={t('today.revealA11y')}
-        hiddenHint={t('today.revealHint')}
-        revealedLabel={cardText.label(daily.card.cardId, reversed)}
-      />
+      <CardHalo width={cardWidth}>
+        <FlipCard
+          cardKey={info.key}
+          reversed={reversed}
+          revealed={revealed}
+          width={cardWidth}
+          onReveal={daily.revealing ? undefined : reveal}
+          hiddenLabel={t('today.revealA11y')}
+          hiddenHint={t('today.revealHint')}
+          revealedLabel={cardText.label(daily.card.cardId, reversed)}
+        />
+      </CardHalo>
       {!revealed ? (
         <View style={styles.hint}>
           <Icon name="hand-left-outline" size={16} />

@@ -133,7 +133,7 @@ export default function Journal() {
               style={styles.searchInput}
             />
             {filter.query ? (
-              <Pressable accessibilityRole="button" accessibilityLabel={t('ui.close')} hitSlop={10} onPress={() => setFilter((f) => ({ ...f, query: '' }))}>
+              <Pressable accessibilityRole="button" accessibilityLabel={t('ui.close')} hitSlop={10} onPress={() => setFilter((f) => ({ ...f, query: '' }))} style={({ pressed }) => pressed && { opacity: 0.6 }}>
                 <Icon name="close-circle" size={18} color={colors.inkMuted} />
               </Pressable>
             ) : null}
