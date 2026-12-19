@@ -123,7 +123,7 @@ export function ScreenList<T>({ data, renderItem, keyExtractor, top, bottomConte
               ItemSeparatorComponent={() => <View style={{ height: rowGap }} />}
               ListHeaderComponent={top ? <View style={styles.listTop}>{top}</View> : undefined}
               ListFooterComponent={bottomContent ? <View style={styles.listBottom}>{bottomContent}</View> : undefined}
-              ListEmptyComponent={empty ? <>{empty}</> : undefined}
+              ListEmptyComponent={empty ? <View>{empty}</View> : undefined}
               onScroll={onScroll}
               scrollEventThrottle={16}
               contentContainerStyle={[column, { paddingTop: padTop, paddingBottom: space.xxxl + (footer ? 0 : bottom) }, contentStyle]}

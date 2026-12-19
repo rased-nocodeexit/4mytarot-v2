@@ -1,6 +1,6 @@
 import { router, Stack, useFocusEffect, type Href } from 'expo-router';
 import { useCallback, useRef, useState } from 'react';
-import { Alert, Platform, View } from 'react-native';
+import { Alert, Platform, Pressable, View } from 'react-native';
 
 import { api } from '@/api';
 import type { SavedCompatAnalysis } from '@/api/compatTypes';
@@ -116,25 +116,33 @@ export default function SavedCompat() {
                 const n2 = item.person2.name || bt('combinedCompatibility.person2');
                 return (
                   <Appear key={item.id} index={i} style={tablet ? styles.gridItem : undefined}>
-                    <Panel onPress={() => open(item)} accessibilityLabel={`${n1} & ${n2}: ${item.scores.combined} %. ${t('compat.savedOpen')}`}>
+                    {/* Open and delete are two separate targets (a button inside a button is not reachable with a screen reader). */}
+                    <Panel>
                       <View style={styles.row}>
-                        <View style={styles.score}>
-                          <AppText style={styles.scoreNumber} maxFontSizeMultiplier={1.3}>
-                            {item.scores.combined}
-                          </AppText>
-                          <AppText variant="caption">%</AppText>
-                        </View>
-                        <View style={styles.body}>
-                          <AppText variant="bodyStrong" numberOfLines={2}>
-                            {n1} & {n2}
-                          </AppText>
-                          <AppText variant="small" muted>
-                            {[item.person1, item.person2]
-                              .map((p) => `${isSign(p.sunSign) ? SIGN_GLYPHS[p.sunSign] : ''} ${isChineseSign(p.chineseSign) ? CHINESE_EMOJI[p.chineseSign] : ''}`.trim())
-                              .join('  ·  ')}
-                          </AppText>
-                          <AppText variant="caption">{date(item.createdAt)}</AppText>
-                        </View>
+                        <Pressable
+                          accessibilityRole="button"
+                          accessibilityLabel={`${n1} & ${n2}: ${item.scores.combined} %. ${t('compat.savedOpen')}`}
+                          onPress={() => open(item)}
+                          style={({ pressed }) => [styles.open, pressed && styles.pressed]}
+                        >
+                          <View style={styles.score}>
+                            <AppText style={styles.scoreNumber} maxFontSizeMultiplier={1.3}>
+                              {item.scores.combined}
+                            </AppText>
+                            <AppText variant="caption">%</AppText>
+                          </View>
+                          <View style={styles.body}>
+                            <AppText variant="bodyStrong" numberOfLines={2}>
+                              {n1} & {n2}
+                            </AppText>
+                            <AppText variant="small" muted>
+                              {[item.person1, item.person2]
+                                .map((p) => `${isSign(p.sunSign) ? SIGN_GLYPHS[p.sunSign] : ''} ${isChineseSign(p.chineseSign) ? CHINESE_EMOJI[p.chineseSign] : ''}`.trim())
+                                .join('  ·  ')}
+                            </AppText>
+                            <AppText variant="caption">{date(item.createdAt)}</AppText>
+                          </View>
+                        </Pressable>
                         <IconButton icon="trash-outline" label={`${t('compat.delete')}: ${n1} & ${n2}`} onPress={() => remove(item)} />
                       </View>
                     </Panel>
@@ -155,6 +163,8 @@ const useStyles = makeStyles((c) => ({
   grid: { flexDirection: 'row', flexWrap: 'wrap' },
   gridItem: { width: '50%', paddingRight: space.md },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md },
+  open: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md },
+  pressed: { opacity: 0.75 },
   score: { width: 62, height: 62, borderRadius: 31, borderWidth: 2, borderColor: c.accent, alignItems: 'center', justifyContent: 'center', backgroundColor: c.accentSoft },
   scoreNumber: { fontFamily: fonts.display, fontSize: 24, lineHeight: 28, color: c.ink },
   body: { flex: 1, gap: 2 },
