@@ -12,6 +12,7 @@
  */
 import { MongoClient } from 'mongodb'
 import Stripe from 'stripe'
+import { firstSentence } from './ai-answers.mjs'
 
 const arg = (name: string, fallback: string) =>
   process.argv
@@ -204,7 +205,7 @@ async function main() {
   const ai = await call('POST', '/api/personal/morning-impulse/', { locale: 'de' })
   check(
     'AI morning impulse generated and parsed',
-    ai.status === 200 && ai.json?.content?.message === 'Mock-Botschaft für heute.' && ai.json?.isNew === true,
+    ai.status === 200 && String(ai.json?.content?.message ?? '').startsWith(firstSentence('de')) && ai.json?.isNew === true,
     ai.json,
   )
   const aiAgain = await call('POST', '/api/personal/morning-impulse/', { locale: 'de' })
@@ -334,11 +335,11 @@ async function main() {
   const chartPost = await call('POST', '/api/personal/astro-chart/', { sunSign: 'leo', moonSign: 'pisces', risingSign: '', language: 'de' })
   check(
     'astro chart analysis generated, parsed and cached',
-    chartPost.status === 200 && chartPost.json?.personalityAnalysis === 'Mock-Persönlichkeitsanalyse.',
+    chartPost.status === 200 && String(chartPost.json?.personalityAnalysis ?? '').startsWith(firstSentence('de')),
     chartPost,
   )
   const chartCached = await call('GET', '/api/personal/astro-chart/?sun=leo&moon=pisces&rising=&lang=de')
-  check('astro chart is served from the cache afterwards', chartCached.json?.analysis?.personalityAnalysis === 'Mock-Persönlichkeitsanalyse.', chartCached.json)
+  check('astro chart is served from the cache afterwards', String(chartCached.json?.analysis?.personalityAnalysis ?? '').startsWith(firstSentence('de')), chartCached.json)
 
   // ---- Pricing helpers ----------------------------------------------------------------
   const coupon = await call('POST', '/api/coupons/validate/', { code: 'NO-SUCH-CODE' })

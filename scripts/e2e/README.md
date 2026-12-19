@@ -25,6 +25,7 @@ CHROME_PATH="C:/Program Files/Google/Chrome/Application/chrome.exe" npm run e2e:
 | `admin-2fa.mts` | Admin two-factor sign-in in Chrome against a server started with `ADMIN_MFA_OPTIONAL=0`: only the security page opens without 2FA, enrolment (wrong code refused, recovery codes shown, key stored encrypted), a new sign-in needs a code (pages and admin APIs closed, no replay, recovery code works once), `admin:2fa-reset`. Also checks that the server uses the proxy's `x-forwarded-for` and not a forged `cf-connecting-ip`. Throwaway admin, cleans up. |
 | `overflow.mts` | Debug helper: which element makes a page wider than the viewport. |
 | `mocks.mjs` | The stand-ins. `GET :4899/__mails` lists captured mails, `GET :4899/__ai` the AI requests. |
+| `ai-answers.mjs` | What the AI stand-in answers: for every prompt of the personal texts, the astro profile analysis, the synthesis and the reading interpretation, an answer in the parser's format and in the language the prompt asks for (several sentences and paragraphs, so pages show generated text, not fallbacks). `ai-answers.test.ts` (vitest) feeds the real prompt builders through it into the real parsers in all six languages. Not covered: the cron's fresh horoscopes and the admin generators (they get a neutral JSON object and use their own fallbacks). |
 
 On Git Bash, set `MSYS_NO_PATHCONV=1` before passing paths like `--path=/admin/`.
 

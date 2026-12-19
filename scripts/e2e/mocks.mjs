@@ -2,7 +2,7 @@
  * Local stand-ins for the external services, for end-to-end runs without real keys:
  *   - SMTP capture on 127.0.0.1:2525 (plain SMTP, no auth): every mail the app sends lands here.
  *   - Gemini mock on http://127.0.0.1:4899/v1/chat/completions (OpenAI-compatible, like Gemini's
- *     endpoint): answers in the format each prompt asks for.
+ *     endpoint): answers in the format and language each prompt asks for (ai-answers.mjs).
  *   - Inbox API: GET http://127.0.0.1:4899/__mails → captured mails; DELETE clears them;
  *     GET /__ai → the AI requests received.
  *
@@ -12,6 +12,7 @@
  */
 import { createServer as createHttpServer } from 'node:http'
 import { createServer as createTcpServer } from 'node:net'
+import { answerFor } from './ai-answers.mjs'
 
 const mails = []
 const aiRequests = []
@@ -86,21 +87,7 @@ createTcpServer((socket) => {
 }).listen(2525, '127.0.0.1', () => console.log('mock SMTP on 127.0.0.1:2525'))
 
 // ---- Gemini mock (OpenAI-compatible) ---------------------------------------------------
-function answerFor(prompt, wantsJson) {
-  if (prompt.includes('BOTSCHAFT:')) return 'BOTSCHAFT: Mock-Botschaft für heute. FOKUSWORT: Klarheit AFFIRMATION: Ich vertraue meinem Weg.'
-  if (prompt.includes('"personalityAnalysis"')) {
-    return JSON.stringify({
-      personalityAnalysis: 'Mock-Persönlichkeitsanalyse.',
-      strengths: [{ title: 'Mut', description: 'Mock-Stärke.' }],
-      weaknesses: [{ title: 'Ungeduld', description: 'Mock-Schwäche.', growth: 'Mock-Wachstum.' }],
-      careerGuidance: 'Mock-Berufsweg.',
-      relationshipInsights: 'Mock-Beziehungen.',
-    })
-  }
-  if (wantsJson) return JSON.stringify({ mock: true, theme: 'Mock-Thema', message: 'Mock-Text', advice: 'Mock-Rat' })
-  return 'Mock-Antwort.'
-}
-
+// Answers in the format and the language each prompt asks for (ai-answers.mjs).
 createHttpServer(async (req, res) => {
   const url = new URL(req.url ?? '/', 'http://127.0.0.1')
   const json = (status, body) => {
@@ -116,13 +103,16 @@ createHttpServer(async (req, res) => {
     let raw = ''
     for await (const chunk of req) raw += chunk
     const body = JSON.parse(raw || '{}')
-    const prompt = (body.messages ?? []).map((m) => m.content).join('\n')
+    const messages = body.messages ?? []
+    const system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n')
+    const user = messages.filter((m) => m.role !== 'system').map((m) => m.content).join('\n')
+    const prompt = `${system}\n${user}`
     aiRequests.push({ model: body.model, auth: req.headers.authorization, promptStart: prompt.slice(0, 120), at: new Date().toISOString() })
     return json(200, {
       id: 'mock',
       object: 'chat.completion',
       model: body.model ?? 'mock-model',
-      choices: [{ index: 0, message: { role: 'assistant', content: answerFor(prompt, body.response_format?.type === 'json_object') }, finish_reason: 'stop' }],
+      choices: [{ index: 0, message: { role: 'assistant', content: answerFor(system, user) }, finish_reason: 'stop' }],
       usage: { prompt_tokens: 1, completion_tokens: 1, total_tokens: 2 },
     })
   }
