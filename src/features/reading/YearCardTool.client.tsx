@@ -1,10 +1,14 @@
 'use client'
 
-/** Year-card calculator (v1 pages/YearCard.tsx); the method, the 22 themes and the FAQ are server-rendered. */
+/**
+ * Year-card calculator (v1 pages/YearCard.tsx). The result shows the card, the calculation path,
+ * the theme, the card's reflection questions and a practical example; the method, the 22 themes
+ * and the FAQ are server-rendered.
+ */
 import Link from 'next/link'
 import { useState } from 'react'
-import { ArrowRight, ChevronDown, RefreshCcw, Sparkles } from 'lucide-react'
-import { yearCard, yearCardSteps } from '@core/utils/yearCard'
+import { ArrowRight, Calculator, ChevronDown, Lightbulb, RefreshCcw, Sparkles } from 'lucide-react'
+import { yearCard, yearCardPath } from '@core/utils/yearCard'
 import { cn } from '@/ui/cn'
 import { buttonClass } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
@@ -21,6 +25,7 @@ export function YearCardTool({
   themes,
   lexicon,
   monthNames,
+  reflection,
   copy,
 }: {
   defaultYear: number
@@ -29,6 +34,8 @@ export function YearCardTool({
   themes: string[]
   lexicon: (string | null)[]
   monthNames: string[]
+  /** Result headings and, per card id 0–21, its questions and example (@core/data/yearCardReflection). */
+  reflection: { labels: { path: string; questions: string; example: string }; cards: { questions: string[]; example: string }[] }
   copy: { form: { day: string; month: string; year: string; submit: string }; result: string; again: string; readMore: string }
 }) {
   const [day, setDay] = useState(1)
@@ -40,22 +47,55 @@ export function YearCardTool({
   if (cardId !== null) {
     const name = names[cardId]
     const readMore = fill(copy.readMore, { year: defaultYear, card: name })
+    const { questions = [], example = '' } = reflection.cards[cardId] ?? {}
     return (
       <div
-        className={cn(styles.stepIn, 'mx-auto grid max-w-3xl items-center gap-8 text-center md:grid-cols-[auto_minmax(0,1fr)] md:gap-12 md:text-left')}
+        className={cn(styles.stepIn, 'mx-auto grid max-w-3xl items-center gap-8 text-center md:grid-cols-[auto_minmax(0,1fr)] md:items-start md:gap-12 md:text-left')}
         aria-live="polite"
       >
-        <div className={cn(styles.scaleIn, 'relative mx-auto w-44 sm:w-52')}>
+        <div className={cn(styles.scaleIn, 'relative mx-auto w-44 sm:w-52 md:sticky md:top-28')}>
           <span aria-hidden className="absolute -inset-10 -z-10 rounded-full bg-[radial-gradient(closest-side,hsl(42_80%_61%/0.3),transparent)] blur-2xl" />
           <TarotCardImage cardId={cardId} alt={name} sizes="208px" />
         </div>
         <div className="min-w-0">
           <p className={overline}>{fill(copy.result, { year })}</p>
           <h2 className="mt-3 hyphens-auto text-[2.4rem] font-[450] leading-[1.04] tracking-[-0.02em] text-ink sm:text-5xl">{name}</h2>
-          <p className="mt-3 text-sm font-semibold text-ink-muted tabular-nums">{yearCardSteps(Math.min(day, daysInMonth), month, year)}</p>
+          <div className="mt-4 flex gap-3 rounded-2xl bg-accent-soft/60 px-4 py-3 text-left ring-1 ring-accent/10">
+            <Calculator aria-hidden className="mt-0.5 size-4 shrink-0 text-accent" />
+            <p className="min-w-0 text-sm leading-relaxed text-ink">
+              <span className="block text-xs font-bold uppercase tracking-[0.14em] text-ink-muted">{reflection.labels.path}</span>
+              <span className="font-semibold tabular-nums">{yearCardPath(Math.min(day, daysInMonth), month, year, name)}</span>
+            </p>
+          </div>
           <p className="relative mt-5 rounded-3xl bg-surface-sunken p-5 text-left font-serif text-xl leading-snug text-ink ring-1 ring-line">
             {themes[cardId]}
           </p>
+          {questions.length ? (
+            <div className="mt-6 text-left">
+              <h3 className="font-serif text-xl font-[450] leading-tight text-ink">{reflection.labels.questions}</h3>
+              <ol className="mt-3 space-y-2.5">
+                {questions.map((q, i) => (
+                  <li key={q} className="flex gap-3 leading-relaxed text-ink-muted">
+                    <span aria-hidden className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-accent-soft text-xs font-bold text-accent">
+                      {i + 1}
+                    </span>
+                    {q}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ) : null}
+          {example ? (
+            <div className="mt-6 flex gap-4 rounded-3xl bg-surface-raised p-5 text-left shadow-[var(--shadow-card)] ring-1 ring-line">
+              <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-xl bg-accent-soft text-accent">
+                <Lightbulb className="size-5" />
+              </span>
+              <div className="min-w-0">
+                <h3 className="font-serif text-xl font-[450] leading-tight text-ink">{reflection.labels.example}</h3>
+                <p className="mt-2 leading-relaxed text-ink-muted">{example}</p>
+              </div>
+            </div>
+          ) : null}
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3 md:justify-start">
             {lexicon[cardId] ? (
               <Link href={lexicon[cardId]!} className={buttonClass('secondary', 'md', 'group h-auto min-h-11 py-2.5 text-center leading-snug')}>

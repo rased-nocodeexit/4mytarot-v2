@@ -50,6 +50,8 @@ The single most effective habit for beginners: draw one card every morning. Look
 
 You can use your own deck or the free [card of the day](/en/daily-card/) on this site, which needs no sign-up. After a few weeks you will have met dozens of cards in the context of real days, which sticks far better than reading a list.
 
+If you would like one card to stay with you for a whole year rather than a day, try the [tarot year card calculator](/en/tarot-year-card/). The card comes from your birthday, is always one of the 22 Major Arcana and brings questions you can reflect on as the year goes by. It is a good way to get to know one trump card in depth over several months.
+
 ## Easy Tarot Spreads for Beginners
 
 Once single cards feel comfortable, try small spreads. Three easy ones:

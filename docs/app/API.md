@@ -1292,6 +1292,13 @@ same copy the website's tool pages render (src/features/app/tools.ts):
   each reversed with 30 %, positions = spread `basic` of the content bundle (past, present,
   future); per card the first three upright keywords and the upright or reversed meaning.
 - `rauhnaechte.guide.wishes.printButton`: the label of the wish sheet's print button.
+- `yearCard.reflection` `{ labels: { path, questions, example }, cards: [{ id, questions[2–3], example }], method: { title, ours[], differTitle, differ: [{ title, text }], note } }`:
+  the year card result beyond the theme (src/core/data/yearCardReflection): the heading of the
+  calculation path (`14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Wheel of Fortune (X)`, Rider-Waite-Smith
+  numerals, 22 → "The Fool (0)"), reflection questions and a practical example per card (22), and the
+  page's method section (placeholders already filled). Optional for older bundles.
+- `yesNo.cards[].text` is the card's own reason for its answer (src/core/data/yesNoReasons), unique per
+  card and language; it no longer always contains the card name.
 
 ### GET /api/app/v1/pages/{lang}/{page}
 

@@ -41,6 +41,8 @@ L'esercizio più efficace è anche il più semplice. Ogni mattina pesca una cart
 
 Puoi farlo con il tuo mazzo o con la [carta del giorno](/it/carta-giornaliera/) del sito, gratuita e senza registrazione. In poche settimane avrai incontrato buona parte del mazzo in situazioni reali, e il significato di una carta legato a un ricordo personale si dimentica molto più difficilmente di una definizione letta in un elenco.
 
+Se vuoi che una carta ti accompagni non per un giorno ma per un anno intero, puoi [calcolare la tua carta dell’anno dei tarocchi](/it/carta-dell-anno-tarocchi/). Si ricava dal tuo compleanno, è sempre uno dei 22 Arcani Maggiori e porta con sé alcune domande su cui riflettere nel corso dei mesi. È un buon modo per conoscere a fondo un arcano maggiore.
+
 ## Stese semplici per principianti
 
 Non serve partire con stese complicate. Tre schemi bastano per i primi mesi:

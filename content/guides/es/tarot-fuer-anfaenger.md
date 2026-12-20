@@ -47,6 +47,8 @@ El ejercicio más eficaz es también el más sencillo. Cada mañana, saca una ca
 
 En pocas semanas habrás visto buena parte de la baraja varias veces, siempre ligada a situaciones reales de tu vida. Lo que se vive se recuerda mucho mejor que cualquier lista. Al principio puedes leer todas las cartas al derecho; las invertidas pueden esperar hasta que te sientas cómodo con los significados básicos.
 
+Si quieres que una carta te acompañe no solo un día, sino todo un año, puedes [calcular tu carta del año del tarot](/es/carta-del-ano-tarot/). Se obtiene a partir de tu cumpleaños, siempre es uno de los 22 Arcanos Mayores y trae preguntas sobre las que reflexionar a lo largo del año. Así llegas a conocer a fondo un arcano mayor durante varios meses.
+
 ## Tiradas sencillas para principiantes
 
 Cuando la carta diaria ya te resulte familiar, prueba con tiradas pequeñas:

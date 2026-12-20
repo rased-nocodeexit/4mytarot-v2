@@ -1,5 +1,5 @@
 {
-  "version": "48827605aff92328",
+  "version": "a47aa63c9bf9323c",
   "schema": 1,
   "lang": "fr",
   "names": [
@@ -103,392 +103,392 @@
       {
         "id": 0,
         "answer": "yes",
-        "text": "Pour une question oui/non, Le Mat signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Mat représente le départ et la confiance en l’inconnu. Son oui t’encourage à faire le premier pas, même si tu ne vois pas encore tout le chemin."
       },
       {
         "id": 1,
         "answer": "yes",
-        "text": "Pour une question oui/non, Le Magicien signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Magicien a tous ses outils posés devant lui sur la table. Son oui te dit : tu as déjà ce qu’il te faut, il ne reste plus qu’à t’en servir."
       },
       {
         "id": 2,
         "answer": "maybe",
-        "text": "Pour une question oui/non, La Papesse ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "La Papesse garde ce qui est encore caché. Son peut-être te demande d’écouter ton intuition et de ne pas décider avant d’en savoir plus."
       },
       {
         "id": 3,
         "answer": "yes",
-        "text": "Pour une question oui/non, L'Impératrice signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "L’Impératrice représente la croissance, l’abondance et le soin. Comme un oui, elle montre que quelque chose peut s’épanouir si tu lui donnes du temps et de l’attention."
       },
       {
         "id": 4,
         "answer": "yes",
-        "text": "Pour une question oui/non, L'Empereur signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "L’Empereur représente la structure et les décisions claires. Son oui vaut si tu prends tes responsabilités et que tu as un plan solide."
       },
       {
         "id": 5,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Le Pape ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Pape représente la tradition, les règles et le bon conseil. Son peut-être signifie : vérifie que ton projet correspond à tes valeurs et demande l’avis d’une personne de confiance."
       },
       {
         "id": 6,
         "answer": "yes",
-        "text": "Pour une question oui/non, Les Amoureux signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Les Amoureux représentent un choix fait avec le cœur. Leur oui vaut si tu t’engages pleinement pour quelque chose qui correspond à tes valeurs."
       },
       {
         "id": 7,
         "answer": "yes",
-        "text": "Pour une question oui/non, Le Chariot signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Chariot représente la volonté et l’élan vers l’avant. Comme un oui, il t’encourage à prendre les rênes et à te diriger résolument vers ton but."
       },
       {
         "id": 8,
         "answer": "yes",
-        "text": "Pour une question oui/non, La Force signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "La Force montre une puissance qui naît de la patience et de la douceur. Son oui te dit que tu es à la hauteur de la situation si tu restes calme et persévérant."
       },
       {
         "id": 9,
         "answer": "maybe",
-        "text": "Pour une question oui/non, L'Hermite ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "L’Hermite se retire pour trouver la clarté. Son peut-être t’invite à réfléchir au calme avant de t’arrêter sur une réponse."
       },
       {
         "id": 10,
         "answer": "yes",
-        "text": "Pour une question oui/non, La Roue de Fortune signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Cette carte représente le changement. Comme un oui symbolique, elle t’invite à chercher une possibilité qui s’ouvre en ce moment."
       },
       {
         "id": 11,
         "answer": "maybe",
-        "text": "Pour une question oui/non, La Justice ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "La Justice pèse le pour et le contre et montre les causes et les effets. Son peut-être signifie que la réponse dépend de ton honnêteté, de ton sens de l’équité et des faits que tu connais."
       },
       {
         "id": 12,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Le Pendu ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Pendu marque une pause et voit les choses sous un nouvel angle. Son peut-être te conseille d’attendre et de regarder la question autrement avant d’agir."
       },
       {
         "id": 13,
         "answer": "no",
-        "text": "Pour une question oui/non, La Mort penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "La Mort représente une fin qui laisse place à du neuf. Comme un non, elle dit : les choses ne peuvent pas continuer comme avant, lâche prise pour que quelque chose d’autre puisse commencer."
       },
       {
         "id": 14,
         "answer": "yes",
-        "text": "Pour une question oui/non, La Tempérance signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "La Tempérance unit les contraires avec patience. Son oui est un oui tranquille : cela peut réussir si tu trouves la juste mesure et ne forces rien."
       },
       {
         "id": 15,
         "answer": "no",
-        "text": "Pour une question oui/non, Le Diable penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Diable montre les dépendances et les schémas qui te retiennent. Son non te demande si tu agis par peur ou par envie plutôt que par libre choix."
       },
       {
         "id": 16,
         "answer": "no",
-        "text": "Pour une question oui/non, La Tour penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "La Tour représente un bouleversement soudain. Comme un non, elle montre que quelque chose repose sur des bases fragiles : regarde-le de près avant de bâtir dessus."
       },
       {
         "id": 17,
         "answer": "yes",
-        "text": "Pour une question oui/non, L'Étoile signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "L’Étoile représente l’espoir et la guérison après une période difficile. Son oui t’encourage à croire en ton objectif et à le suivre avec confiance."
       },
       {
         "id": 18,
         "answer": "no",
-        "text": "Pour une question oui/non, La Lune penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "La Lune représente l’incertitude, les peurs et les illusions. Comme un non, elle te conseille de ne rien précipiter tant que tu ne vois pas plus clairement ce qui est réel."
       },
       {
         "id": 19,
         "answer": "yes",
-        "text": "Pour une question oui/non, Le Soleil signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Soleil représente la clarté, la joie et la réussite. C’est l’un des oui les plus nets du tarot : ce que tu as en tête peut sortir au grand jour."
       },
       {
         "id": 20,
         "answer": "yes",
-        "text": "Pour une question oui/non, Le Jugement signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Jugement représente l’éveil et un appel intérieur. Comme un oui, il t’encourage à faire le bilan et à suivre une décision que tu pressens depuis longtemps."
       },
       {
         "id": 21,
         "answer": "yes",
-        "text": "Pour une question oui/non, Le Monde signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Monde représente l’accomplissement et une fin réussie. Son oui montre qu’un cycle peut se refermer et que tu es prêt pour le chapitre suivant."
       },
       {
         "id": 22,
         "answer": "yes",
-        "text": "Pour une question oui/non, As de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "L’As de Bâtons est une étincelle pleine d’énergie. Comme un oui, il représente l’enthousiasme et un nouveau départ : profite de l’élan tant qu’il est là."
       },
       {
         "id": 23,
         "answer": "yes",
-        "text": "Pour une question oui/non, Deux de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Deux de Bâtons regarde au loin et prépare l’étape suivante. Son oui vaut pour les projets qui t’emmènent au-delà de ton horizon habituel."
       },
       {
         "id": 24,
         "answer": "yes",
-        "text": "Pour une question oui/non, Trois de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Trois de Bâtons voit les navires revenir : les premiers résultats apparaissent. Son oui t’encourage à continuer de regarder devant toi et à persévérer."
       },
       {
         "id": 25,
         "answer": "yes",
-        "text": "Pour une question oui/non, Quatre de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Quatre de Bâtons représente la fête, l’appartenance et un foyer sûr. Comme un oui, il montre que quelque chose de stable peut naître, et que tu peux t’en réjouir."
       },
       {
         "id": 26,
         "answer": "no",
-        "text": "Pour une question oui/non, Cinq de Bâtons penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Cinq de Bâtons montre des querelles et des rivalités. Son non signifie : tant que chacun tire dans une direction différente, personne n’avance ; règle d’abord les conflits."
       },
       {
         "id": 27,
         "answer": "yes",
-        "text": "Pour une question oui/non, Six de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Six de Bâtons représente la reconnaissance et le succès. Son oui montre que tes efforts peuvent être remarqués : ose te mettre en avant."
       },
       {
         "id": 28,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Sept de Bâtons ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Sept de Bâtons défend sa position face à la résistance. Son peut-être dépend de ta conviction et de ta volonté de défendre ta cause."
       },
       {
         "id": 29,
         "answer": "yes",
-        "text": "Pour une question oui/non, Huit de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Huit de Bâtons représente la vitesse et les évolutions rapides. Comme un oui, il dit que les choses se mettent en mouvement : réagis vite quand une occasion se présente."
       },
       {
         "id": 30,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Neuf de Bâtons ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Neuf de Bâtons est épuisé, mais pas encore vaincu. Son peut-être te demande si tu as assez de forces pour la dernière ligne droite ou si tu dois d’abord chercher du soutien."
       },
       {
         "id": 31,
         "answer": "no",
-        "text": "Pour une question oui/non, Dix de Bâtons penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Dix de Bâtons porte plus qu’il ne peut supporter. Son non te conseille de ne pas prendre de charge supplémentaire avant d’en avoir confié une partie à quelqu’un."
       },
       {
         "id": 32,
         "answer": "yes",
-        "text": "Pour une question oui/non, Page de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Page de Bâtons est curieux et plein d’idées. Son oui t’invite à essayer quelque chose de nouveau et à en tirer des leçons, même si tu débutes à peine."
       },
       {
         "id": 33,
         "answer": "yes",
-        "text": "Pour une question oui/non, Cavalier de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Cavalier de Bâtons s’élance plein de passion. Son oui est fougueux : veille seulement à ne pas perdre la vue d’ensemble à toute allure."
       },
       {
         "id": 34,
         "answer": "yes",
-        "text": "Pour une question oui/non, Reine de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "La Reine de Bâtons rayonne de confiance et de chaleur. Son oui t’encourage à défendre avec audace ce qui te passionne."
       },
       {
         "id": 35,
         "answer": "yes",
-        "text": "Pour une question oui/non, Roi de Bâtons signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Roi de Bâtons a une vision et entraîne les autres avec lui. Son oui vaut si tu es prêt à prendre l’initiative et à en assumer la responsabilité."
       },
       {
         "id": 36,
         "answer": "yes",
-        "text": "Pour une question oui/non, As de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "L’As de Coupes est une coupe qui déborde d’émotion. Comme un oui, il représente un nouveau départ en amour, en amitié ou en créativité : ouvre-lui ton cœur."
       },
       {
         "id": 37,
         "answer": "yes",
-        "text": "Pour une question oui/non, Deux de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Deux de Coupes montre deux personnes qui se rencontrent d’égal à égal. Son oui parle de lien, d’affection réciproque et d’un bon partenariat."
       },
       {
         "id": 38,
         "answer": "yes",
-        "text": "Pour une question oui/non, Trois de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Trois de Coupes célèbre l’amitié et la communauté. Comme un oui, il te dit qu’avec les autres, tout devient plus simple et plus joyeux."
       },
       {
         "id": 39,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Quatre de Coupes ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Quatre de Coupes est si absorbé par ses pensées qu’il ne voit pas l’offre qu’on lui tend. Son peut-être te demande si la chose t’est vraiment indifférente ou si tu ne regardes simplement pas en ce moment."
       },
       {
         "id": 40,
         "answer": "no",
-        "text": "Pour une question oui/non, Cinq de Coupes penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Cinq de Coupes pleure ce qui est perdu. Son non concerne le chemin que tu fixes du regard : deux coupes pleines t’attendent encore derrière toi si tu te retournes."
       },
       {
         "id": 41,
         "answer": "yes",
-        "text": "Pour une question oui/non, Six de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Six de Coupes représente les souvenirs, l’innocence et les petites gentillesses. Son oui est un oui tout en douceur, surtout pour les questions liées à ce qui t’est familier et aux liens anciens."
       },
       {
         "id": 42,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Sept de Coupes ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Sept de Coupes montre beaucoup de possibilités séduisantes, mais elles ne sont pas toutes réelles. Son peut-être te conseille de distinguer tes rêves de ce que tu peux vraiment concrétiser."
       },
       {
         "id": 43,
         "answer": "no",
-        "text": "Pour une question oui/non, Huit de Coupes penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Huit de Coupes se détourne de ce qui ne le comble plus. Son non est une invitation à poursuivre ta route et à chercher ce qui te correspond vraiment."
       },
       {
         "id": 44,
         "answer": "yes",
-        "text": "Pour une question oui/non, Neuf de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Neuf de Coupes est traditionnellement la carte des vœux. Son oui représente le contentement et la possibilité qu’un souhait cher à ton cœur se réalise."
       },
       {
         "id": 45,
         "answer": "yes",
-        "text": "Pour une question oui/non, Dix de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Dix de Coupes représente l’harmonie, la famille et le bonheur partagé. Comme un oui, il parle d’un lien dans lequel tu te sens en sécurité."
       },
       {
         "id": 46,
         "answer": "yes",
-        "text": "Pour une question oui/non, Page de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Page de Coupes apporte un message plein de sensibilité ou une surprise. Son oui t’encourage à accueillir avec ouverture et légèreté ce qui te touche."
       },
       {
         "id": 47,
         "answer": "yes",
-        "text": "Pour une question oui/non, Cavalier de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Cavalier de Coupes arrive avec une proposition venue du cœur. Son oui est romantique : suis tes sentiments tout en gardant les pieds sur terre."
       },
       {
         "id": 48,
         "answer": "yes",
-        "text": "Pour une question oui/non, Reine de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "La Reine de Coupes ressent profondément et sait écouter. Son oui vaut si tu fais confiance à ton intuition et que tu fais preuve de compassion envers toi-même et les autres."
       },
       {
         "id": 49,
         "answer": "yes",
-        "text": "Pour une question oui/non, Roi de Coupes signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Roi de Coupes reste calme même quand les émotions sont fortes. Comme un oui, il montre que tu peux bien traverser la situation avec équilibre et générosité."
       },
       {
         "id": 50,
         "answer": "yes",
-        "text": "Pour une question oui/non, As d'Épées signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "L’As d’Épées tranche dans le brouillard et apporte la clarté. Comme un oui, il représente une prise de conscience nette et le courage de dire la vérité."
       },
       {
         "id": 51,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Deux d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Deux d’Épées tient deux options en équilibre, les yeux bandés. Son peut-être dit : tant que tu ne regardes pas, la décision reste bloquée."
       },
       {
         "id": 52,
         "answer": "no",
-        "text": "Pour une question oui/non, Trois d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Trois d’Épées montre la douleur, la déception et le chagrin. Son non te protège d’une situation qui pourrait te blesser : prends tes sentiments au sérieux."
       },
       {
         "id": 53,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Quatre d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Quatre d’Épées représente le repos et la récupération. Son peut-être signifie : pas tout de suite, accorde-toi une pause avant de décider."
       },
       {
         "id": 54,
         "answer": "no",
-        "text": "Pour une question oui/non, Cinq d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Cinq d’Épées montre une victoire qui coûte plus qu’elle ne rapporte. Son non te demande si ce conflit en vaut vraiment la peine pour toi."
       },
       {
         "id": 55,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Six d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Six d’Épées montre une traversée vers des eaux plus calmes. Son peut-être signifie que les choses peuvent s’améliorer si tu laisses l’ancien derrière toi et acceptes la transition."
       },
       {
         "id": 56,
         "answer": "no",
-        "text": "Pour une question oui/non, Sept d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Sept d’Épées représente la dissimulation et les faux-fuyants. Comme un non, il te conseille de bien vérifier que toutes les personnes concernées sont honnêtes, toi compris."
       },
       {
         "id": 57,
         "answer": "no",
-        "text": "Pour une question oui/non, Huit d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Huit d’Épées se sent prisonnier alors que ses liens sont lâches. Son non vaut tant que tu restes enfermé dans tes peurs : la sortie est plus proche que tu ne le crois."
       },
       {
         "id": 58,
         "answer": "no",
-        "text": "Pour une question oui/non, Neuf d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Neuf d’Épées reste éveillé la nuit à ruminer. Son non montre que ce sont tes inquiétudes qui parlent en ce moment : mieux vaut décider quand tu auras retrouvé les idées claires."
       },
       {
         "id": 59,
         "answer": "no",
-        "text": "Pour une question oui/non, Dix d'Épées penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Dix d’Épées représente un point final douloureux. Comme un non, il dit que ce chemin est épuisé, mais à l’horizon, un nouveau jour se lève déjà."
       },
       {
         "id": 60,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Page d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Page d’Épées est vigilant, curieux et pose beaucoup de questions. Son peut-être te conseille de rassembler des informations avant de t’engager."
       },
       {
         "id": 61,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Cavalier d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Cavalier d’Épées fonce, déterminé mais irréfléchi. Son peut-être dépend de ta capacité à agir avec réflexion plutôt qu’à vouloir aller vite."
       },
       {
         "id": 62,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Reine d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "La Reine d’Épées juge avec clarté et franchise. Son peut-être te demande d’examiner les faits avec lucidité, sans te laisser guider par tes désirs."
       },
       {
         "id": 63,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Roi d'Épées ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Roi d’Épées décide avec raison et selon des principes fermes. Son peut-être penche vers le oui si tes arguments résistent à un examen objectif."
       },
       {
         "id": 64,
         "answer": "yes",
-        "text": "Pour une question oui/non, As de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "L’As de Deniers représente une occasion concrète, par exemple dans le travail ou les finances. Son oui t’invite à poser des bases solides et à saisir ta chance."
       },
       {
         "id": 65,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Deux de Deniers ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Deux de Deniers jongle avec plusieurs tâches à la fois. Son peut-être dépend de ta capacité à garder l’équilibre sans t’épuiser."
       },
       {
         "id": 66,
         "answer": "yes",
-        "text": "Pour une question oui/non, Trois de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Trois de Deniers représente le travail d’équipe et le savoir-faire. Comme un oui, il montre que la collaboration et la compétence contribuent à la réussite."
       },
       {
         "id": 67,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Quatre de Deniers ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Quatre de Deniers s’accroche à ce qu’il possède. Son peut-être te demande si la sécurité compte plus pour toi en ce moment que la chance de laisser entrer quelque chose de nouveau."
       },
       {
         "id": 68,
         "answer": "no",
-        "text": "Pour une question oui/non, Cinq de Deniers penche vers le non : regarde ce qui te freine ou te met en garde."
+        "text": "Le Cinq de Deniers montre le manque et le sentiment d’être laissé dehors. Son non te rappelle de demander de l’aide : la fenêtre éclairée est tout près."
       },
       {
         "id": 69,
         "answer": "yes",
-        "text": "Pour une question oui/non, Six de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Six de Deniers représente l’équilibre entre donner et recevoir. Son oui vaut surtout quand l’aide circule de façon équitable et que personne n’est lésé."
       },
       {
         "id": 70,
         "answer": "maybe",
-        "text": "Pour une question oui/non, Sept de Deniers ne donne pas de signal clair : la réponse dépend de ta prochaine étape."
+        "text": "Le Sept de Deniers contemple ce qui a poussé et attend la récolte. Son peut-être dit qu’il faut encore de la patience avant de voir le résultat."
       },
       {
         "id": 71,
         "answer": "yes",
-        "text": "Pour une question oui/non, Huit de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Huit de Deniers perfectionne son savoir-faire avec soin. Comme un oui, il montre que l’application et la pratique peuvent porter leurs fruits : continue."
       },
       {
         "id": 72,
         "answer": "yes",
-        "text": "Pour une question oui/non, Neuf de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Neuf de Deniers savoure ce qu’il a construit par lui-même. Son oui parle d’indépendance et de la joie de réussir par tes propres moyens."
       },
       {
         "id": 73,
         "answer": "yes",
-        "text": "Pour une question oui/non, Dix de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Dix de Deniers représente une prospérité durable et le soutien de la famille. Comme un oui, il parle en faveur des projets qui créent de la sécurité sur le long terme."
       },
       {
         "id": 74,
         "answer": "yes",
-        "text": "Pour une question oui/non, Page de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Page de Deniers apprend avec persévérance et les pieds sur terre. Son oui t’encourage à aborder un projet pas à pas, avec sens pratique."
       },
       {
         "id": 75,
         "answer": "yes",
-        "text": "Pour une question oui/non, Cavalier de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Cavalier de Deniers avance lentement, mais sûrement. Son oui ne vient pas du jour au lendemain : avec patience et constance, tu peux atteindre ton but."
       },
       {
         "id": 76,
         "answer": "yes",
-        "text": "Pour une question oui/non, Reine de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "La Reine de Deniers prend soin d’elle et des autres avec chaleur et sens pratique. Son oui vaut pour tout ce qui t’apporte un sentiment de sécurité et une bonne assise."
       },
       {
         "id": 77,
         "answer": "yes",
-        "text": "Pour une question oui/non, Roi de Deniers signifie oui : l'énergie de la carte soutient ton projet."
+        "text": "Le Roi de Deniers représente la stabilité, l’expérience et la réussite matérielle. Comme un oui, il montre qu’une démarche réfléchie et fiable peut porter ses fruits."
       }
     ],
     "table": {
@@ -1929,6 +1929,244 @@
           "answer": "Oui, il te suffit du jour et du mois de son anniversaire. Le calcul est le même pour tout le monde et gratuit ; nous n’enregistrons aucune donnée saisie."
         }
       ]
+    },
+    "reflection": {
+      "labels": {
+        "path": "Ton calcul pas à pas",
+        "questions": "Des questions pour ton année",
+        "example": "Comment travailler avec cette carte"
+      },
+      "cards": [
+        {
+          "id": 0,
+          "questions": [
+            "Dans quel domaine aimerais-tu essayer quelque chose de nouveau cette année, sans tout savoir à l’avance ?",
+            "Quelle inquiétude t’a empêché jusqu’ici de te lancer, tout simplement ?",
+            "Que ferais-tu si tu t’autorisais à faire des erreurs ?"
+          ],
+          "example": "Prévois chaque trimestre une chose que tu n’as encore jamais faite : un cours, une sortie en solo, un nouveau loisir. Note ensuite en quelques lignes ce que tu as appris sur toi."
+        },
+        {
+          "id": 1,
+          "questions": [
+            "Quel talent utilises-tu peu, alors qu’il te vient facilement ?",
+            "Quel projet repousses-tu, alors que tu as déjà ce qu’il faut pour le mener ?",
+            "Quel premier pas concret pourrais-tu faire cette semaine ?"
+          ],
+          "example": "Écris un projet qui te trotte dans la tête depuis longtemps et dresse en dessous la liste de tout ce que tu as déjà pour le réaliser. Puis inscris dans ton agenda une date précise pour la première étape."
+        },
+        {
+          "id": 2,
+          "questions": [
+            "Quand ton intuition t’a-t-elle bien guidé pour la dernière fois ?",
+            "Où as-tu besoin de plus de silence pour entendre ce que tu veux vraiment ?",
+            "Quelle question peux-tu laisser ouverte cette année, au lieu d’y répondre tout de suite ?"
+          ],
+          "example": "Avant une décision importante, accorde-toi un jour de recul et note ta première impression avant de rassembler les arguments. À la fin de l’année, regarde combien de fois elle t’a bien conseillé."
+        },
+        {
+          "id": 3,
+          "questions": [
+            "Qu’aimerais-tu faire grandir cette année : en toi, dans une relation ou chez toi ?",
+            "Prends-tu bien soin de toi pendant que tu es là pour les autres ?",
+            "Où pourrais-tu t’accorder plus de plaisir, au lieu de seulement fournir des efforts ?"
+          ],
+          "example": "En début d’année, plante quelque chose (un pot d’herbes aromatiques, un coin de jardin) ou commence un projet créatif, et occupe-t’en régulièrement. Pendant ces moments, demande-toi ce qui, dans ta vie, a besoin d’attention en ce moment."
+        },
+        {
+          "id": 4,
+          "questions": [
+            "Quel domaine de ta vie a besoin de plus de structure cette année ?",
+            "De quoi es-tu prêt à prendre la responsabilité ?",
+            "Où aimerais-tu poser des limites plus claires ?"
+          ],
+          "example": "Pour un objectif qui compte pour toi, fixe un plan simple en trois étapes et inscris-les dans ton agenda. Prends dix minutes chaque mois pour faire le point."
+        },
+        {
+          "id": 5,
+          "questions": [
+            "Quelles valeurs aimerais-tu vivre plus consciemment cette année ?",
+            "De qui aimerais-tu apprendre, et à qui pourrais-tu transmettre quelque chose ?",
+            "Quelle règle ou habitude t’aide vraiment, et laquelle as-tu simplement reprise des autres ?"
+          ],
+          "example": "Choisis un sujet que tu veux approfondir cette année et trouve un cours, un livre ou une personne auprès de qui apprendre. Plus tard, transmets à ton tour ce que tu as appris."
+        },
+        {
+          "id": 6,
+          "questions": [
+            "Quelle décision t’attend, que tu aimerais prendre de tout ton cœur ?",
+            "Quelles relations te font du bien, et lesquelles te coûtent de l’énergie ?",
+            "Où tes décisions ne correspondent-elles pas encore à tes valeurs ?"
+          ],
+          "example": "Quand tu dois choisir, note pour chaque option la valeur qu’elle renforce chez toi. Réserve aussi chaque mois un moment pour une personne qui compte pour toi."
+        },
+        {
+          "id": 7,
+          "questions": [
+            "Quel objectif aimerais-tu atteindre d’ici la fin de l’année ?",
+            "Quelles forces en toi tirent dans des directions opposées ?",
+            "Qu’est-ce qui t’aide à garder le cap quand le vent est contraire ?"
+          ],
+          "example": "Formule un objectif clair pour l’année et écris-le sur une feuille que tu accroches bien en vue. Chaque dimanche, note une étape qui t’en rapprochera dans la semaine à venir."
+        },
+        {
+          "id": 8,
+          "questions": [
+            "Dans quelle situation aimerais-tu réagir avec plus de calme et de patience cette année ?",
+            "Où pourrais-tu être plus bienveillant envers toi-même ?",
+            "Quel courage portes-tu en toi, que les autres ne voient peut-être pas encore ?"
+          ],
+          "example": "Quand quelque chose t’agace, respire profondément trois fois avant de répondre, et note le soir comment la conversation s’est passée. Au bout de quelques semaines, tu verras toute la force qu’il y a dans le calme."
+        },
+        {
+          "id": 9,
+          "questions": [
+            "Qu’est-ce qui compte vraiment pour toi quand tu fais taire le bruit du quotidien ?",
+            "De combien de temps seul as-tu besoin pour réfléchir clairement ?",
+            "Quelle réponse cherches-tu depuis longtemps chez les autres, alors qu’elle se trouve peut-être en toi ?"
+          ],
+          "example": "Une fois par mois, garde une demi-journée sans téléphone ni rendez-vous, pour une promenade, ton journal ou simplement le silence. Note ensuite les pensées qui te sont venues."
+        },
+        {
+          "id": 10,
+          "questions": [
+            "Quel changement se profile, et comment aimerais-tu l’accueillir ?",
+            "Qu’est-ce qui dépend de toi, et que peux-tu laisser aller ?",
+            "Quelle occasion pourrait s’ouvrir si tu restes souple ?"
+          ],
+          "example": "En début d’année, note les domaines de ta vie qui sont en train de changer. Quand une porte s’ouvre de façon inattendue, demande-toi consciemment si tu veux la franchir, et note ta décision."
+        },
+        {
+          "id": 11,
+          "questions": [
+            "Où aimerais-tu être plus honnête envers toi-même et envers les autres cette année ?",
+            "Quelle affaire en suspens aimerais-tu régler de manière équitable ?",
+            "De quelles conséquences de tes actes aimerais-tu prendre davantage conscience ?"
+          ],
+          "example": "Avant une décision importante, écris côte à côte les raisons pour et contre, et demande-toi si le résultat est juste pour toutes les personnes concernées. Au fil de l’année, règle une affaire que tu repousses depuis longtemps."
+        },
+        {
+          "id": 12,
+          "questions": [
+            "Où es-tu bloqué en ce moment, et qu’est-ce qui changerait si tu regardais la situation autrement ?",
+            "Que peux-tu lâcher, même si tu aimerais le contrôler ?",
+            "Pour quoi vaut-il la peine de faire une pause ?"
+          ],
+          "example": "Quand tu te sens bloqué, décris la situation du point de vue de quelqu’un d’autre : une amie, un collègue ou toi-même dans dix ans. Un nouvel angle révèle souvent un chemin que tu n’avais pas vu."
+        },
+        {
+          "id": 13,
+          "questions": [
+            "Qu’est-ce qui peut prendre fin cette année pour laisser place à du neuf ?",
+            "À quoi t’accroches-tu alors que cela ne te fait plus de bien ?",
+            "Comment aimerais-tu vivre un adieu en pleine conscience ?"
+          ],
+          "example": "En début d’année, dresse la liste des habitudes, objets ou engagements dont tu n’as plus besoin, et sépare-toi de l’un d’eux chaque mois. Note ce qui prend leur place."
+        },
+        {
+          "id": 14,
+          "questions": [
+            "Où te manque-t-il la juste mesure en ce moment : est-ce trop ou trop peu ?",
+            "Quels contraires dans ta vie aimerais-tu mieux concilier ?",
+            "Qu’est-ce qui te réussit quand tu ne forces rien ?"
+          ],
+          "example": "Choisis un domaine où tu as perdu l’équilibre, par exemple le travail et le repos, et fais-le évoluer par petites touches, en t’accordant par exemple une demi-heure de pause de plus chaque semaine. Observe l’effet sur ton humeur."
+        },
+        {
+          "id": 15,
+          "questions": [
+            "Quelle habitude ou dépendance te tient plus fort que tu ne le voudrais ?",
+            "Où dis-tu oui alors que tu penses non ?",
+            "Qu’est-ce qui changerait si tu t’accordais plus de liberté ?"
+          ],
+          "example": "Choisis une habitude qui te dérange, comme faire défiler ton téléphone sans fin, et observe pendant une semaine à quels moments elle apparaît. Remplace-la ensuite, dans ces moments-là, par quelque chose qui te fait vraiment du bien."
+        },
+        {
+          "id": 16,
+          "questions": [
+            "Qu’est-ce qui, dans ta vie, repose sur des bases fragiles ?",
+            "Quelle vérité ressens-tu déjà, même si tu ne l’as pas encore dite à voix haute ?",
+            "Qu’aimerais-tu reconstruire, plus neuf et plus honnête, après un bouleversement ?"
+          ],
+          "example": "Quand quelque chose d’inattendu arrive, écris d’abord ce que cela a mis en lumière, avant de chercher des solutions. Demande-toi ensuite ce que tu aimerais recommencer sur cette base plus honnête."
+        },
+        {
+          "id": 17,
+          "questions": [
+            "Qu’espères-tu vraiment pour cette année ?",
+            "Qu’est-ce qui t’aide à retrouver confiance après une période difficile ?",
+            "Quel objectif pourrait te servir d’étoile pour te guider ?"
+          ],
+          "example": "En début d’année, écris-toi une lettre sur ce que tu espères, et relis-la en été puis en fin d’année. Entre-temps, offre-toi régulièrement quelque chose qui te ressource, comme du temps dans la nature."
+        },
+        {
+          "id": 18,
+          "questions": [
+            "Quelles peurs influencent tes décisions en ce moment ?",
+            "Que pressens-tu, sans pouvoir encore le nommer ?",
+            "Comment vivre avec l’incertitude sans agir dans la précipitation ?"
+          ],
+          "example": "Tiens un journal de rêves ou d’humeur et note chaque matin, en quelques minutes, ce qui t’occupe l’esprit. Quand quelque chose t’inquiète, parles-en à une personne de confiance avant de décider."
+        },
+        {
+          "id": 19,
+          "questions": [
+            "Qu’est-ce qui te procure une vraie joie, et comment en faire plus de place dans ton année ?",
+            "Pour quoi aimerais-tu être reconnu cette année ?",
+            "Avec qui aimerais-tu partager ta réussite et ta chaleur ?"
+          ],
+          "example": "Commence une liste de petites choses qui te rendent heureux et prévois-en au moins une chaque semaine. Fête aussi chaque réussite, même les petites, avec les personnes qui comptent pour toi."
+        },
+        {
+          "id": 20,
+          "questions": [
+            "Quel appel intérieur aimerais-tu suivre cette année ?",
+            "Qu’as-tu appris ces dernières années que tu peux mettre en pratique maintenant ?",
+            "Quelle vieille histoire sur toi-même peux-tu laisser derrière toi ?"
+          ],
+          "example": "Fais le bilan en début d’année : écris ce qui t’a marqué ces dernières années et ce que tu en retiens. Choisis ensuite une décision que tu repousses depuis longtemps et prends-la d’ici le milieu de l’année."
+        },
+        {
+          "id": 21,
+          "questions": [
+            "Quel chapitre aimerais-tu clore cette année ?",
+            "Sur quoi peux-tu revenir avec fierté ?",
+            "Qu’aimerais-tu commencer ensuite, une fois ce cycle refermé ?"
+          ],
+          "example": "Termine un projet presque achevé depuis longtemps et célèbre consciemment cet aboutissement. Note ensuite tout le chemin parcouru depuis que tu l’as commencé."
+        }
+      ],
+      "method": {
+        "title": "Notre méthode de calcul et la numérotation des cartes",
+        "ours": [
+          "Nous ajoutons le jour et le mois de ton anniversaire au nombre complet de l’année que tu choisis. Puis nous additionnons les chiffres du total, autant de fois que nécessaire, jusqu’à obtenir 22 ou moins. Ton année de naissance n’entre pas dans le calcul, et le 29 février compte comme 29 + 2, quelle que soit l’année.",
+          "Le résultat correspond au numéro de la carte dans le tarot Rider-Waite-Smith : la Force porte le VIII, la Justice le XI. Le 22 correspond au Mat, qui porte le numéro 0 dans le jeu. Tu obtiens ainsi toujours l’un des 22 arcanes majeurs."
+        ],
+        "differTitle": "Pourquoi d’autres calculateurs peuvent donner une autre carte",
+        "differ": [
+          {
+            "title": "Des chiffres plutôt que des nombres",
+            "text": "Certains calculateurs décomposent d’abord la date et l’année en chiffres isolés. Pour le 14 mars 2027, nous calculons 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 (La Roue de Fortune), alors que la simple somme des chiffres donne 1 + 4 + 3 + 2 + 0 + 2 + 7 = 19 (Le Soleil)."
+          },
+          {
+            "title": "D’autres règles de réduction",
+            "text": "Certains continuent jusqu’à n’avoir plus qu’un seul chiffre de 1 à 9, soustraient 22 des grands totaux au lieu d’additionner les chiffres, ou ne comptent pas le 22 comme le Mat."
+          },
+          {
+            "title": "Une autre numérotation",
+            "text": "Dans le Tarot de Marseille et le tarot Thoth, la Justice porte le VIII et la Force le XI (le tarot Thoth les appelle « Ajustement » et « Luxure »). Si tu calcules avec ces numéros, le 8 et le 11 mènent à l’autre carte."
+          },
+          {
+            "title": "Une autre année, un autre point de départ",
+            "text": "Si tu ajoutes ton année de naissance, tu obtiens ta carte de naissance, pas ta carte de l’année. Et certaines personnes ne font commencer la carte de l’année qu’à leur anniversaire : jusque-là, c’est encore la carte de l’année précédente qui compte. Nous calculons avec exactement l’année que tu choisis."
+          },
+          {
+            "title": "La carte de l’année pour tout le monde",
+            "text": "Certains sites additionnent seulement les chiffres de l’année. Cette carte est la même pour tout le monde ; nous te la montrons aussi, sous le nom de « carte de l’année »."
+          }
+        ],
+        "note": "Aucune de ces variantes n’est plus juste que les autres. L’important est de t’en tenir à une seule méthode, pour pouvoir comparer tes cartes de l’année d’une année sur l’autre."
+      }
     }
   },
   "quickDraw": {

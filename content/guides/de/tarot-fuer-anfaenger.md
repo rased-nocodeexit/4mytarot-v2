@@ -51,6 +51,8 @@ Die wirksamste Übung für den Anfang ist zugleich die einfachste: Zieh jeden Mo
 
 So lernst du die Karten nicht aus dem Buch, sondern aus deinem Alltag. Wer etwa die Vier der Schwerter an einem überfüllten Tag zieht und abends merkt, wie sehr eine Pause gefehlt hätte, vergisst die Bedeutung „Ruhe und Erholung“ nicht mehr.
 
+Soll dich eine Karte nicht nur einen Tag, sondern ein ganzes Jahr begleiten, kannst du deine [Tarot-Jahreskarte berechnen](/de/tarot-jahreskarte/). Sie ergibt sich aus deinem Geburtstag, ist immer eine der 22 Großen Arkana und bringt Fragen mit, über die du im Lauf des Jahres nachdenken kannst. So lernst du eine Trumpfkarte über Monate hinweg gründlich kennen.
+
 ## Schritt 5: Einfache Legesysteme für Anfänger
 
 Beginne klein und erweitere erst, wenn du dich sicher fühlst:

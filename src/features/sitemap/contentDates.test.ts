@@ -30,7 +30,10 @@ describe('lastmod of code-based pages', () => {
 
   it('dates the head-term release: the tarot online and year card pages everywhere, the free-tarot page in German only', () => {
     for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const)
-      for (const key of ['tarotOnline', 'yearCard'] as const) expect(codeContentModified({ key }, l)).toBe('2026-12-16')
+      expect(codeContentModified({ key: 'tarotOnline' }, l)).toBe('2026-12-16')
+    // The year card and yes/no pages changed again with seo/year-card-yesno.
+    for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const)
+      for (const key of ['yearCard', 'yesNo'] as const) expect(codeContentModified({ key }, l)).toBe('2026-12-20')
     expect(codeContentModified({ key: 'tarotFree' }, 'de')).toBe('2026-12-16')
     expect(codeContentModified({ key: 'tarotFree' }, 'en')).toBe('2026-12-09')
   })
@@ -71,8 +74,9 @@ describe('lexicon entries', () => {
   it('dates every entry by the release with the new texts, unless the database row is newer', () => {
     expect(LEXICON_LONGTAIL_DATE).toBe('2026-12-16')
     for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) {
-      expect(lexiconEntryModified(l, 0, '2026-10-18')).toBe('2026-12-16')
-      expect(lexiconEntryModified(l, 77)).toBe('2026-12-16')
+      // Then every entry's yes/no section got a reason of its own (seo/year-card-yesno).
+      expect(lexiconEntryModified(l, 0, '2026-10-18')).toBe('2026-12-20')
+      expect(lexiconEntryModified(l, 77)).toBe('2026-12-20')
       expect(lexiconEntryModified(l, 39, '2027-01-03T08:00:00Z')).toBe('2027-01-03')
       // The overview and the card articles did not change with it.
       expect(codeContentModified({ key: 'lexicon' }, l) < LEXICON_LONGTAIL_DATE).toBe(true)
@@ -139,6 +143,8 @@ describe('suit-name release (es Bastos, fr Deniers)', () => {
     expect(guidePageModified('fr', 'was-ist-tarot')).toBe(SUIT_NAMES_DATE)
     expect(guidePageModified('fr', 'sternzeichen-verstehen')).toBeUndefined()
     expect(guidePageModified('de', 'was-ist-tarot')).toBeUndefined()
+    // The beginner guide links the year card calculator in every language.
+    for (const locale of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) expect(guidePageModified(locale, 'tarot-fuer-anfaenger')).toBe('2026-12-20')
   })
 
   it('lists exactly the cards and guides whose repo text names the suit', () => {

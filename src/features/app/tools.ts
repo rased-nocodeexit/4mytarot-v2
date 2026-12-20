@@ -2,7 +2,8 @@
  * The offline data of the app's card tools, one bundle per language, built from the same data
  * modules the website's tool pages render (nothing is written here):
  *
- *   yesNo      /yes-no-tarot      @core/data/tarotYesNo (answer per card + its sentence) and
+ *   yesNo      /yes-no-tarot      @core/data/tarotYesNo (answer per card), @core/data/yesNoReasons
+ *                                 (the card's own reason for it) and
  *                                 the tool's labels (@core/data/yesNoContent)
  *   love       /love-tarot        the deck's love texts (loveContext, every variant: the website
  *                                 picks one at random per draw) and the tool's positions and
@@ -10,7 +11,8 @@
  *   birthCard  /tarot-birth-card  the 22 birth-card texts (@core/data/birthCardContent, card
  *                                 names filled in) and the form/result labels; the calculation
  *                                 is @core/utils/birthCard (documented in docs/app/API.md)
- *   yearCard   /tarot-year-card   the 22 year themes (@core/data/yearCardContent) and labels;
+ *   yearCard   /tarot-year-card   the 22 year themes (@core/data/yearCardContent) and labels, the
+ *                                 questions, example and method section (@core/data/yearCardReflection);
  *                                 the calculation is @core/utils/yearCard
  *   quickDraw  /tarot-reading-online  the labels of the instant three-card draw
  *                                 (@/features/reading/quickDrawCopy); the cards and their texts
@@ -32,9 +34,11 @@ import { CARD_COUNT } from '@core/data/tarotCardKeys'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { tarotDeck } from '@core/data/tarotDeck'
 import { getAllTranslations, loadTarotTranslations } from '@core/data/tarotTranslations'
-import { TAROT_YES_NO, YES_NO_LABELS, yesNoExplanation, type YesNo } from '@core/data/tarotYesNo'
+import { TAROT_YES_NO, YES_NO_LABELS, type YesNo } from '@core/data/tarotYesNo'
+import { yesNoReason } from '@core/data/yesNoReasons'
 import { YES_NO_COPY } from '@core/data/yesNoContent'
 import { YEAR_CARD_COPY } from '@core/data/yearCardContent'
+import { YEAR_CARD_REFLECTION, fillReflection, methodExample } from '@core/data/yearCardReflection'
 import { BIRTH_YEAR_MIN, birthCardPair } from '@core/utils/birthCard'
 import { LIFE_PATH_NUMBERS, LIFE_PATH_YEAR_MIN, MASTER_NUMBERS } from '@core/utils/lifePath'
 import { NIGHT_COUNT, nightLabel, rauhnachtSeason, seasonLabel } from '@core/utils/rauhnaechte'
@@ -144,6 +148,16 @@ export interface AppTools {
      * (year + 2, year + 43).
      */
     faq: AppFaq
+    /**
+     * The result's calculation path heading, and per card (index = id 0–21) two or three
+     * reflection questions and a practical example; the page's method section (how we count,
+     * why other calculators can differ), placeholders filled.
+     */
+    reflection: {
+      labels: { path: string; questions: string; example: string }
+      cards: { id: number; questions: string[]; example: string }[]
+      method: { title: string; ours: string[]; differTitle: string; differ: { title: string; text: string }[]; note: string }
+    }
   }
   /** Milestone 5: labels of the instant three-card draw (past, present, future = spread "basic"). */
   quickDraw: QuickDrawCopy
@@ -329,7 +343,7 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
         limitsTitle: yn.limitsTitle,
         limitsText: yn.limitsText,
       },
-      cards: names.map((name, id) => ({ id, answer: TAROT_YES_NO[id], text: yesNoExplanation(lang, name, TAROT_YES_NO[id]) })),
+      cards: names.map((_, id) => ({ id, answer: TAROT_YES_NO[id], text: yesNoReason(lang, id) })),
       table: { title: yn.tableTitle, intro: forApp(lang, yn.tableIntro) },
       faq: faqOf(yn.faq),
     },
@@ -395,6 +409,7 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
       cards: majors.map((id) => ({ id, theme: (year.themes[id] ?? '').trim() })),
       list: { title: year.listTitle, intro: year.listIntro, year: year.listYear, heading: year.cardHeading, sums: year.sums, notInYear: year.notInYear },
       faq: faqOf(year.faq),
+      reflection: yearCardReflection(lang, names),
     },
     quickDraw: { ...QUICK_DRAW_COPY[lang] },
     lifePath: buildLifePath(lang),
@@ -402,4 +417,21 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
   } satisfies Omit<AppTools, 'version'>
   const worded = forAppDeep(lang, body)
   return { version: createHash('sha256').update(JSON.stringify(worded)).digest('hex').slice(0, 16), ...worded }
+}
+
+/** The year card's questions, examples and method section (@core/data/yearCardReflection), as the page shows them. */
+function yearCardReflection(lang: Locale, names: string[]): AppTools['yearCard']['reflection'] {
+  const r = YEAR_CARD_REFLECTION[lang]
+  const example = methodExample(names)
+  return {
+    labels: { ...r.labels },
+    cards: r.cards.slice(0, MAJOR_ARCANA_COUNT).map((c, id) => ({ id, questions: trimmed(c.questions), example: c.example.trim() })),
+    method: {
+      title: r.method.title,
+      ours: trimmed(r.method.ours),
+      differTitle: r.method.differTitle,
+      differ: r.method.differ.map((d) => ({ title: d.title, text: fillReflection(d.text, example) })),
+      note: r.method.note,
+    },
+  }
 }

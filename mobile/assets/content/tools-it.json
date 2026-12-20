@@ -1,5 +1,5 @@
 {
-  "version": "b8c8b07a374cdbee",
+  "version": "5877a9a3a3712216",
   "schema": 1,
   "lang": "it",
   "names": [
@@ -103,392 +103,392 @@
       {
         "id": 0,
         "answer": "yes",
-        "text": "In una domanda sì o no, Il Matto indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Matto rappresenta la partenza e la fiducia nell’ignoto. Il suo sì ti incoraggia a fare il primo passo, anche se non vedi ancora tutta la strada."
       },
       {
         "id": 1,
         "answer": "yes",
-        "text": "In una domanda sì o no, Il Mago indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Mago ha tutti gli strumenti davanti a sé sul tavolo. Il suo sì ti dice: hai già ciò che ti serve, ora conta usarlo."
       },
       {
         "id": 2,
         "answer": "maybe",
-        "text": "In una domanda sì o no, La Papessa non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "La Papessa custodisce ciò che è ancora nascosto. Il suo forse ti chiede di ascoltare l’intuito e di non decidere prima di saperne di più."
       },
       {
         "id": 3,
         "answer": "yes",
-        "text": "In una domanda sì o no, L'Imperatrice indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Imperatrice rappresenta crescita, abbondanza e cura. Come sì, ti mostra che qualcosa può fiorire se gli dedichi tempo e attenzione."
       },
       {
         "id": 4,
         "answer": "yes",
-        "text": "In una domanda sì o no, L'Imperatore indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Imperatore rappresenta struttura e decisioni chiare. Il suo sì vale quando ti assumi la responsabilità e hai un piano solido."
       },
       {
         "id": 5,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Il Papa non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Papa rappresenta tradizione, regole e buoni consigli. Il suo forse significa: verifica se il tuo progetto è in linea con i tuoi valori e chiedi consiglio a una persona di cui ti fidi."
       },
       {
         "id": 6,
         "answer": "yes",
-        "text": "In una domanda sì o no, Gli Amanti indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Gli Amanti rappresentano una scelta fatta con il cuore. Il loro sì vale quando ti impegni fino in fondo per qualcosa che rispecchia i tuoi valori."
       },
       {
         "id": 7,
         "answer": "yes",
-        "text": "In una domanda sì o no, Il Carro indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Carro rappresenta la forza di volontà e il movimento in avanti. Come sì, ti incoraggia a prendere le redini e a puntare con decisione verso la tua meta."
       },
       {
         "id": 8,
         "answer": "yes",
-        "text": "In una domanda sì o no, La Forza indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "La Forza mostra un potere che nasce dalla pazienza e dalla compassione. Il suo sì ti dice che puoi affrontare la situazione se mantieni calma e costanza."
       },
       {
         "id": 9,
         "answer": "maybe",
-        "text": "In una domanda sì o no, L'Eremita non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "L’Eremita si ritira per trovare chiarezza. Il suo forse ti invita a riflettere con calma prima di fissarti su una risposta."
       },
       {
         "id": 10,
         "answer": "yes",
-        "text": "In una domanda sì o no, La Ruota della Fortuna indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Questa carta rappresenta il cambiamento. Come sì simbolico, ti invita a cercare una possibilità che si sta aprendo proprio ora."
       },
       {
         "id": 11,
         "answer": "maybe",
-        "text": "In una domanda sì o no, La Giustizia non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "La Giustizia soppesa e mostra causa ed effetto. Il suo forse significa che la risposta dipende dal fatto che tu agisca in modo giusto e onesto e conosca tutti i fatti."
       },
       {
         "id": 12,
         "answer": "maybe",
-        "text": "In una domanda sì o no, L'Appeso non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "L’Appeso si ferma e guarda le cose da un’altra prospettiva. Il suo forse ti consiglia di aspettare e di osservare la domanda in modo diverso prima di agire."
       },
       {
         "id": 13,
         "answer": "no",
-        "text": "In una domanda sì o no, La Morte tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "La Morte rappresenta una fine che fa spazio al nuovo. Come no, ti dice: così non si può andare avanti, lascia andare perché qualcos’altro possa cominciare."
       },
       {
         "id": 14,
         "answer": "yes",
-        "text": "In una domanda sì o no, La Temperanza indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "La Temperanza unisce gli opposti con pazienza. Il suo è un sì tranquillo: può riuscire se trovi la giusta misura e non forzi nulla."
       },
       {
         "id": 15,
         "answer": "no",
-        "text": "In una domanda sì o no, Il Diavolo tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Diavolo mostra dipendenze e schemi che ti tengono legato. Il suo no ti chiede se stai agendo per paura o per desiderio invece che per libera scelta."
       },
       {
         "id": 16,
         "answer": "no",
-        "text": "In una domanda sì o no, La Torre tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "La Torre rappresenta uno sconvolgimento improvviso. Come no, ti mostra che qualcosa poggia su fondamenta instabili: guardalo bene prima di costruirci sopra."
       },
       {
         "id": 17,
         "answer": "yes",
-        "text": "In una domanda sì o no, La Stella indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "La Stella rappresenta speranza e guarigione dopo un periodo difficile. Il suo sì ti incoraggia a fidarti del tuo obiettivo e a seguirlo con fiducia."
       },
       {
         "id": 18,
         "answer": "no",
-        "text": "In una domanda sì o no, La Luna tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "La Luna rappresenta incertezza, paure e illusioni. Come no, ti consiglia di non affrettare nulla finché non vedi più chiaramente ciò che è reale."
       },
       {
         "id": 19,
         "answer": "yes",
-        "text": "In una domanda sì o no, Il Sole indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Sole rappresenta chiarezza, gioia e successo. È uno dei sì più netti dei tarocchi: ciò che hai in mente può venire alla luce."
       },
       {
         "id": 20,
         "answer": "yes",
-        "text": "In una domanda sì o no, Il Giudizio indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Giudizio rappresenta il risveglio e una chiamata interiore. Come sì, ti incoraggia a fare un bilancio e a seguire una decisione che senti da tempo."
       },
       {
         "id": 21,
         "answer": "yes",
-        "text": "In una domanda sì o no, Il Mondo indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Mondo rappresenta il compimento e una conclusione riuscita. Il suo sì mostra che un cerchio può chiudersi e che sei pronto per il prossimo capitolo."
       },
       {
         "id": 22,
         "answer": "yes",
-        "text": "In una domanda sì o no, Asso di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Asso di Bastoni è una scintilla piena di energia. Come sì, rappresenta entusiasmo e un nuovo inizio: sfrutta lo slancio finché c’è."
       },
       {
         "id": 23,
         "answer": "yes",
-        "text": "In una domanda sì o no, Due di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Due di Bastoni guarda lontano e pianifica il passo successivo. Il suo sì vale per i progetti che ti portano oltre il tuo orizzonte abituale."
       },
       {
         "id": 24,
         "answer": "yes",
-        "text": "In una domanda sì o no, Tre di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Tre di Bastoni vede tornare le navi: si mostrano i primi risultati. Il suo sì ti incoraggia a continuare a guardare avanti e a non mollare."
       },
       {
         "id": 25,
         "answer": "yes",
-        "text": "In una domanda sì o no, Quattro di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Quattro di Bastoni rappresenta festa, appartenenza e una casa sicura. Come sì, mostra che può nascere qualcosa di stabile da attendere con gioia."
       },
       {
         "id": 26,
         "answer": "no",
-        "text": "In una domanda sì o no, Cinque di Bastoni tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Cinque di Bastoni mostra litigi e rivalità. Il suo no significa: finché ognuno tira in una direzione diversa nessuno va avanti, quindi chiarisci prima i conflitti."
       },
       {
         "id": 27,
         "answer": "yes",
-        "text": "In una domanda sì o no, Sei di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Sei di Bastoni rappresenta riconoscimento e successo. Il suo sì mostra che il tuo impegno può essere notato: osa farti avanti."
       },
       {
         "id": 28,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Sette di Bastoni non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Sette di Bastoni difende la sua posizione contro le resistenze. Il suo forse dipende da quanto credi nella tua causa e da quanto sei disposto a sostenerla."
       },
       {
         "id": 29,
         "answer": "yes",
-        "text": "In una domanda sì o no, Otto di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Otto di Bastoni rappresenta velocità e sviluppi rapidi. Come sì, ti dice che le cose si stanno muovendo: reagisci in fretta quando si presenta un’occasione."
       },
       {
         "id": 30,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Nove di Bastoni non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Nove di Bastoni è stanco ma non ancora sconfitto. Il suo forse ti chiede se hai abbastanza forza per l’ultimo tratto o se prima ti conviene cercare sostegno."
       },
       {
         "id": 31,
         "answer": "no",
-        "text": "In una domanda sì o no, Dieci di Bastoni tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Dieci di Bastoni porta più di quanto gli faccia bene. Il suo no ti consiglia di non caricarti di altri pesi prima di averne lasciato andare qualcuno."
       },
       {
         "id": 32,
         "answer": "yes",
-        "text": "In una domanda sì o no, Fante di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Fante di Bastoni è curioso e pieno di idee. Il suo sì ti invita a provare qualcosa di nuovo e a imparare dall’esperienza, anche se sei solo all’inizio."
       },
       {
         "id": 33,
         "answer": "yes",
-        "text": "In una domanda sì o no, Cavaliere di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Cavaliere di Bastoni parte di slancio, pieno di passione. Il suo è un sì energico: fai solo attenzione a non perdere la visione d’insieme correndo."
       },
       {
         "id": 34,
         "answer": "yes",
-        "text": "In una domanda sì o no, Regina di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "La Regina di Bastoni irradia sicurezza e calore. Il suo sì ti incoraggia a difendere con coraggio ciò che ti appassiona."
       },
       {
         "id": 35,
         "answer": "yes",
-        "text": "In una domanda sì o no, Re di Bastoni indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Re di Bastoni ha una visione e trascina gli altri con sé. Il suo sì vale quando sei pronto a prendere l’iniziativa e a portarne la responsabilità."
       },
       {
         "id": 36,
         "answer": "yes",
-        "text": "In una domanda sì o no, Asso di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Asso di Coppe è una coppa traboccante di sentimento. Come sì, rappresenta un nuovo inizio in amore, amicizia o creatività: apri il cuore."
       },
       {
         "id": 37,
         "answer": "yes",
-        "text": "In una domanda sì o no, Due di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Due di Coppe mostra due persone che si incontrano alla pari. Il suo sì parla di legame, affetto reciproco e una buona intesa di coppia."
       },
       {
         "id": 38,
         "answer": "yes",
-        "text": "In una domanda sì o no, Tre di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Tre di Coppe celebra l’amicizia e la comunità. Come sì, ti dice che con gli altri tutto diventa più facile e più bello."
       },
       {
         "id": 39,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Quattro di Coppe non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Quattro di Coppe è così assorto nei suoi pensieri da non vedere un’offerta. Il suo forse ti chiede se la cosa ti è davvero indifferente o se semplicemente ora non stai guardando."
       },
       {
         "id": 40,
         "answer": "no",
-        "text": "In una domanda sì o no, Cinque di Coppe tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Cinque di Coppe piange ciò che è perduto. Il suo no riguarda la strada che stai fissando: dietro di te restano due coppe piene, se ti volti."
       },
       {
         "id": 41,
         "answer": "yes",
-        "text": "In una domanda sì o no, Sei di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Sei di Coppe rappresenta ricordi, innocenza e piccole gentilezze. Il suo è un sì dolce, soprattutto per domande su ciò che è familiare e sui legami di un tempo."
       },
       {
         "id": 42,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Sette di Coppe non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Sette di Coppe mostra molte possibilità allettanti, ma non tutte sono reali. Il suo forse ti consiglia di separare i sogni a occhi aperti da ciò che puoi davvero realizzare."
       },
       {
         "id": 43,
         "answer": "no",
-        "text": "In una domanda sì o no, Otto di Coppe tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "L’Otto di Coppe si allontana da ciò che non lo appaga più. Il suo no è un invito ad andare oltre e a cercare ciò che ti corrisponde davvero."
       },
       {
         "id": 44,
         "answer": "yes",
-        "text": "In una domanda sì o no, Nove di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Nove di Coppe è tradizionalmente la carta dei desideri. Il suo sì rappresenta appagamento e la possibilità che un desiderio del cuore si realizzi."
       },
       {
         "id": 45,
         "answer": "yes",
-        "text": "In una domanda sì o no, Dieci di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Dieci di Coppe rappresenta armonia, famiglia e felicità condivisa. Come sì, parla di un legame in cui ti senti al sicuro e a casa."
       },
       {
         "id": 46,
         "answer": "yes",
-        "text": "In una domanda sì o no, Fante di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Fante di Coppe porta un messaggio affettuoso o una sorpresa. Il suo sì ti incoraggia a rispondere con apertura e leggerezza a ciò che ti tocca."
       },
       {
         "id": 47,
         "answer": "yes",
-        "text": "In una domanda sì o no, Cavaliere di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Cavaliere di Coppe arriva con un’offerta che viene dal cuore. Il suo è un sì romantico: segui i tuoi sentimenti, ma tieni d’occhio la realtà."
       },
       {
         "id": 48,
         "answer": "yes",
-        "text": "In una domanda sì o no, Regina di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "La Regina di Coppe sente in profondità e sa ascoltare. Il suo sì vale quando ti fidi del tuo intuito e tratti te stesso e gli altri con compassione."
       },
       {
         "id": 49,
         "answer": "yes",
-        "text": "In una domanda sì o no, Re di Coppe indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Re di Coppe resta calmo anche quando le emozioni sono forti. Come sì, mostra che con equilibrio e generosità puoi attraversare bene la situazione."
       },
       {
         "id": 50,
         "answer": "yes",
-        "text": "In una domanda sì o no, Asso di Spade indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Asso di Spade taglia la nebbia e porta chiarezza. Come sì, rappresenta un’intuizione limpida e il coraggio di dire la verità."
       },
       {
         "id": 51,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Due di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Due di Spade tiene in equilibrio due possibilità con gli occhi bendati. Il suo forse dice: finché non guardi, la decisione resta bloccata."
       },
       {
         "id": 52,
         "answer": "no",
-        "text": "In una domanda sì o no, Tre di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Tre di Spade mostra dolore, delusione e pena. Il suo no ti protegge da una situazione che potrebbe ferirti: prendi sul serio i tuoi sentimenti."
       },
       {
         "id": 53,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Quattro di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Quattro di Spade rappresenta riposo e recupero. Il suo forse significa: non ancora, concediti una pausa prima di decidere."
       },
       {
         "id": 54,
         "answer": "no",
-        "text": "In una domanda sì o no, Cinque di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Cinque di Spade mostra una vittoria che costa più di quanto porti. Il suo no ti chiede se questa lotta valga davvero la pena."
       },
       {
         "id": 55,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Sei di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Sei di Spade mostra una traversata verso acque più calme. Il suo forse significa che le cose possono migliorare se lasci alle spalle il passato e accetti il passaggio."
       },
       {
         "id": 56,
         "answer": "no",
-        "text": "In una domanda sì o no, Sette di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Sette di Spade rappresenta segretezza ed evasività. Come no, ti consiglia di osservare bene se tutte le persone coinvolte sono sincere, te compreso."
       },
       {
         "id": 57,
         "answer": "no",
-        "text": "In una domanda sì o no, Otto di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "L’Otto di Spade si sente prigioniero anche se i legacci sono allentati. Il suo no vale finché resti bloccato nelle tue paure: la via d’uscita è più vicina di quanto pensi."
       },
       {
         "id": 58,
         "answer": "no",
-        "text": "In una domanda sì o no, Nove di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Nove di Spade passa la notte sveglio a rimuginare. Il suo no mostra che ora parlano le preoccupazioni: meglio decidere quando potrai pensare di nuovo con lucidità."
       },
       {
         "id": 59,
         "answer": "no",
-        "text": "In una domanda sì o no, Dieci di Spade tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Dieci di Spade rappresenta un punto finale doloroso. Come no, dice che questa strada è esaurita, ma all’orizzonte sta già sorgendo un nuovo giorno."
       },
       {
         "id": 60,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Fante di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Fante di Spade è vigile, curioso e fa molte domande. Il suo forse ti consiglia di raccogliere informazioni prima di impegnarti."
       },
       {
         "id": 61,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Cavaliere di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Cavaliere di Spade si lancia avanti deciso ma avventato. Il suo forse dipende da quanto agisci con giudizio o vuoi soltanto essere veloce."
       },
       {
         "id": 62,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Regina di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "La Regina di Spade giudica con chiarezza e onestà. Il suo forse ti chiede di esaminare i fatti con lucidità e di non lasciarti guidare dai pii desideri."
       },
       {
         "id": 63,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Re di Spade non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Re di Spade decide con la ragione e con principi saldi. Il suo forse pende verso il sì se le tue motivazioni reggono a un esame obiettivo."
       },
       {
         "id": 64,
         "answer": "yes",
-        "text": "In una domanda sì o no, Asso di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Asso di Denari rappresenta un’opportunità concreta, per esempio nel lavoro o nelle finanze. Il suo sì ti invita a gettare basi solide e a cogliere l’occasione."
       },
       {
         "id": 65,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Due di Denari non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Due di Denari fa il giocoliere con più compiti contemporaneamente. Il suo forse dipende dalla tua capacità di mantenere l’equilibrio senza strafare."
       },
       {
         "id": 66,
         "answer": "yes",
-        "text": "In una domanda sì o no, Tre di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Tre di Denari rappresenta lavoro di squadra e competenza. Come sì, mostra che collaborazione e abilità contribuiscono al successo."
       },
       {
         "id": 67,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Quattro di Denari non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Quattro di Denari tiene stretto ciò che ha. Il suo forse ti chiede se in questo momento la sicurezza conti per te più della possibilità di accogliere qualcosa di nuovo."
       },
       {
         "id": 68,
         "answer": "no",
-        "text": "In una domanda sì o no, Cinque di Denari tende al no: osserva cosa ti frena o ti mette in guardia."
+        "text": "Il Cinque di Denari mostra privazione e la sensazione di essere lasciati fuori al freddo. Il suo no ti ricorda di chiedere aiuto: la finestra illuminata è vicinissima."
       },
       {
         "id": 69,
         "answer": "yes",
-        "text": "In una domanda sì o no, Sei di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Sei di Denari rappresenta il dare e il ricevere in equilibrio. Il suo sì vale soprattutto quando il sostegno circola in modo equo e nessuno resta a mani vuote."
       },
       {
         "id": 70,
         "answer": "maybe",
-        "text": "In una domanda sì o no, Sette di Denari non dà un segnale chiaro: la risposta dipende dal tuo prossimo passo."
+        "text": "Il Sette di Denari osserva ciò che è cresciuto e attende il raccolto. Il suo forse dice che serve ancora pazienza prima di vedere il risultato."
       },
       {
         "id": 71,
         "answer": "yes",
-        "text": "In una domanda sì o no, Otto di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "L’Otto di Denari lavora con cura sulle proprie capacità. Come sì, mostra che impegno ed esercizio possono dare frutti: continua così."
       },
       {
         "id": 72,
         "answer": "yes",
-        "text": "In una domanda sì o no, Nove di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Nove di Denari si gode ciò che ha costruito da sé. Il suo sì parla di indipendenza e della gioia per il proprio successo."
       },
       {
         "id": 73,
         "answer": "yes",
-        "text": "In una domanda sì o no, Dieci di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Dieci di Denari rappresenta benessere duraturo e il sostegno della famiglia. Come sì, parla di progetti che creano sicurezza nel lungo periodo."
       },
       {
         "id": 74,
         "answer": "yes",
-        "text": "In una domanda sì o no, Fante di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Fante di Denari impara con costanza e con i piedi per terra. Il suo sì ti incoraggia ad affrontare un progetto passo dopo passo e con senso pratico."
       },
       {
         "id": 75,
         "answer": "yes",
-        "text": "In una domanda sì o no, Cavaliere di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Cavaliere di Denari avanza lentamente ma in modo affidabile. Il suo sì non arriva da un giorno all’altro: con pazienza e perseveranza puoi raggiungere la tua meta."
       },
       {
         "id": 76,
         "answer": "yes",
-        "text": "In una domanda sì o no, Regina di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "La Regina di Denari si prende cura di sé e degli altri con calore e concretezza. Il suo sì vale per tutto ciò che ti dà protezione e una buona base."
       },
       {
         "id": 77,
         "answer": "yes",
-        "text": "In una domanda sì o no, Re di Denari indica sì: l'energia della carta sostiene il tuo intento."
+        "text": "Il Re di Denari rappresenta stabilità, esperienza e successo materiale. Come sì, mostra che un approccio ponderato e affidabile può dare i suoi frutti."
       }
     ],
     "table": {
@@ -1929,6 +1929,244 @@
           "answer": "Sì, ti bastano il giorno e il mese del suo compleanno. Il calcolo è uguale per tutti e gratuito; non salviamo nessun dato inserito."
         }
       ]
+    },
+    "reflection": {
+      "labels": {
+        "path": "Il tuo calcolo passo per passo",
+        "questions": "Domande per il tuo anno",
+        "example": "Come lavorare con la carta"
+      },
+      "cards": [
+        {
+          "id": 0,
+          "questions": [
+            "In quale ambito vorresti provare qualcosa di nuovo quest’anno, senza sapere tutto in anticipo?",
+            "Quale timore ti ha impedito finora di cominciare e basta?",
+            "Che cosa faresti se ti permettessi di sbagliare?"
+          ],
+          "example": "Scegli per ogni trimestre una cosa che non hai mai fatto: un corso, una gita da solo, un nuovo hobby. Dopo, annota in poche righe che cosa hai scoperto di te."
+        },
+        {
+          "id": 1,
+          "questions": [
+            "Quale capacità usi poco, anche se ti viene facile?",
+            "Quale progetto rimandi pur avendo già quello che serve?",
+            "Qual è un primo passo concreto che potresti fare questa settimana?"
+          ],
+          "example": "Scrivi un progetto che hai in mente da tempo ed elenca sotto tutto ciò che hai già per realizzarlo. Poi fissa nel calendario una data precisa per il primo passo."
+        },
+        {
+          "id": 2,
+          "questions": [
+            "Quando il tuo istinto ti ha guidato bene l’ultima volta?",
+            "Dove ti serve più silenzio per sentire che cosa vuoi davvero?",
+            "Quale domanda puoi lasciare aperta quest’anno, invece di rispondere subito?"
+          ],
+          "example": "Prima delle decisioni importanti fermati un giorno e scrivi la tua prima sensazione, prima di raccogliere argomenti. A fine anno guarda quante volte ti ha consigliato bene."
+        },
+        {
+          "id": 3,
+          "questions": [
+            "Che cosa vorresti far crescere quest’anno: in te, in una relazione o nella tua casa?",
+            "Quanto ti prendi cura di te mentre ci sei per gli altri?",
+            "Dove puoi concederti di goderti di più le cose, invece di pensare solo a fare?"
+          ],
+          "example": "A inizio anno pianta qualcosa, un vaso di erbe aromatiche o un’aiuola, oppure avvia un progetto creativo e dedicagli cura con regolarità. Mentre lo fai, chiediti che cosa nella tua vita ha bisogno di attenzione in questo momento."
+        },
+        {
+          "id": 4,
+          "questions": [
+            "Quale ambito della tua vita ha bisogno di più struttura quest’anno?",
+            "Di che cosa sei pronto ad assumerti la responsabilità?",
+            "Dove vorresti mettere confini più chiari?"
+          ],
+          "example": "Per un obiettivo che ti sta a cuore, stabilisci un piano semplice con tre tappe e segnale sul calendario. Ogni mese prenditi dieci minuti per verificare a che punto sei."
+        },
+        {
+          "id": 5,
+          "questions": [
+            "Quali valori vorresti vivere in modo più consapevole quest’anno?",
+            "Da chi vorresti imparare, e a chi potresti insegnare qualcosa?",
+            "Quale regola o abitudine ti aiuta davvero, e quale hai semplicemente ereditato dagli altri?"
+          ],
+          "example": "Scegli un argomento da approfondire quest’anno e trova un corso, un libro o una persona da cui imparare. Più avanti trasmetti ciò che hai imparato a qualcun altro."
+        },
+        {
+          "id": 6,
+          "questions": [
+            "Quale decisione ti aspetta, che vorresti sostenere con tutto il cuore?",
+            "Quali relazioni ti fanno bene e quali ti tolgono energia?",
+            "Dove le tue scelte non corrispondono ancora ai tuoi valori?"
+          ],
+          "example": "Quando devi scegliere, scrivi accanto a ogni possibilità quale dei tuoi valori rafforza. Riserva inoltre ogni mese del tempo a una persona importante per te."
+        },
+        {
+          "id": 7,
+          "questions": [
+            "Quale obiettivo vorresti raggiungere entro la fine dell’anno?",
+            "Quali forze dentro di te tirano in direzioni diverse?",
+            "Che cosa ti aiuta a mantenere la rotta quando il vento è contrario?"
+          ],
+          "example": "Formula un obiettivo chiaro per l’anno e scrivilo su un foglietto da appendere dove lo vedi spesso. Ogni domenica annota un passo che ti avvicinerà alla meta nella settimana successiva."
+        },
+        {
+          "id": 8,
+          "questions": [
+            "In quale situazione vorresti reagire con più calma e pazienza quest’anno?",
+            "Dove potresti essere più gentile con te stesso?",
+            "Quale coraggio hai dentro di te che gli altri forse non vedono ancora?"
+          ],
+          "example": "Quando qualcosa ti irrita, fai tre respiri profondi prima di rispondere e la sera annota com’è andata la conversazione. Dopo qualche settimana vedrai quanta forza c’è nella calma."
+        },
+        {
+          "id": 9,
+          "questions": [
+            "Che cosa conta davvero per te quando spegni il rumore della vita quotidiana?",
+            "Quanto tempo da solo ti serve per pensare con lucidità?",
+            "Quale risposta cerchi da tempo negli altri, che forse si trova in te?"
+          ],
+          "example": "Una volta al mese tieniti libera mezza giornata senza telefono né impegni: per una passeggiata, per il tuo diario o semplicemente per il silenzio. Dopo, scrivi i pensieri che sono emersi."
+        },
+        {
+          "id": 10,
+          "questions": [
+            "Quale cambiamento si sta annunciando, e come vorresti accoglierlo?",
+            "Che cosa è nelle tue mani, e che cosa puoi lasciar andare?",
+            "Quale opportunità potrebbe aprirsi se resti flessibile?"
+          ],
+          "example": "A inizio anno scrivi quali ambiti della tua vita stanno cambiando. Quando si apre inaspettatamente una porta, chiediti con consapevolezza se vuoi attraversarla e annota la tua decisione."
+        },
+        {
+          "id": 11,
+          "questions": [
+            "Dove vorresti essere più sincero con te stesso e con gli altri quest’anno?",
+            "Quale questione in sospeso vorresti chiarire in modo equo?",
+            "Quali conseguenze delle tue azioni vorresti notare con più consapevolezza?"
+          ],
+          "example": "Prima di una decisione importante scrivi uno accanto all’altro i motivi a favore e quelli contro, e chiediti se il risultato è equo per tutte le persone coinvolte. Nel corso dell’anno chiarisci una questione che rimandi da molto tempo."
+        },
+        {
+          "id": 12,
+          "questions": [
+            "Dove ti senti bloccato in questo momento, e che cosa cambierebbe se lo guardassi in un altro modo?",
+            "Che cosa puoi lasciar andare, anche se vorresti controllarlo?",
+            "Per che cosa vale la pena fermarsi?"
+          ],
+          "example": "Quando ti senti bloccato, descrivi la situazione dal punto di vista di un’altra persona: un’amica, un collega o te stesso fra qualche anno. Spesso il nuovo sguardo rivela una strada che ti era sfuggita."
+        },
+        {
+          "id": 13,
+          "questions": [
+            "Che cosa può finire quest’anno, per lasciare spazio al nuovo?",
+            "A che cosa ti aggrappi anche se non ti fa più bene?",
+            "Come vorresti vivere un congedo in modo consapevole?"
+          ],
+          "example": "A inizio anno fai un elenco di abitudini, oggetti o impegni di cui non hai più bisogno e ogni mese lasciane andare uno. Annota che cosa prende il suo posto."
+        },
+        {
+          "id": 14,
+          "questions": [
+            "Dove ti manca la giusta misura in questo momento: c’è troppo o troppo poco?",
+            "Quali opposti della tua vita vorresti conciliare meglio?",
+            "Che cosa ti riesce quando non forzi nulla?"
+          ],
+          "example": "Scegli un ambito in cui sei fuori equilibrio, come lavoro e riposo, e cambialo a piccoli passi, per esempio concedendoti ogni settimana mezz’ora di pausa in più. Osserva come questo influisce sul tuo umore."
+        },
+        {
+          "id": 15,
+          "questions": [
+            "Quale abitudine o dipendenza ti trattiene più di quanto vorresti?",
+            "Dove dici sì quando in realtà vorresti dire no?",
+            "Che cosa cambierebbe se ti concedessi più libertà?"
+          ],
+          "example": "Scegli un’abitudine che ti dà fastidio, come scorrere lo schermo senza fine, e osserva per una settimana quando si presenta. Poi, in quei momenti, sostituiscila con qualcosa che ti fa davvero bene."
+        },
+        {
+          "id": 16,
+          "questions": [
+            "Che cosa nella tua vita poggia su fondamenta instabili?",
+            "Quale verità senti già, anche se non l’hai ancora detta ad alta voce?",
+            "Che cosa vorresti ricostruire, in modo nuovo e più autentico, dopo uno sconvolgimento?"
+          ],
+          "example": "Quando succede qualcosa di inatteso, scrivi prima che cosa ha portato alla luce, poi cerca le soluzioni. Chiediti infine che cosa vorresti ricominciare su questa base più sincera."
+        },
+        {
+          "id": 17,
+          "questions": [
+            "In che cosa speri quest’anno, sinceramente?",
+            "Che cosa ti aiuta a ritrovare fiducia dopo un periodo difficile?",
+            "Quale obiettivo potrebbe farti da stella polare?"
+          ],
+          "example": "A inizio anno scriviti una lettera su ciò che speri per i prossimi mesi e rileggila in estate e a fine anno. Nel frattempo concediti con regolarità qualcosa che ti restituisce energia, come del tempo nella natura."
+        },
+        {
+          "id": 18,
+          "questions": [
+            "Quali paure influenzano le tue decisioni in questo periodo?",
+            "Che cosa intuisci senza riuscire ancora a dargli un nome?",
+            "Come puoi convivere con l’incertezza senza agire d’impulso?"
+          ],
+          "example": "Tieni un diario dei sogni o degli stati d’animo e ogni mattina dedica qualche minuto ad annotare ciò che ti occupa la mente. Quando qualcosa ti inquieta, parlane con una persona di fiducia prima di decidere."
+        },
+        {
+          "id": 19,
+          "questions": [
+            "Che cosa ti dà vera gioia, e come puoi portarne di più nel tuo anno?",
+            "Per che cosa vorresti farti notare quest’anno?",
+            "Con chi vorresti condividere il tuo successo e il tuo calore?"
+          ],
+          "example": "Fai un elenco di piccole cose che ti rendono felice e programmane almeno una ogni settimana. Festeggia inoltre ogni successo, anche i piccoli, con le persone a cui tieni."
+        },
+        {
+          "id": 20,
+          "questions": [
+            "Quale chiamata interiore vorresti seguire quest’anno?",
+            "Che cosa hai imparato negli ultimi anni che ora puoi mettere in pratica?",
+            "Quale vecchia storia su di te puoi lasciarti alle spalle?"
+          ],
+          "example": "A inizio anno fai un bilancio: scrivi che cosa ti ha segnato negli ultimi anni e che cosa ne porti con te. Poi scegli una decisione che rimandi da tempo e prendila entro metà anno."
+        },
+        {
+          "id": 21,
+          "questions": [
+            "Quale capitolo vorresti chiudere quest’anno?",
+            "Su che cosa puoi guardare indietro con orgoglio?",
+            "Che cosa vorresti cominciare dopo, quando questo cerchio si chiude?"
+          ],
+          "example": "Porta a termine un progetto che è quasi finito da molto tempo e festeggia la sua conclusione in modo consapevole. Dopo, scrivi quanta strada hai fatto da quando è cominciato."
+        }
+      ],
+      "method": {
+        "title": "Il nostro metodo di calcolo e la numerazione delle carte",
+        "ours": [
+          "Sommiamo il giorno e il mese del tuo compleanno al numero completo dell’anno che scegli. Poi sommiamo le cifre del totale, più volte, finché il numero è 22 o inferiore. L’anno di nascita non entra nel calcolo, e il 29 febbraio vale 29 + 2 in ogni anno.",
+          "Il risultato è il numero della carta nei tarocchi Rider-Waite-Smith: la Forza è l’VIII, la Giustizia l’XI. Il 22 corrisponde al Matto, che nel mazzo porta il numero 0. Così il risultato è sempre uno dei 22 Arcani Maggiori."
+        ],
+        "differTitle": "Perché altri calcolatori possono dare una carta diversa",
+        "differ": [
+          {
+            "title": "Cifre invece di numeri",
+            "text": "Alcuni calcolatori scompongono prima data e anno in singole cifre. Per il 14 marzo 2027 noi calcoliamo 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 (La Ruota della Fortuna), mentre la semplice somma delle cifre dà 1 + 4 + 3 + 2 + 0 + 2 + 7 = 19 (Il Sole)."
+          },
+          {
+            "title": "Altre regole di riduzione",
+            "text": "Alcuni continuano a ridurre finché resta una sola cifra da 1 a 9, sottraggono 22 dai totali grandi invece di sommarne le cifre, oppure non considerano il 22 come il Matto."
+          },
+          {
+            "title": "Un’altra numerazione",
+            "text": "Nei Tarocchi di Marsiglia e nei Tarocchi Thoth la Giustizia è l’VIII e la Forza l’XI (nel mazzo Thoth si chiamano Aggiustamento e Lussuria). Chi calcola con questi numeri, con l’8 e l’11 arriva all’altra carta."
+          },
+          {
+            "title": "Un altro anno, un altro inizio",
+            "text": "Chi aggiunge l’anno di nascita ottiene la carta di nascita, non la carta dell’anno. E alcuni fanno iniziare la carta dell’anno solo dal compleanno, quindi fino ad allora vale ancora quella dell’anno precedente. Noi calcoliamo con esattamente l’anno che scegli."
+          },
+          {
+            "title": "La carta dell’anno per tutti",
+            "text": "Alcuni siti sommano solo le cifre dell’anno. Quella carta è uguale per tutti; te la mostriamo anche noi, come «carta dell’anno»."
+          }
+        ],
+        "note": "Nessuna di queste varianti è più corretta delle altre. Conta restare fedele a un solo metodo, così potrai confrontare le tue carte dell’anno nel tempo."
+      }
     }
   },
   "quickDraw": {

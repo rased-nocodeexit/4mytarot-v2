@@ -4,7 +4,7 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import { ArrowRight, Check, HelpCircle, RefreshCcw, Sparkles, X, type LucideIcon } from 'lucide-react'
-import { TAROT_YES_NO, YES_NO_LABELS, yesNoExplanation, type YesNo } from '@core/data/tarotYesNo'
+import { TAROT_YES_NO, YES_NO_LABELS, type YesNo } from '@core/data/tarotYesNo'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
@@ -36,11 +36,14 @@ export function YesNoTool({
   locale,
   names,
   lexicon,
+  reasons,
   copy,
 }: {
   locale: Locale
   names: string[]
   lexicon: (string | null)[]
+  /** Why each card stands for its answer, in the page language (index = card id, @core/data/yesNoReasons). */
+  reasons: readonly string[]
   copy: { questionPlaceholder: string; draw: string; again: string; yourCard: string }
 }) {
   const [cardId, setCardId] = useState<number | null>(null)
@@ -84,7 +87,7 @@ export function YesNoTool({
           </div>
           <h2 className="mt-7 hyphens-auto text-[1.9rem] font-[450] leading-tight tracking-[-0.02em] text-ink sm:text-[2.2rem]">{name}</h2>
           {question ? <p className="mt-2 font-serif text-lg italic leading-snug text-ink-muted">„{question}“</p> : null}
-          <p className="mt-3 leading-relaxed text-ink">{yesNoExplanation(locale, name, answer)}</p>
+          <p className="mt-3 leading-relaxed text-ink">{reasons[cardId]}</p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3 md:justify-start">
             {path ? (
               <Link href={path} className={buttonClass('secondary', 'md', 'group h-auto min-h-11 py-2.5 text-center leading-snug')}>

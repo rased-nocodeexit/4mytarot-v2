@@ -3,7 +3,9 @@ import { BIRTH_CARD_COPY } from '@core/data/birthCardContent'
 import { LOVE_TAROT_COPY } from '@core/data/loveTarotContent'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { YEAR_CARD_COPY } from '@core/data/yearCardContent'
+import { YEAR_CARD_REFLECTION } from '@core/data/yearCardReflection'
 import { YES_NO_COPY } from '@core/data/yesNoContent'
+import { yesNoReason } from '@core/data/yesNoReasons'
 import { birthCards } from '@core/utils/birthCard'
 import { yearCard } from '@core/utils/yearCard'
 import { QUICK_DRAW_COPY } from '@/features/reading/quickDrawCopy'
@@ -31,7 +33,7 @@ describe('app tools bundle', () => {
     for (const card of tools.love.cards) expect(card.texts.length, `love ${card.id}`).toBeGreaterThan(0)
     for (const card of tools.yesNo.cards) {
       expect(['yes', 'no', 'maybe']).toContain(card.answer)
-      expect(card.text).toContain(tools.names[card.id])
+      expect(card.text).toBe(forApp(lang, yesNoReason(lang, card.id)))
     }
     const empty = strings(tools).filter(([, s]) => !s.trim())
     expect(empty, empty.map(([p]) => p).join(', ')).toEqual([])
@@ -113,6 +115,17 @@ describe('app tools bundle, milestone 5 (the rest of the tool pages)', () => {
     expect(tools.yearCard.list.sums).toContain('{sums}')
     expect(tools.yearCard.faq.items.some((f) => f.answer.includes('{year}'))).toBe(true)
     expect(tools.quickDraw).toEqual(forAppDeep(lang, QUICK_DRAW_COPY[lang]))
+  }, 60_000)
+
+  it.each(LOCALES)('carries the year card questions, examples and method section in %s, placeholders filled', async (lang) => {
+    const { reflection } = (await buildAppTools(lang, 2026)).yearCard
+    expect(reflection.cards.map((c) => c.id)).toEqual(Array.from({ length: 22 }, (_, i) => i))
+    for (const card of reflection.cards) expect(card.questions.length, `card ${card.id}`).toBeGreaterThanOrEqual(2)
+    expect(reflection.method.differ).toHaveLength(YEAR_CARD_REFLECTION[lang].method.differ.length)
+    expect(strings(reflection).filter(([, s]) => /\{\w+\}/.test(s))).toEqual([])
+    // The worked example: 14 March 2027 → 10 with our method, 19 with the plain digit sum.
+    expect(reflection.method.differ[0].text).toContain('14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10')
+    expect(reflection.method.differ[0].text).toContain('1 + 4 + 3 + 2 + 0 + 2 + 7 = 19')
   }, 60_000)
 
   it('lists every birth-card number 2–22 with its cards, as the page table does', async () => {

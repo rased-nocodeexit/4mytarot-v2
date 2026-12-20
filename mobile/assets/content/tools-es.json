@@ -1,5 +1,5 @@
 {
-  "version": "3455aa971ea5cfb0",
+  "version": "a27d59eeec0dba7f",
   "schema": 1,
   "lang": "es",
   "names": [
@@ -103,392 +103,392 @@
       {
         "id": 0,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, El Loco significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Loco representa el comienzo de un camino y la confianza en lo desconocido. Su sí te anima a dar el primer paso, aunque todavía no veas todo el recorrido."
       },
       {
         "id": 1,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, El Mago significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Mago tiene todas sus herramientas sobre la mesa. Su sí te dice que ya cuentas con lo que necesitas: ahora se trata de ponerlo en práctica."
       },
       {
         "id": 2,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, La Sacerdotisa no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "La Sacerdotisa guarda lo que aún permanece oculto. Su quizás te pide que escuches tu intuición y no decidas antes de saber más."
       },
       {
         "id": 3,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, La Emperatriz significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Emperatriz representa el crecimiento, la abundancia y el cuidado. Como sí, te muestra que algo puede florecer si le dedicas tiempo y atención."
       },
       {
         "id": 4,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, El Emperador significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Emperador representa la estructura y las decisiones claras. Su sí vale cuando asumes la responsabilidad y tienes un plan sólido."
       },
       {
         "id": 5,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, El Hierofante no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Hierofante representa la tradición, las normas y el buen consejo. Su quizás significa: comprueba si tu propósito encaja con tus valores y pide consejo a alguien de confianza."
       },
       {
         "id": 6,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Los Enamorados significa sí: la energía de la carta apoya tu propósito."
+        "text": "Los Enamorados representan una elección hecha desde el corazón. Su sí vale cuando te comprometes de lleno con algo que va con tus valores."
       },
       {
         "id": 7,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, El Carro significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Carro representa la fuerza de voluntad y el avance. Como sí, te anima a tomar las riendas y dirigirte con decisión hacia tu meta."
       },
       {
         "id": 8,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, La Fuerza significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Fuerza muestra un poder que nace de la paciencia y la compasión. Su sí te dice que puedes con la situación si mantienes la calma y la constancia."
       },
       {
         "id": 9,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, El Ermitaño no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Ermitaño se retira para encontrar claridad. Su quizás te invita a reflexionar con calma antes de quedarte con una respuesta."
       },
       {
         "id": 10,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, La Rueda de la Fortuna significa sí: la energía de la carta apoya tu propósito."
+        "text": "Esta carta representa el cambio. Como sí simbólico, te invita a buscar una posibilidad que se está abriendo ahora."
       },
       {
         "id": 11,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, La Justicia no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "La Justicia sopesa y muestra la relación entre causa y efecto. Su quizás significa que la respuesta depende de que actúes con justicia y honestidad y conozcas todos los hechos."
       },
       {
         "id": 12,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, El Colgado no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Colgado se detiene y mira las cosas desde otro ángulo. Su quizás te aconseja esperar y plantearte la pregunta de otra manera antes de actuar."
       },
       {
         "id": 13,
         "answer": "no",
-        "text": "En una pregunta de sí o no, La Muerte tiende al no: observa qué te frena o te advierte."
+        "text": "La Muerte representa un final que deja espacio a lo nuevo. Como no, te dice que las cosas no pueden seguir como estaban: suelta para que pueda empezar algo distinto."
       },
       {
         "id": 14,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, La Templanza significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Templanza une los opuestos con paciencia. Su sí es tranquilo: puede salir bien si encuentras la medida justa y no fuerzas nada."
       },
       {
         "id": 15,
         "answer": "no",
-        "text": "En una pregunta de sí o no, El Diablo tiende al no: observa qué te frena o te advierte."
+        "text": "El Diablo muestra dependencias y patrones que te atan. Su no te pregunta si estás actuando por miedo o por deseo en lugar de por libre elección."
       },
       {
         "id": 16,
         "answer": "no",
-        "text": "En una pregunta de sí o no, La Torre tiende al no: observa qué te frena o te advierte."
+        "text": "La Torre representa una sacudida repentina. Como no, señala que algo se apoya en cimientos inestables: míralo con atención antes de construir sobre ello."
       },
       {
         "id": 17,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, La Estrella significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Estrella representa la esperanza y la sanación tras una época difícil. Su sí te anima a confiar en tu meta y a seguirla con optimismo."
       },
       {
         "id": 18,
         "answer": "no",
-        "text": "En una pregunta de sí o no, La Luna tiende al no: observa qué te frena o te advierte."
+        "text": "La Luna representa la incertidumbre, los miedos y los espejismos. Como no, te aconseja no precipitarte hasta que veas con más claridad qué es real."
       },
       {
         "id": 19,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, El Sol significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Sol representa la claridad, la alegría y el éxito. Su sí es uno de los más claros del tarot: lo que tienes en mente puede salir a la luz."
       },
       {
         "id": 20,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, El Juicio significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Juicio representa el despertar y una llamada interior. Como sí, te anima a hacer balance y a seguir una decisión que sientes desde hace tiempo."
       },
       {
         "id": 21,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, El Mundo significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Mundo representa la culminación y un cierre logrado. Su sí muestra que un ciclo puede completarse y que estás preparado para el siguiente capítulo."
       },
       {
         "id": 22,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, As de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El As de Bastos es una chispa llena de energía. Como sí, representa el entusiasmo y un comienzo fresco: aprovecha el impulso mientras dure."
       },
       {
         "id": 23,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Dos de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Dos de Bastos mira a lo lejos y planea el siguiente paso. Su sí vale para proyectos que te llevan más allá de tu horizonte habitual."
       },
       {
         "id": 24,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Tres de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Tres de Bastos ve regresar los barcos: aparecen los primeros resultados. Su sí te anima a seguir mirando hacia delante y a perseverar."
       },
       {
         "id": 25,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Cuatro de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Cuatro de Bastos representa la celebración, la pertenencia y un hogar seguro. Como sí, muestra que puede surgir algo estable que te haga ilusión."
       },
       {
         "id": 26,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Cinco de Bastos tiende al no: observa qué te frena o te advierte."
+        "text": "El Cinco de Bastos muestra discusiones y rivalidad. Su no quiere decir que, mientras cada cual tire en una dirección, nadie avanza: resuelve primero los conflictos."
       },
       {
         "id": 27,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Seis de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Seis de Bastos representa el reconocimiento y el éxito. Su sí muestra que tu esfuerzo puede verse: atrévete a dar un paso al frente."
       },
       {
         "id": 28,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Siete de Bastos no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Siete de Bastos defiende su posición frente a la resistencia. Su quizás depende de lo convencido que estés de tu causa y de si quieres defenderla."
       },
       {
         "id": 29,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Ocho de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Ocho de Bastos representa la rapidez y los avances veloces. Como sí, dice que las cosas se ponen en marcha: reacciona pronto cuando surja una oportunidad."
       },
       {
         "id": 30,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Nueve de Bastos no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Nueve de Bastos está agotado, pero no vencido. Su quizás te pregunta si te quedan fuerzas para el último tramo o si conviene buscar apoyo primero."
       },
       {
         "id": 31,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Diez de Bastos tiende al no: observa qué te frena o te advierte."
+        "text": "El Diez de Bastos carga con más de lo que le conviene. Su no te aconseja no asumir otra carga antes de haber soltado alguna."
       },
       {
         "id": 32,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Sota de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Sota de Bastos es curiosa y está llena de ideas. Su sí te invita a probar algo nuevo y aprender de ello, aunque estés empezando."
       },
       {
         "id": 33,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Caballero de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Caballero de Bastos se lanza lleno de pasión. Su sí es enérgico: solo procura no perder la visión de conjunto con tanta prisa."
       },
       {
         "id": 34,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Reina de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Reina de Bastos irradia seguridad en sí misma y calidez. Su sí te anima a defender con valentía aquello que te entusiasma."
       },
       {
         "id": 35,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Rey de Bastos significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Rey de Bastos tiene una visión y arrastra a los demás con ella. Su sí vale cuando estás dispuesto a tomar la iniciativa y asumir la responsabilidad."
       },
       {
         "id": 36,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, As de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El As de Copas es una copa que rebosa de sentimiento. Como sí, representa un nuevo comienzo en el amor, la amistad o la creatividad: ábrele tu corazón."
       },
       {
         "id": 37,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Dos de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Dos de Copas muestra a dos personas que se encuentran de igual a igual. Su sí habla de conexión, cariño mutuo y una buena relación de pareja."
       },
       {
         "id": 38,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Tres de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Tres de Copas celebra la amistad y la comunidad. Como sí, te dice que todo resulta más fácil y alegre cuando lo compartes con otros."
       },
       {
         "id": 39,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Cuatro de Copas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Cuatro de Copas está tan absorto en sus pensamientos que no ve una oferta. Su quizás te pregunta si de verdad te da igual o si simplemente no estás mirando."
       },
       {
         "id": 40,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Cinco de Copas tiende al no: observa qué te frena o te advierte."
+        "text": "El Cinco de Copas llora lo que se ha perdido. Su no se refiere al camino que miras fijamente: detrás de ti quedan aún dos copas llenas si te das la vuelta."
       },
       {
         "id": 41,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Seis de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Seis de Copas representa los recuerdos, la inocencia y los pequeños gestos de cariño. Su sí es suave y vale sobre todo para preguntas sobre lo conocido y los viejos lazos."
       },
       {
         "id": 42,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Siete de Copas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Siete de Copas muestra muchas opciones tentadoras, pero no todas son reales. Su quizás te aconseja separar las ilusiones de lo que de verdad puedes llevar a cabo."
       },
       {
         "id": 43,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Ocho de Copas tiende al no: observa qué te frena o te advierte."
+        "text": "El Ocho de Copas se aleja de algo que ya no le llena. Su no es una invitación a seguir adelante y buscar lo que de verdad va contigo."
       },
       {
         "id": 44,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Nueve de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Nueve de Copas se conoce tradicionalmente como la carta de los deseos. Su sí representa la satisfacción y la posibilidad de que se cumpla un deseo del corazón."
       },
       {
         "id": 45,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Diez de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Diez de Copas representa la armonía, la familia y la felicidad compartida. Como sí, habla de un vínculo en el que te sientes a salvo y como en casa."
       },
       {
         "id": 46,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Sota de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Sota de Copas trae un mensaje emotivo o una sorpresa. Su sí te anima a responder con apertura y espíritu de juego a lo que te conmueve."
       },
       {
         "id": 47,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Caballero de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Caballero de Copas llega con una propuesta del corazón. Su sí es romántico: sigue lo que sientes sin perder de vista la realidad."
       },
       {
         "id": 48,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Reina de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Reina de Copas siente con profundidad y sabe escuchar. Su sí vale cuando confías en tu intuición y te tratas a ti y a los demás con compasión."
       },
       {
         "id": 49,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Rey de Copas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Rey de Copas mantiene la calma incluso cuando las emociones están a flor de piel. Como sí, muestra que con equilibrio y generosidad puedes salir bien de la situación."
       },
       {
         "id": 50,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, As de Espadas significa sí: la energía de la carta apoya tu propósito."
+        "text": "El As de Espadas corta la niebla y trae claridad. Como sí, representa una comprensión nítida y el valor de decir la verdad."
       },
       {
         "id": 51,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Dos de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Dos de Espadas mantiene dos opciones en equilibrio con los ojos vendados. Su quizás dice que, mientras no mires, la decisión seguirá bloqueada."
       },
       {
         "id": 52,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Tres de Espadas tiende al no: observa qué te frena o te advierte."
+        "text": "El Tres de Espadas muestra dolor, decepción y pena. Su no te protege de una situación que podría herirte: toma en serio lo que sientes."
       },
       {
         "id": 53,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Cuatro de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Cuatro de Espadas representa el descanso y la recuperación. Su quizás significa «todavía no»: date una pausa antes de decidir."
       },
       {
         "id": 54,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Cinco de Espadas tiende al no: observa qué te frena o te advierte."
+        "text": "El Cinco de Espadas muestra una victoria que cuesta más de lo que aporta. Su no te pregunta si de verdad te merece la pena la pelea."
       },
       {
         "id": 55,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Seis de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Seis de Espadas muestra una travesía hacia aguas más tranquilas. Su quizás significa que las cosas pueden mejorar si dejas atrás lo viejo y aceptas la transición."
       },
       {
         "id": 56,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Siete de Espadas tiende al no: observa qué te frena o te advierte."
+        "text": "El Siete de Espadas representa el secreto y la evasión. Como no, te aconseja observar bien si todas las personas implicadas son sinceras, tú incluido."
       },
       {
         "id": 57,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Ocho de Espadas tiende al no: observa qué te frena o te advierte."
+        "text": "El Ocho de Espadas se siente atrapado aunque las ataduras están flojas. Su no vale mientras sigas atascado en tus miedos: la salida está más cerca de lo que crees."
       },
       {
         "id": 58,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Nueve de Espadas tiende al no: observa qué te frena o te advierte."
+        "text": "El Nueve de Espadas pasa la noche en vela, dándole vueltas a todo. Su no muestra que ahora hablan tus preocupaciones: mejor decide cuando vuelvas a pensar con claridad."
       },
       {
         "id": 59,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Diez de Espadas tiende al no: observa qué te frena o te advierte."
+        "text": "El Diez de Espadas representa un punto final doloroso. Como no, dice que este camino se ha agotado, aunque en el horizonte ya empieza a amanecer."
       },
       {
         "id": 60,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Sota de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "La Sota de Espadas está alerta, es curiosa y hace muchas preguntas. Su quizás te aconseja reunir información antes de comprometerte."
       },
       {
         "id": 61,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Caballero de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Caballero de Espadas avanza decidido, pero con precipitación. Su quizás depende de si actúas con cuidado o solo quieres ir rápido."
       },
       {
         "id": 62,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Reina de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "La Reina de Espadas juzga con claridad y franqueza. Su quizás te pide que revises los hechos con serenidad y no te dejes llevar por las ilusiones."
       },
       {
         "id": 63,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Rey de Espadas no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Rey de Espadas decide con la razón y con principios firmes. Su quizás se inclina hacia el sí si tus motivos resisten un examen objetivo."
       },
       {
         "id": 64,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, As de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El As de Oros representa una oportunidad tangible, por ejemplo en el trabajo o en lo económico. Su sí te invita a poner una base sólida y aprovechar la ocasión."
       },
       {
         "id": 65,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Dos de Oros no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Dos de Oros hace malabares con varias tareas a la vez. Su quizás depende de si puedes mantener el equilibrio sin exigirte demasiado."
       },
       {
         "id": 66,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Tres de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Tres de Oros representa el trabajo en equipo y el oficio bien hecho. Como sí, muestra que la colaboración y la habilidad contribuyen al éxito."
       },
       {
         "id": 67,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Cuatro de Oros no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Cuatro de Oros se aferra a lo que tiene. Su quizás te pregunta si ahora te importa más la seguridad que la posibilidad de dejar entrar algo nuevo."
       },
       {
         "id": 68,
         "answer": "no",
-        "text": "En una pregunta de sí o no, Cinco de Oros tiende al no: observa qué te frena o te advierte."
+        "text": "El Cinco de Oros muestra escasez y la sensación de quedarse fuera. Su no te recuerda que pidas ayuda: la ventana iluminada está muy cerca."
       },
       {
         "id": 69,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Seis de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Seis de Oros representa el equilibrio entre dar y recibir. Su sí vale sobre todo cuando el apoyo fluye de forma justa y nadie sale perdiendo."
       },
       {
         "id": 70,
         "answer": "maybe",
-        "text": "En una pregunta de sí o no, Siete de Oros no da una señal clara: la respuesta depende de tu próximo paso."
+        "text": "El Siete de Oros contempla lo que ha crecido y espera la cosecha. Su quizás dice que hace falta más paciencia antes de ver el resultado."
       },
       {
         "id": 71,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Ocho de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Ocho de Oros trabaja con esmero en su oficio. Como sí, muestra que el esfuerzo y la práctica pueden dar fruto: sigue adelante."
       },
       {
         "id": 72,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Nueve de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Nueve de Oros disfruta de lo que ha construido por sí mismo. Su sí habla de independencia y de la alegría por el éxito propio."
       },
       {
         "id": 73,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Diez de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Diez de Oros representa la prosperidad duradera y el respaldo familiar. Como sí, habla de proyectos que crean seguridad a largo plazo."
       },
       {
         "id": 74,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Sota de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Sota de Oros aprende con constancia y los pies en la tierra. Su sí te anima a abordar un proyecto paso a paso y con sentido práctico."
       },
       {
         "id": 75,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Caballero de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Caballero de Oros avanza despacio, pero con fiabilidad. Su sí no llega de la noche a la mañana: con paciencia y perseverancia puedes alcanzar tu meta."
       },
       {
         "id": 76,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Reina de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "La Reina de Oros cuida de sí misma y de los demás con calidez y sentido práctico. Su sí vale para todo lo que te da sensación de seguridad y una buena base."
       },
       {
         "id": 77,
         "answer": "yes",
-        "text": "En una pregunta de sí o no, Rey de Oros significa sí: la energía de la carta apoya tu propósito."
+        "text": "El Rey de Oros representa la estabilidad, la experiencia y el éxito material. Como sí, muestra que un enfoque meditado y fiable puede dar frutos."
       }
     ],
     "table": {
@@ -1933,6 +1933,244 @@
           "answer": "Sí, solo necesitas el día y el mes de su cumpleaños. El cálculo es igual para todo el mundo y gratuito; no guardamos ningún dato que introduzcas."
         }
       ]
+    },
+    "reflection": {
+      "labels": {
+        "path": "Cómo se ha calculado tu carta",
+        "questions": "Preguntas para tu año",
+        "example": "Cómo puedes trabajar con la carta"
+      },
+      "cards": [
+        {
+          "id": 0,
+          "questions": [
+            "¿En qué te gustaría probar algo nuevo este año sin saberlo todo de antemano?",
+            "¿Qué preocupación te ha impedido hasta ahora empezar sin más?",
+            "¿Qué harías si te permitieras equivocarte?"
+          ],
+          "example": "Proponte cada trimestre algo que no hayas hecho nunca: un curso, una excursión en solitario, una afición nueva. Después, anota en pocas líneas qué has aprendido sobre ti."
+        },
+        {
+          "id": 1,
+          "questions": [
+            "¿Qué habilidad apenas usas, aunque te resulte fácil?",
+            "¿Qué proyecto aplazas aunque ya tengas lo necesario para empezarlo?",
+            "¿Cuál sería un primer paso concreto que podrías dar esta semana?"
+          ],
+          "example": "Escribe un proyecto que lleves tiempo con ganas de hacer y enumera debajo todo lo que ya aportas para lograrlo. Luego reserva en tu agenda una fecha fija para el primer paso."
+        },
+        {
+          "id": 2,
+          "questions": [
+            "¿Cuándo te guio bien tu intuición por última vez?",
+            "¿Dónde necesitas más silencio para oír lo que de verdad quieres?",
+            "¿Qué pregunta puedes dejar abierta este año en lugar de responderla enseguida?"
+          ],
+          "example": "Antes de una decisión importante, date un día y apunta tu primera intuición antes de reunir argumentos. A final de año, repasa cuántas veces te ha aconsejado bien."
+        },
+        {
+          "id": 3,
+          "questions": [
+            "¿Qué te gustaría hacer crecer este año: en ti, en una relación o en tu hogar?",
+            "¿Cómo te cuidas a ti mientras estás para los demás?",
+            "¿Dónde puedes permitirte disfrutar más en lugar de solo rendir?"
+          ],
+          "example": "A principios de año, planta algo (una maceta de hierbas aromáticas, un pequeño huerto) o empieza un proyecto creativo y dedícale atención con regularidad. Mientras lo cuidas, pregúntate qué necesita cuidado ahora en tu vida."
+        },
+        {
+          "id": 4,
+          "questions": [
+            "¿Qué ámbito de tu vida necesita más estructura este año?",
+            "¿De qué estás dispuesto a hacerte responsable?",
+            "¿Dónde te gustaría poner límites más claros?"
+          ],
+          "example": "Para una meta que te importe, traza un plan sencillo con tres etapas y apúntalas en tu calendario. Dedica diez minutos cada mes a comprobar en qué punto estás."
+        },
+        {
+          "id": 5,
+          "questions": [
+            "¿Qué valores te gustaría vivir de forma más consciente este año?",
+            "¿De quién te gustaría aprender y a quién podrías enseñarle algo?",
+            "¿Qué norma o costumbre te ayuda de verdad y cuál has adoptado sin más?"
+          ],
+          "example": "Elige un tema en el que quieras profundizar este año y busca un curso, un libro o una persona de la que aprender. Más adelante, transmite lo aprendido a otra persona."
+        },
+        {
+          "id": 6,
+          "questions": [
+            "¿Qué decisión tienes por delante que quieras tomar de todo corazón?",
+            "¿Qué relaciones te hacen bien y cuáles te quitan energía?",
+            "¿En qué no encajan todavía tus decisiones con tus valores?"
+          ],
+          "example": "Cuando tengas que elegir, escribe qué valor tuyo refuerza cada opción. Además, reserva cada mes un rato para alguien que te importe."
+        },
+        {
+          "id": 7,
+          "questions": [
+            "¿Qué meta te gustaría alcanzar antes de que acabe el año?",
+            "¿Qué fuerzas dentro de ti tiran en direcciones distintas?",
+            "¿Qué te ayuda a mantener el rumbo cuando sopla el viento en contra?"
+          ],
+          "example": "Formula una meta clara para el año y escríbela en una nota que cuelgues bien a la vista. Cada domingo, apunta un paso que te acerque a ella durante la semana siguiente."
+        },
+        {
+          "id": 8,
+          "questions": [
+            "¿En qué situación te gustaría reaccionar este año con más calma y paciencia?",
+            "¿Dónde podrías tratarte con más amabilidad?",
+            "¿Qué valor llevas dentro que quizá los demás aún no ven?"
+          ],
+          "example": "Cuando algo te altere, respira hondo tres veces antes de responder y, por la noche, anota cómo fue la conversación. Al cabo de unas semanas verás cuánta fuerza hay en la serenidad."
+        },
+        {
+          "id": 9,
+          "questions": [
+            "¿Qué es lo que de verdad te importa cuando apagas el ruido del día a día?",
+            "¿Cuánto tiempo a solas necesitas para pensar con claridad?",
+            "¿Qué respuesta llevas tiempo buscando en los demás que quizá esté dentro de ti?"
+          ],
+          "example": "Una vez al mes, reserva media mañana o media tarde sin móvil ni citas, para pasear, escribir en tu diario o simplemente estar en silencio. Después, anota los pensamientos que hayan surgido."
+        },
+        {
+          "id": 10,
+          "questions": [
+            "¿Qué cambio se está anunciando y cómo te gustaría recibirlo?",
+            "¿Qué está en tus manos y qué puedes soltar?",
+            "¿Qué oportunidad podría abrirse si te mantienes flexible?"
+          ],
+          "example": "A principios de año, escribe qué ámbitos de tu vida están cambiando. Cuando se abra una puerta inesperada, pregúntate de forma consciente si quieres cruzarla y anota tu decisión."
+        },
+        {
+          "id": 11,
+          "questions": [
+            "¿Dónde te gustaría ser más sincero contigo y con los demás este año?",
+            "¿Qué asunto pendiente te gustaría resolver de forma justa?",
+            "¿Qué consecuencias de tus actos te gustaría tener más presentes?"
+          ],
+          "example": "Antes de una decisión importante, escribe en dos columnas las razones a favor y en contra y pregúntate si el resultado es justo para todas las personas implicadas. A lo largo del año, resuelve un asunto que llevas mucho tiempo aplazando."
+        },
+        {
+          "id": 12,
+          "questions": [
+            "¿Dónde estás atascado ahora mismo y qué cambiaría si lo miraras de otra manera?",
+            "¿Qué puedes soltar, aunque te gustaría controlarlo?",
+            "¿Por qué merece la pena hacer una pausa?"
+          ],
+          "example": "Cuando te sientas atascado, describe la situación desde el punto de vista de otra persona: una amiga, un compañero de trabajo o tu yo de dentro de unos años. Un ángulo nuevo suele revelar un camino que no habías visto."
+        },
+        {
+          "id": 13,
+          "questions": [
+            "¿Qué puede terminar este año para dejar espacio a algo nuevo?",
+            "¿A qué te aferras aunque ya no te haga bien?",
+            "¿Cómo te gustaría vivir una despedida de forma consciente?"
+          ],
+          "example": "A principios de año, haz una lista de costumbres, objetos o compromisos que ya no necesitas y despídete de uno cada mes. Anota qué ocupa su lugar."
+        },
+        {
+          "id": 14,
+          "questions": [
+            "¿Dónde te falta ahora la medida justa: hay demasiado o demasiado poco?",
+            "¿Qué opuestos de tu vida te gustaría conciliar mejor?",
+            "¿Qué te sale bien cuando no fuerzas nada?"
+          ],
+          "example": "Elige un ámbito en el que estés desequilibrado, como el trabajo y el descanso, y cámbialo poco a poco, por ejemplo regalándote cada semana media hora más de pausa. Observa cómo influye en tu estado de ánimo."
+        },
+        {
+          "id": 15,
+          "questions": [
+            "¿Qué costumbre o dependencia te sujeta con más fuerza de la que quisieras?",
+            "¿Dónde dices que sí cuando en realidad quieres decir que no?",
+            "¿Qué cambiaría si te permitieras más libertad?"
+          ],
+          "example": "Elige una costumbre que te moleste, como pasar el rato deslizando el dedo por la pantalla, y observa durante una semana cuándo aparece. Después, en esos momentos, sustitúyela por algo que de verdad te siente bien."
+        },
+        {
+          "id": 16,
+          "questions": [
+            "¿Qué hay en tu vida que se apoya en cimientos inestables?",
+            "¿Qué verdad intuyes ya, aunque todavía no la digas en voz alta?",
+            "¿Qué te gustaría reconstruir de forma nueva y más sincera tras una sacudida?"
+          ],
+          "example": "Cuando ocurra algo inesperado, escribe primero lo que ha sacado a la luz antes de buscar soluciones. Luego pregúntate qué te gustaría empezar de nuevo sobre esa base más sincera."
+        },
+        {
+          "id": 17,
+          "questions": [
+            "¿Qué esperas de este año, con toda sinceridad?",
+            "¿Qué te ayuda a recuperar la confianza después de una época difícil?",
+            "¿Qué meta podría servirte de estrella guía?"
+          ],
+          "example": "A principios de año, escríbete una carta sobre lo que esperas y vuelve a leerla en verano y a final de año. Entre medias, regálate con regularidad algo que te devuelva las fuerzas, como pasar tiempo en la naturaleza."
+        },
+        {
+          "id": 18,
+          "questions": [
+            "¿Qué miedos influyen ahora mismo en tus decisiones?",
+            "¿Qué intuyes sin poder ponerle nombre todavía?",
+            "¿Cómo puedes convivir con la incertidumbre sin actuar de forma precipitada?"
+          ],
+          "example": "Lleva un diario de sueños o de estados de ánimo y dedica unos minutos cada mañana a anotar lo que te ronda la cabeza. Cuando algo te inquiete, háblalo con alguien de confianza antes de decidir."
+        },
+        {
+          "id": 19,
+          "questions": [
+            "¿Qué te produce verdadera alegría y cómo puedes traer más de ello a tu año?",
+            "¿Por qué te gustaría que te reconocieran este año?",
+            "¿Con quién te gustaría compartir tu éxito y tu calidez?"
+          ],
+          "example": "Haz una lista de pequeñas cosas que te alegran y reserva al menos una cada semana. Celebra también cada logro, incluso los pequeños, con las personas que te importan."
+        },
+        {
+          "id": 20,
+          "questions": [
+            "¿Qué llamada interior te gustaría seguir este año?",
+            "¿Qué has aprendido en los últimos años que ahora puedes poner en práctica?",
+            "¿Qué vieja historia sobre ti puedes dejar atrás?"
+          ],
+          "example": "Haz balance a principios de año: escribe qué te ha marcado en los últimos años y qué te llevas de ello. Después elige una decisión que lleves mucho tiempo aplazando y tómala antes de mitad de año."
+        },
+        {
+          "id": 21,
+          "questions": [
+            "¿Qué capítulo te gustaría cerrar este año?",
+            "¿De qué puedes sentirte orgulloso al mirar atrás?",
+            "¿Qué te gustaría empezar después, cuando se cierre este ciclo?"
+          ],
+          "example": "Termina un proyecto que lleva mucho tiempo casi acabado y celebra de forma consciente que lo has completado. Después, escribe todo el camino que has recorrido desde que lo empezaste."
+        }
+      ],
+      "method": {
+        "title": "Nuestro método de cálculo y la numeración de las cartas",
+        "ours": [
+          "Sumamos el día y el mes de tu cumpleaños al número completo del año que eliges. Después sumamos las cifras del total, una y otra vez, hasta que el número sea 22 o menor. Tu año de nacimiento no entra en el cálculo, y el 29 de febrero cuenta como 29 + 2 en cualquier año.",
+          "El resultado es el número de la carta en el tarot Rider-Waite-Smith: La Fuerza es la VIII y La Justicia, la XI. El 22 corresponde a El Loco, que en la baraja lleva el número 0. Así, el resultado siempre es uno de los 22 Arcanos Mayores."
+        ],
+        "differTitle": "Por qué otras calculadoras pueden dar otra carta",
+        "differ": [
+          {
+            "title": "Cifras en lugar de números",
+            "text": "Algunas calculadoras descomponen primero la fecha y el año en cifras sueltas. Para el 14 de marzo de 2027 nosotros calculamos 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 (La Rueda de la Fortuna), mientras que la simple suma de cifras da 1 + 4 + 3 + 2 + 0 + 2 + 7 = 19 (El Sol)."
+          },
+          {
+            "title": "Otras reglas de reducción",
+            "text": "Algunas siguen reduciendo hasta que solo queda una cifra del 1 al 9, restan 22 a los totales grandes en lugar de sumar sus cifras o no cuentan el 22 como El Loco."
+          },
+          {
+            "title": "Otra numeración",
+            "text": "En el Tarot de Marsella y en el tarot Thoth, La Justicia es la VIII y La Fuerza, la XI (en el Thoth se llaman Ajuste y Lujuria). Si calculas con esa numeración, el 8 y el 11 llevan a la otra carta."
+          },
+          {
+            "title": "Otro año, otro punto de partida",
+            "text": "Si sumas tu año de nacimiento, obtienes tu carta de nacimiento, no tu carta del año. Además, hay quien hace empezar la carta del año en su cumpleaños, de modo que hasta entonces sigue valiendo la del año anterior. Nosotros calculamos con exactamente el año que eliges."
+          },
+          {
+            "title": "La carta del año para todos",
+            "text": "Algunas páginas solo suman las cifras del año. Esa carta es la misma para todo el mundo; también te la mostramos, como «carta del año»."
+          }
+        ],
+        "note": "Ninguna de estas variantes es más correcta que las demás. Lo importante es que te quedes con un método, para poder comparar tus cartas del año a lo largo del tiempo."
+      }
     }
   },
   "quickDraw": {
