@@ -82,7 +82,7 @@ Combien de temps faut-il ? Avec une carte par jour, compte quelques mois pour re
 
 ### Quel est le meilleur tarot pour débutant ?
 
-Un jeu illustré dans la tradition du Rider-Waite-Smith est souvent le plus facile, car chaque carte montre une scène. Le Tarot de Marseille est magnifique, mais ses cartes numérotées sans scène demandent davantage d'apprentissage. Choisis surtout un jeu dont les images te parlent.
+Un jeu illustré dans la tradition du Rider-Waite-Smith est souvent le plus facile, car chaque carte montre une scène. Le Tarot de Marseille est magnifique, mais ses cartes numérotées sans scène demandent davantage d'apprentissage. Choisis surtout un jeu dont les images te parlent. Les images des cartes sur 4mytarot sont les originaux de 1909, dessinés par Pamela Colman Smith.
 
 ### Peut-on apprendre le tarot gratuitement ?
 

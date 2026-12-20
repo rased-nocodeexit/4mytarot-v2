@@ -97,11 +97,12 @@ export async function loadCombinations(locale: Locale): Promise<CardWithCombinat
 // ---- Guide long-form FAQ ------------------------------------------------------------
 
 /**
- * v1 gave the beginner guide five more questions (translation keys <key>.q / <key>.a). They
+ * v1 gave the beginner guide five more questions (translation keys <key>.q / <key>.a); the deck
+ * question is left out, the long-form FAQ answers it (client request, 19 Dec 2026). They
  * follow the long-form FAQ, which is the last section of every language's text.
  */
 export const GUIDE_EXTRA_FAQ: Record<string, string[]> = {
-  'tarot-fuer-anfaenger': ['interpret', 'deck', 'reversed', 'daily', 'online'].map((id) => `guide.article.beginners.faq.${id}`),
+  'tarot-fuer-anfaenger': ['interpret', 'reversed', 'daily', 'online'].map((id) => `guide.article.beginners.faq.${id}`),
 }
 
 /** The heading every guide in content/guides uses for its FAQ block. */

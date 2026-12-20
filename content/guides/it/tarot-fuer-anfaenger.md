@@ -77,7 +77,7 @@ Dipende da quanto ti eserciti, ma con una carta al giorno e qualche stesa a tre 
 
 ### Quali tarocchi scegliere per iniziare?
 
-Il mazzo Rider-Waite-Smith o una sua riedizione è la scelta più semplice, perché tutte le 78 carte sono illustrate con scene che aiutano a capirne il significato. Scegli comunque un mazzo di 78 carte le cui immagini ti piacciano, perché le guarderai spesso.
+Il mazzo Rider-Waite-Smith o una sua riedizione è la scelta più semplice, perché tutte le 78 carte sono illustrate con scene che aiutano a capirne il significato. Scegli comunque un mazzo di 78 carte le cui immagini ti piacciano, perché le guarderai spesso. Le immagini delle carte su 4mytarot sono gli originali del 1909, disegnati da Pamela Colman Smith.
 
 ### Si può imparare a leggere i tarocchi gratis?
 
