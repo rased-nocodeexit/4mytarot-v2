@@ -1,6 +1,6 @@
 import { router, Stack, useFocusEffect, type Href } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, AppState, Linking, Platform, View } from 'react-native';
+import { AppState, Linking, Platform, View } from 'react-native';
 
 import { api } from '@/api';
 import { APP_VERSION, PARTNER_AREA_ENABLED, PURCHASES_ENABLED } from '@/config';
@@ -22,6 +22,7 @@ import { useBirth } from '@/state/birth';
 import { APPEARANCES, useSettings, type Appearance } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { Icon } from '@/ui/Icon';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
@@ -41,6 +42,7 @@ export default function Settings() {
   const { lang, settings, update, t } = useSettings();
   const { status, user, entitlements, refreshMe, signOut } = useAuth();
   const { consent, setConsent } = useAiConsent();
+  const dialog = useDialog();
   const { birth, sign } = useBirth();
   const styles = useStyles();
   const { tablet } = useLayout();
@@ -102,20 +104,35 @@ export default function Settings() {
     }
   };
 
-  const confirmSignOut = () => {
-    const run = async () => {
-      setSigningOut(true);
-      await signOut();
-      setSigningOut(false);
-    };
-    if (Platform.OS === 'web') {
-      void run();
-      return;
+  const confirmSignOut = async () => {
+    const ok = await dialog.confirm({
+      icon: 'log-out-outline',
+      title: t('profile.settings.signOutTitle'),
+      message: t('profile.settings.signOutText'),
+      confirmLabel: t('account.signOut'),
+      destructive: true,
+    });
+    if (!ok) return;
+    setSigningOut(true);
+    await signOut();
+    setSigningOut(false);
+    dialog.toast(t('dialog.signedOut'));
+  };
+
+  // Turning the AI off asks first (interpretations stop); turning it on is the user's own consent.
+  const changeConsent = async (on: boolean) => {
+    if (!on) {
+      const ok = await dialog.confirm({
+        icon: 'sparkles-outline',
+        title: t('dialog.aiConsent.title'),
+        message: t('dialog.aiConsent.text'),
+        confirmLabel: t('dialog.aiConsent.confirm'),
+        destructive: true,
+      });
+      if (!ok) return;
     }
-    Alert.alert(t('profile.settings.signOutTitle'), t('profile.settings.signOutText'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: t('account.signOut'), style: 'destructive', onPress: () => void run() },
-    ]);
+    await setConsent(on);
+    dialog.toast(on ? t('dialog.aiConsent.on') : t('dialog.aiConsent.off'));
   };
 
   const go = (href: string) => router.push(href as Href);
@@ -257,7 +274,7 @@ export default function Settings() {
           title={t('consent.settingsSwitch')}
           text={consent === 'granted' ? t('consent.settingsOn') : t('consent.settingsOff')}
           value={consent === 'granted'}
-          onChange={(on) => void setConsent(on)}
+          onChange={(on) => void changeConsent(on)}
         />
         <View style={styles.padded}>
           <AiConsentFacts />
@@ -288,7 +305,7 @@ export default function Settings() {
 
       {signedIn ? (
         <SettingsGroup>
-          <SettingsRow icon="log-out-outline" title={signingOut ? t('common.loading') : t('account.signOut')} onPress={signingOut ? undefined : confirmSignOut} />
+          <SettingsRow icon="log-out-outline" title={signingOut ? t('common.loading') : t('account.signOut')} onPress={signingOut ? undefined : () => void confirmSignOut()} />
           <SettingsRow icon="trash-outline" tone="danger" title={t('account.deleteTitle')} onPress={() => router.push('/account/delete')} />
         </SettingsGroup>
       ) : null}

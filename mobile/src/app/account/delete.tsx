@@ -7,12 +7,11 @@ import { isApiError, type ApiErrorCode } from '@/api';
 import { useAuth } from '@/state/auth';
 import { useT } from '@/state/settings';
 import { Button } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { Field } from '@/ui/Field';
 import { Notice } from '@/ui/Notice';
-import { Panel } from '@/ui/Panel';
 import { haptics } from '@/lib/haptics';
 import { Screen } from '@/ui/Screen';
-import { AppText } from '@/ui/Text';
 
 const STORE_NAMES = { app_store: 'App Store', play_store: 'Google Play' } as const;
 
@@ -24,7 +23,7 @@ export default function DeleteAccount() {
   const t = useT();
   const { status, user, entitlements, deleteAccount } = useAuth();
   const [password, setPassword] = useState('');
-  const [confirming, setConfirming] = useState(false);
+  const dialog = useDialog();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<ApiErrorCode | null>(null);
   const [done, setDone] = useState<null | { store: keyof typeof STORE_NAMES | null }>(null);
@@ -50,6 +49,14 @@ export default function DeleteAccount() {
   const needsPassword = user.hasPassword !== false;
 
   const submit = async () => {
+    const ok = await dialog.confirm({
+      icon: 'trash-outline',
+      title: t('account.deleteFinalTitle'),
+      message: t('account.deleteFinalText'),
+      confirmLabel: t('account.deleteButton'),
+      destructive: true,
+    });
+    if (!ok) return;
     setBusy(true);
     setError(null);
     try {
@@ -57,7 +64,6 @@ export default function DeleteAccount() {
       haptics.success();
       setDone({ store });
     } catch (e) {
-      setConfirming(false);
       setError(isApiError(e) ? e.code : 'unknown');
     } finally {
       setBusy(false);
@@ -80,16 +86,7 @@ export default function DeleteAccount() {
         />
       )}
       {error && <Notice tone="error" text={t(`errors.${error}`)} />}
-      {confirming ? (
-        <Panel tone="danger">
-          <AppText variant="bodyStrong">{t('account.deleteFinalTitle')}</AppText>
-          <AppText>{t('account.deleteFinalText')}</AppText>
-          <Button kind="danger" label={t('account.deleteButton')} busy={busy} onPress={submit} />
-          <Button kind="ghost" label={t('common.cancel')} onPress={() => setConfirming(false)} />
-        </Panel>
-      ) : (
-        <Button kind="danger" label={t('account.deleteButton')} disabled={needsPassword && !password} onPress={() => setConfirming(true)} />
-      )}
+      <Button kind="danger" icon="trash-outline" label={t('account.deleteButton')} busy={busy} disabled={needsPassword && !password} onPress={() => void submit()} />
     </Screen>
   );
 }

@@ -1,11 +1,10 @@
-import { useState } from 'react';
-import { Alert, Platform, View } from 'react-native';
+import { Platform, View } from 'react-native';
 
 import type { SpreadDiagram } from '@/content/types';
 import { ShareFrame, useShareImage } from '@/features/share/ShareFrame';
-import { printHtml, shareMessage, sharePdf } from '@/features/share/share';
+import { usePdfExport } from '@/features/share/PdfActions';
+import { shareMessage } from '@/features/share/share';
 import { siteUrl } from '@/i18n/links';
-import { haptics } from '@/lib/haptics';
 import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { AppText } from '@/ui/Text';
@@ -33,25 +32,12 @@ export function ShareReading({ reading }: { reading: ShareableReading }) {
   const { lang, t } = useSettings();
   const styles = useStyles();
   const { ref, share, busy } = useShareImage();
-  const [pdfBusy, setPdfBusy] = useState<'pdf' | 'print' | null>(null);
+  const pdf = usePdfExport();
   const url = siteUrl(lang, 'reading');
   const names = reading.cards.map((c) => c.name);
   const payload = { title: t('readingFlow.shareTitle'), message: shareMessage(readingShareLine(lang, { spread: reading.spreadName, question: reading.question, cards: names }), url), url };
 
-  const runPdf = async (mode: 'pdf' | 'print') => {
-    setPdfBusy(mode);
-    haptics.select();
-    try {
-      const html = reading.html();
-      if (mode === 'pdf') await sharePdf(html, reading.spreadName);
-      else await printHtml(html);
-    } catch {
-      haptics.error();
-      Alert.alert(t('ui.share'), t('ui.shareFailed'));
-    } finally {
-      setPdfBusy(null);
-    }
-  };
+  const runPdf = (mode: 'pdf' | 'print') => pdf.run(mode, reading.html, reading.spreadName);
 
   return (
     <View style={styles.wrap}>
@@ -80,10 +66,10 @@ export function ShareReading({ reading }: { reading: ShareableReading }) {
       </View>
       <View style={styles.row}>
         <Button kind="secondary" small icon="share-outline" label={t('ui.shareImage')} busy={busy} onPress={() => void share(payload)} style={styles.flex} />
-        <Button kind="secondary" small icon="document-outline" label={t('ui.sharePdf')} busy={pdfBusy === 'pdf'} onPress={() => void runPdf('pdf')} style={styles.flex} />
+        <Button kind="secondary" small icon="document-outline" label={t('ui.sharePdf')} busy={pdf.busy === 'pdf'} onPress={() => void runPdf('pdf')} style={styles.flex} />
       </View>
       {Platform.OS !== 'web' ? (
-        <Button kind="ghost" small icon="print-outline" label={t('ui.print')} busy={pdfBusy === 'print'} onPress={() => void runPdf('print')} />
+        <Button kind="ghost" small icon="print-outline" label={t('ui.print')} busy={pdf.busy === 'print'} onPress={() => void runPdf('print')} />
       ) : null}
     </View>
   );

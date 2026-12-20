@@ -8,6 +8,7 @@ import { ChoiceRow, SettingsGroup, SwitchRow } from '@/features/settings/rows';
 import { useRemote, writeCached } from '@/lib/remote';
 import { useAuth } from '@/state/auth';
 import { useT } from '@/state/settings';
+import { useDialog } from '@/ui/Dialog';
 import { Notice } from '@/ui/Notice';
 import { RemoteView } from '@/ui/RemoteView';
 import { Screen } from '@/ui/Screen';
@@ -33,6 +34,7 @@ const THEMES: WeeklyImpulseTheme[] = ['general', 'love', 'career', 'spirituality
 export default function NotificationSettings() {
   const t = useT();
   const { status, user } = useAuth();
+  const dialog = useDialog();
   const cacheKey = status === 'signedIn' && user ? `account.settings.${user.id}` : null;
   const remote = useRemote<AccountSettings>(cacheKey, api.accountSettings, 60_000);
   // Changes made here, shown at once and kept until the server copy has them.
@@ -58,6 +60,7 @@ export default function NotificationSettings() {
     setError(false);
     try {
       await api.updateProfile({ emailOptIns: { [key]: on } });
+      dialog.toast(on ? t('dialog.emails.on') : t('dialog.emails.off'));
       if (remote.data && cacheKey) await writeCached(cacheKey, { ...remote.data, emailOptIns: { ...remote.data.emailOptIns, ...optInChanges, [key]: on } });
     } catch {
       setOptInChanges(before);

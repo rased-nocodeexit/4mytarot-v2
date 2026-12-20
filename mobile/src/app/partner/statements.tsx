@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Alert } from 'react-native';
 
 import type { PartnerStatement } from '@/api/partnerTypes';
 import { PartnerScreen } from '@/features/partner/PartnerScreen';
@@ -8,6 +7,7 @@ import { LineList, StatementLine, StatGrid, StatTile } from '@/features/partner/
 import { haptics } from '@/lib/haptics';
 import { formatEur, statementSum } from '@/lib/partner';
 import { useSettings } from '@/state/settings';
+import { useDialog } from '@/ui/Dialog';
 import { Panel } from '@/ui/Panel';
 import { EmptyState } from '@/ui/states';
 
@@ -18,6 +18,7 @@ import { EmptyState } from '@/ui/states';
 export default function PartnerStatements() {
   const { lang, t } = useSettings();
   const [busy, setBusy] = useState<{ id: string; mode: 'open' | 'share' } | null>(null);
+  const dialog = useDialog();
 
   const open = async (s: PartnerStatement, mode: 'open' | 'share') => {
     if (busy) return;
@@ -27,7 +28,7 @@ export default function PartnerStatements() {
       await openStatementPdf(s, `${t('partner.statements.colNumber')} ${s.creditNoteNumber}`, mode);
     } catch {
       haptics.error();
-      Alert.alert(t('partner.statements.downloadError'), t('partner.app.pdfFailed'));
+      dialog.toast(t('partner.app.pdfFailed'), { tone: 'error' });
     } finally {
       setBusy(null);
     }
