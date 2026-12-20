@@ -78,13 +78,14 @@ export function Steps({ steps, connector = false }: { steps: { title: string; de
           className="absolute left-[12.5%] right-[12.5%] top-[3.25rem] hidden h-px bg-[linear-gradient(90deg,var(--color-uv-400),var(--color-ember-400))] opacity-60 lg:block"
         />
       ) : null}
+      {/* Phones: the number beside the title (stacked above it, each one-line step was a ~190 px card). */}
       {steps.map((s, i) => (
-        <li key={s.title} className="relative rounded-3xl bg-surface-raised p-6 shadow-[var(--shadow-card)] ring-1 ring-line">
-          <span className="relative mb-6 grid size-12 place-items-center rounded-full bg-[linear-gradient(135deg,var(--color-uv-500),var(--color-uv-700))] font-serif text-xl text-white shadow-[var(--shadow-glow)] ring-4 ring-surface-raised">
+        <li key={s.title} className="relative grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 rounded-3xl bg-surface-raised p-5 shadow-[var(--shadow-card)] ring-1 ring-line sm:block sm:p-6">
+          <span className="relative row-span-2 grid size-11 place-items-center self-start rounded-full bg-[linear-gradient(135deg,var(--color-uv-500),var(--color-uv-700))] font-serif text-xl text-white shadow-[var(--shadow-glow)] ring-4 ring-surface-raised sm:mb-6 sm:size-12">
             {i + 1}
           </span>
           <h3 className={h3Class}>{s.title}</h3>
-          <p className="mt-2 leading-relaxed text-ink-muted">{s.description}</p>
+          <p className="mt-1 leading-relaxed text-ink-muted sm:mt-2">{s.description}</p>
         </li>
       ))}
     </ol>

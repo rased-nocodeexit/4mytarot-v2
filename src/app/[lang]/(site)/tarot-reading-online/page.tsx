@@ -113,7 +113,8 @@ export default async function TarotOnlinePage(props: Props) {
               <li
                 key={key}
                 className={cn(
-                  'relative isolate overflow-hidden rounded-3xl p-6 sm:p-7',
+                  // Phones: the icon beside the title (above it, each two-line benefit was a ~210 px card).
+                  'relative isolate grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 overflow-hidden rounded-3xl p-5 sm:block sm:p-7',
                   i === 0 ? 'bg-ink-950 text-white ring-1 ring-white/10 dark:bg-ink-900' : 'bg-surface-raised shadow-[var(--shadow-card)] ring-1 ring-line',
                 )}
               >
@@ -125,12 +126,12 @@ export default async function TarotOnlinePage(props: Props) {
                 ) : null}
                 <span
                   aria-hidden
-                  className={cn('mb-6 grid size-11 place-items-center rounded-2xl', i === 0 ? 'bg-white/10 text-white ring-1 ring-white/15' : TONE[tone])}
+                  className={cn('row-span-2 grid size-11 place-items-center self-start rounded-2xl sm:mb-6', i === 0 ? 'bg-white/10 text-white ring-1 ring-white/15' : TONE[tone])}
                 >
                   <Icon className="size-5" />
                 </span>
                 <h3 className={cn(h3Class, i === 0 && 'text-white')}>{t(`tarotOnline.benefits.${key}.title`)}</h3>
-                <p className={cn('mt-2 leading-relaxed', i === 0 ? 'text-white/75' : 'text-ink-muted')}>{t(`tarotOnline.benefits.${key}.desc`)}</p>
+                <p className={cn('mt-1 leading-relaxed sm:mt-2', i === 0 ? 'text-white/75' : 'text-ink-muted')}>{t(`tarotOnline.benefits.${key}.desc`)}</p>
               </li>
             ))}
           </ul>
