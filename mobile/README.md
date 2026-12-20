@@ -133,6 +133,7 @@ Read by `app.config.ts` at build time (EAS environment variables, or a local `.e
 | `EAS_PROJECT_ID` | EAS project: push tokens, builds, OTA updates | unset: server push and updates off, local reminder only |
 | `EXPO_OWNER` | Expo account that owns the project | unset |
 | `EXPO_PUBLIC_REVENUECAT_IOS_KEY` / `EXPO_PUBLIC_REVENUECAT_ANDROID_KEY` | RevenueCat public SDK key per platform: turns in-app purchases on (paywall, "Discover Premium") | unset: purchases off, locked spreads show "coming soon" |
+| `EXPO_PUBLIC_PARTNER_AREA` | `1` shows the partner programme (area, signup, affiliate terms) in the app. Off by default: commissions on website subscriptions could count as promoting purchases outside the app (App Store 3.1.1/3.1.3, Google Play payments). The client decides | unset: partner pages open on 4mytarot.com |
 | `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` | Google sign-in: server audience (`GOOGLE_CLIENT_ID` of the website) | unset: Google hidden |
 | `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID` | Google sign-in on iOS (also gives the config plugin's URL scheme) | unset: hidden on iOS |
 | `EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID` | Google sign-in on Android (the OAuth client registered with package + SHA-1; only checked for presence) | unset: hidden on Android |

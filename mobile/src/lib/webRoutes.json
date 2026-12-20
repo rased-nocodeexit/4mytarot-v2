@@ -151,7 +151,8 @@
     },
     "partner": {
       "app": "/partner",
-      "nested": false
+      "nested": false,
+      "claim": false
     },
     "about": {
       "app": "/pages/about",
@@ -187,7 +188,8 @@
     },
     "affiliateTerms": {
       "app": "/legal/affiliate-terms",
-      "nested": false
+      "nested": false,
+      "claim": false
     },
     "accountDeletion": {
       "app": "/legal/delete-account",

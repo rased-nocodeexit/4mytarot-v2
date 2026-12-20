@@ -3,6 +3,7 @@
  * Rauhnächte wish sheet), the tool-page extras of the tools bundle, the quick draw copy, the
  * About / FAQ / Why pages and the complete legal menu.
  */
+import { PARTNER_AREA_ENABLED } from '@/config';
 import type { MoonMonth } from '@/api/astroTypes';
 import type { MoonYear } from '@/api/cosmosTypes';
 import type { PersonalRows, PersonalType } from '@/api/personalTypes';
@@ -269,7 +270,9 @@ describe('pages and legal menu', () => {
   });
 
   it.each(LANGS)('shows every legal page in the menu with its own title in %s', (lang) => {
-    expect(LEGAL_MENU).toEqual(expect.arrayContaining(['ads-disclaimer', 'affiliate-terms']));
+    expect(LEGAL_MENU).toEqual(expect.arrayContaining(['ads-disclaimer']));
+    // The affiliate terms only with the partner area on (EXPO_PUBLIC_PARTNER_AREA, off by default).
+    expect(LEGAL_MENU.includes('affiliate-terms')).toBe(PARTNER_AREA_ENABLED);
     const titles = LEGAL_MENU.map((p) => translate(lang, legalTitleKey(p)));
     expect(new Set(titles).size).toBe(LEGAL_MENU.length);
     for (const title of titles) expect(title).not.toMatch(/^[a-z]+\.[a-zA-Z.]+$/);

@@ -1,3 +1,4 @@
+import { PARTNER_AREA_ENABLED } from '@/config';
 import type { LegalPageId } from '@/api/libraryTypes';
 import type { StringKey } from '@/i18n/types';
 
@@ -5,7 +6,8 @@ import type { StringKey } from '@/i18n/types';
 export const LEGAL_PAGE_IDS: readonly LegalPageId[] = ['privacy', 'terms', 'imprint', 'disclaimer', 'delete-account', 'ads-disclaimer', 'affiliate-terms'];
 
 /** The pages listed in the app's legal index and settings. */
-export const LEGAL_MENU: readonly LegalPageId[] = ['privacy', 'terms', 'imprint', 'disclaimer', 'ads-disclaimer', 'affiliate-terms', 'delete-account'];
+// The affiliate terms belong to the partner programme: listed only with the partner area on (src/config.ts).
+export const LEGAL_MENU: readonly LegalPageId[] = ['privacy', 'terms', 'imprint', 'disclaimer', 'ads-disclaimer', ...(PARTNER_AREA_ENABLED ? (['affiliate-terms'] as const) : []), 'delete-account'];
 
 /** Short label of a page (before the document has loaded). */
 export function legalTitleKey(page: LegalPageId): StringKey {

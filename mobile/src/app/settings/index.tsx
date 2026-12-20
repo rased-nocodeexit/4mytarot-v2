@@ -3,7 +3,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Alert, AppState, Linking, Platform, View } from 'react-native';
 
 import { api } from '@/api';
-import { APP_VERSION, PURCHASES_ENABLED } from '@/config';
+import { APP_VERSION, PARTNER_AREA_ENABLED, PURCHASES_ENABLED } from '@/config';
 import { LANGS } from '@/content/types';
 import { AiConsentFacts } from '@/features/AiConsentNotice';
 import { APP_PAGE_IDS, PAGE_ICONS, pageTitleKey } from '@/features/library/pages';
@@ -195,7 +195,7 @@ export default function Settings() {
 
   // Partners only: their area (code, numbers, credit notes). Everyone else finds the programme under help.
   const partnerGroup =
-    signedIn && isPartnerUser(user) ? (
+    PARTNER_AREA_ENABLED && signedIn && isPartnerUser(user) ? (
       <SettingsGroup title={t('partner.app.programmeRow')}>
         <SettingsRow icon="people-outline" tone="accent" title={t('partner.app.settingsRow')} text={t('partner.app.settingsRowText')} onPress={() => go('/partner')} />
       </SettingsGroup>
@@ -278,10 +278,10 @@ export default function Settings() {
         <SettingsRow icon="business-outline" title={t('settings.imprint')} onPress={() => go('/legal/imprint')} />
         <SettingsRow icon="information-circle-outline" title={t('profile.settings.disclaimer')} onPress={() => go('/legal/disclaimer')} />
         <SettingsRow icon="megaphone-outline" title={t('extras.legal.adsDisclaimer')} onPress={() => go('/legal/ads-disclaimer')} />
-        {!isPartnerUser(user) ? (
+        {PARTNER_AREA_ENABLED && !isPartnerUser(user) ? (
           <SettingsRow icon="people-outline" title={t('partner.app.programmeRow')} text={t('partner.app.programmeRowText')} onPress={() => go('/partner')} />
         ) : null}
-        <SettingsRow icon="people-circle-outline" title={t('extras.legal.affiliateTerms')} onPress={() => go('/legal/affiliate-terms')} />
+        {PARTNER_AREA_ENABLED ? <SettingsRow icon="people-circle-outline" title={t('extras.legal.affiliateTerms')} onPress={() => go('/legal/affiliate-terms')} /> : null}
         <SettingsRow icon="trash-bin-outline" title={t('profile.settings.deleteAccountInfo')} onPress={() => go('/legal/delete-account')} />
         <SettingsRow icon="globe-outline" title={t('settings.website')} external onPress={() => void openExternal(homeUrl(lang))} />
       </SettingsGroup>

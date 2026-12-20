@@ -10,7 +10,7 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { AppState, Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
-import { PURCHASES_ENABLED } from '@/config';
+import { PARTNER_AREA_ENABLED, PURCHASES_ENABLED } from '@/config';
 import type { StringKey } from '@/i18n/types';
 import { routeForUrl } from '@/notifications/links';
 import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder, unregisterPush } from '@/notifications/reminder';
@@ -133,6 +133,12 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="insights" options={{ title: t('insights.title') }} />
           <Stack.Screen name="profile/birth" options={{ title: t('birth.title') }} />
           <Stack.Screen name="settings/index" options={{ title: t('tabs.settings') }} />
+          {/* Partner programme only with EXPO_PUBLIC_PARTNER_AREA=1 (store rules, src/config.ts); a link to it otherwise lands on the tabs. */}
+          <Stack.Protected guard={PARTNER_AREA_ENABLED} redirectTo="(tabs)">
+            {['index', 'account', 'commissions', 'promote', 'referrals', 'signup', 'statements'].map((name) => (
+              <Stack.Screen key={name} name={`partner/${name}`} />
+            ))}
+          </Stack.Protected>
         </Stack.Protected>
         <Stack.Protected guard={!settings.onboarded} redirectTo="(tabs)">
           <Stack.Screen name="onboarding" options={{ headerShown: false }} />

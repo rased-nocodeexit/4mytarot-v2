@@ -28,7 +28,7 @@ describe('association files', () => {
       expect(paths).toContain(p)
     }
     // Pages the app has no screen for stay in the browser, and so does the home page (visits from search keep counting on the website).
-    for (const p of ['/de/', '/en/', '/de/preise/', '/en/login/', '/en/reset-password/*', '/de/partner/*', '/de/partner/set-password/', '/en/checkout/success/', '/admin/*', '/en/rauhnaechte/']) {
+    for (const p of ['/de/', '/en/', '/de/partner/', '/de/preise/', '/en/login/', '/en/reset-password/*', '/de/partner/*', '/de/partner/set-password/', '/en/checkout/success/', '/admin/*', '/en/rauhnaechte/']) {
       expect(paths).not.toContain(p)
     }
   })

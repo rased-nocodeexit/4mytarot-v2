@@ -69,7 +69,8 @@ export const APP_LINK_ROUTES = {
   resetPassword: { app: '/account/reset', nested: false },
   contact: { app: '/contact', nested: false },
   // The programme page only; the partner dashboard links and set-password (one-time token) stay on the website.
-  partner: { app: '/partner', nested: false },
+  // Not claimed: the app shows the partner programme only when EXPO_PUBLIC_PARTNER_AREA=1 (store rules), so the website keeps these pages.
+  partner: { app: '/partner', nested: false, claim: false },
   about: { app: '/pages/about', nested: false },
   faq: { app: '/pages/faq', nested: false },
   whyUs: { app: '/pages/why-us', nested: false },
@@ -78,7 +79,7 @@ export const APP_LINK_ROUTES = {
   imprint: { app: '/legal/imprint', nested: false },
   disclaimer: { app: '/legal/disclaimer', nested: false },
   adsDisclaimer: { app: '/legal/ads-disclaimer', nested: false },
-  affiliateTerms: { app: '/legal/affiliate-terms', nested: false },
+  affiliateTerms: { app: '/legal/affiliate-terms', nested: false, claim: false },
   accountDeletion: { app: '/legal/delete-account', nested: false },
 } as const satisfies Record<string, AppLinkRoute>
 

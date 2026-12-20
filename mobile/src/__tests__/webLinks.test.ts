@@ -54,3 +54,9 @@ describe('website links → app screens', () => {
     expect(routeForResolved({ url: 'u', lang: 'de', app: null }, 'de')).toBeNull();
   });
 });
+
+describe('partner programme links', () => {
+  it('open on the website while the partner area is off (store builds)', () => {
+    expect(matchWebUrl('https://4mytarot.com/de/partner/')).toEqual({ kind: 'browser', url: 'https://4mytarot.com/de/partner/' });
+  });
+});
