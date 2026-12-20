@@ -71,6 +71,7 @@ export default function NewReading() {
 
   const { current, total } = progress(state);
   const topic = reading.topics.find((x) => x.id === state.topic) ?? null;
+  const subtopic = topic?.subtopics.find((x) => x.id === state.subtopic) ?? null;
   const chosenSpread = state.spread ? findSpread(state.spread) : undefined;
   const chosenAccess = chosenSpread ? spreadAccess(chosenSpread, entitlements) : null;
   const ready = canAdvance(state, rules);
@@ -180,7 +181,7 @@ export default function NewReading() {
             <View style={styles.list}>
               {topic.subtopics.map((s, i) => (
                 <Appear key={s.id} index={i}>
-                  <OptionRow title={s.label} selected={state.subtopic === s.id} onPress={() => dispatch({ type: 'subtopic', id: s.id })} />
+                  <OptionRow title={s.name ?? s.label} selected={state.subtopic === s.id} onPress={() => dispatch({ type: 'subtopic', id: s.id })} />
                 </Appear>
               ))}
             </View>
@@ -190,7 +191,7 @@ export default function NewReading() {
             <>
               <View style={styles.chipsRow}>
                 {topic ? <Badge label={t(`topics.${topic.id}` as never)} icon={TOPIC_ICONS[topic.id]} /> : null}
-                {topic && state.subtopic ? <Badge tone="neutral" label={topic.subtopics.find((s) => s.id === state.subtopic)?.label ?? ''} /> : null}
+                {subtopic ? <Badge tone="neutral" label={subtopic.name ?? subtopic.label} /> : null}
               </View>
               <Field
                 label={copy.yourQuestion}

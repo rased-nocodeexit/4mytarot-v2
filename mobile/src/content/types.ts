@@ -137,7 +137,8 @@ export interface SpreadsCopy {
 
 /** The reading tool's steps: topics, subtopics, time perspectives and its UI texts. */
 export interface ReadingFlowContent {
-  topics: { id: string; label: string; suggestedLayout: string | null; subtopics: { id: string; label: string }[] }[];
+  /** Subtopic `name`: short name for the option rows and chips (content snapshots before December 2026 have only `label`). */
+  topics: { id: string; label: string; suggestedLayout: string | null; subtopics: { id: string; label: string; name?: string }[] }[];
   perspectives: { id: 'current' | 'nextWeeks' | 'nextStep'; label: string; description: string; question: string; snapshot: string }[];
   rules: { minQuestionLength: number; maxQuestionLength: number; reversedChance: number };
   /** UI texts of the steps, keyed by the website key without "reading." (e.g. "layout.basicFree"). */

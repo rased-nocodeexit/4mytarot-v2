@@ -952,7 +952,7 @@ Additive (schema stays 1); `mobile/assets/content/<lang>.json` is regenerated (`
   only (no texts).
 - `spreadsCopy`: `{ nav, hub: { title, intro, compareTitle, compareIntro, howTitle, howParagraphs[], chooseTitle, choose: [{ situation, spread }], faqTitle, faq[], ctaTitle, ctaText, ctaButton }, page: { cards ("{count} …"), diagramTitle, diagramNote, positionsTitle, positionsIntro, whenTitle, notForTitle, questionsTitle, exampleTitle, exampleIntro, exampleQuestion, exampleNote, accessTitle, start, startNote, otherTitle, allSpreads, faqTitle, ctaTitle, ctaText }, access: { free, premium, subscription, freeText, premiumText, subscriptionText, prices } }`.
 - `reading`, the reading tool's steps:
-  `{ topics: [{ id, label, suggestedLayout | null, subtopics: [{ id, label }] }] (7 topics, 36 subtopics), perspectives: [{ id, label, description, question, snapshot }] (3), rules: { minQuestionLength: 10, maxQuestionLength: 500, reversedChance: 0.3 }, copy: { "chooseTheme": "…", "layout.basicFree": "…", "readySubtitleCount": "… {count} …", … } }`
+  `{ topics: [{ id, label, suggestedLayout | null, subtopics: [{ id, label, name }] }] (7 topics, 36 subtopics; `name` is the short subtopic name for buttons and chips, `label` the full website label), perspectives: [{ id, label, description, question, snapshot }] (3), rules: { minQuestionLength: 10, maxQuestionLength: 500, reversedChance: 0.3 }, copy: { "chooseTheme": "…", "layout.basicFree": "…", "readySubtitleCount": "… {count} …", … } }`
   (`copy` keys are the website keys without `reading.`; `{count}` is a placeholder). The website
   preselects `suggestedLayout` when the member may use it.
 

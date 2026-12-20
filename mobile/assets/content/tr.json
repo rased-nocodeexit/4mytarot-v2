@@ -1,5 +1,5 @@
 {
-  "version": "35098718614f57c6",
+  "version": "8dcca3dfec946cc1",
   "schema": 1,
   "lang": "tr",
   "cards": [
@@ -4807,27 +4807,33 @@
         "subtopics": [
           {
             "id": "newLove",
-            "label": "Online Tarot ile Yeni Aşkı Keşfet"
+            "label": "Online Tarot ile Yeni Aşkı Keşfet",
+            "name": "Yeni Aşk"
           },
           {
             "id": "existing",
-            "label": "İlişki Okuması – Online Aşk Tarotu"
+            "label": "İlişki Okuması – Online Aşk Tarotu",
+            "name": "Mevcut İlişki"
           },
           {
             "id": "separation",
-            "label": "Ayrılık – Online Tarot Yorumu"
+            "label": "Ayrılık – Online Tarot Yorumu",
+            "name": "Ayrılık"
           },
           {
             "id": "trust",
-            "label": "Güven ve Kıskançlık – Online Tarot Açılımı"
+            "label": "Güven ve Kıskançlık – Online Tarot Açılımı",
+            "name": "Güven ve Kıskançlık"
           },
           {
             "id": "distance",
-            "label": "Uzun Mesafe İlişkisi"
+            "label": "Uzun Mesafe İlişkisi",
+            "name": "Uzun Mesafe İlişkisi"
           },
           {
             "id": "selfLove",
-            "label": "Kendini Sevmek"
+            "label": "Kendini Sevmek",
+            "name": "Kendini Sevmek"
           }
         ]
       },
@@ -4838,27 +4844,33 @@
         "subtopics": [
           {
             "id": "change",
-            "label": "İş Değişikliği – Online Tarot ile Keşfet"
+            "label": "İş Değişikliği – Online Tarot ile Keşfet",
+            "name": "İş Değişikliği"
           },
           {
             "id": "development",
-            "label": "Kariyer Gelişimi – Online Tarot Açılımı"
+            "label": "Kariyer Gelişimi – Online Tarot Açılımı",
+            "name": "Kariyer Gelişimi"
           },
           {
             "id": "climate",
-            "label": "İş Ortamı – Online Tarot Okuması"
+            "label": "İş Ortamı – Online Tarot Okuması",
+            "name": "İş Ortamı"
           },
           {
             "id": "selfEmployed",
-            "label": "Serbest Çalışma – Online Tarot"
+            "label": "Serbest Çalışma – Online Tarot",
+            "name": "Serbest Çalışma"
           },
           {
             "id": "finance",
-            "label": "Finansal Kararlar – Online Tarot Yorumu"
+            "label": "Finansal Kararlar – Online Tarot Yorumu",
+            "name": "Finansal Kararlar"
           },
           {
             "id": "balance",
-            "label": "İş-Yaşam Dengesi – Online Tarot Okuması"
+            "label": "İş-Yaşam Dengesi – Online Tarot Okuması",
+            "name": "İş-Yaşam Dengesi"
           }
         ]
       },
@@ -4869,23 +4881,28 @@
         "subtopics": [
           {
             "id": "important",
-            "label": "Önemli Bir Karar – Online Tarot Açılımı"
+            "label": "Önemli Bir Karar – Online Tarot Açılımı",
+            "name": "Önemli Bir Karar"
           },
           {
             "id": "change",
-            "label": "Yaşam Değişikliği – Online Tarot Okuması"
+            "label": "Yaşam Değişikliği – Online Tarot Okuması",
+            "name": "Yaşam Değişikliği"
           },
           {
             "id": "move",
-            "label": "Taşınma ve Yeni Başlangıç – Online Tarot"
+            "label": "Taşınma ve Yeni Başlangıç – Online Tarot",
+            "name": "Taşınma ve Yeni Başlangıç"
           },
           {
             "id": "priorities",
-            "label": "Öncelikleri Belirlemek – Online Tarot"
+            "label": "Öncelikleri Belirlemek – Online Tarot",
+            "name": "Öncelikleri Belirlemek"
           },
           {
             "id": "past",
-            "label": "Geçmişi Kapatmak – Online Tarot Okuması"
+            "label": "Geçmişi Kapatmak – Online Tarot Okuması",
+            "name": "Geçmişi Kapatmak"
           }
         ]
       },
@@ -4896,23 +4913,28 @@
         "subtopics": [
           {
             "id": "identity",
-            "label": "Kendini Keşfetmek – Online Tarot Okuması"
+            "label": "Kendini Keşfetmek – Online Tarot Okuması",
+            "name": "Kendini Keşfetmek"
           },
           {
             "id": "blocks",
-            "label": "Engelleri Aşmak – Online Tarot Açılımı"
+            "label": "Engelleri Aşmak – Online Tarot Açılımı",
+            "name": "Engelleri Aşmak"
           },
           {
             "id": "strengths",
-            "label": "Güçlü Yönlerini Tanımak – Online Tarot Okuması"
+            "label": "Güçlü Yönlerini Tanımak – Online Tarot Okuması",
+            "name": "Güçlü Yönlerini Tanımak"
           },
           {
             "id": "fears",
-            "label": "Korkuları Aşmak – Online Tarot Yorumu"
+            "label": "Korkuları Aşmak – Online Tarot Yorumu",
+            "name": "Korkuları Aşmak"
           },
           {
             "id": "goals",
-            "label": "Hedeflerini Belirlemek – Online Tarot Okuması"
+            "label": "Hedeflerini Belirlemek – Online Tarot Okuması",
+            "name": "Hedeflerini Belirlemek"
           }
         ]
       },
@@ -4923,23 +4945,28 @@
         "subtopics": [
           {
             "id": "conflicts",
-            "label": "Aile Çatışmaları"
+            "label": "Aile Çatışmaları",
+            "name": "Aile Çatışmaları"
           },
           {
             "id": "parentChild",
-            "label": "Ebeveyn-Çocuk İlişkisi"
+            "label": "Ebeveyn-Çocuk İlişkisi",
+            "name": "Ebeveyn-Çocuk İlişkisi"
           },
           {
             "id": "friendships",
-            "label": "Arkadaşlıklar"
+            "label": "Arkadaşlıklar",
+            "name": "Arkadaşlıklar"
           },
           {
             "id": "boundaries",
-            "label": "Sınır Koymak"
+            "label": "Sınır Koymak",
+            "name": "Sınır Koymak"
           },
           {
             "id": "reconciliation",
-            "label": "Uzlaşma"
+            "label": "Uzlaşma",
+            "name": "Uzlaşma"
           }
         ]
       },
@@ -4950,23 +4977,28 @@
         "subtopics": [
           {
             "id": "meaning",
-            "label": "Hayatın Anlamını Bulmak"
+            "label": "Hayatın Anlamını Bulmak",
+            "name": "Hayatın Anlamını Bulmak"
           },
           {
             "id": "development",
-            "label": "Ruhani Gelişim"
+            "label": "Ruhani Gelişim",
+            "name": "Ruhani Gelişim"
           },
           {
             "id": "intuition",
-            "label": "Sezgiyi Güçlendirmek"
+            "label": "Sezgiyi Güçlendirmek",
+            "name": "Sezgiyi Güçlendirmek"
           },
           {
             "id": "letGo",
-            "label": "Bırakmayı Öğrenmek"
+            "label": "Bırakmayı Öğrenmek",
+            "name": "Bırakmayı Öğrenmek"
           },
           {
             "id": "peace",
-            "label": "İç Huzur"
+            "label": "İç Huzur",
+            "name": "İç Huzur"
           }
         ]
       },
@@ -4977,19 +5009,23 @@
         "subtopics": [
           {
             "id": "orientation",
-            "label": "Yön Arayışı"
+            "label": "Yön Arayışı",
+            "name": "Yön Arayışı"
           },
           {
             "id": "daily",
-            "label": "Günün İlhamı"
+            "label": "Günün İlhamı",
+            "name": "Günün İlhamı"
           },
           {
             "id": "weekly",
-            "label": "Haftaya Bakış"
+            "label": "Haftaya Bakış",
+            "name": "Haftaya Bakış"
           },
           {
             "id": "free",
-            "label": "Serbest Soru"
+            "label": "Serbest Soru",
+            "name": "Serbest Soru"
           }
         ]
       }

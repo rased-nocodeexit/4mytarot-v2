@@ -1,5 +1,5 @@
 {
-  "version": "3e5c490e3a4d640d",
+  "version": "21477beb487db704",
   "schema": 1,
   "lang": "en",
   "cards": [
@@ -4806,27 +4806,33 @@
         "subtopics": [
           {
             "id": "newLove",
-            "label": "Finding New Love"
+            "label": "Finding New Love",
+            "name": "Finding New Love"
           },
           {
             "id": "existing",
-            "label": "Your Current Relationship"
+            "label": "Your Current Relationship",
+            "name": "Your Current Relationship"
           },
           {
             "id": "separation",
-            "label": "Breakup & Separation"
+            "label": "Breakup & Separation",
+            "name": "Breakup & Separation"
           },
           {
             "id": "trust",
-            "label": "Trust & Jealousy"
+            "label": "Trust & Jealousy",
+            "name": "Trust & Jealousy"
           },
           {
             "id": "distance",
-            "label": "Long-Distance Relationship"
+            "label": "Long-Distance Relationship",
+            "name": "Long-Distance Relationship"
           },
           {
             "id": "selfLove",
-            "label": "Self-Love"
+            "label": "Self-Love",
+            "name": "Self-Love"
           }
         ]
       },
@@ -4837,27 +4843,33 @@
         "subtopics": [
           {
             "id": "change",
-            "label": "Changing Jobs"
+            "label": "Changing Jobs",
+            "name": "Changing Jobs"
           },
           {
             "id": "development",
-            "label": "Career Development"
+            "label": "Career Development",
+            "name": "Career Development"
           },
           {
             "id": "climate",
-            "label": "Work Environment"
+            "label": "Work Environment",
+            "name": "Work Environment"
           },
           {
             "id": "selfEmployed",
-            "label": "Self-Employment"
+            "label": "Self-Employment",
+            "name": "Self-Employment"
           },
           {
             "id": "finance",
-            "label": "Financial Decisions"
+            "label": "Financial Decisions",
+            "name": "Financial Decisions"
           },
           {
             "id": "balance",
-            "label": "Work-Life Balance"
+            "label": "Work-Life Balance",
+            "name": "Work-Life Balance"
           }
         ]
       },
@@ -4868,23 +4880,28 @@
         "subtopics": [
           {
             "id": "important",
-            "label": "An Important Decision"
+            "label": "An Important Decision",
+            "name": "An Important Decision"
           },
           {
             "id": "change",
-            "label": "Life Changes"
+            "label": "Life Changes",
+            "name": "Life Changes"
           },
           {
             "id": "move",
-            "label": "Moving & Fresh Starts"
+            "label": "Moving & Fresh Starts",
+            "name": "Moving & Fresh Starts"
           },
           {
             "id": "priorities",
-            "label": "Setting Priorities"
+            "label": "Setting Priorities",
+            "name": "Setting Priorities"
           },
           {
             "id": "past",
-            "label": "Closing a Chapter"
+            "label": "Closing a Chapter",
+            "name": "Closing a Chapter"
           }
         ]
       },
@@ -4895,23 +4912,28 @@
         "subtopics": [
           {
             "id": "identity",
-            "label": "Self-Discovery"
+            "label": "Self-Discovery",
+            "name": "Self-Discovery"
           },
           {
             "id": "blocks",
-            "label": "Breaking Through Blocks"
+            "label": "Breaking Through Blocks",
+            "name": "Breaking Through Blocks"
           },
           {
             "id": "strengths",
-            "label": "Recognizing Your Strengths"
+            "label": "Recognizing Your Strengths",
+            "name": "Recognizing Your Strengths"
           },
           {
             "id": "fears",
-            "label": "Overcoming Fears"
+            "label": "Overcoming Fears",
+            "name": "Overcoming Fears"
           },
           {
             "id": "goals",
-            "label": "Defining Your Goals"
+            "label": "Defining Your Goals",
+            "name": "Defining Your Goals"
           }
         ]
       },
@@ -4922,23 +4944,28 @@
         "subtopics": [
           {
             "id": "conflicts",
-            "label": "Family Conflicts"
+            "label": "Family Conflicts",
+            "name": "Family Conflicts"
           },
           {
             "id": "parentChild",
-            "label": "Parent-Child Relationship"
+            "label": "Parent-Child Relationship",
+            "name": "Parent-Child Relationship"
           },
           {
             "id": "friendships",
-            "label": "Friendships"
+            "label": "Friendships",
+            "name": "Friendships"
           },
           {
             "id": "boundaries",
-            "label": "Setting Boundaries"
+            "label": "Setting Boundaries",
+            "name": "Setting Boundaries"
           },
           {
             "id": "reconciliation",
-            "label": "Reconciliation"
+            "label": "Reconciliation",
+            "name": "Reconciliation"
           }
         ]
       },
@@ -4949,23 +4976,28 @@
         "subtopics": [
           {
             "id": "meaning",
-            "label": "Finding Meaning in Life"
+            "label": "Finding Meaning in Life",
+            "name": "Finding Meaning in Life"
           },
           {
             "id": "development",
-            "label": "Spiritual Development"
+            "label": "Spiritual Development",
+            "name": "Spiritual Development"
           },
           {
             "id": "intuition",
-            "label": "Strengthening Intuition"
+            "label": "Strengthening Intuition",
+            "name": "Strengthening Intuition"
           },
           {
             "id": "letGo",
-            "label": "Learning to Let Go"
+            "label": "Learning to Let Go",
+            "name": "Learning to Let Go"
           },
           {
             "id": "peace",
-            "label": "Inner Peace"
+            "label": "Inner Peace",
+            "name": "Inner Peace"
           }
         ]
       },
@@ -4976,19 +5008,23 @@
         "subtopics": [
           {
             "id": "orientation",
-            "label": "General Guidance"
+            "label": "General Guidance",
+            "name": "General Guidance"
           },
           {
             "id": "daily",
-            "label": "Today’s Focus"
+            "label": "Today’s Focus",
+            "name": "Today’s Focus"
           },
           {
             "id": "weekly",
-            "label": "The Week Ahead"
+            "label": "The Week Ahead",
+            "name": "The Week Ahead"
           },
           {
             "id": "free",
-            "label": "Your Own Question"
+            "label": "Your Own Question",
+            "name": "Your Own Question"
           }
         ]
       }
