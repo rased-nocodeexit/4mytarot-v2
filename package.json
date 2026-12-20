@@ -13,6 +13,7 @@
     "db:indexes": "tsx scripts/db-indexes.ts",
     "seed": "tsx --conditions=react-server scripts/seed/index.ts",
     "seed:verify": "tsx --conditions=react-server scripts/seed/verify.ts",
+    "seed:store": "tsx --conditions=react-server scripts/seed/store.ts",
     "check": "npm run typecheck && npm run lint && npm run test",
     "db:local": "node scripts/local-mongo.mjs",
     "app:content": "tsx scripts/app/export-content.ts",
