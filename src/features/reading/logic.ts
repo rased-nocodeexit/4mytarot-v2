@@ -32,6 +32,9 @@ export type TopicId = (typeof TOPICS)[number]['id']
 
 export const topicKey = (topic: TopicId) => `reading.topic.${topic}`
 export const subtopicKey = (topic: TopicId, subtopic: string) => `reading.subtopic.${topic}.${subtopic}`
+/** Short names for controls (topic tiles, subtopic buttons, chips); topicKey / subtopicKey are the long labels kept for headings, saved readings and texts. */
+export const topicNameKey = (topic: TopicId) => `topics.${topic}`
+export const subtopicNameKey = (topic: TopicId, subtopic: string) => `reading.subtopicShort.${topic}.${subtopic}`
 
 export type LayoutType =
   | 'basic'

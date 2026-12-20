@@ -4,9 +4,11 @@
  * profiles: ~200 KB in German) are fetched with fetchToolMessages() only once a reading
  * is actually drawn, so the page stays light.
  */
-import { CHINESE_KEYS, ZODIAC_KEYS } from './logic'
+import { CHINESE_KEYS, TOPICS, ZODIAC_KEYS } from './logic'
 
 const zodiacNames = ZODIAC_KEYS.map((k) => `zodiac.${k}`)
+/** Short topic names (`topics.love` …) for the topic tiles and chips of the reading. */
+const topicNames = TOPICS.map((x) => `topics.${x.id}`)
 const chineseNames = [...CHINESE_KEYS.map((k) => `chineseZodiac.${k}`), 'chineseZodiac.yin', 'chineseZodiac.yang']
 
 export const AGE_GATE_KEYS = ['ageGate.', 'common.cancel', 'common.confirm']
@@ -14,6 +16,7 @@ export const AGE_GATE_KEYS = ['ageGate.', 'common.cancel', 'common.confirm']
 /** Steps 1-7 of the main reading. */
 export const READING_FLOW_KEYS = [
   'reading.',
+  ...topicNames,
   'legung.position.',
   'legung.cardBack',
   'legung.result.reversed',

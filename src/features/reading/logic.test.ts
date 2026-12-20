@@ -26,8 +26,10 @@ import {
   resolveSigns,
   shouldConsumeCredit,
   subtopicKey,
+  subtopicNameKey,
   suggestedLayout,
   topicKey,
+  topicNameKey,
   topicTheme,
   widenAccess,
   zodiacContextField,
@@ -144,7 +146,7 @@ describe('signs', () => {
 describe('translation keys used by the reading exist in every language', () => {
   const tables = { de, en, es, fr, it: itTable, tr } as Record<string, Record<string, unknown>>
   const keys = [
-    ...TOPICS.flatMap((t) => [topicKey(t.id), ...t.subtopics.map((s) => subtopicKey(t.id, s))]),
+    ...TOPICS.flatMap((t) => [topicKey(t.id), topicNameKey(t.id), ...t.subtopics.flatMap((s) => [subtopicKey(t.id, s), subtopicNameKey(t.id, s)])]),
     ...Object.values(LAYOUTS).flatMap((l) => [`reading.layout.${l.id}`, `reading.layout.${l.id}Desc`, ...l.positions.flatMap((p) => [positionLabelKey(p, l.id), positionDescKey(p, l.id)])]),
     ...PERSPECTIVES.flatMap((p) => [`reading.perspective.${p}`, `reading.perspective.${p}Desc`, `reading.perspective.${p}Question`, `reading.perspective.${p}Snapshot`]),
     ...ZODIAC_KEYS.flatMap((z) => [`zodiac.${z}`, `zodiacProfile.${z}.love`, `zodiacProfile.${z}.decision`, `legung.result.moonImpulse.${z}`, `legung.result.closingImpulse.zodiac.${z}`]),
