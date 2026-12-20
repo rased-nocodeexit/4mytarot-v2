@@ -72,11 +72,9 @@ Subscriptions are cancelled in your App Store or Google Play settings.
 **X.4 Daily reminder (push notifications).** The reminder is optional and only switched on if you
 choose it; the app asks for permission first. Without an account it is a local notification on
 your device. If you are signed in and have allowed notifications, your device's push token is
-sent to our server together with the platform, language, time zone and the chosen time (or that
-no reminder is wanted), so that we can send the reminder at that time; it is delivered via Expo
+sent to our server together with the platform, language, time zone and the chosen time, so that we can send the reminder at that time; it is delivered via Expo
 (650 Industries, Inc., USA) and Apple Push Notification service or Firebase Cloud Messaging
-(Google). When you switch the reminder off, we stop sending; the push token is deleted when you
-sign out or delete your account (Art. 6(1)(a) GDPR, consent; you can withdraw it at any time in
+(Google). When you switch the reminder off, sign out or delete your account, the push token is deleted from our server (Art. 6(1)(a) GDPR, consent; you can withdraw it at any time in
 the app's settings or your phone's settings).
 
 **X.5 Personal AI interpretation.** The personal interpretation of a reading and the personal
@@ -160,12 +158,9 @@ zu löschen. Abonnements kündigst du in deinen Einstellungen im App Store oder 
 **X.4 Tägliche Erinnerung (Push-Mitteilungen).** Die Erinnerung ist freiwillig und wird nur
 eingeschaltet, wenn du sie wählst; die App fragt vorher um Erlaubnis. Ohne Konto ist sie eine
 lokale Mitteilung auf deinem Gerät. Wenn du angemeldet bist und Mitteilungen erlaubt hast, wird
-das Push-Token deines Geräts zusammen mit Plattform, Sprache, Zeitzone und der gewählten Uhrzeit
-(oder der Angabe, dass keine Erinnerung gewünscht ist) an unseren Server gesendet, damit wir
+das Push-Token deines Geräts zusammen mit Plattform, Sprache, Zeitzone und der gewählten Uhrzeit an unseren Server gesendet, damit wir
 die Erinnerung zu dieser Zeit senden können; zugestellt wird sie über Expo (650 Industries,
-Inc., USA) und den Apple Push Notification service oder Firebase Cloud Messaging (Google). Wenn
-du die Erinnerung ausschaltest, senden wir keine mehr; das Push-Token wird gelöscht, wenn du
-dich abmeldest oder dein Konto löschst (Art. 6 Abs. 1 lit. a DSGVO, Einwilligung; du kannst
+Inc., USA) und den Apple Push Notification service oder Firebase Cloud Messaging (Google). Wenn du die Erinnerung ausschaltest, dich abmeldest oder dein Konto löschst, wird das Push-Token auf unserem Server gelöscht (Art. 6 Abs. 1 lit. a DSGVO, Einwilligung; du kannst
 sie jederzeit in den Einstellungen der App oder deines Telefons widerrufen).
 
 **X.5 Persönliche KI-Deutung.** Die persönliche Deutung einer Legung und die persönlichen Texte
@@ -252,11 +247,9 @@ sobre ti. Las suscripciones se cancelan en los ajustes de la App Store o de Goog
 activa si tú lo eliges; la app te pide permiso antes. Sin cuenta, es una notificación local
 en tu dispositivo. Si has iniciado sesión y has permitido las notificaciones, el token push
 de tu dispositivo se envía a nuestro servidor junto con la plataforma, el idioma, la zona
-horaria y la hora elegida (o la indicación de que no deseas ningún recordatorio), para que
+horaria y la hora elegida, para que
 podamos enviar el recordatorio a esa hora; se entrega a través de Expo (650 Industries, Inc.,
-EE. UU.) y Apple Push Notification service o Firebase Cloud Messaging (Google). Cuando desactivas
-el recordatorio, dejamos de enviarlo; el token push se elimina cuando cierras sesión o eliminas
-tu cuenta (art. 6.1.a RGPD, consentimiento; puedes retirarlo en cualquier momento en los ajustes
+EE. UU.) y Apple Push Notification service o Firebase Cloud Messaging (Google). Cuando desactivas el recordatorio, cierras sesión o eliminas tu cuenta, el token push se elimina de nuestro servidor (art. 6.1.a RGPD, consentimiento; puedes retirarlo en cualquier momento en los ajustes
 de la app o de tu teléfono).
 
 **X.5 Interpretación personal con IA.** La interpretación personal de una tirada y los textos
@@ -342,11 +335,9 @@ l’App Store ou de Google Play.
 si tu le choisis ; l’app te demande d’abord l’autorisation. Sans compte, il s’agit
 d’une notification locale sur ton appareil. Si tu as ouvert une session et autorisé les
 notifications, le jeton push de ton appareil est envoyé à notre serveur avec la plateforme,
-la langue, le fuseau horaire et l’heure choisie (ou l’indication qu’aucun rappel n’est
-souhaité), afin que nous puissions envoyer le rappel à cette heure ; il est délivré via
+la langue, le fuseau horaire et l’heure choisie, afin que nous puissions envoyer le rappel à cette heure ; il est délivré via
 Expo (650 Industries, Inc., États-Unis) et Apple Push Notification service ou Firebase Cloud
-Messaging (Google). Lorsque tu désactives le rappel, nous cessons de l’envoyer ; le jeton
-push est supprimé lorsque tu te déconnectes ou supprimes ton compte (art. 6, par. 1, let. a,
+Messaging (Google). Lorsque tu désactives le rappel, te déconnectes ou supprimes ton compte, le jeton push est supprimé de notre serveur (art. 6, par. 1, let. a,
 RGPD, consentement ; tu peux le retirer à tout moment dans les réglages de l’app ou de
 ton téléphone).
 
@@ -437,11 +428,10 @@ dell’App Store o di Google Play.
 solo se lo scegli; l’app ti chiede prima l’autorizzazione. Senza account è una notifica
 locale sul tuo dispositivo. Se hai effettuato l’accesso e hai consentito le notifiche,
 il token push del tuo dispositivo viene inviato al nostro server insieme a piattaforma,
-lingua, fuso orario e orario scelto (o all’indicazione che non desideri alcun promemoria),
+lingua, fuso orario e orario scelto,
 così che possiamo inviare il promemoria a quell’ora; viene recapitato tramite Expo (650
 Industries, Inc., Stati Uniti) e Apple Push Notification service o Firebase Cloud Messaging
-(Google). Quando disattivi il promemoria, smettiamo di inviarlo; il token push viene cancellato
-quando esci dall’account o elimini il tuo account (art. 6, par. 1, lett. a, GDPR, consenso;
+(Google). Quando disattivi il promemoria, esci dall’account o elimini il tuo account, il token push viene cancellato dal nostro server (art. 6, par. 1, lett. a, GDPR, consenso;
 puoi revocarlo in qualsiasi momento nelle impostazioni dell’app o del tuo telefono).
 
 **X.5 Interpretazione personale con IA.** L’interpretazione personale di una stesa e i testi
@@ -524,11 +514,9 @@ silmesini isteriz. Abonelikler, App Store veya Google Play ayarlarından iptal e
 **X.4 Günlük hatırlatma (push bildirimleri).** Hatırlatma isteğe bağlıdır ve yalnızca
 sen seçersen açılır; uygulama önce izin ister. Hesap olmadan, cihazında yerel bir
 bildirimdir. Oturum açtıysan ve bildirimlere izin verdiysen, hatırlatmayı seçilen saatte
-gönderebilmemiz için cihazının push token'ı platform, dil, saat dilimi ve seçilen saatle
-(veya hatırlatma istenmediği bilgisiyle) birlikte sunucumuza gönderilir; hatırlatma Expo (650
+gönderebilmemiz için cihazının push token'ı platform, dil, saat dilimi ve seçilen saatle birlikte sunucumuza gönderilir; hatırlatma Expo (650
 Industries, Inc., ABD) ve Apple Push Notification service veya Firebase Cloud Messaging (Google)
-üzerinden iletilir. Hatırlatmayı kapattığında göndermeyi bırakırız; push token'ı,
-oturumu kapattığında veya hesabını sildiğinde silinir (GDPR md. 6/1-a, rıza; rızanı
+üzerinden iletilir. Hatırlatmayı kapattığında, oturumu kapattığında veya hesabını sildiğinde push token'ı sunucumuzdan silinir (GDPR md. 6/1-a, rıza; rızanı
 istediğin zaman uygulamanın ayarlarından veya telefonunun ayarlarından geri alabilirsin).
 
 **X.5 Kişisel yapay zekâ yorumu.** Bir açılımın kişisel yorumu ve “Sana özel”
