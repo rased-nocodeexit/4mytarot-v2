@@ -21,7 +21,7 @@ import { blockHtml, documentHtml, imageUrl } from '@/features/share/pdfDoc';
 import { yearCardFaq } from '@/features/tools/pageText';
 import { translate } from '@/i18n/translate';
 import type { Params, StringKey } from '@/i18n/types';
-import { fillTemplate, formatList, possibleYearCards, yearCardFacts } from '@/lib/tarotNumbers';
+import { MAJOR_NUMERALS, fillTemplate, formatList, possibleYearCards, yearCardFacts, yearCardPath } from '@/lib/tarotNumbers';
 
 const content = require('../../assets/content/de.json') as { cards: { id: number; name: string; image: string }[] };
 const tr = (lang: Lang) => (key: StringKey, params?: Params) => translate(lang, key, params);
@@ -257,6 +257,34 @@ describe('tool pages from the tools bundle (Milestone 5)', () => {
     expect(facts).toMatchObject({ year: 2027, steps: '14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10', card: 'Wheel of Fortune', count: cards.size, min: 2029, max: 2070 });
     expect(formatList(['a', 'b', 'c'], 'en', 'disjunction')).toBe('a, b, or c');
     expect(fillTemplate('{year} {x}', { year: 1 })).toBe('1 {x}');
+  });
+});
+
+describe('year card result and yes/no reasons (seo/year-card-yesno)', () => {
+  it.each(LANGS)('has questions, an example and the method section for every year card in %s', (lang) => {
+    const r = bundledTools(lang).yearCard.reflection;
+    expect(r).toBeDefined();
+    expect(r!.cards.map((c) => c.id)).toEqual(Array.from({ length: 22 }, (_, i) => i));
+    for (const c of r!.cards) {
+      expect(c.questions.length).toBeGreaterThanOrEqual(2);
+      expect(c.questions.length).toBeLessThanOrEqual(3);
+      expect(c.example).toBeTruthy();
+    }
+    const texts = [r!.labels.path, r!.labels.questions, r!.labels.example, r!.method.title, ...r!.method.ours, r!.method.note, ...r!.method.differ.flatMap((d) => [d.title, d.text])];
+    for (const text of texts) expect(text).not.toMatch(/[{}]/);
+    expect(r!.method.differ[0]?.text).toContain('14 + 3 + 2027 = 2044');
+  });
+
+  it.each(LANGS)('gives every one of the 78 cards its own yes/no reason in %s', (lang) => {
+    const texts = bundledTools(lang).yesNo.cards.map((c) => c.text);
+    expect(new Set(texts).size).toBe(78);
+  });
+
+  it('writes the path from birthday to card like the website', () => {
+    expect(yearCardPath(14, 3, 2027, 'Wheel of Fortune')).toBe('14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Wheel of Fortune (X)');
+    expect(yearCardPath(10, 10, 2, 'The Fool')).toBe('10 + 10 + 2 = 22 → The Fool (0)');
+    expect(yearCardPath(31, 2, 2027, 'x')).toBe('');
+    expect([MAJOR_NUMERALS[8], MAJOR_NUMERALS[11]]).toEqual(['VIII', 'XI']);
   });
 });
 

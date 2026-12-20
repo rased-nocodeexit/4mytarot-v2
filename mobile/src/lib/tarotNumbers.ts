@@ -90,6 +90,15 @@ export function yearCardSteps(day: number, month: number, year: number): string 
   return steps.join(' → ');
 }
 
+/** Roman numerals of the 22 Major Arcana, Rider-Waite-Smith order (Strength VIII, Justice XI; The Fool 0). */
+export const MAJOR_NUMERALS = ['0', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'] as const;
+
+/** The path from birthday to card, as the website's result shows it: "… = 10 → Wheel of Fortune (X)"; '' for an impossible birthday. */
+export function yearCardPath(day: number, month: number, year: number, name: string): string {
+  const id = yearCard(day, month, year);
+  return id === null ? '' : `${yearCardSteps(day, month, year)} → ${name} (${MAJOR_NUMERALS[id]})`;
+}
+
 /** The birth-card sum written out: "14 + 3 + 1985 = 2002 → 2 + 0 + 0 + 2 = 4". */
 export function birthCardSteps(day: number, month: number, year: number): string {
   const cards = birthCards(day, month, year);

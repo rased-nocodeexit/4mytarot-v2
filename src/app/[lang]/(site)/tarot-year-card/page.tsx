@@ -1,14 +1,16 @@
 /**
  * Tarot year card (v1 pages/YearCard.tsx): calculator island; the method, the card of the
- * year, all 22 themes and the FAQ in the HTML. The year shown follows the Zurich date
+ * year, all 22 themes and the FAQ in the HTML. The result adds the calculation path, questions and
+ * an example per card; the method section says how we count and why other calculators can differ. The year shown follows the Zurich date
  * (coming year from October on), recomputed hourly.
  */
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, Calculator, Check, Globe2 } from 'lucide-react'
+import { ArrowRight, Calculator, Check, Globe2, Scale } from 'lucide-react'
 import { notFound } from 'next/navigation'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { YEAR_CARD_COPY, fillYearCard } from '@core/data/yearCardContent'
+import { YEAR_CARD_REFLECTION, fillReflection, methodExample } from '@core/data/yearCardReflection'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { possibleYearCards, universalYearCard, yearCard, yearCardSteps } from '@core/utils/yearCard'
 import { cardDirectory, currentYearCardYear } from '@/features/reading/server'
@@ -22,7 +24,7 @@ import { JsonLd, faqPage, webApplication } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
-import { CardArt, CardFan, PageHeader, PageSection, SectionTitle, h2Class, liftClass, panelClass } from '@/ui/page'
+import { CardArt, CardFan, PageHeader, PageSection, SectionTitle, h2Class, h3Class, liftClass, panelClass } from '@/ui/page'
 import { Container, buttonClass } from '@/ui/primitives'
 import { ContextLinks } from '@/features/links/ContextLinks'
 import { SpreadLinks } from '@/features/spreads/SpreadLinks'
@@ -58,6 +60,8 @@ export default async function YearCardPage(props: Props) {
   const locale = await resolveLocale(props)
   const [{ t }, { names, lexicon }, year] = await Promise.all([getTranslator(locale), cardDirectory(locale), currentYearCardYear()])
   const copy = YEAR_CARD_COPY[locale]
+  const reflection = YEAR_CARD_REFLECTION[locale]
+  const example = methodExample(names)
   const fill = (text: string, card?: string) => fillYearCard(text, { year, card })
   const universal = universalYearCard(year)
   const possible = possibleYearCards(year)
@@ -96,6 +100,7 @@ export default async function YearCardPage(props: Props) {
             themes={copy.themes.slice(0, 22)}
             lexicon={MAJOR_IDS.map((id) => lexicon[id])}
             monthNames={monthNames(locale)}
+            reflection={{ labels: reflection.labels, cards: reflection.cards }}
             copy={{ form: copy.form, result: copy.result, again: copy.again, readMore: copy.readMore }}
           />
         </ToolStage>
@@ -114,6 +119,33 @@ export default async function YearCardPage(props: Props) {
               </span>
               <span className="pt-1.5">{fillYearCard(copy.example, facts)}</span>
             </p>
+          </div>
+        </section>
+
+        {/* How we count (Rider-Waite-Smith numbering) and why other calculators can give another card. */}
+        <section aria-labelledby="year-card-method" className="grid gap-6 py-10 sm:py-14 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] lg:gap-16">
+          <SectionTitle id="year-card-method" title={reflection.method.title} className="mb-0 lg:sticky lg:top-28 lg:self-start" />
+          <div>
+            <div className="space-y-5 text-lg leading-relaxed text-ink-muted">
+              {reflection.method.ours.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+            <h3 className={cn(h3Class, 'mb-5 mt-10 flex items-center gap-3')}>
+              <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent">
+                <Scale className="size-5" />
+              </span>
+              {reflection.method.differTitle}
+            </h3>
+            <ul className={cn(panelClass, 'divide-y divide-line px-5 sm:px-7')}>
+              {reflection.method.differ.map((d) => (
+                <li key={d.title} className="py-4 leading-relaxed sm:py-5">
+                  <span className="block font-semibold text-ink">{d.title}</span>
+                  <span className="mt-1 block text-ink-muted">{fillReflection(d.text, example)}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 leading-relaxed text-ink">{reflection.method.note}</p>
           </div>
         </section>
 

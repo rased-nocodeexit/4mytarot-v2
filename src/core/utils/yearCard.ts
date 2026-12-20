@@ -69,3 +69,15 @@ export function universalYearCard(year: number): number {
 export function defaultYearCardYear(today: Date): number {
   return today.getMonth() >= 9 ? today.getFullYear() + 1 : today.getFullYear()
 }
+
+/** Roman numerals of the 22 Major Arcana in Rider-Waite-Smith order (index = card id; The Fool is 0). */
+export const MAJOR_NUMERALS = ['0', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'] as const
+
+/**
+ * The full path from birthday to card, as the result shows it:
+ * "14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Rad des Schicksals (X)". A total of 22 ends on
+ * "→ Der Narr (0)". `name` = the card's name in the page language.
+ */
+export function yearCardPath(day: number, month: number, year: number, name: string): string {
+  return `${yearCardSteps(day, month, year)} → ${name} (${MAJOR_NUMERALS[yearCard(day, month, year)]})`
+}

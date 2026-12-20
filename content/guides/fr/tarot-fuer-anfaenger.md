@@ -58,6 +58,8 @@ Le meilleur exercice pour un débutant est aussi le plus simple : tirer une cart
 
 Tu peux le faire avec ton propre jeu ou avec la [carte du jour](/fr/carte-du-jour/), gratuite et sans inscription. En quelques mois, tu auras rencontré la plupart des cartes dans des situations réelles, et c'est ainsi qu'elles se gravent dans la mémoire.
 
+Si tu veux qu'une carte t'accompagne non pas une journée, mais toute une année, tu peux [calculer ta carte de l'année au tarot](/fr/carte-de-l-annee-tarot/). Elle se calcule à partir de ta date d'anniversaire, c'est toujours l'un des 22 arcanes majeurs, et elle s'accompagne de questions sur lesquelles réfléchir au fil des mois. Une bonne façon de vraiment apprivoiser un atout sur la durée.
+
 ## Tirages simples pour débutants
 
 Commence petit. Trois tirages suffisent pour les premiers mois :

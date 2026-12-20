@@ -13,7 +13,8 @@
  */
 import type { Language } from '../i18n/types'
 import type { TarotCardTranslation } from '../data/tarotTranslations/types'
-import { TAROT_YES_NO, YES_NO_LABELS, yesNoExplanation } from '../data/tarotYesNo'
+import { TAROT_YES_NO, YES_NO_LABELS } from '../data/tarotYesNo'
+import { yesNoReason } from '../data/yesNoReasons'
 
 export interface CardMeaningSection {
   id: 'upright' | 'reversed' | 'advice' | 'love' | 'career' | 'spirituality' | 'yesno'
@@ -109,7 +110,7 @@ export function buildCardMeaningSections(
       id: 'yesno',
       heading: h.yesno,
       paragraphs: [
-        `${YES_NO_LABELS[language][answer]}. ${yesNoExplanation(language, card.name, answer)}`,
+        `${YES_NO_LABELS[language][answer]}. ${yesNoReason(language, cardId)}`,
       ],
     },
   ]

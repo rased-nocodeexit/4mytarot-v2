@@ -1,5 +1,5 @@
 {
-  "version": "bd01e48f341b3379",
+  "version": "f9a35b10f2839179",
   "schema": 1,
   "lang": "tr",
   "names": [
@@ -103,392 +103,392 @@
       {
         "id": 0,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Deli evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Deli, yola çıkmayı ve bilinmeyene güvenmeyi temsil eder. Verdiği evet, yolun tamamını henüz göremesen bile ilk adımı atman için seni cesaretlendirir."
       },
       {
         "id": 1,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Büyücü evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Büyücü, bütün araçlarını önündeki masaya dizmiştir. Bu kartın evet cevabı şunu söyler: İhtiyacın olan her şey sende var, şimdi önemli olan onları kullanman."
       },
       {
         "id": 2,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Baş Rahibe net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Baş Rahibe, henüz gizli kalanları korur. Verdiği belki cevabı, daha fazlasını öğrenmeden karar vermemeni ve sezgilerini dinlemeni ister."
       },
       {
         "id": 3,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda İmparatoriçe evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "İmparatoriçe büyümeyi, bolluğu ve özeni temsil eder. Bir evet olarak, bir şeye zaman ve ilgi gösterdiğinde onun serpilebileceğini gösterir."
       },
       {
         "id": 4,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda İmparator evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "İmparator, düzeni ve net kararları temsil eder. Bu kartın evet cevabı, sorumluluk aldığında ve seni taşıyacak bir planın olduğunda geçerlidir."
       },
       {
         "id": 5,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Başrahip net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Başrahip; geleneği, kuralları ve iyi bir öğüdü temsil eder. Verdiği belki cevabı şu anlama gelir: Planının değerlerinle uyuşup uyuşmadığına bak ve güvendiğin birine danış."
       },
       {
         "id": 6,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Aşıklar evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Aşıklar, kalpten verilen bir kararı temsil eder. Bu kartın evet cevabı, değerlerine uyan bir şeye tüm kalbinle bağlandığında geçerlidir."
       },
       {
         "id": 7,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Savaş Arabası evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Savaş Arabası, irade gücünü ve ileriye doğru hareketi temsil eder. Bir evet olarak, dizginleri eline alıp hedefine kararlılıkla ilerlemen için seni yüreklendirir."
       },
       {
         "id": 8,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Güç evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Güç, sabırdan ve şefkatten doğan bir kuvveti gösterir. Bu kartın evet cevabı, sakin ve kararlı kaldığın sürece bu durumun üstesinden gelebileceğini söyler."
       },
       {
         "id": 9,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Ermiş net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Ermiş, netlik bulmak için kenara çekilir. Verdiği belki cevabı, bir yanıtta karar kılmadan önce her şeyi sakin kafayla düşünmeye davet eder."
       },
       {
         "id": 10,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kader Çarkı evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Bu kart değişimi temsil eder. Sembolik bir evet olarak seni şu anda açılan bir fırsatı aramaya davet eder."
       },
       {
         "id": 11,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Adalet net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Adalet tartar, ölçer ve sebep ile sonucu gösterir. Verdiği belki cevabı, sonucun adil ve dürüst davranıp davranmadığına ve tüm gerçekleri bilip bilmediğine bağlı olduğunu söyler."
       },
       {
         "id": 12,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Asılan Adam net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Asılan Adam durur ve olaylara yeni bir açıdan bakar. Verdiği belki cevabı, harekete geçmeden önce beklemeni ve soruya farklı bir gözle bakmanı önerir."
       },
       {
         "id": 13,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Ölüm hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Ölüm, yeniye yer açan bir sonu temsil eder. Bir hayır olarak şunu söyler: İşler eskisi gibi devam edemez; başka bir şeyin başlayabilmesi için bırak."
       },
       {
         "id": 14,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Denge evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Denge, zıtlıkları sabırla birleştirir. Bu kartın evet cevabı sakin bir evettir: Doğru ölçüyü bulur ve hiçbir şeyi zorlamazsan olabilir."
       },
       {
         "id": 15,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Şeytan hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Şeytan, seni olduğun yerde tutan bağımlılıkları ve kalıpları gösterir. Bu kartın hayır cevabı, özgür bir seçimle mi yoksa korku ya da arzuyla mı hareket ettiğini sorar."
       },
       {
         "id": 16,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kule hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kule, ani bir sarsıntıyı temsil eder. Bir hayır olarak, bir şeyin çürük bir temele dayandığını gösterir; üzerine bir şey kurmadan önce ona yakından bak."
       },
       {
         "id": 17,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Yıldız evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Yıldız, zor bir dönemin ardından gelen umudu ve iyileşmeyi temsil eder. Verdiği evet, hedefine güvenmen ve onu inançla izlemen için seni cesaretlendirir."
       },
       {
         "id": 18,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Ay hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Ay belirsizliği, korkuları ve yanılsamaları temsil eder. Bir hayır olarak, neyin gerçek olduğunu daha net görene kadar hiçbir şeyde acele etmemeni önerir."
       },
       {
         "id": 19,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Güneş evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Güneş netliği, neşeyi ve başarıyı temsil eder. Tarottaki en açık evet kartlarından biridir: Aklındaki şey gün ışığına çıkmaya hazır."
       },
       {
         "id": 20,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Mahkeme evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Mahkeme, uyanışı ve içsel bir çağrıyı temsil eder. Bir evet olarak, muhasebe yapman ve uzun zamandır içinde hissettiğin bir kararın peşinden gitmen için seni yüreklendirir."
       },
       {
         "id": 21,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Dünya evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Dünya, tamamlanmayı ve başarılı bir sonu temsil eder. Verdiği evet, bir döngünün kapanabileceğini ve yeni bölüme hazır olduğunu gösterir."
       },
       {
         "id": 22,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Ası enerji dolu bir kıvılcımdır. Bir evet olarak coşkuyu ve taze bir başlangıcı temsil eder; bu ivmeyi elindeyken kullan."
       },
       {
         "id": 23,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların İkisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların İkisi uzaklara bakar ve bir sonraki adımı planlar. Bu kartın evet cevabı, seni alışık olduğun sınırların ötesine taşıyan planlar için geçerlidir."
       },
       {
         "id": 24,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Üçü evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Üçü, gemilerin dönüşünü izler: İlk sonuçlar görünmeye başlamıştır. Verdiği evet, ileriye bakmaya devam etmen ve vazgeçmemen için seni cesaretlendirir."
       },
       {
         "id": 25,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Dörtlüsü evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Dörtlüsü kutlamayı, aidiyeti ve güvenli bir yuvayı temsil eder. Bir evet olarak, sevinçle bekleyebileceğin sağlam bir şeyin oluşabileceğini gösterir."
       },
       {
         "id": 26,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Asaların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Asaların Beşlisi çekişmeyi ve güç yarışını gösterir. Bu kartın hayır cevabı şu anlama gelir: Herkes başka bir yöne çektikçe kimse ilerleyemez; önce çatışmaları çöz."
       },
       {
         "id": 27,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Altısı evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Altısı takdiri ve başarıyı temsil eder. Verdiği evet, emeğinin görülebileceğini gösterir; kendini göstermekten çekinme."
       },
       {
         "id": 28,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Asaların Yedilisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Asaların Yedilisi, direnişe karşı yerini savunur. Bu kartın belki cevabı, davana ne kadar inandığına ve onun için ayağa kalkmaya hazır olup olmadığına bağlıdır."
       },
       {
         "id": 29,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Sekizlisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Sekizlisi hızı ve çabuk gelişmeleri temsil eder. Bir evet olarak, işlerin hareketlendiğini söyler; bir fırsat belirdiğinde hızlı davran."
       },
       {
         "id": 30,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Asaların Dokuzlusu net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Asaların Dokuzlusu yorgun düşmüştür ama henüz bitmemiştir. Verdiği belki cevabı, son etap için yeterli gücün olup olmadığını ya da önce destek mi araman gerektiğini sorar."
       },
       {
         "id": 31,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Asaların Onlusu hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Asaların Onlusu, kendisine iyi gelenden fazlasını taşır. Bu kartın hayır cevabı, bir şeyleri devretmeden üstüne yeni bir yük almamanı önerir."
       },
       {
         "id": 32,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Prensi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Prensi meraklıdır ve fikirlerle doludur. Verdiği evet, henüz yolun başında olsan bile yeni bir şey denemeye ve ondan öğrenmeye davet eder."
       },
       {
         "id": 33,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Şövalyesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Şövalyesi tutkuyla atılır. Bu kartın evet cevabı enerjiktir; yalnızca bu hızda büyük resmi gözden kaçırmamaya dikkat et."
       },
       {
         "id": 34,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Kraliçesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Kraliçesi özgüven ve sıcaklık yayar. Verdiği evet, seni heyecanlandıran şey için cesurca ayağa kalkman için seni yüreklendirir."
       },
       {
         "id": 35,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Asaların Kralı evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Asaların Kralı bir vizyona sahiptir ve başkalarını da peşinden sürükler. Bu kartın evet cevabı, inisiyatif almaya ve sorumluluğu taşımaya hazır olduğunda geçerlidir."
       },
       {
         "id": 36,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Ası, duyguyla taşan bir kupadır. Bir evet olarak aşkta, dostlukta ya da yaratıcılıkta yeni bir başlangıcı temsil eder; kalbini buna aç."
       },
       {
         "id": 37,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların İkisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların İkisi, eşit düzeyde buluşan iki insanı gösterir. Bu kartın evet cevabı bağ kurmaktan, karşılıklı sevgiden ve iyi bir ortaklıktan yanadır."
       },
       {
         "id": 38,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Üçü evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Üçü dostluğu ve birlikteliği kutlar. Bir evet olarak, başkalarıyla paylaştığında her şeyin daha kolay ve daha güzel olduğunu söyler."
       },
       {
         "id": 39,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kupaların Dörtlüsü net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kupaların Dörtlüsü düşüncelere öyle dalmıştır ki önündeki teklifi görmez. Verdiği belki cevabı, bu konu sana gerçekten mi önemsiz geliyor yoksa şu an sadece bakmıyor musun, diye sorar."
       },
       {
         "id": 40,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kupaların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kupaların Beşlisi, kaybedilenin yasını tutar. Bu kartın hayır cevabı gözünü diktiğin yol içindir; arkanı dönersen hâlâ iki dolu kupanın durduğunu görürsün."
       },
       {
         "id": 41,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Altısı evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Altısı anıları, masumiyeti ve küçük incelikleri temsil eder. Verdiği evet yumuşaktır; özellikle tanıdık şeyler ve eski bağlarla ilgili sorular için geçerlidir."
       },
       {
         "id": 42,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kupaların Yedilisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kupaların Yedilisi pek çok cazip seçenek gösterir, ama hepsi gerçek değildir. Bu kartın belki cevabı, hayal ile gerçekten hayata geçirebileceklerini birbirinden ayırmanı önerir."
       },
       {
         "id": 43,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kupaların Sekizlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kupaların Sekizlisi, artık onu doyurmayan bir şeye sırtını döner. Bu kartın hayır cevabı, yoluna devam etmen ve sana gerçekten uyanı araman için bir davettir."
       },
       {
         "id": 44,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Dokuzlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Dokuzlusu geleneksel olarak dilek kartı olarak bilinir. Verdiği evet hoşnutluğu ve içten bir dileğin gerçekleşebileceği ihtimalini temsil eder."
       },
       {
         "id": 45,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Onlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Onlusu uyumu, aileyi ve paylaşılan mutluluğu temsil eder. Bir evet olarak, kendini güvende ve evinde hissettiğin bir bağdan yanadır."
       },
       {
         "id": 46,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Prensi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Prensi duygusal bir mesaj ya da bir sürpriz getirir. Bu kartın evet cevabı, seni etkileyen şeye açık ve oyunbaz bir şekilde karşılık vermeni teşvik eder."
       },
       {
         "id": 47,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Şövalyesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Şövalyesi kalpten gelen bir teklifle çıkagelir. Verdiği evet romantiktir; duygularının peşinden git ama gerçekleri de gözden kaçırma."
       },
       {
         "id": 48,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Kraliçesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Kraliçesi derinden hisseder ve iyi dinler. Bu kartın evet cevabı, sezgine güvendiğinde ve kendine de başkalarına da şefkatle yaklaştığında geçerlidir."
       },
       {
         "id": 49,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kupaların Kralı evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kupaların Kralı, duygular yoğunlaştığında bile sakin kalır. Bir evet olarak, dengeli ve cömert kalırsan bu durumdan iyi çıkabileceğini gösterir."
       },
       {
         "id": 50,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Kılıçların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Kılıçların Ası sisi yarar ve netlik getirir. Bir evet olarak açık bir kavrayışı ve gerçeği söyleme cesaretini temsil eder."
       },
       {
         "id": 51,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kılıçların İkisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kılıçların İkisi, gözleri bağlı hâlde iki seçeneği dengede tutar. Bu kartın belki cevabı şunu söyler: Bakmadığın sürece karar tıkalı kalır."
       },
       {
         "id": 52,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kılıçların Üçü hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kılıçların Üçü acıyı, hayal kırıklığını ve kederi gösterir. Bu kartın hayır cevabı seni incitebilecek bir durumdan korur; duygularını ciddiye al."
       },
       {
         "id": 53,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kılıçların Dörtlüsü net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kılıçların Dörtlüsü dinlenmeyi ve toparlanmayı temsil eder. Verdiği belki cevabı “şimdi değil” demektir; karar vermeden önce kendine bir mola ver."
       },
       {
         "id": 54,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kılıçların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kılıçların Beşlisi, getirdiğinden fazlasına mal olan bir zaferi gösterir. Bu kartın hayır cevabı, bu kavganın sana gerçekten değip değmeyeceğini sorar."
       },
       {
         "id": 55,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kılıçların Altısı net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kılıçların Altısı daha sakin sulara doğru bir geçişi gösterir. Verdiği belki cevabı, eskiyi geride bırakıp bu geçişe izin verirsen işlerin düzelebileceğini söyler."
       },
       {
         "id": 56,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kılıçların Yedilisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kılıçların Yedilisi gizliliği ve kaçamak davranmayı temsil eder. Bir hayır olarak, işin içindeki herkesin, sen de dahil, dürüst olup olmadığına yakından bakmanı önerir."
       },
       {
         "id": 57,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kılıçların Sekizlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kılıçların Sekizlisi, bağları gevşek olduğu hâlde kendini kapana kısılmış hisseder. Bu kartın hayır cevabı, korkularının içinde takılı kaldığın sürece geçerlidir; çıkış yolu sandığından yakın."
       },
       {
         "id": 58,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kılıçların Dokuzlusu hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kılıçların Dokuzlusu gece uyanık yatıp kaygılanır. Bu kartın hayır cevabı, şu an konuşanın endişelerin olduğunu gösterir; kararını yeniden net düşünebildiğinde ver."
       },
       {
         "id": 59,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Kılıçların Onlusu hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Kılıçların Onlusu acı verici bir son noktayı temsil eder. Bir hayır olarak, bu yolun tükendiğini söyler; yine de ufukta yeni bir gün ağarmaktadır."
       },
       {
         "id": 60,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kılıçların Prensi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kılıçların Prensi uyanıktır, meraklıdır ve çok soru sorar. Verdiği belki cevabı, bir şeye bağlanmadan önce bilgi toplamanı önerir."
       },
       {
         "id": 61,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kılıçların Şövalyesi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kılıçların Şövalyesi kararlı ama aceleci bir şekilde ileri atılır. Bu kartın belki cevabı, özenle mi davrandığına yoksa yalnızca hızlı olmak mı istediğine bağlıdır."
       },
       {
         "id": 62,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kılıçların Kraliçesi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kılıçların Kraliçesi açık ve dürüst bir şekilde yargılar. Verdiği belki cevabı, gerçekleri soğukkanlılıkla incelemeni ve hayallerinin seni yönlendirmesine izin vermemeni ister."
       },
       {
         "id": 63,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Kılıçların Kralı net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Kılıçların Kralı akılla ve sağlam ilkelerle karar verir. Bu kartın belki cevabı, gerekçelerin tarafsız bir incelemeye dayanıyorsa evete yaklaşır."
       },
       {
         "id": 64,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Ası evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Ası, örneğin işte ya da parayla ilgili somut bir fırsatı temsil eder. Verdiği evet, sağlam bir temel atman ve bu şansı değerlendirmen için seni davet eder."
       },
       {
         "id": 65,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Tılsımların İkisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Tılsımların İkisi aynı anda birkaç işi idare eder. Bu kartın belki cevabı, kendini fazla yormadan dengeni koruyup koruyamayacağına bağlıdır."
       },
       {
         "id": 66,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Üçü evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Üçü ekip çalışmasını ve iyi işçiliği temsil eder. Bir evet olarak, birlikte çalışmanın ve gerçek ustalığın başarıya katkı sağladığını gösterir."
       },
       {
         "id": 67,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Tılsımların Dörtlüsü net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Tılsımların Dörtlüsü sahip olduklarına sıkıca tutunur. Verdiği belki cevabı, şu an güvenliğin sana yeni bir şeye yer açma şansından daha önemli olup olmadığını sorar."
       },
       {
         "id": 68,
         "answer": "no",
-        "text": "Evet/hayır sorusunda Tılsımların Beşlisi hayıra yakındır: seni neyin durdurduğuna ya da uyardığına bak."
+        "text": "Tılsımların Beşlisi yoksunluğu ve dışarıda kalmışlık hissini gösterir. Bu kartın hayır cevabı, yardım istemeyi sana hatırlatır; ışığı yanan pencere çok yakında."
       },
       {
         "id": 69,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Altısı evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Altısı dengeli bir alıp vermeyi temsil eder. Verdiği evet, özellikle destek adilce akıyorsa ve kimse eksik kalmıyorsa geçerlidir."
       },
       {
         "id": 70,
         "answer": "maybe",
-        "text": "Evet/hayır sorusunda Tılsımların Yedilisi net bir işaret vermez: cevap bir sonraki adımına bağlıdır."
+        "text": "Tılsımların Yedilisi, büyüyene bakar ve hasadı bekler. Bu kartın belki cevabı, sonucu görebilmen için biraz daha sabır gerektiğini söyler."
       },
       {
         "id": 71,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Sekizlisi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Sekizlisi becerileri üzerinde özenle çalışır. Bir evet olarak, çalışkanlığın ve pratiğin karşılığını verebileceğini gösterir; devam et."
       },
       {
         "id": 72,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Dokuzlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Dokuzlusu kendi kurduğu hayatın tadını çıkarır. Bu kartın evet cevabı bağımsızlıktan ve kendi başarının sevincinden yanadır."
       },
       {
         "id": 73,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Onlusu evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Onlusu kalıcı refahı ve aile desteğini temsil eder. Bir evet olarak, uzun vadede güvence sağlayan planlardan yanadır."
       },
       {
         "id": 74,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Prensi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Prensi sabırla ve ayakları yere basarak öğrenir. Verdiği evet, bir planı adım adım ve pratik bir akılla ele alman için seni cesaretlendirir."
       },
       {
         "id": 75,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Şövalyesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Şövalyesi yavaş ama güvenilir bir şekilde ilerler. Bu kartın evet cevabı bir gecede gelmez: Sabır ve azimle hedefine ulaşabilirsin."
       },
       {
         "id": 76,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Kraliçesi evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Kraliçesi kendine ve başkalarına sıcak ve pratik bir şekilde özen gösterir. Verdiği evet, sana güven duygusu ve sağlam bir temel veren her şey için geçerlidir."
       },
       {
         "id": 77,
         "answer": "yes",
-        "text": "Evet/hayır sorusunda Tılsımların Kralı evet anlamına gelir: kartın enerjisi niyetini destekler."
+        "text": "Tılsımların Kralı istikrarı, deneyimi ve maddi başarıyı temsil eder. Bir evet olarak, düşünülmüş ve güvenilir bir yaklaşımın meyve verebileceğini gösterir."
       }
     ],
     "table": {
@@ -1929,6 +1929,244 @@
           "answer": "Evet, o kişinin doğum gününün yalnızca gün ve ayı yeterlidir. Hesaplama herkes için aynı ve ücretsizdir; girdiğin hiçbir veriyi kaydetmiyoruz."
         }
       ]
+    },
+    "reflection": {
+      "labels": {
+        "path": "Kartın nasıl hesaplandı",
+        "questions": "Yılın için sorular",
+        "example": "Bu kartla nasıl çalışabilirsin"
+      },
+      "cards": [
+        {
+          "id": 0,
+          "questions": [
+            "Bu yıl her şeyi önceden bilmeden neyi denemek istersin?",
+            "Şimdiye kadar hangi kaygı seni öylece başlamaktan alıkoydu?",
+            "Kendine hata yapma izni verseydin ne yapardın?"
+          ],
+          "example": "Her çeyrek için daha önce hiç yapmadığın bir şey planla: bir kurs, tek başına bir günübirlik gezi, yeni bir hobi. Ardından kendinle ilgili ne öğrendiğini kısaca not al."
+        },
+        {
+          "id": 1,
+          "questions": [
+            "Sana kolay geldiği hâlde neredeyse hiç kullanmadığın beceri hangisi?",
+            "Gereken her şeye sahip olduğun hâlde hangi projeyi erteliyorsun?",
+            "Bu hafta atabileceğin somut ilk adım nasıl görünüyor?"
+          ],
+          "example": "Bir süredir aklında olan bir projeyi yaz ve altına ona şimdiden katabileceğin her şeyi sırala. Sonra ilk adım için takvimine sabit bir tarih koy."
+        },
+        {
+          "id": 2,
+          "questions": [
+            "İç sesin seni en son ne zaman doğru yönlendirdi?",
+            "Gerçekten ne istediğini duyabilmek için nerede daha fazla sessizliğe ihtiyacın var?",
+            "Bu yıl hangi soruyu hemen cevaplamak yerine açık bırakabilirsin?"
+          ],
+          "example": "Önemli kararlardan önce bir gün dur ve gerekçeleri toplamadan önce ilk sezgini yaz. Yılın sonunda bu sezginin sana kaç kez iyi yol gösterdiğine bak."
+        },
+        {
+          "id": 3,
+          "questions": [
+            "Bu yıl neyi büyütmek istersin: kendinde mi, bir ilişkide mi, yoksa evinde mi?",
+            "Başkaları için oradayken kendine ne kadar iyi bakıyorsun?",
+            "Yalnızca başarmak yerine nerede daha çok keyif almaya izin verebilirsin?"
+          ],
+          "example": "Yılın başında bir şey ek: bir saksı aromatik bitki, küçük bir çiçek tarhı ya da yaratıcı bir proje başlat ve ona düzenli olarak özen göster. Bunu yaparken hayatında şu an neyin bakıma ihtiyacı olduğunu kendine sor."
+        },
+        {
+          "id": 4,
+          "questions": [
+            "Hayatının hangi alanı bu yıl daha fazla düzene ihtiyaç duyuyor?",
+            "Neyin sorumluluğunu almaya hazırsın?",
+            "Nerede daha net sınırlar çizmek istersin?"
+          ],
+          "example": "Senin için önemli bir hedef için üç aşamalı basit bir plan yap ve bu aşamaları takvimine yaz. Her ay on dakikanı nerede durduğuna bakmaya ayır."
+        },
+        {
+          "id": 5,
+          "questions": [
+            "Bu yıl hangi değerlerini daha bilinçli yaşamak istersin?",
+            "Kimden öğrenmek istersin, peki sen kime bir şey öğretebilirsin?",
+            "Hangi kural ya da alışkanlık sana gerçekten yardımcı oluyor, hangisini ise yalnızca başkalarından devraldın?"
+          ],
+          "example": "Bu yıl derinleşmek istediğin bir konu seç ve ondan öğrenebileceğin bir kurs, bir kitap ya da bir kişi bul. Daha sonra öğrendiklerini başka birine aktar."
+        },
+        {
+          "id": 6,
+          "questions": [
+            "Önünde, tüm kalbinle arkasında durmak istediğin hangi karar var?",
+            "Hangi ilişkiler sana iyi geliyor, hangileri enerjini tüketiyor?",
+            "Kararların nerede henüz değerlerinle örtüşmüyor?"
+          ],
+          "example": "Bir seçimle karşılaştığında, her seçeneğin hangi değerini güçlendirdiğini yaz. Ayrıca her ay senin için önemli olan biriyle bilinçli olarak zaman geçir."
+        },
+        {
+          "id": 7,
+          "questions": [
+            "Yıl sonuna kadar hangi hedefe ulaşmak istersin?",
+            "İçindeki hangi güçler farklı yönlere çekiyor?",
+            "Rüzgâr tersten estiğinde rotanda kalmana ne yardımcı oluyor?"
+          ],
+          "example": "Yıl için net bir hedef belirle ve onu görebileceğin bir yere asacağın bir kâğıda yaz. Her pazar, önümüzdeki hafta seni ona yaklaştıracak bir adımı not et."
+        },
+        {
+          "id": 8,
+          "questions": [
+            "Bu yıl hangi durumda daha sakin ve sabırlı tepki vermek istersin?",
+            "Nerede kendine daha nazik davranabilirsin?",
+            "İçinde, başkalarının belki henüz görmediği nasıl bir cesaret var?"
+          ],
+          "example": "Bir şey canını sıktığında, cevap vermeden önce üç kez derin nefes al ve akşam konuşmanın nasıl geçtiğini not et. Birkaç hafta sonra sakin kalmanın ne kadar güç taşıdığını göreceksin."
+        },
+        {
+          "id": 9,
+          "questions": [
+            "Gündelik hayatın gürültüsünü kıstığında senin için gerçekten önemli olan ne?",
+            "Net düşünebilmek için ne kadar yalnız kalmaya ihtiyacın var?",
+            "Uzun zamandır başkalarında aradığın hangi cevap belki de kendi içinde?"
+          ],
+          "example": "Ayda bir kez yarım günü telefonsuz ve randevusuz bırak: bir yürüyüş, günlüğün ya da sadece sessizlik için. Ardından aklına gelen düşünceleri yaz."
+        },
+        {
+          "id": 10,
+          "questions": [
+            "Hangi değişim yaklaşıyor ve onu nasıl karşılamak istersin?",
+            "Ne senin elinde, neyi ise bırakabilirsin?",
+            "Esnek kalırsan hangi fırsat açılabilir?"
+          ],
+          "example": "Yılın başında hayatının hangi alanlarının değişmekte olduğunu yaz. Beklenmedik bir kapı açıldığında, ondan geçmek isteyip istemediğini bilinçli olarak kendine sor ve kararını not et."
+        },
+        {
+          "id": 11,
+          "questions": [
+            "Bu yıl nerede kendine ve başkalarına karşı daha dürüst olmak istersin?",
+            "Hangi açık meseleyi adil bir şekilde çözmek istersin?",
+            "Davranışlarının hangi sonuçlarını daha bilinçli fark etmek istersin?"
+          ],
+          "example": "Önemli bir karardan önce lehte ve aleyhte gerekçeleri yan yana yaz ve sonucun herkes için adil olup olmadığını kendine sor. Yıl içinde uzun süredir ertelediğin bir meseleyi çöz."
+        },
+        {
+          "id": 12,
+          "questions": [
+            "Şu an nerede takıldın ve oraya farklı bir gözle baksan ne değişirdi?",
+            "Kontrol etmek istesen bile neyi bırakabilirsin?",
+            "Ne için durup bir mola vermeye değer?"
+          ],
+          "example": "Kendini sıkışmış hissettiğinde, durumu başka birinin gözünden anlat: bir arkadaşının, bir iş arkadaşının ya da daha yaşlı hâlinin. Yeni bir bakış açısı çoğu zaman gözden kaçırdığın bir yolu gösterir."
+        },
+        {
+          "id": 13,
+          "questions": [
+            "Yeniye yer açılması için bu yıl ne sona erebilir?",
+            "Artık sana iyi gelmediği hâlde neye tutunuyorsun?",
+            "Bir vedayı bilinçli olarak nasıl şekillendirmek istersin?"
+          ],
+          "example": "Yılın başında artık ihtiyaç duymadığın alışkanlıkların, eşyaların ya da yükümlülüklerin bir listesini yap ve her ay bunlardan birine veda et. Yerine neyin geldiğini not et."
+        },
+        {
+          "id": 14,
+          "questions": [
+            "Şu an nerede doğru ölçüyü kaçırıyorsun: fazlası mı var, eksiği mi?",
+            "Hayatındaki hangi zıtlıkları daha iyi bir araya getirmek istersin?",
+            "Hiçbir şeyi zorlamadığında neler yolunda gidiyor?"
+          ],
+          "example": "Dengenin bozulduğu bir alan seç, örneğin iş ve dinlenme, ve onu küçük adımlarla değiştir; mesela her hafta kendine yarım saat daha fazla mola vererek. Bunun ruh hâline nasıl yansıdığını gözlemle."
+        },
+        {
+          "id": 15,
+          "questions": [
+            "Hangi alışkanlık ya da bağımlılık seni istediğinden daha sıkı tutuyor?",
+            "Aslında hayır demek isterken nerede evet diyorsun?",
+            "Kendine daha fazla özgürlük tanısan ne değişirdi?"
+          ],
+          "example": "Seni rahatsız eden bir alışkanlık seç, örneğin bitmeyen ekran kaydırma, ve bir hafta boyunca ne zaman ortaya çıktığını gözlemle. Sonra o anlarda onun yerine sana gerçekten iyi gelen bir şey koy."
+        },
+        {
+          "id": 16,
+          "questions": [
+            "Hayatında ne çürük bir zemin üzerinde duruyor?",
+            "Henüz yüksek sesle söylemesen de hangi gerçeği şimdiden hissediyorsun?",
+            "Bir sarsıntının ardından neyi daha yeni ve daha dürüst biçimde yeniden kurmak istersin?"
+          ],
+          "example": "Beklenmedik bir şey olduğunda, çözüm aramadan önce bunun neyi gün yüzüne çıkardığını yaz. Sonra bu daha dürüst temel üzerinde neye yeniden başlamak istediğini kendine sor."
+        },
+        {
+          "id": 17,
+          "questions": [
+            "Dürüst olmak gerekirse, bu yıl neyi umuyorsun?",
+            "Zor bir dönemin ardından yeniden güven bulmana ne yardımcı oluyor?",
+            "Hangi hedef sana yol gösteren bir yıldız olabilir?"
+          ],
+          "example": "Yılın başında kendine bu yıldan ne umduğunu anlatan bir mektup yaz ve onu yazın ve yıl sonunda yeniden oku. Arada düzenli olarak sana güç veren bir şey yap, örneğin doğada vakit geçir."
+        },
+        {
+          "id": 18,
+          "questions": [
+            "Şu an hangi korkular kararlarını etkiliyor?",
+            "Henüz adını koyamadan neyi seziyorsun?",
+            "Aceleci davranmadan belirsizlikle nasıl yaşayabilirsin?"
+          ],
+          "example": "Bir rüya ya da ruh hâli günlüğü tut ve her sabah birkaç dakika aklını meşgul eden şeyleri yaz. Bir şey seni tedirgin ettiğinde, karar vermeden önce güvendiğin biriyle konuş."
+        },
+        {
+          "id": 19,
+          "questions": [
+            "Sana gerçek bir neşe veren ne ve yılına bundan nasıl daha fazla katabilirsin?",
+            "Bu yıl ne için görünür olmak istersin?",
+            "Başarını ve sıcaklığını kiminle paylaşmak istersin?"
+          ],
+          "example": "Seni mutlu eden küçük şeylerin bir listesini yap ve her hafta en az birini programına koy. Ayrıca küçükler de dahil her başarını, senin için önemli olan insanlarla bilinçli olarak kutla."
+        },
+        {
+          "id": 20,
+          "questions": [
+            "Bu yıl hangi içsel çağrının peşinden gitmek istersin?",
+            "Son yıllarda öğrendiğin hangi şeyi şimdi kullanabilirsin?",
+            "Kendinle ilgili hangi eski hikâyeyi geride bırakabilirsin?"
+          ],
+          "example": "Yılın başında bir muhasebe yap: Son yıllarda seni neyin şekillendirdiğini ve bundan ne aldığını yaz. Sonra uzun zamandır ertelediğin bir kararı seç ve yılın ortasına kadar onu ver."
+        },
+        {
+          "id": 21,
+          "questions": [
+            "Bu yıl hangi bölümü kapatmak istersin?",
+            "Neye gururla dönüp bakabilirsin?",
+            "Bu döngü kapandığında sırada neye başlamak istersin?"
+          ],
+          "example": "Uzun zamandır neredeyse bitmiş duran bir işi tamamla ve bu bitişi bilinçli olarak kutla. Ardından o işin başından bu yana ne kadar yol kat ettiğini yaz."
+        }
+      ],
+      "method": {
+        "title": "Hesaplama yöntemimiz ve kart numaralandırması",
+        "ours": [
+          "Doğum gününün gün ve ayını, seçtiğin yılın tam sayısına ekleriz. Ardından sayı 22 ya da daha küçük olana kadar toplamın rakamlarını tekrar tekrar toplarız. Doğum yılın hesaba katılmaz; 29 Şubat ise her yıl 29 + 2 olarak sayılır.",
+          "Çıkan sayı, kartın Rider-Waite-Smith tarotundaki numarasıdır: Güç VIII, Adalet ise XI numaralıdır. 22, destede 0 numarasını taşıyan Deli kartını temsil eder. Böylece sonuç her zaman 22 Büyük Arkana kartından biri olur."
+        ],
+        "differTitle": "Başka hesaplayıcılar neden farklı bir kart verebilir?",
+        "differ": [
+          {
+            "title": "Sayılar yerine rakamlar",
+            "text": "Bazı hesaplayıcılar tarihi ve yılı önce tek tek rakamlara ayırır. 14 Mart 2027 için biz 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 (Kader Çarkı) hesaplarız; yalnızca rakamların toplamı ise 1 + 4 + 3 + 2 + 0 + 2 + 7 = 19 (Güneş) sonucunu verir."
+          },
+          {
+            "title": "Farklı indirgeme kuralları",
+            "text": "Bazıları geriye 1 ile 9 arasında tek bir rakam kalana kadar toplamaya devam eder, büyük toplamlardan rakamları toplamak yerine 22 çıkarır ya da 22’yi Deli olarak saymaz."
+          },
+          {
+            "title": "Farklı numaralandırma",
+            "text": "Marsilya Tarotu’nda ve Thoth tarotunda Adalet VIII, Güç ise XI numaralıdır (Thoth destesinde bu kartların adı Ayar ve Şehvet’tir). Bu numaralarla hesaplayan biri, 8 ve 11’de diğer karta ulaşır."
+          },
+          {
+            "title": "Başka bir yıl, başka bir başlangıç",
+            "text": "Doğum yılını da eklemek yıl kartını değil, doğum kartını verir. Bazıları ise yıl kartını ancak doğum gününden itibaren geçerli sayar; o güne kadar bir önceki yılın kartı geçerli kalır. Biz tam olarak senin seçtiğin yılla hesaplarız."
+          },
+          {
+            "title": "Herkes için yılın kartı",
+            "text": "Bazı siteler yalnızca yılın rakamlarını toplar. Bu kart herkes için aynıdır; biz onu sana ayrıca “yılın kartı” olarak gösteriyoruz."
+          }
+        ],
+        "note": "Bu yöntemlerin hiçbiri diğerlerinden daha doğru değildir. Önemli olan tek bir yöntemde kalman; böylece yıl kartlarını yıllar içinde karşılaştırabilirsin."
+      }
     }
   },
   "quickDraw": {

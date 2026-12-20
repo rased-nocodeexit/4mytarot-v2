@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { TAROT_YES_NO, YES_NO_LABELS, type YesNo } from '@core/data/tarotYesNo'
 import { YES_NO_COPY } from '@core/data/yesNoContent'
+import { YES_NO_REASONS } from '@core/data/yesNoReasons'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { cardDirectory } from '@/features/reading/server'
 import { EntertainmentDisclaimer, ToolLinks } from '@/features/reading/ToolContent'
@@ -69,6 +70,7 @@ export default async function YesNoPage(props: Props) {
             locale={locale}
             names={names}
             lexicon={lexicon}
+            reasons={YES_NO_REASONS[locale]}
             copy={{ questionPlaceholder: copy.questionPlaceholder, draw: copy.draw, again: copy.again, yourCard: copy.yourCard }}
           />
         </ToolStage>

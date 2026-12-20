@@ -290,6 +290,12 @@ export interface ToolsBundle {
      */
     list?: { title: string; intro: string; year: string; heading: string; sums: string; notInYear: string };
     faq?: ToolFaq;
+    /**
+     * Result headings, per card (id 0–21) two or three reflection questions and a practical
+     * example, and the page's method section (how the card is counted, why other calculators
+     * can differ). Optional: older bundles have none.
+     */
+    reflection?: YearCardReflection;
   };
   /** Milestone 5: labels of the instant three-card draw (screen /quick-draw). */
   quickDraw?: QuickDrawCopy;
@@ -297,6 +303,12 @@ export interface ToolsBundle {
   lifePath?: LifePathBundle;
   /** Milestone 4: the Rauhnächte (German only; the season the server built the bundle for). */
   rauhnaechte?: RauhnaechteBundle;
+}
+
+export interface YearCardReflection {
+  labels: { path: string; questions: string; example: string };
+  cards: { id: number; questions: string[]; example: string }[];
+  method: { title: string; ours: string[]; differTitle: string; differ: { title: string; text: string }[]; note: string };
 }
 
 export interface LifePathBundle {

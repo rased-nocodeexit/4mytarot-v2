@@ -142,6 +142,13 @@ export const CONTENT_RELEASES: readonly Release[] = [
   },
   { date: '2026-12-16', locales: ['de'], keys: ['tarotFree'], note: 'seo/head-term-draw: title and description ask what is free (no longer "Kartenlegen online gratis")' },
   { date: '2026-12-17', locales: ALL_LOCALES, keys: ['accountDeletion'], note: 'feature/app-m2: new page on deleting the account and its data (Google Play requirement)' },
+  {
+    date: '2026-12-20',
+    locales: ALL_LOCALES,
+    keys: ['yearCard'],
+    note: 'seo/year-card-yesno: calculation path, reflection questions and an example in the result; method section (numbering, why other calculators differ)',
+  },
+  { date: '2026-12-20', locales: ALL_LOCALES, keys: ['yesNo', 'lexiconEntry'], note: 'seo/year-card-yesno: a reason of its own for each of the 78 cards (draw result, yes/no section of the lexicon entry)' },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */
@@ -216,8 +223,16 @@ export const SUIT_NAME_PAGES: readonly PageRelease[] = [
   },
 ]
 
+/** Guides whose Markdown under content/guides changed for one page only (not the whole language). */
+export const GUIDE_TEXT_PAGES: readonly PageRelease[] = ALL_LOCALES.map((locale) => ({
+  date: '2026-12-20',
+  locale,
+  guides: ['tarot-fuer-anfaenger'],
+  note: 'seo/year-card-yesno: link to the year card calculator in the daily-card step',
+}))
+
 function pageModified(locale: Locale, hit: (r: PageRelease) => boolean | undefined): string | undefined {
-  return newestDate(...SUIT_NAME_PAGES.filter((r) => r.locale === locale && hit(r)).map((r) => r.date))
+  return newestDate(...[...SUIT_NAME_PAGES, ...GUIDE_TEXT_PAGES].filter((r) => r.locale === locale && hit(r)).map((r) => r.date))
 }
 
 /** Last code-side change of one lexicon entry, if any. */

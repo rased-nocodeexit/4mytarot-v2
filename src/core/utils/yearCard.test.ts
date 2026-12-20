@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { defaultYearCardYear, possibleYearCards, universalYearCard, yearCard, yearCardSteps } from './yearCard'
+import { MAJOR_NUMERALS, defaultYearCardYear, possibleYearCards, universalYearCard, yearCard, yearCardPath, yearCardSteps } from './yearCard'
 
 describe('yearCard', () => {
   it('adds day, month and year, then takes the digit sum', () => {
@@ -45,6 +45,20 @@ describe('yearCardSteps', () => {
   it('writes out the calculation of yearCard()', () => {
     expect(yearCardSteps(14, 3, 2027)).toBe('14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10')
     expect(yearCardSteps(2, 1, 1975)).toBe('2 + 1 + 1975 = 1978 → 1 + 9 + 7 + 8 = 25 → 2 + 5 = 7')
+  })
+})
+
+describe('yearCardPath', () => {
+  it('ends the calculation on the card name and its Rider-Waite-Smith numeral', () => {
+    expect(yearCardPath(14, 3, 2027, 'Rad des Schicksals')).toBe('14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → Rad des Schicksals (X)')
+    expect(yearCardPath(10, 10, 2, 'Der Narr')).toBe('10 + 10 + 2 = 22 → Der Narr (0)')
+  })
+
+  it('numbers Strength VIII and Justice XI', () => {
+    expect(MAJOR_NUMERALS).toHaveLength(22)
+    expect(MAJOR_NUMERALS[8]).toBe('VIII')
+    expect(MAJOR_NUMERALS[11]).toBe('XI')
+    expect(MAJOR_NUMERALS[21]).toBe('XXI')
   })
 })
 

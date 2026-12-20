@@ -1,5 +1,5 @@
 {
-  "version": "9e2591d7a977268f",
+  "version": "ae6e5e25a9d9fec8",
   "schema": 1,
   "lang": "de",
   "names": [
@@ -103,392 +103,392 @@
       {
         "id": 0,
         "answer": "yes",
-        "text": "Der Narr steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Narr steht für Aufbruch und Vertrauen ins Unbekannte. Sein Ja ermutigt dich, den ersten Schritt zu wagen, auch wenn du noch nicht jeden Weg kennst."
       },
       {
         "id": 1,
         "answer": "yes",
-        "text": "Der Magier steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Magier hat alle Werkzeuge vor sich auf dem Tisch. Sein Ja sagt: Du bringst mit, was du brauchst – jetzt kommt es darauf an, dass du es einsetzt."
       },
       {
         "id": 2,
         "answer": "maybe",
-        "text": "Die Hohepriesterin gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Hohepriesterin hütet, was noch verborgen ist. Ihr Vielleicht bittet dich, auf deine Intuition zu hören und nicht zu entscheiden, bevor du mehr weißt."
       },
       {
         "id": 3,
         "answer": "yes",
-        "text": "Die Herrscherin steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Herrscherin steht für Wachstum, Fülle und Fürsorge. Als Ja zeigt sie, dass etwas gedeihen kann, wenn du ihm Zeit und Zuwendung gibst."
       },
       {
         "id": 4,
         "answer": "yes",
-        "text": "Der Herrscher steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Herrscher steht für Struktur und klare Entscheidungen. Sein Ja gilt, wenn du Verantwortung übernimmst und einen Plan hast, der trägt."
       },
       {
         "id": 5,
         "answer": "maybe",
-        "text": "Der Hierophant gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Der Hierophant steht für Tradition, Regeln und guten Rat. Sein Vielleicht heißt: Prüfe, ob dein Vorhaben zu deinen Werten passt, und frag jemanden um Rat, dem du vertraust."
       },
       {
         "id": 6,
         "answer": "yes",
-        "text": "Die Liebenden steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Liebenden stehen für eine Entscheidung aus dem Herzen. Ihr Ja gilt, wenn du dich ganz für etwas entscheidest, das zu deinen Werten passt."
       },
       {
         "id": 7,
         "answer": "yes",
-        "text": "Der Wagen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Wagen steht für Willenskraft und Bewegung nach vorn. Als Ja ermutigt er dich, die Zügel in die Hand zu nehmen und dein Ziel entschlossen anzusteuern."
       },
       {
         "id": 8,
         "answer": "yes",
-        "text": "Die Kraft steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Kraft zeigt eine Stärke, die aus Geduld und Mitgefühl kommt. Ihr Ja sagt dir, dass du der Lage gewachsen bist, wenn du ruhig und beharrlich bleibst."
       },
       {
         "id": 9,
         "answer": "maybe",
-        "text": "Der Eremit gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Der Eremit zieht sich zurück, um Klarheit zu finden. Sein Vielleicht lädt dich ein, erst in Ruhe nachzudenken, bevor du dich auf eine Antwort festlegst."
       },
       {
         "id": 10,
         "answer": "yes",
-        "text": "Das Rad des Schicksals steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Diese Karte steht für Veränderung. Als symbolisches Ja lädt sie dich ein, nach einer Möglichkeit zu suchen, die sich gerade öffnet."
       },
       {
         "id": 11,
         "answer": "maybe",
-        "text": "Die Gerechtigkeit gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Gerechtigkeit wägt ab und zeigt Ursache und Wirkung. Ihr Vielleicht bedeutet: Die Antwort hängt davon ab, ob du fair und ehrlich handelst und alle Fakten kennst."
       },
       {
         "id": 12,
         "answer": "maybe",
-        "text": "Der Gehängte gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Der Gehängte hält inne und sieht die Dinge aus einem neuen Blickwinkel. Sein Vielleicht rät dir, abzuwarten und die Frage anders zu betrachten, bevor du handelst."
       },
       {
         "id": 13,
         "answer": "no",
-        "text": "Der Tod steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Der Tod steht für ein Ende, das Platz für Neues schafft. Als Nein sagt er: So, wie es war, geht es nicht weiter – lass los, damit etwas anderes beginnen kann."
       },
       {
         "id": 14,
         "answer": "yes",
-        "text": "Die Mässigkeit steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Diese Karte verbindet Gegensätze mit Geduld. Ihr Ja ist ein ruhiges: Es kann gelingen, wenn du das richtige Maß findest und nichts erzwingst."
       },
       {
         "id": 15,
         "answer": "no",
-        "text": "Der Teufel steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Der Teufel zeigt Abhängigkeiten und Muster, die dich festhalten. Sein Nein fragt dich, ob du gerade aus Angst oder Verlangen handelst statt aus freier Wahl."
       },
       {
         "id": 16,
         "answer": "no",
-        "text": "Der Turm steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Der Turm steht für einen plötzlichen Umbruch. Als Nein zeigt er, dass etwas auf wackligem Fundament steht – schau es dir genau an, bevor du darauf baust."
       },
       {
         "id": 17,
         "answer": "yes",
-        "text": "Der Stern steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Stern steht für Hoffnung und Heilung nach einer schweren Zeit. Sein Ja ermutigt dich, deinem Ziel zu vertrauen und ihm mit Zuversicht zu folgen."
       },
       {
         "id": 18,
         "answer": "no",
-        "text": "Der Mond steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Der Mond steht für Unsicherheit, Ängste und Täuschungen. Als Nein rät er dir, nichts zu überstürzen, bis du klarer siehst, was wirklich ist."
       },
       {
         "id": 19,
         "answer": "yes",
-        "text": "Die Sonne steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Sonne steht für Klarheit, Freude und Erfolg. Sie ist eines der deutlichsten Ja im Tarot: Was du vorhast, darf ans Licht."
       },
       {
         "id": 20,
         "answer": "yes",
-        "text": "Das Gericht steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Das Gericht steht für Erwachen und einen inneren Ruf. Als Ja ermutigt es dich, Bilanz zu ziehen und einer Entscheidung zu folgen, die du schon lange spürst."
       },
       {
         "id": 21,
         "answer": "yes",
-        "text": "Die Welt steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Welt steht für Vollendung und einen gelungenen Abschluss. Ihr Ja zeigt, dass sich ein Kreis schließen kann und du bereit bist für das nächste Kapitel."
       },
       {
         "id": 22,
         "answer": "yes",
-        "text": "Ass der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Das Ass der Stäbe ist ein Funke voller Energie. Als Ja steht es für Begeisterung und einen frischen Anfang – nutze den Schwung, solange er da ist."
       },
       {
         "id": 23,
         "answer": "yes",
-        "text": "Zwei der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Zwei der Stäbe blickt in die Ferne und plant den nächsten Schritt. Ihr Ja gilt für Vorhaben, bei denen du über deinen gewohnten Rahmen hinausdenkst."
       },
       {
         "id": 24,
         "answer": "yes",
-        "text": "Drei der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Drei der Stäbe sieht die Schiffe zurückkehren: Erste Ergebnisse zeigen sich. Ihr Ja ermutigt dich, weiter vorauszuschauen und dranzubleiben."
       },
       {
         "id": 25,
         "answer": "yes",
-        "text": "Vier der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Vier der Stäbe steht für Feiern, Zugehörigkeit und ein sicheres Zuhause. Als Ja zeigt sie, dass etwas Stabiles entstehen kann, auf das du dich freuen darfst."
       },
       {
         "id": 26,
         "answer": "no",
-        "text": "Fünf der Stäbe steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Fünf der Stäbe zeigt Streit und Kräftemessen. Ihr Nein meint: Solange alle in verschiedene Richtungen ziehen, kommt niemand voran – kläre zuerst die Konflikte."
       },
       {
         "id": 27,
         "answer": "yes",
-        "text": "Sechs der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Sechs der Stäbe steht für Anerkennung und Erfolg. Ihr Ja zeigt, dass deine Mühe gesehen werden kann – trau dich, dich zu zeigen."
       },
       {
         "id": 28,
         "answer": "maybe",
-        "text": "Sieben der Stäbe gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Sieben der Stäbe verteidigt ihre Stellung gegen Widerstand. Ihr Vielleicht hängt davon ab, wie überzeugt du von deiner Sache bist und ob du für sie einstehen willst."
       },
       {
         "id": 29,
         "answer": "yes",
-        "text": "Acht der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Acht der Stäbe steht für Tempo und schnelle Entwicklungen. Als Ja sagt sie: Die Dinge kommen in Bewegung – reagiere zügig, wenn sich eine Gelegenheit zeigt."
       },
       {
         "id": 30,
         "answer": "maybe",
-        "text": "Neun der Stäbe gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Neun der Stäbe ist erschöpft, aber noch nicht am Ende. Ihr Vielleicht fragt dich, ob du genug Kraft für die letzte Etappe hast oder dir zuerst Unterstützung holen solltest."
       },
       {
         "id": 31,
         "answer": "no",
-        "text": "Zehn der Stäbe steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Zehn der Stäbe trägt mehr, als ihr guttut. Ihr Nein rät dir, keine weitere Last aufzunehmen, bevor du etwas abgegeben hast."
       },
       {
         "id": 32,
         "answer": "yes",
-        "text": "Page der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Page der Stäbe ist neugierig und voller Ideen. Sein Ja lädt dich ein, etwas Neues auszuprobieren und daraus zu lernen, auch wenn du noch am Anfang stehst."
       },
       {
         "id": 33,
         "answer": "yes",
-        "text": "Ritter der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Ritter der Stäbe stürmt voller Leidenschaft los. Sein Ja ist energisch – achte nur darauf, dass du vor lauter Tempo nicht den Überblick verlierst."
       },
       {
         "id": 34,
         "answer": "yes",
-        "text": "Königin der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Königin der Stäbe strahlt Selbstvertrauen und Wärme aus. Ihr Ja ermutigt dich, mutig für das einzustehen, was dich begeistert."
       },
       {
         "id": 35,
         "answer": "yes",
-        "text": "König der Stäbe steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der König der Stäbe hat eine Vision und nimmt andere mit. Sein Ja gilt, wenn du bereit bist, die Initiative zu ergreifen und Verantwortung zu tragen."
       },
       {
         "id": 36,
         "answer": "yes",
-        "text": "Ass der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Das Ass der Kelche ist ein überfließender Becher voller Gefühl. Als Ja steht es für einen Neubeginn in Liebe, Freundschaft oder Kreativität – öffne dein Herz dafür."
       },
       {
         "id": 37,
         "answer": "yes",
-        "text": "Zwei der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Zwei der Kelche zeigt zwei Menschen, die sich auf Augenhöhe begegnen. Ihr Ja spricht für Verbindung, gegenseitige Zuneigung und eine gute Partnerschaft."
       },
       {
         "id": 38,
         "answer": "yes",
-        "text": "Drei der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Drei der Kelche feiert Freundschaft und Gemeinschaft. Als Ja sagt sie dir: Gemeinsam mit anderen wird es leichter und schöner."
       },
       {
         "id": 39,
         "answer": "maybe",
-        "text": "Vier der Kelche gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Vier der Kelche übersieht vor lauter Grübeln ein Angebot. Ihr Vielleicht fragt dich, ob dir die Sache wirklich gleichgültig ist oder ob du gerade nur nicht hinschaust."
       },
       {
         "id": 40,
         "answer": "no",
-        "text": "Fünf der Kelche steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Fünf der Kelche trauert um das, was verloren ist. Ihr Nein gilt dem Weg, auf den du gerade starrst – hinter dir stehen noch zwei volle Becher, wenn du dich umdrehst."
       },
       {
         "id": 41,
         "answer": "yes",
-        "text": "Sechs der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Sechs der Kelche steht für Erinnerungen, Unschuld und kleine Freundlichkeiten. Ihr Ja ist sanft und gilt besonders für Fragen nach Vertrautem und alten Verbindungen."
       },
       {
         "id": 42,
         "answer": "maybe",
-        "text": "Sieben der Kelche gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Sieben der Kelche zeigt viele verlockende Möglichkeiten, doch nicht alle sind echt. Ihr Vielleicht rät dir, Wunschdenken von dem zu trennen, was sich wirklich umsetzen lässt."
       },
       {
         "id": 43,
         "answer": "no",
-        "text": "Acht der Kelche steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Acht der Kelche wendet sich von etwas ab, das sie nicht mehr erfüllt. Ihr Nein ist eine Einladung, weiterzuziehen und zu suchen, was dir wirklich entspricht."
       },
       {
         "id": 44,
         "answer": "yes",
-        "text": "Neun der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Neun der Kelche gilt traditionell als Wunschkarte. Ihr Ja steht für Zufriedenheit und die Chance, dass sich ein Herzenswunsch erfüllen kann."
       },
       {
         "id": 45,
         "answer": "yes",
-        "text": "Zehn der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Zehn der Kelche steht für Harmonie, Familie und Glück im Miteinander. Als Ja spricht sie für eine Verbindung, in der du dich geborgen fühlst."
       },
       {
         "id": 46,
         "answer": "yes",
-        "text": "Page der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Page der Kelche bringt eine gefühlvolle Botschaft oder eine Überraschung. Sein Ja ermutigt dich, offen und verspielt auf das zu reagieren, was dich berührt."
       },
       {
         "id": 47,
         "answer": "yes",
-        "text": "Ritter der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Ritter der Kelche kommt mit einem Angebot aus dem Herzen. Sein Ja ist romantisch – folge deinem Gefühl und behalte trotzdem die Wirklichkeit im Blick."
       },
       {
         "id": 48,
         "answer": "yes",
-        "text": "Königin der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Königin der Kelche fühlt tief und hört zu. Ihr Ja gilt, wenn du deiner Intuition vertraust und mitfühlend mit dir und anderen umgehst."
       },
       {
         "id": 49,
         "answer": "yes",
-        "text": "König der Kelche steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der König der Kelche bleibt auch bei starken Gefühlen ruhig. Als Ja zeigt er, dass du mit Ausgeglichenheit und Großzügigkeit gut durch die Situation kommst."
       },
       {
         "id": 50,
         "answer": "yes",
-        "text": "Ass der Schwerter steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Das Ass der Schwerter schneidet durch den Nebel und bringt Klarheit. Als Ja steht es für eine klare Erkenntnis und den Mut, die Wahrheit auszusprechen."
       },
       {
         "id": 51,
         "answer": "maybe",
-        "text": "Zwei der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Zwei der Schwerter hält mit verbundenen Augen zwei Möglichkeiten im Gleichgewicht. Ihr Vielleicht sagt: Solange du nicht hinsiehst, bleibt die Entscheidung blockiert."
       },
       {
         "id": 52,
         "answer": "no",
-        "text": "Drei der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Drei der Schwerter zeigt Schmerz, Enttäuschung und Kummer. Ihr Nein bewahrt dich vor einer Lage, die dich verletzen könnte – nimm deine Gefühle ernst."
       },
       {
         "id": 53,
         "answer": "maybe",
-        "text": "Vier der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Vier der Schwerter steht für Ruhe und Erholung. Ihr Vielleicht bedeutet: noch nicht jetzt – gönn dir eine Pause, bevor du entscheidest."
       },
       {
         "id": 54,
         "answer": "no",
-        "text": "Fünf der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Fünf der Schwerter zeigt einen Sieg, der mehr kostet, als er bringt. Ihr Nein fragt dich, ob dir der Streit das wirklich wert ist."
       },
       {
         "id": 55,
         "answer": "maybe",
-        "text": "Sechs der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Sechs der Schwerter zeigt eine Überfahrt in ruhigeres Wasser. Ihr Vielleicht heißt: Es kann besser werden, wenn du Altes hinter dir lässt und den Übergang zulässt."
       },
       {
         "id": 56,
         "answer": "no",
-        "text": "Sieben der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Sieben der Schwerter steht für Heimlichkeit und Ausweichen. Als Nein rät sie dir, genau hinzusehen, ob alle Beteiligten ehrlich sind – du selbst eingeschlossen."
       },
       {
         "id": 57,
         "answer": "no",
-        "text": "Acht der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Acht der Schwerter fühlt sich gefangen, obwohl die Fesseln locker sind. Ihr Nein gilt, solange du in deinen Ängsten verharrst – der Ausweg ist näher, als du denkst."
       },
       {
         "id": 58,
         "answer": "no",
-        "text": "Neun der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Neun der Schwerter liegt nachts wach und grübelt. Ihr Nein zeigt, dass gerade die Sorgen sprechen – entscheide lieber, wenn du wieder klarer denken kannst."
       },
       {
         "id": 59,
         "answer": "no",
-        "text": "Zehn der Schwerter steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Zehn der Schwerter steht für einen schmerzhaften Endpunkt. Als Nein sagt sie: Dieser Weg ist ausgeschöpft – doch am Horizont dämmert schon ein neuer Tag."
       },
       {
         "id": 60,
         "answer": "maybe",
-        "text": "Page der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Der Page der Schwerter ist wachsam, neugierig und stellt viele Fragen. Sein Vielleicht rät dir, erst Informationen zu sammeln, bevor du dich festlegst."
       },
       {
         "id": 61,
         "answer": "maybe",
-        "text": "Ritter der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Der Ritter der Schwerter prescht entschlossen, aber unüberlegt voran. Sein Vielleicht hängt davon ab, ob du mit Bedacht handelst oder nur schnell sein willst."
       },
       {
         "id": 62,
         "answer": "maybe",
-        "text": "Königin der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Königin der Schwerter urteilt klar und ehrlich. Ihr Vielleicht verlangt, dass du die Fakten nüchtern prüfst und dich nicht von Wunschdenken leiten lässt."
       },
       {
         "id": 63,
         "answer": "maybe",
-        "text": "König der Schwerter gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Der König der Schwerter entscheidet mit Verstand und festen Grundsätzen. Sein Vielleicht neigt zum Ja, wenn deine Gründe einer sachlichen Prüfung standhalten."
       },
       {
         "id": 64,
         "answer": "yes",
-        "text": "Ass der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Das Ass der Münzen steht für eine greifbare Chance, etwa im Beruf oder bei den Finanzen. Sein Ja lädt dich ein, eine solide Grundlage zu legen und die Gelegenheit zu nutzen."
       },
       {
         "id": 65,
         "answer": "maybe",
-        "text": "Zwei der Münzen gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Zwei der Münzen jongliert mehrere Aufgaben zugleich. Ihr Vielleicht hängt davon ab, ob du die Balance halten kannst, ohne dich zu übernehmen."
       },
       {
         "id": 66,
         "answer": "yes",
-        "text": "Drei der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Drei der Münzen steht für Teamarbeit und gutes Handwerk. Als Ja zeigt sie, dass gemeinsame Arbeit und Können zum Erfolg beitragen."
       },
       {
         "id": 67,
         "answer": "maybe",
-        "text": "Vier der Münzen gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Vier der Münzen hält fest, was sie hat. Ihr Vielleicht fragt dich, ob dir Sicherheit gerade wichtiger ist als die Chance, etwas Neues zuzulassen."
       },
       {
         "id": 68,
         "answer": "no",
-        "text": "Fünf der Münzen steht bei einer Ja/Nein-Frage eher für ein Nein: Prüfe, was dich gerade bremst oder warnt."
+        "text": "Die Fünf der Münzen zeigt Mangel und das Gefühl, draußen zu stehen. Ihr Nein erinnert dich daran, um Hilfe zu bitten – das erleuchtete Fenster ist ganz nah."
       },
       {
         "id": 69,
         "answer": "yes",
-        "text": "Sechs der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Sechs der Münzen steht für Geben und Nehmen im Gleichgewicht. Ihr Ja gilt besonders, wenn Unterstützung fair fließt und niemand zu kurz kommt."
       },
       {
         "id": 70,
         "answer": "maybe",
-        "text": "Sieben der Münzen gibt bei einer Ja/Nein-Frage kein klares Signal: Die Antwort hängt von deinem nächsten Schritt ab."
+        "text": "Die Sieben der Münzen betrachtet, was gewachsen ist, und wartet auf die Ernte. Ihr Vielleicht sagt: Es braucht noch Geduld, bevor du das Ergebnis sehen kannst."
       },
       {
         "id": 71,
         "answer": "yes",
-        "text": "Acht der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Acht der Münzen arbeitet sorgfältig an ihrem Können. Als Ja zeigt sie, dass sich Fleiß und Übung lohnen können – bleib dran."
       },
       {
         "id": 72,
         "answer": "yes",
-        "text": "Neun der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Neun der Münzen genießt, was sie sich selbst aufgebaut hat. Ihr Ja spricht für Unabhängigkeit und die Freude am eigenen Erfolg."
       },
       {
         "id": 73,
         "answer": "yes",
-        "text": "Zehn der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Zehn der Münzen steht für dauerhaften Wohlstand und familiären Rückhalt. Als Ja spricht sie für Vorhaben, die langfristig Sicherheit schaffen."
       },
       {
         "id": 74,
         "answer": "yes",
-        "text": "Page der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Page der Münzen lernt mit Ausdauer und Bodenhaftung. Sein Ja ermutigt dich, ein Vorhaben Schritt für Schritt und mit praktischem Sinn anzugehen."
       },
       {
         "id": 75,
         "answer": "yes",
-        "text": "Ritter der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der Ritter der Münzen kommt langsam, aber zuverlässig voran. Sein Ja kommt nicht über Nacht: Mit Geduld und Ausdauer kannst du dein Ziel erreichen."
       },
       {
         "id": 76,
         "answer": "yes",
-        "text": "Königin der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Die Königin der Münzen sorgt warmherzig und praktisch für sich und andere. Ihr Ja gilt für alles, was dir Geborgenheit und ein gutes Fundament schenkt."
       },
       {
         "id": 77,
         "answer": "yes",
-        "text": "König der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
+        "text": "Der König der Münzen steht für Stabilität, Erfahrung und materiellen Erfolg. Als Ja zeigt er, dass ein überlegtes, verlässliches Vorgehen Früchte tragen kann."
       }
     ],
     "table": {
@@ -1941,6 +1941,244 @@
           "answer": "Ja, du brauchst nur Tag und Monat des Geburtstags. Die Rechnung ist für alle gleich und kostenlos; wir speichern keine eingegebenen Daten."
         }
       ]
+    },
+    "reflection": {
+      "labels": {
+        "path": "Dein Rechenweg",
+        "questions": "Fragen für dein Jahr",
+        "example": "So kannst du mit der Karte arbeiten"
+      },
+      "cards": [
+        {
+          "id": 0,
+          "questions": [
+            "Wo möchtest du in diesem Jahr etwas Neues ausprobieren, ohne vorher alles zu wissen?",
+            "Welche Sorge hält dich bisher davon ab, einfach anzufangen?",
+            "Was würdest du tun, wenn du dir erlaubst, Fehler zu machen?"
+          ],
+          "example": "Nimm dir für jedes Quartal eine Sache vor, die du noch nie gemacht hast – einen Kurs, einen Ausflug allein, ein neues Hobby. Notiere danach kurz, was du dabei über dich gelernt hast."
+        },
+        {
+          "id": 1,
+          "questions": [
+            "Welche Fähigkeit nutzt du bisher kaum, obwohl sie dir leichtfällt?",
+            "Welches Vorhaben schiebst du auf, obwohl du das Nötige schon mitbringst?",
+            "Wie sieht ein erster konkreter Schritt aus, den du diese Woche gehen kannst?"
+          ],
+          "example": "Schreib ein Projekt auf, das du schon länger im Kopf hast, und liste darunter alles auf, was du dafür bereits mitbringst. Trag dann einen festen Termin für den ersten Schritt in deinen Kalender ein."
+        },
+        {
+          "id": 2,
+          "questions": [
+            "Wann hat dich dein Bauchgefühl zuletzt gut geleitet?",
+            "Wo brauchst du mehr Stille, um zu hören, was du wirklich willst?",
+            "Welche Frage darfst du in diesem Jahr offen lassen, statt sie sofort zu beantworten?"
+          ],
+          "example": "Halte vor wichtigen Entscheidungen einen Tag inne und schreib dein erstes Bauchgefühl auf, bevor du Argumente sammelst. Schau am Jahresende nach, wie oft es dich gut beraten hat."
+        },
+        {
+          "id": 3,
+          "questions": [
+            "Was möchtest du in diesem Jahr wachsen lassen – in dir, in einer Beziehung oder in deinem Zuhause?",
+            "Wie gut sorgst du für dich selbst, während du für andere da bist?",
+            "Wo darfst du mehr genießen, statt nur zu leisten?"
+          ],
+          "example": "Setz zu Jahresbeginn etwas in die Erde – einen Kräutertopf, ein Beet – oder beginne ein kreatives Projekt und kümmere dich regelmäßig darum. Frag dich bei der Pflege, was in deinem Leben gerade Zuwendung braucht."
+        },
+        {
+          "id": 4,
+          "questions": [
+            "Welcher Bereich deines Lebens braucht in diesem Jahr mehr Struktur?",
+            "Wofür bist du bereit, Verantwortung zu übernehmen?",
+            "Wo möchtest du klarere Grenzen setzen?"
+          ],
+          "example": "Lege für ein Ziel, das dir wichtig ist, einen einfachen Plan mit drei Etappen fest und trag sie in deinen Kalender ein. Nimm dir jeden Monat zehn Minuten, um zu prüfen, wo du stehst."
+        },
+        {
+          "id": 5,
+          "questions": [
+            "Welche Werte möchtest du in diesem Jahr bewusster leben?",
+            "Von wem möchtest du lernen – und wem kannst du etwas beibringen?",
+            "Welche Regel oder Gewohnheit hilft dir wirklich, und welche hast du einfach übernommen?"
+          ],
+          "example": "Such dir ein Thema aus, in das du dich in diesem Jahr vertiefen willst, und finde dafür einen Kurs, ein Buch oder einen Menschen, von dem du lernen kannst. Gib das Gelernte später an jemand anderen weiter."
+        },
+        {
+          "id": 6,
+          "questions": [
+            "Welche Entscheidung steht an, hinter der du mit ganzem Herzen stehen möchtest?",
+            "Welche Beziehungen tun dir gut, und welche kosten dich Kraft?",
+            "Wo passen deine Entscheidungen noch nicht zu deinen Werten?"
+          ],
+          "example": "Wenn du vor einer Wahl stehst, schreib zu jeder Möglichkeit auf, welchen deiner Werte sie stärkt. Plane außerdem jeden Monat bewusst Zeit mit einem Menschen ein, der dir wichtig ist."
+        },
+        {
+          "id": 7,
+          "questions": [
+            "Welches Ziel möchtest du bis zum Jahresende erreichen?",
+            "Welche Kräfte in dir ziehen in unterschiedliche Richtungen?",
+            "Was hilft dir, auch bei Gegenwind auf Kurs zu bleiben?"
+          ],
+          "example": "Formuliere ein klares Ziel für das Jahr und schreib es auf einen Zettel, den du gut sichtbar aufhängst. Notiere jeden Sonntag einen Schritt, mit dem du ihm in der kommenden Woche näherkommst."
+        },
+        {
+          "id": 8,
+          "questions": [
+            "In welcher Situation möchtest du in diesem Jahr ruhiger und geduldiger reagieren?",
+            "Wo darfst du freundlicher mit dir selbst umgehen?",
+            "Welcher Mut steckt in dir, den andere vielleicht noch gar nicht sehen?"
+          ],
+          "example": "Wenn dich etwas aufregt, atme dreimal tief durch, bevor du antwortest, und schreib abends auf, wie das Gespräch verlaufen ist. Nach ein paar Wochen siehst du, wie viel Kraft in Gelassenheit steckt."
+        },
+        {
+          "id": 9,
+          "questions": [
+            "Was ist dir wirklich wichtig, wenn du den Lärm des Alltags ausblendest?",
+            "Wie viel Zeit für dich allein brauchst du, um klar zu denken?",
+            "Welche Antwort suchst du schon lange bei anderen, die vielleicht in dir selbst liegt?"
+          ],
+          "example": "Halte dir einmal im Monat einen halben Tag ohne Handy und Termine frei – für einen Spaziergang, dein Tagebuch oder einfach Stille. Schreib danach auf, welche Gedanken aufgetaucht sind."
+        },
+        {
+          "id": 10,
+          "questions": [
+            "Welche Veränderung kündigt sich gerade an, und wie möchtest du ihr begegnen?",
+            "Was liegt in deiner Hand, und was darfst du loslassen?",
+            "Welche Gelegenheit könnte sich öffnen, wenn du beweglich bleibst?"
+          ],
+          "example": "Schreib zu Jahresbeginn auf, welche Bereiche deines Lebens sich gerade wandeln. Wenn sich unerwartet eine Tür öffnet, frag dich bewusst, ob du hindurchgehen willst, und notiere deine Entscheidung."
+        },
+        {
+          "id": 11,
+          "questions": [
+            "Wo möchtest du in diesem Jahr ehrlicher zu dir und anderen sein?",
+            "Welche offene Angelegenheit möchtest du fair klären?",
+            "Welche Folgen deines Handelns möchtest du bewusster wahrnehmen?"
+          ],
+          "example": "Schreib vor einer wichtigen Entscheidung die Gründe dafür und dagegen nebeneinander auf und frag dich, ob das Ergebnis für alle Beteiligten fair ist. Kläre im Lauf des Jahres eine Sache, die du schon lange vor dir herschiebst."
+        },
+        {
+          "id": 12,
+          "questions": [
+            "Wo kommst du gerade nicht weiter, und was würde sich ändern, wenn du es anders betrachtest?",
+            "Was darfst du loslassen, auch wenn du es gern kontrollieren würdest?",
+            "Wofür lohnt es sich, eine Pause einzulegen?"
+          ],
+          "example": "Wenn du feststeckst, beschreibe die Lage einmal aus der Sicht eines anderen Menschen – einer Freundin, eines Kollegen oder deines älteren Ichs. Oft zeigt der neue Blickwinkel einen Weg, den du vorher übersehen hast."
+        },
+        {
+          "id": 13,
+          "questions": [
+            "Was darf in diesem Jahr zu Ende gehen, damit Platz für Neues entsteht?",
+            "Woran hältst du fest, obwohl es dir nicht mehr guttut?",
+            "Wie möchtest du einen Abschied bewusst gestalten?"
+          ],
+          "example": "Schreib zu Jahresbeginn eine Liste mit Gewohnheiten, Dingen oder Verpflichtungen, die du nicht mehr brauchst, und verabschiede dich jeden Monat von einer davon. Notiere, was an ihre Stelle tritt."
+        },
+        {
+          "id": 14,
+          "questions": [
+            "Wo fehlt dir gerade das richtige Maß – ist es zu viel oder zu wenig?",
+            "Welche Gegensätze in deinem Leben möchtest du besser miteinander verbinden?",
+            "Was gelingt dir, wenn du nichts erzwingst?"
+          ],
+          "example": "Wähle einen Bereich, in dem du aus dem Gleichgewicht bist, etwa Arbeit und Erholung, und verändere ihn in kleinen Schritten – zum Beispiel, indem du dir jede Woche eine halbe Stunde mehr Pause gönnst. Beobachte, wie sich das auf deine Stimmung auswirkt."
+        },
+        {
+          "id": 15,
+          "questions": [
+            "Welche Gewohnheit oder Abhängigkeit hält dich fester, als dir lieb ist?",
+            "Wo sagst du Ja, obwohl du eigentlich Nein meinst?",
+            "Was würde sich ändern, wenn du dir mehr Freiheit erlaubst?"
+          ],
+          "example": "Such dir eine Gewohnheit aus, die dich stört, etwa ständiges Scrollen, und beobachte eine Woche lang, wann sie auftaucht. Ersetze sie in diesen Momenten dann durch etwas, das dir wirklich guttut."
+        },
+        {
+          "id": 16,
+          "questions": [
+            "Was in deinem Leben steht auf einem wackligen Fundament?",
+            "Welche Wahrheit spürst du schon, auch wenn du sie noch nicht aussprichst?",
+            "Was möchtest du nach einem Umbruch neu und ehrlicher aufbauen?"
+          ],
+          "example": "Wenn etwas Unerwartetes passiert, schreib zuerst auf, was dabei ans Licht gekommen ist, bevor du nach Lösungen suchst. Frag dich dann, was du auf dieser ehrlicheren Grundlage neu beginnen möchtest."
+        },
+        {
+          "id": 17,
+          "questions": [
+            "Worauf hoffst du in diesem Jahr, ganz ehrlich?",
+            "Was hilft dir, nach einer schweren Zeit wieder Vertrauen zu fassen?",
+            "Welches Ziel kann dir als Leitstern dienen?"
+          ],
+          "example": "Schreib zu Jahresbeginn einen Brief an dich selbst über das, was du dir für dieses Jahr erhoffst, und lies ihn im Sommer und am Jahresende wieder. Gönn dir dazwischen regelmäßig etwas, das dir Kraft zurückgibt, etwa Zeit in der Natur."
+        },
+        {
+          "id": 18,
+          "questions": [
+            "Welche Ängste beeinflussen gerade deine Entscheidungen?",
+            "Was ahnst du, ohne es schon benennen zu können?",
+            "Wie kannst du mit Unsicherheit leben, ohne vorschnell zu handeln?"
+          ],
+          "example": "Führe ein Traum- oder Stimmungstagebuch und notiere morgens ein paar Minuten lang, was dich beschäftigt. Wenn dich etwas verunsichert, besprich es mit einem vertrauten Menschen, bevor du entscheidest."
+        },
+        {
+          "id": 19,
+          "questions": [
+            "Was bereitet dir echte Freude, und wie holst du mehr davon in dein Jahr?",
+            "Wofür möchtest du in diesem Jahr sichtbar werden?",
+            "Mit wem möchtest du deinen Erfolg und deine Wärme teilen?"
+          ],
+          "example": "Leg eine Liste mit kleinen Dingen an, die dir Freude machen, und plane jede Woche mindestens eines davon fest ein. Feiere außerdem bewusst jeden Erfolg, auch die kleinen, mit Menschen, die dir wichtig sind."
+        },
+        {
+          "id": 20,
+          "questions": [
+            "Welchem inneren Ruf möchtest du in diesem Jahr folgen?",
+            "Was hast du in den letzten Jahren gelernt, das du jetzt anwenden kannst?",
+            "Welche alte Geschichte über dich darfst du hinter dir lassen?"
+          ],
+          "example": "Zieh zu Jahresbeginn Bilanz: Schreib auf, was dich in den letzten Jahren geprägt hat und was du daraus mitnimmst. Wähle dann eine Entscheidung, die du schon lange aufschiebst, und triff sie bis zur Jahresmitte."
+        },
+        {
+          "id": 21,
+          "questions": [
+            "Welches Kapitel möchtest du in diesem Jahr abschließen?",
+            "Worauf kannst du mit Stolz zurückblicken?",
+            "Was möchtest du als Nächstes beginnen, wenn sich dieser Kreis schließt?"
+          ],
+          "example": "Bring ein Vorhaben zu Ende, das schon lange fast fertig ist, und feiere den Abschluss bewusst. Schreib danach auf, welchen Weg du seit seinem Beginn zurückgelegt hast."
+        }
+      ],
+      "method": {
+        "title": "Unsere Rechenmethode und die Nummerierung der Karten",
+        "ours": [
+          "Wir zählen Tag und Monat deines Geburtstags zur vollständigen Jahreszahl des Jahres, das du auswählst. Aus der Summe bilden wir die Quersumme, so oft, bis die Zahl 22 oder kleiner ist. Dein Geburtsjahr fließt nicht ein, und der 29. Februar zählt in jedem Jahr als 29 + 2.",
+          "Die Zahl ist die Nummer der Karte im Rider-Waite-Smith-Tarot: Die Kraft trägt die VIII, die Gerechtigkeit die XI. Die 22 steht für den Narren, der im Deck die Nummer 0 trägt. So ergibt sich immer eine der 22 Großen Arkana."
+        ],
+        "differTitle": "Warum andere Rechner zu einer anderen Karte kommen können",
+        "differ": [
+          {
+            "title": "Ziffern statt Zahlen",
+            "text": "Manche Rechner zerlegen Datum und Jahr zuerst in einzelne Ziffern. Für den 14. März 2027 rechnen wir 14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 (Das Rad des Schicksals), die reine Ziffernsumme ergibt dagegen 1 + 4 + 3 + 2 + 0 + 2 + 7 = 19 (Die Sonne)."
+          },
+          {
+            "title": "Andere Regeln beim Zusammenzählen",
+            "text": "Manche rechnen weiter, bis nur eine Ziffer von 1 bis 9 übrig ist, ziehen von großen Summen 22 ab, statt die Quersumme zu bilden, oder werten die 22 nicht als Narren."
+          },
+          {
+            "title": "Andere Nummerierung",
+            "text": "Im Tarot de Marseille und im Thoth-Tarot ist die Gerechtigkeit die VIII und die Kraft die XI (im Thoth-Tarot heißen sie Ausgleich und Lust). Wer mit diesen Nummern rechnet, landet bei 8 und 11 auf der jeweils anderen Karte."
+          },
+          {
+            "title": "Anderes Jahr, anderer Beginn",
+            "text": "Wer das Geburtsjahr mitrechnet, erhält die Geburtskarte, nicht die Jahreskarte. Und manche lassen die Jahreskarte erst ab dem Geburtstag gelten, sodass bis dahin noch die Karte des Vorjahres zählt. Wir rechnen mit genau dem Jahr, das du auswählst."
+          },
+          {
+            "title": "Die Karte des Jahres für alle",
+            "text": "Einige Seiten bilden nur die Quersumme der Jahreszahl. Diese Karte ist für alle Menschen gleich; wir zeigen sie dir zusätzlich als „Karte des Jahres“."
+          }
+        ],
+        "note": "Keine dieser Varianten ist richtiger als die andere. Wichtig ist, dass du bei einer Methode bleibst, damit du deine Jahreskarten über die Jahre vergleichen kannst."
+      }
     }
   },
   "quickDraw": {

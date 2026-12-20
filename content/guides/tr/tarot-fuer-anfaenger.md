@@ -37,6 +37,8 @@ En etkili öğrenme yöntemi, her sabah tek bir kart çekmektir. Kartın adını
 
 Kendi desten henüz yoksa [günün kartı](/tr/gunun-karti/) ile ücretsiz ve kayıt olmadan başlayabilirsin. Bir konu seçip tek kartla kişisel bir mesaj almak istersen [ilk kartını](/tr/ilk-kart/) çekmeyi dene.
 
+Bir kartın sana yalnızca bir gün değil, bütün bir yıl eşlik etmesini istersen [tarot yıl kartını hesaplayabilirsin](/tr/tarot-yil-karti/). Bu kart doğum gününden hesaplanır, her zaman 22 Büyük Arkana kartından biridir ve yıl boyunca üzerine düşünebileceğin sorularla gelir. Böylece bir Büyük Arkana kartını aylar içinde gerçekten yakından tanırsın.
+
 ## Yeni başlayanlar için basit açılımlar
 
 Büyük açılımlarla başlamak cazip gelir, ama az kartla başlamak daha çok şey öğretir.
