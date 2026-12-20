@@ -28,6 +28,7 @@ export async function resetDemoData(db: Db): Promise<Record<string, number>> {
     ['coupons', or(demo, { _id: { $in: couponIds } })],
     ['savedReadings', byUser()],
     ['readingSessions', byUser()],
+    ['dailyCardDraws', byUser()],
     ['personalContent', byUser()],
     ['astroCharts', byUser()],
     ['compatibilityAnalyses', byUser()],

@@ -88,6 +88,7 @@ npm run seed                      # v1 content snapshot + demo accounts and thei
 npm run seed -- --skip-content    # demo data only, keep the content collections as they are
 npm run seed -- --reset-demo      # remove the demo data, seed nothing
 npm run seed:verify               # counts + password check + entitlements of every demo account
+npm run seed:store                # + store.<lang>@4mytarot.test: one premium account per language for the store screenshots
 \`\`\`
 
 Environment: \`.env.local\` (\`MONGODB_URI\`, \`MONGODB_DB\`). The content step runs
