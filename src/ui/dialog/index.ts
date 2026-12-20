@@ -7,4 +7,5 @@ export type { ConfirmOptions, DialogIcon, DialogTone, SuccessAction, SuccessOpti
 export { DialogClose, DialogShell, dialogActions, dialogButton } from './DialogShell.client'
 export { copyText } from './DialogHost.client'
 export { useLeaveGuard } from './useLeaveGuard.client'
+export { CardZoomButton } from './CardZoom.client'
 export { guardedDestination, readingInProgress } from './leave'

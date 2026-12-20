@@ -47,6 +47,7 @@ import { I18nProvider, useI18n } from '@/i18n/client'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
 import { confirmDialog, successDialog, useLeaveGuard } from '@/ui/dialog'
+import { CardZoomButton } from '@/ui/dialog/CardZoom.client'
 import { buttonClass } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
 import { gtm } from './client-utils'
@@ -509,7 +510,14 @@ function ResultView({
                   <div className="grid gap-6 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-8">
                     <div className="flex flex-col items-center sm:items-start">
                       <div className="relative w-32 sm:w-full">
-                        <TarotCardImage cardId={card.id} alt={card.text.name} reversed={card.reversed} sizes="136px" />
+                        <CardZoomButton
+                          cardId={card.id}
+                          name={card.text.name}
+                          reversed={card.reversed}
+                          caption={`${getLocalizedSuitName(card.suit, locale)} · ${getLocalizedSuitElement(card.suit, locale)}${card.reversed ? ` · ${t('legung.result.reversed')}` : ''}`}
+                        >
+                          <TarotCardImage cardId={card.id} alt={card.text.name} reversed={card.reversed} sizes="136px" />
+                        </CardZoomButton>
                         {card.reversed ? (
                           <span
                             aria-hidden

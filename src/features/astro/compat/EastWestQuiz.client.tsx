@@ -18,6 +18,7 @@ import { useAccount } from '@/features/session/client'
 import { ShareButton } from '@/features/share/ShareButton.client'
 import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
+import { successDialog, toast } from '@/ui/dialog'
 import { Badge, Button, buttonClass } from '@/ui/primitives'
 import { saveCompatibilityAnalysis } from './api'
 import { ScoreGauge, textGlyph } from '../lumen'
@@ -115,8 +116,10 @@ export function EastWestQuiz({ premiumHref, loginHref }: { premiumHref: string; 
         language: locale,
       })
       trackPdfDownloaded('reading')
+      void successDialog({ icon: 'file', title: t('dialog.pdf.title'), description: t('dialog.pdf.text') })
     } catch (error) {
       console.error('Error generating PDF:', error)
+      toast(t('common.error'), { tone: 'error' })
     } finally {
       setPdfBusy(false)
     }

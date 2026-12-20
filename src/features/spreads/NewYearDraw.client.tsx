@@ -14,6 +14,8 @@ import { DECK_SIZE, drawCardIds } from '@/features/reading/logic'
 import { styles } from '@/features/reading/motion'
 import { buttonClass } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
+import { useI18n } from '@/i18n/client'
+import { confirmDialog } from '@/ui/dialog'
 
 export interface NewYearDrawCopy {
   drawMonths: string
@@ -72,6 +74,18 @@ function CardName({ id, names, lexicon }: { id: number; names: string[]; lexicon
 function Spread({ year, months, names, lexicon, copy }: Props) {
   const gate = useAgeGate()
   const storageKey = `neujahrslegung-${year}`
+  const { t } = useI18n()
+  /** Clearing every drawn card cannot be undone (it lives only in this browser): ask first. */
+  const resetAll = async () => {
+    const ok = await confirmDialog({
+      tone: 'danger',
+      icon: 'redraw',
+      title: t('dialog.reset.title'),
+      description: t('dialog.reset.text'),
+      confirmLabel: t('dialog.reset.confirm'),
+    })
+    if (ok) writeStorage(storageKey, null)
+  }
   const stored = useStoredValue(storageKey)
   const drawn = useMemo(() => parseDrawn(stored), [stored])
   const hasMonths = drawn.months.length === 12
@@ -159,7 +173,7 @@ function Spread({ year, months, names, lexicon, copy }: Props) {
 
       <p className="mt-8 flex flex-wrap justify-center gap-3">
         {hasMonths ? (
-          <button type="button" onClick={() => writeStorage(storageKey, null)} className={buttonClass('ghost', 'md')}>
+          <button type="button" onClick={() => void resetAll()} className={buttonClass('ghost', 'md')}>
             <RotateCcw className="size-4" aria-hidden />
             {copy.reset}
           </button>

@@ -36,6 +36,7 @@ import { useAccount } from '@/features/session/client'
 import { ShareButton } from '@/features/share/ShareButton.client'
 import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
+import { successDialog } from '@/ui/dialog'
 import { Button, buttonClass } from '@/ui/primitives'
 import { Glyph, Notice as LumenNotice, fieldClass, type NoticeTone } from '../lumen'
 import { WESTERN_TINTS } from '../zodiac/tints'
@@ -247,7 +248,7 @@ function AstroProfileForm({ account, user, links }: { account: Account; user: No
         language: locale,
         t: (key: string) => t(key),
       })
-      setStatus({ tone: 'success', title: t('astroChart.pdfSuccess'), description: t('astroChart.pdfSuccessDescription') })
+      void successDialog({ icon: 'file', title: t('dialog.pdf.title'), description: t('dialog.pdf.text') })
     } catch {
       fail(t('common.error'), t('astroChart.pdfError'))
     } finally {
