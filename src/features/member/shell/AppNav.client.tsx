@@ -38,6 +38,7 @@ import {
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
 import { useState, type MouseEvent, type ReactNode } from 'react'
+import { useSignOutSubmit } from '@/shell/signOut.client'
 import { cn } from '@/ui/cn'
 import { announceSection, useHash } from './hash.client'
 
@@ -300,8 +301,9 @@ export function AppNav({
 
 /** Sign-out row (POST /api/auth/signout), shared by both areas. */
 export function SignOutButton({ label }: { label: string }) {
+  const signOut = useSignOutSubmit(label)
   return (
-    <form action="/api/auth/signout" method="post">
+    <form action="/api/auth/signout" method="post" onSubmit={signOut}>
       <button
         type="submit"
         className="group flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-left text-[0.9rem] text-ink-muted transition-colors hover:text-ink"

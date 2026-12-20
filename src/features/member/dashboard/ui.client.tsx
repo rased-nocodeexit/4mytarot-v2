@@ -10,6 +10,7 @@ import { useCallback, useId, useState, type ReactNode } from 'react'
 import { AlertCircle, CheckCircle2, ChevronDown, Download, Loader2, Lock, Moon, RefreshCw, Star, Sun } from 'lucide-react'
 import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
+import { successDialog } from '@/ui/dialog'
 import { Button, ButtonLink } from '@/ui/primitives'
 import type { ApiError } from '../client'
 import { IconTile, TONE_GLOW, TONE_TEXT, TONE_WELL, errorText, successText, type Tone } from '../ui'
@@ -351,8 +352,9 @@ export function useStatus() {
   return { show, node }
 }
 
-/** Runs a lazy PDF export with the v1 success / error messages. */
+/** Runs a lazy PDF export: the site's "PDF ready" dialog on success, the v1 error message inline. */
 export function usePdfExport() {
+  const { t } = useI18n()
   const [busy, setBusy] = useState(false)
   const status = useStatus()
   const run = useCallback(
@@ -360,7 +362,7 @@ export function usePdfExport() {
       setBusy(true)
       try {
         await fn()
-        status.show(success)
+        void successDialog({ icon: 'file', title: t('dialog.pdf.title'), description: t('dialog.pdf.text') })
       } catch (err) {
         console.error('PDF export error:', err)
         status.show(failure, true)
@@ -368,7 +370,7 @@ export function usePdfExport() {
         setBusy(false)
       }
     },
-    [status],
+    [status, t],
   )
   return { busy, run, statusNode: status.node }
 }

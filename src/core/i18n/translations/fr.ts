@@ -1,3 +1,4 @@
+import { dialogsFr } from './dialogs/fr'
 import { spreadsFr } from './spreads/fr'
 
 export const fr = {
@@ -7988,4 +7989,6 @@ export const fr = {
   'partner.account.payoutHint': "Renseigne un IBAN ou une adresse e-mail PayPal pour que nous puissions te verser tes commissions.",
   // Spreads added 2026-12-14 (reading tool names and positions).
   ...spreadsFr,
+  // Site dialogs and toasts (src/ui/dialog).
+  ...dialogsFr,
 } as const

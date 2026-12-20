@@ -10,7 +10,9 @@ import { useEffect, useId, useState, type KeyboardEvent } from 'react'
 import { api, ApiError } from '@/features/member/client'
 import { errorText, formatDateTime, inputClass, labelClass, successText } from '@/features/member/ui'
 import type { Locale } from '@/routes/locales'
+import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
+import { confirmDialog, toast } from '@/ui/dialog'
 import { Button } from '@/ui/primitives'
 import { JOURNAL_COPY } from './copy'
 import type { ReadingNoteDto } from './types'
@@ -20,6 +22,7 @@ const normalise = (v: string) => v.replace(/\r\n?/g, '\n').trim()
 
 export function ReadingNote({ id, locale, initial }: { id: string; locale: Locale; initial: ReadingNoteDto }) {
   const c = JOURNAL_COPY[locale].note
+  const { t } = useI18n()
   const uid = useId()
   const [open, setOpen] = useState(false)
   const [saved, setSaved] = useState(initial)
@@ -43,6 +46,19 @@ export function ReadingNote({ id, locale, initial }: { id: string; locale: Local
 
   const save = async () => {
     if (!dirty || busy) return
+    // Emptying a stored text and saving deletes it: ask first.
+    const clears = (noteChanged && saved.note && !normalise(note)) || (reflectionChanged && saved.reflection && !normalise(reflection))
+    if (
+      clears &&
+      !(await confirmDialog({
+        tone: 'danger',
+        icon: 'trash',
+        title: t('dialog.note.deleteTitle'),
+        description: t('dialog.note.deleteText'),
+        confirmLabel: t('dialog.note.delete'),
+      }))
+    )
+      return
     setBusy(true)
     setMsg(null)
     try {
@@ -53,7 +69,7 @@ export function ReadingNote({ id, locale, initial }: { id: string; locale: Local
       setSaved(res)
       setNote(res.note ?? '')
       setReflection(res.reflection ?? '')
-      setMsg({ text: c.saved })
+      toast(c.saved)
     } catch (e) {
       const status = e instanceof ApiError ? e.status : 0
       setMsg({ text: status === 400 ? c.tooLong : status === 429 ? c.rateLimited : c.error, error: true })

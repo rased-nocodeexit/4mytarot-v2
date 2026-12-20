@@ -11,6 +11,8 @@ import { drawNightCard, nightLabel } from '@core/utils/rauhnaechte'
 import { buttonClass } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
 import { cn } from '@/ui/cn'
+import { useI18n } from '@/i18n/client'
+import { confirmDialog } from '@/ui/dialog'
 import { AgeGateProvider, useAgeGate } from './AgeGate.client'
 import { useStoredValue, writeStorage } from './client-utils'
 import { DECK_SIZE } from './logic'
@@ -39,6 +41,18 @@ export function RauhnaechteTool(props: { season: number; names: string[]; lexico
 function Nights({ season, names, lexicon }: { season: number; names: string[]; lexicon: (string | null)[] }) {
   const gate = useAgeGate()
   const storageKey = `rauhnaechte-${season}`
+  const { t } = useI18n()
+  /** Clearing every drawn card cannot be undone (it lives only in this browser): ask first. */
+  const resetAll = async () => {
+    const ok = await confirmDialog({
+      tone: 'danger',
+      icon: 'redraw',
+      title: t('dialog.reset.title'),
+      description: t('dialog.reset.text'),
+      confirmLabel: t('dialog.reset.confirm'),
+    })
+    if (ok) writeStorage(storageKey, null)
+  }
   const stored = useStoredValue(storageKey)
   const drawn = useMemo(() => parseDrawn(stored), [stored])
 
@@ -119,7 +133,7 @@ function Nights({ season, names, lexicon }: { season: number; names: string[]; l
       </ol>
       {Object.keys(drawn).length > 0 ? (
         <p className="mt-8 text-center">
-          <button type="button" onClick={() => writeStorage(storageKey, null)} className={buttonClass('ghost', 'md')}>
+          <button type="button" onClick={() => void resetAll()} className={buttonClass('ghost', 'md')}>
             <RotateCcw className="size-4" aria-hidden />
             {RAUHNACHT_TOOL_COPY.reset}
           </button>

@@ -4,13 +4,14 @@
  * Sign-up form of the free daily horoscope by e-mail (double opt-in), plus the result notice
  * after the confirmation / unsubscribe links (?newsletter=confirmed|unsubscribed|invalid).
  * All texts arrive as props in the page language (src/features/newsletter/copy.ts).
- * The form is server-rendered at its final size; the notice is a fixed toast, so neither
- * shifts the layout. The hidden "website" field is a honeypot.
+ * The form is server-rendered at its final size; the link outcome opens the site's success
+ * dialog (or an error toast), so nothing shifts the layout. The hidden "website" field is a honeypot.
  */
 import { useEffect, useId, useState, type FormEvent } from 'react'
-import { AlertCircle, AtSign, Check, ChevronDown, Loader2, Mail, X } from 'lucide-react'
+import { AlertCircle, AtSign, Check, ChevronDown, Loader2, Mail } from 'lucide-react'
 import { fieldClass, labelClass } from '@/features/marketing/ui'
 import { cn } from '@/ui/cn'
+import { successDialog, toast } from '@/ui/dialog'
 import { Button } from '@/ui/primitives'
 import type { FormCopy } from './copy'
 
@@ -35,7 +36,6 @@ export function NewsletterSignup({
 }) {
   const id = useId()
   const [status, setStatus] = useState<Status>('idle')
-  const [notice, setNotice] = useState<Notice | null>(null)
   const busy = status === 'submitting'
 
   // The confirm / unsubscribe links redirect here with ?newsletter=…; read it after mount
@@ -46,9 +46,10 @@ export function NewsletterSignup({
     if (!value || !NOTICES.includes(value)) return
     url.searchParams.delete('newsletter')
     window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time read of the URL after mount
-    setNotice(value)
-  }, [])
+    // Confirmed / unsubscribed: the site's success dialog; an invalid link: an error toast.
+    if (value === 'invalid') toast(`${copy.notice.invalid.title} ${copy.notice.invalid.text}`, { tone: 'error', duration: 8000 })
+    else void successDialog({ icon: 'mail', title: copy.notice[value].title, description: copy.notice[value].text })
+  }, [copy.notice])
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -181,34 +182,6 @@ export function NewsletterSignup({
         </form>
       )}
 
-      {notice ? (
-        <div
-          role="status"
-          className="fixed inset-x-4 bottom-4 z-50 mx-auto flex max-w-md items-start gap-3 rounded-3xl bg-surface-raised p-4 shadow-[var(--shadow-float)] ring-1 ring-line motion-safe:animate-fade-up sm:bottom-6"
-        >
-          <span
-            aria-hidden
-            className={cn(
-              'grid size-9 shrink-0 place-items-center rounded-full ring-1 ring-inset',
-              notice === 'invalid' ? 'bg-surface-sunken text-ink-muted ring-line' : 'bg-accent-soft text-accent ring-accent/25',
-            )}
-          >
-            {notice === 'invalid' ? <AlertCircle className="size-4" /> : <Check className="size-4" strokeWidth={2.4} />}
-          </span>
-          <div className="min-w-0 flex-1 pt-1">
-            <p className="font-bold text-ink">{copy.notice[notice].title}</p>
-            <p className="mt-0.5 text-sm leading-relaxed text-ink-muted">{copy.notice[notice].text}</p>
-          </div>
-          <button
-            type="button"
-            onClick={() => setNotice(null)}
-            aria-label={copy.close}
-            className="-m-1 grid size-11 shrink-0 place-items-center rounded-full text-ink-muted transition hover:bg-ink/[0.07] hover:text-ink"
-          >
-            <X className="size-4" aria-hidden />
-          </button>
-        </div>
-      ) : null}
     </>
   )
 }

@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { NewContentBadge, NewContentLinks } from '@/features/member/dashboard/NotificationBadge.client'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
+import { useSignOut } from './signOut.client'
 import { displayName, useSessionInfo } from './useSessionInfo'
 
 /**
@@ -25,6 +26,7 @@ export function AccountButton({
   className?: string
 }) {
   const session = useSessionInfo()
+  const signOut = useSignOut(labels.logout)
 
   if (!session?.user) {
     return (
@@ -77,20 +79,13 @@ export function AccountButton({
             </DropdownMenu.Item>
           ) : null}
           <DropdownMenu.Separator className="my-1 h-px bg-line" />
+          {/* The menu closes, then the site's confirm dialog asks; "Abmelden" posts a fresh form
+              (the menu's own form was unmounted with the menu before the browser sent it). */}
           <DropdownMenu.Item
-            asChild
-            onSelect={(event) => {
-              // Keep the menu (and with it this form) mounted: closing it first removed the form
-              // before the browser submitted it, so sign-out silently did nothing.
-              event.preventDefault()
-              ;(event.currentTarget as HTMLElement).closest('form')?.requestSubmit()
-            }}
+            onSelect={() => void signOut()}
+            className="w-full cursor-pointer rounded-2xl px-3 py-2.5 text-left text-sm font-medium text-ink outline-none data-[highlighted]:bg-accent-soft data-[highlighted]:text-accent"
           >
-            <form action="/api/auth/signout" method="post">
-              <button type="submit" className="w-full rounded-2xl px-3 py-2.5 text-left text-sm font-medium text-ink outline-none data-[highlighted]:bg-accent-soft data-[highlighted]:text-accent">
-                {labels.logout}
-              </button>
-            </form>
+            {labels.logout}
           </DropdownMenu.Item>
         </DropdownMenu.Content>
       </DropdownMenu.Portal>

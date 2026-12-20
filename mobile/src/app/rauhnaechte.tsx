@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { router, Stack, type Href } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
-import { Alert, Platform, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
 import { api } from '@/api';
 import type { RauhnaechteBundle } from '@/api/astroTypes';
@@ -17,6 +17,7 @@ import { useContent } from '@/state/content';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { Icon } from '@/ui/Icon';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
@@ -73,6 +74,7 @@ function Ritual({ bundle, open }: { bundle: RauhnaechteBundle; open: boolean }) 
   const { settings, update, t, lang } = useSettings();
   const { status, user } = useAuth();
   const { card } = useContent();
+  const dialog = useDialog();
   const tools = useTools();
   const styles = useStyles();
   const { tablet } = useLayout();
@@ -120,13 +122,11 @@ function Ritual({ bundle, open }: { bundle: RauhnaechteBundle; open: boolean }) 
     }
   };
 
-  const reset = () => {
-    const run = () => void save({});
-    if (Platform.OS === 'web') return run();
-    Alert.alert(bundle.copy.reset, t('profile.rauh.resetConfirm'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: bundle.copy.reset, style: 'destructive', onPress: run },
-    ]);
+  const reset = async () => {
+    const ok = await dialog.confirm({ icon: 'refresh', title: t('profile.rauh.resetConfirm'), confirmLabel: bundle.copy.reset, destructive: true });
+    if (!ok) return;
+    await save({});
+    dialog.toast(t('dialog.rauhReset'));
   };
 
   const count = Object.keys(drawn).length;
@@ -213,7 +213,7 @@ function Ritual({ bundle, open }: { bundle: RauhnaechteBundle; open: boolean }) 
           );
         })}
       </View>
-      {count > 0 ? <Button kind="ghost" icon="refresh" label={bundle.copy.reset} onPress={reset} /> : null}
+      {count > 0 ? <Button kind="ghost" icon="refresh" label={bundle.copy.reset} onPress={() => void reset()} /> : null}
 
       <SectionHeader title={g.start.title} text={g.start.lead} />
       {g.start.paragraphs.map((p, i) => (

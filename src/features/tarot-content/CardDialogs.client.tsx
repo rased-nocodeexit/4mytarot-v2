@@ -8,6 +8,8 @@ import {
   ArrowUp,
   BookOpen,
   Briefcase,
+  ChevronLeft,
+  ChevronRight,
   Coins,
   Droplets,
   Flame,
@@ -18,6 +20,7 @@ import {
   Swords,
   X,
 } from 'lucide-react'
+import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
 import { buttonClass } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
@@ -111,8 +114,19 @@ export function CardDialogs({
     if (openId !== null && dialog && !dialog.open) dialog.showModal()
   }, [openId])
 
-  const card = openId === null ? null : (cards.find((c) => c.cardId === openId) ?? null)
+  const { t } = useI18n()
+  const index = openId === null ? -1 : cards.findIndex((c) => c.cardId === openId)
+  const card = index >= 0 ? cards[index] : null
   const SuitIcon = card ? SUIT_ICON[card.suit] : Sparkles
+
+  /** Browse the deck inside the dialog (buttons, ← / →); the scroll position starts at the top. */
+  const step = (delta: number) => {
+    if (index < 0 || cards.length < 2) return
+    setOpenId(cards[(index + delta + cards.length) % cards.length].cardId)
+    ref.current?.scrollTo({ top: 0 })
+  }
+  const navButton =
+    'grid size-11 shrink-0 place-items-center rounded-full bg-surface-raised text-ink-muted shadow-[var(--shadow-card)] ring-1 ring-line transition hover:text-ink hover:ring-accent/40'
 
   return (
     <dialog
@@ -126,18 +140,40 @@ export function CardDialogs({
       onClick={(e) => {
         if (e.target === e.currentTarget) e.currentTarget.close()
       }}
-      className="m-auto max-h-[90dvh] w-[min(56rem,calc(100%-1.5rem))] overflow-y-auto overscroll-contain rounded-3xl bg-surface-raised p-0 text-ink shadow-[var(--shadow-float)] ring-1 ring-line backdrop:bg-ink-950/40 backdrop:backdrop-blur-sm open:animate-fade-up"
+      onKeyDown={(e) => {
+        if (e.target instanceof HTMLElement && e.target.closest('a, input, textarea')) return
+        if (e.key === 'ArrowRight') step(1)
+        else if (e.key === 'ArrowLeft') step(-1)
+      }}
+      // The site's dialog surface (src/ui/dialog): a bottom sheet on phones, a 24 px panel from sm.
+      className={cn(
+        'dlg-native mx-0 mt-auto mb-0 max-h-[92dvh] w-full max-w-none overflow-y-auto overscroll-contain rounded-t-4xl bg-surface-raised p-0 text-ink shadow-[var(--shadow-float)] ring-1 ring-line',
+        'backdrop:bg-ink-950/55 backdrop:backdrop-blur-md dark:backdrop:bg-black/65',
+        'sm:m-auto sm:max-h-[90dvh] sm:w-[min(56rem,calc(100%-3rem))] sm:rounded-4xl',
+      )}
     >
       {card ? (
         <div className="relative isolate">
-          <div aria-hidden className="lumen-aurora pointer-events-none absolute inset-x-0 top-0 -z-10 h-56 opacity-50 blur-2xl" />
-          <div className="sticky top-0 z-10 flex items-start justify-between gap-4 bg-surface-raised/85 px-6 pb-4 pt-6 backdrop-blur-md sm:px-8 sm:pt-8">
-            <h2 id="gallery-dialog-title" className="flex min-w-0 items-center gap-3 pt-1 text-3xl text-ink sm:text-[2.6rem]">
+          <div aria-hidden className="pointer-events-none absolute -top-28 left-1/2 -z-10 h-64 w-[36rem] max-w-full -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,hsl(42_85%_60%/0.3),transparent)] blur-2xl" />
+          <div className="sticky top-0 z-10 flex items-start justify-between gap-4 bg-surface-raised/85 px-5 pt-3 pb-4 backdrop-blur-md sm:px-8 sm:pt-8">
+            <div aria-hidden className="absolute top-2 left-1/2 h-1.5 w-10 -translate-x-1/2 rounded-full bg-ink/15 sm:hidden" />
+            <h2 id="gallery-dialog-title" className="mt-4 flex min-w-0 items-center gap-3 pt-1 text-[1.9rem] leading-tight text-ink sm:mt-0 sm:text-[2.6rem]">
               <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent">
                 <SuitIcon className="size-5" />
               </span>
               {card.name}
             </h2>
+            <div className="mt-4 flex shrink-0 items-center gap-2 sm:mt-0">
+              {cards.length > 1 ? (
+                <>
+                  <button type="button" onClick={() => step(-1)} aria-label={t('dialog.card.previous')} className={cn(navButton, 'max-sm:hidden')}>
+                    <ChevronLeft className="size-5" aria-hidden />
+                  </button>
+                  <button type="button" onClick={() => step(1)} aria-label={t('dialog.card.next')} className={cn(navButton, 'max-sm:hidden')}>
+                    <ChevronRight className="size-5" aria-hidden />
+                  </button>
+                </>
+              ) : null}
             <form method="dialog">
               <button
                 type="submit"
@@ -147,6 +183,7 @@ export function CardDialogs({
                 <X className="size-5" aria-hidden />
               </button>
             </form>
+            </div>
           </div>
 
           <div className="grid gap-8 px-6 pb-8 sm:px-8 md:grid-cols-[220px_1fr]">
@@ -271,6 +308,19 @@ export function CardDialogs({
               ) : null}
             </div>
           </div>
+          {cards.length > 1 ? (
+            <div className="sticky bottom-0 z-10 flex items-center justify-between gap-3 border-t border-line bg-surface-raised/90 px-5 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md sm:hidden">
+              <button type="button" onClick={() => step(-1)} aria-label={t('dialog.card.previous')} className={navButton}>
+                <ChevronLeft className="size-5" aria-hidden />
+              </button>
+              <p className="text-sm text-ink-muted" aria-live="polite">
+                {t('dialog.card.count', { index: index + 1, total: cards.length })}
+              </p>
+              <button type="button" onClick={() => step(1)} aria-label={t('dialog.card.next')} className={navButton}>
+                <ChevronRight className="size-5" aria-hidden />
+              </button>
+            </div>
+          ) : null}
         </div>
       ) : null}
     </dialog>

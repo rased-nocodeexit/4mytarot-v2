@@ -1,3 +1,4 @@
+import { dialogsDe } from './dialogs/de'
 import { spreadsDe } from './spreads/de'
 
 export const de = {
@@ -8013,6 +8014,8 @@ export const de = {
   'partner.account.payoutHint': "Gib eine IBAN oder eine PayPal-E-Mail an, damit wir auszahlen können.",
   // Spreads added 2026-12-14 (reading tool names and positions).
   ...spreadsDe,
+  // Site dialogs and toasts (src/ui/dialog).
+  ...dialogsDe,
 }
 
 export type DETranslations = typeof de

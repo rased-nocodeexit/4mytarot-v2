@@ -1,7 +1,7 @@
 /**
  * Server-safe Lumen building blocks of the logged-in product (member area, partner portal,
  * sign-in pages): panels, icon tiles, stat tiles, status pills, notices, form-field
- * classes, empty states, skeletons and dialog surfaces (docs/DESIGN.md recipes). The
+ * classes, empty states, skeletons (docs/DESIGN.md recipes; dialogs live in src/ui/dialog). The
  * dashboard cards (./dashboard/ui.client.tsx) and the partner portal build on these.
  */
 import type { LucideIcon } from 'lucide-react'
@@ -154,10 +154,7 @@ export const labelClass = 'flex items-center gap-2 text-sm font-semibold text-in
 export const dangerButton =
   'bg-[hsl(4_72%_48%)] text-white shadow-[0_10px_24px_-12px_hsl(4_72%_48%/0.7)] hover:-translate-y-px hover:bg-[hsl(4_72%_44%)] dark:bg-[hsl(4_80%_62%)] dark:text-ink-950 dark:hover:bg-[hsl(4_85%_68%)]'
 
-/** Modal recipe: overlay + panel. */
-export const dialogOverlay = 'fixed inset-0 z-50 bg-ink-950/40 backdrop-blur-sm data-[state=open]:animate-[fade-up_.2s_ease-out]'
-export const dialogPanel =
-  'fixed left-1/2 top-1/2 z-50 max-h-[calc(100dvh-2rem)] w-[calc(100vw-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-3xl bg-surface-raised p-6 shadow-[var(--shadow-float)] ring-1 ring-line focus:outline-none sm:p-8'
+/** Dialogs: use the site's dialog surface (src/ui/dialog: DialogShell, confirmDialog, successDialog, toast). */
 
 /** Shimmer-free pulse block (respects reduced motion). */
 export function SkeletonBlock({ className }: { className?: string }) {

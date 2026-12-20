@@ -69,6 +69,25 @@ right, warm light); `PageSection`s rise in; `CtaPanel` closes the page.
 - **Admin:** `.admin-theme` + `.app-sans`; sidebar with Radix Collapsible groups that folds
   into an icon rail with Radix Tooltips (remembered), gold working accent, `rounded-md` controls.
 
+## Dialogs and toasts (`src/ui/dialog`)
+
+One surface for every site dialog (`DialogShell`, Radix Dialog): blurred backdrop, a 24 px
+`rounded-4xl` panel with a gold hairline and a warm glow, icon tile or lit card art, Instrument
+Serif title, Geist text. Phones get a bottom sheet with a grab bar; from `sm` a centred panel. The
+entrance (`dlg-*` in globals.css) becomes instant with reduced motion. Buttons are 48 px on phones
+(stacked, main action on top) and 44 px from `sm` (main action right). The admin keeps its own.
+
+- `confirmDialog({ tone: 'danger', icon, title, description, confirmLabel })` → `Promise<boolean>`.
+  Destructive or irreversible actions always ask first; a destructive question starts focused on Cancel.
+- `successDialog({ icon | art, title, description, copyValue, actions })` → the chosen action id.
+  For completions with a next step: reading saved ("Zum Tagebuch" / "Weiter"), PDF ready, share link
+  made, account or password changed, newsletter link confirmed.
+- `toast(text, { tone })` for small confirmations (copied, toggles, removed). At most three; errors stay longer.
+- `useLeaveGuard(active, ask)`: an unsaved reading asks before a link leaves the page (and the
+  browser's own prompt on reload/close). `CardZoomButton`: a drawn card opens large.
+- Not for every tab switch or step: a dialog has to protect something or point to a next step.
+- Texts: `dialog.*` in `src/core/i18n/translations/dialogs/<lang>.ts` (picked by the `[lang]` layout).
+
 ## Hard rules (SEO, a11y, performance — do not break)
 
 - Never change: h1 text or count, heading order, visible text, links/hrefs, metadata, JSON-LD,

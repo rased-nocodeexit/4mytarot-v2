@@ -103,15 +103,17 @@ export function AgeGateProvider({ children, autoPrompt = false }: { children: Re
           e.preventDefault()
           cancel()
         }}
-        className="m-auto w-[calc(100%-2rem)] max-w-md overflow-hidden rounded-3xl bg-surface-raised p-0 text-ink shadow-[var(--shadow-float)] ring-1 ring-line backdrop:bg-ink-950/40 backdrop:backdrop-blur-sm"
+        // The site's dialog surface (src/ui/dialog): a bottom sheet on phones, a 24 px panel from sm.
+        className="dlg-native mx-0 mt-auto mb-0 max-h-[92dvh] w-full max-w-none overflow-y-auto rounded-t-4xl bg-surface-raised p-0 text-ink shadow-[var(--shadow-float)] ring-1 ring-line backdrop:bg-ink-950/55 backdrop:backdrop-blur-md sm:m-auto sm:w-[calc(100%-3rem)] sm:max-w-md sm:rounded-4xl dark:backdrop:bg-black/65"
       >
-        <div className="relative isolate px-6 pb-6 pt-8 sm:px-8 sm:pb-8 sm:pt-10">
-          <div aria-hidden className="lumen-aurora pointer-events-none absolute -inset-x-16 -top-24 -z-10 h-56 opacity-60 blur-2xl" />
+        <div className="relative isolate px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-8 sm:pt-10 sm:pb-8">
+          <div aria-hidden className="pointer-events-none absolute -top-28 left-1/2 -z-10 h-56 w-[28rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,hsl(42_85%_60%/0.28),transparent)] blur-2xl" />
+          <div aria-hidden className="mx-auto mb-4 h-1.5 w-10 rounded-full bg-ink/15 sm:hidden" />
           <div className="flex flex-col items-center text-center">
-            <span className="grid size-14 place-items-center rounded-2xl bg-[linear-gradient(135deg,var(--color-uv-500),var(--color-uv-700))] text-white shadow-[var(--shadow-glow)]">
+            <span className="grid size-16 place-items-center rounded-[1.25rem] bg-accent-soft text-accent ring-1 ring-accent/25">
               <Shield className="size-7" aria-hidden />
             </span>
-            <h2 id="age-gate-title" className="mt-5 text-[2rem] font-[450] leading-tight tracking-[-0.02em] text-ink">
+            <h2 id="age-gate-title" className="mt-5 font-serif text-[1.85rem] leading-[1.1] text-balance text-ink sm:text-[2rem]">
               {t('ageGate.title')}
             </h2>
             <p id="age-gate-description" className="mt-3 leading-relaxed text-ink-muted">

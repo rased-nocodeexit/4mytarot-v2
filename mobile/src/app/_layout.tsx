@@ -20,6 +20,7 @@ import { AuthProvider, useAuth } from '@/state/auth';
 import { ContentProvider } from '@/state/content';
 import { JournalProvider } from '@/state/journal';
 import { SettingsProvider, useSettings } from '@/state/settings';
+import { DialogProvider } from '@/ui/Dialog';
 import { OfflineBanner } from '@/ui/OfflineBanner';
 import { AppThemeProvider, useTheme } from '@/ui/ThemeProvider';
 import { darkPalette, fonts } from '@/ui/theme';
@@ -45,7 +46,9 @@ export default function RootLayout() {
               <AiConsentProvider>
                 <ContentProvider>
                   <JournalProvider>
-                    <RootStack fontsReady={fontsLoaded || !!fontError} />
+                    <DialogProvider>
+                      <RootStack fontsReady={fontsLoaded || !!fontError} />
+                    </DialogProvider>
                   </JournalProvider>
                 </ContentProvider>
               </AiConsentProvider>

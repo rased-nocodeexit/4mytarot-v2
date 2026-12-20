@@ -1,6 +1,6 @@
 import { router, Stack, useFocusEffect, type Href } from 'expo-router';
 import { useCallback, useRef, useState } from 'react';
-import { Alert, Platform, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
 import { api } from '@/api';
 import type { SavedCompatAnalysis } from '@/api/compatTypes';
@@ -14,6 +14,7 @@ import { useRemote } from '@/lib/remote';
 import { useAuth } from '@/state/auth';
 import { useSettings } from '@/state/settings';
 import { Button, IconButton } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
@@ -31,6 +32,7 @@ export default function SavedCompat() {
   const styles = useStyles();
   const { tablet } = useLayout();
   const { status, user } = useAuth();
+  const dialog = useDialog();
   const bundle = useCompatBundle();
   const bt = useBundleText(bundle.data);
   const saved = useRemote(status === 'signedIn' && user ? `compat.saved.${user.id}` : null, () => api.compatSaved(), 0);
@@ -48,26 +50,25 @@ export default function SavedCompat() {
     }, [reload]),
   );
 
-  const remove = (item: SavedCompatAnalysis) => {
-    const run = async () => {
-      setDeleteError(false);
-      try {
-        await api.compatDelete(item.id);
-        haptics.success();
-        setRemoved((prev) => new Set(prev).add(item.id));
-      } catch {
-        haptics.error();
-        setDeleteError(true);
-      }
-    };
-    if (Platform.OS === 'web') {
-      void run();
-      return;
+  const remove = async (item: SavedCompatAnalysis) => {
+    const ok = await dialog.confirm({
+      icon: 'trash-outline',
+      title: t('compat.deleteTitle'),
+      message: t('compat.deleteText'),
+      confirmLabel: t('compat.delete'),
+      destructive: true,
+    });
+    if (!ok) return;
+    setDeleteError(false);
+    try {
+      await api.compatDelete(item.id);
+      haptics.success();
+      setRemoved((prev) => new Set(prev).add(item.id));
+      dialog.toast(t('dialog.compatDeleted'));
+    } catch {
+      haptics.error();
+      setDeleteError(true);
     }
-    Alert.alert(t('compat.deleteTitle'), t('compat.deleteText'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: t('compat.delete'), style: 'destructive', onPress: () => void run() },
-    ]);
   };
 
   const open = (item: SavedCompatAnalysis) => {
@@ -158,7 +159,7 @@ export default function SavedCompat() {
                             })
                           }
                         />
-                        <IconButton icon="trash-outline" label={`${t('compat.delete')}: ${n1} & ${n2}`} onPress={() => remove(item)} />
+                        <IconButton icon="trash-outline" label={`${t('compat.delete')}: ${n1} & ${n2}`} onPress={() => void remove(item)} />
                       </View>
                     </Panel>
                   </Appear>

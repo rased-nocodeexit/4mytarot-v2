@@ -13,6 +13,7 @@ import { CONSENT_INIT_SCRIPT } from '@/shell/consent'
 import { CookieConsent } from '@/shell/CookieConsent'
 import { themeInitScript } from '@/shell/ThemeToggle'
 import { VisitTracker } from '@/shell/VisitTracker'
+import { DialogHost } from '@/ui/dialog/DialogHost.client'
 import { fontVariables } from '@/ui/fonts'
 import '../globals.css'
 
@@ -42,7 +43,7 @@ export function generateStaticParams() {
 export default async function LocaleLayout({ children, params }: LayoutProps<'/[lang]'>) {
   const { lang } = await params
   if (!isLocale(lang)) notFound()
-  const messages = await pickMessages(lang, ['cookies.', 'common.', 'errorBoundary.', 'checkout.errorTitle'])
+  const messages = await pickMessages(lang, ['cookies.', 'common.', 'errorBoundary.', 'checkout.errorTitle', 'dialog.'])
 
   return (
     <html lang={lang} data-theme="dark" className={fontVariables} suppressHydrationWarning>
@@ -58,6 +59,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
         <I18nProvider locale={lang} messages={messages}>
           {children}
           <CookieConsent privacyHref={href(lang, { key: 'privacy' })} />
+          <DialogHost />
         </I18nProvider>
         <Analytics />
         <OpenAIPixelMount />

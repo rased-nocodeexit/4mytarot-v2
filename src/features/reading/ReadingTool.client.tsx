@@ -37,6 +37,7 @@ import { accountApi, useAccount } from '@/features/session/client'
 import { I18nProvider, useI18n } from '@/i18n/client'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
+import { useLeaveGuard } from '@/ui/dialog'
 import { CardArt } from '@/ui/page'
 import { buttonClass } from '@/ui/primitives'
 import { CardBack } from '@/ui/TarotCardImage'
@@ -180,6 +181,8 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
 
   const config = LAYOUTS[layout]
   const allRevealed = cards.length > 0 && revealedCount === config.cardCount
+  // Cards on the table (step 7): leaving asks first; the result view (step 8) guards itself.
+  useLeaveGuard(step === 7 && cards.length > 0, () => ({ title: t('dialog.leaveReading.title'), description: t('dialog.leaveReading.text'), confirmLabel: t('dialog.leave'), cancelLabel: t('dialog.stay') }))
   const topicLabel = topic ? t(topicKey(topic)) : ''
   const subtopicLabel = topic && subtopic ? t(subtopicKey(topic, subtopic)) : ''
   // Short names for the controls (chips, step 2 heading, subtopic buttons); the long labels above go into the saved reading and the result.

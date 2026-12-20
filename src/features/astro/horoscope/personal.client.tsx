@@ -22,6 +22,7 @@ import { useAccount } from '@/features/session/client'
 import { useI18n } from '@/i18n/client'
 import type { LifeArea, WesternSign } from '@/routes/astro'
 import { cn } from '@/ui/cn'
+import { successDialog } from '@/ui/dialog'
 import { Button } from '@/ui/primitives'
 
 export interface PersonalDailyHoroscope {
@@ -246,7 +247,7 @@ export function WeeklyPersonal({ locale, sign, children }: { locale: string; sig
     try {
       const { generateWeeklyHoroscopePdf } = await import('@core/utils/weeklyHoroscopePdfGenerator')
       await generateWeeklyHoroscopePdf({ horoscope, language: locale, t: (key) => t(key) })
-      setMessage({ text: `${t('weeklyHoroscope.exportSuccess')} – ${t('weeklyHoroscope.exportSuccessDesc')}`, error: false })
+      void successDialog({ icon: 'file', title: t('dialog.pdf.title'), description: t('dialog.pdf.text') })
     } catch (err) {
       console.error('PDF export error:', err)
       setMessage({ text: `${t('common.error')}: ${t('weeklyHoroscope.exportError')}`, error: true })
@@ -360,7 +361,7 @@ export function LifeAreaPersonal({
         language: locale,
         t: (key) => t(key),
       })
-      setMessage({ text: `${t('lifeAreaHoroscope.exportSuccess')} – ${t('lifeAreaHoroscope.exportSuccessDesc')}`, error: false })
+      void successDialog({ icon: 'file', title: t('dialog.pdf.title'), description: t('dialog.pdf.text') })
     } catch (err) {
       console.error('PDF export error:', err)
       setMessage({ text: `${t('common.error')}: ${t('lifeAreaHoroscope.exportError')}`, error: true })

@@ -1,10 +1,11 @@
 import { router, Stack, useLocalSearchParams, useNavigation, usePreventRemove } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Alert, Platform, View } from 'react-native';
+import { Platform, View } from 'react-native';
 
 import { api, isApiError, type ApiErrorCode } from '@/api';
 import type { ReadingResult } from '@/api/readingTypes';
 import { useCardText } from '@/features/cardText';
+import { confirmLeaveReading, leaveReadingDialog, redrawDialog } from '@/features/dialogFlows';
 import { FanStage } from '@/features/draw/FanStage';
 import { ResultCard } from '@/features/draw/ResultCard';
 import { ShuffleStage } from '@/features/draw/ShuffleStage';
@@ -27,6 +28,7 @@ import { useJournal } from '@/state/journal';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
@@ -56,6 +58,7 @@ export default function Ritual() {
   const journal = useJournal();
   const cardText = useCardText();
   const navigation = useNavigation();
+  const dialog = useDialog();
   const { width, tablet } = useLayout();
   const { verified } = useAgeGate();
   const spread = findSpread(raw.spread);
@@ -112,11 +115,9 @@ export default function Ritual() {
   }));
 
   const inProgress = phase !== 'ready' && !saved && !leaving;
+  // Not on the web: the browser's own back button cannot wait for an answer.
   usePreventRemove(inProgress && Platform.OS !== 'web', ({ data }) => {
-    Alert.alert(t('draw.leaveTitle'), t('draw.leaveText'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: t('draw.leave'), style: 'destructive', onPress: () => navigation.dispatch(data.action) },
-    ]);
+    void confirmLeaveReading({ t, confirm: dialog.confirm, unsaved: true, dialog: leaveReadingDialog, leave: () => navigation.dispatch(data.action) });
   });
 
   const fetchResult = useCallback(async () => {
@@ -196,6 +197,15 @@ export default function Ritual() {
       });
       haptics.success();
       setSaved(res.source);
+      void dialog.success({
+        cardKey: cards[0] ? (card(cards[0].id)?.key ?? null) : null,
+        title: t('dialog.saved.title'),
+        message: res.source === 'account' ? t('dialog.saved.account') : t('dialog.saved.device'),
+        actions: [
+          { label: t('dialog.saved.toJournal'), icon: 'book-outline', onPress: () => router.navigate('/journal') },
+          { label: t('common.continue'), kind: 'ghost' },
+        ],
+      });
     } catch (e) {
       haptics.error();
       setSaveError(isApiError(e) ? e.code : 'unknown');
@@ -463,18 +473,16 @@ export default function Ritual() {
                 label={t('draw.newReading')}
                 onPress={() => {
                   const go = () => (router.canGoBack() ? router.back() : router.replace({ pathname: '/reading/new', params: { spread: spread.id } }));
-                  if (saved || Platform.OS === 'web') return go();
-                  Alert.alert(t('draw.leaveTitle'), t('draw.leaveText'), [
-                    { text: t('common.cancel'), style: 'cancel' },
-                    {
-                      text: t('draw.leave'),
-                      style: 'destructive',
-                      onPress: () => {
-                        setLeaving(true);
-                        setTimeout(go, 0);
-                      },
+                  void confirmLeaveReading({
+                    t,
+                    confirm: dialog.confirm,
+                    unsaved: !saved,
+                    dialog: redrawDialog,
+                    leave: () => {
+                      setLeaving(true);
+                      setTimeout(go, 0);
                     },
-                  ]);
+                  });
                 }}
               />
             </Panel>

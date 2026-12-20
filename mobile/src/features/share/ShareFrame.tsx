@@ -1,9 +1,10 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { useCallback, useRef, useState, type ComponentRef, type ReactNode, type RefObject } from 'react';
-import { Alert, View } from 'react-native';
+import { View } from 'react-native';
 
 import { haptics } from '@/lib/haptics';
 import { useT } from '@/state/settings';
+import { useDialog } from '@/ui/Dialog';
 import { AppText } from '@/ui/Text';
 import { makeStyles, ThemeOverride } from '@/ui/ThemeProvider';
 import { darkPalette, fonts, radius, space } from '@/ui/theme';
@@ -41,6 +42,7 @@ export function useShareImage() {
   const ref = useRef<ViewRef | null>(null);
   const t = useT();
   const [busy, setBusy] = useState(false);
+  const dialog = useDialog();
   const share = useCallback(
     async (payload: SharePayload, mode: 'image' | 'text' = 'image') => {
       setBusy(true);
@@ -50,12 +52,12 @@ export function useShareImage() {
         else await shareText(payload);
       } catch {
         haptics.error();
-        Alert.alert(t('ui.share'), t('ui.shareFailed'));
+        dialog.toast(t('dialog.shareFailed'), { tone: 'error' });
       } finally {
         setBusy(false);
       }
     },
-    [t],
+    [t, dialog],
   );
   return { ref, share, busy };
 }

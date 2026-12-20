@@ -1,11 +1,13 @@
 import { useCallback, useState } from 'react';
-import { Alert, Platform, View, type StyleProp, type ViewStyle } from 'react-native';
+import { View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { api } from '@/api';
 import type { ShareLinkRequest } from '@/api/shareTypes';
+import { copyText } from '@/features/partner/clipboard';
 import { haptics } from '@/lib/haptics';
 import { useT } from '@/state/settings';
 import { Button } from '@/ui/Button';
+import { useDialog, type DialogApi } from '@/ui/Dialog';
 import { Notice } from '@/ui/Notice';
 import { makeStyles } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
@@ -21,14 +23,16 @@ export interface ShareLinkSpec {
 
 /**
  * Public share links (website ShareButton): POST /api/share creates the link (or returns the
- * existing one), then the system share sheet opens with the URL. Once a link exists it can be
- * withdrawn (DELETE /api/share); sharing again makes a new one.
+ * existing one), then a dialog says it is ready and offers the share sheet or copying it. Once
+ * a link exists it can be withdrawn after a confirmation (DELETE /api/share); sharing again
+ * makes a new one.
  */
 export function useShareLink() {
   const t = useT();
+  const dialog = useDialog();
   const [busy, setBusy] = useState<'share' | 'revoke' | null>(null);
   const [last, setLast] = useState<ShareLinkRequest | null>(null);
-  const [notice, setNotice] = useState<'error' | 'revoked' | null>(null);
+  const [notice, setNotice] = useState<'error' | null>(null);
 
   const share = useCallback(async (spec: ShareLinkSpec) => {
     setBusy('share');
@@ -39,30 +43,60 @@ export function useShareLink() {
       if (!request) return;
       const { url } = await api.shareLink(request);
       setLast(request);
-      await shareText(spec.payload(url));
+      setBusy(null);
+      void dialog.success({
+        icon: 'link-outline',
+        title: t('dialog.shareLink.title'),
+        message: t('dialog.shareLink.text'),
+        actions: [
+          {
+            label: t('sharing.shareLink'),
+            icon: 'share-outline',
+            onPress: () => void shareText(spec.payload(url)).catch(() => dialog.toast(t('dialog.shareFailed'), { tone: 'error' })),
+          },
+          {
+            label: t('dialog.shareLink.copy'),
+            icon: 'copy-outline',
+            kind: 'secondary',
+            onPress: () =>
+              void copyText(url, t('dialog.shareLink.copied')).then((ok) =>
+                dialog.toast(ok ? t('dialog.shareLink.copied') : t('dialog.shareFailed'), { tone: ok ? 'success' : 'error' }),
+              ),
+          },
+          { label: t('dialog.done'), kind: 'ghost' },
+        ],
+      });
     } catch {
       haptics.error();
       setNotice('error');
     } finally {
       setBusy(null);
     }
-  }, []);
+  }, [dialog, t]);
 
   const revoke = useCallback(async () => {
     if (!last) return;
+    const ok = await dialog.confirm({
+      icon: 'unlink-outline',
+      title: t('dialog.revoke.title'),
+      message: t('dialog.revoke.text'),
+      confirmLabel: t('sharing.revoke'),
+      destructive: true,
+    });
+    if (!ok) return;
     setBusy('revoke');
     try {
       await api.unshareLink(last);
       haptics.success();
       setLast(null);
-      setNotice('revoked');
+      dialog.toast(t('sharing.revoked'));
     } catch {
       haptics.error();
-      Alert.alert(t('sharing.revoke'), t('ui.shareFailed'));
+      dialog.toast(t('dialog.shareFailed'), { tone: 'error' });
     } finally {
       setBusy(null);
     }
-  }, [last, t]);
+  }, [last, t, dialog]);
 
   return { share, revoke, busy, hasLink: last !== null, notice };
 }
@@ -107,24 +141,28 @@ export function ShareActions({
       </View>
       {link && hint && !links.hasLink ? <Notice text={hint} /> : null}
       {links.notice === 'error' ? <Notice tone="error" text={t('sharing.error')} /> : null}
-      {links.notice === 'revoked' ? <Notice tone="success" text={t('sharing.revoked')} /> : null}
       {links.hasLink ? <Button kind="ghost" small icon="unlink-outline" label={t('sharing.revoke')} busy={links.busy === 'revoke'} onPress={() => void links.revoke()} /> : null}
     </View>
   );
 }
 
 /** The header's share icon: link or picture (straight to the picture where no link is possible). */
-export function chooseShare(t: ReturnType<typeof useT>, options: { link: (() => void) | null; image: () => void }) {
-  if (!options.link || Platform.OS === 'web') {
-    (options.link ?? options.image)();
+export function chooseShare(dialog: DialogApi, t: ReturnType<typeof useT>, options: { link: (() => void) | null; image: () => void }) {
+  if (!options.link) {
+    options.image();
     return;
   }
-  const link = options.link;
-  Alert.alert(t('sharing.chooseTitle'), t('sharing.chooseText'), [
-    { text: t('sharing.shareLink'), onPress: link },
-    { text: t('ui.shareImage'), onPress: options.image },
-    { text: t('common.cancel'), style: 'cancel' },
-  ]);
+  void dialog.success({
+    neutral: true,
+    icon: 'share-social-outline',
+    title: t('sharing.chooseTitle'),
+    message: t('sharing.chooseText'),
+    actions: [
+      { label: t('sharing.shareLink'), icon: 'link-outline', onPress: options.link },
+      { label: t('ui.shareImage'), icon: 'image-outline', kind: 'secondary', onPress: options.image },
+      { label: t('common.cancel'), kind: 'ghost' },
+    ],
+  });
 }
 
 const useStyles = makeStyles(() => ({

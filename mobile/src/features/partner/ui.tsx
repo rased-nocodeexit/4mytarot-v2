@@ -8,6 +8,7 @@ import { chartHeights, commissionStatusKey, commissionTone, commissionTypeKey, f
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { Icon, type IconName } from '@/ui/Icon';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
@@ -26,11 +27,13 @@ export async function shareString(text: string, title: string): Promise<void> {
 /** "Copy" that turns into "Copied!" for two seconds. */
 function useCopy() {
   const { t } = useSettings();
+  const dialog = useDialog();
   const [copied, setCopied] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
   const copy = async (text: string) => {
     if (!(await copyText(text, t('partner.promote.copied')))) return;
+    dialog.toast(t('partner.promote.copied'));
     setCopied(true);
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(() => setCopied(false), 2000);
