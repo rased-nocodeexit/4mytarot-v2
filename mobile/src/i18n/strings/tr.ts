@@ -579,6 +579,8 @@ export const tr: Strings = {
     streak: 'Günün kartı serisi',
     streakValue: '{count} gün',
     streakBest: 'En iyi: {count} gün',
+    streakValueOne: '1 gün',
+    streakBestOne: 'En iyi: 1 gün',
     topCards: 'En sık çıkan kartlar',
     cardCount: '{count}×',
     suits: 'Takımlar',

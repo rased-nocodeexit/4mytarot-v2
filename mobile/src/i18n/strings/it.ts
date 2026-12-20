@@ -579,6 +579,8 @@ export const it: Strings = {
     streak: 'Serie di carte del giorno',
     streakValue: '{count} giorni',
     streakBest: 'Record: {count} giorni',
+    streakValueOne: '1 giorno',
+    streakBestOne: 'Record: 1 giorno',
     topCards: 'Carte più frequenti',
     cardCount: '{count}×',
     suits: 'Semi',

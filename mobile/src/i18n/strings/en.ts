@@ -583,6 +583,8 @@ export const en = {
     streak: 'Daily-card streak',
     streakValue: '{count} days',
     streakBest: 'Best: {count} days',
+    streakValueOne: '1 day',
+    streakBestOne: 'Best: 1 day',
     topCards: 'Most frequent cards',
     cardCount: '{count}×',
     suits: 'Suits',
