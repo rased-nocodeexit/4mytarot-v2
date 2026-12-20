@@ -7116,6 +7116,8 @@ export const fr = {
   'tarotOnline.whatIsTarot.text':
     "Le tarot est un jeu de 78 cartes symboliques utilisé depuis des siècles pour l'introspection. Ses images et ses archétypes t'aident à voir ta situation plus clairement. Si tu veux apprendre à lire le tarot, notre plateforme est le point de départ idéal.",
   'tarotOnline.howItWorks.title': 'Comment fonctionne un tirage de tarot en ligne',
+  // The free-reading page lists four steps (howItWorks.subtitle on the home page says three).
+  'tarotOnline.howItWorks.subtitle': 'Ton tirage de tarot gratuit en quatre étapes',
   'tarotOnline.howItWorks.step1.title': 'Choisis un tirage',
   'tarotOnline.howItWorks.step1.description':
     'Par exemple carte du jour, amour ou oui ou non',

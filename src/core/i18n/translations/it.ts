@@ -7367,6 +7367,8 @@ export const it = {
   'tarotOnline.whatIsTarot.text':
     "I tarocchi sono un mazzo di 78 carte simboliche, usato da secoli anche per la riflessione personale. Le loro immagini e i loro archetipi ti aiutano a vedere la tua situazione con più chiarezza. Se vuoi imparare a leggere i tarocchi, la nostra piattaforma è il punto di partenza ideale.",
   'tarotOnline.howItWorks.title': 'Come funziona una lettura dei tarocchi online',
+  // The free-reading page lists four steps (howItWorks.subtitle on the home page says three).
+  'tarotOnline.howItWorks.subtitle': 'La tua lettura dei tarocchi gratuita in quattro passi',
   'tarotOnline.howItWorks.step1.title': 'Scegli una stesa',
   'tarotOnline.howItWorks.step1.description':
     'Ad esempio carta del giorno, amore o sì o no',

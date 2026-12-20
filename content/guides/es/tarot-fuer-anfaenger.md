@@ -85,7 +85,7 @@ Tres errores típicos que te harán ir más lento: querer memorizarlo todo antes
 
 ### ¿Qué baraja de tarot es mejor para empezar?
 
-La Rider-Waite-Smith o una baraja basada en ella, porque todas sus cartas muestran escenas que puedes interpretar a partir de la imagen. El Tarot de Marsella es un clásico igual de válido, pero resulta más difícil para quien empieza.
+La Rider-Waite-Smith o una baraja basada en ella, porque todas sus cartas muestran escenas que puedes interpretar a partir de la imagen. El Tarot de Marsella es un clásico igual de válido, pero resulta más difícil para quien empieza. Las imágenes de las cartas en 4mytarot son las originales de 1909, dibujadas por Pamela Colman Smith.
 
 ### ¿Se puede aprender tarot gratis?
 

@@ -7128,6 +7128,8 @@ export const es = {
   'tarotOnline.whatIsTarot.text':
     'El tarot es un sistema de 78 cartas simbólicas que se usa desde hace siglos para la autorreflexión. Sus imágenes y arquetipos te ayudan a ver tu situación con más claridad. Si quieres aprender a leer el tarot, nuestra plataforma es el punto de partida perfecto.',
   'tarotOnline.howItWorks.title': 'Cómo funciona una tirada de tarot online',
+  // The free-reading page lists four steps (howItWorks.subtitle on the home page says three).
+  'tarotOnline.howItWorks.subtitle': 'Tu tirada de tarot gratis en cuatro pasos',
   'tarotOnline.howItWorks.step1.title': 'Elige una tirada',
   'tarotOnline.howItWorks.step1.description':
     'Por ejemplo, la carta del día, el amor o sí o no',

@@ -91,7 +91,7 @@ Und wie lange dauert es? Eine feste Zahl gibt es nicht. Mit einer Karte am Tag k
 
 ### Welches Tarot-Deck ist für Anfänger am besten?
 
-Für die meisten Anfängerinnen und Anfänger eignet sich ein Deck im Stil des Rider-Waite-Smith-Tarots, weil alle 78 Karten ausdrucksstarke Szenen zeigen. Viele Lernmaterialien beziehen sich auf dieses System. Entscheidend ist aber, dass dich die Bilder persönlich ansprechen.
+Für die meisten Anfängerinnen und Anfänger eignet sich ein Deck im Stil des Rider-Waite-Smith-Tarots, weil alle 78 Karten ausdrucksstarke Szenen zeigen. Viele Lernmaterialien beziehen sich auf dieses System. Entscheidend ist aber, dass dich die Bilder persönlich ansprechen. Die Kartenbilder auf 4mytarot sind die Originale von 1909, gezeichnet von Pamela Colman Smith.
 
 ### Kann man Tarot kostenlos lernen?
 

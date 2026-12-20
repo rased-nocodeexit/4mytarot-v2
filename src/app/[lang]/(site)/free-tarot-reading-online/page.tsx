@@ -194,7 +194,7 @@ export default async function TarotFreePage(props: Props) {
           </p>
         </PageSection>
 
-        <PageSection id="how-it-works" title={t('tarotOnline.howItWorks.title')} intro={t('howItWorks.subtitle')} tone="tint">
+        <PageSection id="how-it-works" title={t('tarotOnline.howItWorks.title')} intro={t('tarotOnline.howItWorks.subtitle')} tone="tint">
           <Steps steps={steps} connector />
         </PageSection>
 

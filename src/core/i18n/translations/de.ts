@@ -7165,6 +7165,8 @@ export const de = {
   'tarotOnline.whatIsTarot.subtitle': '78 Karten, viele Bilder, deine Frage',
   'tarotOnline.whatIsTarot.text': 'Tarot ist ein Kartendeck mit 78 Symbolkarten, das heute vor allem der Selbstreflexion dient. Die Bilder und Archetypen helfen dir, deine Situation aus einem anderen Blickwinkel zu sehen. Ob du zum ersten Mal Karten legst oder schon Erfahrung hast: Jede Karte wird dir verständlich erklärt.',
   'tarotOnline.howItWorks.title': 'So funktioniert eine Tarot-Legung online',
+  // The free-reading page lists four steps (howItWorks.subtitle on the home page says three).
+  'tarotOnline.howItWorks.subtitle': 'In vier Schritten zu deiner kostenlosen Tarot-Legung',
   'tarotOnline.howItWorks.step1.title': 'Wähle eine Legung',
   'tarotOnline.howItWorks.step1.description':
     'Tageskarte online, Tarot Liebe online oder Ja-Nein',

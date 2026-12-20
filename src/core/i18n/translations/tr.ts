@@ -6924,6 +6924,8 @@ export const tr = {
   'tarotOnline.whatIsTarot.text':
     'Tarot, yüzyıllardır iç gözlem için kullanılan 78 sembolik karttan oluşan bir sistemdir. Görseller ve arketipler, şu anki durumunu daha net görmene yardımcı olur. Tarot okumayı öğrenmek istiyorsan platformumuz harika bir başlangıç noktası.',
   'tarotOnline.howItWorks.title': 'Online tarot falı nasıl bakılır?',
+  // The free-reading page lists four steps (howItWorks.subtitle on the home page says three).
+  'tarotOnline.howItWorks.subtitle': 'Dört adımda ücretsiz tarot falın',
   'tarotOnline.howItWorks.step1.title': 'Bir açılım seç',
   'tarotOnline.howItWorks.step1.description':
     'Örneğin günün kartı, aşk ya da evet-hayır',

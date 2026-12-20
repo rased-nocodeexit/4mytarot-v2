@@ -101,7 +101,7 @@ To deepen your reading style, the guide on [intuitive vs. reflective readings](/
 
 ### What is the best tarot deck for beginners?
 
-A deck in the Rider-Waite-Smith tradition is usually the easiest start, because every card, including the numbered ones, shows a full scene. Choose one with printed card titles and images you enjoy looking at.
+A deck in the Rider-Waite-Smith tradition is usually the easiest start, because every card, including the numbered ones, shows a full scene. Choose one with printed card titles and images you enjoy looking at. The card images on 4mytarot are the 1909 originals, drawn by Pamela Colman Smith.
 
 ### Can I learn tarot for free?
 

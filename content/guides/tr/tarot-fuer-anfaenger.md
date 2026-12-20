@@ -69,7 +69,7 @@ Sık yapılan bir hata, hızlı ilerlemek için büyük açılımlara atlamaktı
 
 ### Yeni başlayanlar hangi tarot destesini almalı?
 
-Rider-Waite-Smith destesi ya da onun sembolizmine dayanan bir deste en iyi başlangıçtır. Her kartta bir sahne olduğu için anlamları resimden çıkarmak kolaydır ve çoğu öğrenme kaynağı bu sistemi kullanır. Önemli olan, resimlerin sana hitap etmesidir.
+Rider-Waite-Smith destesi ya da onun sembolizmine dayanan bir deste en iyi başlangıçtır. Her kartta bir sahne olduğu için anlamları resimden çıkarmak kolaydır ve çoğu öğrenme kaynağı bu sistemi kullanır. Önemli olan, resimlerin sana hitap etmesidir. 4mytarot’taki kart görselleri, Pamela Colman Smith’in çizdiği 1909 tarihli orijinallerdir.
 
 ### Tarot öğrenmek zor mu?
 
