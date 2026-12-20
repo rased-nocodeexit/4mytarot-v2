@@ -105,6 +105,9 @@ export function usePersonalNew() {
  */
 export function useAccountSettings() {
   const { status, user } = useAuth();
-  const key = status === 'signedIn' && user ? `accountSettings.${user.id}` : null;
+  // Keyed by the account's signs and birth data too: changed on another screen (chosen signs, birth
+  // data, rising sign), the next read fetches the new effective signs instead of a 15-minute-old copy.
+  const version = user ? [user.signs?.sun, user.signs?.moon, user.signs?.rising, user.birth?.date, user.birth?.time, user.birth?.place].join('|') : '';
+  const key = status === 'signedIn' && user ? `accountSettings.${user.id}.${version}` : null;
   return useRemote<AccountSettings>(key, () => api.accountSettings(), 15 * 60_000);
 }
