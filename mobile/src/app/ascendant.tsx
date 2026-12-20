@@ -35,11 +35,18 @@ type Errors = Partial<Record<'date' | 'time' | 'place' | 'timeZone' | 'form', st
  */
 export default function AscendantScreen() {
   const { birth } = useBirth();
-  // Re-initialised when the birth data arrives (the account's profile loads after the screen).
-  return <AscendantScreenForm key={[birth.date, birth.time, birth.place].join('|')} />;
+  const current = birthKey(birth);
+  // Re-initialised when the birth data arrives (the account's profile loads after the screen), but
+  // not by the form's own save: that remount wiped the result and the "saved" notice.
+  const [seed, setSeed] = useState(current);
+  const [ownSave, setOwnSave] = useState<string | null>(null);
+  if (current !== seed && current !== ownSave) setSeed(current);
+  return <AscendantScreenForm key={seed} onSaving={setOwnSave} />;
 }
 
-function AscendantScreenForm() {
+const birthKey = (b: { date: string | null; time: string | null; place: string | null }) => [b.date, b.time, b.place].join('|');
+
+function AscendantScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
   const { lang, t } = useSettings();
   const styles = useStyles();
   const { tablet } = useLayout();
@@ -121,6 +128,7 @@ function AscendantScreenForm() {
     setBusy('save');
     setSaveError(null);
     const nextBirth = { date: result.date, time: result.time, place: result.place || null };
+    onSaving(birthKey(nextBirth));
     try {
       if (status === 'signedIn') {
         await api.updateAstro({ birth: nextBirth, signs: { rising: result.data.ascendant.sign } });
