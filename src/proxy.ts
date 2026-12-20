@@ -202,9 +202,9 @@ export async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    // Everything except Next internals, API routes, generated OG images, the app association
+    // Everything except Next internals, API routes, generated OG images, the two app association
     // files under /.well-known/ (served as they are, never redirected or localised) and files
     // with an extension (robots.txt, sitemaps, images, the IndexNow key), but with …/index.html.
-    '/((?!_next/|api/|og/|\\.well-known/|(?!.*/index\\.html$).*\\.[a-z0-9]+$).*)',
+    '/((?!_next/|api/|og/|\\.well-known/(?:apple-app-site-association|assetlinks\\.json)$|(?!.*/index\\.html$).*\\.[a-z0-9]+$).*)',
   ],
 }

@@ -10,10 +10,10 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { AppState, Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
-import { PURCHASES_ENABLED } from '@/config';
+import { PARTNER_AREA_ENABLED, PURCHASES_ENABLED } from '@/config';
 import type { StringKey } from '@/i18n/types';
 import { routeForUrl } from '@/notifications/links';
-import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
+import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder, unregisterPush } from '@/notifications/reminder';
 import { purchases } from '@/purchases/client';
 import { AiConsentProvider } from '@/state/aiConsent';
 import { AuthProvider, useAuth } from '@/state/auth';
@@ -133,6 +133,12 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="insights" options={{ title: t('insights.title') }} />
           <Stack.Screen name="profile/birth" options={{ title: t('birth.title') }} />
           <Stack.Screen name="settings/index" options={{ title: t('tabs.settings') }} />
+          {/* Partner programme only with EXPO_PUBLIC_PARTNER_AREA=1 (store rules, src/config.ts); a link to it otherwise lands on the tabs. */}
+          <Stack.Protected guard={PARTNER_AREA_ENABLED} redirectTo="(tabs)">
+            {['index', 'account', 'commissions', 'promote', 'referrals', 'signup', 'statements'].map((name) => (
+              <Stack.Screen key={name} name={`partner/${name}`} />
+            ))}
+          </Stack.Protected>
         </Stack.Protected>
         <Stack.Protected guard={!settings.onboarded} redirectTo="(tabs)">
           <Stack.Screen name="onboarding" options={{ headerShown: false }} />
@@ -162,7 +168,7 @@ function useNotificationLinks(enabled: boolean) {
  * Keeps the daily reminder at the chosen time and in the UI language: registered with the
  * server when signed in (it pushes at that time), else scheduled locally (offline, no account).
  * Never asks for permission (that happens only when the user turns the reminder on); without
- * it, nothing is scheduled and the server is told the device has no reminder.
+ * it, nothing is scheduled. With the reminder off, the server drops this device's push token.
  */
 function useReminderSync(enabled: boolean) {
   const { settings, lang, t } = useSettings();
@@ -180,7 +186,9 @@ function useReminderSync(enabled: boolean) {
     if (!enabled || Platform.OS === 'web') return;
     (async () => {
       // Signed in, the server sends the reminder (push); otherwise, or if that fails, a local one.
-      const byServer = status === 'signedIn' ? await registerPush(lang, time).catch(() => false) : false;
+      // Without a reminder the server keeps no push token for this device (privacy label: token only with the reminder on).
+      if (status === 'signedIn' && !time) await unregisterPush().catch(() => undefined);
+      const byServer = status === 'signedIn' && time ? await registerPush(lang, time).catch(() => false) : false;
       if (time && !byServer) await scheduleDailyReminder(time, { title: t('settings.notificationTitle'), body: t('settings.notificationBody') });
       else await cancelDailyReminder();
     })().catch(() => undefined);

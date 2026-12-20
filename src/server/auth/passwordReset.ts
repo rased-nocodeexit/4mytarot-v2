@@ -44,10 +44,9 @@ export async function resetPasswordWithToken(token: string, password: string): P
   const user = await users.findOne({ _id: userId })
   if (!user) return null
   const emailVerified = user.emailVerified ?? new Date()
-  await users.updateOne(
-    { _id: userId },
-    { $set: { passwordHash: await hashPassword(password), passwordAlgo: 'scrypt', emailVerified, updatedAt: new Date() } },
-  )
+  const changes = { passwordHash: await hashPassword(password), passwordAlgo: 'scrypt' as const, emailVerified, updatedAt: new Date() }
+  await users.updateOne({ _id: userId }, { $set: changes })
   await destroyAllSessions(userId)
-  return { ...user, emailVerified }
+  // The account as it is now: callers report hasPassword from it (a social-only account has one now).
+  return { ...user, ...changes }
 }

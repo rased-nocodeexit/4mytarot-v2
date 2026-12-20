@@ -23,11 +23,14 @@ export interface AppLinkRoute {
   app: string
   /** Pages below this one open in the app as well (resolved by GET /api/app/v1/link). */
   nested: boolean
+  /** false: the app opens the page for links inside the app, but the website does not claim it (the phone's browser keeps it). */
+  claim?: false
 }
 
 /** Website page (route key) → app screen. Order does not matter; the longest path wins. */
 export const APP_LINK_ROUTES = {
-  home: { app: '/', nested: false },
+  // Not claimed: visits from search to the home page stay on the website (analytics, ads).
+  home: { app: '/', nested: false, claim: false },
   dailyCard: { app: '/', nested: false },
   reading: { app: '/reading/new', nested: false },
   firstCard: { app: '/reading/new', nested: false },
@@ -66,7 +69,8 @@ export const APP_LINK_ROUTES = {
   resetPassword: { app: '/account/reset', nested: false },
   contact: { app: '/contact', nested: false },
   // The programme page only; the partner dashboard links and set-password (one-time token) stay on the website.
-  partner: { app: '/partner', nested: false },
+  // Not claimed: the app shows the partner programme only when EXPO_PUBLIC_PARTNER_AREA=1 (store rules), so the website keeps these pages.
+  partner: { app: '/partner', nested: false, claim: false },
   about: { app: '/pages/about', nested: false },
   faq: { app: '/pages/faq', nested: false },
   whyUs: { app: '/pages/why-us', nested: false },
@@ -75,7 +79,7 @@ export const APP_LINK_ROUTES = {
   imprint: { app: '/legal/imprint', nested: false },
   disclaimer: { app: '/legal/disclaimer', nested: false },
   adsDisclaimer: { app: '/legal/ads-disclaimer', nested: false },
-  affiliateTerms: { app: '/legal/affiliate-terms', nested: false },
+  affiliateTerms: { app: '/legal/affiliate-terms', nested: false, claim: false },
   accountDeletion: { app: '/legal/delete-account', nested: false },
 } as const satisfies Record<string, AppLinkRoute>
 
@@ -107,6 +111,7 @@ export function claimedPatterns(): string[] {
   const paths = appLinkPaths()
   for (const locale of LOCALES) {
     for (const [key, path] of Object.entries(paths[locale]) as [AppLinkKey, string][]) {
+      if ((APP_LINK_ROUTES[key] as AppLinkRoute).claim === false) continue
       const base = path ? `/${locale}/${path}` : `/${locale}`
       patterns.push(base, `${base}/`)
       if (APP_LINK_ROUTES[key].nested) patterns.push(`${base}/*`)

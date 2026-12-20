@@ -9,6 +9,7 @@
  * own screen as the answer when that fails. Anything else on the site, or a page the app has
  * no screen for, opens in the system browser.
  */
+import { PARTNER_AREA_ENABLED } from '@/config';
 import type { AppTarget } from '@/api/blocks';
 import type { Lang } from '@/content/types';
 
@@ -71,6 +72,9 @@ export function resetTokenOf(query: string): string | null {
 const SHARED: Partial<Record<RouteKey, string>> = { astroProfile: '/shared/astro/', combinedCompatibility: '/shared/compat/' };
 
 /** Where a website URL goes in the app (no network). */
+/** Pages of the partner programme: in the app only with the partner area on (src/config.ts). */
+const PARTNER_KEYS: ReadonlySet<string> = new Set(['partner', 'affiliateTerms']);
+
 export function matchWebUrl(input: string): WebLinkMatch {
   const parsed = parse(input);
   if (!parsed) return { kind: 'none' };
@@ -79,7 +83,10 @@ export function matchWebUrl(input: string): WebLinkMatch {
   const paths = WEB_ROUTES.paths[lang] as Partial<Record<RouteKey, string>>;
   let folder: { key: RouteKey; length: number } | null = null;
   for (const [key, path] of Object.entries(paths) as [RouteKey, string][]) {
-    if (path === rest) return key === 'resetPassword' ? { kind: 'reset', token: resetTokenOf(query) } : { kind: 'app', href: appRoute(key) };
+    if (path === rest) {
+      if (!PARTNER_AREA_ENABLED && PARTNER_KEYS.has(key)) return { kind: 'browser', url };
+      return key === 'resetPassword' ? { kind: 'reset', token: resetTokenOf(query) } : { kind: 'app', href: appRoute(key) };
+    }
     const shared = SHARED[key];
     if (shared && path && rest.startsWith(`${path}/`)) {
       const id = rest.slice(path.length + 1);
