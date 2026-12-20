@@ -8,13 +8,16 @@ export type AppTarget =
   | { screen: 'lexicon'; cardId: number }
   | { screen: 'article'; kind: 'guide' | 'card' | 'blog'; slug: string }
   | { screen: 'spread'; id: string }
-  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number }
+  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number; area?: 'love' | 'career' | 'finance' | 'health' }
   | { screen: 'sign'; sign: string }
   | { screen: 'chineseSign'; sign: string }
   | { screen: 'moon'; year?: number; month?: number }
   | { screen: 'retrogrades'; year?: number }
   | { screen: 'combinations'; group?: string }
   | { screen: 'legal'; page: string }
+  /** Shared analyses (public links below the astro profile and compatibility folders). */
+  | { screen: 'sharedAstro'; shareId: string }
+  | { screen: 'sharedCompatibility'; shareId: string }
   | { screen: string };
 
 export interface AppLink {

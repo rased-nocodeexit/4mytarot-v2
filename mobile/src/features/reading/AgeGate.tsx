@@ -71,7 +71,7 @@ export function AgeGate({ onConfirmed }: { onConfirmed?: () => void }) {
           haptics.select();
           setChecked((v) => !v);
         }}
-        style={[styles.check, checked && styles.checkOn]}
+        style={({ pressed }) => [styles.check, checked && styles.checkOn, pressed && { opacity: 0.75 }]}
       >
         <View style={[styles.box, checked && styles.boxOn]}>{checked ? <Icon name="checkmark" size={16} color={colors.accentInk} /> : null}</View>
         <AppText variant="smallStrong" style={styles.flex}>

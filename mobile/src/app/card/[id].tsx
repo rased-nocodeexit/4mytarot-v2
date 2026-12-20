@@ -11,6 +11,7 @@ import { useContent } from '@/state/content';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Icon } from '@/ui/Icon';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { NavRow } from '@/ui/NavRow';
 import { Notice } from '@/ui/Notice';
@@ -20,7 +21,7 @@ import { Screen } from '@/ui/Screen';
 import { SectionHeader } from '@/ui/SectionHeader';
 import { Segmented } from '@/ui/Segmented';
 import { EmptyState, SkeletonCard } from '@/ui/states';
-import { CardImage } from '@/ui/TarotCard';
+import { CardHalo, CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout, useTheme } from '@/ui/ThemeProvider';
 import { HIT, space } from '@/ui/theme';
@@ -65,14 +66,16 @@ export default function CardScreen() {
   const hero = (
     <View style={styles.hero}>
       <Appear>
-        <View style={styles.cardShadow}>
+        <CardHalo width={imageWidth}>
           <CardImage cardKey={info.key} width={imageWidth} reversed={reversed} label={`${info.name}${reversed ? `, ${t('common.reversed')}` : ''}`} />
-        </View>
+        </CardHalo>
       </Appear>
       <View style={styles.titleBlock}>
-        <AppText variant="display" center>
-          {info.name}
-        </AppText>
+        <HeaderTitleAnchor title={info.name}>
+          <AppText variant="display" center>
+            {info.name}
+          </AppText>
+        </HeaderTitleAnchor>
         {entry?.otherNames ? (
           <AppText variant="small" muted center>
             {entry.otherNames}
@@ -268,13 +271,6 @@ const useStyles = makeStyles((c) => ({
   columns: { flexDirection: 'row', gap: space.xl, alignItems: 'flex-start' },
   side: { width: 300, gap: space.lg },
   hero: { alignItems: 'center', gap: space.lg },
-  cardShadow: {
-    shadowColor: c.shadow,
-    shadowOpacity: c.scheme === 'dark' ? 0.6 : 0.2,
-    shadowRadius: 24,
-    shadowOffset: { width: 0, height: 14 },
-    elevation: 10,
-  },
   titleBlock: { alignItems: 'center', gap: space.sm },
   badges: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, justifyContent: 'center' },
   lead: { fontSize: 17, lineHeight: 27 },

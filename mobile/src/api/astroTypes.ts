@@ -7,6 +7,7 @@ import type { Lang, YesNo } from '@/content/types';
 import type { Phase, Sign } from '@/lib/astro';
 
 import type { AppBlock } from './blocks';
+import type { LifeArea } from './personalTypes';
 import type { Insights } from '@/lib/insights';
 
 export const PERIODS = ['day', 'tomorrow', 'week', 'month', 'year'] as const;
@@ -24,6 +25,9 @@ export interface Horoscope {
   sign: Sign;
   signName: string;
   period: Period;
+  /** A life-area horoscope (?area=, period day): the area and its name; null/absent for the general one. */
+  area?: LifeArea | null;
+  areaName?: string | null;
   from: string;
   to: string;
   title: string;
@@ -189,6 +193,28 @@ export interface MoonMonth {
   range: { min: string; max: string };
 }
 
+/** A tool page's FAQ (heading and questions in page order). */
+export interface ToolFaq {
+  title: string;
+  items: { question: string; answer: string }[];
+}
+
+/** The website's instant draw (src/features/reading/quickDrawCopy.ts). */
+export interface QuickDrawCopy {
+  label: string;
+  /** {position} */
+  pick: string;
+  /** {n} {total} */
+  faceDown: string;
+  auto: string;
+  resultTitle: string;
+  /** {card} */
+  meaning: string;
+  readingText: string;
+  reading: string;
+  again: string;
+}
+
 export interface ToolsBundle {
   version: string;
   schema: number;
@@ -207,6 +233,9 @@ export interface ToolsBundle {
       limitsText: string;
     };
     cards: { id: number; answer: YesNo; text: string }[];
+    /** Milestone 5: the page's table of all 78 cards (grouped by answer) and its FAQ. */
+    table?: { title: string; intro: string };
+    faq?: ToolFaq;
   };
   love: {
     copy: {
@@ -223,6 +252,8 @@ export interface ToolsBundle {
       limitsText: string;
     };
     cards: { id: number; texts: string[] }[];
+    /** Milestone 5. */
+    faq?: ToolFaq;
   };
   birthCard: {
     yearMin: number;
@@ -232,6 +263,16 @@ export interface ToolsBundle {
       how: string[];
     };
     cards: { id: number; text: string }[];
+    /** Milestone 5: every number 2–22 with its cards (card ids), the overview of the 22 texts, the FAQ. */
+    table?: {
+      title: string;
+      intro: string;
+      head: { number: string; personality: string; soul: string };
+      note: string;
+      rows: { number: number; path: number[]; personality: number; middle: number | null; soul: number }[];
+    };
+    list?: { title: string; intro: string };
+    faq?: ToolFaq;
   };
   yearCard: {
     copy: {
@@ -243,7 +284,15 @@ export interface ToolsBundle {
       how: string[];
     };
     cards: { id: number; theme: string }[];
+    /**
+     * Milestone 5: the list of the 22 themes and the FAQ, as templates for the year shown
+     * ({year} {count} {n} {card} {sums}; FAQ also {steps} {cards} {min} {max}), see lib/tarotNumbers.
+     */
+    list?: { title: string; intro: string; year: string; heading: string; sums: string; notInYear: string };
+    faq?: ToolFaq;
   };
+  /** Milestone 5: labels of the instant three-card draw (screen /quick-draw). */
+  quickDraw?: QuickDrawCopy;
   /** Milestone 4: the life path number tool (all languages). */
   lifePath?: LifePathBundle;
   /** Milestone 4: the Rauhnächte (German only; the season the server built the bundle for). */
@@ -330,6 +379,8 @@ export interface RauhnaechteBundle {
       honest: string;
       printTitle: string;
       printIntro: string;
+      /** Milestone 5 (older bundles: none). */
+      printButton?: string;
       sheetTitle: string;
       sheetNote: string;
     };

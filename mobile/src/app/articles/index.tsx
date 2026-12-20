@@ -1,5 +1,5 @@
 import { Stack, useLocalSearchParams } from 'expo-router';
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import { ScrollView, View } from 'react-native';
 
 import type { ArticleList } from '@/api/libraryTypes';
@@ -10,8 +10,8 @@ import { useSettings } from '@/state/settings';
 import { Chip } from '@/ui/Chip';
 import { Field } from '@/ui/Field';
 import { Appear } from '@/ui/motion';
-import { RemoteView } from '@/ui/RemoteView';
-import { Screen } from '@/ui/Screen';
+import { RemoteView, StaleNote } from '@/ui/RemoteView';
+import { Screen, ScreenList } from '@/ui/Screen';
 import { PageTitle, SectionHeader } from '@/ui/SectionHeader';
 import { Segmented } from '@/ui/Segmented';
 import { EmptyState, SkeletonList } from '@/ui/states';
@@ -26,18 +26,30 @@ export default function Articles() {
   const { lang, t } = useSettings();
   const params = useLocalSearchParams<{ section?: string }>();
   const state = useArticles(lang);
+  const initial = isSection(params.section) ? params.section : 'guides';
+  // Loaded: the directory is one virtualized list (hundreds of card articles).
+  if (state.status === 'ready' && state.data) {
+    return (
+      <Directory
+        list={state.data}
+        initial={initial}
+        refresh={refreshProps(state)}
+        stale={state.error && state.cachedAt ? <StaleNote at={state.cachedAt} onRetry={state.reload} /> : null}
+      />
+    );
+  }
   return (
     <Screen underHeader wide {...refreshProps(state)}>
       <Stack.Screen options={{ title: t('library.title') }} />
       <PageTitle title={t('library.title')} lead={t('library.lead')} />
       <RemoteView state={state} skeleton={<SkeletonList count={4} />}>
-        {(list) => <Directory list={list} initial={isSection(params.section) ? params.section : 'guides'} />}
+        {() => null}
       </RemoteView>
     </Screen>
   );
 }
 
-function Directory({ list, initial }: { list: ArticleList; initial: ArticleSection }) {
+function Directory({ list, initial, refresh, stale }: { list: ArticleList; initial: ArticleSection; refresh: ReturnType<typeof refreshProps>; stale: ReactNode }) {
   const { lang, t } = useSettings();
   const styles = useStyles();
   const { tablet } = useLayout();
@@ -66,7 +78,24 @@ function Directory({ list, initial }: { list: ArticleList; initial: ArticleSecti
   );
 
   return (
+    <ScreenList
+      underHeader
+      wide
+      {...refresh}
+      data={items}
+      columns={tablet ? 2 : 1}
+      rowGap={space.md}
+      keyExtractor={(item) => `${item.kind}-${item.slug}`}
+      renderItem={(item, i) => {
+        const row = <ArticleRow item={item} readTime={list.labels.readTime} />;
+        return i < 8 ? <Appear index={i}>{row}</Appear> : row;
+      }}
+      empty={<EmptyState icon="search-outline" title={query.trim() ? t('library.articles.noResults') : t('library.articles.empty')} />}
+      top={
     <>
+      <Stack.Screen options={{ title: t('library.title') }} />
+      <PageTitle title={t('library.title')} lead={t('library.lead')} />
+      {stale}
       <Segmented
         label={t('library.title')}
         options={sections}
@@ -109,18 +138,9 @@ function Directory({ list, initial }: { list: ArticleList; initial: ArticleSecti
       <AppText variant="caption" accessibilityLiveRegion="polite">
         {t('library.articles.count', { count: items.length })}
       </AppText>
-      {items.length === 0 ? (
-        <EmptyState icon="search-outline" title={query.trim() ? t('library.articles.noResults') : t('library.articles.empty')} />
-      ) : (
-        <View style={[styles.list, tablet && styles.grid]}>
-          {items.map((item, i) => (
-            <Appear key={`${item.kind}-${item.slug}`} index={i} style={tablet ? styles.cell : undefined}>
-              <ArticleRow item={item} readTime={list.labels.readTime} />
-            </Appear>
-          ))}
-        </View>
-      )}
     </>
+      }
+    />
   );
 }
 
@@ -128,7 +148,4 @@ const useStyles = makeStyles(() => ({
   chips: { gap: space.sm, paddingRight: space.lg },
   block: { gap: space.md },
   rail: { gap: space.md, paddingRight: space.lg },
-  list: { gap: space.md },
-  grid: { flexDirection: 'row', flexWrap: 'wrap' },
-  cell: { width: '48.8%' },
 }));

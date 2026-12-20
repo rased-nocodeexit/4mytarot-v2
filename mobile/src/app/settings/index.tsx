@@ -3,14 +3,16 @@ import { useCallback, useEffect, useState } from 'react';
 import { Alert, AppState, Linking, Platform, View } from 'react-native';
 
 import { api } from '@/api';
-import { APP_VERSION, PURCHASES_ENABLED } from '@/config';
+import { APP_VERSION, PARTNER_AREA_ENABLED, PURCHASES_ENABLED } from '@/config';
 import { LANGS } from '@/content/types';
 import { AiConsentFacts } from '@/features/AiConsentNotice';
+import { APP_PAGE_IDS, PAGE_ICONS, pageTitleKey } from '@/features/library/pages';
 import { ChoiceRow, SettingsGroup, SettingsRow, SwitchRow } from '@/features/settings/rows';
 import { initials } from '@/features/TabHeader';
 import { homeUrl } from '@/i18n/links';
 import { LANGUAGE_NAMES } from '@/i18n/translate';
 import { openExternal } from '@/lib/external';
+import { isPartnerUser } from '@/lib/partner';
 import { haptics } from '@/lib/haptics';
 import { DEFAULT_REMINDER_TIME, shiftTime } from '@/notifications/links';
 import { ensurePermission, permissionState } from '@/notifications/reminder';
@@ -119,7 +121,9 @@ export default function Settings() {
   const go = (href: string) => router.push(href as Href);
   const birthText = birth.date
     ? `${new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${birth.date}T12:00:00Z`))}${sign ? ` · ${t(`signNames.${sign}`)}` : ''}`
-    : t('profile.settings.birthNone');
+    : sign
+      ? `${t(`signNames.${sign}`)} · ${t('astroPlus.signs.chosen')}`
+      : t('profile.settings.birthNone');
 
   const accountCard = signedIn ? (
     <Panel tone="feature" onPress={() => go('/settings/account')} accessibilityLabel={`${user.displayName ?? user.email}. ${t('profile.settings.profileTitle')}`}>
@@ -186,6 +190,14 @@ export default function Settings() {
         {PURCHASES_ENABLED && !entitlements?.subscription ? (
           <SettingsRow icon="sparkles-outline" tone="accent" title={t('settings.premiumDiscover')} text={t('settings.premiumNone')} onPress={() => router.push('/paywall')} />
         ) : null}
+      </SettingsGroup>
+    ) : null;
+
+  // Partners only: their area (code, numbers, credit notes). Everyone else finds the programme under help.
+  const partnerGroup =
+    PARTNER_AREA_ENABLED && signedIn && isPartnerUser(user) ? (
+      <SettingsGroup title={t('partner.app.programmeRow')}>
+        <SettingsRow icon="people-outline" tone="accent" title={t('partner.app.settingsRow')} text={t('partner.app.settingsRowText')} onPress={() => go('/partner')} />
       </SettingsGroup>
     ) : null;
 
@@ -258,10 +270,18 @@ export default function Settings() {
     <>
       <SettingsGroup title={t('profile.settings.sections.help')}>
         <SettingsRow icon="chatbubble-ellipses-outline" title={t('profile.settings.contact')} text={t('profile.settings.contactText')} onPress={() => go('/contact')} />
+        {APP_PAGE_IDS.map((page) => (
+          <SettingsRow key={page} icon={PAGE_ICONS[page]} title={t(pageTitleKey(page))} onPress={() => go(`/pages/${page}`)} />
+        ))}
         <SettingsRow icon="shield-checkmark-outline" title={t('settings.privacy')} onPress={() => go('/legal/privacy')} />
         <SettingsRow icon="document-text-outline" title={t('settings.terms')} onPress={() => go('/legal/terms')} />
         <SettingsRow icon="business-outline" title={t('settings.imprint')} onPress={() => go('/legal/imprint')} />
         <SettingsRow icon="information-circle-outline" title={t('profile.settings.disclaimer')} onPress={() => go('/legal/disclaimer')} />
+        <SettingsRow icon="megaphone-outline" title={t('extras.legal.adsDisclaimer')} onPress={() => go('/legal/ads-disclaimer')} />
+        {PARTNER_AREA_ENABLED && !isPartnerUser(user) ? (
+          <SettingsRow icon="people-outline" title={t('partner.app.programmeRow')} text={t('partner.app.programmeRowText')} onPress={() => go('/partner')} />
+        ) : null}
+        {PARTNER_AREA_ENABLED ? <SettingsRow icon="people-circle-outline" title={t('extras.legal.affiliateTerms')} onPress={() => go('/legal/affiliate-terms')} /> : null}
         <SettingsRow icon="trash-bin-outline" title={t('profile.settings.deleteAccountInfo')} onPress={() => go('/legal/delete-account')} />
         <SettingsRow icon="globe-outline" title={t('settings.website')} external onPress={() => void openExternal(homeUrl(lang))} />
       </SettingsGroup>
@@ -292,6 +312,7 @@ export default function Settings() {
           <View style={styles.column}>
             {accountCard}
             {premiumGroup}
+            {partnerGroup}
             {help}
           </View>
           <View style={styles.column}>{preferences}</View>
@@ -300,6 +321,7 @@ export default function Settings() {
         <>
           {accountCard}
           {premiumGroup}
+          {partnerGroup}
           {preferences}
           {help}
         </>

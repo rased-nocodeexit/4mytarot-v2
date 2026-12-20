@@ -1,5 +1,7 @@
 import type { ConfigContext, ExpoConfig } from 'expo/config';
 
+import WEB_ROUTES from './src/lib/webRoutes.json';
+
 /**
  * App configuration. Everything that differs per build or per client account comes from the
  * environment (EAS environment variables or a local `.env`, see README.md "Build and release");
@@ -34,6 +36,36 @@ function googleIosUrlScheme(): string | undefined {
   return match ? `com.googleusercontent.apps.${match[1]}` : undefined;
 }
 const googleScheme = googleIosUrlScheme();
+
+/**
+ * Universal links (iOS) and Android App Links: website pages that open the app (src/lib/webLinks.ts).
+ * Off until APP_LINK_DOMAINS is set (e.g. `4mytarot.com`, comma separated) and the website serves
+ * its association files (APPLE_TEAM_ID / APPLE_BUNDLE_ID, ANDROID_PACKAGE / ANDROID_CERT_SHA256 on
+ * the server, docs/OPERATIONS.md): before that the OS could not verify the domain anyway.
+ */
+const LINK_DOMAINS = (env('APP_LINK_DOMAINS') ?? '')
+  .split(',')
+  .map((d) => d.trim().toLowerCase())
+  .filter((d) => /^[a-z0-9.-]+\.[a-z]{2,}$/.test(d));
+
+type IntentData = { scheme: string; host: string; path?: string; pathPrefix?: string };
+
+/** Android: one verified intent filter with the claimed pages of every language (same table as the website's assetlinks claim). */
+function appLinkIntentData(): IntentData[] {
+  const data: IntentData[] = [];
+  const routes = WEB_ROUTES.routes as Record<string, { app: string; nested: boolean; claim?: false }>;
+  for (const host of LINK_DOMAINS) {
+    for (const [lang, paths] of Object.entries(WEB_ROUTES.paths as Record<string, Record<string, string>>)) {
+      for (const [key, path] of Object.entries(paths)) {
+        if (routes[key]?.claim === false) continue;
+        const base = path ? `/${lang}/${path}` : `/${lang}`;
+        data.push({ scheme: 'https', host, path: base }, { scheme: 'https', host, path: `${base}/` });
+        if (routes[key]?.nested) data.push({ scheme: 'https', host, pathPrefix: `${base}/` });
+      }
+    }
+  }
+  return data;
+}
 
 /** One collected data type of the privacy manifest: always linked to the account, never tracking. */
 const collected = (type: string, purposes: string[]) => ({
@@ -107,6 +139,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     usesAppleSignIn: true,
     config: { usesNonExemptEncryption: false },
     infoPlist: { CFBundleAllowMixedLocalizations: true },
+    ...(LINK_DOMAINS.length ? { associatedDomains: LINK_DOMAINS.flatMap((d) => [`applinks:${d}`, `webcredentials:${d}`]) } : {}),
     privacyManifests: PRIVACY_MANIFEST,
   },
   android: {
@@ -118,6 +151,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       monochromeImage: './assets/images/android-icon-monochrome.png',
     },
     predictiveBackGestureEnabled: false,
+    ...(LINK_DOMAINS.length
+      ? { intentFilters: [{ action: 'VIEW', autoVerify: true, data: appLinkIntentData(), category: ['BROWSABLE', 'DEFAULT'] }] }
+      : {}),
     // Daily reminder at the chosen time. In-app purchases add com.android.vending.BILLING
     // through react-native-purchases; no advertising id is used.
     permissions: ['android.permission.POST_NOTIFICATIONS'],

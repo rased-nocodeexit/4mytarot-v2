@@ -76,5 +76,6 @@ const useStyles = makeStyles(() => ({
   row: { flexDirection: 'row', gap: space.md },
   cell: { flex: 1 },
   card: { flex: 1, padding: space.lg, gap: space.xs },
-  head: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: space.xs },
+  // The badge moves under the glyph when the label is long ("Dein Sternzeichen").
+  head: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: space.xs, marginBottom: space.xs },
 }));

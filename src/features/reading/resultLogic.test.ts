@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cardElementSynergy, decisionMirrorTexts, eastWestHarmony, moonBadgeLabel, seededPicker, summaryParts } from './resultLogic'
+import { cardElementSynergy, decisionMirrorTexts, eastWestHarmony, moonBadgeLabel, seededPicker, summaryParts, withCardCount } from './resultLogic'
 import { hashSeed, pickVariant } from './logic'
 
 describe('reading result logic', () => {
@@ -34,5 +34,22 @@ describe('reading result logic', () => {
     expect(seededPicker(raw, 7)('missing')).toBe('missing')
     expect(decisionMirrorTexts(() => ['x', 'y', 'z'], [1, 2]).intro).toBe('x')
     expect(moonBadgeLabel('Mondzeichen (symbolisch)')).toBe('Mondzeichen')
+  })
+})
+
+describe('withCardCount', () => {
+  it('names the real card count in the long-spread texts (written for five)', () => {
+    expect(withCardCount('Die fünf Karten offenbaren ein Bild', 'de', 10)).toBe('Die zehn Karten offenbaren ein Bild')
+    expect(withCardCount('Fünf archetypische Tore öffnen sich', 'de', 7)).toBe('Sieben archetypische Tore öffnen sich')
+    expect(withCardCount('These five cards provide', 'en', 12)).toBe('These twelve cards provide')
+    expect(withCardCount('Beş kozmik elçi', 'tr', 12)).toBe('On iki kozmik elçi')
+    expect(withCardCount('Un mandala de cinq symboles', 'fr', 10)).toBe('Un mandala de dix symboles')
+    expect(withCardCount('Cinque messaggeri', 'it', 7)).toBe('Sette messaggeri')
+  })
+
+  it('leaves five-card spreads, unknown locales and other words alone', () => {
+    expect(withCardCount('Die fünf Karten', 'de', 5)).toBe('Die fünf Karten')
+    expect(withCardCount('Die fünf Karten', undefined, 10)).toBe('Die fünf Karten')
+    expect(withCardCount('cinquecento', 'it', 7)).toBe('cinquecento')
   })
 })

@@ -22,7 +22,7 @@ import { NavRow, RowGroup } from '@/ui/NavRow';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
 import { SectionHeader } from '@/ui/SectionHeader';
-import { CardImage } from '@/ui/TarotCard';
+import { CardHalo, CardImage } from '@/ui/TarotCard';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
@@ -49,6 +49,13 @@ export default function Draw() {
   }, [content.spreads]);
   const list = category ? content.spreads.filter((s) => s.categories.includes(category)) : content.spreads;
   const rauh = rauhnaechteInSeason(lang) ? tools.rauhnaechte : undefined;
+  // "Which spread fits": the written rows (they name a spread by its id), then one per spread whose
+  // page adds its own situation, as on the website's spreads hub.
+  const choose = useMemo(() => {
+    const rows = spreadsCopy.hub.choose;
+    const added = content.spreads.flatMap((s) => (s.detail?.situation && !rows.some((r) => r.spread === s.id) ? [{ situation: s.detail.situation, spread: s.id }] : []));
+    return [...rows, ...added];
+  }, [spreadsCopy.hub.choose, content.spreads]);
 
   return (
     <Screen wide>
@@ -56,13 +63,24 @@ export default function Draw() {
 
       <Appear>
         <Panel tone="feature" elevated style={styles.hero}>
+          {/* A small spread on the table: two cards still face down, the middle one turned over (a 1909 face). */}
           <View style={styles.fan} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
-            <CardImage cardKey={null} width={54} style={styles.fanLeft} />
-            <CardImage cardKey={null} width={54} style={styles.fanRight} />
-            <CardImage cardKey={null} width={58} style={styles.fanMid} />
+            <CardHalo width={74} style={styles.fanLeft}>
+              <CardImage cardKey={null} width={74} />
+            </CardHalo>
+            <CardHalo width={74} style={styles.fanRight}>
+              <CardImage cardKey={null} width={74} />
+            </CardHalo>
+            <CardHalo width={82} style={styles.fanMid}>
+              <CardImage cardKey="major-19-sun" width={82} />
+            </CardHalo>
           </View>
-          <AppText variant="title">{spreadsCopy.page.ctaTitle}</AppText>
-          <AppText muted>{t('readingFlow.hub.startText')}</AppText>
+          <AppText variant="title" center>
+            {spreadsCopy.page.ctaTitle}
+          </AppText>
+          <AppText muted center>
+            {t('readingFlow.hub.startText')}
+          </AppText>
           <Button icon="sparkles" label={t('readingFlow.start')} onPress={() => router.push('/reading/new')} />
         </Panel>
       </Appear>
@@ -72,6 +90,13 @@ export default function Draw() {
       </Appear>
       <Appear index={2}>
         <RowGroup>
+          <NavRow
+            grouped
+            icon="flash-outline"
+            title={tools.quickDraw?.label ?? t('extras.quickDraw.title')}
+            text={t('extras.quickDraw.intro')}
+            onPress={() => router.push('/quick-draw' as Href)}
+          />
           <NavRow grouped icon="help-circle-outline" title={t('explore.yesNo')} text={t('explore.yesNoText')} onPress={() => router.push('/tools/yes-no')} />
           <NavRow grouped icon="heart-outline" title={t('explore.love')} text={t('explore.loveText')} onPress={() => router.push('/tools/love')} />
         </RowGroup>
@@ -137,19 +162,21 @@ export default function Draw() {
         })}
       </View>
 
-      {spreadsCopy.hub.choose.length ? (
+      {choose.length ? (
         <>
           <SectionHeader title={spreadsCopy.hub.chooseTitle} />
           <RowGroup>
-            {spreadsCopy.hub.choose.map((c, i) => {
-              const target = content.spreads.find((s) => s.name === c.spread);
+            {choose.map((c) => {
+              const target = content.spreads.find((s) => s.id === c.spread);
+              const isNewYear = c.spread === newYear.id;
+              if (!target && !isNewYear) return null;
               return (
                 <NavRow
-                  key={i}
+                  key={c.spread}
                   grouped
-                  title={c.spread}
+                  title={target ? target.name : newYear.name}
                   text={c.situation}
-                  onPress={() => (target ? router.push({ pathname: '/spread/[id]', params: { id: target.id } }) : router.push('/reading/new'))}
+                  onPress={() => (target ? router.push({ pathname: '/spread/[id]', params: { id: target.id } }) : router.push('/new-year' as Href))}
                 />
               );
             })}
@@ -162,10 +189,10 @@ export default function Draw() {
 
 const useStyles = makeStyles(() => ({
   hero: { paddingTop: space.xl, gap: space.md },
-  fan: { height: 92, marginBottom: space.xs },
-  fanLeft: { position: 'absolute', left: 0, top: 10, transform: [{ rotate: '-12deg' }] },
-  fanRight: { position: 'absolute', left: 56, top: 10, transform: [{ rotate: '12deg' }] },
-  fanMid: { position: 'absolute', left: 26, top: 0 },
+  fan: { width: 190, height: 140, alignSelf: 'center', marginBottom: space.sm },
+  fanLeft: { position: 'absolute', left: 6, top: 18, transform: [{ rotate: '-14deg' }] },
+  fanRight: { position: 'absolute', right: 6, top: 18, transform: [{ rotate: '14deg' }] },
+  fanMid: { position: 'absolute', left: 54, top: 0 },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   newYear: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
   flex: { flex: 1, gap: space.xs },

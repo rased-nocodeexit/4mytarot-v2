@@ -3,15 +3,17 @@ import { Geist_400Regular, Geist_500Medium, Geist_600SemiBold } from '@expo-goog
 import { useFonts } from 'expo-font';
 import * as Notifications from 'expo-notifications';
 import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from 'expo-router';
+import { getFocusedRouteNameFromRoute } from 'expo-router/react-navigation';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { AppState, Platform } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
-import { PURCHASES_ENABLED } from '@/config';
+import { PARTNER_AREA_ENABLED, PURCHASES_ENABLED } from '@/config';
+import type { StringKey } from '@/i18n/types';
 import { routeForUrl } from '@/notifications/links';
-import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder } from '@/notifications/reminder';
+import { cancelDailyReminder, configureNotifications, registerPush, scheduleDailyReminder, unregisterPush } from '@/notifications/reminder';
 import { purchases } from '@/purchases/client';
 import { AiConsentProvider } from '@/state/aiConsent';
 import { AuthProvider, useAuth } from '@/state/auth';
@@ -74,6 +76,9 @@ function NavigationTheme({ children }: { children: ReactNode }) {
   );
 }
 
+/** Tab route → its title (the tabs layout uses the same keys). */
+const TAB_TITLES: Record<string, StringKey> = { index: 'tabs.today', draw: 'tabs.draw', foryou: 'tabs.forYou', explore: 'tabs.explore', journal: 'tabs.journal' };
+
 function RootStack({ fontsReady }: { fontsReady: boolean }) {
   const { ready, settings, t } = useSettings();
   const { colors } = useTheme();
@@ -102,8 +107,10 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
           animation: 'default',
         }}
       >
-        <Stack.Protected guard={settings.onboarded}>
-          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        {/* A blocked screen goes to the other group (without redirectTo the router falls back to an arbitrary screen: a fresh install opened the astro profile). */}
+        <Stack.Protected guard={settings.onboarded} redirectTo="onboarding">
+          {/* The title names the open tab: a pushed screen's back button is announced with it (it said "(tabs), back"). */}
+          <Stack.Screen name="(tabs)" options={({ route }) => ({ headerShown: false, title: t(TAB_TITLES[getFocusedRouteNameFromRoute(route) ?? 'index'] ?? 'tabs.today') })} />
           <Stack.Screen name="draw/[spread]" options={{ title: '', gestureEnabled: false }} />
           <Stack.Screen name="reading/[id]" options={{ title: t('journal.title') }} />
           <Stack.Screen name="account/index" options={{ title: t('account.signInTitle') }} />
@@ -126,8 +133,14 @@ function RootStack({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="insights" options={{ title: t('insights.title') }} />
           <Stack.Screen name="profile/birth" options={{ title: t('birth.title') }} />
           <Stack.Screen name="settings/index" options={{ title: t('tabs.settings') }} />
+          {/* Partner programme only with EXPO_PUBLIC_PARTNER_AREA=1 (store rules, src/config.ts); a link to it otherwise lands on the tabs. */}
+          <Stack.Protected guard={PARTNER_AREA_ENABLED} redirectTo="(tabs)">
+            {['index', 'account', 'commissions', 'promote', 'referrals', 'signup', 'statements'].map((name) => (
+              <Stack.Screen key={name} name={`partner/${name}`} />
+            ))}
+          </Stack.Protected>
         </Stack.Protected>
-        <Stack.Protected guard={!settings.onboarded}>
+        <Stack.Protected guard={!settings.onboarded} redirectTo="(tabs)">
           <Stack.Screen name="onboarding" options={{ headerShown: false }} />
         </Stack.Protected>
       </Stack>
@@ -155,7 +168,7 @@ function useNotificationLinks(enabled: boolean) {
  * Keeps the daily reminder at the chosen time and in the UI language: registered with the
  * server when signed in (it pushes at that time), else scheduled locally (offline, no account).
  * Never asks for permission (that happens only when the user turns the reminder on); without
- * it, nothing is scheduled and the server is told the device has no reminder.
+ * it, nothing is scheduled. With the reminder off, the server drops this device's push token.
  */
 function useReminderSync(enabled: boolean) {
   const { settings, lang, t } = useSettings();
@@ -173,7 +186,9 @@ function useReminderSync(enabled: boolean) {
     if (!enabled || Platform.OS === 'web') return;
     (async () => {
       // Signed in, the server sends the reminder (push); otherwise, or if that fails, a local one.
-      const byServer = status === 'signedIn' ? await registerPush(lang, time).catch(() => false) : false;
+      // Without a reminder the server keeps no push token for this device (privacy label: token only with the reminder on).
+      if (status === 'signedIn' && !time) await unregisterPush().catch(() => undefined);
+      const byServer = status === 'signedIn' && time ? await registerPush(lang, time).catch(() => false) : false;
       if (time && !byServer) await scheduleDailyReminder(time, { title: t('settings.notificationTitle'), body: t('settings.notificationBody') });
       else await cancelDailyReminder();
     })().catch(() => undefined);

@@ -1,5 +1,5 @@
 import 'server-only'
-import { passwordLinkPath } from '@/server/auth/linkToken'
+import { resetMailPath } from '@/server/auth/linkToken'
 import { ObjectId, type Db } from 'mongodb'
 import { getDb } from '@/db/client'
 import type { EmailLog, SmtpSettings } from '@/db/schemas/system'
@@ -184,7 +184,7 @@ export async function renderPreview(raw: PreviewInput): Promise<{ subject: strin
     case 'payment_failed':
       return paymentFailedEmail(locale, name, 'https://billing.stripe.com/p/session/preview')
     case 'password_reset': {
-      const link = absoluteUrl(passwordLinkPath('reset', 'preview-token', locale))
+      const link = absoluteUrl(resetMailPath('preview-token', locale))
       return getResetEmailContent(locale, link)
     }
     case 'email_verification': {

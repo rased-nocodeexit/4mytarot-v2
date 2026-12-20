@@ -25,6 +25,7 @@ import { Screen } from '@/ui/Screen';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useTheme } from '@/ui/ThemeProvider';
 import { HIT, radius, space } from '@/ui/theme';
+import { quoteText } from '@/i18n/quotes';
 
 const TOPIC_ICONS: Record<string, IconName> = {
   love: 'heart-outline',
@@ -44,7 +45,7 @@ const PERSPECTIVE_ICONS: Record<string, IconName> = { current: 'radio-button-on-
  */
 export default function NewReading() {
   const { spread: spreadParam } = useLocalSearchParams<{ spread?: string }>();
-  const { t } = useSettings();
+  const { lang, t } = useSettings();
   const styles = useStyles();
   const { status, user, entitlements } = useAuth();
   const { birth } = useBirth();
@@ -277,19 +278,21 @@ export default function NewReading() {
                       selected={state.spread === s.id}
                       onPress={() => dispatch({ type: 'spread', id: s.id })}
                     />
+                    {/* Right under the chosen locked spread: at the end of the list it was off screen, next to a disabled button. */}
+                    {state.spread === s.id && !access.open ? (
+                      <View style={styles.inlineLock}>
+                        <Locked
+                          title={s.subscriptionOnly ? copy.subscriptionRequired : copy.premiumRequired}
+                          text={s.subscriptionOnly ? copy.subscriptionLayoutHint : copy.premiumLayoutHint}
+                          compact
+                        />
+                      </View>
+                    ) : null}
                   </Appear>
                 );
               })}
             </View>
           )}
-
-          {state.step === 'spread' && chosenSpread && chosenAccess && !chosenAccess.open ? (
-            <Locked
-              title={chosenSpread.subscriptionOnly ? copy.subscriptionRequired : copy.premiumRequired}
-              text={chosenSpread.subscriptionOnly ? copy.subscriptionLayoutHint : copy.premiumLayoutHint}
-              compact
-            />
-          ) : null}
 
           {last && chosenSpread && chosenAccess?.open && chosenAccess.via === 'credit' ? (
             <Notice text={t('draw.creditNote', { count: entitlements?.singleReadings ?? 0 })} />
@@ -303,7 +306,7 @@ export default function NewReading() {
                 {copyText(copy, 'readySubtitleCount', { count: chosenSpread.cardCount })}
               </AppText>
               <AppText variant="small" italic>
-                „{state.question.trim()}“
+                {quoteText(lang, state.question.trim())}
               </AppText>
             </Panel>
           ) : null}
@@ -462,5 +465,6 @@ const useStyles = makeStyles((c) => ({
   flex: { flex: 1 },
   spread: { gap: space.sm, padding: space.lg, borderRadius: radius.card, borderWidth: 1, borderColor: c.line, backgroundColor: c.surfaceRaised },
   spreadLocked: { backgroundColor: c.surface },
+  inlineLock: { marginTop: space.sm },
   spreadHead: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
 }));

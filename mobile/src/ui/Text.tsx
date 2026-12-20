@@ -1,6 +1,7 @@
 import { Children } from 'react';
 import { Text, type TextProps } from 'react-native';
 
+import { frenchSpacing } from '@/lib/typography';
 import { useLang } from '@/state/settings';
 
 import { makeStyles } from './ThemeProvider';
@@ -37,7 +38,11 @@ export function AppText({ variant = 'body', muted, accent, center, italic, style
   const serif = HEADINGS.has(variant) || variant === 'number';
   // Capitals by the language's rules (Turkish i → İ), not by CSS / the system locale.
   const content =
-    variant === 'eyebrow' ? Children.map(children, (c) => (typeof c === 'string' ? c.toLocaleUpperCase(lang) : c)) : children;
+    variant === 'eyebrow'
+      ? Children.map(children, (c) => (typeof c === 'string' ? frenchSpacing(c.toLocaleUpperCase(lang), lang) : c))
+      : lang === 'fr'
+        ? Children.map(children, (c) => (typeof c === 'string' ? frenchSpacing(c, lang) : c))
+        : children;
   return (
     <Text
       accessibilityRole={HEADINGS.has(variant) ? 'header' : rest.accessibilityRole}

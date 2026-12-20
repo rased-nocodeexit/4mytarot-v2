@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { View } from 'react-native';
 
 import { useTools } from '@/content/tools';
+import { Faq } from '@/features/lifePath/Faq';
 import { ToolCard } from '@/features/tools/ToolCard';
 import { haptics } from '@/lib/haptics';
 import { drawUpright, pickVariant } from '@/lib/tools';
@@ -92,6 +93,7 @@ export default function LoveScreen() {
         <AppText variant="eyebrow">{love.copy.limitsTitle}</AppText>
         <AppText variant="small">{love.copy.limitsText}</AppText>
       </Panel>
+      {love.faq ? <Faq title={love.faq.title} items={love.faq.items} /> : null}
     </Screen>
   );
 }

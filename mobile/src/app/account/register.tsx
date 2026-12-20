@@ -92,7 +92,7 @@ export default function Register() {
             haptics.select();
             setAdult(!adult);
           }}
-          style={styles.check}
+          style={({ pressed }) => [styles.check, pressed && { opacity: 0.75 }]}
         >
           <Icon name={adult ? 'checkbox' : 'square-outline'} size={26} />
           <AppText style={styles.checkText}>{t('account.ageConfirm')}</AppText>

@@ -40,6 +40,7 @@ describe('hrefForTarget', () => {
     expect(hrefForTarget({ screen: 'spread', id: 'celticCross' })).toBe('/spread/celticCross');
     expect(hrefForTarget({ screen: 'spread', id: 'newYear' })).toBe('/new-year');
     expect(hrefForTarget({ screen: 'horoscope', sign: 'leo', period: 'year', year: 2027 })).toBe('/horoscope/leo?period=year&year=2027');
+    expect(hrefForTarget({ screen: 'horoscope', sign: 'aries', period: 'day', area: 'love' })).toBe('/horoscope/aries?period=day&area=love');
     expect(hrefForTarget({ screen: 'combinations', group: 'cups' })).toBe('/combinations?group=cups');
     expect(hrefForTarget({ screen: 'retrogrades' })).toBe('/moon/year?tab=retrogrades');
     expect(hrefForTarget({ screen: 'contact' })).toBe('/contact');

@@ -3,6 +3,7 @@ import { Pressable, View } from 'react-native';
 import { haptics } from '@/lib/haptics';
 
 import { Icon } from './Icon';
+import { HeaderTitleAnchor } from './LargeTitle';
 import { AppText } from './Text';
 import { makeStyles } from './ThemeProvider';
 import { HIT, space } from './theme';
@@ -46,8 +47,12 @@ export function SectionHeader({ title, eyebrow, action, onAction, text }: { titl
   );
 }
 
-/** Screen title block (large serif title, optional eyebrow and lead). */
-export function PageTitle({ eyebrow, title, lead, center }: { eyebrow?: string; title: string; lead?: string; center?: boolean }) {
+/**
+ * Screen title block (large serif title, optional eyebrow and lead). On a pushed screen the
+ * header's own title stays hidden until this one has scrolled away (`headerTitle`: what the
+ * header shows then, by default the same title).
+ */
+export function PageTitle({ eyebrow, title, lead, center, headerTitle }: { eyebrow?: string; title: string; lead?: string; center?: boolean; headerTitle?: string }) {
   const styles = useStyles();
   return (
     <View style={[styles.page, center && styles.center]}>
@@ -56,9 +61,11 @@ export function PageTitle({ eyebrow, title, lead, center }: { eyebrow?: string; 
           {eyebrow}
         </AppText>
       ) : null}
-      <AppText variant="display" center={center}>
-        {title}
-      </AppText>
+      <HeaderTitleAnchor title={headerTitle ?? title}>
+        <AppText variant="display" center={center}>
+          {title}
+        </AppText>
+      </HeaderTitleAnchor>
       {lead ? (
         <AppText muted center={center}>
           {lead}

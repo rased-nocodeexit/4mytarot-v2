@@ -15,6 +15,7 @@ import { useContent } from '@/state/content';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { NavRow, RowGroup } from '@/ui/NavRow';
 import { Panel } from '@/ui/Panel';
@@ -115,7 +116,9 @@ export default function NewYear() {
           <Badge label={t('common.free')} />
           <Badge label={newYear.cardsLabel} tone="neutral" />
         </View>
-        <AppText variant="display">{newYear.name}</AppText>
+        <HeaderTitleAnchor title={newYear.name}>
+          <AppText variant="display">{newYear.name}</AppText>
+        </HeaderTitleAnchor>
         <AppText muted>{newYear.summary}</AppText>
       </Appear>
 

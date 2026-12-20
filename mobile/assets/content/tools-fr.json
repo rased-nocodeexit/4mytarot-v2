@@ -1,5 +1,5 @@
 {
-  "version": "a4210a98722f5699",
+  "version": "48827605aff92328",
   "schema": 1,
   "lang": "fr",
   "names": [
@@ -490,7 +490,24 @@
         "answer": "yes",
         "text": "Pour une question oui/non, Roi de Deniers signifie oui : l'énergie de la carte soutient ton projet."
       }
-    ]
+    ],
+    "table": {
+      "title": "Cartes oui, non et peut-être : les 78 en un coup d’œil",
+      "intro": "Le tableau montre la tendance de chaque carte à l’endroit. Touche une carte pour lire sa signification complète."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Quelles cartes signifient oui ?",
+          "answer": "Surtout les cartes à l’énergie ouverte : Le Soleil, L’Étoile, Le Monde, La Roue de Fortune, les As et beaucoup de Coupes et de Deniers."
+        },
+        {
+          "question": "Est-ce gratuit ?",
+          "answer": "Oui, le tarot oui ou non de 4mytarot est gratuit et sans inscription."
+        }
+      ]
+    }
   },
   "love": {
     "copy": {
@@ -1373,7 +1390,36 @@
           "Ton amour stable et protecteur est un ancrage pour ta famille. Continue à offrir cette sécurité tout en restant émotionnellement présent et accessible."
         ]
       }
-    ]
+    ],
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Le tarot de l’amour est-il vraiment gratuit ?",
+          "answer": "Oui. Ici, tu tires une carte ou trois sans inscription et sans payer. Seuls les tirages premium plus détaillés sont payants, comme la Croix de l’amour à cinq cartes."
+        },
+        {
+          "question": "Le tarot peut-il me dire s’il ou elle m’aime ?",
+          "answer": "Non. Aucune carte ne connaît les sentiments d’une autre personne. Le tarot de l’amour t’aide à voir plus clairement ce que toi tu ressens, souhaites et crains. Ce que l’autre ressent, lui seul ou elle seule peut te le dire."
+        },
+        {
+          "question": "Mon ex va-t-il revenir ? Le tarot peut-il répondre ?",
+          "answer": "Non, et un site qui le promet n’est pas sérieux. Les cartes peuvent te montrer ce que tu cherchais dans cette relation et ce dont tu as besoin maintenant. Qu’une personne revienne dépend de deux personnes, pas d’une carte."
+        },
+        {
+          "question": "Puis-je poser une question oui ou non sur l’amour ?",
+          "answer": "Oui, c’est à cela que sert le tarot oui ou non à une carte. Il convient surtout aux questions sur tes propres actes, comme « Dois-je proposer d’en parler ? », et non aux questions sur ce qui se passe à l’intérieur de quelqu’un d’autre."
+        },
+        {
+          "question": "Quelles cartes du tarot représentent l’amour ?",
+          "answer": "Avant tout Les Amoureux, le Deux de Coupes, l’As de Coupes, le Dix de Coupes et L'Impératrice. Mais chacune des 78 cartes a une signification en amour, y compris les difficiles comme le Trois d'Épées : elles font partie des relations."
+        },
+        {
+          "question": "Combien de fois tirer les cartes pour la même question ?",
+          "answer": "Une fois. À force de tirer jusqu’à obtenir la carte espérée, on n’apprend rien de neuf. Mieux vaut laisser la carte faire son chemin quelques jours et ne reposer la question que lorsque la situation a changé."
+        }
+      ]
+    }
   },
   "birthCard": {
     "yearMin": 1900,
@@ -1490,7 +1536,255 @@
         "id": 21,
         "text": "Les Arcanes Majeurs s’achèvent avec cette carte : un cercle se ferme. Comme carte de personnalité, elle décrit des personnes qui gardent l’ensemble en vue, mènent les choses à leur terme et se sentent chez elles dans bien des milieux. Tu relies ce qui va ensemble et tu es en paix quand une chose tombe juste. Ce qu’il y a à apprendre vient après la fin : ne pas t’installer dans l’accompli, mais commencer le cercle suivant, et supporter l’inachevé. La carte de l’âme L'Impératrice veille à ce que le plaisir de grandir compte plus que le résultat fini."
       }
-    ]
+    ],
+    "table": {
+      "title": "Toutes les cartes de naissance : nombre, personnalité, âme",
+      "intro": "Le tableau indique quelles cartes correspondent à chaque nombre : tu peux ainsi vérifier ton résultat à la main.",
+      "head": {
+        "number": "Nombre",
+        "personality": "Carte de personnalité",
+        "soul": "Carte de l’âme"
+      },
+      "note": "Le 1 ne figure pas dans le tableau, car il ne sort jamais comme premier nombre. Pour les dates de naissance de 1900 à 2100, la somme du jour, du mois et de l’année se situe entre 1902 et 2143, et les chiffres d’aucun de ces nombres ne donnent 1. La carte Le Magicien n’apparaît donc que comme carte de l’âme du 10 et du 19.",
+      "rows": [
+        {
+          "number": 2,
+          "path": [
+            2
+          ],
+          "personality": 2,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 3,
+          "path": [
+            3
+          ],
+          "personality": 3,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 4,
+          "path": [
+            4
+          ],
+          "personality": 4,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 5,
+          "path": [
+            5
+          ],
+          "personality": 5,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 6,
+          "path": [
+            6
+          ],
+          "personality": 6,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 7,
+          "path": [
+            7
+          ],
+          "personality": 7,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 8,
+          "path": [
+            8
+          ],
+          "personality": 8,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 9,
+          "path": [
+            9
+          ],
+          "personality": 9,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 10,
+          "path": [
+            10,
+            1
+          ],
+          "personality": 10,
+          "middle": null,
+          "soul": 1
+        },
+        {
+          "number": 11,
+          "path": [
+            11,
+            2
+          ],
+          "personality": 11,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 12,
+          "path": [
+            12,
+            3
+          ],
+          "personality": 12,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 13,
+          "path": [
+            13,
+            4
+          ],
+          "personality": 13,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 14,
+          "path": [
+            14,
+            5
+          ],
+          "personality": 14,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 15,
+          "path": [
+            15,
+            6
+          ],
+          "personality": 15,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 16,
+          "path": [
+            16,
+            7
+          ],
+          "personality": 16,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 17,
+          "path": [
+            17,
+            8
+          ],
+          "personality": 17,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 18,
+          "path": [
+            18,
+            9
+          ],
+          "personality": 18,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 19,
+          "path": [
+            19,
+            10,
+            1
+          ],
+          "personality": 19,
+          "middle": 10,
+          "soul": 1
+        },
+        {
+          "number": 20,
+          "path": [
+            20,
+            2
+          ],
+          "personality": 20,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 21,
+          "path": [
+            21,
+            3
+          ],
+          "personality": 21,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 22,
+          "path": [
+            22,
+            4
+          ],
+          "personality": 0,
+          "middle": null,
+          "soul": 4
+        }
+      ]
+    },
+    "list": {
+      "title": "Les 22 Arcanes Majeurs comme carte de naissance",
+      "intro": "Chaque carte décrit une disposition et quelque chose à apprendre, pas un destin tracé. Lis le texte de ta carte de personnalité et celui de ta carte de l’âme : l’image ne se forme que lorsqu’on les réunit."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Quelle différence entre la carte de personnalité et la carte de l’âme ?",
+          "answer": "La carte de personnalité correspond au premier nombre jusqu’à 22 et décrit la façon dont tu te présentes et agis. La carte de l’âme correspond au chiffre unique tiré de ce nombre et décrit ce qui te pousse à le faire. Ensemble, on les appelle cartes de naissance ou cartes de vie."
+        },
+        {
+          "question": "Pourquoi n’ai-je qu’une seule carte de naissance ?",
+          "answer": "Quand la première somme des chiffres n’a déjà qu’un chiffre, par exemple 2002 → 4, il n’y a plus rien à réduire. Ta carte de personnalité et ta carte de l’âme sont alors la même, et son thème se voit chez toi avec une netteté particulière."
+        },
+        {
+          "question": "Pourquoi ai-je trois cartes ?",
+          "answer": "Cela n’arrive qu’avec le 19. Ses chiffres donnent 10, et ceux de 10 donnent 1. À la carte de personnalité Le Soleil s’ajoutent donc La Roue de Fortune comme carte de liaison et Le Magicien comme carte de l’âme."
+        },
+        {
+          "question": "Existe-t-il d’autres façons de calculer la carte de naissance ?",
+          "answer": "Oui. Certains additionnent un à un tous les chiffres de la date au lieu d’additionner d’abord le jour, le mois et l’année. La carte de l’âme est la même dans les deux cas ; la carte de personnalité peut différer. La numérotation compte aussi : dans le tarot Rider-Waite-Smith, La Force porte le 8 et La Justice le 11 ; dans le Tarot de Marseille, c’est l’inverse. Cette page suit Arrien et Greer avec la numérotation Rider-Waite-Smith."
+        },
+        {
+          "question": "Ma carte de naissance dit-elle quelque chose de mon avenir ?",
+          "answer": "Non. La carte de naissance est une image pour réfléchir sur soi, pas une prédiction ni un test de personnalité. Elle ne remplace pas un avis psychologique, médical ou juridique."
+        },
+        {
+          "question": "Quelle différence avec la carte de l’année ?",
+          "answer": "La carte de naissance se calcule avec ton année de naissance et ne change jamais. La carte de l’année se calcule avec l’année dont il est question et change donc chaque année. Beaucoup lisent leur carte de l’année à la lumière de leurs cartes de naissance."
+        }
+      ]
+    }
   },
   "yearCard": {
     "copy": {
@@ -1598,7 +1892,55 @@
         "id": 21,
         "theme": "Une année d’accomplissement : un chapitre se referme et tu mesures le chemin parcouru."
       }
-    ]
+    ],
+    "list": {
+      "title": "Les 22 cartes de l’année et leur thème",
+      "intro": "Chaque carte de l’année met l’accent sur un thème. Elle ne prédit pas ce qui va arriver : elle t’invite à vivre ce thème en conscience tout au long de l’année.",
+      "year": "En {year}, {count} des 22 cartes peuvent sortir. Pour chacune, tu vois quelle somme du jour et du mois de ton anniversaire y mène : le 14 mars, par exemple, donne 14 + 3 = 17.",
+      "heading": "Carte de l’année {n} : {card}",
+      "sums": "{year} : jour + mois = {sums}",
+      "notInYear": "Ne sort pas en {year}"
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Quelle est ma carte de l’année {year} ?",
+          "answer": "Elle dépend seulement du jour et du mois de ton anniversaire. Ajoute-les à {year}, puis additionne les chiffres jusqu’à obtenir 22 ou moins. Pour un anniversaire le 14 mars : {steps}, donc {card}. Le calculateur en haut de la page te montre ta carte d’un simple toucher."
+        },
+        {
+          "question": "Quelles cartes de l’année sont possibles en {year} ?",
+          "answer": "En {year}, {count} des 22 cartes peuvent sortir : {cards}. La raison : le jour et le mois font ensemble 43 au maximum, le calcul part donc toujours d’un nombre entre {min} et {max}."
+        },
+        {
+          "question": "La carte de l’année est-elle une prédiction ?",
+          "answer": "Non. La carte de l’année décrit un thème avec lequel tu peux travailler pendant l’année. Ce qui en ressort dépend de tes choix. Beaucoup l’utilisent comme fil conducteur de l’année, un peu comme une bonne résolution."
+        },
+        {
+          "question": "Pourquoi mon année de naissance ne compte-t-elle pas ?",
+          "answer": "La carte de l’année concerne une année civile précise : tu additionnes donc ton anniversaire (jour et mois) au nombre de cette année. Ton année de naissance sert à calculer d’autres cartes : tes cartes de naissance (carte de personnalité et carte de l’âme)."
+        },
+        {
+          "question": "La carte de l’année commence-t-elle au Nouvel An ou à mon anniversaire ?",
+          "answer": "Les deux approches sont courantes. Beaucoup font commencer la carte le 1er janvier, d’autres à leur anniversaire. Choisis celle qui te semble la plus juste et tiens-t’y."
+        },
+        {
+          "question": "Puis-je calculer la carte de l’année de quelqu’un d’autre ?",
+          "answer": "Oui, il te suffit du jour et du mois de son anniversaire. Le calcul est le même pour tout le monde et gratuit ; nous n’enregistrons aucune donnée saisie."
+        }
+      ]
+    }
+  },
+  "quickDraw": {
+    "label": "Tirer trois cartes de tarot",
+    "pick": "Touche une carte pour : {position}",
+    "faceDown": "Tirer la carte face cachée {n} sur {total}",
+    "auto": "Tirer les trois cartes",
+    "resultTitle": "Tes trois cartes",
+    "meaning": "{card} : signification complète",
+    "readingText": "Envie d’aller plus loin ? Dans le tirage personnel, tu choisis un thème, tu écris ta question et tu reçois une interprétation détaillée.",
+    "reading": "Commencer mon tirage personnel",
+    "again": "Tirer à nouveau"
   },
   "lifePath": {
     "yearMin": 1900,

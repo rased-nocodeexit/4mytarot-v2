@@ -58,6 +58,21 @@ export interface LegalDoc {
   sections: { id: string; title: string; blocks: AppBlock[] }[];
 }
 
+/** About, FAQ and "Why 4mytarot" (GET /api/app/v1/pages/{lang}/{page}, Milestone 5; server: src/features/app/pages.ts). */
+export type AppPageId = 'about' | 'faq' | 'why-us';
+
+export interface AppPageDoc {
+  version: string;
+  lang: string;
+  page: AppPageId;
+  eyebrow: string | null;
+  title: string;
+  intro: string | null;
+  source: 'code' | 'cms';
+  sections: { id: string; title: string | null; eyebrow: string | null; blocks: AppBlock[]; faq?: { question: string; answer: string }[] }[];
+  cta: { title: string; text: string } | null;
+}
+
 export interface Combinations {
   version: string;
   lang: string;

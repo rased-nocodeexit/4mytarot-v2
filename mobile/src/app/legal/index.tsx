@@ -12,6 +12,8 @@ const ICONS: Record<string, IconName> = {
   terms: 'document-text-outline',
   imprint: 'business-outline',
   disclaimer: 'information-circle-outline',
+  'ads-disclaimer': 'megaphone-outline',
+  'affiliate-terms': 'people-circle-outline',
   'delete-account': 'trash-outline',
 };
 

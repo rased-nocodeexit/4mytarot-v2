@@ -56,3 +56,28 @@ describe('i18n', () => {
     expect(languageFromLocales([])).toBe('en');
   });
 });
+
+describe('singular forms', () => {
+  it('uses the "…One" form for a count of exactly 1, in every language that has the key', () => {
+    expect(translate('en', 'profile.journal.count', { count: 1 })).toBe('1 reading');
+    expect(translate('en', 'profile.journal.count', { count: 2 })).toBe('2 readings');
+    expect(translate('en', 'profile.journal.count', { count: 0 })).toBe('0 readings');
+    expect(translate('de', 'lexicon.results', { count: 1 })).toBe('1 Karte');
+    expect(translate('de', 'insights.streakValue', { count: 1 })).toBe('1 Tag');
+    expect(translate('fr', 'partner.app.statementLine', { count: 1, date: '25/12' })).toBe('1 conversion · versement 25/12');
+  });
+
+  it('has every singular form in all six languages', () => {
+    const keys: string[] = [];
+    const walk = (o: Record<string, unknown>, p: string) => {
+      for (const [k, v] of Object.entries(o)) {
+        if (typeof v === 'string') keys.push(p + k);
+        else walk(v as Record<string, unknown>, `${p}${k}.`);
+      }
+    };
+    walk(STRINGS.en as unknown as Record<string, unknown>, '');
+    const singulars = keys.filter((k) => k.endsWith('One') && keys.includes(k.slice(0, -3)));
+    expect(singulars.length).toBeGreaterThanOrEqual(8);
+    for (const lang of LANGS) for (const k of singulars) expect(translate(lang, k as never)).not.toMatch(/\{count\}/);
+  });
+});

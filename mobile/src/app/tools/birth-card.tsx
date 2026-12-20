@@ -3,7 +3,9 @@ import { View } from 'react-native';
 
 import { useTools } from '@/content/tools';
 import { DateFields, numbersOf, partsOf, type DateParts, emptyDate } from '@/features/DateFields';
+import { Faq } from '@/features/lifePath/Faq';
 import { MajorCard } from '@/features/tools/MajorCard';
+import { BirthCardTable, BirthCardTexts } from '@/features/tools/PageExtras';
 import { birthCards, birthCardSteps, type BirthCards } from '@/lib/tarotNumbers';
 import { useBirth } from '@/state/birth';
 import { useT } from '@/state/settings';
@@ -89,6 +91,9 @@ function BirthCardScreenForm() {
           ))}
         </View>
       </Panel>
+      <BirthCardTable tools={tools} />
+      <BirthCardTexts tools={tools} />
+      {tools.birthCard.faq ? <Faq title={tools.birthCard.faq.title} items={tools.birthCard.faq.items} /> : null}
     </Screen>
   );
 }

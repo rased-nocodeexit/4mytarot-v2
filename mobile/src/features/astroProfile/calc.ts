@@ -57,6 +57,8 @@ export function sortedElements(distribution: Record<Element, number>): [Element,
   return ELEMENTS.map((e) => [e, distribution[e]] as [Element, number]).sort((a, b) => b[1] - a[1]);
 }
 
+export type SignOrigin = 'birth' | 'chosen';
+
 export interface ProfileSigns {
   sun: Sign | null;
   moon: Sign | null;
@@ -64,26 +66,14 @@ export interface ProfileSigns {
   source: 'account' | 'device';
   /** Moon from a date without a birth time (noon): approximate. */
   moonApprox: boolean;
+  /** Where each sign comes from: calculated from the birth data, or chosen by hand (null: no sign). */
+  origin: Record<'sun' | 'moon' | 'rising', SignOrigin | null>;
 }
 
-/**
- * Signs of the profile: the account's effective signs when signed in (overrides, else
- * calculated by the website); otherwise calculated on the device from the birth data (moon at
- * the birth time, else at noon local time).
- */
-export function profileSigns(
-  account: { sun?: string | null; moon?: string | null; rising?: string | null } | null,
-  birth: { date: string | null; time: string | null },
-): ProfileSigns {
-  if (account && (account.sun || account.moon)) {
-    return {
-      sun: isSign(account.sun) ? account.sun : null,
-      moon: isSign(account.moon) ? account.moon : null,
-      rising: isSign(account.rising) ? account.rising : null,
-      source: 'account',
-      moonApprox: false,
-    };
-  }
+type SignTriple = { sun?: string | null; moon?: string | null; rising?: string | null };
+
+/** The sun and moon sign the device calculates from a birth date (moon at the birth time, else at noon local time). */
+export function calculatedSigns(birth: { date: string | null; time: string | null }): { sun: Sign | null; moon: Sign | null } {
   const sun = sunSign(birth.date);
   let moon: Sign | null = null;
   if (birth.date && /^\d{4}-\d{2}-\d{2}$/.test(birth.date)) {
@@ -91,7 +81,51 @@ export function profileSigns(
     const [hh, mm] = (birth.time && /^\d{2}:\d{2}$/.test(birth.time) ? birth.time : '12:00').split(':').map(Number);
     moon = moonAt(new Date(y, m - 1, d, hh, mm)).sign;
   }
-  return { sun, moon, rising: null, source: 'device', moonApprox: !birth.time };
+  return { sun, moon };
+}
+
+/**
+ * Where a shown sign comes from: chosen by hand when it is the chosen one and the birth data do
+ * not give the same sign (the website's automatic mode stores the calculated signs as overrides
+ * too, so an override equal to the calculation counts as calculated).
+ */
+export function signOrigin(shown: Sign | null, chosen: Sign | null, calculated: Sign | null): SignOrigin | null {
+  if (!shown) return null;
+  return chosen && chosen === shown && chosen !== calculated ? 'chosen' : 'birth';
+}
+
+/**
+ * Signs of the profile: the account's effective signs when signed in (overrides, else
+ * calculated by the website); otherwise the signs chosen on the device, else calculated on the
+ * device from the birth data. `chosen` are the signs picked by hand (the account's overrides
+ * signed in, the device's signed out). The rising sign is only ever stored (ascendant
+ * calculation or a choice): it counts as calculated when the birth data are complete.
+ */
+export function profileSigns(
+  account: SignTriple | null,
+  birth: { date: string | null; time: string | null; place?: string | null },
+  chosen: SignTriple | null = null,
+): ProfileSigns {
+  const pick = (v: unknown) => (isSign(v) ? v : null);
+  const mine = { sun: pick(chosen?.sun), moon: pick(chosen?.moon), rising: pick(chosen?.rising) };
+  const calc = calculatedSigns(birth);
+  const risingCalculated = birth.date && birth.time && birth.place ? mine.rising : null;
+  const fromAccount = !!account && !!(account.sun || account.moon);
+  const sun = fromAccount ? pick(account!.sun) : (mine.sun ?? calc.sun);
+  const moon = fromAccount ? pick(account!.moon) : (mine.moon ?? calc.moon);
+  const rising = fromAccount ? pick(account!.rising) : mine.rising;
+  return {
+    sun,
+    moon,
+    rising,
+    source: fromAccount ? 'account' : 'device',
+    moonApprox: !fromAccount && !mine.moon && !!moon && !birth.time,
+    origin: {
+      sun: signOrigin(sun, mine.sun, calc.sun),
+      moon: signOrigin(moon, mine.moon, calc.moon),
+      rising: signOrigin(rising, mine.rising, risingCalculated),
+    },
+  };
 }
 
 /** The share of an astro profile: a line with the signs and the website's astro profile page. */

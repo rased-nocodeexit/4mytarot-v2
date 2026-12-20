@@ -10,6 +10,8 @@ export interface ApiUser {
   email: string;
   displayName: string | null;
   preferredLanguage?: string | null;
+  /** Website roles ('partner' opens the partner area, 'admin'). */
+  roles?: string[];
   emailVerified?: boolean;
   /** 18+ confirmed for the account (website age gate; POST /api/me/age-verified). */
   ageVerified?: boolean;

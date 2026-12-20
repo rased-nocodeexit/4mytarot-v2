@@ -71,3 +71,11 @@ export const PURCHASES_ENABLED = Boolean(REVENUECAT_API_KEY) || PAYWALL_PREVIEW;
 export const EAS_PROJECT_ID = extra.eas?.projectId ?? Constants.easConfig?.projectId ?? null;
 
 export const APP_VERSION = Constants.expoConfig?.version ?? '0.0.0';
+
+/**
+ * The partner programme (referral code, commissions on website subscriptions). Off unless
+ * EXPO_PUBLIC_PARTNER_AREA=1: in a store build it could read as promoting purchases outside the
+ * app (App Store 3.1.1 / 3.1.3, Google Play payments policy). The client decides; the website
+ * keeps the programme either way.
+ */
+export const PARTNER_AREA_ENABLED = process.env.EXPO_PUBLIC_PARTNER_AREA === '1';

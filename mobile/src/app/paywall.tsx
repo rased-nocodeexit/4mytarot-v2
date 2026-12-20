@@ -241,12 +241,12 @@ export default function Paywall() {
       )}
 
       <View style={styles.links}>
-        <Pressable accessibilityRole="link" onPress={() => openLegal('terms')} hitSlop={8} style={styles.link}>
+        <Pressable accessibilityRole="link" onPress={() => openLegal('terms')} hitSlop={8} style={({ pressed }) => [styles.link, pressed && { opacity: 0.7 }]}>
           <AppText variant="small" style={styles.linkText}>
             {t('settings.terms')}
           </AppText>
         </Pressable>
-        <Pressable accessibilityRole="link" onPress={() => openLegal('privacy')} hitSlop={8} style={styles.link}>
+        <Pressable accessibilityRole="link" onPress={() => openLegal('privacy')} hitSlop={8} style={({ pressed }) => [styles.link, pressed && { opacity: 0.7 }]}>
           <AppText variant="small" style={styles.linkText}>
             {t('settings.privacy')}
           </AppText>

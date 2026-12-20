@@ -10,6 +10,7 @@ import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { NavRow } from '@/ui/NavRow';
 import { Panel } from '@/ui/Panel';
@@ -136,7 +137,9 @@ export default function SignScreen() {
           <SignGlyph sign={sign} size={76} solid />
           <View style={styles.flex}>
             {mySign === sign ? <Badge label={t('horoscope.yourSign')} tone="premium" /> : null}
-            <AppText variant="display">{name}</AppText>
+            <HeaderTitleAnchor title={name}>
+              <AppText variant="display">{name}</AppText>
+            </HeaderTitleAnchor>
             {info ? <AppText muted>{t('signs.dates', { from: md(info.dates.from), to: md(info.dates.to) })}</AppText> : null}
           </View>
         </View>

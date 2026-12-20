@@ -180,7 +180,8 @@ export async function proxy(request: NextRequest) {
     }
   }
 
-  // Password links from older mails carry ?token= on the page URL. Before any HTML (and the
+  // The reset mail (and older partner mails) carry ?token= on the page URL: the reset page is
+  // claimed by the app (universal links), so a phone with the app never gets here. Before any HTML (and the
   // analytics in it) sees that URL, hand the token to /api/auth/link/, which keeps it in a
   // cookie and comes back to the form without it (src/server/auth/linkToken.ts).
   const linkToken = request.nextUrl.searchParams.get('token')
@@ -201,8 +202,9 @@ export async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    // Everything except Next internals, API routes, generated OG images and files with
-    // an extension (robots.txt, sitemaps, images, the IndexNow key), but with …/index.html.
-    '/((?!_next/|api/|og/|(?!.*/index\\.html$).*\\.[a-z0-9]+$).*)',
+    // Everything except Next internals, API routes, generated OG images, the two app association
+    // files under /.well-known/ (served as they are, never redirected or localised) and files
+    // with an extension (robots.txt, sitemaps, images, the IndexNow key), but with …/index.html.
+    '/((?!_next/|api/|og/|\\.well-known/(?:apple-app-site-association|assetlinks\\.json)$|(?!.*/index\\.html$).*\\.[a-z0-9]+$).*)',
   ],
 }

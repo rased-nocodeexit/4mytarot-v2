@@ -23,6 +23,8 @@ interface AuthContextValue {
   register: (input: { email: string; password: string; name?: string }) => Promise<void>;
   verifyCode: (email: string, code: string) => Promise<void>;
   forgot: (email: string) => Promise<void>;
+  /** Sets the new password of a reset link (its token) and signs in with the account. */
+  resetPassword: (token: string, password: string) => Promise<void>;
   /** Resolves false when the user cancelled the system sheet. */
   signInWithApple: () => Promise<boolean>;
   signInWithGoogle: () => Promise<boolean>;
@@ -147,6 +149,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     await api.forgot(email.trim(), lang);
   }, [lang]);
 
+  const resetPassword = useCallback(async (token: string, password: string) => accept(await api.resetPassword(token, password)), [accept]);
+
   const signInWithApple = useCallback(async () => {
     // Apple gets the SHA-256 of the nonce, the server the nonce itself (it checks the token's claim).
     const nonce = Crypto.randomUUID();
@@ -219,8 +223,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo(
-    () => ({ status, user, entitlements, refreshMe, signIn, register, verifyCode, forgot, signInWithApple, signInWithGoogle, signOut, deleteAccount }),
-    [status, user, entitlements, refreshMe, signIn, register, verifyCode, forgot, signInWithApple, signInWithGoogle, signOut, deleteAccount],
+    () => ({ status, user, entitlements, refreshMe, signIn, register, verifyCode, forgot, resetPassword, signInWithApple, signInWithGoogle, signOut, deleteAccount }),
+    [status, user, entitlements, refreshMe, signIn, register, verifyCode, forgot, resetPassword, signInWithApple, signInWithGoogle, signOut, deleteAccount],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

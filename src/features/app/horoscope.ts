@@ -1,6 +1,7 @@
 import 'server-only'
 import { cacheLife, cacheTag } from 'next/cache'
 import { getDailyHoroscope, getWeeklyHoroscope } from '@core/data/horoscopeTexts'
+import { getLifeAreaHoroscope, getLifeAreaName } from '@core/data/lifeAreaHoroscopeTexts'
 import { ASTRO_DAY_LABELS, MOON_ASPECT_TEXT, MOON_IN, MOON_PHASE_LABELS, MOON_PHASE_MEANING, MOON_PHASE_PREFIX, type MoonAspect, type MoonPhase } from '@core/lib/astroDay'
 import { yearlyTexts } from '@core/data/yearlyHoroscopeContent'
 import { SECTION_KEYS, factLines, freshCopy, longDate, skyTitleFor, weekRange } from '@/features/astro/fresh/copy'
@@ -13,9 +14,10 @@ import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { signRows } from '@/features/astro/yearly/rows'
 import { getYearSky } from '@/features/astro/yearly/server'
 import { getTranslator } from '@/i18n/server'
-import type { WesternSign } from '@/routes/astro'
+import type { LifeArea, WesternSign } from '@/routes/astro'
 import type { Locale } from '@/routes/locales'
 import { isYearlyHoroscopeYear, yearlyHoroscopeYears } from '@/routes/yearly'
+import { AREA_SECTION, lifeAreaSections } from './horoscopeArea'
 import { dayPeriodRange, monthRange, pickHoroscopeYear, yearRange, type AppHoroscopePeriod } from './horoscopePeriod'
 
 /**
@@ -31,6 +33,10 @@ import { dayPeriodRange, monthRange, pickHoroscopeYear, yearRange, type AppHoros
  *   month                the written monthly issue (@core/data/monthlyHoroscope).
  *   year                 the written yearly texts (@core/data/yearlyHoroscopeContent) and the
  *                        key periods computed for the sign (src/features/astro/yearly).
+ *   day + area           the life-area page (/horoscopes/<area>/<sign>): the area's section of
+ *                        today's generated text, else the static area text
+ *                        (@core/data/lifeAreaHoroscopeTexts, ./horoscopeArea.ts), with this
+ *                        week's Moon and the card of the week read for the area.
  *
  * The premium personal horoscopes (/api/personal/*) are a separate, signed-in API.
  */
@@ -50,6 +56,10 @@ export interface AppHoroscope {
   sign: WesternSign
   signName: string
   period: AppHoroscopePeriod
+  /** The life area (love, career, finance, health) of an area horoscope; null for the general one. */
+  area: LifeArea | null
+  /** The area's name in the language (the page's label), null without an area. */
+  areaName: string | null
   /** Zurich days covered, YYYY-MM-DD, inclusive. */
   from: string
   to: string
@@ -116,7 +126,9 @@ function generatedSections(locale: Locale, view: 'daily' | 'weekly' | 'tomorrow'
   return SECTION_KEYS.flatMap((key) => section(key, labels[key], [text.sections[key]]))
 }
 
-const EMPTY: Pick<AppHoroscope, 'note' | 'method' | 'sky' | 'moon' | 'card' | 'keyDays' | 'keyPeriods' | 'issue' | 'updatedAt'> = {
+const EMPTY: Pick<AppHoroscope, 'area' | 'areaName' | 'note' | 'method' | 'sky' | 'moon' | 'card' | 'keyDays' | 'keyPeriods' | 'issue' | 'updatedAt'> = {
+  area: null,
+  areaName: null,
   note: null,
   method: [],
   sky: null,
@@ -126,6 +138,45 @@ const EMPTY: Pick<AppHoroscope, 'note' | 'method' | 'sky' | 'moon' | 'card' | 'k
   keyPeriods: null,
   issue: null,
   updatedAt: null,
+}
+
+/** The Moon and card panel of a day or week page (AstroDayPanel); life areas read the card for the area. */
+async function moonAndCard(
+  locale: Locale,
+  sign: WesternSign,
+  signName: string,
+  kind: 'day' | 'week',
+  periodKey: string,
+  area?: LifeArea,
+): Promise<Pick<AppHoroscope, 'moon' | 'card'>> {
+  const [{ t }, data] = await Promise.all([getTranslator(locale), astroDayData(locale, sign, kind, periodKey, area)])
+  const L = ASTRO_DAY_LABELS[locale]
+  const name = (s: string) => t(`zodiac.${s}`)
+  const moon: AppMoonPanel =
+    kind === 'day'
+      ? {
+          kind: 'day',
+          title: L.moonToday,
+          sign: data.moonSign,
+          signName: name(data.moonSign),
+          phase: data.moonPhase,
+          phaseLabel: MOON_PHASE_LABELS[locale][data.moonPhase],
+          phaseMeaning: MOON_PHASE_MEANING[locale][data.moonPhase],
+          aspect: data.moonAspect,
+          lines: [
+            `${MOON_IN[locale](name(data.moonSign))} ${MOON_PHASE_PREFIX[locale]} ${MOON_PHASE_LABELS[locale][data.moonPhase]}`,
+            MOON_ASPECT_TEXT[locale][data.moonAspect](signName),
+          ],
+        }
+      : {
+          kind: 'week',
+          title: L.moonThisWeek,
+          runs: data.week.map((run) => ({ ...run, signName: name(run.sign), phaseLabel: MOON_PHASE_LABELS[locale][run.phase] })),
+        }
+  const card = data.card
+    ? { title: kind === 'week' ? L.cardOfWeek(signName) : L.cardOfDay(signName), id: data.card.id, name: data.card.name, text: data.card.text, advice: data.card.advice }
+    : null
+  return { moon, card }
 }
 
 async function dayLike(locale: Locale, sign: WesternSign, period: 'day' | 'tomorrow' | 'week'): Promise<AppHoroscope> {
@@ -181,42 +232,39 @@ async function dayLike(locale: Locale, sign: WesternSign, period: 'day' | 'tomor
   }
 
   // The day and week pages show the Moon and the card of the period; the tomorrow page does not.
-  if (period !== 'tomorrow') {
-    const data = await astroDayData(locale, sign, period === 'week' ? 'week' : 'day', periodKey)
-    const L = ASTRO_DAY_LABELS[locale]
-    const name = (s: string) => t(`zodiac.${s}`)
-    out.moon =
-      period === 'day'
-        ? {
-            kind: 'day',
-            title: L.moonToday,
-            sign: data.moonSign,
-            signName: name(data.moonSign),
-            phase: data.moonPhase,
-            phaseLabel: MOON_PHASE_LABELS[locale][data.moonPhase],
-            phaseMeaning: MOON_PHASE_MEANING[locale][data.moonPhase],
-            aspect: data.moonAspect,
-            lines: [
-              `${MOON_IN[locale](name(data.moonSign))} ${MOON_PHASE_PREFIX[locale]} ${MOON_PHASE_LABELS[locale][data.moonPhase]}`,
-              MOON_ASPECT_TEXT[locale][data.moonAspect](signName),
-            ],
-          }
-        : {
-            kind: 'week',
-            title: L.moonThisWeek,
-            runs: data.week.map((run) => ({ ...run, signName: name(run.sign), phaseLabel: MOON_PHASE_LABELS[locale][run.phase] })),
-          }
-    out.card = data.card
-      ? {
-          title: period === 'week' ? L.cardOfWeek(signName) : L.cardOfDay(signName),
-          id: data.card.id,
-          name: data.card.name,
-          text: data.card.text,
-          advice: data.card.advice,
-        }
-      : null
-  }
+  if (period !== 'tomorrow') Object.assign(out, await moonAndCard(locale, sign, signName, period, periodKey))
   return out
+}
+
+/** The life-area page of a sign: today's text for the area, this week's Moon and card (read for the area). */
+async function lifeArea(locale: Locale, sign: WesternSign, area: LifeArea): Promise<AppHoroscope> {
+  const [{ t }, today] = await Promise.all([getTranslator(locale), astroToday()])
+  const signName = t(`zodiac.${sign}`)
+  const areaName = getLifeAreaName(area, locale)
+  const generated = await generatedHoroscope('daily', today.day, sign, locale)
+  const { source, sections } = lifeAreaSections(area, getLifeAreaHoroscope(area, sign, locale), generated?.sections[AREA_SECTION[area]], {
+    area: areaName,
+    today: freshCopy(locale).sections[AREA_SECTION[area]],
+    opportunities: t('horoscope.sections.opportunities'),
+    challenges: t('horoscope.sections.challenges'),
+    advice: t('horoscope.sections.advice'),
+  })
+  return {
+    lang: locale,
+    sign,
+    signName,
+    period: 'day',
+    ...dayPeriodRange('day', today.day),
+    // The page's h1: the sign, with the area (the page shows it in the label above and for screen readers).
+    title: `${signName} – ${areaName}`,
+    source,
+    ...EMPTY,
+    area,
+    areaName,
+    sections,
+    ...(await moonAndCard(locale, sign, signName, 'week', today.monday, area)),
+    updatedAt: source === 'generated' ? (generated?.updatedAt ?? null) : null,
+  }
 }
 
 async function month(locale: Locale, sign: WesternSign): Promise<AppHoroscope | null> {
@@ -290,16 +338,23 @@ async function year(locale: Locale, sign: WesternSign, requested: number | null)
 }
 
 /**
- * The horoscope of a sign and period, or null when the language has no text for it (no monthly
- * issue, no yearly texts for the requested year). Cached like the pages: day, tomorrow, week and
+ * The horoscope of a sign and period (with `area`: the life-area horoscope, period day only), or
+ * null when the language has no text for it (no monthly issue, no yearly texts for the requested year). Cached like the pages: day, tomorrow, week and
  * month with the pages' short cacheLife (they roll over at midnight Zurich), the year for hours;
  * tagged with the generated texts' tag, so the nightly job's writes show at once.
  */
-export async function appHoroscope(locale: Locale, sign: WesternSign, period: AppHoroscopePeriod, requestedYear: number | null = null): Promise<AppHoroscope | null> {
+export async function appHoroscope(
+  locale: Locale,
+  sign: WesternSign,
+  period: AppHoroscopePeriod,
+  requestedYear: number | null = null,
+  area: LifeArea | null = null,
+): Promise<AppHoroscope | null> {
   'use cache'
   if (period === 'year') cacheLife('hours')
   else cacheLife(DAILY_CACHE_LIFE)
   cacheTag('app-horoscope', FRESH_TAGS.texts, FRESH_TAGS.settings)
+  if (area) return period === 'day' ? lifeArea(locale, sign, area) : null
   if (period === 'month') return month(locale, sign)
   if (period === 'year') return year(locale, sign, requestedYear)
   return dayLike(locale, sign, period)

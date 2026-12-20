@@ -27,6 +27,7 @@ import { useJournal } from '@/state/journal';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
@@ -35,6 +36,7 @@ import { ErrorState, SkeletonList } from '@/ui/states';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
+import { quoteText } from '@/i18n/quotes';
 
 type Phase = 'ready' | 'shuffle' | 'pick' | 'reveal' | 'result';
 type ResultState = { status: 'idle' } | { status: 'loading' } | { status: 'ok'; data: ReadingResult } | { status: 'error'; code: ApiErrorCode };
@@ -313,9 +315,11 @@ export default function Ritual() {
             <AppText variant="eyebrow" center>
               {copy.ready}
             </AppText>
-            <AppText variant="display" center>
-              {spread.name}
-            </AppText>
+            <HeaderTitleAnchor title={spread.name}>
+              <AppText variant="display" center>
+                {spread.name}
+              </AppText>
+            </HeaderTitleAnchor>
             <AppText muted center>
               {copyText(copy, 'readySubtitleCount', { count: spread.cardCount })}
             </AppText>
@@ -328,7 +332,7 @@ export default function Ritual() {
           <Panel tone="sunken">
             <AppText variant="eyebrow">{copy.yourQuestionLabel}</AppText>
             <AppText variant="subheading" italic>
-              „{params.question}“
+              {quoteText(lang, params.question)}
             </AppText>
           </Panel>
           {access.open && access.via === 'credit' ? <Notice text={t('draw.creditNote', { count: entitlements?.singleReadings ?? 0 })} /> : null}
@@ -370,7 +374,8 @@ export default function Ritual() {
             </AppText>
             {phase === 'reveal' && !allRevealed ? (
               <AppText muted center>
-                {copy.clickToReveal || t('draw.revealHint')}
+                {/* The website's line says 'click'; the app's says 'tap'. */}
+                {t('draw.revealHint')}
               </AppText>
             ) : null}
             {phase === 'result' && result.status === 'ok' ? (

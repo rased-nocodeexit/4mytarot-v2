@@ -99,7 +99,7 @@ function Slot({ label, option, placeholder, active, onPress }: { label: string; 
       }}
       style={({ pressed }) => [styles.slot, active && styles.slotActive, pressed && styles.pressed]}
     >
-      <AppText variant="eyebrow" numberOfLines={1}>
+      <AppText variant="eyebrow" center numberOfLines={2} style={styles.slotLabel}>
         {label}
       </AppText>
       <AppText style={styles.slotSymbol} maxFontSizeMultiplier={1.2} importantForAccessibility="no">
@@ -127,6 +127,8 @@ const useStyles = makeStyles((c) => ({
     backgroundColor: c.surfaceRaised,
   },
   slotActive: { borderColor: c.accent, backgroundColor: c.accentSoft },
+  // "ERSTES STERNZEICHEN" did not fit on one line in a half-width slot.
+  slotLabel: { fontSize: 11, letterSpacing: 1.1 },
   slotSymbol: { fontFamily: fonts.display, fontSize: 40, lineHeight: 48, color: c.accent },
   placeholder: { color: c.inkMuted },
   grid: { flexDirection: 'row', flexWrap: 'wrap', marginHorizontal: -space.xs },

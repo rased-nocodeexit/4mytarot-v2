@@ -6,12 +6,15 @@ import { isLifeArea, isPersonalType, LIFE_AREAS, type LifeArea, type PersonalRow
 import { useCardText } from '@/features/cardText';
 import { hasArchive, hubItem, itemAccess, personalErrorKey, seenTypeFor } from '@/features/personal/hub';
 import { useAccountSettings, usePersonal, usePersonalNew } from '@/features/personal/hooks';
+import { personalPdfHtml, personalPdfTitle } from '@/features/personal/pdf';
 import { StructurePreview } from '@/features/personal/Preview';
 import { gatherSummaryData, hasSummaryInput } from '@/features/personal/summary';
 import { PersonalView } from '@/features/personal/views';
 import { Locked, usePremium } from '@/features/premium/Locked';
+import { PdfActions } from '@/features/share/PdfActions';
 import type { StringKey } from '@/i18n/types';
 import { isSign } from '@/lib/astro';
+import { useContent } from '@/state/content';
 import { useJournal } from '@/state/journal';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
@@ -68,6 +71,7 @@ function OpenText({ type, area, onArea }: { type: PersonalType; area?: LifeArea;
   const { markSeen } = usePersonalNew();
   const journal = useJournal();
   const cardText = useCardText();
+  const { card } = useContent();
   const { yearly } = usePremium();
   const [summaryError, setSummaryError] = useState<StringKey | null>(null);
   const [summaryBusy, setSummaryBusy] = useState(false);
@@ -163,6 +167,13 @@ function OpenText({ type, area, onArea }: { type: PersonalType; area?: LifeArea;
             </Panel>
           )}
           {error ? <Notice tone="error" text={t(error)} /> : null}
+          {row ? (
+            // The website offers a PDF on every personal card; same sections as the screen.
+            <PdfActions
+              title={personalPdfTitle(type, row as PersonalRows[typeof type], { t })}
+              html={() => personalPdfHtml(type, row as PersonalRows[typeof type], { lang, t, card })}
+            />
+          ) : null}
           {row && type === 'personal-summary' ? (
             <Button kind="secondary" icon="refresh" label={t('forYou.web.dashboard.personalSummary.refresh')} busy={busy} onPress={() => void generate(true)} />
           ) : null}

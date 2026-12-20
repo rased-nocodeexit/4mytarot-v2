@@ -27,11 +27,19 @@ const PLAIN: Record<string, string> = {
   horoscopes: '/horoscope/aries',
   compatibility: '/compat',
   contact: '/contact',
+  quickDraw: '/quick-draw',
+  about: '/pages/about',
+  faq: '/pages/faq',
+  whyUs: '/pages/why-us',
   premium: '/paywall',
   journal: '/journal',
   account: '/settings',
+  astroProfile: '/astro',
   combinations: '/combinations',
 };
+
+/** A public share id (96 random bits, lowercase hex; website SHARE_ID_RE). */
+export const SHARE_ID = /^[0-9a-f]{24}$/;
 
 const q = (params: Record<string, string | number | undefined>) => {
   const entries = Object.entries(params).filter(([, v]) => v !== undefined && v !== '') as [string, string | number][];
@@ -50,7 +58,7 @@ export function hrefForTarget(target: AppTarget | null | undefined): string | nu
     case 'spread':
       return typeof t.id === 'string' ? (t.id === 'newYear' ? '/new-year' : `/spread/${t.id}`) : '/draw';
     case 'horoscope':
-      return typeof t.sign === 'string' ? `/horoscope/${t.sign}${q({ period: t.period as string | undefined, year: t.year as number | undefined })}` : '/horoscope/aries';
+      return typeof t.sign === 'string' ? `/horoscope/${t.sign}${q({ period: t.period as string | undefined, year: t.year as number | undefined, area: t.area as string | undefined })}` : '/horoscope/aries';
     case 'sign':
       return typeof t.sign === 'string' ? `/sign/${t.sign}` : '/signs';
     case 'chineseSign':
@@ -63,6 +71,10 @@ export function hrefForTarget(target: AppTarget | null | undefined): string | nu
       return `/combinations${q({ group: t.group as string | undefined })}`;
     case 'legal':
       return typeof t.page === 'string' ? `/legal/${t.page}` : null;
+    case 'sharedAstro':
+      return typeof t.shareId === 'string' && SHARE_ID.test(t.shareId) ? `/shared/astro/${t.shareId}` : '/astro';
+    case 'sharedCompatibility':
+      return typeof t.shareId === 'string' && SHARE_ID.test(t.shareId) ? `/shared/compat/${t.shareId}` : '/compat/analysis';
     default:
       return PLAIN[t.screen] ?? null;
   }

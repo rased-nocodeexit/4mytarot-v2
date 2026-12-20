@@ -1,6 +1,7 @@
 import { Stack, useLocalSearchParams } from 'expo-router';
 import { useRef, useState, type ComponentRef } from 'react';
 import { Pressable, RefreshControl, ScrollView, View } from 'react-native';
+import Animated from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import type { LegalDoc, LegalPageId } from '@/api/libraryTypes';
@@ -10,6 +11,7 @@ import { LEGAL_PAGE_IDS, legalTitleKey } from '@/features/library/legal';
 import { haptics } from '@/lib/haptics';
 import { useSettings } from '@/state/settings';
 import { Icon } from '@/ui/Icon';
+import { HeaderTitleAnchor, LargeTitleProvider, useLargeTitleScroll } from '@/ui/LargeTitle';
 import { Animate, Appear } from '@/ui/motion';
 import { RemoteView } from '@/ui/RemoteView';
 import { MAX_WIDTH } from '@/ui/Screen';
@@ -29,36 +31,44 @@ export default function LegalScreen() {
   const id = (valid ? page : 'privacy') as LegalPageId;
   const state = useLegal(lang, id);
   const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  const { value: largeTitle, onScroll, setHost } = useLargeTitleScroll();
   const offsets = useRef<Record<string, number>>({});
   const title = valid ? t(legalTitleKey(id)) : '';
 
   return (
     <View style={styles.root}>
       <Stack.Screen options={{ title: state.data?.title ?? title }} />
-      <ScrollView
-        ref={scroll}
+      <Animated.ScrollView
+        ref={(node: ComponentRef<typeof ScrollView> | null) => {
+          scroll.current = node;
+          setHost(node);
+        }}
+        onScroll={onScroll}
+        scrollEventThrottle={16}
         contentContainerStyle={[styles.content, { paddingBottom: space.xxxl + insets.bottom }]}
         refreshControl={<RefreshControl refreshing={state.refreshing && state.status === 'ready'} onRefresh={state.reload} tintColor={colors.accent} colors={[colors.accent]} />}
       >
-        {!valid ? (
-          <ErrorState code="not_found" />
-        ) : (
-          <RemoteView state={state} skeleton={<SkeletonList count={4} lines={4} />}>
-            {(doc) => (
-              <Document
-                doc={doc}
-                onSectionLayout={(sid, y) => {
-                  offsets.current[sid] = y;
-                }}
-                onJump={(sid) => {
-                  haptics.select();
-                  scroll.current?.scrollTo({ y: Math.max(0, (offsets.current[sid] ?? 0) - space.md), animated: true });
-                }}
-              />
-            )}
-          </RemoteView>
-        )}
-      </ScrollView>
+        <LargeTitleProvider value={largeTitle}>
+          {!valid ? (
+            <ErrorState code="not_found" />
+          ) : (
+            <RemoteView state={state} skeleton={<SkeletonList count={4} lines={4} />}>
+              {(doc) => (
+                <Document
+                  doc={doc}
+                  onSectionLayout={(sid, y) => {
+                    offsets.current[sid] = y;
+                  }}
+                  onJump={(sid) => {
+                    haptics.select();
+                    scroll.current?.scrollTo({ y: Math.max(0, (offsets.current[sid] ?? 0) - space.md), animated: true });
+                  }}
+                />
+              )}
+            </RemoteView>
+          )}
+        </LargeTitleProvider>
+      </Animated.ScrollView>
     </View>
   );
 }
@@ -71,7 +81,9 @@ function Document({ doc, onSectionLayout, onJump }: { doc: LegalDoc; onSectionLa
   return (
     <>
       <Appear style={styles.head}>
-        <AppText variant="display">{doc.title}</AppText>
+        <HeaderTitleAnchor title={doc.title}>
+          <AppText variant="display">{doc.title}</AppText>
+        </HeaderTitleAnchor>
         {doc.asOf ? <AppText variant="caption">{doc.asOf}</AppText> : null}
         {doc.intro ? (
           <AppText muted style={styles.intro}>

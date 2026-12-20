@@ -3,7 +3,7 @@ import type { User } from '@/db/schemas/users'
 import type { Locale } from '@/routes/locales'
 import { absoluteUrl } from '@/seo/site'
 import { brandedEmail, sendMail } from '@/server/mailer'
-import { passwordLinkPath } from './linkToken'
+import { resetMailPath } from './linkToken'
 import { getResetEmailContent } from './resetEmail'
 
 const VERIFY: Record<Locale, { subject: string; heading: string; intro: string; codeHint: string; button: string; foot: string }> = {
@@ -73,7 +73,7 @@ export async function sendVerificationEmail(user: User, locale: Locale, token: s
 }
 
 export async function sendPasswordResetEmail(user: User, locale: Locale, token: string) {
-  const link = absoluteUrl(passwordLinkPath('reset', token, locale))
+  const link = absoluteUrl(resetMailPath(token, locale))
   const content = getResetEmailContent(locale, link)
   return sendMail({ type: 'password_reset', to: user.email, userId: user._id, subject: content.subject, html: content.html })
 }

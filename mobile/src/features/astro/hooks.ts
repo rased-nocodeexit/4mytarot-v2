@@ -3,8 +3,10 @@ import { useMemo } from 'react';
 import { api } from '@/api';
 import type { Horoscope, MoonMonth, Period, SignsBundle } from '@/api/astroTypes';
 import type { MoonYear, SignEssay } from '@/api/cosmosTypes';
-import { localDay } from '@/lib/daily';
+import type { LifeArea } from '@/api/personalTypes';
 import { moonAt, type Phase, type Sign } from '@/lib/astro';
+import { localDay } from '@/lib/daily';
+import { horoscopeCacheKey } from '@/lib/horoscopeView';
 import { useRemote } from '@/lib/remote';
 import { useSettings } from '@/state/settings';
 
@@ -12,15 +14,17 @@ import { yearlyHoroscope } from './publicApi';
 
 const HOUR = 60 * 60_000;
 
-/** One horoscope (kept on the device for offline reading; day texts refresh after 30 min). */
-export function useHoroscope(sign: Sign | null, period: Period, year: number | null = null) {
+/**
+ * One horoscope (kept on the device for offline reading; day texts refresh after 30 min). With
+ * `area` it is the sign's life-area horoscope of today (the website has no other period for it).
+ */
+export function useHoroscope(sign: Sign | null, period: Period, year: number | null = null, area: LifeArea | null = null) {
   const { lang } = useSettings();
-  const stamp = period === 'day' || period === 'tomorrow' ? localDay() : period === 'week' ? weekKey() : period === 'year' && year ? String(year) : '';
-  const key = sign ? `horoscope.${lang}.${sign}.${period}.${stamp}` : null;
+  const key = sign ? horoscopeCacheKey(lang, sign, period, year, area) : null;
   return useRemote<Horoscope>(
     key,
-    () => (period === 'year' && year ? yearlyHoroscope(lang, sign!, year) : api.horoscope(lang, sign!, period)),
-    period === 'year' || period === 'month' ? 6 * HOUR : 30 * 60_000,
+    () => (area ? api.horoscope(lang, sign!, 'day', area) : period === 'year' && year ? yearlyHoroscope(lang, sign!, year) : api.horoscope(lang, sign!, period)),
+    !area && (period === 'year' || period === 'month') ? 6 * HOUR : 30 * 60_000,
   );
 }
 
@@ -79,11 +83,4 @@ export function useTodayMoon(): TodayMoon {
     const m = moonAt(new Date());
     return { phase: m.phase, phaseName: null, sign: m.sign, signName: null, illumination: m.illumination, elongation: m.elongation, approximate: true };
   }, [month.data, today]);
-}
-
-/** Monday of this week (YYYY-MM-DD): the cache key of the week's text. */
-function weekKey(date = new Date()): string {
-  const d = new Date(date);
-  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
-  return localDay(d);
 }

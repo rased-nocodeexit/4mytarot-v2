@@ -1,5 +1,5 @@
 {
-  "version": "78269cfb7e230648",
+  "version": "811777b11501c487",
   "schema": 1,
   "lang": "it",
   "cards": [
@@ -4577,7 +4577,7 @@
     ],
     "draw": {
       "title": "Fai la stesa di Capodanno online",
-      "intro": "Pesca dodici carte per i dodici mesi e, se vuoi, una carta motto. Nessuna carta esce due volte. Le tue carte restano salvate in questo browser, senza registrazione.",
+      "intro": "Pesca dodici carte per i dodici mesi e, se vuoi, una carta motto. Nessuna carta esce due volte. Le tue carte restano salvate su questo dispositivo, senza registrazione.",
       "drawMonths": "Pesca le 12 carte dei mesi",
       "drawMotto": "Pesca la carta motto",
       "mottoLabel": "Motto dell’anno",

@@ -1,5 +1,5 @@
 {
-  "version": "5cf8e0590ba31f22",
+  "version": "9e2591d7a977268f",
   "schema": 1,
   "lang": "de",
   "names": [
@@ -490,7 +490,36 @@
         "answer": "yes",
         "text": "König der Münzen steht bei einer Ja/Nein-Frage für ein Ja: Die Energie der Karte unterstützt dein Vorhaben."
       }
-    ]
+    ],
+    "table": {
+      "title": "Ja-, Nein- und Vielleicht-Karten: alle 78 im Überblick",
+      "intro": "Diese Tabelle zeigt die Ja-Nein-Tendenz jeder Tarotkarte in aufrechter Lage. Tippe auf eine Karte, um ihre ausführliche Bedeutung zu lesen."
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "question": "Wie genau ist Ja-Nein-Tarot?",
+          "answer": "Ja-Nein-Tarot liefert keine Vorhersage, sondern einen Impuls. Seine Stärke liegt darin, dir eine klare Richtung zu zeigen und deine eigene Reaktion darauf sichtbar zu machen."
+        },
+        {
+          "question": "Wie oft darf ich dieselbe Frage stellen?",
+          "answer": "Am besten einmal. Wer dieselbe Frage so lange wiederholt, bis die gewünschte Antwort kommt, erfährt vor allem, was er sich wünscht – das ist auch eine Erkenntnis, aber keine neue Antwort."
+        },
+        {
+          "question": "Welche Karten bedeuten Ja?",
+          "answer": "Vor allem Karten mit öffnender Energie: Die Sonne, Der Stern, Die Welt, Das Rad des Schicksals, die Asse sowie viele Kelch- und Münz-Karten."
+        },
+        {
+          "question": "Ist Der Tod ein Nein?",
+          "answer": "Bei Ja-Nein-Fragen gilt Der Tod meist als Nein im Sinne von „so nicht weiter“: Etwas muss enden, bevor Neues beginnen kann."
+        },
+        {
+          "question": "Kostet das Ja-Nein-Tarot etwas?",
+          "answer": "Nein. Das Ja-Nein-Tarot auf 4mytarot ist kostenlos und ohne Anmeldung nutzbar."
+        }
+      ]
+    }
   },
   "love": {
     "copy": {
@@ -1373,7 +1402,36 @@
           "Materielle Sicherheit in der Beziehung ist nicht alles, aber sie gibt dir die Freiheit, dich ganz auf die Liebe zu konzentrieren."
         ]
       }
-    ]
+    ],
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "question": "Ist das Liebestarot wirklich kostenlos?",
+          "answer": "Ja. Eine Karte oder drei Karten ziehst du hier ohne Anmeldung und ohne Kosten. Kostenpflichtig sind nur ausführliche Premium-Legungen wie das Liebeskreuz mit fünf Karten."
+        },
+        {
+          "question": "Kann Tarot sagen, ob er oder sie mich liebt?",
+          "answer": "Nein. Keine Karte kennt die Gefühle eines anderen Menschen. Das Liebestarot hilft dir, deine eigenen Gefühle, Wünsche und Befürchtungen klarer zu sehen. Was die andere Person fühlt, kann nur sie dir sagen."
+        },
+        {
+          "question": "Kommt mein Ex zurück – kann Tarot das beantworten?",
+          "answer": "Nein, und eine Seite, die das verspricht, ist nicht seriös. Die Karten können dir zeigen, was du in der Beziehung gesucht hast und was du jetzt brauchst. Ob jemand zurückkommt, hängt von zwei Menschen ab und nicht von einer Karte."
+        },
+        {
+          "question": "Geht Tarot zur Liebe auch als Ja-Nein-Frage?",
+          "answer": "Ja, dafür gibt es das Ja-Nein-Tarot mit einer einzelnen Karte. Am besten eignen sich Fragen zu deinem eigenen Handeln, zum Beispiel „Soll ich das Gespräch suchen?“, und nicht Fragen über das Innenleben anderer."
+        },
+        {
+          "question": "Welche Tarotkarten stehen für Liebe?",
+          "answer": "Vor allem Die Liebenden, Zwei der Kelche, Ass der Kelche, Zehn der Kelche und Die Herrscherin. Aber jede der 78 Karten hat eine Bedeutung in der Liebe, auch schwierige wie Drei der Schwerter: Sie gehören zu Beziehungen genauso dazu."
+        },
+        {
+          "question": "Wie oft sollte ich zur selben Frage Karten ziehen?",
+          "answer": "Einmal. Wer so lange zieht, bis die erhoffte Karte kommt, erfährt nichts Neues. Besser ist es, die gezogene Karte ein paar Tage wirken zu lassen und erst bei einer veränderten Situation neu zu fragen."
+        }
+      ]
+    }
   },
   "birthCard": {
     "yearMin": 1900,
@@ -1490,7 +1548,255 @@
         "id": 21,
         "text": "Mit dieser Karte enden die Großen Arkana: Ein Kreis schließt sich. Als Persönlichkeitskarte beschreibt sie Menschen, die das Ganze im Blick haben, Dinge zu Ende bringen und sich an vielen Orten zurechtfinden. Du verbindest, was zusammengehört, und bist zufrieden, wenn etwas rund wird. Die Lernaufgabe liegt nach dem Abschluss: nicht in der Vollendung stehen bleiben, sondern den nächsten Kreis beginnen und Unfertiges aushalten. Die Seelenkarte Die Herrscherin sorgt dafür, dass dabei die Freude am Wachsen wichtiger bleibt als das fertige Ergebnis."
       }
-    ]
+    ],
+    "table": {
+      "title": "Alle Geburtskarten: Zahl, Persönlichkeitskarte, Seelenkarte",
+      "intro": "Die Tabelle zeigt, welche Karten zu welcher Zahl gehören. So kannst du dein Ergebnis von Hand nachprüfen.",
+      "head": {
+        "number": "Zahl",
+        "personality": "Persönlichkeitskarte",
+        "soul": "Seelenkarte"
+      },
+      "note": "Die 1 fehlt in der Tabelle, weil sie als erste Zahl nicht vorkommt: Für Geburtsdaten von 1900 bis 2100 liegt die Summe aus Tag, Monat und Jahr zwischen 1902 und 2143, und keine dieser Zahlen hat die Quersumme 1. Die Karte Der Magier erscheint deshalb nur als Seelenkarte zur 10 und zur 19.",
+      "rows": [
+        {
+          "number": 2,
+          "path": [
+            2
+          ],
+          "personality": 2,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 3,
+          "path": [
+            3
+          ],
+          "personality": 3,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 4,
+          "path": [
+            4
+          ],
+          "personality": 4,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 5,
+          "path": [
+            5
+          ],
+          "personality": 5,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 6,
+          "path": [
+            6
+          ],
+          "personality": 6,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 7,
+          "path": [
+            7
+          ],
+          "personality": 7,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 8,
+          "path": [
+            8
+          ],
+          "personality": 8,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 9,
+          "path": [
+            9
+          ],
+          "personality": 9,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 10,
+          "path": [
+            10,
+            1
+          ],
+          "personality": 10,
+          "middle": null,
+          "soul": 1
+        },
+        {
+          "number": 11,
+          "path": [
+            11,
+            2
+          ],
+          "personality": 11,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 12,
+          "path": [
+            12,
+            3
+          ],
+          "personality": 12,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 13,
+          "path": [
+            13,
+            4
+          ],
+          "personality": 13,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 14,
+          "path": [
+            14,
+            5
+          ],
+          "personality": 14,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 15,
+          "path": [
+            15,
+            6
+          ],
+          "personality": 15,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 16,
+          "path": [
+            16,
+            7
+          ],
+          "personality": 16,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 17,
+          "path": [
+            17,
+            8
+          ],
+          "personality": 17,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 18,
+          "path": [
+            18,
+            9
+          ],
+          "personality": 18,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 19,
+          "path": [
+            19,
+            10,
+            1
+          ],
+          "personality": 19,
+          "middle": 10,
+          "soul": 1
+        },
+        {
+          "number": 20,
+          "path": [
+            20,
+            2
+          ],
+          "personality": 20,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 21,
+          "path": [
+            21,
+            3
+          ],
+          "personality": 21,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 22,
+          "path": [
+            22,
+            4
+          ],
+          "personality": 0,
+          "middle": null,
+          "soul": 4
+        }
+      ]
+    },
+    "list": {
+      "title": "Die 22 Großen Arkana als Geburtskarte",
+      "intro": "Jede Karte beschreibt eine Anlage und eine Lernaufgabe, kein festgelegtes Schicksal. Lies den Text zu deiner Persönlichkeitskarte und den zu deiner Seelenkarte – erst zusammen ergeben sie ein Bild."
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "question": "Was ist der Unterschied zwischen Persönlichkeitskarte und Seelenkarte?",
+          "answer": "Die Persönlichkeitskarte gehört zur ersten Zahl bis 22 und beschreibt, wie du nach außen wirkst und handelst. Die Seelenkarte gehört zur einstelligen Quersumme dieser Zahl und beschreibt, was dich dabei antreibt. Zusammen heißen sie Geburtskarten oder Lebenskarten."
+        },
+        {
+          "question": "Warum habe ich nur eine Geburtskarte?",
+          "answer": "Wenn schon die erste Quersumme einstellig ist, etwa 2002 → 4, gibt es nichts mehr zu reduzieren. Persönlichkeits- und Seelenkarte sind dann dieselbe Karte, und ihr Thema zeigt sich bei dir besonders deutlich."
+        },
+        {
+          "question": "Warum habe ich drei Karten?",
+          "answer": "Das passiert nur bei der 19. Ihre Quersumme ist 10, und die Quersumme von 10 ist 1. Zur Persönlichkeitskarte Die Sonne kommen deshalb Das Rad des Schicksals als verbindende Karte und Der Magier als Seelenkarte."
+        },
+        {
+          "question": "Gibt es andere Rechenwege für die Tarot-Geburtskarte?",
+          "answer": "Ja. Manche addieren alle Ziffern des Datums einzeln, statt zuerst Tag, Monat und Jahr zusammenzuzählen. Die Seelenkarte ist bei beiden Wegen dieselbe, die Persönlichkeitskarte kann abweichen. Auch die Zählung spielt eine Rolle: Im Rider-Waite-Smith-Tarot trägt Die Kraft die 8 und Die Gerechtigkeit die 11, im Tarot de Marseille ist es umgekehrt. Diese Seite rechnet nach Arrien und Greer mit der Rider-Waite-Smith-Zählung."
+        },
+        {
+          "question": "Sagt meine Geburtskarte etwas über meine Zukunft?",
+          "answer": "Nein. Die Geburtskarte ist ein Bild, mit dem du über dich nachdenken kannst, keine Vorhersage und kein Persönlichkeitstest. Sie ersetzt keine psychologische, ärztliche oder rechtliche Beratung."
+        },
+        {
+          "question": "Was ist der Unterschied zur Tarot-Jahreskarte?",
+          "answer": "Die Geburtskarte wird mit dem Geburtsjahr berechnet und bleibt immer gleich. Die Jahreskarte wird mit dem Jahr berechnet, um das es geht, und wechselt deshalb jedes Jahr. Viele lesen die Jahreskarte vor dem Hintergrund ihrer Geburtskarten."
+        }
+      ]
+    }
   },
   "yearCard": {
     "copy": {
@@ -1598,7 +1904,55 @@
         "id": 21,
         "theme": "Ein Jahr des Abschlusses: Ein Kapitel rundet sich, und du siehst, wie weit du gekommen bist."
       }
-    ]
+    ],
+    "list": {
+      "title": "Alle 22 Jahreskarten und ihr Thema",
+      "intro": "Jede Jahreskarte setzt einen Schwerpunkt. Sie sagt nicht voraus, was passiert, sondern lädt dich ein, ein Thema bewusst durch das Jahr zu tragen.",
+      "year": "{year} können {count} der 22 Karten vorkommen. Bei jeder steht, welche Summe aus Tag und Monat deines Geburtstags zu ihr führt: Der 14. März ergibt zum Beispiel 14 + 3 = 17.",
+      "heading": "Jahreskarte {n}: {card}",
+      "sums": "{year}: Tag + Monat = {sums}",
+      "notInYear": "Kommt {year} nicht vor"
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "question": "Welche Jahreskarte habe ich {year}?",
+          "answer": "Das hängt nur von Tag und Monat deines Geburtstags ab. Zähle beides zu {year} hinzu und bilde die Quersumme, bis die Zahl höchstens 22 ist. Bei einem Geburtstag am 14. März: {steps}, also {card}. Der Rechner oben zeigt dir deine Karte mit einem Tippen."
+        },
+        {
+          "question": "Welche Jahreskarten sind {year} möglich?",
+          "answer": "{year} kommen {count} der 22 Karten vor: {cards}. Der Grund: Tag und Monat ergeben zusammen höchstens 43, die Rechnung startet also immer mit einer Zahl zwischen {min} und {max}."
+        },
+        {
+          "question": "Ist die Jahreskarte eine Vorhersage?",
+          "answer": "Nein. Die Jahreskarte beschreibt ein Thema, mit dem du dich im Jahr beschäftigen kannst. Was daraus wird, hängt von deinen Entscheidungen ab. Viele nutzen sie als Leitbild für das Jahr, ähnlich wie einen Vorsatz."
+        },
+        {
+          "question": "Warum zählt mein Geburtsjahr nicht?",
+          "answer": "Bei der Jahreskarte geht es um ein bestimmtes Kalenderjahr. Deshalb rechnest du deinen Geburtstag (Tag und Monat) mit der Jahreszahl dieses Jahres zusammen. Mit deinem Geburtsjahr berechnet man dagegen deine Lebens- oder Seelenkarte."
+        },
+        {
+          "question": "Gilt die Jahreskarte ab Neujahr oder ab meinem Geburtstag?",
+          "answer": "Beide Varianten sind verbreitet. Viele lassen die Karte am 1. Januar beginnen, andere ab dem eigenen Geburtstag. Wähle die Sichtweise, die sich für dich stimmiger anfühlt, und bleib dann dabei."
+        },
+        {
+          "question": "Kann ich die Jahreskarte für andere Personen berechnen?",
+          "answer": "Ja, du brauchst nur Tag und Monat des Geburtstags. Die Rechnung ist für alle gleich und kostenlos; wir speichern keine eingegebenen Daten."
+        }
+      ]
+    }
+  },
+  "quickDraw": {
+    "label": "Drei Tarotkarten ziehen",
+    "pick": "Tippe auf eine Karte für: {position}",
+    "faceDown": "Verdeckte Karte {n} von {total} ziehen",
+    "auto": "Alle drei Karten ziehen",
+    "resultTitle": "Deine drei Karten",
+    "meaning": "{card}: ganze Bedeutung",
+    "readingText": "Du möchtest tiefer gehen? In der persönlichen Legung wählst du ein Thema, schreibst deine Frage auf und bekommst eine ausführliche Deutung dazu.",
+    "reading": "Persönliche Legung starten",
+    "again": "Neu ziehen"
   },
   "lifePath": {
     "yearMin": 1900,
@@ -1913,7 +2267,7 @@
     "season": 2026,
     "seasonLabel": "2026/27",
     "title": "Rauhnächte 2026/27",
-    "lead": "Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht eine Tarotkarte und nimm dir die Frage dazu mit. Deine Karten bleiben in diesem Browser gespeichert, ganz ohne Anmeldung.",
+    "lead": "Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht eine Tarotkarte und nimm dir die Frage dazu mit. Deine Karten bleiben auf diesem Gerät gespeichert, ganz ohne Anmeldung.",
     "nights": [
       {
         "night": 1,
@@ -2074,6 +2428,7 @@
         "honest": "Das Ritual bringt dich dazu, deine Wünsche aufzuschreiben, und am Ende bleibt einer übrig, für den du selbst Verantwortung übernimmst. Darin liegt sein Wert. Dass verbrannte Wünsche sich von selbst erfüllen, ist eine schöne Vorstellung, aber keine belegbare Wirkung. Wünsche, die dir wirklich wichtig sind, solltest du deshalb nicht nur dem Feuer überlassen.",
         "printTitle": "Wunschzettel zum Ausdrucken",
         "printIntro": "Die Vorlage passt auf eine A4-Seite. Druck sie aus, schreib deine Wünsche in die Zeilen und schneide sie entlang der Linien auseinander.",
+        "printButton": "Vorlage drucken",
         "sheetTitle": "Meine 13 Wünsche für 2027",
         "sheetNote": "Ausschneiden, gleich falten, mischen. In jeder Rauhnacht einen Zettel ungelesen verbrennen. Den letzten liest du am Ende selbst."
       },
@@ -2089,7 +2444,7 @@
       "faq": [
         {
           "question": "Muss ich jede Nacht eine Karte ziehen?",
-          "answer": "Nein. Du kannst alle zwölf Karten an einem Abend ziehen oder eine verpasste Nacht nachholen. Die Karten bleiben in deinem Browser gespeichert, bis du sie zurücklegst."
+          "answer": "Nein. Du kannst alle zwölf Karten an einem Abend ziehen oder eine verpasste Nacht nachholen. Die Karten bleiben auf deinem Gerät gespeichert, bis du sie zurücklegst."
         },
         {
           "question": "Darf man in den Rauhnächten Wäsche waschen?",

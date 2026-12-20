@@ -133,10 +133,12 @@ Read by `app.config.ts` at build time (EAS environment variables, or a local `.e
 | `EAS_PROJECT_ID` | EAS project: push tokens, builds, OTA updates | unset: server push and updates off, local reminder only |
 | `EXPO_OWNER` | Expo account that owns the project | unset |
 | `EXPO_PUBLIC_REVENUECAT_IOS_KEY` / `EXPO_PUBLIC_REVENUECAT_ANDROID_KEY` | RevenueCat public SDK key per platform: turns in-app purchases on (paywall, "Discover Premium") | unset: purchases off, locked spreads show "coming soon" |
+| `EXPO_PUBLIC_PARTNER_AREA` | `1` shows the partner programme (area, signup, affiliate terms) in the app. Off by default: commissions on website subscriptions could count as promoting purchases outside the app (App Store 3.1.1/3.1.3, Google Play payments). The client decides | unset: partner pages open on 4mytarot.com |
 | `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` | Google sign-in: server audience (`GOOGLE_CLIENT_ID` of the website) | unset: Google hidden |
 | `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID` | Google sign-in on iOS (also gives the config plugin's URL scheme) | unset: hidden on iOS |
 | `EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID` | Google sign-in on Android (the OAuth client registered with package + SHA-1; only checked for presence) | unset: hidden on Android |
 | `EXPO_PUBLIC_GOOGLE_IOS_URL_SCHEME` | explicit `com.googleusercontent.apps.…` scheme (normally derived) | derived |
+| `APP_LINK_DOMAINS` | Universal links / Android App Links: website pages open the app (`4mytarot.com`, comma separated). Turn it on once the website serves its association files (server: `APPLE_TEAM_ID` + `APPLE_BUNDLE_ID`, `ANDROID_PACKAGE` + `ANDROID_CERT_SHA256`) | unset: off |
 | `EXPO_PUBLIC_PAYWALL_PREVIEW` | `1`: web preview only, paywall with a made-up offering (screenshots); ignored on iOS / Android | unset |
 
 Google sign-in is shown on a platform only when the web client id **and** that platform's
@@ -299,6 +301,110 @@ clients, RevenueCat keys and products (until then purchases are off and locked p
 that premium from 4mytarot.com already works in the app), store listings and screenshots.
 Native-only behaviour that the web preview cannot show (haptics, the share sheet with a picture,
 PDF sharing, notifications, Apple / Google sign-in) needs a development build on a device.
+
+## Milestone 5: polish, AI texts, links, performance
+
+- **Large titles:** a pushed screen shows its title once, large, at the top of its content; the
+  native header keeps the back button and fades its own title in only once that large title has
+  scrolled under it (`src/ui/LargeTitle.tsx`: `PageTitle` does it by itself, hero titles wrap
+  `HeaderTitleAnchor`; reduced motion switches without the fade).
+- **Long lists** (lexicon, journal, articles) are virtualized: `ScreenList` in `src/ui/Screen.tsx`.
+- **AI texts** checked end to end against the local AI stand-in (`scripts/e2e/ai-answers.mjs`):
+  reading interpretation, synthesis, astro analysis, all personal texts; key dates of the monthly
+  outlook are shown as localized dates; French text keeps ? ! : ; with the word before them.
+- **Icon set** regenerated from the brand motif (`scripts/make-icons.mjs`), store screenshots in
+  `store/screenshots/` (`docs/app/store/screenshots.md`).
+
+### Astrology parity with the website (milestone 5)
+
+| What | Where | Data |
+|---|---|---|
+| Life-area horoscopes (love, career, finance, health): an area switch above the periods; an area is today's text with this week's Moon and card, as on the website's area pages; kept offline per area and day | `/horoscope/[sign]?area=` (website links to an area page open it) | `GET /api/app/v1/horoscope/{lang}/{sign}?area=` |
+| Personal horoscope on the horoscope screen: on their own sign, premium members read their personal daily, weekly or area text first ("Personal / General"), write it when missing, refresh it; others see the public text with a premium hint | `/horoscope/[sign]` | `/api/app/v1/personal/{daily,weekly,life-area}-horoscope` |
+| Signs chosen by hand (the website's manual mode): sun, moon, rising without birth data; the astro profile marks each sign "from your birth data" or "chosen by you". Saving birth data in automatic mode lets sun and moon follow the birth data again | `/profile/birth?mode=manual`, `/astro` | signed in `PATCH /api/me/astro` `signs` (the account's overrides), signed out on the device (`settings.signs`) |
+| Zodiac wheel (sun, moon, rising lit, tap a sign) and the annual reading's energy chart (the website's card energy scores) in react-native-svg | `/astro`, `/personal/annual-reading` | `src/lib/chartLogic.ts` (tested) |
+
+Pictures are hidden from screen readers (the wrapping View carries the accessibility props, never
+the Svg) and read out as text; they size to their panel on phones and tablets.
+
+### PDFs, quick draw, tool pages, About / FAQ / Why (milestone 5)
+
+| What | Where | Data |
+|---|---|---|
+| PDF and print of every personal text (the website's PDF on each personal card): title, period, signs, the screen's sections from the same row, the cards with images, the website PDF's closing line | `/personal/[type]` (an open, written text) | `src/features/personal/pdf.ts` |
+| PDF of the astro profile's AI analysis (website astro chart PDF) | `/astro` | `src/features/astroProfile/pdf.ts` |
+| PDF of a compatibility result (free, as on the website) | `/compat/western`, `/compat/chinese`, `/compat/analysis` | `src/features/compat/pdf.ts` |
+| Rauhnächte wish sheet (preview, print, PDF; 13 lines), moon calendar month, moon year | `/rauhnaechte`, `/moon`, `/moon/year` (year tab) | `src/features/rauhnaechte/pdf.ts`, `src/features/astro/pdf.ts` |
+| Instant three-card draw (website "tarot reading online"): nine face-down cards, past / present / future turn over in place, then keywords, meaning, lexicon link, the way into the personal reading; age gate as in the other draws; offline | `/quick-draw` (entries: Draw tab "quick", Today after the card) | content bundle (spread `basic`, cards), `tools.quickDraw` |
+| Yes/no table of all 78 cards and FAQ; love FAQ; birth-card table (2–22) with the 22 texts and FAQ; year-card list of the 22 themes for the chosen year (sums, the year's own card marked) and FAQ | `/tools/{yes-no,love,birth-card,year-card}` | tools bundle (`table`, `list`, `faq`), `src/lib/tarotNumbers.ts` (`possibleYearCards`, `yearCardFacts`) |
+| About, FAQ, "Why 4mytarot" as native pages (table of contents, FAQ accordions, closing call to action) | `/pages/{about,faq,why-us}` (Settings → help, Explore → learn) | `GET /api/app/v1/pages/{lang}/{page}` |
+| Advertising notice and affiliate terms in the legal menu and Settings | `/legal/ads-disclaimer`, `/legal/affiliate-terms` | `GET /api/app/v1/legal/{lang}/{page}` |
+
+All printed documents share one frame (`src/features/share/pdfDoc.ts` on `brandDocument` in
+`share.ts`, the reading PDF's ivory paper, serif headings and gold hairline) and one pair of
+buttons (`src/features/share/PdfActions.tsx`: save as PDF through the share sheet, print).
+Every text is escaped; card images are the website's (absolute URLs), other images are refused.
+
+### Partner area (milestone 5)
+
+The website's partner portal, native. Partners (role `partner` in `/api/me`) find it in Settings
+(own group "Partner programme"); everyone else finds "Partner programme" under help, which explains
+the programme and offers the application.
+
+| Screen | Route | Data |
+|---|---|---|
+| Dashboard: pending / paid out, commission per month (12 columns), code and personal link (copy, share), redemptions, new customers, next payout, conversion mix, latest commissions; gate (pending, rejected, no code yet) and paused notice as on the website | `/partner` | `GET /api/app/v1/partner?lang=` (bearer) |
+| Referrals (masked, commissioned or not) · commissions (type and status filters, total, release dates) · credit notes (paid / open totals, PDF: Quick Look or the share sheet) | `/partner/{referrals,commissions,statements}` | same answer; PDF `GET /api/partners/statements/{id}/pdf` with the bearer (expo-file-system download into the cache, `File.preview()` / expo-sharing) |
+| Link & code: code and link, the share kit (posts and HTML embeds in the app language, copy or share), link builder (home, daily card, reading, horoscopes × six languages), programme terms | `/partner/promote` | `promote` of the same answer |
+| Profile & payout, read only (payout method masked) + "Open on 4mytarot.com" | `/partner/account` | same answer, `web.account` |
+| Application: the website's fields, checks (same order), affiliate terms (`/legal/affiliate-terms`), success and duplicate / existing-account messages | `/partner/signup` | `POST /api/app/v1/partner/register` |
+
+- Copy uses `expo-clipboard`, files `expo-file-system` (both added in milestone 5: a new
+  development / store build is needed).
+- The partner answer stays in memory for a minute (`src/features/partner/usePartnerArea.ts`) and
+  is never written to the device (earnings and customer lines), unlike the offline copies of
+  `useRemote`. A credit-note PDF is kept in the cache folder only until the next one is opened.
+- Left to the website, opened in the system browser: changing the profile or the payout method
+  (needs the password and an e-mail confirmation; the app never receives the IBAN in clear) and
+  setting the password from the approval mail (a one-time token that signs in with a cookie session).
+- No purchase links: the link builder leaves out the pricing and premium pages.
+
+## Universal links and Android App Links (milestone 5)
+
+With `APP_LINK_DOMAINS=4mytarot.com` (EAS environment) the iOS build gets `applinks:` and
+`webcredentials:` associated domains and the Android build one verified intent filter with the
+claimed pages of all six languages (`app.config.ts`, from `src/lib/webRoutes.json`).
+
+- Every incoming URL passes `src/app/+native-intent.tsx` (rules in `src/lib/incomingLinks.ts`): a claimed page opens its screen at once
+  (`src/lib/webLinks.ts`, offline too); a page below a claimed folder (a card, a sign, an article)
+  is resolved by `GET /api/app/v1/link` (old slugs and the site's 301s included), with the folder's
+  screen when offline; a page the app has no screen for opens in the system browser. The app's own
+  scheme (`fourmytarot://card/16`) and notification links are unchanged.
+- Articles open in the page's language (`/articles/<kind>/<slug>?lang=fr`); the app's language stays.
+- Shared analyses (`/de/astro-profil/<id>/`, `/de/kompatibilitaet-analyse/<id>/` in every language)
+  open their native viewers `/shared/astro/<id>` and `/shared/compat/<id>` at once (matched in the
+  app, no server round trip; the server's `/api/app/v1/link` knows them too). The data comes from
+  `GET /api/app/v1/share/{kind}/{id}`, never cached on the device; unknown or withdrawn links show
+  "Analysis not found". Sharing from the astro profile (premium analysis stored) and the East-West
+  result (saved first if needed) offers "Share link" (`POST /api/share` with the bearer, then the
+  system share sheet with the URL; "Disable link" withdraws it) next to "Share as image".
+- Password reset: the reset mail links to the website's reset page with `?token=`; the app claims
+  that page and opens `/account/reset` (new password twice, 8+ characters, then signed in via
+  `POST /api/app/v1/auth/reset`). The token goes from the URL straight into memory
+  (`src/lib/resetToken.ts`): never into a route or its params (a token arriving as a param, e.g.
+  through the app's own scheme, is removed from the params at once), storage, logs or analytics, and
+  only to that endpoint. Without the app the website's form works as before. Partner set-password
+  links stay on the website.
+- iOS opens universal links only when tapped (mail, Messages, Notes …): a link typed or pasted into
+  Safari, or tapped on a 4mytarot.com page, stays in Safari (long-press → "Open in 4mytarot" works).
+  Some mail apps open links in their own in-app browser first; the link then loads the website.
+- If `GET /api/app/v1/link` is missing (an older server: 404) or unreachable, any page below a
+  claimed folder opens the folder's own screen (`src/lib/incomingLinks.ts`, tested).
+- The table comes from the website (`npm run app:web-routes` in the repository root; a website
+  test fails when the copy is stale). Server side: docs/app/API.md "Universal links".
+- To check on a device: iOS Notes / Messages with a link (long-press shows "Open in 4mytarot");
+  Android `adb shell pm get-app-links com.fourmytarot.app` (state `verified`) and
+  `adb shell am start -a android.intent.action.VIEW -d https://4mytarot.com/de/lexikon/`.
 
 ## Later
 

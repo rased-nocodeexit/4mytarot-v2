@@ -1,5 +1,5 @@
 import { api } from '@/api';
-import type { ArticleKind, LegalPageId } from '@/api/libraryTypes';
+import type { AppPageId, ArticleKind, LegalPageId } from '@/api/libraryTypes';
 import type { Lang } from '@/content/types';
 import { useRemote } from '@/lib/remote';
 
@@ -12,6 +12,8 @@ export const useArticle = (lang: Lang, kind: ArticleKind, slug: string) =>
   useRemote(slug ? `article.${lang}.${kind}.${slug}` : null, () => api.article(lang, kind, slug), 6 * HOUR);
 
 export const useLegal = (lang: Lang, page: LegalPageId) => useRemote(`legal.${lang}.${page}`, () => api.legal(lang, page), 24 * HOUR);
+
+export const usePage = (lang: Lang, page: AppPageId) => useRemote(`page.${lang}.${page}`, () => api.page(lang, page), 24 * HOUR);
 
 export const useCombinations = (lang: Lang) => useRemote(`combinations.${lang}`, () => api.combinations(lang), 24 * HOUR);
 

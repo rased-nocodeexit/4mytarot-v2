@@ -4,6 +4,7 @@ import { useMemo } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 
 import type { Article, ArticleKind } from '@/api/libraryTypes';
+import { isLang, type Lang } from '@/content/types';
 import { Blocks } from '@/features/blocks/Blocks';
 import { otherAreas } from '@/features/library/articles';
 import { articleHref, useArticleMeta, useCardKey } from '@/features/library/ArticleTile';
@@ -17,6 +18,7 @@ import { Badge } from '@/ui/Badge';
 import { Button, IconButton } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
 import { Icon } from '@/ui/Icon';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { RemoteView } from '@/ui/RemoteView';
@@ -32,8 +34,12 @@ const KINDS: readonly ArticleKind[] = ['guide', 'card', 'blog'];
 
 /** The native article reader: hero, long-form text, the page's modules, FAQ, related cards, CTA. */
 export default function ArticleScreen() {
-  const { kind, slug } = useLocalSearchParams<{ kind: string; slug: string }>();
-  const { lang, t } = useSettings();
+  const params = useLocalSearchParams<{ kind: string; slug: string; lang?: string }>();
+  const { kind, slug } = params;
+  const settings = useSettings();
+  const { t } = settings;
+  // Articles exist per language: a website link to another language's article opens it in that one.
+  const lang = isLang(params.lang) ? params.lang : settings.lang;
   const valid = KINDS.includes(kind as ArticleKind);
   const state = useArticle(lang, (valid ? kind : 'guide') as ArticleKind, valid ? decodeURIComponent(slug ?? '') : '');
   const title = state.data?.title ?? '';
@@ -57,7 +63,7 @@ export default function ArticleScreen() {
         <ErrorState code="not_found" />
       ) : (
         <RemoteView state={state} skeleton={<ReaderSkeleton />}>
-          {(article) => <Reader article={article} />}
+          {(article) => <Reader article={article} lang={lang} />}
         </RemoteView>
       )}
     </Screen>
@@ -77,8 +83,8 @@ function ReaderSkeleton() {
   );
 }
 
-function Reader({ article }: { article: Article }) {
-  const { lang, t } = useSettings();
+function Reader({ article, lang }: { article: Article; lang: Lang }) {
+  const { t } = useSettings();
   const styles = useStyles();
   const list = useArticles(lang);
   const labels = list.data?.labels;
@@ -95,7 +101,9 @@ function Reader({ article }: { article: Article }) {
     <>
       <Appear style={styles.hero}>
         {meta ? <AppText variant="eyebrow">{meta}</AppText> : null}
-        <AppText variant="display">{article.title}</AppText>
+        <HeaderTitleAnchor title={article.title}>
+          <AppText variant="display">{article.title}</AppText>
+        </HeaderTitleAnchor>
         {article.summary ? (
           <AppText muted style={styles.lead}>
             {article.summary}

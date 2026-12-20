@@ -125,7 +125,7 @@ function Slot({ slot, card }: { slot: BoardSlot; card: BoardCard | null }) {
   return (
     <View style={[styles.place, frame]}>
       {card.onPress ? (
-        <Pressable accessibilityRole="button" accessibilityLabel={card.revealedLabel} onPress={card.onPress}>
+        <Pressable accessibilityRole="button" accessibilityLabel={card.revealedLabel} onPress={card.onPress} style={({ pressed }) => pressed && { opacity: 0.8, transform: [{ scale: 0.97 }] }}>
           {image}
         </Pressable>
       ) : (

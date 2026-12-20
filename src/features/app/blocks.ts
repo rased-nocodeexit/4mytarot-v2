@@ -21,13 +21,16 @@ export type AppTarget =
   | { screen: 'lexicon'; cardId: number }
   | { screen: 'article'; kind: 'guide' | 'card' | 'blog'; slug: string }
   | { screen: 'spread'; id: string }
-  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number }
+  | { screen: 'horoscope'; sign: string; period: 'day' | 'tomorrow' | 'week' | 'month' | 'year'; year?: number; area?: 'love' | 'career' | 'finance' | 'health' }
   | { screen: 'sign'; sign: string }
   | { screen: 'chineseSign'; sign: string }
   | { screen: 'moon'; year?: number; month?: number }
   | { screen: 'retrogrades'; year?: number }
   | { screen: 'combinations'; group?: string }
   | { screen: 'legal'; page: string }
+  /** A shared analysis (public links /<lang>/astro-profil/<id>/ and /<lang>/kompatibilitaet-analyse/<id>/). */
+  | { screen: 'sharedAstro'; shareId: string }
+  | { screen: 'sharedCompatibility'; shareId: string }
   | { screen: string }
 
 export interface AppLink {
@@ -56,8 +59,8 @@ export interface LinkContext {
 const SCREEN_ROUTES: Record<string, string> = {
   reading: 'reading',
   firstCard: 'reading',
-  tarotOnline: 'reading',
-  tarotFree: 'reading',
+  tarotOnline: 'quickDraw',
+  tarotFree: 'quickDraw',
   dailyCard: 'dailyCard',
   yesNo: 'yesNo',
   loveTarot: 'loveTarot',
@@ -66,6 +69,8 @@ const SCREEN_ROUTES: Record<string, string> = {
   lifePathNumber: 'lifePath',
   rauhnaechte: 'rauhnaechte',
   lexicon: 'lexicon',
+  gallery: 'lexicon',
+  tarotGroup: 'lexicon',
   tarotSpreads: 'spreads',
   guide: 'articles',
   guideCards: 'articles',
@@ -87,12 +92,15 @@ const SCREEN_ROUTES: Record<string, string> = {
   zodiacComparison: 'compatibility',
   chineseZodiacComparison: 'compatibility',
   contact: 'contact',
+  about: 'about',
+  faq: 'faq',
+  whyUs: 'whyUs',
   prices: 'premium',
   premium: 'premium',
   myReadings: 'journal',
   dashboard: 'account',
   profile: 'account',
-  astroProfile: 'account',
+  astroProfile: 'astroProfile',
 }
 
 const LEGAL_ROUTES: Record<string, string> = {
@@ -102,6 +110,7 @@ const LEGAL_ROUTES: Record<string, string> = {
   disclaimer: 'disclaimer',
   adsDisclaimer: 'ads-disclaimer',
   affiliateTerms: 'affiliate-terms',
+  accountDeletion: 'delete-account',
 }
 
 /** The app screen of a website route, or null when the app has none. */
@@ -131,6 +140,8 @@ export function appTarget(route: Route, ctx: LinkContext = {}): AppTarget | null
       return { screen: 'horoscope', sign: route.sign, period: 'month' }
     case 'yearlyHoroscopeSign':
       return { screen: 'horoscope', sign: route.sign, period: 'year', year: route.year }
+    case 'lifeAreaHoroscope':
+      return { screen: 'horoscope', sign: route.sign, period: 'day', area: route.area }
     case 'chineseSign':
       return { screen: 'chineseSign', sign: route.sign }
     case 'moonCalendarMonth':
@@ -141,6 +152,10 @@ export function appTarget(route: Route, ctx: LinkContext = {}): AppTarget | null
       return { screen: 'retrogrades', year: route.year }
     case 'guideCombinationsGroup':
       return { screen: 'combinations', group: route.group }
+    case 'sharedAstroChart':
+      return { screen: 'sharedAstro', shareId: route.shareId }
+    case 'sharedCompatibility':
+      return { screen: 'sharedCompatibility', shareId: route.shareId }
     default: {
       if (LEGAL_ROUTES[route.key]) return { screen: 'legal', page: LEGAL_ROUTES[route.key] }
       const screen = SCREEN_ROUTES[route.key]

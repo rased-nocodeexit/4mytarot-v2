@@ -3,6 +3,8 @@ import { useState } from 'react';
 import { View } from 'react-native';
 
 import { useTools } from '@/content/tools';
+import { Faq } from '@/features/lifePath/Faq';
+import { YesNoTable } from '@/features/tools/PageExtras';
 import { ToolCard } from '@/features/tools/ToolCard';
 import { haptics } from '@/lib/haptics';
 import { drawUpright } from '@/lib/tools';
@@ -106,6 +108,8 @@ export default function YesNoScreen() {
         <AppText variant="eyebrow">{yn.copy.limitsTitle}</AppText>
         <AppText variant="small">{yn.copy.limitsText}</AppText>
       </Panel>
+      <YesNoTable tools={tools} />
+      {yn.faq ? <Faq title={yn.faq.title} items={yn.faq.items} /> : null}
     </Screen>
   );
 }

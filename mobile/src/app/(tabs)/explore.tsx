@@ -15,7 +15,8 @@ import { useSettings } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { Icon } from '@/ui/Icon';
 import { Appear } from '@/ui/motion';
-import { NavRow } from '@/ui/NavRow';
+import { APP_PAGE_IDS, PAGE_ICONS, pageTitleKey } from '@/features/library/pages';
+import { NavRow, RowGroup } from '@/ui/NavRow';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
 import { SectionHeader } from '@/ui/SectionHeader';
@@ -299,6 +300,12 @@ export default function Explore() {
             />,
           ]}
         </TileGrid>
+        {/* About 4mytarot, the FAQ and "Why 4mytarot", as on the website. */}
+        <RowGroup>
+          {APP_PAGE_IDS.map((page) => (
+            <NavRow key={page} grouped icon={PAGE_ICONS[page]} title={t(pageTitleKey(page))} onPress={() => go(`/pages/${page}`)} />
+          ))}
+        </RowGroup>
         {status !== 'signedIn' ? (
           <NavRow icon="mail-outline" title={t('cosmos.rows.newsletter')} text={t('cosmos.rows.newsletterText')} onPress={() => go('/newsletter')} />
         ) : null}

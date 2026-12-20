@@ -1,7 +1,7 @@
 import { ApiError } from '@/api/client';
 import type { Entitlements } from '@/api/types';
 import { astroSharePayload, DYNAMIC_SCORE, elementDistribution, profileSigns, sortedElements, sunMoonDynamic } from '@/features/astroProfile/calc';
-import { dominantSuit, HUB_ITEMS, hubItem, itemAccess, newTypes, personalErrorKey, PREVIEW_SECTIONS, previewText, seenTypeFor, topCards } from '@/features/personal/hub';
+import { dominantSuit, HUB_ITEMS, hubItem, itemAccess, keyDateLabel, newTypes, personalErrorKey, PREVIEW_SECTIONS, previewText, seenTypeFor, topCards } from '@/features/personal/hub';
 import { buildSummaryData, hasSummaryInput } from '@/features/personal/summary';
 import { premiumState, unlockPath } from '@/features/premium/access';
 import { STRINGS } from '@/i18n/strings';
@@ -160,5 +160,18 @@ describe('astro profile', () => {
     const p = astroSharePayload({ title: 'Mein Astro-Profil', line: 'Sonne in Widder, Mond in Fische', rising: 'Aszendent Waage', url: 'https://4mytarot.com/de/astro-profil/' });
     expect(p.message).toBe('Mein Astro-Profil: Sonne in Widder, Mond in Fische, Aszendent Waage\nhttps://4mytarot.com/de/astro-profil/');
     expect(p.url).toBe('https://4mytarot.com/de/astro-profil/');
+  });
+});
+
+describe('monthly outlook key dates', () => {
+  it('writes the model\'s German day label as a localized date of the outlook month', () => {
+    expect(keyDateLabel('5. Dezember', '2026-12-01', 'fr')).toBe('5 décembre');
+    expect(keyDateLabel('21. Januar', '2027-01-01', 'en')).toBe('January 21');
+    expect(keyDateLabel('13. Dezember', '2026-12-01', 'de')).toBe('13. Dezember');
+  });
+  it('keeps anything it cannot read', () => {
+    expect(keyDateLabel('Mitte des Monats', '2026-12-01', 'fr')).toBe('Mitte des Monats');
+    expect(keyDateLabel('31. Februar', '2027-02-01', 'it')).toBe('31. Februar');
+    expect(keyDateLabel('5. Dezember', null, 'tr')).toBe('5. Dezember');
   });
 });

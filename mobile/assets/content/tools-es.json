@@ -1,5 +1,5 @@
 {
-  "version": "d4f05973ad3e1e07",
+  "version": "3455aa971ea5cfb0",
   "schema": 1,
   "lang": "es",
   "names": [
@@ -490,7 +490,28 @@
         "answer": "yes",
         "text": "En una pregunta de sí o no, Rey de Oros significa sí: la energía de la carta apoya tu propósito."
       }
-    ]
+    ],
+    "table": {
+      "title": "Cartas de sí, no y quizás: las 78 de un vistazo",
+      "intro": "La tabla muestra la tendencia de cada carta al derecho. Toca una carta para ver su significado completo."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "question": "¿Qué cartas significan sí?",
+          "answer": "Sobre todo las de energía abierta: El Sol, La Estrella, El Mundo, la Rueda de la Fortuna, los Ases y muchas cartas de Copas y Oros."
+        },
+        {
+          "question": "¿Cuántas veces puedo hacer la misma pregunta?",
+          "answer": "Lo ideal es una vez. Repetirla hasta obtener la respuesta deseada muestra sobre todo lo que deseas."
+        },
+        {
+          "question": "¿Es gratis?",
+          "answer": "Sí, el tarot sí o no de 4mytarot es gratis y sin registro."
+        }
+      ]
+    }
   },
   "love": {
     "copy": {
@@ -1373,7 +1394,36 @@
           "El amor maduro y comprometido que ofreces es de los más valiosos. No lo subestimes."
         ]
       }
-    ]
+    ],
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "question": "¿El tarot del amor es gratis de verdad?",
+          "answer": "Sí. Aquí sacas una carta o tres sin registrarte y sin pagar. Solo son de pago las tiradas premium más detalladas, como la Cruz del Amor de cinco cartas."
+        },
+        {
+          "question": "¿Puede el tarot decirme si me quiere?",
+          "answer": "No. Ninguna carta conoce los sentimientos de otra persona. El tarot del amor te ayuda a ver con más claridad lo que tú sientes, deseas y temes. Lo que siente la otra persona solo puede decírtelo ella."
+        },
+        {
+          "question": "¿Volverá mi ex? ¿Puede responderlo el tarot?",
+          "answer": "No, y una página que lo promete no es seria. Las cartas pueden mostrarte qué buscabas en esa relación y qué necesitas ahora. Que alguien vuelva depende de dos personas, no de una carta."
+        },
+        {
+          "question": "¿Puedo hacer una pregunta de sí o no sobre el amor?",
+          "answer": "Sí, para eso está el tarot sí o no con una sola carta. Funciona mejor con preguntas sobre lo que tú haces, como «¿Debería buscar esa conversación?», y no con preguntas sobre lo que pasa dentro de otra persona."
+        },
+        {
+          "question": "¿Qué cartas del tarot representan el amor?",
+          "answer": "Sobre todo Los Enamorados, el Dos de Copas, el As de Copas, el Diez de Copas y La Emperatriz. Pero las 78 cartas tienen un significado en el amor, también las difíciles como el Tres de Espadas: forman parte de las relaciones."
+        },
+        {
+          "question": "¿Cuántas veces conviene sacar cartas para la misma pregunta?",
+          "answer": "Una. Quien saca hasta que aparece la carta deseada no aprende nada nuevo. Es mejor dejar reposar la carta unos días y volver a preguntar solo cuando la situación haya cambiado."
+        }
+      ]
+    }
   },
   "birthCard": {
     "yearMin": 1900,
@@ -1490,7 +1540,255 @@
         "id": 21,
         "text": "Con esta carta terminan los Arcanos Mayores: se cierra un círculo. Como carta de personalidad describe a personas que tienen presente el conjunto, llevan las cosas hasta el final y se mueven con soltura en muchos ambientes. Unes lo que va junto y quedas en paz cuando algo sale redondo. Lo que toca aprender viene después del cierre: no quedarte en lo acabado, sino empezar el círculo siguiente y tolerar lo que está a medias. La carta del alma La Emperatriz se encarga de que el gusto por crecer pese más que el resultado terminado."
       }
-    ]
+    ],
+    "table": {
+      "title": "Todas las cartas de nacimiento: número, personalidad y alma",
+      "intro": "La tabla muestra qué cartas corresponden a cada número, para que puedas comprobar tu resultado a mano.",
+      "head": {
+        "number": "Número",
+        "personality": "Carta de personalidad",
+        "soul": "Carta del alma"
+      },
+      "note": "El 1 no aparece en la tabla porque nunca sale como primer número. Para fechas de nacimiento entre 1900 y 2100, la suma de día, mes y año está entre 1902 y 2143, y las cifras de ninguno de esos números suman 1. Por eso la carta El Mago solo aparece como carta del alma del 10 y del 19.",
+      "rows": [
+        {
+          "number": 2,
+          "path": [
+            2
+          ],
+          "personality": 2,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 3,
+          "path": [
+            3
+          ],
+          "personality": 3,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 4,
+          "path": [
+            4
+          ],
+          "personality": 4,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 5,
+          "path": [
+            5
+          ],
+          "personality": 5,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 6,
+          "path": [
+            6
+          ],
+          "personality": 6,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 7,
+          "path": [
+            7
+          ],
+          "personality": 7,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 8,
+          "path": [
+            8
+          ],
+          "personality": 8,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 9,
+          "path": [
+            9
+          ],
+          "personality": 9,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 10,
+          "path": [
+            10,
+            1
+          ],
+          "personality": 10,
+          "middle": null,
+          "soul": 1
+        },
+        {
+          "number": 11,
+          "path": [
+            11,
+            2
+          ],
+          "personality": 11,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 12,
+          "path": [
+            12,
+            3
+          ],
+          "personality": 12,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 13,
+          "path": [
+            13,
+            4
+          ],
+          "personality": 13,
+          "middle": null,
+          "soul": 4
+        },
+        {
+          "number": 14,
+          "path": [
+            14,
+            5
+          ],
+          "personality": 14,
+          "middle": null,
+          "soul": 5
+        },
+        {
+          "number": 15,
+          "path": [
+            15,
+            6
+          ],
+          "personality": 15,
+          "middle": null,
+          "soul": 6
+        },
+        {
+          "number": 16,
+          "path": [
+            16,
+            7
+          ],
+          "personality": 16,
+          "middle": null,
+          "soul": 7
+        },
+        {
+          "number": 17,
+          "path": [
+            17,
+            8
+          ],
+          "personality": 17,
+          "middle": null,
+          "soul": 8
+        },
+        {
+          "number": 18,
+          "path": [
+            18,
+            9
+          ],
+          "personality": 18,
+          "middle": null,
+          "soul": 9
+        },
+        {
+          "number": 19,
+          "path": [
+            19,
+            10,
+            1
+          ],
+          "personality": 19,
+          "middle": 10,
+          "soul": 1
+        },
+        {
+          "number": 20,
+          "path": [
+            20,
+            2
+          ],
+          "personality": 20,
+          "middle": null,
+          "soul": 2
+        },
+        {
+          "number": 21,
+          "path": [
+            21,
+            3
+          ],
+          "personality": 21,
+          "middle": null,
+          "soul": 3
+        },
+        {
+          "number": 22,
+          "path": [
+            22,
+            4
+          ],
+          "personality": 0,
+          "middle": null,
+          "soul": 4
+        }
+      ]
+    },
+    "list": {
+      "title": "Los 22 Arcanos Mayores como carta de nacimiento",
+      "intro": "Cada carta describe una disposición y algo por aprender, no un destino fijado. Lee el texto de tu carta de personalidad y el de tu carta del alma: la imagen solo se forma al juntarlas."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "question": "¿Qué diferencia hay entre la carta de personalidad y la carta del alma?",
+          "answer": "La carta de personalidad corresponde al primer número hasta 22 y describe cómo te muestras y actúas. La carta del alma corresponde a la cifra única que sale de ese número y describe lo que te mueve al hacerlo. Juntas se llaman cartas de nacimiento o cartas de vida."
+        },
+        {
+          "question": "¿Por qué solo tengo una carta de nacimiento?",
+          "answer": "Cuando la primera suma de cifras ya tiene una sola cifra, por ejemplo 2002 → 4, no queda nada que reducir. Tu carta de personalidad y tu carta del alma son entonces la misma, y su tema se nota en ti con especial claridad."
+        },
+        {
+          "question": "¿Por qué tengo tres cartas?",
+          "answer": "Solo pasa con el 19. Sus cifras suman 10 y las del 10 suman 1. Por eso a la carta de personalidad El Sol se añaden La Rueda de la Fortuna como carta de enlace y El Mago como carta del alma."
+        },
+        {
+          "question": "¿Hay otras formas de calcular la carta de nacimiento del tarot?",
+          "answer": "Sí. Hay quien suma una a una todas las cifras de la fecha en vez de sumar primero día, mes y año. La carta del alma es la misma con los dos métodos; la de personalidad puede variar. También influye la numeración: en el tarot Rider-Waite-Smith La Fuerza es el 8 y La Justicia el 11, y en el Tarot de Marsella es al revés. Esta página sigue a Arrien y Greer con la numeración Rider-Waite-Smith."
+        },
+        {
+          "question": "¿Mi carta de nacimiento dice algo sobre mi futuro?",
+          "answer": "No. La carta de nacimiento es una imagen para pensar sobre ti, no una predicción ni un test de personalidad. No sustituye el consejo psicológico, médico o legal."
+        },
+        {
+          "question": "¿En qué se diferencia de la carta del año?",
+          "answer": "La carta de nacimiento se calcula con el año en que naciste y no cambia nunca. La carta del año se calcula con el año del que se trate y por eso cambia cada año. Mucha gente lee su carta del año con sus cartas de nacimiento como fondo."
+        }
+      ]
+    }
   },
   "yearCard": {
     "copy": {
@@ -1598,7 +1896,55 @@
         "id": 21,
         "theme": "Un año de cierre: un capítulo se completa y ves todo el camino que has recorrido."
       }
-    ]
+    ],
+    "list": {
+      "title": "Las 22 cartas del año y su tema",
+      "intro": "Cada carta del año marca un enfoque. No predice lo que va a pasar: te invita a llevar un tema de forma consciente a lo largo del año.",
+      "year": "En {year} pueden salir {count} de las 22 cartas. En cada una ves qué suma del día y el mes de tu cumpleaños lleva a ella: el 14 de marzo, por ejemplo, da 14 + 3 = 17.",
+      "heading": "Carta del año {n}: {card}",
+      "sums": "{year}: día + mes = {sums}",
+      "notInYear": "No sale en {year}"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "question": "¿Cuál es mi carta del año {year}?",
+          "answer": "Depende solo del día y el mes de tu cumpleaños. Suma los dos a {year} y después suma las cifras hasta que el número sea 22 o menos. Para un cumpleaños el 14 de marzo: {steps}, es decir, {card}. La calculadora de arriba te muestra tu carta con un toque."
+        },
+        {
+          "question": "¿Qué cartas del año son posibles en {year}?",
+          "answer": "En {year} pueden salir {count} de las 22 cartas: {cards}. El motivo: el día y el mes suman como máximo 43, así que el cálculo empieza siempre con un número entre {min} y {max}."
+        },
+        {
+          "question": "¿La carta del año es una predicción?",
+          "answer": "No. La carta del año describe un tema con el que puedes trabajar durante el año. Lo que salga de ello depende de tus decisiones. Mucha gente la usa como hilo conductor del año, parecido a un propósito de Año Nuevo."
+        },
+        {
+          "question": "¿Por qué no cuenta mi año de nacimiento?",
+          "answer": "La carta del año se refiere a un año concreto del calendario; por eso sumas tu cumpleaños (día y mes) al número de ese año. Con tu año de nacimiento se calcula otra carta: tu carta de nacimiento, también llamada carta de vida."
+        },
+        {
+          "question": "¿La carta del año empieza el 1 de enero o en mi cumpleaños?",
+          "answer": "Las dos opciones son habituales. Mucha gente cuenta la carta desde el 1 de enero; otras personas, desde su cumpleaños. Elige la que te resulte más coherente y mantenla."
+        },
+        {
+          "question": "¿Puedo calcular la carta del año de otra persona?",
+          "answer": "Sí, solo necesitas el día y el mes de su cumpleaños. El cálculo es igual para todo el mundo y gratuito; no guardamos ningún dato que introduzcas."
+        }
+      ]
+    }
+  },
+  "quickDraw": {
+    "label": "Sacar tres cartas del tarot",
+    "pick": "Toca una carta para: {position}",
+    "faceDown": "Sacar la carta boca abajo {n} de {total}",
+    "auto": "Sacar las tres cartas",
+    "resultTitle": "Tus tres cartas",
+    "meaning": "{card}: significado completo",
+    "readingText": "¿Quieres profundizar? En la lectura personal eliges un tema, escribes tu pregunta y recibes una interpretación detallada.",
+    "reading": "Empezar mi lectura personal",
+    "again": "Sacar de nuevo"
   },
   "lifePath": {
     "yearMin": 1900,

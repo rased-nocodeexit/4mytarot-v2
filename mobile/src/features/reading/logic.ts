@@ -4,7 +4,8 @@
  * of the spread board, and the share text of a reading.
  */
 import type { LockedSection, ReadingResult } from '@/api/readingTypes';
-import type { SpreadDiagram } from '@/content/types';
+import type { Lang, SpreadDiagram } from '@/content/types';
+import { quoteText } from '@/i18n/quotes';
 
 // ---------------------------------------------------------------------------------------------
 // Result sections
@@ -131,10 +132,10 @@ export function boardWidth(windowWidth: number, tablet: boolean, max = 640): num
 // Sharing
 
 /** The line shared with a reading: spread, question in quotes and the card names. */
-export function readingShareLine(input: { spread: string; question?: string | null; cards: readonly string[] }): string {
+export function readingShareLine(lang: Lang, input: { spread: string; question?: string | null; cards: readonly string[] }): string {
   const parts = [input.spread];
   const q = input.question?.trim();
-  if (q) parts.push(`„${q}“`);
+  if (q) parts.push(quoteText(lang, q));
   if (input.cards.length) parts.push(input.cards.join(' · '));
   return parts.join('\n');
 }

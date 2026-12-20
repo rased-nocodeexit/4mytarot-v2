@@ -6,6 +6,8 @@ import type { FullMoonEvent, MoonYear } from '@/api/cosmosTypes';
 import { useMoonYear } from '@/features/astro/hooks';
 import { MoonDisc } from '@/features/astro/MoonDisc';
 import { NextFullMoon } from '@/features/astro/NextFullMoon';
+import { moonYearPdfHtml } from '@/features/astro/pdf';
+import { PdfActions } from '@/features/share/PdfActions';
 import { haptics } from '@/lib/haptics';
 import { dayDate, MOON_YEAR_MAX, MOON_YEAR_MIN, retrogradesNow, zurichDate, zurichTime } from '@/lib/cosmos';
 import { useSettings } from '@/state/settings';
@@ -286,6 +288,7 @@ function YearTab({ data }: { data: MoonYear }) {
         <AppText variant="bodyStrong">{c.methodTitle}</AppText>
         <AppText variant="small">{c.methodText}</AppText>
       </Panel>
+      <PdfActions title={`${c.title} ${data.year}`} html={() => moonYearPdfHtml(data, { lang, t })} />
       <AppText variant="caption">{data.copy.timeNote}</AppText>
     </>
   );

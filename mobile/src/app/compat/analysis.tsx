@@ -7,8 +7,11 @@ import type { CompatAnalysis, CompatAnalysisPerson } from '@/api/compatTypes';
 import { useBundleText, useCompatBundle } from '@/features/compat/hooks';
 import { emptyPerson, personFrom, PersonFields, type PersonDraft } from '@/features/compat/PersonFields';
 import { ScoreBars, ScoreHeadline } from '@/features/compat/ScoreBlock';
+import { compatPdfHtml } from '@/features/compat/pdf';
 import { CompatShareCard } from '@/features/compat/ShareCard';
 import { Locked } from '@/features/premium/Locked';
+import { PdfActions } from '@/features/share/PdfActions';
+import { ShareActions, useShareLink } from '@/features/share/ShareActions';
 import { useShareImage } from '@/features/share/ShareFrame';
 import { siteUrl } from '@/i18n/links';
 import { isSign, SIGN_GLYPHS } from '@/lib/astro';
@@ -50,6 +53,7 @@ export default function CompatAnalysisScreen() {
   const bundle = useCompatBundle();
   const bt = useBundleText(bundle.data);
   const share = useShareImage();
+  const links = useShareLink();
 
   const [p1, setP1] = useState<PersonDraft>(() =>
     params.p1d ? personFrom(params.p1n, params.p1d, params.p1t) : personFrom(user?.displayName ?? '', birth.date, birth.time),
@@ -60,6 +64,8 @@ export default function CompatAnalysisScreen() {
   const [failure, setFailure] = useState<ApiErrorCode | null>(null);
   const [result, setResult] = useState<CompatAnalysis | null>(null);
   const [saveState, setSaveState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  // Id of the saved analysis: the public link is made from it (website EastWestQuiz savedId).
+  const [savedId, setSavedId] = useState<string | null>(null);
 
   const calculate = async (first = p1, second = p2) => {
     const d1 = isoFromParts(first.day, first.month, first.year);
@@ -82,6 +88,7 @@ export default function CompatAnalysisScreen() {
       });
       haptics.success();
       setSaveState('idle');
+      setSavedId(null);
       setResult(res);
     } catch (e) {
       haptics.error();
@@ -101,16 +108,21 @@ export default function CompatAnalysisScreen() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [params.auto]);
 
-  const save = async () => {
-    if (!result) return;
+  /** Saves the result to the account; the id, or null when saving failed. */
+  const save = async (): Promise<string | null> => {
+    if (!result) return null;
+    if (savedId) return savedId;
     setSaveState('saving');
     try {
-      await api.compatSave(result.save);
+      const { id } = await api.compatSave(result.save);
       haptics.success();
+      setSavedId(id);
       setSaveState('saved');
+      return id;
     } catch {
       haptics.error();
       setSaveState('error');
+      return null;
     }
   };
 
@@ -124,6 +136,49 @@ export default function CompatAnalysisScreen() {
   };
   const url = siteUrl(lang, 'combinedCompatibility');
   const personName = (p: CompatAnalysisPerson, fallback: string) => p.name || fallback;
+  const payloadFor = (r: CompatAnalysis, shareUrl: string) =>
+    compatSharePayload({
+      title,
+      first: personName(r.person1, bt('combinedCompatibility.person1')),
+      second: personName(r.person2, bt('combinedCompatibility.person2')),
+      score: r.combinedScore,
+      url: shareUrl,
+    });
+
+  /** The analysis as a PDF (the website's East-West PDF): people, the three layers, the combined score, the premium synthesis. */
+  const pdfHtml = (r: CompatAnalysis) => {
+    const sub = (scores: Record<string, number>, keys: readonly string[], prefix: string) =>
+      keys.filter((k) => typeof scores[k] === 'number').map((k) => ({ label: bt(`${prefix}.${k}`), value: scores[k] }));
+    const person = (p: CompatAnalysisPerson, fallback: string) =>
+      `${personName(p, fallback)}: ☉ ${p.sun.name} · ☽ ${p.moon ? `${p.moon.name}${p.moon.exact ? '' : ' ~'}` : '–'} · ${p.chinese.name}`;
+    return compatPdfHtml({
+      lang,
+      t,
+      title,
+      subtitle: t('extras.pdf.compatTitle'),
+      people: [person(r.person1, bt('combinedCompatibility.person1')), person(r.person2, bt('combinedCompatibility.person2'))],
+      overall: { label: bt('combinedCompatibility.overallScore'), value: r.combinedScore, dynamics: r.western.dynamicsLabel },
+      scores: [
+        { label: bt('combinedCompatibility.westernComparison'), items: [{ label: bt('zodiacComparison.overallCompatibility'), value: r.western.scores.overall ?? 0 }, ...sub(r.western.scores, ['love', 'communication', 'trust', 'values'], 'zodiac.compatibility.score')] },
+        ...(r.moon ? [{ label: bt('combinedCompatibility.moonSigns'), items: [{ label: bt('moonCompatibility.overallScore'), value: r.moon.scores.overall ?? 0 }] }] : []),
+        {
+          label: bt('combinedCompatibility.chineseComparison'),
+          items: [{ label: bt('chineseComparison.overallCompatibility'), value: r.chinese.scores.overall ?? 0 }, ...sub(r.chinese.scores, ['love', 'friendship', 'business', 'communication'], 'chineseZodiac.compatibility.score')],
+        },
+      ],
+      texts: [
+        { label: bt('combinedCompatibility.moonSigns'), text: r.moon ? r.moon.dynamicsLabel : bt('moonCompatibility.needBothMoons') },
+        { label: bt('combinedCompatibility.chineseComparison'), text: [r.chinese.dynamicsLabel, r.chinese.trineGroup ? bt('combinedCompatibility.trineBonus') : ''].filter(Boolean).join(' · ') },
+        ...(r.insights
+          ? [
+              { label: r.insights.title, text: r.insights.synthesis },
+              { label: r.insights.strengthsTitle, text: r.insights.strength },
+              { label: r.insights.challengesTitle, text: r.insights.challenge },
+            ]
+          : []),
+      ],
+    });
+  };
 
   if (bundle.status === 'loading') {
     return (
@@ -195,29 +250,30 @@ export default function CompatAnalysisScreen() {
                 ) : (
                   <>
                     {saveState === 'error' ? <Notice tone="error" text={bt('eastWest.saveError')} /> : null}
-                    <Button icon="bookmark-outline" label={bt('eastWest.save')} busy={saveState === 'saving'} onPress={save} />
+                    <Button icon="bookmark-outline" label={bt('eastWest.save')} busy={saveState === 'saving'} onPress={() => void save()} />
                   </>
                 )
               ) : (
                 <Button kind="secondary" icon="person-circle-outline" label={bt('eastWest.loginToSave')} onPress={() => router.push('/account')} />
               )}
-              <Button
-                kind="secondary"
-                icon="share-outline"
-                label={bt('eastWest.share') || t('ui.share')}
-                busy={share.busy}
-                onPress={() =>
-                  share.share(
-                    compatSharePayload({
-                      title,
-                      first: personName(result.person1, bt('combinedCompatibility.person1')),
-                      second: personName(result.person2, bt('combinedCompatibility.person2')),
-                      score: result.combinedScore,
-                      url,
-                    }),
-                  )
+              <ShareActions
+                links={links}
+                link={
+                  status === 'signedIn'
+                    ? {
+                        // A link needs the saved analysis: saved first when it is not yet.
+                        request: async () => {
+                          const id = await save();
+                          return id ? { kind: 'compatibility', id, lang } : null;
+                        },
+                        payload: (shareUrl) => payloadFor(result, shareUrl),
+                      }
+                    : null
                 }
+                hint={saveState === 'saved' ? null : t('sharing.saveFirst')}
+                image={{ onPress: () => void share.share(payloadFor(result, url)), busy: share.busy }}
               />
+              <PdfActions title={title} html={() => pdfHtml(result)} />
               {status === 'signedIn' ? <Button kind="ghost" icon="bookmarks-outline" label={t('compat.savedTitle')} onPress={() => router.push('/compat/saved')} /> : null}
               <Button
                 kind="ghost"
@@ -225,6 +281,7 @@ export default function CompatAnalysisScreen() {
                 label={bt('combinedCompatibility.newAnalysis')}
                 onPress={() => {
                   setResult(null);
+                  setSavedId(null);
                   setP2(emptyPerson);
                 }}
               />

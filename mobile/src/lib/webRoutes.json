@@ -1,0 +1,496 @@
+{
+  "routes": {
+    "home": {
+      "app": "/",
+      "nested": false,
+      "claim": false
+    },
+    "dailyCard": {
+      "app": "/",
+      "nested": false
+    },
+    "reading": {
+      "app": "/reading/new",
+      "nested": false
+    },
+    "firstCard": {
+      "app": "/reading/new",
+      "nested": false
+    },
+    "tarotOnline": {
+      "app": "/quick-draw",
+      "nested": false
+    },
+    "tarotFree": {
+      "app": "/quick-draw",
+      "nested": false
+    },
+    "tarotSpreads": {
+      "app": "/draw",
+      "nested": true
+    },
+    "yesNo": {
+      "app": "/tools/yes-no",
+      "nested": false
+    },
+    "loveTarot": {
+      "app": "/tools/love",
+      "nested": false
+    },
+    "birthCard": {
+      "app": "/tools/birth-card",
+      "nested": false
+    },
+    "yearCard": {
+      "app": "/tools/year-card",
+      "nested": false
+    },
+    "lifePathNumber": {
+      "app": "/tools/life-path",
+      "nested": false
+    },
+    "rauhnaechte": {
+      "app": "/rauhnaechte",
+      "nested": false
+    },
+    "lexicon": {
+      "app": "/lexicon",
+      "nested": true
+    },
+    "gallery": {
+      "app": "/lexicon",
+      "nested": false
+    },
+    "guide": {
+      "app": "/articles",
+      "nested": true
+    },
+    "guideCards": {
+      "app": "/articles",
+      "nested": true
+    },
+    "guideCombinations": {
+      "app": "/combinations",
+      "nested": true
+    },
+    "blog": {
+      "app": "/articles",
+      "nested": true
+    },
+    "horoscopesOverview": {
+      "app": "/horoscope",
+      "nested": true
+    },
+    "westernSigns": {
+      "app": "/signs",
+      "nested": true
+    },
+    "moonSigns": {
+      "app": "/moon-signs",
+      "nested": false
+    },
+    "chineseHoroscope": {
+      "app": "/chinese",
+      "nested": false
+    },
+    "chineseSigns": {
+      "app": "/chinese",
+      "nested": true
+    },
+    "moonCalendar": {
+      "app": "/moon",
+      "nested": true
+    },
+    "fullMoon": {
+      "app": "/moon/year",
+      "nested": false
+    },
+    "retrogradePlanets": {
+      "app": "/moon/year?tab=retrogrades",
+      "nested": true
+    },
+    "ascendantCalculator": {
+      "app": "/ascendant",
+      "nested": false
+    },
+    "astroProfile": {
+      "app": "/astro",
+      "nested": true
+    },
+    "combinedCompatibility": {
+      "app": "/compat/analysis",
+      "nested": true
+    },
+    "zodiacComparison": {
+      "app": "/compat/western",
+      "nested": false
+    },
+    "chineseZodiacComparison": {
+      "app": "/compat/chinese",
+      "nested": false
+    },
+    "myReadings": {
+      "app": "/journal",
+      "nested": false
+    },
+    "dashboard": {
+      "app": "/foryou",
+      "nested": false
+    },
+    "profile": {
+      "app": "/settings/account",
+      "nested": false
+    },
+    "resetPassword": {
+      "app": "/account/reset",
+      "nested": false
+    },
+    "contact": {
+      "app": "/contact",
+      "nested": false
+    },
+    "partner": {
+      "app": "/partner",
+      "nested": false,
+      "claim": false
+    },
+    "about": {
+      "app": "/pages/about",
+      "nested": false
+    },
+    "faq": {
+      "app": "/pages/faq",
+      "nested": false
+    },
+    "whyUs": {
+      "app": "/pages/why-us",
+      "nested": false
+    },
+    "privacy": {
+      "app": "/legal/privacy",
+      "nested": false
+    },
+    "terms": {
+      "app": "/legal/terms",
+      "nested": false
+    },
+    "imprint": {
+      "app": "/legal/imprint",
+      "nested": false
+    },
+    "disclaimer": {
+      "app": "/legal/disclaimer",
+      "nested": false
+    },
+    "adsDisclaimer": {
+      "app": "/legal/ads-disclaimer",
+      "nested": false
+    },
+    "affiliateTerms": {
+      "app": "/legal/affiliate-terms",
+      "nested": false,
+      "claim": false
+    },
+    "accountDeletion": {
+      "app": "/legal/delete-account",
+      "nested": false
+    }
+  },
+  "paths": {
+    "de": {
+      "home": "",
+      "dailyCard": "tageskarte",
+      "reading": "legung",
+      "firstCard": "erste-karte",
+      "tarotOnline": "tarot-legen-online",
+      "tarotFree": "tarot-legen-online-kostenlos",
+      "tarotSpreads": "legesysteme",
+      "yesNo": "ja-nein-tarot",
+      "loveTarot": "liebestarot",
+      "birthCard": "tarot-geburtskarte",
+      "yearCard": "tarot-jahreskarte",
+      "lifePathNumber": "lebenszahl-berechnen",
+      "rauhnaechte": "rauhnaechte",
+      "lexicon": "lexikon",
+      "gallery": "galerie",
+      "guide": "ratgeber",
+      "guideCards": "ratgeber/karten",
+      "guideCombinations": "ratgeber/kombinationen",
+      "blog": "blog",
+      "horoscopesOverview": "horoskope",
+      "westernSigns": "sternzeichen",
+      "moonSigns": "mondzeichen",
+      "chineseHoroscope": "chinesisches-horoskop",
+      "chineseSigns": "chinesische-sternzeichen",
+      "moonCalendar": "mondkalender",
+      "fullMoon": "vollmond",
+      "retrogradePlanets": "ruecklaeufige-planeten",
+      "ascendantCalculator": "aszendent-berechnen",
+      "astroProfile": "astro-profil",
+      "combinedCompatibility": "kompatibilitaet-analyse",
+      "zodiacComparison": "sternzeichen-vergleich",
+      "chineseZodiacComparison": "chinesische-sternzeichen-vergleich",
+      "myReadings": "meine-legungen",
+      "dashboard": "mein-bereich",
+      "profile": "profil",
+      "resetPassword": "passwort-zuruecksetzen",
+      "contact": "kontakt",
+      "partner": "partner",
+      "about": "ueber-uns",
+      "faq": "faq",
+      "whyUs": "warum-4mytarot",
+      "privacy": "datenschutz",
+      "terms": "agb",
+      "imprint": "impressum",
+      "disclaimer": "haftungsausschluss",
+      "adsDisclaimer": "werbe-disclaimer",
+      "affiliateTerms": "partner-agb",
+      "accountDeletion": "konto-loeschen"
+    },
+    "en": {
+      "home": "",
+      "dailyCard": "daily-card",
+      "reading": "reading",
+      "firstCard": "first-card",
+      "tarotOnline": "tarot-reading-online",
+      "tarotFree": "free-tarot-reading-online",
+      "tarotSpreads": "tarot-spreads",
+      "yesNo": "yes-no-tarot",
+      "loveTarot": "love-tarot",
+      "birthCard": "tarot-birth-card",
+      "yearCard": "tarot-year-card",
+      "lifePathNumber": "life-path-number-calculator",
+      "lexicon": "lexicon",
+      "gallery": "gallery",
+      "guide": "guide",
+      "guideCards": "guide/cards",
+      "guideCombinations": "guide/combinations",
+      "blog": "blog",
+      "horoscopesOverview": "horoscopes",
+      "westernSigns": "zodiac-signs",
+      "moonSigns": "moon-signs",
+      "chineseHoroscope": "chinese-horoscope",
+      "chineseSigns": "chinese-zodiac",
+      "moonCalendar": "moon-calendar",
+      "fullMoon": "full-moon",
+      "retrogradePlanets": "retrograde-planets",
+      "ascendantCalculator": "ascendant-calculator",
+      "astroProfile": "astro-profile",
+      "combinedCompatibility": "compatibility-analysis",
+      "zodiacComparison": "zodiac-comparison",
+      "chineseZodiacComparison": "chinese-zodiac-comparison",
+      "myReadings": "my-readings",
+      "dashboard": "my-account",
+      "profile": "profile",
+      "resetPassword": "reset-password",
+      "contact": "contact",
+      "partner": "partner",
+      "about": "about",
+      "faq": "faq",
+      "whyUs": "why-4mytarot",
+      "privacy": "privacy-policy",
+      "terms": "terms",
+      "imprint": "imprint",
+      "disclaimer": "disclaimer",
+      "adsDisclaimer": "advertising-disclaimer",
+      "affiliateTerms": "affiliate-terms",
+      "accountDeletion": "delete-account"
+    },
+    "es": {
+      "home": "",
+      "dailyCard": "carta-diaria",
+      "reading": "lectura",
+      "firstCard": "primera-carta",
+      "tarotOnline": "tirada-tarot-online",
+      "tarotFree": "tarot-gratis-online",
+      "tarotSpreads": "tiradas-de-tarot",
+      "yesNo": "tarot-si-o-no",
+      "loveTarot": "tarot-del-amor",
+      "birthCard": "carta-de-nacimiento-tarot",
+      "yearCard": "carta-del-ano-tarot",
+      "lifePathNumber": "calcular-numero-de-vida",
+      "lexicon": "lexico",
+      "gallery": "galeria",
+      "guide": "guia",
+      "guideCards": "guia/cartas",
+      "guideCombinations": "guia/combinaciones",
+      "blog": "blog",
+      "horoscopesOverview": "horoscopos",
+      "westernSigns": "signos-zodiacales",
+      "moonSigns": "signos-lunares",
+      "chineseHoroscope": "horoscopo-chino",
+      "chineseSigns": "zodiaco-chino",
+      "moonCalendar": "calendario-lunar",
+      "fullMoon": "luna-llena",
+      "retrogradePlanets": "planetas-retrogrados",
+      "ascendantCalculator": "calcular-ascendente",
+      "astroProfile": "perfil-astrologico",
+      "combinedCompatibility": "analisis-compatibilidad",
+      "zodiacComparison": "comparar-signos",
+      "chineseZodiacComparison": "comparar-zodiaco-chino",
+      "myReadings": "mis-lecturas",
+      "dashboard": "mi-cuenta",
+      "profile": "perfil",
+      "resetPassword": "restablecer-contrasena",
+      "contact": "contacto",
+      "partner": "partner",
+      "about": "nosotros",
+      "faq": "preguntas-frecuentes",
+      "whyUs": "por-que-4mytarot",
+      "privacy": "privacidad",
+      "terms": "terminos",
+      "imprint": "aviso-legal",
+      "disclaimer": "responsabilidad",
+      "adsDisclaimer": "aviso-publicidad",
+      "affiliateTerms": "terminos-afiliados",
+      "accountDeletion": "eliminar-cuenta"
+    },
+    "it": {
+      "home": "",
+      "dailyCard": "carta-giornaliera",
+      "reading": "lettura",
+      "firstCard": "prima-carta",
+      "tarotOnline": "lettura-tarocchi-online",
+      "tarotFree": "tarocchi-gratis-online",
+      "tarotSpreads": "stese-tarocchi",
+      "yesNo": "tarocchi-si-o-no",
+      "loveTarot": "tarocchi-amore",
+      "birthCard": "carta-di-nascita-tarocchi",
+      "yearCard": "carta-dell-anno-tarocchi",
+      "lifePathNumber": "calcolo-numero-del-destino",
+      "lexicon": "lessico",
+      "gallery": "galleria",
+      "guide": "guida",
+      "guideCards": "guida/carte",
+      "guideCombinations": "guida/combinazioni",
+      "blog": "blog",
+      "horoscopesOverview": "oroscopi",
+      "westernSigns": "segni-zodiacali",
+      "moonSigns": "segni-lunari",
+      "chineseHoroscope": "oroscopo-cinese",
+      "chineseSigns": "zodiaco-cinese",
+      "moonCalendar": "calendario-lunare",
+      "fullMoon": "luna-piena",
+      "retrogradePlanets": "pianeti-retrogradi",
+      "ascendantCalculator": "calcolo-ascendente",
+      "astroProfile": "profilo-astrologico",
+      "combinedCompatibility": "analisi-compatibilita",
+      "zodiacComparison": "confronto-segni",
+      "chineseZodiacComparison": "confronto-zodiaco-cinese",
+      "myReadings": "mie-letture",
+      "dashboard": "mio-account",
+      "profile": "profilo",
+      "resetPassword": "reimposta-password",
+      "contact": "contatto",
+      "partner": "partner",
+      "about": "chi-siamo",
+      "faq": "domande-frequenti",
+      "whyUs": "perche-4mytarot",
+      "privacy": "privacy",
+      "terms": "termini",
+      "imprint": "note-legali",
+      "disclaimer": "responsabilita",
+      "adsDisclaimer": "avviso-pubblicitario",
+      "affiliateTerms": "termini-affiliazione",
+      "accountDeletion": "elimina-account"
+    },
+    "fr": {
+      "home": "",
+      "dailyCard": "carte-du-jour",
+      "reading": "lecture",
+      "firstCard": "premiere-carte",
+      "tarotOnline": "tirage-tarot-en-ligne",
+      "tarotFree": "tirage-tarot-gratuit-en-ligne",
+      "tarotSpreads": "tirages-tarot",
+      "yesNo": "tarot-oui-non",
+      "loveTarot": "tarot-amour",
+      "birthCard": "carte-de-naissance-tarot",
+      "yearCard": "carte-de-l-annee-tarot",
+      "lifePathNumber": "calcul-chemin-de-vie",
+      "lexicon": "lexique",
+      "gallery": "galerie",
+      "guide": "guide",
+      "guideCards": "guide/cartes",
+      "guideCombinations": "guide/combinaisons",
+      "blog": "blog",
+      "horoscopesOverview": "horoscopes",
+      "westernSigns": "signes-zodiacaux",
+      "moonSigns": "signes-lunaires",
+      "chineseHoroscope": "horoscope-chinois",
+      "chineseSigns": "zodiaque-chinois",
+      "moonCalendar": "calendrier-lunaire",
+      "fullMoon": "pleine-lune",
+      "retrogradePlanets": "planetes-retrogrades",
+      "ascendantCalculator": "calcul-ascendant",
+      "astroProfile": "profil-astrologique",
+      "combinedCompatibility": "analyse-compatibilite",
+      "zodiacComparison": "comparaison-signes",
+      "chineseZodiacComparison": "comparaison-zodiaque-chinois",
+      "myReadings": "mes-lectures",
+      "dashboard": "mon-compte",
+      "profile": "profil",
+      "resetPassword": "reinitialiser-mot-de-passe",
+      "contact": "contact",
+      "partner": "partner",
+      "about": "a-propos",
+      "faq": "faq",
+      "whyUs": "pourquoi-4mytarot",
+      "privacy": "confidentialite",
+      "terms": "conditions",
+      "imprint": "mentions-legales",
+      "disclaimer": "avertissement",
+      "adsDisclaimer": "avis-publicitaire",
+      "affiliateTerms": "conditions-affiliation",
+      "accountDeletion": "supprimer-compte"
+    },
+    "tr": {
+      "home": "",
+      "dailyCard": "gunun-karti",
+      "reading": "yorum",
+      "firstCard": "ilk-kart",
+      "tarotOnline": "online-tarot-fali",
+      "tarotFree": "ucretsiz-online-tarot",
+      "tarotSpreads": "tarot-acilimlari",
+      "yesNo": "evet-hayir-tarot",
+      "loveTarot": "ask-tarotu",
+      "birthCard": "tarot-dogum-karti",
+      "yearCard": "tarot-yil-karti",
+      "lifePathNumber": "yasam-yolu-sayisi-hesaplama",
+      "lexicon": "sozluk",
+      "gallery": "galeri",
+      "guide": "rehber",
+      "guideCards": "rehber/kartlar",
+      "guideCombinations": "rehber/kombinasyonlar",
+      "blog": "blog",
+      "horoscopesOverview": "burclar",
+      "westernSigns": "burc-isaretleri",
+      "moonSigns": "ay-burclari",
+      "chineseHoroscope": "cin-burclari",
+      "chineseSigns": "cin-zodyak",
+      "moonCalendar": "ay-takvimi",
+      "fullMoon": "dolunay",
+      "retrogradePlanets": "retro-gezegenler",
+      "ascendantCalculator": "yukselen-burc-hesaplama",
+      "astroProfile": "astro-profil",
+      "combinedCompatibility": "uyumluluk-analizi",
+      "zodiacComparison": "burc-karsilastirma",
+      "chineseZodiacComparison": "cin-zodyak-karsilastirma",
+      "myReadings": "fallarim",
+      "dashboard": "hesabim",
+      "profile": "profil",
+      "resetPassword": "sifre-sifirla",
+      "contact": "iletisim",
+      "partner": "partner",
+      "about": "hakkimizda",
+      "faq": "sss",
+      "whyUs": "neden-4mytarot",
+      "privacy": "gizlilik",
+      "terms": "kosullar",
+      "imprint": "yasal",
+      "disclaimer": "sorumluluk",
+      "adsDisclaimer": "reklam-beyani",
+      "affiliateTerms": "ortaklik-kosullari",
+      "accountDeletion": "hesap-silme"
+    }
+  }
+}

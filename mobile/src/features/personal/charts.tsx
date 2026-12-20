@@ -48,24 +48,27 @@ export function EnergyCurve({ scores, a11y }: { scores: { day: string; score: nu
   return (
     <View onLayout={(e: LayoutChangeEvent) => setWidth(e.nativeEvent.layout.width)} style={styles.curve}>
       {width > 0 ? (
-        <Svg width={width} height={height} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-          <Defs>
-            <SvgGradient id="energyFill" x1="0" y1="0" x2="0" y2="1">
-              <Stop offset="0" stopColor={colors.accent} stopOpacity={0.35} />
-              <Stop offset="1" stopColor={colors.accent} stopOpacity={0} />
-            </SvgGradient>
-            <SvgGradient id="energyLine" x1="0" y1="0" x2="1" y2="0">
-              <Stop offset="0" stopColor={colors.foil[0]} />
-              <Stop offset="0.5" stopColor={colors.foil[1]} />
-              <Stop offset="1" stopColor={colors.foil[3]} />
-            </SvgGradient>
-          </Defs>
-          <Path d={area} fill="url(#energyFill)" />
-          <Path d={line} stroke="url(#energyLine)" strokeWidth={3} fill="none" strokeLinecap="round" />
-          {points.map((p, i) => (
-            <Circle key={i} cx={p.x} cy={p.y} r={i === best ? 6 : 4} fill={i === best ? colors.accent : colors.surfaceRaised} stroke={colors.accent} strokeWidth={2} />
-          ))}
-        </Svg>
+        // A picture of the scores, which are listed as text below (on the web, Svg would pass these props to the DOM).
+        <View importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+          <Svg width={width} height={height}>
+            <Defs>
+              <SvgGradient id="energyFill" x1="0" y1="0" x2="0" y2="1">
+                <Stop offset="0" stopColor={colors.accent} stopOpacity={0.35} />
+                <Stop offset="1" stopColor={colors.accent} stopOpacity={0} />
+              </SvgGradient>
+              <SvgGradient id="energyLine" x1="0" y1="0" x2="1" y2="0">
+                <Stop offset="0" stopColor={colors.foil[0]} />
+                <Stop offset="0.5" stopColor={colors.foil[1]} />
+                <Stop offset="1" stopColor={colors.foil[3]} />
+              </SvgGradient>
+            </Defs>
+            <Path d={area} fill="url(#energyFill)" />
+            <Path d={line} stroke="url(#energyLine)" strokeWidth={3} fill="none" strokeLinecap="round" />
+            {points.map((p, i) => (
+              <Circle key={i} cx={p.x} cy={p.y} r={i === best ? 6 : 4} fill={i === best ? colors.accent : colors.surfaceRaised} stroke={colors.accent} strokeWidth={2} />
+            ))}
+          </Svg>
+        </View>
       ) : (
         <View style={{ height }} />
       )}

@@ -10,6 +10,7 @@
  * "direct" one, as the website does for anything indexed. Optional fields are left out when a
  * language has no text for them; nothing is invented here.
  */
+import { forApp } from './appWording'
 import { createHash } from 'node:crypto'
 import type { TranslationTable, TranslationValue } from '@core/i18n/translations'
 import { cardImages } from '@core/data/tarotCardImages'
@@ -273,7 +274,7 @@ function buildNewYear(lang: Locale): AppNewYearSpread {
     positions: s.positions.map((p, i) => ({ label: p.label, description: p.desc, optional: Boolean(DIAGRAMS.newYear.slots[i]?.optional) })),
     howTitle: s.howTitle,
     howSteps: [...s.howSteps],
-    draw: { title: s.draw.title, intro: s.draw.intro, drawMonths: s.draw.drawMonths, drawMotto: s.draw.drawMotto, mottoLabel: s.draw.mottoLabel, optional: s.draw.optional, reset: s.draw.reset },
+    draw: { title: s.draw.title, intro: forApp(lang, s.draw.intro), drawMonths: s.draw.drawMonths, drawMotto: s.draw.drawMotto, mottoLabel: s.draw.mottoLabel, optional: s.draw.optional, reset: s.draw.reset },
     start: s.start,
     startNote: s.startNote,
     exampleIntro: s.exampleIntro,

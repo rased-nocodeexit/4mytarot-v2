@@ -13,6 +13,7 @@ import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
 import { Icon } from '@/ui/Icon';
+import { HeaderTitleAnchor } from '@/ui/LargeTitle';
 import { Appear } from '@/ui/motion';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
@@ -21,11 +22,12 @@ import { ErrorState } from '@/ui/states';
 import { AppText } from '@/ui/Text';
 import { makeStyles, useLayout } from '@/ui/ThemeProvider';
 import { radius, space } from '@/ui/theme';
+import { quoteText } from '@/i18n/quotes';
 
 /** A spread's page (website /tarot-spreads/<slug>): what it is for, its layout, positions, example, FAQ, then start. */
 export default function SpreadPage() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { t } = useSettings();
+  const { lang, t } = useSettings();
   const styles = useStyles();
   const { content, spread: findSpread } = useContent();
   const { spreadsCopy } = useReadingContent();
@@ -67,7 +69,9 @@ export default function SpreadPage() {
           <Badge label={accessLabel} tone={spread.access === 'premium' ? 'premium' : 'free'} />
           <Badge label={copyText({ c: page.cards }, 'c', { count: spread.cardCount })} tone="neutral" />
         </View>
-        <AppText variant="display">{detail?.title ?? spread.name}</AppText>
+        <HeaderTitleAnchor title={spread.name}>
+          <AppText variant="display">{detail?.title ?? spread.name}</AppText>
+        </HeaderTitleAnchor>
         <AppText muted>{spread.description}</AppText>
       </Appear>
 
@@ -137,7 +141,7 @@ export default function SpreadPage() {
                 {detail.questions.map((q, i) => (
                   <View key={i} style={styles.question}>
                     <AppText variant="small" italic>
-                      „{q}“
+                      {quoteText(lang, q)}
                     </AppText>
                   </View>
                 ))}
@@ -149,7 +153,7 @@ export default function SpreadPage() {
           <Panel>
             <AppText variant="eyebrow">{page.exampleQuestion}</AppText>
             <AppText variant="subheading" italic>
-              „{detail.example.question}“
+              {quoteText(lang, detail.example.question)}
             </AppText>
             {detail.example.steps.map((step, i) => (
               <View key={i} style={styles.position}>

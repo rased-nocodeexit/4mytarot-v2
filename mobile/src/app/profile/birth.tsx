@@ -1,20 +1,22 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 
 import { isApiError } from '@/api';
 import { SignGlyph } from '@/features/astro/SignGlyph';
+import { SignChoice } from '@/features/astroProfile/SignChoice';
 import { DateFields, emptyDate, isoOf, numbersOf, partsOf, type DateParts } from '@/features/DateFields';
 import { haptics } from '@/lib/haptics';
-import { moonSignOf, parseDate, sunSign } from '@/lib/astro';
+import { moonSignOf, parseDate, sunSign, type Sign } from '@/lib/astro';
 import { useBirth } from '@/state/birth';
-import { useT } from '@/state/settings';
+import { useT, type ChosenSigns } from '@/state/settings';
 import { Button } from '@/ui/Button';
 import { Field } from '@/ui/Field';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
 import { Panel } from '@/ui/Panel';
 import { Screen } from '@/ui/Screen';
+import { Segmented } from '@/ui/Segmented';
 import { AppText } from '@/ui/Text';
 import { makeStyles } from '@/ui/ThemeProvider';
 import { space } from '@/ui/theme';
@@ -22,18 +24,54 @@ import { space } from '@/ui/theme';
 /**
  * Birth data: date (for the sun sign), optional time and place (for the moon and rising sign).
  * Signed in it is saved in the account (shared with the website's astro profile), otherwise on
- * the device.
+ * the device. Like the website's astro profile, the signs can also be chosen by hand instead
+ * (`?mode=manual`): for whoever has no birth data at hand; chosen signs win over calculated ones.
  */
 export default function BirthScreen() {
-  const { birth } = useBirth();
-  // Re-initialised when the birth data arrives (the account's profile loads after the screen).
-  return <BirthScreenForm key={[birth.date, birth.time, birth.place].join('|')} />;
+  const params = useLocalSearchParams<{ mode?: string }>();
+  const t = useT();
+  const { birth, chosen, synced } = useBirth();
+  const [birthSeed, onBirthSaving] = useSeedKey([birth.date, birth.time, birth.place].join('|'));
+  const [signsSeed, onSignsSaving] = useSeedKey([chosen.sun, chosen.moon, chosen.rising].join('|'));
+  // The website's rule: manual mode when signs were chosen without a birth date.
+  const [mode, setMode] = useState<'auto' | 'manual'>(() => (params.mode === 'manual' || (!birth.date && (chosen.sun || chosen.moon)) ? 'manual' : 'auto'));
+  return (
+    <Screen underHeader>
+      <Segmented
+        label={t('forYou.web.astroProfile.title')}
+        value={mode}
+        onChange={setMode}
+        options={[
+          { value: 'auto', label: t('astroPlus.web.astroProfile.autoCalculate') },
+          { value: 'manual', label: t('astroPlus.web.astroProfile.manualSelect') },
+        ]}
+      />
+      <Notice text={synced ? t('birth.synced') : t('birth.local')} />
+      {/* Re-initialised when the data arrive (the account's profile loads after the screen), not by their own save. */}
+      {mode === 'auto' ? (
+        <BirthScreenForm key={birthSeed} onSaving={onBirthSaving} />
+      ) : (
+        <ManualSignsForm key={signsSeed} onSaving={onSignsSaving} />
+      )}
+    </Screen>
+  );
 }
 
-function BirthScreenForm() {
+/**
+ * A form's key: it follows data that arrive later, but not the form's own save (that remount
+ * dropped the confirmation, e.g. after removing the chosen signs).
+ */
+function useSeedKey(current: string): [string, (own: string) => void] {
+  const [seed, setSeed] = useState(current);
+  const [own, setOwn] = useState<string | null>(null);
+  if (current !== seed && current !== own) setSeed(current);
+  return [seed, setOwn];
+}
+
+function BirthScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
   const t = useT();
   const styles = useStyles();
-  const { birth, save, synced } = useBirth();
+  const { birth, chosen, save } = useBirth();
   const [date, setDate] = useState<DateParts>(() => partsOf(birth.date));
   const [time, setTime] = useState(birth.time ?? '');
   const [place, setPlace] = useState(birth.place ?? '');
@@ -59,7 +97,9 @@ function BirthScreenForm() {
     }
     setBusy(true);
     try {
-      await save(clear ? { date: null, time: null, place: null } : { date: iso, time: time.trim() || null, place: place.trim() || null });
+      const nextBirth = clear ? { date: null, time: null, place: null } : { date: iso, time: time.trim() || null, place: place.trim() || null };
+      onSaving([nextBirth.date, nextBirth.time, nextBirth.place].join('|'));
+      await save(nextBirth);
       haptics.success();
       if (clear) {
         setDate(emptyDate);
@@ -76,9 +116,9 @@ function BirthScreenForm() {
   };
 
   return (
-    <Screen underHeader>
+    <>
       <AppText muted>{t('birth.intro')}</AppText>
-      <Notice text={synced ? t('birth.synced') : t('birth.local')} />
+      {chosen.sun || chosen.moon ? <Notice text={t('astroPlus.signs.autoReplaces')} /> : null}
       <Panel>
         <DateFields
           label={t('birth.date')}
@@ -126,7 +166,65 @@ function BirthScreenForm() {
       {done ? <Notice tone="success" text={t('birth.saved')} /> : null}
       <Button label={t('birth.save')} busy={busy} onPress={() => void submit()} />
       {birth.date || birth.time || birth.place ? <Button kind="ghost" label={t('birth.clear')} onPress={() => void submit(true)} /> : null}
-    </Screen>
+    </>
+  );
+}
+
+/** The signs chosen by hand (the website's manual mode): saved as the account's overrides, or on the device. */
+function ManualSignsForm({ onSaving }: { onSaving: (key: string) => void }) {
+  const t = useT();
+  const { chosen, saveSigns } = useBirth();
+  const [signs, setSigns] = useState<ChosenSigns>(chosen);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<{ tone: 'error' | 'success'; text: string } | null>(null);
+  const any = !!(chosen.sun || chosen.moon || chosen.rising);
+  const set = (kind: keyof ChosenSigns) => (sign: Sign | null) => {
+    setMessage(null);
+    setSigns((prev) => ({ ...prev, [kind]: sign }));
+  };
+
+  const submit = async (clear = false) => {
+    const next = clear ? { sun: null, moon: null, rising: null } : signs;
+    if (!clear && !next.sun) {
+      haptics.warning();
+      setMessage({ tone: 'error', text: t('astroPlus.signs.needSun') });
+      return;
+    }
+    setBusy(true);
+    setMessage(null);
+    try {
+      onSaving([next.sun, next.moon, next.rising].join('|'));
+      await saveSigns(next);
+      haptics.success();
+      if (clear) setSigns(next);
+      setMessage({ tone: 'success', text: `${t('astroPlus.web.astroProfile.saved')} – ${t('astroPlus.web.astroProfile.savedDescription')}` });
+      if (!clear && router.canGoBack()) router.back();
+    } catch (e) {
+      setMessage({ tone: 'error', text: t(`errors.${isApiError(e) ? e.code : 'unknown'}`) });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <>
+      <AppText muted>{t('astroPlus.signs.chooseText')}</AppText>
+      <Panel>
+        <SignChoice icon="sunny" label={t('forYou.web.astroChart.sunSign')} hint={t('forYou.web.astroProfile.sunSignHint')} value={signs.sun} onChange={set('sun')} />
+      </Panel>
+      <Panel>
+        <SignChoice icon="moon" label={t('forYou.web.astroChart.moonSign')} hint={t('forYou.web.astroProfile.moonSignHint')} value={signs.moon} onChange={set('moon')} />
+      </Panel>
+      <Panel>
+        <SignChoice icon="arrow-up-circle" label={t('forYou.web.astroChart.risingSign')} value={signs.rising} onChange={set('rising')} />
+      </Panel>
+      {message ? <Notice tone={message.tone} text={message.text} /> : null}
+      <Button label={t('birth.save')} busy={busy} onPress={() => void submit()} />
+      {any ? <Button kind="ghost" label={t('astroPlus.signs.clear')} onPress={() => void submit(true)} /> : null}
+      <AppText variant="caption" center>
+        {t('astroPlus.web.astroProfile.manualNote')}
+      </AppText>
+    </>
   );
 }
 

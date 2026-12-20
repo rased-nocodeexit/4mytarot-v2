@@ -12,24 +12,35 @@
  *                                 is @core/utils/birthCard (documented in docs/app/API.md)
  *   yearCard   /tarot-year-card   the 22 year themes (@core/data/yearCardContent) and labels;
  *                                 the calculation is @core/utils/yearCard
+ *   quickDraw  /tarot-reading-online  the labels of the instant three-card draw
+ *                                 (@/features/reading/quickDrawCopy); the cards and their texts
+ *                                 come from the content bundle (spread "basic", card meanings)
+ *
+ * Milestone 5 adds the rest of the tool pages: the yes/no table and FAQ, the love FAQ, the
+ * birth-card table of every number, the overview of the 22 texts and the FAQ, the year-card list
+ * of the 22 themes and the FAQ (year-dependent texts as templates the app fills for the year it
+ * shows, as the page does with fillYearCard).
  *
  * Served by GET /api/app/v1/tools/<lang> and written to mobile/assets/content/tools-<lang>.json
  * by scripts/app/export-tools.ts. No server-only imports (the script runs under plain tsx).
  */
+import { forApp, forAppDeep } from './appWording'
 import { createHash } from 'node:crypto'
 import { BIRTH_CARD_COPY, fillBirthCard } from '@core/data/birthCardContent'
-import { LOVE_TAROT_COPY } from '@core/data/loveTarotContent'
+import { LOVE_TAROT_COPY, fillCardNames } from '@core/data/loveTarotContent'
 import { CARD_COUNT } from '@core/data/tarotCardKeys'
+import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { tarotDeck } from '@core/data/tarotDeck'
 import { getAllTranslations, loadTarotTranslations } from '@core/data/tarotTranslations'
 import { TAROT_YES_NO, YES_NO_LABELS, yesNoExplanation, type YesNo } from '@core/data/tarotYesNo'
 import { YES_NO_COPY } from '@core/data/yesNoContent'
 import { YEAR_CARD_COPY } from '@core/data/yearCardContent'
-import { BIRTH_YEAR_MIN } from '@core/utils/birthCard'
+import { BIRTH_YEAR_MIN, birthCardPair } from '@core/utils/birthCard'
 import { LIFE_PATH_NUMBERS, LIFE_PATH_YEAR_MIN, MASTER_NUMBERS } from '@core/utils/lifePath'
 import { NIGHT_COUNT, nightLabel, rauhnachtSeason, seasonLabel } from '@core/utils/rauhnaechte'
 import { lifePathContent, type LifePathCopy, type LifePathText } from '@/features/numerology/content'
 import { RAUHNAECHTE_COPY } from '@/features/reading/content'
+import { QUICK_DRAW_COPY, type QuickDrawCopy } from '@/features/reading/quickDrawCopy'
 import { RAUHNACHT_MONTHS, RAUHNACHT_TOOL_COPY, RAUHNAECHTE_GUIDE, nightCounts, type NightCount } from '@/features/reading/rauhnaechteGuide'
 import type { Locale } from '@/routes/locales'
 import { markdownAppBlocks, type AppBlock } from './blocks'
@@ -37,6 +48,12 @@ import { readLongformSource } from './longform'
 
 export const APP_TOOLS_SCHEMA = 1
 export const MAJOR_ARCANA_COUNT = 22
+
+/** A tool page's FAQ: the heading the page shows above it and the questions in page order. */
+export interface AppFaq {
+  title: string
+  items: { question: string; answer: string }[]
+}
 
 export interface AppTools {
   version: string
@@ -49,6 +66,10 @@ export interface AppTools {
     copy: { questionPlaceholder: string; draw: string; again: string; yourCard: string; reversedTitle: string; reversedText: string; limitsTitle: string; limitsText: string }
     /** 78 entries, index = card id. Cards are drawn upright only (as on the website). */
     cards: { id: number; answer: YesNo; text: string }[]
+    /** Milestone 5: heading and intro of the page's table of all 78 cards (grouped by `cards[].answer`). */
+    table: { title: string; intro: string }
+    /** Milestone 5. */
+    faq: AppFaq
   }
   love: {
     copy: {
@@ -68,6 +89,8 @@ export interface AppTools {
     }
     /** 78 entries, index = card id: every love-text variant; show one picked at random per draw. */
     cards: { id: number; texts: string[] }[]
+    /** Milestone 5 (card names filled in). */
+    faq: AppFaq
   }
   birthCard: {
     /** Earliest birth year the website's form offers (the latest is the current year). */
@@ -79,6 +102,21 @@ export interface AppTools {
     }
     /** 22 entries, index = Major Arcana card id 0–21. */
     cards: { id: number; text: string }[]
+    /**
+     * Milestone 5: the page's table of every number a date of birth can give (2–22) with its
+     * personality card, the Wheel of Fortune for 19 (`middle`) and the soul card (card ids).
+     */
+    table: {
+      title: string
+      intro: string
+      head: { number: string; personality: string; soul: string }
+      note: string
+      rows: { number: number; path: number[]; personality: number; middle: number | null; soul: number }[]
+    }
+    /** Milestone 5: heading and intro of the overview of the 22 texts (`cards`). */
+    list: { title: string; intro: string }
+    /** Milestone 5 (card names filled in). */
+    faq: AppFaq
   }
   yearCard: {
     copy: {
@@ -93,7 +131,22 @@ export interface AppTools {
     }
     /** 22 entries, index = Major Arcana card id 0–21: the theme of a year under the card. */
     cards: { id: number; theme: string }[]
+    /**
+     * Milestone 5: the page's list of the 22 themes, as templates filled for the year shown:
+     * `year` {year} {count} (how many of the 22 cards the year can give), `heading` {n} ("22 (0)"
+     * for The Fool) {card}, `sums` {year} {sums} (the day + month sums that lead to the card, an
+     * "or" list), `notInYear` {year}.
+     */
+    list: { title: string; intro: string; year: string; heading: string; sums: string; notInYear: string }
+    /**
+     * Milestone 5: templates like `list`: {year} and, in the first answers, {steps} {card} (the
+     * worked example, birthday on 14 March), {count}, {cards} (an "and" list), {min} {max}
+     * (year + 2, year + 43).
+     */
+    faq: AppFaq
   }
+  /** Milestone 5: labels of the instant three-card draw (past, present, future = spread "basic"). */
+  quickDraw: QuickDrawCopy
   /** Milestone 4: life path number calculator (/life-path-number-calculator). */
   lifePath: AppLifePath
   /** Milestone 4, German only (the page exists only in German): the Rauhnächte. Left out in other languages. */
@@ -142,6 +195,8 @@ export interface AppRauhnaechte {
       honest: string
       printTitle: string
       printIntro: string
+      /** Milestone 5: the label of the sheet's print button. */
+      printButton: string
       sheetTitle: string
       sheetNote: string
     }
@@ -198,7 +253,7 @@ export async function buildRauhnaechte(season: number): Promise<AppRauhnaechte> 
     season,
     seasonLabel: label,
     title: RAUHNAECHTE_COPY.h1(label),
-    lead: RAUHNAECHTE_COPY.lead,
+    lead: forApp('de', RAUHNAECHTE_COPY.lead),
     nights: Array.from({ length: NIGHT_COUNT }, (_, night) => ({
       night: night + 1,
       label: nightLabel(night),
@@ -223,6 +278,7 @@ export async function buildRauhnaechte(season: number): Promise<AppRauhnaechte> 
         honest: g.wishes.honest,
         printTitle: g.wishes.printTitle,
         printIntro: g.wishes.printIntro,
+        printButton: g.wishes.printButton,
         sheetTitle: g.wishes.sheetTitle(season + 1),
         sheetNote: g.wishes.sheetNote,
       },
@@ -251,6 +307,11 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
   const year = YEAR_CARD_COPY[lang]
   const majors = Array.from({ length: MAJOR_ARCANA_COUNT }, (_, id) => id)
   const fillBirth = (text: string) => fillBirthCard(text, names).trim()
+  const fillNames = (text: string) => fillCardNames(text, names).trim()
+  const faqOf = (items: readonly { q: string; a: string }[], fill: (text: string) => string = (text) => text.trim()): AppFaq => ({
+    title: GROUP_PAGE_LABELS[lang].faq,
+    items: items.map((f) => ({ question: fill(f.q), answer: fill(f.a) })),
+  })
 
   const body = {
     schema: APP_TOOLS_SCHEMA,
@@ -269,6 +330,8 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
         limitsText: yn.limitsText,
       },
       cards: names.map((name, id) => ({ id, answer: TAROT_YES_NO[id], text: yesNoExplanation(lang, name, TAROT_YES_NO[id]) })),
+      table: { title: yn.tableTitle, intro: forApp(lang, yn.tableIntro) },
+      faq: faqOf(yn.faq),
     },
     love: {
       copy: {
@@ -285,6 +348,7 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
         limitsText: love.limitsText,
       },
       cards: names.map((_, id) => ({ id, texts: variants(table[id].loveContext) })),
+      faq: faqOf(love.faq, fillNames),
     },
     birthCard: {
       yearMin: BIRTH_YEAR_MIN,
@@ -302,6 +366,22 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
         how: birth.how.map(fillBirth),
       },
       cards: majors.map((id) => ({ id, text: fillBirth(birth.cards[id] ?? '') })),
+      table: {
+        title: birth.tableTitle,
+        intro: fillBirth(birth.tableIntro),
+        head: { ...birth.tableHead },
+        note: fillBirth(birth.tableNote),
+        // Every number a date of birth can give: 2–22 (the 1 never comes up first), as on the page.
+        rows: Array.from({ length: 21 }, (_, i) => birthCardPair(i + 2)).map((pair) => ({
+          number: pair.number,
+          path: [...pair.path],
+          personality: pair.personality,
+          middle: pair.middle,
+          soul: pair.soul,
+        })),
+      },
+      list: { title: birth.listTitle, intro: fillBirth(birth.listIntro) },
+      faq: faqOf(birth.faq, fillBirth),
     },
     yearCard: {
       copy: {
@@ -313,9 +393,13 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
         how: trimmed(year.how),
       },
       cards: majors.map((id) => ({ id, theme: (year.themes[id] ?? '').trim() })),
+      list: { title: year.listTitle, intro: year.listIntro, year: year.listYear, heading: year.cardHeading, sums: year.sums, notInYear: year.notInYear },
+      faq: faqOf(year.faq),
     },
+    quickDraw: { ...QUICK_DRAW_COPY[lang] },
     lifePath: buildLifePath(lang),
     ...(lang === 'de' ? { rauhnaechte: await buildRauhnaechte(season) } : {}),
   } satisfies Omit<AppTools, 'version'>
-  return { version: createHash('sha256').update(JSON.stringify(body)).digest('hex').slice(0, 16), ...body }
+  const worded = forAppDeep(lang, body)
+  return { version: createHash('sha256').update(JSON.stringify(worded)).digest('hex').slice(0, 16), ...worded }
 }

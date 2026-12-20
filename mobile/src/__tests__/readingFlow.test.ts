@@ -211,8 +211,10 @@ describe('sharing a reading', () => {
   it('shares the spread, the question and the card names with the website link', () => {
     const url = siteUrl('de', 'reading');
     expect(url).toMatch(/^https?:\/\/.+\/de\/legung\/$/);
-    const message = shareMessage(readingShareLine({ spread: 'Liebeskreuz', question: ' Wie geht es weiter? ', cards: ['Der Narr', 'Die Sonne'] }), url);
+    const message = shareMessage(readingShareLine('de', { spread: 'Liebeskreuz', question: ' Wie geht es weiter? ', cards: ['Der Narr', 'Die Sonne'] }), url);
     expect(message).toBe(`Liebeskreuz\n„Wie geht es weiter?“\nDer Narr · Die Sonne\n${url}`);
+    expect(readingShareLine('en', { spread: 'Love Cross', question: 'What next?', cards: [] })).toBe('Love Cross\n“What next?”');
+    expect(readingShareLine('fr', { spread: 'Croix', question: 'Et après ?', cards: [] })).toBe('Croix\n«\u00a0Et après ?\u00a0»');
     expect(shareMessage('', url)).toBe(url);
     expect(siteUrl('tr', 'reading')).toMatch(/\/tr\/yorum\/$/);
   });
