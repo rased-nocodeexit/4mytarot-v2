@@ -1,3 +1,4 @@
+import { dialogsEn } from './dialogs/en'
 import { spreadsEn } from './spreads/en'
 
 export const en = {
@@ -7861,4 +7862,6 @@ export const en = {
   'partner.account.payoutHint': "Add an IBAN or a PayPal email so we can pay you.",
   // Spreads added 2026-12-14 (reading tool names and positions).
   ...spreadsEn,
+  // Site dialogs and toasts (src/ui/dialog).
+  ...dialogsEn,
 } as const

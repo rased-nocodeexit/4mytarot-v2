@@ -16,8 +16,8 @@ const LANGS = ['de', 'en', 'es', 'it', 'fr', 'tr'] as const;
 
 function definedKeys(lang: string): Set<string> {
   // The table itself plus the modules spread into it (translations/spreads/<lang>.ts: the reading
-  // tool texts of the spreads added 2026-12-14).
-  const files = [path.join(TRANS, `${lang}.ts`), path.join(TRANS, 'spreads', `${lang}.ts`)].filter((f) => fs.existsSync(f));
+  // tool texts of the spreads added 2026-12-14; translations/dialogs/<lang>.ts: the site dialogs).
+  const files = ['', 'spreads', 'dialogs'].map((dir) => path.join(TRANS, dir, `${lang}.ts`)).filter((f) => fs.existsSync(f));
   return new Set(files.flatMap((f) => [...fs.readFileSync(f, 'utf8').matchAll(/^\s{2}'([^']+)':/gm)].map((m) => m[1])));
 }
 

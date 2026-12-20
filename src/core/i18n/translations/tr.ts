@@ -1,3 +1,4 @@
+import { dialogsTr } from './dialogs/tr'
 import { spreadsTr } from './spreads/tr'
 
 export const tr = {
@@ -7726,4 +7727,6 @@ export const tr = {
   'partner.account.payoutHint': "Ödeme yapabilmemiz için bir IBAN veya PayPal e-postası ekle.",
   // Spreads added 2026-12-14 (reading tool names and positions).
   ...spreadsTr,
+  // Site dialogs and toasts (src/ui/dialog).
+  ...dialogsTr,
 } as const
