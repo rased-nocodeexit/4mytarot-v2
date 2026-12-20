@@ -401,7 +401,7 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
       {step === 1 ? (
         <section className={cn(styles.stepIn, 'mx-auto max-w-4xl')} aria-labelledby="step-title">
           <StepHeader title={t('reading.chooseTheme')} subtitle={t('reading.themeSubtitle')} />
-          {/* Seven topics as card-art tiles: love is the wide lead tile; the grid closes evenly at 2, 3 and 4 columns. */}
+          {/* Seven topics as compact card-art tiles (short names, low height: the whole choice fits on one phone screen); love is the wide lead tile; the grid closes evenly at 2, 3 and 4 columns. */}
           <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
             {TOPICS.map(({ id }, i) => {
               const { icon: Icon } = TOPIC_STYLE[id]
@@ -409,11 +409,11 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
                 <ArtChoice
                   key={id}
                   cardId={TOPIC_CARDS[id]}
-                  label={t(topicKey(id))}
+                  label={t(`topics.${id}`)}
                   icon={<Icon />}
                   selected={topic === id}
                   onClick={() => selectTopic(id)}
-                  className={cn(styles.scaleIn, id === 'love' && 'col-span-2 [&_img]:object-[50%_22%]', id === 'general' && 'sm:col-span-2 lg:col-span-1')}
+                  className={cn(styles.scaleIn, 'min-h-28 sm:min-h-36', id === 'love' && 'col-span-2 [&_img]:object-[50%_22%]', id === 'general' && 'sm:col-span-2 lg:col-span-1')}
                   style={{ animationDelay: `${0.04 * i}s` }}
                   sizes={id === 'love' ? '(min-width: 640px) 440px, 92vw' : undefined}
                 />

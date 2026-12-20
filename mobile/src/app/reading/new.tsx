@@ -164,7 +164,7 @@ export default function NewReading() {
                   <OptionCard
                     icon={TOPIC_ICONS[x.id] ?? 'ellipse-outline'}
                     title={t(`topics.${x.id}` as never)}
-                    text={x.label}
+                    compact
                     selected={state.topic === x.id}
                     onPress={() => {
                       const suggested = x.suggestedLayout ? findSpread(x.suggestedLayout) : undefined;
@@ -317,7 +317,7 @@ export default function NewReading() {
   );
 }
 
-function OptionCard({ icon, title, text, selected, onPress, wide }: { icon: IconName; title: string; text?: string; selected: boolean; onPress: () => void; wide?: boolean }) {
+function OptionCard({ icon, title, text, selected, onPress, wide, compact }: { icon: IconName; title: string; text?: string; selected: boolean; onPress: () => void; wide?: boolean; compact?: boolean }) {
   const styles = useStyles();
   const { colors } = useTheme();
   return (
@@ -329,13 +329,13 @@ function OptionCard({ icon, title, text, selected, onPress, wide }: { icon: Icon
         haptics.select();
         onPress();
       }}
-      style={({ pressed }) => [styles.option, wide && styles.optionWide, selected && styles.optionOn, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.option, wide && styles.optionWide, compact && styles.optionCompact, selected && styles.optionOn, pressed && styles.pressed]}
     >
-      <View style={[styles.optionIcon, selected && styles.optionIconOn]}>
-        <Icon name={icon} size={22} color={selected ? colors.accentInk : colors.accent} />
+      <View style={[styles.optionIcon, compact && styles.optionIconSmall, selected && styles.optionIconOn]}>
+        <Icon name={icon} size={compact ? 18 : 22} color={selected ? colors.accentInk : colors.accent} />
       </View>
-      <View style={wide ? styles.flex : styles.optionBody}>
-        <AppText variant="bodyStrong">{title}</AppText>
+      <View style={wide || compact ? styles.flex : styles.optionBody}>
+        <AppText variant="bodyStrong" numberOfLines={compact ? 2 : undefined}>{title}</AppText>
         {text ? (
           <AppText variant="small" muted numberOfLines={wide ? undefined : 3}>
             {text}
@@ -343,7 +343,7 @@ function OptionCard({ icon, title, text, selected, onPress, wide }: { icon: Icon
         ) : null}
       </View>
       {selected ? (
-        <View style={wide ? undefined : styles.optionCheck}>
+        <View style={wide || compact ? undefined : styles.optionCheck}>
           <Icon name="checkmark-circle" size={22} />
         </View>
       ) : null}
@@ -437,6 +437,9 @@ const useStyles = makeStyles((c) => ({
     height: '100%',
   },
   optionWide: { height: undefined, flexDirection: 'row', alignItems: 'center', gap: space.md },
+  // Topic tiles: icon beside a short name, one row high (the long website subtitles made each tile ~150 pt tall).
+  optionCompact: { flexDirection: 'row', alignItems: 'center', gap: space.sm, minHeight: HIT + 8, paddingVertical: space.sm, paddingHorizontal: space.md },
+  optionIconSmall: { width: 32, height: 32, borderRadius: 10 },
   optionCheck: { position: 'absolute', top: space.md, right: space.md },
   optionOn: { borderColor: c.accent, backgroundColor: c.accentSoft },
   optionBody: { alignSelf: 'stretch', gap: 2 },
