@@ -179,8 +179,8 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
 
   const config = LAYOUTS[layout]
   const allRevealed = cards.length > 0 && revealedCount === config.cardCount
-  // Cards on the table, not all turned yet: leaving asks first (the result view guards itself).
-  useLeaveGuard(cards.length > 0 && !allRevealed, () => ({ title: t('dialog.leaveReading.title'), description: t('dialog.leaveReading.text'), confirmLabel: t('dialog.leave'), cancelLabel: t('dialog.stay') }))
+  // Cards on the table (step 7): leaving asks first; the result view (step 8) guards itself.
+  useLeaveGuard(step === 7 && cards.length > 0, () => ({ title: t('dialog.leaveReading.title'), description: t('dialog.leaveReading.text'), confirmLabel: t('dialog.leave'), cancelLabel: t('dialog.stay') }))
   const topicLabel = topic ? t(topicKey(topic)) : ''
   const subtopicLabel = topic && subtopic ? t(subtopicKey(topic, subtopic)) : ''
 
