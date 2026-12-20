@@ -250,7 +250,7 @@ function ResultView({
   )
 
   // All four parts from the same style index, like v1.
-  const summary = useMemo(() => summaryParts(raw, cards.length, seed), [cards.length, raw, seed])
+  const summary = useMemo(() => summaryParts(raw, cards.length, seed, locale), [cards.length, raw, seed, locale])
 
   // Decision Mirror: variants by the sum of the card ids, exactly like v1.
   const mirror = useMemo(() => {

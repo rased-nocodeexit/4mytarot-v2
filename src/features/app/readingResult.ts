@@ -428,7 +428,7 @@ export function buildReadingResult(input: ReadingResultInput, deps: ResultDeps):
     layout === 'decisionMirror'
       ? null
       : lockUnless(unlocked, 'summary', () => {
-          const parts = summaryParts(raw, drawn.length, seed)
+          const parts = summaryParts(raw, drawn.length, seed, locale)
           const used = [summaryCard(0, 'past'), summaryCard(1, 'present'), summaryCard(2, 'future')]
           return {
             title: t('legung.result.summary'),
