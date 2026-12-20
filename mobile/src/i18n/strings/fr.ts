@@ -549,6 +549,7 @@ export const fr: Strings = {
       pentacles: 'Deniers',
     },
     results: '{count} cartes',
+    resultsOne: '1 carte',
     none: 'Aucune carte ne correspond à ta recherche.',
     upright: 'À l’endroit',
     reversed: 'Inversée',

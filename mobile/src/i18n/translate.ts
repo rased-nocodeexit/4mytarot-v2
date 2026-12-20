@@ -19,7 +19,9 @@ export function interpolate(text: string, params?: Params): string {
 }
 
 export function translate(lang: Lang, key: StringKey, params?: Params): string {
-  const text = lookup(STRINGS[lang], key) ?? lookup(STRINGS.en, key) ?? key;
+  // A count of exactly 1 takes the key's singular form ("…One") when it has one: "1 reading", not "1 readings".
+  const singular = params?.count === 1 ? (lookup(STRINGS[lang], `${key}One`) ?? lookup(STRINGS.en, `${key}One`)) : undefined;
+  const text = singular ?? lookup(STRINGS[lang], key) ?? lookup(STRINGS.en, key) ?? key;
   return interpolate(text, params);
 }
 

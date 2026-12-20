@@ -549,6 +549,7 @@ export const it: Strings = {
       pentacles: 'Denari',
     },
     results: '{count} carte',
+    resultsOne: '1 carta',
     none: 'Nessuna carta corrisponde alla ricerca.',
     upright: 'Dritta',
     reversed: 'Rovesciata',

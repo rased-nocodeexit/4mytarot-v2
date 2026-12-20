@@ -553,6 +553,7 @@ export const en = {
       pentacles: 'Pentacles',
     },
     results: '{count} cards',
+    resultsOne: '1 card',
     none: 'No card matches your search.',
     upright: 'Upright',
     reversed: 'Reversed',

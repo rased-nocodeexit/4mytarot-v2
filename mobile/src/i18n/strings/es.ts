@@ -549,6 +549,7 @@ export const es: Strings = {
       pentacles: 'Oros',
     },
     results: '{count} cartas',
+    resultsOne: '1 carta',
     none: 'Ninguna carta coincide con tu búsqueda.',
     upright: 'Al derecho',
     reversed: 'Invertida',

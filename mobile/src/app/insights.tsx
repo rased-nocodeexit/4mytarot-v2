@@ -107,9 +107,9 @@ export default function InsightsScreen() {
             <StreakRing current={data.streak.current} best={data.streak.best} />
             <View style={styles.flex}>
               <AppText variant="eyebrow">{t('insights.streak')}</AppText>
-              <AppText variant="title">{data.streak.current === 1 ? t('insights.streakValueOne') : t('insights.streakValue', { count: data.streak.current })}</AppText>
+              <AppText variant="title">{t('insights.streakValue', { count: data.streak.current })}</AppText>
               <AppText variant="small" muted>
-                {data.streak.best === 1 ? t('insights.streakBestOne') : t('insights.streakBest', { count: data.streak.best })}
+                {t('insights.streakBest', { count: data.streak.best })}
               </AppText>
             </View>
           </View>

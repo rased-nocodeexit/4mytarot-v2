@@ -20,6 +20,7 @@ export const library = defineStrings({
       published: 'Published {date}',
       otherAreas: 'This card in other areas of life',
       count: '{count} articles',
+      countOne: '1 article',
       allCards: 'All card meanings',
     },
     legal: {
@@ -36,6 +37,7 @@ export const library = defineStrings({
     combinations: {
       search: 'Find a card',
       count: '{count} combinations',
+      countOne: '1 combination',
       pick: 'Choose a card to see what it means next to others.',
     },
     contact: {
@@ -110,6 +112,7 @@ export const library = defineStrings({
       published: 'Veröffentlicht am {date}',
       otherAreas: 'Diese Karte in anderen Lebensbereichen',
       count: '{count} Artikel',
+      countOne: '1 Artikel',
       allCards: 'Alle Kartenbedeutungen',
     },
     legal: {
@@ -126,6 +129,7 @@ export const library = defineStrings({
     combinations: {
       search: 'Karte suchen',
       count: '{count} Kombinationen',
+      countOne: '1 Kombination',
       pick: 'Wähle eine Karte und sieh, was sie neben anderen bedeutet.',
     },
     contact: {
@@ -200,6 +204,7 @@ export const library = defineStrings({
       published: 'Publicado el {date}',
       otherAreas: 'Esta carta en otras áreas de la vida',
       count: '{count} artículos',
+      countOne: '1 artículo',
       allCards: 'Todos los significados de las cartas',
     },
     legal: {
@@ -216,6 +221,7 @@ export const library = defineStrings({
     combinations: {
       search: 'Buscar una carta',
       count: '{count} combinaciones',
+      countOne: '1 combinación',
       pick: 'Elige una carta y descubre qué significa junto a otras.',
     },
     contact: {
@@ -290,6 +296,7 @@ export const library = defineStrings({
       published: 'Publié le {date}',
       otherAreas: 'Cette carte dans d’autres domaines de vie',
       count: '{count} articles',
+      countOne: '1 article',
       allCards: 'Toutes les significations des cartes',
     },
     legal: {
@@ -306,6 +313,7 @@ export const library = defineStrings({
     combinations: {
       search: 'Chercher une carte',
       count: '{count} combinaisons',
+      countOne: '1 combinaison',
       pick: 'Choisis une carte pour voir ce qu’elle signifie à côté des autres.',
     },
     contact: {
@@ -380,6 +388,7 @@ export const library = defineStrings({
       published: 'Pubblicato il {date}',
       otherAreas: 'Questa carta in altri ambiti della vita',
       count: '{count} articoli',
+      countOne: '1 articolo',
       allCards: 'Tutti i significati delle carte',
     },
     legal: {
@@ -396,6 +405,7 @@ export const library = defineStrings({
     combinations: {
       search: 'Cerca una carta',
       count: '{count} combinazioni',
+      countOne: '1 combinazione',
       pick: 'Scegli una carta e scopri cosa significa accanto alle altre.',
     },
     contact: {
@@ -470,6 +480,7 @@ export const library = defineStrings({
       published: '{date} tarihinde yayımlandı',
       otherAreas: 'Bu kart hayatın diğer alanlarında',
       count: '{count} makale',
+      countOne: '1 makale',
       allCards: 'Tüm kart anlamları',
     },
     legal: {
@@ -486,6 +497,7 @@ export const library = defineStrings({
     combinations: {
       search: 'Kart ara',
       count: '{count} kombinasyon',
+      countOne: '1 kombinasyon',
       pick: 'Bir kart seç ve diğerlerinin yanında ne anlama geldiğini gör.',
     },
     contact: {

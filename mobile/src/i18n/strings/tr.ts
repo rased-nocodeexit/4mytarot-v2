@@ -549,6 +549,7 @@ export const tr: Strings = {
       pentacles: 'Tılsımlar',
     },
     results: '{count} kart',
+    resultsOne: '1 kart',
     none: 'Aramana uyan kart yok.',
     upright: 'Düz',
     reversed: 'Ters',

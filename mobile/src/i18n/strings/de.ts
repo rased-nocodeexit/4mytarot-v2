@@ -549,6 +549,7 @@ export const de: Strings = {
       pentacles: 'Münzen',
     },
     results: '{count} Karten',
+    resultsOne: '1 Karte',
     none: 'Keine Karte passt zu deiner Suche.',
     upright: 'Aufrecht',
     reversed: 'Umgekehrt',
