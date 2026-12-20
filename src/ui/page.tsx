@@ -90,8 +90,9 @@ export function PageHeader({
   children?: ReactNode
 }) {
   const centered = align === 'center' && !art
+  // The half-screen minimum height only from lg up: on phones and tablets it centred a short title block in empty space and pushed the page's tool below the fold.
   return (
-    <header className={cn('relative isolate flex min-h-[52svh] flex-col justify-center border-b border-line pb-12 pt-10 sm:pb-20 sm:pt-14', className)}>
+    <header className={cn('relative isolate flex flex-col justify-center border-b border-line pb-12 pt-10 sm:pb-20 sm:pt-14 lg:min-h-[52svh]', className)}>
       <div aria-hidden className="aurora pointer-events-none absolute -inset-x-40 -top-40 bottom-0 -z-10 blur-3xl" />
       <div aria-hidden className="stars pointer-events-none absolute -inset-x-40 -top-32 bottom-0 -z-10" />
       <div className={cn(art ? 'grid items-center gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12' : 'max-w-4xl', centered && 'mx-auto text-center')}>

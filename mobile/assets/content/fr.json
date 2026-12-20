@@ -1,5 +1,5 @@
 {
-  "version": "779fad9e111db5ba",
+  "version": "ddc0334f4f8b47aa",
   "schema": 1,
   "lang": "fr",
   "cards": [
@@ -4806,27 +4806,33 @@
         "subtopics": [
           {
             "id": "newLove",
-            "label": "Nouvel amour – tarot amour en ligne"
+            "label": "Nouvel amour – tarot amour en ligne",
+            "name": "Nouvel amour"
           },
           {
             "id": "existing",
-            "label": "Ta relation actuelle – tarot amour"
+            "label": "Ta relation actuelle – tarot amour",
+            "name": "Ta relation actuelle"
           },
           {
             "id": "separation",
-            "label": "Séparation – tirage tarot en ligne"
+            "label": "Séparation – tirage tarot en ligne",
+            "name": "Séparation"
           },
           {
             "id": "trust",
-            "label": "Confiance et jalousie – tirage tarot en ligne"
+            "label": "Confiance et jalousie – tirage tarot en ligne",
+            "name": "Confiance et jalousie"
           },
           {
             "id": "distance",
-            "label": "Relation à distance"
+            "label": "Relation à distance",
+            "name": "Relation à distance"
           },
           {
             "id": "selfLove",
-            "label": "Amour de soi"
+            "label": "Amour de soi",
+            "name": "Amour de soi"
           }
         ]
       },
@@ -4837,27 +4843,33 @@
         "subtopics": [
           {
             "id": "change",
-            "label": "Changer d'emploi – tarot travail en ligne"
+            "label": "Changer d'emploi – tarot travail en ligne",
+            "name": "Changer d'emploi"
           },
           {
             "id": "development",
-            "label": "Évolution de carrière – tirage tarot en ligne"
+            "label": "Évolution de carrière – tirage tarot en ligne",
+            "name": "Évolution de carrière"
           },
           {
             "id": "climate",
-            "label": "Ambiance au travail – tirage tarot en ligne"
+            "label": "Ambiance au travail – tirage tarot en ligne",
+            "name": "Ambiance au travail"
           },
           {
             "id": "selfEmployed",
-            "label": "Travail indépendant – tarot en ligne"
+            "label": "Travail indépendant – tarot en ligne",
+            "name": "Travail indépendant"
           },
           {
             "id": "finance",
-            "label": "Décision financière – tirage tarot en ligne"
+            "label": "Décision financière – tirage tarot en ligne",
+            "name": "Décision financière"
           },
           {
             "id": "balance",
-            "label": "Équilibre vie pro / vie perso – tarot en ligne"
+            "label": "Équilibre vie pro / vie perso – tarot en ligne",
+            "name": "Équilibre vie pro / vie perso"
           }
         ]
       },
@@ -4868,23 +4880,28 @@
         "subtopics": [
           {
             "id": "important",
-            "label": "Décision importante – tirage tarot en ligne"
+            "label": "Décision importante – tirage tarot en ligne",
+            "name": "Décision importante"
           },
           {
             "id": "change",
-            "label": "Changement de vie – tirage tarot en ligne"
+            "label": "Changement de vie – tirage tarot en ligne",
+            "name": "Changement de vie"
           },
           {
             "id": "move",
-            "label": "Déménagement et nouveau départ – tarot en ligne"
+            "label": "Déménagement et nouveau départ – tarot en ligne",
+            "name": "Déménagement et nouveau départ"
           },
           {
             "id": "priorities",
-            "label": "Définir ses priorités – tarot en ligne"
+            "label": "Définir ses priorités – tarot en ligne",
+            "name": "Définir ses priorités"
           },
           {
             "id": "past",
-            "label": "Tourner la page – tirage tarot en ligne"
+            "label": "Tourner la page – tirage tarot en ligne",
+            "name": "Tourner la page"
           }
         ]
       },
@@ -4895,23 +4912,28 @@
         "subtopics": [
           {
             "id": "identity",
-            "label": "Connaissance de soi – tarot en ligne"
+            "label": "Connaissance de soi – tarot en ligne",
+            "name": "Connaissance de soi"
           },
           {
             "id": "blocks",
-            "label": "Lever les blocages – tirage tarot en ligne"
+            "label": "Lever les blocages – tirage tarot en ligne",
+            "name": "Lever les blocages"
           },
           {
             "id": "strengths",
-            "label": "Reconnaître ses forces – tirage tarot en ligne"
+            "label": "Reconnaître ses forces – tirage tarot en ligne",
+            "name": "Reconnaître ses forces"
           },
           {
             "id": "fears",
-            "label": "Surmonter ses peurs – tirage tarot en ligne"
+            "label": "Surmonter ses peurs – tirage tarot en ligne",
+            "name": "Surmonter ses peurs"
           },
           {
             "id": "goals",
-            "label": "Se fixer des objectifs – tirage tarot en ligne"
+            "label": "Se fixer des objectifs – tirage tarot en ligne",
+            "name": "Se fixer des objectifs"
           }
         ]
       },
@@ -4922,23 +4944,28 @@
         "subtopics": [
           {
             "id": "conflicts",
-            "label": "Conflits familiaux"
+            "label": "Conflits familiaux",
+            "name": "Conflits familiaux"
           },
           {
             "id": "parentChild",
-            "label": "Relation parents-enfants"
+            "label": "Relation parents-enfants",
+            "name": "Relation parents-enfants"
           },
           {
             "id": "friendships",
-            "label": "Amitiés"
+            "label": "Amitiés",
+            "name": "Amitiés"
           },
           {
             "id": "boundaries",
-            "label": "Poser ses limites"
+            "label": "Poser ses limites",
+            "name": "Poser ses limites"
           },
           {
             "id": "reconciliation",
-            "label": "Réconciliation"
+            "label": "Réconciliation",
+            "name": "Réconciliation"
           }
         ]
       },
@@ -4949,23 +4976,28 @@
         "subtopics": [
           {
             "id": "meaning",
-            "label": "Trouver un sens à sa vie"
+            "label": "Trouver un sens à sa vie",
+            "name": "Trouver un sens à sa vie"
           },
           {
             "id": "development",
-            "label": "Développement spirituel"
+            "label": "Développement spirituel",
+            "name": "Développement spirituel"
           },
           {
             "id": "intuition",
-            "label": "Renforcer son intuition"
+            "label": "Renforcer son intuition",
+            "name": "Renforcer son intuition"
           },
           {
             "id": "letGo",
-            "label": "Apprendre à lâcher prise"
+            "label": "Apprendre à lâcher prise",
+            "name": "Apprendre à lâcher prise"
           },
           {
             "id": "peace",
-            "label": "Paix intérieure"
+            "label": "Paix intérieure",
+            "name": "Paix intérieure"
           }
         ]
       },
@@ -4976,19 +5008,23 @@
         "subtopics": [
           {
             "id": "orientation",
-            "label": "Orientation générale"
+            "label": "Orientation générale",
+            "name": "Orientation générale"
           },
           {
             "id": "daily",
-            "label": "Inspiration du jour"
+            "label": "Inspiration du jour",
+            "name": "Inspiration du jour"
           },
           {
             "id": "weekly",
-            "label": "Aperçu de la semaine"
+            "label": "Aperçu de la semaine",
+            "name": "Aperçu de la semaine"
           },
           {
             "id": "free",
-            "label": "Question libre"
+            "label": "Question libre",
+            "name": "Question libre"
           }
         ]
       }

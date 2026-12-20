@@ -1,5 +1,5 @@
 {
-  "version": "0d01429d193380af",
+  "version": "452723cf58fcfaaf",
   "schema": 1,
   "lang": "de",
   "cards": [
@@ -4809,27 +4809,33 @@
         "subtopics": [
           {
             "id": "newLove",
-            "label": "Neue Liebe online per Tarot erforschen"
+            "label": "Neue Liebe online per Tarot erforschen",
+            "name": "Neue Liebe"
           },
           {
             "id": "existing",
-            "label": "Tarot Liebe online – Bestehende Beziehung"
+            "label": "Tarot Liebe online – Bestehende Beziehung",
+            "name": "Bestehende Beziehung"
           },
           {
             "id": "separation",
-            "label": "Trennung online per Tarot deuten"
+            "label": "Trennung online per Tarot deuten",
+            "name": "Trennung"
           },
           {
             "id": "trust",
-            "label": "Vertrauen & Eifersucht – Tarot online legen"
+            "label": "Vertrauen & Eifersucht – Tarot online legen",
+            "name": "Vertrauen & Eifersucht"
           },
           {
             "id": "distance",
-            "label": "Fernbeziehung"
+            "label": "Fernbeziehung",
+            "name": "Fernbeziehung"
           },
           {
             "id": "selfLove",
-            "label": "Selbstliebe"
+            "label": "Selbstliebe",
+            "name": "Selbstliebe"
           }
         ]
       },
@@ -4840,27 +4846,33 @@
         "subtopics": [
           {
             "id": "change",
-            "label": "Jobwechsel online per Tarot erforschen"
+            "label": "Jobwechsel online per Tarot erforschen",
+            "name": "Jobwechsel"
           },
           {
             "id": "development",
-            "label": "Karriereentwicklung – Tarot online deuten"
+            "label": "Karriereentwicklung – Tarot online deuten",
+            "name": "Karriereentwicklung"
           },
           {
             "id": "climate",
-            "label": "Arbeitsklima – Tarot online legen"
+            "label": "Arbeitsklima – Tarot online legen",
+            "name": "Arbeitsklima"
           },
           {
             "id": "selfEmployed",
-            "label": "Selbstständigkeit – Tarot beruf online"
+            "label": "Selbstständigkeit – Tarot beruf online",
+            "name": "Selbstständigkeit"
           },
           {
             "id": "finance",
-            "label": "Finanzielle Entscheidung – Online Tarot lesen"
+            "label": "Finanzielle Entscheidung – Online Tarot lesen",
+            "name": "Finanzielle Entscheidung"
           },
           {
             "id": "balance",
-            "label": "Work-Life-Balance – Tarot online deuten"
+            "label": "Work-Life-Balance – Tarot online deuten",
+            "name": "Work-Life-Balance"
           }
         ]
       },
@@ -4871,23 +4883,28 @@
         "subtopics": [
           {
             "id": "important",
-            "label": "Wichtige Entscheidung – Tarot online legen"
+            "label": "Wichtige Entscheidung – Tarot online legen",
+            "name": "Wichtige Entscheidung"
           },
           {
             "id": "change",
-            "label": "Lebensveränderung – Tarot online deuten"
+            "label": "Lebensveränderung – Tarot online deuten",
+            "name": "Lebensveränderung"
           },
           {
             "id": "move",
-            "label": "Umzug & Neuanfang – Tarot entscheidung online"
+            "label": "Umzug & Neuanfang – Tarot entscheidung online",
+            "name": "Umzug & Neuanfang"
           },
           {
             "id": "priorities",
-            "label": "Prioritäten setzen – Tarot online lesen"
+            "label": "Prioritäten setzen – Tarot online lesen",
+            "name": "Prioritäten setzen"
           },
           {
             "id": "past",
-            "label": "Vergangenheit abschliessen – Tarot online deuten"
+            "label": "Vergangenheit abschliessen – Tarot online deuten",
+            "name": "Vergangenheit abschliessen"
           }
         ]
       },
@@ -4898,23 +4915,28 @@
         "subtopics": [
           {
             "id": "identity",
-            "label": "Selbstfindung – Tarot online deuten lernen"
+            "label": "Selbstfindung – Tarot online deuten lernen",
+            "name": "Selbstfindung"
           },
           {
             "id": "blocks",
-            "label": "Blockaden lösen – Tarot online legen"
+            "label": "Blockaden lösen – Tarot online legen",
+            "name": "Blockaden lösen"
           },
           {
             "id": "strengths",
-            "label": "Stärken erkennen – Tarot online lesen"
+            "label": "Stärken erkennen – Tarot online lesen",
+            "name": "Stärken erkennen"
           },
           {
             "id": "fears",
-            "label": "Ängste überwinden – Tarot online deuten"
+            "label": "Ängste überwinden – Tarot online deuten",
+            "name": "Ängste überwinden"
           },
           {
             "id": "goals",
-            "label": "Ziele definieren – Tarot online legen"
+            "label": "Ziele definieren – Tarot online legen",
+            "name": "Ziele definieren"
           }
         ]
       },
@@ -4925,23 +4947,28 @@
         "subtopics": [
           {
             "id": "conflicts",
-            "label": "Familienkonflikte"
+            "label": "Familienkonflikte",
+            "name": "Familienkonflikte"
           },
           {
             "id": "parentChild",
-            "label": "Eltern-Kind-Beziehung"
+            "label": "Eltern-Kind-Beziehung",
+            "name": "Eltern-Kind-Beziehung"
           },
           {
             "id": "friendships",
-            "label": "Freundschaften"
+            "label": "Freundschaften",
+            "name": "Freundschaften"
           },
           {
             "id": "boundaries",
-            "label": "Grenzen setzen"
+            "label": "Grenzen setzen",
+            "name": "Grenzen setzen"
           },
           {
             "id": "reconciliation",
-            "label": "Versöhnung"
+            "label": "Versöhnung",
+            "name": "Versöhnung"
           }
         ]
       },
@@ -4952,23 +4979,28 @@
         "subtopics": [
           {
             "id": "meaning",
-            "label": "Lebenssinn finden"
+            "label": "Lebenssinn finden",
+            "name": "Lebenssinn finden"
           },
           {
             "id": "development",
-            "label": "Spirituelle Entwicklung"
+            "label": "Spirituelle Entwicklung",
+            "name": "Spirituelle Entwicklung"
           },
           {
             "id": "intuition",
-            "label": "Intuition stärken"
+            "label": "Intuition stärken",
+            "name": "Intuition stärken"
           },
           {
             "id": "letGo",
-            "label": "Loslassen lernen"
+            "label": "Loslassen lernen",
+            "name": "Loslassen lernen"
           },
           {
             "id": "peace",
-            "label": "Innere Ruhe"
+            "label": "Innere Ruhe",
+            "name": "Innere Ruhe"
           }
         ]
       },
@@ -4979,19 +5011,23 @@
         "subtopics": [
           {
             "id": "orientation",
-            "label": "Allgemeine Orientierung"
+            "label": "Allgemeine Orientierung",
+            "name": "Allgemeine Orientierung"
           },
           {
             "id": "daily",
-            "label": "Tagesimpuls"
+            "label": "Tagesimpuls",
+            "name": "Tagesimpuls"
           },
           {
             "id": "weekly",
-            "label": "Wochenvorschau"
+            "label": "Wochenvorschau",
+            "name": "Wochenvorschau"
           },
           {
             "id": "free",
-            "label": "Freie Frage"
+            "label": "Freie Frage",
+            "name": "Freie Frage"
           }
         ]
       }

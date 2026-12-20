@@ -32,6 +32,7 @@ import {
   positionDescKey,
   positionLabelKey,
   subtopicKey,
+  subtopicNameKey,
   suggestedLayout,
   topicKey,
   type LayoutType,
@@ -166,7 +167,8 @@ export interface AppSpreadsCopy {
 
 /** The reading tool's steps: topics, subtopics, time perspectives and its UI texts. */
 export interface AppReadingFlow {
-  topics: { id: string; label: string; suggestedLayout: string | null; subtopics: { id: string; label: string }[] }[]
+  /** Subtopic `name`: the short name for buttons and chips; `label` is the full (SEO) label of the website. */
+  topics: { id: string; label: string; suggestedLayout: string | null; subtopics: { id: string; label: string; name: string }[] }[]
   perspectives: { id: string; label: string; description: string; question: string; snapshot: string }[]
   rules: { minQuestionLength: number; maxQuestionLength: number; reversedChance: number }
   /** UI texts of the steps, keyed by the website key without "reading." (e.g. "layout.basicFree"). */
@@ -333,7 +335,7 @@ async function buildReadingFlow(lang: Locale): Promise<AppReadingFlow> {
       id: topic.id,
       label: t(topicKey(topic.id)),
       suggestedLayout: suggestedLayout(topic.id),
-      subtopics: topic.subtopics.map((id) => ({ id, label: t(subtopicKey(topic.id, id)) })),
+      subtopics: topic.subtopics.map((id) => ({ id, label: t(subtopicKey(topic.id, id)), name: t(subtopicNameKey(topic.id, id)) })),
     })),
     perspectives: PERSPECTIVES.map((id) => ({
       id,

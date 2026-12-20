@@ -115,12 +115,12 @@ export default async function TarotFreePage(props: Props) {
             {FEATURES.map(({ key, icon: Icon, tone, cardId }) => (
               <li
                 key={key}
-                className="group relative isolate flex flex-col overflow-hidden rounded-3xl bg-surface-raised p-6 shadow-[var(--shadow-card)] ring-1 ring-line"
+                className="group relative isolate flex flex-col overflow-hidden rounded-3xl bg-surface-raised p-5 shadow-[var(--shadow-card)] ring-1 ring-line sm:p-6"
               >
                 <span aria-hidden className="absolute -right-3 -top-4 -z-10 w-[4.5rem] rotate-12 transition duration-500 group-hover:rotate-6">
                   <CardArt cardId={cardId} sizes="72px" className="rounded-lg" />
                 </span>
-                <span aria-hidden className={cn('mb-8 grid size-11 place-items-center rounded-2xl ring-4 ring-surface-raised', TONE[tone])}>
+                <span aria-hidden className={cn('mb-4 grid size-11 place-items-center rounded-2xl ring-4 ring-surface-raised sm:mb-8', TONE[tone])}>
                   <Icon className="size-5" />
                 </span>
                 <h3 className={h3Class}>{t(`tarotFree.freeFeatures.${key}.title`)}</h3>

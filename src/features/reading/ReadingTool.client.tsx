@@ -65,8 +65,10 @@ import {
   resolveCardVariants,
   resolveSigns,
   subtopicKey,
+  subtopicNameKey,
   suggestedLayout,
   topicKey,
+  topicNameKey,
   type LayoutType,
   type Perspective,
   type TopicId,
@@ -180,6 +182,9 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
   const allRevealed = cards.length > 0 && revealedCount === config.cardCount
   const topicLabel = topic ? t(topicKey(topic)) : ''
   const subtopicLabel = topic && subtopic ? t(subtopicKey(topic, subtopic)) : ''
+  // Short names for the controls (chips, step 2 heading, subtopic buttons); the long labels above go into the saved reading and the result.
+  const topicName = topic ? t(topicNameKey(topic)) : ''
+  const subtopicName = topic && subtopic ? t(subtopicNameKey(topic, subtopic)) : ''
 
   const profileSun = user?.signs.sun ?? null
   const profileMoon = user?.signs.moon ?? null
@@ -374,17 +379,17 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
   return (
     <div ref={topRef} className="scroll-mt-28">
       {step < 8 ? (
-        <div className="mx-auto mb-10 flex max-w-3xl flex-col items-center gap-4 sm:mb-12">
+        <div className="mx-auto mb-6 flex max-w-3xl flex-col items-center gap-3 sm:mb-12 sm:gap-4">
           <Progress step={step} />
           {step > 1 && topic ? (
             <ul className="flex flex-wrap justify-center gap-2">
               <li className="inline-flex h-8 items-center gap-1.5 rounded-full bg-surface-raised px-3 text-xs font-semibold text-ink ring-1 ring-line">
                 {TopicIcon ? <TopicIcon className="size-3.5 text-accent" aria-hidden /> : null}
-                {topicLabel}
+                {topicName}
               </li>
-              {step > 2 && subtopicLabel ? (
+              {step > 2 && subtopicName ? (
                 <li className="inline-flex h-8 items-center rounded-full bg-surface-raised px-3 text-xs font-semibold text-ink ring-1 ring-line">
-                  {subtopicLabel}
+                  {subtopicName}
                 </li>
               ) : null}
               {step > 6 ? (
@@ -401,7 +406,7 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
       {step === 1 ? (
         <section className={cn(styles.stepIn, 'mx-auto max-w-4xl')} aria-labelledby="step-title">
           <StepHeader title={t('reading.chooseTheme')} subtitle={t('reading.themeSubtitle')} />
-          {/* Seven topics as card-art tiles: love is the wide lead tile; the grid closes evenly at 2, 3 and 4 columns. */}
+          {/* Seven topics as compact card-art tiles (short names, low height: the whole choice fits on one phone screen); love is the wide lead tile; the grid closes evenly at 2, 3 and 4 columns. */}
           <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
             {TOPICS.map(({ id }, i) => {
               const { icon: Icon } = TOPIC_STYLE[id]
@@ -409,11 +414,11 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
                 <ArtChoice
                   key={id}
                   cardId={TOPIC_CARDS[id]}
-                  label={t(topicKey(id))}
+                  label={t(`topics.${id}`)}
                   icon={<Icon />}
                   selected={topic === id}
                   onClick={() => selectTopic(id)}
-                  className={cn(styles.scaleIn, id === 'love' && 'col-span-2 [&_img]:object-[50%_22%]', id === 'general' && 'sm:col-span-2 lg:col-span-1')}
+                  className={cn(styles.scaleIn, 'min-h-28 sm:min-h-36', id === 'love' && 'col-span-2 [&_img]:object-[50%_22%]', id === 'general' && 'sm:col-span-2 lg:col-span-1')}
                   style={{ animationDelay: `${0.04 * i}s` }}
                   sizes={id === 'love' ? '(min-width: 640px) 440px, 92vw' : undefined}
                 />
@@ -425,13 +430,14 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
 
       {step === 2 && topic ? (
         <section className={cn(styles.stepIn, 'mx-auto max-w-3xl')} aria-labelledby="step-title">
-          <StepHeader title={topicLabel} subtitle={t('reading.chooseSubtopic')}>
-            <span aria-hidden className={cn(styles.scaleIn, 'relative mx-auto mb-6 block w-20 -rotate-3')}>
-              <span className="absolute -inset-8 -z-10 rounded-full bg-[radial-gradient(closest-side,hsl(42_80%_61%/0.3),transparent)] blur-2xl" />
-              <CardArt cardId={TOPIC_CARDS[topic]} sizes="80px" eager className="rounded-xl" />
+          <StepHeader title={topicName} subtitle={t('reading.chooseSubtopic')}>
+            {/* The topic's card as a small accent (it was 80 px wide, ~120 px tall, and pushed the choices down). */}
+            <span aria-hidden className={cn(styles.scaleIn, 'relative mx-auto mb-3 block w-11 -rotate-3 sm:mb-4 sm:w-14')}>
+              <span className="absolute -inset-6 -z-10 rounded-full bg-[radial-gradient(closest-side,hsl(42_80%_61%/0.3),transparent)] blur-2xl" />
+              <CardArt cardId={TOPIC_CARDS[topic]} sizes="56px" eager className="rounded-lg" />
             </span>
           </StepHeader>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-3">
             {TOPICS.find((x) => x.id === topic)!.subtopics.map((id) => {
               const selected = subtopic === id
               return (
@@ -441,11 +447,11 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
                   onClick={() => selectSubtopic(id)}
                   aria-pressed={selected}
                   className={cn(
-                    'group flex min-h-15 items-center justify-between gap-3 rounded-2xl px-5 py-3 text-left font-semibold text-ink ring-1 transition duration-200 hover:-translate-y-0.5 hover:shadow-[var(--shadow-card)] motion-reduce:hover:translate-y-0',
+                    'group flex min-h-13 items-center justify-between gap-3 rounded-2xl px-5 py-2.5 text-left font-semibold text-ink ring-1 transition duration-200 hover:-translate-y-0.5 hover:shadow-[var(--shadow-card)] motion-reduce:hover:translate-y-0',
                     selected ? 'bg-accent-soft ring-2 ring-accent' : 'bg-surface-raised ring-line hover:ring-accent/40',
                   )}
                 >
-                  {t(subtopicKey(topic, id))}
+                  {t(subtopicNameKey(topic, id))}
                   <ChevronRight aria-hidden className="size-4 shrink-0 text-ink-muted transition group-hover:translate-x-0.5 group-hover:text-accent" />
                 </button>
               )
@@ -464,7 +470,7 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
             >
               {TopicIcon ? <TopicIcon className="size-3.5 shrink-0" aria-hidden /> : null}
               <span className="truncate">
-                {t('reading.theme')}: {topicLabel} – {subtopicLabel}
+                {t('reading.theme')}: {topicName} – {subtopicName}
               </span>
             </label>
             <textarea
@@ -592,12 +598,12 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
                   aria-checked={active}
                   onClick={() => setPerspective(id)}
                   className={cn(
-                    'relative flex gap-4 rounded-3xl p-5 text-left ring-1 transition duration-200 md:flex-col',
+                    'relative flex items-center gap-3 rounded-3xl p-4 text-left ring-1 transition duration-200 sm:gap-4 sm:p-5 md:flex-col md:items-start',
                     active ? 'bg-accent-soft ring-2 ring-accent' : 'bg-surface-raised ring-line hover:-translate-y-0.5 hover:ring-accent/40',
                   )}
                 >
                   <CheckDot active={active} className="absolute right-4 top-4" />
-                  <span aria-hidden className={cn('grid size-11 shrink-0 place-items-center rounded-2xl', TONE[tone])}>
+                  <span aria-hidden className={cn('grid size-10 shrink-0 place-items-center rounded-2xl sm:size-11', TONE[tone])}>
                     <Icon className="size-5" />
                   </span>
                   <span className="min-w-0 pr-8 md:pr-0">
@@ -608,7 +614,7 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
               )
             })}
           </div>
-          <p className="mx-auto mt-6 max-w-lg text-center text-sm leading-relaxed text-ink-muted">{t('reading.perspectiveNote')}</p>
+          <p className="mx-auto mt-4 max-w-lg text-center text-sm leading-relaxed text-ink-muted sm:mt-6">{t('reading.perspectiveNote')}</p>
         </section>
       ) : null}
 
@@ -616,13 +622,13 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
         <section className={cn(styles.stepIn, 'mx-auto max-w-5xl')} aria-labelledby="step-title">
           <StepHeader title={t('reading.layoutTitle')} subtitle={t('reading.layoutSubtitle')} />
           {/* Free, premium and subscription spreads in groups; three per row on desktop, a short last row centred. */}
-          <div className="grid gap-10">
+          <div className="grid gap-7 sm:gap-10">
             {LAYOUT_GROUPS.map(({ level, ids }) => (
               <section key={level} aria-labelledby={`layout-group-${level}`}>
                 <h3 id={`layout-group-${level}`} className={cn(overline, 'mb-2 text-center')}>
                   {t(GROUP_LABEL[level])}
                 </h3>
-                <div className="flex flex-wrap justify-center gap-x-4 gap-y-7 pt-3">
+                <div className="flex flex-wrap justify-center gap-x-4 gap-y-5 pt-3 sm:gap-y-7">
                   {ids.map((id) => (
                     <div key={id} className="flex w-full sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] [&>button]:w-full">
                       <LayoutOption
@@ -880,12 +886,12 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
 
 function StepHeader({ title, subtitle, children }: { title: string; subtitle?: string; children?: ReactNode }) {
   return (
-    <header className="mx-auto mb-8 max-w-2xl text-center sm:mb-10">
+    <header className="mx-auto mb-5 max-w-2xl text-center sm:mb-10">
       {children}
       <h2 id="step-title" data-step-heading tabIndex={-1} className={stepHeading}>
         {title}
       </h2>
-      {subtitle ? <p className="mx-auto mt-3 max-w-lg text-lg leading-relaxed text-ink-muted">{subtitle}</p> : null}
+      {subtitle ? <p className="mx-auto mt-2 max-w-lg text-base leading-relaxed text-ink-muted sm:mt-3 sm:text-lg">{subtitle}</p> : null}
     </header>
   )
 }
@@ -960,7 +966,7 @@ function PerspectivePreview({ perspective }: { perspective: Perspective }) {
   const { t } = useI18n()
   const { icon: Icon } = PERSPECTIVE_STYLE[perspective]
   return (
-    <div className="relative isolate mb-6 overflow-hidden rounded-3xl bg-ink-950 p-8 text-white ring-1 ring-white/10" aria-live="polite">
+    <div className="relative isolate mb-4 overflow-hidden rounded-3xl bg-ink-950 p-5 text-white ring-1 ring-white/10 sm:mb-6 sm:p-8" aria-live="polite">
       <div
         aria-hidden
         className="pointer-events-none absolute -top-24 left-1/2 -z-10 h-64 w-[36rem] max-w-[160%] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,hsl(42_80%_61%/0.5),transparent)] blur-2xl"
@@ -995,11 +1001,12 @@ function PerspectivePreview({ perspective }: { perspective: Perspective }) {
           </div>
         ) : null}
       </div>
-      <div key={perspective} className={cn(styles.scaleIn, 'relative flex min-h-[180px] flex-col items-center justify-center text-center')}>
-        <span className="mb-5 grid size-16 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/20">
-          <Icon className="size-8" aria-hidden />
+      {/* Phones: a short banner (it was ~245 px tall and pushed the three choices below the fold). */}
+      <div key={perspective} className={cn(styles.scaleIn, 'relative flex min-h-24 flex-col items-center justify-center text-center sm:min-h-[180px]')}>
+        <span className="mb-2.5 grid size-10 place-items-center rounded-xl bg-white/10 ring-1 ring-white/20 sm:mb-5 sm:size-16 sm:rounded-2xl">
+          <Icon className="size-5 sm:size-8" aria-hidden />
         </span>
-        <p className="max-w-lg font-serif text-2xl leading-snug text-white">{t(`reading.perspective.${perspective}Question`)}</p>
+        <p className="max-w-lg font-serif text-xl leading-snug text-white sm:text-2xl">{t(`reading.perspective.${perspective}Question`)}</p>
         <p className="mt-2 text-sm text-white/70">{t(`reading.perspective.${perspective}Snapshot`)}</p>
       </div>
     </div>
@@ -1013,7 +1020,7 @@ function PerspectivePreview({ perspective }: { perspective: Perspective }) {
 function SpreadDiagram({ id, selected }: { id: LayoutType; selected: boolean }) {
   const { width, height, card, slots } = DIAGRAMS[id]
   return (
-    <span aria-hidden className="relative flex h-32 items-center justify-center overflow-hidden rounded-2xl bg-surface-sunken p-2.5 ring-1 ring-line/60">
+    <span aria-hidden className="relative flex h-20 items-center justify-center overflow-hidden rounded-2xl bg-surface-sunken p-1.5 ring-1 ring-line/60 sm:h-32 sm:p-2.5">
       <span className="lumen-dots absolute inset-0 opacity-60" />
       <span className="relative block h-full max-w-full" style={{ aspectRatio: `${width} / ${height}` }}>
         {slots.map((slot, i) => (
@@ -1056,7 +1063,8 @@ function LayoutOption({
       onClick={onSelect}
       aria-pressed={selected}
       className={cn(
-        'relative flex flex-col rounded-3xl p-4 pt-6 text-left ring-1 transition duration-200',
+        // Phones: the diagram as a thumbnail beside the text (each option was ~300 px tall, the list ~5 screens); from sm up the stacked card.
+        'relative grid grid-cols-[4.25rem_minmax(0,1fr)] items-start gap-x-3 rounded-3xl p-3 pt-5 text-left ring-1 transition duration-200 sm:flex sm:flex-col sm:p-4 sm:pt-6',
         selected
           ? 'bg-accent-soft ring-2 ring-accent'
           : 'bg-surface-raised ring-line hover:-translate-y-0.5 hover:shadow-[var(--shadow-card)] hover:ring-accent/40',
@@ -1076,33 +1084,36 @@ function LayoutOption({
       </span>
       <CheckDot active={selected} className="absolute right-4 top-4 z-10" />
       <SpreadDiagram id={id} selected={selected} />
-      <span className="mt-4 flex items-center gap-2 font-serif text-xl text-ink">
-        <Icon className="size-4 shrink-0 text-accent" aria-hidden />
-        {t(`reading.layout.${id}`)}
-      </span>
-      <span className="mt-1.5 block text-sm leading-relaxed text-ink-muted">{t(`reading.layout.${id}Desc`)}</span>
+      <span className="block min-w-0">
+        <span className="flex items-center gap-2 pr-7 font-serif text-lg leading-snug text-ink sm:mt-4 sm:pr-0 sm:text-xl">
+          <Icon className="size-4 shrink-0 text-accent" aria-hidden />
+          {t(`reading.layout.${id}`)}
+        </span>
+        <span className="mt-1 block text-sm leading-relaxed text-ink-muted sm:mt-1.5">{t(`reading.layout.${id}Desc`)}</span>
 
-      {cardCount <= 4 ? (
-        <span className="mt-4 flex flex-wrap gap-1.5">
-          {positions.map((p) => (
-            <span key={p} className="rounded-full bg-surface-sunken px-2.5 py-1 text-xs font-semibold text-ink-muted ring-1 ring-line/60">
-              {t(positionLabelKey(p, id))}
-            </span>
-          ))}
-        </span>
-      ) : null}
-      {level === 'premium' ? (
-        <span className="mt-4 flex items-center gap-1.5 text-xs font-semibold text-accent">
-          <Sparkles className="size-3.5" aria-hidden />
-          {t('reading.layout.premiumHint')}
-        </span>
-      ) : null}
-      {level === 'subscription' ? (
-        <span className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-accent">
-          <Crown className="size-3.5" aria-hidden />
-          {t('reading.layout.subscriptionHint')}
-        </span>
-      ) : null}
+        {cardCount <= 4 ? (
+          // Position chips from sm up only: on phones the description already names the positions.
+          <span className="mt-4 hidden flex-wrap gap-1.5 sm:flex">
+            {positions.map((p) => (
+              <span key={p} className="rounded-full bg-surface-sunken px-2.5 py-1 text-xs font-semibold text-ink-muted ring-1 ring-line/60">
+                {t(positionLabelKey(p, id))}
+              </span>
+            ))}
+          </span>
+        ) : null}
+        {level === 'premium' ? (
+          <span className="mt-2.5 flex items-center gap-1.5 text-xs font-semibold text-accent sm:mt-4">
+            <Sparkles className="size-3.5" aria-hidden />
+            {t('reading.layout.premiumHint')}
+          </span>
+        ) : null}
+        {level === 'subscription' ? (
+          <span className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-accent">
+            <Crown className="size-3.5" aria-hidden />
+            {t('reading.layout.subscriptionHint')}
+          </span>
+        ) : null}
+      </span>
     </button>
   )
 }

@@ -88,13 +88,17 @@ export function SpreadCatalog({
   )
 }
 
-/** A tool's tile art: its icon on the diagram's backdrop. */
+/**
+ * A tool's tile art: its icon on the diagram's backdrop. In the one-column phone list it is a
+ * low band (the full diagram-sized box was ~165 px of backdrop around one icon); from sm up it
+ * keeps the diagram's proportions so tiles in a row line up.
+ */
 function ToolVisual({ icon: Icon }: { icon: LucideIcon }) {
   return (
-    <div aria-hidden className="relative isolate grid aspect-[100/52] place-items-center overflow-hidden rounded-3xl bg-surface-sunken p-3 ring-1 ring-line">
+    <div aria-hidden className="relative isolate grid h-20 place-items-center overflow-hidden rounded-3xl bg-surface-sunken p-3 ring-1 ring-line sm:aspect-[100/52] sm:h-auto">
       <div className="lumen-dots pointer-events-none absolute inset-0 -z-10 opacity-50" />
-      <span className="grid size-16 place-items-center rounded-full bg-accent-soft text-accent ring-1 ring-accent/30">
-        <Icon className="size-8" />
+      <span className="grid size-12 place-items-center rounded-full bg-accent-soft text-accent ring-1 ring-accent/30 sm:size-16">
+        <Icon className="size-6 sm:size-8" />
       </span>
     </div>
   )

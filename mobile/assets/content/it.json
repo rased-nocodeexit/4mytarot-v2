@@ -1,5 +1,5 @@
 {
-  "version": "811777b11501c487",
+  "version": "1ce86ed20e02edc8",
   "schema": 1,
   "lang": "it",
   "cards": [
@@ -4884,27 +4884,33 @@
         "subtopics": [
           {
             "id": "newLove",
-            "label": "Nuovo amore: chiedi ai tarocchi"
+            "label": "Nuovo amore: chiedi ai tarocchi",
+            "name": "Nuovo amore"
           },
           {
             "id": "existing",
-            "label": "Tarocchi dell’amore: la tua relazione"
+            "label": "Tarocchi dell’amore: la tua relazione",
+            "name": "La tua relazione"
           },
           {
             "id": "separation",
-            "label": "Separazione: lettura dei tarocchi online"
+            "label": "Separazione: lettura dei tarocchi online",
+            "name": "Separazione"
           },
           {
             "id": "trust",
-            "label": "Fiducia e gelosia: stesa dei tarocchi"
+            "label": "Fiducia e gelosia: stesa dei tarocchi",
+            "name": "Fiducia e gelosia"
           },
           {
             "id": "distance",
-            "label": "Relazione a distanza"
+            "label": "Relazione a distanza",
+            "name": "Relazione a distanza"
           },
           {
             "id": "selfLove",
-            "label": "Amore per se stessi"
+            "label": "Amore per se stessi",
+            "name": "Amore per se stessi"
           }
         ]
       },
@@ -4915,27 +4921,33 @@
         "subtopics": [
           {
             "id": "change",
-            "label": "Cambio di lavoro: esploralo con i tarocchi"
+            "label": "Cambio di lavoro: esploralo con i tarocchi",
+            "name": "Cambio di lavoro"
           },
           {
             "id": "development",
-            "label": "Crescita professionale: stesa dei tarocchi"
+            "label": "Crescita professionale: stesa dei tarocchi",
+            "name": "Crescita professionale"
           },
           {
             "id": "climate",
-            "label": "Clima di lavoro: lettura dei tarocchi"
+            "label": "Clima di lavoro: lettura dei tarocchi",
+            "name": "Clima di lavoro"
           },
           {
             "id": "selfEmployed",
-            "label": "Lavoro autonomo: tarocchi online"
+            "label": "Lavoro autonomo: tarocchi online",
+            "name": "Lavoro autonomo"
           },
           {
             "id": "finance",
-            "label": "Decisione finanziaria: tarocchi online"
+            "label": "Decisione finanziaria: tarocchi online",
+            "name": "Decisione finanziaria"
           },
           {
             "id": "balance",
-            "label": "Equilibrio tra lavoro e vita privata"
+            "label": "Equilibrio tra lavoro e vita privata",
+            "name": "Equilibrio tra lavoro e vita privata"
           }
         ]
       },
@@ -4946,23 +4958,28 @@
         "subtopics": [
           {
             "id": "important",
-            "label": "Decisione importante: stesa dei tarocchi"
+            "label": "Decisione importante: stesa dei tarocchi",
+            "name": "Decisione importante"
           },
           {
             "id": "change",
-            "label": "Svolta nella vita: lettura dei tarocchi"
+            "label": "Svolta nella vita: lettura dei tarocchi",
+            "name": "Svolta nella vita"
           },
           {
             "id": "move",
-            "label": "Trasloco e nuovo inizio: tarocchi online"
+            "label": "Trasloco e nuovo inizio: tarocchi online",
+            "name": "Trasloco e nuovo inizio"
           },
           {
             "id": "priorities",
-            "label": "Stabilire le priorità: tarocchi online"
+            "label": "Stabilire le priorità: tarocchi online",
+            "name": "Stabilire le priorità"
           },
           {
             "id": "past",
-            "label": "Chiudere con il passato: lettura dei tarocchi"
+            "label": "Chiudere con il passato: lettura dei tarocchi",
+            "name": "Chiudere con il passato"
           }
         ]
       },
@@ -4973,23 +4990,28 @@
         "subtopics": [
           {
             "id": "identity",
-            "label": "Scoprire se stessi con i tarocchi"
+            "label": "Scoprire se stessi con i tarocchi",
+            "name": "Scoprire se stessi"
           },
           {
             "id": "blocks",
-            "label": "Sciogliere i blocchi: stesa dei tarocchi"
+            "label": "Sciogliere i blocchi: stesa dei tarocchi",
+            "name": "Sciogliere i blocchi"
           },
           {
             "id": "strengths",
-            "label": "Riconoscere i tuoi punti di forza"
+            "label": "Riconoscere i tuoi punti di forza",
+            "name": "Riconoscere i tuoi punti di forza"
           },
           {
             "id": "fears",
-            "label": "Superare le paure: tarocchi online"
+            "label": "Superare le paure: tarocchi online",
+            "name": "Superare le paure"
           },
           {
             "id": "goals",
-            "label": "Definire gli obiettivi: lettura dei tarocchi"
+            "label": "Definire gli obiettivi: lettura dei tarocchi",
+            "name": "Definire gli obiettivi"
           }
         ]
       },
@@ -5000,23 +5022,28 @@
         "subtopics": [
           {
             "id": "conflicts",
-            "label": "Conflitti familiari"
+            "label": "Conflitti familiari",
+            "name": "Conflitti familiari"
           },
           {
             "id": "parentChild",
-            "label": "Rapporto genitori-figli"
+            "label": "Rapporto genitori-figli",
+            "name": "Rapporto genitori-figli"
           },
           {
             "id": "friendships",
-            "label": "Amicizie"
+            "label": "Amicizie",
+            "name": "Amicizie"
           },
           {
             "id": "boundaries",
-            "label": "Porre dei limiti"
+            "label": "Porre dei limiti",
+            "name": "Porre dei limiti"
           },
           {
             "id": "reconciliation",
-            "label": "Riconciliazione"
+            "label": "Riconciliazione",
+            "name": "Riconciliazione"
           }
         ]
       },
@@ -5027,23 +5054,28 @@
         "subtopics": [
           {
             "id": "meaning",
-            "label": "Trovare il senso della vita"
+            "label": "Trovare il senso della vita",
+            "name": "Trovare il senso della vita"
           },
           {
             "id": "development",
-            "label": "Crescita spirituale"
+            "label": "Crescita spirituale",
+            "name": "Crescita spirituale"
           },
           {
             "id": "intuition",
-            "label": "Rafforzare l'intuizione"
+            "label": "Rafforzare l'intuizione",
+            "name": "Rafforzare l'intuizione"
           },
           {
             "id": "letGo",
-            "label": "Imparare a lasciar andare"
+            "label": "Imparare a lasciar andare",
+            "name": "Imparare a lasciar andare"
           },
           {
             "id": "peace",
-            "label": "Pace interiore"
+            "label": "Pace interiore",
+            "name": "Pace interiore"
           }
         ]
       },
@@ -5054,19 +5086,23 @@
         "subtopics": [
           {
             "id": "orientation",
-            "label": "Orientamento generale"
+            "label": "Orientamento generale",
+            "name": "Orientamento generale"
           },
           {
             "id": "daily",
-            "label": "Ispirazione del giorno"
+            "label": "Ispirazione del giorno",
+            "name": "Ispirazione del giorno"
           },
           {
             "id": "weekly",
-            "label": "Uno sguardo alla settimana"
+            "label": "Uno sguardo alla settimana",
+            "name": "Uno sguardo alla settimana"
           },
           {
             "id": "free",
-            "label": "Domanda libera"
+            "label": "Domanda libera",
+            "name": "Domanda libera"
           }
         ]
       }

@@ -73,7 +73,7 @@ export default async function CombinedCompatibilityPage(props: Props) {
         ]}
       />
 
-      <PageHeader title={t('combinedCompatibility.pageTitle')} intro={<p>{t('combinedCompatibility.pageDescription')}</p>} art={<CardFan ids={[19, 6, 18]} />} />
+      <PageHeader title={t('combinedCompatibility.pageTitle')} intro={<p>{t('combinedCompatibility.pageDescription')}</p>} art={<CardFan ids={[19, 6, 18]} />} artOnMobile={false} />
 
       <div className="grid gap-3 sm:gap-4 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:items-start">
         <I18nProvider locale={locale} messages={messages}>

@@ -1,5 +1,5 @@
 {
-  "version": "4a4964b063722f47",
+  "version": "09721e4182e53b61",
   "schema": 1,
   "lang": "es",
   "cards": [
@@ -4884,27 +4884,33 @@
         "subtopics": [
           {
             "id": "newLove",
-            "label": "Encontrar un nuevo amor"
+            "label": "Encontrar un nuevo amor",
+            "name": "Encontrar un nuevo amor"
           },
           {
             "id": "existing",
-            "label": "Relación actual: tarot del amor"
+            "label": "Relación actual: tarot del amor",
+            "name": "Relación actual"
           },
           {
             "id": "separation",
-            "label": "Separación y ruptura"
+            "label": "Separación y ruptura",
+            "name": "Separación y ruptura"
           },
           {
             "id": "trust",
-            "label": "Confianza y celos"
+            "label": "Confianza y celos",
+            "name": "Confianza y celos"
           },
           {
             "id": "distance",
-            "label": "Relación a distancia"
+            "label": "Relación a distancia",
+            "name": "Relación a distancia"
           },
           {
             "id": "selfLove",
-            "label": "Amor propio"
+            "label": "Amor propio",
+            "name": "Amor propio"
           }
         ]
       },
@@ -4915,27 +4921,33 @@
         "subtopics": [
           {
             "id": "change",
-            "label": "Cambio de trabajo"
+            "label": "Cambio de trabajo",
+            "name": "Cambio de trabajo"
           },
           {
             "id": "development",
-            "label": "Desarrollo profesional"
+            "label": "Desarrollo profesional",
+            "name": "Desarrollo profesional"
           },
           {
             "id": "climate",
-            "label": "Ambiente laboral"
+            "label": "Ambiente laboral",
+            "name": "Ambiente laboral"
           },
           {
             "id": "selfEmployed",
-            "label": "Trabajo por cuenta propia"
+            "label": "Trabajo por cuenta propia",
+            "name": "Trabajo por cuenta propia"
           },
           {
             "id": "finance",
-            "label": "Decisión financiera"
+            "label": "Decisión financiera",
+            "name": "Decisión financiera"
           },
           {
             "id": "balance",
-            "label": "Equilibrio entre vida y trabajo"
+            "label": "Equilibrio entre vida y trabajo",
+            "name": "Equilibrio entre vida y trabajo"
           }
         ]
       },
@@ -4946,23 +4958,28 @@
         "subtopics": [
           {
             "id": "important",
-            "label": "Decisión importante"
+            "label": "Decisión importante",
+            "name": "Decisión importante"
           },
           {
             "id": "change",
-            "label": "Cambio de vida"
+            "label": "Cambio de vida",
+            "name": "Cambio de vida"
           },
           {
             "id": "move",
-            "label": "Mudanza y nuevo comienzo"
+            "label": "Mudanza y nuevo comienzo",
+            "name": "Mudanza y nuevo comienzo"
           },
           {
             "id": "priorities",
-            "label": "Establecer prioridades"
+            "label": "Establecer prioridades",
+            "name": "Establecer prioridades"
           },
           {
             "id": "past",
-            "label": "Cerrar etapas del pasado"
+            "label": "Cerrar etapas del pasado",
+            "name": "Cerrar etapas del pasado"
           }
         ]
       },
@@ -4973,23 +4990,28 @@
         "subtopics": [
           {
             "id": "identity",
-            "label": "Autodescubrimiento"
+            "label": "Autodescubrimiento",
+            "name": "Autodescubrimiento"
           },
           {
             "id": "blocks",
-            "label": "Superar bloqueos"
+            "label": "Superar bloqueos",
+            "name": "Superar bloqueos"
           },
           {
             "id": "strengths",
-            "label": "Reconocer tus fortalezas"
+            "label": "Reconocer tus fortalezas",
+            "name": "Reconocer tus fortalezas"
           },
           {
             "id": "fears",
-            "label": "Superar miedos"
+            "label": "Superar miedos",
+            "name": "Superar miedos"
           },
           {
             "id": "goals",
-            "label": "Definir objetivos"
+            "label": "Definir objetivos",
+            "name": "Definir objetivos"
           }
         ]
       },
@@ -5000,23 +5022,28 @@
         "subtopics": [
           {
             "id": "conflicts",
-            "label": "Conflictos familiares"
+            "label": "Conflictos familiares",
+            "name": "Conflictos familiares"
           },
           {
             "id": "parentChild",
-            "label": "Relación entre padres e hijos"
+            "label": "Relación entre padres e hijos",
+            "name": "Relación entre padres e hijos"
           },
           {
             "id": "friendships",
-            "label": "Amistades"
+            "label": "Amistades",
+            "name": "Amistades"
           },
           {
             "id": "boundaries",
-            "label": "Poner límites"
+            "label": "Poner límites",
+            "name": "Poner límites"
           },
           {
             "id": "reconciliation",
-            "label": "Reconciliación"
+            "label": "Reconciliación",
+            "name": "Reconciliación"
           }
         ]
       },
@@ -5027,23 +5054,28 @@
         "subtopics": [
           {
             "id": "meaning",
-            "label": "Encontrar sentido a la vida"
+            "label": "Encontrar sentido a la vida",
+            "name": "Encontrar sentido a la vida"
           },
           {
             "id": "development",
-            "label": "Desarrollo espiritual"
+            "label": "Desarrollo espiritual",
+            "name": "Desarrollo espiritual"
           },
           {
             "id": "intuition",
-            "label": "Fortalecer la intuición"
+            "label": "Fortalecer la intuición",
+            "name": "Fortalecer la intuición"
           },
           {
             "id": "letGo",
-            "label": "Aprender a soltar"
+            "label": "Aprender a soltar",
+            "name": "Aprender a soltar"
           },
           {
             "id": "peace",
-            "label": "Paz interior"
+            "label": "Paz interior",
+            "name": "Paz interior"
           }
         ]
       },
@@ -5054,19 +5086,23 @@
         "subtopics": [
           {
             "id": "orientation",
-            "label": "Orientación general"
+            "label": "Orientación general",
+            "name": "Orientación general"
           },
           {
             "id": "daily",
-            "label": "Impulso del día"
+            "label": "Impulso del día",
+            "name": "Impulso del día"
           },
           {
             "id": "weekly",
-            "label": "Visión semanal"
+            "label": "Visión semanal",
+            "name": "Visión semanal"
           },
           {
             "id": "free",
-            "label": "Pregunta libre"
+            "label": "Pregunta libre",
+            "name": "Pregunta libre"
           }
         ]
       }

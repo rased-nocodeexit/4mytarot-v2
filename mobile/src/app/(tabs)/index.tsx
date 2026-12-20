@@ -44,7 +44,7 @@ export default function Today() {
   const { card } = useContent();
   const cardText = useCardText();
   const styles = useStyles();
-  const { width, tablet } = useLayout();
+  const { width, height, tablet } = useLayout();
   const daily = useDailyCard();
   const tools = useTools();
   // The account's language (e-mails, website) follows the app language.
@@ -55,7 +55,8 @@ export default function Today() {
   const info = card(daily.card.cardId);
   const revealed = daily.revealed;
   const reversed = daily.card.reversed;
-  const cardWidth = tablet ? 260 : Math.min(Math.round(width * 0.56), 240);
+  // Tablets: the card grows with the screen height (a fixed 260 left the lower half of a portrait iPad empty).
+  const cardWidth = tablet ? Math.max(260, Math.min(380, Math.round((height - 580) * 0.6))) : Math.min(Math.round(width * 0.56), 240);
   const now = new Date();
   const date = new Intl.DateTimeFormat(lang, { weekday: 'long', day: 'numeric', month: 'long' }).format(now);
   const name = status === 'signedIn' ? user?.displayName?.trim().split(/\s+/)[0] : null;
@@ -206,14 +207,24 @@ export default function Today() {
 
       {tablet ? (
         <View style={styles.columns}>
-          <View style={styles.left}>
+          <View style={[styles.left, { width: cardWidth + space.xl * 2 }]}>
             <Panel tone="feature" style={styles.stagePanel}>
               {cardStage}
             </Panel>
             {details ? <TodayAstro /> : null}
           </View>
-          {/* Before the reveal the sky fills the second column; afterwards the card's meaning. */}
-          <View style={styles.right}>{details ?? <TodayAstro />}</View>
+          {/* Before the reveal the sky and the ways to go on fill the second column; afterwards the card's meaning. */}
+          <View style={styles.right}>
+            {details ?? (
+              <>
+                <TodayAstro />
+                <Panel style={styles.next}>
+                  <Button label={t('today.layReading')} icon="layers-outline" onPress={() => router.navigate('/draw')} />
+                  {tools.quickDraw ? <Button kind="ghost" small icon="flash-outline" label={tools.quickDraw.label} onPress={() => router.push('/quick-draw' as Href)} /> : null}
+                </Panel>
+              </>
+            )}
+          </View>
         </View>
       ) : (
         <>
@@ -259,8 +270,9 @@ const useStyles = makeStyles((c) => ({
   actions: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   action: { flexGrow: 1, flexBasis: 160 },
   columns: { flexDirection: 'row', gap: space.xl, alignItems: 'flex-start' },
-  left: { width: 340, gap: space.lg },
+  left: { gap: space.lg },
   right: { flex: 1, gap: space.lg },
+  next: { gap: space.sm },
   offscreen: { position: 'absolute', left: -10000, top: 0 },
   shareEyebrow: { color: darkPalette.accent, fontFamily: fonts.bodyMedium, fontSize: 12, letterSpacing: 1.6, textAlign: 'center' },
   shareName: { fontFamily: fonts.display, fontSize: 34, lineHeight: 38, color: darkPalette.ink, textAlign: 'center' },
