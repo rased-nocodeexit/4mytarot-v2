@@ -9,7 +9,6 @@
  * inline toast chips. Lumen settings layout: one card per section, label column on wide
  * screens, a sticky section nav on the profile page (SettingsNav).
  */
-import * as Dialog from '@radix-ui/react-dialog'
 import {
   AlertCircle,
   AlertTriangle,
@@ -31,20 +30,21 @@ import {
   Sunrise,
   Trash2,
   User,
-  X,
 } from 'lucide-react'
 import Link from 'next/link'
-import { useEffect, useId, useState, type ReactNode } from 'react'
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { useAccount } from '@/features/session/client'
 import { useI18n } from '@/i18n/client'
 import { SETTINGS_COPY } from '@/features/newsletter/copy'
 import { WESTERN_SIGNS } from '@/routes/astro'
 import { LOCALES, LOCALE_NAMES, type Locale } from '@/routes/locales'
 import { href, type Route } from '@/routes/registry'
+import { useSignOutSubmit } from '@/shell/signOut.client'
 import { cn } from '@/ui/cn'
+import { DialogClose, DialogShell, confirmDialog, dialogActions, dialogButton, successDialog, toast } from '@/ui/dialog'
 import { Button, buttonClass } from '@/ui/primitives'
 import { ApiError, memberApi, type ProfileUpdate } from '../client'
-import { IconTile, StatusPill, dangerButton, dialogOverlay, dialogPanel, errorText, inputClass, labelClass, successText, type Tone } from '../ui'
+import { IconTile, StatusPill, dangerButton, errorText, inputClass, labelClass, successText, type Tone } from '../ui'
 
 const FLAGS: Record<Locale, string> = {
   de: '🇩🇪',
@@ -318,9 +318,7 @@ export function AccountSettings({ locale, account, variant, route }: { locale: L
         window.location.assign(href(language, route))
         return
       }
-      setMsg({
-        text: `${t('profile.saved')} – ${t('profile.savedDescription')}`,
-      })
+      void successDialog({ icon: 'user', title: t('dialog.account.savedTitle'), description: t('dialog.account.savedText') })
     } catch {
       setMsg({
         text: `${t('profile.errorTitle')}: ${t('profile.errorDescription')}`,
@@ -458,10 +456,27 @@ export function AstroSettings({ locale, astro }: { locale: Locale; astro: AstroI
   const id = useId()
   const [signs, setSigns] = useState(astro.signs)
   const [birth, setBirth] = useState(astro.birth)
+  /** What the server holds (removing any of it asks first). */
+  const [stored, setStored] = useState(astro)
   const [saving, setSaving] = useState(false)
   const [msg, setMsg] = useState<Msg>(null)
 
   const save = async () => {
+    // Clearing a sign or a birth detail that was stored is a removal: ask first.
+    const removes =
+      (['sun', 'moon', 'rising'] as const).some((k) => stored.signs[k] && !signs[k]) ||
+      (['date', 'time', 'place'] as const).some((k) => stored.birth[k] && !String(birth[k] ?? '').trim())
+    if (
+      removes &&
+      !(await confirmDialog({
+        tone: 'danger',
+        icon: 'trash',
+        title: t('dialog.birth.removeTitle'),
+        description: t('dialog.birth.removeText'),
+        confirmLabel: t('dialog.birth.remove'),
+      }))
+    )
+      return
     setSaving(true)
     setMsg(null)
     try {
@@ -478,9 +493,8 @@ export function AstroSettings({ locale, astro }: { locale: Locale; astro: AstroI
         },
       }
       await memberApi.updateProfile(update)
-      setMsg({
-        text: `${t('astroProfile.saved')} – ${t('astroProfile.savedDescription')}`,
-      })
+      setStored({ signs: update.signs as AstroInfo['signs'], birth: update.birth as AstroInfo['birth'] })
+      toast(t('astroProfile.saved'))
     } catch {
       setMsg({
         text: `${t('profile.errorTitle')}: ${t('profile.errorDescription')}`,
@@ -628,7 +642,9 @@ export function EmailPreferences({ prefs }: { prefs: EmailPrefs }) {
     setMsg(null)
     try {
       await memberApi.updateProfile({ emailOptIns: { [key]: value } })
-      setMsg({ text: t('profile.saved') })
+      const option = OPT_INS.find((o) => o.key === key)
+      const name = option?.label ? t(option.label) : SETTINGS_COPY[locale].label
+      toast(t(value ? 'dialog.pref.on' : 'dialog.pref.off', { name }))
     } catch {
       setOptIns(before)
       setMsg({
@@ -644,9 +660,7 @@ export function EmailPreferences({ prefs }: { prefs: EmailPrefs }) {
     setMsg(null)
     try {
       await memberApi.updateProfile({ weeklyImpulseTheme: value })
-      setMsg({
-        text: `${t('weeklyImpulse.themeChanged')} – ${t('weeklyImpulse.themeChangedDescription')}`,
-      })
+      toast(t('weeklyImpulse.themeChanged'))
     } catch {
       setTheme(before)
       setMsg({
@@ -738,9 +752,7 @@ export function PasswordChange({ locale }: { locale: Locale }) {
       setCurrent('')
       setNext('')
       setConfirm('')
-      setMsg({
-        text: `${t('auth.passwordResetSuccess')} – ${t('auth.passwordResetSuccessDescription')}`,
-      })
+      void successDialog({ icon: 'shield', title: t('dialog.password.savedTitle'), description: t('dialog.password.savedText') })
     } catch (err) {
       const code = err instanceof ApiError ? err.code : null
       setMsg({
@@ -809,6 +821,7 @@ export function PasswordChange({ locale }: { locale: Locale }) {
 /** Sign-out + account deletion with password confirmation (v1 delete-account). */
 export function DangerZone({ locale }: { locale: Locale }) {
   const { t } = useI18n()
+  const signOut = useSignOutSubmit(t('auth.logout'))
   const { user } = useAccount()
   const needsPassword = user?.hasPassword !== false
   const id = useId()
@@ -816,6 +829,8 @@ export function DangerZone({ locale }: { locale: Locale }) {
   const [password, setPassword] = useState('')
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<Msg>(null)
+  const passwordRef = useRef<HTMLInputElement>(null)
+  const cancelRef = useRef<HTMLButtonElement>(null)
 
   const remove = async () => {
     if (needsPassword && !password) return setMsg({ text: t('dashboard.passwordRequired'), error: true })
@@ -845,7 +860,7 @@ export function DangerZone({ locale }: { locale: Locale }) {
             <p className="font-bold text-ink">{t('auth.logout')}</p>
             <p className="text-sm text-ink-muted">{t('dashboard.logoutDescription')}</p>
           </div>
-          <form action="/api/auth/signout" method="post">
+          <form action="/api/auth/signout" method="post" onSubmit={signOut}>
             <Button type="submit" variant="secondary" className="w-fit shrink-0">
               <LogOut className="size-4" aria-hidden />
               {t('auth.logout')}
@@ -858,72 +873,60 @@ export function DangerZone({ locale }: { locale: Locale }) {
             <p className={cn('font-bold', errorText)}>{t('dashboard.deleteAccount')}</p>
             <p className="text-sm text-ink-muted">{t('dashboard.deleteAccountDescription')}</p>
           </div>
-          <Dialog.Root
+          <Button className={cn('w-fit shrink-0', dangerButton)} aria-haspopup="dialog" onClick={() => setOpen(true)}>
+            <Trash2 className="size-4" aria-hidden />
+            {t('dashboard.deleteAccount')}
+          </Button>
+          <DialogShell
             open={open}
             onOpenChange={(o) => {
+              if (busy) return
               setOpen(o)
               if (!o) {
                 setPassword('')
                 setMsg(null)
               }
             }}
+            role="alertdialog"
+            tone="danger"
+            icon="trash"
+            title={t('dashboard.deleteAccountConfirmTitle')}
+            description={t('dashboard.deleteAccountConfirm')}
+            initialFocus={needsPassword ? passwordRef : cancelRef}
           >
-            <Dialog.Trigger asChild>
-              <Button className={cn('w-fit shrink-0', dangerButton)}>
-                <Trash2 className="size-4" aria-hidden />
-                {t('dashboard.deleteAccount')}
-              </Button>
-            </Dialog.Trigger>
-            <Dialog.Portal>
-              <Dialog.Overlay className={dialogOverlay} />
-              <Dialog.Content className={dialogPanel}>
-                <div className="flex items-start justify-between gap-4">
-                  <IconTile tone="danger" size="lg">
-                    <Trash2 />
-                  </IconTile>
-                  <Dialog.Close
-                    className="-mr-2 -mt-2 grid size-11 place-items-center rounded-full text-ink-muted transition hover:bg-surface-sunken hover:text-ink"
-                    aria-label={t('common.cancel')}
-                  >
-                    <X className="size-5" aria-hidden />
-                  </Dialog.Close>
-                </div>
-                <Dialog.Title className="mt-5 font-serif text-2xl text-ink">{t('dashboard.deleteAccountConfirmTitle')}</Dialog.Title>
-                <Dialog.Description className="mt-2 text-sm leading-relaxed text-ink-muted">{t('dashboard.deleteAccountConfirm')}</Dialog.Description>
-                <form
-                  className="mt-6 space-y-4"
-                  onSubmit={(e) => {
-                    e.preventDefault()
-                    void remove()
-                  }}
-                >
-                  {needsPassword ? (
-                  <Field id={`${id}-pw`} label={t('dashboard.enterPassword')}>
-                    <input
-                      id={`${id}-pw`}
-                      type="password"
-                      autoComplete="current-password"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      placeholder={t('auth.password')}
-                      className={inputClass}
-                    />
-                  </Field>
-                  ) : null}
-                  <Status msg={msg} />
-                  <div className="flex flex-col-reverse gap-2 pt-2 sm:flex-row sm:justify-end">
-                    <Dialog.Close asChild>
-                      <Button variant="ghost">{t('common.cancel')}</Button>
-                    </Dialog.Close>
-                    <Button type="submit" disabled={busy || !password} className={dangerButton}>
-                      {busy ? <Loader2 className="size-4 animate-spin motion-reduce:animate-none" aria-hidden /> : null}
-                      {t('dashboard.confirmDelete')}
-                    </Button>
-                  </div>
-                </form>
-              </Dialog.Content>
-            </Dialog.Portal>
-          </Dialog.Root>
+            <form
+              className="space-y-4 text-left"
+              onSubmit={(e) => {
+                e.preventDefault()
+                void remove()
+              }}
+            >
+              {needsPassword ? (
+                <Field id={`${id}-pw`} label={t('dashboard.enterPassword')}>
+                  <input
+                    ref={passwordRef}
+                    id={`${id}-pw`}
+                    type="password"
+                    autoComplete="current-password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    placeholder={t('auth.password')}
+                    className={inputClass}
+                  />
+                </Field>
+              ) : null}
+              <Status msg={msg} />
+              <div className={cn(dialogActions, 'mt-2')}>
+                <button type="submit" disabled={busy || (needsPassword && !password)} className={dialogButton.danger}>
+                  {busy ? <Loader2 className="size-4 animate-spin motion-reduce:animate-none" aria-hidden /> : null}
+                  {t('dashboard.confirmDelete')}
+                </button>
+                <DialogClose ref={cancelRef} className={dialogButton.secondary} disabled={busy}>
+                  {t('common.cancel')}
+                </DialogClose>
+              </div>
+            </form>
+          </DialogShell>
         </div>
       </div>
     </Card>

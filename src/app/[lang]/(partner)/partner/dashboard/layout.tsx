@@ -6,6 +6,7 @@ import { loadPartnerPortal } from '@/features/affiliate/portal/data'
 import { PartnerCrumb, type NavGroup } from '@/features/affiliate/portal/PartnerNav.client'
 import { AppBar, AppFooter, appColumn } from '@/features/member/shell/AppChrome'
 import { AppNav, SignOutButton, type AppNavGroup } from '@/features/member/shell/AppNav.client'
+import { SignOutForm } from '@/shell/SignOutForm.client'
 import { Avatar } from '@/features/member/ui'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
@@ -66,7 +67,7 @@ async function AccountChip({
             {labels.backToSite}
           </Link>
         </div>
-        <form action="/api/auth/signout" method="post" className="mt-1 border-t border-line pt-1">
+        <SignOutForm label={labels.logout} className="mt-1 border-t border-line pt-1">
           <button
             type="submit"
             className="flex h-11 w-full items-center gap-3 rounded-2xl px-3 text-left text-sm font-semibold text-[hsl(4_70%_42%)] transition hover:bg-[hsl(4_90%_96%)] dark:text-rose-300 dark:hover:bg-rose-400/10"
@@ -74,7 +75,7 @@ async function AccountChip({
             <LogOut className="size-4" aria-hidden />
             {labels.logout}
           </button>
-        </form>
+        </SignOutForm>
       </div>
     </details>
   )

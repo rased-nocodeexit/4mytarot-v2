@@ -45,4 +45,7 @@ export const dialogsDe = {
   'dialog.card.next': 'Nächste Karte',
   'dialog.card.count': 'Karte {index} von {total}',
   'dialog.card.enlarge': '{name} vergrössert ansehen',
+  'dialog.note.deleteTitle': 'Notiz löschen?',
+  'dialog.note.deleteText': 'Du hast den Text geleert. Beim Speichern wird er endgültig gelöscht.',
+  'dialog.note.delete': 'Löschen',
 } as const

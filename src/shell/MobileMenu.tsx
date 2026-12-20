@@ -10,6 +10,7 @@ import type { Locale } from '@/routes/locales'
 import { Logo } from '@/ui/Logo'
 import { buttonClass } from '@/ui/primitives'
 import type { NavModel } from './navigation'
+import { useSignOutSubmit } from './signOut.client'
 import { displayName, useSessionInfo, type SessionInfo } from './useSessionInfo'
 
 /**
@@ -143,6 +144,7 @@ const accountRow = 'flex min-h-11 items-center gap-3 text-[1rem] text-ink no-und
 
 function SignedIn({ nav, user }: { nav: NavModel; user: NonNullable<SessionInfo['user']> }) {
   const roles = user.roles ?? []
+  const signOut = useSignOutSubmit(nav.labels.logout)
   return (
     <div className="relative shrink-0 border-t border-line px-5 pb-1 pt-4">
       <p className="mb-1 flex items-center gap-2 text-[0.8rem] text-ink-muted">
@@ -171,7 +173,7 @@ function SignedIn({ nav, user }: { nav: NavModel; user: NonNullable<SessionInfo[
           </li>
         ) : null}
         <li>
-          <form action="/api/auth/signout" method="post">
+          <form action="/api/auth/signout" method="post" onSubmit={signOut}>
             <button type="submit" className={`${accountRow} w-full text-left text-rose-500`}>
               <LogOut className="size-4" aria-hidden />
               {nav.labels.logout}

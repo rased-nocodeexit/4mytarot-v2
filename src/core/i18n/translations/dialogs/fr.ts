@@ -42,4 +42,7 @@ export const dialogsFr = {
   'dialog.card.next': 'Carte suivante',
   'dialog.card.count': 'Carte {index} sur {total}',
   'dialog.card.enlarge': 'Voir {name} en grand',
+  'dialog.note.deleteTitle': 'Supprimer ta note ?',
+  'dialog.note.deleteText': "Tu as vidé le texte. En enregistrant maintenant, il sera supprimé définitivement.",
+  'dialog.note.delete': 'Supprimer',
 } as const

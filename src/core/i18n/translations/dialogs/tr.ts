@@ -42,4 +42,7 @@ export const dialogsTr = {
   'dialog.card.next': 'Sonraki kart',
   'dialog.card.count': 'Kart {index} / {total}',
   'dialog.card.enlarge': '{name} kartını büyüt',
+  'dialog.note.deleteTitle': 'Not silinsin mi?',
+  'dialog.note.deleteText': 'Metni boşalttın. Şimdi kaydedersen kalıcı olarak silinir.',
+  'dialog.note.delete': 'Sil',
 } as const

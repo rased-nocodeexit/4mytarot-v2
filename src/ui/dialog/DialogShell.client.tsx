@@ -75,6 +75,9 @@ export const dialogButton = {
   ghost: cn(BTN, 'font-medium text-ink-muted hover:bg-ink/[0.06] hover:text-ink'),
 }
 
+/** The button row (stacked on phones with the main action on top; a row from sm, main action right). */
+export const dialogActions = 'mt-7 flex flex-col gap-2.5 sm:flex-row-reverse sm:justify-start sm:gap-3'
+
 export function DialogShell({
   open,
   onOpenChange,
@@ -174,7 +177,7 @@ export function DialogShell({
               ) : null}
             </div>
             {children ? <div className="mt-6">{children}</div> : null}
-            {actions ? <div className="mt-7 flex flex-col gap-2.5 sm:flex-row-reverse sm:justify-start sm:gap-3">{actions}</div> : null}
+            {actions ? <div className={dialogActions}>{actions}</div> : null}
           </RD.Content>
         </RD.Overlay>
       </RD.Portal>

@@ -1,8 +1,10 @@
 'use client'
 
 import { useState } from 'react'
-import { Check, Link2Off, Loader2, Share2 } from 'lucide-react'
+import { Link2Off, Loader2, Share2 } from 'lucide-react'
+import { useI18n } from '@/i18n/client'
 import { cn } from '@/ui/cn'
+import { confirmDialog, confirmThen, copyText, successDialog, toast } from '@/ui/dialog'
 import { buttonClass } from '@/ui/primitives'
 
 /** What the share API needs (POST /api/share). */
@@ -10,10 +12,10 @@ export type ShareRequest =
   { kind: 'compatibility'; id: string; lang: string } | { kind: 'astroChart'; sunSign: string; moonSign: string; risingSign: string | null; lang: string }
 
 /**
- * "Teilen" (v1 strings astroChart.share / eastWest.share): creates the public link, then opens
- * the system share sheet where there is one (phones), else copies the link. The status
- * (copied / error) is announced politely. Once a link exists, "disable link" withdraws it
- * (DELETE /api/share); sharing again makes a new one.
+ * "Teilen" (v1 strings astroChart.share / eastWest.share): creates the public link and shows
+ * it in the site's success dialog (copy field; "Teilen …" opens the system share sheet where
+ * there is one). Once a link exists, "disable link" withdraws it (DELETE /api/share) after a
+ * destructive confirm; sharing again makes a new one. Outcomes come as toasts.
  */
 export function ShareButton({
   request,
@@ -31,12 +33,14 @@ export function ShareButton({
   iconOnly?: boolean
   className?: string
 }) {
-  const [state, setState] = useState<'idle' | 'busy' | 'copied' | 'error' | 'revoked'>('idle')
+  const { t } = useI18n()
+  const [state, setState] = useState<'idle' | 'busy'>('idle')
   const [hasLink, setHasLink] = useState(false)
 
   async function share() {
     if (state === 'busy') return
     setState('busy')
+    let url: string
     try {
       const res = await fetch('/api/share', {
         method: 'POST',
@@ -46,47 +50,70 @@ export function ShareButton({
       })
       const data = (await res.json().catch(() => ({}))) as { url?: string }
       if (!res.ok || !data.url) throw new Error(`HTTP ${res.status}`)
+      url = data.url
       setHasLink(true)
-      if (typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches) {
-        try {
-          await navigator.share({ url: data.url, title })
-          setState('idle')
-          return
-        } catch (error) {
-          // The user closed the sheet: nothing to report. Any other failure falls back to copying.
-          if (error instanceof DOMException && error.name === 'AbortError') {
-            setState('idle')
-            return
-          }
-        }
-      }
-      await navigator.clipboard.writeText(data.url)
-      setState('copied')
-      window.setTimeout(() => setState((s) => (s === 'copied' ? 'idle' : s)), 2500)
     } catch {
-      setState('error')
+      toast(labels.error, { tone: 'error' })
+      return
+    } finally {
+      setState('idle')
+    }
+    // The link is made: show it (copy field), with the system share sheet where there is one.
+    const canShare = typeof navigator.share === 'function'
+    const choice = await successDialog({
+      icon: 'link',
+      title: t('dialog.share.title'),
+      description: t('dialog.share.text'),
+      copyValue: url,
+      actions: canShare
+        ? [
+            { id: 'share', label: t('dialog.share.via'), primary: true },
+            { id: 'done', label: t('dialog.done') },
+          ]
+        : [{ id: 'done', label: t('dialog.done'), primary: true }],
+    })
+    if (choice === 'share') {
+      try {
+        await navigator.share({ url, title })
+      } catch (error) {
+        // Closing the sheet is no error; anything else falls back to copying.
+        if (!(error instanceof DOMException && error.name === 'AbortError') && (await copyText(url))) toast(labels.copied)
+      }
     }
   }
 
   async function revoke() {
     if (state === 'busy') return
-    setState('busy')
-    try {
-      const res = await fetch('/api/share', {
-        method: 'DELETE',
-        headers: { 'Content-Type': 'application/json' },
-        credentials: 'same-origin',
-        body: JSON.stringify(request),
-      })
-      if (!res.ok) throw new Error(`HTTP ${res.status}`)
-      setHasLink(false)
-      setState('revoked')
-    } catch {
-      setState('error')
-    }
+    const ok = await confirmThen(
+      { confirm: confirmDialog, toast },
+      {
+        tone: 'danger',
+        icon: 'unlink',
+        title: t('dialog.revoke.title'),
+        description: t('dialog.revoke.text'),
+        confirmLabel: labels.revoke,
+        done: labels.revoked,
+        failed: labels.error,
+      },
+      async () => {
+        setState('busy')
+        try {
+          const res = await fetch('/api/share', {
+            method: 'DELETE',
+            headers: { 'Content-Type': 'application/json' },
+            credentials: 'same-origin',
+            body: JSON.stringify(request),
+          })
+          if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        } finally {
+          setState('idle')
+        }
+      },
+    )
+    if (ok) setHasLink(false)
   }
 
-  const Icon = state === 'busy' ? Loader2 : state === 'copied' ? Check : Share2
+  const Icon = state === 'busy' ? Loader2 : Share2
   return (
     <>
       <button
@@ -106,17 +133,6 @@ export function ShareButton({
           {labels.revoke}
         </button>
       ) : null}
-      <span
-        role="status"
-        aria-live="polite"
-        className={cn(
-          'text-sm font-semibold',
-          state === 'error' ? 'text-[hsl(4_70%_45%)] dark:text-[hsl(4_90%_72%)]' : 'text-accent',
-          state !== 'copied' && state !== 'error' && state !== 'revoked' && 'sr-only',
-        )}
-      >
-        {state === 'copied' ? labels.copied : state === 'error' ? labels.error : state === 'revoked' ? (labels.revoked ?? '') : ''}
-      </span>
     </>
   )
 }

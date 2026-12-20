@@ -42,4 +42,7 @@ export const dialogsEn = {
   'dialog.card.next': 'Next card',
   'dialog.card.count': 'Card {index} of {total}',
   'dialog.card.enlarge': 'View {name} larger',
+  'dialog.note.deleteTitle': 'Delete your note?',
+  'dialog.note.deleteText': 'You cleared the text. Saving now deletes it for good.',
+  'dialog.note.delete': 'Delete',
 } as const

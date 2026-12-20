@@ -4,7 +4,7 @@
  */
 export { confirmDialog, confirmThen, dialogs, successDialog, toast } from './store'
 export type { ConfirmOptions, DialogIcon, DialogTone, SuccessAction, SuccessOptions, ToastTone } from './store'
-export { DialogClose, DialogShell, dialogButton } from './DialogShell.client'
+export { DialogClose, DialogShell, dialogActions, dialogButton } from './DialogShell.client'
 export { copyText } from './DialogHost.client'
 export { useLeaveGuard } from './useLeaveGuard.client'
 export { guardedDestination, readingInProgress } from './leave'

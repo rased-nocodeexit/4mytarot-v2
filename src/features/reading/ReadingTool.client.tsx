@@ -37,6 +37,7 @@ import { accountApi, useAccount } from '@/features/session/client'
 import { I18nProvider, useI18n } from '@/i18n/client'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
+import { useLeaveGuard } from '@/ui/dialog'
 import { CardArt } from '@/ui/page'
 import { buttonClass } from '@/ui/primitives'
 import { CardBack } from '@/ui/TarotCardImage'
@@ -178,6 +179,8 @@ function Reading({ locale, links }: { locale: Locale; links: ReadingLinks }) {
 
   const config = LAYOUTS[layout]
   const allRevealed = cards.length > 0 && revealedCount === config.cardCount
+  // Cards on the table, not all turned yet: leaving asks first (the result view guards itself).
+  useLeaveGuard(cards.length > 0 && !allRevealed, () => ({ title: t('dialog.leaveReading.title'), description: t('dialog.leaveReading.text'), confirmLabel: t('dialog.leave'), cancelLabel: t('dialog.stay') }))
   const topicLabel = topic ? t(topicKey(topic)) : ''
   const subtopicLabel = topic && subtopic ? t(subtopicKey(topic, subtopic)) : ''
 

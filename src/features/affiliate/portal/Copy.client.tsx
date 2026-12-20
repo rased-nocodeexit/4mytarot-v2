@@ -3,16 +3,8 @@
 import { Check, Copy, Link as LinkIcon, Tag } from 'lucide-react'
 import { useState } from 'react'
 import { cn } from '@/ui/cn'
+import { copyText, toast } from '@/ui/dialog'
 import { buttonClass } from '@/ui/primitives'
-
-async function copyText(value: string): Promise<boolean> {
-  try {
-    await navigator.clipboard.writeText(value)
-    return true
-  } catch {
-    return false // clipboard blocked — the value stays selectable
-  }
-}
 
 function CopyButton({ value, copyLabel, copiedLabel }: { value: string; copyLabel: string; copiedLabel: string }) {
   const [copied, setCopied] = useState(false)
@@ -20,8 +12,10 @@ function CopyButton({ value, copyLabel, copiedLabel }: { value: string; copyLabe
     <button
       type="button"
       onClick={async () => {
+        // Clipboard blocked even with the fallback: the value stays selectable in the field.
         if (await copyText(value)) {
           setCopied(true)
+          toast(copiedLabel)
           window.setTimeout(() => setCopied(false), 2000)
         }
       }}

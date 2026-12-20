@@ -2,6 +2,8 @@
 
 import { Download, Loader2 } from 'lucide-react'
 import { useEffect, useState, type MouseEvent } from 'react'
+import { useI18n } from '@/i18n/client'
+import { toast } from '@/ui/dialog'
 
 /**
  * Download of one credit-note PDF (v1 PartnerStatements). A plain link without JavaScript;
@@ -9,6 +11,7 @@ import { useEffect, useState, type MouseEvent } from 'react'
  * message instead of an error page in a new tab.
  */
 export function StatementDownload({ href, label, errorLabel, filename }: { href: string; label: string; errorLabel: string; filename: string }) {
+  const { t } = useI18n()
   const [busy, setBusy] = useState(false)
   const [failed, setFailed] = useState(false)
 
@@ -36,6 +39,7 @@ export function StatementDownload({ href, label, errorLabel, filename }: { href:
       a.click()
       a.remove()
       window.setTimeout(() => URL.revokeObjectURL(url), 10_000)
+      toast(t('common.downloadStarted'))
     } catch {
       setFailed(true)
     } finally {

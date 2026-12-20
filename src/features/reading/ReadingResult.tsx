@@ -46,6 +46,7 @@ import { accountApi, useAccount, type ReadingUnlock } from '@/features/session/c
 import { I18nProvider, useI18n } from '@/i18n/client'
 import type { Locale } from '@/routes/locales'
 import { cn } from '@/ui/cn'
+import { confirmDialog, successDialog, useLeaveGuard } from '@/ui/dialog'
 import { buttonClass } from '@/ui/primitives'
 import { TarotCardImage } from '@/ui/TarotCardImage'
 import { gtm } from './client-utils'
@@ -220,6 +221,30 @@ function ResultView({
   const [savedId, setSavedId] = useState<string | null>(null)
   const [pdfBusy, setPdfBusy] = useState(false)
 
+  // An unsaved result is lost when the visitor follows a link away: ask first ("Bleiben" / "Verlassen").
+  useLeaveGuard(savedId === null, () => ({
+    title: t('dialog.leaveReading.title'),
+    description: t('dialog.leaveReading.text'),
+    confirmLabel: t('dialog.leave'),
+    cancelLabel: t('dialog.stay'),
+  }))
+
+  /** "Neue Legung": a saved reading is safe; an unsaved one asks first. */
+  const startNewReading = async () => {
+    if (
+      savedId === null &&
+      !(await confirmDialog({
+        tone: 'danger',
+        icon: 'redraw',
+        title: t('dialog.redraw.title'),
+        description: t('dialog.redraw.text'),
+        confirmLabel: t('dialog.redraw.confirm'),
+      }))
+    )
+      return
+    onNewReading()
+  }
+
   const config = LAYOUTS[layout]
   const isPremiumLayout = config.isPremium
   // Paid sections: hidden behind a placeholder unless the server unlocked this reading.
@@ -301,7 +326,17 @@ function ResultView({
       })
       setSavedId(id)
       gtm.readingSaved(id, topic)
-      show({ title: t('tarotResult.saved'), description: t('tarotResult.savedDesc') })
+      const first = cards[0]
+      void successDialog({
+        icon: 'journal',
+        art: first ? { cardId: first.id, alt: first.text.name, reversed: first.reversed } : undefined,
+        title: t('dialog.savedReading.title'),
+        description: t('dialog.savedReading.text'),
+        actions: [
+          { id: 'journal', label: t('dialog.savedReading.toJournal'), href: links.myReadings, primary: true },
+          { id: 'continue', label: t('dialog.continue') },
+        ],
+      })
     } catch (error) {
       show({ title: t('tarotResult.error'), description: error instanceof Error ? error.message : undefined, tone: 'error' })
     } finally {
@@ -342,7 +377,7 @@ function ResultView({
         premiumContent: premium,
       })
       gtm.pdfDownloaded()
-      show({ title: t('pdf.success'), description: t('pdf.successDesc') })
+      void successDialog({ icon: 'file', title: t('dialog.pdf.title'), description: t('dialog.pdf.text') })
     } catch {
       show({ title: t('pdf.error'), description: t('pdf.errorDesc'), tone: 'error' })
     } finally {
@@ -771,7 +806,7 @@ function ResultView({
           </nav>
 
           <div className="flex flex-col gap-2.5 rounded-3xl bg-surface-raised p-4 shadow-[var(--shadow-card)] ring-1 ring-line">
-            <button type="button" onClick={onNewReading} className={buttonClass('primary', 'lg', 'w-full')}>
+            <button type="button" onClick={() => void startNewReading()} className={buttonClass('primary', 'lg', 'w-full')}>
               <RefreshCcw className="size-4" aria-hidden />
               {t('legung.result.newReading')}
             </button>

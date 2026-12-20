@@ -3,6 +3,7 @@
 import { Handshake, Loader2, Save, Wallet } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import { useState, type ReactNode } from 'react'
+import { toast } from '@/ui/dialog'
 import { Button } from '@/ui/primitives'
 import { IconTile, Notice, inputClass as input, labelClass } from '@/features/member/ui'
 
@@ -76,7 +77,8 @@ export function PartnerAccountForm({ initial, labels, children }: { initial: Acc
         setSaved(next)
       }
       setPassword('')
-      setNotice({ ok: true, text: labels.saved })
+      setNotice(null)
+      toast(labels.saved)
       router.refresh()
     } catch {
       setNotice({ ok: false, text: labels.saveError })

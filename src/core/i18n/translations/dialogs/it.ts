@@ -42,4 +42,7 @@ export const dialogsIt = {
   'dialog.card.next': 'Carta successiva',
   'dialog.card.count': 'Carta {index} di {total}',
   'dialog.card.enlarge': 'Vedi {name} più grande',
+  'dialog.note.deleteTitle': 'Eliminare la nota?',
+  'dialog.note.deleteText': 'Hai svuotato il testo. Salvando ora verrà eliminato definitivamente.',
+  'dialog.note.delete': 'Elimina',
 } as const
