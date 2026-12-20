@@ -113,7 +113,8 @@ function BirthScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
         setPlace('');
         dialog.toast(t('dialog.birth.done'));
       }
-      setDone(true);
+      // Removing is confirmed by the toast; the inline note is for saving.
+      setDone(!clear);
       if (!clear && router.canGoBack()) router.back();
     } catch (e) {
       setErrors({ form: t(`errors.${isApiError(e) ? e.code : 'unknown'}`) });
@@ -211,8 +212,7 @@ function ManualSignsForm({ onSaving }: { onSaving: (key: string) => void }) {
       if (clear) {
         setSigns(next);
         dialog.toast(t('dialog.birth.signsDone'));
-      }
-      setMessage({ tone: 'success', text: `${t('astroPlus.web.astroProfile.saved')} – ${t('astroPlus.web.astroProfile.savedDescription')}` });
+      } else setMessage({ tone: 'success', text: `${t('astroPlus.web.astroProfile.saved')} – ${t('astroPlus.web.astroProfile.savedDescription')}` });
       if (!clear && router.canGoBack()) router.back();
     } catch (e) {
       setMessage({ tone: 'error', text: t(`errors.${isApiError(e) ? e.code : 'unknown'}`) });
