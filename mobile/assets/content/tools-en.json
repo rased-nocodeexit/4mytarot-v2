@@ -1,5 +1,5 @@
 {
-  "version": "3283ad91e6a9ce44",
+  "version": "f21fe0a656bebb42",
   "schema": 1,
   "lang": "en",
   "names": [
@@ -493,7 +493,7 @@
     ],
     "table": {
       "title": "Yes, no and maybe cards: all 78 at a glance",
-      "intro": "This table shows the yes/no leaning of every tarot card in the upright position. Click a card to read its full meaning."
+      "intro": "This table shows the yes/no leaning of every tarot card in the upright position. Tap a card to read its full meaning."
     },
     "faq": {
       "title": "Frequently asked questions",
@@ -1918,7 +1918,7 @@
       "items": [
         {
           "question": "What is my tarot year card for {year}?",
-          "answer": "It depends only on the day and month of your birthday. Add both to {year}, then add up the digits until the number is 22 or less. For a birthday on 14 March: {steps}, so {card}. The calculator above shows your card in one click."
+          "answer": "It depends only on the day and month of your birthday. Add both to {year}, then add up the digits until the number is 22 or less. For a birthday on 14 March: {steps}, so {card}. The calculator above shows your card with one tap."
         },
         {
           "question": "Which year cards are possible in {year}?",

@@ -24,6 +24,7 @@
  * Served by GET /api/app/v1/tools/<lang> and written to mobile/assets/content/tools-<lang>.json
  * by scripts/app/export-tools.ts. No server-only imports (the script runs under plain tsx).
  */
+import { forApp, forAppDeep } from './appWording'
 import { createHash } from 'node:crypto'
 import { BIRTH_CARD_COPY, fillBirthCard } from '@core/data/birthCardContent'
 import { LOVE_TAROT_COPY, fillCardNames } from '@core/data/loveTarotContent'
@@ -252,7 +253,7 @@ export async function buildRauhnaechte(season: number): Promise<AppRauhnaechte> 
     season,
     seasonLabel: label,
     title: RAUHNAECHTE_COPY.h1(label),
-    lead: RAUHNAECHTE_COPY.lead,
+    lead: forApp('de', RAUHNAECHTE_COPY.lead),
     nights: Array.from({ length: NIGHT_COUNT }, (_, night) => ({
       night: night + 1,
       label: nightLabel(night),
@@ -329,7 +330,7 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
         limitsText: yn.limitsText,
       },
       cards: names.map((name, id) => ({ id, answer: TAROT_YES_NO[id], text: yesNoExplanation(lang, name, TAROT_YES_NO[id]) })),
-      table: { title: yn.tableTitle, intro: yn.tableIntro },
+      table: { title: yn.tableTitle, intro: forApp(lang, yn.tableIntro) },
       faq: faqOf(yn.faq),
     },
     love: {
@@ -399,5 +400,6 @@ export async function buildAppTools(lang: Locale, season: number = rauhnachtSeas
     lifePath: buildLifePath(lang),
     ...(lang === 'de' ? { rauhnaechte: await buildRauhnaechte(season) } : {}),
   } satisfies Omit<AppTools, 'version'>
-  return { version: createHash('sha256').update(JSON.stringify(body)).digest('hex').slice(0, 16), ...body }
+  const worded = forAppDeep(lang, body)
+  return { version: createHash('sha256').update(JSON.stringify(worded)).digest('hex').slice(0, 16), ...worded }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "973e54e0ff3bb87b",
+  "version": "48827605aff92328",
   "schema": 1,
   "lang": "fr",
   "names": [
@@ -493,7 +493,7 @@
     ],
     "table": {
       "title": "Cartes oui, non et peut-être : les 78 en un coup d’œil",
-      "intro": "Le tableau montre la tendance de chaque carte à l’endroit. Clique sur une carte pour lire sa signification complète."
+      "intro": "Le tableau montre la tendance de chaque carte à l’endroit. Touche une carte pour lire sa signification complète."
     },
     "faq": {
       "title": "Questions fréquentes",
@@ -1906,7 +1906,7 @@
       "items": [
         {
           "question": "Quelle est ma carte de l’année {year} ?",
-          "answer": "Elle dépend seulement du jour et du mois de ton anniversaire. Ajoute-les à {year}, puis additionne les chiffres jusqu’à obtenir 22 ou moins. Pour un anniversaire le 14 mars : {steps}, donc {card}. Le calculateur en haut de la page te montre ta carte en un clic."
+          "answer": "Elle dépend seulement du jour et du mois de ton anniversaire. Ajoute-les à {year}, puis additionne les chiffres jusqu’à obtenir 22 ou moins. Pour un anniversaire le 14 mars : {steps}, donc {card}. Le calculateur en haut de la page te montre ta carte d’un simple toucher."
         },
         {
           "question": "Quelles cartes de l’année sont possibles en {year} ?",

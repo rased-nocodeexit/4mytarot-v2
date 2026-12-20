@@ -1,5 +1,5 @@
 {
-  "version": "b896da9ea85b55df",
+  "version": "3e5c490e3a4d640d",
   "schema": 1,
   "lang": "en",
   "cards": [
@@ -4499,7 +4499,7 @@
     ],
     "draw": {
       "title": "Draw your New Year spread online",
-      "intro": "Draw twelve cards for the twelve months and, if you like, a theme card. No card appears twice. Your cards stay saved in this browser, no account needed.",
+      "intro": "Draw twelve cards for the twelve months and, if you like, a theme card. No card appears twice. Your cards stay saved on this device, no account needed.",
       "drawMonths": "Draw 12 month cards",
       "drawMotto": "Draw the theme card",
       "mottoLabel": "Theme of the year",

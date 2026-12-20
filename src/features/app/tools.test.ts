@@ -9,6 +9,7 @@ import { yearCard } from '@core/utils/yearCard'
 import { QUICK_DRAW_COPY } from '@/features/reading/quickDrawCopy'
 import { LOCALES } from '@/routes/locales'
 import { buildAppTools } from './tools'
+import { forApp, forAppDeep } from './appWording'
 
 /** Every string anywhere in a value. */
 function strings(value: unknown, path = ''): [string, string][] {
@@ -98,7 +99,7 @@ describe('app tools bundle, milestone 5 (the rest of the tool pages)', () => {
   it.each(LOCALES)('carries the tables, lists and FAQs of the tool pages in %s, from the page copy', async (lang) => {
     const tools = await buildAppTools(lang, 2026)
     const yn = YES_NO_COPY[lang]
-    expect(tools.yesNo.table).toEqual({ title: yn.tableTitle, intro: yn.tableIntro })
+    expect(tools.yesNo.table).toEqual({ title: yn.tableTitle, intro: forApp(lang, yn.tableIntro) })
     expect(tools.yesNo.faq.title).toBe(GROUP_PAGE_LABELS[lang].faq)
     expect(tools.yesNo.faq.items.map((f) => f.question)).toEqual(yn.faq.map((f) => f.q.trim()))
     expect(tools.love.faq.items).toHaveLength(LOVE_TAROT_COPY[lang].faq.length)
@@ -111,7 +112,7 @@ describe('app tools bundle, milestone 5 (the rest of the tool pages)', () => {
     expect(tools.yearCard.list.heading).toContain('{card}')
     expect(tools.yearCard.list.sums).toContain('{sums}')
     expect(tools.yearCard.faq.items.some((f) => f.answer.includes('{year}'))).toBe(true)
-    expect(tools.quickDraw).toEqual(QUICK_DRAW_COPY[lang])
+    expect(tools.quickDraw).toEqual(forAppDeep(lang, QUICK_DRAW_COPY[lang]))
   }, 60_000)
 
   it('lists every birth-card number 2–22 with its cards, as the page table does', async () => {
@@ -120,5 +121,12 @@ describe('app tools bundle, milestone 5 (the rest of the tool pages)', () => {
     expect(rows.find((r) => r.number === 19)).toEqual({ number: 19, path: [19, 10, 1], personality: 19, middle: 10, soul: 1 })
     expect(rows.find((r) => r.number === 22)).toEqual({ number: 22, path: [22, 4], personality: 0, middle: null, soul: 4 })
     expect(rows.find((r) => r.number === 7)).toEqual({ number: 7, path: [7], personality: 7, middle: null, soul: 7 })
+  })
+})
+
+describe('app wording of website copy', () => {
+  it.each(LOCALES)('speaks of the device and tapping, never of a browser or clicking, in %s', async (lang) => {
+    const json = JSON.stringify(await buildAppTools(lang))
+    expect(json).not.toMatch(/browser|navegador|navigateur|tarayıcı|in one click|mit einem Klick|con un clic|en un clic|tek tıkla/i)
   })
 })

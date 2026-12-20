@@ -1,5 +1,5 @@
 {
-  "version": "ac13747cac6e14a1",
+  "version": "b8c8b07a374cdbee",
   "schema": 1,
   "lang": "it",
   "names": [
@@ -493,7 +493,7 @@
     ],
     "table": {
       "title": "Carte del sì, del no e del forse: tutte le 78",
-      "intro": "La tabella mostra la tendenza di ogni carta dritta. Clicca su una carta per il significato completo."
+      "intro": "La tabella mostra la tendenza di ogni carta dritta. Tocca una carta per il significato completo."
     },
     "faq": {
       "title": "Domande frequenti",
@@ -1906,7 +1906,7 @@
       "items": [
         {
           "question": "Qual è la mia carta dell’anno {year}?",
-          "answer": "Dipende solo dal giorno e dal mese del tuo compleanno. Somma entrambi a {year}, poi somma le cifre finché il numero è 22 o meno. Per un compleanno il 14 marzo: {steps}, quindi {card}. Il calcolatore in alto ti mostra la tua carta con un clic."
+          "answer": "Dipende solo dal giorno e dal mese del tuo compleanno. Somma entrambi a {year}, poi somma le cifre finché il numero è 22 o meno. Per un compleanno il 14 marzo: {steps}, quindi {card}. Il calcolatore in alto ti mostra la tua carta con un tocco."
         },
         {
           "question": "Quali carte dell’anno sono possibili nel {year}?",

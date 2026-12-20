@@ -1,5 +1,5 @@
 {
-  "version": "454a957923552174",
+  "version": "3455aa971ea5cfb0",
   "schema": 1,
   "lang": "es",
   "names": [
@@ -493,7 +493,7 @@
     ],
     "table": {
       "title": "Cartas de sí, no y quizás: las 78 de un vistazo",
-      "intro": "La tabla muestra la tendencia de cada carta al derecho. Haz clic en una carta para ver su significado completo."
+      "intro": "La tabla muestra la tendencia de cada carta al derecho. Toca una carta para ver su significado completo."
     },
     "faq": {
       "title": "Preguntas frecuentes",
@@ -1910,7 +1910,7 @@
       "items": [
         {
           "question": "¿Cuál es mi carta del año {year}?",
-          "answer": "Depende solo del día y el mes de tu cumpleaños. Suma los dos a {year} y después suma las cifras hasta que el número sea 22 o menos. Para un cumpleaños el 14 de marzo: {steps}, es decir, {card}. La calculadora de arriba te muestra tu carta con un clic."
+          "answer": "Depende solo del día y el mes de tu cumpleaños. Suma los dos a {year} y después suma las cifras hasta que el número sea 22 o menos. Para un cumpleaños el 14 de marzo: {steps}, es decir, {card}. La calculadora de arriba te muestra tu carta con un toque."
         },
         {
           "question": "¿Qué cartas del año son posibles en {year}?",

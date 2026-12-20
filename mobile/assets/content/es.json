@@ -1,5 +1,5 @@
 {
-  "version": "c2b6e9b4124269f1",
+  "version": "4a4964b063722f47",
   "schema": 1,
   "lang": "es",
   "cards": [
@@ -4577,7 +4577,7 @@
     ],
     "draw": {
       "title": "Haz tu tirada de Año Nuevo online",
-      "intro": "Saca doce cartas para los doce meses y, si quieres, una carta lema. Ninguna carta sale dos veces. Tus cartas se guardan en este navegador, sin registro.",
+      "intro": "Saca doce cartas para los doce meses y, si quieres, una carta lema. Ninguna carta sale dos veces. Tus cartas se guardan en este dispositivo, sin registro.",
       "drawMonths": "Sacar las 12 cartas de los meses",
       "drawMotto": "Sacar la carta lema",
       "mottoLabel": "Lema del año",

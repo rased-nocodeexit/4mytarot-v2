@@ -1,5 +1,5 @@
 {
-  "version": "756038c2b0ed379c",
+  "version": "0d01429d193380af",
   "schema": 1,
   "lang": "de",
   "cards": [
@@ -4499,7 +4499,7 @@
     ],
     "draw": {
       "title": "Neujahrslegung online legen",
-      "intro": "Zieh zwölf Karten für die zwölf Monate und, wenn du möchtest, eine Motto-Karte. Jede Karte kommt nur einmal vor. Deine Karten bleiben in diesem Browser gespeichert, ohne Anmeldung.",
+      "intro": "Zieh zwölf Karten für die zwölf Monate und, wenn du möchtest, eine Motto-Karte. Jede Karte kommt nur einmal vor. Deine Karten bleiben auf diesem Gerät gespeichert, ohne Anmeldung.",
       "drawMonths": "12 Monatskarten ziehen",
       "drawMotto": "Motto-Karte ziehen",
       "mottoLabel": "Motto des Jahres",

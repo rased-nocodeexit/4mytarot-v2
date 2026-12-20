@@ -1,5 +1,5 @@
 {
-  "version": "77b9ab2dd214b303",
+  "version": "bd01e48f341b3379",
   "schema": 1,
   "lang": "tr",
   "names": [
@@ -493,7 +493,7 @@
     ],
     "table": {
       "title": "Evet, hayır ve belki kartları: 78 kartın tamamı",
-      "intro": "Tablo her kartın düz konumdaki eğilimini gösterir. Ayrıntılı anlam için karta tıkla."
+      "intro": "Tablo her kartın düz konumdaki eğilimini gösterir. Ayrıntılı anlam için karta dokun."
     },
     "faq": {
       "title": "Sık sorulan sorular",
@@ -1906,7 +1906,7 @@
       "items": [
         {
           "question": "{year} yıl kartım hangisi?",
-          "answer": "Bu yalnızca doğum gününün gün ve ayına bağlıdır. İkisini {year} ile topla, sonra sayı 22 ya da daha küçük olana kadar rakamlarını topla. 14 Mart doğumlu biri için: {steps}, yani {card}. Yukarıdaki hesaplayıcı kartını tek tıkla gösterir."
+          "answer": "Bu yalnızca doğum gününün gün ve ayına bağlıdır. İkisini {year} ile topla, sonra sayı 22 ya da daha küçük olana kadar rakamlarını topla. 14 Mart doğumlu biri için: {steps}, yani {card}. Yukarıdaki hesaplayıcı kartını tek dokunuşla gösterir."
         },
         {
           "question": "{year} yılında hangi yıl kartları çıkabilir?",

@@ -1,5 +1,5 @@
 {
-  "version": "e813665fed9478d3",
+  "version": "35098718614f57c6",
   "schema": 1,
   "lang": "tr",
   "cards": [
@@ -4500,7 +4500,7 @@
     ],
     "draw": {
       "title": "Yılbaşı açılımını çevrim içi yap",
-      "intro": "On iki ay için on iki kart çek, istersen bir de motto kartı. Hiçbir kart iki kez çıkmaz. Kartların bu tarayıcıda kayıtlı kalır, üyelik gerekmez.",
+      "intro": "On iki ay için on iki kart çek, istersen bir de motto kartı. Hiçbir kart iki kez çıkmaz. Kartların bu cihazda kayıtlı kalır, üyelik gerekmez.",
       "drawMonths": "12 ay kartını çek",
       "drawMotto": "Motto kartını çek",
       "mottoLabel": "Yılın mottosu",

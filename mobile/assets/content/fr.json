@@ -1,5 +1,5 @@
 {
-  "version": "dbdae5df2fd6baeb",
+  "version": "779fad9e111db5ba",
   "schema": 1,
   "lang": "fr",
   "cards": [
@@ -4499,7 +4499,7 @@
     ],
     "draw": {
       "title": "Faire le tirage du Nouvel An en ligne",
-      "intro": "Tire douze cartes pour les douze mois et, si tu le souhaites, une carte devise. Aucune carte ne sort deux fois. Tes cartes restent enregistrées dans ce navigateur, sans inscription.",
+      "intro": "Tire douze cartes pour les douze mois et, si tu le souhaites, une carte devise. Aucune carte ne sort deux fois. Tes cartes restent enregistrées sur cet appareil, sans inscription.",
       "drawMonths": "Tirer les 12 cartes des mois",
       "drawMotto": "Tirer la carte devise",
       "mottoLabel": "Devise de l’année",

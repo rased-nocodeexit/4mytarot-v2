@@ -1,5 +1,5 @@
 {
-  "version": "29c758f859c48f4d",
+  "version": "9e2591d7a977268f",
   "schema": 1,
   "lang": "de",
   "names": [
@@ -493,7 +493,7 @@
     ],
     "table": {
       "title": "Ja-, Nein- und Vielleicht-Karten: alle 78 im Überblick",
-      "intro": "Diese Tabelle zeigt die Ja-Nein-Tendenz jeder Tarotkarte in aufrechter Lage. Ein Klick auf eine Karte führt zu ihrer ausführlichen Bedeutung."
+      "intro": "Diese Tabelle zeigt die Ja-Nein-Tendenz jeder Tarotkarte in aufrechter Lage. Tippe auf eine Karte, um ihre ausführliche Bedeutung zu lesen."
     },
     "faq": {
       "title": "Häufige Fragen",
@@ -1918,7 +1918,7 @@
       "items": [
         {
           "question": "Welche Jahreskarte habe ich {year}?",
-          "answer": "Das hängt nur von Tag und Monat deines Geburtstags ab. Zähle beides zu {year} hinzu und bilde die Quersumme, bis die Zahl höchstens 22 ist. Bei einem Geburtstag am 14. März: {steps}, also {card}. Der Rechner oben zeigt dir deine Karte mit einem Klick."
+          "answer": "Das hängt nur von Tag und Monat deines Geburtstags ab. Zähle beides zu {year} hinzu und bilde die Quersumme, bis die Zahl höchstens 22 ist. Bei einem Geburtstag am 14. März: {steps}, also {card}. Der Rechner oben zeigt dir deine Karte mit einem Tippen."
         },
         {
           "question": "Welche Jahreskarten sind {year} möglich?",
@@ -2267,7 +2267,7 @@
     "season": 2026,
     "seasonLabel": "2026/27",
     "title": "Rauhnächte 2026/27",
-    "lead": "Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht eine Tarotkarte und nimm dir die Frage dazu mit. Deine Karten bleiben in diesem Browser gespeichert, ganz ohne Anmeldung.",
+    "lead": "Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht eine Tarotkarte und nimm dir die Frage dazu mit. Deine Karten bleiben auf diesem Gerät gespeichert, ganz ohne Anmeldung.",
     "nights": [
       {
         "night": 1,
@@ -2444,7 +2444,7 @@
       "faq": [
         {
           "question": "Muss ich jede Nacht eine Karte ziehen?",
-          "answer": "Nein. Du kannst alle zwölf Karten an einem Abend ziehen oder eine verpasste Nacht nachholen. Die Karten bleiben in deinem Browser gespeichert, bis du sie zurücklegst."
+          "answer": "Nein. Du kannst alle zwölf Karten an einem Abend ziehen oder eine verpasste Nacht nachholen. Die Karten bleiben auf deinem Gerät gespeichert, bis du sie zurücklegst."
         },
         {
           "question": "Darf man in den Rauhnächten Wäsche waschen?",
