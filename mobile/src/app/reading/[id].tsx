@@ -5,6 +5,7 @@ import { View } from 'react-native';
 import { isApiError, type ApiErrorCode } from '@/api';
 import { useCardText } from '@/features/cardText';
 import { ResultCard } from '@/features/draw/ResultCard';
+import { confirmDeleteReading } from '@/features/dialogFlows';
 import { boardWidth } from '@/features/reading/logic';
 import { readingHtml } from '@/features/reading/pdf';
 import { ShareReading } from '@/features/reading/ShareReading';
@@ -19,6 +20,7 @@ import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
 import { Chip } from '@/ui/Chip';
+import { useDialog } from '@/ui/Dialog';
 import { Field } from '@/ui/Field';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
@@ -51,8 +53,8 @@ export default function ReadingDetail() {
   // A change of an account reading made offline is sent later (journalSync.ts).
   const [queued, setQueued] = useState(false);
   const [error, setError] = useState<ApiErrorCode | null>(null);
-  const [confirmDelete, setConfirmDelete] = useState(false);
   const [deleting, setDeleting] = useState(false);
+  const dialog = useDialog();
 
   if (!reading) {
     return (
@@ -86,14 +88,29 @@ export default function ReadingDetail() {
   };
 
   const doDelete = async () => {
-    setDeleting(true);
-    try {
-      await remove(reading.id);
+    let failure: unknown = null;
+    const result = await confirmDeleteReading({
+      t,
+      confirm: dialog.confirm,
+      remove: async () => {
+        setDeleting(true);
+        try {
+          await remove(reading.id);
+        } catch (e) {
+          failure = e;
+          throw e;
+        }
+      },
+    });
+    if (result === 'done') {
       haptics.success();
-      router.back();
-    } catch (e) {
+      dialog.toast(t('dialog.deleteReading.done'));
+      if (router.canGoBack()) router.back();
+      else router.replace('/journal');
+    } else if (result === 'failed') {
       setDeleting(false);
-      fail(e);
+      haptics.error();
+      fail(failure);
     }
   };
 
@@ -271,15 +288,7 @@ export default function ReadingDetail() {
         ) : null}
       </Panel>
 
-      {confirmDelete ? (
-        <Panel tone="danger">
-          <AppText>{t('journal.deleteConfirm')}</AppText>
-          <Button kind="danger" label={t('common.delete')} busy={deleting} onPress={doDelete} />
-          <Button kind="ghost" label={t('common.cancel')} onPress={() => setConfirmDelete(false)} />
-        </Panel>
-      ) : (
-        <Button kind="ghost" icon="trash-outline" label={t('journal.deleteReading')} onPress={() => setConfirmDelete(true)} />
-      )}
+      <Button kind="danger" icon="trash-outline" label={t('journal.deleteReading')} busy={deleting} onPress={() => void doDelete()} />
     </Screen>
   );
 }

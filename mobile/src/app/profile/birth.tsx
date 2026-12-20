@@ -11,6 +11,7 @@ import { moonSignOf, parseDate, sunSign, type Sign } from '@/lib/astro';
 import { useBirth } from '@/state/birth';
 import { useT, type ChosenSigns } from '@/state/settings';
 import { Button } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { Field } from '@/ui/Field';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
@@ -72,6 +73,7 @@ function BirthScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
   const t = useT();
   const styles = useStyles();
   const { birth, chosen, save } = useBirth();
+  const dialog = useDialog();
   const [date, setDate] = useState<DateParts>(() => partsOf(birth.date));
   const [time, setTime] = useState(birth.time ?? '');
   const [place, setPlace] = useState(birth.place ?? '');
@@ -85,6 +87,10 @@ function BirthScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
   const moon = iso && parseDate(iso) ? moonSignOf(iso, /^\d{2}:\d{2}$/.test(time.trim()) ? time.trim() : null) : null;
 
   const submit = async (clear = false) => {
+    if (clear) {
+      const ok = await dialog.confirm({ icon: 'trash-outline', title: t('dialog.birth.title'), message: t('dialog.birth.text'), confirmLabel: t('dialog.birth.confirm'), destructive: true });
+      if (!ok) return;
+    }
     const next: typeof errors = {};
     const thisYear = new Date().getFullYear();
     if (!clear && iso && (!parseDate(iso) || year < 1900 || year > thisYear)) next.date = t('birth.invalidDate');
@@ -105,8 +111,10 @@ function BirthScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
         setDate(emptyDate);
         setTime('');
         setPlace('');
+        dialog.toast(t('dialog.birth.done'));
       }
-      setDone(true);
+      // Removing is confirmed by the toast; the inline note is for saving.
+      setDone(!clear);
       if (!clear && router.canGoBack()) router.back();
     } catch (e) {
       setErrors({ form: t(`errors.${isApiError(e) ? e.code : 'unknown'}`) });
@@ -174,6 +182,7 @@ function BirthScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
 function ManualSignsForm({ onSaving }: { onSaving: (key: string) => void }) {
   const t = useT();
   const { chosen, saveSigns } = useBirth();
+  const dialog = useDialog();
   const [signs, setSigns] = useState<ChosenSigns>(chosen);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ tone: 'error' | 'success'; text: string } | null>(null);
@@ -184,6 +193,10 @@ function ManualSignsForm({ onSaving }: { onSaving: (key: string) => void }) {
   };
 
   const submit = async (clear = false) => {
+    if (clear) {
+      const ok = await dialog.confirm({ icon: 'trash-outline', title: t('dialog.birth.signsTitle'), message: t('dialog.birth.signsText'), confirmLabel: t('dialog.birth.confirm'), destructive: true });
+      if (!ok) return;
+    }
     const next = clear ? { sun: null, moon: null, rising: null } : signs;
     if (!clear && !next.sun) {
       haptics.warning();
@@ -196,8 +209,10 @@ function ManualSignsForm({ onSaving }: { onSaving: (key: string) => void }) {
       onSaving([next.sun, next.moon, next.rising].join('|'));
       await saveSigns(next);
       haptics.success();
-      if (clear) setSigns(next);
-      setMessage({ tone: 'success', text: `${t('astroPlus.web.astroProfile.saved')} – ${t('astroPlus.web.astroProfile.savedDescription')}` });
+      if (clear) {
+        setSigns(next);
+        dialog.toast(t('dialog.birth.signsDone'));
+      } else setMessage({ tone: 'success', text: `${t('astroPlus.web.astroProfile.saved')} – ${t('astroPlus.web.astroProfile.savedDescription')}` });
       if (!clear && router.canGoBack()) router.back();
     } catch (e) {
       setMessage({ tone: 'error', text: t(`errors.${isApiError(e) ? e.code : 'unknown'}`) });

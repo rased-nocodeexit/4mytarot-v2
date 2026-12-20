@@ -3,6 +3,7 @@ import type { Lang } from '@/content/types';
 import { astroPlus } from './astroPlus';
 import { compat } from './compat';
 import { cosmos } from './cosmos';
+import { dialog } from './dialog';
 import { extras } from './extras';
 import { forYou } from './forYou';
 import { library } from './library';
@@ -13,7 +14,7 @@ import { readingFlow } from './readingFlow';
 import { sharing } from './sharing';
 import { ui } from './ui';
 
-const TABLES = { ui, readingFlow, forYou, compat, cosmos, library, profile, astroPlus, extras, partner, sharing, passwordReset };
+const TABLES = { ui, readingFlow, forYou, compat, cosmos, library, profile, astroPlus, extras, partner, sharing, passwordReset, dialog };
 
 type English = { [K in keyof typeof TABLES]: (typeof TABLES)[K]['en'] };
 

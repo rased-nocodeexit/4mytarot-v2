@@ -48,13 +48,21 @@ export async function shareImage(ref: RefObject<unknown>, payload: SharePayload)
   else await shareText(payload);
 }
 
-/** Renders HTML to a PDF and opens the share sheet (save to Files, mail, print …). */
-export async function sharePdf(html: string, title: string): Promise<void> {
+/**
+ * Renders HTML to a PDF file and returns its URI. The web preview has no files: there the
+ * browser's print dialog opens instead (save as PDF from it) and the result is null.
+ */
+export async function makePdf(html: string): Promise<string | null> {
   if (Platform.OS === 'web') {
     await Print.printAsync({ html });
-    return;
+    return null;
   }
   const { uri } = await Print.printToFileAsync({ html, margins: { left: 36, right: 36, top: 40, bottom: 40 } });
+  return uri;
+}
+
+/** Opens the share sheet with a PDF made by makePdf (save to Files, mail, print …). */
+export async function sharePdfFile(uri: string, title: string): Promise<void> {
   if (await Sharing.isAvailableAsync()) await Sharing.shareAsync(uri, { mimeType: 'application/pdf', UTI: 'com.adobe.pdf', dialogTitle: title });
 }
 

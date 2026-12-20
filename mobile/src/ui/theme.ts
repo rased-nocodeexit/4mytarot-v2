@@ -27,6 +27,8 @@ export interface Palette {
   accentSoft: string;
   link: string;
   danger: string;
+  /** Text on a solid danger fill (AA). */
+  dangerInk: string;
   dangerSoft: string;
   dangerLine: string;
   success: string;
@@ -63,6 +65,7 @@ export const darkPalette: Palette = {
   accentSoft: 'rgba(225, 180, 80, 0.12)',
   link: '#f0d389',
   danger: '#f2a08f',
+  dangerInk: '#1a0b07',
   dangerSoft: 'rgba(242, 160, 143, 0.12)',
   dangerLine: 'rgba(242, 160, 143, 0.42)',
   success: '#a9d8a0',
@@ -94,6 +97,7 @@ export const lightPalette: Palette = {
   accentSoft: '#f3e8ce',
   link: '#795115',
   danger: '#a63a26',
+  dangerInk: '#fffaf7',
   dangerSoft: '#fbe9e4',
   dangerLine: '#e9b4a8',
   success: '#2f6b2a',

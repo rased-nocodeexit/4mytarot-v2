@@ -9,7 +9,8 @@ import { AppText } from './Text';
 import { makeStyles, useTheme } from './ThemeProvider';
 import { fonts, HIT, radius, space } from './theme';
 
-type Kind = 'primary' | 'secondary' | 'ghost' | 'danger';
+/** danger: a soft red outline (inline); destructive: solid red, the confirming button of a destructive dialog. */
+type Kind = 'primary' | 'secondary' | 'ghost' | 'danger' | 'destructive';
 
 export interface ButtonProps {
   label: string;
@@ -51,7 +52,7 @@ export function Button({
   const styles = useStyles();
   const { colors } = useTheme();
   const inactive = disabled || busy;
-  const textColor = kind === 'primary' ? colors.accentInk : kind === 'danger' ? colors.danger : colors.accent;
+  const textColor = kind === 'primary' ? colors.accentInk : kind === 'destructive' ? colors.dangerInk : kind === 'danger' ? colors.danger : colors.accent;
   const iconNode = typeof icon === 'string' ? <Icon name={icon as IconName} size={small ? 16 : 18} color={textColor} /> : icon;
   const content = (
     <View style={styles.row}>
@@ -80,6 +81,7 @@ export function Button({
         compact && styles.compact,
         kind === 'secondary' && styles.secondary,
         kind === 'danger' && styles.danger,
+        kind === 'destructive' && styles.destructive,
         kind === 'ghost' && styles.ghost,
         pressed && styles.pressed,
         inactive && styles.disabled,
@@ -151,6 +153,7 @@ const useStyles = makeStyles((c) => ({
   labelSmall: { fontSize: 14, lineHeight: 19 },
   secondary: { borderWidth: 1, borderColor: c.lineStrong, backgroundColor: c.accentSoft },
   danger: { borderWidth: 1, borderColor: c.dangerLine, backgroundColor: c.dangerSoft },
+  destructive: { backgroundColor: c.danger },
   ghost: { backgroundColor: 'transparent' },
   pressed: { opacity: 0.82, transform: [{ scale: 0.98 }] },
   disabled: { opacity: 0.45 },

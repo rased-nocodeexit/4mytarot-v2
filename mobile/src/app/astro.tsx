@@ -25,6 +25,7 @@ import { useBirth } from '@/state/birth';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button, IconButton } from '@/ui/Button';
+import { useDialog } from '@/ui/Dialog';
 import { Icon } from '@/ui/Icon';
 import { Appear } from '@/ui/motion';
 import { Notice } from '@/ui/Notice';
@@ -55,6 +56,7 @@ export default function AstroProfile() {
   const { tablet } = useLayout();
   const share = useShareImage();
   const links = useShareLink();
+  const dialog = useDialog();
   // Set by the premium analysis once one is stored: only then the website can make a public link.
   const [linkRequest, setLinkRequest] = useState<ShareLinkRequest | null>(null);
   const account = status === 'signedIn' ? (settings.data?.effectiveSigns ?? null) : null;
@@ -89,7 +91,7 @@ export default function AstroProfile() {
                   <IconButton
                     icon="share-outline"
                     label={t('ui.share')}
-                    onPress={() => chooseShare(t, { link: link ? () => void links.share(link) : null, image: doShare })}
+                    onPress={() => chooseShare(dialog, t, { link: link ? () => void links.share(link) : null, image: doShare })}
                     disabled={share.busy || links.busy !== null}
                   />
                 )
