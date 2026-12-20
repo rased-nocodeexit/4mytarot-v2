@@ -31,6 +31,8 @@ export default function BirthScreen() {
   const params = useLocalSearchParams<{ mode?: string }>();
   const t = useT();
   const { birth, chosen, synced } = useBirth();
+  const [birthSeed, onBirthSaving] = useSeedKey([birth.date, birth.time, birth.place].join('|'));
+  const [signsSeed, onSignsSaving] = useSeedKey([chosen.sun, chosen.moon, chosen.rising].join('|'));
   // The website's rule: manual mode when signs were chosen without a birth date.
   const [mode, setMode] = useState<'auto' | 'manual'>(() => (params.mode === 'manual' || (!birth.date && (chosen.sun || chosen.moon)) ? 'manual' : 'auto'));
   return (
@@ -45,17 +47,28 @@ export default function BirthScreen() {
         ]}
       />
       <Notice text={synced ? t('birth.synced') : t('birth.local')} />
-      {/* Re-initialised when the data arrive (the account's profile loads after the screen). */}
+      {/* Re-initialised when the data arrive (the account's profile loads after the screen), not by their own save. */}
       {mode === 'auto' ? (
-        <BirthScreenForm key={[birth.date, birth.time, birth.place].join('|')} />
+        <BirthScreenForm key={birthSeed} onSaving={onBirthSaving} />
       ) : (
-        <ManualSignsForm key={[chosen.sun, chosen.moon, chosen.rising].join('|')} />
+        <ManualSignsForm key={signsSeed} onSaving={onSignsSaving} />
       )}
     </Screen>
   );
 }
 
-function BirthScreenForm() {
+/**
+ * A form's key: it follows data that arrive later, but not the form's own save (that remount
+ * dropped the confirmation, e.g. after removing the chosen signs).
+ */
+function useSeedKey(current: string): [string, (own: string) => void] {
+  const [seed, setSeed] = useState(current);
+  const [own, setOwn] = useState<string | null>(null);
+  if (current !== seed && current !== own) setSeed(current);
+  return [seed, setOwn];
+}
+
+function BirthScreenForm({ onSaving }: { onSaving: (key: string) => void }) {
   const t = useT();
   const styles = useStyles();
   const { birth, chosen, save } = useBirth();
@@ -84,7 +97,9 @@ function BirthScreenForm() {
     }
     setBusy(true);
     try {
-      await save(clear ? { date: null, time: null, place: null } : { date: iso, time: time.trim() || null, place: place.trim() || null });
+      const nextBirth = clear ? { date: null, time: null, place: null } : { date: iso, time: time.trim() || null, place: place.trim() || null };
+      onSaving([nextBirth.date, nextBirth.time, nextBirth.place].join('|'));
+      await save(nextBirth);
       haptics.success();
       if (clear) {
         setDate(emptyDate);
@@ -156,7 +171,7 @@ function BirthScreenForm() {
 }
 
 /** The signs chosen by hand (the website's manual mode): saved as the account's overrides, or on the device. */
-function ManualSignsForm() {
+function ManualSignsForm({ onSaving }: { onSaving: (key: string) => void }) {
   const t = useT();
   const { chosen, saveSigns } = useBirth();
   const [signs, setSigns] = useState<ChosenSigns>(chosen);
@@ -178,6 +193,7 @@ function ManualSignsForm() {
     setBusy(true);
     setMessage(null);
     try {
+      onSaving([next.sun, next.moon, next.rising].join('|'));
       await saveSigns(next);
       haptics.success();
       if (clear) setSigns(next);
