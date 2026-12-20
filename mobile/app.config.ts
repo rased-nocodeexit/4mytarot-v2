@@ -53,10 +53,11 @@ type IntentData = { scheme: string; host: string; path?: string; pathPrefix?: st
 /** Android: one verified intent filter with the claimed pages of every language (same table as the website's assetlinks claim). */
 function appLinkIntentData(): IntentData[] {
   const data: IntentData[] = [];
-  const routes = WEB_ROUTES.routes as Record<string, { app: string; nested: boolean }>;
+  const routes = WEB_ROUTES.routes as Record<string, { app: string; nested: boolean; claim?: false }>;
   for (const host of LINK_DOMAINS) {
     for (const [lang, paths] of Object.entries(WEB_ROUTES.paths as Record<string, Record<string, string>>)) {
       for (const [key, path] of Object.entries(paths)) {
+        if (routes[key]?.claim === false) continue;
         const base = path ? `/${lang}/${path}` : `/${lang}`;
         data.push({ scheme: 'https', host, path: base }, { scheme: 'https', host, path: `${base}/` });
         if (routes[key]?.nested) data.push({ scheme: 'https', host, pathPrefix: `${base}/` });

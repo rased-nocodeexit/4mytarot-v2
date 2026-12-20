@@ -2,7 +2,8 @@
   "routes": {
     "home": {
       "app": "/",
-      "nested": false
+      "nested": false,
+      "claim": false
     },
     "dailyCard": {
       "app": "/",

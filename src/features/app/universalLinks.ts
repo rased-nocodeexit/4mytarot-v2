@@ -23,11 +23,14 @@ export interface AppLinkRoute {
   app: string
   /** Pages below this one open in the app as well (resolved by GET /api/app/v1/link). */
   nested: boolean
+  /** false: the app opens the page for links inside the app, but the website does not claim it (the phone's browser keeps it). */
+  claim?: false
 }
 
 /** Website page (route key) → app screen. Order does not matter; the longest path wins. */
 export const APP_LINK_ROUTES = {
-  home: { app: '/', nested: false },
+  // Not claimed: visits from search to the home page stay on the website (analytics, ads).
+  home: { app: '/', nested: false, claim: false },
   dailyCard: { app: '/', nested: false },
   reading: { app: '/reading/new', nested: false },
   firstCard: { app: '/reading/new', nested: false },
@@ -107,6 +110,7 @@ export function claimedPatterns(): string[] {
   const paths = appLinkPaths()
   for (const locale of LOCALES) {
     for (const [key, path] of Object.entries(paths[locale]) as [AppLinkKey, string][]) {
+      if ((APP_LINK_ROUTES[key] as AppLinkRoute).claim === false) continue
       const base = path ? `/${locale}/${path}` : `/${locale}`
       patterns.push(base, `${base}/`)
       if (APP_LINK_ROUTES[key].nested) patterns.push(`${base}/*`)
