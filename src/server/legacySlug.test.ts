@@ -53,6 +53,18 @@ describe('matchLegacySlug', () => {
     expect(matchLegacySlug('de', 'le-pape', lexicon.fr, LEX)).toBeNull()
   })
 
+  it('maps the German lexicon names crawlers took from the card articles (server log, Dec 2026)', () => {
+    const lexicon = new Set(['die-kaiserin-tarot-lexikon', 'der-kaiser-tarot-lexikon', 'ass-der-muenzen-tarot-lexikon'])
+    expect(matchLegacySlug('de', 'die-herrscherin-tarot-lexikon', lexicon, LEX)).toBe('die-kaiserin-tarot-lexikon')
+    expect(matchLegacySlug('de', 'die-herrscherin', lexicon, LEX)).toBe('die-kaiserin-tarot-lexikon')
+    expect(matchLegacySlug('de', 'der-herrscher-tarot-lexikon', lexicon, LEX)).toBe('der-kaiser-tarot-lexikon')
+    expect(matchLegacySlug('de', 'ass-der-pentakel-tarot-lexikon', lexicon, LEX)).toBe('ass-der-muenzen-tarot-lexikon')
+    // The articles keep "Herrscherin": their own slugs are never rewritten.
+    const articles = new Set(['die-herrscherin-tarot-liebe', 'ass-der-muenzen-tarot-liebe'])
+    expect(matchLegacySlug('de', 'die-herrscherin-tarot-lexikon', articles)).toBeNull()
+    expect(matchLegacySlug('de', 'ass-der-pentakel-tarot-liebe', articles)).toBe('ass-der-muenzen-tarot-liebe')
+  })
+
   it('refuses unknown, ambiguous or too short slugs', () => {
     expect(matchLegacySlug('de', 'nope-xyz', de, LEX)).toBeNull()
     expect(matchLegacySlug('tr', 'a', tr, LEX)).toBeNull()

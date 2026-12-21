@@ -9,7 +9,7 @@ import type { Locale } from '@/routes/locales'
 
 /** Whole-word renames per language (old → current), applied after transliteration. */
 const RENAMES: Partial<Record<Locale, Record<string, string>>> = {
-  de: { page: 'bube' },
+  de: { page: 'bube', pentakel: 'muenzen' },
   es: { varas: 'bastos' },
   it: { papa: 'ierofante' },
 }
@@ -18,8 +18,16 @@ const RENAMES: Partial<Record<Locale, Record<string, string>>> = {
  * Whole old slugs too far from any current one for the rules below (other card names such as
  * "la-tour" → "la-maison-dieu", or letters lost in more places than one). Taken from the
  * Search Console 404 report of 18 Dec 2026; each target was checked live (HTTP 200).
+ * German: the card articles say "Herrscherin"/"Herrscher", the lexicon "Kaiserin"/"Kaiser";
+ * Bing asked for the lexicon entry under the article's name (server log, 9–16 Dec 2026).
  */
 const EXACT: Partial<Record<Locale, Record<string, string>>> = {
+  de: {
+    'die-herrscherin': 'die-kaiserin-tarot-lexikon',
+    'die-herrscherin-tarot-lexikon': 'die-kaiserin-tarot-lexikon',
+    'der-herrscher': 'der-kaiser-tarot-lexikon',
+    'der-herrscher-tarot-lexikon': 'der-kaiser-tarot-lexikon',
+  },
   fr: {
     'quatre-d-p-es': 'quatre-d-epees-tarot-lexikon',
     'cinq-d-p-es': 'cinq-d-epees-tarot-lexikon',

@@ -361,6 +361,10 @@ function resolveRest(locale: Locale, rest: string): Resolution | null {
     const sign = resolveWesternSign(locale, seg[1])
     return sign ? canonical({ key: 'monthlyHoroscopeSign', sign }, rest) : null
   }
+  // A life-area folder without a sign ("/de/horoskope/karriere/") has no page either: the hub.
+  if ((seg = stripPrefix(rest, p.horoscopesOverview)) && seg.length === 1 && resolveLifeArea(locale, seg[0])) {
+    return { kind: 'redirect', location: href(locale, { key: 'horoscopesOverview' }) }
+  }
   if ((seg = stripPrefix(rest, p.horoscopesOverview)) && seg.length === 2) {
     const area = resolveLifeArea(locale, seg[0])
     const sign = resolveWesternSign(locale, seg[1])

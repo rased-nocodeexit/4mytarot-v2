@@ -224,6 +224,10 @@ describe('redirects', () => {
     ['/de/horoskope/heute/', '/de/horoskope/'],
     ['/de/horoskope/woche/', '/de/horoskope/'],
     ['/en/horoscopes/today/', '/en/horoscopes/'],
+    ['/de/horoskope/karriere/', '/de/horoskope/'],
+    ['/de/horoskope/karriere', '/de/horoskope/'],
+    ['/en/horoscopes/career/', '/en/horoscopes/'],
+    ['/tr/burclar/ask/', '/tr/burclar/'],
     ['/de/tarotkarten/', '/de/lexikon/'],
     ['/en/tarot-cards/', '/en/lexicon/'],
     // v1 admin under each locale → single /admin/
