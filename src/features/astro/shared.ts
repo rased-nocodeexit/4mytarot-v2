@@ -48,6 +48,16 @@ export function zurichNoon(now: Date = new Date()): Date {
 export const DAILY_CACHE_LIFE = { stale: 300, revalidate: 900, expire: 3600 } as const
 
 /**
+ * Cache tag of everything that reads the Zurich day (today, tomorrow, the week, the year).
+ * The cacheLife above only bounds how long a visited page keeps its date: a page nobody opened
+ * since yesterday is still handed out once with yesterday's date before it is rebuilt (seen
+ * live on 21 Dec 2026: "Stier heute" with 20 December). So the day change is an event: the
+ * "day-rollover" job (src/features/astro/rollover.ts) expires this tag at Zurich midnight
+ * and the next request for any of these pages is rendered anew.
+ */
+export const DAY_TAG = 'zurich-day'
+
+/**
  * Content dates of the static sign profiles (western and Chinese). Their text lives in the
  * message files, so there is no database date: published = first live in v1 (2026-03-08),
  * modified = last editorial change. Bump SIGN_PROFILES_MODIFIED when the profile texts change;

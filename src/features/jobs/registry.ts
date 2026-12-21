@@ -4,6 +4,7 @@ import { convertTrialSubscriptions, sendPaymentFailedEmails } from '@/features/b
 import { billingDeps } from '@/features/billing/stripe'
 import { releaseDueCommissions, runAffiliateSettlement } from '@/features/affiliate/server'
 import { runHoroscopeJob } from '@/features/astro/fresh/server'
+import { checkDay, expireDay } from '@/features/astro/rollover'
 import { sendDailyHoroscopeEmails } from '@/features/newsletter/job'
 import { sendDailyCardPush } from '@/features/push/job'
 import { sendMonthlyMessageEmails, sendNewMoonEmails, sendWeeklyImpulseEmails } from './mailJobs'
@@ -28,6 +29,9 @@ export const JOBS: Record<string, (input: JobInput) => Promise<unknown>> = {
   'send-daily-horoscope-emails': async () => sendDailyHoroscopeEmails(await getDb()),
   // Generated daily / weekly horoscope texts (src/features/astro/fresh/job.ts): fills gaps, idempotent.
   'generate-horoscopes': async (input) => runHoroscopeJob({ dryRun: input.dryRun }),
+  // Zurich midnight (src/features/astro/rollover.ts): expire the dated pages, then check their dates.
+  'day-rollover': async () => expireDay(),
+  'day-rollover-check': async () => checkDay(),
   'convert-trial-subscriptions': async (input) => convertTrialSubscriptions(await billingDeps(), { dryRun: input.dryRun }),
   'send-payment-failed-emails': async () => sendPaymentFailedEmails(await billingDeps()),
   // Daily-card reminder of the mobile apps (src/features/push): every 5 minutes, per device time zone.
