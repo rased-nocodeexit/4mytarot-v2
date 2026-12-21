@@ -13,7 +13,7 @@ import { DEFAULT_LOCALE, LOCALE_COOKIE, isLocale, type Locale } from '@/routes/l
 import { href, internalPath, resolvePath, type Route } from '@/routes/registry'
 import { NOT_FOUND_LOCALE_HEADER } from '@/routes/notFound'
 import { STAFF_COOKIE, STAFF_COOKIE_MAX_AGE } from '@/routes/staffCookie'
-import { transliterate } from '@/server/legacySlug'
+import { asciiSpellings } from '@/server/legacySlug'
 import { checkSlug, storedRedirect } from '@/server/slugIndex'
 
 /**
@@ -92,20 +92,24 @@ function canonicalHostRedirect(request: NextRequest): NextResponse | null {
 /**
  * Early-v1 slugs with umlauts or accents ("/de/ratgeber/karten/könig-der-stäbe-…"): the last
  * segment transliterated, when that names an existing page (or one the slug check maps to).
+ * Tried by the URL language's rules, then by the other languages' (a German card name under
+ * /fr/lexique/ keeps its "ae").
  */
 async function repairedSlugPath(pathname: string): Promise<string | null> {
   const parts = pathname.split('/').filter(Boolean)
   const locale = parts[0]
   const last = parts.at(-1)
   if (!locale || !isLocale(locale) || !last || parts.length < 3) return null
-  const fixed = transliterate(locale, last)
-  if (!fixed || fixed === last) return null
-  const candidate = `/${[...parts.slice(0, -1), fixed].join('/')}/`
-  const next = resolvePath(candidate)
-  if (next.kind !== 'route' || !SLUG_ROUTE_KEYS.has(next.route.key) || !('slug' in next.route)) return null
-  const target = next.route
-  const check = await checkSlug(target.key as SlugRouteKey, next.locale, target.slug, (s) => href(next.locale, target.key === 'cardArticle' ? { key: 'cardArticle', slug: s } : { key: 'lexiconEntry', slug: s }))
-  return check.kind === 'ok' ? candidate : check.kind === 'redirect' ? check.location : null
+  for (const fixed of asciiSpellings(locale, last)) {
+    const candidate = `/${[...parts.slice(0, -1), fixed].join('/')}/`
+    const next = resolvePath(candidate)
+    if (next.kind !== 'route' || !SLUG_ROUTE_KEYS.has(next.route.key) || !('slug' in next.route)) continue
+    const target = next.route
+    const check = await checkSlug(target.key as SlugRouteKey, next.locale, target.slug, (s) => href(next.locale, target.key === 'cardArticle' ? { key: 'cardArticle', slug: s } : { key: 'lexiconEntry', slug: s }))
+    if (check.kind === 'ok') return candidate
+    if (check.kind === 'redirect') return check.location
+  }
+  return null
 }
 
 const SLUG_ROUTE_KEYS = new Set(['lexiconEntry', 'cardArticle', 'guideArticle', 'blogPost'])
