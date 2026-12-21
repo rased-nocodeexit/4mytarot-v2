@@ -49,11 +49,10 @@ export const DAILY_CACHE_LIFE = { stale: 300, revalidate: 900, expire: 3600 } as
 
 /**
  * Cache tag of everything that reads the Zurich day (today, tomorrow, the week, the year).
- * The cacheLife above only bounds how long a visited page keeps its date: a page nobody opened
- * since yesterday is still handed out once with yesterday's date before it is rebuilt (seen
- * live on 21 Dec 2026: "Stier heute" with 20 December). So the day change is an event: the
- * "day-rollover" job (src/features/astro/rollover.ts) expires this tag at Zurich midnight
- * and the next request for any of these pages is rendered anew.
+ * The cacheLife above only bounds how long a page keeps its date: without more, a page still
+ * shows yesterday for up to an hour after midnight. So the day change is an event: the
+ * "day-rollover" job (src/features/astro/rollover.ts) marks this tag stale at Zurich midnight
+ * and "check-dated-pages" then has every dated horoscope page rebuilt and compares its date.
  */
 export const DAY_TAG = 'zurich-day'
 

@@ -4,19 +4,21 @@ vi.mock('server-only', () => ({}))
 const revalidateTag = vi.fn()
 vi.mock('next/cache', () => ({ revalidateTag: (...args: unknown[]) => revalidateTag(...args) }))
 
-import { checkDay, datedPages, expireDay, shownDay } from './rollover'
+import { checkDatedPages, datedPages, markDayStale, shownDay } from './rollover'
 import { DAY_TAG } from './shared'
 
 const page = (day: string) => `<main><h1>x</h1><time dateTime="${day}">x</time><time dateTime="2020-01-01">old</time></main>`
 
 describe('day rollover', () => {
-  it('expires the day tag at once and names the Zurich day', () => {
+  it('marks the day tag stale (never expired at once) and names the Zurich day', () => {
     // 23:30 UTC on 21 Dec is already 22 Dec in Zurich.
-    expect(expireDay(new Date('2026-12-21T23:30:00Z'))).toEqual({ day: '2026-12-22', tag: DAY_TAG })
-    expect(expireDay(new Date('2026-12-21T22:59:59Z')).day).toBe('2026-12-21')
+    expect(markDayStale(new Date('2026-12-21T23:30:00Z'))).toEqual({ day: '2026-12-22', tag: DAY_TAG })
+    expect(markDayStale(new Date('2026-12-21T22:59:59Z')).day).toBe('2026-12-21')
     // Summer time: midnight in Zurich is 22:00 UTC.
-    expect(expireDay(new Date('2026-07-01T22:00:01Z')).day).toBe('2026-07-02')
-    expect(revalidateTag).toHaveBeenCalledWith(DAY_TAG, { expire: 0 })
+    expect(markDayStale(new Date('2026-07-01T22:00:01Z')).day).toBe('2026-07-02')
+    // { expire: 0 } would make a sign page answer with the HTML of the last build.
+    expect(revalidateTag).toHaveBeenCalledWith(DAY_TAG, 'max')
+    expect(revalidateTag).not.toHaveBeenCalledWith(DAY_TAG, { expire: 0 })
   })
 
   it('lists every dated horoscope page with the day it must show', () => {
@@ -40,33 +42,48 @@ describe('day rollover', () => {
     expect(shownDay('<time datetime="2026-12-22">x</time>')).toBe('2026-12-22')
     expect(shownDay('<p>no date</p>')).toBeNull()
   })
+})
 
-  it('passes when every page shows its day', async () => {
-    const now = new Date('2026-12-21T23:05:00Z')
-    const expected = new Map(datedPages('2026-12-22').map((p) => [p.path, p.expect]))
-    const report = await checkDay({ now, fetchPage: async (path) => ({ status: 200, html: page(expected.get(path)!) }) })
-    expect(report).toEqual({ day: '2026-12-22', checked: 516, wrong: [] })
-  })
-
-  it('asks a wrong page a second time and fails when it stays wrong', async () => {
-    const now = new Date('2026-12-21T23:05:00Z')
-    const expected = new Map(datedPages('2026-12-22').map((p) => [p.path, p.expect]))
+describe('check of the dated pages', () => {
+  const now = new Date('2026-12-21T23:05:00Z')
+  const expected = new Map(datedPages('2026-12-22').map((p) => [p.path, p.expect]))
+  const counting = (answer: (path: string, n: number) => { status: number; html: string }) => {
     const calls = new Map<string, number>()
     const fetchPage = async (path: string) => {
       const n = (calls.get(path) ?? 0) + 1
       calls.set(path, n)
-      // Yesterday's copy once for one page (fine on the second try), for good for another.
-      if (path === '/de/horoskope/heute/stier/' && n === 1) return { status: 200, html: page('2026-12-21') }
-      if (path === '/de/horoskope/morgen/zwillinge/') return { status: 200, html: page('2026-12-22') }
-      return { status: 200, html: page(expected.get(path)!) }
+      return answer(path, n)
     }
-    await expect(checkDay({ now, fetchPage })).rejects.toThrow(/1 of 516 pages show the wrong day \(2026-12-22\): \/de\/horoskope\/morgen\/zwillinge\/ shows 2026-12-22, expected 2026-12-23/)
-    expect(calls.get('/de/horoskope/heute/stier/')).toBe(2)
+    return { calls, fetchPage }
+  }
+  const right = (path: string) => ({ status: 200, html: page(expected.get(path)!) })
+
+  it('opens every page twice and passes when the second answer shows its day', async () => {
+    // The first answer is yesterday's copy (the app rebuilds the page behind it), the second is new.
+    const { calls, fetchPage } = counting((path, n) => (n === 1 ? { status: 200, html: page('2026-12-21') } : right(path)))
+    expect(await checkDatedPages({ now, fetchPage, pauseMs: 0, spacingMs: 0 })).toEqual({ day: '2026-12-22', checked: 516, wrong: [] })
+    expect(calls.size).toBe(516)
+    expect([...calls.values()].every((n) => n === 2)).toBe(true)
+  })
+
+  it('asks a page that is still wrong again, and fails when it stays wrong', async () => {
+    const { calls, fetchPage } = counting((path, n) => {
+      // One page needs a third request, another never turns.
+      if (path === '/de/horoskope/heute/stier/' && n < 3) return { status: 200, html: page('2026-12-21') }
+      if (path === '/de/horoskope/morgen/zwillinge/') return { status: 200, html: page('2026-12-22') }
+      return right(path)
+    })
+    await expect(checkDatedPages({ now, fetchPage, pauseMs: 0, spacingMs: 0, retries: 3 })).rejects.toThrow(
+      /check-dated-pages: 1 of 516 pages show the wrong day \(2026-12-22\): \/de\/horoskope\/morgen\/zwillinge\/ shows 2026-12-22, expected 2026-12-23/,
+    )
+    expect(calls.get('/de/horoskope/heute/stier/')).toBe(3)
+    expect(calls.get('/de/horoskope/morgen/zwillinge/')).toBe(2 + 3)
+    expect(calls.get('/de/horoskope/')).toBe(2)
   })
 
   it('counts an error page or an unreachable page as wrong', async () => {
-    const now = new Date('2026-12-21T12:00:00Z')
-    await expect(checkDay({ now, fetchPage: async () => ({ status: 500, html: '' }) })).rejects.toThrow(/516 of 516/)
-    await expect(checkDay({ now, fetchPage: async () => Promise.reject(new Error('down')) })).rejects.toThrow(/shows HTTP 0/)
+    const noon = new Date('2026-12-21T12:00:00Z')
+    await expect(checkDatedPages({ now: noon, pauseMs: 0, spacingMs: 0, retries: 1, fetchPage: async () => ({ status: 500, html: '' }) })).rejects.toThrow(/516 of 516/)
+    await expect(checkDatedPages({ now: noon, pauseMs: 0, spacingMs: 0, retries: 1, fetchPage: async () => Promise.reject(new Error('down')) })).rejects.toThrow(/shows HTTP 0/)
   })
 })

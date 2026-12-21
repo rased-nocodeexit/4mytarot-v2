@@ -17,14 +17,17 @@ L=/var/log/4mytarot-cron.log
 20 6 * * *       tarot  $J release-affiliate-commissions >>$L 2>&1
 0 7 25 * *       tarot  $J run-affiliate-settlement     >>$L 2>&1
 # Generated daily / weekly horoscopes: fills gaps only (idempotent), so it simply runs every
-# 30 min from 21:00 to 05:00 Zurich time (UTC 19-04 covers summer and winter time).
-*/30 19-23,0-3 * * * tarot $J generate-horoscopes      >>$L 2>&1
-0 4 * * *        tarot  $J generate-horoscopes          >>$L 2>&1
+# 30 min from 21:00 to 05:00 Zurich time (UTC 19-04 covers summer and winter time). After it,
+# check-dated-pages opens every dated horoscope page (new texts are built into the pages, the
+# dates compared) and C drops nginx's copies.
+C="sudo -n /usr/local/bin/4mytarot-cache-clear"
+*/30 19-23,0-3 * * * tarot $J generate-horoscopes >>$L 2>&1; $J check-dated-pages >>$L 2>&1; $C >>$L 2>&1
+0 4 * * *        tarot  $J generate-horoscopes >>$L 2>&1; $J check-dated-pages >>$L 2>&1; $C >>$L 2>&1
 # Zurich midnight is 22:00 UTC in summer and 23:00 in winter, so both hours, all year. The
-# dated pages (horoscopes, calendars) are expired, nginx's copies dropped, then every dated
-# horoscope page is opened and its date compared; a wrong date is a failed run in $L.
+# dated pages (horoscopes, calendars) are marked stale, then check-dated-pages has every dated
+# horoscope page rebuilt and compares its date; a wrong date is a failed run in $L.
 # Minute 3 repeats it: a page that was being rebuilt across midnight is caught there.
-0,3 22,23 * * *  tarot  $J day-rollover >>$L 2>&1; sudo -n /usr/local/bin/4mytarot-cache-clear >>$L 2>&1; $J day-rollover-check >>$L 2>&1
+0,3 22,23 * * *  tarot  $J day-rollover >>$L 2>&1; $J check-dated-pages >>$L 2>&1; $C >>$L 2>&1
 30 4 * * *       tarot  $J sitemap-health-check         >>$L 2>&1
 30 5 * * *       tarot  $J indexnow                     >>$L 2>&1
 0 6 * * 1        tarot  $J search-console-sitemap       >>$L 2>&1

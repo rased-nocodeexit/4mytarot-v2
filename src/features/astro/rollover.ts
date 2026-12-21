@@ -10,22 +10,30 @@ import { addDays, mondayKeyOf } from './fresh/sky'
 import { DAY_TAG, zurichNoon } from './shared'
 
 /**
- * The Zurich day change of the dated pages, as two jobs run one after the other at midnight
- * (deploy/cron.d-4mytarot):
+ * The dated pages after an event that changes them: the Zurich day change, or new generated
+ * texts. Two jobs, run one after the other by cron (deploy/cron.d-4mytarot):
  *
- *   day-rollover        expires DAY_TAG, so the next request for a horoscope, calendar or
- *                       Chinese-year page is rendered for the new day instead of being
- *                       answered once more from yesterday's copy;
- *   day-rollover-check  opens every dated horoscope page (6 languages × 86 pages) on this
- *                       server and compares the date it shows with the date it must show.
+ *   day-rollover       marks DAY_TAG stale at midnight, so every horoscope, calendar and
+ *                      Chinese-year page is rebuilt for the new day;
+ *   check-dated-pages  opens every dated horoscope page (6 languages × 86 pages) on this
+ *                      server twice (the first request has the stale page rebuilt, the second
+ *                      reads the result) and compares the date shown with the date it must
+ *                      show. It also runs after the nightly text job.
  *
- * Two jobs, because a tag expired inside a request only takes effect when that request has
- * ended. Between them the cron line empties nginx's page cache, which would otherwise hand
- * out its last copy of yesterday's page once more.
+ * Two jobs, because a tag marked inside a request only takes effect when that request has
+ * ended. After them the cron line empties nginx's page cache, so no copy from before is left.
+ *
+ * Why "stale" ('max') and never "expired at once" ({ expire: 0 }): for a prerendered page with
+ * a dynamic segment (/heute/stier/), Next answers the first request after an at-once expiry with
+ * the HTML file of the last build plus a streamed re-render (header x-nextjs-postponed). That
+ * HTML carries the day of the last deploy. The nightly text job used { expire: 0 } until
+ * 21 Dec 2026; on that morning "Stier heute" showed 20 December (the deploy day) to the first
+ * visitor, nginx kept that copy and gave it to the second. A stale page is instead answered
+ * from the cache once more while it is rebuilt, and this file's check is that one request.
  */
 
-export function expireDay(now: Date = new Date()): { day: string; tag: string } {
-  revalidateTag(DAY_TAG, { expire: 0 })
+export function markDayStale(now: Date = new Date()): { day: string; tag: string } {
+  revalidateTag(DAY_TAG, 'max')
   return { day: dayKey(zurichNoon(now)), tag: DAY_TAG }
 }
 
@@ -90,12 +98,18 @@ export interface DayCheckReport {
   wrong: { path: string; expect: string; shown: string | null; status: number }[]
 }
 
+const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms))
+
 /**
- * Renders every dated page and compares its date. A page that is wrong is asked for a second
- * time before it counts (the first answer may still be the copy being replaced). Throws when
- * pages stay wrong, so the run is logged as failed with their paths.
+ * Opens every dated page twice and compares the date of the second answer: the first request
+ * makes the app rebuild a stale page (about 20 s for all, see spacingMs), the second reads what
+ * it built. Pages that are still
+ * wrong are asked again (up to `retries` rounds, `pauseMs` apart, a rebuild may still be
+ * running). Throws when pages stay wrong, so the run is logged as failed with their paths.
  */
-export async function checkDay(opts: { now?: Date; fetchPage?: PageFetch; concurrency?: number } = {}): Promise<DayCheckReport> {
+export async function checkDatedPages(
+  opts: { now?: Date; fetchPage?: PageFetch; concurrency?: number; retries?: number; pauseMs?: number; spacingMs?: number } = {},
+): Promise<DayCheckReport> {
   const fetchPage = opts.fetchPage ?? localFetch
   const day = dayKey(zurichNoon(opts.now ?? new Date()))
   const pages = datedPages(day)
@@ -107,23 +121,33 @@ export async function checkDay(opts: { now?: Date; fetchPage?: PageFetch; concur
       return { ...page, shown: null, status: 0 }
     }
   }
-  const inBatches = async (list: DatedPage[]) => {
+  const inBatches = async (list: DatedPage[], spacingMs = 0) => {
     const out: Awaited<ReturnType<typeof look>>[] = []
     let next = 0
     await Promise.all(
       Array.from({ length: opts.concurrency ?? 6 }, async () => {
-        while (next < list.length) out.push(await look(list[next++]))
+        while (next < list.length) {
+          out.push(await look(list[next++]))
+          if (spacingMs > 0) await pause(spacingMs)
+        }
       }),
     )
     return out
   }
   const isWrong = (r: { status: number; shown: string | null; expect: string }) => r.status !== 200 || r.shown !== r.expect
-  const first = (await inBatches(pages)).filter(isWrong)
-  const wrong = first.length ? (await inBatches(first.map(({ path, expect }) => ({ path, expect })))).filter(isWrong) : []
+  const again = (list: { path: string; expect: string }[]) => inBatches(list.map(({ path, expect }) => ({ path, expect })))
+  // Spaced out: a stale page is answered at once and rebuilt behind the answer, so without a
+  // pause all rebuilds would start within a second on the one Node process.
+  await inBatches(pages, opts.spacingMs ?? 250)
+  let wrong = (await inBatches(pages)).filter(isWrong)
+  for (let round = 0; wrong.length > 0 && round < (opts.retries ?? 4); round++) {
+    await pause(opts.pauseMs ?? 1500)
+    wrong = (await again(wrong)).filter(isWrong)
+  }
   const report: DayCheckReport = { day, checked: pages.length, wrong: wrong.map(({ path, expect, shown, status }) => ({ path, expect, shown, status })) }
   if (wrong.length) {
     const sample = wrong.slice(0, 8).map((w) => `${w.path} shows ${w.shown ?? `HTTP ${w.status}`}, expected ${w.expect}`)
-    throw new Error(`day-rollover-check: ${wrong.length} of ${pages.length} pages show the wrong day (${day}): ${sample.join('; ')}`)
+    throw new Error(`check-dated-pages: ${wrong.length} of ${pages.length} pages show the wrong day (${day}): ${sample.join('; ')}`)
   }
   return report
 }

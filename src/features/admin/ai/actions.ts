@@ -56,8 +56,9 @@ export const testAiSettings = adminAction(
 export const saveHoroscopeTextSettings = adminAction('ai.horoscopes.save', z.object({ enabled: freshSwitchesSchema }), async (input, ctx) => {
   const doc: HoroscopeTextSettingsDoc = { _id: HOROSCOPE_TEXT_SETTINGS_ID, enabled: input.enabled, updatedAt: new Date() }
   await (await getDb()).collection<HoroscopeTextSettingsDoc>('settings').replaceOne({ _id: HOROSCOPE_TEXT_SETTINGS_ID }, doc, { upsert: true })
-  // Pages, the tomorrow hub and the sitemap read the switches: refresh them at once.
-  revalidateTag(FRESH_TAGS.settings, { expire: 0 })
+  // Pages, the tomorrow hub and the sitemap read the switches: each is rebuilt on its next request
+  // (stale, not { expire: 0 }: see src/features/astro/rollover.ts).
+  revalidateTag(FRESH_TAGS.settings, 'max')
   ctx.audit('settings:horoscopeTexts', input.enabled)
   return null
 })
