@@ -4,7 +4,7 @@ vi.mock('server-only', () => ({}))
 const revalidateTag = vi.fn()
 vi.mock('next/cache', () => ({ revalidateTag: (...args: unknown[]) => revalidateTag(...args) }))
 
-import { checkDatedPages, datedPages, markDayStale, shownDay } from './rollover'
+import { DATED_SITEMAP, checkDatedPages, datedPages, markDayStale, shownDay } from './rollover'
 import { DAY_TAG } from './shared'
 
 const page = (day: string) => `<main><h1>x</h1><time dateTime="${day}">x</time><time dateTime="2020-01-01">old</time></main>`
@@ -56,13 +56,15 @@ describe('check of the dated pages', () => {
     }
     return { calls, fetchPage }
   }
-  const right = (path: string) => ({ status: 200, html: page(expected.get(path)!) })
+  const right = (path: string) => (path === DATED_SITEMAP ? { status: 200, html: '<urlset/>' } : { status: 200, html: page(expected.get(path)!) })
 
   it('opens every page twice and passes when the second answer shows its day', async () => {
     // The first answer is yesterday's copy (the app rebuilds the page behind it), the second is new.
     const { calls, fetchPage } = counting((path, n) => (n === 1 ? { status: 200, html: page('2026-12-21') } : right(path)))
     expect(await checkDatedPages({ now, fetchPage, pauseMs: 0, spacingMs: 0 })).toEqual({ day: '2026-12-22', checked: 516, wrong: [] })
-    expect(calls.size).toBe(516)
+    // 516 pages and the sitemap that lists them, each asked for twice.
+    expect(calls.size).toBe(517)
+    expect(calls.get(DATED_SITEMAP)).toBe(2)
     expect([...calls.values()].every((n) => n === 2)).toBe(true)
   })
 
