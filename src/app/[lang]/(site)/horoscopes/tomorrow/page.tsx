@@ -9,7 +9,7 @@ import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { ZODIAC_SIGNS } from '@core/data/zodiacSigns'
 import { freshCopy, longDate, teaser } from '@/features/astro/fresh/copy'
-import { freshSwitches, generatedPeriod } from '@/features/astro/fresh/server'
+import { freshSwitches, generatedPeriod, tomorrowIndex } from '@/features/astro/fresh/server'
 import { addDays } from '@/features/astro/fresh/sky'
 import { astroToday } from '@/features/astro/horoscope/server'
 import { SignBadge, cardClass } from '@/features/astro/lumen'
@@ -17,7 +17,7 @@ import { astroOgImage } from '@/features/astro/shared'
 import { WESTERN_TINTS } from '@/features/astro/zodiac/tints'
 import { getTranslator } from '@/i18n/server'
 import type { WesternSign } from '@/routes/astro'
-import { isLocale, type Locale } from '@/routes/locales'
+import { LOCALES, isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { JsonLd, itemList } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
@@ -45,13 +45,16 @@ async function load(locale: Locale) {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const locale = await resolveLocale(props)
-  const { title, description, texts } = await load(locale)
+  const { title, description, texts, tomorrow } = await load(locale)
+  const written = await tomorrowIndex(tomorrow)
   return pageMetadata({
     locale,
     route: { key: 'tomorrowHoroscope' },
     title,
     description,
     indexable: Object.keys(texts).length > 0,
+    // hreflang names only the languages that have a text for tomorrow (the others are noindex).
+    indexableLocales: LOCALES.filter((l) => Object.keys(written[l]).length > 0),
     image: astroOgImage('horoscope', title),
   })
 }

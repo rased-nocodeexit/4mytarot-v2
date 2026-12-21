@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { matchLegacySlug, transliterate } from './legacySlug'
+import { asciiSpellings, matchLegacySlug, transliterate } from './legacySlug'
 
 const LEX = '-tarot-lexikon'
 
@@ -8,6 +8,20 @@ describe('transliterate', () => {
     expect(transliterate('de', 'k%C3%B6nig-der-st%C3%A4be')).toBe('koenig-der-staebe')
     expect(transliterate('tr', 'baş-rahibe')).toBe('bas-rahibe')
     expect(transliterate('fr', 'sept-de-bâtons')).toBe('sept-de-batons')
+  })
+})
+
+describe('asciiSpellings', () => {
+  it('spells an accented slug by the rules of the URL language first, then of the others', () => {
+    // /fr/lexique/der-geh%C3%A4ngte (Search Console, 21 Dec 2026): a German name under the French folder.
+    expect(asciiSpellings('fr', 'der-geh%C3%A4ngte')).toEqual(['der-gehangte', 'der-gehaengte'])
+    expect(asciiSpellings('de', 'könig-der-stäbe')).toEqual(['koenig-der-staebe', 'konig-der-stabe'])
+    expect(asciiSpellings('en', 'büyücü')).toEqual(['buyucu', 'bueyuecue'])
+  })
+
+  it('has nothing to offer for a slug that is already plain', () => {
+    expect(asciiSpellings('fr', 'le-pendu')).toEqual([])
+    expect(asciiSpellings('de', '')).toEqual([])
   })
 })
 

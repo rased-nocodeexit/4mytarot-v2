@@ -1,5 +1,5 @@
 import 'server-only'
-import { cacheLife } from 'next/cache'
+import { cacheLife, cacheTag } from 'next/cache'
 import {
   cardFor,
   dayKey,
@@ -16,16 +16,18 @@ import {
 import { getCardLinkIndex, loadCards } from '@/features/cards/server'
 import type { Locale } from '@/routes/locales'
 import type { LifeArea, WesternSign } from '@/routes/astro'
-import { DAILY_CACHE_LIFE, zurichNoon } from '../shared'
+import { DAILY_CACHE_LIFE, DAY_TAG, zurichNoon } from '../shared'
 
 /**
  * The only clock read of the horoscope pages: today's Zurich day and the Monday of its
- * week, as YYYY-MM-DD. Short cacheLife, so the pages roll over within ~15 minutes of
- * midnight without a rebuild. Everything else is a pure function of these keys.
+ * week, as YYYY-MM-DD. Tagged with DAY_TAG, which the day-rollover job expires at Zurich
+ * midnight, so every page that reads it is rendered anew for the new day; the short cacheLife
+ * is the fallback if that job does not run. Everything else is a pure function of these keys.
  */
 export async function astroToday(): Promise<{ day: string; monday: string; sunday: string; year: number }> {
   'use cache'
   cacheLife(DAILY_CACHE_LIFE)
+  cacheTag(DAY_TAG)
   const today = zurichNoon()
   const monday = mondayOf(today)
   const sunday = new Date(monday.getTime() + 6 * 86400000)

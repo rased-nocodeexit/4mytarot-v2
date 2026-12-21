@@ -6,8 +6,8 @@
  * No 'server-only' import: the proxy is not an RSC environment.
  */
 import { getDb } from '@/db/connection'
-import type { Locale } from '@/routes/locales'
-import { matchLegacySlug } from './legacySlug'
+import { LOCALES, type Locale } from '@/routes/locales'
+import { matchLegacySlug, transliterate } from './legacySlug'
 
 interface SlugIndex {
   lexicon: Map<string, Set<string>>
@@ -105,6 +105,15 @@ export function invalidateSlugIndex() {
   state.__slugIndexLoading = undefined
 }
 
+/** The card a lexicon slug of any language stands for: as written, or transliterated by each language's rules, with or without the suffix. */
+export function foreignLexiconCard(cards: ReadonlyMap<string, number>, slug: string): number | undefined {
+  for (const candidate of new Set([slug, ...LOCALES.map((l) => transliterate(l, slug))])) {
+    const cardId = cards.get(candidate) ?? cards.get(`${candidate}-tarot-lexikon`)
+    if (cardId !== undefined) return cardId
+  }
+  return undefined
+}
+
 export type SlugCheck = { kind: 'ok' } | { kind: 'redirect'; location: string } | { kind: 'missing' }
 
 /** Checks a DB-slug route. Fails open (ok) when the database cannot be reached. */
@@ -129,8 +138,10 @@ export async function checkSlug(
   }
   // A slug of another language under this one (Google found /it/lessico/der-magier/):
   // the same card's entry in this language.
+  // Also in that language's old spelling ("/fr/lexique/der-gehängte": the German umlaut is
+  // "ae" in the German slug, which French transliteration would turn into a plain "a").
   if (key === 'lexiconEntry') {
-    const cardId = index.lexiconCard.get(slug) ?? index.lexiconCard.get(`${slug}-tarot-lexikon`)
+    const cardId = foreignLexiconCard(index.lexiconCard, slug)
     const own = cardId === undefined ? undefined : index.lexiconSlugByCard.get(`${locale}:${cardId}`)
     if (own && own !== slug) return { kind: 'redirect', location: hrefFor(own) }
   }

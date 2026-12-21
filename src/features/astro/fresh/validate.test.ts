@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { englishSections, germanSections } from './fixtures.test-utils'
 import { buildHoroscopePrompt } from './prompt'
 import { horoscopeFacts } from './sky'
-import { isLanguage, parseSections, validateSections } from './validate'
+import { isLanguage, parseSections, repeatedSentences, validateSections } from './validate'
 
 const facts = horoscopeFacts('daily', '2026-12-15', 'aries')
 const de = germanSections('Widder', 'Dienstag', 12)
@@ -62,6 +62,17 @@ describe('validateSections', () => {
     expect(validateSections(de, { ...ctx, siblings: [{ ...germanSections('Stier', 'Dienstag', 11), career: de.career }] })).toContain('copied_from_other_sign')
     expect(validateSections({ ...de, money: `${de.money} ${de.money}` }, ctx)).toContain('repeated_sentence')
   })
+
+  it('names the sentences a draft shares with the earlier texts, as they were written', () => {
+    const monday = germanSections('Widder', 'Montag', 11)
+    const taurus = germanSections('Stier', 'Dienstag', 11)
+    const found = repeatedSentences({ ...de, love: monday.love, career: taurus.career }, [monday, null, taurus])
+    expect(found).toHaveLength(4)
+    expect(found[0]).toBe('In der Liebe kann Widder am Montag spüren, wie gut ein offenes Gespräch tut.')
+    expect(found.join(' ')).toContain('als Stier')
+    expect(repeatedSentences(de, [monday, taurus])).toEqual([])
+    expect(repeatedSentences(de, [null])).toEqual([])
+  })
 })
 
 describe('buildHoroscopePrompt', () => {
@@ -89,5 +100,26 @@ describe('buildHoroscopePrompt', () => {
     const req = buildHoroscopePrompt({ kind: 'daily', locale: 'en', facts, previous: englishSections('Aries', 'Monday', 11) })
     expect(req.user).toContain("Yesterday's text (do not reuse any sentence or image from it):")
     expect(req.user).toContain('For you as Aries on Monday')
+  })
+
+  it('tells the second try what the first draft was rejected for, in the page language', () => {
+    const base = { kind: 'daily' as const, facts }
+    const plain = buildHoroscopePrompt({ ...base, locale: 'de' }).user
+    expect(buildHoroscopePrompt({ ...base, locale: 'de', retry: null }).user).toBe(plain)
+    expect(buildHoroscopePrompt({ ...base, locale: 'de', retry: { repeated: [], banned: [], formal: false } }).user).toBe(plain)
+
+    const again = buildHoroscopePrompt({ ...base, locale: 'de', retry: { repeated: ['Du kannst dir heute Zeit nehmen.'], banned: ['Schicksal'], formal: true } }).user
+    expect(again).toContain('Dein erster Entwurf wurde abgelehnt')
+    expect(again).toContain('"Du kannst dir heute Zeit nehmen."')
+    expect(again).toContain('Diese Wörter dürfen nicht vorkommen: Schicksal')
+    expect(again).toContain('nie mit „Sie“')
+    // The answer format stays the last thing the model reads.
+    expect(again.indexOf('Dein erster Entwurf')).toBeLessThan(again.indexOf('Antworte nur mit diesem JSON-Objekt'))
+
+    for (const locale of ['en', 'es', 'fr', 'it', 'tr'] as const) {
+      const user = buildHoroscopePrompt({ ...base, locale, retry: { repeated: ['One sentence of six words here.'], banned: [], formal: false } }).user
+      expect(user).toContain('"One sentence of six words here."')
+      expect(user).not.toContain('Dein erster Entwurf')
+    }
   })
 })

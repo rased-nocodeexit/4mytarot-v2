@@ -1,17 +1,18 @@
 import 'server-only'
-import { cacheLife } from 'next/cache'
-import { DAILY_CACHE_LIFE } from '@/features/astro/shared'
+import { cacheLife, cacheTag } from 'next/cache'
+import { DAILY_CACHE_LIFE, DAY_TAG } from '@/features/astro/shared'
 import { fullMoonOutlook, moonYear, type FullMoonOutlook, type MoonYear } from './moonYear'
 import { moonMonth, moonNow, retrogradeAt, retrogradesOfYear, zurichParts, type MoonMonth, type PlanetKey, type RetroPeriod } from './astro'
 
 /**
  * The only clock read of the calendar pages (same pattern as the horoscopes' astroToday):
- * a short cacheLife, so "today" rolls over within ~15 minutes without a rebuild, while the
+ * expired at Zurich midnight through DAY_TAG (short cacheLife as the fallback), while the
  * pages stay prerenderable. Everything else is a pure function of the values returned here.
  */
 export async function calendarNow(): Promise<{ iso: string; year: number; month: number; day: number }> {
   'use cache'
   cacheLife(DAILY_CACHE_LIFE)
+  cacheTag(DAY_TAG)
   const now = new Date()
   const p = zurichParts(now)
   return { iso: now.toISOString(), year: p.year, month: p.month, day: p.day }
@@ -34,6 +35,7 @@ export async function getRetrogrades(year: number): Promise<Record<PlanetKey, Re
 export async function getSkyNow(iso: string) {
   'use cache'
   cacheLife(DAILY_CACHE_LIFE)
+  cacheTag(DAY_TAG)
   const now = new Date(iso)
   const year = zurichParts(now).year
   return { moon: moonNow(now), retrograde: retrogradeAt(now, await getRetrogrades(year)) }

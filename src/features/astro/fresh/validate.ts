@@ -148,6 +148,23 @@ export function sentenceSet(text: string, minWords = 6): Set<string> {
 
 const allText = (s: HoroscopeSections) => SECTION_KEYS.map((k) => s[k]).join('\n')
 
+/**
+ * The sentences of a text that also stand in one of the other texts, as they were written
+ * (the same comparison as "copied_from_previous" / "copied_from_other_sign"). The retry names
+ * them to the model: it is only shown the overview of the previous text, yet every section counts.
+ */
+export function repeatedSentences(sections: HoroscopeSections, others: readonly (HoroscopeSections | null | undefined)[]): string[] {
+  const known = new Set<string>()
+  for (const other of others) if (other) for (const s of sentenceSet(allText(other))) known.add(s)
+  if (!known.size) return []
+  const out: string[] = []
+  for (const sentence of allText(sections).split(SENTENCE_END)) {
+    const [norm] = sentenceSet(sentence)
+    if (norm && known.has(norm) && !out.includes(sentence.trim())) out.push(sentence.trim())
+  }
+  return out
+}
+
 export interface ValidationContext {
   locale: Locale
   kind: HoroscopeKind

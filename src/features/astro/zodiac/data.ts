@@ -1,5 +1,5 @@
 import 'server-only'
-import { cacheLife } from 'next/cache'
+import { cacheLife, cacheTag } from 'next/cache'
 import {
   getChineseZodiacByYear,
   getSignYears,
@@ -12,11 +12,13 @@ import { chineseHoroscope2027, type Chinese2027Texts } from '@core/data/chineseH
 import { chineseYearOfDate } from '@core/data/chineseNewYear'
 import type { Locale } from '@/routes/locales'
 import type { ChineseSign } from '@/routes/astro'
+import { DAY_TAG } from '../shared'
 
 /**
  * Everything on the Chinese zodiac pages that depends on today's date, computed inside
  * cached functions (Cache Components forbids uncached clock reads during prerender).
- * cacheLife('days') regenerates them daily, so the year flips without a rebuild.
+ * cacheLife('days') regenerates them daily and DAY_TAG expires them at Zurich midnight, so the
+ * year flips without a rebuild.
  */
 
 /** The year people search for: from November the coming one (same rule as astroSeoMeta). */
@@ -57,6 +59,7 @@ function runningChineseYear(now: Date): number {
 export async function currentChineseYear(): Promise<CurrentChineseYear> {
   'use cache'
   cacheLife('days')
+  cacheTag(DAY_TAG)
   const year = runningChineseYear(new Date())
   return {
     year,
@@ -70,6 +73,7 @@ export async function currentChineseYear(): Promise<CurrentChineseYear> {
 async function year2027Live(): Promise<boolean> {
   'use cache'
   cacheLife('days')
+  cacheTag(DAY_TAG)
   return searchYear(new Date()) <= 2027
 }
 
@@ -86,6 +90,7 @@ export async function chinese2027Texts(locale: Locale): Promise<Chinese2027Texts
 export async function chineseHoroscopeMeta(locale: Locale): Promise<{ title: string; description: string }> {
   'use cache'
   cacheLife('days')
+  cacheTag(DAY_TAG)
   const texts2027 = searchYear(new Date()) <= 2027 ? chineseHoroscope2027(locale) : null
   if (texts2027) return texts2027.hubMeta
   const meta = CHINESE_HOROSCOPE_META[locale]
@@ -96,12 +101,14 @@ export async function chineseHoroscopeMeta(locale: Locale): Promise<{ title: str
 export async function chineseSignYears(animal: ChineseSign): Promise<{ years: number[]; currentYear: number }> {
   'use cache'
   cacheLife('days')
+  cacheTag(DAY_TAG)
   return { years: getSignYears(animal, 4), currentYear: runningChineseYear(new Date()) }
 }
 
 export async function chineseSignMeta(locale: Locale, animal: ChineseSign, name: string): Promise<{ title: string; description: string }> {
   'use cache'
   cacheLife('days')
+  cacheTag(DAY_TAG)
   const meta = CHINESE_SIGN_META[locale]
   const years = [...getSignYears(animal, 4)].sort((a, b) => a - b).join(', ')
   // While 2027 is the year people look up: the 2027 title and description ("Chinese Zodiac Goat: 2027 Horoscope, …").

@@ -5,7 +5,7 @@
  * "tres-de-varas" → "tres-de-bastos"). Each is mapped to the one current slug it clearly
  * means, so the proxy can answer 301 instead of 404. Pure, no I/O: see legacySlug.test.ts.
  */
-import type { Locale } from '@/routes/locales'
+import { LOCALES, type Locale } from '@/routes/locales'
 
 /** Whole-word renames per language (old → current), applied after transliteration. */
 const RENAMES: Partial<Record<Locale, Record<string, string>>> = {
@@ -66,6 +66,16 @@ export function transliterate(locale: Locale, slug: string): string {
   if (map) s = s.replace(/[äöüßışğç]/g, (c) => map[c] ?? c)
   s = s.normalize('NFD').replace(/[̀-ͯ]/g, '')
   return s.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+}
+
+/**
+ * The ASCII spellings an accented slug may stand for: by the rules of the URL's language first,
+ * then by those of the other languages ("/fr/lexique/der-gehängte" is a German name: "ä" is
+ * "ae" there, French rules would make it a plain "a"). Without the slug itself.
+ */
+export function asciiSpellings(locale: Locale, slug: string): string[] {
+  const all = [locale, ...LOCALES.filter((l) => l !== locale)].map((l) => transliterate(l, slug))
+  return [...new Set(all)].filter((s) => s !== '' && s !== slug)
 }
 
 function rename(locale: Locale, slug: string): string {

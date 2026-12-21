@@ -7,7 +7,9 @@
  * Only the languages and kinds switched on in the admin (./settings.ts).
  *
  * One AI call per sign × language × period with strict JSON; a rejected answer (./validate.ts)
- * is retried once, then the text stays missing (a 'failed' document records why; after
+ * is retried once, with the sentences and words it was rejected for named in the prompt (most
+ * rejections were sentences repeated from the day before, and the same prompt gave the same
+ * sentences again). Then the text stays missing (a 'failed' document records why; after
  * MAX_ATTEMPTS calls no run tries it again). Runs a few calls in parallel, stops starting new
  * ones before the soft deadline, and stops at once on a fatal AI error (no key, quota, rate limit).
  *
@@ -23,13 +25,13 @@ import type { AiChat } from '@/features/personal/generators/types'
 import { WESTERN_SIGNS, type WesternSign } from '@/routes/astro'
 import { LOCALES, type Locale } from '@/routes/locales'
 import type { HoroscopeSections } from './copy'
-import { buildHoroscopePrompt } from './prompt'
+import { buildHoroscopePrompt, type RetryFeedback } from './prompt'
 import { generatesDays, generatesWeeks, type FreshSwitches } from './settings'
 import { addDays, mondayKeyOf, periodSky, signSky, weekdayOf, type HoroscopeFacts, type HoroscopeKind, type PeriodSky } from './sky'
-import { parseSections, validateSections } from './validate'
+import { parseSections, repeatedSentences, validateSections } from './validate'
 
-/** AI calls one document may use across all runs (2 per run: first try + one retry). */
-export const MAX_ATTEMPTS = 4
+/** AI calls one document may use across all runs (2 per run: first try + one retry): three runs. */
+export const MAX_ATTEMPTS = 6
 
 export interface GenerateOptions {
   now: Date
@@ -202,8 +204,9 @@ export async function generateHoroscopes(db: Db, ai: AiChat, opts: GenerateOptio
     async (t) => {
       const facts = factsFor(t)
       const prev = previous.get(keyOf({ ...t, period: previousPeriod(t.kind, t.period) })) ?? null
-      const req = buildHoroscopePrompt({ kind: t.kind, locale: t.lang, facts, previous: prev })
       const issues: string[] = []
+      // What the second try is told about the first draft (the sentences and words it was rejected for).
+      let retry: RetryFeedback | null = null
       let accepted: { sections: HoroscopeSections; model: string } | null = null
       let calls = 0
       // The retry only while the run is inside its deadline (the first call always runs once started).
@@ -211,15 +214,21 @@ export async function generateHoroscopes(db: Db, ai: AiChat, opts: GenerateOptio
         calls++
         report.aiCalls++
         try {
-          const res = await ai(req)
+          const res = await ai(buildHoroscopePrompt({ kind: t.kind, locale: t.lang, facts, previous: prev, retry }))
           const parsed = parseSections(res.content)
           if (!parsed.ok) {
             issues.push(parsed.error)
             continue
           }
           const problems = validateSections(parsed.sections, { locale: t.lang, kind: t.kind, facts, previous: prev, siblings: siblings.get(siblingKey(t)) })
-          if (problems.length) issues.push(problems.join(','))
-          else accepted = { sections: parsed.sections, model: res.model }
+          if (problems.length) {
+            issues.push(problems.join(','))
+            retry = {
+              repeated: repeatedSentences(parsed.sections, [prev, ...(siblings.get(siblingKey(t)) ?? [])]),
+              banned: problems.filter((p) => p.startsWith('banned:')).map((p) => p.slice(7)),
+              formal: problems.includes('formal_address'),
+            }
+          } else accepted = { sections: parsed.sections, model: res.model }
         } catch (error) {
           if (isFatalAiError(error)) {
             fatal = true

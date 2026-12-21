@@ -87,6 +87,22 @@ describe('generateHoroscopes', () => {
     expect(await texts().findOne({ kind: 'weekly' })).toMatchObject({ status: 'ok', attempts: 2 })
   })
 
+  it('shows the second try the sentences the first draft copied from yesterday', async () => {
+    const run = { ...base, locales: ['de' as const], signs: ['aries' as const], kinds: ['daily' as const] }
+    await generateHoroscopes(db, mockAi(), run)
+    const today = await texts().findOne({ period: '2026-12-15', sign: 'aries', lang: 'de' })
+    await texts().deleteOne({ period: '2026-12-16', sign: 'aries', lang: 'de' })
+
+    const ai = mockAi({ answer: (_req, n) => (n === 1 ? JSON.stringify(today?.sections) : (undefined as unknown as string)) })
+    const report = await generateHoroscopes(db, ai, run)
+    expect(report).toMatchObject({ missing: 1, written: 1, failed: 0, aiCalls: 2 })
+    expect(ai.calls[0].user).not.toContain('Dein erster Entwurf wurde abgelehnt')
+    expect(ai.calls[1].user).toContain('Dein erster Entwurf wurde abgelehnt')
+    // Quoted one per line under the note (the first eight; the whole draft was a copy here).
+    expect(ai.calls[1].user).toContain(`  "${today?.sections?.love.split('. ')[0]}."`)
+    expect((await texts().findOne({ period: '2026-12-16', sign: 'aries', lang: 'de' }))?.issues.join(' ')).toMatch(/copied_from_previous/)
+  })
+
   it('stops at once on a fatal AI error', async () => {
     const ai = mockAi({ answer: () => new AiError('AI_PAYMENT_REQUIRED', 'quota') })
     const report = await generateHoroscopes(db, ai, { ...base, locales: [...base.locales], signs: [...base.signs], concurrency: 1 })

@@ -9,7 +9,7 @@ import { FRESH_TAGS, generatedHoroscope, type GeneratedHoroscope } from '@/featu
 import { astroDayData, astroToday } from '@/features/astro/horoscope/server'
 import { monthlyCopy } from '@/features/astro/monthly/copy'
 import { currentMonthlyIssue } from '@/features/astro/monthly/server'
-import { DAILY_CACHE_LIFE, intlLocale } from '@/features/astro/shared'
+import { DAILY_CACHE_LIFE, DAY_TAG, intlLocale } from '@/features/astro/shared'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { signRows } from '@/features/astro/yearly/rows'
 import { getYearSky } from '@/features/astro/yearly/server'
@@ -353,7 +353,7 @@ export async function appHoroscope(
   'use cache'
   if (period === 'year') cacheLife('hours')
   else cacheLife(DAILY_CACHE_LIFE)
-  cacheTag('app-horoscope', FRESH_TAGS.texts, FRESH_TAGS.settings)
+  cacheTag('app-horoscope', FRESH_TAGS.texts, FRESH_TAGS.settings, DAY_TAG)
   if (area) return period === 'day' ? lifeArea(locale, sign, area) : null
   if (period === 'month') return month(locale, sign)
   if (period === 'year') return year(locale, sign, requestedYear)

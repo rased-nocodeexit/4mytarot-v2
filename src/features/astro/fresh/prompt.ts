@@ -27,6 +27,8 @@ interface PromptLang {
   factsHeader: string
   rules: (kind: HoroscopeKind) => string[]
   previousHeader: (kind: HoroscopeKind) => string
+  /** Lines of a second try after a rejected draft: introduction, repeated sentences, banned words, form of address. */
+  retry: { intro: string; repeated: string; banned: string; formal: string }
   answer: string
   chars: string
   sections: (kind: HoroscopeKind) => Record<(typeof SECTION_KEYS)[number], string>
@@ -49,6 +51,12 @@ const L: Record<Locale, PromptLang> = {
       'Keine Anrede mit „Sie“, kein Markdown, keine Emojis, keine Überschriften im Text.',
     ],
     previousHeader: (k) => (k === 'daily' ? 'Der Text von gestern (übernimm keinen Satz daraus, wiederhole keine Bilder):' : 'Der Text der Vorwoche (übernimm keinen Satz daraus):'),
+    retry: {
+      intro: 'Dein erster Entwurf wurde abgelehnt. Schreibe den ganzen Text neu und halte dich dabei an Folgendes:',
+      repeated: 'Diese Sätze standen schon in einem anderen Text. Verwende sie nicht, auch nicht leicht abgewandelt; sag es mit einem anderen Gedanken:',
+      banned: 'Diese Wörter dürfen nicht vorkommen:',
+      formal: 'Sprich durchgehend mit „du“ an, nie mit „Sie“.',
+    },
     answer: 'Antworte nur mit diesem JSON-Objekt:',
     chars: 'Zeichen',
     sections: (k) => ({
@@ -76,6 +84,12 @@ const L: Record<Locale, PromptLang> = {
       'No markdown, no emojis, no headings inside the text.',
     ],
     previousHeader: (k) => (k === 'daily' ? "Yesterday's text (do not reuse any sentence or image from it):" : "Last week's text (do not reuse any sentence from it):"),
+    retry: {
+      intro: 'Your first draft was rejected. Write the whole text again and keep to the following:',
+      repeated: 'These sentences already stand in another text. Do not use them, not even slightly changed; make the point with a different thought:',
+      banned: 'These words must not appear:',
+      formal: 'Address the reader informally and directly throughout.',
+    },
     answer: 'Answer with this JSON object only:',
     chars: 'characters',
     sections: (k) => ({
@@ -103,6 +117,12 @@ const L: Record<Locale, PromptLang> = {
       'Pas de vouvoiement, pas de markdown, pas d’emojis, pas de titres dans le texte.',
     ],
     previousHeader: (k) => (k === 'daily' ? "Le texte d'hier (n'en reprends aucune phrase ni image) :" : 'Le texte de la semaine dernière (n’en reprends aucune phrase) :'),
+    retry: {
+      intro: 'Ton premier jet a été refusé. Réécris tout le texte en respectant ceci :',
+      repeated: 'Ces phrases figurent déjà dans un autre texte. Ne les reprends pas, même légèrement modifiées ; exprime l’idée autrement :',
+      banned: 'Ces mots ne doivent pas apparaître :',
+      formal: 'Tutoie du début à la fin : « tu », « ton », « tes », jamais « vous », « votre », « vos ».',
+    },
     answer: 'Réponds uniquement avec cet objet JSON :',
     chars: 'caractères',
     sections: (k) => ({
@@ -130,6 +150,12 @@ const L: Record<Locale, PromptLang> = {
       'Niente forma di cortesia (Lei), niente markdown, emoji o titoli nel testo.',
     ],
     previousHeader: (k) => (k === 'daily' ? 'Il testo di ieri (non riprenderne nessuna frase né immagine):' : 'Il testo della settimana scorsa (non riprenderne nessuna frase):'),
+    retry: {
+      intro: 'La tua prima bozza è stata rifiutata. Riscrivi tutto il testo rispettando quanto segue:',
+      repeated: 'Queste frasi compaiono già in un altro testo. Non usarle, nemmeno leggermente cambiate; esprimi il concetto con un altro pensiero:',
+      banned: 'Queste parole non devono comparire:',
+      formal: 'Dai sempre del tu, mai del Lei.',
+    },
     answer: 'Rispondi solo con questo oggetto JSON:',
     chars: 'caratteri',
     sections: (k) => ({
@@ -157,6 +183,12 @@ const L: Record<Locale, PromptLang> = {
       'Sin «usted», sin markdown, sin emojis, sin títulos dentro del texto.',
     ],
     previousHeader: (k) => (k === 'daily' ? 'El texto de ayer (no repitas ninguna frase ni imagen):' : 'El texto de la semana pasada (no repitas ninguna frase):'),
+    retry: {
+      intro: 'Tu primer borrador fue rechazado. Vuelve a escribir todo el texto y respeta lo siguiente:',
+      repeated: 'Estas frases ya aparecen en otro texto. No las uses, tampoco ligeramente cambiadas; exprésalo con otra idea:',
+      banned: 'Estas palabras no deben aparecer:',
+      formal: 'Tutea siempre, nunca uses «usted».',
+    },
     answer: 'Responde solo con este objeto JSON:',
     chars: 'caracteres',
     sections: (k) => ({
@@ -184,6 +216,12 @@ const L: Record<Locale, PromptLang> = {
       '"Siz" diye hitap yok; markdown, emoji ve metin içinde başlık yok.',
     ],
     previousHeader: (k) => (k === 'daily' ? 'Dünkü metin (hiçbir cümlesini ya da imgesini tekrar kullanma):' : 'Geçen haftanın metni (hiçbir cümlesini tekrar kullanma):'),
+    retry: {
+      intro: 'İlk taslağın reddedildi. Metnin tamamını yeniden yaz ve şunlara uy:',
+      repeated: 'Bu cümleler başka bir metinde zaten geçiyor. Onları kullanma, biraz değiştirerek de kullanma; düşünceyi başka bir şekilde anlat:',
+      banned: 'Bu kelimeler metinde geçmemeli:',
+      formal: 'Baştan sona “sen” diye hitap et, asla “siz” kullanma.',
+    },
     answer: 'Yalnızca şu JSON nesnesiyle yanıt ver:',
     chars: 'karakter',
     sections: (k) => ({
@@ -197,15 +235,37 @@ const L: Record<Locale, PromptLang> = {
   },
 }
 
+/** What was wrong with a rejected draft, for the second try (./job.ts). */
+export interface RetryFeedback {
+  /** Sentences that already stand in the previous text or in another sign's text. */
+  repeated: string[]
+  /** Words on the editorial red list that the draft used. */
+  banned: string[]
+  /** The draft used the polite form of address. */
+  formal: boolean
+}
+
 export interface PromptInput {
   kind: HoroscopeKind
   locale: Locale
   facts: HoroscopeFacts
   previous?: HoroscopeSections | null
+  retry?: RetryFeedback | null
+}
+
+function retryLines(lang: PromptLang, retry: RetryFeedback | null | undefined): string[] {
+  if (!retry || (!retry.repeated.length && !retry.banned.length && !retry.formal)) return []
+  return [
+    '',
+    lang.retry.intro,
+    ...(retry.repeated.length ? [`- ${lang.retry.repeated}`, ...retry.repeated.slice(0, 8).map((sentence) => `  "${sentence}"`)] : []),
+    ...(retry.banned.length ? [`- ${lang.retry.banned} ${retry.banned.join(', ')}`] : []),
+    ...(retry.formal ? [`- ${lang.retry.formal}`] : []),
+  ]
 }
 
 /** The chat request for one sign × language × period. */
-export function buildHoroscopePrompt({ kind, locale, facts, previous }: PromptInput): AiRequest {
+export function buildHoroscopePrompt({ kind, locale, facts, previous, retry }: PromptInput): AiRequest {
   const lang = L[locale]
   const sign = facts.forSign.sign
   const signName = WESTERN_SIGN_NAMES[locale][sign]
@@ -223,6 +283,7 @@ export function buildHoroscopePrompt({ kind, locale, facts, previous }: PromptIn
     '',
     ...lang.rules(kind).map((rule) => `- ${rule}`),
     ...(previous ? ['', lang.previousHeader(kind), `"${previous.overview}"`] : []),
+    ...retryLines(lang, retry),
     '',
     lang.answer,
     JSON.stringify(skeleton, null, 2),

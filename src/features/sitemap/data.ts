@@ -10,7 +10,7 @@ import { FRESH_TAGS, todayIndex, tomorrowIndex } from '@/features/astro/fresh/se
 import { addDays } from '@/features/astro/fresh/sky'
 import type { WesternSign } from '@/routes/astro'
 import { chineseHoroscope2027 } from '@core/data/chineseHoroscope2027'
-import { DAILY_CACHE_LIFE, SIGN_PROFILES_MODIFIED } from '@/features/astro/shared'
+import { DAILY_CACHE_LIFE, DAY_TAG, SIGN_PROFILES_MODIFIED } from '@/features/astro/shared'
 import { LOCALES, type Locale } from '@/routes/locales'
 import { href, type Route } from '@/routes/registry'
 import { isIndexableArticle } from '@/features/tarot-content/articleOverrides'
@@ -144,7 +144,7 @@ async function articlesPart(): Promise<SitemapEntry[]> {
 async function astroPart(): Promise<SitemapEntry[]> {
   'use cache'
   cacheLife(DAILY_CACHE_LIFE)
-  cacheTag(FRESH_TAGS.texts, FRESH_TAGS.settings)
+  cacheTag(FRESH_TAGS.texts, FRESH_TAGS.settings, DAY_TAG)
   const { day, monday, year } = await astroToday()
   const tomorrow = addDays(day, 1)
   const [tomorrowTexts, todayTexts] = await Promise.all([tomorrowIndex(tomorrow), todayIndex(day)])

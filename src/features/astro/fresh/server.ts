@@ -113,7 +113,9 @@ export async function runHoroscopeJob(input: { dryRun?: boolean }): Promise<Gene
     dryRun: input.dryRun,
     log: (line) => console.log(line),
   })
-  // Blocking refresh: a tomorrow page must not keep serving its "not written yet" noindex state.
-  if (report.written > 0) revalidateTag(FRESH_TAGS.texts, { expire: 0 })
+  // Stale, not expired at once: after { expire: 0 } a sign page answers its next request with the
+  // HTML of the last build (see ../rollover.ts). The cron line runs check-dated-pages right after
+  // this job, which has every page rebuilt, so a tomorrow page leaves its "not written yet" state.
+  if (report.written > 0) revalidateTag(FRESH_TAGS.texts, 'max')
   return report
 }
