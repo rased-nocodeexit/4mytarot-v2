@@ -10,7 +10,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowRight, Sunrise } from 'lucide-react'
 import { freshCopy, longDate, teaser } from '@/features/astro/fresh/copy'
-import { generatedHoroscope } from '@/features/astro/fresh/server'
+import { generatedHoroscope, tomorrowIndex } from '@/features/astro/fresh/server'
 import { addDays } from '@/features/astro/fresh/sky'
 import { GeneratedReading, SkyFacts } from '@/features/astro/fresh/ui'
 import { astroToday, horoscopeKeywords, noonOf } from '@/features/astro/horoscope/server'
@@ -18,7 +18,7 @@ import { BackToOverview, HoroscopeHeader, HoroscopePanel, PeriodSwitcher, SignQu
 import { astroOgImage, intlLocale } from '@/features/astro/shared'
 import { getTranslator } from '@/i18n/server'
 import { WESTERN_SIGNS, type WesternSign } from '@/routes/astro'
-import { isLocale, type Locale } from '@/routes/locales'
+import { LOCALES, isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { JsonLd, article } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
@@ -59,7 +59,8 @@ async function load(locale: Locale, sign: WesternSign) {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, sign } = await resolveParams(props)
-  const { title, description, generated } = await load(locale, sign)
+  const { title, description, generated, tomorrow } = await load(locale, sign)
+  const written = await tomorrowIndex(tomorrow)
   return pageMetadata({
     locale,
     route: { key: 'tomorrowHoroscopeSign', sign },
@@ -67,6 +68,8 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     description,
     // Without tomorrow's text the page is only a note: noindex until the job has written it.
     indexable: generated !== null,
+    // hreflang names only the languages whose text for this sign is written (the others are noindex notes).
+    indexableLocales: LOCALES.filter((l) => written[l][sign] !== undefined),
     type: 'article',
     publishedTime: generated ? new Date(generated.createdAt) : undefined,
     modifiedTime: generated ? new Date(generated.updatedAt) : undefined,
