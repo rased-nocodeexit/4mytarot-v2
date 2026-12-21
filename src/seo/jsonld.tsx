@@ -150,11 +150,22 @@ export function faqPage(items: { question: string; answer: string }[]): Thing {
   }
 }
 
-export function product(opts: { name: string; description: string; url: string; offers: { name: string; price: number; currency: string }[] }): Thing {
+/** Picture of the Premium offer in two formats (Google's merchant listings need an image on every Product). */
+export const PREMIUM_IMAGES = ['/og/premium-square.jpg', '/og/premium.jpg'] as const
+
+export function product(opts: {
+  name: string
+  description: string
+  url: string
+  /** Site paths of the product picture(s); required, a Product without one is not eligible as a merchant listing. */
+  images: readonly string[]
+  offers: { name: string; price: number; currency: string }[]
+}): Thing {
   return {
     '@type': 'Product',
     name: opts.name,
     description: opts.description,
+    image: opts.images.map((path) => absoluteUrl(path)),
     brand: { '@id': ORG_ID },
     url: absoluteUrl(opts.url),
     offers: opts.offers.map((o) => ({

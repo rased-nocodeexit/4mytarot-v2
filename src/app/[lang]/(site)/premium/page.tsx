@@ -20,7 +20,7 @@ import { PremiumCta } from '@/features/pricing/PremiumCta.client'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
-import { JsonLd, faqPage, product, webPage } from '@/seo/jsonld'
+import { JsonLd, PREMIUM_IMAGES, faqPage, product, webPage } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
@@ -81,6 +81,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     route: { key: 'premium' },
     title: t('premium.meta.title'),
     description: t('premium.meta.description'),
+    image: { url: '/og/premium.jpg', width: 1200, height: 630, alt: `4mytarot ${t('nav.premium')}` },
   })
 }
 
@@ -348,6 +349,7 @@ export default async function PremiumPage(props: Props) {
             name: `4mytarot ${t('nav.premium')}`,
             description: t('premium.meta.description'),
             url,
+            images: PREMIUM_IMAGES,
             offers: [{ name: t('premium.pricing.trial.name'), price: 1.99, currency: 'EUR' }],
           }),
           faqPage(faq),

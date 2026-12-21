@@ -19,7 +19,7 @@ import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { getPageContent } from '@/server/content'
-import { JsonLd, faqPage, product, webPage } from '@/seo/jsonld'
+import { JsonLd, PREMIUM_IMAGES, faqPage, product, webPage } from '@/seo/jsonld'
 import { pageMetadata } from '@/seo/metadata'
 import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
@@ -63,7 +63,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     route: { key: 'prices' },
     title: t('pricesPage.meta.title'),
     description: t('pricesPage.meta.description'),
-    image: { url: '/og/preise.jpg', width: 1200, height: 640, alt: t('pricesPage.title') },
+    image: { url: '/og/premium.jpg', width: 1200, height: 630, alt: t('pricesPage.title') },
   })
 }
 
@@ -332,6 +332,7 @@ export default async function PricesPage(props: Props) {
             name: '4mytarot Premium',
             description: t('pricesPage.meta.description'),
             url,
+            images: PREMIUM_IMAGES,
             offers: PLANS.filter((p) => p.isPaid).map((p) => ({ name: t(p.nameKey), price: p.price, currency: 'EUR' })),
           }),
           faqPage(faq),
