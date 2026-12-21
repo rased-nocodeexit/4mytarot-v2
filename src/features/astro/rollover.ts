@@ -67,6 +67,9 @@ export function shownDay(html: string): string | null {
   return /<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})"/i.exec(html)?.[1] ?? null
 }
 
+/** The sitemap that lists the dated pages (lastmod of the day, tomorrow pages by language): rebuilt along with them. */
+export const DATED_SITEMAP = '/sitemap-astro.xml'
+
 export type PageFetch = (path: string) => Promise<{ status: number; html: string }>
 
 /** The page as the app itself renders it (not through nginx), asked for the way nginx asks. */
@@ -105,7 +108,8 @@ const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms))
  * makes the app rebuild a stale page (about 20 s for all, see spacingMs), the second reads what
  * it built. Pages that are still
  * wrong are asked again (up to `retries` rounds, `pauseMs` apart, a rebuild may still be
- * running). Throws when pages stay wrong, so the run is logged as failed with their paths.
+ * running). The astro sitemap is asked for twice as well. Throws when pages stay wrong, so the
+ * run is logged as failed with their paths.
  */
 export async function checkDatedPages(
   opts: { now?: Date; fetchPage?: PageFetch; concurrency?: number; retries?: number; pauseMs?: number; spacingMs?: number } = {},
@@ -139,11 +143,15 @@ export async function checkDatedPages(
   // Spaced out: a stale page is answered at once and rebuilt behind the answer, so without a
   // pause all rebuilds would start within a second on the one Node process.
   await inBatches(pages, opts.spacingMs ?? 250)
+  // The sitemap is stale with the pages; ask for it here and once more at the end, so the next
+  // reader (Google) gets the rebuilt one. Its content is not compared.
+  await fetchPage(DATED_SITEMAP).catch(() => undefined)
   let wrong = (await inBatches(pages)).filter(isWrong)
   for (let round = 0; wrong.length > 0 && round < (opts.retries ?? 4); round++) {
     await pause(opts.pauseMs ?? 1500)
     wrong = (await again(wrong)).filter(isWrong)
   }
+  await fetchPage(DATED_SITEMAP).catch(() => undefined)
   const report: DayCheckReport = { day, checked: pages.length, wrong: wrong.map(({ path, expect, shown, status }) => ({ path, expect, shown, status })) }
   if (wrong.length) {
     const sample = wrong.slice(0, 8).map((w) => `${w.path} shows ${w.shown ?? `HTTP ${w.status}`}, expected ${w.expect}`)
