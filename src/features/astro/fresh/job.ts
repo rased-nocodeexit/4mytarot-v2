@@ -10,7 +10,8 @@
  * is retried once, with the sentences and words it was rejected for named in the prompt (most
  * rejections were sentences repeated from the day before, and the same prompt gave the same
  * sentences again). Then the text stays missing (a 'failed' document records why; after
- * MAX_ATTEMPTS calls no run tries it again). Runs a few calls in parallel, stops starting new
+ * MAX_ATTEMPTS answered calls no run tries it again; a call the provider did not answer, network
+ * or 5xx, spends nothing, see spentAttempts). Runs a few calls in parallel, stops starting new
  * ones before the soft deadline, and stops at once on a fatal AI error (no key, quota, rate limit).
  *
  * No 'server-only' and no DB/AI imports: the database and the AI call are injected, so the
@@ -32,6 +33,19 @@ import { parseSections, repeatedSentences, validateSections } from './validate'
 
 /** AI calls one document may use across all runs (2 per run: first try + one retry): three runs. */
 export const MAX_ATTEMPTS = 6
+
+/**
+ * The attempts a text has used: its calls minus those the provider did not answer (issues
+ * `ai_error:…`, one entry per call, the last ten kept). A provider outage must not use up the
+ * budget: on 21 Dec 2026 an exhausted credit, then answered as a plain error, used all six
+ * attempts of four texts in one hour, and they were never tried again. Because only the last
+ * ten issues are kept, a text whose provider keeps failing still stops after about 16 calls.
+ */
+export function spentAttempts(doc: { attempts?: number; issues?: string[] } | undefined): number {
+  if (!doc) return 0
+  const unanswered = (doc.issues ?? []).filter((issue) => issue.startsWith('ai_error:')).length
+  return Math.max(0, (doc.attempts ?? 0) - unanswered)
+}
 
 export interface GenerateOptions {
   now: Date
@@ -131,7 +145,7 @@ export async function generateHoroscopes(db: Db, ai: AiChat, opts: GenerateOptio
 
   // What already exists for these periods (ok texts, and failed ones with their attempt count).
   const existing = await col
-    .find({ $or: periods.map((p) => ({ kind: p.kind, period: p.period })) }, { projection: { kind: 1, period: 1, sign: 1, lang: 1, status: 1, attempts: 1, sections: 1 } })
+    .find({ $or: periods.map((p) => ({ kind: p.kind, period: p.period })) }, { projection: { kind: 1, period: 1, sign: 1, lang: 1, status: 1, attempts: 1, issues: 1, sections: 1 } })
     .toArray()
   const byKey = new Map(existing.map((d) => [keyOf(d), d]))
 
@@ -145,7 +159,7 @@ export async function generateHoroscopes(db: Db, ai: AiChat, opts: GenerateOptio
         const doc = byKey.get(keyOf(t))
         if (doc?.status === 'ok') continue
         report.missing++
-        if ((doc?.attempts ?? 0) >= MAX_ATTEMPTS) {
+        if (spentAttempts(doc) >= MAX_ATTEMPTS) {
           report.skipped++
           continue
         }

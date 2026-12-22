@@ -117,5 +117,8 @@ export async function runHoroscopeJob(input: { dryRun?: boolean }): Promise<Gene
   // HTML of the last build (see ../rollover.ts). The cron line runs check-dated-pages right after
   // this job, which has every page rebuilt, so a tomorrow page leaves its "not written yet" state.
   if (report.written > 0) revalidateTag(FRESH_TAGS.texts, 'max')
+  // A fatal AI error (no key, used-up credit, rate limit) fails the job, so the cron log records
+  // it (/var/log/4mytarot-cron.log); a run that only stopped early would look like a success.
+  if (report.stoppedBy === 'fatal_ai_error') throw new Error(`generate-horoscopes stopped: ${report.fatalError}, ${report.written} written, ${report.missing - report.written} still missing`)
   return report
 }

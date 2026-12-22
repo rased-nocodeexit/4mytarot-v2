@@ -5,7 +5,7 @@ import { ensureIndexes } from '@/db/collections'
 import type { HoroscopeText } from '@/db/schemas/horoscopes'
 import { AiError } from '@/features/personal/generators/types'
 import { mockAi } from './fixtures.test-utils'
-import { MAX_ATTEMPTS, generateHoroscopes, targetPeriods } from './job'
+import { MAX_ATTEMPTS, generateHoroscopes, spentAttempts, targetPeriods } from './job'
 import { defaultSwitches, resolveSwitches, visibleText } from './settings'
 
 let server: MongoMemoryServer
@@ -101,6 +101,23 @@ describe('generateHoroscopes', () => {
     // Quoted one per line under the note (the first eight; the whole draft was a copy here).
     expect(ai.calls[1].user).toContain(`  "${today?.sections?.love.split('. ')[0]}."`)
     expect((await texts().findOne({ period: '2026-12-16', sign: 'aries', lang: 'de' }))?.issues.join(' ')).toMatch(/copied_from_previous/)
+  })
+
+  it('does not spend attempts on calls the provider did not answer', async () => {
+    const run = { ...base, locales: ['de' as const], signs: ['aries' as const], kinds: ['daily' as const] }
+    const down = await generateHoroscopes(db, mockAi({ answer: () => new AiError('AI_ERROR', 'down') }), run)
+    expect(down).toMatchObject({ written: 0, failed: 2, aiCalls: 4 })
+    // Like the four texts of 21 Dec 2026: two rejected drafts, then four calls the provider refused.
+    await texts().updateMany({}, { $set: { attempts: MAX_ATTEMPTS, issues: ['copied_from_previous', 'formal_address', 'ai_error:AI_ERROR', 'ai_error:AI_ERROR', 'ai_error:AI_ERROR', 'ai_error:AI_ERROR'] } })
+    const back = await generateHoroscopes(db, mockAi(), run)
+    expect(back).toMatchObject({ missing: 2, written: 2, skipped: 0 })
+  })
+
+  it('counts the answered calls of a text', () => {
+    expect(spentAttempts(undefined)).toBe(0)
+    expect(spentAttempts({ attempts: 6, issues: ['invalid_json', 'ai_error:AI_ERROR', 'ai_error:AI_ERROR'] })).toBe(4)
+    // Only the last ten issues are kept, so a provider that keeps failing still ends the attempts.
+    expect(spentAttempts({ attempts: 16, issues: Array(10).fill('ai_error:AI_ERROR') })).toBe(MAX_ATTEMPTS)
   })
 
   it('stops at once on a fatal AI error', async () => {
