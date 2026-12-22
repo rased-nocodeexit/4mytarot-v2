@@ -3,6 +3,7 @@ import { getDb } from '@/db/client'
 import { decryptSecretValue } from '@/features/admin/crypto'
 import type { AiSettings } from '@/features/admin/ai/settings'
 import type { AiChat, AiRequest, AiResponse } from './generators/types'
+import { isCreditExhausted } from './generators/sharedA'
 import { AiError, PREVIEW_MODEL } from './generators/types'
 
 /**
@@ -148,8 +149,11 @@ export const geminiChat: AiChat = async (req: AiRequest): Promise<AiResponse> =>
     console.error('[ai] request failed', error)
     throw new AiError('AI_ERROR', 'AI request failed.')
   }
+  if (answer.status === 402 || isCreditExhausted(answer)) {
+    console.error('[ai] provider answered', answer.status, answer.detail)
+    throw new AiError('AI_PAYMENT_REQUIRED', 'The AI service quota is exhausted.')
+  }
   if (answer.status === 429) throw new AiError('AI_RATE_LIMIT', 'The AI service is busy. Please try again in a moment.')
-  if (answer.status === 402) throw new AiError('AI_PAYMENT_REQUIRED', 'The AI service quota is exhausted.')
   if (answer.status < 200 || answer.status >= 300) {
     console.error('[ai] provider answered', answer.status, answer.detail)
     throw new AiError('AI_ERROR', 'AI request failed.')
