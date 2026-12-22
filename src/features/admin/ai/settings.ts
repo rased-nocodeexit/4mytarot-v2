@@ -7,7 +7,7 @@
  */
 import { z } from 'zod'
 
-export const AI_PROVIDER_IDS = ['gemini', 'openai', 'openrouter', 'custom'] as const
+export const AI_PROVIDER_IDS = ['gemini', 'openai', 'deepseek', 'openrouter', 'custom'] as const
 export type AiProviderId = (typeof AI_PROVIDER_IDS)[number]
 
 export interface AiProviderPreset {
@@ -33,6 +33,14 @@ export const AI_PROVIDERS: Record<AiProviderId, AiProviderPreset> = {
     baseUrl: 'https://api.openai.com/v1/chat/completions',
     model: 'gpt-4o-mini',
     qualityModel: 'gpt-4o',
+  },
+  // Model names from api-docs.deepseek.com/quick_start/pricing (Dec 2026). Thinking is switched
+  // off for this endpoint in src/features/personal/ai.ts (DeepSeek turns it on by default).
+  deepseek: {
+    label: 'DeepSeek',
+    baseUrl: 'https://api.deepseek.com/chat/completions',
+    model: 'deepseek-flash',
+    qualityModel: 'deepseek-v4-pro',
   },
   openrouter: {
     label: 'OpenRouter',

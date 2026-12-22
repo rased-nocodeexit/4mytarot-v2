@@ -105,13 +105,17 @@ function providerMessage(body: string): string {
   return body
 }
 
-const isGoogleEndpoint = (endpoint: string) => {
+const hostOf = (endpoint: string) => {
   try {
-    return new URL(endpoint).hostname === 'generativelanguage.googleapis.com'
+    return new URL(endpoint).hostname
   } catch {
-    return false
+    return ''
   }
 }
+const isGoogleEndpoint = (endpoint: string) => hostOf(endpoint) === 'generativelanguage.googleapis.com'
+// DeepSeek thinks by default: slower than the reading's time limit, and the reasoning counts
+// against max_tokens, which can cut the JSON off. Every call here wants the plain answer.
+const isDeepSeekEndpoint = (endpoint: string) => hostOf(endpoint) === 'api.deepseek.com'
 
 async function request(config: AiConfig, model: string, req: AiRequest): Promise<RawAnswer> {
   const res = await fetch(config.endpoint, {
@@ -125,6 +129,7 @@ async function request(config: AiConfig, model: string, req: AiRequest): Promise
       ...(req.json ? { response_format: { type: 'json_object' } } : {}),
       // Gemini's OpenAI-compatible API maps this to a small thinking budget; other APIs may reject it.
       ...(req.quick && isGoogleEndpoint(config.endpoint) ? { reasoning_effort: 'low' } : {}),
+      ...(isDeepSeekEndpoint(config.endpoint) ? { thinking: { type: 'disabled' } } : {}),
     }),
     signal: AbortSignal.timeout(req.timeoutMs ?? 60_000),
   })
