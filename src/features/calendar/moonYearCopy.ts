@@ -330,7 +330,7 @@ const es: MoonYearCopy = {
   lunarEclipse: { penumbral: 'Eclipse lunar penumbral', partial: 'Eclipse lunar parcial', total: 'Eclipse lunar total' },
   solarEclipse: { partial: 'Eclipse solar parcial', annular: 'Eclipse solar anular', total: 'Eclipse solar total' },
   year: {
-    metaTitle: (y) => `Calendario lunar ${y}: lunas llenas, lunas nuevas y eclipses`,
+    metaTitle: (y) => `Calendario lunar ${y}: fases lunares, luna llena y eclipses`,
     metaDescription: (y) =>
       `Calendario lunar ${y}: todas las lunas llenas y nuevas con fecha y hora (hora de Europa Central), los eclipses del año y el signo lunar. Para imprimir.`,
     title: (y) => `Calendario lunar ${y}`,
@@ -439,7 +439,7 @@ const it: MoonYearCopy = {
   lunarEclipse: { penumbral: 'Eclissi lunare di penombra', partial: 'Eclissi lunare parziale', total: 'Eclissi lunare totale' },
   solarEclipse: { partial: 'Eclissi solare parziale', annular: 'Eclissi solare anulare', total: 'Eclissi solare totale' },
   year: {
-    metaTitle: (y) => `Calendario lunare ${y}: lune piene, lune nuove ed eclissi`,
+    metaTitle: (y) => `Calendario lunare ${y}: fasi lunari, luna piena ed eclissi`,
     metaDescription: (y) =>
       `Calendario lunare ${y}: tutte le lune piene e nuove con data e ora (ora dell'Europa centrale), le eclissi dell'anno e il segno lunare. Da stampare.`,
     title: (y) => `Calendario lunare ${y}`,
@@ -657,10 +657,10 @@ const tr: MoonYearCopy = {
   lunarEclipse: { penumbral: 'Yarı gölge ay tutulması', partial: 'Parçalı ay tutulması', total: 'Tam ay tutulması' },
   solarEclipse: { partial: 'Parçalı güneş tutulması', annular: 'Halkalı güneş tutulması', total: 'Tam güneş tutulması' },
   year: {
-    metaTitle: (y) => `${y} ay takvimi: dolunaylar, yeni aylar ve tutulmalar`,
+    metaTitle: (y) => `${y} Dolunay ve Yeniay Takvimi: Tarihler ve Tutulmalar`,
     metaDescription: (y) =>
       `${y} ay takvimi: tüm dolunaylar ve yeni aylar tarih ve saatleriyle (Orta Avrupa saati), yılın tutulmaları ve Ay burcu. Yazdırılabilir.`,
-    title: (y) => `${y} ay takvimi`,
+    title: (y) => `${y} Ay Takvimi: Dolunay ve Yeniay Tarihleri`,
     intro: (y) =>
       `${y} yılının tüm dolunayları ve yeni ayları; tarih, Orta Avrupa saatiyle saat ve Ay’ın bulunduğu burçla birlikte. Ayrıca yılın tutulmaları ve bunlardan hangilerinin İsviçre’den görüldüğü. Astronomik olarak hesaplanmıştır ve yazdırmak için hazırlanmıştır.`,
     facts: { fullMoons: 'Dolunay', newMoons: 'Yeni ay', eclipses: 'Tutulma', supermoons: 'Süper ay' },

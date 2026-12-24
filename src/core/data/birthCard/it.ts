@@ -1,12 +1,12 @@
 import type { BirthCardCopy } from '../birthCardContent'
 
 export const it: BirthCardCopy = {
-  title: 'Carta di nascita dei tarocchi: calcolo gratis',
+  title: 'Arcano di nascita: calcolo gratis della carta dei tarocchi',
   description:
-    'Calcola gratis la tua carta di nascita dei tarocchi: carta della personalità e carta dell’anima, con il calcolo passo per passo e i 22 Arcani Maggiori.',
-  h1: 'Calcola la carta di nascita dei tarocchi',
+    'Calcola gratis il tuo arcano di nascita, la carta di nascita dei tarocchi: carta della personalità e carta dell’anima, con il calcolo passo per passo.',
+  h1: 'Calcola il tuo arcano di nascita',
   lead:
-    'Dalla tua data di nascita escono due carte degli Arcani Maggiori: la carta della personalità e la carta dell’anima. Non si estraggono, si calcolano, e nel risultato vedi tutto il conto per poterlo verificare.',
+    'Il tuo arcano di nascita, o carta di nascita dei tarocchi, si ricava dalla data di nascita, e in realtà sono due carte degli Arcani Maggiori: la carta della personalità e la carta dell’anima. Non si estraggono, si calcolano, e nel risultato vedi tutto il conto per poterlo verificare.',
   linkLabel: 'Calcola la carta di nascita dei tarocchi',
   form: { day: 'Giorno', month: 'Mese', year: 'Anno di nascita', submit: 'Calcola la mia carta' },
   result: {

@@ -66,6 +66,7 @@ export const ADMIN_NAV: AdminNavGroup[] = [
     id: 'growth',
     labelKey: 'admin.group.growth',
     items: [
+      item('seo-tracking', 'adminv2.nav.seoTracking', 'trending'),
       item('seo-articles', 'admin.nav.seoArticles', 'search'),
       item('sitemap', 'admin.nav.sitemap', 'map'),
       item('social-links', 'admin.nav.socialLinks', 'share'),

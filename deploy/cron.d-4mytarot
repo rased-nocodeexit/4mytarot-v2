@@ -31,6 +31,8 @@ C="sudo -n /usr/local/bin/4mytarot-cache-clear"
 30 4 * * *       tarot  $J sitemap-health-check         >>$L 2>&1
 30 5 * * *       tarot  $J indexnow                     >>$L 2>&1
 0 6 * * 1        tarot  $J search-console-sitemap       >>$L 2>&1
+# Wednesday 05:30 UTC: Search Console snapshot of the week just ended (admin "SEO-Erfolgskontrolle").
+30 5 * * 3       tarot  $J seo-weekly-snapshot          >>$L 2>&1
 
 # Database and uploaded files, every night, kept 14 days.
 15 3 * * *       root   /usr/local/bin/4mytarot-backup  >>/var/log/4mytarot-backup.log 2>&1

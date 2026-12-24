@@ -7,6 +7,7 @@ import { runHoroscopeJob } from '@/features/astro/fresh/server'
 import { checkDatedPages, markDayStale } from '@/features/astro/rollover'
 import { sendDailyHoroscopeEmails } from '@/features/newsletter/job'
 import { sendDailyCardPush } from '@/features/push/job'
+import { runSeoSnapshot } from '@/features/seo-tracking/server'
 import { sendMonthlyMessageEmails, sendNewMoonEmails, sendWeeklyImpulseEmails } from './mailJobs'
 import { TAGS, revalidateContent } from '@/server/revalidate'
 import { sitemapHealthCheck, submitIndexNow, submitSitemapToSearchConsole } from './search'
@@ -41,6 +42,8 @@ export const JOBS: Record<string, (input: JobInput) => Promise<unknown>> = {
   'sitemap-health-check': async () => sitemapHealthCheck(),
   indexnow: async (input) => submitIndexNow({ urls: input.urls, sinceHours: input.sinceHours }),
   'search-console-sitemap': async () => submitSitemapToSearchConsole(),
+  // Weekly Search Console snapshot for the admin page "SEO-Erfolgskontrolle" (src/features/seo-tracking).
+  'seo-weekly-snapshot': async () => runSeoSnapshot(),
   // After the maintenance scripts (scripts/maintenance) wrote lexicon entries or card
   // articles straight into the database: refresh the cached pages and the slug index.
   'revalidate-content': async () => {

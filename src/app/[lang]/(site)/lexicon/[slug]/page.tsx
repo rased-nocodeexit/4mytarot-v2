@@ -29,6 +29,7 @@ import { cardNumber, otherNamesLine } from '@core/utils/cardNumerals'
 import { looksGerman } from '@core/utils/looksGerman'
 import { cardWithAlias, lexiconDescription, lexiconTitleFor } from '@core/utils/seoMeta'
 import { CardRelatedLinks } from '@/features/cards/CardRelatedLinks'
+import { MajorCardCalculators } from '@/features/cards/MajorCardCalculators'
 import { getCardLinkIndex, loadCards } from '@/features/cards/server'
 import { lexiconEntryModified } from '@/features/sitemap/contentDates'
 import { faqDetails, faqItems } from '@/features/tarot-content/headings'
@@ -375,6 +376,8 @@ export default async function LexiconEntryPage(props: Props) {
                   <Prose html={faqDetails(deepDive.html)} className={cn(ARTICLE_PROSE, LEAD_PROSE)} />
                 </section>
               ) : null}
+
+              <MajorCardCalculators locale={locale} cardId={entry.cardId} />
 
               {entry.cardId <= 21 ? (
                 <aside className={cn(tintClass, 'flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:p-6')}>

@@ -13,6 +13,7 @@ import type { NewsletterSubscriber } from './schemas/newsletter'
 import type { PushDevice } from './schemas/push'
 import type { Counter, EmailLog, SmtpSettings } from './schemas/system'
 import type { User } from './schemas/users'
+import type { SeoBacklinkEntry, SeoSnapshot } from './schemas/seo'
 import type { VisitCounter, Visitor, VisitorDay } from './schemas/visitors'
 
 export interface Collections {
@@ -53,6 +54,9 @@ export interface Collections {
   visitorDays: VisitorDay
   visitors: Visitor
   visitCounters: VisitCounter
+  /** Weekly Search Console snapshots and hand-read backlink counts (admin "SEO-Erfolgskontrolle"). */
+  seoSnapshots: SeoSnapshot
+  seoBacklinks: SeoBacklinkEntry
   sessions: {
     _id: string
     userId: import('mongodb').ObjectId
@@ -192,6 +196,8 @@ export const INDEXES: { [K in CollectionName]: IndexDescription[] } = {
   visitorDays: [{ key: { day: 1, v: 1 } }, { key: { week: 1, v: 1 } }],
   visitors: [{ key: { firstDay: 1 } }],
   visitCounters: [{ key: { kind: 1, day: 1 } }],
+  seoSnapshots: [{ key: { weekStart: -1 } }],
+  seoBacklinks: [{ key: { day: -1 } }],
   // TTL indexes: MongoDB deletes the document once expiresAt has passed.
   sessions: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }, { key: { userId: 1, createdAt: -1 } }],
   authTokens: [{ key: { expiresAt: 1 }, expireAfterSeconds: 0 }, { key: { userId: 1, type: 1 } }],

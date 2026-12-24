@@ -112,6 +112,10 @@ const de: YearCardCopy = {
       a: 'Beide Varianten sind verbreitet. Viele lassen die Karte am 1. Januar beginnen, andere ab dem eigenen Geburtstag. Wähle die Sichtweise, die sich für dich stimmiger anfühlt, und bleib dann dabei.',
     },
     {
+      q: 'Warum ist die 11 im Marseille-Tarot die Kraft?',
+      a: 'Wir rechnen mit der Nummerierung des Rider-Waite-Smith-Tarots: Dort ist die Gerechtigkeit Karte XI und die Kraft Karte VIII. Im Tarot de Marseille ist es umgekehrt, die Gerechtigkeit trägt die VIII und die Kraft die XI. Legst du mit einem Marseille-Deck und ergibt deine Rechnung 8 oder 11, lies deine Jahreskarte nach der Nummerierung deines Decks: Die Zahl bleibt gleich, nur die Karte wechselt.',
+    },
+    {
       q: 'Kann ich die Jahreskarte für andere Personen berechnen?',
       a: 'Ja, du brauchst nur Tag und Monat des Geburtstags. Die Rechnung ist für alle gleich und kostenlos; wir speichern keine eingegebenen Daten.',
     },
@@ -192,6 +196,10 @@ const en: YearCardCopy = {
       a: 'Both views are common. Many people start the card on 1 January, others on their birthday. Choose the one that feels right to you and stick with it.',
     },
     {
+      q: 'Why is 11 Strength in the Marseille tarot?',
+      a: 'We calculate with the numbering of the Rider-Waite-Smith tarot, where Justice is card XI and Strength is card VIII. In the Tarot de Marseille it is the other way round: Justice is VIII and Strength is XI. If you read with a Marseille deck and your result is 8 or 11, take the card your deck gives that number: the number stays the same, only the card changes.',
+    },
+    {
       q: 'Can I calculate the year card for someone else?',
       a: 'Yes, you only need the day and month of their birthday. The calculation is the same for everyone and free; we do not store anything you enter.',
     },
@@ -199,12 +207,12 @@ const en: YearCardCopy = {
 }
 
 const es: YearCardCopy = {
-  title: 'Carta del año del tarot {year}: calcúlala gratis al instante',
+  title: 'Arcano del año {year}: calcula tu carta del tarot gratis',
   description:
-    'Calcula gratis tu carta del año del tarot {year} con tu cumpleaños, sin registro. Con el significado de las 22 cartas del año y la carta general de {year}.',
-  h1: 'Calcula tu carta del año del tarot {year}',
+    'Calcula gratis tu arcano del año {year}, la carta del año del tarot, con tu cumpleaños y sin registro. Con el significado de los 22 arcanos y el arcano de {year}.',
+  h1: 'Calcula tu arcano del año {year}',
   lead:
-    'Tu carta del año {year} es uno de los 22 Arcanos Mayores y representa el tema que te acompaña durante todo el año. Introduce tu cumpleaños: la carta no se saca al azar, se calcula.',
+    'Tu arcano del año {year}, también llamado arcano personal anual o carta del año, es uno de los 22 Arcanos Mayores y representa el tema que te acompaña durante todo el año. Introduce tu cumpleaños: la carta no se saca al azar, se calcula.',
   form: { day: 'Día', month: 'Mes', year: 'Año', submit: 'Calcular carta del año' },
   result: 'Tu carta del año {year}',
   again: 'Calcular para otra persona',
@@ -272,6 +280,10 @@ const es: YearCardCopy = {
       a: 'Las dos opciones son habituales. Mucha gente cuenta la carta desde el 1 de enero; otras personas, desde su cumpleaños. Elige la que te resulte más coherente y mantenla.',
     },
     {
+      q: '¿Por qué en el tarot de Marsella el arcano 11 es La Fuerza?',
+      a: 'Calculamos con la numeración del tarot Rider-Waite-Smith, en la que La Justicia es el arcano XI y La Fuerza el VIII. En el tarot de Marsella es al revés: La Justicia lleva el VIII y La Fuerza el XI. Si trabajas con una baraja de Marsella y tu cálculo da 8 u 11, lee tu arcano del año según la numeración de tu baraja: el número es el mismo, solo cambia la carta.',
+    },
+    {
       q: '¿Puedo calcular la carta del año de otra persona?',
       a: 'Sí, solo necesitas el día y el mes de su cumpleaños. El cálculo es igual para todo el mundo y gratuito; no guardamos ningún dato que introduzcas.',
     },
@@ -279,12 +291,12 @@ const es: YearCardCopy = {
 }
 
 const it: YearCardCopy = {
-  title: 'Carta dell’anno dei tarocchi {year}: calcolala gratis',
+  title: 'Arcano dell’anno {year}: calcola la tua carta dei tarocchi',
   description:
-    'Calcola gratis la tua carta dell’anno dei tarocchi {year} dal compleanno, senza registrazione. Con il significato delle 22 carte dell’anno e la carta del {year}.',
-  h1: 'Calcola la tua carta dell’anno dei tarocchi {year}',
+    'Calcola gratis il tuo arcano dell’anno {year}, la carta dell’anno dei tarocchi, dal compleanno e senza registrazione. Con il significato dei 22 arcani e l’arcano del {year}.',
+  h1: 'Calcola il tuo arcano dell’anno {year}',
   lead:
-    'La tua carta dell’anno {year} è uno dei 22 Arcani Maggiori e indica il tema che ti accompagna per tutto l’anno. Inserisci il tuo compleanno: la carta non viene estratta, viene calcolata.',
+    'Il tuo arcano dell’anno {year}, detto anche arcano personale dell’anno o carta dell’anno, è uno dei 22 Arcani Maggiori e indica il tema che ti accompagna per tutto l’anno. Inserisci il tuo compleanno: la carta non viene estratta, viene calcolata.',
   form: { day: 'Giorno', month: 'Mese', year: 'Anno', submit: 'Calcola la carta dell’anno' },
   result: 'La tua carta dell’anno {year}',
   again: 'Calcola per un’altra persona',
@@ -352,6 +364,10 @@ const it: YearCardCopy = {
       a: 'Entrambe le versioni sono diffuse. Molti fanno partire la carta dal 1° gennaio, altri dal proprio compleanno. Scegli il punto di vista che senti più coerente e mantienilo.',
     },
     {
+      q: 'Perché nei tarocchi di Marsiglia l’arcano 11 è La Forza?',
+      a: 'Calcoliamo con la numerazione dei tarocchi Rider-Waite-Smith, in cui La Giustizia è l’arcano XI e La Forza l’VIII. Nei tarocchi di Marsiglia è il contrario: La Giustizia porta l’VIII e La Forza l’XI. Se usi un mazzo marsigliese e il calcolo ti dà 8 o 11, leggi il tuo arcano dell’anno secondo la numerazione del tuo mazzo: il numero resta lo stesso, cambia solo la carta.',
+    },
+    {
       q: 'Posso calcolare la carta dell’anno per un’altra persona?',
       a: 'Sì, ti bastano il giorno e il mese del suo compleanno. Il calcolo è uguale per tutti e gratuito; non salviamo nessun dato inserito.',
     },
@@ -364,7 +380,7 @@ const fr: YearCardCopy = {
     'Calcule gratuitement ta carte de l’année au tarot pour {year} à partir de ton anniversaire, sans inscription. Avec le sens des 22 cartes et la carte de {year}.',
   h1: 'Calcule ta carte de l’année {year} au tarot',
   lead:
-    'Ta carte de l’année {year} est l’un des 22 Arcanes Majeurs et représente le thème qui t’accompagne tout au long de l’année. Indique ton anniversaire : la carte n’est pas tirée, elle est calculée.',
+    'Ta carte de l’année {year}, aussi appelée arcane de l’année, est l’un des 22 Arcanes Majeurs et représente le thème qui t’accompagne tout au long de l’année. Indique ton anniversaire : la carte n’est pas tirée, elle est calculée.',
   form: { day: 'Jour', month: 'Mois', year: 'Année', submit: 'Calculer ma carte de l’année' },
   result: 'Ta carte de l’année {year}',
   again: 'Calculer pour une autre personne',
@@ -430,6 +446,10 @@ const fr: YearCardCopy = {
     {
       q: 'La carte de l’année commence-t-elle au Nouvel An ou à mon anniversaire ?',
       a: 'Les deux approches sont courantes. Beaucoup font commencer la carte le 1er janvier, d’autres à leur anniversaire. Choisis celle qui te semble la plus juste et tiens-t’y.',
+    },
+    {
+      q: 'Pourquoi l’arcane 11 est-il La Force dans le tarot de Marseille ?',
+      a: 'Nous calculons avec la numérotation du tarot Rider-Waite-Smith, où La Justice est l’arcane XI et La Force l’arcane VIII. Dans le tarot de Marseille, c’est l’inverse : La Justice porte le VIII et La Force le XI. Si tu travailles avec un jeu de Marseille et que ton calcul donne 8 ou 11, lis ton arcane de l’année selon la numérotation de ton jeu : le nombre reste le même, seule la carte change.',
     },
     {
       q: 'Puis-je calculer la carte de l’année de quelqu’un d’autre ?',

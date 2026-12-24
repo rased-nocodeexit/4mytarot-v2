@@ -24,6 +24,9 @@ import { ButtonLink, Container } from '@/ui/primitives'
 import { ContextLinks } from '@/features/links/ContextLinks'
 import { SpreadLinks } from '@/features/spreads/SpreadLinks'
 
+/** First sentence of a reason (they are two: the card's theme, then what its answer asks of you). */
+const firstSentence = (text: string) => text.split(/(?<=[.!?])\s+/)[0] ?? text
+
 type Props = PageProps<'/[lang]/yes-no-tarot'>
 
 const ANSWERS: YesNo[] = ['yes', 'maybe', 'no']
@@ -103,26 +106,23 @@ export default async function YesNoPage(props: Props) {
                     </span>
                     {yn[answer]}
                   </h3>
-                  <ul
-                    className={cn(
-                      'grid grid-cols-2 gap-x-3 text-sm',
-                      answer === 'yes' ? 'sm:grid-cols-3 lg:grid-cols-4' : 'sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-3',
-                    )}
-                  >
+                  {/* Name plus the first sentence of why the card stands for this answer (@core/data/yesNoReasons). */}
+                  <ul className={cn('grid gap-x-6 gap-y-3 text-sm', answer === 'yes' ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2')}>
                     {TAROT_YES_NO.map((value, id) => (value === answer ? id : -1))
                       .filter((id) => id >= 0)
                       .map((id) => (
-                        <li key={id}>
+                        <li key={id} className="leading-snug">
                           {lexicon[id] ? (
                             <Link
                               href={lexicon[id]!}
-                              className="-mx-1.5 flex min-h-10 items-center rounded-lg px-1.5 leading-snug text-ink-muted no-underline transition hover:bg-surface-sunken hover:text-accent"
+                              className="-mx-1.5 inline-flex min-h-8 items-center rounded-lg px-1.5 font-medium text-ink no-underline transition hover:bg-surface-sunken hover:text-accent"
                             >
                               {names[id]}
                             </Link>
                           ) : (
-                            <span className="flex min-h-10 items-center leading-snug text-ink-muted">{names[id]}</span>
+                            <span className="inline-flex min-h-8 items-center font-medium text-ink">{names[id]}</span>
                           )}
+                          <p className="mt-0.5 text-[0.8125rem] leading-relaxed text-ink-muted">{firstSentence(YES_NO_REASONS[locale][id] ?? '')}</p>
                         </li>
                       ))}
                   </ul>
