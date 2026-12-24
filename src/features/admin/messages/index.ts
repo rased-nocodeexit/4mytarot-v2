@@ -11,6 +11,7 @@ import { contentMessages } from './content'
 import { coreMessages } from './core'
 import { emailMessages } from './email'
 import { seoMessages } from './seo'
+import { seoTrackingMessages } from './seoTracking'
 import { tarotMessages } from './tarot'
 import { visitorMessages } from './visitors'
 
@@ -19,7 +20,7 @@ export interface AreaMessages {
   en: Record<string, string>
 }
 
-const AREAS: AreaMessages[] = [coreMessages, contentMessages, seoMessages, commerceMessages, emailMessages, tarotMessages, visitorMessages, aiMessages, adsMessages]
+const AREAS: AreaMessages[] = [coreMessages, contentMessages, seoMessages, commerceMessages, emailMessages, tarotMessages, visitorMessages, aiMessages, adsMessages, seoTrackingMessages]
 
 export function adminV2Messages(locale: Locale): Record<string, string> {
   const out: Record<string, string> = {}

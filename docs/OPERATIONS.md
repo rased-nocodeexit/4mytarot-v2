@@ -36,6 +36,7 @@ follow Europe/Zurich, `src/features/personal/period.ts`.)
 | `sitemap-health-check` | sitemap-health-check | daily 04:30 (v1 had no fixed slot; pick any) | `30 4 * * *` | Validates `/sitemap.xml` and every part, mails `ALERT_EMAIL` on errors. |
 | `indexnow` | scripts/search-console.mjs `indexnow` | after each deploy, and daily 05:30 | `30 5 * * *` | Pings IndexNow with the sitemap URLs whose `lastmod` falls in the last 26 h, or with `{"urls":[…]}` (only URLs that are in the sitemap). |
 | `search-console-sitemap` | scripts/search-console.mjs `submit-sitemap` | after each deploy, and weekly | `0 6 * * 1` | Resubmits `/sitemap.xml` to Search Console (`GSC_CREDENTIALS`, `GSC_SITE`). |
+| `seo-weekly-snapshot` | new in v2 | weekly, Wednesday | `30 5 * * 3` | Search Console snapshot of the week just ended (totals, languages, top 10/20/50 queries, main keywords, index status of the 36 priority URLs, sitemaps) for the admin page "SEO-Erfolgskontrolle"; the first run also reconstructs the 16 weeks before (`GSC_CREDENTIALS`, `GSC_SITE`). |
 | `revalidate-content` | — (new in v2) | not scheduled; called by the maintenance scripts | — | Drops the cached lexicon and card-article pages, the sitemap and the slug index after a script wrote to the database (the admin does this itself on every save). |
 
 **Daily horoscope and the SMTP limit.** All job mails share one allowance of 80 mails per

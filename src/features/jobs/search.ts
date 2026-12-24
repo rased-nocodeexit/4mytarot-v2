@@ -162,7 +162,7 @@ export async function submitIndexNow(opts: { urls?: string[]; sinceHours?: numbe
 // ── Search Console ──────────────────────────────────────────────────────────
 
 /** Service-account JWT → access token (GSC_CREDENTIALS = the whole JSON key). */
-async function googleToken(): Promise<{ token: string; email: string }> {
+export async function googleToken(): Promise<{ token: string; email: string }> {
   const raw = process.env.GSC_CREDENTIALS
   if (!raw) throw new Error('GSC_CREDENTIALS is not set (service-account JSON key)')
   const sa = JSON.parse(raw) as { client_email: string; private_key: string }
