@@ -1,12 +1,12 @@
 import type { BirthCardCopy } from '../birthCardContent'
 
 export const es: BirthCardCopy = {
-  title: 'Carta de nacimiento del tarot: calcula la tuya gratis',
+  title: 'Arcano de nacimiento: calcula tu carta del tarot gratis',
   description:
-    'Calcula gratis tu carta de nacimiento del tarot con tu fecha: carta de personalidad y carta del alma, con el cálculo paso a paso y los 22 arcanos.',
-  h1: 'Calcular la carta de nacimiento del tarot',
+    'Calcula gratis tu arcano de nacimiento con tu fecha: carta de personalidad y carta del alma, con el cálculo paso a paso y los 22 arcanos.',
+  h1: 'Calcula tu arcano de nacimiento en el tarot',
   lead:
-    'De tu fecha de nacimiento salen dos cartas de los Arcanos Mayores: la carta de personalidad y la carta del alma. No se sacan del mazo, se calculan, y en el resultado ves la cuenta completa para poder comprobarla.',
+    'Tu arcano de nacimiento, o carta de nacimiento del tarot, sale de tu fecha de nacimiento, y en realidad son dos cartas de los Arcanos Mayores: la carta de personalidad y la carta del alma. No se sacan del mazo, se calculan, y en el resultado ves la cuenta completa para poder comprobarla.',
   linkLabel: 'Calcular la carta de nacimiento del tarot',
   form: { day: 'Día', month: 'Mes', year: 'Año de nacimiento', submit: 'Calcular mi carta' },
   result: {

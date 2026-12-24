@@ -136,7 +136,7 @@ export const YES_NO_COPY: Record<Language, YesNoCopy> = {
     faq: [{ q: 'Quelles cartes signifient oui ?', a: 'Surtout les cartes à l’énergie ouverte : Le Soleil, L’Étoile, Le Monde, La Roue de Fortune, les As et beaucoup de Coupes et de Deniers.' }, { q: 'Est-ce gratuit ?', a: 'Oui, le tarot oui ou non de 4mytarot est gratuit et sans inscription.' }],
   },
   tr: {
-    title: 'Ücretsiz Evet Hayır Tarot – 1 Kart Çek | 4mytarot', description: 'Evet/hayır sorunu düşün ve 78 kart arasından bir kart çek: anında evet, hayır ya da belki cevabı ve kısa bir yorum. Ücretsiz, üyelik gerekmez.', h1: 'Evet Hayır Tarot: Tek Kart, Net Cevap',
+    title: 'Evet Hayır Tarot Falı: Ücretsiz 1 Kart Çek | 4mytarot', description: 'Evet/hayır sorunu düşün ve 78 kart arasından bir kart çek: anında evet, hayır ya da belki cevabı ve kısa bir yorum. Ücretsiz, üyelik gerekmez.', h1: 'Evet Hayır Tarot: Tek Kart, Net Cevap',
     lead: 'Evet ya da hayır ile cevaplanabilecek bir soru düşün ve 78 kartlık tam desteden bir kart çek. Anında bir cevap – evet, hayır veya belki – ve kısa bir yorum alırsın.',
     questionPlaceholder: 'Sorun (isteğe bağlı) …', draw: 'Kart çek', again: 'Yeni soru sor', yourCard: 'Kartın',
     howTitle: 'Evet hayır tarot nasıl çalışır', how: ['Sorunu somut biçimde sor, örneğin “Bu iş teklifini kabul etmeli miyim?”.', '78 kartın her birinin geleneksel bir eğilimi vardır: olumlu, açık enerjili kartlar (Güneş, Kupaların Ası) evet, tıkanmayı ya da kaybı anlatan kartlar (Kule, Kılıçların Üçü) hayır, sonucu senin adımlarına bağlı olanlar ise belki der.'],

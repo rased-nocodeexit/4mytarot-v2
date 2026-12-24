@@ -2,7 +2,8 @@
 
 /**
  * Daily card (v1 pages/Tageskarte.tsx): draw → tap to turn over → message of the day
- * and advice. The age gate opens on arrival like v1 and is enforced again on drawing.
+ * and advice. The age gate opens with the first draw (as in the other draws), so the page
+ * itself stays readable on arrival.
  */
 import Link from 'next/link'
 import { useState } from 'react'
@@ -22,7 +23,7 @@ import { Deck, Spinner, alertClass, keywordChip, overline } from './ui'
 
 export function DailyCardTool({ locale, readingHref }: { locale: Locale; readingHref: string }) {
   return (
-    <AgeGateProvider autoPrompt>
+    <AgeGateProvider>
       <DailyCard locale={locale} readingHref={readingHref} />
     </AgeGateProvider>
   )

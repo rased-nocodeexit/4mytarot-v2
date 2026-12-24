@@ -34,7 +34,7 @@ export const de = {
   'contact.meta.description':
     'Fragen? Schreib uns! Antwort innerhalb 24h garantiert. ✓ Datenschutz ✓ Persönlicher Support → Jetzt Kontakt aufnehmen',
   'reading.meta.title':
-    'Tarot 3 Karten legen: kostenlos online | 4mytarot',
+    'Tarot 3 Karten legen: Thema wählen und deuten | 4mytarot',
   'reading.meta.description':
     'Tarot mit 3 Karten kostenlos online legen: Thema wählen (Liebe, Beruf, Entscheidung), Karten ziehen und sofort die Deutung lesen. Ohne Registrierung.',
 

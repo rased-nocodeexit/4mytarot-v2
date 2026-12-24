@@ -1,12 +1,12 @@
 import type { BirthCardCopy } from '../birthCardContent'
 
 export const fr: BirthCardCopy = {
-  title: 'Carte de naissance tarot : calcul gratuit',
+  title: 'Arcane de naissance : calcul gratuit de ta carte tarot',
   description:
-    'Calcule gratuitement ta carte de naissance au tarot avec ta date : carte de personnalité et carte de l’âme, calcul détaillé et les 22 arcanes expliqués.',
-  h1: 'Calculer sa carte de naissance au tarot',
+    'Calcule gratuitement ton arcane de naissance, ta carte de naissance au tarot : carte de personnalité et carte de l’âme, calcul détaillé et les 22 arcanes.',
+  h1: 'Calcule ton arcane de naissance au tarot',
   lead:
-    'Ta date de naissance désigne deux cartes des Arcanes Majeurs : la carte de personnalité et la carte de l’âme. Elles ne se tirent pas, elles se calculent, et le résultat affiche tout le calcul pour que tu puisses le vérifier.',
+    'Ton arcane de naissance, ou carte de naissance au tarot, vient de ta date de naissance, et ce sont en fait deux cartes des Arcanes Majeurs : la carte de personnalité et la carte de l’âme. Elles ne se tirent pas, elles se calculent, et le résultat affiche tout le calcul pour que tu puisses le vérifier.',
   linkLabel: 'Calculer sa carte de naissance au tarot',
   form: { day: 'Jour', month: 'Mois', year: 'Année de naissance', submit: 'Calculer ma carte' },
   result: {

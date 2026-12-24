@@ -7389,9 +7389,9 @@ export const it = {
     'Oroscopo della salute per {sign}: energia, vitalità e consigli di benessere ispirati alle stelle. Vivi in modo consapevole.',
 
   // Tarot Online Landing Page - SEO ottimizzato "Estrarre Carte dei Tarocchi", "Estrazione Tarocchi"
-  'tarotOnline.meta.title': 'Lettura tarocchi online gratis: estrai le carte | 4mytarot',
+  'tarotOnline.meta.title': 'Tarocchi online gratis: lettura con 78 carte | 4mytarot',
   'tarotOnline.meta.description': 'Lettura tarocchi online gratis e senza registrazione: estrai tre carte direttamente in questa pagina e leggi subito il significato. Con tutte le 78 carte.',
-  'tarotOnline.h1': 'Lettura tarocchi online gratis',
+  'tarotOnline.h1': 'Tarocchi online gratis: la tua lettura',
   'tarotOnline.intro.text': 'Pensa alla tua domanda ed estrai tre carte. Vedi subito che cosa significano: gratis e senza registrazione.',
   'tarotOnline.whyOnline.title': 'Perché estrarre le carte dei tarocchi online?',
   'tarotOnline.whyOnline.intro':

@@ -120,7 +120,7 @@ const de: CalendarCopy = {
   },
   moon: {
     hubTitle: 'Mondkalender',
-    hubMetaTitle: (y) => `Mondkalender ${y} Schweiz: Mond heute, Vollmond & Neumond`,
+    hubMetaTitle: () => `Mondkalender Schweiz: Mond heute, Vollmond & Neumond`,
     hubMetaDescription:
       'Mondkalender für die Schweiz: Mond heute, nächster Vollmond und Neumond mit Uhrzeit (MEZ/MESZ) und das Mondzeichen jedes Tages, astronomisch berechnet.',
     hubIntro:
@@ -367,7 +367,7 @@ const en: CalendarCopy = {
   },
   moon: {
     hubTitle: 'Moon calendar',
-    hubMetaTitle: (y) => `Moon Calendar ${y}: Moon Phases, Full Moons & Signs`,
+    hubMetaTitle: () => `Moon Calendar Today: Moon Phase, Full Moon & Moon Sign`,
     hubMetaDescription:
       "Today's Moon and every day ahead: phase, Moon sign, full and new moon times – calculated astronomically, with prompts for self-reflection.",
     hubIntro:
@@ -613,7 +613,7 @@ const es: CalendarCopy = {
   },
   moon: {
     hubTitle: 'Calendario lunar',
-    hubMetaTitle: (y) => `Calendario lunar ${y}: fases, luna llena y signos`,
+    hubMetaTitle: () => `Calendario lunar hoy: fase de la luna, luna llena y signo`,
     hubMetaDescription:
       'La Luna hoy y cada día: fase, signo lunar, horas de luna llena y luna nueva, calculadas astronómicamente y con preguntas para la autorreflexión.',
     hubIntro:
@@ -856,7 +856,7 @@ const it: CalendarCopy = {
   },
   moon: {
     hubTitle: 'Calendario lunare',
-    hubMetaTitle: (y) => `Calendario lunare ${y}: fasi, luna piena e segni`,
+    hubMetaTitle: () => `Calendario lunare oggi: fase lunare, luna piena e segno`,
     hubMetaDescription:
       'La Luna oggi e ogni giorno: fase, segno lunare, orari di luna piena e luna nuova, calcolati astronomicamente e con spunti di autoriflessione.',
     hubIntro:
@@ -1099,7 +1099,7 @@ const fr: CalendarCopy = {
   },
   moon: {
     hubTitle: 'Calendrier lunaire',
-    hubMetaTitle: (y) => `Calendrier lunaire ${y} : phases, pleine lune, signes`,
+    hubMetaTitle: () => `Calendrier lunaire du jour : phase, pleine lune, signe`,
     hubMetaDescription:
       "La Lune aujourd'hui et chaque jour : phase, signe lunaire, heures de pleine et de nouvelle lune, calculées astronomiquement, avec des pistes de réflexion.",
     hubIntro:
@@ -1346,7 +1346,7 @@ const tr: CalendarCopy = {
   },
   moon: {
     hubTitle: 'Ay takvimi',
-    hubMetaTitle: (y) => `Ay Takvimi ${y}: Ay Evreleri, Dolunay ve Ay Burcu`,
+    hubMetaTitle: () => `Bugün Ay Takvimi: Ay Evresi, Dolunay ve Ay Burcu`,
     hubMetaDescription: 'Bugün ve her gün Ay: evre, Ay burcu, dolunay ve yeni ay saatleri – astronomik olarak hesaplanmış, kendine sorabileceğin sorularla.',
     hubIntro:
       'Ay bugün nerede, bir sonraki dolunay ne zaman, hangi burçtan geçiyor? Ay takvimimiz astronomik olarak hesaplanır ve seni Ay döngüsünü ruh hâlin ve niyetlerin için bir ayna olarak kullanmaya davet eder.',

@@ -15,7 +15,8 @@ const HEAD_TERM: Record<Locale, { h1: string; words: RegExp }> = {
   en: { h1: 'Free Online Tarot Reading', words: /free|online|reading/i },
   es: { h1: 'Tirada de tarot gratis online', words: /gratis|online|tirada/i },
   fr: { h1: 'Tirage tarot gratuit en ligne', words: /gratuit|en ligne|tirage/i },
-  it: { h1: 'Lettura tarocchi online gratis', words: /gratis|online|lettura/i },
+  // Natives search "tarocchi online gratis" first (autocomplete, Dec 2026), so it leads the h1.
+  it: { h1: 'Tarocchi online gratis: la tua lettura', words: /gratis|online|lettura/i },
   tr: { h1: 'Ücretsiz Online Tarot Falı Bak', words: /ücretsiz|online|fal/i },
 }
 
