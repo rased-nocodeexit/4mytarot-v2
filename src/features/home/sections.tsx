@@ -50,7 +50,7 @@ const TOOL_CARDS: Record<ToolKey, number> = {
   guide: 9,
 }
 
-export function ToolHub({ t, locale }: SectionProps) {
+export function ToolHub({ t, locale, season }: SectionProps & { season?: ReactNode }) {
   const T = TOOLS[locale]
   const tools: { key: ToolKey; href: string; title: string }[] = [
     // The page for "tarot online legen" / "free online tarot reading": linked with its own words.
@@ -112,6 +112,7 @@ export function ToolHub({ t, locale }: SectionProps) {
               </li>
             ))}
           </ol>
+          {season}
         </div>
       </div>
     </Scene>

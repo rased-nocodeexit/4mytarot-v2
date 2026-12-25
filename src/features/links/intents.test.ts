@@ -40,6 +40,13 @@ describe.each([...LOCALES])('free-tarot pages in %s', (locale) => {
     for (const key of ['meta.description', 'tarotOnline.meta.description']) expect(t[key].length, key).toBeLessThanOrEqual(160)
   })
 
+  it('keeps "Kartenlegen" on the tarot online page, not on the free-or-Premium page (German)', async () => {
+    if (locale !== 'de') return
+    const t = await table(locale)
+    expect(t['tarotOnline.meta.title']).toMatch(/Kartenlegen/)
+    for (const key of ['tarotFree.meta.title', 'tarotFree.h1']) expect(t[key], key).not.toMatch(/Kartenlegen|Karten legen/)
+  })
+
   it('leaves no placeholder in the tool and year card copy', () => {
     const copy = YEAR_CARD_COPY[locale]
     const vars = { year: 2028, steps: 'S', card: 'C', count: 13, cards: 'L', min: 1, max: 2, n: 3, sums: '4' }

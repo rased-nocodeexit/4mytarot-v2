@@ -6,9 +6,10 @@
  */
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, Calculator, Check, Globe2, Scale } from 'lucide-react'
+import { ArrowRight, Calculator, Check, ChevronDown, Globe2, Scale } from 'lucide-react'
 import { notFound } from 'next/navigation'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
+import { YEAR_CARD_DEPTH } from '@core/data/yearCardDepth'
 import { YEAR_CARD_COPY, fillYearCard } from '@core/data/yearCardContent'
 import { YEAR_CARD_REFLECTION, fillReflection, methodExample } from '@core/data/yearCardReflection'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
@@ -61,6 +62,7 @@ export default async function YearCardPage(props: Props) {
   const [{ t }, { names, lexicon }, year] = await Promise.all([getTranslator(locale), cardDirectory(locale), currentYearCardYear()])
   const copy = YEAR_CARD_COPY[locale]
   const reflection = YEAR_CARD_REFLECTION[locale]
+  const depth = YEAR_CARD_DEPTH[locale]
   const example = methodExample(names)
   const fill = (text: string, card?: string) => fillYearCard(text, { year, card })
   const universal = universalYearCard(year)
@@ -187,7 +189,8 @@ export default async function YearCardPage(props: Props) {
             </>
           }
         >
-          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {/* While a card is open, the tiles beside it keep their own height. */}
+          <ul className="grid gap-3 has-[details[open]]:items-start sm:grid-cols-2 lg:grid-cols-3">
             {MAJOR_IDS.map((id) => (
               <li
                 key={id}
@@ -203,7 +206,7 @@ export default async function YearCardPage(props: Props) {
                 <span aria-hidden className="w-14 shrink-0 transition duration-500 group-hover:-rotate-3">
                   <CardArt cardId={id} sizes="56px" className="rounded-lg shadow-[var(--shadow-card)]" />
                 </span>
-                <span className="min-w-0 py-1">
+                <div className="min-w-0 py-1">
                   <h3 className="mb-1 font-serif text-[1.15rem] font-[450] leading-tight text-ink">
                     {lexicon[id] ? (
                       <Link href={lexicon[id]!} className="text-ink no-underline after:absolute after:inset-0 after:rounded-3xl group-hover:text-accent">
@@ -217,7 +220,22 @@ export default async function YearCardPage(props: Props) {
                   <p className={cn('mt-1.5 text-xs font-semibold leading-relaxed', possible.has(id) ? 'text-accent' : 'text-ink-muted')}>
                     {possible.has(id) ? fillYearCard(copy.sums, { year, sums: anyOf.format(possible.get(id)!.map(String)) }) : fill(copy.notInYear)}
                   </p>
-                </span>
+                  {/* Above the tile's full-size link (z-10), so it opens without leaving the page. */}
+                  <details className="group/depth relative z-10 mt-2.5">
+                    <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-sm font-medium text-link marker:hidden hover:text-ink [&::-webkit-details-marker]:hidden">
+                      {depth.labels.summary}
+                      <ChevronDown aria-hidden className="size-4 transition-transform group-open/depth:rotate-180" />
+                    </summary>
+                    <dl className="mt-1 space-y-2.5 pb-1 text-sm leading-relaxed">
+                      {(['love', 'work', 'challenge'] as const).map((k) => (
+                        <div key={k}>
+                          <dt className="font-semibold text-ink">{depth.labels[k]}</dt>
+                          <dd className="text-ink-muted">{depth.cards[id][k]}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </details>
+                </div>
               </li>
             ))}
           </ul>

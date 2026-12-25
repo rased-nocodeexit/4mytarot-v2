@@ -13,6 +13,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Hero } from '@/features/home/Hero'
 import { DISCOVERY, TOOLS } from '@/features/home/content'
+import { SeasonLinks } from '@/features/home/Season'
 import { HomeExtras } from '@/features/home/HomeExtras.client'
 import { Connections, DecisionMirror, DigitalAnalysis, PersonalSummary, ReadingPreview, ValueProposition } from '@/features/home/more'
 import { SceneDots } from '@/features/home/SceneDots.client'
@@ -94,7 +95,7 @@ export default async function HomePage(props: Props) {
         ]}
       />
       <Hero {...s} cms={cms} />
-      <ToolHub {...s} />
+      <ToolHub {...s} season={<SeasonLinks {...s} />} />
       <Connections {...s} />
       <ShowcaseBand>
         <FeatureShowcase

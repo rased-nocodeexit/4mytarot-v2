@@ -40,7 +40,7 @@ const COPY: Record<Locale, Copy> = {
       reading: ['Tarot mit 3 Karten legen', 'Die Legung zu Liebe, Beruf oder einer Entscheidung.'],
       firstCard: ['Eine Tarot Karte ziehen', 'Eine Karte, eine Botschaft: der schnellste Start.'],
       tarotOnline: ['Tarotkarten online legen – kostenlos', 'Drei Karten ziehen und sofort die Bedeutung lesen, ohne Anmeldung.'],
-      tarotFree: ['Was beim Kartenlegen gratis ist', 'Das kostenlose Angebot und Premium im Vergleich.'],
+      tarotFree: ['Kostenlos oder Premium', 'Das kostenlose Angebot und Premium im Vergleich.'],
     },
     toolsTitle: 'Tarot- und Astro-Rechner',
     tools: {

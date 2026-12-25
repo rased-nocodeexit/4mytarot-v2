@@ -149,6 +149,15 @@ export const CONTENT_RELEASES: readonly Release[] = [
     note: 'seo/year-card-yesno: calculation path, reflection questions and an example in the result; method section (numbering, why other calculators differ)',
   },
   { date: '2026-12-20', locales: ALL_LOCALES, keys: ['yesNo', 'lexiconEntry'], note: 'seo/year-card-yesno: a reason of its own for each of the 78 cards (draw result, yes/no section of the lexicon entry)' },
+  { date: '2026-12-24', locales: ALL_LOCALES, keys: ['yesNo'], note: 'feat/seo-tracking: the reason of each of the 78 cards in the page list' },
+  { date: '2026-12-24', locales: ['es', 'it', 'fr'], keys: ['birthCard'], note: 'feat/seo-tracking: title, h1 and lead with "arcano" / "arcane"' },
+  {
+    date: '2026-12-25',
+    locales: ALL_LOCALES,
+    keys: ['home', 'tarotOnline', 'yearCard', 'lifePathNumber'],
+    note: 'feat/seo-season: seasonal links (home); worked three-card example (tarotOnline); love, work and pitfall of each of the 22 cards (yearCard); personal year with its nine numbers (lifePathNumber)',
+  },
+  { date: '2026-12-25', locales: ['de'], keys: ['tarotFree'], note: 'feat/seo-season: "Kartenlegen" moved to tarotOnline, this page only answers free or Premium' },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */

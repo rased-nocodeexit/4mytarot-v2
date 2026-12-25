@@ -7,12 +7,13 @@
  */
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, Calculator, HelpCircle, Info, Scale } from 'lucide-react'
+import { ArrowRight, Calculator, ChevronDown, HelpCircle, Info, Scale } from 'lucide-react'
 import { notFound } from 'next/navigation'
 import { LIFE_PATH_NUMBERS, MASTER_NUMBERS, isMasterNumber, rootNumber, type LifePathNumber } from '@core/utils/lifePath'
 import { fillLifePath, lifePathAnchor, lifePathContent, lifePathHeading, lifePathText, type LifePathContent } from '@/features/numerology/content'
+import { PERSONAL_YEAR, fillPersonalYear, personalYearCalc, personalYearLookup } from '@/features/numerology/personalYear'
 import { LifePathTool, type LifePathSummary } from '@/features/numerology/LifePathTool.client'
-import { currentZurichYear } from '@/features/reading/server'
+import { currentYearCardYear, currentZurichYear } from '@/features/reading/server'
 import { EntertainmentDisclaimer, ToolCta, ToolLinks } from '@/features/reading/ToolContent'
 import { FaqBlock, ToolStage, keywordChip } from '@/features/reading/ui'
 import { getTranslator } from '@/i18n/server'
@@ -115,7 +116,8 @@ export default async function LifePathNumberPage(props: Props) {
   const locale = await resolveLocale(props)
   const content = lifePathContent(locale)
   const { copy, ids } = content
-  const [{ t }, maxYear] = await Promise.all([getTranslator(locale), currentZurichYear()])
+  const [{ t }, maxYear, year] = await Promise.all([getTranslator(locale), currentZurichYear(), currentYearCardYear()])
+  const personal = PERSONAL_YEAR[locale]
   const url = href(locale, { key: 'lifePathNumber' })
   const birthCardUrl = href(locale, { key: 'birthCard' })
   const yearCardUrl = href(locale, { key: 'yearCard' })
@@ -217,6 +219,37 @@ export default async function LifePathNumberPage(props: Props) {
               <NumberSection key={n} content={content} number={n} />
             ))}
           </div>
+        </PageSection>
+
+        {/* The number that changes every year: same year as the year card (next year's from December). */}
+        <PageSection
+          id="personal-year"
+          title={fillPersonalYear(personal.title, { year })}
+          intro={
+            <>
+              <p>{fillPersonalYear(personal.intro, { year })}</p>
+              <p className="mt-3 text-ink">{fillPersonalYear(personal.example, { year, ...personalYearCalc(14, 3, year) })}</p>
+            </>
+          }
+        >
+          <ul className="grid items-start gap-2.5 sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
+            {personal.numbers.map((text, i) => (
+              <li key={text} className="rounded-3xl bg-surface-raised shadow-[var(--shadow-card)] ring-1 ring-line">
+                <details className="group">
+                  <summary className="flex cursor-pointer list-none items-center gap-3 rounded-3xl px-5 py-3.5 [&::-webkit-details-marker]:hidden">
+                    <span className="min-w-0 flex-1">
+                      <h3 className="font-serif text-[1.2rem] leading-tight text-ink">{fillPersonalYear(personal.heading, { n: i + 1 })}</h3>
+                      <span className="mt-1 block text-sm leading-snug text-ink-muted">
+                        {fillPersonalYear(personal.lookup, { year, n: personalYearLookup(i + 1, year) })}
+                      </span>
+                    </span>
+                    <ChevronDown aria-hidden className="size-4 shrink-0 text-accent transition-transform group-open:rotate-180" />
+                  </summary>
+                  <p className="px-5 pb-5 text-[0.95rem] leading-relaxed text-ink">{text}</p>
+                </details>
+              </li>
+            ))}
+          </ul>
         </PageSection>
 
         <section aria-labelledby={ids.difference} className="grid gap-6 py-10 sm:py-14 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] lg:gap-16">
