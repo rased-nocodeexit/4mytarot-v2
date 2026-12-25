@@ -8,6 +8,7 @@ import { notFound } from 'next/navigation'
 import { Check, Clock, Crown, Gift, Shield, Smartphone, Sparkles, X, Zap, type LucideIcon } from 'lucide-react'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { loadCards } from '@/features/cards/server'
+import { ExampleReading } from '@/features/reading/ExampleReading'
 import { CardPreview, Steps, howToSchema } from '@/features/reading/Landing'
 import { QUICK_DRAW_KEYS } from '@/features/reading/messages'
 import { QUICK_DRAW_COPY } from '@/features/reading/quickDrawCopy'
@@ -106,6 +107,8 @@ export default async function TarotOnlinePage(props: Props) {
         <PageSection id="how-it-works" title={t('tarotOnline.howItWorks.title')} intro={t('tarotOnline.howItWorks.intro')}>
           <Steps steps={steps} connector />
         </PageSection>
+
+        <ExampleReading locale={locale} />
 
         <PageSection id="benefits" title={t('tarotOnline.benefits.title')} intro={t('tarotOnline.benefits.subtitle')}>
           <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">

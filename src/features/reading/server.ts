@@ -99,6 +99,14 @@ export async function currentZurichYear(): Promise<number> {
   return zurichToday().getFullYear()
 }
 
+/** Today's year and month in Zurich (month 1–12), for links that follow the calendar. */
+export async function currentZurichMonth(): Promise<{ year: number; month: number }> {
+  'use cache'
+  cacheLife('hours')
+  const today = zurichToday()
+  return { year: today.getFullYear(), month: today.getMonth() + 1 }
+}
+
 /** The Rauhnächte season running or coming up (2026 for 2026/27). */
 export async function currentRauhnachtSeason(): Promise<number> {
   'use cache'

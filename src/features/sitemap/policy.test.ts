@@ -75,7 +75,7 @@ describe('static routes', () => {
     expect(entries.map((e) => e.loc)).toEqual(LOCALES.map((l) => urls[l]))
     expect(astro.some((e) => Object.values(urls).includes(e.loc))).toBe(false)
     for (const e of entries) expect(e.alternates).toEqual({ ...urls, 'x-default': urls.de })
-    expect(entries.map((e) => e.lastmod)).toEqual(LOCALES.map((l) => (l === 'de' ? '2026-12-09' : '2026-12-12')))
+    expect(entries.map((e) => e.lastmod)).toEqual(LOCALES.map(() => '2026-12-25'))
   })
 
   it('splits astro pages into their own part, one URL per page and locale', () => {

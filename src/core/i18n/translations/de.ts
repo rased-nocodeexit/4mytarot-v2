@@ -7188,8 +7188,8 @@ export const de = {
   // Tarot Online Landing Page - SEO optimiert für "Tarot Karten legen", "Tarotkarten legen"
   // "How it works" intent: home, /tarot-legen-online-kostenlos/, /erste-karte/ and /legung/
   // already chase "Tarot kostenlos legen / ziehen" (keyword research 2026-12, row 4).
-  'tarotOnline.meta.title': 'Tarot online legen: kostenlos & ohne Anmeldung | 4mytarot',
-  'tarotOnline.meta.description': 'Tarotkarten online legen, kostenlos und ohne Anmeldung: Zieh direkt auf der Seite drei Karten und lies sofort ihre Bedeutung. Mit allen 78 Karten.',
+  'tarotOnline.meta.title': 'Tarotkarten online legen: Kartenlegen kostenlos | 4mytarot',
+  'tarotOnline.meta.description': 'Kartenlegen online, kostenlos und ohne Anmeldung: Zieh direkt auf der Seite drei Tarotkarten und lies sofort ihre Bedeutung. Mit Beispiel-Legung.',
   'tarotOnline.h1': 'Tarotkarten online legen – kostenlos',
   'tarotOnline.intro.text': 'Denk an deine Frage und zieh drei Karten. Du siehst sofort, was sie bedeuten: kostenlos und ohne Anmeldung.',
   'tarotOnline.whyOnline.title': 'Warum Tarotkarten legen online?',
@@ -7202,7 +7202,7 @@ export const de = {
   'tarotOnline.whyOnline.free': 'Kostenlos Tarot legen, optional vertiefen',
   'tarotOnline.whatIsTarot.title': 'Was ist Tarot?',
   'tarotOnline.whatIsTarot.subtitle': '78 Karten, viele Bilder, deine Frage',
-  'tarotOnline.whatIsTarot.text': 'Tarot ist ein Kartendeck mit 78 Symbolkarten, das heute vor allem der Selbstreflexion dient. Die Bilder und Archetypen helfen dir, deine Situation aus einem anderen Blickwinkel zu sehen. Ob du zum ersten Mal Karten legst oder schon Erfahrung hast: Jede Karte wird dir verständlich erklärt.',
+  'tarotOnline.whatIsTarot.text': 'Tarot ist ein Kartendeck mit 78 Symbolkarten, das heute vor allem der Selbstreflexion dient. Die Bilder und Archetypen helfen dir, deine Situation aus einem anderen Blickwinkel zu sehen. Kartenlegen geht auch mit Lenormand- oder Skatkarten; hier ziehst du aus einem vollständigen Tarotdeck. Ob du zum ersten Mal Karten legst oder schon Erfahrung hast: Jede Karte wird dir verständlich erklärt.',
   'tarotOnline.howItWorks.title': 'So funktioniert eine Tarot-Legung online',
   // The free-reading page lists four steps (howItWorks.subtitle on the home page says three).
   'tarotOnline.howItWorks.subtitle': 'In vier Schritten zu deiner kostenlosen Tarot-Legung',
@@ -7356,9 +7356,9 @@ export const de = {
     'Ja, du kannst an eine andere Person denken, während du die Karten ziehst. Wichtig ist, dass du eine klare Frage formulierst und respektvoll mit den Informationen umgehst.',
 
   // Tarot Free Page (Kostenlos-fokussiert) - SEO optimiert für "kostenlos Tarot Karten legen", "Tarotkarten legen kostenlos"
-  'tarotFree.meta.title': 'Kartenlegen gratis: Was kostet nichts, was schon? | 4mytarot',
-  'tarotFree.meta.description': 'Was ist beim Kartenlegen auf 4mytarot gratis und was nicht? Alle kostenlosen Legungen im Überblick, dazu der ehrliche Vergleich mit Premium.',
-  'tarotFree.h1': 'Kartenlegen gratis: was kostenlos ist und was Premium bietet',
+  'tarotFree.meta.title': '4mytarot kostenlos oder Premium: Was ist gratis?',
+  'tarotFree.meta.description': 'Was ist auf 4mytarot gratis und was kostet etwas? Alle kostenlosen Legungen im Überblick, dazu der ehrliche Vergleich mit Premium.',
+  'tarotFree.h1': 'Was bei 4mytarot kostenlos ist und was Premium bietet',
   'tarotFree.intro.text': 'Die 3-Karten-Legung und die Tageskarte sind bei 4mytarot dauerhaft kostenlos, ohne Anmeldung und ohne versteckte Kosten. Hier siehst du genau, was gratis ist, was Premium zusätzlich bietet und wie du deine Karten in wenigen Schritten ziehst.',
   'tarotFree.cta.button': 'Jetzt kostenlos Tarot legen',
   'tarotFree.cta.final': 'Starte jetzt – 100% kostenlos',
@@ -7404,7 +7404,7 @@ export const de = {
   'tarotFree.comparison.feature.impulse': 'Monatliche Impulse',
   'tarotFree.comparison.moreInfo': 'Mehr zu Premium erfahren',
 
-  'tarotFree.faq.title': 'Häufige Fragen zum Tarot Karten legen kostenlos',
+  'tarotFree.faq.title': 'Häufige Fragen zum kostenlosen Angebot',
   'tarotFree.faq.reallyFree.question':
     'Ist Tarot Karten legen wirklich kostenlos?',
   'tarotFree.faq.reallyFree.answer':
