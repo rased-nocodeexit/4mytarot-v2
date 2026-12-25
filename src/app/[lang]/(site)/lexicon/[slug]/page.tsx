@@ -24,6 +24,7 @@ import { TAROT_YES_NO, YES_NO_LABELS } from '@core/data/tarotYesNo'
 import { cardFileKey } from '@core/data/tarotCardKeys'
 import { cardImageAlt, getCardImage, ogCardImage } from '@core/data/tarotCardImages'
 import { buildCardMeaningSections, type CardMeaningSection } from '@core/utils/cardMeaningSections'
+import { nofollowNoindexArticles } from '@core/utils/cardArticleIndexShared'
 import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, suitOf } from '@core/utils/cardLinks'
 import { cardNumber, otherNamesLine } from '@core/utils/cardNumerals'
 import { looksGerman } from '@core/utils/looksGerman'
@@ -373,7 +374,7 @@ export default async function LexiconEntryPage(props: Props) {
 
               {deepDive ? (
                 <section id="in-depth" className="scroll-mt-28 border-t border-line pt-4">
-                  <Prose html={faqDetails(deepDive.html)} className={cn(ARTICLE_PROSE, LEAD_PROSE)} />
+                  <Prose html={nofollowNoindexArticles(faqDetails(deepDive.html), index.articles.values())} className={cn(ARTICLE_PROSE, LEAD_PROSE)} />
                 </section>
               ) : null}
 

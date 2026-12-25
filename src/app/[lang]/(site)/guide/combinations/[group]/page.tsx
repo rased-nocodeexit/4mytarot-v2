@@ -72,7 +72,16 @@ export default async function CombinationGroupPage(props: Props) {
   const L = CARD_LINK_LABELS[locale]
   const hubUrl = href(locale, { key: 'guideCombinations' })
   const url = href(locale, { key: 'guideCombinationsGroup', group })
-  const articleHref = (slug: string) => href(locale, { key: 'cardArticle', slug })
+  const indexableArticles = new Set([...index.articles.values()].filter((a) => a.indexable).map((a) => a.href))
+  const article = (slug: string) => {
+    const to = href(locale, { key: 'cardArticle', slug })
+    return { href: to, indexable: indexableArticles.has(to) }
+  }
+  // The structured list names pages Google may index: the article, else the card's lexicon entry.
+  const listedHref = (c: (typeof cards)[number]) => {
+    const own = article(c.slug)
+    return own.indexable ? own.href : (index.lexicon.get(c.cardId)?.href ?? own.href)
+  }
 
   return (
     // overflow-x-clip: the header aurora bleeds past the viewport edge without causing sideways scroll.
@@ -108,7 +117,7 @@ export default async function CombinationGroupPage(props: Props) {
             combinedWith={copy.combinedWith}
             viewArticle={copy.viewArticle}
             lexiconHref={(cardId) => index.lexicon.get(cardId)?.href}
-            articleHref={articleHref}
+            article={article}
           />
         )}
 
@@ -148,7 +157,7 @@ export default async function CombinationGroupPage(props: Props) {
 
         <JsonLd
           data={{
-            ...itemList({ url, name: text.h1, items: cards.map((c) => ({ name: c.cardName, href: articleHref(c.slug) })) }),
+            ...itemList({ url, name: text.h1, items: cards.map((c) => ({ name: c.cardName, href: listedHref(c) })) }),
             description: text.description,
           }}
         />

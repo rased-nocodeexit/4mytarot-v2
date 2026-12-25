@@ -146,8 +146,10 @@ export function ArtTile({
   className,
   linkLabel,
   compact = false,
+  rel,
 }: {
   href: string
+  rel?: string
   cardId: number
   /** Smaller title and padding for narrow tiles (about 100 px wide). */
   compact?: boolean
@@ -165,6 +167,7 @@ export function ArtTile({
   return (
     <Link
       href={href}
+      rel={rel}
       aria-label={linkLabel}
       title={linkLabel}
       className={cn(
@@ -259,8 +262,10 @@ export function PagerLink({
   dir,
   icon,
   cardId,
+  rel,
 }: {
   href: string
+  rel?: string
   label: ReactNode
   title: ReactNode
   dir: 'prev' | 'next'
@@ -270,6 +275,7 @@ export function PagerLink({
   return (
     <Link
       href={href}
+      rel={rel}
       className={cn(
         'group flex min-h-16 min-w-0 flex-1 items-center gap-3.5 rounded-3xl bg-surface-raised p-2.5 no-underline shadow-[var(--shadow-card)] ring-1 ring-line transition duration-200 hover:-translate-y-0.5 hover:shadow-[var(--shadow-float)] hover:ring-accent/40 motion-reduce:hover:translate-y-0 sm:max-w-sm',
         cardId === undefined && 'px-4 sm:px-5',
@@ -300,6 +306,7 @@ export function PagerLink({
 export interface Neighbour {
   cardId: number
   href: string
+  rel?: string
   /** Accessible name, built from existing strings ("Vorherige Karte: Der Magier"). */
   label: string
 }
@@ -352,6 +359,7 @@ function GhostCard({ neighbour, side }: { neighbour: Neighbour; side: 'prev' | '
   return (
     <Link
       href={neighbour.href}
+      rel={neighbour.rel}
       aria-label={neighbour.label}
       title={neighbour.label}
       className={cn(

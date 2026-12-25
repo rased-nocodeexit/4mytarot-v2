@@ -7,6 +7,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowRight, Heart } from 'lucide-react'
+import { cardArticleRel } from '@core/utils/cardArticleIndexShared'
 import { CARD_LINK_LABELS, type CardContext } from '@core/utils/cardLinks'
 import { cardArticleTeaser } from '@core/utils/seoMeta'
 import { loadCards } from '@/features/cards/server'
@@ -58,6 +59,7 @@ export default async function CardMeaningsIndexPage(props: Props) {
         cardId: a.cardId,
         name,
         href: href(locale, { key: 'cardArticle', slug: a.slug }),
+        indexable: a.indexable,
         teaser: cardArticleTeaser(locale, name, a.context as CardContext, a.metaDescription),
       }
     })
@@ -87,6 +89,7 @@ export default async function CardMeaningsIndexPage(props: Props) {
                 <li key={a.id}>
                   <Link
                     href={a.href}
+                    rel={cardArticleRel(a)}
                     className="group flex h-full gap-4 rounded-3xl bg-surface-raised p-3 no-underline shadow-[var(--shadow-card)] ring-1 ring-line transition duration-200 hover:-translate-y-0.5 hover:shadow-[var(--shadow-float)] hover:ring-accent/40 motion-reduce:hover:translate-y-0 sm:p-3.5"
                   >
                     <div className="w-20 shrink-0 transition duration-500 group-hover:-rotate-2 sm:w-[5.5rem]">

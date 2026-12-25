@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, BookOpen, Layers, Sparkles } from 'lucide-react'
+import { cardArticleRel } from '@core/utils/cardArticleIndexShared'
 import { loadCards } from '@/features/cards/server'
 import type { Translator } from '@/i18n/server'
 import type { Locale } from '@/routes/locales'
@@ -99,6 +100,7 @@ export async function CardArticlesPreview({ locale, t }: { locale: Locale; t: Tr
             <li key={a.id}>
               <ArtTile
                 href={href(locale, { key: 'cardArticle', slug: a.slug })}
+                rel={cardArticleRel(a)}
                 cardId={a.cardId}
                 alt={name}
                 title={name}
