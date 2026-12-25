@@ -7,6 +7,7 @@
 import Link from 'next/link'
 import { ArrowRight, ChevronDown } from 'lucide-react'
 import type { CardWithCombinations } from '@/features/tarot-content/data'
+import { cardArticleRel } from '@core/utils/cardArticleIndexShared'
 import { cn } from '@/ui/cn'
 import { h3Class, panelClass } from '@/ui/page'
 import { buttonClass } from '@/ui/primitives'
@@ -18,10 +19,10 @@ interface Props {
   viewArticle: string
   /** Lexicon page of a card, when it has one. */
   lexiconHref: (cardId: number) => string | undefined
-  articleHref: (slug: string) => string
+  article: (slug: string) => { href: string; indexable: boolean }
 }
 
-export function CombinationCards({ cards, combinedWith, viewArticle, lexiconHref, articleHref }: Props) {
+export function CombinationCards({ cards, combinedWith, viewArticle, lexiconHref, article }: Props) {
   return (
     <div className="grid items-start gap-3 lg:grid-cols-2">
       {cards.map((card) => (
@@ -63,7 +64,7 @@ export function CombinationCards({ cards, combinedWith, viewArticle, lexiconHref
                   )
                 })}
               </ul>
-              <Link href={articleHref(card.slug)} className={buttonClass('secondary', 'md', 'mt-4')}>
+              <Link href={article(card.slug).href} rel={cardArticleRel(article(card.slug))} className={buttonClass('secondary', 'md', 'mt-4')}>
                 {viewArticle}
                 <ArrowRight className="size-4" aria-hidden />
               </Link>

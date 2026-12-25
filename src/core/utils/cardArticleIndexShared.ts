@@ -22,3 +22,19 @@ const INDEXED: Readonly<Record<string, readonly string[]>> = {
 export function isIndexableCardArticle(language: string, context: string): boolean {
   return INDEXED[language]?.includes(context) ?? false
 }
+
+/**
+ * `rel` of a link to a card article. The noindexed articles stay linked for readers, but
+ * Googlebot spent about a fifth of its page visits on them (server logs, Dec 2026) while the
+ * calculators were hardly crawled. "nofollow" is a hint not to follow these links.
+ */
+export function cardArticleRel(article: { indexable: boolean } | null | undefined): 'nofollow' | undefined {
+  return article && !article.indexable ? 'nofollow' : undefined
+}
+
+/** The same rule for links inside rendered Markdown (the card texts link to their articles). */
+export function nofollowNoindexArticles(html: string, articles: Iterable<{ href: string; indexable: boolean }>): string {
+  const noindex = new Set<string>()
+  for (const a of articles) if (cardArticleRel(a)) noindex.add(a.href)
+  return html.replace(/<a href="([^"]+)"/g, (tag, to: string) => (noindex.has(to) ? `${tag} rel="nofollow"` : tag))
+}

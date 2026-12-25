@@ -12,6 +12,7 @@ import Link from 'next/link'
 import { cacheLife, cacheTag } from 'next/cache'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, Briefcase, Calendar, Heart, HelpCircle, Sparkles } from 'lucide-react'
+import { cardArticleRel } from '@core/utils/cardArticleIndexShared'
 import { cardImageAlt, getCardImage, ogCardImage } from '@core/data/tarotCardImages'
 import { getLocalizedSuitElement } from '@core/data/tarotDeck'
 import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
@@ -140,7 +141,7 @@ export default async function CardArticlePage(props: Props) {
   const { prev, next } = adjacentCardIds(article.cardId)
   const neighbour = (id: number, label: string): Neighbour | null => {
     const hit = articleLink(index, id, context)
-    return hit ? { cardId: id, href: hit.href, label: `${label}: ${L.inContext(cards.name(id), context)}` } : null
+    return hit ? { cardId: id, href: hit.href, rel: cardArticleRel(hit), label: `${label}: ${L.inContext(cards.name(id), context)}` } : null
   }
   const upright = firstVariant(card.upright)
   const reversed = firstVariant(card.reversed)

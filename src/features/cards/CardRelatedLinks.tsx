@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight, BookOpen, Briefcase, Combine, Heart, HelpCircle, Layers, Link2, Sparkles } from 'lucide-react'
+import { cardArticleRel } from '@core/utils/cardArticleIndexShared'
 import { CARD_LINK_LABELS, SUIT_LABELS, adjacentCardIds, relatedCardIds, suitOf, type CardContext } from '@core/utils/cardLinks'
 import { groupOfCard } from '@core/data/tarotGroups'
 import type { Locale } from '@/routes/locales'
@@ -20,7 +21,10 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
   const [index, cards] = await Promise.all([getCardLinkIndex(locale), loadCards(locale)])
   const L = CARD_LINK_LABELS[locale]
   const cardName = cards.name(cardId)
-  const sibling = (id: number) => (context ? articleLink(index, id, context)?.href : index.lexicon.get(id)?.href)
+  const sibling = (id: number) => {
+    const article = context ? articleLink(index, id, context) : null
+    return { href: context ? article?.href : index.lexicon.get(id)?.href, rel: cardArticleRel(article) }
+  }
 
   const contextLinks = CARD_CONTEXTS.filter((c) => c !== context)
     .map((c) => ({ c, hit: articleLink(index, cardId, c) }))
@@ -32,11 +36,11 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
       ? { href: lexiconHref, label: L.lexiconEntry(cardName), Icon: BookOpen }
       : null
   const { prev, next } = adjacentCardIds(cardId)
-  const prevHref = sibling(prev)
-  const nextHref = sibling(next)
+  const prevLink = sibling(prev)
+  const nextLink = sibling(next)
   const suitLinks = relatedCardIds(cardId, 4)
-    .map((id) => ({ id, href: sibling(id) }))
-    .filter((x): x is { id: number; href: string } => Boolean(x.href))
+    .map((id) => ({ id, ...sibling(id) }))
+    .filter((x): x is typeof x & { href: string } => Boolean(x.href))
   const suitLabel = L.sameSuit(SUIT_LABELS[locale][suitOf(cardId)])
 
   return (
@@ -56,6 +60,7 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
                 <li key={c}>
                   <Link
                     href={hit.href}
+                    rel={cardArticleRel(hit)}
                     className="group -mx-2 flex min-h-14 items-start gap-3.5 rounded-2xl px-2 py-3.5 no-underline transition hover:bg-surface-sunken"
                   >
                     <span
@@ -98,9 +103,9 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
             </Link>
           </h2>
           <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2">
-            {suitLinks.map(({ id, href: to }) => (
+            {suitLinks.map(({ id, href: to, rel }) => (
               <li key={id}>
-                <ArtTile href={to} cardId={id} title={context ? L.inContext(cards.name(id), context) : cards.name(id)} sizes="(min-width: 1024px) 280px, (min-width: 640px) 150px, 45vw"
+                <ArtTile href={to} rel={rel} cardId={id} title={context ? L.inContext(cards.name(id), context) : cards.name(id)} sizes="(min-width: 1024px) 280px, (min-width: 640px) 150px, 45vw"
                   className="lg:aspect-[16/11]" />
               </li>
             ))}
@@ -112,9 +117,10 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
         aria-label={`${L.previous} / ${L.next}`}
         className="grid grid-cols-2 items-stretch gap-3 pt-2 sm:flex sm:items-center sm:justify-between lg:col-span-2"
       >
-        {prevHref ? (
+        {prevLink.href ? (
           <PagerLink
-            href={prevHref}
+            href={prevLink.href}
+            rel={prevLink.rel}
             dir="prev"
             label={L.previous}
             title={cards.name(prev)}
@@ -130,8 +136,8 @@ export async function CardRelatedLinks({ locale, cardId, context }: { locale: Lo
         >
           {context ? L.allCardArticles : L.lexicon}
         </Link>
-        {nextHref ? (
-          <PagerLink href={nextHref} dir="next" label={L.next} title={cards.name(next)} cardId={next} icon={<ArrowRight className="size-3.5" aria-hidden />} />
+        {nextLink.href ? (
+          <PagerLink href={nextLink.href} rel={nextLink.rel} dir="next" label={L.next} title={cards.name(next)} cardId={next} icon={<ArrowRight className="size-3.5" aria-hidden />} />
         ) : (
           <span className="flex-1" />
         )}

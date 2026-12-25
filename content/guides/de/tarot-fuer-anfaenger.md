@@ -1,5 +1,5 @@
 ---
-title: Tarot für Anfänger: Tarot lernen in 7 einfachen Schritten
+title: Tarot für Anfänger: Tarotkarten lernen in 7 Schritten
 metaDescription: Tarot für Anfänger: welches Deck passt, wie du die 78 Karten lernst, ohne alles auswendig zu können, und welche ersten Legungen sich zum Üben eignen.
 ---
 Tarot für Anfänger ist leichter, als der dicke Kartenstapel vermuten lässt: Du musst nicht alle 78 Bedeutungen auswendig können, sondern nur die Struktur des Decks verstehen und regelmäßig mit einzelnen Karten üben. Dieser Ratgeber führt dich in sieben Schritten vom ersten Deck bis zur ersten eigenen Legung. Er setzt kein Vorwissen voraus und zeigt dir, wie du mit wenig Zeit am Tag stetig Fortschritte machst.

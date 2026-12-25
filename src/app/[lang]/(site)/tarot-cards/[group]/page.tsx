@@ -13,6 +13,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowRight, RotateCcw } from 'lucide-react'
+import { cardArticleRel } from '@core/utils/cardArticleIndexShared'
 import { GROUP_PAGE_LABELS, TAROT_GROUP_COPY, TAROT_GROUP_NAMES } from '@core/data/tarotGroupContent'
 import { ogCardImage } from '@core/data/tarotCardImages'
 import { TAROT_GROUPS, TAROT_GROUP_SLUGS, cardIdsOfGroup, groupFromSlug, type TarotGroup } from '@core/data/tarotGroups'
@@ -198,7 +199,7 @@ export default async function TarotGroupPage(props: Props) {
                         <td className="px-5 py-2">{answerBadge(id)}</td>
                         <td className="px-5 py-2">
                           {love ? (
-                            <Link href={love.href} className={QUIET_LINK}>
+                            <Link href={love.href} rel={cardArticleRel(love)} className={QUIET_LINK}>
                               {L.inContext(c.name, 'love')}
                             </Link>
                           ) : null}
