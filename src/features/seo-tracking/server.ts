@@ -141,6 +141,10 @@ export interface SeoTrackingData {
   /** Newest first. */
   backlinks: (Omit<SeoBacklinkEntry, '_id'> & { id: string })[]
   configured: boolean
+  /** Search Console property, for links into it. */
+  property: string | null
+  /** YYYY-MM-DD in Switzerland. */
+  today: string
 }
 
 export async function loadSeoTracking(db: Db): Promise<SeoTrackingData> {
@@ -152,5 +156,7 @@ export async function loadSeoTracking(db: Db): Promise<SeoTrackingData> {
     snapshots,
     backlinks: backlinks.map(({ _id, ...rest }) => ({ id: String(_id), ...rest })),
     configured: !!process.env.GSC_CREDENTIALS && !!process.env.GSC_SITE,
+    property: process.env.GSC_SITE?.trim() || null,
+    today: new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date()),
   }
 }
