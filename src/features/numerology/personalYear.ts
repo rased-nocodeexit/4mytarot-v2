@@ -6,12 +6,17 @@
 import { rootNumber } from '@core/utils/lifePath'
 import type { Locale } from '@/routes/locales'
 
+export { personalYearCalc } from './personalYearCalc'
+
 export interface PersonalYearCopy {
   title: string
+  /** Calculator: button and the line above the result. */
+  submit: string
+  yours: string
   intro: string
   /** Worked example for a birthday on 14 March: {calc} and {result}. */
   example: string
-  /** "Persönliches Jahr {n}" */
+  /** "Persönliche Jahreszahl {n}" */
   heading: string
   /** Quick lookup: {n} is the digit sum of day + month that leads to this number in {year}. */
   lookup: string
@@ -21,11 +26,13 @@ export interface PersonalYearCopy {
 
 export const PERSONAL_YEAR: Record<Locale, PersonalYearCopy> = {
   de: {
-    title: 'Persönliches Jahr {year} berechnen',
+    title: 'Persönliche Jahreszahl {year} berechnen',
+    submit: 'Jahreszahl berechnen',
+    yours: 'Deine Zahl für {year}',
     intro:
-      'Die Lebenszahl bleibt ein Leben lang gleich, das persönliche Jahr wechselt. Zähle Geburtstag, Geburtsmonat und {year} zusammen und bilde die Quersumme, bis eine Zahl von 1 bis 9 übrig ist. Dein Geburtsjahr spielt dabei keine Rolle, und 11 oder 22 werden hier weiter verkürzt.',
-    example: 'Beispiel, geboren am 14. März: {calc}. {year} ist also ein persönliches Jahr {result}.',
-    heading: 'Persönliches Jahr {n}',
+      'Die Lebenszahl bleibt ein Leben lang gleich, die persönliche Jahreszahl wechselt jedes Jahr. Zähle Geburtstag, Geburtsmonat und {year} zusammen und bilde die Quersumme, bis eine Zahl von 1 bis 9 übrig ist. Dein Geburtsjahr spielt dabei keine Rolle, und 11 oder 22 werden hier weiter verkürzt.',
+    example: 'Beispiel, geboren am 14. März: {calc}. Die persönliche Jahreszahl für {year} ist also {result}.',
+    heading: 'Persönliche Jahreszahl {n}',
     lookup: 'Gilt {year}, wenn Tag + Monat die Quersumme {n} ergeben.',
     numbers: [
       'Neuanfang. Was du jetzt beginnst, prägt die nächsten neun Jahre. Fang lieber eine Sache richtig an als fünf nebenbei.',
@@ -40,7 +47,9 @@ export const PERSONAL_YEAR: Record<Locale, PersonalYearCopy> = {
     ],
   },
   en: {
-    title: 'Calculate your personal year {year}',
+    title: 'Personal year {year} calculator',
+    submit: 'Calculate personal year',
+    yours: 'Your number for {year}',
     intro:
       'Your life path number stays the same for life; your personal year changes. Add your day of birth, your month of birth and {year}, then add up the digits until one number from 1 to 9 is left. Your year of birth plays no part, and 11 or 22 are reduced further here.',
     example: 'Example, born on 14 March: {calc}. So {year} is a personal year {result}.',
@@ -60,6 +69,8 @@ export const PERSONAL_YEAR: Record<Locale, PersonalYearCopy> = {
   },
   es: {
     title: 'Calcula tu año personal {year}',
+    submit: 'Calcular año personal',
+    yours: 'Tu número para {year}',
     intro:
       'El número de vida no cambia nunca; el año personal, sí. Suma tu día de nacimiento, tu mes de nacimiento y {year}, y reduce las cifras hasta que quede un número del 1 al 9. Tu año de nacimiento no cuenta, y aquí el 11 y el 22 también se reducen.',
     example: 'Ejemplo, nacimiento el 14 de marzo: {calc}. Así, {year} es un año personal {result}.',
@@ -79,6 +90,8 @@ export const PERSONAL_YEAR: Record<Locale, PersonalYearCopy> = {
   },
   fr: {
     title: 'Calculer ton année personnelle {year}',
+    submit: 'Calculer mon année',
+    yours: 'Ton nombre pour {year}',
     intro:
       'Le chemin de vie reste le même toute la vie, l’année personnelle change. Additionne ton jour de naissance, ton mois de naissance et {year}, puis réduis les chiffres jusqu’à obtenir un nombre de 1 à 9. Ton année de naissance ne compte pas, et 11 ou 22 sont ici réduits eux aussi.',
     example: 'Exemple, naissance le 14 mars\u00a0: {calc}. {year} est donc une année personnelle {result}.',
@@ -98,6 +111,8 @@ export const PERSONAL_YEAR: Record<Locale, PersonalYearCopy> = {
   },
   it: {
     title: 'Calcola il tuo anno personale {year}',
+    submit: 'Calcola l’anno personale',
+    yours: 'Il tuo numero per il {year}',
     intro:
       'Il numero del destino resta lo stesso per tutta la vita, l’anno personale cambia. Somma il giorno di nascita, il mese di nascita e {year}, poi riduci le cifre finché resta un numero da 1 a 9. L’anno di nascita non conta, e qui anche 11 e 22 si riducono.',
     example: 'Esempio, nascita il 14 marzo: {calc}. Il {year} è quindi un anno personale {result}.',
@@ -116,7 +131,9 @@ export const PERSONAL_YEAR: Record<Locale, PersonalYearCopy> = {
     ],
   },
   tr: {
-    title: '{year} kişisel yılını hesapla',
+    title: '{year} kişisel yıl sayını hesapla',
+    submit: 'Kişisel yılı hesapla',
+    yours: '{year} için sayın',
     intro:
       'Yaşam yolu sayın ömür boyu aynı kalır, kişisel yılın ise her yıl değişir. Doğduğun günü, doğduğun ayı ve {year} sayısını topla; 1 ile 9 arasında tek bir sayı kalana kadar rakamları toplamaya devam et. Doğum yılın hesaba girmez, burada 11 ve 22 de sadeleştirilir.',
     example: 'Örnek, 14 Mart doğumlu biri: {calc}. Yani {year}, kişisel yıl {result} olur.',
@@ -136,17 +153,6 @@ export const PERSONAL_YEAR: Record<Locale, PersonalYearCopy> = {
   },
 }
 
-/** "14 + 3 + 2027 = 2044 → 2 + 0 + 4 + 4 = 10 → 1 + 0 = 1" */
-export function personalYearCalc(day: number, month: number, year: number): { calc: string; result: number } {
-  let n = day + month + year
-  const steps = [`${day} + ${month} + ${year} = ${n}`]
-  while (n > 9) {
-    const digits = String(n).split('').map(Number)
-    n = digits.reduce((a, b) => a + b, 0)
-    steps.push(`${digits.join(' + ')} = ${n}`)
-  }
-  return { calc: steps.join(' → '), result: n }
-}
 
 /** Digit sum (1–9) of day + month that leads to `personalYear` in `year`. */
 export const personalYearLookup = (personalYear: number, year: number) => rootNumber(personalYear - rootNumber(year) + 9)

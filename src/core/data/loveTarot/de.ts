@@ -60,7 +60,7 @@ export const de: LoveTarotCopy = {
       ],
     },
     {
-      title: '„Was fühlt er, was fühlt sie für mich?“',
+      title: '„Liebt er mich? Was fühlt sie für mich?“',
       text: [
         'Das ist die häufigste Frage im Liebestarot und zugleich die, die keine Karte beantworten kann. Was ein anderer Mensch fühlt, erfährst du nur von ihm selbst. Wer Karten zieht, um Gewissheit über jemand anderen zu bekommen, zieht meist so lange weiter, bis die Antwort passt, und ist danach unruhiger als vorher.',
         'Dreh die Frage um, dann wird sie brauchbar: Was fühle ich? Was lese ich aus dem Verhalten der anderen Person, und wie viel davon ist Wunsch? Was würde ich tun, wenn ich die Antwort schon wüsste? Belastet dich eine Trennung oder unerwiderte Liebe stark, sprich mit Menschen, denen du vertraust, oder hol dir professionelle Unterstützung.',
@@ -109,7 +109,7 @@ export const de: LoveTarotCopy = {
       a: 'Ja. Eine Karte oder drei Karten ziehst du hier ohne Anmeldung und ohne Kosten. Kostenpflichtig sind nur ausführliche Premium-Legungen wie das Liebeskreuz mit fünf Karten.',
     },
     {
-      q: 'Kann Tarot sagen, ob er oder sie mich liebt?',
+      q: 'Liebt er mich, liebt sie mich: Kann Tarot das sagen?',
       a: 'Nein. Keine Karte kennt die Gefühle eines anderen Menschen. Das Liebestarot hilft dir, deine eigenen Gefühle, Wünsche und Befürchtungen klarer zu sehen. Was die andere Person fühlt, kann nur sie dir sagen.',
     },
     {

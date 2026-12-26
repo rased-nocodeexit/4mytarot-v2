@@ -20,7 +20,7 @@ describe('personal year', () => {
   it.each([...LOCALES])('%s: nine distinct texts, every placeholder filled, no fixed year', (locale) => {
     const c = PERSONAL_YEAR[locale]
     expect(new Set(c.numbers).size).toBe(9)
-    for (const text of [c.title, c.intro, c.example, c.heading, c.lookup, ...c.numbers]) {
+    for (const text of [c.title, c.submit, c.yours, c.intro, c.example, c.heading, c.lookup, ...c.numbers]) {
       expect(text).not.toMatch(/20\d\d/)
       expect(fillPersonalYear(text, { year: 2027, n: 3, calc: 'x', result: 1 })).not.toMatch(/[{}]/)
     }

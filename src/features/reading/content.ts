@@ -33,11 +33,13 @@ export const FIRST_CARD_META: Record<Locale, { title: string; description: strin
 /** v1 pages/Rauhnaechte.tsx (German only). */
 export const RAUHNAECHTE_COPY = {
   // Keyword research 2026-12, row 16 (no brand suffix: the title would pass 60 characters).
-  title: (label: string) => `Rauhnächte ${label}: Tarotkarte ziehen, Daten & Rituale`,
+  title: (label: string) => `Rauhnächte ${label}: Karten online ziehen, Daten & Rituale`,
   description: (label: string) =>
-    `Rauhnächte ${label}: für jede der zwölf Nächte eine Tarotkarte ziehen. Mit Daten, Fragen, Ritualen wie den 13 Wünschen und dem, was historisch belegt ist.`,
+    `Rauhnächte ${label}: für jede der zwölf Nächte kostenlos online eine Tarotkarte ziehen, als Orakel fürs Jahr. Mit Daten, Fragen und den 13 Wünschen.`,
+  /** Short name (breadcrumb, app); the page's own heading is `pageTitle`. */
   h1: (label: string) => `Rauhnächte ${label}`,
-  lead: 'Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht eine Tarotkarte und nimm dir die Frage dazu mit. Deine Karten bleiben in diesem Browser gespeichert, ganz ohne Anmeldung.',
+  pageTitle: (label: string) => `Rauhnächte ${label}: Karten online ziehen`,
+  lead: 'Zwölf Nächte zwischen den Jahren: Ziehe für jede Nacht kostenlos eine Tarotkarte. Sie steht für einen Monat des neuen Jahres und bringt eine Frage mit. Deine Karten bleiben in diesem Browser gespeichert, ganz ohne Anmeldung.',
   home: 'Startseite',
 }
 

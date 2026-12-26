@@ -113,7 +113,7 @@ const de: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Mondkalender ${y} Schweiz: Vollmond, Neumond & Mondphasen`,
     metaDescription: (y) =>
-      `Mondkalender ${y} für die Schweiz: alle Vollmonde und Neumonde mit Datum und Uhrzeit (MEZ/MESZ), Finsternisse und Mondzeichen. Zum Ausdrucken.`,
+      `Mondkalender ${y} Schweiz: alle Vollmonde und Neumonde mit Datum und Uhrzeit, Finsternisse und günstige Tage zum Haareschneiden. Zum Ausdrucken.`,
     title: (y) => `Mondkalender ${y} für die Schweiz`,
     intro: (y) =>
       `Alle Vollmonde und Neumonde ${y} mit Datum, Uhrzeit in Schweizer Zeit und dem Zeichen, in dem der Mond steht. Dazu die Finsternisse des Jahres und was davon in der Schweiz zu sehen ist. Astronomisch berechnet und zum Ausdrucken gedacht.`,
@@ -223,7 +223,7 @@ const en: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Moon calendar ${y}: full moons, new moons & eclipses`,
     metaDescription: (y) =>
-      `Moon calendar ${y}: every full moon and new moon with date and time (Central European Time), the eclipses of the year and the moon sign. Printable.`,
+      `Moon calendar ${y}: every full moon and new moon with date and time (Central European Time), eclipses and the best days to cut your hair. Printable.`,
     title: (y) => `Moon calendar ${y}`,
     intro: (y) =>
       `Every full moon and new moon of ${y} with date, time in Central European Time and the sign the Moon is in, plus the year's eclipses and which of them can be seen from Switzerland. Calculated astronomically and made to print.`,
@@ -332,7 +332,7 @@ const es: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Calendario lunar ${y}: fases lunares, luna llena y eclipses`,
     metaDescription: (y) =>
-      `Calendario lunar ${y}: todas las lunas llenas y nuevas con fecha y hora (hora de Europa Central), los eclipses del año y el signo lunar. Para imprimir.`,
+      `Calendario lunar ${y}: todas las lunas llenas y nuevas con fecha y hora, los eclipses del año y los días favorables para cortarse el pelo. Para imprimir.`,
     title: (y) => `Calendario lunar ${y}`,
     intro: (y) =>
       `Todas las lunas llenas y nuevas de ${y} con fecha, hora de Europa Central y el signo en el que está la Luna, además de los eclipses del año y cuáles se ven desde Suiza. Calculado astronómicamente y pensado para imprimir.`,
@@ -441,7 +441,7 @@ const it: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Calendario lunare ${y}: fasi lunari, luna piena ed eclissi`,
     metaDescription: (y) =>
-      `Calendario lunare ${y}: tutte le lune piene e nuove con data e ora (ora dell'Europa centrale), le eclissi dell'anno e il segno lunare. Da stampare.`,
+      `Calendario lunare ${y}: tutte le lune piene e nuove con data e ora, le eclissi dell'anno e i giorni favorevoli per il taglio dei capelli. Da stampare.`,
     title: (y) => `Calendario lunare ${y}`,
     intro: (y) =>
       `Tutte le lune piene e nuove del ${y} con data, ora dell'Europa centrale e il segno in cui si trova la Luna, più le eclissi dell'anno e quali si vedono dalla Svizzera. Calcolato astronomicamente e pensato per la stampa.`,
@@ -549,7 +549,7 @@ const fr: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Calendrier lunaire ${y} : pleines et nouvelles lunes`,
     metaDescription: (y) =>
-      `Calendrier lunaire ${y} : toutes les pleines et nouvelles lunes avec date et heure (Europe centrale), signe lunaire et éclipses de l'année. À imprimer.`,
+      `Calendrier lunaire ${y} : toutes les pleines et nouvelles lunes avec date et heure, éclipses et jours favorables pour se couper les cheveux. À imprimer.`,
     title: (y) => `Calendrier lunaire ${y}`,
     intro: (y) =>
       `Toutes les pleines et nouvelles lunes de ${y} avec la date, l'heure d'Europe centrale et le signe où se trouve la Lune, ainsi que les éclipses de l'année et celles que l'on voit depuis la Suisse. Calculé astronomiquement et pensé pour l'impression.`,
@@ -659,7 +659,7 @@ const tr: MoonYearCopy = {
   year: {
     metaTitle: (y) => `${y} Dolunay ve Yeniay Takvimi: Tarihler ve Tutulmalar`,
     metaDescription: (y) =>
-      `${y} ay takvimi: tüm dolunaylar ve yeni aylar tarih ve saatleriyle (Orta Avrupa saati), yılın tutulmaları ve Ay burcu. Yazdırılabilir.`,
+      `${y} ay takvimi: tüm dolunaylar ve yeni aylar tarih ve saatleriyle, yılın tutulmaları ve saç kesimi için uygun günler. Yazdırılabilir.`,
     title: (y) => `${y} Ay Takvimi: Dolunay ve Yeniay Tarihleri`,
     intro: (y) =>
       `${y} yılının tüm dolunayları ve yeni ayları; tarih, Orta Avrupa saatiyle saat ve Ay’ın bulunduğu burçla birlikte. Ayrıca yılın tutulmaları ve bunlardan hangilerinin İsviçre’den görüldüğü. Astronomik olarak hesaplanmıştır ve yazdırmak için hazırlanmıştır.`,

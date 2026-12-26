@@ -10,8 +10,11 @@ import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { Glyph, cardClass, labelCapsClass } from '@/features/astro/lumen'
 import { intlLocale } from '@/features/astro/shared'
-import { PHASES, SIGNS } from '@/features/calendar/astro'
+import { PHASES, SIGNS, shiftMonth, zurichDayKey } from '@/features/calendar/astro'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
+import { HAIR_COPY } from '@/features/calendar/hairCopy'
+import { nextHairDays } from '@/features/calendar/hairDays'
+import { HairNextDays } from '@/features/calendar/hairUi'
 import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { calendarNow, getMoonMonth, getSkyNow } from '@/features/calendar/server'
 import { MainPhases, MonthLinks, MoonDisc, MoonTable, RelatedLinks, SIGN_SYMBOL, formatDateTime } from '@/features/calendar/ui'
@@ -45,7 +48,13 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 export default async function MoonCalendarPage(props: Props) {
   const locale = await resolveLocale(props)
   const now = await calendarNow()
-  const [{ t }, data, sky] = await Promise.all([getTranslator(locale), getMoonMonth(now.year, now.month), getSkyNow(now.iso)])
+  const following = shiftMonth(now.year, now.month, 1)
+  const [{ t }, data, nextData, sky] = await Promise.all([
+    getTranslator(locale),
+    getMoonMonth(now.year, now.month),
+    getMoonMonth(following.year, following.month),
+    getSkyNow(now.iso),
+  ])
   const copy = calendarCopy(locale)
   const c = copy.moon
   const yc = moonYearCopy(locale)
@@ -54,6 +63,9 @@ export default async function MoonCalendarPage(props: Props) {
   const name = monthName(locale, now.month)
   const { moon } = sky
   const phase = moon.day.phase
+  const hair = HAIR_COPY[locale]
+  const hairDays = nextHairDays([...data.days, ...nextData.days], zurichDayKey(new Date(now.iso)), 6)
+  const faq = [...c.faq, ...hair.faq]
 
   return (
     <Container>
@@ -147,6 +159,10 @@ export default async function MoonCalendarPage(props: Props) {
         </div>
       </PageSection>
 
+      <PageSection id="hair" title={hair.nextTitle} intro={<p>{hair.intro}</p>}>
+        <HairNextDays locale={locale} days={hairDays} signName={signName} />
+      </PageSection>
+
       <PageSection id="months" title={c.nextMonthsTitle}>
         <MonthLinks locale={locale} year={now.year} month={now.month} />
         <div className="mt-6">
@@ -191,7 +207,7 @@ export default async function MoonCalendarPage(props: Props) {
       </PageSection>
 
       <PageSection id="faq" title={c.faqTitle}>
-        <Faq items={c.faq} />
+        <Faq items={faq} />
       </PageSection>
 
       <ContextLinks locale={locale} set="tools" />
@@ -211,7 +227,7 @@ export default async function MoonCalendarPage(props: Props) {
         }
       />
 
-      <JsonLd data={[webPage({ url, name: c.hubTitle, description: c.hubMetaDescription, locale }), faqPage(c.faq)]} />
+      <JsonLd data={[webPage({ url, name: c.hubTitle, description: c.hubMetaDescription, locale }), faqPage(faq)]} />
     </Container>
   )
 }

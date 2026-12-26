@@ -158,6 +158,14 @@ export const CONTENT_RELEASES: readonly Release[] = [
     note: 'feat/seo-season: seasonal links (home); worked three-card example (tarotOnline); love, work and pitfall of each of the 22 cards (yearCard); personal year with its nine numbers (lifePathNumber)',
   },
   { date: '2026-12-25', locales: ['de'], keys: ['tarotFree'], note: 'feat/seo-season: "Kartenlegen" moved to tarotOnline, this page only answers free or Premium' },
+  {
+    date: '2026-12-26',
+    locales: ALL_LOCALES,
+    keys: ['moonCalendar', 'moonCalendarYear', 'moonCalendarMonth', 'lifePathNumber'],
+    note: 'feat/seo-keywords: hair-cutting days by the Moon (moon calendar), personal year calculator (lifePathNumber)',
+  },
+  { date: '2026-12-26', locales: ['de'], keys: ['rauhnaechte'], note: 'feat/seo-keywords: heading, lead and FAQ on drawing the cards online / as an oracle' },
+  { date: '2026-12-26', locales: ['de'], keys: ['spread'], spreads: ['newYear'], note: 'feat/seo-keywords: "Silvester-Orakel" and "Jahreslegung" named in the text' },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */

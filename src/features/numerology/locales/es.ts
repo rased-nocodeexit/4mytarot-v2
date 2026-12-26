@@ -217,7 +217,7 @@ export const es: LifePathContent = {
   copy: {
     title: 'Calcular número de vida: numerología y significado',
     description:
-      'Calcula tu número de vida con tu fecha de nacimiento: ve cada paso del cálculo y el significado de los números 1 al 9 y de los maestros 11, 22 y 33.',
+      'Calcula tu número de vida con tu fecha de nacimiento: cada paso, el significado del 1 al 9, los números maestros y tu año personal.',
     h1: 'Calcular tu número de vida',
     linkLabel: 'Calcular número de vida',
     home: 'Inicio',

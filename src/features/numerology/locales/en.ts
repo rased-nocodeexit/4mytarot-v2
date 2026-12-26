@@ -217,7 +217,7 @@ export const en: LifePathContent = {
   copy: {
     title: 'Life Path Number Calculator: Free, with All Meanings',
     description:
-      'Free life path number calculator: enter your birth date, see every step of the math and read what 1 to 9 and master numbers 11, 22 and 33 mean.',
+      'Free life path number calculator: enter your birth date, see every step and read the meaning, with master numbers and your personal year number.',
     h1: 'Life Path Number Calculator',
     linkLabel: 'Life Path Number Calculator',
     home: 'Home',

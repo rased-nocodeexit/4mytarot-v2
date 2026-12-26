@@ -1,13 +1,15 @@
 /**
  * "In season now" under the home tool index: the pages people search for at this time of year
  * (the yearly horoscope and its twelve signs, the moon calendar of this and next month, the year
- * card with its year), linked from the most-crawled page so search engines find them early.
- * Everything follows the Zurich calendar (cached hourly); a year without yearly horoscope texts
- * simply shows no horoscope links.
+ * card with its year, the New Year spread and the Rauhnächte while they last), linked from the
+ * most-crawled page so search engines find them early. Everything follows the Zurich calendar
+ * (calendarNow, renewed at midnight); a year without yearly horoscope texts simply shows no
+ * horoscope links.
  */
 import Link from 'next/link'
 import { monthName } from '@/features/calendar/copy'
-import { currentYearCardYear, currentZurichMonth } from '@/features/reading/server'
+import { calendarNow } from '@/features/calendar/server'
+import { currentYearCardYear } from '@/features/reading/server'
 import type { Translator } from '@/i18n/server'
 import { WESTERN_SIGNS } from '@/routes/astro'
 import type { Locale } from '@/routes/locales'
@@ -20,6 +22,8 @@ interface SeasonCopy {
   horoscopeIntro: string
   moon: (month: string, year: number) => string
   yearCard: (year: number) => string
+  /** The New Year spread, offered in December and January. */
+  newYear: (year: number) => string
 }
 
 const COPY: Record<Locale, SeasonCopy> = {
@@ -29,6 +33,7 @@ const COPY: Record<Locale, SeasonCopy> = {
     horoscopeIntro: 'Liebe, Beruf und Geld für jedes Sternzeichen:',
     moon: (m, y) => `Mondkalender ${m} ${y}`,
     yearCard: (y) => `Tarot-Jahreskarte ${y} berechnen`,
+    newYear: (y) => `Silvester-Orakel ${y}`,
   },
   en: {
     title: 'In season now',
@@ -36,6 +41,7 @@ const COPY: Record<Locale, SeasonCopy> = {
     horoscopeIntro: 'Love, career and money for every sign:',
     moon: (m, y) => `Moon calendar ${m} ${y}`,
     yearCard: (y) => `Tarot year card ${y}`,
+    newYear: (y) => `New Year tarot spread ${y}`,
   },
   es: {
     title: 'De actualidad',
@@ -43,6 +49,7 @@ const COPY: Record<Locale, SeasonCopy> = {
     horoscopeIntro: 'Amor, trabajo y dinero para cada signo:',
     moon: (m, y) => `Calendario lunar ${m} ${y}`,
     yearCard: (y) => `Arcano del año ${y}`,
+    newYear: (y) => `Tirada de Año Nuevo ${y}`,
   },
   it: {
     title: 'In primo piano',
@@ -50,6 +57,7 @@ const COPY: Record<Locale, SeasonCopy> = {
     horoscopeIntro: 'Amore, lavoro e denaro per ogni segno:',
     moon: (m, y) => `Calendario lunare ${m} ${y}`,
     yearCard: (y) => `Arcano dell’anno ${y}`,
+    newYear: (y) => `Stesa di Capodanno ${y}`,
   },
   fr: {
     title: 'En ce moment',
@@ -57,6 +65,7 @@ const COPY: Record<Locale, SeasonCopy> = {
     horoscopeIntro: 'Amour, travail et argent pour chaque signe :',
     moon: (m, y) => `Calendrier lunaire ${m} ${y}`,
     yearCard: (y) => `Carte de l’année tarot ${y}`,
+    newYear: (y) => `Tirage du Nouvel An ${y}`,
   },
   tr: {
     title: 'Şu an gündemde',
@@ -64,6 +73,7 @@ const COPY: Record<Locale, SeasonCopy> = {
     horoscopeIntro: 'Her burç için aşk, kariyer ve para:',
     moon: (m, y) => `${m} ${y} ay takvimi`,
     yearCard: (y) => `${y} tarot yıl kartı`,
+    newYear: (y) => `${y} yılbaşı açılımı`,
   },
 }
 
@@ -72,13 +82,17 @@ const chip =
 const signLink = 'inline-flex min-h-11 items-center px-1 text-[0.95rem] text-link no-underline transition-colors hover:text-ink'
 
 export async function SeasonLinks({ t, locale }: { t: Translator['t']; locale: Locale }) {
-  const [{ year, month }, cardYear] = await Promise.all([currentZurichMonth(), currentYearCardYear()])
+  const [{ year, month, day }, cardYear] = await Promise.all([calendarNow(), currentYearCardYear()])
   const c = COPY[locale]
   const next = month === 12 ? { year: year + 1, month: 1 } : { year, month: month + 1 }
   const moons = [{ year, month }, next]
     .map((m) => ({ ...m, href: hrefOrNull(locale, { key: 'moonCalendarMonth', year: m.year, month: m.month }) }))
     .filter((m): m is typeof m & { href: string } => m.href !== null)
   const yearCard = hrefOrNull(locale, { key: 'yearCard' })
+  const newYearOf = month === 12 ? year + 1 : month === 1 ? year : null
+  const newYear = newYearOf === null ? null : hrefOrNull(locale, { key: 'spread', spread: 'newYear' })
+  // German only; until Epiphany, when the last of the twelve nights is over.
+  const rauhnaechte = month === 12 || (month === 1 && day <= 6) ? hrefOrNull(locale, { key: 'rauhnaechte' }) : null
   // The newest yearly horoscope, while it is this year's or next year's.
   const latest = latestYearlyHoroscopeYear(locale)
   const horoscopeYear = latest !== null && latest >= year ? latest : null
@@ -107,6 +121,20 @@ export async function SeasonLinks({ t, locale }: { t: Translator['t']; locale: L
           <li>
             <Link href={yearCard} className={chip}>
               {c.yearCard(cardYear)}
+            </Link>
+          </li>
+        ) : null}
+        {rauhnaechte ? (
+          <li>
+            <Link href={rauhnaechte} className={chip}>
+              Rauhnächte: Karten ziehen
+            </Link>
+          </li>
+        ) : null}
+        {newYear && newYearOf !== null ? (
+          <li>
+            <Link href={newYear} className={chip}>
+              {c.newYear(newYearOf)}
             </Link>
           </li>
         ) : null}

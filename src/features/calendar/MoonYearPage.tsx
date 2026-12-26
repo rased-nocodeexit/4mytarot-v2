@@ -18,9 +18,11 @@ import { CtaPanel, PageHeader, PageSection } from '@/ui/page'
 import { ButtonLink, Container, Faq } from '@/ui/primitives'
 import type { SignKey } from './astro'
 import { calendarCopy } from './copy'
+import { HAIR_COPY } from './hairCopy'
+import { HairYearTable } from './hairUi'
 import { moonYearCopy, type YearFacts } from './moonYearCopy'
 import { PrintButton } from './PrintButton.client'
-import { calendarNow, getMoonYear } from './server'
+import { calendarNow, getMoonMonth, getMoonYear } from './server'
 import { MoonDisc, MonthLinks, RelatedLinks } from './ui'
 import { EclipseList, FullMoonTable, MoonYearLinks, NewMoonTable, PrintStyles, dayAndMonth, formatKm, zurichDate, zurichMonthName } from './yearUi'
 
@@ -38,7 +40,11 @@ export async function moonYearMetadata(locale: Locale, year: number): Promise<Me
 }
 
 export async function MoonYearPage({ locale, year }: { locale: Locale; year: number }) {
-  const [{ t }, data] = await Promise.all([getTranslator(locale), getMoonYear(year)])
+  const [{ t }, data, months] = await Promise.all([
+    getTranslator(locale),
+    getMoonYear(year),
+    Promise.all(Array.from({ length: 12 }, (_, i) => getMoonMonth(year, i + 1))),
+  ])
   const copy = calendarCopy(locale)
   const k = moonYearCopy(locale)
   const c = k.year
@@ -137,6 +143,10 @@ export async function MoonYearPage({ locale, year }: { locale: Locale; year: num
           captionId="new-moons-caption"
           solarEclipses={data.solarEclipses}
         />
+      </PageSection>
+
+      <PageSection id="hair" title={HAIR_COPY[locale].yearTitle(year)} intro={<p>{HAIR_COPY[locale].intro}</p>}>
+        <HairYearTable locale={locale} months={months} />
       </PageSection>
 
       <PageSection id="eclipses" title={c.eclipsesTitle(year)} intro={<p>{c.eclipsesIntro}</p>}>

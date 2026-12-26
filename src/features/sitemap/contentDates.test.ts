@@ -41,8 +41,13 @@ describe('lastmod of code-based pages', () => {
 
   it('never goes below the v2 launch and is not "today" for untouched pages', () => {
     expect(codeContentModified({ key: 'faq' }, 'de')).toBe(V2_LAUNCH)
-    expect(codeContentModified({ key: 'moonCalendarMonth' }, 'de')).toBe('2026-12-08')
-    for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'lifePathNumber' }, l)).toBe('2026-12-25')
+    expect(codeContentModified({ key: 'fullMoon' }, 'de')).toBe('2026-12-08')
+    for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) {
+      expect(codeContentModified({ key: 'moonCalendarMonth' }, l)).toBe('2026-12-26')
+      expect(codeContentModified({ key: 'lifePathNumber' }, l)).toBe('2026-12-26')
+    }
+    expect(codeContentModified({ key: 'spread', spread: 'newYear' }, 'de')).toBe('2026-12-26')
+    expect(codeContentModified({ key: 'spread', spread: 'newYear' }, 'en') < '2026-12-26').toBe(true)
   })
 
   it('dates the horoscope hub by its newest section (monthly, then yearly 2027) in the five newer languages only', () => {

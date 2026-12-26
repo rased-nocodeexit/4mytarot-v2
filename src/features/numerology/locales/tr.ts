@@ -216,7 +216,7 @@ export const tr: LifePathContent = {
   copy: {
     title: 'Yaşam Yolu Sayısı Hesaplama: Numeroloji ve Anlamları',
     description:
-      'Yaşam yolu sayısı hesaplama: Doğum tarihini gir, hesabı adım adım gör; 1’den 9’a kadar sayıların ve 11, 22, 33 usta sayılarının anlamını oku.',
+      'Yaşam yolu sayısı hesaplama: Doğum tarihini gir, hesabı adım adım gör; sayıların, usta sayıların ve kişisel yılının anlamını oku.',
     h1: 'Yaşam Yolu Sayısı Hesaplama',
     linkLabel: 'Yaşam Yolu Sayısı Hesaplama',
     home: 'Ana Sayfa',
