@@ -6,7 +6,7 @@ import { RAUHNAECHTE_GUIDE, nightCounts, nightsBetween, weekdayDe } from './rauh
 describe('Rauhnächte metadata (keyword research 2026-12, row 16)', () => {
   it('uses the researched title and description within the length limits', () => {
     const label = seasonLabel(2026)
-    expect(RAUHNAECHTE_COPY.title(label)).toBe('Rauhnächte 2026/27: Tarotkarte ziehen, Daten & Rituale')
+    expect(RAUHNAECHTE_COPY.title(label)).toBe('Rauhnächte 2026/27: Karten online ziehen, Daten & Rituale')
     expect(RAUHNAECHTE_COPY.title(label).length).toBeLessThanOrEqual(60)
     expect(RAUHNAECHTE_COPY.description(label).length).toBeLessThanOrEqual(155)
     expect(RAUHNAECHTE_COPY.description(label)).toContain('13 Wünschen')

@@ -4,8 +4,8 @@
  * new in v2 and their copy belongs to the feature.
  *
  * Editorial line: astrology as a reflection tool. The texts describe moods and offer
- * journaling questions; they never predict events and never give health, beauty, money or
- * legal advice (no "cut your hair on a waxing moon").
+ * journaling questions; they never predict events and never give health, money or legal
+ * advice. The hair-cutting days (./hairCopy.ts) are shown as folk tradition, not as advice.
  */
 import type { Locale } from '@/routes/locales'
 import type { PhaseKey, PlanetKey, SignKey } from './astro'
@@ -128,7 +128,7 @@ const de: CalendarCopy = {
     monthTitle: (m, y) => `Mondkalender ${m} ${y}`,
     monthMetaTitle: (m, y) => `Vollmond ${m} ${y}: Datum, Uhrzeit & Mondkalender`,
     monthMetaDescription: (m, y) =>
-      `Vollmond im ${m} ${y} mit Datum und Uhrzeit (Schweizer Zeit), dazu Neumond, Halbmonde, das Mondzeichen jedes Tages und Mondpausen.`,
+      `Vollmond im ${m} ${y} mit Datum und Uhrzeit (Schweizer Zeit), Neumond, Mondzeichen jedes Tages und die günstigen Tage zum Haareschneiden.`,
     monthIntro: (m, y) =>
       `Alle Mondphasen und Mondzeichen im ${m} ${y}, Tag für Tag. Die Hauptphasen sind mit genauer Uhrzeit markiert, Zeichenwechsel und Mondpausen in der letzten Spalte.`,
     todayTitle: 'Der Mond heute',
@@ -375,7 +375,7 @@ const en: CalendarCopy = {
     monthTitle: (m, y) => `Moon calendar ${m} ${y}`,
     monthMetaTitle: (m, y) => `Moon Calendar ${m} ${y}: Moon Phases & Signs`,
     monthMetaDescription: (m, y) =>
-      `Moon calendar for ${m} ${y}: full, new and quarter moons with exact times, the daily Moon sign and void-of-course periods, calculated astronomically.`,
+      `Moon calendar for ${m} ${y}: full, new and quarter moons with exact times, the Moon sign of every day and the best days to cut your hair.`,
     monthIntro: (m, y) =>
       `Every moon phase and Moon sign in ${m} ${y}, day by day. The main phases are marked with their exact time; sign changes and void-of-course periods are in the last column.`,
     todayTitle: 'The Moon today',
@@ -619,9 +619,9 @@ const es: CalendarCopy = {
     hubIntro:
       '¿Dónde está la Luna hoy, cuándo es la próxima luna llena, por qué signo pasa? Nuestro calendario lunar se calcula astronómicamente y te invita a usar el ciclo lunar como espejo de tus estados de ánimo e intenciones.',
     monthTitle: (m, y) => `Calendario lunar de ${m} ${y}`,
-    monthMetaTitle: (m, y) => `Calendario lunar ${m} ${y}: fases y signos`,
+    monthMetaTitle: (m, y) => `Calendario lunar ${m} ${y}: fases y corte de pelo`,
     monthMetaDescription: (m, y) =>
-      `Calendario lunar de ${m} ${y}: luna llena, nueva y cuartos con hora exacta, signo lunar diario y Luna vacía de curso, calculados astronómicamente.`,
+      `Calendario lunar de ${m} ${y}: luna llena, nueva y cuartos con hora exacta, signo lunar de cada día y días favorables para cortarse el pelo.`,
     monthIntro: (m, y) =>
       `Todas las fases y signos lunares de ${m} ${y}, día a día. Las fases principales llevan su hora exacta; los cambios de signo y la Luna vacía de curso aparecen en la última columna.`,
     todayTitle: 'La Luna hoy',
@@ -862,9 +862,9 @@ const it: CalendarCopy = {
     hubIntro:
       "Dove si trova la Luna oggi, quando sarà la prossima luna piena, in quale segno sta transitando? Il nostro calendario lunare è calcolato astronomicamente e ti invita a usare il ciclo lunare come specchio dei tuoi stati d'animo e delle tue intenzioni.",
     monthTitle: (m, y) => `Calendario lunare ${m} ${y}`,
-    monthMetaTitle: (m, y) => `Calendario lunare ${m} ${y}: fasi e segni`,
+    monthMetaTitle: (m, y) => `Calendario lunare ${m} ${y}: fasi e taglio capelli`,
     monthMetaDescription: (m, y) =>
-      `Calendario lunare di ${m} ${y}: lune piene, nuove e quarti con orario esatto, segno lunare del giorno e Luna fuori corso, calcolati astronomicamente.`,
+      `Calendario lunare di ${m} ${y}: lune piene, nuove e quarti con orario esatto, segno lunare del giorno e giorni favorevoli per il taglio dei capelli.`,
     monthIntro: (m, y) =>
       `Tutte le fasi e i segni lunari di ${m} ${y}, giorno per giorno. Le fasi principali hanno l'orario esatto; cambi di segno e Luna fuori corso sono nell'ultima colonna.`,
     todayTitle: 'La Luna oggi',
@@ -1105,9 +1105,9 @@ const fr: CalendarCopy = {
     hubIntro:
       "Où se trouve la Lune aujourd'hui, quand aura lieu la prochaine pleine lune, quel signe traverse-t-elle ? Notre calendrier lunaire est calculé astronomiquement et t'invite à utiliser le cycle lunaire comme un miroir de tes humeurs et de tes intentions.",
     monthTitle: (m, y) => `Calendrier lunaire ${m} ${y}`,
-    monthMetaTitle: (m, y) => `Calendrier lunaire ${m} ${y} : phases et signes`,
+    monthMetaTitle: (m, y) => `Calendrier lunaire ${m} ${y} : phases et cheveux`,
     monthMetaDescription: (m, y) =>
-      `Calendrier lunaire ${m} ${y} : pleines et nouvelles lunes à l'heure près, signe lunaire du jour et Lune vide de course, calculés astronomiquement.`,
+      `Calendrier lunaire ${m} ${y} : pleines et nouvelles lunes à l'heure près, signe lunaire du jour et jours favorables pour se couper les cheveux.`,
     monthIntro: (m, y) =>
       `Toutes les phases et tous les signes lunaires en ${m} ${y}, jour après jour. Les phases principales sont indiquées avec leur heure exacte ; les changements de signe et la Lune vide de course figurent dans la dernière colonne.`,
     todayTitle: "La Lune aujourd'hui",
@@ -1351,9 +1351,9 @@ const tr: CalendarCopy = {
     hubIntro:
       'Ay bugün nerede, bir sonraki dolunay ne zaman, hangi burçtan geçiyor? Ay takvimimiz astronomik olarak hesaplanır ve seni Ay döngüsünü ruh hâlin ve niyetlerin için bir ayna olarak kullanmaya davet eder.',
     monthTitle: (m, y) => `Ay takvimi ${m} ${y}`,
-    monthMetaTitle: (m, y) => `Ay Takvimi ${m} ${y}: Ay Evreleri ve Burçlar`,
+    monthMetaTitle: (m, y) => `Ay Takvimi ${m} ${y}: Ay Evreleri ve Saç Kesimi`,
     monthMetaDescription: (m, y) =>
-      `${m} ${y} Ay takvimi: dolunay, yeni ay ve dördünler tam saatiyle, her günün Ay burcu ve boşlukta Ay dönemleri – astronomik olarak hesaplanmış.`,
+      `${m} ${y} Ay takvimi: dolunay, yeni ay ve dördünler tam saatiyle, her günün Ay burcu ve saç kesimi için uygun günler.`,
     monthIntro: (m, y) =>
       `${m} ${y} ayındaki tüm Ay evreleri ve Ay burçları, gün gün. Ana evreler tam saatleriyle işaretli; burç geçişleri ve boşlukta Ay son sütunda.`,
     todayTitle: 'Bugün Ay',

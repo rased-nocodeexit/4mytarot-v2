@@ -216,7 +216,7 @@ export const fr: LifePathContent = {
   copy: {
     title: 'Calcul chemin de vie : numérologie et signification',
     description:
-      'Calcul du chemin de vie : entre ta date de naissance, vois chaque étape et lis la signification des nombres 1 à 9 et des nombres maîtres 11, 22, 33.',
+      'Calcul du chemin de vie : entre ta date de naissance, vois chaque étape et lis la signification, avec les nombres maîtres et ton année personnelle.',
     h1: 'Calcul du chemin de vie',
     linkLabel: 'Calculer son chemin de vie',
     home: 'Accueil',

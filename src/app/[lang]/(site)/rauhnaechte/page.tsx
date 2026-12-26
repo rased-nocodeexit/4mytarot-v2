@@ -85,7 +85,7 @@ export default async function RauhnaechtePage(props: Props) {
         />
         {/* The Star, The Moon, Temperance: the long nights between the years. */}
         <PageHeader
-          title={RAUHNAECHTE_COPY.h1(label)}
+          title={RAUHNAECHTE_COPY.pageTitle(label)}
           intro={RAUHNAECHTE_COPY.lead}
           art={<CardFan ids={[10, 18, 14]} />}
           artOnMobile={false}

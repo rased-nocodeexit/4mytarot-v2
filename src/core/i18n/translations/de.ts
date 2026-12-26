@@ -7189,7 +7189,7 @@ export const de = {
   // "How it works" intent: home, /tarot-legen-online-kostenlos/, /erste-karte/ and /legung/
   // already chase "Tarot kostenlos legen / ziehen" (keyword research 2026-12, row 4).
   'tarotOnline.meta.title': 'Tarotkarten online legen: Kartenlegen kostenlos | 4mytarot',
-  'tarotOnline.meta.description': 'Kartenlegen online, kostenlos und ohne Anmeldung: Zieh direkt auf der Seite drei Tarotkarten und lies sofort ihre Bedeutung. Mit Beispiel-Legung.',
+  'tarotOnline.meta.description': 'Kartenlegen online kostenlos mit Deutung: Zieh direkt auf der Seite drei Tarotkarten und lies sofort, was sie bedeuten. Ohne Anmeldung, mit Beispiel.',
   'tarotOnline.h1': 'Tarotkarten online legen – kostenlos',
   'tarotOnline.intro.text': 'Denk an deine Frage und zieh drei Karten. Du siehst sofort, was sie bedeuten: kostenlos und ohne Anmeldung.',
   'tarotOnline.whyOnline.title': 'Warum Tarotkarten legen online?',

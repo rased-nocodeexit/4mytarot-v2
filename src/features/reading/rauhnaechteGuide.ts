@@ -142,6 +142,11 @@ export const RAUHNAECHTE_GUIDE = {
   faqTitle: 'Häufige Fragen',
   faq: [
     {
+      question: 'Wie funktioniert das Rauhnächte-Orakel mit Tarotkarten?',
+      answer:
+        'Nach altem Volksglauben waren die Nächte zwischen den Jahren Losnächte: Man achtete auf Wetter und Träume und schloss daraus auf das neue Jahr. Mit Karten geht es so: Du ziehst in jeder der zwölf Nächte eine Tarotkarte, die erste steht für den Januar, die zwölfte für den Dezember. Lies sie als Anregung für diesen Monat, nicht als Vorhersage.',
+    },
+    {
       question: 'Muss ich jede Nacht eine Karte ziehen?',
       answer:
         'Nein. Du kannst alle zwölf Karten an einem Abend ziehen oder eine verpasste Nacht nachholen. Die Karten bleiben in deinem Browser gespeichert, bis du sie zurücklegst.',

@@ -11,6 +11,7 @@ import { ArrowRight, Calculator, ChevronDown, HelpCircle, Info, Scale } from 'lu
 import { notFound } from 'next/navigation'
 import { LIFE_PATH_NUMBERS, MASTER_NUMBERS, isMasterNumber, rootNumber, type LifePathNumber } from '@core/utils/lifePath'
 import { fillLifePath, lifePathAnchor, lifePathContent, lifePathHeading, lifePathText, type LifePathContent } from '@/features/numerology/content'
+import { PersonalYearTool } from '@/features/numerology/PersonalYearTool.client'
 import { PERSONAL_YEAR, fillPersonalYear, personalYearCalc, personalYearLookup } from '@/features/numerology/personalYear'
 import { LifePathTool, type LifePathSummary } from '@/features/numerology/LifePathTool.client'
 import { currentYearCardYear, currentZurichYear } from '@/features/reading/server'
@@ -232,6 +233,18 @@ export default async function LifePathNumberPage(props: Props) {
             </>
           }
         >
+          <PersonalYearTool
+            year={year}
+            monthNames={monthNames(locale)}
+            copy={{
+              day: copy.form.day,
+              month: copy.form.month,
+              submit: personal.submit,
+              yours: fillPersonalYear(personal.yours, { year }),
+              headings: personal.numbers.map((_, i) => fillPersonalYear(personal.heading, { n: i + 1 })),
+              texts: personal.numbers,
+            }}
+          />
           <ul className="grid items-start gap-2.5 sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
             {personal.numbers.map((text, i) => (
               <li key={text} className="rounded-3xl bg-surface-raised shadow-[var(--shadow-card)] ring-1 ring-line">

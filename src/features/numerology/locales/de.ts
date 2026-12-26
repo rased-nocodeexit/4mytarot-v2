@@ -216,7 +216,7 @@ export const de: LifePathContent = {
   copy: {
     title: 'Lebenszahl berechnen: Numerologie-Rechner mit Bedeutung',
     description:
-      'Lebenszahl berechnen: Geburtsdatum eingeben, Rechenweg sehen und die Bedeutung der Zahlen 1 bis 9 sowie der Meisterzahlen 11, 22 und 33 lesen.',
+      'Lebenszahl berechnen: Geburtsdatum eingeben, Rechenweg und Bedeutung lesen, mit Meisterzahlen 11, 22 und 33 und deiner persönlichen Jahreszahl.',
     h1: 'Lebenszahl berechnen',
     /** Label for links from other pages (navigation, site map, birth card). */
     linkLabel: 'Lebenszahl berechnen',

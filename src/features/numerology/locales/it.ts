@@ -217,7 +217,7 @@ export const it: LifePathContent = {
   copy: {
     title: 'Calcolo numero del destino: numerologia e significato',
     description:
-      'Calcola il numero del destino dalla data di nascita: vedi ogni passaggio e leggi il significato dei numeri da 1 a 9 e dei numeri maestri 11, 22 e 33.',
+      'Calcola il numero del destino dalla data di nascita: ogni passaggio, il significato da 1 a 9, i numeri maestri e il tuo anno personale.',
     h1: 'Calcolo del numero del destino',
     linkLabel: 'Calcola il numero del destino',
     home: 'Home',

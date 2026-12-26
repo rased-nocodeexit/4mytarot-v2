@@ -17,15 +17,15 @@ export const NEW_YEAR_EXAMPLE_CARDS = [22, 53, 33, 70, 37, 19, 43, 8, 71, 54, 13
 const de: PageSpreadText = {
   name: 'Neujahrslegung',
   title: 'Tarot Neujahrslegung: 12 Karten für das neue Jahr',
-  metaTitle: 'Tarot Neujahrslegung {year}: 12 Karten für 12 Monate',
+  metaTitle: 'Tarot Neujahrslegung {year}: Silvester-Orakel mit 12 Karten',
   metaDescription:
-    'Tarot Neujahrslegung: zwölf Karten für die zwölf Monate und eine Motto-Karte. Positionen, gute Fragen, ein Beispiel und kostenlos online legen.',
+    'Tarot Jahreslegung für Silvester und Neujahr: zwölf Karten für zwölf Monate und eine Motto-Karte, kostenlos online legen. Mit Deutung und Beispiel.',
   bestFor: 'Jahresausblick zu Silvester, Neujahr oder in den Rauhnächten',
   summary: 'Zwölf Karten im Kreis, eine für jeden Monat, dazu auf Wunsch eine Motto-Karte in der Mitte.',
   cardsLabel: '12 + 1 Karten',
   cardsShort: '12 + 1',
   purpose:
-    'Die Neujahrslegung ist ein Jahresausblick in Kartenform: Zwölf Karten liegen im Kreis wie auf einem Zifferblatt, jede steht für einen Monat des kommenden Jahres. Wenn du magst, ziehst du eine dreizehnte Karte für die Mitte, als Motto des Jahres. Die Legung sagt dir nicht, was passieren wird. Sie gibt dir für jeden Monat ein Bild, an dem du deine Pläne, Wünsche und Sorgen prüfen kannst.',
+    'Die Neujahrslegung, auch Jahreslegung oder Silvester-Orakel genannt, ist ein Jahresausblick in Kartenform: Zwölf Karten liegen im Kreis wie auf einem Zifferblatt, jede steht für einen Monat des kommenden Jahres. Wenn du magst, ziehst du eine dreizehnte Karte für die Mitte, als Motto des Jahres. Die Legung sagt dir nicht, was passieren wird. Sie gibt dir für jeden Monat ein Bild, an dem du deine Pläne, Wünsche und Sorgen prüfen kannst.',
   positionsIntro:
     'Jede Karte steht für einen Monat. Die Themen sind unsere Vorschläge, keine feste Überlieferung: Du kannst jede Karte auch einfach als „das Thema dieses Monats“ lesen.',
   positions: [
@@ -71,7 +71,7 @@ const de: PageSpreadText = {
     'Bewahr deine Notizen auf. Lies am Anfang jedes Monats die passende Karte noch einmal und vergleiche sie mit dem, was du tatsächlich erlebst.',
   ],
   draw: {
-    title: 'Neujahrslegung online legen',
+    title: 'Silvester-Orakel: Neujahrslegung online legen',
     intro:
       'Zieh zwölf Karten für die zwölf Monate und, wenn du möchtest, eine Motto-Karte. Jede Karte kommt nur einmal vor. Deine Karten bleiben in diesem Browser gespeichert, ohne Anmeldung.',
     drawMonths: '12 Monatskarten ziehen',

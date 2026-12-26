@@ -189,7 +189,7 @@ describe('spreads copy', () => {
       // Rauhnächte exists only in German; the related link must not be offered elsewhere.
       expect(Boolean(s.related.rauhnaechte), locale).toBe(locale === 'de')
     }
-    expect(SPREADS_COPY.de.spreads.newYear.metaTitle.replace('{year}', '2027')).toBe('Tarot Neujahrslegung 2027: 12 Karten für 12 Monate')
+    expect(SPREADS_COPY.de.spreads.newYear.metaTitle.replace('{year}', '2027')).toBe('Tarot Neujahrslegung 2027: Silvester-Orakel mit 12 Karten')
     expect(SPREADS_COPY.de.spreads.newYear.title).toBe('Tarot Neujahrslegung: 12 Karten für das neue Jahr')
   })
 })

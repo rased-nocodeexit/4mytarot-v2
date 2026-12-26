@@ -11,6 +11,8 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
+import { HAIR_COPY } from '@/features/calendar/hairCopy'
+import { HairMonth } from '@/features/calendar/hairUi'
 import { MoonYearPage, moonYearMetadata } from '@/features/calendar/MoonYearPage'
 import { calendarNow, getMoonMonth } from '@/features/calendar/server'
 import { isCalendarMonthIndexable } from '@/features/sitemap/policy'
@@ -127,6 +129,10 @@ export default async function MoonCalendarMonthPage(props: Props) {
         <div className="mt-8">
           <MonthNav locale={locale} year={year} month={month} />
         </div>
+      </PageSection>
+
+      <PageSection id="hair" title={HAIR_COPY[locale].monthTitle(name, year)} intro={<p>{HAIR_COPY[locale].intro}</p>}>
+        <HairMonth locale={locale} data={data} signName={signName} />
       </PageSection>
 
       <section aria-labelledby="void-title" className="reveal grid gap-3 py-6 sm:gap-4 md:grid-cols-2">
