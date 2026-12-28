@@ -256,7 +256,7 @@ export const astroPlus = defineStrings({
         manualNote: 'Burçlarını istediğin zaman değiştirebilirsin',
         noSelection: 'Seçilmedi',
         saved: 'Astro profil kaydedildi',
-        savedDescription: 'Burçların gelecekteki okumalar için kullanılacak',
+        savedDescription: 'Burçların gelecekteki açılımlar için kullanılacak',
       },
     },
   },

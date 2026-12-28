@@ -26,7 +26,7 @@ export const FIRST_CARD_META: Record<Locale, { title: string; description: strin
   },
   tr: {
     title: 'Tek Kart Tarot Falı: Ücretsiz Kart Çek | 4mytarot',
-    description: 'Ücretsiz tek kart çek ve mesajını hemen oku: her soru için tek kartlık bir tarot okuması. Anonim, kayıt gerektirmez; tarota en kolay ilk adım.',
+    description: 'Ücretsiz tek kart çek ve mesajını hemen oku: her soru için tek kartlık bir tarot açılımı. Anonim, kayıt gerektirmez; tarota en kolay ilk adım.',
   },
 }
 

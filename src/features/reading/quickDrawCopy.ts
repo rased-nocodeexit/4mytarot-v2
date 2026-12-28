@@ -81,8 +81,8 @@ export const QUICK_DRAW_COPY: Record<Locale, QuickDrawCopy> = {
     auto: 'Üç kartı birden çek',
     resultTitle: 'Üç kartın',
     meaning: '{card}: tüm anlamı',
-    readingText: 'Daha derine inmek ister misin? Kişisel okumada bir konu seçer, sorunu yazar ve ayrıntılı bir yorum alırsın.',
-    reading: 'Kişisel okumayı başlat',
+    readingText: 'Daha derine inmek ister misin? Kişisel açılımda bir konu seçer, sorunu yazar ve ayrıntılı bir yorum alırsın.',
+    reading: 'Kişisel açılımı başlat',
     again: 'Yeniden çek',
   },
 }

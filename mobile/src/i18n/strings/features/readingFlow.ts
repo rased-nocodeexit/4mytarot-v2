@@ -360,8 +360,8 @@ export const readingFlow = defineStrings({
       summary: 'Açılımının özeti',
       decisionMirror: 'Karar Aynan',
       suitDistribution: 'Element dağılımı',
-      moonImpulse: 'Ay dürtün',
-      closingImpulse: 'Kapanış dürtün',
+      moonImpulse: 'Duygusal ilhamın',
+      closingImpulse: 'Sana özel ilham',
       astro: 'Astroloji analizi',
     },
     hub: {

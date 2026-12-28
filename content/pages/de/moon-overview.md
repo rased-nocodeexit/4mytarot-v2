@@ -2,7 +2,7 @@
 title: Mondzeichen berechnen: was du dafür wirklich brauchst
 metaDescription: Was eine echte Mondzeichen-Berechnung braucht: Geburtsdatum, Uhrzeit und Ort. Warum der Mond so oft wechselt und woran du ein unsicheres Ergebnis erkennst.
 ---
-Auf dieser Seite findest du die Beschreibungen der zwölf Mondzeichen, aber keinen Rechner. Welches davon deins ist, lässt sich nicht wie beim Sonnenzeichen aus Tag und Monat ablesen. Hier steht, was eine echte Berechnung braucht und wie du selbst zu einem brauchbaren Ergebnis kommst.
+Oben findest du die Beschreibungen der zwölf Mondzeichen. Welches davon deins ist, lässt sich nicht wie beim Sonnenzeichen aus Tag und Monat ablesen. Berechnen kannst du es mit unserem kostenlosen [Aszendent-Rechner](/de/aszendent-berechnen/), der auch das Mondzeichen anzeigt. Hier steht, welche Angaben er braucht und woran du ein unsicheres Ergebnis erkennst.
 
 ### Warum der Mond so schnell wechselt
 
@@ -34,7 +34,9 @@ Weißt du aus einem alten Kalender, dass du bei Vollmond geboren wurdest, und ze
 
 ### Wo du tatsächlich rechnen kannst
 
-Du brauchst eine Ephemeride, also eine Tabelle der Himmelspositionen, oder ein Horoskopprogramm, in das du Datum, Uhrzeit und Ort eingibst. Der Mondstand selbst ist reine Astronomie. Erst der Schritt von der Position zur Charakterdeutung gehört zur Astrologie, und die ist eine Tradition ohne wissenschaftlichen Nachweis, wie [Was kann Astrologie leisten – und was nicht?](/de/ratgeber/astrologie-grenzen/) ausführt. Die Texte oben sind in diesem Sinn Anregungen zur Selbstbeobachtung, was auch der Hinweis „Symbolische Berechnung“ ausdrückt.
+Unser [Aszendent-Rechner](/de/aszendent-berechnen/) zeigt neben dem Aszendenten auch dein Mondzeichen. Du gibst Datum, Uhrzeit und Geburtsort ein und prüfst die Zeitzone; frühere Sommerzeit-Regeln sind berücksichtigt. Stand der Mond nahe an einer Zeichengrenze, weist das Ergebnis darauf hin. Dann lohnt es sich, die Geburtszeit noch einmal zu prüfen. Alternativ hilft eine Ephemeride, also eine Tabelle der Himmelspositionen.
+
+Der Mondstand selbst ist reine Astronomie. Erst der Schritt von der Position zur Charakterdeutung gehört zur Astrologie, und die ist eine Tradition ohne wissenschaftlichen Nachweis, wie [Was kann Astrologie leisten – und was nicht?](/de/ratgeber/astrologie-grenzen/) ausführt. Die Texte oben sind in diesem Sinn Anregungen zur Selbstbeobachtung, was auch der Hinweis „Symbolische Berechnung“ ausdrückt.
 
 Auf dieser Website begegnen dir zwei weitere Mondangaben, die du nicht verwechseln solltest. In der [Tarot-Legung](/de/legung/) erscheint ein Mondzeichen, das aus dem Geburtsdatum abgeleitet wird. Geburtszeit und Ort kennt es nicht, es ist also ein Impuls und keine Horoskopberechnung. Die [Tages- und Wochenhoroskope](/de/horoskope/) zeigen dagegen, wo der Mond heute steht, und das hat mit deinem Geburtsmond nichts zu tun.
 

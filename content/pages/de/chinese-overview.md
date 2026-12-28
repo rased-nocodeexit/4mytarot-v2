@@ -33,7 +33,7 @@ Die nächsten Grenzen zeigen, wie stark das springt:
 - Das Jahr der Feuer-Ziege beginnt am 6. Februar 2027 und dauert bis zum 25. Januar 2028.
 - Am 26. Januar 2028 beginnt das Jahr des Affen.
 
-Wer am 1. Februar 2027 geboren wird, ist also noch Pferd, wer am 1. Februar 2028 geboren wird, schon Affe. Für Geburtstage bis Mitte Februar lohnt sich darum immer ein Blick auf den genauen Neujahrstag des Geburtsjahres. Das [chinesische Horoskop](/de/chinesisches-horoskop/) rechnet mit dieser Neujahrsgrenze.
+Wer am 1. Februar 2027 geboren wird, ist also noch Pferd, wer am 1. Februar 2028 geboren wird, schon Affe. Für Geburtstage bis Mitte Februar lohnt sich darum immer ein Blick auf den genauen Neujahrstag des Geburtsjahres. Die Jahrestabelle im [chinesischen Horoskop](/de/chinesisches-horoskop/) nennt ihn für jedes Jahr.
 
 Es gibt eine zweite Grenze, die manche Quellen verwenden: den Frühlingsbeginn nach dem chinesischen Sonnenkalender, Lichun, um den 4. Februar. Die Vier-Säulen-Astrologie Bazi zählt das Jahr von dort aus. Wer am 5. Februar 2027 geboren wird, ist nach der Neujahrsregel noch Pferd, nach Lichun schon Ziege. Beide Rechnungen sind in Gebrauch. Darum kann dieselbe Geburt in zwei Tabellen unterschiedlich aussehen.
 

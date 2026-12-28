@@ -153,7 +153,7 @@ export const de = {
 
   // Chinese Zodiac Overview
   'chineseZodiac.overview.meta.title':
-    'Chinesische Sternzeichen: 12 Tierkreiszeichen | 4mytarot',
+    'Chinesische Sternzeichen: 12 Tiere, Jahre & Rechner',
   'chineseZodiac.overview.meta.description':
     'Entdecke die 12 chinesischen Tierkreiszeichen: Charakter, Glückszahlen, Glücksfarben & Kompatibilität. Berechne dein Zeichen nach Geburtsjahr.',
   'chineseZodiac.overview.badge': 'Chinesische Astrologie',
@@ -2290,7 +2290,7 @@ export const de = {
   'legung.result.reversed': 'Umgekehrt',
   'legung.result.moonSign': 'Mondzeichen (symbolisch)',
   'legung.result.moonSignTooltip':
-    'Dein Mondzeichen wird symbolisch basierend auf deinem Geburtsmonat berechnet. Es dient als inspirativer Impuls für deine Reflexion und ist keine exakte astrologische Deutung.',
+    'Dein Mondzeichen wird aus deinem Geburtsdatum berechnet, ohne Geburtszeit für 12 Uhr mittags. Es ist ein Impuls für deine Reflexion und keine exakte astrologische Deutung.',
   'legung.result.moonImpulseTitle': 'Emotionaler Impuls',
   'legung.result.moonImpulse.aries': [
     'Dein Mondzeichen Widder verleiht dieser Legung mutige Initiative. Vertraue auf deinen Instinkt und scheue dich nicht, neue Wege zu gehen.',
@@ -3347,7 +3347,7 @@ export const de = {
     'Das Mondzeichen repräsentiert deinen emotionalen Kern – wie du fühlst, reagierst und dich in Beziehungen verhältst.',
   'moonSignsPage.symbolicNote': 'Symbolische Berechnung',
   'moonSignsPage.symbolicTooltip':
-    'Auf dieser Plattform wird das Mondzeichen symbolisch basierend auf dem Geburtsmonat berechnet. Es dient als inspirativer Impuls und ist keine exakte astrologische Deutung.',
+    'Bei der Tarot-Legung wird dein Mondzeichen aus dem Geburtsdatum berechnet, ohne Geburtszeit für 12 Uhr mittags. Es ist ein Impuls und keine exakte astrologische Deutung.',
   'moonSignsPage.introTitle': 'Was ist das Mondzeichen?',
   'moonSignsPage.introText':
     'Während dein Sonnenzeichen dein äusseres Selbst und deine bewusste Identität repräsentiert, zeigt das Mondzeichen deine innere Welt – deine Emotionen, Instinkte und unbewussten Reaktionen. Es beeinflusst, wie du dich in vertrauten Situationen verhältst und was du brauchst, um dich sicher zu fühlen.',
@@ -4701,7 +4701,7 @@ export const de = {
   'astroProfile.sunSign': 'Sonnenzeichen',
   'astroProfile.moonSign': 'Mondzeichen',
   'astroProfile.sunSignHint':
-    'Dein Sonnenzeichen basiert auf deinem Geburtsmonat',
+    'Dein Sonnenzeichen ergibt sich aus deinem Geburtsdatum',
   'astroProfile.moonSignHint': 'Dein Mondzeichen prägt deine emotionale Seite',
   'astroProfile.selectPlaceholder': 'Zeichen wählen...',
   'astroProfile.selectSign': 'Zeichen wählen...',
@@ -5317,7 +5317,7 @@ export const de = {
 
   // SEO Meta - Phase 1: New dedicated meta tags
   'moonSignsPage.meta.title':
-    'Mondzeichen: Die 12 emotionalen Profile im Überblick | 4mytarot',
+    'Mondzeichen: Bedeutung aller 12 Zeichen im Überblick',
   'moonSignsPage.meta.description':
     'Entdecke dein Mondzeichen und seine Bedeutung für Emotionen & Beziehungen. Alle 12 Mondzeichen mit Element, Qualität & Tarot-Verbindung erklärt.',
 

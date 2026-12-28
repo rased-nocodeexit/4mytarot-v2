@@ -63,6 +63,12 @@ describe('computeChart', () => {
     expect(chart!.zoneMismatch).toBe(false)
   })
 
+  it('takes the Sun’s sign from the birth time on the day the Sun changes sign (20 March 2027, 21:25 in Zurich)', () => {
+    const at = (time: string) => computeChart({ date: '2027-03-20', time, timeZone: 'Europe/Zurich', latitude: 47.37, longitude: 8.54 })!.sun
+    expect(at('20:30')).toBe('pisces')
+    expect(at('22:30')).toBe('aries')
+  })
+
   it('uses UT, so the same wall-clock time in summer and in UTC differ by two hours', () => {
     const local = computeChart({ date: '1990-07-15', time: '12:00', timeZone: 'Europe/Berlin', latitude: 52.52, longitude: 13.405 })
     const utc = computeChart({ date: '1990-07-15', time: '10:00', timeZone: 'UTC', latitude: 52.52, longitude: 13.405 })

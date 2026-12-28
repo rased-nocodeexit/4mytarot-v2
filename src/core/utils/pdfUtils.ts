@@ -127,7 +127,7 @@ export function pdfMonthNames(language: string): string[] {
 
 /** First word(s) of a downloaded PDF's file name, per document and site language (ASCII only). */
 const PDF_FILE_SLUGS = {
-    annualReading: { de: 'jahreslegung', en: 'annual-reading', fr: 'tirage-annuel', it: 'lettura-annuale', es: 'lectura-anual', tr: 'yillik-okuma' },
+    annualReading: { de: 'jahreslegung', en: 'annual-reading', fr: 'tirage-annuel', it: 'lettura-annuale', es: 'lectura-anual', tr: 'yillik-acilim' },
     astroChart: { de: 'astro-chart', en: 'astro-chart', fr: 'theme-astral', it: 'tema-natale', es: 'carta-astral', tr: 'dogum-haritasi' },
     compatibility: { de: 'kompatibilitaet', en: 'compatibility', fr: 'compatibilite', it: 'compatibilita', es: 'compatibilidad', tr: 'uyum' },
     dailyFusion: { de: 'tarot-astro-fusion', en: 'tarot-and-stars', fr: 'tarot-et-etoiles', it: 'tarocchi-e-stelle', es: 'tarot-y-estrellas', tr: 'tarot-ve-yildizlar' },

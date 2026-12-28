@@ -147,15 +147,15 @@ Rispondi SOLO con un oggetto JSON valido nel seguente formato:
   },
   tr: {
     systemPrompt: `Batı astrolojisi konusunda derin bilgiye sahip deneyimli bir astrologsunuz. Derin ama erişilebilir bir kişilik analizi oluşturun. Ton: Sıcak, cesaretlendirici ama dürüst. Klişelerden ve genel ifadelerden kaçının. Spesifik ve nüanslı olun.`,
-    userPromptTemplate: `Aşağıdaki kozmik takımyıldız için kapsamlı bir kişilik analizi oluşturun:
+    userPromptTemplate: `Aşağıdaki burç birleşimi için kapsamlı bir kişilik analizi oluşturun:
 
 - Güneş Burcu: {sunSign} (temel kimlik, ego, bilinçli benlik)
-- Ay Burcu: {moonSign} (duygular, iç benlik, bilinçsiz tepkiler)
+- Ay Burcu: {moonSign} (duygular, iç benlik, bilinçdışı tepkiler)
 - Yükselen Burç: {risingSign} (dış görünüm, ilk izlenim, maske)
 
 YALNIZCA aşağıdaki formatta geçerli bir JSON nesnesiyle yanıt verin:
 {
-  "personalityAnalysis": "Ayrıntılı kişilik analizi (500-700 kelime). Bu üç burcun benzersiz kombinasyonunu, iç gerilimleri, sinerji etkilerini ve bu kişinin başkalarına nasıl göründüğü vs gerçekte kim olduğunu açıklayın.",
+  "personalityAnalysis": "Ayrıntılı kişilik analizi (500-700 kelime). Bu üç burcun benzersiz kombinasyonunu, iç gerilimleri, sinerji etkilerini ve bu kişinin başkalarına nasıl göründüğünü ve gerçekte kim olduğunu açıklayın.",
   "strengths": [
     {"title": "Güç 1", "description": "Günlük örneklerle somut açıklama"},
     {"title": "Güç 2", "description": "..."},

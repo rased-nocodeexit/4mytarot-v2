@@ -178,6 +178,18 @@ export const CONTENT_RELEASES: readonly Release[] = [
     keys: ['moonCalendar', 'moonCalendarMonth', 'fullMoon', 'moonSigns'],
     note: 'seo-dec28: dates and times in Turkish time (UTC+3) instead of Swiss time; corrected Turkish texts',
   },
+  {
+    date: '2026-12-28',
+    locales: ALL_LOCALES,
+    keys: ['westernSigns', 'chineseSigns'],
+    note: 'seo-improve: sign finder and sign changes by month, birth-year calculator on the Chinese overview',
+  },
+  {
+    date: '2026-12-28',
+    locales: ALL_LOCALES,
+    keys: ['moonSigns', 'horoscopesOverview'],
+    note: 'seo-improve: long explainers in the five languages that had none; German ones corrected (AI-written daily texts, moon sign calculator)',
+  },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */

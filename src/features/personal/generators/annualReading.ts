@@ -392,7 +392,7 @@ Rispondi ESATTAMENTE in questo formato:
   },
   tr: {
     systemPrompt:
-      'Türkçe yazan, derinlikli yıllık tarot okumaları hazırlayan duyarlı bir tarot danışmanısın. 12 kartı tutarlı bir yıl özetinde birleştirirsin.',
+      'Türkçe yazan, derinlikli yıllık tarot açılımları yorumlayan duyarlı bir tarot danışmanısın. 12 kartı tutarlı bir yıl özetinde birleştirirsin.',
     monthLabels: [
       'OCAK_ITKI',
       'SUBAT_ITKI',
@@ -411,22 +411,22 @@ Rispondi ESATTAMENTE in questo formato:
     adviceLabel: 'YIL_TAVSIYESI',
     upright: 'düz',
     reversed: 'ters',
-    impulseHint: '{month} için itki',
+    impulseHint: '{month} için ilham',
     themeHint: '1-2 cümlelik genel tema',
     adviceHint: 'Yıl için genel tavsiye, en fazla 3 cümle',
     personalizationBoth: 'Kişinin Güneş burcu {sun}, Ay burcu {moon}.',
     personalizationSun: 'Kişinin Güneş burcu {sun}.',
     personalizationMoon: 'Kişinin Ay burcu {moon}.',
-    promptTemplate: `{year} yılı için 12 tarot kartına (her ay için bir kart) dayanan kapsamlı bir yıllık okuma oluştur.
+    promptTemplate: `{year} yılı için 12 tarot kartına (her ay için bir kart) dayanan kapsamlı bir yıllık açılım yorumu oluştur.
 
 {personalization}
 
 Kartlar:
 {cardList}
 
-Her ay için o ayın kartının enerjisini anlatan kısa ve öz bir itki (en fazla 2-3 cümle) yaz. Ayrıca yılın genel temasını ve yıl için bir tavsiye ekle.
+Her ay için o ayın kartının enerjisini anlatan kısa ve öz bir ilham mesajı (en fazla 2-3 cümle) yaz. Ayrıca yılın genel temasını ve yıl için bir tavsiye ekle.
 
-Ton sıcak, mistik ama gerçekçi olmalı. Kehanet değil, kendini yansıtmaya davet eden itkiler yaz.
+Ton sıcak, mistik ama gerçekçi olmalı. Kehanet değil, kendi üzerine düşünmeye davet eden mesajlar yaz.
 
 TÜM içeriği Türkçe yaz ve bölüm etiketlerini aynen koru.
 
@@ -435,7 +435,7 @@ TAM OLARAK şu formatta yanıt ver:
     fallbackImpulse: '{card} kartının enerjisi bu ay sana eşlik ediyor.',
     fallbackImpulseOffline: '"{card}" ({orientation}) kartının enerjisi {month} ayında sana eşlik ediyor. Bu kartın mesajına açık ol.',
     fallbackTheme: '{year} yılı, iç bilgeliğine daha derin bir yolculuk yapman için bir fırsat sunuyor.',
-    fallbackAdvice: 'Her ay o ayın kartının enerjisi üzerine düşünmek için zaman ayır. Bu yıllık okuma senin kişisel pusulan.',
+    fallbackAdvice: 'Her ay o ayın kartının enerjisi üzerine düşünmek için zaman ayır. Bu yıllık açılım senin kişisel pusulan.',
   },
 }
 
