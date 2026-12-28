@@ -2237,7 +2237,7 @@ export const es = {
   'legung.result.reversed': 'Invertida',
   'legung.result.moonSign': 'Signo lunar (simbólico)',
   'legung.result.moonSignTooltip':
-    'Tu signo lunar se calcula de forma simbólica a partir de tu mes de nacimiento. Sirve como inspiración para tu reflexión y no es una interpretación astrológica exacta.',
+    'Tu signo lunar se calcula a partir de tu fecha de nacimiento, a las 12 del mediodía si no se conoce la hora. Sirve como inspiración para tu reflexión y no es una interpretación astrológica exacta.',
   'legung.result.moonImpulseTitle': 'Impulso emocional',
   'legung.result.moonImpulse.aries': [
     // Direkt (1-4)
@@ -3356,7 +3356,7 @@ export const es = {
     'El signo lunar representa tu núcleo emocional: cómo sientes, cómo reaccionas y cómo te comportas en tus relaciones.',
   'moonSignsPage.symbolicNote': 'Cálculo simbólico',
   'moonSignsPage.symbolicTooltip':
-    'En esta plataforma, el signo lunar se calcula de forma simbólica según el mes de nacimiento. Sirve como fuente de inspiración y no es una interpretación astrológica exacta.',
+    'En la tirada de tarot, tu signo lunar se calcula a partir de tu fecha de nacimiento, a las 12 del mediodía si no se conoce la hora. Sirve como fuente de inspiración y no es una interpretación astrológica exacta.',
   'moonSignsPage.introTitle': '¿Qué es el signo lunar?',
   'moonSignsPage.introText':
     'Mientras que tu signo solar representa tu yo exterior y tu identidad consciente, el signo lunar revela tu mundo interior: tus emociones, tus instintos y tus reacciones inconscientes.',
@@ -4704,7 +4704,7 @@ export const es = {
   'astroProfile.subtitle': 'Elige tus signos para obtener lecturas personalizadas',
   'astroProfile.sunSign': 'Signo solar',
   'astroProfile.moonSign': 'Signo lunar',
-  'astroProfile.sunSignHint': 'Tu signo solar se basa en tu mes de nacimiento',
+  'astroProfile.sunSignHint': 'Tu signo solar se basa en tu fecha de nacimiento',
   'astroProfile.moonSignHint': 'Tu signo lunar define tu lado emocional',
   'astroProfile.selectPlaceholder': 'Elige un signo...',
   'astroProfile.selectSign': 'Elige un signo...',
@@ -5317,7 +5317,7 @@ export const es = {
     'El diccionario completo del tarot: significado esencial, reflexión y preguntas típicas de las 78 cartas. De El Loco al As de Oros, gratis y en español.',
 
   'moonSignsPage.meta.title':
-    'Signos lunares: los 12 perfiles emocionales | 4mytarot',
+    'Signo lunar: significado de los 12 signos lunares',
   'moonSignsPage.meta.description':
     'Descubre tu signo lunar y lo que significa para tus emociones y relaciones. Los 12 signos lunares explicados, con sus elementos y su relación con el tarot.',
 
@@ -7378,7 +7378,7 @@ export const es = {
   'chineseZodiac.overview.info.description':
     'Tu signo del zodiaco chino depende de tu año de nacimiento dentro de un ciclo de 12 años. Cada signo está asociado a un elemento (Madera, Fuego, Tierra, Metal, Agua) y a una polaridad yin o yang.',
   'chineseZodiac.overview.meta.title':
-    'Zodiaco chino: los 12 animales y su significado | 4mytarot.com',
+    'Zodiaco chino: los 12 animales por año y calculadora',
   'chineseZodiac.overview.meta.description':
     'Descubre los 12 signos del zodiaco chino: carácter, números y colores de la suerte, y compatibilidad entre signos.',
 

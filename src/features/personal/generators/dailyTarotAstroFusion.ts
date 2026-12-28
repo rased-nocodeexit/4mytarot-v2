@@ -193,7 +193,7 @@ Crea un JSON con questa struttura:
 Rispondi SOLO con il JSON.`,
   },
   tr: {
-    system: `Günlük kombine tarot-astro okumaları oluşturan deneyimli bir tarot astroloğusunuz. Tarzınız sıcak, empatik ve ilham verici. HER ZAMAN JSON formatında yanıt verin.`,
+    system: `Tarot ile astrolojiyi birleştiren günlük yorumlar yazan deneyimli bir tarot astroloğusunuz. Tarzınız sıcak, empatik ve ilham verici. HER ZAMAN JSON formatında yanıt verin.`,
     user: ({ cardName, isReversed, sunSign, moonSign, harmonyType, isNewMoon }) => `
 Bugün için günlük bir Tarot-Astro Füzyonu oluşturun.
 
@@ -206,7 +206,7 @@ ${isNewMoon ? 'BUGÜN YENİ AY: Evet' : ''}
 Bu yapıda bir JSON oluşturun:
 {
   "fusion_narrative": "Tutarlı bir anlatı (150-200 kelime).",
-  "advice": "Somut bir günlük dürtü (2-3 cümle)."
+  "advice": "Gün için somut bir öneri (2-3 cümle)."
 }
 
 SADECE JSON ile yanıt verin.`,

@@ -2244,7 +2244,7 @@ export const it = {
   'legung.result.reversed': 'Rovesciata',
   'legung.result.moonSign': 'Segno lunare (simbolico)',
   'legung.result.moonSignTooltip':
-    "Il tuo segno lunare viene calcolato simbolicamente in base al mese di nascita. Serve come impulso ispiratore per la tua riflessione e non è un'interpretazione astrologica esatta.",
+    'Il tuo segno lunare viene calcolato dalla data di nascita, alle 12 se l’ora non è nota. È uno spunto per la tua riflessione e non un’interpretazione astrologica esatta.',
   'legung.result.moonImpulseTitle': 'Ispirazione emotiva',
   'legung.result.moonImpulse.aries': [
     // Diretto (2)
@@ -3424,7 +3424,7 @@ export const it = {
     'Il segno lunare rappresenta il tuo nucleo emotivo – come senti, reagisci e ti comporti nelle relazioni.',
   'moonSignsPage.symbolicNote': 'Calcolo simbolico',
   'moonSignsPage.symbolicTooltip':
-    "Su questa piattaforma, il segno lunare viene calcolato simbolicamente in base al mese di nascita. Serve come impulso ispiratore e non è un'interpretazione astrologica esatta.",
+    'Nella lettura dei tarocchi il tuo segno lunare viene calcolato dalla data di nascita, alle 12 se l’ora non è nota. È uno spunto di ispirazione e non un’interpretazione astrologica esatta.',
   'moonSignsPage.introTitle': "Cos'è il segno lunare?",
   'moonSignsPage.introText':
     "Mentre il tuo segno solare rappresenta il tuo io esteriore e la tua identità consapevole, il segno lunare rivela il tuo mondo interiore – le tue emozioni, i tuoi istinti e le tue reazioni inconsce.",
@@ -5391,7 +5391,7 @@ export const it = {
     "Il lessico completo dei tarocchi: significato, spunti di riflessione e domande tipiche per tutte le 78 carte, dal Matto al Re di Denari. Gratis.",
 
   'moonSignsPage.meta.title':
-    'Segni lunari: i 12 profili emotivi | 4mytarot',
+    'Segno lunare: significato dei 12 segni lunari',
   'moonSignsPage.meta.description':
     'Scopri il tuo segno lunare e cosa significa per le tue emozioni e relazioni. Tutti i 12 segni lunari spiegati, con elementi e tarocchi.',
 
@@ -7618,7 +7618,7 @@ export const it = {
   'chineseZodiac.overview.info.description':
     'Il tuo segno zodiacale cinese si basa sul tuo anno di nascita in un ciclo di 12 anni. Ogni segno è associato a un elemento (Legno, Fuoco, Terra, Metallo, Acqua) e a una polarità Yin-Yang.',
   'chineseZodiac.overview.meta.title':
-    'Oroscopo cinese: i 12 segni e il loro significato | 4mytarot',
+    'Segni zodiacali cinesi: 12 animali, anni e calcolatore',
   'chineseZodiac.overview.meta.description':
     "Oroscopo cinese: scopri il tuo segno in base all'anno di nascita e i 12 animali dello zodiaco cinese, con carattere, numeri e colori fortunati e compatibilità.",
 

@@ -2220,7 +2220,7 @@ export const en = {
   'legung.result.reversed': 'Reversed',
   'legung.result.moonSign': 'Moon sign (symbolic)',
   'legung.result.moonSignTooltip':
-    'Your Moon sign is symbolically calculated based on your birth month. It is meant as inspiration for your reflection and is not an exact astrological interpretation.',
+    'Your Moon sign is calculated from your date of birth, using noon if no birth time is known. It is meant as inspiration for your reflection and is not an exact astrological interpretation.',
   'legung.result.moonImpulseTitle': 'Emotional Insight',
   'legung.result.moonImpulse.aries': [
     "Your Moon in Aries brings courageous initiative to this reading. Trust your instincts and don't hesitate to forge new paths.",
@@ -3265,7 +3265,7 @@ export const en = {
     'The moon sign represents your emotional core – how you feel, react, and behave in relationships.',
   'moonSignsPage.symbolicNote': 'Symbolic calculation',
   'moonSignsPage.symbolicTooltip':
-    'On this platform, the moon sign is symbolically calculated based on the birth month. It is meant as inspiration and is not an exact astrological interpretation.',
+    'In the tarot reading, your moon sign is calculated from your date of birth, using noon if no birth time is known. It is meant as inspiration and is not an exact astrological interpretation.',
   'moonSignsPage.introTitle': 'What is the Moon Sign?',
   'moonSignsPage.introText':
     'While your sun sign represents your outer self and conscious identity, the moon sign reveals your inner world – your emotions, instincts, and unconscious reactions. It influences how you behave in familiar situations and what you need to feel secure.',
@@ -4594,7 +4594,7 @@ export const en = {
   'astroProfile.subtitle': 'Choose your signs for personalized readings',
   'astroProfile.sunSign': 'Sun Sign',
   'astroProfile.moonSign': 'Moon Sign',
-  'astroProfile.sunSignHint': 'Your sun sign is based on your birth month',
+  'astroProfile.sunSignHint': 'Your sun sign is based on your date of birth',
   'astroProfile.moonSignHint': 'Your moon sign shapes your emotional side',
   'astroProfile.selectPlaceholder': 'Choose a sign...',
   'astroProfile.selectSign': 'Choose a sign...',
@@ -5200,7 +5200,7 @@ export const en = {
 
   // SEO Meta - Phase 1: New dedicated meta tags
   'moonSignsPage.meta.title':
-    'Moon Signs: The 12 Emotional Profiles Explained | 4mytarot',
+    'Moon Signs: What All 12 Moon Signs Mean',
   'moonSignsPage.meta.description':
     'Discover your moon sign and its meaning for emotions & relationships. All 12 moon signs explained with elements, qualities & tarot connections.',
 
@@ -7311,7 +7311,7 @@ export const en = {
   'chineseZodiac.overview.info.description':
     'Your Chinese zodiac sign is based on your birth year in a 12-year cycle. Each sign is assigned an element (Wood, Fire, Earth, Metal, Water) and a Yin-Yang polarity.',
   'chineseZodiac.overview.meta.title':
-    'Chinese Zodiac Signs: 12 Animal Signs | 4mytarot.com',
+    'Chinese Zodiac Signs: 12 Animals, Years & Calculator',
   'chineseZodiac.overview.meta.description':
     'Discover the 12 Chinese zodiac signs: character traits, elements, lucky numbers, lucky colors and compatibility. Find your animal sign by birth year.',
 

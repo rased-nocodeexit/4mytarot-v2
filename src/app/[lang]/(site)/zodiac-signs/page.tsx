@@ -1,6 +1,7 @@
 /**
  * Western zodiac overview (v1 ZodiacOverview): the twelve signs with dates, element and
- * modality, the element legend, the "what is your sign" note and the Git explainer.
+ * modality, the element legend, the sign finder (date of birth), the sign changes of the year by
+ * month, the note on elements and the Git explainer.
  * Page kit composition: astrolabe wheel header, sign tiles, tinted info panel, explainer.
  */
 import type { Metadata } from 'next'
@@ -11,7 +12,9 @@ import { ZODIAC_SIGNS } from '@core/data/zodiacSigns'
 import { AstroExplainer } from '@/features/astro/AstroExplainer'
 import { IconTile, SignTile, TileMore, ZodiacWheel } from '@/features/astro/lumen'
 import { astroOgImage } from '@/features/astro/shared'
+import { SignFinderSection, SignMonthsSection } from '@/features/astro/zodiac/signFinder'
 import { WESTERN_TINTS } from '@/features/astro/zodiac/tints'
+import { currentZurichYear } from '@/features/reading/server'
 import { getTranslator } from '@/i18n/server'
 import type { WesternSign } from '@/routes/astro'
 import { isLocale } from '@/routes/locales'
@@ -22,7 +25,7 @@ import { Breadcrumbs } from '@/ui/Breadcrumbs'
 import { cn } from '@/ui/cn'
 import { PageHeader, PageSection } from '@/ui/page'
 import { Container } from '@/ui/primitives'
-import { ContextLinks } from '@/features/links/ContextLinks'
+import { ContextLinks, featuredYear } from '@/features/links/ContextLinks'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -46,13 +49,17 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function ZodiacOverviewPage(props: Props) {
   const locale = await resolveLocale(props)
-  const { t } = await getTranslator(locale)
+  const [{ t }, maxYear] = await Promise.all([getTranslator(locale), currentZurichYear()])
   const url = href(locale, { key: 'westernSigns' })
   const signs = ZODIAC_SIGNS.map((s) => ({
     ...s,
     name: t(`zodiac.${s.key}`),
     href: href(locale, { key: 'westernSign', sign: s.key as WesternSign }),
   }))
+
+  const names = Object.fromEntries(signs.map((s) => [s.key, s.name]))
+  const hrefs = Object.fromEntries(signs.map((s) => [s.key, s.href]))
+  const year = featuredYear(locale)
 
   return (
     <Container>
@@ -114,6 +121,9 @@ export default async function ZodiacOverviewPage(props: Props) {
           )
         })}
       </ul>
+
+      <SignFinderSection locale={locale} names={names} hrefs={hrefs} maxYear={maxYear} />
+      <SignMonthsSection locale={locale} names={names} hrefs={hrefs} year={year} />
 
       <PageSection tone="tint" id="your-sign">
         <div aria-hidden className="lumen-dots pointer-events-none absolute inset-y-0 right-0 -z-10 w-1/2 opacity-60" />

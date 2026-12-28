@@ -1459,7 +1459,7 @@ const tr: ToolSpreadsCopy = {
   hub: {
     metaTitle: 'Tarot açılımları: 5 açılım ve anlamları | 4mytarot',
     metaDescription:
-      'Tarot açılımları karşılaştırması: 3 Kartlı Açılım, Aşk Haçı, 5 ve 10 kartlık Kelt Haçı ve Karar Aynası. Pozisyonlar, uygun sorular ve örnekler.',
+      'Tarot açılımları karşılaştırması: 3 Kartlık Açılım, Aşk Haçı, 5 ve 10 kartlık Kelt Haçı ve Karar Aynası. Pozisyonlar, uygun sorular ve örnekler.',
     title: 'Tarot açılımları',
     intro:
       'Her açılım, kartlarına kendine özgü anlamı olan sabit bir yer verir. Burada tarot aracımızdaki tüm açılımları ve yılbaşı açılımını yan yana bulursun: pozisyonları, uygun soruları ve nasıl okunacaklarını gösteren birer örnekle.',
@@ -1489,7 +1489,7 @@ const tr: ToolSpreadsCopy = {
     faq: [
       {
         question: 'Yeni başlayanlar için en iyi tarot açılımı hangisi?',
-        answer: '3 Kartlı Açılım. Sadedir, hızlı açılır ve yine de bir gelişimi gösterir: geçmiş, şimdi ve gelecek. Bizde ücretsizdir.',
+        answer: '3 Kartlık Açılım. Sadedir, hızlı açılır ve yine de bir gelişimi gösterir: geçmiş, şimdi ve gelecek. Bizde ücretsizdir.',
       },
       {
         question: 'Bir açılımda kaç kart olmalı?',
@@ -1513,7 +1513,7 @@ const tr: ToolSpreadsCopy = {
       },
     ],
     ctaTitle: 'Açılımına hazır mısın?',
-    ctaText: 'Konunu seç, sorunu yaz ve araçta bir açılım belirle. 3 Kartlı Açılım ücretsizdir.',
+    ctaText: 'Konunu seç, sorunu yaz ve araçta bir açılım belirle. 3 Kartlık Açılım ücretsizdir.',
     ctaButton: 'Açılımı başlat',
   },
   page: {
@@ -1544,18 +1544,18 @@ const tr: ToolSpreadsCopy = {
     premium: 'Premium',
     subscription: 'Yalnızca abonelikle',
     freeText: 'Bu açılım ücretsizdir ve kayıt olmadan kullanılabilir.',
-    premiumText: 'Bu açılım premium kapsamındadır: tek seferlik bir okuma ya da abonelikle açabilirsin.',
+    premiumText: 'Bu açılım premium kapsamındadır: tek seferlik satın alma ya da abonelikle açabilirsin.',
     subscriptionText: 'Bu açılım yalnızca abonelere özeldir.',
     prices: 'Fiyatları gör',
   },
   spreads: {
     basic: {
-      title: '3 Kartlı Açılım: geçmiş, şimdi, gelecek',
+      title: '3 Kartlık Açılım: geçmiş, şimdi, gelecek',
       metaTitle: '3 Kartlı Tarot Açılımı: rehber ve örnek | 4mytarot',
-      metaDescription: '3 kartlı tarot açılımı: geçmiş, şimdi ve gelecek. Her pozisyonun anlamı, uygun sorular ve bir okuma örneği. Ücretsiz dene.',
+      metaDescription: '3 kartlı tarot açılımı: geçmiş, şimdi ve gelecek. Her pozisyonun anlamı, uygun sorular ve örnek bir açılım. Ücretsiz dene.',
       bestFor: 'Hızlı genel bakış, ilk açılımlar, net sorular',
       purpose:
-        '3 Kartlı Açılım, başlamak için klasik açılımdır. Üç kart konunun seyrini çizer: seni buraya neyin getirdiğini, şu anda nerede durduğunu ve enerjinin nereye doğru aktığını. Hızlı açılır, kolay okunur ve yine de şaşırtıcı derecede çok şey anlatır.',
+        '3 Kartlık Açılım, başlamak için klasik açılımdır. Üç kart konunun seyrini çizer: seni buraya neyin getirdiğini, şu anda nerede durduğunu ve enerjinin nereye doğru aktığını. Hızlı açılır, kolay okunur ve yine de şaşırtıcı derecede çok şey anlatır.',
       whenToUse: [
         'Tarota yenisin ya da az vaktin var.',
         'Net ve sınırları belli bir sorun var.',
@@ -1582,7 +1582,7 @@ const tr: ToolSpreadsCopy = {
     loveCross: {
       title: 'Aşk Haçı: ilişkiler için tarot açılımı',
       metaTitle: 'Aşk Haçı: ilişkiler için tarot açılımı | 4mytarot',
-      metaDescription: 'Aşk Haçı: ilişki soruları için 5 kart – sen, karşındaki kişi, bağ, zorluk ve sonuç. Pozisyonlar, uygun sorular ve bir okuma örneği.',
+      metaDescription: 'Aşk Haçı: ilişki soruları için 5 kart – sen, karşındaki kişi, bağ, zorluk ve sonuç. Pozisyonlar, uygun sorular ve örnek bir açılım.',
       bestFor: 'İlişkiler, flört, biriyle olan bağın',
       purpose:
         'Aşk Haçı, iki insan arasındaki bağa odaklanır. Senin tarafını, karşındaki kişinin enerjisini, sizi neyin bağladığını, aranızda neyin durduğunu ve ilişkinin nereye gelişebileceğini gösterir. Sevgili ilişkisi kadar yeni bir tanışıklık, bir arkadaşlık ya da aile ilişkisi için de uygundur.',
@@ -1593,7 +1593,7 @@ const tr: ToolSpreadsCopy = {
         'Bir ilişkideki kendi rolün üzerine düşünmek istiyorsun.',
       ],
       notFor:
-        'Yalnızca seni ilgilendiren sorular için (örneğin kendini sevme ya da kariyer kararları) 3 Kartlı Açılım veya Karar Aynası daha uygundur. Aşk Haçı akıl okumaz: karşındaki kişinin pozisyonu bir enerjiyi gösterir, onun duyguları hakkında kesinlik sunmaz.',
+        'Yalnızca seni ilgilendiren sorular için (örneğin kendini sevme ya da kariyer kararları) 3 Kartlık Açılım veya Karar Aynası daha uygundur. Aşk Haçı akıl okumaz: karşındaki kişinin pozisyonu bir enerjiyi gösterir, onun duyguları hakkında kesinlik sunmaz.',
       questions: [
         'Yeniden yakınlaşmamız için ilişkimizin şu anda neye ihtiyacı var?',
         'Tanıştığım kişiyle olan bağımı nasıl daha iyi anlayabilirim?',
@@ -1614,7 +1614,7 @@ const tr: ToolSpreadsCopy = {
     celticCross: {
       title: '5 kartlık Kelt Haçı: kısa ve derin',
       metaTitle: 'Kelt Haçı (5 kart): tarot açılımı | 4mytarot',
-      metaDescription: '5 kartlık Kelt Haçı: durum, engel, temel, yakın geçmiş ve potansiyel. Her pozisyonun anlamı, uygun sorular ve bir okuma örneği.',
+      metaDescription: '5 kartlık Kelt Haçı: durum, engel, temel, yakın geçmiş ve potansiyel. Her pozisyonun anlamı, uygun sorular ve örnek bir açılım.',
       bestFor: 'Karmaşık durumlar, nedenler ve engeller',
       purpose:
         'Beş kartlık Kelt Haçı, en bilinen tarot açılımının kısa hâlidir. Merkezde durumun yer alır ve engel onu çaprazlama keser. Çevresindeki temel, yakın geçmiş ve potansiyel; durumun neye dayandığını, son zamanlarda neyin etkili olduğunu ve içinde hangi olasılığı taşıdığını gösterir.',
@@ -1625,7 +1625,7 @@ const tr: ToolSpreadsCopy = {
         'Şu anda seni en çok neyin frenlediğini bilmek istiyorsun.',
       ],
       notFor:
-        'Hızlı günlük ilhamlar için 3 Kartlı Açılım daha kolaydır. Çevreni, tutumunu, umutlarını ve korkularını da hesaba katmak istiyorsan 10 kartlık Kelt Haçı’nı seç.',
+        'Hızlı günlük ilhamlar için 3 Kartlık Açılım daha kolaydır. Çevreni, tutumunu, umutlarını ve korkularını da hesaba katmak istiyorsan 10 kartlık Kelt Haçı’nı seç.',
       questions: [
         'Projemde şu anda neden ilerleyemiyorum?',
         'Son zamanlarda hissettiğim huzursuzluğun ardında ne var?',
@@ -1657,7 +1657,7 @@ const tr: ToolSpreadsCopy = {
         'Beklentilerinin bir durumu nasıl renklendirdiğini anlamak istiyorsun.',
       ],
       notFor:
-        'Basit evet-hayır soruları ya da kısa ilhamlar için on kart fazladır; bunun yerine 3 Kartlı Açılım’ı kullan. İki seçenek arasında kaldıysan Karar Aynası daha odaklıdır.',
+        'Basit evet-hayır soruları ya da kısa ilhamlar için on kart fazladır; bunun yerine 3 Kartlık Açılım’ı kullan. İki seçenek arasında kaldıysan Karar Aynası daha odaklıdır.',
       questions: [
         'Ayrılıktan sonra yolumu bulmama ne yardımcı olur?',
         'Hayatımdaki bu büyük değişimle şu anda nasıl başa çıkabilirim?',

@@ -6,7 +6,8 @@
  * No React, no browser-only APIs (Intl is available in Node too), covered by logic.test.ts.
  */
 import { calculateAscendant } from '@core/utils/ascendantCalculator'
-import { calculateMoonSign, calculateSunSign, type ZodiacSignKey } from '@core/utils/moonCalculator'
+import { calculateMoonSign, type ZodiacSignKey } from '@core/utils/moonCalculator'
+import { sunSignAt } from '@/features/astro/zodiac/sunSign'
 
 export const ASCENDANT_SIGNS = [
   'aries',
@@ -136,7 +137,7 @@ export interface ChartInput {
 
 export interface ChartResult {
   ascendant: { sign: AscendantSign; degree: number }
-  sun: AscendantSign | null
+  sun: AscendantSign
   moon: { sign: AscendantSign; nearBoundary: boolean } | null
   utc: UtcMoment
   /**
@@ -154,12 +155,12 @@ export function computeChart(input: ChartInput): ChartResult | null {
   if (!utc) return null
   const asc = calculateAscendant(coreDate(utc.date), utc.time, input.latitude, input.longitude)
   if (!asc || !isSign(asc.sign)) return null
-  const sun = calculateSunSign(coreDate(input.date))
+  const sun = sunSignAt(Date.parse(`${utc.date}T${utc.time}:00Z`))
   const moon = calculateMoonSign(coreDate(utc.date), utc.time)
   const solarOffset = (input.longitude / 15) * 60
   return {
     ascendant: { sign: asc.sign, degree: asc.degree },
-    sun: isSign(sun) ? sun : null,
+    sun,
     moon: moon && isSign(moon.sign) ? { sign: moon.sign, nearBoundary: moon.isNearBoundary } : null,
     utc,
     zoneMismatch: Math.abs(utc.offsetMinutes - solarOffset) > 180,

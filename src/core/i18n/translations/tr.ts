@@ -46,7 +46,7 @@ export const tr = {
     'Ters kartlar tıkanmış enerjilere, iç dirence ya da düz anlamın gölgede kalan yönüne işaret edebilir. Seni daha derin bir iç gözleme davet ederler.',
   'reading.faq.anonymous.q': 'Tarot okuması gerçekten anonim mi?',
   'reading.faq.anonymous.a':
-    'Evet, %100 anonim. Okumaları kayıt olmadan kullanabilirsin. İsteğe bağlı olarak okumaları kaydetmek için bir profil oluşturabilirsin – tüm veriler şifreli olarak saklanır.',
+    'Evet, %100 anonim. Kayıt olmadan kart açabilirsin. Açılımlarını saklamak istersen bir profil oluşturabilirsin – tüm veriler şifreli olarak saklanır.',
 
   // Navigation
   'nav.home': 'Ana Sayfa',
@@ -84,7 +84,7 @@ export const tr = {
   'dailyCard.todayMessage': 'Bugün için mesajın',
   'dailyCard.dailyAdvice': 'Günün İlhamı',
   'dailyCard.drawAnother': 'Başka Kart Çek',
-  'dailyCard.fullReading': 'Tam Okuma',
+  'dailyCard.fullReading': 'Ayrıntılı Açılım',
   'dailyCard.disclaimer':
     'Günün kartı, kendi üzerine düşünmen için bir ilhamdır ve profesyonel danışmanlığın yerini tutmaz.',
 
@@ -132,10 +132,10 @@ export const tr = {
 
   // How it works
   'howItWorks.title': 'Nasıl Çalışır',
-  'howItWorks.subtitle': 'Sadece üç adımda kişisel okuman',
+  'howItWorks.subtitle': 'Sadece üç adımda kişisel açılımın',
 
   // Reading Process Section
-  'readingProcess.title': 'Bir okumada seni tam olarak ne bekliyor?',
+  'readingProcess.title': 'Bir açılımda seni tam olarak ne bekliyor?',
   'readingProcess.subtitle': 'Şeffaf, modern ve dürüst',
   'readingProcess.flow.title': 'Süreç',
   'readingProcess.flow.step1': 'Bir konu seçersin (ör. aşk, kariyer, karar)',
@@ -153,7 +153,7 @@ export const tr = {
   'readingProcess.result.title': 'Sonuç',
   'readingProcess.result.item1': 'İç gözlemin için sembolik ipuçları',
   'readingProcess.result.item2': 'Mevcut durumuna yeni bakış açıları',
-  'readingProcess.result.item3': 'İsteğe bağlı: Okumanı saklamak için PDF',
+  'readingProcess.result.item3': 'İsteğe bağlı: Açılımını saklamak için PDF',
   'readingProcess.cta': 'Ücretsiz Açılımı Başlat',
   'howItWorks.step1.title': 'Konu Seç',
   'howItWorks.step1.description':
@@ -162,7 +162,7 @@ export const tr = {
   'howItWorks.step2.description':
     'Kişisel sorunu kendi kelimelerinle yaz.',
   'howItWorks.step3.title': 'Yorumunu Al',
-  'howItWorks.step3.description': 'Kişisel içgörülerle dolu tarot okumanı al.',
+  'howItWorks.step3.description': 'Kişisel içgörülerle dolu tarot yorumunu oku.',
   'howItWorks.step': 'Adım',
   'howItWorks.stepLabel': 'Adım',
   'howItWorks.demoButton': 'Canlı Demo İzle',
@@ -187,7 +187,7 @@ export const tr = {
   'trust.anonymous.title': 'Anonim ve Gizli',
   'trust.anonymous.description': 'Kayıt gerekmez. Soruların sende kalır.',
   'trust.instant.title': 'Hemen Kullanıma Hazır',
-  'trust.instant.description': '7/24 erişim. Okumanı dakikalar içinde al.',
+  'trust.instant.description': '7/24 erişim. Yorumun birkaç dakika içinde hazır.',
   'trust.automated.title': 'Otomatik',
   'trust.automated.description': 'Tamamen otomatik – insan danışman yok.',
 
@@ -195,11 +195,11 @@ export const tr = {
   'pricing.title': 'Ücretsiz Başla',
   'pricing.freeStart': 'Ücretsiz Başla',
   'pricing.subtitle':
-    'Ücretsiz kısa okumayı dene ya da tam analiz için bir paket seç.',
+    'Ücretsiz kısa açılımı dene ya da tam analiz için bir paket seç.',
   'pricing.tryFree':
-    'Ücretsiz kısa okumayı dene ya da tam analiz için bir paket seç.',
-  'pricing.free': 'Ücretsiz Kısa Okuma',
-  'pricing.freeShort': 'Ücretsiz Kısa Okuma',
+    'Ücretsiz kısa açılımı dene ya da tam analiz için bir paket seç.',
+  'pricing.free': 'Ücretsiz Kısa Açılım',
+  'pricing.freeShort': 'Ücretsiz Kısa Açılım',
   'pricing.single': 'EUR 9.90 – 3 ve 5 Kart',
   'pricing.fromPrice': 'EUR 9.90 – 3 ve 5 Kart',
   'pricing.premium': 'EUR 3.99 – Astro Analizi ile',
@@ -218,8 +218,8 @@ export const tr = {
   // CTA
   'cta.title': 'Netliğe Hazır mısın?',
   'cta.subtitle':
-    'İlk okumana şimdi başla ve yolun için değerli içgörüler edin.',
-  'cta.button': 'Hemen Okumaya Başla',
+    'İlk açılımını şimdi başlat ve yolun için değerli içgörüler edin.',
+  'cta.button': 'Hemen Açılımı Başlat',
 
   // Prices Page
   'pricesPage.title': 'Yolunu Seç',
@@ -234,11 +234,11 @@ export const tr = {
   'pricesPage.trial.period': '/ 7 gün',
   'pricesPage.trial.description': '7 gün deneme, sonra 9,90€/ay',
   'pricesPage.trial.savings': 'Aylıktan %80 daha ucuz',
-  'pricesPage.single.name': 'Temel Okuma',
+  'pricesPage.single.name': 'Temel Açılım',
   'pricesPage.single.price': 'EUR 9.90',
   'pricesPage.single.period': 'tek seferlik',
   'pricesPage.single.description': '3 ve 5 kartlık açılımlar, astrolojisiz',
-  'pricesPage.premium.name': 'Premium Okuma',
+  'pricesPage.premium.name': 'Premium Açılım',
   'pricesPage.premium.price': 'EUR 3.99',
   'pricesPage.premium.period': 'tek seferlik',
   'pricesPage.premium.description': 'Astro Sinerji Analiziyle',
@@ -263,7 +263,7 @@ export const tr = {
     'Evet, aylık aboneliğini istediğin zaman fatura döneminin sonu itibarıyla iptal edebilirsin. Minimum süre yok.',
   'pricesPage.faq.astro.q': 'Astroloji eklentisi neleri kapsar?',
   'pricesPage.faq.astro.a':
-    'Daha kişisel bir okuma için Güneş burcunu ve Ay burcunu tarot yorumuna dahil ediyoruz. Bunları doğum tarihinden otomatik olarak hesaplatabilirsin – doğum saati isteğe bağlıdır: Saat girmezsen Ay burcunu doğum gününün öğle saatine göre hesaplarız. Sonuç iki burcun sınırına yakınsa seni bilgilendiririz. Burçlarını zaten biliyorsan istediğin zaman elle de seçebilirsin. İstersen daha derin içgörüler için güncel Ay evresini de hesaba katarız.',
+    'Daha kişisel bir yorum için Güneş burcunu ve Ay burcunu tarot yorumuna dahil ediyoruz. Bunları doğum tarihinden otomatik olarak hesaplatabilirsin – doğum saati isteğe bağlıdır: Saat girmezsen Ay burcunu doğum gününün öğle saatine göre hesaplarız. Sonuç iki burcun sınırına yakınsa seni bilgilendiririz. Burçlarını zaten biliyorsan istediğin zaman elle de seçebilirsin. İstersen daha derin içgörüler için güncel Ay evresini de hesaba katarız.',
   'pricesPage.faq.trial.q': '7 günlük deneme nasıl çalışır?',
   'pricesPage.faq.trial.a':
     'Deneme aboneliğiyle 7 gün boyunca tüm premium özelliklere sadece 1,99 € karşılığında tam erişim elde edersin. Ardından abonelik otomatik olarak aylık 9,90 € ile devam eder – deneme süresi bitmeden istediğin zaman iptal edebilirsin.',
@@ -308,29 +308,29 @@ export const tr = {
     '4mytarot, tarotla iç gözlem ve kişisel rehberlik için dijital bir platformdur. Soruların hakkında farklı bakış açıları kazanmana yardımcı olan otomatik tarot okumaları sunuyoruz – ezoterik vaatler olmadan.',
   'faqPage.general.how.q': 'Tarot okuması nasıl çalışır?',
   'faqPage.general.how.a':
-    'Bir konu seçer, istersen sorunu yazar ve ardından 3 ya da 5 kartlık otomatik bir okuma alırsın. Her kart sorunun bağlamında yorumlanır; sonunda da özet bir analiz alırsın.',
-  'faqPage.general.accurate.q': 'Okumalar doğru mu?',
+    'Bir konu seçer, istersen sorunu yazar ve ardından 3 ya da 5 kartlık açılımını yaparsın; yorumu otomatik olarak hazırlanır. Her kart sorunun bağlamında yorumlanır; sonunda da özet bir analiz alırsın.',
+  'faqPage.general.accurate.q': 'Tarot yorumları doğru çıkar mı?',
   'faqPage.general.accurate.a':
     'Tarot geleceği tahmin etmek için değil, iç gözlem için vardır. Kartlar, durumun hakkında düşünmene yardımcı olabilecek sembolik ipuçları sunar. Asıl içgörü senin kendi yorumundan gelir.',
   'faqPage.pricing.refund.q': 'İade politikası var mı?',
   'faqPage.pricing.refund.a':
     'Tek seferlik satın almalar kullanıldıktan sonra iade edilemez. Aboneliğini ise sonraki ödemeler alınmasın diye mevcut dönem bitmeden istediğin zaman iptal edebilirsin.',
   'faqPage.features.layouts.q':
-    '3 kartlık ve 5 kartlık okumalar arasındaki fark nedir?',
+    '3 kartlık ve 5 kartlık açılımlar arasındaki fark nedir?',
   'faqPage.features.layouts.a':
-    'Ücretsiz sürüm, temel bir analizle 3 kart sunar. Premium okumalar 5 kart kullanır (Aşk Haçı, Kelt Haçı); ek zaman perspektifleri, eylem önerileri ve PDF indirme de içerir.',
-  'faqPage.features.pdf.q': 'Okumamı kaydedebilir veya yazdırabilir miyim?',
+    'Ücretsiz sürüm, temel bir analizle 3 kart sunar. Premium açılımlar 5 kart kullanır (Aşk Haçı, Kelt Haçı); ek zaman perspektifleri, eylem önerileri ve PDF indirme de içerir.',
+  'faqPage.features.pdf.q': 'Açılımımı kaydedebilir veya yazdırabilir miyim?',
   'faqPage.features.pdf.a':
-    'Premium satın alma ya da abonelikle okumanı PDF olarak indirip saklayabilirsin. Aboneler ayrıca kayıtlı okuma geçmişlerine de ulaşabilir.',
-  'faqPage.features.save.q': 'Okumalarım kaydediliyor mu?',
+    'Premium satın alma ya da abonelikle açılımını PDF olarak indirip saklayabilirsin. Aboneler ayrıca kayıtlı açılım geçmişlerine de ulaşabilir.',
+  'faqPage.features.save.q': 'Açılımlarım kaydediliyor mu?',
   'faqPage.features.save.a':
-    'Yalnızca giriş yaptıysan ve aktif bir aboneliğin varsa okumaların hesabına otomatik olarak kaydedilir. Onlara "Okumalarım" bölümünden istediğin zaman ulaşabilirsin.',
+    'Yalnızca giriş yaptıysan ve aktif bir aboneliğin varsa açılımların hesabına otomatik olarak kaydedilir. Onlara "Açılımlarım" bölümünden istediğin zaman ulaşabilirsin.',
   'faqPage.privacy.anonymous.q': 'Platformu anonim olarak kullanabilir miyim?',
   'faqPage.privacy.anonymous.a':
-    'Evet, ücretsiz kısa okuma için kayıt gerekmez. Premium özellikler ve kayıtlı geçmiş için bir hesap gerekir.',
+    'Evet, ücretsiz kısa açılım için kayıt gerekmez. Premium özellikler ve kayıtlı geçmiş için bir hesap gerekir.',
   'faqPage.privacy.delete.q': 'Hesabımı ve verilerimi nasıl silebilirim?',
   'faqPage.privacy.delete.a':
-    'Hesabını profil ayarlarından istediğin zaman silebilirsin. Bu işlem tüm kişisel verilerini ve okuma geçmişini kalıcı olarak siler.',
+    'Hesabını profil ayarlarından istediğin zaman silebilirsin. Bu işlem tüm kişisel verilerini ve açılım geçmişini kalıcı olarak siler.',
   // Astrology & Tarot FAQ Category
   'faqPage.category.astroTarot': 'Astroloji ve Tarot Yorumu',
   'faqPage.astro.sunMoon.q': 'Güneş burcu ile ay burcu arasındaki fark nedir?',
@@ -359,9 +359,9 @@ export const tr = {
   'nav.faq': 'SSS',
 
   // Features
-  'feature.3card': '3 Kartlık Okuma',
-  'feature.5card': '5 Kartlık Okuma',
-  'feature.3and5card': '3 ve 5 Kartlık Okumalar',
+  'feature.3card': '3 Kartlık Açılım',
+  'feature.5card': '5 Kartlık Açılım',
+  'feature.3and5card': '3 ve 5 Kartlık Açılımlar',
   'feature.shortSummary': 'Kısa Tarot Özeti',
   'feature.fullAnalysis': 'Tam Tarot Analizi',
   'feature.extendedAnalysis': 'Genişletilmiş Tarot Analizi',
@@ -373,7 +373,7 @@ export const tr = {
   'feature.pdf': 'PDF İndirme',
   'feature.timeframe': 'Zaman Perspektifi (3 ay)',
   'feature.recommendations': 'Eylem Önerileri',
-  'feature.unlimited': 'Sınırsız Okuma',
+  'feature.unlimited': 'Sınırsız Açılım',
   'feature.allPremium': 'Tüm Premium Özellikler',
   'feature.decisionMirror': 'Karar Aynası (özel)',
   'feature.personalized': 'Kişiselleştirilmiş İçgörüler',
@@ -403,7 +403,7 @@ export const tr = {
   'feature.cancelAnytime': 'İstediğin Zaman İptal',
   'feature.yearlySavings': "Aylığa göre %35'ten fazla tasarruf",
   'feature.noAstro': 'Astroloji Eklentisi Olmadan',
-  'feature.noAstroSynergy': 'Astral Sinerji Analizi Olmadan',
+  'feature.noAstroSynergy': 'Astro Sinerji Analizi Olmadan',
   'feature.noPersonalImpulse': 'Kişisel Kapanış İçgörüsü Olmadan',
 
   // Cookie Banner
@@ -456,7 +456,7 @@ export const tr = {
     'Tarotun 78 kartı, düşüncelerin ve duyguların için bir ayna görevi görür. Her kart, iç gözleme davet eden sembolik anlamlar taşır.',
   'about.offer.astro.title': 'Astrolojik İçgörüler',
   'about.offer.astro.description':
-    'İstersen okumanı burcuna dayanan içgörülerle tamamlıyoruz. Bunlar kişiselleştirme içindir – tahmin için değil.',
+    'İstersen açılımını burcuna dayanan içgörülerle tamamlıyoruz. Bunlar kişiselleştirme içindir – tahmin için değil.',
   'about.offer.privacy.title': 'Anonimlik ve Gizlilik',
   'about.offer.privacy.description':
     'Kayıt gerekmez. Soruların ve düşüncelerin sende kalır. Anonimliğine saygı duyuyoruz.',
@@ -523,7 +523,7 @@ export const tr = {
   'guide.readMore': 'Devamını Oku',
   'guide.allArticles': 'Tüm Makaleler',
   'guide.cta.title': 'Denemeye Hazır mısın?',
-  'guide.cta.subtitle': 'İlk ücretsiz okumana hemen başla',
+  'guide.cta.subtitle': 'İlk ücretsiz açılımını hemen başlat',
   'guide.cta.button': 'Şimdi Başla',
   'guide.featured.title': 'Tarot Nedir?',
   'guide.featured.excerpt':
@@ -546,7 +546,7 @@ export const tr = {
   'guide.article.symbols.category': 'Psikoloji',
   'guide.article.tips.title': 'Tarot açılımı nasıl yapılır? İlk açılım için ipuçları',
   'guide.article.tips.excerpt':
-    'Tarot okumandan en iyi şekilde yararlanman ve içgörüleri anlamlı biçimde kullanman için pratik ipuçları.',
+    'Tarot açılımından en iyi şekilde yararlanman ve içgörüleri anlamlı biçimde kullanman için pratik ipuçları.',
   'guide.article.tips.category': 'Uygulama',
   'guide.article.zodiac.title': 'Burçlar ve elementleri: 12 burç, tarihleri ve nitelikleri',
   'guide.article.zodiac.excerpt':
@@ -562,7 +562,7 @@ export const tr = {
   'guide.article.tarot.content.structure':
     'Klasik bir tarot destesi 78 karttan oluşur: Hayatın büyük temalarını temsil eden 22 Büyük Arkana kartı ve günlük durumları yansıtan 56 Küçük Arkana kartı. Küçük Arkana dört seriye ayrılır: Asalar (Ateş), Kupalar (Su), Kılıçlar (Hava) ve Tılsımlar (Toprak).',
   'guide.article.tarot.content.usage':
-    "4mytarot.com'da tarotu düşüncelerinin ve duygularının aynası olarak kullanıyoruz. Kartlar, gelecek hakkında tahminde bulunmadan düşünmeye davet eden sembolik görseller sunar. Her okuma, mevcut durumuna yeni bakış açılarından bakmana davet eder.",
+    "4mytarot.com'da tarotu düşüncelerinin ve duygularının aynası olarak kullanıyoruz. Kartlar, gelecek hakkında tahminde bulunmadan düşünmeye davet eden sembolik görseller sunar. Her açılım, mevcut durumuna yeni bakış açılarından bakmana davet eder.",
   'guide.article.tarot.content.conclusion':
     'Tarot ne büyü ne de falcılıktır; bir kendini keşfetme aracıdır. Kartlardaki semboller bilinçaltımıza hitap eder ve gizli kalmış düşünce ve duyguları gün yüzüne çıkarmaya yardımcı olabilir. Onu kişisel gelişimin için bir itici güç olarak kullan.',
 
@@ -604,15 +604,15 @@ export const tr = {
 
   // Article Content - İlk Okuma İçin İpuçları
   'guide.article.tips.content.intro':
-    'İlk tarot okumanı mı yapacaksın? Burada bu deneyimden en iyi şekilde nasıl yararlanacağına ve aldığın içgörüleri anlamlı biçimde nasıl kullanacağına dair pratik ipuçları bulacaksın.',
+    'İlk tarot açılımını mı yapacaksın? Burada bu deneyimden en iyi şekilde nasıl yararlanacağına ve aldığın içgörüleri anlamlı biçimde nasıl kullanacağına dair pratik ipuçları bulacaksın.',
   'guide.article.tips.content.preparation':
-    'Kendine sakin bir an ayır. Dikkatini dağıtan şeyleri kapat ve biraz dinlen. Bir okuma, ona berrak bir zihin ve açık bir kalple yaklaştığında en iyi sonucu verir. Başlamadan önce birkaç derin nefes al.',
+    'Kendine sakin bir an ayır. Dikkatini dağıtan şeyleri kapat ve biraz dinlen. Bir açılım, ona berrak bir zihin ve açık bir kalple yaklaştığında en iyi sonucu verir. Başlamadan önce birkaç derin nefes al.',
   'guide.article.tips.content.question':
     'Sorunu özenle seç. Açık uçlu sorular ("... hakkında neyi göz önünde bulundurmalıyım?") evet/hayır sorularından daha iyi sonuç verir. Sorun ne kadar netse, aldığın ipuçları da o kadar işine yarar. Başkaları hakkında soru sormaktan kaçın; kendine odaklan.',
   'guide.article.tips.content.interpretation':
     'Yorum sırasında sembollerin sende uyandırdıklarına alan aç. Aklına hangi çağrışımlar geliyor? İlk neyi fark ediyorsun? İlk tepkin çoğu zaman en açıklayıcı olanıdır. Yorumun sende oturması için zaman tanı; bazen anlam ancak sonradan netleşir.',
   'guide.article.tips.content.conclusion':
-    'Okumaların için bir günlük tut. Kartları, sorunu ve bunlarla ilgili düşüncelerini not et. Böylece sonradan hangi ipuçlarının senin için özellikle değerli olduğunu görebilirsin. Ve unutma: Kartlar kesinlikleri değil, olasılıkları gösterir.',
+    'Açılımların için bir günlük tut. Kartları, sorunu ve bunlarla ilgili düşüncelerini not et. Böylece sonradan hangi ipuçlarının senin için özellikle değerli olduğunu görebilirsin. Ve unutma: Kartlar kesinlikleri değil, olasılıkları gösterir.',
 
   // Article Content - Burçları Anlamak
   'guide.article.zodiac.content.intro':
@@ -622,7 +622,7 @@ export const tr = {
   'guide.article.zodiac.content.signs':
     "Her burcun kendine özgü güçlü yönleri ve zorlukları vardır: Koç'un öncü enerjisinden Boğa'nın istikrarına, Akrep'in derinliğine kadar. Bu tanımlar arketiplerdir – kesin kişilik profilleri değil, kendini keşfetmen için ilham.",
   'guide.article.zodiac.content.application':
-    "4mytarot.com'da burcunu, tarot okumanı tamamlayan bir ilham kaynağı olarak kullanıyoruz. Burcunun özellikleri çekilen kartlarla ilginç bağlantılar kurabilir ve düşünmen için yeni katmanlar açabilir.",
+    "4mytarot.com'da burcunu, tarot açılımını tamamlayan bir ilham kaynağı olarak kullanıyoruz. Burcunun özellikleri çekilen kartlarla ilginç bağlantılar kurabilir ve düşünmen için yeni katmanlar açabilir.",
   'guide.article.zodiac.content.conclusion':
     'Burçlar kültürel mirasımızın büyüleyici bir parçasıdır. Onları ilham ve sohbet kaynağı olarak kullan, ama seni sınırlamalarına izin verme. Sen benzersizsin ve kozmik etiketlerin toplamından çok daha fazlasısın.',
 
@@ -655,7 +655,7 @@ export const tr = {
   'guide.article.noPrediction.content.whatCardsShow':
     'Kartların gerçekte gösterebilecekleri: Şu anki hayatındaki kalıplar ve eğilimler, gün yüzüne çıkmak isteyen bilinçdışı temalar ve duygular, bir duruma farklı bakış açıları ve belki de bastırdığın iç gerçekler. Bu sihir değil – sembollerle çalışmak ve iç gözlem.',
   'guide.article.noPrediction.content.ourApproach':
-    "4mytarot.com'da duruşumuz net: Tahmin sunmuyoruz, garanti vermiyoruz, kader okumuyoruz. Okumalarımız iç gözlem için birer ilham. Gelecek taşa kazınmış değil – onu kendi kararlarınla sen şekillendirirsin.",
+    "4mytarot.com'da duruşumuz net: Tahmin sunmuyoruz, garanti vermiyoruz, kader okumuyoruz. Açılımlarımız iç gözlem için birer ilham. Gelecek taşa kazınmış değil – onu kendi kararlarınla sen şekillendirirsin.",
   'guide.article.noPrediction.content.conclusion':
     'En iyi tarot deneyimi, bağımlılık yaratmak yerine seni güçlendirendir. Biri sana geleceğini tahmin edebileceğini söylüyorsa şüpheyle yaklaş. Gerçek bilgelik önceden bilmekte değil, öz farkındalıkta yatar – ve kartlar tam da bu konuda yardımcı olabilir.',
 
@@ -671,7 +671,7 @@ export const tr = {
   'guide.article.approaches.content.reflective':
     'Yansıtıcı yaklaşım: Burada sistematik analiz ön plandadır. Sembolleri, kartın açılımdaki konumunu ve diğer kartlarla bağlantılarını incelersin. Bu yöntem karmaşık sorular ve planlı ilerlemeyi seven kişiler için uygundur.',
   'guide.article.approaches.content.whenWhich':
-    'Hangi yaklaşım ne zaman uyar? Gönül meseleleri ve duygusal konularda: daha çok sezgisel. Pek çok etkenin rol oynadığı kararlarda: daha çok yansıtıcı. Günün kartında: hızlı bir ilham için sezgisel. Ayrıntılı okumalarda: derinlemesine yansıtıcı.',
+    'Hangi yaklaşım ne zaman uyar? Gönül meseleleri ve duygusal konularda: daha çok sezgisel. Pek çok etkenin rol oynadığı kararlarda: daha çok yansıtıcı. Günün kartında: hızlı bir ilham için sezgisel. Ayrıntılı açılımlarda: derinlemesine yansıtıcı.',
   'guide.article.approaches.content.conclusion':
     'İdeal olanı: İki yaklaşımı birleştirmek. Sezgiyle başla – ilk hissin sana ne söylüyor? Sonra düşünerek derinleştir – semboller ve konumlar ne anlatıyor? Böylece bütünlüklü bir yorum için hem duygusal hem de analitik zekânı kullanırsın.',
 
@@ -696,7 +696,7 @@ export const tr = {
   'guide.article.beginners.content.practiceLayouts':
     'Yeni başlayanlar için tarot açılımı: 3 kartlık açılım pratik yapmak için idealdir. 1. kart geçmişi/başlangıç durumunu, 2. kart bugünü/mevcut enerjiyi, 3. kart olası bir gidişatı gösterir. Bu basit açılım, kart kombinasyonlarını yorumlamada ilk deneyimini kazanmanı sağlar. Daha sonra Kelt Haçı gibi daha kapsamlı açılımları öğrenebilirsin.',
   'guide.article.beginners.content.conclusion':
-    'Yeni başlayanlar için tarot her şeyden önce merak, sabır ve pratik demektir. Anlamlı okumalar yapmak için 78 kartın hepsini ezbere bilmen gerekmez. Bugün ilk ücretsiz online tarot okumanla başla ve kendi deneyimlerini biriktir. Tarot okumayı öğrenmenin en iyi yolu çok basit: Yapmak!',
+    'Yeni başlayanlar için tarot her şeyden önce merak, sabır ve pratik demektir. Anlamlı açılımlar yapmak için 78 kartın hepsini ezbere bilmen gerekmez. Bugün ilk ücretsiz online tarot açılımınla başla ve kendi deneyimlerini biriktir. Tarot okumayı öğrenmenin en iyi yolu çok basit: Yapmak!',
 
   // FAQ Schema for Beginners Article
   'guide.article.beginners.faq.interpret.q':
@@ -718,7 +718,7 @@ export const tr = {
   'guide.article.beginners.faq.online.q':
     'Online tarot, gerçek kartlar kadar işe yarar mı?',
   'guide.article.beginners.faq.online.a':
-    'Evet, online tarot da aynı ölçüde anlamlı olabilir. Online çektiğin kart da üzerine düşünmen için aynı sembolleri sunar. Avantajı: Elinde bir deste olmadan istediğin zaman, istediğin yerde okuma yapabilirsin.',
+    'Evet, online tarot da aynı ölçüde anlamlı olabilir. Online çektiğin kart da üzerine düşünmen için aynı sembolleri sunar. Avantajı: Elinde bir deste olmadan istediğin zaman, istediğin yerde açılım yapabilirsin.',
 
   // Gallery Page
   'gallery.title': 'Tarot Galerisi',
@@ -753,7 +753,7 @@ export const tr = {
 
   // Reading Page
   'reading.chooseTheme': 'Konunu Seç',
-  'reading.themeSubtitle': 'Hayatının hangi alanında yol gösterici arıyorsun?',
+  'reading.themeSubtitle': 'Hayatının hangi alanında rehberlik arıyorsun?',
   'reading.chooseSubtopic': 'Daha ayrıntılı bir analiz için bir alt konu seç',
   'reading.yourQuestion': 'Sorun',
   'reading.questionSubtitle': 'Sorunu kendi kelimelerinle yaz',
@@ -773,8 +773,8 @@ export const tr = {
   'reading.noProfileSigns': 'Astro Profiline henüz burç kaydetmedin.',
   'reading.createAstroProfile': 'Astro Profil Oluştur',
   'reading.birthdateNote':
-    'Bu bilgi isteğe bağlıdır ve yalnızca okumanı kişiselleştirmek için kullanılır.',
-  'reading.ready': 'Okuman Hazır',
+    'Bu bilgi isteğe bağlıdır ve yalnızca açılımını kişiselleştirmek için kullanılır.',
+  'reading.ready': 'Açılımın Hazır',
   'reading.readySubtitle':
     'Sorunu düşün ve geçmiş, bugün ve gelecek için üç kart çek.',
   'reading.readySubtitle5':
@@ -796,7 +796,7 @@ export const tr = {
 
   // Time Perspective Selection
   'reading.perspective': 'Zaman Perspektifi',
-  'reading.perspectiveSubtitle': 'Okumanın odağını seç',
+  'reading.perspectiveSubtitle': 'Açılımının odağını seç',
   'reading.perspective.current': 'Mevcut Durum',
   'reading.perspective.currentDesc': 'Hayatımda şu an neler oluyor?',
   'reading.perspective.nextWeeks': 'Önümüzdeki Haftalar',
@@ -841,7 +841,7 @@ export const tr = {
     'Premium ile 3 aylık perspektif, somut eylem önerileri ve PDF indirme seçeneği kazanırsın.',
   'reading.premiumTeaser.locked': 'Kilitli',
   'reading.premiumTeaser.lockedReason':
-    'Bu bölüm Premium analizimizin bir parçası. Okuman hakkında daha derin içgörüler için kilidini aç.',
+    'Bu bölüm Premium analizimizin bir parçası. Açılımın hakkında daha derin içgörüler için kilidini aç.',
   'reading.premiumTeaser.cta': "Premium'u Aç",
   'reading.premiumTeaser.feature1': '3 Aylık Perspektif',
   'reading.premiumTeaser.feature2': 'Eylem Önerileri',
@@ -962,7 +962,7 @@ export const tr = {
   'legung.result.decisionMirror.synthesis.intro': [
     // Analitik (1-3)
     'Kartların, bu kararın siyah ya da beyaz olmadığını gösteriyor.',
-    'Okumanın üç bakış açısı çok yönlü bir tablo ortaya koyuyor.',
+    'Açılımın üç bakış açısı çok yönlü bir tablo ortaya koyuyor.',
     'Bu karar, sorunun dışarıdan göründüğünden daha derin katmanlara dokunuyor.',
     // Şiirsel (4-6)
     'Kollara ayrılan bir nehir gibi, birden fazla yolun önünde duruyorsun.',
@@ -970,7 +970,7 @@ export const tr = {
     'Her kararın ardında anlatılmayı bekleyen bir hikâye vardır.',
     // Empatik (7-9)
     'Bu sorunun bir süredir aklını meşgul ettiği hissediliyor.',
-    'Bu okuma, bu kararın senin için ne kadar önemli olduğunu gösteriyor.',
+    'Bu açılım, bu kararın senin için ne kadar önemli olduğunu gösteriyor.',
     'Bu soruyu kalbin sordu – ve kartlar dinledi.',
     // Felsefi (10-12)
     'Her karar, kendinin başka bir haline açılan bir kapıdır.',
@@ -1016,7 +1016,7 @@ export const tr = {
   ],
 
   // Reading Topics - SEO anahtar kelimeler için optimize
-  'reading.topic.love': 'Aşk Tarotu – Kişisel Online Okuma',
+  'reading.topic.love': 'Aşk Tarotu – Kişisel Online Tarot Okuması',
   'reading.topic.career': 'Kariyer Tarotu – Meslek ve Finans',
   'reading.topic.decision': 'Kararlar ve Yaşam Yolu – Online Tarot Açılımı',
   'reading.topic.personal': 'Kişisel Gelişim – Online Tarot Okuması',
@@ -1026,7 +1026,7 @@ export const tr = {
 
   // Reading Subtopics - Love - SEO anahtar kelimeler için optimize
   'reading.subtopic.love.newLove': 'Online Tarot ile Yeni Aşkı Keşfet',
-  'reading.subtopic.love.existing': 'İlişki Okuması – Online Aşk Tarotu',
+  'reading.subtopic.love.existing': 'İlişki Açılımı – Online Aşk Tarotu',
   'reading.subtopic.love.separation':
     'Ayrılık – Online Tarot Yorumu',
   'reading.subtopic.love.trust': 'Güven ve Kıskançlık – Online Tarot Açılımı',
@@ -1130,7 +1130,7 @@ export const tr = {
   // Suit distribution
   'legung.result.suitDistribution.title': 'Element Dağılımı',
   'legung.result.suitDistribution.hint':
-    'Kart dağılımı, bu okumada hangi yaşam alanlarının özellikle ele alındığını gösterir.',
+    'Kart dağılımı, bu açılımda hangi yaşam alanlarının özellikle ele alındığını gösterir.',
 
   // Zodiac Signs
   'zodiac.capricorn': 'Oğlak',
@@ -1822,7 +1822,7 @@ export const tr = {
 
   // Astrological Context Section
   'zodiacContext.title': 'Astrolojik Profilin',
-  'zodiacContext.subtitle': 'Güneş burcunun bu okumayı nasıl etkilediği',
+  'zodiacContext.subtitle': 'Güneş burcunun bu yorumu nasıl etkilediği',
   'zodiacContext.decisionStyle': 'Karar tarzın',
   'zodiacContext.characterLabel': 'Karakter',
   'zodiacContext.topicLabel': 'Konun için',
@@ -2203,7 +2203,7 @@ export const tr = {
   'legung.result.reversed': 'Ters',
   'legung.result.moonSign': 'Ay burcu (sembolik)',
   'legung.result.moonSignTooltip':
-    'Ay burcun, doğum ayına göre sembolik olarak hesaplanır. Düşüncelerine ilham veren bir ipucudur, kesin bir astrolojik yorum değildir.',
+    'Ay burcun, doğum saatin bilinmiyorsa doğum gününün öğle saatine göre hesaplanır. Düşüncelerine ilham veren bir ipucudur, kesin bir astrolojik yorum değildir.',
   'legung.result.moonImpulseTitle': 'Duygusal İlham',
   'legung.result.moonImpulse.aries': [
     "Koç burcundaki Ay'ın bu yoruma cesur bir inisiyatif getiriyor. İçgüdülerine güven ve yeni yollar açmaktan çekinme.",
@@ -2211,7 +2211,7 @@ export const tr = {
     'Ay Koç burcundayken, öncü ruh bu yorumun kalbinde atıyor. İlk adımı tereddütsüz at.',
     "Koç'un ateşli Ay enerjisi sende akıyor. Spontanlığın bugün en büyük gücün.",
     'Koç burcundaki Ay: Duygusal pusulan eyleme işaret ediyor. Kalbinin ilk hissettiği dikkati hak ediyor.',
-    "Koç burcundaki Ay'ın dürtüsel gücü bu yorumda parlıyor. Ortaya çıkan ilk duyguya güven.",
+    "Koç burcundaki Ay'ın atılgan gücü bu yorumda parlıyor. Ortaya çıkan ilk duyguya güven.",
     "Koç'taki Ay'ın bugün sana duygusal kararlılık veriyor. Duygularını cesaretle savun.",
     "Koç burcundaki Ay'ın enerjisi içindeki savaşçıyı harekete geçiriyor. Duygusal olarak önemli olan için savaş.",
     'Ay Koç burcundayken, sabırsızlığı bir rehber olarak hissediyorsun. Bu huzursuzluk değişimin nerede beklediğini gösteriyor.',
@@ -2237,7 +2237,7 @@ export const tr = {
     'Ay Boğa burcundayken, duygusal istikrar arıyorsun. Kanıtlanmış ve kalıcı olana güven.',
     "Boğa burcundaki Ay'ın enerjisi duygusal yaşamına huzur getiriyor. Sabır bugün en güçlü erdemin.",
     'Boğa burcundaki Ay: Duygusal temelin sağlam. Sana güvenlik veren şey üzerine inşa et.',
-    "Boğa burcundaki Ay'ın duyusal gücü zevk ve kalıcılık arıyor. Konfor ihtiyacını onurlandır.",
+    "Boğa burcundaki Ay'ın duyusal gücü zevk ve kalıcılık arıyor. Rahatlık ihtiyacını önemse.",
     "Boğa'daki Ay'ın sabır tavsiye ediyor. Acele etme – doğru şeyler büyümek için zamana ihtiyaç duyar.",
     "Boğa burcundaki Ay'ın enerjisi seni toprağa derinlemesine köklendirir. İstikrardan doğan gücü hisset.",
     'Ay Boğa burcundayken, sabitliğin değerini anlıyorsun. Kanıtlanmış olan sadakatini hak ediyor.',
@@ -2253,7 +2253,7 @@ export const tr = {
     'Boğa Ay\'ının çağdaş enerjisi "yavaş yaşam" felsefesini destekliyor. Hız yerine derinliği seç.',
     "Boğa burcundaki Ay seni pratik çözümlere yönlendiriyor. Somut adımlar hayalleri gerçeğe dönüştürür.",
     "Boğa burcundaki Ay'ın sıcak enerjisi seni sarmalıyor. Güvende olduğunu hisset – evren seni tutuyor.",
-    'Ay Boğa burcundayken, kendine nazik ol. Bedeninin ve ruhunun ihtiyaçlarını onurlandır.',
+    'Ay Boğa burcundayken, kendine nazik ol. Bedeninin ve ruhunun ihtiyaçlarını önemse.',
     "Boğa burcundaki Ay seni şefkatle köklendiriyor. Her nefeste toprağın sevgisini hisset.",
     "Boğa burcundaki Ay'ın enerjisi altında, değerini hatırla. Sen yeterlisin – tam olduğun gibi.",
   ],
@@ -2280,13 +2280,13 @@ export const tr = {
     "İkizler burcundaki Ay seni yaratıcı ifadeye yönlendiriyor. Yaz, konuş, paylaş – sesin önemli.",
     "İkizler burcundaki Ay'ın sıcak enerjisi merakını kucaklıyor. Soru sormak cesaret ister – cesaretini kutla.",
     'Ay İkizler burcundayken, zihnine dinlenme izni ver. Düşüncelerin de molayı hak ediyor.',
-    "İkizler burcundaki Ay seni anlayışla sarıyor. İki tarafı da görmek bir hediye – kendini bunun için takdir et.",
+    "İkizler burcundaki Ay seni anlayışla sarıyor. İki tarafı da görebilmek bir yetenek – kendini bunun için takdir et.",
     "İkizler burcundaki Ay'ın enerjisi altında, iç diyaloğuna şefkat kat. Kendine söylediğin kelimeler önemli.",
   ],
   'legung.result.moonImpulse.cancer': [
     "Yengeç burcundaki Ay'ın bu yorumun duygusal derinliğini artırıyor. İç sesini dinle ve önemli ilişkilerini koru.",
     "Yengeç burcundaki Ay'ın enerjisi kalbini sonuna kadar açıyor. Sezgin bugün güvenilir bir rehber.",
-    'Ay Yengeç burcundayken, duygular derin ve güçlü akıyor. Kırılganlığını güç olarak onurlandır.',
+    'Ay Yengeç burcundayken, duygular derin ve güçlü akıyor. Kırılganlığının da bir güç olduğunu unutma.',
     "Yengeç'in besleyici Ay enerjisi seni sarıyor. Sevdiğin birine nasıl bakıyorsan kendine de öyle bak.",
     'Yengeç burcundaki Ay: Duygusal hafızan uyanık. Geçmiş duygular şimdiki zamanı aydınlatıyor.',
     "Yengeç burcundaki Ay'ın koruyucu gücü güvenlik arıyor. Ruhun için güvenli alanlar yarat.",
@@ -2315,7 +2315,7 @@ export const tr = {
     'Ay Aslan burcundayken, kalbin sıcaklık yayıyor. Cömertlik sana katlanarak geri döner.',
     "Aslan'ın ateşli Ay enerjisi özgüvenini güçlendiriyor. Görülmeyi hak ediyorsun.",
     'Aslan burcundaki Ay: Duygusal ifaden güçlü. Yaratıcılık ve drama doğana ait.',
-    "Aslan burcundaki Ay'ın kraliyet gücü tanınma talep ediyor. Benzersizliğini kutla.",
+    "Aslan burcundaki Ay'ın asil gücü görülmek istiyor. Benzersizliğini kutla.",
     "Aslan'daki Ay'ın sahne ışıklarını seviyor. Duygularını gizleme – muhteşemler.",
     "Aslan burcundaki Ay'ın enerjisi tutku ve sadakat ateşliyor. Tüm kalbinle, çekinmeden sev.",
     'Ay Aslan burcundayken, duygusal olarak cömertsin. Kalbinde çok aşka yer var.',
@@ -2333,7 +2333,7 @@ export const tr = {
     "Aslan burcundaki Ay'ın sıcak enerjisi kalbini aydınlatıyor. Parlamak için izin almana gerek yok – doğuştan hakkın.",
     'Ay Aslan burcundayken, içindeki çocuğun alkışı hak ediyor. Başarılarını kutla – küçük olsalar bile.',
     "Aslan burcundaki Ay seni sevgiyle yüceltiyor. Kendini gösterdiğinde dünya daha güzel bir yer oluyor.",
-    "Aslan burcundaki Ay'ın enerjisi altında, kırılganlığın da kraliyet giysisi. Gerçek olmak cesarettir.",
+    "Aslan burcundaki Ay'ın enerjisi altında kırılganlığın da asaletinin bir parçası. Gerçek olmak cesarettir.",
   ],
   'legung.result.moonImpulse.virgo': [
     "Başak burcundaki Ay'ın bu yoruma analitik bir bakış açısı kazandırıyor. Detaylara dikkat et ve pratik bilgeliğine güven.",
@@ -2372,7 +2372,7 @@ export const tr = {
     "Terazi burcundaki Ay'ın enerjisi anlayış yoluyla bağlantı kuruyor. Empati kapalı kapıları açıyor.",
     'Ay Terazi burcundayken, duygusal denge arıyorsun. Aşırılıklar tüketiyor – orta yol yeniliyor.',
     "Terazi burcundaki Ay'ın çekici hafiflik getiriyor. Diplomatik beceri bugün birçok düğümü çözüyor.",
-    "Terazi burcundaki Ay'ın kozmik zarafeti sende akıyor. Duygularda zarafet senin hediyendir.",
+    "Terazi burcundaki Ay'ın kozmik zarafeti sende akıyor. Duygularda zarafet senin yeteneğin.",
     "Terazi burcundaki Ay'ın etkisi altında, ortaklık aynaya dönüşür. İlişkiler kim olduğunu gösterir.",
     "Terazi burcundaki Ay'ın hava frekansı kozmik dengeyi arıyor. Ruhun terazisinde ağırlıkları ayarla.",
     'Kozmik diplomatın Ay enerjisi sende uyumlanıyor, Terazi. Barış yapma gücün kozmik boyutta.',
@@ -2460,14 +2460,14 @@ export const tr = {
     'Ay Oğlak burcundayken, kariyer vizyonunu yeniden değerlendir. Uzun vadeli düşün – kısa vadeli kazançlar aldatıcı.',
     "Oğlak burcundaki Ay'ın çağdaş enerjisi profesyonel gelişimi destekliyor. Yeni beceriler edinme zamanı.",
     "Oğlak burcundaki Ay seni yapılandırılmış ilerlemeye yönlendiriyor. Adım adım – her adım önemli.",
-    "Oğlak burcundaki Ay'ın sıcak enerjisi başarılarını onurlandırıyor. Ne kadar yol kat ettiğini gör – gurur duy.",
+    "Oğlak burcundaki Ay'ın sıcak enerjisi başarılarını takdir ediyor. Ne kadar yol kat ettiğini gör – gurur duy.",
     'Ay Oğlak burcundayken, kendine karşı yumuşa. Disiplin önemli ama şefkat de gerekli.',
     "Oğlak burcundaki Ay seni sevgiyle destekliyor. Zorlu yolda yalnız değilsin – evren seninle yürüyor.",
     "Oğlak burcundaki Ay'ın enerjisi altında, dinlenmenin de bir başarı olduğunu hatırla. Güçlü olmak her zaman çalışmak değil.",
   ],
   'legung.result.moonImpulse.aquarius': [
     "Kova burcundaki Ay'ın bu yoruma yenilikçi enerji getiriyor. Alışılmadık düşün ve sezgilerini takip et.",
-    "Kova burcundaki Ay'ın enerjisi duygusal yaşamını özgürleştiriyor. Özgünlük bugün en büyük hediyendir.",
+    "Kova burcundaki Ay'ın enerjisi duygusal yaşamını özgürleştiriyor. Özgünlük bugün en büyük gücün.",
     'Ay Kova burcundayken, duygusal sınırları kırıyorsun. Beklenenden farklı hissetmene izin ver.',
     "Kova'nın havadar Ay enerjisi düşünceni elektriklendiriyor. Devrimci fikirler kalpten gelir.",
     'Kova burcundaki Ay: Duygusal özgürlük ihtiyacın meşru. Kendini beklentilerden özgürleştir.',
@@ -2485,9 +2485,9 @@ export const tr = {
     "Kova burcundaki Ay'ın enerjisi yenilikçi yanını harekete geçiriyor. Kalıpların dışında düşün – devrimci fikirler bekliyor.",
     'Ay Kova burcundayken, topluluk bilincin güçleniyor. Birlikte daha güçlüyüz.',
     "Kova burcundaki Ay'ın çağdaş enerjisi sosyal etki yaratmayı destekliyor. Küçük eylemler büyük değişimler başlatır.",
-    "Kova burcundaki Ay seni özgün ifadeye yönlendiriyor. Normal olmak zorunda değilsin – farklılığın hediye.",
+    "Kova burcundaki Ay seni özgün ifadeye yönlendiriyor. Normal olmak zorunda değilsin – farklılığın bir zenginlik.",
     "Kova burcundaki Ay'ın sıcak enerjisi yalnızlığını kucaklıyor. Farklı hissetmek acı verebilir – ama sen tam olduğun gibi mükemmelsin.",
-    'Ay Kova burcundayken, bağlantı ihtiyacını onurlandır. Özgürlük yakınlıkla çelişmez.',
+    'Ay Kova burcundayken, bağ kurma ihtiyacını önemse. Özgürlük yakınlıkla çelişmez.',
     "Kova burcundaki Ay seni anlayışla sarıyor. Dünyayı değiştirme arzun kalbinin büyüklüğünü gösteriyor.",
     "Kova burcundaki Ay'ın enerjisi altında, kendin olma cesaretini kutla. Özgünlük en büyük devrim.",
   ],
@@ -2512,7 +2512,7 @@ export const tr = {
     'Ay Balık burcundayken, empati süper gücüne dönüşüyor. Ama enerjini korumayı da öğren.',
     "Balık burcundaki Ay'ın çağdaş enerjisi farkındalık ve meditasyonu destekliyor. İç sessizliğe alan aç.",
     "Balık burcundaki Ay seni sezgisel kararlara yönlendiriyor. Mantık her zaman cevap değil – kalbini dinle.",
-    "Balık burcundaki Ay'ın sıcak enerjisi hassasiyetini onurlandırıyor. Duyarlılığın bir zayıflık değil, süper güç.",
+    "Balık burcundaki Ay'ın sıcak enerjisi hassasiyetini takdir ediyor. Duyarlılığın bir zayıflık değil, süper güç.",
     'Ay Balık burcundayken, kendine sınırsız şefkat göster. İç okyanusunda yüzmeyi öğren.',
     "Balık burcundaki Ay seni koşulsuz sevgiyle sarıyor. Her canlıyla bağlantın kalbinin büyüklüğünü gösteriyor.",
     "Balık burcundaki Ay'ın enerjisi altında, hayallerinin gücüne inan. Hayal kurmak gerçekliği şekillendirir.",
@@ -2558,7 +2558,7 @@ export const tr = {
     'Sürece güven. Aradığın cevaplar zaten içinde – bu kartlar onları fark etmene yardımcı oluyor.',
     'Her an değişim olasılığını barındırır. Yolunu bilinçli olarak şekillendirme gücüne sahipsin.',
     // Akıcı (4-6)
-    'Yol yürürken oluşur. Bu okuma olası yönleri gösteriyor – seçim senindir.',
+    'Yol yürürken oluşur. Bu açılım olası yönleri gösteriyor – seçim senindir.',
     'Bazen en büyük bilgelik duraklamadadır. Harekete geçmeden önce duyduklarının yerine oturmasına izin ver.',
     'Değişim zamanı geldi. Kendinle uyum içinde ol ve şimdi hangi adımın sana doğru geldiğini hisset.',
     // Düşünceli (7-9)
@@ -2572,17 +2572,17 @@ export const tr = {
     // Çağdaş (13-18)
     'Hayat bir prototip – mükemmellik değil, ilerleme önemli. Bir sonraki denemen seni daha ileriye taşır.',
     'Bazen en iyi strateji durup yeniden değerlendirmektir. Perspektif değişikliği yeni çözümler getirir.',
-    'Kendi hikayeni yazıyorsun. Bu bölüm senin kaleminle şekilleniyor – cesurca yaz.',
+    'Kendi hikâyeni yazıyorsun. Bu bölüm senin kaleminle şekilleniyor – cesurca yaz.',
     'Veriler ve sezgi birlikte çalıştığında en iyi kararlar ortaya çıkar. İkisini de dinle.',
-    'Büyüme konfor alanının dışında başlar. Bu okuma seni yeni bir sınırı keşfetmeye davet ediyor.',
+    'Büyüme konfor alanının dışında başlar. Bu açılım seni yeni bir sınırı keşfetmeye davet ediyor.',
     'Bazen en güçlü hamle, hiçbir şey yapmamaktır. Stratejik sabır da bir eylemdir.',
     // Empatik (19-24)
     'Kendine karşı nazik ol – bu yol kolay değil ve buraya kadar gelmen başlı başına bir başarı.',
     'İçinden geçtiğin her şey seni daha güçlü kılıyor. Dayanıklılığını takdir et.',
     'Mükemmel olmak zorunda değilsin. Olduğun yerde, olduğun haliyle yeterlisin.',
     'Bu kartlar seni yargılamıyor – seni anlıyor. Kendine de aynı anlayışı göster.',
-    'Her adım, küçük de olsa, ilerleme. Yolculuğunun her anını onurlandır.',
-    'Kendi en iyi arkadaşın olmayı öğren. Bu okuma sana öz şefkatin gücünü hatırlatıyor.',
+    'Her adım, küçük de olsa, ilerleme. Yolculuğunun her anının değerini bil.',
+    'Kendi en iyi arkadaşın olmayı öğren. Bu açılım sana öz şefkatin gücünü hatırlatıyor.',
   ],
 
   // Love impulses - 24 variants
@@ -2598,7 +2598,7 @@ export const tr = {
     // Düşünceli (7-9)
     'En derin aşk öz kabulle başlar. Kendinde kabul ettiğini, başkalarında sevebilirsin.',
     'Aşk bir varış noktası değil, paylaşılan bir yolculuktur. Bu yolun her adımının tadını çıkar.',
-    'Savunmasızlıkta aşkın en büyük gücü yatar. Kendine, gerçek benliğini gösterme izni ver.',
+    'Aşkın en büyük gücü kırılganlıkta yatar. Kendine, gerçek benliğini gösterme izni ver.',
     // Mistik (10-12)
     'Birbirini bulan iki ruh kozmik bir çağrıyı takip eder. Kalbin yıldızlara bağlı.',
     'Aşk evrenin en eski dilidir. Kalbinin sana fısıldadığını dinle.',
@@ -2609,12 +2609,12 @@ export const tr = {
     'İletişim her ilişkinin yakıtıdır. Bugün söylenmemiş olanı nazikçe dile getir.',
     'Modern aşk karmaşıktır – ama özünde hâlâ güven ve saygı yatar. Temellere odaklan.',
     'Kendi mutluluğunun sorumlusu sensin. Bunu bir ilişkiye getirdiğinde, birlikte daha parlak olursunuz.',
-    'Duygusal zeka aşkta en değerli beceridir. Dinlemeyi, anlamayı ve yanıt vermeyi pratik et.',
+    'Duygusal zekâ aşkta en değerli beceridir. Dinlemek, anlamak ve karşılık vermek üzerinde çalış.',
     // Empatik (19-24)
     'Kırılmış bir kalp de sevmeyi biliyor. Yaralarının seni sevgiden uzaklaştırmasına izin verme.',
     'Kendine verdiğin aşk, başkalarına verebileceğin aşkın temelidir. İlk olarak kendine dön.',
     'Her ilişki kusurludur – ve tam da bu yüzden güzeldir. Mükemmellik arama, bağlantı ara.',
-    'Aşkta savunmasız olmak cesaret ister. Bu cesareti gösterdiğin için kendini kutla.',
+    'Aşkta kırılganlığını göstermek cesaret ister. Bu cesareti gösterdiğin için kendini kutla.',
     'Bazen en güçlü sevgi eylemi, sadece orada olmaktır. Varlığın yeterlidir.',
     'Kalbindeki aşk tükenmez. Ne kadar verirsen ver, kaynak her zaman akmaya devam eder.',
   ],
@@ -2661,7 +2661,7 @@ export const tr = {
     'Gördüğünden daha fazlasısın. Kartlar sana ruhunun sonsuz olasılıklarını hatırlatıyor.',
     // Akıcı (4-6)
     'Ruhani yol doğrusal değildir – kıvrılır, derinleşir ve tekrar tekrar yeni içgörülere götürür.',
-    'Her an, şimdiye bir davet içerir. Kartlar sana şu anın hediyesini hatırlatıyor.',
+    'Her an, şimdiye bir davet içerir. Kartlar sana şu anın değerini hatırlatıyor.',
     'Meditasyon, tefekkür veya sadece bilinçli nefes – iç kaynağına giden kendi yolunu bul.',
     // Düşünceli (7-9)
     'En derin ruhani gerçekler çoğu zaman en basit olanlardır. Çok uzağa bakma – cevap yakında.',
@@ -2683,22 +2683,22 @@ export const tr = {
     'Kendine nazik ol – ruhani büyüme zaman alır ve her bireyin ritmi farklıdır.',
     'İç sesinle bağlantını kaybettiğini hissedebilirsin. Bu geçici – nefes al ve sabırla bekle.',
     'Ruhani deneyimlerin başkalarından farklı olabilir – bu onları daha az değerli yapmaz.',
-    'Her meditasyon, her dua, her bilinçli nefes bir sevgi eylemidir. Pratiğini onurlandır.',
+    'Her meditasyon, her dua, her bilinçli nefes bir sevgi eylemidir. Bu alışkanlığına değer ver.',
     'Evren seni dinliyor, göremesen bile. Güvendiğin her an, daha derin bir bağlantının kapısını açar.',
   ],
 
   // Zodiac-specific impulses - personalized based on sun sign (12 variants per sign)
   'legung.result.closingImpulse.zodiacTitle': 'Burç İlhamın',
   'legung.result.closingImpulse.zodiac.aries': [
-    'Bir Koç olarak, yeni başlangıçların ateşini içinde taşıyorsun. Bu okuma seni cesaretle ilerlemeye teşvik ediyor – öncü enerjin şimdi gerekli.',
+    'Bir Koç olarak, yeni başlangıçların ateşini içinde taşıyorsun. Bu açılım seni cesaretle ilerlemeye teşvik ediyor – öncü enerjin şimdi gerekli.',
     'Koç, sezgisel gücün bugün özellikle güçlü. İlk içgüdün genellikle doğru yönü gösterir – ona güven.',
     'Dönüştürücü ateşin, sevgili Koç, değişim için hazır. Eski kalıpları yakan şey yeniye yer açar.',
     'Bir Koç olarak, her bağlantıya tutku getiriyorsun. Kartlar kalbinin seni nereye götürmek istediğini gösteriyor.',
     'Koç, yaratıcı ateşin yanıyor. Bu enerjiyi fikirleri eyleme dönüştürmek için kullan.',
     'İlerlemeye devam etsen de, Koç – bazen güç durmakta yatar. Kartlar seni bilinçli bir molaya davet ediyor.',
-    'Doğrudan tarzın, Koç, bir hediye. Seni harekete geçiren şeyi söyle – netlik kapılar açar.',
+    'Dobralığın, Koç, bir armağan. Seni harekete geçiren şeyi söyle – netlik kapılar açar.',
     'İçindeki ateş, Koç, ifade arıyor. Seni heyecanlandıran şeyi takip et – tutkun senin pusulan.',
-    'Koç, savaşçılar bile dinlenmeye ihtiyaç duyar. Bu okuma öz bakımın güç olduğunu hatırlatıyor.',
+    'Koç, savaşçılar bile dinlenmeye ihtiyaç duyar. Bu açılım öz bakımın güç olduğunu hatırlatıyor.',
     'Bakışın, Koç, her zaman ufka yönelik. Kartlar cesur vizyonlarını destekliyor.',
     'Biriktirdiğin deneyimler, Koç, hazinendir. Bu bilgeliğin sonraki adımlarını yönlendirmesine izin ver.',
     'Ateş ve sükunet, eylem ve düşünce – bir Koç olarak, bugün seni güçlendiren dengeyi buluyorsun.',
@@ -2723,8 +2723,8 @@ export const tr = {
     'Boğa, pratik yeteneklerin vizyonları gerçeğe dönüştürür. Bu netliği hedeflerini somutlaştırmak için kullan.',
     'İstikrarı sevsen de, Boğa, büyüme esneklik gerektirir. Kartlar seni yumuşak bir değişime kucak açmaya davet ediyor.',
     'Kararlılığın, Boğa, seni uzağa götürür. Kartlar sabit yolunun değerini doğruluyor.',
-    'Boğa, zevke olan takdirin bir hediye. Emeğinin meyvelerini tatmana izin ver.',
-    'Doğa seni çağırıyor, Boğa. Bu okuma toprakla ve onun ritimleriyle yeniden bağ kurmanı hatırlatıyor.',
+    'Boğa, hayattan zevk almayı bilmen bir armağan. Emeğinin meyvelerinin tadını çıkar.',
+    'Doğa seni çağırıyor, Boğa. Bu açılım toprakla ve onun ritimleriyle yeniden bağ kurmanı hatırlatıyor.',
     'Sadakatin, Boğa, sarsılmaz. Kartlar bu bağlılığın ilişkilerini nasıl zenginleştirdiğini gösteriyor.',
     'Boğa, bilgeliğin deneyimden gelir. Hayatın sana öğrettiği derslere güven.',
     'Tutmak ve bırakmak arasında, Boğa, bugün ihtiyacın olan dengeyi buluyorsun.',
@@ -2735,7 +2735,7 @@ export const tr = {
     'Boğa, sürdürülebilir başarı senin uzmanlık alanın. Sabırla inşa ettiğin kalıcı olur.',
     'Bir Boğa olarak, kaliteyi miktardan ayırt edersin. Bu ayrım bugün seni doğru yöne götürüyor.',
     'Boğa, konfor alanın güvenli liman ama bazen limandan ayrılmak gerekir. Küçük bir macera dene.',
-    'Pratik zekân, Boğa, soyut fikirleri somut sonuçlara dönüştürür. Bu hediyeyi bugün kullan.',
+    'Pratik zekân, Boğa, soyut fikirleri somut sonuçlara dönüştürür. Bu yeteneği bugün kullan.',
     'Boğa, sadakatin derin köklere sahip. Bu bağlılığın seni besleyen ilişkileri güçlendirsin.',
     'Sevgili Boğa, kendine gösterdiğin sabır başkalarına gösterdiğin kadar önemli. Yavaşlamana izin ver.',
     'Boğa, bedeninin bilgeliğini dinle. Fiziksel sinyaller ruhsal mesajlar taşıyor – kendine iyi bak.',
@@ -2745,11 +2745,11 @@ export const tr = {
     'İkizler, çok yönlü zihnin birçok perspektifi kavrar. Bu yeteneği durumunun tüm yönlerini keşfetmek için kullan.',
     'İkizler, merakın süper gücün. Bu kartların mesajlarını keşfederken sana rehberlik etsin.',
     'İletişim yeteneğin, sevgili İkizler, kapılar açar. Kartlar seni kendi gerçeğini ifade etmeye davet ediyor.',
-    'Bir İkizler olarak, fikirleri benzersiz şekillerde bağlarsın. Bu okuma kurabileceğin yeni bağlantıları aydınlatıyor.',
+    'Bir İkizler olarak, fikirleri benzersiz şekillerde bağlarsın. Bu açılım kurabileceğin yeni bağlantıları aydınlatıyor.',
     'İkizler, uyum yeteneğin bir güç. Kartlar esnekliğin sana şimdi nasıl hizmet ettiğini gösteriyor.',
     'Zihnin hızla uçup gitse de, İkizler, bazen hareketsiz kalmak daha fazlasını ortaya çıkarır. Dur ve derinlemesine dinle.',
     'Hazırcevaplığın, İkizler, her durumda sana yardımcı olur. Kartlar zihinsel çevikliğini kutluyor.',
-    'İkizler, kelimeler senin araçların. Bu okuma hayallerini dile getirmeni teşvik ediyor.',
+    'İkizler, kelimeler senin araçların. Bu açılım hayallerini dile getirmeni teşvik ediyor.',
     'Eğlenceli doğan, İkizler, ağır olana hafiflik getirir. Mizahın bugün sana rehberlik etsin.',
     'İkizler, bağlantı ağın seni destekliyor. Kartlar şimdi kimin yardımcı olabileceğini ortaya koyuyor.',
     'Her iki tarafı da görme yeteneğin, İkizler, bilgeliktir. Bu perspektifi dengeli kararlar için kullan.',
@@ -2757,7 +2757,7 @@ export const tr = {
     'İkizler, kozmik habercinin çift doğası evrenin ikiliğini yansıtıyor. Her iki tarafı da kucakla.',
     'Yıldızların elçisi olarak, İkizler, kelimelerin büyü formülleri. Söylediklerin hayat buluyor.',
     'İkizler, mistik rüzgârın bilinçaltı mesajlar taşıyor. Havadaki fısıltıları dinle – cevaplar orada.',
-    'Kozmik tercüman olarak, İkizler, farklı dünyalar arasında köprü kuruyorsun. Bu hediye eşsiz.',
+    'Kozmik tercüman olarak, İkizler, farklı dünyalar arasında köprü kuruyorsun. Bu yetenek eşsiz.',
     'İkizler, bilgi çağında senin elementin hava. Fikirlerin viral oluyor – paylaş ve yay.',
     'Bir İkizler olarak, çok yönlülüğün rekabet avantajın. Birden fazla projeyi yönetme yeteneğini kullan.',
     'İkizler, dikkat dağınıklığı dezavantaj değil – geniş ilgi alanın zenginlik. Onu yönetmeyi öğren.',
@@ -2768,14 +2768,14 @@ export const tr = {
     'Bir İkizler olarak, bağlantı kurma arzun derin bir aidiyet ihtiyacından gelir. Sen aitsin – tam burada.',
   ],
   'legung.result.closingImpulse.zodiac.cancer': [
-    'Yengeç, duygusal derinliğin bir hediye. Sezgine güven – aradığın cevaplara seni götürür.',
+    'Yengeç, duygusal derinliğin bir armağan. Sezgine güven – aradığın cevaplara seni götürür.',
     'Yengeç, koruyucu doğan başkalarını kollar. Kartlar kendine de bakmanı hatırlatıyor.',
     'Ev ile bağlantın, sevgili Yengeç, çapandır. Rahatlığın seni şimdi beslemesine izin ver.',
     'Bir Yengeç olarak, duyguların akışını derinden hissedersin. Kartlar bu iç gelgitleri aydınlatıyor.',
     "Yengeç, Ay'dan gelen sezgin rehberindir. İç bilgeliğinin fısıltılarına güven.",
     'Başkalarına bakarken, Yengeç, senin ihtiyaçların da önemli. Kartlar seni almaya da açık olmaya davet ediyor.',
     'Empatin, Yengeç, derin bağlantılar yaratır. Kartlar şefkatli kalbini kutluyor.',
-    'Yengeç, anılar şimdini şekillendirir. Bu okuma hikayeni onurlandırmana yardımcı olur.',
+    'Yengeç, anılar şimdini şekillendirir. Bu açılım kendi hikâyene sahip çıkmana yardımcı olur.',
     'Duyarlılığın, Yengeç, daha derin gerçekler için bir antendir. Hissettiklerini dinle.',
     'Yengeç, aile – seçilmiş veya kan – seni köklendiriyor. Kartlar desteği nerede bulacağını ortaya koyuyor.',
     'Duygusal bilgeliğin, Yengeç, derinliklerden gelir. Kalbinin bildiğine güven.',
@@ -2787,27 +2787,27 @@ export const tr = {
     'Yengeç, duygusal zekân EQ çağında süper güç. Bu yeteneği bilinçli kullan.',
     'Bir Yengeç olarak, ev ve yuva kavramını yeniden tanımlıyorsun. Güvenli alan her yerde yaratılabilir.',
     'Yengeç, nostalji seni besler ama bugünde yaşamayı da unutma. Şimdinin güzelliklerini yakala.',
-    'Koruyucu doğan, Yengeç, bazen seni savunmasız bırakır. Zırhını indirmek de güçtür.',
-    'Yengeç, iç çocuğunun ihtiyaçlarını onurlandır. Oyun ve neşe yetişkin hayatında da yer hak ediyor.',
+    'Koruyucu doğan, Yengeç, bazen seni korunmasız bırakır. Zırhını indirmek de güçtür.',
+    'Yengeç, içindeki çocuğun ihtiyaçlarını önemse. Oyun ve neşe yetişkin hayatında da yer hak ediyor.',
     'Sevgili Yengeç, başkalarına baktığın kadar kendine de bak. Başkalarına vermek için önce kendi bardağını doldur.',
     'Yengeç, gözyaşların zayıflık değil – ruhun arınma ritüeli. Ağlamak cesarettir.',
     'Bir Yengeç olarak, ait olma arzun doğal. Ama en derin aidiyet kendine ait olmaktan gelir.',
   ],
   'legung.result.closingImpulse.zodiac.leo': [
-    'Aslan, içindeki güneş zorlu zamanlarda bile parlar. Kartlar sana kraliyet gücünü ve haysiyetini hatırlatıyor.',
+    'Aslan, içindeki güneş zorlu zamanlarda bile parlar. Kartlar sana asil gücünü ve onurunu hatırlatıyor.',
     'Aslan, cömertliğin hayatları aydınlatır. Kartlar büyük ruhunu kutluyor.',
     'Yaratıcılığın, sevgili Aslan, sıradanı olağanüstüye dönüştürür. Yoluna ilham vermesine izin ver.',
     'Bir Aslan olarak, kalbinle liderlik edersin. Kartlar ışığının en çok nerede gerekli olduğunu gösteriyor.',
     'Aslan, özgüvenin başarıyı çeker. Kartlar büyük hedefleri gerçeğe dönüştürme gücünü doğruluyor.',
     'Ne kadar parlasan da, Aslan, kırılganlığın da bir gücü var. Tamamen görülmene izin ver.',
-    'Sadakatin, Aslan, bağlılığa ilham verir. Kartlar bağlantılarının derinliğini onurlandırıyor.',
-    'Aslan, neşe doğuştan hakkın. Bu okuma seni mutluluğuna sahip çıkmaya davet ediyor.',
+    'Sadakatin, Aslan, bağlılığa ilham verir. Kartlar bağlantılarının derinliğini takdir ediyor.',
+    'Aslan, neşe doğuştan hakkın. Bu açılım seni mutluluğuna sahip çıkmaya davet ediyor.',
     'Sıcaklığın, Aslan, güvenli alanlar yaratır. Kartlar başkalarını özel hissettirme yeteneğini kutluyor.',
     'Aslan, aradığın takdir içeriden gelir. Kartlar sana doğuştan gelen değerini hatırlatıyor.',
     'Aslan, bilgeliğin kalpten gelir. Aşkın sana ne öğrettiğine güven.',
-    'Gurur ve alçakgönüllülük arasında, Aslan, bugün kraliyet dengeni buluyorsun.',
+    'Gurur ve alçakgönüllülük arasında, Aslan, bugün kendine yakışan dengeyi buluyorsun.',
     'Aslan, kozmik kralın güneş enerjisi evrenin merkezinden akıyor. Işığın yıldızlarla yarışıyor.',
-    'Yıldızların hükümdarı olarak, Aslan, kraliyet mirasın kozmik bir sorumluluk. Kalbinle hükmet.',
+    'Yıldızların hükümdarı olarak, Aslan, asil mirasın kozmik bir sorumluluk. Kalbinle hükmet.',
     'Aslan, mistik güneş enerjin karanlıkta bile parlar. İçsel ateşin sönmez bir meşale.',
     'Kozmik yaratıcı olarak, Aslan, sanatın evrenin ifadesi. Her eyleminle güzellik yarat.',
     'Aslan, kişisel markan benzersiz. Özgün hikâyeni paylaş – dünya ilham arıyor.',
@@ -2816,19 +2816,19 @@ export const tr = {
     'Yaratıcılığın, Aslan, seni ayıran özellik. Bu enerjiyi projelere ve ilişkilere yönlendir.',
     'Aslan, cömertliğin sınır tanımıyor. Ama verirken kendinden de verdiğini hatırla – önce kendini doldur.',
     'Sevgili Aslan, parlamak için izin almana gerek yok. Doğuştan gelen ışığını söndürme.',
-    'Aslan, kırılganlığın da kraliyet giysisi. Mükemmel olmak zorunda değilsin – gerçek olmak yeterli.',
+    'Aslan, kırılganlığın da asaletinin bir parçası. Mükemmel olmak zorunda değilsin – gerçek olmak yeterli.',
     'Bir Aslan olarak, yalnızlık bazen tahtın bedeli. Ama kalbini açtığında dünya seninle parlar.',
   ],
   'legung.result.closingImpulse.zodiac.virgo': [
     'Başak, analitik gözün detayları fark etmene yardımcı olur. Büyük resmi görmeyi de unutma.',
-    'Başak, hizmet etme arzun hayatları iyileştirir. Kartlar bağlılığını onurlandırıyor.',
+    'Başak, hizmet etme arzun hayatları iyileştirir. Kartlar bağlılığını takdir ediyor.',
     'Pratikliğin, sevgili Başak, hayalleri gerçekleştirir. Bu netliği niyetlerini hayata geçirmek için kullan.',
     'Bir Başak olarak, mükemmellik ararsın. Kartlar sana ilerlemenin mükemmellikten daha önemli olduğunu hatırlatıyor.',
     'Başak, şifacı doğan derinden dokunur. Kartlar bakımının nerede gerekli olduğunu ortaya koyuyor.',
     'Her şeyi analiz etsen de, Başak, bazen kalp daha iyi bilir. Duygularına da güven.',
     'Alçakgönüllülüğün, Başak, sessiz bir güç. Kartlar sessiz hizmetini kutluyor.',
-    'Başak, yarattığın düzen huzur getirir. Bu okuma uyum arayışını destekliyor.',
-    'Detaycı gözün, Başak, başkalarının kaçırdığını yakalar. Bu hediyeyi akıllıca kullan.',
+    'Başak, yarattığın düzen huzur getirir. Bu açılım uyum arayışını destekliyor.',
+    'Detaycı gözün, Başak, başkalarının kaçırdığını yakalar. Bu yeteneği akıllıca kullan.',
     'Başak, doğa seni yeniler. Kartlar seni yeşille ve büyüyen her şeyle bağ kurmaya davet ediyor.',
     'Pratik bilgeliğin, Başak, dikkatli gözlemden gelir. Öğrendiklerine güven.',
     'Eleştiri ve kabul arasında, Başak, bugün denge buluyorsun.',
@@ -2848,12 +2848,12 @@ export const tr = {
   'legung.result.closingImpulse.zodiac.libra': [
     'Terazi, uyum arayışın seni dengeye götürür. Kartlar iç ve dış denge bulmanda seni destekliyor.',
     'Terazi, güzelliğe olan aşkın her şeyi yükseltir. Kartlar estetik gözünü kutluyor.',
-    'Diplomasin, sevgili Terazi, köprüler kurar. Bu hediyeyi kırgınlıkları onarmak için kullan.',
+    'Diplomasin, sevgili Terazi, köprüler kurar. Bu yeteneği kırgınlıkları onarmak için kullan.',
     'Bir Terazi olarak, ortaklıklara değer verirsin. Kartlar bağlantılarını nasıl derinleştireceğini ortaya koyuyor.',
     'Terazi, adalet duygun kararlarını yönlendirir. Kartlar eşitlik arayışını destekliyor.',
     'Memnun etmeye çalışsan da, Terazi, senin ihtiyaçların da önemli. Vermek ve almak arasında denge bul.',
-    'Zarafetin, Terazi, sert kenarları yumuşatır. Kartlar uyumlu varlığını onurlandırıyor.',
-    'Terazi, ilişkiler sana kendini öğretir. Bu okuma bu aynaları aydınlatıyor.',
+    'Zarafetin, Terazi, sert kenarları yumuşatır. Kartlar uyum veren yanını öne çıkarıyor.',
+    'Terazi, ilişkiler sana kendini öğretir. Bu açılım bu aynaları aydınlatıyor.',
     'Sanata olan takdirin, Terazi, ruhunu besler. Kartlar seni kendini güzellikle çevrelemeye davet ediyor.',
     'Terazi, kararlar her zaman mükemmel denge gerektirmez. Bazen seçmek zaferdir.',
     'İlişki bilgeliğin, Terazi, dinlemekten gelir. Başkalarının sana ne öğrettiğine güven.',
@@ -2869,20 +2869,20 @@ export const tr = {
     'Terazi, başkalarını memnun etme arzun bazen kendini ihmal etmene yol açar. Bugün "hayır" demek de güzel.',
     'Sevgili Terazi, kendi ihtiyaçların da ağırlık taşır. Terazinde kendine de yer ver.',
     'Terazi, uyum arayışın güzel ama bazen uyumsuzluk da yaratıcıdır. Çatışmadan kaçma – onu dönüştür.',
-    'Bir Terazi olarak, herkesin mutluluğunu sağlamak senin görevin değil. Önce kendi mutluluğunu onurlandır.',
+    'Bir Terazi olarak, herkesin mutluluğunu sağlamak senin görevin değil. Önce kendi mutluluğunu önemse.',
   ],
   'legung.result.closingImpulse.zodiac.scorpio': [
-    'Akrep, dönüştürücü gücün eşsiz. Bu okuma değişimin seni daha derin bir gerçeğe götürdüğü yeri gösteriyor.',
+    'Akrep, dönüştürücü gücün eşsiz. Bu açılım değişimin seni daha derin bir gerçeğe götürdüğü yeri gösteriyor.',
     'Akrep, yoğunluğun yüzeylerin altına nüfuz eder. Kartlar anlayışın için gizli gerçekleri ortaya koyuyor.',
     'Manyetizman, sevgili Akrep, ihtiyacın olanı çeker. Bu güce güven.',
     'Bir Akrep olarak, derinlikleri kucaklarsın. Kartlar karanlıktaki hazineleri aydınlatıyor.',
-    'Akrep, sadakatin sarsılmaz ve gerçek. Kartlar bağlarının derinliğini onurlandırıyor.',
+    'Akrep, sadakatin sarsılmaz ve gerçek. Kartlar bağlarının derinliğini takdir ediyor.',
     'Sırlarını korusan da, Akrep, kırılganlık güç olabilir. Neyi paylaşacağını düşün.',
     'Sezgin, Akrep, yanılsamaları yarıp geçer. Kartlar zaten hissettiklerini doğruluyor.',
-    'Akrep, dönüşüm senin elementindir. Bu okuma dönüşüm sürecini destekliyor.',
+    'Akrep, dönüşüm senin elementindir. Bu açılım dönüşüm sürecini destekliyor.',
     'Tutkun, Akrep, yaptığın her şeyi besler. Kartlar yoğunluğunu kutluyor.',
     'Akrep, kontrol bazen bırakmak demektir. Kartlar seni sürece güvenmeye davet ediyor.',
-    'Yeraltı bilgeliğin, Akrep, gölgelerden gelir. Karanlığın ne öğrettiğini onurlandır.',
+    'Yeraltı bilgeliğin, Akrep, gölgelerden gelir. Karanlığın sana öğrettiklerine değer ver.',
     'Güç ve teslimiyet arasında, Akrep, bugün denge buluyorsun.',
     'Akrep, kozmik simyacının su enerjisi dönüşümün en derin sularında yüzüyor. Ölüm ve yeniden doğuş senin dansın.',
     'Yıldızların dedektifi olarak, Akrep, gizli gerçekleri ortaya çıkarma gücün kozmik boyutta. Perdeyi kaldır.',
@@ -2898,14 +2898,14 @@ export const tr = {
     'Bir Akrep olarak, karanlıkla dans etmeyi bilirsin. Ama ışığa da izin ver – ikisi birlikte bütünü oluşturur.',
   ],
   'legung.result.closingImpulse.zodiac.sagittarius': [
-    'Yay, iyimserliğin ve ileri görüşlülüğün hediyelerdir. Kartlar seni umudunun peşinden gitmeye teşvik ediyor.',
+    'Yay, iyimserliğin ve ileri görüşlülüğün en güzel yanların. Kartlar seni umudunun peşinden gitmeye teşvik ediyor.',
     'Yay, macera ruhun yeni ufuklar arıyor. Kartlar keşfedilecek yeni bölgeler gösteriyor.',
     'Felsefen, sevgili Yay, hayata anlam verir. Kartların vizyonunu genişletmesine izin ver.',
     'Bir Yay olarak, gerçeği yorulmadan ararsın. Kartlar bilgelik yollarını aydınlatıyor.',
     'Yay, mizahın yükleri hafifletir. Kartlar neşe bulma yeteneğini kutluyor.',
     'Uzağa baksan da, Yay, şimdinin hazineleri var. Kartlar seni şimdi ve burada olmaya davet ediyor.',
-    'Cömertliğin, Yay, herkesi zenginleştirir. Kartlar geniş ruhunu onurlandırıyor.',
-    'Yay, yolculuklar – iç veya dış – seni çağırıyor. Bu okuma keşfini destekliyor.',
+    'Cömertliğin, Yay, herkesi zenginleştirir. Kartlar cömert ruhunu takdir ediyor.',
+    'Yay, yolculuklar – iç veya dış – seni çağırıyor. Bu açılım keşfini destekliyor.',
     'İnancın, Yay, fırtınalarda seni ayakta tutar. Kartlar inanman için nedenler sunuyor.',
     'Yay, aradığın özgürlük içeride başlar. Kartlar nasıl özgürleşeceğini ortaya koyuyor.',
     'Felsefi bilgeliğin, Yay, büyük resmi görür. Vizyonuna güven.',
@@ -2925,14 +2925,14 @@ export const tr = {
   ],
   'legung.result.closingImpulse.zodiac.capricorn': [
     'Oğlak, dayanıklılığın seni zirveye götürür. Kartlar onaylıyor: adım adım hedeflerine ulaşırsın.',
-    'Oğlak, disiplinin imparatorluklar kurar. Kartlar bağlılığını onurlandırıyor.',
+    'Oğlak, disiplinin imparatorluklar kurar. Kartlar bağlılığını takdir ediyor.',
     'Hırsın, sevgili Oğlak, dağları hareket ettirir. Kartların yükselişine rehberlik etmesine izin ver.',
     'Bir Oğlak olarak, gelenek ve yapıya değer verirsin. Kartlar bu temellerin sana nasıl hizmet ettiğini gösteriyor.',
     'Oğlak, sorumluluğun güvene ilham verir. Kartlar dürüstlüğünü kutluyor.',
     'Çok çalışsan da, Oğlak, dinlenme zayıflık değil. Kartlar seni yenilenmeye davet ediyor.',
     'Sabrın, Oğlak, büyük ödüller toplar. Kartlar zamanın senden yana olduğunu doğruluyor.',
-    'Oğlak, aradığın başarı yakın. Bu okuma yolun son kısmını aydınlatıyor.',
-    'Pratik bilgeliğin, Oğlak, deneyimden gelir. Kartlar yolculuğunu onurlandırıyor.',
+    'Oğlak, aradığın başarı yakın. Bu açılım yolun son kısmını aydınlatıyor.',
+    'Pratik bilgeliğin, Oğlak, deneyimden gelir. Kartlar yolculuğunu takdir ediyor.',
     'Oğlak, inşa ettiğin miras dayanacak. Kartlar bıraktığın kalıcı etkiyi gösteriyor.',
     'Olgunluğun, Oğlak, sana perspektif verir. Uzun vadeli vizyona güven.',
     'İş ve eğlence arasında, Oğlak, bugün denge buluyorsun.',
@@ -2950,20 +2950,20 @@ export const tr = {
     'Bir Oğlak olarak, kontrolü seviyorsun. Ama hayatın kontrolsüz anlarında da güzellik var – bırak.',
   ],
   'legung.result.closingImpulse.zodiac.aquarius': [
-    'Kova, vizyoner ruhun başkalarından gizli kalan olasılıkları görür. Benzersiz perspektifine saygı göster.',
+    'Kova, vizyoner ruhun başkalarından gizli kalan olasılıkları görür. Kendine özgü bakışına değer ver.',
     'Kova, özgünlüğün kalıpları kırar. Kartlar devrimci düşünceni kutluyor.',
     'İnsan sevgin, sevgili Kova, daha iyi bir dünya hayal eder. Kartların vizyonuna ilham vermesine izin ver.',
     'Bir Kova olarak, özgürlük ve özgünlüğe değer verirsin. Kartlar her ikisine de giden yolları gösteriyor.',
     'Kova, yenilikçi zihnin başkalarının problem gördüğü yerde çözümler görür. Kartlar yaratıcılığını destekliyor.',
     'Bağımsızlığa değer versen de, Kova, bağlantı da önemli. Kartlar seni insanlara yaklaşmaya davet ediyor.',
-    'Eksantrikliğin, Kova, senin imzan. Kartlar seni benzersiz kılan şeyi onurlandırıyor.',
-    'Kova, gelecek seni çağırıyor. Bu okuma gelecek olandaki rolünü aydınlatıyor.',
-    'Mesafeli duruşun, Kova, sana netlik verir. Kartlar objektif perspektifini kutluyor.',
+    'Eksantrikliğin, Kova, senin imzan. Kartlar seni benzersiz kılan yanı öne çıkarıyor.',
+    'Kova, gelecek seni çağırıyor. Bu açılım gelecek olandaki rolünü aydınlatıyor.',
+    'Mesafeli duruşun, Kova, sana netlik verir. Kartlar tarafsız bakışını takdir ediyor.',
     'Kova, topluluk seni güçlendirir. Kartlar sana benzer insanları nerede bulacağını gösteriyor.',
     'Geleceğe yönelik bilgeliğin, Kova, şimdinin ötesini görür. Geleceğe dair bildiklerine güven.',
     'Birey ve kolektif arasında, Kova, bugün denge buluyorsun.',
     'Kova, kozmik devrimcinin hava enerjisi geleceğin portallarını açıyor. Vizyonun zamandan önde gidiyor.',
-    'Yıldızların yenilikçisi olarak, Kova, farklı düşünme gücün kozmik bir hediye. Kalıpları kır.',
+    'Yıldızların yenilikçisi olarak, Kova, farklı düşünme gücün kozmik bir armağan. Kalıpları kır.',
     'Kova, mistik elektriğin kolektif bilinçle rezonansa giriyor. Herkesin rüyasını görüyorsun.',
     'Kozmik aktivist olarak, Kova, dünyayı değiştirme arzun kozmik bir çağrı. Sesini yükselt.',
     'Kova, teknoloji ve insanlık arasında köprü kuruyorsun. Bu denge modern çağın en önemli becerisi.',
@@ -2976,14 +2976,14 @@ export const tr = {
     'Bir Kova olarak, mesafeli durmak bazen bir savunma mekanizması. Bağlanmak korkutucu ama ödüllendirici – dene.',
   ],
   'legung.result.closingImpulse.zodiac.pisces': [
-    'Balık, ruhani duyarlılığın seni derin akıntılara bağlar. Bu okumanın ince mesajlarına güven.',
+    'Balık, ruhani duyarlılığın seni derin akıntılara bağlar. Bu açılımın ince mesajlarına güven.',
     'Balık, şefkatin herkesi kucaklar. Kartlar sonsuz kalbini kutluyor.',
     'Hayal gücün, sevgili Balık, dünyalar dokur. Kartların hayallerine ilham vermesine izin ver.',
     'Bir Balık olarak, duygunun derinliklerinde yüzersin. Kartlar bu suları aydınlatıyor.',
     'Balık, sezgin en güvenilir rehberindir. Kartlar hissettiklerini doğruluyor.',
     'Başkalarının duygularını içine çeksen de, Balık, enerjini korumak hayati. Sevgiyle sınırlar koy.',
-    'Sanatın, Balık, ilahi olana aracılık eder. Kartlar yaratıcı hediyeni onurlandırıyor.',
-    'Balık, rüyalar mesajlar taşır. Bu okuma seni iç dünyanı dinlemeye davet ediyor.',
+    'Sanatın, Balık, ilahi olana aracılık eder. Kartlar yaratıcı yeteneğini öne çıkarıyor.',
+    'Balık, rüyalar mesajlar taşır. Bu açılım seni iç dünyanı dinlemeye davet ediyor.',
     'Maneviyatın, Balık, dünyaları birbirine bağlar. Kartlar sınırları aşan doğanı kutluyor.',
     'Balık, şifa senden akar. Kartlar varlığının nerede iyileştirdiğini ortaya koyuyor.',
     'Mistik bilgeliğin, Balık, perdenin ötesinden gelir. Ruhun fısıldadıklarına güven.',
@@ -2992,71 +2992,71 @@ export const tr = {
     'Yıldızların şifacısı olarak, Balık, şefkatin evrensel bir ilaç. Dokunuşun ruhlara ulaşıyor.',
     'Balık, mistik sezgin perdelerin ardını görüyor. Görünmez dünyaların bilgeliğini taşıyorsun.',
     'Kozmik sanatçı olarak, Balık, yaratıcılığın ilahi kaynaktan akıyor. Sanatın ruhların dili.',
-    'Balık, empati çağında senin süper gücün altın değerinde. Ama enerjini bilinçli yönet.',
+    'Balık, empatin altın değerinde bir süper güç. Ama enerjini bilinçli yönet.',
     'Bir Balık olarak, sınırlar senin en büyük dersin. Hayır demek sevgisizlik değil – öz bakım.',
     'Balık, hayal gücün sınırsız. Bu vizyonu somut projelere dönüştür – rüyalar gerçekleşebilir.',
     'Sezgisel doğan, Balık, iç sesini dinle. Mantığın yetersiz kaldığı yerde sezgi devreye girer.',
-    'Balık, hassasiyetin dünyayı daha güzel yapıyor. Bu hediyeyi korurken kendini de koru.',
+    'Balık, hassasiyetin dünyayı daha güzel yapıyor. Bu inceliği korurken kendini de koru.',
     'Sevgili Balık, gerçeklikten kaçmak yerine onu dönüştür. Rüyaların burada ve şimdi de var.',
     'Balık, herkesin acısını taşımak zorunda değilsin. Şefkatini sınırlarla dengele – kendine de merhamet göster.',
-    'Bir Balık olarak, kaybolmak bazen cazip. Ama bu dünya sana ihtiyaç duyuyor – burada kal, parla.',
+    'Bir Balık olarak hayallerde kaybolmak bazen cazip gelir. Ama bu dünya sana ihtiyaç duyuyor – burada kal, parla.',
   ],
 
   // Card energy-based impulses - selected based on overall reading energy
-  'legung.result.closingImpulse.energyTitle': 'Bu Okumanın Enerjisi',
+  'legung.result.closingImpulse.energyTitle': 'Bu Açılımın Enerjisi',
   'legung.result.closingImpulse.suitTitle': 'Element Mesajı',
   'legung.result.closingImpulse.positive': [
     // Doğrudan (1-3)
-    'Bu okuma güven yayıyor. Kartlar doğru yolda olduğunu gösteriyor – iç pusulana güven.',
-    'Parlak enerjiler seni çevreliyor. Bu rüzgarı cesur adımlar atmak ve vizyonlarını gerçekleştirmek için kullan.',
+    'Bu açılım güven yayıyor. Kartlar doğru yolda olduğunu gösteriyor – iç pusulana güven.',
+    'Parlak enerjiler seni çevreliyor. Bu rüzgârı cesur adımlar atmak ve vizyonlarını gerçekleştirmek için kullan.',
     'Kartlar büyüme ve olasılıklardan bahsediyor. Kapıların açılabileceği bir dönemdesin.',
     // Akıcı (4-6)
-    'Bu okumaya yumuşak bir ışıltı yayılıyor. Kartlar seni kendini hayatın akışına bırakmaya davet ediyor – güzel şeyler sana doğru yol buluyor.',
-    'Denize akan sakin bir nehir gibi, bu okuma uyumlu bir seyir gösteriyor. Her şeyin doğru zamanda olduğuna güven.',
-    'Bu okumanın enerjileri ılık bir bahar esintisi gibi. Onların yumuşaklığı hayallerini örmeye devam etmeni teşvik etsin.',
+    'Bu açılıma yumuşak bir ışıltı yayılıyor. Kartlar seni kendini hayatın akışına bırakmaya davet ediyor – güzel şeyler sana doğru yol buluyor.',
+    'Denize akan sakin bir nehir gibi, bu açılım uyumlu bir seyir gösteriyor. Her şeyin doğru zamanda olduğuna güven.',
+    'Bu açılımın enerjileri ılık bir bahar esintisi gibi. Onların yumuşaklığı hayallerini örmeye devam etmeni teşvik etsin.',
     // Düşünceli (7-9)
-    'Bu kartlar seni durmaya ve hayatındaki olumlu akımları bilinçli olarak algılamaya davet ediyor. Neyi onurlandırmak istersin?',
-    'Bu okumanın sessizliğinde farkına varıyorsun: ihtiyacın olan her şeyi zaten içinde taşıyorsun. Şimdi hangi güçleri açığa çıkarmak istiyorsun?',
+    'Bu kartlar seni durmaya ve hayatındaki olumlu akımları bilinçli olarak algılamaya davet ediyor. Hangisinin değerini daha çok bilmek istersin?',
+    'Bu açılımın sessizliğinde farkına varıyorsun: ihtiyacın olan her şeyi zaten içinde taşıyorsun. Şimdi hangi güçleri açığa çıkarmak istiyorsun?',
     'Bu kartların mesajı, kendi üzerine düşünmen için bir davet: Hayatında çiçeklenmeyi nerede hissediyorsun?',
     // Mistik (10-12)
-    'Yıldızlar senin lehine dizildi. Bu okuma kozmik desteğin imzasını taşıyor – evren sana fısıldıyor.',
+    'Yıldızlar senin lehine dizildi. Bu açılım kozmik desteğin imzasını taşıyor – evren sana fısıldıyor.',
     'Kaderin altın bir ipliği bu kartları örüyor. Görünmez güçler senin için çalışıyor, göremesen bile.',
-    'Kadim bilgelikler bu okuma aracılığıyla konuşuyor: Işıklı enerjilerle çevrelenmiş durumdasın. Evrenin hediyelerine açıl.',
+    'Kadim bilgelikler bu açılım aracılığıyla konuşuyor: Işıklı enerjilerle çevrelenmiş durumdasın. Evrenin armağanlarına açıl.',
     // Çağdaş (13-18)
     'İyi enerji bir tesadüf değil – bilinçli kararlarının sonucu. İvme sürüyor.',
-    'Bu okuma yeşil ışık yakıyor. Planladığın projeleri hayata geçirmek için ideal bir zaman.',
+    'Bu açılım yeşil ışık yakıyor. Planladığın projeleri hayata geçirmek için ideal bir zaman.',
     'Olumlu döngüdesin. Her iyi adım bir sonrakini kolaylaştırıyor – ivmeni koru.',
-    'Veriler senden yana: Bu okuma ilerleme ve büyüme sinyalleri veriyor. Stratejine güven.',
+    'Veriler senden yana: Bu açılım ilerleme ve büyüme sinyalleri veriyor. Stratejine güven.',
     'Başarı hazırlığın fırsatla buluştuğu yerdedir. Bu an tam o an – hazırsın.',
     'Pozitif enerji bulaşıcıdır. Çevrene de bu ışığı yay – birlikte daha parlak olursunuz.',
     // Empatik (19-24)
     'Bu güzel enerjiyi hak ediyorsun. Hayatına çektiğin iyiliklerin tadını çıkar.',
-    'Kendinle gurur duyabilirsin – bu okuma senin iç çalışmanın meyvesidir.',
+    'Kendinle gurur duyabilirsin – bu açılım senin iç çalışmanın meyvesidir.',
     'Olumlu zamanlar da fark edilmeyi hak ediyor. Dur ve şu anın güzelliğini hisset.',
-    'İçindeki ışık dışarıya yansıyor. Bu okuma senin özgün parlaklığının bir yansıması.',
+    'İçindeki ışık dışarıya yansıyor. Bu açılım senin özgün parlaklığının bir yansıması.',
     'Güzel şeyler sana doğru geliyor çünkü sen de güzellik yayıyorsun. Bu döngüyü kutla.',
-    'Bu okuma seni kucaklıyor. Evren sana güvende olduğunu söylüyor – ve öylesin.',
+    'Bu açılım seni kucaklıyor. Evren sana güvende olduğunu söylüyor – ve öylesin.',
   ],
   'legung.result.closingImpulse.challenging': [
     // Doğrudan (1-3)
-    'Bu okuma seni dönüşüme davet ediyor. Zorluklar genellikle kılık değiştirmiş öğretmenlerdir – nerede büyüyebileceğini gösterirler.',
+    'Bu açılım seni dönüşüme davet ediyor. Zorluklar genellikle kılık değiştirmiş öğretmenlerdir – nerede büyüyebileceğini gösterirler.',
     'Kartlar bir sınav zamanına işaret ediyor. Ama her karanlık, içinde ışığın tohumunu taşır. Dayanıklı ol.',
     'Değişim havada. Şimdi zor görünen şey, daha güçlü bir şeyin temeli olabilir. Sürece güven.',
     // Akıcı (4-6)
     'Kozasından çıkan kelebek gibi, bir dönüşüm aşamasından geçiyorsun. Görünen sıkışıklık, açılma potansiyelini barındırıyor.',
-    'Bu okuma, şafaktan önceki ana benziyor – hâlâ karanlık, ama ışık zaten yolda. Umuduna nazikçe tutun.',
+    'Bu açılım, şafaktan önceki ana benziyor – hâlâ karanlık, ama ışık zaten yolda. Umuduna nazikçe tutun.',
     'Kartlar sisin içinden bir yolculuk anlatıyor. Yol net olmasa bile, her adım seni hedefine yaklaştırıyor.',
     // Düşünceli (7-9)
     'Bu kartlar seni daha derine bakmaya davet ediyor: Mevcut zorluğun içinde hangi gizli bilgelik yatıyor? Bu an sana ne öğretiyor?',
-    'Düşüncenin sessizliğinde farkına varıyorsun: zor zamanlar da içlerinde hediyeler taşır. Şu anda hangi iç gücü keşfediyorsun?',
-    'Bu okumanın mesajı, içine dönüp düşünmen için bir davet: Zorluğun ortasında iç huzurunu nerede buluyorsun?',
+    'Düşüncenin sessizliğinde farkına varıyorsun: zor zamanların da öğrettiği şeyler vardır. Şu anda hangi iç gücü keşfediyorsun?',
+    'Bu açılımın mesajı, içine dönüp düşünmen için bir davet: Zorluğun ortasında iç huzurunu nerede buluyorsun?',
     // Mistik (10-12)
     'Kozmik gelgitler seni zorluyor, ama aynı zamanda içindeki elması şekillendiriyorlar. Görünmez sınavlar seni daha büyük bir şeye hazırlıyor.',
-    'Bu okumanın gölgelerinde kadim bilgelik gizli. Hayatın gizemleri genellikle karanlıktan sonra ortaya çıkar.',
+    'Bu açılımın gölgelerinde kadim bilgelik gizli. Hayatın gizemleri genellikle karanlıktan sonra ortaya çıkar.',
     'Kader iplikleri yeniden örülüyor. Şimdi engel gibi görünen şey, henüz açığa çıkmamış daha büyük kozmik planın bir parçası.',
     // Çağdaş (13-18)
     'Zorluklar büyüme fırsatlarıdır. Bu dönemden çıkardığın dersler gelecekteki başarının temeli olacak.',
-    'Her kriz bir dönüm noktası potansiyeli taşır. Durumu yeniden çerçevele ve yeni perspektifler bul.',
+    'Her kriz bir dönüm noktası potansiyeli taşır. Duruma yeniden bak ve yeni bakış açıları bul.',
     'Rahatsızlık genellikle büyümenin habercisidir. Konfor alanının sınırlarını zorluyor olman iyi bir işaret.',
     'Başarısızlık son değil, geri bildirimdir. Verileri topla, stratejini ayarla ve devam et.',
     'Zor zamanlar dayanıklılığını test ediyor – ve güçlendiriyor. Bu süreçten daha güçlü çıkacaksın.',
@@ -3074,31 +3074,31 @@ export const tr = {
   'legung.result.closingImpulse.suitEnergyTitle': 'Element Enerjisi',
   'legung.result.closingImpulse.suitEnergy.cups': [
     // Doğrudan (1-3)
-    'Kupalar okumana hâkim – duygusal derinlik zamanı. Kalbini dinle ve senin için önemli olan ilişkileri besle.',
+    'Kupalar açılımına hâkim – duygusal derinlik zamanı. Kalbini dinle ve senin için önemli olan ilişkileri besle.',
     'Duygusal akıntılar bu kartları şekillendiriyor. Kupalar seni duygularını rehber edinmeye davet ediyor.',
-    'Su bu okumadan akıyor. Sezgi, sevgi ve duygusal iyileşme ön planda.',
+    'Bu açılımda su elementi akıyor. Sezgi, sevgi ve duygusal iyileşme ön planda.',
     // Akıcı (4-6)
-    'Nazik bir dere gibi, Kupalar okumandan akıyor, duyguları ve sezgiyi yüzeye taşıyor. Bu akıntının seni yönlendirmesine izin ver.',
+    'Kupalar açılımının içinden nazik bir dere gibi akıyor, duyguları ve sezgiyi yüzeye taşıyor. Bu akıntının seni yönlendirmesine izin ver.',
     'Kupaların su enerjisi bugün seni sarıyor. Duygularının derinliklerinde, aklın kavrayamayacağı cevaplar bulacaksın.',
     'Duygular hissedilmek istiyor – Kupalar, duygusal gerçeğin her zaman yolunu bulduğunu hatırlatıyor.',
     // Yansıtıcı (7-9)
     'Duyguların bugün sana ne söylüyor? Kupalar seni kalbinin manzarasını sessizce seyretmeye davet ediyor.',
     'Kupaların baskınlığı, çözülmemiş kalp meselelerine işaret ediyor. Duygularının aynasına bakmak için zaman ayır.',
-    'Su yansıtır – bu okumada hangi duygusal örüntüler görünüyor? Kupalar iç gözlem istiyor.',
+    'Su yansıtır – bu açılımda hangi duygusal örüntüler görünüyor? Kupalar iç gözlem istiyor.',
     // Mistik (10-12)
     'Kupalar ruhuna bir portal açıyor. Duygusal okyanusun derinliklerinde, kelimelerden daha eski bilgelik bekliyor.',
     'Gümüş ay ışınları Kupaların sularında dans ediyor. Bugün sezgin, kozmik kaynağa doğrudan bir kanal.',
     'Kupalar, zaman ve mekan boyunca ruh sözleşmeleri ve kalp bağlantıları hakkında fısıldıyor. Daha büyük bir duygusal ağın parçasısın.',
     // Çağdaş (13-18)
-    'Duygusal zeka bu okumanın anahtarı. Kupalar, hislerini anlamayı ve yönetmeyi öğrenmeni teşvik ediyor.',
+    'Duygusal zekâ bu açılımın anahtarı. Kupalar, hislerini anlamayı ve yönetmeyi öğrenmeni teşvik ediyor.',
     'İlişki dinamikleri ön planda. Kupalar seni iletişim ve empati becerilerini güçlendirmeye davet ediyor.',
     'Su gibi esnek ol – şekil değiştir ama özünü koru. Kupalar uyum yeteneğini vurguluyor.',
-    'Duygusal sağlık fiziksel sağlık kadar önemlidir. Kupalar, iç dünyana yatırım yapmayı hatırlatıyor.',
+    'Duygusal sağlık fiziksel sağlık kadar önemlidir. Kupalar, iç dünyana özen göstermeni hatırlatıyor.',
     'Modern yaşamda duygusal farkındalık süper güçtür. Kupalar, bu gücü geliştirmeni destekliyor.',
     'Bağlantı çağında gerçek bağlantı nadir ve değerlidir. Kupalar, derin ilişkilere öncelik vermeni söylüyor.',
     // Empatik (19-24)
-    'Duygularınla barış içinde olman güçlü bir hediye. Kupalar, bu duygusal zenginliği kutluyor.',
-    'Kalbinin kırılganlığı aynı zamanda gücüdür. Kupalar seni hissetme yeteneğini onurlandırmaya davet ediyor.',
+    'Duygularınla barışık olman büyük bir güç. Kupalar, bu duygusal zenginliği kutluyor.',
+    'Kalbinin kırılganlığı aynı zamanda gücüdür. Kupalar seni hissetme yeteneğine değer vermeye davet ediyor.',
     'Duyguların seni yanıltmıyor – sana yol gösteriyor. Kupalar, iç bilgeliğine güvenmeni teşvik ediyor.',
     'Sevmek cesaret ister ve sen bu cesareti gösteriyorsun. Kupalar, duygusal cömertliğini kutluyor.',
     'Her gözyaşı, her gülümseme, her kalp atışı değerli. Kupalar, duygusal deneyimlerinin tamamını kucaklıyor.',
@@ -3106,12 +3106,12 @@ export const tr = {
   ],
   'legung.result.closingImpulse.suitEnergy.wands': [
     // Doğrudan (1-3)
-    'Asalar okumanı ateşliyor – harekete geçme ve tutku zamanı. İç ateşinin yanmasına izin ver ve bir sonraki adımı at.',
+    'Asalar açılımını ateşliyor – harekete geçme ve tutku zamanı. İç ateşinin yanmasına izin ver ve bir sonraki adımı at.',
     'Ateşli enerji bu kartlardan geçiyor. Asalar, vizyonlarını coşkuyla takip etmeni teşvik ediyor.',
-    'Yaratıcılık alevleri bu okumada dans ediyor. Şimdi cesur girişimler ve tutkulu projeler zamanı.',
+    'Bu açılımda yaratıcılığın alevleri dans ediyor. Şimdi cesur girişimler ve tutkulu projeler zamanı.',
     // Akıcı (4-6)
     'Ateşe dönüşen kıvılcımlar gibi, Asalar dönüştürücü güçlerini ortaya koyuyor. Tutkun ifade bulmak istiyor.',
-    'Asaların sıcaklığı bu okumayı dolduruyor. Hareket ve yaratımda gerçek çağrını buluyorsun.',
+    'Asaların sıcaklığı bu açılımı dolduruyor. Hareket ve yaratımda gerçek çağrını buluyorsun.',
     'Yaratıcı ateş içinde yanıyor – Asalar şimdi tereddüt zamanı olmadığını, cesurca ilerleme zamanı olduğunu gösteriyor.',
     // Yansıtıcı (7-9)
     'Gerçekten ne için yanıyorsun? Asaların baskınlığı, en derin motivasyonunu ve seni gerçekten harekete geçiren şeyi soruyor.',
@@ -3119,7 +3119,7 @@ export const tr = {
     'Başarısız olamayacağını bilseydin ne yapardın? Asalar cesaretinin ateşini soruyor.',
     // Mistik (10-12)
     'Asalar, yaratılışın ateşini taşıyor. Sen, dünyaları ateşlemeye hazır ilahi ateşin bir kıvılcımısın.',
-    'Anka enerjisi bu okumadan akıyor. Eskinin küllerinden daha parlak bir şey yükseliyor – sen alev taşıyıcısın.',
+    'Bu açılımda Anka kuşunun enerjisi var. Eskinin küllerinden daha parlak bir şey yükseliyor – sen alev taşıyıcısın.',
     'Asalar seni ilham ateşinin kadim kaynağına bağlıyor. Tüm çağların şamanları ve kâhinleri bu alevler aracılığıyla konuşuyor.',
     // Çağdaş (13-18)
     'Enerji ve motivasyon dorukta. Asalar, bu ivmeyi somut projelere yönlendirmeni teşvik ediyor.',
@@ -3129,29 +3129,29 @@ export const tr = {
     'Girişimci ruhun uyanık. Asalar, risk almaktan korkmamayı ve fırsatları değerlendirmeyi hatırlatıyor.',
     'Tutkun en büyük rekabet avantajın. Asalar, seni ateşleyen şeyi takip etmeni destekliyor.',
     // Empatik (19-24)
-    'İçindeki ateş değerli ve güçlü. Asalar seni tutkunu onurlandırmaya ve beslemeye davet ediyor.',
+    'İçindeki ateş değerli ve güçlü. Asalar seni tutkuna değer vermeye ve onu beslemeye davet ediyor.',
     'Enerji dalgalanmaları normaldir – Asalar, yorgun hissetsen bile ateşinin sönmediğini hatırlatıyor.',
     'Tutkulu olmak bazen yorucu olabilir. Asalar, kendine iyi bakarak ateşini canlı tutmayı öğrenmeni söylüyor.',
-    'Yaratıcılığın bir hediye. Asalar, bu hediyeyi dünyayla paylaşma cesaretini kutluyor.',
+    'Yaratıcılığın bir armağan. Asalar, onu dünyayla paylaşma cesaretini kutluyor.',
     'Her kıvılcım bir ateşin başlangıcı olabilir. Asalar seni küçük başlangıçların gücüne inanmaya davet ediyor.',
     'Tutkun seni benzersiz yapıyor. Asalar seni özgün ateşini korumaya ve paylaşmaya teşvik ediyor.',
   ],
   'legung.result.closingImpulse.suitEnergy.swords': [
     // Doğrudan (1-3)
-    'Kılıçlar okumanı keskinleştiriyor – netlik ve gerçek zamanı. Karar verirken aklını kullan.',
+    'Kılıçlar açılımını keskinleştiriyor – netlik ve gerçek zamanı. Karar verirken aklını kullan.',
     'Zihinsel netlik bu kartları şekillendiriyor. Kılıçlar seni kendinle dürüst olmaya çağırıyor.',
-    'Akıl rüzgarı bu okumadan esiyor. İletişim, analiz ve net düşünceler yolu gösteriyor.',
+    'Bu açılımda aklın rüzgârı esiyor. İletişim, analiz ve net düşünceler yolu gösteriyor.',
     // Akıcı (4-6)
-    'Arındırıcı bir rüzgar gibi, Kılıçlar düşüncelerini süpürüyor. Artık sana hizmet etmeyeni bırak.',
+    'Arındırıcı bir rüzgâr gibi, Kılıçlar düşüncelerini süpürüyor. Artık sana hizmet etmeyeni bırak.',
     'Kılıçların keskinliği netlik getiriyor. Bazen gerçeği görmek için yanılsama sisi yarılmalı.',
     'Düşünceler gerçekliği şekillendiriyor – Kılıçlar aklının ve sözlerinin gücünü hatırlatıyor.',
     // Yansıtıcı (7-9)
     'Hangi inançlar seni esir alıyor? Kılıçların baskınlığı, incelemeyi hak eden zihinsel kalıpları soruyor.',
-    'Akıl harika bir hizmetkar ama tehlikeli bir efendidir. Kılıçlar seni düşünce dünyanı gözden geçirmeye davet ediyor.',
+    'Akıl harika bir hizmetkâr ama tehlikeli bir efendidir. Kılıçlar seni düşünce dünyanı gözden geçirmeye davet ediyor.',
     'Düşünmek ve hissetmek arasında – dengeyi nerede buluyorsun? Kılıçlar aklınla kalbinin nasıl bir araya geldiğini soruyor.',
     // Mistik (10-12)
     'Kılıçlar dünyalar arasındaki perdeleri kesiyor. Kristal netlikte kozmik gerçek kendini gösteriyor.',
-    'Bizzat Athena bu okumada kılıcı yönlendiriyor. Bilgelik ve stratejik düşünce ilahi rehberlikle birleşiyor.',
+    'Bizzat Athena bu açılımda kılıcı yönlendiriyor. Bilgelik ve stratejik düşünce ilahi rehberlikle birleşiyor.',
     'Kılıçlar kozmik aklın antenleri. Sıradan düşüncenin ötesinde bekleyen mesajları al.',
     // Çağdaş (13-18)
     'Zihinsel netlik en değerli kaynağındır. Kılıçlar, düşüncelerini düzenlemeni ve önceliklendirmeni söylüyor.',
@@ -3170,9 +3170,9 @@ export const tr = {
   ],
   'legung.result.closingImpulse.suitEnergy.pentacles': [
     // Doğrudan (1-3)
-    'Tılsımlar okumanı topraklıyor – pratik adımlar zamanı. Sağlam temeller üzerine inşa et ve kalıcı olanı besle.',
+    'Tılsımlar açılımını topraklıyor – pratik adımlar zamanı. Sağlam temeller üzerine inşa et ve kalıcı olanı besle.',
     'Maddi istikrar bu kartları şekillendiriyor. Tılsımlar, sabır ve istikrarlı çalışmanın değerini hatırlatıyor.',
-    'Toprak bu okumayı besliyor. Fiziksel refah, finansal güvenlik ve istikrarlı büyüme senin temaların.',
+    'Toprak bu açılımı besliyor. Fiziksel refah, finansal güvenlik ve istikrarlı büyüme senin temaların.',
     // Akıcı (4-6)
     'Verimli toprakta tohumlar gibi, Tılsımlar sessizce ve istikrarlı büyüyor. Büyüme sürecine güven.',
     'Tılsımlar seni toprağın besleyici gücüne bağlıyor. Yavaşlıkta güç, süreklilikte sihir var.',
@@ -3183,7 +3183,7 @@ export const tr = {
     'Toprak seni taşıyor – peki sen ona ne veriyorsun? Tılsımlar alma ve verme arasındaki dengeyi soruyor.',
     // Mistik (10-12)
     'Tılsımlar toprağın kristalleşmiş ışığı. İçlerinde binlerce yılın bilgeliği, dağların sabrı yatıyor.',
-    'Bizzat Gaia bu okuma aracılığıyla konuşuyor. Tılsımlar seni gezegenin ve üzerindeki tüm varlıkların kalp atışına bağlıyor.',
+    'Bizzat Gaia bu açılım aracılığıyla konuşuyor. Tılsımlar seni gezegenin ve üzerindeki tüm varlıkların kalp atışına bağlıyor.',
     'Tılsımlar elementel toprak gücüne açılan portallar. Taşın sessizliğinde ve büyümenin sabrında ebedi gerçeği buluyorsun.',
     // Çağdaş (13-18)
     'Finansal sağlık genel refahın temelidir. Tılsımlar, bilinçli ve stratejik kaynak yönetimini teşvik ediyor.',
@@ -3196,7 +3196,7 @@ export const tr = {
     'Sıkı çalışman fark ediliyor – evren tarafından bile. Tılsımlar, çabalarını takdir etmeni ve kutlamanı söylüyor.',
     'Sabırlı olmak kolay değil. Tılsımlar, beklerken de kendine nazik olmanı hatırlatıyor.',
     'Maddi kaygılar stres yaratabilir. Tılsımlar, endişelerini bırakmanı ve güvenmeni teşvik ediyor.',
-    'Her küçük adım önemlidir. Tılsımlar, ilerlemenin her biçimini – ne kadar küçük olursa olsun – onurlandırıyor.',
+    'Her küçük adım önemlidir. Tılsımlar, ilerlemenin her biçimini – ne kadar küçük olursa olsun – takdir ediyor.',
     'Toprak gibi ol – sabırlı, besleyici ve güçlü. Tılsımlar, doğal ritmini kabul etmeni söylüyor.',
     'Bolluk sadece maddi değildir. Tılsımlar seni hayatındaki tüm zenginlikleri görmeye davet ediyor.',
   ],
@@ -3206,12 +3206,12 @@ export const tr = {
   // Moon Signs Page
   'moonSignsPage.title': '12 Ay Burcu',
   'moonSignsPage.description':
-    '12 Ay burcunun duygusal özelliklerini ve tarot okuman için ne anlama geldiklerini keşfet.',
+    '12 Ay burcunun duygusal özelliklerini ve tarot açılımın için ne anlama geldiklerini keşfet.',
   'moonSignsPage.subtitle':
     'Ay burcu duygusal özünü temsil eder – nasıl hissettiğini, nasıl tepki verdiğini ve ilişkilerde nasıl davrandığını.',
   'moonSignsPage.symbolicNote': 'Sembolik hesaplama',
   'moonSignsPage.symbolicTooltip':
-    'Bu platformda Ay burcu, doğum ayına göre sembolik olarak hesaplanır. İlham veren bir ipucudur, kesin bir astrolojik yorum değildir.',
+    'Tarot açılımında Ay burcun, doğum saatin bilinmiyorsa doğum gününün öğle saatine göre hesaplanır. İlham veren bir ipucudur, kesin bir astrolojik yorum değildir.',
   'moonSignsPage.introTitle': 'Ay Burcu Nedir?',
   'moonSignsPage.introText':
     'Güneş burcun dış benliğini ve bilinçli kimliğini temsil ederken, Ay burcu iç dünyanı ortaya koyar – duygularını, içgüdülerini ve bilinçaltı tepkilerini.',
@@ -3269,17 +3269,17 @@ export const tr = {
   'moonSignsPage.sign.pisces.emotional':
     "Ay burcu Balık olanlar son derece hassas ve empatiktir. Kendi duyguları ile başkalarının duyguları arasındaki sınırlar bulanıklaşabilir.",
   'moonSignsPage.sign.pisces.keywords': 'Empatik, Sezgisel, Yaratıcı, Şefkatli',
-  'moonSignsPage.ctaTitle': 'Okumanda Ay Burcunu Keşfet',
+  'moonSignsPage.ctaTitle': 'Ay Burcunu Tarot Açılımında Keşfet',
   'moonSignsPage.ctaText':
-    'Kişiselleştirilmiş bir tarot okuması başlat ve Ay burcuna özel duygusal ilhamını al.',
-  'moonSignsPage.ctaButton': 'Okumaya Başla',
+    'Sana özel bir tarot açılımı başlat ve Ay burcuna özel duygusal ilhamını al.',
+  'moonSignsPage.ctaButton': 'Açılımı Başlat',
 
   // Auth
   'auth.login': 'Giriş Yap',
   'auth.register': 'Kayıt Ol',
   'auth.logout': 'Çıkış Yap',
   'auth.loginSubtitle': 'Tekrar hoş geldin! Devam etmek için giriş yap.',
-  'auth.registerSubtitle': 'Okumalarını kaydetmek için bir hesap oluştur.',
+  'auth.registerSubtitle': 'Açılımlarını kaydetmek için bir hesap oluştur.',
   'auth.email': 'E-posta',
   'auth.emailPlaceholder': 'ornek@eposta.com',
   'auth.password': 'Şifre',
@@ -3388,11 +3388,11 @@ export const tr = {
   'admin.users.noResults': 'Kullanıcı bulunamadı.',
   'admin.users.makeAdmin': 'Admin Yap',
   'admin.users.removeAdmin': 'Admin Kaldır',
-  'admin.users.promoteTitle': 'Admin olarak terfi et?',
+  'admin.users.promoteTitle': 'Kullanıcı yönetici yapılsın mı?',
   'admin.users.promoteDescription': 'Bu kullanıcı tam yönetici hakları alacak:',
   'admin.users.demoteTitle': 'Admin hakları kaldırılsın mı?',
   'admin.users.demoteDescription': 'Yönetici hakları kaldırılacak:',
-  'admin.users.promoted': 'Kullanıcı yönetici olarak terfi ettirildi.',
+  'admin.users.promoted': 'Kullanıcı artık yönetici.',
   'admin.users.demoted': 'Yönetici hakları kaldırıldı.',
   'admin.users.fetchError': 'Kullanıcılar yüklenemedi.',
   'admin.users.roleError': 'Rol değiştirilemedi.',
@@ -3451,18 +3451,18 @@ export const tr = {
   'admin.stats.totalRevenue': 'Toplam Gelir',
   'admin.stats.monthlySubscriptions': 'Aylık Abonelikler',
   'admin.stats.yearlySubscriptions': 'Yıllık Abonelikler',
-  'admin.stats.readingsToday': 'Bugünkü Okumalar',
-  'admin.stats.readingsMonth': 'Aylık Okumalar',
-  'admin.stats.readingsYear': 'Yıllık Okumalar',
-  'admin.stats.freeReadings': 'Ücretsiz Okumalar',
-  'admin.stats.paidReadings': 'Ücretli Okumalar',
+  'admin.stats.readingsToday': 'Bugünkü Açılımlar',
+  'admin.stats.readingsMonth': 'Aylık Açılımlar',
+  'admin.stats.readingsYear': 'Yıllık Açılımlar',
+  'admin.stats.freeReadings': 'Ücretsiz Açılımlar',
+  'admin.stats.paidReadings': 'Ücretli Açılımlar',
   'admin.stats.singleCardReadings': 'İlk Kart',
   'admin.dashboard.revenueChart': 'Gelir Trendi (12 Ay)',
   'admin.dashboard.additional': 'Ek İstatistikler',
 
   'admin.users.subscription': 'Abonelik',
   'admin.users.totalSpent': 'Toplam Harcama',
-  'admin.users.readingsCount': 'Okumalar',
+  'admin.users.readingsCount': 'Açılımlar',
   'admin.users.status': 'Durum',
   'admin.users.monthly': 'Aylık',
   'admin.users.yearly': 'Yıllık',
@@ -3516,7 +3516,7 @@ export const tr = {
   'pdf.download': 'PDF olarak kaydet',
   'pdf.generating': 'PDF oluşturuluyor...',
   'pdf.success': 'PDF indirildi',
-  'pdf.successDesc': 'Okuman PDF olarak kaydedildi.',
+  'pdf.successDesc': 'Açılımın PDF olarak kaydedildi.',
   'pdf.error': 'PDF Hatası',
   'pdf.errorDesc': 'PDF oluşturulamadı.',
   'pdf.footer': '4mytarot.com ile oluşturuldu',
@@ -3569,7 +3569,7 @@ export const tr = {
   'checkout.successDescription':
     'Satın aldığın için teşekkürler. Artık tüm Premium özelliklere erişebilirsin.',
   'checkout.yourPlan': 'Planın',
-  'checkout.startReading': 'Okumaya Başla',
+  'checkout.startReading': 'Açılımı Başlat',
   'checkout.viewProfile': 'Profili Görüntüle',
   'checkout.errorTitle': 'Bir şeyler yanlış gitti',
   'checkout.errorDescription':
@@ -3619,7 +3619,7 @@ export const tr = {
   'dashboard.title': 'Hesabım',
   'dashboard.overview': 'Genel Bakış',
   'dashboard.payments': 'Ödemeler',
-  'dashboard.readings': 'Okumalarım',
+  'dashboard.readings': 'Açılımlarım',
   'dashboard.settings': 'Ayarlar',
   'dashboard.subscription': 'Aboneliğim',
   'dashboard.yearlyPlan': 'Yıllık Plan',
@@ -3641,9 +3641,9 @@ export const tr = {
   'dashboard.noSubscription': 'Aktif abonelik yok',
   'dashboard.unusedPurchases': 'Kullanılmayan Satın Almalar',
   'dashboard.upgradeNow': 'Şimdi Yükselt',
-  'dashboard.savedReadingsCount': 'Kayıtlı Okumalar',
+  'dashboard.savedReadingsCount': 'Kayıtlı Açılımlar',
   'dashboard.paymentsCount': 'Ödemeler',
-  'dashboard.unusedCredits': 'Mevcut Krediler',
+  'dashboard.unusedCredits': 'Kalan Açılım Hakları',
   'dashboard.paymentHistory': 'Ödeme Geçmişi',
   'dashboard.paymentHistoryDescription':
     'Tüm satın almalarının ve aboneliklerinin özeti',
@@ -3654,11 +3654,11 @@ export const tr = {
   'dashboard.status': 'Durum',
   'dashboard.completed': 'Tamamlandı',
   'dashboard.usedOn': 'Kullanıldı',
-  'dashboard.recentReadings': 'Son 12 Okuma',
-  'dashboard.recentReadingsDescription': 'En son kaydettiğin tarot okumaları',
+  'dashboard.recentReadings': 'Son 12 Açılım',
+  'dashboard.recentReadingsDescription': 'En son kaydettiğin tarot açılımları',
   'dashboard.viewAllReadings': 'Tümünü Gör',
-  'dashboard.noReadings': 'Kayıtlı okuma yok',
-  'dashboard.startReading': 'Okuma Başlat',
+  'dashboard.noReadings': 'Kayıtlı açılım yok',
+  'dashboard.startReading': 'Açılımı Başlat',
   'dashboard.settingsDescription': 'Profil ve hesap ayarlarını yönet',
   'dashboard.dangerZone': 'Tehlikeli Bölge',
   'dashboard.logoutDescription': 'Hesabından çıkış yap',
@@ -3667,7 +3667,7 @@ export const tr = {
   'dashboard.deleteAccountConfirmTitle':
     'Hesabını silmek istediğinden emin misin?',
   'dashboard.deleteAccountConfirm':
-    'Bu işlem geri alınamaz. Tüm verilerin, okumaların ve satın almaların kalıcı olarak silinecek. Aktif abonelikler otomatik olarak iptal edilecek.',
+    'Bu işlem geri alınamaz. Tüm verilerin, açılımların ve satın almaların kalıcı olarak silinecek. Aktif abonelikler otomatik olarak iptal edilecek.',
   'dashboard.enterPassword': 'Onaylamak için şifreni gir',
   'dashboard.confirmDelete': 'Kalıcı Olarak Sil',
   'dashboard.accountDeleted': 'Hesap Silindi',
@@ -3685,13 +3685,13 @@ export const tr = {
   // Dashboard Statistics
   'dashboard.statistics.title': 'Kart İstatistikleri',
   'dashboard.statistics.subtitle': 'En sık çektiğin tarot kartları bir bakışta',
-  'dashboard.statistics.noData': 'Henüz veri yok. İlk okumana başla!',
-  'dashboard.statistics.startReading': 'Okuma Başlat',
+  'dashboard.statistics.noData': 'Henüz veri yok. İlk açılımını başlat!',
+  'dashboard.statistics.startReading': 'Açılımı Başlat',
   'dashboard.statistics.cardsDrawn': 'Çekilen Kartlar',
-  'dashboard.statistics.readings': 'Okumalar',
+  'dashboard.statistics.readings': 'Açılımlar',
   'dashboard.statistics.impulses': 'Haftalık İlhamlar',
   'dashboard.statistics.topCards': 'En Çok Çektiğin Kartlar',
-  'dashboard.statistics.inReadings': 'okumalarda',
+  'dashboard.statistics.inReadings': 'açılımlarda',
   'dashboard.statistics.inImpulses': 'haftalık ilhamlarda',
   'dashboard.statistics.reversed': 'ters',
   'dashboard.statistics.suitBreakdown': 'Seriye Göre Dağılım',
@@ -3716,7 +3716,7 @@ export const tr = {
   'dashboard.personalSummary.refresh': 'Yeniden Oluştur',
   'dashboard.personalSummary.noData': 'Henüz veri yok',
   'dashboard.personalSummary.noDataHint':
-    'İçgörü toplamak için bir tarot okuması başlat veya astro profilini oluştur.',
+    'İçgörü toplamak için bir tarot açılımı başlat veya astro profilini oluştur.',
   'dashboard.personalSummary.upgradeHint':
     'Tüm içgörülerinin yapay zekâ destekli özetini abonelikle aç.',
   'dashboard.personalSummary.generateHint':
@@ -4459,7 +4459,7 @@ export const tr = {
   'admin.users.dryRunHint': "Eşitlemenin neyi değiştireceğini gösterir – hiçbir şey kaydetmeden.",
   'admin.users.duration': "Süre",
   'admin.users.grantPremium': "Premium ver",
-  'admin.users.grantPremiumDescription': "Bu kullanıcıya ücretsiz premium erişim (tekil premium okuma) tanımlanacak:",
+  'admin.users.grantPremiumDescription': "Bu kullanıcıya ücretsiz premium erişim (tekil premium açılım) tanımlanacak:",
   'admin.users.grantPremiumTitle': "Premium erişim ver",
   'admin.users.grantSubscription': "Abonelik ata",
   'admin.users.grantSubscriptionDescription': "Bu kullanıcıya manuel bir abonelik atanacak:",
@@ -4491,13 +4491,13 @@ export const tr = {
   'admin.variants.categoriesDescription': "Dil ve içerik türüne göre kapsam",
   'admin.variants.categoriesTitle': "Kategoriler ayrıntılı",
   'admin.variants.categoryCardInterpretations': "Kart yorumları",
-  'admin.variants.categoryEnergyImpulses': "Enerji dürtüleri",
-  'admin.variants.categoryMoonImpulses': "Ay burcu dürtüleri",
+  'admin.variants.categoryEnergyImpulses': "Enerji ilhamları",
+  'admin.variants.categoryMoonImpulses': "Ay burcu ilhamları",
   'admin.variants.categoryPremiumContent': "Premium içerik",
-  'admin.variants.categorySuitImpulses': "Takım dürtüleri",
+  'admin.variants.categorySuitImpulses': "Takım ilhamları",
   'admin.variants.categorySummaries': "Özetler",
-  'admin.variants.categoryThematicImpulses': "Tematik dürtüler",
-  'admin.variants.categoryZodiacImpulses': "Burç dürtüleri",
+  'admin.variants.categoryThematicImpulses': "Tematik ilhamlar",
+  'admin.variants.categoryZodiacImpulses': "Burç ilhamları",
   'admin.variants.columnProgress': "İlerleme",
   'admin.variants.columnTotalFields': "Toplam alan",
   'admin.variants.columnWithVariants': "6+ varyantlı",
@@ -4508,7 +4508,7 @@ export const tr = {
   'admin.variants.generatingPdf': "PDF oluşturuluyor...",
   'admin.variants.goalDescription': "Her yorum alanı, tekrarlanan açılımlarda azami çeşitlilik sağlamak için 6 üslup varyantına sahip olmalıdır (Doğrudan, Akıcı, Düşünsel, Mistik, Çağdaş, Empatik).",
   'admin.variants.goalTitle': "Hedef: alan başına 6 varyant",
-  'admin.variants.impulsesPerLanguage': "dil başına dürtü",
+  'admin.variants.impulsesPerLanguage': "dil başına ilham",
   'admin.variants.interpretations': "yorum",
   'admin.variants.legend': "Açıklama",
   'admin.variants.legendComplete': "Alanların 100%'ü 6+ varyanta sahip",
@@ -4541,17 +4541,17 @@ export const tr = {
   // Astro Profile
   'nav.astroProfile': 'Astro Profil',
   'astroProfile.title': 'Astro Profilim',
-  'astroProfile.subtitle': 'Kişiselleştirilmiş okumalar için burçlarını seç',
+  'astroProfile.subtitle': 'Kişiselleştirilmiş açılımlar için burçlarını seç',
   'astroProfile.sunSign': 'Güneş Burcu',
   'astroProfile.moonSign': 'Ay Burcu',
-  'astroProfile.sunSignHint': 'Güneş burcun doğum ayına göre belirlenir',
+  'astroProfile.sunSignHint': 'Güneş burcun doğum gününe göre belirlenir',
   'astroProfile.moonSignHint': 'Ay burcun duygusal tarafını şekillendirir',
   'astroProfile.selectPlaceholder': 'Bir burç seç...',
   'astroProfile.selectSign': 'Bir burç seç...',
   'astroProfile.noSelection': 'Seçilmedi',
   'astroProfile.saved': 'Astro profil kaydedildi',
   'astroProfile.savedDescription':
-    'Burçların gelecekteki okumalar için kullanılacak',
+    'Burçların gelecekteki açılımlar için kullanılacak',
   'astroProfile.learnMore': 'Ay burçları hakkında daha fazla öğren',
   'astroProfile.manualNote': 'Burçlarını istediğin zaman değiştirebilirsin',
   'astroProfile.profileHint':
@@ -4566,7 +4566,7 @@ export const tr = {
   'astroProfile.compatibility.scoreModerate': 'Yaratıcı Potansiyel',
   'astroProfile.compatibility.scoreChallenging': 'Büyüme Fırsatı',
   'astroProfile.compatibility.analysisTitle': 'Detaylı Analiz',
-  'astroProfile.compatibility.tarotTip': 'Tarot Okuma İpucu',
+  'astroProfile.compatibility.tarotTip': 'Tarot İpucu',
   'astroProfile.compatibility.strength': 'Güç',
   'astroProfile.compatibility.challenge': 'Zorluk',
   'astroProfile.compatibility.advice': 'Tavsiye',
@@ -4694,9 +4694,9 @@ export const tr = {
   'settings.monthlyMessageEmail': 'Aylık Mesaj E-postası',
   'settings.monthlyMessageEmailDescription':
     'Sana özel aylık mesajını her ayın başında e-postayla al',
-  'settings.annualReadingEmail': 'Yıllık Okuma E-postası',
+  'settings.annualReadingEmail': 'Yıllık Açılım E-postası',
   'settings.annualReadingEmailDescription':
-    'Yıllık okuman hazır olduğunda bildirim al',
+    'Yıllık açılımın hazır olduğunda bildirim al',
   'settings.lunarEventsEmail': 'Yeni Ay Hatırlatmaları',
   'settings.lunarEventsEmailDescription':
     "Her Yeni Ay'da niyet ritüelin için bir hatırlatma al",
@@ -4822,19 +4822,19 @@ export const tr = {
     'Bu mesajlar yolunda sana eşlik etsin.',
 
   // Annual Reading
-  'annualReading.title': 'Yıllık Okuma',
+  'annualReading.title': 'Yıllık Açılım',
   'annualReading.subtitle': '{year} için 12 kartın',
   'annualReading.yearlyExclusive': 'Yıllık Özel',
   'annualReading.lockedPrompt':
-    'Bu özel 12 kartlık okuma yalnızca yıllık abonelere açıktır.',
+    'Bu özel 12 kartlık açılım yalnızca yıllık abonelere açıktır.',
   'annualReading.upgradeNow': 'Yıllık Plana Geç',
   'annualReading.new': 'Yeni',
-  'annualReading.generate': 'Yıllık Okumayı Oluştur',
+  'annualReading.generate': 'Yıllık Açılımı Oluştur',
   'annualReading.generatePrompt':
-    '12 tarot kartıyla kişisel yıllık okumanı oluştur.',
-  'annualReading.generated': 'Yıllık Okuma Oluşturuldu',
+    '12 tarot kartıyla kişisel yıllık açılımını oluştur.',
+  'annualReading.generated': 'Yıllık Açılım Oluşturuldu',
   'annualReading.generatedDescription':
-    'Kişisel yıllık okuman başarıyla oluşturuldu.',
+    'Kişisel yıllık açılımın başarıyla oluşturuldu.',
   'annualReading.yearlyRequired':
     'Bu özellik yalnızca yıllık abonelere açıktır.',
   'annualReading.overallTheme': 'Yılının Teması',
@@ -4843,9 +4843,9 @@ export const tr = {
   'annualReading.exportPdf': 'PDF Olarak Kaydet',
   'annualReading.pdfExported': 'PDF Oluşturuldu',
   'annualReading.pdfExportedDescription':
-    'Yıllık okuman PDF olarak kaydedildi.',
+    'Yıllık açılımın PDF olarak kaydedildi.',
   'annualReading.pdfError': 'PDF oluşturulurken hata oluştu.',
-  'annualReading.pdfTitle': 'Yıllık Okuma {year}',
+  'annualReading.pdfTitle': 'Yıllık Açılım {year}',
   'annualReading.createdOn': 'Oluşturulma tarihi',
   'annualReading.clickToExpand': 'İlhamı görmek için bir aya tıkla',
   'annualReading.currentMonth': 'Bu Ay',
@@ -4878,8 +4878,8 @@ export const tr = {
   'astroProfile.geocodingApprox': 'Yaklaşık',
   'astroProfile.ascendantRequiresData':
     'Yükselen burcu hesaplamak için doğum saati ve doğum yeri gerekir.',
-  'astroChart.showChartWheel': 'Doğum Haritası Tekerleğini Göster',
-  'astroChart.chartWheelPremium': 'Doğum Haritası Tekerleği (Premium)',
+  'astroChart.showChartWheel': 'Doğum Haritası Çizimini Göster',
+  'astroChart.chartWheelPremium': 'Doğum Haritası Çizimi (Premium)',
   'astroProfile.calculatedMoonSign': 'Hesaplanan Ay Burcu',
   'astroProfile.calculatedSunSign': 'Hesaplanan Güneş Burcu',
   'astroProfile.precisionExact': 'Kesin hesaplandı',
@@ -4899,7 +4899,7 @@ export const tr = {
   'featureShowcase.badge': 'Premium Özellikler',
   'featureShowcase.title': 'Bizi Farklı Kılan',
   'featureShowcase.subtitle':
-    'Okumalarını daha kişisel ve derin kılan özellikleri keşfet',
+    'Açılımlarını daha kişisel ve derin kılan özellikleri keşfet',
   'featureShowcase.exclusive': 'Özel',
   'featureShowcase.astroProfile.title': 'Güneş & Ay Burçları',
   'featureShowcase.astroProfile.description':
@@ -4912,8 +4912,8 @@ export const tr = {
     'Her pazartesi burcuna ve seçtiğin odak temasına göre hazırlanmış yeni bir tarot mesajı otomatik olarak gelir.',
   'featureShowcase.monthlyMessage.title': 'Aylık Mesaj',
   'featureShowcase.monthlyMessage.description':
-    'Her ayın başında 2 kartlık bir okuma, önündeki haftalar için odağını ve zorluğunu gösterir.',
-  'featureShowcase.annualReading.title': 'Yıllık Okuma',
+    'Her ayın başında 2 kartlık bir açılım, önündeki haftalar için odağını ve zorluğunu gösterir.',
+  'featureShowcase.annualReading.title': 'Yıllık Açılım',
   'featureShowcase.annualReading.description':
     '12 ay için 12 Büyük Arkana kartı – aylık ilhamlar ve eylem önerileriyle kişisel yıl görünümün.',
   'featureShowcase.recommendations.title': 'Eylem Önerileri',
@@ -4971,9 +4971,9 @@ export const tr = {
   'elements.air': 'Hava',
 
   // Demo Mode
-  'demo.title': 'İnteraktif Demo: Sana Özel Okuma Nasıl İşliyor?',
+  'demo.title': 'İnteraktif Demo: Sana Özel Açılım Nasıl İşliyor?',
   'demo.intro':
-    'Astrolojik profilinin her tarot okumasını nasıl benzersiz kıldığını gör. Sana tüm premium özellikleriyle örnek bir okuma gösteriyoruz.',
+    'Astrolojik profilinin her tarot açılımını nasıl benzersiz kıldığını gör. Sana tüm premium özellikleriyle örnek bir açılım gösteriyoruz.',
   'demo.sampleProfile': 'Örnek Profil',
   'demo.sunSign': 'Güneş Burcu',
   'demo.moonSign': 'Ay Burcu',
@@ -4999,7 +4999,7 @@ export const tr = {
   'demo.cards.fool': 'Deli',
   'demo.cards.lovers': 'Aşıklar',
   'demo.cards.sun': 'Güneş',
-  'demo.summary.title': 'Aşk Okuman',
+  'demo.summary.title': 'Aşk Açılımın',
   'demo.summary.text':
     'Geçmiş pozisyonundaki Deli cesur bir yeni başlangıcı gösteriyor. Şimdi pozisyonundaki Aşıklar önemli bir gönül meselesine işaret ediyor. Gelecek kartı olarak Güneş, aşkta doyum ve mutluluk temasını öne çıkarıyor.',
   'demo.astroSynergy.title': 'Astro Sinerji',
@@ -5012,7 +5012,7 @@ export const tr = {
   'demo.locked.recommendations.description':
     'Burcuna ve kartlarına göre hazırlanmış özel ipuçları.',
   'demo.ctaText':
-    'Sana özel okuman için ücretsiz hesabını oluştur',
+    'Sana özel açılımın için ücretsiz hesabını oluştur',
   'demo.ctaSignup': 'Ücretsiz Başla',
   'demo.tryAgain': "Demoyu Tekrarla",
 
@@ -5028,17 +5028,17 @@ export const tr = {
   'valueProposition.us.zodiacCalc': 'Güneş burcu astronomik olarak hesaplanır',
   'valueProposition.generic.moonFallback': 'Ay burcu hesaplanmaz',
   'valueProposition.us.moonFallback': 'Doğum saati olmadan da akıllı tahminle Ay burcu',
-  'valueProposition.generic.weeklyImpulse': 'Devamı olmayan tek seferlik okuma',
+  'valueProposition.generic.weeklyImpulse': 'Devamı olmayan tek seferlik açılım',
   'valueProposition.us.weeklyImpulse': 'Haftalık ve aylık ilhamlar',
   'valueProposition.generic.annualReading': 'Uzun vadeli perspektif yok',
-  'valueProposition.us.annualReading': 'Aboneler için özel yıllık okuma',
+  'valueProposition.us.annualReading': 'Aboneler için özel yıllık açılım',
   'valueProposition.generic.manualChoice': 'Burcunu kendin seçemezsin',
   'valueProposition.us.manualChoice': 'Burcunu kendin seç ya da hesaplat',
 
   // Reading Preview Section
   'readingPreview.badge': 'Örnek',
   'readingPreview.title': 'Sonucun Böyle Görünüyor',
-  'readingPreview.subtitle': 'Sana özel bir okumanın önizlemesi',
+  'readingPreview.subtitle': 'Sana özel bir açılımın önizlemesi',
   'readingPreview.exampleProfile': 'Örnek Profil',
   'readingPreview.sunSign': 'Aslan',
   'readingPreview.moonSign': 'Balık',
@@ -5058,7 +5058,7 @@ export const tr = {
     '3 aylık perspektif, kartın enerjisinin önündeki haftalarda ve aylarda nasıl kendini gösterebileceğini ayrıntılı olarak inceliyor...',
   'readingPreview.lockedFeature': 'Premium Özellik',
   'readingPreview.cta': 'Kendin Dene',
-  'readingPreview.ctaHint': 'Ücretsiz kaydol ve ilk okumana başla',
+  'readingPreview.ctaHint': 'Ücretsiz kaydol ve ilk açılımını başlat',
   'readingPreview.summaryTitle': 'Özetin',
   'readingPreview.summaryExample':
     'Kartlar bir dönüşüm dönemine işaret ediyor. Ay’ı Balık’ta olan bir Aslan olarak kararlılığı derin bir sezgiyle birleştiriyorsun – yaklaşan yeni başlangıcı bilinçli olarak şekillendirmek için bu kombinasyonu kullan.',
@@ -5069,9 +5069,9 @@ export const tr = {
     'Güneş ve Ay burcun arasındaki element sinerjisi, kartın enerjisini en iyi nasıl kullanabileceğini etkiler...',
   'readingPreview.personalSummaryTitle': 'Kişisel Özet',
   'readingPreview.personalSummaryDesc':
-    'Okumalarının, eğilimlerinin ve astro profilinin yapay zekâ destekli sentezi – düşünme sorularıyla birlikte.',
+    'Açılımlarının, eğilimlerinin ve astro profilinin yapay zekâ destekli sentezi – düşünme sorularıyla birlikte.',
   'readingPreview.personalSummaryExample':
-    'Son okumaların belirgin bir temayı ortaya koyuyor: Daha fazla netlik arzusu...',
+    'Son açılımların belirgin bir temayı ortaya koyuyor: Daha fazla netlik arzusu...',
   'readingPreview.focusTag1': 'Odak: Netlik',
   'readingPreview.focusTag2': 'Eğilim: Değişim',
 
@@ -5087,11 +5087,11 @@ export const tr = {
   'intro.paragraph1':
     '4mytarot.com, tarotla iç gözlem ve astrolojik rehberlik için dijital bir platformdur. Burada falcılar ya da ezoterik vaatler bulamazsın – bunun yerine düşüncelerini düzenlemene ve yeni bakış açıları kazanmana yardımcı olan, sana özel içgörüler alırsın.',
   'intro.paragraph2':
-    'Bir konu seç, sorunu yaz ve birkaç dakika içinde burcuna göre uyarlanmış kart yorumlarıyla kişisel bir okuma al.',
+    'Bir konu seç, sorunu yaz ve birkaç dakika içinde burcuna göre uyarlanmış kart yorumlarıyla kişisel açılımını gör.',
 
   // Expectations Section
   'expectations.title': 'Seni Neler Bekliyor?',
-  'expectations.item1': 'Sana özel tarot okumaları (3 veya 5 kart)',
+  'expectations.item1': 'Sana özel tarot açılımları (3 veya 5 kart)',
   'expectations.item2': 'Burcuna göre uyarlanmış yorum',
   'expectations.item3':
     'İsteğe bağlı: daha derin içgörüler için Ay burcunun da hesaba katılması',
@@ -5104,7 +5104,7 @@ export const tr = {
   'content.related.cards': 'İlgili kartlar',
   'content.related.articles': 'İlgili makaleler',
   'content.related.topic': 'İlgili konu',
-  'content.related.startReading': 'Şimdi okumaya başla',
+  'content.related.startReading': 'Şimdi açılımı başlat',
   'content.related.viewGallery': 'Galeride görüntüle',
   'content.related.moonSigns': 'Ay burçlarını keşfet',
   'nav.lexicon': 'Tarot Sözlüğü',
@@ -5124,7 +5124,7 @@ export const tr = {
   'lexicon.backToOverview': 'Geri',
   'lexicon.cta.title': 'Bu kartı bir açılımda gör',
   'lexicon.cta.subtitle': 'Bu kartın senin için ne anlama geldiğini keşfet.',
-  'lexicon.cta.button': 'Okumaya başla',
+  'lexicon.cta.button': 'Açılımı başlat',
   'common.previous': 'Önceki',
   'common.next': 'Sonraki',
   'lexicon.beginnerTip.title': 'Yeni Başlayanlar İçin İpucu',
@@ -5143,7 +5143,7 @@ export const tr = {
   'lexicon.meta.description':
     'Kapsamlı tarot sözlüğü: 78 tarot kartının anlamları, düz ve ters yorumları, tipik soruları. Deli’den Tılsımların Ası’na – ücretsiz ve Türkçe.',
 
-  'moonSignsPage.meta.title': 'Ay Burçları: 12 Duygusal Profil | 4mytarot',
+  'moonSignsPage.meta.title': 'Ay Burcu: 12 Ay Burcunun Anlamı',
   'moonSignsPage.meta.description':
     'Ay burcunu ve duyguların, ilişkilerin için ne anlama geldiğini keşfet. 12 Ay burcu; elementi, niteliği ve tarot bağlantılarıyla anlatılıyor.',
 
@@ -5191,7 +5191,7 @@ export const tr = {
   'freeFlow.topic.family': 'Aile ve Çevre',
   'freeFlow.topic.spiritual': 'Maneviyat ve Anlam',
   'freeFlow.astro.title':
-    'Okumayı sana göre uyarlamak için Güneş ve Ay burcunu da hesaba katıyoruz.',
+    'Yorumu sana göre uyarlamak için Güneş ve Ay burcunu da hesaba katıyoruz.',
   'freeFlow.astro.birthdate': 'Doğum tarihi',
   'freeFlow.astro.birthtime': 'Doğum saati (isteğe bağlı)',
   'freeFlow.astro.birthplace': 'Doğum yeri (isteğe bağlı)',
@@ -5205,13 +5205,13 @@ export const tr = {
   'freeFlow.upgrade.feature1': '2 kart daha aç',
   'freeFlow.upgrade.feature2': 'Sana özel tam yorum',
   'freeFlow.upgrade.feature3': 'Kaydetmek için PDF olarak indir',
-  'freeFlow.upgrade.cta': 'Tam okumayı şimdi gör',
+  'freeFlow.upgrade.cta': 'Ayrıntılı açılımı şimdi gör',
   'freeFlow.upgrade.done': 'Bugünlük bu kadar',
   'freeFlow.upgrade.back': 'Ana sayfaya dön',
   'freeFlow.upgrade.trialTitle': 'Deneme – 7 Gün Premium',
   'freeFlow.upgrade.trialPrice': '7 gün için SADECE €1,99 (ardından €9,90/ay)',
   'freeFlow.upgrade.trialCta': '7 günü şimdi dene →',
-  'freeFlow.upgrade.trialFeature1': 'Sınırsız 5 kartlık okuma',
+  'freeFlow.upgrade.trialFeature1': 'Sınırsız 5 kartlık açılım',
   'freeFlow.upgrade.trialFeature2': 'Astro sinerji analizi',
   'freeFlow.upgrade.trialFeature3': 'Haftalık ilhamlar',
   'freeFlow.upgrade.trialFeature4': 'PDF indirme',
@@ -5228,7 +5228,7 @@ export const tr = {
   'pricingPreview.title': 'Ücretsiz başla – ya da tüm özellikleri 7 gün dene',
   'pricingPreview.subtitle': 'Sana uygun başlangıcı seç',
   'pricingPreview.gratis.title': 'Ücretsiz',
-  'pricingPreview.gratis.subtitle': 'Kısa okuma',
+  'pricingPreview.gratis.subtitle': 'Kısa açılım',
   'pricingPreview.gratis.cta': 'Şimdi başla',
   'pricingPreview.trial.title': 'Deneme',
   'pricingPreview.trial.subtitle': '7 Gün Premium',
@@ -5322,7 +5322,7 @@ export const tr = {
   // Premium Landing Page
   'premium.meta.title': 'Premium: Tarot ve Astroloji Bir Arada | 4mytarot.com',
   'premium.meta.description':
-    "4mytarot.com Premium'u keşfet: Sınırsız tarot okuması, günlük burç yorumu, haftalık enerji ve aylık görünüm. Sadece €1,99'a 7 gün dene.",
+    "4mytarot.com Premium'u keşfet: Sınırsız tarot açılımı, günlük burç yorumu, haftalık enerji ve aylık görünüm. Sadece €1,99'a 7 gün dene.",
 
   'premium.hero.badge': 'Premium Üyelik',
   'premium.hero.title': 'Kişisel Rehberin',
@@ -5341,12 +5341,12 @@ export const tr = {
   'premium.included.title': 'Neler Dahil?',
   'premium.included.subtitle':
     'Tarot ve astroloji tek bir platformda – bütünsel yönlendirme için.',
-  'premium.included.tarot.title': 'Tarot Okumaları',
-  'premium.included.tarot.unlimitedReadings': 'Sınırsız okuma',
+  'premium.included.tarot.title': 'Tarot Açılımları',
+  'premium.included.tarot.unlimitedReadings': 'Sınırsız açılım',
   'premium.included.tarot.5cardLayouts':
     '5 kartlık açılımlar (Aşk Haçı, Kelt Haçı)',
   'premium.included.tarot.decisionMirror': 'Karar Aynası',
-  'premium.included.tarot.pdfExport': 'Tüm okumaları PDF olarak indirme',
+  'premium.included.tarot.pdfExport': 'Tüm açılımları PDF olarak indirme',
   'premium.included.astro.title': 'Astroloji İçerikleri',
   'premium.included.astro.dailyHoroscope': 'Günlük Burç Yorumu',
   'premium.included.astro.morningImpulse': 'Sabah İlhamı',
@@ -5359,7 +5359,7 @@ export const tr = {
   'premium.comparison.feature.label': 'Özellik',
   'premium.comparison.free': 'Ücretsiz',
   'premium.comparison.premium': 'Premium',
-  'premium.comparison.feature.3cardReading': '3 kartlık okuma',
+  'premium.comparison.feature.3cardReading': '3 kartlık açılım',
   'premium.comparison.feature.basicInterpretation': 'Temel yorum',
   'premium.comparison.feature.5cardLayouts': '5 kartlık açılımlar',
   'premium.comparison.feature.decisionMirror': 'Karar Aynası',
@@ -5369,7 +5369,7 @@ export const tr = {
   'premium.comparison.feature.morningImpulse': 'Sabah ilhamı',
   'premium.comparison.feature.weeklyEnergy': 'Haftalık enerji',
   'premium.comparison.feature.monthlyOutlook': 'Aylık görünüm',
-  'premium.comparison.feature.savedReadings': 'Kaydedilen okumalar',
+  'premium.comparison.feature.savedReadings': 'Kaydedilen açılımlar',
   'premium.comparison.feature.personalizedContent': 'Sana özel içerikler',
 
   'premium.features.title': 'Yeni Astroloji Özelliklerin',
@@ -5422,7 +5422,7 @@ export const tr = {
     'İçerikler her gün yeniden oluşturulur ve sana özel yorumlar için Güneş ve Ay burcunu hesaba katar.',
   'premium.faq.difference.q': 'Tek seferlik satın almadan farkı nedir?',
   'premium.faq.difference.a':
-    'Premium ile tüm özelliklere sınırsız erişirsin; tek seferlik satın alma ise yalnızca bir okuma için geçerlidir.',
+    'Premium ile tüm özelliklere sınırsız erişirsin; tek seferlik satın alma ise yalnızca bir açılım için geçerlidir.',
   'premium.faq.payment.q': 'Hangi ödeme yöntemleri kabul edilir?',
   'premium.faq.payment.a':
     'Kredi ve banka kartlarını (Visa, Mastercard ve diğerleri), Apple Pay ve Google Pay ile ülkene göre Klarna gibi başka yöntemleri, ödeme ortağımız Stripe aracılığıyla güvenle kabul ediyoruz. Hangi yöntemlerin sana açık olduğunu ödeme adımında görürsün.',
@@ -6167,7 +6167,7 @@ export const tr = {
     'Boğa, bu kart kararlılığını onaylıyor. Sabit yolun anlamlı.',
     'Zevk bu kartın mesajı, Boğa. Hayatın meyvelerinin tadını çıkar.',
     'Bu kart seni doğayla buluşturuyor, Boğa. Ağaçlar arasında huzur ara.',
-    'Boğa, bu kart bağlılığını onurlandırıyor. Sadakatin karşılığını bulur.',
+    'Boğa, bu kart bağlılığını takdir ediyor. Sadakatin karşılığını bulur.',
     'Bu kartta deneyim konuşuyor, Boğa. Bilgeliğin senin rehberin.',
     'Bu kart enerjini dengeler, Boğa. Tutmak ve bırakmak uyum içinde.',
   ],
@@ -6182,7 +6182,7 @@ export const tr = {
     'Bu kart seni hayallerini dile getirmeye teşvik ediyor, İkizler. Kelimeler dünyalar yaratır.',
     'Bu kartın hafifliği seni yükseltiyor, İkizler. Mizah iyileştirir.',
     'İkizler, bu kart yanında kimlerin olduğunu gösteriyor. Çevren seni destekliyor.',
-    'Bu kart perspektifini genişletiyor, İkizler. Her iki tarafın da gerçeği var.',
+    'Bu kart bakış açını genişletiyor, İkizler. Her iki tarafın da haklı bir yanı var.',
     'Uyum bu kartın mesajı, İkizler. Zihin ve kalp buluşuyor.',
   ],
   'freeFlow.reveal.zodiacImpulse.cancer': [
@@ -6192,8 +6192,8 @@ export const tr = {
     'Bu kartın duygusal gelgitleri sana konuşuyor, Yengeç. Duygularla ak.',
     'Ay bilgeliğin bu karta yanıt veriyor, Yengeç. İç rehberine güven.',
     'Bu kart seni almaya da davet ediyor, Yengeç. Sen de ilgiyi hak ediyorsun.',
-    'Yengeç, bu kart şefkatini onurlandırıyor. Empatin bir hediye.',
-    'Anılar bu kartı şekillendiriyor, Yengeç. Hikayen seni güçlü kılıyor.',
+    'Yengeç, bu kart şefkatini takdir ediyor. Empatin bir armağan.',
+    'Anılar bu kartı şekillendiriyor, Yengeç. Hikâyen seni güçlü kılıyor.',
     'Bu kart duyarlılığını yoğunlaştırıyor, Yengeç. İnce gerçekleri hisset.',
     'Yengeç, bu kart sana kimlerin yakın olduğunu gösteriyor. Destek uzakta değil.',
     'Kalbin bilgeliği bu kartta parlıyor, Yengeç. Sevdiklerine güven.',
@@ -6208,14 +6208,14 @@ export const tr = {
     'Aslan, bu kart seni kırılganlığını göstermeye davet ediyor. Olduğun gibi görünmek cesaret ister.',
     'Sadakat bu kartta parlıyor, Aslan. Bağlantıların derin.',
     'Bu kart neşeni kutluyor, Aslan. Mutluluk senin hakkın.',
-    'Aslan, bu kart sıcaklığını onurlandırıyor. Başkalarını özel hissettiriyorsun.',
+    'Aslan, bu kart sıcaklığını takdir ediyor. Başkalarını özel hissettiriyorsun.',
     'Bu kart sana asıl takdirin içeriden geldiğini söylüyor, Aslan. Değerin doğuştan.',
     'Bu kart kalp bilgeliği taşıyor, Aslan. Aşk öğretir.',
     'Denge bu kartın mesajı, Aslan. Gurur ve alçakgönüllülük birlikte dans eder.',
   ],
   'freeFlow.reveal.zodiacImpulse.virgo': [
     'Başak, bu kart analitik bakışını keskinleştirir. Detaylara dikkat et ama büyük resmi kaybetme.',
-    'Bu kart hizmetini onurlandırıyor, Başak. Bağlılığın fark yaratıyor.',
+    'Bu kart hizmetini takdir ediyor, Başak. Bağlılığın fark yaratıyor.',
     'Başak, bu kart seni harekete geçmeye davet ediyor. Pratikliğin hayalleri gerçeğe dönüştürür.',
     'İlerleme bu kartın mesajı, Başak. Mükemmellik bekleyebilir.',
     'Bu kart iyileştiren yanını görüyor, Başak. Gösterdiğin özen insanlara dokunuyor.',
@@ -6224,8 +6224,8 @@ export const tr = {
     'Bu kart düzen getiriyor, Başak. Dokunduğun yere uyum gelir.',
     'Başak, bu kart algını keskinleştiriyor. Başkalarının kaçırdığını görüyorsun.',
     'Bu kartta doğa konuşuyor, Başak. Yeşille yeniden bağ kur.',
-    'Bu kart pratik bilgeliğini onurlandırıyor, Başak. Gözlem öğretir.',
-    'Denge bu kartın hediyesi, Başak. Kabul etmekle daha iyisini istemek yan yana durabilir.',
+    'Bu kart pratik bilgeliğini takdir ediyor, Başak. Gözlem öğretir.',
+    'Denge bu kartın armağanı, Başak. Kabul etmekle daha iyisini istemek yan yana durabilir.',
   ],
   'freeFlow.reveal.zodiacImpulse.libra': [
     'Terazi, bu kart uyum duyguna seslenir. Kafa ve kalp arasındaki dengeyi ara.',
@@ -6246,11 +6246,11 @@ export const tr = {
     'Bu kart gizli gerçekleri ortaya koyuyor, Akrep. Bakışın yüzeylerin altına nüfuz ediyor.',
     'Akrep, bu kart manyetizmanı aktifleştiriyor. İhtiyacın olanı çekiyorsun.',
     'Derinlikler bu kartta konuşuyor, Akrep. Hazineler karanlıkta bekliyor.',
-    'Bu kart sarsılmaz sadakatini onurlandırıyor, Akrep. Bağların derin.',
+    'Bu kart sarsılmaz sadakatini takdir ediyor, Akrep. Bağların derin.',
     'Akrep, bu kart kırılganlıktan söz ediyor. Zayıf yanını göstermek de bir güçtür.',
     'Sezgin bu kartta yanılsamaların ötesini görüyor, Akrep. Hissettiklerine güven.',
     'Bu kart dönüşümünü destekliyor, Akrep. Metamorfoz senin elementin.',
-    'Tutku bu kartta yanıyor, Akrep. Yoğunluğun senin hediyendir.',
+    'Tutku bu kartta yanıyor, Akrep. Yoğunluğun senin gücün.',
     'Akrep, bu kart seni bırakmaya davet ediyor. Hayatın akışına güven.',
     'Bu kart derinlik bilgeliği taşıyor, Akrep. Gölgeler öğretir.',
     'Güç ve teslimiyet arasında denge bu kartta parlıyor, Akrep.',
@@ -6270,15 +6270,15 @@ export const tr = {
     'Macera ve kökler arasında denge bu kartta parlıyor, Yay.',
   ],
   'freeFlow.reveal.zodiacImpulse.capricorn': [
-    'Oğlak, bu kart kararlılığını onurlandırır. Adım adım seni hedefine götürür.',
+    'Oğlak, bu kart kararlılığını takdir eder. Adım adım seni hedefine götürür.',
     'Bu kart disiplinini kutluyor, Oğlak. İmparatorluklar kuruyorsun.',
     'Oğlak, bu kart hırsını yükseltiyor. Dağlar önünde eğiliyor.',
     'Temeller bu kartta parlıyor, Oğlak. Yapı sana hizmet ediyor.',
-    'Bu kart sorumluluğunu onurlandırıyor, Oğlak. Dürüstlüğün ilham veriyor.',
+    'Bu kart sorumluluğunu takdir ediyor, Oğlak. Dürüstlüğün ilham veriyor.',
     'Oğlak, bu kart seni dinlenmeye davet ediyor. Yenilenme zayıflık değil.',
     'Sabrın bu kartta parlıyor, Oğlak. Zaman senin müttefikin.',
     'Bu kart başarını aydınlatıyor, Oğlak. Zirve yakın.',
-    'Oğlak, bu kart yolculuğunu onurlandırıyor. Deneyim senin öğretmenin.',
+    'Oğlak, bu kart yolculuğunu takdir ediyor. Deneyim senin öğretmenin.',
     'Miras bu kartta parlıyor, Oğlak. İnşa ettiğin şey dayanır.',
     'Bu kart olgun bilgelik taşıyor, Oğlak. Uzun vadeli vizyon yönlendirir.',
     'İş ve eğlence arasında denge bu kartta parlıyor, Oğlak.',
@@ -6292,7 +6292,7 @@ export const tr = {
     'Kova, bu kart seni başkalarına yaklaştırıyor. Bağlantı da besler.',
     'Tekliğin bu kartta parlıyor, Kova. Farklı olmak senin imzan.',
     'Bu kart seni geleceğe çağırıyor, Kova. Rolün seni bekliyor.',
-    'Objektif netlik bu kartta parlıyor, Kova. Mesafe perspektif verir.',
+    'Objektif netlik bu kartta parlıyor, Kova. Mesafe yeni bir bakış açısı verir.',
     'Kova, bu kart sana benzer düşünen insanları gösteriyor. Topluluk seni güçlendirir.',
     'Bu kart geleceğe dönük bir bakış taşıyor, Kova. Öngörüne güven.',
     'Birey ve kolektif arasında denge bu kartta parlıyor, Kova.',
@@ -6306,7 +6306,7 @@ export const tr = {
     'Balık, bu kart sana sınırlarını hatırlatıyor. Enerjini sevgiyle koru.',
     'Sanatın bu kartta parlıyor, Balık. İlahi senden akıyor.',
     'Bu kart rüyalardan mesajlar taşıyor, Balık. İç dünyanı dinle.',
-    'Balık, bu kart maneviyatını onurlandırıyor. Dünyaları birleştiriyorsun.',
+    'Balık, bu kart maneviyatını takdir ediyor. Dünyaları birleştiriyorsun.',
     'Şifa bu kartta akıyor, Balık. Varlığın iyileştirir.',
     'Bu kart mistik bilgelik taşıyor, Balık. Ruh gerçekleri fısıldıyor.',
     'Gerçeklik ve rüya arasında denge bu kartta parlıyor, Balık.',
@@ -6735,13 +6735,13 @@ export const tr = {
     'Tarotla iç gözlem platformumuzu keşfet. Bu kısa turda sana en önemli özellikleri göstereceğiz.',
   'tour.reading.title': 'Açılımı Başlat',
   'tour.reading.description':
-    'Aşk, kariyer ya da kararlar gibi konular için tarot kartı çek. Ücretsiz 3 kartlık okuma ile 5 kartlık premium açılımlar arasından seç.',
+    'Aşk, kariyer ya da kararlar gibi konular için tarot kartı çek. Ücretsiz 3 kartlık açılım ile 5 kartlık premium açılımlar arasından seç.',
   'tour.themes.title': '7 Yaşam Alanı',
   'tour.themes.description':
     'Aşk, kariyer, karar, kişilik, aile ve maneviyat arasından seç ya da genel bir soru sor – her alanın kendine özgü yorumları var.',
   'tour.astro.title': 'Astroloji Desteği',
   'tour.astro.description':
-    'Güneş ve Ay burcunu okumana ekle. Premium kullanıcılar kişiselleştirilmiş astro sinerjileri ve element analizleri alır.',
+    'Güneş ve Ay burcunu açılımına ekle. Premium kullanıcılar kişiselleştirilmiş astro sinerjileri ve element analizleri alır.',
   'tour.lexicon.title': 'Tarot Sözlüğü',
   'tour.lexicon.description':
     'Ayrıntılı anlamlar, düşünme soruları ve psikolojik arka planlarla 78 kartın tamamını keşfet – ücretsiz ve kayıt olmadan.',
@@ -6750,13 +6750,13 @@ export const tr = {
     '5 kartlık açılımların, 3 aylık perspektiflerin, eylem önerilerinin ve PDF indirmenin kilidini aç. 7 gün boyunca sadece 1,99 € ile başla.',
   'tour.dashboard.title': 'Kişisel Kontrol Paneli',
   'tour.dashboard.description':
-    'Abone olarak tüm okumalarını kaydet, kart istatistiklerini takip et, sana özel haftalık ve aylık ilham mesajları al.',
+    'Abone olarak tüm açılımlarını kaydet, kart istatistiklerini takip et, sana özel haftalık ve aylık ilham mesajları al.',
   'tour.weekly.title': 'Haftalık ve Aylık İlham',
   'tour.weekly.description':
     'Premium kullanıcılar astro profillerine göre kişiselleştirilmiş mesajlar alır – e-postayla ve kontrol panelinde.',
   'tour.pdf.title': 'PDF İndirme ve Arşiv',
   'tour.pdf.description':
-    'Okumalarını yüksek kaliteli PDF olarak indir ve kişisel arşivine istediğin zaman eriş.',
+    'Açılımlarını yüksek kaliteli PDF olarak indir ve kişisel arşivine istediğin zaman eriş.',
   'tour.faq.title': 'Yardım ve SSS',
   'tour.faq.description':
     'SSS bölümümüzde tarot, astroloji, fiyatlandırma ve gizlilik hakkında sık sorulan soruların cevaplarını bul.',
@@ -6868,15 +6868,15 @@ export const tr = {
   'personalSummaryTeaser.badge': 'Yapay Zekâ Destekli Sentez',
   'personalSummaryTeaser.title': 'Kişisel Özetin',
   'personalSummaryTeaser.description':
-    'Yapay zekâmız okumalarını, astro profilini ve eğilimlerini analiz eder; sana özel somut düşünme sorularıyla kişisel bir sentez oluşturur.',
-  'personalSummaryTeaser.feature1': 'Tüm okumalarından içgörüler',
+    'Yapay zekâmız açılımlarını, astro profilini ve eğilimlerini analiz eder; sana özel somut düşünme sorularıyla kişisel bir sentez oluşturur.',
+  'personalSummaryTeaser.feature1': 'Tüm açılımlarından içgörüler',
   'personalSummaryTeaser.feature2': 'Güncel eğilimler ve tekrarlayan kalıplar',
   'personalSummaryTeaser.feature3': 'Sana özel düşünme soruları',
   'personalSummaryTeaser.cta': "Premium'u Keşfet",
   'personalSummaryTeaser.previewTitle': 'Sentezin',
   'personalSummaryTeaser.previewSubtitle': 'Profiline dayalı',
   'personalSummaryTeaser.exampleText':
-    'Son okumaların net bir temayı ortaya koyuyor: kariyer kararlarında daha fazla netlik arzusu. Kılıçların sık sık çıkması analitik düşünceye işaret ediyor...',
+    'Son açılımların net bir temayı ortaya koyuyor: kariyer kararlarında daha fazla netlik arzusu. Kılıçların sık sık çıkması analitik düşünceye işaret ediyor...',
   'personalSummaryTeaser.focusPoint1': 'Kariyer netliği',
   'personalSummaryTeaser.focusPoint2': 'Sezgiyi güçlendir',
   'personalSummaryTeaser.focusPoint3': 'Denge bul',
@@ -6896,7 +6896,7 @@ export const tr = {
   'digitalAnalysis.tarot.item1': 'Sorduğun soru için 3–5 kart',
   'digitalAnalysis.tarot.item2': 'Durumunun net bir değerlendirmesi',
   'digitalAnalysis.tarot.item3':
-    'İç dinamikler, blokajlar ve fırsatlar hakkında içgörüler',
+    'İç dinamikler, tıkanıklıklar ve fırsatlar hakkında içgörüler',
   'digitalAnalysis.tarot.item4': 'Bir sonraki adımın için somut ipuçları',
   'digitalAnalysis.astro.title': 'Astrolojik bağlam',
   'digitalAnalysis.astro.item1': 'İçinde bulunduğun döneme sembolik bir bakış',
@@ -6908,7 +6908,7 @@ export const tr = {
   'digitalAnalysis.topic.love': 'Aşk ve ilişkiler',
   'digitalAnalysis.topic.career': 'Kariyer ve meslek',
   'digitalAnalysis.topic.decisions': 'Kararlar ve yön',
-  'digitalAnalysis.topic.growth': 'İç blokajlar ve kişisel gelişim',
+  'digitalAnalysis.topic.growth': 'İç tıkanıklıklar ve kişisel gelişim',
   'digitalAnalysis.disclaimer':
     'Bu analiz iç gözlem ve yön bulma içindir. Danışmanlığın, terapinin ya da tahminlerin yerini tutmaz; ama durumunla daha bilinçli başa çıkmana destek olur.',
   'digitalAnalysis.priceBadge': 'Aboneliğe dahil',
@@ -6928,7 +6928,7 @@ export const tr = {
   'horoscope.lifeArea.love.meta.title':
     '{sign} Burcu Aşk Yorumu: İlişki ve Romantizm | 4mytarot',
   'horoscope.lifeArea.love.meta.description':
-    '{sign} burcu için bugünkü aşk yorumu: Yıldızlar ilişkin, bekârlar ve duygusal bağlar için neler söylüyor? Hemen keşfet.',
+    '{sign} burcu için bugünkü aşk yorumu: Yıldızlar ilişkiler, bekârlar ve duygusal bağlar için neler söylüyor? Hemen keşfet.',
   'horoscope.lifeArea.career.meta.title':
     '{sign} Burcu Kariyer Yorumu: İş ve Başarı | 4mytarot',
   'horoscope.lifeArea.career.meta.description':
@@ -6972,18 +6972,18 @@ export const tr = {
   'tarotOnline.howItWorks.step2.description': 'Soruna odaklan',
   'tarotOnline.howItWorks.step3.title': 'Kartlarını çek',
   'tarotOnline.howItWorks.step3.description': 'Online tarot kartlarını çek',
-  'tarotOnline.howItWorks.step4.title': 'Okumanı al',
-  'tarotOnline.howItWorks.step4.description': 'Anında kişisel yorumun',
+  'tarotOnline.howItWorks.step4.title': 'Yorumunu oku',
+  'tarotOnline.howItWorks.step4.description': 'Kartlarının anlamı anında karşında',
   'tarotOnline.whyUs.title': "Neden 4mytarot.com'da Online Tarot?",
   'tarotOnline.whyUs.text':
-    "4mytarot.com'da açık ve anlaşılır tarot okumaları alırsın – gizemli laflar yok. Kayıt olmadan hemen başlayabilir ve sana gerçekten yardımcı olan sezgisel ipuçları edinebilirsin.",
+    "4mytarot.com'da açık ve anlaşılır tarot yorumları alırsın – gizemli laflar yok. Kayıt olmadan hemen başlayabilir ve sana gerçekten yardımcı olan sezgisel ipuçları edinebilirsin.",
   'tarotOnline.faq.title': 'Online Tarot Hakkında Sık Sorulan Sorular',
   'tarotOnline.faq.free.question': 'Online tarot falı gerçekten ücretsiz mi?',
   'tarotOnline.faq.free.answer': 'Evet. Bu sayfada üç kart çekmek, kendi sorun için 3 kartlık açılım ve günün kartı ücretsizdir. Yalnızca Kelt Haçı gibi diğer açılımlar ve ek analizler ücretlidir; bu da her zaman önceden belirtilir.',
   'tarotOnline.faq.signup.question': 'Kayıt olmadan tarot kartı çekebilir miyim?',
-  'tarotOnline.faq.signup.answer': 'Evet. Hesaba ya da e-posta adresine ihtiyacın yok. Yalnızca bir kez en az 18 yaşında olduğunu onaylarsın. Yalnızca okumalarını kaydetmek istersen (Premium) bir hesap gerekir.',
+  'tarotOnline.faq.signup.answer': 'Evet. Hesaba ya da e-posta adresine ihtiyacın yok. Yalnızca bir kez en az 18 yaşında olduğunu onaylarsın. Yalnızca açılımlarını kaydetmek istersen (Premium) bir hesap gerekir.',
   'tarotOnline.faq.count.question': 'Kaç tarot kartı çekmeliyim?',
-  'tarotOnline.faq.count.answer': 'Başlangıç için üç kart yeterlidir: geçmiş, şimdi ve gelecek. Kısa bir günlük ipucu için tek kart, çok yönlü bir soru için beş ya da on kart uygundur; örneğin Kelt Haçı. Daha çok kart, okumayı daha doğru değil, daha uzun yapar.',
+  'tarotOnline.faq.count.answer': 'Başlangıç için üç kart yeterlidir: geçmiş, şimdi ve gelecek. Kısa bir günlük ipucu için tek kart, çok yönlü bir soru için beş ya da on kart uygundur; örneğin Kelt Haçı. Daha çok kart, yorumu daha doğru yapmaz, yalnızca uzatır.',
   'tarotOnline.faq.serious.question': 'Online tarot doğru çıkar mı?',
   'tarotOnline.faq.serious.answer': 'Kartlar rastgele çekilir; online da olsa elle karıştırılan destede de olsa bu böyledir. Geleceği bildirmezler ve bunu yapabildiklerine dair bilimsel bir kanıt yoktur. Yapabildikleri şey, sana üzerinde düşüneceğin bir görüntü ve bir soru vermektir. Bir yorumun sana uyup uymadığına sen karar verirsin.',
   'tarotOnline.faq.frequency.question': 'Ne sıklıkla tarot falı bakabilirim?',
@@ -7035,7 +7035,7 @@ export const tr = {
   'tarotOnline.spreads.basic.desc':
     'Geçmiş, bugün, gelecek – hayatındaki somut sorular için',
   'tarotOnline.spreads.basic.cards': '3 Kart',
-  'tarotOnline.spreads.basic.cta': 'Okumaya Başla',
+  'tarotOnline.spreads.basic.cta': 'Açılımı Başlat',
   'tarotOnline.spreads.loveCross.title': 'Aşk Haçı',
   'tarotOnline.spreads.loveCross.desc': 'Derin ilişki soruları için 5 kart',
   'tarotOnline.spreads.loveCross.cards': '5 Kart',
@@ -7056,13 +7056,13 @@ export const tr = {
   'tarotOnline.whatIsTarot.minorArcanaDesc': 'Gündelik Durumlar',
 
   // Tarot Online - How it Works (enhanced)
-  'tarotOnline.howItWorks.intro': 'Yukarıda kartlarını doğrudan bu sayfada çekersin. Ayrıntılı okumada ayrıca sorunu yazar ve bir açılım seçersin; yorum orada da hemen ekranda belirir.',
+  'tarotOnline.howItWorks.intro': 'Yukarıda kartlarını doğrudan bu sayfada çekersin. Ayrıntılı sürümde sorunu da yazar ve bir açılım seçersin; yorum orada da hemen ekranda belirir.',
 
   // Tarot Online - Comparison Section
   'tarotOnline.comparison.title': 'Online Tarot mu, Geleneksel Tarot mu?',
   'tarotOnline.comparison.subtitle':
     'Neden giderek daha fazla kişi kartlarını online çekiyor?',
-  'tarotOnline.comparison.traditional.title': 'Geleneksel Okuma',
+  'tarotOnline.comparison.traditional.title': 'Yüz Yüze Tarot Okuması',
   'tarotOnline.comparison.online.title': "4mytarot.com'da Online",
   'tarotOnline.comparison.appointment.traditional': 'Randevu gerekli',
   'tarotOnline.comparison.appointment.online': 'Her zaman erişilebilir',
@@ -7073,13 +7073,13 @@ export const tr = {
   'tarotOnline.comparison.interpretation.traditional': 'Öznel yorum',
   'tarotOnline.comparison.interpretation.online': 'Tutarlı analiz',
   'tarotOnline.comparison.archive.traditional': 'Sonradan tekrar bakma imkânı yok',
-  'tarotOnline.comparison.archive.online': 'Okumalarını kaydet',
+  'tarotOnline.comparison.archive.online': 'Açılımlarını kaydet',
 
   // Tarot Online - Extended FAQ
   'tarotOnline.faq.spreads.question':
-    '3 ve 5 kartlık okumalar arasındaki fark nedir?',
+    '3 ve 5 kartlık açılımlar arasındaki fark nedir?',
   'tarotOnline.faq.spreads.answer':
-    '3 kartlık okuma geçmişe, bugüne ve olası gidişata bakar – hızlıca yön bulmak için ideal. 5 kartlık okuma (Aşk Haçı) engeller ve gizli etkiler gibi ek bakış açıları sunar – daha karmaşık sorular için birebir.',
+    '3 kartlık açılım geçmişe, bugüne ve olası gidişata bakar – hızlıca yön bulmak için ideal. 5 kartlık açılım (Aşk Haçı) engeller ve gizli etkiler gibi ek bakış açıları sunar – daha karmaşık sorular için birebir.',
   'tarotOnline.faq.experience.question': 'Tarot deneyimine ihtiyacım var mı?',
   'tarotOnline.faq.experience.answer':
     'Hayır, platformumuz her kartı anlaşılır biçimde açıklar. Ön bilgi olmadan da net yorumlar alırsın – sembollerin dilini senin için çeviriyoruz.',
@@ -7099,7 +7099,7 @@ export const tr = {
 
   'tarotFree.freeFeatures.title': 'Neler Ücretsiz?',
   'tarotFree.freeFeatures.subtitle': 'Başlamak için ihtiyacın olan her şey',
-  'tarotFree.freeFeatures.reading.title': '3 Kartlık Okuma',
+  'tarotFree.freeFeatures.reading.title': '3 Kartlık Açılım',
   'tarotFree.freeFeatures.reading.desc': 'Geçmiş, Bugün, Gelecek – ücretsiz',
   'tarotFree.freeFeatures.daily.title': 'Günün Kartı',
   'tarotFree.freeFeatures.daily.desc': 'Günlük ilham, tamamen ücretsiz',
@@ -7112,7 +7112,7 @@ export const tr = {
   'tarotFree.whyFree.subtitle': 'Ücretsiz sürümümüzün avantajları',
   'tarotFree.whyFree.anytime': 'Her zaman kullanılabilir – gece gündüz',
   'tarotFree.whyFree.anonymous': 'Tamamen anonim – kişisel veri gerekmiyor',
-  'tarotFree.whyFree.instant': 'Anında okuma – bekleme yok',
+  'tarotFree.whyFree.instant': 'Anında yorum – bekleme yok',
   'tarotFree.whyFree.test': 'Denemek için ideal – hiçbir risk yok',
   'tarotFree.whyFree.quality': 'Kaliteli yorumlar – ücretsiz olmasına rağmen',
 
@@ -7120,20 +7120,20 @@ export const tr = {
   'tarotFree.comparison.subtitle': 'Tüm özelliklere şeffaf bir bakış',
   'tarotFree.comparison.free.title': 'Ücretsiz Özellikler',
   'tarotFree.comparison.premium.title': 'Premium Avantajları',
-  'tarotFree.comparison.feature.threeCard': '3 Kartlık Okuma',
+  'tarotFree.comparison.feature.threeCard': '3 Kartlık Açılım',
   'tarotFree.comparison.feature.dailyCard': 'Günün Kartı',
-  'tarotFree.comparison.feature.fiveCard': '5 Kartlık Okuma (Aşk Haçı)',
+  'tarotFree.comparison.feature.fiveCard': '5 Kartlık Açılım (Aşk Haçı)',
   'tarotFree.comparison.feature.celtic': 'Kelt Haçı (10 Kart)',
   'tarotFree.comparison.feature.decision': 'Karar Aynası',
   'tarotFree.comparison.feature.astro': 'Kişiselleştirilmiş Astro Sinerji',
-  'tarotFree.comparison.feature.save': 'Okumaları Kaydet',
+  'tarotFree.comparison.feature.save': 'Açılımları Kaydet',
   'tarotFree.comparison.feature.impulse': 'Aylık İlham Mesajları',
   'tarotFree.comparison.moreInfo': 'Premium Hakkında Daha Fazla',
 
   'tarotFree.faq.title': 'Sık Sorulan Sorular',
   'tarotFree.faq.reallyFree.question': 'Gerçekten ücretsiz mi?',
   'tarotFree.faq.reallyFree.answer':
-    'Evet! 3 kartlık okuma ve günün kartı her zaman ücretsiz – gizli ücret ya da zorunlu abonelik yok.',
+    'Evet! 3 kartlık açılım ve günün kartı her zaman ücretsiz – gizli ücret ya da zorunlu abonelik yok.',
   'tarotFree.faq.signup.question': 'Kayıt olmam gerekiyor mu?',
   'tarotFree.faq.signup.answer':
     'Hayır, hemen başlayabilirsin. Ücretsiz özellikler için kayıt gerekmiyor.',
@@ -7142,10 +7142,10 @@ export const tr = {
     'Hayır. İsteğe bağlı premium özellikler sunuyoruz, ama temel özellikler her zaman ücretsiz kalıyor.',
   'tarotFree.faq.difference.question': 'Premium ile fark nedir?',
   'tarotFree.faq.difference.answer':
-    'Premium; genişletilmiş okumalar (5+ kart), astrolojik kişiselleştirme, kaydetme özelliği ve aylık ilham mesajları sunar. Temel okuma ücretsiz kalır.',
+    'Premium; genişletilmiş açılımlar (5+ kart), astrolojik kişiselleştirme, kaydetme özelliği ve aylık ilham mesajları sunar. Temel açılım ücretsiz kalır.',
   'tarotFree.faq.data.question': 'Verilerime ne olur?',
   'tarotFree.faq.data.answer':
-    'Ücretsiz özellikleri kayıt olmadan kullanırken hiçbir kişisel veri saklanmaz. Soruların ve okumaların tamamen anonim kalır.',
+    'Ücretsiz özellikleri kayıt olmadan kullanırken hiçbir kişisel veri saklanmaz. Soruların ve açılımların tamamen anonim kalır.',
 
   // Chinese Zodiac Overview
   'chineseZodiac.overview.badge': 'Çin Astrolojisi',
@@ -7156,7 +7156,7 @@ export const tr = {
   'chineseZodiac.overview.info.title': 'Çin burcun nedir?',
   'chineseZodiac.overview.info.description':
     'Çin burcun, 12 yıllık döngü içinde doğduğun yıla göre belirlenir. Her burç bir elemente (Ağaç, Ateş, Toprak, Metal, Su) ve Yin ya da Yang kutbuna bağlıdır.',
-  'chineseZodiac.overview.meta.title': 'Çin Burçları: 12 Hayvan Burcu ve Anlamları | 4mytarot',
+  'chineseZodiac.overview.meta.title': 'Çin Burçları: Yıllara Göre 12 Hayvan ve Hesaplama',
   'chineseZodiac.overview.meta.description':
     'Çin burçlarını keşfet: 12 hayvan burcunun karakter özellikleri, şanslı sayıları, şanslı renkleri ve uyumu. Doğum yılına göre Çin burcunu hemen öğren.',
 
@@ -7166,7 +7166,7 @@ export const tr = {
 
   // Tarot Online - System Stats Section
   'tarotOnline.stats.badge': 'Sistemimiz rakamlarla',
-  'tarotOnline.stats.title': 'Her okumada daha derin içgörüler',
+  'tarotOnline.stats.title': 'Her açılımda daha derin içgörüler',
   'tarotOnline.stats.variants.value': '22.500+',
   'tarotOnline.stats.variants.label': 'Metin varyantı',
   'tarotOnline.stats.variants.desc': 'Benzersiz yorumlar',
@@ -7182,15 +7182,15 @@ export const tr = {
   'tarotOnline.stats.tagline':
     'Her kart için 36 farklı metin modülü. Matematiksel olarak benzersiz.',
   'tarotOnline.stats.stylesNote':
-    '6 stil: Doğrudan, Akıcı, Düşünceli, Mistik, Çağdaş ve Empatik – hiçbir okuma birbirine benzemez',
+    '6 stil: Doğrudan, Akıcı, Düşünceli, Mistik, Çağdaş ve Empatik – hiçbir yorum diğerine benzemez',
   'tarotOnline.comparison.depth.traditional': 'Bir kişinin bilgisiyle sınırlı',
   'tarotOnline.comparison.depth.online': '22.500+ yorum varyantı',
 
   // Why Us Page
   'whyUs.meta.title':
-    'Neden 4mytarot? 22.500+ Varyantla Benzersiz Okumalar',
+    'Neden 4mytarot? 22.500+ Varyantla Benzersiz Tarot Yorumları',
   'whyUs.meta.description':
-    'Tarot sistemimizi benzersiz kılan ne? 22.500+ metin varyantı, 6 dil, 6 farklı anlatım stili ve her okumada kişisel, tutarlı yorumlar. Hemen keşfet.',
+    'Tarot sistemimizi benzersiz kılan ne? 22.500+ metin varyantı, 6 dil, 6 farklı anlatım stili ve her açılımda kişisel, tutarlı yorumlar. Hemen keşfet.',
   'whyUs.hero.badge': 'Matematiksel olarak benzersiz',
   'whyUs.hero.title': 'Neden 4mytarot.com?',
   'whyUs.hero.subtitle':
@@ -7225,7 +7225,7 @@ export const tr = {
   'whyUs.math.contexts.desc': 'Düz, Ters, Tavsiye, Aşk, Kariyer ve Maneviyat.',
   'whyUs.math.styles.title': '6 Stil Yönü',
   'whyUs.math.styles.desc':
-    'Doğrudan, Akıcı, Düşünceli, Mistik, Çağdaş ve Empatik – her okuma türü için.',
+    'Doğrudan, Akıcı, Düşünceli, Mistik, Çağdaş ve Empatik – her açılım türü için.',
   'whyUs.math.languages.title': '6 Dil',
   'whyUs.math.languages.desc':
     'Almanca, İngilizce, İspanyolca, Fransızca, İtalyanca ve Türkçe.',
@@ -7260,7 +7260,7 @@ export const tr = {
   'whyUs.styles.empathic.desc':
     'Duygusal olarak destekleyen ve cesaretlendiren şefkatli, özenli sözler.',
   'whyUs.styles.tagline':
-    '6 stil arasından rastgele seçim sayesinde hiçbir okuma diğerine benzemez.',
+    '6 stil arasından rastgele seçim sayesinde hiçbir yorum diğerine benzemez.',
   'whyUs.compare.title': 'Bizi farklı kılan',
   'whyUs.compare.subtitle': 'Diğer online tarot platformlarıyla karşılaştırma.',
   'whyUs.compare.feature': 'Özellik',
@@ -7272,7 +7272,7 @@ export const tr = {
   'whyUs.compare.chineseZodiac': 'Çin burcu',
   'whyUs.compare.sixLanguages': '6 dil mevcut',
   'whyUs.compare.moonSign': 'Ay burcu desteği',
-  'whyUs.compare.saveReadings': 'Okumaları kaydet',
+  'whyUs.compare.saveReadings': 'Açılımları kaydet',
   'whyUs.compare.freeStart': 'Ücretsiz başlangıç',
   'whyUs.vsHuman.badge': 'Objektif analiz',
   'whyUs.vsHuman.title': 'İnsan danışmanlara kıyasla',
@@ -7292,12 +7292,12 @@ export const tr = {
     'Kişisel önyargı yok – yalnızca sembollerin dili.',
   'whyUs.finalCta.title': 'Farkı yaşa',
   'whyUs.finalCta.subtitle':
-    'Şimdi ücretsiz 3 kartlık okuma ile başla ve kendin gör.',
+    'Şimdi ücretsiz 3 kartlık açılım ile başla ve kendin gör.',
 
   // WhyUs - Fusion Section
   'whyUs.fusion.badge': 'Tarot + Astroloji',
   'whyUs.fusion.title': 'Tarot Astrolojiyle Buluşuyor',
-  'whyUs.fusion.subtitle': 'Her okuma kişisel astro profilinle bağlantılıdır.',
+  'whyUs.fusion.subtitle': 'Her açılım kişisel astro profilinle bağlantılıdır.',
   'whyUs.fusion.sun.title': 'Güneş Burcu',
   'whyUs.fusion.sun.desc': 'Temel kişiliğin ve yaşam enerjin.',
   'whyUs.fusion.moon.title': 'Ay Burcu',
@@ -7356,7 +7356,7 @@ export const tr = {
   'whyUs.synthesis.badge': 'Premium Özellik',
   'whyUs.synthesis.title': 'Kişisel Özet',
   'whyUs.synthesis.subtitle':
-    'Her premium okumanın sonunda yapay zekâ destekli bir genel değerlendirme alırsın.',
+    'Her premium açılımın sonunda yapay zekâ destekli bir genel değerlendirme alırsın.',
   'whyUs.synthesis.step1': 'Kart çek',
   'whyUs.synthesis.step2': 'Astro eşleştirme',
   'whyUs.synthesis.step3': 'Element uyumu',
@@ -7364,12 +7364,12 @@ export const tr = {
   'whyUs.synthesis.step5': 'Özet',
   'whyUs.synthesis.features.title': 'Neler kazanıyorsun',
   'whyUs.synthesis.features.narrative': 'Tüm içgörülerin akıcı bir özeti',
-  'whyUs.synthesis.features.astro': 'Okuman için astrolojik bağlam',
-  'whyUs.synthesis.features.trends': 'Geçmiş okumalardaki eğilimlerle bağlantı',
+  'whyUs.synthesis.features.astro': 'Açılımın için astrolojik bağlam',
+  'whyUs.synthesis.features.trends': 'Geçmiş açılımlardaki eğilimlerle bağlantı',
   'whyUs.synthesis.features.pdf': 'Saklamak için PDF olarak indir',
   'whyUs.synthesis.premiumCta.title': 'Daha derin içgörülerin kilidini aç',
   'whyUs.synthesis.premiumCta.desc':
-    'Premium ile her okumadan sonra sana özel, yapay zekâ destekli bir özet alırsın.',
+    'Premium ile her açılımdan sonra sana özel, yapay zekâ destekli bir özet alırsın.',
 
   // SEO Keyword Additions Phase 2-4
   'guide.beginners.badge': 'Yeni Başlayanlar İçin',
@@ -7387,7 +7387,7 @@ export const tr = {
   'guide.beginners.step3.title': 'Tarot Okumayı Öğren',
   'guide.beginners.step3.desc':
     'Basit bir soruyla başla. Kartları zihninde karıştır, sezgilerinle çek ve anlamlarını oku.',
-  'guide.beginners.cta': 'İlk okumanı başlat',
+  'guide.beginners.cta': 'İlk açılımını başlat',
 
   'faqPage.interpret.q': 'Tarot kartları nasıl yorumlanır?',
   'faqPage.interpret.a':
@@ -7417,36 +7417,36 @@ export const tr = {
     'Kelt Haçı, 10 kartla en derin açılımdır. Sorunun tüm yönlerini aydınlatır.',
 
   // My Readings Page
-  'myReadings.title': 'Okumalarım',
-  'myReadings.subtitle': 'Kayıtlı tarot okumaların',
-  'myReadings.loading': 'Okumalar yükleniyor...',
-  'myReadings.empty': 'Henüz kayıtlı okuman yok',
-  'myReadings.emptyDesc': 'Bir okuma başlat ve burada görmek için kaydet.',
-  'myReadings.startReading': 'Okuma başlat',
-  'myReadings.newReading': 'Yeni okuma',
+  'myReadings.title': 'Açılımlarım',
+  'myReadings.subtitle': 'Kayıtlı tarot açılımların',
+  'myReadings.loading': 'Açılımlar yükleniyor...',
+  'myReadings.empty': 'Henüz kayıtlı açılımın yok',
+  'myReadings.emptyDesc': 'Bir açılım yap ve burada görmek için kaydet.',
+  'myReadings.startReading': 'Açılımı başlat',
+  'myReadings.newReading': 'Yeni açılım',
   'myReadings.noQuestion': 'Soru sorulmadı',
-  'myReadings.deleteTitle': 'Okuma silinsin mi?',
-  'myReadings.deleteConfirm': 'Bu okuma kalıcı olarak silinecek.',
+  'myReadings.deleteTitle': 'Açılım silinsin mi?',
+  'myReadings.deleteConfirm': 'Bu açılım kalıcı olarak silinecek.',
   'myReadings.cancel': 'İptal',
   'myReadings.delete': 'Sil',
   'myReadings.details': 'Ayrıntılar',
   'myReadings.deleted': 'Silindi',
-  'myReadings.deletedDesc': 'Okuma başarıyla silindi.',
+  'myReadings.deletedDesc': 'Açılım başarıyla silindi.',
   'myReadings.error': 'Hata',
   'myReadings.expiredTitle': 'Aktif abonelik yok',
   'myReadings.expiredDesc':
-    'Premium erişimin sona erdi. Premium okumalara artık ulaşamıyorsun.',
+    'Premium erişimin sona erdi. Premium açılımlara artık ulaşamıyorsun.',
   'myReadings.expiredCta': "Premium'u Keşfet",
 
   // TarotResult - Save/Error Toasts
   'tarotResult.loginRequired': 'Giriş gerekli',
-  'tarotResult.loginRequiredDesc': 'Okumaları kaydetmek için giriş yap.',
+  'tarotResult.loginRequiredDesc': 'Açılımları kaydetmek için giriş yap.',
   'tarotResult.saved': 'Kaydedildi!',
-  'tarotResult.savedDesc': 'Okuman kaydedildi.',
+  'tarotResult.savedDesc': 'Açılımın kaydedildi.',
   'tarotResult.error': 'Hata',
   'tarotResult.savedButton': 'Kaydedildi',
-  'tarotResult.saveReading': 'Okumayı kaydet',
-  'tarotResult.myReadings': 'Okumalarım',
+  'tarotResult.saveReading': 'Açılımı kaydet',
+  'tarotResult.myReadings': 'Açılımlarım',
 
   // Legung - Perspective Preview
   'reading.perspective.currentQuestion': 'Şu an ne görünüyor?',
@@ -7556,7 +7556,7 @@ export const tr = {
 
   // --- appended by responsive/i18n sweep (2 keys) ---
   'common.generating': "Oluşturuluyor...",
-  'dashboard.viewReading': "Okumayı görüntüle",
+  'dashboard.viewReading': "Açılımı görüntüle",
 
   // --- appended by responsive/i18n sweep (8 keys) ---
   'astro.sunSign': "Güneş burcu",

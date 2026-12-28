@@ -51,15 +51,14 @@ describe('lastmod of code-based pages', () => {
     expect(codeContentModified({ key: 'spread', spread: 'newYear' }, 'en') < '2026-12-26').toBe(true)
   })
 
-  it('dates the horoscope hub by its newest section (monthly, then yearly 2027) in the five newer languages only', () => {
-    expect(codeContentModified({ key: 'horoscopesOverview' }, 'de')).toBe('2026-12-08')
-    for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'horoscopesOverview' }, l)).toBe('2026-12-14')
+  it('dates the horoscope hub by its newest explainer in every language', () => {
+    for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'horoscopesOverview' }, l)).toBe('2026-12-28')
   })
 
   it('dates the western sign profiles by the long profiles in the five non-German languages only', () => {
     expect(codeContentModified({ key: 'westernSign' }, 'de')).toBe('2026-12-09')
     for (const l of ['en', 'es', 'it', 'fr', 'tr'] as const) expect(codeContentModified({ key: 'westernSign' }, l)).toBe('2026-12-14')
-    expect(codeContentModified({ key: 'westernSigns' }, 'en')).toBe('2026-12-09')
+    expect(codeContentModified({ key: 'westernSigns' }, 'en')).toBe('2026-12-28')
   })
 
   it('has well-formed release dates in a plausible range', () => {

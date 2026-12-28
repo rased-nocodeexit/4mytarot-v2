@@ -205,7 +205,7 @@ export const extras = defineStrings({
   tr: {
     pdf: {
       noReplacement: 'Profesyonel danışmanlığın yerini tutmaz.',
-      annualTitle: 'Yıllık Okuma {year}',
+      annualTitle: 'Yıllık Açılım {year}',
       astroTitle: 'Astro-Profil Analizin',
       astroSubtitle: 'Burç kombinasyonuna dayanan kişilik analizi',
       astroDisclaimer: 'Bu analiz iç gözlem ve eğlence amaçlıdır.',

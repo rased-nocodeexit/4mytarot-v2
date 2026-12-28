@@ -135,7 +135,7 @@ const COPY: Record<Locale, Copy> = {
       reading: ['3 kart tarot falı', 'Aşk, kariyer ya da bir karar için açılım.'],
       firstCard: ['Tek kart tarot çek', 'Bir kart, bir mesaj: en hızlı başlangıç.'],
       tarotOnline: ['Ücretsiz online tarot falı bak', 'Üç kart çek ve anlamlarını hemen oku, kayıt olmadan.'],
-      tarotFree: ["4mytarot'ta neler ücretsiz?", "Ücretsiz okumalar ve Premium'un ekledikleri."],
+      tarotFree: ["4mytarot'ta neler ücretsiz?", "Ücretsiz açılımlar ve Premium'un ekledikleri."],
     },
     toolsTitle: 'Tarot ve astroloji hesaplayıcıları',
     tools: {

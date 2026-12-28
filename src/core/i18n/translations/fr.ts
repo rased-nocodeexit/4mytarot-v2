@@ -2262,7 +2262,7 @@ export const fr = {
   'legung.result.reversed': 'Inversée',
   'legung.result.moonSign': 'Signe lunaire (symbolique)',
   'legung.result.moonSignTooltip':
-    "Ton signe lunaire est calculé de façon symbolique à partir de ton mois de naissance. Il sert de source d'inspiration pour ta réflexion et ne constitue pas une interprétation astrologique exacte.",
+    'Ton signe lunaire est calculé à partir de ta date de naissance, à midi si l’heure n’est pas connue. Il sert de source d’inspiration pour ta réflexion et ne constitue pas une interprétation astrologique exacte.',
   'legung.result.moonImpulseTitle': 'Inspiration émotionnelle',
   'legung.result.moonImpulse.aries': [
     "Ta Lune en Bélier apporte une initiative courageuse à cette lecture. Fais confiance à ton instinct et n'hésite pas à tracer de nouveaux chemins.",
@@ -3321,7 +3321,7 @@ export const fr = {
     'Le signe lunaire représente ton cœur émotionnel – ta façon de ressentir, de réagir et de te comporter dans tes relations.',
   'moonSignsPage.symbolicNote': 'Calcul symbolique',
   'moonSignsPage.symbolicTooltip':
-    "Sur cette plateforme, le signe lunaire est calculé de façon symbolique à partir du mois de naissance. Il sert de source d'inspiration et ne constitue pas une interprétation astrologique exacte.",
+    'Dans le tirage de tarot, ton signe lunaire est calculé à partir de ta date de naissance, à midi si l’heure n’est pas connue. Il sert de source d’inspiration et ne constitue pas une interprétation astrologique exacte.',
   'moonSignsPage.introTitle': "Qu'est-ce que le signe lunaire ?",
   'moonSignsPage.introText':
     'Alors que ton signe solaire représente ton moi extérieur et ton identité consciente, le signe lunaire révèle ton monde intérieur – tes émotions, tes instincts et tes réactions inconscientes.',
@@ -5294,7 +5294,7 @@ export const fr = {
     "Le lexique complet du tarot : signification essentielle, pistes de réflexion et questions typiques pour les 78 cartes, du Mat au Roi de Deniers. Gratuit.",
 
   'moonSignsPage.meta.title':
-    'Signes lunaires : les 12 profils émotionnels | 4mytarot',
+    'Signe lunaire : signification des 12 signes lunaires',
   'moonSignsPage.meta.description':
     "Découvre ton signe lunaire et ce qu'il révèle de tes émotions et de tes relations. Les 12 signes lunaires expliqués, avec leur élément et leur lien au tarot.",
 
@@ -7364,7 +7364,7 @@ export const fr = {
   'chineseZodiac.overview.info.description':
     "Ton signe du zodiaque chinois dépend de ton année de naissance, dans un cycle de 12 ans. Chaque signe est associé à un élément (Bois, Feu, Terre, Métal, Eau) et à une polarité yin ou yang.",
   'chineseZodiac.overview.meta.title':
-    'Zodiaque chinois : les 12 signes et animaux | 4mytarot.com',
+    'Zodiaque chinois : 12 animaux, années et calculateur',
   'chineseZodiac.overview.meta.description':
     'Découvre les 12 signes du zodiaque chinois : caractère, chiffres et couleurs porte-bonheur, compatibilités. Trouve ton animal selon ton année de naissance.',
 

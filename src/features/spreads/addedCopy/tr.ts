@@ -206,8 +206,8 @@ export const tr: AddedSpreadsCopy = {
       title: 'At nalı açılımı: modern tarotun bir klasiği',
       paragraphs: [
         'At nalı açılımı, modern tarot pratiğinin klasiklerinden biridir. Pek çok tarot kitabında ve kursunda yer alır, çoğu zaman da küçük farklarla: Bazıları son karta “sonuç”, bazıları “gelecek” der; bazıları da ortadaki pozisyonları değiştirir. Belgelenmiş tek bir mucidi yoktur. Kalıcı popülerliğini net yapısına ve at nalı imgesinin kendisine borçludur; pek çok insan at nalını şansla ve bir ucu açık kalan bir yolla ilişkilendirir. Türkiye’de de sıkça “at nalı tarot falı” diye aranan bu düzen, yedi kartla dengeli bir genel bakış sunar.',
-        'Yedi kart V harfi ya da bir yay biçiminde dizilir: Sol kolun tepesinden aşağıya, kıvrımın en alt noktasına ve oradan sağ kolun tepesine doğru. İlk iki kart, geçmiş ve şimdi, okumayı zamana bağlar. Ortadaki üç kart – gizli etkiler, engeller ve çevre – açılımın kalbini oluşturur: İlk bakışta görünmeyen ama durumu etkileyen şeyleri gösterirler. Son iki kart, tavsiye ve gidişat, yayı yapabileceklerine doğru açar.',
-        'At nalını, bir dönüm noktası olan bir hikâye gibi oku. Baştan başla ve yayı izle; ama eğrinin en alçak noktasındaki dördüncü kartta dur: Engeller buradadır ve okuma burada anlamaktan eyleme döner. Ardından ilk kartla son kartı karşılaştır. Geçmiş ve gidişat birbirini yansıtıyorsa eski bir kalıp tekrar ediyor olabilir; birbirinden çok farklıysa değişim zaten başlamış olabilir.',
+        'Yedi kart V harfi ya da bir yay biçiminde dizilir: Sol kolun tepesinden aşağıya, kıvrımın en alt noktasına ve oradan sağ kolun tepesine doğru. İlk iki kart, geçmiş ve şimdi, açılımı zamana bağlar. Ortadaki üç kart – gizli etkiler, engeller ve çevre – açılımın kalbini oluşturur: İlk bakışta görünmeyen ama durumu etkileyen şeyleri gösterirler. Son iki kart, tavsiye ve gidişat, yayı yapabileceklerine doğru açar.',
+        'At nalını, bir dönüm noktası olan bir hikâye gibi oku. Baştan başla ve yayı izle; ama eğrinin en alçak noktasındaki dördüncü kartta dur: Engeller buradadır ve açılım burada anlamaktan eyleme döner. Ardından ilk kartla son kartı karşılaştır. Geçmiş ve gidişat birbirini yansıtıyorsa eski bir kalıp tekrar ediyor olabilir; birbirinden çok farklıysa değişim zaten başlamış olabilir.',
       ],
     },
     tips: {
@@ -217,7 +217,7 @@ export const tr: AddedSpreadsCopy = {
         'Tavsiye kartını engeller kartıyla birlikte oku: Tavsiye genellikle tam da o engelin cevabıdır.',
         'Gidişatı değişmez bir kehanet olarak değil, olası bir yol olarak gör ve oraya gitmek isteyip istemediğini kendine sor.',
         'Çevre pozisyonunda belirli insanları ve etkileri düşün – ama kartın birinin gizli düşüncelerini değil, bir enerjiyi anlattığını unutma.',
-        'Okumadan sonra somut bir adım not et. At nalı açılımı ilerlemek için tasarlanmıştır.',
+        'Açılımdan sonra somut bir adım not et. At nalı açılımı ilerlemek için tasarlanmıştır.',
       ],
     },
     faq: [
@@ -244,7 +244,7 @@ export const tr: AddedSpreadsCopy = {
       {
         question: 'At nalı açılımı ücretsiz mi, premium mu?',
         answer:
-          '4mytarot’ta at nalı açılımı premium kapsamındadır. Tek seferlik bir okumayla açabilir ya da abonelikle istediğin kadar kullanabilirsin. Önce tarot okumayı denemek istersen 3 Kartlık Açılım, Dört Element Açılımı ve Tarotla Rüya Tabiri ücretsizdir.',
+          '4mytarot’ta at nalı açılımı premium kapsamındadır. Tek seferlik satın almayla açabilir ya da abonelikle istediğin kadar kullanabilirsin. Önce tarot okumayı denemek istersen 3 Kartlık Açılım, Dört Element Açılımı ve Tarotla Rüya Tabiri ücretsizdir.',
       },
     ],
     situation: 'Durumunu birçok etki şekillendiriyor ve ileriye dönük somut bir tavsiye istiyorsun.',
@@ -299,7 +299,7 @@ export const tr: AddedSpreadsCopy = {
       title: 'Çakra açılımını okumak için ipuçları',
       items: [
         'Bir anlık sessizlikle ve istersen birkaç sakin nefesle başla; bu açılım düşünceli bir ruh hâlinde daha çok şey anlatır.',
-        'En tıkanmış görünen kartı ve en açık görünen kartı işaretle. Aralarındaki gerilim çoğu zaman okumanın özüdür.',
+        'En tıkanmış görünen kartı ve en açık görünen kartı işaretle. Aralarındaki gerilim çoğu zaman açılımın özüdür.',
         'Komşu pozisyonlara birlikte bak: Kök ve sakral, kalp ve boğaz, üçüncü göz ve taç çakra çoğu zaman ortak bir hikâye anlatır.',
         'Üst pozisyonlardaki birden fazla Büyük Arkana kartı büyük anlam sorularına, alt pozisyonlardaki çok sayıda Tılsımlar kartı ise pratik, gündelik temalara işaret edebilir.',
         'Önümüzdeki haftalar için odaklanacağın tek bir çakra teması seç; örneğin haftada bir kez onun hakkında birkaç satır yaz.',
@@ -329,7 +329,7 @@ export const tr: AddedSpreadsCopy = {
       {
         question: 'Çakra tarot açılımı premium kapsamında mı?',
         answer:
-          'Evet, çakra açılımı 4mytarot’ta premium bir açılımdır. Tek seferlik bir okumayla açabilir ya da abonelik kapsamında kullanabilirsin. Araç yedi kartı sırayla açar ve her çakra pozisyonunu açıklar; böylece kendi düşüncelerine odaklanabilirsin.',
+          'Evet, çakra açılımı 4mytarot’ta premium bir açılımdır. Tek seferlik satın almayla açabilir ya da abonelik kapsamında kullanabilirsin. Araç yedi kartı sırayla açar ve her çakra pozisyonunu açıklar; böylece kendi düşüncelerine odaklanabilirsin.',
       },
     ],
     situation: 'Güvenden anlama kadar tüm hayat temalarına kapsamlı bir iç bakış atmak istiyorsun.',
@@ -374,7 +374,7 @@ export const tr: AddedSpreadsCopy = {
       title: 'Gölge çalışması nereden geliyor?',
       paragraphs: [
         'Gölge kavramı, kişiliğin kendimizde görmek istemediğimiz kısımları için bu terimi kullanan İsviçreli psikiyatr Carl Gustav Jung’a dayanır. Son yıllarda “gölge çalışması”, bu fikir üzerine kurulan ve günlük yazmaktan meditasyona uzanan öz düşünme pratiklerinin yaygın adı hâline geldi. Bunun tarotla birleştirilmesi modern bir uygulamadır: Kartlar, kelimelere dökülmesi zor olanı konuşmayı kolaylaştıran imgeler sunar.',
-        'Gölge çalışması açılımı beş adımlık yumuşak bir yay izler. Gölgenin kendisiyle başlar, ardından kökenini ve onu bugün neyin tetiklediğini sorar. Dördüncü kart, gizli armağan, okumayı tersine çevirir: Reddedilen yanın içinde yaşayan gücü arar. Son kart, bütünleşme, bu yanın kontrolü ele geçirmeden sana ait olmasına nasıl izin verebileceğini önerir.',
+        'Gölge çalışması açılımı beş adımlık yumuşak bir yay izler. Gölgenin kendisiyle başlar, ardından kökenini ve onu bugün neyin tetiklediğini sorar. Dördüncü kart, gizli armağan, açılımı tersine çevirir: Reddedilen yanın içinde yaşayan gücü arar. Son kart, bütünleşme, bu yanın kontrolü ele geçirmeden sana ait olmasına nasıl izin verebileceğini önerir.',
         'Açılımı yavaşça ve şefkatle oku. İlk üç kart rahatsız edici gelebilir; bu normaldir, çünkü uzak tuttuğun bir şeye işaret ederler. Gizli armağan kartına gölge kartı kadar ağırlık ver; açılım yargıdan anlayışa doğru ilerlemek üzere kurulmuştur. Bütünleşme kartını her şeyi bir anda değiştirme talebi olarak değil, küçük bir adıma davet olarak al. Okuma çoğu zaman sonraki günlerde sessizce devam eder: Kendini eski tepkinin içinde yakaladığında kartların ne gösterdiğini hatırlarsın.',
       ],
     },
@@ -385,7 +385,7 @@ export const tr: AddedSpreadsCopy = {
         'Her kartın açıklamasını okumadan önce ona verdiğin ilk tepkiyi yaz. Direnç de bir bilgidir.',
         'Gölgenle, daha genç bir hâlinle konuşur gibi “sen” diye konuş; bu, tonu yumuşatır.',
         'Köken kartı derin bir yaraya dokunuyorsa dur. Devam etmek zorunda değilsin, hele yalnız başına hiç değil; çalışmanın bu kısmına bir terapist eşlik edebilir.',
-        'Her okumayı seni topraklayan bir şeyle bitir: bir yürüyüş, bir fincan çay ya da minnettar olduğun şeyler hakkında birkaç satır.',
+        'Her açılımı seni topraklayan bir şeyle bitir: bir yürüyüş, bir fincan çay ya da minnettar olduğun şeyler hakkında birkaç satır.',
       ],
     },
     faq: [
@@ -402,17 +402,17 @@ export const tr: AddedSpreadsCopy = {
       {
         question: 'Açılım acı veren anıları gün yüzüne çıkarırsa ne yapmalıyım?',
         answer:
-          'İhtiyaç duyduğun her an dur. Okumayı kapatabilir, ara verebilir ve başka bir gün dönebilirsin – ya da hiç dönmeyebilirsin. Gölge çok ağır geliyorsa önce gizli armağan kartına bak. Bir anı seninle kalıyor ya da tekrar tekrar aklına geliyorsa onu tek başına taşımak yerine güvendiğin biriyle ya da bir uzmanla paylaş.',
+          'İhtiyaç duyduğun her an dur. Açılımı kapatabilir, ara verebilir ve başka bir gün dönebilirsin – ya da hiç dönmeyebilirsin. Gölge çok ağır geliyorsa önce gizli armağan kartına bak. Bir anı seninle kalıyor ya da tekrar tekrar aklına geliyorsa onu tek başına taşımak yerine güvendiğin biriyle ya da bir uzmanla paylaş.',
       },
       {
         question: 'Bu açılımla ne sıklıkla gölge çalışması yapmalıyım?',
         answer:
-          'Az, çoktur. Bir tema üzerine yapılan tek bir okuma ve ardından birkaç hafta boyunca kendini gündelik hayatta gözlemlemek, sık yapılan okumalardan genellikle daha fazla içgörü verir. Pek çok kişi, tanıdık bir tepki yeniden alevlendiğinde tetikleyicinin ya da bütünleşme adımının değişip değişmediğini görmek için açılıma geri döner.',
+          'Az, çoktur. Bir tema üzerine yapılan tek bir açılım ve ardından birkaç hafta boyunca kendini gündelik hayatta gözlemlemek, sık yapılan açılımlardan genellikle daha fazla içgörü verir. Pek çok kişi, tanıdık bir tepki yeniden alevlendiğinde tetikleyicinin ya da bütünleşme adımının değişip değişmediğini görmek için açılıma geri döner.',
       },
       {
         question: 'Gölge çalışması açılımı ücretsiz mi?',
         answer:
-          'Gölge çalışması açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik bir okumayla açabilir ya da abonelik kapsamında kullanabilirsin. Bu açılım zaman ve özen istediği için notlarını saklamaya değer; böylece okumaları daha sonra karşılaştırabilir ve gölgenle ilişkinin nasıl değiştiğini görebilirsin.',
+          'Gölge çalışması açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik satın almayla açabilir ya da abonelik kapsamında kullanabilirsin. Bu açılım zaman ve özen istediği için notlarını saklamaya değer; böylece açılımları daha sonra karşılaştırabilir ve gölgenle ilişkinin nasıl değiştiğini görebilirsin.',
       },
     ],
     situation: 'Kendindeki bir tepki ya da kalıp seni şaşırtıyor ve onu şefkatle anlamak istiyorsun.',
@@ -495,7 +495,7 @@ export const tr: AddedSpreadsCopy = {
       {
         question: 'Kariyer tarot açılımı premium mu?',
         answer:
-          'Evet, kariyer açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik bir okumayla açabilir ya da abonelikle dilediğin kadar kullanabilirsin. Araç beş kartı açar ve her pozisyonu kısaca açıklar; senden beklenen yalnızca net bir soru ve biraz sessiz zaman.',
+          'Evet, kariyer açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik satın almayla açabilir ya da abonelikle dilediğin kadar kullanabilirsin. Araç beş kartı açar ve her pozisyonu kısaca açıklar; senden beklenen yalnızca net bir soru ve biraz sessiz zaman.',
       },
     ],
     situation: 'İş hayatında yerinde sayıyorsun ve somut bir sonraki adım arıyorsun.',
@@ -513,11 +513,11 @@ export const tr: AddedSpreadsCopy = {
       'Bir yol ayrımındasın ve neyin gerçekten önemli olduğunu sorguluyorsun.',
       'Büyük bir hedefin var ve onun gündelik hayatına nasıl yansıyabileceğini görmek istiyorsun.',
       'Bir konuyu yalnızca yüzeyde değil, tüm katmanlarıyla anlamak istiyorsun.',
-      'Bir okuma için bir saat ya da daha fazla zaman ayırmaya hazırsın.',
+      'Bir açılım için bir saat ya da daha fazla zaman ayırmaya hazırsın.',
       'Tarotun Kabala ile ilişkisini merak ediyorsun ve bunu uygulamada keşfetmek istiyorsun.',
     ],
     notFor:
-      'Hızlı ya da günlük sorular için bu açılım fazla büyüktür; 3 Kartlık Açılım ya da 5 kartlık Kelt Haçı daha uygundur. Somut bir karar için Karar Aynası daha odaklıdır. Hayatının tüm alanlarına tek bir okumada bakmak istiyorsan Astrolojik Evler Açılımı daha geniş bir ufuk sunar.',
+      'Hızlı ya da günlük sorular için bu açılım fazla büyüktür; 3 Kartlık Açılım ya da 5 kartlık Kelt Haçı daha uygundur. Somut bir karar için Karar Aynası daha odaklıdır. Hayatının tüm alanlarına tek bir açılımda bakmak istiyorsan Astrolojik Evler Açılımı daha geniş bir ufuk sunar.',
     questions: [
       'Hayatımın bu evresinde özünde ne söz konusu?',
       'Uzun zamandır taşıdığım fikri nasıl hayata geçirebilirim?',
@@ -552,11 +552,11 @@ export const tr: AddedSpreadsCopy = {
     tips: {
       title: 'Hayat Ağacı açılımını okumak için ipuçları',
       items: [
-        'Kendine en az bir saat ayır ve okumayı adım adım yaz; on kartı aynı anda akılda tutmak zordur.',
+        'Kendine en az bir saat ayır ve yorumunu adım adım yaz; on kartı aynı anda akılda tutmak zordur.',
         'Önce orta sütunu oku – Keter, Tiphareth, Yesod, Malkuth. Bu dört kart konunun omurgasını verir.',
         'Karşılıklı çiftleri birlikte oku: Chesed ile Geburah, Netzach ile Hod. Biri çok güçlü, diğeri zayıfsa dengenin nerede bozulduğunu sor.',
         'Numaralı bir kart, numarasına denk gelen sefirotta çıkarsa (örneğin Tiphareth’te bir altılı) bunu o temanın şu sıralar özellikle belirgin olduğuna dair bir işaret olarak al.',
-        'Okumayı her zaman Malkuth’la, yani somut bir adımla bitir; büyük sorular ancak gündelik hayatta karşılık bulduğunda anlam kazanır.',
+        'Açılımı her zaman Malkuth’la, yani somut bir adımla bitir; büyük sorular ancak gündelik hayatta karşılık bulduğunda anlam kazanır.',
       ],
     },
     faq: [
@@ -568,7 +568,7 @@ export const tr: AddedSpreadsCopy = {
       {
         question: 'Bu açılım için Kabala bilmem gerekir mi?',
         answer:
-          'Hayır. Her pozisyonun ne anlama geldiğini anlatan kısa bir açıklaması vardır ve sefirotların adları yalnızca yol göstericidir. Kabala’yı ya da Golden Dawn geleneğini merak ediyorsan açılım iyi bir başlangıç noktası olabilir, ama okuma için ön bilgi şart değildir. Yapıyı anlamak en çok yavaşlamana ve kartlar arasındaki ilişkilere bakmana yardım eder.',
+          'Hayır. Her pozisyonun ne anlama geldiğini anlatan kısa bir açıklaması vardır ve sefirotların adları yalnızca yol göstericidir. Kabala’yı ya da Golden Dawn geleneğini merak ediyorsan açılım iyi bir başlangıç noktası olabilir, ama açılım için ön bilgi şart değildir. Yapıyı anlamak en çok yavaşlamana ve kartlar arasındaki ilişkilere bakmana yardım eder.',
       },
       {
         question: 'Hayat Ağacı açılımı ile Kelt Haçı arasındaki fark nedir?',
@@ -583,7 +583,7 @@ export const tr: AddedSpreadsCopy = {
       {
         question: 'Hayat Ağacı açılımı premium mu?',
         answer:
-          'Evet, Hayat Ağacı açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik bir okumayla açabilir ya da abonelik kapsamında kullanabilirsin. Araç on kartı ağacın biçiminde açar ve her sefirotu açıklar; böylece dikkatini tamamen kendi konuna verebilirsin.',
+          'Evet, Hayat Ağacı açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik satın almayla açabilir ya da abonelik kapsamında kullanabilirsin. Araç on kartı ağacın biçiminde açar ve her sefirotu açıklar; böylece dikkatini tamamen kendi konuna verebilirsin.',
       },
     ],
     situation: 'Büyük bir hayat sorusunu en derin dürtüden gündelik hayata kadar incelemek istiyorsun.',
@@ -596,7 +596,7 @@ export const tr: AddedSpreadsCopy = {
       'Astrolojik evler tarot açılımı: 12 ev için 12 kart, benlik ve değerlerden ortaklık, misyon ve iç dünyaya kadar hayatının tüm alanlarına bir bakış.',
     bestFor: 'Tüm hayat alanlarına bakış, örneğin doğum gününde',
     purpose:
-      'Astrolojik evler tarot açılımı, doğum haritasının on iki evini tarota taşır. On iki kartın her biri bir eve yerleşir ve bir hayat alanını temsil eder: benlik, değerler, iletişim, yuva, neşe, gündelik hayat, ortaklık, dönüşüm, ufuklar, misyon, topluluk ve iç dünya. Böylece hayatının bütününe tek bir okumada bakarsın: Neler canlı, neler sessiz, hangi alanlar birbirini etkiliyor? Bu açılım için doğum haritana ya da astroloji bilgisine ihtiyacın yok; doğum günün ya da yeni bir yaşam evresi gibi dönüm noktaları için özellikle uygundur.',
+      'Astrolojik evler tarot açılımı, doğum haritasının on iki evini tarota taşır. On iki kartın her biri bir eve yerleşir ve bir hayat alanını temsil eder: benlik, değerler, iletişim, yuva, neşe, gündelik hayat, ortaklık, dönüşüm, ufuklar, misyon, topluluk ve iç dünya. Böylece hayatının bütününe tek bir açılımda bakarsın: Neler canlı, neler sessiz, hangi alanlar birbirini etkiliyor? Bu açılım için doğum haritana ya da astroloji bilgisine ihtiyacın yok; doğum günün ya da yeni bir yaşam evresi gibi dönüm noktaları için özellikle uygundur.',
     whenToUse: [
       'Doğum gününde ya da yeni bir yaşam yılının başında hayatına genel bir bakış atmak istiyorsun.',
       'Hayatının hangi alanının şu sıralar en çok ilgi istediğini merak ediyorsun.',
@@ -642,7 +642,7 @@ export const tr: AddedSpreadsCopy = {
     tips: {
       title: 'Astrolojik evler açılımını okumak için ipuçları',
       items: [
-        'Okumaya en az bir saat ayır ve her ev için bir iki cümle not al; on iki kart ancak yazıya döküldüğünde bir bütün oluşturur.',
+        'Açılıma en az bir saat ayır ve her ev için bir iki cümle not al; on iki kart ancak yazıya döküldüğünde bir bütün oluşturur.',
         'Önce en çok dikkatini çeken üç evi işaretle, sonra kalanlara bak. Bu, ayrıntılarda kaybolmanı önler.',
         'Karşılıklı evleri çift olarak oku: 1 ve 7, 4 ve 10, 6 ve 12 çoğu zaman en çok şey anlatan çiftlerdir.',
         'Aynı seriden kartların hangi evlerde toplandığına bak: Birkaç Kupalar kartı duygusal temaları, birkaç Kılıçlar kartı ise zihinsel gerilimleri öne çıkarabilir.',
@@ -668,12 +668,12 @@ export const tr: AddedSpreadsCopy = {
       {
         question: 'On iki kartı nasıl aklımda tutabilirim?',
         answer:
-          'Hepsini birden aklında tutmaya çalışma. Her evi ayrı ayrı oku ve bir cümlelik bir not al. Sonra karşılıklı çiftlere ve en canlı ile en sessiz evlere bak. Pek çok kişi okumayı iki oturuma böler: önce 1’den 6’ya kadar olan evler, sonra 7’den 12’ye kadar olanlar.',
+          'Hepsini birden aklında tutmaya çalışma. Her evi ayrı ayrı oku ve bir cümlelik bir not al. Sonra karşılıklı çiftlere ve en canlı ile en sessiz evlere bak. Pek çok kişi açılımı iki oturuma böler: önce 1’den 6’ya kadar olan evler, sonra 7’den 12’ye kadar olanlar.',
       },
       {
         question: 'Astrolojik evler açılımı premium mu?',
         answer:
-          'Evet, astrolojik evler açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik bir okumayla açabilir ya da abonelik kapsamında kullanabilirsin. Araç on iki kartı çark biçiminde açar ve her evin temasını kısaca açıklar.',
+          'Evet, astrolojik evler açılımı 4mytarot’ta premium kapsamındadır. Tek seferlik satın almayla açabilir ya da abonelik kapsamında kullanabilirsin. Araç on iki kartı çark biçiminde açar ve her evin temasını kısaca açıklar.',
       },
     ],
     situation: 'Hayatının tüm alanlarına, örneğin doğum gününde, kapsamlı bir bakış atmak istiyorsun.',
