@@ -121,3 +121,15 @@ describe('normalizeSuitNamesDeep', () => {
     expect(normalizeSuitNamesDeep('de', row)).toBe(row)
   })
 })
+
+describe('Turkish texts', () => {
+  it('calls the page of a suit "Prens", like the card headings', () => {
+    expect(normalizeSuitNames('tr', 'Değnek Uşağı, yeni bir başlangıç.')).toBe('Asaların Prensi, yeni bir başlangıç.')
+    expect(normalizeSuitNames('tr', 'Asaların Uşağı ve Kupa Uşağı')).toBe('Asaların Prensi ve Kupaların Prensi')
+    expect(normalizeSuitNames('tr', 'Tılsım破uşağı, somut')).toBe('Tılsımların Prensi, somut')
+  })
+  it('leaves addresses and other words alone', () => {
+    const text = '[kart](/tr/sozluk/kupalar-usag-tarot-lexikon/) sarayın uşağı'
+    expect(normalizeSuitNames('tr', text)).toBe(text)
+  })
+})

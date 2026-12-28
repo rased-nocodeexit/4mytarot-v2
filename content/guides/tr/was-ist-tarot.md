@@ -42,7 +42,7 @@ Bir okumada Büyük Arkana kartı çıktığında, konu genellikle o günün hav
 - **Kılıçlar:** düşünceler, kararlar, çatışmalar
 - **Tılsımlar:** para, iş, beden, somut sonuçlar
 
-Her seride Ası'ndan Onlusu'na kadar on sayı kartı ve dört [saray kartı](/tr/tarot-kartlari/saray-kartlari/) vardır: Prens, Şövalye, Kraliçe ve Kral. Saray kartları çoğu zaman bir kişiyi ya da senin içindeki bir tutumu anlatır. Kupaların Kraliçesi şefkatli bir dinleyiciyi, Kılıçların Şövalyesi ise hızlı ama düşüncesiz bir çıkışı akla getirebilir.
+Her seride As'tan Onlu'ya kadar on sayı kartı ve dört [saray kartı](/tr/tarot-kartlari/saray-kartlari/) vardır: Prens, Şövalye, Kraliçe ve Kral. Saray kartları çoğu zaman bir kişiyi ya da senin içindeki bir tutumu anlatır. Kupaların Kraliçesi şefkatli bir dinleyiciyi, Kılıçların Şövalyesi ise hızlı ama düşüncesiz bir çıkışı akla getirebilir.
 
 ## Tarot nasıl çalışır?
 

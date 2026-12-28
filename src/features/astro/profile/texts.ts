@@ -204,7 +204,7 @@ export const INSIGHTS_TEXTS: PerLocale<{
     regenerateBtn: 'Yeni Analiz',
     generating: 'Analiz oluşturuluyor...',
     premiumTeaser: 'Kişilik profilinin tamamını aç',
-    premiumCta: 'Premium Aç',
+    premiumCta: 'Premium’u Aç',
     noSigns: 'Analizini almak için önce güneş ve ay burcunu gir.',
     freeTeaser: 'Bu ayrıntılı analiz yalnızca premium üyelere açık.',
   },
@@ -265,7 +265,7 @@ export const STRENGTHS_TEXTS: PerLocale<{
     weaknessesTitle: 'Gölge Tarafların',
     growthLabel: 'Gelişim Potansiyeli',
     premiumTeaser: 'Güçlü ve zayıf yönlerin analizini keşfet',
-    premiumCta: 'Premium Aç',
+    premiumCta: 'Premium’u Aç',
     generateFirst: 'Önce kişilik profilini oluştur',
   },
 }
@@ -320,7 +320,7 @@ export const RELATIONSHIP_TEXTS: PerLocale<TextPanelTexts> = {
     title: 'İlişki Profili',
     subtitle: 'İdeal partnerlerin ve ilişki dinamiklerin',
     premiumTeaser: 'Hangi burçların sana en uygun olduğunu ve ilişkilerde nasıl davrandığını keşfet',
-    premiumCta: 'Premium Aç',
+    premiumCta: 'Premium’u Aç',
     generateFirst: 'Önce kişilik profilini oluştur',
   },
 }
@@ -365,7 +365,7 @@ export const CAREER_TEXTS: PerLocale<TextPanelTexts> = {
     title: 'Kariyer ve Yaşam Yolu',
     subtitle: 'Doğum haritana göre',
     premiumTeaser: 'Astrolojik profiline hangi kariyer yollarının uyduğunu keşfet',
-    premiumCta: 'Premium Aç',
+    premiumCta: 'Premium’u Aç',
     generateFirst: 'Önce kişilik profilini oluştur',
   },
 }

@@ -21,7 +21,15 @@ import { MONTHLY_HOROSCOPE_SEGMENT } from '@/routes/monthly'
 import { LOCALES, type Locale } from '@/routes/locales'
 import { monthlyCopy } from './copy'
 import { backgroundRows, skyRows } from './rows'
-import { eventDays, monthSky, moonDaysIn } from './sky'
+import { eventDays, monthSky, moonDaysIn, type MonthSky } from './sky'
+import { zoneDayKey } from '@/features/calendar/astro'
+import { zoneOf } from '@/features/calendar/zone'
+
+/** A German key day in another language's calendar: the Sun's late-evening ingress is the next day in Türkiye. */
+const localKeyDay = (sky: MonthSky, d: { date: string; title: string }, locale: Locale) => {
+  const sun = sky.events.find((e) => e.kind === 'ingress' && e.body === 'sun' && e.day === d.date)
+  return sun && d.title.startsWith('Sonne') ? zoneDayKey(new Date(sun.time), zoneOf(locale)) : d.date
+}
 
 /** Whole words (or word prefixes with `prefix`), Unicode-aware: \b only knows ASCII letters. */
 const words = (list: string[], flags = 'iu', prefix = false) =>
@@ -298,16 +306,16 @@ for (const locale of LOCALES) {
             expect(chars / de, `${sign}: ${chars} vs ${de}`).toBeGreaterThanOrEqual(0.8)
             expect(chars / de, `${sign}: ${chars} vs ${de}`).toBeLessThanOrEqual(1.35)
             expect(signText(issue, sign).join(' ').split(/\s+/).length, sign).toBeGreaterThanOrEqual(300)
-            expect(issue.signs[sign].keyDays.map((d) => d.date), sign).toEqual(german.signs[sign].keyDays.map((d) => d.date))
+            expect(issue.signs[sign].keyDays.map((d) => d.date), sign).toEqual(german.signs[sign].keyDays.map((d) => localKeyDay(sky, d, locale)))
           }
           expect(issue.hubOverview.length).toBe(german.hubOverview.length)
         })
       }
 
       it('dates key days on computed events of the month (or the Moon in the sign), in order', () => {
-        const days = eventDays(sky)
+        const days = eventDays(sky, zoneOf(locale))
         for (const sign of ZODIAC_ORDER) {
-          const moon = moonDaysIn(sky, sign)
+          const moon = moonDaysIn(sky, sign, zoneOf(locale))
           const list = issue.signs[sign].keyDays
           for (const d of list) {
             expect(d.date.startsWith(`${key}-`), `${sign} ${d.date}`).toBe(true)
@@ -319,14 +327,14 @@ for (const locale of LOCALES) {
       })
 
       it('quotes only days of computed events, and no day of another month', () => {
-        const days = eventDays(sky)
+        const days = eventDays(sky, zoneOf(locale))
         const wrong: string[] = []
         const texts = [
           ...issue.hubOverview.map((p) => ({ p, moon: new Set<string>() })),
           { p: issue.hubIntro, moon: new Set<string>() },
           ...ZODIAC_ORDER.flatMap((sign) => {
             const s = issue.signs[sign]
-            const moon = moonDaysIn(sky, sign)
+            const moon = moonDaysIn(sky, sign, zoneOf(locale))
             return [...signText(issue, sign), s.description, s.teaser].map((p) => ({ p, moon }))
           }),
         ]

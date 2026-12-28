@@ -10,8 +10,9 @@ import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { Glyph, cardClass, labelCapsClass } from '@/features/astro/lumen'
 import { intlLocale } from '@/features/astro/shared'
-import { PHASES, SIGNS, shiftMonth, zurichDayKey } from '@/features/calendar/astro'
+import { PHASES, SIGNS, shiftMonth, zoneDayKey } from '@/features/calendar/astro'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
+import { MoonDownloads } from '@/features/calendar/downloads'
 import { HAIR_COPY } from '@/features/calendar/hairCopy'
 import { nextHairDays } from '@/features/calendar/hairDays'
 import { HairNextDays } from '@/features/calendar/hairUi'
@@ -19,6 +20,7 @@ import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { calendarNow, getMoonMonth, getSkyNow } from '@/features/calendar/server'
 import { MainPhases, MonthLinks, MoonDisc, MoonTable, RelatedLinks, SIGN_SYMBOL, formatDateTime } from '@/features/calendar/ui'
 import { MoonYearLinks } from '@/features/calendar/yearUi'
+import { zoneOf } from '@/features/calendar/zone'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -40,20 +42,21 @@ async function resolveLocale(props: Props): Promise<Locale> {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const locale = await resolveLocale(props)
-  const { year } = await calendarNow()
+  const { year } = await calendarNow(zoneOf(locale))
   const c = calendarCopy(locale).moon
   return pageMetadata({ locale, route: { key: 'moonCalendar' }, title: c.hubMetaTitle(year), description: c.hubMetaDescription })
 }
 
 export default async function MoonCalendarPage(props: Props) {
   const locale = await resolveLocale(props)
-  const now = await calendarNow()
+  const zone = zoneOf(locale)
+  const now = await calendarNow(zone)
   const following = shiftMonth(now.year, now.month, 1)
   const [{ t }, data, nextData, sky] = await Promise.all([
     getTranslator(locale),
-    getMoonMonth(now.year, now.month),
-    getMoonMonth(following.year, following.month),
-    getSkyNow(now.iso),
+    getMoonMonth(now.year, now.month, zone),
+    getMoonMonth(following.year, following.month, zone),
+    getSkyNow(now.iso, zone),
   ])
   const copy = calendarCopy(locale)
   const c = copy.moon
@@ -64,7 +67,7 @@ export default async function MoonCalendarPage(props: Props) {
   const { moon } = sky
   const phase = moon.day.phase
   const hair = HAIR_COPY[locale]
-  const hairDays = nextHairDays([...data.days, ...nextData.days], zurichDayKey(new Date(now.iso)), 6)
+  const hairDays = nextHairDays([...data.days, ...nextData.days], zoneDayKey(new Date(now.iso), zone), 6, zone)
   const faq = [...c.faq, ...hair.faq]
 
   return (
@@ -168,6 +171,8 @@ export default async function MoonCalendarPage(props: Props) {
         <div className="mt-6">
           <MoonYearLinks locale={locale} years={[now.year, now.year + 1]} label={yc.next.yearsTitle} />
         </div>
+        {/* From October on people look for the coming year's calendar. */}
+        <MoonDownloads locale={locale} year={now.month >= 10 ? now.year + 1 : now.year} named className="mt-6" />
       </PageSection>
 
       <PageSection id="moon-phases" title={c.phasesTitle} intro={<p>{c.phasesIntro}</p>}>

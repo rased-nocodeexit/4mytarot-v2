@@ -2218,7 +2218,7 @@ export const forYou = defineStrings({
           title: 'Kart İstatistikleri',
           subtitle: 'En sık çektiğin tarot kartları bir bakışta',
           noData: 'Henüz veri yok. İlk okumana başla!',
-          startReading: 'Okuma Başlat',
+          startReading: 'Açılımı Başlat',
           cardsDrawn: 'Çekilen Kartlar',
           readings: 'Okumalar',
           impulses: 'Haftalık İlhamlar',
@@ -2541,11 +2541,11 @@ export const forYou = defineStrings({
       moonPhase: {
         new_moon: 'Yeni ay',
         waxing_crescent: 'Hilal',
-        first_quarter: 'İlk çeyrek',
-        waxing_gibbous: 'Şişkin ay',
+        first_quarter: 'İlk dördün',
+        waxing_gibbous: 'Büyüyen şişkin ay',
         full_moon: 'Dolunay',
         waning_gibbous: 'Küçülen şişkin ay',
-        last_quarter: 'Son çeyrek',
+        last_quarter: 'Son dördün',
         waning_crescent: 'Küçülen hilal',
       },
       elementInterpretation: {

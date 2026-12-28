@@ -9,7 +9,7 @@ import { href } from '@/routes/registry'
 import { NotFoundContent, type NotFoundTexts } from '@/shell/NotFoundContent.client'
 import { themeInitScript } from '@/shell/ThemeToggle'
 import { fontVariables } from '@/ui/fonts'
-import './globals.css'
+import './site.css'
 
 /** The <title> comes from NotFoundContent (it follows the language of the URL). */
 export const metadata: Metadata = {

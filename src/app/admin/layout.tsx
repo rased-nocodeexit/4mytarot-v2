@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { themeInitScript } from '@/shell/ThemeToggle'
 import { fontVariables } from '@/ui/fonts'
-import '../globals.css'
+import './admin.css'
 
 /**
  * Root layout of the admin CMS (its own <html>, separate from the public [lang] tree:

@@ -2,11 +2,11 @@ import { Geist, Instrument_Serif } from 'next/font/google'
 
 /**
  * Atelier type pairing, self-hosted at build time by next/font (no request to Google).
- * Only the latin files are preloaded; latin-ext (Turkish ş/ğ/İ etc.) loads on demand
- * through its unicode-range @font-face.
+ * `subsets` names the files to preload, on every page: only latin. The latin-ext files
+ * (Turkish ş/ğ/İ etc.) are still in the CSS and load on demand through their unicode-range.
  */
 export const display = Instrument_Serif({
-  subsets: ['latin', 'latin-ext'],
+  subsets: ['latin'],
   weight: '400',
   style: ['normal', 'italic'],
   variable: '--font-display',
@@ -14,7 +14,7 @@ export const display = Instrument_Serif({
 })
 
 export const body = Geist({
-  subsets: ['latin', 'latin-ext'],
+  subsets: ['latin'],
   variable: '--font-body',
   display: 'swap',
 })

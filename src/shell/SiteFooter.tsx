@@ -48,7 +48,7 @@ function ColumnTitle({ children }: { children: string }) {
  */
 export function SiteFooter({ nav, social }: { nav: NavModel; social: SocialLinkView[] }) {
   return (
-    <footer className="relative isolate mt-24 overflow-hidden">
+    <footer className="relative isolate mt-24 overflow-hidden [contain-intrinsic-size:auto_70rem] [content-visibility:auto]">
       <div aria-hidden className="absolute inset-x-0 top-0 h-px bg-[linear-gradient(90deg,transparent,var(--aura-2)_30%,var(--aura-1)_50%,var(--aura-2)_70%,transparent)] opacity-60" />
       <div aria-hidden className="aurora pointer-events-none absolute inset-x-0 -bottom-40 -z-10 h-[30rem] opacity-50 blur-3xl" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">

@@ -1335,7 +1335,7 @@ const tr: CalendarCopy = {
   navMoonCalendar: 'Ay takvimi',
   navRetrogrades: 'Retro gezegenler',
   months: ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'],
-  timeNote: 'Tüm saatler Orta Avrupa saatine göredir (Zürih, CET/CEST) ve astronomik olarak hesaplanmıştır.',
+  timeNote: 'Tüm saatler Türkiye saatine (TSİ, UTC+3) göredir ve astronomik olarak hesaplanmıştır.',
   related: {
     title: 'Keşfetmeye devam et',
     moonSigns: ['Ay burçları', 'Ay burcunun duygu dünyan hakkında anlattıkları.'],
@@ -1456,7 +1456,7 @@ const tr: CalendarCopy = {
       {
         question: 'Ay takvimi nasıl hesaplanıyor?',
         answer:
-          'Tüm değerler astronomik olarak hesaplanır; elle ya da bir yapay zekâ tarafından yazılmaz: evreler, aydınlanma ve Ay burçları hassas bir efemeris modelinden gelir. Ay burcu, Ay’ın tropikal zodyaktaki konumudur. Tüm saatler Avrupa/Zürih saat dilimine (CET/CEST) göredir.',
+          'Tüm değerler astronomik olarak hesaplanır; elle ya da bir yapay zekâ tarafından yazılmaz: evreler, aydınlanma ve Ay burçları hassas bir efemeris modelinden gelir. Ay burcu, Ay’ın tropikal zodyaktaki konumudur. Tüm saatler ve gün sınırları Türkiye saatine (TSİ, UTC+3) göredir.',
       },
       {
         question: 'Bir günün Ay burcu ne anlama gelir?',
@@ -1476,7 +1476,7 @@ const tr: CalendarCopy = {
       {
         question: 'Saatler neden başka takvimlerden farklı?',
         answer:
-          'Birçok takvim başka bir saat dilimi (ör. UTC veya ABD saati) kullanır ya da boşlukta Ay’ı farklı tanımlar. Bizim saatlerimiz yaz saati dahil Orta Avrupa için geçerlidir.',
+          'Birçok takvim başka bir saat dilimi (ör. UTC veya ABD saati) kullanır ya da boşlukta Ay’ı farklı tanımlar. Bizim saatlerimiz yıl boyunca Türkiye saatidir (UTC+3).',
       },
     ],
     ctaTitle: 'Sorunu getir',

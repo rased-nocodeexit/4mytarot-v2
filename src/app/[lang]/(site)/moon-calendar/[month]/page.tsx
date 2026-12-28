@@ -11,12 +11,14 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
+import { MoonDownloads } from '@/features/calendar/downloads'
 import { HAIR_COPY } from '@/features/calendar/hairCopy'
 import { HairMonth } from '@/features/calendar/hairUi'
 import { MoonYearPage, moonYearMetadata } from '@/features/calendar/MoonYearPage'
 import { calendarNow, getMoonMonth } from '@/features/calendar/server'
 import { isCalendarMonthIndexable } from '@/features/sitemap/policy'
 import { MainPhases, MonthNav, MoonDisc, MoonTable, RelatedLinks, formatDateTime } from '@/features/calendar/ui'
+import { zoneOf } from '@/features/calendar/zone'
 import { getTranslator } from '@/i18n/server'
 import { featuredCalendarYears, isCalendarYear, monthSlug, parseMonthSlug } from '@/routes/calendar'
 import { isLocale, type Locale } from '@/routes/locales'
@@ -69,7 +71,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const name = monthName(locale, month)
   // Same rule as the sitemap: months from last year to three years ahead are indexable, the
   // others noindex, follow (calendarNow is cached briefly, so the robots tag moves with the year).
-  const { year: currentYear } = await calendarNow()
+  const { year: currentYear } = await calendarNow(zoneOf(locale))
   return pageMetadata({
     locale,
     route: { key: 'moonCalendarMonth', year, month },
@@ -82,7 +84,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 export default async function MoonCalendarMonthPage(props: Props) {
   const { locale, year, month } = await resolveParams(props)
   if (month === null) return <MoonYearPage locale={locale} year={year} />
-  const [{ t }, data] = await Promise.all([getTranslator(locale), getMoonMonth(year, month)])
+  const [{ t }, data] = await Promise.all([getTranslator(locale), getMoonMonth(year, month, zoneOf(locale))])
   const copy = calendarCopy(locale)
   const c = copy.moon
   const name = monthName(locale, month)
@@ -129,6 +131,7 @@ export default async function MoonCalendarMonthPage(props: Props) {
         <div className="mt-8">
           <MonthNav locale={locale} year={year} month={month} />
         </div>
+        <MoonDownloads locale={locale} year={year} named className="mt-6" />
       </PageSection>
 
       <PageSection id="hair" title={HAIR_COPY[locale].monthTitle(name, year)} intro={<p>{HAIR_COPY[locale].intro}</p>}>

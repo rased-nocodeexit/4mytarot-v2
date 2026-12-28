@@ -75,7 +75,7 @@ async function main() {
       const langRows = rows.filter((r) => r.lang === lang)
       for (const r of langRows) {
         const names = [r.cardName, TABLES[lang]?.[r.cardId]?.name].filter(Boolean) as string[]
-        const liveSlug = liveSet.has(r.slug) ? r.slug : names.map(lexiconSlug).find((s) => liveSet.has(s))
+        const liveSlug = liveSet.has(r.slug) ? r.slug : names.map((name) => lexiconSlug(name)).find((s) => liveSet.has(s))
         if (!liveSlug) {
           // Not live before either (e.g. an entry that was always unpublished) — leave it alone.
           if (!r.isPublished) unmatched.push(`${lang} #${r.cardId} ${r.slug}`)

@@ -86,7 +86,7 @@ export const TR_2027_02: MonthlyIssue = {
         'Parada Uranüs yeni kıvılcımlar getiriyor. Ek gelir fikirlerini içgüdüyle hemen yakalamak yerine iyice incele. Satürn ve Neptün Koç burcunda, on ikinci evinde duruyor: Gece aklına düşen her endişe gün ışığında ayakta kalmaz.',
       ],
       wellbeing: [
-        '18 Şubat’tan itibaren Güneş Balık burcunda, arkadaşlık evinde. Güvendiğin insanlarla geçen bir akşam seni tek başına verdiğin her moladan daha çok tazeleyebilir. 21 Şubat’ta Mars Aslan burcuna, ev evine geçiyor. Orada ortam hareketlenebilir. Yine de evini dinlenme alanı olarak koru ve büyük tadilat planlarını Mars yeniden ileri gidene kadar ertele.',
+        '19 Şubat’tan itibaren Güneş Balık burcunda, arkadaşlık evinde. Güvendiğin insanlarla geçen bir akşam seni tek başına verdiğin her moladan daha çok tazeleyebilir. 21 Şubat’ta Mars Aslan burcuna, ev evine geçiyor. Orada ortam hareketlenebilir. Yine de evini dinlenme alanı olarak koru ve büyük tadilat planlarını Mars yeniden ileri gidene kadar ertele.',
       ],
       keyDays: [
         { date: '2027-02-06', title: 'Kova burcunda yeni ay', text: 'Kariyer evinde Güneş tutulması: Hangi yöne doğru gelişmek istediğini not et.' },
@@ -223,7 +223,7 @@ export const TR_2027_02: MonthlyIssue = {
       keyDays: [
         { date: '2027-02-03', title: 'Venüs Oğlak burcuna geçiyor', text: 'Yönetici gezegenin ev alanına taşınıyor. Başkalarını davet etmeden önce kendine güzel bir köşe yarat.' },
         { date: '2027-02-06', title: 'Kova burcunda yeni ay', text: 'Gönül evinde Güneş tutulması: Neyi yeniden keyifle yapmak istiyorsun?' },
-        { date: '2027-02-18', title: 'Güneş Balık burcuna geçiyor', text: 'Gündelik iş öne çıkıyor. Haftan seni düzenlemeden önce sen haftanı düzenle.' },
+        { date: '2027-02-19', title: 'Güneş Balık burcuna geçiyor', text: 'Gündelik iş öne çıkıyor. Haftan seni düzenlemeden önce sen haftanı düzenle.' },
         { date: '2027-02-24', title: 'Ay senin burcunda', text: 'Denge ve güzellik günü. Uzun süredir ertelediğin bir kararı ver.' },
       ],
     },
@@ -338,8 +338,8 @@ export const TR_2027_02: MonthlyIssue = {
     },
     pisces: {
       description:
-        'Balık burcu Şubat 2027 aylık burç yorumu: Merkür burcunda geri, Güneş 18 Şubat’tan itibaren sende, dolunay ilişkiler evinde. Aşk ve kariyer.',
-      teaser: 'Merkür 9 Şubat’ta senin burcunda geri harekete başlıyor; 18 Şubat’ta Güneş’le birlikte kendi mevsimin açılıyor.',
+        'Balık burcu Şubat 2027 aylık burç yorumu: Merkür burcunda geri, Güneş 19 Şubat’tan itibaren sende, dolunay ilişkiler evinde. Aşk ve kariyer.',
+      teaser: 'Merkür 9 Şubat’ta senin burcunda geri harekete başlıyor; 19 Şubat’ta Güneş’le birlikte kendi mevsimin açılıyor.',
       overview: [
         '1 Şubat’ta Merkür senin burcuna geçiyor ve 9 Şubat’ta 5° Balık’ta durup ardından geri gitmeye başlıyor. Bu haftalarda düşüncelerin sık sık kendi etrafında dönüyor: Kim oldun ve neyi farklı yapmak istiyorsun? Bu bir kara kara düşünme değil, dürüst bir envanter. Aklına gelenleri yaz.',
         '18 Şubat’ı 19’una bağlayan gece Güneş senin burcuna geçiyor ve mevsimin başlıyor. Ondan önce, 6 Şubat’ta Kova’daki yeni ay, halkalı bir Güneş tutulması olarak on ikinci evine düşüyor. Ayın ilk yarısı böylece kapanışların ve vedaların zamanı. Şimdi bilinçli olarak bıraktığın şey, doğum günü ayınla birlikte gelmek isteyene yer açıyor.',
@@ -359,7 +359,7 @@ export const TR_2027_02: MonthlyIssue = {
         { date: '2027-02-01', title: 'Merkür Balık burcuna geçiyor', text: 'Merkür senin burcunda: Düşüncelerin daha imgesel, sözlerin daha kişisel.' },
         { date: '2027-02-08', title: 'Ay senin burcunda', text: 'Sezgine güvenebileceğin bir gün. Kendine zaman ayır.' },
         { date: '2027-02-09', title: 'Merkür geri harekete başlıyor', text: 'Merkür burcunda geri gidiyor. Gerçekten kastettiğini söyleyip söylemediğini kontrol et.' },
-        { date: '2027-02-18', title: 'Güneş Balık burcuna geçiyor', text: 'Mevsimin başlıyor. Henüz sessiz gelse de kendini göster.' },
+        { date: '2027-02-19', title: 'Güneş Balık burcuna geçiyor', text: 'Mevsimin başlıyor. Henüz sessiz gelse de kendini göster.' },
         { date: '2027-02-21', title: 'Başak burcunda dolunay', text: 'Karşıt burcunda Ay tutulması: İlişkiler dürüst bir denge istiyor.' },
       ],
     },

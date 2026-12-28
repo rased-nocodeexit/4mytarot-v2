@@ -260,7 +260,7 @@ export async function buildNavigation(locale: Locale): Promise<NavModel> {
       payments: t('footer.payments'),
       copyright: t('footer.copyright'),
       legal: t('footer.legal'),
-      skip: locale === 'de' ? 'Zum Inhalt springen' : 'Skip to content',
+      skip: locale === 'de' ? 'Zum Inhalt springen' : locale === 'tr' ? 'İçeriğe geç' : 'Skip to content',
     },
   }
 }

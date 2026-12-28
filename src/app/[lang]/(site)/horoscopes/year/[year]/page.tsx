@@ -12,6 +12,7 @@ import { yearlyTexts, type YearlyTexts } from '@core/data/yearlyHoroscopeContent
 import { ZODIAC_SIGNS } from '@core/data/zodiacSigns'
 import { yearlyCopy, type YearlyCopy } from '@/features/astro/yearly/copy'
 import { skyFacts } from '@/features/astro/yearly/rows'
+import { zoneOf } from '@/features/calendar/zone'
 import { getYearSky } from '@/features/astro/yearly/server'
 import { MethodNote, SkyFacts } from '@/features/astro/yearly/ui'
 import { GLYPH_CLASS, SignBadge, ZodiacWheel, cardClass, textGlyph } from '@/features/astro/lumen'
@@ -123,7 +124,7 @@ export default async function YearlyHoroscopeHubPage(props: Props) {
               <p key={p}>{p}</p>
             ))}
           </div>
-          <SkyFacts facts={skyFacts(sky, copy, intlLocale(locale))} />
+          <SkyFacts facts={skyFacts(sky, copy, intlLocale(locale), zoneOf(locale))} />
         </div>
       </PageSection>
 

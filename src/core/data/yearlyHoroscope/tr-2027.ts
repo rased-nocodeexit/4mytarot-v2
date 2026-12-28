@@ -40,7 +40,7 @@ export const TR_2027: YearlyTexts = {
         'Sonrasında hava daha pratik bir hâl alıyor: 26 Temmuz’dan itibaren gündelik işlerin ve seni ayakta tutan alışkanlıklar öne çıkıyor.',
       ],
       love: [
-        'Aşk açısından yılın ilk yarısı daha kolay. Jüpiter 26 Temmuz’a kadar 5. evinde, yani aşk, flört ve keyif alanında ilerliyor. 13 Nisan’da yeniden ileri harekete geçtiğinde sevgini açıkça göstermek çoğu zaman daha kolay gelebilir. En güzel dönem 20 Nisan–14 Mayıs arası: Venüs senin burcundan geçerken olduğun gibi görünmeye cesaret edebilirsin, olman gerektiğini sandığın gibi değil.',
+        'Aşk açısından yılın ilk yarısı daha kolay. Jüpiter 26 Temmuz’a kadar 5. evinde, yani aşk, flört ve keyif alanında ilerliyor. 13 Nisan’da yeniden ileri harekete geçtiğinde sevgini açıkça göstermek çoğu zaman daha kolay gelebilir. En güzel dönem 20 Nisan–15 Mayıs arası: Venüs senin burcundan geçerken olduğun gibi görünmeye cesaret edebilirsin, olman gerektiğini sandığın gibi değil.',
         'Burcundaki Satürn ilişkilerde seni daha ciddi kılıyor. Yarım yamalak şeylerin artık sana yetmediğini, nerede durduğunu bilmek istediğini fark edebilirsin. Partnerinle kimin neyi taşıyabileceğini açıkça konuştuğunda bu ciddi tavır bağı derinleştirebilir. Merkür 7–28 Ekim arasında geri hareketle 7. evine, yani ilişkiler alanına dönüyor. Yanlış anlaşılmalar o haftalarda her zamankinden kolay yaşanabilir; kırılmadan önce bir kez daha sormak işini kolaylaştırır.',
       ],
       career: [
@@ -65,7 +65,7 @@ export const TR_2027: YearlyTexts = {
         '26 Temmuz’dan sonra yıl hafifliyor ve daha oyunbaz bir tona bürünüyor, çünkü Jüpiter aşk ve keyif evine geçiyor.',
       ],
       love: [
-        'Aşk yılının iki yüzü var. İlk yarıda mesele romantizmden çok güven ve sığınak: Jüpiter 4. evinde, yani ev ve aile alanında duruyor; pek çok Boğa için bu dönem ortak bir yuvaya ya da aileye emek vermek anlamına gelebilir. Yönetici gezegenin Venüs 14 Mayıs–8 Haziran arasında senin burcunda. En çok sıcaklık yaydığın, insanlara daha rahat yaklaştığın haftalar bunlar.',
+        'Aşk yılının iki yüzü var. İlk yarıda mesele romantizmden çok güven ve sığınak: Jüpiter 4. evinde, yani ev ve aile alanında duruyor; pek çok Boğa için bu dönem ortak bir yuvaya ya da aileye emek vermek anlamına gelebilir. Yönetici gezegenin Venüs 15 Mayıs–8 Haziran arasında senin burcunda. En çok sıcaklık yaydığın, insanlara daha rahat yaklaştığın haftalar bunlar.',
         '26 Temmuz’dan itibaren Jüpiter 5. evinde, yani aşk, flört ve keyif alanında. Bu, bekârlar için de çiftler için de daha fazla oyuna, flörte ve paylaşılan neşeye kapı aralıyor. Merkür 7 ile 28 Ekim arasındaki geri hareketine ilişkiler evinde başlıyor. Eski tartışma konuları yeniden su yüzüne çıkarsa, onları ilk seferkinden daha sakin konuşmak için bir fırsat olarak görebilirsin.',
       ],
       career: [

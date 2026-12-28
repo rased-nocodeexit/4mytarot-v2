@@ -1,5 +1,5 @@
 import { moonSignOf, SIGNS } from '@/lib/astro';
-import { daysBetween, horoscopeYears, moonSignList, nextFullMoon, retrogradesNow, zurichTime, zurichToday } from '@/lib/cosmos';
+import { daysBetween, horoscopeYears, moonSignList, nextFullMoon, retrogradesNow, zoneTime, zoneToday } from '@/lib/cosmos';
 
 const moons = [
   { date: '2026-11-24', time: '2026-11-24T14:53:00Z' },
@@ -23,9 +23,9 @@ describe('full moon countdown', () => {
   });
 
   it('formats times in Zurich whatever the device zone', () => {
-    expect(zurichTime('2026-12-24T01:28:45Z', 'de')).toBe('02:28');
-    expect(zurichTime('2027-07-01T10:00:00Z', 'de')).toBe('12:00');
-    expect(zurichToday(new Date('2026-12-31T23:30:00Z'))).toBe('2027-01-01');
+    expect(zoneTime('2026-12-24T01:28:45Z', 'de')).toBe('02:28');
+    expect(zoneTime('2027-07-01T10:00:00Z', 'de')).toBe('12:00');
+    expect(zoneToday('de', new Date('2026-12-31T23:30:00Z'))).toBe('2027-01-01');
   });
 });
 

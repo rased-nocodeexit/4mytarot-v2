@@ -115,7 +115,7 @@ const DE: MonthlyCopy = {
   methodTitle: 'So entstehen diese Texte',
   method: [
     'Die Daten sind berechnet, nicht geschätzt: Mondphasen, Zeichenwechsel und Stillstände der Planeten stammen aus der astronomischen Bibliothek astronomy-engine, geozentrisch und im tropischen Tierkreis, so wie die westliche Astrologie rechnet. Alle Zeiten sind Schweizer Zeit.',
-    'Die Texte deuten diesen Himmel für jedes Sternzeichen einzeln: Ein Neumond im Steinbock fällt für jedes Zeichen in einen anderen Lebensbereich. Sie wurden von unserer Redaktion für jeden Monat neu geschrieben, nicht automatisch erzeugt.',
+    'Die Texte deuten diesen Himmel für jedes Sternzeichen einzeln: Ein Neumond im Steinbock fällt für jedes Zeichen in einen anderen Lebensbereich. Sie werden für jeden Monat KI-gestützt aus diesen Daten geschrieben; jedes genannte Datum wird automatisch mit dem berechneten Himmel verglichen.',
     'Ein Sonnenzeichen-Horoskop beschreibt Stimmungen und Themen, keine Ereignisse. Es kennt weder deinen Aszendenten noch deine Lage. Lies es als Anregung zur Selbstreflexion und zur Unterhaltung, nicht als Vorhersage. Bei Fragen zu Gesundheit, Geld oder Recht frag bitte Fachleute.',
   ],
   otherSigns: 'Die anderen Sternzeichen',
@@ -183,7 +183,7 @@ const EN: MonthlyCopy = {
   methodTitle: 'How these texts are made',
   method: [
     'The dates are calculated, not estimated: moon phases, sign changes and planetary stations come from the astronomical library astronomy-engine, geocentric and in the tropical zodiac, the way Western astrology works. All times are Central European Time (CET), which is six hours ahead of New York.',
-    'The texts read this sky for each sign separately: a New Moon in Capricorn falls into a different area of life for every sign. Our editors write them anew every month; they are not generated automatically.',
+    'The texts read this sky for each sign separately: a New Moon in Capricorn falls into a different area of life for every sign. They are written anew every month with AI assistance from these data, and every date they mention is checked automatically against the calculated sky.',
     'A sun-sign horoscope describes moods and themes, not events. It knows neither your rising sign nor your situation. Read it as a prompt for self-reflection and for fun, not as a prediction. For questions about health, money or legal matters, please ask a professional.',
   ],
   otherSigns: 'The other signs',
@@ -253,7 +253,7 @@ const FR: MonthlyCopy = {
   methodTitle: 'Comment ces textes sont écrits',
   method: [
     `Les dates sont calculées, pas estimées${NB}: phases de la Lune, changements de signe et stations des planètes proviennent de la bibliothèque astronomique astronomy-engine, en géocentrique et dans le zodiaque tropical, comme le veut l'astrologie occidentale. Toutes les heures sont à l'heure d'Europe centrale (CET), la même qu'en France, en Belgique et en Suisse.`,
-    `Les textes lisent ce ciel pour chaque signe séparément${NB}: une nouvelle lune en Capricorne touche un domaine de vie différent pour chaque signe. Notre rédaction les écrit à nouveau chaque mois, ils ne sont pas générés automatiquement.`,
+    `Les textes lisent ce ciel pour chaque signe séparément${NB}: une nouvelle lune en Capricorne touche un domaine de vie différent pour chaque signe. Ils sont écrits chaque mois avec l’aide de l’IA à partir de ces données, et chaque date citée est comparée automatiquement au ciel calculé.`,
     "Un horoscope du signe solaire décrit des ambiances et des thèmes, pas des événements. Il ne connaît ni ton ascendant ni ta situation. Lis-le comme une invitation à réfléchir et pour le plaisir, pas comme une prédiction. Pour toute question de santé, d'argent ou de droit, adresse-toi à un professionnel.",
   ],
   otherSigns: 'Les autres signes',
@@ -324,7 +324,7 @@ const IT: MonthlyCopy = {
   methodTitle: 'Come nascono questi testi',
   method: [
     "Le date sono calcolate, non stimate: fasi lunari, cambi di segno e stazioni dei pianeti provengono dalla libreria astronomica astronomy-engine, in prospettiva geocentrica e nello zodiaco tropicale, come vuole l'astrologia occidentale. Tutti gli orari sono nell'ora dell'Europa centrale (CET), la stessa dell'Italia.",
-    "I testi leggono questo cielo per ogni segno separatamente: una luna nuova in Capricorno tocca per ciascun segno un ambito di vita diverso. La nostra redazione li scrive da capo ogni mese, non sono generati automaticamente.",
+    "I testi leggono questo cielo per ogni segno separatamente: una luna nuova in Capricorno tocca per ciascun segno un ambito di vita diverso. Vengono scritti ogni mese con l’aiuto dell’IA a partire da questi dati, e ogni data citata viene confrontata automaticamente con il cielo calcolato.",
     "Un oroscopo del segno solare descrive atmosfere e temi, non eventi. Non conosce il tuo ascendente né la tua situazione. Leggilo come uno spunto per riflettere e per divertirti, non come una previsione. Per questioni di salute, soldi o diritto rivolgiti a un professionista.",
   ],
   otherSigns: 'Gli altri segni',
@@ -390,7 +390,7 @@ const ES: MonthlyCopy = {
   methodTitle: 'Cómo se escriben estos textos',
   method: [
     'Las fechas están calculadas, no estimadas: las fases lunares, los cambios de signo y las estaciones de los planetas proceden de la biblioteca astronómica astronomy-engine, en perspectiva geocéntrica y en el zodiaco tropical, como trabaja la astrología occidental. Todas las horas están en hora de Europa Central (CET), la misma que la hora peninsular de España.',
-    'Los textos interpretan este cielo para cada signo por separado: una luna nueva en Capricornio cae en un área de la vida distinta para cada signo. Nuestra redacción los escribe de nuevo cada mes; no se generan de forma automática.',
+    'Los textos interpretan este cielo para cada signo por separado: una luna nueva en Capricornio cae en un área de la vida distinta para cada signo. Se escriben cada mes con ayuda de IA a partir de estos datos, y cada fecha citada se compara automáticamente con el cielo calculado.',
     'Un horóscopo del signo solar describe estados de ánimo y temas, no acontecimientos. No conoce tu ascendente ni tu situación. Léelo como una invitación a reflexionar y como entretenimiento, no como una predicción. Para cuestiones de salud, dinero o derecho, consulta a un profesional.',
   ],
   otherSigns: 'Los demás signos',
@@ -446,9 +446,9 @@ const TR: MonthlyCopy = {
   careerTitle: 'Kariyer ve para',
   wellbeingTitle: 'İç denge',
   keyDaysTitle: (m) => `${MONTHS_TR[m - 1]} ayının önemli günleri`,
-  keyDaysIntro: 'Tarihler hesaplanmıştır ve Orta Avrupa saatine (CET) göredir. Senin için ne anlama gelebilecekleri bir yorumdur, kehanet değil.',
+  keyDaysIntro: 'Tarihler hesaplanmıştır ve Türkiye saatine göredir. Senin için ne anlama gelebilecekleri bir yorumdur, kehanet değil.',
   skyTitle: (y, m) => `${MONTHS_TR[m - 1]} ${y} gökyüzü`,
-  skyIntro: 'Bu olaylar tüm burçlar için geçerlidir. Hesaplanmıştır; saatler Orta Avrupa saatiyle (CET), Türkiye saati için 2 saat ekle.',
+  skyIntro: 'Bu olaylar tüm burçlar için geçerlidir. Hesaplanmıştır; tüm saatler Türkiye saatidir (TSİ).',
   skyLink: (m) => `${MONTHS_TR[m - 1]} ayının tüm gökyüzü`,
   backgroundTitle: 'Bütün ay boyunca',
   signsTitle: (m) => `${MONTHS_TR[m - 1]} ayında 12 burç`,
@@ -456,8 +456,8 @@ const TR: MonthlyCopy = {
   readMore: (s) => `${s} yorumunu oku`,
   methodTitle: 'Bu metinler nasıl hazırlanıyor',
   method: [
-    'Tarihler tahmin değil, hesaplamadır: Ay evreleri, burç geçişleri ve gezegenlerin duraklamaları astronomy-engine adlı astronomi kütüphanesinden gelir; Batı astrolojisinin yaptığı gibi yer merkezli ve tropikal zodyakta hesaplanır. Tüm saatler Orta Avrupa saatidir (CET); Türkiye saati için 2 saat ekle.',
-    'Metinler bu gökyüzünü her burç için ayrı ayrı yorumlar: Oğlak burcundaki bir yeni ay, her burç için hayatın başka bir alanına düşer. Editörlerimiz bu metinleri her ay yeniden yazar, otomatik olarak üretilmez.',
+    'Tarihler tahmin değil, hesaplamadır: Ay evreleri, burç geçişleri ve gezegenlerin duraklamaları astronomy-engine adlı astronomi kütüphanesinden gelir; Batı astrolojisinin yaptığı gibi yer merkezli ve tropikal zodyakta hesaplanır. Tüm saatler Türkiye saatidir (TSİ, UTC+3).',
+    'Metinler bu gökyüzünü her burç için ayrı ayrı yorumlar: Oğlak burcundaki bir yeni ay, her burç için hayatın başka bir alanına düşer. Metinler her ay bu verilerden yapay zekâ desteğiyle yazılır; geçen her tarih, hesaplanan gökyüzüyle otomatik olarak karşılaştırılır.',
     'Güneş burcuna dayalı bir yorum olayları değil, ruh hâllerini ve temaları anlatır. Ne yükselen burcunu ne de içinde bulunduğun durumu bilir. Onu kehanet olarak değil, kendini düşünmek için bir ilham ve keyifli bir okuma olarak gör. Sağlık, para ya da hukukla ilgili sorularda lütfen bir uzmana danış.',
   ],
   otherSigns: 'Diğer burçlar',

@@ -46,6 +46,7 @@ import {
   type Neighbour,
 } from '@/features/tarot-content/ui'
 import { DeckCredit } from '@/features/tarot-content/DeckCredit'
+import { TarotOnlineButton } from '@/features/links/ContextLinks'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
@@ -417,10 +418,13 @@ export default async function LexiconEntryPage(props: Props) {
           titleAs="p"
           text={t('lexicon.cta.subtitle')}
           action={
-            <ButtonLink href={href(locale, { key: 'reading' })} size="lg">
-              {t('lexicon.cta.button')}
-              <ArrowRight className="size-5" aria-hidden />
-            </ButtonLink>
+            <div className="flex flex-wrap gap-3">
+              <ButtonLink href={href(locale, { key: 'reading' })} size="lg">
+                {t('lexicon.cta.button')}
+                <ArrowRight className="size-5" aria-hidden />
+              </ButtonLink>
+              <TarotOnlineButton locale={locale} />
+            </div>
           }
           aside={
             <div aria-hidden className="mx-auto w-28 -rotate-6 sm:w-36 lg:mx-0">

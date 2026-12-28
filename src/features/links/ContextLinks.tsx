@@ -11,10 +11,10 @@
 import { currentYearCardYear } from '@/features/reading/server'
 import { CALENDAR_YEAR_MAX, CALENDAR_YEAR_MIN } from '@/routes/calendar'
 import type { Locale } from '@/routes/locales'
-import { hrefOrNull, type Route } from '@/routes/registry'
+import { href, hrefOrNull, type Route } from '@/routes/registry'
 import { latestYearlyHoroscopeYear } from '@/routes/yearly'
 import { PageSection } from '@/ui/page'
-import { LinkGrid } from '@/ui/primitives'
+import { ButtonLink, LinkGrid } from '@/ui/primitives'
 
 export type FreeKey = 'home' | 'reading' | 'firstCard' | 'tarotOnline' | 'tarotFree'
 export type ToolKey = 'ascendant' | 'lifePath' | 'moonYear' | 'yesNo' | 'birthCard' | 'yearCard'
@@ -197,6 +197,19 @@ export async function contextLinks(locale: Locale, set: 'free' | 'tools', exclud
 
 export function contextLinksTitle(locale: Locale, set: 'free' | 'tools'): string {
   return set === 'free' ? COPY[locale].freeTitle : COPY[locale].toolsTitle
+}
+
+/**
+ * Second button beside "start a reading" on card pages: the free three-card draw, under the words
+ * people search for ("Tarotkarten online legen – kostenlos"). The card pages are the site's most
+ * crawled content, and that page had only five links from other pages' texts.
+ */
+export function TarotOnlineButton({ locale }: { locale: Locale }) {
+  return (
+    <ButtonLink href={href(locale, { key: 'tarotOnline' })} variant="secondary" size="lg" className="h-auto min-h-13 py-3 text-center leading-snug">
+      {COPY[locale].free.tarotOnline[0]}
+    </ButtonLink>
+  )
 }
 
 /** One section of contextual links (page kit: PageSection + LinkGrid). */

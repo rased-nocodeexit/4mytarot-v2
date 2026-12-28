@@ -35,8 +35,8 @@ export interface RetrogradePeriod {
 export interface MoonYear {
   lang: string;
   year: number;
-  timeZone: 'Europe/Zurich';
-  /** The Zurich day the outlook starts from. */
+  timeZone: 'Europe/Zurich' | 'Europe/Istanbul';
+  /** The local day the outlook starts from. */
   today: string;
   next: (FullMoonEvent & { daysUntil: number })[];
   fullMoons: FullMoonEvent[];

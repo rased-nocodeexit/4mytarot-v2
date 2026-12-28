@@ -17,10 +17,9 @@ import { h3Class } from '@/ui/page'
 import { LinkGrid } from '@/ui/primitives'
 import {
   PLANETS,
-  TIME_ZONE,
   shiftMonth,
-  zurichDayKey,
-  zurichMidnight,
+  zoneDayKey,
+  zoneMidnight,
   type MoonDay,
   type MoonMonth,
   type PlanetKey,
@@ -29,6 +28,7 @@ import {
   type Station,
 } from './astro'
 import { calendarCopy, monthName } from './copy'
+import { zoneOf } from './zone'
 
 type SignName = (sign: SignKey) => string
 
@@ -45,16 +45,16 @@ export const PLANET_SYMBOL: Record<PlanetKey, string> = {
 }
 
 // ---------------------------------------------------------------------------
-// Formatting (Zurich time, page language)
+// Formatting (the page's zone and language, ./zone.ts)
 // ---------------------------------------------------------------------------
 
 export function formatTime(iso: string, locale: Locale): string {
-  return new Intl.DateTimeFormat(intlLocale(locale), { timeZone: TIME_ZONE, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(iso))
+  return new Intl.DateTimeFormat(intlLocale(locale), { timeZone: zoneOf(locale), hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(iso))
 }
 
 export function formatDateTime(iso: string, locale: Locale, withYear = true): string {
   return new Intl.DateTimeFormat(intlLocale(locale), {
-    timeZone: TIME_ZONE,
+    timeZone: zoneOf(locale),
     day: 'numeric',
     month: 'short',
     ...(withYear ? { year: 'numeric' } : {}),
@@ -148,7 +148,7 @@ function DayNotes({ locale, day, signName }: { locale: Locale; day: MoonDay; sig
           <time dateTime={day.voidStart} className="tabular-nums text-ink">
             {formatTime(day.voidStart, locale)}
           </time>
-          {day.voidEnd && zurichDayKey(new Date(day.voidEnd)) !== day.date ? (
+          {day.voidEnd && zoneDayKey(new Date(day.voidEnd), zoneOf(locale)) !== day.date ? (
             <>
               {' – '}
               <time dateTime={day.voidEnd} className="tabular-nums text-ink">
@@ -329,8 +329,8 @@ export function MonthLinks({ locale, year, month, count = 12 }: { locale: Locale
  */
 export function RetroTimeline({ locale, year, periods }: { locale: Locale; year: number; periods: Record<PlanetKey, RetroPeriod[]> }) {
   const c = calendarCopy(locale)
-  const start = zurichMidnight(year, 1, 1).getTime()
-  const end = zurichMidnight(year + 1, 1, 1).getTime()
+  const start = zoneMidnight(year, 1, 1, zoneOf(locale)).getTime()
+  const end = zoneMidnight(year + 1, 1, 1, zoneOf(locale)).getTime()
   const pct = (iso: string) => Math.min(100, Math.max(0, ((new Date(iso).getTime() - start) / (end - start)) * 100))
   return (
     <div aria-hidden className={cn(cardClass, 'p-5 sm:p-7')}>

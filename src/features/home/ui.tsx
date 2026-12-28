@@ -168,9 +168,9 @@ export function Chevron({ className }: { className?: string }) {
 export { OrbitArt, StarGlyph } from '@/ui/decor'
 
 /**
- * A tarot card image in the display frame (same 2:3 box as TarotCardImage). Home cards load
- * eagerly with low fetch priority: they are never the LCP element, and a lazily loaded card
- * would stay an empty frame in full-page captures and on slow scroll.
+ * A tarot card image in the display frame (same 2:3 box as TarotCardImage). The hero card loads
+ * at once with low fetch priority (it is never the LCP element); cards further down are `lazy`,
+ * so a phone does not fetch them before the visitor scrolls near them.
  */
 export function CardArt({ cardId, sizes, className, lazy, alt = '' }: { cardId: number; sizes: string; className?: string; lazy?: boolean; alt?: string }) {
   const src = getCardImage(cardId)

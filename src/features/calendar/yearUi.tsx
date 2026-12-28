@@ -11,34 +11,35 @@ import type { Locale } from '@/routes/locales'
 import { href } from '@/routes/registry'
 import { cn } from '@/ui/cn'
 import { h3Class } from '@/ui/page'
-import { zurichDayKey, zurichParts, type SignKey } from './astro'
+import { zoneDayKey, zoneParts, type SignKey } from './astro'
 import { monthName } from './copy'
-import { zurichOffsetHours, type FullMoon, type LunarEclipse, type LunarEclipseKind, type NewMoon, type SolarEclipse } from './moonYear'
+import { zoneOffsetHours, type FullMoon, type LunarEclipse, type LunarEclipseKind, type NewMoon, type SolarEclipse } from './moonYear'
 import { moonYearCopy } from './moonYearCopy'
 import { MoonDisc, SIGN_SYMBOL, formatDay, formatTime } from './ui'
+import { zoneOf } from './zone'
 
 type SignName = (sign: SignKey) => string
 
-/** "MEZ" / "MESZ" (or CET / CEST) for an instant. */
+/** "MEZ" / "MESZ" (CET / CEST, or TSİ on the Turkish pages) for an instant. */
 export function zoneLabel(iso: string, locale: Locale): string {
   const z = moonYearCopy(locale).zone
-  return zurichOffsetHours(new Date(iso)) === 2 ? z.summer : z.winter
+  return zoneOffsetHours(new Date(iso), zoneOf(locale)) === 2 ? z.summer : z.winter
 }
 
-/** "13:17 Uhr MEZ" style: time of the Zurich day plus the zone. */
+/** "13:17 Uhr MEZ" style: local time plus the zone. */
 export function timeWithZone(iso: string, locale: Locale): string {
   return `${formatTime(iso, locale)}${moonYearCopy(locale).oClock} ${zoneLabel(iso, locale)}`
 }
 
-/** Zurich calendar date of an instant, e.g. "Fr., 22. Januar". */
-export function zurichDate(iso: string, locale: Locale, options: Intl.DateTimeFormatOptions = { weekday: 'short', day: 'numeric', month: 'long' }): string {
-  return formatDay(zurichDayKey(new Date(iso)), locale, options)
+/** Local calendar date of an instant, e.g. "Fr., 22. Januar". */
+export function localDate(iso: string, locale: Locale, options: Intl.DateTimeFormatOptions = { weekday: 'short', day: 'numeric', month: 'long' }): string {
+  return formatDay(zoneDayKey(new Date(iso), zoneOf(locale)), locale, options)
 }
 
 export const formatKm = (km: number, locale: Locale) => `${new Intl.NumberFormat(intlLocale(locale)).format(km)} ${moonYearCopy(locale).km}`
 
-const monthOf = (iso: string) => {
-  const p = zurichParts(new Date(iso))
+const monthOf = (iso: string, locale: Locale) => {
+  const p = zoneParts(new Date(iso), zoneOf(locale))
   return { year: p.year, month: p.month }
 }
 
@@ -88,14 +89,14 @@ export function FullMoonTable({
         </thead>
         <tbody>
           {rows.map((f) => {
-            const m = monthOf(f.time)
+            const m = monthOf(f.time, locale)
             const eclipse = f.lunarEclipse ?? lunarEclipses.find((e) => Math.abs(new Date(e.peak).getTime() - new Date(f.time).getTime()) < 86_400_000)?.kind
             const notes = [f.supermoon ? c.supermoon : null, f.blueMoon ? c.blueMoon : null, eclipse ? c.lunarEclipse[eclipse] : null].filter(Boolean)
-            const date = zurichDate(f.time, locale, dateOptions)
+            const date = localDate(f.time, locale, dateOptions)
             return (
               <tr key={f.time} className={cn('border-b border-line last:border-b-0', notes.length > 0 && 'bg-accent-soft')}>
                 <th scope="row" className="whitespace-nowrap px-4 py-2.5 pl-5 font-normal sm:pl-6">
-                  <time dateTime={zurichDayKey(new Date(f.time))}>
+                  <time dateTime={zoneDayKey(new Date(f.time), zoneOf(locale))}>
                     {isCalendarYear(m.year) ? (
                       <Link href={href(locale, { key: 'moonCalendarMonth', year: m.year, month: m.month })} className={linkClass}>
                         {date}
@@ -157,14 +158,14 @@ export function NewMoonTable({
         </thead>
         <tbody>
           {rows.map((n) => {
-            const m = monthOf(n.time)
+            const m = monthOf(n.time, locale)
             const eclipse = solarEclipses.find((e) => Math.abs(new Date(e.peak).getTime() - new Date(n.time).getTime()) < 86_400_000)
             return (
               <tr key={n.time} className={cn('border-b border-line last:border-b-0', eclipse && 'bg-accent-soft')}>
                 <th scope="row" className="whitespace-nowrap px-4 py-2.5 pl-5 font-normal sm:pl-6">
-                  <time dateTime={zurichDayKey(new Date(n.time))}>
+                  <time dateTime={zoneDayKey(new Date(n.time), zoneOf(locale))}>
                     <Link href={href(locale, { key: 'moonCalendarMonth', year: m.year, month: m.month })} className={linkClass}>
-                      {zurichDate(n.time, locale)}
+                      {localDate(n.time, locale)}
                     </Link>
                   </time>
                 </th>
@@ -185,11 +186,11 @@ export function NewMoonTable({
   )
 }
 
-/** Lunar and solar eclipses of a year, each with its Swiss visibility. */
+/** Lunar and solar eclipses of a year, each with its visibility from the page's reference place. */
 export function EclipseList({ locale, lunar, solar }: { locale: Locale; lunar: LunarEclipse[]; solar: SolarEclipse[] }) {
   const c = moonYearCopy(locale).year
   const k = moonYearCopy(locale)
-  const when = (iso: string) => `${zurichDate(iso, locale, { weekday: 'long', day: 'numeric', month: 'long' })}, ${timeWithZone(iso, locale)}`
+  const when = (iso: string) => `${localDate(iso, locale, { weekday: 'long', day: 'numeric', month: 'long' })}, ${timeWithZone(iso, locale)}`
   return (
     <div className="grid gap-3 md:grid-cols-2">
       <section aria-labelledby="lunar-eclipses" className={cn(cardClass, 'p-5 sm:p-7 print:break-inside-avoid')}>
@@ -263,10 +264,10 @@ export function MoonYearLinks({ locale, years, current, label }: { locale: Local
 }
 
 /** "22. Januar" for running text. */
-export const dayAndMonth = (iso: string, locale: Locale) => zurichDate(iso, locale, { day: 'numeric', month: 'long' })
+export const dayAndMonth = (iso: string, locale: Locale) => localDate(iso, locale, { day: 'numeric', month: 'long' })
 
-/** Month name of a full moon's Zurich date (for "two full moons in May"). */
-export const zurichMonthName = (iso: string, locale: Locale) => monthName(locale, zurichParts(new Date(iso)).month)
+/** Month name of a full moon's local date (for "two full moons in May"). */
+export const localMonthName = (iso: string, locale: Locale) => monthName(locale, zoneParts(new Date(iso), zoneOf(locale)).month)
 
 /**
  * Print stylesheet of the calendar pages: light paper colours, no site chrome or decoration,

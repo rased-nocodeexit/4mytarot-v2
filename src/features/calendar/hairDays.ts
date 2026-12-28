@@ -4,26 +4,29 @@
  * and a waning Moon for a cut that keeps its shape. The dates are computed from the same Moon
  * days as the calendar table; the rule itself is tradition, which the page says.
  */
-import { zurichParts, type MoonDay, type SignKey } from './astro'
+import { zoneParts, type MoonDay, type SignKey } from './astro'
+import { TIME_ZONE, type CalendarZone } from './zone'
 
 export const HAIR_GOOD_SIGNS: readonly SignKey[] = ['leo', 'virgo']
 export const HAIR_AVOID_SIGNS: readonly SignKey[] = ['cancer', 'pisces']
 
 export interface HairDay {
-  /** "YYYY-MM-DD" (Zurich). */
+  /** "YYYY-MM-DD" in the calendar's zone. */
   date: string
-  /** Sign at 12:00 Zurich time: the one that covers most of the day's opening hours. */
+  /** Sign at 12:00 local time: the one that covers most of the day's opening hours. */
   sign: SignKey
-  /** Waxing (new → full) or waning at 12:00 Zurich time. */
+  /** Waxing (new → full) or waning at 12:00 local time. */
   waxing: boolean
 }
 
 /** MoonDay.sign is the sign at midnight; an ingress before noon has already changed it. */
-export function signAtNoon(day: Pick<MoonDay, 'sign' | 'ingress'>): SignKey {
-  return day.ingress && zurichParts(new Date(day.ingress.time)).hour < 12 ? day.ingress.sign : day.sign
+export function signAtNoon(day: Pick<MoonDay, 'sign' | 'ingress'>, zone: CalendarZone = TIME_ZONE): SignKey {
+  return day.ingress && zoneParts(new Date(day.ingress.time), zone).hour < 12 ? day.ingress.sign : day.sign
 }
 
-const toHairDay = (day: MoonDay): HairDay => ({ date: day.date, sign: signAtNoon(day), waxing: day.elongation < 180 })
+const toHairDay =
+  (zone: CalendarZone) =>
+  (day: MoonDay): HairDay => ({ date: day.date, sign: signAtNoon(day, zone), waxing: day.elongation < 180 })
 
 export interface HairDays {
   /** Leo and Virgo days, in date order. */
@@ -33,8 +36,8 @@ export interface HairDays {
   avoid: HairDay[]
 }
 
-export function hairDays(days: readonly MoonDay[]): HairDays {
-  const all = days.map(toHairDay)
+export function hairDays(days: readonly MoonDay[], zone: CalendarZone = TIME_ZONE): HairDays {
+  const all = days.map(toHairDay(zone))
   const good = all.filter((d) => HAIR_GOOD_SIGNS.includes(d.sign))
   return {
     waxing: good.filter((d) => d.waxing),
@@ -44,9 +47,9 @@ export function hairDays(days: readonly MoonDay[]): HairDays {
 }
 
 /** The next `count` favoured days from a day key on (that day included). */
-export function nextHairDays(days: readonly MoonDay[], fromKey: string, count: number): HairDay[] {
+export function nextHairDays(days: readonly MoonDay[], fromKey: string, count: number, zone: CalendarZone = TIME_ZONE): HairDay[] {
   return days
-    .map(toHairDay)
+    .map(toHairDay(zone))
     .filter((d) => d.date >= fromKey && HAIR_GOOD_SIGNS.includes(d.sign))
     .slice(0, count)
 }

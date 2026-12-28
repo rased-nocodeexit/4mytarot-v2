@@ -12,6 +12,7 @@ import { GROUP_PAGE_LABELS } from '@core/data/tarotGroupContent'
 import { YEAR_CARD_DEPTH } from '@core/data/yearCardDepth'
 import { YEAR_CARD_COPY, fillYearCard } from '@core/data/yearCardContent'
 import { YEAR_CARD_REFLECTION, fillReflection, methodExample } from '@core/data/yearCardReflection'
+import { YEAR_CARD_UNFOLD } from '@core/data/yearCardUnfold'
 import { CARD_LINK_LABELS } from '@core/utils/cardLinks'
 import { possibleYearCards, universalYearCard, yearCard, yearCardSteps } from '@core/utils/yearCard'
 import { cardDirectory, currentYearCardYear } from '@/features/reading/server'
@@ -63,6 +64,13 @@ export default async function YearCardPage(props: Props) {
   const copy = YEAR_CARD_COPY[locale]
   const reflection = YEAR_CARD_REFLECTION[locale]
   const depth = YEAR_CARD_DEPTH[locale]
+  const unfold = YEAR_CARD_UNFOLD[locale]
+  /** The texts of one card in reading order: picture, course of the year, chance, then the areas of life. */
+  const cardTexts = (id: number) => [
+    ...(['symbol', 'course', 'chance'] as const).map((k) => ({ key: k, label: unfold.labels[k], text: unfold.cards[id][k] })),
+    ...(['love', 'work', 'challenge'] as const).map((k) => ({ key: k, label: depth.labels[k], text: depth.cards[id][k] })),
+    { key: 'example', label: reflection.labels.example, text: reflection.cards[id].example },
+  ]
   const example = methodExample(names)
   const fill = (text: string, card?: string) => fillYearCard(text, { year, card })
   const universal = universalYearCard(year)
@@ -189,24 +197,24 @@ export default async function YearCardPage(props: Props) {
             </>
           }
         >
-          {/* While a card is open, the tiles beside it keep their own height. */}
-          <ul className="grid gap-3 has-[details[open]]:items-start sm:grid-cols-2 lg:grid-cols-3">
+          {/* An open card takes the full row, so its texts get a readable width; dense fills the gap it leaves. */}
+          <ul className="grid grid-flow-row-dense gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {MAJOR_IDS.map((id) => (
               <li
                 key={id}
                 id={`${id}`}
                 className={cn(
-                  'group relative flex scroll-mt-28 gap-4 rounded-3xl bg-surface-raised p-3 pr-5 shadow-[var(--shadow-card)] ring-1 ring-line',
+                  'group relative flex scroll-mt-28 gap-4 rounded-3xl bg-surface-raised p-3 pr-5 shadow-[var(--shadow-card)] ring-1 ring-line has-[details[open]]:col-span-full',
                   liftClass,
                   id === universal && 'bg-accent-soft/60 ring-2 ring-accent',
                   // 22 tiles: the last one sits centred under the three columns.
-                  id === 21 && 'lg:col-start-2',
+                  id === 21 && 'lg:not-has-[details[open]]:col-start-2',
                 )}
               >
                 <span aria-hidden className="w-14 shrink-0 transition duration-500 group-hover:-rotate-3">
                   <CardArt cardId={id} sizes="56px" className="rounded-lg shadow-[var(--shadow-card)]" />
                 </span>
-                <div className="min-w-0 py-1">
+                <div className="min-w-0 flex-1 py-1">
                   <h3 className="mb-1 font-serif text-[1.15rem] font-[450] leading-tight text-ink">
                     {lexicon[id] ? (
                       <Link href={lexicon[id]!} className="text-ink no-underline after:absolute after:inset-0 after:rounded-3xl group-hover:text-accent">
@@ -223,16 +231,26 @@ export default async function YearCardPage(props: Props) {
                   {/* Above the tile's full-size link (z-10), so it opens without leaving the page. */}
                   <details className="group/depth relative z-10 mt-2.5">
                     <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-sm font-medium text-link marker:hidden hover:text-ink [&::-webkit-details-marker]:hidden">
-                      {depth.labels.summary}
+                      {unfold.labels.summary}
                       <ChevronDown aria-hidden className="size-4 transition-transform group-open/depth:rotate-180" />
                     </summary>
-                    <dl className="mt-1 space-y-2.5 pb-1 text-sm leading-relaxed">
-                      {(['love', 'work', 'challenge'] as const).map((k) => (
-                        <div key={k}>
-                          <dt className="font-semibold text-ink">{depth.labels[k]}</dt>
-                          <dd className="text-ink-muted">{depth.cards[id][k]}</dd>
+                    <dl className="mt-1 grid gap-x-10 gap-y-4 pb-2 text-sm leading-relaxed md:grid-cols-2">
+                      {cardTexts(id).map((item) => (
+                        <div key={item.key}>
+                          <dt className="font-semibold text-ink">{item.label}</dt>
+                          <dd className="mt-0.5 text-ink-muted">{item.text}</dd>
                         </div>
                       ))}
+                      <div>
+                        <dt className="font-semibold text-ink">{reflection.labels.questions}</dt>
+                        <dd className="mt-0.5 text-ink-muted">
+                          <ul className="list-disc space-y-1 pl-4">
+                            {reflection.cards[id].questions.map((q) => (
+                              <li key={q}>{q}</li>
+                            ))}
+                          </ul>
+                        </dd>
+                      </div>
                     </dl>
                   </details>
                 </div>

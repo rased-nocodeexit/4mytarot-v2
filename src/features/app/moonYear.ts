@@ -1,18 +1,19 @@
 /**
  * GET /api/app/v1/moon/<lang>/year?year=YYYY: the full-moon page (/de/vollmond/: the next twelve
  * full moons from today with supermoons, blue moons and lunar eclipses), the moon-calendar year
- * page's data (all full and new moons, lunar and solar eclipses of the year, seen from Zurich)
+ * page's data (all full and new moons, lunar and solar eclipses of the year, seen from Zurich, in Turkish from Istanbul)
  * and the retrograde page of the year (/de/ruecklaeufige-planeten/<year>/: every retrograde
  * period overlapping it). All values are computed by the website's modules
  * (src/features/calendar/moonYear.ts, astro.ts); this module only adds names and the pages'
- * fixed texts. Instants are ISO (UTC); the website shows them in Europe/Zurich time.
+ * fixed texts. Instants are ISO (UTC); the website shows them in `timeZone` (Europe/Zurich; Europe/Istanbul in Turkish).
  *
  * Pure: the caller passes the computed data.
  */
 import type { PlanetKey, RetroPeriod, SignKey } from '@/features/calendar/astro'
-import { PLANETS } from '@/features/calendar/astro'
+import { PLANETS, zoneDayKey } from '@/features/calendar/astro'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
-import { daysBetween, zurichOffsetHours, type FullMoonOutlook, type MoonYear } from '@/features/calendar/moonYear'
+import { daysBetween, zoneOffsetHours, type FullMoonOutlook, type MoonYear } from '@/features/calendar/moonYear'
+import { zoneOf, type CalendarZone } from '@/features/calendar/zone'
 import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { WESTERN_SIGN_NAMES } from '@/routes/astro'
 import type { Locale } from '@/routes/locales'
@@ -24,10 +25,10 @@ interface Named {
 
 export interface AppFullMoon extends Named {
   time: string
-  /** Zurich calendar day and month of the full moon (the "name" the website gives it is the month's). */
+  /** Local calendar day and month of the full moon (the "name" the website gives it is the month's). */
   date: string
   monthName: string
-  /** Time-zone abbreviation the website prints next to the time (MEZ/MESZ, CET/CEST …). */
+  /** Time-zone abbreviation the website prints next to the time (MEZ/MESZ, CET/CEST, TSİ …). */
   zone: string
   distanceKm: number
   supermoon: boolean
@@ -38,8 +39,8 @@ export interface AppFullMoon extends Named {
 export interface AppMoonYear {
   lang: Locale
   year: number
-  timeZone: 'Europe/Zurich'
-  /** The Zurich day the outlook starts from (a full moon earlier today is still listed first). */
+  timeZone: CalendarZone
+  /** The local day the outlook starts from (a full moon earlier today is still listed first). */
   today: string
   next: (AppFullMoon & { daysUntil: number })[]
   fullMoons: AppFullMoon[]
@@ -92,19 +93,18 @@ export interface AppMoonYear {
   }
 }
 
-const zurichDay = (iso: string) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso))
-
 export function buildAppMoonYear(lang: Locale, year: number, data: MoonYear, outlook: FullMoonOutlook, retro: Record<PlanetKey, RetroPeriod[]>): AppMoonYear {
   const c = moonYearCopy(lang)
+  const dayOf = (iso: string) => zoneDayKey(new Date(iso), zoneOf(lang))
   const cal = calendarCopy(lang)
   const signName = (sign: SignKey) => WESTERN_SIGN_NAMES[lang][sign]
   const fullMoon = (f: MoonYear['fullMoons'][number], eclipse: string | null): AppFullMoon => {
-    const date = zurichDay(f.time)
+    const date = dayOf(f.time)
     return {
       time: f.time,
       date,
       monthName: monthName(lang, Number(date.slice(5, 7))),
-      zone: zurichOffsetHours(new Date(f.time)) === 2 ? c.zone.summer : c.zone.winter,
+      zone: zoneOffsetHours(new Date(f.time), zoneOf(lang)) === 2 ? c.zone.summer : c.zone.winter,
       sign: f.sign,
       signName: signName(f.sign),
       distanceKm: f.distanceKm,
@@ -119,11 +119,11 @@ export function buildAppMoonYear(lang: Locale, year: number, data: MoonYear, out
   return {
     lang,
     year,
-    timeZone: 'Europe/Zurich',
+    timeZone: zoneOf(lang),
     today: outlook.today,
-    next: outlook.fullMoons.map((f) => ({ ...fullMoon(f, f.lunarEclipse), daysUntil: daysBetween(outlook.today, zurichDay(f.time)) })),
+    next: outlook.fullMoons.map((f) => ({ ...fullMoon(f, f.lunarEclipse), daysUntil: daysBetween(outlook.today, dayOf(f.time)) })),
     fullMoons: data.fullMoons.map((f) => fullMoon(f, eclipseNear(f.time))),
-    newMoons: data.newMoons.map((n) => ({ time: n.time, date: zurichDay(n.time), sign: n.sign, signName: signName(n.sign) })),
+    newMoons: data.newMoons.map((n) => ({ time: n.time, date: dayOf(n.time), sign: n.sign, signName: signName(n.sign) })),
     lunarEclipses: data.lunarEclipses.map((e) => ({
       kind: e.kind,
       name: c.lunarEclipse[e.kind],

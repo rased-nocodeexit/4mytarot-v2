@@ -144,7 +144,7 @@ export const feelingsTR: CardFeelingsTexts = {
     },
     27: {
       upright:
-        'Hayranlık ön plandadır: Seninle görünmekten gurur duyuyor, başardıklarından etkileniyor olabilir. Asaların Altılısı ilişkiyi saklamak istemez; seni herkese tanıtmak hoşuna gider.',
+        'Hayranlık ön plandadır: Seninle görünmekten gurur duyuyor, başardıklarından etkileniyor olabilir. Asaların Altısı ilişkiyi saklamak istemez; seni herkese tanıtmak hoşuna gider.',
       reversed:
         'Hayranlığın içine bir huzursuzluk karışmış olabilir: “Ona yetişebiliyor muyum?” Ya da ilişkinin dışarıdan nasıl göründüğü, içeride nasıl hissettirdiğinin önüne geçmiştir.',
     },
@@ -194,7 +194,7 @@ export const feelingsTR: CardFeelingsTexts = {
     },
     41: {
       upright:
-        'Seni yıllardır tanıyormuş gibi hisseden biri. Kupaların Altılısı’nda ortak anılar, küçük şakalar ve koruyucu bir şefkat vardır; tutkudan çok tatlılık. Geçmişinden biriyse seni güzel anıyor olabilir.',
+        'Seni yıllardır tanıyormuş gibi hisseden biri. Kupaların Altısı’nda ortak anılar, küçük şakalar ve koruyucu bir şefkat vardır; tutkudan çok tatlılık. Geçmişinden biriyse seni güzel anıyor olabilir.',
       reversed:
         'Özlediği şey sen misin, yoksa o eski dönem mi? Duygular geçmişe duyulan hasretle ya da kapanmamış yaralarla karışmış olabilir. Bugünkü hâlinle ne kadar ilgilendiği iyi bir ölçüdür.',
     },
@@ -280,7 +280,7 @@ export const feelingsTR: CardFeelingsTexts = {
     },
     55: {
       upright:
-        'Fırtınadan sonra durgun su gibi: Yanında rahatlıyor, biraz yorgun ama içten bir yakınlık duyuyor olabilir. Kılıçların Altılısı’nda sevgi havai fişekten çok güvenli bir kıyıdır ve kişi eski bir yükü hâlâ taşıyordur.',
+        'Fırtınadan sonra durgun su gibi: Yanında rahatlıyor, biraz yorgun ama içten bir yakınlık duyuyor olabilir. Kılıçların Altısı’nda sevgi havai fişekten çok güvenli bir kıyıdır ve kişi eski bir yükü hâlâ taşıyordur.',
       reversed:
         'Sana yaklaşmak isterken gözü geride bıraktığı kıyıda kalmış olabilir. Eski mesele kapanmadan yeni bağa yer açmak zordur; acele ettirmek onu ileri taşımaz.',
     },
@@ -366,7 +366,7 @@ export const feelingsTR: CardFeelingsTexts = {
     },
     69: {
       upright:
-        'Sevgisini vererek gösteren biri: zamanını, desteğini, ilgisini. Sana karşı minnet de duyuyor olabilir. Tılsımların Altılısı yine de ince bir soru bırakır: İkiniz aynı hizada mısınız, yoksa biri hep kurtaran taraf mı?',
+        'Sevgisini vererek gösteren biri: zamanını, desteğini, ilgisini. Sana karşı minnet de duyuyor olabilir. Tılsımların Altısı yine de ince bir soru bırakır: İkiniz aynı hizada mısınız, yoksa biri hep kurtaran taraf mı?',
       reversed:
         'Yakınlığın içine hesap karışmış: kim daha çok verdi, kim kime borçlu? Sıcaklık sürse de bu sayım ikinizi de yorar. Karşılık beklemeden verilen ile bedeli olan şeyi ayırt etmek rahatlatır.',
     },

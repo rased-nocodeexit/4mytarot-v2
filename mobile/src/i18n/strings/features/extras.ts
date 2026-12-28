@@ -228,7 +228,7 @@ export const extras = defineStrings({
       faq: 'SSS',
       whyUs: 'Neden 4mytarot.com',
       contact: 'Bize Ulaş',
-      tryFree: 'Ücretsiz Okuma Başlat',
+      tryFree: 'Ücretsiz Açılım Başlat',
       tryNow: 'Şimdi ücretsiz dene',
       seePremium: 'Premium\'u keşfet',
     },

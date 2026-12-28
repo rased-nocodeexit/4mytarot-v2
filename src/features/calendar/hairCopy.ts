@@ -167,7 +167,7 @@ export const HAIR_COPY: Record<Locale, HairCopy> = {
     month: 'Ay',
     good: 'Uygun',
     yearCaption: (y) => `${y} yılında saç kesimi için uygun ve kaçınılan günler, ay ay`,
-    note: 'Bu bir gelenek, bilim değil: Ay’ın saç uzamasını etkilediği kanıtlanmamıştır. Öğlen 12’deki Ay burcu esas alınır (Orta Avrupa saati).',
+    note: 'Bu bir gelenek, bilim değil: Ay’ın saç uzamasını etkilediği kanıtlanmamıştır. Öğlen 12’deki Ay burcu esas alınır (Türkiye saati).',
     faq: [
       {
         question: 'Ay takvimine göre saç ne zaman kesilir?',

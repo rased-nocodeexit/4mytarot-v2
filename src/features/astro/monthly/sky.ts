@@ -22,12 +22,14 @@ import {
   shiftMonth,
   signOf,
   stations,
+  zoneDayKey,
   zurichDayKey,
   zurichMidnight,
   type PlanetKey,
   type QuarterKey,
   type SignKey,
 } from '@/features/calendar/astro'
+import { TIME_ZONE, type CalendarZone } from '@/features/calendar/zone'
 
 const DAY = 86_400_000
 
@@ -141,18 +143,18 @@ export function monthSky(year: number, month: number): MonthSky {
   return { year, month, events, retrogrades, moonStays, midMonth }
 }
 
-/** Zurich days (YYYY-MM-DD) of the month's events (quarters, ingresses, stations). */
-export function eventDays(sky: MonthSky): Set<string> {
-  return new Set(sky.events.map((e) => e.day))
+/** Days (YYYY-MM-DD, Zurich unless another zone is given) of the month's events (quarters, ingresses, stations). */
+export function eventDays(sky: MonthSky, zone: CalendarZone = TIME_ZONE): Set<string> {
+  return new Set(sky.events.map((e) => zoneDayKey(new Date(e.time), zone)))
 }
 
-/** Zurich days the Moon spends (at least partly) in `sign`. */
-export function moonDaysIn(sky: MonthSky, sign: SignKey): Set<string> {
+/** Days the Moon spends (at least partly) in `sign`. */
+export function moonDaysIn(sky: MonthSky, sign: SignKey, zone: CalendarZone = TIME_ZONE): Set<string> {
   const days = new Set<string>()
   for (const stay of sky.moonStays) {
     if (stay.sign !== sign) continue
-    for (let t = new Date(stay.start).getTime(); t < new Date(stay.end).getTime(); t += DAY / 4) days.add(zurichDayKey(new Date(t)))
-    days.add(zurichDayKey(new Date(new Date(stay.end).getTime() - 1)))
+    for (let t = new Date(stay.start).getTime(); t < new Date(stay.end).getTime(); t += DAY / 4) days.add(zoneDayKey(new Date(t), zone))
+    days.add(zoneDayKey(new Date(new Date(stay.end).getTime() - 1), zone))
   }
   return days
 }
