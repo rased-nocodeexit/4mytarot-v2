@@ -121,7 +121,7 @@ const DE: YearlyCopy = {
   methodTitle: 'So entstehen diese Texte',
   method: [
     'Die Daten auf dieser Seite sind berechnet, nicht geschätzt: Die Positionen von Sonne, Mond und Planeten stammen aus der astronomischen Bibliothek astronomy-engine, geozentrisch und im tropischen Tierkreis, so wie die westliche Astrologie rechnet. Wir haben die Ergebnisse mit veröffentlichten Ephemeriden und den Finsternistabellen der NASA abgeglichen.',
-    'Die Texte deuten diese Planetenstände für jedes Sternzeichen einzeln. Weil Jupiter, Saturn und die Finsternisse für jedes Zeichen in einen anderen Lebensbereich fallen, unterscheiden sich auch die Texte. Sie wurden von unserer Redaktion geschrieben, nicht automatisch erzeugt.',
+    'Die Texte deuten diese Planetenstände für jedes Sternzeichen einzeln. Weil Jupiter, Saturn und die Finsternisse für jedes Zeichen in einen anderen Lebensbereich fallen, unterscheiden sich auch die Texte. Sie wurden KI-gestützt aus diesen Daten geschrieben; jedes genannte Datum wird automatisch mit dem berechneten Himmel verglichen.',
     'Ein Sonnenzeichen-Horoskop beschreibt Stimmungen und Themen, keine Ereignisse. Es kennt weder deinen Aszendenten noch deine persönliche Lage. Lies es als Anregung zur Selbstreflexion und zur Unterhaltung, nicht als Vorhersage deines Schicksals. Für Entscheidungen über Gesundheit, Geld oder Recht frag bitte Fachleute.',
   ],
   otherSigns: (y) => `Die anderen Sternzeichen ${y}`,
@@ -229,7 +229,7 @@ const EN: YearlyCopy = {
   methodTitle: 'How these texts are made',
   method: [
     'The dates on this page are calculated, not estimated: the positions of the Sun, Moon and planets come from the astronomical library astronomy-engine, geocentric and in the tropical zodiac, the way Western astrology works. We checked the results against published ephemerides and NASA’s eclipse tables. All dates are in Central European Time (CET), six hours ahead of New York.',
-    'The texts read these positions for each sign separately. Because Jupiter, Saturn and the eclipses fall into a different area of life for every sign, the texts differ too. Our editors wrote them; they are not generated automatically.',
+    'The texts read these positions for each sign separately. Because Jupiter, Saturn and the eclipses fall into a different area of life for every sign, the texts differ too. They were written with AI assistance from these data, and every date they mention is checked automatically against the calculated sky.',
     'A sun-sign horoscope describes moods and themes, not events. It knows neither your rising sign nor your personal situation. Read it as a prompt for self-reflection and for fun, not as a prediction of your fate. For decisions about health, money or legal matters, please ask a professional.',
   ],
   otherSigns: (y) => `The other signs in ${y}`,
@@ -307,7 +307,7 @@ const FR: YearlyCopy = {
   methodTitle: 'Comment ces textes sont écrits',
   method: [
     `Les dates de cette page sont calculées, pas estimées${NB}: les positions du Soleil, de la Lune et des planètes proviennent de la bibliothèque astronomique astronomy-engine, en géocentrique et dans le zodiaque tropical, comme le veut l’astrologie occidentale. Nous avons comparé les résultats aux éphémérides publiées et aux tables d’éclipses de la NASA. Toutes les dates sont à l’heure d’Europe centrale (CET), la même qu’en France, en Belgique et en Suisse.`,
-    `Les textes lisent ces positions pour chaque signe séparément. Comme Jupiter, Saturne et les éclipses tombent pour chaque signe dans un autre domaine de vie, les textes diffèrent aussi. Notre rédaction les a écrits${NB}; ils ne sont pas générés automatiquement.`,
+    `Les textes lisent ces positions pour chaque signe séparément. Comme Jupiter, Saturne et les éclipses tombent pour chaque signe dans un autre domaine de vie, les textes diffèrent aussi. Ils ont été écrits avec l’aide de l’IA à partir de ces données, et chaque date citée est comparée automatiquement au ciel calculé.`,
     'Un horoscope du signe solaire décrit des ambiances et des thèmes, pas des événements. Il ne connaît ni ton ascendant ni ta situation personnelle. Lis-le comme une invitation à réfléchir et pour le plaisir, pas comme une prédiction de ton destin. Pour toute décision de santé, d’argent ou de droit, adresse-toi à un professionnel.',
   ],
   otherSigns: (y) => `Les autres signes en ${y}`,
@@ -389,7 +389,7 @@ const IT: YearlyCopy = {
   methodTitle: 'Come nascono questi testi',
   method: [
     'Le date di questa pagina sono calcolate, non stimate: le posizioni di Sole, Luna e pianeti provengono dalla libreria astronomica astronomy-engine, in prospettiva geocentrica e nello zodiaco tropicale, come vuole l’astrologia occidentale. Abbiamo confrontato i risultati con le effemeridi pubblicate e con le tabelle delle eclissi della NASA. Tutte le date sono nell’ora dell’Europa centrale (CET), la stessa dell’Italia.',
-    'I testi leggono queste posizioni per ogni segno separatamente. Poiché Giove, Saturno e le eclissi cadono per ciascun segno in un ambito di vita diverso, anche i testi sono diversi. Li ha scritti la nostra redazione, non sono generati automaticamente.',
+    'I testi leggono queste posizioni per ogni segno separatamente. Poiché Giove, Saturno e le eclissi cadono per ciascun segno in un ambito di vita diverso, anche i testi sono diversi. Sono stati scritti con l’aiuto dell’IA a partire da questi dati, e ogni data citata viene confrontata automaticamente con il cielo calcolato.',
     'Un oroscopo del segno solare descrive atmosfere e temi, non eventi. Non conosce il tuo ascendente né la tua situazione personale. Leggilo come uno spunto per riflettere e per divertirti, non come una previsione del tuo destino. Per decisioni di salute, soldi o diritto rivolgiti a un professionista.',
   ],
   otherSigns: (y) => `Gli altri segni nel ${y}`,
@@ -468,7 +468,7 @@ const ES: YearlyCopy = {
   methodTitle: 'Cómo se escriben estos textos',
   method: [
     'Las fechas de esta página están calculadas, no estimadas: las posiciones del Sol, la Luna y los planetas proceden de la biblioteca astronómica astronomy-engine, en perspectiva geocéntrica y en el zodiaco tropical, como trabaja la astrología occidental. Hemos contrastado los resultados con efemérides publicadas y con las tablas de eclipses de la NASA. Todas las fechas están en hora de Europa Central (CET), la misma que la hora peninsular de España.',
-    'Los textos interpretan estas posiciones para cada signo por separado. Como Júpiter, Saturno y los eclipses caen en un área de la vida distinta para cada signo, los textos también son distintos. Los ha escrito nuestra redacción; no se generan de forma automática.',
+    'Los textos interpretan estas posiciones para cada signo por separado. Como Júpiter, Saturno y los eclipses caen en un área de la vida distinta para cada signo, los textos también son distintos. Se han escrito con ayuda de IA a partir de estos datos, y cada fecha citada se compara automáticamente con el cielo calculado.',
     'Un horóscopo del signo solar describe estados de ánimo y temas, no acontecimientos. No conoce tu ascendente ni tu situación personal. Léelo como una invitación a reflexionar y como entretenimiento, no como una predicción de tu destino. Para decisiones de salud, dinero o derecho, consulta a un profesional.',
   ],
   otherSigns: (y) => `Los demás signos en ${y}`,
@@ -530,7 +530,7 @@ const TR: YearlyCopy = {
   yearPill: (y) => `1 Ocak – 31 Aralık ${y}`,
   yearTab: (y) => `${y} yılı`,
   skyTitle: (y) => `${y} gökyüzüne genel bakış`,
-  skyIntro: 'Bu gezegen konumları tüm burçlar için geçerlidir. Hesaplanmıştır, Orta Avrupa saatine (CET) göre.',
+  skyIntro: 'Bu gezegen konumları tüm burçlar için geçerlidir. Hesaplanmıştır, Türkiye saatine göre.',
   signsTitle: (y) => `${y} yılında 12 burç`,
   signsIntro: 'Burcunu seç. Her sayfa aynı gezegen konumlarını o burcun bakış açısından yorumlar.',
   readMore: (s, y) => `${s} ${y} yorumunu oku`,
@@ -542,13 +542,13 @@ const TR: YearlyCopy = {
   secondHalfTitle: 'Temmuz’dan Aralık’a',
   periodsTitle: (y) => `${y} yılının önemli dönemleri`,
   periodsIntro:
-    'Gezegen konumlarından hesaplanmıştır, tarihler Orta Avrupa saatine göredir. Evler “güneş evleri”dir: Senin burcun 1. ev, ondan sonraki burç 2. ev ve bu böyle devam eder.',
+    'Gezegen konumlarından hesaplanmıştır, tarihler Türkiye saatine göredir. Evler “güneş evleri”dir: Senin burcun 1. ev, ondan sonraki burç 2. ev ve bu böyle devam eder.',
   th: { when: 'Ne zaman', what: 'Gökyüzünde ne oluyor', forYou: 'Senin için ev' },
   noVenusRetro: (y) => `Venüs ${y} yılında retroya girmiyor.`,
   methodTitle: 'Bu metinler nasıl hazırlanıyor',
   method: [
-    'Bu sayfadaki tarihler tahmin değil, hesaplamadır: Güneş’in, Ay’ın ve gezegenlerin konumları astronomy-engine adlı astronomi kütüphanesinden gelir; Batı astrolojisinin yaptığı gibi yer merkezli ve tropikal zodyakta hesaplanır. Sonuçları yayımlanmış efemeris tablolarıyla ve NASA’nın tutulma tablolarıyla karşılaştırdık. Tüm tarihler Orta Avrupa saatine (CET) göredir.',
-    'Metinler bu konumları her burç için ayrı ayrı yorumlar. Jüpiter, Satürn ve tutulmalar her burç için hayatın başka bir alanına düştüğünden metinler de birbirinden farklıdır. Onları editörlerimiz yazdı, otomatik olarak üretilmedi.',
+    'Bu sayfadaki tarihler tahmin değil, hesaplamadır: Güneş’in, Ay’ın ve gezegenlerin konumları astronomy-engine adlı astronomi kütüphanesinden gelir; Batı astrolojisinin yaptığı gibi yer merkezli ve tropikal zodyakta hesaplanır. Sonuçları yayımlanmış efemeris tablolarıyla ve NASA’nın tutulma tablolarıyla karşılaştırdık. Tüm tarihler Türkiye saatine göredir.',
+    'Metinler bu konumları her burç için ayrı ayrı yorumlar. Jüpiter, Satürn ve tutulmalar her burç için hayatın başka bir alanına düştüğünden metinler de birbirinden farklıdır. Metinler bu verilerden yapay zekâ desteğiyle yazıldı; geçen her tarih, hesaplanan gökyüzüyle otomatik olarak karşılaştırılır.',
     'Güneş burcuna dayalı bir yorum olayları değil, ruh hâllerini ve temaları anlatır. Ne yükselen burcunu ne de kişisel durumunu bilir. Onu kaderinin kehaneti olarak değil, kendini düşünmek için bir ilham ve keyifli bir okuma olarak gör. Sağlık, para ya da hukukla ilgili kararlarda lütfen bir uzmana danış.',
   ],
   otherSigns: (y) => `${y} yılında diğer burçlar`,

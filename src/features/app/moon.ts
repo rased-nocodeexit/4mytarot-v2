@@ -4,12 +4,13 @@
  * void-of-course Moon, the four main phases with their journaling question, plus the planets
  * retrograde during the month (the retrograde page's data). All values are computed
  * (src/features/calendar/astro.ts, astronomy-engine), times are ISO instants (UTC); the
- * website shows them in Zurich time (Europe/Zurich).
+ * website shows them in Zurich time, on the Turkish pages in Istanbul time (`timeZone`).
  *
  * Pure: the caller passes the computed month and the year's retrograde periods.
  */
 import { calendarCopy, monthName } from '@/features/calendar/copy'
-import { zurichMidnight, type MoonMonth, type PhaseKey, type PlanetKey, type QuarterKey, type RetroPeriod, type SignKey } from '@/features/calendar/astro'
+import { zoneMidnight, type MoonMonth, type PhaseKey, type PlanetKey, type QuarterKey, type RetroPeriod, type SignKey } from '@/features/calendar/astro'
+import { TIME_ZONE, zoneOf, type CalendarZone } from '@/features/calendar/zone'
 import { WESTERN_SIGN_NAMES } from '@/routes/astro'
 import { CALENDAR_YEAR_MAX, CALENDAR_YEAR_MIN } from '@/routes/calendar'
 import type { Locale } from '@/routes/locales'
@@ -18,11 +19,11 @@ export interface AppMoonDay {
   date: string
   phase: PhaseKey
   phaseName: string
-  /** Lit share of the disc at 12:00 Zurich, whole percent. */
+  /** Lit share of the disc at 12:00 local time, whole percent. */
   illumination: number
-  /** Moon–Sun elongation in degrees at 12:00 Zurich (0 new, 180 full): draws the disc. */
+  /** Moon–Sun elongation in degrees at 12:00 local time (0 new, 180 full): draws the disc. */
   elongation: number
-  /** Sign at 00:00 Zurich. */
+  /** Sign at 00:00 local time. */
   sign: SignKey
   signName: string
   /** Exact main phase on this day. */
@@ -38,7 +39,7 @@ export interface AppMoonMonth {
   year: number
   month: number
   monthName: string
-  timeZone: 'Europe/Zurich'
+  timeZone: CalendarZone
   timeNote: string
   days: AppMoonDay[]
   /** The main phases of the month: "Vollmond im Krebs", exact time, reflection question. */
@@ -68,10 +69,10 @@ export function parseMoonMonth(year: string | null, month: string | null, curren
   return { year: y, month: Number(month) }
 }
 
-/** Retrograde periods that overlap the Zurich month. */
-export function retrogradesInMonth(periods: Record<PlanetKey, RetroPeriod[]>, year: number, month: number): RetroPeriod[] {
-  const from = zurichMidnight(year, month, 1)
-  const to = month === 12 ? zurichMidnight(year + 1, 1, 1) : zurichMidnight(year, month + 1, 1)
+/** Retrograde periods that overlap the local month. */
+export function retrogradesInMonth(periods: Record<PlanetKey, RetroPeriod[]>, year: number, month: number, zone: CalendarZone = TIME_ZONE): RetroPeriod[] {
+  const from = zoneMidnight(year, month, 1, zone)
+  const to = month === 12 ? zoneMidnight(year + 1, 1, 1, zone) : zoneMidnight(year, month + 1, 1, zone)
   return Object.values(periods)
     .flat()
     .filter((p) => new Date(p.start.time) < to && new Date(p.end.time) >= from)
@@ -87,7 +88,7 @@ export function buildAppMoon(lang: Locale, data: MoonMonth, retro: Record<Planet
     year: data.year,
     month: data.month,
     monthName: monthName(lang, data.month),
-    timeZone: 'Europe/Zurich',
+    timeZone: zoneOf(lang),
     timeNote: copy.timeNote,
     days: data.days.map((d) => ({
       date: d.date,
@@ -110,7 +111,7 @@ export function buildAppMoon(lang: Locale, data: MoonMonth, retro: Record<Planet
       question: `${c.phases[q.phase].question} ${c.signs[q.sign].question}`,
     })),
     voids: data.voids.map((v) => ({ start: v.start, end: v.end, sign: v.sign })),
-    retrogrades: retrogradesInMonth(retro, data.year, data.month).map((p) => ({
+    retrogrades: retrogradesInMonth(retro, data.year, data.month, zoneOf(lang)).map((p) => ({
       planet: p.planet,
       planetName: copy.retro.planets[p.planet].name,
       note: copy.retro.planets[p.planet].note,

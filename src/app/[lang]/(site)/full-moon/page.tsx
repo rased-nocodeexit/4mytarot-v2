@@ -3,19 +3,20 @@
  * next twelve full moons with supermoons and lunar eclipses, links to the month and year pages
  * and a short explanation. "Today" comes from calendarNow() (short cacheLife) like the moon
  * calendar hub, so the page moves on to the next full moon without a rebuild; the outlook
- * itself is cached per Zurich day (getFullMoonOutlook).
+ * itself is cached per local day (getFullMoonOutlook).
  */
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import { Glyph, cardClass, labelCapsClass } from '@/features/astro/lumen'
-import { zurichDayKey, zurichParts, type SignKey } from '@/features/calendar/astro'
+import { zoneDayKey, zoneParts, type SignKey } from '@/features/calendar/astro'
 import { calendarCopy, monthName } from '@/features/calendar/copy'
 import { daysBetween } from '@/features/calendar/moonYear'
 import { moonYearCopy } from '@/features/calendar/moonYearCopy'
 import { calendarNow, getFullMoonOutlook } from '@/features/calendar/server'
 import { MoonDisc, RelatedLinks, SIGN_SYMBOL, formatTime } from '@/features/calendar/ui'
-import { FullMoonTable, MoonYearLinks, formatKm, zoneLabel, zurichDate } from '@/features/calendar/yearUi'
+import { FullMoonTable, MoonYearLinks, formatKm, zoneLabel, localDate } from '@/features/calendar/yearUi'
+import { zoneOf } from '@/features/calendar/zone'
 import { getTranslator } from '@/i18n/server'
 import { isCalendarYear } from '@/routes/calendar'
 import { isLocale, type Locale } from '@/routes/locales'
@@ -43,9 +44,10 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function FullMoonPage(props: Props) {
   const locale = await resolveLocale(props)
-  const now = await calendarNow()
-  const today = zurichDayKey(new Date(now.iso))
-  const [{ t }, outlook] = await Promise.all([getTranslator(locale), getFullMoonOutlook(today)])
+  const zoneId = zoneOf(locale)
+  const now = await calendarNow(zoneId)
+  const today = zoneDayKey(new Date(now.iso), zoneId)
+  const [{ t }, outlook] = await Promise.all([getTranslator(locale), getFullMoonOutlook(today, zoneId)])
   const copy = calendarCopy(locale)
   const k = moonYearCopy(locale)
   const c = k.next
@@ -53,13 +55,13 @@ export default async function FullMoonPage(props: Props) {
   const url = href(locale, { key: 'fullMoon' })
 
   const [next, after] = outlook.fullMoons
-  const days = daysBetween(today, zurichDayKey(new Date(next.time)))
+  const days = daysBetween(today, zoneDayKey(new Date(next.time), zoneId))
   const isToday = days === 0
   const time = formatTime(next.time, locale)
   const zone = zoneLabel(next.time, locale)
-  const longDate = zurichDate(next.time, locale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+  const longDate = localDate(next.time, locale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
   const answer = isToday ? c.today(time, zone, signName(next.sign)) : c.answer(longDate, time, zone, signName(next.sign))
-  const nextMonth = zurichParts(new Date(next.time))
+  const nextMonth = zoneParts(new Date(next.time), zoneId)
   const notes = [next.supermoon ? k.supermoon : null, next.blueMoon ? k.blueMoon : null, next.lunarEclipse ? k.lunarEclipse[next.lunarEclipse] : null].filter(Boolean)
 
   return (
@@ -128,7 +130,7 @@ export default async function FullMoonPage(props: Props) {
             </h2>
             <p className="mt-3 text-lg text-ink">
               <time dateTime={after.time}>
-                {zurichDate(after.time, locale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}, {formatTime(after.time, locale)}
+                {localDate(after.time, locale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}, {formatTime(after.time, locale)}
                 {k.oClock} {zoneLabel(after.time, locale)}
               </time>
               {' · '}

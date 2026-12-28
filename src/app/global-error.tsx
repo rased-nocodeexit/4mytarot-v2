@@ -2,7 +2,7 @@
 
 import { fontVariables } from '@/ui/fonts'
 import { buttonClass } from '@/ui/primitives'
-import './globals.css'
+import './site.css'
 
 /**
  * Last-resort error page when a root layout itself fails (no layout, no translations).

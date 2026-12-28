@@ -18,6 +18,7 @@ import { CATALOG_COPY } from '@/features/spreads/catalogCopy'
 import { SPREADS_COPY, isSpreadLive, spreadLink, spreadName, spreadSummary } from '@/features/spreads/copy'
 import { SPREAD_ORDER, isToolSpread, spreadAccess, spreadCardCount } from '@/features/spreads/logic'
 import { SpreadCatalog, type CatalogItem } from '@/features/spreads/SpreadCatalog'
+import { ContextLinks } from '@/features/links/ContextLinks'
 import { getTranslator } from '@/i18n/server'
 import { isLocale, type Locale } from '@/routes/locales'
 import { href, hrefOrNull } from '@/routes/registry'
@@ -194,6 +195,8 @@ export default async function TarotSpreadsPage(props: Props) {
       <PageSection id="faq" title={c.faqTitle}>
         <Faq items={c.faq} />
       </PageSection>
+
+      <ContextLinks locale={locale} set="free" />
 
       <CtaPanel
         title={c.ctaTitle}

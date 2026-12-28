@@ -5,6 +5,8 @@
  *                Turkish/İ fix; generate-lexicon-entry and update-lexicon-slugs both used it).
  * articleSlug  = v1 generate-seo-article createSlug + generateSlug ("<card>-tarot-<context>").
  *
+ * Turkish ö and ü become o and u ("guc", "olum"); the German oe/ue spelling belongs to German only.
+ *
  * Existing slugs are never regenerated: they are live URLs (some Turkish ones still carry
  * the old mangled form). These functions only name NEW documents.
  */
@@ -16,8 +18,12 @@ export type ArticleContext = 'love' | 'career' | 'spirituality' | 'decision'
 export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 export const SLUG_MAX = 150
 
-export function lexiconSlug(cardName: string): string {
-  const base = cardName
+/** "Şövalye" → "Şovalye" for Turkish names, so the shared rules below never write oe/ue. */
+const plainTurkish = (name: string, lang?: Locale) =>
+  lang === 'tr' ? name.replace(/[öÖ]/g, 'o').replace(/[üÜ]/g, 'u') : name
+
+export function lexiconSlug(cardName: string, lang?: Locale): string {
+  const base = plainTurkish(cardName, lang)
     .toLowerCase()
     .replace(/ä/g, 'ae')
     .replace(/ö/g, 'oe')
@@ -87,7 +93,7 @@ export function articleSlug(cardName: string, context: ArticleContext, lang: Loc
   const label = ARTICLE_CONTEXT_LABELS[context]?.[lang] ?? context
   const suit = ARTICLE_SLUG_SUIT[lang]
   const name = suit ? cardName.replace(suit[0], suit[1]) : cardName
-  return `${articleSlugPart(name)}-tarot-${articleSlugPart(label)}`
+  return `${articleSlugPart(plainTurkish(name, lang))}-tarot-${articleSlugPart(label)}`
 }
 
 /** Error code for an invalid slug (translated as adminv2.seo.fieldError.<code>), or null. */

@@ -166,6 +166,18 @@ export const CONTENT_RELEASES: readonly Release[] = [
   },
   { date: '2026-12-26', locales: ['de'], keys: ['rauhnaechte'], note: 'feat/seo-keywords: heading, lead and FAQ on drawing the cards online / as an oracle' },
   { date: '2026-12-26', locales: ['de'], keys: ['spread'], spreads: ['newYear'], note: 'feat/seo-keywords: "Silvester-Orakel" and "Jahreslegung" named in the text' },
+  {
+    date: '2026-12-28',
+    locales: ALL_LOCALES,
+    keys: ['yearCard', 'moonCalendarYear'],
+    note: 'seo-dec28: year card: picture, course of the year, chance, questions and example for all 22 cards; moon calendar of a year as PDF and iCal',
+  },
+  {
+    date: '2026-12-28',
+    locales: ['tr'],
+    keys: ['moonCalendar', 'moonCalendarMonth', 'fullMoon', 'moonSigns'],
+    note: 'seo-dec28: dates and times in Turkish time (UTC+3) instead of Swiss time; corrected Turkish texts',
+  },
 ]
 
 /** Markdown long-form texts (content/cards, content/guides) by language: last content change. */

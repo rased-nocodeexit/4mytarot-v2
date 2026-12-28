@@ -15,7 +15,7 @@ import { themeInitScript } from '@/shell/ThemeToggle'
 import { VisitTracker } from '@/shell/VisitTracker'
 import { DialogHost } from '@/ui/dialog/DialogHost.client'
 import { fontVariables } from '@/ui/fonts'
-import '../globals.css'
+import '../site.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -32,7 +32,7 @@ describe('lastmod of code-based pages', () => {
     for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const)
       expect(codeContentModified({ key: 'tarotOnline' }, l)).toBe('2026-12-25')
     for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) {
-      expect(codeContentModified({ key: 'yearCard' }, l)).toBe('2026-12-25')
+      expect(codeContentModified({ key: 'yearCard' }, l)).toBe('2026-12-28')
       expect(codeContentModified({ key: 'yesNo' }, l)).toBe('2026-12-24')
     }
     expect(codeContentModified({ key: 'tarotFree' }, 'de')).toBe('2026-12-25')
@@ -43,7 +43,8 @@ describe('lastmod of code-based pages', () => {
     expect(codeContentModified({ key: 'faq' }, 'de')).toBe(V2_LAUNCH)
     expect(codeContentModified({ key: 'fullMoon' }, 'de')).toBe('2026-12-08')
     for (const l of ['de', 'en', 'es', 'it', 'fr', 'tr'] as const) {
-      expect(codeContentModified({ key: 'moonCalendarMonth' }, l)).toBe('2026-12-26')
+      expect(codeContentModified({ key: 'moonCalendarMonth' }, l)).toBe(l === 'tr' ? '2026-12-28' : '2026-12-26')
+      expect(codeContentModified({ key: 'moonCalendarYear' }, l)).toBe('2026-12-28')
       expect(codeContentModified({ key: 'lifePathNumber' }, l)).toBe('2026-12-26')
     }
     expect(codeContentModified({ key: 'spread', spread: 'newYear' }, 'de')).toBe('2026-12-26')

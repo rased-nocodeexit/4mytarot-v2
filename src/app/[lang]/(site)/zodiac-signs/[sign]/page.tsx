@@ -27,6 +27,7 @@ import { YearlyHoroscopeLink } from '@/features/astro/yearly/ui'
 import { SignNav } from '@/features/astro/zodiac/SignNav'
 import { WESTERN_TINTS } from '@/features/astro/zodiac/tints'
 import { codeContentModified, newestDate } from '@/features/sitemap/contentDates'
+import { ContextLinks } from '@/features/links/ContextLinks'
 import { getTranslator } from '@/i18n/server'
 import { WESTERN_SIGNS, type WesternSign } from '@/routes/astro'
 import { isLocale, type Locale } from '@/routes/locales'
@@ -315,6 +316,8 @@ export default async function ZodiacSignPage(props: Props) {
           }))}
         />
       </article>
+
+      <ContextLinks locale={locale} set="tools" />
 
       <AstroExplainer locale={locale} page={`zodiac-${sign}`} aside={<Medallion tint={tint} symbol={zodiac.symbol} />} />
 

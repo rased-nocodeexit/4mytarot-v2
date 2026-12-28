@@ -113,7 +113,7 @@ const de: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Mondkalender ${y} Schweiz: Vollmond, Neumond & Mondphasen`,
     metaDescription: (y) =>
-      `Mondkalender ${y} Schweiz: alle Vollmonde und Neumonde mit Datum und Uhrzeit, Finsternisse und günstige Tage zum Haareschneiden. Zum Ausdrucken.`,
+      `Mondkalender ${y} Schweiz: alle Vollmonde und Neumonde mit Datum und Uhrzeit, Finsternisse und günstige Tage zum Haareschneiden. Als PDF und iCal.`,
     title: (y) => `Mondkalender ${y} für die Schweiz`,
     intro: (y) =>
       `Alle Vollmonde und Neumonde ${y} mit Datum, Uhrzeit in Schweizer Zeit und dem Zeichen, in dem der Mond steht. Dazu die Finsternisse des Jahres und was davon in der Schweiz zu sehen ist. Astronomisch berechnet und zum Ausdrucken gedacht.`,
@@ -223,7 +223,7 @@ const en: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Moon calendar ${y}: full moons, new moons & eclipses`,
     metaDescription: (y) =>
-      `Moon calendar ${y}: every full moon and new moon with date and time (Central European Time), eclipses and the best days to cut your hair. Printable.`,
+      `Moon calendar ${y}: every full moon and new moon with date and time (Central European Time), eclipses and the best days to cut your hair. With PDF and iCal.`,
     title: (y) => `Moon calendar ${y}`,
     intro: (y) =>
       `Every full moon and new moon of ${y} with date, time in Central European Time and the sign the Moon is in, plus the year's eclipses and which of them can be seen from Switzerland. Calculated astronomically and made to print.`,
@@ -332,7 +332,7 @@ const es: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Calendario lunar ${y}: fases lunares, luna llena y eclipses`,
     metaDescription: (y) =>
-      `Calendario lunar ${y}: todas las lunas llenas y nuevas con fecha y hora, los eclipses del año y los días favorables para cortarse el pelo. Para imprimir.`,
+      `Calendario lunar ${y}: todas las lunas llenas y nuevas con fecha y hora, los eclipses del año y los días favorables para cortarse el pelo. En PDF e iCal.`,
     title: (y) => `Calendario lunar ${y}`,
     intro: (y) =>
       `Todas las lunas llenas y nuevas de ${y} con fecha, hora de Europa Central y el signo en el que está la Luna, además de los eclipses del año y cuáles se ven desde Suiza. Calculado astronómicamente y pensado para imprimir.`,
@@ -441,7 +441,7 @@ const it: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Calendario lunare ${y}: fasi lunari, luna piena ed eclissi`,
     metaDescription: (y) =>
-      `Calendario lunare ${y}: tutte le lune piene e nuove con data e ora, le eclissi dell'anno e i giorni favorevoli per il taglio dei capelli. Da stampare.`,
+      `Calendario lunare ${y}: tutte le lune piene e nuove con data e ora, le eclissi dell'anno e i giorni favorevoli per il taglio dei capelli. In PDF e iCal.`,
     title: (y) => `Calendario lunare ${y}`,
     intro: (y) =>
       `Tutte le lune piene e nuove del ${y} con data, ora dell'Europa centrale e il segno in cui si trova la Luna, più le eclissi dell'anno e quali si vedono dalla Svizzera. Calcolato astronomicamente e pensato per la stampa.`,
@@ -549,7 +549,7 @@ const fr: MoonYearCopy = {
   year: {
     metaTitle: (y) => `Calendrier lunaire ${y} : pleines et nouvelles lunes`,
     metaDescription: (y) =>
-      `Calendrier lunaire ${y} : toutes les pleines et nouvelles lunes avec date et heure, éclipses et jours favorables pour se couper les cheveux. À imprimer.`,
+      `Calendrier lunaire ${y} : toutes les pleines et nouvelles lunes avec date et heure, éclipses et jours favorables pour se couper les cheveux. En PDF et iCal.`,
     title: (y) => `Calendrier lunaire ${y}`,
     intro: (y) =>
       `Toutes les pleines et nouvelles lunes de ${y} avec la date, l'heure d'Europe centrale et le signe où se trouve la Lune, ainsi que les éclipses de l'année et celles que l'on voit depuis la Suisse. Calculé astronomiquement et pensé pour l'impression.`,
@@ -648,7 +648,8 @@ const fr: MoonYearCopy = {
 const tr: MoonYearCopy = {
   navFullMoon: 'Bir sonraki dolunay',
   yearLabel: (y) => `${y} ay takvimi`,
-  zone: { winter: 'CET', summer: 'CEST' },
+  // Türkiye keeps UTC+3 all year, so both labels are the same.
+  zone: { winter: 'TSİ', summer: 'TSİ' },
   oClock: '',
   km: 'km',
   th: { date: 'Tarih', time: 'Saat', sign: 'Ay burcu', distance: 'Dünya’ya uzaklık', notes: 'Not' },
@@ -659,38 +660,38 @@ const tr: MoonYearCopy = {
   year: {
     metaTitle: (y) => `${y} Dolunay ve Yeniay Takvimi: Tarihler ve Tutulmalar`,
     metaDescription: (y) =>
-      `${y} ay takvimi: tüm dolunaylar ve yeni aylar tarih ve saatleriyle, yılın tutulmaları ve saç kesimi için uygun günler. Yazdırılabilir.`,
+      `${y} ay takvimi: tüm dolunaylar ve yeni aylar tarih ve saatleriyle, yılın tutulmaları ve saç kesimi için uygun günler. PDF ve iCal.`,
     title: (y) => `${y} Ay Takvimi: Dolunay ve Yeniay Tarihleri`,
     intro: (y) =>
-      `${y} yılının tüm dolunayları ve yeni ayları; tarih, Orta Avrupa saatiyle saat ve Ay’ın bulunduğu burçla birlikte. Ayrıca yılın tutulmaları ve bunlardan hangilerinin İsviçre’den görüldüğü. Astronomik olarak hesaplanmıştır ve yazdırmak için hazırlanmıştır.`,
+      `${y} yılının tüm dolunayları ve yeni ayları; tarih, Türkiye saati ve Ay’ın bulunduğu burçla birlikte. Ayrıca yılın tutulmaları ve bunlardan hangilerinin Türkiye’den görüldüğü. Astronomik olarak hesaplanmıştır ve yazdırmak için hazırlanmıştır.`,
     facts: { fullMoons: 'Dolunay', newMoons: 'Yeni ay', eclipses: 'Tutulma', supermoons: 'Süper ay' },
     print: 'Sayfayı yazdır',
     fullTitle: (y) => `${y} dolunay tarihleri`,
     fullIntro:
-      'Dolunay bütün bir gün değil, bir andır: Güneş ile Ay tam karşı karşıya gelir. Saat, bu anı Orta Avrupa saatiyle gösterir. Bir gece önce ve bir gece sonra Ay neredeyse aynı dolgunlukta görünür. Türkiye saati için CET’e 2 saat, CEST’e 1 saat ekle.',
-    fullCaption: (y) => `${y} yılının tüm dolunayları: tarih, saat (CET/CEST), Ay burcu ve Dünya’ya uzaklık`,
+      'Dolunay bütün bir gün değil, bir andır: Güneş ile Ay tam karşı karşıya gelir. Saat, bu anı Türkiye saatiyle gösterir. Bir gece önce ve bir gece sonra Ay neredeyse aynı dolgunlukta görünür.',
+    fullCaption: (y) => `${y} yılının tüm dolunayları: tarih, Türkiye saati, Ay burcu ve Dünya’ya uzaklık`,
     newTitle: (y) => `${y} yeni ay tarihleri`,
     newIntro:
       'Yeni ayda Ay, Dünya ile Güneş arasında durur ve görünmez. Birçok kişi bu anı, başlayan ay döngüsü için bir niyet belirlemek üzere kullanır.',
-    newCaption: (y) => `${y} yılının tüm yeni ayları: tarih, saat (CET/CEST) ve Ay burcu`,
+    newCaption: (y) => `${y} yılının tüm yeni ayları: tarih, Türkiye saati ve Ay burcu`,
     eclipsesTitle: (y) => `${y} tutulmaları`,
     eclipsesIntro:
-      'Ay tutulması yalnızca dolunayda, güneş tutulması yalnızca yeni ayda olur. Görülüp görülmeyeceği, o sırada Ay’ın ya da Güneş’in ufkun üstünde olup olmadığına bağlıdır. Bunu İsviçre’de Zürih için hesaplıyoruz.',
+      'Ay tutulması yalnızca dolunayda, güneş tutulması yalnızca yeni ayda olur. Görülüp görülmeyeceği, o sırada Ay’ın ya da Güneş’in ufkun üstünde olup olmadığına bağlıdır. Bunu İstanbul için hesaplıyoruz; ülkenin doğusunda Ay ve Güneş daha erken doğup batar.',
     lunarTitle: 'Ay tutulmaları',
     solarTitle: 'Güneş tutulmaları',
     peak: 'En yüksek an',
     duration: 'Süre',
     worldwidePeak: 'Dünya genelinde en yüksek an',
     lunarVisibility: {
-      visible: 'İsviçre’den görülür: Ay, tutulma boyunca ufkun üstündedir.',
-      partly: 'İsviçre’den kısmen görülür: Ay, tutulma sırasında doğar ya da batar.',
-      none: 'İsviçre’den görülmez: Ay o sırada ufkun altındadır.',
+      visible: 'İstanbul’dan görülür: Ay, tutulma boyunca ufkun üstündedir.',
+      partly: 'İstanbul’dan kısmen görülür: Ay, tutulma sırasında doğar ya da batar.',
+      none: 'İstanbul’dan görülmez: Ay o sırada ufkun altındadır.',
     },
     penumbralNote: 'Yarı gölge tutulması çıplak gözle zor fark edilir: Ay yalnızca biraz daha soluk görünür.',
-    solarSeen: (p, t) => `İsviçre’den görülür: Güneş yüzeyinin %${p} kadarı kapanır (en yoğun an: saat ${t}).`,
-    solarPartly: (p, t) => `İsviçre’den kısmen görülür, çünkü Güneş tutulma sırasında doğar ya da batar. En fazla kapanma: Güneş’in %${p} kadarı (saat ${t}).`,
-    solarNone: 'İsviçre’den görülmez.',
-    localCoverage: (p) => `İsviçre’de %${p} kadar kapanır`,
+    solarSeen: (p, t) => `İstanbul’dan görülür: Güneş yüzeyinin %${p} kadarı kapanır (en yoğun an: saat ${t}).`,
+    solarPartly: (p, t) => `İstanbul’dan kısmen görülür, çünkü Güneş tutulma sırasında doğar ya da batar. En fazla kapanma: Güneş’in %${p} kadarı (saat ${t}).`,
+    solarNone: 'İstanbul’dan görülmez.',
+    localCoverage: (p) => `İstanbul’da %${p} kadar kapanır`,
     solarSafety: 'Parçalı bir tutulmada bile Güneş’e asla onaylı tutulma gözlüğü olmadan bakma.',
     supermoonTitle: (y) => `${y} süper ayları`,
     supermoonDefinition:
@@ -703,7 +704,7 @@ const tr: MoonYearCopy = {
     otherYears: 'Diğer yıllar',
     methodTitle: 'Bu takvim nasıl hesaplanıyor?',
     methodText:
-      'Tüm saatler astronomik bir efemeris modelinden gelir ve yayımlanmış tablolarla yaklaşık bir dakika içinde örtüşür. Ay burcu, evre anında Ay’ın tropikal zodyaktaki konumudur. Tüm saatler kış saati (CET) ve yaz saatiyle (CEST) Avrupa/Zürih saat dilimine göredir.',
+      'Tüm saatler astronomik bir efemeris modelinden gelir ve yayımlanmış tablolarla yaklaşık bir dakika içinde örtüşür. Ay burcu, evre anında Ay’ın tropikal zodyaktaki konumudur. Tüm saatler Türkiye saatidir (TSİ, yıl boyunca UTC+3).',
     faqTitle: (y) => `${y} ay takvimi hakkında sorular`,
     faq: (f) => [
       {
@@ -715,10 +716,10 @@ const tr: MoonYearCopy = {
         }`,
       },
       {
-        question: `${f.year} yılında İsviçre’den hangi tutulmalar görülür?`,
+        question: `${f.year} yılında Türkiye’den hangi tutulmalar görülür?`,
         answer: f.visibleEclipses.length
-          ? `İsviçre’den görülenler: ${f.visibleEclipses.join('; ')}. Yılın diğer tutulmaları, Güneş ya da Ay orada ufkun altındayken gerçekleşir.`
-          : `${f.year} yılının hiçbir tutulması İsviçre’den görülmez: Güneş ya da Ay her seferinde ufkun altındadır.`,
+          ? `İstanbul’dan görülenler: ${f.visibleEclipses.join('; ')}. Yılın diğer tutulmaları, Güneş ya da Ay orada ufkun altındayken gerçekleşir.`
+          : `${f.year} yılının hiçbir tutulması İstanbul’dan görülmez: Güneş ya da Ay her seferinde ufkun altındadır.`,
       },
       {
         question: `${f.year} yılında süper ay var mı?`,
@@ -729,9 +730,9 @@ const tr: MoonYearCopy = {
     ],
   },
   next: {
-    metaTitle: 'Bir sonraki dolunay: tarih ve saat (Orta Avrupa saati)',
+    metaTitle: 'Bir sonraki dolunay ne zaman? Tarih ve Türkiye saati',
     metaDescription:
-      'Bir sonraki dolunay ne zaman? Tarih, Orta Avrupa saatiyle (CET/CEST) saat ve Ay burcu; ayrıca süper aylar ve tutulmalarla birlikte sonraki 12 dolunay.',
+      'Bir sonraki dolunay ne zaman? Tarih, Türkiye saati ve Ay burcu; ayrıca süper aylar ve tutulmalarla birlikte sonraki 12 dolunay.',
     title: 'Bir sonraki dolunay ne zaman?',
     answer: (d, t, z, s) => `Bir sonraki dolunay ${d}, saat ${t} (${z}), ${s} burcunda.`,
     today: (t, z, s) => `Bugün dolunay: tam olarak saat ${t} (${z}), ${s} burcunda.`,
@@ -739,7 +740,7 @@ const tr: MoonYearCopy = {
     after: 'Ondan sonraki dolunay',
     openMonth: (m, y) => `${m} ${y} ay takvimi`,
     listTitle: 'Sonraki 12 dolunay',
-    listCaption: 'Sonraki 12 dolunay: tarih, saat (CET/CEST), Ay burcu ve notlar',
+    listCaption: 'Sonraki 12 dolunay: tarih, Türkiye saati, Ay burcu ve notlar',
     whatTitle: 'Dolunay tam olarak nedir?',
     whatText: [
       'Dolunay, Dünya’dan bakıldığında Güneş ile Ay’ın tam karşı karşıya geldiği andır. Bu an dünyanın her yerinde aynıdır; yalnızca saat, saat dilimine göre değişir.',
@@ -748,7 +749,7 @@ const tr: MoonYearCopy = {
     ],
     zoneTitle: 'Saat dilimi',
     zoneText:
-      'Tüm saatler Avrupa/Zürih saat dilimine göredir: kışın CET (UTC+1), yazın CEST (UTC+2). Türkiye saati (UTC+3) için kışın 2, yazın 1 saat ekle.',
+      'Tüm saatler Türkiye saatidir (TSİ, UTC+3). Türkiye 2016’dan beri yaz saati uygulamasını yıl boyunca sürdürdüğü için saatler kış ve yaz aynıdır.',
     yearsTitle: 'Tüm yılın dolunayları ve yeni ayları',
     yearsIntro: 'Bir yılın tüm dolunayları, yeni ayları ve tutulmaları tek sayfada; bakmak ve yazdırmak için.',
   },

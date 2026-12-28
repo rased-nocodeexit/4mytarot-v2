@@ -10,7 +10,9 @@ describe('lexiconSlug (v1 common/slug.ts)', () => {
   it('folds Turkish letters incl. dotted capital İ', () => {
     expect(lexiconSlug('Yıldız')).toBe('yildiz-tarot-lexikon')
     expect(lexiconSlug('İmparatoriçe')).toBe('imparatorice-tarot-lexikon')
-    expect(lexiconSlug('Değnekler Şövalyesi')).toBe('degnekler-soevalyesi-tarot-lexikon')
+    expect(lexiconSlug('Değnekler Şövalyesi', 'tr')).toBe('degnekler-sovalyesi-tarot-lexikon')
+    expect(articleSlug('Güç', 'love', 'tr')).toBe('guc-tarot-ask')
+    expect(articleSlug('Ölüm', 'love', 'tr')).toBe('olum-tarot-ask')
   })
   it('drops elision apostrophes and accents', () => {
     expect(lexiconSlug("L'Impératrice")).toBe('limperatrice-tarot-lexikon')

@@ -8,7 +8,8 @@
 import { describe, expect, it } from 'vitest'
 import { yearlyTexts, type YearlyTexts } from '@core/data/yearlyHoroscopeContent'
 import { ZODIAC_ORDER } from '@core/lib/astroDay'
-import { zurichDayKey } from '@/features/calendar/astro'
+import { zoneDayKey } from '@/features/calendar/astro'
+import { TIME_ZONE, zoneOf, type CalendarZone } from '@/features/calendar/zone'
 import { WESTERN_SIGN_NAMES } from '@/routes/astro'
 import { LOCALES, type Locale } from '@/routes/locales'
 import { YEARLY_HOROSCOPE_YEARS } from '@/routes/yearly'
@@ -129,10 +130,10 @@ function quotedDays(locale: Locale, text: string): string[] {
 }
 
 /** Zurich days of every computed event of 2027 and the turn of the year before. */
-function eventDays(): Set<string> {
+function eventDays(zone: CalendarZone = TIME_ZONE): Set<string> {
   const days = new Set<string>()
   const add = (iso: string | null) => {
-    if (iso) days.add(zurichDayKey(new Date(iso)))
+    if (iso) days.add(zoneDayKey(new Date(iso), zone))
   }
   for (const planet of YEAR_PLANETS) {
     for (const s of sky.stays[planet]) {
@@ -221,7 +222,7 @@ for (const locale of LOCALES) {
     })
 
     it('quotes only dates of computed events', () => {
-      const days = eventDays()
+      const days = eventDays(zoneOf(locale))
       const wrong: string[] = []
       let quoted = 0
       for (const paragraph of allText(texts)) {
@@ -247,6 +248,8 @@ for (const locale of LOCALES) {
       it('keeps the German sign’s dates and adds none of its own', () => {
         for (const sign of ZODIAC_ORDER) {
           const de = new Set(signText(german, sign).flatMap((p) => quotedDays('de', p)))
+          // Venus enters Taurus on 14 May, 23:01 in Zurich: 15 May in Türkiye.
+          if (locale === 'tr' && de.has('2027-05-14')) de.add('2027-05-15')
           const own = new Set(signText(texts, sign).flatMap((p) => quotedDays(locale, p)))
           expect([...own].filter((d) => !de.has(d)), sign).toEqual([])
           expect([...de].filter((d) => own.has(d)).length / de.size, sign).toBeGreaterThanOrEqual(0.75)

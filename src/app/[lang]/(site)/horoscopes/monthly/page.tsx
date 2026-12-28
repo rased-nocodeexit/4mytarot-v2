@@ -13,6 +13,7 @@ import { ZODIAC_SIGNS } from '@core/data/zodiacSigns'
 import { GLYPH_CLASS, SignBadge, ZodiacWheel, cardClass, textGlyph } from '@/features/astro/lumen'
 import { monthlyCopy } from '@/features/astro/monthly/copy'
 import { backgroundRows, skyRows } from '@/features/astro/monthly/rows'
+import { zoneOf } from '@/features/calendar/zone'
 import { currentMonthlyIssue, getMonthSky } from '@/features/astro/monthly/server'
 import { IssueNote, SkyList } from '@/features/astro/monthly/ui'
 import { MethodNote } from '@/features/astro/yearly/ui'
@@ -132,8 +133,8 @@ export default async function MonthlyHoroscopeHubPage(props: Props) {
             ))}
           </div>
           <SkyList
-            rows={skyRows(sky, copy, intl)}
-            background={backgroundRows(sky, copy, intl)}
+            rows={skyRows(sky, copy, intl, zoneOf(locale))}
+            background={backgroundRows(sky, copy, intl, zoneOf(locale))}
             backgroundTitle={copy.backgroundTitle}
             label={copy.skyTitle(issue.year, issue.month)}
           />

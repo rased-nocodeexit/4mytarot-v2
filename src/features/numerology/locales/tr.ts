@@ -49,7 +49,7 @@ export const tr: LifePathContent = {
       love:
         '2 için ortaklık, hayatın merkezindeki konulardan biridir. Çok ilgi gösterirsin ve karşılığında güvenilirlik ve şefkat beklersin. Çatışmaları ilişki için bir tehlike değil, gerçek yakınlığın bir parçası olarak görebildiğinde büyürsün.',
       work:
-        'Danışmanlık, bakım ve refakat, ekip çalışması, asistanlık, arabuluculuk ya da müzik: Uyumun önemli olduğu her yerde gücün ortaya çıkar. Dirsek çürütmenin hâkim olduğu ortamlar ise sana çok enerji kaybettirir ve bunu çoğu zaman geç fark edersin.',
+        'Danışmanlık, bakım ve refakat, ekip çalışması, asistanlık, arabuluculuk ya da müzik: Uyumun önemli olduğu her yerde gücün ortaya çıkar. Herkesin birbirini dirseklediği rekabetçi ortamlar ise sana çok enerji kaybettirir ve bunu çoğu zaman geç fark edersin.',
       question: 'Huzuru bozmamak için hangi “hayır”ı erteliyorsun?',
     },
     {
@@ -178,7 +178,7 @@ export const tr: LifePathContent = {
         'Ruh eşliği ve derin bir paylaşım ararsın. Duyarlılığına gülüp geçmeyen ve sana huzur veren biri senin için her türlü heyecandan daha değerlidir.',
       work:
         'Danışmanlık, koçluk, sanat, öğretim, sağlık meslekleri, manevi rehberlik ya da insanlara ilham veren her şey 11’e karşılık gelir. Uyaran bombardımanı seni ele geçirmesin diye geri çekilebileceğin alanlar önemlidir.',
-      question: 'En son hangi sessiz önsezine güvenmedin ve ya haklı çıkarsa?',
+      question: 'En son hangi sessiz önsezine güvenmedin? Ya haklı çıkarsa?',
     },
     {
       number: 22,

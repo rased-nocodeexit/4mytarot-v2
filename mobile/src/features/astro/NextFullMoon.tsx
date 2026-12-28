@@ -1,7 +1,7 @@
 import { View } from 'react-native';
 
 import type { MoonYear } from '@/api/cosmosTypes';
-import { dayDate, nextFullMoon, zurichToday, zurichTime, type Countdown } from '@/lib/cosmos';
+import { dayDate, nextFullMoon, zoneToday, zoneTime, type Countdown } from '@/lib/cosmos';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Panel } from '@/ui/Panel';
@@ -26,11 +26,11 @@ export function NextFullMoon({ data, onPress, compact }: { data: MoonYear; onPre
   const { lang, t } = useSettings();
   const styles = useStyles();
   const label = useCountdownLabel();
-  const next = nextFullMoon(data.next, zurichToday());
+  const next = nextFullMoon(data.next, zoneToday(lang));
   if (!next) return null;
   const { moon, countdown } = next;
   const date = dayDate(moon.date, lang, { weekday: 'long', day: 'numeric', month: 'long' });
-  const when = t('cosmos.fullMoon.when', { date, time: zurichTime(moon.time, lang), zone: moon.zone });
+  const when = t('cosmos.fullMoon.when', { date, time: zoneTime(moon.time, lang), zone: moon.zone });
   const a11y = t('cosmos.fullMoon.a11y', { when: label(countdown), date: when, sign: moon.signName });
   return (
     <Panel tone="feature" onPress={onPress} accessibilityLabel={a11y} style={compact ? styles.compact : undefined}>

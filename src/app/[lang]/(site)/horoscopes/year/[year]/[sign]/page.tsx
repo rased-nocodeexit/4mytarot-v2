@@ -11,6 +11,7 @@ import { yearlyTexts, type YearlyTexts } from '@core/data/yearlyHoroscopeContent
 import { HoroscopeHeader, PeriodSwitcher, SignQuickNav, TextBox, periodItems, signData } from '@/features/astro/horoscope/ui'
 import { yearlyCopy, type YearlyCopy } from '@/features/astro/yearly/copy'
 import { signRows } from '@/features/astro/yearly/rows'
+import { zoneOf } from '@/features/calendar/zone'
 import { getYearSky } from '@/features/astro/yearly/server'
 import { MethodNote, PeriodList } from '@/features/astro/yearly/ui'
 import { astroOgImage, intlLocale } from '@/features/astro/shared'
@@ -71,7 +72,7 @@ export default async function YearlyHoroscopeSignPage(props: Props) {
   const url = href(locale, { key: 'yearlyHoroscopeSign', year, sign })
   const hub = href(locale, { key: 'yearlyHoroscope', year })
   const h1 = copy.signTitle(year, signName)
-  const rows = signRows(sky, sign, copy, intlLocale(locale))
+  const rows = signRows(sky, sign, copy, intlLocale(locale), zoneOf(locale))
   const prose = 'max-w-3xl space-y-4 text-[1.075rem] leading-[1.8] text-ink/90'
 
   return (

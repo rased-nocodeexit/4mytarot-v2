@@ -1,7 +1,8 @@
 /**
  * Pure helpers of the Explore / astro screens (tested in cosmos.test.ts): the full-moon
  * countdown, the yearly-horoscope year range, retrograde periods running now, the moon-sign list
- * and Zurich times (the website shows every astronomical time in Europe/Zurich).
+ * and local times (the website shows astronomical times in Europe/Zurich, in Turkish in
+ * Europe/Istanbul; the API computes its days in the same zone, see src/features/calendar/zone.ts).
  */
 import type { MoonSignsPage } from '@/api/astroTypes';
 
@@ -67,18 +68,21 @@ export function moonSignList(page: Pick<MoonSignsPage, 'signs'> | null | undefin
   return [...own, ...ordered.filter((s) => !s.mine)];
 }
 
-/** Time of an instant in Zurich ("14:05"), as the website prints it. */
-export const zurichTime = (iso: string, lang: string) =>
-  new Intl.DateTimeFormat(lang, { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Zurich' }).format(new Date(iso));
+/** The zone the moon API computes its days and labels in. */
+export const zoneOf = (lang: string) => (lang === 'tr' ? 'Europe/Istanbul' : 'Europe/Zurich');
 
-/** Date of an instant in Zurich ("24. Dezember 2026" or short). */
-export const zurichDate = (iso: string, lang: string, opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long', year: 'numeric' }) =>
-  new Intl.DateTimeFormat(lang, { ...opts, timeZone: 'Europe/Zurich' }).format(new Date(iso));
+/** Time of an instant ("14:05"), as the website prints it. */
+export const zoneTime = (iso: string, lang: string) =>
+  new Intl.DateTimeFormat(lang, { hour: '2-digit', minute: '2-digit', timeZone: zoneOf(lang) }).format(new Date(iso));
+
+/** Date of an instant in that zone ("24. Dezember 2026" or short). */
+export const zoneDate = (iso: string, lang: string, opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long', year: 'numeric' }) =>
+  new Intl.DateTimeFormat(lang, { ...opts, timeZone: zoneOf(lang) }).format(new Date(iso));
 
 /** A Zurich day "YYYY-MM-DD" formatted (no zone shift). */
 export const dayDate = (day: string, lang: string, opts: Intl.DateTimeFormatOptions = { weekday: 'long', day: 'numeric', month: 'long' }) =>
   new Intl.DateTimeFormat(lang, { ...opts, timeZone: 'UTC' }).format(new Date(`${day}T12:00:00Z`));
 
-/** Today's day in Zurich ("YYYY-MM-DD"). */
-export const zurichToday = (now: Date = new Date()) =>
-  new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+/** Today's day in the language's zone ("YYYY-MM-DD"). */
+export const zoneToday = (lang: string, now: Date = new Date()) =>
+  new Intl.DateTimeFormat('en-CA', { timeZone: zoneOf(lang), year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);

@@ -2,7 +2,8 @@
  * Turns the computed sky into the visible rows of the yearly pages: the key-period table of a
  * sign and the year overview of the hub. Pure (no React), so the wording is unit-tested.
  */
-import { TIME_ZONE, type SignKey } from '@/features/calendar/astro'
+import type { SignKey } from '@/features/calendar/astro'
+import { TIME_ZONE, type CalendarZone } from '@/features/calendar/zone'
 import type { YearlyCopy } from './copy'
 import { keyPeriodsForSign, signAspect, type KeyPeriod, type YearSky } from './transits'
 
@@ -16,10 +17,10 @@ export interface PeriodRow {
   strong: boolean
 }
 
-export function dateFormatter(intl: string, year: number) {
-  const short = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', timeZone: TIME_ZONE })
-  const long = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', year: 'numeric', timeZone: TIME_ZONE })
-  const yearOf = (iso: string) => Number(new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: TIME_ZONE }).format(new Date(iso)))
+export function dateFormatter(intl: string, year: number, zone: CalendarZone = TIME_ZONE) {
+  const short = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', timeZone: zone })
+  const long = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', year: 'numeric', timeZone: zone })
+  const yearOf = (iso: string) => Number(new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: zone }).format(new Date(iso)))
   /** "26. Juli", or "13. Dezember 2026" outside the page's year. */
   return (iso: string) => (yearOf(iso) === year ? short : long).format(new Date(iso))
 }
@@ -75,19 +76,19 @@ export function periodRow(p: KeyPeriod, copy: YearlyCopy, fmt: (iso: string) => 
 }
 
 /** The page's date format, with the language's touch-up ("1er avril", "1° aprile"). */
-const localDates = (copy: YearlyCopy, intl: string, year: number) => {
-  const fmt = dateFormatter(intl, year)
+const localDates = (copy: YearlyCopy, intl: string, year: number, zone: CalendarZone) => {
+  const fmt = dateFormatter(intl, year, zone)
   return (iso: string) => copy.day(fmt(iso))
 }
 
-export function signRows(sky: YearSky, sign: SignKey, copy: YearlyCopy, intl: string): PeriodRow[] {
-  const fmt = localDates(copy, intl, sky.year)
+export function signRows(sky: YearSky, sign: SignKey, copy: YearlyCopy, intl: string, zone: CalendarZone = TIME_ZONE): PeriodRow[] {
+  const fmt = localDates(copy, intl, sky.year, zone)
   return keyPeriodsForSign(sky, sign).map((p) => periodRow(p, copy, fmt))
 }
 
 /** The hub's overview of the year: one line of facts per planet group. */
-export function skyFacts(sky: YearSky, copy: YearlyCopy, intl: string): { label: string; text: string }[] {
-  const fmt = localDates(copy, intl, sky.year)
+export function skyFacts(sky: YearSky, copy: YearlyCopy, intl: string, zone: CalendarZone = TIME_ZONE): { label: string; text: string }[] {
+  const fmt = localDates(copy, intl, sky.year, zone)
   const stays = (planet: 'jupiter' | 'saturn') =>
     sky.stays[planet].map((s) => `${copy.inSign[s.sign]} ${span(copy, fmt, s.start, s.end)}`).join(', ')
   const retros = (planet: 'mercury' | 'mars' | 'jupiter' | 'saturn') =>

@@ -395,7 +395,7 @@ export async function Knowledge({ t, locale, featured, cms }: SectionProps & { f
             <Link href={c.href} className="group block text-center text-[0.82rem] text-ink-muted no-underline transition-colors hover:text-ink">
               {/* The card name is the link text right below, so the image is decorative. */}
               <span className="block transition duration-500 ease-out group-hover:-translate-y-2 group-hover:drop-shadow-[0_18px_26px_hsl(42_85%_50%/0.45)]">
-                <CardArt cardId={c.cardId} sizes="(min-width: 1024px) 135px, (min-width: 640px) 12vw, 22vw" className="rounded-lg" />
+                <CardArt cardId={c.cardId} lazy sizes="(min-width: 1024px) 135px, (min-width: 640px) 12vw, 22vw" className="rounded-lg" />
               </span>
               <span className="mt-3 block hyphens-auto leading-tight">{c.name}</span>
             </Link>

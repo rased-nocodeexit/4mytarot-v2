@@ -66,7 +66,7 @@ export const generateLexiconEntry = adminAction(
       _id: new ObjectId(),
       cardId,
       lang,
-      slug: lexiconSlug(cardName),
+      slug: lexiconSlug(cardName, lang),
       cardName,
       ...fields,
       isPublished: false,

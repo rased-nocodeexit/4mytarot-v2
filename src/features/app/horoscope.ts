@@ -12,6 +12,7 @@ import { currentMonthlyIssue } from '@/features/astro/monthly/server'
 import { DAILY_CACHE_LIFE, DAY_TAG, intlLocale } from '@/features/astro/shared'
 import { yearlyCopy } from '@/features/astro/yearly/copy'
 import { signRows } from '@/features/astro/yearly/rows'
+import { zoneOf } from '@/features/calendar/zone'
 import { getYearSky } from '@/features/astro/yearly/server'
 import { getTranslator } from '@/i18n/server'
 import type { LifeArea, WesternSign } from '@/routes/astro'
@@ -331,7 +332,7 @@ async function year(locale: Locale, sign: WesternSign, requested: number | null)
       title: copy.periodsTitle(shown),
       intro: copy.periodsIntro,
       columns: copy.th,
-      items: signRows(sky, sign, copy, intlLocale(locale)),
+      items: signRows(sky, sign, copy, intlLocale(locale), zoneOf(locale)),
     },
     issue: { year: shown, month: null },
   }

@@ -9,7 +9,7 @@ import { NextFullMoon } from '@/features/astro/NextFullMoon';
 import { moonYearPdfHtml } from '@/features/astro/pdf';
 import { PdfActions } from '@/features/share/PdfActions';
 import { haptics } from '@/lib/haptics';
-import { dayDate, MOON_YEAR_MAX, MOON_YEAR_MIN, retrogradesNow, zurichDate, zurichTime } from '@/lib/cosmos';
+import { dayDate, MOON_YEAR_MAX, MOON_YEAR_MIN, retrogradesNow, zoneDate, zoneTime } from '@/lib/cosmos';
 import { useSettings } from '@/state/settings';
 import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
@@ -127,7 +127,7 @@ function FullMoonRow({ moon, copy, index }: { moon: FullMoonEvent; copy: MoonYea
   const styles = useStyles();
   const km = new Intl.NumberFormat(lang).format(moon.distanceKm);
   const date = dayDate(moon.date, lang, { weekday: 'short', day: 'numeric', month: 'long' });
-  const time = `${zurichTime(moon.time, lang)} ${moon.zone}`;
+  const time = `${zoneTime(moon.time, lang)} ${moon.zone}`;
   const extras = [moon.supermoon ? copy.supermoon : null, moon.blueMoon ? copy.blueMoon : null, moon.lunarEclipse?.name ?? null].filter(Boolean) as string[];
   return (
     <Appear index={index}>
@@ -204,7 +204,7 @@ function YearTab({ data }: { data: MoonYear }) {
   const { lang, t } = useSettings();
   const styles = useStyles();
   const c = data.copy.year;
-  const when = (iso: string) => `${zurichDate(iso, lang, { day: 'numeric', month: 'long' })}, ${zurichTime(iso, lang)}`;
+  const when = (iso: string) => `${zoneDate(iso, lang, { day: 'numeric', month: 'long' })}, ${zoneTime(iso, lang)}`;
   return (
     <>
       <AppText muted>{c.intro}</AppText>
@@ -250,7 +250,7 @@ function YearTab({ data }: { data: MoonYear }) {
               </View>
               <AppText variant="small">{when(e.peak)}</AppText>
               <AppText variant="caption">
-                {t('cosmos.moonYear.span', { start: zurichTime(e.start, lang), end: zurichTime(e.end, lang) })}
+                {t('cosmos.moonYear.span', { start: zoneTime(e.start, lang), end: zoneTime(e.end, lang) })}
                 {e.umbralPercent ? ` · ${t('cosmos.moonYear.umbral', { percent: e.umbralPercent })}` : ''}
               </AppText>
               <AppText variant="small" muted>
@@ -275,7 +275,7 @@ function YearTab({ data }: { data: MoonYear }) {
               <AppText variant="small">{when(e.peak)}</AppText>
               <AppText variant="small" muted>
                 {e.local
-                  ? t('cosmos.moonYear.solarLocal', { percent: Math.round(e.local.obscurationPercent), time: zurichTime(e.local.peak, lang) })
+                  ? t('cosmos.moonYear.solarLocal', { percent: Math.round(e.local.obscurationPercent), time: zoneTime(e.local.peak, lang) })
                   : t('cosmos.moonYear.notVisible')}
               </AppText>
             </Panel>
@@ -300,7 +300,7 @@ function RetroTab({ data }: { data: MoonYear }) {
   const { colors } = useTheme();
   const c = data.copy.retrogrades;
   const now = retrogradesNow(data.retrogrades);
-  const date = (iso: string) => zurichDate(iso, lang, { day: 'numeric', month: 'long', year: 'numeric' });
+  const date = (iso: string) => zoneDate(iso, lang, { day: 'numeric', month: 'long', year: 'numeric' });
   return (
     <>
       <AppText muted>{c.intro}</AppText>

@@ -1,5 +1,7 @@
 # Backlink outreach, December 2026 – January 2027
 
+> Updated on 28 December 2026: corrected contacts and rules, 30 checked targets and pitches are in `EDITORIAL-LINK-PLAN-2027.md`. Where the two differ, the newer file counts.
+
 Why: Googlebot fetches about 100 pages a day of a site with 2,600, and most pages are
 "Discovered – currently not indexed". Links from other sites are what raises that. Nothing
 in the code can replace them. One or two good links a week is a realistic, safe pace.

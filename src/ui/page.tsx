@@ -303,7 +303,7 @@ export function CtaPanel({
     ) : null)
   const framed = Boolean(aside)
   return (
-    <div data-theme="dark" className={cn('aura-ring relative isolate my-10 overflow-hidden rounded-[2rem] bg-[hsl(40_8%_6%)] text-white sm:my-16', className)}>
+    <div data-theme="dark" className={cn('aura-ring relative isolate my-10 overflow-clip rounded-[2rem] bg-[hsl(40_8%_6%)] text-white sm:my-16', className)}>
       <div aria-hidden className="pointer-events-none absolute -left-40 -top-40 -z-10 size-[40rem] rounded-full bg-[radial-gradient(closest-side,hsl(42_80%_52%/0.25),transparent)]" />
       <div aria-hidden className="stars pointer-events-none absolute inset-0 -z-10" />
       <div className={cn('grid gap-10 px-6 py-12 sm:px-12 sm:py-16 lg:px-16', side && 'lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-center lg:gap-14')}>

@@ -15,12 +15,17 @@
  * French: "Pentacles"/"Deniers" are both masculine plural (singular "pentacle"/"denier"), so a
  * plain word swap keeps the grammar; it covers the objects in the image too ("tient un denier").
  *
+ * Turkish: the lexicon texts of four court cards still say "Değnek Uşağı" (page/servant) where the
+ * card is called "Asaların Prensi" in its own heading and everywhere else, one of them with a stray
+ * Chinese character inside the word. Two CMS phrases on the Turkish home page are corrected with
+ * them: "dürtüler" (urges) for impulses, and the formal "siz" where the site says "sen".
+ *
  * Pure module, no imports.
  */
 
-type SuitLocale = 'es' | 'fr'
+type SuitLocale = 'es' | 'fr' | 'tr'
 
-const isSuitLocale = (locale: string): locale is SuitLocale => locale === 'es' || locale === 'fr'
+const isSuitLocale = (locale: string): locale is SuitLocale => locale === 'es' || locale === 'fr' || locale === 'tr'
 
 /** Segments that are URLs or paths: left exactly as they are. */
 const PROTECTED =
@@ -77,6 +82,23 @@ const FR_RULES: [RegExp, string | ((...m: string[]) => string)][] = [
   [new RegExp(`(deniers),\\s+(?:qu['’]on|que\\s+l['’]on)\\s+(?:les\\s+)?appelle\\s+aussi\\s+(?:les\\s+)?deniers,?`, 'giu'), (_m, head) => head],
 ]
 
+const TR_SUIT: Record<string, string> = { Değnek: 'Asaların', Asa: 'Asaların', Kupa: 'Kupaların', Kılıç: 'Kılıçların', Tılsım: 'Tılsımların' }
+const TR_RULES: typeof ES_RULES = [
+  // "Tılsım破uşağı" → "Tılsım Uşağı".
+  [/(\p{L})[\u3400-\u9fff]+uşağı/gu, (_m, before) => `${before} Uşağı`],
+  // "Değnek Uşağı" and "Asaların Uşağı" → "Asaların Prensi".
+  [new RegExp(`${B}(Değnek|Asa|Kupa|Kılıç|Tılsım)(?:lerin|ların)?\\s+[Uu]şağı(?![\\p{L}\\p{N}_/-])`, 'gu'), (_m, suit) => `${TR_SUIT[suit]} Prensi`],
+  [/tarot ve astroloji tabanlı dürtüler/gu, 'tarot ve astrolojiden ilhamlar'],
+  [/Falınız için hazır mısınız\?/gu, 'Falın için hazır mısın?'],
+  [/Kartların bilgeliğini keşfedin/gu, 'Kartların bilgeliğini keşfet'],
+]
+
+const RULES: Record<SuitLocale, { quick: RegExp; rules: typeof ES_RULES }> = {
+  es: { quick: /varas/i, rules: ES_RULES },
+  fr: { quick: /pentacle/i, rules: FR_RULES },
+  tr: { quick: /uşağı|dürtüler|Falınız|keşfedin/i, rules: TR_RULES },
+}
+
 function applyRules(text: string, rules: typeof ES_RULES): string {
   let out = text
   for (const [re, to] of rules) out = out.replace(re, to as (substring: string, ...args: string[]) => string)
@@ -86,9 +108,8 @@ function applyRules(text: string, rules: typeof ES_RULES): string {
 /** The text with the suit name the site uses in that language; other languages unchanged. */
 export function normalizeSuitNames(locale: string, text: string): string {
   if (!isSuitLocale(locale) || !text) return text
-  const quick = locale === 'es' ? /varas/i : /pentacle/i
+  const { quick, rules } = RULES[locale]
   if (!quick.test(text)) return text
-  const rules = locale === 'es' ? ES_RULES : FR_RULES
   let out = ''
   let last = 0
   for (const m of text.matchAll(PROTECTED)) {

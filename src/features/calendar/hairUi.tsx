@@ -14,6 +14,7 @@ import { monthName } from './copy'
 import { HAIR_COPY } from './hairCopy'
 import { dayRuns, hairDays, type HairDay } from './hairDays'
 import { SIGN_SYMBOL, formatDay } from './ui'
+import { zoneOf } from './zone'
 
 type SignName = (sign: SignKey) => string
 
@@ -41,7 +42,7 @@ function DayChip({ day, locale, signName }: { day: HairDay; locale: Locale; sign
 /** The favourable days of one month (waxing, waning) and the days avoided. */
 export function HairMonth({ locale, data, signName }: { locale: Locale; data: MoonMonth; signName: SignName }) {
   const c = HAIR_COPY[locale]
-  const days = hairDays(data.days)
+  const days = hairDays(data.days, zoneOf(locale))
   return (
     <>
       <div className="glass divide-y divide-line rounded-3xl px-5 sm:px-7">
@@ -103,7 +104,7 @@ export function HairYearTable({ locale, months }: { locale: Locale; months: read
           </thead>
           <tbody>
             {months.map((m) => {
-              const days = hairDays(m.days)
+              const days = hairDays(m.days, zoneOf(locale))
               return (
                 <tr key={m.month} className="border-b border-line last:border-b-0">
                   <th scope="row" className="px-2 py-1 pl-4 font-normal sm:px-4 sm:pl-6">

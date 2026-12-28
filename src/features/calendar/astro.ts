@@ -3,16 +3,18 @@
  *
  * Positions come from astronomy-engine (VSOP87 / ELP-based, accurate to well under an arc
  * minute for these purposes). Everything is tropical and geocentric, measured on the true
- * ecliptic of date — the frame astrological calendars use. Calendar days follow
- * Europe/Zurich, the site's day boundary (src/features/personal/period.ts).
+ * ecliptic of date — the frame astrological calendars use. Calendar days follow the page's zone
+ * (./zone.ts): Europe/Zurich, the site's day boundary (src/features/personal/period.ts), or
+ * Europe/Istanbul on the Turkish pages. The zurich* helpers are the shorthand for the former.
  *
  * Pure module: no React, no clock reads (callers pass dates). It pulls in astronomy-engine
  * (~120 KB), so import it from server code only, never from a client component.
  */
 import { Body, Ecliptic, EclipticGeoMoon, GeoVector, Illumination, MoonPhase, NextMoonQuarter, SearchMoonQuarter } from 'astronomy-engine'
 import { ZODIAC_ORDER, type ZodiacKey } from '@core/lib/astroDay'
+import { TIME_ZONE, type CalendarZone } from './zone'
 
-export const TIME_ZONE = 'Europe/Zurich'
+export { TIME_ZONE }
 
 const HOUR = 3_600_000
 const DAY = 86_400_000
@@ -26,20 +28,28 @@ const wrap180 = (deg: number) => {
 const pad = (n: number) => String(n).padStart(2, '0')
 
 // ---------------------------------------------------------------------------
-// Zurich calendar
+// Local calendar
 // ---------------------------------------------------------------------------
 
-const zurichFormat = new Intl.DateTimeFormat('en-CA', {
-  timeZone: TIME_ZONE,
-  year: 'numeric',
-  month: '2-digit',
-  day: '2-digit',
-  hour: '2-digit',
-  minute: '2-digit',
-  hourCycle: 'h23',
-})
+const formats = new Map<CalendarZone, Intl.DateTimeFormat>()
+const zoneFormat = (zone: CalendarZone) => {
+  let format = formats.get(zone)
+  if (!format) {
+    format = new Intl.DateTimeFormat('en-CA', {
+      timeZone: zone,
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      hourCycle: 'h23',
+    })
+    formats.set(zone, format)
+  }
+  return format
+}
 
-export interface ZurichParts {
+export interface ZoneParts {
   year: number
   month: number
   day: number
@@ -47,31 +57,36 @@ export interface ZurichParts {
   minute: number
 }
 
-export function zurichParts(date: Date): ZurichParts {
-  const parts = zurichFormat.formatToParts(date)
+export function zoneParts(date: Date, zone: CalendarZone): ZoneParts {
+  const parts = zoneFormat(zone).formatToParts(date)
   const get = (type: string) => Number(parts.find((p) => p.type === type)?.value)
   return { year: get('year'), month: get('month'), day: get('day'), hour: get('hour'), minute: get('minute') }
 }
 
-/** "YYYY-MM-DD" of the Zurich day that contains `date`. */
-export function zurichDayKey(date: Date): string {
-  const p = zurichParts(date)
+/** "YYYY-MM-DD" of the zone's day that contains `date`. */
+export function zoneDayKey(date: Date, zone: CalendarZone): string {
+  const p = zoneParts(date, zone)
   return `${p.year}-${pad(p.month)}-${pad(p.day)}`
 }
 
 /**
- * The instant of 00:00 Zurich time on a calendar day. Zurich is UTC+1 or UTC+2 and switches
- * at 01:00 UTC, so local midnight is never skipped or doubled: one of the two candidates fits.
+ * The instant of 00:00 local time on a calendar day. Zurich is UTC+1 or UTC+2 and switches at
+ * 01:00 UTC, Istanbul is UTC+3 all year (since 2016), so local midnight is never skipped or
+ * doubled: one of the three candidates fits.
  */
-export function zurichMidnight(year: number, month: number, day: number): Date {
+export function zoneMidnight(year: number, month: number, day: number, zone: CalendarZone): Date {
   const base = Date.UTC(year, month - 1, day)
-  for (const offset of [1, 2]) {
+  for (const offset of [1, 2, 3]) {
     const candidate = new Date(base - offset * HOUR)
-    const p = zurichParts(candidate)
+    const p = zoneParts(candidate, zone)
     if (p.hour === 0 && p.minute === 0 && p.day === new Date(base).getUTCDate()) return candidate
   }
-  throw new Error(`No Zurich midnight for ${year}-${month}-${day}`)
+  throw new Error(`No ${zone} midnight for ${year}-${month}-${day}`)
 }
+
+export const zurichParts = (date: Date) => zoneParts(date, TIME_ZONE)
+export const zurichDayKey = (date: Date) => zoneDayKey(date, TIME_ZONE)
+export const zurichMidnight = (year: number, month: number, day: number) => zoneMidnight(year, month, day, TIME_ZONE)
 
 export const daysInMonth = (year: number, month: number) => new Date(Date.UTC(year, month, 0)).getUTCDate()
 
@@ -286,16 +301,16 @@ export function voidBeforeIngress(ingress: Ingress): VoidPeriod | null {
 // ---------------------------------------------------------------------------
 
 export interface MoonDay {
-  /** "YYYY-MM-DD" (Zurich). */
+  /** "YYYY-MM-DD" in the calendar's zone, as are the day and the hours below. */
   date: string
   phase: PhaseKey
   /** Exact main phase on this day, if any. */
   quarter: QuarterEvent | null
-  /** Illuminated fraction at 12:00 Zurich time, whole percent. */
+  /** Illuminated fraction at 12:00 local time, whole percent. */
   illumination: number
-  /** Moon–Sun elongation at 12:00 Zurich time (draws the phase disc). */
+  /** Moon–Sun elongation at 12:00 local time (draws the phase disc). */
   elongation: number
-  /** Sign at 00:00 Zurich time. */
+  /** Sign at 00:00 local time. */
   sign: SignKey
   /** Sign change during this day, if any. */
   ingress: Ingress | null
@@ -313,10 +328,10 @@ export interface MoonMonth {
   voids: VoidPeriod[]
 }
 
-export function moonMonth(year: number, month: number): MoonMonth {
-  const from = zurichMidnight(year, month, 1)
+export function moonMonth(year: number, month: number, zone: CalendarZone = TIME_ZONE): MoonMonth {
+  const from = zoneMidnight(year, month, 1, zone)
   const next = shiftMonth(year, month, 1)
-  const to = zurichMidnight(next.year, next.month, 1)
+  const to = zoneMidnight(next.year, next.month, 1, zone)
   const quarters = moonQuarters(from, to)
   const ingresses = moonIngresses(from, to)
   // A void period that ends early next month can start this month, so look one ingress ahead.
@@ -327,9 +342,9 @@ export function moonMonth(year: number, month: number): MoonMonth {
 
   const days: MoonDay[] = []
   for (let d = 1; d <= daysInMonth(year, month); d++) {
-    const start = zurichMidnight(year, month, d)
+    const start = zoneMidnight(year, month, d, zone)
     const tomorrow = shiftDay(year, month, d)
-    const end = zurichMidnight(tomorrow.year, tomorrow.month, tomorrow.day)
+    const end = zoneMidnight(tomorrow.year, tomorrow.month, tomorrow.day, zone)
     const noon = new Date(start.getTime() + 12 * HOUR)
     const inDay = (iso: string) => {
       const t = new Date(iso)
@@ -358,10 +373,10 @@ function shiftDay(year: number, month: number, day: number) {
   return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() }
 }
 
-/** The Moon right now: phase of the Zurich day, sign, illumination, next new and full moon. */
-export function moonNow(now: Date) {
-  const p = zurichParts(now)
-  const day = moonMonth(p.year, p.month).days[p.day - 1]
+/** The Moon right now: phase of the local day, sign, illumination, next new and full moon. */
+export function moonNow(now: Date, zone: CalendarZone = TIME_ZONE) {
+  const p = zoneParts(now, zone)
+  const day = moonMonth(p.year, p.month, zone).days[p.day - 1]
   const upcoming = moonQuarters(now, new Date(now.getTime() + 32 * DAY))
   return {
     day,

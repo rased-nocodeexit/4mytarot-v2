@@ -9,7 +9,7 @@ import type { MoonYear } from '@/api/cosmosTypes';
 import type { Lang } from '@/content/types';
 import { documentHtml, type PdfBlock } from '@/features/share/pdfDoc';
 import type { Params, StringKey } from '@/i18n/types';
-import { dayDate, zurichDate, zurichTime } from '@/lib/cosmos';
+import { dayDate, zoneDate, zoneTime } from '@/lib/cosmos';
 
 import { dateTimeOf, dayLabel, timeOf } from './format';
 
@@ -63,8 +63,8 @@ const station = (s: { degree: number; minute: number; signName: string }) => `${
 export function moonYearBlocks(data: MoonYear, { lang, t }: Ctx): PdfBlock[] {
   const c = data.copy.year;
   const r = data.copy.retrogrades;
-  const when = (iso: string) => `${zurichDate(iso, lang, { day: 'numeric', month: 'long' })}, ${zurichTime(iso, lang)}`;
-  const long = (iso: string) => zurichDate(iso, lang, { day: 'numeric', month: 'long', year: 'numeric' });
+  const when = (iso: string) => `${zoneDate(iso, lang, { day: 'numeric', month: 'long' })}, ${zoneTime(iso, lang)}`;
+  const long = (iso: string) => zoneDate(iso, lang, { day: 'numeric', month: 'long', year: 'numeric' });
   const blocks: PdfBlock[] = [
     { kind: 'text', text: c.intro },
     { kind: 'heading', text: c.fullTitle },
@@ -73,7 +73,7 @@ export function moonYearBlocks(data: MoonYear, { lang, t }: Ctx): PdfBlock[] {
       kind: 'table',
       head: ['', '', ''],
       rows: data.fullMoons.map((m) => [
-        `${dayDate(m.date, lang, { weekday: 'short', day: 'numeric', month: 'long' })} · ${zurichTime(m.time, lang)} ${m.zone}`,
+        `${dayDate(m.date, lang, { weekday: 'short', day: 'numeric', month: 'long' })} · ${zoneTime(m.time, lang)} ${m.zone}`,
         t('cosmos.moonYear.fullMoonIn', { sign: m.signName }),
         [m.supermoon ? data.copy.fullMoon.supermoon : null, m.blueMoon ? data.copy.fullMoon.blueMoon : null, m.lunarEclipse?.name ?? null].filter(Boolean).join(' · '),
       ]),
@@ -90,14 +90,14 @@ export function moonYearBlocks(data: MoonYear, { lang, t }: Ctx): PdfBlock[] {
     label: c.lunarTitle,
     items: data.lunarEclipses.map(
       (e) =>
-        `${e.name}: ${when(e.peak)} (${t('cosmos.moonYear.span', { start: zurichTime(e.start, lang), end: zurichTime(e.end, lang) })}${e.umbralPercent ? ` · ${t('cosmos.moonYear.umbral', { percent: e.umbralPercent })}` : ''})\n${e.visibilityText}`,
+        `${e.name}: ${when(e.peak)} (${t('cosmos.moonYear.span', { start: zoneTime(e.start, lang), end: zoneTime(e.end, lang) })}${e.umbralPercent ? ` · ${t('cosmos.moonYear.umbral', { percent: e.umbralPercent })}` : ''})\n${e.visibilityText}`,
     ),
   });
   blocks.push({
     kind: 'list',
     label: c.solarTitle,
     items: data.solarEclipses.map(
-      (e) => `${e.name}: ${when(e.peak)}\n${e.local ? t('cosmos.moonYear.solarLocal', { percent: Math.round(e.local.obscurationPercent), time: zurichTime(e.local.peak, lang) }) : t('cosmos.moonYear.notVisible')}`,
+      (e) => `${e.name}: ${when(e.peak)}\n${e.local ? t('cosmos.moonYear.solarLocal', { percent: Math.round(e.local.obscurationPercent), time: zoneTime(e.local.peak, lang) }) : t('cosmos.moonYear.notVisible')}`,
     ),
   });
   blocks.push(

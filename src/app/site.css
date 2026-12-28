@@ -1,0 +1,14 @@
+/*
+ * Entry stylesheet of the public site. Tailwind only reads the files the public pages are made
+ * of: the admin CMS has its own entry (admin/admin.css), so its classes do not add to the CSS
+ * every visitor waits for before the first paint.
+ */
+@import 'tailwindcss' source(none);
+@source '../**/*.{ts,tsx}';
+@source not '../**/*.test.{ts,tsx}';
+@source not './admin';
+@source not '../features/admin';
+@source not '../features/seo-tracking';
+@source not '../features/visitors';
+
+@import './globals.css';

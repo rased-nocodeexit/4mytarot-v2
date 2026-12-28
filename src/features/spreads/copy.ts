@@ -1684,7 +1684,7 @@ const tr: ToolSpreadsCopy = {
       title: 'Karar Aynası: önemli kararlar için tarot',
       metaTitle: 'Karar Aynası: kararlar için tarot | 4mytarot',
       metaDescription:
-        'Karar Aynası: önemli kararlar için 3 kart – fırsat, risk ve iç öz. Evet-hayır cevabı yerine yeni bakış açıları sunan bir tarot açılımı.',
+        'Karar Aynası: önemli kararlar için 3 kart – fırsat, risk ve işin özü. Evet-hayır cevabı yerine yeni bakış açıları sunan bir tarot açılımı.',
       bestFor: 'Önemli kararlar, artıları ve eksileri tartmak, asıl motivasyonların',
       purpose:
         'Karar Aynası sana evet ya da hayır cevabı vermez. Düşüncelerini düzene sokar: ilk kart bir adımın lehine olanı, ikincisi seni neyin geri tutabileceğini, üçüncüsü ise kararının ardındaki asıl konuyu, yani senin için gerçekten önemli olanı gösterir.',
